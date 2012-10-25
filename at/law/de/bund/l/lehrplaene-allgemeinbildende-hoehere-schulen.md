@@ -48,7 +48,7 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 (2) Soweit der Lehrstoff der im § 1 genannten Lehrpläne nicht auf bestimmte einzelne Klassen oder Kursjahre bezogen ist, sondern für die gesamte Dauer der Führung des betreffenden Unterrichtsgegenstandes gilt, treten die in diesen Lehrplänen enthaltenen Bestimmungen des betreffenden Unterrichtsgegenstandes für alle Klassen bzw. Kursjahre, für die dieser Unterrichtsgegenstand vorgesehen ist, mit 1. September 1985 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40121492","since":"2010-09-01","amended_by":"BGBl. II Nr. 278/2010"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40143037","since":"2012-10-25","amended_by":"BGBl. II Nr. 352/2012"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -96,6 +96,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 (13) Anlage A Vierter und Sechster Teil, Anlage A/m1 Vierter und Sechster Teil, Anlage A/m2 Vierter Teil, Anlage A/m3 Vierter Teil, Anlage A/sp Vierter Teil sowie Anlage A/sl Vierter Teil dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 290/2008 treten mit 1. September 2008 in Kraft.
 (14) Die Anlage D dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 273/2009 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich des 1. Semesters mit 1. September 2009, hinsichtlich des 2. Semesters mit 1. Februar 2010 und hinsichtlich der weiteren Semester jeweils semesterweise aufsteigend in Kraft.
 (15) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 278/2010 tritt mit 1. September 2010 in Kraft.
+(16) Anlage A Dritter und Sechster Teil, Anlage A/w Vierter und Sechster Teil sowie Anlage A/lF Sechster Teil in der Fassung der Verordnung BGBl. II Nr. 352/2012 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
@@ -114,7 +115,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40121493","since":"2010-09-01","amended_by":"BGBl. II Nr. 278/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40145032","since":"2012-10-25","amended_by":"BGBl. II Nr. 352/2012"} -->
 
 **Anlage A**
 **LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE**
@@ -122,12 +123,12 @@ Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den 
 **ALLGEMEINES BILDUNGSZIEL**
 **1. Funktion und Gliederung des Lehrplans**
 Der vorliegende Lehrplan stellt einerseits die für die Einheitlichkeit und Durchlässigkeit des Schulwesens notwendigen Vorgaben dar und eröffnet andererseits Freiräume, die der Konkretisierung am Standort vorbehalten sind. Der Lehrplan dient als Grundlage für
-- - die Konkretisierung des Erziehungsauftrags der Schule,
-- - die Planung und Steuerung des Unterrichts in inhaltlicher und in methodischer Hinsicht,
-- - die Gestaltung des Erweiterungsbereichs und für schulautonome Lehrplanbestimmungen,
-- - die Planungen der schulpartnerschaftlichen Gremien,
-- - das standortbezogene Bildungsangebot,
-- - die Berücksichtigung der individuellen Interessen und persönlichen Lebensrealität der Schülerinnen und Schüler.
+- – die Konkretisierung des Erziehungsauftrags der Schule,
+- – die Planung und Steuerung des Unterrichts in inhaltlicher und in methodischer Hinsicht,
+- – die Gestaltung des Erweiterungsbereichs und für schulautonome Lehrplanbestimmungen,
+- – die Planungen der schulpartnerschaftlichen Gremien,
+- – das standortbezogene Bildungsangebot,
+- – die Berücksichtigung der individuellen Interessen und persönlichen Lebensrealität der Schülerinnen und Schüler.
 Der Lehrplan gliedert sich in das Allgemeine Bildungsziel, die Allgemeinen Didaktischen Grundsätze, den Teil Schul- und Unterrichtsplanung, die Stundentafeln und die Lehrpläne für die einzelnen Unterrichtsgegenstände.
 Das Allgemeine Bildungsziel definiert gemeinsam mit den Allgemeinen Didaktischen Grundsätzen und dem Teil Schul- und Unterrichtsplanung Verbindlichkeiten, Verantwortlichkeiten und Freiräume bei der Umsetzung des Lehrplans.
 Die Stundentafeln nennen Unterrichtsgegenstände und geben das Stundenausmaß der Unterrichtsgegenstände an, definieren die Freiräume für schulautonome Maßnahmen und sind maßgebend für den zeitlichen Umfang des Kernbereiches (in seiner jeweiligen Bedeutung; siehe dazu Z 2 des Dritten Teiles).
@@ -136,7 +137,7 @@ In den Lehrplänen der einzelnen Unterrichtsgegenstände wird die “Bildungs- u
 Die allgemein bildende höhere Schule hat die Aufgabe, den Schülerinnen und Schülern eine umfassende und vertiefte Allgemeinbildung zu vermitteln und sie zugleich zur Hochschulreife zu führen (§ 34 des Schulorganisationsgesetzes).
 Die allgemein bildende höhere Schule hat im Sinne des § 2 des Schulorganisationsgesetzes an der Heranbildung der jungen Menschen mitzuwirken, nämlich beim Erwerb von Wissen, bei der Entwicklung von Kompetenzen und bei der Vermittlung von Werten. Dabei ist die Bereitschaft zum selbstständigen Denken und zur kritischen Reflexion besonders zu fördern. Die Schülerinnen und Schüler sind in ihrem Entwicklungsprozess zu einer sozial orientierten und positiven Lebensgestaltung zu unterstützen.
 **3. Leitvorstellungen**
-Der Bildungs- und Erziehungsprozess erfolgt vor dem Hintergrund rascher gesellschaftlicher Veränderungen insbesondere in den Bereichen Kultur, Wissenschaft, Wirtschaft, Technik, Umwelt und Recht. Der europäische Integrationsprozess ist im Gange, die Internationalisierung der Wirtschaft schreitet voran, zunehmend stellen sich Fragen der interkulturellen Begegnung und Herausforderungen im Bereich Chancengleichheit und Gleichstellung der Geschlechter. In diesem Zusammenhang kommt der Auseinandersetzung mit der regionalen, österreichischen und europäischen Identität unter dem Aspekt der Weltoffenheit besondere Bedeutung zu. Akzeptanz, Respekt und gegenseitige Achtung sind wichtige Erziehungsziele insbesondere im Rahmen des interkulturellen Lernens und des Umgangs der Geschlechter miteinander. Wenn Schülerinnen und Schüler mit unterschiedlichen kulturellen Hintergründen - zB unterschiedlichen Muttersprachen - gemeinsam unterrichtet werden, ist neben der sicheren Verwendung der Unterrichtssprache der Begegnung der Kulturen im Alltagsleben besonderes Augenmerk zu widmen. Schulen sind im Zuge von “Gender Mainstreaming” und Gleichstellung der Geschlechter angehalten sich mit der Relevanz der Kategorie Geschlecht auf allen Ebenen des Lehrens und Lernens auseinanderzusetzen.
+Der Bildungs- und Erziehungsprozess erfolgt vor dem Hintergrund rascher gesellschaftlicher Veränderungen insbesondere in den Bereichen Kultur, Wissenschaft, Wirtschaft, Technik, Umwelt und Recht. Der europäische Integrationsprozess ist im Gange, die Internationalisierung der Wirtschaft schreitet voran, zunehmend stellen sich Fragen der interkulturellen Begegnung und Herausforderungen im Bereich Chancengleichheit und Gleichstellung der Geschlechter. In diesem Zusammenhang kommt der Auseinandersetzung mit der regionalen, österreichischen und europäischen Identität unter dem Aspekt der Weltoffenheit besondere Bedeutung zu. Akzeptanz, Respekt und gegenseitige Achtung sind wichtige Erziehungsziele insbesondere im Rahmen des interkulturellen Lernens und des Umgangs der Geschlechter miteinander. Wenn Schülerinnen und Schüler mit unterschiedlichen kulturellen Hintergründen – zB unterschiedlichen Muttersprachen – gemeinsam unterrichtet werden, ist neben der sicheren Verwendung der Unterrichtssprache der Begegnung der Kulturen im Alltagsleben besonderes Augenmerk zu widmen. Schulen sind im Zuge von “Gender Mainstreaming” und Gleichstellung der Geschlechter angehalten sich mit der Relevanz der Kategorie Geschlecht auf allen Ebenen des Lehrens und Lernens auseinanderzusetzen.
 Die Wahrnehmung von demokratischen Mitsprache- und Mitgestaltungsmöglichkeiten in den unterschiedlichen Lebens- und Gesellschaftsbereichen erfordert die Befähigung zur sach- und wertbezogenen Urteilsbildung und zur Übernahme sozialer Verantwortung. Zur Entwicklung dieser Fähigkeiten ist in hohem Maße Selbstsicherheit sowie selbstbestimmtes und selbst organisiertes Lernen und Handeln zu fördern.
 Die Schülerinnen und Schüler sollen eigene weltanschauliche Konzepte entwerfen und ihre eigenen Lebenspläne und eigenen Vorstellungen von beruflichen Möglichkeiten entwickeln. Die Schülerinnen und Schüler sind sowohl zum selbstständigen Handeln als auch zur Teilnahme am sozialen Geschehen anzuhalten. Im überschaubaren Rahmen der Schulgemeinschaft sollen Schülerinnen und Schüler Fähigkeiten erwerben, die später in Ausbildung und Beruf dringend gebraucht werden, etwa für die Bewältigung kommunikativer und kooperativer Aufgaben.
 Den Fragen und dem Verlangen nach einem sinnerfüllten Leben in einer menschenwürdigen Zukunft hat der Unterricht mit einer auf ausreichende Information und Wissen aufbauenden Auseinandersetzung mit ethischen und moralischen Werten und der religiösen Dimension des Lebens zu begegnen. Die jungen Menschen sind bei der Entwicklung zu eigenverantwortlichen Persönlichkeiten zu fördern und in der Herausforderung, in ihrem Dasein einen Sinn zu finden, zu stützen.
@@ -160,7 +161,7 @@ Bildung ist mehr als die Summe des Wissens, das in den einzelnen Unterrichtsgege
 In den Bildungsbereichen sind auch jene Zielsetzungen enthalten, die von folgenden Unterrichtsprinzipien vertreten werden:
 Gesundheitserziehung, Erziehung zur Gleichstellung von Frauen und Männern, Medienerziehung, Musische Erziehung, Politische Bildung, Interkulturelles Lernen, Sexualerziehung, Lese- und Sprecherziehung, Umwelterziehung, Verkehrserziehung, Wirtschaftserziehung, Erziehung zur Anwendung neuer Technologien, Vorbereitung auf die Arbeits- und Berufswelt.
 **Bildungsbereich Sprache und Kommunikation**
-Ausdrucks-, Denk-, Kommunikations- und Handlungsfähigkeit sind in hohem Maße von der Sprachkompetenz abhängig. In jedem Unterrichtsgegenstand sind die Schülerinnen und Schüler mit und über Sprache - zB auch in Form von Bildsprache - zu befähigen, ihre kognitiven, emotionalen, sozialen und kreativen Kapazitäten zu nutzen und zu erweitern. Die Auseinandersetzung mit unterschiedlichen Sozialisationsbedingungen ermöglicht die Einsicht, dass Weltsicht und Denkstrukturen in besonderer Weise sprachlich und kulturell geprägt sind.
+Ausdrucks-, Denk-, Kommunikations- und Handlungsfähigkeit sind in hohem Maße von der Sprachkompetenz abhängig. In jedem Unterrichtsgegenstand sind die Schülerinnen und Schüler mit und über Sprache – zB auch in Form von Bildsprache – zu befähigen, ihre kognitiven, emotionalen, sozialen und kreativen Kapazitäten zu nutzen und zu erweitern. Die Auseinandersetzung mit unterschiedlichen Sozialisationsbedingungen ermöglicht die Einsicht, dass Weltsicht und Denkstrukturen in besonderer Weise sprachlich und kulturell geprägt sind.
 Wenn die Begegnung mit anderen Kulturen und Generationen sowie die sprachliche und kulturelle Vielfalt in unserer eigenen Gesellschaft als bereichernd erfahren wird, ist auch ein Grundstein für Offenheit und gegenseitige Achtung gelegt.
 Ein kritischer Umgang mit und eine konstruktive Nutzung von Medien sind zu fördern.
 **Bildungsbereich Mensch und Gesellschaft**
@@ -184,10 +185,10 @@ Die Schülerinnen und Schüler sollen lernen, sich am Straßenverkehr sicher und
 **ZWEITER TEIL**
 **ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE**
 Der Lehrplan gibt Ziele vor. Im Sinne ihrer eigenständigen und verantwortlichen Unterrichts- und Erziehungsarbeit haben die Lehrerinnen und Lehrer
-- - die Auswahl der Unterrichtsinhalte und Unterrichtsverfahren zur Erreichung dieser Ziele vorzunehmen,
-- - im Unterricht Lernsituationen zu gestalten und Lernprozesse einzuleiten und zu unterstützen,
-- - vielfältige Zugänge zum Wissen zu eröffnen und auch selbst Informationen anzubieten,
-- - Gelegenheiten zu schaffen, Können zu entwickeln und anzuwenden sowie Erfahrungen und Eindrücke zu gewinnen.
+- – die Auswahl der Unterrichtsinhalte und Unterrichtsverfahren zur Erreichung dieser Ziele vorzunehmen,
+- – im Unterricht Lernsituationen zu gestalten und Lernprozesse einzuleiten und zu unterstützen,
+- – vielfältige Zugänge zum Wissen zu eröffnen und auch selbst Informationen anzubieten,
+- – Gelegenheiten zu schaffen, Können zu entwickeln und anzuwenden sowie Erfahrungen und Eindrücke zu gewinnen.
 Bei der Planung und Durchführung des Unterrichts sind insbesondere folgende Grundsätze zu beachten:
 **1. Anknüpfen an die Vorkenntnisse und Vorerfahrungen der Schülerinnen und Schüler**
 Der Unterricht hat an die Vorkenntnisse, Vorerfahrungen und an die Vorstellungswelt der Schülerinnen und Schüler anzuknüpfen. Kontinuierliche Kontakte mit vorgelagerten und weiterführenden Schulen sind zweckmäßig.
@@ -201,12 +202,12 @@ Sofern für diese Schülergruppe ein der Behinderung entsprechender Lehrplan der
 **4. Förderung durch Differenzierung und Individualisierung**
 Die Schülerinnen und Schüler haben vielfältige und unterschiedliche Fähigkeiten, die je nach deren Entwicklungsstand sowie nach Themenstellung und Herangehensweise im Unterricht in unterschiedlicher Weise zum Ausdruck kommen. Aufgabe der Schule ist es, die Schülerinnen und Schüler zur bestmöglichen Entfaltung ihrer individuellen Leistungspotenziale zu führen. Leistungsfähigkeit und besondere Begabungen sind dabei kontinuierlich zu fördern.
 Für den Unterricht ergeben sich daraus folgende mögliche Aufgabenstellungen bzw. pädagogisch-didaktische Konsequenzen:
-- - Erstellung von differenzierten Lernangeboten, die individuelle Zugänge und auch immer wieder neue Einstiege und Anreize bieten,
-- - Eingehen auf die individuell notwendige Arbeitszeit, auf unterschiedliche Lerntypen, Vorkenntnisse, Vorerfahrungen und kulturelles Umfeld,
-- - Berücksichtigung des unterschiedlichen Betreuungsbedarfs,
-- - Bewusstmachen der Stärken und Schwächen im persönlichen Begabungsprofil der Schülerinnen und Schüler, wobei bevorzugt an die Stärken anzuknüpfen ist,
-- - Entwicklung von Rückmeldeverfahren, ob die Schülerinnen und Schüler tatsächlich ihr individuelles Leistungspotenzial optimal entfalten,
-- - Herstellung eines individuell förderlichen Lernklimas und Vermeidung von Demotivation.
+- – Erstellung von differenzierten Lernangeboten, die individuelle Zugänge und auch immer wieder neue Einstiege und Anreize bieten,
+- – Eingehen auf die individuell notwendige Arbeitszeit, auf unterschiedliche Lerntypen, Vorkenntnisse, Vorerfahrungen und kulturelles Umfeld,
+- – Berücksichtigung des unterschiedlichen Betreuungsbedarfs,
+- – Bewusstmachen der Stärken und Schwächen im persönlichen Begabungsprofil der Schülerinnen und Schüler, wobei bevorzugt an die Stärken anzuknüpfen ist,
+- – Entwicklung von Rückmeldeverfahren, ob die Schülerinnen und Schüler tatsächlich ihr individuelles Leistungspotenzial optimal entfalten,
+- – Herstellung eines individuell förderlichen Lernklimas und Vermeidung von Demotivation.
 Die methodisch-didaktische Gestaltung soll die Berücksichtigung der jeweils aktuellen Bedürfnisse der Schülerinnen und Schüler gestatten. Unterrichtsformen, durch die sich Differenzierung und Individualisierung verwirklichen lassen, reichen von Einzelarbeit über Partnerarbeit bis zu den zahlreichen Möglichkeiten der Gruppenarbeit. Dazu gehören auch Phasen des offenen Lernens und Wahlmöglichkeiten für die Schülerinnen und Schüler.
 **5. Förderunterricht**
 Förderunterricht stellt eine der grundlegenden Maßnahmen im Sinne des § 19 Abs. 4 des Schulunterrichtsgesetzes (“Frühwarnsystem”) dar, welche der Zielsetzung folgt, Schülerinnen und Schüler, die von einem Leistungsabfall betroffen oder bedroht sind, vor Schulversagen zu bewahren. Darüber hinaus stellt der Förderunterricht für Schülerinnen und Schüler, die beim Übertritt in die allgemein bildende höhere Schule oder in der Anfangsstufe des betreffenden Pflichtgegenstandes auf Schwierigkeiten stoßen, ein zusätzliches Lernangebot dar.
@@ -214,7 +215,7 @@ Der Förderunterricht konzentriert sich auf die Wiederholung und Einübung des v
 Ein Förderunterricht kann im Rahmen der der Schule zur Verfügung stehenden Lehrerwochenstunden in allen Pflichtgegenständen angeboten werden.
 Der Förderunterricht kann in allen Schulstufen als Klassen-, Mehrklassen- oder Mehranstaltenkurs geführt werden und ist einem bestimmten Pflichtgegenstand zuzuordnen. Er kann in allen Pflichtgegenständen in Kursform, geblockt oder in den Unterricht des jeweiligen Pflichtgegenstandes integriert durchgeführt werden. Für Förderunterricht dürfen in jeder Klasse pro Schuljahr insgesamt 72 Unterrichtsstunden und für jede Schülerin und jeden Schüler 48 Unterrichtsstunden vorgesehen werden.
 **6. Stärken von Selbsttätigkeit und Eigenverantwortung**
-Auch durch bloße Übernahme von Erfahrungen anderer können das Wissen, Können und Erleben erweitert werden. Im Unterricht ist durch das Schaffen einer entsprechenden Lernatmosphäre - nicht zuletzt auf Grund der wachsenden Bedeutung dynamischer Fähigkeiten - die selbsttätige und selbstständige Form des Lernens besonders zu fördern. Dafür bieten sich auch projektartige und offene Lernformen an.
+Auch durch bloße Übernahme von Erfahrungen anderer können das Wissen, Können und Erleben erweitert werden. Im Unterricht ist durch das Schaffen einer entsprechenden Lernatmosphäre – nicht zuletzt auf Grund der wachsenden Bedeutung dynamischer Fähigkeiten – die selbsttätige und selbstständige Form des Lernens besonders zu fördern. Dafür bieten sich auch projektartige und offene Lernformen an.
 Die Schülerinnen und Schüler sind ihrem Alter entsprechend zu kritischem und eigenverantwortlichem Denken zu führen. Es sind Impulse zu setzen, die die Entwicklung eigener Wert- und Normvorstellungen bei den Schülerinnen und Schülern anregen und fördern.
 Den Schülerinnen und Schülern ist Lernen als Prozess verständlich zu machen. Sie sollen die an sie gestellten Anforderungen kennen, sich selbst einschätzen lernen und darin auch Motivation für ihre Arbeit finden.
 Die Vermittlung von Lerntechniken ist eine unabdingbare Voraussetzung für selbsttätiges Erarbeiten von Kenntnissen und Fertigkeiten, dient aber auch dem Zweck, eine Basis für den lebensbegleitenden selbstständigen Bildungserwerb zu legen. Bei der Gestaltung des Unterrichts ist darauf zu achten, dass für die Präsentation individuellen Wissens Möglichkeiten geboten werden.
@@ -230,7 +231,7 @@ Die Erstellung eigenständiger Arbeiten mit Mitteln der Informationstechnologie 
 Koedukation beschränkt sich nicht auf gleichzeitiges Unterrichten von Schülerinnen und Schülern. Vielmehr ist eine bewusste Auseinandersetzung mit geschlechtsspezifischen Bildern und Vorurteilen zu führen. Es ist wesentlich, die Lerninhalte und Unterrichtsmethoden so auszuwählen, dass sie beide Geschlechter gleichermaßen ansprechen und den Unterricht so zu gestalten, dass er sozialisationsbedingt unterschiedlichen Vorerfahrungen entgegenzusteuern in der Lage ist. Lehrerinnen und Lehrer sind angehalten, ein (Lern)Klima der gegenseitigen Achtung zu schaffen, eigene Erwartungshaltungen und Umgangsformen gegenüber Mädchen und Burschen zu reflektieren, sowie sich ein Grundwissen über geschlechtsspezifische Sozialisationsprozesse im Jugendalter anzueignen.
 Unterricht in geschlechtshomogenen Gruppen kann zu einer Erweiterung des Verhaltens- und Interessensspektrums von Mädchen und Burschen beitragen. Daher kann es im Zusammenhang mit speziellen Themen oder Situationen sinnvoll sein, unter Beachtung der im § 8a des Schulorganisationsgesetzes sowie der auf Grund dieser Bestimmung ergangenen Verordnung festgelegten Voraussetzungen den Unterricht nach Geschlechtern getrennt durchzuführen.
 **9. Sicherung des Unterrichtsertrages und Rückmeldungen; Leistungsbeurteilung**
-Für die Sicherstellung des Unterrichtsertrages sind im Unterricht ausreichende und gezielte Wiederholungen und Übungen vorzusehen, sodass eine außerschulische Lernunterstützung nicht nötig ist. Zur Festigung des Gelernten ist beizutragen, indem Zusammenhänge zwischen neu Gelerntem und bereits Bekanntem hergestellt werden und indem - soweit möglich - Neues in bekannte Systeme und Strukturen eingeordnet wird.
+Für die Sicherstellung des Unterrichtsertrages sind im Unterricht ausreichende und gezielte Wiederholungen und Übungen vorzusehen, sodass eine außerschulische Lernunterstützung nicht nötig ist. Zur Festigung des Gelernten ist beizutragen, indem Zusammenhänge zwischen neu Gelerntem und bereits Bekanntem hergestellt werden und indem – soweit möglich – Neues in bekannte Systeme und Strukturen eingeordnet wird.
 Hausübungen sollen durch besondere Intentionen, wie zB Sammeln von Materialien und Informationen, Erkundungen, zusätzliche Übung und Festigung die Unterrichtsarbeit ergänzen. Dabei ist auf die Belastbarkeit der Schülerinnen und Schüler zu achten (siehe auch § 17 Abs. 2 des Schulunterrichtsgesetzes).
 Eine detaillierte Rückmeldung über die erreichte Leistung ist wichtig und soll auch bei der Leistungsbeurteilung im Vordergrund stehen. Klar definierte und bekannt gemachte Bewertungskriterien sollen Anleitung zur Selbsteinschätzung sein und Motivation, Ausdauer und Selbstvertrauen der Schülerinnen und Schüler positiv beeinflussen.
 Für die Bestimmung des Wesentlichen für die Leistungsbeurteilung sind bei den Lehrstoffangaben jedes Faches auch die jeweiligen Beiträge zu den Bildungsbereichen, zu den Aufgabenbereichen der Schule und zu den Leitvorstellungen zu beachten.
@@ -241,13 +242,13 @@ Besonders in der Oberstufe sind produktorientierte Arbeitsformen mit schriftlich
 **SCHUL- UND UNTERRICHTSPLANUNG**
 Für die Qualität des Unterrichts ist wesentlich, dass standortspezifische Faktoren wie die regionalen Bedingungen und Bedürfnisse, spezielle Fähigkeiten von Lehrerinnen und Lehrern, Schülerinnen und Schülern oder besondere Formen der Ausstattung konstruktiv in die Unterrichtsarbeit eingebracht werden. Die Konkretisierung und Realisierung der Vorgaben des Lehrplans hat gemäß § 17 des Schulunterrichtsgesetzes nach Maßgabe der nachfolgenden Bestimmungen standortbezogen zu erfolgen.
 Planungsvorgänge beziehen sich insbesondere auf:
-- - Konkretisierung der Kernbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
-- - Gestaltung der Erweiterungsbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
-- - fächerverbindende und fächerübergreifende Maßnahmen,
-- - Abstimmung der Leistungsfeststellungen auf die Unterrichtsarbeit durch die Lehrerin bzw- den Lehrer als Grundlage für die Beurteilung der Schülerleistungen,
-- - Ergänzung des Unterrichts durch Schulveranstaltungen,
-- - Gestaltung des Angebots an Wahlpflichtgegenständen, Freigegenständen und unverbindlichen Übungen,
-- - schulautonome Lehrplanbestimmungen.
+- – Konkretisierung der Kernbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
+- – Gestaltung der Erweiterungsbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
+- – fächerverbindende und fächerübergreifende Maßnahmen,
+- – Abstimmung der Leistungsfeststellungen auf die Unterrichtsarbeit durch die Lehrerin bzw- den Lehrer als Grundlage für die Beurteilung der Schülerleistungen,
+- – Ergänzung des Unterrichts durch Schulveranstaltungen,
+- – Gestaltung des Angebots an Wahlpflichtgegenständen, Freigegenständen und unverbindlichen Übungen,
+- – schulautonome Lehrplanbestimmungen.
 Aspekte des Lehrens und Lernens wie Unterrichtsgestaltung, Erziehungsstil und individuelle Förderung sowie Rückmeldungen über das Unterrichts- und Schulgeschehen sind wichtige Bereiche von Qualität in der Schule. Schulqualität umfasst weiters Elemente wie Schulklima, Schulmanagement, Außenbeziehungen und Professionalität sowie Personalentwicklung. Die Entwicklung von Schulqualität wird auch durch geeignete Maßnahmen der Selbstevaluation gefördert.
 **1. Unterrichtsplanung der Lehrerinnen und Lehrer**
 Die Lehrerinnen und Lehrer haben ihre Unterrichts- und Erziehungsarbeit in verantwortungsbewusster und eigenständiger Weise auf der Grundlage des Lehrplans und schulautonomer Lehrplanbestimmungen zu planen. Auf die Rechte der Schülerinnen und Schüler auf Beteiligung bei der Gestaltung des Unterrichts ist Bedacht zu nehmen (siehe § 17 und § 57a des Schulunterrichtsgesetzes).
@@ -257,7 +258,7 @@ Die Vorgaben (Lehrziele, Themenbereiche usw.) im Abschnitt “Lehrstoff” der e
 Die Unterrichtsplanung umfasst die zeitliche Verteilung sowie die Gewichtung der Ziele und Inhalte. Sie bezieht sich auch auf die Methoden, die zur Bearbeitung der Inhalte und zur Erreichung der Ziele angewendet werden sowie auf die Lehrmittel und Medien, die eingesetzt werden. Die Planung erfolgt in mehreren Schritten, als Jahresplanung sowie als ergänzende mittel- und kurzfristige Planung während des Schuljahres.
 **2. Kern- und Erweiterungsbereich**
 Kern- und Erweiterungsbereich (5. bis 8. Schulstufe)
-Der Lehrplan unterscheidet in den Pflichtgegenständen und verbindlichen Übungen zwischen einem Kern- und einem Erweiterungsbereich. Für den Kernbereich sind zwei Drittel der in der subsidiären Stundentafel (siehe Z 2 im Vierten Teil - Stundentafeln) angegebenen Wochenstundenanzahlen vorzusehen. Neben dieser zeitlichen Begrenzung ist der Kernbereich auch inhaltlich definiert.
+Der Lehrplan unterscheidet in den Pflichtgegenständen und verbindlichen Übungen zwischen einem Kern- und einem Erweiterungsbereich. Für den Kernbereich sind zwei Drittel der in der subsidiären Stundentafel (siehe Z 2 im Vierten Teil – Stundentafeln) angegebenen Wochenstundenanzahlen vorzusehen. Neben dieser zeitlichen Begrenzung ist der Kernbereich auch inhaltlich definiert.
 Das Allgemeine Bildungsziel und die Allgemeinen Didaktischen Grundsätze sowie die Bildungs- und Lehraufgaben und die didaktischen Grundsätze der einzelnen Pflichtgegenstände und verbindlichen Übungen gelten für Kern- und Erweiterungsbereich. Der Abschnitt “Lehrstoff” legt zur Gewährleistung der Vergleichbarkeit und Durchlässigkeit den verbindlichen Kernbereich fest. Die Umsetzung der knapp und abstrakt formulierten Kernanliegen ist verbindliche Aufgabe der jeweiligen Lehrerinnen und Lehrer. Die zeitliche Gewichtung sowie die konkrete Umsetzung obliegen den jeweiligen Lehrerinnen und Lehrern.
 Der Erweiterungsbereich ist standortbezogen durch die jeweilige Lehrerin bzw. den jeweiligen Lehrer allein oder fachübergreifend im Team zu planen, allenfalls nach Maßgabe schulautonomer Lehrplanbestimmungen.
 Bei der Gestaltung des Erweiterungsbereiches sind insbesondere folgende Gesichtspunkte zu berücksichtigen:
@@ -270,53 +271,53 @@ Der Lehrplan eröffnet besonders gekennzeichnete Freiräume, für deren Nutzung 
 Soweit schulautonom Unterrichtsgegenstände eingeführt werden, die in diesem Lehrplan nicht enthalten sind, müssen die schulautonomen Lehrplanbestimmungen neben Lehrstoffumschreibungen auch Bildungs- und Lehraufgaben und didaktische Grundsätze enthalten.
 Wird schulautonom das Stundenausmaß für einen bestehenden Unterrichtsgegenstand im Vergleich zur subsidiären Stundentafel erhöht, sind jedenfalls die Lehrstoffe und gegebenenfalls die Bildungs- und Lehraufgabe sowie die Didaktischen Grundsätze entsprechend zu ergänzen.
 Bei der Festlegung schulautonomer Lehrplanbestimmungen ist auf Folgendes zu achten:
-- - Abstimmung der inhaltlichen Angebote und der angestrebten Kompetenzen mit den Aufgaben des allgemein bildenden Schulwesens und insbesondere mit dem Bildungsziel der allgemein bildenden höheren Schule
-- - Sicherstellung eines breit gefächerten Bildungsangebots, das die Vielfalt der Begabungen und Interessen berücksichtigt
-- - Vermeidung einer frühzeitigen Spezialisierung oder einer einengenden Ausrichtung auf bestimmte Schul- und Berufslaufbahnen
-- - Erhaltung der Berechtigungen und Übertrittsmöglichkeiten
-- - Vermeidung der Vorwegnahme von Bildungsinhalten anderer Schularten in wesentlichen Bereichen
-- - Einhaltung der Verfahrensbestimmungen (siehe § 64 des Schulunterrichtsgesetzes).
+- – Abstimmung der inhaltlichen Angebote und der angestrebten Kompetenzen mit den Aufgaben des allgemein bildenden Schulwesens und insbesondere mit dem Bildungsziel der allgemein bildenden höheren Schule
+- – Sicherstellung eines breit gefächerten Bildungsangebots, das die Vielfalt der Begabungen und Interessen berücksichtigt
+- – Vermeidung einer frühzeitigen Spezialisierung oder einer einengenden Ausrichtung auf bestimmte Schul- und Berufslaufbahnen
+- – Erhaltung der Berechtigungen und Übertrittsmöglichkeiten
+- – Vermeidung der Vorwegnahme von Bildungsinhalten anderer Schularten in wesentlichen Bereichen
+- – Einhaltung der Verfahrensbestimmungen (siehe § 64 des Schulunterrichtsgesetzes).
 Für die Unterstufe (5. bis 8. Schulstufe) gelten weiters folgende Bestimmungen:
 Im Rahmen schulautonomer Lehrplanbestimmungen können in der 5. bis 8. Schulstufe zB folgende, aber auch andere Schwerpunkte gesetzt werden:
-- - Fremdsprachenschwerpunkt
-- - künstlerisch-kreativer Schwerpunkt
-- - naturkundlich-technischer Schwerpunkt
-- - ökologischer Schwerpunkt
-- - Informatikschwerpunkt
-- - gesellschafts- und wirtschaftskundlicher Schwerpunkt
-- - interkultureller Schwerpunkt
-- - bewegungsorientierter Schwerpunkt
-- - Schwerpunkt zur Gesundheit und Ernährung.
-Wenn Unterrichtsgegenstände mit fächerübergreifendem Charakter geschaffen werden, kann es - um Stoffwiederholungen zu vermeiden - erforderlich sein, Teile aus den Kernbereichen bestehender Unterrichtsgegenstände in diese Unterrichtsgegenstände zu verlagern. In den schulautonomen Lehrplanbestimmungen sind diese Verlagerungen auszuweisen.
+- – Fremdsprachenschwerpunkt
+- – künstlerisch-kreativer Schwerpunkt
+- – naturkundlich-technischer Schwerpunkt
+- – ökologischer Schwerpunkt
+- – Informatikschwerpunkt
+- – gesellschafts- und wirtschaftskundlicher Schwerpunkt
+- – interkultureller Schwerpunkt
+- – bewegungsorientierter Schwerpunkt
+- – Schwerpunkt zur Gesundheit und Ernährung.
+Wenn Unterrichtsgegenstände mit fächerübergreifendem Charakter geschaffen werden, kann es – um Stoffwiederholungen zu vermeiden – erforderlich sein, Teile aus den Kernbereichen bestehender Unterrichtsgegenstände in diese Unterrichtsgegenstände zu verlagern. In den schulautonomen Lehrplanbestimmungen sind diese Verlagerungen auszuweisen.
 Wenn durch schulautonome Lehrplanbestimmungen die Stundenanzahl eines Pflichtgegenstandes bzw. einer verbindlichen Übung reduziert wird, geht dies zu Lasten des Zeitbudgets für den Erweiterungsbereich. Eine Verlagerung von Teilen des Kernbereiches in andere oder neue Pflichtgegenstände oder in eine andere Schulstufe desselben Unterrichtsgegenstandes ist möglich, im Falle einer zeitlichen Reduktion von mehr als einem Drittel verpflichtend.
 In der Oberstufe (ab der 9. Schulstufe) umfasst das über den jeweiligen Kernbereich hinausgehende Wochenstundenkontingent einen
-- - schülerautonomen Bereich (Wahlpflichtgegenstände) und einen
-- - schulautonomen Bereich (für zusätzliche schulspezifische und regionale Schwerpunktsetzung mit mindestens 8 Wochenstunden, beziehungsweise für die Ausweitung des Kernbereiches).
+- – schülerautonomen Bereich (Wahlpflichtgegenstände) und einen
+- – schulautonomen Bereich (für zusätzliche schulspezifische und regionale Schwerpunktsetzung mit mindestens 8 Wochenstunden, beziehungsweise für die Ausweitung des Kernbereiches).
 Im Bereich der Wahlpflichtgegenstände (schülerautonomer Bereich) können durch schulautonome Lehrplanbestimmungen über die in der subsidiären Stundentafel (Vierter Teil) vorgesehenen Wahlpflichtgegenstände hinaus zusätzliche Wahlpflichtgegenstände (einschließlich Bildungs- und Lehraufgabe, Lehrstoff und didaktische Grundsätze) festgelegt werden bzw. kann das Stundenausmaß der Wahlpflichtgegenstände gegenüber dem in der subsidiären Stundentafel vorgesehenen Stundenausmaß erhöht bzw. vermindert werden. Dabei ist sicher zu stellen, dass die Wahl von Wahlpflichtgegenständen beginnend mit der 6. Klasse nur für zwei oder drei Schulstufen (6. und 7. Klasse, 6. und 8. Klasse oder 6. bis 8. Klasse) zulässig ist.
 Im schulautonomen Bereich können neben einer Erweiterung des Kernbereiches folgende, die jeweilige Form ergänzende Schwerpunkte (zusätzliche Schwerpunkte im Ausmaß von jeweils mindestens acht Wochenstunden) gesetzt werden:
-- - Fremdsprachen
-- - Mathematik, Naturwissenschaften
-- - humanistischer Schwerpunkt
-- - Informations- und Kommunikationstechnologie
-- - Ökologie
-- - Wirtschaft
-- - Musisch-kreativer Schwerpunkt
-- - Sport.
+- – Fremdsprachen
+- – Mathematik, Naturwissenschaften
+- – humanistischer Schwerpunkt
+- – Informations- und Kommunikationstechnologie
+- – Ökologie
+- – Wirtschaft
+- – Musisch-kreativer Schwerpunkt
+- – Sport.
 Im Zusammenhang mit einer Schwerpunktsetzung haben die schulautonomen Lehrplanbestimmungen jedenfalls nachvollziehbar festzulegen, welche Lehrstoffbereiche dieser schulautonomen Lehrpläne über die im Sechsten Teil (Lehrpläne der einzelnen Unterrichtsgegenstände) festgelegten Inhalte hinausgehen.
 **4. Leistungsfeststellung**
 Die Lehrerinnen und Lehrer haben ihr Gesamtkonzept der Rückmeldung und Leistungsfeststellung den Schülerinnen und Schülern sowie den Erziehungsberechtigten zu Beginn jedes Unterrichtsjahres in geeigneter Weise bekannt zu geben.
 In jenen Unterrichtsgegenständen, für welche im Sechsten Teil Schularbeiten vorgesehen sind und keine näheren Festlegungen über Zahl und Dauer getroffen werden, beträgt der Zeitrahmen für deren Durchführung pro Schuljahr:
-- - In der 1. bis 4. Klasse insgesamt vier bis fünf Unterrichtseinheiten und die Anzahl der Schularbeiten vier bis sechs. Im ersten Lernjahr einer Fremdsprache stehen für drei bis vier Schularbeiten drei bis vier Unterrichtseinheiten zur Verfügung.
-- - In der 5. bis 7. Klasse in allen Sprachen insgesamt drei bis sechs Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis vier; in Mathematik insgesamt vier bis acht Unterrichtseinheiten und die Anzahl der Schularbeiten drei bis fünf.
-- - In der 7. Klasse in Darstellender Geometrie insgesamt vier bis sechs Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei; in Physik bzw. Biologie und Umweltkunde insgesamt je drei bis vier Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei.
-- - In der 5. bis 7. Klasse gilt für alle genannten Gegenstände:
+- – In der 1. bis 4. Klasse insgesamt vier bis fünf Unterrichtseinheiten und die Anzahl der Schularbeiten vier bis sechs. Im ersten Lernjahr einer Fremdsprache stehen für drei bis vier Schularbeiten drei bis vier Unterrichtseinheiten zur Verfügung.
+- – In der 5. bis 7. Klasse in allen Sprachen insgesamt drei bis sechs Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis vier; in Mathematik insgesamt vier bis acht Unterrichtseinheiten und die Anzahl der Schularbeiten drei bis fünf.
+- – In der 7. Klasse in Darstellender Geometrie insgesamt vier bis sechs Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei; in Physik bzw. Biologie und Umweltkunde insgesamt je drei bis vier Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei.
+- – In der 5. bis 7. Klasse gilt für alle genannten Gegenstände:
 mindestens eine Schularbeit je Semester; maximales Ausmaß je Schularbeit zwei Unterrichtseinheiten, minimales Ausmaß eine Unterrichtseinheit; in der 7. Klasse zumindest eine zweistündige Schularbeit.
-- - In der 8. Klasse insgesamt fünf bis sieben Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei, davon mindestens eine je Semester und mindestens eine dreistündige Schularbeit.
-Die Festlegung der Anzahl der Schularbeiten erfolgt - vorbehaltlich einer Regelung durch schulautonome Lehrplanbestimmungen - durch die jeweilige Lehrerin oder den jeweiligen Lehrer.
+- – In der 8. Klasse insgesamt fünf bis sieben Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei, davon mindestens eine je Semester und eine mindestens dreistündige Schularbeit.
+Die Festlegung der Anzahl der Schularbeiten erfolgt – vorbehaltlich einer Regelung durch schulautonome Lehrplanbestimmungen – durch die jeweilige Lehrerin oder den jeweiligen Lehrer.
 **5. Fächerverbindender und fächerübergreifender Unterricht**
 Die Tradition des Fachunterrichts trägt der Notwendigkeit zu systematischer Spezialisierung Rechnung. Gleichzeitig sind der Schule aber Aufgaben gestellt, die sich nicht einem einzigen Unterrichtsgegenstand zuordnen lassen, sondern nur im Zusammenwirken mehrerer Unterrichtsgegenstände zu bewältigen sind. Dieses Zusammenwirken erfolgt durch fächerverbindenden und fächerübergreifenden Unterricht. Dabei erfolgt eine Bündelung von allgemeinen und fachspezifischen Zielen unter einem speziellen Blickwinkel, wodurch es den Schülerinnen und Schülern eher ermöglicht wird, sich Wissen in größeren Zusammenhängen (siehe den Ersten Teil “Allgemeines Bildungsziel”) selbstständig anzueignen. Anregungen bzw. Aufträge für fächerverbindenden und fächerübergreifenden Unterricht ergeben sich sowohl aus den Allgemeinen Bestimmungen als auch aus den Lehrplänen der einzelnen Unterrichtsgegenstände.
 Im fächerverbindenden Unterricht haben Lehrerinnen und Lehrer im Rahmen ihres Fachunterrichts mögliche, die Fächergrenzen überschreitende Sinnzusammenhänge herzustellen. Die Organisation des nach Fächern getrennten Unterrichts bleibt hier bestehen.
-Bei fächerübergreifender Unterrichtsgestaltung steht ein komplexes, meist lebens- oder gesellschaftsrelevantes Thema oder Vorhaben im Mittelpunkt. Die einzelnen Unterrichtsgegenstände haben im integrativen Zusammenwirken - zB im Sinne des Projektunterrichts - ihren themenspezifischen Beitrag zu leisten. Dies bedingt eine aufgabenbezogene besondere Organisation des Fachunterrichts und des Stundenplans. Die Organisation kann über längere Zeiträume sowie klassen- und schulstufenübergreifend erfolgen.
+Bei fächerübergreifender Unterrichtsgestaltung steht ein komplexes, meist lebens- oder gesellschaftsrelevantes Thema oder Vorhaben im Mittelpunkt. Die einzelnen Unterrichtsgegenstände haben im integrativen Zusammenwirken – zB im Sinne des Projektunterrichts – ihren themenspezifischen Beitrag zu leisten. Dies bedingt eine aufgabenbezogene besondere Organisation des Fachunterrichts und des Stundenplans. Die Organisation kann über längere Zeiträume sowie klassen- und schulstufenübergreifend erfolgen.
 **6. Gestaltung der Nahtstellen**
 Der pädagogischen Gestaltung von Schulein- und Schulaustrittsphasen kommt besondere Bedeutung zu. Erste Erfahrungen beeinflussen die Entstehung von Einstellungen oft sehr nachhaltig, in Abschluss- und Austrittsphasen ist eine Vorbereitung auf zukünftige Arbeits- und Organisationsformen erforderlich.
 Um Voraussetzungen für einen möglichst erfolgreichen Übergang zu schaffen, haben die Lehrerinnen und Lehrer mit den Erziehungsberechtigten bzw. den volljährigen Schülerinnen und Schülern zusammen zu arbeiten (§ 2 und § 62 des Schulunterrichtsgesetzes).
@@ -329,11 +330,11 @@ Die Schule ist in ein soziales Umfeld eingebettet, zB in die Nachbarschaft, den 
 **8. Betreuungsplan für ganztägige Schulformen**
 Der Betreuungsteil an ganztägigen Schulformen umfasst die Bereiche gegenstandsbezogene Lernzeit, individuelle Lernzeit sowie Freizeit (einschließlich Verpflegung).
 Die Schülerinnen und Schüler sollen
-- - durch gezielte individuelle Förderung, durch partnerschaftliche Lernformen sowie durch die Vermittlung von Lerntechniken in ihrer Lernbereitschaft und Lernmotivation gefördert werden,
-- - mehr Gelegenheit für soziales Lernen erhalten und die Kontakte untereinander intensivieren können - über die Zugehörigkeit zu Gesellschaftsschichten, Religionen, Kulturen u.ä. hinweg,
-- - zusätzliche Möglichkeiten zur Entfaltung ihrer Kreativität erhalten,
-- - ohne Leistungs- und Konkurrenzdruck zu einem sinnvollen Freizeitverhalten (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien) geführt werden,
-- - ihre elementaren Bedürfnisse nach Bewegung, Sich-zurückziehen-Können und Erholung erfüllen können. Dies setzt allerdings ein Mindestmaß an Raum und Ausstattung voraus. Wo die Möglichkeit besteht, sollte auch für Aufenthalt im Freien gesorgt werden.
+- – durch gezielte individuelle Förderung, durch partnerschaftliche Lernformen sowie durch die Vermittlung von Lerntechniken in ihrer Lernbereitschaft und Lernmotivation gefördert werden,
+- – mehr Gelegenheit für soziales Lernen erhalten und die Kontakte untereinander intensivieren können – über die Zugehörigkeit zu Gesellschaftsschichten, Religionen, Kulturen u.ä. hinweg,
+- – zusätzliche Möglichkeiten zur Entfaltung ihrer Kreativität erhalten,
+- – ohne Leistungs- und Konkurrenzdruck zu einem sinnvollen Freizeitverhalten (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien) geführt werden,
+- – ihre elementaren Bedürfnisse nach Bewegung, Sich-zurückziehen-Können und Erholung erfüllen können. Dies setzt allerdings ein Mindestmaß an Raum und Ausstattung voraus. Wo die Möglichkeit besteht, sollte auch für Aufenthalt im Freien gesorgt werden.
 Zur Verwirklichung dieser Ziele sind folgende Grundsätze zu beachten:
 Die individuelle Betreuung wird am besten durch innere Differenzierung und häufiges Arbeiten in kleinen Gruppen erreicht, vor allem dann, wenn die Gruppe aus Schülerinnen und Schülern verschiedener Klassen besteht. Auf die unterschiedlichen Interessen und Fähigkeiten der Schülerinnen und Schüler ist so einzugehen, dass sowohl Lernschwache als auch überdurchschnittlich Lernbefähigte möglichst wirkungsvoll gefördert werden. Die biologische Leistungskurve ist bei der Abfolge der Lern- und Freizeiteinheiten zu berücksichtigen.
 Der Zusammenarbeit der für den Betreuungsteil Zuständigen mit den Erziehungsberechtigten und den Lehrerinnen und Lehrern des Unterrichtsteiles kommt besondere Bedeutung zu.
@@ -365,7 +366,7 @@ Bei der Erstellung des Betreuungsplans ist die Abfolge von gegenstandsbezogener 
 | Physik | 5-9 | (III) |
 | Musikerziehung | 6-11 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40121493/image001.png | - | - | 3-6 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40145032/image001.png | - | - | 3-6 | IV |
 | Textiles Werken 4) |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
@@ -400,7 +401,7 @@ __________________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40121493/image001.png | 2 | 2 | - | - | 4 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 | 2 | - | - | 4 | IV |
 | Textiles Werken 2) |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
@@ -503,7 +504,7 @@ ________________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40121493/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30 | 32 | 120 |
@@ -564,7 +565,7 @@ _________________________
 | Physik | 5-9 | (III) |
 | Musikerziehung | 7-12 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40121493/image001.png | 7-14 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40145032/image001.png | 7-14 | IV |
 | Textiles Werken 4) |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
@@ -599,7 +600,7 @@ _____________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40121493/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
 | Gesamtwochenstundenzahl | 28 | 30 | 31 | 31 | 120 |
@@ -697,11 +698,11 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 | Physik | - | 3 | 2 | 2 | 7 | (III) |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40121493/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40121493/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40145032/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
-| /Dokumente/Bundesnormen/NOR40121493/image002.png |
+| /Dokumente/Bundesnormen/NOR40145032/image002.png |
 | bb) Wahlpflichtgegenstände 2) | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) 130 |
 _______________
@@ -728,7 +729,7 @@ _______________
 | Bildnerische Erziehung | mindestens 3 | (IVa) |
 | alternativ Musikerziehung oder Bildnerische Erziehung | mindestens 4 | (IVa) |
 | Bewegung und Sport | mindestens 8 5) | (IVa) |
-| Summe der Pflichtgegenstände - Kernbereich | 108 |
+| Summe der Pflichtgegenstände – Kernbereich | 108 |
 | autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-10 |
 | schulautonom 6) | höchstens 18 |
 | Summe autonomer Bereich | 22 |
@@ -759,11 +760,11 @@ ___________________
 | Darstellende Geometrie *) | - | - | 2/- | 2/- | 4/- | II |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40121493/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40121493/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40145032/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III 4) |
-| /Dokumente/Bundesnormen/NOR40121493/image003.png |
+| /Dokumente/Bundesnormen/NOR40145032/image003.png |
 | bb) Wahlpflichtgegenstände 2) | 8 | 8 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _________________________
@@ -793,7 +794,7 @@ _________________________
 | Bildnerische Erziehung | mindestens 3 | (IVa) |
 | alternativ Musikerziehung oder Bildnerische Erziehung | mindestens 4 | (IVa) |
 | Bewegung und Sport | mindestens 8 2) | (IVa) |
-| Summe der Pflichtgegenstände - Kernbereich | 109 |
+| Summe der Pflichtgegenstände – Kernbereich | 109 |
 | autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-10 |
 | schulautonom 3) | höchstens 17 |
 | Summe autonomer Bereich | 21 |
@@ -820,11 +821,11 @@ _________________________
 | Haushaltsökonomie und Ernährung (Theorie) *) | 2 | 2 | - | - | 4 | III |
 | Psychologie und Philosophie (einschließlich Praktikum) *) | - | 1 | 2 | 2 | 5 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40121493/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40121493/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40145032/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
-| /Dokumente/Bundesnormen/NOR40121493/image003.png |
+| /Dokumente/Bundesnormen/NOR40145032/image003.png |
 | bb) Wahlpflichtgegenstände 2) | 10 | 10 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _________________
@@ -965,7 +966,7 @@ Die unter den Buchstaben angeführten Themen können sowohl als Teilaspekte des 
 - 2. Religiöse Kindererziehung
   - a) Analyse von religiöser Jugendliteratur
   - b) Feste, Sitten und Bräuche als funktionale christliche Erziehungsmittel
-  - c) Ansprüche an die christliche Erziehung: Glaube - Befreiung oder Disziplinierung?
+  - c) Ansprüche an die christliche Erziehung: Glaube – Befreiung oder Disziplinierung?
 - 3. Christliche Erziehung als Dialog zwischen den Generationen
   - a) Was gibt eine Generation der nächsten als christliche Lebensformen mit?
   - b) Schlagworte christlicher Erziehung in verschiedenen kirchengeschichtlichen Epochen
@@ -1059,7 +1060,7 @@ Im Zusammenhang mit der Entstehung der wichtigsten Schriften des Alten Testament
 2. Klasse:
 Unter Heranziehung der neutestamentlichen Zeitgeschichte ist dem Schüler Jesus Christus, sein Leben und seine Wirksamkeit nach der Darstellung der Evangelien nahezubringen. Darauf aufbauend ist der Schüler mit der Geschichte der Urgemeinden in Jerusalem und Antiochia und damit mit der Persönlichkeit des Paulus sowie mit den Fragen des Juden- und Heidenchristentums bekannt zu machen.
 3. Klasse:
-Im Unterricht sind Bilder aus der Kirchengeschichte zu bieten, soweit sie in das Verständnis der heutigen christlichen Situation hineinführen: Die Kirche bis 313. - Östliches und westliches Christentum bis zur Trennung. - Die Entwicklung des Papsttums. - Kirchlicher Verfall und Reformversuche (Reformation. - Die Anglikanische Kirche. - Die Kirchenversammlung zu Trient). - Die kirchlichen Verhältnisse im 18. und 19. Jahrhundert. - Die Entstehung der altkatholischen Bewegung.
+Im Unterricht sind Bilder aus der Kirchengeschichte zu bieten, soweit sie in das Verständnis der heutigen christlichen Situation hineinführen: Die Kirche bis 313. – Östliches und westliches Christentum bis zur Trennung. – Die Entwicklung des Papsttums. – Kirchlicher Verfall und Reformversuche (Reformation. – Die Anglikanische Kirche. – Die Kirchenversammlung zu Trient). – Die kirchlichen Verhältnisse im 18. und 19. Jahrhundert. – Die Entstehung der altkatholischen Bewegung.
 4. Klasse:
 Die altkatholische Kirche: Von der gegenwärtig kirchlichen Situation ausgehend ist die Lehre und Verfassung der altkatholischen Kirche, ihr Verhältnis zur anglikanischen Kirchengemeinschaft und zu den Ostkirchen und ihre Stellung in der Ökumene zu behandeln.
 **Oberstufe**
@@ -1127,7 +1128,7 @@ Bibel im Urtext:
 Ergänzung und Vertiefung der bereits durchgenommenen Pentateuchstellen (2. Buch Mosis, Kap. 22, Vers 2—30; Kap. 23, Vers 1 — 17).
 Geschichte :
 Bis auf die Gegenwart mit besonderer Berücksichtigung der Geschichte der Juden in Österreich; Bibelkunde.
-Israel - Kunde (Geographie).
+Israel – Kunde (Geographie).
 Hebräische Grammatik und die lebendige hebräische Sprache je nach den Vorkenntnissen.
 8. Klasse:
 Bibel im Urtext:
@@ -1136,7 +1137,7 @@ Bibel im Urtext:
 Geschichte :
 Zusammenfassung der Lehren des Judentums.
 Der heutige Staat Israel.
-Israel - Kunde (Geographie).
+Israel – Kunde (Geographie).
 Hebräische Grammatik und die lebendige hebräische Sprache je nach den Vorkenntnissen. Neuhebräische Literatur.
 **e) ISLAMISCHER RELIGIONSUNTERRICHT**
 Siehe die Bekanntmachung BGBl. Nr. 421/1983.
@@ -1158,9 +1159,9 @@ Siehe die Bekanntmachung BGBl. II Nr. 241/2008.
 **Bildungs- und Lehraufgabe:**
 Der Deutschunterricht hat die Aufgabe, die Kommunikations- und Handlungsfähigkeit der Schülerinnen und Schüler durch Lernen mit und über Sprache zu fördern.
 Im Besonderen sollen die Schülerinnen und Schüler befähigt werden,
-- - mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen;
-- - Sachinformationen aufzunehmen, zu bearbeiten und zu vermitteln und sich mit Sachthemen auseinander zu setzen;
-- - Ausdrucksformen von Texten und Medien und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen.
+- – mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen;
+- – Sachinformationen aufzunehmen, zu bearbeiten und zu vermitteln und sich mit Sachthemen auseinander zu setzen;
+- – Ausdrucksformen von Texten und Medien und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen.
 Die Schülerinnen und Schüler sollen Einblicke in Struktur und Funktion von Sprache gewinnen. Der mündliche und schriftliche Sprachgebrauch soll frei von groben Verstößen gegen die Sprach- und Schreibrichtigkeit sein.
 Der Deutschunterricht muss mit den anderen Unterrichtsgegenständen verknüpft gesehen werden. Er soll die sprachlichen Mittel sichern und erweitern, damit die Schülerinnen und Schüler sich über Sachthemen, über Beziehungen und über Sprache angemessen verständigen können.
 Der Deutschunterricht muss Schülerinnen und Schüler, für die Deutsch Zweit-(Dritt- oder Viert)Sprache ist, im Anschluss an die Lern- und Lebenserfahrungen ihrer sprachlichen und kulturellen Sozialisation so fördern, dass damit eine grundlegende Voraussetzung für deren schulische und gesellschaftliche Integration geschaffen wird.
@@ -1186,10 +1187,10 @@ Hilfen zum verständlichen Sprechen sollen angeboten werden. Auf individuelle Sp
 Einfache Methoden der Beobachtung und Aufzeichnung sollen helfen das Gesprächsverhalten zu beschreiben und damit bewusst zu machen.
 Gelegenheiten zum Sprechhandeln, auch in realen Situationen, sind so oft wie möglich zu nützen.
 Schreiben im Deutschunterricht muss zu wachsender Sicherheit und zur Bereitschaft führen, unterschiedliche Schreibformen zu gebrauchen. Das betrifft
-- - das handlungsbezogene Schreiben, das je nach der Situation stärker auf das Thema, die Schreibabsicht oder die Erwartungen der Leserinnen und Leser ausgerichtet sein kann,
-- - das Schreiben als Hilfsmittel zum Lernen,
-- - das Schreiben als Ausdruck des eigenen Wahrnehmens, Fühlens und Denkens,
-- - das spielerische und das schöpferische Schreiben.
+- – das handlungsbezogene Schreiben, das je nach der Situation stärker auf das Thema, die Schreibabsicht oder die Erwartungen der Leserinnen und Leser ausgerichtet sein kann,
+- – das Schreiben als Hilfsmittel zum Lernen,
+- – das Schreiben als Ausdruck des eigenen Wahrnehmens, Fühlens und Denkens,
+- – das spielerische und das schöpferische Schreiben.
 Das Verfassen von Texten ist als mehrschichtiger Prozess zu sehen, der vom Schreibvorhaben bis zum fertigen Text reicht. Je nach der Schreibentwicklung und den Fähigkeiten der Schülerinnen und Schüler sind geeignete Methoden und technische Hilfsmittel (zB Computer) gezielt einzusetzen, um diesen Schreibprozess zu unterstützen. Durch die regelmäßige Beschäftigung mit eigenen und fremden schriftlichen Arbeiten sollen die Schülerinnen und Schüler lernen, Texte einzuschätzen, zu beurteilen und zu optimieren. Texte von Schülerinnen und Schülern sollen in geeigneter Weise zugänglich gemacht oder veröffentlicht werden.
 Die beim Verfassen von Texten auftretenden Mängel in der Beherrschung der Sprach- und Schreibrichtigkeit müssen zu individuellen, bei Bedarf zu gemeinsamen Schwerpunkten der Unterrichtsarbeit werden.
 Das Lesen und Verstehen von Texten, die schriftlich oder durch andere Medien vermittelt werden, soll einen Schwerpunkt des Deutschunterrichts bilden. Bei der Auswahl sind der Leistungsstand, insbesondere die Lesefertigkeit und -fähigkeit, und die Interessen und Konsumgewohnheiten der Schülerinnen und Schüler zu bedenken. Individualisierung und Differenzierung beim Angebot der Texte sind daher notwendig.
@@ -1217,19 +1218,19 @@ Der Spracherwerb ist dabei als Prozess zu verstehen, in dessen Verlauf die Schü
 Aussprache und Intonation sollen der deutschen Standardsprache möglichst nahe kommen. Neben der Lautsicherheit ist ein in Rhythmus, Melodieführung und Sprechtempo möglichst natürlicher Sprechton anzustreben. Auf den engen Zusammenhang mit dem Hörverstehen ist zu achten.
 **Lesen und Leseverstehen**
 Beim Zweitspracherwerb kommen dem Lesen folgende Aufgaben zu:
-- - Das laute Lesen soll die Entsprechung von Schriftsymbolen und den dazu gehörigen Lauten automatisieren, Aussprache, Intonation und Sprachrhythmus sowie die Lesefertigkeit festigen.
-- - Das stille Lesen soll der Sinnerfassung von Texten (mit unbekannten Elementen) und der Wortschatzerweiterung dienen.
+- – Das laute Lesen soll die Entsprechung von Schriftsymbolen und den dazu gehörigen Lauten automatisieren, Aussprache, Intonation und Sprachrhythmus sowie die Lesefertigkeit festigen.
+- – Das stille Lesen soll der Sinnerfassung von Texten (mit unbekannten Elementen) und der Wortschatzerweiterung dienen.
 Das selbstständige Lesen als Mittel zum eigenständigen Spracherwerb ist besonders zu fördern.
 **Schreiben**
 Das Schreiben hat im Unterricht Deutsch als Zweitsprache zunächst nur lernunterstützende Funktion. Es ist erst allmählich zu einer eigenständigen Fertigkeit zu entwickeln und muss zu wachsender Sicherheit führen und die Bereitschaft wecken, unterschiedliche Schreibformen reproduktiv und produktiv zu gebrauchen.
 **Rechtschreiben**
 Von Anfang an sollte danach getrachtet werden, dass der Prozess des Schreibens aktiv vollzogen wird, dh. er sollte vom Sensorischen zum Kognitiven und zum Motorischen führen (Hinschauen/Hören/Merken/Aufschreiben).
 Spezifische Schwierigkeiten beim Erwerb der deutschen Rechtschreibung ergeben sich vor allem aus Unterschieden zu den Muttersprachen der Schüler und Schülerinnen, besonders bei:
-- - Laut-Buchstaben-Entsprechungen,
-- - Abgrenzung von Wörtern,
-- - Wortzusammensetzungen,
-- - Groß- und Kleinschreibung,
-- - Satzzeichen.
+- – Laut-Buchstaben-Entsprechungen,
+- – Abgrenzung von Wörtern,
+- – Wortzusammensetzungen,
+- – Groß- und Kleinschreibung,
+- – Satzzeichen.
 Kontrastive Vergleiche (Muttersprache und Deutsch) können Problembereiche deutlich machen und Fehlschreibungen verhindern.
 Auf die unterschiedlichen Lernvoraussetzungen der Schülerinnen und Schüler und auf Schwierigkeiten, die sich aus den Unterschieden zu ihrer jeweiligen Muttersprache ergeben, ist durch geeignete Individualisierungsmaßnahmen einzugehen.
 Für die Arbeit mit österreichischen und zweisprachigen Wörterbüchern sollen Nachschlagetechniken erlernt werden.
@@ -1292,11 +1293,11 @@ siehe Abschnitt 1. bis 4. Klasse
 **4. Klasse:**
 Sprache als Grundlage von Beziehungen
 Erlebnisse, Erfahrungen, Gedanken austauschen: Erlebnisse, Erfahrungen und Gedanken mündlich und schriftlich partnergerecht mitteilen.
-Beziehungen aufnehmen, ausbauen und gemeinsames Handeln ermöglichen: Eigenes Gesprächsverhalten in seiner Wirkung abschätzen und situations- und partnergerecht einsetzen können. Sich in verschiedenen Gesprächsformen - versuchsweise auch leitend - angemessen verhalten. In vielfältigen Situationen und unter verschiedenen Bedingungen ausdrucksvoll und verständlich sprechen. Texte verfassen um persönliche Beziehungen auszudrücken; entsprechende Formen der Übermittlung kennen lernen und einsetzen.
+Beziehungen aufnehmen, ausbauen und gemeinsames Handeln ermöglichen: Eigenes Gesprächsverhalten in seiner Wirkung abschätzen und situations- und partnergerecht einsetzen können. Sich in verschiedenen Gesprächsformen – versuchsweise auch leitend – angemessen verhalten. In vielfältigen Situationen und unter verschiedenen Bedingungen ausdrucksvoll und verständlich sprechen. Texte verfassen um persönliche Beziehungen auszudrücken; entsprechende Formen der Übermittlung kennen lernen und einsetzen.
 Interessen wahrnehmen: Verschiedene, auch versteckte Absichten erkennen und zuordnen; entsprechend reagieren. Anliegen sprachlich differenziert vorbringen; auch mit Anforderungen im öffentlichen und institutionellen Bereich vertraut werden.
 Sprache als Trägerin von Sachinformationen aus verschiedenen Bereichen
 Informationsquellen erschließen: Informationen von Personen gezielt einholen (auch in Form von Interviews); entsprechende sprachliche und technische Mittel einsetzen. Mit Ordnungs- und Suchhilfen vertraut werden; Bibliotheken, Medien bzw. andere Informationssysteme zur Erarbeitung von Themen nützen.
-Informationen aufnehmen und verstehen: Die Fähigkeit zum sinnerfassenden Lesen weiterentwickeln und das individuelle Lesetempo steigern; Lesetechniken zur Informationsentnahme kennen lernen und anwenden. Aus Gehörtem und Gesehenem - auch größeren Umfangs - Informationen entnehmen und gezielt Merkhilfen einsetzen.
+Informationen aufnehmen und verstehen: Die Fähigkeit zum sinnerfassenden Lesen weiterentwickeln und das individuelle Lesetempo steigern; Lesetechniken zur Informationsentnahme kennen lernen und anwenden. Aus Gehörtem und Gesehenem – auch größeren Umfangs – Informationen entnehmen und gezielt Merkhilfen einsetzen.
 Informationen für bestimmte Zwecke bearbeiten sowie schriftlich und mündlich vermitteln: Das Wesentliche aus Gehörtem, Gesehenem und Gelesenem wirkungsvoll und anschaulich mündlich und schriftlich präsentieren und erklären.
 Sich mit Sachthemen auseinander setzen: Zu Sachverhalten und Äußerungen (auch aus Texten) Argumente sammeln, ordnen und zu ausführlicheren mündlichen und schriftlichen Stellungnahmen zusammenfassen. Standpunkte anderer in zunehmendem Maß berücksichtigen.
 Sprache als Gestaltungsmittel
@@ -1326,11 +1327,11 @@ Der Prozess des Fremdsprachenerwerbs bietet auch zahlreiche Möglichkeiten der A
 Erwerb von Lernstrategien
 Der Fremdsprachenunterricht hat darüber hinaus die Aufgabe, fachliche Grundlagen, Lernstrategien und Lerntechniken für den weiteren selbstständigen Spracherwerb, insbesondere im Hinblick auf lebensbegleitendes und autonomes Lernen, zu vermitteln und zu trainieren.
 Allgemeine Fachziele sind
-- - das Verstehen von gesprochener Sprache bei Standardaussprache und durchschnittlicher Sprechgeschwindigkeit
-- - das selbstständige Erschließen und Erfassen schriftlicher fremdsprachlicher Texte verschiedener Art mit Hilfe angemessener Lesestrategien
-- - der produktive mündliche Einsatz der erworbenen Redemittel in adressatenadäquater Form in für die Schülerinnen und Schüler relevanten Gesprächssituationen
-- - die produktive schriftliche Anwendung der erworbenen Sprachmittel in adressatenadäquater und mediengerechter, d.h. der jeweiligen Textsorte entsprechender, Form
-- - eine zielorientierte, d.h. auf den Fremdsprachenunterricht abgestimmte, Einbeziehung der neuen Informationstechnologien (zB Textverarbeitung, Internet, E-Mail).
+- – das Verstehen von gesprochener Sprache bei Standardaussprache und durchschnittlicher Sprechgeschwindigkeit
+- – das selbstständige Erschließen und Erfassen schriftlicher fremdsprachlicher Texte verschiedener Art mit Hilfe angemessener Lesestrategien
+- – der produktive mündliche Einsatz der erworbenen Redemittel in adressatenadäquater Form in für die Schülerinnen und Schüler relevanten Gesprächssituationen
+- – die produktive schriftliche Anwendung der erworbenen Sprachmittel in adressatenadäquater und mediengerechter, d.h. der jeweiligen Textsorte entsprechender, Form
+- – eine zielorientierte, d.h. auf den Fremdsprachenunterricht abgestimmte, Einbeziehung der neuen Informationstechnologien (zB Textverarbeitung, Internet, E-Mail).
 Beitrag zu den Aufgabenbereichen der Schule
 Bei der Vermittlung der Fremdsprache ist wertorientiertes Denken und Handeln im politischen, sozialen, wirtschaftlichen, kulturellen und weltanschaulichen Umfeld zu fördern.
 Beiträge zu den Bildungsbereichen
@@ -1382,11 +1383,11 @@ Direkte persönliche Begegnungen (zB Einsatz von „native speakers” und ander
 Fächerübergreifende Aktivitäten
 Das Erleben der Fremdsprache als authentisches Kommunikationsmittel in fächerübergreifenden Aktivitäten ist anzustreben.
 Leistungsfeststellung
-Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung” des Dritten Teiles zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist – nach Maßgabe der Aufgabenstellung - zu ermöglichen.
+Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung” des Dritten Teiles zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist – nach Maßgabe der Aufgabenstellung – zu ermöglichen.
 **Lehrstoff:**
 **Kernbereich:**
 **Kompetenzniveaus des Europäischen Referenzrahmens (GER)**
-Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler von der 5. bis zur 8. Schulstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2 und teilweise B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedsstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen - GER und umfassen die Kann-Beschreibungen des Rasters zu den Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, Zusammenhängend Sprechen und Schreiben.
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler von der 5. bis zur 8. Schulstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2 und teilweise B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedsstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GER und umfassen die Kann-Beschreibungen des Rasters zu den Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, Zusammenhängend Sprechen und Schreiben.
 Für den gesamten Fremdsprachenunterricht steht Fertigkeitsorientierung im Vordergrund. Verläuft der Lernfortschritt der Schülerinnen und Schüler durch förderliche Begleitumstände besonders günstig, sind die erworbenen Kompetenzen zu festigen und zu vertiefen. Auch eine Erweiterung auf mit Bedacht ausgewählte einzelne Fertigkeiten des jeweils nächst höheren Kompetenzniveaus – jedoch maximal Teile aus B1 – ist möglich.
 **Raster zu den Fertigkeitsbereichen**
 **Kompetenzniveau A1**
@@ -1434,8 +1435,8 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs
 **LATEIN (am Gymnasium)**
 **Bildungs- und Lehraufgabe:**
 Der Lateinunterricht soll zwei Aufgabenschwerpunkte integrieren:
-- - Vermittlung von Inhalten, die Europa auf der Grundlage der griechisch-römischen Kultur und Geisteswelt geprägt haben. Die Auseinandersetzung mit ihnen soll ein rezeptiv-reflektorischer, identitätsstiftender Prozess sein.
-- - Spracherwerb und sprachbezogene Aspekte: Sachgemäßes Umgehen mit (Original) Texten, ihre Übersetzung in gutes (zu den verschiedenen Textsorten passendes) Deutsch und ihre Interpretation (dem jeweiligen Kenntnisstand der Schülerinnen und Schüler entsprechend) sollen produktiven Charakter haben.
+- – Vermittlung von Inhalten, die Europa auf der Grundlage der griechisch-römischen Kultur und Geisteswelt geprägt haben. Die Auseinandersetzung mit ihnen soll ein rezeptiv-reflektorischer, identitätsstiftender Prozess sein.
+- – Spracherwerb und sprachbezogene Aspekte: Sachgemäßes Umgehen mit (Original) Texten, ihre Übersetzung in gutes (zu den verschiedenen Textsorten passendes) Deutsch und ihre Interpretation (dem jeweiligen Kenntnisstand der Schülerinnen und Schüler entsprechend) sollen produktiven Charakter haben.
 Dabei sollen das allgemeine Sprachverständnis und die individuelle Sprachkompetenz in der Muttersprache gefördert und positive Auswirkungen beim Erlernen weiterer Fremdsprachen erzielt werden.
 Schließlich soll durch die Reflexion über sprachliche Phänomene die Entwicklung des logischen und abstrakten Denkens positiv beeinflusst werden.
 Die Vermittlung eines Grund- und Kulturwortschatzes, eines wesentlichen Grammatikwissens und eines kulturkundlichen Hintergrundwissens, das den Kenntnisstand und das Interesse der Schülerinnen und Schüler berücksichtigt, soll zu einer tragfähigen Basis sprachlich-inhaltlicher Natur als Grundlage für die Originallektüre führen.
@@ -1456,12 +1457,12 @@ Kennenlernen der antiken Wurzeln des Sports; Sprachelemente und Termini der Medi
 **Didaktische Grundsätze:**
 Der Lehrstoff soll ökonomisch und effizient dargeboten werden. Dabei soll das jeweilige Lernziel einerseits durch Aneignung eines auf den Beginn der Originallektüre ausgerichteten Grundwortschatzes, andererseits durch das Erfassen und Beherrschen der häufigsten Grammatikstrukturen eines lateinischen Textes erreicht werden.
 Es sind sollen möglichst Originaltexte herangezogen werden bzw. solche, die diesen nahe kommen. Auf die altersadäquate und den individuellen Lernfortschritt berücksichtigende Vermittlung ist zu achten. Das sichere Erkennen von Formen sowie das schnelle Erfassen einfacher Satzstrukturen soll unter Einbeziehung verschiedener Methoden und Techniken entsprechend geübt werden, wie
-- - Textrekonstruktionen,
-- - Einsetzübungen, (in zusammenhängenden Texten)
-- - Zuordnen von zusammengehörigen Formen,
-- - einfache lateinische Fragen und Antworten zu einem Text.
+- – Textrekonstruktionen,
+- – Einsetzübungen, (in zusammenhängenden Texten)
+- – Zuordnen von zusammengehörigen Formen,
+- – einfache lateinische Fragen und Antworten zu einem Text.
 Der Einsatz verschiedener Lernformenmethoden (offenes, soziales, selbsttätiges Lernen) und Unterrichtsmethoden soll zu einer Steigerung des Unterrichtsertrages führen. Die Motivation soll durch Hinweise auf Fremdwörter, Redewendungen und Lehnübersetzungen aus dem Lateinischen, die den Schülerinnen und Schülern bekannt sind und ihrer Interessenslage entsprechen, erhöht werden.
-Dazu soll auch ein Unterricht beitragen, der andere Fächer integriert, historische und aktuelle Bezüge herstellt und - auch in ganzheitlich-kreativer Form - kulturelle und künstlerische Aspekte nahe bringt.
+Dazu soll auch ein Unterricht beitragen, der andere Fächer integriert, historische und aktuelle Bezüge herstellt und – auch in ganzheitlich-kreativer Form – kulturelle und künstlerische Aspekte nahe bringt.
 Selbstevaluation im Lateinunterricht (eigene Fehler erkennen, sie analysieren und vermeiden lernen) ist auf Grund der stark ausgeprägten grammatikalischen Struktur der lateinischen Sprache leicht zu erreichen und soll ebenfalls motivationsfördernd wirken.
 Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” des dritten Teils zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist zulässig ermöglichen.
 **Lehrstoff:**
@@ -1498,7 +1499,7 @@ Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” 
 | Ausrufe: expressive Funktion |
 | Ausrufsatz (quam ... ! quantus ... !) | irreale Wunschsätze |
 | Sprachreflexion und kontrastiver Sprachvergleich: metalinguistische Funktion |
-| Sprachreflexion: Latein - Deutsch |
+| Sprachreflexion: Latein – Deutsch |
 | kontrastiver Sprachvergleich |
 | a) sprachliche Kategorien Wortstellung, Artikel |
 | b) Wortschatz |
@@ -1507,20 +1508,20 @@ Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” 
 | Sprichwörter | Aufzeigen rhetorischer und metrischer Erscheinungen anhand von einfachen Originalzitaten |
 **Fertigkeiten**
 Rezeptive Fertigkeiten:
-- - Erfassen des Wesentlichen (Globalverstehen);
-- - Erfassen von schon bekannten Einzelheiten (Detailverstehen).
+- – Erfassen des Wesentlichen (Globalverstehen);
+- – Erfassen von schon bekannten Einzelheiten (Detailverstehen).
 Produktive Fertigkeiten:
-- - Entwicklung der Fähigkeit, alle Textsorten in gutes, angemessenes Deutsch zu übersetzen;
-- - Fähigkeit, einen Text sachkundig - je nach Alter und Interessenslage - zu interpretieren;
-- - Fähigkeit zur Reflexion über sprachliche Phänomene durch den bewussten Umgang mit einem Text.
+- – Entwicklung der Fähigkeit, alle Textsorten in gutes, angemessenes Deutsch zu übersetzen;
+- – Fähigkeit, einen Text sachkundig – je nach Alter und Interessenslage – zu interpretieren;
+- – Fähigkeit zur Reflexion über sprachliche Phänomene durch den bewussten Umgang mit einem Text.
 **Themen**
-- - Antike Mythologie: Götter, Heroen, Menschen,
-- - Römische Kultur, Kunst und Alltagsleben,
-- - Der römische Staat und seine wichtigsten Gremien,
-- - Griechisch-römische Geschichte: bedeutende Persönlichkeiten aus Philosophie, Staatswesen und Kunst,
-- - Basissprache Latein und ihr Fortleben: Romanische Sprachen, Englisch, Deutsch,
-- - Rezeption: Prototypen der europäischen Literatur,
-- - Austria Romana: Inschriften (vor allem lokal-regionale).
+- – Antike Mythologie: Götter, Heroen, Menschen,
+- – Römische Kultur, Kunst und Alltagsleben,
+- – Der römische Staat und seine wichtigsten Gremien,
+- – Griechisch-römische Geschichte: bedeutende Persönlichkeiten aus Philosophie, Staatswesen und Kunst,
+- – Basissprache Latein und ihr Fortleben: Romanische Sprachen, Englisch, Deutsch,
+- – Rezeption: Prototypen der europäischen Literatur,
+- – Austria Romana: Inschriften (vor allem lokal-regionale).
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
 **Geschichte und Sozialkunde/Politische Bildung**
@@ -1530,10 +1531,10 @@ Der Unterricht in Geschichte und Sozialkunde/Politische Bildung beschäftigt sic
 Der Unterricht soll sich mit folgenden Grundbereichen der Geschichte, Sozialkunde und Politischen Bildung beschäftigen: Macht und Herrschaft, Gesellschaft und Individuum, Wirtschaft, Kultur und Religion. Im besonderen Maße ist hierbei von der Erlebnis- und Erfahrungswelt der Schülerinnen und Schüler auszugehen. Im Bereich des historischen Lernens stellen ua. Neue Kulturgeschichte/Geschlechtergeschichte, Umweltgeschichte oder Globalgeschichte gleichberechtigte Zugänge dar. Im Bereich des politischen Lernens sind Themen aus der Lebenswelt der Schülerinnen und Schüler (Schuldemokratie, Medien, Konsum, Migrationserfahrungen, Lebenswegentscheidungen etc.) aufzugreifen.
 **Themenwahl:**
 Für die Bearbeitung der historischen, sozialkundlichen und politischen Gegenwartsfragen, die auch die Interessen der Schüler und Schülerinnen berücksichtigen sollen, sind chronologische Zugänge (ua. Längs- und Querschnitte) oder Formen exemplarischen Lernens zu wählen.
-**Global - kontinental - national - regional - lokal**
+**Global – kontinental – national – regional – lokal**
 Der Unterricht soll Einblick in die Geschichte und Politik unterschiedlicher räumlicher Dimensionen sowie ihrer Vernetzungen geben, um die Herausbildung einer reflektierten und (selbst) reflexiven Identität zu ermöglichen. Dabei sind besonders Interkulturelles und Globales Lernen in den Unterricht mit ein zu beziehen.
 **Gegenwartsbezug**
-Der Unterricht soll Einsichten in die Pluralität von politischen Leitbildern vermitteln. Durch die Auseinandersetzung mit Feldern wie Autorität und Macht, privat und öffentlich, Gemeinwohl und Gerechtigkeit, Krieg - Frieden, Diktatur und Demokratie etc. soll ein wichtiger Beitrag zur Erziehung zu Demokratie und Rechtsstaatlichkeit geleistet werden. Ideologiekritische Haltung und Toleranz, Verständnisbereitschaft und Friedenswille sind wichtige Voraussetzungen für politisches Handeln.
+Der Unterricht soll Einsichten in die Pluralität von politischen Leitbildern vermitteln. Durch die Auseinandersetzung mit Feldern wie Autorität und Macht, privat und öffentlich, Gemeinwohl und Gerechtigkeit, Krieg – Frieden, Diktatur und Demokratie etc. soll ein wichtiger Beitrag zur Erziehung zu Demokratie und Rechtsstaatlichkeit geleistet werden. Ideologiekritische Haltung und Toleranz, Verständnisbereitschaft und Friedenswille sind wichtige Voraussetzungen für politisches Handeln.
 **Historische und politische Einsichten**
 Verstehen historischer und politischer Handlungsweisen im Kontext der jeweiligen Zeit und Aufbau eines reflektierten und (selbst) reflexiven historischen und politischen Bewusstseins.
 Gewinnen einer differenzierten Betrachtungsweise durch Begegnungen mit dem räumlich, kulturell und zeitlich Anderen.
@@ -1576,55 +1577,55 @@ Im Unterricht sollen Gegenwartsbezüge im Bereich der Geschichtskultur und des P
 **2. Klasse:**
 Der Unterricht soll Einblick geben in die Geschichte des Zeitraumes vom ersten Auftreten der Menschen bis zum Ende des Mittelalters.
 Folgende Themenbereiche sind dabei zu behandeln:
-- - Die Auseinandersetzung des Menschen mit der Natur und ihre Auswirkungen auf die Organisation des menschlichen Zusammenlebens.
-- - Das Leben der Menschen in verschiedenen Gemeinschaften und Lebenswelten/-räumen unter Berücksichtigung des Alltags sowie der Generationen- und der Geschlechterverhältnisse (Nomadentum, Bauern und Dorf, ritterliches Leben und höfische Kultur).
-- - Arbeitswelt, Entwicklung der Arbeitsteilung und Formen des Wirtschaftens (Naturalwirtschaft, Tauschwirtschaft, Sklavenwirtschaft, mittelalterliche Grundherrschaft, Entstehung des Marktes, Technikgeschichte).
-- - Entwicklung verschiedener politischer Herrschaftsformen unter besonderer Berücksichtigung von verschiedenen Modellen politischer Mitbestimmung (athenische Demokratie, römische Republik, städtische Autonomie, Ständeversammlung im Mittelalter).
-- - Soziale und militärische Konflikte, ihre Ursachen und Lösungsversuche an ausgewählten Beispielen.
-- - Charakteristika früher Hochkulturen und der griechischen und römischen Antike - Bezüge zu außereuropäischen Kulturen.
-- - Die Entwicklung von Weltbildern unter Einbeziehung von magischen, mythischen und religiösen Vorstellungen.
-- - Grenzen und Räume - Besiedlung und Integration des österreichischen Raumes bis zur Entwicklung einer politischen Einheit unter den Babenbergern und Habsburgern.
-- - Kunst und Kultur als Ausdrucksform einer Epoche.
+- – Die Auseinandersetzung des Menschen mit der Natur und ihre Auswirkungen auf die Organisation des menschlichen Zusammenlebens.
+- – Das Leben der Menschen in verschiedenen Gemeinschaften und Lebenswelten/-räumen unter Berücksichtigung des Alltags sowie der Generationen- und der Geschlechterverhältnisse (Nomadentum, Bauern und Dorf, ritterliches Leben und höfische Kultur).
+- – Arbeitswelt, Entwicklung der Arbeitsteilung und Formen des Wirtschaftens (Naturalwirtschaft, Tauschwirtschaft, Sklavenwirtschaft, mittelalterliche Grundherrschaft, Entstehung des Marktes, Technikgeschichte).
+- – Entwicklung verschiedener politischer Herrschaftsformen unter besonderer Berücksichtigung von verschiedenen Modellen politischer Mitbestimmung (athenische Demokratie, römische Republik, städtische Autonomie, Ständeversammlung im Mittelalter).
+- – Soziale und militärische Konflikte, ihre Ursachen und Lösungsversuche an ausgewählten Beispielen.
+- – Charakteristika früher Hochkulturen und der griechischen und römischen Antike – Bezüge zu außereuropäischen Kulturen.
+- – Die Entwicklung von Weltbildern unter Einbeziehung von magischen, mythischen und religiösen Vorstellungen.
+- – Grenzen und Räume – Besiedlung und Integration des österreichischen Raumes bis zur Entwicklung einer politischen Einheit unter den Babenbergern und Habsburgern.
+- – Kunst und Kultur als Ausdrucksform einer Epoche.
 **3. Klasse:**
 Der Unterricht soll Einblick geben in die Geschichte vom Beginn der Neuzeit bis zum Ende des Ersten Weltkrieges.
 Folgende Themenbereiche sind zu behandeln:
-- - Neue Perspektiven am Beginn der Neuzeit - ein neues Welt- und Menschenbild (Humanismus und Renaissance).
-- - Begegnung, Austausch und Konfrontation - Europa und die Welt von den Entdeckungen bis zur europäischen Expansion im Zeitalter des Imperialismus; unter Beachtung außereuropäischer Perspektiven.
-- - Reform und Revolution als Antwort auf Defizite in Kirche und Staat - von der Reformation über die Reformen Maria Theresias und Josefs II. bis zur Französischen Revolution.
-- - Wirtschaft und Gesellschaft - verschiedene Formen des Wirtschaftens und deren Auswirkungen auf die Arbeitswelt, Stellung der Geschlechter, Freizeit und Familie.
-- - Entwicklung des modernen Staates - Absolutismus, Verfassungsstaat und früher Parlamentarismus.
-- - Macht und Hegemonie: Die napoleonische Zeit und das europäische Ordnungssystem am Wiener Kongress.
-- - Menschen- und Kinderrechte und ihre Durchsetzung gestern und heute.
-- - Kultur und Gesellschaft als Globalgeschichte, zB Afrika, Südamerika und Asien.
-- - Herausbildung verschiedener politischer Ordnungskonzeptionen; Liberalismus, Nationalismus, Sozialismus.
-- - Die Habsburgermonarchie als multikulturelle Gesellschaft und supranationales Gebilde.
-- - Staaten und Völker im Krieg - Kriegsursachen und Friedensbemühungen in der Neuzeit bis zum Ersten Weltkrieg; Entstehung und Grundzüge des humanitären Völkerrechtes.
-- - Kunst und Kultur als Ausdruck des Lebensgefühls einer Epoche unter Berücksichtigung der Alltagskultur.
+- – Neue Perspektiven am Beginn der Neuzeit – ein neues Welt- und Menschenbild (Humanismus und Renaissance).
+- – Begegnung, Austausch und Konfrontation – Europa und die Welt von den Entdeckungen bis zur europäischen Expansion im Zeitalter des Imperialismus; unter Beachtung außereuropäischer Perspektiven.
+- – Reform und Revolution als Antwort auf Defizite in Kirche und Staat – von der Reformation über die Reformen Maria Theresias und Josefs II. bis zur Französischen Revolution.
+- – Wirtschaft und Gesellschaft – verschiedene Formen des Wirtschaftens und deren Auswirkungen auf die Arbeitswelt, Stellung der Geschlechter, Freizeit und Familie.
+- – Entwicklung des modernen Staates – Absolutismus, Verfassungsstaat und früher Parlamentarismus.
+- – Macht und Hegemonie: Die napoleonische Zeit und das europäische Ordnungssystem am Wiener Kongress.
+- – Menschen- und Kinderrechte und ihre Durchsetzung gestern und heute.
+- – Kultur und Gesellschaft als Globalgeschichte, zB Afrika, Südamerika und Asien.
+- – Herausbildung verschiedener politischer Ordnungskonzeptionen; Liberalismus, Nationalismus, Sozialismus.
+- – Die Habsburgermonarchie als multikulturelle Gesellschaft und supranationales Gebilde.
+- – Staaten und Völker im Krieg – Kriegsursachen und Friedensbemühungen in der Neuzeit bis zum Ersten Weltkrieg; Entstehung und Grundzüge des humanitären Völkerrechtes.
+- – Kunst und Kultur als Ausdruck des Lebensgefühls einer Epoche unter Berücksichtigung der Alltagskultur.
 **4. Klasse:**
 Der Unterricht soll Einblick geben in die Geschichte vom Ende des Ersten Weltkrieges bis zur Gegenwart.
 Folgende Themenbereiche sind zu behandeln:
-- - Wirtschaft und Gesellschaft im 20. und 21. Jahrhundert – Veränderungen in Arbeitswelt und Freizeit, Wirtschaftskrisen.
-- - Selbstverständnis der Geschlechter (Analyse von unterschiedlichen Zugängen zu Weiblichkeit und Männlichkeit) und Generationen (Familie im Wandel).
-- - Entstehung und Bedingungen diktatorischer Systeme, Methoden totalitärer Herrschaft: Faschismus, Nationalsozialismus, Kommunismus; Bezüge zu modernen Formen des politischen Extremismus. Der Nationalsozialismus als Beispiel eines totalitären Systems - Ideologie, Propaganda, Mobilisierung der Jugend, Verfolgung, organisierter Massenmord, Widerstand.
-- - Entwicklung und Krise der Demokratie in Österreich - Verfassung, Parteien, Wehrverbände, autoritäres System, Bürgerkrieg, NS-Zeit.
-- - Erinnerungskulturen und deren Wandel; Erinnerungen an jüdisches Leben vor und nach dem Holocaust.
-- - Der Zweite Weltkrieg und die internationale Politik nach 1945 – Kalter Krieg, Blockbildung und Entspannung, das Ende der bipolaren Welt, die UNO; Die USA und die Sowjetunion – ein Vergleich verschiedener politischer und gesellschaftlicher Systeme.
-- - Die Auflösung der Kolonialreiche und neue Hegemonien; Globalisierung als kultureller, wirtschaftlicher, politischer Wandel (Migration, Konsumverhalten, Nichtregierungsorganisationen).
-- - Österreich - die Zweite Republik: politisches System, außenpolitische Orientierung, Wirtschafts- und Sozialpolitik im Wandel; Neue Soziale Bewegungen (Umweltbewegung, Frauenbewegung).
-- - Europa und die EU; politische Mitbestimmung und Mitverantwortung Österreichs in der EU.
-- - Medien und deren Auswirkung auf das Politische; Manifestationen des Politischen (mediale Berichterstattung, politische Inszenierungen, Wahlwerbung).
-- - Demokratie und Möglichkeiten ihrer Weiterentwicklung (Formen der Mitbestimmung, e-Democracy); Zukunftschancen im Spannungsfeld zwischen persönlichen und gesellschaftlichen Anliegen.
+- – Wirtschaft und Gesellschaft im 20. und 21. Jahrhundert – Veränderungen in Arbeitswelt und Freizeit, Wirtschaftskrisen.
+- – Selbstverständnis der Geschlechter (Analyse von unterschiedlichen Zugängen zu Weiblichkeit und Männlichkeit) und Generationen (Familie im Wandel).
+- – Entstehung und Bedingungen diktatorischer Systeme, Methoden totalitärer Herrschaft: Faschismus, Nationalsozialismus, Kommunismus; Bezüge zu modernen Formen des politischen Extremismus. Der Nationalsozialismus als Beispiel eines totalitären Systems – Ideologie, Propaganda, Mobilisierung der Jugend, Verfolgung, organisierter Massenmord, Widerstand.
+- – Entwicklung und Krise der Demokratie in Österreich – Verfassung, Parteien, Wehrverbände, autoritäres System, Bürgerkrieg, NS-Zeit.
+- – Erinnerungskulturen und deren Wandel; Erinnerungen an jüdisches Leben vor und nach dem Holocaust.
+- – Der Zweite Weltkrieg und die internationale Politik nach 1945 – Kalter Krieg, Blockbildung und Entspannung, das Ende der bipolaren Welt, die UNO; Die USA und die Sowjetunion – ein Vergleich verschiedener politischer und gesellschaftlicher Systeme.
+- – Die Auflösung der Kolonialreiche und neue Hegemonien; Globalisierung als kultureller, wirtschaftlicher, politischer Wandel (Migration, Konsumverhalten, Nichtregierungsorganisationen).
+- – Österreich – die Zweite Republik: politisches System, außenpolitische Orientierung, Wirtschafts- und Sozialpolitik im Wandel; Neue Soziale Bewegungen (Umweltbewegung, Frauenbewegung).
+- – Europa und die EU; politische Mitbestimmung und Mitverantwortung Österreichs in der EU.
+- – Medien und deren Auswirkung auf das Politische; Manifestationen des Politischen (mediale Berichterstattung, politische Inszenierungen, Wahlwerbung).
+- – Demokratie und Möglichkeiten ihrer Weiterentwicklung (Formen der Mitbestimmung, e-Democracy); Zukunftschancen im Spannungsfeld zwischen persönlichen und gesellschaftlichen Anliegen.
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im Dritten Teil).
 **GEOGRAPHIE UND WIRTSCHAFTSKUNDE**
 **Bildungs- und Lehraufgabe:**
 Im Mittelpunkt von Geographie und Wirtschaftskunde steht der Mensch. Seine Aktivitäten und Entscheidungen in allen Lebensbereichen haben immer auch raumstrukturelle Grundlagen und Auswirkungen. Diese räumlichen Aspekte menschlichen Handelns sind Gegenstand des Unterrichts. Besonders thematisiert werden solche Vernetzungen am Beispiel der Wirtschaft, deren allgemeine Grundlagen zu erarbeiten sind. Es bieten sich vielfältige Ansätze fächerverbindenden Arbeitens an. Neben der bewussten Wahrnehmung wird die Beschreibung sowie die Erklärung von Sachverhalten, Zusammenhängen und Entwicklungen des menschlichen Handelns angestrebt. Geographie und Wirtschaftskunde soll Schülerinnen und Schülern helfen, im privaten, beruflichen und öffentlichen Bereich verantwortungsbewusst und tolerant zu handeln.
 Im Geographie-und-Wirtschaftskunde-Unterricht der 1. bis 4. Klasse wird angestrebt:
-- - Aufbau von Orientierungs- und Bezugssystemen mit Hilfe fachbezogener Arbeitsmittel und Arbeitstechniken, um Wissen selbstständig erwerben, einordnen und umsetzen zu können.
-- - Bewusstes Wahrnehmen der räumlichen Strukturiertheit der Umwelt.
-- - Einsichten in Vorgänge der Raumentwicklung gewinnen, um Fragen der Raumnutzung und Raumordnung unter Beachtung von Ökonomie und Ökologie zu verstehen.
-- - Einblick in unterschiedliche Wirtschafts- und Gesellschaftssysteme gewinnen, um sich mit aktuellen und zukünftigen politischen Fragen auseinander zu setzen sowie demokratisch und tolerant handeln zu können.
-- - Die raumdifferenzierende Betrachtungsweise in anderen Bereichen anwenden sowie Kenntnisse und Einsichten aus anderen Unterrichtsgegenständen heranziehen können.
+- – Aufbau von Orientierungs- und Bezugssystemen mit Hilfe fachbezogener Arbeitsmittel und Arbeitstechniken, um Wissen selbstständig erwerben, einordnen und umsetzen zu können.
+- – Bewusstes Wahrnehmen der räumlichen Strukturiertheit der Umwelt.
+- – Einsichten in Vorgänge der Raumentwicklung gewinnen, um Fragen der Raumnutzung und Raumordnung unter Beachtung von Ökonomie und Ökologie zu verstehen.
+- – Einblick in unterschiedliche Wirtschafts- und Gesellschaftssysteme gewinnen, um sich mit aktuellen und zukünftigen politischen Fragen auseinander zu setzen sowie demokratisch und tolerant handeln zu können.
+- – Die raumdifferenzierende Betrachtungsweise in anderen Bereichen anwenden sowie Kenntnisse und Einsichten aus anderen Unterrichtsgegenständen heranziehen können.
 Beitrag zu den Aufgabenbereichen der Schule:
 Verantwortungsvoller Umgang mit der Umwelt; Toleranz gegenüber dem Anderen bzw. gegenüber Minderheiten; Bewertung ökonomischer Fragestellungen unter ethischen und religiösen Gesichtspunkten.
 Beiträge zu den Bildungsbereichen:
@@ -1683,7 +1684,7 @@ Erkennen der Vielfalt des Dienstleistungsbereichs sowie Verständnis für seine 
 Erfassen der wirtschaftlichen Bedeutung von Freizeit und Tourismus.
 Erwerben grundlegender Informationen und Fertigkeiten für die richtige Wahl von Verkehrsmitteln.
 Erfassen, wie Regionen durch Verkehrseinrichtungen unterschiedlich erschlossen und belastet werden.
-**Die Erde als Lebens- und Wirtschaftsraum des Menschen - eine Zusammenschau:**
+**Die Erde als Lebens- und Wirtschaftsraum des Menschen – eine Zusammenschau:**
 Zusammenfassende Einordnung der bisher behandelten Beispiele in Staaten, Landschaftsgürtel und Wirtschaftszonen der Erde.
 Erkennen, dass die Verteilung der Bevölkerung auf der Erde ungleichmäßig ist und dass es Gunst- und Ungunsträume gibt.
 **3. und 4. Klasse:**
@@ -1706,14 +1707,14 @@ Erfassen subjektiver und gesamtwirtschaftlicher Probleme der Arbeitslosigkeit so
 Erkennen der Notwendigkeit, im privaten Haushalt Ausgaben den finanziellen Möglichkeiten entsprechend zu planen.
 Erfassen von Möglichkeiten für die Wahrung von Verbraucherinteressen in der Marktwirtschaft.
 Erarbeiten der Vorteile und Herausforderungen einer gemeinsamen europäischen Währung für die Verbraucherinnen und Verbraucher.
-**Volkswirtschaftliche Zusammenhänge: Österreich - Europa:**
+**Volkswirtschaftliche Zusammenhänge: Österreich – Europa:**
 Erfassen grundlegender Zusammenhänge der Marktprozesse.
 Erkennen der Aussagekraft wichtiger Kennzahlen zum Vergleich von Volkswirtschaften.
 An aktuellen Beispielen erkennen, wie die öffentliche Hand die Wirtschaft beeinflusst und durch strukturpolitische Maßnahmen in Zusammenarbeit mit der Europäischen Union Regionalförderung betreibt.
 Erkennen der weltweiten Verflechtung der österreichischen Wirtschaft und ihrer Stellung in der Europäischen Wirtschafts- und Währungsunion.
 **4. Klasse:**
-**Gemeinsames Europa - vielfältiges Europa:**
-Die Vielfalt Europas - Landschaft, Kultur, Bevölkerung und Wirtschaft - erfassen.
+**Gemeinsames Europa – vielfältiges Europa:**
+Die Vielfalt Europas – Landschaft, Kultur, Bevölkerung und Wirtschaft – erfassen.
 Informationen über ausgewählte Regionen und Staaten gezielt sammeln und strukturiert auswerten.
 Erkennen, dass manche Gegenwarts- und Zukunftsprobleme nur überregional zu lösen sind, um damit die Bereitschaft zur Auseinandersetzung mit gesamteuropäischen Fragen zu fördern.
 **Zentren und Peripherien in der Weltwirtschaft:**
@@ -1723,7 +1724,7 @@ Bereitschaft anbahnen, Maßnahmen der Entwicklungszusammenarbeit zu bewerten und
 **Leben in einer vielfältigen Welt:**
 Erfassen der kulturellen, sozialen und politischen Differenzierung in unterschiedlichen Regionen der Erde.
 Bereitschaft anbahnen, sich mit “dem Anderen” vorurteilsfrei auseinander zu setzen.
-**Leben in der “Einen Welt” - Globalisierung:**
+**Leben in der “Einen Welt” – Globalisierung:**
 Zunehmende Verflechtungen und Abhängigkeiten in der Weltwirtschaft und deren Auswirkungen auf die Gesellschaft erkennen.
 Die Bedeutung der “neuen Mächtigen”, wie multinationaler Unternehmen, internationaler Organisationen und anderer “global players”, erfassen.
 Die Verantwortung der Menschen für die “Eine Erde” erkennen.
@@ -1733,30 +1734,30 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs
 **MATHEMATIK**
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler sollen
-- - in den verschiedenen Bereichen des Mathematikunterrichts Handlungen und Begriffe nach Möglichkeit mit vielfältigen Vorstellungen verbinden und somit Mathematik als beziehungsreichen Tätigkeitsbereich erleben;
-- - mathematisches Können und Wissen aus verschiedenen Bereichen ihrer Erlebnis- und Wissenswelt nutzen sowie durch Verwenden von Informationsquellen weiter entwickeln. Das Bilden mathematischer Modelle und das Erkennen ihrer Grenzen soll zu einem verantwortungsvollen Umgang mit Aussagen führen, die mittels mathematischer Methoden entstanden sind;
-- - durch Reflektieren mathematischen Handelns und Wissens Einblicke in Zusammenhänge gewinnen und Begriffe bilden;
-- - in Verfolgung entsprechender Lernziele produktives geistiges Arbeiten, Argumentieren und exaktes Arbeiten, kritisches Denken, Darstellen und Interpretieren als mathematische Grundtätigkeiten durchführen, wobei sie dazu hingeführt werden sollen, Lernprozesse selbstständig zu gestalten;
-- - durch das Benutzen entsprechender Arbeitstechniken, Lernstrategien und heuristischer Methoden Lösungswege und -schritte bei Aufgaben und Problemstellungen planen und in der Durchführung erproben;
-- - verschiedene Technologien (zB Computer) einsetzen können.
+- – in den verschiedenen Bereichen des Mathematikunterrichts Handlungen und Begriffe nach Möglichkeit mit vielfältigen Vorstellungen verbinden und somit Mathematik als beziehungsreichen Tätigkeitsbereich erleben;
+- – mathematisches Können und Wissen aus verschiedenen Bereichen ihrer Erlebnis- und Wissenswelt nutzen sowie durch Verwenden von Informationsquellen weiter entwickeln. Das Bilden mathematischer Modelle und das Erkennen ihrer Grenzen soll zu einem verantwortungsvollen Umgang mit Aussagen führen, die mittels mathematischer Methoden entstanden sind;
+- – durch Reflektieren mathematischen Handelns und Wissens Einblicke in Zusammenhänge gewinnen und Begriffe bilden;
+- – in Verfolgung entsprechender Lernziele produktives geistiges Arbeiten, Argumentieren und exaktes Arbeiten, kritisches Denken, Darstellen und Interpretieren als mathematische Grundtätigkeiten durchführen, wobei sie dazu hingeführt werden sollen, Lernprozesse selbstständig zu gestalten;
+- – durch das Benutzen entsprechender Arbeitstechniken, Lernstrategien und heuristischer Methoden Lösungswege und -schritte bei Aufgaben und Problemstellungen planen und in der Durchführung erproben;
+- – verschiedene Technologien (zB Computer) einsetzen können.
 Unterrichtsziele und Unterrichtsinhalte:
 Die Schülerinnen und Schüler sollen durch Erwerb und Nutzung grundlegender Kenntnisse, Fertigkeiten und Fähigkeiten Einsichten in die Gebiete Arithmetik, elementare Algebra und Geometrie gewinnen.
-- - Arithmetik: Mit rationalen Zahlen rechnen, Rechenergebnisse abschätzen, elektronische Hilfsmittel benutzen können, Gesetzmäßigkeiten des Rechnens kennen und anwenden können.
-- - Elementare Algebra: Variablen als Mittel zum Beschreiben von Sachverhalten, insbesondere von Gesetzmäßigkeiten und funktionalen Beziehungen, und zum Lösen von Problemen verwenden können; algebraische Ausdrücke und Formeln bzw. Gleichungen umformen können.
-- - Geometrie: Mit grundlegenden geometrischen Objekten und mit Beziehungen zwischen diesen Objekten vertraut werden, zeichnerische Darstellungen von ebenen und räumlichen Gebilden anfertigen können, räumliches Vorstellungsvermögen entwickeln und Längen-, Flächen- und Volumsberechnungen durchführen können, geeignete Sachverhalte geometrisch darstellen und umgekehrt solche Darstellungen deuten können.
+- – Arithmetik: Mit rationalen Zahlen rechnen, Rechenergebnisse abschätzen, elektronische Hilfsmittel benutzen können, Gesetzmäßigkeiten des Rechnens kennen und anwenden können.
+- – Elementare Algebra: Variablen als Mittel zum Beschreiben von Sachverhalten, insbesondere von Gesetzmäßigkeiten und funktionalen Beziehungen, und zum Lösen von Problemen verwenden können; algebraische Ausdrücke und Formeln bzw. Gleichungen umformen können.
+- – Geometrie: Mit grundlegenden geometrischen Objekten und mit Beziehungen zwischen diesen Objekten vertraut werden, zeichnerische Darstellungen von ebenen und räumlichen Gebilden anfertigen können, räumliches Vorstellungsvermögen entwickeln und Längen-, Flächen- und Volumsberechnungen durchführen können, geeignete Sachverhalte geometrisch darstellen und umgekehrt solche Darstellungen deuten können.
 Folgende mathematische Grundtätigkeiten sind zu entwickeln:
-- - Produktives geistiges Arbeiten, insbesondere: Kombinieren vertrauter Methoden; Analysieren von Problemen, Begründungen, Darstellungen, mathematischen Objekten; Anwenden bekannter Verfahren, auch in teilweise neuartigen Situationen; Abstrahieren und Konkretisieren; Verallgemeinern und Spezialisieren.
-- - Argumentieren und exaktes Arbeiten, insbesondere: präzises Beschreiben von Sachverhalten, Eigenschaften und Begriffen (Definieren); Arbeiten unter bewusster Verwendung von Regeln;
+- – Produktives geistiges Arbeiten, insbesondere: Kombinieren vertrauter Methoden; Analysieren von Problemen, Begründungen, Darstellungen, mathematischen Objekten; Anwenden bekannter Verfahren, auch in teilweise neuartigen Situationen; Abstrahieren und Konkretisieren; Verallgemeinern und Spezialisieren.
+- – Argumentieren und exaktes Arbeiten, insbesondere: präzises Beschreiben von Sachverhalten, Eigenschaften und Begriffen (Definieren); Arbeiten unter bewusster Verwendung von Regeln;
 Begründen (Beweisen); Arbeiten mit logischen Schlussweisen;
 Rechtfertigen von Entscheidungen (etwa der Wahl eines Lösungsweges oder einer Darstellungsform).
-- - Kritisches Denken, insbesondere: Überprüfen von Vermutungen;
+- – Kritisches Denken, insbesondere: Überprüfen von Vermutungen;
 Überprüfen von Ergebnissen; Erkennen von Unzulänglichkeiten mathematischer Modelle; Erkennen von Mängeln in Darstellungen oder Begründungen; Überlegen von Bedeutungen mathematischer Methoden und Denkweisen; Überlegen der Bedeutung des Mathematikunterrichts für die eigene Person.
-- - Darstellen und Interpretieren, insbesondere: verbales, formales oder graphisches Darstellen von Sachverhalten;
+- – Darstellen und Interpretieren, insbesondere: verbales, formales oder graphisches Darstellen von Sachverhalten;
 geometrisch-zeichnerisches Darstellen von Objekten; Finden und Interpretieren graphischer Darstellungen; Erstellen und Interpretieren von mathematischen Modellen außermathematischer Sachverhalte.
 Beitrag zu den Aufgabenbereichen der Schule:
 Der Mathematikunterricht soll folgende miteinander vielfältig verknüpfte Grunderfahrungen ermöglichen:
-- - Erscheinungen der Welt um uns in fachbezogener Art wahrzunehmen und zu verstehen,
-- - Problemlösefähigkeiten zu erwerben, die über die Mathematik hinausgehen.
+- – Erscheinungen der Welt um uns in fachbezogener Art wahrzunehmen und zu verstehen,
+- – Problemlösefähigkeiten zu erwerben, die über die Mathematik hinausgehen.
 Diese Grunderfahrungen sollen zur Entwicklung von Verantwortungsbewusstsein den Mitmenschen und der Umwelt gegenüber führen und zur Erkenntnis beitragen, dass Phänomene und Bereiche existieren, die unabhängig von der augenblicklichen Befindlichkeit des Menschen sind (rationale Distanz).
 Beiträge zu den Bildungsbereichen:
 Natur und Technik:
@@ -1777,7 +1778,7 @@ Wesentliche Orientierungsmerkmale für die Jahresplanung sind die Abgrenzung von
 **Systematisches und situationsbezogenes Lernen, verständnisvolles Lernen:**
 Ein konstruktives Verhältnis der Schülerinnen und Schüler zur Mathematik soll gefördert werden. Verständnisvolles Lernen ist ein individueller, aktiver und konstruktiver Prozess. Die Schülerinnen und Schüler sind nicht Konsumierende eines fix vorgegebenen Wissens, sondern Produzierende ihres Wissens, mit Betonung auf aktives Erarbeiten, Erforschen, Darstellen, Reflektieren. Mathematische Begriffe und Verfahren werden durch die eigenen Aktivitäten von den Schülerinnen und Schülern in ihr Wissenssystem eingebaut. Im Unterricht ist eine Balance zwischen systematischem Lernen und situationsbezogenem Lernen im praktischen Umgang mit lebensweltlichen Fragestellungen herzustellen.
 **Unterrichtsformen:**
-Einzelarbeit, Partnerarbeit, Gruppenarbeit und projektorientierter Unterricht sollen die bestimmenden Unterrichtsformen des Mathematikunterrichts sein. Schriftliche Darstellungen von Lösungswegen sollen erst dann angeboten werden, wenn sich die Schülerinnen und Schüler mit einer Aufgabe - zumindest teilweise - auseinander gesetzt haben. Auch bei leistungsstärkeren Schülerinnen und Schülern ist handlungsorientiert vorzugehen. Keinesfalls darf der Unterricht auf das Erlernen von Verfahren und Fertigkeiten beschränkt werden.
+Einzelarbeit, Partnerarbeit, Gruppenarbeit und projektorientierter Unterricht sollen die bestimmenden Unterrichtsformen des Mathematikunterrichts sein. Schriftliche Darstellungen von Lösungswegen sollen erst dann angeboten werden, wenn sich die Schülerinnen und Schüler mit einer Aufgabe – zumindest teilweise – auseinander gesetzt haben. Auch bei leistungsstärkeren Schülerinnen und Schülern ist handlungsorientiert vorzugehen. Keinesfalls darf der Unterricht auf das Erlernen von Verfahren und Fertigkeiten beschränkt werden.
 **Motivierung der Schülerinnen und Schüler:**
 Mit Hilfe von Problemstellungen aus Themenkreisen, die den Erfahrungen und Interessen der Schülerinnen und Schüler entsprechen, sollen mathematisches Wissen und Können entwickelt und gefestigt werden. Dabei soll die Nützlichkeit der Mathematik in verschiedenen Lebens- und Wissensbereichen erfahren werden. Wünschenswert für diese Phase ist eine Mitverantwortung durch die Schülerinnen und Schüler. Hilfen oder Informationen sollen dann erfolgen, wenn sie verlangt oder benötigt werden. Selbstständiges Entdecken und Erfolgserlebnisse sind ein wesentlicher Beitrag zur Motivation.
 **Unterrichten in Phasen, Vernetzung, Querverbindungen:**
@@ -1814,141 +1815,141 @@ Um den Schülerinnen und Schülern einen kontinuierlichen Aufbau ihrer Kenntniss
 Die Abfolge der Stoffangaben ist nicht als Hinweis auf die Reihenfolge für die unterrichtliche Planung zu betrachten.
 **1. Klasse:**
 - 1.1 Arbeiten mit Zahlen und Maßen
-- - Kenntnisse und Fähigkeiten im Umgang mit natürlichen Zahlen vertiefen, dabei auch große natürliche Zahlen verwenden und mehrstellige Multiplikationen und Divisionen durchführen können,
-- - Rechnen mit Maßen und Umwandlungen zur Bearbeitung von Sachaufgaben und geometrischen Berechnungen,
-- - anhand von Teilern und Vielfachen Einblicke in Zusammenhänge zwischen natürlichen Zahlen gewinnen;
-- - Vorstellungen mit positiven rationalen Zahlen verbinden,
-- - mit der Darstellung in Dezimal- und Bruchschreibweise vertraut sein,
-- - einfache Ungleichungen zum Einschranken benutzen;
-- - mit den positiven rationalen Zahlen Rechnungen mit leicht abschätzbaren Ergebnissen durchführen und zur Lösung von Problemen in Sachsituationen vielfältig anwenden können,
-- - Rechnen mit Brüchen, nur in einfachen Fällen, die anschaulich deutbar sind,
-- - grundlegende Sicherheit im Kopfrechnen gewinnen,
-- - elektronische Rechenhilfsmittel einsetzen können,
-- - Kenntnisse über Umkehroperationen erweitern,
-- - die Regeln über die Reihenfolge von Rechenoperationen, einschließlich der Klammerregeln, anwenden können.
+- – Kenntnisse und Fähigkeiten im Umgang mit natürlichen Zahlen vertiefen, dabei auch große natürliche Zahlen verwenden und mehrstellige Multiplikationen und Divisionen durchführen können,
+- – Rechnen mit Maßen und Umwandlungen zur Bearbeitung von Sachaufgaben und geometrischen Berechnungen,
+- – anhand von Teilern und Vielfachen Einblicke in Zusammenhänge zwischen natürlichen Zahlen gewinnen;
+- – Vorstellungen mit positiven rationalen Zahlen verbinden,
+- – mit der Darstellung in Dezimal- und Bruchschreibweise vertraut sein,
+- – einfache Ungleichungen zum Einschranken benutzen;
+- – mit den positiven rationalen Zahlen Rechnungen mit leicht abschätzbaren Ergebnissen durchführen und zur Lösung von Problemen in Sachsituationen vielfältig anwenden können,
+- – Rechnen mit Brüchen, nur in einfachen Fällen, die anschaulich deutbar sind,
+- – grundlegende Sicherheit im Kopfrechnen gewinnen,
+- – elektronische Rechenhilfsmittel einsetzen können,
+- – Kenntnisse über Umkehroperationen erweitern,
+- – die Regeln über die Reihenfolge von Rechenoperationen, einschließlich der Klammerregeln, anwenden können.
 - 1.2 Arbeiten mit Variablen
-- - mit Variablen allgemeine Sachverhalte beschreiben können, zB gleichartige Rechenabläufe, die sich nur durch unterschiedliche Zahlen unterscheiden, oder allgemeine Beziehungen zwischen Größen,
-- - insbesondere Formeln bzw. Gleichungen aufstellen,
-- - Lösungen zu einfachen linearen Gleichungen finden können,
-- - Formeln anwenden und interpretieren können.
+- – mit Variablen allgemeine Sachverhalte beschreiben können, zB gleichartige Rechenabläufe, die sich nur durch unterschiedliche Zahlen unterscheiden, oder allgemeine Beziehungen zwischen Größen,
+- – insbesondere Formeln bzw. Gleichungen aufstellen,
+- – Lösungen zu einfachen linearen Gleichungen finden können,
+- – Formeln anwenden und interpretieren können.
 - 1.3 Arbeiten mit Figuren und Körpern
-- - ausgehend von Objekten der Umwelt durch Idealisierung und Abstraktion geometrische Figuren und Körper sowie ihre Eigenschaften erkennen und beschreiben können,
-- - aufbauend auf die Grundschule Kenntnisse über grundlegende geometrische Begriffe gewinnen,
-- - Skizzen von Rechtecken, Kreisen, Kreisteilen, Quadern und ihren Netzen anfertigen können,
-- - Zeichengeräte zum Konstruieren von Rechtecken, Kreisen und Schrägrissen gebrauchen können,
-- - Maßstabszeichnungen anfertigen und Längen daraus ermitteln können;
-- - Umfangs- und Flächenberechnungen an Rechtecken (und einfachen daraus zusammengesetzten Figuren),
-- - sowie Volums- und Oberflächenberechnungen an Quadern (und einfachen daraus zusammengesetzten Körpern) durchführen können,
-- - Formeln für diese Umfangs-, Flächen- und Volumsberechnungen aufstellen können;
-- - Winkel im Umfeld finden und skizzieren,
-- - Gradeinteilung von Winkeln kennen,
-- - Winkel mit dem Winkelmesser (Geodreieck) zeichnen können;
-- - einfache symmetrische Figuren erkennen und herstellen können.
+- – ausgehend von Objekten der Umwelt durch Idealisierung und Abstraktion geometrische Figuren und Körper sowie ihre Eigenschaften erkennen und beschreiben können,
+- – aufbauend auf die Grundschule Kenntnisse über grundlegende geometrische Begriffe gewinnen,
+- – Skizzen von Rechtecken, Kreisen, Kreisteilen, Quadern und ihren Netzen anfertigen können,
+- – Zeichengeräte zum Konstruieren von Rechtecken, Kreisen und Schrägrissen gebrauchen können,
+- – Maßstabszeichnungen anfertigen und Längen daraus ermitteln können;
+- – Umfangs- und Flächenberechnungen an Rechtecken (und einfachen daraus zusammengesetzten Figuren),
+- – sowie Volums- und Oberflächenberechnungen an Quadern (und einfachen daraus zusammengesetzten Körpern) durchführen können,
+- – Formeln für diese Umfangs-, Flächen- und Volumsberechnungen aufstellen können;
+- – Winkel im Umfeld finden und skizzieren,
+- – Gradeinteilung von Winkeln kennen,
+- – Winkel mit dem Winkelmesser (Geodreieck) zeichnen können;
+- – einfache symmetrische Figuren erkennen und herstellen können.
 - 1.4 Arbeiten mit Modellen, Statistik
-- - direkte Proportionalitäten erkennen (zB Warenmenge - Geld, Zeit - Weg),
-- - entsprechende Fragestellungen finden und Berechnungen durchführen können,
-- - Modelle mit realen Gegebenheiten vergleichen,
-- - grundlegende Überlegungen zur Sinnhaftigkeit von Modellen für die Praxis anstellen,
-- - Tabellen und graphische Darstellungen zum Erfassen von Datenmengen verwenden können.
+- – direkte Proportionalitäten erkennen (zB Warenmenge – Geld, Zeit – Weg),
+- – entsprechende Fragestellungen finden und Berechnungen durchführen können,
+- – Modelle mit realen Gegebenheiten vergleichen,
+- – grundlegende Überlegungen zur Sinnhaftigkeit von Modellen für die Praxis anstellen,
+- – Tabellen und graphische Darstellungen zum Erfassen von Datenmengen verwenden können.
 **2. Klasse**
 - 2.1 Arbeiten mit Zahlen und Maßen
-- - Festigen und Vertiefen der Fähigkeiten beim Arbeiten mit positiven rationalen Zahlen, um vielfältige und komplexere Probleme in Sachsituationen bearbeiten zu können,
-- - Rechnen mit Brüchen (mit kleinen Zählern und Nennern), damit die Rechenregeln im Hinblick auf die Algebra sicher beherrscht werden,
-- - diese Rechenregeln für das Bruchrechnen begründen können,
-- - Bruchdarstellung in Dezimaldarstellung überführen und umgekehrt,
-- - wichtige Teilbarkeitsregeln kennen und anwenden können;
-- - Rechnen mit Prozenten in vielfältigen Zusammenhängen;
-- - Maße verwenden und Umwandlungen durchführen können in dem Ausmaß, wie es die Bearbeitung von Sachaufgaben und geometrischen Aufgaben erfordert und es dem Vorstellungsvermögen der Schülerinnen und Schüler entspricht.
+- – Festigen und Vertiefen der Fähigkeiten beim Arbeiten mit positiven rationalen Zahlen, um vielfältige und komplexere Probleme in Sachsituationen bearbeiten zu können,
+- – Rechnen mit Brüchen (mit kleinen Zählern und Nennern), damit die Rechenregeln im Hinblick auf die Algebra sicher beherrscht werden,
+- – diese Rechenregeln für das Bruchrechnen begründen können,
+- – Bruchdarstellung in Dezimaldarstellung überführen und umgekehrt,
+- – wichtige Teilbarkeitsregeln kennen und anwenden können;
+- – Rechnen mit Prozenten in vielfältigen Zusammenhängen;
+- – Maße verwenden und Umwandlungen durchführen können in dem Ausmaß, wie es die Bearbeitung von Sachaufgaben und geometrischen Aufgaben erfordert und es dem Vorstellungsvermögen der Schülerinnen und Schüler entspricht.
 - 2.2 Arbeiten mit Variablen
-- - mit Variablen allgemeine Sachverhalte beschreiben,
-- - Gleichungen und Formeln aufstellen, insbesondere auch in Sachsituationen,
-- - unter Verwendung von Umkehroperationen einfache lineare Gleichungen mit einer Unbekannten lösen und Formeln umformen,
-- - Formeln interpretieren.
+- – mit Variablen allgemeine Sachverhalte beschreiben,
+- – Gleichungen und Formeln aufstellen, insbesondere auch in Sachsituationen,
+- – unter Verwendung von Umkehroperationen einfache lineare Gleichungen mit einer Unbekannten lösen und Formeln umformen,
+- – Formeln interpretieren.
 - 2.3 Arbeiten mit Figuren und Körpern
-- - Dreiecke, Vierecke und regelmäßige Vielecke untersuchen, wesentliche Eigenschaften feststellen,
-- - die Figuren skizzieren und konstruieren können,
-- - Erkennen, ob Angaben mehrdeutig sind, oder überhaupt nicht in Konstruktionen umgesetzt werden können,
-- - kongruente Figuren herstellen können, die Kongruenz begründen können;
-- - Eigenschaften von Strecken- und Winkelsymmetralen kennen,
-- - und für Konstruktion anwenden können;
-- - Flächeninhalte von Figuren berechnen können, die sich durch Zerlegen oder Ergänzen auf Rechtecke zurückführen lassen,
-- - Volumina von Prismen berechnen, möglichst in Anwendungsaufgaben.
+- – Dreiecke, Vierecke und regelmäßige Vielecke untersuchen, wesentliche Eigenschaften feststellen,
+- – die Figuren skizzieren und konstruieren können,
+- – Erkennen, ob Angaben mehrdeutig sind, oder überhaupt nicht in Konstruktionen umgesetzt werden können,
+- – kongruente Figuren herstellen können, die Kongruenz begründen können;
+- – Eigenschaften von Strecken- und Winkelsymmetralen kennen,
+- – und für Konstruktion anwenden können;
+- – Flächeninhalte von Figuren berechnen können, die sich durch Zerlegen oder Ergänzen auf Rechtecke zurückführen lassen,
+- – Volumina von Prismen berechnen, möglichst in Anwendungsaufgaben.
 - 2.4 Arbeiten mit Modellen, Statistik
-- - charakteristische Kennzeichen von indirekten und direkten Proportionalitäten an Beispielen angeben können,
-- - einfache Fragestellungen dazu formulieren, sie graphisch darstellen und lösen können,
-- - Fragen zu sinnvollen Anwendungsbereichen für solche Proportionalitäten stellen;
-- - relative Häufigkeiten ermitteln können,
-- - entsprechende graphische Darstellungen lesen, anfertigen und kritisch betrachten können,
-- - Manipulationsmöglichkeiten erkennen.
+- – charakteristische Kennzeichen von indirekten und direkten Proportionalitäten an Beispielen angeben können,
+- – einfache Fragestellungen dazu formulieren, sie graphisch darstellen und lösen können,
+- – Fragen zu sinnvollen Anwendungsbereichen für solche Proportionalitäten stellen;
+- – relative Häufigkeiten ermitteln können,
+- – entsprechende graphische Darstellungen lesen, anfertigen und kritisch betrachten können,
+- – Manipulationsmöglichkeiten erkennen.
 **3. Klasse**
 - 3.1 Arbeiten mit Zahlen und Maßen
-- - rationale Zahlen in verschiedenen Formen deuten können,
-- - als Zustände gegenüber einem Nullpunkt,
-- - als Punkte auf einer Zahlengeraden,
-- - Erkennen und Beschreiben von Kleiner-Größer-Beziehungen;
-- - rationale Zahlen für Darstellungen in Koordinatensystemen verwenden können;
-- - die Regeln für das Rechnen mit rationalen Zahlen wissen und bei Rechenbeispielen (mit einfachen Zahlen) mit Sicherheit anwenden können;
-- - Verketten der vier Grundrechnungsarten und derart entstehende Terme auch mit elektronischen Rechenhilfsmitteln berechnen können,
-- - Sicherheit im Kopfrechnen gewinnen;
-- - Potenzschreibweise kennen und anwenden können,
-- - Zahlen, vor allem in Sachsituationen, unter Verwendung von Zehnerpotenzen darstellen können.
+- – rationale Zahlen in verschiedenen Formen deuten können,
+- – als Zustände gegenüber einem Nullpunkt,
+- – als Punkte auf einer Zahlengeraden,
+- – Erkennen und Beschreiben von Kleiner-Größer-Beziehungen;
+- – rationale Zahlen für Darstellungen in Koordinatensystemen verwenden können;
+- – die Regeln für das Rechnen mit rationalen Zahlen wissen und bei Rechenbeispielen (mit einfachen Zahlen) mit Sicherheit anwenden können;
+- – Verketten der vier Grundrechnungsarten und derart entstehende Terme auch mit elektronischen Rechenhilfsmitteln berechnen können,
+- – Sicherheit im Kopfrechnen gewinnen;
+- – Potenzschreibweise kennen und anwenden können,
+- – Zahlen, vor allem in Sachsituationen, unter Verwendung von Zehnerpotenzen darstellen können.
 - 3.2 Arbeiten mit Variablen
-- - Formeln (bzw. Terme) umformen und durch Rechenregeln begründen können,
-- - mit einfachen Potenzen arbeiten können,
-- - Formeln in Sachsituationen und in der Geometrie aufstellen können,
-- - Aufgaben aus Anwendungsbereichen und aus der Geometrie durch Umformungen von Formeln oder Termen lösen können,
-- - dabei auch Aufgaben variieren und graphische Darstellungen nutzen können,
-- - Lösen von linearen Gleichungen mit einer Unbekannten.
+- – Formeln (bzw. Terme) umformen und durch Rechenregeln begründen können,
+- – mit einfachen Potenzen arbeiten können,
+- – Formeln in Sachsituationen und in der Geometrie aufstellen können,
+- – Aufgaben aus Anwendungsbereichen und aus der Geometrie durch Umformungen von Formeln oder Termen lösen können,
+- – dabei auch Aufgaben variieren und graphische Darstellungen nutzen können,
+- – Lösen von linearen Gleichungen mit einer Unbekannten.
 - 3.3 Arbeiten mit Figuren und Körpern
-- - Vergrößern und Verkleinern von Figuren,
-- - ähnliche Figuren erkennen und beschreiben;
-- - Formeln für Flächeninhalte von Dreiecken und Vierecken begründen und damit Flächeninhalte berechnen können,
-- - Umkehraufgaben lösen können,
-- - Gegenstände, die die Gestalt eines Prismas oder einer Pyramide haben, zeichnerisch darstellen können,
-- - Oberfläche, Rauminhalt und Gewicht von Gegenständen, die die Gestalt eines Prismas oder einer Pyramide haben, berechnen können;
-- - den Lehrsatz des Pythagoras für Berechnungen in ebenen Figuren nutzen können.
+- – Vergrößern und Verkleinern von Figuren,
+- – ähnliche Figuren erkennen und beschreiben;
+- – Formeln für Flächeninhalte von Dreiecken und Vierecken begründen und damit Flächeninhalte berechnen können,
+- – Umkehraufgaben lösen können,
+- – Gegenstände, die die Gestalt eines Prismas oder einer Pyramide haben, zeichnerisch darstellen können,
+- – Oberfläche, Rauminhalt und Gewicht von Gegenständen, die die Gestalt eines Prismas oder einer Pyramide haben, berechnen können;
+- – den Lehrsatz des Pythagoras für Berechnungen in ebenen Figuren nutzen können.
 - 3.4 Arbeiten mit Modellen, Statistik
-- - lineare Wachstums- und Abnahmeprozesse mit verschiedenen Annahmen unter Zuhilfenahme von elektronischen Rechenhilfsmitteln untersuchen können (zB Zinssätze),
-- - funktionale Abhängigkeiten erkennen, formelmäßig und graphisch darstellen;
-- - Untersuchen und Darstellen von Datenmengen.
+- – lineare Wachstums- und Abnahmeprozesse mit verschiedenen Annahmen unter Zuhilfenahme von elektronischen Rechenhilfsmitteln untersuchen können (zB Zinssätze),
+- – funktionale Abhängigkeiten erkennen, formelmäßig und graphisch darstellen;
+- – Untersuchen und Darstellen von Datenmengen.
 **4. Klasse**
 - 4.1 Arbeiten mit Zahlen und Maßen
-- - durch zusammenfassendes Betrachten das Zahlenverständnis vertiefen,
-- - anhand einfacher Beispiele erkennen, dass es Rechensituationen gibt, die nicht mit Hilfe der rationalen Zahlen lösbar sind,
-- - Näherungswerte oder Schranken für irrationale Zahlen angeben können, auch unter Verwendung elektronischer Hilfsmittel,
-- - bei Anwendungen Überlegungen zur sinnvollen Genauigkeit anstellen.
+- – durch zusammenfassendes Betrachten das Zahlenverständnis vertiefen,
+- – anhand einfacher Beispiele erkennen, dass es Rechensituationen gibt, die nicht mit Hilfe der rationalen Zahlen lösbar sind,
+- – Näherungswerte oder Schranken für irrationale Zahlen angeben können, auch unter Verwendung elektronischer Hilfsmittel,
+- – bei Anwendungen Überlegungen zur sinnvollen Genauigkeit anstellen.
 - 4.2 Arbeiten mit Variablen
-- - Sicherheit beim Arbeiten mit Variablen, Termen, Formeln und Gleichungen steigern,
-- - Arbeiten mit einfachen Bruchtermen,
-- - lineare Gleichungen mit zwei Variablen graphisch darstellen und Lösungen angeben können,
-- - Verfahren zum Lösen von linearen Gleichungssystemen (zwei Gleichungen mit zwei Variablen) nutzen können,
-- - durch das Arbeiten mit funktionalen Abhängigkeiten einen intuitiven Funktionsbegriff erarbeiten.
+- – Sicherheit beim Arbeiten mit Variablen, Termen, Formeln und Gleichungen steigern,
+- – Arbeiten mit einfachen Bruchtermen,
+- – lineare Gleichungen mit zwei Variablen graphisch darstellen und Lösungen angeben können,
+- – Verfahren zum Lösen von linearen Gleichungssystemen (zwei Gleichungen mit zwei Variablen) nutzen können,
+- – durch das Arbeiten mit funktionalen Abhängigkeiten einen intuitiven Funktionsbegriff erarbeiten.
 - 4.3 Arbeiten mit Figuren und Körpern
-- - den Lehrsatz des Pythagoras für Berechnungen in ebenen Figuren und in Körpern nutzen können,
-- - eine Begründung des Lehrsatzes des Pythagoras verstehen,
-- - Berechnungsmöglichkeiten mit Variablen darstellen können;
-- - Schranken für Umfang und Inhalt des Kreises angeben können,
-- - Formeln für die Berechnung von Umfang und Flächeninhalt des Kreises wissen und anwenden können,
-- - Formeln für die Länge eines Kreisbogens und für die Flächeninhalte von Kreisteilen herleiten und anwenden können;
-- - Formeln für die Berechnung der Oberfläche und des Volumens von Drehzylindern und Drehkegeln sowie für die Kugel erarbeiten und nutzen können.
+- – den Lehrsatz des Pythagoras für Berechnungen in ebenen Figuren und in Körpern nutzen können,
+- – eine Begründung des Lehrsatzes des Pythagoras verstehen,
+- – Berechnungsmöglichkeiten mit Variablen darstellen können;
+- – Schranken für Umfang und Inhalt des Kreises angeben können,
+- – Formeln für die Berechnung von Umfang und Flächeninhalt des Kreises wissen und anwenden können,
+- – Formeln für die Länge eines Kreisbogens und für die Flächeninhalte von Kreisteilen herleiten und anwenden können;
+- – Formeln für die Berechnung der Oberfläche und des Volumens von Drehzylindern und Drehkegeln sowie für die Kugel erarbeiten und nutzen können.
 - 4.4 Arbeiten mit Modellen, Statistik
-- - Wachstums- und Abnahmeprozesse mit verschiedenen Annahmen unter Zuhilfenahme von elektronischen Rechenhilfsmitteln untersuchen können,
-- - funktionale Abhängigkeiten untersuchen und darstellen;
-- - Untersuchen und Darstellen von Datenmengen unter Verwendung statistischer Kennzahlen (zB Mittelwert, Median, Quartil, relative Häufigkeit, Streudiagramm).
+- – Wachstums- und Abnahmeprozesse mit verschiedenen Annahmen unter Zuhilfenahme von elektronischen Rechenhilfsmitteln untersuchen können,
+- – funktionale Abhängigkeiten untersuchen und darstellen;
+- – Untersuchen und Darstellen von Datenmengen unter Verwendung statistischer Kennzahlen (zB Mittelwert, Median, Quartil, relative Häufigkeit, Streudiagramm).
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
 **GEOMETRISCHES ZEICHNEN**
 **Bildungs- und Lehraufgabe:**
-- - Richtige Handhabung und Wartung fachspezifischer Werkzeuge, jeweils in Abstimmung mit der Aufgabenstellung;
-- - Informationsgewinn durch geeignete Ausfertigung graphischer Arbeiten;
-- - Erkennen von Strukturen und Eigenschaften geometrischer Objekte;
-- - Erkennen geometrischer Grundfiguren in größeren Zusammenhängen;
-- - Entwickeln von Objekten durch Transformieren und Modellieren;
-- - Anwenden geometrischer Grundkenntnisse auf naturwissenschaftliche und technische Problemstellungen;
-- - Erkennen und Verwenden der Geometrie als Sprache; Einsetzen von Handskizzen als Hilfsmittel bei der Entwurfsarbeit, aber auch als selbstständige Darstellungsform;
-- - Anwendung geeigneter Abbildungsverfahren;
-- - Interpretation und Weiterentwicklung geometrischer Darstellungen;
-- - Anwendung geeigneter Unterrichtssoftware (2D-Systeme, 3D-Systeme).
+- – Richtige Handhabung und Wartung fachspezifischer Werkzeuge, jeweils in Abstimmung mit der Aufgabenstellung;
+- – Informationsgewinn durch geeignete Ausfertigung graphischer Arbeiten;
+- – Erkennen von Strukturen und Eigenschaften geometrischer Objekte;
+- – Erkennen geometrischer Grundfiguren in größeren Zusammenhängen;
+- – Entwickeln von Objekten durch Transformieren und Modellieren;
+- – Anwenden geometrischer Grundkenntnisse auf naturwissenschaftliche und technische Problemstellungen;
+- – Erkennen und Verwenden der Geometrie als Sprache; Einsetzen von Handskizzen als Hilfsmittel bei der Entwurfsarbeit, aber auch als selbstständige Darstellungsform;
+- – Anwendung geeigneter Abbildungsverfahren;
+- – Interpretation und Weiterentwicklung geometrischer Darstellungen;
+- – Anwendung geeigneter Unterrichtssoftware (2D-Systeme, 3D-Systeme).
 Beitrag zu den Aufgabenbereichen der Schule:
 Der Unterricht in Geometrischem Zeichnen verknüpft die Vorstellung von den Erscheinungen der Welt in uns und das Verständnis für Raum und Figur. Diese Grunderfahrungen tragen zur Erkenntnis bei, dass Phänomene existieren, die unabhängig von der augenblicklichen Befindlichkeit des Menschen sind. Die oder der Einzelne gewinnt Gestaltungsfreiheit und kann sein technisches Grundwissen in den Dienst der Gemeinschaft stellen.
 Beiträge zu den Bildungsbereichen:
@@ -1970,7 +1971,7 @@ Beim Einsatz von CAD-Systemen ist auf die Verfügbarkeit geeigneter Arbeitsmitte
 Die Konstruktion auf dem Zeichenblatt soll durch Modelle und andere Hilfsmittel, die der Entwicklung der Raumanschauung dienen bzw. die geometrischen Hintergründe deutlich machen, begleitet werden.
 Bei der Behandlung von Raumobjekten sollen Aussagen über geometrische Inhalte und Beziehungen vorwiegend aus der jeweiligen Raumsituation entwickelt werden.
 Bei der Abbildung von Raumobjekten soll stets exakt zwischen einer Betrachtung der Raumsituation und einer Beschreibung des Bildes unterschieden werden.
-Es ist größter Wert auf Genauigkeit und Sauberkeit zu legen. Der graphischen Gestaltung der Arbeiten kommt - abgestimmt auf die jeweils verwendete Ausfertigungstechnik - besondere Bedeutung zu.
+Es ist größter Wert auf Genauigkeit und Sauberkeit zu legen. Der graphischen Gestaltung der Arbeiten kommt – abgestimmt auf die jeweils verwendete Ausfertigungstechnik – besondere Bedeutung zu.
 Auf Anwendung der Fachsprache ist zu achten.
 Die Schülerinnen und Schüler sind zu einer geeigneten Form der Dokumentation der Unterrichtsarbeit anzuhalten.
 **Lehrstoff:**
@@ -2006,17 +2007,17 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs
 **Bildungs- und Lehraufgabe:**
 Der Unterrichtsgegenstand Biologie und Umweltkunde hat von der 1. bis zur 4. Klasse die Beschäftigung mit den Themenbereichen Mensch und Gesundheit, Tiere und Pflanzen sowie Ökologie und Umwelt zum Schwerpunkt. In allen vier Klassen dienen diese drei Bereiche zur Strukturierung der Unterrichtsinhalte.
 Der Unterricht ist so zu konzipieren, dass die folgenden Ziele realisiert werden können:
-- - Die Schülerinnen und Schüler sollen zentrale biologische Erkenntnisse gewinnen, Prinzipien, Zusammenhänge, Kreisläufe und Abhängigkeiten sehen lernen und Verständnis für biologische bzw. naturwissenschaftliche Denk- und Arbeitsweisen erwerben.
-- - Die Schülerinnen und Schüler sollen Verständnis für den eigenen Körper erwerben, das sie zu einem verantwortungsvollen Umgang mit sich selbst befähigt (Akzeptanz des eigenen Körpers, der eigenen Sexualität; Gesundheitsförderung).
-- - Die Schülerinnen und Schüler sollen die Abhängigkeit der Menschen von Natur und Umwelt begreifen und Wissen, Fähigkeiten/Fertigkeiten erwerben, die sie für einen umweltbewussten, nachhaltigen Umgang mit unseren Lebensgrundlagen motivieren und befähigen (ökologische Handlungskompetenz).
-- - Die Schülerinnen und Schüler sollen ein biologisches “Grundverständnis” erwerben, welches sie bei ihrer zukünftigen Partizipation an gesellschaftlichen Entscheidungen unterstützen kann. Werte und Normen, Fragen der Verantwortung bei der Anwendung naturwissenschaftlicher bzw. biologischer Erkenntnisse sollen thematisiert werden.
-- - Die Schülerinnen und Schüler sollen positive Emotionen für Natur und Umwelt entwickeln.
-- - Personale und soziale Kompetenzen wie Kommunikationsfähigkeit, Kooperation, Konflikt- und Teamfähigkeit, emotionale Intelligenz sollen erworben bzw. gefördert werden.
+- – Die Schülerinnen und Schüler sollen zentrale biologische Erkenntnisse gewinnen, Prinzipien, Zusammenhänge, Kreisläufe und Abhängigkeiten sehen lernen und Verständnis für biologische bzw. naturwissenschaftliche Denk- und Arbeitsweisen erwerben.
+- – Die Schülerinnen und Schüler sollen Verständnis für den eigenen Körper erwerben, das sie zu einem verantwortungsvollen Umgang mit sich selbst befähigt (Akzeptanz des eigenen Körpers, der eigenen Sexualität; Gesundheitsförderung).
+- – Die Schülerinnen und Schüler sollen die Abhängigkeit der Menschen von Natur und Umwelt begreifen und Wissen, Fähigkeiten/Fertigkeiten erwerben, die sie für einen umweltbewussten, nachhaltigen Umgang mit unseren Lebensgrundlagen motivieren und befähigen (ökologische Handlungskompetenz).
+- – Die Schülerinnen und Schüler sollen ein biologisches “Grundverständnis” erwerben, welches sie bei ihrer zukünftigen Partizipation an gesellschaftlichen Entscheidungen unterstützen kann. Werte und Normen, Fragen der Verantwortung bei der Anwendung naturwissenschaftlicher bzw. biologischer Erkenntnisse sollen thematisiert werden.
+- – Die Schülerinnen und Schüler sollen positive Emotionen für Natur und Umwelt entwickeln.
+- – Personale und soziale Kompetenzen wie Kommunikationsfähigkeit, Kooperation, Konflikt- und Teamfähigkeit, emotionale Intelligenz sollen erworben bzw. gefördert werden.
 Beitrag zu den Aufgabenbereichen der Schule:
 Weckung der Achtung vor Natur und Leben sowie des Bewusstseins der Verantwortung für die Folgen von Eingriffen in Ökosysteme. Grenzen der Machbarkeit wissenschaftlichen Experimentierens und wirtschaftlicher Nutzung.
 Beiträge zu den Bildungsbereichen:
 Mensch und Gesellschaft:
-Mensch als biologisches und soziales Wesen, Sexualität/Partnerschaft/Familie, Gesundheit/Krankheit als biologisches und soziales Phänomen; Arbeitswelt, Friedenserziehung; Verhältnis Mensch - Natur, Ökologie - Ökonomie, Energie, Nachhaltigkeit; Anwendung biologischer Erkenntnisse.
+Mensch als biologisches und soziales Wesen, Sexualität/Partnerschaft/Familie, Gesundheit/Krankheit als biologisches und soziales Phänomen; Arbeitswelt, Friedenserziehung; Verhältnis Mensch – Natur, Ökologie – Ökonomie, Energie, Nachhaltigkeit; Anwendung biologischer Erkenntnisse.
 Natur und Technik:
 Phänomen Leben, Mensch als Lebewesen, Vernetzung belebter Systeme, Auswirkungen menschlicher Aktivitäten auf Natur, Umwelt und Gesundheit, Naturwissenschaften und Ethik, naturwissenschaftliche Denk- und Arbeitsstrategien.
 Sprache und Kommunikation:
@@ -2038,7 +2039,7 @@ Beim Themenkreis “Ökologie und Umwelt” sind das Kennenlernen von Organismen
 **1. Klasse:**
 Mensch und Gesundheit:
 Aufbauend auf den in der Volksschule erworbenen Kenntnissen ist ein Überblick über Bau und Funktion des menschlichen Körpers, insbesondere der Organsysteme, zu geben. Gleichzeitig ist eine Vertiefung des Verständnisses für den eigenen Körper anhand der Schwerpunkte Bewegung und Sexualität anzustreben.
-Bewegung: Grundlagen der Bewegung, daran beteiligte Organe, Bewegung - Gesundheit - Wohlbefinden.
+Bewegung: Grundlagen der Bewegung, daran beteiligte Organe, Bewegung – Gesundheit – Wohlbefinden.
 Sexualität: Unter Einbeziehung der Interessen der Schülerinnen und Schüler sind folgende Themen zu behandeln: Bau und Funktion der Geschlechtsorgane, Menstruation, Empfängnis, Schwangerschaft und Geburt, körperliche, psychische Entwicklung und Befindlichkeit in der Pubertät, Aufklärung über sexuellen Missbrauch/Prophylaxe.
 Tiere und Pflanzen:
 An Beispielen ausgewählter einheimischer Vertreter aus dem Tier- und Pflanzenreich sind Bau und Funktion sowie Zusammenhänge zwischen Bau, Lebensweise und Umwelt zu erarbeiten, wodurch eine Basis für altersgemäßes Verständnis verwandtschaftlicher Beziehungen gelegt werden soll.
@@ -2053,7 +2054,7 @@ Tiere und Pflanzen:
 An Beispielen ausgewählter einheimischer Vertreter aus dem Tier- und Pflanzenreich sind Bau und Funktion sowie Zusammenhänge zwischen Bau, Lebensweise und Umwelt zu erarbeiten.
 Die Schwerpunkte bilden Wirbellose und weitere ausgewählte Blütenpflanzen, Sporenpflanzen, Pilze und Mikroorganismen. Bei der Auswahl stehen vor allem jene Organismen im Vordergrund, die für die Ökosysteme Wald und heimisches Gewässer von Bedeutung sind. Weiters ist die Zelle als Grundbaustein aller Lebewesen zu behandeln.
 Ökologie und Umwelt:
-Anhand der Ökosysteme Wald und heimisches Gewässer sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent - Konsument - Destruent) zu erarbeiten und zu vertiefen.
+Anhand der Ökosysteme Wald und heimisches Gewässer sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent – Konsument – Destruent) zu erarbeiten und zu vertiefen.
 Positive wie negative Folgen menschlichen Wirkens sind hinsichtlich ihrer Auswirkungen auf die Ökosysteme Wald und heimisches Gewässer zu analysieren und zu hinterfragen. Umweltprobleme, deren Ursache und Lösungsvorschläge sind zu erarbeiten. Umwelt-, Natur- und Biotopschutz sollen an konkreten Beispielen demonstriert werden.
 **3. Klasse:**
 Mensch und Gesundheit:
@@ -2063,7 +2064,7 @@ An Beispielen ausgewählter Vertreter aus dem Tier- und Pflanzenreich sind Bau u
 Die Schwerpunkte bilden diejenigen Organismen, die für die menschliche Ernährung eine besondere Rolle spielen (Nutztiere, Nutzpflanzen). Auf die Bedeutung der Pflanzen für die Existenz des Lebens auf der Erde ist einzugehen.
 Weiters ist die Entwicklungsgeschichte der Erde und des Lebens, einschließlich des Menschen, zu behandeln.
 Ökologie und Umwelt:
-Anhand des Ökosystems Boden und eines landwirtschaftlich genutzten Ökosystems (zB Acker, Wiese) sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent - Konsument - Destruent, Stoffkreisläufe) zu erarbeiten und zu vertiefen. Grundlegende geologische Kenntnisse sollen dem Verständnis des Bodens und des Zusammenwirkens von belebter und unbelebter Natur dienen.
+Anhand des Ökosystems Boden und eines landwirtschaftlich genutzten Ökosystems (zB Acker, Wiese) sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent – Konsument – Destruent, Stoffkreisläufe) zu erarbeiten und zu vertiefen. Grundlegende geologische Kenntnisse sollen dem Verständnis des Bodens und des Zusammenwirkens von belebter und unbelebter Natur dienen.
 Positive wie negative Folgen menschlichen Wirkens sind hinsichtlich ihrer Auswirkungen auf das Ökosystem Boden zu analysieren und zu hinterfragen. Umweltprobleme, deren Ursachen und Lösungsvorschläge sind zu erarbeiten. Umwelt-, Natur- und Biotopschutz sollen an konkreten Beispielen demonstriert werden.
 **4. Klasse**
 Mensch und Gesundheit:
@@ -2074,7 +2075,7 @@ An Beispielen ausgewählter Vertreter aus dem Tier- und Pflanzenreich sind Bau u
 Die Schwerpunkte bilden diejenigen Organismen, die für den Themenbereich Stadtökologie und das gewählte Ökosystem einer anderen Region von Bedeutung sind.
 Weiters sind Grundlagen der Vererbung zu erarbeiten und deren Anwendungsmöglichleiten (zB Gentechnik) auch im Hinblick auf gesellschaftliche und ethische Fragen zu behandeln und zu diskutieren.
 Ökologie und Umwelt:
-Anhand von Stadtökologie und einem Ökosystem einer anderen Region (zB Meer, Regenwald) sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent - Konsument - Destruent, Stoffkreisläufe) zu vertiefen.
+Anhand von Stadtökologie und einem Ökosystem einer anderen Region (zB Meer, Regenwald) sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent – Konsument – Destruent, Stoffkreisläufe) zu vertiefen.
 Positive wie negative Folgen menschlichen Wirkens sind hinsichtlich ihrer Auswirkungen zu analysieren und zu hinterfragen. Umweltprobleme, deren Ursachen und Lösungsvorschläge sind zu erarbeiten. Umwelt-, Natur- und Biotopschutz sollen an konkreten Beispielen demonstriert werden.
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
@@ -2082,17 +2083,17 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs
 **Bildungs- und Lehraufgabe:**
 Der Chemieunterricht dient einerseits dazu, die Schülerinnen und Schüler mit dem Wissen und den Grundfähigkeiten zur Bewältigung stofflicher Alltags-, Freizeit-, Lebens- und Berufsphänomene auszustatten und hat andererseits die Aufgabe, die gesellschaftliche Erziehung im Bereich von Natur und Materie vorzunehmen.
 Die Aufgabe des Chemieunterrichts ist es daher, die Schülerinnen und Schüler, ausgehend von deren Erfahrungsbereich und unter Berücksichtigung regionaler Besonderheiten, zu einem chemisch-naturwissenschaftlichen Denken hinzuführen. Dies geschieht durch:
-- - bewusstes Beobachten chemischer Vorgänge;
-- - Kennenlernen chemischer Prinzipien und Arbeitstechniken auch anhand selbst durchgeführter Experimente;
-- - Schulung des einfachen Modelldenkens unter Einbeziehung vorhandener Schülervorstellungen;
-- - Erfassung der Zusammenhänge zwischen Mikrokosmos und alltäglichem Erfahrungsbereich;
-- - Verstehen der Bedeutung der Chemie für alle Lebensformen und Lebensvorgänge.
+- – bewusstes Beobachten chemischer Vorgänge;
+- – Kennenlernen chemischer Prinzipien und Arbeitstechniken auch anhand selbst durchgeführter Experimente;
+- – Schulung des einfachen Modelldenkens unter Einbeziehung vorhandener Schülervorstellungen;
+- – Erfassung der Zusammenhänge zwischen Mikrokosmos und alltäglichem Erfahrungsbereich;
+- – Verstehen der Bedeutung der Chemie für alle Lebensformen und Lebensvorgänge.
 Der Chemieunterricht hat weiters die Aufgabe, die Schülerinnen und Schüler in die Lage zu versetzen, die volkswirtschaftliche und gesellschaftliche Bedeutung von Chemie und Technik altersgemäß einzuschätzen sowie auf die Berufs- und Arbeitswelt vorzubereiten. Dies geschieht durch:
-- - Hinführen zu einem Verständnis für Stoffkreisläufe, für die Wechselbeziehung Ökonomie - Ökologie und damit zu umweltbewusstem Handeln sowie zu Energie- und Rohstoffsparen;
-- - Kritische Auseinandersetzung mit den Gefahren der Anwendung naturwissenschaftlicher Erkenntnisse sowie mit technikfeindlichen und unwissenschaftlichen Vorurteilen.
+- – Hinführen zu einem Verständnis für Stoffkreisläufe, für die Wechselbeziehung Ökonomie – Ökologie und damit zu umweltbewusstem Handeln sowie zu Energie- und Rohstoffsparen;
+- – Kritische Auseinandersetzung mit den Gefahren der Anwendung naturwissenschaftlicher Erkenntnisse sowie mit technikfeindlichen und unwissenschaftlichen Vorurteilen.
 Ferner soll der Chemieunterricht im Sinne der Persönlichkeitsentwicklung das Bewusstsein für Eigenverantwortung fördern und zu mündigem Freizeit- und Konsumverhalten führen. Dies geschieht durch:
-- - Erziehung zu Team-, Kommunikations- und Solidarfähigkeit sowie Erziehung zu Genauigkeit, Sorgfalt und Verantwortung;
-- - Förderung der Gesundheitserziehung, des Zivilschutzgedankens sowie des sicherheitsbewussten Handelns.
+- – Erziehung zu Team-, Kommunikations- und Solidarfähigkeit sowie Erziehung zu Genauigkeit, Sorgfalt und Verantwortung;
+- – Förderung der Gesundheitserziehung, des Zivilschutzgedankens sowie des sicherheitsbewussten Handelns.
 Beitrag zu den Aufgabenbereichen der Schule:
 Die Grundlagen legen zur Beurteilung von Gefahren für die Umwelt und von Umweltschutzmaßnahmen, um eine menschenwürdige Zukunft zu ermöglichen. Entscheidungskompetenz in dieser Richtung entsteht erst durch ein unverzichtbares chemisches Grundwissen. Auch die ethisch-moralische Diskussion solcher Zukunftsfragen hat dieses Grundwissen als Basis.
 Beiträge zu den Bildungsbereichen:
@@ -2101,7 +2102,7 @@ Durchgängige Gültigkeit materieller Aufbauprinzipien für sämtliche Bereiche 
 Sprache und Kommunikation:
 Unterschied zwischen Alltags- und Fachsprache bzw. Symbolsprache, präziser Sprachgebrauch und Argumentationsverhalten bei Planung, Beobachtung, Beschreibung und Protokollierung chemischer Vorgänge.
 Mensch und Gesellschaft:
-Bedeutung der Naturwissenschaften für den Lauf der Geschichte und die gesellschaftlichen Bedingungen, Verknüpfung der Begriffe Wirtschaft - Technik - Wertung - Verantwortung - Ethik.
+Bedeutung der Naturwissenschaften für den Lauf der Geschichte und die gesellschaftlichen Bedingungen, Verknüpfung der Begriffe Wirtschaft – Technik – Wertung – Verantwortung – Ethik.
 Kreativität und Gestaltung:
 Ästhetische und emotionale Bezüge zur stofflichen Um- und Mitwelt.
 Gesundheit und Bewegung:
@@ -2150,18 +2151,18 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs
 **Bildungs- und Lehraufgabe:**
 Der Chemieunterricht dient einerseits dazu, die Schülerinnen und Schüler mit dem Wissen und den Grundfähigkeiten zur Bewältigung stofflicher Alltags-, Freizeit-, Lebens- und Berufsphänomene auszustatten und hat andererseits die Aufgabe, die gesellschaftliche Erziehung im Bereich von Natur und Materie vorzunehmen.
 Die Aufgabe des Chemieunterrichtes im wirtschaftskundlichen Realgymnasium ist es daher, die Schülerinnen und Schüler, ausgehend von deren Erfahrungsbereich und unter Berücksichtigung regionaler Besonderheiten, zu einem naturwissenschaftlich fundierten ökonomischen und ökologischen Denken hinzuführen. Dies geschieht durch:
-- - Anleitung zum bewussten Beobachten chemischer Vorgänge;
-- - Kennenlernen chemischer Prinzipien und Arbeitstechniken auch anhand selbst durchgeführter, möglichst alltags- und wirtschaftsbezogener Experimente;
-- - Schulung des einfachen Modelldenkens unter Einbeziehung vorhandener Schülervorstellungen;
-- - Erfassung der Zusammenhänge zwischen Mikrokosmos und alltäglichem Erfahrungsbereich;
-- - Verstehen der Bedeutung der Chemie für alle Lebensformen und Lebensvorgänge.
+- – Anleitung zum bewussten Beobachten chemischer Vorgänge;
+- – Kennenlernen chemischer Prinzipien und Arbeitstechniken auch anhand selbst durchgeführter, möglichst alltags- und wirtschaftsbezogener Experimente;
+- – Schulung des einfachen Modelldenkens unter Einbeziehung vorhandener Schülervorstellungen;
+- – Erfassung der Zusammenhänge zwischen Mikrokosmos und alltäglichem Erfahrungsbereich;
+- – Verstehen der Bedeutung der Chemie für alle Lebensformen und Lebensvorgänge.
 Der Chemieunterricht hat weiters die Aufgabe, die Schülerinnen und Schüler in die Lage zu versetzen, die volkswirtschaftliche und gesellschaftliche Bedeutung der Chemie in Haushalt, Wirtschaft, Alltag, Umwelt und Technik altersgemäß einzuschätzen sowie auf die Berufs- und Arbeitswelt vorzubereiten. Dies geschieht durch:
-- - Hinführen zu einem Verständnis für Stoffkreisläufe, für die Wechselbeziehung Ökonomie - Ökologie und damit zu umweltbewusstem Handeln sowie zu Energie- und Rohstoffsparen;
-- - kritische Auseinandersetzung mit den Gefahren der Anwendung naturwissenschaftlicher Erkenntnisse und ihrer Umsetzung bei Produktionsabläufen sowie mit technikfeindlichen und unwissenschaftlichen Vorurteilen;
-- - Förderung des Verständnisses chemischer Zusammenhänge in den Bereichen Haushalt, Ernährung, Hygiene, Medizin, Pharmazie, Warenkunde und Fremdenverkehr.
+- – Hinführen zu einem Verständnis für Stoffkreisläufe, für die Wechselbeziehung Ökonomie – Ökologie und damit zu umweltbewusstem Handeln sowie zu Energie- und Rohstoffsparen;
+- – kritische Auseinandersetzung mit den Gefahren der Anwendung naturwissenschaftlicher Erkenntnisse und ihrer Umsetzung bei Produktionsabläufen sowie mit technikfeindlichen und unwissenschaftlichen Vorurteilen;
+- – Förderung des Verständnisses chemischer Zusammenhänge in den Bereichen Haushalt, Ernährung, Hygiene, Medizin, Pharmazie, Warenkunde und Fremdenverkehr.
 Ferner soll der Chemieunterricht im Sinne der Persönlichkeitsentwicklung das Bewusstsein für Eigenverantwortung im beruflichen und privaten Bereich fördern und zu mündigem Freizeit- und Konsumentenverhalten führen. Dies geschieht durch:
-- - Erziehung zu Team-, Kommunikations- und Solidarfähigkeit sowie Erziehung zu Genauigkeit, Sorgfalt und Verantwortung;
-- - Förderung der Gesundheitserziehung, des Zivilschutzgedankens sowie des sicherheitsbewussten Handelns.
+- – Erziehung zu Team-, Kommunikations- und Solidarfähigkeit sowie Erziehung zu Genauigkeit, Sorgfalt und Verantwortung;
+- – Förderung der Gesundheitserziehung, des Zivilschutzgedankens sowie des sicherheitsbewussten Handelns.
 Beitrag zu den Aufgabenbereichen der Schule:
 Die Grundlagen legen zur Beurteilung von Gefahren für die Umwelt und von Umweltschutzmaßnahmen, um eine menschenwürdige Zukunft zu ermöglichen. Entscheidungskompetenz in dieser Richtung entsteht erst durch ein unverzichtbares chemisches Grundwissen. Auch die ethisch-moralische Diskussion solcher Zukunftsfragen hat dieses Grundwissen als Basis.
 Beiträge zu den Bildungsbereichen:
@@ -2170,7 +2171,7 @@ Durchgängige Gültigkeit materieller Aufbauprinzipien für sämtliche Bereiche 
 Sprache und Kommunikation:
 Unterschied zwischen Alltags- und Fachsprache/Symbolsprache sowie präziser Sprachgebrauch und präzises Argumentationsverhalten bei Planung, Beobachtung, Beschreibung und Protokollierung chemischer Vorgänge.
 Mensch und Gesellschaft:
-Bedeutung der Naturwissenschaften für den Lauf der Geschichte und die gesellschaftlichen Bedingungen, Verknüpfung der Begriffe Wirtschaft - Technik - Wertung - Verantwortung - Ethik.
+Bedeutung der Naturwissenschaften für den Lauf der Geschichte und die gesellschaftlichen Bedingungen, Verknüpfung der Begriffe Wirtschaft – Technik – Wertung – Verantwortung – Ethik.
 Kreativität und Gestaltung:
 Ästhetische und emotionale Bezüge zur stofflichen Um- und Mitwelt.
 Gesundheit und Bewegung:
@@ -2179,7 +2180,7 @@ Umgang mit Gefahr- und Altstoffen, Ernährungs- und Gesundheitserziehung, Aufkl�
 Der Chemieunterricht soll überwiegend von der Erfahrungswelt der Schülerinnen und Schüler ausgehen. Prinzipiell ist der induktive Weg zum Erkenntnisgewinn anzustreben. Dies bedeutet, dass vom Lehrerexperiment und vor allem auch vom Schülerexperiment auszugehen ist. Dabei ist den Schülerinnen und Schülern Gelegenheit zu möglichst selbstständigem Suchen, Forschen und Entdecken zu geben. Unter anderem sollen einfache Modellvorstellungen sowie das Periodensystem der Elemente für Erklärungen herangezogen werden. Bei der Formulierung von Gesetzen ist auf qualitative und Je-desto-Fassungen besonderer Wert zu legen.
 Der Unterricht soll auch durch moderne Lern- und Sozialformen (zB Teamarbeit) das Lernen im sozialen und emotionalen Bereich fördern. Darüber hinaus hat eine Auseinandersetzung mit neuen Technologien, Unterrichtssoftware und elektronischen Informationssystemen zu erfolgen.
 Bei der Unterrichtsgestaltung ist ein ausgewogenes Verhältnis von exemplarischer Vertiefung (zB durch Projektunterricht, Lehrausgänge und Exkursionen) und informierender Darbietung (womöglich unterstützt durch Experimente oder Formen des Medieneinsatzes) anzustreben.
-Chemieunterricht ist Sicherheitserziehung im weitesten Sinne. Daher muss hier ganz besonders auf Gefahren, die von Stoffen und Reaktionen ausgehen, hingewiesen werden, ohne zu dramatisieren oder zu verniedlichen. Durch den vorschriftsmäßigen Gebrauch von Sicherheitsausstattung und - Hilfen sind die Schülerinnen und Schüler beim Experimentieren auch aktiv an die Sicherheitsstandards zu gewöhnen. Die Entsorgung ist vor allem wegen der Vorbildfunktion demonstrativ sorgfältig durchzuführen.
+Chemieunterricht ist Sicherheitserziehung im weitesten Sinne. Daher muss hier ganz besonders auf Gefahren, die von Stoffen und Reaktionen ausgehen, hingewiesen werden, ohne zu dramatisieren oder zu verniedlichen. Durch den vorschriftsmäßigen Gebrauch von Sicherheitsausstattung und – Hilfen sind die Schülerinnen und Schüler beim Experimentieren auch aktiv an die Sicherheitsstandards zu gewöhnen. Die Entsorgung ist vor allem wegen der Vorbildfunktion demonstrativ sorgfältig durchzuführen.
 **Lehrstoff:**
 **Kernbereich:**
 **3. Klasse:**
@@ -2192,7 +2193,7 @@ Einsicht in ein altersgemäßes Teilchen- bzw. Atommodell.
 Verstehen des Ordnungsprinzips der Elemente.
 Kennenlernen der chemischen Symbol- und Formelsprache.
 Erkennen der chemischen Bindung als Ursache für die Vielfalt der Stoffe.
-Erwerb von Basiswissen über die Strukturen ausgewählter anorganischer und organischer Stoffe und einfachster Struktur - Wirkungsbeziehungen.
+Erwerb von Basiswissen über die Strukturen ausgewählter anorganischer und organischer Stoffe und einfachster Struktur – Wirkungsbeziehungen.
 **Grundmuster chemischer Reaktionen:**
 Qualitative Erfassung des Zusammenhanges zwischen der stofflichen und energetischen Veränderung, die durch die Zerlegung und Neubildung von Bindungen bedingt wird.
 Verstehen der Kopplung von Oxidation und Reduktion anhand einfacher Beispiele aus den Bereichen Verbrennung, Stoffwechsel, Zersetzungen, Elektrolyse, Energiequellen und Korrosion.
@@ -2234,23 +2235,23 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs
 **PHYSIK**
 **Bildungs- und Lehraufgabe:**
 Ausgehend von fachspezifischen Aspekten wird die enge Verflechtung der Physik mit anderen Naturwissenschaften bearbeitet: Der Unterrichtsgegenstand trägt zu allen Bildungsbereichen bei und soll sich keinesfalls nur auf die Darstellung physikalischer Inhalte beschränken.
-Der Unterricht hat das Ziel, den Schülerinnen und Schülern das Modelldenken der Physik (Realwelt - Modell - Modelleigenschaften - Realwelt) zu vermitteln und physikalisches Wissen in größere Zusammenhänge zu stellen.
+Der Unterricht hat das Ziel, den Schülerinnen und Schülern das Modelldenken der Physik (Realwelt – Modell – Modelleigenschaften – Realwelt) zu vermitteln und physikalisches Wissen in größere Zusammenhänge zu stellen.
 Dies geschieht durch:
-- - bewusstes Beobachten physikalischer Vorgänge;
-- - Verstehen und altersgemäßes Anwenden von typischen Denk- und Arbeitsweisen der Physik;
-- - Erkennen von Gültigkeitsgrenzen physikalischer Gesetzmäßigkeiten in alltagsbezogenen Situationen;
-- - eigenständige und handlungsorientierte Auseinandersetzung mit Problemen aus dem Erfahrungsbereich der Schülerinnen und Schüler nach Möglichkeit ausgehend von Schülerexperimenten;
-- - Entwickeln von Erklärungsversuchen beziehungsweise Modellvorstellungen und deren Anwendungen bei physikalischen Vorgängen in Natur und Technik.
+- – bewusstes Beobachten physikalischer Vorgänge;
+- – Verstehen und altersgemäßes Anwenden von typischen Denk- und Arbeitsweisen der Physik;
+- – Erkennen von Gültigkeitsgrenzen physikalischer Gesetzmäßigkeiten in alltagsbezogenen Situationen;
+- – eigenständige und handlungsorientierte Auseinandersetzung mit Problemen aus dem Erfahrungsbereich der Schülerinnen und Schüler nach Möglichkeit ausgehend von Schülerexperimenten;
+- – Entwickeln von Erklärungsversuchen beziehungsweise Modellvorstellungen und deren Anwendungen bei physikalischen Vorgängen in Natur und Technik.
 Außerdem hat der Physikunterricht den Schülerinnen und Schülern in Verbindung mit anderen Unterrichtsgegenständen die Vielschichtigkeit des Umweltbegriffes bewusst zu machen. Dadurch soll eine bessere Orientierung in der Umwelt und entsprechend verantwortungsbewusstes Handeln erreicht werden.
 Dies geschieht durch:
-- - Erkennen der kulturellen und wirtschaftlichen Bedeutung der Physik;
-- - Erkennen von Gefahren, die durch die Anwendung naturwissenschaftlich-technischer Erkenntnisse verursacht werden, und Auseinandersetzung mit problemadäquaten Maßnahmen zur Minimierung (Unfallverhütung, Verkehrserziehung, Strahlenschutz, Zivilschutz, Friedenserziehung ...);
-- - Einsicht gewinnen in die Bedeutung technischer Entwicklungen für Gesellschaft und Umwelt;
-- - Einblicke gewinnen in die Berufs- und Arbeitswelt.
+- – Erkennen der kulturellen und wirtschaftlichen Bedeutung der Physik;
+- – Erkennen von Gefahren, die durch die Anwendung naturwissenschaftlich-technischer Erkenntnisse verursacht werden, und Auseinandersetzung mit problemadäquaten Maßnahmen zur Minimierung (Unfallverhütung, Verkehrserziehung, Strahlenschutz, Zivilschutz, Friedenserziehung ...);
+- – Einsicht gewinnen in die Bedeutung technischer Entwicklungen für Gesellschaft und Umwelt;
+- – Einblicke gewinnen in die Berufs- und Arbeitswelt.
 Auf Beiträge österreichischer Wissenschafterinnen und Wissenschafter, Forscherinnen und Forscher, Technikerinnen und Techniker sowie Erfinderinnen und Erfinder ist besonders einzugehen.
 Beitrag zu den Aufgabenbereichen der Schule:
-- - Darlegung eines Zusammenhanges zwischen Modellbildung und Weltanschauung.
-- - Anwendung physikalischer Aussagen bei der Interpretation philosophischer und religiöser Erklärungsversuche über den Ursprung und die Entwicklung des Universums.
+- – Darlegung eines Zusammenhanges zwischen Modellbildung und Weltanschauung.
+- – Anwendung physikalischer Aussagen bei der Interpretation philosophischer und religiöser Erklärungsversuche über den Ursprung und die Entwicklung des Universums.
 Beiträge zu den Bildungsbereichen:
 Natur und Technik:
 Die Ziele und Aufgaben des Physikunterrichtes unterstützen alle wesentlichen Anliegen des Bildungsbereiches.
@@ -2274,91 +2275,91 @@ Bei der Formulierung von Gesetzen ist auf qualitative Je-desto-Fassungen besonde
 **2. Klasse:**
 **Die Physik bestimmt unser Leben:**
 Ausgehend vom Interesse und von Fragestellungen, die von den Schülerinnen und Schülern kommen, soll ein “motivierender Streifzug” durch unterschiedlichste Bereiche des belebten und unbelebten Naturgeschehens unternommen werden.
-- - Die für die Physik typische Denkweise kennen lernen;
-- - Unterschiede zwischen physikalischen und nicht-physikalischen Denkvorgängen erkennen.
+- – Die für die Physik typische Denkweise kennen lernen;
+- – Unterschiede zwischen physikalischen und nicht-physikalischen Denkvorgängen erkennen.
 **Die Welt in der wir uns bewegen:**
 Ausgehend von unterschiedlichen Bewegungsabläufen im Alltag, im Sport, in der Natur bzw. in der Technik sollen die Schülerinnen und Schüler ein immer tiefer gehendes Verständnis der Bewegungsmöglichkeiten, der Bewegungsursachen und der Bewegungshemmungen von belebten und unbelebten Körpern ihrer täglichen Erfahrungswelt sowie des eigenen Körpers gewinnen. Weg und Geschwindigkeit; die gleichförmige und die gleichförmig beschleunigte Bewegung; Masse und Kraft; Masse und Trägheit; Gewichtskraft und Reibungskraft.
-- - Bewegungsfördernde und bewegungshemmende Vorgänge verstehen und anwenden.
+- – Bewegungsfördernde und bewegungshemmende Vorgänge verstehen und anwenden.
 **Alle Körper bestehen aus Teilchen:**
 Ausgehend von Alltagserfahrungen sollen die Schülerinnen und Schüler immer intensiver mit dem Teilchenmodell und seinen Auswirkungen auf diverse Körpereigenschaften vertraut gemacht werden.
-- - Teilchenmodell aller Körper und wichtige Auswirkungen akzeptieren und verstehen;
-- - grundlegende Zusammenhänge zwischen dem Teilchenaufbau und grundlegenden Wärmephänomenen verstehen; Temperatur, Wärme, Wärmemenge und Wärmedehnung;
-- - grundlegendes Wissen über Entstehung und Ausbreitung des Schalls erwerben und anwenden können; Druck, Frequenz, Tonhöhe, Lautstärke, Schallgeschwindigkeit;
-- - Ursache des Schwimmens, Schwebens und Sinkens von Körpern im Wasser verstehen und anwenden können; Dichte von Stoffen, Gewichtsdruck in Flüssigkeiten und in Luft.
+- – Teilchenmodell aller Körper und wichtige Auswirkungen akzeptieren und verstehen;
+- – grundlegende Zusammenhänge zwischen dem Teilchenaufbau und grundlegenden Wärmephänomenen verstehen; Temperatur, Wärme, Wärmemenge und Wärmedehnung;
+- – grundlegendes Wissen über Entstehung und Ausbreitung des Schalls erwerben und anwenden können; Druck, Frequenz, Tonhöhe, Lautstärke, Schallgeschwindigkeit;
+- – Ursache des Schwimmens, Schwebens und Sinkens von Körpern im Wasser verstehen und anwenden können; Dichte von Stoffen, Gewichtsdruck in Flüssigkeiten und in Luft.
 **Der Traum vom Fliegen:**
 Ausgehend von Erfahrungen der Schülerinnen und Schüler sollen die wesentlichsten Vorgänge beim Fliegen nach dem Prinzip “leichter als Luft” und “schwerer als Luft” verständlich gemacht werden.
-- - Bewegungsmöglichkeiten von Kleinstkörpern, etwa Staubkörnern, Sporen oder Regentropfen verstehen;
-- - die grundlegenden Vorgänge bei einer Ballonfahrt verstehen;
-- - das “aktive” Fliegen von beispielsweise Vögeln, Schmetterlingen oder Flugzeugen auf Grund einfachster Modellvorstellungen verstehen.
+- – Bewegungsmöglichkeiten von Kleinstkörpern, etwa Staubkörnern, Sporen oder Regentropfen verstehen;
+- – die grundlegenden Vorgänge bei einer Ballonfahrt verstehen;
+- – das “aktive” Fliegen von beispielsweise Vögeln, Schmetterlingen oder Flugzeugen auf Grund einfachster Modellvorstellungen verstehen.
 **3. Klasse:**
 **Unser Leben im “Wärmebad”:**
 Ausgehend von Alltagserfahrungen sollen die Schülerinnen und Schüler ein immer tiefergehendes Verständnis der thermischen Vorgänge in der unbelebten und belebten Welt gewinnen.
-- - Die Alltagsbegriffe “Wärme” und “Kälte” als Bewegungsenergie der Aufbauteilchen der Körper sowie den Unterschied zwischen “Wärme” und “Temperatur” verstehen;
-- - modellartig verschiedene Formen des Wärmetransportes und wichtige Folgerungen erklären können; Wärmeleitung, Wärmeströmung, Wärmestrahlung;
-- - die Bedeutung der Wärmeenergie für Lebewesen in ihrer Umwelt erkennen;
-- - die Bedeutung der Wärmeenergie im wirtschaftlichen und ökologischen Zusammenhang sehen;
-- - Zustandsänderungen und dabei auftretende Energieumsetzungen mit Hilfe des Teilchenmodells erklären können;
-- - Einsichten in globale und lokale Wettervorgänge und Klimaerscheinungen gewinnen (Jahreszeit, Wasserkreislauf auf der Erde, Meeresströmungen, Windsysteme).
+- – Die Alltagsbegriffe “Wärme” und “Kälte” als Bewegungsenergie der Aufbauteilchen der Körper sowie den Unterschied zwischen “Wärme” und “Temperatur” verstehen;
+- – modellartig verschiedene Formen des Wärmetransportes und wichtige Folgerungen erklären können; Wärmeleitung, Wärmeströmung, Wärmestrahlung;
+- – die Bedeutung der Wärmeenergie für Lebewesen in ihrer Umwelt erkennen;
+- – die Bedeutung der Wärmeenergie im wirtschaftlichen und ökologischen Zusammenhang sehen;
+- – Zustandsänderungen und dabei auftretende Energieumsetzungen mit Hilfe des Teilchenmodells erklären können;
+- – Einsichten in globale und lokale Wettervorgänge und Klimaerscheinungen gewinnen (Jahreszeit, Wasserkreislauf auf der Erde, Meeresströmungen, Windsysteme).
 **Elektrische Phänomene sind allgegenwärtig:**
 Ausgehend von Alltagserfahrungen sollen die Schülerinnen und Schüler immer intensiver mit grundlegenden elektrischen Vorgängen im technischen Alltag und in Naturvorgängen vertraut gemacht werden.
-- - Auswirkungen der elektrisch geladenen Atombausteine auf makroskopische Vorgänge qualitativ verstehen;
-- - verschiedene Spannungsquellen als Energieumformer und einfache Stromkreise verstehen; Gleichstrom und Wechselstrom, Stromstärke, Spannung, Widerstand, das Ohm`sche Gesetz;
-- - elektrische Erscheinungen in Technik und Natur erklären können.
+- – Auswirkungen der elektrisch geladenen Atombausteine auf makroskopische Vorgänge qualitativ verstehen;
+- – verschiedene Spannungsquellen als Energieumformer und einfache Stromkreise verstehen; Gleichstrom und Wechselstrom, Stromstärke, Spannung, Widerstand, das Ohm`sche Gesetz;
+- – elektrische Erscheinungen in Technik und Natur erklären können.
 **Elektrotechnik macht vieles möglich:**
 Ausgehend von Erfahrungen der Schülerinnen und Schüler soll ein grundlegendes Verstehen von Aufbau und Wirkungsweise wichtiger elektrischer Geräte erreicht und die Wichtigkeit von Schutz- und Sparmaßnahmen erkannt werden.
-- - Energieumformung, Arbeitsverrichtung und Wirkungsgrad wichtiger Elektrogeräte verstehen;
-- - grundlegendes Sicherheitsbewusstsein im Umgang mit elektrischen Einrichtungen entwickeln (Arten von Sicherungen und Isolation);
-- - Einsicht in die ökologische Bedeutung von Energiesparmaßnahmen gewinnen und ökologische Handlungskompetenz aufbauen.
+- – Energieumformung, Arbeitsverrichtung und Wirkungsgrad wichtiger Elektrogeräte verstehen;
+- – grundlegendes Sicherheitsbewusstsein im Umgang mit elektrischen Einrichtungen entwickeln (Arten von Sicherungen und Isolation);
+- – Einsicht in die ökologische Bedeutung von Energiesparmaßnahmen gewinnen und ökologische Handlungskompetenz aufbauen.
 **4. Klasse:**
 **Elektrizität bestimmt unser Leben:**
 Ausgehend von Alltagserfahrungen sollen die Schülerinnen und Schüler ein immer tiefergehendes Verständnis von technischer Erzeugung und Konsum von Elektroenergie gewinnen.
-- - Einsicht in den Zusammenhang zwischen elektrischer und magnetischer Energie gewinnen; Permanentmagnet und Elektromagnet; elektromagnetische Induktion;
-- - grundlegendes Wissen über Herstellung, Transport und “Verbrauch” elektrischer Energie erwerben (Generator und Transformator);
-- - Gefahren des elektrischen Stromflusses erkennen und sicherheitsbewusstes Handeln erreichen;
-- - Einsichten in Funktionsprinzipien technischer Geräte aus dem Interessensbereich der Schülerinnen und Schüler gewinnen (Elektromotor).
+- – Einsicht in den Zusammenhang zwischen elektrischer und magnetischer Energie gewinnen; Permanentmagnet und Elektromagnet; elektromagnetische Induktion;
+- – grundlegendes Wissen über Herstellung, Transport und “Verbrauch” elektrischer Energie erwerben (Generator und Transformator);
+- – Gefahren des elektrischen Stromflusses erkennen und sicherheitsbewusstes Handeln erreichen;
+- – Einsichten in Funktionsprinzipien technischer Geräte aus dem Interessensbereich der Schülerinnen und Schüler gewinnen (Elektromotor).
 **Die Welt des Sichtbaren:**
 Ausgehend von Alltagserfahrungen sollen die Schülerinnen und Schüler grundlegendes Verständnis über Entstehung und Ausbreitungsverhalten des Lichtes erwerben und anwenden können.
-- - Die Voraussetzungen für die Sichtbarkeit von Körpern erkennen und die Folgeerscheinungen der geradlinigen Lichtausbreitung verstehen;
-- - Funktionsprinzipien optischer Geräte und deren Grenzen bei der Bilderzeugung verstehen und Einblicke in die kulturhistorische Bedeutung gewinnen (ebener und gekrümmter Spiegel; Brechung und Totalreflexion, Fernrohr und Mikroskop);
-- - grundlegendes Wissen über das Zustandekommen von Farben in der Natur erwerben.
+- – Die Voraussetzungen für die Sichtbarkeit von Körpern erkennen und die Folgeerscheinungen der geradlinigen Lichtausbreitung verstehen;
+- – Funktionsprinzipien optischer Geräte und deren Grenzen bei der Bilderzeugung verstehen und Einblicke in die kulturhistorische Bedeutung gewinnen (ebener und gekrümmter Spiegel; Brechung und Totalreflexion, Fernrohr und Mikroskop);
+- – grundlegendes Wissen über das Zustandekommen von Farben in der Natur erwerben.
 **Gekrümmte Wege auf der Erde und im Weltall:**
 Ausgehend von Alltagserfahrungen sollen die Schülerinnen und Schüler ein immer tiefergehendes Verständnis der Auswirkungen von Kräften auf das Bewegungsverhalten von Körpern gewinnen.
-- - Eine Bewegung längs einer gekrümmten Bahn als Folge der Einwirkung einer Querkraft verstehen; Zentripetalkraft;
-- - die Gewichtskraft als Gravitationskraft deuten können;
-- - Bewegungen von Planeten und Satelliten grundlegend erklären können.
+- – Eine Bewegung längs einer gekrümmten Bahn als Folge der Einwirkung einer Querkraft verstehen; Zentripetalkraft;
+- – die Gewichtskraft als Gravitationskraft deuten können;
+- – Bewegungen von Planeten und Satelliten grundlegend erklären können.
 **Das radioaktive Verhalten der Materie:**
 Ausgehend von Alltagsvorstellungen der Schülerinnen und Schüler soll ein grundlegendes Verständnis wichtiger Vorgänge in Atomkernen erzielt werden.
-- - Einsichten in Veränderungen im Atomkern als Ursache der “Radioaktivität” gewinnen (Eigenschaften von Alpha-, Beta- und Gammastrahlen);
-- - radioaktiven Zerfall als ständig auftretenden Vorgang erkennen;
-- - grundlegende Vorgänge bei der Energieumsetzung in der Sonne, in Sternen und bei Kernreaktionen verstehen können (Kernfusion, Kernspaltung).
+- – Einsichten in Veränderungen im Atomkern als Ursache der “Radioaktivität” gewinnen (Eigenschaften von Alpha-, Beta- und Gammastrahlen);
+- – radioaktiven Zerfall als ständig auftretenden Vorgang erkennen;
+- – grundlegende Vorgänge bei der Energieumsetzung in der Sonne, in Sternen und bei Kernreaktionen verstehen können (Kernfusion, Kernspaltung).
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
 **MUSIKERZIEHUNG**
 **Bildungs- und Lehraufgabe:**
 Der Musikunterricht soll einen selbstständigen, weiterführenden Umgang mit Musik unter Beachtung altersspezifischer Voraussetzungen auf der Basis von Handlungsorientiertheit, Aktualität, kultureller Tradition und Lebensnähe vermitteln. Dies soll in der aktiven Auseinandersetzung mit möglichst vielen musikalischen Bereichen, Epochen und Ausdrucksformen erfolgen. Dabei sollen ästhetische Wahrnehmungsfähigkeit, Vorstellungskraft, Ausdrucksfähigkeit und Fantasie der Schülerinnen und Schüler eine Erweiterung und Differenzierung erfahren.
 Ausgehend von den Vorkenntnissen der Schülerinnen und Schüler sind deren musikalische Fertigkeiten systematisch und aufbauend weiterzuentwickeln. Dabei soll im Laufe der vier Unterrichtsjahre ein Repertoire an Liedern, Tänzen und Hörbeispielen entwickelt und gefestigt werden. Durch die Beschäftigung mit Musik sollen Konzentrationsfähigkeit, Leistungsbereitschaft, Selbstdisziplin, Teamfähigkeit, Kommunikationsfähigkeit und Toleranz gefördert werden.
-Die Vernetzung von Musik und Lebenswelt und die gesellschaftliche Bedeutung von Musik sollen - auch mit Hilfe von fächerübergreifendem Unterricht - erkannt werden. Dazu gehört auch das Erfahren und das Wissen um die psychischen, physischen, sozialen, manipulierenden und therapeutischen Wirkungen von Musik und deren Nutzung.
+Die Vernetzung von Musik und Lebenswelt und die gesellschaftliche Bedeutung von Musik sollen – auch mit Hilfe von fächerübergreifendem Unterricht – erkannt werden. Dazu gehört auch das Erfahren und das Wissen um die psychischen, physischen, sozialen, manipulierenden und therapeutischen Wirkungen von Musik und deren Nutzung.
 Kritikfähigkeit und Bewertung musikalischen Geschehens und künstlerischer Leistungen sollen unter Anwendung fachkundiger Äußerung geschult werden. Musik soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die eigene Berufswahl erkannt werden. In die Wechselwirkungen von Musik und Wirtschaft soll anhand regionaler und überregionaler Gegebenheiten Einsicht gewonnen werden.
 Besonderer Wert ist auf die Bewusstmachung der musikalischen Identität Österreichs im historischen, regionalen und internationalen Kontext zu legen.
 Beitrag zu den Aufgabenbereichen der Schule:
-- - Musik als wesentlicher Bestandteil in Kult und Religion.
-- - Religion und Weltanschauung als Impuls für kompositorisches Schaffen.
-- - Musik als nonverbale, wertprägende Sprache, die auf Empfinden, Vitalität, Gemüt, Atmosphäre, Zusammengehörigkeitsgefühl, Gemeinschaftserlebnis wirkt.
-- - Musik als Spiegel und Former des Lebensgefühls und des Zeitgeistes.
+- – Musik als wesentlicher Bestandteil in Kult und Religion.
+- – Religion und Weltanschauung als Impuls für kompositorisches Schaffen.
+- – Musik als nonverbale, wertprägende Sprache, die auf Empfinden, Vitalität, Gemüt, Atmosphäre, Zusammengehörigkeitsgefühl, Gemeinschaftserlebnis wirkt.
+- – Musik als Spiegel und Former des Lebensgefühls und des Zeitgeistes.
 Beiträge zu den Bildungsbereichen:
 Sprache und Kommunikation:
 Verständigungsmöglichkeiten über die Sprache hinaus; Textgestaltung mit musikalischen Mitteln; künstlerischer und physiologischer Umgang mit der eigenen Stimme; fachkundige Äußerungen über Musik; multikulturelles Verständnis; Wirkung von Medien.
 Mensch und Gesellschaft:
-Musik als Spiegel der Gesellschaft, Jugendkultur; kritisches Konsumverhalten - sinnvolle Freizeitgestaltung; gesellschaftliches Verhalten und Erleben im Kulturbetrieb - Verständnis für künstlerische Lebenswelt; Musik als Wirtschaftsfaktor - Musikland Österreich - Berufswelt Musik; Entwicklung des Kulturverständnisses durch Toleranz und Kritikfähigkeit; kreativer Umgang mit neuen Medien; Erziehung zur Genauigkeit.
+Musik als Spiegel der Gesellschaft, Jugendkultur; kritisches Konsumverhalten – sinnvolle Freizeitgestaltung; gesellschaftliches Verhalten und Erleben im Kulturbetrieb – Verständnis für künstlerische Lebenswelt; Musik als Wirtschaftsfaktor – Musikland Österreich – Berufswelt Musik; Entwicklung des Kulturverständnisses durch Toleranz und Kritikfähigkeit; kreativer Umgang mit neuen Medien; Erziehung zur Genauigkeit.
 Natur und Technik:
 Akustik und Instrumentenkunde; physiologische Grundlagen des Hörens und der Stimme; analytische und kreative Problemlösungsstrategien.
 Gesundheit und Bewegung:
-Künstlerische Komponente von Bewegung; Schulung der Motorik; Sich-Bewusstmachen von Raum-Zeit-Dynamik-Verbindungen; Vernetzung beider Gehirnhälften - musiktherapeutische Ansätze; Entwicklung von Wohlbefinden, Beruhigung - Stimulierung; Schärfung der Sinne - Wahrnehmungserweiterung; Bereitschaft zu Ausdauer, Konzentration und Selbstdisziplin; Beitrag zur positiven Lebensgestaltung.
+Künstlerische Komponente von Bewegung; Schulung der Motorik; Sich-Bewusstmachen von Raum-Zeit-Dynamik-Verbindungen; Vernetzung beider Gehirnhälften – musiktherapeutische Ansätze; Entwicklung von Wohlbefinden, Beruhigung – Stimulierung; Schärfung der Sinne – Wahrnehmungserweiterung; Bereitschaft zu Ausdauer, Konzentration und Selbstdisziplin; Beitrag zur positiven Lebensgestaltung.
 Kreativität und Gestaltung:
-Fertigkeiten der Reproduktion, Produktion und Improvisation durch Singen, Musizieren, Bewegen, Gestalten; Entwicklung der Fantasie, Spontaneität und Kreativität - individuell und in Gemeinschaft; nonverbale Kommunikation; emotionale Intelligenz - emotionale Befindlichkeit mit Musik.
+Fertigkeiten der Reproduktion, Produktion und Improvisation durch Singen, Musizieren, Bewegen, Gestalten; Entwicklung der Fantasie, Spontaneität und Kreativität – individuell und in Gemeinschaft; nonverbale Kommunikation; emotionale Intelligenz – emotionale Befindlichkeit mit Musik.
 **Didaktische Grundsätze:**
 Die Lehrplanbereiche vokales Musizieren, instrumentales Musizieren, Bewegen, Gestalten, Hören und Grundwissen sind immer im Zusammenhang zu sehen und sollen dem jeweiligen Lernziel entsprechend vernetzt werden. Dabei sind fächerübergreifende und fächerverbindende Aspekte besonders zu berücksichtigen.
-Grundlage für theoretisches Wissen soll das musikalische Handeln - auch mit improvisatorischen Mitteln - und der Zusammenhang mit dem musikalischen Werk sein. Die einzelnen Stufen: Kennenlernen - Erfahren und Erleben - Erlernen, Erarbeiten und Üben - Wissen und Anwenden (rezeptiv, reproduktiv, kreativ) sind zielorientiert einzusetzen. Ausgehend von den Erfahrungen der Schülerinnen und Schüler soll das Interesse für die vielfältigen Ausdrucksformen in der Musik aus verschiedenen Epochen und Kulturkreisen vor allem praxisorientiert geweckt und weiterentwickelt werden. Dabei sind auch regionale musikalische Traditionen zu berücksichtigen.
+Grundlage für theoretisches Wissen soll das musikalische Handeln – auch mit improvisatorischen Mitteln – und der Zusammenhang mit dem musikalischen Werk sein. Die einzelnen Stufen: Kennenlernen – Erfahren und Erleben – Erlernen, Erarbeiten und Üben – Wissen und Anwenden (rezeptiv, reproduktiv, kreativ) sind zielorientiert einzusetzen. Ausgehend von den Erfahrungen der Schülerinnen und Schüler soll das Interesse für die vielfältigen Ausdrucksformen in der Musik aus verschiedenen Epochen und Kulturkreisen vor allem praxisorientiert geweckt und weiterentwickelt werden. Dabei sind auch regionale musikalische Traditionen zu berücksichtigen.
 Instrumente, Materialien, Medien und aktuelle Technologien sind mit einzubeziehen. Durch selbstständiges Lernen in verschiedensten Sozialformen soll das Interesse gefördert, der Lernerfolg gesichert und zu partnerschaftlichem und kommunikativem Verhalten beigetragen werden.
 Die Schülerinnen und Schüler sollen den Lehrer bzw. die Lehrerin im Unterricht musikalisch tätig erleben.
 Ein unerlässlicher Bestandteil der Unterrichtsgestaltung ist die aktive Einbeziehung von Künstlerinnen, Künstlern, Expertinnen und Experten sowie die Verbindung zum regionalen und überregionalen Kulturleben in und außerhalb der Schule.
@@ -2401,8 +2402,8 @@ Die eigene Gestaltungsarbeit soll Einsichten in die Zusammenhänge von Produkt u
 Die Ergänzung und Relativierung der subjektiven Erfahrungen durch grundlegendes Sachwissen zielt auf Erweiterung der Wahrnehmungs-, Erkenntnis- und Handlungsqualitäten im visuellen Bereich. Neben der Entwicklung persönlicher Erlebnisfähigkeit und Freude an bildender Kunst sollen auch verstandesmäßige Zugänge eröffnet und das reflektorische und kritische Potenzial von Kunstwerken in altersgemäßer Form bewusst gemacht werden. In gleicher Weise soll eine sachliche Basis für die kreative und verantwortungsbewusste Nutzung der neuen Medien und das persönliche Engagement in Fragen der Umweltgestaltung gelegt werden.
 Die Lernchancen des Faches reichen über fachspezifische Kenntnisse und Fertigkeiten hinaus. Die mit der eigenständigen Gestaltungsarbeit verbundene Selbsterfahrung, die Förderung der Kreativität, der Handlungsbereitschaft und der Freude am eigenen Tun können ebenso wie die Wertschätzung ästhetischer Vielfalt und die Entwicklung kulturellen Bewusstseins und kultureller Toleranz wichtige Beiträge zur Persönlichkeitsbildung und zur Wahrnehmung sozialer Verantwortung leisten.
 Beitrag zu den Aufgabenbereichen der Schule:
-- - Verknüpfung ästhetischer Anforderungen mit ethischen Grundeinstellungen und Weltanschauungen.
-- - Einblicke in historische, ethische und ökonomische Bedingungsfelder künstlerischer Prozesse.
+- – Verknüpfung ästhetischer Anforderungen mit ethischen Grundeinstellungen und Weltanschauungen.
+- – Einblicke in historische, ethische und ökonomische Bedingungsfelder künstlerischer Prozesse.
 Beiträge zu den Bildungsbereichen:
 Sprache und Kommunikation:
 Verbinden sprachlicher und bildhafter Kommunikationsmittel; mediengerechte Gestaltung von Mitteilungen; Verbalisieren ästhetischer Erfahrungen.
@@ -2415,7 +2416,7 @@ Erweiterung und Differenzierung der sinnlichen Wahrnehmungs- und Erkenntnisfähi
 Gesundheit und Bewegung:
 Förderung von motorischen und sensorischen Fähigkeiten; der menschliche Körper als Ausdrucksmittel und künstlerisches Medium.
 **Didaktische Grundsätze:**
-Themen und Aufgabenstellungen müssen auf jeder Schulstufe die drei Bereiche bildende Kunst - visuelle Medien - Umweltgestaltung und Alltagsästhetik behandeln. Im Unterabschnitt Sachgebiete gibt der Lehrplan stichwortartig Hinweise auf eine mögliche Aufgliederung. Auswahl und Schwerpunktsetzung liegen in der Verantwortung der Lehrenden, müssen sich für den Kernbereich aber an den im Unterabschnitt Lehrstoff genannten Zielen orientieren. Durch entsprechende Themenwahl und Akzentuierung können auch mehrere der drei Bereiche gleichzeitig angesprochen werden (zB: Architektur als Kunstwerk, Propagandamedium und gestalteter Lebensraum).
+Themen und Aufgabenstellungen müssen auf jeder Schulstufe die drei Bereiche bildende Kunst – visuelle Medien – Umweltgestaltung und Alltagsästhetik behandeln. Im Unterabschnitt Sachgebiete gibt der Lehrplan stichwortartig Hinweise auf eine mögliche Aufgliederung. Auswahl und Schwerpunktsetzung liegen in der Verantwortung der Lehrenden, müssen sich für den Kernbereich aber an den im Unterabschnitt Lehrstoff genannten Zielen orientieren. Durch entsprechende Themenwahl und Akzentuierung können auch mehrere der drei Bereiche gleichzeitig angesprochen werden (zB: Architektur als Kunstwerk, Propagandamedium und gestalteter Lebensraum).
 Die vertiefende und mehrdimensionale Auseinandersetzung mit ausgewählten Themen- und Problemstellungen sowie Vernetzungs- und Transferleistungen sind wichtiger als die Behandlung einer möglichst großen Anzahl von Aufgaben.
 Motivation der Schülerinnen und Schüler und deren Freude an eigenständiger bildnerischer Tätigkeit sollen zentrale Aspekte der Aufgabenstellungen sein.
 Die Unterrichtssequenzen sollen praktische Gestaltungsaufgaben gleichwertig mit der Reflexion und mit einer altersgemäßen Vermittlung von Sachinformationen verbinden und die Auseinandersetzung der Schülerinnen und Schüler mit ihren eigenen Arbeiten einschließen.
@@ -2452,7 +2453,7 @@ Selbstdarstellung: Körpersprache, Mode, Make-up.
 **1. und 2. Klasse:**
 Themen und Aufgabenstellungen zielen auf die Aneignung grundlegender Erfahrungen, Fertigkeiten und Kenntnisse. Durch das eigenständige Lösen von Gestaltungsaufgaben sollen die Schülerinnen und Schüler visuelle Darstellungsformen für Sachverhalte, Ideen und Konzepte finden und ihren Gedanken, Gefühlen, Fantasien und Utopien mit bildnerischen Mitteln Ausdruck verleihen lernen. Durch die Reflexion der eigenen Gestaltungsleistungen und durch die Auseinandersetzung mit Werken der bildenden Kunst, mit visuellen Medien, mit Themen der Umweltgestaltung und Alltagsästhetik sollen erste Einblicke in Struktur und Funktion visueller Gestaltung gewonnen werden. Die Schülerinnen und Schüler sollen erfahren, dass visuelle Wahrnehmung in vielen Fällen durch haptische, akustische und andere Sinneseindrücke unterstützt und wesentlich mitbestimmt wird.
 **1. Klasse:**
-Im spielerischen Umgang mit den bildnerischen Mitteln unterschiedliche Gestaltungsweisen und Techniken kennen und zur Visualisierung altersgemäßer Themenstellungen anwenden lernen; visuelle Wahrnehmungen sprachlich mitteilen können; erste Erfahrungen im Umgang mit neuen Bildmedien erwerben; Werke der bildenden Kunst kennen lernen - nach Möglichkeit im Zusammenhang mit der eigenen bildnerischen Tätigkeit; Situationen der Umweltgestaltung im persönlichen Umfeld wahrnehmen, eigene Ansprüche formulieren und visuell darstellen lernen.
+Im spielerischen Umgang mit den bildnerischen Mitteln unterschiedliche Gestaltungsweisen und Techniken kennen und zur Visualisierung altersgemäßer Themenstellungen anwenden lernen; visuelle Wahrnehmungen sprachlich mitteilen können; erste Erfahrungen im Umgang mit neuen Bildmedien erwerben; Werke der bildenden Kunst kennen lernen – nach Möglichkeit im Zusammenhang mit der eigenen bildnerischen Tätigkeit; Situationen der Umweltgestaltung im persönlichen Umfeld wahrnehmen, eigene Ansprüche formulieren und visuell darstellen lernen.
 **2. Klasse:**
 Bildnerische Techniken und Gestaltungsweisen einer gestellten Aufgabe sinnvoll zuordnen können, experimentelle Verfahren als Impuls nutzen lernen; die Wahrnehmung von Bildern und Zeichen der alltäglichen Lebenswelt bewusst machen und erörtern können; die neuen Bildmedien im Rahmen von Gestaltungsaufgaben als Werkzeug kennen lernen; über Teilaspekte erste Einblicke in die komplexe Struktur von Kunstwerken erhalten und Erkenntnisse für eigene Gestaltungsleistungen nutzen lernen; Umweltgestaltung als Gemeinschaftsaufgabe erkennen und in der Bearbeitung altersgemäßer Gestaltungsaufgaben eigene Konzepte mit den Entwürfen anderer abstimmen und optimieren lernen.
 **3. und 4. Klasse:**
@@ -2475,8 +2476,8 @@ Steigerung der Sensibilität durch sinnliches Erleben beim Verarbeiten verschied
 Ermöglichen von sozialen Erfahrungen und Hinführen zu verantwortungsvollem Handeln für eine menschengerechte Umweltgestaltung:
 Kooperationsbereitschaft und Teamfähigkeit bei Planungs- und Herstellungsprozessen aufbauen; Mitgestaltung des gemeinschaftlichen Lebensraumes; Gesundheitsaspekte bei der Auswahl von Materialien und Technologien bei baubiologischen und ökologischen Überlegungen berücksichtigen.
 Beitrag zu den Aufgabenbereichen der Schule:
-- - Durch die Abschätzung der Technikfolgen entsteht moralische und ethische Kompetenz für die Auswirkungen menschlichen Tuns.
-- - Verantwortungsbewusster Umgang mit den begrenzten Ressourcen der Erde.
+- – Durch die Abschätzung der Technikfolgen entsteht moralische und ethische Kompetenz für die Auswirkungen menschlichen Tuns.
+- – Verantwortungsbewusster Umgang mit den begrenzten Ressourcen der Erde.
 Beiträge zu den Bildungsbereichen:
 Sprache und Kommunikation:
 Aneignung entsprechender Fachterminologie und Förderung der Kommunikationsfähigkeit bei der Analyse von Werkstücken.
@@ -2514,10 +2515,10 @@ Der Ort:
 Auseinandersetzung mit der Lage eines Bauwerks, seinem Außenraum, seiner unmittelbaren Umgebung und seinem größeren Umfeld durch Erkundung von realen Situationen und geeigneten Plandarstellungen.
 Das Bauwerk:
 Kennenlernen von Kategorien zur Unterscheidung nach:
-- - Nutzung und Raumbedarf: Wohnbau, Industrie- und Bürobau, Sonderbau (Kirche, Schule, Krankenhaus, ...);
-- - Gestaltung und Form;
-- - Konstruktionen: Massivbauweise, Skelettbauweise;
-- - Baumaterialien.
+- – Nutzung und Raumbedarf: Wohnbau, Industrie- und Bürobau, Sonderbau (Kirche, Schule, Krankenhaus, ...);
+- – Gestaltung und Form;
+- – Konstruktionen: Massivbauweise, Skelettbauweise;
+- – Baumaterialien.
 Das Wohnen:
 Erleben und verbalisieren unterschiedlicher Raumeindrücke sowie individuelles und gemeinsames Entwickeln von Fantasien und Modellen.
 **3. und 4. Klasse:**
@@ -2527,7 +2528,7 @@ Das Bauwerk:
 Einsichten gewinnen in grundlegende Gestaltungsprinzipien und funktionale Anforderungen durch Erleben und Vergleichen von unterschiedlichen Gebäudetypen. Auseinandersetzung mit zukunftsorientierten Technologien im Bau- und Energiebereich.
 Das Wohnen:
 Entwickeln von Konzepten für das Wohnen von Menschen mit ähnlichen oder unterschiedlichen Bedürfnissen. Auseinandersetzung mit Ausstattung und Funktionalität von Wohnräumen.
-**Produktgestaltung - Design:**
+**Produktgestaltung – Design:**
 Bei der Auseinandersetzung mit den Inhalten “Gebrauchsgut” und “Werkzeug” sollen die Schülerinnen und Schüler Einsichten und Kompetenzen für die Herstellung und Nutzung von Produkten gewinnen.
 Durch das Erarbeiten eines Anforderungskatalogs am Beginn jeder Aufgabe sollen sie Kriterien für die Beurteilung von Produkten entwickeln. Beim Erstellen einer Produktanalyse sollen Zusammenhänge zwischen Form, Funktion, Werkstoff, Ökologie und Ökonomie hergestellt werden und zu konsumkritischem Verhalten führen.
 **1. und 2. Klasse:**
@@ -2548,12 +2549,12 @@ Gewinnen von Einsichten in einfache mechanische Vorgänge an Maschinen durch Unt
 Strömungstechnik:
 Durch Fertigung von Flug- oder Schiffsmodellen, Wind- oder Wasserrädern sollen Einsichten in Grundprinzipien von Maschinen, die Luft- und Wasserströmungen nutzen, gewonnen werden.
 Elektrotechnik:
-Gewinnen von Einsichten in einfache elektrische Schaltungen oder Anlagen und Erarbeiten einfacher Schaltpläne; Anwendung verschiedener Arten von Stromquellen und Verbrauchern - vor allem auch in Verbindung mit Aufgaben aus anderen Lehrplanbereichen.
+Gewinnen von Einsichten in einfache elektrische Schaltungen oder Anlagen und Erarbeiten einfacher Schaltpläne; Anwendung verschiedener Arten von Stromquellen und Verbrauchern – vor allem auch in Verbindung mit Aufgaben aus anderen Lehrplanbereichen.
 **3. und 4. Klasse**
 Mechanik:
 Gewinnen von Einsichten in verschiedene Antriebs-, Lenkungs- und Steuerungssysteme; Erkennen der Problematik von Energieeinsatz und Wirkungsgrad bei Fahrzeugen und Maschinen.
 Strömungstechnik:
-Erweitern und Vertiefen des Verständnisses für verschiedene Funktionsweisen aus dem Bereich der Hydro- und Aerodynamik. Einsatz verschiedener Antriebs- und Steuerungssysteme bei Schiffs- und Flugmodellen, Kraft- und Energiemaschinen - gegebenenfalls unter Einbeziehung der Elektrotechnik.
+Erweitern und Vertiefen des Verständnisses für verschiedene Funktionsweisen aus dem Bereich der Hydro- und Aerodynamik. Einsatz verschiedener Antriebs- und Steuerungssysteme bei Schiffs- und Flugmodellen, Kraft- und Energiemaschinen – gegebenenfalls unter Einbeziehung der Elektrotechnik.
 Elektrotechnik:
 Lesen und Verstehen von elektrischen und einfachen elektronischen Schaltplänen. Erarbeiten der Funktionsweise von Bauteilen und Anwenden bei einfachen Grundschaltungen insbesondere zum Regeln und Steuern.
 **Erweiterungsbereich:**
@@ -2564,19 +2565,19 @@ Der Textilunterricht soll die Tätigkeitsbereiche Kleiden, Wohnen, Gestalten, Ar
 Der Unterricht hat das Ziel, alle Schülerinnen und Schüler auf die Bewältigung der in diesen Bereichen auftretenden Alltagssituationen vorzubereiten und sie zu befähigen, diese selbstständig, kritisch und kreativ zu meistern. Dabei sind neben der Schwerpunktsetzung im textilen Bereich auch technische Aspekte zu beachten.
 Die handlungsorientierte Methode des Faches soll die Vernetzung links- und rechtssphäriger Fähigkeiten, also intellektuellen Faktenwissens und vernetzt-konzeptuellen Denkens, ermöglichen. Auf Grund des lebenspraktischen Bezuges des Faches sollen Qualifikationen vermittelt werden, die es den Schülerinnen und Schüler ermöglichen, an der aktiven, kritischen und kreativen Gestaltung ihrer Umwelt teilzunehmen, Teamfähigkeit, Genauigkeit, Konzentration und Ausdauer zu schulen und dabei Wege zur Selbstverwirklichung zu finden. Dem Interesse der Schüler und Schülerinnen am Experimentieren mit textilen Materialien und Arbeitstechniken, an der spontanen Gestaltungsfreude, an der eigenen sowie an der Kleidung der Mitmenschen, am Verkleiden und am Spielen sollen entsprechende Freiräume zur Entfaltung schöpferischer Fähigkeiten gewährt werden.
 Folgende Kompetenzen sollen vermittelt werden:
-- - Fähigkeiten zur Informationsbeschaffung auf dem Textilsektor, zur Feststellung eigener Bedürfnisse, zur individuellen Auswahl von Textilien, zur nonverbalen Kommunikation und zum kritischen Konsumverhalten.
+- – Fähigkeiten zur Informationsbeschaffung auf dem Textilsektor, zur Feststellung eigener Bedürfnisse, zur individuellen Auswahl von Textilien, zur nonverbalen Kommunikation und zum kritischen Konsumverhalten.
 Das kann unter anderem erreicht werden durch:
-- - Entwicklung emotionaler, imaginativer und manueller Fähigkeiten;
-- - Entwicklung der Sensibilität für Farbe, Musterung, Kontrast, Material, Form, Proportion;
-- - Entfaltung der subjektiven Kulturfähigkeit in den Bereichen Kleidung und Wohnen;
-- - Aufbau eines Problembewusstseins für gesellschaftliche und psychologische Zwänge und für die Komplexität technisch-ökonomischer Zusammenhänge;
-- - Erleben von eigenen Werthaltungen und Wertentscheidungen, Begründung von Werturteilen;
-- - Fertigkeiten in den textilen Grundtechniken unter Berücksichtigung funktionaler, soziologischer, ökologischer und ökonomischer Gesichtspunkte in den Bereichen Kleidung - Mode, Raumgestaltung - Wohnen, Produktgestaltung - Produktanalyse;
-- - Kenntnisse der Eigenschaften, Einsatzmöglichkeiten und Gestaltungskriterien textiler Materialien sowie Kenntnisse bezüglich textilen Kulturgutes der eigenen und anderer Kulturen.
+- – Entwicklung emotionaler, imaginativer und manueller Fähigkeiten;
+- – Entwicklung der Sensibilität für Farbe, Musterung, Kontrast, Material, Form, Proportion;
+- – Entfaltung der subjektiven Kulturfähigkeit in den Bereichen Kleidung und Wohnen;
+- – Aufbau eines Problembewusstseins für gesellschaftliche und psychologische Zwänge und für die Komplexität technisch-ökonomischer Zusammenhänge;
+- – Erleben von eigenen Werthaltungen und Wertentscheidungen, Begründung von Werturteilen;
+- – Fertigkeiten in den textilen Grundtechniken unter Berücksichtigung funktionaler, soziologischer, ökologischer und ökonomischer Gesichtspunkte in den Bereichen Kleidung – Mode, Raumgestaltung – Wohnen, Produktgestaltung – Produktanalyse;
+- – Kenntnisse der Eigenschaften, Einsatzmöglichkeiten und Gestaltungskriterien textiler Materialien sowie Kenntnisse bezüglich textilen Kulturgutes der eigenen und anderer Kulturen.
 Beitrag zu den Aufgabenbereichen der Schule:
-- - Näherbringen von Symbolen;
-- - Wertschätzung der Arbeit, Werthaltungen;
-- - verantwortliches Handeln.
+- – Näherbringen von Symbolen;
+- – Wertschätzung der Arbeit, Werthaltungen;
+- – verantwortliches Handeln.
 Beiträge zu den Bildungsbereichen:
 Sprache und Kommunikation:
 Möglichkeiten der nonverbalen Kommunikation vom “Be-Greifen” bis zur Auseinandersetzung mit Textilien als Medium visueller Botschaften; Entwickeln einer Fachsprache.
@@ -2603,69 +2604,69 @@ Durch die Auseinandersetzung mit textilen Materialien und Techniken sollen probl
 Für den praxisorientierten Unterricht empfiehlt sich die Nutzung von geeigneten Spezialunterrichtsräumen mit entsprechender Ausstattung.
 **Lehrstoff:**
 **Kernbereich:**
-**Faser - Faden - Textile Flächen/Textiltechnologie:**
+**Faser – Faden – Textile Flächen/Textiltechnologie:**
 Erwerb von grundlegenden Kenntnissen über die Herstellung und Gewinnung textiler Rohstoffe, textile Verfahrens-, Fertigungs- und Produktionstechniken, manuelle und maschinelle Techniken, Eigenschaften und Pflege der Fasern; Gewinnen von Einsichten in ökonomische und ökologische Zusammenhänge.
 Erwerb von Kenntnissen zur Analyse, Auswahl und Beurteilung von Textilien; Einkaufsquellen und ihre Beurteilung hinsichtlich Qualität, Auswahl und Preis; Entwicklung eines kritischen Konsumverhaltens.
 **1. und 2. Klasse:**
-  - - Gewinnung der Fasern und ihre Verarbeitung;
-  - - Kennenlernen und Erprobung fadenbildender oder fadenverstärkender Verfahren;
-  - - praktisches Anwenden flächenbildender Verfahren mit Fasern und Fäden;
-  - - Eigenschaften der Fasern, Pflege und Pflegekennzeichen im Hinblick auf die sachgerechte Auswahl von Textilien erarbeiten.
+  - – Gewinnung der Fasern und ihre Verarbeitung;
+  - – Kennenlernen und Erprobung fadenbildender oder fadenverstärkender Verfahren;
+  - – praktisches Anwenden flächenbildender Verfahren mit Fasern und Fäden;
+  - – Eigenschaften der Fasern, Pflege und Pflegekennzeichen im Hinblick auf die sachgerechte Auswahl von Textilien erarbeiten.
 **3. und 4. Klasse:**
-  - - Anwenden von fadenbildenden, fadenverstärkenden oder flächenbildenden Verfahren;
-  - - Planen und Erproben der Einzel- und Serienfertigung;
-  - - Einsatzmöglichkeiten neuer technologischer Hilfsmittel kennen lernen;
-  - - textile Prüfverfahren anwenden;
-  - - Textilveredelung praktisch erfahren.
+  - – Anwenden von fadenbildenden, fadenverstärkenden oder flächenbildenden Verfahren;
+  - – Planen und Erproben der Einzel- und Serienfertigung;
+  - – Einsatzmöglichkeiten neuer technologischer Hilfsmittel kennen lernen;
+  - – textile Prüfverfahren anwenden;
+  - – Textilveredelung praktisch erfahren.
 **Design/Gestaltungstechniken:**
 Erarbeitung von Gestaltungsgrundlagen des Designs wie Farbe, Form, Struktur, Musterung, Rhythmus, Harmonie, Kontrast und Proportion zur Entwicklung der Wahrnehmungs- und Gestaltungsfähigkeit. Umsetzen eigener Entwürfe unter Berücksichtigung elementarer Gestaltungskriterien für das Design. Experimentelles und sachkundiges Umgehen mit Materialien und Arbeitstechniken. Reflexion im Hinblick auf Funktion, Gestaltung und Technik von Produkten.
 **1. und 2. Klasse:**
-  - - Kennenlernen, Umsetzen und praktisches Anwenden von flächenverbindenden oder flächengestaltenden Verfahren;
-  - - einfache Schnitte entwickeln;
-  - - Grundformen und ihre Abwandlungen kennen lernen.
+  - – Kennenlernen, Umsetzen und praktisches Anwenden von flächenverbindenden oder flächengestaltenden Verfahren;
+  - – einfache Schnitte entwickeln;
+  - – Grundformen und ihre Abwandlungen kennen lernen.
 **3. und 4. Klasse:**
-  - - Praktisches Anwenden von flächengestaltenden oder flächenverbindenden Verfahren;
-  - - Schnitte aus Vorlagen gewinnen und einfache Abänderungen konstruieren;
-  - - Reflexion der Planungs- und Durchführungsarbeiten sowie der Erscheinungsform und Funktionalität des Produkts.
+  - – Praktisches Anwenden von flächengestaltenden oder flächenverbindenden Verfahren;
+  - – Schnitte aus Vorlagen gewinnen und einfache Abänderungen konstruieren;
+  - – Reflexion der Planungs- und Durchführungsarbeiten sowie der Erscheinungsform und Funktionalität des Produkts.
 **Kultur/Textilgeschichte:**
 **1. bis 4. Klasse:**
-  - - Kennenlernen textiler Verfahren und Sachkultur im Kontext der Kulturtechniken der Menschheitsgeschichte;
-  - - Betrachten und Analysieren textiler Kunst- und Gebrauchsgegenstände aus der Vergangenheit;
-  - - Erschließung der multikulturellen Welt durch Kulturvergleiche;
-  - - Erkennen ästhetischer Normen und ihrer Wandelbarkeit.
+  - – Kennenlernen textiler Verfahren und Sachkultur im Kontext der Kulturtechniken der Menschheitsgeschichte;
+  - – Betrachten und Analysieren textiler Kunst- und Gebrauchsgegenstände aus der Vergangenheit;
+  - – Erschließung der multikulturellen Welt durch Kulturvergleiche;
+  - – Erkennen ästhetischer Normen und ihrer Wandelbarkeit.
 **Kleidung/Mode/Bekleidungsphysiologie:**
 Erkennen der Funktion der Kleidung; psychologische und soziologische Aspekte von Kleidung und Mode; Bedeutung der Kleidung in den jeweiligen Gesellschaftsformen; Thematisierung des Spannungsfeldes Individualität und Gruppenzugehörigkeit. Kennenlernen der Grundregeln der Bekleidungsphysiologie. Erarbeitung von Modemerkmalen: Änderungen in Farbe, Design und Schnitt als Mittel zur Aktualisierung sich rasch wandelnder Modekonzeptionen. Sich Erscheinungsformen und den Wandel der Mode, ästhetische Normen und ihre Wandelbarkeit, Zielgruppen der Werbung und Klischeevorstellungen bewusst machen.
 **1. und 2. Klasse:**
-  - - Kenntnisse über Funktionen der Kleidung erwerben;
-  - - sich mit den Möglichkeiten individueller Gestaltung und Aktualisierung von Kleidungsstücken unter Berücksichtigung funktionaler und ästhetisch-gestalterischer Gesichtspunkte auseinander setzen;
-  - - Herstellung oder Veränderung von Kleidung und Accessoires unter Anwendung textiler Techniken.
+  - – Kenntnisse über Funktionen der Kleidung erwerben;
+  - – sich mit den Möglichkeiten individueller Gestaltung und Aktualisierung von Kleidungsstücken unter Berücksichtigung funktionaler und ästhetisch-gestalterischer Gesichtspunkte auseinander setzen;
+  - – Herstellung oder Veränderung von Kleidung und Accessoires unter Anwendung textiler Techniken.
 **3. und 4. Klasse:**
-  - - Erkennen von Unterschieden selbst gefertigter und industriell hergestellter Produkte im Hinblick auf Qualität, Originalität und Kosten;
-  - - Einblicke gewinnen in die Phänomene der Mode;
-  - - Analyse und Bewertung von Material, Schnitt und Ausführung hinsichtlich des Verwendungszweckes, der Gesundheit und des Wohlbefindens;
-  - - Planung und Herstellung oder Veränderung von Kleidung und Accessoires unter Anwendung textiler Techniken mit erhöhten Anforderungen.
+  - – Erkennen von Unterschieden selbst gefertigter und industriell hergestellter Produkte im Hinblick auf Qualität, Originalität und Kosten;
+  - – Einblicke gewinnen in die Phänomene der Mode;
+  - – Analyse und Bewertung von Material, Schnitt und Ausführung hinsichtlich des Verwendungszweckes, der Gesundheit und des Wohlbefindens;
+  - – Planung und Herstellung oder Veränderung von Kleidung und Accessoires unter Anwendung textiler Techniken mit erhöhten Anforderungen.
 **Wohnen/Raumgestaltung:**
 Erkunden der Nutzung verschiedener Räume, Einrichtungsgegenstände und textiler Elemente der Innenraumgestaltung. Schärfung der Wahrnehmung durch Beobachten und Vergleichen; Gestaltungsmittel im Raum wie zB Licht, Form, Farbe, Muster. Erkennen funktionaler und ästhetischer Aspekte von Räumen sowie individueller Bedürfnisse als Prämisse für die persönliche Gestaltung und das subjektive Wohlbefinden. Kennenlernen von Raumfunktionen und Raumgestaltung in verschiedenen Epochen und Kulturen.
 **1. bis 4. Klasse:**
-  - - Erwerben von Einsichten über das Wohnen als Grundbedürfnis der Menschen;
-  - - Erwerben elementarer Kenntnisse über Räume, Raumfunktionen und Darstellung von Räumen (Grundriss, Maße, Maßstab, Plansymbole);
-  - - Gewinnen von Beurteilungskompetenz bezüglich Einrichtungsgegenständen und Textilien des Innenraums durch selbstständiges Lösen von Gestaltungsaufgaben.
+  - – Erwerben von Einsichten über das Wohnen als Grundbedürfnis der Menschen;
+  - – Erwerben elementarer Kenntnisse über Räume, Raumfunktionen und Darstellung von Räumen (Grundriss, Maße, Maßstab, Plansymbole);
+  - – Gewinnen von Beurteilungskompetenz bezüglich Einrichtungsgegenständen und Textilien des Innenraums durch selbstständiges Lösen von Gestaltungsaufgaben.
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
 **BEWEGUNG UND SPORT**
 **Bildungs- und Lehraufgabe:**
 Der Unterrichtsgegenstand Bewegung und Sport soll gleichrangig zur Entwicklung der Sach-, Selbst- und Sozialkompetenz beitragen: durch vielseitiges Bewegungskönnen und vielfältige Bewegungserfahrung; verantwortungsbewusstes Bewegungshandeln; handlungsleitendes und wertbezogenes Wissen; Wahrnehmungsfähigkeit für den eigenen Körper und das eigene Bewegungsverhalten; Selbstvertrauen; Entfaltung von Leistungsbereitschaft, Spielgesinnung, Kreativität, Bewegungsfreude und Gesundheitsbewusstsein; Umgang mit Geschlechterrollen im Sport und Berücksichtigung geschlechtsspezifischer Interessen und Bedürfnisse; partnerschaftliches Handeln; Übernehmen von Aufgaben; Teamfähigkeit; Durchsetzungsvermögen unter Beachtung fairen Handelns; Regelbewusstsein und interkulturelles Verständnis.
 Im Mittelpunkt stehen:
-- - Förderung der Entwicklung durch ausreichende und vielfältige motorische Aktivität.
-- - Erwerb eines grundlegenden und vielseitigen Bewegungskönnens und das Entdecken von Vorlieben für bestimmte Bewegungsformen und deren Einbeziehung in den persönlichen Lebensstil.
-- - Entfaltung von Freude an der Bewegung. Entwicklung von Bewegungskönnen, Leistungsvermögen und der Fähigkeit zum Spielen und Gestalten.
-- - Aufbau einer bewegungsorientierten, gesundheitsbewussten und gegenüber der Umwelt und Mitwelt verantwortlichen Lebensführung sowie einer lebenslangen Bewegungsbereitschaft.
+- – Förderung der Entwicklung durch ausreichende und vielfältige motorische Aktivität.
+- – Erwerb eines grundlegenden und vielseitigen Bewegungskönnens und das Entdecken von Vorlieben für bestimmte Bewegungsformen und deren Einbeziehung in den persönlichen Lebensstil.
+- – Entfaltung von Freude an der Bewegung. Entwicklung von Bewegungskönnen, Leistungsvermögen und der Fähigkeit zum Spielen und Gestalten.
+- – Aufbau einer bewegungsorientierten, gesundheitsbewussten und gegenüber der Umwelt und Mitwelt verantwortlichen Lebensführung sowie einer lebenslangen Bewegungsbereitschaft.
 Die Ziele sind:
-- - Ausbildung und Weiterentwicklung der konditionellen und koordinativen Grundlagen des Bewegungshandelns, Verbesserung der individuellen Leistungsfähigkeit.
-- - Erwerb eines grundlegenden und vielseitigen Bewegungskönnens und das Schaffen von Möglichkeiten zum Entdecken von Vorlieben für bestimmte Bewegungsformen und deren Einbeziehung in den persönlichen Lebensstil.
-- - Vielfältige Körper- und Bewegungserfahrungen in unterschiedlichen Situationen und Räumen, besonders auch in erlebnishaften und naturnahen Bewegungstätigkeiten.
-- - Befähigung zum Bewegungshandeln sowohl in Kooperation als auch in Konkurrenz und Befähigung zum Umgehen mit Konflikten.
-- - Kritisch-konstruktive Auseinandersetzung (Handeln und Wissen) mit Phänomenen der Bewegungskultur, besonders mit solchen der jeweiligen Trendsportarten, sowie mit Normen und Werten des Sports.
+- – Ausbildung und Weiterentwicklung der konditionellen und koordinativen Grundlagen des Bewegungshandelns, Verbesserung der individuellen Leistungsfähigkeit.
+- – Erwerb eines grundlegenden und vielseitigen Bewegungskönnens und das Schaffen von Möglichkeiten zum Entdecken von Vorlieben für bestimmte Bewegungsformen und deren Einbeziehung in den persönlichen Lebensstil.
+- – Vielfältige Körper- und Bewegungserfahrungen in unterschiedlichen Situationen und Räumen, besonders auch in erlebnishaften und naturnahen Bewegungstätigkeiten.
+- – Befähigung zum Bewegungshandeln sowohl in Kooperation als auch in Konkurrenz und Befähigung zum Umgehen mit Konflikten.
+- – Kritisch-konstruktive Auseinandersetzung (Handeln und Wissen) mit Phänomenen der Bewegungskultur, besonders mit solchen der jeweiligen Trendsportarten, sowie mit Normen und Werten des Sports.
 Beitrag zu den Aufgabenbereichen der Schule:
 Vielfältige Bewegungserfahrungen sollen den Aufbau der eigenen Persönlichkeit und neben dem individuellen Engagement auch das Übernehmen von Verantwortung im Team und Anstreben bedeutender Ziele in der Gemeinschaft widerspiegeln. Ein sinnerfülltes Leben soll kennen gelernt werden sowie Werte und Normen im Bereich Sport, die zu ethischem Handeln führen. Im Wettkampfsport sollen die Wertekonflikte zwischen Erfolg und Fairness sowie Konkurrenz und Solidarität sportpädagogisch gestaltet werden. Vor dem Hintergrund des medial dargebotenen Hochleistungssports sollen die Schülerinnen und Schüler lernen, dass sportmoralisches Handeln vom unaufgebbaren Wert der Personen- und Menschenwürde gefordert wird.
 Beiträge zu den Bildungsbereichen:
@@ -2681,9 +2682,9 @@ Kreativität und Gestaltung:
 Zu den wesentlichen Anliegen des Unterrichtsgegenstands Bewegung und Sport zählen sowohl für Mädchen als auch für Knaben traditionelle und zeitgenössische Formen der Bewegung und ihre Entwicklung in Tanz, Gymnastik und Bewegungstheater. Freie Gestaltung von Bewegungen und Bewegungserfindung.
 **Didaktische Grundsätze:**
 Die Bildungs- und Lehraufgabe ist in jeder der vier Schulstufen unter Setzen von alters- und entwicklungsgemäßen Schwerpunkten zu erfüllen. Diese Schwerpunkte sind den Teilbereichen des Lehrstoffes (Bewegungshandlungen) gleichmäßig zuzuordnen und auch unter Beachtung geschlechtsspezifischer Anliegen festzulegen. Werden im Erweiterungsbereich Inhalte vorgesehen, die nicht an den Kernbereich anschließen, so sind entsprechend der Vorerfahrung der Schülerinnen und Schüler ausreichende Grundlagen zu schaffen.
-Bei der Wahl der Lehrwege sowie bei der Festlegung der Anforderungen ist das motorische Entwicklungs- bzw. Leistungsniveau durch Einholen von Informationen und Erhebungen über den Leistungsstand zu berücksichtigen. Leistungskontrollen können einen Lern- und Übungsanreiz für die Schülerinnen und Schüler darstellen und auch als Rückmeldungen für die Unterrichtsplanung und - durchführung herangezogen werden.
+Bei der Wahl der Lehrwege sowie bei der Festlegung der Anforderungen ist das motorische Entwicklungs- bzw. Leistungsniveau durch Einholen von Informationen und Erhebungen über den Leistungsstand zu berücksichtigen. Leistungskontrollen können einen Lern- und Übungsanreiz für die Schülerinnen und Schüler darstellen und auch als Rückmeldungen für die Unterrichtsplanung und – durchführung herangezogen werden.
 Die Vermittlung der motorischen Grundlagen hat in jedem Fall unter Berücksichtung gesundheitsorientierter und motorisch fördernder Gesichtspunkte zu erfolgen. Dazu gehören vielfältige Bewegungsangebote unter Bedachtnahme auf die individuelle gesundheitliche und physiologische Reizsetzung, wobei auf die unteren und oberen Grenzen der Wirksamkeit Bedacht zu nehmen ist.
-Die Lernbereitschaft kann durch Einbeziehung der Bewegungswelt der Schülerinnen und Schüler und entsprechender Trends im freizeitlichen Bewegungshandeln gesteigert werden. Eine weitere mögliche Motivation zum Sporttreiben sind die Vorbereitung und Teilnahme an jugendgemäßen Vorführungen und Wettkämpfen (Schulvorführungen und - wettkämpfe, Vereins- und Verbandswettkämpfe) sowie das Erwerben von Leistungsabzeichen (ÖGA, ÖJSTA, ÖSA, ÖLTA, Helferschein, ...).
+Die Lernbereitschaft kann durch Einbeziehung der Bewegungswelt der Schülerinnen und Schüler und entsprechender Trends im freizeitlichen Bewegungshandeln gesteigert werden. Eine weitere mögliche Motivation zum Sporttreiben sind die Vorbereitung und Teilnahme an jugendgemäßen Vorführungen und Wettkämpfen (Schulvorführungen und – wettkämpfe, Vereins- und Verbandswettkämpfe) sowie das Erwerben von Leistungsabzeichen (ÖGA, ÖJSTA, ÖSA, ÖLTA, Helferschein, ...).
 Auf eine sinnvolle Verteilung (zB Vielfalt, Ergänzung, Kontrast) der Lehrinhalte über die vier Schulstufen hinweg ist zu achten. Dabei sollen die Inhalte des Unterrichts nicht nur von den Rahmenbedingungen am jeweiligen Schulstandort abhängen, sondern auch von den Möglichkeiten bei Schulveranstaltungen und Schulwettkämpfen, sowie von einer Kooperation mit außerschulischen Partnern. Für wesentliche Inhalte (zB das Erlernen und Verbessern des Schwimmkönnens) ist auch die Abwicklung des Unterrichts in Kurs- oder Blockform an geeigneten Übungsstätten vorzusehen, um so den Unterrichtsertrag zu sichern.
 Theoriegeleitete Inhalte (Zusammenhänge, Begründungen, Sinninhalte) sind ausgehend vom Bewegungshandeln (Erleben und Erfahren) zu vermitteln und möglichst in fächerübergreifenden Lehr- und Lernverfahren zu vertiefen.
 Eine angestrebte Leistungssteigerung hat sich an von Schülerinnen und Schülern eigen- und mitbestimmten, aber auch an fremdbestimmten Leistungsmaßstäben zu orientieren; die individuellen Voraussetzungen sind dabei zu beachten und kognitive Grundlagen zur Leistungsverbesserung zu vermitteln.
@@ -2735,14 +2736,14 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs
 **Bildungs- und Lehraufgabe:**
 Der Deutschunterricht hat die Aufgabe, die Kommunikations-, Handlungs- und Reflexionsfähigkeit sowie die ästhetische Kompetenz der Schülerinnen und Schüler durch Lernen mit und über Sprache in einer mehrsprachigen Gesellschaft zu fördern.
 Im Besonderen sollen die Schülerinnen und Schüler
-- - befähigt werden, mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen
-- - befähigt werden, sich zwischen sprachlichen Normen und Abweichungen zu orientieren und sich der Sprache als Erkenntnismittel zu bedienen
-- - Einblicke in Struktur, Funktion und Geschichte der deutschen Sprache gewinnen sowie Sprachreflexion, Sprachkritik und ein Bewusstsein von der Vielfalt der Sprachen entwickeln
-- - befähigt werden, Informationen alleine oder in Teamarbeit zu finden, aufzunehmen, zu verarbeiten und zu vermitteln
-- - befähigt werden, Ausdrucksformen von Texten, Medien, Medientexten und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen
-- - befähigt werden, schriftlich und mündlich sowie in Form medialer Präsentation Texte zu produzieren, die den sprachlichen Standards und den situativen Anforderungen entsprechen
-- - einen Überblick über die deutschsprachige Literatur im Kontext der Weltliteratur erhalten
-- - befähigt werden, literarisch-ästhetische Botschaften kognitiv zu verstehen und emotional aufzunehmen.
+- – befähigt werden, mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen
+- – befähigt werden, sich zwischen sprachlichen Normen und Abweichungen zu orientieren und sich der Sprache als Erkenntnismittel zu bedienen
+- – Einblicke in Struktur, Funktion und Geschichte der deutschen Sprache gewinnen sowie Sprachreflexion, Sprachkritik und ein Bewusstsein von der Vielfalt der Sprachen entwickeln
+- – befähigt werden, Informationen alleine oder in Teamarbeit zu finden, aufzunehmen, zu verarbeiten und zu vermitteln
+- – befähigt werden, Ausdrucksformen von Texten, Medien, Medientexten und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen
+- – befähigt werden, schriftlich und mündlich sowie in Form medialer Präsentation Texte zu produzieren, die den sprachlichen Standards und den situativen Anforderungen entsprechen
+- – einen Überblick über die deutschsprachige Literatur im Kontext der Weltliteratur erhalten
+- – befähigt werden, literarisch-ästhetische Botschaften kognitiv zu verstehen und emotional aufzunehmen.
 Der Deutschunterricht ist mit den anderen Unterrichtsgegenständen verknüpft zu sehen. Er soll die sprachlichen Mittel sichern und erweitern, damit die Schülerinnen und Schüler sich über Sachthemen, über Beziehungen und über Sprache angemessen verständigen können. Er hat Methoden und Kompetenzen wissenschaftlichen Arbeitens zu vermitteln.
 **Beitrag zu den Aufgabenbereichen der Schule:**
 Textkompetenz und Medienkompetenz fördern die selbstständige aktive und kritische Aneignung des Wissens. Mündliche Kompetenz fördert die Sicherung einer differenzierten Dialog- und Kooperationsfähigkeit sowie Sozialkompetenz. Mittels ästhetischer Texte werden Orientierungswissen und Rezeptionsfähigkeiten ausgebildet, die zur Selbstfindung beitragen. Literatur ist ein wesentliches Medium des kollektiven Gedächtnisses, in dem elementare gesellschaftskonstituierende Ideen wie die der Humanität verankert sind.
@@ -2760,8 +2761,8 @@ Sprachliche und mediale Bildung eröffnen eine bewusstere Wahrnehmung der Diskur
 **Didaktische Grundsätze:**
 Die vielfältigen Aufgaben von Sprache legen für den Deutschunterricht sinnvolle Handlungszusammenhänge nahe. Damit fordern sie zum fächerverbindenden und fächerübergreifenden Arbeiten und zum Lernen an Themen heraus, die für die Einzelnen sowie für die Gesellschaft bedeutsam sind und Bedürfnisse der Schülerinnen und Schüler einbeziehen. Die folgenden sechs Bereiche sind in vielfältiger Weise miteinander zu verflechten.
 Mündliche Kompetenz ist eine grundlegende Voraussetzung und ein Ziel jeder Bildung. Über Gesprächserziehung ist die Entwicklung der Persönlichkeit und die Sprachhandlungskompetenz im privaten und im öffentlichen Bereich zu fördern. In diesem Zusammenhang ist es notwendig, Schülerinnen und Schüler in die unterschiedlichen Bedingungen und Prozesse mündlicher Kommunikation Einblick gewinnen und situations-, personen- und sachgerecht agieren sowie die Möglichkeiten verschiedener Gesprächs- und Redeformen ausloten zu lassen. Dabei sind neben der Mündlichkeit in der persönlichen Kommunikation auch deren mediale Vermittlungsformen zu berücksichtigen.
-Schriftliche Kompetenz ist ein wesentlicher Faktor für die Persönlichkeitsbildung und Voraussetzung für wissenschaftliches Arbeiten, berufliche Tätigkeit und die Teilnahme am gesellschaftlichen Leben. Sie umfasst die Beschäftigung mit Schreiben für sich, Schreiben als Instrument des Lernens und mit Schreiben für andere. Die Lehrerinnen und Lehrer haben die Schreibprozesse der Schülerinnen und Schüler zu begleiten. Schreibmotivation und Freude am Schreiben sind zu fördern. Schülerinnen und Schüler sollen lernen, Verantwortung für ihren eigenen Schreibprozess in allen seinen Phasen zu übernehmen - vom Schreibvorhaben bis zum endredigierten Text. Die Auswahl der Textsorten hat sich weitgehend an der außerschulischen Wirklichkeit, darunter auch an literarischen Vorbildern zu orientieren. Vor allem hat der Schreibunterricht textsortenübergreifend Schreibhaltungen auszubilden. Rechtschreibsicherheit ist anzustreben. Individuelle Rechtschreibschwächen sind durch regelmäßige Übungen abzubauen. Einblicke in den Wandel der Schreibnormen sind zu geben. Wörterbücher und andere Hilfsmittel - auch in elektronischer Form - sind in allen Schreibsituationen zu verwenden, auch bei Schularbeiten und anderen Formen der schriftlichen Leistungsfeststellung. Ihr Einsatz bei Diktaten ist nach Maßgabe der Aufgabenstellung abzuwägen.
-An Textkompetenz werden unter den Bedingungen multimedialer Kommunikation höhere und differenziertere Anforderungen gestellt. Texte sind heute selbst zunehmend multimediale Produkte, die eine synästhetische Rezeption erfordern. Textrezeption bzw. Lesen wird verstanden als Interaktion zwischen den Sinnangeboten des Textes und dem Weltwissen und Textwissen der Leserinnen und Leser. Dabei ist eine aktive Auseinandersetzung mit Texten - sowohl emotional als auch argumentativ - zu ermöglichen. Der kognitiv-analysierende Zugang zu Texten soll die Einsicht in die textkonstituierenden Mittel und in die Entstehungsbedingungen von Texten ermöglichen und so die Funktion der Sprache und anderer semiotischer Systeme als Vermittlerin von Wirklichkeiten offen legen. Auf dieser Basis soll die Vielfalt der Deutungsmöglichkeiten von Texten erkannt und genützt werden. Die Ausbildung dieser Fähigkeiten ist für alle Arten von Texten anzustreben, wobei künstlerisch-literarischen Texten eine besondere Bedeutung zukommt.
+Schriftliche Kompetenz ist ein wesentlicher Faktor für die Persönlichkeitsbildung und Voraussetzung für wissenschaftliches Arbeiten, berufliche Tätigkeit und die Teilnahme am gesellschaftlichen Leben. Sie umfasst die Beschäftigung mit Schreiben für sich, Schreiben als Instrument des Lernens und mit Schreiben für andere. Die Lehrerinnen und Lehrer haben die Schreibprozesse der Schülerinnen und Schüler zu begleiten. Schreibmotivation und Freude am Schreiben sind zu fördern. Schülerinnen und Schüler sollen lernen, Verantwortung für ihren eigenen Schreibprozess in allen seinen Phasen zu übernehmen – vom Schreibvorhaben bis zum endredigierten Text. Die Auswahl der Textsorten hat sich weitgehend an der außerschulischen Wirklichkeit, darunter auch an literarischen Vorbildern zu orientieren. Vor allem hat der Schreibunterricht textsortenübergreifend Schreibhaltungen auszubilden. Rechtschreibsicherheit ist anzustreben. Individuelle Rechtschreibschwächen sind durch regelmäßige Übungen abzubauen. Einblicke in den Wandel der Schreibnormen sind zu geben. Wörterbücher und andere Hilfsmittel – auch in elektronischer Form – sind in allen Schreibsituationen zu verwenden, auch bei Schularbeiten und anderen Formen der schriftlichen Leistungsfeststellung. Ihr Einsatz bei Diktaten ist nach Maßgabe der Aufgabenstellung abzuwägen.
+An Textkompetenz werden unter den Bedingungen multimedialer Kommunikation höhere und differenziertere Anforderungen gestellt. Texte sind heute selbst zunehmend multimediale Produkte, die eine synästhetische Rezeption erfordern. Textrezeption bzw. Lesen wird verstanden als Interaktion zwischen den Sinnangeboten des Textes und dem Weltwissen und Textwissen der Leserinnen und Leser. Dabei ist eine aktive Auseinandersetzung mit Texten – sowohl emotional als auch argumentativ – zu ermöglichen. Der kognitiv-analysierende Zugang zu Texten soll die Einsicht in die textkonstituierenden Mittel und in die Entstehungsbedingungen von Texten ermöglichen und so die Funktion der Sprache und anderer semiotischer Systeme als Vermittlerin von Wirklichkeiten offen legen. Auf dieser Basis soll die Vielfalt der Deutungsmöglichkeiten von Texten erkannt und genützt werden. Die Ausbildung dieser Fähigkeiten ist für alle Arten von Texten anzustreben, wobei künstlerisch-literarischen Texten eine besondere Bedeutung zukommt.
 Literarische Bildung hat den Schülerinnen und Schülern möglichst vielfältige rezeptive, analytische, produktive und kreative Zugänge zu ästhetischen Texten aller Medienformate und unterschiedlicher Kulturen zu bieten. Die Schülerinnen und Schüler sollen zur Freude am Lesen geführt werden und dabei lernen, mit Texten emotional, kognitiv und produktiv-handelnd umzugehen, eine eigenständige Interpretation und ästhetisches und kritisches Urteilsvermögen zu entwickeln und unterschiedliche Rezeptionshaltungen zu reflektieren. Die Analyse von Besonderheiten ästhetischer Texte und ihrer Entstehungsbedingungen sowie die Einordnung von Texten in den kulturellen und historischen Kontext sind anzustreben. Auszuwählen sind Texte, die repräsentativ für ihre Epoche sind, Bezüge zur Gegenwart aufweisen und das Interesse der Schülerinnen und Schüler erwecken. Die Komplexität der Texte und die Intensität ihrer Auslotung sind der pädagogischen Situation anzupassen. Der Schwerpunkt ist auf die Begegnung mit deutschsprachiger unter besonderer Berücksichtigung der österreichischen Literatur zu legen.
 Mediale Bildung im Deutschunterricht umfasst die Beschäftigung mit allen Arten von Medien, vor allem unter dem Gesichtspunkt der sprachlichen Bildung. Dabei ist sowohl die zentrale Bedeutung der audiovisuellen Medien für die Unterhaltung, Information und die Identitätsfindung von Jugendlichen zu berücksichtigen wie auch die zunehmende Bedeutung der Neuen Medien für alle gesellschaftlichen Bereiche und auch die neue Rolle der Printmedien im medialen Gesamtkontext zu beleuchten. Der Deutschunterricht hat Mediennutzungskompetenz zu vermitteln, dh. die Fähigkeit, sich der Medien zielgerichtet und funktional zu bedienen, wie auch Medienkulturkompetenz, also die Fähigkeit, sich in einer von Medientechnologie stark geprägten Kultur zu orientieren.
 Sprachreflexion ist das Nachdenken über den Bau, die Funktionsweise und die Verwendungsbedingungen von Sprache in synchroner und diachroner Hinsicht. Sie ist einerseits als ein integrales Prinzip aller Bereiche des Deutschunterrichts zu behandeln, andererseits als ein eigenes Arbeitsfeld. Grammatikwissen (Phonologie, Morphologie, Syntax, Semantik, Textgrammatik, Pragmatik usw.) ist ein eigenes Bildungsziel, soll den schriftlichen und mündlichen Texterstellungsprozess und die Textkompetenz sowie die Orientierung in den Systemen anderer Sprachen fördern und zur kritischen Analyse von sprachlichen Erscheinungen befähigen. Auszugehen ist von Themen aus der Realität der Schülerinnen und Schüler. Situationen der Sprachaufmerksamkeit sind zu nützen, um mit Wissen über Sprache eigene und andere sprachliche Handlungen besser verstehen und einordnen zu können und mit Sprachvarietäten und Mehrsprachigkeit umgehen zu können. In weiterer Folge sind öffentliche Diskussionen (feministische Sprachkritik, politisch korrekte Sprache, Normenkritik, Sprachwandel, politische Kritik in Form der Sprachkritik) in die Unterrichtsarbeit aufzunehmen. Sprachreflexion ist aber auch als Basis für Textinterpretation zu verstehen und als solche Bestandteil literarischer Bildung.
@@ -2770,179 +2771,179 @@ Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbe
 **Mündliche Kompetenz**
 **5. und 6. Klasse:**
 Hörverständnis
-- - Gesprächen folgen und in sie situationsangepasst eingreifen
-- - Inhalts- und Beziehungsebene unterscheiden
+- – Gesprächen folgen und in sie situationsangepasst eingreifen
+- – Inhalts- und Beziehungsebene unterscheiden
 Sprechsituationen und Sprechanlässe
-- - in verschiedenen Kommunikationssituationen vorbereitet und unvorbereitet sprechen
-- - auf die Angemessenheit des sprachlichen Ausdrucks achten
-- - Einfachheit, Gliederung, Prägnanz und anregende Zusätze beachten
-- - Mittel der Gedächtnisunterstützung anwenden
-- - Präsentationsformen anwenden
-- - Rollen innerhalb des Kommunikationsprozesse wahrnehmen
+- – in verschiedenen Kommunikationssituationen vorbereitet und unvorbereitet sprechen
+- – auf die Angemessenheit des sprachlichen Ausdrucks achten
+- – Einfachheit, Gliederung, Prägnanz und anregende Zusätze beachten
+- – Mittel der Gedächtnisunterstützung anwenden
+- – Präsentationsformen anwenden
+- – Rollen innerhalb des Kommunikationsprozesse wahrnehmen
 Kommunikatives Verhalten
 Faktoren kommunikativer Prozesse verstehen und aktiv mitgestalten:
-- - Anlass und Intention bewusst machen; Redeumgebung erkennen
-- - Thema und Inhalt eines Gespräches festlegen und erfassen
-- - symmetrische und asymmetrische Gesprächssituationen erfassen
-- - die sprachliche Herkunft von Gesprächsteilnehmern und Gesprächsteilnehmerinnen und deren unterschiedliche kulturelle Kontexte beachten
+- – Anlass und Intention bewusst machen; Redeumgebung erkennen
+- – Thema und Inhalt eines Gespräches festlegen und erfassen
+- – symmetrische und asymmetrische Gesprächssituationen erfassen
+- – die sprachliche Herkunft von Gesprächsteilnehmern und Gesprächsteilnehmerinnen und deren unterschiedliche kulturelle Kontexte beachten
 **7. und 8. Klasse:**
 Hörverständnis
-- - medial vermittelter mündlicher Kommunikation folgen, das Wesentliche erfassen, aktiv zuhören, Fragen stellen und Feedback geben und annehmen können
+- – medial vermittelter mündlicher Kommunikation folgen, das Wesentliche erfassen, aktiv zuhören, Fragen stellen und Feedback geben und annehmen können
 Sprechsituationen und Sprechanlässe
-- - in freien und formalisierten Situationen vorbereitet und spontan sprechen
-- - verschiedene sprachliche Register einschließlich der - österreichischen - Standardsprache beherrschen
-- - nichtsprachliche Mittel und Techniken des Sprechens erkennen und nützen
-- - Mittel der Rhetorik nutzen
-- - frei vortragen
-- - Präsentationstechniken allein und im Team zielorientiert einsetzen
-- - Kommunikationsorganisation wahrnehmen
+- – in freien und formalisierten Situationen vorbereitet und spontan sprechen
+- – verschiedene sprachliche Register einschließlich der – österreichischen – Standardsprache beherrschen
+- – nichtsprachliche Mittel und Techniken des Sprechens erkennen und nützen
+- – Mittel der Rhetorik nutzen
+- – frei vortragen
+- – Präsentationstechniken allein und im Team zielorientiert einsetzen
+- – Kommunikationsorganisation wahrnehmen
 Kommunikatives Verhalten
 Bedingungen reflektieren, um sie kreativ mitgestalten zu können:
-- - Kontextbezogenheit erkennen
-- - Redeumgebung nützen
-- - mediengerechtes Verhalten einnehmen
+- – Kontextbezogenheit erkennen
+- – Redeumgebung nützen
+- – mediengerechtes Verhalten einnehmen
 Metakommunikation über geglücktes bzw. missglücktes Kommunikationsverhalten führen
 **Schriftliche Kompetenz**
 **5. und 6. Klasse:**
 Schreibhaltungen und Textsorten
-- - Textsorten aus dem privaten, öffentlichen, journalistischen Leben verfassen
-- - verschiedene Schreibhaltungen entwickeln
-- - Schreiben für sich
-  - - durch spielerisch-schöpferisches, kreatives Schreiben die eigene Identität entwickeln
-  - - Schreiben als Instrument der Wissensaneignung einsetzen
-  - - Lernprozessunterstützende Textsorten verfassen, auch über Interaktionswege der Neuen Medien
-- - Schreiben für andere
-  - - Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten
-  - - Texte auf die eigene Schreibabsicht hin ausrichten; rhetorische Mittel verwenden
+- – Textsorten aus dem privaten, öffentlichen, journalistischen Leben verfassen
+- – verschiedene Schreibhaltungen entwickeln
+- – Schreiben für sich
+  - – durch spielerisch-schöpferisches, kreatives Schreiben die eigene Identität entwickeln
+  - – Schreiben als Instrument der Wissensaneignung einsetzen
+  - – Lernprozessunterstützende Textsorten verfassen, auch über Interaktionswege der Neuen Medien
+- – Schreiben für andere
+  - – Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten
+  - – Texte auf die eigene Schreibabsicht hin ausrichten; rhetorische Mittel verwenden
 Schreibprozess
-- - Planen
-  - - verschiedene Techniken der Ideensammlung kennen und gezielt anwenden; Textaufbau erarbeiten
-  - - Zeit einteilen
-- - Formulieren
-  - - ein dem Text entsprechendes, der Schreibabsicht angemessenes Format wählen und Sprach- und Schreibnormen einhalten
-- - Überarbeiten
-  - - eigene Texte optimieren und dabei Schreibhaltung, Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
-- - Rechtschreiben
-  - - eigene Rechtschreibschwächen erkennen und abbauen
+- – Planen
+  - – verschiedene Techniken der Ideensammlung kennen und gezielt anwenden; Textaufbau erarbeiten
+  - – Zeit einteilen
+- – Formulieren
+  - – ein dem Text entsprechendes, der Schreibabsicht angemessenes Format wählen und Sprach- und Schreibnormen einhalten
+- – Überarbeiten
+  - – eigene Texte optimieren und dabei Schreibhaltung, Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+- – Rechtschreiben
+  - – eigene Rechtschreibschwächen erkennen und abbauen
 **7. und 8. Klasse:**
 Schreibhaltungen und Textsorten
-- - Textsorten aus dem beruflichen, wissenschaftlichen und literarisch-kulturellen Leben verfassen
-- - Schreibhaltungen weiterentwickeln
-- - Schreiben für sich
-  - - poetisches Schreiben in engem Zusammenhang mit Lesen von und Umgang mit literarischen Texten
-  - - Schreiben als Instrument der Erkenntnisgewinnung
-  - - eigene und fremde Lernprozesse dokumentieren
-  - - Verantwortung für den eigenen Lernprozess übernehmen
-- - Schreiben für andere
-  - - Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen
+- – Textsorten aus dem beruflichen, wissenschaftlichen und literarisch-kulturellen Leben verfassen
+- – Schreibhaltungen weiterentwickeln
+- – Schreiben für sich
+  - – poetisches Schreiben in engem Zusammenhang mit Lesen von und Umgang mit literarischen Texten
+  - – Schreiben als Instrument der Erkenntnisgewinnung
+  - – eigene und fremde Lernprozesse dokumentieren
+  - – Verantwortung für den eigenen Lernprozess übernehmen
+- – Schreiben für andere
+  - – Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen
 Schreibprozess
-- - Planen
-  - - Gedanken strukturieren
-- - Formulieren
-  - - Sprachverwendung und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren
-- - Überarbeiten
-  - - eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
-  - - Qualität eigener und fremder Texte einschätzen und beurteilen
-- - Rechtschreiben
-  - - bei orthografischen Problemen zielführende Lösungen finden
-  - - Einblicke in den Wandel der Schreibnormen gewinnen
+- – Planen
+  - – Gedanken strukturieren
+- – Formulieren
+  - – Sprachverwendung und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren
+- – Überarbeiten
+  - – eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+  - – Qualität eigener und fremder Texte einschätzen und beurteilen
+- – Rechtschreiben
+  - – bei orthografischen Problemen zielführende Lösungen finden
+  - – Einblicke in den Wandel der Schreibnormen gewinnen
 **Textkompetenz**
 **5. und 6. Klasse:**
-- - eigenes Leseinteresse artikulieren und begründen
-- - Texte in unterschiedlichen Medien zu verschiedenen Themen auffinden und sie allgemeinen Problembereichen zuordnen
-- - Textinhalt erfassen, Textsinn verstehen, den Text reflektieren und bewerten
-- - verschiedene Techniken der Texterfassung beherrschen, Merkmale von Textsorten erkennen
-- - äußere und innere Gliederung eines Textes erkennen und den gedanklichen Aufbau erfassen
-- - Techniken der raschen und zielgerichteten Informationsentnahme anwenden
-- - wichtige und unwichtige Informationen unterscheiden, Informationen themenorientiert entnehmen und verknüpfen
-- - den Text mit dem eigenen Wissens- und Erfahrungssystem verknüpfen
-- - verschiedene Standpunkte zu einem Thema erkennen (zB Textvergleich)
-- - Bezüge zwischen Texten, auch medienübergreifend, herstellen
-- - Mittel und Wirkungen schriftlicher Texte und verschiedener Text-Bild-Kombinationen vergleichen
-- - Intention sowie sach- und medienspezifische, sprachliche, visuelle und auditive Mittel und deren Wirkung erkennen
-- - subjektive Bedingungen der Textrezeption reflektieren; fremde Weltsichten und Denkmodelle erfassen und empathisch aufnehmen und einer kritischen Betrachtung unterziehen
+- – eigenes Leseinteresse artikulieren und begründen
+- – Texte in unterschiedlichen Medien zu verschiedenen Themen auffinden und sie allgemeinen Problembereichen zuordnen
+- – Textinhalt erfassen, Textsinn verstehen, den Text reflektieren und bewerten
+- – verschiedene Techniken der Texterfassung beherrschen, Merkmale von Textsorten erkennen
+- – äußere und innere Gliederung eines Textes erkennen und den gedanklichen Aufbau erfassen
+- – Techniken der raschen und zielgerichteten Informationsentnahme anwenden
+- – wichtige und unwichtige Informationen unterscheiden, Informationen themenorientiert entnehmen und verknüpfen
+- – den Text mit dem eigenen Wissens- und Erfahrungssystem verknüpfen
+- – verschiedene Standpunkte zu einem Thema erkennen (zB Textvergleich)
+- – Bezüge zwischen Texten, auch medienübergreifend, herstellen
+- – Mittel und Wirkungen schriftlicher Texte und verschiedener Text-Bild-Kombinationen vergleichen
+- – Intention sowie sach- und medienspezifische, sprachliche, visuelle und auditive Mittel und deren Wirkung erkennen
+- – subjektive Bedingungen der Textrezeption reflektieren; fremde Weltsichten und Denkmodelle erfassen und empathisch aufnehmen und einer kritischen Betrachtung unterziehen
 **7. und 8. Klasse:**
-- - den Einfluss von Entstehungsbedingungen auf die Gestaltung von Texten erkennen
-- - Texte in sprachlicher Hinsicht analysieren, sprachliche Erscheinungen in Texten beschreiben und ihre Funktion erkennen; Phonologische, lexikalische, semantische, syntaktische, rhetorische, stilistische Analysen durchführen
-- - Wechselwirkung von Form und Inhalt aufzeigen
-- - Interpretationen entwickeln
-- - durch das Erkennen von Strategien der Beeinflussung politische Mündigkeit erlangen
-- - den Einfluss persönlicher Wertvorstellungen auf das Urteil erfassen
-- - die Fähigkeit der Perspektivenübernahme und der kritischen Betrachtung von Perspektiven fördern; moralische, ethische Fragen differenziert erfassen
+- – den Einfluss von Entstehungsbedingungen auf die Gestaltung von Texten erkennen
+- – Texte in sprachlicher Hinsicht analysieren, sprachliche Erscheinungen in Texten beschreiben und ihre Funktion erkennen; Phonologische, lexikalische, semantische, syntaktische, rhetorische, stilistische Analysen durchführen
+- – Wechselwirkung von Form und Inhalt aufzeigen
+- – Interpretationen entwickeln
+- – durch das Erkennen von Strategien der Beeinflussung politische Mündigkeit erlangen
+- – den Einfluss persönlicher Wertvorstellungen auf das Urteil erfassen
+- – die Fähigkeit der Perspektivenübernahme und der kritischen Betrachtung von Perspektiven fördern; moralische, ethische Fragen differenziert erfassen
 **Literarische Bildung**
 **5. und 6. Klasse:**
 Texte und Kontexte
-- - persönliche Zugänge zu ästhetischen Texten finden und eigene Leseinteressen artikulieren und begründen
-- - ästhetische Texte im historischen und kulturellen Kontext erfassen:
-  - - literarische Zeugnisse unterschiedlicher Kulturen aus der Antike und dem Mittelalter kennen und Bezüge zur Gegenwart herstellen; Beispiele deutschsprachiger Literatur von Beginn der Neuzeit bis zur Französischen Revolution kennen und sie in den Kontext europäischer Literatur stellen
+- – persönliche Zugänge zu ästhetischen Texten finden und eigene Leseinteressen artikulieren und begründen
+- – ästhetische Texte im historischen und kulturellen Kontext erfassen:
+  - – literarische Zeugnisse unterschiedlicher Kulturen aus der Antike und dem Mittelalter kennen und Bezüge zur Gegenwart herstellen; Beispiele deutschsprachiger Literatur von Beginn der Neuzeit bis zur Französischen Revolution kennen und sie in den Kontext europäischer Literatur stellen
 Werkpoetik
-- - Kennzeichen ästhetischer Texte kennen
-- - Merkmale von Textarten und Genres feststellen und als Mittel der Textintention verstehen
-- - Ort, Figuren, Geschehen, Zeit als literarische Grundelemente benennen; Erzählerin bzw. Erzähler und lyrisches Ich in ihrer Funktion erfassen
-- - Themen, Stoffe, Motive, Symbole, Mythen erkennen
-- - sprachliche Verfahren in ästhetischen Texten aufzeigen, filmsprachliche Mittel erfassen
+- – Kennzeichen ästhetischer Texte kennen
+- – Merkmale von Textarten und Genres feststellen und als Mittel der Textintention verstehen
+- – Ort, Figuren, Geschehen, Zeit als literarische Grundelemente benennen; Erzählerin bzw. Erzähler und lyrisches Ich in ihrer Funktion erfassen
+- – Themen, Stoffe, Motive, Symbole, Mythen erkennen
+- – sprachliche Verfahren in ästhetischen Texten aufzeigen, filmsprachliche Mittel erfassen
 Rezeption und Interpretation
-- - den Leseprozess auf dem Hintergrund subjektiven Erlebens reflektieren
-- - Inhalte ästhetischer Texte wiedergeben
-- - Interpretationsversuche auf Basis von Textbeschreibung und Kontexten anstellen
-- - unterschiedliche Ansätze der Textanalyse erproben
+- – den Leseprozess auf dem Hintergrund subjektiven Erlebens reflektieren
+- – Inhalte ästhetischer Texte wiedergeben
+- – Interpretationsversuche auf Basis von Textbeschreibung und Kontexten anstellen
+- – unterschiedliche Ansätze der Textanalyse erproben
 **7. und 8. Klasse:**
 Texte und Kontexte
-- - ästhetische Texte im historischen, kulturellen, biografischen, psychologischen und philosophischen Kontext erfassen
-- - deutschsprachige, insbesondere österreichische Literatur vom 19. Jahrhundert bis zur Gegenwart anhand ausgewählter Beispiele kennen und sie im Kontext der Weltliteratur sehen
-- - multikulturelle Bezüge (Vielvölkerstaat, Exil, ethnische Minderheiten, Migration usw.) kennen lernen
-- - Beispiele künstlerischer Filme kennen
-- - das Spannungsfeld von Leserinnen und Lesern, Schriftstellerinnen und Schriftstellern, Markt, Gesellschaft und Politik erschließen
+- – ästhetische Texte im historischen, kulturellen, biografischen, psychologischen und philosophischen Kontext erfassen
+- – deutschsprachige, insbesondere österreichische Literatur vom 19. Jahrhundert bis zur Gegenwart anhand ausgewählter Beispiele kennen und sie im Kontext der Weltliteratur sehen
+- – multikulturelle Bezüge (Vielvölkerstaat, Exil, ethnische Minderheiten, Migration usw.) kennen lernen
+- – Beispiele künstlerischer Filme kennen
+- – das Spannungsfeld von Leserinnen und Lesern, Schriftstellerinnen und Schriftstellern, Markt, Gesellschaft und Politik erschließen
 Werkpoetik
-- - unterschiedliche Wirkungen verbaler, visueller, akustischer Ausdrucksmöglichkeiten erfassen
-- - Bezüge zwischen Form und Inhalt herstellen; neue Formen der Epik, Lyrik und Dramatik als neue Formen des Weltverständnisses verstehen
-- - Themen, Stoffe, Motiven, Symbole, Mythen in ihrer Aktualität erkennen
-- - Beziehungen zwischen ästhetischer Welt und Realität problematisieren
-- - Sprache, Sprachreflexion und Erzählen als Thema der Literatur verstehen
-- - Wechselwirkungen literarischer und filmischer Erzählweisen aufzeigen, Filmsemiotik wahrnehmen
+- – unterschiedliche Wirkungen verbaler, visueller, akustischer Ausdrucksmöglichkeiten erfassen
+- – Bezüge zwischen Form und Inhalt herstellen; neue Formen der Epik, Lyrik und Dramatik als neue Formen des Weltverständnisses verstehen
+- – Themen, Stoffe, Motiven, Symbole, Mythen in ihrer Aktualität erkennen
+- – Beziehungen zwischen ästhetischer Welt und Realität problematisieren
+- – Sprache, Sprachreflexion und Erzählen als Thema der Literatur verstehen
+- – Wechselwirkungen literarischer und filmischer Erzählweisen aufzeigen, Filmsemiotik wahrnehmen
 Rezeption und Interpretation
-- - sich im aktuellen und historischen Textuniversum zurechtfinden
-- - Rezeptionsverhalten als Identifikation, Projektion und Distanzierung erkennen
-- - unterschiedliche Ansätze der Textanalyse erproben
-- - Interpretationen auf Basis von Textbeschreibung, Kontexten und Sekundärliteratur vornehmen
-- - verstehen, auf welche Weise Texten Bedeutung zugeschrieben wird
-- - zu einem eigenen begründeten Urteil kommen
+- – sich im aktuellen und historischen Textuniversum zurechtfinden
+- – Rezeptionsverhalten als Identifikation, Projektion und Distanzierung erkennen
+- – unterschiedliche Ansätze der Textanalyse erproben
+- – Interpretationen auf Basis von Textbeschreibung, Kontexten und Sekundärliteratur vornehmen
+- – verstehen, auf welche Weise Texten Bedeutung zugeschrieben wird
+- – zu einem eigenen begründeten Urteil kommen
 **Mediale Bildung**
 **5. bis 8. Klasse:**
 Mediennutzungskompetenz entwickeln
-- - Wissen aus Medien erfassen: Informationen aus verschiedenen Medienformaten entnehmen
-- - Daten aus komplexen konventionell oder elektronisch gespeicherten Datenmengen selektieren, analysieren, strukturieren, interpretieren und online oder offline präsentieren
-- - Fertigkeiten des Informationslesens in den Neuen Medien anwenden: Querlesen, Parallellesen, Wahrscheinlichkeitslesen, Hypertextlesen, multimediales Lesen usw.
-- - über Orientierungskompetenz, Strategiekompetenz und Entscheidungskompetenz verfügen
-- - die Neuen Medienformate rezeptiv und produktiv nützen
-- - Medien zur Kommunikation nützen und als Basis multikultureller Kontakte fördern
+- – Wissen aus Medien erfassen: Informationen aus verschiedenen Medienformaten entnehmen
+- – Daten aus komplexen konventionell oder elektronisch gespeicherten Datenmengen selektieren, analysieren, strukturieren, interpretieren und online oder offline präsentieren
+- – Fertigkeiten des Informationslesens in den Neuen Medien anwenden: Querlesen, Parallellesen, Wahrscheinlichkeitslesen, Hypertextlesen, multimediales Lesen usw.
+- – über Orientierungskompetenz, Strategiekompetenz und Entscheidungskompetenz verfügen
+- – die Neuen Medienformate rezeptiv und produktiv nützen
+- – Medien zur Kommunikation nützen und als Basis multikultureller Kontakte fördern
 Medienkulturkompetenzen entwickeln
-- - unterschiedliche Medienproduktionsformen (Buch und andere Printmedien, Film, Fernsehen, Video, Rundfunk, Neue Medien) kennen sowie ihre Organisationsstrukturen und wechselseitige Durchdringung erfassen
-- - historische Grundkenntnisse über die Entwicklung der Medien erwerben
-- - gesellschaftliche Auswirkungen der Medien erkennen und ihre lebensgestaltenden Funktionen reflektieren
-- - Interessen und Absichten hinter (multi-)medialen Texten und Produkten analysieren und bewerten sowie manipulative Zielsetzungen erkennen
-- - Mediensprachen als semiotische Systeme verstehen
-- - sprachliche und mediale Kommunikationsmittel verantwortungsbewusst einsetzen
-- - künstlerische Ausdrucksformen in allen Medien (Buch und andere Printmedien, Theater, Film, Fernsehen, Video, Rundfunk, Neue Medien) rezipieren, vergleichen und zueinander in Beziehung setzen
+- – unterschiedliche Medienproduktionsformen (Buch und andere Printmedien, Film, Fernsehen, Video, Rundfunk, Neue Medien) kennen sowie ihre Organisationsstrukturen und wechselseitige Durchdringung erfassen
+- – historische Grundkenntnisse über die Entwicklung der Medien erwerben
+- – gesellschaftliche Auswirkungen der Medien erkennen und ihre lebensgestaltenden Funktionen reflektieren
+- – Interessen und Absichten hinter (multi-)medialen Texten und Produkten analysieren und bewerten sowie manipulative Zielsetzungen erkennen
+- – Mediensprachen als semiotische Systeme verstehen
+- – sprachliche und mediale Kommunikationsmittel verantwortungsbewusst einsetzen
+- – künstlerische Ausdrucksformen in allen Medien (Buch und andere Printmedien, Theater, Film, Fernsehen, Video, Rundfunk, Neue Medien) rezipieren, vergleichen und zueinander in Beziehung setzen
 **Sprachreflexion**
 **5. bis 8. Klasse:**
 Sprachliche und grammatische Phänomene
-- - grammatische Phänomene in ihrem Kontext reflektieren
-- - die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen
-- - Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen nachvollziehen
-- - mit Sprachwandel in verschiedenen Formen als gesellschaftlichen Wandel vertraut werden:
-  - - historische Sprachentwicklung, gegenseitige Beeinflussung von Sprachen und Varietäten, Normenwandel als Auseinandersetzung mit dem Phänomen sprachlicher Normen
-- - die Beziehung von Sprache und außersprachlicher Wirklichkeit als Problem erkennen
-- - den Zusammenhang zwischen Sprache und Denken überlegen
+- – grammatische Phänomene in ihrem Kontext reflektieren
+- – die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen
+- – Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen nachvollziehen
+- – mit Sprachwandel in verschiedenen Formen als gesellschaftlichen Wandel vertraut werden:
+  - – historische Sprachentwicklung, gegenseitige Beeinflussung von Sprachen und Varietäten, Normenwandel als Auseinandersetzung mit dem Phänomen sprachlicher Normen
+- – die Beziehung von Sprache und außersprachlicher Wirklichkeit als Problem erkennen
+- – den Zusammenhang zwischen Sprache und Denken überlegen
 Sprach- und Kommunikationsverhalten
-- - sprachliche Strategien in der persönlichen Kommunikation reflektieren
-- - verantwortungsbewussten Umgang mit eigenen sprachlichen Äußerungen erlernen
-- - öffentlichen Sprachgebrauch analysieren und kritisieren
-- - zu sprachkritischen Diskursen (feministische Sprachkritik, politisch korrekte Sprache) beitragen
+- – sprachliche Strategien in der persönlichen Kommunikation reflektieren
+- – verantwortungsbewussten Umgang mit eigenen sprachlichen Äußerungen erlernen
+- – öffentlichen Sprachgebrauch analysieren und kritisieren
+- – zu sprachkritischen Diskursen (feministische Sprachkritik, politisch korrekte Sprache) beitragen
 Beziehungen zwischen Sprachvarianten und Sprachen
-- - sich mit innerer und äußerer Mehrsprachigkeit auseinandersetzen
+- – sich mit innerer und äußerer Mehrsprachigkeit auseinandersetzen
 Literarische Sprache
-- - literarische Sprache, ihre Formen, ihren Wandel, ihre Besonderheiten und Verbindungen zur Alltagssprache beachten
+- – literarische Sprache, ihre Formen, ihren Wandel, ihre Besonderheiten und Verbindungen zur Alltagssprache beachten
 **LEBENDE FREMDSPRACHE (Erste, Zweite)**
 **(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)**
 **Bildungs- und Lehraufgabe:**
@@ -2951,7 +2952,7 @@ Handlungsorientierte Fremdsprachenkompetenz
 Ziel des Fremdsprachenunterrichts der Oberstufe ist es, die Schülerinnen und Schüler zu befähigen, in der jeweiligen Fremdsprache grundlegende kommunikative Anforderungen des gesellschaftlichen Lebens zu erfüllen und sich in den Fertigkeitsbereichen Hören, Lesen, Sprechen, Schreiben in einer breiten Palette von privaten, beruflichen und öffentlichen Situationen sprachlich und kulturell angemessen zu verhalten.
 Darüber hinaus kommt dem Fremdsprachenunterricht die Aufgabe zu, einen wesentlichen Beitrag zur Entwicklung dynamischer Fähigkeiten (Sachkompetenz, Sozialkompetenz, Selbstkompetenz, methodische Kompetenz ua.) zu leisten. Sozialen Kompetenzen in multikulturellen Umgebungen ist dabei besonderes Augenmerk zu widmen.
 Interkulturelle Kompetenz
-Durch interkulturelle Themenstellungen ist die Sensibilisierung der Schülerinnen und Schüler für die Sprachenvielfalt Europas und der Welt zu verstärken, Aufgeschlossenheit gegenüber Nachbarsprachen - bzw. gegenüber Sprachen von autochthonen Minderheiten und Arbeitsmigrantinnen und -migranten des eigenen Landes - zu fördern und insgesamt das Verständnis für andere Kulturen und Lebensweisen zu vertiefen. Die vorurteilsfreie Beleuchtung kultureller Stereotypen und Klischees, die bewusste Wahrnehmung von Gemeinsamkeiten und Verschiedenheiten sowie die kritische Auseinandersetzung mit eigenen Erfahrungen bzw. mit österreichischen Gegebenheiten sind dabei anzustreben.
+Durch interkulturelle Themenstellungen ist die Sensibilisierung der Schülerinnen und Schüler für die Sprachenvielfalt Europas und der Welt zu verstärken, Aufgeschlossenheit gegenüber Nachbarsprachen – bzw. gegenüber Sprachen von autochthonen Minderheiten und Arbeitsmigrantinnen und -migranten des eigenen Landes – zu fördern und insgesamt das Verständnis für andere Kulturen und Lebensweisen zu vertiefen. Die vorurteilsfreie Beleuchtung kultureller Stereotypen und Klischees, die bewusste Wahrnehmung von Gemeinsamkeiten und Verschiedenheiten sowie die kritische Auseinandersetzung mit eigenen Erfahrungen bzw. mit österreichischen Gegebenheiten sind dabei anzustreben.
 Wenn sich Schülerinnen und Schüler im Klassenverband befinden, denen Fremdsprachen als Muttersprachen bzw. als Zweitsprachen innerhalb der Familie dienen, sind deren besondere Kenntnisse und Fähigkeiten im Unterricht sowohl individuell zu fördern als auch in der Klassengemeinschaft zu nutzen.
 Kompetenz zum lebensbegleitenden autonomen Sprachenlernen
 Der Fremdsprachenunterricht hat die Aufgabe, den Schülerinnen und Schülern ein breites Spektrum an Sprachlernstrategien für den weiteren selbstständigen Spracherwerb im Sinne des lebensbegleitenden autonomen Sprachenlernens zu erschließen. Möglichkeiten zur Selbstevaluation sind dabei besonders zu berücksichtigen.
@@ -2992,7 +2993,7 @@ Für die Aktualität der Lehrmaterialien, Texte und Arbeitsunterlagen ist laufen
 Einbindung authentischer Begegnungen
 Im Fremdsprachenunterricht ist höchstmögliche Authentizität der zum Einsatz kommenden sprachlichen Mittel auch durch direkte persönliche Begegnungen mit Personen zu fördern, deren Muttersprache die gelehrte Fremdsprache ist (zB durch den Einsatz von Fremdsprachenassistentinnen und -assistenten im schulischen Alltag). Schulveranstaltungen wie Austauschprogramme, Intensivsprachwochen bzw. andere Formen von Auslandsaufenthalten und Auslandskontakten ermöglichen authentische Begegnungen.
 Fächerübergreifende Aktivitäten
-Grundlegende Charakteristika von Sprache und Kommunikation sind - im Sinne eines Gesamtsprachenkonzepts - in fächerübergreifender Kooperation mit anderen (klassischen und lebenden) Fremdsprachen sowie mit dem Unterrichtsgegenstand Deutsch zu behandeln.
+Grundlegende Charakteristika von Sprache und Kommunikation sind – im Sinne eines Gesamtsprachenkonzepts – in fächerübergreifender Kooperation mit anderen (klassischen und lebenden) Fremdsprachen sowie mit dem Unterrichtsgegenstand Deutsch zu behandeln.
 Zum Einsatz von Fremdsprachen als Arbeitssprachen in nicht-sprachenspezifischen Fächern siehe § 16 des Schulunterrichtsgesetzes.
 Erwerb linguistischer Kompetenzen
 Lautwahrnehmung, Aussprache und Intonation sind in dem Maße zu schulen, wie sie eine in der Zielsprache angemessene Verständigung gewährleisten. Eine Annäherung der Aussprache an die Standardaussprache ist zwar wünschenswert, darf jedoch nicht zur Überforderung der Schülerinnen und Schüler führen.
@@ -3000,7 +3001,7 @@ Wortschatz und Idiomatik sind situationsorientiert, im Kontext und systematisch 
 Schülerinnen und Schüler sollen angeregt werden ihren Wortschatz durch außerschulische Lektüre fremdsprachiger Texte und literarischer Werke auch eigenständig zu erweitern.
 Grammatik ist im Fremdsprachenunterricht vorrangig unter funktionalem Aspekt zu erarbeiten; das heißt, die Beschäftigung mit spezifischen Sprachstrukturen und Grammatikübungen hat überwiegend im Rahmen themen- und situationsbezogener kommunikativer Aktivitäten und Strategien zu erfolgen. Das kognitive Erfassen von Regeln der Wort- und Satzbildung ist dabei in erster Linie als Lernhilfe zu nutzen und soll besonders strukturbetonten Lernertypen entgegenkommen.
 Komplexität und Vielfalt der sprachlichen Mittel zur Bewältigung kommunikativer Aufgaben sind im Laufe der Oberstufe stetig zu intensivieren. Die entsprechenden grammatischen Strukturen sind begleitend dazu in zyklischer Progression zu erarbeiten.
-Bei fortschreitendem Lernzuwachs auf höheren Lernstufen ist - über das Lehr- und Lernziel der erfolgreichen Kommunikation hinaus - dem Prinzip der Sprachrichtigkeit zunehmende Bedeutung beizumessen.
+Bei fortschreitendem Lernzuwachs auf höheren Lernstufen ist – über das Lehr- und Lernziel der erfolgreichen Kommunikation hinaus – dem Prinzip der Sprachrichtigkeit zunehmende Bedeutung beizumessen.
 Erwerb pragmatischer Kompetenzen
 Die Befähigung, fremdsprachliche Mittel zu bestimmten kommunikativen Zwecken einzusetzen, ist Kernaufgabe des Fremdsprachenunterrichts; damit ist den Sprachfunktionen eine zentrale Rolle einzuräumen (wie zB Absicht, Fähigkeit, Möglichkeit, Notwendigkeit, Wunsch, Vermutung, Zustimmung, Ablehnung, Begründung, Bedingung ausdrücken; Gesprächsbeginn bzw. Gesprächsende signalisieren oder Rederecht behalten bzw. abgeben).
 Bei der Anwendung fremdsprachlicher Mittel ist im Laufe des Lernzuwachses zunehmend auf Kohärenz, Logik, Flüssigkeit, Klarheit und Angemessenheit des Ausdrucks zu achten.
@@ -3017,7 +3018,7 @@ Im Sinne einer humanistisch orientierten Allgemeinbildung ist bei der thematisch
 Länder und Kulturen
 Durch entsprechende Auswahl der Unterrichtsmittel ist für grundlegende Einblicke in Gesellschaft, Zivilisation, Politik, Medien, Wirtschaft, Wissenschaft, Kultur und Kunst des betreffenden Sprachraumes zu sorgen.
 Leistungsfeststellung
-Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” des Dritten Teiles zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist nach Maßgabe der Aufgabenstellungen zu gestatten.
+Für jene Klassen, an welchen die teilzentrale standardisierte Reifeprüfung (gemäß § 78b, § 82c bzw. § 82 Abs. 5p Z 2 lit. a und b SchUG in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2012) durchgeführt werden wird, findet für den Zeitrahmen von Schularbeiten der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe die Vorlage und Bearbeitung der Aufgabenbereiche (rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“) in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen können, in der vorletzten und letzten Schulstufe zu erfolgen haben. In den standardisierten Fremdsprachen ist die Verwendung von Hilfsmitteln nicht zulässig. In nicht standardisierten Fremdsprachen ist die Verwendung eines (elektronischen) Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 **Lehrstoff:**
 **Kompetenzniveaus A1 – B2 des Europäischen Referenzrahmens (GER)**
 Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler im Laufe der Oberstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2, B1 und B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GER und umfassen die Kann-Beschreibungen des Rasters zu den Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, zusammenhängend Sprechen und Schreiben sowie die Deskriptoren zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen.
@@ -3079,15 +3080,15 @@ Lesen: B2
 **LATEIN**
 **Bildungs- und Lehraufgabe:**
 Der Lateinunterricht öffnet den Zugang zur europäischen Sprachenlandschaft:
-- - er führt über den Spracherwerb zum Übersetzen und Interpretieren von Originaltexten
-- - er erleichtert durch modellhafte Sprachbetrachtung und Sprachreflexion das Erlernen von Fremdsprachen und vertieft das Verständnis für die Muttersprache
-- - er gibt Einblick in wissenschaftliche Fachsprachen
-- - er steigert somit die aktive und passive Sprachkompetenz.
+- – er führt über den Spracherwerb zum Übersetzen und Interpretieren von Originaltexten
+- – er erleichtert durch modellhafte Sprachbetrachtung und Sprachreflexion das Erlernen von Fremdsprachen und vertieft das Verständnis für die Muttersprache
+- – er gibt Einblick in wissenschaftliche Fachsprachen
+- – er steigert somit die aktive und passive Sprachkompetenz.
 Latein eröffnet durch intensive Auseinandersetzung mit Schlüsseltexten Europas vielfältige Zugänge zur europäischen Geisteswelt:
-- - Latein schlägt Brücken von der antik-heidnischen Kultur über das christlich geprägte Mittelalter, über Humanismus und Aufklärung bis in die Gegenwart
-- - Latein bietet einen Einblick in die Grundlagen und die Entwicklung der europäischen Literatur- und Kunstgeschichte
-- - Latein vermittelt beispielhaft die Rezeption und Wirkungsgeschichte von Ideen, Motiven und Stoffen europäischen Bewusstseins
-- - Latein fördert somit das historische Denken und die “kulturelle Erinnerung”.
+- – Latein schlägt Brücken von der antik-heidnischen Kultur über das christlich geprägte Mittelalter, über Humanismus und Aufklärung bis in die Gegenwart
+- – Latein bietet einen Einblick in die Grundlagen und die Entwicklung der europäischen Literatur- und Kunstgeschichte
+- – Latein vermittelt beispielhaft die Rezeption und Wirkungsgeschichte von Ideen, Motiven und Stoffen europäischen Bewusstseins
+- – Latein fördert somit das historische Denken und die “kulturelle Erinnerung”.
 **Beitrag zu den Aufgabenbereichen der Schule:**
 Latein führt durch die Auseinandersetzung mit modellhaften Textsequenzen aus verschiedenen historischen Epochen zur Fähigkeit, in lebenslangen Lernprozessen Wertbegriffe und gesellschaftlich-politische Konventionen zu analysieren. Durch die intensive Beschäftigung mit Sprache, Literatur und Kunst werden Sach-, Selbst- und Sozialkompetenz im Sinne einer umfassenden Bildung gefördert.
 **Beiträge zu den Bildungsbereichen:**
@@ -3119,74 +3120,74 @@ Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” 
 **5. und 6. Klasse:**
 Die Schülerinnen und Schüler sollen folgende Ziele erreichen:
 Gestalten und Persönlichkeiten aus Mythologie und Geschichte (verpflichtend als Einstiegsmodul)
-- - anhand von einfachen Texten verschiedene Gestalten aus Mythologie und Geschichte kennen lernen, welche die europäische Geistes- und Kulturgeschichte geprägt haben
+- – anhand von einfachen Texten verschiedene Gestalten aus Mythologie und Geschichte kennen lernen, welche die europäische Geistes- und Kulturgeschichte geprägt haben
 der Mensch in seinem Alltag
-- - anhand von Texten aus verschiedenen Epochen Bereiche des Alltagslebens wie Familie und Erziehung, Wohnen und Architektur, Massenunterhaltung, Sklaverei, Ernährung und Gesundheit usw. kennen lernen und durch Vergleich mit der eigenen Lebenssituation ein erweitertes Kulturverständnis gewinnen
+- – anhand von Texten aus verschiedenen Epochen Bereiche des Alltagslebens wie Familie und Erziehung, Wohnen und Architektur, Massenunterhaltung, Sklaverei, Ernährung und Gesundheit usw. kennen lernen und durch Vergleich mit der eigenen Lebenssituation ein erweitertes Kulturverständnis gewinnen
 Eros und Amor
-- - mit dem facettenreichen Phänomen Liebe in unterschiedlicher literarischer Darstellung vertraut werden und dabei auch erleben, wie ein lyrisches Ich seine Empfindungen ausdrückt; sich in der Auseinandersetzung mit Leid und Leidenschaft großer Liebender über die Rolle von Liebe und Partnerschaft für das eigene Leben bewusst werden
+- – mit dem facettenreichen Phänomen Liebe in unterschiedlicher literarischer Darstellung vertraut werden und dabei auch erleben, wie ein lyrisches Ich seine Empfindungen ausdrückt; sich in der Auseinandersetzung mit Leid und Leidenschaft großer Liebender über die Rolle von Liebe und Partnerschaft für das eigene Leben bewusst werden
 Begegnung und Umgang mit dem Fremden
-- - durch die Auseinandersetzung mit literarischen Zugängen zu fremden Lebens- und Denkformen (zB Ethnographie, Reisebericht, ...) eigene Standpunkte gewinnen und dabei lernen, das Anders-Denken und Anders-Sein zu reflektieren und zu respektieren
+- – durch die Auseinandersetzung mit literarischen Zugängen zu fremden Lebens- und Denkformen (zB Ethnographie, Reisebericht, ...) eigene Standpunkte gewinnen und dabei lernen, das Anders-Denken und Anders-Sein zu reflektieren und zu respektieren
 Herkunft, Idee und Bedeutung Europas
-- - die Entwicklung Europas zu einem Kulturraum kennen; ausgehend vom Mythos anhand von Schlüsseltexten der europäischen Geschichte Einsicht in politische und gesellschaftliche Strukturen gewinnen und das Verständnis für die europäische Identität stärken
+- – die Entwicklung Europas zu einem Kulturraum kennen; ausgehend vom Mythos anhand von Schlüsseltexten der europäischen Geschichte Einsicht in politische und gesellschaftliche Strukturen gewinnen und das Verständnis für die europäische Identität stärken
 Austria Latina
-- - die Spuren der Romanisierung und Christianisierung in den Gebieten des heutigen Österreich und seiner Nachbarn kennen lernen und ausgehend von schriftlichen und archäologischen Zeugnissen im lokalen und regionalen Umfeld eine Vorstellung von den vielfältigen prägenden Einflüssen auf das heutige Österreich gewinnen
+- – die Spuren der Romanisierung und Christianisierung in den Gebieten des heutigen Österreich und seiner Nachbarn kennen lernen und ausgehend von schriftlichen und archäologischen Zeugnissen im lokalen und regionalen Umfeld eine Vorstellung von den vielfältigen prägenden Einflüssen auf das heutige Österreich gewinnen
 Der Mythos und seine Wirkung
-- - den antiken Mythos in seiner bildhaften Darstellung menschlichen Daseins und seinem Versuch einer Welterklärung begreifen und seine vielfältige Wirkung in allen Bereichen der Kunst bis hin zum persönlichen Umfeld verstehen
+- – den antiken Mythos in seiner bildhaften Darstellung menschlichen Daseins und seinem Versuch einer Welterklärung begreifen und seine vielfältige Wirkung in allen Bereichen der Kunst bis hin zum persönlichen Umfeld verstehen
 7. und 8. Klasse:
 Die Schülerinnen und Schüler sollen folgende Ziele erreichen:
 Suche nach Sinn und Glück
-- - kritische Auseinandersetzung mit philosophischen und poetischen Texten zu Grundfragen der menschlichen Existenz und dabei Lösungsmodelle als Anregung für die eigene Lebensbewältigung und Sinnfindung nutzen lernen
+- – kritische Auseinandersetzung mit philosophischen und poetischen Texten zu Grundfragen der menschlichen Existenz und dabei Lösungsmodelle als Anregung für die eigene Lebensbewältigung und Sinnfindung nutzen lernen
 Witz, Spott, Ironie
-- - Humor als gesellschaftliches und literarisches Phänomen erleben, das zeitgebundenen Konventionen unterliegt und in Formen wie Komödie, Epigramm, Satire und Anekdote lebendig wird; in kreativ-kritischer Auseinandersetzung die Grenze zwischen Lachen und Lächerlichkeit ausloten
+- – Humor als gesellschaftliches und literarisches Phänomen erleben, das zeitgebundenen Konventionen unterliegt und in Formen wie Komödie, Epigramm, Satire und Anekdote lebendig wird; in kreativ-kritischer Auseinandersetzung die Grenze zwischen Lachen und Lächerlichkeit ausloten
 Politik und Gesellschaft
-- - die Voraussetzungen für die Entwicklung unterschiedlicher Staats- und Gesellschaftsordnungen verstehen; Mechanismen der Politik und die aktive und passive Rolle der Einzelnen zwischen Freiheit und Verantwortung in der Gemeinschaft verstehen; gesellschaftliche Defizite als Ursache von Auseinandersetzungen bzw. utopischen Lösungsansätzen kennen lernen
+- – die Voraussetzungen für die Entwicklung unterschiedlicher Staats- und Gesellschaftsordnungen verstehen; Mechanismen der Politik und die aktive und passive Rolle der Einzelnen zwischen Freiheit und Verantwortung in der Gemeinschaft verstehen; gesellschaftliche Defizite als Ursache von Auseinandersetzungen bzw. utopischen Lösungsansätzen kennen lernen
 Rhetorik, Propaganda, Manipulation
-- - grundlegende Formen und Elemente rhetorischer Darstellung kennen lernen, die sprachlichen Instrumente und Effekte auch praktisch umsetzen und dabei anhand literarischer Beispiele erkennen, welche Risken einseitige Propaganda in sich birgt
+- – grundlegende Formen und Elemente rhetorischer Darstellung kennen lernen, die sprachlichen Instrumente und Effekte auch praktisch umsetzen und dabei anhand literarischer Beispiele erkennen, welche Risken einseitige Propaganda in sich birgt
 “Religio”
-- - Grundzüge der Entwicklung der antik-heidnischen Religionen und des Christentums nachvollziehen und deren bis in die Gegenwart reichende, Kultur und Politik prägende Wirkung erkennen; im Sinn der Erziehung zu Toleranz sowohl die Auseinandersetzungen zwischen den Religionen (antike Religionen - Christentum - Judentum - Islam) als auch ihr Zusammenwirken verstehen
+- – Grundzüge der Entwicklung der antik-heidnischen Religionen und des Christentums nachvollziehen und deren bis in die Gegenwart reichende, Kultur und Politik prägende Wirkung erkennen; im Sinn der Erziehung zu Toleranz sowohl die Auseinandersetzungen zwischen den Religionen (antike Religionen – Christentum – Judentum – Islam) als auch ihr Zusammenwirken verstehen
 Fachsprachen und Fachtexte
-- - Erschließung fachsprachlicher Termini aus Bereichen wie Medizin, Naturwissenschaften, Mathematik und Recht mit Hilfe des bisher erworbenen Wortschatzes und der Wortbildungslehre; anhand der Lektüre von Sachtexten wichtige wissenschaftliche Erkenntnisse von der Antike bis zur Neuzeit nachvollziehen und Latein als zentrale und prägende Sprache der Wissenschaft kennen lernen
+- – Erschließung fachsprachlicher Termini aus Bereichen wie Medizin, Naturwissenschaften, Mathematik und Recht mit Hilfe des bisher erworbenen Wortschatzes und der Wortbildungslehre; anhand der Lektüre von Sachtexten wichtige wissenschaftliche Erkenntnisse von der Antike bis zur Neuzeit nachvollziehen und Latein als zentrale und prägende Sprache der Wissenschaft kennen lernen
 Rezeption in Sprache und Literatur
-- - Kenntnisse über die Entwicklung und das Weiterleben der lateinischen Sprache erwerben und diese aktiv im Sprachvergleich (romanische und slawische Sprachen, Deutsch, Englisch) anwenden; ausgehend von Originaltexten Einblick gewinnen, wie sehr Gattungen und Motive der lateinischen Literatur die westliche Kultur bis in die Gegenwart beeinflussen
+- – Kenntnisse über die Entwicklung und das Weiterleben der lateinischen Sprache erwerben und diese aktiv im Sprachvergleich (romanische und slawische Sprachen, Deutsch, Englisch) anwenden; ausgehend von Originaltexten Einblick gewinnen, wie sehr Gattungen und Motive der lateinischen Literatur die westliche Kultur bis in die Gegenwart beeinflussen
 **Lehrstoff (vierjähriges Latein):**
 **5. Klasse:**
 Die Schülerinnen und Schüler sollen folgende Ziele erreichen:
-- - Vertrautheit mit den Grundzügen des spezifischen Ordnungssystems der lateinischen Morphologie (Verb: Indikativ aktiv und passiv, Infinitive und Partizipia; Nomen: Kasus und Kongruenz, Adjektiva und Adverbia samt Steigerung, häufige Pronomina, Präpositionen) und der lateinischen Syntax (einfache Satzgefüge und satzwertige Konstruktionen); unter besonderer Berücksichtigung von Lehn- und Fremdwörtern durch unterschiedliche Lerntechniken und Sprachvergleich einen Basiswortschatz aufbauen und Kenntnisse der Wortbildungslehre erwerben; Einblick gewinnen in die antike Kultur und ihr Fortwirken bis in die Gegenwart
+- – Vertrautheit mit den Grundzügen des spezifischen Ordnungssystems der lateinischen Morphologie (Verb: Indikativ aktiv und passiv, Infinitive und Partizipia; Nomen: Kasus und Kongruenz, Adjektiva und Adverbia samt Steigerung, häufige Pronomina, Präpositionen) und der lateinischen Syntax (einfache Satzgefüge und satzwertige Konstruktionen); unter besonderer Berücksichtigung von Lehn- und Fremdwörtern durch unterschiedliche Lerntechniken und Sprachvergleich einen Basiswortschatz aufbauen und Kenntnisse der Wortbildungslehre erwerben; Einblick gewinnen in die antike Kultur und ihr Fortwirken bis in die Gegenwart
 **6. Klasse:**
 Die Schülerinnen und Schüler sollen folgende Ziele erreichen:
-- - Kenntnisse der lateinischen Morphologie (Verb: Konjunktiv aktiv und passiv, nd-Formen) und Syntax (konjunktivische Haupt- und Gliedsätze) erweitern und vertiefen; den Basiswortschatz festigen und erweitern und die effiziente Benutzung des Wörterbuchs lernen;
-- - in der Lektürephase des zweiten Semesters die Kenntnisse der Morphologie und Syntax nach den Erfordernissen der Textsorte vertiefen und erweitern
+- – Kenntnisse der lateinischen Morphologie (Verb: Konjunktiv aktiv und passiv, nd-Formen) und Syntax (konjunktivische Haupt- und Gliedsätze) erweitern und vertiefen; den Basiswortschatz festigen und erweitern und die effiziente Benutzung des Wörterbuchs lernen;
+- – in der Lektürephase des zweiten Semesters die Kenntnisse der Morphologie und Syntax nach den Erfordernissen der Textsorte vertiefen und erweitern
 Aus den folgenden beiden Modulen ist eines zu wählen:
 Gestalten aus Mythologie, Legende und Geschichte
-- - anhand von einfachen mythologischen, biographischen und hagiographischen Texten Gestalten und Persönlichkeiten kennen lernen, welche die europäische Geistes- und Kulturgeschichte geprägt haben
+- – anhand von einfachen mythologischen, biographischen und hagiographischen Texten Gestalten und Persönlichkeiten kennen lernen, welche die europäische Geistes- und Kulturgeschichte geprägt haben
 Der Mensch in seinem Alltag
-- - anhand von einfachen Texten mit dem Alltagsleben in verschiedenen Epochen vertraut werden und durch Vergleich mit der eigenen Lebenssituation ein erweitertes Kulturverständnis gewinnen
+- – anhand von einfachen Texten mit dem Alltagsleben in verschiedenen Epochen vertraut werden und durch Vergleich mit der eigenen Lebenssituation ein erweitertes Kulturverständnis gewinnen
 **7. und 8. Klasse:**
 Die Schülerinnen und Schüler sollen folgende Ziele erreichen:
 Politik und Rhetorik
-- - durch die Lektüre von historischen und philosophischen Texten Grundkenntnisse über mögliche Staats- und Gesellschaftsformen und ihre Entwicklung aneignen; die Mittel der Rhetorik als Instrument politischer und gesellschaftlicher Prozesse kennen lernen
+- – durch die Lektüre von historischen und philosophischen Texten Grundkenntnisse über mögliche Staats- und Gesellschaftsformen und ihre Entwicklung aneignen; die Mittel der Rhetorik als Instrument politischer und gesellschaftlicher Prozesse kennen lernen
 Liebe, Lust und Leidenschaft
-- - durch die Auseinandersetzung mit der dichterischen Darstellung von persönlichen Empfindungen und zwischenmenschlichen Beziehungen die Bedeutung von Liebe und Partnerschaft für die eigene Lebenswelt reflektieren
+- – durch die Auseinandersetzung mit der dichterischen Darstellung von persönlichen Empfindungen und zwischenmenschlichen Beziehungen die Bedeutung von Liebe und Partnerschaft für die eigene Lebenswelt reflektieren
 Formen der Lebensbewältigung
-- - sich anhand von Texten philosophischen und religiösen Inhalts mit Grundfragen der menschlichen Existenz beschäftigen; Lösungsmodelle, wie sie die antike Philosophie und das Christentum bieten, als Anregung für die eigene Lebensbewältigung und Sinnfindung nutzen lernen
+- – sich anhand von Texten philosophischen und religiösen Inhalts mit Grundfragen der menschlichen Existenz beschäftigen; Lösungsmodelle, wie sie die antike Philosophie und das Christentum bieten, als Anregung für die eigene Lebensbewältigung und Sinnfindung nutzen lernen
 Heiteres und Hintergründiges
-- - am Beispiel der kleinen Form wie Epigramm, Anekdote und Fabel erleben, wie gesellschaftliche und politische Missstände und menschliche Schwächen in humoristischer Weise thematisiert und kommentiert werden, und sich damit in kreativ-kritischer Weise auseinander setzen
+- – am Beispiel der kleinen Form wie Epigramm, Anekdote und Fabel erleben, wie gesellschaftliche und politische Missstände und menschliche Schwächen in humoristischer Weise thematisiert und kommentiert werden, und sich damit in kreativ-kritischer Weise auseinander setzen
 Latein und Europa
-- - anhand von Schlüsseltexten Europas den Einfluss der Romanisierung und Christianisierung auf die Regionen Europas bis in die Gegenwart kennen lernen; fokussierend auf die Austria Latina in exemplarischer Weise archäologische und schriftliche Zeugnisse im lokalen und regionalen Kontext kennen lernen
+- – anhand von Schlüsseltexten Europas den Einfluss der Romanisierung und Christianisierung auf die Regionen Europas bis in die Gegenwart kennen lernen; fokussierend auf die Austria Latina in exemplarischer Weise archäologische und schriftliche Zeugnisse im lokalen und regionalen Kontext kennen lernen
 Fachsprachen und Fachtexte
-- - Erschließung fachsprachlicher Termini aus Bereichen wie Medizin, Mathematik, Naturwissenschaften und Recht mit Hilfe des bisher erworbenen Wortschatzes und der Wortbildungslehre; anhand der Lektüre von Sachtexten wichtige wissenschaftliche Erkenntnisse von der Antike bis zur Neuzeit nachvollziehen und Latein als zentrale und prägende Sprache der Wissenschaft kennen lernen
+- – Erschließung fachsprachlicher Termini aus Bereichen wie Medizin, Mathematik, Naturwissenschaften und Recht mit Hilfe des bisher erworbenen Wortschatzes und der Wortbildungslehre; anhand der Lektüre von Sachtexten wichtige wissenschaftliche Erkenntnisse von der Antike bis zur Neuzeit nachvollziehen und Latein als zentrale und prägende Sprache der Wissenschaft kennen lernen
 Mythos und Rezeption
-- - wirkungsmächtige Beispiele des antiken Mythos kennen lernen und sein Fortleben in verschiedenen Bereichen der Kunst anhand von Beispielen nachvollziehen
+- – wirkungsmächtige Beispiele des antiken Mythos kennen lernen und sein Fortleben in verschiedenen Bereichen der Kunst anhand von Beispielen nachvollziehen
 **GRIECHISCH**
 **Bildungs- und Lehraufgabe:**
 Der Griechischunterricht:
-- - eröffnet durch intensive, exemplarische und diachrone Auseinandersetzung mit sprachlichen Phänomenen und Textinhalten vielfältige Zugangsmöglichkeiten zu zentralen Bereichen von Wissenschaft, Politik und Kultur
-- - verhilft den Schülerinnen und Schülern zu denkerischer Tiefe und Orientierung in einer immer komplexeren und schnelllebigeren Welt und sensibilisiert und befähigt zur Teilnahme am intellektuellen Dialog
-- - ermöglicht authentische Begegnungen mit Texten, die Europas Kultur geprägt haben und sie bis heute bestimmen
-- - bietet einen Einblick in die Grundlagen und Entwicklung der europäischen Literatur- und Kunstgeschichte
-- - befähigt die Schülerinnen und Schüler, archetypische Mythen und Paradigmen kennen zu lernen, sie zu rezipieren und in kritischer Auseinandersetzung mit ihnen Eigenständigkeit zu gewinnen
-- - vermittelt Einsicht in wissenschaftliche Fachsprachen, in die Bildungsprinzipien wissenschaftlicher Fachterminologien sowie in den europäischen Kulturwortschatz
-- - macht eine kontinuierliche Sprachentwicklung von fast drei Jahrtausenden nachvollziehbar und öffnet den Zugang zur byzantinischen Geisteswelt, die den osteuropäischen und vorderasiatischen Raum nachhaltig beeinflusst hat.
+- – eröffnet durch intensive, exemplarische und diachrone Auseinandersetzung mit sprachlichen Phänomenen und Textinhalten vielfältige Zugangsmöglichkeiten zu zentralen Bereichen von Wissenschaft, Politik und Kultur
+- – verhilft den Schülerinnen und Schülern zu denkerischer Tiefe und Orientierung in einer immer komplexeren und schnelllebigeren Welt und sensibilisiert und befähigt zur Teilnahme am intellektuellen Dialog
+- – ermöglicht authentische Begegnungen mit Texten, die Europas Kultur geprägt haben und sie bis heute bestimmen
+- – bietet einen Einblick in die Grundlagen und Entwicklung der europäischen Literatur- und Kunstgeschichte
+- – befähigt die Schülerinnen und Schüler, archetypische Mythen und Paradigmen kennen zu lernen, sie zu rezipieren und in kritischer Auseinandersetzung mit ihnen Eigenständigkeit zu gewinnen
+- – vermittelt Einsicht in wissenschaftliche Fachsprachen, in die Bildungsprinzipien wissenschaftlicher Fachterminologien sowie in den europäischen Kulturwortschatz
+- – macht eine kontinuierliche Sprachentwicklung von fast drei Jahrtausenden nachvollziehbar und öffnet den Zugang zur byzantinischen Geisteswelt, die den osteuropäischen und vorderasiatischen Raum nachhaltig beeinflusst hat.
 **Beitrag zu den Aufgabenbereichen der Schule:**
 Griechisch führt durch die Auseinandersetzung mit modellhaften Textsequenzen zur Fähigkeit, in lebenslangen Lernprozessen Wertbegriffe und gesellschaftlich-politische Konventionen zu analysieren. Durch die intensive Beschäftigung mit Sprache, Literatur und Kunst wird Sach-, Selbst- und Sozialkompetenz im Sinne einer umfassenden Bildung gefördert.
 **Beiträge zu den Bildungsbereichen:**
@@ -3216,31 +3217,31 @@ Der Zeitrahmen für Schularbeiten und andere Formen der Leistungsfeststellung is
 **Lehrstoff:**
 **5. Klasse:**
 Die Schülerinnen und Schüler sollen folgende Ziele erreichen:
-- - Vertrautheit mit der griechischen Schrift und den Grundzügen der attischen Morphologie (Verb: Verba auf -omega, verba contracta, unregelmäßige Stammformen häufiger Verba, alle Formen außer Plusquamperfekt, Futur II und Dual; Nomen: Deklination der Substantiva und Adjektiva und häufiger Pronomina; Adverbia, Steigerung), Kasuslehre und Syntax (einfache Satzgefüge und satzwertige Konstruktionen, Verwendung des Konjunktivs und Optativs in Haupt- und einfachen Gliedsätzen); Aufbau eines Basiswortschatz unter besonderer Berücksichtigung von Lehn- und Fremdwörtern durch unterschiedliche Lerntechniken und Sprachvergleich und Erwerb von Kenntnissen der Wortbildungslehre; Einblick gewinnen in die antike griechische Kultur und ihr Fortwirken bis in die Gegenwart
+- – Vertrautheit mit der griechischen Schrift und den Grundzügen der attischen Morphologie (Verb: Verba auf -omega, verba contracta, unregelmäßige Stammformen häufiger Verba, alle Formen außer Plusquamperfekt, Futur II und Dual; Nomen: Deklination der Substantiva und Adjektiva und häufiger Pronomina; Adverbia, Steigerung), Kasuslehre und Syntax (einfache Satzgefüge und satzwertige Konstruktionen, Verwendung des Konjunktivs und Optativs in Haupt- und einfachen Gliedsätzen); Aufbau eines Basiswortschatz unter besonderer Berücksichtigung von Lehn- und Fremdwörtern durch unterschiedliche Lerntechniken und Sprachvergleich und Erwerb von Kenntnissen der Wortbildungslehre; Einblick gewinnen in die antike griechische Kultur und ihr Fortwirken bis in die Gegenwart
 **6. Klasse:**
 Die Schülerinnen und Schüler sollen folgende Ziele erreichen:
-- - Kenntnisse der griechischen Morphologie (wichtige unregelmäßige Verba, Verba auf -my jota) und Syntax (komplexere Satzstrukturen) erweitern und vertiefen; den Basiswortschatz festigen und erweitern und die effiziente Benutzung des Wörterbuchs lernen
-- - in der Lektürephase des zweiten Semesters die Kenntnisse der Morphologie und Syntax nach den Erfordernissen der Textsorte vertiefen und erweitern
+- – Kenntnisse der griechischen Morphologie (wichtige unregelmäßige Verba, Verba auf -my jota) und Syntax (komplexere Satzstrukturen) erweitern und vertiefen; den Basiswortschatz festigen und erweitern und die effiziente Benutzung des Wörterbuchs lernen
+- – in der Lektürephase des zweiten Semesters die Kenntnisse der Morphologie und Syntax nach den Erfordernissen der Textsorte vertiefen und erweitern
 Als Übergangsmodule stehen zur Auswahl:
 Das Neue Testament als Basistext Europas
-- - einen Überblick über den Aufbau und die verschiedenen Textsorten der biblischen Schriften gewinnen und dabei das Bibelgriechische in Grundzügen als einen entscheidenden Schritt hin zum Neugriechischen kennen lernen
+- – einen Überblick über den Aufbau und die verschiedenen Textsorten der biblischen Schriften gewinnen und dabei das Bibelgriechische in Grundzügen als einen entscheidenden Schritt hin zum Neugriechischen kennen lernen
 Spott und Satire als Phänomene einer kritischen Gesellschaft
-- - Verständnis dafür entwickeln, wie und warum traditionelle Götter- und Wertvorstellungen unter dem Einfluss philosophischer und gesellschaftlicher Entwicklungen kritisch hinterfragt und ins Lächerliche gezogen worden sind
+- – Verständnis dafür entwickeln, wie und warum traditionelle Götter- und Wertvorstellungen unter dem Einfluss philosophischer und gesellschaftlicher Entwicklungen kritisch hinterfragt und ins Lächerliche gezogen worden sind
 Als erstes verpflichtendes Modul muss behandelt werden:
 Sokrates als Typ und Archetyp des Philosophierens
-- - die Gestalt des Sokrates und seine konsequente philosophische Haltung kennen lernen; mit Methoden und Inhalten seines Denkens auseinandersetzen und einen ersten Einblick in die prägende Wirkung seiner Denkstrategien gewinnen
+- – die Gestalt des Sokrates und seine konsequente philosophische Haltung kennen lernen; mit Methoden und Inhalten seines Denkens auseinandersetzen und einen ersten Einblick in die prägende Wirkung seiner Denkstrategien gewinnen
 **7. und 8. Klasse:**
 Die Schülerinnen und Schüler sollen folgende Ziele erreichen:
 Das griechische Denken als Fundament der Wissenschaften
-- - das Denken der jonischen Naturphilosophen und ihre Modelle der Welterklärung als Ausgangspunkt westlicher Philosophie und Naturwissenschaft kennen lernen; exemplarisch mit grundsätzlichen philosophischen Fragen auseinander setzen; Erschließung fachsprachlicher Termini aus Bereichen wie Medizin, Mathematik, Naturwissenschaften mit Hilfe des bisher erworbenen Wortschatzes und der Wortbildungslehre; anhand der Lektüre von Sachtexten wichtige wissenschaftliche Erkenntnisse der griechischen Antike nachvollziehen und Griechisch als eine prägende Sprache der Naturwissenschaften kennen lernen
+- – das Denken der jonischen Naturphilosophen und ihre Modelle der Welterklärung als Ausgangspunkt westlicher Philosophie und Naturwissenschaft kennen lernen; exemplarisch mit grundsätzlichen philosophischen Fragen auseinander setzen; Erschließung fachsprachlicher Termini aus Bereichen wie Medizin, Mathematik, Naturwissenschaften mit Hilfe des bisher erworbenen Wortschatzes und der Wortbildungslehre; anhand der Lektüre von Sachtexten wichtige wissenschaftliche Erkenntnisse der griechischen Antike nachvollziehen und Griechisch als eine prägende Sprache der Naturwissenschaften kennen lernen
 Das griechische Epos als Prototyp europäischer Literatur
-- - anhand der Lektüre vertraut werden mit den spezifischen Merkmalen der homerischen Kunstsprache, der Metrik, dem historischen Hintergrund der kretisch-mykenischen Kultur und der Tradition des epischen Gesangs; einen Überblick über den Aufbau der homerischen Epen gewinnen und Verständnis für die enorme Bedeutung des Mythos im Hinblick auf die Ausbildung der griechischen Identität sowie seine Wirkung auf Literatur und Geistesgeschichte entwickeln
+- – anhand der Lektüre vertraut werden mit den spezifischen Merkmalen der homerischen Kunstsprache, der Metrik, dem historischen Hintergrund der kretisch-mykenischen Kultur und der Tradition des epischen Gesangs; einen Überblick über den Aufbau der homerischen Epen gewinnen und Verständnis für die enorme Bedeutung des Mythos im Hinblick auf die Ausbildung der griechischen Identität sowie seine Wirkung auf Literatur und Geistesgeschichte entwickeln
 Die griechische Lyrik als Impuls für die Darstellung subjektiven Empfindens
-- - zu verschiedenen Formen griechischer Lyrik Zugang finden, deren Wirkung auf spätere Literaturen kennen und sich mit einzelnen Gedichten kreativ auseinander setzen
+- – zu verschiedenen Formen griechischer Lyrik Zugang finden, deren Wirkung auf spätere Literaturen kennen und sich mit einzelnen Gedichten kreativ auseinander setzen
 Das griechische Drama als Ursprung des europäischen Theaters
-- - Bewusstsein für die religiösen Wurzeln der griechischen Komödie und Tragödie entwickeln; Kenntnisse über Form und Aufbau des griechischen Dramas, die gesellschaftlichen und organisatorischen Rahmenbedingungen von Theateraufführungen und über griechische Theaterbauten aneignen; durch die Lektüre und durch die Begegnung mit den Werken der großen Dramatiker Zugang zu bestimmenden Motiven und Stoffen der Weltliteratur finden
+- – Bewusstsein für die religiösen Wurzeln der griechischen Komödie und Tragödie entwickeln; Kenntnisse über Form und Aufbau des griechischen Dramas, die gesellschaftlichen und organisatorischen Rahmenbedingungen von Theateraufführungen und über griechische Theaterbauten aneignen; durch die Lektüre und durch die Begegnung mit den Werken der großen Dramatiker Zugang zu bestimmenden Motiven und Stoffen der Weltliteratur finden
 Die griechische Historiographie als Grundlage europäischen Geschichtsdenkens
-- - die Vorstufen und Voraussetzungen der Geschichtsschreibung und deren bedeutendste Vertreter kennen lernen; sich anhand ausgewählter Passagen mit unterschiedlichen Geschichtsauffassungen und mit der Problematik objektiver Darstellung auseinander setzen
+- – die Vorstufen und Voraussetzungen der Geschichtsschreibung und deren bedeutendste Vertreter kennen lernen; sich anhand ausgewählter Passagen mit unterschiedlichen Geschichtsauffassungen und mit der Problematik objektiver Darstellung auseinander setzen
 **GESCHICHTE und SOZIALKUNDE / POLITISCHE BILDUNG**
 **Bildungs- und Lehraufgabe:**
 Gemäß § 6 Abs. 4 des Schulorganisationsgesetzes können mehrere Gegenstände zu einem einzigen Gegenstand zusammengefasst werden. Der Pflichtgegenstand Geschichte und Sozialkunde / Politische Bildung fasst die Gegenstände Geschichte und Sozialkunde (5. und 6. Klasse) und Geschichte und Politische Bildung (7. und 8. Klasse) zusammen.
@@ -3250,123 +3251,123 @@ Orientiert am europäischen Leitziel der Chancengleichheit und Gleichstellung de
 Die Schülerinnen und Schüler sollen weiters befähigt werden, Sachverhalte und Probleme in ihrer Vielschichtigkeit, ihren Ursachen und Folgen zu erfassen und ein an den Menschenrechten orientiertes Politik- und Demokratieverständnis zu erarbeiten. Dies verlangt eine entsprechende Praxismöglichkeit im Lebens- und Erfahrungsbereich der Schülerinnen und Schüler.
 Durch den Unterricht sollen die Schülerinnen und Schüler befähigt werden, die sozialen, kulturellen, wirtschaftlichen und politischen Strukturen und Abläufe kritisch zu analysieren und die Zusammenhänge zwischen Politik und Interessen sowie die Ursachen, Unterschiede und Funktionen von Religionen und Ideologien zu erkennen. Schülerinnen und Schüler sollen ihre gesellschaftliche Position und ihre Interessen erkennen und über politische Probleme urteilen und entsprechend handeln können.
 Die dafür notwendige demokratische Handlungskompetenz erfordert:
-- - Sachkompetenz (Verstehen und politisches Wissen um institutionelle Regeln, Entscheidungsprozesse, internationale Abhängigkeiten und Verknüpfungen usw.);
-- - Methodenkompetenz (Fähigkeit der Anwendung analytischer Instrumente und Verfahren; Recherche aus unterschiedlichen Quellen usw.);
-- - Sozialkompetenz (sensibles Gruppenverhalten, Argumentieren eigener Positionen, Verantwortungsbewusstsein, Reflexionsfähigkeit usw.).
+- – Sachkompetenz (Verstehen und politisches Wissen um institutionelle Regeln, Entscheidungsprozesse, internationale Abhängigkeiten und Verknüpfungen usw.);
+- – Methodenkompetenz (Fähigkeit der Anwendung analytischer Instrumente und Verfahren; Recherche aus unterschiedlichen Quellen usw.);
+- – Sozialkompetenz (sensibles Gruppenverhalten, Argumentieren eigener Positionen, Verantwortungsbewusstsein, Reflexionsfähigkeit usw.).
 Es soll Interesse an Politik und politischer Beteiligung geweckt und die Identifikation mit grundlegenden Werten der Demokratie, der Menschenrechte und des Rechtsstaates sichergestellt werden.
 Geschichte und Politische Bildung setzt sich mit politischen Fragestellungen der Gegenwart auseinander, die zur Entscheidung anstehen, auf die Einfluss genommen werden kann und die Konsequenzen für die Zukunft haben. Themen der Politischen Bildung haben meist eine historische Dimension, daher soll der Geschichtsunterricht insbesondere in der 7. und 8. Klasse zum Verständnis der Gegenwart beitragen.
 Politischer Bildung ist ein Politikbegriff zu Grunde gelegt, der analytisch drei Dimensionen unterscheidet:
-- - Formale Dimension: Im Sinne von Regelungsmechanismen geht es dabei um Verfassungsregeln, Gesetze und Rechtsnormen, politische Institutionen
-- - Inhaltliche Dimension: Umfasst im Sinne von Gestaltung politische Sachprobleme, Programme, Ziele, Lösungen, Ergebnisse der Politik
-- - Prozessuale Dimension: Bezieht sich im Sinne von Durchsetzung auf politische Akteure, Beteiligte, Betroffene, Konflikte und Konsens, Kampf, Machtausübung, Beschaffung von Legitimation, Entscheidungsprozesse, Interessen und ihre Durchsetzung
+- – Formale Dimension: Im Sinne von Regelungsmechanismen geht es dabei um Verfassungsregeln, Gesetze und Rechtsnormen, politische Institutionen
+- – Inhaltliche Dimension: Umfasst im Sinne von Gestaltung politische Sachprobleme, Programme, Ziele, Lösungen, Ergebnisse der Politik
+- – Prozessuale Dimension: Bezieht sich im Sinne von Durchsetzung auf politische Akteure, Beteiligte, Betroffene, Konflikte und Konsens, Kampf, Machtausübung, Beschaffung von Legitimation, Entscheidungsprozesse, Interessen und ihre Durchsetzung
 **Beitrag zu den Aufgabenbereichen der Schule:**
 Geschichte und Sozialkunde soll über fundiertes Wissen zu einem reflektierenden und reflektierten Bewusstsein führen. Das Verstehen historischer Entwicklungen und Handlungsweisen und die wertschätzende Auseinandersetzung mit anderen Kulturen sollen zum Abbau von Vorurteilen, zur Entwicklung von Toleranz und integrativem und verantwortungsvollem Handeln führen. Die Auseinandersetzung mit verschiedenen Religionen und Weltanschauungen bietet den Schülerinnen und Schülern mögliche Antworten und Erklärungsmuster für eine eigenständige Wertorientierung an. Gesamteuropäisches Denken und Weltoffenheit stellen die Grundlage für ein friedliches und gleichberechtigtes Zusammenleben in einem globalen und überregionalen Zusammenhang dar.
 Geschichte und Politische Bildung befähigt die Schülerinnen und Schüler nicht nur gesellschaftliche und politische Strukturen zu verstehen, sondern auch alle Möglichkeiten der Mitbestimmung im demokratischen Willensbildungsprozess verantwortungsbewusst zu nützen.
 **Beiträge zu den Bildungsbereichen:**
 Sprache und Kommunikation:
-- - Anwenden von Sprache in verschiedenen Kommunikationssituationen
-- - Förderung kritischer Reflexion durch Auseinandersetzung mit und Interpretation von Quellen (Texte, Bilder, Diagramme, Statistiken und Karten ua.) unter Einbeziehung der modernen Medien
-- - Aufbau einer demokratischen Kommunikationskultur
+- – Anwenden von Sprache in verschiedenen Kommunikationssituationen
+- – Förderung kritischer Reflexion durch Auseinandersetzung mit und Interpretation von Quellen (Texte, Bilder, Diagramme, Statistiken und Karten ua.) unter Einbeziehung der modernen Medien
+- – Aufbau einer demokratischen Kommunikationskultur
 Mensch und Gesellschaft:
-- - Stellenwert und Stellung von Frauen und Männern als Individuen und Sozialwesen im jeweiligen historischen Kontext
-- - Kollektivismus versus Individualismus
-- - Konzepte der Rechtfertigung von und der Auflehnung gegen Herrschaft
-- - massenpsychologische Phänomene in jeweiligen Herrschaftsformen
+- – Stellenwert und Stellung von Frauen und Männern als Individuen und Sozialwesen im jeweiligen historischen Kontext
+- – Kollektivismus versus Individualismus
+- – Konzepte der Rechtfertigung von und der Auflehnung gegen Herrschaft
+- – massenpsychologische Phänomene in jeweiligen Herrschaftsformen
 Natur und Technik:
-- - natürliche Rahmenbedingungen und ihre Auswirkungen auf gesellschaftliche Strukturen und Vorgänge
-- - Wechselwirkung zwischen Natur, Technik und Gesellschaft
-- - gesellschaftliche Folgen von technischen Innovationen
-- - Grenzen des naturwissenschaftlich-technischen Fortschritts
-- - nachhaltige Auswirkungen von Eingriffen in die Natur
+- – natürliche Rahmenbedingungen und ihre Auswirkungen auf gesellschaftliche Strukturen und Vorgänge
+- – Wechselwirkung zwischen Natur, Technik und Gesellschaft
+- – gesellschaftliche Folgen von technischen Innovationen
+- – Grenzen des naturwissenschaftlich-technischen Fortschritts
+- – nachhaltige Auswirkungen von Eingriffen in die Natur
 Kreativität und Gestaltung:
-- - simulative und handlungsorientierte Auseinandersetzung mit Themen der Geschichte und Politischen Bildung
-- - kreative und vielfältige Formen der Präsentation
-- - Auswirkung von Kunst und Kultur auf Politik und Gesellschaft
+- – simulative und handlungsorientierte Auseinandersetzung mit Themen der Geschichte und Politischen Bildung
+- – kreative und vielfältige Formen der Präsentation
+- – Auswirkung von Kunst und Kultur auf Politik und Gesellschaft
 Gesundheit und Bewegung:
-- - soziale Auswirkungen von Ernährung, Hygiene und medizinischem Fortschritt
-- - gesellschaftliche und politische Funktion und Instrumentalisierung des Sports in verschiedenen Kulturen
+- – soziale Auswirkungen von Ernährung, Hygiene und medizinischem Fortschritt
+- – gesellschaftliche und politische Funktion und Instrumentalisierung des Sports in verschiedenen Kulturen
 **Didaktische Grundsätze:**
 Die Themenbereiche sind durch exemplarische Fallstudien, Quer- oder Längsschnitte, Gegenwartsbezüge und chronologische Darstellungen zu behandeln.
-Bei der Bearbeitung sind regionale Aspekte zu beachten: die lokale und regionale Ebene soll als nahe liegendes Erfahrungs- und Erprobungsfeld herangezogen werden. Sozialkundliche, alltagsgeschichtliche und politische Inhalte sind interdisziplinär; sie sollen verstärkt im fächerverbindenden und fächerübergreifenden Unterricht - unter Bezug auf das Unterrichtsprinzip Politische Bildung - umgesetzt werden.
+Bei der Bearbeitung sind regionale Aspekte zu beachten: die lokale und regionale Ebene soll als nahe liegendes Erfahrungs- und Erprobungsfeld herangezogen werden. Sozialkundliche, alltagsgeschichtliche und politische Inhalte sind interdisziplinär; sie sollen verstärkt im fächerverbindenden und fächerübergreifenden Unterricht – unter Bezug auf das Unterrichtsprinzip Politische Bildung – umgesetzt werden.
 Breiter Raum ist dem Dialog zu geben. Was in Wissenschaft und Politik kontrovers ist, ist auch im Unterricht kontrovers darzustellen. Unterschiedliche Standpunkte, verschiedene Optionen und Alternativen sind sichtbar zu machen und zu erörtern. Lehrerinnen und Lehrer haben den Schülerinnen und Schülern ausreichend Platz zu lassen für gegensätzliche Meinungen, für die auch Argumente und Materialien eingebracht werden sollen. Unterschiedliche Ansichten und Auffassungen dürfen nicht zu Diskreditierungen führen; kritisch abwägende Distanzen zu persönlichen Stellungnahmen sollen möglich sein. Auf diese Weise ist ein wichtiges Anliegen des Unterrichts, die Schülerinnen und Schüler zu selbstständigem Urteil, zur Kritikfähigkeit und zur politischen Mündigkeit zu führen, umzusetzen.
 Für die Organisation des Lernprozesses sind die eingesetzten Methoden von großer Bedeutung. Sie sollen neben den Kommunikationsformen wesentlich zu Diskussionskultur, Dialogfähigkeit und demokratischem Engagement beitragen. Den Zielsetzungen der Politischen Bildung entsprechend sind vielfältige Methoden und Arbeitsweisen einzusetzen.
 Historisches und politisches Lernen soll mehr sein als eine rein intellektuelle Aneignung von Sach- und Fachwissen: Es geht auch um das Entwickeln eines individuellen Handlungsrepertoires für die politische Auseinandersetzung und Meinungsbildung (Sozialkompetenz). Lehrerinnen und Lehrer haben durch ihren Unterricht beizutragen, dass die Schülerinnen und Schüler politisch handlungsfähig werden. Dazu müssen diese lernen, selbst Erfahrungen zu machen, sich aktiv betätigen zu können, um die politische Wirklichkeit bewusst handelnd zu erschließen.
 Handlungskompetenz meint in diesem Sinne vor allem die politikrelevante Methodenkompetenz der Schülerinnen und Schüler. Diese Kompetenz sollen sie in einem Unterricht erwerben, der praktisches, forschendes, problemlösendes, soziales, kommunikatives, projektartiges, produktorientiertes Lernen umfasst.
 Für den Erwerb der notwendigen methodisch-instrumentellen Fähigkeiten und Fertigkeiten durch die Schülerinnen und Schüler haben die Lehrkräfte unter Einbeziehung der Informations- und Kommunikationstechnologien entsprechende Lernmöglichkeiten und geeignete Methoden anzubieten. Es lassen sich drei Handlungsfelder unterscheiden:
-- - reales Handeln: Erkundigungen, Befragungen von Expertinnen und Experten, Straßeninterviews, Projekte / Initiativen, Fall-, Sozialstudien, Wahl von Schulsprecherinnen und Schulsprechern, Schülerzeitung usw.
-- - simulatives Handeln: Rollenspiele, Planspiele, Entscheidungsspiele, Konferenzspiele, Pro- und Kontra-Debatte, Hearing, Tribunal, Zukunftswerkstatt usw.
-- - produktives Gestalten: Tabellen / Schaubilder erstellen; Flugblatt, Plakat, Wandzeitung; Reportage, Hörspiel, Diareihe, Video; Homepages, Referate und Berichte, Ausstellung, Fotodokumentation, Rätsel, Quiz, Lernspiele; Arbeitsblätter erstellen usw.
+- – reales Handeln: Erkundigungen, Befragungen von Expertinnen und Experten, Straßeninterviews, Projekte / Initiativen, Fall-, Sozialstudien, Wahl von Schulsprecherinnen und Schulsprechern, Schülerzeitung usw.
+- – simulatives Handeln: Rollenspiele, Planspiele, Entscheidungsspiele, Konferenzspiele, Pro- und Kontra-Debatte, Hearing, Tribunal, Zukunftswerkstatt usw.
+- – produktives Gestalten: Tabellen / Schaubilder erstellen; Flugblatt, Plakat, Wandzeitung; Reportage, Hörspiel, Diareihe, Video; Homepages, Referate und Berichte, Ausstellung, Fotodokumentation, Rätsel, Quiz, Lernspiele; Arbeitsblätter erstellen usw.
 Der handlungsorientierte Unterricht ist durch jene Unterrichtsformen und Unterrichtssequenzen zu ergänzen, in denen neben den notwendigen Fertigkeiten auch das nötige Grund- und Detailwissen vermittelt wird (Sachkompetenz).
 **Lehrstoff (in Klammer werden beispielhafte Konkretisierungen angeführt):**
 **5. und 6. Klasse:**
 **Von der griechisch-römischen Antike bis zum Ende des Mittelalters**
-- - politische Organisation, gesellschaftliche Entwicklung, Wirtschaft und Kultur des mediterranen Raumes (Polis; res publica; gesellschaftliche Strukturen; Imperium Romanum)
-- - Wechselwirkungen von Religion, Kultur, Staat und Politik in europäischen und außereuropäischen Machtzentren (Hellenismus, Romanisierung; Fortleben antiker Kulturleistungen; universale Mächte; geistiges Leben, antike Philosophie)
-- - Expansion und Migration und deren soziokulturelle Auswirkungen (griechische und römische Expansionen; Barbarei; Völkerwanderungen; Zerfall des Römischen Reiches)
-- - die Entwicklung des Rechts im Spannungsfeld von Herrschaft und Zusammenleben (Formen und Modelle der politischen Beteiligung - Gegenüberstellung mit gegenwärtigen Demokratiemodellen; Ständegesellschaft; Frauen und Männer im jeweiligen System; Verwaltungsentwicklung, Entwicklung der Territorialstaaten)
+- – politische Organisation, gesellschaftliche Entwicklung, Wirtschaft und Kultur des mediterranen Raumes (Polis; res publica; gesellschaftliche Strukturen; Imperium Romanum)
+- – Wechselwirkungen von Religion, Kultur, Staat und Politik in europäischen und außereuropäischen Machtzentren (Hellenismus, Romanisierung; Fortleben antiker Kulturleistungen; universale Mächte; geistiges Leben, antike Philosophie)
+- – Expansion und Migration und deren soziokulturelle Auswirkungen (griechische und römische Expansionen; Barbarei; Völkerwanderungen; Zerfall des Römischen Reiches)
+- – die Entwicklung des Rechts im Spannungsfeld von Herrschaft und Zusammenleben (Formen und Modelle der politischen Beteiligung – Gegenüberstellung mit gegenwärtigen Demokratiemodellen; Ständegesellschaft; Frauen und Männer im jeweiligen System; Verwaltungsentwicklung, Entwicklung der Territorialstaaten)
 **Vom Beginn der Neuzeit bis zum Ersten Weltkrieg**
-- - die sozioökonomischen und geistig-kulturellen Umbrüche in der frühen Neuzeit (Feudalkrise; konfessionelles Zeitalter, Humanismus und Renaissance; Entdeckungen)
-- - die soziale, politische und wirtschaftliche Dynamik in neuzeitlichen Staaten und Bündnissystemen (Hausmachtpolitik; habsburgische Reformpolitik; napoleonisches Hegemonialsystem; Der Wiener Kongress und das System der Restauration; Bündnisse bis 1918)
-- - Herrschafts- und Staatsformen und ihre Auswirkungen (Absolutismus; englischer Parlamentarismus; zentralistischer Nationalstaat)
-- - kolonialistische und imperialistische Expansionen mit ihren Nachwirkungen (Frühkolonialismus; Merkantilismus; Kolonialismus; Imperialismus)
-- - die Ideen der Aufklärung, Menschenrechte und Bürgerliche Revolution sowie deren Beitrag für die Entwicklung des modernen Verfassungsstaates mit seinen Partizipationsformen (Französische Revolution; Grund- und Menschenrechte; Bürgerliche Revolution von 1848; Verfassungsentwicklung)
-- - gestaltende Kräfte des 19. Jahrhunderts in Gesellschaft, Wirtschaft und Politik und ihre Folgen bis 1918 (Nationalismus; Liberalismus; Konservativismus, Sozialismus; industrielle Revolution; Frauenemanzipationsbewegungen; Ursachen und Folgen des Ersten Weltkrieges)
-- - Instrumentalisierungen von Kultur und Ideologie in Politik und Gesellschaft (Geschichtsbilder und -mythen; historische Legitimationen)
+- – die sozioökonomischen und geistig-kulturellen Umbrüche in der frühen Neuzeit (Feudalkrise; konfessionelles Zeitalter, Humanismus und Renaissance; Entdeckungen)
+- – die soziale, politische und wirtschaftliche Dynamik in neuzeitlichen Staaten und Bündnissystemen (Hausmachtpolitik; habsburgische Reformpolitik; napoleonisches Hegemonialsystem; Der Wiener Kongress und das System der Restauration; Bündnisse bis 1918)
+- – Herrschafts- und Staatsformen und ihre Auswirkungen (Absolutismus; englischer Parlamentarismus; zentralistischer Nationalstaat)
+- – kolonialistische und imperialistische Expansionen mit ihren Nachwirkungen (Frühkolonialismus; Merkantilismus; Kolonialismus; Imperialismus)
+- – die Ideen der Aufklärung, Menschenrechte und Bürgerliche Revolution sowie deren Beitrag für die Entwicklung des modernen Verfassungsstaates mit seinen Partizipationsformen (Französische Revolution; Grund- und Menschenrechte; Bürgerliche Revolution von 1848; Verfassungsentwicklung)
+- – gestaltende Kräfte des 19. Jahrhunderts in Gesellschaft, Wirtschaft und Politik und ihre Folgen bis 1918 (Nationalismus; Liberalismus; Konservativismus, Sozialismus; industrielle Revolution; Frauenemanzipationsbewegungen; Ursachen und Folgen des Ersten Weltkrieges)
+- – Instrumentalisierungen von Kultur und Ideologie in Politik und Gesellschaft (Geschichtsbilder und -mythen; historische Legitimationen)
 **7. und 8. Klasse:**
 **Wesentliche Transformationsprozesse im 20. und 21. Jahrhundert und grundlegende Strukturen der Politik**
 **7. Klasse:**
-- - kollektive Friedenssicherungspolitik nach 1918 und ihr Scheitern; Ursachen und Verlauf des Zweiten Weltkrieges (Friedensverträge; Völkerbund; soziale und ökonomische Rahmenbedingungen)
-- - demokratische, autoritäre und totalitäre Staatensysteme und ihre Ideologien (Systemvergleiche; Kommunismus, Faschismus, Nationalsozialismus; Radikalisierung des politischen Lebens in Österreich 1918-1938)
-- - nationalsozialistisches System und Holocaust (Entwicklung; Österreich im Dritten Reich; Widerstands- und Freiheitsbewegungen)
-- - das bipolare Weltsystem 1945-1990, sein Zusammenbruch und die Transformation des europäischen Systems (Folgen des Zweiten Weltkrieges, z. B. Vertreibungen; Ost-West-Konflikt; Bündnissysteme und internationale Organisationen; neuer Imperialismus; Zerfall der Sowjetunion; Entwicklung neuer Demokratien)
-- - soziale, ökologische, politische, wirtschaftliche und kulturelle Ungleichheiten und die Entwicklung von nachhaltigen Lösungsstrategien (Befreiungs- und Unabhängigkeitsbewegungen als Reaktion auf Kolonialismus und Imperialismus; Nord-Süd-Konflikt; Entwicklungshilfepolitik; das österreichische Sozial- und Wirtschaftssystem im internationalen Vergleich)
-- - die Entwicklung der unterschiedlichen Wirtschaftssysteme, Integrations- und Zerfallsprozesse (Zerfall der Habsburgermonarchie; Krisen der Zwischenkriegszeit; Wirtschaftssysteme nach 1945)
-- - emanzipatorische, soziale Bewegungen und Gegenströmungen nach 1945 (Frauen-, Jugend- und Studentenbewegungen; Demokratisierungswellen; Friedens- und Anti-Atom-Bewegung; Neokonservativismus, Neoliberalismus)
-- - politisches Alltagsverständnis - die verschiedenen Dimensionen und Ebenen von Politik, Formen und Grundwerte der Demokratie und der Menschenrechte, Motivationen und Möglichkeiten politischer Beteiligungs-, Entscheidungs- und Konfliktlösungsprozesse
+- – kollektive Friedenssicherungspolitik nach 1918 und ihr Scheitern; Ursachen und Verlauf des Zweiten Weltkrieges (Friedensverträge; Völkerbund; soziale und ökonomische Rahmenbedingungen)
+- – demokratische, autoritäre und totalitäre Staatensysteme und ihre Ideologien (Systemvergleiche; Kommunismus, Faschismus, Nationalsozialismus; Radikalisierung des politischen Lebens in Österreich 1918-1938)
+- – nationalsozialistisches System und Holocaust (Entwicklung; Österreich im Dritten Reich; Widerstands- und Freiheitsbewegungen)
+- – das bipolare Weltsystem 1945-1990, sein Zusammenbruch und die Transformation des europäischen Systems (Folgen des Zweiten Weltkrieges, z. B. Vertreibungen; Ost-West-Konflikt; Bündnissysteme und internationale Organisationen; neuer Imperialismus; Zerfall der Sowjetunion; Entwicklung neuer Demokratien)
+- – soziale, ökologische, politische, wirtschaftliche und kulturelle Ungleichheiten und die Entwicklung von nachhaltigen Lösungsstrategien (Befreiungs- und Unabhängigkeitsbewegungen als Reaktion auf Kolonialismus und Imperialismus; Nord-Süd-Konflikt; Entwicklungshilfepolitik; das österreichische Sozial- und Wirtschaftssystem im internationalen Vergleich)
+- – die Entwicklung der unterschiedlichen Wirtschaftssysteme, Integrations- und Zerfallsprozesse (Zerfall der Habsburgermonarchie; Krisen der Zwischenkriegszeit; Wirtschaftssysteme nach 1945)
+- – emanzipatorische, soziale Bewegungen und Gegenströmungen nach 1945 (Frauen-, Jugend- und Studentenbewegungen; Demokratisierungswellen; Friedens- und Anti-Atom-Bewegung; Neokonservativismus, Neoliberalismus)
+- – politisches Alltagsverständnis – die verschiedenen Dimensionen und Ebenen von Politik, Formen und Grundwerte der Demokratie und der Menschenrechte, Motivationen und Möglichkeiten politischer Beteiligungs-, Entscheidungs- und Konfliktlösungsprozesse
 **8. Klasse:**
-- - Österreich als Teil der europäischen und globalen Entwicklung im 20. und 21. Jahrhundert (Großmacht-, Kleinstaatorientierung nach 1918; Geschichte seit 1945; politische und wirtschaftliche Integration; internationale Politik)
-- - das politische und rechtliche System Österreichs und der Europäischen Union sowie politische Systeme im internationalen Vergleich (Grundzüge von Verfassung, politischem System, Verwaltung und Rechtssprechung; Sozialpartnerschaft; Umfassende Landesverteidigung; Europäischen Union; Europarat; Demokratiemodelle)
-- - europäische Integrationsbestrebungen und Globalisierungsprozesse - Chancen und Konfliktpotenziale (Demokratiegewinn, Demokratieverlust; globale Akteure; Regionalisierung)
-- - Rolle der Medien zwischen Politik, Wirtschaft, Kultur und Gesellschaft (Medienpolitik, Medienstrukturen; Neue Medien; Cyberdemokratie)
-- - Akteure der internationalen Politik, zentrale Konfliktfelder und neue Formen von Sicherheitskonzepten und -strukturen (Vereinte Nationen, Militär- und Wirtschaftsbündnisse; Weltwirtschaftsorganisationen; OSZE; aktuelle Konflikte; Formen nationaler und internationaler Friedens- und Sicherheitspolitik)
+- – Österreich als Teil der europäischen und globalen Entwicklung im 20. und 21. Jahrhundert (Großmacht-, Kleinstaatorientierung nach 1918; Geschichte seit 1945; politische und wirtschaftliche Integration; internationale Politik)
+- – das politische und rechtliche System Österreichs und der Europäischen Union sowie politische Systeme im internationalen Vergleich (Grundzüge von Verfassung, politischem System, Verwaltung und Rechtssprechung; Sozialpartnerschaft; Umfassende Landesverteidigung; Europäischen Union; Europarat; Demokratiemodelle)
+- – europäische Integrationsbestrebungen und Globalisierungsprozesse – Chancen und Konfliktpotenziale (Demokratiegewinn, Demokratieverlust; globale Akteure; Regionalisierung)
+- – Rolle der Medien zwischen Politik, Wirtschaft, Kultur und Gesellschaft (Medienpolitik, Medienstrukturen; Neue Medien; Cyberdemokratie)
+- – Akteure der internationalen Politik, zentrale Konfliktfelder und neue Formen von Sicherheitskonzepten und -strukturen (Vereinte Nationen, Militär- und Wirtschaftsbündnisse; Weltwirtschaftsorganisationen; OSZE; aktuelle Konflikte; Formen nationaler und internationaler Friedens- und Sicherheitspolitik)
 **GEOGRAPHIE und WIRTSCHAFTSKUNDE**
 **Bildungs- und Lehraufgabe:**
 Der Geographie- und Wirtschaftskundeunterricht soll Motive und Auswirkungen, Regelhaftigkeiten und Probleme menschlichen Handelns in den eng miteinander verflochtenen Aktionsbereichen “Raum, Gesellschaft und Wirtschaft” sichtbar und unter dem Gesichtspunkt der Politischen Bildung verständlich machen. Der Fachunterricht soll sich verstärkt folgenden Werten verpflichtet fühlen: einer menschenwürdigen Gesellschaft, einer intakten Umwelt und nachhaltigen Wirtschaft.
 Darüber hinaus soll der Unterricht aus Geographie und Wirtschaftskunde den Schülerinnen und Schülern jene Qualifikationen vermitteln, die den Schülerinnen und Schülern eine weitgehend selbstbestimmte Wahl aus den vielfältigen Bildungs- und Berufsangeboten in einer sich ständig verändernden Welt ermöglichen sollen.
 Neben diesen allgemeinen Bildungsaufgaben zielt der Unterricht aus Geographie und Wirtschaftskunde auf drei methodische sowie drei fachspezifische Kompetenzen ab, denen besondere Lehraufgaben zugeordnet sind:
 Methodenkompetenz
-- - geographisch - wirtschaftskundliche Informationen mit Hilfe bewährter und auch mit dem Einsatz computergestützter Verfahren gewinnen, analysieren und zielgruppenorientiert darstellen können
-- - Nutzung und Auswertung topographischer und thematischer Karten sowie von Weltraumbildern
+- – geographisch – wirtschaftskundliche Informationen mit Hilfe bewährter und auch mit dem Einsatz computergestützter Verfahren gewinnen, analysieren und zielgruppenorientiert darstellen können
+- – Nutzung und Auswertung topographischer und thematischer Karten sowie von Weltraumbildern
 Orientierungskompetenz
-- - Entwicklung der Fähigkeit, erworbenes Wissen und gewonnene Einsichten im privaten, beruflichen und öffentlichen Leben bei räumlichen, wirtschaftlichen, politischen und berufsbezogenen Entscheidungen anzuwenden
-- - Verdichtung und Sicherung eines weltweiten topographischen Rasters um raumbezogene Informationen selbständig einordnen zu können
+- – Entwicklung der Fähigkeit, erworbenes Wissen und gewonnene Einsichten im privaten, beruflichen und öffentlichen Leben bei räumlichen, wirtschaftlichen, politischen und berufsbezogenen Entscheidungen anzuwenden
+- – Verdichtung und Sicherung eines weltweiten topographischen Rasters um raumbezogene Informationen selbständig einordnen zu können
 Synthesekompetenz
-- - Einsicht in das Wirkungsgefüge und die Dynamik des Raumes, der Gesellschaft und der Wirtschaft sowie in die zugrunde liegenden Machtstrukturen vermitteln
-- - die räumlichen Gegebenheiten und deren Nutzung sowie die Regelhaftigkeiten menschlichen Verhaltens in Raum, Gesellschaft und Wirtschaft aufzeigen
-- - die Komplexität von Beziehungsgeflechten zwischen Natur- und Humanfaktoren erkennen und zu den Auswirkungen menschlicher Eingriffe Stellung nehmen können
-- - Raum, Gesellschaft und Wirtschaft auch fächerübergreifend mit benachbarten natur- und sozialwissenschaftlichen Disziplinen betrachten können
+- – Einsicht in das Wirkungsgefüge und die Dynamik des Raumes, der Gesellschaft und der Wirtschaft sowie in die zugrunde liegenden Machtstrukturen vermitteln
+- – die räumlichen Gegebenheiten und deren Nutzung sowie die Regelhaftigkeiten menschlichen Verhaltens in Raum, Gesellschaft und Wirtschaft aufzeigen
+- – die Komplexität von Beziehungsgeflechten zwischen Natur- und Humanfaktoren erkennen und zu den Auswirkungen menschlicher Eingriffe Stellung nehmen können
+- – Raum, Gesellschaft und Wirtschaft auch fächerübergreifend mit benachbarten natur- und sozialwissenschaftlichen Disziplinen betrachten können
 Umweltkompetenz
-- - die Bedeutung der Wahrnehmung und Bewertung von Umwelt im weitesten Sinn für das menschliche Handeln erkennen
-- - Kenntnis der Probleme des Umweltschutzes aus betriebs- und volkswirtschaftlicher Sicht unter Berücksichtigung technologischer Aspekte
-- - Landschaften als Lebensräume ökonomisch und ökologisch einschätzen; Interessensgegensätze bei der Nutzung von Räumen erkennen und somit auch die Notwendigkeit von Raumordnungsmaßnahmen begründen
-- - Festigung der Erziehung zur globalen Verantwortung für die “eine Welt”
+- – die Bedeutung der Wahrnehmung und Bewertung von Umwelt im weitesten Sinn für das menschliche Handeln erkennen
+- – Kenntnis der Probleme des Umweltschutzes aus betriebs- und volkswirtschaftlicher Sicht unter Berücksichtigung technologischer Aspekte
+- – Landschaften als Lebensräume ökonomisch und ökologisch einschätzen; Interessensgegensätze bei der Nutzung von Räumen erkennen und somit auch die Notwendigkeit von Raumordnungsmaßnahmen begründen
+- – Festigung der Erziehung zur globalen Verantwortung für die “eine Welt”
 Gesellschaftskompetenz
-- - Aspekte geschlechtsspezifischer Unterschiede in verschiedenen sozioökonomischen Systemen analysieren
-- - die Fähigkeit erweitern, die von den Massenmedien verbreiteten politischen, wirtschaftlichen und gesellschaftlichen Informationen über Österreich, Europa und die Welt kritisch zu beurteilen
-- - die persönliche Rolle als Konsument bzw. Konsumentin kritisch durchleuchten und die volkswirtschaftliche Bedeutung des Konsumverhaltens erkennen
-- - Motivation zur persönlichen Auseinandersetzung mit lokalen, regionalen und globalen Fragestellungen
-- - die Qualifikationen erwerben, an der Entwicklung des “Neuen Europa” aktiv mitzuwirken
+- – Aspekte geschlechtsspezifischer Unterschiede in verschiedenen sozioökonomischen Systemen analysieren
+- – die Fähigkeit erweitern, die von den Massenmedien verbreiteten politischen, wirtschaftlichen und gesellschaftlichen Informationen über Österreich, Europa und die Welt kritisch zu beurteilen
+- – die persönliche Rolle als Konsument bzw. Konsumentin kritisch durchleuchten und die volkswirtschaftliche Bedeutung des Konsumverhaltens erkennen
+- – Motivation zur persönlichen Auseinandersetzung mit lokalen, regionalen und globalen Fragestellungen
+- – die Qualifikationen erwerben, an der Entwicklung des “Neuen Europa” aktiv mitzuwirken
 Wirtschaftskompetenz
-- - Verständnis grundlegender Zusammenhänge in betriebs-, volks- und weltwirtschaftlichen Bereichen sowie Kenntnis gesamtwirtschaftlicher Gesetzmäßigkeiten, Strukturen und Probleme
-- - Wirtschaftspolitik als wesentlichen Bestandteil der Politik erkennen, ihre Modelle und deren reale Umsetzung in unterschiedlichen Systemen einschätzen können
-- - Erwerb grundlegender Kenntnisse und konkreter Einblicke in innerbetriebliches Geschehen
-- - Einsicht in den Wandel der Produktionsprozesse und Verständnis für Veränderungen der Arbeits- und Berufswelt unter dem Einfluss wachsender Technisierung und Globalisierung
-- - Interesse wecken für ein Erwerbsleben im selbständigen Bereich
+- – Verständnis grundlegender Zusammenhänge in betriebs-, volks- und weltwirtschaftlichen Bereichen sowie Kenntnis gesamtwirtschaftlicher Gesetzmäßigkeiten, Strukturen und Probleme
+- – Wirtschaftspolitik als wesentlichen Bestandteil der Politik erkennen, ihre Modelle und deren reale Umsetzung in unterschiedlichen Systemen einschätzen können
+- – Erwerb grundlegender Kenntnisse und konkreter Einblicke in innerbetriebliches Geschehen
+- – Einsicht in den Wandel der Produktionsprozesse und Verständnis für Veränderungen der Arbeits- und Berufswelt unter dem Einfluss wachsender Technisierung und Globalisierung
+- – Interesse wecken für ein Erwerbsleben im selbständigen Bereich
 Mit seinen grundlegenden Zielen soll der Unterricht in Geographie und Wirtschaftskunde die Beiträge zu den Aufgabenbereichen der Schule sowie den einzelnen Bildungsbereichen Sprache und Kommunikation, Mensch und Gesellschaft, Natur und Technik, Kreativität und Gestaltung, Gesundheit und Bewegung, die bereits im Lehrplan der Unterstufe definiert wurden, leisten. Die dort definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
 **Didaktische Grundsätze:**
 Die im Abschnitt Lehrstoff formulierten Lernziele und Themenbereiche umschreiben jene Kenntnisse und Einsichten, die zum Erwerb der in der Bildungs- und Lehraufgabe angeführten Kompetenzen durch die Schülerinnen und Schüler führen sollen.
 Aus den Zielstellungen haben die Lehrerinnen und Lehrer die Lerninhalte eigenverantwortlich und begründet abzuleiten. Dabei sind folgende Kriterien zu beachten: die Schüler- und Klassensituation, der aktuelle Bezug, die exemplarische Bedeutung, die Transferfähigkeit, die fächerübergreifenden Aspekte.
-Die Themen sind einheitlich für alle Schulstufen durchstrukturiert. Das jeweils erste Thema bietet einen allgemeinen Einstieg in die Problematik der Raumstrukturierung. Es folgen Themen die den Kompetenzbereichen Umwelt - Wirtschaft - Gesellschaft zugeordnet werden können.
+Die Themen sind einheitlich für alle Schulstufen durchstrukturiert. Das jeweils erste Thema bietet einen allgemeinen Einstieg in die Problematik der Raumstrukturierung. Es folgen Themen die den Kompetenzbereichen Umwelt – Wirtschaft – Gesellschaft zugeordnet werden können.
 Im jeweils letzten Einzelthema und in den Themen der 8. Klasse wird verstärkt die Synthesekompetenz, beim letzten Einzelthema in der 7. Klasse verstärkt Berufsorientierung eingefordert.
 Das intensive Befassen mit den Inhalten der einzelnen Themen und die Sicherung eines ständigen Lernprozesses sind dem bloßen Wissenserwerb vorzuziehen.
 In der Oberstufe werden höhere Anforderungen an die Orientierung und Selbständigkeit gestellt als in der Unterstufe. Es soll in jeder Klasse Unterrichtseinheiten geben, in denen die Schülerinnen und Schüler durch die unmittelbare Auseinandersetzung mit der Realität lernen.
@@ -3375,95 +3376,95 @@ Im Unterricht soll die Aktivität der Schülerinnen und Schüler im Vordergrund 
 **5. und 6. Klasse:**
 **Die soziale, ökonomisch und ökologisch begrenzte Welt**
 Gliederungsprinzipien der Erde nach unterschiedlichen Sichtweisen
-- - Gliederungsmöglichkeiten der Erde nach naturräumlichen, kulturellen, politischen und ökonomischen Merkmalen aufzeigen
-- - Einsicht gewinnen, dass Gliederungen immer einem bestimmten Zwecken dienen, dass Grenzen Übergangszonen und die so abgegrenzten Gebiete meist nicht einheitlich sind
+- – Gliederungsmöglichkeiten der Erde nach naturräumlichen, kulturellen, politischen und ökonomischen Merkmalen aufzeigen
+- – Einsicht gewinnen, dass Gliederungen immer einem bestimmten Zwecken dienen, dass Grenzen Übergangszonen und die so abgegrenzten Gebiete meist nicht einheitlich sind
 Landschaftsökologische Zonen der Erde
-- - Wechselwirkung von Relief, Klima, Boden, Wasser und Vegetation verstehen
-- - Klimadaten in Diagramme umsetzen und daraus eine Klimagliederung der Erde ableiten
+- – Wechselwirkung von Relief, Klima, Boden, Wasser und Vegetation verstehen
+- – Klimadaten in Diagramme umsetzen und daraus eine Klimagliederung der Erde ableiten
 Bevölkerung und Gesellschaft
-- - die Dynamik der Weltbevölkerung unter Bezugnahme auf das Modell des demographischen Überganges analysieren und ihre heutige und die mögliche zukünftige Verteilung darstellen
-- - Ursachen und Auswirkungen der räumlichen und sozialen Mobilität in verschiedenen Gesellschaften erkennen
+- – die Dynamik der Weltbevölkerung unter Bezugnahme auf das Modell des demographischen Überganges analysieren und ihre heutige und die mögliche zukünftige Verteilung darstellen
+- – Ursachen und Auswirkungen der räumlichen und sozialen Mobilität in verschiedenen Gesellschaften erkennen
 Die Menschen und ihre wirtschaftlichen Bedürfnisse
-- - die Bedeutung der Märkte und der Preisbildung für die Verteilung knapper Güter und für die grenzenlosen Bedürfnisse erkennen
-- - wirtschaftliche Ungleichheiten auf der Erde anhand der Verfügbarkeit an Produktionsfaktoren (Boden, Arbeit, Kapital, Humanressourcen) sowie als Folge politischen Handelns erklären können
+- – die Bedeutung der Märkte und der Preisbildung für die Verteilung knapper Güter und für die grenzenlosen Bedürfnisse erkennen
+- – wirtschaftliche Ungleichheiten auf der Erde anhand der Verfügbarkeit an Produktionsfaktoren (Boden, Arbeit, Kapital, Humanressourcen) sowie als Folge politischen Handelns erklären können
 Nutzungskonflikte an regionalen Beispielen
-- - regionale Konflikte über die Verfügbarkeit von knappen Ressourcen (Boden, Wasser, Bodenschätze usw.) und dahinter stehende politische Interessen erklären können
-- - Erfassen, wie sich Naturereignisse aufgrund des sozialen und ökonomischen Gefüges unterschiedlich auswirken
-**Vielfalt und Einheit - Das neue Europa**
+- – regionale Konflikte über die Verfügbarkeit von knappen Ressourcen (Boden, Wasser, Bodenschätze usw.) und dahinter stehende politische Interessen erklären können
+- – Erfassen, wie sich Naturereignisse aufgrund des sozialen und ökonomischen Gefüges unterschiedlich auswirken
+**Vielfalt und Einheit – Das neue Europa**
 Raumbegriff und Strukturierung Europas
-- - unterschiedliche Gliederungskonzepte Europas nach naturräumlichen, kulturellen, politischen und ökonomischen Merkmalen begreifen; Erfassen des Europa-Begriffes
-- - die wichtigsten räumlichen und ökonomischen Auswirkungen des Integrationsprozesses der Europäischen Union kennen
-Produktionsgebiete im Wandel - Außerwert- und Inwertsetzung als sozioökonomische Problemstellungen
-- - die Abhängigkeit landwirtschaftlicher Nutzung vom Naturraumpotential und den agrarsozialen Verhältnissen erkennen
-- - die Eignung von Naturräumen für die Tourismusentwicklung sowie die Folgen der Erschließung vergleichend bewerten
+- – unterschiedliche Gliederungskonzepte Europas nach naturräumlichen, kulturellen, politischen und ökonomischen Merkmalen begreifen; Erfassen des Europa-Begriffes
+- – die wichtigsten räumlichen und ökonomischen Auswirkungen des Integrationsprozesses der Europäischen Union kennen
+Produktionsgebiete im Wandel – Außerwert- und Inwertsetzung als sozioökonomische Problemstellungen
+- – die Abhängigkeit landwirtschaftlicher Nutzung vom Naturraumpotential und den agrarsozialen Verhältnissen erkennen
+- – die Eignung von Naturräumen für die Tourismusentwicklung sowie die Folgen der Erschließung vergleichend bewerten
 Konvergenzen und Divergenzen europäischer Gesellschaften
-- - die europäische Dimension für die Gesellschaftsentwicklung erfassen und die Chancen für die eigene Lebens- und Berufsplanung erkennen.
-- - Erkennen, dass sich Europa zum Einwanderungskontinent entwickelt hat
+- – die europäische Dimension für die Gesellschaftsentwicklung erfassen und die Chancen für die eigene Lebens- und Berufsplanung erkennen.
+- – Erkennen, dass sich Europa zum Einwanderungskontinent entwickelt hat
 Wettbewerbspolitik und Regionalpolitik
-- - Einsichten in die Maßnahmen und Auswirkungen der Verkehrs- und Wirtschaftspolitik der Europäischen Union gewinnen. Deren Träger, Instrumente und Funktionsweise kennen lernen und kritisch bewerten
-- - regionale Disparitäten an ausgewählten Staaten und überstaatlichen Gebilden erkennen und analysieren, sowie die Bedeutung der Regionalpolitik für den Abbau derselben erfassen
+- – Einsichten in die Maßnahmen und Auswirkungen der Verkehrs- und Wirtschaftspolitik der Europäischen Union gewinnen. Deren Träger, Instrumente und Funktionsweise kennen lernen und kritisch bewerten
+- – regionale Disparitäten an ausgewählten Staaten und überstaatlichen Gebilden erkennen und analysieren, sowie die Bedeutung der Regionalpolitik für den Abbau derselben erfassen
 Regionale Entwicklungspfade im Vergleich
-- - anhand ausgewählter Beispiele die Veränderungen in Raum, Wirtschaft und Gesellschaft nach einem Beitritt zur Europäischen Union aufzeigen
-- - Erfassen der Bedeutung grenzüberschreitender Zusammenarbeit für die Raumentwicklung
+- – anhand ausgewählter Beispiele die Veränderungen in Raum, Wirtschaft und Gesellschaft nach einem Beitritt zur Europäischen Union aufzeigen
+- – Erfassen der Bedeutung grenzüberschreitender Zusammenarbeit für die Raumentwicklung
 **7. Klasse:**
 Die kursiv gesetzten Lernziele stellen die verbindlichen zusätzlichen Bereiche des Wirtschaftskundlichen Realgymnasiums dar.
-**Österreich - Raum - Gesellschaft - Wirtschaft**
+**Österreich – Raum – Gesellschaft – Wirtschaft**
 Veränderungen der geopolitischen Lage Österreichs
-- - die unterschiedliche Qualität der politischen Grenzen Österreichs seit dem 20. Jahrhundert in ihrer Wirkung auf Verkehr, Wirtschaft und Migration erfassen
-- - Möglichkeiten für grenzüberschreitende Regionalentwicklung unter dem Einfluss der europäischen Integration erkennen
+- – die unterschiedliche Qualität der politischen Grenzen Österreichs seit dem 20. Jahrhundert in ihrer Wirkung auf Verkehr, Wirtschaft und Migration erfassen
+- – Möglichkeiten für grenzüberschreitende Regionalentwicklung unter dem Einfluss der europäischen Integration erkennen
 Naturräumliche Chancen und Risken
-- - geoökologische Faktoren und Prozesse am Beispiel eines alpinen sowie eines außeralpinen österreichischen Landschaftsraumes aufzeigen und in ihrem Zusammenwirken erklären
-- - die naturräumlichen Gegebenheiten als Ansatzpunkt für die Regionalentwicklung bewerten können
-- - naturräumliche Voraussetzungen sowie wirtschaftliche, politische und gesellschaftliche Interessen als Ursachen ökologischer Probleme erkennen
-- - Bereitschaft entwickeln für einen sorgsamen Umgang mit den knappen Ressourcen Luft, Wasser und Boden
+- – geoökologische Faktoren und Prozesse am Beispiel eines alpinen sowie eines außeralpinen österreichischen Landschaftsraumes aufzeigen und in ihrem Zusammenwirken erklären
+- – die naturräumlichen Gegebenheiten als Ansatzpunkt für die Regionalentwicklung bewerten können
+- – naturräumliche Voraussetzungen sowie wirtschaftliche, politische und gesellschaftliche Interessen als Ursachen ökologischer Probleme erkennen
+- – Bereitschaft entwickeln für einen sorgsamen Umgang mit den knappen Ressourcen Luft, Wasser und Boden
 Demographische Entwicklung und gesellschaftspolitische Implikationen
-- - die Entwicklung der österreichischen Bevölkerung (zeitliche und räumliche Dimension) darstellen können sowie mögliche Folgen ableiten und beurteilen
-- - die Lebenssituation ausgewählter Bevölkerungsgruppen vor dem Hintergrund des Phänomens “Fremdsein” analysieren und bewerten können
-- - die gesellschaftspolitischen Herausforderungen einer alternden und multikulturellen Gesellschaft erfassen
-Gesamtwirtschaftliche Leistungen und Probleme - Wirtschafts- und Sozialpolitik
-- - aus dem Magischen Vieleck Zielkonflikte der Wirtschaftspolitik ableiten und unterschiedliche Positionen formulieren
-- - die Besonderheiten der österreichischen Wirtschafts- und Sozialpolitik erfassen
-- - anhand des Budgets wirtschafts- und sozialpolitische Absichten sowie Maßnahmen der Bundesregierung besprechen und analysieren
-- - das Zustandekommen wichtiger wirtschaftlicher Daten kennen lernen und deren Aussagekraft beurteilen
+- – die Entwicklung der österreichischen Bevölkerung (zeitliche und räumliche Dimension) darstellen können sowie mögliche Folgen ableiten und beurteilen
+- – die Lebenssituation ausgewählter Bevölkerungsgruppen vor dem Hintergrund des Phänomens “Fremdsein” analysieren und bewerten können
+- – die gesellschaftspolitischen Herausforderungen einer alternden und multikulturellen Gesellschaft erfassen
+Gesamtwirtschaftliche Leistungen und Probleme – Wirtschafts- und Sozialpolitik
+- – aus dem Magischen Vieleck Zielkonflikte der Wirtschaftspolitik ableiten und unterschiedliche Positionen formulieren
+- – die Besonderheiten der österreichischen Wirtschafts- und Sozialpolitik erfassen
+- – anhand des Budgets wirtschafts- und sozialpolitische Absichten sowie Maßnahmen der Bundesregierung besprechen und analysieren
+- – das Zustandekommen wichtiger wirtschaftlicher Daten kennen lernen und deren Aussagekraft beurteilen
 Wirtschaftsstandort Österreich
-- - die Vor- und Nachteile des Wirtschaftsstandortes Österreich aus unterschiedlicher Sicht erarbeiten und mit anderen Staaten vergleichen
-- - die Entstehung regionaler Disparitäten erklären und die sich daraus ergebenden Auswirkungen auf das Alltagsleben und die Wirtschaft erläutern
-- - außenwirtschaftliche Verknüpfungen im Zuge der EU-Mitgliedschaft bzw. des Globalisierungsprozesses erkennen und analysieren
-- - Industrie und Dienstleistung (Tourismus, Handel usw.) als wesentliche Basis der Wertschöpfung erkennen und ihre jetzigen bzw. zukünftigen vernetzten Problemfelder aufzeigen
+- – die Vor- und Nachteile des Wirtschaftsstandortes Österreich aus unterschiedlicher Sicht erarbeiten und mit anderen Staaten vergleichen
+- – die Entstehung regionaler Disparitäten erklären und die sich daraus ergebenden Auswirkungen auf das Alltagsleben und die Wirtschaft erläutern
+- – außenwirtschaftliche Verknüpfungen im Zuge der EU-Mitgliedschaft bzw. des Globalisierungsprozesses erkennen und analysieren
+- – Industrie und Dienstleistung (Tourismus, Handel usw.) als wesentliche Basis der Wertschöpfung erkennen und ihre jetzigen bzw. zukünftigen vernetzten Problemfelder aufzeigen
 Unternehmen und Berufsorientierung
-- - von der Produkt- oder Geschäftsidee zum eigenen Unternehmen - ein fiktives Unternehmen gründen
-- - die Einnahmen- und Ausgabenrechnung bei Unternehmen und privaten Haushalten in ihren Grundprinzipien verstehen
-- - die Vielfalt der Bildungswege kennen lernen und die eigene Positionierung in der Berufswelt finden
-- - betriebliche Kennzahlen an Hand von Beispielen interpretieren können
-- - Erfassung und Bewertung von innerbetrieblichen Entscheidungen im Spannungsfeld von Konkurrenz, ökologischen und ökonomischen Notwendigkeiten
-- - Veränderungen von Strukturen innerhalb und im Umfeld der Unternehmen erkennen und ihre Folgen abschätzen können
-- - Erkundung eines Dienstleistungsbetriebes
+- – von der Produkt- oder Geschäftsidee zum eigenen Unternehmen – ein fiktives Unternehmen gründen
+- – die Einnahmen- und Ausgabenrechnung bei Unternehmen und privaten Haushalten in ihren Grundprinzipien verstehen
+- – die Vielfalt der Bildungswege kennen lernen und die eigene Positionierung in der Berufswelt finden
+- – betriebliche Kennzahlen an Hand von Beispielen interpretieren können
+- – Erfassung und Bewertung von innerbetrieblichen Entscheidungen im Spannungsfeld von Konkurrenz, ökologischen und ökonomischen Notwendigkeiten
+- – Veränderungen von Strukturen innerhalb und im Umfeld der Unternehmen erkennen und ihre Folgen abschätzen können
+- – Erkundung eines Dienstleistungsbetriebes
 **8. Klasse:**
 Die kursiv gesetzten Lernziele stellen die verbindlichen zusätzlichen Bereiche des Wirtschaftskundlichen Realgymnasiums dar.
-**Lokal -regional - global: Vernetzungen - Wahrnehmungen - Konflikte**
-Globalisierung - Chancen und Gefahren
-- - die Prozesse der Globalisierung und ihre unterschiedlichen Interpretationen erkennen und bewerten
-- - den globalen Klimawandel in seinen möglichen Auswirkungen auf Lebenssituationen und Wirtschaft charakterisieren können
-- - lokale Betroffenheit durch globale Probleme erkennen und Verantwortungsbewusstsein für die gesamte Erde entwickeln
-- - die Chancen flexibler “Kleiner” in der globalen Wirtschaft erkennen
-- - traditionelle und künstliche Freizeitwelten in Abhängigkeit zu lokalen und globalen Angebots- und Nachfragestrukturen erfassen und hinsichtlich ihrer sozialen und ökologischen Auswirkungen bewerten
+**Lokal -regional – global: Vernetzungen – Wahrnehmungen – Konflikte**
+Globalisierung – Chancen und Gefahren
+- – die Prozesse der Globalisierung und ihre unterschiedlichen Interpretationen erkennen und bewerten
+- – den globalen Klimawandel in seinen möglichen Auswirkungen auf Lebenssituationen und Wirtschaft charakterisieren können
+- – lokale Betroffenheit durch globale Probleme erkennen und Verantwortungsbewusstsein für die gesamte Erde entwickeln
+- – die Chancen flexibler “Kleiner” in der globalen Wirtschaft erkennen
+- – traditionelle und künstliche Freizeitwelten in Abhängigkeit zu lokalen und globalen Angebots- und Nachfragestrukturen erfassen und hinsichtlich ihrer sozialen und ökologischen Auswirkungen bewerten
 Politische und ökonomische Systeme im Vergleich
-- - Zusammenhänge zwischen der sozialen und politischen Entwicklung unterschiedlicher Kulturräume und ihre Auswirkungen auf Weltpolitik und Weltwirtschaft erkennen können
-- - die Asymmetrie zwischen der ökonomischen Macht auf der einen Seite und den sozialen und politischen Interessen auf der anderen Seite erkennen
-- - Ursachen und Auswirkungen sozialer und ökonomischer Disparitäten auf globaler Ebene beurteilen und Möglichkeiten von Verbesserungen durch Entwicklungszusammenarbeit diskutieren
-- - Zusammenschlüsse auf wirtschaftlicher und politischer Ebene vergleichen
+- – Zusammenhänge zwischen der sozialen und politischen Entwicklung unterschiedlicher Kulturräume und ihre Auswirkungen auf Weltpolitik und Weltwirtschaft erkennen können
+- – die Asymmetrie zwischen der ökonomischen Macht auf der einen Seite und den sozialen und politischen Interessen auf der anderen Seite erkennen
+- – Ursachen und Auswirkungen sozialer und ökonomischer Disparitäten auf globaler Ebene beurteilen und Möglichkeiten von Verbesserungen durch Entwicklungszusammenarbeit diskutieren
+- – Zusammenschlüsse auf wirtschaftlicher und politischer Ebene vergleichen
 Städte als Lebensräume und ökonomische Zentren
-- - den Prozess der Verstädterung und dessen wichtigste Ursachen verstehen
-- - Erfassen der Bedeutung von Metropolen als Steuerungszentren der Wirtschaft und als Orte der sozialen Differenzen
-- - die Vielfalt der lebensräumlichen Wirklichkeiten der Stadt vergleichen können
-- - Umweltprobleme expandierender Stadtregionen erkennen
+- – den Prozess der Verstädterung und dessen wichtigste Ursachen verstehen
+- – Erfassen der Bedeutung von Metropolen als Steuerungszentren der Wirtschaft und als Orte der sozialen Differenzen
+- – die Vielfalt der lebensräumlichen Wirklichkeiten der Stadt vergleichen können
+- – Umweltprobleme expandierender Stadtregionen erkennen
 Geld- und Währung
-- - die internationalen Geldströme analysieren und ihre Bedeutung für die unterschiedliche Entwicklung von Regionen erfassen
-- - wichtige Anlageformen nach Risiko und Chance bewerten
+- – die internationalen Geldströme analysieren und ihre Bedeutung für die unterschiedliche Entwicklung von Regionen erfassen
+- – wichtige Anlageformen nach Risiko und Chance bewerten
 Politische Gestaltung von Räumen
-- - die Raumordnung als gestalterisches Element auf kommunalpolitischer Ebene kennen lernen und ihre Auswirkungen beurteilen
-- - Erfassen wie durch Zuweisung von Symbolen und Images neue Räume geschaffen und wie dadurch die Raumwahrnehmung sowie räumliche Identität nachhaltig verändert wird
-- - Bereitschaft entwickeln zumindest auf der kommunalpolitischen Ebene gestaltend mitzuwirken
+- – die Raumordnung als gestalterisches Element auf kommunalpolitischer Ebene kennen lernen und ihre Auswirkungen beurteilen
+- – Erfassen wie durch Zuweisung von Symbolen und Images neue Räume geschaffen und wie dadurch die Raumwahrnehmung sowie räumliche Identität nachhaltig verändert wird
+- – Bereitschaft entwickeln zumindest auf der kommunalpolitischen Ebene gestaltend mitzuwirken
 **MATHEMATIK**
 **Bildungs- und Lehraufgabe:**
 Der Mathematikunterricht soll beitragen, dass Schülerinnen und Schülern ihrer Verantwortung für lebensbegleitendes Lernen besser nachkommen können. Dies geschieht vor allem durch die Erziehung zu analytisch-folgerichtigem Denken und durch die Vermittlung von mathematischen Kompetenzen, die für viele Lebensbereiche grundlegende Bedeutung haben. Beim Erwerben dieser Kompetenzen sollen die Schülerinnen und Schüler die vielfältigen Aspekte der Mathematik und die Beiträge des Gegenstandes zu verschiedenen Bildungsbereichen erkennen.
@@ -3474,12 +3475,12 @@ Sie äußern sich im Vertrautsein mit mathematischen Inhalten aus den Bereichen 
 Kompetenzen, die sich auf Begriffe beziehen:
 Sie äußern sich in der Fähigkeit, mathematische Begriffe mit adäquaten Grundvorstellungen zu verknüpfen. Die Schülerinnen und Schüler sollen Mathematik als spezifische Sprache zur Beschreibung von Strukturen und Mustern, zur Erfassung von Quantifizierbarem und logischen Beziehungen sowie zur Untersuchung von Naturphänomenen erkennen.
 Kompetenzen, die sich auf mathematische Fertigkeiten und Fähigkeiten beziehen, äußern sich im Ausführen der folgenden mathematischen Aktivitäten:
-- - Darstellend - interpretierendes Arbeiten umfasst alle Aktivitäten, die mit der Übersetzung von Situationen, Zuständen und Prozessen aus der Alltagssprache in die Sprache der Mathematik und zurück zu tun haben; auch der innermathematische Wechsel von Darstellungsformen gehört zu diesen Aktivitäten
-- - Formal - operatives Arbeiten umfasst alle Aktivitäten, die auf Kalkülen bzw. Algorithmen beruhen, also das Anwenden von Verfahren, Rechenmethoden oder Techniken
-- - Experimentell - heuristisches Arbeiten umfasst alle Aktivitäten, die etwa mit zielgerichtetem Suchen nach Gesetzmäßigkeiten, mit Variation von Parametern oder dem Aufstellen von induktiv gewonnenen Vermutungen zu tun haben; auch das Ausführen von Simulationen, das Untersuchen von Grenz- und Spezialfällen sowie das Übergehen zu Verallgemeinerungen gehören in der experimentellen Phase zu diesen Aktivitäten
-- - Kritisch - argumentatives Arbeiten umfasst alle Aktivitäten, die mit Argumentieren, Hinterfragen, Ausloten von Grenzen und Begründen zu tun haben; das Beweisen heuristisch gewonnener Vermutungen ist ein Schwerpunkt dieses Tätigkeitsbereichs
+- – Darstellend – interpretierendes Arbeiten umfasst alle Aktivitäten, die mit der Übersetzung von Situationen, Zuständen und Prozessen aus der Alltagssprache in die Sprache der Mathematik und zurück zu tun haben; auch der innermathematische Wechsel von Darstellungsformen gehört zu diesen Aktivitäten
+- – Formal – operatives Arbeiten umfasst alle Aktivitäten, die auf Kalkülen bzw. Algorithmen beruhen, also das Anwenden von Verfahren, Rechenmethoden oder Techniken
+- – Experimentell – heuristisches Arbeiten umfasst alle Aktivitäten, die etwa mit zielgerichtetem Suchen nach Gesetzmäßigkeiten, mit Variation von Parametern oder dem Aufstellen von induktiv gewonnenen Vermutungen zu tun haben; auch das Ausführen von Simulationen, das Untersuchen von Grenz- und Spezialfällen sowie das Übergehen zu Verallgemeinerungen gehören in der experimentellen Phase zu diesen Aktivitäten
+- – Kritisch – argumentatives Arbeiten umfasst alle Aktivitäten, die mit Argumentieren, Hinterfragen, Ausloten von Grenzen und Begründen zu tun haben; das Beweisen heuristisch gewonnener Vermutungen ist ein Schwerpunkt dieses Tätigkeitsbereichs
 **Aspekte der Mathematik**
-Schöpferisch - kreativer Aspekt:
+Schöpferisch – kreativer Aspekt:
 Mathematik ist eine Schulung des Denkens, in der Arbeitstechniken vermittelt, Strategien aufgebaut, Phantasie angeregt und Kreativität gefördert werden
 Sprachlicher Aspekt:
 Mathematik ist ein elaboriertes Begriffsnetz, ein ständiges Bemühen um exakten Ausdruck, in dem die Fähigkeit zum Argumentieren, Kritisieren und Urteilen entwickelt sowie die sprachliche Ausdrucksfähigkeit gefördert werden
@@ -3488,8 +3489,8 @@ Mathematik ist eine spezielle Form der Erfassung unserer Erfahrungswelt; sie ist
 Pragmatisch- anwendungsorientierter Aspekt:
 Mathematik ist ein nützliches Werkzeug und Methodenreservoir für viele Disziplinen und Voraussetzung für viele Studien bzw. Berufsfelder
 Autonomer Aspekt:
-Mathematische Gegenstände und Sachverhalte bilden als geistige Schöpfungen eine deduktiv geordnete Welt eigener Art, in der Aussagen - von festgelegten Prämissen ausgehend - stringent abgeleitet werden können; Mathematik befähigt damit, dem eigenen Denken mehr zu vertrauen als fremden Meinungsmachern und fördert so den demokratischen Prozess
-Kulturell - historischer Aspekt:
+Mathematische Gegenstände und Sachverhalte bilden als geistige Schöpfungen eine deduktiv geordnete Welt eigener Art, in der Aussagen – von festgelegten Prämissen ausgehend – stringent abgeleitet werden können; Mathematik befähigt damit, dem eigenen Denken mehr zu vertrauen als fremden Meinungsmachern und fördert so den demokratischen Prozess
+Kulturell – historischer Aspekt:
 Die maßgebliche Rolle mathematischer Erkenntnisse und Leistungen in der Entwicklung des europäischen Kultur- und Geisteslebens macht Mathematik zu einem unverzichtbaren Bestandteil der Allgemeinbildung
 **Beitrag zu den Aufgabenbereichen der Schule:**
 Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
@@ -3506,8 +3507,8 @@ Gesundheit und Bewegung:
 Durch die Bearbeitung mathematisch beschreibbarer Phänomene aus dem Gesundheitswesen und dem Sport können Beiträge zu diesem Bildungsbereich geleistet werden
 **Didaktische Grundsätze:**
 Im Mathematikunterricht soll verständnisvolles Lernen als individueller, aktiver und konstruktiver Prozess im Vordergrund stehen. Die Schülerinnen und Schüler sollen durch eigene Tätigkeiten Einsichten gewinnen und so mathematische Begriffe und Methoden in ihr Wissenssystem einbauen.
-Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” des Dritten Teiles zu entnehmen.
-Im Sinne der Methodenvielfalt ist bei jedem der folgenden Grundsätze eine Bandbreite der Umsetzung angegeben, innerhalb der eine konkrete Realisierung - angepasst an die jeweilige Unterrichtssituation - zu erfolgen hat. Wenn von minimaler und maximaler Realisierung die Rede ist, ist dies nicht im Sinne einer Wertung zu verstehen.
+Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Für die Klassen, an welchen die teilzentrale standardisierte Reifeprüfung (gemäß § 78b, § 82c bzw. § 82 Abs. 5p Z 2 lit. a und b SchUG in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2012) durchgeführt werden wird, findet für den Zeitrahmen von Schularbeiten der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe zwei voneinander unabhängige Aufgabenbereiche bezüglich „Grundkompetenzen“ und „Vernetzung von Grundkompetenzen“, wobei letztere durch weitere Kompetenzen zur vollständigen Abdeckung des Lehrplans ersetzt oder ergänzt werden können, in zeitlicher Abfolge voneinander getrennt vorgelegt und behandelt werden können, in der vorletzten und letzten Schulstufe vorzulegen und zu bearbeiten sind. Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von approbierten Formelsammlungen und elektronischen Hilfsmitteln zulässig. Ab der 9. Schulstufe des Schuljahrs 2014/15 sind im Hinblick auf die Reifeprüfung die Minimalanforderungen an elektronische Hilfsmittel grundlegende Funktionen zur Darstellung von Funktionsgraphen, zum numerischen Lösen von Gleichungen und Gleichungssystemen, zur Ermittlung von Ableitungs- bzw. Stammfunktionen, zur numerischen Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik.
+Im Sinne der Methodenvielfalt ist bei jedem der folgenden Grundsätze eine Bandbreite der Umsetzung angegeben, innerhalb der eine konkrete Realisierung – angepasst an die jeweilige Unterrichtssituation – zu erfolgen hat. Wenn von minimaler und maximaler Realisierung die Rede ist, ist dies nicht im Sinne einer Wertung zu verstehen.
 Lernen in anwendungsorientierten Kontexten
 Anwendungsorientierte Kontexte verdeutlichen die Nützlichkeit der Mathematik in verschiedenen Lebensbereichen und motivieren so dazu, neues Wissen und neue Fähigkeiten zu erwerben. Vernetzungen der Inhalte innerhalb der Mathematik und durch geeignete fächerübergreifende Unterrichtssequenzen sind anzustreben. Die minimale Realisierung besteht in der Thematisierung mathematischer Anwendungen bei ausgewählten Inhalten, die maximale Realisierung in der ständigen Einbeziehung anwendungsorientierter Aufgaben- und Problemstellungen zusammen mit einer Reflexion des jeweiligen Modellbildungsprozesses hinsichtlich seiner Vorteile und seiner Grenzen.
 Lernen in Phasen
@@ -3517,7 +3518,7 @@ Der Einsatz passender Sozialformen ist auf die angestrebten Lernziele, die Eigen
 Lernen unter vielfältigen Aspekten
 Einzelne Inhalte und Probleme sind aus verschiedenen Blickwinkeln zu sehen und aus verschiedenen Richtungen zu beleuchten. Vielfältige Sichtweisen sichern eine große Flexibilität bei der Anwendung des Gelernten. Die minimale Realisierung besteht in der gelegentlichen Verdeutlichung verschiedener Sichtweisen bei der Behandlung neuer Inhalte, die maximale Realisierung im konsequenten Herausarbeiten der Vor- und Nachteile verschiedener Zugänge. Damit wird ein vielschichtiges und ausgewogenes Bild der Mathematik gewonnen.
 Lernen mit instruktionaler Unterstützung
-Lernen ohne instruktionale Unterstützung ist in der Regel - insbesondere in Mathematik - ineffektiv und führt leicht zur Überforderung. Lehrerinnen und Lehrer müssen Schülerinnen und Schüler anleiten und insbesondere bei Problemen gezielt unterstützen. Die minimale Realisierung besteht in der Bereitstellung von schüleradäquaten Lernumgebungen und Lernangeboten, die maximale Realisierung in Differenzierungsmaßnahmen, durch die individuelle Begabungen, Fähigkeiten, Neigungen, Bedürfnisse und Interessen gefördert werden.
+Lernen ohne instruktionale Unterstützung ist in der Regel – insbesondere in Mathematik – ineffektiv und führt leicht zur Überforderung. Lehrerinnen und Lehrer müssen Schülerinnen und Schüler anleiten und insbesondere bei Problemen gezielt unterstützen. Die minimale Realisierung besteht in der Bereitstellung von schüleradäquaten Lernumgebungen und Lernangeboten, die maximale Realisierung in Differenzierungsmaßnahmen, durch die individuelle Begabungen, Fähigkeiten, Neigungen, Bedürfnisse und Interessen gefördert werden.
 Lernen mit medialer Unterstützung
 Die Beschaffung, Verarbeitung und Bewertung von Informationen hat auch mit Büchern (zB dem Schulbuch), Zeitschriften und mit Hilfe elektronischer Medien zu erfolgen. Nutzen und Problematik mathematischer Inhalte und Lernhilfen im Internet sind hier zu thematisieren. Die minimale Realisierung besteht in der gelegentlichen Einbeziehung derartiger Medien, die maximale Realisierung im gezielten Erwerb von Kompetenzen, die von der Informationsbeschaffung bis zur eigenständigen Abfassung und Präsentation mathematischer Texte und Facharbeiten reichen.
 Lernen mit technologischer Unterstützung
@@ -3528,125 +3529,125 @@ Die im Lehrstoff formulierten Tätigkeiten und Inhalte sind zwar bestimmten Bere
 **Lehrstoff:**
 **5. Klasse:**
 **Zahlen und Rechengesetze**
-- - Reflektieren über das Erweitern von Zahlenmengen an Hand von natürlichen, ganzen, rationalen und irrationalen Zahlen
-- - Darstellen von Zahlen im dekadischen und in einem nichtdekadischen Zahlensystem
-- - Verwenden von Zehnerpotenzen zum Erfassen von sehr kleinen und sehr großen Zahlen in anwendungsorientierten Bereichen
-- - bewusstes und sinnvolles Umgehen mit exakten Werten und Näherungswerten
-- - Aufstellen und Interpretieren von Termen und Formeln, Begründen von Umformungsschritten durch Rechengesetze
-- - Arbeiten mit Primzahlen und Teilern, Untersuchen von Teilbarkeitsfragen
+- – Reflektieren über das Erweitern von Zahlenmengen an Hand von natürlichen, ganzen, rationalen und irrationalen Zahlen
+- – Darstellen von Zahlen im dekadischen und in einem nichtdekadischen Zahlensystem
+- – Verwenden von Zehnerpotenzen zum Erfassen von sehr kleinen und sehr großen Zahlen in anwendungsorientierten Bereichen
+- – bewusstes und sinnvolles Umgehen mit exakten Werten und Näherungswerten
+- – Aufstellen und Interpretieren von Termen und Formeln, Begründen von Umformungsschritten durch Rechengesetze
+- – Arbeiten mit Primzahlen und Teilern, Untersuchen von Teilbarkeitsfragen
 **Gleichungen und Gleichungssysteme**
-- - Lösen von linearen und quadratischen Gleichungen in einer Variablen
-- - Lösen von linearen Gleichungssystemen in zwei Variablen, Untersuchen der Lösbarkeit dieser Gleichungssysteme, geometrische Interpretation
-- - Anwenden der oben genannten Gleichungen und Gleichungssysteme auf inner- und außermathematische Probleme
+- – Lösen von linearen und quadratischen Gleichungen in einer Variablen
+- – Lösen von linearen Gleichungssystemen in zwei Variablen, Untersuchen der Lösbarkeit dieser Gleichungssysteme, geometrische Interpretation
+- – Anwenden der oben genannten Gleichungen und Gleichungssysteme auf inner- und außermathematische Probleme
 **Funktionen**
-- - Beschreiben von Abhängigkeiten, die durch reelle Funktionen in einer Variablen erfassbar sind (mittels Termen, Tabellen und Graphen), Reflektieren über den Modellcharakter von Funktionen
-- - Beschreiben und Untersuchen von linearen und einfachen nichtlinearen Funktionen (zB a/x, a/x2, ax2+bx+c, abschnittweise definierte Funktionen)
-- - Untersuchen von Formeln im Hinblick auf funktionale Aspekte, Beschreiben von direkten und indirekten Proportionalitäten mit Hilfe von Funktionen
-- - Arbeiten mit Funktionen in anwendungsorientierten Bereichen
+- – Beschreiben von Abhängigkeiten, die durch reelle Funktionen in einer Variablen erfassbar sind (mittels Termen, Tabellen und Graphen), Reflektieren über den Modellcharakter von Funktionen
+- – Beschreiben und Untersuchen von linearen und einfachen nichtlinearen Funktionen (zB a/x, a/x2, ax2+bx+c, abschnittweise definierte Funktionen)
+- – Untersuchen von Formeln im Hinblick auf funktionale Aspekte, Beschreiben von direkten und indirekten Proportionalitäten mit Hilfe von Funktionen
+- – Arbeiten mit Funktionen in anwendungsorientierten Bereichen
 **Trigonometrie**
-- - Definieren von sin
-/Dokumente/Bundesnormen/NOR40121493/image004.png
+- – Definieren von sin
+/Dokumente/Bundesnormen/NOR40145032/image004.png
   , cos
-/Dokumente/Bundesnormen/NOR40121493/image004.png
+/Dokumente/Bundesnormen/NOR40145032/image004.png
   , tan
-/Dokumente/Bundesnormen/NOR40121493/image004.png
+/Dokumente/Bundesnormen/NOR40145032/image004.png
   für 0°
-/Dokumente/Bundesnormen/NOR40121493/image005.png
-/Dokumente/Bundesnormen/NOR40121493/image004.png
-/Dokumente/Bundesnormen/NOR40121493/image005.png
+/Dokumente/Bundesnormen/NOR40145032/image005.png
+/Dokumente/Bundesnormen/NOR40145032/image004.png
+/Dokumente/Bundesnormen/NOR40145032/image005.png
   360°
-- - Durchführen von Berechnungen an rechtwinkligen und allgemeinen Dreiecken, an Figuren und Körpern (auch mittels Sinus- und Kosinussatz)
-- - Kennenlernen von Polarkoordinaten
+- – Durchführen von Berechnungen an rechtwinkligen und allgemeinen Dreiecken, an Figuren und Körpern (auch mittels Sinus- und Kosinussatz)
+- – Kennenlernen von Polarkoordinaten
 **Vektoren und analytische Geometrie der Ebene**
-- - Addieren von Vektoren und Multiplizieren von Vektoren mit reellen Zahlen, geometrisches Veranschaulichen dieser Rechenoperationen
-- - Ermitteln von Einheitsvektoren und Normalvektoren
-- - Arbeiten mit dem skalaren Produkt, Ermitteln des Winkels zweier Vektoren
-- - Beschreiben von Geraden durch Parameterdarstellungen und durch Gleichungen, Schneiden von Geraden
-- - Lösen von geometrischen Aufgaben, gegebenenfalls unter Einbeziehung der Elementargeometrie
+- – Addieren von Vektoren und Multiplizieren von Vektoren mit reellen Zahlen, geometrisches Veranschaulichen dieser Rechenoperationen
+- – Ermitteln von Einheitsvektoren und Normalvektoren
+- – Arbeiten mit dem skalaren Produkt, Ermitteln des Winkels zweier Vektoren
+- – Beschreiben von Geraden durch Parameterdarstellungen und durch Gleichungen, Schneiden von Geraden
+- – Lösen von geometrischen Aufgaben, gegebenenfalls unter Einbeziehung der Elementargeometrie
 **6. Klasse:**
 **Potenzen, Wurzeln, Logarithmen**
-- - Definieren von Potenzen mit natürlichen, ganzen, rationalen und reellen Exponenten, Definieren von Wurzeln und Logarithmen
-- - Formulieren und Beweisen von Rechengesetzen für Potenzen, Wurzeln und Logarithmen; Umformen entsprechender Terme
+- – Definieren von Potenzen mit natürlichen, ganzen, rationalen und reellen Exponenten, Definieren von Wurzeln und Logarithmen
+- – Formulieren und Beweisen von Rechengesetzen für Potenzen, Wurzeln und Logarithmen; Umformen entsprechender Terme
 **Folgen**
-- - rekursives und explizites Darstellen von Folgen
-- - Untersuchen von Folgen auf Monotonie, Beschränktheit und Konvergenz, intuitives Erfassen und Definieren des Begriffes Grenzwert
-- - Definieren der Eulerschen Zahl
-- - Arbeiten mit arithmetischen und geometrischen Folgen und Reihen, Erkennen des Zusammenhangs zwischen arithmetischen Folgen und linearen Funktionen sowie zwischen geometrischen Folgen und Exponentialfunktionen
-- - Verwenden von Folgen zur Beschreibung diskreter Prozesse in anwendungsorientierten Bereichen (insbesondere Geldwesen)
+- – rekursives und explizites Darstellen von Folgen
+- – Untersuchen von Folgen auf Monotonie, Beschränktheit und Konvergenz, intuitives Erfassen und Definieren des Begriffes Grenzwert
+- – Definieren der Eulerschen Zahl
+- – Arbeiten mit arithmetischen und geometrischen Folgen und Reihen, Erkennen des Zusammenhangs zwischen arithmetischen Folgen und linearen Funktionen sowie zwischen geometrischen Folgen und Exponentialfunktionen
+- – Verwenden von Folgen zur Beschreibung diskreter Prozesse in anwendungsorientierten Bereichen (insbesondere Geldwesen)
 **Gleichungen, Ungleichungen, Gleichungssysteme**
-- - Arbeiten mit einfachen Ungleichungen (Abschätzungen, Umformungen, Fallunterscheidungen)
-- - Lösen von linearen Gleichungssystemen mit drei Gleichungen in drei Variablen
-- - Kennenlernen von Näherungsverfahren zum Lösen von Gleichungen
+- – Arbeiten mit einfachen Ungleichungen (Abschätzungen, Umformungen, Fallunterscheidungen)
+- – Lösen von linearen Gleichungssystemen mit drei Gleichungen in drei Variablen
+- – Kennenlernen von Näherungsverfahren zum Lösen von Gleichungen
 **Reelle Funktionen**
-- - Definieren, Darstellen und Untersuchen von Potenzfunktionen, von Exponential- und Logarithmusfunktionen sowie von Winkelfunktionen (Bogenmaß)
-- - Untersuchen von Eigenschaften reeller Funktionen (Monotonie, globale und lokale Extremstellen, Symmetrie, Periodizität) und von Beziehungen zwischen Funktionen (Umkehrfunktionen)
-- - Beschreiben von Änderungen durch Änderungsmaße (absolute und relative Änderung, Differenzenquotient)
-- - Anwenden von Funktionen zur Beschreibung kontinuierlicher Prozesse, Vergleichen von Modellen, Erkennen der Grenzen von Modellbildungen
-- - Kennenlernen von Verallgemeinerungen des Funktionsbegriffs
-- - Verketten von Funktionen
+- – Definieren, Darstellen und Untersuchen von Potenzfunktionen, von Exponential- und Logarithmusfunktionen sowie von Winkelfunktionen (Bogenmaß)
+- – Untersuchen von Eigenschaften reeller Funktionen (Monotonie, globale und lokale Extremstellen, Symmetrie, Periodizität) und von Beziehungen zwischen Funktionen (Umkehrfunktionen)
+- – Beschreiben von Änderungen durch Änderungsmaße (absolute und relative Änderung, Differenzenquotient)
+- – Anwenden von Funktionen zur Beschreibung kontinuierlicher Prozesse, Vergleichen von Modellen, Erkennen der Grenzen von Modellbildungen
+- – Kennenlernen von Verallgemeinerungen des Funktionsbegriffs
+- – Verketten von Funktionen
 **Analytische Geometrie des Raumes**
-- - Übertragen bekannter Begriffe und Methoden aus der zweidimensionalen analytischen Geometrie, Erkennen der Grenzen dieser Übertragbarkeit
-- - Ermitteln von Normalvektoren, Definieren des vektoriellen Produkts
-- - Beschreiben von Geraden und Ebenen durch Parameterdarstellungen bzw. Gleichungen
-- - Schneiden von Geraden und Ebenen, Untersuchen von Lagebeziehungen
-- - Lösen von geometrischen Aufgaben, gegebenenfalls unter Einbeziehung der Elementargeometrie und der Trigonometrie
+- – Übertragen bekannter Begriffe und Methoden aus der zweidimensionalen analytischen Geometrie, Erkennen der Grenzen dieser Übertragbarkeit
+- – Ermitteln von Normalvektoren, Definieren des vektoriellen Produkts
+- – Beschreiben von Geraden und Ebenen durch Parameterdarstellungen bzw. Gleichungen
+- – Schneiden von Geraden und Ebenen, Untersuchen von Lagebeziehungen
+- – Lösen von geometrischen Aufgaben, gegebenenfalls unter Einbeziehung der Elementargeometrie und der Trigonometrie
 **Stochastik**
-- - Arbeiten mit Darstellungsformen und Kennzahlen der beschreibenden Statistik
-- - Kennen des Begriffes Zufallsversuch, Beschreiben von Ereignissen durch Mengen
-- - Kennen der Problematik des Wahrscheinlichkeitsbegriffs; Auffassen von Wahrscheinlichkeiten als relative Anteile, als relative Häufigkeiten und als subjektives Vertrauen
-- - Berechnen von Wahrscheinlichkeiten aus gegebenen Wahrscheinlichkeiten; Arbeiten mit der Multiplikations- und der Additionsregel; Kennen des Begriffs der bedingten Wahrscheinlichkeit
-- - Arbeiten mit dem Satz von Bayes
+- – Arbeiten mit Darstellungsformen und Kennzahlen der beschreibenden Statistik
+- – Kennen des Begriffes Zufallsversuch, Beschreiben von Ereignissen durch Mengen
+- – Kennen der Problematik des Wahrscheinlichkeitsbegriffs; Auffassen von Wahrscheinlichkeiten als relative Anteile, als relative Häufigkeiten und als subjektives Vertrauen
+- – Berechnen von Wahrscheinlichkeiten aus gegebenen Wahrscheinlichkeiten; Arbeiten mit der Multiplikations- und der Additionsregel; Kennen des Begriffs der bedingten Wahrscheinlichkeit
+- – Arbeiten mit dem Satz von Bayes
 **7. Klasse:**
 **Algebraische Gleichungen und komplexe Zahlen**
-- - Abspalten reeller Linearfaktoren von Polynomen
-- - Reflektieren über die Zweckmäßigkeit des Erweiterns der reellen Zahlen
-- - Rechnen mit komplexen Zahlen
-- - Kennenlernen des Fundamentalsatzes der Algebra
+- – Abspalten reeller Linearfaktoren von Polynomen
+- – Reflektieren über die Zweckmäßigkeit des Erweiterns der reellen Zahlen
+- – Rechnen mit komplexen Zahlen
+- – Kennenlernen des Fundamentalsatzes der Algebra
 **Differentialrechnung**
-- - Definieren des Differentialquotienten (Änderungsrate), ausgehend vom Differenzenquotienten (mittlere Änderungsrate), Deuten dieser Begriffe als Sekantensteigung bzw. Tangentensteigung, weiteres Deuten in außermathematischen Bereichen
-- - Kennen des Begriffes Ableitungsfunktion, Berechnen von Ableitungen elementarer Funktionen
-- - Deuten der zweiten Ableitung in inner- und außermathematischen Bereichen
-- - Herleiten von Differentiationsregeln zur Ableitung von Polynomfunktionen, Kennen weiterer Differentiationsregeln (sofern sie für Funktionsuntersuchungen verwendet werden)
-- - Untersuchen einfacher und im Hinblick auf Anwendungen sinnvoller Funktionen bezüglich Monotonie und Krümmungsverhalten, Ermitteln von Extrem- und Wendestellen
-- - Lösen von Extremwertaufgaben
-- - Präzisieren einiger Grundbegriffe und Methoden der Differentialrechnung (insbesondere des Begriffes Grenzwert) unter Einbeziehung des Begriffes Stetigkeit
-- - Kennenlernen weiterer Anwendungen der Differentialrechnung
+- – Definieren des Differentialquotienten (Änderungsrate), ausgehend vom Differenzenquotienten (mittlere Änderungsrate), Deuten dieser Begriffe als Sekantensteigung bzw. Tangentensteigung, weiteres Deuten in außermathematischen Bereichen
+- – Kennen des Begriffes Ableitungsfunktion, Berechnen von Ableitungen elementarer Funktionen
+- – Deuten der zweiten Ableitung in inner- und außermathematischen Bereichen
+- – Herleiten von Differentiationsregeln zur Ableitung von Polynomfunktionen, Kennen weiterer Differentiationsregeln (sofern sie für Funktionsuntersuchungen verwendet werden)
+- – Untersuchen einfacher und im Hinblick auf Anwendungen sinnvoller Funktionen bezüglich Monotonie und Krümmungsverhalten, Ermitteln von Extrem- und Wendestellen
+- – Lösen von Extremwertaufgaben
+- – Präzisieren einiger Grundbegriffe und Methoden der Differentialrechnung (insbesondere des Begriffes Grenzwert) unter Einbeziehung des Begriffes Stetigkeit
+- – Kennenlernen weiterer Anwendungen der Differentialrechnung
 **Nichtlineare analytische Geometrie**
-- - Beschreiben von Kreisen, Kugeln und Kegelschnittslinien durch Gleichungen
-- - Schneiden von Kreisen bzw. Kegelschnittslinien mit Geraden, Ermitteln von Tangenten
-- - Beschreiben von ebenen Kurven durch Parameterdarstellungen
-- - Beschreiben von Raumkurven und Flächen durch Parameterdarstellungen
+- – Beschreiben von Kreisen, Kugeln und Kegelschnittslinien durch Gleichungen
+- – Schneiden von Kreisen bzw. Kegelschnittslinien mit Geraden, Ermitteln von Tangenten
+- – Beschreiben von ebenen Kurven durch Parameterdarstellungen
+- – Beschreiben von Raumkurven und Flächen durch Parameterdarstellungen
 **Stochastik**
-- - Kennen der Begriffe diskrete Zufallsvariable und diskrete Verteilung
-- - Kennen der Zusammenhänge von relativen Häufigkeitsverteilungen und Wahrscheinlichkeitsverteilungen; von Mittelwert und Erwartungswert sowie von empirischer Varianz und Varianz
-- - Arbeiten mit diskreten Verteilungen (insbesondere mit der Binomialverteilung) in anwendungsorientierten Bereichen
+- – Kennen der Begriffe diskrete Zufallsvariable und diskrete Verteilung
+- – Kennen der Zusammenhänge von relativen Häufigkeitsverteilungen und Wahrscheinlichkeitsverteilungen; von Mittelwert und Erwartungswert sowie von empirischer Varianz und Varianz
+- – Arbeiten mit diskreten Verteilungen (insbesondere mit der Binomialverteilung) in anwendungsorientierten Bereichen
 **8. Klasse:**
 **Integralrechnung**
-- - Ermitteln von Stammfunktionen
-- - Definieren des bestimmten Integrals, Deuten einer Summe von “sehr kleinen Produkten” der Form f(x) .
-/Dokumente/Bundesnormen/NOR40121493/image006.png
+- – Ermitteln von Stammfunktionen
+- – Definieren des bestimmten Integrals, Deuten einer Summe von “sehr kleinen Produkten” der Form f(x) .
+/Dokumente/Bundesnormen/NOR40145032/image006.png
   x als Nährungswert des bestimmten Integrals
-- - Kennen des Zusammenhangs zwischen Differenzieren und Integrieren sowie des Hauptsatzes der Differential- und Integralrechnung
-- - Berechnen von bestimmten Integralen mit Hilfe von Stammfunktionen unter Verwendung elementarer Integrationsregeln
-- - Arbeiten mit verschiedenen Deutungen des Integrals (insbesondere Flächeninhalt, Volumen, physikalische Deutungen)
+- – Kennen des Zusammenhangs zwischen Differenzieren und Integrieren sowie des Hauptsatzes der Differential- und Integralrechnung
+- – Berechnen von bestimmten Integralen mit Hilfe von Stammfunktionen unter Verwendung elementarer Integrationsregeln
+- – Arbeiten mit verschiedenen Deutungen des Integrals (insbesondere Flächeninhalt, Volumen, physikalische Deutungen)
 **Dynamische Prozesse**
-- - Beschreiben von Systemen mit Hilfe von Wirkungsdiagrammen, Flussdiagrammen, Differenzengleichungen oder Differentialgleichungen
-- - Untersuchen des dynamischen Verhaltens von Systemen
-- - Lösen von einfachen Differentialgleichungen, insbesondere y` = k
-/Dokumente/Bundesnormen/NOR40121493/image007.png
+- – Beschreiben von Systemen mit Hilfe von Wirkungsdiagrammen, Flussdiagrammen, Differenzengleichungen oder Differentialgleichungen
+- – Untersuchen des dynamischen Verhaltens von Systemen
+- – Lösen von einfachen Differentialgleichungen, insbesondere y` = k
+/Dokumente/Bundesnormen/NOR40145032/image007.png
   y
 **Stochastik**
-- - Kennen der Begriffe stetige Zufallsvariable und stetige Verteilung
-- - Arbeiten mit der Normalverteilung in anwendungsorientierten Bereichen
-- - Kennen und Interpretieren von statistischen Hypothesentests und von Konfidenzintervallen
+- – Kennen der Begriffe stetige Zufallsvariable und stetige Verteilung
+- – Arbeiten mit der Normalverteilung in anwendungsorientierten Bereichen
+- – Kennen und Interpretieren von statistischen Hypothesentests und von Konfidenzintervallen
 **Wiederholung**
-- - umfassendes Wiederholen, Vertiefen und Vernetzen von Stoffgebieten
+- – umfassendes Wiederholen, Vertiefen und Vernetzen von Stoffgebieten
 **BIOLOGIE und UMWELTKUNDE**
 **Bildungs- und Lehraufgabe:**
 Der Unterrichtsgegenstand Biologie und Umweltkunde sieht in der Oberstufe die Beschäftigung mit den Themenbereichen Mensch und Gesundheit, Weltverständnis und Naturerkenntnis, Ökologie und Umwelt sowie Biologie und Produktion vor.
 Der Biologie- und Umweltkundeunterricht hat, aufbauend auf dem Wissen und den Kompetenzen, die die Schülerinnen und Schüler in der Unterstufe erworben haben, folgende Ziele:
-Die Schülerinnen und Schüler sollen - im Sinne biologischer Grundbildung - zentrale biologische Erkenntnisse gewinnen, Prinzipien, Zusammenhänge, Kreisläufe und Abhängigkeiten in lebenden Systemen sehen lernen und damit Grundzüge eines biologischen bzw. naturwissenschaftlichen Weltverständnisses erwerben.
-Die Schülerinnen und Schüler sollen Einblicke in ausgewählte Forschungsschwerpunkte der modernen Biowissenschaften erhalten und damit auch Verständnis für biologische bzw. naturwissenschaftliche Denk- und Arbeitsweisen erwerben. Sie sollen - auch im Sinne einer Studienvorbereitung für naturwissenschaftliche Fachrichtungen - verstehen, welche Aussagekraft biologische bzw. naturwissenschaftliche Experimente besitzen und wo deren Grenzen liegen.
+Die Schülerinnen und Schüler sollen – im Sinne biologischer Grundbildung – zentrale biologische Erkenntnisse gewinnen, Prinzipien, Zusammenhänge, Kreisläufe und Abhängigkeiten in lebenden Systemen sehen lernen und damit Grundzüge eines biologischen bzw. naturwissenschaftlichen Weltverständnisses erwerben.
+Die Schülerinnen und Schüler sollen Einblicke in ausgewählte Forschungsschwerpunkte der modernen Biowissenschaften erhalten und damit auch Verständnis für biologische bzw. naturwissenschaftliche Denk- und Arbeitsweisen erwerben. Sie sollen – auch im Sinne einer Studienvorbereitung für naturwissenschaftliche Fachrichtungen – verstehen, welche Aussagekraft biologische bzw. naturwissenschaftliche Experimente besitzen und wo deren Grenzen liegen.
 Die Schülerinnen und Schüler sollen ihr Verständnis und die Wahrnehmung für den eigenen Körper vertiefen und damit zu einem verantwortungsvollen Umgang mit sich selbst und anderen befähigt werden (Akzeptanz des eigenen Körpers, der eigenen Sexualität; Gesundheitsförderung, Suchtprophylaxe, Umgang mit behinderten Menschen, Humangenetik).
 Die Schülerinnen und Schüler sollen Wissen und Kompetenzen erwerben, die sie für einen umweltbewussten, nachhaltigen Umgang mit unseren Lebensgrundlagen motivieren und befähigen. Die Bedeutung des Arten- und des Biotopschutzes soll erkannt werden.
 Die Schülerinnen und Schüler sollen Wissen und Kompetenzen erwerben, die sie in Hinblick auf zukünftige Partizipation an gesellschaftlichen Entscheidungen qualifizieren. Werte und Normen, Fragen der Verantwortung (Bioethik) bei der Anwendung naturwissenschaftlicher bzw. biologischer Erkenntnisse sollen thematisiert werden.
@@ -3656,7 +3657,7 @@ Personale und soziale Kompetenzen wie Kommunikationsfähigkeit, Kooperation, Kon
 Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
 **Beiträge zu den Bildungsbereichen:**
 Mensch und Gesellschaft:
-Menschen als biologische und soziale Wesen, Sexualität/Partnerschaft/Familie, Gesundheit/Krankheit als biologisches und soziales Phänomen, Arbeitswelt, Gestaltung von Freizeit, Friedenserziehung; Verhältnis Mensch - Natur, Ökologie - Ökonomie, Energie, Nachhaltigkeit; Anwendung biologischer Erkenntnisse, lebenslanges Lernen
+Menschen als biologische und soziale Wesen, Sexualität/Partnerschaft/Familie, Gesundheit/Krankheit als biologisches und soziales Phänomen, Arbeitswelt, Gestaltung von Freizeit, Friedenserziehung; Verhältnis Mensch – Natur, Ökologie – Ökonomie, Energie, Nachhaltigkeit; Anwendung biologischer Erkenntnisse, lebenslanges Lernen
 Natur und Technik:
 Phänomen Leben, Mensch als Lebewesen, Vernetzung belebter Systeme, Auswirkungen menschlicher Aktivitäten auf Natur, Umwelt und Gesundheit, Naturwissenschaften und Ethik, naturwissenschaftliche Denk- und Arbeitsstrategien
 Sprache und Kommunikation:
@@ -3667,14 +3668,14 @@ Gesundheit und Bewegung:
 körperliche Voraussetzung für Leistungsfähigkeit, Wohlbefinden/Gesundheit, Umwelt und Sport
 **Didaktische Grundsätze:**
 Trotz spezifischer Bildungsziele unterschiedlicher Schulformen ist der Lehrstoff in den einzelnen Schulstufen für alle Schulformen gleich formuliert. Es obliegt den Lehrerinnen und Lehrern diesen entsprechend dem Stundenangebot der jeweiligen Schulform umzusetzen. Folgende Faktoren sind dabei zu berücksichtigen:
-- - Auswahl von Inhalten, die maximalen Erkenntnisgewinn im Sinne von biologischem Basiswissen und zentralen Kompetenzen (zB vernetztes Denken) bringen und als Grundlage für lebenslanges Lernen dienen können
-- - Einbeziehung der Lebenswirklichkeit der Schülerinnen und Schüler, Integration ihres Vorwissens, ihrer Erfahrungen und Interessen
-- - Einbeziehung der gesellschaftlichen Dimensionen der Biowissenschaften im historischen wie auch zukünftigen Kontext, Diskussion der ethischen Dimension biowissenschaftlicher Erkenntnisse und deren Anwendung auch im Hinblick auf die europäische Situation
-- - Vermittlung eines Grundverständnisses für naturwissenschaftliches Denken und experimentelles Vorgehen, Grundverständnis für biologische Fachsprache
-- - Schaffung problemorientierter Lernumgebungen, die selbstständiges Lernen fördern
-- - Methodische Vielfalt (praktische Tätigkeiten, Projekte, fachübergreifender Unterricht, Experimente, Freilandarbeit, Betriebserkundungen, offene und soziale Lernformen ua.)
-- - Aufbau von Medienkompetenz durch aktive Auseinandersetzung mit modernen Medien und deren Nutzung (Internet, multimediale Lern-Software usw.)
-- - besondere Berücksichtigung der Anwendung des Wissens und der Problemlösung
+- – Auswahl von Inhalten, die maximalen Erkenntnisgewinn im Sinne von biologischem Basiswissen und zentralen Kompetenzen (zB vernetztes Denken) bringen und als Grundlage für lebenslanges Lernen dienen können
+- – Einbeziehung der Lebenswirklichkeit der Schülerinnen und Schüler, Integration ihres Vorwissens, ihrer Erfahrungen und Interessen
+- – Einbeziehung der gesellschaftlichen Dimensionen der Biowissenschaften im historischen wie auch zukünftigen Kontext, Diskussion der ethischen Dimension biowissenschaftlicher Erkenntnisse und deren Anwendung auch im Hinblick auf die europäische Situation
+- – Vermittlung eines Grundverständnisses für naturwissenschaftliches Denken und experimentelles Vorgehen, Grundverständnis für biologische Fachsprache
+- – Schaffung problemorientierter Lernumgebungen, die selbstständiges Lernen fördern
+- – Methodische Vielfalt (praktische Tätigkeiten, Projekte, fachübergreifender Unterricht, Experimente, Freilandarbeit, Betriebserkundungen, offene und soziale Lernformen ua.)
+- – Aufbau von Medienkompetenz durch aktive Auseinandersetzung mit modernen Medien und deren Nutzung (Internet, multimediale Lern-Software usw.)
+- – besondere Berücksichtigung der Anwendung des Wissens und der Problemlösung
 Der Unterricht gliedert sich in vier zentrale Bereiche, die miteinander verschränkt und kombiniert sowie in methodisch vielfältiger Weise bearbeitet werden müssen.
 **Mensch und Gesundheit**
 Es ist die Einsicht zu vertiefen, dass der menschliche Körper ein System von in Wechselbeziehung stehenden Organen ist und gesundheitsfördernde Lebensweisen durch individuelle Entscheidungen (persönliche Verantwortung) und durch Umwelteinflüsse mitbestimmt sind. Biologisches Wissen ist in Bezug zu gegenwärtigem und zukünftigem Verhalten und Handeln zu setzen.
@@ -3693,9 +3694,9 @@ Erkennen der Bedeutung einer gesunden Ernährung; Essstörungen auch als psychis
 Zelle
 Wissen um die Zelle als Grundbaustein und Informationsträger der Organismen und modellhaftes Verstehen der Zusammenhänge zwischen Lebensvorgängen und bestimmten Zellstrukturen
 Biodiversität
-- - am Beispiel Mikroorganismen: An Hand ausgewählter Beispiele die Unterschiede zwischen Pro- und Eukaryoten erfassen; Mikroorganismen als Besiedler aller, auch extremer Lebensräume kennen lernen und ihre zentrale Bedeutung für die Natur verstehen
-- - am Beispiel Pflanzen: An Hand ausgewählter Beispiele Wissen über Entwicklung, Keimung und Wachstum sowie mögliche Anpassungen an unterschiedliche Standorte erwerben und grundlegendes Verständnis für Stoffwechselvorgänge (Fotosynthese, Dissimilation) gewinnen
-- - am Beispiel Tiere: An Hand ausgewählter Beispiele Zusammenhänge von Bau und Funktion der Organsysteme des Stoffwechsels (Ernährung, Verdauung, Atmung, Kreislauf, Ausscheidung) und deren Ausbildung in unterschiedlichen Organisationsebenen und Lebensräumen erarbeiten
+- – am Beispiel Mikroorganismen: An Hand ausgewählter Beispiele die Unterschiede zwischen Pro- und Eukaryoten erfassen; Mikroorganismen als Besiedler aller, auch extremer Lebensräume kennen lernen und ihre zentrale Bedeutung für die Natur verstehen
+- – am Beispiel Pflanzen: An Hand ausgewählter Beispiele Wissen über Entwicklung, Keimung und Wachstum sowie mögliche Anpassungen an unterschiedliche Standorte erwerben und grundlegendes Verständnis für Stoffwechselvorgänge (Fotosynthese, Dissimilation) gewinnen
+- – am Beispiel Tiere: An Hand ausgewählter Beispiele Zusammenhänge von Bau und Funktion der Organsysteme des Stoffwechsels (Ernährung, Verdauung, Atmung, Kreislauf, Ausscheidung) und deren Ausbildung in unterschiedlichen Organisationsebenen und Lebensräumen erarbeiten
 **Ökologie und Umwelt**
 Verständnis für die Probleme der Welternährung, der Ressourcenverteilung und der verschiedenen Formen der Landwirtschaft (intensiv und extensiv) erwerben, Ursachen für den Nord-Süd-Konflikt erkennen und Zukunftsszenarien entwickeln
 **Biologie und Produktion**
@@ -3716,7 +3717,7 @@ Grundlagen von Information und Kommunikation in Nervensystemen (Reizaufnahme, Er
 Bioplanet Erde
 Einblick in die Stellung der Erde im Weltall, Wissen um Aufbau und Struktur der Erde und der geodynamischen Formungskräfte als Grundlage der Entstehung ausgewählter österreichischer Landschaften
 **Ökologie und Umwelt**
-Vertiefung und Erweiterung des Wissens über Ökosysteme (Stoff- und Energiekreisläufe, Umweltfaktoren, Sukzession, Konvergenzerscheinungen); Umweltprobleme und deren Ursachen am Beispiel Klimawandel diskutieren und Lösungsmöglichkeiten im Sinne einer nachhaltigen Entwicklung aufzeigen; Einblick in das Spannungsfeld Ökologie - Ökonomie
+Vertiefung und Erweiterung des Wissens über Ökosysteme (Stoff- und Energiekreisläufe, Umweltfaktoren, Sukzession, Konvergenzerscheinungen); Umweltprobleme und deren Ursachen am Beispiel Klimawandel diskutieren und Lösungsmöglichkeiten im Sinne einer nachhaltigen Entwicklung aufzeigen; Einblick in das Spannungsfeld Ökologie – Ökonomie
 7. Klasse (nur am Realgymnasium und Oberstufenrealgymnasium mit ergänzendem Unterricht in Biologie und Umweltkunde, Physik und Chemie):
 **Mensch und Gesundheit**
 Psychosomatik
@@ -3790,80 +3791,80 @@ Kursiv gesetzte Teile gelten als verbindliche Zusätze an allen Schulformen mit 
 **7. und 8. Klasse:**
 **Strukturen und Modellbildung**
 Die Schülerinnen und Schüler sollen:
-- - Einsicht gewinnen in die Entwicklung chemiespezifischer Modellvorstellungen
-- - durch Kombination von Hypothesenbildung und experimenteller Überprüfung Verständnis für die Zusammenhänge von Strukturen und Eigenschaften der Stoffe gewinnen
-- - durch Erlernen der chemischen Fachsprache die Kommunikation auf fachwissenschaftlicher Ebene führen können
+- – Einsicht gewinnen in die Entwicklung chemiespezifischer Modellvorstellungen
+- – durch Kombination von Hypothesenbildung und experimenteller Überprüfung Verständnis für die Zusammenhänge von Strukturen und Eigenschaften der Stoffe gewinnen
+- – durch Erlernen der chemischen Fachsprache die Kommunikation auf fachwissenschaftlicher Ebene führen können
 Für die Erreichung dieser Ziele sind folgende Inhalte vorgesehen:
-- - wellenmechanisches Atommodell und Aufbauprinzipien des Periodensystems der Elemente
-- - Modelle der chemischen Bindung und der Wechselwirkungen zwischen Teilchen
-- - Strukturen von Stoffen mit kovalenten Bindungen unter Mitberücksichtigung von Kohlenstoffverbindungen inklusive funktioneller Gruppen und Arten der Isomerien
-- - delokalisierte Elektronensysteme
-- - Molekülgeometrie, Hybridisierung
-- - Anwendung der Modellbildung bei der Behandlung von Themen aus allen chemierelevanten Bereichen
+- – wellenmechanisches Atommodell und Aufbauprinzipien des Periodensystems der Elemente
+- – Modelle der chemischen Bindung und der Wechselwirkungen zwischen Teilchen
+- – Strukturen von Stoffen mit kovalenten Bindungen unter Mitberücksichtigung von Kohlenstoffverbindungen inklusive funktioneller Gruppen und Arten der Isomerien
+- – delokalisierte Elektronensysteme
+- – Molekülgeometrie, Hybridisierung
+- – Anwendung der Modellbildung bei der Behandlung von Themen aus allen chemierelevanten Bereichen
 **Stoffumwandlungen und Energetik**
 Die Schülerinnen und Schüler sollen:
-- - das Verständnis von Beziehungen zwischen stofflichen und energetischen Veränderungen vertiefen
-- - an einfachen Beispielen die Möglichkeiten quantitativer Betrachtungsweisen von Stoff- und Energieumsätzen aufzeigen können
-- - die Deutung, Vorhersagbarkeit und Steuerung chemischer Prozesse durch erweiterte und vielschichtige Betrachtungen der Dynamik von Reaktionen erfahren
-- - Donator-Akzeptor-Wechselwirkungen als grundlegendes Prinzip chemischer Reaktionen erkennen
+- – das Verständnis von Beziehungen zwischen stofflichen und energetischen Veränderungen vertiefen
+- – an einfachen Beispielen die Möglichkeiten quantitativer Betrachtungsweisen von Stoff- und Energieumsätzen aufzeigen können
+- – die Deutung, Vorhersagbarkeit und Steuerung chemischer Prozesse durch erweiterte und vielschichtige Betrachtungen der Dynamik von Reaktionen erfahren
+- – Donator-Akzeptor-Wechselwirkungen als grundlegendes Prinzip chemischer Reaktionen erkennen
 Für die Erreichung dieser Ziele sind folgende Inhalte vorgesehen:
-- - Stöchiometrie
-- - Energiebilanz chemischer Reaktionen
-- - Katalyse
-- - chemische Gleichgewichtsdynamik und ihre Beeinflussung
-- - Protolysegleichgewichte
-- - Redoxreaktionen
-- - Reaktionen organischer Moleküle
-- - Elektrochemie
-- - ausgewählte Beispiele chemischer Analysenmethoden
-- - Lösungsgleichgewichte und Komplexbildung
+- – Stöchiometrie
+- – Energiebilanz chemischer Reaktionen
+- – Katalyse
+- – chemische Gleichgewichtsdynamik und ihre Beeinflussung
+- – Protolysegleichgewichte
+- – Redoxreaktionen
+- – Reaktionen organischer Moleküle
+- – Elektrochemie
+- – ausgewählte Beispiele chemischer Analysenmethoden
+- – Lösungsgleichgewichte und Komplexbildung
 **Zusätzliche Inhalte im Realgymnasium ohne Darstellende Geometrie:**
-- - quantitative Behandlung von Protolysegleichgewichten
-- - quantitative Behandlung elektrochemischer Prozesse
-- - Reaktionsmechanismen
+- – quantitative Behandlung von Protolysegleichgewichten
+- – quantitative Behandlung elektrochemischer Prozesse
+- – Reaktionsmechanismen
 Diese Kenntnisse sind eine wesentliche Voraussetzung für die Bearbeitung zahlreicher ökonomischer und ökologischer Fragestellungen, wie sie in den nachfolgenden Themenbereichen manifest werden.
 **Rohstoffe, Synthesen und Kreisläufe**
 Die Schülerinnen und Schüler sollen:
-- - über grundlegende Kenntnisse von Funktion und Vernetzung natürlicher und anthropogener Stoffkreisläufe Verantwortung für den nachhaltigen Umgang mit materiellen und energetischen Ressourcen entwickeln und dabei regionale und europäische Besonderheiten berücksichtigen
-- - die Umwandlung von Naturprodukten sowie die Synthese von neuen Stoffen mit ausgesuchten Eigenschaften und die damit verbundene erhöhte Lebensqualität, aber auch den Umgang mit potentiellen Risken an Hand der folgenden Themen kennen lernen:
-- - fossile Rohstoffe und Energieträger
-- - Schadstoffe und Umweltanalytik
-- - wichtige chemische Grundprodukte und ihre Verwendung
-- - Gewinnung, Verwendung und Wiederverwertung von Metallen, keramischen und makromolekularen Stoffen
+- – über grundlegende Kenntnisse von Funktion und Vernetzung natürlicher und anthropogener Stoffkreisläufe Verantwortung für den nachhaltigen Umgang mit materiellen und energetischen Ressourcen entwickeln und dabei regionale und europäische Besonderheiten berücksichtigen
+- – die Umwandlung von Naturprodukten sowie die Synthese von neuen Stoffen mit ausgesuchten Eigenschaften und die damit verbundene erhöhte Lebensqualität, aber auch den Umgang mit potentiellen Risken an Hand der folgenden Themen kennen lernen:
+- – fossile Rohstoffe und Energieträger
+- – Schadstoffe und Umweltanalytik
+- – wichtige chemische Grundprodukte und ihre Verwendung
+- – Gewinnung, Verwendung und Wiederverwertung von Metallen, keramischen und makromolekularen Stoffen
 **Zusätzliche Inhalte im Realgymnasium ohne Darstellende Geometrie:**
-- - Nachwachsende Rohstoffe
+- – Nachwachsende Rohstoffe
 **Chemie und Leben**
 Die Schülerinnen und Schüler sollen:
-- - erkennen, dass alle Lebensvorgänge auf stofflichen und energetischen Veränderungen beruhen und die Menschen von ihrer stofflichen Umwelt abhängig sind
-- - durch kritisch reflektierenden Einsatz von differenzierten Stoffkenntnissen die Wichtigkeit einer gesundheitsbewussten Lebensführung und der sicherheitsbewussten und sachgerechten Verwendung von Alltagschemikalien erkennen
-- - eine mündige Lebenshaltung im Sinne einer Konsumentensouveränität ausbilden; dazu ist die exemplarische Behandlung der folgenden Themen vorgesehen:
-- - molekulare Grundlagen der Genetik
-- - Stoffwechselprozesse
-- - Lebensmittel, Genussmittel und Drogen
-- - Chemie im Haushalt
-- - enzymatische Steuerung von Stoffwechselprozessen
+- – erkennen, dass alle Lebensvorgänge auf stofflichen und energetischen Veränderungen beruhen und die Menschen von ihrer stofflichen Umwelt abhängig sind
+- – durch kritisch reflektierenden Einsatz von differenzierten Stoffkenntnissen die Wichtigkeit einer gesundheitsbewussten Lebensführung und der sicherheitsbewussten und sachgerechten Verwendung von Alltagschemikalien erkennen
+- – eine mündige Lebenshaltung im Sinne einer Konsumentensouveränität ausbilden; dazu ist die exemplarische Behandlung der folgenden Themen vorgesehen:
+- – molekulare Grundlagen der Genetik
+- – Stoffwechselprozesse
+- – Lebensmittel, Genussmittel und Drogen
+- – Chemie im Haushalt
+- – enzymatische Steuerung von Stoffwechselprozessen
 **Zusätzliche Inhalte im Realgymnasium ohne Darstellende Geometrie:**
-- - Struktur und Funktion biologischer Membranen
-- - Aspekte der Pharmakologie und Toxikologie an ausgewählten Beispielen
+- – Struktur und Funktion biologischer Membranen
+- – Aspekte der Pharmakologie und Toxikologie an ausgewählten Beispielen
 **PHYSIK**
 **Bildungs- und Lehraufgabe:**
 Der Physikunterricht hat zum allgemeinen Bildungsauftrag der Schule, insbesondere der Befähigung zum selbstständigen Wissenserwerb, dem verantwortungsbewussten Umgang mit der Umwelt und der verantwortlichen, rationalen Mitwirkung an gesellschaftlichen Entscheidungen fachspezifisch beizutragen und damit in besonderer Weise den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten zu fördern.
 Die Schülerinnen und Schüler sollen eine rationale Weltsicht erwerben, aktiv die spezifische Arbeitsweise der Physik und ihre Bedeutung als Grundlagenwissenschaft erkennen und damit beurteilen lernen, welche Beiträge zu persönlichen und gesellschaftlichen Entscheidungen physikalische Methoden liefern können. Weiters sollen sie die Bedeutung physikalischer Phänomene und Konzepte im Alltag und in der Umwelt und für die Welterkenntnis erfassen und für ihre Lebensgestaltung nutzen. Dadurch sollen die Schülerinnen und Schüler Einblicke in die Vorläufigkeit von naturwissenschaftlichen Erkenntnissen erhalten und die Bedeutung neuer Sichtweisen bei anstehenden Problemen (Paradigmenwechsel) sowie die Physik als schöpferische Leistung der Menschheit und damit als Kulturgut erkennen. Der Physikunterricht hat einen wichtigen Beitrag zur Berufsorientierung und der persönlichen Berufswahl zu leisten.
 Ziel des Physikunterrichts ist daher die Vermittlung des nötigen Rüstzeuges zum verstehenden Erleben von Vorgängen in Natur und Technik und keinesfalls nur das Informieren über sämtliche Teilgebiete der Physik.
 Das Ziel ist der Erwerb folgender Fähigkeiten, Fertigkeiten und Werthaltungen:
-- - Informationen sammeln, hinterfragen und argumentieren können
-- - eigene Arbeiten zielgruppengerecht präsentieren können
-- - Problemlösungsstrategien einzeln und im Team entwickeln können
-- - eigenständig arbeiten können
-- - umweltbewusst handeln können
-- - mit Expertinnen und Experten sprechen, Expertenmeinungen hinterfragen und grundlegendes Fachvokabular richtig anwenden können
-- - physikalische Zusammenhänge darstellen können
-- - Diagramme erstellen und interpretieren können
-- - konzeptuales Wissen anwenden können
-- - fachbezogene Fragen formulieren können
-- - einfache Experimente planen und durchführen können
-- - Hypothesen entwickeln, einschätzen und diskutieren können
-- - Gefahren erkennen, einschätzen und sicherheitsbewusst handeln können
+- – Informationen sammeln, hinterfragen und argumentieren können
+- – eigene Arbeiten zielgruppengerecht präsentieren können
+- – Problemlösungsstrategien einzeln und im Team entwickeln können
+- – eigenständig arbeiten können
+- – umweltbewusst handeln können
+- – mit Expertinnen und Experten sprechen, Expertenmeinungen hinterfragen und grundlegendes Fachvokabular richtig anwenden können
+- – physikalische Zusammenhänge darstellen können
+- – Diagramme erstellen und interpretieren können
+- – konzeptuales Wissen anwenden können
+- – fachbezogene Fragen formulieren können
+- – einfache Experimente planen und durchführen können
+- – Hypothesen entwickeln, einschätzen und diskutieren können
+- – Gefahren erkennen, einschätzen und sicherheitsbewusst handeln können
 **Beitrag zu den Aufgabenbereichen der Schule:**
 Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
 **Beiträge zu den Bildungsbereichen:**
@@ -3880,19 +3881,19 @@ Grundlagen für gesundheitsförderndes Verhalten (zB Biomechanik) verstehen; Sic
 **Didaktische Grundsätze:**
 Die Lehrerinnen und Lehrer haben den Bildungsprozess durch Einbettung der Lehrinhalte in lebensweltbezogene Themenbereiche zu unterstützen und so einer verfrühten Abstraktion vorzubeugen. Dabei ist der erhöhte Abstraktionsgrad moderner physikalischer Inhalte durch verstärkte Nutzung von Analogien und audiovisuellen Medien zu kompensieren.
 Die Themenwahl ist an folgenden Zielbereichen physikalischer Grundbildung zu orientieren:
-- - Physik und Gesellschaft: Verantwortungsbewusstes gesellschaftspolitisches Handeln und sachbezogene öffentliche Diskussion physikalischer Technologien
-- - Physik im Alltag: Beherrschen und Verstehen der Grundprinzipien einfacher physikalisch-technischer Geräte und Systeme im Alltag
-- - Physik als Erlebnis: Bereicherung des gefühlsmäßigen Erlebens von Natur und Technik und subjektiv befriedigende Beschäftigung mit Physik
-- - Physik als Wissenschaft: Der Förderung des intellektuellen Persönlichkeitsbereiches dienende, in der Tradition der Wissenschaft Physik stehende Beschäftigung mit Physik
-- - Physik und Beruf: Übersicht über und Grundlagenqualifikation für den beruflichen Bereich
+- – Physik und Gesellschaft: Verantwortungsbewusstes gesellschaftspolitisches Handeln und sachbezogene öffentliche Diskussion physikalischer Technologien
+- – Physik im Alltag: Beherrschen und Verstehen der Grundprinzipien einfacher physikalisch-technischer Geräte und Systeme im Alltag
+- – Physik als Erlebnis: Bereicherung des gefühlsmäßigen Erlebens von Natur und Technik und subjektiv befriedigende Beschäftigung mit Physik
+- – Physik als Wissenschaft: Der Förderung des intellektuellen Persönlichkeitsbereiches dienende, in der Tradition der Wissenschaft Physik stehende Beschäftigung mit Physik
+- – Physik und Beruf: Übersicht über und Grundlagenqualifikation für den beruflichen Bereich
 Die Wahl der Themen hat sich an der Erfahrungswelt der Schülerinnen und Schüler und an Anwendungsbereichen der Physik zu orientieren und zu übergeordneten Einsichten zu führen. Dabei ist unter Betonung der jeweils maßgeblichen Konzepte ein physikalisches Verständnis wesentlicher Vorgänge in Natur und Technik mit Schwerpunkten in Bereichen der klassischen Physik (5. und 6. Klasse) bzw. in Bereichen der modernen Physik (7. und 8. Klasse) aufzubauen.
 Bei der Methodenwahl sind folgende Leitlinien zu berücksichtigen:
-- - empirisch arbeiten und erfahrungsgeleitet lernen: Das Zusammenspiel von Beobachtung, Hypothesenbildung und überprüfendem Experimentieren sowie die Formulierung allgemeiner Gesetzmäßigkeiten als physikalische Methode hat in allen Formen des Unterrichts deutlich zu werden
-- - situiert und an Hand authentischer Probleme lernen: Realistische und für die Schülerinnen und Schüler relevante Probleme motivieren zum Erwerb neuen Wissens; Dabei ist die oft verschiedene Interessenslage von Burschen und Mädchen zu beachten; auf aktuelle Probleme ist einzugehen
-- - in vielfältigen Zusammenhängen lernen: Neu erworbene Kenntnisse sind in vielfältigen Anwendungen zu festigen und damit über den Unterrichtsanlass hinaus abzusichern
-- - unter vielfältigen Blickwinkeln lernen: Auf Grund der in realistischen Problemen immer unvollständigen Informationen müssen Fakten gewichtet werden; Unterschiedliche Gewichtungen führen zu unterschiedlichen Schlüssen, und damit beispielsweise zur Frage, wie mit divergierenden Expertenansichten umgegangen werden kann
-- - im sozialen Umfeld lernen: Gemeinsames Lernen und Lösen von Problemen wie auch Kooperation von Schülerinnen und Schülern mit Expertinnen und Experten bereitet auf analoge Situationen im späteren Leben vor
-- - mit instruktionaler Unterstützung lernen: Die Gewichtung zwischen angeleitetem und eigenverantwortlichem Lernen ist dem Leistungsvermögen und dem Entwicklungsstand der Schülerinnen und Schüler anzupassen
+- – empirisch arbeiten und erfahrungsgeleitet lernen: Das Zusammenspiel von Beobachtung, Hypothesenbildung und überprüfendem Experimentieren sowie die Formulierung allgemeiner Gesetzmäßigkeiten als physikalische Methode hat in allen Formen des Unterrichts deutlich zu werden
+- – situiert und an Hand authentischer Probleme lernen: Realistische und für die Schülerinnen und Schüler relevante Probleme motivieren zum Erwerb neuen Wissens; Dabei ist die oft verschiedene Interessenslage von Burschen und Mädchen zu beachten; auf aktuelle Probleme ist einzugehen
+- – in vielfältigen Zusammenhängen lernen: Neu erworbene Kenntnisse sind in vielfältigen Anwendungen zu festigen und damit über den Unterrichtsanlass hinaus abzusichern
+- – unter vielfältigen Blickwinkeln lernen: Auf Grund der in realistischen Problemen immer unvollständigen Informationen müssen Fakten gewichtet werden; Unterschiedliche Gewichtungen führen zu unterschiedlichen Schlüssen, und damit beispielsweise zur Frage, wie mit divergierenden Expertenansichten umgegangen werden kann
+- – im sozialen Umfeld lernen: Gemeinsames Lernen und Lösen von Problemen wie auch Kooperation von Schülerinnen und Schülern mit Expertinnen und Experten bereitet auf analoge Situationen im späteren Leben vor
+- – mit instruktionaler Unterstützung lernen: Die Gewichtung zwischen angeleitetem und eigenverantwortlichem Lernen ist dem Leistungsvermögen und dem Entwicklungsstand der Schülerinnen und Schüler anzupassen
 Entsprechend der Zukunftsorientierung des Unterrichts sind auch moderne Methoden der Informationsbeschaffung, der Datenerfassung (Messen, Steuern, Regeln) und -verarbeitung sowie der Modellbildung im Unterricht einzusetzen.
 Die im Lehrstoff angeführten Konzepte sind schülerzentriert, ausgehend vom Vorwissen und von den Erfahrungen der Schülerinnen und Schüler in ihrer natürlichen und technisierten Umwelt, anhand von geeigneten Themen, für die die Lehrerinnen und Lehrer letztverantwortlich sind, zu erarbeiten.
 Dabei ist exemplarisch an mindestens einer Thematik pro Schulstufe eine größere Erklärungstiefe anzustreben und vermehrte Möglichkeit zur eigenständigen Befassung zu geben. Dies ist nach Möglichkeit auch fächerübergreifend durchzuführen.
@@ -3908,48 +3909,48 @@ Die spezielle Methodik der Physik hat zu Konzepten geführt, von denen folgende 
 Denken in Modellen; Kausalitätskonzept; Naturgesetze und deren Grenzen; Vorhersagbarkeit über das Verhalten eines Systems; Universelle Gültigkeit der Naturgesetze; Teilchenkonzept; Trägheitskonzept; Energiekonzept; Konzept der Erhaltungsgrößen; Feldkonzept; Konzept von Raum und Zeit
 **5. und 6. Klasse:**
 Die Schülerinnen und Schüler sollen folgende physikalische Bildungsziele erreichen:
-- - mittels einfacher Schülerexperimente insbesondere die Fähigkeit zum Beobachten, Beschreiben und Berichten sowie Planen, Durchführen und Auswerten entwickeln
-- - Größenordnungen im Mikro- und Makrokosmos kennen und unsere Stellung im Universum einschätzen können
-- - Grundlagen der Elektrizitätslehre (einfacher Stromkreis, Spannung, Strom, elektrischer Widerstand, elektrische Energie und Umgang mit elektrischen Messgeräten) anwenden
-- - im Rahmen der Wärmelehre Zustände und Zustandsänderungen der Materie mit Hilfe des Teilchenkonzepts erklären können, den nachhaltigen Umgang mit Energie beherrschen und bei angestrebter größerer Erklärungstiefe die Bedeutung der thermodynamischen Hauptsätze verstehen
-- - mit Hilfe der Bewegungslehre (Relativität von Ruhe und Bewegung, Bewegungsänderung: Energieumsatz und Kräfte, geradlinige und kreisförmige Bewegung, Impuls und Drehimpuls, Modell der eindimensionalen harmonischen Schwingung) Verständnis für Vorgänge, beispielsweise im Verkehrsgeschehen oder bei den Planetenbewegungen, entwickeln
-- - an Hand von Grundeigenschaften mechanischer Wellen Verständnis für Vorgänge, beispielsweise aus Akustik oder Seismik, entwickeln und als Mittel für Energie- und Informationsübertragung verstehen
+- – mittels einfacher Schülerexperimente insbesondere die Fähigkeit zum Beobachten, Beschreiben und Berichten sowie Planen, Durchführen und Auswerten entwickeln
+- – Größenordnungen im Mikro- und Makrokosmos kennen und unsere Stellung im Universum einschätzen können
+- – Grundlagen der Elektrizitätslehre (einfacher Stromkreis, Spannung, Strom, elektrischer Widerstand, elektrische Energie und Umgang mit elektrischen Messgeräten) anwenden
+- – im Rahmen der Wärmelehre Zustände und Zustandsänderungen der Materie mit Hilfe des Teilchenkonzepts erklären können, den nachhaltigen Umgang mit Energie beherrschen und bei angestrebter größerer Erklärungstiefe die Bedeutung der thermodynamischen Hauptsätze verstehen
+- – mit Hilfe der Bewegungslehre (Relativität von Ruhe und Bewegung, Bewegungsänderung: Energieumsatz und Kräfte, geradlinige und kreisförmige Bewegung, Impuls und Drehimpuls, Modell der eindimensionalen harmonischen Schwingung) Verständnis für Vorgänge, beispielsweise im Verkehrsgeschehen oder bei den Planetenbewegungen, entwickeln
+- – an Hand von Grundeigenschaften mechanischer Wellen Verständnis für Vorgänge, beispielsweise aus Akustik oder Seismik, entwickeln und als Mittel für Energie- und Informationsübertragung verstehen
 **7. und 8. Klasse**
 Die Schülerinnen und Schüler sollen folgende physikalische Bildungsziele erreichen:
-- - die bisher entwickelten methodischen und fachlichen Kompetenzen vertiefen und darüber hinaus Einblicke in die Theorieentwicklung und das Weltbild der modernen Physik gewinnen
-- - verstärkt Querverbindungen mit anderen Bereichen knüpfen können
-- - den Einfluss der aktuellen Physik auf Gesellschaft und Arbeitswelt verstehen
-- - Licht als Überträger von Energie begreifen und über den Mechanismus der Absorption und Emission die Grundzüge der modernen Atomphysik (Spektren, Energieniveaus, Modell der Atomhülle, Heisenberg`sche Unschärferelation, Beugung und Interferenz von Quanten, statistische Deutung) verstehen
-- - mit Hilfe der Elektrodynamik Grundphänomene elektrischer und magnetischer Felder (Feldquellen, Induktionsprinzip, elektromagnetische Wellen, Licht, Polarisation, Beugung) erklären können und ihre Bedeutung in einfachen technischen Anwendungen verstehen sowie ein sicherheitsbewusstes Handeln im Umgang mit elektrischen Anlagen entwickeln
-- - Einblicke in den Strahlungshaushalt der Erde gewinnen und Grundlagen der konventionellen und alternativen Energiebereitstellung erarbeiten
-- - Einsichten in kernphysikalische Grundlagen (Aufbau und Stabilität der Kerne, ionisierende Strahlung, Energiequelle der Sonne, medizinische und technische Anwendungen) gewinnen und die Problematik des Umgangs mit Quellen ionisierender Strahlung verstehen
-- - Einblicke in die Struktur von Raum und Zeit (Entwicklungsprozesse von Weltsichten zur modernen Kosmologie, Gravitationsfeld, Grundgedanken der speziellen und allgemeinen Relativitätstheorie, Aufbau und Entwicklung des Universums) gewinnen
-- - Verständnis für Paradigmenwechsel an Beispielen aus der Quantenphysik oder des Problemkreises Ordnung und Chaos entwickeln und Bezüge zum aktuellen Stand der Wissenschaft/Forschung herstellen können
-- - Einblicke in die Bedeutung der Materialwissenschaften (Miniaturisierung, Erzielung definierter Eigenschaften durch kontrollierte Manipulation, Bionik) gewinnen und deren physikalische Grundlagen erkennen
-- - Verständnis für die schrittweise Verfeinerung des Teilchenkonzepts, ausgehend von antiken Vorstellungen bis zur Physik der Quarks und Leptonen, gewinnen und damit die Vorläufigkeit wissenschaftlicher Erkenntnisse verstehen
+- – die bisher entwickelten methodischen und fachlichen Kompetenzen vertiefen und darüber hinaus Einblicke in die Theorieentwicklung und das Weltbild der modernen Physik gewinnen
+- – verstärkt Querverbindungen mit anderen Bereichen knüpfen können
+- – den Einfluss der aktuellen Physik auf Gesellschaft und Arbeitswelt verstehen
+- – Licht als Überträger von Energie begreifen und über den Mechanismus der Absorption und Emission die Grundzüge der modernen Atomphysik (Spektren, Energieniveaus, Modell der Atomhülle, Heisenberg`sche Unschärferelation, Beugung und Interferenz von Quanten, statistische Deutung) verstehen
+- – mit Hilfe der Elektrodynamik Grundphänomene elektrischer und magnetischer Felder (Feldquellen, Induktionsprinzip, elektromagnetische Wellen, Licht, Polarisation, Beugung) erklären können und ihre Bedeutung in einfachen technischen Anwendungen verstehen sowie ein sicherheitsbewusstes Handeln im Umgang mit elektrischen Anlagen entwickeln
+- – Einblicke in den Strahlungshaushalt der Erde gewinnen und Grundlagen der konventionellen und alternativen Energiebereitstellung erarbeiten
+- – Einsichten in kernphysikalische Grundlagen (Aufbau und Stabilität der Kerne, ionisierende Strahlung, Energiequelle der Sonne, medizinische und technische Anwendungen) gewinnen und die Problematik des Umgangs mit Quellen ionisierender Strahlung verstehen
+- – Einblicke in die Struktur von Raum und Zeit (Entwicklungsprozesse von Weltsichten zur modernen Kosmologie, Gravitationsfeld, Grundgedanken der speziellen und allgemeinen Relativitätstheorie, Aufbau und Entwicklung des Universums) gewinnen
+- – Verständnis für Paradigmenwechsel an Beispielen aus der Quantenphysik oder des Problemkreises Ordnung und Chaos entwickeln und Bezüge zum aktuellen Stand der Wissenschaft/Forschung herstellen können
+- – Einblicke in die Bedeutung der Materialwissenschaften (Miniaturisierung, Erzielung definierter Eigenschaften durch kontrollierte Manipulation, Bionik) gewinnen und deren physikalische Grundlagen erkennen
+- – Verständnis für die schrittweise Verfeinerung des Teilchenkonzepts, ausgehend von antiken Vorstellungen bis zur Physik der Quarks und Leptonen, gewinnen und damit die Vorläufigkeit wissenschaftlicher Erkenntnisse verstehen
 **DARSTELLENDE GEOMETRIE**
 **Bildungs- und Lehraufgabe:**
 Die Bedeutung der Darstellenden Geometrie in der allgemein bildenden höheren Schule beruht auf folgenden wesentlichen Aspekten:
-- - die Grundsätze der Geometrie sind die Basis für zeitlose, unveränderliche und in vielen Gebieten anwendbare Denkstrukturen und haben daher den Charakter einer Schlüsselqualifikation
-- - die Geometrie als Mittel zur eindeutigen Beschreibung von Raumsituationen ist das adäquate Instrument zur Analyse und Lösung räumlicher Probleme
-- - das händische Konstruieren einerseits und die Verwendung zeitgemäßer 3D-CAD-Software andererseits fördern das Erkennen bzw. die Kenntnis der geometrischen Zusammenhänge
-- - das Arbeiten mit virtuellen Objekten erfordert ein hohes Maß an räumlichem Vorstellungsvermögen
+- – die Grundsätze der Geometrie sind die Basis für zeitlose, unveränderliche und in vielen Gebieten anwendbare Denkstrukturen und haben daher den Charakter einer Schlüsselqualifikation
+- – die Geometrie als Mittel zur eindeutigen Beschreibung von Raumsituationen ist das adäquate Instrument zur Analyse und Lösung räumlicher Probleme
+- – das händische Konstruieren einerseits und die Verwendung zeitgemäßer 3D-CAD-Software andererseits fördern das Erkennen bzw. die Kenntnis der geometrischen Zusammenhänge
+- – das Arbeiten mit virtuellen Objekten erfordert ein hohes Maß an räumlichem Vorstellungsvermögen
 Die Schülerinnen und Schüler sollen durch den Einsatz klassischer konstruktiver Methoden und zeitgemäßer CAD-Technologien befähigt werden, folgende Ziele zu erreichen:
-- - Weiterentwicklung der Raumvorstellung und des konstruktiven Raumdenkens
-- - Erfassen, Analysieren und sprachlich angemessenes Beschreiben geometrischer Formen und Strukturen
-- - Erkennen der zur Festlegung eines Objekts notwendigen geometrischen Parameter
-- - Modellierung abstrakter und angewandter Objekte aus der Umwelt der Schülerinnen und Schüler
-- - Lösen räumlicher Aufgaben unter Verwendung adäquater geometrischer Methoden und geeignete Dokumentation der Ergebnisse
-- - Förderung der algorithmischen Denkfähigkeit durch die Beschäftigung mit raumgeometrischen Problemen
-- - Anfertigen von geometrisch richtigen Handskizzen räumlicher Objekte
-- - Lesen und Herstellen von Rissen räumlicher Gebilde
-- - Befähigung zum sinnvollen Einsatz geeigneter 3D-CAD-Software
+- – Weiterentwicklung der Raumvorstellung und des konstruktiven Raumdenkens
+- – Erfassen, Analysieren und sprachlich angemessenes Beschreiben geometrischer Formen und Strukturen
+- – Erkennen der zur Festlegung eines Objekts notwendigen geometrischen Parameter
+- – Modellierung abstrakter und angewandter Objekte aus der Umwelt der Schülerinnen und Schüler
+- – Lösen räumlicher Aufgaben unter Verwendung adäquater geometrischer Methoden und geeignete Dokumentation der Ergebnisse
+- – Förderung der algorithmischen Denkfähigkeit durch die Beschäftigung mit raumgeometrischen Problemen
+- – Anfertigen von geometrisch richtigen Handskizzen räumlicher Objekte
+- – Lesen und Herstellen von Rissen räumlicher Gebilde
+- – Befähigung zum sinnvollen Einsatz geeigneter 3D-CAD-Software
 Die Schülerinnen und Schüler sollen in der Lage sein, Querverbindungen zur Mathematik, zur Informatik, zu den Naturwissenschaften, zur Technik und zur bildenden Kunst zu erkennen und geometrische Grundkenntnisse auf naturwissenschaftliche und technische Problemstellungen anzuwenden.
 Der Unterricht in Darstellender Geometrie bildet die Brücke zwischen den realen Objekten der Umwelt und den Modellen im virtuellen Raum. Der dazu notwendige Abstraktionsschritt fördert folgende Handlungskompetenzen:
-- - Sachkompetenz (Verstehen räumlicher Zusammenhänge; Lösen räumlicher Problemstellungen; Verwenden geometrischer Erkenntnisse als sprachunabhängiges Kommunikationsmittel usw.)
-- - Methodenkompetenz (Fähigkeit der Anwendung analytischer und konstruktiver Verfahren; Einsatz adäquater Methoden wie Freihandskizzen, Konstruktionszeichnungen und 3D-CAD-Software; Präsentation der Ergebnisse unter Verwendung geeigneter Medien usw.)
-- - Sozialkompetenz (Team-, Gruppen- und Partnerarbeit; Argumentieren und Begründen eigener Erkenntnisse usw.)
-- - Selbstkompetenz (Fähigkeit zum strukturierten Denken; Kreativität; Reflexionskompetenz usw.)
+- – Sachkompetenz (Verstehen räumlicher Zusammenhänge; Lösen räumlicher Problemstellungen; Verwenden geometrischer Erkenntnisse als sprachunabhängiges Kommunikationsmittel usw.)
+- – Methodenkompetenz (Fähigkeit der Anwendung analytischer und konstruktiver Verfahren; Einsatz adäquater Methoden wie Freihandskizzen, Konstruktionszeichnungen und 3D-CAD-Software; Präsentation der Ergebnisse unter Verwendung geeigneter Medien usw.)
+- – Sozialkompetenz (Team-, Gruppen- und Partnerarbeit; Argumentieren und Begründen eigener Erkenntnisse usw.)
+- – Selbstkompetenz (Fähigkeit zum strukturierten Denken; Kreativität; Reflexionskompetenz usw.)
 **Beitrag zu den Aufgabenbereichen der Schule:**
 Die bereits im Lehrplan der Unterstufe definierten Beiträge im Gegenstand Geometrisches Zeichnen sind altersadäquat weiter zu entwickeln und zu vertiefen.
 **Beiträge zu den Bildungsbereichen:**
@@ -3966,9 +3967,9 @@ Förderung räumlicher Orientierungsfähigkeit; Übungen zur kinetischen Raumvor
 **Didaktische Grundsätze:**
 Ausgehend von bekannten räumlichen Objekten aus der Vorstellungswelt der Schülerinnen und Schüler sind geometrische Grundbegriffe zu erarbeiten. Damit wird der Schritt von der unmittelbaren Objektbetrachtung zur selbstständigen Raumvorstellung erleichtert.
 Dreidimensionale Objekte sind hinsichtlich ihrer Formen, Strukturen und geometrischen Gesetzmäßigkeiten zu analysieren und durch die zur Festlegung notwendigen Parameter zu beschreiben. Dies bildet die Grundlage für die konstruktive Erfassung und die 3D-Modellierung von Raumobjekten.
-Das räumliche Vorstellungsvermögen wird vor allem geschult, wenn die Lösungsstrategien anhand der räumlichen Gegebenheiten - nach Möglichkeit am Originalobjekt oder an einem Modell - entwickelt werden. Durch die Beschäftigung mit raumgeometrischen Aufgaben ist die algorithmische Denk- und Problemlösefähigkeit zu fördern. Zur Stützung der Raumanschauung sind axonometrische Risse und Handskizzen zu verwenden.
+Das räumliche Vorstellungsvermögen wird vor allem geschult, wenn die Lösungsstrategien anhand der räumlichen Gegebenheiten – nach Möglichkeit am Originalobjekt oder an einem Modell – entwickelt werden. Durch die Beschäftigung mit raumgeometrischen Aufgaben ist die algorithmische Denk- und Problemlösefähigkeit zu fördern. Zur Stützung der Raumanschauung sind axonometrische Risse und Handskizzen zu verwenden.
 Freihandzeichnungen haben den gesamten Unterricht zu begleiten. Dabei ist auf das Einhalten der Proportionen und der geometrischen Abbildungsregeln zu achten. Das computerunterstützte Modellieren von Raumobjekten ist durch die Anfertigung geometrisch richtiger Handskizzen vorzubereiten.
-Bei Konstruktionen in den Hauptrissen ist ein dazu paralleles Arbeiten in einem axonometrischen Bild anzustreben. Das Erarbeiten der Grundprinzipien räumlicher Konstruktionen ist in einfachster Aufstellung durchzuführen - die Umsetzung in aufwändigen Projekten ist mit Unterstützung geeigneter 3D-CAD-Software durchzuführen.
+Bei Konstruktionen in den Hauptrissen ist ein dazu paralleles Arbeiten in einem axonometrischen Bild anzustreben. Das Erarbeiten der Grundprinzipien räumlicher Konstruktionen ist in einfachster Aufstellung durchzuführen – die Umsetzung in aufwändigen Projekten ist mit Unterstützung geeigneter 3D-CAD-Software durchzuführen.
 Bei der Lösung der Aufgaben und Beispiele ist auf eine ausgewogene Aufteilung klassisch-konstruktiver und computerunterstützter Methoden zu achten. Strukturiertes Dokumentieren der wesentlichen Arbeitsschritte unterstützt den Transfer von Informationen.
 Durch die Verwendung von teilweise vorgefertigten Arbeitsblättern ist das Lösen umfangreicherer Aufgaben auf die wesentlichen konstruktiven Schritte zu fokussieren.
 Aus den Naturwissenschaften und der Mathematik vertraute Begriffe sind auch im Unterricht der Darstellenden Geometrie zu verwenden. Mit Hilfe von Problemstellungen aus Technik, Architektur, Design und Kunst, die den Erfahrungen der Schülerinnen und Schüler entsprechen, ist geometrisches Wissen und Können zu entwickeln und zu festigen.
@@ -3976,35 +3977,35 @@ Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbe
 **Lehrstoff:**
 **7. und 8. Klasse:**
 **Die Schülerinnen und Schüler sollen Verständnis für Projektionen als Abbildungen entwickeln und Risse herstellen können**
-- - Verstehen von Koordinatensystemen (zB kartesische Welt- und Benutzerkoordinatensysteme)
-- - Erkennen von Projektionen als Abbildungen
-- - Erarbeiten der Eigenschaften von Parallel- und Zentralprojektion
-- - Herstellen von Hauptrissen (Grund-, Auf-, Kreuzriss) und axonometrischen Rissen sowie von Zentralrissen im Durchschnittverfahren
+- – Verstehen von Koordinatensystemen (zB kartesische Welt- und Benutzerkoordinatensysteme)
+- – Erkennen von Projektionen als Abbildungen
+- – Erarbeiten der Eigenschaften von Parallel- und Zentralprojektion
+- – Herstellen von Hauptrissen (Grund-, Auf-, Kreuzriss) und axonometrischen Rissen sowie von Zentralrissen im Durchschnittverfahren
 **Die Schülerinnen und Schüler sollen das Arbeiten mit 3D-CAD-Software lernen**
-- - Modellieren von Objekten aus Grundkörpern durch:
-- - Kongruenztransformationen
-- - Skalierung
-- - Boolesche Operationen (Vereinigung, Durchschnitt und Differenz)
-- - Erzeugen besonderer Polyeder (zB Platonische Polyeder)
+- – Modellieren von Objekten aus Grundkörpern durch:
+- – Kongruenztransformationen
+- – Skalierung
+- – Boolesche Operationen (Vereinigung, Durchschnitt und Differenz)
+- – Erzeugen besonderer Polyeder (zB Platonische Polyeder)
 **Die Schülerinnen und Schüler sollen grundlegende Konstruktionsprinzipien verstehen und mit deren Hilfe anwendungsorientierte Probleme der Raumgeometrie lösen können**
-- - Bearbeiten von Lageaufgaben in anschaulichen Parallelrissen und deren Anwendung (zB Durchdringungen ebenflächig begrenzter Objekte, Schatten bei Parallelbeleuchtung)
-- - Einsetzen von zugeordneten Normalrissen zum Messen von Strecken und Winkeln, sowie zum Lösen von Schnittaufgaben
-- - Herstellen von Normalrissen von Kreisen
-- - Konstruieren ebener Kugelschnitte
-- - Verwenden des Seitenrisses als Konstruktionshilfe
+- – Bearbeiten von Lageaufgaben in anschaulichen Parallelrissen und deren Anwendung (zB Durchdringungen ebenflächig begrenzter Objekte, Schatten bei Parallelbeleuchtung)
+- – Einsetzen von zugeordneten Normalrissen zum Messen von Strecken und Winkeln, sowie zum Lösen von Schnittaufgaben
+- – Herstellen von Normalrissen von Kreisen
+- – Konstruieren ebener Kugelschnitte
+- – Verwenden des Seitenrisses als Konstruktionshilfe
 **Die Schülerinnen und Schüler sollen grundlegende Eigenschaften von Kurven erfassen**
-- - Arbeiten mit Parameterdarstellungen von Kurven (zB Kreis, Ellipse, Schraublinie)
-- - Erarbeiten des Tangentenbegriffes
-- - Erzeugen von Freiformkurven (zB Bézierkurven) und Kennenlernen von deren Eigenschaften
+- – Arbeiten mit Parameterdarstellungen von Kurven (zB Kreis, Ellipse, Schraublinie)
+- – Erarbeiten des Tangentenbegriffes
+- – Erzeugen von Freiformkurven (zB Bézierkurven) und Kennenlernen von deren Eigenschaften
 **Die Schülerinnen und Schüler sollen das Bearbeiten von Flächen mit Hilfe geeigneter Methoden erlernen**
-- - Unterscheiden von Flächen- und Volumsmodellen (Solids)
-- - Erfassen der Begriffe Tangentialebene, Flächennormale und Umriss
-- - punkt- und tangentenweises Ermitteln der Schnittkurven von Flächen
+- – Unterscheiden von Flächen- und Volumsmodellen (Solids)
+- – Erfassen der Begriffe Tangentialebene, Flächennormale und Umriss
+- – punkt- und tangentenweises Ermitteln der Schnittkurven von Flächen
 **Die Schülerinnen und Schüler sollen mit 3D-CAD-Software fortgeschritten modellieren und konstruieren können**
-- - Generieren von Flächen- und Volumsmodellen durch Rotation und Extrusion (zB Drehflächen, allgemeine Pyramiden-, Prismen-, Zylinder- und Kegelflächen sowie die zugehörigen Solids)
-- - Analysieren und Erzeugen von Schieb- und Regelflächen anhand ausgewählter Beispiele
-- - Kennenlernen der Grundbegriffe und Eigenschaften von Freiformflächen
-- - Lösen raumgeometrischer Problemstellungen anhand von Beispielen aus Technik, Architektur, Design, Kunst usw.
+- – Generieren von Flächen- und Volumsmodellen durch Rotation und Extrusion (zB Drehflächen, allgemeine Pyramiden-, Prismen-, Zylinder- und Kegelflächen sowie die zugehörigen Solids)
+- – Analysieren und Erzeugen von Schieb- und Regelflächen anhand ausgewählter Beispiele
+- – Kennenlernen der Grundbegriffe und Eigenschaften von Freiformflächen
+- – Lösen raumgeometrischer Problemstellungen anhand von Beispielen aus Technik, Architektur, Design, Kunst usw.
 **HAUSHALTSÖKONOMIE und ERNÄHRUNG**
 **Bildungs- und Lehraufgabe:**
 Haushaltsökonomie und Ernährung versteht sich als multidisziplinärer Unterrichtsgegenstand, deshalb bieten sich fächerübergreifende Aufgabenstellungen zur Förderung der Vernetzungskompetenz an. Die erfassten Themenbereiche sollen Eigenerfahrung mit Alltagsbezug und Gesellschaftsrelevanz verknüpfen. Welt- und Kulturverständnis stellt ein vorrangiges Ziel dar.
@@ -4021,7 +4022,7 @@ Haushaltsökonomie und Ernährung soll Schülerinnen und Schüler zu reflektiert
 Natur und Technik:
 Die Verantwortlichkeit des Menschen für seine Lebensumwelten und Möglichkeiten diese aktiv zu gestalten findet in vielerlei Inhalten eine Entsprechung: Erkennen von Zusammenhängen zwischen Ökonomie und Ökologie; Reflexion und Bewertung von eigenem umweltrelevanten Handeln; Einsatz innovativer Haushaltstechnik; multimediale Dokumentationen und Präsentationen mit besonderer Berücksichtigung von Informationstechnologien
 Gesundheit und Bewegung:
-Der gesundheitsbezogene Bereich ist in Haushaltsökonomie und Ernährung als wichtiger Schwerpunkt evident. Gesundheitsverhalten und - im Sinne einer selbstverantwortlichen Gestaltung - Gesundheitskompetenz stehen im Mittelpunkt: Erhaltung von Gesundheit und Leistungsfähigkeit; Ernährung bei besonderen Anforderungen; praktische Anwendung von ernährungsphysiologischen Erkenntnissen; Einsichten in die Bereiche Hygiene und Mikrobiologie; Unfallverhütung und Erste Hilfe; Reflexion von Arbeitsabläufen und ergonomische Gestaltung von Arbeitsplatz, Wohnbereich und Lebensumgebung; Bedeutung des Wohnens für Gesundheit und Leistungsfähigkeit
+Der gesundheitsbezogene Bereich ist in Haushaltsökonomie und Ernährung als wichtiger Schwerpunkt evident. Gesundheitsverhalten und – im Sinne einer selbstverantwortlichen Gestaltung – Gesundheitskompetenz stehen im Mittelpunkt: Erhaltung von Gesundheit und Leistungsfähigkeit; Ernährung bei besonderen Anforderungen; praktische Anwendung von ernährungsphysiologischen Erkenntnissen; Einsichten in die Bereiche Hygiene und Mikrobiologie; Unfallverhütung und Erste Hilfe; Reflexion von Arbeitsabläufen und ergonomische Gestaltung von Arbeitsplatz, Wohnbereich und Lebensumgebung; Bedeutung des Wohnens für Gesundheit und Leistungsfähigkeit
 Kreativität und Gestaltung:
 Die kreativ-gestaltenden Möglichkeiten in Haushaltsökonomie und Ernährung fördern Selbstverwirklichung und soziale Verantwortung und wirken individuell bereichernd und gemeinschaftsstiftend. Schöpferische Bereiche sind insbesondere: Wohn- und Arbeitsraumgestaltung; Menügestaltung, Nahrungszubereitung, Esskultur; sensorische Experimente; ästhetische und kulinarische Produktgestaltung und Vermarktungskonzepte; Förderung kreativer Problemlösungsstrategien
 **Didaktische Grundsätze:**
@@ -4032,31 +4033,31 @@ Vielfältiger Medieneinsatz hat die Kommunikationsfähigkeit, den Aktualitätsbe
 **Lehrstoff:**
 **5. Klasse:**
 Die Schülerinnen und Schüler sollen:
-- - den privaten Haushalt als reproduktives soziales System bzw. als sozio-ökonomische Einheit begreifen
-- - die volkswirtschaftliche, kulturelle und gesellschaftliche Bedeutung des Haushaltes (generative Funktion, Regenerationsfunktion, Sozialisationsfunktion, ökonomische bzw. ökologische Funktion) verstehen
-- - Einblick ins Haushaltsmanagement gewinnen
-- - die Zusammenhänge zwischen Ökonomie und Ökologie erkennen und die Auswirkungen umweltrelevanter Handlungen verstehen
-- - Kenntnisse über Schad- und Abfallstoffe und deren Quellen und Gefahren erwerben, um als Staats- und Weltbürgerinnen und -bürger umweltbewusst und nachhaltig zu handeln
-- - grundlegende Informationen über Unfallverhütung und Erste Hilfe erwerben
-- - die Bedeutung von organisatorischen und ergonomischen sowie hygienischen und gesundheitlichen Aspekten von Arbeitsabläufen erkennen
-- - anhand von Fallbeispielen wesentliche Aspekte des Konsumentenrechts erarbeiten, um als mündige Konsumentinnen und Konsumenten handeln zu können
-- - die Bedeutung von Einkaufsplanung mit Berücksichtigung von Werbung, Marketing, Produkt- und Lebensmittelkennzeichnung sowie das Preis-Leistungsverhältnis erfassen
-- - den Zusammenhang zwischen Ernährung und Gesundheit laut World Health Organisation (WHO) verstehen, Regeln für die Ernährung von Jugendlichen erarbeiten und ihr eigenes Ernährungsverhalten reflektieren
-- - die Vielschichtigkeit der von Tradition, Kultur und Religion geprägten Essgewohnheiten kennen lernen
+- – den privaten Haushalt als reproduktives soziales System bzw. als sozio-ökonomische Einheit begreifen
+- – die volkswirtschaftliche, kulturelle und gesellschaftliche Bedeutung des Haushaltes (generative Funktion, Regenerationsfunktion, Sozialisationsfunktion, ökonomische bzw. ökologische Funktion) verstehen
+- – Einblick ins Haushaltsmanagement gewinnen
+- – die Zusammenhänge zwischen Ökonomie und Ökologie erkennen und die Auswirkungen umweltrelevanter Handlungen verstehen
+- – Kenntnisse über Schad- und Abfallstoffe und deren Quellen und Gefahren erwerben, um als Staats- und Weltbürgerinnen und -bürger umweltbewusst und nachhaltig zu handeln
+- – grundlegende Informationen über Unfallverhütung und Erste Hilfe erwerben
+- – die Bedeutung von organisatorischen und ergonomischen sowie hygienischen und gesundheitlichen Aspekten von Arbeitsabläufen erkennen
+- – anhand von Fallbeispielen wesentliche Aspekte des Konsumentenrechts erarbeiten, um als mündige Konsumentinnen und Konsumenten handeln zu können
+- – die Bedeutung von Einkaufsplanung mit Berücksichtigung von Werbung, Marketing, Produkt- und Lebensmittelkennzeichnung sowie das Preis-Leistungsverhältnis erfassen
+- – den Zusammenhang zwischen Ernährung und Gesundheit laut World Health Organisation (WHO) verstehen, Regeln für die Ernährung von Jugendlichen erarbeiten und ihr eigenes Ernährungsverhalten reflektieren
+- – die Vielschichtigkeit der von Tradition, Kultur und Religion geprägten Essgewohnheiten kennen lernen
 **6. Klasse:**
 Die Schülerinnen und Schüler sollen:
-- - anhand von praktischen Beispielen ihre sensorische Wahrnehmung differenzieren und ausbauen
-- - im Sinne der Prävention Kenntnisse über die Bestandteile der Nahrung sowie über Aufbau, Produktion, Verarbeitung und Wertigkeit (inklusive Lebensmittelqualität und rechtliche Grundlagen) von ausgewählten Lebensmitteln erwerben
-- - aktuelle wissenschaftliche Erkenntnissen kennen lernen
-- - Einsicht in grundlegende Stoffwechselvorgänge gewinnen
-- - über altersadäquate und zielgruppenorientierte Ernährung Bescheid wissen
-- - über die Formen und Folgen der Fehlernährung informiert sein
-- - alternative Ernährungsformen unterscheiden und diese beurteilen können
-- - in die Dynamik von Essstörungen (Anorexia nervosa, Bulimia nervosa, Adipositas) Einsicht gewinnen
-- - Verständnis erlangen für die Welternährungssituation
-- - Wasser als ein knappes Gut begreifen
-  - - die Bedeutung der Außer-Haus-Verpflegung erkennen und entsprechende Kriterien für Auswahl und Ergänzung von Mahlzeiten anwenden
-  - - die soziale, ökologische, rechtliche, wirtschaftliche und psychologische Bedeutung des Wohnens für Gesundheit und Leistungsfähigkeit erkennen
+- – anhand von praktischen Beispielen ihre sensorische Wahrnehmung differenzieren und ausbauen
+- – im Sinne der Prävention Kenntnisse über die Bestandteile der Nahrung sowie über Aufbau, Produktion, Verarbeitung und Wertigkeit (inklusive Lebensmittelqualität und rechtliche Grundlagen) von ausgewählten Lebensmitteln erwerben
+- – aktuelle wissenschaftliche Erkenntnissen kennen lernen
+- – Einsicht in grundlegende Stoffwechselvorgänge gewinnen
+- – über altersadäquate und zielgruppenorientierte Ernährung Bescheid wissen
+- – über die Formen und Folgen der Fehlernährung informiert sein
+- – alternative Ernährungsformen unterscheiden und diese beurteilen können
+- – in die Dynamik von Essstörungen (Anorexia nervosa, Bulimia nervosa, Adipositas) Einsicht gewinnen
+- – Verständnis erlangen für die Welternährungssituation
+- – Wasser als ein knappes Gut begreifen
+  - – die Bedeutung der Außer-Haus-Verpflegung erkennen und entsprechende Kriterien für Auswahl und Ergänzung von Mahlzeiten anwenden
+  - – die soziale, ökologische, rechtliche, wirtschaftliche und psychologische Bedeutung des Wohnens für Gesundheit und Leistungsfähigkeit erkennen
 **PSYCHOLOGIE und PHILOSOPHIE**
 **am Wirtschaftskundlichen Realgymnasium: PSYCHOLOGIE und PHILOSOPHIE (einschließlich Praktikum)**
 **Bildungs- und Lehraufgabe:**
@@ -4064,11 +4065,11 @@ Der Unterricht in Psychologie und Philosophie soll eine fundierte Auseinanderset
 Im Psychologieunterricht sollen die Schülerinnen und Schüler Einblick in das Erleben und Verhalten des Menschen gewinnen sowie Impulse zur Selbstreflexion und zu einem besseren Verständnis des Mitmenschen erhalten. Die Schülerinnen und Schüler sollen therapeutische Hilfen und Einrichtungen kennen lernen, es ist aber nicht Aufgabe des Psychologieunterrichts, therapeutische Hilfestellungen zu geben.
 Der Philosophieunterricht soll den Schülerinnen und Schülern in exemplarischer Form Einblick in die wesentlichen Strömungen der abendländischen Philosophie geben. Die Auseinandersetzung mit der Wirklichkeit und ihrer Erkenntnis, der Wahrheitsfrage, den Werten, mit der Sinnfrage sowie der Legitimation von gesellschaftlichen Ordnungen soll die Schülerinnen und Schüler auffordern, sich auf das Philosophieren als Prozess einzulassen.
 Die Schülerinnen und Schüler sollen
-- - in ihrer Entwicklung zu selbstständigen, dialog- und konfliktfähigen Menschen begleitet und gefördert werden
-- - die Notwendigkeit von Kooperation, sozialer Sensibilität und Verantwortung als Grundlage für die Demokratie erkennen und danach handeln
-- - durch argumentative Erörterung vergangener und gegenwärtiger Erklärungsmodelle zu Einsichten in Möglichkeiten und Grenzen des Denkens und Handelns gelangen
-- - aus der Vielfalt von Inhalten relevante Informationen durch Kenntnisse und begriffliche Differenzierungsfähigkeit selektieren lernen
-- - zum wissenschaftlichen Arbeiten angeleitet und zu einer reflektierten Auseinandersetzung mit den vielfältigen wissenschaftlichen und pseudowissenschaftlichen Theorien und Spekulationen angeregt werden
+- – in ihrer Entwicklung zu selbstständigen, dialog- und konfliktfähigen Menschen begleitet und gefördert werden
+- – die Notwendigkeit von Kooperation, sozialer Sensibilität und Verantwortung als Grundlage für die Demokratie erkennen und danach handeln
+- – durch argumentative Erörterung vergangener und gegenwärtiger Erklärungsmodelle zu Einsichten in Möglichkeiten und Grenzen des Denkens und Handelns gelangen
+- – aus der Vielfalt von Inhalten relevante Informationen durch Kenntnisse und begriffliche Differenzierungsfähigkeit selektieren lernen
+- – zum wissenschaftlichen Arbeiten angeleitet und zu einer reflektierten Auseinandersetzung mit den vielfältigen wissenschaftlichen und pseudowissenschaftlichen Theorien und Spekulationen angeregt werden
 **Beiträge zu den Bildungsbereichen:**
 Sprache und Kommunikation:
 Alle Teilbereiche der Psychologie und Philosophie tragen dazu bei, sprachliche und kommunikative Prozesse zu fördern: persönliche und soziale Prozesse benennen; Emotionen und Motivationen differenziert ausdrücken; Gesprächsformen üben, Gesprächsfähigkeit vertiefen und konstruktives Feedback geben; Bedeutung nonverbaler Kommunikation erfassen und verstehen; begriffliche Genauigkeit anwenden und argumentative Begründungen erarbeiten; Grenzen des Aussagbaren und Beschreibbaren erkennen; verständiges Lesen durch Textarbeit fördern und Texte vergangener Epochen mit gegenwärtigen Vorstellungen vergleichen
@@ -4086,7 +4087,7 @@ Elemente der Entwicklungspsychologie und Pädagogik sind in die angeführten The
 Die Wahl der Anordnung, Akzentuierung und Methode sowie des Standpunktes und der Forschungsrichtung ist freigestellt. Eine Vielfalt von Methoden, Standpunkten und Forschungsrichtungen ist anzustreben. Bei der Bearbeitung der Themen ist auf eine altersgemäße Darstellung und die Relevanz für die Lebenssituation der Schülerinnen und Schüler zu achten. Dabei ist an persönliche Erfahrungen und an die Vorkenntnisse aus anderen Unterrichtsgegenständen anzuknüpfen. Der Beitrag österreichischer Forscherinnen und Forscher zur Psychologie und Philosophie ist in den Unterricht einzubeziehen. Generell ist auf ein ausgewogenes Verhältnis von Faktenwissen, Verständnis und eigenständiger Problembearbeitung zu achten.
 Lehrerinnen und Lehrer haben zur Förderung einer toleranten Grundhaltung auch im Sinne eines interkulturellen Verständnisses beizutragen. Dazu gehören das Entwickeln persönlicher Einstellungen, Urteilsvermögen, Kritikfähigkeit, Zivilcourage, respektvoller Umgang mit anders Denkenden und die Bereitschaft zu verantwortungsvollem Handeln.
 Bei der Organisation des Lernprozesses ist auf eine Vielfalt der Methoden zu achten. Grundsätzlich sind Schülerinnen und Schüler in ihrer Selbsttätigkeit und Eigenverantwortung durch offene, selbst organisierte Lernformen unter Einbeziehung verschiedener Medien und Informationstechnologien zu stärken. Geeignete Umsetzungsmöglichkeiten sind beispielsweise selbstständiges Strukturieren von Arbeitsphasen, Recherche, Planung und Durchführung von Experimenten sowie Interviews und deren Auswertung. Dies soll zur Erweiterung in Kompetenzen wie Teamarbeit und Präsentationstechnik beitragen. Weiters ist die umfassende Kommunikationsfähigkeit der Schülerinnen und Schüler durch das sokratische Gespräch, das Üben des logisch richtigen Argumentierens und das Training des aktiven Zuhörens zu fördern. Die Schülerinnen und Schüler sind zur selbstständigen exemplarischen Lektüre von Originaltexten zu ermutigen. Zur Festigung von Lernprozessen eignen sich das Verfassen von Exzerpten und Protokollen, das Führen eines psychologischen oder philosophischen Tagebuchs und Reflexionsphasen mit Rückmeldungen zur Gruppensituation.
-Zur Förderung des kreativen Potentials sind - im Sinne der Methodenvielfalt - Rollenspiele, Fantasiereisen, Gedankenexperimente, Zeichnungen und andere künstlerische Darstellungen, meditative Betrachtungen von Kunstwerken, Arbeiten mit audio-visuellen Impulsen und den Informationstechnologien einzusetzen.
+Zur Förderung des kreativen Potentials sind – im Sinne der Methodenvielfalt – Rollenspiele, Fantasiereisen, Gedankenexperimente, Zeichnungen und andere künstlerische Darstellungen, meditative Betrachtungen von Kunstwerken, Arbeiten mit audio-visuellen Impulsen und den Informationstechnologien einzusetzen.
 Je nach Möglichkeit ist ein Bezug zur Lebenswelt durch Einladen von Fachleuten, durch Besuche außerschulischer Institutionen usw. herzustellen. Dabei sind psychologische und philosophische Fragestellungen im Kontext zu anderen Wissenschaften und Lebensbereichen zu erörtern.
 **Ergänzung für das Wirtschaftskundliche Realgymnasium**
 Die Schülerinnen und Schüler haben sich im Psychologieunterricht des Wirtschaftskundlichen Realgymnasiums besonders mit entwicklungspsychologischen, pädagogischen, sozial- und betriebspsychologischen Themen auseinander zu setzen. Der Lehrstoff der 7. Klasse ist auf die 6. und 7. Klasse aufzuteilen. Den Schülerinnen und Schülern sind im Unterricht Orientierungshilfen zur Lebensgestaltung und Berufswahl zu geben. Der Bezug zur Lebenswirklichkeit ist durch ein Praktikum herzustellen, wobei dieses in Abweichung von der Stundentafel in geblockter Form geführt werden kann und den Gegebenheiten des jeweiligen Schulstandortes anzupassen ist.
@@ -4095,50 +4096,50 @@ Die Schülerinnen und Schüler haben sich im Psychologieunterricht des Wirtschaf
 **Psychologie**
 Die folgenden Lernziele machen den Schülerinnen und Schülern die Bedeutung der Psychologie in Gesellschaft, Wissenschaft und Wirtschaft bewusst:
 Aspekte der wissenschaftlichen Psychologie kennen lernen
-- - Forschungsmethoden und Teilbereiche
-- - Richtungen und Anwendungsgebiete der Psychologie
+- – Forschungsmethoden und Teilbereiche
+- – Richtungen und Anwendungsgebiete der Psychologie
 Psychologische Phänomene der Wahrnehmung erfassen
-- - Aspekte der Sinneswahrnehmung, der räumlichen und zeitlichen Wahrnehmung
-- - subjektive Wahrnehmungswelten und ihre Einflüsse auf das Zusammenleben
-- - Wahrnehmungsbeeinflussung und Wahrnehmungsveränderung durch Medien
+- – Aspekte der Sinneswahrnehmung, der räumlichen und zeitlichen Wahrnehmung
+- – subjektive Wahrnehmungswelten und ihre Einflüsse auf das Zusammenleben
+- – Wahrnehmungsbeeinflussung und Wahrnehmungsveränderung durch Medien
 Kognitive Prozesse reflektieren
-- - Gedächtnismodelle und Lernstrategien, lerntheoretische Anwendungen
-- - Intelligenz, Kreativität und Problemlösungsstrategien
-- - Sprache und Denken
+- – Gedächtnismodelle und Lernstrategien, lerntheoretische Anwendungen
+- – Intelligenz, Kreativität und Problemlösungsstrategien
+- – Sprache und Denken
 Soziale Phänomene und Kommunikationsstrukturen erfassen
-- - soziale Strukturen und gruppendynamische Prozesse
-- - Entstehung von Meinungen und Einstellungen, Manipulationsmechanismen
-- - Berücksichtigung kommunikativer Verhaltensweisen in Hinblick auf die Berufswelt
+- – soziale Strukturen und gruppendynamische Prozesse
+- – Entstehung von Meinungen und Einstellungen, Manipulationsmechanismen
+- – Berücksichtigung kommunikativer Verhaltensweisen in Hinblick auf die Berufswelt
 Motive menschlichen Handelns erörtern
-- - Konfliktbewältigung, Umgang mit Frustration
-- - Entstehung und Formen von Aggression und Gewalt
-- - seelische Gesundheit und deren Beeinträchtigung
+- – Konfliktbewältigung, Umgang mit Frustration
+- – Entstehung und Formen von Aggression und Gewalt
+- – seelische Gesundheit und deren Beeinträchtigung
 Einblick in Persönlichkeitsmodelle gewinnen
-- - tiefenpsychologische Ansätze und ihre Entwicklung
-- - Aspekte der Persönlichkeitsdiagnostik
+- – tiefenpsychologische Ansätze und ihre Entwicklung
+- – Aspekte der Persönlichkeitsdiagnostik
 **Ergänzung für das Wirtschaftskundliche Realgymnasium:**
 Fragen der Entwicklung und Erziehung erörtern
-- - typische Phänomene der psychischen Entwicklung
-- - kognitive und moralische Entwicklung
-- - Sozialisation und Erziehung
+- – typische Phänomene der psychischen Entwicklung
+- – kognitive und moralische Entwicklung
+- – Sozialisation und Erziehung
 **8. Klasse:**
 **Philosophie**
 Philosophische Fragestellungen kennen lernen und beschreiben
-- - Zugänge zum Philosophieren
-- - Verhältnis von Philosophie und Wissenschaft
-- - Ideologie und Ideologiekritik
-- - Grundlagen des philosophischen Argumentierens und Definierens
+- – Zugänge zum Philosophieren
+- – Verhältnis von Philosophie und Wissenschaft
+- – Ideologie und Ideologiekritik
+- – Grundlagen des philosophischen Argumentierens und Definierens
 Die Problematik von Wirklichkeit und ihrer Erkenntnis nachvollziehen und analysieren
-- - Zugänge zur Wirklichkeit und ihre Interpretationsmöglichkeiten
-- - Wahrheitsfrage
+- – Zugänge zur Wirklichkeit und ihre Interpretationsmöglichkeiten
+- – Wahrheitsfrage
 Sich mit dem Wesen der Menschen auseinander setzen
-- - Frage nach Sinn und Ziel menschlicher Existenz
-- - Menschenbilder
+- – Frage nach Sinn und Ziel menschlicher Existenz
+- – Menschenbilder
 Ethische Grundpositionen kennen lernen und ethische Fragestellungen analysieren
-- - Grundfragen der Ethik
-- - Problem des Wertbegriffs und der Begründung von Normen
-- - Freiheit und Verantwortung
-- - aktuelle Anwendungsbereiche der Ethik
+- – Grundfragen der Ethik
+- – Problem des Wertbegriffs und der Begründung von Normen
+- – Freiheit und Verantwortung
+- – aktuelle Anwendungsbereiche der Ethik
 **INFORMATIK**
 **Bildungs- und Lehraufgabe:**
 Informatische Bildung ist das Ergebnis von Lernprozessen, in denen Grundlagen, Methoden, Anwendungen und Arbeitsweisen erschlossen und die gesellschaftliche Dimension von Informations- und Kommunikationstechnologien verdeutlicht werden.
@@ -4168,14 +4169,14 @@ Die Gestaltung eines angenehmen und erfolgreichen Lernklimas beruht auf Vertraue
 **Lehrstoff:**
 **5. Klasse:**
 Die Schülerinnen und Schüler sollen:
-- - Informationsmanagement und Lernorganisation für die eigene Lernarbeit und Weiterbildung mit geeigneter Software in der Praxis umsetzen und dabei vorhandene Informationsquellen erschließen und unterschiedliche Informationsdarstellungen ausgehend von den Vorkenntnissen anwenden
-- - Inhalte systematisieren und strukturieren sowie Arbeitsergebnisse zusammenstellen und multimedial präsentieren können
-- - ein vernetztes Informationssystem für die individuelle Arbeit aufbauen und nutzen können
-- - den sicheren Umgang mit Standardsoftware zur schriftlichen Korrespondenz, zur Dokumentation, zur Publikation von Arbeiten, zur multimedialen Präsentation sowie zur Kommunikation erreichen
-- - Kalkulationsmodelle erstellen und die Ergebnisse bewerten und interpretieren können; eine einfache Datenbank benutzen können
-- - Einblicke in wesentliche Begriffe und Methoden der Informatik, ihre typischen Denk- und Arbeitsweisen, ihre historische Entwicklung sowie ihre technischen und theoretischen Grundlagen gewinnen und Grundprinzipien von Automaten, Algorithmen und Programmen kennen lernen
-- - wesentliche Maßnahmen und rechtliche Grundlagen im Zusammenhang mit Datensicherheit, Datenschutz und Urheberrecht kennen lernen sowie die Auswirkungen des Technikeinsatzes auf die Einzelnen und die Gesellschaft nachvollziehen
-- - Einsatzmöglichkeiten der Informatik in verschiedenen Berufsfeldern kennen lernen und somit in ihrer Berufsorientierung Unterstützung finden
+- – Informationsmanagement und Lernorganisation für die eigene Lernarbeit und Weiterbildung mit geeigneter Software in der Praxis umsetzen und dabei vorhandene Informationsquellen erschließen und unterschiedliche Informationsdarstellungen ausgehend von den Vorkenntnissen anwenden
+- – Inhalte systematisieren und strukturieren sowie Arbeitsergebnisse zusammenstellen und multimedial präsentieren können
+- – ein vernetztes Informationssystem für die individuelle Arbeit aufbauen und nutzen können
+- – den sicheren Umgang mit Standardsoftware zur schriftlichen Korrespondenz, zur Dokumentation, zur Publikation von Arbeiten, zur multimedialen Präsentation sowie zur Kommunikation erreichen
+- – Kalkulationsmodelle erstellen und die Ergebnisse bewerten und interpretieren können; eine einfache Datenbank benutzen können
+- – Einblicke in wesentliche Begriffe und Methoden der Informatik, ihre typischen Denk- und Arbeitsweisen, ihre historische Entwicklung sowie ihre technischen und theoretischen Grundlagen gewinnen und Grundprinzipien von Automaten, Algorithmen und Programmen kennen lernen
+- – wesentliche Maßnahmen und rechtliche Grundlagen im Zusammenhang mit Datensicherheit, Datenschutz und Urheberrecht kennen lernen sowie die Auswirkungen des Technikeinsatzes auf die Einzelnen und die Gesellschaft nachvollziehen
+- – Einsatzmöglichkeiten der Informatik in verschiedenen Berufsfeldern kennen lernen und somit in ihrer Berufsorientierung Unterstützung finden
 **MUSIKERZIEHUNG**
 **Bildungs- und Lehraufgabe:**
 Musik ist ein wesentlicher Bestandteil menschlicher Existenz und Teil der kulturellen Allgemeinbildung. Musikalische Bildung ist in der Wechselwirkung von Musikpraxis, Musikkunde und Musikrezeption begründet.
@@ -4204,85 +4205,85 @@ Musikpraxis: Regelmäßiges musikalisches Basistraining ist Voraussetzung für d
 Musikkunde: Die Zugänge zu musikkundlichem Wissen sollen von Klangerlebnissen, Kompositionen und Interpretationen sowie von Lebensbildern von Komponistinnen und Komponisten und Interpretinnen und Interpreten ausgehen. Darüber hinaus ist die Musikkunde in die allgemeinen historischen, kulturellen und philosophischen Entwicklungen der jeweiligen Zeit einzubinden. Der Transfer vom Tun zum Wissen hat in musikpraktischer, multimedialer, fächerübergreifender Form sowie über Aktionen zu erfolgen.
 Musikrezeption: Bewusstes Hören bildet die Grundlage für ein ganzheitliches Erfassen von Musik. Dabei ist das unmittelbare Erlebnis von Musikaufführungen wesentlich. Die Begegnung mit Künstlerinnen und Künstlern im schulischen und regionalen Umfeld ist daher anzustreben. Ausgehend von einer kritischen Auseinandersetzung mit Vertrautem soll Lust und Neugierde auf Neues und Unbekanntes geweckt werden. Das sinnliche Erleben von Musik als lebensbegleitendes Element ist den Schülerinnen und Schülern zu ermöglichen. Basierend auf einem weit gefassten Musikrepertoire in Verbindung mit einem fundierten musikkundlichen Wissen ist die Fähigkeit zu intellektuell-argumentativer Auseinandersetzung mit Musik anzustreben.
 Die drei Lehrplanbereiche sind immer im Zusammenhang zu sehen und sind, dem jeweiligen Lernziel entsprechend, zu vernetzen. Dabei sind fächerverbindende, interdisziplinäre und interkulturelle Aspekte zu berücksichtigen. Schulische und außerschulische Projekte und Veranstaltungen sollen die Schülerinnen und Schüler zu künstlerischer Tätigkeit anregen, Gemeinschaftserlebnisse fördern und über den schulischen Rahmen hinaus öffentlichkeitswirksam sein. Besonderes Augenmerk ist dabei auf die Zusammenarbeit mit regionalen Kulturinstitutionen zu legen. Die Begegnung mit Ausdrucksformen anderer Kulturen soll zu Respekt und kritischem Verständnis führen.
-Die Zugänge zur Musik sollen entsprechend dem geistigen und körperlichen Entwicklungsstand der Schülerinnen und Schüler auditiv, visuell, kinästhetisch und emotional vermittelt werden. Dabei sind durch gezielte Kombination unterschiedlicher Lernzugänge die einzelnen Lernebenen Kennen lernen - Erfahren und Erleben - Erlernen, Erarbeiten und Üben - Wissen und Anwenden zielorientiert einzusetzen. Dem Lernziel entsprechende Unterrichtsformen sind anzuwenden.
+Die Zugänge zur Musik sollen entsprechend dem geistigen und körperlichen Entwicklungsstand der Schülerinnen und Schüler auditiv, visuell, kinästhetisch und emotional vermittelt werden. Dabei sind durch gezielte Kombination unterschiedlicher Lernzugänge die einzelnen Lernebenen Kennen lernen – Erfahren und Erleben – Erlernen, Erarbeiten und Üben – Wissen und Anwenden zielorientiert einzusetzen. Dem Lernziel entsprechende Unterrichtsformen sind anzuwenden.
 In allen drei Lehrplanbereichen sind neue Technologien adäquat einzusetzen und zur Unterstützung individueller Lernprozesse zu nutzen. Unterschiedliche Interaktionsmöglichkeiten sind durch die multimediale Aufbereitung und Rezeption von Musik sowie den Einsatz von Medien beim aktiven Musizieren zu ermöglichen.
 Die Musikpraxis ist Grundlage für Musikkunde und Musikrezeption. Singen und Sprechen nehmen eine zentrale Funktion ein. Dabei ist in Fortsetzung der Unterstufe in der 9. und 10. Schulstufe das handlungsorientierte Arbeiten in den Vordergrund zu stellen. Im Sinne einer wissenschaftsorientierten Vorbereitung mit höherem Abstraktionsgrad sind in der 11. und 12. Schulstufe Musikkunde und Musikrezeption zunehmend zu verstärken. Die Qualität der Musikpraxis bleibt weiterhin eine verbindliche Grundlage. Dies ist über ein regelmäßiges Basistraining musikalischer Fertigkeiten sicher zu stellen. Ein reifes und kritisches Musikverständnis der Schülerinnen und Schüler ist über Erfahrungen mit künstlerischen Prozessen anzustreben.
 **Lehrstoff:**
 **Musikpraxis**
 Singen und vokales Gestalten, instrumentales Musizieren, Improvisation, rhythmisches Gestalten, Bewegung und Körperausdruck, aktives Hören, Erwerb eines vielfältigen Musikrepertoires
 **5. und 6. Klasse:**
-- - grundlegende rhythmische, melodische und harmonische Übungen mit Stimme, Körper und Instrument
-- - Einsing- und Stimmbildungsübungen; Erweitern und Differenzieren des Tonumfangs
-- - Verknüpfen von Sprache, Rhythmus, Klang und Bewegung
-- - Singen und Musizieren in unterschiedlichen Tonsystemen
-- - Üben der Funktionsharmonik
-- - Einsetzen von Instrumenten und musikspezifischer Software sowie mikrofonales Singen
-- - Kennenlernen und Anwenden von Grundlagen der Musikproduktion
-- - Erkennen, Nachvollziehen und Gestalten musikalischer Elemente und Kleinformen
-- - Gestalten freier und programmatischer Improvisationen, Umsetzen von Musik in Tanz und Bewegungsgestaltungen
-- - Erarbeiten von Liedern und Musikstücken aus unterschiedlichen Ländern, Stilen und Epochen
+- – grundlegende rhythmische, melodische und harmonische Übungen mit Stimme, Körper und Instrument
+- – Einsing- und Stimmbildungsübungen; Erweitern und Differenzieren des Tonumfangs
+- – Verknüpfen von Sprache, Rhythmus, Klang und Bewegung
+- – Singen und Musizieren in unterschiedlichen Tonsystemen
+- – Üben der Funktionsharmonik
+- – Einsetzen von Instrumenten und musikspezifischer Software sowie mikrofonales Singen
+- – Kennenlernen und Anwenden von Grundlagen der Musikproduktion
+- – Erkennen, Nachvollziehen und Gestalten musikalischer Elemente und Kleinformen
+- – Gestalten freier und programmatischer Improvisationen, Umsetzen von Musik in Tanz und Bewegungsgestaltungen
+- – Erarbeiten von Liedern und Musikstücken aus unterschiedlichen Ländern, Stilen und Epochen
 **7. und 8. Klasse:**
-- - weiterführende Einsing- und Stimmbildungsübungen
-- - Ausführen komplexerer Rhythmen, Patterns aus Jazz und Popularmusik, ohne und mit Notenvorlage
-- - Hören, Singen und Musizieren komplexerer Melodienstrukturen
-- - Singen in mehrstimmigen Sätzen
-- - Repertoireerwerb österreichischer, europäischer und außereuropäischer Lieder und Musikstücke aus unterschiedlichen Stilen und Epochen
-- - Erweiterung des harmonischen Spektrums
-- - Erkennen, Nachvollziehen und Gestalten komplexerer homophoner und polyphoner Formen
-- - differenziertes und individuelles Einsetzen von Instrumenten und musikspezifischer Software
-- - freies und programmatisches Improvisieren
-- - Umsetzen von Musik in Tanz und Bewegungsgestaltungen
-- - Erarbeiten und Präsentieren eines stilistisch vielseitigen Repertoires
-- - Aktionen zur Vernetzung von Musik mit anderen künstlerischen Ausdrucksformen
+- – weiterführende Einsing- und Stimmbildungsübungen
+- – Ausführen komplexerer Rhythmen, Patterns aus Jazz und Popularmusik, ohne und mit Notenvorlage
+- – Hören, Singen und Musizieren komplexerer Melodienstrukturen
+- – Singen in mehrstimmigen Sätzen
+- – Repertoireerwerb österreichischer, europäischer und außereuropäischer Lieder und Musikstücke aus unterschiedlichen Stilen und Epochen
+- – Erweiterung des harmonischen Spektrums
+- – Erkennen, Nachvollziehen und Gestalten komplexerer homophoner und polyphoner Formen
+- – differenziertes und individuelles Einsetzen von Instrumenten und musikspezifischer Software
+- – freies und programmatisches Improvisieren
+- – Umsetzen von Musik in Tanz und Bewegungsgestaltungen
+- – Erarbeiten und Präsentieren eines stilistisch vielseitigen Repertoires
+- – Aktionen zur Vernetzung von Musik mit anderen künstlerischen Ausdrucksformen
 **Musikkunde**
 Theorie und Geschichte der Musik, akustische und instrumentenkundliche Grundlagen, Formenlehre und Werkkunde
 **5. und 6. Klasse:**
-- - stimmphysiologische und akustische Grundlagen
-- - Zusammenwirken musikalischer Parameter und verschiedene Möglichkeiten ihrer grafischen Darstellung
-- - Notenlesen im Violin- und Bassschlüssel im für die Musikpraxis erforderlichen Ausmaß
-- - Ordnungsprinzipien der Tonsysteme und Klangstrukturen
-- - Klang und Funktion von Instrumenten und Ensembles in verschiedenen Epochen und Kulturkreisen
-- - vokale und instrumentale Formen und Gattungen an exemplarischen Beispielen
-- - Werkkunde im kulturhistorischen Kontext
-- - chronologischer Überblick über die Musikgeschichte an Hand bedeutender Musikwerke und Künstlerinnen und Künstler
+- – stimmphysiologische und akustische Grundlagen
+- – Zusammenwirken musikalischer Parameter und verschiedene Möglichkeiten ihrer grafischen Darstellung
+- – Notenlesen im Violin- und Bassschlüssel im für die Musikpraxis erforderlichen Ausmaß
+- – Ordnungsprinzipien der Tonsysteme und Klangstrukturen
+- – Klang und Funktion von Instrumenten und Ensembles in verschiedenen Epochen und Kulturkreisen
+- – vokale und instrumentale Formen und Gattungen an exemplarischen Beispielen
+- – Werkkunde im kulturhistorischen Kontext
+- – chronologischer Überblick über die Musikgeschichte an Hand bedeutender Musikwerke und Künstlerinnen und Künstler
 **7. und 8. Klasse:**
-- - themenzentrierte Aufarbeitung von Musik im kultur- und sozialhistorischen Kontext
-- - instrumentale und vokale Formen und Gattungen in Verbindung mit Werkkunde in ihrer historischen Entwicklung
-- - Selbst- und Fremdbild von Künstlerinnen und Künstlern
-- - Vergleich musikalischer Gestaltungsprinzipien und Erkennen zeitbedingter Schwerpunkte und typischer stilistischer Merkmale in verschiedenen Epochen
+- – themenzentrierte Aufarbeitung von Musik im kultur- und sozialhistorischen Kontext
+- – instrumentale und vokale Formen und Gattungen in Verbindung mit Werkkunde in ihrer historischen Entwicklung
+- – Selbst- und Fremdbild von Künstlerinnen und Künstlern
+- – Vergleich musikalischer Gestaltungsprinzipien und Erkennen zeitbedingter Schwerpunkte und typischer stilistischer Merkmale in verschiedenen Epochen
 **Musikrezeption**
 Interpretation, Werkverständnis im kulturhistorischen Kontext, kritische Auseinandersetzung mit den vielfältigen Erscheinungsformen von Musik, Erwerb eines vielfältigen Hörrepertoires, Begegnung mit außerschulischen Kulturtragenden, Musikvermittlerinnen- und vermittlern sowie Künstlerinnen und Künstlern
 **5. und 6. Klasse:**
-- - Erfassen motivisch-thematischer Strukturen in kleineren musikalischen Einheiten und in größeren Zusammenhängen
-- - Hören und Erkennen einfacher musikalischer Formen mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
-- - Erwerb eines grundlegenden Hörrepertoires wesentlicher Werke aus den Bereichen Vokalmusik, Instrumentalmusik, Musik- und Tanztheater, Film-, Fernseh- und Internetmusik, Jazz und Popularmusik
-- - Auseinandersetzung mit Erscheinungsformen des Musikkonsums
-- - Musik in den Medien
+- – Erfassen motivisch-thematischer Strukturen in kleineren musikalischen Einheiten und in größeren Zusammenhängen
+- – Hören und Erkennen einfacher musikalischer Formen mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
+- – Erwerb eines grundlegenden Hörrepertoires wesentlicher Werke aus den Bereichen Vokalmusik, Instrumentalmusik, Musik- und Tanztheater, Film-, Fernseh- und Internetmusik, Jazz und Popularmusik
+- – Auseinandersetzung mit Erscheinungsformen des Musikkonsums
+- – Musik in den Medien
 **7. und 8. Klasse:**
-- - Hören und Erfassen komplexer motivisch-thematischer Strukturen sowie musikalischer Formen mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
-- - Verstehen von Informations- und Aussagegehalt von Musik und ihren Wirkungen auf den Hörer
-- - Unterscheiden von Möglichkeiten der Beeinflussung menschlichen Befindens durch Musik
-- - Erkennen der Zusammenhänge zwischen Komposition und soziokulturellem, politischem, religiösem und philosophischem Umfeld
-- - Vergleichen von Interpretationen
-- - Bewusstmachen und Interpretieren musikhistorischer Entwicklungen aus der Sicht der Gegenwart
-- - Entwickeln eines ästhetischen Bewusstseins in der Vernetzung von musikpraktischen und kognitiven Inhalten
+- – Hören und Erfassen komplexer motivisch-thematischer Strukturen sowie musikalischer Formen mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
+- – Verstehen von Informations- und Aussagegehalt von Musik und ihren Wirkungen auf den Hörer
+- – Unterscheiden von Möglichkeiten der Beeinflussung menschlichen Befindens durch Musik
+- – Erkennen der Zusammenhänge zwischen Komposition und soziokulturellem, politischem, religiösem und philosophischem Umfeld
+- – Vergleichen von Interpretationen
+- – Bewusstmachen und Interpretieren musikhistorischer Entwicklungen aus der Sicht der Gegenwart
+- – Entwickeln eines ästhetischen Bewusstseins in der Vernetzung von musikpraktischen und kognitiven Inhalten
 **BILDNERISCHE ERZIEHUNG**
 **Bildungs- und Lehraufgabe:**
 Der Unterrichtsgegenstand Bildnerische Erziehung erschließt Zugänge zu allen ästhetisch begründeten Phänomenen unserer visuellen und haptischen Lebenswelt.
 Die Inhalte beziehen sich auf die Sachbereiche bildende und angewandte Kunst, visuelle Medien und Umweltgestaltung wie Grafik, Malerei, Plastik, Architektur, Design, Fotografie, Film und Video, digitale Medien, Computerkunst, Informationsdesign sowie alltagsästhetische Erscheinungen und Objekte.
 Die für die Unterstufe formulierte Bildungsaufgabe dient auch als Grundlage für die Arbeit an der Oberstufe. Darüber hinaus soll der Unterricht in Bildnerischer Erziehung
-- - die an der Unterstufe erworbenen Sach- und Methodenkenntnisse, Fertigkeiten, Einsichten und Haltungen sowie die sinnliche Erlebnisfähigkeit, die schöpferischen Kräfte und das Ausdrucksvermögen erweitern, differenzieren und vertiefen
-- - die Fähigkeit und das Interesse fördern, sowohl über Werke der bildenden und angewandten Kunst, der visuellen Medien und der Umweltgestaltung als auch über die eigene bildnerische Arbeit zu reflektieren und zu kommunizieren
-- - in der vertiefenden und reflektierenden Auseinandersetzung mit Werken der bildenden Kunst und in der produktiven, gestalterischen Tätigkeit Wahrnehmungsbezogenes mit Begrifflich-Logischem verbinden und anschauliches Denken entwickeln
-- - vielfältige Methoden und Strategien für Problemlösungen erschließen und dazu befähigen, innovativ zu denken und zu handeln
-- - durch die strukturierte Beschäftigung mit der eigenen Persönlichkeit einen wesentlichen Beitrag zur Identitätsfindung leisten und durch die Entwicklung und Pflege der individuellen schöpferischen Ressourcen - in Form eines kontinuierlichen, lebensbegleitenden Prozesses - kreative und emotionale Intelligenz ausbilden
-- - neben der fachspezifischen Sach- und Methodenkompetenz auch zur Entwicklung von Selbst- und Sozialkompetenz beitragen (Selbsterfahrung, Zielstrebigkeit, Engagement, Selbstorganisation, Flexibilität, Kommunikationsfähigkeit, Reflexionsbereitschaft, Kritik- und Konfliktfähigkeit, Fähigkeit und Bereitschaft zu Initiative und Kooperation und zur Übernahme von sozialer Verantwortung) und zu emanzipatorischem, solidarischem und verantwortungsbewusstem Handeln führen
-- - in allen Lebensbereichen den Gestaltungswillen wecken, die Freude an bewusster Gestaltung fördern sowie das geistige und emotionale Potential von Kunst erschließen
-- - über die strukturierte Dokumentation der eigenen Arbeit einen vertieften Bezug zur persönlichen Leistung ermöglichen, die Bereitschaft zur Reflexion entwickeln und Formen der Selbstdarstellung fördern
-- - in der Nutzung des fachtypisch interdisziplinären Potentials allgemeine Transferleistungen ermöglichen, wissenschaftliches Denken und Arbeiten vorbereiten und damit einen wesentlichen Beitrag für die Studierfähigkeit sowie zur Berufsvorbereitung leisten
-- - Kunst als Nahtstelle und Vermittlerin von unterschiedlichen Lebens- und Erfahrungswelten, wie die der Wahrnehmung, der Phantasie, der Kultur, Religion sowie die der Politik, der Wirtschaft und der Technik erschließen und Grundlagen für Werthaltungen und Wertschätzung schaffen
-- - differenzierte Kenntnisse und Fertigkeiten in Kommunikationsfähigkeit und Medienkompetenz entwickeln
-- - das jeweilige kulturelle Umfeld in größere gesellschaftliche Zusammenhänge stellen und dazu befähigen, am zeitgenössischen Kulturgeschehen bewusst teilzunehmen
+- – die an der Unterstufe erworbenen Sach- und Methodenkenntnisse, Fertigkeiten, Einsichten und Haltungen sowie die sinnliche Erlebnisfähigkeit, die schöpferischen Kräfte und das Ausdrucksvermögen erweitern, differenzieren und vertiefen
+- – die Fähigkeit und das Interesse fördern, sowohl über Werke der bildenden und angewandten Kunst, der visuellen Medien und der Umweltgestaltung als auch über die eigene bildnerische Arbeit zu reflektieren und zu kommunizieren
+- – in der vertiefenden und reflektierenden Auseinandersetzung mit Werken der bildenden Kunst und in der produktiven, gestalterischen Tätigkeit Wahrnehmungsbezogenes mit Begrifflich-Logischem verbinden und anschauliches Denken entwickeln
+- – vielfältige Methoden und Strategien für Problemlösungen erschließen und dazu befähigen, innovativ zu denken und zu handeln
+- – durch die strukturierte Beschäftigung mit der eigenen Persönlichkeit einen wesentlichen Beitrag zur Identitätsfindung leisten und durch die Entwicklung und Pflege der individuellen schöpferischen Ressourcen – in Form eines kontinuierlichen, lebensbegleitenden Prozesses – kreative und emotionale Intelligenz ausbilden
+- – neben der fachspezifischen Sach- und Methodenkompetenz auch zur Entwicklung von Selbst- und Sozialkompetenz beitragen (Selbsterfahrung, Zielstrebigkeit, Engagement, Selbstorganisation, Flexibilität, Kommunikationsfähigkeit, Reflexionsbereitschaft, Kritik- und Konfliktfähigkeit, Fähigkeit und Bereitschaft zu Initiative und Kooperation und zur Übernahme von sozialer Verantwortung) und zu emanzipatorischem, solidarischem und verantwortungsbewusstem Handeln führen
+- – in allen Lebensbereichen den Gestaltungswillen wecken, die Freude an bewusster Gestaltung fördern sowie das geistige und emotionale Potential von Kunst erschließen
+- – über die strukturierte Dokumentation der eigenen Arbeit einen vertieften Bezug zur persönlichen Leistung ermöglichen, die Bereitschaft zur Reflexion entwickeln und Formen der Selbstdarstellung fördern
+- – in der Nutzung des fachtypisch interdisziplinären Potentials allgemeine Transferleistungen ermöglichen, wissenschaftliches Denken und Arbeiten vorbereiten und damit einen wesentlichen Beitrag für die Studierfähigkeit sowie zur Berufsvorbereitung leisten
+- – Kunst als Nahtstelle und Vermittlerin von unterschiedlichen Lebens- und Erfahrungswelten, wie die der Wahrnehmung, der Phantasie, der Kultur, Religion sowie die der Politik, der Wirtschaft und der Technik erschließen und Grundlagen für Werthaltungen und Wertschätzung schaffen
+- – differenzierte Kenntnisse und Fertigkeiten in Kommunikationsfähigkeit und Medienkompetenz entwickeln
+- – das jeweilige kulturelle Umfeld in größere gesellschaftliche Zusammenhänge stellen und dazu befähigen, am zeitgenössischen Kulturgeschehen bewusst teilzunehmen
 **Beitrag zu den Aufgabenbereichen der Schule:**
 Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
 **Beiträge zu den Bildungsbereichen:**
@@ -4297,60 +4298,60 @@ Transferieren von kreativer Kompetenz aus dem Lernfeld Kunst in alle Bildungsber
 Gesundheit und Bewegung:
 Ausbilden der sinnlichen Fähigkeiten zur qualitätsvollen Kommunikation mit der Umwelt; Entwickeln der emotionalen Bildung durch bewussten Umgang mit Gefühlen und persönlichen Stärken und Schwächen; Auseinandersetzen mit unterschiedlichen Ausdrucksformen des menschlichen Körpers in Kunst und Kultur; Erkennen ergonomischer Aspekte in Architektur und Design; Steigern der Lebensqualität durch schöpferische Tätigkeit und durch Kunstverständnis
 **Didaktische Grundsätze:**
-- - Die für die Unterstufe formulierten Grundsätze behalten auch für die Oberstufe ihre Gültigkeit. Der Unterricht muss auf den in der Unterstufe erworbenen Fähigkeiten und Kenntnissen aufbauen
-- - Durch eine Vielfalt an Inhalten, Methoden, Materialien und Techniken ist den unterschiedlichen Fähigkeiten und Interessen der Schülerinnen und Schüler Rechnung zu tragen
-- - Die Unterrichtsgestaltung hat zwischen hilfreicher Einschränkung und notwendiger Offenheit einen Rahmen für komplexe Lernsituationen zu schaffen und vielfältige Lernchancen zu ermöglichen. Dazu gehört auch das Nutzen des Bildungspotentials, das in der konstruktiven Wechselbeziehung zwischen praktischer Arbeit und Reflexion wirksam wird
-- - Die Möglichkeit, die bildnerische Arbeit in einen größeren Sinn- und Produktionszusammenhang zu stellen, ist im Rahmen von Projekten zu wechselnden Themenkreisen zu nutzen
-- - Formen des fächerverbindenden und fächerübergreifenden Unterrichts sind in allen Schulstufen anzustreben, um über fachspezifische Zugänge Einsichten in gemeinsame Problemfelder zu gewinnen
-- - Die Lerninhalte sind im Hinblick auf persönliche Interessens- und Lebensbereiche in zunehmendem Maße von den Schülerinnen und Schülern mitzubestimmen und eigenverantwortlich zu bearbeiten. Bei der Auswahl haben die Lehrerinnen und Lehrer Entscheidungshilfen anzubieten und bei der Umsetzung der Aufgabenstellung thematisch, technisch, gestalterisch und arbeitsorganisatorisch zu beraten
-- - Erscheinungsformen und Entwicklungslinien der bildenden und angewandten Kunst, der Architektur und der visuellen Medien sind exemplarisch in thematisch-funktionellen Zusammenhängen unter Beachtung der chronologischen Zuordnung und der zeitbedingten Besonderheiten zu erschließen. Diese Methode baut ein vernetztes Wissen auf, entwickelt Verständnis und fördert Fähigkeiten, die für Transferleistungen und die Bewältigung komplexer Inhalte notwendig sind
-- - Durch geeignete Rahmenbedingungen ist im Bereich der Reflexion das selbstorganisierte Erarbeiten von Lerninhalten durch die Schülerinnen und Schüler zunehmend zu fördern
-- - Sowohl die qualitative Erarbeitung der praktischen Lernziele und deren notwendige reflektorische Einbettung als auch der Anspruch auf lebensbegleitende Pflege der persönlichen kreativen Ressourcen stellen besondere Anforderungen an den Organisationsrahmen der Lernprozesse. Die Doppelstunde als minimale Zeiteinheit des Unterrichtsgeschehens ist eine Voraussetzung dafür
-- - Da in der Erarbeitung der Fachinhalte der Bildnerischen Erziehung eine sinnlich-anschauliche Form der Auseinandersetzung von besonderer Bedeutung ist, sind Einsatz und Ergiebigkeit der Lehrmittel von besonderer Wichtigkeit. Bei der Wahl der Bildmedien ist auf Effizienz und optimale Qualität zu achten
-- - Nach Möglichkeit ist die direkte Begegnung mit Kunst im Original anzustreben
+- – Die für die Unterstufe formulierten Grundsätze behalten auch für die Oberstufe ihre Gültigkeit. Der Unterricht muss auf den in der Unterstufe erworbenen Fähigkeiten und Kenntnissen aufbauen
+- – Durch eine Vielfalt an Inhalten, Methoden, Materialien und Techniken ist den unterschiedlichen Fähigkeiten und Interessen der Schülerinnen und Schüler Rechnung zu tragen
+- – Die Unterrichtsgestaltung hat zwischen hilfreicher Einschränkung und notwendiger Offenheit einen Rahmen für komplexe Lernsituationen zu schaffen und vielfältige Lernchancen zu ermöglichen. Dazu gehört auch das Nutzen des Bildungspotentials, das in der konstruktiven Wechselbeziehung zwischen praktischer Arbeit und Reflexion wirksam wird
+- – Die Möglichkeit, die bildnerische Arbeit in einen größeren Sinn- und Produktionszusammenhang zu stellen, ist im Rahmen von Projekten zu wechselnden Themenkreisen zu nutzen
+- – Formen des fächerverbindenden und fächerübergreifenden Unterrichts sind in allen Schulstufen anzustreben, um über fachspezifische Zugänge Einsichten in gemeinsame Problemfelder zu gewinnen
+- – Die Lerninhalte sind im Hinblick auf persönliche Interessens- und Lebensbereiche in zunehmendem Maße von den Schülerinnen und Schülern mitzubestimmen und eigenverantwortlich zu bearbeiten. Bei der Auswahl haben die Lehrerinnen und Lehrer Entscheidungshilfen anzubieten und bei der Umsetzung der Aufgabenstellung thematisch, technisch, gestalterisch und arbeitsorganisatorisch zu beraten
+- – Erscheinungsformen und Entwicklungslinien der bildenden und angewandten Kunst, der Architektur und der visuellen Medien sind exemplarisch in thematisch-funktionellen Zusammenhängen unter Beachtung der chronologischen Zuordnung und der zeitbedingten Besonderheiten zu erschließen. Diese Methode baut ein vernetztes Wissen auf, entwickelt Verständnis und fördert Fähigkeiten, die für Transferleistungen und die Bewältigung komplexer Inhalte notwendig sind
+- – Durch geeignete Rahmenbedingungen ist im Bereich der Reflexion das selbstorganisierte Erarbeiten von Lerninhalten durch die Schülerinnen und Schüler zunehmend zu fördern
+- – Sowohl die qualitative Erarbeitung der praktischen Lernziele und deren notwendige reflektorische Einbettung als auch der Anspruch auf lebensbegleitende Pflege der persönlichen kreativen Ressourcen stellen besondere Anforderungen an den Organisationsrahmen der Lernprozesse. Die Doppelstunde als minimale Zeiteinheit des Unterrichtsgeschehens ist eine Voraussetzung dafür
+- – Da in der Erarbeitung der Fachinhalte der Bildnerischen Erziehung eine sinnlich-anschauliche Form der Auseinandersetzung von besonderer Bedeutung ist, sind Einsatz und Ergiebigkeit der Lehrmittel von besonderer Wichtigkeit. Bei der Wahl der Bildmedien ist auf Effizienz und optimale Qualität zu achten
+- – Nach Möglichkeit ist die direkte Begegnung mit Kunst im Original anzustreben
 **Lehrstoff:**
 **Bildnerisches Gestalten**
 **5. bis 8. Klasse:**
 Die Schülerinnen und Schüler sollen
-- - durch vielfältige Darstellungs- und Gestaltungsaufgaben im Bereich Grafik, Malerei, Plastik und visuelle Medien ihre Wahrnehmungs- und Erlebnisfähigkeit im Visuellen und Haptischen bereichern, ihr Vorstellungsvermögen steigern und eine persönliche, differenzierte Bildsprache entwickeln
-- - in der bildnerischen Auseinandersetzung mit der Natur und mit Objekten aus der Lebensumwelt Sachverhalte beobachten, sich in formale Beziehungsgefüge einfühlen und aus sinnlicher Anschauung rationale Erkenntnisse entwickeln können
-- - Studien vor dem Objekt als Möglichkeit der Erschließung, Interpretation und Dokumentation von Realität erfahren sowie den Formenreichtum der Natur als Inspirationsquelle nutzen lernen
-- - in der Auseinandersetzung mit Anliegen und Techniken der bildenden und angewandten Kunst sowie der visuellen Medien Anregungen für eigene Gestaltungen gewinnen
-- - sich mit dem eigenen Lebensraum im Bereich Architektur und Design konstruktiv gestaltend auseinandersetzen
-- - Abbildungs- und Darstellungsverfahren zum Klären eigener Vorstellungen und Ideen verwenden, als Hilfe für Einsichten in formale Zusammenhänge erkennen und als Möglichkeit zur anschaulichen Vermittlung von sachlichen Gegebenheiten nutzen können sowie beim Erschließen, Darstellen und Dokumentieren technischer, baulicher und räumlicher Gegebenheiten von Architektur- oder Designobjekten einsetzen können
-- - Material, Verfahren, experimentelle Vorgangsweisen und Gestaltungsmittel zielgerecht einsetzen können
-- - Vorstellungen und Sachverhalte, räumliche Zusammenhänge darstellen können
-- - Inhalte materialgerecht und mediengerecht vermitteln können
-- - Schrift in vielfältigen funktionellen und angewandten Zusammenhängen gestaltend einsetzen können und Gestaltungsfähigkeiten in den Bereichen Layout und Informationsdesign erwerben
-- - traditionelle und neue Medien der Informations- und Kommunikationstechnologie fachadäquat und zielorientiert anwenden können
-- - umfangreiche Arbeitsprozesse planen und durchführen können
-- - im Lauf der 7. und 8. Klasse einen selbst gewählten bildnerischen Schwerpunkt mit reflektierendem Anteil setzen
+- – durch vielfältige Darstellungs- und Gestaltungsaufgaben im Bereich Grafik, Malerei, Plastik und visuelle Medien ihre Wahrnehmungs- und Erlebnisfähigkeit im Visuellen und Haptischen bereichern, ihr Vorstellungsvermögen steigern und eine persönliche, differenzierte Bildsprache entwickeln
+- – in der bildnerischen Auseinandersetzung mit der Natur und mit Objekten aus der Lebensumwelt Sachverhalte beobachten, sich in formale Beziehungsgefüge einfühlen und aus sinnlicher Anschauung rationale Erkenntnisse entwickeln können
+- – Studien vor dem Objekt als Möglichkeit der Erschließung, Interpretation und Dokumentation von Realität erfahren sowie den Formenreichtum der Natur als Inspirationsquelle nutzen lernen
+- – in der Auseinandersetzung mit Anliegen und Techniken der bildenden und angewandten Kunst sowie der visuellen Medien Anregungen für eigene Gestaltungen gewinnen
+- – sich mit dem eigenen Lebensraum im Bereich Architektur und Design konstruktiv gestaltend auseinandersetzen
+- – Abbildungs- und Darstellungsverfahren zum Klären eigener Vorstellungen und Ideen verwenden, als Hilfe für Einsichten in formale Zusammenhänge erkennen und als Möglichkeit zur anschaulichen Vermittlung von sachlichen Gegebenheiten nutzen können sowie beim Erschließen, Darstellen und Dokumentieren technischer, baulicher und räumlicher Gegebenheiten von Architektur- oder Designobjekten einsetzen können
+- – Material, Verfahren, experimentelle Vorgangsweisen und Gestaltungsmittel zielgerecht einsetzen können
+- – Vorstellungen und Sachverhalte, räumliche Zusammenhänge darstellen können
+- – Inhalte materialgerecht und mediengerecht vermitteln können
+- – Schrift in vielfältigen funktionellen und angewandten Zusammenhängen gestaltend einsetzen können und Gestaltungsfähigkeiten in den Bereichen Layout und Informationsdesign erwerben
+- – traditionelle und neue Medien der Informations- und Kommunikationstechnologie fachadäquat und zielorientiert anwenden können
+- – umfangreiche Arbeitsprozesse planen und durchführen können
+- – im Lauf der 7. und 8. Klasse einen selbst gewählten bildnerischen Schwerpunkt mit reflektierendem Anteil setzen
 **Dokumentation und Präsentation**
 **5. bis 8. Klasse:**
 Die Schülerinnen und Schüler sollen
-- - sowohl Ergebnisse ihrer praktischen Arbeit als auch theoretisch-reflektorische Auseinandersetzungen in repräsentativer und exemplarischer Form zusammenstellen, um persönliche Leistungen und Entwicklungen adäquat dokumentieren zu lernen
-- - unterschiedliche Formen der Präsentation ihrer Arbeit für sich und in der Gruppe durchführen können
-- - ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent darbieten können
+- – sowohl Ergebnisse ihrer praktischen Arbeit als auch theoretisch-reflektorische Auseinandersetzungen in repräsentativer und exemplarischer Form zusammenstellen, um persönliche Leistungen und Entwicklungen adäquat dokumentieren zu lernen
+- – unterschiedliche Formen der Präsentation ihrer Arbeit für sich und in der Gruppe durchführen können
+- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent darbieten können
 **Reflexion**
 **5. und 6. Klasse:**
 Die Schülerinnen und Schüler sollen
-- - ihre eigenen Gestaltungsabsichten und Arbeitsergebnisse reflektieren und darüber kommunizieren können
-- - Aufgabenfelder, Erscheinungsformen, zeitbedingte Besonderheiten und Entwicklungslinien der bildenden und angewandten Kunst, der Architektur sowie der visuellen Medien kennen und in diesen Zusammenhang bedeutende Werke und Künstlerpersönlichkeiten einordnen können
-- - Einsichten in alltagsästhetische Phänomene insbesondere im Bereich Architektur und Design gewinnen
-- - erkennen, dass Kunstwerke und ihre Gestaltung durch das Zusammenwirken vieler Faktoren, wie gesellschaftlicher Hintergrund, Gestaltungsanlass, Auftraggeber bzw. Auftraggeberin, Technologie, Material, Künstlerpersönlichkeit, bestimmt werden
-- - bildnerische Mittel in ihrer Wirkung erkennen, als Träger von Inhalt und Aussage interpretieren und im Hinblick auf ihre lokalen und zeitbedingten Besonderheiten erläutern können
-- - die Wirkung der bildnerischen Mittel im Hinblick auf den Realitätsgehalt medial vermittelter Botschaften erkennen können
-- - mit Erscheinungen der visuellen Massenmedien bewusst und verantwortungsvoll umgehen lernen
-- - Einblicke in die Nutzungsmöglichkeiten verschiedener Einrichtungen und Medien der Kunstvermittlung, wie Museen, Sammlungen, Galerien, Ausstellungen, Fachliteratur, gewinnen
+- – ihre eigenen Gestaltungsabsichten und Arbeitsergebnisse reflektieren und darüber kommunizieren können
+- – Aufgabenfelder, Erscheinungsformen, zeitbedingte Besonderheiten und Entwicklungslinien der bildenden und angewandten Kunst, der Architektur sowie der visuellen Medien kennen und in diesen Zusammenhang bedeutende Werke und Künstlerpersönlichkeiten einordnen können
+- – Einsichten in alltagsästhetische Phänomene insbesondere im Bereich Architektur und Design gewinnen
+- – erkennen, dass Kunstwerke und ihre Gestaltung durch das Zusammenwirken vieler Faktoren, wie gesellschaftlicher Hintergrund, Gestaltungsanlass, Auftraggeber bzw. Auftraggeberin, Technologie, Material, Künstlerpersönlichkeit, bestimmt werden
+- – bildnerische Mittel in ihrer Wirkung erkennen, als Träger von Inhalt und Aussage interpretieren und im Hinblick auf ihre lokalen und zeitbedingten Besonderheiten erläutern können
+- – die Wirkung der bildnerischen Mittel im Hinblick auf den Realitätsgehalt medial vermittelter Botschaften erkennen können
+- – mit Erscheinungen der visuellen Massenmedien bewusst und verantwortungsvoll umgehen lernen
+- – Einblicke in die Nutzungsmöglichkeiten verschiedener Einrichtungen und Medien der Kunstvermittlung, wie Museen, Sammlungen, Galerien, Ausstellungen, Fachliteratur, gewinnen
 **7. und 8. Klasse:**
 Die Schülerinnen und Schüler sollen
-- - Einsichten in Funktion und Bedeutung von Werken der bildenden und angewandten Kunst, der Architektur und der visuellen Medien gewinnen
-- - zeit- und gesellschaftsbezogene formale und inhaltliche Besonderheiten sowie innovative Faktoren künstlerischer Entwicklung erkennen und Aspekte des künstlerischen Denkens und Handelns an Beispielen traditioneller und gegenwärtiger Kunst nachvollziehen können
-- - sich eigenständig und eigenverantwortlich sowohl in der Reflexion als auch in der bildnerischen Tätigkeit mit bildender und angewandter Kunst sowie den visuellen Medien auseinandersetzen können, über Methoden für selbstständigen Wissenserwerb verfügen und fachliche Informationen werten und zielgerichtet einsetzen können
-- - verschiedene Einrichtungen und Medien der Kunstvermittlung, wie Museen, Sammlungen, Ausstellungen, Kunstmessen, Ateliers, Medien, Fachliteratur für die eigene Arbeit erschließen können
-- - in der Auseinandersetzung mit dem aktuellen Kunstgeschehen die gegenwärtige Kunstentwicklung kennen lernen und mit sich selbst in Beziehung bringen können
-- - Kunst als einen sich ständig verändernden Prozess begreifen, der eine permanente Erweiterung des Kunstbegriffs verlangt
-- - das erworbene Wissen über Kunst, Medien und gestaltete Umwelt strukturieren und in größere Zusammenhänge stellen können
+- – Einsichten in Funktion und Bedeutung von Werken der bildenden und angewandten Kunst, der Architektur und der visuellen Medien gewinnen
+- – zeit- und gesellschaftsbezogene formale und inhaltliche Besonderheiten sowie innovative Faktoren künstlerischer Entwicklung erkennen und Aspekte des künstlerischen Denkens und Handelns an Beispielen traditioneller und gegenwärtiger Kunst nachvollziehen können
+- – sich eigenständig und eigenverantwortlich sowohl in der Reflexion als auch in der bildnerischen Tätigkeit mit bildender und angewandter Kunst sowie den visuellen Medien auseinandersetzen können, über Methoden für selbstständigen Wissenserwerb verfügen und fachliche Informationen werten und zielgerichtet einsetzen können
+- – verschiedene Einrichtungen und Medien der Kunstvermittlung, wie Museen, Sammlungen, Ausstellungen, Kunstmessen, Ateliers, Medien, Fachliteratur für die eigene Arbeit erschließen können
+- – in der Auseinandersetzung mit dem aktuellen Kunstgeschehen die gegenwärtige Kunstentwicklung kennen lernen und mit sich selbst in Beziehung bringen können
+- – Kunst als einen sich ständig verändernden Prozess begreifen, der eine permanente Erweiterung des Kunstbegriffs verlangt
+- – das erworbene Wissen über Kunst, Medien und gestaltete Umwelt strukturieren und in größere Zusammenhänge stellen können
 **BEWEGUNG UND SPORT**
 Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 **b) Wahlpflichtgegenstände**
@@ -4404,17 +4405,17 @@ Die Hinführung zu modul- und projektartigen Arbeiten bereitet sowohl eine Grund
 Die im Lehrstoff vorgesehenen Inhalte sind so zu organisieren, dass sich jedes einzelne Thema in vernetzter Form im Unterricht wieder findet und eine Vertiefung und Erweiterung ermöglicht.
 **Lehrstoff:**
 **6. bis 8. Klasse:**
-- - Grundprinzipien der Informationsverarbeitung
-- - Konzepte von Betriebssystemen
-- - Aufbau und Funktionsweise von Netzwerken
-- - Datenbanken
-- - Lern- und Arbeitsorganisation
-- - Konzepte von Programmiersprachen
-- - künstliche Intelligenz
-- - Erweiterung der theoretischen und technischen Grundlagen der Informatik
-- - grundlegende Algorithmen und Datenstrukturen
-- - Informatik, Gesellschaft und Arbeitswelt
-- - Rechtsfragen
+- – Grundprinzipien der Informationsverarbeitung
+- – Konzepte von Betriebssystemen
+- – Aufbau und Funktionsweise von Netzwerken
+- – Datenbanken
+- – Lern- und Arbeitsorganisation
+- – Konzepte von Programmiersprachen
+- – künstliche Intelligenz
+- – Erweiterung der theoretischen und technischen Grundlagen der Informatik
+- – grundlegende Algorithmen und Datenstrukturen
+- – Informatik, Gesellschaft und Arbeitswelt
+- – Rechtsfragen
 **ERNÄHRUNG und HAUSHALT (Praktikum)**
 **Bildungs- und Lehraufgabe:**
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
@@ -4429,18 +4430,18 @@ Die Möglichkeiten der Informationstechnologie sind für Organisation, Kalkulati
 Eine vierzehntägige vierstündige Blockung ist möglich.
 **Lehrstoff:**
 Die Schülerinnen und Schüler sollen:
-- - die allgemeinen Grundregeln der Unfallverhütung und Hygiene kennen und anwenden
-- - Haushaltstechnik sachgerecht, rationell und Ressourcen schonend einsetzen
-- - arbeitsorganisatorische und ergonomische Grundsätze anwenden
-- - ernährungsphysiologische Aspekte praktisch anwenden
-- - Tageskostpläne nach bestimmten Kriterien erstellen
-- - Kosten- und Nährwertberechnungen durchführen
-- - Zubereitungs- und Garmethoden effizient einsetzen
-- - Grundrezepte umsetzen
-- - eine entsprechende Tisch- und Esskultur kennen lernen und praktizieren
-- - Spezifika der Regionalküchen Österreichs und ausgewählte Beispiele der internationalen Küche theoretisch und praktisch erarbeiten und ernährungsphysiologisch bewerten
-- - Fertigprodukte und Eigenproduktion bezüglich Kosten, Arbeitsaufwand, Betriebsmitteleinsatz, Umweltverträglichkeit, Qualität und Akzeptanz vergleichen
-- - Convenience-Produkte ernährungsphysiologisch aufwerten können
+- – die allgemeinen Grundregeln der Unfallverhütung und Hygiene kennen und anwenden
+- – Haushaltstechnik sachgerecht, rationell und Ressourcen schonend einsetzen
+- – arbeitsorganisatorische und ergonomische Grundsätze anwenden
+- – ernährungsphysiologische Aspekte praktisch anwenden
+- – Tageskostpläne nach bestimmten Kriterien erstellen
+- – Kosten- und Nährwertberechnungen durchführen
+- – Zubereitungs- und Garmethoden effizient einsetzen
+- – Grundrezepte umsetzen
+- – eine entsprechende Tisch- und Esskultur kennen lernen und praktizieren
+- – Spezifika der Regionalküchen Österreichs und ausgewählte Beispiele der internationalen Küche theoretisch und praktisch erarbeiten und ernährungsphysiologisch bewerten
+- – Fertigprodukte und Eigenproduktion bezüglich Kosten, Arbeitsaufwand, Betriebsmitteleinsatz, Umweltverträglichkeit, Qualität und Akzeptanz vergleichen
+- – Convenience-Produkte ernährungsphysiologisch aufwerten können
 **bb) zur Vertiefung und Erweiterung des Bildungsinhaltes von Pflichtgegenständen**
 **DEUTSCH**
 **Bildungs- und Lehraufgabe:**
@@ -4450,9 +4451,9 @@ Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eig
 Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum fächerübergreifenden und handlungsorientierten Unterricht.
 **Lehrstoff:**
 Wie Lehrplan des Pflichtgegenstandes Deutsch. Darüber hinaus:
-- - Entwicklung spezieller Interessen auch in Hinblick auf die weitere Ausbildung und spätere Berufsziele
-- - Entwicklung eines vertieften Verständnisses für wissenschaftliche Fragestellungen und Arbeitsweisen der Germanistik
-- - kreative Bearbeitung verschiedener Bereiche des Deutschunterrichts
+- – Entwicklung spezieller Interessen auch in Hinblick auf die weitere Ausbildung und spätere Berufsziele
+- – Entwicklung eines vertieften Verständnisses für wissenschaftliche Fragestellungen und Arbeitsweisen der Germanistik
+- – kreative Bearbeitung verschiedener Bereiche des Deutschunterrichts
 **LEBENDE FREMDSPRACHE**
 **(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)**
 **Bildungs- und Lehraufgabe:**
@@ -4497,31 +4498,31 @@ Bei der Auswahl der Themen sind nach Möglichkeit aktuelle Ereignisse einzubezie
 Der Wahlpflichtgegenstand umfasst die Teilbereiche Geschichte, Sozialkunde und Politische Bildung einschließlich Rechtskunde, die jeweils ausreichend zu berücksichtigen sind.
 **Lehrstoff:**
 **Geschichte**
-- - Kulturgeschichte
-- - österreichische Geschichte und Regionalgeschichte
-- - europäische Integration
-- - außereuropäische Kulturen
-- - Geschichtsquellen, Geschichtsforschung und Archäologie
-- - Geschichte der Technik und der Wissenschaften
+- – Kulturgeschichte
+- – österreichische Geschichte und Regionalgeschichte
+- – europäische Integration
+- – außereuropäische Kulturen
+- – Geschichtsquellen, Geschichtsforschung und Archäologie
+- – Geschichte der Technik und der Wissenschaften
 **Sozialkunde**
-- - Sozial-, Wirtschafts- und Alltagsgeschichte
-- - die Frau in der Geschichte
-- - soziale, wirtschaftliche, politische, ökologische und kulturelle Ungleichheiten und die Entwicklung von nachhaltigen Lösungsstrategien
-- - Migration
+- – Sozial-, Wirtschafts- und Alltagsgeschichte
+- – die Frau in der Geschichte
+- – soziale, wirtschaftliche, politische, ökologische und kulturelle Ungleichheiten und die Entwicklung von nachhaltigen Lösungsstrategien
+- – Migration
 **Politische Bildung einschließlich Rechtskunde**
-- - Entwicklungslinien politischer Ideen und Theorien
-- - internationale Politik, Außenpolitik (Bündnissysteme)
-- - der politische Prozess in der Demokratie
-- - politisches System in Österreich, Vergleich mit anderen Systemen
-- - soziologische, religiöse und psychische Phänomene in der Politik
-- - Medien und Politik
-- - Wirtschafts-, Sozial- und Finanzpolitik
-- - Entwicklung des Rechtsdenkens
-- - Grundfragen des Rechtsstaates, Verfassungsrecht
-- - Grund- und Freiheitsrechte; Menschenrechtspolitik
-- - Völkerrecht
-- - Zivil- und Strafrecht
-- - Arbeits- und Sozialrecht
+- – Entwicklungslinien politischer Ideen und Theorien
+- – internationale Politik, Außenpolitik (Bündnissysteme)
+- – der politische Prozess in der Demokratie
+- – politisches System in Österreich, Vergleich mit anderen Systemen
+- – soziologische, religiöse und psychische Phänomene in der Politik
+- – Medien und Politik
+- – Wirtschafts-, Sozial- und Finanzpolitik
+- – Entwicklung des Rechtsdenkens
+- – Grundfragen des Rechtsstaates, Verfassungsrecht
+- – Grund- und Freiheitsrechte; Menschenrechtspolitik
+- – Völkerrecht
+- – Zivil- und Strafrecht
+- – Arbeits- und Sozialrecht
 **GEOGRAPHIE und WIRTSCHAFTSKUNDE**
 **Bildungs- und Lehraufgabe:**
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
@@ -4530,16 +4531,16 @@ Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eig
 Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum handlungsorientierten und fächerübergreifenden Unterricht.
 Aus den im Lehrstoff vorgesehenen Zielstellungen sind unter Berücksichtigung der Interessen der Schülerinnen und Schüler pro Schulstufe mindestens vier Themenbereiche auszuwählen, wobei eine Ausgewogenheit zwischen geographischen und wirtschaftskundlichen Inhalten anzustreben ist.
 **Lehrstoff:**
-- - Vertiefung der im Pflichtgegenstand durchgenommenen Themen
-- - Erarbeitung eines aktuellen Fallbeispiels mit geographischer oder wirtschaftskundlicher Relevanz
-- - Durchführung der methodische Aufarbeitung von räumlichen Daten- und Informationsmaterial an einem Länder- oder Regionalbeispiel und Darstellung für unterschiedliche Zielgruppen bzw. Zielsetzungen
-- - Kennenlernen und Durchführen einfacher Anwendungen geographischer Informationssysteme
-- - Behandlung physiogeographischer Fragen und Problemstellungen
-- - Erfassen traditioneller und künstlicher Freizeitwelten in Abhängigkeit zu lokalen und globalen Angebots- und Nachfragestrukturen und hinsichtlich ihrer sozialen und ökologischen Auswirkungen bewerten
-- - Analyse eines Unternehmens und nach Möglichkeit Erprobung der betrieblichen Wirklichkeit anhand einer fiktiven Firma bzw. eines Planspiels oder einer Simulation
-- - Erarbeitung der Ursachen und Auswirkungen wachsender Verkehrsströme und mögliche Einflussnahme auf politische und planerische Entscheidungen im Sinne der eigenen Verantwortung kennen lernen
-- - Bedeutung von Geld- und Finanzkapital für die globale Wirtschaft und die persönliche Lebensplanung beurteilen
-- - vertiefende Berufsorientierung
+- – Vertiefung der im Pflichtgegenstand durchgenommenen Themen
+- – Erarbeitung eines aktuellen Fallbeispiels mit geographischer oder wirtschaftskundlicher Relevanz
+- – Durchführung der methodische Aufarbeitung von räumlichen Daten- und Informationsmaterial an einem Länder- oder Regionalbeispiel und Darstellung für unterschiedliche Zielgruppen bzw. Zielsetzungen
+- – Kennenlernen und Durchführen einfacher Anwendungen geographischer Informationssysteme
+- – Behandlung physiogeographischer Fragen und Problemstellungen
+- – Erfassen traditioneller und künstlicher Freizeitwelten in Abhängigkeit zu lokalen und globalen Angebots- und Nachfragestrukturen und hinsichtlich ihrer sozialen und ökologischen Auswirkungen bewerten
+- – Analyse eines Unternehmens und nach Möglichkeit Erprobung der betrieblichen Wirklichkeit anhand einer fiktiven Firma bzw. eines Planspiels oder einer Simulation
+- – Erarbeitung der Ursachen und Auswirkungen wachsender Verkehrsströme und mögliche Einflussnahme auf politische und planerische Entscheidungen im Sinne der eigenen Verantwortung kennen lernen
+- – Bedeutung von Geld- und Finanzkapital für die globale Wirtschaft und die persönliche Lebensplanung beurteilen
+- – vertiefende Berufsorientierung
 **MATHEMATIK**
 **Bildungs- und Lehraufgabe:**
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
@@ -4566,11 +4567,11 @@ Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemä�
 **Didaktische Grundsätze:**
 Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eigenverantwortung” des Zweiten Teiles zu entnehmen.
 Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum handlungsorientierten Unterricht.
-Der Schwerpunkt ist auf das praktische Arbeiten zu legen. Neben der angeleiteten Durchführung von Untersuchungen, Experimenten und Synthesen ist mit zunehmender Erfahrung der Schülerinnen und Schüler vermehrt Gelegenheit zu bieten, durch die Notwendigkeit des kombinierten Einsatzes von bereits erworbenen Kenntnissen und Fertigkeiten den eigenen Kompetenzzuwachs zu erfahren. Arbeiten mit fremdsprachigen Unterlagen und weitgehend selbst organisiertes Planen, Durchführen und Auswerten von praktischen Arbeiten ist - auch im Hinblick auf eine eventuelle Fachbereichsarbeit - anzustreben (“Forschungsprojekt”).
+Der Schwerpunkt ist auf das praktische Arbeiten zu legen. Neben der angeleiteten Durchführung von Untersuchungen, Experimenten und Synthesen ist mit zunehmender Erfahrung der Schülerinnen und Schüler vermehrt Gelegenheit zu bieten, durch die Notwendigkeit des kombinierten Einsatzes von bereits erworbenen Kenntnissen und Fertigkeiten den eigenen Kompetenzzuwachs zu erfahren. Arbeiten mit fremdsprachigen Unterlagen und weitgehend selbst organisiertes Planen, Durchführen und Auswerten von praktischen Arbeiten ist – auch im Hinblick auf eine eventuelle Fachbereichsarbeit – anzustreben (“Forschungsprojekt”).
 Damit sollen günstige Ausgangsbedingungen für ein fachbezogenes Universitätsstudium geschaffen werden.
 **Lehrstoff:**
 Wie Lehrplan des Pflichtgegenstandes Chemie.
-Darüber hinaus sollen die Schülerinnen und Schüler bei allen praktischen Arbeiten mit Chemikalien und Geräten elaboriert und sicher - entsprechend den Sicherheitsrichtlinien - umgehen, mit in der Schule zur Verfügung stehenden experimentellen Methoden Daten generieren, dokumentieren, interpretieren und präsentieren können.
+Darüber hinaus sollen die Schülerinnen und Schüler bei allen praktischen Arbeiten mit Chemikalien und Geräten elaboriert und sicher – entsprechend den Sicherheitsrichtlinien – umgehen, mit in der Schule zur Verfügung stehenden experimentellen Methoden Daten generieren, dokumentieren, interpretieren und präsentieren können.
 **PHYSIK**
 **Bildungs- und Lehraufgabe:**
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
@@ -4589,9 +4590,9 @@ Ausgewählte geometrische Themen sind sowohl selbstständig als auch unter Anlei
 **Lehrstoff:**
 Wie Lehrplan des Pflichtgegenstandes Darstellende Geometrie.
 Zusätzliche Themenbereiche sind:
-- - eine Erweiterung des Abbildungsbegriffes (zB in der Kartographie)
-- - die Verwendung iterativer geometrischer Prozesse zur Erzeugung geometrischer Objekte mittels CAD-Paketen (zB Ornamente und Fraktale) sowie ein fortgeschrittenes Konstruieren und Modellieren
-- - bei der Bearbeitung dieser Gebiete die geometrischen Kenntnisse aus dem Pflichtgegenstand in neuen Fragestellungen anwenden
+- – eine Erweiterung des Abbildungsbegriffes (zB in der Kartographie)
+- – die Verwendung iterativer geometrischer Prozesse zur Erzeugung geometrischer Objekte mittels CAD-Paketen (zB Ornamente und Fraktale) sowie ein fortgeschrittenes Konstruieren und Modellieren
+- – bei der Bearbeitung dieser Gebiete die geometrischen Kenntnisse aus dem Pflichtgegenstand in neuen Fragestellungen anwenden
 **PSYCHOLOGIE UND PHILOSOPHIE**
 **Bildungs- und Lehraufgabe:**
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
@@ -4649,49 +4650,49 @@ Für die Umsetzung im Unterricht bieten sich an: Klassengespräche, Rollenspiele
 Es ist darauf Bedacht zu nehmen, dass Entscheidungen der Bildungs- und Berufsplanung persönliche Entscheidungen sind und häufig im Kreis der Familie oder in Einzelberatungen stattfinden. Sie können daher im Unterricht nur vorbereitet werden. Die zielgerichtete Inanspruchnahme von außerschulischen Beratungseinrichtungen durch die Schülerinnen und Schüler ist zu fördern.
 **Lehrstoff:**
 **Kernbereich:**
-Im Folgenden werden die Lernziele der Berufsorientierung angeführt - sie sind jedenfalls zu gewährleisten. Die aufgezählten Themenbereiche zeigen einen Weg zur Umsetzung.
+Im Folgenden werden die Lernziele der Berufsorientierung angeführt – sie sind jedenfalls zu gewährleisten. Die aufgezählten Themenbereiche zeigen einen Weg zur Umsetzung.
 Die Berufsorientierung soll dazu führen, dass die Schülerinnen und Schüler
-- - die eigenen Wünsche, Interessen und Neigungen entdecken, erforschen und hinterfragen lernen sowie Begabungen und Fähigkeiten wahrnehmen können, um persönliche Erwartungen reflektieren und einschätzen zu lernen (3. und 4. Klasse):
+- – die eigenen Wünsche, Interessen und Neigungen entdecken, erforschen und hinterfragen lernen sowie Begabungen und Fähigkeiten wahrnehmen können, um persönliche Erwartungen reflektieren und einschätzen zu lernen (3. und 4. Klasse):
 Erfahrungen mit Tätigkeiten, in denen Fähigkeiten angesprochen werden (kognitive, affektive, psychomotorische), Auseinandersetzung mit Berufsbiographien, kulturelle Thematisierung von Arbeit (Dichtung, Musik, Werkzeug, Kleidung, Sozialformen, ...) (3. und 4. Klasse);
 persönliche Lebens- und Berufsplanung kritisch reflektieren und überprüfen (Präkonzepte, eigenes Rollenverständnis, geschlechtsspezifische Sozialisation, ...) (3. Klasse);
 Selbstreflexion in Bezug auf Interessen, Neigungen, Fähigkeiten aus den verschiedenen Lebensbereichen (Freizeit, Schule, ...) und Verknüpfung mit der Berufswahl (3. Klasse);
 Veränderbarkeit des Berufswunsches, Berufswunschverlauf (3. und 4. Klasse);
 Anforderungsprofile für berufliche Tätigkeiten und Ausbildungen (3. und 4. Klasse);
 Berufswunsch und Realisierbarkeit im Wirkungsgefüge von zB Eltern, Freundinnen und Freunden, Wirtschaft und Gesellschaft (4. Klasse).
-- - Arbeit in ihrer vielfältigen Bedeutung und Form als Elementarfaktor für die Menschen und ihren Lebensraum erkennen und ihr einen persönlichen Stellenwert zuordnen können (3. und 4. Klasse):
+- – Arbeit in ihrer vielfältigen Bedeutung und Form als Elementarfaktor für die Menschen und ihren Lebensraum erkennen und ihr einen persönlichen Stellenwert zuordnen können (3. und 4. Klasse):
 Arbeit im unmittelbaren Erlebnisbereich der Schülerinnen und Schüler (3. und 4. Klasse);
 eigene und die Erfahrung anderer mit Arbeit (3. und 4. Klasse);
 Vergleich von Arbeit in verschiedenen Lebens- und Wirtschaftsräumen; Weltwirtschaft und globale Entwicklungen, volkswirtschaftliche Zusammenhänge (Lohn- und Preisentwicklung, Wirtschafts- und Sozialpolitik), europäische Entwicklungen (4. Klasse);
-die vielfältigen Formen von Arbeit, zB: unbezahlte Arbeit (Hausarbeit, Arbeit für Gemeinschaft und Familie, informeller Sektor) - Erwerbsarbeit, selbstbestimmte Arbeit - fremdbestimmte Arbeit (3. Klasse);
+die vielfältigen Formen von Arbeit, zB: unbezahlte Arbeit (Hausarbeit, Arbeit für Gemeinschaft und Familie, informeller Sektor) – Erwerbsarbeit, selbstbestimmte Arbeit – fremdbestimmte Arbeit (3. Klasse);
 Arbeit und Gesundheit, Arbeitsbedingungen und Gesundheitssicherung (4. Klasse).
-- - durch Auseinandersetzung mit der Problematik der geschlechtsspezifischen Konzentration auf bestimmte Ausbildungswege und des nach Geschlechtern geteilten Arbeitsmarkts die daraus resultierenden Konsequenzen für die weitere Lebens- und Berufslaufbahn einschätzen lernen (3. und 4. Klasse):
+- – durch Auseinandersetzung mit der Problematik der geschlechtsspezifischen Konzentration auf bestimmte Ausbildungswege und des nach Geschlechtern geteilten Arbeitsmarkts die daraus resultierenden Konsequenzen für die weitere Lebens- und Berufslaufbahn einschätzen lernen (3. und 4. Klasse):
 Stärkung des Selbstwertgefühls, insbesondere von Mädchen, hinsichtlich der Eignung für ein breites Ausbildungs- und Berufsspektrum (3. und 4. Klasse);
 Doppelbelastung von berufstätigen Frauen und Lösungsansätze (3. und 4. Klasse);
 Partnerschaft und Aufgabenteilung in Familie, Ehe und Lebensgemeinschaften (3. und 4. Klasse);
 Rollenverständnis (biologische Rolle, soziale Rolle, Berufsrolle) von Mädchen und Frauen, Knaben und Männern (3. und 4. Klasse);
 gesetzliche Grundlagen, zB Ehegesetz, Gleichbehandlungsgesetz usw. (3. Klasse);
 Bezahlung, Aufstiegsmöglichkeiten, Wiedereinstiegsproblematik, Teilzeitbeschäftigung, Weiterbildungschancen (4. Klasse).
-- - Eltern, Funktion der Erziehungsberechtigten als wesentliche Entscheidungsträger einbeziehen (3. und 4. Klasse):
+- – Eltern, Funktion der Erziehungsberechtigten als wesentliche Entscheidungsträger einbeziehen (3. und 4. Klasse):
 Reflexion der eigenen Entscheidungsmöglichkeiten innerhalb der Familie (3. und 4. Klasse);
 Erschließung von Eltern, Verwandten, Freunden und Freundinnen als Quelle der Unterstützung (4. Klasse).
-- - aktuelle Formen sowie die Veränderbarkeit von Arbeit und Berufen erkennen, Entwicklungen einschätzen lernen und eine persönliche Strategie für die eigene Berufs- und Lebensplanung aufbauen können (3. und 4. Klasse):
+- – aktuelle Formen sowie die Veränderbarkeit von Arbeit und Berufen erkennen, Entwicklungen einschätzen lernen und eine persönliche Strategie für die eigene Berufs- und Lebensplanung aufbauen können (3. und 4. Klasse):
 Veränderungen und Weiterentwicklung von Arbeit und Berufen unter historischen, politischen, wirtschaftlichen, sozialen, ergonomischen und ökologischen Aspekten (3. Klasse);
 Auswirkungen neuer Technologien auf die verschiedenen Berufs- und Lebensbereiche im Zusammenhang mit Arbeit erforschen (3. Klasse);
-Arbeitslosigkeit als strukturelles Phänomen - mögliche persönliche Strategien und Fördermaßnahmen am Arbeitsmarkt (4. Klasse);
+Arbeitslosigkeit als strukturelles Phänomen – mögliche persönliche Strategien und Fördermaßnahmen am Arbeitsmarkt (4. Klasse);
 Interessenvertretungen und Grundlagen des Arbeits- und Sozialrechts (4. Klasse);
 Basisqualifikationen als Ausgangspunkt für Spezialisierungen und Weiterbildungsmöglichkeiten (4. Klasse);
 steigende Bedeutung von sozialen Kompetenzen (Kommunikations- und Kooperationsfähigkeit, Tragen von Verantwortung usw.) im Berufs- und Wirtschaftsleben (4. Klasse).
-- - sich in den verschiedenen Berufsbereichen zurecht finden lernen, Charakteristika erkennen und nach eigenem Interesse vertiefte Einblicke in ausgewählte Berufe gewinnen (3. und 4. Klasse):
+- – sich in den verschiedenen Berufsbereichen zurecht finden lernen, Charakteristika erkennen und nach eigenem Interesse vertiefte Einblicke in ausgewählte Berufe gewinnen (3. und 4. Klasse):
 Berufe nach bestimmten Kriterien Berufsfeldern zuordnen (3. und 4. Klasse);
 persönlich ausgewählte Berufe und Arbeitsbereiche erkunden, Erkenntnisse ableiten und mit persönlichen Einstellungen und Haltungen in Zusammenhang bringen (3. Klasse);
 die Arbeits- und Berufswelt erfahren, Realbegegnungen (3. und 4. Klasse);
 selbstständiges Einholen und kritisches Auseinandersetzen mit berufsrelevanten Informationen (3. und 4. Klasse).
-- - Erwartungshaltungen und Beeinflussungen von außen wahrnehmen, ergründen und in ihrer Wirkung einschätzen lernen (3. und 4. Klasse):
+- – Erwartungshaltungen und Beeinflussungen von außen wahrnehmen, ergründen und in ihrer Wirkung einschätzen lernen (3. und 4. Klasse):
 äußere Einflüsse auf die Entwicklung des Berufswunsches (3. Klasse);
 geschlechtsspezifische Vorurteile (Rollenbilder, geschlechtsspezifische Arbeitsteilung usw.) (3. Klasse);
 Lebens- und Berufsbiographien (3. Klasse);
 Statistiken und Datenmaterial zu beruflichen Positionen, Einkommenshöhen, Arbeitsplatz- und Ausbildungsangebot usw. (4. Klasse).
-- - die vielfältigen Ausbildungswege in Österreich mit ihren besonderen Anforderungen und Bildungsabschlüssen charakterisieren können sowie über Eintritts- und Übertrittsprobleme Bescheid wissen, um einen für sie richtigen Ausbildungsweg zu finden und sich darauf vorbereiten zu können (3. Klasse/2. Semester und 4. Klasse/1. Semester):
+- – die vielfältigen Ausbildungswege in Österreich mit ihren besonderen Anforderungen und Bildungsabschlüssen charakterisieren können sowie über Eintritts- und Übertrittsprobleme Bescheid wissen, um einen für sie richtigen Ausbildungsweg zu finden und sich darauf vorbereiten zu können (3. Klasse/2. Semester und 4. Klasse/1. Semester):
 Angebotsprofile und Eingangsvoraussetzungen der weiterführenden Schulen bzw. Schulstufen sowie der Lehre, Inhalte und Abschlüsse (3. Klasse);
 Aufnahmeverfahren der Schulen und Betriebe, zB Tests, Bewerbungen (4. Klasse);
 Kombination von Theorie und Praxis in den Ausbildungswegen (4. Klasse);
@@ -4699,9 +4700,9 @@ Schulabbruch und daraus resultierende Konsequenzen (4. Klasse);
 Bildungsabschlüsse und Berufschancen (3. Klasse);
 Umstiegsmöglichkeiten und Anrechenbarkeiten, Zugangsbedingungen in weitere aufbauende Ausbildungen (Kolleg, Fachhochschule, ...) exemplarisch kennenlernen (4. Klasse);
 Notwendigkeit und Angebote lebensbegleitender Weiterbildung (3. Klasse).
-- - Beratungseinrichtungen, die Hilfe für die Planung der beruflichen Ausbildung anbieten, kennen lernen und das Angebot für sich nutzen können (4. Klasse):
+- – Beratungseinrichtungen, die Hilfe für die Planung der beruflichen Ausbildung anbieten, kennen lernen und das Angebot für sich nutzen können (4. Klasse):
 Schülerberatung, Schulpsychologie; Arbeitsmarktservice, Arbeiterkammer, Wirtschaftskammer; Projekte, Förderprogramme; sonstige Beratungs- und Informationsquellen.
-- - schwierige berufliche Situationen für bestimmte Gruppen erkennen, Zusammenhänge und mögliche Gründe dafür überlegen, Veränderungsmöglichkeiten aufzeigen und diskutieren können (4. Klasse):
+- – schwierige berufliche Situationen für bestimmte Gruppen erkennen, Zusammenhänge und mögliche Gründe dafür überlegen, Veränderungsmöglichkeiten aufzeigen und diskutieren können (4. Klasse):
 Berufsbiographien (zB Ausländer/innen, Behinderte, ältere Arbeitnehmer/innen);
 gesetzliche Bestimmungen, zB Ausländerbeschäftigungsgesetz, Behinderteneinstellgesetz;
 Förderung des Integrationsgedankens.
@@ -4722,7 +4723,7 @@ Die Lehrerin bzw. der Lehrer soll Initiative, Selbstständigkeit, Selbsttätigke
 **Lehrstoff:**
 Im Folgenden werden die grundsätzlichen Zielstellungen der in Frage kommenden Unterrichtsgegenstände benannt. Die konkrete inhaltliche Ausprägung des Lehrstoffes hat an der Schule zu erfolgen.
 **Spezielle Interessen- und Begabungsförderung:**
-Anlass- und bedarfsorientiert sind - entsprechend den Interessen und Begabungen der Schülerinnen und Schüler - Schwerpunkte aus folgenden Zielstellungen zu wählen:
+Anlass- und bedarfsorientiert sind – entsprechend den Interessen und Begabungen der Schülerinnen und Schüler – Schwerpunkte aus folgenden Zielstellungen zu wählen:
 Die Schülerinnen und Schüler sollen ihre grundlegenden kommunikativen und kreativen Fähigkeiten erproben und erweitern und dabei die vielfältigen Möglichkeiten der persönlichen Ausdrucksfähigkeit entdecken.
 In Auseinandersetzung mit sozialen und politischen Fragestellungen sollen sie Verständnis für gesellschaftliche bzw. historische Zusammenhänge sowie verantwortungsbewusstes, tolerantes und demokratisches Verhalten entwickeln.
 In Auseinandersetzung mit den Gesetzmäßigkeiten der Natur, mit technologischen Gestaltungsmöglichkeiten und Umweltfragen sollen sie ihre Handlungskompetenz erweitern und ihre Wertvorstellungen weiterentwickeln.
@@ -4761,8 +4762,8 @@ Siehe den Lehrplan des Pflichtgegenstandes “Geometrisches Zeichnen” im Absch
 **Bildungs- und Lehraufgabe:**
 Vorrangiges Bildungsziel für Schülerinnen und Schüler aus zweisprachigen Lebenszusammenhängen ist die Erreichung eines hohen Grades der Zweisprachigkeit (Muttersprache und Deutsch). Da sie zwei Primärsprachen erlernen, ergeben sich grundsätzlich analoge Bildungs- und Lehraufgaben wie im Deutschunterricht. Es wird daher auf die betreffenden Stellen des Lehrplanes für Deutsch verwiesen, spezifische bzw. über den Deutschunterricht hinausgehende Aspekte werden explizit ausgeführt:
 Der muttersprachliche Unterricht soll helfen,
-- - über die Förderung einer positiven Einstellung zur Zweisprachigkeit die Identität zu stärken und den Integrationsprozess zu unterstützen,
-- - über die Auseinandersetzung mit der Herkunft und der aktuellen Lebenswelt sowie der Aufarbeitung der bikulturellen/zweisprachigen Erfahrungen Brücken zwischen Kulturen und Generationen zu schlagen.
+- – über die Förderung einer positiven Einstellung zur Zweisprachigkeit die Identität zu stärken und den Integrationsprozess zu unterstützen,
+- – über die Auseinandersetzung mit der Herkunft und der aktuellen Lebenswelt sowie der Aufarbeitung der bikulturellen/zweisprachigen Erfahrungen Brücken zwischen Kulturen und Generationen zu schlagen.
 Beiträge zu den Bildungsbereichen:
 Die Beiträge des muttersprachlichen Unterrichts sind analog jenen des Deutschunterrichts.
 Mensch und Gesellschaft (zusätzlicher Beitrag):
@@ -4775,28 +4776,28 @@ Für das Herausarbeiten von Gemeinsamem und Unterschiedlichem, von Berührungen 
 Der heterogenen Sprachkompetenz der Schülerinnen und Schüler kann durch verschiedene Lernformen (selbsttätiges Lernen, Lernen im Tandem oder in Gruppen, Projektlernen, ...) begegnet werden.
 Da die Beherrschung der Muttersprache die Basis für den Erwerb von Fremdsprachen darstellt, ist Koordination mit dem Fremdsprachenunterricht notwendig. Kontrastive Reflexionen über Gemeinsamkeiten und Unterschiede sowie Interferenzen zwischen dem Deutschen, der Muttersprache und der Fremdsprache sind geeignet, Verwechslungen hintanzuhalten und den Lernertrag zu sichern.
 Inhaltliches Reproduzieren von verschiedenen Textsorten in der Muttersprache sowie in Deutsch (schriftlich wie mündlich) sind geeignet, für Interferenzen zu sensibilisieren und sie schließlich zu vermeiden.
-Die Vermittlung eines grundlegenden philosophischen Rüstzeugs - Einführung in die Verwendung von Wörterbüchern, morphologischen Tabellen und Nachschlagewerken - bereits vom Beginn des muttersprachlichen Unterrichts an ist geeignet, die Selbstständigkeit und Sicherheit vor allem bei schriftlichen Arbeiten und beim (inhaltsbezogenen) Lesen zu fördern.
+Die Vermittlung eines grundlegenden philosophischen Rüstzeugs – Einführung in die Verwendung von Wörterbüchern, morphologischen Tabellen und Nachschlagewerken – bereits vom Beginn des muttersprachlichen Unterrichts an ist geeignet, die Selbstständigkeit und Sicherheit vor allem bei schriftlichen Arbeiten und beim (inhaltsbezogenen) Lesen zu fördern.
 **Lehrstoff:**
 Die Einstellung der Schülerinnen und Schüler zu ihrer Muttersprache sowie zum Deutschen ist auf Grund der jeweiligen Sozialisationsbedingungen unterschiedlich. Ähnlich verhält es sich bei den sprachlichen Voraussetzungen. Daher kann der Lehrstoff nur bedingt nach Klassen bzw. Schulstufen eingeteilt werden.
 Über den Deutschunterricht hinausgehende Aufgabenbereiche sind:
-- - Entwicklung und Festigung einer funktionalen schriftlichen wie mündlichen Zweisprachigkeit in verschiedensten Situationen, Anwendungsbereichen und funktionalen Stilen.
-- - Sensibilisierung für sprachliche Richtigkeit (bei der Aussprache, bei der Rechtschreibung, in der Grammatik, Syntax und Semantik, Lexik, in der Stilistik), insbesondere vor dem Hintergrund der Interferenzen zwischen der Muttersprache und dem Deutschen auf der Basis der Reflexion und Analyse über die eigene Sprachverwendung (der Muttersprache und des Deutschen).
-- - Erweiterung der Begiffsbildung und des Fachwortschatzes mit dem Ziel einer ausgeglichenen sprachlichen Entwicklung.
-- - Die Sprachbetrachtung soll zum Erkennen von Sprachstrukturen und zum Sprachvergleich (zB Ausdruck der Zeit, Handlungsverlauf, Rektion, Phraseologie) hinführen. Die Reflexion über Sprechakte und Redemittel, über Verwendungszusammenhänge (Sprachpragmatik), soll zu einer bewussten Sprachverwendung und gewählten Ausdrucksweise in der Muttersprache und im Deutschen führen und nachlässiges Sprachmischen verhindern helfen.
-- - Kompetenz in der Muttersprache erfordert ein Grundwissen über die Literatur, Landes- und Kulturkunde des Herkunftslandes, zweisprachige Kompetenz setzt voraus, dass die beteiligten Sprachen und Kulturen von den Schülerinnen und Schülern zueinander in Beziehung gesetzt werden können.
+- – Entwicklung und Festigung einer funktionalen schriftlichen wie mündlichen Zweisprachigkeit in verschiedensten Situationen, Anwendungsbereichen und funktionalen Stilen.
+- – Sensibilisierung für sprachliche Richtigkeit (bei der Aussprache, bei der Rechtschreibung, in der Grammatik, Syntax und Semantik, Lexik, in der Stilistik), insbesondere vor dem Hintergrund der Interferenzen zwischen der Muttersprache und dem Deutschen auf der Basis der Reflexion und Analyse über die eigene Sprachverwendung (der Muttersprache und des Deutschen).
+- – Erweiterung der Begiffsbildung und des Fachwortschatzes mit dem Ziel einer ausgeglichenen sprachlichen Entwicklung.
+- – Die Sprachbetrachtung soll zum Erkennen von Sprachstrukturen und zum Sprachvergleich (zB Ausdruck der Zeit, Handlungsverlauf, Rektion, Phraseologie) hinführen. Die Reflexion über Sprechakte und Redemittel, über Verwendungszusammenhänge (Sprachpragmatik), soll zu einer bewussten Sprachverwendung und gewählten Ausdrucksweise in der Muttersprache und im Deutschen führen und nachlässiges Sprachmischen verhindern helfen.
+- – Kompetenz in der Muttersprache erfordert ein Grundwissen über die Literatur, Landes- und Kulturkunde des Herkunftslandes, zweisprachige Kompetenz setzt voraus, dass die beteiligten Sprachen und Kulturen von den Schülerinnen und Schülern zueinander in Beziehung gesetzt werden können.
 Schriftliche Kommunikation:
-- - Entwicklung der sprachlichen Darstellung eigener Erfahrungen, Gefühle, Meinungen, Verfassen von sachbezogenen Texten und Konfrontation der Ausdrucksformen mit dem Deutschen.
-- - Sicherung der Rechtschreibung, Hintanhalten von Interferenzen mit dem Deutschen durch sprachliche Sensibilisierung.
+- – Entwicklung der sprachlichen Darstellung eigener Erfahrungen, Gefühle, Meinungen, Verfassen von sachbezogenen Texten und Konfrontation der Ausdrucksformen mit dem Deutschen.
+- – Sicherung der Rechtschreibung, Hintanhalten von Interferenzen mit dem Deutschen durch sprachliche Sensibilisierung.
 Mündliche Kommunikation:
-- - Erweiterung der Sprechfähigkeit und des Inventars des Sprachhandelns unter Bezugnahme auf eine Vielfalt von soziokommunikativen Situationen (situatives Sprachhandeln).
-- - Sensibilisierung für den Einsatz von sprachlichen Registern in der Muttersprache im Vergleich zum Deutschen.
+- – Erweiterung der Sprechfähigkeit und des Inventars des Sprachhandelns unter Bezugnahme auf eine Vielfalt von soziokommunikativen Situationen (situatives Sprachhandeln).
+- – Sensibilisierung für den Einsatz von sprachlichen Registern in der Muttersprache im Vergleich zum Deutschen.
 Lesefertigkeit:
-- - Lust am Lesen entwickeln, Vergleiche und Berührungspunkte mit der deutschsprachigen Literatur suchen.
-- - Vergleich von muttersprachlichem Original und deutscher Übersetzung.
+- – Lust am Lesen entwickeln, Vergleiche und Berührungspunkte mit der deutschsprachigen Literatur suchen.
+- – Vergleich von muttersprachlichem Original und deutscher Übersetzung.
 Sprachbetrachtung:
-- - Nachdenken über Sprechen und Sprache (Muttersprache und Deutsch) zur Festigung des Sprachbewusstseins und Förderung der Sicherheit des Sprachgebrauchs.
-- - Sich bewusst machen und versprachlichen, in welchen Sprachen sich die Lebenswelten der Schülerinnen und Schüler widerspiegeln.
-- - Sensibilisierung für das Phänomen der Sprachmischung mit dem Ziel, Interferenzen leichter zu bewältigen.
+- – Nachdenken über Sprechen und Sprache (Muttersprache und Deutsch) zur Festigung des Sprachbewusstseins und Förderung der Sicherheit des Sprachgebrauchs.
+- – Sich bewusst machen und versprachlichen, in welchen Sprachen sich die Lebenswelten der Schülerinnen und Schüler widerspiegeln.
+- – Sensibilisierung für das Phänomen der Sprachmischung mit dem Ziel, Interferenzen leichter zu bewältigen.
 **2. Oberstufe**
 **LEBENDE FREMDSPRACHE**
 **(Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)**
@@ -4836,9 +4837,9 @@ Der Lehrplan des entsprechenden Pflichtgegenstandes ist sinngemäß anzuwenden.
 **Bildungs- und Lehraufgabe:**
 Da Zweisprachigkeit als Sonderfall der Mehrsprachigkeit angesehen wird, ist als vorrangiges Bildungsziel das Erreichen eines möglich hohen Kompetenzniveaus in der Muttersprache anzustreben.
 Der muttersprachliche Unterricht soll,
-- - die muttersprachlichen und interkulturellen Fähigkeiten und Fertigkeiten der Schülerinnen und Schüler positiv stärken und weiter ausbauen
-- - durch stetes Bewusstmachen des positiven Potentials, das zweisprachigen Menschen innewohnt, die Identität und Persönlichkeitsentwicklung der Schülerinnen und Schüler stärken
-- - die bereits vorhandenen soziolinguistischen und pragmatischen Kompetenzen der Schülerinnen und Schüler nutzen und ihnen ihre Rolle als Brückenfunktionen in der Gesellschaft bewusst machen
+- – die muttersprachlichen und interkulturellen Fähigkeiten und Fertigkeiten der Schülerinnen und Schüler positiv stärken und weiter ausbauen
+- – durch stetes Bewusstmachen des positiven Potentials, das zweisprachigen Menschen innewohnt, die Identität und Persönlichkeitsentwicklung der Schülerinnen und Schüler stärken
+- – die bereits vorhandenen soziolinguistischen und pragmatischen Kompetenzen der Schülerinnen und Schüler nutzen und ihnen ihre Rolle als Brückenfunktionen in der Gesellschaft bewusst machen
 **Beiträge zu den Bildungsbereichen:**
 Wie Lehrplan des Pflichtgegenstandes Deutsch.
 **Didaktische Grundsätze:**
@@ -4865,10 +4866,10 @@ Siehe Abschnitt C (Freigegenstände) mit folgender Ergänzung:
 **DEUTSCH ALS ZWEITSPRACHE**
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler sollen
-- - die für schulisches Fortkommen und persönliche Entwicklung notwendige Sprach- und Lesekompetenz erwerben und festigen sowie ihre Kommunikationsfähigkeit in Deutsch verfeinern
-- - unter Berücksichtigung der kommunikativen Angemessenheit der Redemittel sowie der formalen Richtigkeit unterschiedliche alltägliche und aus ihrer Lebenswelt resultierende Sprechakte realisieren können
-- - schrittweise unter besonderer Beachtung der Regelhaftigkeit die Standardsprache gewandt schriftlich und mündlich einsetzen können
-- - aus Texten persönlich und für den Lernkontext relevante Informationen entnehmen und diese dann situationsgerecht verarbeiten können.
+- – die für schulisches Fortkommen und persönliche Entwicklung notwendige Sprach- und Lesekompetenz erwerben und festigen sowie ihre Kommunikationsfähigkeit in Deutsch verfeinern
+- – unter Berücksichtigung der kommunikativen Angemessenheit der Redemittel sowie der formalen Richtigkeit unterschiedliche alltägliche und aus ihrer Lebenswelt resultierende Sprechakte realisieren können
+- – schrittweise unter besonderer Beachtung der Regelhaftigkeit die Standardsprache gewandt schriftlich und mündlich einsetzen können
+- – aus Texten persönlich und für den Lernkontext relevante Informationen entnehmen und diese dann situationsgerecht verarbeiten können.
 **Didaktische Grundsätze:**
 Diese Grundsätze können sowohl als Orientierung für den regulären Deutschunterricht als auch für den Förderunterricht für Schülerinnen und Schüler mit anderer Erstsprache als Deutsch dienen. In erster Linie sind sie aber auf ein unterstützendes Sprachtraining für Schülerinnen und Schüler mit anderer Erstsprache als Deutsch anzuwenden.
 Auf die unterschiedlichen Lernvoraussetzungen der Schülerinnen und Schüler und auf Schwierigkeiten, die sich aus den Unterschieden zu ihrer jeweiligen Muttersprache ergeben, ist durch geeignete Individualisierungsmaßnahmen einzugehen.
@@ -4878,21 +4879,21 @@ Die Schulung der mündlichen und schriftlichen Ausdrucksfähigkeit hat einen Sch
 Darüber hinaus ist auch auf die normative Sprachrichtigkeit im Sinne eines unterstützenden Sprachtrainings Deutsch besonderer Wert zu legen. Grammatikwissen unterstützt den schriftlichen und mündlichen Texterstellungsprozess und die Textkompetenz, fördert die Orientierung in den Systemen anderer Sprachen und befähigt zur kritischen Analyse von sprachlichen Erscheinungen. Auszugehen ist dabei von Themen aus der Realität der Schülerinnen und Schüler (vgl. den Lehrplan des Pflichtgegenstandes Deutsch, Didaktische Grundsätze).
 **Lehrstoff:**
 **5. Klasse:**
-- - Schriftliche Kommunikation: vorbereitendes Training für Textzusammenfassung und Beschreibung sowie Heranführen an die Produktion sachorientierter Textsorten
-- - Mündliche Kommunikation: phonetisch bewusste Verwendung der Standardsprache; formal korrektes Zusammenfassen von Gelesenem und Gehörtem und dessen Wiedergabe aus dem Gedächtnis
-- - Wortschatzübungen zu Themenbereichen aus Alltag, Lebenswelt und Beruf
-- - Erweiterung von Lese- und Hörverständnis mit Hilfe authentischer Texte (Steigerung des sinnhaften Textverstehens)
-- - Normative Sprachrichtigkeit: Training und Sicherung der korrekten Orthografie, differenzierte Auswahl problematischer Rechtschreibbereiche; Training und Sicherung der zentralen Sprachstrukturen des Deutschen, insbesondere vertiefendes Training der Deklination und Konjugation
+- – Schriftliche Kommunikation: vorbereitendes Training für Textzusammenfassung und Beschreibung sowie Heranführen an die Produktion sachorientierter Textsorten
+- – Mündliche Kommunikation: phonetisch bewusste Verwendung der Standardsprache; formal korrektes Zusammenfassen von Gelesenem und Gehörtem und dessen Wiedergabe aus dem Gedächtnis
+- – Wortschatzübungen zu Themenbereichen aus Alltag, Lebenswelt und Beruf
+- – Erweiterung von Lese- und Hörverständnis mit Hilfe authentischer Texte (Steigerung des sinnhaften Textverstehens)
+- – Normative Sprachrichtigkeit: Training und Sicherung der korrekten Orthografie, differenzierte Auswahl problematischer Rechtschreibbereiche; Training und Sicherung der zentralen Sprachstrukturen des Deutschen, insbesondere vertiefendes Training der Deklination und Konjugation
 **6. Klasse:**
-- - Schriftliche Kommunikation: vorbereitendes Training zum Verfassen von Gebrauchstexten (Dokumentation, Protokoll, Alltagsschriftverkehr); schrittweises Heranführen an das Strukturieren und Argumentieren
-- - Mündliche Kommunikation: Phonetisch bewusste Verwendung der Standardsprache; Übungen zur Wortschatzerweiterung zu ausgewählten Themen; Rollenspiel zur Argumentation mit vorbereiteten Strukturen;
-- - Erweiterung von Lese- und Hörverständnis mit Hilfe authentischer Texte (Steigerung des sinnhaften Textverstehens)
-- - Normative Sprachrichtigkeit: vertiefendes Training zu ausgewählten Kapiteln der Orthografie und Problembereichen der Sprachstruktur des Deutschen
+- – Schriftliche Kommunikation: vorbereitendes Training zum Verfassen von Gebrauchstexten (Dokumentation, Protokoll, Alltagsschriftverkehr); schrittweises Heranführen an das Strukturieren und Argumentieren
+- – Mündliche Kommunikation: Phonetisch bewusste Verwendung der Standardsprache; Übungen zur Wortschatzerweiterung zu ausgewählten Themen; Rollenspiel zur Argumentation mit vorbereiteten Strukturen;
+- – Erweiterung von Lese- und Hörverständnis mit Hilfe authentischer Texte (Steigerung des sinnhaften Textverstehens)
+- – Normative Sprachrichtigkeit: vertiefendes Training zu ausgewählten Kapiteln der Orthografie und Problembereichen der Sprachstruktur des Deutschen
 **7. Klasse:**
-- - Schriftliche Kommunikation: Erarbeiten von Strukturen für komplexes Argumentieren und Appellieren
-- - Mündliche Kommunikation: phonetisch bewusste Verwendung der Standardsprache; situationsadäquate Verwendung des Fachwortschatzes
-- - Erweiterung von Lese- und Hörverständnis mit Hilfe authentischer Texte (Steigerung des sinnhaften Textverstehens)
-- - Normative Sprachrichtigkeit: vertiefendes Training zu ausgewählten Kapiteln der Grammatik und Stilistik“
+- – Schriftliche Kommunikation: Erarbeiten von Strukturen für komplexes Argumentieren und Appellieren
+- – Mündliche Kommunikation: phonetisch bewusste Verwendung der Standardsprache; situationsadäquate Verwendung des Fachwortschatzes
+- – Erweiterung von Lese- und Hörverständnis mit Hilfe authentischer Texte (Steigerung des sinnhaften Textverstehens)
+- – Normative Sprachrichtigkeit: vertiefendes Training zu ausgewählten Kapiteln der Grammatik und Stilistik“
 **E. FÖRDERUNTERRICHT**
 **1. Unterstufe**
 Siehe zweiter Teil Abschnitt “Förderunterricht
@@ -4902,7 +4903,7 @@ Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetz
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes im betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1/lF
-<!-- {"label":"Anl. 1/lF","id":"NOR40082218","since":"2006-09-01","amended_by":"BGBl. II Nr. 321/2006"} -->
+<!-- {"label":"Anl. 1/lF","id":"NOR40143600","since":"2012-10-25","amended_by":"BGBl. II Nr. 352/2012"} -->
 
 **Anlage A/lF**
 **LEHRPLAN DES GYMNASIUMS MIT DRITTER LEBENDER FREMDSPRACHE AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
@@ -4937,11 +4938,11 @@ Wie Lehrplan des Gymnasiums.
 | Physik | - | 2 | 2 | 2 | 6 | (III) |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40082218/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40082218/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40143600/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40143600/image001.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 31 | 32 | 36 | 130 |
-| /Dokumente/Bundesnormen/NOR40082218/image002.png |
+| /Dokumente/Bundesnormen/NOR40143600/image002.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 136 |
 _________________
@@ -4967,7 +4968,7 @@ Wie Lehrplan des Gymnasiums, Anlage A, mit folgender Ergänzung bzw. Änderung:
 **Bildungs- und Lehraufgabe, didaktische Grundsätze:**
 Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache (Erste, Zweite).
 Die im Umgang mit der ersten, gegebenenfalls auch mit einer zweiten lebenden Fremdsprache gewonnenen Erfahrungen und erworbenen Lernstrategien sind für die dritte Fremdsprache zu nutzen (Tertiärspracheneffekt).
-Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” des Dritten Teiles zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist nach Maßgabe der Aufgabenstellungen zu ermöglichen.
+Für jene Klassen, an welchen die teilzentrale standardisierte Reifeprüfung (gemäß § 78b, § 82c bzw. § 82 Abs. 5p Z 2 lit. a und b SchUG in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2012) durchgeführt werden wird, findet für den Zeitrahmen von Schularbeiten der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe die Vorlage und Bearbeitung der Aufgabenbereiche (rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“) in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen können, in der vorletzten und letzten Schulstufe zu erfolgen haben. In den standardisierten Fremdsprachen ist die Verwendung von Hilfsmitteln nicht zulässig. In nicht standardisierten Fremdsprachen ist die Verwendung eines (elektronischen) Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 **Lehrstoff:**
 Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache.
 Kompetenzniveaus und Lernjahre
@@ -6890,7 +6891,7 @@ Der Zeitrahmen für die Durchführung von Schularbeiten beträgt:
 Wie Lehrplan des Pflichtgegenstandes Sportkunde (Anlage A/sp).
 
 ## Anl. 1/w
-<!-- {"label":"Anl. 1/w","id":"NOR40101284","since":"2008-08-13","amended_by":"BGBl. II Nr. 290/2008"} -->
+<!-- {"label":"Anl. 1/w","id":"NOR40145155","since":"2012-10-25","amended_by":"BGBl. II Nr. 352/2012"} -->
 
 **Anlage A/w**
 **LEHRPLAN DES WERKSCHULHEIMS**
@@ -6922,7 +6923,7 @@ Wie Anlage A.
 | Physik | 5-9 | (III) |
 | Musikerziehung | 6-11 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken | /Dokumente/Bundesnormen/NOR40101284/image001.png | - | - | 10+102a) | IV |
+| Technisches Werken | /Dokumente/Bundesnormen/NOR40145155/image001.png | - | - | 10+102a) | IV |
 | Textiles Werken | IV |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
@@ -6954,7 +6955,7 @@ Wie Anlage A.
 | Physik | - | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40101284/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40145155/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
 | Textiles Werken 2) | - | - |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 13 | (IVa) |
 | Verbindliche Übung |
@@ -6983,11 +6984,11 @@ Wie Anlage A.
 | Darstellende Geometrie | - | - | - | 1 | 3 | 4 | (II) |
 | Psychologie und Philosophie | - | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | - | 2 | II |
-| Musikerziehung | /Dokumente/Bundesnormen/NOR40101284/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
+| Musikerziehung | /Dokumente/Bundesnormen/NOR40145155/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
 | Bildnerische Erziehung |
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | 10 | (IVa) |
 | Summe der Pflichtgegenstände | 24 | 27 | 25 | 18 | 28 | 122 |
-| /Dokumente/Bundesnormen/NOR40101284/image002.png |
+| /Dokumente/Bundesnormen/NOR40145155/image002.png |
 | b) Wahlpflichtgegenstände | 8 | 8 |
 **Gesamtwochenstundenzahl a) + b) 130**
 _______________________
@@ -7012,26 +7013,32 @@ _______________________
 | Biologie und Umweltkunde 1) | - | - | 2 | 2 | 4 | III |
 ___________
 1) Für die Reifeprüfung müssen die Wahlpflichtgegenstände über zwei Jahre gewählt werden.
+| c) Pflichtgegenstände für die Handwerksausbildung | Klassen- und Wochenstunden | Summe | LVG |
+| 5. Klasse | 6. Klasse | 7. Klasse | 8. Klasse |
+| aa) Maschinenbautechnik |
+| Werkstätte und Produktionstechnik | 10 | 10 | 13 | 12 | 45 | VI |
+| Fachkunde | 4 | 5 | 3 | 2 | 14 | I |
+| Konstruktionslehre | 2 | 2 | 2 | 1 | 7 | I |
+| Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
+| bb) Mechatronik |
+| Werkstätte und Produktionstechnik | 10 | 7 | 10 | 9 | 36 | VI |
+| Fachkunde | 7 | 5 | 3 | 3 | 18 | I |
+| Werkstättenlabor | - | 4 | 4 | 4 | 12 | III |
+| Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
+| cc) Tischlereitechnik |
+| Werkstätte und Produktionstechnik | 11 | 11 | 14 | 14 | 50 | VI |
+| Fachkunde (Werkzeug-, Material- und Stilkunde) | 2 | 3 | 1 | 1 | 7 | I |
+| Fachzeichnen und Konstruktionslehre | 3 | 2 | 3 | 1 | 9 | I |
+| Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
+| Summe | 16/17/16 | 17/16/16 | 18/17/18 | 18/19/19 | 69 |
 d) Freigegenstände
 Wie Anlage A.
 e) Unverbindliche Übungen
 Wie Anlage A.
-| c) Pflichtgegenstände für die Handwerksausbildung | Wochenstunden | Summe | Lehrverpflich-tungsgruppe 1) |
-| 5. Kl. | 6. Kl. | 7 Kl. | 8. Kl. |
-| Werkstätte |
-| Elektronik | 10 | 11 | 15 | 13 | 49 | (Va) |
-| Mechatronik | 10 | 10 | 15 | 14 | 49 | (Va) |
-| Tischlerei | 11 | 11 | 15 | 15 | 52 | (Va) |
-| Fachkunde |
-| Elektronik | 5 | 4 | 3 | 3 | 15 | I |
-| Mechatronik | 4 | 3 | 2 | 1 | 10 | I |
-| Tischlerei | 2 | 2 | 1 | 1 | 6 | I |
-| Konstruktionslehre |
-| Elektronik | 2 | 2 | I |
-| Mechatronik | 2 | 2 | 2 | 1 | 7 | I |
-| Tischlerei | 3 | 2 | 2 | 1 | 8 | I |
-| Betriebswirtschaftslehre | 3 | 3 | III |
-| Summe | 17/16/16 | 15/15/15 | 18/19/18 | 19/19/20 | 69 |
+| „f) Pflichtpraktikum für die Handwerksausbildung |
+| aa) Maschinenbautechnik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
+| bb) Mechatronik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
+| cc) Tischlereitechnik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
 **FÜNFTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 Siehe Anlage A.
@@ -7119,497 +7126,679 @@ Hören, an Gesprächen teilnehmen, zusammenhängendes Sprechen, Schreiben, Lesen
 **bb) zur Vertiefung und Erweiterung des Bildungsinhaltes von Pflichtgegenständen**
 Wie Anlage A mit dem Zusatz, dass die Wahl der Gegenstände Latein, Geographie und Wirtschaftskunde sowie Biologie und Umweltkunde ist nur für die 8. und 9. Klasse zulässig ist.
 **c) Pflichtgegenstände für die Handwerksausbildung**
-**aa) Elektronik**
-**ELEKTRONIK**
-**WERKSTÄTTE**
+**aa) Maschinenbautechnik**
+**WERKSTÄTTE UND PRODUKTIONSTECHNIK**
 **Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen im Werkstättenunterricht folgende Ziele erreichen:
-- - technische Unterlagen verständnisvoll lesen und anwenden können
-- - Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden können
-- - die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen können
-- - die erforderlichen Materialien auswählen und überprüfen können
-- - elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen können
-- - Leiterplatten entwerfen, herstellen, bestücken, zusammenbauen, prüfen und instand setzen können
-- - Messanlagen, Steueranlagen, Regelanlagen und Signalanlagen zusammenbauen, verdrahten, prüfen und instand setzen können
-- - Computer und elektrische Prozessleitsysteme für Geräte, Maschinen und Anlagen programmieren, prüfen, in Betrieb nehmen und warten können
-- - elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen können Fehler, Mängel und Störungen an elektronischen Bauteilen, Baugruppen, Geräten und Prozessleitsystemen aufsuchen, eingrenzen und beseitigen können
-- - Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen können
-- - technische Daten über den Arbeitsablauf und die Arbeitsergebnisse erfassen und dokumentieren und andere Personen wie zB Kunden über Einsatz, Anwendung und Wartung von elektronischen Baugruppen, Geräten und Prozessleitsystemen beraten können
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+- - technische Unterlagen lesen, beschreiben und anwenden.
+- - Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden.
+- - die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen.
+- - die erforderlichen Materialien auswählen und überprüfen.
+- - elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen.
+- - elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen. Sie sollen Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen.
+- - Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen.
 **Didaktische Grundsätze:**
-Die Anwendbarkeit in der Praxis ist das wichtigste Kriterium für die Unterrichtsgestaltung. Die Schülerinnen und Schüler sind zu Qualitätsbewusstsein zu führen, wobei auf Nachhaltigkeit bei der Entwicklung von neuen Produkten besonderes Augenmerk zu legen ist. Neben den fachlichen Kenntnissen und Fertigkeiten ist die Persönlichkeitsbildung der Schülerinnen und Schüler besonders zu beachten. Die für Fachkräfte erforderlichen Schlüsselqualifikationen sind daher durch entsprechende Kompetenzen zu unterstützen:
-- - Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit (Sozialkompetenz)
-- - Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit (Selbstkompetenz)
-- - Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit in der Fremdsprache Englisch (Methodenkompetenz)
-- - selbstgesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien (Lernkompetenz)
-- - mit Hilfe der Informations- und Kommunikationstechnologien neue Bauteile und Technologien kennen lernen (Recherchenkompetenz)
+Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Die Schülerinnen und Schüler sollen ein Qualitätsbewusstsein entwickeln und dabei stets die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards beachten. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten soll besonderes Augenmerk gelegt werden.
+Bei der Ausbildung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten. Um ihnen die für eine Fachkraft erforderlichen Schlüsselqualifikationen zu vermitteln, ist der Erwerb folgender Kompetenzen wichtig:
+- - Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
+- - Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
+- - Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
+- - Lernkompetenz (wie Selbstgesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
+- - Recherchenkompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
 **Lehrstoff:**
-**5. Klasse:**
-- - Handhaben und Instandhalten der zu verwendenden Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe
-- - grundlegende Fertigkeiten in der Werkstoffbearbeitung wie Messen, Anreißen, Feilen, Sägen, Bohren, Senken, Gewindeschneiden, Nieten, Richten, Biegen, Löten, Schweißen, Kleben, maschinelles Gewindeschneiden, einfaches Drehen und Fräsen
-- - Zurichten, Anschließen und Verlegen von Leitungen
-- - Herstellen von elektrischen Verbindungen
-- - Handhaben von Mess- und Prüfgeräten
-- - Anfertigung einfacher Baugruppen
-- - Einsatz von CAD und CAM Systemen
-- - Einsatz der Messgeräte in der Gleichstrom- und Wechselstromtechnik
-- - Anfertigen von Mess- und Übernahmeprotokollen
-- - Grundkenntnisse über Herstellung und Reparatur von Leiterplatten
-- - Kenntnisse über SMD Technik
-- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
-- - Grundkenntnisse des Qualitätsmanagements
-- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
-**6. Klasse:**
-- - Grundkenntnisse der Projektarbeit
-- - Anfertigung von Abschirmungen
-- - Anfertigung von Prüfeinrichtungen
-- - Messen von elektrischen und berufstypischen nichtelektrischen Größen
-- - Anfertigen, Lesen und Interpretieren von Montage-, Fertigungs-, Schalt-, Anschluss- und Stromlaufplänen sowie Schaltzeitdiagrammen
-- - Kenntnisse der Bauelemente in Analog- und Digitaltechnik
-- - Zusammenbauen, Justieren und Reparieren von elektromechanischen Bauelementen
-- - Herstellen, Inbetriebnahme und Reparatur analoger und digitaler Schaltungen
-- - technische Kenntnis und Handhabung von PCs
-- - Grundkenntnisse über SPS
-- - Interpretation von Schaltungs- und Bauteilapplikationen
-- - Anwendung von Simulationen im Analog- und Digitalbereich
-- - Messungen mit dem Oszilloskop
-- - Grundlagen der Mikrokontrollerprogrammierung
-- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
-- - Kenntnisse und Anwendung des Qualitätsmanagements
-- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
-**7. Klasse:**
-- - Anwendungen von Abschirmungen und EMV Messungen
-- - Anfertigen von Prüfeinrichtungen
-- - Leistungsmesstechnik
-- - Anfertigen, Inbetriebnahme und Reparatur von analogen und digitalen Schaltungen mit komplexen Halbleiterbauelementen
-- - Projektarbeiten mit Mikrokontrollern
-- - systematisches Aufsuchen von Störungen an elektrischen und elektromechanischen Geräten
-- - Anwendung der elektrischen Messtechnik, Steuerungstechnik und Regeltechnik
-- - Anwendung von Sensoren und Aktoren
-- - EMV und ESV Messungen
-- - Sicherheitsmessungen an elektrischen Anlagen
-- - Programmierung von SPS und Regelanlagen
-- - Programmieren von Kontrollern in strukturierter Sprache
-- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
-- - Kenntnisse und Anwendung des Qualitätsmanagements
-- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
-**8. Klasse:**
-- - einfache Schaltungsentwicklung
-- - Testaufbau für die Hausarbeit im Technikerprojekt
-- - strukturiertes Programmieren von SPS, Regelanlagen und Kontrollerschaltungen
-- - Arbeitsvorbereitung für das Technikerprojekt
-- - Fertigung des Technikerprojektes nach der Hausarbeit
-- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
-- - Kenntnisse und Anwendung des Qualitätsmanagements
-- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
+5. Klasse:
+Mechanischer Teil
+- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz
+- - Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden
+- - Biegen, Richten, Treiben, Falzen, Strecken
+- - Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine, einfaches Härten, Härteprüfung
+Elektrotechnischer Teil
+- - Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen, Handhaben von Mess- und Prüfgeräten.
+- - Einsatz der Messgeräte in der Gleichstrom- und Wechselstromtechnik sowie Anschließen und Inbetriebnahme von elektrischen Geräten.
+- - Einfache Reparaturen von elektrischen und elektronischen Geräten und Kenntnisse von facheinschlägigen englischen Fachausdrücken.
+- - Grundkenntnisse des Qualitätsmanagements und Kenntnisse der einschlägigen Sicherheitsvorschriften von Normen und Umweltstandards.
+6. Klasse:
+Mechanischer Teil
+- - Weichlöten, Hartlöten, Kunststoffbearbeitung, Wärmebehandlung von Stahl.
+Elektroschweißen:
+- - Bedienung und Wartung der SG-Schweißgeräte, Elektrodenschweißen Sicherheitsvorschriften
+- - Vermeiden von Schweißspannungen, Schweißnahtvorbereitung
+- - Üben verschiedener Nahtarten, Schweißen von Stahl, Gusseisen und NE-Metallen
+Autogenschweißen:
+- - Sicherheitsvorschriften, Bedienung und Wartung der Schweißanlage, Schweißnahtvorbereitung
+- - Üben verschiedener Nahtarten
+Brennschneiden:
+- - Handgeführter Schneidbrenner, Einstellen der Schneidflamme, Brennschneiden mit dem Brennschneidgerät
+Plasmaschneiden:
+- - Bedienung und Wartung des Schneidgerätes
+Winkelschleifer:
+- - Fachgerechte Handhabung, Unfallverhütung
+Kleben von Metallen:
+- - Klebstoffe, Reinigungsmittel, Schadensverhütung
+Drehen mit konventionellen Drehmaschinen:
+- - Einstechen, Abstechen, Rändeln, Schneiden eingängiger metrischer Innen- und Außengewinde, Kegel und Formdrehen, zwischen Spitzen drehen, Schleifen von HSS-Drehmeißeln
+Flächenschleifen:
+- - Wartung und Bedienung der Flächenschleifmaschine
+Rundschleifen:
+- - Wartung und Bedienung der Flächenschleifmaschine
+Stahlbau:
+- - Schneiden und Abkanten von Blechen, Bau-, Konstruktions- und Kunstschlosserarbeiten, Schmieden
+7. Klasse
+Mechanischer Teil
+Drehen:
+- - Arbeiten mit Stirnseitenmitnehmer, Lünette, Kegellineal, Plan- und Aufspannscheibe
+- - Toleranzen drehen, Stoßen von Passfedernuten
+- - Außermittigdrehen, ein- und mehrgängige metrische und zöllige Gewinde drehen
+Fräsen:
+- - Teilarbeiten, Stoßarbeiten
+- - Arbeiten mit dem Zentrikator und Ausdrehapparat
+- - Fräsarbeiten mit Scheibenfräser, Kreissägeblatt und langem Fräsdorn
+- - Verzahnungen fräsen
+CNC-Technik:
+- - Bedienung und Wartung von CNC-Maschinen
+- - Vermessen von Werkzeug und Werkstück
+- - Programmierung verschiedener Betriebsarten und Fertigung einfacher Drehwerkstücke, und 2DFräswerkstücke
+CAD/CAM:
+- - Erstellen eines Werkstück-Programmes mittels eines CAM-Systems
+Werkzeugbau:
+- - Herstellen einfacher Schnittwerkzeuge
+Installationstechnik:
+- - Grundkenntnisse und Grundfertigkeiten im Aufbau einer einfachen Wasserleitungsinstallation
+Arbeitsvorbereitung:
+- - PC-gestützte Auftragsbearbeitung
+- - Vor- und Nachkalkulation, Lagerverwaltung, Grundlagen des Beschaffungswesens
+Stahlbau:
+- - Stahlbauarbeiten mit erhöhtem Schwierigkeitsgrad
+Automatisierungstechnik:
+- - Steuer- und Regeltechnik, Aufbau und Funktion von pneumatischen, elektropneumatischen und elektrohydraulischen Steuerungen
+- - Grundlegendes zum Schaltplanlesen und Schaltplanentwerfen
+- - Aufbau und Funktion von elektropneumatischen Steuerungen
+8. Klasse
+Mechanischer Teil
+- - Perfektion der Arbeitstechniken an konventionellen und CNC-gesteuerten Werkzeugmaschinen
+CNC-Technik:
+- - Herstellen komplexer mehrachsiger Werkstücke, Wartung und Instandhaltung von Werkzeugmaschinen
+- - Montage und Inbetriebnahme einfacher selbstgefertigter Maschinen, Geräte und Werkzeugen
+- - Zweiwöchige praktische Klausur als Teil des Technikerprojektes: Fertigung der zuvor eigenständig geplanten praktischen Hausarbeit im Konstruktionslehre-Unterricht im Umfang von 60 bis 80 Arbeitsstunden
 **FACHKUNDE**
 **Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen im Werkstättenunterricht folgende Ziele erreichen:
-- - die Grundlagen der Elektrotechnik und Elektronik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen können
-- - die elektrotechnischen Gesetze, Vorschriften und Normen kennen und anwenden können insbesondere die Vorschriften bezüglich Sicherheitsmaßnahmen gegen elektrische Unfälle kennen und anwenden können
-- - die gebräuchlichsten Bauelemente kennen, die dazu notwendigen Recherchen anstellen, diese Bauelemente beschreiben und die notwendigsten Datenblätter auch in englischer Sprache lesen können
-- - die dazu notwendigen einschlägigen Berechnungen durchführen können
-- - die Grundlagen der Nachrichtentechnik sicher beherrschen und die dazu notwendigen Gesetze, Normen und Vorschriften kennen
-- - die dazu notwendigen Hilfsmittel der Informationstechnologie einsetzen können
-- - Steuerungs- und Regelaufgaben mit den dazu nötigen Sensoren und Aktoren mit elektronischen Mitteln lösen können
-- - die Gesetze der Digitaltechnik, Mikrokontrollertechnik und PC kennen, ihre Anwendung beherrschen und einschlägige Aufgaben lösen können
-- - Normen und Protokolle der wichtigsten Schnittstellen kennen und solche Vorschriften aus diversen Recherchenquellen selbstständig finden können
-- - einfache Problemlösungen strukturieren und mit Hilfe der Informatik verwirklichen können
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Fachkundeunterricht erwerben und diese auch fächerübergreifend anwenden können:
+- - sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe und Elektromaterialien erwerben und die zur Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen.
+- - sich das für den Beruf der Maschinenbautechnikerin oder des Maschinenbautechnikers notwendige Wissen über Maschinen, Maschinenelemente und Bauteile sowie über die Installation und Ausrüstung von Anlagen und Maschinen aneignen.
+- - Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Maschinen und Geräten erwerben.
+- - aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
+- - Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen.
+- - Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen.
+- - die notwendigen einschlägigen Berechnungen durchführen.
+- - einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen.
 **Didaktische Grundsätze:**
-Die Praxisbezogenheit und die Anwendbarkeit im Werkstättenunterricht sind die wichtigsten Kriterien für die Unterrichtsgestaltung. Mittels Fachrechenübungen und Computersimulationen von diversen Schaltungen ist ein Praxisbezug herzustellen. Besonderes Augenmerk ist auf den Stand der Technik in der Elektronik zu legen. Die Schülerinnen und Schüler sind daher anzuhalten, sich durch eigene Recherchen mit Hilfe der Informationstechnologie einen guten Überblick zu verschaffen und auf dem neuesten Stand zu bleiben. Dazu haben die Schülerinnen und Schüler pro Semester mindestens über ein Thema ein Referat auszuarbeiten.
-Bei der Umsetzung der Lehrziele muss auf alle Lerntypen Rücksicht genommen werden. Weiters ist eigenständiges Lernen mittels moderner Technologien (e-Learning) zu fördern.
-In der 5. bis 8. Klasse sind vier Schularbeiten (je Semester zwei zweistündige Schularbeiten) durchzuführen.
+Die Praxisbezogenheit und die Anwendbarkeit des Fachwissens im Werkstättenunterricht sind die wichtigsten Kriterien für die Unterrichtsgestaltung im Fachkundeunterricht.
+Bei der Umsetzung der Lernziele soll auf alle Lerntypen Rücksicht genommen werden.
+Eigenständige Lern- und Arbeitstechniken wie e-Learning sollen gefördert werden.
+Globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden sollen durch Projektarbeiten gefördert werden. Die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände, die Anschaulichkeit und Praxisnähe sind anzustreben.
+Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8.Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
 **Lehrstoff:**
-**5. Klasse:**
+5. Klasse:
+Mechanischer Teil
+Messtechnik:
+- - Grundlagen der Längen und Winkelmessung
+- - Toleranzsysteme
+- - Oberflächenprüfung
+Fertigungstechnik:
+- - Spanende Formgebung von Hand: Feilen, Reiben, Gewindeschneiden, Körnen, Anreißen, Sägen
+- - Spanende Formgebung mit Maschinen: Bohren, Drehen, Fräsen, Stoßen
+- - Schneidwerkstoffe
+- - Grundlagen der spanlosen Bearbeitung: Schmieden, Biegen
+Maschinen- und Gerätetechnik, Maschinenelemente:
+- - Gewinden, Schrauben, Muttern, Sicherungselementen, Stiften, Bolzen, Nieten
+Werkstoffkunde:
+- - Verarbeitung und Normung von Stahl
+- - Eigenschaften und Normung von Gusswerkstoffen
+- - Herstellung und Verwendung von Sinterwerkstoffen
+- - Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen
+- - Fertigungstechnische Eigenschaften der Eisenwerkstoffe
+Wärmebehandlung von Stählen:
+- - Gefügearten, Glühen, Härten, Anlassen, Vergüten
+Elektrotechnischer Teil
 - - Grundlagen der Gleichstromtechnik
 - - Grundlagen der Wechselstromtechnik
 - - Sicherheitsmaßnahmen gegen elektrische Unfälle
-- - passive Bauelemente in der Elektronik
-- - Grundlagen der EMV und ESV
-- - Grundlagen der Digitaltechnik
-- - Logikfamilien
-**6. Klasse:**
-- - physikalische Grundlagen der Halbleiter
-- - Halbleiterbauelemente und deren Einsatz
-- - Übertragungsparameter diverser Schaltungen und Leitungen
-- - CE-Zeichen, Qualitätsmanagement
-- - Grundschaltungen von Operationsverstärkern und deren Anwendung
-- - Grundlagen Mikrokontroller
-- - Schaltungsanalyse
-**7. Klasse:**
-- - Steuerungs- und Regelungstechnik mit Sensoren und Aktoren
-- - Schnittstellentechnik
-- - PC Hardware und Konfiguration
-- - Netzwerktechnik
-- - BUS-Systeme
-- - OSI 7 Schichtmodell
-- - DA und AD Wandler
-- - Schaltungen mit Mikrokontroller in Schaltungstechnik
-**8. Klasse:**
-- - Mehrfachausnützung von Leitungen und Kanälen
-- - Netzwerktechnik
-- - Protokolle, Betriebssysteme
-- - Auffrischung der Grundlagen aus dem Stoff der 5. und 6. Klasse
-- - Auffrischung des Stoffes aus der 7. Klasse
+- - Schaltung von Widerständen
+- - Fehler an elektrischen Anlagen und Schutzmaßnahmen
+- - Grundlagen der Messtechnik
+6. Klasse:
+Mechanischer Teil
+Messtechnik:
+- - mechanische, pneumatische und elektronische Feinmessgeräte
+- - Qualitätsmanagement
+Thermisches Fügen:
+- - Schweißverfahren: MIG, MAG, WIG und Elektrodenschweißen
+- - Plasmaschneiden, autogenes Brennschneiden
+- - Kleben
+- - Grundregeln für Schweißkonstruktionen
+- - Prüfen von Schweißverbindungen
+- - Weichlöten, Hartlöten, Hochtemperaturlöten
+Maschine und Gerätekunde Maschinenelemente:
+- - Arten, Berechnung und Herstellung von Schraubenfedern
+- - Fügen, Fügeverfahren, Press- und Schnappverbindungen
+- - Fördertechnik
+- - Führungen
+Werkstoffkunde:
+- - Korrosionsschutz
+Mechanik und Festigkeitslehre:
+- - Grundlagen der Mechanik
+- - Grundlagen der Festigkeitslehre
+- - Grundlagen der Statik, Kinematik und Dynamik
+Umformen:
+- - Umformverfahren, Biegeumformen, Zugdruckumformen, Druckumformen
+Kunststoffe:
+- - Arten, Herstellung
+- - Eigenschaften und Verwendung Verbundwerkstoffe
+- - Umweltproblematik der Werk- und Hilfsstoffe, Recyclingfähigkeit
+Elektrotechnischer Teil
+- - Antriebseinheiten
+- - Elektromotoren, Drehstrommotoren, Gleichstrommotoren und Universalmotoren
+- - Elektrische Antriebe von Werkzeugmaschinen
+- - Automatisierungstechnik
+- - Steuerungen und Regelungen
+- - Grundlagen für die Lösung von Steuerungsaufgaben
+- - Funktionspläne
+- - Sensoren und Aktoren
+7. Klasse:
+Mechanischer Teil
+Maschinen- und Gerätetechnik:
+- - Innerer Aufbau von Maschinen
+- - Funktionseinheiten einer CNC-Maschine
+- - Ketten, Kettenräder, Kettentriebe
+- - Riemen, Riemenscheiben und Riementriebe
+- - Zahnräder und Zahnradgetriebe
+- - Gleit- und Wälzlager
+- - Gleit- und Wälzlagerdichtungen
+- - Wellen- und Nabenverbindungen
+Fertigungstechnik:
+- - Schleifen, Feinstbearbeitung
+Festigkeitslehre:
+- - Knickung
+- - Zusammengesetzte Beanspruchung (Torsion und Biegung)
+Maschinenelemente:
+- - Arten von Kupplungen und deren Berechnungsgrundlagen
+- - Wälzführungen, Wälzgewindetriebe
+- - Fertigungseinrichtungen, Handhabungseinrichtungen
+CE-Kennzeichnung und Maschinensicherheitsverordnung:
+- - Maschinen und Geräte sicher gestalten beziehungsweise planen
+Elektrotechnischer Teil
+- - PC-Grundlagen: Hardware, Schnittstellenüberblick, BUS-Systeme, Netzwerke
+- - Steuerungs- und Regelungstechnik
+- - elektrische Steuerungen
+- - Robotik
+8. Klasse:
+Mechanischer Teil
+Maschinen- und Gerätetechnik:
+- - Wiederholung und Verknüpfung konkreter Anwendungen des gesamten Fachkundestoffes im Zuge der Entwicklung des Technikerprojektes
+- - Vorbereitung auf den theoretischen Teil der fachlichen Abschlussprüfung
+Elektrotechnischer Teil
+- - Automatisierungstechnik
 **KONSTRUKTIONSLEHRE**
 **Bildungs- und Lehraufgabe:**
-Ziel des Unterrichts ist die normgerechte Erstellung einfacher technischer Zeichnungen mit einem CAD Programm. Die Schülerinnen und Schüler sollen dabei die Möglichkeiten der mechanischen Verbindungen und Oberflächenbehandlungen kennen lernen. Sie sollen bei der Konstruktion auf die Materialeigenschaften in Bezug auf Festigkeit, Leitwert und elektrische bzw. magnetische Schirmwirkung eingehen können.
+Die Schülerinnen und Schüler sollen folgende Kompetenzen der Konstruktionslehre erwerben und diese auch fächerübergreifend anwenden können:
+- - die Fähigkeit und Kenntnis zur Erstellung von technischen Skizzen und normgerechten Konstruktions- und Werkzeichnungen erlangen.
+- - unter Heranziehung gültiger Darstellungs- und Bemaßungsnormen und unter Verwendung von CAD-Systemen, aber auch von Hand ab der 5. Klasse Zeichnungen erstellen.
+- - an Hand von Plänen und Zeichnungen berufsspezifische Arbeiten durchführen.
+- - die verschiedensten mechanischen Verbindungen und Oberflächenbehandlungen konstruktiv anwenden.
 **Didaktische Grundsätze:**
-Die Vielseitigkeit der Methoden, die Häufigkeit der Anwendungen in der Praxis sowie die vorhandene Werkstoffe und CAD-Programme sind die wichtigsten Kriterien für die Unterrichtsgestaltung. Es ist darauf zu achten, dass die Schülerinnen und Schüler selbstständig lernen auch mit anderen CAD-Programmen umzugehen. Die Schülerinnen und Schüler sind zu befähigen mit Hilfe von normierten Materialeigenschaften auch zukünftige neue Materialien für elektronische Geräte einsetzen und entsprechende Bearbeitungsmöglichkeiten veranlassen zu können. In diesem Zusammenhang ist es wichtig die Lehrinhalte dem Stand der Technik anzupassen.
+Die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in der Praxis sowie die verwendeten Werkstoffe und CAD-Programme sind die wichtigsten Kriterien für die Unterrichtsgestaltung.
+Die Vielseitigkeit der Methoden soll durch projektartige Aufgabenstellungen mit bereichs- und fächerübergreifenden Themenstellungen gewährleistet werden.
+Von der 5. bis 7. Klasse ist pro Semester je eine zweistündige Schularbeit und in der 8. Klasse ist pro Schuljahr eine zweistündige Schularbeit durchzuführen.
+In der 8. Klasse ist im Rahmen des Technikprojektes eine grafische Hausarbeit zu erstellen.
 **Lehrstoff:**
-**5. Klasse:**
-- - Einführung 3D-CAD
-- - Materialeigenschaften für den Einsatz in elektronischen Geräten
-- - mechanische Bearbeitungsmöglichkeiten
-**bb) MECHATRONIK**
-**WERKSTÄTTE**
-**Bildungs- und Lehraufgabe:**
-Der Werkstättenunterricht hat folgende Ziele:
-- - Herstellen facheinschlägiger Werkstücke
-- - fachgerechte und fürsorgliche Handhabung der Maschinen und Werkzeuge
-- - fachgerechter und ökonomischer Einsatz der Werk- und Hilfsstoffe
-- - richtige Wahl der geeigneten Bearbeitungsverfahren
-- - Anwendung der Fachsprache
-- - Beachtung der facheinschlägigen Sicherheitsvorschriften
-- - Ordnung am Arbeitsplatz
-- - Erstellen von Arbeitsplänen und eines wöchentlichen Werkberichtes
-- - Einhaltung vorgegebener Toleranzen
-- - Maßnahmen zur Qualitätssicherung
-- - erforderliche Grundlagen der Steuer- und Regeltechnik, insbesondere der analogen und digitalen Steuerungstechnik
-- - Kenntnisse über mechatronische Systeme
-- - praktische Übungen zur Festigung fachtheoretischer und fachpraktischer Kenntnisse
-**Didaktische Grundsätze:**
-Die Lehrerinnen und Lehrer haben folgende fachdidaktischen Anliegen und Erfordernisse zu berücksichtigen:
-- - allmähliche Anhebung des Schwierigkeitsgrades
-- - Förderung der Selbstständigkeit der Schülerinnen und Schüler durch Verringerung der Anweisungen
-- - Einbeziehung der Schülerinnen und Schüler in die Werkstätten- und Arbeitsorganisation
-- - Praxisbezug ist durch vorrangige Herstellung nutzbarer und funktioneller Werkstücke herzustellen
-- - Koordination mit dem Konstruktionslehre-Unterricht zur Mitgestaltung der herzustellenden Werkstücke
-- - die Schülerinnen und Schüler haben einen wöchentlichen Werkbericht zu erstellen
-- - Hinführung der Schülerinnen und Schüler auf eine praktische Klausurarbeit (Gesellenstück) zwischen 60 und 80 Stunden am Ende der 8. Klasse
-- - in Teilbereichen ist blockweiser Unterricht durchzuführen
-- - Einzel- und Gruppenarbeiten zur Förderung selbstständigen Arbeitens, sozialen Verhaltens und gruppendynamischer Prozesse sind in den Unterricht einzubauen
-- - die Schülerinnen und Schüler sind zum Anfertigen von Prüfprotokollen und Laborberichten anzuhalten
-- - praxisnahe und zeitgemäße Aufgabenstellungen sind entsprechend den fachtheoretischen und fachpraktischen Kenntnissen unter Verwendung moderner Unterrichtsmittel zur Erarbeitung und anschaulichen Darstellung von Zusammenhängen anzuwenden
-**Lehrstoff:**
-**5. Klasse:**
-**Mechanischer Teil**
-- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften
-- - Ordnung am Arbeitsplatz
-- - Messen und Feilen
-- - Anreißen, Körnen, Zentrieren, Bohren, Senken, Reiben, Gewindeschneiden
-- - Biegen, Richten, Treiben, Falzen, Strecken
-- - Schmieden
-- - einfache Dreh- und Fräsarbeiten
-- - Stoßen
-- - einfache Schleifarbeiten
-**Elektronischer Teil**
-- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften
-- - Ordnung am Arbeitsplatz
-- - Kennenlernen von Schaltzeichen
-- - Löten
-- - Benennen, Zurichten, Verlegen und Anschließen von Leitungen
-**6. Klasse:**
-**Mechanischer Teil**
-- - einfaches Härten, Härteprüfung
-- - Lötarbeiten mit erhöhtem Schwierigkeitsgrad
-- - Elektroschweißen:
-  - - Bedienung und Durchführung gängiger Schweißtechnologien
-  - - Ausführung verschiedener Schweißtechniken
-  - - Herstellen gängiger Nahtarten
-  - - Schweißen von Stahl, Gusseisen und NE - Metallen
-- - Autogenschweißen:
-  - - Einhalten der Sicherheitsvorschriften
-  - - Anwenden verschiedener Schweißtechniken und Nahtarten
-- - Brennschneiden von Hand und mittels Brennschneidgeräten
-- - Plasmaschneiden
-- - fachgerechte Verwendung und Handhabung des Winkelschleifers
-- - Kleben von Metallen
-- - Handhabung von Präzisionsmessgeräten
-- - Dreharbeiten: Abstechen, Rändeln, Schneiden einfacher metrischer Innen- und Außengewinde, Kegel- und Formdrehen, zwischen Spitzen drehen, Schleifen einfacher Drehmeißel
-- - Planschleifarbeiten
-- - händische und maschinelle Herstellung von Zug- und Druckfedern
-- - Kunststoffbearbeitung
-- - Wärmebehandlung von Stahl
-- - Stahlbau: Schneiden und Abkanten von Blechen, Bau-, Konstruktions- und Kunstschlosserarbeiten
-**7. Klasse:**
-**Mechanischer Teil**
-- - Drehen:
-  - - Arbeiten mit Stirnseitenmitnehmer, Lünette, Kegellineal, Supportschleifer, Plan- und Aufspannscheibe
-  - - Drehen genauer Passungen
-  - - Stoßen von Passfedernabennuten
-  - - Fein- und Außermittigdrehen
-  - - ein- und mehrgängige bzw. rechts- und linksgängige metrische und zöllige Gewinde drehen
-- - Fräsen:
-  - - Teilarbeiten
-  - - Stoßarbeiten
-  - - Arbeiten mit Zentrikator und Ausdrehapparat
-  - - Fräsarbeiten mit Scheibenfräser, Kreissägeblatt und langem Fräsdorn
-- - CNC - Technik:
-  - - Maschinenbedienung
-  - - Vermessen von Werkzeug und Werkstück
-  - - Betriebsarten
-  - - Programmierung einfacher Drehteile und 2 D - Frästeile
-- - Herstellen einfacher Schnittwerkzeuge
-- - Grundkenntnisse und Grundfertigkeiten im Aufbau einer einfachen Wasserinstallation
-- - Stahlbauarbeiten mit erhöhtem Schwierigkeitsgrad
-**Automatisierung**
-- - Steuer- und Regeltechnik
-- - Aufbau und Funktion von pneumatischen, hydraulischen und elektrohydraulischen Steuerungen
-- - Aufbau und Simulation pneumatischer, elektropneumatischer und SPS - Steuerungen
-**Elektronischer Teil**
-- - Ansteuerung elektromechanischer Bauelemente
-- - Ansteuerung pneumatischer und hydraulischer Bauelemente
-- - Sensorik und Aktorik
-- - SPS Programmierung
-- - Mikrokontrollertechnik, Programmieren von Mikrokontrollern
-- - PC Schnittstellen, Ansteuerung elektrischer und elektromechanischer Baugruppen
-- - Kennenlernen von Steuer- und Regelkreisen
-**8. Klasse:**
-**Mechanischer Teil**
-- - Perfektion der Arbeitstechniken an konventionellen und CNC - gesteuerten Werkzeugmaschinen
-- - CNC - Technik: Herstellen komplexer mehrachsiger Werkstücke
-- - Wartung und Instandhaltung von Werkzeugmaschinen
-- - Montage und Inbetriebnahme einfacher selbstgefertigter Maschinen, Geräte und Werkzeuge
-- - am Ende der 8. Klasse: zweiwöchige praktische Klausur - Herstellung des Werkstückes des Technikerprojektes
-**Automatisierung**
-- - Aufbau und Funktion von elektropneumatischen Steuerungen; analoge und digitale Steuerungstechnik
-- - Messtechnik: angewandte Labor - Messtechnik
-- - Arbeitsvorbereitung: PC - unterstützte Auftragsbearbeitung, Vor- u. Nachkalkulation, Lagerverwaltung, Grundlagen des Beschaffungswesens
-**Elektronischer Teil**
-- - Übungen an Maschinen und Geräten
-- - am Ende der 8. Klasse: zweiwöchige praktische Klausur - Herstellung eines komplexen Werkstückes (Technikerprojekt)
-**FACHKUNDE**
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler sollen sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe und Elektromaterialien erwerben und die zur Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen.
-Sie sollen sich das für den Beruf der Mechatronikerin bzw. des Mechatronikers notwendige Wissen über Maschinen, Maschinenelemente und Bauteile sowie über die Installation und Ausrüstung von mechatronischen Anlagen und Maschinen aneignen.
-Sie sollen Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Arbeiten mit elektrischer Energie, erwerben.
-Die Schülerinnen und Schüler sollen aufbauendes Grundlagenwissen in den Grundbeziehungen der einzelnen Teilbereiche an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
-**Didaktische Grundsätze:**
-- - in Teilbereichen ist blockweiser Unterricht durchzuführen
-- - globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden ist durch Projektarbeiten zu fördern
-- - die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände ist herzustellen
-- - die Darlegung der Anwendbarkeit durch Anschaulichkeit und Praxisnähe ist anzustreben
-- - fachspezifische, mathematische Grundlagen sind an ausgewählten Unterrichtsbeispielen anzuwenden
-**Lehrstoff:**
-**5. Klasse:**
-**Mechanischer Teil**
-- - Messtechnik
-  - - Grundlagen der Längen- und Winkelmessung
-  - - Toleranzsysteme
-- - Fertigungstechnik
-  - - maschinelle spanabhebende Bearbeitung: Bohren, Reiben, Gewindeschneiden, Fräsen, Stoßen, Drehen
-  - - händische spanabhebende Bearbeitung: Feilen, Anreißen, Körnen, Nieten
-  - - Schneidwerkstoffe
-  - - Grundlagen der händischen spanlosen Bearbeitung: Schmieden, Löten
-- - Maschinenelemente
-  - - Gewinde, Schrauben, Muttern, Sicherungselemente, Stifte, Bolzen, Nieten
-- - Werkstoffkunde
-  - - Herstellung, Verarbeitung und Normung von Stahl
-  - - Eigenschaften und Normung von Gusswerkstoffen
-  - - Herstellung und Verwendung von Sinterwerkstoffen
-  - - Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen
-**Elektronischer Teil**
-- - elektronische Grundgrößen
-  - - Ladung, Spannung, elektrischer Strom, elektrischer Widerstand, Ohmsches Gesetz, Widerstand und Temperatur, Stromdichte, einfache passive Bauteile
-- - Grundschaltungen
-  - - Reihenschaltung, Parallelschaltung, gemischte Schaltungen, Spannungsteiler, Messbereichserweiterung bei Spannungs- und Strommessern
-- - Leistung, Arbeit, Wärme
-  - - elektrische Leistung, elektrische Arbeit, mechanische Leistung, Wirkungsgrad, Temperatur und Wärme
-- - Spannungserzeuger
-  - - Arten der Spannungserzeugung, belasteter Spannungserzeuger, Anpassung, Schaltung von Spannungserzeugern
-- - Wechselstromtechnik
-  - - Wechselspannung, Wechselstrom
-- - Spannung und elektrisches Feld
-  - - Kondensator, Kondensator im Gleichstromkreis, Kondensator im Wechselstromkreis
-- - Digitaltechnik
-  - - Grundlagen der Schaltalgebra, Grundschaltungen, Binärcode, BCD-Code
-**6. Klasse:**
-**Mechanischer Teil**
-- - Messtechnik
-  - - Fein- u. Oberflächenmesstechnik
-allgemeine Prüfverfahren
-- - Fertigungstechnik
-  - - Schweißen: Autogen-, MIG/MAG-, WIG- und Elektrodenschweißen, Plasmaschneiden, autogenes Brennschneiden
-  - - Kleben, Stoßen, Schleifen, Feinstbearbeitung
-- - Maschinenelemente
-  - - Arten, Berechnung und Herstellung von Stahlfedern
-  - - Elemente des Wellenstranges
-  - - Gleit- und Wälzlager, Dichtungen
-  - - Zahnräder und Zahnradgetriebe
-  - - Ketten, Kettenräder und Kettentriebe
-  - - Riemen, Riemenscheiben und Riementriebe
-  - - Seile und Zubehör
-- - Werkstoffkunde
-  - - Korrosionsschutz, Wärme- u. Oberflächenbehandlung von Stahl und NE - Metallen
-  - - Kunststoffe und deren Verarbeitung
-- - Mechanik und Festigkeitslehre
-  - - Grundlagen der Mechanik
-  - - Grundlagen der Reibungswärme
-  - - Grundlagen der Statik, Kinematik und Dynamik
-- - Messtechnik
-  - - pneumatische und elektrische Messgeräte
-  - - Sinuslineal
-**Elektronischer Teil**
-- - Bauteile
-  - - Kenntnisse aller aktiven Bauteile
-  - - Sensorik und Aktorik
-- - Schaltungstechnik
-  - - Analysieren von einfachen analogen und digitalen Schaltungen
-**7. Klasse:**
-**Mechanischer Teil**
-- - Fertigungstechnik
-  - - CNC - Technik: Maschinen, Bedienung, Programmiertechnik
-  - - Werkzeug- und Vorrichtungsbau - Grundlagen
-  - - Installationstechnik - Grundlagen
-  - - Stahlbau - Grundlagen
-- - Maschinenelemente
-  - - Kupplungen - Konstruktionsprinzipien, Berechnungsgrundlagen
-  - - Wälzführungen
-  - - Sondergetriebe
-- - Mechanik und Festigkeitslehre
-  - - Grundlagen der Festigkeitslehre
-  - - Zug, Druck, Biegung, Torsion, Abscherung
-**8. Klasse:**
-**Mechanischer Teil**
-- - Fertigungstechnik
-  - - Fertigungssteuerungssysteme
-  - - Gestaltungsrichtlinien von Serien und Massenprodukten, von wartungs-, montage- und bedienungsfreundlichen Produkten sowie von optisch hochwertigen und lebensdaueroptimierten Produkten
-- - Wiederholung des gesamten Stoffgebietes und Vorbereitung zur Klausur
-**KONSTRUKTIONSLEHRE**
-**Bildungs- und Lehraufgabe:**
-Ziel des Unterrichts ist der Erwerb von Fähigkeiten und Kenntnissen zur Erstellung von technischen Skizzen und normgerechten Konstruktions- und Werkzeichnungen unter Heranziehung gültiger Darstellungs- und Bemaßungsnormen und unter Verwendung von CAD - Systemen bereits ab der 5. Klasse.
-Die Schülerinnen und Schüler sollen anhand von Plänen und Zeichnungen berufsspezifische Arbeiten durchführen können.
-**Didaktische Grundsätze:**
-- - projektartige Aufgabenstellungen mit bereichs- und fächerübergreifenden Themenstellungen und systematischer Darstellung sind an die Schülerinnen und Schüler zu richten
-- - praxisübliche Unterlagen und Behelfe sowie CAD - Systeme sind zu verwenden
-- - in der 5. bis 7. Klasse sind vier Schularbeiten (je Semester zwei zweistündige Schularbeiten) durchzuführen; in der 8. Klasse ist ein Technikerprojekt im Zeitausmaß von maximal 80 Stunden durchzuführen
-**Lehrstoff:**
-**5. Klasse:**
-**Mechanischer Teil**
+5. Klasse:
 - - Normschrift, Linienarten, Zeichnungsformate, Schriftkopf, Stückliste, Maßstäbe
-- - Normalansicht und axonometrische Darstellungsarten
-- - Skizzieren von Modellen
+- - Darstellung in 3D-Ansichten und axonometrische Darstellungsarten
 - - Schnittdarstellungen
-- - vereinfachte bzw. sinnbildliche Darstellung und Bemaßung von Bohrungen und Schraubverbindungen
+- - Vereinfachte beziehungsweise sinnbildliche Darstellung und Bemaßung von Bohrungen und Schraubenverbindungen
 - - Grundlagen der Bemaßung von prismatischen und zylindrischen Werkstücken
 - - Toleranzsysteme und ihre Anwendung
 - - Oberflächenangaben
 - - Konstruktion und Darstellung von Durchdringungen und Verschneidungen
-- - Zeichnen von gebogenen bzw. abgewinkelten Blechteilen
-- - CAD - Technik
-  - - Systemaufbau und Systemhandhabung, Datensicherung
-  - - grundlegende Zeichnungsmethoden
-  - - Schraffieren und Bemaßen von Werkstücken
-  - - Zeichnungstext und Stückliste
-  - - Editieren von Zeichnungen und Texten
-  - - Handhabung von Ausgabegeräten
-**6. Klasse:**
-**Mechanischer Teil**
-- - Angaben zur Wärme- und Oberflächenbehandlung
+- - Zeichnen von gebogenen beziehungsweise abgewinkelten Blechteilen
+- - Einführung in das CAD-System und Handhabung von Ausgabegeräten
+6. Klasse
+- - Angaben zur Wärme und Oberflächenbehandlung
 - - Textangaben in Zeichnungen
 - - Angaben von Form- und Lagetoleranzen
 - - Tolerierung von Werkstücken
-- - Auslegung, Gestaltung, Darstellung und Bemaßung von Schweißkonstruktionen, Zahnräder- und Getrieben, Ketten, Kettenräder und -trieben, Riemen, Riemenscheiben und -trieben, Wälzlager, inklusive sinnbildlicher Darstellung, Gleitlagern, Seilrollen, Dichtungen
-- - 3 D - Zeichentechniken
-**7. Klasse:**
-**Mechanischer Teil**
-- - Darstellung und Bemaßung von CNC - Dreh- und Fräswerkstücken
-- - Konstruktion einfacher
-  - - Schnitt- und Biegewerkzeuge
-  - - Schweiß- und Spannvorrichtungen
-  - - Kupplungen
-- - isometrische Darstellung von Rohrleitungsinstallationen
-- - Darstellung einfacher pneumatischer und elektrischer Schaltungen
-- - CAD - Technik
-  - - komplexe Konstruktionsaufgaben
-  - - 3 D - Zeichentechniken
-**8. Klasse:**
-**Mechanischer Teil**
+- - Auslegung, Gestaltung, Darstellung und Bemaßung von Schweißkonstruktionen, 3DZeichentechniken
+- - Blechwerkstücke
+7. Klasse
+- - Darstellung und Bemaßung von CNC-Dreh- und Fräswerkstücken
+- - Konstruktion einfacher Schnitt- und Biegewerkzeuge
+- - Schweiß- und Spannvorrichtungen
+- - Zahnräder und Getriebe, Ketten, Kettenräder und Kettentriebe, Riemen, Riemenscheiben und Riementriebe, Wälzlager, Gleitlager, Seilrollen, Dichtungen
+- - Kupplungen
+- - Isometrische Darstellung von Rohrleitungsinstallationen
+- - CAD-Technik
+- - Komplexe Konstruktionsaufgaben
+- - Festigen der 3D-Zeichentechniken
+- - Planen und Steuern von Arbeitsabläufen mit Hilfe des Projektmanagement-Systems
+8. Klasse
 - - Grundlagen der Projektorganisation
 - - Systematik und Teamarbeit in der Konstruktionstechnik
-- - fertigungsbezogene Konstruktionen
 - - Erarbeiten und Konstruieren des Technikerprojektes
-  - - Auswahl des Werkstückes
-  - - Erstellen der Zusammenstellungszeichnung mit Stückliste
-  - - Erstellen der Einzelteilzeichnungen
-**cc) TISCHLEREI**
-**WERKSTÄTTE**
+- - Erstellen der Zusammenstellungszeichnung mit Stückliste
+- - Erstellen der Detailzeichnungen
+**BETRIEBSWIRTSCHAFTSLEHRE**
 **Bildungs- und Lehraufgabe:**
-Die Schüler sollen die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe sicher handhaben und instand halten können. Sie sollen die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Werk- und Hilfsstoffe kennen. Die Schüler sollen facheinschlägige Erzeugnisse herstellen können. Auch alte Handwerkstechniken aus den verschiedenen Stilepochen sollen die Schüler kennenlernen. Sie sollen die Arbeitsvorgänge und Arbeitsergebnisse in exakter Fachsprache beschreiben und erklären können sowie die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+Die Schülerinnen und Schüler sollen
+- - wirtschaftliche Zusammenhänge erkennen
+- - Einsicht in betriebliche Abläufe gewinnen
+- - geschult werden, zu betriebswirtschaftlichen Problemen kritisch Stellung zu nehmen.
+**Didaktische Grundsätze:**
+Praxisnahe Vermittlung und Diskussion des Lehrstoffs.
+**Lehrstoff:**
+8. Klasse:
+Aufgaben der Wirtschaft; Grundlagen:
+- - Querverbindungen zur Volkswirtschaftslehre
+- - Arbeitsteilung – Interessenvertretungen
+- - Der Markt
+- - Produktionsfaktoren, insbesondere Personalpolitik und Menschenführung
+- - Unternehmensziele
+- - Betriebsarten
+- - Betriebliche Organisation
+- - Unternehmensrechtsformen
+Betriebliches Rechnungswesen:
+- - Finanzbuchhaltung: Grundbegriffe, Einnahmen-Ausgaben-Rechnung, Doppelte Buchhaltung mit Verbuchung laufender Geschäftsfälle und Abschluss
+- - Kostenrechnung: Kostenarten-, Kostenstellen- und Kostenträgerrechnung in Handels- und Produktionsbetrieben
+- - Statistik (Kennzahlen)
+- - Planungsrechnung
+- - Bilanz- und Erfolgsanalyse
+Beschaffung, Einkauf:
+- - Kaufvertrag, Schriftverkehr, Lagerkennzahlen, ABC-Analyse
+- - Zahlungsverkehr
+- - Wechsel
+Finanzen:
+- - Arten der Finanzierung
+- - Finanzplanung, Liquidität, Finanzkennzahlen
+- - Investition, Investitionsrechnung
+Absatz und Marketing:
+- - Marktforschung
+- - Marketing-Mix
+Kostenlehre und Preispolitik:
+- - Kosten- und Ertragskurven, kritische Punkte, fixe und variable Kosten
+- - Deckungsbeitragsrechnung
+Steuerlehre:
+- - Steuerkarten, Steuerermittlung, Steuerentrichtung, Steuertermine
+Rechtskunde:
+- - Grundzüge, Querverbindungen
+Geldanlage und Wertpapiere
+**bb) Mechatronik**
+**WERKSTÄTTE UND PRODUKTIONSTECHNIK**
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+- - technische Unterlagen lesen und anwenden.
+- - Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden.
+- - die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen.
+- - die erforderlichen Materialien nach technischen und wirtschaftlichen Kriterien auswählen und überprüfen.
+- - elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen.
+- - elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen können. Sie sollen Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen.
+- - Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen.
+- - die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache auch in Englisch analysieren und präsentieren.
+**Didaktische Grundsätze:**
+Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Die Schülerinnen und Schüler sollen ein Qualitätsbewusstsein entwickeln und dabei die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards beachten. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten soll besonderes Augenmerk gelegt werden.
+Ab der 6. Klasse werden Kenntnisse und Arbeitsabläufe an Projekten erprobt.
+Bei der Ausbildung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten. Um ihnen die für eine Fachkraft erforderlichen Schlüsselqualifikationen zu vermitteln, ist der Erwerb folgender Kompetenzen wichtig:
+- - Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
+- - Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
+- - Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
+- - Lernkompetenz (wie selbst gesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
+- - Recherchekompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
+Um den Lernerfolg zu sichern, ist für jeden Werkstättenunterricht ein Lerntagebuch in Form eines Lernjournals oder eines Werkstättenwochenbuches zu führen.
 **Lehrstoff:**
 5. Klasse:
-Kenntnisse und Anwendung der Sicherheitsvorschriften. Handhabung und Instandhaltung der Werkzeuge und Geräte. Führung eines Werkstattberichtsheftes. Grundkenntnisse in der Auswahl und Lagerung der Werk- und Hilfsstoffe.
-Anfertigung der entsprechenden Zeichnung nach ÖNORM und Brettaufriß. Holzliste oder Stückliste anfertigen.
-Herstellung von Holzverbindungen anhand von vorgegebenen Werkstücken (Truhe; Schlitzrahmen, Falzrahmen, Nutrahmen usw.), wobei hauptsächlich kleinere Massivholzmöbel in Frage kommen. Einfache Oberflächenbehandlung (beizen, wachsen, lackieren usw.).
+Mechanik
+- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz
+- - Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden Biegen
+- - Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine
+- - Kenntnisse CNC-Bearbeitungsmaschinen
+- - Kenntnisse der Oberflächenbearbeitung
+Elektrotechnik
+- - Kenntnisse der einschlägigen Sicherheitsvorschriften, von Normen und Umweltstandards
+- - Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen
+- - Anschließen und Inbetriebnahme von elektrischen Geräten
+Elektronik
+- - Kenntnisse der elektronischen Bauelemente der Digital- und Analogtechnik
+- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
+- - Umgang mit technischen PC-Programmen
+- - Grundlagen der Programmierung von SPS
+Mess-, Steuerungs- und Regeltechnik
+- - Handhaben von Mess- und Prüfgeräten
+- - Messen von elektrischen Größen
 6. Klasse:
-Anfertigung von einfachen Einrichtungsgegenständen: Betten, Tische, Bänke, Küchenmöbel usw.
-Möbel einfacher Art aus Massivholz, einfache Fenster und Türen.
-Anfertigung von Brettaufrissen.
-Schärfen aller in der Werkstätte anfallenden Werkzeuge, Schärf- und Wartungsdienst.
-Anfertigung von Einlagebrettern (Kreissäge), einschneiden. Klotz (Bandsäge) usw.
-Oberflächenbehandlung mit verschiedenen Beizen und Lacken.
-7. Klasse:
-Anfertigung von furnierten Einrichtungsgegenständen, zB Internatskästen, Anrichten, Schreibtische, Kommoden usw.
-Küchenmöbel in Kunststoffplatten.
-Tische schwieriger Bauart, Stühle.
-Verbundfenster, Türen, einfache Treppen.
-Zeichnen der Brettaufrisse.
-Rationelles und unfallfreies Arbeiten an den Maschinen.
-Oberflächenbehandlung: die verschiedenen Beiztechniken (Wasser-, Spiritus-, Spritz-, Struktur- und Positivbeizen). Schellack, Nitrolack, SH-Lack, DD-Lack usw.
-8. Klasse:
-Sicheres, selbständiges, unfallfreies Arbeiten an allen Maschinen. Beherrschung aller wesentlichen in der Tischlerei vorkommenden Arbeitstechniken.
-Entwurf- und Detailzeichnung, Brettaufriß.
-Alle Arten von Oberflächenbehandlung.
-Der Zeitfaktor soll bei allen Arbeiten berücksichtigt werden.
-Anfertigen des Lehrabschlußstückes (Gesellenstück).
-**Didaktische Grundsätze:**
-Einführung in die Handhabung der Werkzeuge und Ausführung verschiedener einfacher Konstruktionen in Verbindung mit der Konstruktionslehre und unter Einbindung des Lehrstoffes aus dem Unterrichtsgegenstand,Fachkunde`.
-Die Arbeitsvorgänge und der konstruktive Aufbau der Werkstücke sollen im Werkstättenberichtsheft in exakter Fachsprache und in Verbindung von technischen Skizzen und Zeichnungen protokolliert werden. Einführung und Ausbildung des Schülers im Werkstättenriß (Brettriß).
-Besonderes Augenmerk ist in allen Unterrichtsstufen auf die Unterweisung in der Unfallverhütung zu legen.
-Besonders anzustreben ist, daß die Schüler in den fachtheoretischen Fächern (Konstruktionslehre, Fachkunde) den jeweiligen Auftrag für die Werkstätte mitentwickeln und anschließend selbst bauen können. In diesem Fall wird den Schülern besonders klar, wie wichtig das Zusammenwirken von Theorie und Praxis ist; andererseits aber auch, wie schwierig es ist, die richtigen Voraussetzungen zu erstellen, um Funktion, Form und Wirtschaftlichkeit in Einklang zu bringen.
+Mechanik
+- - Kenntnisse von einfachen mechatronischen Geräten
+- - Einstellen und Überprüfen von mechanischen Parametern
+- - Reparieren, Zerlegen und Zusammenbauen von mechatronischen Geräten
+- - Zurichten, Verlegen und Reparieren von Druckmittel führenden Leitungen
+Elektrotechnik
+- - Arbeiten mit elektrischen Bauelementen
+Elektronik
+- - Fertigung, Bestückung und Prüfung von Leiterplatten
+- - Aufbau von Verstärkerschaltungen
+- - Anfertigung von Schaltplänen mit CAD
+Mess-, Steuerungs- und Regeltechnik
+- - Messen von elektrischen Parametern
+- - Erstellen von einfachen SPS-Programmen
+7. Klasse
+Mechanik
+- - Reparieren, Zerlegen und Zusammenbauen von mechatronischen Anlagen
+Elektrotechnik
+- - Funktionskontrollen mit Dokumentation von mechatronischen Anlagen
+- - Störungsbehebung von mechatronischen Anlagen
+Elektronik
+- - Bau von mechatronischen Geräten auf Grund von Schaltplänen
+Mess-, Steuerungs- und Regeltechnik
+- - Erstellen von Programmen für SPS und Mikrokontroller
+8. Klasse
+Mechanik
+- - Systematische mechanische Fehlersuche an komplexen mechatronischen Anlagen
+- - Inbetriebnahme und Einstellen von komplexen mechatronischen Fertigungsanlagen
+Elektrotechnik
+- - Systematische elektrische Fehlerbehebung an Sensoren, Aktoren und Verkabelung von komplexen mechatronischen Anlagen
+- - Systematische Fehlerbehebung an Programmen von komplexen mechatronischen Anlagen
+Elektronik
+- - Reparieren von elektronischen Platinen
+Mess-, Steuerungs- und Regeltechnik
+- - Strukturierte anwenderspezifische Programmierung von SPS
+- - Arbeiten mit Regelstrecken und Regelkreisgliedern
 **FACHKUNDE**
 **Bildungs- und Lehraufgabe:**
-Kenntnis der Hand- und Gemeinschaftswerkzeuge, Maschinen und Betriebsmittel. Eigenschaften und Behandlung der facheinschlägigen Werk- und Hilfsstoffe. Kenntnis der Halbfabrikate.
-5. Klasse: Lehrstoff:
-Einfache Handwerkzeuge, Kleinmaschinen und Geräte, Unfall- und Brandverhütung, Werkstättenräume.
-Vorkommen, Gewinnung und Eigenschaften des Holzes. Normungen im Holzhandel. Lagerung und Trocknung.
-Hilfsstoffe der Holzbearbeitung, zB Leime, Nägel, Schrauben usw.
+Die Schülerinnen und Schüler sollen im Fachkundeunterricht folgende Kompetenzen erwerben und diese auch fächerübergreifend anwenden können:
+- - sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe, elektronischen und elektrischen Bauteile erwerben und die zur Bauteil- oder Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen.
+- - Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Arbeiten mit elektrischer Energie erwerben.
+- - aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
+- - Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen.
+- - die elektrotechnischen Gesetze, Vorschriften und Normen kennen und anwenden können. Insbesondere sollen sie die Vorschriften bezüglich Sicherheitsmaßnahmen gegen elektrische Unfälle kennen und anwenden.
+- - elektrische, elektronische und mechatronische Bauelemente auswählen und diese fachgerecht einsetzen.
+- - über ITK Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen.
+- - die notwendigen einschlägigen Berechnungen durchführen können.
+- - Grundlagen der Elektro-Magnetischen-Verträglichkeit (EMV) und der Elektrostatischen Entladung (ESD) verstehen und die dazu notwendigen Gesetze, Normen und Vorschriften kennen.
+- - Gesetze der Digitaltechnik, der Mikrokontrollertechnik und des PC kennen, ihre Anwendung beherrschen und einschlägige Aufgaben lösen.
+- - einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen.
+- - mit Steuerungen und Regelungen und den dazu nötigen Sensoren und Aktoren umgehen.
+- - mechatronische Lösungen und Probleme auf Deutsch und Englisch präsentieren.
+**Didaktische Grundsätze:**
+Die Praxisbezogenheit und die Anwendbarkeit des Fachwissens im Werkstättenunterricht sind die wichtigsten Kriterien für die Unterrichtsgestaltung im Fachkundeunterricht. Besonderes Interesse ist auf den Stand der Technik in der Mechatronik zu legen.
+Bei der Umsetzung der Lernziele soll auf alle Lerntypen Rücksicht genommen werden.
+Eigenständige Lern- und Arbeitstechniken wie zB e-Learning sollen gefördert werden.
+Globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden sollen durch Projektarbeiten gefördert werden. Die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände und die Anschaulichkeit und Praxisnähe ist anzustreben.
+Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8. Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
+**Lehrstoff:**
+5. Klasse:
+Konstruktionstechnik
+- - Kenntnisse von CAD-Systemen
+- - Werkzeichnungen von Bauteilen und einfachen Baugruppen
+- - Lesen von technischen Zeichnungen
+Messtechnik Mechanik
+- - Kenntnisse der Längen und Winkelmessung
+- - Toleranzsysteme
+Werkzeugtechnik
+- - Werkzeuge in der Mechatronik
+- - Maschinen in der Mechatronik
+Werkstoffkunde
+- - Eigenschaften und Normung von Stahl
+- - Herstellung und Verwendung von Sinterwerkstoffen
+- - Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen
+- - Eigenschaften und Verwendung von Kunststoffen
+- - Umweltproblematik der Werk- und Hilfsstoffe, Recyclingfähigkeit
+Elektrotechnik
+- - Kenntnisse der Gleichstromtechnik
+- - Sicherheitsmaßnahmen gegen elektrische Unfälle
+- - Grundlagen der elektromagnetischen Verträglichkeit und elektrostatischen Entladung
+- - Grundlagen der Messtechnik
+Elektronik
+- - Grundlagen der Digitaltechnik
+- - Passive Bauelemente in der Elektronik
 6. Klasse:
-Unfallverhütung und rationelles Arbeiten an den Maschinen. Alle Maschinen in der Reihenfolge des Arbeitsablaufes werden durchgenommen (zB Ablängesäge, Besäumsäge, Kreissäge, Abrichthobelmaschine usw.).
-Pflege der Maschinen und Werkzeuge. Das Schärfen der Werkzeuge (Kreissäge und Bandsägeblatt, Streifenhobelmesser, Profilmesser usw.).
-Antriebsarten, Kraftübertragung, Übersetzungen, Faktoren der Zerspannung;
-Druckluftanlagen, Spritzanlagen, Absauganlagen, Montagetechnik, Trockenkammer.
+Konstruktionstechnik
+- - Konstruktionen von Baugruppen und einfachen Geräten
+- - Technische Beschreibung und Dokumentation
+Mechanik
+- - Kraft, Drehmoment Gewindetriebe
+- - Freimachen von Bauteilen
+- - Zerlegung von Kräften in Komponenten
+- - Bestimmung von Lagerkräften. Schwerpunkt
+- - Beanspruchungsarten, Spannungsarten, Belastungsfälle und Festigkeitswerte
+- - Haft- und Gleitreibung, Seilreibung, Rollwiderstand
+- - Achsen und Wellen, Gleitlager, Wälzlager, Führungen
+Elektrotechnik
+- - Grundlagen der Schaltungsanalyse
+Elektronik
+- - Kenntnisse der Wechselstromtechnik
+- - Schaltvorgänge an RL- und RC-Gliedern
+- - Grundlagen der Halbleitertechnik und Funktion und Anwendung der Halbleiterbauelemente
+- - Transistor als Schalter
+- - Operationsverstärker
+Mess-, Steuerungs- und Regeltechnik
+- - Messtechnik in Schaltungen
+- - Typen und Anwendungen von Sensoren
+- - Typen und Anwendungen von Aktoren
+- - Merkmale und Grundstrukturen von Steuerungen (SPS) und deren Anwendung
+Arbeitsvorbereitung
+- - Einführung in einfaches Projektmanagement
 7. Klasse:
-Furniere, Plattenarten, Kunststoffe, Glas, Beschläge aller Art, Innenausbau, Treppen, Bauarbeiten. Oberflächenbehandlung.
+Elektrotechnik
+- - Grundlagen von Prozessmesstechnik
+Elektronik
+- - Analog-Digitalwandler
+- - Mikrokontroller
+Mess-, Steuerungs- und Regeltechnik
+- - Schnittstellen und deren Normung
+- - Grundlagen und Anwendung von Netzwerken und BUS-Systemen
+- - Begriffe, Regelkreisglieder
 8. Klasse:
-Die Stilepochen von der Vorgeschichte bis zur Gegenwart, mit besonderem Bezug auf den Möbelbau in Konstruktion und Technik.
-Wiederholung des Fachkundestoffes zur Vorbereitung auf die Lehrabschlußprüfung.
-**Didaktische Grundsätze:**
-Praktische Übungen ergänzen den theoretischen Unterricht. Querverbindungen zur Chemie sind zu beachten. Die Behandlung des Lehrstoffes wird ergänzt durch Anschauungsmaterial, Lichtbilder sowie Lehrausgänge und Exkursionen.
-Im Stoffgebiet Kunstgeschichte soll die Entwicklung des Fachgebietes und seiner Techniken erörtert werden. Eine Abstimmung mit ,Geschichte und Sozialkunde' und ,Deutsch' ist sicherzustellen.
-Gegen Ende der Ausbildung soll durch entsprechende Projektarbeiten das Überschauen von Gesamtproblemen und damit das Denken in größeren Zusammenhängen geübt werden.
-Für das in der praktischen Klausurarbeit zu erstellende Werkstück (Gesellenstück) sind vom Schüler in Form einer Hausarbeit die erforderlichen Planungsarbeiten (normgerechte Werkzeichnungen, Funktionsberechnungen) am Beginn des 2. Semesters der 8. Klasse durchzuführen.
-**KONSTRUKTIONSLEHRE**
+Elektrotechnik
+- - Aufbau und Funktion von PCs
+- - Wiederholen und festigen grundlegender Kenntnisse bezüglich Gleichstrom, Wechselstrom
+Elektronik
+- - Wiederholen und festigen grundlegender Kenntnisse bezüglich elektronischer Komponenten
+Mess-, Steuerungs- und Regeltechnik
+- - Netzwerk und BUS-Technik
+- - Sicherheitssysteme
+- - Protokolle und Betriebssysteme (Überblick)
+- - Sicherung der Grundkenntnisse Steuerung, Regelung, Sensoren, Aktoren
+- - Sicherung der Grundkenntnisse Netzwerk BUS-Systeme, Schnittstellen
+**WERKSTÄTTENLABOR**
 **Bildungs- und Lehraufgabe:**
-Vermittlung der Fähigkeit zur technisch richtigen, maßstab-, normgerechten und sauberen Ausführung von einfachen Skizzen und Werkzeichnungen über Einzelheiten von Arbeiten sowie von einfachen, ganzen Objekten des Gewerbes.
-Befähigung, Zeichnungen sowie Pläne zu lesen, um danach zu arbeiten und die damit verbundenen Berechnungen anstellen zu können.
-5. Klasse: Lehrstoff:
-Linienordnung, Materialsymbole, Schnittordnung, Darstellen der Schnitte, Entwurfskizze, einfaches Möbelstück, Entwurfszeichnen, Verbindungen, Schrägriß-Schnitte, Bogenkonstruktionen, Profilkonstruktionen.
-Schriftliche Arbeiten:
-Zwei zweistündige Schularbeiten, je eine im Semester.
-6. Klasse:
-Grundkonstruktionen (Möbelbauarten). Einfache Möbel- und Fensterarten, Türen, konstruktive Durchbildung von gegebenen Entwürfen. Platte als Konstruktionselement, Beschläge, umwandelbare Tische.
-Schriftliche Arbeiten:
-Zwei zweistündige Schularbeiten, je eine im Semester.
-7. Klasse:
-Wohnungsplan, Ansichten von Räumen (Küche, Wohnraum), Zentralperspektive eines Raumes, Maßpunktperspektive an einem Einzelmöbel, schwierige Bauarbeiten, Treppenbau, Schaufensterportal.
-Entwurf eines Einzelmöbels und dessen konstruktive Durchbildung.
-Schriftliche Arbeiten:
-Eine zweistündige Schularbeit im ersten Semester, eine dreistündige im zweiten.
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenlabor erwerben und diese auch fächerübergreifend anwenden können:
+- - anfallende Mess- und Prüfaufgaben sowie Sonderprobleme der Fertigung die über die Werkstättenausbildung hinausgehen lösen und dokumentieren.
+- - praxisnahe Projekte mit den Instrumenten der Planung, des Projektmanagements und der Fertigungs- und Qualitätssicherung abwickeln.
 **Didaktische Grundsätze:**
-Die Schüler sind zuerst mit den Zeichengeräten, den Zeichenvorteilen, der Normung und den in der ÖNORM üblichen Beschriftungen vertraut zu machen.
-Der Lehrstoff ist so aufzubauen, daß die Schüler die Grundbegriffe des Fachzeichnens weit genug beherrschen, um die Möglichkeit zur selbständigen zeichnerischen Weiterbildung auf fachtechnischem Gebiet nach Beendigung der Ausbildungszeit zu haben.
-Ferner ist ihnen das Verständnis für die wichtigsten Konstruktionen zu vermitteln, indem durch Zeichnen und Lesen von Zeichnungen nach und nach die bei den Erzeugnissen vorkommenden Konstruktionen behandelt werden.
+Das Werkstättenlabor ist eine Vertiefung des Werkstättenunterrichts. Es soll mit Hilfe von technischen Hilfsmitteln den Lehrstoff aus der Praxis veranschaulichen. Auf die Dokumentation der einzelnen Arbeitsprozesse soll besonderer Wert gelegt werden.
+Bei den Arbeiten in der Arbeitsvorbereitung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten.
+**Lehrstoff:**
+6. Klasse:
+Mechanik
+- - Arbeiten mit pneumatischen Systemen und deren Dokumentation
+Elektronik
+- - Kenntnisse von CAD-Programmen in der Elektronik zur Erstellung von Leiterplatten
+- - Kenntnisse von Simulationsprogrammen für elektronische Schaltungen
+Mess-, Steuerungs- und Regeltechnik
+- - Messen von elektrischen Größen in elektronischen Schaltungen und deren Analyse
+- - Entwerfen und Dokumentieren von SPS-Programmen in diversen Programmiersprachen
+Arbeitsvorbereitung
+- - Rechnerunterstützte Arbeitsplanung
+- - Erstellen von Wartungs- und Messplänen
+- - Erstellen von Produktionslisten und Beschaffung der Teile
+7. Klasse
+Mechanik
+- - Einstellen und Wartung von mechatronischen Systemen und deren Dokumentation
+Elektronik
+- - Entwerfen, Herstellen und Prüfen komplexer elektronischer Systeme
+- - Messen von komplexen elektronischen Vorgängen (Prozessmesstechnik)
+- - Programmierung von Mikrokontrollern in mechatronischen Systemen
+Mess-, Steuerungs- und Regeltechnik
+- - Aufbau, Inbetriebnahme und Reparatur einfacher Steuerungen und Regelkreise
+- - Erstellen von SPS-Programmen in strukturierten Programmiersprachen
+- - Erstellen von Steuerungen auf BUS-Systemen
+8. Klasse
+Mechanik
+- - Analyse und Behebung von Fehlern in mechatronischen Systemen
+Elektronik
+- - Simulation von Mikrokontrollerprogrammen
+Mess-, Steuerungs- und Regeltechnik
+- - Analyse von SPS-Programmen und deren Dokumentation
+- - Erstellen von Arbeitsabläufen von Roboterprogrammen
+- - Anwendung von Prozessmesstechnik und Simulationen in Anlagen
+**BETRIEBSWIRTSCHAFTSLEHRE**
+Siehe aa) Maschinenbautechnik, Betriebswirtschaftslehre.
+**cc) Tischlereitechnik**
+**WERKSTÄTTE UND PRODUKTIONSTECHNIK**
+**Bildungs- und Lehraufgaben:**
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+- - die Werk- und Hilfsstoffe beurteilen, fachgerecht auswählen, bearbeiten, sachgemäß lagern und gegebenenfalls umweltgerecht entsorgen.
+- - in der Lage sein, Werkzeuge, Maschinen, Geräte und Vorrichtungen unter Bedachtnahme der Unfallverhütung zu rüsten, zu bedienen und zu warten.
+- - im Bereich Arbeitsvorbereitung sowohl auf CAD als auch in Form eines Brettaufrisses das Werkstück planen und eine Materialliste erstellen.
+- - nach handwerklichen Regeln das Werkstück selbstständig herstellen und in exakter Fachsprache analysieren und präsentieren.
+- - durch wiederholte Gefahrenunterweisung mit der Unfallverhütung und den notwendigen Schutzmaßnahmen vertraut sein.
+**Didaktische Grundsätze:**
+Der fachtheoretische und fachpraktische Unterricht ist übergreifend aufeinander abgestimmt und eng miteinander verbunden, damit die Schülerinnen und Schüler logische Schlussfolgerungen ziehen und Theorie und Praxis zusammen führen können.
+Das Hauptkriterium für die Auswahl und Schwerpunktsetzung des Lehrstoffes ist auf die Anwendbarkeit der beruflichen Praxis abzustimmen.
+Zu Beginn der Ausbildung in der 5. Klasse fertigen die Schülerinnen und Schüler das gleiche Stück. Sie sollen die Grundbegriffe der Möbelkonstruktion Schritt für Schritt nach Anleitung der Lehrkraft kennen lernen. Das vorzugsweise aus Massivholz hergestellte Möbel (zB Zirbentruhe) dürfen die Schülerinnen und Schüler nach der Fertigung für sich behalten. Dies soll zusätzlich die Motivation erhöhen.
+Auch in der 6. Klasse sollten die Schülerinnen und Schüler das gleiche Möbel (zB Schreibtisch) fertigen. Da in dieser Klasse die Schülerinnen und Schüler das erstmals an Maschinen arbeiten, muss die Lehrkraft nach dem eigenen Vorzeigen die Schülerinnen und Schüler einzeln bezüglich richtiger Handhabung einweisen, gewissenhaft kontrollieren und wenn nötig korrigieren. Die richtige Körperhaltung bei der Bedienung der Maschine hat elementare Bedeutung. Es erweist sich als sinnvoll, dass jede Schülerin und jeder Schüler ein kleines Werkstück (zB Blumentischchen), an dem möglichst alle Standardmaschinengänge vorkommen, fertigen.
+Bei jeder Gelegenheit ist auf die geltenden Vorschriften zum Schutze des Lebens und der Umwelt hinzuweisen. Um Unfälle zu verhindern, sollte die Lehrkraft einen guten Überblick über die Fähigkeiten der Schülerinnen und Schüler haben.
+In der 7. Klasse werden praxisorientierte Auftragsarbeiten übernommen. Die Lehrkraft entscheidet, ob die herangetragenen Aufträge in das Ausbildungsbild passen. Die Schülerinnen und Schüler sollen in diesem Ausbildungsstadium bereits eigenverantwortlich arbeiten. Die Lehrkraft wirkt beratend mit, weist auf Probleme hin und greift nur bei schwierigen Situationen manuell ein.
+Prinzipiell sollten im Handwerksunterricht Fehler und Mängel an Arbeiten mit den Schülerinnen und Schülern sachlich besprochen werden, wobei auf gut durchgeführte Arbeitsgänge mit Lob hinzuweisen ist.
+Jede Werkstätteneinheit ist zu beurteilen. Beurteilungskriterien sind fachgerechtes, präzises Arbeiten, der sorgsame Umgang mit Materialien, Werkzeugen und Maschinen.
+Zur besseren Absicherung des erlernten, ist ein Werkstättenwochenbuch zu führen.
+In der 8. Klasse wird das Lehrabschlussstück („Gesellenstück“) im Rahmen des Technikerprojektes vorbereitet. Entwurf und Planung stammen von der jeweiligen Schülerin oder vom jeweiligen Schüler. Die Handwerkslehrkraft sollte nur mehr beratend beistehen, die Fertigungszeit (maximal 80 Stunden) ist von dieser festzulegen. Auf Fehler und voraussichtliche Probleme muss hingewiesen werden, jedoch sollte die Lehrkraft nicht mehr in den Arbeitsprozess manuell eingreifen. Nach der Abgabe des Stückes darf nicht mehr daran gearbeitet werden.
+**Lehrstoff:**
+5. Klasse:
+- - Unfallverhütung, Schutzmaßnahmen und Gefahrenunterweisung an Werkzeugen und Geräten
+- - Handhabung und Instandhaltung der Handwerkzeuge, Handmaschinen und Geräte
+- - Herstellen eines Kleinmöbels von Hand, an dem folgende Lehrinhalte vermittelt werden: Auswahl des Holzes, Messen und Reißen sowie Schneiden, Stemmen, Bohren, Schleifen und Verleimen von Hölzern
+- - Schlitz und Zapfen (einfacher Rahmen, Falzrahmen, Nutrahmen), Zinkenverbindung, Gratverbindung, Lamello- und Dübelverbindung
+- - Einfache Furnierarbeiten sowie Oberflächenbehandlungen (Wachsen, Lackieren)
+6. Klasse:
+- - Unfallverhütung, Schutzmaßnahmen und Gefahrenunterweisung an Maschinen und Geräten
+- - Einführung an den Standardmaschinen und Grundkenntnisse der CNC-Technik
+- - Vertiefte Kenntnisse in Wartung der Maschinen sowie Pflege und Schärfen von Werkzeugen
+- - Herstellen von einfachen Möbelstücken, Planung mit CAD Unterstützung oder in Form eines Bretteraufrisses
+- - Herstellen von Eck-, Korpus und Holzverbindungen, Holzauswahl, Furniertechniken
+- - Oberflächenbehandlung: mechanisch, chemisch
+- - Anschlagen von Möbeltüren mit Standardbeschlägen
+7. Klasse:
+- - Unfallverhütung, Schutzmaßnahmen und Gefahrenzuweisung an Maschinen und Geräten
+- - Vertiefung der Ausbildung an Standard- und CNC gesteuerten Maschinen
+- - Säge-, Hobel- und Fräsarbeiten mit erhöhtem Schwierigkeitsgrad, Bohren, Schleifen und Furnieren, Herstellen und Verleimen von Holzverbindungen, Anschlagen von diversen Möbelbeschlägen
+- - Naturmaße nehmen und übertragen in eine CAD-Werkzeichnung sowie Erarbeiten einer Materialliste
+- - Erstellen eines Arbeits- und Einsatzplanes anhand eines Auftragprojektes (zB Schulinternat), Fertigung dieses Projektes in Form einer Teamarbeit
+- - Herstellen von einzelnen Werkstücken mit höherem Schwierigkeitsgrad im Bereich Möbel, Innenausbau bzw. Bauarbeiten
+- - Programmieren von elementaren CNC-Arbeitsabläufen und dazugehörigen Datentransfer mit fachspezifischer Software
+- - Behandeln von Oberflächen (mechanische, physikalische und chemische Oberflächenbehandlung)
+8. Kasse:
+- - Unfallverhütung, Schutzmaßnahmen und Gefahrenzuweisung an den Maschinen und Geräten
+- - Eigenständige Herstellung eins selbst entworfenen und konzipierten Werkstückes/Möbelstücks mit gehobenem Schwierigkeitsgrad
+- - Organisation des Arbeitsablaufes: Auswahl und Beschaffung der Materialien, sowie Kommunikation mit Geschäftspartnern
+- - CNC-Technologie vertiefen, Optimieren der Programme
+- - Durchführung der Funktionsprüfung, Qualitätskontrolle und Qualitätssicherung
+- - Präsentation und Analyse des selbst entworfenen und gefertigten Werkstückes in exakter Fachsprache, vorzugsweise anhand des Gesellenstückes
+**FACHKUNDE (Werkzeug-, Material- und Stilkunde)**
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+- - Kenntnisse über den Rohstoff Holz und Holzwerkstoffe haben.
+- - Kenntnisse über die in der Tischlerei üblichen Werk- und Hilfsstoffe sowie über die Halbfabrikate und Oberflächenmittel aneignen.
+- - die berufsspezifischen Werkzeuge, Vorrichtung und Geräte nach dem Stand der Technik kennen, ihre Anwendung verstehen und über die Gefahren Bescheid wissen.
+- - mit der Ausstattung und Ergonomie des Arbeitsplatzes vertraut sein.
+- - die zeitgemäßen Arbeitsverfahren und -techniken kennen, und mit den Themenbereichen Möbel-, Türen- und Fensterbau, sowie wie Innenaus- und Stiegenbau vertraut sein.
+- - über die Bauphysik sowie über die Grundlagen der Mess- und Prüftechniken Bescheid wissen.
+- - Kenntnisse über Automatisierungs- und Steuerungstechnik haben und vertieft zu einzelnen Lehrstoffinhalten fächerübergreifend komplexe Aufgaben lösen.
+- - sich Kenntnisse über Wesenszüge der Stilepochen insbesondere im Möbelbau aneignen, über deren Konstruktion Bescheid wissen und Stilmöbel analysieren.
+- - im Rahmen der Gefahrenunterweisung mit den Sicherheits-, Bau-, Umwelt- und Brandschutzvorschriften vertraut sein.
+**Didaktische Grundsätze:**
+Der fachtheoretische Unterricht wird mit dem Handwerksunterricht abgestimmt, die Inhalte werden analog vermittelt, damit das Verstehen des Sachverhaltes den Schülerinnen und Schülern erleichtert wird.
+Moderne Unterrichtsmittel wie Computer, Beamer und fachspezifische Software erhöhen den Anschauungsfaktor und sollten im angemessen Ausmaß eingesetzt werden.
+Querverbindungen sollten bei der Holzoberflächenbehandlung (Säuren, Laugen, Bleichmittel, Lacke) zum Fach Chemie, im Bautechnischen Bereich mit dem Fach Physik und im Stilkundeunterricht mit dem Fach Geschichte hergestellt werden.
+In Maschinen- und Oberflächenkunde ist zum Schutze der Gesundheit und zur Achtung auf die Umwelt auf diverse Vorschriften und Gefahren hinzuweisen und vorzugsweise mit exemplarischen Beispielen zu hinterlegen.
+Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8. Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
+**Lehrstoff:**
+5. Klasse:
+Berufsbild, Tischlerwerkstätte, Arbeitsablauf, Arbeitsplatz:
+- - Sicherheitsvorschriften, Unfallgefahren, Ergonomie und Ausstattung in der Tischlerei
+- - Handwerkzeuge und Arbeitsgeräte
+- - Rohstoff Holz, Bedeutung und Wirkungen des Waldes
+- - Holzentstehung, Aufbau und Bestandteile des Holzes
+- - Arbeiten des Holzes und konstruktive Maßnahmen
+- - Technische und ästhetische Eigenschaften, Holzfehler und Holzkrankheiten
+- - Holzerkennen
+- - Leime in natürlicher und synthetischer Form
+- - Grundkonstruktionsarten im Möbelbau
+6. Klasse:
+Werkstoffkunde (1 Wochenstunde)
+- - Furniere und ihre Herstellung
+- - Plattenwerkstoffe
+- - Mechanische und chemische Oberflächenbehandlung
+- - Befestigungstechnik bei der Montage
+- - Hilfsstoffe in der Tischlerei
+Maschinenkunde (2 Wochenstunden)
+- - Technologische Grundbegriffe: Strom, Elektromotore, elektrische Schutzmaßnahmen, Wartung und Pflege von Holzbearbeitungsmaschinen
+- - Der Aufbau, Einsatzbereich, Handhabung und Unfallverhütung von Elektrohandmaschinen, Standardmaschinen und Spezialmaschinen
+- - CNC-Maschinen
+- - Maschinen für die spanlose Bearbeitung
+- - Maschinen, Geräte und Anlagen zur Oberflächenbehandlung
+- - Holztrocknungsanlagen, Druckluftanlagen, Maschinen und Geräte zur Abfallbeseitigung
+7. Klasse:
+Allgemeine Bauarbeiten des Tischlers: Bauvorschriften, Normen, Bauphysik
+Fenster und Fenstertüren:
+- - Konstruktionen, Gütemerkmale und Beanspruchungsklassen, Beschlag, Verglasung, konstruktiver Holzschutz
+Fensterladenkonstruktion:
+- - Bretter-, Rahmen-, Jalousie-, Rollläden
+Innen- und Außentüren
+Innenausbau:
+- - Wand- und Deckenverkleidung, Trennwände und Holzfußböden
+Treppenbau:
+- - Maße und Vorschriften, diverse Konstruktionsarten
+Vertiefung:
+- - Komplexe Aufgaben in der Bauphysik (zB U-Wert Berechnung von mehrschaligen Baukörpern mit Lambdagröße und Wärmeleitzahl)
+8. Klasse:
+- - Die Stilepochen von der Antike bis zur Gegenwart. Zierformen, Stilelemente, Oberflächen und Techniken des Möbelbaus sind schwerpunktmäßig von der Gotik bis zur Moderne zu behandeln
+- - Wiederholen und Festigen des gesamten Lehrstoffes in Hinblick auf die Lehrabschlussprüfung
+**FACHZEICHNEN UND KONSTRUKTIONSLEHRE**
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+- - die Grundlagen von holztechnischen Zeichnungen verstehen und in der Lage sein, normgetreue Zeichnungen zu erstellen.
+- - das selbstständige Entwerfen beherrschen, Freihandskizzen anfertigen und bis zur Detailplanung ein ausführungsreifes Werkstück mit praxisnahen CAD-Softwaresystemen zeichnen können.
+- - um die räumliche Vorstellung zu erhöhen, den Entwurf in dreidimensionaler und perspektivischer Ansicht darstellen.
+**Didaktische Grundsätze:**
+Die Schülerinnen und Schüler sind mit der CAD-Software und deren Bedienung vertraut zu machen.
+Die holzspezifische Zeichennorm, vor allem im Bereich der Rissanordnung, Liniendarstellung, Bemaßung, Schraffur und Beschriftung ist Basiswissen. Sie ist als Voreinstellung im Zeichenprogramm zu definieren.
+Die Entwicklung des Formgefühls, Design und der Proportion ist durch Freihandübungen zu fördern. Weiters ist in diesem Zusammenhang eine Zusammenarbeit mit dem Unterrichtsfach Bildnerische Erziehung bzw. Design anzustreben.
+In der 8. Klasse ist im Rahmen des Technikprojektes eine grafische Hausarbeit zu erstellen. Das Projekt umfasst: die Übersichtszeichnung, Schnitt- und Detailzeichnungen sowie eine perspektivische Darstellung. Die technische Beschreibung und ein Ablaufplan sind zu verfassen. Für das Technikerprojekt sind maximal 80 Stunden vorgesehen.
+Von der 5. bis 7. Klasse ist pro Semester je eine zweistündige Schularbeit und in der 8 Klasse ist pro Schuljahr eine zweistündige Schularbeit durchzuführen.
+**Lehrstoff:**
+5. Klasse:
+- - Vertraut machen mit den Bedienungselementen des fachspezifischen CAD-Programms
+- - Grundlagen des Zeichnens: Zeichnungshilfen, Zeichennormen
+- - Technisches Zeichnen: Darstellung von Werkstücken
+- - Konstruktionslehre: Rahmenverbindungen, Korpusverbindungen, Breitenverbindungen, Längsverbindungen, Gratverbindungen
+- - Möbeldetails: Sockel- Rückwand-, Laden-, Möbeltürkonstruktionen sowie Türanschläge
+- - Darstellung des Lehrstückes welches in der Werkstätte gefertigt wird. Übersichtszeichnung, Schnittzeichnung, Details
+6. Klasse:
+Möbelbaugrundkonstruktionen:
+- - Bretterbau, Rahmenbau, Stollenbau, Plattenbau
+- - Konstruktive Erarbeitung von vorgegebenen Entwürfen: Freihandskizze, Entwurf und Übersichtszeichnungen, Schnitt- und Detailzeichnungen
+- - Einfache Fensterarten, Türen
+- - Grundlagen des Projektmanagements
+7. Klasse:
+- - Möblierungsplan anhand eines selbst entworfenen Wohnungsgrundrisses, Symbole (Küche, Wohnzimmer, Bad, Vorraum, Stiege)
+- - Grundrisse von Küchen und aus ihnen resultierenden Ansichten
+- - Isolierglasfenster (Ansicht, Grundrissschnitt, Kreuzrissschnitt)
+- - Innen- und Außentüren
+- - Stiegen: Grundkonstruktionen, Steigungsverhältnis, gewendelte Treppe
+- - Dreidimensionale und perspektivische Darstellung von Möbel
+- - Selbstentwurf eines Möbels als Vorübung auf das Gesellenstück. Selbstständiges Durchkonstruieren von der Übersichtszeichnung bis hin zur perspektivischen Darstellung
+8. Klasse:
+- - Planung des Gesellenstückes
+**BETRIEBSWIRTSCHAFTSLEHRE**
+Siehe aa) Maschinenbautechnik, Betriebswirtschaftslehre.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40082221","since":"2006-09-01","amended_by":"BGBl. II Nr. 321/2006"} -->
