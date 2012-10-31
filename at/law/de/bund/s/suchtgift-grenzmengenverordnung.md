@@ -28,7 +28,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40122603","since":"2010-11-11","amended_by":"BGBl. II Nr. 347/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40143132","since":"2012-10-31","amended_by":"BGBl. II Nr. 361/2012"} -->
 
 **Anhang**
 | 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997: |
@@ -136,6 +136,7 @@ language_status: "official"
 | Racemorphan | 1,2 |
 | Remifentanil | 0,1 |
 | Sufentanil | 0,01 |
+| Tapentadol | 20,0 |
 | Thebacon | 3,0 |
 | Thebain | 15,0 |
 | Thiofentanyl | 0,5 |
