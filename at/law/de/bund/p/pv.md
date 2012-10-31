@@ -55,14 +55,14 @@ erteilt werden.
 (2) Die Bewilligung ist jedenfalls zu widerrufen, wenn die Voraussetzungen für ihre Erteilung schon ursprünglich nicht vorgelegen oder weggefallen sind oder wenn die hinsichtlich des Verkehrs und der Gebarung mit psychotropen Stoffen bestehenden Vorschriften nicht befolgt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40113837","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40143144","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
 
-§ 4. Personen, denen eine Bewilligung gemäß § 2 erteilt worden ist, haben dem Bundesministerium für Gesundheit jede Änderung der im § 2 Abs. 4 bezeichneten Angaben unverzüglich mitzuteilen. Bei Änderungen hinsichtlich der Art der psychotropen Stoffe, des Verwendungszwecks oder der Erzeugnisse, deren Herstellung beabsichtigt ist, sowie bei Änderungen in der Person oder in der Unternehmensform oder in der Lage der Betriebsstätten, ausgenommen innerhalb eines Gebäudes, ist eine neue Bewilligung zu beantragen.
+§ 4. Personen, denen eine Bewilligung gemäß § 2 erteilt worden ist, haben dem Bundesministerium für Gesundheit jede Änderung der im § 2 Abs. 4 bezeichneten Angaben unverzüglich mitzuteilen. Bei Änderungen hinsichtlich der Art der psychotropen Stoffe, des Verwendungszwecks oder der Erzeugnisse, deren Herstellung beabsichtigt ist, sowie bei Änderungen in der Person des Verantwortlichen (§ 2 Abs. 4 Z 3), des Unternehmers, der Unternehmensform oder in der Lage der Betriebsstätten, ausgenommen innerhalb eines Gebäudes, ist eine neue Bewilligung zu beantragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40103168","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
+<!-- {"label":"§ 5","id":"NOR40143145","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
 
-§ 5. (1) Die nach § 2 Abs. 2 Berechtigten dürfen psychotrope Stoffe nur abgeben an Gewerbetreibende mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß § 94 Z 32 der Gewerbeordnung, an die im § 6 Abs. 1 genannten wissenschaftlichen Institute und öffentlichen Anstalten, an die Wachkörper des Bundes und die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt (§ 7 Abs. 1), an die Sanitätseinrichtungen des Bundesheeres (§ 7 Abs. 2), an die organisierten Notarztdienste (§ 7 Abs. 2a), an die öffentlichen Apotheken und Anstaltsapotheken (§ 7 Abs. 3) sowie gegen Vorweisung der Bewilligung an die nach § 2 Abs. 3 Berechtigten.
+§ 5. (1) Die nach § 2 Abs. 2 Berechtigten dürfen psychotrope Stoffe nur abgeben an Gewerbetreibende mit einer Berechtigung zur Herstellung von Arzneimitteln und Giften und zum Großhandel mit Arzneimitteln und Giften gemäß § 94 Z 32 der Gewerbeordnung 1994, an die im § 6 Abs. 1 genannten wissenschaftlichen Institute und öffentlichen Anstalten, an die Wachkörper des Bundes und die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt (§ 7 Abs. 1), an die Sanitätseinrichtungen des Bundesheeres (§ 7 Abs. 2), an die organisierten Notarztdienste (§ 7 Abs. 2a), an die Einrichtungen und Behörden des Strafvollzuges sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§ 7 Abs. 2b), an die öffentlichen Apotheken und Anstaltsapotheken (§ 7 Abs. 3) sowie gegen Vorweisung der Bewilligung an die nach § 2 Abs. 3 Berechtigten.
 (2) Den im § 2 Abs. 3 Genannten ist die Inverkehrsetzung von psychotropen Stoffen oder der unter Verwendung eines psychotropen Stoffes hergestellten Erzeugnisse, sofern eine Rückgewinnung von psychotropen Stoffen durch leicht anwendbare Mittel möglich ist, nicht gestattet (§ 6 Abs. 7 Suchtmittelgesetz).
 
 ## § 6
@@ -75,11 +75,12 @@ erteilt werden.
 (5) Die für die Ausstellung der Bestätigung gemäß Abs. 2 zuständige Behörde hat die Gebarung des wissenschaftlichen Institutes, der öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalt mit psychotropen Stoffen zu überwachen und dem Bundesministerium für Gesundheit auf Verlangen hierüber Auskunft zu erteilen. Sie hat das Bundesministerium für Gesundheit von jeder Ausstellung oder Einziehung einer Bestätigung im Sinne des Abs. 1 in Kenntnis zu setzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40113839","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40143146","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
 
 § 7. (1) Die Organe des öffentlichen Sicherheitsdienstes der Bundesgendarmerie, der Bundespolizeidirektionen, des Bundesministeriums für Inneres, die Organe der Zollwache sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesminister für Gesundheit, als sie diese für Schulungs- oder Ausbildungszwecke benötigen oder ihnen psychotrope Stoffe in Vollziehung des Suchtmittelgesetzes zukommen.
 (2) Die Sanitätseinrichtungen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie diese für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder sie für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig sind.
 (2a) Die organisierten Notarztdienste benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie diese für die notärztliche Tätigkeit benötigen.
+(2b) Die Einrichtungen und Behörden des Strafvollzuges (§ 8 des Strafvollzugsgesetzes – StVG, BGBl. Nr. 144/1969), sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§§ 158 bis 160 StVG) benötigen für den Erwerb, die Verarbeitung und den Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Gesundheit, als sie diese für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Beschuldigten, Angeklagten, Strafgefangenen oder Untergebrachten benötigen.
 (3) Die Apotheken benötigen für die Verarbeitung von psychotropen Stoffen zu Arzneimitteln keine Bewilligung des Bundesminister für Gesundheit.
 (4) Auf den Erwerb und Besitz von psychotropen Stoffen durch Ärzte, Zahnärzte, Dentisten, Tierärzte, Krankenanstalten sowie Personen, an die sie von einer Apotheke auf Grund ärztlicher oder zahnärztlicher Verschreibung abgegeben worden sind, ist § 2 Abs. 1 nicht anzuwenden.
 
@@ -120,12 +121,49 @@ erteilt werden.
 § 11. (1) Unbeschadet der arzneimittelrechtlichen Bestimmungen ist den Apotheken die Abgabe von Arzneimitteln, die psychotrope Stoffe enthalten, verboten, soweit das Rezept nicht den Vorschriften des § 10 Abs. 2 entspricht.
 (2) Öffentliche Apotheken und Anstaltsapotheken haben einen begründeten Verdacht des Mißbrauchs von psychotropen Stoffen unverzüglich dem Bundesministerium für Gesundheit mitzuteilen.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40143148","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
+
+**Grenzüberschreitende Verbringung psychotroper Arzneimittel im internationalen Reiseverkehr**
+§ 11a. (1) Arzneimittel, die psychotrope Stoffe enthalten (kurz: psychotrope Arzneimittel), dürfen von Reisenden, denen sie im Ausland verschrieben wurden und derer sie zur Deckung des persönlichen medizinischen oder zahnmedizinischen Eigenbedarfs während der Reise bedürfen, in einer den Bedarf für höchstens 30 Tage nicht überschreitenden Menge nach Maßgabe der Abs. 2 bis 6 in das Bundesgebiet verbracht, im Bundesgebiet mitgeführt und wieder aus dem Bundesgebiet verbracht werden.
+(2) Ohne Nachweis der im Ausland erfolgten ärztlichen oder zahnärztlichen Verschreibung dürfen psychotrope Arzneimittel in das Bundesgebiet verbracht, im Bundesgebiet mitgeführt und wieder aus dem Bundesgebiet verbracht werden, wenn
+- 1. die mitgeführte Menge den Arzneimittelbedarf der reisenden Person für höchstens fünf Tage nicht übersteigt, oder
+- 2. der Gehalt des Arzneimitteln an einem psychotropen Stoff gemäß Abs. 4 die für den betreffenden Stoff in Abs. 4 festgelegte Menge nicht übersteigt, oder
+- 3. ausschließlich andere als die in Abs. 4 oder 5 bezeichneten psychotropen Stoffe enthalten sind.
+(3) Arzneimittel,
+- 1. deren Gehalt an einem psychotropen Stoff gemäß Abs. 4 die für den betreffenden Stoff in Abs. 4 festgelegte Menge übersteigt, oder
+- 2. deren Gehalt an einem psychotropen Stoff gemäß Abs. 5 die für den betreffenden Stoff in Abs. 5 festgelegte Menge nicht übersteigt,
+dürfen, soweit nicht Abs. 2 anzuwenden ist, im Reiseverkehr nur in das Bundesgebiet verbracht, im Bundesgebiet mitgeführt und wieder aus dem Bundesgebiet verbracht werden, wenn zum Nachweis, dass das Arzneimittel zum persönlichen medizinischen oder zahnmedizinischen Eigenbedarf während der Reise dient, zumindest eine Kopie der ärztlichen oder zahnärztlichen Verschreibung mitgeführt wird. Aus der Verschreibung muss der Name des Reisenden als Patient, der Name des verschreibenden Arztes oder Zahnarztes, die Bezeichnung und Menge sowohl des Arzneimittels als auch des enthaltenen psychotropen Stoffes sowie die Dosierung hervorgehen. Wenn die Verschreibung nicht in lateinischer Schrift oder nicht in deutscher oder englischer Sprache ausgestellt worden ist, muss an Stelle der Verschreibung eine von der im Herkunftsstaat zuständigen Behörde beglaubigte Bescheinigung nach Muster der Anlage 2 (Bescheinigung für das Mitführen psychotroper Arzneimittel im Reiseverkehr gemäß Artikel 75 des Schengener Durchführungsübereinkommens) oder im Fall von Reisenden aus Ländern, die nicht Vertragsparteien des Schengener Durchführungsübereinkommens sind, eine vergleichbare Bescheinigung im Sinne der Richtlinie des internationalen Suchtgiftkontrollrates für Vorschriften über Reisende unter Behandlung mit international kontrollierten Suchtmitteln (Muster Anlage 3) mitgeführt werden, aus der hervorgeht, dass die Person das Arzneimittel für ihren persönlichen medizinischen oder zahnmedizinischen Bedarf von einem dazu berechtigten Arzt oder Zahnarzt verschrieben erhalten hat. Die Bescheinigung muss in lateinischer Schrift und in deutscher oder englischer Sprache ausgestellt sein, ihre Gültigkeitsdauer darf die Dauer der Reise, längstens jedoch 30 Tage nicht überschreiten.
+(4) Der maximale Gehalt an einem psychotropen Stoff (psychotroper Stoff in Reinsubstanz) beträgt in Arzneimitteln gemäß Abs. 3 Z 1 für
+| Barbital ………….……………………………………………….…………………... | 15,000 g, |
+| Chlordiazepoxid .…………………………………………….……………................. | 1,000 g, |
+| Clorazepat ….…………………………………………..…………...……………….. | 0,600 g, |
+| Diazepam …………………………………………..……………………………...…. | 0,300 g, |
+| Lorazepam ………………………………………..………………………................. | 0,075 g, |
+| Medazepam ……………………………………….………………..………………… | 0,600 g, |
+| Meprobamat …………………………………………………………………............. | 40,000 g, |
+| Oxazepam .………………………………………………..…………...……………... | 1,500 g, |
+| Phenobarbital ..………………………………………………..…………...…............ | 6,000 g, |
+| Prazepam .………………………………………………..…………...……………… | 1,000 g, |
+| Temazepam ..………………………………………………..…………...…………... | 0,600 g, |
+| Tetrazepam ..…………………………………………………………………………. | 3,000 g. |
+(5) Der maximale Gehalt an einem psychotropen Stoff (psychotroper Stoff in Reinsubstanz) beträgt in Arzneimitteln gemäß Abs. 3 Z 2 für
+| Butalbital ………………………………………………..…………...……………….. | 1,000 g, |
+| Flunitrazepam ………………………………………………..…………...………….. | 0,030 g, |
+| Pentobarbital ………………………………………………..…………...…………… | 3,000 g. |
+(6) Arzneimittel, die einen psychotropen Stoff gemäß Abs. 5 in einer größeren als der in Abs. 5 festgelegten Menge enthalten, dürfen nur in das Bundesgebiet verbracht, im Bundesgebiet mitgeführt oder wieder aus dem Bundesgebiet verbracht werden, wenn die reisende Person eine von der im Herkunftsstaat zuständigen Behörde beglaubigte Bescheinigung nach Muster Anlage 2 oder im Fall von Reisenden aus Ländern, die nicht Vertragsparteien des Schengener Durchführungsübereinkommens sind, eine vergleichbare Bescheinigung im Sinne der Richtlinie des internationalen Suchtgiftkontrollrates für Vorschriften über Reisende unter Behandlung mit international kontrollierten Suchtmitteln (Muster Anlage 3) mit sich führt, dass sie das Arzneimittel ärztlich oder zahnärztlich verschrieben erhalten hat. Abs. 3 letzter Satz gilt.
+(7) Psychotrope Arzneimittel dürfen im Bundesgebiet für den medizinischen oder zahnmedizinischen Eigenbedarf des Patienten während einer Auslandsreise für die Dauer von längstens 30 Tagen verschrieben werden.
+(8) Die Bezirksverwaltungsbehörde hat Personen, die für ihren persönlichen medizinischen oder zahnmedizinischen Bedarf während der Reise in Länder, die Vertragsparteien des Schengener Durchführungsübereinkommens sind, ein psychotropes Arzneimittel benötigen, über Vorlage der ärztlichen oder zahnärztlichen Verschreibung eine Bescheinigung im Sinne des Artikels 75 des Schengener Durchführungsübereinkommens (Muster Anlage 2) auszustellen, mit der beglaubigt wird, dass die Person das psychotrope Arzneimittel vorschriftsgemäß ärztlich oder zahnärztlich verschrieben erhalten hat und es während der Reise benötigt. Die Gültigkeitsdauer der Bescheinigung darf die Dauer der Reise, längstens jedoch 30 Tage, nicht überschreiten. Die Bescheinigung kann auch vom verschreibenden Arzt, Zahnarzt oder Dentisten ausgestellt werden, sie ist in diesem Fall von der Bezirksverwaltungsbehörde zu beglaubigen. Für jeden psychotropen Stoff ist eine gesonderte Bescheinigung auszustellen und zu beglaubigen. Eine Kopie der beglaubigten Bescheinigung verbleibt bei der beglaubigenden Behörde.
+(9) Das Bundesministerium für Gesundheit hat als zentrale Bundesdienststelle für Fragen im Zusammenhang mit Artikel 75 des Schengener Durchführungsübereinkommens einen Vordruck für die Bescheinigung gemäß Abs. 8 aufzulegen (Muster Anlage 2), von dem Kopien hergestellt werden dürfen. Die Bezirksverwaltungsbehörden haben den Vordruck bei Bedarf zu vervielfältigen und den Ärzten, Zahnärzten und Dentisten Kopien unentgeltlich auszufolgen.
+(10) Das Bundesministerium für Gesundheit hat ferner einen Vordruck im Sinne der Richtlinie des internationalen Suchtgiftkontrollrates für Vorschriften über Reisende unter Behandlung mit international kontrollierten Suchtmitteln aufzulegen, der den Bezirksverwaltungsbehörden für die Bescheinigung des medizinischen oder zahnmedizinischen Eigenbedarfs psychotroper Arzneimittel bei Reisen von Patienten in Länder dient, die nicht Vertragsparteien des Schengener Durchführungsübereinkommens sind (Muster Anlage 3). Von dem Vordruck dürfen Kopien hergestellt werden. Abs. 9 letzter Satz ist anzuwenden.
+
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40113843","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40143149","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
 
 **Ein-, Aus- und Durchfuhr**
-§ 12. (1) Die Ein- und Ausfuhr von psychotropen Stoffen ist, außer in den im § 17a dieser Verordnung oder § 30 Abs. 2 Z 1 Suchtmittelgesetz genannten Fällen der Ein- oder Ausfuhr, verboten, sofern der Bundesminister für Gesundheit hiezu nicht eine Bewilligung erteilt hat. Die Durchfuhr von psychotropen Stoffen ist verboten, sofern nicht die Ausfuhrbewilligung des Versandlandes vorliegt. Den im § 2 Abs. 3 Genannten kann eine Bewilligung zur Einfuhr von Suchtgift nur nach Maßgabe der gemäß § 2 Abs. 3 erteilten Bewilligung erteilt werden.
+§ 12. (1) Die Ein- und Ausfuhr von psychotropen Stoffen ist, außer in den im § 17a dieser Verordnung oder § 30 Abs. 3 Z 1 Suchtmittelgesetz genannten Fällen der Ein- oder Ausfuhr, verboten, sofern der Bundesminister für Gesundheit hiezu nicht eine Bewilligung erteilt hat. Die Durchfuhr von psychotropen Stoffen ist verboten, sofern nicht die Ausfuhrbewilligung des Versandlandes vorliegt. Den im § 2 Abs. 3 Genannten kann eine Bewilligung zur Einfuhr von Suchtgift nur nach Maßgabe der gemäß § 2 Abs. 3 erteilten Bewilligung erteilt werden.
 (2) Die Bewilligung zur Ein- oder Ausfuhr von psychotropen Stoffen ist beim Bundesministerium für Gesundheit unter Verwendung der hiefür aufgelegten Formblätter oder von Ablichtungen dieser Formblätter zu beantragen.
+(3) Eine Bewilligung nach Abs. 1 und 2 ist bei Auslandseinsätzen des Bundesheeres gemäß § 2 Abs. 1 lit. d des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, zur Sicherstellung der ärztlichen oder zahnärztlichen Versorgung der Angehörigen des Bundesheeres oder der für die veterinärmedizinische Behandlung der im Bundesheer in Verwendung stehenden Tiere nicht erforderlich.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40113844","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
@@ -176,11 +214,11 @@ erteilt werden.
 (3) Durchfuhrsendungen dürfen auch im Fall einer Zwischenlagerung im Inland keiner ihre Natur verändernden Behandlung unterzogen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40113847","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40143150","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
 
 **Suchtstofflabor der Vereinten Nationen**
 § 17. (1) Für die Ein- oder Ausfuhr von psychotropen Stoffen durch das Suchtstofflabor der Vereinten Nationen mit Sitz in Wien kann, unbeschadet der §§ 12 Abs. 2, 13 und 14, das in den Abs. 2 bis 5 festgelegte vereinfachte Verfahren angewendet werden.
-(2) Das Suchtstofflabor der Vereinten Nationen gibt dem Bundesministerium für Gesundheit den Vor- und Zunamen sowie die Stellung und Funktion innerhalb der Vereinten Nationen der für die Abwicklung des vereinfachten Verfahrens zur Ein- und Ausfuhr von psychotropen Stoffen verantwortlichen Person schriftlich bekannt. Jede Änderung dieser die verantwortliche Person betreffenden Daten ist dem Bundesministerium für Gesundheit unverzüglich schriftlich anzuzeigen.
+(2) Das Suchtstofflabor der Vereinten Nationen gibt dem Bundesministerium für Gesundheit den Vornamen sowie Familien- oder Nachnamen sowie die Stellung und Funktion innerhalb der Vereinten Nationen der für die Abwicklung des vereinfachten Verfahrens zur Ein- und Ausfuhr von psychotropen Stoffen verantwortlichen Person schriftlich bekannt. Jede Änderung dieser die verantwortliche Person betreffenden Daten ist dem Bundesministerium für Gesundheit unverzüglich schriftlich anzuzeigen.
 (3) Das Bundesministerium für Gesundheit stellt dem Suchtstofflabor der Vereinten Nationen die zur Erteilung der Ein- und Ausfuhrbewilligung für psychotrope Stoffe verwendeten Formulare zur Verfügung. Im Falle einer beabsichtigten Ein- oder Ausfuhr befüllt das Suchtstofflabor der Vereinten Nationen ein entsprechendes Formular mit den gemäß §§ 13 Abs. 1 Z 1 bis 5 oder 14 Abs. 1 Z 1 bis 5 erforderlichen Angaben und legt das soweit ausgefüllte Formular dem Bundesministerium für Gesundheit zur Erteilung der Bewilligung vor.
 (4) Nach erteilter Einfuhrbewilligung übermittelt das Bundesministerium für Gesundheit die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Einfuhrbewilligung an die für die Ausfuhr im betreffenden Ausland zuständige Behörde sowie eine weitere Ausfertigung der Einfuhrbewilligung an den ausländischen Lieferanten; die verbleibende dritte Ausfertigung dient der zollamtlichen Abfertigung.
 (5) Nach erteilter Ausfuhrbewilligung übermittelt das Bundesministerium für Gesundheit die Bewilligung dem Suchtstofflabor der Vereinten Nationen. Dieses übermittelt eine Ausfertigung der Ausfuhrbewilligung an die im Importland für die Einfuhr zuständige Behörde. Von den verbleibenden beiden Ausfertigungen dient eine zur zollamtlichen Abfertigung, die andere ist der Sendung anzuschließen.
@@ -227,23 +265,25 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 § 20. Für das Jahr 1998 sind Anträge auf Erteilung einer Bewilligung gemäß § 2 Abs. 2 oder 3 beim Bundesministerium für Arbeit, Gesundheit und Soziales mit dem hiefür aufgelegten Formblatt bis längstens 31. März 1998 zu stellen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12141477","since":"1998-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40143151","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
 
-§ 21. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
+§ 21. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
+(2) § 10 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 358/2012 tritt mit 15. Dezember 2012 in Kraft und ist auf alle Verschreibungen anzuwenden, die nach dem 14. Dezember 2012 ausgestellt werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40129650","since":"2011-07-29","amended_by":"BGBl. II Nr. 202/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40143155","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
 
-**Anhang**
+**Anlage 1**
 1.Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
 Amobarbital
 Butalbital
 Cathin; (+)-Norpseudoephedrin
 Cyclobarbital
-Flunitrazepam
+Flunitrazepam*
 Glutethimid
 Pentobarbital
 die Salze der unter 1. angeführten Stoffe, falls das Bestehen solcher Salze möglich ist sämtliche Zubereitungen der in diesem Anhang angeführten psychotropen Stoffe, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren dieser Verordnung unterliegenden psychotropen Stoffen jeweils den Prozentsatz von 0,01 nicht übersteigt
+* Verschreibung nur auf Suchtgiftrezept (§ 10 Abs. 3)
 2.Stoffe und Zubereitungen des Anhanges IV des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
 Allobarbital
 Alprazolam
@@ -308,3 +348,17 @@ Triazolam
 Vinylbital
 Zolpidem
 die Salze der unter 2. angeführten Stoffe, falls das Bestehen solcher Salze möglich ist sämtliche Zubereitungen der in diesem Anhang angeführten psychotropen Stoffe, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren dieser Verordnung unterliegenden psychotropen Stoffen jeweils den Prozentsatz von 0,01 nicht übersteigt
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40143156","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
+
+**Anlage 2**
+**Bescheinigung für das Mitführen psychotroper Arzneimittel im Reiseverkehr gemäß Artikel 75 des Schengener Durchführungsübereinkommens**
+(Anm.: Anlage 2 als PDF dokumentiert)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40143158","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
+
+**Anlage 3**
+**Bescheinigung für das Mitführen psychotroper Arzneimittel im internationalen Reiseverkehr in Länder, die nicht Vertragsparteien des Schengener Durchführungsübereinkommens sind**
+(Anm.: Anlage 3 als PDF dokumentiert)
