@@ -81,7 +81,7 @@ dazugehörigen Parameterwert gemäß Anhang I Teil A und B zu informieren und au
 - – die zuständige Behörde zu informieren und ihr alle erforderlichen Informationen zur Verfügung zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40021623","since":"2001-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40143159","since":"2012-10-31","amended_by":"BGBl. II Nr. 359/2012"} -->
 
 **Information**
 § 6. (1) Der Betreiber einer Wasserversorgungsanlage hat die Abnehmer über die aktuelle Qualität des Wassers zu informieren. Die Information hat auf Basis der aktuellen Untersuchungsergebnisse gemäß § 5 zu erfolgen.
@@ -89,9 +89,13 @@ dazugehörigen Parameterwert gemäß Anhang I Teil A und B zu informieren und au
 - 1. mit der Wasserrechnung oder
 - 2. über Informationsblätter der Gemeinden (zB Gemeindezeitung) oder
 - 3. auf eine andere geeignete Weise
-zumindest über die Analysenergebnisse folgender Parameter - in der in Klammer angeführten Einheit - zu informieren:
-  - a) “Nitrat” (mg NO3/l)
-  - b) “Pestizide” (µg/l) unter Angabe der Stoffe, die quantitativ erfasst wurden; liegt der Gehalt aller untersuchten Pestizide unter der Bestimmungsgrenze, so hat die Angabe “Pestizide im untersuchten Umfang nicht bestimmbar” zu erfolgen.
+zumindest über die Analysenergebnisse folgender Parameter in der in Klammer angeführten Einheit zu informieren:
+  - a) „Nitrat“ (mg NO3/l)
+  - b) „Pestizide“ (µg/l) unter Angabe der Stoffe, die quantitativ erfasst wurden; liegt der Gehalt aller untersuchten Pestizide unter der Bestimmungsgrenze, so hat die Angabe „Pestizide im untersuchten Umfang nicht bestimmbar“ zu erfolgen.
+  - c) Wasserstoffionenkonzentration (pH-Wert)
+  - d) Gesamthärte °dH
+  - e) Carbonathärte °dH (Säurekapazität bis pH 4,3)
+  - f) Kalium, Kalzium, Magnesium und Natrium bzw. Chlorid und Sulfat (mg/l)
 Wenn auf Grund der Anforderungen gemäß Anhang II keine Untersuchung auf Pestizide erforderlich ist, muss an Stelle der Analysenergebnisse auf diesen Umstand hingewiesen werden. Zu diesen Parametern sind jeweils auch die Parameterwerte gemäß Anhang I Teil B anzugeben.
 (3) Ist zu erwarten, dass bei den einzelnen Abnehmern die Konzentrationen der Parameter unterschiedlich sind oder schwanken (zB bei Mischung von Wässern unterschiedlicher Beschaffenheit), ist der auf Grund der vorliegenden Analysenergebnisse mögliche Schwankungsbereich anzugeben.
 (4) Der Betreiber einer Wasserversorgungsanlage hat die Abnehmer darauf hinzuweisen, dass die Information gemäß Abs. 2 allen Verbrauchern (zB durch Aushang im Gebäude) zur Kenntnis zu bringen ist.
@@ -99,7 +103,7 @@ Wenn auf Grund der Anforderungen gemäß Anhang II keine Untersuchung auf Pestiz
 (6) Die Information über weitere Parameter erfolgt auf schriftliche Anfrage des Verbrauchers gemäß Abs. 1. Die Bekanntgabe erfolgt durch schriftliche Information.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40079605","since":"2006-07-07","amended_by":"BGBl. II Nr. 254/2006"} -->
+<!-- {"label":"§ 7","id":"NOR40143160","since":"2012-10-31","amended_by":"BGBl. II Nr. 359/2012"} -->
 
 **Überwachung**
 § 7. Die zuständige Behörde
@@ -113,7 +117,7 @@ Wenn auf Grund der Anforderungen gemäß Anhang II keine Untersuchung auf Pestiz
 - f) Leitfähigkeit,
 - g) Nitrit,
 - h) Messungen im Zusammenhang mit Desinfektionsmaßnahmen (zB Chlor, Chlordioxid, Ozon, UV-Durchlässigkeit);
-- 3. kann für einen von ihr festzulegenden Zeitraum feststellen, dass das Vorhandensein eines Parameters gemäß Anhang I in einer bestimmten Wasserversorgung nicht in Konzentrationen zu erwarten ist, die die Einhaltung des entsprechenden Parameterwertes gefährden könnte. Dementsprechend kann der Untersuchungsumfang auf Antrag des Betreibers der Wasserversorgungsanlage um diese(n) Parameter reduziert werden. Dies gilt nicht für die Parameter für Radioaktivität. Für die Festlegung des Untersuchungsumfanges für Pestizide (siehe Anhang I Teil B Anmerkung 6) gilt Folgendes:
+- 3. kann für einen von ihr festzulegenden Zeitraum feststellen, dass das Vorhandensein eines Parameters gemäß Anhang I in einer bestimmten Wasserversorgung nicht in Konzentrationen zu erwarten ist, die die Einhaltung des entsprechenden Parameterwertes gefährden könnte. Dementsprechend kann der Untersuchungsumfang auf Antrag des Betreibers der Wasserversorgungsanlage um diese(n) Parameter reduziert werden. Für die Festlegung des Untersuchungsumfanges für Pestizide (siehe Anhang I Teil B Anmerkung 6) gilt Folgendes:
 - a) Bei der Festlegung des Untersuchungsumfanges sind
 - – die Nutzungen der Flächen im Wassereinzugsgebiet,
 - – mögliche Anwendungen von Pestiziden in der Vergangenheit, die noch Auswirkungen auf die gegenwärtige Wasserqualität haben könnten,
@@ -123,7 +127,7 @@ Wenn auf Grund der Anforderungen gemäß Anhang II keine Untersuchung auf Pestiz
 - – kann die Liste gemäß Anhang I Teil B Anmerkung 6 um jene Pestizide reduziert werden, deren Auftreten bei der konkreten Wasserversorgungsanlage nicht anzunehmen ist,
 - – hat die Liste gemäß Anhang I Teil B Anmerkung 6 um jene Pestizide erweitert zu werden, deren Auftreten bei der konkreten Wasserversorgungsanlage anzunehmen ist.
 - 4. kann den Untersuchungsumfang und die Untersuchungshäufigkeit gemäß Anhang II für eine Wasserversorgungsanlage erforderlichenfalls erhöhen oder gegebenenfalls einzelne Parameter zusätzlich vorschreiben, um die Erhaltung oder Wiederherstellung der einwandfreien Wasserqualität zu überwachen;
-- 5. (Anm.: aufgehoben durch BGBl. II Nr. 254/2006)
+(Anm.:Z 5 aufgehoben durch BGBl. II Nr. 254/2006)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40087767","since":"2007-06-13","amended_by":"BGBl. II Nr. 121/2007"} -->
@@ -176,7 +180,7 @@ außer Kraft.
 § 11. Durch diese Verordnung wird die Richtlinie 98/83/EG, ABl. Nr. L 330 vom 5. Dezember 1998, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40079607","since":"2006-07-07","amended_by":"BGBl. II Nr. 254/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40143161","since":"2012-10-31","amended_by":"BGBl. II Nr. 359/2012"} -->
 
 **Anhang I**
 **Parameter und Parameterwerte**
@@ -227,6 +231,7 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 | Selen | 10 | µg/l |
 | Tetrachlorethen und Trichlorethen | 10 | µg/l | Summe der Konzentrationen der spezifizierten Parameter |
 | Trihalomethane insgesamt | 30 | µg/l | Summe der Konzentrationen der spezifizierten Verbindungen; Anm. 10 |
+| Uran | 15 | µg/l |
 | Vinylchlorid | 0,50 | µg/l | Anm. 1 |
 | Anmerkung 1: | Der Parameter bezieht sich auf die Restmonomerkonzentration im Wasser, berechnet aus den Spezifikationen der maximalen Freisetzung aus dem entsprechenden Polymer in Berührung mit dem Wasser. |
 | Anmerkung 2: | Im Fall von Wasser gemäß § 4 Z 1, 3 und 4 ist der Wert spätestens am 1. Dezember 2008 einzuhalten. Der Parameterwert für Bromat beträgt für den Zeitraum zwischen 1. Dezember 2003 und 1. Dezember 2008 25 µg/l. |
@@ -242,7 +247,7 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 | - organische Algizide, |
 | - organische Rodentizide, |
 | - organische Schleimbekämpfungsmittel, |
-| - verwandte Produkte (ua. Wachstumsregulatoren) und die entsprechenden Metaboliten, Abbau- und Reaktionsprodukte. |
+| - verwandte Produkte (ua. Wachstumsregulatoren) und die relevanten Metaboliten, Abbau- und Reaktionsprodukte. |
 | Es brauchen nur solche Pestizide überwacht werden, deren Vorhandensein in einer bestimmten Wasserversorgung anzunehmen ist. Das Vorhandensein folgender Pestizide ist anzunehmen: |
 | 1. Alachlor |
 | 2. Aldrin und Dieldrin |
@@ -259,7 +264,7 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 | 13. Chlortoluron |
 | 14. CL 9673 (als Metabolit von Pyridate) |
 | 15. Cyanazin |
-| 16. Deltametrin |
+| 16. Deltamethrin |
 | 17. Desethylatrazin |
 | 18. Desisopropylatrazin |
 | 19. Dicamba |
@@ -318,15 +323,15 @@ Parameter mit Indikatorfunktion (Indikatorparameter)
 Werte von Indikatorparametern stellen Konzentrationen an Inhaltsstoffen, Mikroorganismen oder Strahlenaktivitäten dar, bei deren Überschreitung die Ursache zu prüfen und festzustellen ist, ob bzw. welche Maßnahmen zur Aufrechterhaltung einer einwandfreien Wasserqualität erforderlich sind. Natürliche Gehalte sind, auch wenn sie weit unter dem jeweiligen Wert liegen, vor unerwünschten Veränderungen zu schützen.
 Chemische und physikalische Indikatorparameter
 | Indikatorparameter | Wert | Einheit | Anmerkungen |
-| Aluminium | 0,2 | mg/l |
+| Aluminium | 200 | µg/l |
 | Ammonium | 0,50 | mg/l | Geogen bedingte Überschreitungen bleiben bis zu 5 mg/l NH4 außer Betracht. Ab einem Gehalt von mehr als 0,2 mg/l NH4 dürfen Chlorungsverfahren nicht angewendet werden. |
 | Chlorid | 200 | mg/l | Das Wasser sollte nicht korrosiv wirken. |
-| Eisen | 0,2 | mg/l |
+| Eisen | 200 | µg/l |
 | Färbung spektraler Absorptionskoeffizient bei 436 nm | Für den Verbraucher annehmbar und ohne anormale Veränderung 0,5 | m-1 | Messung nur erforderlich, wenn grobsinnlich wahrnehmbar. |
 | Geruch | Für den Verbraucher annehmbar und ohne anormaleVeränderung |
 | Geschmack | Für den Verbraucher annehmbar und ohne anormale Veränderung |
 | Leitfähigkeit | 2 500 | µS cm-1 bei 20°C | Das Wasser sollte nicht korrosiv wirken. |
-| Mangan | 0,05 | mg/l |
+| Mangan | 50 | µg/l |
 | Natrium | 200 | mg/l |
 | Organisch gebundener Kohlenstoff (TOC) | Ohne anormale Veränderung | Bei Versorgungssystemen mit einer Abgabe von weniger als 10 000 m3 pro Tag, braucht dieser Parameter nicht bestimmt zu werden. |
 | Oxidierbarkeit | 5,0 | mg/l O2 | Dieser Parameter braucht nicht bestimmt zu werden, wenn der Parameter TOC analysiert wird. 5 mg O2 entsprechen 20 mg KMnO4. |
@@ -358,7 +363,7 @@ Radioaktivität (Indikatorparameter)
 | Gesamtrichtdosis | 0,10 | mSv/Jahr | Mit Ausnahme von Tritium, Kalium-40, Radon und Radonzer- fallsprodukten. |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40087768","since":"2007-06-13","amended_by":"BGBl. II Nr. 121/2007"} -->
+<!-- {"label":"Anl. 2","id":"NOR40143162","since":"2012-10-31","amended_by":"BGBl. II Nr. 359/2012"} -->
 
 **Anhang II**
 **Überwachung**
@@ -394,7 +399,16 @@ UV-Bestrahlung:
 – Referenzbestrahlungsstärke (W/m2), Ablesung an der Anzeige des Anlagenradiometers (Sensor)
 **2. Umfassende Kontrollen (Volluntersuchung)**
 Alle Parameter des Anhangs I
-Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte, Säurekapazität bis pH 4,3, Kalzium, Kalium, Magnesium).
+Je nach Art des eingesetzten Desinfektionsverfahrens:
+Chlorung:
+– Konzentration an Chlorverbindungen
+Ozonung:
+– Konzentration an Ozon
+UV-Bestrahlung:
+– UV-Durchlässigkeit des Wassers (253,7 nm; 100 mm Schichtdicke)
+– Durchfluss des Wassers
+– Referenzbestrahlungsstärke (W/m2), Ablesung an der Anzeige des Anlagenradiometers (Sensor)
+Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte °dH, Carbonathärte °dH (Säurekapazität bis pH 4,3), Kalzium, Kalium, Magnesium).
 **3. Kontrollen für kleine Wasserversorgungsanlagen (Abgabe von ≤ 100 m3 Wasser pro Tag bzw. Versorgung von ≤ 500 Personen) (Mindestuntersuchung)**
 KBE 22
 KBE 37
@@ -430,7 +444,7 @@ UV-Bestrahlung:
 – UV-Durchlässigkeit des Wassers (253,7 nm; 100 mm Schichtdicke)
 – Durchfluss des Wassers
 – Referenzbestrahlungsstärke (W/m2), Ablesung an der Anzeige des Anlagenradiometers (Sensor)
-Zusätzlich werden jene Parameter aufgenommen, deren regelmäßige Untersuchung erforderlich ist, um eine mögliche Nichteinhaltung eines Parameterwertes rechtzeitig zu erkennen. Insbesondere werden solche Parameter einbezogen, die nachteiligen Einfluss auf die Beschaffenheit des dem Verbraucher gelieferten Wassers haben können. Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte, Säurekapazität bis pH 4,3, Kalzium, Kalium, Magnesium, Natrium). Die Probenahme erfolgt an ausgewählten – in § 5 Z 3 festgelegten – Probenahmestellen und in solchen Zeitabständen, die erforderlich sind, um die Erhaltung oder Wiederherstellung der einwandfreien Wasserqualität zu überwachen.
+Zusätzlich werden jene Parameter aufgenommen, deren regelmäßige Untersuchung erforderlich ist, um eine mögliche Nichteinhaltung eines Parameterwertes rechtzeitig zu erkennen. Insbesondere werden solche Parameter einbezogen, die nachteiligen Einfluss auf die Beschaffenheit des dem Verbraucher gelieferten Wassers haben können. Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte °dH, Carbonathärte °dH (Säurekapazität bis pH 4,3), Kalzium, Kalium, Magnesium, Natrium). Die Probenahme erfolgt an ausgewählten – in § 5 Z 3 festgelegten – Probenahmestellen und in solchen Zeitabständen, die erforderlich sind, um die Erhaltung oder Wiederherstellung der einwandfreien Wasserqualität zu überwachen.
 Anmerkung 1: Dieser Parameter muss nur bei Wässern, die in Flaschen oder anderen Behältnissen in Verkehr gebracht werden (am Punkt der Abfüllung) und bei Wässern, welche chemischtechnisch (zB Ionenaustausch, Aktivkohlefilter) aufbereitet wurden, untersucht werden. Weiters ist dieser Parameter im Rahmen der Wirksamkeitskontrolle von Desinfektionsverfahren bei Proben vor und unmittelbar nach Abschluss der Desinfektion zu untersuchen.
 Anmerkung 2: Dieser Parameter braucht nur bestimmt zu werden, wenn das Wasser von Oberflächenwasser stammt oder von Oberflächenwasser beeinflusst wird. Weiters ist dieser Parameter im Rahmen der Wirksamkeitskontrolle von Desinfektionsverfahren bei Proben vor und unmittelbar nach Abschluss der Desinfektion zu untersuchen.
 Anmerkung 3: Nur erforderlich, wenn Chloraminierung als Desinfektionsmethode verwendet wird.
@@ -455,7 +469,7 @@ Anmerkung 2: Die Anzahl der Proben in der Tabelle kann für die verschiedenen Pa
 Die Mindesthäufigkeit darf nicht weniger als 50% der in der Tabelle genannten Anzahl der Proben betragen.
 Anmerkung 3: Für nicht desinfiziertes Wasser, das nicht von Oberflächenwasser stammt oder von Oberflächenwasser beeinflusst wird und entsprechend den Bestimmungen des § 3 Abs. 2 dieser Verordnung ausschließlich zur Reinigung oder im Zuge von Desinfektionsverfahren (zB Nachspülung) verwendet wird, gilt ein auf die mikrobiologischen Parameter des Anhangs II Teil A reduzierter Untersuchungsumfang.
 Anmerkung 4: Es gilt der Untersuchungsumfang gemäß Teil A Z 3. Bei Neuerschließung sind vom Betreiber zusätzlich jene Parameter einzubeziehen, die nachteiligen Einfluss auf die Beschaffenheit des Wassers haben können.
-Anmerkung 5: Die Untersuchung auf Radioaktivität gilt nur für die fix vorgegebenen Untersuchungshäufigkeiten.
+Anmerkung 5: Die Indikatorparameter für die Radioaktivität sind nur einmalig zu ermitteln. Bei Änderungen an der Wasserversorgungsanlage, die eine relevante Erhöhung der Radioaktivität bewirken können (jedenfalls bei Neuerschließungen von Wasserspendern), ist eine neuerliche Untersuchung durchzuführen. Im Fall einer Überschreitung von Indikatorparameterwerten kann die zuständige Behörde im Einzelfall weitere Untersuchungen auf Radioaktivität vorschreiben.
 Anmerkung 6: Wird weniger als 10 m³ Wasser pro Tag aus einer Wasserversorgungsanlage gemäß den Bestimmungen des § 3 Abs. 2 entnommen und wird aufgrund einer Untersuchung gemäß § 5 Z 2 festgestellt, dass das Wasser den Anforderungen dieser Verordnung entspricht, gilt ein Untersuchungsintervall von drei Jahren.
 **2. Mindesthäufigkeit der Probenahmen und Analysen bei Wasser, das dazu bestimmt ist, in Flaschen oder anderen Behältnissen in Verkehr gebracht zu werden, am Punkt der Abfüllung.**
 | Menge des pro Tag produzierten Wassers in m3 (Anmerkung 1) | Routinemäßige Kontrollen Anzahl der Proben pro Jahr | Umfassende Kontrollen (Volluntersuchung) Anzahl der Proben pro Jahr |
@@ -465,7 +479,7 @@ Anmerkung 6: Wird weniger als 10 m³ Wasser pro Tag aus einer Wasserversorgungsa
 Anmerkung 1: Für die Berechnung der Mengen werden Durchschnittswerte – ermittelt über ein Kalenderjahr – zugrunde gelegt.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40079609","since":"2006-07-07","amended_by":"BGBl. II Nr. 254/2006"} -->
+<!-- {"label":"Anl. 3","id":"NOR40143163","since":"2012-10-31","amended_by":"BGBl. II Nr. 359/2012"} -->
 
 **Anhang III**
 Spezifikationen für die Analyse der Parameter
@@ -532,6 +546,7 @@ Unabhängig von der Empfindlichkeit des verwendeten Analyseverfahrens ist das Er
 | Tetrachlor- ethen | 25 | 25 | 10 | Anm. 7 |
 | Trichlorethen | 25 | 25 | 10 | Anm. 7 |
 | Trihalo- methane insgesamt | 25 | 25 | 10 | Anm. 6 |
+| Uran | 10 | 10 | 10 |
 | Vinylchlorid | Anhand der Produkt- spezifikation zu kontrollieren |
 - 2.2. Für die Wasserstoffionen-Konzentration sollen die spezifizierten Verfahrenskennwerte gewährleisten, dass das verwendete Analyseverfahren geeignet ist, dem Parameterwert entsprechende Konzentrationen mit einer Richtigkeit von 0,2 pH-Einheiten und einer Präzision von 0,2 pH-Einheiten zu messen.
 | Anmerkung 1: | Richtigkeit ist die systematische Messabweichung, die sich als Differenz zwischen dem Mittelwert aus einer großen Anzahl von wiederholten Messungen und dem wahren Wert ergibt. |
