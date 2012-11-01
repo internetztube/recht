@@ -267,13 +267,13 @@ sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staa
 (2) Der Fremde hat am Verfahren mitzuwirken und der Behörde alle notwendigen Unterlagen und Beweismittel sowie ein Lichtbild zur Verfügung zu stellen. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung festzulegen, welche Urkunden und Beweismittel jedenfalls vorzulegen sind. Diese Verordnung kann auch Form und Art der Antragstellung, einschließlich bestimmter, ausschließlich zu verwendender Antragsformulare, enthalten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12066945","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
+<!-- {"label":"§ 20","id":"NOR40133455","since":"2012-11-01","amended_by":"BGBl. I Nr. 111/2011"} -->
 
 § 20. (1) Die Verleihung der Staatsbürgerschaft ist einem Fremden zunächst für den Fall zuzusichern, daß er binnen zwei Jahren das Ausscheiden aus dem Verband seines bisherigen Heimatstaates nachweist, wenn
 - 1. er nicht staatenlos ist;
 - 2. weder § 10 Abs. 6 noch die §§ 16 Abs. 2 oder 17 Abs. 4 Anwendung finden und
 - 3. ihm durch die Zusicherung das Ausscheiden aus dem Verband seines bisherigen Heimatstaates ermöglicht wird oder erleichtert werden könnte.
-(2) Die Zusicherung ist zu widerrufen, wenn der Fremde auch nur eine der für die Verleihung der Staatsbürgerschaft erforderlichen Voraussetzungen nicht mehr erfüllt.
+(2) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 111/2011)
 (3) Die Staatsbürgerschaft, deren Verleihung zugesichert wurde, ist zu verleihen, sobald der Fremde
 - 1. aus dem Verband seines bisherigen Heimatstaates ausgeschieden ist oder
 - 2. nachweist, daß ihm die für das Ausscheiden aus seinem bisherigen Staatsverband erforderlichen Handlungen nicht möglich oder nicht zumutbar waren.
