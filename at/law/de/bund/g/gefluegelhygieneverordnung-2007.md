@@ -13,7 +13,7 @@ language_status: "official"
 # Geflügelhygieneverordnung 2007
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40101855","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40154024","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **1. HAUPTSTÜCK**
 **Allgemeine Bestimmungen und Geltungsbereich**
@@ -29,14 +29,14 @@ language_status: "official"
 - 1. die Haltung von Geflügel, dessen Fleisch und Eier ausschließlich für den privaten häuslichen Gebrauch des Tierhalters dient;
 - 2. die Haltung von weniger als 350 Tieren, von denen ausschließlich die direkte Abgabe von Fleisch und Eiern in kleinen Mengen durch den Erzeuger an den Endverbraucher oder an örtliche Einzelhandelsunternehmen, die diese Erzeugnisse direkt an den Endverbraucher abgeben, erfolgt;
 - 3. Betriebe, die ausschließlich zur Zucht und Haltung von Ziergeflügel dienen.
-(3) Lebensmittelrechtliche Bestimmungen, Bestimmungen über die Schlachttier- und Fleischuntersuchung, sowie Bestimmungen der Veterinärbehördlichen Einfuhr- und Binnenmarktverordnung 2001 (EBVO 2001), BGBl. II Nr. 355/2001, zuletzt geändert durch BGBl. II Nr. 129/2006, und des Tierseuchengesetzes (TSG), RGBl. Nr. 177/1909, zuletzt geändert durch BGBl. I Nr. 136/2006, bleiben unberührt. Bei Feststellung einer nach dem TSG oder einer darauf beruhenden Verordnung anzeigepflichtigen Tierseuche oder bei Verdacht auf das Vorliegen einer solchen Krankheit ist nach den Bestimmungen des TSG vorzugehen.
+(3) Bestimmungen des Lebensmittelsicherheits- und Verbraucherschutzgesetzes (LMSVG), BGBl. I Nr. 13/2006, des Tierseuchengesetzes (TSG), RGBl. Nr. 177/1909, sowie die Bestimmungen der Veterinärbehördlichen Binnenmarktverordnung 2008 (BVO 2008), BGBl. II Nr. 473/2008 und der Veterinärbehördlichen Einfuhrverordnung 2008 (VEVO 2008), BGBl. II Nr. 474/2008, bleiben unberührt. Bei Feststellung einer nach dem TSG oder einer darauf beruhenden Verordnung anzeigepflichtigen Tierseuche oder bei Verdacht auf das Vorliegen einer solchen Krankheit ist nach den Bestimmungen des TSG vorzugehen.
 (4) Untersuchungen und Kontrollen im Rahmen freiwilliger Gesundheitsprogramme, die von Vereinigungen zur Qualitätssicherung durchgeführt werden, können von der Bundesministerin für Gesundheit, Familie und Jugend als Untersuchungen und Kontrollen im Sinne dieser Verordnung anerkannt werden. Die Anerkennung hat für die jeweiligen Untersuchungen und Kontrollen eines bestimmten Programmes durch Kundmachung in den „Amtlichen Veterinärnachrichten“ zu erfolgen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40101856","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40154025","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Begriffsbestimmungen**
-§ 2. Im Sinne dieser Verordnung bedeuten:
+§ 2. (1) Im Sinne dieser Verordnung bedeuten:
 - 1. amtliche Probenahmen: Probenahmen, die nach dieser Verordnung durch einen amtlichen Tierarzt durchzuführen sind;
 - 2. amtlicher Tierarzt: ein Amtstierarzt oder ein vom Landeshauptmann gemäß § 2 Abs. 6 TGG zur Durchführung von Maßnahmen nach dieser Verordnung bestellter Tierarzt;
 - 3. Betreuungstierarzt: ein gemäß § 3 Abs. 1 vom Betriebsinhaber herangezogener, unter Aufsicht der Bezirksverwaltungsbehörde stehender freiberuflicher Tierarzt, der die in dieser Verordnung vorgesehenen Probenahmen und Gesundheitskontrollen durchführt, soweit es sich nicht um amtliche Probenahmen oder Gesundheitskontrollen handelt;
@@ -63,6 +63,7 @@ Flugenten (Cairina moschata) oder Kreuzungen hievon jedoch auch dann, wenn sie b
 - 16. Ziergeflügel: Geflügel, dessen Produkte nicht zum menschlichen Genuss bestimmt sind;
 - 17. Zuchtgeflügel: Geflügel in einem Alter von 72 Stunden oder mehr, das zur Erzeugung von Bruteiern bestimmt ist;
 - 18. zugelassenes Laboratorium: ein für die jeweils in dieser Verordnung vorgeschriebene Untersuchung akkreditiertes Labor.
+(2) Jede Bezugnahme auf Salmonella typhimurium in dieser Verordnung umfasst auch monophasische Salmonella Typhimurium mit der Antigenformel 1,4,[5],12:.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40101857","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
@@ -105,11 +106,11 @@ Flugenten (Cairina moschata) oder Kreuzungen hievon jedoch auch dann, wenn sie b
 (3) Kostenersatz und Förderungen durch Dritte bleiben unberührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40087317","since":"2007-05-01"} -->
+<!-- {"label":"§ 7","id":"NOR40154026","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **2. HAUPTSTÜCK**
 **Allgemeine Hygienebestimmungen für Betriebe**
-§ 7. (1) In Betrieben gemäß § 1 Abs. 1 darf nur Wasser, das den Anforderungen der Trinkwasserverordnung, BGBl. II Nr. 304/2001, entspricht, verwendet werden.
+§ 7. (1) In Betrieben gemäß § 1 Abs. 1 darf nur Wasser, das den mikrobiologischen Anforderungen der Trinkwasserverordnung, BGBl. II Nr. 304/2001, entspricht, verwendet werden. Der Nachweis hierüber ist, sofern nicht Wasser aus einer öffentlichen Trinkwasserversorgungsanlage verwendet wird, jährlich zu erbringen und auf Verlangen den behördlichen Kontrollorganen zur Einsicht vorzulegen.
 (2) In Betrieben gemäß § 1 Abs. 1 Z 1, 3, 4, 5, 6, und 7 darf nur Futter verwendet werden, bei dem geeignete Maßnahmen zur Verhinderung der Kontamination mit Salmonellen oder zur Abtötung allenfalls vorhandener Salmonellen angewendet wurden. Sofern nicht schon auf Grund der futtermittelrechtlichen Vorschriften der Hersteller Proben von jeder Produktionscharge für einen bestimmten Zeitraum aufbewahrt werden müssen und sofern diese aufzubewahrende Produktionscharge durch entsprechende Aufzeichnung des Betriebsinhabers nicht jederzeit ermittelt werden kann, so ist von jeder Futterlieferung eine Probe in einer Menge von einem Kilogramm zu entnehmen, mit entsprechenden Angaben über Art, Menge, Herkunft, Lieferdatum und Chargennummer zu versehen und verschlossen bis zur Schlachtung (längstens jedoch sechs Monate lang) der damit gefütterten Tiere auf geeignete Weise sicher aufzubewahren. Diese Proben sind auf Verlangen der Behörde unentgeltlich als Untersuchungsmaterial für Untersuchungen gemäß § 26 zur Verfügung zu stellen.
 (3) Betriebsanlagen, Gebäude, Einrichtungen und Ausstattungsgegenstände müssen sich in einem guten Erhaltungszustand befinden, sodass Gewähr für die Einhaltung guter Hygienebedingungen gegeben ist und Reinigungs- und Desinfektionsarbeiten leicht durchführbar sind. Sie sind laufend zu warten und instandzuhalten.
 (4) Lage, Anordnung und Produktionsweise der Anlagen, Einrichtungen und Gegenstände müssen für die jeweilige Produktionsart geeignet sein und die Verhinderung der Einschleppung und Ausbreitung von Krankheiten ermöglichen.
@@ -126,19 +127,18 @@ Flugenten (Cairina moschata) oder Kreuzungen hievon jedoch auch dann, wenn sie b
 (3) Der Betriebsinhaber hat dafür zu sorgen, dass betriebsfremde Personen Betriebe gemäß § 1 Abs. 1 nur mit seiner Zustimmung und in seiner Begleitung oder in Begleitung eines von ihm beauftragten Betriebsangehörigen und unter Einhaltung aller Hygieneerfordernisse betreten. Personen, die durch gesetzlichen Auftrag hiezu berechtigt sind, haben, sofern möglich und nicht Gefahr im Verzug besteht, vor dem Betreten den Betriebsinhaber hievon in Kenntnis zu setzen und die Hygieneerfordernisse einzuhalten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40101860","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40154027","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Reinigung und Desinfektion**
-§ 9. (1) Vorräume, Stallräume und deren befestigte Ausläufe und Zugänge, sowie deren Einrichtungen und Geräte sind nach jedem Entfernen des Geflügels einer gründlichen Reinigung zu unterziehen.
-Die Reinigung hat Folgendes zu umfassen:
+§ 9. (1) Vorräume, Stallräume und deren befestigte Ausläufe und Zugänge, sowie deren Einrichtungen und Geräte sind nach jedem Entfernen des Geflügels einer gründlichen Reinigung zu unterziehen. Die Reinigung hat Folgendes zu umfassen:
 - 1. die Entfernung der Exkremente, der Einstreu, der Futterreste und der sonstigen Abfälle sowie eine gründliche Trockenreinigung und
 - 2. die anzuschließende Nassreinigung.
 Nach der Reinigung ist eine Desinfektion durchzuführen.
-(2) Die Verfahren zur Reinigung und Desinfektion sind nach der Entfernung von Geflügel auf Grund von Maßnahmen im Sinne des § 27 vom amtlichen Tierarzt oder aufgrund eines positiven Befundes bei Untersuchungen gemäß § 37 und § 41 vom Betreuungstierarzt im jeweils erforderlichen Umfang festzulegen. Der Erfolg der Desinfektion ist vor Wiederbelegung durch bakteriologische Untersuchungen zu kontrollieren. Zu diesem Zweck sind 60 Proben von Stallboden und - wänden, Futter-, Tränke- und Stallklimaeinrichtungen sowie sonstigen kritischen Stellen der Stallungen nach Anweisung des zuständigen Tierarztes zu entnehmen. Die Proben dürfen für die Untersuchung zu einer Sammelprobe vereinigt werden.
+(2) Die Verfahren zur Reinigung und Desinfektion sind nach der Entfernung von Geflügel auf Grund von Maßnahmen im Sinne des § 27 vom amtlichen Tierarzt oder aufgrund eines positiven Befundes bei Untersuchungen gemäß § 37 und § 41 vom Betreuungstierarzt im jeweils erforderlichen Umfang festzulegen. Der Erfolg der Desinfektion ist vor Wiederbelegung durch bakteriologische Untersuchungen zu kontrollieren. Zu diesem Zweck sind 60 Proben von Stallboden und – wänden, Futter-, Tränke- und Stallklimaeinrichtungen sowie sonstigen kritischen Stellen der Stallungen nach Anweisung des zuständigen Tierarztes zu entnehmen. Proben gleicher Art (Bodenproben, Futternapfproben, Tränkeproben etc.) dürfen zu Pools von fünf Proben zusammengefasst werden.
 (3) Auf freien, nicht befestigten Flächen (Ausläufen) sind nach jedem Entfernen des Geflügels die Exkremente, Futterreste und sonstigen Abfälle so gründlich wie möglich zu entfernen. Zur Minimierung der Kontamination mit unerwünschten Keimen sind vom Betriebsinhaber geeignete Maßnahmen der Weidepflege und Weidetechnik regelmäßig durchzuführen.
 (4) Aus den Stallräumen und -flächen entfernte Einstreu, Exkremente und sonstige Abfälle sind so zu lagern, dass eine Rückübertragung von Krankheitserregern auf Stallräume, -einrichtungen und -flächen möglichst ausgeschlossen ist.
-(5) Stallräume und -flächen dürfen erst nach Abschluss der Reinigung und Desinfektion gemäß Abs. 1, frühestens aber sieben Tage nach Ausstallung der letzten Herde, neuerlich mit Geflügel belegt werden. Diese Frist beträgt nach Maßnahmen im Sinne des § 27 (Feststellung einer Salmonelleninfektion) 14 Tage.
-(6) Brutabfälle, verendetes Geflügel, nicht genusstaugliches Geflügel, Schlachtabfälle und von behördlichen Maßnahmen im Sinne dieser Verordnung betroffene Tiere und Bruteier sind unter Einhaltung der einschlägigen Bestimmungen der Verordnung (EG) Nr. 1774/2002 und des Tiermaterialiengesetzes (TMG), BGBl. I Nr. 141/2003, zu verwahren und zu beseitigen.
+(5) Stallräume und –flächen dürfen erst nach Abschluss der Reinigung und Desinfektion gemäß Abs. 1 und – im Fall von Abs. 2 – nach Vorliegen eines Kontrollergebnisses, welches den Erfolg der Desinfektionsmaßnahmen bestätigt, frühestens aber sieben Tage nach Ausstallung der letzten Herde, neuerlich mit Geflügel belegt werden. Diese Frist beträgt nach Maßnahmen im Sinne des § 27 oder des § 42 Abs. 6 (Feststellung einer Salmonelleninfektion) 14 Tage.
+(6) Brutabfälle, verendetes Geflügel, nicht genusstaugliches Geflügel, Schlachtabfälle und von behördlichen Maßnahmen im Sinne dieser Verordnung betroffene Tiere und Bruteier sind unter Einhaltung der einschlägigen Bestimmungen der Verordnung (EG) Nr. 1069/2009 vom 21. Oktober 2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/1002 (ABl. Nr. L 300 vom 14. 11. 2009, S. 1) und des Tiermaterialiengesetzes (TMG), BGBl. I Nr. 141/2003, zu verwahren und zu beseitigen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40101861","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
@@ -185,7 +185,7 @@ Nach der Reinigung ist eine Desinfektion durchzuführen.
 (2) Die Kontrollhäufigkeit gemäß Abs. 1 ist unter Berücksichtigung von Art und Größe des Betriebes zu bemessen; dabei ist auch auf die Anzahl und Schwere jener Mängel Bedacht zu nehmen, die bei den vorhergegangenen Kontrollen festgestellt wurden. Bei Betrieben gemäß dem 7. Hauptstück sind die Kontrollen zumindest jährlich durchzuführen. Bei den übrigen Betrieben darf der Abstand zwischen den Kontrollen nicht größer als drei Jahre sein.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40087325","since":"2007-05-01"} -->
+<!-- {"label":"§ 15","id":"NOR40154028","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **3. HAUPTSTÜCK**
 **Besondere Bestimmungen für Geflügel-Elterntierbetriebe und Aufzuchtbetriebe für Zuchtgeflügel**
@@ -193,7 +193,7 @@ Nach der Reinigung ist eine Desinfektion durchzuführen.
 **Betriebliche Arbeitweise und Hygiene**
 **Einstallung**
 § 15. (1) Geflügel-Elterntier- und Aufzuchtbetriebe dürfen nur Tiere einstallen, die aus Herden stammen, bei denen Salmonella typhimurium, Salmonella enteritidis, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow und Salmonella hadar und bei Puten auch Salmonella arizonae nicht nachgewiesen wurden. Dies ist durch Übergabe von Kopien jener Zeugnisse zu belegen, die gemäß § 18 für Herden zur Bruteierproduktion vorgeschrieben sind.
-(2) Werden die Tiere aus anderen Staaten bezogen, so haben diese den Bedingungen der Veterinärbehördlichen Einfuhr- und Binnenmarktverordnung 2001 (EBVO 2001) zu entsprechen.
+(2) Werden Tiere aus anderen Staaten bezogen, so haben diese den jeweils zutreffenden einschlägigen Bestimmungen der VEVO 2008 oder BVO 2008 zu entsprechen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40087326","since":"2007-05-01"} -->
@@ -222,41 +222,43 @@ Nach der Reinigung ist eine Desinfektion durchzuführen.
 (3) Bruteier dürfen an Brütereien nur abgegeben werden, wenn sie aus Herden stammen, welche die Eignung nach § 18 besitzen. Dies ist durch Vorlage eines Zeugnisses gemäß § 18 nachzuweisen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40087328","since":"2007-05-01"} -->
+<!-- {"label":"§ 18","id":"NOR40154029","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Zeugnisse für Bruteier**
-§ 18. Werden bei den Untersuchungen gemäß den §§ 19 bis 21 keine Keimträger oder Reagenten festgestellt, so hat der Betreuungstierarzt ein Zeugnis über die Eignung der Herde zur Bruteierproduktion auszustellen. Bruteier dürfen erst ab diesem Zeitpunkt abgegeben werden. Als Zeugnis im Sinne dieser Bestimmung gelten auch amtliche Gesundheitsbescheinigungen, welche nach der der Veterinärbehördlichen Einfuhr- und Binnenmarktverordnung 2001 (EBVO 2001) für zugelassene Betriebe ausgestellt wurden.
+§ 18. Werden bei den Untersuchungen gemäß den §§ 19 bis 21 keine Keimträger oder Reagenten festgestellt, so hat der Betreuungstierarzt ein Zeugnis über die Eignung der Herde zur Bruteierproduktion auszustellen. Bruteier dürfen erst ab diesem Zeitpunkt abgegeben werden. Als Zeugnis im Sinne dieser Bestimmung gelten auch amtliche Gesundheitsbescheinigungen, welche nach der der BVO 2008 für zugelassene Betriebe ausgestellt wurden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40087329","since":"2007-05-01"} -->
+<!-- {"label":"§ 19","id":"NOR40154030","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **2. Abschnitt**
 **Untersuchungsbestimmungen für Zuchtgeflügel**
 **Vornahme der Untersuchungen bei Hühnern und Puten**
 § 19. (1) Der Betriebsinhaber hat zu veranlassen, dass vom Betreuungstierarzt jede Elterntierherde von Hühnern (Gallus gallus) oder Puten (Meleagris gallopavo) mit mehr als 250 Tieren nach folgendem Plan auf Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow und Salmonella hadar untersucht wird:
 - 1. Zuchtgeflügelbestände (Aufzuchtphase)
-  - a) Bei zu Zuchtzwecken aufgezogenem Geflügel sind die Proben zumindest bei Eintagsküken, bei Jungtieren im Alter von vier Wochen sowie zwei Wochen vor Eintritt in die Legephase zu entnehmen und zu untersuchen.
+  - a) Bei zu Zuchtzwecken aufgezogenem Geflügel sind die Proben zumindest bei Eintagsküken, bei Jungtieren im Alter von vier Wochen sowie zwei Wochen vor Übergang in die Legephase oder die Legeeinheit zu entnehmen und zu untersuchen.
   - b) Es sind folgende Proben zu entnehmen:
     - aa) bei Eintagsküken die Windeln oder Einstreu von mindestens 250 Küken und zusätzlich maximal zehn Tierkörper;
-    - bb) bei Jungtieren im Alter von vier Wochen und bei Probenahmen zwei Wochen vor Eintritt in die Legephase sind entweder fünf paarige Stiefeltupferproben oder Kotmischproben, die sich aus gesonderten Proben frischen Kots mit einem Gewicht von jeweils mindestens einem Gramm zusammensetzen; Kotmischproben sind nach dem Zufallsprinzip an verschiedenen Stellen jenes Stallraumes zu entnehmen, in dem die Tiere gehalten werden; hat eine Herde in ein und demselben Betrieb zu mehr als einem Gebäude freien Zugang, so sind in jedem der zur Geflügelhaltung dienenden Gebäudekomplexe des Betriebes solche Proben zu entnehmen;
+    - bb) Bei Jungtieren im Alter von vier Wochen und bei Probenahmen zwei Wochen vor Übergang in die Legephase oder die Legeeinheit sind entweder fünf paarige Stiefeltupferproben, mit welchen jeweils 20% der Geflügelstallfläche begangen werden, oder Kotmischproben, die sich aus gesonderten Proben frischen Kots mit einem Gewicht von jeweils mindestens einem Gramm zusammensetzen; Kotmischproben sind an verschiedenen Stellen jenes Stallraumes zu entnehmen, in dem die Tiere gehalten werden; hat eine Herde im selben Betrieb zu mehr als einem Gebäude freien Zugang, so sind in jedem der zur Geflügelhaltung dienenden Gebäudekomplex des Betriebes solche Proben zu entnehmen;
     - cc) die Anzahl der verschiedenen, für eine Kotmischprobe zu entnehmenden Kotproben ist wie folgt zu bestimmen:
 | Anzahl der Tiere in der Herde | Anzahl der zu entnehmenden Kotproben |
-| 250 - 349 | 200 |
-| 350 - 449 | 220 |
-| 450 - 799 | 250 |
-| 800 - 999 | 260 |
+| 250 – 349 | 200 |
+| 350 – 449 | 220 |
+| 450 – 799 | 250 |
+| 800 – 999 | 260 |
 | 1000 oder mehr | 300 |
   - c) Jungtiere aus gemäß § 11 Abs. 2 mit antimikrobiellen Tierarzneimitteln behandelten Herden sind alle zwei Wochen zu beproben.
-- 2. Erwachsene Zuchtgeflügelbestände (Legephase)
-  - a) In allen Geflügelbeständen sind während der Legephase mindestens alle zwei Wochen Stichproben vorzunehmen und zu untersuchen.
-  - b) In Geflügelzuchtbeständen, deren Eier an Brütereien mit einer Brutkapazität von weniger als 1000 Eiern je Brutdurchgang geliefert werden, müssen die Stichproben nach lit. a im Elterntierbetrieb vorgenommen werden; diese haben aus gesonderten Proben frischen Kots zu bestehen und sind nach den unter Z 1 lit. b sublit. bb und cc angeführten Kriterien zu entnehmen.
-  - c) Bei Geflügelzuchtbeständen, deren Eier an eine Brüterei mit einer Brutkapazität von mindestens 1000 Eiern je Brutdurchgang geliefert werden, müssen die Stichproben in der Brüterei entnommen werden. Die Proben umfassen mindestens eine Mischprobe aus sichtbar verschmutzten Schlupfbrüterhordenauskleidungen (Kükenwindeln), die als Zufallsstichprobe aus fünf verschiedenen Stellen zu entnehmen ist, bis eine Gesamtfläche von mindestens ein Quadratmeter erreicht ist. Sollten die Bruteier aus einer Zuchtherde in mehreren Inkubatoren liegen, so ist eine solche Mischprobe aus jedem der Inkubatoren zu entnehmen. Falls keine Hordenauskleidungen verwendet werden, sind aus 25 verschiedenen Schlupfbrüterhorden je zehn Gramm Eierschalenreste zu entnehmen, zu zerdrücken, zu mischen und daraus eine Sammelprobe von 25 Gramm zu entnehmen. Die Probenziehung ist so zu planen, dass Untersuchungsmaterial von jeder Elterntierherde entnommen wird, um die Probenfrequenz von zwei Wochen zu erreichen.
-  - d) Die Probenahmen gemäß lit. a bis c können vom Betriebsinhaber oder von einem von diesem beauftragten Betriebsangehörigen vorgenommen werden. Alle sechzehn Wochen sind jedoch stattdessen amtliche Probenahmen durchzuführen, wobei die Bestimmungen von lit. a bis c sinngemäß anzuwenden sind.
-  - e) Der Betriebsinhaber hat der Bezirksverwaltungsbehörde bei Aufnahme der Tätigkeit sowie bei Änderung des Bestimmungsbetriebes (Brüterei) bekannt zu geben, ob die Probenahmen nach lit. b oder nach lit. c durchgeführt werden. Im Falle der Durchführung nach lit. c ist die Brüterei bekannt zu geben.
+- 2. Erwachsene Zuchtgeflügelherden (Legephase)
+  - a) In allen Herden sind während der Legephase mindestens alle zwei Wochen Stichproben vorzunehmen und zu untersuchen.
+  - b) In Herden, deren Eier an Brütereien mit einer Brutkapazität von weniger als 1000 Eiern je Brutdurchgang geliefert werden, sowie in Herden von Zuchtbetrieben, die für den Handel innerhalb der Europäischen Union zugelassen sind, sind die Stichproben nach lit. a im Elterntierbetrieb nach den unter Z 1 lit. b sublit. bb und cc angeführten Kriterien zu entnehmen. Die Probenahme im Haltungsbetrieb kann auch durch eine, von der Betreuungstierärztin oder vom Betreuungstierarzt nachweislich geschulte und der Bezirksverwaltungsbehörde gegenüber namentlich genannte, betriebszugehörige Person erfolgen. Alle zwölf Wochen sind die Probenahmen jedenfalls von der Betreuungstierärztin oder vom Betreuungstierarzt durchzuführen.
+  - c) Bei Herden, deren Eier an eine Brüterei mit einer Brutkapazität von mindestens 1000 Eiern je Brutdurchgang geliefert werden, müssen die Stichproben gemäß lit. a in der Brüterei entnommen werden. Die Proben umfassen
+    - aa) mindestens eine Mischprobe aus sichtbar verschmutzten Schlupfbrüterhordenauskleidungen (Kükenwindeln), die als Zufallsstichprobe aus fünf verschiedenen Stellen zu entnehmen ist, bis eine Gesamtfläche von mindestens 1 m² erreicht ist (sollten die Bruteier aus einer Zuchtherde in mehreren Inkubatoren liegen, so ist eine solche Mischprobe aus jedem der Inkubatoren zu entnehmen), oder
+    - bb) falls keine Hordenauskleidungen verwendet werden, eine Sammelprobe von 25 Gramm, welche aus einer Mischung von je zehn Gramm Eierschalenreste, die aus 25 verschiedenen Schlupfbrüterhorden zu entnehmen, zu zerdrücken und zu mischen sind, entnommen wird.
+  - d) Jede Herde ist im Haltungsbetrieb innerhalb vier Wochen nach der Einstallung sowie innerhalb von acht Wochen vor der geplanten Ausstallung nach den unter Z 1 lit. b sublit. bb und cc angeführten Kriterien amtlich zu beproben. Weiters sind bei Herden gemäß lit. c in der Brüterei alle sechzehn Wochen amtliche Proben durchzuführen, wobei die Bestimmungen von lit. c sinngemäß anzuwenden sind. Zusätzlich ist in den in lit. b genannten Haltungsbetrieben während des Produktionszyklus jeder Herde eine weitere amtliche Beprobung, in der 32. bis 40. Lebenswoche vorzunehmen. Diese Beprobungen können jeweils eine Beprobung auf Betreiben der Betriebsinhaberin oder des Betriebsinhabers ersetzen.
+  - e) Die Betriebsinhaberin oder der Betriebsinhaber hat der Bezirksverwaltungsbehörde bei Aufnahme der Tätigkeit sowie bei Änderung des Bestimmungsbetriebes (Brüterei) bekannt zu geben, ob die Probenahmen nach lit. b oder nach lit. c durchgeführt werden. Im Falle der Durchführung nach lit. c ist die Brüterei bekannt zu geben.
 - 3. Untersuchung auf Salmonella gallinarum pullorum (Legephase)
-  - a) So weit dies nicht bereits im Zuge der Untersuchungen nach Z 2 erfolgt ist, hat der Betriebsinhaber bei Erreichen einer Legeleistung von mindestens 10% eine Untersuchung auf Salmonella gallinarum pullorum durch den Betreuungstierarzt zu veranlassen. Bei männlichen Tieren ist diese Untersuchung ab der 20. Lebenswoche durchzuführen. Diese Untersuchung ist jährlich zu wiederholen.
-  - b) Der Betriebsinhaber hat bei Abfall der Legeleistung von über 20% oder bei einer Ausfallsrate von 20% eine Untersuchung auf Salmonella gallinarum pullorum durch den Betreuungstierarzt zu veranlassen.
-  - c) Als Untersuchungsmaterial sind innere Organe und Eingeweide oder Blut von fünf getöteten bzw. unmittelbar vor Probenahme verendeten Tieren der Herde zu verwenden und bakteriologisch oder serologisch zu untersuchen.
+  - a) Die Betriebsinhaberin oder der Betriebsinhaber hat bei Erreichen einer Legeleistung von mindestens 10% eine Untersuchung auf Salmonella gallinarum pullorum durch die Betreuungstierärztin oder den Betreuungstierarzt zu veranlassen. Bei männlichen Tieren ist diese Untersuchung ab der 20. Lebenswoche durchzuführen. Diese Untersuchung ist jährlich zu wiederholen.
+  - b) Die Betriebsinhaberin oder der Betriebsinhaber hat bei Abfall der Legeleistung von über 20% oder bei einer Ausfallsrate von 20% eine Untersuchung auf Salmonella gallinarum pullorum durch die Betreuungstierärztin oder den Betreuungstierarzt zu veranlassen.
+  - c) Als Untersuchungsmaterial sind innere Organe und Eingeweide von fünf getöteten bzw. unmittelbar vor Probenahme verendeten Tieren der Herde zu verwenden und bakteriologisch zu untersuchen.
 (2) Bei den Untersuchungen nach Abs. 1 sind auch andere, auftretende Salmonellenarten zu erfassen.
 
 ## § 20
@@ -274,10 +276,10 @@ Nach der Reinigung ist eine Desinfektion durchzuführen.
 (3) Die Anzahl und Art der Proben sowie deren Entnahme- und Untersuchungsmethoden haben den Bestimmungen gemäß § 19 Abs. 1 Z 2 und 3 zu entsprechen. § 19 Abs. 2 gilt ebenfalls.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40087332","since":"2007-05-01"} -->
+<!-- {"label":"§ 22","id":"NOR40154031","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Einsendung von Proben**
-§ 22. (1) Die von den einzelnen Herden entnommenen Proben dürfen pro Herde zu Analysezwecken zu einer Sammelprobe vereinigt werden; dies gilt jedoch nicht für Blutproben zur serologischen Untersuchung.
+§ 22. (1) Die von den einzelnen Herden entnommenen Proben dürfen pro Herde zu Analysezwecken gemischt werden, wobei mindestens zwei Kotmischproben hergestellt werden; die fünf paarigen Stiefeltupfer werden in mindestens zwei Pools aufgeteilt, die jeweils maximal fünf einzelne Stiefeltupfer enthalten; dies gilt jedoch nicht für Blutproben zur serologischen Untersuchung.
 (2) Den zur Untersuchung eingesandten Proben ist ein Begleitschein mit folgenden Angaben anzuschließen:
 - 1. Art und Umfang der Probe sowie Probenahmeverfahren,
 - 2. Bestimmung dieser Verordnung, auf Grund derer die Probenentnahme erfolgt ist,
@@ -294,28 +296,30 @@ Nach der Reinigung ist eine Desinfektion durchzuführen.
 (3) Stammen die untersuchten Proben von gegen Salmonellen geimpften Tieren, so ist von einer Meldung bei der Bezirksverwaltungsbehörde nach Abs. 2 abzusehen, wenn bei der Untersuchung durch das zugelassene Laboratorium ausschließlich die zur Impfung verwendeten Salmonellenstämme nachgewiesen wurden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40087334","since":"2007-05-01"} -->
+<!-- {"label":"§ 24","id":"NOR40154032","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Umgang mit Bruteiern bei positivem Befund**
 § 24. (1) Unbebrütete Eier einer Herde, bei der die Untersuchungen nach den §§ 19 bis 21 einen positiven Befund im Sinne des § 23 Abs. 2 auf Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow, Salmonella hadar oder bei Puten Salmonella arizonae ergeben haben, sind
-- 1. bis zur Überprüfung des Ergebnisses gemäß § 25 Abs. 1 Z 2 gesondert zu verwahren oder
-- 2. nach § 27 Z 1 lit. b einer Behandlung zu unterziehen oder gemäß § 10 Tiermaterialiengesetz, BGBl. I Nr. 141/2003, unschädlich zu beseitigen.
+- 1. bis zur amtlichen Bestätigung des Ergebnisses gemäß § 25 gesondert zu verwahren, oder
+- 2. einer Behandlung nach § 27 Z 1 lit. b zu unterziehen, oder
+- 3. gemäß § 10 Tiermaterialiengesetz, BGBl. I Nr. 141/2003, unschädlich zu beseitigen.
 (2) Die Maßnahmen gemäß Abs. 1 gelten auch für bereits an die Brüterei gelieferte Eier dieser Herden. Zu diesem Zweck ist die Brüterei vom Betriebsinhaber des Lieferbetriebes über einen positiven Untersuchungsbefund unverzüglich zu verständigen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40101863","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 25","id":"NOR40154033","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Umgang mit Herden bei positivem Befund**
-§ 25. (1) Bei Herden, bei denen die Stichproben einen positiven Befund ergeben haben, ist wie folgt vorzugehen:
-- 1. Nach Meldung des Auftretens von Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow und Salmonella hadar gemäß § 23 Abs. 2 hat die Bezirksverwaltungsbehörde zur Bestätigung der ersten Ergebnisse die Herde unverzüglich einer amtlichen Probenahme zu unterziehen.
-- 2. Bei der amtlichen Probenahme nach Z 1 ist in jeder Herde eine Stichprobe zu entnehmen, wobei die Anzahl der Proben nach der Tabelle gemäß § 19 Abs. 1 Z 1 lit. b sublit. cc festgelegt werden muss. Zusätzlich sind Proben von der Leber, den Eierstöcken und den Eingeweiden von fünf getöteten beziehungsweise unmittelbar vor Probenahme verendeten Tieren der Herde zu entnehmen und auf Salmonellen gemäß Z 1 zu untersuchen. Für die Untersuchung dürfen Organproben von jeweils fünf Tieren zu einer Sammelprobe vereinigt werden, wobei jedoch Darmproben von anderen Proben getrennt zu vereinigen sind. Ein Test zur Feststellung antimikrobieller Mittel oder eines das Bakteriumwachstum hemmenden Effekts der Proben ist durchzuführen.
+§ 25. (1) Bei Herden, bei denen die Stichproben nach den §§ 19 bis 21 in der Brüterei einen positiven Befund hinsichtlich des Vorliegens von Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow und Salmonella hadar ergeben haben, ist wie folgt vorzugehen:
+- 1. Nach der Meldung gemäß § 23 Abs. 2 hat die Bezirksverwaltungsbehörde zur Bestätigung der ersten Ergebnisse den Bestand unverzüglich einer amtlichen Probenahme zu unterziehen.
+- 2. Bei einer amtlichen Probenahme nach Z 1 sind in jeder Herde fünf paarige Stiefeltupferproben sowie zwei Staubproben von jeweils 100 g, welche jeweils an mehreren für die Stallung repräsentativen Stellen genommen werden, zu ziehen. Können auf Grund des Aufstallungssystems keine Stiefeltupferproben gezogen werden, sind stattdessen fünf Proben von jeweils 200 bis 300 g Fäkalien in natürlicher Mischung von Kotbändern, Bandkratzern oder aus Tiefgruben zu entnehmen. Die Proben dürfen nicht gepoolt werden und sind jeweils auf Salmonellen gemäß Z 1 zu untersuchen. Ein Test zur Feststellung antimikrobieller Mittel oder eines das Bakterienwachstum hemmenden Effekts der Proben ist durchzuführen.
 - 3. Die Herde gilt als positiv, wenn ein positives Ergebnis auf die zu untersuchenden Salmonellen festgestellt wurde. Die Herde gilt auch als positiv, solange antimikrobielle Mittel oder das Bakterienwachstum hemmende Effekte festgestellt werden. Der Test ist dann zu wiederholen, bis kein das Bakterienwachstum hemmender Effekt festgestellt wird oder die Zuchtherde vernichtet wird.
 - 4. Die Bezirksverwaltungsbehörde kann bei Bedarf eine angemessene größere Stichprobenanzahl verlangen.
-- 5. Bei Verdachtsfällen, in denen die Bezirksverwaltungsbehörde Gründe zur Annahme falsch positiver oder falsch negativer Ergebnisse der ersten amtlichen Beprobung des Betriebes hat, kann eine zweite amtliche Beprobung anhand von Kot oder Tieren durchgeführt werden.
-(2) Bei der Feststellung sonstiger Salmonellen oder einem negativen Ergebnis der Untersuchungen nach Abs. 1 unterliegt die betroffene Herde hinsichtlich der Ermittlung der Kontaminationsquelle dem § 26.
+- 5. Bei Verdachtsfällen, in denen die Bezirksverwaltungsbehörde Grund zur Annahme falsch negativer Ergebnisse der ersten amtlichen Beprobung hat, kann eine zweite amtliche Beprobung gemäß Z 2 durchgeführt werden.
+(2) Bei Herden, bei denen die Stichproben nach den §§ 19 bis 21 im Bestand (im Stall) einen positiven Befund hinsichtlich des Vorliegens von Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow und Salmonella hadar ergeben haben, gilt die Herde als positiv. Sofern die Bezirksverwaltungsbehörde keine Gründe zur Annahme falsch positiver Ergebnisse findet, hat sie das Vorliegen von Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow und Salmonella hadar amtlich zu bestätigen. Bei Verdachtsfällen, in denen die Bezirksverwaltungsbehörde Grund zur Annahme falsch positiver Ergebnisse der Beprobung des Bestandes hat, ist gemäß Abs. 1 Z 1 bis 5 vorzugehen.
+(3) Bei Herden, bei denen die Stichproben nach den §§ 19 bis 21 einen positiven Befund hinsichtlich sonstiger Salmonellen ergeben haben, unterliegt die betroffene Herde hinsichtlich der Ermittlung der Kontaminationsquelle dem § 26.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40087336","since":"2007-05-01"} -->
+<!-- {"label":"§ 26","id":"NOR40154034","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Weitere Ermittlungen**
 § 26. Bei Verdacht oder wenn es zur Ermittlung der Kontaminationsquelle notwendig ist, hat der amtliche Tierarzt
@@ -325,31 +329,28 @@ Nach der Reinigung ist eine Desinfektion durchzuführen.
 - 4. jede weitere, geeignete Untersuchung vorzunehmen oder vornehmen zu lassen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40101864","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 27","id":"NOR40154035","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
-**Vorgangsweise bei Bestätigung eines Salmonellenverdachts**
-§ 27. (1) Wird bei einer Überprüfung nach § 25 das Auftreten von Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow, Salmonella hadar oder Salmonella arizonae in einem Gebäude oder auf einer Auslauffläche bestätigt, so gelten die nachstehenden
-Bestimmungen:
-- 1. Die Tiere dürfen nur mit Zustimmung der Bezirksverwaltungsbehörde mittels Bescheid und nur zu folgenden
-Zwecken aus dem betreffenden Gebäude verbracht werden:
+**Vorgangsweise im Betrieb bei Bestätigung eines Salmonellenverdachts**
+§ 27. (1) Wird bei einer Überprüfung nach § 25 das Auftreten von Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow, Salmonella hadar oder Salmonella arizonae in einem Betriebsgebäude oder der zugehörigen Auslauffläche bestätigt, so gelten die nachstehenden Bestimmungen:
+- 1. Die Tiere dürfen nur mit Zustimmung der Bezirksverwaltungsbehörde mittels Bescheid und nur zu folgenden Zwecken aus dem betreffenden Gebäude verbracht werden:
   - a) Tötung und unschädliche Beseitigung gemäß den einschlägigen Vorschriften über die Tierkörperverwertung oder
   - b) Schlachtung des klinisch gesunden Geflügels in einem von der Bezirksverwaltungsbehörde bezeichneten Schlachtbetrieb unter amtlicher Aufsicht gemäß § 13 der Fleischuntersuchungsverordnung, BGBl. II Nr. 109/2006; der für den Schlachtbetrieb zuständige amtliche oder zugelassene Tierarzt im Sinne des Lebensmittelsicherheits- und Verbraucherschutzgesetzes (LMSVG), BGBl. I Nr. 13/2005, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 135/2006, ist von dieser Entscheidung mindestens drei Tage vor der Verbringung in Kenntnis zu setzen; hiebei ist eine Bestätigung gemäß § 38 Abs. 2 vorzulegen.
-- 2. Die unbebrüteten Eier aus dem betreffenden Gebäude sind entweder gemäß den einschlägigen Bestimmungen der Verordnung (EG) Nr. 1774/2002 und des Tiermaterialiengesetzes (TMG), BGBl. I Nr. 141/2003, unschädlich zu beseitigen oder nach geeigneter Kennzeichnung unter Überwachung zu einem für die Herstellung und Behandlung von Eiprodukten zugelassenen Betrieb zu verbringen; diese sind dort entsprechend den Anforderungen der Verordnung (EG) 853/2004 vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. Nr. L 139 vom 30. 4. 2004, S. 55, zuletzt geändert durch die Verordnung (EG) Nr. 2076/2005 der Kommission, ABl. Nr. L 338 vom 22. 12. 2005) und der Verordnung (EG) Nr. 1774/2002 vom 3. Oktober 2002 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. Nr. L 273 vom 10. 10. 2002, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 208/2006 der Kommission, ABl. Nr. L 36 vom 8. 2. 2006, S. 25) einer Hitzebehandlung zu unterziehen.
-- 3. Bei Herden, die im gleichen Gebäude aufgestallt sind und bei denen die Untersuchungen nach den §§ 19 bis 21 keinen Verdacht ergeben haben, kann mit Zustimmung der Bezirksverwaltungsbehörde mittels Bescheid von Maßnahmen im Sinne der lit. a und b Abstand genommen werden, wenn der Betreuungstierarzt bestätigt, dass die betreffenden Herden auf Grund ihrer Struktur, ihres Umfangs und ihrer Funktionen hinsichtlich Unterbringung, Haltung, Betreuung und Fütterung vollständig gesonderte Produktionseinheiten darstellen, sodass sich die betreffende Infektion nicht von einer Herde auf eine andere ausbreiten kann.
+- 2. Die unbebrüteten Eier aus dem betreffenden Gebäude sind entweder gemäß den einschlägigen Bestimmungen der Verordnung (EG) Nr. 1069/2009 und des Tiermaterialiengesetzes (TMG), BGBl. I Nr. 141/2003, unschädlich zu beseitigen oder nach geeigneter Kennzeichnung unter Überwachung zu einem für die Herstellung und Behandlung von Eiprodukten zugelassenen Betrieb zu verbringen; diese sind dort entsprechend den Anforderungen der Verordnung (EG) Nr. 853/2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. Nr. L 139 vom 30. 4. 2004, S. 55, zuletzt geändert durch die Verordnung (EG) Nr. 2076/2005, ABl. Nr. L 338 vom 22. 12. 2005) und der Verordnung (EG) Nr. 1069/2009 einer Hitzebehandlung zu unterziehen.
+- 3. Bei Herden, die im gleichen Betriebsgebäude aufgestallt sind und bei denen die Untersuchungen nach den §§ 19 bis 21 keinen Verdacht ergeben haben, kann mit Zustimmung der Bezirksverwaltungsbehörde mittels Bescheid von Maßnahmen im Sinne der Z 1 Abstand genommen werden, wenn die Betreuungstierärztin oder der Betreuungstierarzt bestätigt, dass die betreffenden Herden auf Grund ihrer Struktur, ihres Umfangs und ihrer Funktionen hinsichtlich Unterbringung, Haltung, Betreuung und Fütterung vollständig gesonderte Produktionseinheiten darstellen, sodass sich die betreffende Infektion nicht von einer Herde auf eine andere ausbreiten kann. Ebenso kann bei den Eiern der im ersten Satz genannten Herden von den Maßnahmen der Z 2 abgesehen werden, wenn auch bei diesen durch die Betriebsabläufe sichergestellt ist, dass keine Kontamination mit infizierten Materialien oder Vermischung mit Eiern infizierter Herden erfolgen kann.
 (2) Nach Entfernung der von Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow, Salmonella hadar oder bei Puten Salmonella arizonae befallenen Bestände aus der Betriebsstätte ist diese einer gründlichen Reinigung und Desinfektion entsprechend dem vom amtlichen Tierarzt gemäß § 9 Abs. 2 festgelegten Verfahren zu unterziehen. Bei der Wiederbelegung mit Geflügel ist sicherzustellen, dass dieses den Bedingungen des § 15 entspricht.
-(3) Für bereits in eine Brüterei gelieferte Bruteier aus einer Herde, bei der der Verdacht auf eine Infektion bestätigt wird, gilt
-§ 34.
+(3) Für bereits in eine Brüterei gelieferte Bruteier aus einer Herde, bei der der Verdacht auf eine Infektion bestätigt wird, gilt § 34.
 (4) Auf Grund der Ergebnisse von Untersuchungen gemäß § 26 zur Ermittlung der Kontaminationsquelle kann die Bezirksverwaltungsbehörde erforderlichenfalls mittels Bescheid Arbeitsvorschriften zur Hintanhaltung einer neuerlichen Infektion festlegen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40101865","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 28","id":"NOR40154036","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **3. Abschnitt**
 **Behördliche Tötungsanordnungen**
 § 28. (1) Die Bezirksverwaltungsbehörde hat mit Bescheid die Tötung
-- 1. aller diesem Hauptstück unterliegenden Tiere aus den betroffenen Herden anzuordnen, bei denen das Auftreten von Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow, Salmonella hadar oder Salmonella arizonae durch eine Untersuchung nach § 25 Abs. 1 Z 2 amtlich bestätigt wurde;
+- 1. aller diesem Hauptstück unterliegenden Tiere aus den betroffenen Herden anzuordnen, bei denen das Auftreten von Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow, Salmonella hadar oder Salmonella arizonae durch eine Untersuchung nach § 25 amtlich bestätigt wurde;
 - 2. jener Herden anzuordnen, die durch einen positiven Befund einer amtlichen Probenahme im Rahmen der Ausbruchsabklärungen nach dem Zoonosengesetz, BGBl. I Nr. 128/2005, in epidemiologischen Zusammenhang mit Krankheitsausbrüchen beim Menschen gebracht werden.
-(2) Die Tierkörper sind nach den einschlägigen Bestimmungen der Verordnung (EG) Nr. 1774/2002 und des Tiermaterialiengesetzes (TMG), BGBl. I Nr. 141/2003, unschädlich zu beseitigen.
+(2) Die Tierkörper sind nach den einschlägigen Bestimmungen der Verordnung (EG) Nr. 1069/2009 und des Tiermaterialiengesetzes (TMG), BGBl. I Nr. 141/2003, unschädlich zu beseitigen.
 (3) Für die Entschädigung der Tierbesitzer gilt das 2. Hauptstück des Tiergesundheitsgesetzes.
 
 ## § 29
@@ -367,12 +368,12 @@ Zwecken aus dem betreffenden Gebäude verbracht werden:
 - 5. Sortieren und Verpacken der Küken für den Versand.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40087340","since":"2007-05-01"} -->
+<!-- {"label":"§ 30","id":"NOR40154037","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Bezug von Bruteiern**
 § 30. (1) Brütereien dürfen Bruteier nur von solchen Elterntierherden beziehen, deren Eignung zur Bruteierproduktion durch Vorlage eines Zeugnisses gemäß § 18 nachgewiesen wurde.
 (2) Küken- und Geflügel-Jungtierlieferbetriebe dürfen nur solche Küken und Jungtiere beziehen, die von Elterntierherden stammen, deren Eignung zur Bruteierproduktion durch Vorlage eines Zeugnisses gemäß § 18 nachgewiesen wurde.
-(3) Werden Bruteier, Küken oder Jungtiere aus anderen Staaten bezogen, so ist die Eignung im Sinne der Abs. 1 und 2 durch die Vorlage einer Gesundheitsbescheinigung gemäß der Veterinärbehördlichen Einfuhr- und Binnenmarktverordnung 2001 (EBVO 2001) nachzuweisen.
+(3) Werden Bruteier, Küken oder Jungtiere aus Drittstaaten bezogen, so ist die Eignung im Sinne der Abs. 1 und 2 durch die Vorlage einer grenztierärztlichen Abfertigungsbescheinigung gemäß § 33 VEVO 2008 nachzuweisen.
 (4) Brütereien sowie Küken- und Geflügel-Jungtierlieferbetriebe dürfen nur solche Küken beziehungsweise Jungtiere in Verkehr bringen, die von Elterntierherden stammen, deren Eignung zur Bruteierproduktion gemäß den Abs. 1 bis 3 nachgewiesen wurde.
 
 ## § 31
@@ -399,21 +400,21 @@ Zwecken aus dem betreffenden Gebäude verbracht werden:
 (3) Die Betriebsräume und sonstigen Ausstattungsgegenstände sind sauber zu halten und während der Betriebsperiode mindestens einmal wöchentlich zu desinfizieren.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40101866","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 33","id":"NOR40154038","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Überwachung des Hygienezustandes**
 § 33. (1) Zur Überwachung des Hygienezustandes in der Brüterei sind während der Betriebsperiode durch den Betreuungstierarzt regelmäßig im Abstand von jeweils sechs Wochen 60 Proben zu sammeln. Als Proben sind insbesondere Flaum und Staub aus Schlupfabteilungen und deren Zubehör sowie Abstriche von Brütereiwänden und sonstigen Einrichtungsgegenständen zu nehmen. Die Proben sind entsprechend ihrer Herkunft zu drei Sammelproben zu vereinigen und einer bakteriologischen Untersuchung in einem zugelassenen Laboratorium zu unterziehen.
-(2) Zur Überwachung auf Salmonella gallinarum pullorum (und bei Puten auch auf Salmonella arizonae) sind in der Brüterei von jenen Bruteiern, die aus Betrieben stammen, die dem 7. Hauptstück unterliegen, durch den Betreuungstierarzt mindestens einmal in sechs Wochen
+(2) Zur Überwachung auf Salmonella gallinarum pullorum (und bei Puten auch auf Salmonella arizonae) sind in der Brüterei von jenen Bruteiern, die aus Betrieben stammen, die aus Betrieben stammen, die gemäß § 13 BVO 2008 zugelassen oder gemäß § 15 BVO 2008 registriert sind, durch den Betreuungstierarzt mindestens einmal in sechs Wochen
 - 1. eine Sammelprobe von Kükenflaum, Schalenresten und Mekonium aus jedem Brüter und
 - 2. 20 Proben bestehend aus Steckenbleibern oder getöteten Küken zweiter Wahl aus jeder Ursprungsherde, die am Tag der Probennahme im Brüter vorhanden ist,
 zu entnehmen und in einem zugelassenen Laboratorium untersuchen zu lassen. Die Proben jeder Herde dürfen zu einer Sammelprobe vereinigt werden.
 (3) In Brütereien mit einer Brutkapazität von mindestens 1 000 Eiern je Brutdurchgang gelten zusätzlich die Bestimmungen des § 19 Abs. 1 Z 2 lit. c.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40087344","since":"2007-05-01"} -->
+<!-- {"label":"§ 34","id":"NOR40154039","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Vorgehen bei Verdacht oder Feststellung von Salmonellen**
-§ 34. (1) Bei Verdacht auf Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow, Salmonella hadar oder bei Puten Salmonella arizonae auf Grund von Untersuchungen nach den §§ 19 bis 21 sind sämtliche Bruteier der betroffenen Herde gemäß § 24 abzusondern beziehungsweise zu behandeln oder zu beseitigen. Sämtliche Bruteier einer Brüterei, die von Herden stammen, in denen das Auftreten dieser Salmonellenarten nach § 25 Abs. 1 Z 2 bestätigt wurde, sind nach den einschlägigen Bestimmungen der Verordnung (EG) Nr. 1774/2002 und des Tiermaterialiengesetzes (TMG), BGBl. I Nr. 141/2003, unschädlich zu beseitigen.
+§ 34. (1) Bei Verdacht auf Salmonella enteritidis, Salmonella typhimurium, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow, Salmonella hadar oder bei Puten Salmonella arizonae auf Grund von Untersuchungen nach den §§ 19 bis 21 sind sämtliche Bruteier der betroffenen Herde gemäß § 24 abzusondern beziehungsweise zu behandeln oder zu beseitigen. Sämtliche Bruteier einer Brüterei, die von Herden stammen, in denen das Auftreten dieser Salmonellenarten nach § 25 Abs. 1 Z 2 bestätigt wurde, sind nach den einschlägigen Bestimmungen der Verordnung (EG) Nr. 1069/2009 und des Tiermaterialiengesetzes (TMG), BGBl. I Nr. 141/2003, unschädlich zu beseitigen.
 (2) Bei Verdacht oder bei Bestätigung eines Verdachtes auf das Vorliegen einer Infektion mit anderen Arten von Salmonellen als den in Abs. 1 genannten ist eine zusätzliche Bruteibegasung während des Schlupfes durchzuführen.
 (3) Hinsichtlich der Meldung von positiven Befunden gelten die Bestimmungen des § 23.
 (4) Bei Verdacht kann der amtliche Tierarzt eine Untersuchung des Betriebspersonals im Sinne des § 26 veranlassen.
@@ -446,11 +447,11 @@ zu entnehmen und in einem zugelassenen Laboratorium untersuchen zu lassen. Die P
 (2) Die Aufzeichnungen nach Abs. 1 sowie je eine Kopie der gemäß § 35 vorgelegten Zeugnisse und der gemäß Anhang I Kapitel X der Verordnung (EG) Nr. 854/2004 ausgestellten Bestätigung (Gesundheitsbescheinigung) sind mindestens drei Jahre lang aufzubewahren, und auf Verlangen der Behörde zur Einsicht vorzulegen. Die Bestimmungen des TAKG (Aufzeichnungspflicht durch den Tierarzt) sowie der Rückstandskontrollverordnung, BGBl. II Nr. 110/2006 idgF bleiben unberührt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40101868","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 37","id":"NOR40154040","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Untersuchung vor Abgabe zur Schlachtung**
-§ 37. (1) Der Betriebsinhaber hat frühestens drei Wochen vor der beabsichtigten Schlachtung zu veranlassen, dass vom Betreuungstierarzt zwei paarige Stiefeltupferproben je Herde entnommen und in einem zugelassenen Laboratorium auf Salmonellen untersucht werden. Die Ergebnisse dieser Untersuchung sind vom Untersuchungslabor in die Datenbank des Geflügelgesundheitsdienstes Österreich einzutragen. Bei Schlachtung der Herde in mehreren Partien ist diese Untersuchung bei den noch zu schlachtenden Tieren zu wiederholen, wenn ein Teil der Herde später als 30 Tage nach der Befundung geschlachtet wird.
-(2) Herden in Käfighaltung sind abweichend von Abs. 1 nach § 41 Abs. 2 lit. a zu untersuchen.
+§ 37. (1) Der Betriebsinhaber hat frühestens drei Wochen vor der beabsichtigten Schlachtung zu veranlassen, dass vom Betreuungstierarzt zwei paarige Stiefeltupferproben je Herde entnommen und in einem zugelassenen Laboratorium auf Salmonellen untersucht werden. Die Ergebnisse dieser Untersuchung sind vom Untersuchungslabor in die Datenbank des Geflügelgesundheitsdienstes Österreich einzutragen. Bei Schlachtung der Herde in mehreren Partien ist diese Untersuchung bei den noch zu schlachtenden Tieren zu wiederholen, wenn ein Teil der Herde später als 36 Tage – bei Masthühnern und Puten mit einem Alter von weniger als hundert Tagen (ausgenommen Puten aus biologischer Haltung im Sinne der Verordnung (EG) Nr. 889/2008) später als 21 Tage – nach der Beprobung geschlachtet wird.
+(2) Herden in Käfighaltung sind abweichend von Abs. 1 nach § 41 Abs. 2 Z 1 zu untersuchen.
 (3) Geflügel darf nur zur Schlachtung verbracht werden, wenn es innerhalb von drei Tagen vor der Schlachtung und nach Vorliegen des Ergebnisses der Untersuchung gemäß Abs. 1 und 2 vom Betreuungstierarzt einer Untersuchung unterzogen wurde und hiebei
 - 1. weder Anzeichen einer nach dem TSG anzeigepflichtigen Krankheit noch ein diesbezüglicher Verdacht festgestellt wurde und
 - 2. keine Krankheit, Verletzung oder Störung des Allgemeinbefindens vorliegt, durch welche zu erwarten ist, dass die Verwendbarkeit des Fleisches für den menschlichen Genuss beeinträchtigt oder ausgeschlossen ist.
@@ -462,16 +463,16 @@ Bei dieser Untersuchung sind auch die Aufzeichnungen nach § 36 zu überprüfen 
 - 2. Name und Anschrift des Schlachtbetriebes,
 - 3. Angabe des Transportmittels (bei Transport in einen Schlachtbetrieb),
 - 4. Identifizierung des Schlachtgeflügels nach Art, Zahl und allfälligen sonstigen Identitätskennzeichen,
-- 5. Datum und Uhrzeit der Untersuchung gemäß Abs. 1,
-- 6. Zeitpunkt und Ergebnis der letzten durchgeführten Salmonellenkontrolle gemäß § 37 und
+- 5. Datum, Zeitpunkt und Ergebnisse der gemäß Abs. 1 bzw. Abs. 2 durchgeführten Salmonellenkontrollen,
+- 6. (Anm.: aufgehoben durch BGBl. II Nr. 219/2013)
 - 7. die Bestätigung, dass das zur Schlachtung bestimmte Geflügel für klinisch gesund befunden wurde sowie dass keine Anzeichen und auch kein Verdacht auf eine nach dem Tierseuchengesetz anzeigepflichtige Krankheit bestehen und dass auch sonst keine Verdachtsmomente bestehen, welche die Verwendbarkeit des Fleisches als Lebensmittel beeinträchtigen oder ausschließen könnten.
-(7) Der Landeshauptmann hat amtliche Probenahmen bei Mastgeflügel von Gallus gallus mindestens nach den Vorgaben der Verordnung (EG) Nr. 646/2007 der Kommission vom 12. Juni 2007 zur Durchführung der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates über ein Gemeinschaftsziel zur Senkung der Prävalenz von Salmonella enteritidis und Salmonella typhimurium bei Masthähnchen und zur Aufhebung der Verordnung (EG) Nr. 1091/2005 durchzuführen.
+(7) Der Landeshauptmann hat amtliche Probenahmen bei Mastgeflügel von Gallus gallus mindestens nach den Vorgaben der Verordnung (EU) Nr. 200/2012 über ein Unionsziel zur Verringerung von Salmonella enteritidis und Salmonella typhimurium bei Masthähnchenherden gemäß der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates (ABl. L 71vom 9. 3. 2012, S. 31) durchzuführen.
 (8) Der Landeshauptmann hat amtliche Probenahmen bei Puten mindestens nach den Vorgaben der Verordnung (EG) Nr. 584/2008 der Kommission vom 20. Juni 2008 zur Durchführung der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates im Hinblick auf das Gemeinschaftsziel zur Senkung der Prävalenz von Salmonella Enteritidis und Salmonella Typhimurium bei Puten durchzuführen.
 (9) Eine amtliche Probenahme nach Abs. 1 oder eine Untersuchung gemäß Abs. 7 und 8 ersetzt die jeweils fällige Probenahme gemäß Abs. 1, wobei aber die amtliche Probenahme dem Betreuungstierarzt vorab anzukündigen ist.
 (10) Bei amtlichen Probenahmen nach Abs. 7 und 8 ist zusätzlich eine Sammelkotprobe zu 60 für die Stallung repräsentativen Stellen zu insgesamt 150 g zu entnehmen und im Labor auf Antibiotika und antimikrobielle Effekte zu untersuchen. Von einem positiven Ergebnis dieser Untersuchung ist der Landeshauptmann zu allfälligen Veranlassungen im Sinne des § 13 der Rückstandkontrollverordnung BGBl. II Nr. 110/2006 vom amtlichen Tierarzt in Kenntnis zu setzen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40087348","since":"2007-05-01"} -->
+<!-- {"label":"§ 38","id":"NOR40154041","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Schlachtung**
 § 38. (1) Geflügel darf nur unter Einhaltung der einschlägigen Bestimmungen der Verordnung (EG) Nr. 853/2004, der Verordnung (EG) Nr. 854/2004, des LMSVG und der Fleischuntersuchungsverordnung 2006 geschlachtet werden.
@@ -479,11 +480,11 @@ Bei dieser Untersuchung sind auch die Aufzeichnungen nach § 36 zu überprüfen 
 - 1. für jede Sendung eine Bestätigung (Begleitpapier) gemäß § 37 Abs. 6 beigelegt wird oder
 - 2. für jede Herde unter Einhaltung der Bestimmungen des § 37 Abs. 4 das Herdenbestandsblatt nach § 36 Abs. 1 vom Tierhalter beigegeben wird oder
 - 3. für jede Herde ein Begleitdokument gemäß Anhang I Kapitel X der Verordnung (EG) Nr. 854/2004 vom zuständigen amtlichen oder zugelassenen Tierarzt im Sinne des LMSVG beigegeben wird oder
-- 4. für Sendungen von Schlachtgeflügel, die aus anderen Staaten bezogen werden, eine Bescheinigung vorgelegt wird, die den Bestimmungen der EBVO 2001 entspricht.
+- 4. für Sendungen von Schlachtgeflügel, die aus anderen Staaten bezogen werden, eine Bescheinigung vorgelegt wird, die den Bestimmungen der VEVO 2008 oder BVO 2008 entspricht.
 (3) Die Bestätigungen beziehungsweise Bescheinigungen gemäß Abs. 1 sind vom Betriebsinhaber mindestens bis zum Ablauf des folgenden Kalenderjahres aufzubewahren und auf Verlangen der Behörde zur Einsicht vorzulegen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40101869","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 39","id":"NOR40154042","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **6. HAUPTSTÜCK**
 **Besondere Bestimmungen für Legehennenbetriebe**
@@ -492,15 +493,15 @@ Bei dieser Untersuchung sind auch die Aufzeichnungen nach § 36 zu überprüfen 
 **Einstallung**
 § 39. (1) Legehennenbetriebe dürfen Tiere nur dann einstallen, wenn
 - 1. zum Zeitpunkt der Einstallung Untersuchungsergebnisse vorliegen, wonach diese Tiere frei von Salmonella typhimurium, Salmonella enteritidis, Salmonella gallinarum pullorum, Salmonella infantis, Salmonella virchow und Salmonella hadar sind und diese Ergebnisse auf Grund folgender Probenahmen erzielt wurden:
-  - a) die Probenziehung ist gemäß § 41 Abs. 2 lit. a und b durchzuführen;
-  - b) die Proben sind im Junghennenaufzuchtbetrieb am ersten Tag, in der achten bis zwölften Woche sowie in der 14. bis 18. Woche durch den Betreuungstierarzt zu entnehmen;
+  - a) die Probenziehung ist gemäß § 41 Abs. 2 durchzuführen;
+  - b) die Proben sind im Junghennenaufzuchtbetrieb am ersten Tag, in der achten bis zwölften Woche sowie zwei Wochen vor Übergang in die Legephase oder die Legeeinheit durch den Betreuungstierarzt zu entnehmen;
 - 2. die Tiere gemäß § 10 gegen Salmonella enteritidis geimpft sind.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40087350","since":"2007-05-01"} -->
+<!-- {"label":"§ 40","id":"NOR40154043","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Aufzeichnungspflichten**
-§ 40. Legehennenbetriebe haben für jede Herde ein Herdenbestandsblatt mit folgenden Mindestangaben zu führen:
+§ 40. (1) Legehennenbetriebe haben für jede Herde ein Herdenbestandsblatt mit folgenden Mindestangaben zu führen:
 - 1. Anzahl der eingestallten Tiere,
 - 2. Herkunft der Tiere,
 - 3. Einstallungsdatum,
@@ -514,18 +515,21 @@ Bei dieser Untersuchung sind auch die Aufzeichnungen nach § 36 zu überprüfen 
 (2) Die Aufzeichnungen nach Abs. 1 sowie die Aufzeichnungen gemäß § 10 Abs. 3 sind mindestens drei Jahre lang aufzubewahren und auf Verlangen der Behörde zur Einsicht vorzulegen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40101870","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 41","id":"NOR40154044","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **2. Abschnitt**
 **Untersuchungsbestimmungen für Legehennen**
 **Betriebseigene und amtliche Proben**
-§ 41. (1) Alle Legehennenbetriebe, die im amtlichen Legehennenregister erfasst sind, müssen jede Herde auf Salmonellen in einem zugelassenen Labor untersuchen lassen.
-(2) Die Beprobungen aller Legehennenherden sind auf Betreiben des Betriebsinhabers vom Betreuungstierarzt mindestens alle 15 Wochen durchzuführen, wobei die erstmalige Beprobung im Alter von 22 bis 26 Wochen zu erfolgen hat.
-- 1. Bei in Käfigen gehaltenen Herden sind von 60 Stellen zwei Sammelkotproben zu je 150 g frischen Kotes entweder vom Kotband oder aus der Kotgrube zu entnehmen.
+§ 41. (1) Alle Legehennenbetriebe, die dieser Verordnung unterliegen und außerdem gemäß den Vermarktungsnormen für Eier, BGBl II Nr. 365/2009, registrierte Erzeugerbetriebe sind, müssen jede Herde auf Salmonellen in einem zugelassenen Labor untersuchen lassen.
+(2) Die Beprobungen aller Legehennenherden sind auf Betreiben der Betriebsinhaberin oder des Betriebsinhabers von der Betreuungstierärztin oder vom Betreuungstierarzt mindestens alle 15 Wochen durchzuführen, wobei die erstmalige Beprobung im Alter von 22 bis 26 Wochen zu erfolgen hat.
+- 1. Bei in Käfigen gehaltenen Herden sind von insgesamt 60 Stellen zwei Sammelkotproben zu je 150 g frischen Kotes entweder von sämtlichen Kotbändern/Bandkratzern, nach Betätigung der Entmistungsanlage, oder aus den Kotgruben zu entnehmen.
 - 2. Bei Boden-, Freiland- oder Volierhaltungen sind zwei paarige Stiefeltupferproben zu nehmen.
+- 3. Bei Betrieben mit mehreren kleinen Herden mit insgesamt bis zu 2000 Tieren, die eine epidemiologische Einheit bilden, können alle Herden auch bei unterschiedlichem Alter gemeinsam beprobt werden, wobei für jede Herde ein separates paar Stiefeltupfer zu verwenden ist. Die erforderliche erstmalige Beprobung in der 22. bis 26. Lebenswoche sowie ein Höchstintervall von 15 Wochen ist jedoch bei jeder Herde unbedingt einzuhalten. Die Entscheidung, ob mehrere Herden als eine epidemiologische Einheit zu beproben sind oder nicht, ist der zuständigen Bezirksverwaltungsbehörde unverzüglich bekanntzugeben.
 (3) Eine amtliche Probenahme aller Legehennenherden hat mindestens einmal jährlich zu erfolgen, wobei zusätzlich zu den in Abs. 2 Z 1 und 2 aufgelisteten Anforderungen noch
-- 1. eine Staubprobe von mehreren für die Stallung repräsentativen Stellen zu 150 g zu ziehen ist und
-- 2. eine Sammelkotprobe an 60 für die Stallung repräsentativen Stellen zu insgesamt 150 g zu ziehen ist, an der Tests zum Nachweis von Antibiotika und antimikrobiellen Effekten im Labor durchzuführen sind.
+- 1. eine Staubprobe von mehreren für die Stallung repräsentativen Stellen zu 100 g zu ziehen ist, oder
+- 2. Proben mit ein- oder mehreren feuchten Wischtupfern mit einer Gesamtfläche von mindestens 900 cm² von vielen Stellen im Stall gezogen werden, wobei sicherzustellen ist, dass jeder Wischtupfer beidseitig gut mit Staub bedeckt ist, sowie
+- 3. in jedem Falle eine Sammelkotprobe an 60 für die Stallung repräsentativen Stellen zu insgesamt 150 g zu ziehen ist.
+An den Proben gemäß Z 1 bis 3 sind Tests zum Nachweis von Antibiotika und antimikrobiellen Effekten im Labor durchzuführen.
 (4) Eine amtliche Probenahme hat weiters unmittelbar zu erfolgen:
 - 1. bei allen anderen Herden eines Betriebes, wenn in einer Herde des Betriebes Salmonella enteritidis oder Salmonella typhimurium nachgewiesen wird;
 - 2. an Stelle der ersten Untersuchung nach Abs. 2 bei einer nachfolgend eingestallten Herde, wenn eine Herde positiv auf Salmonellen getestet wurde und
@@ -534,27 +538,29 @@ Bei dieser Untersuchung sind auch die Aufzeichnungen nach § 36 zu überprüfen 
 (6) Eine amtliche Probenahme oder eine Untersuchung gemäß § 37 Abs. 1 ersetzt die jeweils fällige Probenahme gemäß Abs. 2.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40101871","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 42","id":"NOR40154045","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Vorgehen bei positivem Salmonellenbefund**
-§ 42. (1) Wenn eine Probe gemäß § 41 einen positiven Befund auf Salmonellen oder Antibiotika oder antimikrobielle Effekte ergeben hat, so ist dies im Falle einer betriebseigenen Kontrolle durch den Betreuungstierarzt und im Falle einer amtlichen Kontrolle durch den amtlichen Tierarzt, der Bezirksverwaltungsbehörde zu melden. Im Falle eines positiven Ergebnisses der Untersuchung auf Antibiotika oder antimikrobielle Effekte ist der Landeshauptmann umgehend zur allfälligen Veranlassung im Sinne des § 13 der Rückstandkontrollverordnung, BGBl. II Nr. 110/2006, in Kenntnis zu setzen.
-(2) Wenn ein positiver Befund auf Salmonella Enteritidis und Salmonella Typhimurium vorliegt, so hat der Betriebsinhaber
-- 1. unverzüglich und dann alle 15 Wochen bis 31. Dezember 2008 jeweils
-  - a) aus Herden bis 1000 Tieren 150 Eier, sowie
-  - b) aus Herden ab 1000 Tieren 220 Eier
-der jeweiligen Herde auf Salmonellen untersuchen zu lassen;
-- 2. die Hygienemaßnahmen nach dem 2. Hauptstück dieser Verordnung durch den Betreuungstierarzt überprüfen und in sinngemäßer Anwendung der Vorgaben des Geflügelgesundheitsdienstes Österreich protokollieren zu lassen und
-- 3. auf Grund einer Schwachstellenanalyse ein Sanierungsprogramm
-auszuarbeiten.
-(3) Wenn eine Probe gemäß § 41 einen positiven Befund auf Salmonella enteritidis oder Salmonella typhimurium oder vom Betriebsinhaber die Bestimmungen dieser Verordnung nicht eingehalten wurden, so gilt ab 1. Jänner 2009:
-- 1. die Eier unterliegen dem Anhang II D Z 2 der Verordnung (EG) Nr. 2160/2003 zur Bekämpfung von Salmonellen und bestimmten anderen durch Lebensmittel übertragbaren Zoonoseerregern, ABl. Nr. L 325 vom 12.12.2003 S. 1, zuletzt geändert durch Verordnung (EG) Nr. 1237/2007 zur Änderung der Verordnung (EG) Nr. 2160/2003 sowie der Entscheidung 2006/696/EG hinsichtlich des Inverkehrbringens von Eiern aus mit Salmonellen infizierten Legehennenherden, ABl. Nr. L 280 vom 24.10.2007 S. 5.;
-- 2. hinsichtlich der betreffenden Herde ist in der Datenbank des Geflügelgesundheitsdienstes Österreich unverzüglich das Verbot für die Vermarktung von Frischeiern nach den Vermarktungsnormen für Eier, BGBl. II Nr. 356/2007, einzutragen;
-- 3. die zuständige Bezirksverwaltungsbehörde hat das Bestehen des Vermarktungsverbotes von Frischeiern mit Bescheid gegenüber dem Betriebsinhaber festzustellen und den Betreuungstierarzt und die zuständige Lebensmittelbehörde hievon in Kenntnis zu setzen;
+§ 42. (1) Wenn eine Probe gemäß § 41 einen positiven Befund auf Salmonellen oder Antibiotika oder antimikrobielle Effekte ergeben hat, so ist dies im Falle einer betriebseigenen Kontrolle durch die Betreuungstierärztin oder den Betreuungstierarzt und im Falle einer amtlichen Kontrolle durch die amtliche Tierärztin oder den amtlichen Tierarzt der Bezirksverwaltungsbehörde zu melden. Im Falle eines positiven Ergebnisses der Untersuchung auf Antibiotika oder antimikrobielle Effekte ist der Landeshauptmann umgehend zur allfälligen Veranlassung im Sinne des § 13 der Rückstandskontrollverordnung, BGBl. II Nr. 110/2006, in Kenntnis zu setzen.
+(2) Wenn ein positiver Befund auf Salmonella enteritidis oder Salmonella typhimurium vorliegt, so hat die Betriebsinhaberin oder der Betriebsinhaber
+- 1. die Hygienemaßnahmen nach dem 2. Hauptstück dieser Verordnung durch die Betreuungstierärztin oder den Betreuungstierarzt zu überprüfen und in sinngemäßer Anwendung der Vorgaben des Geflügelgesundheitsdienstes Österreich protokollieren zu lassen und
+- 2. auf Grund einer Schwachstellenanalyse ein Sanierungsprogramm auszuarbeiten.
+(3) Wenn vom österreichischen Referenzlabor für Salmonellen bestätigt wird, dass es sich bei einem positiven Befund um einen Impfstamm handelt, und wenn der zuständigen Behörde keine Humanerkrankungen mit diesem Stamm zur Kenntnis gebracht worden sind, so kann von Maßnahmen im Sinn des Abs. 2 und 4 Abstand genommen werden, jedoch ist die Herde nach einer Frist von drei Wochen nochmals amtlich zu beproben.
+(4) Wenn eine Probe gemäß § 41 einen positiven Befund auf Salmonella enteritidis oder Salmonella typhimurium ergibt oder von der Betriebsinhaberin bzw. vom Betriebsinhaber die Bestimmungen dieser Verordnung nicht eingehalten wurden, so gilt:
+- 1. die Eier unterliegen dem Anhang II D Z 2 der Verordnung (EG) Nr. 2160/2003 zur Bekämpfung von Salmonellen und bestimmten anderen durch Lebensmittel übertragbaren Zoonoseerregern, ABl. Nr. L 325 vom 12.12.2003, S. 1, zuletzt geändert durch Verordnung (EU) Nr. 1086/2011 zur Änderung des Anhangs II der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates sowie des Anhangs I der Verordnung (EG) Nr. 2073/2005 der Kommission in Bezug auf Salmonella in frischem Geflügelfleisch, ABl. Nr. L 281 vom 28.10.2011, S. 7.;
+- 2. hinsichtlich der betreffenden Herde ist in der Datenbank des Geflügelgesundheitsdienstes Österreich unverzüglich das Verbot für die Vermarktung von Frischeiern nach den Vermarktungsnormen für Eier einzutragen;
+- 3. die zuständige Bezirksverwaltungsbehörde hat das Bestehen des Vermarktungsverbotes von Frischeiern mit Bescheid gegenüber der Betriebsinhaberin oder dem Betriebsinhaber festzustellen und die Betreuungstierärztin oder den Betreuungstierarzt sowie die zuständige Lebensmittelbehörde hievon in Kenntnis zu setzen;
 - 4. im Falle des ausschließlichen Nachweises von Antibiotika oder antimikrobiellen Effekten ist die amtliche Probenahme unverzüglich zu wiederholen.
-(4) Äußert der Betriebsinhaber gegenüber der Bezirksverwaltungsbehörde innerhalb von zehn Werktagen ab Zustellung des Bescheides nach Abs. 3 den begründeten Verdacht auf falsche positive Ergebnisse der Untersuchungen nach § 41, so kann die Vermarktungsbeschränkung nach Abs. 3 Z 1 aufgehoben werden, wenn aus einer weiteren unverzüglich durchzuführenden amtlichen Probenahme
-- 1. ein negativer Befund aus den Untersuchungen nach Anhang I Z 4 der Verordnung (EG) Nr. 1237/2007 der Kommission vom 23. Oktober 2007 zur Änderung der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates sowie der Entscheidung 2006/696/EG hinsichtlich des Inverkehrbringens von Eiern aus mit Salmonellen infizierten Legehennenherden vorliegt und
+(5) Hat die Bezirksverwaltungsbehörde den begründeten Verdacht auf falsch positive Ergebnisse der Untersuchungen nach § 41, so kann die Vermarktungsbeschränkung nach Abs. 4 Z 1 aufgehoben werden, wenn aus einer weiteren unverzüglich durchzuführenden amtlichen Probenahme
+- 1. ein negativer Befund aus den Untersuchungen nach Anhang II D Z 4 der Verordnung (EG) Nr. 2160/2003 und
 - 2. ein negativer Befund von Tests zum Nachweis von Antibiotika und antimikrobiellen Effekten im Labor aus einer Sammelkotprobe zu 60 für die Stallung repräsentativen Stellen zu insgesamt 150 g vorliegt.
-(5) Wenn durch eine amtliche Probenahme im Rahmen der Ausbruchsabklärungen gemäß Zoonosengesetz, BGBl. I Nr. 128/2005, der epidemiologische Zusammenhang mit Krankheitsausbrüchen durch Infektion mit Salmonellen beim Menschen bestätigt wird, so ist für die Eier aus dieser Herde Abs. 3 sinngemäß anzuwenden.
+(6) Ein begründeter Verdacht nach Abs. 5 kann auch von der Betriebsinhaberin bzw. vom Betriebsinhaber gegenüber der Bezirksverwaltungsbehörde geäußert werden, jedoch nur wenn
+- 1. der Betrieb in den vorangegangenen 24 Monaten nicht vom selben Salmonellen-Serotyp betroffen war,
+- 2. die letzte amtliche Kontrolle nach § 14 keine Beanstandung bezüglich Hygienebedingungen ergeben hat und
+- 3. im Falle einer Mitgliedschaft im Geflügelgesundheitsdienst die seit der vorangegangenen amtlichen Kontrolle stattgefundenen Tiergesundheitsdienst-Betriebserhebungen keine nicht behobenen Beanstandungen in den Bereichen Hygiene, Tiergesundheitsstatus und Management/Haltung (Punkte 2., 3. und 6. des QGV-Betriebserhebungs-Protokolls) ergeben haben.
+Für die Möglichkeit einer auf diesen Verdacht folgenden Aufhebung der Vermarktungsbeschränkung nach Abs. 4 Z 1 gilt Abs. 5 sinngemäß.
+(7) Wenn durch eine amtliche Probenahme im Rahmen der Ausbruchsabklärungen gemäß Zoonosengesetz, BGBl. I Nr. 128/2005, der epidemiologische Zusammenhang mit Krankheitsausbrüchen durch Infektion mit Salmonellen beim Menschen bestätigt wird, so hat die Bezirksverwaltungsbehörde mit Bescheid eine Tötung der Herde anzuordnen. Für Eier aus dieser Herde gilt bis zum Zeitpunkt der Tötung Abs. 4.
+(8) Für die Entschädigung der Tierbesitzerinnen oder Tierbesitzer bei Anordnung einer Tötung gemäß Abs. 7 gilt das 2. Hauptstück des Tiergesundheitsgesetzes.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40101872","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
@@ -792,62 +798,48 @@ Besondere Bestimmungen für den Versand von Schlachtgeflügel
 § 65. Zugelassene Laboratorien gemäß § 2 Z 18 der Geflügelhygieneverordnung 2000 sind bis zum 1. März 2008 einem zugelassenen Labor gemäß dieser Verordnung gleichzuhalten, auch wenn sie nicht akkreditiert sind.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40087376","since":"2007-05-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40154048","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Anhang A**
-**Von der Bundesministerin für Gesundheit, Familie und Jugend**
-zugelassene Laboratorien zur Untersuchung amtlicher Proben:
-alle zugelassenen Laboratorien der Gebietskörperschaften
+**Vom Bundesminister für Gesundheit zugelassene Laboratorien zur Untersuchung amtlicher Proben:**
 alle zugelassenen Laboratorien der AGES
-**Von der Bundesministerin für Gesundheit, Familie und Jugend**
-zugelassenen Laboratorien zur Untersuchung auf Salmonella spp.:
+Landesanstalt für veterinärmedizinische Untersuchungen Klagenfurt
+**Vom Bundesminister für Gesundheit zugelassenen Laboratorien zur Untersuchung auf Salmonella spp.:**
 alle zugelassenen Laboratorien der AGES
-das Labor der Geflügelklinik der Veterinärmedizinischen
-Universität Wien
-die Landesuntersuchungsanstalt Ehrental
-das Untersuchungslabor des Magistrates St.Pölten
+das Labor der Geflügelklinik der Veterinärmedizinischen Universität Wien
+Landesanstalt für veterinärmedizinische Untersuchungen Klagenfurt
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40101875","since":"2008-09-01","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"Anl. 2","id":"NOR40154049","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Anhang B**
-Probenahme und Probenuntersuchung
-- 1. Untersuchungsbestimmungen für Futtermittel
-Gemäß § 26 der Geflügelhygieneverordnung 2007 ist bei Verdacht oder wenn es zur Ermittlung von Kontaminationsquellen notwendig ist, Futter auf Salmonellen zu untersuchen.
-Die Futtermittelproben werden nach folgenden Kriterien auf Salmonellen untersucht (das Verfahren entspricht ISO 6579:2002):
-Voranreicherung in gepuffertem Peptonwasser, selektive Anreicherung der Salmonellen in RVS- und in MKTTn-Bouillon, Ausstrich auf XLD-Agar und BPLS-Agar.
-- 2. Probenahmebestimmungen durch Stiefeltupferproben bei Boden-, Freiland- oder Volierenhaltungen:
-  - - Stiefeltupfer sind im Handel erhältliche saugfähige Stoffstiefel und bedecken die ganze Schuhunterfläche einschließlich Teilen des Schuhrandes des Probenziehenden.
-  - - Als Probensets werden entweder jene vom Geflügelgesundheitsdienst Österreich zur Verfügung gestellten Probensets verwendet bzw. können diesen gleichzuhaltende Probensets zur Probenziehung herangezogen.
-  - - Nach Betreten des Stalles sind neue Plastikstiefel anzuziehen und dann erst die Stiefeltupfer anzulegen. Dabei sind Handschuhe zu verwenden. Die Stiefeltupfer selber dürfen nicht mit Desinfektionsmittel in Kontakt kommen.
-  - - Die Bodenfläche des Stalles ist für den Probengang in zwei gleiche Teile aufzuteilen. Beim Umhergehen im Stall sollten mindestens 100 Schritte mit jedem Paar Stiefeltupfer zurückgelegt werden, damit in allen Teilen Proben gesammelt werden, einschließlich von Bereichen mit und ohne Einstreu, aber ohne Außenbereiche bei Freilandhaltungen.
-  - - Nach Beendigung des Probengangs sind die Stiefeltupfer mit den Handschuhen zu entfernen und in den Transportplastiksack fest verschlossen an das entsprechende Labor einzusenden.
-    - 3. Probenahmebestimmungen bei Käfigbetrieben:
-Bei in Käfigen gehaltenen Herden sind von sämtlichen Kotbändern, Bandkratzern oder Kotgruben im Innern der Stallungen nach Betätigung der Entmistungsanlage zwei Proben von je 150 g aus natürlich vermischten Fäkalien zu nehmen, wogegen in Stufenkäfigställen, die nicht mit Kotförderbändern oder Bandkratzern ausgestattet sind, an 60 unterschiedlichen Stellen aus den Kotgruben unterhalb der Käfige zwei Proben von je 150 g aus frischen vermischten Fäkalien zu nehmen sind.
-- 4. Laborbestimmungen
+**Probenahme und Probenuntersuchung**
+**1. Untersuchungsbestimmungen für Futtermittel**
+Gemäß § 26 der Geflügelhygieneverordnung 2007 ist bei Verdacht oder wenn es zur Ermittlung von Kontaminationsquellen notwendig ist, Futter auf Salmonellen entsprechend der angegebenen Methode zu untersuchen:
+Salmonella spp.: Untersuchung von 5 Teilproben zu je 25 Gramm des betreffenden Futtermittels im Kulturverfahren nach anerkannten Methoden (validierte ISO-Methode) ISO 6579, akkreditiertes Labor.
+Die Probenahme hat unter besonderer Berücksichtigung von mikrobiellen Kontaminationen gemäß den Bestimmungen der Verordnung (EG) Nr. 152/2009 zu erfolgen.
+**2. Probenahmebestimmungen durch Stiefeltupferproben bei Boden-, Freiland- oder Volierenhaltungen:**
+- – Stiefeltupfer sind im Handel erhältliche saugfähige Stoffstiefel und bedecken die ganze Schuhunterfläche einschließlich Teilen des Schuhrandes des bzw. der Probenziehenden. Die Oberfläche der Stiefeltupfer müssen mit einem geeigneten Verdünnungsmittel befeuchtet sein (z. B. mit Natriumchlorid 0,8% oder Pepton 0,1% das in sterilem ionisiertem Wasser gelöst ist, mit sterilem Wasser ohne Zusätze oder mit jedem anderen Verdünnungsmittel, das die zuständige Behörde zu genehmigen hat).
+- – Als Probensets werden entweder jene vom Geflügelgesundheitsdienst Österreich zur Verfügung gestellten Probensets verwendet bzw. können diesen gleichzuhaltende Probensets zur Probenziehung herangezogen.
+- – Nach Betreten des Stalles sind neue Plastikstiefel anzuziehen und dann erst die Stiefeltupfer anzulegen. Dabei sind Handschuhe zu verwenden. Die Stiefeltupfer selber dürfen nicht mit Desinfektionsmittel in Kontakt kommen.
+- – Die Bodenfläche des Stalles ist für den Probengang in zwei gleiche Teile aufzuteilen. Beim Umhergehen im Stall sollten mindestens 100 Schritte mit jedem Paar Stiefeltupfer zurückgelegt werden, damit in allen Teilen Proben gesammelt werden, einschließlich von Bereichen mit und ohne Einstreu oder Latten, falls diese sicher begehbar sind. Alle gesonderten Buchten eines Stalls müssen in die Beprobung einbezogen werden, ausgenommen sind Außenbereiche bei Freilandhaltungen.
+- – Nach Beendigung des Probengangs sind die Stiefeltupfer mit den Handschuhen vorsichtig abzunehmen, damit sich darauf haftendes Material nicht löst und in den Transportplastiksack fest verschlossen an das entsprechende Labor einzusenden
+**3. Probenahmebestimmungen bei Käfigbetrieben:**
+Bei in Käfigen gehaltenen Herden sind von sämtlichen Kotbändern oder Bandkratzern im Innern der Stallungen nach Betätigung der Entmistungsanlage zwei Proben von je 150 g aus natürlich vermischten Fäkalien zu nehmen, wogegen in Stufenkäfigställen, die nicht mit Kotförderbändern oder Bandkratzern ausgestattet sind, an 60 unterschiedlichen Stellen aus den Kotgruben unterhalb der Käfige zwei Proben von je 150 g aus frischen vermischten Fäkalien zu nehmen sind.
+**4. Probenahmebestimmungen bei Staubwischtupferproben**
+Für die Staubwischprobe können ein oder mehrere befeuchtete Stofftupfer mit einer Gesamtoberfläche von mindestens 900 cm2 benutzt werden, um Staub von verschiedenen Oberflächen mit sichtbarer Staubablagerung im gesamten Stall zu sammeln, wobei darauf zu achten ist, dass jeder Tupfer beidseitig gut mit Staub bedeckt ist.
+**5. Laborbestimmungen**
 Die zu untersuchenden Keime sind auf folgende mikrobiologische Parameter entsprechend den angegebenen Methoden zu untersuchen:
-| Salmonella Enteritidis | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) ISO 6579 Annex D, akkreditiertes Labor |
-| Salmonella Typhimurium | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) ISO 6579 Annex D, akkreditiertes Labor |
-| Salmonella Gallinarum Pullorum | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) akkreditiertes Labor |
-| Frischblutschnellagglutination (bei ungeimpften Herden) |
-| Serumschnellagglutination (bei ungeimpften Herden) |
-| Salmonella Arizonae | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) ISO 6579 Annex D, akkreditiertes Labor |
-| Mycoplasma Gallisepticum | Kulturversuch nach anerkannten Verfahren (validierte Methode) |
-| Antigennachweis mittels PCR |
-| Antikörper-ELISA |
-| Serumschnellagglutination |
-| Mycoplasma Meleagridis | Kulturversuch nach anerkannten Verfahren (validierte Methode) |
-| Antikörper-ELISA |
-| Serumschnellagglutination |
-- 5. Besondere Bestimmungen für die Untersuchung von Salmonellen
-  - a) Die beiden Paar Stiefeltupfer sind sorgfältig auszupacken, damit das daran anhaftende Fäkalienmaterial sich nicht davon löst, und zusammen in 225 ml gepuffertes Peptonwasser (BPW) einzulegen, das auf Raumtemperatur erwärmt worden ist.
-Um die Probe vollkommen zu sättigen, ist sie zu schwenken; alsdann ist die Untersuchung des mit den Tupfern beimpften Voranreichjerungsmediums mittels der in der Tabelle genannten Methode (nach Anhang D der Norm ISO 6579 (2002) weiterzuführen.
-  - b) sonstiges Fäkalienmaterial und Staubproben:
-Die Fäkalienproben sind zusammenzulegen und gründlich durchzumischen. Dieser Mischung ist zum Zwecke des Anlegens von Kulturen eine Unterprobe von 25 Gramm zu entnehmen. Der Unterprobe von 25 Gramm sind 225 ml BPW, das auf Raumtemperatur vorgewärmt wurde, hinzuzugeben. Alsdann ist die Untersuchung nach der in der Tabelle genannten Methode (nach Anhang D der Norm ISO 6579 (2002) weiterzuführen:
-  - c) von jedem Positivbefund ist ein Isolat an das Nationale Referenzlabor für Salmonellen zu schicken und nach Kaufmann-White-Schema zu typisieren.
-  - d) Die im Rahmen der amtlichen Kontrollen isolierten Stämme sind zur späteren Phagotypisierung oder Testung auf Empfindlichkeit gegenüber antimikrobiellen Mitteln nach den üblichen Methoden für Kulturensammlungen zu lagern; dabei ist die Unversehrtheit der Stämme für mindestens zwei Jahre zu gewährleisten.
-- 6. Besondere Bestimmungen für die Untersuchungen zum Nachweis von Antibiotika und antimikrobiellen Effekten aus Kotproben bei
-amtlichen Probenahmen
-Von verschiedenen Stellen der Kotprobe insgesamt 2 g Kot entnehmen und mit Peptonwasser 1:5 verdünnen, im Schüttler gut aufmischen, 30 min zum weiteren Lösen stehen lassen, dann nochmals aufschütteln.
-Mit steriler Pinzette 9 mm Filterblättchen in der Kotlösung tränken und auf die Hemmstoffagarplatten laut STAR-Protokoll auflegen.
-Analog dem STAR-Protokoll bebrüten, die Interpretation der Hemmzonen richtet sich nach den Werten für die Niere.
+| Salmonella enteritidis | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) ISO 6579 Annex D, akkreditiertes Labor |
+| Salmonella typhimurium | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) ISO 6579 Annex D, akkreditiertes Labor |
+| Salmonella gallinarum pullorum | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) akkreditiertes Labor |
+| Salmonella arizonae | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) ISO 6579 Annex D, akkreditiertes Labor |
+**6. Besondere Bestimmungen für die Untersuchung von Salmonellen**
+a) Die Proben sind dem Untersuchungslabor innerhalb von 24 Stunden nach der Probenahme zuzustellen. Erfolgt die Zustellung nicht innerhalb 24 Stunden, so sind die Proben kühl zu lagern. Der Transport der Proben kann bei Raumtemperatur erfolgen, sofern übermäßige Hitze (über 25 °C) und Sonneneinstrahlung vermieden werden. Im Labor sind die Proben bis zur Untersuchung, die innerhalb von 48 Stunden nach Eingang und binnen vier Tagen nach der Probenahme durchzuführen ist, kühl zu lagern.
+b) Die Stiefelüberzieher und Staub bzw. Staubtupfer sind getrennt vorzubereiten. Die beiden Paar Stiefeltupfer bzw. die Staubtupfer sind sorgfältig auszupacken, damit das daran anhaftende Fäkalienmaterial bzw. der Staub sich nicht davon löst, und zusammen in mindestens 225 ml gepuffertes Peptonwasser (BPW) einzulegen, das auf Raumtemperatur erwärmt worden ist. Die Stiefelüberzieher bzw. Stauptupfer müssen vollständig in Peptonwasser eingetaucht werden und es muss jedenfalls so viel Flüssigkeit vorhanden sein, dass sich die Salmonellen von der Probe wegbewegen können.
+Um die Probe vollkommen zu sättigen, ist sie zu schwenken; alsdann ist die Untersuchung des mit den Tupfern beimpften Voranreicherungsmediums mittels der in der Tabelle genannten Methode (nach Anhang D der Norm ISO 6579 (2002)) weiterzuführen.
+c) Sonstiges Fäkalienmaterial und Staubproben:
+Die Fäkalienproben sind zusammenzulegen und gründlich durchzumischen. Dieser Mischung ist zum Zwecke des Anlegens von Kulturen eine Unterprobe von 25 Gramm zu entnehmen.
+Der Unterprobe von 25 Gramm sind 225 ml BPW, das auf Raumtemperatur vorgewärmt wurde, hinzuzugeben. Alsdann ist die Untersuchung nach der in der Tabelle genannten Methode (nach Anhang D der Norm ISO 6579 (2002)) weiterzuführen.
+d) Von jedem Positivbefund ist ein Isolat an das Nationale Referenzlabor für Salmonellen zu senden und nach Kaufmann-White-Schema zu typisieren.
+e) Die im Rahmen der amtlichen Kontrollen isolierten Stämme sind zur späteren Phagotypisierung oder Testung auf Empfindlichkeit gegenüber antimikrobiellen Mitteln nach den üblichen Methoden für Kulturensammlungen zu lagern; dabei ist die Unversehrtheit der Stämme für mindestens zwei Jahre zu gewährleisten.
