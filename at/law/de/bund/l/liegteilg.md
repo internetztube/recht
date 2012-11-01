@@ -40,6 +40,11 @@ language_status: "official"
 (3) Eine Anmerkung der Rangordnung hindert die Abschreibung, sofern nicht entweder die Ausfertigung des die Anmerkung bewilligenden Beschlusses oder die beglaubigte Zustimmung dessen vorgelegt wird, für den die Rangordnung angemerkt ist (§ 57a Abs. 3 GBG 1955), oder ein Rechtsanwalt oder Notar als Treuhänder den Antrag stellt (§ 57a Abs. 4 GBG 1955).
 (4) Von der Abschreibung und der Eröffnung der neuen Einlage sind alle Beteiligten zu verständigen.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40138418","since":"2012-11-01","amended_by":"BGBl. I Nr. 30/2012"} -->
+
+§ 3a. Bei einer Abschreibung von einem herrschenden Grundstück hat der Antragsteller anzugeben, ob sich die Grunddienstbarkeit auch auf das Trennstück bezieht. Fehlt diese Angabe, so hat die Eintragung der Grunddienstbarkeit in Bezug auf das Trennstück zu unterbleiben.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40138413","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
