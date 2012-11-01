@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40142278","since":"2012-09-06","amended_by":"BGBl. II Nr. 298/2012"} -->
+<!-- {"label":"Art. 1","id":"NOR40143143","since":"2012-11-01","amended_by":"BGBl. II Nr. 363/2012"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -225,9 +225,9 @@ language_status: "official"
 | Drogenberatung Salzburg |
 | St. Julien-Straße 9a |
 | 5020 Salzburg |
-| Sozialmedizinischer Dienst – Drogenberatung des |
+| Psychosozialer Dienst – Drogenberatung des |
 | Amtes der Salzburger Landesregierung |
-| Fanny-von-Lehnert-Strasse 1 |
+| Fanny-von-Lehnert-Straße 1 |
 | 5020 Salzburg |
 - 6. in der Steiermark:
 | Ambulantes Betreuungsangebot |
@@ -353,7 +353,8 @@ language_status: "official"
 | Ambulantes Betreuungsangebot |
 | Allgemeines Krankenhaus der Stadt Wien - |
 | Universitätsklinik für Psychiatrie |
-| Klinische Abteilung für Allgemeine Psychiatrie Drogenambulanz |
+| Klinische Abteilung für Allgemeine Psychiatrie |
+| Drogenambulanz |
 | Währinger Gürtel 18-20 |
 | 1090 Wien |
 | B.A.S.I.S. – Verein zur Vernetzung psychosozialer Berufsgruppen |
@@ -363,7 +364,7 @@ language_status: "official"
 | Betreuungszentrum Wien |
 | Hermanngasse 12 |
 | 1070 Wien |
-| Kolping Österreich - Drogenberatungsstelle |
+| Kolping Österreich – Drogenberatungsstelle |
 | für Kinder und Jugendliche |
 | Paulanergasse 11 |
 | 1040 Wien |
@@ -373,16 +374,22 @@ language_status: "official"
 | P.A.S.S. – Hilfe bei Suchtproblemen |
 | Lerchenfelder Straße 144-146/3 |
 | 1080 Wien |
-| Sucht – und Drogenkoordination Wien |
-| gemeinnützige GmbH Ambulatorium für Suchtkranke |
-| Modecenterstraße 16/Döblerhofstraße 10A |
-| 1030 Wien |
-| Sucht – und Drogenkoordination Wien |
-| gemeinnützige GmbH Institut für Suchtdiagnostik |
+| Suchthilfe Wien gemeinnützige GmbH |
+| Ambulatorium Suchthilfe Wien |
+| Gumpendorfer Gürtel 8 |
+| 1060 Wien |
+| Suchthilfe Wien gemeinnützige GmbH |
+| jedmayer |
+| Gumpendorfer Gürtel 8 |
+| 1060 Wien |
+| Sucht- und Drogenkoordination Wien |
+| gemeinnützige GmbH |
+| Institut für Suchtdiagnostik |
 | Modecenterstraße 16 |
 | 1030 Wien |
-| Sucht – und Drogenkoordination Wien |
-| gemeinnützige GmbH Spitalsverbindungsdienst Contact |
+| Sucht- und Drogenkoordination Wien |
+| gemeinnützige GmbH |
+| Spitalsverbindungsdienst Contact |
 | Modecenterstraße 16/Döblerhofstraße 10A |
 | 1030 Wien |
 | Verein Dialog |
@@ -401,16 +408,10 @@ language_status: "official"
 | Sucht und Beschäftigung |
 | Gudrunstraße 184/2 |
 | 1100 Wien |
-| Verein Wiener Sozialprojekte |
-| Rotenmühlgasse 26 |
-| 1120 Wien |
 | Stationäres Betreuungsangebot |
-| Allgemeines Krankenhaus der Stadt Wien- |
-| Universitätsklinik für Psychiatrie Klinische Abteilung für Allgemeine Psychiatrie Intensivstation 4C |
-| Währinger Gürtel 18-20 |
-| 1090 Wien |
 | Anton-Proksch-Institut Klinikum |
-| Abteilung V – Drogenabteilung Entzugsstation und Kurzzeittherapie |
+| Abteilung V – Drogenabteilung |
+| Entzugsstation und Kurzzeittherapie |
 | Breitenfurter Straße 517 |
 | 1230 Wien |
 | Drogeninstitut des Sozialmedizinischen Zentrums |
@@ -418,6 +419,6 @@ language_status: "official"
 | Baumgartner Höhe 1 |
 | 1140 Wien |
 | SHH Schweizer Haus Hadersdorf |
-| Evangelisches Haus Hadersdorf - WOBES |
+| Evangelisches Haus Hadersdorf – WOBES |
 | Mauerbachstraße 34 |
 | 1140 Wien |
