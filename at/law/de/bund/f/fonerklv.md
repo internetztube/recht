@@ -13,7 +13,7 @@ language_status: "official"
 # FinanzOnline-Erklärungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40127492","since":"2011-04-01","amended_by":"BGBl. II Nr. 81/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40143232","since":"2012-11-13","amended_by":"BGBl. II Nr. 372/2012"} -->
 
 § 1. (1) Die elektronische Übermittlung der Umsatzsteuervoranmeldung, der Zusammenfassenden Meldung, der Einkommen-, Körperschaft- und Umsatzsteuererklärung, der Stiftungseingangssteuererklärung sowie der Steuererklärung zur Feststellung von Einkünften hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 (2) Die elektronische Übermittlung der in § 44 Abs. 1 und 3 EStG 1988 genannten Unterlagen hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
@@ -28,46 +28,9 @@ language_status: "official"
 - 8. § 5 Privatstiftungsgesetz
 hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden.
 (4) Die elektronische Übermittlung der Anträge auf Erstattung von Vorsteuerbeträgen in einem anderen Mitgliedstaat gemäß § 21 Abs. 11 UStG 1994 hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Entscheidung gemäß § 21 Abs. 11 letzter Satz UStG 1994 über die Weiterleitung des Antrages hat im Verfahren FinanzOnline zu erfolgen. Sollte im Zeitpunkt der Entscheidung die Teilnahme des Empfängers an FinanzOnline nicht gegeben sein, so ist die Entscheidung physisch zuzustellen.
-
-## § 1a
-<!-- {"label":"§ 1a","id":"NOR40127495","since":"2011-01-01"} -->
-
-§ 1a. (1) Die elektronische Übermittlung der Anmeldung und der Abgabenerklärung nach § 7 Abs. 2 und 5 FlugAbgG und der Aufzeichnungen nach § 10 Abs. 3 und § 11 Abs. 4 FlugAbgG haben nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Übermittlung der Meldungen nach Abs. 3 und 4 ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
-(2) Die elektronische Meldung der Luftfahrzeughalter gemäß § 10 Abs. 3 FlugAbgG hat – zusammengefasst nach inländischen Flughäfen – folgende Daten zu enthalten:
-- 1. ICAO-Code und Steuernummer des Luftfahrzeughalters,
-- 2. in Ermangelung des ICAO-Codes die Bezeichnung des Luftfahrzeughalters,
-- 3. Bezeichnung des inländischen Flughafens, von dem der Abflug erfolgt ist,
-- 4. Monat und Jahr, für das die Meldung übermittelt wird,
-- 5. Anzahl der abgeflogenen Passagiere ohne Mitglieder der Flugbesatzung (§ 2 Abs. 6 FlugAbgG) und ohne Passagiere, die das zweite Lebensjahr noch nicht vollendet haben und über keinen eigenen Sitzplatz verfügen (§ 3 Z 1 FlugAbgG), jeweils unter zahlenmäßiger Zuordnung zu den einzelnen Tarifgruppen im Sinn des § 5 Abs. 1 FlugAbgG unter Berücksichtigung des § 5 Abs. 3 FlugAbgG,
-- 6. Abgabenbetrag,
-- 7. Anzahl der steuerbefreiten Abflüge, zugeordnet zu den folgenden Positionen:
-  - a) Passagiere, die das zweite Lebensjahr noch nicht vollendet haben und über keinen eigenen Sitzplatz verfügen,
-  - b) Personen, die als Flugbesatzungsmitglieder eines anderen Fluges an ihren Einsatzort oder von ihrem Einsatzort geflogen werden sowie Governmental Request Passengers,
-  - c) steuerfrei abgeflogene Personen gemäß § 3 Z 3 und 4 FlugAbgG,
-  - d) Transferpassagiere.
-(3) Die elektronische Meldung der Flugplatzhalter gemäß § 11 Abs. 4 FlugAbgG hat – zusammengefasst nach Luftfahrzeughaltern – folgende Daten zu enthalten:
-- 1. ICAO-Code des Luftfahrzeughalters,
-- 2. in Ermangelung des ICAO-Codes die Bezeichnung, Adresse, sowie Postleitzahl und Land des Luftfahrzeughalters,
-- 3. Monat und Jahr, für das die Meldung übermittelt wird,
-- 4. Anzahl der abgeflogenen Passagiere ohne Mitglieder der Flugbesatzung (§ 2 Abs. 6 FlugAbgG) und ohne Passagiere, die das zweite Lebensjahr noch nicht vollendet haben und über keinen eigenen Sitzplatz verfügen (§ 3 Z 1 FlugAbgG),
-- 5. Anzahl der steuerbefreiten Abflüge der folgenden Positionen:
-  - a) Passagiere, die das zweite Lebensjahr noch nicht vollendet haben und über keinen eigenen Sitzplatz verfügen,
-  - b) Personen, die als Flugbesatzungsmitglieder eines anderen Fluges an ihren Einsatzort oder von ihrem Einsatzort geflogen werden sowie Governmental Request Passengers,
-  - c) Transferpassagiere.
-(4) Abweichend davon hat der Flugplatzhalter hinsichtlich jener Luftfahrzeughalter, die ihm keine Daten im Sinne des § 10 Abs. 4 FlugAbgG übermittelt haben, folgende Aufzeichnungen zu übermitteln:
-- 1. ICAO-Code des Luftfahrzeughalters,
-- 2. in Ermangelung des ICAO-Codes die Bezeichnung, Adresse, sowie Postleitzahl und Land des Luftfahrzeughalters,
-- 3. Monat und Jahr, für das die Meldung übermittelt wird,
-- 4. Flugnummer oder Registrierungsnummer des Luftfahrzeuges,
-- 5. Datum und Zeitpunkt des planmäßigen Abfluges,
-- 6. Streckenziel mittels IATA-Code oder ICAOCode des Flugplatzes,
-- 7. Anzahl der abgeflogenen Passagiere ohne Mitglieder der Flugbesatzung (§ 2 Abs. 6 FlugAbgG) und ohne Passagiere, die das zweite Lebensjahr noch nicht vollendet haben und über keinen eigenen Sitzplatz verfügen (§ 3 Z 1 FlugAbgG),
-- 8. Anzahl der steuerbefreiten Abflüge der folgenden Positionen:
-  - a) Passagiere, die das zweite Lebensjahr noch nicht vollendet haben und über keinen eigenen Sitzplatz verfügen,
-  - b) Personen, die als Flugbesatzungsmitglieder eines anderen Fluges an ihren Einsatzort oder von ihrem Einsatzort geflogen werden sowie Governmental Request Passengers,
-  - c) Transferpassagiere,
-- 9. Anzahl der Passagiere je Destination (nächstes Ziel nach Streckenziel) mittels IATA-Code oder mittels ICAOCodes des Flugplatzes.
-(5) Wird durch einen Abflug keine Abgabepflicht ausgelöst, entfällt die Verpflichtung zur Meldung nach Abs. 2 bis 4.
+(5) (Anm.: Tritt mit 1.7.2013 in Kraft.)
+(6) Die elektronische Übermittlung der Anmeldung gemäß § 7 Abs. 2 FlugAbgG und der Abgabenerklärung gemäß § 7 Abs. 4 FlugAbgG und der Aufzeichnungen gemäß § 10 Abs. 3 und § 11 Abs. 4 FlugAbgG haben nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Übermittlung der Meldungen gemäß § 11 Abs. 5 und 6 FlugAbgG ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
+(7) Die im Rahmen einer Abgabenerklärung gemäß § 10 Abs. 1 des Grunderwerbsteuergesetzes 1987 einzureichende Abgabenerklärung nach § 30c EStG 1988 ist elektronisch zu übermitteln. Die elektronische Übermittlung hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40086047","since":"2006-12-28"} -->
@@ -90,7 +53,7 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 (2) Die elektronische Übermittlung der Zusammenfassenden Meldung hat bis zum Ablauf des auf den Kalendermonat (Meldezeitraum) folgenden Kalendermonates zu erfolgen. Bei vierteljährlichem Voranmeldungszeitraum hat diese Übermittlung bis zum Ablauf des auf das Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates zu erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40127494","since":"2011-03-05","amended_by":"BGBl. II Nr. 81/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40143235","since":"2012-11-13","amended_by":"BGBl. II Nr. 372/2012"} -->
 
 § 5. (1) Auf elektronische Übermittlungen ab dem Inkrafttreten dieser Verordnung ist die Verordnung des Bundesministers für Finanzen über die elektronische Übermittlung von Umsatz-, Einkommen- und Körperschaftsteuererklärungen, BGBl. II Nr. 192/2004 in der Fassung BGBl. II Nr. 436/2005, nicht mehr anzuwenden.
 (2) Die elektronische Übermittlung der Unterlagen im Sinn des § 1 Abs. 2 ist erstmals anlässlich der elektronischen Übermittlung der Steuererklärung 2006 zulässig.
@@ -98,3 +61,6 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 (4) § 1 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 113/2009 tritt mit 1. Juni 2009 in Kraft. Datenübertragungen sind jedoch nicht vor dem Vorliegen der technischen und organisatorischen Voraussetzungen zulässig.
 (5) § 1 Abs. 4 und § 3 Abs. 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 288/2009, treten mit 1. Jänner 2010 in Kraft. § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 288/2009 ist erstmals auf Meldezeiträume anzuwenden, die nach dem 31. Dezember 2009 beginnen.
 (6) §§ 1a und 3 Abs. 5, jeweils in der Fassung der Verordnung BGBl. II Nr. 81/2011 treten mit 1. Jänner 2011 in Kraft und § 1 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 81/2011 tritt mit 1. April 2011 in Kraft. Datenübertragungen sind jedoch nicht vor dem Vorliegen der technischen und organisatorischen Voraussetzungen zulässig.
+(7) § 1 Abs. 3 Z 9 tritt mit 1. Februar 2013 in Kraft.
+(8) § 1 Abs. 5 tritt mit 1. Juli 2013 in Kraft.
+(9) Die elektronische Übermittlung von Mitteilungen und Abgabenerklärungen im Sinn des § 1 Abs. 6 und 7 in der Fassung der Verordnung BGBl. II Nr. 372/2012 sind nicht vor dem Vorliegen der jeweiligen technischen und organisatorischen Voraussetzungen zulässig.
