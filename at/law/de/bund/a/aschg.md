@@ -1916,7 +1916,7 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 (7) Wurden Verwaltungsübertretungen nach Abs. 1, 2, 3, 5 und 6 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40139200","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 131","id":"NOR40142984","since":"2012-11-15","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Inkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1995 in Kraft, soweit im 9. Abschnitt nicht anderes bestimmt ist.
@@ -1931,6 +1931,7 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 (8) § 97 Abs. 1 letzter Satz und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2011 tritt mit dem Zeitpunkt in Kraft, den der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung als jenen feststellt, ab dem die zur Verfügung stehenden technischen Mittel zur Erfassung der in § 97 Abs. 1, 6 und 7 vorgesehenen Meldungen geeignet sind. Er darf diesen Zeitpunkt frühestens mit 1. Jänner 2012 festsetzen.
 (9) § 2 Abs. 3, § 32 Abs. 2, § 39 Abs. 3, § 63 Abs. 1, § 72 Abs. 2, § 78a Abs. 6, 7 und 8, § 89 Abs. 1, § 96a samt Überschrift, § 99 Abs. 2, § 101 Abs. 4, § 113 Abs. 6, § 127a samt Überschrift und § 132 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Juli 2012 in Kraft. Gleichzeitig treten § 89 Abs. 3, § 91 Abs. 2 Z 1 sowie § 99 Abs. 1 und Abs. 3 Z 6 außer Kraft. Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, können bereits vor diesem Zeitpunkt erlassen werden, treten jedoch frühestens mit diesem Zeitpunkt in Kraft.
 (10) § 63 Abs. 3 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(11) § 9 Abs. 3, 4 und 5 in der Fassung des BGBl. I Nr. 98/2012 tritt mit 1. Jänner 2013 in Kraft.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40137991","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->

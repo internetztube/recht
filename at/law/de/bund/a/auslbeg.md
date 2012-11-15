@@ -734,7 +734,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40127911","since":"2011-04-29","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"§ 34","id":"NOR40142982","since":"2012-11-15","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -777,6 +777,7 @@ beschäftigt.
 (38) Die §§ 1 Abs. 2 lit. l und m, 2 Abs. 3 lit. a, 3 Abs. 1, 2, 6 und 8, 4, 4b Abs. 1, 9 Abs. 2 lit. a, 11 Abs. 1, 2, 5 und 6, 15 Abs. 6, 17, 20 Abs. 2, 22 Abs. 1, 26 Abs. 4 bis 6, 27a Abs. 3, 28 Abs. 1 Z 1 lit. a und d und Abs. 6, 28b Abs. 3, 5 und 6, 28c samt Überschrift, 29 Abs. 1, 29a samt Überschrift, 30b samt Überschrift und 35 sowie der Abschnitt IIa samt Überschrift und den Anlagen A, B und C in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 treten mit 1. Juli 2011 in Kraft. Die §§ 5 samt Überschrift, 32 Abs. 10 und 32a sowie der Abschnitt IIb in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 treten mit 1. Mai 2011 in Kraft. Die §§ 1 Abs. 5, 2 Abs. 5, 8 Abs. 2 und 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 30. Juni 2011 außer Kraft.
 (39) Verordnungen gemäß § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 dürfen nicht vor dem 1. Jänner 2012 erlassen werden und nicht vor dem 1. Mai 2012 in Kraft treten. Unbeschadet des § 13 Abs. 1 dürfen mit der erstmalig erlassenen Verordnung Mangelberufe auch für das Kalenderjahr 2012 festgelegt werden.
 (40) Die Registrierung von befristet beschäftigten Ausländern gemäß § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 ist bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag zulässig.
+(41) Die §§ 2 Abs. 2 lit. e und Abs. 3 lit. c und 4 Abs. 3 Z 10 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 treten mit 1. Jänner 2013 in Kraft.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 

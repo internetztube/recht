@@ -2835,7 +2835,7 @@ zu erfolgen hat.
 § 263. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40124820","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 264","id":"NOR40143022","since":"2012-11-15","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2878,6 +2878,7 @@ zu erfolgen hat.
 (24) Die Verlängerung der Frist für die Anfechtung von Kündigungen gemäß § 105 Abs. 4 und § 107 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2010 gilt für Kündigungen, die nach dem 31. Dezember 2010 zugehen.
 (25) § 133 Abs. 1, Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2010 treten mit 1. Jänner 2011 in Kraft.
 (26) § 22 Abs. 2 tritt mit 1. Juli 2011 außer Kraft.
+(27) § 99 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 tritt mit 1. Jänner 2013 in Kraft.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen
 
