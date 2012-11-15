@@ -431,7 +431,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40134651","since":"2011-12-31","amended_by":"BGBl. I Nr. 152/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40142990","since":"2012-11-15","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -462,6 +462,7 @@ begründet ist.
 - 24. § 7b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2009 tritt mit 1. Jänner 2010 in Kraft.
 - 25. § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt mit 1. Juli 2010 in Kraft und ist bei Sanierungs- und Konkursverfahren anzuwenden, die nach dem 30. Juni 2010 eröffnet oder wieder aufgenommen werden.
 - 26. § 7a Abs. 3, § 7b Abs. 3, Abs. 4 Z 8, Abs. 5, Abs. 9 und 10 sowie die §§ 7d bis 7m samt Überschriften und § 18a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 treten mit 1. Mai 2011 in Kraft. Die §§ 7d bis 7m sind auf Sachverhalte anzuwenden, die sich nach dem 30. April 2011 ereignen.
+- 27. § 2 Abs. 2 Z 13 und Abs. 8, die Überschrift zu § 7a, § 7a Abs. 1, die Überschrift zu § 7b, § 7b Abs. 1 und Abs. 9, § 7j Abs. 1 und § 19 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 treten mit 1. Jänner 2013 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 1a. hinsichtlich des § 7b Abs. 3 und Abs. 6 der Bundesminister für Finanzen;
