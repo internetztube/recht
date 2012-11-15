@@ -323,6 +323,11 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (2) Die Einmalzahlung ist mit den Leistungen bis Februar 2010 auszuzahlen.
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze.
 
+## Art. 2 § 15i
+<!-- {"label":"Art. 2 § 15i","id":"NOR40143262","since":"2012-11-15","amended_by":"BGBl. I Nr. 96/2012"} -->
+
+§ 15i. § 113h des Kriegsopferversorgungsgesetzes 1957 ist sinngemäß anzuwenden.
+
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR40130102","since":"2011-07-30","amended_by":"BGBl. I Nr. 58/2011"} -->
 
