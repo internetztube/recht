@@ -531,6 +531,11 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (2) Die Einmalzahlung ist mit den Versorgungsansprüchen bis Februar 2010 auszuzahlen.
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
+## § 17j
+<!-- {"label":"§ 17j","id":"NOR40143308","since":"2012-11-15","amended_by":"BGBl. I Nr. 96/2012"} -->
+
+§ 17j. § 113h des Kriegsopferversorgungsgesetzes 1957 ist sinngemäß anzuwenden.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40136932","since":"2012-04-01"} -->
 
