@@ -138,6 +138,11 @@ zu leisten.
 (2) Die Einmalzahlung ist mit den Versorgungsansprüchen bis Februar 2010 auszuzahlen.
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
+## § 8h
+<!-- {"label":"§ 8h","id":"NOR40143263","since":"2012-11-15","amended_by":"BGBl. I Nr. 96/2012"} -->
+
+§ 8h. § 113h des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152/1957, ist sinngemäß anzuwenden.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40094033","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
 
