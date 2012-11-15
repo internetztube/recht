@@ -739,7 +739,7 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40138009","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 40","id":"NOR40142973","since":"2012-11-15","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -774,6 +774,7 @@ zu übermitteln.
 (17) § 31a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2011 tritt mit dem Zeitpunkt in Kraft, den der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung als jenen feststellt, ab dem die zur Verfügung stehenden technischen Mittel (Baustellendatenbank) zur Erfassung der in § 31a vorgesehenen Meldungen geeignet sind. Er darf diesen Zeitpunkt frühestens mit 1. Jänner 2012 festsetzen.
 (18) Für die bis September 2012 laufende Funktionsperiode hat der Ausschuss die stellvertretenden Vorsitzenden (Obmänner) aus dem Kreis der Vorstandmitglieder zu wählen.
 (19) § 31a Abs. 1 letzter Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit dem Zeitpunkt in Kraft, den der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung als jenen feststellt, ab dem die zur Verfügung stehenden technischen Mittel (Baustellendatenbank) zur Erfassung der in § 31a vorgesehenen Meldungen geeignet sind. Er darf diesen Zeitpunkt frühestens mit 1. Jänner 2012 festsetzen. Liegt dieser Zeitpunkt vor dem 1. Juli 2012, tritt § 31a Abs. 1 letzter Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, mit 1. Juli 2012 in Kraft. Liegt dieser Zeitpunkt nach dem 1. Juli 2012, tritt § 31a Abs. 1 letzter Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, mit dem vom Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung festgestellten Zeitpunkt in Kraft.
+(20) § 18a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 tritt mit 1. Jänner 2013 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
