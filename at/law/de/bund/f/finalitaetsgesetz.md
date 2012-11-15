@@ -136,7 +136,7 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 § 16. Im Fall der Eröffnung eines Insolvenzverfahrens über das Vermögen eines Teilnehmers eines Systems werden die Rechte und Pflichten, die sich aus der Teilnahme des betreffenden Teilnehmers an diesem System oder in Verbindung damit ergeben, durch das für das System maßgebliche Recht bestimmt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40122557","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40143038","since":"2012-11-15","amended_by":"BGBl. I Nr. 97/2012"} -->
 
 **Sicherheiten**
 § 17. Die Rechte von Systembetreibern oder von Inhabern von Sicherheiten, die ihnen im Rahmen eines Systems oder eines interoperablen Systems geleistet wurden, sowie die Rechte der Zentralbanken der Vertragsstaaten des EWR-Abkommens oder der Europäischen Zentralbank an Sicherheiten, die ihnen geleistet wurden, werden durch ein Insolvenzverfahren gegen
@@ -145,7 +145,7 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 - 3. eine Vertragspartei der Zentralbanken der Vertragsstaaten des EWR-Abkommens oder der Europäischen Zentralbank, oder
 - 4. einen die Sicherheit leistenden Dritten
 nicht berührt.
-Sicherheiten dieser Art können zur Befriedigung der besicherten Forderungen verwertet werden. Die zivilrechtlichen Ansprüche einschließlich der Anfechtung nach der Insolvenzordnung hinsichtlich Rechtshandlungen, die außerhalb der Systemabwicklung gesetzt werden, bleiben unberührt.
+Sicherheiten dieser Art können zur Befriedigung der besicherten Forderungen verwertet werden. Hat ein Systembetreiber einem anderen Systembetreiber im Rahmen eines interoperablen Systems eine Sicherheit geleistet, werden die Rechte des die Sicherheit leistenden Systembetreibers an dieser Sicherheit von Insolvenzverfahren gegen den die Sicherheit empfangenden Systembetreiber nicht berührt. Die zivilrechtlichen Ansprüche einschließlich der Anfechtung nach der Insolvenzordnung hinsichtlich Rechtshandlungen, die außerhalb der Systemabwicklung gesetzt werden, bleiben unberührt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40122558","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
