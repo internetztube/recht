@@ -137,15 +137,14 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - d) Arbeitsmarktservice Feldkirch in Feldkirch für den Verwaltungsbezirk Feldkirch
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40142273","since":"2012-10-29","amended_by":"BGBl. II Nr. 291/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40142276","since":"2012-11-26","amended_by":"BGBl. II Nr. 291/2012"} -->
 
 § 4. (1) Im Bereich der Landesgeschäftsstelle Wien sind die regionalen Organisationen auch nach fachlichen Gesichtspunkten eingerichtet (§ 19 Abs. 1 letzter Satz AMSG).
 (2) Nach Bezirken und Wirtschaftsklassen sind eingerichtet:
-- 1. Arbeitsmarktservice Wien Esteplatz, für die Bezirke 1/3/11 mit dem Fachzentrum
-Bank/Versicherung/EDV/Recht/Beratung/Immobilien/Kultur;
-- 2. Arbeitsmarktservice Wien Dresdner Straße, für die Bezirke 2/20 mit dem Fachzentrum Metall/Chemie/Energie/Wasser;
-- 3. Arbeitsmarktservice Wien Redergasse, für die Bezirke 4/5/6/7/8 mit dem Fachzentrum Einzelhandel;
+- 1. Arbeitsmarktservice Wien Esteplatz, für die Bezirke 1/3/4 mit dem Fachzentrum Bank/Versicherung/EDV/Immobilien; 2. Arbeitsmarktservice Wien Dresdner Straße, für die Bezirke 2/20 mit dem Fachzentrum Metall/Chemie/Energie/Wasser;
+- 3. Arbeitsmarktservice Wien Redergasse, für die Bezirke 5/6/7/8 mit dem Fachzentrum Einzelhandel;
 - 4. Arbeitsmarktservice Wien Währinger Gürtel, für die Bezirke 9/19 mit dem Fachzentrum Gesundheit/Sozialwesen; 5. Arbeitsmarktservice Wien Laxenburger Straße, für den 10. Bezirk mit dem Fachzentrum Verkehr/Agrar/Nahrung/Textil/Sachgüter;
+- 5a. Arbeitsmarktservice Wien Hauffgasse für den 11. Bezirk mit den Fachzentrum Recht/Beratung/Kultur;
 - 6. Arbeitsmarktservice Wien Schönbrunner Straße, für die Bezirke 12/23 mit dem Fachzentrum Personalbereitstellung/Berufliche Rehabilitation
 - 7. Arbeitsmarktservice Wien Hietzinger Kai, für die Bezirke 13/14 mit dem Fachzentrum Fremdenverkehr;
 - 7a. Arbeitsmarktservice Wien Johnstraße, für den 15. Bezirk mit dem Fachzentrum Erziehung/Unterricht/öffentliche Verwaltung; 8. Arbeitsmarktservice Wien Huttengasse, für die Bezirke 16/17/18 mit dem Fachzentrum Bauwesen;
