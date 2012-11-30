@@ -61,13 +61,14 @@ language_status: "official"
 Die Fernunterrichtsphase pro Lehrgang darf in den allgemein bildenden Fächern nicht mehr als 30 vH, im Fachbereich nicht mehr als 50 vH des tatsächlichen Stundenausmaßes betragen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40115529","since":"2010-02-02"} -->
+<!-- {"label":"§ 6","id":"NOR40143920","since":"2012-11-30","amended_by":"BGBl. II Nr. 391/2012"} -->
 
 **Inkrafttreten**
-§ 6. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet auf Lehrgänge Anwendung, die nach dem 1. Jänner 2010 gemäß § 8 des Bundesgesetzes über die Berufsreifeprüfung anerkannt werden.
+§ 6. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet auf Lehrgänge Anwendung, die nach dem 1. Jänner 2010 gemäß § 8 des Bundesgesetzes über die Berufsreifeprüfung anerkannt werden.
+(2) Die Anlagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 391/2012 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40115530","since":"2010-02-02"} -->
+<!-- {"label":"Anl. 1","id":"NOR40143948","since":"2012-11-30","amended_by":"BGBl. II Nr. 391/2012"} -->
 
 **Anlage 1**
 **Kompetenzbasiertes Curriculum Deutsch**
@@ -130,7 +131,7 @@ Die Prüfungswerberinnen und Prüfungswerber sollen folgende Kompetenzen entwick
 | 14.5. Mit der Zeichensetzung sicher umgehen (prozessorientiertes Schreiben) |
 | 15. Über einen umfassenden Wortschatz einschließlich der relevanten Fachsprachen verfügen | 15.1. Begriffe definieren und erläutern (Wortschatzgebrauch, Wortfamilien; zB Erläuterungen von fünf Fachbegriffen aus dem beruflichen Umfeld) |
 | 15.2. Begriffe text- und situationsangemessen anwenden (Synonyme, Fachtermini, Fremdwörter) |
-| 15.3. Wörterbücher und andere Hilfsmittel verwenden (Etymologie, Bedeutung, Synoyme) |
+| 15.3. Wörterbücher und andere Hilfsmittel verwenden (Etymologie, Bedeutung, Synonyme) |
 | 16. Mit Fehlern konstruktiv umgehen | 16.1. Häufige Fehlerquellen erkennen (falsche Verwendung des Superlativs, Fallfehler) |
 | 16.2. Strategien zur Fehlervermeidung beherrschen (kritische Textarbeit, Wörterbucheinsatz, Rechtschreibsoftware) |
 | 17. Bedeutung innerer und äußerer Mehrsprachigkeit erfassen | 17.1. Varietäten des Deutschen einordnen (Akzente, Dialekte, regionale Umgangssprache) |
@@ -141,7 +142,7 @@ Die Prüfungswerberinnen und Prüfungswerber sollen folgende Kompetenzen entwick
 | 19. Über den Informations-, Bildungs- und Unterhaltungswert von Medien, Kunst- und Literaturbetrieb als Mittel der öffentlichen Meinungsbildung reflektieren (öffentlich-rechtliche Medien, Meinungsbildung, Medienkonzentration) |
 | 20. Darstellungs- und Vermittlungsmöglichkeiten unterschiedlicher Medien bewerten (Möglichkeiten und Grenzen unterschiedlicher Medien wie Printmedien, Radio, Fernsehen, Film, Internet analysieren) |
 | 21. Zu Problemen aus dem Spannungsfeld von Individuum, Gesellschaft, Politik und Wirtschaft Stellung nehmen (Zeitgeschichte, aktuelle politische Ereignisse, kulturelle Ausdrucksformen) |
-| 22. Über Aspekte der Berufs- und Arbeitswelt reflektieren (Arbeitwelt, Arbeitsmarkt, Auswirkungen der Globalisierung) |
+| 22. Über Aspekte der Berufs- und Arbeitswelt reflektieren (Arbeitswelt, Arbeitsmarkt, Auswirkungen der Globalisierung) |
 | 23. Populärkulturelle Phänomene wahrnehmen, kommentieren und bewerten (Fernsehserien, populäre Musik, Ausdrucksformen gesellschaftlicher Gruppierungen, Computerspiele) |
 7. Didaktische Richtlinien für unterschiedliche Zielgruppen
 Die Zielgruppen der Berufsreifeprüfung sind einerseits jugendliche (noch nicht volljährige) und andererseits erwachsene Bildungswerberinnen und Bildungswerber mit einer vollständigen oder abgebrochenen schulischen oder beruflichen Ausbildung (zB einer berufsbildenden mittleren Schule oder einer Berufsschule). Zur Erreichung des fachlichen Bildungszieles ist an ein Mindestmaß an Vorkenntnissen der Bildungswerberinnen und Bildungswerber bei den Sprachnormen und beim Wortschatz anzuknüpfen.
@@ -269,12 +270,12 @@ Während die Jugendlichen naturgemäß näher am Schulprozess sind, weisen die E
 4.2. Bei erwachsenen Bildungswerberinnen und Bildungswerbern sollen spiralcurriculare Prozesse im Vordergrund stehen: In einem ersten Schritt wird Anschaulichkeit und Praxisbezogenheit betont, dann werden entsprechende Schritte zur Abstraktion gewählt, die auf der Basis von inzwischen angelernter Lösungskompetenz besser verstanden werden können.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40115533","since":"2010-02-02"} -->
+<!-- {"label":"Anl. 4","id":"NOR40143949","since":"2012-11-30","amended_by":"BGBl. II Nr. 391/2012"} -->
 
 **Anlage 4**
-**IV. Kompetenzbasiertes Curriculum zum Fachbereich**
-Das Prüfungsgebiet „Fachbereich“ hat gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung ein Thema aus dem Berufsfeld der Prüfungskandidatin bzw. des Prüfungskandidaten auf höherem Niveau zu beinhalten (dh. das Niveau liegt bezüglich des Umfang und der Abstraktion deutlich über dem Niveau der Lehrabschlussprüfung Lehrberufen oder Abschlussprüfungen von bis zu dreijährigen berufsbildenden mittleren Schulen).
-Die Prüfungswerberinnen und Prüfungswerber sollen mit den folgenden Bereichen der Handlungs- und Inhaltsbereichen des Prüfungsgebietes „Fachbereich“ vertraut sein:
+**Kompetenzbasiertes Curriculum zum Fachbereich**
+Das Prüfungsgebiet „Fachbereich“ hat gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung ein Thema aus dem Berufsfeld der Prüfungskandidatin bzw. des Prüfungskandidaten auf höherem Niveau zu beinhalten (dh. das Niveau liegt bezüglich des Umfanges und der Abstraktion deutlich über dem Niveau der Lehrabschlussprüfung von Lehrberufen oder Abschlussprüfungen von bis zu dreijährigen berufsbildenden mittleren Schulen).
+Die Prüfungswerberinnen und Prüfungswerber sollen mit den folgenden Bereichen der Handlungs- und Inhaltsbereiche des Prüfungsgebietes „Fachbereich“ vertraut sein:
 1. Handlungsbereich:
 - A. Wiedergeben von berufsfeldrelevanten Fakten und Daten
 - B. Verstehen von berufsfeldrelevanten Sachverhalten
@@ -354,7 +355,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
     - 3.8.4. Werkzeuge und Verfahren der Metallbearbeitung, Schweißen
     - 3.8.5. Automation und Prozessdatenerfassung
     - 3.8.6. Entsorgung, Recycling, Wiederverwertung, Kreislaufwirtschaft
-- - Das Fachgebiet kann, ohne die obige Systematik zu ändern, auf „Kunststoffe“ oder „Metalle(inkl. Schweißtechnik)“ eingeschränkt werden.
+- - Das Fachgebiet kann, ohne die obige Systematik zu ändern, auf „Kunststoffe“ oder „Metalle (inkl. Schweißtechnik)“ eingeschränkt werden.
 - - Qualifikation der Prüfenden: Lehrkräfte mit facheinschlägigem Universitäts- oder Fachhochschulstudium sowie einschlägiger Praxis in der Wirtschaft
 - 3.9. Textiltechnik
     - 3.9.1. Eigenschaften und Einsatzbereiche von Textilien
@@ -366,11 +367,11 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
 - - Qualifikation der Prüfenden: Lehrkräfte mit facheinschlägigem Universitäts- oder Fachhochschulstudium sowie einschlägiger Praxis in der Wirtschaft
 - 3.10. Betriebswirtschaft und Rechnungswesen
     - 3.10.1. Betriebs- und Volkswirtschaft, Wirtschaftssysteme, Wirtschaftspolitik, öffentliche Wirtschaft - Privatwirtschaft
-    - 3.10.2. Kaufvertrag, Rechtliche Grundlagen.
+    - 3.10.2. Kaufvertrag, Rechtliche Grundlagen
     - 3.10.3. Betriebliche Leistungserstellung, Material- und Warenwirtschaft, betriebliche Leistungsverwertung (Absatz) – Marketing, internationale Geschäftstätigkeit
     - 3.10.4. Management und Managementfunktionen, Projekt- und Qualitätsmanagement
     - 3.10.5. Personalmanagement, Mitarbeiterin bzw. Mitarbeiter im Betrieb, Personalverrechnung
-    - 3.10.6. Rechnungswesen – Buchführung, Bilanz, Steuerlehre, Kostenrechnung.
+    - 3.10.6. Rechnungswesen – Buchführung, Bilanz, Steuerlehre, Kostenrechnung
     - 3.10.7. Finanzierung und Investition, Controlling
     - 3.10.8. Unternehmensgründung – Entrepreneurship
 - - Qualifikation der Prüfenden: Lehramt für „Wirtschaftspädagogik“, betriebswirtschaftliches Studium und Berufspraxis
@@ -383,7 +384,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
     - 3.11.6. Unternehmensführung und Organisation
     - 3.11.7. Rechnungswesen – Buchführung, Bilanz, Steuerlehre, Kostenrechnung
     - 3.11.8. Finanzierung und Investition, Controlling
-    - 3.11.9. Personalmanagement, Personalverrechnung, Persönlichkeitsbildung.
+    - 3.11.9. Personalmanagement, Personalverrechnung, Persönlichkeitsbildung
     - 3.11.10. Projekt- und Qualitätsmanagement
 - - Qualifikation der Prüfenden: Lehramt für „Wirtschaftspädagogik“, betriebswirtschaftliches Studium und Berufspraxis
 - 3.12. Wirtschaftsinformatik
@@ -401,7 +402,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
     - 3.13.4. Touristikveranstaltungen, Tagungen, Seminare, Ausstellungen, Messen
     - 3.13.5. Tourismusmanagement – rechtlich, organisatorisch, finanziell
     - 3.13.6. Touristik und Umwelt, Qualitätsmanagement
-- - Qualifikation der Prüfenden: Lehramt für fachtheoretische Unterrichtsgegenstände im Bereich „Tourismus“ oder Lehramt „Wirtschaftspädagogik“ oder betriebwirtschaftliches Studium, beide mit einschlägiger Berufpraxis
+- - Qualifikation der Prüfenden: Lehramt für fachtheoretische Unterrichtsgegenstände im Bereich „Tourismus“ oder Lehramt „Wirtschaftspädagogik“ oder betriebswirtschaftliches Studium, jeweils mit einschlägiger Berufspraxis
 - 3.14. Kulturtouristik
     - 3.14.1. Aufgaben, Gliederung und Methoden der Kulturtouristik
     - 3.14.2. Bereiche der Kulturtouristik
@@ -425,7 +426,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
     - 3.16.4. Ansatzpolitik in der Modebranche
     - 3.16.5. Planung und Gestaltung der Public Relation, Modepräsentation
     - 3.16.6. Kreativitäts- und Kommunikationstechniken
-- - Qualifikation der Prüfenden: Lehramt für „Wirtschaftspädagogik“ und entsprechende Berufspraxis oder Lehramt für fachpraktische Unterrichtsgegenstände in „Mode und Bekleidungstechnik“.
+- - Qualifikation der Prüfenden: Lehramt für „Wirtschaftspädagogik“ und entsprechende Berufspraxis oder Lehramt für fachpraktische Unterrichtsgegenstände in „Mode und Bekleidungstechnik“
 - 3.17. Kunst und Design
     - 3.17.1. Vergleichende Stilkunde, Mediengeschichte
     - 3.17.2. Theorie der Gestaltung, Ästhetik
@@ -433,7 +434,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
     - 3.17.4. Bildbearbeitung, Typographie, New Media Bearbeitung
     - 3.17.5. Projektmanagement und Arbeitstechniken
     - 3.17.6. Wahrnehmung von Form, Farbe und Raum, Illusion, Abstraktion, Imagination
-- - Qualifikation der Prüfenden: Lehramt für „Bildnerische Erziehung“ oder verwandte einschlägige Ausbildungen.
+- - Qualifikation der Prüfenden: Lehramt für „Bildnerische Erziehung“ oder verwandte einschlägige Ausbildungen
 - 3.18. Land- und Forstwirtschaft
     - 3.18.1. Bodenbildung, Bodeneigenschaften, Bodenbewertung
     - 3.18.2. Pflanzen- und Gartenbau
@@ -459,14 +460,34 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
     - 3.20.5. Produktinnovationen bei festen Lebensmitteln und Getränken
     - 3.20.6. Schadstoffe in Lebensmitteln, Ernährungsverhalten
 - - Qualifikation der Prüfenden: Facheinschlägiges Universitäts-, Fachhochschul-, Hochschul- oder Akademienstudium
-- 3.21. „Politische Bildung und Recht“
-    - 3.21.1. Aktive Staatsbürgerschaft. Menschenrechte und gesellschaftliche Werte.
+- 3.21. Politische Bildung und Recht
+    - 3.21.1. Aktive Staatsbürgerschaft. Menschenrechte und gesellschaftliche Werte
     - 3.21.2. Europäische und österreichische Rechtsordnung, Staatliche Strukturen, Internationale Organisationen
     - 3.21.3. Rechtsanwendung im Alltag unter besonderer Berücksichtigung des Einsatzbereiches
     - 3.21.4. Rechtsdurchsetzung, Verfahren, Rechtsinformatik
     - 3.21.5. Unternehmer und Arbeitnehmer in Recht und Wirtschaft
     - 3.21.6. Zivilgesellschaft und Staat, gemeinwirtschaftliche Ansätze, politische Partizipation
 - - Qualifikation der Prüfenden: Lehrbefähigung für „Politische Bildung und Recht“ an berufsbildenden höheren Schulen oder rechtswissenschaftliches Studium
+- 3.22. Sportmanagement
+    - 3.22.1. Organisation des Sports
+    - 3.22.2. Rechtskunde
+    - 3.22.3. Marketing
+    - 3.22.4. Finanzwesen
+    - 3.22.5. Sportbiologie
+    - 3.22.6. Soziale und wirtschaftliche Bedeutung des Sports
+- - Qualifikation der Prüfenden: Lehrkräfte mit facheinschlägigem Universitäts- oder Fachhochschulstudium sowie einschlägiger Praxis im Bereich „Sportmanagement“
+- 3.23. Installations- und Gebäudetechnik
+    - 3.23.1. Thermodynamik und Strömungslehre in der Haustechnik
+    - 3.23.2. Gas- und Sanitärtechnik
+    - 3.23.3. Heizungstechnik
+    - 3.23.4. Lüftungs- und Klimatechnik
+    - 3.23.5. ein Wahlfach aus
+      - - Sanitärtechnik,
+      - - Ökoenergietechnik,
+      - - Steuer- und Regeltechnik,
+      - - Haustechnikplanung
+    - 3.23.6. Alternative Energieformen in der Haustechnik
+- - Qualifikation der Prüfenden: Lehrkräfte mit facheinschlägigem Universitäts- oder Fachhochschulstudium sowie einschlägiger Praxis in der Wirtschaft
 4. Didaktische Richtlinien für unterschiedliche Zielgruppen
 Die Zielgruppen der Berufsreifeprüfung sind einerseits jugendliche (noch nicht volljährige) und andererseits erwachsene Bildungswerberinnen und Bildungswerber mit einer vollständigen oder abgebrochenen schulischen oder beruflichen Ausbildung (zB einer berufsbildenden mittleren Schule oder einer Berufsschule).
 Unterschiedliche Kompetenzen zwischen jugendlichen und erwachsenen Bildungswerberinnen und Bildungswerbern sind im Fachbereich in verstärktem Ausmaß gegeben, da die Dauer der beruflichen Erfahrung eine große Rolle spielt. Auf der anderen Seite ist eine umfassende Einführung junger Bildungswerberinnen und Bildungswerber in das Berufsfeld durch die duale oder fachschulische Ausbildung dazu geeignet, die aktuellen Anforderungen darzustellen. Daher ist auf die unterschiedlichen Bedürfnisse der Zielgruppen in der Vorbereitung einzugehen.
