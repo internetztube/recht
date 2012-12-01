@@ -822,11 +822,11 @@ keinen Anspruch auf Bezüge hat, entfällt die Verpflichtung zur Leistung des Pe
 weiter anzuwenden. Dies gilt auch für Verweise auf die in Z 1 und 2 angeführten Bestimmungen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40114978","since":"2009-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 22a","id":"NOR40145389","since":"2012-12-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Pensionskassenvorsorge**
 § 22a. (1) Der Bund hat allen nach dem 31. Dezember 1954 geborenen Beamten eine betriebliche Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes (BPG), BGBl. Nr. 282/1990, und des § 3 Abs. 1 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, zu erteilen. Zu diesem Zweck kann der Bund einen Kollektivvertrag nach Abs. 2 in Verbindung mit § 3 BPG mit dem Österreichischen Gewerkschaftsbund – Gewerkschaft Öffentlicher Dienst sowie einen Pensionskassenvertrag nach § 15 PKG abschließen. Das BPG ist unbeschadet dessen § 1 Abs. 1 auf die im ersten Satz angeführten Beamten anzuwenden.
-(2) Soweit dies zur Regelung der Pensionskassenvorsorge der Beamten erforderlich ist, ist abweichend von § 1 Abs. 2 Z 3 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, und von § 3 Abs. 1a Z 1 BPG ein Kollektivvertrag abzuschließen. Der Kollektivvertrag hat insbesondere Regelungen über das Beitrags- und Leistungsrecht entsprechend dem BPG und PKG zu enthalten. Im Übrigen finden auf diesen Kollektivvertrag die Bestimmungen des 1. Hauptstückes des I. Teiles des ArbVG Anwendung. Der Bund hat den Kollektivvertrag und dessen Änderungen im Amtsblatt zur Wiener Zeitung kundzumachen.
+(2) Soweit dies zur Regelung der Pensionskassenvorsorge der Beamten erforderlich ist, ist abweichend von § 1 Abs. 2 Z 3 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, und von § 3 Abs. 1a Z 1 BPG ein Kollektivvertrag abzuschließen. Der Kollektivvertrag hat insbesondere Regelungen über das Beitrags- und Leistungsrecht entsprechend dem BPG und PKG zu enthalten. Im Übrigen finden auf diesen Kollektivvertrag die Bestimmungen des 1. Hauptstückes des I. Teiles des ArbVG Anwendung. Der Bund hat den Kollektivvertrag und dessen Änderungen auf geeignete Art kundzumachen.
 (3) Der Bund wird beim Abschluss des Kollektivvertrages und des Pensionskassenvertrages durch den Bundeskanzler vertreten.
 (4) Die Abs. 1 bis 3 sind auf Landeslehrer nach dem LDG 1984 und dem LLDG 1985 mit den Maßgaben anzuwenden, dass
 - 1. vom jeweiligen Land auch eine überbetriebliche Pensionskassenzusage erteilt werden kann,
