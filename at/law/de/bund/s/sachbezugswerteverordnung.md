@@ -88,11 +88,14 @@ und
 (3) Parkraumbewirtschaftung im Sinne des Abs. 1 liegt vor, wenn das Abstellen von Kraftfahrzeugen auf öffentlichen Verkehrsflächen für einen bestimmten Zeitraum gebührenpflichtig ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40048165","since":"2003-12-24","amended_by":"BGBl. II Nr. 582/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40143881","since":"2012-12-01","amended_by":"BGBl. II Nr. 396/2012"} -->
 
-**Zinsenersparnisse bei zinsverbilligten oder unverzinslichen Arbeitgeberdarlehen (Gehaltsvorschüssen)**
-§ 5. (1) Die Zinsenersparnis bei unverzinslichen Gehaltsvorschüssen und Arbeitgeberdarlehen ist mit 3,5% anzusetzen.
-(2) Die Höhe der Raten und die Rückzahlungsdauer haben keinen Einfluss auf das Ausmaß des Sachbezuges. Die Zinsenersparnis ist mit 3,5% des aushaftenden Kapitals (abzüglich allfälliger vom Arbeitgeber verrechneter Zinsen) zu berechnen. Die Zinsenersparnis ist ein sonstiger Bezug im Sinne des § 67 Abs. 1 und 2 des Einkommensteuergesetzes 1988. Für Zinsenersparnisse aus Gehaltsvorschüssen und Arbeitgeberdarlehen bis zu insgesamt 7 300 Euro ist kein Sachbezug anzusetzen. Übersteigen Gehaltsvorschüsse und Arbeitgeberdarlehen den Betrag von 7 300 Euro, ist ein Sachbezug nur vom übersteigenden Betrag zu ermitteln.
+**Zinsenersparnisse bei unverzinslichen oder zinsverbilligten Gehaltsvorschüssen und Arbeitgeberdarlehen**
+§ 5. (1) Die Zinsenersparnis bei unverzinslichen Gehaltsvorschüssen und Arbeitgeberdarlehen ist im Kalenderjahr mit dem gemäß Abs. 2 ermittelten Prozentsatz anzusetzen. Bei zinsverbilligten Gehaltsvorschüssen und Arbeitgeberdarlehen ist die Differenz zwischen dem tatsächlichen Zinssatz und dem gemäß Abs. 2 ermittelten Prozentsatz anzusetzen. Der Prozentsatz ist vom Bundesminister für Finanzen spätestens zum 30. November jeden Jahres für das Folgejahr festzusetzen und im Rechts- und Fachinformationssystem des Finanzressorts (http://findok.bmf.gv.at/findok) zu veröffentlichen.
+(2) Dieser Prozentsatz wird in dem diesem Kalenderjahr vorangehenden Berechnungsjahr wie folgt ermittelt:
+- 1. Auf Grund der vom Europäischen Bankenverband veröffentlichten Monatsdurchschnittstabelle des Euribor für zwölf Monate ist für den Zeitraum vom 1. Oktober des Vorjahres bis zum 30. September des laufenden Jahres ein Durchschnittswert zu ermitteln, der um 0,75 Prozentpunkte erhöht wird.
+- 2. Der sich nach Z 1 ergebende Prozentsatz ist auf halbe Prozentpunkte kaufmännisch zu runden.
+(3) Die Höhe der Raten und die Rückzahlungsdauer haben keinen Einfluss auf das Ausmaß des Sachbezuges. Die Zinsenersparnis ist vom aushaftenden Kapital zu berechnen. Die Zinsenersparnis ist ein sonstiger Bezug gemäß § 67 Abs. 10 des Einkommensteuergesetzes 1988, BGBl. Nr. 400. Für Zinsenersparnisse aus Gehaltsvorschüssen und Arbeitgeberdarlehen bis zu insgesamt 7 300 Euro ist kein Sachbezug anzusetzen. Übersteigen Gehaltsvorschüsse und Arbeitgeberdarlehen den Betrag von 7 300 Euro, ist ein Sachbezug nur vom übersteigenden Betrag zu ermitteln.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40025092","since":"2001-12-01"} -->
@@ -140,7 +143,7 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 § 7. Der Wert von an Mitarbeiter kostenlos oder verbilligt abgegebenen Optionen, die Wirtschaftsgüter darstellen, zum Erwerb von Beteiligungen (zB Aktien) ist mit dem gemeinen Wert der Option anzusetzen. Bei Optionen, die an einer Börse notieren, entspricht der gemeine Wert dem Börsenkurs am Tag des Überganges der Verfügungsmacht (der Einräumung der Option). Notiert die Option nicht an der Börse, ist der Wert der Option unter Berücksichtigung des inneren Wertes und des Zeitwertes zu ermitteln. Der innere Wert der Option ergibt sich aus der Differenz des gemeinen Wertes der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option und des (niedrigeren) Ausübungspreises. Bei einem über dem Tageskurs liegenden Ausübungspreis ergibt sich ein negativer innerer Wert. Der Zeitwert der Option ist in Höhe eines Prozentsatzes pro Kalendermonat der Laufzeit der Option vom gemeinen Wert der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option anzusetzen. Dieser Prozentsatz berücksichtigt den nicht erforderlichen Kapitaleinsatz für das Halten der Beteiligung sowie den Ausschluss eines Kursrisikos unter Abzug einer allfälligen Dividendenzahlung während der Laufzeit der Option. Für die ersten zwölf Monate der Laufzeit beträgt der Prozentsatz 1,4% pro Kalendermonat, für die restliche Laufzeit 1% pro Kalendermonat. Der gemeine Wert ergibt sich aus der Summe des inneren Wertes und des Zeitwertes, wobei durch einen negativen inneren Wert der Zeitwert maximal auf ein Drittel reduziert werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40143165","since":"2012-11-01","amended_by":"BGBl. II Nr. 366/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40143882","since":"2012-12-01","amended_by":"BGBl. II Nr. 396/2012"} -->
 
 § 8. (1) Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden. § 5 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 582/2003 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2003 enden. § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 467/2004 sowie § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 467/2004 ist anzuwenden, wenn
 - - die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2005,
@@ -152,3 +155,6 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 (3) § 2 Abs. 7a in der Fassung der Verordnung BGBl. II Nr. 366/2012 ist anzuwenden, wenn
 - - die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Jahr 2013,
 - - die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume, die nach dem 31. Dezember 2012 enden.
+(4) § 5 in der Fassung der Verordnung BGBl. II Nr. 396/2012 ist anzuwenden, wenn
+- 1. die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Jahr 2013,
+- 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume, die nach dem 31. Dezember 2012 enden.
