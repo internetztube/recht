@@ -271,12 +271,12 @@ Z 25 oder Z 36 fallen;
 (3) In der Geschäftsabteilung des Gerichtsvorstehers sind diese Übersichten und alle sonstigen auf die Geschäftsverteilung bezüglichen Verfügungen zu sammeln.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40125094","since":"2010-12-22","amended_by":"BGBl. II Nr. 451/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40143869","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
 
 **4. Kapitel.**
 **Amtszeit, Amtsstunden, verhandlungsfreie Zeit und Urlaube**
 **§ 23. Amtszeit.**
-(1) Amtsstunden sind werktags von Montag bis Freitag von 7.30 Uhr bis 15.30 Uhr, am 24. und 31. Dezember von 7.30 Uhr bis 13.30 Uhr.
+(1) Amtsstunden sind werktags von Montag bis Freitag von 7.30 Uhr bis 15.30 Uhr, am 24. Dezember von 7.30 Uhr bis 12.30 Uhr und am 31. Dezember von 7.30 Uhr bis 13.30 Uhr.
 (2) Dringliche Geschäfte sind auch außerhalb der Amtsstunden zu erledigen. Bei den mit Strafsachen befaßten Gerichten müssen sich die Bediensteten nach Weisung des Gerichtsvorstehers abwechselnd für einen Dienst außerhalb der Amtsstunden (Sonn- und Feiertage, Nachtzeit) bereithalten (§ 28 DP.).
 (3) Dauert eine Verhandlung vor dem erkennenden Gericht über die Amtszeit hinaus, so hat nach Weisung des Verhandlungsleiters eine in der Geschäftsabteilung verwendete Person bis zum Schlusse der Verhandlung im Gerichtshause zu bleiben.
 
@@ -312,7 +312,7 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (3) Der Urlaubsplan ist dem Präsidenten des vorgesetzen Gerichtshofes jährlich bis 10. Mai vorzulegen. Hiebei ist zu berichten, ob und welche Zuteilungen von Richtern und sonstigen Bediensteten zur Aushilfe während der Urlaubszeit erforderlich sind. Auf Grund des vorgelegten Planes hat der Präsident, soweit sein Wirkungskreis reicht, über die Gewährung der angesprochenen Urlaube zu entscheiden sowie die sonst etwa erforderlichen Verfügungen, insbesondere wegen Zuteilung von Ersatzkräften, zu treffen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40118676","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 29","id":"NOR40143870","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
 
 **5. Kapitel.**
 **Die Geschäftsstelle.**
@@ -336,7 +336,7 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 - g) die Geschäfte der Sachbearbeiter der Einbringungsstelle;
 - h) die Geschäfte des Verwahrungsbeamten bei den Oberlandesgerichten;
 - i. die Geschäfte des Rechnungsführers der Einbringungsstelle;
-- j) die Geschäfte des Kostenprüfungsbeamten (Bezirksrevisor und Revisor beim Oberlandesgericht).
+- j) die Geschäfte der Revisorin und des Revisors.
 (4) Zum Fachdienst bei Gericht gehören:
 - a) die Leitung und Beaufsichtigung des gesamten Dienstes in der Geschäftsstelle von Gerichten und Staatsanwaltschaften mit weniger als drei systemisierten Dienstposten für Richter beziehungsweise Staatsanwälte;
 - b) die Geschäfte der Führung des Grundbuches;
@@ -2238,13 +2238,14 @@ Die Rechnungsbelege sind vom Rechnungsführer sofort nach der Gebarung mit fortl
 (3) Jährlich einmal hat der Revisor (§ 280) eine Prüfung zu einem vorher nicht bestimmten Zeitpunkt vorzunehmen.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR40084640","since":"2007-01-01","amended_by":"BGBl. II Nr. 421/2006"} -->
+<!-- {"label":"§ 280","id":"NOR40143871","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
 
 **§ 280. Prüfung durch den Revisor, Zuständigkeit.**
-(1) Als Revisoren werden durch den Oberlandesgerichtspräsidenten Beamte des gehobenen Fachdienstes (§ 29 Abs. 3 lit. j) bestellt:
-- a) bei den Oberlandesgerichten mit der Bezeichnung “Revisor beim Oberlandesgericht”; dieser nimmt die Prüfung bei den Oberlandesgerichten, insbesondere bei der Verwahrungsabteilung vor; der Revisor beim Oberlandesgericht Wien überdies die Prüfung bei der Einbringungsstelle;
-- b) bei den Gerichtshöfen I. Instanz mit der Bezeichnung “Revisor”; dieser nimmt die Prüfung bei den übrigen Gerichten vor.
-(2) Auf Anordnung des Oberlandesgerichtspräidenten können mehrere Revisoren verschiedener Sprengel am Sitz eines Landesgerichtes zusammengezogen werden, um sie je nach Bedarf verwenden zu können. In diesem Falle haben die Präsidenten der Gerichtshöfe die Entsendung des Revisors beim Oberlandesgerichtspräsidenten zu beantragen, der das weitere veranläßt.
+(1) Die Präsidentin oder der Präsident des Oberlandesgerichts bestellt Beamtinnen und Beamte des gehobenen Dienstes (§ 29 Abs. 3 lit. j) als Revisorinnen und Revisoren. Die Revisorinnen und Revisoren sind - unbeschadet der ihnen übertragenen Aufgaben - dienst- und organisationsrechtlich dem jeweiligen Oberlandesgericht zugeordnet und nehmen die Prüfung und die laufende Kontrolle bei dem Oberlandesgericht, bei dem sie bestellt sind, sowie bei den unterstellten Gerichtshöfen I. Instanz und Bezirksgerichten vor. Darüber hinaus können sie auch zu Prüfungsaufgaben beim Obersten Gerichtshof sowie im Bereich der Staatsanwaltschaften herangezogen werden. Die Prüfung bei der Einbringungsstelle nehmen die Revisorinnen und Revisoren des Oberlandesgerichts Wien vor.
+(1a) Bei der Prüfung und bei der Berichterstattung haben die Revisorinnen und Revisoren einheitlich vorzugehen. Die Tätigkeit der Revisorinnen und Revisoren ist registermäßig zu erfassen (§ 366).
+(2) Die Präsidentin oder der Präsident des Oberlandesgerichts übt die Dienstaufsicht und die Fachaufsicht hinsichtlich der Revisorinnen und Revisoren aus und nimmt das laufende Controlling wahr. Im Rahmen der Geschäftseinteilung für die Angelegenheiten der Justizverwaltung des jeweiligen Oberlandesgerichts (§ 43 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896) kann die Ausübung dieser Dienst- und Fachaufsicht auch einer oder einem beim betreffenden Oberlandesgericht ernannten Richterin oder Richter übertragen werden.
+(2a) Die Präsidentin oder der Präsident des Oberlandesgerichts bzw. die beauftragte Richterin oder der beauftragte Richter (Abs. 2) verteilt die den Revisorinnen und Revisoren übertragenen Aufgaben in der von ihr oder ihm zu erlassenden Geschäftseinteilung so im Voraus unter den Revisorinnen und Revisoren, dass insgesamt eine möglichst gleichmäßige Auslastung der Revisorinnen und Revisoren erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben und die Betrauung mit anderen Aufgaben entsprechend zu berücksichtigen sind.
+(2b) Als Dienstort einer Revisorin oder eines Revisors im Sinne der Reisegebührenvorschrift 1955, BGBl. Nr. 133, ist von der Präsidentin oder vom Präsidenten des Oberlandesgerichts der Sitz desjenigen Gerichts (derjenigen Staatsanwaltschaft) zu bestimmen, bei dem die Revisorin oder der Revisor jeweils überwiegend tätig ist.
 (3) Die Justizanstalten sowie die Vollzugsdirektion nach § 13 Abs. 2 StVG prüft das Bundesministerium für Justiz.
 
 ## § 281
@@ -2264,7 +2265,7 @@ Die Rechnungsbelege sind vom Rechnungsführer sofort nach der Gebarung mit fortl
 (4) Der Revisor soll sich nicht auf die schriftliche Beanstandung von Mängeln beschränken, sondern durch mündliche Erörterung wichtiger Fälle mit dem Rechnungsführer, dem Kostenmarkenverwalter und dem Kostenbeamten, durch Anregungen und Belehrungen auf die Beachtung einheitlicher Grundsätze bei der Tätigkeit der genannten Personen hinwirken.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40026230","since":"2002-01-01","amended_by":"BGBl. II Nr. 496/2001"} -->
+<!-- {"label":"§ 282","id":"NOR40143872","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
 
 **§ 282. Besondere Bestimmungen über die Prüfung durch den Revisor.**
 (1) Der Revisor hat besonders darauf zu achten:
@@ -2274,27 +2275,28 @@ Die Rechnungsbelege sind vom Rechnungsführer sofort nach der Gebarung mit fortl
 - 4. ob die Gebühren und Kosten rechtzeitig, richtig und vollständig bemessen werden;
 - 5. ob die Kosten ordnungsgemäß vorgemerkt sind (§ 214) und das Rücklangen des Zahlungsauftrages von der Einbringungsstelle überwacht wurde (§ 218 Abs. 3).
 (2) Im übrigen gelten für die Vornahme der Prüfung durch den Revisor die Bestimmungen des § 279 sinngemäß. Die durchgeführte Prüfung ist vom Revisor in der Anmerkungsspalte der geprüften Geschäftsbehelfe zu vermerken und zu unterschreiben.
-(3) Über das Prüfungsergebnis in Ansehung der Punkte a und b des § 281 Abs. 1 hat der Revisor sofort nach beendeter Prüfung bei Gericht ein Protokoll in zweifacher Ausfertigung anzufertigen, das vom Revisor, dem Gerichtsvorsteher, dem Rechnungsführer und dem Kostenmarkenverwalter zu unterfertigen ist. Dieses Protokoll ist dem Gesamtbericht des Revisors über die vorgenommene Prüfung anzuschließen. Dieser Gesamtbericht ist vom Bezirksrevisor dem Präsidenten des Gerichtshofes I. Instanz, vom Revisor beim Oberlandesgericht dem Oberlandesgerichtspräidenten in zweifacher Ausfertigung vorzulegen. Der Präsident übersendet eine Ausfertigung dieses Berichtes an den Gerichtsvorsteher, der die erforderlichen Maßnahmen zu treffen und hierüber an den zuständigen Präsidenten zu berichten hat. Der Bericht ist vom Gerichtsvorsteher zu den Justizverwaltungsakten zu nehmen.
-(4) Bis zum 31. März des folgenden Jahres erstattet der Bezirksrevisor auf dem Dienstwege einen Bericht über die Wahrnehmungen anläßlich der Prüfungen des abgelaufenen Jahres an den Präsidenten des Oberlandesgerichtes; dieser trifft die erforderlichen Anordnungen, um die wahrgenommenen Mängel zu beseitigen.
+(3) Über das Prüfungsergebnis in Ansehung der lit. b des § 281 Abs. 1 hat die Revisorin oder der Revisor sofort nach beendeter Prüfung bei Gericht ein Protokoll in zweifacher Ausfertigung anzufertigen, das von der Revisorin oder vom Revisor sowie von der Leiterin oder vom Leiter und der Rechnungsführerin oder dem Rechnungsführer der geprüften Dienststelle zu unterfertigen ist. Dieses Protokoll ist dem Gesamtbericht der Revisorin oder des Revisors über die vorgenommene Prüfung anzuschließen. Dieser Gesamtbericht ist von der Revisorin oder dem Revisor der Präsidentin oder dem Präsidenten des Oberlandesgerichts und der Leiterin oder dem Leiter der geprüften Dienststelle, im Falle eines Berichts über die Prüfung eines Bezirksgerichts auch der Präsidentin oder dem Präsidenten des Gerichtshofs I. Instanz vorzulegen. Der Bericht ist von der Leiterin oder dem Leiter der geprüften Dienststelle zu den Justizverwaltungsakten zu nehmen. Die Leiterin oder der Leiter der geprüften Dienststelle hat die erforderlichen Maßnahmen zu treffen und darüber im Dienstweg an die Präsidentin oder den Präsidenten des Oberlandesgerichts zu berichten.
+(4) Bis zum 31. März des folgenden Jahres erstattet die Präsidentin oder der Präsident des Oberlandesgerichts einen Bericht an das Bundesministerium für Justiz über die Wahrnehmungen zur Dienst- und Fachaufsicht, über die Personalsituation und Aktivitäten im Rahmen der Aus- und Fortbildung sowie über die erfolgten Kontakte zu anderen Institutionen im abgelaufenen Jahr. Im Bericht sind Gebührenauffälligkeiten aufzuzeigen und allfällige Verbesserungsvorschläge für den Tätigkeitsbereich der Revisorinnen und Revisoren anzuführen.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40103381","since":"2009-01-01","amended_by":"BGBl. II Nr. 452/2008"} -->
+<!-- {"label":"§ 283","id":"NOR40143873","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
 
 **Überprüfung der Zeugen-, Sachverständigen- und Dolmetschergebühren**
-(1) Die nach gesetzlichen Bestimmungen eingeräumte Befugnis zur Überprüfung der Zeugen-, Sachverständigen- und Dolmetschergebühren steht zu:
-- 1. wenn das Oberlandesgericht oder die Oberstaatsanwaltschaft entscheidet, dem Revisor beim Oberlandesgericht;
-- 2. wenn der Oberste Gerichtshof entscheidet, dem Revisor beim Oberlandesgericht Wien;
-- 3. sonst dem Revisor beim Landesgericht.
-(2) Nimmt der Revisor bei der Bestimmung von Zeugengebühren Fehler grundsätzlicher Natur (zum Beispiel Fehlauslegungen von Vorschriften und Tarifen) wahr, so hat er einer Wiederholung dieser Fehler durch entsprechende Belehrung des Bediensteten, dem die Bestimmung der Zeugengebühr übertragen ist, vorzubeugen. Werden solche Fehler bei mehreren Gerichten des Sprengels festgestellt, so hat der Revisor hierüber dem Präsidenten des Gerichtshofs, bei dem er bestellt ist, zu berichten.
-(3) Ist der Revisor zur Überprüfung der Gebühren (Abs. 1) befugt, so sind ihm Ausfertigungen oder Gleichschriften von Geschäftsstücken unter Anschluss der Akten im Wege der Einlaufstelle zuzustellen. Mit dem Datum des Eingangsvermerks der Einlaufstelle (§ 102 Abs. 1) gilt die Ausfertigung oder Gleichschrift des Geschäftsstücks als dem Revisor zugestellt. Die Übersendung hat durch die Staatsanwaltschaft zu erfolgen, wenn sie den Sachverständigen oder Dolmetscher bestellt hat und der Gebührenantrag vor Einbringen der Anklage einlangt, ansonsten aber durch das Gericht.
+(1) Die nach gesetzlichen Bestimmungen eingeräumte Befugnis zur Überprüfung der Zeugen-, Sachverständigen- und Dometschergebühren steht zu:
+- 1. wenn der Oberste Gerichtshof entscheidet, der Revisorin oder dem Revisor des Oberlandesgerichts Wien;
+- 2. wenn das Oberlandesgericht entscheidet, der Revisorin oder dem Revisor dieses Oberlandesgerichts;
+- 3. wenn die Oberstaatsanwaltschaft oder eine andere Staatsanwaltschaft entscheidet, der Revisorin oder dem Revisor des Oberlandesgerichts, in dessen Sprengel sich der Sitz der jeweiligen Staatsanwaltschaft befindet;
+- 4. sonst der Revisorin oder dem Revisor des übergeordneten Oberlandesgerichts.
+(2) Nimmt die Revisorin oder der Revisor bei der Bestimmung von Zeugengebühren Fehler grundsätzlicher Natur (zum Beispiel Fehlauslegungen von Vorschriften und Tarifen) wahr, so hat sie oder er einer Wiederholung dieser Fehler durch entsprechende Belehrung der oder des Bediensteten, der oder dem die Bestimmung der Zeugengebühr übertragen ist, vorzubeugen. Werden solche Fehler bei mehreren Gerichten des Sprengels des Oberlandesgerichts festgestellt, so hat die Revisorin oder der Revisor hierüber der Präsidentin oder dem Präsidenten des Oberlandesgerichts zu berichten. Treten solche Fehler besonders häufig bei Gerichten des Sprengels eines Gerichtshofs I. Instanz auf, so hat die Revisorin oder der Revisor darüber auch der Präsidentin oder dem Präsidenten des Gerichtshofs I. Instanz zu berichten.
+(3) Ist die Revisorin oder der Revisor zur Überprüfung der Gebühren (Abs. 1) befugt, so sind ihr bzw. ihm Ausfertigungen oder Gleichschriften von Geschäftsstücken unter Anschluss der Akten im Wege der Einlaufstelle jenes Gerichts (jener Staatsanwaltschaft), an dessen (deren) Sitz die Revisorin bzw. der Revisor ihren bzw. seinen Dienstort im Sinne der Reisegebührenvorschrift gemäß § 280 Abs. 2b hat, zuzustellen. Mit dem Datum des Eingangsvermerks der Einlaufstelle (§ 102 Abs. 1) gilt die Ausfertigung oder Gleichschrift des Geschäftsstücks als der Revisorin bzw. dem Revisor zugestellt. Die Übersendung hat durch die Staatsanwaltschaft zu erfolgen, wenn der Gebührenantrag vor Einbringen der Anklage einlangt, ansonsten aber durch das Gericht.
 (4) Die Übersendung des gesamten Aktes kann entfallen, wenn während der Frist des Revisors zur Äußerung oder Rechtsmittelerhebung das ordentliche Verfahren fortgesetzt werden soll und der für den Revisor bestimmten Antrags- oder Entscheidungsausfertigung oder Rechtsmittelgleichschrift die zur Überprüfung der Sach- und Rechtslage oder zur Gegenäußerung notwendigen Aktenteile in Kopie angeschlossen werden. Wird die Gebühr eines Dolmetschers nur nach § 54 Abs. 1 Z 3 GebAG verzeichnet, so ist es ausreichend, wenn das Organ, das die Vernehmung oder Verhandlung leitet, auf dem Gebührenantrag die Zeit bestätigt, für die der Dolmetscher zugezogen war.
 (5) Rechtsmittelschriften der Revisoren müssen nicht mit der Unterschrift eines Rechtsanwaltes versehen sein.
 
 ## § 283a
-<!-- {"label":"§ 283a","id":"NOR40084642","since":"2007-01-01","amended_by":"BGBl. II Nr. 421/2006"} -->
+<!-- {"label":"§ 283a","id":"NOR40143874","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
 
 **Überprüfung der Verfahrenshilfe**
-§ 283a. Dem Revisor, der zur Überprüfung der Entscheidungen in Verfahrenshilfesachen befugt ist, sind Ausfertigungen oder Gleichschriften der jeweiligen Entscheidung sowie der dagegen erhobenen Rekurse unter Anschluss der Akten im Wege der Einlaufstelle des Gerichtshofs zuzustellen, bei dem der Revisor bestellt ist; die Übersendung des gesamten Aktes kann entfallen, wenn während der Frist des Revisors zur Rechtsmittelerhebung oder –beantwortung das ordentliche Verfahren fortgesetzt werden soll und der für den Revisor bestimmten Antrags-, Beschluss- oder Rekursgleichschrift die zur Überprüfung der Sach- und Rechtslage notwendigen Aktenteile in Ablichtung angeschlossen werden. Mit dem Datum des Eingangsvermerks der Einlaufstelle (§ 102 Abs. 1) gilt die Ausfertigung oder Gleichschrift des Geschäftsstücks als dem Revisor zugestellt.
+§ 283a. Der Revisorin oder dem Revisor, die oder der zur Überprüfung der Entscheidungen in Verfahrenshilfesachen befugt ist, sind Ausfertigungen oder Gleichschriften der jeweiligen Entscheidung sowie der dagegen erhobenen Rekurse unter Anschluss der Akten im Wege der Einlaufstelle jenes Gerichts, an dessen Sitz die Revisorin bzw. der Revisor ihren bzw. seinen Dienstort im Sinne der Reisegebührenvorschrift gemäß § 280 Abs. 2b hat, zuzustellen; die Übersendung des gesamten Aktes kann entfallen, wenn während der Frist der Revisorin oder des Revisors zur Rechtsmittelerhebung oder beantwortung das ordentliche Verfahren fortgesetzt werden soll und der für die Revisorin oder den Revisor bestimmten Antrags-, Beschluss- oder Rekursgleichschrift die zur Überprüfung der Sach- und Rechtslage notwendigen Aktenteile in Ablichtung angeschlossen werden. Mit dem Datum des Eingangsvermerks der Einlaufstelle (§ 102 Abs. 1) gilt die Ausfertigung oder Gleichschrift des Geschäftsstücks als der Revisorin oder dem Revisor zugestellt.
 
 ## § 284
 <!-- {"label":"§ 284","id":"NOR12004129","since":"1953-01-01"} -->
@@ -2812,11 +2814,11 @@ Im Fristenvormerk, der für mehrere Jahre anzulegen ist, sind alle einzuhaltende
 (3) Die Übersendung von Akten der Verwahrungsabteilung ist unzulässig; dies gilt auch für die Übersendung an ein Gericht oder an eine andere Behörde.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR40084691","since":"2007-01-01","amended_by":"BGBl. II Nr. 421/2006"} -->
+<!-- {"label":"§ 343","id":"NOR40143875","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
 
 **§ 343. Überwachung.**
 (1) Der Leiter der Verwahrungsabteilung oder der von ihm damit betraute Bedienstete hat die Tätigkeit der Bediensteten ständig zu überwachen und sich von der richtigen Verwahrung der erlegten Wertstücke und der Vollständigkeit der Massen von Zeit zu Zeit zu überzeugen. Er hat auch die Vollständigkeit des Hinterlegungsmassebuches an Hand des Namenverzeichnisses zu überprüfen.
-(2) Der Präsident des Oberlandesgerichtes oder ein von ihm damit betrauter Richter prüft mindestens einmal im Jahr die Geschäftsführung der Verwaltungsabteilung und die bei ihr erliegenden Massen; ebenso hat der Revisor beim Oberlandesgericht (§ 280) eine solche Prüfung mindestens zweimal im Jahr vorzunehmen.
+(2) Der Präsident des Oberlandesgerichtes oder ein von ihm damit betrauter Richter prüft mindestens einmal im Jahr die Geschäftsführung der Verwahrungsabteilung und die bei ihr erliegenden Massen; ebenso hat die Revisorin oder der Revisor (§ 280) eine solche Prüfung mindestens zweimal im Jahr vorzunehmen.
 
 ## § 350
 <!-- {"label":"§ 350","id":"NOR40026242","since":"2002-01-01","amended_by":"BGBl. II Nr. 496/2001"} -->
@@ -2896,7 +2898,7 @@ Ns für alle nicht in ein anderes Register verwiesenen Geschäfte des Strafverfa
 (3) Bei den Bezirksgerichten, die die Kanzleigeschäfte für ein Schiedsgericht der Sozialversicherung besorgen, sind für dieses Schiedsgericht die Register C (GeoForm. Nr. 83) und N (GeoForm. Nr. 109) zu führen.
 
 ## § 365
-<!-- {"label":"§ 365","id":"NOR12004210","since":"1953-01-01"} -->
+<!-- {"label":"§ 365","id":"NOR40143876","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
 
 **§ 365. Register der Gerichtshöfe I. Instanz.**
 (1) Bei den Gerichtshöfen I. Instanz sind, soweit die fraglichen Geschäfte bei den einzelnen Gerichten überhaupt vorkommen, folgende Register zu führen, die als GeoFormblätter die nachstehenden Nummern tragen:
@@ -2909,7 +2911,6 @@ Sa für Ausgleiche: Nr. 101;
 Fa für Ansuchen um Eintragung einer neuen Firma (Firmenanfallsregister): Nr. 102;
 T für Aufgebotssachen: Nr. 97;
 R für Rechtsmittel in Zivilsachen, einschließlich der Berufungen und der Widersprüche im Entmündigungsverfahren: Nr. 108;
-SR für die an die Bezirksrevisoren (Anm.: jetzt: Revisor) übermittelten Beschlüsse über Sachverständigengebühren: Nr. 109;
 Nc für alle nicht in ein anderes Register verwiesenen bürgerlichen Rechtsachen: Nr. 109;
 Gv für Anträge auf Genehmigung durch die Grundverkehrslandeskommission: Nr. 110;
 Gvb für Beschwerden gegen Entscheidungen der Grundverkehrsbezirkskommissionen: Nr. 111;
@@ -2922,7 +2923,7 @@ Ns für alle nicht in ein anderes Register verwiesenen Geschäfte des Strafverfa
 (2) Bei den Gerichtshöfen, die die Kanzleigeschäfte für Schiedsgerichte der Sozialversicherung besorgen, sind für jedes dieser Schiedsgerichte die Register C (GeoForm. Nr. 83) und N (GeoForm. Nr. 109) zu führen.
 
 ## § 366
-<!-- {"label":"§ 366","id":"NOR12004211","since":"1953-01-01"} -->
+<!-- {"label":"§ 366","id":"NOR40143877","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
 
 **§ 366. Register der Oberlandesgerichte.**
 Bei den Oberlandesgerichten sind folgende Register zu führen, die als GeoFormblätter die nachfolgenden Nummern tragen:
@@ -2930,7 +2931,7 @@ Jv für Justizverwaltungssachen: Nr. 109;
 Pers für Personalakten: Nr. 123;
 Ds für Dienststrafsachen: Nr. 122;
 R für Rechtsmittel in Zivilsachen, einschließlich der Berufungen: Nr. 108;
-SR für die an den Revisor beim Oberlandesgericht (Anm.: jetzt: Revisor) übermittelten Beschlüsse über Sachverständigengebühren: Nr. 109;
+SR für Sachen der Revisorinnen und Revisoren: Nr. 109;
 Bs für Rechtsmittel in Strafsachen: Nr. 119;
 Nc und Ns für alle nicht in ein anderes Register verwiesenen bürgerlichen und Strafsachen: Nr. 109.
 
@@ -3833,16 +3834,15 @@ Anfragen von Behörden oder Parteien über das Ergebnis eines Verfahrens, über 
 (4) Bei Aufnahme eines Scheckprotestes finden die Bestimmungen der Abs. 1 bis 3 entsprechende Anwendung (§ 55 Abs. 3 des Scheckgesetzes).
 
 ## § 477
-<!-- {"label":"§ 477","id":"NOR12004322","since":"1953-01-01"} -->
+<!-- {"label":"§ 477","id":"NOR40143878","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
 
-**§ 477. SR-Register.**
-(1) Die Revisoren (§ 280) haben die ihnen übermittelten Beschlüsse über die Bestimmung von Sachverständigen- und Dolmetschgebühren (§ 283) in das SR-Register einzutragen; hiefür ist das “Allgemeine Register” GeoForm. Nr. 109 zu verwenden.
-(2) In der Bemerkungsspalte ist je nach Lage des einzelnen Falles einzutragen:
-- a) kein Rekurs (kR),
-- b) Rekurs ergriffen (Re) und dessen Erfolg.
-(3) Die Sache ist im Falle Abs. 2 lit. a sofort, im Falle Abs. 2 lit. b nach Erledigung des Rekurses und Eintragung der Erledigung in der Bemerkungsspalte abzustreichen.
-(4) Bei Gerichtshöfen, bei denen mehrere Bezirksrevisoren (Revisoren) bestellt sind, ist von diesen ein gemeinsames SR-Register zu führen. In diesem Falle ist in der Bemerkungsspalte überdies der Name des Beamten zu vermerken, der die Sache bearbeitet hat.
-(5) In der Rekursschrift (§ 520 ZPO.) ist neben der Bezeichnung des Beschwerdeführers das Aktenzeichen in Klammer beizusetzen, zum Beispiel: “Der Österreichische Bundesschatz, vertreten durch den Bezirksrevisor beim Landesgericht für Zivilrechtssachen Wien (SR 6/50)”.
+§ 477. (1) Die Revisorinnen und Revisoren (§ 280) haben die ihnen übermittelten Beschlüsse (§§ 283 und 283a) in das SR-Register einzutragen (§ 366).
+(2) In der Bemerkungsspalte ist je nach Lage des einzelnen Falls einzutragen:
+- 1. kein Rekurs (kR),
+- 2. Rekurs ergriffen (Re) und dessen Erfolg.
+(3) Die Sache ist im Fall von Abs. 2 Z 1 sofort, im Fall von Abs. 2 Z 2 nach Erledigung des Rekurses und Eintragung der Erledigung in der Bemerkungsspalte abzustreichen.
+(4) In der Bemerkungsspalte ist jeweils auch der Name der Revisorin bzw. des Revisors zu vermerken, der die Sache bearbeitet hat.
+(5) In der Rekursschrift (§ 520 ZPO) ist neben der Bezeichnung der Beschwerdeführerin bzw. des Beschwerdeführers das Aktenzeichen in Klammer beizusetzen, zum Beispiel: ‚Republik Österreich, vertreten durch die Revisorin bzw. den Revisor (SR 6/2012)’.
 
 ## § 478
 <!-- {"label":"§ 478","id":"NOR12004323","since":"1953-01-01"} -->
