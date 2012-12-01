@@ -30,7 +30,7 @@ language_status: "official"
 (3) Geräte, Waffen, Munition und Kriegsmaterial, die eigens für militärische Zwecke bestimmt sind und denen Bedeutung für die Wahrung der wesentlichen Sicherheitsinteressen Österreichs zukommt, sind von dieser Verordnung ausgenommen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40129002","since":"2011-05-25","amended_by":"BGBl. II Nr. 166/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40143953","since":"2012-12-01","amended_by":"BGBl. II Nr. 397/2012"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung ist oder sind
@@ -62,6 +62,8 @@ language_status: "official"
 eingerichtete Stellen, bei der Elektro- und Elektronik-Altgeräte aus privaten Haushalten abgegeben werden können,
 - 14. „Massenanteil“ die in Verkehr gesetzten oder zum Eigengebrauch importierten und von einem Sammel- und Verwertungssystem gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte im Verhältnis zur insgesamt von Sammel- und Verwertungssystemen gemeldeten Masse an in Verkehr gesetzten Elektro- und Elektronikgeräten für private Haushalte,
 - 15. LED-Lampen mit standardisierter Fassung“ LED-Lampen mit einem Sockel für ein standardisiertes Fassungssystem wie zum Beispiel E27, E14, GU10, GU5.3, G9, die werkzeuglos austauschbar sind.
+- 16. bis 25. (Anm.: treten mit 1.1.2013 in Kraft)
+- 26. „Ersatzteil“ ein Einzelteil eines Elektro- oder Elektronikgeräts, das einen Bestandteil eines Elektro- oder Elektronikgeräts ersetzen kann. Das Elektro- oder Elektronikgerät kann ohne diesen Bestandteil nicht ordnungsgemäß funktionieren. Die Funktionstüchtigkeit des Elektro- oder Elektronikgeräts kann wiederhergestellt oder verbessert werden, wenn der Bestandteil durch einen Ersatzteil ersetzt wird.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40077432","since":"2006-05-01","amended_by":"BGBl. II Nr. 183/2006"} -->
@@ -404,7 +406,7 @@ S. 65,
 umgesetzt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40129007","since":"2011-05-25","amended_by":"BGBl. II Nr. 166/2011"} -->
+<!-- {"label":"§ 28","id":"NOR40143960","since":"2012-12-01","amended_by":"BGBl. II Nr. 397/2012"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten**
 § 28. (1) Diese Verordnung tritt, sofern Abs. 2 nicht anderes bestimmt, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -416,6 +418,7 @@ umgesetzt.
 (7) § 16 Abs. 2a und § 17 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 48/2007 treten mit 1. April 2007 in Kraft.
 (8) § 3 Z 11, § 7 Abs. 4, § 11 Abs. 1, § 13 Z 1, § 16 Abs. 6, § 20, § 21 Abs. 1, § 26, § 27 Z 8 bis 10 und die Anhänge 2 und 5 in der Fassung der Verordnung BGBl. II Nr. 496/2008 treten mit dem der Kundmachung folgenden Tag in Kraft. Zugleich tritt § 6 Abs. 5 außer Kraft.
 (9) § 3 Z 11 und 15, § 5 Abs. 1, § 14, § 23 Abs. 1a und 3, § 27 und die Anhänge 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 166/2011 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(10) § 2 Abs. 2, § 3 Z 15 bis 25, § 4 Abs. 1 bis 2b, die §§ 4a und 4b samt Überschriften, § 27 Z 11 bis 13 und die Anhänge 2 bis 2b in der Fassung der Verordnung BGBl. II Nr. 397/2012 treten mit 1. Jänner 2013 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40063885","since":"2005-04-30"} -->
