@@ -43,28 +43,6 @@ language_status: "official"
 - 6. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
 in österreichisches Recht umgesetzt.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40113496","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
-
-**Geltungsbereich**
-§ 3. (1) Die Gesundheits- und Krankenpflegeberufe dürfen nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
-(2) Auf die Ausübung dieser Berufe findet die Gewerbeordnung 1994, BGBl. Nr. 194, keine Anwendung.
-(3) Hilfeleistungen in der Nachbarschafts-, Familien- und Haushaltshilfe sowie die der Gewerbeordnung 1994 unterliegenden Tätigkeiten der Fußpfleger, Kosmetiker und Masseure werden durch dieses Bundesgesetz nicht berührt.
-(4) Durch dieses Bundesgesetz werden das 1. Apothekengesetz , RGBl. Nr. 5/1907,
-- 2. Ärztegesetz 1998 - ÄrzteG 1998, BGBl. I Nr. 169,
-- 3. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
-- 4. Hebammengesetz - HebG, BGBl. Nr. 310/1994,
-- 5. Kardiotechnikergesetz - KTG, BGBl. I Nr. 96/1998,
-- 6. Medizinischer Masseur- und Heilmasseurgesetz - MMHmG, BGBl. I Nr. 169/2002,
-- 7. MTF-SHD-G, BGBl. Nr. 102/1961,
-- 8. MTD-Gesetz, BGBl. Nr. 460/1992,
-- 8a. Musiktherapiegesetz – MuthG, BGBl. I Nr. 93/2008,
-- 9. Psychologengesetz, BGBl. Nr. 360/1990,
-- 10. Psychotherapiegesetz, BGBl. Nr. 361/1990,
-- 11. Sanitätergesetz - SanG, BGBl. I Nr. 30/2002,
-nicht berührt.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 57/2008)
-
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40113497","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
