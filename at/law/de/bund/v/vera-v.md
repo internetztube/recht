@@ -136,7 +136,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (2) Eine Übermittlung der Meldungen an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40140802","since":"2012-06-28","amended_by":"BGBl. II Nr. 218/2012"} -->
+<!-- {"label":"§ 17","id":"NOR40144440","since":"2012-12-11","amended_by":"BGBl. II Nr. 425/2012"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -146,6 +146,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (5) § 5 Abs. 1 Z 4 und die Anlage A3d in der Fassung der Verordnung BGBl. II Nr. 297/2010 sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2010 anzuwenden.
 (6) § 5 Abs. 1 Z 4 und Abs. 2, § 9 Abs. 1 Z 4 sowie die Anlagen A1a, A3d, B3d und C3d in der Fassung der Verordnung BGBl. II Nr. 463/2011 sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2011 anzuwenden.
 (7) § 11a in der Fassung der Verordnung BGBl. II Nr. 218/2012 ist erstmals auf Meldungen zum Meldestichtag 30. Juni 2012 anzuwenden.
+(8) § 5 Abs. 1 Z 5, § 6, § 10a und § 11 sowie die Anlagen A3e, A3f, F3e und F3f in der Fassung der Verordnung BGBl. II Nr. 425/2012 treten mit 31. Dezember 2012 in Kraft.
 
 ## Anl. 1/1a
 <!-- {"label":"Anl. 1/1a","id":"NOR40135176","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
