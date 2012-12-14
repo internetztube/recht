@@ -13,7 +13,7 @@ language_status: "official"
 # Arzneimittelgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40114383","since":"2009-12-31","amended_by":"BGBl. I Nr. 143/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40143495","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
 
 **I. ABSCHNITT**
 **Allgemeine Bestimmungen**
@@ -39,8 +39,9 @@ language_status: "official"
 - 9. Stoffe oder Zubereitungen aus Stoffen, die ausschließlich dazu bestimmt sind, nach komplementärmedizinischen Methoden angewendet zu werden, sofern sie weder nach der allgemeinen Verkehrsauffassung noch nach Art und Form des In-Verkehr-Bringens dazu dienen oder dazu bestimmt sind, die Zweckbestimmungen des Abs. 1 Z 1 bis 4 zu erfüllen, es sei denn, es handelt sich um Stoffe oder Zubereitungen aus Stoffen, die nach homöopathischen Grundsätzen und Verfahrenstechniken hergestellt sind,
 - 10. Stoffe oder Zubereitungen aus Stoffen, die zur Anwendung an Tieren bestimmt sind und
   - a) zur Reinigung, Pflege, Vermittlung bestimmter Geruchseindrücke beim Tier, zur Beeinflussung des Aussehens oder zum Schutz der Haut dienen und
-  - b) keine Stoffe enthalten, die nach lebensmittelrechtlichen Bestimmungen in kosmetischen Mitteln nicht enthalten sein dürfen, und
-- 11. Medizinprodukte im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996.
+  - b) keine Stoffe enthalten, die nach lebensmittelrechtlichen Bestimmungen in kosmetischen Mitteln nicht enthalten sein dürfen,
+- 11. Medizinprodukte im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996 und
+- 12. Organe oder Organteile im Sinne des Organtransplantationsgesetzes, BGBl. I Nr. 108/2012.
 (3a) Erfüllt ein Produkt sowohl die Definition des Arzneimittels gemäß Abs. 1 bis 3 als auch die Definition eines in einem anderen Bundesgesetz geregelten Produktes, so sind auf dieses Produkt ausschließlich die Bestimmungen dieses Bundesgesetzes anzuwenden.
 (3b) (3b) Das Bundesamt für Sicherheit im Gesundheitswesen hat auf Antrag einer Person, die ein Produkt in Verkehr bringen will, festzustellen, ob ein Produkt unter die Definition des Arzneimittels fällt. Das Bundesamt für Sicherheit im Gesundheitswesen kann auch von Amts wegen feststellen, ob ein Produkt unter die Definition des Arzneimittels fällt. Im Rahmen dieser Verfahren kann es ein Gutachten des Abgrenzungsbeirats gemäß § 49a einholen.
 (4) “Stoffe” sind
