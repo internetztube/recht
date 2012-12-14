@@ -121,12 +121,13 @@ language_status: "official"
 (2) Den Wahlbehörden werden die notwendigen Hilfskräfte und Hilfsmittel aus dem Stand des Amtes zugewiesen, dem der Wahlleiter vorsteht oder von dessen Vorstand er bestellt wird. Die damit verbundenen Kosten sind von der Gebietskörperschaft zu tragen, die für den Aufwand des betreffenden Amtes aufzukommen hat.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12013905","since":"1993-05-01"} -->
+<!-- {"label":"§ 8","id":"NOR40143423","since":"2012-12-14","amended_by":"BGBl. I Nr. 106/2012"} -->
 
 **Gemeindewahlbehörden**
 § 8. (1) Für jede Gemeinde außerhalb von Wien wird eine Gemeindewahlbehörde eingesetzt.
 (2) Sie besteht, unbeschadet der Bestimmung des § 10 Abs. 5, aus dem Bürgermeister oder einem von ihm zu bestellenden ständigen Vertreter als Vorsitzendem und Gemeindewahlleiter sowie aus neun Beisitzern.
 (3) Der Bürgermeister hat für den Fall der vorübergehenden Verhinderung des Gemeindewahlleiters auch einen Stellvertreter zu bestellen.
+(4) Ein auf Grund landesgesetzlicher Bestimmungen an Stelle eines Bürgermeisters vorübergehend eingesetzter Organwalter (z. B. Regierungskommissär, Amtsverwalter) hat die einem Bürgermeister auf Grund dieses Bundesgesetzes zukommenden Rechtshandlungen wahrzunehmen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12013906","since":"1993-05-01"} -->
@@ -1291,6 +1292,17 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 **Weibliche Form der Funktionsbezeichnungen**
 § 126. Wenn Funktionen nach diesem Bundesgesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
 
+## § 127
+<!-- {"label":"§ 127","id":"NOR40143426","since":"2012-12-14","amended_by":"BGBl. I Nr. 106/2012"} -->
+
+**Änderungen bei den Gebieten der Stimmbezirke**
+§ 127. Wird zwischen dem Stichtag und dem Wahltag eine Änderung bei den Gebieten der Stimmbezirke wirksam, so gilt:
+- 1. Die Wahlkarte (Anlage 3, Rückseite, in Verbindung mit § 39 Abs. 3) hat die Anschrift der nach der Gebietsänderung zuständigen Bezirkswahlbehörde aufzuweisen.
+- 2. Das Erfassen von Wahlkarten (§ 60 Abs. 4), die die Anschrift einer hierfür nach einer Gebietsänderung zuständigen Bezirkswahlbehörde aufweisen, hat bis zum Wirksamwerden der Gebietsänderung jene Bezirkswahlbehörde wahrzunehmen, deren Amtssitz sich am Ort der Bezirkswahlbehörde befindet, die nach Wirksamwerden der Gebietsänderung für das Erfassen zuständig ist. Befindet sich am Ort der Anschrift der nach der Gebietsänderung zuständigen Bezirkswahlbehörde vor dem Wirksamwerden der Gebietsänderung kein Amtssitz einer Bezirkswahlbehörde, so sind die mit einer solchen Anschrift versehenen Wahlkarten zur Erfassung an die nächstgelegene Bezirkswahlbehörde des Landes weiterzuleiten.
+- 3. Zum Zeitpunkt des Wirksamwerdens der Gebietsänderung haben Bezirkswahlbehörden, die gemäß Z 2 Wahlkarten erfasst haben, diese samt den getätigten Aufzeichnungen an die nach Wirksamwerden der Gebietsänderung zuständige Bezirkswahlbehörde zu übergeben.
+- 4. Nach dem Wirksamwerden einer Gebietsänderung erfassen die neu gebildeten Bezirkswahlbehörden die danach einlangenden Wahlkarten (§ 60 Abs. 4) und werten diese sowie die von Bezirkswahlbehörden gemäß Z 3 weitergeleiteten Wahlkarten unter Beachtung des § 90 aus.
+- 5. Nach dem Wirksamwerden einer Gebietsänderung ist die Verlautbarung der Mandatszahlen (§ 5 Abs. 1) neuerlich durchzuführen. Mit dieser Kundmachung tritt die letzte Kundmachung der Mandatsverteilung außer Kraft.
+
 ## § 128
 <!-- {"label":"§ 128","id":"NOR40129377","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
@@ -1298,7 +1310,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 7, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40137002","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 129","id":"NOR40143424","since":"2012-12-14","amended_by":"BGBl. I Nr. 106/2012"} -->
 
 **Inkrafttreten**
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
@@ -1311,6 +1323,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (3) In der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten in Kraft:
 - 1. § 48 Abs. 1 und § 49 Abs. 1 mit 1. Oktober 2011;
 - 2. die sonstigen Bestimmungen mit 1. April 2012.
+(4) § 3 Abs. 2 sowie die Anlage 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2012 treten am 1. Jänner 2013 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40137003","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
