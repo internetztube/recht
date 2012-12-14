@@ -95,6 +95,12 @@ Rohrleitungen, durch die bei vorhersehbaren Störungen das Leben oder die Gesund
 - 2. Aufzeichnungen nach §§ 35 Abs. 2 und 52 Abs. 1 sind bis zum Abschluss der Tätigkeiten aufzubewahren.
 - 3. Sämtliche anderen in dieser Verordnung genannten Aufzeichnungen sind bis zum Ausscheiden der entsprechenden Anlagen aufzubewahren.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40144980","since":"2012-12-14","amended_by":"BGBl. II Nr. 437/2012"} -->
+
+**Anträge und Erklärungen**
+§ 8a. Alle nach dieser Verordnung erforderlichen Anträge und Erklärungen (§ 32 Abs. 6, § 47 Abs. 1, § 53 Abs. 2 und 3 sowie § 61) können auch in einer elektronischer Form, welche die Behörde zu empfangen in der Lage ist, übermittelt werden.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40070922","since":"2005-11-11"} -->
 
@@ -668,7 +674,7 @@ In den übrigen Fällen haben die Prüfungen durch eine geeignete und fachkundig
 § 62. Bei der Lagerung brennbarer Flüssigkeiten sind die Bestimmungen der Verordnung über brennbare Flüssigkeiten VbF, BGBl. Nr. 240/1991, in der jeweils geltenden Fassung, mit der Maßgabe anzuwenden, dass zuständige Behörde der Bundesminister für Wirtschaft und Arbeit ist.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40104449","since":"2009-03-05","amended_by":"BGBl. II Nr. 60/2009"} -->
+<!-- {"label":"§ 63","id":"NOR40144979","since":"2012-12-14","amended_by":"BGBl. II Nr. 437/2012"} -->
 
 **Übergangsbestimmungen**
 § 63. (1) Bergbauanlagen und Bohrlöcher, mit deren Herstellung (Errichtung) vor Inkrafttreten dieser Verordnung bereits begonnen wurde, dürfen nach den bis zum Inkrafttreten dieser Verordnung in Geltung gewesenen Bestimmungen fertiggestellt werden. Auf den Betrieb (die Benützung) der genannten Bergbauanlagen und Bohrlöcher sowie auf sonstige unter § 2 fallende Tätigkeiten ist diese Verordnung anzuwenden. In der Fällen des ersten und zweiten Satzes gilt jedoch Folgendes:
@@ -677,3 +683,7 @@ In den übrigen Fällen haben die Prüfungen durch eine geeignete und fachkundig
 - 3. Für bestehende Sonden ist bis 1. Juli 2006 ein Sondenbuch anzulegen. Soweit die Vergangenheit betroffen ist, hat dieses zumindest Unterlagen gemäß § 49 Abs. 1 Z 1 und Z 6 zu enthalten.
 - 4. Für bestehende Rohrleitungen ist bis 1. Juli 2006 ein Rohrleitungsbuch anzulegen. Soweit die Vergangenheit betroffen ist, hat dieses zumindest Unterlagen gemäß § 59 Abs. 1 Z 1 und Z 7 zu enthalten.
 (2) Individuelle Verwaltungsakte, die auf Grund § 53 Abs. 2 der Erdöl-Bergpolizeiverordnung, BGBl. Nr. 278/1937, in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2002, und der Verordnung BGBl. II Nr. 358/2004, erlassen worden sind, gelten als bewilligte Ausnahme gemäß § 61 in Verbindung mit § 26 oder § 27 dieser Verordnung.
+(3) § 8 Abs. 2 Z 3, § 40a und § 49 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 437/2012 treten am 1. Februar 2013 in Kraft. Diese Bestimmungen sind auch auf vor dem 1. Februar 2013 abgeteufte Bohrlöcher anzuwenden, wobei jedoch Folgendes gilt:
+- 1. Der Verlauf eines Bohrlochs, das vor dem 10. November 2005 abgeteuft wurde, ist, sofern es sich nicht um eine Richt- oder Horizontalbohrung handelt, nur dann ins Bohrlochbild aufzunehmen, wenn er ermittelt worden ist.
+- 2. die Bohrlochdurchmesser sowie Durchmesser und Absetzteufe der Verrohrungen sind nur im Bohrlochbild einer noch nicht aufgelassenen Bohrung oder Sonde nachzutragen. Dies hat bis 1. September 2013 zu erfolgen.
+- 3. Die Lage der Zementations- und Perforationsstrecken ist nur im Bohrlochbild einer noch nicht aufgelassenen Bohrung oder Sonde nachzutragen. Dies hat bis 1. September 2013 zu erfolgen.
