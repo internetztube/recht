@@ -33,9 +33,9 @@ language_status: "official"
 § 3. Für denselben Befragungstag und Stichtag können auch zwei oder mehrere Volksbefragungen angeordnet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40116217","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40143418","since":"2012-12-14","amended_by":"BGBl. I Nr. 106/2012"} -->
 
-§ 4. Zur Durchführung der Volksbefragung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992 – NRWO, BGBl. Nr. 471, jeweils im Amt sind. Im Übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO, einschließlich der Bestimmungen über die internationale Wahlbeobachtung (insbesondere § 20a NRWO), sinngemäß anzuwenden.
+§ 4. Zur Durchführung der Volksbefragung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992 – NRWO, BGBl. Nr. 471, jeweils im Amt sind. Im Übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO, einschließlich der Bestimmungen über die internationale Wahlbeobachtung (insbesondere § 20a NRWO) sowie über Änderungen bei den Gebieten der Stimmbezirke (§ 127 NRWO), sinngemäß anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40116218","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
@@ -49,10 +49,10 @@ language_status: "official"
 (2) Für die Teilnahme an der Volksbefragung und die Ausübung des Stimmrechts mittels Stimmkarte sind im Übrigen die Bestimmungen der §§ 36 bis 40 NRWO sinngemäß anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40088217","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40143419","since":"2012-12-14","amended_by":"BGBl. I Nr. 106/2012"} -->
 
 § 6. (1) Nach Anordnung der Volksbefragung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten (Muster Anlage 1) herzustellen.
-(2) Zunächst ist über allfällige nach den Bestimmungen des Wählerevidenzgesetzes 1973 am Stichtag (§ 2 Abs. 2) anhängige Einsprüche und Berufungen unter Beobachtung der in den §§ 29 bis 32 NRWO für das Einspruchs- und Berufungsverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag eingelangte Einsprüche sind nicht mehr zu berücksichtigen.
+(2) Zunächst ist über allfällige nach den Bestimmungen des Wählerevidenzgesetzes 1973 am Stichtag (§ 2 Abs. 2) anhängige Einsprüche und Berufungen unter Beachtung der in den §§ 29 bis 32 NRWO für das Einspruchs- und Berufungsverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag eingelangte Einsprüche sind nicht mehr zu berücksichtigen.
 (3) In die Stimmlisten sind sodann die Namen aller Personen aufzunehmen,
 - a) die am Stichtag in der Wählerevidenz der Gemeinde eingetragen waren;
 - b) die spätestens am Tag der Befragung das 16. Lebensjahr vollendet haben;
@@ -61,10 +61,9 @@ language_status: "official"
 (5) Die Gemeinden haben den im Nationalrat vertretenen Parteien auf ihr Verlangen Abschriften der Stimmlisten gegen Ersatz der Kosten auszufolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12012815","since":"1989-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40143420","since":"2012-12-14","amended_by":"BGBl. I Nr. 106/2012"} -->
 
-§ 7. (1) Spätestens am 14. Tag vor dem Tag der Volksbefragung ist die im § 2 vorgesehene Kundmachung vom Bürgermeister in allen Gemeinden ortsüblich, jedenfalls aber auch durch öffentlichen Anschlag zu verlautbaren.
-(2) Der Kundmachung ist beizufügen, daß die Einsichtnahme in die Fragestellung in einem allgemein zugänglichen Amtsraum jedem Stimmberechtigten durch zehn Tage innerhalb bestimmter Tagesstunden, die nicht unter vier Stunden bemessen sein dürfen, gestattet ist. Bei der Festsetzung der für die Einsichtnahme bestimmten Stunden ist darauf Bedacht zu nehmen, daß den Stimmberechtigten außerhalb ihrer normalen Arbeitszeit die Einsicht ermöglicht wird. In größeren Gemeinden oder Gemeinden mit weit auseinanderliegenden Ortsteilen (Streulage) hat die Auflegung an mehreren Stellen zu erfolgen. Wenn Amtsräume nicht zur Verfügung stehen, kann die Einsichtnahme auch in anderen Räumen stattfinden; es ist jedoch Vorsorge zu treffen, daß dem Stimmberechtigten der Zutritt in diese Räume gewahrt wird. In Wien hat die Auflegung wenigstens bei jedem Magistratischen Bezirksamt zu erfolgen.
+§ 7. Spätestens am 14. Tag vor dem Tag der Volksbefragung ist die im § 2 vorgesehene Kundmachung vom Bürgermeister in allen Gemeinden ortsüblich, jedenfalls aber auch durch öffentlichen Anschlag, bis zum Befragungstag zu verlautbaren.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40088218","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
@@ -189,6 +188,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 /Dokumente/Bundesnormen/NOR12012813/hauptdokument.img1is.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12012814","since":"1989-07-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40143421","since":"2012-12-14","amended_by":"BGBl. I Nr. 106/2012"} -->
 
-/Dokumente/Bundesnormen/NOR12012814/image001.jpg
+/Dokumente/Bundesnormen/NOR40143421/image001.jpg
+Für den ausgewählten Lösungsvorschlag bitte im dazu gehörenden Kreis ein X setzen.
