@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenanstalten- und Kuranstaltengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12130336","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
+<!-- {"label":"§ 1","id":"NOR40143484","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
 
 **ERSTER TEIL.**
 **Grundsätzliche Bestimmungen über Krankenanstalten (Art. 12 Abs. 1 Z 2 des Bundes-Verfassungsgesetzes). (Anm.: richtig: Art. 12 Abs. 1 Z 1 des Bundes-Verfassungsgesetzes)**
@@ -23,8 +23,9 @@ language_status: "official"
 - 1. zur Feststellung und Überwachung des Gesundheitszustands durch Untersuchung,
 - 2. zur Vornahme operativer Eingriffe,
 - 3. zur Vorbeugung, Besserung und Heilung von Krankheiten durch Behandlung,
-- 4. zur Entbindung oder
-- 5. für Maßnahmen medizinischer Fortpflanzungshilfe
+- 4. zur Entbindung,
+- 5. für Maßnahmen medizinischer Fortpflanzungshilfe oder
+- 6. zur Bereitstellung von Organen zum Zweck der Transplantation
 bestimmt sind.
 (2) Ferner sind als Krankenanstalten auch Einrichtungen anzusehen, die zur ärztlichen Betreuung und besonderen Pflege von chronisch Kranken bestimmt sind.
 
@@ -92,14 +93,14 @@ ferner müssen Einrichtungen für Anästhesiologie, für Hämodialyse, für Stra
 Die Einrichtung reduzierter Organisationsformen ist mit Ausnahme von Departments für Psychosomatik (Z 1 lit. d und e) nur in begründeten Ausnahmefällen, etwa zur Abdeckung von Versorgungslücken in peripheren Regionen oder zur Herstellung einer regional ausgewogenen Versorgung zulässig, wenn der wirtschaftliche Betrieb einer Abteilung mangels ausreichender Auslastung nicht erwartet werden kann.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40134466","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
+<!-- {"label":"§ 2b","id":"NOR40143485","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
 
 **Fachrichtungsbezogene Organisationsformen**
 § 2b. (1) Abteilungen sind bettenführende Einrichtungen, die zeitlich uneingeschränkt zu betreiben sind und die im Rahmen der Abdeckung des fachrichtungsbezogenen Versorgungsbedarfs der Bevölkerung in ihrem Einzugsbereich nach Maßgabe des § 8 Abs. 1 die jederzeitige Verfügbarkeit fachärztlicher Akutversorgung anstaltsbedürftiger Personen im jeweiligen Sonderfach sicherzustellen haben.
 (2) Neben Abteilungen bzw. an Stelle von Abteilungen können nach Maßgabe des § 2a Abs. 5 folgende fachrichtungsbezogene Organisationsformen als Organisationseinheiten vorgehalten werden:
 - 1. Departments als bettenführende Einrichtungen mit eingeschränktem Leistungsangebot im Sinne der Leistungsmatrix des ÖSG für Unfallchirurgie (Satellitendepartment) oder Plastische, Ästhetische und Rekonstruktive Chirurgie mit jeweils 15 bis 24 Betten, für Akutgeriatrie/Remobilisation mit mindestens 20 Betten sowie für Psychosomatik und Kinder- und Jugendpsychosomatik mit mindestens 12 Betten. Departments müssen mit Ausnahme von Satellitendepartments für Unfallchirurgie nach Maßgabe des § 8 Abs. 1 zeitlich uneingeschränkt betrieben werden, über mindestens drei Fachärzte der vorgehaltenen Fachrichtung verfügen und im Rahmen einer Fachabteilung innerhalb der Krankenanstalt nach Maßgabe des § 2a Abs. 5 Z 1 eingerichtet werden. Satellitendepartments für Unfallchirurgie sind organisatorisch Teil jener Krankenanstalt, in der sie betrieben werden. Die ärztliche Versorgung der Satellitendepartments ist von einer Abteilung für Unfallchirurgie einer anderen Krankenanstalt oder – im Falle einer Krankenanstalt mit mehreren Standorten – von einer Abteilung für Unfallchirurgie an einem anderen Krankenanstaltenstandort sicherzustellen.
 - 2. Fachschwerpunkte als bettenführende Einrichtungen mit acht bis vierzehn Betten und mit auf elektive Eingriffe eingeschränktem Leistungsangebot im Sinne der Leistungsmatrix des ÖSG für die medizinischen Sonderfächer gemäß § 2a Abs. 5 Z 2. Fachschwerpunkte können eingeschränkte Betriebszeiten aufweisen, wenn außerhalb dieser Betriebszeiten eine Rufbereitschaft sichergestellt ist. Fachschwerpunkte müssen über mindestens zwei Fachärzte der vorgehaltenen Fachrichtung sowie erforderlichenfalls über weitere Fachärzte zur Abdeckung der Rufbereitschaft verfügen und an eine Abteilung derselben Fachrichtung einer anderen Krankenanstalt angebunden sein. Die Einrichtung von Fachschwerpunkten kann in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a und § 2a Abs. 4 in Ergänzung zu den vorzuhaltenden Abteilungen sowie in Schwerpunktkrankenanstalten gemäß § 2a Abs. 1 lit. b auch als Ersatz von vorzuhaltenden Abteilungen erfolgen.
-- 3. Dislozierte Wochenkliniken als bettenführende Einrichtungen, deren ärztliche Versorgung durch eine Abteilung derselben Fachrichtung erfolgt, die in einer anderen Krankenanstalt bzw. an einem anderen Krankenanstaltenstandort eingerichtet ist (Mutterabteilung). Sie dienen zur Durchführung von Behandlungen mit kurzer Verweildauer, wobei das Leistungsangebot auf Basisversorgungsleistungen im Sinne der Leistungsmatrix des ÖSG eingeschränkt ist. Die Einrichtung dislozierter Wochenkliniken ist nur in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a und in Schwerpunktkrankenanstalten gemäß § 2a Abs. 1 lit. b in Ergänzung zu den vorzuhaltenden Abteilungen der Krankenanstalten sowie in Standardkrankenanstalten der Basisversorgung gemäß § 2a Abs. 4 als Ersatz einer Abteilung für Chirurgie sowie in anderen Fachrichtungen ergänzend zulässig. Dislozierte Wochenkliniken müssen, sofern die Anstaltsordnung keine abweichenden Regelungen für Feiertage im Sinne des § 6 Abs. 1 lit. b enthält, jedenfalls von Montag früh bis Freitag abends zeitlich uneingeschränkt betrieben werden. Im Bedarfsfall ist durch die Mutterabteilung die erforderliche Weiterbetreuung nicht entlassener Patientinnen und Patienten außerhalb der Betriebszeit sicherzustellen.
+- 3. Dislozierte Wochenkliniken als bettenführende Einrichtungen, deren ärztliche Versorgung durch eine Abteilung derselben Fachrichtung erfolgt, die in einer anderen Krankenanstalt bzw. an einem anderen Krankenanstaltenstandort eingerichtet ist (Mutterabteilung). Sie dienen zur Durchführung von Behandlungen mit kurzer Verweildauer, wobei das Leistungsangebot auf Basisversorgungsleistungen im Sinne der Leistungsmatrix des ÖSG eingeschränkt ist. Die Einrichtung dislozierter Wochenkliniken ist nur in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a und in Schwerpunktkrankenanstalten gemäß § 2a Abs. 1 lit. b in Ergänzung zu den vorzuhaltenden Abteilungen der Krankenanstalten sowie in Standardkrankenanstalten der Basisversorgung gemäß § 2a Abs. 4 als Ersatz einer Abteilung für Chirurgie sowie in anderen Fachrichtungen ergänzend zulässig. Dislozierte Wochenkliniken müssen, sofern die Anstaltsordnung keine abweichenden Regelungen für Feiertage im Sinne des § 6 Abs. 1 lit. d enthält, jedenfalls von Montag früh bis Freitag abends zeitlich uneingeschränkt betrieben werden. Im Bedarfsfall ist durch die Mutterabteilung die erforderliche Weiterbetreuung nicht entlassener Patientinnen und Patienten außerhalb der Betriebszeit sicherzustellen.
 - 4. Dislozierte Tageskliniken als bettenführende Einrichtungen an Standorten von Krankenanstalten ohne vollstationäre bettenführende Einrichtung (Abteilung, Department oder Fachschwerpunkt) desselben Sonderfaches mit einem auf tagesklinisch elektiv erbringbare konservative und operative Leistungen eingeschränkten Leistungsangebot im Sinne der Leistungsmatrix des ÖSG. Dislozierte Tageskliniken können in der betreffenden Krankenanstalt entweder eigenständig geführt und an eine Abteilung derselben Fachrichtung einer anderen Krankenanstalt angebunden werden oder auch als bettenführende Einrichtungen eingerichtet werden, deren ärztliche Versorgung durch eine Abteilung derselben Fachrichtung erfolgt, die in einer anderen Krankenanstalt bzw. an einem anderen Krankenanstaltenstandort eingerichtet ist (Mutterabteilung). Sie weisen eingeschränkte Betriebszeiten auf. Außerhalb der Betriebszeit ist jedenfalls die erforderliche postoperative und konservative Nachsorge sicherzustellen. Dislozierte Tageskliniken können in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a und in Schwerpunktkrankenanstalten gemäß § 2a Abs. lit. b in Ergänzung zu den vorzuhaltenden Abteilungen sowie in Standardkrankenanstalten gemäß § 2a Abs. 4 als Ersatz einer Abteilung für Chirurgie sowie in anderen Fachrichtungen ergänzend eingerichtet werden.
 
 ## § 2c
@@ -198,6 +199,22 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (2) Eine erteilte Genehmigung ist zu widerrufen, wenn eine der Voraussetzungen des Abs. 1 nicht oder nicht mehr vorliegt.
 (3) Bei der dislozierten Führung von Abteilungen oder sonstigen Organisationseinheiten einer im Ausland gelegenen Krankenanstalt in einer österreichischen Krankenanstalt hat ausschließlich die Behandlung und Pflege von Pfleglingen der im Ausland gelegenen Krankenanstalt und ausschließlich durch Personal dieser Krankenanstalt sowie unter der Leitung der im Ausland gelegenen Krankenanstalt zu erfolgen.
 
+## § 3e
+<!-- {"label":"§ 3e","id":"NOR40143493","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
+
+**Entnahmeeinheiten**
+§ 3e. (1) Entnahmeeinheiten sind rechtskräftig bewilligte Krankenanstalten, die die Bereitstellung von Organen im Sinne des Organtransplantationsgesetzes, BGBl. I Nr. 108/2012, in der jeweils geltenden Fassung, durchführen oder koordinieren.
+(2) Die Entnahmeeinheit kann sich auch mobiler Teams bedienen, die die Entnahme von Organen in den Räumlichkeiten anderer Krankenanstalten durchführen oder koordinieren.
+(3) Der Träger der Entnahmeeinheit hat sicherzustellen, dass im Rahmen des Qualitätssystems zumindest Standardarbeitsanweisungen (Standard Operating Procedures-SOPs), Leitlinien, Ausbildungs- oder Referenzhandbücher sowie Aufzeichnungen zur Sicherstellung der Rückverfolgbarkeit von Organen dokumentiert werden. Die Dokumentation hat eine nach dem Stand der Wissenschaft lückenlose Nachvollziehbarkeit der Transplantationskette von der Spende bis zur Transplantation oder Entsorgung, soweit dies in den Aufgabenbereich der Entnahmeeinheit fällt, sicherzustellen und ist für einen Zeitraum von mindestens 30 Jahren aufzubewahren.
+
+## § 3f
+<!-- {"label":"§ 3f","id":"NOR40143494","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
+
+**Transplantationszentren**
+§ 3f. (1) Transplantationszentren sind Krankenanstalten, die Transplantationen im Sinne des Organtransplantationsgesetzes vornehmen und deren von der jeweiligen Landesregierung gemäß dem jeweiligen Landeskrankenanstaltengesetz erteilte Bewilligung dieses Leistungsangebot umfasst.
+(2) Das Transplantationszentrum hat sich vor der Durchführung einer Transplantation zu vergewissern, dass hinsichtlich Organ- und Spendercharakterisierung sowie Konservierung und Transport der entnommenen Organe die Bestimmungen des Organtransplantationsgesetzes eingehalten wurden.
+(3) Der Träger des Transplantationszentrums hat sicherzustellen, dass im Rahmen des Qualitätssystems zumindest Standardarbeitsanweisungen (Standard Operating Procedures-SOPs), Leitlinien, Ausbildungs- oder Referenzhandbücher sowie Aufzeichnungen zur Sicherstellung der Rückverfolgbarkeit von Organen geführt werden. Die Dokumentation hat eine nach dem Stand der Wissenschaft lückenlose Nachvollziehbarkeit der Transplantationskette von der Spende bis zur Transplantation oder Entsorgung, soweit dies in den Aufgabenbereich des Transplantationszentrums fällt, sicherzustellen und ist für einen Zeitraum von mindestens 30 Jahren aufzubewahren.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40060862","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
@@ -252,7 +269,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (4) Die Versicherer sind verpflichtet, der Landesregierung unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen der Landesregierung über solche Umstände Auskunft zu erteilen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40134458","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40143486","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
 
 **Anstaltsordnung.**
 § 6. (1) Der innere Betrieb der Krankenanstalt wird durch die Anstaltsordnung geregelt. Die Landesgesetzgebung hat nähere Vorschriften über den Inhalt der Anstaltsordnung zu erlassen, die insbesondere zu enthalten hat:
@@ -267,7 +284,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (2) Die einzelnen Organisationseinheiten und Pflegegruppen sind hinsichtlich ihrer Bettenanzahl unter Berücksichtigung des Faches und des Fortschrittes der Medizin in einer überschaubaren Größe zu halten. Sofern Betten für Pfleglinge von Organisationseinheiten verschiedener Sonderfächer zur Verfügung stehen (interdisziplinär geführte Bereiche), ist durch geeignete Maßnahmen sicherzustellen, dass die Pfleglinge jederzeit zweifelsfrei einer bestimmten fachrichtungsspezifischen Organisationseinheit zugeordnet werden können.(3) Die Anstaltsordnung darf keine Bestimmungen enthalten, die die Durchführung eines straflosen Schwangerschaftsabbruchs oder die Mitwirkung daran verbieten oder die Weigerung, einen solchen Schwangerschaftsabbruch durchzuführen oder daran mitzuwirken, mit nachteiligen Folgen verbinden.
 (4) Die Anstaltsordnung für eine Krankenanstalt, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dient, hat die Bedürfnisse der Forschung und Lehre zu berücksichtigen. Vor ihrer Genehmigung hat der Träger der Krankenanstalt das Rektorat der Medizinischen Universität zu hören.
 (5) Die Anstaltsordnungen und jede Änderung derselben bedürfen der Genehmigung durch die Landesregierung.
-(6) Die Anstaltsordnung ist an geeigneter, für das Personal leicht zugänglicher Stelle aufzulegen. Überdies sind die Teile der Anstaltsordnung gemäß Abs. 1 lit. a und b sowie d und e den Pfleglingen zugänglich zu machen.
+(6) Die Anstaltsordnung ist an geeigneter, für das Personal leicht zugänglicher Stelle aufzulegen. Überdies sind die Teile der Anstaltsordnung gemäß Abs. 1 lit. a und b sowie f und g den Pfleglingen zugänglich zu machen.
 (7) Folgende Arten der Betriebsformen sind in Krankenanstalten neben der herkömmlichen Art der fachrichtungsspezifischen und/oder zeitlich durchgängigen Betriebsform möglich:
 - 1. Interdisziplinär geführte Bereiche zur Behandlung von Pfleglingen aus verschiedenen Sonderfächern, die in der Krankenanstalt in einer der fachrichtungsbezogenen Organisationsformen gemäß § 2b vorgehalten werden. Es ist sicherzustellen, dass die Pfleglinge jederzeit zweifelsfrei einem bestimmten Sonderfach zugeordnet werden können.
 - 2. Als Wochenklinik geführte Bettenbereiche für stationäre Behandlungen von Fällen, in denen die Entlassung innerhalb der bewilligten Betriebszeit zu erwarten ist. Wochenkliniken können fachspezifisch oder interdisziplinär im Sinne der Z 1 betrieben werden.
@@ -406,15 +423,15 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (4) Die Landesgesetzgebung hat sicherzustellen, dass Lagerung und Verteilung von Blut und Blutbestandteilen durch Blutdepots den Anforderungen nach Artikel 29e der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates vom 27. Jänner 2003, zur Festlegung von Qualitäts- und Sicherheitsstandards für die Gewinnung, Testung, Verarbeitung, Lagerung und Verteilung von menschlichem Blut und Blutbestandteilen entspricht.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40010395","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 9","id":"NOR40143487","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
 
 **Verschwiegenheitspflicht.**
-§ 9. (1) Für die bei Trägern von Krankenanstalten und in Krankenanstalten beschäftigten Personen sowie für die Mitglieder von Ausbildungskommissionen (§ 8 Abs. 4) und für die Mitglieder von Kommissionen gemäß § 8c besteht Verschwiegenheitspflicht, sofern ihnen nicht schon nach anderen gesetzlichen oder dienstrechtlichen Vorschriften eine solche Verschwiegenheitspflicht auferlegt ist. Die Verpflichtung zur Verschwiegenheit erstreckt sich auf alle den Gesundheitszustand betreffenden Umstände sowie auf die persönlichen, wirtschaftlichen und sonstigen Verhältnisse der Pfleglinge, die ihnen in Ausübung ihres Berufes bekannt geworden sind, bei Eingriffen gemäß § 62a auch auf die Person des Spenders und des Empfängers.
+§ 9. (1) Für die bei Trägern von Krankenanstalten und in Krankenanstalten beschäftigten Personen sowie für die Mitglieder von Ausbildungskommissionen (§ 8 Abs. 4) und für die Mitglieder von Kommissionen gemäß § 8c besteht Verschwiegenheitspflicht, sofern ihnen nicht schon nach anderen gesetzlichen oder dienstrechtlichen Vorschriften eine solche Verschwiegenheitspflicht auferlegt ist. Die Verpflichtung zur Verschwiegenheit erstreckt sich auf alle den Gesundheitszustand betreffenden Umstände sowie auf die persönlichen, wirtschaftlichen und sonstigen Verhältnisse der Pfleglinge, die ihnen in Ausübung ihres Berufes bekannt geworden sind, bei Eingriffen gemäß § 5 des Organtransplantationsgesetzes, BGBl. I Nr. 108/2012 auch auf die Person des Spenders und des Empfängers.
 (2) Durchbrechungen der Verschwiegenheitspflicht bestimmen sich nach den dienst- oder berufsrechtlichen Vorschriften. Im Übrigen besteht die Verschwiegenheitspflicht nicht, wenn die Offenbarung des Geheimnisses nach Art und Inhalt durch ein öffentliches Interesse, insbesondere durch Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege gerechtfertigt ist.
 (3) Durch die Landesgesetzgebung sind Vorschriften über die Ahndung von Zuwiderhandlungen gegen die Verschwiegenheitspflicht zu erlassen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40112681","since":"2009-12-17","amended_by":"BGBl. I Nr. 124/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40143488","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
 
 **Führung von Krankengeschichten und sonstigen Vormerkungen**
 § 10. (1) Durch die Landesgesetzgebung sind die Krankenanstalten zu verpflichten:
@@ -425,9 +442,9 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 - 3. die Krankengeschichten mindestens 30 Jahre, allenfalls in Mikrofilmen in doppelter Ausfertigung oder auf anderen gleichwertigen Informationsträgern, deren Lesbarkeit für den Aufbewahrungszeitraum gesichert sein muss, aufzubewahren; für Röntgenbilder und andere Bestandteile von Krankengeschichten, deren Beweiskraft nicht 30 Jahre hindurch gegeben ist, sowie bei ambulanter Behandlung kann durch die Landesgesetzgebung eine kürzere Aufbewahrungsfrist, mindestens jedoch zehn Jahre vorgesehen werden;
 - 4. den Gerichten und Verwaltungsbehörden in Angelegenheiten, in denen die Feststellung des Gesundheitszustandes für eine Entscheidung oder Verfügung im öffentlichen Interesse von Bedeutung ist, ferner den Sozialversicherungsträgern und Organen von Landesgesundheitsfonds im Sinne der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens bzw. von diesen beauftragten Sachverständigen, soweit dies zur Wahrnehmung der diesen obliegenden Aufgaben erforderlich ist, sowie einweisenden oder weiterbehandelnden Ärzten oder Zahnärzten oder Krankenanstalten kostenlos Kopien von Krankengeschichten und ärztlichen Äußerungen über den Gesundheitszustand von Pfleglingen zu übermitteln;
 - 5. den mit dem öffentlichen Gesundheitsdienst betrauten Behörden alle Mitteilungen zu erstatten, die zur Einhaltung zwischenstaatlicher Verpflichtungen und zur Überwachung der Einhaltung bestehender Vorschriften erforderlich sind.
-- 6. über Entnahmen nach § 62a und § 4 Abs. 5 Gewebesicherheitsgesetz, BGBl. I Nr. 49/2008, Niederschriften zur Krankengeschichte aufzunehmen und gemäß Z 3 zu verwahren;
+- 6. über Entnahmen nach § 5 Organtransplantationsgesetz, BGBl. I Nr. 108/2012 und § 4 Abs. 5 Gewebesicherheitsgesetz, BGBl. I Nr. 49/2008, Niederschriften zur Krankengeschichte aufzunehmen und gemäß Z 3 zu verwahren;
 - 7. bei der Führung der Krankengeschichte Patientenverfügungen (§ 2 Abs. 1 Patientenverfügungsgesetz, BGBl. I Nr. 55/2006) des Pfleglings zu dokumentieren;
-- 8. im Rahmen der Krankengeschichte allfällige Widersprüche gemäß § 44 und § 62a Abs. 1 zu dokumentieren.
+- 8. im Rahmen der Krankengeschichte allfällige Widersprüche gemäß § 44 und § 5 Abs. 1 Organtransplantationsgesetz, BGBl. I Nr. 108/2012 zu dokumentieren.
 (2) Die Abgabe wissenschaftlich begründeter Gutachten wird durch die Bestimmungen des Abs. 1 nicht berührt.
 (3) Die Führung der Krankengeschichte obliegt hinsichtlich der Aufzeichnungen
 - 1. gemäß Abs. 1 Z 2 lit. a dem für die ärztliche Behandlung verantwortlichen Arzt, gegebenenfalls dem für die zahnärztliche Behandlung Verantwortlichen, und
@@ -1167,18 +1184,18 @@ für jedes der so bestellten Mitglieder der Bundesgesundheitskommission kann ein
 zu veröffentlichen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40120530","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 60","id":"NOR40143489","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
 
 **Hauptstück E.**
 **Sanitäre Aufsicht.**
 § 60. (1) Die Bezirksverwaltungsbehörden haben unter Beiziehung der ihnen als Gesundheitsbehörde beigegebenen oder zur Verfügung stehenden Amtsärzte in den Krankenanstalten und Kuranstalten ihres örtlichen Wirkungsbereiches die Einhaltung der sanitären Vorschriften, die auf Grund des Ersten Teiles dieses Bundesgesetzes erlassen wurden, zu überwachen.
-(2) Zur Überwachung ist Organen der örtlich zuständigen Bezirksverwaltungsbehörden jederzeit - bei Krankenanstalten in der Betriebsform selbständiger Ambulatorien und Kuranstalten während der Betriebszeit - auch unangemeldet zu allen Räumlichkeiten, Apparaten, sonstigen Anlagen und Einrichtungen der Krankenanstalt bzw. Kuranstalt Zutritt zu gewähren. Auf ihr Verlangen ist diesen Organen in alle Unterlagen Einsicht zu gewähren, die den Betrieb der Anstalt betreffen. Die Einsicht nehmenden Organe sind auch berechtigt, von den eingesehenen Unterlagen kostenlos Abschriften und Kopien herzustellen.
+(2) Zur Überwachung ist Organen der örtlich zuständigen Bezirksverwaltungsbehörden jederzeit – bei Krankenanstalten in der Betriebsform selbständiger Ambulatorien und Kuranstalten während der Betriebszeit – auch unangemeldet zu allen Räumlichkeiten, Apparaten, sonstigen Anlagen und Einrichtungen der Krankenanstalt bzw. Kuranstalt Zutritt zu gewähren. Auf ihr Verlangen ist diesen Organen in alle Unterlagen Einsicht zu gewähren, die den Betrieb der Anstalt betreffen. Die Einsicht nehmenden Organe sind auch berechtigt, von den eingesehenen Unterlagen kostenlos Abschriften und Kopien herzustellen.
 (3) Die Einschau ist möglichst zugleich mit den nach anderen Rechtsvorschriften erforderlichen Überprüfungen durchzuführen. In der Anstalt vorhandene, in Erfüllung von Verpflichtungen nach anderen Rechtsvorschriften eingeholte, aktuelle Befunde und Gutachten sind dabei so weit als möglich zu berücksichtigen.
 (4) Abs. 2 gilt nicht für Krankenanstalten in der Betriebsform selbständiger Ambulatorien, sofern sie sich einer regelmäßigen Überprüfung durch die Österreichische Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin oder einer vergleichbaren als Überwachungsstelle im Einvernehmen mit dem Bundesminister für Gesundheit akkreditierten Einrichtung, hinsichtlich Zahnambulatorien durch die Einrichtung für Qulaitätssicherung gemäß § 50 Zahnärztekammergesetz (ZÄKG), BGBl. I Nr. 154/2005, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 57/2009, unterziehen, und diese Überprüfung
 - 1. sich auf Einhaltung der sanitären Vorschriften, die auf Grund des Ersten Teiles dieses Bundesgesetzes erlassen wurden, bezieht,
 - 2. unter Beachtung von einschlägigen Richtlinien und Leitlinien nach dem Gesundheitsqualitätsgesetz, BGBl. I Nr. 179/2004, erfolgt, und
 - 3. den Empfehlungen nach § 118b Abs. 8 Ärztegesetz 1998, BGBl. I Nr. 169, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 61/2010, hinsichtlich Zahnambulatorien der Qualitätssicherungsverordnung gemäß § 52 ZÄKG, entspricht.
-Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des entsprechenden Vertrages mit der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin oder der akkreditierten Überwachungsstelle, hinsichtlich Zahnambulatorien mit der Einrichtung für Qualitätssicherung gemäß § 50 ZÄKG, der örtlich zuständigen Bezirksverwaltungsbehörde zu melden und die Überprüfungsberichte zu übermitteln.“
+Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des entsprechenden Vertrages mit der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin oder der akkreditierten Überwachungsstelle, hinsichtlich Zahnambulatorien mit der Einrichtung für Qualitätssicherung gemäß § 50 ZÄKG, der örtlich zuständigen Bezirksverwaltungsbehörde zu melden und die Überprüfungsberichte zu übermitteln.Die Überprüfung umfasst auch die Überprüfung des Arzneimittelvorrats nach § 20 Abs. 2.
 (5) Erlangt eine Bezirksverwaltungsbehörde davon Kenntnis, dass in einer Krankenanstalt oder Kuranstalt ihres örtlichen Wirkungsbereiches sanitäre Vorschriften im Sinne des Abs. 1 verletzt werden bzw. verletzt wurden, so hat sie hievon unverzüglich den Landeshauptmann zu benachrichtigen. Ist nach den der Bezirksverwaltungsbehörde bekannt gewordenen Umständen damit zu rechnen, dass eine Gefährdung des Lebens oder der Gesundheit von Pfleglingen einer Krankenanstalt bzw. Kurgästen einer Kuranstalt gegeben ist, so hat sie unverzüglich eine Einschau in der Krankenanstalt bzw. Kuranstalt gemäß Abs. 2 vorzunehmen und dem Landeshauptmann hievon zu berichten.
 (6) Auf Verlangen des Bundesministers für Gesundheit und Frauen ist der Einschau ein Bediensteter des Bundesministeriums für Gesundheit und Frauen oder ein von diesem benannter Sachverständiger beizuziehen.
 (7) Bei grenzüberschreitenden Kooperationen (§ 3b) prüfen die Organe der sanitären Aufsicht auch auf Ersuchen der jeweiligen ausländischen Behörde, ob Maßnahmen der sanitären Aufsicht zu setzen sind. Sofern dies aufgrund konkreter Umstände geboten ist, haben ebenso bei grenzüberschreitenden Kooperationen die zur sanitären Aufsicht verpflichteten Behörden an die zuständigen ausländischen Behörden Ersuchen zu richten, Maßnahmen zu setzen, die der sanitären Aufsicht entsprechen, sowie von deren Ergebnis informiert zu werden.
@@ -1195,59 +1212,16 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (2) Der Versuch ist strafbar.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40096665","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
+<!-- {"label":"§ 62a","id":"NOR40143490","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
 
 **Hauptstück F**
-**Entnahme von Organen oder Organteilen Verstorbener zum Zwecke der Transplantation**
-§ 62a. (1) Es ist zulässig, Verstorbenen einzelne Organe oder Organteile zu entnehmen, um durch deren Transplantation das Leben eines anderen Menschen zu retten oder dessen Gesundheit wiederherzustellen. Die Entnahme ist unzulässig, wenn den Ärzten eine Erklärung vorliegt, mit der der Verstorbene oder, vor dessen Tod, sein gesetzlicher Vertreter eine Organspende ausdrücklich abgelehnt hat. Eine Erklärung liegt auch vor, wenn sie in dem bei der Gesundheit Österreich GesmbH, Geschäftsbereich ÖBIG, geführten Widerspruchsregister eingetragen ist. Die Entnahme darf nicht zu einer die Pietät verletzenden Verunstaltung der Leiche führen.
-(2) Die Entnahme darf erst durchgeführt werden, wenn ein zur selbständigen Berufsausübung berechtigter Arzt den eingetretenen Tod festgestellt hat. Dieser Arzt darf weder die Entnahme noch die Transplantation durchführen. Er darf an diesen Eingriffen auch sonst nicht beteiligt oder durch sie betroffen sein.
-(3) Die Entnahme darf nur in Krankenanstalten vorgenommen werden, die die Voraussetzungen des § 16 Abs. 1 lit. a und c bis g erfüllen.
-(4) Organe oder Organteile Verstorbener dürfen nicht Gegenstand von Rechtsgeschäften sein, die auf Gewinn gerichtet sind.
-(5) Die Entnahme von Organen und Organteilen Verstorbener zum Zwecke der Transplantation hat Vorrang vor der Entnahme von Zellen und Gewebe zur Anwendung beim Menschen. Der Bedarf an Organen und Organteilen Verstorbener zum Zwecke der Transplantation darf nicht durch eine Entnahme von Zellen und Gewebe zur Anwendung beim Menschen beeinträchtigt werden.
+**Konsumentenschutz**
+§ 62a. Hat ein Pflegling seine Vertragserklärung während seines Aufenthalts in der Krankenanstalt abgegeben, so ist diese unwirksam, wenn sie unter solchen Umständen abgegeben wurde, die einen Rücktritt gemäß § 3 Konsumentenschutzgesetz, BGBl. Nr. 149/1979, in der geltenden Fassung, rechtfertigen.
 
 ## § 62b
-<!-- {"label":"§ 62b","id":"NOR40010412","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 62b","id":"NOR40143491","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
 
-§ 62b. Angaben über die Person von Spender bzw. Empfänger sind vom Auskunftsrecht gemäß § 26 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, ausgenommen.
-
-## § 62c
-<!-- {"label":"§ 62c","id":"NOR40096666","since":"2008-03-20"} -->
-
-§ 62c. (1) Wer dem § 62a zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 36.340 Euro zu bestrafen.
-(2) Der Versuch ist strafbar.
-
-## § 62d
-<!-- {"label":"§ 62d","id":"NOR40093980","since":"2008-01-01"} -->
-
-**Widerspruchsregister**
-§ 62d. (1) Das Widerspruchsregister (§ 62a Abs. 1) dient dem Zweck, auf Verlangen von Personen, die eine Organspende ausdrücklich ablehnen, den Widerspruch gesichert zu dokumentieren, um eine Organentnahme in Österreich wirksam zu verhindern.
-(2) Die Verarbeitung personenbezogener Daten im Widerspruchsregister hat auf Verlangen der Person, die eine Organspende ausdrücklich ablehnen will, zu erfolgen. Dieses muss die Unterschrift der Person tragen. Mit dem Verlangen erfolgt die Zustimmung zur Verarbeitung der Daten.
-(3) Im Widerspruchsregister können folgende Daten der Person, die einen Widerspruch erklärt hat oder für die ein Widerspruch erklärt wurde, verarbeitet werden: Name, Geburtsdatum, Geschlecht, Sozialversicherungsnummer, Adresse, gegebenenfalls Name des gesetzlichen Vertreters.
-(4) Über die erfolgte Eintragung wird durch die Gesundheit Österreich GesmbH eine Eintragungsbestätigung ausgestellt. Der Widerspruch gegen eine Organentnahme und die damit verbundene Zustimmung zur Verarbeitung der Daten im Widerspruchsregister kann jederzeit schriftlich widerrufen werden. In diesem Fall ist die Eintragung unverzüglich zu löschen.
-(5) Die Gesundheit Österreich GesmbH hat für den Betrieb des Widerspruchsregisters Datensicherheitsmaßnahmen gemäß §§ 14f Datenschutzgesetz 2000 zu ergreifen. Es ist eine Datensicherheitsvorschrift, in der sämtliche für den Betrieb des Widerspruchsregisters erforderliche Datensicherheitsmaßnahmen anzuordnen sind, zu erlassen.
-(6) Die Zugriffsberechtigungen sind für die zugriffsberechtigten Mitarbeiter der Gesundheit Österreich GesmbH individuell zuzuweisen. Eine Zugriffsberechtigung auf das Widerspruchsregister darf nur eingeräumt werden, wenn die Zugriffsberechtigten über die Bestimmungen gemäß § 15 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, und die Datensicherheitsvorschrift nach Abs. 5 belehrt wurden.
-(7) Zugriffsberechtigte sind von der weiteren Ausübung ihrer Zugriffsberechtigung auszuschließen, wenn sie diese zur weiteren Erfüllung der ihnen übertragenen Aufgaben nicht mehr benötigen oder sie die Daten nicht entsprechend ihrer Zweckbestimmung verwenden.
-(8) Es ist sicherzustellen, dass Identität und Rolle der Zugriffsberechtigten bei jedem Zugriff dem Stand der Technik entsprechend nachgewiesen und dokumentiert wird.
-(9) Es ist sicherzustellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende, Wirtschaftlichkeitsüberlegungen berücksichtigende Vorkehrungen getroffen werden, um eine Vernichtung oder Veränderung der Daten durch Programmstörungen (Viren) zu verhindern.
-(10) Alle im Bereich des Widerspruchsregisters durchgeführten Datenverwendungsvorgänge, wie Eintragungen, Änderungen, Abfragen und Übermittlungen sind zu protokollieren.
-
-## § 62e
-<!-- {"label":"§ 62e","id":"NOR40093981","since":"2008-01-01"} -->
-
-**Verpflichtung der Krankenanstalten**
-§ 62e. Jede nach § 62a Abs. 3 zur Entnahme berechtigte Krankenanstalt ist verpflichtet, vor einer Entnahme von Organen, Organteilen oder Zellen und Gewebe bei Verstorbenen durch eine Anfrage bei der Gesundheit Österreich GesmbH sicherzustellen, dass keine Eintragung eines Widerspruchs im Widerspruchsregister vorliegt.
-
-## § 62f
-<!-- {"label":"§ 62f","id":"NOR40093979","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
-
-**Hauptstück G**
-**Konsumentenschutz**
-§ 62f. Hat ein Pflegling seine Vertragserklärung während seines Aufenthalts in der Krankenanstalt abgegeben, so ist diese unwirksam, wenn sie unter solchen Umständen abgegeben wurde, die einen Rücktritt gemäß § 3 Konsumentenschutzgesetz, BGBl. Nr. 149/1979, in der geltenden Fassung, rechtfertigen.
-
-## § 62g
-<!-- {"label":"§ 62g","id":"NOR40120534","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
-
-§ 62g. Wenn eine bettenführende Krankenanstalt gemäß § 3 Abs. 2a oder ein selbstständiges Ambulatorium gemäß § 3a Abs. 4 sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der Pflegling vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Krankenanstalt über das bewilligte Leistungsangebot hinaus Leistungen erbringt.
+§ 62b. Wenn eine bettenführende Krankenanstalt gemäß § 3 Abs. 2a oder ein selbstständiges Ambulatorium gemäß § 3a Abs. 4 sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der Pflegling vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Krankenanstalt über das bewilligte Leistungsangebot hinaus Leistungen erbringt.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12130430","since":"1957-01-08"} -->
@@ -1274,7 +1248,7 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 § 64a. Soweit in diesem Bundesgesetz bei personenbezogenen Bezeichnungen nur die männlichen Formen angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40134465","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
+<!-- {"label":"§ 65","id":"NOR40143492","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
 
 § 65. (1) Dieses Bundesgesetz tritt gegenüber den Bundesländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
 (2) Die Ausführungsgesetze der Bundesländer zu den im Ersten Teil dieses Bundesgesetzes enthaltenen grundsatzgesetzlichen Bestimmungen sind binnen Jahresfrist, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
@@ -1289,6 +1263,7 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (4g) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den § 2a Abs. 1 lit. a und b sowie Abs. 3 bis 5, § 2b, § 2c, § 5b Abs. 1 und 6, § 6 Abs. 1, 2 und 7, § 8 Abs. 1, § 10a Abs. 2 Z 4 und 6 sowie Abs. 3 bis 5, § 18 Abs. 2 und § 40 Abs. 1 lit. c und d in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2011 innerhalb von sechs Monaten zu erlassen.
 (4h) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass die vor dem 1. Jänner 2012 im Rahmen von Abteilungen für Chirurgie eingerichteten Departments für Unfallchirurgie bis 31. Dezember 2015 in Satellitendepartments gemäß § 2a Abs. 5 Z 1 lit. a umzuwandeln sind.
 (4i) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass die vor dem 1. Jänner 2012 im Rahmen von Abteilungen für Chirurgie eingerichteten Departments für Mund-, Kiefer- und Gesichtschirurgie bis 31. Dezember 2015 in Fachschwerpunkte gemäß § 2a Abs. 5 Z 2 umzuwandeln sind.
+(4j) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den §§ 1, 2b Abs. 2 Z 3, 3e, 3f und 6 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2012 innerhalb von sechs Monaten zu erlassen.
 (5) Mit der Wahrnehmung der Rechte des Bundes gemäß Artikel 15 Abs. 8 B-VG hinsichtlich des Ersten Teiles ist der Bundesminister für Gesundheit und Frauen betraut.
 (6) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich § 27a in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 steht dem Bundesminister für Gesundheit und Frauen zu.
 
