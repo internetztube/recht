@@ -56,7 +56,7 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (4) Zur Sicherstellung der fachlichen Unabhängigkeit der Gesellschaft haben die Beschäftigten und die Mitglieder in den wissenschaftlichen Beiräten alle Beziehungen zu Interessenvertretungen, Auftraggebern/Auftraggeberinnen, insbesondere der pharmazeutischen Industrie und der Medizinprodukteindustrie einschließlich Art und Höhe allfälliger Zuwendungen offenzulegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40080791","since":"2006-08-01"} -->
+<!-- {"label":"§ 4","id":"NOR40143498","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
 
 **Aufgaben der Gesellschaft**
 § 4. (1) Dem Geschäftsbereich ÖBIG obliegen im Rahmen der Erarbeitung von Informationsgrundlagen, Methoden und Instrumenten betreffend überregionale oder bundesweite Planungs-, Steuerungs- und Evaluierungsmaßnahmen im Gesundheitswesen und der Zurverfügungstellung derselben an den Entscheidungsträger folgende Aufgaben:
@@ -65,9 +65,9 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 - 3. Erstellung von Expertisen aus gesundheitsstrukturpolitischer Sicht für die Konzeption und Weiterentwicklung von leistungsorientierten Vergütungssystemen,
 - 4. Erarbeitung von Methoden zur Erfassung, Darstellung, Analyse und Auswertung von Daten, die für den Gesundheitszustand der Bevölkerung von Bedeutung sind,
 - 5. Konzeption und Koordination der Umsetzung von Vorsorgeprogrammen und Behandlungsmaßnahmen mit überregionaler Bedeutung gemäß Art. 28 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens,
-- 6. Koordination und Abwicklung von Vorhaben im Bereich des Organ- und des Stammzelltransplantationswesens,
+- 6. Koordination und Abwicklung von Vorhaben im Bereich des Organ- und Stammzelltransplantationswesens, die Organvigilanz und das Berichtswesen im Bereich der Organtransplantation,
 - 7. Entwicklung von Grundlagen für die Weiterentwicklung von Gesundheitsberufen einschließlich Ausarbeitung von Curricula,
-- 8. Führung des IVF-Registers, des Widerspruchsregisters gemäß § 62a Abs. 1 Bundesgesetz über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, und weiterer Register auf dem Gebiet des Gesundheitswesens nach Maßgabe besonderer gesetzlicher Bestimmungen,
+- 8. Führung des IVF-Registers gemäß § 7 des Bundesgesetzes, mit dem ein Fonds zur Finanzierung der In-vitro-Fertilisation eingerichtet wird (IVF-Fonds-Gesetz), BGBl. I Nr. 180/1999 idF BGBl. I Nr. 3/2010, des Widerspruchsregisters gemäß § 6 des Organtransplantationsgesetzes, BGBl. I Nr. 108/2012, und weiterer Register auf dem Gebiet des Gesundheitswesens nach Maßgabe besonderer gesetzlicher Bestimmungen,
 - 9. Führung von Verzeichnissen der zur Ausübung nichtärztlicher Gesundheitsberufe Berechtigten nach Maßgabe besonderer gesetzlicher Bestimmungen,
 - 10. Durchführung internationaler Arzneimittelpreisvergleiche und -analysen als Unterstützung der Preiskommission bei der Ermittlung des EU-Durchschnittspreises gemäß § 351c Abs. 6 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, und
 - 11. Führung der Vergiftungsinformationszentrale.
