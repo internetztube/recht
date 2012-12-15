@@ -78,7 +78,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40124263","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40143940","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Steuersatz**
 § 5. (1) Die Steuer beträgt je Monat bei
@@ -91,7 +91,8 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
     - aa) bis 31. Mai 2000 je Kilowatt der um 24 Kilowatt verringerten Motorleistung 5,50 S, mindestens 55 S, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens 600 S;
     - bb) ab 1. Juni 2000 je Kilowatt der um 24 Kilowatt verringerten Motorleistung 8,30 S, mindestens 83 S, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens 910 S;
     - cc) ab 1. Jänner 2001 je Kilowatt der um 24 Kilowatt verringerten Motorleistung 0,6 Euro, mindestens 6 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens 66 Euro;
-    - dd) für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich ab dem 1. Jänner 1995 die Steuer gemäß sublit. aa, bb und cc um 20 vH, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält;
+    - dd) ab 1. Jänner 2013 je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors 0,6 Euro, mindestens 6 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und Kombinationskraftwagen höchstens 66 Euro;
+    - ee) für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich ab dem 1. Jänner 1995 die Steuer gemäß sublit. aa bis dd um 20 vH, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält;
   - b) mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen für jede angefangene Tonne höchstes zulässiges Gesamtgewicht
 - aa) ab 1. Jänner 1995 80 S,
 mindestens 600 S, höchstens 3 040 S,
@@ -177,7 +178,7 @@ Die für einen Anhänger errechnete Monatssteuer ist bis zum 31. Dezember 2000 j
 (4) Eine gemäß § 2 Abs. 2 Kraftfahrzeugsteuergesetz 1952 zuerkannte Steuerbefreiung gilt hinsichtlich des in der darüber ausgestellten Bescheinigung angeführten Kraftfahrzeuges mit Wirksamkeit ab 1. Mai 1993 auch als Befreiung gemäß § 2 Abs. 1 Z 12, wenn die Bescheinigung dem Finanzamt überreicht wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40072284","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40143942","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Inkrafttreten und Vollziehung**
 § 11. (1) 1. Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
@@ -186,6 +187,7 @@ Die für einen Anhänger errechnete Monatssteuer ist bis zum 31. Dezember 2000 j
 - 4. Die §§ 1 Abs. 1 Z 1; 1 Abs. 1 Z 3; 2 Abs. 2 und 5 Abs. 1 Z 2, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 1996 anzuwenden.
 - 5. § 2 Abs. 1 Z 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 ist auf die Besteuerung von Kraftfahrzeugen anzuwenden, für die der Zulassungsschein und die Kennzeichentafeln nach dem 31. Mai 2000 hinterlegt werden.
 - 6. § 2 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist auf die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 2005 anzuwenden.
+- 7. §§ 2 Abs. 1 Z 10 und Abs. 2, 5 Abs. 2 sowie 7 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, treten mit 1. Jänner 2013 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## Art. 18
