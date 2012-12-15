@@ -108,11 +108,13 @@ erteilt werden.
 (4) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesminister für Gesundheit bis längstens 10. Juni jeden Jahres die zur Berichterstattung über psychotrope Stoffe an den Kontrollrat der Vereinten Nationen erforderlichen statistischen Daten vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40103174","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40143147","since":"2012-12-15","amended_by":"BGBl. II Nr. 358/2012"} -->
 
 **Behandlung, Verschreibung und Abgabe**
 § 10. (1) Arzneimittel, die psychotrope Stoffe enthalten, dürfen nur nach den Erkenntnissen und Erfahrungen der medizinischen, zahnmedizinischen oder veterinärmedizinischen Wissenschaft verschrieben, abgegeben oder im Rahmen einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung am oder im menschlichen oder tierischen Körper unmittelbar zur Anwendung gebracht werden.
 (2) Der Arzt oder Zahnarzt darf pro Verschreibung höchstens den sich aus der Fachinformation ergebenden Bedarf für zwei Monate, den der Patient hinsichtlich eines Arzneimittels, das einen psychotropen Stoffe enthält, hat, in der hiefür in Betracht kommenden Packungsgröße verschreiben. Erweisen sich diese Mengen für einen Patienten als unzureichend, so ist die Verschreibung vom Arzt oder Zahnarzt durch den Vermerk „necesse est“ zu kennzeichnen.
+(3) Der Bundesminister für Gesundheit kann für einzelne psychotrope Stoffe mittels Vermerks in der Anlage 1 anordnen, dass sie nur auf Suchtgiftrezept (Suchtgift-Einzelverschreibung) verschrieben werden dürfen. In diesen Fällen gelten die §§ 17 Abs. 2, 18, 19, 20 Abs. 1 bis 3 sowie 23 Abs. 1 der Suchtgiftverordnung, BGBl. II Nr. 374/1997, in der jeweils geltenden Fassung, soweit sie sich nicht auf die Substitutionsbehandlung beziehen, mit der Maßgabe, dass die Verschreibung anstelle eines Suchtgiftes einen psychotropen Stoff, für den die Anordnung gilt, zum Gegenstand hat.
+(4) Bei Verschreibung von Arzneimitteln, die psychotrope Stoffe aus der Gruppe der Benzodiazepine enthalten, darf keine wiederholte Abgabe angeordnet werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40113842","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
