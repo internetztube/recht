@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Ziel dieses Gesetzes ist die Schaffung eines Rahmens zum Auf- und Ausbau der auf Grund der Richtlinie 2007/2/EG zur Schaffung einer Geodateninfrastruktur in der Europäischen Gemeinschaft (INSPIRE), ABl. Nr. L 108 vom 25. April 2007 S. 1 (im Folgenden: INSPIRE-Richtlinie), erforderlichen Geodateninfrastruktur des Bundes für Zwecke der Umweltpolitik und anderer politischer Maßnahmen oder Tätigkeiten, die direkte oder indirekte Auswirkungen auf die Umwelt haben können.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40116347","since":"2010-03-02"} -->
+<!-- {"label":"§ 2","id":"NOR40143427","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **Geltungsbereich**
 § 2. (1) Dieses Gesetz ist auf Geodatensätze anzuwenden, die
@@ -36,18 +36,18 @@ vorhanden sind oder für eine solche Geodatenstelle oder einen solchen Dritten b
 Dieses Gesetz ist außerdem auf Geodatendienste anzuwenden, die sich auf Daten der im ersten Satz genannten Geodatensätze beziehen.
 (2) Sind von einem Geodatensatz nach Abs. 1 identische Kopien vorhanden, so gilt dieses Gesetz nur für die Referenzversion, von der die Kopien abgeleitet sind.
 (3) Bestehen Rechte geistigen Eigentums Dritter an Geodatensätzen oder -diensten, so können für diese Geodatensätze und -dienste nur dann Maßnahmen nach diesem Gesetz getroffen werden, wenn diesen der Dritte zustimmt.
-(4) Wenn es sich bei einer öffentlichen Geodatenstelle gemäß § 3 Abs. 1 Z 9 lit. a bis c und e um eine Einrichtung der untersten Verwaltungsebene handelt, so ist auf Geodatensätze und -dienste, die bei einer solchen Stelle vorhanden sind oder für eine solche Stelle bereitgehalten werden, dieses Gesetz nur dann anzuwenden, wenn die Sammlung oder Verbreitung dieser Geodatensätze oder -dienste rechtlich vorgeschrieben ist.
+(4) Wenn es sich bei einer öffentlichen Geodatenstelle um eine Einrichtung der untersten Verwaltungsebene handelt, so ist auf Geodatensätze und -dienste, die bei einer solchen Stelle vorhanden sind oder für eine solche Stelle bereitgehalten werden, dieses Gesetz nur dann anzuwenden, wenn die Sammlung oder Verbreitung dieser Geodatensätze oder -dienste rechtlich vorgeschrieben ist.
 (5) Dieses Gesetz lässt insbesondere
 - 1. das Umweltinformationsgesetz (UIG), BGBl. Nr. 495/1993, und das Informationsweiter-verwendungsgesetz (IWG), BGBl. I Nr. 135/2005, sowie
 - 2. die Rechte des geistigen Eigentums
   - a) der öffentlichen Geodatenstellen oder
   - b) der auf landesrechtlichen Bestimmungen beruhenden Stellen im Sinne des Art. 3 Z 9 der INSPIRE-Richtlinie oder
-  - c) der Stellen im Sinne des Art. 3 Z 9 der INSPIRE-Richtlinie eines anderen Mitgliedstaates der Europäischen Gemeinschaft oder diesen gleichgestellten Staates
+  - c) der Stellen im Sinne des Art. 3 Z 9 der INSPIRE-Richtlinie eines anderen Mitgliedstaates der Europäischen Union oder eines den Mitgliedstaaten gleichgestellten Staates
 unberührt.
 (6) Dieses Gesetz schreibt nicht die Erstellung oder Sammlung neuer Geodaten vor.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40116348","since":"2010-03-02"} -->
+<!-- {"label":"§ 3","id":"NOR40143428","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **Begriffsbestimmungen**
 § 3. (1) Für dieses Bundesgesetz gelten folgende Begriffsbestimmungen:
@@ -58,7 +58,7 @@ unberührt.
 - 5. Geoobjekt: die abstrakte Darstellung eines Phänomens der Realwelt in Bezug auf einen bestimmten Standort oder ein geographisches Gebiet;
 - 6. Metadaten: Informationen, die Geodatensätze und –dienste beschreiben und es ermöglichen, diese zu ermitteln, in Verzeichnisse aufzunehmen und zu nutzen;
 - 7. Interoperabilität: im Falle von Geodatensätzen ihre mögliche Kombination und im Falle von Geodatendiensten ihre mögliche Interaktion ohne wiederholtes manuelles Eingreifen und in der Weise, dass das Ergebnis kohärent ist und der Zusatznutzen der Geodatensätze und -dienste erhöht wird;
-- 8. Geo-Portal INSPIRE: eine von der Kommission der Europäischen Gemeinschaften auf Ebene der Europäischen Gemeinschaft geschaffene und betriebene Internetseite oder eine vergleichbare Organisationsstruktur, die Zugang zu den in § 6 Abs. 2 genannten Netzdiensten, entsprechenden Diensten nach den die INSPIRE-Richtlinie umsetzenden Gesetzen der Länder, anderer Mitgliedstaaten der Europäischen Gemeinschaft und der diesen gleichgestellten Staaten bietet;
+- 8. Geo-Portal INSPIRE: eine von der Kommission der Europäischen Union auf Ebene der Europäischen Union geschaffene und betriebene Internetseite oder eine vergleichbare Organisationsstruktur, die Zugang zu den in § 6 Abs. 2 genannten Netzdiensten, entsprechenden Diensten nach den die INSPIRE-Richtlinie umsetzenden Gesetzen der Länder, anderer Mitgliedstaaten der Europäischen Gemeinschaft und der diesen gleichgestellten Staaten bietet;
 - 9. öffentliche Geodatenstellen:
   - a) Verwaltungsbehörden des Bundes und unter deren Aufsicht stehende sonstige Organe der Verwaltung, die durch Gesetz oder innerstaatlich unmittelbar wirksamen internationalen Rechtsakt übertragene Aufgaben der öffentlichen Verwaltung wahrnehmen, sowie diesen zur Verfügung stehende gesetzlich eingerichtete Beratungsorgane;
   - b) Bundesorgane, die Aufgaben der Privatwirtschaftsverwaltung des Bundes besorgen;
@@ -74,7 +74,7 @@ im Zusammenhang mit der Umwelt öffentliche Aufgaben ausüben oder öffentliche 
 - 10. Dritte: jede natürliche, juristische Person oder eingetragene Personengesellschaft, die nicht
   - a) öffentliche Geodatenstelle nach Z 9 oder
   - b) eine auf landesrechtlichen Bestimmungen beruhende Stelle im Sinne des Art. 3 Z 9 der INSPIRE-Richtlinie oder
-  - c) Stelle im Sinne des Art. 3 Z 9 der INSPIRE-Richtlinie eines anderen Mitgliedstaates der Europäischen Gemeinschaft oder diesen gleichgestellten Staates
+  - c) Stelle im Sinne des Art. 3 Z 9 der INSPIRE-Richtlinie eines anderen Mitgliedstaates der Europäischen Union oder diesen gleichgestellten Staates
 ist.
 (2) Kontrolle im Sinne des Abs. 1 Z 9 lit. d liegt vor, wenn
 - 1. die natürliche oder juristische Person bei Ausübung öffentlicher Aufgaben oder bei Erbringung öffentlicher Dienstleistungen der Aufsicht der in dieser Bestimmung genannten kontrollierenden Stellen unterliegt oder
@@ -85,38 +85,38 @@ ist.
 - 3. mehr als die Hälfte der Mitglieder des Verwaltungs-, Leitungs- oder Aufsichtsorgans bestellen kann.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40116349","since":"2010-03-02"} -->
+<!-- {"label":"§ 4","id":"NOR40143429","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **2. Abschnitt**
 **Anforderungen an Metadaten sowie Geodatensätze und -dienste**
 **Metadaten**
 § 4. (1) Die öffentlichen Geodatenstellen haben Metadaten für die bei ihnen vorhandenen oder für sie bereitgehaltenen Geodatensätze oder -dienste in der zur Erfüllung des in § 3 Abs. 1 Z 6 genannten Zwecks ausreichenden Qualität zu erstellen und auf aktuellem Stand zu halten. Hierzu können sie sich eines Dienstleisters oder anderer geeigneter Stellen bedienen.
-(2) Die nach Abs. 1 zumindest erforderlichen Metadaten sind in der Verordnung (EG) Nr. 1205/2008 zur Durchführung der Richtlinie 2007/2/EG hinsichtlich Metadaten, ABl. Nr. L 326 vom 4. Dezember 2008 S. 12 enthalten.
-(3) Die Metadaten nach Abs. 2 umfassen auch Angaben betreffend Beschränkungen des Zugangs der Öffentlichkeit gemäß § 8 sowie die Gründe für solche Beschränkungen.
+(2) Die Mindesterfordernisse für die Erstellung und Pflege der Metadaten sind in der Verordnung (EG) Nr. 1205/2008 zur Durchführung der Richtlinie 2007/2/EG hinsichtlich Metadaten, ABl. Nr. L 326 vom 4. Dezember 2008 S. 12, in der Fassung der Berichtigung ABl. L 328 vom 15. Dezember 2009 S. 83, enthalten.
+(3) Die Metadaten umfassen auch Angaben betreffend Beschränkungen des Zugangs der Öffentlichkeit gemäß § 8 sowie die Gründe für solche Beschränkungen.
 (4) Die Metadaten sind für die Geodatensätze oder -dienste der Geodaten-Themen
 - 1. des Anhangs I und II bis zum 3. Dezember 2010 und
 - 2. des Anhangs III bis zum 3. Dezember 2013
 zu erstellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40116350","since":"2010-03-02"} -->
+<!-- {"label":"§ 5","id":"NOR40143430","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **Interoperabilität von Geodatensätzen und –diensten**
-§ 5. (1) Die öffentlichen Geodatenstellen haben die bei ihnen vorhandenen oder für sie bereitgehaltenen Geodatensätze oder -dienste entsprechend den erforderlichenfalls noch in innerstaatliches Recht umzusetzenden Durchführungsbestimmungen nach Art. 7 Abs. 1 der INSPIRE-Richtlinie durch Anpassung oder Transformationsdienste nach § 6 Abs. 2 Z 4 verfügbar zu machen. Hierzu können sie sich eines Dienstleisters oder anderer geeigneter Stellen bedienen.
+§ 5. (1) Die öffentlichen Geodatenstellen haben die bei ihnen vorhandenen oder für sie bereitgehaltenen Geodatensätze oder -dienste entsprechend den erforderlichenfalls noch in innerstaatliches Recht umzusetzenden Durchführungsbestimmungen nach Art. 7 Abs. 1 der INSPIRE-Richtlinie, wie der Verordnung (EU) Nr. 1089/2010 zur Durchführung der Richtlinie 2007/2/EG hinsichtlich der Interoperabilität von Geodatensätzen und -diensten, ABl. Nr. L 323 vom 8. Dezember 2010 S. 11, in der Fassung der Verordnung (EU) Nr. 102/2011, ABl. Nr. L 31 vom 5. Februar 2011 S. 13, durch Anpassung oder Transformationsdienste nach § 6 Abs. 2 Z 4 verfügbar zu machen. Hierzu können sie sich eines Dienstleisters oder anderer geeigneter Stellen bedienen.
 (2) Die Maßnahmen nach Abs. 1 sind für die
 - 1. nach Erlassung der in Abs. 1 genannten Durchführungsbestimmungen neu gesammelten oder weitgehend umstrukturierten Geodatensätze oder die entsprechenden Geodatendienste binnen zwei Jahren und
 - 2. noch in Verwendung stehenden Geodatensätze oder entsprechenden Geodatendienste binnen sieben Jahren
 nach Erlassung der in Abs. 1 genannten Durchführungsbestimmungen durchzuführen.
 (3) Die öffentlichen Geodatenstellen, auf landesrechtlichen Bestimmungen beruhenden Stellen im Sinne des Art. 3 Z 9 der INSPIRE-Richtlinie und Dritten im Sinne des § 2 Abs. 1 Z 3 lit. b haben sich für den Zweck der Erfüllung der in Abs. 1 genannten Durchführungsbestimmungen die erforderlichen Informationen, einschließlich Daten, Codes und technischer Klassifizierungen unbeschränkt zur Verfügung zu stellen.
-(4) Zur Sicherstellung der Kohärenz von Geodaten über geographische Objekte, die sich auch auf die Hoheitsgebiete anderer Mitgliedstaaten der Europäischen Gemeinschaft oder diesen gleichgestellter Staaten erstrecken, haben die zuständigen öffentlichen Geodatenstellen oder Dritten im Sinne des § 2 Abs. 1 Z 3 lit. b die Darstellung und Position dieser Objekte mit den jeweils zuständigen Stellen oder Personen der anderen Mitgliedstaaten einvernehmlich festzulegen.
+(4) Zur Sicherstellung der Kohärenz von Geodaten über geographische Objekte, die sich auch auf die Hoheitsgebiete anderer Mitgliedstaaten der Europäischen Union oder diesen gleichgestellter Staaten erstrecken, haben die zuständigen öffentlichen Geodatenstellen oder Dritten im Sinne des § 2 Abs. 1 Z 3 lit. b die Darstellung und Position dieser Objekte mit den jeweils zuständigen Stellen oder Personen der anderen Mitgliedstaaten oder diesen gleichgestellten Staaten einvernehmlich festzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40116351","since":"2010-03-02"} -->
+<!-- {"label":"§ 6","id":"NOR40143431","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **3. Abschnitt**
 **Netzdienste und deren öffentliche Verfügbarkeit**
 **Netzdienste**
-§ 6. (1) Die öffentlichen Geodatenstellen haben für die bei ihnen vorhandenen oder für sie bereitgehaltenen Geodatensätze oder -dienste, für die nach diesem Gesetz Metadaten zu erstellen sind, entsprechend den erforderlichenfalls noch in innerstaatliches Recht umzusetzenden Durchführungsbestimmungen nach Art. 16 der INSPIRE-Richtlinie, wie der Verordnung (EG) Nr. 976/2009 zur Durchführung der Richtlinie 2007/2/EG hinsichtlich der Netzdienste, ABl. Nr. L 274 vom 20. Oktober 2009 S. 9, Netzdienste zu schaffen und zu betreiben. Hierzu können sie sich eines Dienstleisters oder anderer geeigneter Stellen bedienen. Die öffentlichen Geodatenstellen können ihre Netzdienste auch anderen öffentlichen Geodatenstellen gegen Ersatz allfällig zusätzlich entstehender Kosten zur Verfügung stellen.
+§ 6. (1) Die öffentlichen Geodatenstellen haben für die bei ihnen vorhandenen oder für sie bereitgehaltenen Geodatensätze oder -dienste, für die nach diesem Gesetz Metadaten zu erstellen sind, entsprechend den erforderlichenfalls noch in innerstaatliches Recht umzusetzenden Durchführungsbestimmungen nach Art. 16 der INSPIRE-Richtlinie, wie der Verordnung (EG) Nr. 976/2009 zur Durchführung der Richtlinie 2007/2/EG hinsichtlich der Netzdienste, ABl. Nr. L 274 vom 20. Oktober 2009 S. 9, in der Fassung der Verordnung (EU) Nr. 1088/2010 hinsichtlich Downloaddiensten und Transformationsdiensten, ABl. Nr. L 323 vom 8. Dezember 2010 S. 1, Netzdienste zu schaffen und zu betreiben. Hierzu können sie sich eines Dienstleisters oder anderer geeigneter Stellen bedienen. Die öffentlichen Geodatenstellen können ihre Netzdienste auch anderen öffentlichen Geodatenstellen gegen Ersatz allfällig zusätzlich entstehender Kosten zur Verfügung stellen.
 (2) Netzdienste nach Abs. 1 sind
 - 1. Suchdienste, die es ermöglichen, auf der Grundlage des Inhalts entsprechender Metadaten nach Geodatensätzen und -diensten zu suchen und den Inhalt der Metadaten anzuzeigen,
 - 2. Darstellungsdienste, die es zumindest ermöglichen, darstellbare Geodatensätze anzuzeigen, in ihnen zu navigieren, sie zu vergrößern und zu verkleinern, zu verschieben, Daten zu überlagern sowie Informationen aus Legenden und sonstige relevante Inhalte von Metadaten anzuzeigen,
@@ -128,25 +128,25 @@ nach Erlassung der in Abs. 1 genannten Durchführungsbestimmungen durchzuführen
 - 1. Schlüsselwörter;
 - 2. Klassifizierung von Geodaten und Geodatendiensten;
 - 3. Qualität und Gültigkeit der Geodatensätze;
-- 4. Grad der Übereinstimmung der Geodatensätze mit den Durchführungsbestimmungen nach Art. 7 Abs. 1 der INSPIRE-Richtlinie;
+- 4. Grad der Übereinstimmung mit den in § 5 Abs. 1 genannten Durchführungsbestimmungen;
 - 5. geographischer Standort;
 - 6. Bedingungen für den Zugang zu Geodatensätzen und -diensten und deren Nutzung;
 - 7. die für die Erstellung, Verwaltung, Erhaltung und Verbreitung der Geodatensätze oder -dienste zuständige öffentliche Geodatenstelle.
-(5) Transformationsdienste sind mit den anderen Diensten im Sinne des Abs. 2 so zu kombinieren, dass diese gemäß den Durchführungsbestimmungen nach Art. 7 Abs. 1 der INSPIRE-Richtlinie betrieben werden können.
+(5) Transformationsdienste sind mit den anderen Diensten im Sinne des Abs. 2 so zu kombinieren, dass diese gemäß den in § 5 Abs. 1 genannten Durchführungsbestimmungen betrieben werden können.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40116352","since":"2010-03-02"} -->
+<!-- {"label":"§ 7","id":"NOR40143432","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **Netzwerk**
 § 7. (1) Die öffentlichen Geodatenstellen haben ihre Netzdienste nach § 6 über ein elektronisches Netzwerk zu verknüpfen und den Zugang zu diesen Netzdiensten über das Geo-Portal INSPIRE zu ermöglichen. Sie können diesen Zugang auch über eigene Zugangspunkte bieten. Hierzu können sie sich eines Dienstleisters oder anderer geeigneter Stellen bedienen. Die öffentlichen Geodatenstellen können ihre Verknüpfung und Zugänglichkeit der Netzdienste im Sinne des ersten Satzes auch anderen öffentlichen Geodatenstellen gegen Ersatz allfällig zusätzlich entstehender Kosten zur Verfügung stellen.
 (2) Dritte können ihre Geodatensätze oder -dienste mit dem Netzwerk nach Abs. 1 verknüpfen, wenn sie sich gegenüber jener öffentlichen Geodatenstelle, über deren Netzdienste die Verknüpfung erfolgen soll, verpflichten, dafür zu sorgen, dass für die Dauer der Verknüpfung
-- 1. die Metadaten, Geodatensätze oder -dienste und Netzdienste, letztere soweit diese nach den erforderlichenfalls noch umzusetzenden Durchführungsbestimmungen nach Art. 16 der INSPIRE-Richtlinie, wie der Verordnung (EG) Nr. 976/2009, erforderlich sind, den Bestimmungen dieses Gesetzes entsprechen,
+- 1. die Metadaten, Geodatensätze oder -dienste und Netzdienste, letztere soweit diese nach den erforderlichenfalls noch umzusetzenden, in § 6 Abs. 1 genannten Durchführungsbestimmungen erforderlich sind, den Bestimmungen dieses Gesetzes entsprechen,
 - 2. die technischen und rechtlichen Voraussetzungen für die Verknüpfung und die damit gegebene Bereitstellung der Daten vorliegen,
 - 3. die mit der Verknüpfung verbundenen Kosten, einschließlich eines allfällig vereinbarten Entgelts, selbst getragen werden.
 (3) Die öffentliche Geodatenstelle nach Abs. 2 hat bei Vorliegen der in dieser Bestimmung genannten Voraussetzungen einen Vertrag mit dem Dritten zu schließen, worin sie jedenfalls die Zustimmung zur Verknüpfung erklärt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40116353","since":"2010-03-02"} -->
+<!-- {"label":"§ 8","id":"NOR40143433","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **Beschränkungen des Zugangs der Öffentlichkeit zu Geodaten**
 § 8. (1) Der Zugang der Öffentlichkeit zu Geodatensätzen oder -diensten über die in § 6 Abs. 2 Z 1 genannten Dienste ist beschränkt, wenn dieser Zugang nachteilige Auswirkungen hätte auf:
@@ -157,7 +157,7 @@ nach Erlassung der in Abs. 1 genannten Durchführungsbestimmungen durchzuführen
 - 1. die in Abs. 1 genannten Aspekte;
 - 2. die Vertraulichkeit der Verfahren öffentlicher Geodatenstellen, sofern eine derartige Vertraulichkeit gesetzlich vorgesehen ist;
 - 3. laufende Gerichtsverfahren, die Möglichkeit einer Person, ein faires Verfahren zu erhalten, oder die Möglichkeiten einer Behörde, Untersuchungen strafrechtlicher oder disziplinarrechtlicher Art durchzuführen;
-- 4. Geschäfts- oder Betriebsgeheimnisse, sofern diese durch innerstaatliches Recht oder Gemeinschaftsrecht geschützt sind, um berechtigte wirtschaftliche Interessen, einschließlich des öffentlichen Interesses an der Wahrung der Geheimhaltung von statistischen Daten und des Steuergeheimnisses, zu schützen;
+- 4. Geschäfts- oder Betriebsgeheimnisse, sofern diese durch innerstaatliches Recht oder Unionsrecht geschützt sind, um berechtigte wirtschaftliche Interessen, einschließlich des öffentlichen Interesses an der Wahrung der Geheimhaltung von statistischen Daten und des Steuergeheimnisses, zu schützen;
 - 5. Rechte des geistigen Eigentums;
 - 6. die Vertraulichkeit personenbezogener Daten, sofern ein schutzwürdiges Interesse an der Geheimhaltung im Sinne des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, besteht;
 - 7. den Schutz von Umweltbereichen, auf die sich die Informationen beziehen.
@@ -175,7 +175,7 @@ nach Erlassung der in Abs. 1 genannten Durchführungsbestimmungen durchzuführen
 (4) Werden für die Darstellungsdienste, Download-Dienste oder die Dienste zum Abrufen von Geodatendiensten (§ 6 Abs. 2 Z 2, 3 oder 5) Entgelte gefordert, müssen zu deren Abwicklung Dienstleistungen des elektronischen Geschäftsverkehrs verfügbar sein. Für diese Dienste können Haftungsausschlüsse, elektronische Lizenzvereinbarungen oder erforderlichenfalls Lizenzen in sonstiger Form vorgesehen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40116355","since":"2010-03-02"} -->
+<!-- {"label":"§ 10","id":"NOR40143434","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **4. Abschnitt**
 **Nutzung von Geodaten durch öffentliche Geodatenstellen und andere Personen oder Stellen**
@@ -184,7 +184,7 @@ nach Erlassung der in Abs. 1 genannten Durchführungsbestimmungen durchzuführen
 (2) Die Zugänglichkeit und Nutzung gemäß Abs. 1 ist ausgeschlossen,
 - 1. wenn dadurch
   - a) laufende Gerichtsverfahren, die Möglichkeit einer Person, ein faires Verfahren zu erhalten, oder die Möglichkeiten einer Behörde, Untersuchungen strafrechtlicher Art durchzuführen oder
-  - b) die öffentlichen Sicherheit oder
+  - b) die öffentliche Sicherheit oder
   - c) die umfassende Landesverteidigung oder
   - d) die internationalen Beziehungen
 gefährdet würden oder
@@ -194,16 +194,16 @@ gefährdet würden oder
 (5) Die Entgelte und sonstigen Bedingungen für die Nutzung der Geodatensätze oder -dienste sind von der öffentlichen Geodatenstelle im Voraus festzulegen und in geeigneter Weise – soweit möglich und sinnvoll im Internet – zu veröffentlichen. Auf Anfrage sind die Berechnungsgrundlagen für die Entgelte anzugeben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40116356","since":"2010-03-02"} -->
+<!-- {"label":"§ 11","id":"NOR40143435","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **Nutzung von Geodaten durch ausländische öffentliche Stellen**
 § 11. (1) Die Bestimmungen gemäß § 10 Abs. 1 bis 4 gelten sinngemäß für die Nutzung der Geodatensätze oder -dienste durch
-- 1. Organe oder Einrichtungen der Europäischen Gemeinschaft,
-- 2. Stellen im Sinne des Art. 3 Z 9 lit. a und b der INSPIRE-Richtlinie anderer Mitgliedstaaten der Europäischen Gemeinschaft oder diesen gleichgestellter Staaten und
-- 3. Einrichtungen, die durch internationale Übereinkünfte geschaffen wurden und bei denen die Europäische Gemeinschaft und deren Mitgliedstaaten Vertragsparteien sind,
+- 1. Organe oder Einrichtungen der Europäischen Union,
+- 2. Stellen im Sinne des Art. 3 Z 9 lit. a und b der INSPIRE-Richtlinie anderer Mitgliedstaaten der Europäischen Union oder diesen gleichgestellter Staaten und
+- 3. Einrichtungen, die durch internationale Übereinkünfte geschaffen wurden und bei denen die Europäische Union und deren Mitgliedstaaten Vertragsparteien sind,
 sofern dies zur Wahrnehmung ihrer öffentlichen Aufgaben, die direkte oder indirekte Auswirkungen auf die Umwelt haben können, erforderlich ist. § 10 Abs. 5 gilt sinngemäß für die in Z 2 und 3 genannten Stellen.
-(2) Für Geodatensätze und -dienste, die den Organen oder Einrichtungen der Europäischen Gemeinschaft in Erfüllung von Berichtspflichten des Gemeinschaftsumweltrechts zur Verfügung gestellt werden, dürfen diesen gegenüber keine Entgelte gefordert werden.
-(3) Die Nutzung kann an Bedingungen gebunden werden. Diese sind gegenüber Organen und Einrichtungen der Europäischen Gemeinschaft gemäß den erforderlichenfalls noch umzusetzenden Durchführungsbestimmungen nach Art. 17 Abs. 8 der INSPIRE-Richtlinie zu gestalten. Die Nutzung durch die Stellen nach Abs. 1 Z 3 setzt Gegenseitigkeit und Gleichwertigkeit voraus.
+(2) Für Geodatensätze und -dienste, die den Organen oder Einrichtungen der Europäischen Union in Erfüllung von Berichtspflichten des Unionsumweltrechts zur Verfügung gestellt werden, dürfen diesen gegenüber keine Entgelte gefordert werden.
+(3) Die Nutzung kann an Bedingungen gebunden werden. Diese sind gegenüber Organen und Einrichtungen der Europäischen Union gemäß der Verordnung (EU) Nr. 268/2010 zur Durchführung der Richtlinie 2007/2/EG in Bezug auf den Zugang der Organe und Einrichtungen der Gemeinschaft zu Geodatensätzen und diensten der Mitgliedstaaten nach harmonisierten Bedingungen, ABl. Nr. L 83 vom 30. März 2010 S. 8, zu gestalten. Die Nutzung durch die Stellen nach Abs. 1 Z 3 setzt Gegenseitigkeit und Gleichwertigkeit voraus.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40116357","since":"2010-03-02"} -->
@@ -225,27 +225,31 @@ zu koordinieren,
 (5) Die Koordinierungsstelle des Bundes hat nach zeitgerechter Einräumung der Möglichkeit zur Mitwirkung je eines Vertreters jeden Landes, des Städtebundes und des Gemeindebundes als nationale Koordinierungsstelle die in Abs. 2 angeführten Aufgaben sinngemäß hinsichtlich der Geodateninfrastruktur Österreichs wahrzunehmen, die auf Grund der die INSPIRE-Richtlinie umsetzenden Gesetze geschaffen, angewandt oder zur Verfügung gestellt wird. Abs. 4 gilt sinngemäß.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40116358","since":"2010-03-02"} -->
+<!-- {"label":"§ 13","id":"NOR40143436","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **Nationale Anlaufstelle**
-§ 13. Für die Kommunikation mit der Kommission der Europäischen Gemeinschaften im Zusammenhang mit der INSPIRE-Richtlinie ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zuständig.
+§ 13. Für die Kommunikation mit der Kommission der Europäischen Union im Zusammenhang mit der INSPIRE-Richtlinie ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zuständig.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40116359","since":"2010-03-02"} -->
+<!-- {"label":"§ 14","id":"NOR40143437","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **Monitoring**
-§ 14. (1) Die öffentlichen Geodatenstellen und Dritten im Sinne des § 2 Abs. 1 Z 3 lit. b haben die Schaffung und Nutzung ihrer Geodateninfrastrukturen gemäß der Entscheidung 2009/442/EG zur Durchführung der Richtlinie 2007/2/EG hinsichtlich Überwachung und Berichterstattung, ABl. Nr. L 148 vom 11. Juni 2009 S. 18, zu überwachen und diese Informationen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Erfüllung der in Abs. 2 genannten Verpflichtungen zeitgerecht und auf Dauer zur Verfügung zu stellen.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat auf Grundlage der Informationen nach Abs. 1 sowie entsprechenden Informationen nach landesrechtlichen Bestimmungen die nach der Entscheidung 2009/442/EG geforderten Informationen über die österreichische Geodateninfrastruktur die der Kommission der Europäischen Gemeinschaften und der Öffentlichkeit auf Dauer zur Verfügung zu stellen.
+§ 14. (1) Die öffentlichen Geodatenstellen und Dritten im Sinne des § 2 Abs. 1 Z 3 lit. b haben die Schaffung und Nutzung ihrer Geodateninfrastrukturen gemäß der Entscheidung 2009/442/EG zur Durchführung der Richtlinie 2007/2/EG hinsichtlich Überwachung und Berichterstattung, ABl. Nr. L 148 vom 11. Juni 2009 S. 18, in der Fassung der Berichtigung ABl. Nr. L 322 vom 9. Dezember 2009 S. 40, zu überwachen und diese Informationen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Erfüllung der in Abs. 2 genannten Verpflichtungen zeitgerecht und auf Dauer zur Verfügung zu stellen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat auf Grundlage der Informationen nach Abs. 1 sowie entsprechenden Informationen nach landesrechtlichen Bestimmungen die nach der Entscheidung 2009/442/EG geforderten Informationen über die österreichische Geodateninfrastruktur die der Kommission der Europäischen Union und der Öffentlichkeit auf Dauer zur Verfügung zu stellen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40116360","since":"2010-03-02"} -->
+<!-- {"label":"§ 15","id":"NOR40143438","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
-**Berichte an die Kommission der Europäischen Gemeinschaften**
-§ 15. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat gemäß der Entscheidung 2009/442/EG auf Grundlage der Informationen nach Abs. 2 und entsprechenden Informationen nach landesrechtlichen Bestimmungen bis zum 15. Mai 2010 und danach alle drei Jahre an die Kommission der Europäischen Gemeinschaften Berichte über die österreichische Geodateninfrastrukutur mit der zusammenfassenden Beschreibung insbesondere folgender Aspekte zu liefern:
+**Berichte an die Kommission der Europäischen Union**
+§ 15. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat gemäß der Entscheidung 2009/442/EG auf Grundlage der Informationen nach Abs. 2 und entsprechenden Informationen nach landesrechtlichen Bestimmungen bis zum 15. Mai 2010 und danach alle drei Jahre an die Kommission der Europäischen Union Berichte über die österreichische Geodateninfrastruktur mit der zusammenfassenden Beschreibung insbesondere folgender Aspekte zu liefern:
 - 1. Koordinierung zwischen öffentlichen Geodatenstellen und Nutzern von Geodatensätzen oder -diensten und zwischengeschalteten Stellen, Beziehung zu Dritten und Organisation der Qualitätssicherung;
 - 2. Beitrag von öffentlichen Geodatenstellen oder Dritten im Sinne des § 2 Abs. 1 Z 3 lit. b zum Betrieb und zur Koordinierung der Geodateninfrastruktur;
 - 3. Informationen über die Nutzung der Geodateninfrastruktur;
-- 4. Vereinbarungen über die Nutzung von Geodaten durch öffentliche Geodatenstellen, entsprechende Stellen nach den die INSPIRE-Richtlinie umsetzenden Landesgesetzen oder anderer Mitgliedstaaten der Europäischen Gemeinschaft;
+- 4. Vereinbarungen über die Nutzung von Geodaten
+  - a) durch öffentliche Geodatenstellen,
+  - b) durch Stellen im Sinne des Art. 3 Z 9 der INSPIRE-Richtlinien nach den diese Richtlinie umsetzenden Landesgesetzen,
+  - c) durch Stellen im Sinne des Art. 3 Z 9 der INSPIRE-Richtlinien anderer Mitgliedstaaten der Europäischen Union oder
+  - d) durch Stellen im Sinne des Art. 3 Z 9 der INSPIRE-Richtlinien von Staaten, die den Mitgliedstaten der Europäischen Union gleichgestellt sind;
 - 5. Kosten und Nutzen der Umsetzung der INSPIRE-Richtlinie.
 (2) Zur Erfüllung der Verpflichtung nach Abs. 1 haben die öffentlichen Geodatenstellen und Dritten im Sinne des § 2 Abs. 1 Z 3 lit. b die erforderlichen Informationen zeitgerecht zu übermitteln.
 
@@ -272,17 +276,16 @@ zu koordinieren,
 sind die ordentlichen Gerichte zuständig.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40116363","since":"2010-03-02"} -->
+<!-- {"label":"§ 18","id":"NOR40143439","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **7. Abschnitt**
 **Schlussbestimmungen**
 **Verordnungsermächtigungen**
-§ 18. Die Bundesregierung kann zur Erfüllung von Verpflichtungen aus den Durchführungsbestimmungen nach Art. 4 Abs. 7, Art. 7 Abs. 1, Art. 16, Art. 17 Abs. 8 und Art. 21 Abs. 4 der INSPIRE-Richtlinie nähere Regelungen zur
+§ 18. Die Bundesregierung kann zur Erfüllung von Verpflichtungen aus den Durchführungsbestimmungen nach Art. 4 Abs. 7, Art. 7 Abs. 1 und Art. 16 der INSPIRE-Richtlinie nähere Regelungen zur
 - 1. Beschreibung der Geodaten-Themen (§ 2 Abs. 1 Z 4),
-- 2. Festlegung technischer Modalitäten zur Interoperabilität und Harmonisierung von Geodatensätzen und -diensten (§ 5 Abs. 1),
-- 3. Festlegung technischer Spezifikationen und Mindestleistungkriterien für die Netzdienste (§ 6 Abs. 1),
-- 4. Festlegung technischer Spezifikationen der Verknüpfung der Geodatensätze und -dienste mit dem Netzwerk (§ 7 Abs. 1 und 2) und
-- 5. Festlegung harmonisierter Bedingungen für die Nutzung von Geodaten durch Organe und Einrichtungen der Europäischen Gemeinschaft (§ 11 Abs. 3)
+- 2. Festlegung technischer Modalitäten zur Interoperabilität und Harmonisierung von Geodatensätzen und diensten (§ 5 Abs. 1),
+- 3. Festlegung technischer Spezifikationen und Mindestleistungskriterien für die Netzdienste (§ 6 Abs. 1) und
+- 4. Festlegung technischer Spezifikationen der Verknüpfung der Geodatensätze und dienste mit dem Netzwerk (§ 7 Abs. 1 und 2)
 durch Verordnung erlassen.
 
 ## § 19
@@ -310,18 +313,20 @@ durch Verordnung erlassen.
 § 21. Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40116367","since":"2010-03-02"} -->
+<!-- {"label":"§ 22","id":"NOR40143440","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **Bezugnahme auf Rechtsvorschriften**
 § 22. (1) Durch dieses Bundesgesetz wird die Richtlinie 2007/2/EG zur Schaffung einer Geodateninfrastruktur in der Europäischen Gemeinschaft (INSPIRE), ABl. Nr. L 108 vom 25. April 2007 S. 1, umgesetzt.
 (2) Im Zusammenhang mit diesem Bundesgesetz sind als unmittelbar anwendbare Rechtsvorschriften zu vollziehen:
-- 1. Verordnung (EG) Nr. 1205/2008 zur Durchführung der Richtlinie 2007/2/EG hinsichtlich Metadaten, ABl. Nr. L 326 vom 4. Dezember 2008 S. 12;
-- 2. Entscheidung 2009/442/EG zur Durchführung der Richtlinie 2007/2/EG hinsichtlich Überwachung und Berichterstattung, ABl. Nr. L 148 vom 11. Juni 2009 S. 18;
-- 3. Verordnung (EG) Nr. 976/2009 zur Durchführung der Richtlinie 2007/2/EG hinsichtlich der Netzdienste, ABl. Nr. L 274 vom 20. Oktober 2009 S. 9.
-(3) Verweise in diesem Bundesgesetz auf andere Bundesgesetze oder unmittelbar anwendbares Recht der Europäischen Gemeinschaft sind als Verweise auf die jeweils geltende Fassung zu verstehen.
+- 1. Verordnung (EG) Nr. 1205/2008 zur Durchführung der Richtlinie 2007/2/EG des Europäischen Parlaments und des Rates hinsichtlich Metadaten, ABl. Nr. L 326 vom 4. Dezember 2008 S. 12, in der Fassung der Berichtigung ABl. L 328 vom 15. Dezember 2009 S. 83;
+- 2. Entscheidung 2009/442/EG zur Durchführung der Richtlinie 2007/2/EG hinsichtlich Überwachung und Berichterstattung, ABl. Nr. L 148 vom 11. Juni 2009 S. 18, in der Fassung der Berichtigung ABl. Nr. L 322 vom 9. Dezember 2009 S. 40;
+- 3. Verordnung (EG) Nr. 976/2009 zur Durchführung der Richtlinie 2007/2/EG hinsichtlich der Netzdienste, ABl. Nr. L 274 vom 20. Oktober 2009 S. 9, in der Fassung der Verordnung (EU) Nr. 1088/2010 hinsichtlich Downloaddiensten und Transformationsdiensten, ABl. Nr. L 323 vom 8. Dezember 2010 S. 1;
+- 4. Verordnung (EU) Nr. 268/2010 zur Durchführung der Richtlinie 2007/2/EG in Bezug auf den Zugang der Organe und Einrichtungen der Gemeinschaft zu Geodatensätzen und diensten der Mitgliedstaaten nach harmonisierten Bedingungen, ABl. Nr. L 83 vom 30. März 2010 S. 8;
+- 5. Verordnung (EU) Nr. 1089/2010 zur Durchführung der Richtlinie 2007/2/EG hinsichtlich der Interoperabilität von Geodatensätzen und –diensten, ABl. Nr. L 323 vom 8. Dezember 2010 S. 11, in der Fassung der Verordnung (EU) Nr. 102/2011, ABl. Nr. L 31 vom 5. Februar 2011 S. 13.
+(3) Verweise in diesem Bundesgesetz auf andere Bundesgesetze oder unmittelbar anwendbares Recht der Europäischen Union sind als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40116371","since":"2010-03-02"} -->
+<!-- {"label":"Anl. 1","id":"NOR40143441","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **Anhang I**
 **Geodaten-Themen und deren Beschreibung nach Anhang I der INSPIRE-Richtlinie**
@@ -332,7 +337,7 @@ Harmonisiertes Gittersystem mit Mehrfachauflösung, gemeinsamem Ursprungspunkt u
 - 3. Geografische Bezeichnungen
 Namen von Gebieten, Regionen, Orten, Großstädten, Vororten, Städten oder Siedlungen sowie jedes geografische oder topografische Merkmal von öffentlichem oder historischem Interesse.
 - 4. Verwaltungseinheiten
-Lokale, regionale und nationale Verwaltungseinheiten, die die Gebiete abgrenzen, in denen die Mitgliedstaaten Hoheitsbefugnisse haben und/oder ausüben und die durch Verwaltungsgrenzen voneinander getrennt sind.
+Lokale, regionale und nationale Verwaltungseinheiten, die die Gebiete abgrenzen, in denen die Republik Österreich Hoheitsbefugnisse hat und/oder ausübt und die durch Verwaltungsgrenzen voneinander getrennt sind.
 - 5. Adressen
 Lokalisierung von Grundstücken anhand von Adressdaten, in der Regel Straßenname, Hausnummer und Postleitzahl.
 - 6. Flurstücke/Grundstücke (Katasterparzellen)
@@ -342,7 +347,7 @@ Verkehrsnetze und zugehörige Infrastruktureinrichtungen für Straßen-, Schiene
 - 8. Gewässernetz
 Elemente des Gewässernetzes, einschließlich Meeresgebieten und allen sonstigen Wasserkörpern und hiermit verbundenen Teilsystemen, darunter Einzugsgebiete und Teileinzugsgebiete. Gegebenenfalls gemäß den Definitionen der Richtlinie 2000/60/EG zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik, ABl. Nr. L 327 vom 22. Dezember S. 1, geändert durch die Entscheidung Nr. 2455/2001/EG, ABl. Nr. L 331 vom 15. Dezember 2001 S. 1, und in Form von Netzen.
 - 9. Schutzgebiete
-Gebiete, die im Rahmen des internationalen, gemeinschaftlichen Rechts oder innerstaatlichen Rechts ausgewiesen sind oder verwaltet werden, um spezifische Erhaltungsziele zu erreichen.
+Gebiete, die im Rahmen des internationalen, unionalen Rechts oder innerstaatlichen Rechts ausgewiesen sind oder verwaltet werden, um spezifische Erhaltungsziele zu erreichen.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40116372","since":"2010-03-02"} -->
@@ -359,7 +364,7 @@ Georeferenzierte Bilddaten der Erdoberfläche von satelliten- oder luftfahrzeugg
 Geologische Beschreibung anhand von Zusammensetzung und Struktur. Dies umfasst auch Grundgestein, Grundwasserleiter und Geomorphologie.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40116370","since":"2010-03-02"} -->
+<!-- {"label":"Anl. 3","id":"NOR40143442","since":"2012-12-15","amended_by":"BGBl. I Nr. 109/2012"} -->
 
 **Anhang III**
 **Geodaten-Themen und deren Beschreibung nach Anhang III der INSPIRE-Richtlinie**
@@ -376,9 +381,9 @@ Geografische Verteilung verstärkt auftretender pathologischer Befunde (Allergie
 - 6. Versorgungswirtschaft und staatliche Dienste
 Versorgungseinrichtungen wie Abwasser- und Abfallentsorgung, Energieversorgung und Wasserversorgung; staatliche Verwaltungs- und Sozialdienste wie öffentliche Verwaltung, Katastrophenschutz, Schulen und Krankenhäuser.
 - 7. Umweltüberwachung
-Standort und Betrieb von Umweltüberwachungseinrichtungen einschließlich Beobachtung und Messung von Schadstoffen, des Zustands von Umweltmedien und anderen Parametern des Ökosystems (Artenvielfalt, ökologischer Zustand der Vegetation usw.) durch oder im Auftrag von öffentlichen Behörden.
+Standort und Betrieb von Umweltüberwachungseinrichtungen einschließlich Beobachtung und Messung von Schadstoffen, des Zustands von Umweltmedien und anderen Parametern des Ökosystems (Artenvielfalt, ökologischer Zustand der Vegetation usw.) durch oder im Auftrag von öffentlichen Geodatenstellen.
 - 8. Produktions- und Industrieanlagen
-Standorte für industrielle Produktion, einschließlich durch die Richtlinie 96/61/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 257 vom 10. Oktober 1996 S. 26, zuletzt geändert durch die Verordnung (EG) Nr. 166/2006, ABl. Nr. L 33 vom 4. Februar 2006 S. 1, erfasste Anlagen und Einrichtungen zur Wasserentnahme sowie Bergbau- und Lagerstandorte.
+Standorte für industrielle Produktion, einschließlich durch die Richtlinie 2008/1/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 24 vom 29. Jänner 2008 S. 8, erfasste Anlagen und Einrichtungen zur Wasserentnahme sowie Bergbau- und Lagerstandorte.
 - 9. Landwirtschaftliche Anlagen und Aquakulturanlagen
 Landwirtschaftliche Anlagen und Produktionsstätten (einschließlich Bewässerungssystemen, Gewächshäusern und Ställen).
 - 10. Verteilung der Bevölkerung - Demografie
