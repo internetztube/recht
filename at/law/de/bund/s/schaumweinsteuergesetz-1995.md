@@ -84,7 +84,7 @@ in einem Betrieb verwendet wird, dem die Bewilligung zum unversteuerten Bezug un
 (4) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme des Schaumweins folgenden Kalenderjahres zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40115278","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40143676","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **2. Entstehung, Anmeldung und Fälligkeit der Steuer**
 **Steuerschuld, Steuerschuldner**
@@ -110,7 +110,7 @@ in einem Betrieb verwendet wird, dem die Bewilligung zum unversteuerten Bezug un
 - 5. in den Fällen des Abs. 5 Z 5
   - a) die Person, die nach den Zollvorschriften verpflichtet ist, den Schaumwein anzumelden oder in deren Namen der Schaumwein angemeldet wird,
   - b) jede andere Person, die an einer unrechtmäßigen Einfuhr beteiligt ist.
-(2) Schulden mehrere Personen die Steuer, so sind diese gesamtschuldnerisch zur Erfüllung dieser Schuld verpflichtet.
+(8) Schulden mehrere Personen die Steuer, so sind diese gesamtschuldnerisch zur Erfüllung dieser Schuld verpflichtet.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40115279","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
@@ -242,12 +242,17 @@ zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers befindet oder der erstmalige Bezug erfolgen soll. Für das Erlöschen der Bewilligung gilt § 10 sinngemäß.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40115284","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40143677","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Registrierte Versender**
 § 15. (1) Registrierte Versender im Sinne dieses Bundesgesetzes sind natürliche oder juristische Personen oder Personenvereinigungen ohne eigene Rechtspersönlichkeit, denen von einem anderen Mitgliedstaat oder nach Abs. 2 die Bewilligung erteilt worden ist, Schaumwein vom Ort der Einfuhr unter Steueraussetzung zu versenden.
-(2) Die Bewilligung nach Abs. 1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Schaumweinsteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist bei Beförderungen nach § 13 Abs. 1 Z 2 Sicherheit zu leisten.
-(3) Der Antrag muss alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Anzugeben sind die Orte der Einfuhr, von denen Schaumwein voraussichtlich unter Steueraussetzung versendet werden wird. § 9 Abs. 2, 3 und 5 bis 8 sowie § 10 gelten sinngemäß.
+(2) Die Bewilligung nach Abs. 1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Schaumweinsteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist Sicherheit in Höhe der Schaumweinsteuer zu leisten, die auf die voraussichtlich während eines Kalendermonats versandten Schaumweinmengen entfällt.
+(3) Der Antrag muss alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Anzugeben sind jedenfalls
+- 1. der Name oder die Firma und die Anschrift des Antragstellers;
+- 2. alle Angaben über die für die Erteilung der Bewilligung geforderten persönlichen und sachlichen Voraussetzungen;
+- 3. die Orte der Einfuhr, von denen Schaumwein voraussichtlich unter Steueraussetzung versendet werden wird;
+- 4. die Art und die Menge der zu versendenden Waren.
+Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem Antrag beizufügen. Für das Erlöschen der Bewilligung gelten § 10 Abs. 1, Abs. 2 Z 1, 3 und 4, Abs. 3 und 4 sinngemäß.
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers oder der Ort der erstmaligen Einfuhr befindet.
 
 ## § 18
@@ -303,7 +308,7 @@ zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem
 § 22. Treten in einem zollrechtlichen Nichterhebungsverfahren, in dem sich Schaumwein befindet, Unregelmäßigkeiten ein, gilt Art. 215 des Zollkodex sinngemäß.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40115289","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 23","id":"NOR40143678","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **7. Verbringen außerhalb des Steueraussetzungsverfahrens Bezug zu gewerblichen Zwecken**
 § 23. (1) Wird Schaumwein aus dem freien Verkehr eines Mitgliedstaates zu gewerblichen Zwecken bezogen, entsteht die Steuerschuld dadurch, daß der Bezieher
@@ -316,7 +321,7 @@ Steuerschuldner ist der Bezieher und jede Person, in deren Gewahrsame sich der S
 (2a) § 6 Abs. 4 gilt sinngemäß.
 (3) Wer Schaumwein nach Abs. 1 oder nach Abs. 2 erster Satz beziehen oder in Gewahrsame halten will, hat dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Zollamt Innsbruck zu erstatten.
 (4) In der Anzeige sind die Art, die voraussichtlich benötigte Menge des Schaumweins und der Zweck anzugeben, für den der Schaumwein bezogen oder in Gewahrsame gehalten werden soll; dabei ist auch anzugeben, ob gleichartige Schaumweine des freien Verkehrs gehandelt oder gelagert werden.
-(5) Der Steuerschuldner hat für den Schaumwein, für den die Steuerschuld entstanden ist, unverzüglich bei dem Zollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, beim Zollamt Innsbruck eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 20. des auf das Entstehen der Steuerschuld folgenden dritten Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig. Für die Anmeldung gilt § 7 Abs. 7 sinngemäß.
+(5) Der Steuerschuldner hat für den Schaumwein, für den die Steuerschuld entstanden ist, unverzüglich bei dem Zollamt, in dessen Bereich der Steuerschuldner seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, beim Zollamt Innsbruck eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese spätestens am 20. des auf das Entstehen der Steuerschuld folgenden dritten Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig. Für die Anmeldung und Entrichtung gelten § 7 Abs. 6 und 7 sinngemäß.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12053303","since":"1995-01-01"} -->
