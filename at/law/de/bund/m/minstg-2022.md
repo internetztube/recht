@@ -22,7 +22,7 @@ language_status: "official"
 (Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 151/2009)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40062106","since":"2005-10-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40143932","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 § 2. (1) Mineralöl im Sinne dieses Bundesgesetzes sind die Waren
 - 1. der Positionen 2705 bis 2712 und 2715 der Kombinierten Nomenklatur, ausgenommen Erdgas der Unterposition 2711 21 00 der Kombinierten Nomenklatur;
@@ -36,17 +36,17 @@ language_status: "official"
 (2) Kraftstoffe im Sinne dieses Bundesgesetzes sind alle im Abs. 1 nicht angeführten Waren, die als Treibstoff oder als Zusatz oder Verlängerungsmittel von Treibstoffen dienen mit Ausnahme von Waren, die dem Erdgasabgabegesetz, BGBl. Nr. 201/1996, oder dem Kohleabgabegesetz, BGBl. I Nr. 71/2003, unterliegen.
 (3) Heizstoffe im Sinne dieses Bundesgesetzes sind alle im Abs. 1 nicht angeführten sonstigen Kohlenwasserstoffe, die zum Verheizen dienen, mit Ausnahme von Torf und Waren, die dem Erdgasabgabegesetz oder dem Kohleabgabegesetz unterliegen.
 (4) Biogene Stoffe im Sinne dieses Bundesgesetzes sind
-- 1. “Bioethanol”, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter unvergällter Ethanol der Position 2207 10 00 der Kombinierten Nomenklatur mit einem Alkoholanteil von mindestens 99 Volumsprozent;
-- 2. “Fettsäuremethylester” (FAME, Biodiesel), das ist ein aus Biomasse (pflanzlichen oder tierischen Ölen oder Fetten) hergestellter Methylester;
-- 3. “Biogas”, das ist ein aus Biomasse und/oder aus biologisch abbaubaren Teilen von Abfällen mittels Pyrolyse oder Gärung hergestelltes und mit dem Ziel, Erdgasqualität zu erreichen, gereinigtes Gas;
-- 4. “Biomethanol”, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter Methanol;
-- 5. “Biodimethylether”, das ist ein aus Biomasse hergestellter Dimethylether;
-- 6. “Bio-ETBE (Ethyl-Tertiär-Butylether)”, das ist ein auf der Grundlage von Bioethanol hergestellter ETBE mit einem anrechenbaren Biokraftstoffvolumenprozentanteil von 47%;
-- 7. “Bio-MTBE (Methyl-Tertiär-Butylether)”, das ist ein auf der Grundlage von Biomethanol hergestellter MTBE mit einem anrechenbaren Biokraftstoffvolumenprozentanteil von 36%;
-- 8. “Synthetische Biokraftstoffe”, das sind aus Biomasse gewonnene synthetische Kohlenwasserstoffe oder synthetische Kohlenwasserstoffgemische;
-- 9. “Biowasserstoff”, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter Wasserstoff;
-- 10. “Reines Pflanzenöl”, das ist ein aus Biomasse (Ölsaaten) durch Auspressen, Extraktion oder vergleichbare Verfahren aus Ölsaaten gewonnenes, chemisch unverändertes Öl in roher oder raffinierter Form.
-(4a) “Biomasse” sind biologisch abbaubare Teile von entsprechend den Anhängen III und IV der Verordnung Nr. 1782/2003 mit gemeinsamen Regeln für Direktzahlungen im Rahmen der Gemeinsamen Agrarpolitik und mit bestimmten Stützungsregelungen für Inhaber landwirtschaftlicher Betriebe und zur Änderung der Verordnungen (EWG) Nr. 2019/93, (EG) Nr. 1452/2001, (EG) Nr. 1453/2001, (EG) Nr. 1454/2001, (EG) Nr. 1868/94, (EG) Nr. 1251/1999, (EG) Nr. 1254/1999, (EG) Nr. 1673/2000, (EWG) Nr. 2358/71 und (EG) Nr. 2529/2001, ABl. Nr. L 270 vom 21.10.2003 S. 1, produzierten Erzeugnissen, Abfällen oder Rückständen der Land- und Forstwirtschaft (einschließlich pflanzlicher und tierischer Stoffe) und damit verbundener Industriezweige sowie den biologisch abbaubaren Teil von Abfällen aus Industrie und Haushalten.
+- 1. „Bioethanol“, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter unvergällter Ethanol der Position 2207 10 00 der Kombinierten Nomenklatur mit einem Alkoholanteil von mindestens 99 Volumsprozent;
+- 2. „Fettsäuremethylester“ (FAME, Biodiesel), das ist ein aus Biomasse (pflanzlichen oder tierischen Ölen oder Fetten) hergestellter Methylester;
+- 3. „Biogas“, das ist ein aus Biomasse und/oder aus biologisch abbaubaren Teilen von Abfällen mittels Pyrolyse oder Gärung hergestelltes und mit dem Ziel, Erdgasqualität zu erreichen, gereinigtes Gas;
+- 4. „Biomethanol“, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter Methanol;
+- 5. „Biodimethylether“, das ist ein aus Biomasse hergestellter Dimethylether;
+- 6. „Bio-ETBE (Ethyl-Tertiär-Butylether)“, das ist ein auf der Grundlage von Bioethanol hergestellter ETBE mit einem anrechenbaren Biokraftstoffvolumenprozentanteil von 47%;
+- 7. „Bio-MTBE (Methyl-Tertiär-Butylether)“, das ist ein auf der Grundlage von Biomethanol hergestellter MTBE mit einem anrechenbaren Biokraftstoffvolumenprozentanteil von 36%;
+- 8. „Synthetische Biokraftstoffe“, das sind aus Biomasse gewonnene synthetische Kohlenwasserstoffe oder synthetische Kohlenwasserstoffgemische;
+- 9. „Biowasserstoff“, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter Wasserstoff;
+- 10. „Reines Pflanzenöl“, das ist ein aus Biomasse (Ölsaaten) durch Auspressen, Extraktion oder vergleichbare Verfahren aus Ölsaaten gewonnenes, chemisch unverändertes Öl in roher oder raffinierter Form.
+(4a) „Biomasse“ sind biologisch abbaubare Teile von entsprechend den Anhängen III und IV der Verordnung Nr. 1782/2003 mit gemeinsamen Regeln für Direktzahlungen im Rahmen der Gemeinsamen Agrarpolitik und mit bestimmten Stützungsregelungen für Inhaber landwirtschaftlicher Betriebe und zur Änderung der Verordnungen (EWG) Nr. 2019/93, (EG) Nr. 1452/2001, (EG) Nr. 1453/2001, (EG) Nr. 1454/2001, (EG) Nr. 1868/94, (EG) Nr. 1251/1999, (EG) Nr. 1254/1999, (EG) Nr. 1673/2000, (EWG) Nr. 2358/71 und (EG) Nr. 2529/2001, ABl. Nr. L 270 vom 21.10.2003 S. 1, produzierten Erzeugnissen, Abfällen oder Rückständen der Land- und Forstwirtschaft (einschließlich pflanzlicher und tierischer Stoffe) und damit verbundener Industriezweige sowie den biologisch abbaubaren Teil von Abfällen aus Industrie und Haushalten.
 (4b) Zur Förderung der Verwendung von biogenen Stoffen als Beitrag zur Strategie zur Reduktion von Treibhausgasemissionen und zur Steigerung der Energieselbstversorgung wird der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, durch Verordnung den Kreis der biogenen Stoffe auf Gemische von biogenen Stoffen der im Abs. 4 bezeichneten Art mit anderen Mineralölen zu erweitern sowie weiters durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft das Verfahren zur Begünstigung von biogenen Stoffen und Gemischen von biogenen Stoffen mit anderen Mineralölen näher zu regeln.
 (5) Flüssiggase im Sinne dieses Bundesgesetzes sind Waren der Unterpositionen 2711 12 bis 2711 19 00 und verflüssigte gasförmige Kohlenwasserstoffe der Unterposition 2901 10 der Kombinierten Nomenklatur.
 (6) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87, ABl. Nr. L 256 vom 7.9.1987 S. 1, in der Fassung des Anhangs der Verordnung (EG) Nr. 2031/2001, ABl. Nr. L 279 vom 23.10.2001 S. 1, und die zu ihrer Durchführung erlassenen Rechtsvorschriften.
@@ -62,11 +62,12 @@ language_status: "official"
   - c) Unterposition 2905 11 00, ausgenommen solche von synthetischer Herkunft,
 sowie Gemische dieser Waren mit anderen Mineralölen;
 - 6. der Position 2207 der Kombinierten Nomenklatur, die durch alkoholische Gärung hergestellt werden und als Treibstoffe, als Zusatz oder Verlängerungsmittel von Treibstoffen dienen, sowie Gemische dieser Waren mit anderen Mineralölen.
-(9) Der Bundesminister für Finanzen hat durch Verordnung für andere als die im Abs. 8 Z 1 bis 6 angeführten Mineralöle die Anwendung der Bestimmungen dieses Bundesgesetzes für Mineralöl vorzusehen, wenn eine derartige Maßnahme durch die Europäische Gemeinschaft nach dem Verfahren des Artikels 24 der im § 1 Abs. 3 angeführten Richtlinie beschlossen wird.
+(9) Der Bundesminister für Finanzen hat durch Verordnung für andere als die im Abs. 8 Z 1 bis 6 angeführten Mineralöle die Anwendung der Bestimmungen dieses Bundesgesetzes für Mineralöl vorzusehen, wenn eine derartige Maßnahme durch die Europäische Union gemäß Art. 20 Abs. 2 der Richtlinie 2003/96/EG beschlossen wird.
 (10) Der Bundesminister für Finanzen wird ermächtigt, mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, durch die für Mineralöl
 - 1. der im Abs. 8 Z 1 bezeichneten Art,
-- 2. der im Abs. 8 Z 2 bezeichneten Art, ausgenommen die im § 3 Abs. 1 Z 1 bis 4 und Z 7 genannten Mineralöle, und
-- 3. der im Abs. 8 Z 4 bis 6 bezeichneten Art
+- 2. der im Abs. 8 Z 2 bezeichneten Art, ausgenommen die im § 3 Abs. 1 Z 1 bis 4 und Z 7 genannten Mineralöle,
+- 3. der im Abs. 8 Z 4 bis 6 bezeichneten Art oder
+- 4. für diesen nach Abs. 9 gleichgestellte Waren
 ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimmungen dieses Bundesgesetzes vorgesehen wird, wenn durch diese Vereinbarung die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist. Auf solche Mineralöle sind die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden.
 
 ## § 2a
@@ -231,7 +232,7 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 (3) Eine Vergütung ist ausgeschlossen für Gasöl, das von Schienenfahrzeugen verwendet wurde, die auch zum Einsatz im nicht schienengebundenen Verkehr geeignet sind.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40124373","since":"2011-01-01"} -->
+<!-- {"label":"§ 7a","id":"NOR40143933","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Agrardiesel**
 § 7a. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das in land- und forstwirtschaftlichen Fahrzeugen, Maschinen und Geräten zum Antrieb unmittelbar für land- und forstwirtschaftliche Zwecke eingesetzt wird, ist auf Antrag ein gemäß Abs. 3 errechneter Betrag zu vergüten. Als land- und forstwirtschaftliche Zwecke gelten die Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung sowie land- und forstwirtschaftliche Nebengewerbe, soweit sie im Zusammenhang mit Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung stehen.
@@ -242,11 +243,11 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 (4) Übersteigen insgesamt die gemäß Abs. 1 beantragten Vergütungssummen in einem Kalenderjahr den Betrag von 50 Millionen Euro, wird den Antragstellern der zu vergütende Betrag aliquot bis zu einem Gesamtbetrag der Vergütung von 50 Millionen Euro gekürzt.
 (5) Die zuständige Behörde ist für das gesamte Bundesgebiet das Zollamt Wien.
 Sie bedient sich geeigneter Dritter, die über die erforderlichen Daten verfügen
-- - zur Entgegennahme und Prüfung der Anträge
-- - zur Entscheidung über den zu vergütenden Betrag und
-- - zur Verständigung der auszahlenden Stellen über die auszuzahlenden Beträge.
+- – zur Entgegennahme und Prüfung der Anträge
+- – zur Entscheidung über den zu vergütenden Betrag und
+- – zur Verständigung der auszahlenden Stellen über die auszuzahlenden Beträge.
 (6) Der Vergütungsberechtigte hat bis zum 15. Mai des laufenden Jahres mitzuteilen, ob er die Pauschalregelung gemäß Abs. 3 Z 2 in Anspruch nimmt. In diesem Fall wird auf Grund der pauschalen Verbrauchssätze gemäß Abs. 7 der Vergütungsbetrag bis September des laufenden Jahres ausbezahlt. Beantragt der Vergütungsberechtigte eine Vergütung gemäß Abs. 3 Z 1, ist der tatsächliche Verbrauch des gesamten Kalenderjahres durch geeignete Belege nachzuweisen, wobei eine Auszahlung erst nach Überprüfung der Belege erfolgt. Beträge unter 30 Euro werden nicht ausbezahlt.
-(7) Nähere Bestimmungen betreffend Antragstellung, Antragsfristen, Verfahren, Nachweis der gemäß § 3 Abs. 1 Z 4 entrichteten Mineralölsteuer, Nachweis des tatsächlichen Verbrauchs, Obergrenzen gemäß Abs. 2 Z 1 sowie Festlegung pauschaler Verbrauchssätze sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung festzulegen.
+(7) Nähere Bestimmungen betreffend Antragstellung, Antragsfristen, Verfahren, Nachweis der gemäß § 3 Abs. 1 Z 4 entrichteten Mineralölsteuer, Nachweis des tatsächlichen Verbrauchs, Obergrenzen gemäß Abs. 3 Z 1 sowie Festlegung pauschaler Verbrauchssätze sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung festzulegen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40124374","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -287,11 +288,12 @@ ist verboten.
 (11) Der Zusatz von weiteren Kennzeichnungsstoffen zu gekennzeichnetem Gasöl ist verboten, wenn durch diesen Zusatz die Kennzeichnung nach Abs. 2 oder eine andere, nach gemeinschaftsrechtlichen Vorschriften oder den Vorschriften eines Mitgliedstaates vorgesehene Kennzeichnung beeinträchtigt wird oder werden könnte.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40014010","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40143934","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Nachversteuerung**
 § 10. (1) Wer gekennzeichnetes Gasöl verbotswidrig verwendet (§ 9 Abs. 6) oder behandelt (§ 9 Abs. 9), hat für die verbotswidrig verwendeten oder behandelten Mengen den Unterschiedsbetrag zwischen der nicht ermäßigten und der nach § 3 Abs. 1 Z 5 ermäßigten Mineralölsteuer zu entrichten (Nachversteuerung). Er hat die verbotswidrige Verwendung oder Behandlung unverzüglich dem Zollamt, in dessen Bereich diese stattgefunden hat oder festgestellt wurde, anzuzeigen und die für die Steuerbemessung maßgeblichen Angaben zu machen. Das Zollamt setzt durch Bescheid den Unterschiedsbetrag fest, der binnen einer Woche nach Bekanntgabe des Bescheides zu entrichten ist. In jenen Fällen, in denen zur Nachversteuerung derselben Mineralölmenge mehrere Personen verpflichtet sind, ist der Unterschiedsbetrag nur einmal zu entrichten.
 (2) Wer Mineralöl nach § 9 Abs. 10 verbotswidrig verwendet, hat für die verbotswidrig verwendeten Mengen die Mineralölsteuer zu entrichten. Die Bestimmungen des Abs. 1 gelten sinngemäß.
+(2a) Als Verwender oder Behandler im Sinne der Abs. 1 und 2 gilt auch jede Person oder Personenvereinigung, in deren Namen oder für deren Rechnung das gekennzeichnete Gasöl verbotswidrig verwendet oder behandelt wird, sowie jede Person oder Personenvereinigung, die an der verbotswidrigen Verwendung oder Behandlung des gekennzeichneten Gasöls beteiligt ist.
 (3) Ist Gasöl mit nach § 9 Abs. 1 oder Abs. 10 gekennzeichnetem Gasöl versehentlich vermischt worden, kann das Zollamt, in dessen Bereich die Vermischung stattgefunden hat, über Antrag mit Bescheid zulassen, daß das Gemisch als gekennzeichnetes Gasöl verwendet wird, wenn die Verbringung des Gemisches in ein Steuerlager wirtschaftlich nicht zumutbar ist und Steuervorteile dadurch ausgeschlossen sind.
 
 ## § 11
@@ -334,12 +336,12 @@ ist verboten.
 (3) Dem Antrag ist stattzugeben, soweit die beabsichtigte Verwendung des Mineralöls nach § 4 Abs. 1 Z 9 begünstigt ist und Umstände der im § 12 Abs. 3 bezeichneten Art nicht vorliegen. Wenn dem Antrag stattgegeben wird, sind das Befundprotokoll und der Freischein entsprechend zu ergänzen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12055272","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 15","id":"NOR40143935","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Freischein, Verpflichtungen**
 § 15. (1) Der Lieferant darf Mineralöl nur dann unversteuert abgeben, wenn im Zeitpunkt der Abgabe ein gültiger Freischein des Empfängers vorliegt.
 (2) Der Lieferant hat in seinen Aufzeichnungen die Art und die Menge des Mineralöls, den Tag der Abgabe, den Namen (Firma) und die Anschrift des Inhabers des Freischeins und die genaue Bezeichnung des Freischeins aufzunehmen.
-(3) Soll Mineralöl im Anschluß an die Einfuhr oder ein Verfahren nach Art. 82 oder 84 des Zollkodex (§ 34 Abs. 2) in einen Verwendungsbetrieb verbracht werden, hat der Anmelder (§ 30 Abs. 2) dies schriftlich beim Zollamt zu beantragen. Dem Antrag ist der Freischein beizufügen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 112/2012)
 (4) Der Inhaber des Freischeins hat das Mineralöl unverzüglich in seinen Betrieb aufzunehmen. Es darf nur zu dem im Freischein genannten Zweck verwendet werden.
 (5) Wird auf Grund eines Freischeins bezogenes Mineralöl zu einem im Freischein nicht angegebenen Zweck verwendet, liegt eine bestimmungswidrige Verwendung vor. Dies gilt nicht für Mineralöl, das in einem Verwendungsbetrieb bei Untersuchungen verbraucht wird, die mit einem begünstigten Verwendungszweck zusammenhängen.
 
@@ -579,13 +581,19 @@ zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers befindet oder der erstmalige Bezug erfolgen soll. Für das Erlöschen der Bewilligung gilt § 28 sinngemäß.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40115208","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 33","id":"NOR40143936","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Registrierter Versender**
 § 33. (1) Registrierte Versender im Sinne dieses Bundesgesetzes sind natürliche oder juristische Personen oder Personenvereinigungen ohne eigene Rechtspersönlichkeit, denen von einem anderen Mitgliedstaat oder nach Abs. 2 die Bewilligung erteilt worden ist, Mineralöl vom Ort der Einfuhr unter Steueraussetzung zu versenden.
-(2) Die Bewilligung nach Abs. 1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Mineralölsteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist bei Beförderungen nach § 31 Abs. 1 Z 2 Sicherheit zu leisten.
-(3) Der Antrag muss alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Anzugeben sind die Orte der Einfuhr, von denen Mineralöl voraussichtlich unter Steueraussetzung versendet werden wird. § 27 Abs. 2, 3 und 5 bis 7 sowie § 28 gelten sinngemäß.
+(2) Die Bewilligung nach Abs. 1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Mineralölsteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist Sicherheit in Höhe der Mineralölsteuer zu leisten, die auf die voraussichtlich während eines Kalendermonats versandten Mineralölmengen entfällt.
+(3) Der Antrag muss alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Anzugeben sind jedenfalls
+- 1. der Name oder die Firma und die Anschrift des Antragstellers;
+- 2. alle Angaben über die für die Erteilung der Bewilligung geforderten persönlichen und sachlichen Voraussetzungen;
+- 3. die Orte der Einfuhr, von denen Mineralöl voraussichtlich unter Steueraussetzung versendet werden wird;
+- 4. die Art und die Menge der zu versendenden Waren.
+Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem Antrag beizufügen.
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers oder der Ort der erstmaligen Einfuhr befindet.
+(5) Für das Erlöschen der Bewilligung gelten § 28 Abs. 1, Abs. 2 Z 1, 3 und 4, Abs. 3 und 4 sinngemäß.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40014049","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -641,18 +649,19 @@ und die dazu ergangenen Vorschriften;
 § 40. Treten in einem zollrechtlichen Nichterhebungsverfahren, in dem sich Mineralöl befindet, Unregelmäßigkeiten ein, gilt Art. 215 des Zollkodex sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40115215","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 41","id":"NOR40143937","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
-**11. Verbringen außerhalb des Steueraussetzungsverfahrens Bezug zu gewerblichen Zwecken**
+**11. Verbringen außerhalb des Steueraussetzungsverfahrens**
+**Bezug zu gewerblichen Zwecken**
 § 41. (1) Wird Mineralöl aus dem freien Verkehr eines Mitgliedstaates zu gewerblichen Zwecken bezogen, entsteht die Steuerschuld dadurch, daß der Bezieher
 - 1. das Mineralöl im Steuergebiet in Empfang nimmt oder
 - 2. das außerhalb des Steuergebietes in Empfang genommene Mineralöl in das Steuergebiet verbringt oder verbringen läßt.
 Steuerschuldner ist der Bezieher und jede Person, in deren Gewahrsame sich das Mineralöl befindet. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem Bezug zu gewerblichen Zwecken gleich.
-(2) Wird Mineralöl aus dem freien Verkehr eines Mitgliedstaates in anderen als den in Abs. 1 genannten Fällen in das Steuergebiet verbracht, entsteht die Steuerschuld dadurch, dass es erstmals im Steuergebiet zu gewerblichen Zwecken in Gewahrsame gehalten oder verwendet wird. Steuerschuldner ist, wer das Mineralöl in Gewahrsame hält oder verwendet. Der erste Satz gilt nicht für Treibstoffe in Hauptbehältern von Beförderungsmitteln, Spezialcontainern, Arbeitsmaschinen und -geräten, land- und forstwirtschaftlichen Fahrzeugen sowie Kühl- und Klimaanlagen. Die Steuerschuld entsteht nicht, wenn das im Steuergebiet in Gewahrsame gehaltene Mineralöl für einen anderen Mitgliedstaat bestimmt ist und unter zulässiger Verwendung eines Begleitdokuments nach § 42 durch das Steuergebiet befördert wird.
+(2) Wird Mineralöl aus dem freien Verkehr eines Mitgliedstaates in anderen als den in Abs. 1 genannten Fällen in das Steuergebiet verbracht, entsteht die Steuerschuld dadurch, dass es erstmals im Steuergebiet zu gewerblichen Zwecken in Gewahrsame gehalten oder verwendet wird. Steuerschuldner ist, wer das Mineralöl in Gewahrsame hält oder verwendet. Der erste Satz gilt nicht für Treibstoffe in Hauptbehältern von Beförderungsmitteln, Spezialcontainern, Arbeitsmaschinen und geräten, land- und forstwirtschaftlichen Fahrzeugen sowie Kühl- und Klimaanlagen. Die Steuerschuld entsteht nicht, wenn das im Steuergebiet in Gewahrsame gehaltene Mineralöl für einen anderen Mitgliedstaat bestimmt ist und unter zulässiger Verwendung eines Begleitdokuments nach § 42 durch das Steuergebiet befördert wird.
 (2a) § 21 Abs. 3a gilt sinngemäß.
 (3) Wer Mineralöl nach Abs. 1 oder nach Abs. 2 erster Satz beziehen, in Gewahrsame halten oder verwenden will, hat dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Zollamt Innsbruck zu erstatten. Der erste Satz gilt nicht für Treibstoffe nach Abs. 2 dritter Satz.
 (4) In der Anzeige sind die Art, die voraussichtlich benötigte Menge des Mineralöls und der Zweck anzugeben, für den das Mineralöl bezogen, in Gewahrsame gehalten oder verwendet werden soll; dabei ist auch anzugeben, ob gleichartige Mineralöle des freien Verkehrs gehandelt, gelagert oder verwendet werden. Soll das bezogene Mineralöl für einen nach § 4 Abs. 1 Z 9 begünstigten Zweck verwendet werden, ist der Freischein beizufügen.
-(5) Der Steuerschuldner hat für das Mineralöl, für das die Steuerschuld entstanden und das nicht steuerfrei ist, unverzüglich bei dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, beim Zollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig. Für die Anmeldung gilt § 23 Abs. 9 sinngemäß.
+(5) Der Steuerschuldner hat für das Mineralöl, für das die Steuerschuld entstanden und das nicht steuerfrei ist, unverzüglich bei dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, beim Zollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig. Für die Anmeldung und Entrichtung gelten § 23 Abs. 8 und 9 sinngemäß.
 (6) Hauptbehälter im Sinne dieses Bundesgesetzes sind
 - 1. die vom Hersteller für alle Kraftfahrzeuge desselben Typs fest eingebauten Behälter, die die unmittelbare Verwendung des Treibstoffs für den Antrieb der Kraftfahrzeuge und gegebenenfalls für das Funktionieren der Kühlanlage oder sonstigen Anlagen während des Transports ermöglichen. Als Hauptbehälter gelten auch Gasbehälter in Kraftfahrzeugen, die unmittelbar mit Gas betrieben werden können, sowie die Behälter für sonstige Einrichtungen, mit denen die Fahrzeuge gegebenenfalls ausgerüstet sind, und
 - 2. die vom Hersteller in alle Container desselben Typs fest eingebauten Behälter, die die unmittelbare Verwendung des Treibstoffs für das Funktionieren der Kühlanlage oder sonstiger Anlagen von Spezialcontainern während des Transports ermöglichen.
@@ -1000,10 +1009,10 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 § 64m. § 3 Abs. 1 Z 1 lit. e, Z 2 lit. e, Z 3 lit. c, Z 4 lit. d, Z 7 lit. e, § 3 Abs. 2, § 7 Abs. 1, § 7a Abs. 3 und § 8 Abs. 1, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 
 ## § 64n
-<!-- {"label":"§ 64n","id":"NOR40137489","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
+<!-- {"label":"§ 64n","id":"NOR40143938","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
-§ 64n. (1) § 5 Abs. 3 und § 5 Abs. 4 erster Satz, jeweils in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 22/2012, treten mit 1. Jänner 2013 in Kraft. § 4 Abs. 1 Z 6, § 7 einschließlich der Überschrift und § 7a einschließlich der Überschrift, jeweils in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 111/2010, treten mit Ablauf des 31. Dezember 2012 außer Kraft.
-(2) § 4 Abs. 1 Z 6, § 5 Abs. 3, § 5 Abs. 4 erster Satz und § 7, jeweils in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 111/2010, sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Jänner 2013 entstanden ist. Sofern der Vergütungsberechtigte für das Jahr 2011 eine Vergütung gemäß § 7a Abs. 3 Z 1 beantragt hat, ist § 7a in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 111/2010, weiterhin anzuwenden, wenn der Vergütungsberechtigte für das Jahr 2012 eine Vergütung gemäß § 7a Abs. 3 Z 1 beantragt und der tatsächliche Verbrauch vor dem 1. Jänner 2013 erfolgt.
+§ 64n. (1) § 5 Abs. 3 und § 5 Abs. 4 erster Satz, jeweils in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 22/2012, treten mit 1. Jänner 2013 in Kraft. § 4 Abs. 1 Z 6, § 7 einschließlich der Überschrift und § 7a einschließlich der Überschrift, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 treten mit Ablauf des 31. Dezember 2012 außer Kraft.
+(2) § 4 Abs. 1 Z 6, § 5 Abs. 3, § 5 Abs. 4 erster Satz und § 7, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Jänner 2013 entstanden ist. Sofern der Vergütungsberechtigte für das Jahr 2011 eine Vergütung gemäß § 7a Abs. 3 Z 1 beantragt hat, sind § 7a Abs. 1 bis 6, in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 weiterhin, und § 7a Abs. 7, in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2012, anzuwenden, wenn der Vergütungsberechtigte für das Jahr 2012 eine Vergütung gemäß § 7a Abs. 3 Z 1 beantragt und der tatsächliche Verbrauch vor dem 1. Jänner 2013 erfolgt.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12053747","since":"1995-01-01"} -->
