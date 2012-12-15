@@ -1617,6 +1617,12 @@ soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angele
 **Umsetzungshinweis**
 § 112. Durch dieses Bundesgesetz werden die Richtlinie 90/219/EWG in der Fassung der Richtlinie 98/81/EG und die Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, ABl. Nr. L 106 vom 17. April 2001, in der Fassung der Verordnungen (EG) Nr. 1829/2003 und (EG) Nr. 1830/2003, ABl. Nr. L 268 vom 18. Oktober 2003, umgesetzt.
 
+## § 113
+<!-- {"label":"§ 113","id":"NOR40143417","since":"2012-12-15","amended_by":"BGBl. I Nr. 111/2012"} -->
+
+**Inkrafttretens-Bestimmungen**
+§ 113. § 71 Abs. 2 in der Fassung des Elektronische Gesundheitsakte-Gesetzes, BGBl. I Nr. 111/2012, tritt mit 1. Jänner 2013 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40070658","since":"2005-11-19"} -->
 
