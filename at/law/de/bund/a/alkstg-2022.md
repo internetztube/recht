@@ -13,7 +13,7 @@ language_status: "official"
 # Alkoholsteuergesetz 2022
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115121","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40143671","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Teil I**
 **Alkoholsteuer**
@@ -31,12 +31,11 @@ language_status: "official"
 - 8. Ort der Einfuhr:
   - a) beim Eingang aus Drittländern der Ort, an dem sich der Alkohol bei seiner Überführung in den zollrechtlich freien Verkehr nach Art. 79 des Zollkodex befindet;
   - b) beim Eingang aus Drittgebieten der Ort, an dem der Alkohol in sinngemäßer Anwendung von Art. 40 des Zollkodex zu gestellen ist.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 151/2009)
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 151/2009)
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 151/2009)
 (6) Alkohol im Sinne des Abs. 1 sind Waren
 - 1. der Positionen 2207 und 2208 der Kombinierten Nomenklatur mit einem Alkoholgehalt über 1,2% vol,
 - 2. der Positionen 2204, 2205 und 2206 der Kombinierten Nomenklatur mit einem Alkoholgehalt über 22% vol,
-- 3. der Position 2204 der Kombinierten Nomenklatur mit einem Alkoholgehalt von nicht mehr als 24% vol, der als Brennwein im Sinne, in ein Steuerlager zur Verarbeitung aufgenommen wurde.
+- 3. der Position 2204 der Kombinierten Nomenklatur mit einem Alkoholgehalt von nicht mehr als 24% vol, der als Brennwein in ein Steuerlager zur Verarbeitung aufgenommen wurde.
 (7) Alkoholhaltige Waren im Sinne des Abs. 1 sind andere ethylalkoholhaltige Erzeugnisse als die des Kapitels 22 der Kombinierten Nomenklatur, die unter Verwendung von Alkohol hergestellt werden und deren Alkoholgehalt höher als 1,2% vol, bei nichtflüssigen als 1% mas ist. Ethylalkoholhaltige Erzeugnisse sind für Zwecke der Besteuerung im Zweifel alkoholhaltige, dem Regelsatz (§ 2 Abs. 1) unterliegende Waren.
 (8) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 (ABl. EG Nr. L 256 S. 1) in der Fassung des Anhanges zur Verordnung (EG) Nr. 3009/95 der Kommission vom 22. Dezember 1995 (ABl. EG Nr. L 319 S. 1) und die dazu erlassenen Rechtsvorschriften.
 (9) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, wie durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
@@ -107,15 +106,18 @@ hergestellt worden ist.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 122/2008)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40014272","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40143672","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Steuervergütung in besonderen Fällen**
-§ 6. (1) Die Vergütung der Steuer für nachweislich mit dem Regelsatz belastete Aromen zur Aromatisierung von Getränken und anderen Lebensmitteln nach § 4 Abs. 1 Z 6 oder von Pralinen oder anderen Lebensmitteln nach § 4 Abs. 1 Z 7 vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, ist bei dem Zollamt, in dessen Bereich sich der Betrieb befindet, schriftlich zu beantragen.
+§ 6. (1) Die Vergütung der Steuer für nachweislich mit dem Regelsatz belastete
+- 1. Aromen zur Aromatisierung von Getränken oder anderen Lebensmitteln nach § 4 Abs. 1 Z 6
+- 2. Pralinen oder andere Lebensmittel nach § 4 Abs. 1 Z 7
+ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, bei dem Zollamt, in dessen Bereich sich der Betrieb befindet, schriftlich zu beantragen.
 (2) Der Antrag hat zu enthalten:
 - 1. den Namen oder die Firma und die Anschrift des Antragstellers,
 - 2. den Standort des Betriebes,
 - 3. die Art des Betriebes,
-- 4. alle Angaben über die für die Erteilung der Bewilligung geforderten persönlichen und sachlichen Voraussetzungen,
+- 4. alle Angaben über die für die Gewährung der Vergütung geforderten persönlichen und sachlichen Voraussetzungen,
 - 5. die Erklärung, daß nur nachweislich zum Regelsatz versteuerter Alkohol verwendet wurde.
 (3) Dem Antrag sind anzuschließen:
 - 1. Aufzeichnungen über den Verbleib der Erzeugnisse,
@@ -211,12 +213,12 @@ hergestellt worden ist.
 (3) Dem Antrag ist stattzugeben, soweit die beabsichtigte Verwendung des Alkohols nach § 4 Abs. 1 Z 1 bis 5 und 8 begünstigt ist und Umstände der im § 11 Abs. 3 bezeichneten Art nicht vorliegen. Wenn dem Antrag stattgegeben wird, sind das Befundprotokoll und der Freischein entsprechend zu ergänzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40014289","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40143673","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Freischein, Verpflichtungen**
 § 14. (1) Der Lieferant darf Alkohol nur dann unversteuert abgeben, wenn im Zeitpunkt der Abgabe ein gültiger Freischein des Empfängers vorliegt.
 (2) Der Lieferant hat in seinen Aufzeichnungen die Menge des Alkohols, seinen Verwendungszweck unter Hinweis auf das eingesetzte Vergällungsmittel sowie den Tag der Abgabe, den Namen (Firma) und die Anschrift des Inhabers des Freischeins und die genaue Bezeichnung des Freischeins aufzunehmen.
-(3) Soll Alkohol im Anschluss an die Einfuhr oder ein Verfahren nach Art. 82 oder 84 des Zollkodex (§ 42 Abs. 2) in einen Verwendungsbetrieb verbracht werden, hat der Anmelder (§ 38 Abs. 2) dies schriftlich beim Zollamt zu beantragen. Dem Antrag ist der Freischein beizufügen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 112/2012)
 (4) Der Inhaber des Freischeins hat den Alkohol unverzüglich in seinen Betrieb aufzunehmen. Er darf nur zu dem im Freischein genannten Zweck verwendet werden.
 (5) Wird auf Grund eines Freischeins bezogener Alkohol zu einem im Freischein nicht angegebenen Zweck verwendet, liegt ein Wegbringen aus dem Verwendungsbetrieb vor. Dies gilt nicht für Alkohol, der
 - 1. in einem Verwendungsbetrieb bei Untersuchungen verbraucht wird, die mit einem begünstigten Verwendungszweck zusammenhängen,
@@ -580,13 +582,19 @@ zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers befindet oder der erstmalige Bezug erfolgen soll. Für das Erlöschen der Bewilligung gilt § 25 sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40115130","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 41","id":"NOR40143674","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Registrierte Versender**
 § 41. (1) Registrierte Versender im Sinne dieses Bundesgesetzes sind natürliche oder juristische Personen oder Personenvereinigungen ohne eigene Rechtspersönlichkeit, denen von einem anderen Mitgliedstaat oder nach Abs. 2 die Bewilligung erteilt worden ist, Alkohol vom Ort der Einfuhr unter Steueraussetzung zu versenden.
-(2) Die Bewilligung nach Abs. 1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Alkoholsteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist bei Beförderungen nach § 39 Abs. 1 Z 2 Sicherheit zu leisten.
-(3) Der Antrag muss alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Anzugeben sind die Orte der Einfuhr, von denen Alkohol voraussichtlich unter Steueraussetzung versendet werden wird. § 32 sowie § 33 gelten sinngemäß.
+(2) Die Bewilligung nach Abs. 1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Alkoholsteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist Sicherheit in Höhe der Alkoholsteuer zu leisten, die auf die voraussichtlich während eines Kalendermonats versandten Erzeugnisse entfällt.
+(3) Der Antrag muss alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Anzugeben sind jedenfalls
+- 1. der Name oder die Firma und die Anschrift des Antragstellers;
+- 2. alle Angaben über die für die Erteilung der Bewilligung geforderten persönlichen und sachlichen Voraussetzungen;
+- 3. die Orte der Einfuhr, von denen Alkohol voraussichtlich unter Steueraussetzung versendet werden wird;
+- 4. die Art und die Menge der zu versendenden Waren.
+Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem Antrag beizufügen.
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers oder der Ort der erstmaligen Einfuhr befindet.
+(5) Für das Erlöschen der Bewilligung gelten § 25 Abs. 1 Z 1 bis 5, Abs. 2 Z 1, 4 und 5 und Abs. 3 und 4 sinngemäß.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40014335","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -749,7 +757,7 @@ bestimmt.
 § 56. Es ist verboten, Alkohol, der unter Abfindung hergestellt wird, einer derart hochprozentigen Rektifikation zu unterziehen, dass die kennzeichnenden Aromastoffe des zu seiner Gewinnung verwendeten Rohstoffs nicht mehr in ausreichendem Maße erkennbar sind. Für die Reinigung von verunreinigtem Alkohol gelten die im § 84 geregelten Anzeigepflichten sinngemäß.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40072378","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 57","id":"NOR40143675","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Verkehrsbeschränkungen**
 § 57. (1) Der Handel mit Alkohol, der unter Abfindung hergestellt worden ist, ist verboten, ausgenommen der Handel zwischen dem Abfindungsberechtigten und
@@ -757,6 +765,7 @@ bestimmt.
 - 2. einem Gast- und Schankgewerbetreibenden, in Kleingebinden mit einem deutlich sichtbaren Vermerk, daß der Inhalt unter Abfindung hergestellt worden ist, zur Weiterveräußerung durch Ausschank im Gast- und Schankbetrieb,
 - 3. einem Letztverbraucher durch Ausschank oder in Kleingebinden mit einem deutlich sichtbaren Vermerk, daß der Inhalt unter Abfindung hergestellt worden ist.
 (2) Das Verbringen oder das Verbringen lassen von Alkohol, der unter Abfindung hergestellt worden ist, durch den Abfindungsberechtigten außerhalb des Steuergebiets ist verboten.
+(3) Bei Verletzung der Verkehrsbeschränkungen gilt der gesamte in der zugehörigen Abfindungsanmeldung angemeldete Alkohol als gewerblich hergestellt.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12053386","since":"1995-01-01"} -->
