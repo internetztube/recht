@@ -87,7 +87,7 @@ wobei jeweils der Gesamtverbrauch gemäß MVEG-Zyklus nach der EU-Richtlinie 198
 (6) Die Steuer erhöht sich in jenen Fällen, in denen die Normverbrauchsabgabe nicht Teil der Bemessungsgrundlage für die Umsatzsteuer ist, um 20%.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40143928","since":"2012-09-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 6a","id":"NOR40143931","since":"2012-12-15"} -->
 
 § 6a. (1) Die § 6 Abs. 2 bis 5 errechnete Steuer ändert sich auf Grund der folgenden Regelungen:
 - 1. Für Fahrzeuge, deren Ausstoß an CO2 geringer als 120 g/km ist, vermindert sich die Steuerschuld um höchstens 300 Euro.
@@ -114,7 +114,7 @@ ein Zehntel der Leistung in kW plus 2 bei Dieselmotoren.
 Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbrauchswert nachgewiesen, ist dieser heranzuziehen.
 (4) Für Fahrzeuge im Sinne des § 2 Z 2, die mit Dieselmotoren angetrieben werden und bei denen die partikelförmigen Luftverunreinigungen mehr als 0,005 g/km betragen, erhöht sich die nach § 6 berechnete Steuer um 300 Euro.
 (5) Für die Befreiungen gemäß § 3 Z 3 sind Abs. 1 bis 4 nicht anzuwenden.
-(6) Bei Gebrauchtfahrzeugen, die bereits im übrigen Gemeinschaftsgebiet zugelassen waren, wird der Malus im Verhältnis zur Wertentwicklung vermindert.
+(6) Bei Gebrauchtfahrzeugen, die unmittelbar aus dem übrigen Gemeinschaftsgebiet in das Inland gebracht werden, wird der Malus im Verhältnis zur Wertentwicklung des Fahrzeuges vermindert.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40119032","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
@@ -172,15 +172,17 @@ Wird vom Antragsteller der entsprechende CO2-Emissionswert oder Kraftstoffverbra
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40105902","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 12a","id":"NOR40143929","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
-§ 12a. Wird ein Fahrzeug
-- - durch den Zulassungsbesitzer selbst nachweisbar ins Ausland verbracht
-- - nach Beendigung der gewerblichen Vermietung im Inland durch den Vermieter nachweisbar ins Ausland verbracht oder geliefert
-- - durch einen befugten Fahrzeughändler nachweisbar ins Ausland verbracht oder geliefert
-- - durch einen Unternehmer, der das Fahrzeug überwiegend betrieblich genutzt hat, nachweisbar ins Ausland verbracht oder geliefert,
-dann wird die Abgabe vom gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland vergütet.
+§ 12a. (1) Wird ein Fahrzeug
+- – durch den Zulassungsbesitzer selbst nachweisbar ins Ausland verbracht
+- – nach Beendigung der gewerblichen Vermietung im Inland durch den Vermieter nachweisbar ins Ausland verbracht oder geliefert
+- – durch einen befugten Fahrzeughändler nachweisbar ins Ausland verbracht oder geliefert
+- – durch einen Unternehmer, der das Fahrzeug überwiegend betrieblich genutzt hat, nachweisbar ins Ausland verbracht oder geliefert,
+dann wird auf Antrag die Abgabe vom gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland vergütet.
 Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer (der Fahrzeugidentifizierungsnummer) und die Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a KFG 1967.
+(2) Zuständig für die Vergütung gemäß Abs. 1 erster Teilstrich ist das Finanzamt, in dessen Amtsbereich der Antragsteller seinen bisherigen inländischen (Haupt-)Wohnsitz oder gewöhnlichen Aufenthalt hatte, für die Vergütung gemäß Abs. 1 zweiter bis vierter Teilstrich jenes Finanzamt, das für die Erhebung der Umsatzsteuer des Antragstellers zuständig ist.
+(3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40087545","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
@@ -198,7 +200,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40124282","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40143930","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -214,6 +216,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (11) § 14a ist auf Vorgänge nach dem 30. Juni 2008 nicht mehr anzuwenden.
 (12) § 1 Z 2 und 3, § 4 Z 1a, § 5 Abs. 1, § 7 Abs. 1 Z 1a, § 11 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2010 sind auf Vorgänge nach dem 30. Juni 2010 anzuwenden.
 (13) § 6a Abs. 1 Z 2a und 2b in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf Vorgänge nach dem 28. Februar 2011 anzuwenden.
+(14) § 6a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, tritt mit 1. September 2012 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
