@@ -84,10 +84,10 @@ verwendet wird, sofern diese Verwendung gemäß § 6 Abs. 2 bewilligt wurde (Bie
 - 5. die Biersteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40014065","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40143669","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Steuererstattung oder Steuervergütung bei Aufnahme in Steuerlager im Steuergebiet**
-§ 5. (1) Die Steuer wird auf Antrag erstattet oder vergütet für nachweislich im Steuergebiet versteuertes Bier, das in ein Steuerlager aufgenommen worden ist, ausgenommen Ausleerbier, Tropfbier oder Bierneigen.
+§ 5. (1) Die Steuer wird auf Antrag erstattet oder vergütet für nachweislich im Steuergebiet versteuertes Bier, das in ein Steuerlager aufgenommen worden ist, ausgenommen Ausleerbier, Tropfbier oder Bierneigen. Für Bier, das in ein Steuerlager zurückgenommen wurde (Rückbier), wird die Steuer nur dann erstattet oder vergütet, wenn das zugrunde liegende Rechtsgeschäft nachweislich rückabgewickelt wurde.
 (2) Erstattungs- oder vergütungsberechtigt ist der Inhaber des Steuerlagers.
 (3) Die Erstattung oder Vergütung der Biersteuer obliegt dem Zollamt, in dessen Bereich sich das Steuerlager befindet.
 (4) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme des Bieres folgenden Kalenderjahres zu stellen.
@@ -277,12 +277,17 @@ zu beziehen. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers befindet oder der erstmalige Bezug erfolgen soll. Für das Erlöschen der Bewilligung gilt § 13 sinngemäß.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40115256","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 18","id":"NOR40143670","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Registrierte Versender**
 § 18. (1) Registrierte Versender im Sinne dieses Bundesgesetzes sind natürliche oder juristische Personen oder Personenvereinigungen ohne eigene Rechtspersönlichkeit, denen von einem anderen Mitgliedstaat oder nach Abs. 2 die Bewilligung erteilt worden ist, Bier vom Ort der Einfuhr unter Steueraussetzung zu versenden.
-(2) Die Bewilligung nach Abs. 1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Biersteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist bei Beförderungen nach § 16 Abs. 1 Z 2 Sicherheit zu leisten.
-(3) Der Antrag muss alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Anzugeben sind die Orte der Einfuhr, von denen Bier voraussichtlich unter Steueraussetzung versendet werden wird. § 12 Abs. 2, 3 und 5 bis 8 sowie § 13 gelten sinngemäß.
+(2) Die Bewilligung nach Abs. 1 wird auf Antrag Personen oder Personenvereinigungen erteilt, die ordnungsgemäß kaufmännische Bücher führen, rechtzeitig Jahresabschlüsse aufstellen und gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen. Von den Erfordernissen, Bücher zu führen und Jahresabschlüsse aufzustellen, kann auf Antrag bei Betrieben abgesehen werden, die nicht nach den Vorschriften der Bundesabgabenordnung zur Führung von Büchern verpflichtet sind, soweit dadurch die Erhebung der Biersteuer nicht gefährdet wird. Vor der Erteilung der Bewilligung ist Sicherheit in Höhe der Biersteuer zu leisten, die auf die voraussichtlich während eines Kalendermonats versandten Biermengen entfällt.
+(3) Der Antrag muss alle Angaben über die für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten. Anzugeben sind jedenfalls
+- 1. der Name oder die Firma und die Anschrift des Antragstellers;
+- 2. alle Angaben über die für die Erteilung der Bewilligung geforderten persönlichen und sachlichen Voraussetzungen;
+- 3. die Orte der Einfuhr, von denen Bier voraussichtlich unter Steueraussetzung versendet werden wird;
+- 4. die Art und die Menge der zu versendenden Waren.
+Die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben sind dem Antrag beizufügen. Für das Erlöschen der Bewilligung gelten § 13 Abs. 1, Abs. 2 Z 1, 3 und 4, Abs. 3 und 4 sinngemäß.
 (4) Der Antrag ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich der Antragsteller seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet bei dem Zollamt, in dessen Bereich sich der Betrieb des Antragstellers oder der Ort der erstmaligen Einfuhr befindet.
 
 ## § 21
