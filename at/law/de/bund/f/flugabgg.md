@@ -35,7 +35,7 @@ language_status: "official"
 befasst sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40130639","since":"2011-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40143659","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Befreiung von der Abgabenpflicht**
 § 3. Von der Flugabgabe ist befreit:
@@ -46,6 +46,7 @@ befasst sind.
 - 5. Der Abflug von Transit- und Transferpassagieren nach einer Zwischenlandung auf einem inländischen Flughafen, die zu einer planmäßigen Unterbrechung der Flugreise des Passagiers von weniger als 24 Stunden geführt hat.
 - 6. Der Abflug nach einer nicht planmäßigen Landung.
 - 7. Der Abflug von Luftfahrzeugen mit einem höchstzulässigen Abfluggewicht bis einschließlich 2 000 Kilogramm.
+- 8. Der Abflug von staatlichen Luftfahrzeugen im Sinne des Art. 3 des Abkommens über die internationale Zivilluftfahrt, BGBl. Nr. 97/1949.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40124220","since":"2011-01-01"} -->
@@ -71,14 +72,14 @@ befasst sind.
 § 6. Abgabenschuldner ist der Luftfahrzeughalter, der den Abflug durchführt. Der Flugplatzhalter des inländischen Flughafens, von dem aus der Abflug erfolgt, haftet für die Abgabe.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40124223","since":"2011-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40143661","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Abgabenschuld und Abgabenerhebung**
 § 7. (1) Die Abgabenschuld entsteht mit Ablauf des Kalendermonats, in dem der Abflug erfolgt ist.
 (2) Der Abgabenschuldner hat die Abgabe selbst zu berechnen und spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Abgabenschuld entstanden ist (Anmeldungszeitraum), zweitfolgenden Kalendermonats eine Anmeldung beim Finanzamt einzureichen. Die Einreichung der Anmeldung hat elektronisch zu erfolgen.
 (3) Der Abgabenschuldner hat die Flugabgabe spätestens am Fälligkeitstag (Abs. 2) zu entrichten.
-(4) Eine gemäß § 201 der Bundesabgabenordnung (BAO), BGBl. 194/1961, festgesetzte Abgabe hat den in Abs. 2 genannten Fälligkeitstag.
-(5) Der Abgabenschuldner wird nach Ablauf des Kalenderjahres veranlagt. Er hat bis zum 31. März jeden Jahres eine Abgabenerklärung für das vorangegangene Kalenderjahr dem Finanzamt elektronisch zu übermitteln. Auf die Abgabenschuld werden die im Veranlagungszeitraum entrichteten Beträge angerechnet.
+(4) Der Abgabenschuldner hat bis zum 31. März jeden Kalenderjahres eine Abgabenerklärung für das vorangegangene Kalenderjahr dem Finanzamt elektronisch zu übermitteln.
+(5) Eine gemäß § 201 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, festgesetzte Abgabe hat den in Abs. 2 genannten Fälligkeitstag.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40130640","since":"2011-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
@@ -199,21 +200,22 @@ mit Verordnung festzulegen. In der Verordnung kann vorgesehen werden, dass sich 
 § 14. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40130645","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 15","id":"NOR40143662","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Vollziehung**
-§ 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut. Der Bundesminister für Finanzen hat gemeinsam mit dem Bundesminister für Verkehr, Innovation und Technologie die Auswirkungen der Einführung des Flugabgabegesetzes auf den Luftverkehrssektor und die Entwicklung der Einnahmen aus der Flugabgabe bis 30. September 2012 zu evaluieren.
+§ 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut. Der Bundesminister für Finanzen hat gemeinsam mit dem Bundesminister für Verkehr, Innovation und Technologie die Auswirkungen der Einführung des Flugabgabegesetzes auf den Luftverkehrssektor und die Entwicklung der Einnahmen aus der Flugabgabe bis 30. September 2012 zu evaluieren. Eine weitere Evaluierung hat bis 30. September 2014 zu erfolgen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40130646","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40143663","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Inkrafttreten**
 § 16. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
 (2) Liegt dem Abflug kein Rechtsgeschäft zugrunde, dann entsteht die Abgabenschuld erstmals für Abflüge nach dem 31. März 2011. Liegt dem Abflug ein Rechtsgeschäft zu Grunde, dann entsteht die Abgabenschuld erstmals, wenn das Rechtsgeschäft nach dem 31. Dezember 2010 abgeschlossen worden ist und der Abflug nach dem 31. März 2011 erfolgt.
 (3) § 3 Z 7, § 8 Abs. 1 und Abs. 4, § 9 Abs. 1, § 10, § 11 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, treten mit 1. Jänner 2011 in Kraft.
+(4) § 5 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 tritt mit 1. Jänner 2013 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40124233","since":"2011-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40143664","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Anlage 1**
 **Zielflugplätze innerhalb der Kurzstrecke**
@@ -246,11 +248,11 @@ Zielflugplätze innerhalb der Kurzstrecke sind Flugplätze in folgenden Staaten 
 | Republik Litauen | Staat der Vatikanstadt |
 | Großherzogtum Luxemburg | Vereinigtes Königreich von Großbritannien und Nordirland |
 | Libanesische Republik (Libanon) | Republik Belarus (Weißrussland) |
-| Sozialistische Libysch-Arabische Volks-Dschamahirija (Libyen) | Republik Zypern |
+| Libyen | Republik Zypern |
 | Republik Malta |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40124234","since":"2011-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40193428","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Anlage 2**
 **Zielflugplätze innerhalb der Mittelstrecke**
@@ -273,12 +275,12 @@ Zielflugplätze innerhalb der Mittelstrecke sind Flugplätze in folgenden Staate
 | Republik Guinea-Bissau | Republik Sierra Leone |
 | Republik Indien | Republik Somalia |
 | Republik Irak | Republik Sudan |
-| Islamische Republik Iran | Republik Tadschikistan |
-| Island | Republik Togo |
-| Republik Jemen | Republik Tschad |
-| Republik Kamerun | Turkmenistan |
-| Republik Kap Verde | Republik Uganda |
-| Republik Kasachstan | Republik Usbekistan |
-| Staat Katar | Vereinigte Arabische Emirate |
-| Republik Kenia | Zentralafrikanische Republik |
-| Kirgisische Republik (Kirgistan) |
+| Islamische Republik Iran | Republik Südsudan |
+| Island | Republik Tadschikistan |
+| Republik Jemen | Republik Togo |
+| Republik Kamerun | Republik Tschad |
+| Republik Kap Verde | Turkmenistan |
+| Republik Kasachstan | Republik Uganda |
+| Staat Katar | Republik Usbekistan |
+| Republik Kenia | Vereinigte Arabische Emirate |
+| Kirgisische Republik (Kirgistan) | Zentralafrikanische Republik |
