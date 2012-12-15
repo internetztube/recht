@@ -23,9 +23,9 @@ language_status: "official"
 (4) Für die Durchführung der Bodenschätzung ist örtlich das Finanzamt zuständig, in dessen Bereich die zu schätzende Bodenfläche gelegen ist. Sachlich sind die Finanzämter mit allgemeinem Aufgabenkreis zuständig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12045057","since":"1970-08-07"} -->
+<!-- {"label":"§ 2","id":"NOR40143635","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
-§ 2. (1) Die Musterstücke der Bodenschätzung (§ 5) sind in Zeitabschnitten von zwanzig Jahren zu überprüfen. Die Überprüfung hat sich darauf zu erstrecken, ob und in welchem Umfang sich das Ertragsverhältnis der Bodenflächen innerhalb des Bundesgebietes zueinander verschoben hat.
+§ 2. (1) Die Musterstücke der Bodenschätzung (§ 5) sind in Zeitabschnitten von dreißig Jahren zu überprüfen. Die Überprüfung hat sich darauf zu erstrecken, ob und in welchem Umfang sich das Ertragsverhältnis der Bodenflächen innerhalb des Bundesgebietes zueinander verschoben hat.
 (2) Im Zusammenhang mit der Überprüfung nach Abs. 1 sind auch die Ergebnisse der Bodenschätzung zu überprüfen. Hiebei ist auch zu erheben, inwieweit die den Bodenschätzungsergebnissen zugrunde gelegten Gegebenheiten noch mit der Natur übereinstimmen.
 (3) Ergibt die Überprüfung nach Abs. 2, daß eine wesentliche und nachhaltige Änderung der Ertragsfähigkeit eingetreten ist, so sind die Bodenschätzungsergebnisse dementsprechend abzuändern. Die Ergebnisse der Abänderung sind in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3) zu erfassen.
 (4) Die Abänderung wirkt vom Beginn des der Überprüfung nachfolgenden Kalenderjahres.
@@ -107,11 +107,13 @@ zuzuordnen, dabei sind Nutzungen, die den natürlichen Ertragsbedingungen nicht 
 (2) In einer Kopie der Katastralmappe sind insbesondere die Abgrenzungen der Klassenflächen, die Bezeichnungen der Klassen, die für die Klassen bestimmten Wertzahlen und die Geländeneigungen darzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12045065","since":"1970-08-07"} -->
+<!-- {"label":"§ 10","id":"NOR40143636","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 § 10. (1) Die Gemeinden haben die für die amtlichen Arbeiten nötigen Kanzleiräume zur Verfügung zu stellen, in gehörigem Zustand zu halten und für die zur Unterstützung der Amtshandlungen nötigen Hilfeleistungen gegen Ersatz der Kosten Sorge zu tragen.
 (2) Eigentümer und Nutzungsberechtigte der zu schätzenden Bodenflächen sind verpflichtet, den mit den Arbeiten zur Durchführung dieses Bundesgesetzes Beauftragten jederzeit das Betreten dieser Flächen im notwendigen Ausmaß zu gestatten und die hiebei erforderlichen Maßnahmen, zum Beispiel Aufgrabungen, zuzulassen. Ein Anspruch auf Entschädigung besteht nicht.
 (3) Die Vermessungsbehörden sind verpflichtet, die bei der Durchführung dieses Bundesgesetzes anfallenden Vermessungsarbeiten durchzuführen und die für die Bodenschätzung erforderlichen Kopien der Katastralmappe beizustellen.
+(4) Die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH hat die für die Auswahl und Schätzung von Musterstücken (§ 5) erforderlichen bodenchemischen und physikalischen Untersuchungen auf Anforderung durchzuführen.
+(5) Das Bundesforschungs- und Ausbildungszentrum für Wald, Naturgefahren und Landschaft hat zur Unterstützung der Bodenschätzung die digitalen Daten der Bodenkartierung auf Anforderung an den Bundesminister für Finanzen zu übermitteln.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12045066","since":"1970-08-07"} -->
@@ -140,11 +142,11 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (2) Die Vermessungsbehörden haben daraus für jedes Grundstück die Ertragsmesszahl gemäß § 14 zu ermitteln. Außerdem haben sie die Bodenklimazahlen gemäß § 16 für die gemäß § 46 des Vermessungsgesetzes zu erstellenden Auszüge aus dem Grundstücksverzeichnis des Grenz- oder Grundsteuerkatasters sowie durchschnittliche Bodenklimazahlen für Katastralgemeinden zu berechnen. Bei Änderung im Ausmaß der landwirtschaftlich nutzbaren Fläche eines Grundstückes sind die Ertragsmesszahl und die Bodenklimazahlen neu zu berechnen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12045069","since":"1970-08-07"} -->
+<!-- {"label":"§ 14","id":"NOR40143637","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
-§ 14. (1) Die Ertragsmeßzahl ist das Produkt der Fläche des Grundstückes in Ar mit der Acker- oder Grünlandzahl (Wertzahlen). Hiebei sind Ausmaße bis 0,5 Ar ab- und über 0,5 Ar aufzurunden.
+§ 14. (1) Die Ertragsmeßzahl ist das Produkt der Fläche des Grundstückes in Ar mit der Acker- oder Grünlandzahl (Wertzahlen).
 (2) Bestehen innerhalb eines Grundstückes mehrere Teilflächen mit verschiedenen Acker- oder Grünlandzahlen, so bildet die Summe der Produkte der Ausmaße der einzelnen Teilflächen in Ar mit der jeweiligen Wertzahl die Ertragsmeßzahl des Grundstückes.
-(3) Eine Teilfläche ist in die benachbarte einzubeziehen, wenn das Produkt aus ihrem Ausmaß in Ar und dem Unterschied der Wertzahlen kleiner als die Gesamtfläche des Grundstückes in Ar oder gleich dieser ist. Benachbart ist jene anschließende größere Teilfläche des gleichen Grundstückes, die den geringsten Unterschied der Wertzahlen aufweist.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 112/2012)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40072268","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
@@ -161,11 +163,11 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 (2) Die Bodenklimazahl gibt das Verhältnis der natürlichen Ertragsfähigkeit der in Betracht gezogenen Flächen zu der ertragsfähigsten Bodenfläche des Bundesgebietes mit der Wertzahl 100 an.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40072269","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 16a","id":"NOR40143638","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 § 16a. (1) Das zuständige Finanzamt ist berechtigt, außerhalb eines Abgabenverfahrens Auszüge und Abschriften (Kopien) der Schätzungsbücher und Musterstücksbeschreibungen sowie auszugsweise Abschriften (Kopien) der Schätzungskarten und die zugrunde gelegten Daten hinsichtlich der natürlichen Ertragsbedingungen (§ 1 Abs. 2 Z 2), auch in automationsunterstützter Form, abzugeben, soweit eine Abgabe nicht nach Abs. 2 beantragt werden kann. Hinsichtlich der Abgabe von Auszügen und Abschriften (Kopien) sowie von Daten ist § 1 Abs. 2 des Auskunftspflichtgesetzes anzuwenden.
 (2) Die Vermessungsbehörden haben auf Antrag Auszüge und Abschriften (Kopien) von Daten gemäß § 15 Abs. 1 bis 3 auch in Verbindung mit Bestandteilen des Grenz- oder Grundsteuerkatasters nach den Vorschriften des Vermessungsgesetzes abzugeben. Sie haben weiters den Finanzämtern die erforderliche Unterstützung bei der Vollziehung der in Abs. 1 geregelten Tätigkeiten zu gewähren.
-(3) Die Abgabe von Auszügen, Abschriften (Kopien) und Daten gemäß Abs. 1 und 2 und des Zugriffs darauf sowie die Gestattung der Weiterverwendung hat gegen angemessene Vergütung zu erfolgen. Die Festlegung der Vergütung und die Regelung der Bedingungen für eine Weiterverwendung obliegt dem Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Wirtschaft und Arbeit. Soweit die Daten ausschließlich aus dem Bereich der Abgabenbehörden des Bundes stammen, ist das Einvernehmen nicht erforderlich.
+(3) Die Abgabe von Auszügen, Abschriften (Kopien) und Daten gemäß Abs. 1 und 2 und des Zugriffs darauf sowie die Gestattung der Weiterverwendung hat gegen angemessene Vergütung zu erfolgen. Die Festlegung der Vergütung und die Regelung der Bedingungen für eine Weiterverwendung obliegt dem Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Wirtschaft, Familie und Jugend. Soweit die Daten ausschließlich aus dem Bereich der Abgabenbehörden des Bundes stammen, ist das Einvernehmen nicht erforderlich.
 (4) Unbeglaubigte amtliche Abschriften und Auszüge gemäß Abs. 1 und 2 sind von den Stempelgebühren befreit.
 
 ## § 17
@@ -185,9 +187,9 @@ getroffen und in den Schätzungsbüchern und den Schätzungskarten (§ 1 Abs. 3)
 - 4. Die gemäß § 15 Abs. 3 vorgesehene Wiedergabe der Ergebnisse der Schätzung von Musterstücken ist erstmals für Musterstücke anzuwenden, die nach dem 31. Dezember 1996 im Amtsblatt zur Wiener Zeitung kundgemacht wurden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40072272","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 18","id":"NOR40143639","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
-§ 18. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 4 Abs. 3 Z 4, § 10 Abs. 3, § 13 Abs. 2, § 14, § 15, § 16 Abs. 1 sowie § 16a Abs. 2 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des § 16a Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, hinsichtlich des § 4 Abs. 1 Z 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+§ 18. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 4 Abs. 3 Z 4, § 10 Abs. 3, § 13 Abs. 2, § 14, § 15, § 16 Abs. 1 sowie § 16a Abs. 2 der Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des § 16a Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend, hinsichtlich des § 4 Abs. 1 Z 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hinsichtlich des § 10 Abs. 4 und 5 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12045074","since":"1970-08-07"} -->
