@@ -866,10 +866,10 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 - 4. im Ausmaß des über Abs. 2 hinausgehenden Betrages, wenn es für eine Person für ein Kalenderjahr mehrfach eingehoben wurde.
 
 ## § 31d
-<!-- {"label":"§ 31d","id":"NOR40094979","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 31d","id":"NOR40144710","since":"2012-12-15","amended_by":"BGBl. I Nr. 111/2012"} -->
 
 **Elektronische Gesundheitsakte (ELGA)**
-§ 31d. Der Hauptverband hat sich an der Planung zur Einführung und Umsetzung der Elektronischen Gesundheitsakte (ELGA) zu beteiligen.
+§ 31d. Der Hauptverband hat sich an der Einführung und Umsetzung der Elektronischen Gesundheitsakte (ELGA) zu beteiligen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12117670","since":"1999-08-20","amended_by":"BGBl. I Nr. 172/1999"} -->
@@ -1921,12 +1921,12 @@ zu überweisen.
 § 80b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes der Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand eines Pensionsversicherungsträgers im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40049383","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 81","id":"NOR40144711","since":"2012-12-15","amended_by":"BGBl. I Nr. 111/2012"} -->
 
 **5. UNTERABSCHNITT.**
 **Gemeinsame Bestimmungen.**
 **Verwendung der Mittel.**
-§ 81. (1) Die Mittel der Sozialversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsträger (des Hauptverbandes) auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen. Darüber hinaus haben die Krankenversicherungsträger einmal im Kalenderjahr die Versicherten über die Kosten der von ihnen und ihren Angehörigen in Anspruch genommenen Sachleistungen zu informieren.
+§ 81. (1) Die Mittel der Sozialversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsträger (des Hauptverbandes) auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen. Darüber hinaus haben die Krankenversicherungsträger einmal im Kalenderjahr die Versicherten über die Kosten der von ihnen und ihren Angehörigen in Anspruch genommenen Sachleistungen zu informieren. Diese Information hat weiters für die Versicherten und ihre Angehörigen den Hinweis zu enthalten, dass ELGA-Teilnehmer/inne/n der jederzeitige generelle Widerspruch (§ 15 Abs. 2 des Gesundheitstelematikgesetzes 2012 [GTelG 2012], BGBl. I Nr. 111/2012), das jederzeitige Einsichtsrecht (§ 16 Abs. 1 Z 1 GTelG 2012), das Recht auf Aufnahme von ELGA-Gesundheitsdaten (§ 16 Abs. 2 Z 1 GTelG 2012), der Widerspruch im Einzelfall (§ 16 Abs. 2 Z 2 GTelG 2012), die Bestimmung der individuellen Zugriffsberechtigungen für Gesundheitsdiensteanbieter und ELGA-Gesundheitsdaten (§ 16 Abs. 1 Z 2 GTelG 2012) sowie die Möglichkeit der Inanspruchnahme der ELGA-Ombudsstelle (§ 17 GTelG 2012) offensteht.
 (2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von einem Versicherungsträger (dem Hauptverband) errichtet (gegründet) wurden, zulässig.
 (2a) Zulässig ist auch die Errichtung (Gründung) einer Aktiengesellschaft durch den Hauptverband zum Zweck einer Pensionskassenversorgung der Sozialversicherungsbediensteten.
 (3) Zulässig ist auch die Bereitstellung von Mitteln für epidemiologische Maßnahmen und zur Unterstützung von Versicherten und ihren Angehörigen nach Elementarereignissen, wie zum Beispiel Hochwasser, Erdrutsch, Vermurung oder Lawinen. Das Nähere hat der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen und dem Bundesminister für Finanzen nach Anhörung des Hauptverbandes durch Verordnung zu regeln.
