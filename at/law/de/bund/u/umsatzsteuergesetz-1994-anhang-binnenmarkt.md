@@ -212,11 +212,11 @@ Art. 20. (1) Bei der Berechnung der Steuer ist die Summe der Umsätze gem. Art. 
 (2) Beim innergemeinschaftlichen Erwerb neuer Fahrzeuge durch andere Erwerber als die in Art. 1 Abs. 2 Z 2 genannten Personen ist die Steuer für jeden einzelnen steuerpflichtigen Erwerb zu berechnen (Fahrzeugeinzelbesteuerung).
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR40106444","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"Art. 21","id":"NOR40143632","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 Voranmeldung und Vorauszahlung, Veranlagung
 **Nichtunternehmer**
-Art. 21. (1) Die Bestimmung des § 21 gilt sinngemäß auch für juristische Personen, die ausschließlich eine Steuer für Umsätze nach Art. 1 oder Art. 25 Abs. 5 zu entrichten haben, sowie für Personen, die keine Unternehmer sind und Steuerbeträge nach Art. 7 Abs. 4 zweiter Satz schulden. Eine Sondervorauszahlung ist nicht zu entrichten.
+Art. 21. (1) Die Bestimmung des § 21 gilt sinngemäß auch für juristische Personen, die ausschließlich eine Steuer für Umsätze nach Art. 1 oder Art. 25 Abs. 5 zu entrichten haben, sowie für Personen, die keine Unternehmer sind und Steuerbeträge nach Art. 7 Abs. 4 zweiter Satz schulden.
 **Fahrzeugeinzelbesteuerung**
 (2) In den Fällen der Fahrzeugeinzelbesteuerung (Art. 20 Abs. 2) hat der Erwerber spätestens bis zum Ablauf eines Monates, nach dem die Steuerschuld entstanden ist (Fälligkeitstag), eine Steuererklärung auf amtlichem Vordruck abzugeben, in der er die zu entrichtende Steuer selbst zu berechnen hat (Steueranmeldung). Gibt der Erwerber die Steueranmeldung nicht ab oder erweist sich die Selbstberechnung als nicht richtig, so kann das Finanzamt die Steuer festsetzen. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
 **Zusammenfassende Meldung**
@@ -298,7 +298,7 @@ Pflichten des Empfängers
 (7) Bei der Berechnung der Steuer gemäß § 20 ist dem ermittelten Betrag der nach Abs. 5 geschuldete Betrag hinzuzurechnen.
 
 ## Art. 27
-<!-- {"label":"Art. 27","id":"NOR40118943","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"Art. 27","id":"NOR40143634","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 Besondere Aufsichtsmaßnahmen zur Sicherung des Steueranspruches
 Bescheinigung zum Zwecke der Vorlage bei der Zulassungsbehörde
@@ -340,7 +340,7 @@ Meldepflicht bei der Lieferung neuer Fahrzeuge
 - 4. der Abgabezeitpunkt der Meldung;
 - 5. die Ahndung der Zuwiderhandlung gegen die Meldepflicht.
 Vorlage von Urkunden
-(3) Für Erhebungen zur Erfüllung der Auskunftsverpflichtung nach der Verordnung (EG) Nr. 1798/2003 über die Zusammenarbeit der Verwaltungsbehörden auf dem Gebiet der Mehrwertsteuer und zur Aufhebung der Verordnung (EWG) Nr. 218/92 (ABl. Nr. L 264 vom 15.10.2003 S. 1) gilt die Bundesabgabenordnung sinngemäß.
+(3) Für Erhebungen zur Erfüllung der Auskunftsverpflichtung nach der Verordnung (EU) Nr. 904/2010 gilt die Bundesabgabenordnung sinngemäß.
 Fiskalvertreter
 (4) § 27 Abs. 7 gilt auch für Unternehmer, die innergemeinschaftliche Lieferungen und innergemeinschaftliche Erwerbe ausführen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 21/1995)
