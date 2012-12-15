@@ -13,15 +13,15 @@ language_status: "official"
 # Stiftungseingangssteuergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40133327","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40143668","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
-§ 1. (1) Der Stiftungseingangssteuer nach diesem Bundesgesetz unterliegen unentgeltliche Zuwendungen an eine privatrechtliche Stiftung oder auf damit vergleichbare Vermögensmassen.
+§ 1. (1) Der Stiftungseingangssteuer nach diesem Bundesgesetz unterliegen unentgeltliche Zuwendungen an eine privatrechtliche Stiftung oder an damit vergleichbare Vermögensmassen.
 (2) Die Steuerpflicht ist gegeben, wenn
 - 1. der Zuwendende oder
 - 2. die Stiftung oder die damit vergleichbare Vermögensmasse (der Erwerber)
 im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sitz oder den Ort der Geschäftsleitung im Inland haben.
 (3) Steuerschuldner ist der Erwerber. Bei Zuwendungen unter Lebenden ist Steuerschuldner der Zuwendende, wenn der Erwerber weder den Sitz noch den Ort der Geschäftsleitung im Inland hat. Für die Steuer haftet der jeweils andere sowie bei Erwerben von Todes wegen der Nachlass.
-(4) Die Steuerschuld entsteht im Zeitpunkt der Zuwendung.
+(4) Die Steuerschuld entsteht im Zeitpunkt der Zuwendung. Bei Zuwendungen, die bereits vor der Entstehung der privatrechtlichen Stiftung oder der damit vergleichbaren Vermögensmasse geleistet werden, entsteht die Steuerschuld erst mit der Entstehung der Körperschaft.
 (5) Die Steuer ist vom zugewendeten Vermögen nach Abzug von Schulden und Lasten, die in wirtschaftlicher Beziehung zum zugewendeten Vermögen stehen, zu berechnen. Für die Wertermittlung ist der Zeitpunkt des Entstehens der Steuerschuld maßgeblich. Die Bewertung richtet sich nach den Vorschriften des Ersten Teiles des Bewertungsgesetzes (Allgemeine Bewertungsvorschriften).
 (6) Steuerfrei bleiben
 - 1. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen an
@@ -29,9 +29,7 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
   - - inländische Institutionen gesetzlich anerkannter Kirchen und Religionsgesellschaften, wenn diese eine Stiftung oder vergleichbare Vermögensmasse sind,
   - - vergleichbare ausländische juristische Personen aus dem EU/EWR-Raum, die die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke durch Vorlage eines jährlichen Tätigkeitsberichts und eines Jahresabschlusses nachweisen;
 - 2. Zuwendungen öffentlich-rechtlicher Körperschaften;
-- 3. Zuwendungen von Todes wegen
-  - a) von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Zuwendenden der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988 in der Fassung des Bundesgesetzes, BGBl. Nr. 12/1993, unterliegen, sowie von vergleichbaren Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Zuwendenden der besonderen Einkommensteuer gemäß § 37 Abs. 8 des Einkommensteuergesetzes 1988 unterliegen; dies gilt für Forderungswertpapiere nur dann, wenn sie bei der Begebung sowohl in rechtlicher als auch in tatsächlicher Hinsicht einem unbestimmten Personenkreis angeboten werden;
-  - b) von Anteilen an in- und ausländischen Kapitalgesellschaften, wenn der Erwerber nachweist, dass der Zuwendende im Zeitpunkt des Entstehens der Steuerschuld unter 1 vH am gesamten Nennkapital der Gesellschaft beteiligt ist;
+- 3. Zuwendungen von Todes wegen von Kapitalvermögen im Sinne des § 27 Abs. 3 und 4 des Einkommensteuergesetzes 1988, ausgenommen Anteile an in- und ausländischen Kapitalgesellschaften, wenn auf die daraus bezogenen Einkünfte der besondere Steuersatz des § 27a Abs. 1 des Einkommensteuergesetzes 1988 anwendbar ist.
 - 4. Zuwendungen an Privatstiftungen im Sinne des § 4 Abs. 11 Z 1 Einkommensteuergesetz 1988.
 - 5. Zuwendungen von Grundstücken im Sinne des § 2 des Grunderwerbsteuergesetzes 1987.
 
