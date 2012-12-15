@@ -13,14 +13,14 @@ language_status: "official"
 # Glücksspielgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40120788","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40143640","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Allgemeiner Teil**
 **Glücksspiele**
 § 1. (1) Ein Glücksspiel im Sinne dieses Bundesgesetzes ist ein Spiel, bei dem die Entscheidung über das Spielergebnis ausschließlich oder vorwiegend vom Zufall abhängt.
 (2) Glücksspiele im Sinne dieses Bundesgesetzes sind insbesondere die Spiele Roulette, Beobachtungsroulette, Poker, Black Jack, Two Aces, Bingo, Keno, Baccarat und Baccarat chemin de fer und deren Spielvarianten. Der Bundesminister für Finanzen ist ermächtigt, aus Gründen der Rechtssicherheit durch Verordnung weitere Spiele als Glücksspiele im Sinne des Abs. 1 zu bezeichnen.
 (3) In Angelegenheiten des Glücksspiels kann der Bundesminister für Finanzen Amtssachverständige bestellen.
-(4) Der Bundesminister für Finanzen hat per Verordnung einen Beirat oder eine Stelle zur Suchtprävention und Suchtberatung unter Beiziehung des Bundesministers für Gesundheit sowie des Bundesministers für Konsumentenschutz einzurichten, dessen bzw. deren Aufgabe die inhaltliche, wissenschaftliche und finanzielle Unterstützung des Spielerschutzes ist. Zur Finanzierung der Arbeit dieser Stelle oder dieses Beirates wird ab 1. Jänner 2011 ein Finanzierungsbeitrag von 1 vT der jeweiligen Bemessungsgrundlage nach § 28 sowie nach § 57 Abs. 4 gemeinsam mit den jeweiligen Abgaben erhoben.
+(4) Der Bundesminister für Finanzen hat eine Stelle für Spielerschutz einzurichten, deren Aufgabe die inhaltliche, wissenschaftliche und finanzielle Unterstützung des Spielerschutzes ist. Zur Finanzierung der Arbeit dieser Stelle wird ab 1. Jänner 2011 ein Finanzierungsbeitrag von 1 vT der jeweiligen Bemessungsgrundlage nach § 28 sowie nach § 57 Abs. 4 gemeinsam mit den jeweiligen Abgaben erhoben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40120789","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
@@ -175,17 +175,17 @@ Dabei darf ein höchstzulässiges Verhältnis von einem Glücksspielautomat pro 
 § 12. Nummernlotterien sind Ausspielungen, bei denen die Spielanteile durch fortlaufende Nummern gekennzeichnet sind. Die Treffer werden in einer öffentlichen Ziehung ermittelt.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40130724","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 12a","id":"NOR40143641","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Elektronische Lotterien, Bingo und Keno**
 § 12a. (1) Elektronische Lotterien sind Ausspielungen, bei denen die Spielteilnahme unmittelbar durch den Spieler über elektronische Medien erfolgt und die Entscheidung über das Spielergebnis zentralseitig herbeigeführt sowie über elektronische Medien zur Verfügung gestellt wird. Auf den Konzessionär gemäß § 14 Abs. 1 sind bei der Durchführung von elektronischen Lotterien die Bestimmungen des § 25 Abs. 6 bis 8 und des § 25a über die Geldwäschevorbeugung sinngemäß anzuwenden.
-(2) Wird der Zugang zu elektronischen Lotterien über zentralseitig vernetzte Terminals (Video Lotterie Terminals - VLT) an ortsfesten, öffentlich zugänglichen Betriebsstätten angeboten, sind in diesen VLT-Outlets mindestens 10 und höchstens 50 Video Lotterie Terminals zu betreiben. Für die Eröffnung von VLT-Outlets an neuen Standorten ist eine Standortbewilligung des Bundesministers für Finanzen erforderlich. Im Bewilligungsantrag hat der Konzessionär die folgenden Angebotsbeschränkungen nachzuweisen:
+(2) Wird der Zugang zu elektronischen Lotterien über zentralseitig vernetzte Terminals (Video Lotterie Terminals – VLT) an ortsfesten, öffentlich zugänglichen Betriebsstätten angeboten, sind in diesen VLT-Outlets mindestens 10 und höchstens 50 Video Lotterie Terminals zu betreiben. Für die Eröffnung von VLT-Outlets an neuen Standorten ist eine Standortbewilligung des Bundesministers für Finanzen erforderlich. Im Bewilligungsantrag hat der Konzessionär die folgenden Angebotsbeschränkungen nachzuweisen:
 - 1. In Gemeinden mit mehr als 500 000 Einwohnern hat die Entfernung eines VLT-Outlets mit mehr als 15 Video Lotterie Terminals zu einer Spielbank zumindest 2 Kilometer Luftlinie zu betragen, ansonsten zumindest 15 Kilometer zwischen einem VLT-Outlet mit mehr als 15 Video Lotterie Terminals und einer Spielbank.
 - 2. Liegt ein VLT-Outlet mit mehr als 15 Video Lotterie Terminals in einer Gemeinde mit mehr als 500 000 Einwohnern, die Spielbank jedoch außerhalb dieser Gemeinde, so muss deren Entfernung voneinander auf dem Gebiet dieser Gemeinde jedoch jedenfalls nicht mehr als 2 Kilometer Luftlinie betragen.
 - 3. Im Umkreis von 300 Metern Luftlinie oder in Gemeinden mit mehr als 10 000 Einwohnern von 150 Metern Luftlinie eines VLT-Outlets mit mehr als 15 Video Lotterie Terminals darf kein weiteres VLT-Outlet mit mehr als 15 Video Lotterie Terminals eröffnet werden.
 - 4. Zwischen den anderen VLT-Outlets muss ein Mindestabstand von 100 Metern Gehweg bestehen.
 Die Einwohnerzahl der Gemeinden richtet sich dabei nach dem von der Bundesanstalt Statistik Österreich kundgemachten Ergebnis der letzten Volkszählung im Zeitpunkt der Erstbewilligung.
-(3) Für Ausspielungen mit Video Lotterie Terminals gelten die Bestimmungen des § 5 Abs. 3 bis 6 über den Spielerschutz und die Bestimmungen der § 27 Abs. 1, 3 und 4 über die Arbeitnehmer eines Konzessionärs sinngemäß. Für die Spielteilnehmer müssen Spielbeschreibungen aller Spiele der VLT jederzeit in deutscher Sprache ersichtlich gemacht werden. In VLT-Outlets dürfen keine anderen Glücksspiele als solche des Konzessionärs im Sinne des § 14 angeboten werden.
+(3) Für Ausspielungen mit Video Lotterie Terminals gelten die Bestimmungen des § 5 Abs. 3 bis 6 über den Spielerschutz und die Bestimmungen der § 27 Abs. 3 und 4 über die Arbeitnehmer eines Konzessionärs sinngemäß. Für die Spielteilnehmer müssen Spielbeschreibungen aller Spiele der VLT jederzeit in deutscher Sprache ersichtlich gemacht werden. In VLT-Outlets dürfen keine anderen Glücksspiele als solche des Konzessionärs im Sinne des § 14 angeboten werden.
 (4) Der Bundesminister für Finanzen ist ermächtigt, durch Verordnung bau- und spieltechnische Merkmale von Video Lotterie Terminals näher zu regeln sowie Aufzeichnungs- und Aufbewahrungspflichten festzulegen. Video Lotterie Terminals sind verpflichtend an die Bundesrechenzentrum GmbH elektronisch anzubinden. Der Bundesminister für Finanzen kann im Wege einer Verordnung den Zeitpunkt dieser Anbindung festlegen. Darüber hinaus kann der Bundesminister für Finanzen zu den Details der elektronischen Anbindung und den zu übermittelnden Datensätzen in dieser Verordnung Mindeststandards festsetzen, wobei auch der Zugriff der Behörde auf einzelne Video Lotterie Terminals zu regeln ist. Die für die Errichtung auf 10 Jahre verteilten Kosten sowie die Kosten für den laufenden Betrieb des Datenrechenzentrums sind vom Bundesminister für Finanzen dem Konzessionär auf Grundlage einer durchzuführenden Abrechnung über die durch ihn verursachten Kosten jährlich bescheidmäßig vorzuschreiben. Im Rahmen des laufenden Betriebs des Datenrechenzentrums kann der Bundesminister für Finanzen ferner jederzeit eine technische Überprüfung von Video Lotterie Terminals, der über diese laufende Software sowie deren zentraler Vernetzung vornehmen oder die Vorlage eines unabhängigen technischen Gutachtens über die Einhaltung der glücksspielrechtlichen Bestimmungen verlangen. Mit der Errichtung des Datenrechenzentrums und der elektronischen Anbindung sind dem Bundesminister für Finanzen Quellcodes oder Referenzprogramme der Spielprogramme der daran anzubindenden Video Lotterie Terminals gesondert vorab zu hinterlegen.
 
 ## § 12b
@@ -201,7 +201,7 @@ Die Einwohnerzahl der Gemeinden richtet sich dabei nach dem von der Bundesanstal
 (2) Die Ausspielungen nach den §§ 6 bis 12 können ein- oder mehrstufig durchgeführt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40124338","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40143642","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Übertragung bestimmter Lotterien**
 **Konzession**
@@ -220,8 +220,8 @@ Die Errichtung einer inländischen Kapitalgesellschaft zur Ausübung der Konzess
 - 1. Die Dauer der Konzession; diese ist mit längstens 15 Jahren zu begrenzen;
 - 2. die Höhe und Art der zu leistenden Sicherstellung; diese ist mit mindestens 10 vH des Grund- oder Stammkapitals des Konzessionärs festzusetzen; die finanziellen Verpflichtungen des Konzessionärs gegenüber dem Bund und den Spielern sind hiebei zu berücksichtigen.
 - 3. eine Höchstzahl bewilligbarer Video Lotterie Terminals im Sinne des § 12a Abs. 2.
-(5) Der Konzessionär ist verpflichtet, die übertragenen Glücksspiele ununterbrochen durchzuführen. Bei Verzicht auf die erteilte Konzession nach Beginn der Betriebsaufnahme hat der Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Die Frist ist so zu bestimmen, daß mit ihrem Ablauf der Bund oder ein neuer Konzessionär die Glücksspiele durchführen können.
-(6) Über alle fristgerecht eingebrachten Anträge ist im Zuge der Prüfung der Interessensbekundung bescheidmäßig zu entscheiden. Treten mehrere Konzessionswerber gleichzeitig auf, die die Voraussetzungen des Abs. 2 Z 1 bis 6 erfüllen, so hat der Bundesminister für Finanzen auf Grund des Abs. 2 Z 7 zu entscheiden. Solange eine nach Abs. 1 erteilte Konzession aufrecht ist, dürfen weitere Konzessionen nach Abs. 1 nicht erteilt werden.
+(5) Der Konzessionär ist verpflichtet, die übertragenen Glücksspiele ununterbrochen durchzuführen. Bei Verzicht auf die erteilte Konzession nach Beginn der Betriebsaufnahme hat der Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Bei nachträglichem Wegfall des Konzessionsbescheides hat der Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens 18 Monaten festzusetzenden Frist weiter zu betreiben. Diese Fristen sind so zu bestimmen, daß mit ihrem Ablauf der Bund oder ein neuer Konzessionär die Glücksspiele durchführen können.
+(6) Über alle fristgerecht eingebrachten Anträge ist im Zuge der Prüfung der Interessensbekundung bescheidmäßig zu entscheiden. Treten mehrere Konzessionswerber gleichzeitig auf, die die Voraussetzungen des Abs. 2 Z 1 bis 6 erfüllen, so hat der Bundesminister für Finanzen auf Grund des Abs. 2 Z 7 zu entscheiden. Solange eine nach Abs. 1 erteilte Konzession aufrecht ist, dürfen weitere Konzessionen nach Abs. 1 nicht erteilt werden. Wird über fristgerecht eingebrachte Anträge nach § 14 nicht vor Ablauf der Konzessionsdauer entschieden, hat der zuletzt berechtigte Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Diese Frist ist so zu bestimmen, dass mit ihrem Ablauf der Bund oder ein neuer Konzessionär die Glücksspiele durchführen können.
 (7) Liegen nach Erteilung der Konzession die Voraussetzungen gemäß Abs. 2 nicht mehr vor oder sind diese nachträglich weggefallen oder verletzt der Konzessionär Bestimmungen dieses Bundesgesetzes oder eines auf Grund dieses Bundesgesetzes erlassenen Bescheides, so hat der Bundesminister für Finanzen
 - 1. dem Konzessionär unter Androhung einer Zwangsstrafe aufzutragen, den entsprechenden Zustand binnen jener Frist herzustellen, die im Hinblick auf die Erfüllung seiner Aufgaben und im Interesse der Spielteilnehmer angemessen ist;
 - 2. im Wiederholungsfall den Geschäftsleitern des Konzessionärs die Geschäftsführung ganz oder teilweise zu untersagen;
@@ -336,9 +336,9 @@ Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erfo
 § 20. Der Bund stellt für Zwecke der besonderen Sportförderung nach den §§ 8 bis 10 des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, in der jeweils geltenden Fassung, jährlich einen Betrag von 80 Millionen Euro aus den Abgabenmitteln des Konzessionärs nach § 14 zur Verfügung. Dieser Betrag erhöht sich jährlich, erstmals im Jahr 2013, in dem Ausmaß, in dem die glückspielrechtlichen Bundesabgaben des Konzessionärs nach § 14 im Vorjahr gegenüber dem vorletzten Jahr gestiegen sind.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40124340","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40143643","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
-| Spielbanken |
+**Spielbanken**
 **Konzession**
 § 21. (1) Der Bundesminister für Finanzen kann das Recht zum Betrieb einer Spielbank durch Konzession übertragen. Der Konzessionserteilung hat eine öffentliche Interessentensuche voranzugehen, welche den Grundsätzen der Transparenz und der Nichtdiskriminierung zu entsprechen hat. Die Interessentensuche ist öffentlich bekannt zu machen, wobei die Bekanntmachung nähere Angaben zu der zu übertragenden Konzession sowie zur Interessensbekundung und den dabei verpflichtend vorzulegenden Unterlagen sowie eine angemessene Frist für die Interessensbekundung zu enthalten hat. Der Bundesminister für Finanzen kann für die Begutachtung der Interessensbekundungen einen beratenden Beirat einrichten.
 (2) Eine Konzession nach Abs. 1 darf nur einem Konzessionswerber erteilt werden, wenn
@@ -364,6 +364,8 @@ diese ist mit mindestens 10 vH des Grundkapitals des Konzessionärs festzusetzen
 - 6. eine Betriebspflicht für Lebendspiele.
 (8) Wenn die Gewinnermittlung im Rahmen eines Lebendspiels gemäß Abs. 7 Z 3 erfolgt, ist auch eine elektronische Übertragung des Spiels zur Spielteilnahme innerhalb der Spielbank zulässig. Die Durchführung von den im Konzessionsbescheid bewilligten Glücksspielen außerhalb von Spielbanken oder deren Zugänglichmachung außerhalb von Spielbanken ist verboten.
 (9) Der Konzessionär hat dem Bundesminister für Finanzen für unmittelbar im Spielbetrieb eingesetzte Personen, insbesondere Croupiers, eine Ausbildungsordnung vorzulegen.
+(10) Der Bundesminister für Finanzen ist ermächtigt, durch Verordnung bau- und spieltechnische Merkmale von Glücksspielautomaten in Spielbanken näher zu regeln sowie Aufzeichnungs- und Aufbewahrungspflichten festzulegen. Glücksspielautomaten in Spielbanken sind verpflichtend an die Bundesrechenzentrum GmbH elektronisch anzubinden. Der Bundesminister für Finanzen kann im Wege einer Verordnung den Zeitpunkt dieser Anbindung festlegen. Darüber hinaus kann der Bundesminister für Finanzen zu den Details der elektronischen Anbindung und den zu übermittelnden Datensätzen in dieser Verordnung Mindeststandards festsetzen, wobei auch der Zugriff der Behörde auf einzelne Glücksspielautomaten in Spielbanken zu regeln ist. Die für die Errichtung auf zehn Jahre verteilten Kosten sowie die Kosten für den laufenden Betrieb des Datenrechenzentrums sind vom Bundesminister für Finanzen den Konzessionären auf Grundlage einer durchzuführenden Abrechnung über die durch die Konzessionäre verursachten Kosten jährlich bescheidmäßig vorzuschreiben. Im Rahmen des laufenden Betriebs des Datenrechenzentrums kann der Bundesminister für Finanzen ferner jederzeit eine technische Überprüfung von Glücksspielautomaten in Spielbanken, der über diese laufende Software sowie deren zentraler Vernetzung vornehmen oder die Vorlage eines unabhängigen technischen Gutachtens über die Einhaltung der glücksspielrechtlichen Bestimmungen verlangen. Mit der Errichtung des Datenrechenzentrums und der elektronischen Anbindung sind dem Bundesminister für Finanzen Quellcodes oder Referenzprogramme der Spielprogramme der daran anzubindenden Glücksspielautomaten in Spielbanken gesondert vorab zu hinterlegen.
+(11) Bei nachträglichem Wegfall des Konzessionsbescheides hat der Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens 18 Monaten festzusetzenden Frist weiter zu betreiben. Wird über fristgerecht eingebrachte Anträge nach § 21 nicht vor Ablauf der Konzessionsdauer entschieden, hat der zuletzt berechtigte Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Diese Fristen sind so zu bestimmen, dass mit ihrem Ablauf der Bund oder ein neuer Konzessionär die Glücksspiele durchführen können.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40120806","since":"2010-08-19"} -->
@@ -372,9 +374,9 @@ diese ist mit mindestens 10 vH des Grundkapitals des Konzessionärs festzusetzen
 § 22. Der Bundesminister für Finanzen kann das Recht zum Betrieb einer weiteren Spielbank durch Erteilung einer Konzession gemäß § 21 übertragen, wenn er diese zum ausschließlichen Betrieb eines Pokersalons für Pokerspiele ohne Bankhalter im Lebendspiel beschränkt. Dabei reduziert sich das erforderliche eingezahlte Grundkapital auf mindestens 5 Millionen Euro.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40120807","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40143644","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
-§ 23. Treten nach Erteilung der Konzession Umstände auf, die den Voraussetzungen des § 21 Abs. 7 widersprechen oder verletzt der Konzessionär Bestimmungen dieses Bundesgesetzes oder eines Bescheides des Bundesministers für Finanzen, so hat dieser
+§ 23. Treten nach Erteilung der Konzession Umstände auf, die den Voraussetzungen des § 21 Abs. 2 widersprechen oder verletzt der Konzessionär Bestimmungen dieses Bundesgesetzes oder eines Bescheides des Bundesministers für Finanzen, so hat dieser
 - 1. dem Konzessionär unter Androhung einer Zwangsstrafe aufzutragen, den entsprechenden Zustand binnen jener Frist herzustellen, die im Hinblick auf die Erfüllung seiner Aufgaben und im Interesse der Spielteilnehmer angemessen ist;
 - 2. im Wiederholungsfall den Geschäftsleitern des Konzessionärs die Geschäftsführung ganz oder teilweise zu untersagen;
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Einhaltung dieses Bundesgesetzes nicht sicherstellen können.
@@ -434,10 +436,10 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (2) Die Besuchs- und Spielordnung bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu versagen, wenn die Besuchs- und Spielordnung die Vorschriften dieses Bundesgesetzes verletzt oder durch sie eine dem Konzessionsbescheid entsprechende ordnungsgemäße Führung der Spielbank nicht zu erwarten ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40120811","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 27","id":"NOR40143645","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Arbeitnehmer des Konzessionärs**
-§ 27. (1) Die Arbeitnehmer des Konzessionärs müssen Staatsbürger eines Mitgliedstaates der Europäischen Union, eines Staates des Europäischen Wirtschaftsraumes oder der Schweiz sein.
+§ 27. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 112/2012)
 (2) Den Arbeitnehmern des Konzessionärs ist es untersagt, Aktien des Konzessionsunternehmens zu erwerben. Es dürfen ihnen weder Anteile vom Ertrag der Unternehmung noch von diesem Ertrag abhängige Vergütungen (Provisionen, Tantiemen und dergleichen) in irgendeiner Form gewährt werden. Der Konzessionär kann seinen Arbeitnehmern jedoch aus dem Ertrag jener Glücksspiele, die außer französischem Roulette, Baccarat und Baccarat chemin de fer noch in den Spielbanken betrieben werden, Beiträge zur Cagnotte (Abs. 3) gewähren.
 (3) Den Arbeitnehmern des Konzessionärs ist es weiters untersagt, von den Spielern Zuwendungen, welcher Art auch immer, entgegen zu nehmen. Es ist jedoch gestattet, dass die Spieler Zuwendungen, die für die Gesamtheit der Arbeitnehmer des Konzessionärs bestimmt sind, in besonderen, für diesen Zweck in den Spielsälen vorgesehenen Behältern hinterlegen (Cagnotte).
 (4) Die Aufteilung der Cagnotte (Abs. 3) unter die Arbeitnehmer des Konzessionärs ist durch Kollektivvertrag und durch eine Betriebsvereinbarung zu regeln. Dem Konzessionär steht kein wie immer gearteter Anspruch auf diese Zuwendungen zu. Von der Verteilung der Cagnotte sind Vorstandsmitglieder, leitende Angestellte mit Sonderverträgen sowie Arbeitnehmer von Nebenbetrieben ausgenommen.
@@ -558,15 +560,12 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 § 39. Eine Ausspielung darf erst nach Erteilung der Bewilligung (§ 36) öffentlich angekündigt werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40120815","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 40","id":"NOR40143646","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Durchführungs- und Überwachungsbestimmungen**
 § 40. (1) Das Spielkapital ist das Produkt aus der Anzahl und dem Stückpreis der aufgelegten Spielanteile einer Ausspielung. Anzahl und Stückpreis der Spielanteile sind den Absatzmöglichkeiten anzupassen. Auf den Spielanteilen von sonstigen Nummernlotterien und Tombolaspielen ist der Preis ersichtlich zu machen.
-(2) Das für die Erhebung der Glücksspielabgaben zuständige Finanzamt hat zu prüfen, ob die Spielanteile von sonstigen Nummernlotterien den Bestimmungen des Bewilligungsbescheides sowie den gesetzlichen Vorschriften entsprechen. Trifft dies zu, so sind die Spielanteile mit einem Kontrollvermerk zu versehen.
-(3) Bei Tombolaspielen, Glückshäfen und Juxausspielungen dürfen nur die von der Österreichischen Staatsdruckerei aufgelegten und mit Kontrollvermerk versehenen Spielanteile verwendet werden.
-(4) Die Österreichische Staatsdruckerei darf die mit Kontrollvermerk versehenen Spielanteile erst ausfolgen, wenn
-- 1. die Entrichtung der Glücksspielabgaben nachgewiesen oder sichergestellt wurde und
-- 2. die Bewilligung für die Ausspielung vorliegt.
+(2) Das für die Erhebung der Glücksspielabgaben zuständige Finanzamt hat zu prüfen, ob die Spielanteile von sonstigen Nummernlotterien, Tombolaspiele, Glückshäfen und Juxausspielungen den Bestimmungen des Bewilligungsbescheides sowie den gesetzlichen Vorschriften entsprechen. Trifft dies zu, so sind die Spielanteile von sonstigen Nummernlotterien mit einem Kontrollvermerk zu versehen.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 112/2012)
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12053056","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
@@ -623,19 +622,21 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 § 49. Die dem Glücksspielmonopol unterliegenden Ziehungen bei Glückshäfen, Juxausspielungen und Tombolaspielen sind sicherheitspolizeilich zu überwachen. Die notwendigen Kosten der Überwachung hat der Veranstalter zu tragen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40138987","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 50","id":"NOR40143647","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **STRAF- UND VERFAHRENSBESTIMMUNGEN**
 **Behörden und Verfahren**
 § 50. (1) Für Strafverfahren und Betriebsschließungen nach diesem Bundesgesetz sind in erster Instanz die Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, und in zweiter Instanz die Unabhängigen Verwaltungssenate gemäß § 51 Abs. 1 VStG zuständig.
 (2) Diese Behörden können sich der Mitwirkung der Organe der öffentlichen Aufsicht bedienen und zur Klärung von Sachverhaltsfragen in Zusammenhang mit den Bestimmungen dieses Bundesgesetzes die Amtssachverständigen des § 1 Abs. 3 hinzuziehen. Zu den Organen der öffentlichen Aufsicht zählen jedenfalls die Organe des öffentlichen Sicherheitsdienstes und der Abgabenbehörden.
 (3) Zur Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes sind die Organe der öffentlichen Aufsicht auch aus eigenem Antrieb berechtigt. Die Organe der Abgabenbehörden können zur Sicherung der Ausübung ihrer Überwachungsbefugnisse die Organe des öffentlichen Sicherheitsdienstes hinzuziehen.
-(4) Die Behörde nach Abs. 1 und die in Abs. 2 und 3 genannten Organe sind zur Durchführung ihrer Überwachungsaufgaben berechtigt, Betriebsstätten und Betriebsräume sowie Räumlichkeiten zu betreten, auch wenn dies sonst der Allgemeinheit untersagt ist, soweit dies zur Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes erforderlich ist. Veranstalter, Anbieter und Personen, die Glücksspieleinrichtungen bereithalten, haben der Behörde nach Abs. 1, dem Amtssachverständigen (§ 1 Abs. 3) und den Organen der öffentlichen Aufsicht umfassend Auskünfte zu erteilen, umfassende Überprüfungen und Testspiele zu ermöglichen und Einblick in die geführten Aufzeichnungen sowie die nach diesem Bundesgesetz aufzulegenden Spielbeschreibungen zu gewähren.
+(4) Die Behörde nach Abs. 1 und die in Abs. 2 und 3 genannten Organe sind zur Durchführung ihrer Überwachungsaufgaben berechtigt, Betriebsstätten und Betriebsräume sowie Räumlichkeiten zu betreten, auch wenn dies sonst der Allgemeinheit untersagt ist, soweit dies zur Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes erforderlich ist. Veranstalter und Inhaber sowie Personen, die Glücksspieleinrichtungen bereithalten, haben der Behörde nach Abs. 1, dem Amtssachverständigen (§ 1 Abs. 3) und den Organen der öffentlichen Aufsicht umfassend Auskünfte zu erteilen, umfassende Überprüfungen und Testspiele unter Bereitstellung von Geld oder Spieleinsätzen zu ermöglichen und Einblick in die geführten Aufzeichnungen, in die Aufzeichnungen der Glücksspieleinrichtungen und in die nach diesem Bundesgesetz aufzulegenden Spielbeschreibungen zu gewähren sowie dafür zu sorgen, dass eine anwesende Person diesen Verpflichtungen gegenüber Kontrollorganen nachkommt.
 (5) Die Abgabenbehörde hat in Verwaltungsverfahren nach §§ 52, 53 und 54 dann, wenn zu der Verwaltungsübertretung eine von ihr stammende Anzeige vorliegt, Parteistellung und kann Berufung gegen Bescheide sowie Einspruch gegen Strafverfügungen erheben.
 (6) Eine von der Bezirksverwaltungsbehörde oder von der Landespolizeidirektion beabsichtigte Aufhebung einer Beschlagnahme oder die Einstellung eines Strafverfahrens ist im Falle des Vorliegens einer Anzeige einer Abgabenbehörde dieser zuvor unverzüglich zur Stellungnahme zu übermitteln.
 (7) Der Bundesminister für Finanzen ist berechtigt, gegen Entscheidungen der Unabhängigen Verwaltungssenate Beschwerde an den Verwaltungsgerichtshof zu erheben. Die Unabhängigen Verwaltungssenate haben Ausfertigungen glücksspielrechtlicher Entscheidungen unverzüglich dem Bundesminister für Finanzen zu übermitteln.
 (8) Wird das Ermittlungsverfahren, dem eine Anzeige einer Abgabenbehörde zugrunde liegt, von der Staatsanwaltschaft eingestellt, so ist die anzeigende Abgabenbehörde davon unter Darlegung der Gründe unmittelbar zu verständigen. Zur Erfüllung der glücksspielrechtlichen Überwachungsaufgaben haben die Strafgerichte den Bundesminister für Finanzen über den Ausgang von Strafverfahren nach § 168 StGB zu verständigen und ihm unmittelbar nach Rechtskraft eine Urteilsausfertigung zu übermitteln.
 (9) Der Bundesminister für Finanzen kann den Informationsaustausch sowie die Form der Übermittlung der Berichte und Dokumente (Abs. 5 bis 8) mit Verordnung regeln.
+(10) Erwachsen einer Behörde bei einer Amtshandlung im Zusammenhang mit dem Beschlagnahme- oder Einziehungsverfahren Barauslagen, so sind diese den Bestraften zur ungeteilten Hand im Strafbescheid, allenfalls mittels gesonderten Bescheids, aufzuerlegen.
+(11) Verwaltungsbehörden haben die zu ihrer Kenntnis gelangenden begründeten Verdachtsfälle verbotener Ausspielungen den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion, unverzüglich anzuzeigen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40120818","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
@@ -720,14 +721,16 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs. 1, kann dem Betreiber der ausländischen Spielbank die Werbung durch den Bundesminister für Finanzen untersagt werden.
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR12055576","since":"1999-01-01","amended_by":"BGBl. Nr. 747/1996"} -->
+<!-- {"label":"§ 56a","id":"NOR40143649","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Betriebsschließung**
 § 56a. (1) Besteht der begründete Verdacht, daß im Rahmen einer betrieblichen Tätigkeit Glücksspiele entgegen den Vorschriften dieses Bundesgesetzes veranstaltet oder durchgeführt werden, und ist mit Grund anzunehmen, daß eine Gefahr der Fortsetzung besteht, so kann die Behörde ohne vorausgegangenes Verfahren, aber nicht ohne vorher zur Einstellung der entgegen den Bestimmungen dieses Bundesgesetzes veranstalteten oder durchgeführten Glücksspiele aufgefordert zu haben, an Ort und Stelle die gänzliche oder teilweise Schließung des Betriebes verfügen. Von einer Betriebsschließung ist Abstand zu nehmen, wenn eine weitere Gefährdung der Interessen des Glücksspielmonopols durch andere geeignete Vorkehrungen, wie die Stillegung von Einrichtungen, Beschlagnahmen oder sonstige Maßnahmen, mit Sicherheit ausgeschlossen werden kann.
 (2) Bei der Erlassung einer Verfügung nach Abs. 1 sind bestehende Rechte soweit zu schonen, als dies ohne Gefährdung der Ziele dieses Bundesgesetzes möglich ist. Eine Verfügung nach Abs. 1 ist unverzüglich aufzuheben, wenn feststeht, daß der Grund für ihre Erlassung nicht mehr besteht.
 (3) Über eine Verfügung nach Abs. 1 ist binnen drei Tagen ein schriftlicher Bescheid zu erlassen, widrigenfalls die Verfügung als aufgehoben gilt. Ein Bescheid gilt auch dann als erlassen, wenn eine Zustellung an den Verfügungsberechtigten an dessen Unternehmenssitz oder an der Betriebsstätte nicht möglich ist. Die Zustellung des Bescheides kann in einem solchen Fall durch öffentliche Bekanntmachung erfolgen.
-(4) In einem Bescheid nach Abs. 3 können auch andere nach Abs. 1 zulässige Maßnahmen angeordnet werden. Ein Bescheid ist aufzuheben, wenn eine fortdauernde Gefährdung der Interessen des Glücksspielmonopols nicht mehr besteht.
+(4) In einem Bescheid nach Abs. 3 können auch andere nach Abs. 1 zulässige Maßnahmen angeordnet werden.
 (5) Ordentlichen Rechtsmitteln gegen Bescheide über Verfügungen nach Abs. 1 kommt keine aufschiebende Wirkung zu.
+(6) Die Bescheide gemäß Abs. 3 treten, wenn sie nicht kürzer befristet sind, mit Ablauf eines Jahres außer Wirksamkeit. Durch einen Wechsel in der Person des Inhabers der von den einstweiligen Zwangs- und Sicherheitsmaßnahmen betroffenen Anlagen, Anlagenteile oder Gegenstände wird die Wirksamkeit dieser Bescheide nicht berührt.
+(7) Liegen die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 3 nicht mehr vor und ist zu erwarten, dass in Hinkunft jene glücksspielrechtlichen Vorschriften, deren Nichteinhaltung für die Maßnahmen nach Abs. 3 bestimmend war, von der Person eingehalten werden, die die betriebliche Tätigkeit ausüben oder die Betriebsanlage betreiben will, so hat die Behörde auf Antrag dieser Person die mit Bescheid gemäß Abs. 3 getroffenen Maßnahmen ehestens zu widerrufen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40124351","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -793,7 +796,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (6) Für die Erhebung der Gebühren ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in erster Instanz zuständig. Die Gebühren fließen dem Bund zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40141485","since":"2012-07-28","amended_by":"BGBl. I Nr. 69/2012"} -->
+<!-- {"label":"§ 60","id":"NOR40143650","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 § 60. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
@@ -831,6 +834,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (28) Die Änderungen in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten am Tag nach der Kundmachung dieses Bundesgesetzes in Kraft.
 (29) § 58 Abs. 3 und § 59 Abs. 1 und 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, treten mit 1. September 2011 in Kraft und sind auf Glücksspiele im Rahmen von Gewinnspielen (Preisausschreiben) ohne vermögenswerte Leistung gemäß § 2 Abs. 1 Z 2 (Einsatz) anzuwenden, deren Spielvertrag ab dem 1. September 2011 zustande kommt.
 (30) § 50 Abs. 1 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(31) § 52 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 tritt mit 1. Jänner 2013 in Kraft.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40119852","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
