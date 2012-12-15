@@ -146,10 +146,10 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (6) Die Gesellschaft kann sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane rechtlich beraten und vertreten lassen.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40115336","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 14a","id":"NOR40143736","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 § 14a. (1) Bei der Monopolverwaltung GmbH wird ein Solidaritäts- und Strukturfonds zur Erbringung von Leistungen an in wirtschaftliche Schwierigkeiten geratene Tabaktrafikanten und zur Restrukturierung des Einzelhandels mit Tabakerzeugnissen in Österreich eingerichtet.
-(2) Der Solidaritäts- und Strukturfonds dient der Einhebung, Verwaltung und Ausschüttung der gemäß § 38a Abs. 1 während des Zeitraumes vom 1. Jänner 2008 bis zum 31. Dezember 2009 eingehobenen Zuschläge. Er erlangt mit der Veröffentlichung der Solidaritäts- und Strukturfondsordnung (§ 38a Abs. 2) im Amtsblatt zur Wiener Zeitung eigene Rechtspersönlichkeit. Nach der vollständigen Ausschüttung des Fondsvermögens erlischt der Fonds. Das Erlöschen wird von der Monopolverwaltung GmbH im Amtsblatt zur Wiener Zeitung veröffentlicht.
+(2) Der Solidaritäts- und Strukturfonds dient der Einhebung, Verwaltung und Ausschüttung der gemäß § 38a Abs. 1 eingehobenen Zuschläge. Er erlangt mit der Veröffentlichung der Solidaritäts- und Strukturfondsordnung (§ 38a Abs. 2) im Amtsblatt zur Wiener Zeitung eigene Rechtspersönlichkeit. Nach der vollständigen Ausschüttung des Fondsvermögens erlischt der Fonds. Das Erlöschen wird von der Monopolverwaltung GmbH im Amtsblatt zur Wiener Zeitung veröffentlicht.
 (3) Die Monopolverwaltung GmbH hat für die Aufgaben des Solidaritäts- und Strukturfonds einen Beirat zu bilden. Diesem Beirat gehören je ein Vertreter
 - 1. des Bundesministeriums für Finanzen, der rechtskundig sein muss,
 - 2. der Monopolverwaltung GmbH und
@@ -242,7 +242,7 @@ an.
 (7) Die Mitglieder üben ihre Tätigkeit ehrenamtlich aus. Ein Aufwandsersatz gebührt nur nach Maßgabe der Vorschriften, die das Rechtsverhältnis zwischen dem Mitglied und der Stelle, von der es namhaft gemacht wurde, regeln. Die Mitglieder sind in ihrer Tätigkeit weisungsfrei.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12054704","since":"1996-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40143737","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **4. Kleinhandel mit Tabakerzeugnissen**
 **Tabaktrafiken**
@@ -253,7 +253,8 @@ an.
 - 2. eine Lotto- und Totoannahmestelle betreiben sowie Spielanteile von Lotterien und Tombolaspielen vertreiben,
 - 3. Rauchrequisiten, Papier- und Schreibwaren, Galanteriewaren, Lederwaren, Reiseandenken, Zeitungen und Zeitschriften, Ansichts- und Spielkarten (Nebenartikel) verkaufen,
 wenn nach Art und Umfang dieser Tätigkeiten der Charakter eines Tabakfachgeschäftes gewahrt bleibt. Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Bundesgremium der Tabaktrafikanten weitere Waren als Nebenartikel und bestimmte Dienstleistungen zulassen.
-(4) Andere Tabaktrafiken als Tabakfachgeschäfte gelten als Tabakverkaufsstellen.
+(4) Pro Bundesland können jeweils ein, in Wien maximal zwei Tabakfachgeschäfte, die als Schulungstrafik vorgesehen sind (§ 27 Abs. 2 Z 2), eingerichtet werden. Diese sind im Bestellungsvertrag als „Tabakfachgeschäft zu Schulungszwecken“ zu bezeichnen und haben für Trafikbewerber Ausbildungsmaßnahmen anzubieten.
+(5) Andere Tabaktrafiken als Tabakfachgeschäfte gelten als Tabakverkaufsstellen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40043958","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -264,7 +265,7 @@ wenn nach Art und Umfang dieser Tätigkeiten der Charakter eines Tabakfachgesch�
 (3) Vor der Zulassung einer Neuerrichtung, bei einer Standortverlegung vor der entsprechenden Änderung des Bestellungsvertrages, ist von der Monopolverwaltung GmbH ein Gutachten des Landesgremiums der Tabaktrafikanten einzuholen. Spricht sich das Landesgremium gegen die Neuerrichtung oder die Standortverlegung aus, kann die Monopolverwaltung GmbH ein Gutachten des Neuerrichtungsbeirates einholen. Vor Abgabe des Gutachtens dieses Beirates darf die Neuerrichtung oder die Standortverlegung nicht vorgenommen werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12054706","since":"1996-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40143738","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Ausschreibung von Tabaktrafiken**
 § 25. (1) Der Bestellung eines Tabaktrafikanten hat eine Einladung zur Stellung von Anboten (Ausschreibung) vorauszugehen, sofern Abs. 6 oder 7 nicht anderes bestimmt.
@@ -281,8 +282,9 @@ wenn nach Art und Umfang dieser Tätigkeiten der Charakter eines Tabakfachgesch�
 - 3. die Weiterführung einer Tabakverkaufsstelle an einem bestimmten Ort im Interesse der Nahversorgung mit Tabakerzeugnissen für erforderlich erachtet wird und sich ein Geschäftsnachfolger des früheren Tabaktrafikanten um diese Tabakverkaufsstelle bewirbt,
 - 4. ein neuerrichtetes Tabakfachgeschäft besetzt werden soll und ein vorzugsberechtigter Bewerber (§ 29 Abs. 3) das ausschließliche Verfügungsrecht über das Lokal hat,
 - 5. eine neuerrichtete Tabakverkaufsstelle besetzt werden soll,
-- 6. die Weiterführung eines Tabakfachgeschäftes in einem bestimmten Geschäftslokal im Monopolinteresse für notwendig erachtet wird und dieses Geschäftslokal einem vorzugsberechtigten Bewerber (§ 29 Abs. 3) allein zur Verfügung steht oder
-- 7. sich um ein zu besetzendes Tabakfachgeschäft vor der Ausschreibung ein Inhaber eines Tabakfachgeschäftes bewirbt und erklärt, daß im Falle der Annahme seines Anbotes der mit ihm abgeschlossene Bestellungsvertrag als gekündigt anzusehen ist.
+- 6. die Weiterführung eines Tabakfachgeschäftes in einem bestimmten Geschäftslokal im Monopolinteresse für notwendig erachtet wird und dieses Geschäftslokal einem vorzugsberechtigten Bewerber (§ 29 Abs. 3) allein zur Verfügung steht,
+- 7. sich um ein zu besetzendes Tabakfachgeschäft vor der Ausschreibung ein Inhaber eines Tabakfachgeschäftes bewirbt und erklärt, daß im Falle der Annahme seines Anbotes der mit ihm abgeschlossene Bestellungsvertrag als gekündigt anzusehen ist oder
+- 8. ein von der Monopolverwaltung GmbH als Schulungstrafik vorgesehenes Tabakfachgeschäft vergeben werden soll, sich eine der in § 27 Abs. 2 Z 2 angeführten Organisationen bewirbt und dieser das Geschäftslokal allein zur Verfügung steht.
 (8) Vor der Entscheidung, ob
 - 1. eine erledigte Tabaktrafik nicht oder
 - 2. ein erledigtes Tabakfachgeschäft als Tabakverkaufsstelle oder
@@ -296,7 +298,7 @@ nachbesetzt werden soll, hat die Monopolverwaltung GmbH das Landesgremium der Ta
 § 26. Verfügt eine Körperschaft des öffentlichen Rechts oder ein durch Gesetz eingerichteter Wirtschaftskörper über ein Geschäftslokal, in dem nach deren Willen ein Tabakfachgeschäft geführt werden soll, so ist dieses Geschäftslokal allen Bewerbern zu den gleichen Bedingungen anzubieten und dem von der Monopolverwaltung GmbH bestellten Bewerber zur Verfügung zu stellen, es sei denn, es sprechen wichtige, in der Person des Bewerbers gelegene Gründe gegen ihn.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40013810","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 27","id":"NOR40143739","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Ausschließungsgründe**
 § 27. (1) Das Anbot eines Bewerbers um eine Tabaktrafik ist nicht zu berücksichtigen:
@@ -317,8 +319,11 @@ nachbesetzt werden soll, hat die Monopolverwaltung GmbH das Landesgremium der Ta
   - c) ein vom Bewerber rechtlich oder faktisch kontrolliertes Unternehmen
 den Großhandel mit Tabakerzeugnissen ausübt;
 - 9. wenn der Bewerber um eine Tabakverkaufsstelle keine Berechtigung zur Ausübung eines der Gewerbeordnung 1994 unterliegenden Gewerbes an dem vorgesehenen Standort der Tabaktrafik innehat;
-- 10. wenn die Bewerbung von den Ausschreibungsbedingungen abweicht.
-(2) Um ein Tabakfachgeschäft können sich nur natürliche Personen bewerben.
+- 10. wenn die Bewerbung von den Ausschreibungsbedingungen abweicht;
+- 11. wenn der Bewerber nicht die erfolgreiche Absolvierung des von der Monopolverwaltung GmbH und der Wirtschaftskammer Österreich angebotenen Tabakfachhändlerseminars nachweisen kann.
+(2) Um ein Tabakfachgeschäft dürfen sich ausschließlich bewerben
+- 1. natürliche Personen,
+- 2. unter der Voraussetzung, dass die Führung dieses Tabakfachgeschäfts als Schulungstrafik für die Ausbildung von Tabaktrafikanten vorgesehen ist, Organisationen der Kriegsopfer oder Behinderten, die im Beirat gemäß § 10 des Behinderteneinstellungsgesetzes 1969, BGBl. Nr. 22/1970, vertreten sind, sowie juristische Personen, die im Alleineigentum dieser Organisationen stehen.
 (3) Die im Abs. 1 Z 1 bis 5 und 8 angeführten Voraussetzungen dürfen auch nicht auf die zur Geschäftsführung befugten Personen zutreffen.
 (4) Ein Anbot, das von einem nicht voll geschäftsfähigen Bewerber (Abs. 1 Z 2) durch einen gesetzlichen Vertreter gestellt wird, kann mit Einverständnis der Besetzungskommission zugelassen werden, wenn ein Anspruch auf Bestellung nach § 31 Abs. 1 in Betracht kommt und der Bewerber ein leibliches Kind des bisherigen Tabaktrafikanten ist.
 (5) Im Fall des Abs. 1 Z 5 kann das Anbot mit Einverständnis der Besetzungskommission zugelassen werden.
@@ -359,12 +364,12 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Bei einer Auswahl nach kaufmännischen Grundsätzen ist insbesondere auf die Erfordernisse der Nahversorgung, die Ausbildung und berufliche Erfahrung der Bewerber und die Eignung der Geschäftslokale Bedacht zu nehmen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40072384","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 31","id":"NOR40143740","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Ansprüche der Angehörigen von Tabaktrafikanten**
 § 31. (1) Hat der Inhaber eines Tabakfachgeschäftes den Bestellungsvertrag gekündigt, weil er nach den für ihn geltenden Sozialversicherungsvorschriften die Voraussetzungen für einen Pensionsanspruch aus dem Versicherungsfall des Alters erfüllt oder infolge Krankheit oder Behinderung zur Führung seines Tabakfachgeschäftes unfähig geworden ist, oder ist der Inhaber eines Tabakfachgeschäftes verstorben, so ist für das frei gewordene Tabakfachgeschäft ein sich darum bewerbender Angehöriger des bisherigen Inhabers zum Tabaktrafikanten zu bestellen, wenn die in den Abs. 3 bis 10 angeführten Voraussetzungen vorliegen und kein Ausschließungsgrund nach § 27 vorliegt.
 (2) Angehörige im Sinne des Abs. 1 sind der Ehegatte, mit dem die Haushaltsgemeinschaft besteht oder bis zum Tode des Tabaktrafikanten bestanden hat, Kinder und Enkelkinder. Wahlkinder gelten nur dann als Angehörige, wenn der Bewilligungsbeschluß über die Wahlkindschaft bereits vor Aufnahme der Beschäftigung gemäß Abs. 3 vorlag.
-(3) Der Angehörige muß in dem Tabakfachgeschäft in den letzten sieben Jahren mindestens fünf Jahre zufriedenstellend vollbeschäftigt erwerbstätig gewesen sein.
+(3) Der Angehörige muß in dem Tabakfachgeschäft in den letzten sieben Jahren mindestens fünf Jahre zufriedenstellend vollbeschäftigt erwerbstätig gewesen sein. Wird das Dienstverhältnis des Angehörigen durch einen oder mehrere Karenzurlaube nach der Geburt eines Kindes unterbrochen, werden diese Zeiten im Höchstausmaß von insgesamt zehn Monaten auf die erforderlichen Zeiten der vollbeschäftigten Erwerbstätigkeit angerechnet.
 (4) Für den Angehörigen muß eine wesentliche Erschwerung seiner Existenz zu besorgen sein, falls die Tabaktrafik nicht an ihn vergeben wird. Eine wesentliche Existenzerschwerung liegt vor, wenn der Angehörige, außer den Einkünften aus der Tabaktrafik, über keine eigenen Einkünfte oder nur über Einkünfte verfügt, die zur Bestreitung seines Unterhalts nicht ausreichen, und sein Unterhalt bisher ganz oder teilweise aus den Erträgnissen der Tabaktrafik oder seinem Einkommen aus der Erwerbstätigkeit in der Tabaktrafik bestritten wurde.
 (5) Ein Anspruch auf die Bestellung besteht nicht, wenn nach dem Lebensalter des Angehörigen zum Zeitpunkt, in dem bestimmt wird, wer als Tabaktrafikant zu bestellen ist, der Zeitraum bis zur Erreichung des jeweils geltenden Pensionsalters weniger als fünf Jahre beträgt. Als gesetzliches Pensionsalter gilt jenes Alter, ab dem bei Erfüllen der allgemeinen Voraussetzungen Anspruch auf eine Alterspension (§ 253 des Allgemeinen Sozialversicherungsgesetzes) besteht.
 (6) Von den Voraussetzungen des Abs. 3 kann mit Zustimmung der Besetzungskommission abgesehen werden,
@@ -378,7 +383,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (10) Der Angehörige muß sich um das frei gewordene Tabakfachgeschäft binnen einem Monat nach dem Erlöschen des Bestellungsvertrages des bisherigen Tabaktrafikanten bei der Monopolverwaltung GmbH beworben haben. Die Tage des Postlaufes werden in diese Frist nicht eingerechnet.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12054712","since":"1996-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40143741","since":"2012-12-15"} -->
 
 **Besetzung von Tabaktrafiken**
 § 32. (1) Soweit in den Abs. 2 bis 4 sowie im § 33 Abs. 1 und 4 nicht anderes festgelegt ist, bestimmt die Besetzungskommission (§ 20), wer als Tabaktrafikant zu bestellen ist.
@@ -386,6 +391,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (3) Soll eine Tabaktrafik vergeben werden, weil der mit dem bisherigen Inhaber abgeschlossene Bestellungsvertrag erloschen ist, kann die Monopolverwaltung GmbH für die Zeit bis zur endgültigen Bestellung eines Bewerbers, längstens jedoch für zwei Jahre, eine von ihr bestimmte Person vorläufig zum Tabaktrafikanten bestellen. Das Landesgremium der Tabaktrafikanten ist über Verlangen zu einer solchen Maßnahme anzuhören.
 (4) Ist die Besetzungskommission trotz ordnungsgemäßer Einberufung nicht beschlußfähig, so kann in diesen Fällen die Monopolverwaltung GmbH bestimmen, wer zum Tabaktrafikanten zu bestellen ist.
 (5) Vom Beschluß der Besetzungskommission oder der Entscheidung der Monopolverwaltung GmbH, wer zum Tabaktrafikanten zu bestellen ist, hat die Monopolverwaltung GmbH alle Bewerber, deren Anbote nicht berücksichtigt wurden, unter Angabe der Gründe schriftlich zu verständigen.
+(6) Die Vergabe von Schulungstrafiken erfolgt durch die Besetzungskommission über Antrag der Monopolverwaltung GmbH für jeweils fünf Jahre. Bei zufriedenstellender Führung als Schulungstrafik sind Verlängerungen des Bestellungsvertrags um jeweils fünf Jahre zulässig.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12054713","since":"1996-01-01"} -->
@@ -398,11 +404,11 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH hat alle Bewerber, deren Anbote zu behandeln waren, von der Entscheidung unter Angabe der Gründe schriftlich zu verständigen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12054714","since":"1996-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40143742","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Bestellungsvertrag**
 § 34. (1) Die Monopolverwaltung GmbH hat den gemäß § 32 oder § 33 bestimmten Bewerber durch zivilrechtlichen Vertrag zum Tabaktrafikanten zu bestellen.
-(2) Der Bestellungsvertrag ist auf unbestimmte Zeit abzuschließen, es sei denn, es steht im voraus fest, daß die Tabaktrafik nur innerhalb eines bestimmten Zeitraumes betrieben werden soll.
+(2) Der Bestellungsvertrag ist auf unbestimmte Zeit abzuschließen, es sei denn, es steht im Voraus fest, dass die Tabaktrafik nur innerhalb eines bestimmten Zeitraumes oder als Schulungstrafik (§ 27 Abs. 2 Z 2) betrieben werden soll.
 (3) Schließt der im Abs. 1 bezeichnete Bewerber den ihm angebotenen Bestellungsvertrag nicht binnen einem Monat ab, so gilt seine Bewerbung als zurückgenommen. Der Besetzungsfall ist der Besetzungskommission neuerlich zur Beschlußfassung vorzulegen. Dies gilt auch für den Fall, daß der Bewerber nicht fristgerecht das in der Entgeltordnung festgelegte Entgelt entrichtet.
 (4) Der Bestellungsvertrag hat jedenfalls zu enthalten:
 - 1. den Standort der Tabaktrafik;
@@ -415,7 +421,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Bundesgremium der Tabaktrafikanten Änderungen und Ergänzungen des Bestellungsvertrages durch Mitteilung an den Tabaktrafikanten verfügen, wenn diese im Monopolinteresse erforderlich sind und für den Tabaktrafikanten keine unzumutbare Belastung darstellen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12054715","since":"1996-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40143743","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Erlöschen und Kündigung des Bestellungsvertrages**
 § 35. (1) Der Bestellungsvertrag erlischt:
@@ -430,11 +436,15 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 - 3. wenn der Tabaktrafikant infolge schwerwiegender Verstöße gegen die im Zusammenhang mit der Führung der Tabaktrafik zu beachtenden Rechtsvorschriften und Schutzinteressen, insbesondere auch zur Wahrung des Ansehens des Berufsstandes, die für die Führung der Tabaktrafik erforderliche Zuverlässigkeit nicht mehr besitzt;
 - 4. wenn der Tabaktrafikant die vorgeschriebenen Entgelte oder den Kaufpreis für die gelieferten Tabakerzeugnisse nicht innerhalb einer angemessenen Frist bezahlt;
 - 5. wenn der Tabaktrafikant seine Bestellung durch wissentlich unrichtige oder unvollständige Angaben erschlichen hat;
-- 6. wenn der Tabaktrafikant eine verhängte Geldbuße (Abs. 6) nicht innerhalb angemessener Frist bezahlt.
+- 6. wenn der Tabaktrafikant eine verhängte Geldbuße (Abs. 6) nicht innerhalb angemessener Frist bezahlt;
+- 7. wenn die Tabaktrafik nicht als Schulungstrafik (§ 27 Abs. 2 Z 2) geführt wird.
 (3) Die im Abs. 2 Z 1 bis 3 angeführten Gründe gelten auch für die zur Geschäftsführung befugten Personen.
-(4) In den Fällen des Abs. 2 Z 2 bis 4 hat bei Vorliegen besonderer Verdachtsgründe oder bei Verstößen von geringerem Umfang eine schriftliche Verwarnung unter Androhung der Kündigung durch die Monopolverwaltung GmbH vorauszugehen.
+(4) Der Kündigung hat
+- 1. in den Fällen des Abs. 2 Z 2 bis 4 bei Vorliegen besonderer Verdachtsgründe oder bei Verstößen von geringerem Umfang,
+- 2. in den Fällen des Abs. 2 Z 7
+eine schriftliche Verwarnung unter Androhung der Kündigung durch die Monopolverwaltung GmbH vorauszugehen. Die Monopolverwaltung GmbH kann gemeinsam mit dieser Verwarnung eine Geldbuße gemäß Abs. 6 verhängen.
 (5) Die Monopolverwaltung GmbH hat vor der Kündigung des Bestellungsvertrages das Landesgremium der Tabaktrafikanten anzuhören.
-(6) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten anstelle einer Kündigung gemäß Abs. 2 Z 2, 3 oder 5 bei Vorliegen besonders berücksichtigungswürdiger Gründe eine Geldbuße in Höhe von höchstens zehn Prozent des Monatsumsatzes mit Tabakerzeugnissen verhängen. Dies gilt nicht bei Verstößen gegen § 36 Abs. 3 und Abs. 6 bis 13. Die eingenommenen Bußgelder sind der Wohlfahrtseinrichtung der Tabaktrafikanten zu überweisen.
+(6) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten anstelle einer Kündigung gemäß Abs. 2 Z 2, 3 oder 5 bei Vorliegen besonders berücksichtigungswürdiger Gründe eine Geldbuße in Höhe von höchstens zehn Prozent des durchschnittlichen Monatsumsatzes mit Tabakerzeugnissen der vorangehenden zwölf Monate verhängen. Die eingenommenen Bußgelder sind der Wohlfahrtseinrichtung der Tabaktrafikanten zu überweisen.
 (7) Wenn über das Vermögen des Tabaktrafikanten der Konkurs eröffnet oder der Antrag auf Konkurseröffnung mangels eines zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögens abgewiesen wird, kann die Monopolverwaltung GmbH den Bestellungsvertrag kündigen.
 (8) Ein Bestellungsvertrag zur vorläufigen Führung einer Tabaktrafik (§ 32 Abs. 3) kann von der Monopolverwaltung GmbH ohne Angabe von Gründen und ohne Anhörung des Landesgremiums der Tabaktrafikanten und vom Tabaktrafikanten jederzeit gekündigt werden.
 
@@ -493,9 +503,14 @@ des Nettopreises.
 (7) Abweichend von Abs. 5 darf für Zigaretten die Handelsspanne je Stück ab dem 1. Juli 2010 nicht niedriger sein als 0,0224 € für Inhaber von Tabakfachgeschäften und 0,0122 € für Inhaber von Tabakverkaufsstellen. Für Feinschnitt darf die Handelsspanne je Gramm ab dem 1. Juli 2010 nicht niedriger sein als 0,01665 € für Inhaber von Tabakfachgeschäften und 0,01 € für Inhaber von Tabakverkaufsstellen.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40115340","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 38a","id":"NOR40143745","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
-§ 38a. (1) Für Tabakwareneinkäufe der Tabaktrafikanten beim Großhandel im Zeitraum vom 1. Jänner 2008 bis zum 31. Dezember 2009 hat der Großhändler einen Zuschlag, der 10% der auf diese Einkäufe entfallenden Handelsspannen gemäß § 38 entspricht, spätestens bis zum 25. des Kalendermonats, der dem Monat der Lieferung folgt, abzuführen. Dieser Zuschlag ist dem Solidaritäts- und Strukturfonds für Tabaktrafikanten (§ 14a) gewidmet und an diesen abzuführen.
+§ 38a. (1) Für Tabakwareneinkäufe der Tabaktrafikanten beim Großhandel im Zeitraum vom 1. Jänner 2008 bis zum 31. Dezember 2009 hat der Großhändler einen Zuschlag, der 10% der auf diese Einkäufe entfallenden Handelsspannen gemäß § 38 entspricht, abzuführen.
+Für Einkäufe der Tabaktrafikanten beim Großhandel im Zeitraum vom 1. Jänner 2013 bis zum 31. Dezember 2015 hat der Großhändler für Zigaretten folgende Zuschläge abzuführen:
+- - vom 1. Jänner 2013 bis 31. Dezember 2013 einen Zuschlag von 50 Eurocent je 1 000 Stück
+- - vom 1. Jänner 2014 bis zum 31. Dezember 2014 einen Zuschlag von 30 Eurocent je 1 000 Stück
+- - vom 1. Jänner 2015 bis zum 31. Dezember 2015 einen Zuschlag von 10 Eurocent je 1 000 Stück.
+Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafikanten (§ 14a) gewidmet und spätestens bis zum 25. des Kalendermonats, der dem Monat der Lieferung folgt, an diesen abzuführen.
 (2) Die Einhebung, die Verwaltung und die Ausschüttung des Solidaritätszuschlags sowie die Aufgaben des Beirats gemäß § 14a Abs. 3 sind in einer vom Solidaritäts- und Strukturfonds mit Zustimmung des Bundesministers für Finanzen zu erlassenden Solidaritäts- und Strukturfondsordnung so festzulegen, dass der Fonds seine gesetzlichen Aufgaben erfüllen kann. Die Solidaritäts- und Strukturfondsordnung und jede Änderung sind vom Solidaritäts- und Strukturfonds im Amtsblatt zur Wiener Zeitung zu veröffentlichen. Darin sind auch die für den Großhändler verbindlichen Bestimmungen über die Form der Abfuhr des Solidaritäts- und Strukturfondszuschlags zu regeln.
 (3) Auf Zuwendungen aus dem Solidaritäts- und Strukturfonds besteht kein Rechtsanspruch.
 (4) Der Großhändler und der Tabaktrafikant sind verpflichtet, über Verlangen des Solidaritäts- und Strukturfonds die erforderlichen Auskünfte zu erteilen.
@@ -592,3 +607,8 @@ des Nettopreises.
 <!-- {"label":"§ 47e","id":"NOR40124370","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 47e. § 9 Abs. 1 erster Satz sowie § 38 Abs. 5 und 6 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+
+## § 47f
+<!-- {"label":"§ 47f","id":"NOR40143746","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+
+§ 47f. § 38 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, tritt mit 1. Jänner 2013 in Kraft.
