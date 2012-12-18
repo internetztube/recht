@@ -71,12 +71,13 @@ Diese Eintragungen können auch auf einer Vignette aufgebracht in das Dokument e
 (2) Bis zum Verbrauch der bestehenden Vorräte, längstens jedoch bis 31. Dezember 2011, dürfen Reisepässe nach dem Muster der Anlagen A (ausgenommen gewöhnliche Reisepässe für bestimmte Anlassfälle gemäß § 4a Paßgesetz 1992), D und E entsprechend den Mustern der Anlagen A (ausgenommen gewöhnliche Reisepässe für bestimmte Anlassfälle gemäß § 4a Paßgesetz 1992), D und E in der Fassung der Verordnung BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, ausgestellt werden. Bestehende Vorräte an gewöhnlichen Reisepässen für bestimmte Anlassfälle (§ 4a Paßgesetz 1992) nach dem Muster der Anlage A in der Fassung der Verordnung BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, dürfen bis 31. Dezember 2012 weiter verwendet werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40134483","since":"2011-12-23","amended_by":"BGBl. II Nr. 444/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40145572","since":"2012-12-18","amended_by":"BGBl. II Nr. 450/2012"} -->
 
 § 7. (1) Diese Verordnung tritt mit 1. Jänner 1996 in Kraft.
 (2) Die §§ 1, 2, 6, 6a und die Anlage A in der Fassung der Verordnung BGBl. II Nr. 222/2006 treten gleichzeitig mit dem Bundesgesetz, mit dem das Passgesetz geändert wird, BGBl. I Nr. 44/2006, in Kraft; die Anlagen D und E in der Fassung der Verordnung BGBl. II Nr. 222/2006 treten mit 28. August 2006 in Kraft.
 (3) Die §§ 2 Abs. 1, 5, 6, 6a, 6b, 6c sowie die Anlagen A, D, E und F in der Fassung der Verordnung BGBl. II Nr. 45/2010 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 (4) Die §§ 6c Abs. 2 und 7 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 444/2011 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
+(5) Die §§ 2 Abs. 1, 6a Abs. 2 Z 3 und 6c Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 450/2012 treten mit 1. Jänner 2013 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116036","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
