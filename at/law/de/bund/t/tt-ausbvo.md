@@ -68,10 +68,13 @@ language_status: "official"
 (3) Die in Abs. 1 genannten Personen haben den Befähigungsnachweis bei der Bezirksverwaltungsbehörde zu beantragen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40097208","since":"2008-03-15"} -->
+<!-- {"label":"§ 6","id":"NOR40145573","since":"2012-12-18","amended_by":"BGBl. II Nr. 451/2011"} -->
 
 **Ausstellung des Befähigungsnachweises**
-§ 6. (1) Die ausstellende Behörde oder Stelle hat bei Nachweis des erfolgreichen Abschlusses des Lehrganges gemäß § 4 den Befähigungsnachweis nach dem Muster des Anhangs III Kapitel III der Verordnung (EG) Nr. 1/2005 auszustellen, sofern keine Vorstrafen wegen Tierquälerei vorliegen und keine wiederholten schweren Verstöße gegen die Verordnung (EG) Nr. 1/2005, das Tiertransportgesetz 2007, das Tiertransportgesetz-Straße, die Tierschutzgesetze der Länder oder das Bundesgesetz über den Schutz der Tiere bekannt sind, und der Antragsteller das 16. Lebensjahr vollendet hat.
+§ 6. (1) Die ausstellende Behörde oder Stelle hat bei Nachweis des erfolgreichen Abschlusses des Lehrgangs gemäß § 4 den Befähigungsnachweis nach dem Muster des Anhangs III Kapitel III der Verordnung (EG) Nr. 1/2005 sowie bei Nachweis der erfolgreichen Zusatzausbildung gemäß § 3 das Personenzertifikat auszustellen, sofern der Antragsteller das 16. Lebensjahr vollendet hat und
+- 1. keine Vorstrafen wegen Tierquälerei vorliegen, und
+- 2. die Staatsanwaltschaft nicht aufgrund diversioneller Maßnahmen (§ 198 StPO) von der Strafverfolgung zurückgetreten ist, und
+- 3. keine wiederholten schweren Verstöße gegen die Verordnung (EG) Nr. 1/2005, das Tiertransportgesetz 2007, das Tiertransportgesetz-Straße oder das Bundesgesetz über den Schutz der Tiere bekannt sind.
 (2) Die Bestätigung ist mittels folgender Nummer zu kennzeichnen:
 - 1. „AT“ für Österreich,
 - 2. Kennziffer des politischen Bezirks des Ausstellungsorts gemäß Anlage,
@@ -81,15 +84,24 @@ language_status: "official"
 (5) Die ausstellende Behörde oder Stelle hat die Unterlagen über die Ausstellung der Befähigungsnachweise zehn Jahre evident zu halten. Im Falle der Ausstellung durch die gemäß § 12 Abs. 3 TTG 2007 berechtigten Stellen ist zusätzlich an die Bezirksverwaltungsbehörde zu melden, für wen, unter Angabe welcher Nummer, ein Befähigungsnachweis ausgestellt wurde. Stellt eine dieser Stellen die Ausstellung von Befähigungsnachweisen ein, sind alle diesbezüglichen Unterlagen der Bezirksverwaltungsbehörde zu übergeben.
 (6) Zur innerösterreichischen Verwendung kann von der Behörde oder Stelle eine den inhaltlichen Vorgaben des Anhangs III Kapitel III der Verordnung (EG) Nr. 1/2005 entsprechende Bestätigung ausgestellt werden.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40145575","since":"2012-12-18","amended_by":"BGBl. II Nr. 451/2011"} -->
+
+§ 6a. (1) Der Befähigungsnachweis ist unbefristet auszustellen, außer es liegen Gründe für eine Befristung gemäß § 7 vor.
+(2) Für Inhaber von Befähigungsnachweisen, welche vor dem 14. März 2008 ausgestellt wurden, gelten die Ausbildungen gemäß der §§ 2 und 3 als absolviert.
+(3) Liegt der erfolgreiche Abschluss der Ausbildung gemäß § 2 fünf Jahre und länger zurück und wird die Zusatzausbildung gemäß § 3 angestrebt, ist die Ausbildung gemäß der §§ 2 und 3 zu absolvieren, liegt der erfolgreiche Abschluss der Ausbildung gemäß § 2 weniger als fünf Jahre zurück, ist eine Prüfung über die Zusatzausbildung des § 3 abzulegen.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40097209","since":"2008-03-15"} -->
+<!-- {"label":"§ 7","id":"NOR40145574","since":"2012-12-18","amended_by":"BGBl. II Nr. 451/2011"} -->
 
 **Entzug und Neuausstellung von Befähigungsnachweisen**
-§ 7. Wird ein Befähigungsnachweis aufgrund des § 12 Abs. 4 TTG 2007 entzogen, kann nach Ablauf einer von der Behörde festzusetzenden Befristung neuerlich ein Befähigungsnachweis ausgestellt werden, wenn
-- 1. zumindest der vierstündige Lehrgang gemäß § 2 Abs. 2 nachweislich erfolgreich absolviert wird und,
-- 2. nicht Gründe des § 6 Abs. 1 dagegen sprechen,
+§ 7. (1) Wird ein Befähigungsnachweis aufgrund des § 12 Abs. 4 TTG 2007 entzogen, kann nach Ablauf einer von der Behörde festzusetzenden Frist neuerlich ein Befähigungsnachweis ausgestellt werden, wenn
+- 1. zumindest der vierstündige Lehrgang gemäß § 2 Abs. 2 nachweislich erfolgreich absolviert wird,
+- 2. nicht Gründe des § 6 Abs. 1 dagegen sprechen, und
 - 3. der Befähigungsnachweis nicht dauernd entzogen wurde.
 In diesen Fällen ist der Befähigungsnachweis auf maximal fünf Jahre zu befristen.
+(2) Der Entzug oder eine Befristung des Befähigungsnachweises ist unter Angabe der Begründung der Kontaktstelle (§ 8 TTG) und der Zertifizierungsstelle (§ 3) zu melden.
+(3) Sofern keine Gründe für eine neuerliche Befristung vorliegen, ist – nach Ablauf der Befristung gemäß Abs. 1 letzter Satz – auf Antrag des Inhabers des Befähigungsnachweises ein unbefristeter Befähigungsnachweis auszustellen. Die Kontaktstelle (§ 8 TTG) ist in diesen Fällen über die unbefristete Ausstellung zu informieren.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40097210","since":"2008-03-15"} -->
