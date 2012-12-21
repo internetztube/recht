@@ -34,6 +34,11 @@ language_status: "official"
 § 1b. (1) Soweit dieses Bundesgesetz für Erklärungen die Schriftform (Schriftlichkeit) verlangt, sind § 886 ABGB und § 4 SigG anzuwenden. Soweit dieses Bundesgesetz die geschriebene Form verlangt, ist keine Unterschrift oder qualifizierte elektronische Signatur erforderlich, wenn aus der Erklärung die Person des Erklärenden hervorgeht.
 (2) Wenn sich der Versicherer auf die Unwirksamkeit einer nicht in Schriftform abgegebenen Erklärung berufen will, so hat er dies dem Erklärenden unverzüglich nach dem Zugang der Erklärung mitzuteilen. Dem Empfänger steht es frei, das Formgebrechen sodann binnen 14 Tagen durch Absendung einer schriftlichen Erklärung fristwahrend zu beseitigen.
 
+## § 1c
+<!-- {"label":"§ 1c","id":"NOR40144623","since":"2012-12-21","amended_by":"BGBl. I Nr. 12/2013"} -->
+
+§ 1c. Der Faktor Geschlecht darf – vorbehaltlich des § 18f Abs. 7 VAG – nicht zu unterschiedlichen Prämien oder Leistungen für Frauen und Männer führen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12037658","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
 
