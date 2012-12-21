@@ -208,3 +208,8 @@ und örtlich für ganz Wien zuständig.
 
 § 13. (1) § 4 Abs. 2 Z 4, 7 und 7a in der Fassung der Verordnung BGBl. II Nr. 291/2012 tritt mit 29. Oktober 2012 in Kraft.
 (2) § 4 Abs. 2 Z 1, 3 und 5a in der Fassung der Verordnung BGBl. II Nr. 291/2012 tritt mit 26. November 2012 in Kraft.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40145602","since":"2012-12-21","amended_by":"BGBl. II Nr. 465/2012"} -->
+
+§ 14. § 3 Z 6 lit. a, c, d, i, o und q in der Fassung der Verordnung BGBl. II Nr. 465/2012 tritt mit 1. Jänner 2013 in Kraft.
