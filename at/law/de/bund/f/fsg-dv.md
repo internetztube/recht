@@ -207,13 +207,13 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 (6) Wird einer Person ein Führerschein ausgehändigt, in dem ein oder mehrere der in Abs. 3 oder 4 genannten Zahlencodes vermerkt sind, so ist ihr deren Bedeutung in einem Merkblatt zur Kenntnis zu bringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40075650","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40146652","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
 
 **Vorgangsweise bei der Eintragung**
 § 3. (1) Das Datum der Ersterteilung einer Lenkberechtigung ist für jede Klasse oder Unterklasse bei der Ausstellung von Duplikatführerscheinen oder einem Umtausch gemäß § 40 Abs. 2 oder 4 FSG auf Seite 2 in Spalte 10 erneut einzutragen. Im Fall der Wiedererteilung der Lenkberechtigung ist das Datum der Wiedererteilung einzutragen. Bei der Erteilung einer Lenkberechtigung gemäß § 23 Abs. 3 FSG ist außerdem der Code 70 sowie in Klammern das internationale Unterscheidungszeichen des Staates einzutragen, der die ausländische Lenkberechtigung erteilt hat.
 (2) Bei Erteilung der Lenkberechtigung der Klasse A an Personen, die das 21. Lebensjahr noch nicht vollendet haben, ist auf Seite 2 des Führerscheines bei der für die Vorstufe A vorgesehenen Reihe in der Spalte „10“ das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse A das Datum der Erteilung der Lenkberechtigung der Klasse A gemäß § 18 Abs. 1 letzter Halbsatz FSG.
 (3) Bei Erteilung einer Lenkberechtigung der Klasse C an Personen, die die Voraussetzungen nach § 20 Abs. 2 Z 1 oder 2 FSG nicht erfüllen, ist auf Seite 2 des Führerscheines bei der Unterklasse C1 in der Spalte „10“ das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse C das Datum des 21. Geburtstages des Führerscheinbesitzers. Auf Seite 2 des Führerscheines ist unter der Spalte „11“ bei der Unterklasse C1 das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet zehn Jahre ab Erteilung der Lenkberechtigung für die Unterklasse C1 und bei der Klasse C das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet fünf Jahre ab der Vollendung des 21. Lebensjahres des Führerscheinbesitzers, einzutragen (§ 20 Abs. 3 erster Satz FSG). Anlässlich der ersten Wiederholungsuntersuchung für die Klasse C sind die Gültigkeitsdauer für die Klasse C und die Unterklasse C1 gleichzuschalten.“
-(4) Besitzern einer Lenkberechtigung der Klasse C, die vor In-Kraft-Treten des FSG erteilt wurde, ist bei der Neuausstellung des Führerscheines anlässlich der ärztlichen Kontrolluntersuchung gemäß § 20 Abs. 4 FSG oder aus anderen Gründen der nationale Zahlencode 105 einzutragen.
+(4) (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
 (5) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag ein neuer Führerschein, der den Zahlencode 111 beinhaltet, auszustellen, wenn die Voraussetzungen des § 2 Abs. 1 Z 2 lit. c FSG und des § 7 erfüllt sind.
 
 ## § 4
@@ -223,15 +223,15 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 § 4. Im Fall der Verlängerung der Lenkberechtigung für die Klassen C oder D oder die Unterklasse C1 gemäß § 20 Abs. 4 oder § 21 Abs. 2 hat der Führerscheinbesitzer einen Kostenbeitrag in der Höhe von 11 Euro an die Behörde zu leisten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40075652","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40146655","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
 
 **2. Abschnitt**
 **Antrag auf Erteilung einer Lenkberechtigung**
 **Antragstellung**
-§ 5. Der Antrag auf Erteilung oder Ausdehnung einer Lenkberechtigung ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, einzubringen, der Antrag auf Umschreibung oder Verlängerung einer Lenkberechtigung, der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG oder der Antrag auf Eintragung des Zahlencodes 111 ist mit einem Formblatt, das die in der Anlage 3 dargestellten Textblöcke enthält, einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen.
+§ 5. Der Antrag auf Erteilung oder Ausdehnung einer Lenkberechtigung ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, einzubringen, der Antrag auf Umschreibung oder Verlängerung einer Lenkberechtigung, der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG oder der Antrag auf Eintragung des Zahlencodes 111 ist mit einem Formblatt, das die in der Anlage 3 dargestellten Textblöcke enthält, einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen. Bei der Erteilung oder Ausdehnung einer Lenkberechtigung ist eine Anfrage an den Zentralnachweis für Lenkberechtigungen (§ 78 Abs. 2 KFG 1967) gemäß § 41 Abs. 4 letzter Satz FSG nicht mehr zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40049459","since":"2004-01-21","amended_by":"BGBl. II Nr. 42/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40146656","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
 
 **Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen**
 § 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für die Klassen A, B, C, F und G sowie die Unterklasse C1 durch theoretische Unterweisung und praktische Übungen in der Dauer von mindestens sechs Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln. Sie hat folgende Sachgebiete zu umfassen:
@@ -243,7 +243,7 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
   - 6. Schockbekämpfung.
 (2) Der Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen ist durch eine Bescheinigung einer Dienststelle, bei der die Unterweisung vorgenommen wurde, folgender Institutionen zu führen:
   - 1. des Österreichischen Roten Kreuzes,
-  - 2. des Arbeiter Samariterbundes,
+  - 2. des Arbeiter-Samariter-Bundes Österreichs,
   - 3. des Hospitaldienstes des souveränen Malteser Ritterordens,
   - 4. einer Ärztekammer,
   - 5. des Rettungs- oder Krankenbeförderungsdienstes einer Gebietskörperschaft,
@@ -271,14 +271,14 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
   - 10. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe” der Studienrichtung Pharmazie,
   - 11. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe” an den Bundesanstalten für Leibeserziehung,
   - 12. eine Bescheinigung über die Absolvierung des nach den Richtlinien des Österreichischen Roten Kreuzes geführten Kurses für Erste Hilfe des Österreichischen Bundesheeres,
-  - 13. eine Bescheinigung des Johanniterordens über die Teilnahme an einem Kurs in Erster Hilfe oder
+  - 13. eine Bescheinigung der Johanniter-Unfall-Hilfe in Österreich über die Teilnahme an einem Kurs in Erster Hilfe oder
   - 14. eine Bescheinigung über die Teilnahme an einem Grundlehrgang für Zivildienstleistende.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40075653","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
+<!-- {"label":"§ 7","id":"NOR40146661","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
 
 **Berechtigung zum Lenken von Krafträdern mit einer Lenkberechtigung für die Klasse B**
-§ 7. (1) Einem Antrag auf Eintragung des Zahlencodes 111 gemäß § 3 Abs. 5 sind Bestätigungen beizulegen, dass der Antragsteller in einem Ausmaß von insgesamt sechs Stunden praktische Fahrübungen gemäß Abs. 2 auf Krafträdern mit einem Hubraum von nicht mehr als 125 ccm und einer Motorleistung von nicht mehr als 11 kW durchgeführt hat. Diese Fahrübungen können in Fahrschulen und bei Vereinen von Kraftfahrzeugbesitzern, die Mitglieder des Kraftfahrbeirates sind, durchgeführt werden. Fahrübungen auf Straßen mit öffentlichem Verkehr dürfen jedoch nur unter Anleitung eines Fahrlehrers durchgeführt werden.
+§ 7. (1) Einem Antrag auf Eintragung des Zahlencodes 111 gemäß § 3 Abs. 5 sind Bestätigungen beizulegen, dass der Antragsteller in einem Ausmaß von insgesamt sechs Unterrichtseinheiten praktische Fahrübungen gemäß Abs. 2 auf Krafträdern mit einem Hubraum von nicht mehr als 125 ccm und einer Motorleistung von nicht mehr als 11 kW durchgeführt hat. Diese Fahrübungen können in Fahrschulen und bei Vereinen von Kraftfahrzeugbesitzern, die Mitglieder des Kraftfahrbeirates sind, durchgeführt werden. Fahrübungen auf Straßen mit öffentlichem Verkehr dürfen jedoch nur unter Anleitung eines Fahrlehrers durchgeführt werden.
 (2) Die praktischen Fahrübungen müssen insbesondere folgende Übungen beinhalten:
 - 1. aus dem Stand mit dem Motorrad eine enge Rechtskurve fahren;
 - 2. einen etwa acht Schritte durchmessenden Kreis fahren, wobei richtige Blickführung und gleichmäßiges Gasgeben Voraussetzung sind;
@@ -299,12 +299,12 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 (4) Wurde einer Person mit Wohnsitz (§ 5 Abs. 1 Z 1 FSG) in Österreich vor In-Kraft-Treten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen und Unterklassen der ausländischen Lenkberechtigung umfasst, so kann diese Person bei der Wohnsitzbehörde beantragen, dass ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen und Unterklassen des ausländischen Führerscheines umfasst, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Lenkberechtigungen der Klassen C und D sind jedoch auf fünf Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40104091","since":"2009-01-29","amended_by":"BGBl. II Nr. 26/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40146663","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
 § 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
 - 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Kroatien, Monaco, San Marino, Schweiz;
-- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Israel, Kanada, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Staaten von Amerika.
+- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Staaten von Amerika.
 (2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk “gilt nicht in Österreich” anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 10
@@ -316,9 +316,9 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 § 10. Der Mopedausweis hat nach Form und Inhalt dem Muster gemäß der Anlage 4 zu entsprechen; er ist grün. Die Herstellung von Mopedausweisen darf nur durch die Österreichische Staatsdruckerei AG erfolgen. Bei In-Kraft-Treten dieser Verordnung in der Fassung BGBl. II Nr. 223/2004 vorrätige Formulare von Mopedausweisen, die nicht der Anlage 4 entsprechen, dürfen weiter verwendet werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12157977","since":"1997-11-01"} -->
+<!-- {"label":"§ 11","id":"NOR40146664","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
 
-**Voraussetzungen für den Erwerb des Mopedausweises**
+**Voraussetzungen für den Erwerb der Lenkberechtigung für die Klasse AM**
 § 11. (1) Ein Mopedausweis darf nur ausgestellt werden, wenn der Bewerber ausreichende Kenntnisse in folgenden Sachgebieten nachweist:
   - 1. Vorschriften,
   - 1.1. Bedeutung der einzelnen Verkehrszeichen für den Lenker eines Motorfahrrades,
@@ -547,7 +547,7 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 (4) Die Dauer des Verkehrscoachings beträgt insgesamt mindestens vier Kurseinheiten, die in gleichen Teilen auf die beiden Teile gemäß Abs. 2 und 3 aufzuteilen sind. Eine Kurseinheit beträgt 50 Minuten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40109665","since":"2009-09-01","amended_by":"BGBl. II Nr. 274/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40146669","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
 
 **Ablauf und Durchführung**
 § 15. (1) Das Verkehrscoaching ist in Gruppen von mindestens vier und höchstens zwölf Teilnehmern im Rahmen einer halbtägigen Veranstaltung abzuhalten. In begründeten Einzelfällen, insbesondere wenn die Gruppenfähigkeit nicht gegeben ist, bei individuellen Belastungen oder bei Sprach- und Kommunikationsschwierigkeiten kann das Verkehrscoaching in Form eines Einzelkurses absolviert werden. Die Dauer dieser Form des Verkehrscoachings hat mindestens zwei Unterrichtseinheiten zu betragen, die auf die zwei in § 14 Abs. 2 und 3 genannten Teile gleichmäßig aufzuteilen ist.
@@ -563,14 +563,14 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 - 1. der Teilnehmer während der gesamten Kursdauer anwesend war,
 - 2. im Kurs ausreichend mitgearbeitet hat und
 - 3. die gesamte Kursgebühr entrichtet hat.
-Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoachings, die Bezeichnung der durchführenden Organisation sowie die Unterschrift aller Kursleiter zu enthalten.
+Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoachings, die Bezeichnung der durchführenden Organisation sowie die Namen der Kursleiter und ihre Unterschrift oder die Unterschrift eines für die Unternehmensführung Verantwortlichen enthalten.
 (6) Die Gebühr für die Teilnahme an einem Verkehrscoaching beträgt
 - 1. für eine Gruppensitzung pro Kurseinheit und Teilnehmer 25 Euro,
 - 2. für einen Einzelkurs pro Kurseinheit 50 Euro.
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40109663","since":"2009-08-29","amended_by":"BGBl. II Nr. 274/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40146670","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
 
 **VIII. Abschnitt**
 **Inkrafttreten**
@@ -585,6 +585,7 @@ In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall
 Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BGBl. II Nr. 66/2006 entsprechen, sind weiterhin gültig.
 (7) § 2 Abs. 4, § 13a Abs. 1, 2, 2a und 3 in der Fassung BGBl. II Nr. 325/2008 treten mit 1. November 2008 in Kraft.
 (8) § 13e Abs. 4 und 5, § 13f Abs. 1 und die §§ 14 und 15 in der Fassung BGBl. II Nr. 274/2009 treten mit 1. September 2009 in Kraft.
+(9) § 2 Abs. 1, 3 und 4, § 3 Abs. 2, 3 und 5, § 4, § 6 Abs. 1, § 6a, § 8 Abs. 1 und 4, die Überschrift des IV. Abschnittes, § 11 Abs. 1, 4 und 5, § 13a Abs. 3a, § 13b Abs. 3, die Überschrift des § 13c, § 13c Abs. 1, 2, 5 und 6 und die Anlagen 1 bis 3 treten mit 19. Jänner 2013 in Kraft. § 8 Abs. 2 und 3, § 10, § 12 und § 13 sowie Anlage 4 treten mit 19. Jänner 2013 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40075659","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
