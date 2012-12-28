@@ -20,7 +20,7 @@ language_status: "official"
 (3) Für die elektronische Übermittlung von Erklärungen gemäß § 4 Abs. 1 NeuFöG an Gerichte ist die Verordnung des Bundesministers für Justiz über den Elektronischen Rechtsverkehr (ERV 1995), BGBI. Nr. 559/1995, anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40066434","since":"2005-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40145939","since":"2012-12-28","amended_by":"BGBl. II Nr. 507/2012"} -->
 
 § 2. (1) Die elektronische Übermittlung muss folgende Daten beinhalten:
 - 1. Name bzw. Firmenbezeichnung und Anschrift des antragstellenden Betriebsinhabers,
@@ -29,7 +29,7 @@ language_status: "official"
 - 4. Erklärung, dass bei einer Neugründung des Betriebes die Voraussetzungen nach § 2 NeuFöG und bei einer Übertragung des Betriebes die Voraussetzungen nach § 5a Abs. 1 NeuFöG vorliegen,
 - 5. voraussichtlicher Zeitpunkt der Neugründung oder Übertragung des Betriebes,
 - 6. Bezeichnung und Anschrift der für die Nichterhebung einer Abgabe, Gebühr oder eines Beitrages nach § 1 Z 1 bis 6 NeuFöG in Betracht kommenden Behörde und
-- 7. Angabe jener Abgabe, Gebühr oder jenes Beitrages, bei denen die Wirkung nach § 1 Z 1 bis 6 NeuFöG eintreten soll.
+- 7. (Anm.: aufgehoben durch BGBl. II Nr. 507/2012)
 (2) Über die in Abs. 1 genannten Daten hinaus dürfen auf Grundlage dieser Verordnung keine weiteren personenbezogenen Daten übermittelt werden.
 (3) Die elektronische Übermittlung der in Abs. 1 genannten Daten kann auch durch Übermittlung eines elektronischen Abbildes der vollständig ausgefüllten und unterschriebenen Erklärungen gemäß § 4 Abs. 1 NeuFöG erfolgen.
 
@@ -45,14 +45,14 @@ language_status: "official"
 (2) Werden Daten mehrfach übermittelt, sind die jeweils zuletzt übermittelten Daten maßgeblich.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40066437","since":"2005-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40145940","since":"2012-12-28","amended_by":"BGBl. II Nr. 507/2012"} -->
 
 § 5. (1) Über jede erfolgreiche Sendung hat der Empfänger der gesetzlichen Berufsvertretung eine Empfangsbestätigung mit folgenden Angaben zu übermitteln:
 - 1. Bezeichnung und Anschrift des Empfängers,
 - 2. Name bzw. Firmenbezeichnung und Anschrift des antragstellenden Betriebsinhabers,
 - 3. bei natürlichen Personen Versicherungsnummer oder Geburtsdatum,
 - 4. Bezeichnung und Anschrift der gesetzlichen Berufsvertretung, der der Betriebsinhaber zuzurechnen ist,
-- 5. Angabe jener Abgabe, Gebühr oder jenes Beitrages, bei denen die Wirkung nach § 1 Z 1 bis 6 NeuFöG eintreten soll,
+- 5. (Anm.: aufgehoben durch BGBl. II Nr. 507/2012)
 - 6. Datum und Uhrzeit der Übermittlung und
 - 7. Anzahl der richtigen und fehlerhaften Meldungen.
 (2) Die Empfangsbestätigung (Abs. 1) kann auch elektronisch übermittelt werden.
