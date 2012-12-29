@@ -446,6 +446,12 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 - 2. – falls der Dienstgeber binnen zwölf Monaten keine endgültige Entscheidung trifft nach Ablauf dieser Frist
 keine Klage ein, so gilt die Unterbrechung als nicht eingetreten.
 
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR40145435","since":"2012-12-29"} -->
+
+**Umsetzung von Unionsrecht**
+§ 18b. Durch die §§ 19, 26 und 82 Abs. 10 bis 13 dieses Bundesgesetzes wird die Richtlinie 2000/78/EG des Rates vom 27. November 2000 zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf für den Bereich der Vorrückung im Bundesdienstverhältnis in österreichisches Recht umgesetzt.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40121128","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
@@ -2721,6 +2727,7 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 (3) Wird ein Vertragsbediensteter, der keine abgeschlossene Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 aufweist, in die Entlohnungsgruppe v1 überstellt,
 - 1. gebühren dem Vertragsbediensteten im Falle des Abs. 1 die der Bezeichnung nach nächstniedrigere Entlohnungsstufe und derselbe Vorrückungstermin,
 - 2. vermindert sich im Falle des Abs. 2 der zu berücksichtigende Zeitraum um zwei Jahre.
+(4) Schließt eine Vertragsbedienstete oder ein Vertragsbediensteter eine Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 erst nach der Überstellung in die Entlohnungsgruppe v1 ab, sind ihre oder seine Entlohnungsstufe und ihr oder sein Vorrückungstermin mit Wirkung vom Tag des Erwerbs dieser Hochschulbildung entsprechend der Abs. 1 bis 3 neu festzusetzen.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40034711","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
