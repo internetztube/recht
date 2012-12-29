@@ -222,7 +222,7 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 § 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Dauert die Karenz weniger als drei Monate hat der Arbeitnehmer seinen vorzeitigen Austritt spätestens zwei Monate vor dem Ende der Karenz zu erklären.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40089052","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40146674","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Abschnitt 5**
 **Sonderbestimmungen für Bedienstete des öffentlichen Dienstes**
@@ -256,20 +256,20 @@ liegen.
 - 8. Auf Landeslehrer, die Teilzeitbeschäftigung in Anspruch nehmen, ist § 47 Abs. 3 und 3a LDG 1984 anzuwenden.
 (11) Lassen bei den in Abs. 10 angeführten Beamten die besonderen Umstände des Dienstes eine genaue Einhaltung eines ganzzahligen Ausmaßes an Stunden (bei Lehrern an Unterrichtsstunden) nicht zu, so ist es so weit zu überschreiten, als es nötig ist, um seine Unterschreitung zu vermeiden.
 (12) Ein im Abs. 10 angeführter Beamter kann über die für ihn maßgebende Wochendienstzeit hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrern ist ein solcher Freizeitausgleich unzulässig. Der erste Satz ist auf Lehrer nicht anzuwenden, deren Lehrverpflichtung um höchstens 25% herabgesetzt ist.
+(12a) Abs. 12 ist auf Vertragsbedienstete und auf Landesvertragslehrpersonen nach dem Landesvertragslehrpersonengesetz 1966 (LVG), BGBl. Nr. 172 und dem Land- und forstwirtschaftlichen Landesvertragslehrpersonengesetz (LLVG), BGBl. Nr. 244/1969 sinngemäß anzuwenden.
 (13) § 8 Abs. 1 ist auf Richteramtsanwärter und Richter mit der Maßgabe anzuwenden, dass sie Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben. Die Bestimmungen des § 8 Abs. 1 betreffend Ausmaß der Teilzeitbeschäftigung und des § 8b Abs. 5 und 6 sind auf Richteramtsanwärter und Richter mit folgenden Abweichungen anzuwenden:
 - 1. An die Stelle der Teilzeitbeschäftigung tritt die Teilauslastung. Unter Teilauslastung ist eine Ermäßigung des regelmäßigen Dienstes auf die Hälfte zu verstehen.
-- 2. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c
-RDG.
+- 2. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c RStDG.
 (14) Auf die übrigen von Abs. 8, 10 und 13 nicht erfassten Bediensteten ist § 8f Abs. 2 letzter Satz nicht und §§ 8 und 8a mit der Maßgabe anzuwenden, dass
 - 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn der Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, und
 - 2. § 8f mit den Änderungen anzuwenden ist, die sich aus den §§ 20 bis 22 MSchG ergeben.
 (15) § 7b Abs. 2 ist auf Richter nicht anzuwenden.
 (16) § 9a ist nicht anzuwenden auf
 - 1. öffentlich-rechtliche Dienstnehmer und
-- 2. Vertragsbedienstete, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird.
+- 2. Vertragsbedienstete, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird.
 (17) §§ 8a, 8c, 8f Abs. 2 letzter Satz und 8h sind auf öffentlich-rechtliche Dienstnehmer nicht anzuwenden.
 (18) §§ 8c Abs. 1 und 8d Abs. 1 sind für Dienststellen, die nicht unter den II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, fallen, mit der Maßgabe anzuwenden, dass an die Stelle des Betriebsrates die Personalvertretung tritt.
-(19) § 8e ist auf Beamte mit der Maßgabe anzuwenden, dass bei Ablehnung der Teilzeitbeschäftigung durch die Dienstbehörde gemäß Abs. 10 Z 3 der Dienstnehmer an Stelle der Teilzeitbeschäftigung oder bis zur rechtskräftigen Bescheiderlassung Karenz beanspruchen kann.
+(19) § 8e ist auf Beamte mit der Maßgabe anzuwenden, dass bei Ablehnung der Teilzeitbeschäftigung durch die Dienstbehörde gemäß Abs. 10 Z 3 der Dienstnehmer an Stelle der Teilzeitbeschäftigung oder bis zur rechtskräftigen Bescheiderlassung Karenz beanspruchen kann. Wurde die Teilzeitbeschäftigung rechtskräftig abgelehnt, kann der Beamte binnen einer Woche nach Rechtskraft bekannt geben, dass er Karenz längstens bis zum Ablauf des zweiten Lebensjahres des Kindes in Anspruch nimmt.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40052600","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
@@ -315,7 +315,7 @@ RDG.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40120141","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40146675","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -334,6 +334,10 @@ RDG.
 - 3. Vater, wenn sich die Mutter des Kindes am 1. Juli 2004 in einem Beschäftigungsverbot nach § 5 Abs. 1 und 2 MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes befindet;
 - 4. Vater, wenn sich die Mutter des Kindes am 1. Juli 2004 im Anschluss an die Frist nach § 5 Abs. 1 und 2 MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes einen Gebührenurlaub verbraucht oder durch Krankheit oder Unglücksfall an der Dienstleistung verhindert ist und Karenz oder Teilzeitbeschäftigung nach dem MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes bereits geltend gemacht hat, wobei eine Teilzeitbeschäftigung oder eine Änderung der Lage der Arbeitszeit nach dem Bundesgesetz BGBl. I Nr. 64/2004 frühestens nach Ablauf der Karenz bzw. der ursprünglich vereinbarten Teilzeitbeschäftigung angetreten werden kann.
 (12) § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 tritt mit 1. August 2010 in Kraft.
+(13) In der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten in Kraft:
+- 1. § 10 Abs. 13 Z 1 mit 1. Jänner 2013,
+- 2. § 10 Abs. 8 mit 1. September 2013,
+- 3. § 10 Abs. 12a, § 10 Abs. 13 Z 2 sowie § 10 Abs. 16 und 19 mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
