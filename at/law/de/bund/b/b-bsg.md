@@ -141,7 +141,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (5) Eine Überlassung zu Tätigkeiten, für die Eignungs- und Folgeuntersuchungen vorgeschrieben sind, darf nur erfolgen, wenn diese Untersuchungen durchgeführt wurden und keine Feststellung der Nichteignung erfolgt ist. Der Bund ist verpflichtet, sich nachweislich davon zu überzeugen, daß die Untersuchungen durchgeführt wurden und keine Feststellung der Nichteignung erfolgt ist. Die Pflichten nach § 58 Abs. 4 bis 7 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, oder vergleichbarer Bedienstetenschutzvorschriften der Länder, wenn der überlassene Arbeitnehmer ein Landes- oder Gemeindebediensteter ist, sind von den Überlassern zu erfüllen. Der Bund hat ihnen die erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40115509","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40146769","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Bestellung von Sicherheitsvertrauenspersonen**
 § 10. (1) Der Dienstgeber hat nach Maßgabe der Abs. 2 bis 6 Sicherheitsvertrauenspersonen in ausreichender Anzahl zu bestellen. Die Mindestanzahl der Sicherheitsvertrauenspersonen ist unter Berücksichtigung der Anzahl der Bediensteten festzulegen.
@@ -158,7 +158,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (7) Der Dienstgeber hat sicherzustellen, daß den Sicherheitsvertrauenspersonen die zur Erfüllung ihrer Aufgaben erforderliche Zeit unter Anrechnung auf ihre Dienstzeit zur Verfügung steht. Den Sicherheitsvertrauenspersonen sind die für die Erfüllung ihrer Aufgaben erforderlichen Behelfe und Mittel zur Verfügung zu stellen. Die Sicherheitsvertrauenspersonen sind angemessen zu unterweisen.
 (8) Der Dienstgeber ist verpflichtet, die Namen der Sicherheitsvertrauenspersonen dem Arbeitsinspektorat schriftlich mitzuteilen.
 (9) Die Bestellung von Sicherheitsvertrauenspersonen berührt nicht die Verantwortlichkeit des Dienstgebers für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen. Den Sicherheitsvertrauenspersonen kann diese Verantwortlichkeit nicht rechtswirksam übertragen werden. § 15 gilt auch für Sicherheitsvertrauenspersonen.
-(10) „Die oberste Dienstbehörde hat das Recht, sich über alle Gegenstände der Geschäftsführung der in ihrem Ressort tätigen Sicherheitsvertrauenspersonen zu unterrichten.
+(10) Die oberste Dienstbehörde hat das Recht, sich über alle Gegenstände der Geschäftsführung der in ihrem Ressort tätigen Sicherheitsvertrauenspersonen zu unterrichten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40094198","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
@@ -1390,7 +1390,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 2. die auf Grund des Bundes-Bedienstetenschutzgesetzes erlassenen Verordnungen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40138019","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 107","id":"NOR40146771","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Inkrafttreten**
 § 107. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 69, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1403,6 +1403,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 2. mit 1. Jänner 2004 in Kraft: das Inhaltsverzeichnis zum 7. Abschnitt, §§ 1 Abs. 3, 2 Abs. 2 und 12, 4 Abs. 2, 8 Abs. 2 Z 3 und 4 und Abs. 3, 10 Abs. 3, 14 Abs. 2 und 3, 15 Abs. 3, 30 Abs. 2, 35 Abs. 1 Z 3, 4 und 5, Abs. 2, Abs. 4 Z 2 und 3 und Abs. 5, 40 Abs. 3 Z 1 und 2, Abs. 4 und 5, 41 Abs. 4 Z 1 und 2, 62 Abs. 5, 68 Abs. 6, 73 Abs. 1, 75 Abs. 1 bis 4 samt Überschrift, 77 Abs. 3 Z 1, 78 Abs. 1 bis 4 samt Überschrift, 80 Abs. 1 bis 3 und Abs. 4 Z 3, 84 samt Überschrift, 84a samt Überschrift, 86 Abs. 1, 87 Abs. 3, 89 Abs. 7 bis 9 (Anm.: richtig: § 89 Abs. 7), 101 Abs. 2, 104 Abs. 3 sowie 106 in der Fassung BGBl. I Nr. 131/2003.
 (7) Das Inhaltsverzeichnis zum 7. Abschnitt, § 4 Abs. 6, § 11 Abs. 5 und 6, § 15 Abs. 2, § 25 Abs. 4, § 26 Abs. 3, § 73 Abs. 1, § 76 Abs. 2 bis 8, die Überschriften der §§ 77 und 78, § 77 Abs. 1 bis 4, § 78 Abs. 1 und 4, § 79 Abs. 1, § 84 Abs. 3 Z 4, § 85 samt Überschrift und § 102 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten mit 1. September 2007 in Kraft.
 (8) § 63 Abs. 1 Z 2 und 4 sowie § 101 Abs. 6 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Juli 2012 in Kraft; gleichzeitig tritt § 63 Abs. 1 Z 3 außer Kraft.
+(9) § 19 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 tritt mit 1. Juli 2013 in Kraft.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40115515","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
