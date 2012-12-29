@@ -739,7 +739,7 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40142973","since":"2012-11-15","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 40","id":"NOR40144382","since":"2012-12-29","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -775,6 +775,8 @@ zu übermitteln.
 (18) Für die bis September 2012 laufende Funktionsperiode hat der Ausschuss die stellvertretenden Vorsitzenden (Obmänner) aus dem Kreis der Vorstandmitglieder zu wählen.
 (19) § 31a Abs. 1 letzter Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit dem Zeitpunkt in Kraft, den der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung als jenen feststellt, ab dem die zur Verfügung stehenden technischen Mittel (Baustellendatenbank) zur Erfassung der in § 31a vorgesehenen Meldungen geeignet sind. Er darf diesen Zeitpunkt frühestens mit 1. Jänner 2012 festsetzen. Liegt dieser Zeitpunkt vor dem 1. Juli 2012, tritt § 31a Abs. 1 letzter Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, mit 1. Juli 2012 in Kraft. Liegt dieser Zeitpunkt nach dem 1. Juli 2012, tritt § 31a Abs. 1 letzter Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, mit dem vom Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung festgestellten Zeitpunkt in Kraft.
 (20) § 18a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 tritt mit 1. Jänner 2013 in Kraft.
+(21) § 2 Abs. 1a, § 4 Abs. 2 zweiter Satz, § 4b, § 5, § 8 Abs. 1, § 21 Abs. 2, § 21a Abs. 2, § 24 Z 3, § 31 Abs. 4, § 31a Abs. 1 und 2, § 32 Abs. 1 sowie § 33h Abs. 1a und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 treten mit 1. Jänner 2013 in Kraft. § 25 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
+(22) Die Verordnung auf Grund von § 4 Abs. 2 und § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 darf mit Ablauf des Tages seiner Kundmachung erlassen werden; sie darf jedoch frühestens mit dem 1. Jänner 2013 in Kraft treten.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
