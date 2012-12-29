@@ -720,7 +720,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
   - f) des § 47 Abs. 2 und 3 im Einvernehmen mit den Bundesministern für Wirtschaft, Familie und Jugend und europäische und internationale Angelegenheiten.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40140679","since":"2012-07-26","amended_by":"BGBl. I Nr. 63/2012"} -->
+<!-- {"label":"§ 62","id":"NOR40144635","since":"2012-12-29","amended_by":"BGBl. I Nr. 115/2012"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 62. (1) Dieses Bundesgesetz tritt am 1. Juli 1997 in Kraft. Gleichzeitig treten das Waffengesetz 1986, BGBl. Nr. 443, sowie das Waffengesetz-Übergangsrecht 1986, BGBl. Nr. 443, und Artikel II der 2. Waffengesetznovelle 1994, BGBl. Nr. 1107, außer Kraft.
@@ -742,6 +742,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 - 5. § 55 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2012 (wobei Z 83 der Waffengesetz-Novelle 2010, BGBl. I Nr. 43/2010, mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 63/2012 als entsprechend geändert gilt);
 - 6. § 58 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2012 (wobei Z 86 der Waffengesetz-Novelle 2010, BGBl. I Nr. 43/2010, mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 63/2012 als entsprechend geändert gilt).
 (13) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden, sie dürfen jedoch frühestens zugleich mit diesem Bundesgesetz in Kraft gesetzt werden.
+(14) § 42 Abs. 4 bis 6 sowie § 51 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2012 treten am 1. Jänner 2013 in Kraft, wobei Art 30 Z 1 und 2 des 2. Stabilitätsgesetzes, BGBl. I 35/2012, mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 115/2012 als entsprechend geändert gilt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033894","since":"2002-08-14"} -->
