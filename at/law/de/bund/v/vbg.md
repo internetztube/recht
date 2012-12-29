@@ -784,7 +784,7 @@ Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhält
 (4) Bei einem bereits erfolgten Verbrauch des Erholungsurlaubes über das aliquote Ausmaß hinaus sind die zuviel empfangenen Leistungen von der oder dem Vertragsbediensteten nicht rückzuerstatten, außer bei Beendigung des Dienstverhältnisses durch
 - 1. unberechtigten vorzeitigen Austritt oder
 - 2. verschuldete Entlassung.
-(5) Für nicht verbrauchten Erholungsurlaub aus vorangegangenen Kalenderjahren gebührt eine Ersatzleistung in der Höhe der Bezüge und Vergütungen gemäß Abs. 2 Z 1 bis 4, das dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wären, wenn er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist. Dabei ist von der am Ende des jeweiligen Kalenderjahres erreichten besoldungsrechtlichen Stellung auszugehen. Für bereits verfallenen Erholungsurlaub gebührt keine Ersatzleistung.
+(5) Für nicht verbrauchten Erholungsurlaub aus vorangegangenen Kalenderjahren gebührt eine Ersatzleistung in der Höhe der Bezüge und Vergütungen gemäß Abs. 2 Z 1 bis 4, das dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wäre, wenn er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist. Dabei ist von der am Ende des jeweiligen Kalenderjahres erreichten besoldungsrechtlichen Stellung auszugehen. Für bereits verfallenen Erholungsurlaub gebührt keine Ersatzleistung.
 (6) Endet das Dienstverhältnis während einer Teilzeitbeschäftigung gemäß MSchG oder VKG durch
 - 1. Entlassung ohne Verschulden des Vertragsbediensteten,
 - 2. begründeten vorzeitigen Austritt des Vertragsbediensteten,
