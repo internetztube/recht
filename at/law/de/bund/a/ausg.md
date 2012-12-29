@@ -106,7 +106,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 § 4a. Eine Ausschreibung nach den §§ 2 bis 4 hat auch dann stattzufinden, wenn sich mehr als die Hälfte der Aufgaben des von einer Organisationsänderung betroffenen Arbeitsplatzes (Funktion) ändert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40115479","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40146276","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Abschnitt III**
 **Ausschreibung und Bewerbung**
@@ -114,14 +114,14 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 § 5. (1) Die Ausschreibung nach den §§ 2 und 3 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll.
 (1a) Abweichend von Abs. 1 erster Satz sind Funktionen nach § 3 Z 7 lit. b vom Leiter der nachgeordneten Dienstbehörde auszuschreiben.
 (2) Die Ausschreibung hat neben den allgemeinen Voraussetzungen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder dem Arbeitsplatz verbundenen Anforderungen von den Bewerberinnen und Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. In der Ausschreibung ist anzuführen, mit welcher Gewichtung die besonderen Kenntnisse und Fähigkeiten bei der Beurteilung der Eignung jeweils berücksichtigt werden; dabei kann eine systematische Zusammenfassung von einzelnen Kompetenzen zu Kompetenzbereichen erfolgen. Im Bundesministerium für europäische und internationale Angelegenheiten ist zusätzlich anzuführen, dass bei Beurteilung der Eignung (§ 10) neben den besonderen Kenntnissen und Fähigkeiten die in § 15 des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes (Statut), BGBl. I Nr. 129/1999, normierten Prinzipien der Mobilität und der Rotation zu berücksichtigen sind. Die Ausschreibung hat darüber hinaus über die Aufgaben der Inhaberin oder des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluss zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländerinnen und Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
-(2a) Für Bewerbungen um Funktionen oder Arbeitsplätze der Funktionsgruppe 5 der Verwendungsgruppe A 1, M BO 1 oder M ZO 1 oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe hat die Ausschreibung den Hinweis zu enthalten, daß auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika im Gesamtausmaß von mindestens sechs Monaten in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz (Funktion) wirksam werden soll (zB in Wirtschaftsunternehmen), erwünscht sind. Als qualifizierte Tätigkeiten oder Praktika kommen auch solche bei einer Einrichtung der Europäischen Gemeinschaften oder bei einer sonstigen zwischenstaatlichen Einrichtung in Betracht.
+(2a) Jede Ausschreibung hat den Hinweis zu enthalten, dass auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz (Funktion) wirksam werden soll, erwünscht sind.
 (2b) Liegt in einer bestimmten Funktion oder Verwendung gemäß § 4 der Anteil der Frauen im Wirkungsbereich der jeweiligen Dienstbehörde unter 50%, ist in der Ausschreibung darauf hinzuweisen, daß Bewerbungen von Frauen für die zu besetzende Funktion (Arbeitsplatz) besonders erwünscht sind. Dies gilt nicht für Funktionen (Arbeitsplätze), für die ausschließlich Männer aufgenommen werden können.
 (3) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monates nach Freiwerden der Funktion oder des Arbeitsplatzes zu erfolgen. Die Frist von einem Monat verlängert sich auf drei Monate, wenn noch nicht feststeht, ob diese Funktion oder dieser Arbeitsplatz bestehenbleiben oder aufgelassen werden soll. Wird eine Funktion neu begründet oder ein Arbeitsplatz neu geschaffen, so sind diese innerhalb eines Monates ab dem Tag der diesbezüglichen organisatorischen Maßnahme auszuschreiben.
 (4) Die in den §§ 2 und 3 genannten Funktionen sowie die im § 4 Abs. 1 Z 1 umschriebenen und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze sind im „Amtsblatt zur Wiener Zeitung” auszuschreiben. Die Ausschreibung dieser Funktionen und Arbeitsplätze kann daneben auch auf andere geeignete Weise, insbesondere in den Amtsblättern und Verordnungsblättern, verlautbart werden.
 (5) Für Funktionen nach § 3 sowie Arbeitsplätze nach § 4 Abs. 1 Z 1 und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze kann eine Bekanntgabe nach Abs. 2 im „Amtsblatt zur Wiener Zeitung” aus Kostengründen entfallen, wenn diese Bekanntgabe auf geeignete Weise behördenintern erfolgt und für alle Bewerber die Kenntnisnahme ermöglicht wird.
 (6) Abweichend von den Abs. 4 und 5 sind in Dienstbereichen, in denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, jene Arbeitsplätze, die den im § 4 Abs. 1 Z 1 umschriebenen und gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätzen zugeordnet sind, nur behördenintern auf geeignete Weise auszuschreiben.
-(7) Die im § 4 Abs. 1 Z 2 genannten und die diesen nach § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze sind behördenintern auf geeignete Weise auszuschreiben.
-(8) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen darf. Als Tag der Bewerbung gilt der Tag, an dem die Bewerbung (schriftlich, Telefax, E-Mail) bei der in der Ausschreibung genannten Stelle einlangt. Für das fristgerechte Einlangen gilt § 33 Abs. 1 und 2 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 120/2012)
+(8) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen darf. Das Datum des Endens der Bewerbungsfrist ist in der Ausschreibung anzuführen. Als Tag der Bewerbung gilt der Tag, an dem die Bewerbung (schriftlich, Telefax, E-Mail) bei der in der Ausschreibung genannten Stelle einlangt. Für das fristgerechte Einlangen gilt § 33 Abs. 1 und 2 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12113961","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -306,7 +306,7 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (2) Macht der Inhaber der Funktion im Fall des § 17 Abs. 1 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40115484","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40146277","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Abschnitt VII**
 **Aufnahme in den Bundesdienst**
@@ -314,6 +314,7 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 **Allgemeine Bestimmungen**
 **Bekanntmachung und Ausschreibungspflicht**
 § 20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die Besetzung der Planstelle in geeigneter Weise ressortintern und gleichzeitig in der Jobbörse des Bundes beim Bundeskanzleramt bekannt zu machen. Diese Bekanntmachung in der Jobbörse des Bundes (Interessentinnen- und Interessentensuche) kann entfallen, wenn die Besetzung durch Vermittlung der bundesinternen Karrieredatenbank der Jobbörse des Bundes erfolgt.
+(1a) Jede Bekanntmachung hat den Hinweis zu enthalten, dass auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz wirksam werden soll, erwünscht sind.
 (2) Gelangt die für die Aufnahme zuständige Dienststelle nach Durchführung ihrer Feststellungen nach Abs. 1 zur Auffassung, daß die Planstelle nicht mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann, ist eine öffentliche Ausschreibung durchzuführen.
 
 ## § 21
@@ -1042,7 +1043,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40138705","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 90","id":"NOR40146279","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Inkrafttreten**
 § 90. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1091,6 +1092,9 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
   - c) § 7 Abs. 2 für den Militärischen Dienst mit 1. Jänner 2009,
   - d) § 5 Abs. 2 in der Fassung der Z 9 und § 10 in der Fassung der Z 13 mit 1. Jänner 2010,
 - 28. in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 § 1 Abs. 2, § 3 Z 3, 4, 8, 13, § 5 Abs. 2, 8, § 7 Abs. 7, 8, § 10 Abs. 1 Z 2, § 12 Abs. 1a, § 12 Abs. 5, § 18 Abs. 5, 6, § 20 Abs. 1, § 23 Abs. 1, 2, 3, § 25 Z 5, § 26 Abs. 2, § 27 Abs. 1, 2, § 29 Abs. 4, § 34 Abs. 4a, § 64 Z 3, § 72 Abs. 1, § 74 Abs. 1 und 2, § 79 Abs. 3, § 83 Abs. 3, die Bezeichnungen der Unterabschnitte F und G des Abschnitts VII sowie der Entfall des § 64 Z 4, § 83 Abs. 3 Z 3, Abs. 6 mit 1. Jänner 2010.
+- 29. In der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten in Kraft:
+  - a) § 5 Abs. 2a und 8, § 20 Abs. 1a sowie der Entfall des § 5 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag in Kraft,
+  - b) § 5 Abs. 4, § 20 Abs. 1 und § 23 Abs. 1 mit 1. April 2013.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem Tag seiner Kundmachung erlassen werden. Sie dürfen jedoch frühestens mit dem 1. Jänner 1990 in Kraft gesetzt werden.
 (4) Abweichend vom Abs. 2
 - 1. sind Aufnahmen als Ersatzkräfte gemäß § 24 Z 1 in der ab 1. September 1991 geltenden Fassung bereits ab 1. Juli 1991 zulässig,
