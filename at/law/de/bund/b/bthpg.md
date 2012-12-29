@@ -423,10 +423,10 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 (7) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Bundestheaterbedienstete, die ihr 60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,5 Prozentpunkte.
 
 ## § 18d
-<!-- {"label":"§ 18d","id":"NOR12114775","since":"2003-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 18d","id":"NOR40146179","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Erhöhung des Ruhegenusses**
-§ 18d. Anläßlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuß gemäß § 18e zu berechnen. Soweit § 18e nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes sowie die auf dem Gebiete des Pensionsrechtes für Bundesbeamte und ihre Hinterbliebenen jeweils geltenden bundesgesetzlichen Vorschriften anzuwenden.
+§ 18d. Anläßlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuß gemäß § 18e zu berechnen. Soweit § 18e nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes in der am 31. Dezember 2002 geltenden Fassung sowie die auf dem Gebiete des Pensionsrechtes für Bundesbeamte und ihre Hinterbliebenen jeweils in der am 31. Dezember 2002 geltenden Fassung geltenden bundesgesetzlichen Vorschriften anzuwenden.
 
 ## § 18e
 <!-- {"label":"§ 18e","id":"NOR40134071","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -701,7 +701,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (2) Im Anwendungsbereich dieses Bundesgesetzes tritt die Gesamtpension nach § 19 Abs. 5 an die Stelle des Ruhebezuges. Das gilt nicht für Bestimmungen, die für die Bemessung des Ruhebezuges nach § 19 Abs. 2 maßgebend sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40137727","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 22","id":"NOR40146181","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -788,6 +788,8 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 1. § 18g Abs. 7 mit 1. Juli 2012,
 - 2. § 2f Abs. 1 und § 18p samt Überschrift mit 1. Jänner 2013,
 - 3. § 1 Abs. 1, § 10 Abs. 2a, § 19 Abs. 3 und Abschnitt IIIa mit 1. Jänner 2014.
+(39) § 21d Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 tritt mit 1. Jänner 2014 in Kraft.
+(40) § 5b Abs. 10 tritt mit 1. Jänner 2013 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
