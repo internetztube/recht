@@ -53,7 +53,7 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 (2) Die elektronische Übermittlung der Zusammenfassenden Meldung hat bis zum Ablauf des auf den Kalendermonat (Meldezeitraum) folgenden Kalendermonates zu erfolgen. Bei vierteljährlichem Voranmeldungszeitraum hat diese Übermittlung bis zum Ablauf des auf das Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates zu erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40143235","since":"2012-11-13","amended_by":"BGBl. II Nr. 372/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40145975","since":"2012-12-29","amended_by":"BGBl. II Nr. 514/2012"} -->
 
 § 5. (1) Auf elektronische Übermittlungen ab dem Inkrafttreten dieser Verordnung ist die Verordnung des Bundesministers für Finanzen über die elektronische Übermittlung von Umsatz-, Einkommen- und Körperschaftsteuererklärungen, BGBl. II Nr. 192/2004 in der Fassung BGBl. II Nr. 436/2005, nicht mehr anzuwenden.
 (2) Die elektronische Übermittlung der Unterlagen im Sinn des § 1 Abs. 2 ist erstmals anlässlich der elektronischen Übermittlung der Steuererklärung 2006 zulässig.
@@ -64,3 +64,4 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 (7) § 1 Abs. 3 Z 9 tritt mit 1. Februar 2013 in Kraft.
 (8) § 1 Abs. 5 tritt mit 1. Juli 2013 in Kraft.
 (9) Die elektronische Übermittlung von Mitteilungen und Abgabenerklärungen im Sinn des § 1 Abs. 6 und 7 in der Fassung der Verordnung BGBl. II Nr. 372/2012 sind nicht vor dem Vorliegen der jeweiligen technischen und organisatorischen Voraussetzungen zulässig.
+(10) § 1 Abs. 8 und § 3 Abs. 6 in der Fassung der Verordnung BGBl. II Nr. 514/2012 treten mit 1. Jänner 2013 in Kraft.
