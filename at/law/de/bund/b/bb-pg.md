@@ -774,11 +774,11 @@ angerechnet werden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR40043233","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 53b","id":"NOR40146270","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Erhöhung des Ruhegenusses**
 § 53b. (1) Abs. 2 und die §§ 53c und 53d sind nur auf Beamte anzuwenden, die spätestens mit Ablauf des 30. Juni 2021 gemäß § 2 Abs. 1 Z 3 in der am 31. Dezember 2003 geltenden Fassung auf ihr Ansuchen in den dauernden Ruhestand zu versetzen gewesen wären.
-(2) Anlässlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuss gemäß § 53c zu berechnen. Soweit § 53c nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes anzuwenden.
+(2) Anlässlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuss gemäß § 53c zu berechnen. Soweit § 53c nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes in der am 31. Dezember 2002 geltenden Fassung anzuwenden.
 
 ## § 53c
 <!-- {"label":"§ 53c","id":"NOR40031442","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -1023,7 +1023,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40141318","since":"2012-08-03","amended_by":"BGBl. I Nr. 76/2012"} -->
+<!-- {"label":"§ 62","id":"NOR40146271","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1080,6 +1080,10 @@ der Vollpension nicht überschreiten.
 - 2. §§ 2b Abs. 1, § 5 Abs. 2 letzter Satz, § 14c Abs. 1 und § 65c samt Überschrift mit 1. Jänner 2013,
 - 3. § 1 Abs. 12, § 66 Abs. 3 und Abschnitt XIII mit 1. Jänner 2014.
 (28) § 16 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2012 tritt mit 1. Juni 2012 in Kraft.
+(29) In der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten in Kraft:
+- 1. § 72 Abs. 2 mit 1. Jänner 2014,
+- 2. § 1 Abs. 12 und § 67 Abs. 4 mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag.
+(30) § 5 Abs. 6 tritt mit 1. Jänner 2013 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
@@ -1150,15 +1154,19 @@ der Vollpension nicht überschreiten.
 (6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen ruhegenussfähigen Gesamtdienstzeit an der gesamten ruhegenussfähigen Gesamtdienstzeit weniger als 5% oder weniger als 36 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40115923","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 67","id":"NOR40146272","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Anwendung des APG**
 § 67. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für den Beamten ein Pensionskonto unter Anwendung des APG eingerichtet und geführt.
 (2) Die Einrichtung und Führung der Pensionskonten obliegt der gemäß § 52a des Bundesbahngesetzes zuständigen Gesellschaft oder Einrichtung
 (3) Die Abschnitte 3 und 4 des APG sind mit folgenden Maßgaben anzuwenden:
 - 1. § 11 Z 1 APG ist mit der Maßgabe anzuwenden, dass anstelle der dort genannten Beitragsgrundlagensumme die Bemessungsgrundlage für den Pensionsbeitrag bis zur monatlichen Höchstbeitragsgrundlage nach § 45 ASVG zu erfassen ist. Die Zuordnung einer Bemessungsgrundlage zu einem Kalendermonat richtet sich danach, für welchen Zeitraum die ihr zugrunde liegende Geldleistung gebührt.
-- 2. § 11 Z 2 APG ist mit der Maßgabe anzuwenden, dass die Beitragsgrundlagensumme lediglich für Zeiten nach § 8 Abs. 1 Z 2 lit. d, e und g ASVG zu erfassen ist. § 8 Abs. 1a Z 1 ASVG ist nicht anzuwenden. Die in § 52 ASVG (§ 27e GSVG, § 24e BSVG) für diese Zeiten vorgesehenen Beiträge sind - rückwirkend ab 1. Jänner 2005 - an die Bundesministerin oder den Bundesminister für Finanzen zu überweisen.
+- 2. § 11 Z 2 APG ist mit der Maßgabe anzuwenden, dass die Beitragsgrundlagensumme lediglich für Zeiten nach § 8 Abs. 1 Z 2 lit. d, e und g ASVG zu erfassen ist. § 8 Abs. 1a Z 1 ASVG ist nicht anzuwenden. Die in § 52 ASVG (§ 27e GSVG, § 24e BSVG) für diese Zeiten vorgesehenen Beiträge sind – rückwirkend ab 1. Jänner 2005 – an die Bundesministerin oder den Bundesminister für Finanzen zu überweisen.
 - 3. § 11 Z 3 APG ist nicht anzuwenden.
+(4) Für die Anwendung des ASVG und des APG sind gleichzuhalten:
+- 1. eine Versetzung in den Ruhestand wegen Dienstunfähigkeit einer Berufsunfähigkeitspension nach den §§ 271, 273 und 274 ASVG,
+- 2. eine Versetzung in den Ruhestand bei Vorliegen von Schwerarbeitszeiten nach § 2a einer Schwerarbeitspension nach § 4 Abs. 3 APG bzw. § 607 Abs. 14 ASVG und
+- 3. eine vorzeitige Versetzung in den Ruhestand auf Antrag nach § 2b einer Korridorpension nach § 4 Abs. 2 APG.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40115924","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
