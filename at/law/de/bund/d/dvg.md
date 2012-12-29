@@ -95,10 +95,10 @@ language_status: "official"
 (5) Der Leiter einer Dienststelle, die nicht zugleich Dienstbehörde ist, hat seinen Bescheid im Sinne von § 2 Abs. 4 dieses Bundesgesetzes als Dienstrechtsmandat zu erlassen. Über die gegen ein solches Dienstrechtsmandat erhobene Vorstellung, für die Abs. 3 sinngemäß gilt, entscheidet die vorgesetzte Dienstbehörde. (BGBl. Nr. 116/1978, Art. I Z 3)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12105322","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 10","id":"NOR40146762","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Zu den §§ 58 und 61a AVG**
-§ 10. Ernennungen, Verleihungen von Amtstiteln, Verständigungen über solche Ernennungen und Verleihungen sowie die mit Ernennungen und Verleihungen von Amtstiteln zusammenhängenden und gleichzeitig getroffenen Feststellungen und Verfügungen bedürfen weder der Bezeichnung als Bescheid, noch einer Begründung, noch einer Rechtsmittelbelehrung. In diesen Fällen ist auch ein Hinweis gemäß § 61a AVG nicht erforderlich.
+§ 10. Ernennungen, Verleihungen von Amtstiteln, Verständigungen über solche Ernennungen und Verleihungen sowie die mit Ernennungen und Verleihungen von Amtstiteln zusammenhängenden und gleichzeitig getroffenen Feststellungen und Verfügungen bedürfen weder der Bezeichnung als Bescheid, noch einer Begründung, noch einer Rechtsmittelbelehrung.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40072841","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
@@ -162,7 +162,7 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 §18. §2 Z1, 2 und 4 bis 9 der Dienstrechtsverfahrensverordnung1981, BGBl. Nr.162, zuletzt geändert durch die Verordnung BGBl.II Nr.460/2001, gilt für den Wirkungsbereich des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß §2 Abs.2 erster Satz in der Fassung des Bundesgesetzes BGBl.I Nr.119/2002 erlassene Verordnung des jeweiligen Bundesministers in Kraft tritt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40115443","since":"2010-01-14","amended_by":"BGBl. I Nr. 6/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40146763","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Inkrafttreten**
 § 19. (1) § 15a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
@@ -172,6 +172,7 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 (5) § 2 Abs. 2 und 7, § 18 samt Überschrift, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002, sowie die Aufhebung des § 2 Abs. 3 treten mit 1. Jänner 2003 in Kraft.
 (6) Die Aufhebung des § 12 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 tritt mit 1. Juli 2005 in Kraft.
 (7) § 2 Abs. 2 und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 treten mit 1. Jänner 2013 in Kraft.
+(8) § 2 Abs. 2 bis 3b und 7 bis 9, § 3, § 9 Abs. 3, die Überschrift zu § 10 sowie der Entfall des § 2 Abs. 6 letzter Satz, des § 8a samt Überschrift, des § 9 Abs. 5 und des § 12 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12108288","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
