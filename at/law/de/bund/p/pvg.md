@@ -100,7 +100,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 (4) Bundesbedienstete (ausgenommen Lehrlinge des Bundes) gehören im Sinne dieses Bundesgesetzes jener Dienststelle an, der sie zur dauernden Dienstleistung zugewiesen sind. Vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleiben Angehörige dieser Dienststelle. Ein Lehrling gehört jener Dienststelle an, in der er überwiegend ausgebildet wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40115498","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40146743","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 § 9. (1) Der Dienststellenausschuss ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung gemäß § 10 rechtzeitig und eingehend mit dem Dienststellenausschuss zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuss insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -111,9 +111,9 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 - f) bei der Gewährung von Vorschüssen und Aushilfen, bei anderen Maßnahmen der sozialen Betreuung der Bediensteten und bei der Erstellung von Grundsätzen über die Gewährung von Belohnungen und Leistungsprämien;
 - g) bei der Gewährung von Sonderurlauben in der Dauer von mehr als drei Tagen und Karenzurlauben ohne gesetzlichen Anspruch;
 - h) bei der Anordnung von Überstunden
-  - - für mehrere Bedienstete,
-  - - für eine Bedienstete oder einen Bediensteten für mehr als drei aufeinanderfolgende Tage,
-  - - für eine Bedienstete oder einen Bediensteten; wenn damit innerhalb von drei aufeinanderfolgenden Tagen insgesamt 15 Überstunden überschritten werden, oder
+  - – für mehrere Bedienstete,
+  - – für eine Bedienstete oder einen Bediensteten für mehr als drei aufeinanderfolgende Tage,
+  - – für eine Bedienstete oder einen Bediensteten; wenn damit innerhalb von drei aufeinanderfolgenden Tagen insgesamt 15 Überstunden überschritten werden, oder
 bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder einen Bediensteten, wenn damit eine durchgehende Dienstleistung von 24 Stunden überschritten wird;
 - i) bei der Auflösung des Dienstverhältnisses durch Entlassung oder Kündigung durch den Dienstgeber und bei der einverständlichen Auflösung des Dienstverhältnisses;
 - j) bei der Erstattung von Vorschlägen für die Auswahl von Bediensteten, die zu Mitgliedern der Dienstprüfungskommissionen bestellt werden sollen;
@@ -121,7 +121,8 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - l) bei der Untersagung einer Nebenbeschäftigung;
 - m) bei der Feststellung der Verpflichtung zum Ersatz von Übergenüssen und der Verpflichtung zum Schadenersatz;
 - n) bei der Auswahl von Bediensteten für eine nicht bloß vorübergehende Verwendung an Bildschirmarbeitsplätzen;
-- o) bei der Errichtung und beim Umbau von Amtsgebäuden bereits im Planungsstadium.
+- o) bei der Errichtung und beim Umbau von Amtsgebäuden bereits im Planungsstadium;
+- p) bei Entwicklungsplänen und Zielvereinbarungen gemäß § 18 Bundes-Schulaufsichtsgesetz.
 (2) Mit dem Dienststellenausschuss ist im Sinne des § 10 das Einvernehmen herzustellen:
 - a) in allgemeinen Personalangelegenheiten, die nach ihrer Bedeutung nicht über den Wirkungsbereich des Dienststellenausschusses hinausgehen;
 - b) bei der Erstellung und Änderung des Dienstplanes einschließlich der zeitlichen Lagerung der Ruhepausen und der Diensteinteilung; soweit sich diese über einen längeren Zeitraum oder auf mehrere Bedienstete bezieht;
@@ -279,14 +280,14 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, dass eine Bedienstete oder ein Bediensteter, die oder der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40109093","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40146746","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 § 14. (1) Aufgabe des Zentralausschusses ist es,
 - a) in Angelegenheiten im Sinne des § 9, die die Bediensteten des Ressorts betreffen, für die der Zentralausschuss errichtet ist, und die über den Wirkungsbereich der nachgeordneten Dienststellen- und Fachausschüsse hinausgehen, mitzuwirken;
 - b) Vorsorge für ein einheitliches Vorgehen der Dienststellenausschüsse (Vertrauenspersonen) zu treffen;
 - c) in den in § 10 Abs. 7 genannten Fällen tätig zu werden;
 - d) den Zentralwahlausschuss zu bestellen (§ 18 Abs. 2);
-- e) die Leiterin oder den Leiter der Zentralstelle im Falle des § 27 Abs. 4 zu beraten und ihr oder ihm zwischen dem sechsten und vierten Monat vor Ablauf einer befristeten Bestellungsdauer (§ 9 des Bundesministeriengesetzes 1986, BGBl. Nr. 76) eine Stellungnahme darüber abzugeben, ob eine Weiterbestellung erfolgen soll;
+- e) die Leiterin oder den Leiter der Zentralstelle im Falle des § 27 Abs. 4 zu beraten und ihr oder ihm zwischen dem sechsten und vierten Monat vor Ablauf einer befristeten Bestellungsdauer (§ 9 des Bundesministeriengesetzes 1986 (BMG), BGBl. Nr. 76) eine Stellungnahme darüber abzugeben, ob eine Weiterbestellung erfolgen soll;
 - f) in den Fällen der §§ 27 und 28 mitzuwirken;
 - g) bei der Erstellung von Vorschlägen für die Zuordnung von Arbeitsplätzen zu den Grundlaufbahnen und Funktionsgruppen der einzelnen Verwendungsgruppen jener Bediensteten des Ressorts, für die der Zentralausschuss errichtet ist, im Sinne des § 9 Abs. 1 mitzuwirken;
 - h) in Angelegenheiten des § 12 Abs. 1 lit. e, wenn kein zuständiger Fachausschuss errichtet ist, mitzuwirken.
@@ -366,16 +367,16 @@ besitzen.
 (16) Die näheren Bestimmungen über die Durchführung der Wahlen sind durch Verordnung zu erlassen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40115502","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 21","id":"NOR40146747","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Ruhen und Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss**
 § 21. (1) Die Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss ruht während der Zeit der Ausübung einer der im § 15 Abs. 6 genannten Funktionen sowie während der Zeit einer länger als drei Monate dauernden Zuteilung zu einer Dienststelle, die außerhalb des Wirkungsbereiches jenes Dienststellen(Fach-, Zentral)ausschusses liegt, dem die oder der Bedienstete angehört.
-(2) Während der Dauer einer Dienstenthebung (Suspendierung), eines strafgerichtlichen Verfahrens (ausgenommen wegen eines Privatanklagedeliktes) oder eines Disziplinarverfahrens darf das Mitglied eines Dienststellen(Fach-, Zentral)ausschusses seine Funktion nur dann ausüben, wenn es der Ausschuss, dem das Mitglied angehört, einstimmig beschließt; sonst ruht seine Funktion.
+(2) Während der Dauer einer Dienstenthebung (Suspendierung), eines strafgerichtlichen Verfahrens (ausgenommen wegen eines Privatanklagedelikts) ab Zustellung der Anklageschrift oder des Strafantrags an die Beschuldigte oder den Beschuldigten oder eines Disziplinarverfahrens ab der Zustellung des Einleitungsbeschlusses darf das Mitglied eines Dienststellen(Fach-, Zentral)ausschusses seine Funktion nur dann ausüben, wenn es der Ausschuss, dem das Mitglied angehört, einstimmig beschließt; sonst ruht seine Funktion.
 (3) Die Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss erlischt:
 - a) sofern nicht Abs. 1 Anwendung findet, durch Eintritt oder Bekanntwerden eines Umstandes, der die Wählbarkeit zum Mitglied eines Dienststellen(Fach-, Zentral)ausschusses ausschließt;
 - b) durch Verzicht;
 - c) im Falle des § 22 Abs. 3 dritter Satz;
-- d) durch Ernennung auf die Planstelle einer Dienststelle, die außerhalb des Wirkungsbereiches jenes Dienststellen(Fach-, Zentral)ausschusses liegt, dem die oder der Bedienstete angehört, sowie durch Versetzung zu einer solchen Dienststelle;
+- d) durch Ernennung auf die Planstelle einer Dienststelle, die außerhalb des Wirkungsbereiches jenes Dienststellen(Fach-, Zentral)ausschusses liegt, dem die oder der Bedienstete angehört, sowie durch Versetzung zu einer solchen Dienststelle, und durch Übernahme in einen Planstellenbereich gemäß § 16 BMG, die nicht zugleich eine Ernennung darstellt.
 - e) durch Beendigung des Dienstverhältnisses, Enden des Lehrverhältnisses oder Ablauf der Weiterverwendungsfrist gemäß § 18 Berufsausbildungsgesetz, BGBl. Nr. 142/1969, ausgenommen den Fall, dass in unmittelbarem Anschluss an das Lehrverhältnis oder an die Weiterverwendung ein Dienstverhältnis zum Bund begründet wird;
 - f) durch Mandatsaberkennung gemäß § 26 Abs. 4.
 (4) Erlischt die Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss, so tritt an die Stelle des ausscheidenden Mitgliedes eine nicht gewählte Kandidatin oder ein nicht gewählter Kandidat des Wahlvorschlages, der das ausscheidende Mitglied enthielt. Die Auswahl aus der Liste der nichtgewählten Kandidatinnen oder Kandidaten (Ersatzmitglieder) haben die verbleibenden gewählten Kandidatinnen oder Kandidaten des gleichen Wahlvorschlages durch Mehrheitsbeschluss zu treffen. Wird innerhalb von zwei Wochen eine solche Auswahl nicht getroffen, so tritt an die Stelle des ausscheidenden Mitgliedes die nach der Reihenfolge nächste nicht berufene Kandidatin oder der nach der Reihenfolge nächste nichtberufene Kandidat jenes Wahlvorschlages, der das ausscheidende Mitglied enthielt. Lehnt in diesem Falle ein Ersatzmitglied die Berufung zum Mitglied des Dienststellen(Fach-, Zentral)ausschusses ab, so bleibt es dennoch in der Reihe auf der Liste der Ersatzmitglieder.
@@ -699,6 +700,17 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
   - b. in Wien für die Bediensteten des Zentralen Personalbüros zuständig war.
 (3) Für die Dienststellenausschüsse nach Abs. 2 Z 1 sowie für die Dienststellenausschüsse für die Bediensteten des öffentlichen Sicherheitswesens nach Abs. 2 Z 2 bestimmt sich die Zuständigkeit der Zentralausschüsse nach Abs. 1 Z 1, für die Dienststellenausschüsse für die Bediensteten der Sicherheitsverwaltung nach Abs. 2 Z 2 und 3 bestimmt sich die Zuständigkeit des Zentralausschusses nach Abs. 1 Z 2.
 
+## § 42e
+<!-- {"label":"§ 42e","id":"NOR40146749","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 120/2012**
+**Weiterführung der Geschäfte anlässlich der Zusammenlegung politischer Bezirke**
+§ 42e. (1) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum Zeitpunkt der Zusammenlegung der politischen Bezirke Judenburg und Knittelfeld, Bruck an der Mur und Mürzzuschlag, Feldbach und Bad Radkersburg sowie Fürstenfeld und Hartberg bei den betroffenen Bezirkspolizeikommanden eingerichteten Dienststellenausschüsse für die Bediensteten des öffentlichen Sicherheitswesens in ihrem bisherigen Wirkungsbereich aufrecht.
+(2) Die Dienststellenausschüsse nach Abs. 1 nehmen die Aufgaben in ihrem jeweiligen Wirkungsbereich für den Bereich des neuen Bezirkspolizeikommandos mit der Maßgabe weiter wahr, dass
+- 1. zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige neue Bezirkspolizeikommandantin oder der jeweilige neue Bezirkspolizeikommandant ist,
+- 2. neu geschaffene Arbeitsplätze, die nicht mit einer oder einem Bediensteten aus dem Zuständigkeitsbereich der bisherigen Dienststellenausschüsse besetzt werden, als demjenigen Dienststellenteil angehörig gelten, für den der an diesem Dienstort bisher zuständige Dienststellenausschuss zuständig war.
+(3) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum Zeitpunkt der Zusammenlegung der politischen Bezirke Judenburg und Knittelfeld, Bruck an der Mur und Mürzzuschlag, Feldbach und Bad Radkersburg sowie Fürstenfeld und Hartberg bei den betroffenen Bezirksverwaltungsbehörden eingerichteten Dienststellenausschüsse für die Landeslehrerinnen und Landeslehrer für allgemeinbildende Pflichtschulen in ihrem bisherigen Wirkungsbereich aufrecht.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40109125","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
 
@@ -713,7 +725,7 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40139308","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 45","id":"NOR40146748","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -765,6 +777,9 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 3. § 9 Abs. 3 und § 14 Abs. 3 mit 1. Juli 2007 und
 - 4. § 1 Abs. 2 Z 4, § 11 Abs. 1 Z 5, § 13 Abs. 1 Z 3 und 4, § 35 Abs. 1, 3 und 4 und § 42c samt Überschrift mit 1. Oktober 2007.
 (31) § 42d samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(32) In der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten in Kraft:
+- 1. § 11 Abs. 1 Z 1 bis Z 3 sowie § 13 Abs. 1 Z 1 und § 42f samt Überschrift mit 1. Jänner 2014,
+- 2. § 9 Abs. 1 lit. p, § 14 Abs. 1 lit. e, § 21 Abs. 2, § 21 Abs. 3 lit. d, § 42e samt Überschriften mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
