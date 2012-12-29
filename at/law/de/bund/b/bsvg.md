@@ -5565,6 +5565,15 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 § 338. (1) Personen, die am 31. Dezember 2016 nicht der Pflichtversicherung in der Unfallversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 150 Euro gemäß § 3 Abs. 2 dieses Bundesgesetzes überschreiten, bleiben weiterhin aus der Unfallversicherung ausgenommen, solange nicht eine flächenmäßige Vergrößerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt.
 (2) Personen, die am 31. Dezember 2016 der Pflichtversicherung in der Unfallversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 150 Euro gemäß § 3 Abs. 2 dieses Bundesgesetzes unterschreiten, können bis zum 31. Dezember 2017 bei der Sozialversicherungsanstalt der Bauern beantragen, dass ihre Pflichtversicherung aufrecht bleibt, solange nicht eine flächenmäßige Verringerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt.
 
+## § 340
+<!-- {"label":"§ 340","id":"NOR40146702","since":"2012-12-29","amended_by":"BGBl. I Nr. 123/2012"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 123/2012 (41. Novelle)**
+§ 340. (1) Die §§ 78 Abs. 6 und 8, 95 Abs. 4 und 4a, 98 Abs. 5, 148c Abs. 2 Z 2 sowie 148p Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2012 treten mit 1. Jänner 2013 in Kraft.
+(2) § 42 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2012 tritt rückwirkend mit 1. Jänner 2011 in Kraft.
+(3) § 265 Abs. 11 tritt mit Ablauf des 30. Juni 2013 außer Kraft.
+(4) Leidet der (die) Versicherte am 1. Jänner 2013 an einer Krankheit, die erst auf Grund des Bundesgesetzes BGBl. I Nr. 123/2012 als Berufskrankheit gilt, oder ist er (sie) vor dem 1. Jänner 2013 an einer solchen Krankheit gestorben, so sind an ihn (sie) oder an seine (ihre) Hinterbliebenen die Leistungen der Unfallversicherung zu erbringen, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist; die Leistungen sind frühestens ab 1. Jänner 2013 zu erbringen, wenn der Antrag bis zum Ablauf des 31. Dezember 2014 gestellt wird; wird der Antrag nach dem 31. Dezember 2014 gestellt, so gebühren die Leistungen frühestens ab dem Tag der Antragstellung.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
