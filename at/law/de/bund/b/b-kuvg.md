@@ -2751,6 +2751,18 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 3. mit 1. Jänner 2017 die §§ 20 Abs. 1 und 22 Abs. 1 in der Fassung des Art. 7 Z 2 und 5 des Bundesgesetzes BGBl. I Nr. 101/2007;
 - 4. rückwirkend mit 1. Jänner 2012 § 20 Abs. 1 in der Fassung des Art. 52 Z 1 und § 22 Abs. 1 in der Fassung des Art. 52 Z 3 des Bundesgesetzes BGBl. I Nr. 35/2012.
 
+## § 232
+<!-- {"label":"§ 232","id":"NOR40146685","since":"2012-12-29","amended_by":"BGBl. I Nr. 123/2012"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 123/2012 (40. Novelle)**
+§ 232. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2013 die §§ 56 Abs. 9 und 10, 69 Abs. 3 und 3a sowie 90 Abs. 2 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2012;
+- 2. rückwirkend mit 1. September 2012 § 2 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2012.
+- 3. rückwirkend mit 1. Juni 2012 § 105 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2012.
+- 4. rückwirkend mit 1. Jänner 2012 § 19 Abs. 1 Z 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2012;
+(2) § 190 Abs. 5 tritt mit Ablauf des 30. Juni 2013 außer Kraft.
+(3) Leidet der (die) Versicherte am 1. Jänner 2013 an einer Krankheit, die erst auf Grund des Bundesgesetzes BGBl. I Nr. 123/2012 als Berufskrankheit gilt, oder ist er (sie) vor dem 1. Jänner 2013 an einer solchen Krankheit gestorben, so sind an ihn (sie) oder an seine (ihre) Hinterbliebenen die Leistungen der Unfallversicherung zu erbringen, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist; die Leistungen sind frühestens ab 1. Jänner 2013 zu erbringen, wenn der Antrag bis zum Ablauf des 31. Dezember 2014 gestellt wird; wird der Antrag nach dem 31. Dezember 2014 gestellt, so gebühren die Leistungen frühestens ab dem Tag der Antragstellung.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
