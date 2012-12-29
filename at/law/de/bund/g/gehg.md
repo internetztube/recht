@@ -74,14 +74,13 @@ language_status: "official"
 § 5. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 21a Z 7, § 21g Abs. 11 mit Ausnahme des letzten Satzes, § 26 Abs. 3 mit Ausnahme der Z 2 lit. b zweiter Fall und § 112e Abs. 3.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40133911","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40145383","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Anfall und Einstellung des Monatsbezuges**
 § 6. (1) Der Anspruch auf den Monatsbezug beginnt mit dem auf den Tag des Dienstantrittes nächstfolgenden Monatsersten oder, wenn der Dienst an einem Monatsersten angetreten wird, mit diesem Tage. Der Anspruch auf Monatsbezug beginnt auch dann mit einem Monatsersten, wenn der Dienst zwar nicht am Ersten des Monats, wohl aber am ersten Arbeitstag des betreffenden Monats angetreten wird.
 (2) Der Anspruch auf den Monatsbezug endet mit Ablauf des Monates, in dem der Beamte aus dem Dienststand ausscheidet.
-(3) Änderungen des Monatsbezuges werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Maßgebend ist, unbeschadet der Bestimmungen der Abs. 4 und 5, wenn die Änderungen keiner bescheidmäßigen Verfügung bedürfen, der Tag des die Änderung bewirkenden Ereignisses, wenn sie durch Bescheid verfügt werden, der im Bescheid festgesetzte Tag oder, wenn ein solcher nicht festgesetzt ist, der Tag des Eintrittes der Rechtskraft des Bescheides.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 140/2011)
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 140/2011)
+(3) Änderungen des Monatsbezuges werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Maßgebend ist, wenn die Änderungen keiner bescheidmäßigen Verfügung bedürfen, der Tag des die Änderung bewirkenden Ereignisses, wenn sie durch Bescheid verfügt werden, der im Bescheid festgesetzte Tag oder, wenn ein solcher nicht festgesetzt ist, der Tag des Eintrittes der Rechtskraft des Bescheides.
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 140/2011)
 (6) Wird eine Kündigung oder eine Entlassung aufgehoben, gebühren dem Beamten die Monatsbezüge und Sonderzahlungen für die Dauer des aufgelösten Dienstverhältnisses unter Einrechnung dessen, was er durch anderweitige Verwendung erworben hat. Für die ersten drei Monate dieses Zeitraumes hat die Anrechnung zu unterbleiben.
 
 ## § 7
@@ -92,6 +91,12 @@ language_status: "official"
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen. Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen. Scheidet ein Beamter vor Ablauf eines Kalendervierteljahres aus dem Dienstverhältnis aus oder wird er in den Ruhestand versetzt, so ist die Sonderzahlung binnen einem Monat nach Beendigung des Dienstverhältnisses bzw. Versetzung in den Ruhestand auszuzahlen.
 (3) Auszahlungsbeträge oder einzelne Bestandteile der Bezüge sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (4) Der Beamte ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß der Monatsbezug und die Sonderzahlungen spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40145400","since":"2012-12-29"} -->
+
+**Umsetzung von Unionsrecht**
+§ 7a. Durch die §§ 8, 12 und 113 Abs. 10 bis 15 dieses Bundesgesetzes wird die Richtlinie 2000/78/EG des Rates vom 27. November 2000 zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf für den Bereich der Vorrückung im Bundesdienstverhältnis in österreichisches Recht umgesetzt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40120941","since":"2005-07-01","amended_by":"BGBl. I Nr. 82/2010"} -->
@@ -124,7 +129,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40125607","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40145385","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
@@ -162,13 +167,13 @@ zurückgelegt worden ist;
 ferner die nach der Erlangung des Reife- und Diplomprüfungszeugnisses bzw. Reifeprüfungszeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendete Zeit, soweit sie ein Jahr nicht übersteigt;
 - 6. bei Beamten, die in die Verwendungsgruppen A 1, A 2, B, L 2b, M BO 1, M ZO 1, M BO 2, M ZO 2, H 2, PT 1 bis PT 4, K 1 oder K 2 oder in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums
   - a) an einer höheren Schule oder
-  - b) - solange der Beamte damals noch keine Reife- und Diplomprüfung bzw. Reifeprüfung erfolgreich abgelegt hat - an einer Akademie für Sozialarbeit
-bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
+  - b) - solange der Beamte damals noch keine Reife- und Diplomprüfung bzw. Reifeprüfung erfolgreich abgelegt hat an einer Akademie für Sozialarbeit
+bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
 - 7. die Zeit
   - a) eines abgeschlossenen Studiums an einer Akademie oder an einer den Akademien verwandten Lehranstalt, das für den Beamten Ernennungserfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Verwendungsgruppe L 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
   - b) eines abgeschlossenen Studiums an einer Universität oder Hochschule bis zum Ausmaß der in lit. a vorgesehenen Zeit, wenn der Beamte der Verwendungsgruppe L 2a 2 oder L 2a 1 angehört und das Hochschulstudium gemäß Anlage 1 zum BDG 1979 als alternatives Ernennungserfordernis zum Studium an einer Akademie vorgesehen ist,
   - c) eines abgeschlossenen Studiums an einer Pädagogischen Hochschule oder Hochschule für Agrar- und Umweltpädagogik Wien, das für den Beamten Ernennungserfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Verwendungsgruppe L 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
-  - d) die Zeit eines abgeschlossenen Studiums, das für die Beamtin oder den Beamten in den Verwendungsgruppen L 2a 2 oder L 2a 1 Ernennungserfordernis gemäß Anlage 1 Z 24.3 oder Z 25.1 Abs. 4 lit. a bis c BDG 1979 gewesen ist, bis zum Ausmaß der in lit. a vorgesehenen Zeit.
+  - d) eines abgeschlossenen Studiums, das für die Beamtin oder den Beamten in der Verwendungsgruppe L 2a 2 gemäß Anlage 1 Z 24.1, Z 24.3 oder Z 24.5 oder in der Verwendungsgruppe L 2a 1 gemäß Anlage 1 Z 25.1 Abs. 4 lit. a bis c BDG 1979 Ernennungserfordernis gewesen ist, bis zum Ausmaß der in lit. a vorgesehenen Zeit.
 - 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie oder einer Fachhochschule (Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993), das für den Beamten in einer der Verwendungsgruppen A 1, A, L PH, L 1, M BO 1, M ZO 1, H 1, PT 1 oder PT 2 (mit Hochschulbildung) oder für einen Richteramtsanwärter, Richter, Staatsanwalt oder Universitätsassistenten Ernennungserfordernis gewesen ist;
 - 9. (Anm.: aufgehoben durch BGBl. I Nr. 153/2009)
 (2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfasst
@@ -210,7 +215,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen begonnen hat, vor der Erfüllung des Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das das erstgenannte Erfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Besoldungs- oder Verwendungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
 (7) Die gemäß Abs. 1 Z 2 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 und 3a berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Verwendungsgruppe in die höhere Besoldungs- oder Verwendungsgruppe für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
-(8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist - abgesehen von den Fällen des § 114 Abs. 1 - unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
+(8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist abgesehen von den Fällen des § 114 Abs. 1 unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
 (9) Der Vorrückungsstichtag ist mit Bescheid festzustellen. Die Feststellung soll möglichst gleichzeitig mit der Ernennung des Beamten vorgenommen werden.
 (10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 5 bis 9 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 7 und 8 anzuwenden.
 (11) Vollendet ein Beamter der Verwendungsgruppe A 1 oder einer anderen Verwendungsgruppe, für das eine der Verwendung entsprechende abgeschlossene Hochschulbildung Ernennungserfordernis ist,
@@ -1199,7 +1204,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 141 Abs. 2 Z 2 und Ab
 (2) Abs. 1 gilt auch für Beamte von Dienststellen gemäß § 254 Abs. 16 BDG, auf die § 31 Abs. 4 anzuwenden ist, sowie diesen Dienststellen dienstzugeteilte Beamte.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40133928","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 36b","id":"NOR40145392","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Ergänzungszulage für bestimmte vorübergehende Verwendungen**
 § 36b. (1) Dem Beamten gebührt eine ruhegenussfähige Ergänzungszulage, wenn
@@ -1212,7 +1217,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 141 Abs. 2 Z 2 und Ab
 - 2. mit den Qualitäten des Personalplans kann das Auslangen gefunden werden.
 (2) Die Ergänzungszulage gebührt,
 - 1. wenn dem Beamten im Fall einer Betrauung gemäß § 141 Abs. 1 BDG 1979 ein Fixgehalt gebührte, in der Höhe des Unterschiedes zwischen
-  - a) seinem Monatsbezug
+  - a) seinem Monatsbezug und
   - b) dem jeweiligen Fixgehalt,
 - 2. wenn dem Beamten, dem eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine höhere Funktionszulage gebühren würde, in der Höhe des Unterschiedes zwischen
   - a) seiner Funktionszulage und
@@ -1220,9 +1225,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 141 Abs. 2 Z 2 und Ab
 abzüglich einer allfälligen Ergänzungszulage nach § 36,
 - 3. wenn dem Beamten, der sich nicht in der Ausbildungsphase befindet und dem weder ein Fixgehalt noch eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine Funktionszulage gebühren würde, in der Höhe dieser Funktionszulage abzüglich einer allfälligen Ergänzungszulage nach § 36.
 (3) Ist eine im Abs. 1 angeführte Verwendung einer der Funktionsgruppen 5 bis 9 der Verwendungsgruppe A 1 oder der Funktionsgruppe 8 der Verwendungsgruppe A 2 zugeordnet, gelten durch die Ergänzungszulage alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Dabei gilt jener Teil der Ergänzungszulage als Abgeltung für zeitliche Mehrleistungen, der dem Betrag entspricht, der sich gemäß § 30 Abs. 4 letzter Satz oder gemäß § 31 Abs. 4 letzter Satz im Fall einer Ernennung auf den betreffenden Arbeitsplatz ergäbe.
-(4) Es sind gleichzuhalten:
-- 1. für die Anwendung des § 32 Abs. 1 bis 4 und des § 33 Abs. 3 die Zeit des Anspruchs auf Ergänzungszulage nach den Abs. 1 bis 3 auf ein Fixgehalt der Zeit eines Anspruchs auf ein Fixgehalt,
-- 2. für die Anwendung des § 33 Abs. 1 die Zeit des Anspruchs auf Ergänzungszulage nach den Abs. 1 bis 3 auf eine Funktionszulage oder auf eine höhere Funktionszulage der Zeit eines Anspruchs auf diese Funktionszulage oder höhere Funktionszulage.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 120/2012)
 (5) Der Bezug einer Verwendungszulage nach § 34 Abs. 4 in Verbindung mit § 34 Abs. 7 schließt eine Ergänzungszulage nach Abs. 2 Z 1 aus.
 (6) Eine Ergänzungszulage gebührt auch dem Beamten einer anderen Besoldungsgruppe, der mit einem Arbeitsplatz gemäß § 141 Abs. 2 Z 1 BDG 1979 betraut wird. Die Ergänzungszulage gebührt in der Höhe des Unterschieds zwischen seinem Monatsbezug und jenem Monatsbezug, der im Falle einer dauernden Betrauung gebühren würde. Abs. 3 ist anzuwenden.
 
@@ -1292,7 +1295,7 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 (Anm.: Abs. 6 und 7 aufgehoben durch BGBl. I Nr. 94/2000)
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40133929","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 40","id":"NOR40145393","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Überstellung**
 § 40. (1) Bei einer Überstellung aus einer Verwendungsgruppe des Allgemeinen Verwaltungsdienstes in eine andere Verwendungsgruppe des Allgemeinen Verwaltungsdienstes ändern sich die Gehaltsstufenbezeichnung und der nächste Vorrückungstermin nicht.
@@ -1300,6 +1303,7 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 (3) Wird ein Beamter, der keine abgeschlossene Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 aufweist, in die Verwendungsgruppe A 1 ernannt,
 - 1. gebühren dem Beamten im Falle des Abs. 1 die der Bezeichnung nach nächstniedrigere Gehaltsstufe und derselbe Vorrückungstermin,
 - 2. vermindert sich im Falle des Abs. 2 der zu berücksichtigende Zeitraum um zwei Jahre.
+(4) Erfüllt eine Beamtin oder ein Beamter das Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 erst nach der Ernennung in die Verwendungsgruppe A 1, ist ihre oder seine besoldungsrechtliche Stellung mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend den Abs. 1 bis 3 neu festzusetzen.
 
 ## § 40a
 <!-- {"label":"§ 40a","id":"NOR40138965","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -2803,7 +2807,7 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ablaufs des befristeten Dienstverhältnisses der Militärperson auf Zeit zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind anzuwenden.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40134004","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 91","id":"NOR40146041","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **UNTERABSCHNITT C**
 **Gemeinsame Bestimmungen**
@@ -2847,7 +2851,7 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 (3a) Erfüllt eine Militärperson mit Anspruch auf eine Funktionszulage der Funktionsstufe 3
 - 1. der Funktionsgruppe 6 der Verwendungsgruppe M BO 1 oder M ZO 1 oder
 - 2. der Funktionsgruppe 9 der Verwendungsgruppe M BO 2 oder M ZO 2
-außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 der nächstniedrigeren Funktionsgruppe der betreffenden Verwendungsgruppe, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 dieser niedrigeren Funktionsgruppe.
+außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 der nächstniedrigeren Funktionsgruppe der betreffenden Verwendungsgruppe, so gebührt ihr anstelle ihrer Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 dieser niedrigeren Funktionsgruppe.
 (4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppen M BO 1 oder M ZO 1 und die Funktionsgruppen 8 und 9 der Verwendungsgruppen M BO 2 oder M ZO 2 vorgesehene Funktionszulage gelten alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (4a) Beamtinnen und Beamte der Funktionsgruppen 5 und 6 der Verwendungsgruppen M BO 1 oder M ZO 1 und der Funktionsgruppen 8 und 9 der Verwendungsgruppen M BO 2 oder M ZO 2 können bis 31. März 2012 durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
 (4b) Hat die Beamtin oder der Beamte eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
@@ -3650,8 +3654,10 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 5/1999)
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40139637","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 115","id":"NOR40145397","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
+**UNTERABSCHNITT B**
+**Lehrpersonen**
 **Dienstzulage gemäß § 58 Abs. 6**
 § 115. (1) Die Dienstzulage gemäß § 58 Abs. 6 erhöht sich für Fremdsprachlehrer der Verwendungsgruppe L 3 mit der Lehrbefähigung für den Fremdsprachenunterricht an Volksschulen, Neuen Mittelschulen und Hauptschulen um 46,8 €.
 (2) Übungskindergärtnerinnen der Verwendungsgruppe L 3 gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage im Ausmaß der Dienstzulage gemäß § 58 Abs. 6.
@@ -5136,7 +5142,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40139640","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 175","id":"NOR40145399","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5452,7 +5458,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 2. § 20b Abs. 4, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 42 Abs. 1 (Anm.: von Novelle nicht betroffen), § 44 (Anm.: von Novelle nicht betroffen), § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 55 Abs. 1, § 57 Abs. 2, § 58 Abs. 2, 4 und 6, § 59 Abs. 2, § 59a, § 59a Abs. 4 Z 1 und Abs. 5, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63b Abs. 1 und 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 113i Abs. 4 und 5, § 114 Abs. 2 und 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 165 Abs. 1, 3 und 4 mit 1. Jänner 2009.
 (60) § 22a Abs. 2 und Abs. 4 bis 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2009 treten mit 1. Jänner 2009 in Kraft.
 (61) § 22 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2009 tritt mit 1. August 2009 in Kraft.
-(61) §§ 4 und 5 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+(61a) §§ 4 und 5 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (62) In der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten in Kraft:
 - 1. § 61 Abs. 2, 5, 6, 8 und 9 und § 116d samt Überschrift mit 1. September 2009,
 - 2. § 63b Abs. 1 und 5 mit 1. Jänner 2010.
@@ -5484,12 +5490,21 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 2. § 22 Abs. 1a mit 1. Jänner 2014,
 - 3. § 20c Abs. 2a mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag.
 (72) § 40a Abs. 1 Z 1, 2 und 3 sowie Abs. 3 Z 3 und 4, Abs. 5 und § 82 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
-(72) In der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012 treten in Kraft:
+(73) In der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012 treten in Kraft:
 - 1. § 58 Abs. 1 und 2 mit Ablauf des 30. September 2010,
 - 2. § 59b Abs. 1a mit 1. September 2012,
 - 3. § 63c (Anm.: richtig: samt Überschrift) mit 1. September 2013,
 - 4. § 2, die §§ 54a bis 54e samt Überschriften (Abschnitt IVa), § 59 Abs. 2 und 4, § 60 Abs. 4, § 64b (Anm.: richtig: samt Überschrift) und die §§ 169b und 169c (Unterabschnitt K) mit 1. Oktober 2013.
 § 116b tritt mit Ablauf des 30. September 2010 außer Kraft; § 59 Abs. 3 und § 115a treten mit 1. Oktober 2013 außer Kraft.
+(73) In der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten in Kraft:
+- 1. § 59b Abs. 1a und § 113h samt Überschrift mit 1. September 2012,
+- 2. § 22a Abs. 2 mit 1. Dezember 2012,
+- 3. § 22 Abs. 3 und 5 mit 1. Jänner 2012,
+- 4. § 10 Abs. 1 und 5, § 13c Abs. 9, § 22 Abs. 9 und 9a, § 22b Abs. 5 mit 1. Jänner 2013,
+- 5. § 60b samt Überschrift, § 63b samt Überschrift und § 116e samt Überschrift mit 1. September 2013,
+- 5a. § 169b Abs. 2 Z 1 mit 1. Oktober 2013,
+- 6. § 6 Abs. 3, § 7a samt Überschrift, § 12 Abs. 2 Z 6 und 7, § 36b, § 40 Abs. 4, § 91 Abs. 3a, § 175 Abs. 61a und Abs. 73 sowie die Überschriften zu Unterabschnitt B mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag.
+(74) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten mit 1. Jänner 2013 in Kraft und mit Ablauf des 31. Dezember 2014 außer Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
