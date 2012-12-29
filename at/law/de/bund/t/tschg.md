@@ -64,7 +64,7 @@ in der jeweils geltenden Fassung nicht berührt.
 - 14. Zucht: vom Menschen kontrollierte Fortpflanzung von Tieren durch gemeinsames Halten geschlechtsreifer Tiere verschiedenen Geschlechts, gezielte Anpaarung oder das Heranziehen eines bestimmten Tieres zum Decken oder durch Anwendung anderer Techniken der Reproduktionsmedizin.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40120763","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40144487","since":"2012-12-29","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 **Verbot der Tierquälerei**
 § 5. (1) Es ist verboten, einem Tier ungerechtfertigt Schmerzen, Leiden oder Schäden zuzufügen oder es in schwere Angst zu versetzen.
@@ -83,7 +83,7 @@ in der jeweils geltenden Fassung nicht berührt.
   - k) Fehlbildungen des Gebisses,
   - l) Missbildungen der Schädeldecke,
   - m) Körperformen bei denen mit großer Wahrscheinlichkeit angenommen werden muss, dass natürliche Geburten nicht möglich sind,
-oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, weitergibt oder ausstellt;
+oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, vermittelt, weitergibt oder ausstellt;
 - 2. die Aggressivität und Kampfbereitschaft von Tieren durch einseitige Zuchtauswahl oder durch andere Maßnahmen erhöht;
   - 3. a) Stachelhalsbänder, Korallenhalsbänder oder elektrisierende oder chemische Dressurgeräte verwendet oder
   - b) technische Geräte, Hilfsmittel oder Vorrichtungen verwendet, die darauf abzielen, das Verhalten eines Tieres durch Härte oder durch Strafreize zu beeinflussen;
@@ -107,7 +107,7 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, weitergibt oder ausstellt
 - 3. Maßnahmen, die zur fachgerechten Schädlingsbekämpfung oder zur Bekämpfung von Seuchen unerlässlich sind,
 - 4. Maßnahmen der Ausbildung von Diensthunden der Sicherheitsexekutive und des Bundesheeres, bei denen von besonders geschulten Personen unter Wahrung der Verhältnismäßigkeit Korallenhalsbänder angewendet werden. Unter einem Korallenhalsband ist ein Metallgliederhalsband mit Kehlkopfschutz mit schräg nach innen gerichteten abgerundeten metallenen Fortsätzen mit einem Drahtdurchmesser von mindestens 3,5 mm zu verstehen.
 (4) Das In-Verkehr-Bringen, der Erwerb und der Besitz von Gegenständen, die gemäß Abs. 2 Z 3 lit. a nicht verwendet werden dürfen, ist verboten. Ausgenommen sind der Erwerb und der Besitz von Korallenhalsbändern für die in Abs. 3 Z 4 genannten Zwecke.
-(5) Der Bundesminister für Gesundheit hat durch Verordnung das Nähere in Bezug auf Maßnahmen der Ausbildung von Diensthunden - hinsichtlich der Sicherheitsexekutive im Einvernehmen mit dem Bundesminister für Inneres und hinsichtlich des Bundesheeres im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport - festzulegen.
+(5) Der Bundesminister für Gesundheit hat durch Verordnung das Nähere in Bezug auf Maßnahmen der Ausbildung von Diensthunden hinsichtlich der Sicherheitsexekutive im Einvernehmen mit dem Bundesminister für Inneres und hinsichtlich des Bundesheeres im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport festzulegen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40055111","since":"2005-01-01"} -->
@@ -123,7 +123,7 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, weitergibt oder ausstellt
 - 4. in Fällen, in denen die rasche Tötung unbedingt erforderlich ist, um dem Tier nicht behebbare Qualen zu ersparen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40096410","since":"2008-02-01","amended_by":"BGBl. I Nr. 35/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40144488","since":"2012-12-29","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 **Verbot von Eingriffen an Tieren**
 § 7. (1) Eingriffe, die nicht therapeutischen oder diagnostischen Zielen oder der fachgerechten Kennzeichnung von Tieren in Übereinstimmung mit den anwendbaren Rechtsvorschriften dienen, sind verboten, insbesondere
@@ -138,7 +138,7 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, weitergibt oder ausstellt
 - 2. wenn der Eingriff für die vorgesehene Nutzung des Tieres, zu dessen Schutz oder zum Schutz anderer Tiere unerlässlich ist; diese Eingriffe sind in der Verordnung gemäß § 24 Abs. 1 Z 1 festzulegen.
 (3) Eingriffe, bei denen ein Tier erhebliche Schmerzen erleiden wird oder erleiden könnte, dürfen, soweit nicht durch Verordnung gemäß § 24 Abs. 1 Z 1 anderes bestimmt ist, nur von einem Tierarzt und nur nach wirksamer Betäubung und mit postoperativer Schmerzbehandlung durchgeführt werden. Eingriffe, bei denen keine Betäubung erforderlich ist, können auch von einer sonstigen sachkundigen Person vorgenommen werden. Art und Nachweis der Sachkunde sind in der Verordnung gemäß § 24 Abs. 1 Z 1 zu regeln.
 (4) Die Anwendung von Gummiringen, Ätzstiften und Ätzsalben ist verboten.
-(5) Das Ausstellen von Hunden, die nach dem 1. Jänner 2008 geboren und an deren Körperteilen Eingriffe vorgenommen wurden, die in Österreich verboten sind, ist verboten. Das wissentliche Verbringen von in Österreich geborenen Hunden ins Ausland zum Zwecke der Vornahme von Eingriffen, die in Österreich verboten sind, ist verboten.
+(5) Das Ausstellen, der Import, der Erwerb, die Vermittlung und die Weitergabe von Hunden, die nach dem 1. Jänner 2008 geboren und an deren Körperteilen Eingriffe vorgenommen wurden, die in Österreich verboten sind, ist verboten. Das wissentliche Verbringen von in Österreich geborenen Hunden ins Ausland zum Zwecke der Vornahme von Eingriffen, die in Österreich verboten sind, ist verboten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40055113","since":"2005-01-01"} -->
@@ -505,7 +505,7 @@ mitzuwirken.
 (3) Für abgenommene Tiere gilt § 30. Sind innerhalb von zwei Monaten nach Abnahme im Sinne des Abs. 2 die Voraussetzungen für eine ordnungsgemäße Haltung des Tieres aller Voraussicht nach geschaffen, so ist es zurückzustellen. Andernfalls ist das Tier als verfallen anzusehen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40096420","since":"2008-02-01","amended_by":"BGBl. I Nr. 35/2008"} -->
+<!-- {"label":"§ 38","id":"NOR40144491","since":"2012-12-29","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 **4. Hauptstück**
 **Straf- und Schlussbestimmungen**
@@ -522,6 +522,7 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 (5) Der Versuch ist strafbar.
 (6) Die Behörde hat bei Verwaltungsübertretungen gemäß Abs. 3, sofern sie nicht nach § 21 Abs. 1a des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, vorgeht, ohne weiteres Verfahren von der Verhängung einer Strafe abzusehen, wenn das Verschulden des Beschuldigten geringfügig ist und die Folgen der Übertretung für das Wohlbefinden der gehaltenen Tiere unbedeutend sind. Die Behörde hat den Beschuldigten unter Hinweis auf die Rechtswidrigkeit seines Verhaltens mit Bescheid zu ermahnen, sofern dies erforderlich ist, um den Beschuldigten von weiteren strafbaren Handlungen gleicher Art abzuhalten. Unter den in diesem Absatz angeführten Voraussetzungen können die Kontrollorgane gemäß § 35 von der Erstattung einer Anzeige, erforderlichenfalls nach Herstellung des rechtmäßigen Zustandes durch den Beanstandeten, absehen; sie haben den Täter in solchen Fällen in geeigneter Weise auf die Rechtswidrigkeit seines Verhaltens aufmerksam zu machen.
 (7) Eine Verwaltungsübertretung liegt nicht vor, wenn eine in Abs. 1 bis 3 bezeichnete Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+(8) Abweichend von § 31 Abs. 2 erster Satz Verwaltungsstrafgesetz 1991 – VStG beträgt die Verjährungsfrist bei Verwaltungsübertretungen nach diesem Bundesgesetz ein Jahr.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40120779","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
@@ -574,7 +575,7 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 (9) Der Bundesminister für Gesundheit erstellt einen mehrjährigen Arbeitsplan für sämtliche Belange des Tierschutzes und legt alle zwei Jahre dem Nationalrat einen Tierschutzbericht vor.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40120781","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
+<!-- {"label":"§ 42","id":"NOR40144492","since":"2012-12-29","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 **Tierschutzrat, Tierschutzbericht**
 § 42. (1) Beim Bundesministerium für Gesundheit wird ein Tierschutzrat (im Folgenden: Rat) eingerichtet.
@@ -588,7 +589,7 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 - 7. ein auf dem Gebiet des Tierschutzes wissenschaftlich tätiger Fachvertreter von den Universitäten, an denen das Fach Zoologie in Wissenschaft und Lehre vertreten ist,
 - 8. ein auf dem Gebiet des Tierschutzes wissenschaftlich tätiger Fachvertreter der Höheren Bundeslehr- und Forschungsanstalt Raumberg-Gumpenstein,
 - 9. ein Vertreter der Österreichischen Zoo-Organisation,
-- 10. ein Vertreter des Verbandes Österreichischer Tierschutzvereine,
+- 10. ein Vertreter des Verbandes Österreichischer Tierschutzorganisationen – pro-tier.at,
 - 11. ein Vertreter der Tierschutzorganisation, die Österreich in der Eurogroup for Animals vertritt,
 - 12. (Anm.: aufgehoben durch BGBl. I Nr. 80/2010)
 (3) Eine natürliche Person darf nur eine Mitgliedschaft ausüben. Für jedes Mitglied des Tierschutzrates ist ein Stellvertreter vorzusehen, der das Mitglied bei dessen Verhinderung zu vertreten hat. Die Vertreter gemäß Abs. 2 Z 1 bis 4 sowie deren Stellvertreter werden dem Bundesminister für Gesundheit namhaft gemacht. Die Nominierung der Vertreter gemäß Abs. 2 Z 5 bis 11 sowie deren Stellvertreter erfolgt in Form von Dreiervorschlägen durch die jeweils genannten Einrichtungen. Der Bundesminister für Gesundheit bestellt auf Grund der eingebrachten Dreiervorschläge die Vertreter gemäß Abs. 2 Z 5 bis 11 sowie deren Stellvertreter als Mitglieder für eine Amtsdauer von fünf Jahren. Der Bundesminister für Gesundheit kann die Mitglieder ihres Amtes entheben, wenn
@@ -639,7 +640,7 @@ Die Mitglieder werden dem Bundesminister für Gesundheit namhaft gemacht; für j
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40120782","since":"2010-08-19","amended_by":"BGBl. I Nr. 80/2010"} -->
+<!-- {"label":"§ 44","id":"NOR40144493","since":"2012-12-29","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -677,6 +678,8 @@ soweit diese Anlagen und Haltungseinrichtungen jedoch zum In-Kraft-Tretens-Zeitp
 (17) Bei bestehenden Tierrassen, bei denen Qualzuchtmerkmale auftreten, liegt ein Verstoß gegen § 5 Abs. 2 Z 1 dann nicht vor, wenn durch eine laufende Dokumentation nachgewiesen werden kann, dass durch züchterische Maßnahmen oder Maßnahmenprogramme die Einhaltung der Bestimmungen dieser Gesetzesstelle bis zum 1. Jänner 2018 gewährleistet werden kann. Die Dokumentation ist schriftlich zu führen und ist auf Verlangen der Behörde oder eines Organes, das mit der Vollziehung dieses Bundesgesetzes beauftragt ist, zur Kontrolle vorzulegen.
 (18) § 31 Abs. 4, in der Fassung von BGBl. I Nr. 35/2008, tritt mit Kundmachung der Verordnung des Bundesministers für Gesundheit zur Regelung näherer Bestimmungen sowie Ausnahmen von der Meldepflicht, spätestens jedoch am 31. Juli 2008 in Kraft.
 (19) Die §§ 5 Abs. 5, 23 Z 1, 24 Abs. 3, 24a Abs. 2 Z 1 lit. b, 24a Abs. 4, 28 Abs. 1, 39 Abs. 1, 4 und 5, 41a, 42, 42a, 46 Z 1, 2 und 7 sowie die Überschrift von § 31 in der Fassung des Bundesgesetzes, BGBl. I Nr. 80/2010, treten mit dem ersten Tag des auf die Kundmachung folgenden Monats in Kraft, gleichzeitig erlischt die nach den bisherigen Regelungen erfolgte Bestellung der Mitglieder des Tierschutzrates.
+(20) Die §§ 3 Abs. 3 Z 1, 10 sowie 25 Abs. 2 in der Fassung des Tierversuchsrechtsänderungsgesetzes, BGBl. I Nr. 114/2012 treten mit 1. Jänner 2013 in Kraft.
+(21) Die §§ 5 Abs. 2 Z 1 lit. m, § 7 Abs. 5 erster Satz, § 38 Abs. 8 und § 42 Abs. 2 Z10 in der Fassung BGBl. I Nr. 114/2012 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 ____________________________________________________________________
 1 LGBl. für Burgenland Nr. 33/1996, LGBl. für Kärnten Nr. 39/1994 idF Nr. 72/1995, LGBl. für Niederösterreich 0812, LGBl. für Oberösterreich Nr. 71/1995, LGBl. für Salzburg Nr. 119/1995, LGBl. für Steiermark Nr. 65/1995 idF Nr. 66/1995, LGBl. für Tirol Nr. 72/1995 idF Nr. 73/1995, LGBl. für Vorarlberg Nr. 34/1995 idF Nr. 68/1995, LGBl. für Wien Nr. 23/1994 idF Nr. 10/1995.
 
