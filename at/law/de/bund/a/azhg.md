@@ -232,17 +232,17 @@ der für sie jeweils nach Abs. 3 in Betracht kommenden Entlohnungsgruppe.
 § 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich des Bundesministers für Landesverteidigung betroffen ist, dem Heerespersonalamt. Die Entscheidung über Berufungen obliegt dem Bundesminister für Landesverteidigung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40115943","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40146765","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **2. TEIL**
-BESONDERE HILFELEISTUNGEN AN HINTERBLIEBENE
+**BESONDERE HILFELEISTUNGEN AN HINTERBLIEBENE**
 **1. Abschnitt**
 **Hilfeleistung**
 **Auslobung**
 § 16. (1) Der zuständige Bundesminister hat den Bund durch Auslobung (§ 860 ABGB) zu verpflichten, nach diesem Bundesgesetz Hinterbliebenen nach entsendeten Personen eine besondere Hilfeleistung zu erbringen. Diese Auslobung ist durch Kundmachung im Bundesgesetzblatt II zu verlautbaren.
 (2) Zuständiger Bundesminister nach Abs. 1 ist der zur Durchführung einer Entsendung nach § 3 KSE-BVG zuständige Bundesminister.
 (3) Entsendete Personen im Sinne des 2. Teiles dieses Bundesgesetzes sind Personen, die zur Teilnahme an Maßnahmen gemäß § 1 Z 1 lit. a bis d KSE-BVG in das Ausland entsendet sind.
-(4) Hinterbliebene im Sinne dieses Bundesgesetzes sind Ehegattinnen, Ehegatten, eingetragene Partnerinnen, eingetragene Partner und Kinder, für die die entsendete Person zu sorgen hatte, wenn ihnen durch deren Tod der Unterhalt entgangen ist.
+(4) Hinterbliebene im Sinne dieses Bundesgesetzes sind Ehegattinnen und Ehegatten, eingetragene Partnerinnen und Partner sowie Verwandte in auf- und absteigender Linie, für die die entsendete Person zu sorgen hatte, wenn ihnen durch den Tod der Unterhalt entgeht.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40031471","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -386,7 +386,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 § 31. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40134227","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 32","id":"NOR40146766","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Inkrafttreten**
 § 32. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
@@ -408,6 +408,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 - 1. § 9 Abs. 1 Z 1 mit 1. Dezember 2009 und
 - 2. § 1 Abs. 6 Z 1, § 12 Abs. 5 und § 28 Abs. 2 mit 1. Jänner 2010.
 (13) § 1 Abs. 1 Z 2, § 1 Abs. 6 Z 2, § 4 Z 3, § 7 samt Überschrift, § 8, § 9, § 10 Z 4 und 5, § 12 Abs. 5, § 16 Abs. 4, § 28 Abs. 1 Z 1, § 29 Abs. 5 und § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten mit XX.XX.XXXX in Kraft.
+(14) § 16 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag in Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40049144","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
