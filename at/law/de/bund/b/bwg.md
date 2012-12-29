@@ -3937,7 +3937,7 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40137588","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 107","id":"NOR40144485","since":"2012-12-29","amended_by":"BGBl. I Nr. 119/2012"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -4019,6 +4019,7 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 (73) § 1 Abs. 1 Z 13, § 2 Z 35, § 3 Abs. 4 und 8, § 22a Abs. 5 Z 5, § 23 Abs. 9 Z 3, § 25 Abs. 10 Z 9 lit. a, § 73 Abs. 1 Z 3 und § 93 Abs. 5 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2011 treten mit 1. September 2011 in Kraft.
 (74) Das Inhaltsverzeichnis hinsichtlich der §§ 8, 39c und 77b, § 2 Z 31, 61a und 65a, § 3 Abs. 3 Z 6, § 8 samt Überschrift, § 10 Abs. 8, § 15 Abs. 2 und 3, § 20 Abs. 3 (Anm.: richtig wäre: § 20b Abs. 3), § 22 Abs. 1, § 22d Abs. 6, § 22p Abs. 2, 5 Z 7 und 8, § 23 Abs. 13 Z 4c bis 4e, § 23 Abs. 14 Z 8, § 24 Abs. 3a, § 26 Abs. 9, § 27 Abs. 16a und 23, § 30 Abs. 9a, § 39c samt Überschrift, § 40 Abs. 4 und 8, § 40a Abs. 7, § 41 Abs. 3b und 9, § 69 Abs. 5 und 6, § 73 Abs. 1 Z 9 und 3, § 74 Abs. 2 und 7, § 77 Abs. 2, 5, 7 und 8, § 77a Abs. 1 bis 3, § 77b Abs. 1, 3 Z 4 und 5 sowie Abs. 4 bis 6 samt Überschrift, § 77c Abs. 4 und 9, § 105 Abs. 5 und 7 und Z 13 der Anlage zu § 39b in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2011 treten mit 31. Dezember 2011 in Kraft.
 (75) § 98 Abs. 1 bis 5 und § 99 Abs. 1 und 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Mai 2012 in Kraft.
+(76) § 21 Abs. 1 Z 8 und Z 9, § 21 Abs. 7, § 77 Abs. 4 Z 1, § 105 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2012 treten mit 1. Januar 2013 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
