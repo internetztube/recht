@@ -1070,20 +1070,21 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 (8) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung des Karenzurlaubes verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 75c
-<!-- {"label":"§ 75c","id":"NOR40115686","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 75c","id":"NOR40145658","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Pflegefreistellung**
 § 75c. (1) Der Richter hat - unbeschadet des § 74 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
-- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt oder
-- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
+- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der der Richter in Lebensgemeinschaft oder eingetragener Partnerschaft lebt oder
+- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Richter in Lebensgemeinschaft oder eingetragener Partnerschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt oder
+- 3. wegen der Begleitung seines erkrankten Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der er in Lebensgemeinschaft oder eingetragener Partnerschaft lebt, bei einem stationären Aufenthalt in einer Heil- und Pflegeanstalt, sofern das Kind das zehnte Lebensjahr noch nicht vollendet hat.
 (2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
 (3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr eine Woche nicht übersteigen.
 (4) Darüber hinaus besteht - unbeschadet des § 74 - Anspruch auf Pflegefreistellung bis zum Höchstausmaß von einer weiteren Woche im Kalenderjahr, wenn der Richter
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
-- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
+- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Richter in Lebensgemeinschaft oder eingetragener Partnerschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
 (5) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige kalendermäßige Festlegung nach § 71 Abs. 3 angetreten werden.
 (6) Die Dauer einer Urlaubsunterbrechung gemäß § 72b Abs. 5 ist auf das Ausmaß nach den Abs. 3 und 4 anzurechnen.
-(7) Die Richterin oder der Richter hat für Kinder ihrer eingetragenen Partnerin oder seines eingetragenen Partners nach Maßgabe der Abs. 1 bis 6 insoweit Anspruch auf Pflegefreistellung, als kein Elternteil für die Pflege oder Betreuung zur Verfügung steht.
+(7) Im Fall der notwendigen Pflege ihres oder seines erkrankten Kindes (Wahl- oder Pflegekindes) hat auch jene Richterin oder jener Richter Anspruch auf Pflegefreistellung nach Abs. 1 Z 1, Abs. 4 und 5, die oder der nicht mit ihrem oder seinem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt lebt.
 
 ## § 75d
 <!-- {"label":"§ 75d","id":"NOR40031350","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -1484,14 +1485,14 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 5. der Oberste Gerichtshof für die Richterinnen und Richter des Obersten Gerichtshofes und für die Präsidentinnen oder Präsidenten und Vizepräsidentinnen oder Vizepräsidenten der Oberlandesgerichte sowie für die Mitglieder der Generalprokuratur und die Leiterinnen und Leiter sowie die Ersten Stellvertreterinnen und Stellvertreter der Leiterinnen und Leiter der Oberstaatsanwaltschaften.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40134094","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 112","id":"NOR40145677","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Besetzung des Disziplinargerichtes**
 § 112. (1) Das Disziplinargericht hat in einem Senat von drei Richterinnen oder Richtern, von denen eine oder einer den Vorsitz führt, zu verhandeln und zu entscheiden.
 (2) Der Untersuchungskommissär kann in derselben Sache nicht Mitglied des Disziplinarsenates sein.
 (3) Der Personalsenat des Oberlandesgerichtes (Obersten Gerichtshofes) hat mit Wirkung vom 1. Jänner auf die Dauer von fünf Jahren einen Disziplinarsenat aus dem Personalstand dieses Gerichtshofes zusammenzusetzen und erforderlichenfalls im Laufe des Jahres für die Restlaufzeit des Senats zu ergänzen. Zugleich sind die oder der Vorsitzende, ihre oder seine Stellvertreter und die Ersatzmitglieder zu bestimmen. Die Zahl der Ersatzmitglieder hat mindestens zwei zu betragen. Sie haben im Falle der Verhinderung von Mitgliedern in den Disziplinarsenat einzutreten.
 (4) Die Zusammensetzung der Disziplinarsenate ist dem Bundesministerium für Justiz, vom Präsidenten des Oberlandesgerichtes auch dem Obersten Gerichtshof anzuzeigen.
-(5) Abweichend von Abs. 1 hat das Disziplinargericht beim Obersten Gerichtshof in einem Senat von fünf Richterinnen oder Richter, von denen eine oder einer den Vorsitz führt, zu verhandeln und zu entscheiden.
+(5) Abweichend von Abs. 1 hat das Disziplinargericht beim Obersten Gerichtshof in einem Senat von fünf Richterinnen oder Richtern, von denen eine oder einer den Vorsitz führt, zu verhandeln und zu entscheiden.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40134095","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -1646,10 +1647,10 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (4) Im Fall des Ausschlusses der Öffentlichkeit gemäß Abs. 1 sind Mitteilungen an diese über den Inhalt der mündlichen Verhandlung untersagt.
 
 ## § 133a
-<!-- {"label":"§ 133a","id":"NOR40134128","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 133a","id":"NOR40145678","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Veröffentlichung von Entscheidungen**
-§ 133a. Rechtskräftige verfahrensbeendende Sachentscheidungen der Disziplinargerichte sind in anonymisierter Form im Rechtsinformationssystem des Bundes (RIS) zu veröffentlichen. Die Bestimmungen über die Entscheidungsdokumentation Justiz (§ 15 des Bundesgesetzes vom 19. Juni 1968 über den Obersten Gerichtshof, BGBl. Nr. 328/1968) sind sinngemäß anzuwenden.
+§ 133a. Rechtskräftige verfahrensbeendende Sachentscheidungen der Disziplinargerichte sind von der oder dem jeweiligen Vorsitzenden unverzüglich in anonymisierter Form im Rechtsinformationssystem des Bundes (RIS) zu veröffentlichen. Die Bestimmungen über die Entscheidungsdokumentation Justiz (§ 15 des Bundesgesetzes vom 19. Juni 1968 über den Obersten Gerichtshof, BGBl. Nr. 328/1968) sind sinngemäß anzuwenden.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR40048439","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2639,7 +2640,7 @@ Es beträgt:
 (4) Die Richterin oder der Richter hat ihrer oder seiner Dienststelle ihren oder seinen jeweiligen Wohnsitz bekannt zu geben. Falls sich die Richterin oder der Richter länger als drei Tage außerhalb ihres oder seines Wohnsitzes aufhält, hat sie oder er ihrer oder seiner Dienststelle nach Möglichkeit die Anschrift bekannt zu geben, unter der ihr oder ihm eine amtliche Verständigung zukommen kann.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40137684","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 212","id":"NOR40145687","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **6. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2778,6 +2779,11 @@ anzuwenden und
 (59) In der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten in Kraft:
 - 1. § 166d Abs. 7 mit 1. Juli 2012,
 - 2. § 87a Abs. 1 und § 166j samt Überschrift mit 1. Jänner 2013.
+(60) In der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten in Kraft:
+- 1. § 72 samt Überschrift, § 72b, § 75a, § 75e Abs. 1, § 75f Abs. 1 und 2, § 76a Abs. 1, § 76b Abs. 1, § 76d Abs. 1 und 2, § 83 samt Überschrift, § 87 samt Überschrift, § 87a, § 88 samt Überschrift, § 89a, § 92, § 94, § 99 samt Überschrift, § 100 Abs. 1 Z 3a, § 112 Abs. 1, § 150, § 166b Abs. 4, sowie der Entfall des § 66 Abs. 8 Z 1, des § 89 samt Überschrift, des § 91 Abs. 2 und des § 105 samt Überschrift mit 1. Jänner 2013,
+- 2. § 30 Abs. 3 und § 178 Abs. 3 mit 1. April 2013,
+- 3. § 84, § 85 Abs. 3, § 86 Abs. 1, § 100 Abs. 1 Z 5, die Überschrift des 5. Teils, § 207 Abs. 1, § 208, § 209, § 210 Abs. 1 bis 4, § 211 und § 212a samt Überschrift und § 213 Abs. 2, sowie der Entfall des Art. III Abs. 3 mit 1. Jänner 2014,
+- 4. § 112 Abs. 5 und § 133a mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR40134126","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
