@@ -540,16 +540,16 @@ tritt.
 § 23. Auf die Vertragsbediensteten sind die §§ 60 und 80 BDG 1979 und die §§ 24 bis 24c des Gehaltsgesetzes 1956 samt den dazu ergangenen Übergangsbestimmungen mit der Maßgabe anzuwenden, daß dem Ausscheiden des Beamten aus dem Dienststand ohne gleichzeitige Auflösung des Dienstverhältnisses (§ 80 Abs. 5 Z 1 BDG 1979) das Enden des Dienstverhältnisses des Vertragsbediensteten gleichzuhalten ist, wenn aus diesem Anlaß eine Pensionsleistung nach dem ASVG gebührt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40134010","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 24","id":"NOR40145409","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Ansprüche bei Dienstverhinderung**
-§ 24. (1) Ist der Vertragsbedienstete nach Antritt des Dienstes durch Unfall oder frühestens 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt bis zur Dauer von 42 Kalendertagen, wenn aber das Dienstverhältnis fünf Jahre gedauert hat, bis zur Dauer von 91 Kalendertagen, und wenn es 10 Jahre gedauert hat, bis zur Dauer von 182 Kalendertagen.
+§ 24. (1) Ist der Vertragsbedienstete nach Antritt des Dienstes durch Unfall oder Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt bis zur Dauer von 42 Kalendertagen, wenn aber das Dienstverhältnis fünf Jahre gedauert hat, bis zur Dauer von 91 Kalendertagen, und wenn es 10 Jahre gedauert hat, bis zur Dauer von 182 Kalendertagen.
 (2) Wenn die Dienstverhinderung die Folge einer Gesundheitsschädigung ist, für die der Vertragsbedienstete eine Rente nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, oder dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, bezieht, verlängern sich die Zeiträume, während derer der Anspruch auf das Monatsentgelt fortbesteht, wenn die Minderung der Erwerbsfähigkeit mindestens 50 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zu zwei Dritteln auf die im Abs. 1 angeführten Zeiträume angerechnet wird, wenn jedoch die Minderung der Erwerbsfähigkeit mindestens 70 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zur Hälfte auf die im Abs. 1 angeführten Zeiträume angerechnet wird.
 (3) Dauert die Dienstverhinderung über die in den Abs. 1 und 2 bestimmten Zeiträume hinaus an, so gebührt den Vertragsbediensteten für die gleichen Zeiträume die Hälfte des Monatsentgeltes.
 (4) Die in den Abs. 1 bis 3 vorgesehenen Ansprüche enden, wenn nicht nach Abs. 6 etwas anderes bestimmt wird, jedenfalls mit dem Ende des Dienstverhältnisses.
 (5) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalles ein, so gilt sie als Fortsetzung der früheren Dienstverhinderung.
 (6) Bei einer Dienstverhinderung infolge eines Dienstunfalls, die der Vertragsbedienstete nicht selbst vorsätzlich oder grob fahrlässig herbeigeführt hat, können die Leistungen des Dienstgebers gemäß Abs. 1 und 3 über die in den Abs. 1 bis 3 angegebenen Zeiträume, selbst über das Ende des Dienstverhältnisses hinaus, ganz oder zum Teil gewährt werden.
-(7) Wird der Vertragsbedienstete nach wenigstens einmonatiger Dienstleistung durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert, so gebühren ihm das Monatsentgelt für die ersten 15 Kalendertage in voller Höhe, für weitere 15 Kalendertage in halber Höhe.
+(7) Wird der Vertragsbedienstete nach Antritt des Dienstes durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert, so gebühren ihm das Monatsentgelt für die ersten 15 Kalendertage in voller Höhe, für weitere 15 Kalendertage in halber Höhe.
 (8) Weiblichen Vertragsbediensteten gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs. 1.
 (9) Haben Dienstverhinderungen wegen Unfall oder Krankheit oder aus den Gründen des Abs. 7 ein Jahr gedauert, so endet das Dienstverhältnis mit Ablauf dieser Frist, es sei denn, daß vorher seine Fortsetzung vereinbart wurde. Bei der Berechnung der einjährigen Frist gilt eine Dienstverhinderung, die innerhalb von sechs Monaten nach Wiederantritt des Dienstes eintritt, als Fortsetzung der früheren Dienstverhinderung. Der Dienstgeber hat den Vertragsbediensteten spätestens drei Monate vor Ablauf der Frist nachweislich vom bevorstehenden Ende des Dienstverhältnisses gemäß Satz 1 zu verständigen. Erfolgt die nachweisliche Verständigung später, so endet das Dienstverhältnis drei Monate nach dieser Verständigung, sofern der Vertragsbedienstete bis dahin den Dienst nicht wieder angetreten hat und vor Ablauf dieser Frist auch keine Verlängerung des Dienstverhältnisses vereinbart worden ist. Die Verständigung gilt auch dann als nachweislich erfolgt, wenn sie auf eine Weise zugestellt oder hinterlegt wurde, die den Vorschriften des Zustellgesetzes, BGBl. Nr. 200/1982, über die Zustellung zu eigenen Handen oder über eine nachfolgende Hinterlegung entspricht. Abgabestelle ist jedenfalls auch eine vom Vertragsbediensteten dem Dienstgeber bekanntgegebene Wohnadresse.
 (10) Dienstzeiten in Dienstverhältnissen zu einer Gebietskörperschaft sind, wenn zwischen Beendigung eines solchen Dienstverhältnisses und der Aufnahme jeweils nicht mehr als sechs Wochen verstrichen sind und das jeweilige Dienstverhältnis durch Kündigung seitens des Dienstgebers oder durch Zeitablauf aufgelöst wurde, der Dauer des Dienstverhältnisses im Sinne der Abs. 1 und 7 zuzurechnen.
@@ -590,7 +590,7 @@ Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht wer
 worden ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40125756","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40145410","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -627,13 +627,13 @@ zurückgelegt worden ist;
 ferner die nach der Erlangung des Reife- und Diplomprüfungszeugnisses bzw. Reifeprüfungszeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendete Zeit, soweit sie ein Jahr nicht übersteigt;
 - 6. bei Vertragsbediensteten, die in die Entlohnungsgruppen b, l 2, k 1, k 2, v1 oder v2 oder in eine der im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums
   - a) an einer höheren Schule oder
-  - b) - solange der Vertragsbedienstete damals noch keine Reife- und Diplomprüfung bzw. Reifeprüfung erfolgreich abgelegt hat - an einer Akademie für Sozialarbeit
-bis zu dem Zeitpunkt, an dem der Vertragsbedienstete den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
+  - b) - solange der Vertragsbedienstete damals noch keine Reife- und Diplomprüfung bzw. Reifeprüfung erfolgreich abgelegt hat an einer Akademie für Sozialarbeit
+bis zu dem Zeitpunkt, an dem der Vertragsbedienstete den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
 - 7. die Zeit
   - a) eines abgeschlossenen Studiums an einer Akademie oder an einer den Akademien verwandten Lehranstalt, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Entlohnungsgruppe l 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
   - b) eines abgeschlossenen Studiums an einer Universität oder Hochschule bis zum Ausmaß der in lit. a vorgesehenen Zeit, wenn der Vertragsbedienstete der Entlohnungsgruppe l 2a 2 oder l 2a 1 angehört und das Hochschulstudium gemäß Anlage 1 zum BDG 1979 für entsprechend eingestufte Beamte als alternatives Ernennungserfordernis zum Studium an einer Akademie vorgesehen ist,
   - c) eines abgeschlossenen Studiums an einer Pädagogischen Hochschule oder Hochschule für Agrar- und Umweltpädagogik Wien, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Entlohnungsgruppe l 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
-  - d) die Zeit eines abgeschlossenen Studiums, das für die Vertragsbedienstete oder den Vertragsbediensteten für eine Verwendung in den Entlohnungsgruppen l 2a 2 oder l 2a 1 gemäß Anlage 1 Z 24.3 oder Z 25.1 Abs. 4 lit. a bis c BDG 1979 vorgeschrieben war, bis zum Ausmaß der in lit. a vorgesehenen Zeit.
+  - d) eines abgeschlossenen Studiums, das für die Vertragsbedienstete oder den Vertragsbediensteten für eine Verwendung in der Entlohnungsgruppe l 2a 2 gemäß Anlage 1 Z 24.1, Z 24.3 oder Z 24.5 oder in der Entlohnungsgruppe l 2a 1 gemäß Anlage 1 Z 25.1 Abs. 4 lit. a bis c BDG 1979 vorgeschrieben war, bis zum Ausmaß der in lit. a vorgesehenen Zeit.
 - 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie oder einer Fachhochschule (Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993), das für den Vertragsbediensteten in der Entlohnungsgruppe v1 oder in einer der im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppen Aufnahmeerfordernis gewesen ist;
 - 9. (Anm.: aufgehoben durch BGBl. I Nr. 153/2009)
 (2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfasst
@@ -674,7 +674,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 - 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppe begonnen hat, vor der Erfüllung des für entsprechend eingestufte Beamte vorgeschriebenen Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das bei entsprechend eingestuften Beamten das erstgenannte Ernennungserfordernis ersetzt oder an seine Stelle tritt;
 - 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Entlohnungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
 (7) Die gemäß Abs. 1 Z 2 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 und 3a berücksichtigten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Entlohnungsgruppe in die höhere Entlohnungsgruppe für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
-(8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist - abgesehen von den Fällen des § 6 Abs. 6 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947 - unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
+(8) Die mehrfache Berücksichtigung ein und desselben Zeitraumes ist abgesehen von den Fällen des § 6 Abs. 6 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947 unzulässig. Nicht voranzusetzen sind ferner die in Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in einen gemäß Abs. 2 Z 7 oder 8 zu berücksichtigenden Zeitraum fallen.
 (9) Der Vorrückungsstichtag ist im Dienstvertrag oder in einem Nachtrag zum Dienstvertrag anzuführen und soll möglichst gleichzeitig mit der Aufnahme des Vertragsbediensteten festgestellt werden.
 (10) Wird ein Vertragsbediensteter in eine der im Abs. 2 Z 6 angeführten Entlohnungsgruppen überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 5 bis 9 eine Verbesserung für seine neue Entlohnungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 7 und 8 anzuwenden.
 (11) Vollendet ein Vertragsbediensteter der Entlohnungsgruppe v1 oder einer im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppe
@@ -764,7 +764,7 @@ erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungssti
 (2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40185705","since":"2012-01-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 28b","id":"NOR40185706","since":"2012-12-29","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ansprüche bei Beendigung des Dienstverhältnisses**
 § 28b. (1) Dem Vertragsbediensteten gebührt für das Kalenderjahr, in dem das Dienstverhältnis endet, zum Zeitpunkt der Beendigung des Dienstverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Kalenderjahr im Verhältnis zum gesamten Kalenderjahr entsprechenden Erholungsurlaub. Bereits verbrauchter Erholungsurlaub dieses Kalenderjahres ist auf das aliquote Urlaubsausmaß anzurechnen.
@@ -889,25 +889,26 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 - 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 29f
-<!-- {"label":"§ 29f","id":"NOR40115517","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 29f","id":"NOR40145417","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Pflegefreistellung**
 § 29f. (1) Der Vertragsbedienstete hat - unbeschadet des § 29a - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
-- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt oder
-- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
+- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft oder eingetragener Partnerschaft lebt oder
+- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft oder eingetragener Partnerschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt oder
+- 3. wegen der Begleitung seines erkrankten Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der er in Lebensgemeinschaft oder eingetragener Partnerschaft lebt, bei einem stationären Aufenthalt in einer Heil- und Pflegeanstalt, sofern das Kind das zehnte Lebensjahr noch nicht vollendet hat.
 (2) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Vertragsbediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
 (3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der regelmäßigen Wochendienstzeit des Vertragsbediensteten nach § 48 Abs. 2 oder 6 BDG 1979 nicht übersteigen. Sie vermindert sich entsprechend, wenn der Bedienstete teilbeschäftigt ist.
 (4) Darüber hinaus besteht - unbeschadet des § 29a - Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn der Vertragsbedienstete
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
-- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
+- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft oder eingetragener Partnerschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
 (5) Die Pflegefreistellung kann tageweise oder stundenweise in Anspruch genommen werden. Verrichtet der Vertragsbedienstete jedoch Schicht- oder Wechseldienst oder unregelmäßigen Dienst, ist die Pflegefreistellung in vollen Stunden zu verbrauchen.
 (6) Ändert sich das Beschäftigungsausmaß des Vertragsbediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 (8) Die Dauer einer Urlaubsunterbrechung gemäß § 27g Abs. 6 ist auf das Ausmaß nach den Abs. 3 und 4 anzurechnen.
-(9) Die oder der Vertragsbedienstete hat für Kinder ihrer eingetragenen Partnerin oder seines eingetragenen Partners nach Maßgabe der Abs. 1 bis 8 insoweit Anspruch auf Pflegefreistellung, als kein Elternteil für die Pflege oder Betreuung zur Verfügung steht.
+(9) Im Fall der notwendigen Pflege ihres oder seines erkrankten Kindes (Wahl- oder Pflegekindes) hat auch jene Vertragsbedienstete oder jener Vertragsbediensteter Anspruch auf Pflegefreistellung nach Abs. 1 Z 1, Abs. 4 und 7, die oder der nicht mit ihrem oder seinem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt lebt.
 
 ## § 29g
-<!-- {"label":"§ 29g","id":"NOR40134017","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 29g","id":"NOR40145418","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Dienstfreistellung für Gemeindemandatare**
 § 29g. (1) Dem vollbeschäftigten Vertragsbediensteten, der
@@ -929,7 +930,7 @@ nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zuläs
 - 2. einen Zuschlag im Ausmaß von 50% der der Zeit der Dienstfreistellung entsprechenden
   - a) Bezüge nach § 8a und
   - b) sonstigen Entlohnungsbestandteile, die bei einem Beamten pensionsbeitragspflichtig wären.
-(7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung sind § 12e und § 12f Abs. 4 GehG anzuwenden.
+(7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung sind § 12e Abs. 1, 3 und 4 GehG anzuwenden.
 (8) Die Abs. 1 bis 7 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 29h
@@ -1552,11 +1553,11 @@ des Gehaltsgesetzes 1956.
 (3) Einem Vertragslehrer des Entlohnungsschemas II L gebührt für jede gemäß § 61 Abs. 1 des Gehaltsgesetzes 1956 zu bezahlende Stunde einer solchen Vertretung 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung der Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40134013","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 46","id":"NOR40145425","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Ansprüche bei Dienstverhinderung**
 § 46. (1) Für die Vertragslehrer des Entlohnungsschemas II L treten folgende Bestimmungen an die Stelle des § 24.
-(2) Ist der Vertragslehrer nach Antritt des Dienstes durch Unfall oder 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt bis zur Dauer von 42 Kalendertagen. In besonderen Ausnahmefällen kann dem Vertragslehrer über den angegebenen Zeitraum hinaus bis zur Dauer von weiteren 42 Kalendertagen das Monatsentgelt in voller Höhe zuerkannt werden, wenn seine weitere Verwendung infolge seiner besonderen Eignung für die ihm übertragenen Pflichten oder mangels eines anderen Bewerbers unbedingt nötig ist.
+(2) Ist der Vertragslehrer nach Antritt des Dienstes durch Unfall oder Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt bis zur Dauer von 42 Kalendertagen. In besonderen Ausnahmefällen kann dem Vertragslehrer über den angegebenen Zeitraum hinaus bis zur Dauer von weiteren 42 Kalendertagen das Monatsentgelt in voller Höhe zuerkannt werden, wenn seine weitere Verwendung infolge seiner besonderen Eignung für die ihm übertragenen Pflichten oder mangels eines anderen Bewerbers unbedingt nötig ist.
 (3) Dauert die Dienstverhinderung über den im Abs. 2 bestimmten Zeitraum hinaus an, so gebührt dem Vertragslehrer für den gleichen Zeitraum 50 vH des Monatsentgeltes. Der zweite Satz des Abs. 2 findet mit der Abweichung Anwendung, daß an Stelle des vollen Monatsentgeltes 50 vH des Monatsentgeltes gewährt werden können.
 (4) Die Leistungen des Dienstgebers nach den Abs. 2 und 3 sind in jedem Falle mit dem Ende des Dienstverhältnisses einzustellen.
 (5) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalles ein, so gilt sie als Fortsetzung der früheren Dienstverhinderung.
@@ -2712,7 +2713,7 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 (5) Für die Leistungsprämie sind alljährlich 0,25% der Entgeltsumme (Monatsentgelte, Zulagen und Sonderzahlungen) der Vertragsbediensteten der Entlohnungsschemata v und h bereitzustellen. Diese finanziellen Mittel sind auf die einzelnen Dienststellen oder Teile von Dienststellen entsprechend ihren Personalständen an Vertragsbediensteten der Entlohnungsschemata v und h aufzuteilen und den Fachvorgesetzten anteilig zur Vergabe von Leistungsprämien zur Verfügung zu stellen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40134045","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 77","id":"NOR40145431","since":"2012-12-29"} -->
 
 **Überstellung**
 § 77. (1) Bei einer Überstellung aus einer Entlohnungsgruppe der Entlohnungsschemata v oder h in eine andere Entlohnungsgruppe dieser Entlohnungsschemata ändern sich die Entlohnungsstufe und der nächste Vorrückungstermin nicht.
@@ -3271,7 +3272,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40139748","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 100","id":"NOR40145434","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -3500,6 +3501,15 @@ wenn die Auflösung des Dienstverhältnisses spätestens bis zum 31. Mai 2012 wi
 - 4. § 48c zweiter Satz mit 1. September 2015.
 § 48n Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012 tritt mit Ablauf des 31. August 2017 außer Kraft. § 48n Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012 tritt mit Ablauf des 31. August 2015 außer Kraft.
 (63) Festlegungen der dienstlichen Aufgaben der Vertragshochschullehrperson gemäß § 48h in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012, dürfen bereits ab Kundmachung des genannten Bundesgesetzes vorgenommen werden; sie werden mit 1. September 2013 wirksam.
+(64) In der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten in Kraft:
+- 1. § 44b Abs. 1a mit 1. September 2012,
+- 2. § 78a Abs. 2 mit 1. Dezember 2012,
+- 3. § 3 Abs. 4 bis 6, § 27a samt Überschrift, § 27c samt Überschrift, § 29 Abs. 2 Z 1, § 29 Abs. 7, § 29o Abs. 1 und 2, § 34 Abs. 3, § 78a Abs. 8 und 9 sowie der Entfall des § 29c Abs. 5 mit 1. Jänner 2013,
+- 4. § 41 Abs. 2, § 41 Abs. 4 und § 44e mit 1. September 2013,
+- 5. § 48e Abs. 4 und § 48n Abs. 1 sowie die Bezeichnung des Abschnitts IIb mit 1. Oktober 2013,
+- 6. § 2e Abs. 1 bis 1b, § 29b Abs. 2 und 5, § 30 Abs. 1, § 52 Abs. 5, § 52a Abs. 4 und 7 sowie § 84 Abs. 2 mit 1. Jänner 2014,
+- 7. § 18b samt Überschrift, § 24 Abs. 1 und 7, § 26 Abs. 2 Z 6 und 7, § 28b Abs. 5, § 29g Abs. 7, § 46 Abs. 2 sowie § 77 Abs. 4 mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag.
+(65) § 73 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 tritt mit 1. Jänner 2013 in Kraft und mit Ablauf des 31. Dezember 2014 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
