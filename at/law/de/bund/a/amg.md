@@ -2484,7 +2484,7 @@ abgegeben werden und
 (12) Das Bundesamt für Sicherheit im Gesundheitswesen hat die Kommission bis 22. Juli 2013 über die Einzelheiten des Systems nach § 75 Abs. 3 zu unterrichten.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40107478","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 95","id":"NOR40145546","since":"2012-12-29","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 § 95. (1) Dieses Bundesgesetz tritt ein Jahr nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1 Abs. 3 Z 7 bis 10, § 1 Abs. 11 bis 14, § 2 Abs. 2, § 2 Abs. 6 Z 1, § 2 Abs. 7, § 2 Abs. 8 bis 11, § 2 Abs. 20, § 4 Abs. 2 Z 1, § 5, der Einleitungssatz des § 7 Abs. 1, § 7 Abs. 1 Z 5, § 7 Abs. 2 Z 15, § 7 Abs. 3 bis 5, § 8 Abs. 1, § 8 Abs. 2 Z 8, § 8 Abs. 3 Z 8 und 9, § 9a, § 10, § 11 Abs. 1 und 2, § 11 Abs. 2a Z 1, § 11 Abs. 3 Z 1, § 11 Abs. 4, § 11 Abs. 8, § 11 Abs. 9 Z 1, § 11c, § 12 Abs. 1 Z 3, § 14 Z 1, § 15 Abs. 1 Z 2 und 3, § 15 Abs. 1 Z 6 bis 19, § 15 Abs. 3, § 15a Abs. 1, § 15a Abs. 3, § 15a Abs. 4, der Einleitungssatz des § 16a Abs. 1, der Einleitungssatz des § 17 Abs. 1, § 17a Abs. 3, § 18, § 19, § 19a, §§ 21 bis 21b, § 22 Abs. 1 Z 6, § 22 Abs. 1 Z 11, § 22 Abs. 1 Z 13, § 23, § 24 Abs. 8, § 25 Abs. 1, § 26, § 26a, § 32 Abs. 1 Z 11, § 40 Abs. 2 Z 1 und 2, § 47 Abs. 8, § 48, § 49 Abs. 2 Z 1, § 49 Abs. 3 Z 5a, § 49 Abs. 11, § 56, § 57 Abs. 1 Z 2 und 3, § 57 Abs. 8, § 57 Abs. 10, § 59 Abs. 3 und 4, § 59 Abs. 8, § 60 Abs. 2 Z 3, § 60 Abs. 2 Z 7, § 61 Abs. 1 Z 2 bis 4, § 61 Abs. 3, § 62 Abs. 3 Z 1a, § 72 Abs. 4 Z 2 lit. e, § 79, § 83 Z 1 bis 3, § 83 Z 10, § 84 Z 3, § 84 Z 5a und 5b, § 84 Z 6a, § 84 Z 7 und 7a, § 89 Abs. 4 und 5, § 92, § 94a Abs. 3 und 4 und § 94b in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 treten mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 379/1996 folgenden Monatsersten in Kraft.
@@ -2508,6 +2508,7 @@ abgegeben werden und
 (9) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (10) Anträge nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag eingebracht werden.
 (11) § 5a, § 68a, § 76a Abs. 1 und 7, § 76b Abs. 1, § 84a, § 84b, § 87 in der Fassung BGBl. I Nr. 115/2008, treten mit 1. August 2008 in Kraft; wird dieses Bundesgesetz nach dem 31. Juli 2008 kundgemacht, mit Ablauf des Tages der Kundmachung.
+(12) Die §§ 48 Abs. 2 und 86 Abs. 4 Z 9 in der Fassung des Tierversuchsrechtsänderungsgesetzes, BGBl. I Nr. 114/2012, treten mit 1. Jänner 2013 in Kraft.
 
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR40027594","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
