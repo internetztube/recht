@@ -13,13 +13,13 @@ language_status: "official"
 # Ausfuhrfinanzierungsförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40089510","since":"2007-08-01","amended_by":"BGBl. I Nr. 59/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40145439","since":"2012-12-29","amended_by":"BGBl. I Nr. 122/2012"} -->
 
-§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2013 namens des Bundes Haftungen in Form von Garantien für Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, die von dem Bevollmächtigten des Bundes gemäß § 5 Abs. 1 Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, durchgeführt werden, wenn der Erlös der Kreditoperationen
-- (a) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, für die der Bund die Haftung nach dem Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215, oder dem Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200, in der jeweils geltenden Fassung, übernommen hat, oder
-- (b) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung, entsprechen und für die ein von dem Bevollmächtigten des Bundes überprüfter Kreditversicherer die Haftung übernommen hat, oder
-- (c) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung, entsprechen und für die eine Haftung der Austria Wirtschaftsservice G.m.b.H. übernommen wurde, oder
-- (d) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung, entsprechen und für die eine internationale Organisation, deren Bonität außer Zweifel steht, eine Haftung übernommen hat, oder
+§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2018 namens des Bundes Haftungen in Form von Garantien für Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, die von dem Bevollmächtigten des Bundes gemäß § 5 Abs. 1 Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, durchgeführt werden, wenn der Erlös der Kreditoperationen
+- (a) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, für die der Bund die Haftung nach dem Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, oder dem Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200, in der jeweils geltenden Fassung, übernommen hat, oder
+- (b) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, entsprechen und für die ein von dem Bevollmächtigten des Bundes überprüfter Kreditversicherer die Haftung übernommen hat, oder
+- (c) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, entsprechen und für die eine Haftung der Austria Wirtschaftsservice G.m.b.H. übernommen wurde, oder
+- (d) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, entsprechen und für die eine internationale Organisation, deren Bonität außer Zweifel steht, eine Haftung übernommen hat, oder
 - (e) zur Zwischenveranlagung im Rahmen des Exportfinanzierungsverfahrens durch den vom Bund Bevollmächtigten, oder
 - (f) zur Bezahlung von Verpflichtungen des vom Bund Bevollmächtigten, für die Garantien nach diesem Bundesgesetz übernommen worden sind,
 dient.
@@ -28,7 +28,7 @@ dient.
 - (b) zu Gunsten des vom Bund Bevollmächtigten für den Bestand eines bestimmten Austauschverhältnisses zwischen Euro und einer anderen Währung (Kursrisiko) bei der Erfüllung von Verpflichtungen aus Kreditoperationen gemäß Abs. 1 für den jeweiligen Zeitraum, für den der Erlös der Kreditoperation zur Finanzierung gemäß Abs. 1 in Euro verwendet wird; die Garantien gemäß dieses Absatzes können für die gesamte Dauer der Kreditoperation oder jeweils für Teilabschnitte der Laufzeit der Kreditoperation übernommen werden.
 (3) Garantien gemäß Abs. 2 dürfen im Falle eines Wechsels des Bevollmächtigen auch für den bisherigen Bevollmächtigten übernommen werden, soweit dies erforderlich ist, um aus dem Erlös von neu vorzunehmenden Kreditoperationen im Zeitpunkt des Wechsels des Bevollmächtigten bestehende Finanzierungen aufrecht halten zu können. Nach dem Wechsel eines Bevollmächtigungsverhältnisses ist der bisherige Bevollmächtigte verpflichtet, Rückflüsse aus Finanzierungen, einschließlich allfälliger Erträgnisse aus interimistisch erfolgten Veranlagungen, zur Rückzahlung jener Kreditoperationen zu verwenden, deren Erlöse in der Exportfinanzierung eingesetzt wurden.
 (4) Der Bundesminister für Finanzen ist ermächtigt, für jeweils höchstens 20 Milliarden Euro der in Abs. 1 genannten Kreditoperationen (Nettoerlös der Kreditoperation ohne Zinsen und Kosten) die Finanzierungskosten durch Zuschüsse zu vermindern.
-(5) Zur Finanzierbarkeit von Rechtsgeschäften oder Rechten, für die eine Haftung gemäß § 1 Abs. 1 lit. b oder d vorliegt, muss die vorliegende Haftung für wirtschaftliche oder politische Risiken, die mit dem jeweiligen Rechtsgeschäft oder Recht verbunden sind, mit einer Haftung nach dem Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung, vergleichbar sein.
+(5) Zur Finanzierbarkeit von Rechtsgeschäften oder Rechten, für die eine Haftung gemäß § 1 Abs. 1 lit. b oder d vorliegt, muss die vorliegende Haftung für wirtschaftliche oder politische Risiken, die mit dem jeweiligen Rechtsgeschäft oder Recht verbunden sind, mit einer Haftung nach dem Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, vergleichbar sein.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40103176","since":"2008-12-24","amended_by":"BGBl. I Nr. 144/2008"} -->
@@ -72,9 +72,10 @@ dient.
 § 6. Der Bundesminister für Finanzen kann zur Wahrung der Rechte bei der Übernahme von Haftungen einen Beauftragten und einen Stellvertreter des Beauftragten bei dem Bevollmächtigten des Bundes bestellen. Soweit dieses Bundesgesetz sich darauf bezieht, steht diesen Personen das Recht zu, in alle Bücher, Urkunden und sonstigen Schriften der Gesellschaft Einsicht zu nehmen und an allen Sitzungen teilzunehmen. Für die Tätigkeit des Beauftragten und seines Stellvertreters kann der Gesellschaft die Entrichtung eines jeweils durch den Bundesminister für Finanzen zu bestimmenden, an den Bundesschatz zu entrichtenden jährlichen Pauschalbetrages vorgeschrieben werden. Die Gebühr hat in einem angemessenen Verhältnis zu den mit der Tätigkeit verbundenen Aufwendungen zu stehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40067362","since":"2005-08-12","amended_by":"BGBl. I Nr. 94/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40145440","since":"2012-12-29","amended_by":"BGBl. I Nr. 122/2012"} -->
 
-§ 7. Für die Übernahme von Haftungen ist ein Entgelt zu entrichten.
+§ 7. (1) Für die Übernahme von Haftungen ist ein Entgelt zu entrichten.
+(2) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12069159","since":"1978-12-30","amended_by":"BGBl. Nr. 668/1978"} -->
