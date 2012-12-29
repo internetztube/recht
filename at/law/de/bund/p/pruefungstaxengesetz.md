@@ -73,13 +73,28 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 (11) Anlage I Abschnitt VI in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2009 tritt am 1. Oktober 2009 in Kraft und mit Ablauf des 30. September 2010 außer Kraft.
 (12) Anlage I Abschnitt VI in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2011 tritt mit 1. Oktober 2010 in Kraft und mit Ablauf des 31. August 2012 außer Kraft.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40146768","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 120/2012**
+§ 6a. Die Abgeltung gemäß Anlage I Abschnitt II, Abschnitt III sowie Abschnitt IV Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 ist anzuwenden auf Lehrer, die
+- 1. an allgemein bildenden höheren Schulen (ausgenommen dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik) Prüfungen im Rahmen der teilzentralen Reifeprüfung abnehmen,
+  - a) im Rahmen des Optionenmodells gemäß § 82c Schulunterrichtsgesetz (SchUG), BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2012, für den Haupttermin der Reifeprüfung 2014,
+  - b) für Termine der Reifeprüfungen 2015 und danach;
+- 2. am Werkschulheim und am Realgymnasium sowie am Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik Prüfungen im Rahmen der teilzentralen Reifeprüfung abnehmen,
+  - a) im Rahmen des Optionenmodells gemäß § 82c SchUG in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2012 für den Haupttermin der Reifeprüfung 2015,
+  - b) für Termine der Reifeprüfungen 2016 und danach;
+- 3. an berufsbildenden höheren Schulen und an höheren Anstalten der Lehrerbildung und der Erzieherbildung Prüfungen im Rahmen der teilzentralen Reife- und Diplomprüfung abnehmen,
+  - a) im Rahmen des Optionenmodells gemäß § 82c SchUG in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2012 für den Haupttermin der Reife- und Diplomprüfung (Diplomprüfung) 2015,
+  - b) für Termine der Reife- und Diplomprüfungen (Diplomprüfungen) 2016 und danach.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40100915","since":"2007-03-01","amended_by":"BGBl. I Nr. 119/2008"} -->
 
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Unterricht, Kunst und Kultur, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40147415","since":"2012-10-01","amended_by":"BGBl. I Nr. 24/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40147412","since":"2012-12-29","amended_by":"BGBl. I Nr. 24/2013"} -->
 
 **Anlage 1**
 | I. | Allgemein bildende und berufsbildende Pflichtschulen |
