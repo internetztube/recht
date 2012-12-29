@@ -1634,13 +1634,13 @@ soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angele
 (3) Verordnungen aufgrund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40057863","since":"2004-11-17"} -->
+<!-- {"label":"Art. 3","id":"NOR40144536","since":"2012-12-29","amended_by":"BGBl. I Nr. 114/2012"} -->
 
-**Artikel 3**
-**(Anm.: aus BGBl. I Nr. 126/2004, zu den §§ 2, 3, 4, 35, 37, 38, 39, 40, 41, 42, 46, 46a, 48, 49, 54, 55, 56, 58, 58a bis 58e, 59, 60, 62, 62a bis 62c, 79k bis 79m, 81, 100, 100a, 101, 101c, 101e, 105, 109 und 111, BGBl. Nr. 510/1994)**
-(1) Die §§ 2, 3, 4, 35, 37, 38, 39, 40, 41, 42, 46, 46a, 48, 49, 54, 55, 56, 58, 58a bis 58e, 59, 60, 62, 62a bis 62c, 79k bis 79m, 81, 100, 100a, 101, 101c, 101e, 105, 109 und 111 des Gentechnikgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2004 treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr.126/2004 folgenden Monatsersten in Kraft
-(2) Die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängigen Verfahren sind nach den bis zu diesem Zeitpunkt geltenden Bestimmungen bis zum rechtskräftigen Abschluss fortzusetzen.
-(3) Verordnungen aufgrund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
+**Artikel III**
+**Inkrafttreten**
+(1) Dieses Bundesgesetz tritt mit Ausnahme des Artikels I V. Abschnitt Gentechnikkommission am 1. Jänner 1995 in Kraft.
+(2) Verordnungen auf Grund des Artikels I dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
+(3) Die §§ 26 und 27 in der Fassung des Tierversuchsrechtsänderungsgesetzes, BGBl. I Nr. 114/2012, treten mit 1. Jänner 2013 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12137757","since":"1995-01-01"} -->
