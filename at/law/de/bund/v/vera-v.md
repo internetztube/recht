@@ -42,7 +42,7 @@ zu erstatten.
 § 4. Der Erfolgsausweis ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40135173","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40144437","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
 
 **Risikoausweis**
 § 5. (1) Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
@@ -52,13 +52,15 @@ zu erstatten.
   - a) entweder die Summe der Marktpreise aller Aktien den Betrag von 10 Millionen Euro bzw. den entsprechenden Gegenwert in Euro erreicht oder
   - b) der Quotient aus der Summe der Marktpreise dividiert durch die Bilanzsumme größer als 5 vH ist (ausgenommen Kapitalanlagegesellschaften).
 Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen;
-- 4. Anlage A3d, wobei jedoch nur die Kapitel 1A. (Restlaufzeitenstatistik/Aktiva), ausgenommen die Positionen „bis 1 Jahr“, „über 2 Jahre“ und „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“, Kapitel 1B. (Restlaufzeitenstatistik/Passiva), ausgenommen die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung, unter Einbeziehung sämtlicher Auslandsaktiva und -passiva sowie Kapitel 1C. (Fremdwährungskreditstatistik) und Kapitel 1D. (Neukreditvergabe an inländische private Haushalte) zu beachten sind. Kreditinstitute, deren Auslandsaktiva (Aktivposten 1 unter der Bilanz) im geprüften Jahresabschluss des auf die Meldung vorangegangenen Geschäftsjahres 100 Millionen Euro übersteigen und die kein übergeordnetes Kreditinstitut im Sinne von § 30 BWG sind, haben ergänzend die Positionen „bis 1 Jahr“, „über 1 bis 2 Jahre“, „über 2 Jahre“, „nicht zuzuordnen“ sowie „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1A. (Restlaufzeitenstatistik/Aktiva), die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1B. (Restlaufzeitenstatistik/Passiva) und Kapitel 2. (Länderrisikostatistik) hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden, in dem Aktiva veranlagt werden. Die Meldung nach dem zweiten Satz hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen.
+- 4. Anlage A3d, wobei jedoch nur die Kapitel 1A. (Restlaufzeitenstatistik/Aktiva), ausgenommen die Positionen „bis 1 Jahr“, „über 2 Jahre“ und „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“, Kapitel 1B. (Restlaufzeitenstatistik/Passiva), ausgenommen die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung, unter Einbeziehung sämtlicher Auslandsaktiva und -passiva sowie Kapitel 1C. (Fremdwährungskreditstatistik) und Kapitel 1D. (Neukreditvergabe an inländische private Haushalte) zu beachten sind. Kreditinstitute, deren Auslandsaktiva (Aktivposten 1 unter der Bilanz) im geprüften Jahresabschluss des auf die Meldung vorangegangenen Geschäftsjahres 100 Millionen Euro übersteigen und die kein übergeordnetes Kreditinstitut im Sinne von § 30 BWG sind, haben ergänzend die Positionen „bis 1 Jahr“, „über 1 bis 2 Jahre“, „über 2 Jahre“, „nicht zuzuordnen“ sowie „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1A. (Restlaufzeitenstatistik/Aktiva), die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ des Kapitels 1B. (Restlaufzeitenstatistik/Passiva) und Kapitel 2. (Länderrisikostatistik) hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden, in dem Aktiva veranlagt werden. Die Meldung nach dem zweiten Satz hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen;
+- 5. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das übergeordnete Institut der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt.
 (2) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben nur Anlage A3d, Kapitel 1A. (Restlaufzeitenstatistik/Aktiva), ausgenommen die Positionen „bis 1 Jahr“, „über 2 Jahre“ und „Aktiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“, und Kapitel 1B. (Restlaufzeitenstatistik/Passiva) ausgenommen die Position „Passiva der ausländischen Geschäftsstellen gegenüber dem Sitzland in Sitzlandwährung“ unter Einbeziehung sämtlicher Auslandsaktiva und -passiva zu melden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40085470","since":"2007-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40144438","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
 
-§ 6. Der Risikoausweis ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
+§ 6. (1) Der Risikoausweis gemäß den Anlagen A3a, A3b, A3c und A3d ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
+(2) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40085471","since":"2007-01-01"} -->
@@ -88,10 +90,16 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 § 10. (1) Übergeordnete Kreditinstitute, die einen Konzernabschluss nach § 59 BWG erstellen, haben den Vermögens-, Erfolgs- und Risikoausweis gemäß §§ 7 bis 9 im laufenden Jahr nicht zu übermitteln, wenn die Differenz zwischen dem Betriebsergebnis des Konzerns und dem gemäß der Anlage 2 zu Art. I § 43 BWG, Teil 2, IV. zusammengesetzten Betriebsergebnis des nicht-konsolidierten Jahresabschlusses des übergeordneten Kreditinstitutes nicht mehr als 5 vH dieses Betriebsergebnisses des übergeordneten Kreditinstituts beträgt, wobei für die Feststellung der Meldebefreiung jeweils die Werte des vorangegangenen Geschäftsjahres heranzuziehen sind. Die Befreiung von der Meldeverpflichtung gilt auch für übergeordnete Kreditinstitute, die einen Konzernabschluss nach § 59a BWG erstellen, wobei als Maßstab für die Freigrenze die Zwischensumme 1 gemäß der Anlage B2 der Verordnung über die elektronischen Meldungen betreffend Jahres- und Konzernabschluss (Jahres- und Konzernabschluss-Verordnung – JKAB-V), BGBl. II Nr. 470/2006, heranzuziehen ist.
 (2) Wird die in Abs. 1 normierte Grenze überschritten, so hat die Übermittlung des Vermögens-, Erfolgs- und Risikoausweises gemäß §§ 7 bis 9 ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40085475","since":"2007-01-01"} -->
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40144441","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
 
-§ 11. Der Risikoausweis gemäß den Anlagen B3 und C3 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
+§ 10a. Übergeordnete Kreditinstitute haben den Risikoausweis für die Kreditinstitutsgruppe gemäß § 30 BWG entsprechend den Anlagen F3e und F3f zu gliedern.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40144439","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
+
+§ 11. (1) Der Risikoausweis gemäß den Anlagen B3a, B3b, B3c, B3d, C3a, C3b, C3c und C3d ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
+(2) Der Risikoausweis gemäß den Anlagen F3e und F3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40140803","since":"2012-06-28","amended_by":"BGBl. II Nr. 218/2012"} -->
@@ -211,6 +219,25 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 **gemäß § 5 Abs. 1 Z 4 VERA-V**
 (Anm.: Anlage A3d als PDF dokumentiert)
 
+## Anl. 1/3e
+<!-- {"label":"Anl. 1/3e","id":"NOR40144442","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
+
+**Anlage A3e**
+**Vergütungspolitik – Allgemeine Daten**
+**unkonsolidiert**
+**gemäß § 5 Abs. 1 Z 5 VERA-V**
+(Anm.: Anlage A3e als PDF dokumentiert)
+
+## Anl. 1/3f
+<!-- {"label":"Anl. 1/3f","id":"NOR40144443","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
+
+**Anlage A3f**
+**Vergütungspolitik – Höchstverdiener**
+**(„High Earners“)**
+**unkonsolidiert**
+**gemäß § 5 Abs. 1 Z 5 VERA-V**
+(Anm.: Anlage A3f als PDF dokumentiert)
+
 ## Anl. 2/1
 <!-- {"label":"Anl. 2/1","id":"NOR40116845","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
 
@@ -309,3 +336,22 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 **IAS/FINREP**
 **gemäß § 12 Abs. 1 VERA-V**
 (Anm.: Anlage E1 als PDF dokumentiert)
+
+## Anl. 6/3e
+<!-- {"label":"Anl. 6/3e","id":"NOR40144444","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
+
+**Anlage F3e**
+**Vergütungspolitik – Allgemeine Daten**
+**konsolidiert**
+**gemäß § 10a VERA-V**
+(Anm.: Anlage F3e als PDF dokumentiert)
+
+## Anl. 6/3f
+<!-- {"label":"Anl. 6/3f","id":"NOR40144445","since":"2012-12-31","amended_by":"BGBl. II Nr. 425/2012"} -->
+
+**Anlage F3f**
+**Vergütungspolitik – Höchstverdiener**
+**(„High Earners“)**
+**konsolidiert**
+**gemäß § 10a VERA-V**
+(Anm.: Anlage F3f als PDF dokumentiert)
