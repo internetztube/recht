@@ -139,17 +139,17 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 12. in einem befristeten öffentlich-rechtlichen Dienstverhältnis ohne Pensionsanwartschaft zu einem Land (zur Gemeinde Wien) stehende Mitglieder von unabhängigen Verwaltungssenaten, wenn sie zum Zweck der Ausübung der Mitgliedschaft zum unabhängigen Verwaltungssenat in einem pensionsversicherungsfreien Dienstverhältnis gegen Entfall der Bezüge beurlaubt sind (Karenzurlaub) und die Zeit dieses Karenzurlaubes für den Ruhegenuß wirksam ist;
 - 13. ErntehelferInnen hinsichtlich einer bewilligten Beschäftigung im Rahmen einer Verordnung nach § 5 Abs. 1 Z 2 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975;
 - 14. Rechtsanwälte hinsichtlich einer Beschäftigung, die die Teilnahme an der Versorgungseinrichtung einer Rechtsanwaltskammer begründet;
-- 15. Ziviltechniker und Berufsanwärter im Sinne des Ziviltechnikerkammergesetzes 1993, BGBl. Nr. 157/1994, hinsichtlich einer Beschäftigung, die die Teilnahme an der Wohlfahrtseinrichtung der Bundeskammer der Architekten und Ingenieurkonsulenten begründet;
+- 15. die nach § 2 Abs. 1 Z 3 FSVG pflichtversicherten ZiviltechnikerInnen;
 - 16. Personen in einem Ausbildungsverhältnis nach § 4 Abs. 1 Z 5, wenn sie nach § 8 Abs. 1 Z 2 lit. b in der Pensionsversicherung teilversichert sind.
 (2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn es
-- 1. für eine kürzere Zeit als einen Kalendermonat vereinbart ist und für einen Arbeitstag im Durchschnitt ein Entgelt von höchstens 28,89 €, insgesamt jedoch von höchstens 376,26 € gebührt oder
-- 2. für mindestens einen Kalendermonat oder auf unbestimmte Zeit vereinbart ist und im Kalendermonat kein höheres Entgelt als 376,26 € gebührt.
+- 1. für eine kürzere Zeit als einen Kalendermonat vereinbart ist und für einen Arbeitstag im Durchschnitt ein Entgelt von höchstens 29,70 €, insgesamt jedoch von höchstens 386,80 € gebührt oder
+- 2. für mindestens einen Kalendermonat oder auf unbestimmte Zeit vereinbart ist und im Kalendermonat kein höheres Entgelt als 386,80 € gebührt.
 Keine geringfügige Beschäftigung liegt hingegen vor, wenn das im Kalendermonat gebührende Entgelt den in Z 2 genannten Betrag nur deshalb nicht übersteigt, weil
 - – infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder
 - – die Beschäftigung im Laufe des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde.
 Auch gilt eine Beschäftigung als Hausbesorger nach dem Hausbesorgergesetz, BGBl. Nr. 16/1970, nicht als geringfügig, außer während der Zeit
 - – eines Beschäftigungsverbotes gemäß den §§ 3 und 5 des Mutterschutzgesetzes (MSchG), BGBl. Nr. 221/1979, oder
-- – eines Karenzurlaubes gemäß den §§ 15, 15a, 15b und 15d MSchG und den §§ 2, 5 und 9 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, bei Anspruch auf Wochengeld bzw. auf Karenzgeld nach dem Karenzgeldgesetz (KGG), BGBl. I Nr. 47/1997.
+- – einer Karenz nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221/1979, oder dem Väter-Karenzgesetz – VKG, BGBl. Nr. 651/1989 oder bei Anspruch auf Wochengeld.
 Auf Beschäftigungsverhältnisse, die mit Dienstleistungsscheck entlohnt werden, ist ausschließlich die monatliche Geringfügigkeitsgrenze (Z 2) anzuwenden. An die Stelle der im ersten Satz genannten Beträge treten ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 
 ## § 6
@@ -169,7 +169,7 @@ Auf Beschäftigungsverhältnisse, die mit Dienstleistungsscheck entlohnt werden,
   - d) die provisionsberechtigten ständigen Forstarbeiter der Österreichischen Bundesforste;
   - e) die angestellten Rechtsanwälte und die Rechtsanwaltsanwärter;
   - f) die im Rahmen einer Verordnung nach § 5 Abs. 1 Z 2 des Ausländerbeschäftigungsgesetzes bewilligt beschäftigten ErntehelferInnen;
-  - g) die angestellten Geschäftsführer von Ziviltechnikergesellschaften und die Berufsanwärter im Sinne des Ziviltechnikerkammergesetzes 1993.
+  - g) die angestellten Geschäftsführer von Ziviltechnikergesellschaften im Sinne des Ziviltechnikerkammergesetzes 1993.
 - 2. in der Unfall- und Pensionsversicherung
   - a) Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis zu einer der im § 5 Abs. 1 Z. 3 lit. a bezeichneten Gebietskörperschaften sowie von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds oder zu einem anderen Dienstgeber – ausgenommen die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder von unabhängigen Verwaltungssenaten gemäß § 5 Abs. 1 Z 12 –, wenn
     - aa) sie in dieser Beschäftigung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter versichert sind oder wenn ihnen durch eine eigene Krankenfürsorgeeinrichtung des Dienstgebers mindestens die Leistungen der Krankenversicherung öffentlich Bediensteter gesichert sind und
