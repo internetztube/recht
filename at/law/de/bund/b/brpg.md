@@ -13,7 +13,7 @@ language_status: "official"
 # Berufsreifeprüfungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40128625","since":"2011-05-21","amended_by":"BGBl. I Nr. 32/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40141389","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Personen ohne Reifeprüfung können nach Maßgabe dieses Bundesgesetzes durch die Ablegung der Berufsreifeprüfung die mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen erwerben, wenn sie eine der nachstehend genannten Prüfungen bzw. Ausbildungen erfolgreich abgelegt bzw. absolviert haben:
@@ -29,7 +29,8 @@ language_status: "official"
 - 10. erfolgreicher Abschluss des III. Jahrganges einer berufsbildenden höheren Schule oder der 3. Klasse einer höheren Anstalt der Lehrer- und Erzieherbildung jeweils gemeinsam mit einer mindestens dreijährigen beruflichen Tätigkeit sowie erfolgreicher Abschluss des 4. Semesters einer als Schule für Berufstätige geführten Sonderform bzw. aller Module über Pflichtgegenstände der ersten vier Semester einer mit modularer Unterrichtsorganisation geführten Schule für Berufstätige der genannten Schularten,
 - 11. erfolgreicher Abschluss eines gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, durch Verordnung des zuständigen Bundesministers genannten Hauptstudienganges an einem Konservatorium,
 - 12. erfolgreicher Abschluss eines mindestens dreijährigen künstlerischen Studiums an einer Universität gemäß Universitätsgesetz 2002, BGBl. I Nr. 120, oder an einer Privatuniversität gemäß Universitäts-Akkreditierungsgesetz, BGBl. I Nr. 168/1999, für welches die allgemeine Universitätsreife mittels positiv beurteilter Zulassungsprüfung nachzuweisen war,
-- 13. erfolgreicher Abschluss einer Ausbildung zum Heilmasseur gemäß dem Bundesgesetz über die Berufe und die Ausbildung zum medizinischen Masseur und Heilmasseur – MMHmG, BGBl. I Nr. 169/2002.
+- 13. erfolgreicher Abschluss einer Ausbildung zum Heilmasseur gemäß dem Bundesgesetz über die Berufe und die Ausbildung zum medizinischen Masseur und Heilmasseur – MMHmG, BGBl. I Nr. 169/2002,
+- 14. erfolgreicher Abschluss einer Ausbildung in der medizinischen Fachassistenz gemäß Medizinische Assistenzberufe-Gesetz (MABG), BGBl. I Nr. 89/2012.
 (2) Zu den mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen zählen insbesondere die Berechtigung zum Besuch von Kollegs, Fachhochschulen und Fachhochschul-Studiengängen, Pädagogischen Hochschulen, anerkannten privaten Pädagogischen Hochschulen und Studiengängen, Universitäten und akkreditierten Privatuniversitäten sowie die Erfüllung der Ernennungserfordernisse gemäß Z 2.11 der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979, BGBl. Nr. 333.
 (3) Die Berufsreifeprüfung ist eine Externistenprüfung im Sinne des § 42 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986 in seiner jeweils geltenden Fassung. Soweit im Folgenden nicht anderes bestimmt wird, gelten die Vorschriften über Externistenprüfungen.
 
