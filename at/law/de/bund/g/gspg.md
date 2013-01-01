@@ -653,10 +653,10 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 - 7. in Ermittlungs- und Verwaltungsverfahren nach §§ 52 bis 54.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40124346","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 52","id":"NOR40143648","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Verwaltungsstrafbestimmungen**
-§ 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 22 000 Euro zu bestrafen,
+§ 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde in den Fällen der Z 1 mit einer Geldstrafe von bis zu 40 000 Euro und in den Fällen der Z 2 bis 11 mit bis zu 22 000 Euro zu bestrafen,
 - 1. wer zur Teilnahme vom Inland aus verbotene Ausspielungen im Sinne des § 2 Abs. 4 veranstaltet, organisiert oder unternehmerisch zugänglich macht oder sich als Unternehmer im Sinne des § 2 Abs. 2 daran beteiligt;
 - 2. wer gewerbsmäßig ohne Berechtigung Spielanteile eines von diesem Bundesgesetz erfassten Glücksspieles oder Urkunden, durch welche solche Spielanteile zum Eigentum oder zum Gewinnbezug übertragen werden, veräußert oder an andere überlässt;
 - 3. wer die Bewilligungsbedingungen eines genehmigten Glücksspieles nicht einhält;
