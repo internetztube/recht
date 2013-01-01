@@ -37,13 +37,15 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 3. Angehörige der gehobenen medizinisch-technischen Dienste gemäß MTD-Gesetz, BGBl. Nr. 460/1992,
 - 4. Angehörige des medizinisch-technischen Fachdienstes gemäß dem Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961,
 - 5. Angehörige der Sanitätshilfsdienste gemäß MTF-SHD-G, BGBl. Nr. 102/1961,
+- 5a. Angehörige der medizinischen Assistenzberufe gemäß Medizinische Assistenzberufe-Gesetz (MABG), BGBl. I Nr. 89/2012,
 - 6. Hebammen gemäß Hebammengesetz, BGBl. Nr. 310/1994,
 - 7. Angehörige des kardiotechnischen Dienstes sowie Kardiotechniker/innen in Ausbildung gemäß Kardiotechnikergesetz, BGBl. I Nr. 96/1998,
 - 8. Gesundheitspsychologen/Gesundheitspsychologinnen und klinische Psychologen/Psychologinnen sowie Psychologen/Psychologinnen im Rahmen des Erwerbs praktischer fachlicher Kompetenz gemäß Psychologengesetz, BGBl. Nr. 360/1990,
 - 9. Psychotherapeuten/Psychotherapeutinnen sowie Psychotherapeuten/Psychotherapeutinnen in Ausbildung gemäß Psychotherapiegesetz, BGBl. Nr. 361/1990,
 - 10. Apothekenleiter/innen gemäß § 37 des Apothekengesetzes, RGBl. Nr. 5/1907, sowie andere vertretungsberechtigte Apotheker/innen in Anstaltsapotheken gemäß § 3a des Apothekengesetzes,
 - 11. Sanitäter/Sanitäterinnen sowie Sanitäter/Sanitäterinnen in Ausbildung gemäß Sanitätergesetz, BGBl. I Nr. 30/2002,
-- 12. medizinische Masseure/Masseurinnen sowie medizinische Masseure/Masseurinnen in Ausbildung und Heilmasseure/Heilmasseurinnen sowie Heilmasseure/Heilmasseurinnen in Ausbildung gemäß Medizinischer Masseur- und Heilmasseurgesetz, BGBl. I Nr. 169/2002.
+- 12. medizinische Masseure/Masseurinnen sowie medizinische Masseure/Masseurinnen in Ausbildung und Heilmasseure/Heilmasseurinnen sowie Heilmasseure/Heilmasseurinnen in Ausbildung gemäß Medizinischer Masseur- und Heilmasseurgesetz, BGBl. I Nr. 169/2002,
+- 13. Zahnärztliche Assistentinnen/Zahnärztliche Assistenten sowie Zahnärztliche Assistentinnen/Zahnärztliche Assistenten in Ausbildung gemäß Zahnärztegesetz,
 (3) Dieses Bundesgesetz gilt nicht für leitende Dienstnehmer/innen, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind.
 (4) Dieses Bundesgesetz gilt weiters nicht für die Beschäftigung von Dienstnehmer/innen, für die das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599, gilt.
 
