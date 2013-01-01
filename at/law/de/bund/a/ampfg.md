@@ -19,7 +19,7 @@ language_status: "official"
 § 1. (1) Durch die Einnahmen aus
 - 1. den Beiträgen der Dienstgeber und Versicherten gemäß § 2 in Verbindung mit § 3,
 - 2. vom Bundesminister für Arbeit, Soziales und Konsumentenschutz bereitgestellten Mitteln des Europäischen Sozialfonds für Gemeinschaftsinitiativen,
-- 3. den Beiträgen der Dienstgeber gemäß den §§ 5b und 5c,
+- 3. Abgaben der Dienstgeber gemäß § 2b,
 - 4. einem Beitrag der Bauarbeiter-Urlaubs- und Abfertigungskasse gemäß § 13j Abs. 3 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972,
 - 5. sonstigen bundesgesetzlich vorgesehenen Beiträgen und
 - 6. sonstigen zur Verfügung gestellten Mitteln sind die Ausgaben gemäß Abs. 2 zu bestreiten.
@@ -36,8 +36,9 @@ language_status: "official"
 - 10. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz (BSchEG), BGBl. Nr. 129/1957,
 - 11. für Überweisungen des Bundes an das Arbeitsmarktservice gemäß § 6 Abs. 1,
 - 12. für die Abgeltung der Personal- und Sachaufwendungen der Versicherungsträger und des Hauptverbandes der Sozialversicherungsträger nach dem Dienstleistungsscheckgesetz (DLSG), BGBl. I Nr. 45/2005,
-- 13. für Beiträge nach § 7 Abs. 6a des Betrieblichen Mitarbeiter- und Selbständigen-Vorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, und nach § 39k des Landarbeitsgesetzes 1984, BGBl. Nr. 287, für Bezieher von Weiterbildungsgeld und
-- 14. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
+- 13. für Beiträge nach § 7 Abs. 6a des Betrieblichen Mitarbeiter- und Selbständigen-Vorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, und nach § 39k des Landarbeitsgesetzes 1984, BGBl. Nr. 287, für Bezieher von Weiterbildungsgeld,
+- 14. für Aufwendungen nach dem Arbeit-und-Gesundheit-Gesetz (AGG), BGBl. I Nr. 111/2010, und
+- 15. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
 (3) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden. Sonstige Beihilfen nach dem AMSG wie insbesondere Aktivierungsbeihilfen können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 
