@@ -495,10 +495,11 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 (Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40116184","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"Anl. 5","id":"NOR40157344","since":"2013-01-01","amended_by":"BGBl. II Nr. 307/2013"} -->
 
 **Anlage 5**
-(Anm.: Anlage 5 ist als PDF dokumentiert.)
+**Bescheid über den Verzicht auf die Staatsbürgerschaft**
+(Anm.: Anlage 5 als PDF dokumentiert.)
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40116185","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
