@@ -1,0 +1,36 @@
+---
+title: "Übertragung von Aufgaben gemäß § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013"
+short: "Übertragung von Aufgaben gemäß § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 97/2012"
+source_id: "20007769"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Übertragung von Aufgaben gemäß § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40137873","since":"2013-01-01"} -->
+
+§ 1. Die in § 7 Abs. 2 des BHG 2013 genannten Aufgaben werden den Leiterinnen oder Leitern folgender, in Ziffer 1 bis 7 genannter Organisationseinheiten übertragen und diese zu haushaltsführenden Stellen im Sinne des § 7 Abs. 1 Z 2 BHG 2013 bestimmt:
+- 1. Hochschule für Agrar- und Umweltpädagogik;
+- 2. Bundesanstalt für alpenländische Milchwirtschaft;
+- 3. Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau;
+- 4. Bundesamt für Weinbau;
+- 5. Bundeskellereiinspektion;
+- 6. Bundesamt für Wasserwirtschaft und
+- 7. Bundesgärten.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40137874","since":"2013-01-01"} -->
+
+§ 2. Die haushaltsführenden Stellen gemäß § 1 bewirtschaften jeweils ein Detailbudget zweiter Ebene und sind dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in ihrer jeweiligen Funktion als haushaltsführende Stelle bzw. dem sachlich in Betracht kommenden Detailbudget erster Ebene nachgeordnet.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40137875","since":"2013-01-01"} -->
+
+§ 3. (1) Diese Verordnung tritt am 1. Jänner 2013 in Kraft; sie ist jedoch erstmals bei Erstellung des Bundesfinanzrahmengesetzes für die Finanzjahre 2013 bis 2016 sowie des Bundesfinanzgesetzes 2013 anzuwenden.
+(2) Die Verordnung BGBl. II Nr. 179/2008, tritt mit Ablauf des 31. Dezember 2012 mit der Maßgabe außer Kraft, dass sie noch bei Vollziehung des § 122 Abs. 3 BHG 2013 anzuwenden ist.
