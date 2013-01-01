@@ -6480,7 +6480,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 - 3. aus den Vorsitzenden der Beiräte jener Versicherungsträger, die in der Trägerkonferenz vertreten sind, wobei der jeweilige Vorsitzende durch ein anderes – aus der Mitte des jeweiligen Beirates zu wählendes – Mitglied vertreten werden kann.
 Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit deren Entsendung und auf dieselbe Art Stellvertreter zu entsenden.
 (4) Versicherungsvertreter, Bedienstete eines Versicherungsträgers und des Hauptverbandes sind von der Bestellung als Beiratsmitglied ausgeschlossen.
-(5) § 420 Abs. 5 Z 1 ist so anzuwenden, dass Anspruch auf Ersatz der Reise- und Aufenthaltskosten besteht
+(5) § 420 Abs. 5 Z 1 und 3 ist so anzuwenden, dass Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie auf Sitzungsgeld besteht
 - 1. für die Teilnahme an Sitzungen des Beirates nach § 440 Abs. 2 höchstens viermal im Kalenderjahr,
 - 2. für die Teilnahme an Sitzungen der Generalversammlung (Trägerkonferenz), des Vorstandes (Verbandsvorstandes) und seiner Ausschüsse sowie der Landesstellenausschüsse.
 
