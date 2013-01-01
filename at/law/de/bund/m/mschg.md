@@ -492,7 +492,7 @@ Anm. 1: Art. 20 Z 1 der Dienstrechts-Novelle 2025, BGBl. I Nr. 100/2025, lautet:
 § 22a. Beamtinnen und Vertragsbedienstete, die gemäß § 3 Abs. 3 nicht beschäftigt werden dürfen, haben keinen Anspruch nach § 14 Abs. 2 für Zeiten, während derer ein Anspruch nach § 13d Gehaltsgesetz 1956 (GehG), BGBl Nr. 54 oder § 24b VBG besteht.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40146719","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40146722","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 § 23. (1) § 15 Abs. 3 letzter Satz und § 15a Abs. 3 letzter Satz sind mit der Maßgabe anzuwenden, dass Karenz gewährt werden kann, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) § 15b ist mit der Maßgabe anzuwenden, dass die Beamtin aufgeschobene Karenz zu dem von ihr gewünschten Zeitpunkt in Anspruch nehmen kann.
@@ -520,7 +520,7 @@ liegen.
 (10) Eine im Abs. 8 angeführte Beamtin kann über die für sie maßgebende Wochendienstzeit hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrerinnen ist ein solcher Freizeitausgleich unzulässig. Der erste Satz ist auf Lehrerinnen nicht anzuwenden, deren Lehrverpflichtung um höchstens 25% herabgesetzt ist.
 (10a) Abs. 10 ist auf Vertragsbedienstete und auf Landesvertragslehrpersonen nach dem Landesvertragslehrpersonengesetz 1966 (LVG), BGBl. Nr. 172 und dem Land- und forstwirtschaftlichen Landesvertragslehrpersonengesetz (LLVG), BGBl. Nr. 244/1969 sinngemäß anzuwenden.
 (11) § 15h Abs. 1 ist auf Richteramtsanwärterinnen und Richterinnen mit der Maßgabe anzuwenden, dass sie Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes haben. Die Bestimmungen des § 15h Abs. 1 betreffend Ausmaß der Teilzeitbeschäftigung und des § 15j Abs. 5 und 6 sind auf Richteramtsanwärterinnen und Richterinnen mit folgenden Abweichungen anzuwenden:
-- 1. An die Stelle der Teilzeitbeschäftigung tritt die Teilauslastung. Unter Teilauslastung ist eine Ermäßigung des regelmäßigen Dienstes auf die Hälfte zu verstehen.
+- 1. An die Stelle der Teilzeitbeschäftigung tritt die Teilauslastung. Unter Teilauslastung ist eine Ermäßigung des regelmäßigen Dienstes bis auf die Hälfte zu verstehen.
 - 2. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c RStDG.
 (12) Auf die übrigen von den Abs. 6, 8 und 11 nicht erfassten Bediensteten ist § 15n Abs. 2 letzter Satz nicht und §§ 15h und 15i mit der Maßgabe anzuwenden, dass
 - 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn die Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen ihres bisherigen Arbeitsplatzes noch auf einem anderen ihrer dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, und
