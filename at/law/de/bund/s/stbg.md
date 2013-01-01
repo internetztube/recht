@@ -474,11 +474,12 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 (2) Der Bundesminister für Inneres kann im Interesse der einheitlichen Ausgestaltung der im Abs. 1 genannten Urkunden und zur Verhinderung ihrer Nachmachung oder Verfälschung anordnen, daß für die Ausfertigung dieser Urkunden nur solche Vordrucke verwendet werden dürfen, die in den vom Bundesminister für Inneres bestimmten Druckereien hergestellt worden sind. (BGBl. Nr. 170/1983, Art. I Z 38)
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12061395","since":"1987-01-01","amended_by":"BGBl. Nr. 386/1986"} -->
+<!-- {"label":"§ 47","id":"NOR40146976","since":"2013-01-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 § 47. (1) Gemeinden, die zu einem Standesamtsverband vereinigt sind (§ 60 des Personenstandsgesetzes), bilden kraft Gesetzes zur Durchführung der in den §§ 41, 49 bis 52 und 53 Z 5 genannten Aufgaben einen Gemeindeverband.
 (2) Sitz des Gemeindeverbandes ist jene Gemeinde, in der der Standesamtsverband seinen Sitz hat.
 (3) Der Gemeindeverband führt die Bezeichnung „Staatsbürgerschaftsverband“; ihr ist jener Zusatz beizufügen, mit dem auch der Standesamtsverband näher bezeichnet wird.
+(4) Ein Staatsbürgerschaftsverband kann im Rahmen eines Standesamts- und Staatsbürgerschaftsverbandes gemäß § 5 Abs. 5 PStG 2013 geführt werden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12061396","since":"1987-01-01","amended_by":"BGBl. Nr. 386/1986"} -->
