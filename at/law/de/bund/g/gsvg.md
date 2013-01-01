@@ -100,7 +100,7 @@ Die Ausnahme tritt frühestens mit Beginn des Kalenderjahres, in dem der Antrag 
 - 8. Personen hinsichtlich ihrer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 sowie Personen hinsichtlich der nach § 2 Abs. 1 Z 4 festgestellten Pflichtversicherung, wenn für sie weder eine Abgabestelle im Sinne des Zustellgesetzes vorliegt noch eine zustellbevollmächtigte Person bestellt ist und seit dem Zeitpunkt, in dem der Versicherungsträger von der Aufgabe der zuletzt bekannten Abgabestelle Kenntnis erhielt, sechs Monate abgelaufen sind, für die weitere Dauer des unbekannten Aufenthaltes;
 - 9. KünstlerInnen nach § 2 Abs. 1 des KünstlerSozialversicherungsfondsgesetzes (KSVFG), BGBl. I Nr. 131/2000, die das Ruhen ihrer selbständigen künstlerischen Erwerbstätigkeit nach § 22a KSVFG gemeldet haben, für die Dauer der Wirksamkeit des Ruhens nach § 22a Abs. 4 KSVFG.
 (2) Von der Pflichtversicherung in der Krankenversicherung sind überdies ausgenommen:
-- 1. Personen, die nach § 2 Abs. 1 Z 4 pflichtversichert sind, für die Dauer einer Selbstversicherung nach § 16 ASVG; diese Ausnahme besteht längstens bis zum Beginn des Leistungsanspruches nach § 54;
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 123/2012)
 - 2. die Bezieher einer Pension nach diesem Bundesgesetz,
   - a) wenn der Pensionsbezug im wesentlichen auf eine Erwerbstätigkeit – bei Hinterbliebenen auf eine Erwerbstätigkeit des Verstorbenen – zurückgeht, die nicht die Pflichtversicherung in einer Krankenversicherung begründet hat;
   - b) wenn und sobald für die Personengruppe, der der Pensionist auf Grund seiner früheren Erwerbstätigkeit angehört hat, auf Grund eines Antrages nach § 5 keine Pflichtversicherung in der Krankenversicherung besteht.
@@ -109,8 +109,7 @@ Die Ausnahme tritt frühestens mit Beginn des Kalenderjahres, in dem der Antrag 
 - 2. Personen, die auf Grund der die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit der Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz unterliegen, für die Dauer dieser Pflichtversicherung, Personen, die auf Grund einer solchen Pflichtversicherung Anspruch auf Kranken- oder Wochengeld aus der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz haben, auch wenn dieser Anspruch ruht, oder auf Rechnung eines Versicherungsträgers Anstaltspflege erhalten oder in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt untergebracht sind oder Anspruch auf Ersatz der Pflegegebühren gemäß § 131 oder § 150 des Allgemeinen Sozialversicherungsgesetzes einem Versicherungsträger gegenüber haben, ferner Personen, die der Pflichtversicherung in der Pensionsversicherung nach dem Notarversicherungsgesetz 1972 unterliegen, für die Dauer der Pflichtversicherung;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 295/1990)
 - 4. Personen, die gemäß Z. 2 von der Pflichtversicherung nach diesem Bundesgesetz bei Antritt des Präsenz- oder Ausbildungsdienstes bzw. Zivildienstes ausgenommen waren, für die Dauer des Präsenz- oder Ausbildungsdienstes bzw. Zivildienstes.
-(4) Personen, die die Voraussetzungen für eine Ausnahme von der Pflichtversicherung nach Abs. 2 wegen einer Pflichtversicherung in einer anderen gesetzlichen Krankenversicherung oder wegen einer Mitgliedschaft zu einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers erfüllen, können die Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz über Antrag aufrechterhalten bzw. begründen. Der Antrag ist innerhalb von zwei Monaten nach Verständigung des Versicherten vom Eintritt des Ausnahmegrundes beim Versicherungsträger einzubringen. Auf eine solche Versicherung, die im Falle einer vorangegangenen Pflichtversicherung an diese zeitlich anschließt und solange dauert, wie die für den Bestand der beendeten bzw. nicht entstandenen Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz maßgeblichen Voraussetzungen weiterhin zutreffen, sind die Bestimmungen dieses Bundesgesetzes über die Pflichtversicherung in der Krankenversicherung anzuwenden.
-(5) War die Pflichtversicherung in einer anderen gesetzlichen Krankenversicherung bzw. die Mitgliedschaft zu einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers nicht länger als sechs Monate unterbrochen oder waren die Voraussetzungen für eine Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz nicht länger als sechs Monate weggefallen, so lebt die Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz im Sinne des Abs. 4 wieder auf.
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 123/2012)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40055173","since":"2004-07-01","amended_by":"BGBl. I Nr. 105/2004"} -->
@@ -215,12 +214,12 @@ solange die zur Weiterversicherung berechtigte Person ihren Wohnsitz im Inland h
 <!-- {"label":"§ 9","id":"NOR40146851","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Zusatzversicherung**
-§ 9. (1) Die gemäß § 2 Abs. 1 Pflichtversicherten können bis zur Vollendung des 60. Lebensjahres für ihre Person eine Zusatzversicherung auf Kranken- und Taggeld abschließen.
+§ 9. (1) Versicherte nach § 2 Abs. 1, § 3 Abs. 1 Z 2 sowie §§ 14a und 14b können bis zur Vollendung des 60. Lebensjahres für ihre Person eine Zusatzversicherung auf Krankengeld abschließen.
 (2) Die Zusatzversicherung gemäß Abs. 1 beginnt mit dem auf den Antrag folgenden Monatsersten. Wird jedoch der Antrag innerhalb von vier Wochen nach Zustellung der Verständigung über den Eintritt der Pflichtversicherung gestellt, so beginnt die Zusatzversicherung, sofern dies ausdrücklich beantragt wird, mit dem Tag des Eintrittes der Pflichtversicherung.
 (3) Die Zusatzversicherung endet, außer mit dem Wegfall der Voraussetzungen,
 - 1. mit dem Ende des Kalendermonates, in dem der Versicherte seinen Austritt erklärt hat,
-- 2. durch Ausschluß gemäß § 11,
-in allen Fällen jedoch spätestens mit dem Ausscheiden aus der Pflichtversicherung gemäß § 7 Abs. 1 Z. 1 bis 5 und 7.
+- 2. durch Ausschluss nach § 11,
+in allen Fällen jedoch spätestens mit dem Ausscheiden aus der Pflichtversicherung nach § 7 Abs. 1 Z 1 bis 3 und 7, Abs. 4 und 5 sowie § 14c Abs. 2 und § 14d Abs. 2.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40114540","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -309,39 +308,50 @@ ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Kalende
 **Selbstversicherung in der Krankenversicherung**
 § 14a. (1) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Krankenversicherung
 - 1. ausgenommen sind, können sich auf Antrag in der Krankenversicherung selbstversichern, wenn und solange sie eine freiberufliche Erwerbstätigkeit ausüben;
-- 2. ausgenommen waren und auf Grund einer freiberuflichen Erwerbstätigkeit eine nicht die Pflichtversicherung in der Krankenversicherung begründende Pension nach diesem Bundesgesetz, dem FSVG oder dem NVG 1972 und/oder eine Alters(Todes)versorgungsleistung aus einer Einrichtung ihrer gesetzlichen beruflichen Vertretung beziehen, können sich auf Antrag in der Krankenversicherung selbstversichern. Dies gilt auch für Bezieher einer Hinterbliebenenpension bzw. einer Hinterbliebenenversorgungsleistung.
-(2) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Pensionsversicherung ausgenommen und auf Grund einer freiberuflichen Erwerbstätigkeit gemäß § 2 Abs. 1 Z 4 pflichtversichert waren, können sich auf Antrag in der Krankenversicherung selbstversichern, wenn sie eine Alters(Todes)versorgungsleistung aus einer Einrichtung ihrer (vormaligen) gesetzlichen beruflichen Vertretung beziehen. Dies gilt auch für Bezieher einer Hinterbliebenenversorgungsleistung.
-(3) Personen, die nach § 14b Abs. 1 Z 1 pflichtversichert waren, nunmehr noch eine Erwerbstätigkeit ausüben, bei deren Ausübung sie auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung nach § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen sind, und die andere Erwerbstätigkeit, die die Pflichtversicherung in der Krankenversicherung begründet hat, aufgegeben haben, sind in der Krankenversicherung selbstversichert, wenn und solange sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung beigetreten sind.
+- 2. ausgenommen waren und auf Grund einer freiberuflichen Erwerbstätigkeit eine nicht die Pflichtversicherung in der Krankenversicherung begründende Pension nach diesem Bundesgesetz, dem FSVG oder dem NVG 1972 und/oder eine Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung aus einer Einrichtung ihrer gesetzlichen beruflichen Vertretung beziehen, können sich auf Antrag in der Krankenversicherung selbstversichern. Dies gilt auch für Bezieher einer Hinterbliebenenpension bzw. einer Hinterbliebenenversorgungsleistung.
+(2) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Pensionsversicherung ausgenommen und auf Grund einer freiberuflichen Erwerbstätigkeit gemäß § 2 Abs. 1 Z 4 pflichtversichert waren, können sich auf Antrag in der Krankenversicherung selbstversichern, wenn sie eine Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung aus einer Einrichtung ihrer (vormaligen) gesetzlichen beruflichen Vertretung beziehen. Dies gilt auch für Bezieher einer Hinterbliebenenversorgungsleistung.
+(3) Personen, die nach § 14b Abs. 1 Z 1 oder Z 3 pflichtversichert waren, nunmehr noch eine Erwerbstätigkeit ausüben, bei deren Ausübung sie auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung nach § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen sind, und die die Pflichtversicherung in der Krankenversicherung begründende Erwerbstätigkeit aufgegeben haben oder bei denen der die Pflichtversicherung in der Krankenversicherung begründende Leistungsbezug weggefallen ist, sind in der Krankenversicherung selbstversichert, wenn und solange sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung beigetreten sind.
+(4) Personen, die nach § 16 ASVG selbstversichert waren und weiterhin eine Erwerbstätigkeit ausüben, bei deren Ausübung sie auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung nach § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen sind, sind in der Krankenversicherung selbstversichert, wenn und solange sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung beigetreten sind.
+(5) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung nach § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen waren und auf Grund einer freiberuflichen Erwerbstätigkeit eine nicht die Pflichtversicherung in der Krankenversicherung begründende Pension nach diesem Bundesgesetz, dem FSVG oder dem NVG 1972 und/oder eine Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung aus einer Einrichtung ihrer gesetzlichen beruflichen Vertretung beziehen und die Erwerbstätigkeit, die die Pflichtversicherung in der Krankenversicherung nach § 14b Abs. 2 begründet hat, aufgegeben haben, sind in der Krankenversicherung selbstversichert, wenn und solange sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung beigetreten sind.
 
 ## § 14b
 <!-- {"label":"§ 14b","id":"NOR40146853","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Pflichtversicherung in der Krankenversicherung trotz Ausnahme für die Berufsgruppen gemäß § 5**
-§ 14b. (1) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen sind, unterliegen dann auf Grund ihrer freiberuflichen Erwerbstätigkeit in der Krankenversicherung der Pflichtversicherung, wenn sie
+§ 14b. (1) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung nach § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen sind, unterliegen dann auf Grund ihrer freiberuflichen Erwerbstätigkeit in der Krankenversicherung der Pflichtversicherung, wenn sie
 - 1. eine andere Erwerbstätigkeit, die die Pflichtversicherung in der Krankenversicherung begründet, ausüben oder
-- 2. eine die Pflichtversicherung in der Krankenversicherung begründende Pension nach diesem oder einem anderen Bundesgesetz beziehen
-und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung beigetreten sind. Dies gilt auch für Bezieher einer Hinterbliebenenpension bzw. einer Hinterbliebenenversorgungsleistung.
-(2) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen waren und auf Grund einer freiberuflichen Erwerbstätigkeit eine nicht die Pflichtversicherung in der Krankenversicherung begründende Pension nach diesem Bundesgesetz, dem FSVG oder dem NVG 1972 und/oder eine Alters(Todes)versorgungsleistung aus einer Einrichtung ihrer gesetzlichen beruflichen Vertretung beziehen, sind dann auf Grund dieser Pension und/oder Alters(Todes)versorgungsleistung in der Krankenversicherung pflichtversichert, wenn sie eine Erwerbstätigkeit, die die Pflichtversicherung in der Krankenversicherung begründet, ausüben und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung unterliegen. Dies gilt auch für Bezieher einer Hinterbliebenenpension bzw. einer Hinterbliebenenversorgungsleistung.
-(3) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen waren, sind dann in der Krankenversicherung pflichtversichert, wenn sie auf Grund ihrer freiberuflichen Erwerbstätigkeit eine Alters(Todes)versorgungsleistung beziehen, nicht aber einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung unterliegen und sie auf Grund einer anderen Erwerbstätigkeit eine Pension beziehen, die die Krankenversicherung der Pensionisten begründet. Dies gilt auch für Bezieher einer Hinterbliebenenpension bzw. einer Hinterbliebenenversorgungsleistung.
+- 2. eine die Pflichtversicherung in der Krankenversicherung begründende Pensions(Ruhegenuss)leistung nach diesem oder einem anderen Bundesgesetz oder
+- 3. eine die Pflichtversicherung in der Krankenversicherung begründende Leistung nach dem KBGG (Kinderbetreuungsgeld) oder nach § 26 AlVG (Weiterbildungsgeld) beziehen
+und kein Leistungsanspruch gegenüber einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung besteht. Dies gilt auch für Bezieher einer Hinterbliebenenpension bzw. einer Hinterbliebenenversorgungsleistung.
+(2) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen waren und auf Grund einer freiberuflichen Erwerbstätigkeit eine nicht die Pflichtversicherung in der Krankenversicherung begründende Pension nach diesem Bundesgesetz, dem FSVG oder dem NVG 1972 und/oder eine Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung aus einer Einrichtung ihrer gesetzlichen beruflichen Vertretung beziehen, sind dann auf Grund dieser Pension und/oder Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung in der Krankenversicherung pflichtversichert, wenn sie eine Erwerbstätigkeit, die die Pflichtversicherung in der Krankenversicherung begründet, ausüben und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung unterliegen. Dies gilt auch für Bezieher einer Hinterbliebenenpension bzw. einer Hinterbliebenenversorgungsleistung.
+(3) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen waren, sind dann in der Krankenversicherung pflichtversichert, wenn sie auf Grund ihrer freiberuflichen Erwerbstätigkeit eine Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung beziehen, nicht aber einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung unterliegen und sie zusätzlich eine Pensions(Ruhegenuss)leistung beziehen, die die Krankenversicherung der Pensionisten/innen begründet. Dies gilt auch für Bezieher einer Hinterbliebenenpension bzw. einer Hinterbliebenenversorgungsleistung.
 
 ## § 14c
 <!-- {"label":"§ 14c","id":"NOR40146854","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Beginn und Ende der Selbstversicherung**
-§ 14c. (1) Die Selbstversicherung nach § 14a beginnt mit dem Zeitpunkt, den der Versicherte wählt. Im Falle des § 14a Abs. 3 beginnt sie im Anschluss an eine Pflichtversicherung nach § 14b Abs. 1 Z 1.
+§ 14c. (1) Die Selbstversicherung nach § 14a beginnt
+- 1. mit dem Zeitpunkt, den der Versicherte wählt;
+- 2. im Falle des § 14a Abs. 3 im Anschluss an eine Pflichtversicherung nach § 14b Abs. 1 Z 1 oder Z 3;
+- 3. im Falle des § 14a Abs. 4 im Anschluss an eine Selbstversicherung nach § 16 ASVG;
+- 4. im Falle des § 14a Abs. 5 im Anschluss an eine Pflichtversicherung nach § 14b Abs. 2.
 (2) Die Selbstversicherung endet
-- 1. im Falle des § 14a Abs. 1 Z 1 und Abs. 3 mit dem Letzten des Kalendermonates, in dem die Kammermitgliedschaft endet; im Falle des § 14a Abs. 3 auch mit dem Letzten des Kalendermonates, in dem der/die Versicherte einer Krankenvorsorgeeinrichtung seiner gesetzlichen beruflichen Vertretung beigetreten ist.
-- 2. im Falle des § 14a Abs. 1 Z 2 und Abs. 2 mit dem Wegfall der Pension bzw. der Altersversorgungsleistung oder mit dem Tod des Pensions- bzw. Versorgungsleistungsbeziehers;
+- 1. im Falle des § 14a Abs. 1 Z 1 und der Abs. 3 und 4 mit dem Letzten des Kalendermonates, in dem die Kammermitgliedschaft endet; im Falle des § 14a Abs. 3 und 4 auch mit dem Letzten des Kalendermonates, in dem der/die Versicherte einer Krankenvorsorgeeinrichtung seiner/ihrer gesetzlichen beruflichen Vertretung beigetreten ist;
+- 2. im Falle des § 14a Abs. 1 Z 2, Abs. 2 und 5 mit dem Wegfall der Pensions(Ruhegenuss)- bzw. der Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung;
 - 3. wenn eine Pflichtversicherung nach § 14b eintritt.
 
 ## § 14d
 <!-- {"label":"§ 14d","id":"NOR40146855","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Beginn und Ende der Pflichtversicherung**
-§ 14d. (1) Die Pflichtversicherung gemäß § 14b beginnt mit der Aufnahme der Erwerbstätigkeit bzw. mit dem Anfall der Pension oder der Alters(Todes)versorgungsleistung.
+§ 14d. (1) Die Pflichtversicherung nach § 14b beginnt
+- 1. im Falle des § 14b Abs. 1 Z 1 und Abs. 2 mit der Aufnahme der Erwerbstätigkeit;
+- 2. im Falle des § 14b Abs. 1 Z 2 und Abs. 3 mit dem Anfall der Pensions(Ruhegenuss)- oder der Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung;
+- 3. im Falle des § 14b Abs. 1 Z 3 mit Beginn des Kinderbetreuungsgeld- bzw. des Weiterbildungsgeldbezuges.
 (2) Die Pflichtversicherung endet
 - 1. im Falle des § 14b Abs. 1 Z 1 und Abs. 2 mit Aufgabe der die Pflichtversicherung begründenden Erwerbstätigkeit;
-- 2. im Falle des § 14b Abs. 1 Z 2 und Abs. 3 mit dem Wegfall der Pension bzw. der Altersversorgungsleistung oder mit dem Tod des Pensions- bzw. Versorgungsleistungsbeziehers.
+- 2. im Falle des § 14b Abs. 1 Z 2 und Abs. 3 mit dem Wegfall der Pensions(Ruhegenuss)- bzw. der Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung;
+- 3. im Falle des § 14b Abs. 1 Z 3 mit dem Wegfall der die Pflichtversicherung in der Krankenversicherung begründenden Leistung.
 
 ## § 14e
 <!-- {"label":"§ 14e","id":"NOR40146856","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
@@ -349,16 +359,16 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 **Beitragsgrundlage**
 § 14e. Hinsichtlich der Beitragsgrundlage für Versicherte gemäß den §§ 14a und 14b sind die für Versicherte nach § 2 Abs. 1 Z 4 maßgeblichen Bestimmungen der §§ 25 ff anzuwenden, wobei als Beitragsgrundlage gilt:
 - 1. bei ausschließlichem Bezug einer Pension, die Pension;
-- 2. bei ausschließlichem Bezug einer Alters(Todes)versorgungsleistung aus einer Einrichtung einer gesetzlichen beruflichen Vertretung, diese Leistung, jedoch höchstens in der Höhe von 80% der höchstmöglichen gesetzlichen Pensionsbemessungsgrundlage;
-- 3. in allen übrigen Fällen jene Einkünfte (§ 25) und/oder jene Pensionsleistungen und/oder jene Alters(Todes)versorgungsleistungen, welche auf Grund einer Tätigkeit bezogen werden, die auf Grund einer Ausnahme gemäß § 5 nicht die Pflichtversicherung in der Krankenversicherung begründet; bei Bezug einer Pensionsleistung und einer Alters(Todes)versorgungsleistung jedoch höchstens in der Höhe von 80% der höchstmöglichen gesetzlichen Pensionsbemessungsgrundlage.
+- 2. bei ausschließlichem Bezug einer Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung aus einer Einrichtung einer gesetzlichen beruflichen Vertretung, diese Leistung, jedoch höchstens in der Höhe von 80% der höchstmöglichen gesetzlichen Pensionsbemessungsgrundlage;
+- 3. in allen übrigen Fällen jene Einkünfte (§ 25) und/oder jene Pensionsleistungen und/oder jene Alters-, Berufsunfähigkeits- oder Todesversorgungsleistungen, welche auf Grund einer Tätigkeit bezogen werden, die auf Grund einer Ausnahme gemäß § 5 nicht die Pflichtversicherung in der Krankenversicherung begründet; bei Bezug einer Pensionsleistung und einer Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung jedoch höchstens in der Höhe von 80% der höchstmöglichen gesetzlichen Pensionsbemessungsgrundlage.
 
 ## § 14f
 <!-- {"label":"§ 14f","id":"NOR40147430","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Beitragssatz**
 § 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
-- 1. gemäß den §§ 14a Abs. 1 Z 1 und Abs. 3 sowie 14b Abs. 1 und Abs. 3 als Beitrag 7,05%,
-- 2. gemäß den §§ 14a Abs. 1 Z 2 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 7,05%, in allen übrigen Fällen 6,4% und
+- 1. gemäß den §§ 14a Abs. 1 Z 1, Abs. 3 und 4 sowie 14b Abs. 1 und Abs. 3 als Beitrag 7,05%,
+- 2. gemäß den §§ 14a Abs. 1 Z 2, 14a Abs. 5 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 7,05%, in allen übrigen Fällen 6,4% und
 - 3. gemäß § 14a Abs 2 als Beitrag 6,4%
 der Beitragsgrundlage zu leisten.
 (2) In den Fällen des Abs. 1 sind die §§ 27a und 27d anzuwenden.
@@ -369,6 +379,12 @@ der Beitragsgrundlage zu leisten.
 **Allgemeines**
 § 14g. (1) Soweit nichts anderes bestimmt ist, sind für die Durchführung der Selbst- und der Pflichtversicherung gemäß den §§ 14a und 14b alle für die Pflichtversicherung maßgeblichen Bestimmungen anzuwenden.
 (2) Eine Selbstversicherung gemäß § 14a ist einer Pflichtversicherung gleichzuhalten.
+
+## § 14h
+<!-- {"label":"§ 14h","id":"NOR40146869","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+
+**Bezug einer besonderen Pensionsleistung**
+§ 14h. Eine besondere Pensionsleistung nach den §§ 20c, 20d oder 20e FSVG gilt für die Anwendung der Bestimmungen der §§ 14a bis 14g als Versorgungsleistung aus einer Einrichtung der gesetzlichen beruflichen Vertretung.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12098482","since":"1979-01-01"} -->
@@ -647,7 +663,12 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 
 **Beiträge zur Zusatzversicherung in der Krankenversicherung**
 § 31. (1) Versicherte, die gemäß § 9 eine Zusatzversicherung abgeschlossen haben, haben für die Dauer dieser Versicherung den Beitrag nach Maßgabe des Abs. 2 zu entrichten.
-(2) Der Beitrag gemäß Abs. 1 ist durch die Satzung festzusetzen. Er darf höchstens 100% des Beitrages der Versicherten zur Pflichtversicherung auf Grund der vorläufigen Beitragsgrundlage (§ 25a) betragen. Die Beiträge sind so festzusetzen, daß mit dem sich hieraus ergebenden Beitragsaufkommen der laufende Aufwand der Zusatzversicherung gedeckt und weiters die Ansammlung bzw. die Erhaltung einer gesonderten Barreserve in der Höhe des dreifachen durchschnittlichen Monatsaufwandes der Zusatzversicherung der letzten zwei Geschäftsjahre sichergestellt erscheint.
+(2) Der Beitrag nach Abs. 1 ist durch die Satzung festzusetzen. Er darf höchstens 100 % des Beitrages der Versicherten zur Pflichtversicherung auf Grund der vorläufigen Beitragsgrundlage (§ 25a) betragen. Unterschreitet die vorläufige Beitragsgrundlage den Betrag von 1 088 € (Anm. 1), so kommt anstelle der vorläufigen Beitragsgrundlage, dieser Betrag zur Anwendung. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2013, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Die Beiträge sind so festzusetzen, dass mit dem sich hieraus ergebenden Beitragsaufkommen der laufende Aufwand der Zusatzversicherung gedeckt und weiters die Ansammlung bzw. die Erhaltung einer gesonderten Barreserve in der Höhe des dreifachen durchschnittlichen Monatsaufwandes der Zusatzversicherung der letzten zwei Geschäftsjahre sichergestellt erscheint.
+(______________
+Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 1 118,46 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 1 143,07 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 1 173,93 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 1 202,10 €)
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40120883","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
@@ -1197,11 +1218,11 @@ gewährt werden.
 § 79. (1) Als Leistungen der Krankenversicherung sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes zu gewähren:
 - 1. Zur Früherkennung von Krankheiten: Jugendlichenuntersuchungen und Vorsorge(Gesunden)untersuchungen (§§ 88 und 89);
 - 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung (§§ 90 bis 93), erforderlichenfalls medizinische Hauskrankenpflege (§ 99) oder Anstaltspflege (§§ 95, 96, 97 und 98);
-- 3. aus dem Versicherungsfall der Mutterschaft: Mutterschaftsleistungen (§§ 102, 102a und 102d);
-(Anm.: Z 3a aufgehoben durch BGBl. I Nr. 84/2009)
+- 3. aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit: Unterstützungsleistung bei lang andauernder Krankheit (§ 104a);
+- 3a. aus dem Versicherungsfall der Mutterschaft: Mutterschaftsleistungen (§§ 102, 102a und 102d);
 - 4. Zahnbehandlung und Zahnersatz (§ 94).
 Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und der Mutterschaft sind auch die notwendigen Reise(Fahrt)- und Transportkosten (§ 103) zu gewähren.
-(2) Bei Bestand einer Zusatzversicherung (§ 9) sind Leistungen nach Maßgabe der Bestimmungen der §§ 105 bis 108 zu gewähren.
+(2) Bei Bestand einer Zusatzversicherung (§ 9) sind Leistungen nach Maßgabe der Bestimmungen der §§ 105 bis 107 zu gewähren.
 (3) Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles oder einer Berufskrankheit (§§ 175 bis 177 des Allgemeinen Sozialversicherungsgesetzes) handelt.
 
 ## § 80
@@ -1210,8 +1231,8 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 **Eintritt des Versicherungsfalles**
 § 80. Der Versicherungsfall gilt als eingetreten
 - 1. im Versicherungsfall der Krankheit mit dem Beginn der Krankheit, das ist des regelwidrigen Körper- oder Geisteszustandes, der die Krankenbehandlung notwendig macht;
-- 2. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung.
-(Anm.: Z 3 aufgehoben durch BGBl. Nr. 610/1987)
+- 2. im Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit mit dem Beginn der durch eine Krankheit im Sinne der Z 1 herbeigeführten Arbeitsunfähigkeit;
+- 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung.
 
 ## § 80a
 <!-- {"label":"§ 80a","id":"NOR40144713","since":"2012-12-14","amended_by":"BGBl. I Nr. 107/2012"} -->
@@ -1238,7 +1259,7 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (2) Auf Pflichtleistungen aus dem Versicherungsfall der Krankheit besteht auch dann ein Rechtsanspruch, wenn die Krankheit im Zeitpunkt des Entstehens der Anspruchsberechtigung bestanden hat. Das gleiche gilt für Pflichtleistungen aus dem Versicherungsfall der Mutterschaft wenn dieser bereits zu einem Zeitpunkt der vor dem Entstehen der Anspruchsberechtigung liegt, eingetreten ist und keine Anspruchsberechtigung gegenüber einem anderen gesetzlichen Krankenversicherungsträger besteht.
 (3) Die Anspruchsberechtigung auf Leistungen für mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) steht, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, den Versicherten (§ 2, § 3 Abs. 1 und 2 und § 8) zu.
 (4) Die Anspruchsberechtigung auf Pflichtleistungen erlischt, soweit in den Abs. 5 und 6 nichts anderes bestimmt wird, mit dem Ende der Versicherung.
-(5) Für Pflichtversicherte (§§ 2 und 3 Abs. 1 und 2), für deren mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) besteht über das Ende der Versicherung hinaus ein Anspruch auf Pflichtleistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft sowie auf Leistungen der chirurgischen und konservierenden Zahnbehandlung bis zur vorgesehenen Höchstdauer, längstens jedoch durch 13 Wochen, wenn der Versicherungsfall vor dem Ende der Versicherung eingetreten ist, sofern kein anderweitiger Anspruch auf Leistungen einer gesetzlichen Krankenversicherung bzw. Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
+(5) Für Pflichtversicherte (§§ 2 und 3 Abs. 1 und 2), für deren mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) besteht über das Ende der Versicherung hinaus ein Anspruch auf Pflichtleistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft sowie auf Leistungen der chirurgischen und konservierenden Zahnbehandlung bis zur vorgesehenen Höchstdauer, längstens jedoch durch 13 Wochen, wenn der Versicherungsfall vor dem Ende der Versicherung eingetreten ist, sofern kein anderweitiger Anspruch auf Leistungen einer gesetzlichen Krankenversicherung bzw. Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist. Dies gilt auch für Anspruchsberechtigte nach § 104a aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit.
 (6) Über die Bestimmungen des Abs. 5 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung längstens jedoch durch 13 Wochen zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 83
@@ -1272,8 +1293,9 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - b) zu den im § 4 Abs. 2 Z 2 genannten Personen gehört oder
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
-- e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
-(7) Eine im Abs. 2 Z 1, Abs. 4 Z 3, Abs. 8 und 8a genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet, oder eine Pension auf Grund dieser Erwerbstätigkeit bezieht; dies gilt entsprechend für eine Beschäftigung bei einer internationalen Organisation und den Bezug einer Pension auf Grund dieser Beschäftigung.
+- e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht oder
+- f) einer Berufsgruppe angehörte, die nach § 5 Abs. 1 auch von der Pflichtversicherung in der Krankenversicherung ausgenommen ist, und eine Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung aus einer Einrichtung ihrer gesetzlichen beruflichen Vertretung bezieht. Besondere Pensionsleistungen nach den §§ 20c, 20d und 20e FSVG gelten als Versorgungsleistungen.
+(7) Eine im Abs. 2 und 4 sowie Abs. 8 und 8a genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet, oder eine Pension auf Grund dieser Erwerbstätigkeit bezieht; dies gilt entsprechend für eine Beschäftigung bei einer internationalen Organisation und den Bezug einer Pension auf Grund dieser Beschäftigung.
 (8) Als Angehörige/r gilt auch eine mit der/dem Versicherten nicht verwandte Person, die seit mindestens zehn Monaten mit ihm/ihr in Hausgemeinschaft lebt und ihm/ihr seit dieser Zeit unentgeltlich den Haushalt führt, wenn eine/ein im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegattin /Ehegatte oder eingetragene Partnerin/eingetragener Partner nicht vorhanden ist. Die Angehörigeneigenschaft bleibt auch dann gewahrt, wenn die als Angehörige/r geltende Person nicht mehr in der Lage ist, den Haushalt zu führen. Angehörige/r aus diesem Grund kann nur eine einzige Person sein.
 (8a) Als Angehörige gelten auch Personen, die eine/n Versicherte/n mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter ganz überwiegender Beanspruchung ihrer Arbeitskraft nicht erwerbsmäßig in häuslicher Umgebung pflegen. Als Angehörige gelten die/der Ehegattin/Ehegatte, eingetragene Partnerin/Partner und Personen, die mit der pflegebedürftigen Person in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl-, Stief- und Pflegekinder, Wahl-, Stief- und Pflegeeltern sowie Angehörige nach Abs. 8.
 (9) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
@@ -1316,10 +1338,7 @@ Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwa
 - 1. Geldleistungen nach § 96 Abs. 2 oder
 - 2. Geldleistungen nach § 85 Abs. 2 lit. c und § 96 Abs. 2
 in Anspruch zu nehmen. Die Höhe des jeweiligen Zusatzbeitrages ist unter Bedachtnahme auf das Leistungsaufkommen und die finanzielle Leistungsfähigkeit des Versicherungsträgers durch die Satzung festzusetzen. Versicherte, die nicht ausschließlich nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind, haben abweichend von § 274 Abs. 4 die vollen Beiträge zu entrichten. Für Beginn und Ende dieser Berechtigung gilt § 9 Abs. 2 und 3 mit der Maßgabe, dass eine Erklärung im Sinne des § 9 Abs. 3 Z 1 vom Versicherten frühestens zum Ende des auf den Beginn der Berechtigung folgenden Kalenderjahres und im Übrigen jeweils zum Ende des Kalenderjahres wirksam abgegeben werden kann.
-(2) Versicherte, für die auf Grund gesamtvertraglicher und satzungsmäßiger Regelungen anstelle der Sachleistungen bare Leistungen nach § 85 Abs. 3 zweiter Satz gewährt werden, sind, soweit die Satzung dies vorsieht, berechtigt, über Antrag gegen Entrichtung eines Zusatzbeitrages
-- 1. Sachleistungen nach § 85 Abs. 3 erster Satz oder
-- 2. Sachleistungen nach § 85 Abs. 3 erster Satz unter Beibehaltung der Geldleistungen nach § 96 Abs. 2
-in Anspruch zu nehmen. Für die Höhe des jeweiligen Zusatzbeitrages gilt Abs. 1 zweiter Satz entsprechend. Für Beginn und Ende dieser Berechtigung gilt Abs. 1 dritter Satz entsprechend.
+(2) Versicherte, für die auf Grund gesamtvertraglicher und satzungsmäßiger Regelungen anstelle der Sachleistungen bare Leistungen nach § 85 Abs. 3 zweiter Satz gewährt werden, sind, soweit die Satzung dies vorsieht, berechtigt, über Antrag Sachleistungen nach § 85 Abs. 3 erster Satz unter Beibehaltung der Geldleistungen nach § 96 Abs. 2 in Anspruch zu nehmen. Für Beginn und Ende dieser Berechtigung gilt Abs. 1 vierter Satz entsprechend.
 (3) Der Versicherungsträger hat jährlich bis zum 31. März des Folgejahres, erstmals für das Kalenderjahr 2002 bis zum 31. März 2003, dem Bundesminister für soziale Sicherheit und Generationen einen Bericht darüber vorzulegen, ob und wie die Einnahmen- und Risikostruktur des Versicherungsträgers durch die Optionsmöglichkeit nach Abs. 1 und 2 beeinflusst werden.
 
 ## § 86
@@ -1612,16 +1631,20 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 (4) Die Voraussetzung des Abs. 3 entfällt, wenn
 - 1. infolge der örtlichen Lage des Betriebes eine Hilfe oder Nachbarschaftshilfe nicht herangezogen werden kann, oder
 - 2. wegen der Art der der Wöchnerin zustehenden Berechtigung zur Ausübung der die Pflichtversicherung begründenden selbständigen Erwerbstätigkeit der Einsatz einer Hilfe zur Entlastung der Wöchnerin nicht zulässig ist.
-(5) Das tägliche Wochengeld nach Abs. 3 beträgt 22,46 € (Anm. 1) und ist in den Fällen des Abs. 4 in einem Betrag im nachhinein, in allen übrigen Fällen jeweils nach Vorlage des Nachweises über den ständigen Einsatz der Hilfe im Sinne des Abs. 3 auszuzahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
+(5) Das tägliche Wochengeld nach Abs. 3 beträgt 50 € (Anm. 1) und ist in den Fällen des Abs. 4 in einem Betrag im nachhinein, in allen übrigen Fällen jeweils nach Vorlage des Nachweises über den ständigen Einsatz der Hilfe im Sinne des Abs. 3 auszuzahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2014, der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
 (6) Der Eintritt der Schwangerschaft ist dem Versicherungsträger spätestens am Beginn des dritten Monates vor der voraussichtlichen Entbindung unter Anschluß eines ärztlichen Zeugnisses über den Zeitpunkt der voraussichtlichen Entbindung zu melden. Der Versicherungsträger hat aufgrund dieser Meldung – abgesehen von den Fällen des Abs. 4 – Vorkehrungen für die Beistellung einer Hilfe im Sinne des Abs. 3 zu treffen, sofern dies nach den besonderen Umständen des Falles geboten erscheint.
 (Anm.: Abs. 7 aufgehoben durch Art. 2 Z 9, BGBl. I Nr. 101/2000)
 (8) Stirbt eine Wöchnerin bei der Entbindung oder während des Bestehens eines Anspruches auf Betriebshilfe oder Wochengeld, so ist die Leistung bis zum Ablauf der Leistungsdauer nach Abs. 1 an denjenigen weiterzugewähren, der für den Unterhalt des Kindes sorgt.
 (___________________
-Anm. 1: gemäß BGBl. II Nr. 359/2007 für 2008: 24,78 €
-gemäß BGBl. II Nr. 7/2009 für 2009: 25,57 €
-gemäß BGBl. II Nr. 450/2009 für 2010: 25,95 €
-gemäß BGBl. II Nr. 403/2010 für 2011: 26,26 €
-gemäß BGBl. II Nr. 398/2011 für 2012: 26,97 €)
+Anm. 1: gemäß BGBl. II Nr. 434/2013 für 2014: 51,20 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 52,07 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 52,69 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 53,11 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 53,96 €
+gemäß BGBl. II Nr. 329/2018, für 2019: 55,04 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 56,03 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 56,87 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 57,89 €)
 
 ## § 102d
 <!-- {"label":"§ 102d","id":"NOR40022766","since":"2005-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
@@ -1649,48 +1672,77 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 **Verwendung von Chipkarten**
 § 104. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit des Versicherungsträgers Bedacht zu nehmen. Die Einhebung erfolgt durch den Versicherungsträger.
 
+## § 104a
+<!-- {"label":"§ 104a","id":"NOR40146870","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+
+**3. Unterabschnitt**
+**Unterstützungsleistung bei lang andauernder Krankheit**
+**Unterstützungsleistung bei lang andauernder Krankheit**
+§ 104a. (1) Versicherte nach §§ 2 Abs. 1, 3 Abs. 1 Z 2 sowie 14a und 14b haben nach Maßgabe der folgenden Absätze bei Arbeitsunfähigkeit infolge Krankheit, wenn und solange der Versicherte infolge Krankheit nicht oder nur mit Gefahr der Verschlechterung seines Zustandes oder der Erkrankung seiner bisherigen Erwerbstätigkeit nachgehen kann, ab dem 43. Tag der Arbeitsunfähigkeit Anspruch auf eine tägliche Unterstützungsleistung in der Höhe von 26,97 € (Anm. 1). An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2013, der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
+________________
+(Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 27,73 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 28,40 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 28,88 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 29,23 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 29,46 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 29,93 €)
+(2) Anspruch auf Unterstützungsleistung haben
+- 1. jene in Abs. 1 genannten selbständig Erwerbstätigen, bei denen die Aufrechterhaltung ihres Betriebes von deren persönlicher Arbeitsleistung abhängt und die in ihrem Unternehmen regelmäßig keinen oder weniger als 25 Dienstnehmer/innen beschäftigen, wobei die Anzahl der Dienstnehmer/innen nach § 77a des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, zu ermitteln ist,
+- 2. bis zu einer Höchstdauer von 20 Wochen für ein und dieselbe Krankheit, auch wenn während dieser Zeit zu der Krankheit, für die eine Unterstützungsleistung zuerst gewährt wurde, eine neue Krankheit hinzugetreten ist.
+(3) Die anspruchsberechtigten Versicherten haben dem Versicherungsträger nach Ablauf von vier Wochen ab Feststellung der Arbeitsunfähigkeit innerhalb von zwei Wochen den Beginn der ärztlicherseits festgestellten Arbeitsunfähigkeit zu melden. Erfolgt die Meldung nicht innerhalb dieser Fristen, so zählt der auf das Einlangen der Meldung folgende Tag als erster Tag der Arbeitsunfähigkeit. Der Fortbestand der Arbeitsunfähigkeit ist vom behandelnden Arzt vierzehntägig bestätigen zu lassen und innerhalb einer Woche ab Bestätigung dem Versicherungsträger vorzulegen. Bei einer Meldung des Fortbestandes der Arbeitsunfähigkeit nach § 106 Abs. 2 ist keine gesonderte Meldung erforderlich. Das Ende der Arbeitsunfähigkeit ist dem Versicherungsträger unverzüglich mitzuteilen.
+(4) Werden die in Abs. 2 Z 1 genannten Personen nach Beendigung des Bezuges einer Unterstützungsleistung vor Ablauf der Höchstdauer von 20 Wochen neuerlich, und zwar innerhalb einer Frist von 26 Wochen, infolge der Krankheit, für die bereits eine Unterstützungsleistung gewährt wurde, arbeitsunfähig, so gilt dies als Fortsetzung und sind diese Zeiten zur Feststellung der Höchstdauer zusammenzurechnen.
+(5) Wurde bereits für 20 Wochen hintereinander oder insgesamt für ein und dieselbe Krankheit eine Unterstützungsleistung bezogen, entsteht ein neuer Anspruch für dieselbe Krankheit erst wieder, wenn in der Zwischenzeit mindestens 26 Wochen einer den Anspruch auf Unterstützungsleistung eröffnenden gesetzlichen Krankenversicherung oder einer sonstigen gesetzlichen Krankenversicherung vorliegen.
+(6) Der Hauptverband der österreichischen Sozialversicherungsträger hat der Sozialversicherungsanstalt der gewerblichen Wirtschaft die Daten zur Feststellung der Betriebsgröße nach Abs. 2 Z 1 elektronisch zur Verfügung zu stellen.
+
+## § 104b
+<!-- {"label":"§ 104b","id":"NOR40146871","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+
+**Ruhen des Anspruches auf Unterstützungsleistung**
+§ 104b. (1) Der Anspruch auf Unterstützungsleistung ruht, solange den Meldeverpflichtungen nach § 104a Abs. 3 dritter Satz nicht nachgekommen wird.
+(2) In Fällen, in denen die persönlichen Verhältnisse des Versicherten oder das Vorliegen besonderer Gründe für die nicht rechtzeitige Meldung der Arbeitsunfähigkeit es gerechtfertigt erscheinen lassen, kann die Satzung die Unterstützungsleistung bei nicht rechtzeitiger Meldung auch für die zurückliegende Zeit vorsehen.
+(3) Durch die Satzung kann ferner bestimmt werden, dass die Unterstützungsleistung auf Dauer oder für eine bestimmte Zeit zur Gänze oder teilweise ruht, wenn der Versicherte
+- 1. einer Ladung zum Chef(Vertrauens)arzt ohne wichtigen Grund nicht Folge leistet oder
+- 2. wiederholt Bestimmungen der Krankenordnung oder Anordnungen des behandelnden Arztes verletzt hat,
+in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
+(4) Zeiträume des Ruhens werden auf die Höchstdauer nach § 104a Abs. 2 Z 2 angerechnet.
+
 ## § 105
 <!-- {"label":"§ 105","id":"NOR40146866","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
-**3. Unterabschnitt**
-**Leistungen bei Bestand einer Zusatzversicherung auf Kranken- und Taggeld**
-**Umfang der Leistungen; Anspruchsberechtigung**
-§ 105. (1) Die Leistungen bei Bestand einer Zusatzversicherung auf Kranken- und Taggeld (§ 9) umfassen
-- 1. Krankengeld gemäß § 106;
-- 2. Taggeld gemäß § 108.
-(2) Die Anspruchsberechtigung auf Leistungen gemäß Abs. 1 entsteht nach Ablauf von sechs Monaten ab Beginn der Zusatzversicherung. Das Erfordernis der Erfüllung der Wartezeit entfällt, wenn die Leistung gemäß Abs. 1 infolge eines Arbeitsunfalles, der nach dem Antrag auf Zusatzversicherung eingetreten ist, gebührt. Bei Feststellung der Anspruchsberechtigung hat eine Unterbrechung der Zusatzversicherung wegen einer Ausnahme von der Pflichtversicherung in der Krankenversicherung in der Dauer von weniger als 12 Monaten außer Betracht zu bleiben. Die Anspruchsberechtigung auf Leistungen der Zusatzversicherung endet mit dem Ende der Zusatzversicherung.
+**4. Unterabschnitt**
+**Leistungen bei Bestand einer Zusatzversicherung auf Krankengeld**
+**Leistung, Anspruchsberechtigung**
+§ 105. (1) Als Leistung bei Bestand einer Zusatzversicherung auf Krankengeld (§ 9) wird Krankengeld nach Maßgabe der folgenden Bestimmungen erbracht.
+(2) Die Anspruchsberechtigung auf Krankengeld nach Abs. 1 entsteht nach Ablauf von sechs Monaten ab Beginn der Zusatzversicherung. Das Erfordernis der Erfüllung der Wartezeit entfällt, wenn Krankengeld infolge eines Arbeitsunfalles, der nach dem Antrag auf Zusatzversicherung eingetreten ist, gebührt. Bei Feststellung der Anspruchsberechtigung hat eine Unterbrechung der Zusatzversicherung wegen einer Ausnahme von der Pflichtversicherung in der Krankenversicherung in der Dauer von weniger als 12 Monaten außer Betracht zu bleiben. Die Anspruchsberechtigung auf Krankengeld endet mit dem Ende der Zusatzversicherung.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40146867","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Krankengeld**
-§ 106. (1) Bei Arbeitsunfähigkeit infolge Krankheit gebührt vom vierten Tag der Arbeitsunfähigkeit an ein tägliches Krankengeld.
-(2) Die anspruchsberechtigten Versicherten haben den Beginn der ärztlicherseits festgestellten Arbeitsunfähigkeit infolge Krankheit dem Versicherungsträger innerhalb einer Woche zu melden.
-(3) Arbeitsunfähigkeit liegt vor, wenn und solange der Anspruchsberechtigte infolge Krankheit nicht oder nur mit Gefahr der Verschlechterung seines Zustandes oder der Erkrankung fähig ist, seiner bisherigen Beschäftigung nachzugehen.
-(4) Krankengeld ist bis zur Höchstdauer von 26 Wochen für ein und dieselbe Krankheit, auch wenn während dieser Zeit zu der Krankheit, für die Krankengeld zuerst gewährt wurde, eine neue Krankheit hinzugetreten ist, zu gewähren. Werden anspruchsberechtigte Versicherte nach Beendigung des Krankengeldbezuges vor Ablauf der Höchstdauer neuerlich, und zwar innerhalb einer Frist von zwölf Monaten, infolge der Krankheit, für die bereits Krankengeld gewährt wurde, arbeitsunfähig, so sind diese Zeiten zur Feststellung der Höchstdauer zusammenzurechnen.
-(5) Anspruchsberechtigte Versicherte, die bereits für 26 Wochen hintereinander oder insgesamt für ein und dieselbe Krankheit Krankengeld bezogen haben, erlangen erst wieder nach Ablauf von einem Jahr (gerechnet vom Tag der Aussteuerung gemäß Abs. 4 an) für dieselbe Krankheit, für die der weggefallene Anspruch auf Krankengeld bestanden hat, einen neuen Anspruch in dem im Abs. 4 angeführten Ausmaß.
-(6) Die Satzung kann die im Abs. 4 vorgesehene Höchstdauer auf 52 Wochen verlängern.
-(7) Das tägliche Krankengeld wird durch die Satzung festgesetzt und darf 80 v. H. der vorläufige Beitragsgrundlage (§ 25a), geteilt durch 30, nicht überschreiten.
+§ 106. (1) Bei Arbeitsunfähigkeit infolge Krankheit, wenn und solange der Versicherte infolge Krankheit nicht oder nur mit Gefahr der Verschlechterung seines Zustandes oder der Erkrankung seiner bisherigen Erwerbstätigkeit nachgehen kann, gebührt vom vierten Tag der Arbeitsunfähigkeit an ein tägliches Krankengeld.
+(2) Die anspruchsberechtigten Versicherten haben dem Versicherungsträger innerhalb einer Woche ab Feststellung der Arbeitsunfähigkeit den Beginn der ärztlicherseits festgestellten Arbeitsunfähigkeit zu melden. Der Fortbestand der Arbeitsunfähigkeit ist vom behandelnden Arzt vierzehntägig bestätigen zu lassen und innerhalb einer Woche dem Versicherungsträger vorzulegen. Das Ende der Arbeitsunfähigkeit ist dem Versicherungsträger unverzüglich mitzuteilen.
+(3) Krankengeld ist bis zur Höchstdauer von 26 Wochen für ein und dieselbe Krankheit, auch wenn während dieser Zeit zu der Krankheit, für die Krankengeld zuerst gewährt wurde, eine neue Krankheit hinzugetreten ist, zu gewähren. Auf die Höchstdauer sind die ersten drei Tage der Arbeitsunfähigkeit anzurechnen. Werden anspruchsberechtigte Versicherte nach Beendigung des Krankengeldbezuges vor Ablauf der Höchstdauer neuerlich, und zwar innerhalb einer Frist von 26 Wochen, infolge der Krankheit, für die bereits Krankengeld gewährt wurde, arbeitsunfähig, so gilt dies als Fortsetzung und sind diese Zeiten zur Feststellung der Höchstdauer zusammenzurechnen.
+(4) Anspruchsberechtigte Versicherte, die bereits für 26 Wochen hintereinander oder insgesamt für ein und dieselbe Krankheit Krankengeld bezogen haben, erlangen erst wieder nach Ablauf von 26 Wochen (gerechnet vom Tag der Aussteuerung nach Abs. 3 an) für dieselbe Krankheit, für die der weggefallene Anspruch auf Krankengeld bestanden hat, einen neuen Anspruch in dem im Abs. 3 angeführten Ausmaß.
+(5) Die Satzung kann die im Abs. 3 erster Satz vorgesehene Höchstdauer auf 52 Wochen verlängern.
+(6) Das tägliche Krankengeld wird durch die Satzung festgesetzt und darf 80 % der vorläufigen Beitragsgrundlage (§ 25a), geteilt durch 30, nicht überschreiten. Es gebührt jedoch mindestens in Höhe von 26,97 € (Anm. 1). An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2013, der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
+_________________
+Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 27,73 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 28,40 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 28,88 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 29,23 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 29,46 €)
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40146868","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Ruhen des Anspruches auf Krankengeld**
-§ 107. (1) Der Anspruch auf Krankengeld ruht:
-- 1. solange die Arbeitsunfähigkeit dem Versicherungsträger nicht gemeldet ist;
-- 2. solange der Versicherte auf Rechnung eines Versicherungsträgers Anstaltspflege erhält oder auf Rechnung eines Versicherungsträgers bzw. eines Bundesamtes für Soziales und Behindertenwesen in einem Genesungs-, Erholungs- oder Kurheim oder einer Sonderkrankenanstalt untergebracht ist oder Anspruch auf Ersatz der Pflegegebühren einem Versicherungsträger gegenüber hat, für die Dauer dieses Aufenthaltes.
-(2) Das Ruhen gemäß Abs. 1 Z. 1 tritt nicht ein, wenn die Arbeitsunfähigkeit innerhalb einer Woche nach Beginn gemeldet wird. In Fällen, in denen die persönlichen Verhältnisse des Versicherten oder das Vorliegen besonderer Gründe für die nicht rechtzeitige Meldung der Arbeitsunfähigkeit es gerechtfertigt erscheinen lassen, kann die Satzung das Krankengeld bei nicht rechtzeitiger Meldung auch für die zurückliegende Zeit, für längstens vier Wochen vor der Meldung, vorsehen.
-(3) Durch die Satzung kann ferner bestimmt werden, daß das Krankengeld auf Dauer oder für eine bestimmte Zeit zur Gänze oder teilweise ruht, wenn der Versicherte
+§ 107. (1) Der Anspruch auf Krankengeld ruht, solange den Meldeverpflichtungen nach § 106 Abs. 2 nicht nachgekommen wird.
+(2) In Fällen, in denen die persönlichen Verhältnisse des Versicherten oder das Vorliegen besonderer Gründe für die nicht rechtzeitige Meldung der Arbeitsunfähigkeit es gerechtfertigt erscheinen lassen, kann die Satzung das Krankengeld bei nicht rechtzeitiger Meldung auch für die zurückliegende Zeit vorsehen.
+(3) Durch die Satzung kann ferner bestimmt werden, dass das Krankengeld auf Dauer oder für eine bestimmte Zeit zur Gänze oder teilweise ruht, wenn der Versicherte
 - 1. einer Ladung zum Chef(Vertrauens)arzt ohne wichtigen Grund nicht Folge leistet oder
 - 2. wiederholt Bestimmungen der Krankenordnung oder Anordnungen des behandelnden Arztes verletzt hat,
 in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
-
-## § 108
-<!-- {"label":"§ 108","id":"NOR12098590","since":"1979-01-01"} -->
-
-**Taggeld**
-§ 108. (1) Solange das Krankengeld gemäß § 107 Abs. 1 Z. 2 ruht, gebührt an Stelle des Krankengeldes ein Taggeld. Das Taggeld ist mindestens in der Höhe des sich gemäß § 106 ergebenden Krankengeldes zu gewähren. Durch die Satzung kann das Taggeld erhöht werden. Es darf höchstens in der doppelten Höhe des Krankengeldes gewährt werden.
-(2) Der Zeitraum, für den Taggeld gemäß Abs. 1 gewährt wird, ist auf die Höchstdauer des Krankengeldanspruches anzurechnen.
+(4) Zeiträume des Ruhens werden auf die Höchstdauer nach § 106 angerechnet.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR12098593","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -2826,6 +2878,12 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 
 **Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
 § 182a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+
+## § 182b
+<!-- {"label":"§ 182b","id":"NOR40146872","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+
+**Ermittlung des Aufwandersatzes für Unterstützungsleistungen nach § 104a**
+§ 182b. Zur Ermittlung des Aufwandersatzes nach § 319b ASVG für Unterstützungsleistungen nach § 104a hat der Versicherungsträger einen eigenen Rechenkreis und eine nach Einzelfällen aufgegliederte Dokumentation vorzusehen. Der Versicherungsträger hat weiters quartalsmäßig, erstmals zum Stichtag 31. März 2013, der Allgemeinen Unfallversicherungsanstalt eine Aufstellung über die Entwicklung der Krankenstandstage, Krankheitsursachen und Leistungsauszahlungen (Fallmanagement) zu übermitteln. Der Allgemeinen Unfallversicherungsanstalt ist auf Verlangen Einsicht in die Unterlagen zu gewähren.
 
 ## § 183
 <!-- {"label":"§ 183","id":"NOR40027130","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
