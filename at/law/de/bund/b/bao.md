@@ -57,7 +57,7 @@ language_status: "official"
 - 2. Nebenansprüche (§ 3 Abs. 1 und 2) sind Einnahmen der sie erhebenden Körperschaften öffentlichen Rechts.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40104625","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40145047","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **A. Entstehung des Abgabenanspruches.**
 § 4. (1) Der Abgabenanspruch entsteht, sobald der Tatbestand verwirklicht ist, an den das Gesetz die Abgabepflicht knüpft.
@@ -103,8 +103,14 @@ angegebene Zeitpunkt.
 § 9. (1) Die in den §§ 80 ff. bezeichneten Vertreter haften neben den durch sie vertretenen Abgabepflichtigen für die diese treffenden Abgaben insoweit, als die Abgaben infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können.
 (2) Notare, Rechtsanwälte und Wirtschaftstreuhänder haften wegen Handlungen, die sie in Ausübung ihres Berufes bei der Beratung in Abgabensachen vorgenommen haben, gemäß Abs. 1 nur dann, wenn diese Handlungen eine Verletzung ihrer Berufspflichten enthalten. Ob eine solche Verletzung der Berufspflichten vorliegt, ist auf Anzeige der Abgabenbehörde im Disziplinarverfahren zu entscheiden.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40143757","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+
+§ 9a. (1) Soweit Personen auf die Erfüllung der Pflichten der Abgabepflichtigen und der in den §§ 80 ff bezeichneten Vertreter tatsächlich Einfluss nehmen, haben sie diesen Einfluss dahingehend auszuüben, dass diese Pflichten erfüllt werden.
+(2) Die in Abs. 1 bezeichneten Personen haften für Abgaben insoweit, als die Abgaben infolge ihrer Einflussnahme nicht eingebracht werden können. § 9 Abs. 2 gilt sinngemäß.
+
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12056841","since":"1998-01-10"} -->
+<!-- {"label":"§ 10","id":"NOR12043781","since":"1962-01-01"} -->
 
 § 10. Für Zwangs- und Ordnungs- und Mutwillensstrafen, die gegen Parteienvertreter, ausgenommen Notare, Rechtsanwälte und Wirtschaftstreuhänder, verhängt werden, haftet der Vertretene.
 
@@ -332,7 +338,7 @@ Die Anzeigepflicht gemäß § 41 Abs. 3 besteht gegenüber den Abgabenbehörden,
 § 42. Die tatsächliche Geschäftsführung einer Körperschaft muß auf ausschließliche und unmittelbare Erfüllung des gemeinnützigen, mildtätigen oder kirchlichen Zweckes eingestellt sein und den Bestimmungen entsprechen, die die Satzung aufstellt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12043814","since":"1962-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40145049","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 43. Die Satzung (§ 41) und die tatsächliche Geschäftsführung (§ 42) müssen, um die Voraussetzung für eine abgabenrechtliche Begünstigung zu schaffen, den Erfordernissen dieses Bundesgesetzes bei der Körperschaftsteuer und bei der Gewerbesteuer während des ganzen Veranlagungszeitraumes, bei den übrigen Abgaben im Zeitpunkt der Entstehung der Abgabenschuld entsprechen.
 
@@ -503,7 +509,7 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 (2) Ist zweifelhaft, wer zur Vertretung eines Nachlasses befugt ist, oder wer beim Wegfall einer juristischen Person oder eines dieser ähnlichen Gebildes oder eines sonst verbleibenden Vermögens vertretungsbefugt ist, gilt Abs. 1 sinngemäß.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40104643","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 83","id":"NOR40145053","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 83. (1) Die Parteien und ihre gesetzlichen Vertreter können sich, sofern nicht ihr persönliches Erscheinen ausdrücklich gefordert wird, durch eigenberechtigte natürliche Personen, juristische Personen oder eingetragene Personengesellschaften vertreten lassen, die sich durch eine schriftliche Vollmacht auszuweisen haben.
 (2) Inhalt und Umfang der Vertretungsbefugnis des Bevollmächtigten richten sich nach der Vollmacht; hierüber sowie über den Bestand der Vertretungsbefugnis auftauchende Zweifel sind nach den Vorschriften des bürgerlichen Rechtes zu beurteilen. Die Abgabenbehörde hat die Behebung etwaiger Mängel unter sinngemäßer Anwendung der Bestimmungen des § 85 Abs. 2 von Amts wegen zu veranlassen.
@@ -834,6 +840,13 @@ Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Fü
   - b) gemäß § 85 Abs. 2 als zurückgenommen erklärt oder
   - c) vor Beginn der Bearbeitung zurückgenommen wird.
 
+## § 118a
+<!-- {"label":"§ 118a","id":"NOR40143749","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+
+**Forschungsbestätigung**
+§ 118a. (1) § 118 gilt sinngemäß für bescheidmäßige Bestätigungen über das Vorliegen der Voraussetzungen des § 108c Abs. 2 Z 1 EStG 1988 im Rahmen der eigenbetrieblichen Forschung und experimentellen Entwicklung, wenn nach der Antragstellung ein Gutachten bei der Forschungsförderungsgesellschaft mbH angefordert und in der Folge dem Finanzamt übermittelt wird, welches die Beurteilung zum Gegenstand hat, inwieweit unter Zugrundelegung der vom Steuerpflichtigen bekanntgegebenen Informationen die Voraussetzungen des § 108c Abs. 2 Z 1 EStG 1988 erfüllt sind. § 108c Abs. 8 EStG 1988 gilt entsprechend.
+(2) Der Verwaltungskostenbeitrag (§ 118 Abs. 10) beträgt 1 000 Euro. Im Fall des § 118 Abs. 11 beträgt der Verwaltungskostenbeitrag 200 Euro.
+
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12043892","since":"1962-01-01"} -->
 
@@ -843,7 +856,7 @@ Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Fü
 (2) Der Offenlegung dienen insbesondere die Abgabenerklärungen, Anmeldungen, Anzeigen, Abrechnungen und sonstige Anbringen des Abgabepflichtigen, welche die Grundlage für abgabenrechtliche Feststellungen, für die Festsetzung der Abgaben, für die Freistellung von diesen oder für Begünstigungen bilden oder die Berechnungsgrundlagen der nach einer Selbstberechnung des Abgabepflichtigen zu entrichtenden Abgaben bekanntgeben.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40115712","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 120","id":"NOR40145154","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **2. Anzeigepflicht.**
 § 120. (1) Die Abgabepflichtigen haben dem Finanzamt alle Umstände anzuzeigen, die hinsichtlich der Einkommensteuer, der Körperschaftsteuer, der Umsatzsteuer oder Abgaben vom Vermögen die persönliche Abgabepflicht begründen, ändern oder beendigen. Sie haben dem Finanzamt auch den Wegfall von Voraussetzungen für die Befreiung von einer solchen Abgabe anzuzeigen.
@@ -1136,7 +1149,7 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40105815","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 158","id":"NOR40145060","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **E. Beistandspflicht.**
 § 158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
@@ -1158,7 +1171,7 @@ automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeug
 § 159. § 158 Abs. 1 gilt auch für Ersuchschreiben an Notare, soweit sich das Ersuchen auf die Tätigkeit der Notare im Rahmen ihres gesetzlichen Wirkungskreises als Gerichtskommissäre oder auf Notariatsakte mit Ausnahme der noch nicht kundgemachten letztwilligen Anordnungen bezieht. Die Beantwortung solcher Ersuchschreiben darf nicht mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit abgelehnt werden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40115716","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 160","id":"NOR40145061","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß § 13 und § 18 Abs. 1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer, Stiftungseingangssteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß § 12 Grunderwerbsteuergesetz 1987, § 3 Abs. 5 Stiftungseingangssteuergesetz oder § 23a Abs. 6 Erbschafts- und Schenkungssteuergesetz 1955 vorliegt.
 (2) Eintragungen von Vorgängen in das Firmenbuch, die Gegenstand der Gesellschaftsteuer sind, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Gesellschaftsteuer Bedenken nicht entgegenstehen, oder wenn eine Selbstberechnungserklärung gemäß § 10a Abs. 6 Kapitalverkehrsteuergesetz vorliegt. Eintragungen in das Firmenbuch über geleistete Einzahlungen auf das Gesellschaftskapital einer Kapitalgesellschaft sind hievon ausgenommen.
@@ -1233,7 +1246,7 @@ automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeug
 - 3. Organe des Bundes und der übrigen Gebietskörperschaften, wenn sie durch ihre Aussage das ihnen obliegende Amtsgeheimnis verletzen würden, insofern sie der Pflicht zur Geheimhaltung nicht entbunden sind.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR40104663","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 171","id":"NOR40145062","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 171. (1) Die Aussage darf von einem Zeugen verweigert werden
 - a) wenn er ein Angehöriger (§ 25) des Abgabepflichtigen ist;
@@ -1303,7 +1316,7 @@ automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeug
 (2) Der Anspruch (Abs. 1) ist bei sonstigem Verlust binnen zwei Wochen ab Erstattung des Gutachtens oder, wenn dieses entfällt, nach Entlassung des Sachverständigen mündlich oder schriftlich bei der Behörde geltend zu machen, bei der der Sachverständige vernommen worden ist. Hierüber ist der Sachverständige zu belehren. § 176 Abs. 2 letzter Satz gilt sinngemäß.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR12043956","since":"1962-01-01"} -->
+<!-- {"label":"§ 182","id":"NOR40145063","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **e) Augenschein.**
 § 182. (1) Zur Aufklärung der Sache kann die Abgabenbehörde auch einen Augenschein, nötigenfalls mit Zuziehung von Sachverständigen, vornehmen.
@@ -1341,7 +1354,7 @@ automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeug
 (4) Die Gemeinden sind für Zwecke der Erhebung der Grundsteuer berechtigt, nach Maßgabe der technischen Möglichkeiten auf automationsunterstütztem Weg Einsicht in die Berechnungsgrundlagen des Einheitswertes zu nehmen.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR12043726","since":"1988-07-30"} -->
+<!-- {"label":"§ 187","id":"NOR12043961","since":"1962-01-01"} -->
 
 § 187. Gesondert festgestellt werden die Einkünfte
 - 1. aus Land- und Forstwirtschaft, wenn das Lagefinanzamt (§ 53 Abs. 1 lit. a),
@@ -1368,20 +1381,20 @@ wenn an den Einkünften mehrere Personen beteiligt sind.
 (5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so gilt dies als Feststellung (Abs. 1) und steht der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den übrigen, denen Einkünfte zugerechnet werden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR12043703","since":"1987-07-18"} -->
+<!-- {"label":"§ 189","id":"NOR12043963","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
 
 § 189. (1) Der gemeine Wert für inländische Aktien, für Anteile an inländischen Gesellschaften mit beschränkter Haftung und für inländische Genußscheine kann einheitlich und gesondert festgestellt werden, wenn für diese Anteile oder Genußscheine keine Steuerkurswerte festgesetzt worden sind und die Anteile oder Genußscheine im Inland auch keinen Kurswert haben.
 (2) Die Feststellung (Abs. 1) hat auf Antrag zu erfolgen, kann aber auch von Amts wegen getroffen werden. Zur Antragstellung sind die Gesellschaften, um deren Anteile oder Genußscheine es sich handelt, sowie diejenigen, denen diese Anteile oder Genußscheine gehören, berechtigt.
 (3) Abs. 1 und 2 sind sinngemäß auf Partizipationsscheine (§ 75 Abs. 4 Bewertungsgesetz 1955, BGBl. Nr. 148) anzuwenden.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR12054963","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 190","id":"NOR40145065","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 190. (1) Auf Feststellungen gemäß §§ 185 bis 189 finden die für die Festsetzung der Abgaben geltenden Vorschriften sinngemäß Anwendung. Die für die vorgenannten Feststellungen geltenden Vorschriften sind sinngemäß für Bescheide anzuwenden, mit denen ausgesprochen wird, daß solche Feststellungen zu unterbleiben haben.
 (2) Gesonderte Feststellungen sind, auch wenn sie mit der Festsetzung eines Steuermeßbetrages oder mit der Abgabenfestsetzung in einem Bescheid vereinigt sind, selbständig anfechtbar.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40143752","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 191","id":"NOR40145066","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 191. (1) Der Feststellungsbescheid ergeht
 - a) in den Fällen des § 186: an denjenigen, dem die wirtschaftliche Einheit (Untereinheit) zugerechnet wird, wenn jedoch am Gegenstand der Feststellung mehrere beteiligt sind, an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, an der die Beteiligung im Feststellungszeitpunkt bestanden hat;
@@ -1534,7 +1547,7 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 § 205b. Für Landes- und Gemeindeabgaben gilt § 205a nicht.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40047419","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 206","id":"NOR40145071","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 206. Die Abgabenbehörde kann von der Festsetzung von Abgaben ganz oder teilweise Abstand nehmen,
 - a) soweit Abgabepflichtige von den Folgen eines durch höhere Gewalt ausgelösten Notstandes betroffen werden, vor allem soweit abgabepflichtige Vorgänge durch Katastrophenschäden (insbesondere Hochwasser-, Erdrutsch-, Vermurungs- und Lawinenschäden) veranlasst worden sind;
@@ -1552,15 +1565,15 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (5) Abs. 2 zweiter Satz gilt sinngemäß für Abgaben, deren vorsätzliche Verkürzung nicht in den Anwendungsbereich des Finanzstrafgesetzes fällt.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40130709","since":"2011-09-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 208","id":"NOR40143753","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 § 208. (1) Die Verjährung beginnt
 - a) in den Fällen des § 207 Abs. 2 mit dem Ablauf des Jahres, in dem der Abgabenanspruch entstanden ist, soweit nicht im Abs. 2 ein anderer Zeitpunkt bestimmt wird;
 - b) in den Fällen des § 207 Abs. 3 mit dem Ablauf des Jahres, in dem die Voraussetzung für die Verhängung der genannten Strafen oder für die Anforderung der Kostenersätze entstanden ist;
 - c) in den Fällen des § 207 Abs. 4 mit dem Ablauf des Jahres, in dem die rückzufordernden Beihilfen, Erstattungen, Vergütungen oder Abgeltungen geleistet wurden;
 - d) in den Fällen des § 200 mit dem Ablauf des Jahres, in dem die Ungewißheit beseitigt wurde;
-- e) in den Fällen des Eintritts eines rückwirkenden Ereignisses im Sinn des § 295a mit Ablauf des Jahres, in dem das Ereignis eingetreten ist;
-- f) in den Fällen des § 293c mit dem Ablauf des Jahres, in dem der Abgabenbehörde die Erfüllung der Tatbestandsvoraussetzungen des § 293c bekannt wird.
+- e) in den Fällen des Eintritts eines rückwirkenden Ereignisses im Sinn des § 295a mit Ablauf des Jahres, in dem das Ereignis eingetreten ist.
+(Anm.: lit. f) aufgehoben durch BGBl. I Nr. 112/2012)
 (2) Bei der Erbschafts- und Schenkungssteuer unterliegenden Erwerben von Todes wegen oder Zweckzuwendungen von Todes wegen beginnt die Verjährung frühestens mit Ablauf des Jahres, in dem die Abgabenbehörde vom Erwerb oder von der Zweckzuwendung Kenntnis erlangt.
 
 ## § 209
@@ -1667,7 +1680,7 @@ Aussetzungszinsen in Höhe von zwei Prozent über dem jeweils geltenden Basiszin
 - 4. Abweichend von § 212a Abs. 9 zweiter Satz sind Aussetzungszinsen, die den Betrag von zehn Euro nicht erreichen, nicht festzusetzen.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR12056850","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 213","id":"NOR40145075","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 213. (1) Bei den von derselben Abgabenbehörde wiederkehrend zu erhebenden Abgaben und den zu diesen Abgaben zu erhebenden Nebenansprüchen ist, soweit im folgenden nicht anderes bestimmt ist, für jeden Abgabepflichtigen, bei Gesamtschuldverhältnissen für die Gesamtheit der zur Zahlung Verpflichteten, die Gebarung (Lastschriften, Zahlungen und alle sonstigen ohne Rücksicht aus welchem Anlaß entstandenen Gutschriften) in laufender Rechnung zusammengefaßt zu verbuchen.
 (2) Bei den anderen als den im Abs. 1 genannten Abgaben ist die Gebarung für jeden Abgabepflichtigen, bei Gesamtschuldverhältnissen für die Gesamtheit der zur Zahlung Verpflichteten, nach den einzelnen Abgaben getrennt oder zusammengefaßt, jedoch abgesondert von den im Abs. 1 genannten Abgaben zu verbuchen.
@@ -1777,7 +1790,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 § 226. Abgabenschuldigkeiten, die nicht spätestens am Fälligkeitstag entrichtet werden, sind in dem von der Abgabenbehörde festgesetzten Ausmaß vollstreckbar; solange die Voraussetzungen für die Selbstberechnung einer Abgabe durch den Abgabepflichtigen ohne abgabenbehördliche Festsetzung gegeben sind, tritt an die Stelle des festgesetzten Betrages der selbst berechnete und der Abgabenbehörde bekanntgegebene Betrag. Dies gilt sinngemäß, wenn nach den Abgabenvorschriften die Selbstberechnung einer Abgabe einem abgabenrechtlich Haftungspflichtigen obliegt.
 
 ## § 227
-<!-- {"label":"§ 227","id":"NOR40104678","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 227","id":"NOR40145078","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 227. (1) Vollstreckbar gewordene Abgabenschuldigkeiten sind einzumahnen.
 (2) Die Mahnung wird durch Zustellung eines Mahnschreibens (Mahnerlagscheines) vollzogen, in dem der Abgabepflichtige unter Hinweis auf die eingetretene Vollstreckbarkeit aufgefordert wird, die Abgabenschuld binnen zwei Wochen, von der Zustellung an gerechnet, zu bezahlen (Mahnklausel). Ein Nachweis der Zustellung des Mahnschreibens ist nicht erforderlich; bei Postversand wird die Zustellung des Mahnschreibens am dritten Tag nach der Aufgabe zur Post vermutet.
@@ -1799,12 +1812,12 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 - 2. Wird eine vollstreckbar gewordene Abgabenschuldigkeit erstmals eingemahnt, ohne dass dies erforderlich gewesen wäre, so kann eine Mahngebühr festgesetzt werden; Z 1 gilt sinngemäß.
 
 ## § 228
-<!-- {"label":"§ 228","id":"NOR40104680","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 228","id":"NOR40145079","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 228. Auf Abgabenschuldigkeiten, die infolge einer Umbuchung gemäß § 214 Abs. 7, einer Rückzahlung gemäß § 241 Abs. 1 oder deswegen wiederaufleben, weil eine unrichtige oder nachträglich unrichtig gewordene Verbuchung der Gebarung rückgängig gemacht wird, ist § 227 mit Ausnahme des Abs. 4 anzuwenden. Eine Mahnung ist jedoch nicht erforderlich, wenn dem Abgabepflichtigen spätestens eine Woche vor dem Ablauf der Nachfrist gemäß § 210 Abs. 5 eine Verständigung (Buchungsmitteilung, Lastschriftanzeige) zugesendet wurde, die ihn über Art, Höhe und Zeitpunkt der Zahlungsverpflichtung unterrichtet.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR12044005","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 229","id":"NOR40145080","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 **1. Rückstandsausweis.**
@@ -2183,14 +2196,14 @@ ist auch die Abgabenbehörde erster Instanz, deren Bescheid mit Berufung angefoc
 (3) Von der Abgabenbehörde erster Instanz erlassene Aussetzungsbescheide (Abs. 1) verlieren ihre Wirksamkeit, sobald die Partei (§ 78) die Fortsetzung des Berufungsverfahrens beantragt.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40130712","since":"2011-09-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 282","id":"NOR40143754","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 § 282. (1) Die Entscheidung über Berufungen obliegt namens des Berufungssenates dem Referenten (§ 270 Abs. 3), außer
 - 1. in der Berufung (§ 250), im Vorlageantrag (§ 276 Abs. 2) oder in der Beitrittserklärung (§ 258 Abs. 1) wird die Entscheidung durch den gesamten Berufungssenat beantragt oder
 - 2. der Referent verlangt, dass der gesamte Berufungssenat zu entscheiden hat.
 Ein Verlangen nach Z 2 ist zulässig, wenn die zu entscheidenden Fragen besondere Schwierigkeiten tatsächlicher oder rechtlicher Art aufweisen oder wenn der Entscheidung grundsätzliche Bedeutung zukommt. Ein solches Verlangen ist weiters zulässig, wenn die Verbindung von Berufungen, über die der gesamte Berufungssenat zu entscheiden hat, mit Berufungen, über die ansonsten der Referent namens des Berufungssenates zu entscheiden hätte, zu einem gemeinsamen Verfahren insbesondere zur Vereinfachung und Beschleunigung des Verfahrens zweckmäßig ist. Das Verlangen ist zu begründen; es kann bis zur Bekanntgabe (§ 97) der Entscheidung über die Berufung gestellt werden.
 (2) Obliegt die Entscheidung über Berufungen dem gesamten Berufungssenat (§ 270 Abs. 5), so können die der Abgabenbehörde zweiter Instanz gemäß § 279 Abs. 1 und 2 eingeräumten Rechte zunächst vom Referenten ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§ 85 Abs. 2), Gegenstandsloserklärungsbescheiden (§ 256 Abs. 3) und von Aufträgen gemäß § 86a Abs. 1 sowie die Verfügung der Aussetzung der Entscheidung gemäß § 281 Abs. 1.
-(3) Berichtigungen (§ 293, § 293b und § 293c) und Aufhebungen (§ 300) der gemäß Abs. 1 oder 2 ergangenen Bescheide obliegen dem Referenten, wenn jedoch der gesamte Berufungssenat entschieden hat, dem Berufungssenat.
+(3) Berichtigungen (§ 293 und § 293b) und Aufhebungen (§ 300) der gemäß Abs. 1 oder 2 ergangenen Bescheide obliegen dem Referenten, wenn jedoch der gesamte Berufungssenat entschieden hat, dem Berufungssenat.
 (4) Die gemäß Abs. 1 oder 2 ergehenden Bescheide wirken wie Bescheide des gesamten Berufungssenates.
 
 ## § 283
@@ -2292,11 +2305,6 @@ Ein Verlangen nach Z 2 ist zulässig, wenn die zu entscheidenden Fragen besonder
 <!-- {"label":"§ 293b","id":"NOR40032044","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
 § 293b. Die Abgabenbehörde kann auf Antrag einer Partei (§ 78) oder von Amts wegen einen Bescheid insoweit berichtigen, als seine Rechtswidrigkeit auf der Übernahme offensichtlicher Unrichtigkeiten aus Abgabenerklärungen beruht.
-
-## § 293c
-<!-- {"label":"§ 293c","id":"NOR40130715","since":"2011-09-01"} -->
-
-§ 293c. Die Abgabenbehörde kann auf Antrag einer Partei (§ 78) oder von Amts wegen einen Abgaben- oder Feststellungsbescheid insoweit berichtigen, als in ihm ein Sachverhalt nicht mehr berücksichtigt werden darf, der sich in der Folge bei der- oder denselben Partei(en) mehrfach oder gar nicht abgabenrechtlich auswirkt, obwohl seine einmalige Berücksichtigung in einer periodenübergreifenden Betrachtung geboten wäre.
 
 ## § 294
 <!-- {"label":"§ 294","id":"NOR40032045","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
