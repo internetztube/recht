@@ -106,6 +106,11 @@ des im § 5 Abs. 2 vorgesehenen Betrages zu Grunde zu legen ist.
 § 9. (1) Der Präsident des Nationalrates und der Präsident des Bundesrates haben auf Grund der Meldungen gemäß § 6 Abs. 2 Z 2 und Abs. 3 Unv-Transparenz-G eine öffentliche Liste zu führen, in der die von den Abgeordneten zum Nationalrat sowie die von den Bundesräten gemeldeten Tätigkeiten unter Angabe des Rechtsträgers einzutragen sind. Die Summe der Einkommen ist entsprechend den Kategorien des § 6 Abs. 6 Unv-Transparenz-G zu veröffentlichen. Einkommen aus Vermögen sind nicht zu berücksichtigen.
 (2) Abs. 1 gilt für Abgeordnete zu den Landtagen mit der Maßgabe, dass die Liste vom Präsidenten des jeweiligen Landtages zu führen ist.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40140712","since":"2013-01-01"} -->
+
+§ 9a. (1) Der Präsident des Nationalrates und der Präsident des Bundesrates haben die auf Grund der Meldungen gemäß §§ 2 Abs. 3a sowie 6 Abs. 2 Z 3 Unv-Transparenz-G gemeldeten leitenden ehrenamtlichen Tätigkeiten bei den auf der Homepage des Parlaments veröffentlichten Lebensläufen zu veröffentlichen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12016205","since":"1997-08-01"} -->
 
