@@ -137,24 +137,60 @@ sind nach den nach den Bestimmungen des 3. Hauptstücks des Landesbeamten-Besold
 (3) Die Abs. 1 und 2 sind auf Dienstreisen insoweit nicht anzuwenden, als ihre Kosten vom Land unmittelbar getragen werden (Staatsreisen).
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40002206","since":"2002-01-01","amended_by":"LGBl. Nr. 14/2002"} -->
+<!-- {"label":"§ 11","id":"LBG40014145","since":"2013-01-01","amended_by":"LGBl. Nr. 7/2013"} -->
 
 **4. Abschnitt**
 **Pensionsversicherung**
 **§ 11**
 **Pensionsversicherungsbeitrag**
 (1) Das Organ hat für jeden Kalendermonat seiner Funktion oder der Bezugsfortzahlung gemäß § 6 im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 12,55 % des Bezuges (einschließlich der Sonderzahlung) oder einer allfälligen Bezugsfortzahlung an das Land zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG) anzuwenden.
-(2) Abs. 1 und die §§ 12 und 13 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
+(1a) Abweichend von Abs. 1 gelten für den Pensionsversicherungsbeitrag der Organe der in der folgenden Tabelle angeführten Geburtsjahrgänge die sich aus folgender Tabelle ergebenden Prozentsätze:
+Der Beitragssatz beträgt für Organe der Geburtsjahrgänge
+ab 1985 10,35%
+- 1984 10,40%
+- 1983 10,45%
+- 1982 10,49%
+- 1981 10,54%
+- 1980 10,59%
+- 1979 10,64%
+- 1978 10,69%
+- 1977 10,74%
+- 1976 10,79%
+- 1975 10,84%
+- 1974 10,89%
+- 1973 10,94%
+- 1972 10,98%
+- 1971 11,03%
+- 1970 11,08%
+- 1969 11,13%
+- 1968 11,18%
+- 1967 11,23%
+- 1966 11,28%
+- 1965 11,33%
+- 1964 11,38%
+- 1963 11,42%
+- 1962 11,47%
+- 1961 11,52%
+- 1960 11,57%
+- 1959 11,62%
+- 1958 11,67%
+- 1957 11,72%
+- 1956 11,77%
+- 1955 11,82%
+(2) Abs. 1 und 1a und die §§ 12 und 13 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40002207","since":"2002-01-01","amended_by":"LGBl. Nr. 14/2002"} -->
+<!-- {"label":"§ 12","id":"LBG40014146","since":"2013-01-01","amended_by":"LGBl. Nr. 7/2013"} -->
 
 **§ 12**
 **Anrechnungsbetrag**
-(1) Endet der Anspruch auf Bezüge oder auf Bezugsfortzahlung nach diesem Gesetz, so hat das Land an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten.
-(2) War das Organ bis zu dem im Abs. 1 angeführten Zeitpunkt nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten.
-(3) Der Anrechnungsbetrag beträgt 23,6 % der Beitragsgrundlage gemäß § 11 für jeden Monat des Anspruches auf Bezug oder auf Bezugsfortzahlung. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen. Für jene Kalendermonate, für die von dem Organ ein Pensionsversicherungsbeitrag in der Höhe von 11,75 % des Bezuges oder der Bezugsfortzahlung an das Land geleistet wurde, beträgt der Anrechnungsbetrag 22,8 % der Beitragsgrundlage gemäß § 11.
-(4) Der Anrechnungsbetrag ist binnen sechs Monaten nach dem im Abs. 1 angeführten Zeitpunkt zu leisten.
+(1) Das Land hat an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten. Als Pensionsversicherungsträger gelten auch die Versorgungseinrichtungen der gesetzlichen beruflichen Vertretungen der nach § 5 des Gewerblichen Sozialversicherungsgesetzes von der Pensionsversicherung ausgenommenen Personen.
+(2) War das Organ bislang nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt zu leisten.
+(3) Der Anrechnungsbetrag beträgt
+- 1. für Organe der im § 11 Abs. 1a angeführten Geburtsjahrgänge 22,8%,
+- 2. für alle übrigen Organe 23,6%
+der Beitragsgrundlage gemäß § 11 für jeden Monat des Anspruchs auf Bezug oder auf Bezugsfortzahlung. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen. Für jene Kalendermonate, für die von dem Organ ein Pensionsversicherungsbeitrag in der Höhe von 11,75 % des Bezuges oder der Bezugsfortzahlung an das Land geleistet wurde, beträgt der Anrechnungsbetrag 22,8 % der Beitragsgrundlage gemäß § 11.
+(4) Der Anrechnungsbetrag ist jeweils für einen Kalendermonat, ein Kalenderhalbjahr oder ein Kalenderjahr zu leisten, und zwar spätestens am letzten Tag des Kalendermonats, Kalenderhalbjahres oder Kalenderjahres. Endet der Anspruch auf Bezüge oder auf Bezugsfortzahlung nach diesem Gesetz, so ist der Anrechnungsbetrag bei monatlicher Leistung innerhalb eines Monats, ansonsten innerhalb von drei Monaten nach dem Beendigungszeitpunkt zu leisten.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG12007114","since":"1998-07-01"} -->
@@ -216,3 +252,11 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 - 1. § 2 Abs 1, § 3 Abs. 4, § 6 Abs. 1a, § 10 Abs. 1, § 12 Abs. 1, 2 und 4, § 17 Z 1 bis 5, § 19 Abs. 2 und die Überschrift zum 6. Abschnitt mit 1. Juli 2012,
 - 2. § 11 Abs. 1a und 2, § 12 Abs. 3 und § 19 Abs. 1 mit 1. Jänner 2013.
 (4) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für die Kalenderjahre 2010, 2011, 2012 und 2013 nach § 11 Abs. 14, 15, 16, 17, 18, 19 und 20 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
+
+## § 19
+<!-- {"label":"§ 19","id":"LBG40014152","since":"2013-01-01","amended_by":"LGBl. Nr. 7/2013"} -->
+
+**§ 19**
+**Übergangsbestimmungen zur Novelle LGBl. Nr. 7/2013**
+(1) Abweichend von § 12 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 7/2013 ist der Bemessung des Anrechnungsbetrags für Kalendermonate vor dem 1. Jänner 2013 § 12 Abs. 3 in der bis zum Ablauf des 31. Dezember 2012 geltenden Fassung zugrunde zu legen.
+(2) Abweichend von § 12 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 7/2013 ist der Leistung des Anrechnungsbetrags für Kalendermonate vor dem 1. Juli 2012 § 12 Abs. 1, 2 und 4 in der bis zum Ablauf des 30. Juni 2012 geltenden Fassung zugrunde zu legen.
