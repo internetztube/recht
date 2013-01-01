@@ -712,7 +712,7 @@ Artikel 50d. (1) Das Nähere zu den Art. 50b und 50c Abs. 2 und 3 bestimmt das B
 (3) Zur Mitwirkung in Angelegenheiten des Europäischen Stabilitätsmechanismus wählt der mit der Vorberatung von Bundesfinanzgesetzen betraute Ausschuss des Nationalrates ständige Unterausschüsse. Jedem dieser ständigen Unterausschüsse muss mindestens ein Mitglied jeder im Hauptausschuss des Nationalrates vertretenen Partei angehören. Zuständigkeiten des Nationalrates nach Abs. 2, Art. 50b und 50c können durch das Bundesgesetz über die Geschäftsordnung des Nationalrates diesen ständigen Unterausschüssen übertragen werden. Das Bundesgesetz über die Geschäftsordnung des Nationalrates hat Vorsorge zu treffen, dass die ständigen Unterausschüsse jederzeit einberufen werden und zusammentreten können. Wird der Nationalrat nach Art. 29 Abs. 1 vom Bundespräsidenten aufgelöst, so obliegt den ständigen Unterausschüssen die Mitwirkung in Angelegenheiten des Europäischen Stabilitätsmechanismus.
 
 ## Art. 51
-<!-- {"label":"Art. 51","id":"NOR40094602","since":"2009-01-01","amended_by":"BGBl. I Nr. 1/2008"} -->
+<!-- {"label":"Art. 51","id":"NOR40094603","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2008"} -->
 
 Artikel51. (1) Der Nationalrat beschließt das Bundesfinanzrahmengesetz sowie innerhalb dessen Grenzen das Bundesfinanzgesetz; den Beratungen ist der jeweilige Entwurf der Bundesregierung zugrunde zu legen.
 (2) Die Bundesregierung hat dem Nationalrat jährlich spätestens bis zu einem in einem Bundesgesetz festgesetzten Zeitpunkt den Entwurf eines Bundesfinanzrahmengesetzes oder den Entwurf eines Bundesgesetzes, mit dem das Bundesfinanzrahmengesetz geändert wird, vorzulegen. Das Bundesfinanzrahmengesetz hat für das folgende Finanzjahr und die drei nächstfolgenden Finanzjahre Obergrenzen der vom Nationalrat im jeweiligen Bundesfinanzgesetz zu genehmigenden Mittelverwendung auf der Ebene von Rubriken sowie die Grundzüge des Personalplanes zu enthalten; ausgenommen hievon sind die Mittelverwendungen für die Rückzahlung von Finanzschulden und zur vorübergehenden Kassenstärkung eingegangene Geldverbindlichkeiten sowie die Mittelverwendungen infolge eines Kapitalaustausches bei Währungstauschverträgen. Für weitere Untergliederungen sind Obergrenzen für das folgende Finanzjahr und die drei nächstfolgenden Finanzjahre vorzusehen.
@@ -734,7 +734,7 @@ Artikel 51a. (1) Hat die Bundesregierung dem Nationalrat nicht rechtzeitig (Art.
 (4) Hat der Nationalrat für ein Finanzjahr kein Bundesfinanzgesetz beschlossen und trifft er auch keine vorläufige Vorsorge durch Bundesgesetz, so ist der Bundeshaushalt nach den Bestimmungen des zuletzt beschlossenen Bundesfinanzgesetzes zu führen. Finanzschulden können dann nur bis zur Hälfte der jeweils vorgesehenen Höchstbeträge und kurzfristige Verpflichtungen zur vorübergehenden Kassenstärkung bis zur Höhe der jeweils vorgesehenen Höchstbeträge eingegangen werden.
 
 ## Art. 51b
-<!-- {"label":"Art. 51b","id":"NOR40094605","since":"2009-01-01","amended_by":"BGBl. I Nr. 1/2008"} -->
+<!-- {"label":"Art. 51b","id":"NOR40094606","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2008"} -->
 
 Artikel51b. (1) Ausgaben, die im Bundesfinanzgesetz ihrer Art nach nicht vorgesehen sind (außerplanmäßige Ausgaben) oder die eine Überschreitung von Ausgabenansätzen des Bundesfinanzgesetzes erfordern (überplanmäßige Ausgaben), dürfen im Rahmen der Haushaltsführung nur auf Grund bundesfinanzgesetzlicher Ermächtigungen geleistet werden.
 (2) Bei Gefahr im Verzug dürfen jedoch auf Grund einer Verordnung der Bundesregierung im Einvernehmen mit dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuss des Nationalrates unvorhersehbare und unabweisbare
@@ -750,10 +750,21 @@ erforderlich werden. Die Zustimmung auf Grund der Bestimmungen dieses Absatzes d
 (5) Der Bundesminister für Finanzen hat die Mitglieder der Bundesregierung und die übrigen haushaltsleitenden Organe regelmäßig über den Budgetvollzug zu informieren.
 
 ## Art. 51c
-<!-- {"label":"Art. 51c","id":"NOR40045775","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 51c","id":"NOR40094607","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2008"} -->
 
-Artikel51c. (1) Die Mitwirkung des Nationalrates an der Haushaltsführung gemäß Art.51b und Abs.2 obliegt dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuss des Nationalrates. Dieser kann bestimmte Aufgaben einem ständigen Unterausschuss übertragen, dem auch die Mitwirkung an der Haushaltsführung obliegt, wenn der Nationalrat vom Bundespräsidenten nach Art.29 Abs.1 aufgelöst wird. Der mit der Vorberatung von Bundesfinanzgesetzen betraute Ausschuss bzw. sein Ständiger Unterausschuss sind auch außerhalb der Tagungen des Nationalrates (Art.28) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt. Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
-(2) Der Bundesminister für Finanzen hat dem im Abs.1 genannten Ausschuss des Nationalrates über die gemäß Art.51a Abs.2 sowie Art.51b Abs.2 bis 4 getroffenen Maßnahmen vierteljährlich zu berichten. Weitere Berichte sind diesem Ausschuss nach Maßgabe besonderer bundesgesetzlicher Vorschriften zu übermitteln.
+Artikel 51c. (1) Mittelverwendungen, die im Bundesfinanzgesetz nicht vorgesehen sind oder die die vom Nationalrat genehmigten Mittelverwendungen überschreiten, dürfen im Rahmen der Haushaltsführung nur auf Grund bundesfinanzgesetzlicher Ermächtigung geleistet werden.
+(2) Der Nationalrat kann im Bundesfinanzgesetz den Bundesminister für Finanzen ermächtigen, der Überschreitung der im Bundesfinanzgesetz vorgesehenen Mittelverwendungen zuzustimmen. Diese Ermächtigung darf nur erteilt werden, sofern die Überschreitung sachlich an Bedingungen geknüpft und ziffernmäßig bestimmt oder errechenbar ist. Darüber hinaus dürfen mit Zustimmung des Bundesministers für Finanzen Überschreitungen der im Bundesfinanzgesetz vorgesehenen Mittelverwendungen erfolgen, wenn diese
+- 1. auf Grund einer gesetzlichen Verpflichtung,
+- 2. aus einer bestehenden Finanzschuld oder auf Grund von Währungstauschverträgen oder
+- 3. auf Grund einer bereits im Zeitpunkt des Inkrafttretens des Bundesfinanzgesetzes bestehenden sonstigen Verpflichtung
+erforderlich werden. Die Zustimmung auf Grund der Bestimmungen dieses Absatzes darf nur im Falle eines unvorhergesehenen Erfordernisses und nur insoweit erteilt werden, als die Bedeckung sichergestellt ist und die jeweils verbindlich geltenden Obergrenzen gemäß Art. 51 Abs. 2 und 6 für das jeweilige Finanzjahr nicht überschritten werden. Der Bundesminister für Finanzen kann die auf Grund der Bestimmungen dieses Absatzes erteilten Ermächtigungen zur Zustimmung zu Überschreitungen vorgesehener Mittelverwendungen – ausgenommen jene gemäß Z 2 – im Einvernehmen mit dem zuständigen haushaltsleitenden Organ an Leiter von Dienststellen übertragen, sofern dies für die Umsetzung einer wirkungsorientierten Verwaltung erforderlich ist.
+(3) Der Bundesminister für Finanzen hat dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuss des Nationalrates über die gemäß Abs. 2 getroffenen Maßnahmen vierteljährlich zu berichten.
+
+## Art. 51d
+<!-- {"label":"Art. 51d","id":"NOR40094608","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2008"} -->
+
+Artikel 51d. (1) Die Mitwirkung des Nationalrates an der Haushaltsführung obliegt dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuss des Nationalrates. Dieser kann bestimmte Aufgaben einem ständigen Unterausschuss übertragen, dem auch die Mitwirkung an der Haushaltsführung obliegt, wenn der Nationalrat vom Bundespräsidenten gemäß Art. 29 Abs. 1 aufgelöst wird. Der mit der Vorberatung von Bundesfinanzgesetzen betraute Ausschuss und sein ständiger Unterausschuss sind auch außerhalb der Tagungen des Nationalrates (Art. 28) einzuberufen, wenn sich die Notwendigkeit dazu ergibt. Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
+(2) Weitere über Art. 51b Abs. 2 und 51c Abs. 3 hinausgehende Berichte sind dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuss des Nationalrates nach Maßgabe besonderer bundesgesetzlicher Vorschriften zu übermitteln.
 
 ## Art. 52
 <!-- {"label":"Art. 52","id":"NOR40094609","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
