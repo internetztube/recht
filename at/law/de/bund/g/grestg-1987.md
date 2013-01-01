@@ -177,17 +177,13 @@ die am Erwerbsvorgang beteiligten Personen.
 <!-- {"label":"§ 12","id":"NOR40144770","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2013"} -->
 
 **Selbstberechnungserklärung**
-§ 12. Der Parteienvertreter ist befugt, unter Verwendung des amtlichen Vordrucks gegenüber dem Grundbuchsgericht je Erwerbsvorgang zu erklären, daß eine Selbstberechnung gemäß § 11 vorgenommen worden ist und die Grunderwerbsteuer sowie die Eintragungsgebühr nach dem Gerichtsgebührengesetz gemäß § 13 abgeführt werden. Auf der Selbstberechnungserklärung sind überdies anzugeben
-- 1. der Wert, der der Selbstberechnung der Eintragungsgebühr nach dem Gerichtsgebührengesetz zugrunde gelegt worden ist (Bemessungsgrundlage),
-- 2. der Betrag der selbst berechneten Eintragungsgebühr,
-- 3. die Erklärung, daß die Eintragungsgebühr nicht zurückgezahlt und kein Antrag auf Zurückzahlung der Eintragungsgebühr gestellt worden ist. Diese Erklärung ist vom Parteienvertreter nach seinem Wissensstand zum Zeitpunkt der Ausstellung der Erklärung abzugeben.
-Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn keine Grunderwerbsteuer bzw. Eintragungsgebühr anfällt.
+§ 12. Der Parteienvertreter ist befugt, gegenüber dem Grundbuchsgericht je Erwerbsvorgang zu erklären, dass eine Selbstberechnung gemäß § 11 vorgenommen worden ist und die Grunderwerbsteuer gemäß § 13 abgeführt wird. Die Erklärung, dass eine Selbstberechnung gemäß § 11 vorgenommen worden ist, muss auch dann abgegeben werden, wenn keine Grunderwerbsteuer anfällt; von dieser Verpflichtung sind nur Erwerbsvorgänge gemäß § 3 Abs. 1 Z 1 lit b ausgenommen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40144771","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2013"} -->
 
 **Erhebung der Steuer bei Selbstberechnung**
-§ 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt vorzulegen. Die Selbstberechnung und Anmeldung hat elektronisch zu erfolgen. Ist über einen der in der elektronischen Anmeldung enthaltenen Erwerbsvorgänge eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunde lesend zuzugreifen. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Selbstberechnung und Anmeldung durch Verordnung näher zu regeln, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren beziehen, im Einvernehmen mit dem Bundesminister für Justiz. Aus der Anmeldung muss sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer und die Eintragungsgebühren nach dem Gerichtsgebührengesetz selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung.
+§ 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt vorzulegen. Die Selbstberechnung und Anmeldung hat elektronisch zu erfolgen. Ist über einen der in der elektronischen Anmeldung enthaltenen Erwerbsvorgänge eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunde lesend zuzugreifen. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Selbstberechnung und Anmeldung durch Verordnung näher zu regeln, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren beziehen. Aus der Anmeldung muss sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung.
 (2) Ist über den Erwerbsvorgang eine Schrift errichtet worden, so ist darauf der Umstand der Selbstberechnung und der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) zu vermerken.
 (3) Ein gemäß § 201 BAO festgesetzter Steuerbetrag hat den im Abs. 1 genannten Fälligkeitstag. Die selbstzuberechnende Steuer ist spätestens am Fälligkeitstag zu entrichten.
 (4) Die Parteienvertreter haften für die Entrichtung der selbstberechneten Steuer.
@@ -198,12 +194,6 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 **Aufbewahrung, Überprüfung**
 § 15. (1) Der Parteienvertreter hat die Abschriften (Durchschriften) der Erklärungen (§ 12) und die Abschriften (Durchschriften, Gleichschriften) der über den Erwerbsvorgang ausgefertigten Schriften sieben Jahre aufzubewahren. Im Übrigen ist § 132 BAO anzuwenden.
 (2) Das Finanzamt ist befugt, Prüfungen hinsichtlich sämtlicher in der Anmeldung enthaltenen Angaben durchzuführen.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR40162271","since":"2014-05-31","amended_by":"BGBl. I Nr. 36/2014"} -->
-
-**Mitteilungspflicht**
-§ 16. Stellt sich die Unrichtigkeit der Bemessungsgrundlage für die Selbstberechnung bei der Grunderwerbsteuer oder eine unrichtige Entrichtung der selbstberechneten Eintragungsgebühr nach dem Gerichtsgebührengesetz (Fehlbetrag nach § 4 Abs. 5a des Gerichtsgebührengesetzes) heraus, so hat das Finanzamt ohne unnötigen Aufschub dem Grundbuchsgericht die richtige Bemessungsgrundlage oder den zu entrichtenden Betrag an selbstberechneter Eintragungsgebühr mitzuteilen. Dies gilt sinngemäß, wenn eine Selbstberechnungserklärung ausgestellt worden ist, aber eine Selbstberechnung der Eintragungsgebühr unterblieben ist.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40105821","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
