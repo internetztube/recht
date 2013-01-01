@@ -648,6 +648,16 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (2) Die Höhe des für den Nachkauf von Zeiten nach § 53 Abs. 2 lit. h und i PG 1965 zu entrichtenden besonderen Pensionsbeitrages richtet sich für vor dem 1. Jänner 1955 geborene Bundestheaterbedienstete nach § 18g Abs. 4 bis 7 und für nach dem 31. Dezember 1954 geborene Bundestheaterbedienstete nach § 21b Abs. 1 in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung, wenn der Nachkauf bzw. die nachträgliche Anrechnung spätestens bis zum Ablauf des Tages der Kundmachung dieses Bundesgesetzes beantragt wird.
 (3) Für Bundestheaterbedienstete, die die Voraussetzungen für die Versetzung in den Ruhestand nach § 2b Abs. 1 und 2 Z 3 in Verbindung mit § 18g vor dem 1. Februar 2011 erfüllen, entfällt die Verpflichtung zur Leistung eines besonderen Pensionsbeitrages für Zeiten gemäß § 18g Abs. 3 Z 2.
 
+## § 18p
+<!-- {"label":"§ 18p","id":"NOR40137728","since":"2013-01-01"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 35/2012**
+§ 18p. Die Zahl „480“ in § 2f Abs. 1 wird für Pensionsantritte, die in den in der linken Spalte angeführten Zeiträumen erfolgen, durch die in der rechten Spalte angeführte Zahl ersetzt:
+| 1. Jänner 2013 bis 31. Dezember 2013 | 456 |
+| 1. Jänner 2014 bis 31. Dezember 2014 | 462 |
+| 1. Jänner 2015 bis 31. Dezember 2015 | 468 |
+| 1. Jänner 2016 bis 31. Dezember 2016 | 474 |
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40085964","since":"2007-01-01","amended_by":"BGBl. I Nr. 170/2006"} -->
 
