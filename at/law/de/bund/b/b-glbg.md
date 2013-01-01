@@ -102,6 +102,7 @@ eine weniger günstige Behandlung erfährt.
 - 1. die Anzahl der Frauen und die Anzahl der Männer in der jeweiligen Verwendungs-, Entlohnungs- oder Gehaltsgruppe und
 - 2. das Medianeinkommen von vollbeschäftigten Frauen und Männern in der jeweiligen Verwendungs-, Entlohnungs- oder Gehaltsgruppe
 zu enthalten.
+Das Einkommen von Teilzeitbeschäftigten ist auf Vollzeitbeschäftigung und jenes von unterjährig beschäftigten Dienstnehmerinnen und Dienstnehmern auf Jahresbeschäftigung hochzurechnen.
 (2) Der Bericht ist derart zu anonymisieren, dass keine Rückschlüsse auf Einzelpersonen möglich sind.
 (3) Der Bericht ist unverzüglich nach seiner Fertigstellung von der Bundeskanzlerin oder vom Bundeskanzler auf der Website des Bundeskanzleramtes zu veröffentlichen und den Leiterinnen und Leitern der Zentralstellen zu übermitteln. Von den Leiterinnen und Leitern der Zentralstelle ist der Bericht an die zuständigen Zentralausschüsse weiterzuleiten.
 (4) Für Dienstnehmerinnen und Dienstnehmer, für die es kein anzuwendendes Verwendungs-, Entlohnungs- oder Gehaltsgruppenschema gibt, gilt abweichend von Abs. 1 und 3, dass
