@@ -62,7 +62,7 @@ language_status: "official"
   - b) beim Eingang aus Drittgebieten der Ort, an dem die Tabakwaren in sinngemäßer Anwendung von Art. 40 des Zollkodex zu gestellen sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40124363","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40143731","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
@@ -70,7 +70,7 @@ language_status: "official"
   - a) wenn die Tabaksteuerschuld nach dem 31. Dezember 2010 und vor dem 1. Juli 2011 entsteht, 42% des Kleinverkaufspreises (§ 5) und 32 Euro je 1 000 Stück;
   - b) wenn die Tabaksteuerschuld nach dem 30. Juni 2011 und vor dem 1. Jänner 2012 entsteht, 42% des Kleinverkaufspreises (§ 5) und 34 Euro je 1 000 Stück;
   - c) wenn die Tabaksteuerschuld nach dem 31. Dezember 2011 entsteht, 42% des Kleinverkaufspreises (§ 5) und 35 Euro je 1 000 Stück;
-- 2. für Zigarren und Zigarillos 13% des Kleinverkaufspreises, mindestens aber 40 Euro je 1 000 Stück;
+- 2. für Zigarren und Zigarillos 13% des Kleinverkaufspreises, mindestens aber 100 Euro je 1 000 Stück;
 - 3. für Feinschnitt
   - a) wenn die Tabaksteuerschuld nach dem 31. Dezember 2010 und vor dem 1. Jänner 2012 entsteht, 50% des Kleinverkaufspreises, mindestens aber 47,50 Euro je Kilogramm;
   - b) wenn die Tabaksteuerschuld nach dem 31. Dezember 2011 entsteht, 54% des Kleinverkaufspreises, mindestens aber 60 Euro je Kilogramm;
