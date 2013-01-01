@@ -56,6 +56,11 @@ language_status: "official"
 - 4. alle Interessen wahrzunehmen, die im Zusammenhang mit den von ihnen zu besorgenden Geschäften der obersten Bundesverwaltung hinsichtlich der Besorgung der den Ländern verfassungsmäßig übertragenen Sachgebiete von Bedeutung sind, sowie auf die wechselseitige Koordinierung der Vollziehung des Bundes und der Länder Bedacht zu nehmen;
 (2) Sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann die Bundesregierung zu den ihr nach den bestehenden gesetzlichen Vorschriften obliegenden Akten der Vollziehung, sofern ihr diese nicht durch Bundesverfassungsgesetz vorbehalten sind, auch den zuständigen Bundesminister ermächtigen.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40103926","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+
+§ 3a. Die Bundesminister haben in geeigneter Weise dafür Sorge zu tragen, dass die ihren Bundesministerien nachgeordneten Verwaltungsbehörden, Ämter und Einrichtungen des Bundes so strukturiert sind, dass sie den Grundsätzen der Wirkungsorientierung, Effizienz und Transparenz gemäß Art. 51 Abs. 8 B-VG dienen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12011674","since":"1986-02-21"} -->
 
@@ -81,7 +86,7 @@ language_status: "official"
 (BGBl. Nr. 617/1983, Art. I Z 2)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40137555","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40137554","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Abschnitt III**
 **Einrichtung der Bundesministerien**
