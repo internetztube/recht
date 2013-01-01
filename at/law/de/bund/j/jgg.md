@@ -181,11 +181,11 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 § 31. Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gelten für Jugendstrafsachen die allgemeinen Vorschriften für das Strafverfahren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40093027","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 32","id":"NOR40145197","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
 
 **Besondere Verfahrensbestimmungen**
 § 32. (1) Die Bestimmungen über das Abwesenheitsverfahren sind bei jugendlichen Angeklagten bei sonstiger Nichtigkeit nicht anzuwenden. Ist der Angeklagte zur Hauptverhandlung nicht erschienen, so ist diese zu vertagen und gegebenenfalls die Vorführung des Angeklagten anzuordnen. Ist der Angeklagte jedoch flüchtig oder unbekannten Aufenthalts, so ist gemäß § 197 Abs. 1 StPO vorzugehen.
-(2) Ein Protokollsvermerk (§§ 271a Abs. 3 und 458 Abs. 2 StPO) ist im Falle eines Schuldspruchs unter Vorbehalt der Strafe nicht zulässig.
+(2) Ein Protokollsvermerk (§§ 271 Abs. 1a, 271a Abs. 3 StPO) ist im Falle eines Schuldspruchs unter Vorbehalt der Strafe nicht zulässig.
 (3) Die Kriminalpolizei hat der Staatsanwaltschaft auch zu berichten (§ 100 StPO), wenn ein Unmündiger im Verdacht steht, eine strafbare Handlung begangen zu haben.
 
 ## § 33
@@ -224,10 +224,10 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (4) Von der Festnahme eines Jugendlichen, der nicht sogleich wieder freigelassen werden kann, sind ohne unnötigen Aufschub jedenfalls ein Erziehungsberechtigter oder ein mit dem Jugendlichen in Hausgemeinschaft lebender Angehöriger sowie ein für den Jugendlichen allenfalls bereits bestellter Bewährungshelfer und der Jugendwohlfahrtsträger zu verständigen, es sei denn, daß der Jugendliche dem aus einem triftigen Grund widerspricht.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40093031","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 36","id":"NOR40145198","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
 
 § 36. (1) Muß die Haft verhängt werden, so ist sie womöglich in einer besonderen Abteilung der Justizanstalt zu vollziehen. Für die Festnahme gelten, soweit im folgenden nichts anderes bestimmt ist, die allgemeinen Vorschriften.
-(2) Nach Fällung des Urteils erster Instanz kann die Vollzugsdirektion anordnen, dass die Haft mit Zustimmung des Jugendlichen auch in einer Sonderanstalt für Jugendliche vollzogen wird, wenn eine dort zu vollziehende Freiheitsstrafe zu erwarten ist und Nachteile für das Strafverfahren und für den Jugendlichen nicht zu befürchten sind. Vor einer Änderung des Haftortes ist der Staatsanwaltschaft, dem Gericht und dem gesetzlichen Vertreter Gelegenheit zur Stellungnahme zu geben.
+(2) Eine Änderung des Haftortes (§ 183 Abs. 3 StPO) ist nur insofern zulässig, als die Zuständigkeit einer Sonderanstalt für Jugendliche angeordnet wird.
 (3) Jugendliche Häftlinge sind, soweit nicht wegen ihres körperlichen, geistigen oder seelischen Zustandes eine Ausnahme geboten ist, von erwachsenen Häftlingen abzusondern und jedenfalls von solchen Gefangenen zu trennen, von denen ein schädlicher Einfluß zu befürchten ist. Von der Verwahrung in Einzelhaft ist abzusehen, wenn davon ein Nachteil für den Verhafteten zu besorgen wäre und er ohne Gefahr für seine Mitgefangenen mit anderen gemeinsam verwahrt werden kann.
 (4) Jugendliche Häftlinge sind zu beschäftigen und, soweit es möglich und tunlich ist, zu unterrichten.
 
@@ -403,7 +403,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 § 57. Der Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen an Jugendlichen hat in den nach den §§ 158 und 159 des Strafvollzugsgesetzes für den Vollzug dieser Maßnahmen an Erwachsenen bestimmten Anstalten oder in den für den Strafvollzug an Jugendlichen bestimmten Anstalten oder Abteilungen zu erfolgen. Die Bestimmung der Anstalt obliegt der Vollzugsdirektion (§ 161 des Strafvollzugsgesetzes). § 55 Abs. 2 bis 6 gilt dem Sinne nach hinsichtlich der Trennung der im Vollzug einer vorbeugenden Maßnahme untergebrachten Jugendlichen von Erwachsenen und von jugendlichen Strafgefangenen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40114236","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 58","id":"NOR40145199","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
 
 **Behandlung jugendlicher Strafgefangener**
 § 58. (1) Bei Ausführungen und Überstellungen ist darauf Bedacht zu nehmen, daß der Strafgefangene möglichst nicht vor der Öffentlichkeit bloßgestellt wird. Wenn nicht im einzelnen Fall Bedenken bestehen, sind Ausführungen und Überstellungen von Beamten in Zivilkleidung durchzuführen. Weibliche Gefangene sind nach Möglichkeit von Beamtinnen zu begleiten.
@@ -412,7 +412,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (4) Jugendliche Strafgefangene sind nur mit Arbeiten zu beschäftigen, die auch erzieherisch nützlich sind. Sie sind insbesondere auch zu Arbeiten im Freien heranzuziehen. Zu Arbeiten außerhalb der Anstalt dürfen jugendliche Strafgefangene nur verwendet werden, wenn sie dabei der Öffentlichkeit nicht in einer Weise ausgesetzt sind, die geeignet ist, ihr Ehrgefühl abzustumpfen. Die tägliche Arbeitszeit ist durch mindestens zwei längere Erholungspausen zu unterbrechen.
 (5) In den Sonderanstalten haben die Strafgefangenen regelmäßigen Unterricht zu erhalten. In anderen Anstalten zum Vollzug von Freiheitsstrafen ist im Jugendstrafvollzug Unterricht zu erteilen, soweit das möglich und tunlich ist. Der Unterricht hat die Beseitigung von Mängeln der Pflichtschulbildung der Strafgefangenen anzustreben und darüber hinaus ihre Allgemeinbildung zu fördern. Die Erfolge des Unterrichtes sind in geeigneter Weise festzustellen. Die Zeit des Unterrichtes ist in die Arbeitszeit einzurechnen.
 (6) § 91 StVG ist auf jugendliche Strafgefangene mit der Maßgabe anzuwenden, dass sie einmal im Vierteljahr eine Sendung von Nahrungs- und Genussmitteln im Gewicht von drei Kilogramm oder mehrere solche Sendungen erhalten dürfen, die dieses Gesamtgewicht nicht übersteigen. Die Sendungen dürfen keine Gegenstände enthalten, von denen eine Gefahr für die Gesundheit des jugendlichen Strafgefangenen oder sonst für die Sicherheit und Ordnung in der Anstalt zu befürchten wäre. Diese Sendungen dürfen auch in Abwesenheit des jugendlichen Strafgefangenen geöffnet und geprüft werden. Der zulässige Inhalt solcher Sendungen ist in der Hausordnung (§ 25 StVG) festzulegen. Der Anstaltsleiter kann den betroffenen jugendlichen Strafgefangenen vom Empfang dieser Sendungen im Fall des Missbrauchs ausschließen. In diesem Fall ist § 91 Abs. 2 zweiter Satz StVG sinngemäß anzuwenden.
-(7) Jugendliche Strafgefangene dürfen wenigstens jede Woche einen Besuch in der Dauer von einer Stunde empfangen.
+(7) Jugendliche Strafgefangene dürfen wenigstens jede Woche einen Besuch in der Dauer von einer Stunde empfangen. Einem jugendlichen Strafgefangenen ist, soweit die zum Zeitpunkt des Strafantrittes zu verbüßende Strafzeit vier Wochen übersteigt, bei Bedarf zum Zweck des Besuchsempfangs Gelegenheit zum Aufenthalt in einer seinem Wohnsitz nahe gelegenen, zur Anhaltung jugendlicher Strafgefangener geeigneten Justizanstalt in angemessener Dauer zu gewähren, wenn eine Transportmöglichkeit und ein Haftplatz in der gewünschten Vollzugseinrichtung zur Verfügung steht; ein derartiger Besuchsempfang ist bei Strafzeiten bis sechs Monate mindestens einmal, bei längeren Strafzeiten mindestens halbjährlich zu gewähren. Von der besonderen Anstaltseignung kann im Hinblick auf das Alter und den Reifezustand des jugendlichen Strafgefangenen abgesehen werden. § 98 Abs. 2 zweiter bis vierter Satz StVG sind im Falle eines Einzeltransportes sinngemäß anzuwenden.
 (8) Jedem in Einzelhaft angehaltenen jugendlichen Strafgefangenen ist täglich mindestens zweimal Gelegenheit zu einem Gespräch zu geben.
 (9) Die Ordnungsstrafe des Hausarrestes darf nur für die Dauer von höchstens zwei Wochen verhängt werden.
 (10) Für die Behandlung Jugendlicher, an denen eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme vollzogen wird, gelten die Abs. 1 bis 9 dem Sinne nach.
@@ -424,10 +424,10 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 § 59. Erfordert die Eigenart eines jugendlichen Strafgefangenen ein Abweichen vom regelmäßigen Strafvollzug, so hat der Anstaltsleiter die notwendigen Abweichungen von den Vorschriften des Strafvollzugsgesetzes und dieses Abschnittes anzuordnen. Dabei dürfen jedoch die dem Strafgefangenen eingeräumten Rechte nicht beeinträchtigt werden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40059162","since":"2005-03-01","amended_by":"BGBl. I Nr. 164/2004"} -->
+<!-- {"label":"§ 60","id":"NOR40145200","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
 
 **Kosten des Strafvollzuges**
-§ 60. Die Arbeitsvergütung ist den wegen einer Jugendstraftat verurteilten Personen in gleicher Weise wie Erwachsenen gutzuschreiben. Im Übrigen sind Jugendliche und erwachsene Strafgefangene, solange sie dem Jugendstrafvollzug unterstellt sind, zur Leistung eines Beitrages zu den Kosten des Strafvollzuges nicht verpflichtet.
+§ 60. Jugendliche und erwachsene Strafgefangene, die dem Jugendstrafvollzug unterstellt sind, sind zur Leistung eines Beitrages zu den Kosten des Strafvollzuges nach § 32 Abs. 2 zweiter Fall StVG nicht verpflichtet.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR40041481","since":"2003-06-07"} -->
