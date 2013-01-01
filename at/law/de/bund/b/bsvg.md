@@ -364,7 +364,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Personen, die Dienstleistungen im Sinne der Anlage 2 erbracht haben, sind verpflichtet, den in Abs. 1 genannten Unternehmen und Körperschaften alle Auskünfte zu erteilen, welche diese zur Erfüllung ihrer Auskunftspflicht benötigen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40022044","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40146703","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Verstöße gegen die Melde-, Anzeige- und Auskunftspflicht**
 § 21. Personen, die der ihnen auf Grund dieses Bundesgesetzes oder einer Bevollmächtigung gemäß § 16 Abs. 3 obliegenden Verpflichtung zur Erstattung von Meldungen und Anzeigen nicht oder nicht rechtzeitig nachkommen, die Erfüllung der Auskunftspflicht oder die Vorlage von Belegen verweigern oder in den ihnen obliegenden Meldungen, Anzeigen und Auskünften unwahre Angaben machen, begehen, wenn die Handlung nicht nach anderer Bestimmung einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und werden von der Bezirksverwaltungsbehörde mit Geld bis zu 440 €, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen bestraft.
@@ -385,7 +385,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 aufzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40120829","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40146704","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Beitragsgrundlage**
 § 23. (1) Grundlage für die Bemessung der Beiträge in der Kranken- und Pensionsversicherung ist für die gemäß § 2 Abs. 1 Z 1 und 1a Pflichtversicherten nach Maßgabe der folgenden Bestimmungen
@@ -1159,7 +1159,7 @@ so tritt an die Stelle der Voraussetzung nach Abs. 4 das Erfordernis einer gemei
 (2) Der Anspruch auf Kostenersatz gemäß § 80 Abs. 2, auf Pflegekostenzuschuß gemäß § 93 sowie auf Kosten(Teil)ersätze für Ersatzarbeitskräfte gemäß §§ 148u und 148y Abs. 1 Z 2 steht nach dem Tod eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40022595","since":"2002-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 74","id":"NOR40150974","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **ABSCHNITT II**
 **Leistungen der Krankenversicherung**
@@ -1219,7 +1219,7 @@ gewährt werden.
 (2) Über die Bestimmungen des Abs. 1 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40114619","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 78","id":"NOR40146696","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 78. (1) Anspruch auf die Leistungen besteht für Angehörige,
@@ -1479,7 +1479,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 89 Abs. 4 bezeichneten Einrichtungen untergebracht ist.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40071634","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 95","id":"NOR40146697","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Zahnbehandlung und Zahnersatz**
 § 95. (1) Als Leistungen der Zahnbehandlung sind chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen zu gewähren.
@@ -1549,7 +1549,7 @@ für 2018: 19,91 €
 für 2019: 20,31 €)
 
 ## § 96b
-<!-- {"label":"§ 96b","id":"NOR40006125","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+<!-- {"label":"§ 96b","id":"NOR40150975","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Gesundheitsförderung**
 § 96b. (1) Der Versicherungsträger als Krankenversicherungsträger hat allgemein über Gesundheitsgefährdung und über die Verhütung von Krankheiten und Unfällen – ausgenommen Arbeitsunfälle – aufzuklären sowie darüber zu beraten, wie Gefährdungen vermieden und Krankheiten sowie Unfälle – ausgenommen Arbeitsunfälle – verhütet werden können.
@@ -1570,7 +1570,7 @@ für 2019: 20,31 €)
 (8) Betriebshilfe oder Wochengeld (§ 98) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40133538","since":"2012-01-01","amended_by":"BGBl. II Nr. 398/2011"} -->
+<!-- {"label":"§ 98","id":"NOR40146698","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Betriebshilfe (Wochengeld)**
 § 98. (1) Den Anspruchsberechtigten nach § 97 Abs. 8 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung eine Betriebshilfe nach Maßgabe der Abs. 2 und 3; Müttern nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung der Betriebshilfe, wenn bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein amtsärztliches Zeugnis nachgewiesen wird. Weiters gebührt Betriebshilfe für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz.
@@ -1609,7 +1609,7 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 (4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40006132","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+<!-- {"label":"§ 101","id":"NOR40150976","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Krankheitsverhütung**
 § 101. (1) Zur Verhütung des Eintrittes und der Verbreitung von Krankheiten können als freiwillige Leistungen insbesondere gewährt werden:
@@ -2101,7 +2101,7 @@ für 2015: 2 308,11 €
 für 2016: 2 335,81 €)
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40125275","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 124","id":"NOR40137707","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 124. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
@@ -2110,7 +2110,7 @@ für 2016: 2 335,81 €)
 - 2. mindestens 360 Versicherungsmonate, davon mindestens 240 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, erworben hat und
 - 3. nur mehr Tätigkeiten mit geringstem Anforderungsprofil, die auf dem Arbeitsmarkt noch bewertet sind, ausüben kann und zu erwarten ist, dass ein Arbeitsplatz in einer der physischen und psychischen Beeinträchtigung entsprechenden Entfernung von ihrem Wohnort innerhalb eines Jahres nicht erlangt werden kann.
 (1b) Tätigkeiten nach Abs. 1a Z 3 sind leichte körperliche Tätigkeiten, die bei durchschnittlichem Zeitdruck und vorwiegend in sitzender Haltung ausgeübt werden und/oder mehrmals täglich einen Haltungswechsel ermöglichen.
-(2) Als erwerbsunfähig gilt auch der (die) Versicherte, der (die) das 57. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer selbständigen Erwerbstätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei ist die Möglichkeit einer zumutbaren Änderung der sachlichen und personellen Ausstattung seines (ihres) Betriebes zu berücksichtigen. Fallen in den Zeitraum der letzten 180 Kalendermonate vor dem Stichtag neutrale Monate nach § 112 Z 4 lit. a oder Monate des Bezuges von Übergangsgeld nach § 156, so verlängert sich der genannte Zeitraum um diese Monate.
+(2) Als erwerbsunfähig gilt auch der (die) Versicherte, der (die) das 60. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer selbständigen Erwerbstätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei ist die Möglichkeit einer zumutbaren Änderung der sachlichen und personellen Ausstattung seines (ihres) Betriebes zu berücksichtigen. Fallen in den Zeitraum der letzten 180 Kalendermonate vor dem Stichtag neutrale Monate nach § 112 Z 4 lit. a oder Monate des Bezuges von Übergangsgeld nach § 156, so verlängert sich der genannte Zeitraum um diese Monate.
 (2a) Auf das Erfordernis der Ausübung einer selbständigen Erwerbstätigkeit nach Abs. 2 erster Satz ist eine gleichartige unselbständige Erwerbstätigkeit in den letzten 180 Kalendermonaten vor dem Stichtag im Ausmaß von höchstens 60 Kalendermonaten anzurechnen.
 (3) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 150 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
 (4) Als erwerbsunfähig gilt der (die) Versicherte auch dann, wenn er (sie) bereits vor der erstmaligen Aufnahme einer die Pflichtversicherung begründenden Erwerbstätigkeit infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande war, einem regelmäßigen Erwerb nachzugehen (Abs. 1), dennoch aber mindestens 120 Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz erworben hat.
@@ -2233,7 +2233,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40134382","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 136","id":"NOR40137708","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 136. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -2273,7 +2273,7 @@ Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein bes
 (6a) Überschreitet in einem Kalendermonat die Summe aus
 - 1. eigenem Einkommen der Witwe (des Witwers) nach Abs. 5 und
 - 2. der Witwen-(Witwer-)Pension mit Ausnahme des besonderen Steigerungsbetrages (§ 132)
-das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange diese Voraussetzung zutrifft – der Hundertsatz der Witwen-(Witwer-)Pension so weit zu vermindern, dass die Summe aus eigenem Einkommen und Witwen-(Witwer-)Pension das 60fache dieser Höchstbeitragsgrundlage nicht überschreitet. Der so ermittelte Hundertsatz ist nach unten hin mit Null begrenzt.
+das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG für das Kalenderjahr 2012, so ist – solange diese Voraussetzung zutrifft – der Hundertsatz der Witwen-(Witwer-)Pension so weit zu vermindern, dass die Summe aus eigenem Einkommen und Witwen-(Witwer-)Pension das 60fache dieser Höchstbeitragsgrundlage nicht überschreitet. Der so ermittelte Hundertsatz ist nach unten hin mit Null begrenzt.
 (7) Die Erhöhung der Witwen(Witwer)pension gemäß Abs. 6 ist erstmalig auf Grund des Pensionsantrages festzustellen. Sie gebührt ab dem Beginn des Monats, in dem die Voraussetzungen für die Erhöhung erfüllt sind. Werden die Voraussetzungen für eine (weitere) Erhöhung zu einem späteren Zeitpunkt erfüllt, so gebührt diese auf besonderen Antrag. Die Erhöhung gebührt bis zum Ablauf des Monats, in dem die Voraussetzungen weggefallen sind. Das gleiche gilt für die Festsetzung eines geringeren Ausmaßes der Erhöhung. Die Erhöhung gebührt längstens bis zum Ablauf des Monats, der einer Anpassung von Pensionen gemäß § 46 vorangeht. Aus Anlaß jeder Anpassung von Pensionen gemäß § 46 ist die Erhöhung der Witwen(Witwer)pension gemäß Abs. 6 neu festzustellen.
 (7a) Die Verminderung der Witwen-(Witwer-)Pension erfolgt ab dem Beginn des Monats, in dem die Voraussetzungen nach Abs. 6a vorliegen. Ihr Ausmaß ist erstmalig auf Grund des Pensionsantrages festzustellen. Umstände, die zu einer Erhöhung oder Herabsetzung dieser Verminderung führen (insbesondere die Aufwertung der Höchstbeitragsgrundlage) sind auch von Amts wegen wahrzunehmen. Die Verminderung erfolgt bis zum Ablauf des Monats, in dem die Voraussetzungen hiefür weggefallen sind.
 (7b) Gebührt neben der Witwen(Witwer)pension auch ein Versorgungsgenuss nach Abs. 5 Z 3 und 4, so gebührt die Erhöhung nach Abs. 6 bis zum zulässigen Höchstausmaß zuerst zur höheren Leistung. Sind die Abs. 6a und 7a bei Vorliegen von zwei oder mehreren Witwen(Witwer)pensionen anzuwenden, so ist beginnend mit der jeweils betraglich niedrigeren Pension zu vermindern.
@@ -2286,7 +2286,7 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 119 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 119 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 (________________
-Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 1 762,98 €)
+Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 1 812,34 €)
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40006187","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
@@ -2525,7 +2525,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 76 Abs. 1 Z 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 149d).
 
 ## § 148c
-<!-- {"label":"§ 148c","id":"NOR40006202","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 148c","id":"NOR40146699","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Arbeitsunfall**
 § 148c. (1) Arbeitsunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der die Versicherung begründenden Tätigkeit ereignen.
@@ -2718,7 +2718,7 @@ für 2026: 8 528,18 €)
 (2) Zur Abwendung der Ausbreitung von Berufskrankheiten kann der Versicherungsträger weiters Maßnahmen setzen, um einen ausreichenden Impfschutz für die Versicherten zu gewährleisten. Insbesondere kann er dabei Mittel für die Beratung der Versicherten und die Durchführung von Impfaktionen einsetzen bzw. solche Impfaktionen den Versicherten selbst anbieten.
 
 ## § 148p
-<!-- {"label":"§ 148p","id":"NOR40006215","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 148p","id":"NOR40146700","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **3. Unterabschnitt**
 **Leistungen im Falle einer körperlichen Schädigung der Versicherten**
@@ -3237,7 +3237,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 § 166. Mit der Leistung des Überweisungsbetrages nach § 164 Abs. 1 dieses Bundesgesetzes oder nach § 308 Abs. 1 ASVG oder nach § 172 Abs. 1 GSVG bzw. mit der Erstattung der Beiträge nach § 164 Abs. 3 dieses Bundesgesetzes oder nach § 308 Abs. 3 ASVG oder nach § 172 Abs. 3 GSVG erlöschen unbeschadet des § 64 Abs. 1 lit. c alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erfließen, für die der Überweisungsbetrag geleistet oder die Beiträge erstattet wurden.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40071187","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 167","id":"NOR40146706","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 2. Unterabschnitt
 **Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis**
@@ -3579,7 +3579,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens des Versicherungsträgers einzuleiten.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40022618","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 198","id":"NOR40150977","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Zustimmung der Kontrollversammlung**
 § 198. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
@@ -3626,7 +3626,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Ausschüsse des Vorstandes mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 202 Abs. 1 Z 1 oder 3 angehören. Abs. 3 dritter Satz ist anzuwenden.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR40018053","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 202","id":"NOR40146707","since":"2013-01-01"} -->
 
 **Mitglieder des Beirates**
 § 202. (1) Der beim Versicherungsträger errichtete Beirat besteht aus Vertretern von
@@ -3832,7 +3832,7 @@ Für die Beurteilung der Bonität von Mitgliedstaaten des EWR sowie von Kreditin
 (2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40120857","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 217","id":"NOR40137711","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Mitwirkung von Behörden und gesetzlichen beruflichen Vertretungen**
 § 217. (1) Die Finanzämter, die Behörden der Kriegsopferversorgung und die gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Pflichtversicherten haben dem Versicherungsträger die für die Leistungsansprüche der einzelnen Versicherten bedeutenden, von diesen Stellen im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen bekanntzugeben. Die Auskunftspflicht der Finanzämter erstreckt sich nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden ersichtlich sind.
@@ -3847,8 +3847,10 @@ Für die Beurteilung der Bonität von Mitgliedstaaten des EWR sowie von Kreditin
 Sofern ein Einkommensteuerbescheid oder ein Bescheid zur Feststellung von Einkünften ergangen ist und Einkünfte aus land(forst)wirtschaftlicher Tätigkeit enthält, haben die Abgabenbehörden des Bundes darüber hinaus dem Versicherungsträger nach Maßgabe des Abs. 4 die erforderlichen Daten über die dem Bescheid zugrundeliegenden Einkünfte aus Tätigkeiten, deren Beitragsgrundlage gemäß der Anlage 2 nach § 23 Abs. 1 Z 2 und 3 sowie Abs. 1a oder 1b und Abs. 1 Z 4 zu bilden ist, unter Angabe des Namens (Familienname und Vorname), der Anschrift, des Geburtsdatums und der Versicherungsnummer des Steuerpflichtigen sowie des Namens und der Anschrift eines allfälligen Zustellungsbevollmächtigten zu übermitteln. Wird im Falle einer Beitragsgrundlagenoption nach § 23 Abs. 1a oder 1b oder einer Pflichtversicherung als GesellschafterIn nach § 2 Abs. 1 Z 1a ein Einkommensteuerbescheid mangels eines einkommensteuerrechtlich maßgeblichen Einkommens nicht erlassen, so haben die Abgabenbehörden dies dem Versicherungsträger mitzuteilen.
 (2a) Der Versicherungsträger hat nach Maßgabe des Abs. 4 eine Beitragsgrundlagenoption nach § 23 Abs. 1a sowie deren Widerruf unter Angabe des Namens (Familien- oder Nachname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes zu übermitteln. Weiters hat der Versicherungsträger unter Angabe des Namens (Familien- oder Nachname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes jene Fälle zu übermitteln, in denen die Beitragsgrundlage nach § 23 Abs. 4e länger als drei Beitragsjahre zur Anwendung gelangt.
 (2b) Der Versicherungsträger hat nach Maßgabe des Abs. 4 den Abgabenbehörden des Bundes Beginn und Ende einer Pflichtversicherung als GesellschafterIn nach § 2 Abs. 1 Z 1a unter Angabe des Namens (Familienname oder Nachname und Vorname), der Anschrift und der Versicherungsnummer der versicherten Person mitzuteilen.
+(2c) Die „Agrarmarkt-Austria“ (AMA) nach dem AMA-Gesetz 1992, BGBl. Nr. 376, hat dem Versicherungsträger nach Maßgabe des Abs. 5 die auf die jeweilige Versicherungsnummer bezogenen Basisdaten des im Kalenderjahr gestellten Mantelantrages einschließlich der angeschlossenen Unterlagen für den Hauptbetrieb bzw. die Betriebsstätte(n) zu übermitteln, und zwar gegen Ersatz jener Kosten, die der AMA daraus erwachsen.
 (3) Die übermittelten Daten dürfen nur für Zwecke der Feststellung der Versicherungs- und Beitragspflicht sowie zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (4) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 2 und 2a genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
+(5) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung der im Abs. 2c genannten Daten sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 217a
 <!-- {"label":"§ 217a","id":"NOR40120849","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
@@ -4859,7 +4861,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) § 26 Abs. 1a in der Fassung der Z 3 tritt rückwirkend mit Ablauf des 31. März 2003 außer Kraft.
 
 ## § 287
-<!-- {"label":"§ 287","id":"NOR40125287","since":"2011-02-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 287","id":"NOR40137712","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Schlussbestimmungen zu Art. 75 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 287. (1) Es treten in Kraft:
@@ -4898,100 +4900,107 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
 (7) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension spätestens am 31. Dezember 2003 erfüllen, sind die §§ 113, 114, 121, 130, 134a und 255 Abs. 18 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. Gleiches gilt für Personen, die trotz Vorliegens der Voraussetzungen nach Abs. 9 erster Satz nicht die vorzeitige Alterspension bei langer Versicherungsdauer, sondern die Alterspension in Anspruch nehmen.
 (8) Auf Personen, die Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit oder auf vorzeitige Alterspension bei langer Versicherungsdauer oder auf Gleitpension haben, ist weiterhin die am 31. Dezember 2003 geltende Rechtslage anzuwenden, wenn der Stichtag vor dem 1. Jänner 2004 liegt.
 (8a) Auf Personen, die Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer mit einem Stichtag nach dem 31. Dezember 2003 und vor dem 2. Juni 2004 haben, sind, sofern nicht Abs. 9 anzuwenden ist, die §§ 121 Abs. 3 sowie 122 Abs. 2 und 3 in der am 30. Juni 2004 geltenden Fassung ab 1. Juli 2004 weiterhin anzuwenden. Abs. 11 gilt entsprechend.
-(9) Auf Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) - mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) - spätestens am 31. Dezember 2003 erfüllen, sind die §§ 113, 114, 122, 130, 134 und 276 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. § 276 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung ist jedoch nur dann weiterhin anzuwenden, wenn auch die erforderlichen Beitragsmonate bis zu diesem Zeitpunkt vorliegen.
+(9) Auf Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) spätestens am 31. Dezember 2003 erfüllen, sind die §§ 113, 114, 122, 130, 134 und 276 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. § 276 Abs. 5 in der am 31. Dezember 2003 in Geltung gestandenen Fassung ist jedoch nur dann weiterhin anzuwenden, wenn auch die erforderlichen Beitragsmonate bis zu diesem Zeitpunkt vorliegen.
 (9a) Auf Personen, die am Stichtag (§ 104 Abs. 2) nach Abs. 9, 10, 12, 13 oder 13a die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer erfüllen, ist § 123 Abs. 1 Z 3 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden.
 (10) Die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer sind – mit Ausnahme der §§ 46 Abs. 1, 113, 114, 130 und 134 – auf Versicherungsfälle, in denen der Stichtag nach dem 30. Juni 2004 liegt, weiterhin anzuwenden, jedoch tritt abweichend von § 122 Abs. 1
 - 1. an die Stelle des 738. Lebensmonates, wenn der Versicherte diesen Lebensmonat vollendet
-| - im Juli oder August oder September 2004 | der 740. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2004 | der 742. Lebensmonat, |
-| - im Jänner oder Februar oder März 2005 | der 743. Lebensmonat, |
-| - im April oder Mai oder Juni 2005 | der 744. Lebensmonat, |
-| - im Juli oder August oder September 2005 | der 745. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2005 | der 746. Lebensmonat, |
-| - im Jänner oder Februar oder März 2006 | der 747. Lebensmonat, |
-| - im April oder Mai oder Juni 2006 | der 748. Lebensmonat, |
-| - im Juli oder August oder September 2006 | der 749. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2006 | der 750. Lebensmonat, |
-| - im Jänner oder Februar oder März 2007 | der 751. Lebensmonat, |
-| - im April oder Mai oder Juni 2007 | der 752. Lebensmonat, |
-| - im Juli oder August oder September 2007 | der 753. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2007 | der 754. Lebensmonat, |
-| - im Jänner oder Februar oder März 2008 | der 755. Lebensmonat, |
-| - im April oder Mai oder Juni 2008 | der 756. Lebensmonat, |
-| - im Juli oder August oder September 2008 | der 757. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2008 | der 758. Lebensmonat, |
-| - im Jänner oder Februar oder März 2009 | der 759. Lebensmonat, |
-| - im April oder Mai oder Juni 2009 | der 760. Lebensmonat, |
-| - im Juli oder August oder September 2009 | der 761. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2009 | der 762. Lebensmonat, |
-| - im Jänner oder Februar oder März 2010 | der 763. Lebensmonat, |
-| - im April oder Mai oder Juni 2010 | der 764. Lebensmonat, |
-| - im Juli oder August oder September 2010 | der 765. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2010 | der 766. Lebensmonat, |
-| - im Jänner oder Februar oder März 2011 | der 767. Lebensmonat, |
-| - im April oder Mai oder Juni 2011 | der 768. Lebensmonat, |
-| - im Juli oder August oder September 2011 | der 769. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2011 | der 770. Lebensmonat, |
-| - im Jänner oder Februar oder März 2012 | der 771. Lebensmonat, |
-| - im April oder Mai oder Juni 2012 | der 772. Lebensmonat, |
-| - im Juli oder August oder September 2012 | der 773. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2012 | der 774. Lebensmonat, |
-| - im Jänner oder Februar oder März 2013 | der 775. Lebensmonat, |
-| - im April oder Mai oder Juni 2013 | der 776. Lebensmonat, |
-| - im Juli oder August oder September 2013 | der 777. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2013 | der 778. Lebensmonat, |
-| - im Jänner oder Februar oder März 2014 | der 779. Lebensmonat, |
-| - im April oder Mai oder Juni 2014 | der 780. Lebensmonat; |
+| –– im Juli oder August oder September 2004 | der 740. Lebensmonat, |
+| –– im Oktober oder November oder Dezember 2004 | der 742. Lebensmonat, |
+| –– im Jänner oder Februar oder März 2005 | der 743. Lebensmonat, |
+| –– im April oder Mai oder Juni 2005 | der 744. Lebensmonat, |
+| –– im Juli oder August oder September 2005 | der 745. Lebensmonat, |
+| –– im Oktober oder November oder Dezember 2005 | der 746. Lebensmonat, |
+| –– im Jänner oder Februar oder März 2006 | der 747. Lebensmonat, |
+| –– im April oder Mai oder Juni 2006 | der 748. Lebensmonat, |
+| –– im Juli oder August oder September 2006 | der 749. Lebensmonat, |
+| –– im Oktober oder November oder Dezember 2006 | der 750. Lebensmonat, |
+| –– im Jänner oder Februar oder März 2007 | der 751. Lebensmonat, |
+| –– im April oder Mai oder Juni 2007 | der 752. Lebensmonat, |
+| –– im Juli oder August oder September 2007 | der 753. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2007 | der 754. Lebensmonat, |
+| – im Jänner oder Februar oder März 2008 | der 755. Lebensmonat, |
+| – im April oder Mai oder Juni 2008 | der 756. Lebensmonat, |
+| – im Juli oder August oder September 2008 | der 757. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2008 | der 758. Lebensmonat, |
+| – im Jänner oder Februar oder März 2009 | der 759. Lebensmonat, |
+| – im April oder Mai oder Juni 2009 | der 760. Lebensmonat, |
+| – im Juli oder August oder September 2009 | der 761. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2009 | der 762. Lebensmonat, |
+| – im Jänner oder Februar oder März 2010 | der 763. Lebensmonat, |
+| – im April oder Mai oder Juni 2010 | der 764. Lebensmonat, |
+| – im Juli oder August oder September 2010 | der 765. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2010 | der 766. Lebensmonat, |
+| – im Jänner oder Februar oder März 2011 | der 767. Lebensmonat, |
+| – im April oder Mai oder Juni 2011 | der 768. Lebensmonat, |
+| – im Juli oder August oder September 2011 | der 769. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2011 | der 770. Lebensmonat, |
+| – im Jänner oder Februar oder März 2012 | der 771. Lebensmonat, |
+| – im April oder Mai oder Juni 2012 | der 772. Lebensmonat, |
+| – im Juli oder August oder September 2012 | der 773. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2012 | der 774. Lebensmonat, |
+| – im Jänner oder Februar oder März 2013 | der 775. Lebensmonat, |
+| – im April oder Mai oder Juni 2013 | der 776. Lebensmonat, |
+| – im Juli oder August oder September 2013 | der 777. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2013 | der 778. Lebensmonat, |
+| – im Jänner oder Februar oder März 2014 | der 779. Lebensmonat, |
+| – im April oder Mai oder Juni 2014 | der 780. Lebensmonat; |
 - 2. an die Stelle des 678. Lebensmonates, wenn die Versicherte diesen Lebensmonat vollendet
-| - im Juli oder August oder September 2004 | der 680. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2004 | der 682. Lebensmonat, |
-| - im Jänner oder Februar oder März 2005 | der 683. Lebensmonat, |
-| - im April oder Mai oder Juni 2005 | der 684. Lebensmonat, |
-| - im Juli oder August oder September 2005 | der 685. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2005 | der 686. Lebensmonat, |
-| - im Jänner oder Februar oder März 2006 | der 687. Lebensmonat, |
-| - im April oder Mai oder Juni 2006 | der 688. Lebensmonat, |
-| - im Juli oder August oder September 2006 | der 689. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2006 | der 690. Lebensmonat, |
-| - im Jänner oder Februar oder März 2007 | der 691. Lebensmonat, |
-| - im April oder Mai oder Juni 2007 | der 692. Lebensmonat, |
-| - im Juli oder August oder September 2007 | der 693. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2007 | der 694. Lebensmonat, |
-| - im Jänner oder Februar oder März 2008 | der 695. Lebensmonat, |
-| - im April oder Mai oder Juni 2008 | der 696. Lebensmonat, |
-| - im Juli oder August oder September 2008 | der 697. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2008 | der 698. Lebensmonat, |
-| - im Jänner oder Februar oder März 2009 | der 699. Lebensmonat, |
-| - im April oder Mai oder Juni 2009 | der 700. Lebensmonat, |
-| - im Juli oder August oder September 2009 | der 701. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2009 | der 702. Lebensmonat, |
-| - im Jänner oder Februar oder März 2010 | der 703. Lebensmonat, |
-| - im April oder Mai oder Juni 2010 | der 704. Lebensmonat, |
-| - im Juli oder August oder September 2010 | der 705. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2010 | der 706. Lebensmonat, |
-| - im Jänner oder Februar oder März 2011 | der 707. Lebensmonat, |
-| - im April oder Mai oder Juni 2011 | der 708. Lebensmonat, |
-| - im Juli oder August oder September 2011 | der 709. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2011 | der 710. Lebensmonat, |
-| - im Jänner oder Februar oder März 2012 | der 711. Lebensmonat, |
-| - im April oder Mai oder Juni 2012 | der 712. Lebensmonat, |
-| - im Juli oder August oder September 2012 | der 713. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2012 | der 714. Lebensmonat, |
-| - im Jänner oder Februar oder März 2013 | der 715. Lebensmonat, |
-| - im April oder Mai oder Juni 2013 | der 716. Lebensmonat, |
-| - im Juli oder August oder September 2013 | der 717. Lebensmonat, |
-| - im Oktober oder November oder Dezember 2013 | der 718. Lebensmonat, |
-| - im Jänner oder Februar oder März 2014 | der 719. Lebensmonat, |
-| - im April oder Mai oder Juni 2014 | der 720. Lebensmonat. |
-(11) In Fällen des Abs. 10, in denen eine vorzeitige Alterspension nach § 122 Abs. 2 weggefallen ist, ist die Leistung - mit Ausnahme eines besonderen Steigerungsbetrages (§ 132) - mit dem Monatsersten nach dem Erreichen des Regelpensionsalters von Amts wegen neu festzustellen; dabei ist die Leistung für jeden Monat, in dem die vorzeitige Alterspension weggefallen ist, um 0,55% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes. Bei der Ermittlung der Witwen(Witwer)pension nach § 136 Abs. 1 Z 5 ist der erste Satz so anzuwenden, dass die Leistung von Amts wegen zum Zeitpunkt des Todes neu festzustellen ist.
-(12) Auf männliche Versicherte, die vor dem 1. Jänner 1954 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1959 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer - mit Ausnahme der §§ 46 Abs. 1, 113, 114, 130 und 134 (die in der jeweils geltenden Fassung anzuwenden sind) - so anzuwenden, dass abweichend von § 122 Abs. 1
+| – im Juli oder August oder September 2004 | der 680. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2004 | der 682. Lebensmonat, |
+| – im Jänner oder Februar oder März 2005 | der 683. Lebensmonat, |
+| – im April oder Mai oder Juni 2005 | der 684. Lebensmonat, |
+| – im Juli oder August oder September 2005 | der 685. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2005 | der 686. Lebensmonat, |
+| – im Jänner oder Februar oder März 2006 | der 687. Lebensmonat, |
+| – im April oder Mai oder Juni 2006 | der 688. Lebensmonat, |
+| – im Juli oder August oder September 2006 | der 689. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2006 | der 690. Lebensmonat, |
+| – im Jänner oder Februar oder März 2007 | der 691. Lebensmonat, |
+| – im April oder Mai oder Juni 2007 | der 692. Lebensmonat, |
+| – im Juli oder August oder September 2007 | der 693. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2007 | der 694. Lebensmonat, |
+| – im Jänner oder Februar oder März 2008 | der 695. Lebensmonat, |
+| – im April oder Mai oder Juni 2008 | der 696. Lebensmonat, |
+| – im Juli oder August oder September 2008 | der 697. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2008 | der 698. Lebensmonat, |
+| – im Jänner oder Februar oder März 2009 | der 699. Lebensmonat, |
+| – im April oder Mai oder Juni 2009 | der 700. Lebensmonat, |
+| – im Juli oder August oder September 2009 | der 701. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2009 | der 702. Lebensmonat, |
+| – im Jänner oder Februar oder März 2010 | der 703. Lebensmonat, |
+| – im April oder Mai oder Juni 2010 | der 704. Lebensmonat, |
+| – im Juli oder August oder September 2010 | der 705. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2010 | der 706. Lebensmonat, |
+| – im Jänner oder Februar oder März 2011 | der 707. Lebensmonat, |
+| – im April oder Mai oder Juni 2011 | der 708. Lebensmonat, |
+| – im Juli oder August oder September 2011 | der 709. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2011 | der 710. Lebensmonat, |
+| – im Jänner oder Februar oder März 2012 | der 711. Lebensmonat, |
+| – im April oder Mai oder Juni 2012 | der 712. Lebensmonat, |
+| – im Juli oder August oder September 2012 | der 713. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2012 | der 714. Lebensmonat, |
+| – im Jänner oder Februar oder März 2013 | der 715. Lebensmonat, |
+| – im April oder Mai oder Juni 2013 | der 716. Lebensmonat, |
+| – im Juli oder August oder September 2013 | der 717. Lebensmonat, |
+| – im Oktober oder November oder Dezember 2013 | der 718. Lebensmonat, |
+| – im Jänner oder Februar oder März 2014 | der 719. Lebensmonat, |
+| – im April oder Mai oder Juni 2014 | der 720. Lebensmonat; |
+- 3. an die Stelle der 450 Versicherungsmonate (Z 2 lit. a) bzw. an die Stelle der 420 Beitragsmonate (Z 2 lit. b) für
+  - a) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2013 liegt, der Erwerb von mindestens 456 derartigen Versicherungsmonaten bzw. 426 derartigen Beitragsmonaten,
+  - b) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2014 liegt, der Erwerb von mindestens 462 derartigen Versicherungsmonaten bzw. 432 derartigen Beitragsmonaten,
+  - c) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2015 liegt, der Erwerb von mindestens 468 derartigen Versicherungsmonaten bzw. 438 derartigen Beitragsmonaten,
+  - d) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2016 liegt, der Erwerb von mindestens 474 derartigen Versicherungsmonaten bzw. 444 derartigen Beitragsmonaten,
+  - e) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2017 liegt, der Erwerb von mindestens 480 derartigen Versicherungsmonaten bzw. 450 derartigen Beitragsmonaten.
+(10a) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs. 10 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
+(11) In Fällen des Abs. 10, in denen eine vorzeitige Alterspension nach § 122 Abs. 2 weggefallen ist, ist die Leistung mit Ausnahme eines besonderen Steigerungsbetrages (§ 132) mit dem Monatsersten nach dem Erreichen des Regelpensionsalters von Amts wegen neu festzustellen; dabei ist die Leistung für jeden Monat, in dem die vorzeitige Alterspension weggefallen ist, um 0,55% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes. Bei der Ermittlung der Witwen(Witwer)pension nach § 136 Abs. 1 Z 5 ist der erste Satz so anzuwenden, dass die Leistung von Amts wegen zum Zeitpunkt des Todes neu festzustellen ist.
+(12) Auf männliche Versicherte, die vor dem 1. Jänner 1954 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1959 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer mit Ausnahme der §§ 46 Abs. 1, 113, 114, 130 und 134 (die in der jeweils geltenden Fassung anzuwenden sind) so anzuwenden, dass abweichend von § 122 Abs. 1
 - 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
 - 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
 dabei gilt § 110 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherung den Ersatzzeiten vorgehen; weiters sind als Beitragsmonate zu berücksichtigen:
-  - - bis zu 60 Ersatzmonate für Zeiten der Kindererziehung (§§ 107a oder 107b dieses Bundesgesetzes oder §§ 227a oder 228a ASVG oder §§ 116a oder 116b GSVG), die sich nicht mit Beitragsmonaten decken,
-  - - Ersatzmonate wegen eines Anspruches auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG), die sich nicht mit Ersatzmonaten nach § 227a ASVG oder nach § 228a ASVG decken,
-  - - bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 107 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 116 Abs. 1 Z 3 GSVG),
-  - - Ersatzmonate wegen eines Krankengeldbezuges (§ 227 Abs. 1 Z 6 ASVG),
+  - – bis zu 60 Ersatzmonate für Zeiten der Kindererziehung (§§ 107a oder 107b dieses Bundesgesetzes oder §§ 227a oder 228a ASVG oder §§ 116a oder 116b GSVG), die sich nicht mit Beitragsmonaten decken,
+  - – Ersatzmonate wegen eines Anspruches auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG), die sich nicht mit Ersatzmonaten nach § 227a ASVG oder nach § 228a ASVG decken,
+  - – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 107 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 116 Abs. 1 Z 3 GSVG),
+  - – Ersatzmonate wegen eines Krankengeldbezuges (§ 227 Abs. 1 Z 6 ASVG),
   - – Ersatzmonate nach § 116 Abs. 1 Z 1 GSVG und nach § 107 Abs. 1 Z 1 dieses Bundesgesetzes, wenn für sie ein Beitrag in der Höhe von 22,8% der dreißigfachen Mindestbeitragsgrundlage nach § 76a Abs. 3 ASVG je Ersatzmonat unter sinngemäßer Anwendung des § 107 Abs. 10 entrichtet wird.
 § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 130 Abs. 4 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2013 erfüllt sind. Ab 1. Jänner 2014 ist § 130 Abs. 4 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (13) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs. 12 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – in einem der in Abs. 12 viertletzter Satz genannten Kalenderjahre erfüllen, bleiben die für das jeweilige Kalenderjahr angeführten Steigerungspunkte gewahrt.
@@ -5004,14 +5013,14 @@ dabei gilt § 110 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherun
 - 4. 1,84 Steigerungspunkte bei Stichtagen im Kalenderjahr 2007,
 - 5. 1,80 Steigerungspunkte bei Stichtagen im Kalenderjahr 2008.
 Die Leistung, mit Ausnahme eines besonderen Steigerungsbetrages (§ 132), darf in diesen Fällen 80% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) nicht übersteigen. Liegen jedoch mehr als 45 Versicherungsjahre vor, so beträgt die Leistung jenes Prozentausmaß der höchsten zur Anwendung kommenden Bemessungsgrundlage, das sich aus § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ergibt.
-(14a) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension oder für die vorzeitige Alterspension bei langer Versicherungsdauer - mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) - in einem der in Abs. 14 Z 1 bis 5 genannten Kalenderjahre erfüllen, sind die in der jeweiligen Ziffer des Abs. 14 angeführten Steigerungspunkte abweichend von § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 anzuwenden.
+(14a) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension oder für die vorzeitige Alterspension bei langer Versicherungsdauer mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – in einem der in Abs. 14 Z 1 bis 5 genannten Kalenderjahre erfüllen, sind die in der jeweiligen Ziffer des Abs. 14 angeführten Steigerungspunkte abweichend von § 130 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 anzuwenden.
 (14b) § 130 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, jedoch tritt an die Stelle des 60. Lebensjahres bei Versicherungsfällen mit Stichtag
-| - im Kalenderjahr 2004 | der 685. Lebensmonat, |
-| - im Kalenderjahr 2005 | der 692. Lebensmonat, |
-| - im Kalenderjahr 2006 | der 699. Lebensmonat, |
-| - im Kalenderjahr 2007 | der 706. Lebensmonat, |
-| - im Kalenderjahr 2008 | der 713. Lebensmonat. |
-(15) § 136 Abs. 1 Z 1 und 2 in der am 31. Dezember 2003 geltenden Fassung ist weiterhin auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass an die Stelle des 738. bzw. 678. Lebensmonates die in Abs. 10 Z 1 und 2 angeführten Lebensmonate - für das jeweilige Quartal - treten.
+| – im Kalenderjahr 2004 | der 685. Lebensmonat, |
+| – im Kalenderjahr 2005 | der 692. Lebensmonat, |
+| – im Kalenderjahr 2006 | der 699. Lebensmonat, |
+| – im Kalenderjahr 2007 | der 706. Lebensmonat, |
+| – im Kalenderjahr 2008 | der 713. Lebensmonat. |
+(15) § 136 Abs. 1 Z 1 und 2 in der am 31. Dezember 2003 geltenden Fassung ist weiterhin auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass an die Stelle des 738. bzw. 678. Lebensmonates die in Abs. 10 Z 1 und 2 angeführten Lebensmonate für das jeweilige Quartal treten.
 (16) Abweichend von § 140 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen
 - a) im Jahr 2004 ein Betrag von 26%,
 - b) im Jahr 2005 ein Betrag von 25%,
@@ -5021,27 +5030,27 @@ Die Leistung, mit Ausnahme eines besonderen Steigerungsbetrages (§ 132), darf i
 des jeweiligen Richtsatzes.
 (17) Der Versicherungsträger wird in den Jahren 2004 bis 2006 ermächtigt, in den Richtlinien nach § 42 Abs. 4 zum Ausgleich besonderer Härten durch die ab 1. Jänner 2004 geltende neue Pensionsberechnung und die Anhebung des Pensionsanfallsalters (Abs. 10) vorzusehen, dass dem (der) Versicherten auf Antrag eine Unterstützung nach pflichtgemäßem Ermessen des Versicherungsträgers und durch Beschluss der Selbstverwaltung zuerkannt wird. Die Höhe dieser Unterstützung ist im Einzelfall unter sinngemäßer Anwendung des § 156, die Dauer mit dem Zeitraum, der sich jeweils aus der Anhebung des Pensionsanfallsalters nach Abs. 10 ergibt, zu begrenzen. Abweichend von § 42 Abs. 2 können in diesen Jahren zusätzliche Mittel an den Unterstützungsfonds im Höchstausmaß von 0,5 vT der Erträge an Beiträgen für Versicherte überwiesen werden.
 (18) Bei Pensionen mit Stichtag nach dem 31. Dezember 2003 (Neupensionen) ist eine Vergleichsberechnung vorzunehmen. Zu diesem Zweck ist zum Stichtag (§ 104 Abs. 2) eine Vergleichspension unter Anwendung der am 31. Dezember 2003 in Geltung gestandenen Rechtslage zu ermitteln; dabei sind die §§ 108 Abs. 8 letzter Satz ASVG und 262 Abs. 9a viertletzter bis letzter Satz nicht anzuwenden. Die Vergleichspension ist der Neupension gegenüberzustellen. Ist die Neupension im jeweils angeführten Kalenderjahr um mehr als den in der linken Spalte genannten Prozentsatz niedriger als die Vergleichspension, so gilt der in der rechten Spalte genannte Prozentsatz der Vergleichspension als die gebührende Pension:
-| - im Jahr 2004: 5% | 95%, |
-| - im Jahr 2005: 5,25% | 94,75%, |
-| - im Jahr 2006: 5,50% | 94,50%, |
-| - im Jahr 2007: 5,75% | 94,25%, |
-| - im Jahr 2008: 6% | 94%, |
-| - im Jahr 2009: 6,25% | 93,75%, |
-| - im Jahr 2010: 6,50% | 93,50%, |
-| - im Jahr 2011: 6,75% | 93,25%, |
-| - im Jahr 2012: 7% | 93%, |
-| - im Jahr 2013: 7,25% | 92,75%, |
-| - im Jahr 2014: 7,50% | 92,50%, |
-| - im Jahr 2015: 7,75% | 92,25%, |
-| - im Jahr 2016: 8% | 92%, |
-| - im Jahr 2017: 8,25% | 91,75%, |
-| - im Jahr 2018: 8,50% | 91,50%, |
-| - im Jahr 2019: 8,75% | 91,25%, |
-| - im Jahr 2020: 9% | 91%, |
-| - im Jahr 2021: 9,25% | 90,75%, |
-| - im Jahr 2022: 9,50% | 90,50%, |
-| - im Jahr 2023: 9,75% | 90,25%, |
-| - ab dem Jahr 2024: 10% | 90%. |
+| – im Jahr 2004: 5% | 95%, |
+| – im Jahr 2005: 5,25% | 94,75%, |
+| – im Jahr 2006: 5,50% | 94,50%, |
+| – im Jahr 2007: 5,75% | 94,25%, |
+| – im Jahr 2008: 6% | 94%, |
+| – im Jahr 2009: 6,25% | 93,75%, |
+| – im Jahr 2010: 6,50% | 93,50%, |
+| – im Jahr 2011: 6,75% | 93,25%, |
+| – im Jahr 2012: 7% | 93%, |
+| – im Jahr 2013: 7,25% | 92,75%, |
+| – im Jahr 2014: 7,50% | 92,50%, |
+| – im Jahr 2015: 7,75% | 92,25%, |
+| – im Jahr 2016: 8% | 92%, |
+| – im Jahr 2017: 8,25% | 91,75%, |
+| – im Jahr 2018: 8,50% | 91,50%, |
+| – im Jahr 2019: 8,75% | 91,25%, |
+| – im Jahr 2020: 9% | 91%, |
+| – im Jahr 2021: 9,25% | 90,75%, |
+| – im Jahr 2022: 9,50% | 90,50%, |
+| – im Jahr 2023: 9,75% | 90,25%, |
+| – ab dem Jahr 2024: 10% | 90%. |
 Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Personen, die die Anspruchsvoraussetzungen für eine Alterspension (Knappschaftsalterspension) oder eine vorzeitige Alterspension bei langer Versicherungsdauer (vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer) – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 122 Abs. 1 Z 4) – in einem der angeführten Kalenderjahre erfüllen, bleiben die dem jeweiligen Kalenderjahr zugeordneten Prozentsätze gewahrt.
 
 ## § 288
@@ -5280,7 +5289,7 @@ Die Höchstgrenzen von 30 und 60 Versicherungsmonaten dürfen auch bei Vorliegen
 (4) § 287 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auf Antrag des Pensionsbeziehers/der Pensionsbezieherin auch auf Alterspensionen mit Stichtag nach dem 31. Dezember 2003 und vor dem 1. Juli 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 
 ## § 309
-<!-- {"label":"§ 309","id":"NOR40102079","since":"2008-10-21","amended_by":"BGBl. I Nr. 130/2008"} -->
+<!-- {"label":"§ 309","id":"NOR40150978","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Pensionsanpassung, Anpassung der Renten aus der Unfallversicherung und Vervielfachung der Ausgleichszulagen-Richtsätze für das Jahr 2009**
 § 309. (1) Es treten in Kraft:
