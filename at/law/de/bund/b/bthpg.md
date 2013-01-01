@@ -426,7 +426,7 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 <!-- {"label":"§ 18d","id":"NOR40150758","since":"2013-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Erhöhung des Ruhegenusses**
-§ 18d. Anläßlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuß gemäß § 18e zu berechnen. Soweit § 18e nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes in der am 31. Dezember 2002 geltenden Fassung sowie die auf dem Gebiete des Pensionsrechtes für Bundesbeamte und ihre Hinterbliebenen jeweils in der am 31. Dezember 2002 geltenden Fassung geltenden bundesgesetzlichen Vorschriften anzuwenden.
+§ 18d. Anläßlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuß gemäß § 18e zu berechnen. Soweit § 18e nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes sowie die auf dem Gebiete des Pensionsrechtes für Bundesbeamte und ihre Hinterbliebenen jeweils geltenden bundesgesetzlichen Vorschriften anzuwenden.
 
 ## § 18e
 <!-- {"label":"§ 18e","id":"NOR40134071","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
