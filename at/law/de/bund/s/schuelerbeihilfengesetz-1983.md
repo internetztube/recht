@@ -156,14 +156,14 @@ des Schülers, seiner Eltern und seines Ehegatten.
 welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedachtnahme auf die Ausbildungs- und Prüfungsvorschriften durch Verordnung festzulegen.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR40087590","since":"2007-09-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40141393","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **Schulbeihilfe**
-§ 9. (1) Schulbeihilfe gebührt nach Maßgabe dieses Bundesgesetzes für den Besuch einer mittleren oder höheren Schule ab der 10. Schulstufe oder von in Semester gegliederten Sonderformen als ordentlicher Schüler oder einer Schule für den medizinisch-technischen Fachdienst.
+§ 9. (1) Schulbeihilfe gebührt nach Maßgabe dieses Bundesgesetzes für den Besuch einer mittleren oder höheren Schule ab der 10. Schulstufe oder von in Semester gegliederten Sonderformen als ordentlicher Schüler oder einer Schule für medizinische Assistenzberufe im Rahmen einer Ausbildung in der medizinischen Fachassistenz.
 (1a) Bei der Berechnung der Höhe der Schulbeihilfe ist von einem jährlichen Grundbetrag von 1 130 € auszugehen.
 (2) Der Grundbetrag erhöht oder vermindert sich nach Maßgabe des § 12.
 (3) Schulbeihilfen sind jeweils auf volle Euro zu runden. Beträge von weniger als 50 Cent sind dabei zu vernachlässigen und Beträge von 50 Cent und mehr auf volle Euro aufzurunden.
-(4) (Anm.: aufgehoben durch BGBl. Nr. 640/1994)
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 640/1994)
 (5) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Schulbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Reife- und Diplom-, Diplom- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
 
 ## Art. 2 § 10
@@ -246,13 +246,13 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (11) (Anm.: aufgehoben durch BGBl. Nr. 640/1994)
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR40119280","since":"2010-07-16","amended_by":"BGBl. I Nr. 46/2010"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR40141394","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **Zuständigkeit**
 § 13. Zuständig ist in Beihilfenangelegenheiten von Schülern
 - 1. an Zentrallehranstalten (§ 3 Abs. 4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Unterricht, Kunst und Kultur;
 - 2. an den nicht unter Z 1 fallenden land- und forstwirtschaftlichen Schulen in erster Instanz der für die Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Kultur;
-- 3. an den Schulen für den medizinisch-technischen Fachdienst in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Gesundheit;
+- 3. an den Schulen für medizinische Assistenzberufe in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Gesundheit;
 - 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## Art. 2 § 14
@@ -382,12 +382,12 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 - 2. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004, S 77, in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004, S. 35.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR40119281","since":"2010-07-16","amended_by":"BGBl. I Nr. 46/2010"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR40141395","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 § 25. Mit der Vollziehung sind betraut:
 - 1. des § 1 Abs. 2 und des § 21 Abs. 6 erster Satz der Bundesminister für Justiz,
 - 2. des § 15 Abs. 5, des § 21 Abs. 6 zweiter Satz und des § 22 der Bundesminister für Finanzen,
-- 3. hinsichtlich der Schulen für den medizinisch-technischen Fachdienst der Bundesminister für Gesundheit und
+- 3. hinsichtlich der Schulen für medizinische Assistenzberufe der Bundesminister für Gesundheit und
 - 4. im übrigen der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## Art. 2 § 26

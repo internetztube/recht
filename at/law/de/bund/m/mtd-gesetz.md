@@ -68,10 +68,12 @@ language_status: "official"
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 5 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei vom (von der) Bundesminister (Bundesministerin) für Gesundheit nominierte Sachverständige beizuziehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40097349","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40141369","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 § 4. (1) Eine Tätigkeit in den gehobenen medizinisch-technischen Diensten darf für den Bereich der Humanmedizin berufsmäßig nur von Personen ausgeübt werden, die nach den Bestimmungen dieses Gesetzes hiezu berechtigt sind. Die Gewerbeordnung 1994, BGBl. Nr. 194, findet auf die berufsmäßige Ausübung der gehobenen medizinischtechnischen Dienste keine Anwendung.
 (2) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes oder des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach ärztlicher Anordnung Blut aus der Vene abzunehmen, wenn sie der (die) verantwortliche Arzt (Ärztin) hiezu ermächtigt hat.
+(3) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes berechtigt sind, sind befugt, nach Maßgabe der ärztlichen Anordnung die angeordneten Tätigkeiten an Angehörige der Laborassistenz oder in Ausbildung zur Laborassistenz stehende Personen gemäß Medizinische Assistenzberufe-Gesetz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
+(4) Personen, die zur Ausübung des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach Maßgabe der ärztlichen Anordnung die angeordneten Tätigkeiten an Angehörige der Röntgenassistenz oder in Ausbildung zur Röntgenassistenz stehende Personen gemäß Medizinische Assistenzberufe-Gesetz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40049888","since":"2004-02-17"} -->
@@ -722,7 +724,7 @@ betraut.
 in österreichisches Recht umgesetzt.
 
 ## § 35b
-<!-- {"label":"§ 35b","id":"NOR40097361","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 35b","id":"NOR40141373","since":"2013-01-01"} -->
 
 **Verweisungen**
 § 35b. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -731,6 +733,7 @@ in österreichisches Recht umgesetzt.
 - 3. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997,
 - 4. Hebammengesetz – HebG, BGBl. Nr. 310/1994,
 - 5. Kardiotechnikergesetz – KTG, BGBl. I Nr. 96/1998,
+- 5a. Medizinische Assistenzberufe-Gesetz – MABG, BGBl. I Nr. 89/2012,
 - 6. Medizinischer Masseur- und Heilmasseurgesetz – MMHmG, BGBl. I Nr. 169/2002,
 - 7. MTF-SHD-G, BGBl. Nr. 102/1961,
 - 8. Psychologengesetz, BGBl. Nr. 360/1990,
