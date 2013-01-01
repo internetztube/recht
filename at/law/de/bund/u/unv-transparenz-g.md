@@ -21,12 +21,18 @@ language_status: "official"
 - 3. die Mitglieder des Nationalrates, des Bundesrates und der Landtage.
 (BGBl. Nr. 545/1980, Art. I Z 2)
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40140748","since":"2013-01-01","amended_by":"BGBl. I Nr. 59/2012"} -->
+
+§ 1a. Die Mitglieder des Nationalrates, des Bundesrates und der Landtage dürfen keinen Lobbying-Auftrag (§ 4 Z 2 des Lobbying- und Interessenvertretungs-Transparenz-Gesetzes) annehmen. Ansonsten ist die Wahrnehmung von politischen oder wirtschaftlichen Interessen, sofern die gesetzlichen Meldepflichten erfüllt sind, zulässig.
+
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40000016","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40140746","since":"2013-01-01","amended_by":"BGBl. I Nr. 59/2012"} -->
 
 § 2. (Verfassungsbestimmung) (1) Die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Landesregierungen (in Wien der Bürgermeister und die amtsführenden Stadträte), der Präsident des Nationalrates, die Obmänner der Klubs im Nationalrat (im Falle der Bestellung eines geschäftsführenden Obmannes dieser), der Präsident des Rechnungshofes, die Mitglieder der Volksanwaltschaft und die amtsführenden Präsidenten des Landesschulrates (Stadtschulrates für Wien) dürfen während ihrer Amtstätigkeit keinen Beruf mit Erwerbsabsicht ausüben.
 (2) Unverzüglich nach Amtsantritt haben die Mitglieder der Bundesregierung und die Staatssekretäre dem Unvereinbarkeitsausschuß des Nationalrates (§ 6), die Mitglieder der Landesregierungen dem nach der Landesgesetzgebung zuständigen Ausschuß des Landtages die Ausübung eines Berufes (Abs. 1) anzuzeigen. Genehmigt der Ausschuß die Ausübung des Berufes unter Bedachtnahme auf die Gewährleistung einer objektiven und unbeeinflußten Amtsführung nicht, so ist die Ausübung des Berufes spätestens drei Monate nach einem solchen Beschluß des Ausschusses einzustellen.
 (3) Eine im Abs. 1 bezeichnete Person darf während ihrer Amtstätigkeit eine Berufstätigkeit (Abs. 1) nur mit Genehmigung des Ausschusses beginnen.
+(3a) (Verfassungsbestimmung) Die Mitglieder der Bundesregierung und die Staatssekretäre haben, unabhängig von den Meldepflichten nach den vorstehenden Bestimmungen, dem Präsidenten des Nationalrates innerhalb der in Abs. 2 bezeichneten Frist auch jede leitende ehrenamtliche Tätigkeit unter Angabe des Rechtsträgers mitzuteilen.
 (4) Die Verwaltung des eigenen Vermögens sowie die Ausübung von Funktionen in einer politischen Partei, in einer gesetzlichen Interessenvertretung oder freiwilligen Berufsvereinigung, in die die Person gewählt wurde, gelten nicht als Ausübung eines Berufes (Abs. 1).
 (5) Die Landesgesetzgebung ist ermächtigt, für die öffentlichen Funktionäre der Länder und Gemeinden weitergehende Regelungen zu treffen.
 
@@ -68,12 +74,26 @@ erteilt werden.
 (2) Jede Betätigung gemäß Abs. 1 bedarf überdies für die Bundesminister und Staatssekretäre der nachträglichen Genehmigung des Nationalrates und für die Mitglieder der Landesregierungen der nachträglichen Genehmigung des Landtages, von dem sie gewählt wurden. Eine solche Betätigung von Bundesministern, Staatssekretären, Mitgliedern der Landesregierungen erfolgt ehrenamtlich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40000018","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40140747","since":"2013-01-01","amended_by":"BGBl. I Nr. 59/2012"} -->
 
 § 6. (1) Der Nationalrat und der Bundesrat wählen aus ihrer Mitte nach dem Grundsatze der Verhältniswahl je einen eigenen Ausschuß (Unvereinbarkeitsausschuß), der über die Zulässigkeit der Beteiligung der Mitglieder des Nationalrates und des Bundesrates an den im § 4 aufgezählten Unternehmen zu entscheiden hat.
-(2) Die Mitglieder des Nationalrates oder Bundesrates, die eine der im § 4 bezeichneten Stellen bekleiden, haben innerhalb eines Monats nach erfolgtem Eintritt in diesen Vertretungskörper, und wenn die Bestellung zu einer solchen Stelle erst nach erfolgter Wahl geschah, innerhalb eines Monats nach der Bestellung dem Präsidenten oder Vorsitzenden des Vertretungskörpers hievon die Anzeige unter Angabe der Bezüge zu erstatten.
-(3) Über die Zulässigkeit der Beteiligung entscheidet der Unvereinbarkeitsausschuß mit einfacher Stimmenmehrheit; bei Stimmengleichheit, oder wenn sich die Vertreter der Partei, der das betreffende Mitglied des Nationalrates oder Bundesrates angehört, in ihrer Mehrheit gegen die Zulässigkeit der Beteiligung aussprechen, ist die Beteiligung unzulässig.
-(4) Mitglieder des Nationalrates oder Bundesrates üben die Funktion eines Mitgliedes des Aufsichtsrates in einer im § 4 aufgezählten Unternehmung, die gemäß Art. 126b Abs. 2 B-VG der Kontrolle des Rechnungshofes unterliegt, ehrenamtlich aus.
+(2) Die Mitglieder des Nationalrates oder Bundesrates haben innerhalb eines Monats nach erfolgtem Eintritt in diesen Vertretungskörper dem Präsidenten des Vertretungskörpers folgende Tätigkeiten zu melden:
+- 1. jede leitende Stellung, insbesondere als Mitglied im Vorstand, Geschäftsführer oder Aufsichtsrat in einer Aktiengesellschaft, einer Gesellschaft mit beschränkter Haftung, einer Stiftung oder in einer Sparkasse, unter Angabe der Bezüge
+- 2. jede sonstige Tätigkeit
+  - a) auf Grund eines Dienstverhältnisses unter Angabe des Dienstgebers,
+  - b) im selbständigen oder freiberuflichen Rahmen.
+Wird ein Einkommen im Rahmen einer Gesellschaft oder juristischen Person erzielt, ist auch diese anzugeben.
+- 3. jede leitende ehrenamtliche Tätigkeit unter Angabe des Rechtsträgers.
+Bei Aufnahme einer der in den Z 1 bis 3 genannten Tätigkeiten nach erfolgtem Eintritt in den Vertretungskörper hat die Meldung innerhalb eines Monats nach Aufnahme der Tätigkeit zu erfolgen.
+(3) Die Mitglieder des Nationalrates oder Bundesrates haben bis zum 30. Juni des Folgejahres die durchschnittlichen monatlichen Bruttobezüge einschließlich von Sachbezügen aus den gemäß Z 1 und Z 2 gemeldeten Tätigkeiten in der Form zu melden, dass sie angeben, in welche der in Abs. 6 angeführten Kategorien die Höhe der Einkünfte gem. Z 1 und Z 2 insgesamt fallen.
+(4) Über die Zulässigkeit der Beteiligung oder einer Tätigkeit nach Abs. 2 Z 1 entscheidet der Unvereinbarkeitsausschuss mit einfacher Stimmenmehrheit.
+(5) Mitglieder des Nationalrates oder Bundesrates üben die Funktion eines Mitgliedes des Aufsichtsrates in einer im § 4 aufgezählten Unternehmung, die gemäß Art. 126b Abs. 2 B-VG der Kontrolle des Rechnungshofes unterliegt, ehrenamtlich aus.
+(6) Bei Meldungen gem. Abs. 2 ist die jeweilige Kategorie der durchschnittlichen monatlichen Einkommenshöhe anzugeben, und zwar
+- 1. bis 1000 Euro (Kategorie 1)
+- 2. von 1001 bis 3500 Euro (Kategorie 2)
+- 3. von 3.501 bis 7.000 Euro (Kategorie 3) und
+- 4. von 7.001 bis 10.000 Euro (Kategorie 4) und
+- 5. über 10.000 Euro (Kategorie 5).
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR12016233","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
@@ -123,3 +143,12 @@ erteilt werden.
 § 13. (Verfassungsbestimmung) (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 17, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 17, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (3) § 11 ist nicht anzuwenden, soweit ein Anrechnungsbetrag nach § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, oder ein Überweisungsbetrag gemäß § 49h Abs. 3 des Bezügegesetzes, BGBl. Nr. 273/1972, oder entsprechender landesgesetzlicher Regelungen zu leisten ist.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40140818","since":"2013-01-01"} -->
+
+**Artikel III**
+**In-Kraft-Treten**
+**(Anm.: aus BGBl. I Nr. 59/2012, zu § 6, BGBl. Nr. 330/1983)**
+(Anm.: Abs. 1 Inkrafttretensbestimmung)
+(2) Meldungen auf Grund der durch dieses Bundesgesetz neu geschaffenen Meldepflichten gemäß § 6 Abs. 2 Unv-Transparenz-G sind innerhalb eines Monats nach Inkrafttreten dieses Bundesgesetzes zu erstatten. In der gemäß § 6 Abs. 3 Unv-Transparenz-G mit 30. Juni 2013 zu erstattenden Meldung sind bei Berechnung des durchschnittlichen monatlichen Bruttobezuges nur die in der Zeit von 1. Juli bis 31. Dezember 2012 erzielten Einkünfte zu berücksichtigen.

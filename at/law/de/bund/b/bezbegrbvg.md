@@ -100,12 +100,11 @@ des im § 5 Abs. 2 vorgesehenen Betrages zu Grunde zu legen ist.
 (4) Der Rechnungshof hat zugleich über die durchschnittlichen Einkommen einschließlich der Sozial- und Sachleistungen der gesamten Bevölkerung nach Branchen, Berufsgruppen und Funktionen getrennt zu berichten. Solange die hiefür erforderlichen statistischen Daten nicht zur Verfügung stehen, ist dieser Bericht auf Grund von Gutachten von Sachverständigen zu erstatten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12016204","since":"1997-08-01"} -->
+<!-- {"label":"§ 9","id":"NOR40140711","since":"2013-01-01","amended_by":"BGBl. I Nr. 59/2012"} -->
 
 **Offenlegung**
-§ 9. (1) Der Präsident des Nationalrates und der Präsident des Bundesrates haben jeweils eine öffentlich aufzulegende Liste zu führen, in die jeder Abgeordnete zum Nationalrat und zum Bundesrat eintragen zu lassen hat, von welchen Rechtsträgern er ein Einkommen bezieht, das jährlich höher als 14% des monatlichen Ausgangsbetrages nach § 1 ist. Einkommen aus Vermögen sind nicht zu berücksichtigen.
-(2) Werden im Rahmen einer Berufsberechtigung Einkünfte aus selbständiger oder freiberuflicher Tätigkeit erzielt, sind diese nicht gesondert auszuweisen. Gleiches gilt für land- und forstwirtschaftliche Einkünfte. In diesen Fällen ist lediglich der Beruf anzugeben. Wird ein solches Einkommen im Rahmen einer Gesellschaft oder juristischen Person erzielt, ist auch diese anzugeben.
-(3) Die Abs. 1 und 2 gelten für Abgeordnete zu den Landtagen mit der Maßgabe, daß die Liste vom Präsidenten des jeweiligen Landtages zu führen ist.
+§ 9. (1) Der Präsident des Nationalrates und der Präsident des Bundesrates haben auf Grund der Meldungen gemäß § 6 Abs. 2 Z 2 und Abs. 3 Unv-Transparenz-G eine öffentliche Liste zu führen, in der die von den Abgeordneten zum Nationalrat sowie die von den Bundesräten gemeldeten Tätigkeiten unter Angabe des Rechtsträgers einzutragen sind. Die Summe der Einkommen ist entsprechend den Kategorien des § 6 Abs. 6 Unv-Transparenz-G zu veröffentlichen. Einkommen aus Vermögen sind nicht zu berücksichtigen.
+(2) Abs. 1 gilt für Abgeordnete zu den Landtagen mit der Maßgabe, dass die Liste vom Präsidenten des jeweiligen Landtages zu führen ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12016205","since":"1997-08-01"} -->
