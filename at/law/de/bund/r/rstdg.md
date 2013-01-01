@@ -2012,6 +2012,16 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 § 166i. (1) Die Höhe des für den Nachkauf von Zeiten nach § 53 Abs. 2 lit. h und i PG 1965 zu entrichtenden besonderen Pensionsbeitrages richtet sich für vor dem 1. Jänner 1955 geborene Richterinnen und Richter nach § 166d Abs. 4 bis 7 in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung, wenn der Nachkauf bzw. die nachträgliche Anrechnung spätestens bis zum Ablauf des Tages der Kundmachung dieses Bundesgesetzes beantragt wird.
 (2) Für Richterinnen und Richter, die die Voraussetzungen für die Versetzung in den Ruhestand nach § 87 in Verbindung mit § 166d vor dem 1. Februar 2011 erfüllen, entfällt die Verpflichtung zur Leistung eines besonderen Pensionsbeitrages für Zeiten gemäß § 166d Abs. 3 Z 2.
 
+## § 166j
+<!-- {"label":"§ 166j","id":"NOR40137685","since":"2013-01-01"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. BGBl. I Nr. 35/2012**
+§ 166j. Die Zahl „480“ in § 87a Abs. 1 wird für Pensionsantritte, die in den in der linken Spalte angeführten Zeiträumen erfolgen, durch die in der rechten Spalte angeführte Zahl ersetzt:
+| 1. Jänner 2013 bis 31. Dezember 2013 | 456 |
+| 1. Jänner 2014 bis 31. Dezember 2014 | 462 |
+| 1. Jänner 2015 bis 31. Dezember 2015 | 468 |
+| 1. Jänner 2016 bis 31. Dezember 2016 | 474 |
+
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12116621","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
