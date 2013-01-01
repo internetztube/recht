@@ -167,7 +167,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
 (4) Liter (l) im Sinne dieses Bundesgesetzes ist das Liter bei +15 °C. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40115199","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40137487","since":"2013-01-01","amended_by":"BGBl. I Nr. 22/2012"} -->
 
 **Steuerbefreiungen**
 § 4. (1) Von der Mineralölsteuer sind befreit:
@@ -178,7 +178,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
 - 5. Mineralöl, Kraftstoffe oder Heizstoffe,
   - a) die zu Heizzwecken für Missionsräume oder zum Betrieb von Dienstfahrzeugen an im Steuergebiet befindliche diplomatische oder konsularische Vertretungen fremder Staaten gegenüber der Republik Österreich oder
   - b) die an ausländische Diplomaten oder Berufskonsuln, die den in lit. a angeführten Vertretungen angehören, zum Betrieb ihrer Kraftfahrzeuge abgegeben werden, soweit Gegenseitigkeit gewährleistet ist;
-- 6. Flüssiggas, das als Treibstoff für im Ortslinienverkehr eingesetzte Kraftfahrzeuge verwendet wird. Ortslinienverkehr ist der zugelassene Verkehr auf Linien, deren Anfangs- und Endpunkte innerhalb desselben Gemeindegebietes oder innerhalb aneinandergrenzender Gemeindegebiete liegen und Haltestellen zum Ein- und Aussteigen nur innerhalb dieser Gemeindegebiete bestehen. Als Ortslinienverkehr gilt ferner der Verkehr auf Linien, die sich auch auf nicht unmittelbar aneinandergrenzende Gemeinden erstrecken, wenn diese zueinander im Verhältnis von Wohngemeinden zu Betriebsgemeinden stehen und die Gesamtstrecke der Kraftfahrlinie 25 km nicht übersteigt;
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 22/2012)
 - 7. Mineralöl ausschließlich aus biogenen Stoffen, auch wenn diesen Kleinstmengen anderer Stoffe zum Verbessern oder Denaturieren beigemischt wurden, wobei im Falle von Bio-ETBE die Befreiung auf einen Anteil in Höhe von 47% und im Falle von Bio-MTBE auf einen Anteil von 36% beschränkt ist;
 - 8. Mineralöl, das vom Inhaber eines Herstellungsbetriebes, der über eine Bewilligung nach § 27 Abs. 1 verfügt und in dem überwiegend Mineralöl im Sinne von § 2 Abs. 1 hergestellt wird, zur Aufrechterhaltung dieses Betriebes, jedoch nicht als Treibstoff in Beförderungsmitteln verwendet wird;
 - 9. Mineralöl
@@ -196,7 +196,7 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 - 4. die Mineralölsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40062110","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40137488","since":"2013-01-01","amended_by":"BGBl. I Nr. 22/2012"} -->
 
 **Steuererstattung oder Steuervergütung im Steuergebiet**
 § 5. (1) Die entrichtete Steuer wird auf Antrag erstattet oder vergütet
@@ -208,8 +208,8 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 (2) Erstattungs- oder vergütungsberechtigt ist
 - 1. in den Fällen des Abs. 1 Z 1 der Inhaber des Steuerlagers,
 - 2. im übrigen derjenige, für dessen Rechnung die Mineralöle, Kraftstoffe oder Heizstoffe verwendet wurden.
-(3) Wurde für Mineralöle, Kraftstoffe oder Heizstoffe, die nach § 4 Abs. 1 Z 1 bis 9 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie, außer in den Fällen des § 4 Abs. 1 Z 5, 6, 7 und 9 auf Antrag des Steuerschuldners zu erstatten.
-(4) Wurde für Mineralöle, Kraftstoffe oder Heizstoffe, die nach § 4 Abs. 1 Z 5, 6, 7 und 9 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie auf Antrag des Verwenders zu erstatten oder zu vergüten. Im Falle der nach § 4 Abs. 1 Z 5 steuerfreien Waren hat die Inanspruchnahme durch die betreffende Vertretung und im Falle einer Begünstigung des Personals einer internationalen Einrichtung durch diese Einrichtung unter Anschluss der Belege zu erfolgen.
+(3) Wurde für Mineralöle, Kraftstoffe oder Heizstoffe, die nach § 4 Abs. 1 Z 1 bis 9 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie, außer in den Fällen des § 4 Abs. 1 Z 5, 7 und 9, auf Antrag des Steuerschuldners zu erstatten.
+(4) Wurde für Mineralöle, Kraftstoffe oder Heizstoffe, die nach § 4 Abs. 1 Z 5, 7 und 9 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie auf Antrag des Verwenders zu erstatten oder zu vergüten. Im Falle der nach § 4 Abs. 1 Z 5 steuerfreien Waren hat die Inanspruchnahme durch die betreffende Vertretung und im Falle einer Begünstigung des Personals einer internationalen Einrichtung durch diese Einrichtung unter Anschluss der Belege zu erfolgen.
 (5) Die Erstattung oder Vergütung der Mineralölsteuer obliegt
 - 1. in den Fällen des Abs. 1 Z 1 dem Zollamt, in dessen Bereich sich das Steuerlager befindet,
 - 2. in den Fällen des Abs. 4 in Verbindung mit § 4 Abs. 1 Z 5 dem Zollamt Wien,
@@ -223,16 +223,8 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 **2. Steuererstattung und Steuervergütung in besonderen Fällen**
 (Anm.: § 6 aufgehoben durch BGBl. I Nr. 180/2004)
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40124372","since":"2011-01-01"} -->
-
-**Begünstigung für Schienenfahrzeuge**
-§ 7. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet und das von Eisenbahnunternehmen zum Antrieb von Schienenfahrzeugen verwendet wurde, ist auf Antrag des Eisenbahnunternehmens vom Zollamt Wien ein Betrag von 0,299 Euro je Liter zu vergüten. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahres beim Zollamt Wien zu stellen.
-(2) Eisenbahnunternehmen im Sinne des Abs. 1 sind Betreiber von Haupt- und Nebenbahnen.
-(3) Eine Vergütung ist ausgeschlossen für Gasöl, das von Schienenfahrzeugen verwendet wurde, die auch zum Einsatz im nicht schienengebundenen Verkehr geeignet sind.
-
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40143933","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 7a","id":"NOR40242766","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Agrardiesel**
 § 7a. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das in land- und forstwirtschaftlichen Fahrzeugen, Maschinen und Geräten zum Antrieb unmittelbar für land- und forstwirtschaftliche Zwecke eingesetzt wird, ist auf Antrag ein gemäß Abs. 3 errechneter Betrag zu vergüten. Als land- und forstwirtschaftliche Zwecke gelten die Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung sowie land- und forstwirtschaftliche Nebengewerbe, soweit sie im Zusammenhang mit Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung stehen.
