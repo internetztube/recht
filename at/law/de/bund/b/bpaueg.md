@@ -42,16 +42,16 @@ zu vollziehen.
 § 3. Gegen Bescheide der Versicherungsanstalt in Angelegenheiten nach § 1 Abs. 1 Z 1 steht der Partei das Recht auf Berufung an den Bundesminister für Finanzen zu. Der Bundesminister für Finanzen ist auch die sachlich in Betracht kommende Oberbehörde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40078336","since":"2007-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40137613","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
-**Anweisendes Organ**
-§ 4. Der Obmann der Versicherungsanstalt ist für die Zuständigkeiten und zur Erfüllung der Aufgaben gemäß § 1 anweisendes Organ gemäß § 5 Abs. 2 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr. 213/1986. Er kann diese Befugnis im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung dem leitenden Angestellten gemäß § 159 B-KUVG übertragen.
+**Haushaltsrechtliche Anordnungsbefugnisse**
+§ 4. Für die Zuständigkeiten und zur Erfüllung der Aufgaben gemäß § 1 gilt die Übertragung der Anordnungsbefugnisse nach § 7 Abs. 2 Z 5 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, vom jeweiligen Leiter der haushaltsführenden Stelle an den Obmann der Versicherungsanstalt als erteilt. Der Obmann kann diese Anordnungsbefugnisse im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung dem leitenden Angestellten gemäß § 159 BKUVG übertragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40078337","since":"2007-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40137614","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Erbringung von Leistungen für die Versicherungsanstalt**
-§ 5. (1) In der Funktion als anweisendes Organ (§ 4) hat sich der Obmann der Versicherungsanstalt und im Falle der Delegation gemäß § 4 der leitende Angestellte der Buchhaltungsagentur des Bundes gegen Entgelt zu bedienen.
+§ 5. (1) Im Rahmen der Befugnisse nach § 4 hat sich der Obmann der Versicherungsanstalt und im Falle der Delegation gemäß § 4 der leitende Angestellte der Buchhaltungsagentur des Bundes gegen Entgelt zu bedienen.
 (2) Die Versicherungsanstalt hat im Rahmen ihrer Zuständigkeiten gemäß § 1 die vom Bundesminister für Finanzen zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes festgelegten IT-Systeme und Unterstützungseinrichtungen gegen Entgelt in Anspruch zu nehmen. Die Versicherungsanstalt ist berechtigt, die Inanspruchnahme dieser IT-Systeme mit Ablauf eines Kalenderjahres zu beenden. Sie hat dies dem Bundesminister für Finanzen mindestens zwölf Monate davor schriftlich bekannt zu geben. Darüber hinaus ist die Versicherungsanstalt berechtigt, IT-Systeme und Unterstützungseinrichtungen der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung gegen Entgelt in Anspruch zu nehmen.
 (3) Die Versicherungsanstalt ist berechtigt, sich im Rahmen ihrer Zuständigkeiten gemäß § 1 von der Finanzprokuratur gegen Entgelt rechtlich beraten und vertreten zu lassen.
 
