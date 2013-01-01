@@ -41,11 +41,11 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40036181","since":"2002-10-09","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40143655","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Ausnahmen von der Besteuerung**
 § 4. (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
-(Anm.: Z 1 aufgehoben durch BGBl. Nr. 797/1996)
+- 1. (Anm.: aufgehoben durch BGBl. Nr. 797/1996)
   - 2. a) für Versicherungen, die nach den sozialversicherungsrechtlichen Vorschriften zu behandeln sind,
   - b) für Alters-, Invaliditäts-, Hinterbliebenen-, Unfall- und Krankenversicherungen, die bei Versorgungseinrichtungen der Kammern selbständig Erwerbstätiger sowie bei der Pharmazeutischen Gehaltskasse für Österreich eingegangen werden,
   - c) für Alters-, Invaliditäts-, Hinterbliebenen-, Unfall- und Krankenversicherungen, die bei von Gebietskörperschaften für ihre Bediensteten geschaffenen Versorgungseinrichtungen eingegangen werden, soweit auf Grund öffentlich-rechtlicher Vorschriften eine Verpflichtung zum Eingehen einer solchen Versicherung besteht;
@@ -67,7 +67,7 @@ language_status: "official"
 - 5. Invalidenkraftfahrzeuge;
 - 6. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
 - 7. Krafträder, deren Hubraum 100 Kubikzentimeter nicht übersteigt;
-- 8. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der zuständigen Behörde für einen Zeitraum von mindestens 45 Tagen hinterlegt werden; der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werden nicht in die Frist einbezogen;
+- 8. Kraftfahrzeuge, für die die Zulassungsbescheinigung und die Kennzeichentafeln bei der zuständigen Behörde für einen Zeitraum von mindestens 45 Tagen hinterlegt werden; der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werden nicht in die Frist einbezogen;
 - 9. Kraftfahrzeuge, die für Körperbehinderte zugelassen sind und von diesen infolge körperlicher Schädigung zur persönlichen Fortbewegung verwendet werden müssen, unter folgenden Voraussetzungen:
   - a) Überreichung einer Abgabenerklärung an das Finanzamt im Wege des Versicherers. Bei Erfüllung aller Voraussetzungen entsteht der Anspruch auf Steuerfreiheit mit der Überreichung der Abgabenerklärung; wird der Nachweis der Körperbehinderung erst nachträglich beigebracht, ist die Berechnung der motorbezogenen Versicherungssteuer auf den Zeitpunkt der Überreichung der Abgabenerklärung zu berichtigen;
   - b) Nachweis der Körperbehinderung durch
@@ -80,7 +80,7 @@ language_status: "official"
 (4) Bei Wegfall der Voraussetzungen für die Ausnahme von der Besteuerung gemäß Abs. 3 tritt Steuerpflicht ein; hievon hat der Versicherungsnehmer den Versicherer unverzüglich in Kenntnis zu setzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40018864","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40143656","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Steuerberechnung**
 § 5. (1) Die Steuer wird für jede einzelne Versicherung berechnet. Die Bemessungsgrundlage ist
@@ -88,16 +88,16 @@ language_status: "official"
 - 2. bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnisse gegen Hagelschaden für jedes Versicherungsjahr die Versicherungssumme;
 - 3. bei Versicherungsverträgen, die gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung abgeschlossen werden, neben dem Versicherungsentgelt
   - a) der Hubraum bei Krafträdern,
-  - b) die Motorleistung (in Kilowatt) bei allen übrigen Kraftfahrzeugen.
+  - b) die Leistung des Verbrennungsmotors (in Kilowatt) bei allen übrigen Kraftfahrzeugen.
 (2) Bei Versicherungen, für die die Steuer vom Versicherungsentgelt und nach dem gleichen Steuersatz zu berechnen ist, darf der Versicherer die Steuer vom Gesamtbetrag der an ihn gezahlten Versicherungsentgelte berechnen, wenn er die Steuer in das Versicherungsentgelt eingerechnet hat. Hat der Versicherer die Steuer in das Versicherungsentgelt nicht eingerechnet, aber in den Geschäftsbüchern das Versicherungsentgelt und die Steuer in einer Summe gebucht, so darf er die Steuer von dem Gesamtbetrag dieser Summen berechnen.
 (3) Für die Hagelversicherung und für die im Betrieb der Landwirtschaft oder Gärtnerei genommene Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden darf das Finanzamt dem Versicherer gestatten, die Steuer von der Gesamtversicherungssumme aller von ihm übernommenen Versicherungen zu berechnen.
 (4) In Fällen, in denen die Feststellung der Unterlagen für die Steuerfestsetzung unverhältnismäßig schwierig sein würde, kann die Berechnung und Entrichtung der Steuer im Pauschverfahren zugelassen werden.
-(5) Für die Steuerberechnung gemäß Abs. 1 Z 3 sind die im Typenschein oder im Bescheid über die Einzelgenehmigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Motorleistung ist die kleinere Zahl maßgebend. Ist die Motorleistung nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 Kubikzentimeter, bei allen übrigen Kraftfahrzeugen eine Motorleistung von 50 Kilowatt anzusetzen.
+(5) Für die Steuerberechnung gemäß Abs. 1 Z 3 sind die in der Zulassungsbescheinigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Leistung des Verbrennungsmotors ist die kleinere Zahl maßgebend. Ist die Leistung des Verbrennungsmotors nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 Kubikzentimeter, bei allen übrigen Kraftfahrzeugen eine Leistung des Verbrennungsmotors von 50 Kilowatt anzusetzen.
 (6) Werte in fremder Währung sind zur Berechnung der Steuer nach den für die Umsatzsteuer geltenden Vorschriften umzurechnen.
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40124260","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40143657","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
@@ -119,14 +119,14 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 (2) Bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden beträgt die Steuer für jedes Versicherungsjahr 0,2 Promille der Versicherungssumme.
 (3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung (motorbezogene Versicherungssteuer), wenn das Versicherungsentgelt jährlich zu entrichten ist, bei
 - a) Krafträdern um 0,022 Euro je Kubikzentimeter Hubraum;
-- b) anderen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, um 0,55 Euro je Kilowatt der um 24 Kilowatt verringerten Motorleistung, mindestens um 5,50 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen oder Kombinationskraftwagen höchstens aber um 60 Euro. Für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die motorbezogene Versicherungssteuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
+- b) anderen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, um 0,55 Euro je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors, mindestens um 5,50 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen oder Kombinationskraftwagen höchstens aber um 60 Euro. Für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die motorbezogene Versicherungssteuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
 - 2. Die motorbezogene Versicherungssteuer gemäß Z 1 erhöht sich, wenn das Versicherungsentgelt
   - - halbjährlich zu entrichten ist, um 6%;
   - - vierteljährlich zu entrichten ist, um 8%;
   - - monatlich zu entrichten ist, um 10%.
 - 2a. (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 - 3. Für Zeiträume, die kürzer sind als ein Monat, ist die motorbezogene Versicherungssteuer für den von einem vollen Monat abweichenden Zeitraum anteilig zu entrichten. Hiebei ist der Monat mit 30 Tagen anzusetzen.
-- 4. Wird für zwei oder drei Kraftfahrzeuge nur ein Zulassungsschein ausgefertigt (Wechselkennzeichen), so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
+- 4. Wird für zwei oder drei Kraftfahrzeuge nur eine Zulassungsbescheinigung ausgefertigt (Wechselkennzeichen), so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
 - 5. Im Versicherungsschein sind die Bemessungsgrundlage und die Steuer gesondert auszuweisen.
 - 6. Der Versicherungsnehmer hat dem Versicherer alle für den Bestand und Umfang der Abgabepflicht bedeutsamen Umstände vollständig und wahrheitsgemäß darzulegen.
 - 7. Der Versicherer hat unrichtige Berechnungen der motorbezogenen Versicherungssteuer zu berichtigen. Berichtigungen können nur für das laufende und die zwei vorangegangenen Kalenderjahre erfolgen. Nachforderungen auf Grund von Berichtigungen sind vom Versicherungsnehmer ab Aufforderung zu entrichten. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Lehnt der Versicherer eine vom Versicherungsnehmer verlangte Berichtigung ab, hat er dem Versicherungsnehmer eine Bescheinigung über die von ihm entrichtete motorbezogene Versicherungssteuer auszustellen. Der Versicherungsnehmer kann vom Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel die Rückzahlung einer zu Unrecht entrichteten motorbezogenen Versicherungssteuer beantragen. Anträge können bis zum Ablauf des zweiten Jahres gestellt werden, in welchem das Verlangen auf Richtigstellung schriftlich gestellt wurde.
