@@ -1,0 +1,23 @@
+---
+title: "Anpassung des Beitragszuschusses nach dem Künstler-Sozialversicherungsfondsgesetz"
+short: "Anpassung des Beitragszuschusses nach dem Künstler-Sozialversicherungsfondsgesetz"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 446/2012"
+source_id: "20008136"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Anpassung des Beitragszuschusses nach dem Künstler-Sozialversicherungsfondsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40145285","since":"2013-01-01"} -->
+
+§ 1. Der Beitragszuschuss gemäß § 18 Abs. 1 Künstler-Sozialversicherungsfondsgesetz beträgt € 1.722,-- jährlich.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40145286","since":"2013-01-01"} -->
+
+§ 2. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
