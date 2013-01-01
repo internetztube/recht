@@ -181,12 +181,6 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 **Verweisungen**
 § 17. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
-## § 18
-<!-- {"label":"§ 18","id":"NOR40137042","since":"2012-04-01"} -->
-
-**Übergangsbestimmung**
-§ 18. Personen, die am 1. Oktober 2011 vom Wahlrecht ausgeschlossen waren, sind, sofern dies nicht bereits erfolgt ist, unter Beachtung von § 2 Abs. 7 EuWO in der Europa-Wählerevidenz zu erfassen, wenn für sie die Tatbestandsmerkmale für einen Ausschluss vom Wahlrecht gemäß § 3 Abs. 1 nicht mehr vorliegen. Gleiches gilt für Personen, die vor dem 1. Oktober verurteilt worden sind, wenn die Rechtskraft des Urteils erst danach eingetreten ist. Die Überprüfung hat anhand des Strafregisters zu erfolgen.
-
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40088152","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
 
