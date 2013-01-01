@@ -61,7 +61,7 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 § 6. Arbeitslosen, die Sonderunterstützung bereits bezogen haben, ist auf Antrag der Fortbezug der Sonderunterstützung zu gewähren, sofern nicht die Anspruchsvoraussetzungen für die Gewährung einer im § 4 genannten Pension erfüllt sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40124851","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40150363","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Krankenversicherung**
 § 7. (1) Die Bezieher von Sonderunterstützung sind gemäß Artikel II Abschnitt 5 des Arbeitslosenversicherungsgesetzes 1977 mit der Maßgabe krankenversichert, daß
@@ -71,7 +71,7 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 - 4. für die Leistungen aus der Krankenversicherung der Anspruch auf Sonderunterstützung dem Bezug einer Pension gleichsteht.
 (2) Für die Zeit von der Antragstellung auf Zuerkennung der Sonderunterstützung bis zum Erhalt der darüber ergangenen Erledigung sind die §§ 10 Abs. 7, 12 Abs. 5 zweiter Satz und 79 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, der § 6 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes bzw. der § 6 Abs. 2 des Bauern-Sozialversicherungsgesetzes über die vorläufige Krankenversicherung anzuwenden.
 (3) Der Krankenversicherungsbeitrag ist in jenem Ausmaß, das dem jeweils aktuellen Krankenversicherungsbeitrag für Bezieher einer Pension nach dem ASVG (§ 8 Abs. 1 Z 1 ASVG in Verbindung mit § 73 Abs. 1 Z 1 ASVG) entspricht, von der Sonderunterstützung einzubehalten.
-(4) Abweichend von Abs. 1 Z 2 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und in den Jahren 2008 bis 2013 7,65 vH.
+(4) Abweichend von Abs. 1 Z 2 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und ab dem Jahr 2008 7,65 vH.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40114694","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
