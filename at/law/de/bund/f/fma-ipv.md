@@ -13,7 +13,7 @@ language_status: "official"
 # FMA-Incoming-Plattformverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40131332","since":"2011-09-01","amended_by":"BGBl. II Nr. 274/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40143777","since":"2013-01-01","amended_by":"BGBl. II Nr. 384/2012"} -->
 
 **Ausschließliche elektronische Einbringung**
 § 1. Die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß folgender Bestimmungen haben in elektronischer Form im Wege der Incoming-Plattform der FMA zu erfolgen:
@@ -22,13 +22,14 @@ language_status: "official"
 - 3. § 151 Z 1 bis 12, § 152 und § 165 erster und dritter Satz InvFG 2011;
 - 4. § 34 Abs. 5 erster und dritter Satz ImmoInvFG;
 - 5. § 10 Abs. 3, § 11 Abs. 1, § 13 Abs. 1 und 6, § 21 Abs. 3, § 22 Abs. 1 und § 25 Abs. 7 ZaDiG;
-- 6. § 6 Abs. 3, § 7, § 10 des E-Geldgesetzes 2010 in Verbindung mit § 13 Abs. 1 und 6 ZaDiG, § 15 des E-Geldgesetzes 2010 in Verbindung mit § 21 Abs. 3 und § 22 Abs. 1 ZaDiG und § 14 Abs. 7 des E-Geldgesetzes 2010.
+- 6. § 6 Abs. 3, § 7, § 10 des E-Geldgesetzes 2010 in Verbindung mit § 13 Abs. 1 und 6 ZaDiG, § 15 des E-Geldgesetzes 2010 in Verbindung mit § 21 Abs. 3 und § 22 Abs. 1 ZaDiG und § 14 Abs. 7 des E-Geldgesetzes 2010;
+- 7. gemäß § 6a Abs. 1 und 2, § 7 Abs. 7, § 12 Abs. 5, § 20a Abs. 4, § 21 Abs. 3 und 8, § 25 Abs. 9, § 25a Abs. 3, § 30a Abs. 1, § 31 Abs. 2, § 33b Abs. 1 und 2 sowie § 36 Abs. 1 und 2 PKG;
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40118909","since":"2010-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40143778","since":"2013-01-01","amended_by":"BGBl. II Nr. 384/2012"} -->
 
 **Incoming-Plattform**
-§ 2. Die Incoming-Plattform ist eine webbasierende Applikation der FMA und OeNB, welche über die Webauftritte von OeNB und FMA erreichbar ist und die der gleichzeitigen Übermittlung von Daten, Meldungen und Dokumenten an beide Institutionen ausschließlich auf elektronischem Weg dient. Sie gewährleistet ein hohes Sicherheitsniveau durch ein mehrstufiges, vollständiges Source-Code-Audit bei der Zertifizierung.
+§ 2. Die Incoming-Plattform ist eine webbasierte Applikation der FMA und der OeNB, welche über die Webauftritte von OeNB und FMA erreichbar ist und die, soweit gesetzlich vorgesehen, der gleichzeitigen Übermittlung von Daten, Meldungen und Dokumenten an beide Institutionen ausschließlich auf elektronischem Weg dient. Sie gewährleistet ein hohes Sicherheitsniveau durch ein mehrstufiges, vollständiges Source-Code-Audit bei der Zertifizierung.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40143779","since":"2012-11-27","amended_by":"BGBl. II Nr. 384/2012"} -->
