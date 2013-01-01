@@ -50,7 +50,7 @@ Bei Anwendung der Abfertigungsbestimmungen des § 23a Abs. 1 Angestelltengesetz,
 **(Anm.: Änderung des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974)**
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12099776","since":"1993-01-01","amended_by":"BGBl. Nr. 473/1992"} -->
+<!-- {"label":"Art. 7","id":"NOR40144605","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **ARTIKEL VII**
 **Nachtarbeit und Nachtschwerarbeit**
@@ -74,27 +74,27 @@ Bei Anwendung der Abfertigungsbestimmungen des § 23a Abs. 1 Angestelltengesetz,
 - 1. Kriterien, bei deren Erfüllung die Vergleichbarkeit im Sinne des Abs. 2 Z 2 gegeben ist sowie Zeitpunkt, Art und Weise der Temperaturmessung;
 - 2. Kriterien, bei deren Erfüllung eine Gesundheitsbelastung gemäß Abs. 2 Z 5 gegeben ist;
 - 3. die Konzentrationswerte von Schadstoffen in der Luft am Arbeitsplatz, bei deren Erreichen ein gesundheitsschädliches Einwirken gemäß Abs. 2 Z 8 gegeben ist.
-(4) Für Arbeiten in Betrieben, die der bergbehördlichen Aufsicht unterliegen, hat der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Arbeit und Soziales Verordnungen im Sinne des Abs. 3 zu erlassen.
-(5) Die zuständigen Krankenversicherungsträger haben auf Antrag des Arbeitgebers, des Arbeitnehmers oder des zuständigen Organs der Arbeitnehmerschaft durch Bescheid im Einzelfall die erschwerenden Arbeitsbedingungen im Sinne des Abs. 2, einer Verordnung nach Abs. 3 oder 4 oder eines Kollektivvertrages gemäß Abs. 6 festzustellen. An einem solchen Verfahren hat der Krankenversicherungsträger das zuständige Arbeitsinspektorat (die Berghauptmannschaft) zu beteiligen.
+(4) Nachtschwerarbeit leisten auch Arbeitnehmer/innen der Feuerwehr, die in der Zeit zwischen 22 Uhr und 6 Uhr mindestens sechs Stunden Einsätze oder Arbeitsbereitschaft für Einsätze im Schichtdienst leisten, wenn es sich dabei um die Haupttätigkeit der Arbeitnehmer/innen handelt. Dies gilt abweichend von Abs. 1 auch dann, wenn in die Arbeitszeit regelmäßig und in erheblichem Umfang Arbeitsbereitschaft fällt.
+(5) Die zuständigen Krankenversicherungsträger haben auf Antrag des Arbeitgebers, des Arbeitnehmers oder des zuständigen Organs der Arbeitnehmerschaft durch Bescheid im Einzelfall die erschwerenden Arbeitsbedingungen im Sinne des Abs. 2 oder 4, einer Verordnung nach Abs. 3 oder eines Kollektivvertrages gemäß Abs. 6 festzustellen. An einem solchen Verfahren hat der Krankenversicherungsträger das zuständige Arbeitsinspektorat zu beteiligen.
 (6) Durch Kollektivvertrag können sonstige Arbeiten im Sinne des Abs. 1 der Nachtschwerarbeit gleichgestellt werden, wenn sie eine außergewöhnliche Beanspruchung mit sich bringen oder wenn Arbeitnehmer der Einwirkung durch Schadstoffe oder Strahlen ausgesetzt sind.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12099777","since":"1993-01-01","amended_by":"BGBl. Nr. 473/1992"} -->
+<!-- {"label":"Art. 8","id":"NOR40144606","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **ARTIKEL VIII**
 **Meldungen**
-(1) Die Dienstgeber haben jeden von ihnen beschäftigten Dienstnehmer, der Nachtschwerarbeit im Sinne des Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 sowie des Art. XI Abs. 6 leistet, gesondert zu melden.
+(1) Die Dienstgeber haben jeden von ihnen beschäftigten Dienstnehmer, der Nachtschwerarbeit im Sinne des Art. VII Abs. 2 oder 4, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 sowie des Art. XI Abs. 6 leistet, gesondert zu melden.
 (2) Für die Meldepflicht gelten die Bestimmungen des Allgemeinen Sozialversicherungsgesetzes über die Meldungen und Auskunftspflicht mit der Maßgabe, daß
 - a) die Meldungen auf dem hiefür vorgesehenen Vordruck zu erstatten sind und
 - b) die im § 33 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes festgesetzte Frist von drei Tagen erst nach dem Ende des Kalendermonates, in dem die Nachtschwerarbeit geleistet worden ist, zu laufen beginnt.
 Der Dienstgeber hat je eine Kopie der Meldung dem Versicherten und dem nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommenden Organ der Betriebsvertretung zu übermitteln. Die Meldungen haben alle für die Durchführung dieses Bundesgesetzes erforderlichen Angaben zu enthalten. Bei Verstößen gegen die Melde- und Auskunftspflicht gelten die Strafbestimmungen des Allgemeinen Sozialversicherungsgesetzes entsprechend.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12099778","since":"1993-01-01","amended_by":"BGBl. Nr. 473/1992"} -->
+<!-- {"label":"Art. 9","id":"NOR40144607","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **ARTIKEL IX**
 **Maßnahmen der Gesundheitsvorsorge**
-Die Pensionsversicherungsträger gewähren den Versicherten, die Nachtschwerarbeit im Sinne des Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 sowie des Art. XI Abs. 6 leisten, nach pflichtgemäßem Ermessen Maßnahmen der Gesundheitsvorsorge gemäß § 307d des Allgemeinen Sozialversicherungsgesetzes mit dem Ziele, den Eintritt dauernder Schädigungen durch die Nachtschwerarbeit hintanzuhalten. Hiebei ist auf die Art und Dauer der Tätigkeit sowie den allgemeinen Gesundheitszustand des Betroffenen Bedacht zu nehmen.
+Die Pensionsversicherungsträger gewähren den Versicherten, die Nachtschwerarbeit im Sinne des Art. VII Abs. 2 oder 4, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 sowie des Art. XI Abs. 6 leisten, nach pflichtgemäßem Ermessen Maßnahmen der Gesundheitsvorsorge gemäß § 307d des Allgemeinen Sozialversicherungsgesetzes mit dem Ziele, den Eintritt dauernder Schädigungen durch die Nachtschwerarbeit hintanzuhalten. Hiebei ist auf die Art und Dauer der Tätigkeit sowie den allgemeinen Gesundheitszustand des Betroffenen Bedacht zu nehmen.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12099779","since":"1993-01-01","amended_by":"BGBl. Nr. 473/1992"} -->
@@ -126,27 +126,27 @@ gebührt ab diesem Monatsersten anstelle des Sonderruhegeldes die Alterspension 
 - 6. Die allgemeinen Voraussetzungen für den Anspruch auf Hinterbliebenenpension gelten auch dann als erfüllt, wenn das Sonderruhegeld bei Eintritt des Versicherungsfalles des Todes weggefallen ist.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12116508","since":"1999-01-01","amended_by":"BGBl. I Nr. 181/1999"} -->
+<!-- {"label":"Art. 11","id":"NOR40144608","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **ARTIKEL XI**
 **Finanzielle Maßnahmen**
 (1) Die Pensionsversicherungsträger haben die Aufwendungen und Erträge nach diesem Bundesgesetz für jedes Geschäftsjahr in einer gesonderten Erfolgsrechnung nachzuweisen.
 (2) Als Aufwendungen nach Abs. 1 sind hiebei der Aufwand für Sonderruhegeld, der Beitrag für die Krankenversicherung der Empfänger von Sonderruhegeld und die Leistungen der Gesundheitsvorsorge gemäß Art. IX zu erfassen. Der Bund ersetzt den Pensionsversicherungsträgern diese Aufwendungen, höchstens jedoch 110 vH des Aufwandes für Sonderruhegeld. Diese Ersatzleistung des Bundes gilt als Ertrag nach Abs. 1. Ein allfälliger nachgewiesener Fehlbetrag (Gebarungsabgang) ist aus der ordentlichen Gebarung der Pensionsversicherungsträger zu decken. Die gebührende Ersatzleistung des Bundes ist monatlich im erforderlichen Ausmaß nach Tunlichkeit unter Bedachtnahme auf den voraussichtlichen Aufwand zu bevorschussen.
-(3) Zur Deckung des Aufwandes des Bundes nach Abs. 2 haben die Dienstgeber für jeden von ihnen im Sinne des Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 sowie des Art. XI Abs. 6 beschäftigten Dienstnehmer für jeden Nachtschwerarbeitsmonat (Abs. 6) einen gesonderten Beitrag (Nachtschwerarbeits-Beitrag) im Ausmaß von 2 vH der allgemeinen Beitragsgrundlage in der nach dem Allgemeinen Sozialversicherungsgesetz geregelten Pensionsversicherung zu leisten. Dieser Beitrag ist auch von den Sonderzahlungen im Sinne des § 54 des Allgemeinen Sozialversicherungsgesetzes zu entrichten.
+(3) Zur Deckung des Aufwandes des Bundes nach Abs. 2 haben die Dienstgeber für jeden von ihnen im Sinne des Art. VII Abs. 2 oder 4, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 sowie des Art. XI Abs. 6 beschäftigten Dienstnehmer für jeden Nachtschwerarbeitsmonat (Abs. 6) einen gesonderten Beitrag (Nachtschwerarbeits-Beitrag) im Ausmaß von 2 vH der allgemeinen Beitragsgrundlage in der nach dem Allgemeinen Sozialversicherungsgesetz geregelten Pensionsversicherung zu leisten. Dieser Beitrag ist auch von den Sonderzahlungen im Sinne des § 54 des Allgemeinen Sozialversicherungsgesetzes zu entrichten.
 (4) Für den Nachtschwerarbeits-Beitrag gelten die Bestimmungen des Allgemeinen Sozialversicherungsgesetzes über Beiträge zur Pflichtversicherung auf Grund des Arbeitsverdienstes mit der Maßgabe, daß
 - 1. die Beiträge an den Bund abzuführen sind und
 - 2. die Krankenversicherungsträger eine Vergütung erhalten, deren Höhe in sinngemäßer Anwendung des § 82 des Allgemeinen Sozialversicherungsgesetzes festzusetzen ist.
 (5) Der Bundesminister für soziale Verwaltung hat im Einvernehmen mit dem Bundesminister für Finanzen den im Abs. 3 genannten Hundertsatz unter Bedachtnahme auf die Ergebnisse der gesonderten Erfolgsrechnungen gemäß Abs. 1 – ausgenommen die für das Geschäftsjahr 1981 – durch Verordnung so zu ändern, daß der Nachtschwerarbeits-Beitrag 75 vH der Ersatzleistung des Bundes voraussichtlich deckt. Änderungen dieses Hundertsatzes um weniger als fünf Prozentpunkte bleiben hiebei außer Betracht. Eine Änderung des Beitragssatzes wird erst mit dem ersten Beitragszeitraum des folgenden Geschäftsjahres wirksam.
-(6) Ein Nachtschwerarbeitsmonat liegt vor, wenn ein in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz pflichtversicherter Dienstnehmer innerhalb eines Kalendermonates an mindestens sechs Arbeitstagen Nachtschwerarbeit im Sinne des Art. VII Abs. 2 oder einer Verordnung nach Art. VII Abs. 3 oder 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 erbringt; erbringt der Dienstnehmer innerhalb eines Kalendermonates an weniger als sechs Arbeitstagen Nachtschwerarbeit, so gilt dieser Kalendermonat als Nachtschwerarbeitsmonat, wenn der Dienstnehmer in diesem Kalendermonat und in dem unmittelbar vorangegangenen Kalendermonat wenigstens an zwölf Arbeitstagen bzw. in diesem Kalendermonat und in den zwei unmittelbar vorangegangenen Kalendermonaten wenigstens an 18 Arbeitstagen bzw. bei Durchrechnung der Normalarbeitszeit im Rahmen eines Durchrechnungszeitraumes von mehr als drei Monaten in diesem Kalendermonat und in den fünf unmittelbar vorangegangenen Kalendermonaten wenigstens an 36 Arbeitstagen Nachtschwerarbeit erbracht hat. Arbeitsunterbrechungen bleiben hiebei außer Betracht, solange die Pflichtversicherung in der Pensionsversicherung weiterbesteht. Ein Nachtschwerarbeitsmonat liegt auch dann vor, wenn die im Kalendermonat erforderlichen und sich aus der für den Dienstnehmer maßgeblichen Arbeitszeiteinteilung ergebenden sechs Nachtschwerarbeitstage nur deswegen nicht erreicht werden, weil diese Arbeit nicht am Ersten des Kalendermonates begonnen bzw. am Letzten des Kalendermonates geendet hat.
+(6) Ein Nachtschwerarbeitsmonat liegt vor, wenn ein in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz pflichtversicherter Dienstnehmer innerhalb eines Kalendermonates an mindestens sechs Arbeitstagen Nachtschwerarbeit im Sinne des Art. VII Abs. 2 oder 4, einer Verordnung nach Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 erbringt; erbringt der Dienstnehmer innerhalb eines Kalendermonates an weniger als sechs Arbeitstagen Nachtschwerarbeit, so gilt dieser Kalendermonat als Nachtschwerarbeitsmonat, wenn der Dienstnehmer in diesem Kalendermonat und in dem unmittelbar vorangegangenen Kalendermonat wenigstens an zwölf Arbeitstagen bzw. in diesem Kalendermonat und in den zwei unmittelbar vorangegangenen Kalendermonaten wenigstens an 18 Arbeitstagen bzw. bei Durchrechnung der Normalarbeitszeit im Rahmen eines Durchrechnungszeitraumes von mehr als drei Monaten in diesem Kalendermonat und in den fünf unmittelbar vorangegangenen Kalendermonaten wenigstens an 36 Arbeitstagen Nachtschwerarbeit erbracht hat. Arbeitsunterbrechungen bleiben hiebei außer Betracht, solange die Pflichtversicherung in der Pensionsversicherung weiterbesteht. Ein Nachtschwerarbeitsmonat liegt auch dann vor, wenn die im Kalendermonat erforderlichen und sich aus der für den Dienstnehmer maßgeblichen Arbeitszeiteinteilung ergebenden sechs Nachtschwerarbeitstage nur deswegen nicht erreicht werden, weil diese Arbeit nicht am Ersten des Kalendermonates begonnen bzw. am Letzten des Kalendermonates geendet hat.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12099781","since":"1993-01-01","amended_by":"BGBl. Nr. 473/1992"} -->
+<!-- {"label":"Art. 12","id":"NOR40144609","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **ARTIKEL XII**
 **Verfahren**
-(1) Feststellungsverfahren im Sinne des Art. VII Abs. 5 und Streitigkeiten über das Vorliegen der Voraussetzungen nach Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6, über den Beginn und das Ende der Nachtschwerarbeit sowie über den Nachtschwerarbeits-Beitrag gelten als Verwaltungssachen im Sinne des § 409 des Allgemeinen Sozialversicherungsgesetzes.
+(1) Feststellungsverfahren im Sinne des Art. VII Abs. 5 und Streitigkeiten über das Vorliegen der Voraussetzungen nach Art. VII Abs. 2 oder 4, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6, über den Beginn und das Ende der Nachtschwerarbeit sowie über den Nachtschwerarbeits-Beitrag gelten als Verwaltungssachen im Sinne des § 409 des Allgemeinen Sozialversicherungsgesetzes.
 (2) Die Bestimmungen des Siebenten Teiles des Allgemeinen Sozialversicherungsgesetzes über das Verfahren sind auf die Verwaltungssachen im Sinne des Abs. 1 mit der Maßgabe anzuwenden, daß gegen den Bescheid des Versicherungsträgers die Berufung an den Bundesminister für Arbeit und Soziales zusteht. Die Berufung hat keine aufschiebende Wirkung; der Bundesminister für Arbeit und Soziales kann der Berufung auf Antrag aufschiebende Wirkung zuerkennen, wenn durch die vorzeitige Vollstreckung ein nicht wieder gutzumachender Schaden einträte und nicht öffentliche Interessen die sofortige Vollstreckung gebieten. Der Antrag auf Zuerkennung der aufschiebenden Wirkung ist innerhalb der für die Einbringung der Berufung vorgesehenen Frist beim Versicherungsträger zu stellen.
-(3) Im Verfahren über Leistungssachen darf über das Vorliegen der Voraussetzungen nach Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 als Vorfrage nicht entschieden werden. Der Versicherungsträger oder der nach dem Arbeits- und Sozialgerichtsgesetz zuständige Gerichtshof hat vielmehr die Einleitung des Verfahrens beim zuständigen Krankenversicherungsträger zu beantragen und das eigene Verfahren bis zur Rechtskraft der Entscheidung im Verwaltungsverfahren auszusetzen (zu unterbrechen).
+(3) Im Verfahren über Leistungssachen darf über das Vorliegen der Voraussetzungen nach Art. VII Abs. 2 oder 4, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 als Vorfrage nicht entschieden werden. Der Versicherungsträger oder der nach dem Arbeits- und Sozialgerichtsgesetz zuständige Gerichtshof hat vielmehr die Einleitung des Verfahrens beim zuständigen Krankenversicherungsträger zu beantragen und das eigene Verfahren bis zur Rechtskraft der Entscheidung im Verwaltungsverfahren auszusetzen (zu unterbrechen).
 
 ## Art. 12a
 <!-- {"label":"Art. 12a","id":"NOR12099782","since":"1993-01-01","amended_by":"BGBl. Nr. 473/1992"} -->
@@ -156,13 +156,13 @@ gebührt ab diesem Monatsersten anstelle des Sonderruhegeldes die Alterspension 
 Wird für Arbeitnehmer, die dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, in der jeweils geltenden Fassung unterliegen, ein Kollektivvertrag über einen Zusatzurlaub im Sinne des Art. I geschlossen und ist darin die Abwicklung dieses Anspruches über die Bauarbeiter-Urlaubs- und Abfertigungskasse vorgesehen, so kann im Kollektivvertrag der Arbeitgeber zur Leistung von Zuschlägen an die Bauarbeiter-Urlaubs- und Abfertigungskasse verpflichtet werden, die der Deckung dieses Aufwandes dienen. Für die Entrichtung solcher Zuschläge gelten die §§ 25 ff BUAG.
 
 ## Art. 13
-<!-- {"label":"Art. 13","id":"NOR40137924","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 13","id":"NOR40144610","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **ARTIKEL XIII**
 **Übergangsbestimmungen**
 (1) Ansprüche auf Zusatzurlaub in Kollektivverträgen, Arbeits(Dienst)ordnungen oder Betriebsvereinbarungen werden auf den nach diesem Bundesgesetz zustehenden Zusatzurlaub angerechnet, wenn sie als Abgeltung für Schichtarbeit, Schwerarbeit oder Nachtarbeit gewährt werden.
 (2) Der Anspruch auf Zusatzurlaub gemäß Art. II besteht erstmals für jenes Arbeitsjahr, in das der 1. Jänner 1982 fällt.
-(3) Bestehende Kurzpausen im Sinne des § 11 Abs. 3 des Arbeitszeitgesetzes sind auf die Kurzpausen im Sinne des § 11 Abs. 4 des Arbeitszeitgesetzes anzurechnen. Ansprüche auf Kurzpausen in Kollektivverträgen, Arbeits(Dienst)ordnungen oder Betriebsvereinbarungen werden auf die nach diesem Bundesgesetz zustehenden Kurzpausen angerechnet, wenn sie als Abgeltung für Nachtschwerarbeit im Sinne des Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 gewährt werden.
+(3) Bestehende Kurzpausen im Sinne des § 11 Abs. 3 des Arbeitszeitgesetzes sind auf die Kurzpausen im Sinne des § 11 Abs. 4 des Arbeitszeitgesetzes anzurechnen. Ansprüche auf Kurzpausen in Kollektivverträgen, Arbeits(Dienst)ordnungen oder Betriebsvereinbarungen werden auf die nach diesem Bundesgesetz zustehenden Kurzpausen angerechnet, wenn sie als Abgeltung für Nachtschwerarbeit im Sinne des Art. VII Abs. 2 oder 4, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 gewährt werden.
 (4) Der Arbeitgeber hat Meldungen gemäß § 11 Abs. 8 des Arbeitszeitgesetzes für Arbeitnehmer, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes mit Arbeiten im Sinne des § 11 Abs. 4 beschäftigt sind, binnen zwei Monaten zu erstatten. Arbeitgeber und deren Bevollmächtigte, welche dieser Bestimmung zuwiderhandeln, sind nach § 28 des Arbeitszeitgesetzes zu bestrafen.
 (5) Die erstmalige Meldung von Personen, die bereits am 1. Juli 1981 als Versicherte gemeldet sind und eine Tätigkeit im Sinne des Art. VII Abs. 2 ausüben, ist bis 31. Oktober 1981 zu erstatten.
 (6) Sind zur Begründung des Anspruches auf Sonderruhegeld auch vor dem 1. Juli 1981 liegende Beitragsmonate im Sinne der §§ 225 und 226 des Allgemeinen Sozialversicherungsgesetzes heranzuziehen, so gelten nur jene Beitragsmonate als Beitragsmonate im Sinn des Art. XI Abs. 3, für die bei früherem Inkrafttreten dieses Bundesgesetzes der Nachtschwerarbeits-Beitrag zu entrichten gewesen wäre. Der Pensionsversicherungsträger hat bei Prüfung dieser Behauptung auf entsprechende Nachweise des Dienstgebers, des nach dem Arbeitsverfassungsgesetz in Betracht kommenden Organes der Betriebsvertretung, der gesetzlichen beruflichen Vertretung oder des zuständigen Arbeitsinspektorates (der Berghauptmannschaft) Bedacht zu nehmen.
@@ -176,6 +176,7 @@ zu eröffnen. Der Bundesminister für Finanzen ist ermächtigt, die bei den Ans�
 (10) Verordnungen auf Grund der Änderungen durch das Bundesgesetz BGBl. Nr. 473/1992 können vor Inkrafttreten dieses Bundesgesetzes erlassen werden. Sie treten jedoch erst mit Inkrafttreten dieses Bundesgesetzes in Kraft.
 (11) Werden Arbeiten nach Art. VII Abs. 6 durch Kollektivvertrag der Nachtschwerarbeit gleichgestellt, so sind zur Begründung des Anspruches auf Sonderruhegeld und zur Bemessung dieser Leistung auch vor dem In-Kraft-Treten des Kollektivvertrages liegende Beitragsmonate im Sinne der §§ 225 und 226 des Allgemeinen Sozialversicherungsgesetzes heranzuziehen, in denen solche Arbeiten im Ausmaß nach Art. XI Abs. 6 geleistet wurden, soweit für diese Monate der Nachtschwerarbeits-Beitrag spätestens bis zum Zeitpunkt der Antragstellung auf Sonderruhegeld, längstens aber 10 Jahre nach Abschluss des Kollektivvertrages, freiwillig geleistet wurde.
 (12) Art. XI Abs. 5 ist in den Kalenderjahren 1997 bis 2011 nicht anzuwenden.
+(13) Sind für Arbeitnehmer/innen der Feuerwehr nach Art. VII Abs. 4 zur Begründung des Anspruches auf Sonderruhegeld auch vor dem 1. November 2012 liegende Beitragsmonate im Sinne der §§ 225 und 226 des Allgemeinen Sozialversicherungsgesetzes erforderlich, so gelten jene Beitragsmonate, für die bei früherem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 3/2013 der Nachtschwerarbeits-Beitrag zu entrichten gewesen wäre, als Beitragsmonate im Sinne des Art. XI Abs. 3, soweit sie für die Begründung des Sonderruhegeldanspruches erforderlich sind. Abs. 6 zweiter Satz ist anzuwenden.
 
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR40137925","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -191,10 +192,11 @@ zu eröffnen. Der Bundesminister für Finanzen ist ermächtigt, die bei den Ans�
 (6) Art. XV in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35, tritt mit 1. Juli 2012 in Kraft.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR40137926","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 15","id":"NOR40144612","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **ARTIKEL XV**
 **Vollziehung**
 (1) Mit der Vollziehung des Art. XI Abs. 5 ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Finanzen betraut.
 (2) Mit der Vollziehung des Art. XIII Abs. 7 ist die Bundesministerin für Finanzen betraut.
 (3) Mit der Vollziehung aller übrigen Bestimmungen ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
+(4) Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
