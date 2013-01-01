@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenanstalten-Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40101221","since":"2008-09-01","amended_by":"BGBl. I Nr. 125/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40141381","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **ABSCHNITT 1**
 **Geltungsbereich**
@@ -59,7 +59,7 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 3. Wochenarbeitszeit die Arbeitszeit innerhalb des Zeitraumes von Montag bis einschließlich Sonntag.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40071653","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40135838","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Arbeitszeit**
 § 3. (1) Die Tagesarbeitszeit darf 13 Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
@@ -67,7 +67,7 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 1. innerhalb eines Durchrechnungszeitraumes von bis zu 17 Wochen im Durchschnitt 48 Stunden und
 - 2. in den einzelnen Wochen des Durchrechnungszeitraumes 60 Stunden
 nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
-(3) Im Rahmen seiner Mitwirkungsbefugnis bei der Arbeitszeitgestaltung hat das jeweils zuständige betriebliche Vertretungsorgan das Einvernehmen mit Vertreter/innen der betroffenen Dienstnehmer/innen (§ 1 Abs. 2 Z 1 und 1a bzw. Z 2 bis 12), die den Verhandlungen beizuziehen sind, herzustellen.
+(3) Im Rahmen seiner Mitwirkungsbefugnis bei der Arbeitszeitgestaltung hat das jeweils zuständige betriebliche Vertretungsorgan das Einvernehmen mit Vertreter/innen der betroffenen Dienstnehmer/innen (§ 1 Abs. 2 Z 1 und 1a bzw. Z 2 bis 13), die den Verhandlungen beizuziehen sind, herzustellen.
 (4) Der Durchrechnungszeitraum gemäß § 4 Abs. 1, 4 und 5 kann durch Betriebsvereinbarung (Abs. 3) auf bis zu 26 Wochen ausgedehnt werden.
 (5) In Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, können Regelungen gemäß Abs. 4 im Einvernehmen mit der Personalvertretung getroffen werden.
 
