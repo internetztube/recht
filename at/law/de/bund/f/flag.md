@@ -86,7 +86,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Der Anspruch auf die Ausgleichszahlung geht auf die Kinder, für die sie zu gewähren ist, über, wenn der Anspruchsberechtigte vor rechtzeitiger Geltendmachung des Anspruches gestorben ist. Sind mehrere anspruchsberechtigte Kinder vorhanden, ist die Ausgleichszahlung durch die Anzahl der anspruchsberechtigten Kinder zu teilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40124776","since":"2011-03-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40154139","since":"2013-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 § 5. (1) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 18. Lebensjahr vollendet hat und in dem es ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 10 000 € übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens des Kindes bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht,
@@ -97,7 +97,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40136852","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40154140","since":"2013-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -243,14 +243,14 @@ sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei beson
 (2) Die Verjährungsfrist (§ 31 Verwaltungsstrafgesetz 1950) beträgt bei den im Abs. 1 angeführten Verwaltungsübertretungen drei Jahre.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40124756","since":"2009-08-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 30a","id":"NOR40143521","since":"2013-01-01","amended_by":"BGBl. I Nr. 19/2013"} -->
 
 **ABSCHNITT Ia**
 **Schulfahrtbeihilfe und Schülerfreifahrten**
 § 30a. (1) Anspruch auf Schulfahrtbeihilfe haben Personen für Kinder, für die ihnen Familienbeihilfe gewährt wird oder für die sie nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn das Kind
 - a) eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schule im Inland als ordentlicher Schüler besucht oder
 - b) eine gleichartige Schule im grenznahen Gebiet im Ausland als ordentlicher Schüler besucht, die für das Kind günstiger zu erreichen ist als eine inländische Schule, wenn bei Pflichtschulen hiefür die schulbehördliche Bewilligung vorliegt, oder
-- c) eine im Bundesgesetz betreffend die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, oder eine im Bundesgesetz über Gesundheits- und Krankenpflegeberufe, BGBl. I Nr. 108/1997, geregelte Schule besucht, oder
+- c) eine Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege an einer Schule für Gesundheits- und Krankenpflege gemäß Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997, oder eine Ausbildung in der medizinischen Fachassistenz an einer Schule für medizinische Assistenzberufe gemäß Medizinische Assistenzberufe-Gesetz, BGBl. I Nr. 89/2012, besucht, oder
 - d) ein nach den Lehrplänen der in lit. a und b bezeichneten Schulen verpflichtendes Praktikum im Inland oder im grenznahen Gebiet im Ausland besucht, das außerhalb der schulischen Unterrichtszeiten stattfindet und der Schule durch Vorlage eines Praktikantenvertrages nachzuweisen ist, oder
 - e) eine nach den Ausbildungsverordnungen der in lit. c bezeichneten Schulen für die praktische Ausbildung vorgesehene Krankenanstalt oder sonstige Einrichtung im Inland oder im grenznahen Gebiet im Ausland besucht
 und der kürzeste Weg zwischen der Wohnung im Inland und der Schule (Schule/Praktikum gemäß lit. d und e) in einer Richtung (Schulweg) bzw. der kürzeste Weg zwischen der Wohnung im Inland und dem Zweitwohnsitz am Ort oder in der Nähe des Ortes der Schule (Schule/Praktikum gemäß lit. d und e) in einer Richtung mindestens 2 km lang ist. Für behinderte Schülerinnen und Schüler besteht Anspruch auf Schulfahrtbeihilfe auch dann, wenn dieser Weg weniger als 2 km lang und die Zurücklegung dieses Weges ohne Benutzung eines Verkehrsmittels nicht zumutbar ist.
