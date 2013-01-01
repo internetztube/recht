@@ -13,7 +13,7 @@ language_status: "official"
 # FinanzOnline-Erklärungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40143232","since":"2012-11-13","amended_by":"BGBl. II Nr. 372/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40147232","since":"2013-01-01","amended_by":"BGBl. II Nr. 40/2013"} -->
 
 § 1. (1) Die elektronische Übermittlung der Umsatzsteuervoranmeldung, der Zusammenfassenden Meldung, der Einkommen-, Körperschaft- und Umsatzsteuererklärung, der Stiftungseingangssteuererklärung sowie der Steuererklärung zur Feststellung von Einkünften hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 (2) Die elektronische Übermittlung der in § 44 Abs. 1 und 3 EStG 1988 genannten Unterlagen hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
@@ -31,6 +31,7 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 (5) (Anm.: Tritt mit 1.7.2013 in Kraft.)
 (6) Die elektronische Übermittlung der Anmeldung gemäß § 7 Abs. 2 FlugAbgG und der Abgabenerklärung gemäß § 7 Abs. 4 FlugAbgG und der Aufzeichnungen gemäß § 10 Abs. 3 und § 11 Abs. 4 FlugAbgG haben nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Übermittlung der Meldungen gemäß § 11 Abs. 5 und 6 FlugAbgG ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
 (7) Die im Rahmen einer Abgabenerklärung gemäß § 10 Abs. 1 des Grunderwerbsteuergesetzes 1987 einzureichende Abgabenerklärung nach § 30c EStG 1988 ist elektronisch zu übermitteln. Die elektronische Übermittlung hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden.
+(8) Die elektronische Anforderung eines Jahresgutachtens oder eines Projektgutachtens (§ 108c Abs. 8 EStG 1988 sowie § 118a BAO in Verbindung mit §§ 4 und 5 der Forschungsprämienverordnung, BGBl. II Nr. 515/2012) bei der Österreichischen Forschungsförderungsgesellschaft mbH (im Folgenden „FFG“) hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. Die FFG hat ein derartiges Gutachten im Verfahren FinanzOnline der zuständigen Abgabenbehörde zu übermitteln. Das Gutachten ist zur elektronischen Akteneinsicht (§ 90a BAO) zur Verfügung zu stellen. § 2 ist nicht anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40086047","since":"2006-12-28"} -->
@@ -38,13 +39,14 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 § 2. Dem Steuerpflichtigen bzw. der zur Geschäftsführung oder Vertretung einer Gesellschaft oder Gemeinschaft befugten Person ist die elektronische Übermittlung der Steuererklärung unzumutbar, wenn er bzw. sie nicht über die dazu erforderlichen technischen Voraussetzungen verfügt. Der Steuerpflichtige bzw. die zur Geschäftsführung oder Vertretung einer Gesellschaft oder Gemeinschaft befugte Person muss daher die Steuererklärung, die er bzw. sie selbst einreicht, nur dann elektronisch übermitteln, wenn er bzw. sie über einen Internet-Anschluss verfügt und er bzw. die Gesellschaft oder Gemeinschaft wegen Überschreitens der Umsatzgrenze zur Abgabe von Umsatzsteuervoranmeldungen verpflichtet ist. Reicht ein inländischer berufsmäßiger Parteienvertreter die Erklärung ein, so besteht die Verpflichtung zur elektronischen Übermittlung nur dann, wenn der Parteienvertreter über einen Internet-Anschluss verfügt und wegen Überschreitens der Umsatzgrenze zur Abgabe von Umsatzsteuervoranmeldungen verpflichtet ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40127493","since":"2011-01-01","amended_by":"BGBl. II Nr. 81/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40145974","since":"2013-01-01"} -->
 
 § 3. (1) Der Umfang der elektronisch zu übermittelnden Abgabenerklärungen bestimmt sich nach § 1 Abs. 2 FOnV 2006.
 (2) Der Umfang der elektronisch zu übermittelnden Unterlagen im Sinn des § 1 Abs. 2 bestimmt sich nach § 1 Abs. 2 FOnV 2006. Die Übermittlung ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
 (3) Der Umfang der elektronisch zu übermittelnden Anmeldungen und Anträge im Sinn des § 1 Abs. 3 bestimmt sich nach § 1 Abs. 2 FOnV 2006. Die Übermittlung ist nicht zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
 (4) Der Umfang der elektronisch zu übermittelnden Anträge im Sinn des § 1 Abs. 4 bestimmt sich nach § 1 Abs. 2 FonV 2006.
 (5) Der Umfang der elektronisch zu übermittelnden Anmeldung, Abgabenerklärung und Aufzeichnungen im Sinn des § 1a bestimmt sich nach § 1 Abs. 2 FOnV 2006.
+(6) Der Umfang der an die FFG gerichteten Anforderung eines Gutachtens gemäß § 108c Abs. 8 EStG 1988 und § 118a BAO sowie der Umfang eines von der FFG gemäß § 108c Abs. 8 EStG 1988 und § 118a BAO erstellten Gutachtens bestimmt sich nach der Forschungsprämienverordnung, BGBl. II Nr. 515/2012.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40110233","since":"2009-09-11"} -->
