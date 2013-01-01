@@ -55,7 +55,7 @@ language_status: "official"
 (2) Im Fall des § 4 Abs. 1 Z 5 sind die Entschädigungsleistungen mit 0,5 vom Hundert des gesamten Prämienaufkommens aller Kraftfahrzeug-Haftpflichtversicherer in jedem Kalenderjahr begrenzt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40088427","since":"2007-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40144628","since":"2013-01-01","amended_by":"BGBl. I Nr. 12/2013"} -->
 
 **Entschädigung bei nicht versicherungspflichtigen Fahrzeugen**
 § 6. (1) Der Fachverband hat Entschädigung für Personen- und Sachschäden zu leisten, die im Inland durch
@@ -63,7 +63,9 @@ language_status: "official"
 - 2. ein Fahrzeug, das seinen gewöhnlichen Standort nach Art. 1 Z 4 der Richtlinie 72/166/EWG, ABl. Nr. L 103 vom 2. 5. 1972, S. 1, zuletzt geändert durch die Richtlinie 2005/14/EG, ABl. Nr. L 149 vom 11. 6. 2005, S. 14, in einem anderen EWR-Vertragsstaat hat und nach Art. 4 lit. b dieser Richtlinie nicht der Versicherungspflicht unterliegt,
 verursacht wurden.
 (2) Der Fachverband hat Leistungen nach Abs. 1 so zu erbringen, als ob ihnen ein Schadenersatzanspruch des Verkehrsopfers und das Bestehen einer Kraftfahrzeug-Haftpflichtversicherung im Rahmen der in den kraftfahrrechtlichen Bestimmungen festgesetzten Versicherungspflicht zugrunde lägen. Der Fachverband kann gegen einen Entschädigungsanspruch nicht einwenden, dass ein Haftpflichtiger Ersatz zu leisten habe, oder dass ein Haftpflichtversicherer einzutreten habe, wenn dieser seine Deckungspflicht bestreitet.
-(3) Der Geschädigte ist nach Abs. 1 nicht zu entschädigen, wenn das Fahrzeug als ortsgebundene Kraftquelle oder für ähnliche Zwecke verwendet wird.
+(3) Der Geschädigte ist nach Abs. 1 nicht zu entschädigen, wenn
+- 1. das Fahrzeug als ortsgebundene Kraftquelle oder für ähnliche Zwecke verwendet wird oder
+- 2. der Schaden durch einen Unfall von in § 1 Abs. 2 lit. a und b KFG 1967 angeführten Fahrzeugen im geschlossenen Bereich zwischen in den Arbeitsbetrieb eingebundenen Personen herbeigeführt wird.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40088429","since":"2007-07-01"} -->
