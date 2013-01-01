@@ -13,7 +13,7 @@ language_status: "official"
 # Verordnung Arbeitsinspektorate
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40134772","since":"2012-01-01","amended_by":"BGBl. II Nr. 451/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40145650","since":"2013-01-01","amended_by":"BGBl. II Nr. 470/2012"} -->
 
 **Aufsichtsbezirke der allgemeinen Arbeitsinspektorate**
 § 1. Das Bundesgebiet wird in folgende Aufsichtsbezirke der allgemeinen Arbeitsinspektorate eingeteilt:
@@ -38,9 +38,9 @@ die Städte Linz und Steyr; die politischen Bezirke Freistadt, Linz-Land, Perg, 
 - 10. Aufsichtsbezirk:
 das Land Salzburg;
 - 11. Aufsichtsbezirk:
-die Stadt Graz; die politischen Bezirke Deutschlandsberg, Feldbach, Fürstenfeld, Graz-Umgebung, Hartberg, Leibnitz, Radkersburg, Voitsberg und Weiz;
+die Stadt Graz; die politischen Bezirke Deutschlandsberg, Graz-Umgebung, Hartberg-Fürstenfeld, Leibnitz, Südoststeiermark, Voitsberg und Weiz;
 - 12. Aufsichtsbezirk:
-die politischen Bezirke Bruck a. d. Mur, Murtal, Leoben, Liezen, Mürzzuschlag und Murau;
+die politischen Bezirke Bruck-Mürzzuschlag, Murtal, Leoben, Liezen und Murau;
 - 13. Aufsichtsbezirk:
 das Land Kärnten;
 - 14. Aufsichtsbezirk:
