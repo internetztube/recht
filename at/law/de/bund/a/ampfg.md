@@ -136,6 +136,12 @@ language_status: "official"
 **Sonstige Beiträge und Überweisungen**
 § 6. Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 11 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, in der in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40142979","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+
+§ 6a. (1) Der Bund hat dem Sozial- und Weiterbildungsfonds gemäß § 22a des Arbeitskräfteüberlassungsgesetzes (AÜG) im Jahr 2013 drei Mio. €, in den Jahren 2014 und 2015 jeweils vier Mio. €, in den Jahren 2016 und 2017 jeweils 2 Mio. € und ab dem Jahr 2018 jährlich eineinhalb Mio. € für Zwecke der Weiterbildung der (ehemaligen) überlassenen Arbeitnehmer/innen zu überweisen.
+(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat dafür Sorge zu tragen, dass die Auswirkungen der Weiterbildungsmaßnahmen auf die Lage der (ehemaligen) überlassenen Arbeitnehmer/innen am Arbeitsmarkt im Jahr 2018 evaluiert werden.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40059368","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
