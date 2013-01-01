@@ -26,6 +26,12 @@ language_status: "official"
 (3) Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung im Sinne dieser Verordnung, die gemäß § 108c Abs. 2 Z 2 EStG 1988 an Dritte außer Haus vergeben werden (externe Aufwendungen und Ausgaben für Forschung und experimentelle Entwicklung, Auftragsforschung), sind keine Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung im Sinne des § 108c Abs. 2 Z 1 EStG 1988.
 (4) Die Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung eines Wirtschaftsjahres sind in einem nach Maßgabe des Anhanges II zu dieser Verordnung erstellten Verzeichnis darzustellen. Das Verzeichnis hat die Ermittlung der Bemessungsgrundlage und die daraus ermittelte Forschungsprämie zu enthalten. Das Verzeichnis ist auf Verlangen der Abgabenbehörde vorzulegen.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40145977","since":"2013-01-01"} -->
+
+§ 2. (1) Eine Forschungsbestätigung gemäß § 118a BAO kann für jeweils ein Forschungsprojekt (Anhang I, Teil A, Punkt 5) beantragt werden. Ein Forschungsschwerpunkt (Anhang I, Teil A, Punkt 6) kann nicht Gegenstand einer Forschungsbestätigung sein.
+(2) Die Forschungsbestätigung darf keinen Zeitraum betreffen, der nicht von dem entsprechenden Projektgutachten erfasst ist (§ 5 Abs. 3).
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40145978","since":"2012-12-29"} -->
 
