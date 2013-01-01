@@ -46,7 +46,7 @@ Gerüsteaufbau- und Gerüstverleihbetriebe.
 - h) die in einem Lehrverhältnis stehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40028067","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 3","id":"NOR40144366","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Schlechtwetter.**
 § 3. Schlechtwetter im Sinne dieses Bundesgesetzes liegt vor, wenn:
@@ -194,7 +194,7 @@ Die von einem Arbeitnehmer in der Sommerperiode für eine Entschädigung gemäß
 (9) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 tritt mit 1. Jänner 2013 in Kraft. § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40134515","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 20","id":"NOR40142975","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Übergangsbestimmungen**
-§ 20. In den Jahren 2007 bis 2014 ist zur Deckung des Aufwandes ein jährlicher Beitrag aus der Gebarung Arbeitsmarktpolitik in der Höhe von jeweils 2,5 Mio. € zu leisten. § 12 Abs. 3, 6 und 7 sind während dieser Zeit nicht anzuwenden.
+§ 20. Zur Deckung des Aufwandes ist in den nachstehend genannten Jahren ein jährlicher Beitrag aus der Gebarung Arbeitsmarktpolitik zu leisten. Dieser beträgt in den Jahren 2007 bis 2014 jeweils 2,5 Mio. € und in den Jahren 2015 und 2016 jeweils 3 Mio. €. § 12 Abs. 3, 6 und 7 sind während dieser Zeit nicht anzuwenden.
