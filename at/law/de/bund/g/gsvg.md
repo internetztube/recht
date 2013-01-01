@@ -1191,11 +1191,11 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 **Allgemeine Bestimmungen**
 **Aufgaben**
 § 78. (1) Die Krankenversicherung trifft Vorsorge
-- 1. für die Früherkennung von Krankheiten und die Erhaltung der Volksgesundheit;
-- 2. für die Versicherungsfälle der Krankheit und der Mutterschaft;
+- 1. für die evidenzbasierte Früherkennung von und Frühintervention bei Krankheiten und die Erhaltung der Volksgesundheit;
+- 2. für die Versicherungsfälle der Krankheit, der Arbeitsunfähigkeit infolge Krankheit und der Mutterschaft;
 - 3. für Zahnbehandlung und Zahnersatz;
 - 4. für medizinische Maßnahmen der Rehabilitation;
-- 5. für die Gesundheitsförderung.
+- 5. für zielgerichtete, wirkungsorientierte Gesundheitsförderung (Salutogenese) und Prävention.
 (2) Überdies können aus Mitteln der Krankenversicherung
 - 1. Maßnahmen zur Festigung der Gesundheit (§ 100) und
 - 2. Maßnahmen zur Krankheitsverhütung (§ 101)
@@ -1568,8 +1568,8 @@ gemäß BGBl. II Nr. 288/2014 für 2015: 18,46 €)
 ## § 99b
 <!-- {"label":"§ 99b","id":"NOR40150969","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
-**Gesundheitsförderung**
-§ 99b. (1) Der Versicherungsträger als Krankenversicherungsträger hat allgemein über Gesundheitsgefährdung und über die Verhütung von Krankheiten und Unfällen – ausgenommen Arbeitsunfälle – aufzuklären sowie darüber zu beraten, wie Gefährdungen vermieden und Krankheiten sowie Unfälle – ausgenommen Arbeitsunfälle – verhütet werden können.
+**Gesundheitsförderung und Prävention**
+§ 99b. (1) Der Versicherungsträger als Krankenversicherungsträger hat im Rahmen der Gesundheitsförderung und Prävention dazu beizutragen, den Versicherten und deren Angehörigen ein hohes Maß an Selbstbestimmung über ihre Gesundheit zu ermöglichen und sie damit zur Stärkung ihrer Gesundheit zu befähigen, indem er insbesondere über Gesundheitsgefährdung, die Bewahrung der Gesundheit und über die Verhütung von Krankheiten und Unfällen – ausgenommen Arbeitsunfälle – aufklärt, und darüber zu beraten, wie Gefährdungen vermieden, Krankheiten und Unfälle – ausgenommen Arbeitsunfälle – verhütet werden können. Dazu sind gezielt für Gruppen von Anspruchsberechtigten abgestellt auf deren Lebenswelten Gesundheitsförderungs- und Präventionsprogramme und daraus abgeleitete Maßnahmen anzubieten.
 (2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger, gemeinnützige Einrichtungen und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
@@ -1596,7 +1596,7 @@ gemäß BGBl. II Nr. 288/2014 für 2015: 18,46 €)
 § 101. (1) Zur Verhütung des Eintrittes und der Verbreitung von Krankheiten können als freiwillige Leistungen insbesondere gewährt werden:
 - 1. Gesundheitsfürsorge, wie Gesunden- und Schwangerenfürsorge, Säuglings- und Kinderfürsorge, Fürsorge für gesundheitsgefährdete Jugendliche;
 - 2. Maßnahmen zur Bekämpfung der Volkskrankheiten und der Zahnfäule;
-- 3. gesundheitliche Aufklärung der Versicherten und ihrer Familienangehörigen;
+- 3. Maßnahmen zur Stärkung der Gesundheitskompetenz der Versicherten und ihrer Familienangehörigen (Health Literacy);
 - 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
 (2) Fallen Maßnahmen gemäß Abs. 1 auch in den sachlichen oder örtlichen Aufgabenbereich anderer Einrichtungen (Behörden, Versicherungsträger und dergleichen), so kann mit diesen eine Vereinbarung über ein planmäßiges Zusammenwirken und eine Beteiligung an den Kosten getroffen werden.
 (3) Der Versicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 gilt entsprechend.
@@ -3212,7 +3212,8 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 - 5. die Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten und die Erstellung von Dienstpostenplänen;
 - 6. der Abschluß von Verträgen mit den im Dritten Teil dieses Bundesgesetzes bezeichneten und sonstigen Vertragspartnern, wenn diese Verträge eine wesentliche dauernde Belastung des Versicherungsträgers herbeiführen;
 - 7. die Erlassung von Richtlinien gemäß § 44 Abs. 4 über die Verwendung der Mittel des Unterstützungsfonds;
-- 8. die Beschlussfassung über die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung und die Beschlussfassung über die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, nach § 43 Abs. 2.
+- 8. die Beschlussfassung über die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung und die Beschlussfassung über die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, nach § 43 Abs. 2;
+- 9. der Abschluss von Landes-Zielsteuerungsverträgen nach dem Gesundheits-Zielsteuerungsgesetz – G-ZG, BGBl. I Nr. 81/2013.
 (2) Stimmt die Kontrollversammlung in den in Abs. 1 bezeichneten Angelegenheiten dem Beschluß des Vorstandes nicht zu, so hat eine außerordentliche Generalversammlung hierüber zu beschließen und diesen Beschluß der Kontrollversammlung zu seiner Wirksamkeit zur Zustimmung vorzulegen. Die außerordentliche Generalversammlung ist innerhalb einer angemessenen Frist vom Obmann einzuberufen.
 (3) Stimmt die Kontrollversammlung auch dem Beschluß der außerordentlichen Generalversammlung gemäß Abs. 2 nicht zu, so hat sie den Obmann unverzüglich in Kenntnis zu setzen und die Angelegenheit dem Bundesminister für Arbeit und Soziales zur Entscheidung vorzulegen. Dieser hat diesen Beschluß der außerordentlichen Generalversammlung entweder zu bestätigen oder aufzuheben. Ein bestätigter Beschluß der außerordentlichen Generalversammlung ist zu vollziehen.
 
@@ -4917,7 +4918,7 @@ Die Höchstgrenzen von 30 und 60 Versicherungsmonaten dürfen auch bei Vorliegen
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 101/2007 (33. Novelle)**
 § 319. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 2008 die §§ 14f Abs. 1 Z 1 und 2 in der Fassung der Z 1 und 3, 27 Abs. 1 Z 1 in der Fassung der Z 5, 29 Abs. 1 in der Fassung der Z 7, 82 Abs. 4 und 6, 92 Abs. 6, 150 Abs. 1 sowie 308 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007;
-- 2. mit 1. Jänner 2014 die §§ 14f Abs. 1 Z 1 und 2 in der Fassung der Z 2 und 4, 27 Abs. 1 Z 1 in der Fassung der Z 6 sowie 29 Abs. 1 in der Fassung der Z 8 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007.
+- 2. mit dem nach § 675 Abs. 3 ASVG durch Verordnung des Bundesministers für Gesundheit festgestellten Zeitpunkt die §§ 14f Abs. 1 Z 1 und 2 in der Fassung der Z 2 und 4, 27 Abs. 1 Z 1 in der Fassung der Z 6 sowie 29 Abs. 1 in der Fassung der Z 8 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007.
 (2) § 309 Abs. 3 tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
 (3) Im Jahr 2008 kommt es abweichend von § 29 Abs. 1 in der Fassung der Z 7 nicht zur Beitragserhöhung, wenn die Versicherungspflicht im Jahr 2007 eingetreten ist und nach § 50 Abs. 1 keine Anpassung erfolgt ist.
 (4) Die Richtsätze nach § 150 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2007 sind abweichend von § 150 Abs. 2 in Verbindung mit § 51 für das Kalenderjahr 2008 nicht zu vervielfachen.
