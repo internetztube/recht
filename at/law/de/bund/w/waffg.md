@@ -437,7 +437,7 @@ vgl. BGBl. I Nr. 90/2026).
 § 41a. Der Verlust oder Diebstahl von Schusswaffen sowie deren allfälliges Wiedererlangen sind unverzüglich der nächsten Sicherheitsdienststelle oder Sicherheitsbehörde zu melden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40119248","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 42","id":"NOR40144633","since":"2013-01-01","amended_by":"BGBl. I Nr. 115/2012"} -->
 
 **Finden von Waffen oder Kriegsmaterial**
 § 42. (1) Bestimmungen anderer Bundesgesetze über das Finden sind auf das Finden von Waffen oder Kriegsmaterial nur insoweit anzuwenden, als sich aus den nachfolgenden Bestimmungen nichts anderes ergibt.
@@ -445,9 +445,11 @@ vgl. BGBl. I Nr. 90/2026).
 (3) Läßt sich der Verlustträger einer Waffe gemäß Abs. 2 nicht ermitteln,
 - 1. so darf die Behörde auch nach Ablauf der im § 395 ABGB vorgesehenen Jahresfrist die Waffe dem Finder oder einer von diesem namhaft gemachten Person nur dann überlassen, wenn diese zu ihrem Besitz berechtigt sind;
 - 2. so hat die Behörde, falls der Finder die Waffe nicht besitzen darf und keine andere Verfügung getroffen hat, diese der öffentlichen Versteigerung oder der Veräußerung durch eine zum Handel mit Waffen befugte Person zuzuführen und den Erlös dem Finder auszufolgen.
-(4) Wer wahrnimmt, daß sich Kriegsmaterial offenbar in niemandes Obhut befindet, hat dies ohne unnötigen Aufschub einer Sicherheits- oder Militärdienststelle zu melden, die die unverzügliche Sicherstellung der Gegenstände durch die Behörde zu veranlassen hat.
-(5) Handelt es sich bei gemäß Abs. 4 sichergestellten Gegenständen um sprengkräftige Kriegsrelikte, die aus der Zeit vor dem Jahre 1955 stammen, oder stehen die Gegenstände im Zusammenhang mit einer gerichtlich strafbaren Handlung, so obliegt die weitere Sicherung und allfällige Vernichtung dem Bundesminister für Inneres, in allen übrigen Fällen dem Bundesminister für Landesverteidigung und Sport. Der Bund haftet für Schäden, die Dritten bei der Sicherung oder Vernichtung dieses Kriegsmaterials entstehen, bis zu einer Höhe von 72 600 Euro; auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1988, anzuwenden.
-(6) Organe, die gemäß Abs. 5 einschreiten, dürfen zu den dort genannten Zwecken Grundstücke und Räume betreten. § 50 SPG gilt.
+(4) Wer wahrnimmt, dass sich Kriegsmaterial offenbar in niemandes Obhut befindet, hat dies ohne unnötigen Aufschub einer Sicherheits- oder Militärdienststelle zu melden. Die auf Grund der Meldung einschreitenden Organe sind ermächtigt, den Gegenstand vorläufig sicherzustellen. In diesem Fall sind Organe des öffentlichen Sicherheitsdienstes darüber hinaus ermächtigt, jedermann aus dem Gefahrenbereich zu weisen, so lange nicht die zuständige Behörde gemäß Abs. 5 und 5a die allenfalls notwendigen weiteren Sicherungsmaßnahmen setzt. Dabei gilt § 50 SPG.
+(5) Die Sicherung, der Transport, die Verwahrung und die allfällige Vernichtung von Kriegsmaterial obliegen dem Bundesminister für Landesverteidigung und Sport, sofern nicht eine Sicherstellung und Beschlagnahmung nach der Strafprozessordnung 1975, BGBl. Nr. 631/1975, erfolgt. Der Bund haftet für Schäden, die Dritten bei der Sicherung oder Vernichtung dieses Kriegsmaterials entstehen, bis zu einer Höhe von 72 600 Euro; auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1988, anzuwenden.
+(5a) Besteht im Zusammenhang mit der Sicherung oder der Vernichtung von Kriegsmaterial gemäß Abs. 5 eine Gefahr für Leben oder Gesundheit von Menschen, so hat die Behörde mittels Verordnung den Gefahrenbereich entsprechend der Gefährdungseinschätzung des fachkundigen Organs des Bundesministeriums für Landesverteidigung und Sport festzulegen, dessen Verlassen anzuordnen und dessen Betreten zu untersagen. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, jedermann aus dem Gefahrenbereich zu weisen. Zu diesen Zwecken dürfen sie Grundstücke und Räume betreten. § 50 SPG gilt.
+(5b) Verordnungen gemäß Abs. 5a sind in geeigneter Weise, wie etwa mittels Durchsage kundzumachen und treten unmittelbar nach ihrer Kundmachung in Kraft. Die Behörde hat dafür zu sorgen, dass die Untersagung des Betretens möglichen Betroffenen zur Kenntnis gebracht wird. Die Verordnung ist aufzuheben, sobald keine Gefahr mehr besteht.
+(6) Organe, die gemäß Abs. 5 einschreiten, dürfen zu den dort genannten Zwecken Grundstücke und Räume betreten. Dabei gelten § 50 SPG und § 16 Militärbefugnisgesetz (MBG), BGBl. I Nr. 86/2000.
 (7) War das verbliebene Kriegsmaterial nicht zu vernichten und keinem Berechtigten auszufolgen, so geht es nach Ablauf von drei Jahren ab der Sicherstellung in das Eigentum des Bundes über.
 (8) Den Finder von Schusswaffen der Kategorien C und D trifft die Registrierungspflicht gemäß § 33 mit dem Erwerb des Eigentums (§ 395 ABGB).
 
@@ -575,7 +577,7 @@ ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu
 (4) Gemäß Abs. 3 abgelieferte Waffen oder Gegenstände gelten als verfallen. Sie sind dem Betroffenen jedoch wieder auszufolgen, sofern dieser innerhalb von sechs Monaten die Erlangung der für den Besitz dieser Waffen oder Gegenstände erforderlichen behördlichen Bewilligung nachweist. § 43 Abs. 3 gilt mit der Maßgabe, daß keine Entschädigung gebührt, wenn sie dem zustehen würde, der das tatbestandmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40140649","since":"2012-10-01","amended_by":"BGBl. I Nr. 63/2012"} -->
+<!-- {"label":"§ 51","id":"NOR40144634","since":"2013-01-01","amended_by":"BGBl. I Nr. 115/2012"} -->
 
 **Verwaltungsübertretungen**
 § 51. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
@@ -588,7 +590,8 @@ ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu
 - 7. eine gemäß § 33 erforderliche Registrierung unterlässt;
 - 8. eine gemäß § 41 Abs. 1 erforderliche Meldung unterlässt oder einem mit Bescheid erlassenen Verwahrungsverbot (§ 41 Abs. 3) zuwiderhandelt;
 - 9. Schusswaffen nicht gemäß § 16a sicher verwahrt;
-- 10. es unterlässt, eine Kennzeichnung gemäß § 58 Abs. 6 durchführen zu lassen.
+- 10. es unterlässt, eine Kennzeichnung gemäß § 58 Abs. 6 durchführen zu lassen,
+- 11. entgegen einer gemäß § 42 Abs. 5a mit Verordnung getroffenen Anordnung einen Gefahrenbereich nicht verlässt oder entgegen der Untersagung betritt.
 Der Versuch ist strafbar.
 (2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 360 Euro zu bestrafen, wer gegen dieses Bundesgesetz verstößt, sofern das Verhalten nicht nach den §§ 50 oder 51 Abs. 1 zu ahnden oder § 32 Abs. 3 anzuwenden ist.
 
