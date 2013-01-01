@@ -812,17 +812,18 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 
 **Ermächtigung der Ärzte**
 § 56. (1) Eignungs- und Folgeuntersuchungen sind von hiezu ermächtigten Ärzten durchzuführen und zu beurteilen.
-(2) Die Ermächtigung ist vom Bundesminister für Arbeit und Soziales zu erteilen, wenn der Arzt die Bestätigung erbringt, daß er eine der jeweiligen Untersuchung entsprechende Ausbildung absolviert hat und nachweist, daß er
-- 1. die persönliche Qualifikation sowie die sachlichen Voraussetzungen für die Durchführung der jeweiligen Untersuchung zur Gänze selbst erfüllt oder
-- 2. zu Teilbereichen der jeweiligen Untersuchung andere Ärzte oder geeignete Labors heranzieht, die diese Voraussetzungen erfüllen.
+(2) Die Ermächtigung ist vom Bundesminister für Arbeit, Soziales und Konsumentenschutz zu erteilen, wenn der Arzt die Bestätigung erbringt, daß er eine der jeweiligen Untersuchung entsprechende Ausbildung absolviert hat und nachweist, daß er
+- 1. zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, berechtigt ist und eine vom Bundesminister für Gesundheit anerkannte arbeitsmedizinische Ausbildung gemäß § 38 des Ärztegesetzes 1998 absolviert hat,
+- 2. die persönliche Qualifikation sowie die sachlichen Voraussetzungen für die Durchführung der jeweiligen Untersuchung zur Gänze selbst erfüllt oder
+- 3. zu Teilbereichen der jeweiligen Untersuchung andere Ärzte oder geeignete Labors heranzieht, die diese Voraussetzungen erfüllen.
 (3) Die Ermächtigung kann unter der Auflage erteilt werden, daß der Arzt die Untersuchungen einer regelmäßigen Qualitätssicherung unterziehen läßt, sofern dies zur Gewährleistung ordnungsgemäßer Untersuchungen und Beurteilungen erforderlich ist.
 (4) Vor Erteilung einer Ermächtigung zur Durchführung von Untersuchungen, die zur Feststellung der gesundheitlichen Eignung für die Ausübung von Tätigkeiten dienen, die eine Berufskrankheit verursachen können, ist die Allgemeine Unfallversicherungsanstalt zu hören.
 (5) Die Ermächtigung ist vom Bundesminister für Arbeit, Soziales und Konsumentenschutz zu widerrufen, wenn
 - 1. die Untersuchung oder die Auswertung der Ergebnisse mangelhaft vorgenommen wurde, insbesondere gegen die Bestimmungen dieses Bundesgesetzes über die Durchführung von Eignungs- und Folgeuntersuchungen verstoßen wurde, oder
-- 2. innerhalb der letzten fünf Jahre trotz rechtskräftig erteilter Ermächtigung keine entsprechenden Untersuchungen vorgenommen wurden oder
-- 3. die Voraussetzungen für die Erteilung der Ermächtigung nicht mehr vorliegen oder Auflagen, unter denen die Ermächtigung erteilt wurde, nicht eingehalten werden.
+- 2. die Voraussetzungen für die Erteilung der Ermächtigung nicht mehr vorliegen oder Auflagen, unter denen die Ermächtigung erteilt wurde, nicht eingehalten werden.
+(5a) Die Ermächtigung erlischt, wenn der/die Ermächtigte innerhalb der letzten fünf Jahre keine entsprechenden Untersuchungen vorgenommen hat.
 (6) Abs. 1 bis 5 gilt auch für wiederkehrende Untersuchungen der Hörfähigkeit und für sonstige besondere Untersuchungen, sofern nach der Art der Untersuchung für deren Durchführung eine besondere persönliche Qualifikation oder besondere sachliche Voraussetzungen erforderlich sind.
-(7) Der Bundesminister für Arbeit und Soziales hat jährlich eine Liste der ermächtigten Ärzte zu erstellen und den gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer sowie auf Anfrage auch sonstigen Personen zu übermitteln. Diese Liste hat zu enthalten: Namen, Anschrift und Telefonnummer der Ärzte sowie die Art der Untersuchung, für die eine Ermächtigung vorliegt.
+(7) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat jährlich eine Liste der ermächtigten Ärzte zu erstellen und im Internet zu veröffentlichen. Diese Liste hat zu enthalten: Namen, Anschrift und Telefonnummer der Ärzte sowie die Art der Untersuchung, für die eine Ermächtigung vorliegt.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40144427","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
@@ -902,9 +903,8 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (3) Mit der Durchführung von Sprengarbeiten dürfen darüber hinaus nur Arbeitnehmer beschäftigt werden, die verläßlich sind.
 (4) Wenn es für eine sichere Durchführung der Arbeiten erforderlich ist, hat die Organisation und Vorbereitung durch Personen zu erfolgen, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen. Dies gilt für Vorbereitungs- und Organisationsarbeiten betreffend besonders gefährliche Arbeiten unter Spannung, bühnentechnische und beleuchtungstechnische Arbeiten sowie sonstige Arbeiten, für die hinsichtlich der Vorbereitung und Organisation vergleichbare Anforderungen bestehen.
 (5) Wenn es mit Rücksicht auf die mit der Arbeit verbundenen Gefahren oder die spezifischen Arbeitsbedingungen erforderlich ist, dürfen Arbeiten nur unter Aufsicht einer geeigneten Person durchgeführt werden. Taucherarbeiten, bestimmte Bauarbeiten sowie sonstige Arbeiten, die hinsichtlich der Gefahren oder der Arbeitsbedingungen vergleichbar sind, dürfen nur unter Aufsicht von Personen durchgeführt werden, die hiefür geeignet sind und über fachliche Kenntnisse verfügen.
-(6) Abs. 5 gilt nicht für Tätigkeiten, für die die Regelungen des Mineralrohstoffgesetzes (MinroG), BGBl. I Nr. 38/1999 über verantwortliche Personen anzuwenden sind.
-(7) Abs. 2 bis 5 gelten auch für den Arbeitgeber soweit dies zur Vermeidung einer Gefahr für die, Sicherheit oder die Gesundheit der Arbeitnehmer erforderlich ist.
-(8) Arbeitgeber haben ein Verzeichnis jener Arbeitnehmer zu führen, die Tätigkeiten im Sinne des Abs. 2 bis 5 durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
+(6) Abs. 2 bis 5 gelten auch für den Arbeitgeber soweit dies zur Vermeidung einer Gefahr für die, Sicherheit oder die Gesundheit der Arbeitnehmer erforderlich ist.
+(7) Arbeitgeber haben ein Verzeichnis jener Arbeitnehmer zu führen, die Tätigkeiten im Sinne des Abs. 2 bis 5, ausgenommen das Führen von Kranen und Staplern, durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40139199","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -1031,7 +1031,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 
 **Verordnungen über Arbeitsvorgänge und Arbeitsplätze**
 § 72. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat in Durchführung des 6. Abschnittes durch Verordnung näher zu regeln:
-- 1. jene Tätigkeiten, für die ein Nachweis der Fachkenntnisse erforderlich ist, die Ermächtigung nach § 63 sowie die Anerkennung ausländischer Zeugnisse über den Nachweis der Fachkenntnisse,
+- 1. jene Tätigkeiten, für die ein Nachweis der Fachkenntnisse erforderlich ist, die Ermächtigung nach § 63 einschließlich der Grundzüge der Ausbildung zur Vermittlung der notwendigen Fachkenntnisse sowie die Anerkennung ausländischer Zeugnisse über den Nachweis der Fachkenntnisse,
 - 2. Grenzwerte für die Handhabung von Lasten, sobald gesicherte wissenschaftliche Erkenntnisse oder Normen für die Festlegung solcher Grenzwerte vorliegen,
 - 3. die Ermittlungen und Messungen betreffend Lärm sowie die Grenzwerte (Auslöseschwellen) für die Schutzmaßnahmen nach § 65 Abs. 4,
 - 4. für sonstige physikalische Einwirkungen Grenzwerte (Auslöseschwellen), sobald gesicherte wissenschaftliche Erkenntnisse oder Normen für die Festlegung solcher Werte vorliegen, auf das Ausmaß dieser Einwirkungen abgestimmte geeignete Maßnahmen zur Verringerung oder Beseitigung der Gefahren sowie die Ermittlungen und Messungen betreffend diese physikalischen Einwirkungen
@@ -1070,7 +1070,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 
 **Sicherheitstechnische Zentren**
 § 75. (1) Für den Betrieb eines sicherheitstechnischen Zentrums im Sinne dieses Bundesgesetzes müssen folgende Voraussetzungen erfüllt sein:
-- 1. Die sicherheitstechnische Leitung des Zentrums muß einer Sicherheitsfachkraft übertragen sein, die die erforderlichen Fachkenntnisse nachweist und die sicherheitstechnische Betreuung im Ausmaß der wöchentlichen Normalarbeitszeit ausübt.
+- 1. Die sicherheitstechnische Leitung des Zentrums muß einer Sicherheitsfachkraft übertragen sein, die die erforderlichen Fachkenntnisse nachweist und die sicherheitstechnische Betreuung hauptberuflich ausübt.
 - 2. Im Zentrum müssen weitere Sicherheitsfachkräfte beschäftigt werden, die die erforderlichen Fachkenntnisse nachweisen, sodaß gewährleistet ist, daß das Zentrum regelmäßig eine sicherheitstechnische Betreuung im Ausmaß von mindestens 70 Stunden wöchentlich ausüben kann, wobei auf dieses Ausmaß nur die Einsatzzeit von Sicherheitsfachkräften anzurechnen ist, die regelmäßig mindestens acht Stunden wöchentlich beschäftigt werden.
 - 3. Im Zentrum muß das erforderliche Fach- und Hilfspersonal beschäftigt werden.
 - 4. Im Zentrum müssen die für eine ordnungsgemäße sicherheitstechnische Betreuung erforderlichen Einrichtungen, Geräte und Mittel vorhanden sein.
@@ -1082,7 +1082,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 - 1. Gelegenheit zu geben, an der Überprüfung teilzunehmen,
 - 2. gegebenenfalls eine Kopie der Aufforderung zur Behebung der Mängel zu übermitteln und
 - 3. mitzuteilen, ob die Voraussetzungen nach Abs. 1 vorliegen oder ob Strafanzeige erstattet wurde.
-(4) Der Bundesminister für Arbeit, Gesundheit und Soziales hat jährlich eine Liste der sicherheitstechnischen Zentren zu erstellen und sie den Interessenvertretungen der Arbeitgeber und Arbeitnehmer sowie auf Anfrage auch sonstigen Personen zu übermitteln. Diese Liste hat zu enthalten: Namen der Betreiber, Namen der Leiter, Anschriften, Telefonnummern und Bezeichnung der Zentren. In diese Liste sind alle sicherheitstechnischen Zentren aufzunehmen, bei denen die Prüfung gemäß Abs. 3 ergeben hat, daß sie die Voraussetzungen nach Abs. 1 erfüllen. Erfolgt eine rechtskräftige Bestrafung im Sinne des § 130 Abs. 6 Z 1, so ist das betreffende Zentrum aus der Liste zu streichen.
+(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat jährlich eine Liste der sicherheitstechnischen Zentren zu erstellen und sie im Internet zu veröffentlichen. Diese Liste hat zu enthalten: Namen der Betreiber, Namen der Leiter, Anschriften, Telefonnummern und Bezeichnung der Zentren. In diese Liste sind alle sicherheitstechnischen Zentren aufzunehmen, bei denen die Prüfung gemäß Abs. 3 ergeben hat, daß sie die Voraussetzungen nach Abs. 1 erfüllen. Erfolgt eine rechtskräftige Bestrafung im Sinne des § 130 Abs. 6 Z 1, so ist das betreffende Zentrum aus der Liste zu streichen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12108973","since":"1995-01-01"} -->
@@ -1206,7 +1206,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 
 **Arbeitsmedizinische Zentren**
 § 80. (1) Für den Betrieb eines arbeitsmedizinischen Zentrums im Sinne dieses Bundesgesetzes müssen folgende Voraussetzungen erfüllt sein:
-- 1. Die ärztliche Leitung des Zentrums muß einem Arzt übertragen sein, der über die erforderliche Ausbildung verfügt und die arbeitsmedizinische Betreuung im Ausmaß der wöchentlichen Normalarbeitszeit ausübt.
+- 1. Die ärztliche Leitung des Zentrums muß einem Arzt übertragen sein, der über die erforderliche Ausbildung verfügt und die arbeitsmedizinische Betreuung hauptberuflich ausübt.
 - 2. Im Zentrum müssen weitere Ärzte beschäftigt werden, die über die erforderliche Ausbildung verfügen, sodaß gewährleistet ist, daß das Zentrum regelmäßig eine arbeitsmedizinische Betreuung im Ausmaß von mindestens 70 Stunden wöchentlich ausüben kann, wobei auf dieses Ausmaß nur die Einsatzzeit von Ärzten anzurechnen ist, die regelmäßig mindestens acht Stunden wöchentlich beschäftigt werden.
 - 3. Im Zentrum muß das erforderliche Fach- und Hilfspersonal beschäftigt werden.
 - 4. Im Zentrum müssen die für eine ordnungsgemäße arbeitsmedizinische Betreuung erforderlichen Einrichtungen, Geräte und Mittel vorhanden sein.
@@ -1218,7 +1218,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 - 1. Gelegenheit zu geben, an der Überprüfung teilzunehmen,
 - 2. gegebenenfalls eine Kopie der Aufforderung zur Behebung der Mängel zu übermitteln und
 - 3. mitzuteilen, ob die Voraussetzungen vorliegen oder ob Strafanzeige erstattet wurde.
-(4) Der Bundesminister für Arbeit, Gesundheit und Soziales hat jährlich eine Liste der arbeitsmedizinischen Zentren zu erstellen und sie den Interessenvertretungen der Arbeitgeber und Arbeitnehmer, der Österreichischen Ärztekammer sowie auf Anfrage auch sonstigen Personen zu übermitteln. Diese Liste hat zu enthalten: Namen der Betreiber, Namen der Leiter, Anschriften, Telefonnummern und Bezeichnung der Zentren. In diese Liste sind alle arbeitsmedizinischen Zentren aufzunehmen, die eine Meldung nach Abs. 2 Z 1 erstattet haben und bei denen die Prüfung gemäß Abs. 3 ergeben hat, daß sie die Voraussetzungen nach Abs. 1 erfüllen. Erfolgt eine rechtskräftige Bestrafung im Sinne des § 130 Abs. 6 Z 2, so ist das betreffende Zentrum aus der Liste zu streichen.
+(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat jährlich eine Liste der arbeitsmedizinischen Zentren zu erstellen und sie im Internet zu veröffentlichen. Diese Liste hat zu enthalten: Namen der Betreiber, Namen der Leiter, Anschriften, Telefonnummern und Bezeichnung der Zentren. In diese Liste sind alle arbeitsmedizinischen Zentren aufzunehmen, die eine Meldung nach Abs. 2 Z 1 erstattet haben und bei denen die Prüfung gemäß Abs. 3 ergeben hat, daß sie die Voraussetzungen nach Abs. 1 erfüllen. Erfolgt eine rechtskräftige Bestrafung im Sinne des § 130 Abs. 6 Z 2, so ist das betreffende Zentrum aus der Liste zu streichen.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40026472","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
@@ -1408,7 +1408,7 @@ Bei der Berechnung der jährlichen Präventionszeit für die jeweilige Arbeitsst
 **Arbeitnehmerschutzbeirat**
 § 91. (1) Zur Beratung des Bundesministers für Arbeit, Soziales und Konsumentenschutz in grundsätzlichen Fragen der Sicherheit und des Gesundheitsschutzes bei der Arbeit und zu seiner Information über Organisation und Tätigkeit der Präventionszentren der Träger der Unfallversicherung ist ein Arbeitnehmerschutzbeirat einzurichten.
 (2) Dem Arbeitnehmerschutzbeirat gehören neben dem Zentral-Arbeitsinspektor bzw. bei Verhinderung dessen Vertretung an:
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 35/2012),
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 35/2012),
 - 2. zwei Vertreter der Bundesarbeitskammer,
 - 3. zwei Vertreter der Bundeswirtschaftskammer,
 - 4. zwei Vertreter des Österreichischen Gewerkschaftsbundes,
@@ -1416,8 +1416,8 @@ Bei der Berechnung der jährlichen Präventionszeit für die jeweilige Arbeitsst
 - 6. zwei Vertreter der Bundesingenieurkammer,
 - 7. zwei Vertreter der österreichischen Ärztekammer und
 - 8. zwei Vertreter der Allgemeinen Unfallversicherungsanstalt.
-(3) Dem Arbeitnehmerschutzbeirat gehören weiters je ein Vertreter der Versicherungsanstalt der österreichischen Eisenbahnen und der Versicherungsanstalt öffentlich Bediensteter an, wenn der gesetzliche Aufgabenbereich dieser Institutionen durch den Beratungsgegenstand berührt wird.
-Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Elektrizitätswerke Österreichs an, wenn nach dem Beratungsgegenstand die Interessen der Elektrizitätswerke berührt werden.
+(3) Dem Arbeitnehmerschutzbeirat gehören weiters je ein Vertreter der Versicherungsanstalt für Eisenbahnen und Bergbau und der Versicherungsanstalt öffentlich Bediensteter an, wenn der gesetzliche Aufgabenbereich dieser Institutionen durch den Beratungsgegenstand berührt wird.
+Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Energie an, wenn nach dem Beratungsgegenstand die Interessen der Elektrizitätswirtschaft berührt werden.
 (4) Zu den Sitzungen des Arbeitnehmerschutzbeirates sind weiters die Verbindungsstelle der Bundesländer beim Amt der Niederösterreichischen Landesregierung sowie gegebenenfalls die nach dem Beratungsgegenstand in Betracht kommenden Bundesministerien einzuladen.
 (5) Die Tätigkeit im Arbeitnehmerschutzbeirat ist ehrenamtlich.
 (6) Zur Vorberatung können Fachausschüsse eingesetzt werden.
@@ -1548,10 +1548,10 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (3) Soweit in diesem Bundesgesetz auf die „zuständige Behörde” verwiesen wird, ist darunter zu verstehen:
 - 1. bei nach der Gewerbeordnung 1994 genehmigungspflichtigen Betriebsanlagen die nach der Gewerbeordnung 1994 in erster Instanz zuständige Genehmigungsbehörde, bei sonstigen der Gewerbeordnung 1994 unterliegenden Tätigkeiten die Bezirksverwaltungsbehörde,
 - 2. bei den in § 93 Abs. 1 Z 2 bis 9 angeführten Arbeitsstätten die nach den angeführten Bestimmungen in erster Instanz zuständige Genehmigungsbehörde,
-- 3. bei Krankenanstalten, deren Errichtung und Betrieb nach den in Ausführung des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
-- 3a. bei Kuranstalten, deren Errichtung und Betrieb nach den in Ausführung des Bundesgesetzes über natürliche Heilvorkommen und Kurorte, BGBl. Nr. 272/1958, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
+- 3. bei Krankenanstalten, deren Errichtung und Betrieb nach den in Ausführung des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
+- 3a. (Anm.: aufgehoben durch BGBl. I Nr. 118/2012)
 - 4. bei Theater- oder Kinobetrieben sowie sonstigen Veranstaltungsstätten, deren Errichtung und Betrieb nach landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
-- 5. bei Anlagen zur Erzeugung elektrischer Energie, deren Errichtung nach den in Ausführung des Elektrizitätswirtschaftsgesetzes, BGBl. Nr. 260/1975, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
+- 5. bei Anlagen zur Erzeugung elektrischer Energie, deren Errichtung nach den in Ausführung des Elektrizitätswirtschafts- und -organisationsgesetzes 2010 – ElWOG 2010, BGBl. I Nr. 110/2010, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
 - 6. (Am,.: aufgehoben durch BGBl. I Nr. 35/2012),
 - 7. für die unter das Mineralrohstoffgesetz fallenden Tätigkeiten die nach dem Mineralrohstoffgesetz dafür zuständige Behörde,
 - 8. in allen übrigen Fällen die Bezirksverwaltungsbehörde.

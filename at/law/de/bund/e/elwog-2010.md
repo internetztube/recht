@@ -873,7 +873,7 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 § 58. Die Netzbetreiber sind berechtigt, Netzbenutzern für die Erbringung sonstiger Leistungen, die nicht durch die Entgelte gemäß § 51 Abs. 2 Z 1 bis 6 und 8 abgegolten sind, und vom Netzbenutzer unmittelbar verursacht werden, ein gesondertes Entgelt zu verrechnen. Die Entgelte für sonstige Leistungen sind von der Regulierungsbehörde durch Verordnung in angemessener Höhe festzulegen, wobei über die in Abs. 1 festgelegten Grundsätze hinausgehend auf die soziale Verträglichkeit Bedacht zu nehmen ist. Entgelte für sonstige Leistungen sind insbesondere für Mahnspesen, sowie die vom Netzbenutzer veranlassten Änderungen der Messeinrichtung festzusetzen. Das für die Abschaltung gemäß § 82 Abs. 3 und Wiederherstellung des Netzzuganges zu entrichtende Entgelt darf insgesamt 30 Euro nicht übersteigen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40123967","since":"2011-03-03"} -->
+<!-- {"label":"§ 59","id":"NOR40124078","since":"2013-01-01"} -->
 
 **3. Hauptstück**
 **Grundsätze der Kosten- und Mengenermittlung**
@@ -889,7 +889,7 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 - 3. zur Deckung von Netzverlusten auf Basis transparenter und diskriminierungsfreier Beschaffung;
 - 4. für die Bereitstellung von Primär- und Sekundärregelung auf Basis transparenter und diskriminierungsfreier Beschaffung;
 - 5. für Landesabgaben zur Nutzung öffentlichen Grundes (Gebrauchsabgabe);
-- 6. (Anm.: Tritt mit 1.1.2013 in Kraft).
+- 6. aufgrund gesetzlicher Vorschriften im Zuge von Ausgliederungen, welche dem Grunde nach zum Zeitpunkt der Vollliberalisierung des Elektrizitätsmarktes mit 1. Oktober 2001 bestanden haben. Die näheren Kostenarten sind spätestens nach Ablauf von 3 Monaten ab Inkrafttreten dieses Gesetzes durch eine Verordnung der Regulierungskommission festzulegen.
 (7) Die Kosten für die Bestimmung der Netzverlust- und Netznutzungsentgelte sind bezogen auf die jeweiligen Netzebenen auf Basis der festgestellten Gesamtkosten abzüglich vereinnahmter Messentgelte, Entgelte für sonstige Leistungen sowie der anteiligen Auflösung von passivierten Netzbereitstellungs- und Netzzutrittsentgelten sowie unter angemessener Berücksichtigung etwaiger Erlöse aus grenzüberschreitenden Transporten zu ermitteln. Die festgestellten Gesamtkosten sind um vereinnahmte Förderungen und Beihilfen zu reduzieren.
 
 ## § 60
