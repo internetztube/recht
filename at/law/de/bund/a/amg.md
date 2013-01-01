@@ -1372,11 +1372,11 @@ zu berücksichtigen.
 § 47a. Ethikkommissionen sind verpflichtet, dem Bundesamt für Sicherheit im Gesundheitswesen alle Auskünfte zu erteilen und Unterlagen zu übermitteln, die dieses zur Erfüllung seiner Aufgaben nach diesem Abschnitt benötigt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40143537","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 48","id":"NOR40145544","since":"2013-01-01","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 **Verordnungsermächtigung**
 § 48. (1) Sofern dies im Hinblick auf die Arzneimittelsicherheit erforderlich ist, hat der Bundesminister für Gesundheit und Umweltschutz durch Verordnung nähere Bestimmungen über die Voraussetzungen und die Durchführung der klinischen Prüfung und der nichtklinischen Prüfung von Arzneimitteln zu erlassen.
-(2) Der Bundesminister für Gesundheit und Konsumentenschutz hat unbeschadet des Tierversuchsgesetzes 1988, BGBl. Nr. 501/1989, unter Bedachtnahme auf die Richtlinie 81/852/EWG nähere Bestimmungen über die klinische Erprobung am Tier zu erlassen.
+(2) Der Bundesminister für Gesundheit hat unbeschadet des Tierversuchsgesetzes 2012, BGBl. I Nr. 114/2012, unter Bedachtnahme auf die Richtlinie 81/852/EWG nähere Bestimmungen über die klinische Erprobung am Tier zu erlassen.
 (3) Der Bundesminister für Gesundheit hat, sofern dies aus Gründen der Arzneimittelsicherheit, zur Einhaltung internationaler wissenschaftlicher Standards oder gemeinschaftsrechtlicher Verpflichtungen oder zur Überprüfung der Einhaltung der Bestimmungen des V. Abschnitts erforderlich ist, durch Verordnung Regelungen über die Durchführung von Nicht-interventionellen Studien, eine Meldepflicht für Nicht-interventionelle Studien, die zur Meldung Verpflichteten, den Umfang der Meldepflicht sowie über die Führung eines Registers für Nicht-interventionelle Studien einschließlich eines allenfalls öffentlich zugänglichen Teils dieses Registers zu erlassen.
 
 ## § 49
@@ -2287,7 +2287,7 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 § 85b. Die Organe des öffentlichen Sicherheitsdienstes haben dem Bundesamt für Sicherheit im Gesundheitswesen und den Organen nach § 76a über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß §§ 47 Abs. 6 und 7a, 56a, 67 bis 69, 76 bis 76b, 77 und 78 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40143560","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 86","id":"NOR40145545","since":"2013-01-01","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 **XIV. ABSCHNITT**
 **Übergangs- und Schlußbestimmungen**
@@ -2306,7 +2306,7 @@ außer Kraft.
 - 6. das Arzneiwareneinfuhrgesetz 2010,
 - 7. das Futtermittelgesetz, BGBl. I Nr. 139/1999,
 - 8. das Preisgesetz, BGBl. Nr. 145/1992,
-- 9. das Tierversuchsgesetz, BGBl. Nr. 501/1989,
+- 9. das Tierversuchsgesetz 2012, BGBl. I Nr. 114/2012,
 - 10. das Gesetz betreffend die Abwehr und Tilgung von Tierseuchen, RGBl. Nr. 177/1909,
 - 11. das Bundesgesetz gegen den unlauteren Wettbewerb, BGBl. Nr. 448/1984,
 - 12. das Markenschutzgesetz, BGBl. Nr. 260/1970,
