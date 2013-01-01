@@ -216,11 +216,11 @@ Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zu
 (Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40003979","since":"2004-07-01","amended_by":"LGBl. Nr. 15/2004"} -->
+<!-- {"label":"§ 28","id":"LBG40014059","since":"2013-01-01","amended_by":"LGBl. Nr. 80/2012"} -->
 
 **Artikel V**
 **§ 28**
-(1) Den Mitgliedern der Landesregierung - mit Ausnahme des Landeshauptmannes - gebühren nach Maßgabe der folgenden Bestimmungen auf Antrag monatliche Ruhebezüge, wenn ihre Funktionsdauer in einer oder in mehreren Funktionen unter Berücksichtigung des Abs. 3 zusammen wenigstens sieben Jahre betragen hat.
+(1) Den Mitgliedern der Landesregierung gebühren nach Maßgabe der folgenden Bestimmungen auf Antrag monatliche Ruhebezüge, wenn ihre Funktionsdauer in einer oder in mehreren Funktionen unter Berücksichtigung des Abs. 3 zusammen wenigstens sieben Jahre betragen hat.
 (2) Der Ruhebezug wird auf der Grundlage des gemäß § 4 festgelegten Bezuges und der Funktionsdauer unter Berücksichtigung der Absätze 3 bis 5 und des § 29 ermittelt. Der Ruhebezug wird auf der Grundlage des gemäß § 4 festgelegten Bezuges und der Funktionsdauer unter Berücksichtigung der Absätze 3 bis 6 und des § 29 ermittelt.
 (3) Zeiten, die ein Mitglied der Landesregierung als Mitglied des Bgld. Landtages zurückgelegt hat, sind sowohl für die Begründung des Anspruches auf Ruhebezug als auch für die Bemessung des Ruhebezuges den Zeiten der Funktionsausübung als Mitglied der Landesregierung im Sinne des Abs. 1 zuzurechnen; hiebei ist jedes Jahr der Funktionsausübung als einer der Präsidenten des Landtages sechs Monaten und jedes Jahr der Funktionsausübung als sonstiges Mitglied des Landtages vier Monaten der Ausübung der im Abs. 1 genannten Funktionen gleichzuhalten. Für die Begründung des Anspruches auf Ruhebezug sind solche Zeiten nur bis zu einem Ausmaß von zwei Jahren anrechenbar.
 (4) Eine Zurechnung nach Abs. 3 hat nur zu erfolgen, soweit sie zur Erreichung des vollen Ruhebezuges erforderlich ist und soweit ein Pensionsbeitrag in jener Höhe geleistet wurde oder nachträglich geleistet wird, die sich aus § 9 in der bis zum Inkrafttreten dieses Gesetzes geltenden Fassung ergibt. Eine Zurechnung nach Abs. 3 für die Bemessung des Ruhebezuges hat überdies nur auf Antrag und nur so weit zu erfolgen, als diese Zeiten nicht für die Ermittlung der ruhebezugsfähigen Gesamtzeit nach § 19 Abs. 2 lit. a (Art. 2 des Gesetzes LGBl. Nr. 93/1992 in der jeweils geltenden Fassung) berücksichtigt werden oder vor Ablauf des 30. Juni 2004 bereits berücksichtigt wurden.
@@ -305,17 +305,17 @@ Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortfü
 (2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 31 mit der Maßgabe anzuwenden, daß bei der im § 31 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 28 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40012135","since":"2011-05-27","amended_by":"LGBl. Nr. 37/2011"} -->
+<!-- {"label":"§ 37","id":"LBG40014060","since":"2013-01-01","amended_by":"LGBl. Nr. 80/2012"} -->
 
 **§ 37**
 (1) Auf die in diesem Artikel geregelte Versorgung sind die die §§ 13, 14, 15, 21, 22, 23 Abs. 1, und die §§ 27, 28, 34, 39 bis 47 und 49 LBPG 2002 in der jeweils geltenden Fassung anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
 - 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Gesetz“ tritt der Ausdruck „monatlich wiederkehrende Geldleistungen nach diesem Artikel“.
 - 2. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 1 LBPG 2002 in der jeweils geltenden Fassung
-  - a) für die unter der monatlichen Höchstbeitragsgrundlage nach § 20 Abs. 5 LBPG 2002 in der jeweils geltenden Fassung liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8 % und
-  - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 14,8 %.
+  - a) für die unter dem Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8 % und
+  - b) für die über den Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 14,8 %.
 - 3. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 2 LBPG 2002 in der jeweils geltenden Fassung
-  - a) für die unter der monatlichen Höchstbeitragsgrundlage nach § 20 Abs. 5 LBPG 2002 in der jeweils geltenden Fassung liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 8 % und
-  - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15 %.
+  - a) für die unter dem Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 8 % und
+  - b) für die über den Betrag von 4 230 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15 %.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"LBG40012136","since":"2011-05-27","amended_by":"LGBl. Nr. 37/2011"} -->
@@ -467,11 +467,11 @@ sind ab dem Zeitpunkt des Ausscheidens Abschnitt II und - soweit er sich auf Abs
 (3) Scheidet eine Person gemäß Abs. 1 oder 2 mit Anspruch auf Pensionsversorgung nach Abschnitt II und - soweit er sich auf Abschnitt II bezieht - Abschnitt III dieses Gesetzes oder Art. 2 des Gesetzes LGBl. Nr. 93/1992, in der jeweils geltenden Fassung, aus der Funktion aus, ist § 12 Burgenländisches Landesbezügegesetz nicht anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG12006569","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+<!-- {"label":"§ 50","id":"LBG40014061","since":"2013-01-01","amended_by":"LGBl. Nr. 80/2012"} -->
 
 **§ 50**
 **Landeshauptmann**
-Für Personen, die die Funktion des Landeshauptmannes am 1. Juli 1998 ausüben oder vor dem 1. Juli 1998 ausgeübt haben und am 1. Juli 1998 keinen Anspruch auf Ruhebezug aus dieser Funktion haben (§ 49k des Bezügegesetzes, BGBl. Nr. 273/1973, in der Fassung BGBl. I Nr. 64/1967), gelten anstelle der §§ 45 bis 49 die §§ 49e bis 49j des Bezügegesetzes, BGBl. Nr. 273/1973, in der Fassung BGBl. I Nr. 64/1997 sinngemäß mit der Maßgabe, daß
+Für Personen, die die Funktion des Landeshauptmannes am 1. Juli 1998 ausüben oder vor dem 1. Juli 1998 ausgeübt haben und am 1. Juli 1998 keinen Anspruch auf Ruhebezug aus dieser Funktion haben (§ 49k des Bezügegesetzes, BGBl. Nr. 273/1972, in der Fassung BGBl. I Nr. 64/1967), gelten anstelle der §§ 45 bis 49 die §§ 49e bis 49j des Bezügegesetzes, BGBl. Nr. 273/1972, in der Fassung BGBl. I Nr. 64/1997 sinngemäß mit der Maßgabe, daß
 - 1. an die Stelle der Datumsangabe “31. Juli 1997” die Datumsangabe “30. Juni 1998”, an die Stelle der Datumsangabe “1. August 1997” die Datumsangabe “1. Juli 1998” und an die Stelle der Datumsangabe “31. Dezember 1997” die Datumsangabe “30. November 1998” treten,
 - 2. in § 49f Abs. 2 auch die Betrauung mit einer Funktion nach den bezügerechtlichen Regelungen des Landes nach dem Stichtag erfaßt ist und
 - 3. die Verweisungen auf Bestimmungen des Bundesbezügegesetzes durch Verweisungen auf vergleichbare Bestimmungen des Burgenländischen Landesbezügegesetzes ersetzt werden.
@@ -483,7 +483,7 @@ Für Personen, die die Funktion des Landeshauptmannes am 1. Juli 1998 ausüben o
 (Anm.: entfallen mit LGBl. Nr. 15/2004)
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40012138","since":"2011-05-27","amended_by":"LGBl. Nr. 37/2011"} -->
+<!-- {"label":"Art. 2","id":"LBG40014077","since":"2013-01-01","amended_by":"LGBl. Nr. 80/2012"} -->
 
 **Änderungen des Burgenländischen Bezügegesetzes**
 **A**
@@ -502,7 +502,7 @@ Gesetz vom 14. Dezember 1990, LGBl. Nr. 33/1991, mit dem das Burgenländische Be
 **Artikel II**
 Im Falle des Zusammentreffens von zwei oder mehreren Ruhebezügen (Versorgungsbezügen) ist der Art. I Z 6 nur anzuwenden, wenn mindestens einer dieser Ruhebezüge (Versorgungsbezüge) nach dem Zeitpunkt des Inkrafttretens dieses Gesetzes anfällt.
 **C**
-Gesetz vom 22. Oktober 1992, LGBl. Nr. 93, mit dem das Burgenländische Bezügegesetz geändert wird, in der Fassung des Gesetzes LGBl. Nr. 22/1994 und LGBl. Nr. 13/1998 (Art. II), LGBl. Nr. 15/2004 (Art. II), LGBl. Nr. 47/2005 (Art. II), LGBl. Nr. 37/2011 (Art. II)
+Gesetz vom 22. Oktober 1992, LGBl. Nr. 93, mit dem das Burgenländische Bezügegesetz geändert wird, in der Fassung des Gesetzes LGBl. Nr. 22/1994 und LGBl. Nr. 13/1998 (Art. II), LGBl. Nr. 15/2004 (Art. II), LGBl. Nr. 47/2005 (Art. II), LGBl. Nr. 37/2011 (Art. II), LGBl. Nr. 80/2012 (Art. II)
 **Artikel 1**
 **(Im Text des Gesetzes bereits eingearbeitet)**
 **Artikel 2**
@@ -560,11 +560,11 @@ des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landta
 Die §§ 13, 14, 15, 21, 22, 23 Abs. 1, und die §§ 27, 28, 34, 39 bis 47 und 49 LBPG 2002 in der jeweils geltenden Fassung sind anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
   - 1. An die Stelle des Ausdrucks ‚monatlich wiederkehrende Geldleistungen nach diesem Gesetz, tritt der Ausdruck ‚monatlich wiederkehrende Geldleistungen nach diesem Artikel,.
   - 2. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 1 LBPG 2002 in der jeweils geltenden Fassung
-    - a) für die unter der monatlichen Höchstbeitragsgrundlage nach § 20 Abs. 5 LBPG 2002 in der jeweils geltenden Fassung liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8 % und
-    - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 14,8 %.
+    - a) für die unter dem Betrag von 4 320 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8 % und
+    - b) für die über dem Betrag von 4 320 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 14,8 %.
   - 3. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 2 LBPG 2002 in der jeweils geltenden Fassung
-    - a) für die unter der monatlichen Höchstbeitragsgrundlage nach § 20 Abs. 5 LBPG 2002 in der jeweils geltenden Fassung liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 8 % und
-    - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15 %.,“
+    - a) für die unter dem Betrag von 4 320 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 8 % und
+    - b) für die über dem Betrag von 4 320 Euro liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15 %.,“
 (11) Folgende Bestimmungen in der jeweils geltenden Fassung sind auf nach dem Eingetragene Partnerschaft-Gesetz eingetragene Partnerinnen und Partner von Mitgliedern des Landtages sinngemäß anzuwenden:
 - 1. §§ 22, 23, 24, 24a und 25 des Burgenländischen Bezügegesetzes,
 - 2. § 16 Abs. 2 bis 4, §§ 17 bis 22 und 26 mit Ausnahme des Abs. 6 Z 3 lit. b und § 28 LBPG 2002,
@@ -741,3 +741,13 @@ bis einschließlich 01.07.1949 ................ 660.
 **Artikel IV**
 (1) Soweit im Folgenden nichts anderes bestimmt ist, tritt dieses Gesetz mit 1. Juli 2004 in Kraft.
 (2) Art. I Z 8 und Art. 2 Abs. 10 Z 11 des Gesetzes LGBl. Nr. 93/1992 in der Fassung dieses Gesetzes treten mit dem der Verlautbarung dieses Gesetzes im Landesgesetzblatt nachfolgenden Monatsersten in Kraft.
+**G**
+Gesetz vom 6. Dezember 2012, mit dem das Burgenländische Bezügegesetz und das Gesetz LGBl. Nr. 93/1992 geändert werden
+Der Landtag hat beschlossen:
+**Artikel I**
+**(Im Text des Gesetzes bereits eingearbeitet)**
+**Artikel II**
+Das Gesetz, mit dem das Burgenländische Bezügegesetz geändert wird, LGBl. Nr. 93/1992, in der Fassung des Gesetzes LGBl. Nr. 37/2011, wird wie folgt geändert:
+In Art. 2 Abs. 10 Z 11 wird jeweils die Wortfolge „für die unter der monatlichen Höchstbeitragsgrundlage nach § 20 Abs. 5 LBPG 2002 in der jeweils geltenden Fassung“ durch die Wortfolge „für die unter dem Betrag von 4 230 Euro“ und die Wortfolge „für die darüber liegenden Teile“ jeweils durch die Wortfolge „für die über dem Betrag von 4 230 Euro liegenden Teile“ ersetzt.
+**Artikel III**
+Dieses Gesetz tritt mit 1. Jänner 2013 in Kraft.
