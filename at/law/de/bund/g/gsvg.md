@@ -79,7 +79,7 @@ wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG pensionsver
 (5) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 handelt, stehen den Pflichtversicherten in der Pensionsversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40122584","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40146850","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Ausnahmen von der Pflichtversicherung**
 § 4. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung sind ausgenommen:
@@ -212,7 +212,7 @@ solange die zur Weiterversicherung berechtigte Person ihren Wohnsitz im Inland h
 - 2. durch Ausschluß gemäß § 11.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12098476","since":"1986-01-01","amended_by":"BGBl. Nr. 112/1986"} -->
+<!-- {"label":"§ 9","id":"NOR40146851","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Zusatzversicherung**
 § 9. (1) Die gemäß § 2 Abs. 1 Pflichtversicherten können bis zur Vollendung des 60. Lebensjahres für ihre Person eine Zusatzversicherung auf Kranken- und Taggeld abschließen.
@@ -302,7 +302,7 @@ ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Kalende
 (4) Die Formalversicherung hat die gleichen Rechtswirkungen wie die Pflichtversicherung bzw. die entsprechende freiwillige Versicherung.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40123275","since":"2011-01-01","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 14a","id":"NOR40146852","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **5. Unterabschnitt**
 **Versicherung in der Krankenversicherung im Falle einer Ausnahme von der Pflichtversicherung gemäß § 5**
@@ -314,7 +314,7 @@ ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Kalende
 (3) Personen, die nach § 14b Abs. 1 Z 1 pflichtversichert waren, nunmehr noch eine Erwerbstätigkeit ausüben, bei deren Ausübung sie auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung nach § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen sind, und die andere Erwerbstätigkeit, die die Pflichtversicherung in der Krankenversicherung begründet hat, aufgegeben haben, sind in der Krankenversicherung selbstversichert, wenn und solange sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung beigetreten sind.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR12117771","since":"1999-07-01","amended_by":"BGBl. I Nr. 175/1999"} -->
+<!-- {"label":"§ 14b","id":"NOR40146853","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Pflichtversicherung in der Krankenversicherung trotz Ausnahme für die Berufsgruppen gemäß § 5**
 § 14b. (1) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen sind, unterliegen dann auf Grund ihrer freiberuflichen Erwerbstätigkeit in der Krankenversicherung der Pflichtversicherung, wenn sie
@@ -325,7 +325,7 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 (3) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen waren, sind dann in der Krankenversicherung pflichtversichert, wenn sie auf Grund ihrer freiberuflichen Erwerbstätigkeit eine Alters(Todes)versorgungsleistung beziehen, nicht aber einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung unterliegen und sie auf Grund einer anderen Erwerbstätigkeit eine Pension beziehen, die die Krankenversicherung der Pensionisten begründet. Dies gilt auch für Bezieher einer Hinterbliebenenpension bzw. einer Hinterbliebenenversorgungsleistung.
 
 ## § 14c
-<!-- {"label":"§ 14c","id":"NOR40123276","since":"2011-01-01","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 14c","id":"NOR40146854","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Beginn und Ende der Selbstversicherung**
 § 14c. (1) Die Selbstversicherung nach § 14a beginnt mit dem Zeitpunkt, den der Versicherte wählt. Im Falle des § 14a Abs. 3 beginnt sie im Anschluss an eine Pflichtversicherung nach § 14b Abs. 1 Z 1.
@@ -335,7 +335,7 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 - 3. wenn eine Pflichtversicherung nach § 14b eintritt.
 
 ## § 14d
-<!-- {"label":"§ 14d","id":"NOR12117773","since":"1999-07-01","amended_by":"BGBl. I Nr. 175/1999"} -->
+<!-- {"label":"§ 14d","id":"NOR40146855","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Beginn und Ende der Pflichtversicherung**
 § 14d. (1) Die Pflichtversicherung gemäß § 14b beginnt mit der Aufnahme der Erwerbstätigkeit bzw. mit dem Anfall der Pension oder der Alters(Todes)versorgungsleistung.
@@ -344,7 +344,7 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 - 2. im Falle des § 14b Abs. 1 Z 2 und Abs. 3 mit dem Wegfall der Pension bzw. der Altersversorgungsleistung oder mit dem Tod des Pensions- bzw. Versorgungsleistungsbeziehers.
 
 ## § 14e
-<!-- {"label":"§ 14e","id":"NOR12117774","since":"1999-07-01","amended_by":"BGBl. I Nr. 175/1999"} -->
+<!-- {"label":"§ 14e","id":"NOR40146856","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Beitragsgrundlage**
 § 14e. Hinsichtlich der Beitragsgrundlage für Versicherte gemäß den §§ 14a und 14b sind die für Versicherte nach § 2 Abs. 1 Z 4 maßgeblichen Bestimmungen der §§ 25 ff anzuwenden, wobei als Beitragsgrundlage gilt:
@@ -353,7 +353,7 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 - 3. in allen übrigen Fällen jene Einkünfte (§ 25) und/oder jene Pensionsleistungen und/oder jene Alters(Todes)versorgungsleistungen, welche auf Grund einer Tätigkeit bezogen werden, die auf Grund einer Ausnahme gemäß § 5 nicht die Pflichtversicherung in der Krankenversicherung begründet; bei Bezug einer Pensionsleistung und einer Alters(Todes)versorgungsleistung jedoch höchstens in der Höhe von 80% der höchstmöglichen gesetzlichen Pensionsbemessungsgrundlage.
 
 ## § 14f
-<!-- {"label":"§ 14f","id":"NOR40123464","since":"2011-01-01","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 14f","id":"NOR40147430","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Beitragssatz**
 § 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
@@ -443,7 +443,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (4) Die Versicherten sind verpflichtet, dem Versicherungsträger über alle für die Einhebung der Beiträge in der Krankenversicherung von ausländischen Renten (§ 29a) maßgebenden Umstände Auskunft zu erteilen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40021909","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 23","id":"NOR40146885","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Verstöße gegen die Melde-, Anzeige- und Auskunftspflicht**
 § 23. Personen, die der ihnen auf Grund dieses Bundesgesetzes obliegenden Verpflichtung zur Erstattung von Meldungen und Anzeigen nicht oder nicht rechtzeitig nachkommen, die Erfüllung der Auskunftspflicht oder die Vorlage von Belegen verweigern oder in den ihnen obliegenden Meldungen, Anzeigen und Auskünften unwahre Angaben machen, begehen, wenn die Handlung nicht nach anderer Bestimmung einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und werden von der Bezirksverwaltungsbehörde mit Geld bis zu 440 €, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen bestraft.
@@ -457,7 +457,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40133501","since":"2012-01-01","amended_by":"BGBl. II Nr. 398/2011"} -->
+<!-- {"label":"§ 25","id":"NOR40145233","since":"2013-01-01","amended_by":"BGBl. II Nr. 441/2012"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -544,7 +544,7 @@ Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 1 570,35 €
 gemäß BGBl. II Nr. 441/2012 für 2013: 1 614,32 €)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40125172","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 27","id":"NOR40137688","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Beiträge zur Pflichtversicherung**
 § 27. (1) Die Pflichtversicherten nach § 2 Abs. 1 haben für die Dauer der Pflichtversicherung
@@ -552,22 +552,8 @@ gemäß BGBl. II Nr. 441/2012 für 2013: 1 614,32 €)
 - 2. als Beitrag zur Pensionsversicherung 22,8%
 der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem Versicherungsträger oder aus Mitteln des Künstler-Sozialversicherungsfonds geleistet werden, sind auf den Beitrag anzurechnen.
 (2) Der Beitrag zur Pensionsversicherung nach Abs. 1 Z 2 wird aufgebracht
-- 1. durch Leistungen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
-– ab 1. Jänner 2005 15 %,
-– ab 1. Jänner 2006 15,25 %,
-– ab 1. Jänner 2007 15,5 %,
-– ab 1. Jänner 2008 15,75 %,
-– ab 1. Jänner 2009 16 %,
-– ab 1. Jänner 2010 16,25 %,
-– ab 1. Jänner 2011 17,5 %;
-- 2. durch eine Leistung aus dem Steueraufkommen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
-– ab 1. Jänner 2005 7,80 %,
-– ab 1. Jänner 2006 7,55 %,
-– ab 1. Jänner 2007 7,30 %,
-– ab 1. Jänner 2008 7,05 %,
-– ab 1. Jänner 2009 6,80 %,
-– ab 1. Jänner 2010 6,55 %,
-– ab 1. Jänner 2011 5,30 %.
+- 1. durch Leistungen der Pflichtversicherten in der Höhe von 18,5 % der Beitragsgrundlage;
+- 2. durch eine Leistung aus dem Steueraufkommen der Pflichtversicherten in der Höhe von 4,3 % der Beitragsgrundlage.
 Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 (3) Für den Kalendermonat, in dem die Pflichtversicherung beginnt, ist der volle Beitrag zu leisten. Ist jedoch in einem Kalendermonat auf Grund einer vorangegangenen Beitragspflicht bereits ein Beitrag in der Kranken- oder Pensionsversicherung nach diesem Bundesgesetz zu entrichten, so beginnt die Beitragspflicht in der Kranken- oder Pensionsversicherung erst mit dem nächsten Monatsersten.
 (4) Beginnt in den Fällen der Fortführung des Betriebes durch die Witwe (den Witwer) die Berechtigung zur Fortführung der Erwerbstätigkeit des verstorbenen Ehegatten (der verstorbenen Ehegattin) oder das Gesellschaftsverhältnis der Witwe (des Witwers) bereits im Monat des Ablebens des Ehegatten (der Ehegattin), so beginnt die Beitragspflicht in der Pensionsversicherung mit dem auf das Ableben des versicherten Ehegatten (der versicherten Ehegattin) folgenden Monatsersten, sofern für den verstorbenen Ehegatten (die verstorbene Ehegattin) im Monat des Ablebens Beitragspflicht bestanden hat. Dies gilt entsprechend für die Fälle des § 115 Abs. 4. Die Beitragspflicht in der Kranken- und Pensionsversicherung endet mit dem Ende der Pflichtversicherung gemäß § 7.
@@ -657,7 +643,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (4) Die Weiterversicherten haben für die Dauer der Versicherung einen Beitrag (Zusatz- und Ergänzungsbeitrag) zu entrichten, der mit dem für Pflichtversicherte geltenden Beitragssatz (Zusatz- und Ergänzungsbeitragssatz) zu bemessen ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12116023","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 31","id":"NOR40146858","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Beiträge zur Zusatzversicherung in der Krankenversicherung**
 § 31. (1) Versicherte, die gemäß § 9 eine Zusatzversicherung abgeschlossen haben, haben für die Dauer dieser Versicherung den Beitrag nach Maßgabe des Abs. 2 zu entrichten.
@@ -1183,7 +1169,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 (2) Der Anspruch auf Kostenersatz gemäß § 85 Abs. 2 lit. b und c sowie auf Pflegekostenzuschuß gemäß § 98a steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40022471","since":"2002-01-01","amended_by":"BGBl. I Nr. 100/2001"} -->
+<!-- {"label":"§ 78","id":"NOR40150968","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **ABSCHNITT II**
 **Leistungen der Krankenversicherung**
@@ -1205,7 +1191,7 @@ gewährt werden.
 (5) Beim Tod eines Versicherten, eines mitversicherten Familienangehörigen (§ 10) bzw. Angehörigen (§ 83) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 436,04 € gezahlt werden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40110435","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 79","id":"NOR40146860","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Leistungen**
 § 79. (1) Als Leistungen der Krankenversicherung sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes zu gewähren:
@@ -1219,7 +1205,7 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (3) Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles oder einer Berufskrankheit (§§ 175 bis 177 des Allgemeinen Sozialversicherungsgesetzes) handelt.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40110436","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 80","id":"NOR40146861","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Eintritt des Versicherungsfalles**
 § 80. Der Versicherungsfall gilt als eingetreten
@@ -1245,7 +1231,7 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (3) Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht. Die Satzung kann die Gewährung der freiwilligen Leistungen von der Zurücklegung einer Versicherungszeit beim Versicherungsträger, die mit höchstens zwölf Monaten festgesetzt werden darf, abhängig machen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40110437","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 82","id":"NOR40146862","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Anspruchsberechtigung**
 § 82. (1) Die Anspruchsberechtigung der Pflicht- und Weiterversicherten (§ 2, § 3 Abs. 1 und 2 und § 8) für sich sowie für ihre mitversicherten Familienangehörigen (§ 10) und für ihre Angehörigen (§ 83) auf Pflichtleistungen der Krankenversicherung entsteht, soweit auf Grund des § 58 nichts anderes bestimmt wird, mit dem Beginn der Versicherung.
@@ -1256,7 +1242,7 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (6) Über die Bestimmungen des Abs. 5 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung längstens jedoch durch 13 Wochen zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40114548","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 83","id":"NOR40146863","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 83. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -1323,7 +1309,7 @@ Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwa
 - 3. deren Beitragsgrundlage nach § 25a Abs. 5 ermittelt wurde.
 
 ## § 85a
-<!-- {"label":"§ 85a","id":"NOR40034692","since":"2002-01-01","amended_by":"BGBl. I Nr. 141/2002"} -->
+<!-- {"label":"§ 85a","id":"NOR40146864","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Optionsmöglichkeit für Sach- bzw. Geldleistungsberechtigte**
 § 85a. (1) Versicherte, die auf Grund gesamtvertraglicher und satzungsmäßiger Regelungen Anspruch auf Sachleistungen nach § 85 Abs. 3 erster Satz haben, sind, soweit die Satzung dies vorsieht, berechtigt, über Antrag gegen Entrichtung eines Zusatzbeitrages
@@ -1568,7 +1554,7 @@ gemäß BGBl. II Nr. 434/2013 für 2014: 17,97 €
 gemäß BGBl. II Nr. 288/2014 für 2015: 18,46 €)
 
 ## § 99b
-<!-- {"label":"§ 99b","id":"NOR12098581","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+<!-- {"label":"§ 99b","id":"NOR40150969","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Gesundheitsförderung**
 § 99b. (1) Der Versicherungsträger als Krankenversicherungsträger hat allgemein über Gesundheitsgefährdung und über die Verhütung von Krankheiten und Unfällen – ausgenommen Arbeitsunfälle – aufzuklären sowie darüber zu beraten, wie Gefährdungen vermieden und Krankheiten sowie Unfälle – ausgenommen Arbeitsunfälle – verhütet werden können.
@@ -1592,7 +1578,7 @@ gemäß BGBl. II Nr. 288/2014 für 2015: 18,46 €)
 (4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12098583","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
+<!-- {"label":"§ 101","id":"NOR40150970","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Krankheitsverhütung**
 § 101. (1) Zur Verhütung des Eintrittes und der Verbreitung von Krankheiten können als freiwillige Leistungen insbesondere gewährt werden:
@@ -1614,7 +1600,7 @@ gemäß BGBl. II Nr. 288/2014 für 2015: 18,46 €)
 (5) Betriebshilfe bzw. Wochengeld (§ 102a) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 102a
-<!-- {"label":"§ 102a","id":"NOR40100970","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 102a","id":"NOR40146865","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Betriebshilfe (Wochengeld)**
 § 102a. (1) Den Anspruchsberechtigten nach § 102 Abs. 5 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung eine Betriebshilfe nach Maßgabe der Abs. 2 und 3; Müttern nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung der Betriebshilfe, wenn bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein amtsärztliches Zeugnis nachgewiesen wird. Weiters gebührt Betriebshilfe für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz.
@@ -1664,7 +1650,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 § 104. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit des Versicherungsträgers Bedacht zu nehmen. Die Einhebung erfolgt durch den Versicherungsträger.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12116035","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 105","id":"NOR40146866","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **3. Unterabschnitt**
 **Leistungen bei Bestand einer Zusatzversicherung auf Kranken- und Taggeld**
@@ -1675,7 +1661,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 (2) Die Anspruchsberechtigung auf Leistungen gemäß Abs. 1 entsteht nach Ablauf von sechs Monaten ab Beginn der Zusatzversicherung. Das Erfordernis der Erfüllung der Wartezeit entfällt, wenn die Leistung gemäß Abs. 1 infolge eines Arbeitsunfalles, der nach dem Antrag auf Zusatzversicherung eingetreten ist, gebührt. Bei Feststellung der Anspruchsberechtigung hat eine Unterbrechung der Zusatzversicherung wegen einer Ausnahme von der Pflichtversicherung in der Krankenversicherung in der Dauer von weniger als 12 Monaten außer Betracht zu bleiben. Die Anspruchsberechtigung auf Leistungen der Zusatzversicherung endet mit dem Ende der Zusatzversicherung.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12116036","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 106","id":"NOR40146867","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Krankengeld**
 § 106. (1) Bei Arbeitsunfähigkeit infolge Krankheit gebührt vom vierten Tag der Arbeitsunfähigkeit an ein tägliches Krankengeld.
@@ -1687,7 +1673,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 (7) Das tägliche Krankengeld wird durch die Satzung festgesetzt und darf 80 v. H. der vorläufige Beitragsgrundlage (§ 25a), geteilt durch 30, nicht überschreiten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12098589","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 107","id":"NOR40146868","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Ruhen des Anspruches auf Krankengeld**
 § 107. (1) Der Anspruch auf Krankengeld ruht:
@@ -2176,7 +2162,7 @@ für 2015: 2 308,11 €)
 für 2016: 2 335,81 €
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40125188","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 133","id":"NOR40137690","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 133. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
@@ -2191,7 +2177,7 @@ wenn innerhalb der letzten 15 Jahre vor dem Stichtag (§ 113 Abs. 2) in zumindes
 - 3. mindestens 360 Versicherungsmonate, davon mindestens 240 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, erworben hat und
 - 4. nur mehr Tätigkeiten mit geringstem Anforderungsprofil, die auf dem Arbeitsmarkt noch bewertet sind, ausüben kann und zu erwarten ist, dass ein Arbeitsplatz in einer der physischen und psychischen Beeinträchtigung entsprechenden Entfernung von ihrem Wohnort innerhalb eines Jahres nicht erlangt werden kann.
 (2b) Tätigkeiten nach Abs. 2a Z 4 sind leichte körperliche Tätigkeiten, die bei durchschnittlichem Zeitdruck und vorwiegend in sitzender Haltung ausgeübt werden und/oder mehrmals täglich einen Haltungswechsel ermöglichen.
-(3) Als erwerbsunfähig gilt auch der (die) Versicherte, der (die) das 57. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer selbständigen Erwerbstätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei ist die Möglichkeit einer zumutbaren Änderung der sachlichen und personellen Ausstattung seines (ihres) Betriebes zu berücksichtigen. Fallen in den Zeitraum der letzten 180 Kalendermonate vor dem Stichtag neutrale Monate nach § 121 Z 6 lit. a oder Monate des Bezuges von Übergangsgeld nach § 164, so verlängert sich der genannte Zeitraum um diese Monate.
+(3) Als erwerbsunfähig gilt auch der (die) Versicherte, der (die) das 60. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer selbständigen Erwerbstätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei ist die Möglichkeit einer zumutbaren Änderung der sachlichen und personellen Ausstattung seines (ihres) Betriebes zu berücksichtigen. Fallen in den Zeitraum der letzten 180 Kalendermonate vor dem Stichtag neutrale Monate nach § 121 Z 6 lit. a oder Monate des Bezuges von Übergangsgeld nach § 164, so verlängert sich der genannte Zeitraum um diese Monate.
 (3a) Auf das Erfordernis der Ausübung einer selbständigen Erwerbstätigkeit nach Abs. 3 erster Satz ist eine gleichartige unselbständige Erwerbstätigkeit in den letzten 180 Kalendermonaten vor dem Stichtag im Ausmaß von höchstens 60 Kalendermonaten anzurechnen.
 (4) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 157 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig im Sinne des Abs. 2, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Abs. 2 letzter Satz gilt entsprechend.
 (5) Abweichend von Abs. 2 ist dem (der) Versicherten jedenfalls eine Tätigkeit zumutbar, für die er (sie) unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit durch Leistungen der beruflichen Rehabilitation mit Erfolg ausgebildet oder umgeschult worden ist.
@@ -2315,7 +2301,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40134334","since":"2011-07-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 145","id":"NOR40137691","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 145. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -2344,8 +2330,8 @@ Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein bes
   - h) des § 163 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333,
   - i) des Bundesbahn-Pensionsgesetzes, BGBl. I Nr. 86/2001,
   - j) der Dienst(Pensions)ordnungen für (ehemalige) DienstnehmerInnen von
-    - – öffentlich-rechtlichen Körperschaften und
-    - – Fonds, Stiftungen, Anstalten und Betrieben, die von den Organen einer Gebietskörperschaft verwaltet werden,
+    - - öffentlich-rechtlichen Körperschaften und
+    - - Fonds, Stiftungen, Anstalten und Betrieben, die von den Organen einer Gebietskörperschaft verwaltet werden,
   - k) sonstiger nach § 5 Abs. 1 Z 3 ASVG pensionsversicherungsfreier Dienstverhältnisse,
   - l) vertraglicher Pensionszusagen einer Gebietskörperschaft,
 - 4. außerordentliche Versorgungsbezüge, Administrativpensionen und laufende Überbrückungszahlungen auf Grund von Sozialplänen, die einer Administrativpension entsprechen,
@@ -2355,7 +2341,7 @@ Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein bes
 (6a) Überschreitet in einem Kalendermonat die Summe aus
 - 1. eigenem Einkommen der Witwe (des Witwers) nach Abs. 5 und
 - 2. der Witwen-(Witwer-)Pension mit Ausnahme des besonderen Steigerungsbetrages (§ 141)
-das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange diese Voraussetzung zutrifft – der Hundertsatz der Witwen-(Witwer-)Pension so weit zu vermindern, dass die Summe aus eigenem Einkommen und Witwen-(Witwer-)Pension das 60fache dieser Höchstbeitragsgrundlage nicht überschreitet. Der so ermittelte Hundertsatz ist nach unten hin mit Null begrenzt.
+das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG für das Kalenderjahr 2012, so ist – solange diese Voraussetzung zutrifft – der Hundertsatz der Witwen-(Witwer-)Pension so weit zu vermindern, dass die Summe aus eigenem Einkommen und Witwen-(Witwer-)Pension das 60fache dieser Höchstbeitragsgrundlage nicht überschreitet. Der so ermittelte Hundertsatz ist nach unten hin mit Null begrenzt.
 (7) Die Erhöhung der Witwen(Witwer)pension gemäß Abs. 6 ist erstmalig auf Grund des Pensionsantrages festzustellen. Sie gebührt ab dem Beginn des Monats, in dem die Voraussetzungen für die Erhöhung erfüllt sind. Werden die Voraussetzungen für eine (weitere) Erhöhung zu einem späteren Zeitpunkt erfüllt, so gebührt diese auf besonderen Antrag. Die Erhöhung gebührt bis zum Ablauf des Monats, in dem die Voraussetzungen weggefallen sind. Das gleiche gilt für die Festsetzung eines geringeren Ausmaßes der Erhöhung. Die Erhöhung gebührt längstens bis zum Ablauf des Monats, der einer Anpassung von Pensionen gemäß § 50 vorangeht. Aus Anlaß jeder Anpassung von Pensionen gemäß § 50 ist die Erhöhung der Witwen(Witwer)pension gemäß Abs. 6 neu festzustellen.
 (7a) Die Verminderung der Witwen-(Witwer-)Pension erfolgt ab dem Beginn des Monats, in dem die Voraussetzungen nach Abs. 6a vorliegen. Ihr Ausmaß ist erstmalig auf Grund des Pensionsantrages festzustellen. Umstände, die zu einer Erhöhung oder Herabsetzung dieser Verminderung führen (insbesondere die Aufwertung der Höchstbeitragsgrundlage) sind auch von Amts wegen wahrzunehmen. Die Verminderung erfolgt bis zum Ablauf des Monats, in dem die Voraussetzungen hiefür weggefallen sind.
 (7b) Gebührt neben der Witwen(Witwer)pension auch ein Versorgungsgenuss nach Abs. 5 Z 3 und 4, so gebührt die Erhöhung nach Abs. 6 bis zum zulässigen Höchstausmaß zuerst zur höheren Leistung. Sind die Abs. 6a und 7a bei Vorliegen von zwei oder mehreren Witwen(Witwer)pensionen anzuwenden, so ist beginnend mit der jeweils betraglich niedrigeren Pension zu vermindern.
@@ -2368,8 +2354,7 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 128 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 128 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €
-gemäß BGBl. II Nr. 398/2011 für 2012: 1 762,98 €)
+Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 1 812,34 €)
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12098642","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
@@ -2772,7 +2757,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 § 174. Mit der Leistung des Überweisungsbetrages nach § 172 Abs. 1 dieses Bundesgesetzes oder nach § 308 Abs. 1 ASVG oder nach § 164 Abs. 1 BSVG bzw. mit der Erstattung der Beiträge nach § 172 Abs. 3 dieses Bundesgesetzes oder nach § 308 Abs. 3 ASVG oder nach § 164 Abs. 3 BSVG erlöschen unbeschadet des § 68 Abs. 1 lit. c alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erfließen, für die der Überweisungsbetrag geleistet oder die Beiträge erstattet wurden.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40071103","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 175","id":"NOR40146887","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **2. Unterabschnitt**
 **Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis**
@@ -3164,7 +3149,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens des Versicherungsträgers einzuleiten.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40022490","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
+<!-- {"label":"§ 210","id":"NOR40150971","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Zustimmung der Kontrollversammlung**
 § 210. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
@@ -3211,7 +3196,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Landesstellenausschüsse und der Ausschüsse des Vorstandes mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 214 Abs. 1 Z 1 oder 3 angehören. Abs. 3 dritter Satz ist anzuwenden.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40011966","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 214","id":"NOR40146888","since":"2013-01-01"} -->
 
 **Mitglieder des Beirates**
 § 214. (1) Der beim Versicherungsträger errichtete Beirat besteht aus Vertretern von
@@ -4478,7 +4463,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Abweichend von § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt an die Stelle des ab 1. Jänner 2004 geltenden Prozentsatzes von 203% im Kalenderjahr 2004 der Prozentsatz von 216%.
 
 ## § 298
-<!-- {"label":"§ 298","id":"NOR40125252","since":"2011-02-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 298","id":"NOR40137693","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Schlussbestimmungen zu Art. 74 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 298. (1) Es treten in Kraft:
@@ -4513,6 +4498,7 @@ im Jahr 2025 durch 444,
 im Jahr 2026 durch 456 und
 im Jahr 2027 durch 468
 monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die um ein Sechstel erhöhte Zahl dieser Gesamtbeitragsgrundlagen ersetzt wird.
+(Anm.: Abs. 5 wurde nicht vergeben)
 (6) § 123 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist in der Zeit vom 1. Jänner 2004 bis zum Ablauf des Jahres 2027 so anzuwenden, dass der Prozentsatz von 50 für jedes Kalenderjahr vor dem Jahr 2028 um 2 zu vermindern ist.
 (7) Auf Personen, die die Anspruchsvoraussetzungen für die Alterspension spätestens am 31. Dezember 2003 erfüllen, sind die §§ 122, 123, 130, 139, 143a und 266 Abs. 18 in der am 31. Dezember 2003 in Geltung gestandenen Fassung weiterhin anzuwenden, sofern es für diese Personen günstiger ist. Gleiches gilt für Personen, die trotz Vorliegens der Voraussetzungen nach Abs. 9 erster Satz nicht die vorzeitige Alterspension bei langer Versicherungsdauer, sondern die Alterspension in Anspruch nehmen.
 (8) Auf Personen, die Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit oder auf vorzeitige Alterspension bei langer Versicherungsdauer oder auf Gleitpension haben, ist weiterhin die am 31. Dezember 2003 geltende Rechtslage anzuwenden, wenn der Stichtag vor dem 1. Jänner 2004 liegt.
@@ -4601,7 +4587,14 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
   - – im Juli oder August oder September 2013 der 717. Lebensmonat,
   - – im Oktober oder November oder Dezember 2013 der 718. Lebensmonat,
   - – im Jänner oder Februar oder März 2014 der 719. Lebensmonat,
-  - – im April oder Mai oder Juni 2014 der 720. Lebensmonat.
+  - – im April oder Mai oder Juni 2014 der 720. Lebensmonat;
+- 3. an die Stelle der 450 Versicherungsmonate (Z 2 lit. a) bzw. an die Stelle der 420 Beitragsmonate (Z 2 lit. b) für
+  - a) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2013 liegt, der Erwerb von mindestens 456 derartigen Versicherungsmonaten bzw. 426 derartigen Beitragsmonaten,
+  - b) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2014 liegt, der Erwerb von mindestens 462 derartigen Versicherungsmonaten bzw. 432 derartigen Beitragsmonaten,
+  - c) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2015 liegt, der Erwerb von mindestens 468 derartigen Versicherungsmonaten bzw. 438 derartigen Beitragsmonaten,
+  - d) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2016 liegt, der Erwerb von mindestens 474 derartigen Versicherungsmonaten bzw. 444 derartigen Beitragsmonaten,
+  - e) Versicherungsfälle, in denen der Stichtag im Kalenderjahr 2017 liegt, der Erwerb von mindestens 480 derartigen Versicherungsmonaten bzw. 450 derartigen Beitragsmonaten.
+(10a) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs. 10 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
 (11) In Fällen des Abs. 10, in denen eine vorzeitige Alterspension nach § 131 Abs. 2 weggefallen ist, ist die Leistung – mit Ausnahme eines besonderen Steigerungsbetrages (§ 141) – mit dem Monatsersten nach dem Erreichen des Regelpensionsalters von Amts wegen neu festzustellen; dabei ist die Leistung für jeden Monat, in dem die vorzeitige Alterspension weggefallen ist, um 0,55% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes. Bei der Ermittlung der Witwen(Witwer)pension nach § 145 Abs. 1 Z 5 ist der erste Satz so anzuwenden, dass die Leistung von Amts wegen zum Zeitpunkt des Todes neu festzustellen ist.
 (12) Auf männliche Versicherte, die vor dem 1. Jänner 1954 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1959 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer mit Ausnahme der §§ 50 Abs. 1, 122, 123, 139 und 143 (die in der jeweils geltenden Fassung anzuwenden sind) – so anzuwenden, dass abweichend von § 131 Abs. 1
 - 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
@@ -4632,11 +4625,11 @@ Die Leistung, mit Ausnahme eines besonderen Steigerungsbetrages (§ 141), darf i
 - – im Kalenderjahr 2008 der 713. Lebensmonat.
 (15) § 145 Abs. 1 Z 1 und 2 in der am 31. Dezember 2003 geltenden Fassung ist weiterhin auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2003 liegt, und zwar so, dass an die Stelle des 738. bzw. 678. Lebensmonates die in Abs. 10 Z 1 und 2 angeführten Lebensmonate – für das jeweilige Quartal – treten.
 (16) Abweichend von § 149 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen
-  - a) im Jahr 2004 ein Betrag von 26%,
-  - b) im Jahr 2005 ein Betrag von 25%,
-  - c) im Jahr 2006 ein Betrag von 23%,
-  - d) im Jahr 2007 ein Betrag von 22%,
-  - e) im Jahr 2008 ein Betrag von 21%
+- a) im Jahr 2004 ein Betrag von 26%,
+- b) im Jahr 2005 ein Betrag von 25%,
+- c) im Jahr 2006 ein Betrag von 23%,
+- d) im Jahr 2007 ein Betrag von 22%,
+- e) im Jahr 2008 ein Betrag von 21%
 des jeweiligen Richtsatzes.
 (17) Der Versicherungsträger wird in den Jahren 2004 bis 2006 ermächtigt, in den Richtlinien nach § 44 Abs. 4 zum Ausgleich besonderer Härten durch die ab 1. Jänner 2004 geltende neue Pensionsberechnung und die Anhebung des Pensionsanfallsalters (Abs. 10) vorzusehen, dass dem (der) Versicherten auf Antrag eine Unterstützung nach pflichtgemäßem Ermessen des Versicherungsträgers und durch Beschluss der Selbstverwaltung zuerkannt wird. Die Höhe dieser Unterstützung ist im Einzelfall unter sinngemäßer Anwendung des § 164, die Dauer mit dem Zeitraum, der sich jeweils aus der Anhebung des Pensionsanfallsalters nach Abs. 10 ergibt, zu begrenzen. Abweichend von § 44 Abs. 2 können in diesen Jahren zusätzliche Mittel an den Unterstützungsfonds im Höchstausmaß von 0,5 vT der Erträge an Beiträgen für Versicherte überwiesen werden.
 (18) Bei Pensionen mit Stichtag nach dem 31. Dezember 2003 (Neupensionen) ist eine Vergleichsberechnung vorzunehmen. Zu diesem Zweck ist zum Stichtag (§ 113 Abs. 2) eine Vergleichspension unter Anwendung der am 31. Dezember 2003 in Geltung gestandenen Rechtslage zu ermitteln; dabei sind die §§ 108 Abs. 8 letzter Satz ASVG und 273 Abs. 18a viertletzter bis letzter Satz nicht anzuwenden. Die Vergleichspension ist der Neupension gegenüberzustellen. Ist die Neupension im jeweils angeführten Kalenderjahr um mehr als den in der linken Spalte genannten Prozentsatz niedriger als die Vergleichspension, so gilt der in der rechten Spalte genannte Prozentsatz der Vergleichspension als die gebührende Pension:
@@ -4867,7 +4860,7 @@ Die Höchstgrenzen von 30 und 60 Versicherungsmonaten dürfen auch bei Vorliegen
 (3) § 298 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2007 ist auf Antrag des Pensionsbeziehers/der Pensionsbezieherin auch auf Alterspensionen mit Stichtag nach dem 31. Dezember 2003 und vor dem 1. Juli 2007 anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 
 ## § 319
-<!-- {"label":"§ 319","id":"NOR40102071","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"§ 319","id":"NOR40150972","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 101/2007 (33. Novelle)**
 § 319. (1) Es treten in Kraft:
