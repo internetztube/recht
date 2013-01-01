@@ -169,7 +169,7 @@ language_status: "official"
 (3) Die Staatsanwaltschaft ist auch für die Erledigung von Rechtshilfeersuchen in- und ausländischer Justizbehörden zuständig, soweit im Einzelnen nichts anderes bestimmt wird.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40142544","since":"2012-09-01","amended_by":"BGBl. I Nr. 29/2012"} -->
+<!-- {"label":"§ 20a","id":"NOR40142545","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
 
 **Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA)**
 § 20a. (1) Der WKStA obliegt für das gesamte Bundesgebiet die Leitung des Ermittlungsverfahrens, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie die Einbringung der Anklage und deren Vertretung im Hauptverfahren und im Verfahren vor dem Oberlandesgericht wegen folgender Vergehen oder Verbrechen:
@@ -177,7 +177,7 @@ language_status: "official"
 - 2. Betrügerisches Vorenthalten von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass das Ausmaß der vorenthaltenen Beiträge oder Zuschläge 5 000 000 Euro übersteigt (§ 153d Abs. 2 und 3 StGB) und Organisierte Schwarzarbeit (§ 153e StGB);
 - 3. Grob fahrlässige Beeinträchtigung von Gläubigerinteressen gemäß § 159 Abs. 4 StGB, in den Fällen des § 159 Abs. 4 Z 1 und 2 StGB jedoch nur, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der Befriedigungsausfall 5 000 000 Euro übersteigt;
 - 4. Ketten- oder Pyramidenspiele gemäß § 168a Abs. 2 StGB;
-- 5. Geschenkannahme durch Machthaber (§ 153a StGB), wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB), Geschenkannahme durch Bedienstete oder Beauftragte (§ 168c Abs. 2 StGB) und soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass die Tat in Bezug auf einen 3 000 Euro übersteigenden Wert des Vorteils begangen wurde, Bestechlichkeit (§ 304 StGB), Vorteilsannahme (§ 305 StGB), Vorbereitung der Bestechlichkeit oder der Vorteilsannahme (§ 306 StGB), Bestechung (§ 307 StGB), Vorteilszuwendung (§ 307a StGB), Vorbereitung der Bestechung (§ 307b StGB) und Verbotene Intervention (§ 308 StGB);
+- 5. Geschenkannahme durch Machthaber (§ 153a StGB), wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB) und soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass die Tat in Bezug auf einen 3 000 Euro übersteigenden Wert des Vorteils begangen wurde, strafbare Verletzungen der Amtspflicht, Korruption und verwandte strafbare Handlungen nach den §§ 304 bis 309 StGB;
 - 6. Vergehen nach dem Aktiengesetz, BGBl. Nr. 98/1965, GmbH-Gesetz, RGBl. Nr. 58/1906, Genossenschaftsgesetz, RGBl. Nr. 70/1873, Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, Investmentfondsgesetz 2011, BGBl. I Nr. 77/2011, Kapitalmarktgesetz, BGBl. Nr. 625/1991, ORF-Gesetz, BGBl. Nr. 379/1984, PSG, BGBl. Nr. 694/1993, SE-Gesetz, BGBl. I Nr. 67/2004, SpaltG, BGBl. Nr. 304/1996, und VAG, BGBl. Nr. 569/1978, jeweils jedoch nur soweit die betroffene Gesellschaft über ein Stammkapital von zumindest 5 000 000 Euro oder über mehr als 2000 Beschäftigte verfügt, sowie Verfahren nach dem BörseG, BGBl. Nr. 555/1989;
 - 7. in die Zuständigkeit der Gerichte fallende Finanzvergehen, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der strafbestimmende Wertbetrag 5 000 000 Euro übersteigt;
 - 8. Geldwäscherei (§ 165 StGB), soweit die Vermögensbestandteile aus einer in den vorstehenden Ziffern genannten Straftat herrühren;
@@ -187,11 +187,11 @@ language_status: "official"
 (4) In den Fällen des Zusammenhangs mit in Abs. 1 erwähnten Straftaten hat die WKStA gemäß den §§ 26 und 27 vorzugehen. Hinsichtlich anderer Taten hat die WKStA das Verfahren zu trennen und der danach zuständigen Staatsanwaltschaft abzutreten, soweit ihre Zuständigkeit nicht gemäß § 20b begründet wäre; darüber hinaus kann die WKStA auf diese Weise vorgehen, wenn das Verfahren wegen der ihre Zuständigkeit begründenden Straftaten beendet wird. Im Übrigen hat die Staatsanwaltschaft, die zuerst von einer Straftat im Sinne des Abs. 1 Kenntnis erlangt, die keinen Aufschub duldenden Anordnungen zu treffen und das Verfahren an die WKStA abzutreten.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40129916","since":"2011-09-01","amended_by":"BGBl. I Nr. 67/2011"} -->
+<!-- {"label":"§ 20b","id":"NOR40140750","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
 
 § 20b. (1) Soweit zur wirksamen und zügigen Führung von Wirtschaftsstrafsachen besondere Kenntnisse des Wirtschaftslebens oder Erfahrungen mit solchen Verfahren erforderlich erscheinen, kann die WKStA eine Wirtschaftsstrafsache der zuständigen Staatsanwaltschaft abnehmen und diese an sich ziehen.
 (2) Wirtschaftsstrafsachen in diesem Sinn sind Verfahren wegen strafbarer Handlungen gegen fremdes Vermögen im Zusammenhang mit unternehmerischer Tätigkeit, die durch ihren Umfang oder die Komplexität oder die Vielzahl der Beteiligten des Verfahrens, die involvierten Wirtschaftskreise oder das besondere öffentliche Interesse an der Aufklärung der zu untersuchenden Sachverhalte gekennzeichnet sind.
-(3) Die WKStA kann nach Abs. 1 auch Verfahren wegen §§ 302 und 304 bis 308 StGB, soweit die Tat in Bezug auf einen 3 000 Euro nicht übersteigenden Wert des Vorteils begangen wurde, an sich ziehen, an denen wegen der Bedeutung der aufzuklärenden Straftat oder der Person des Tatverdächtigen ein besonderes öffentliches Interesse besteht.
+(3) Die WKStA kann nach Abs. 1 auch Verfahren wegen §§ 302 und 304 bis 309 StGB, soweit die Tat in Bezug auf einen 3 000 Euro nicht übersteigenden Wert des Vorteils begangen wurde, an sich ziehen, an denen wegen der Bedeutung der aufzuklärenden Straftat oder der Person des Tatverdächtigen ein besonderes öffentliches Interesse besteht.
 (4) Die Staatsanwaltschaften haben der WKStA unverzüglich über anhängige Verfahren nach den vorstehenden Absätzen zu berichten, die von ihr effizienter und zügiger geführt werden könnten. Bis zur Entscheidung der WKStA haben sie ungeachtet dessen die erforderlichen Anordnungen zu treffen.
 
 ## § 21
@@ -2015,7 +2015,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (5) Soweit im Einzelnen nichts anderes bestimmt wird, gelten die Bestimmungen über den Vollzug der Untersuchungshaft für alle Anhaltungen nach diesem Gesetz, die in einer Justizanstalt vollzogen werden.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR40105155","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 183","id":"NOR40145192","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
 
 **Haftort**
 § 183. (1) Beschuldigte sind in der Justizanstalt des für die Entscheidung über die Verhängung und Fortsetzung der Untersuchungshaft zuständigen Gerichts anzuhalten. Soweit dies – insbesondere im Interesse einer wirtschaftlichen Führung der Justizanstalten – notwendig ist, können weibliche Beschuldigte in der Justizanstalt eines benachbarten Gerichts angehalten werden.
@@ -2033,7 +2033,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 - 2. Ausführungen auf Ersuchen der Kriminalpolizei oder anderer Behörden (§ 98 Abs. 1 StVG) nur auf Anordnung oder mit Zustimmung der Staatsanwaltschaft und nur zum Zweck der Teilnahme an Verhandlungen, Tatrekonstruktionen und anderen kontradiktorischen Einvernahmen, an Gegenüberstellungen, Augenscheinen sowie sonstigen Befundaufnahmen zulässig sind.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40050644","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 185","id":"NOR40145193","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
 
 **Getrennte Anhaltung**
 § 185. (1) Beschuldigte sollen nicht in Gemeinschaft mit Strafgefangenen untergebracht werden. Beschuldigte, die sich das erste Mal in Haft befinden, sind jedenfalls getrennt von Strafgefangenen anzuhalten. Bei der Bewegung im Freien, bei der Arbeit, beim Gottesdienst und bei Veranstaltungen sowie bei der Krankenbetreuung kann jedoch von einer Trennung abgesehen werden, soweit eine solche nach den zur Verfügung stehenden Einrichtungen nicht möglich ist.

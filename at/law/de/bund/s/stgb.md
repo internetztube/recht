@@ -658,7 +658,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40134357","since":"2012-01-01","amended_by":"BGBl. I Nr. 130/2011"} -->
+<!-- {"label":"§ 64","id":"NOR40146773","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
 § 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
@@ -766,7 +766,7 @@ in allen übrigen Fällen.
 § 73. Sofern das Gesetz nicht ausdrücklich auf die Verurteilung durch ein inländisches Gericht abstellt, stehen ausländische Verurteilungen inländischen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40110120","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 74","id":"NOR40140763","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
 
 **Andere Begriffsbestimmungen**
 § 74. (1) Im Sinn dieses Bundesgesetzes ist
@@ -775,10 +775,10 @@ in allen übrigen Fällen.
 - 3. minderjährig: wer das achtzehnte Lebensjahr noch nicht vollendet hat;
 - 4. Beamter: jeder, der bestellt ist, im Namen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder einer anderen Person des öffentlichen Rechtes, ausgenommen einer Kirche oder Religionsgesellschaft, als deren Organ allein oder gemeinsam mit einem anderen Rechtshandlungen vorzunehmen, oder sonst mit Aufgaben der Bundes-, Landes- oder Gemeindeverwaltung betraut ist; als Beamter gilt auch, wer nach einem anderen Bundesgesetz oder auf Grund einer zwischenstaatlichen Vereinbarung bei einem Einsatz im Inland einem österreichischen Beamten gleichgestellt ist;
 - 4a. Amtsträger: jeder, der
-  - a. Mitglied eines inländischen verfassungsmäßigen Vertretungskörpers ist, soweit er in einer Wahl oder Abstimmung seine Stimme abgibt oder sonst in Ausübung der in den Vorschriften über dessen Geschäftsordnung festgelegten Pflichten eine Handlung vornimmt oder unterlässt,
-  - b. für den Bund, ein Bundesland, einen Gemeindeverband, eine Gemeinde, für einen Sozialversicherungsträger oder deren Hauptverband, für einen anderen Staat oder für eine internationale Organisation Aufgaben der Gesetzgebung, Verwaltung oder Justiz als deren Organ oder Dienstnehmer wahrnimmt, mit Ausnahme der in lit. a genannten Amtsträger in Erfüllung ihrer Aufgaben,
+  - a. (Anm.: aufgehoben durch BGBl. I Nr. 61/2012)
+  - b. für den Bund, ein Land, einen Gemeindeverband, eine Gemeinde, für eine andere Person des öffentlichen Rechts, ausgenommen eine Kirche oder Religionsgesellschaft, für einen anderen Staat oder für eine internationale Organisation Aufgaben der Gesetzgebung, Verwaltung oder Justiz als deren Organ oder Dienstnehmer wahrnimmt,
   - c. sonst im Namen der in lit. b genannten Körperschaften befugt ist, in Vollziehung der Gesetze Amtsgeschäfte vorzunehmen, oder
-  - d. als Organ eines Rechtsträgers oder aufgrund eines Dienstverhältnisses zu einem Rechtsträger tätig ist, der der Kontrolle durch den Rechnungshof, dem Rechnungshof gleichartige Einrichtungen der Länder oder einer vergleichbaren internationalen oder ausländischen Kontrolleinrichtung unterliegt und weit überwiegend Leistungen für die Verwaltung der in lit. b genannten Körperschaften erbringt.
+  - d) als Organ oder Bediensteter eines Unternehmens tätig ist, an dem eine oder mehrere inländische oder ausländische Gebietskörperschaften unmittelbar oder mittelbar mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt sind, das eine solche Gebietskörperschaft allein oder gemeinsam mit anderen solchen Gebietskörperschaften betreibt oder durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen tatsächlich beherrscht, jedenfalls aber jedes Unternehmens, dessen Gebarung der Überprüfung durch den Rechnungshof, dem Rechnungshof gleichartige Einrichtungen der Länder oder einer vergleichbaren internationalen oder ausländischen Kontrolleinrichtung unterliegt.
 - 4b. Gemeinschaftsbeamter: jeder, der Beamter oder Vertragsbediensteter im Sinne des Statuts der Beamten der Europäischen Gemeinschaften oder der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Gemeinschaften ist oder der den Europäischen Gemeinschaften von den Mitgliedstaaten oder von öffentlichen oder privaten Einrichtungen zur Verfügung gestellt wird und dort mit Aufgaben betraut ist, die den Aufgaben der Beamten oder sonstigen Bediensteten der Europäischen Gemeinschaften entsprechen; Gemeinschaftsbeamte sind auch die Mitglieder von Einrichtungen, die nach den Verträgen zur Gründung der Europäischen Gemeinschaften errichtet wurden, und die Bediensteten dieser Einrichtungen, die Mitglieder der Kommission, des Europäischen Parlaments, des Gerichtshofs und des Rechnungshofs der Europäischen Gemeinschaften sowie die Organwalter und Bediensteten des Europäischen Polizeiamtes (Europol);
 - 4c. Schiedsrichter: jeder Entscheidungsträger eines Schiedsgerichtes im Sinne der §§ 577 ff ZPO mit Sitz im Inland oder noch nicht bestimmtem Sitz (österreichischer Schiedsrichter) oder mit Sitz im Ausland;
 - 5. gefährliche Drohung: eine Drohung mit einer Verletzung an Körper, Freiheit, Ehre oder Vermögen, die geeignet ist, dem Bedrohten mit Rücksicht auf die Verhältnisse und seine persönliche Beschaffenheit oder die Wichtigkeit des angedrohten Übels begründete Besorgnisse einzuflößen, ohne Unterschied, ob das angedrohte Übel gegen den Bedrohten selbst, gegen dessen Angehörige oder gegen andere unter seinen Schutz gestellte oder ihm persönlich nahestehende Personen gerichtet ist;
@@ -1722,26 +1722,6 @@ ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tage
 **Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren**
 § 168b. (1) Wer bei einem Vergabeverfahren einen Teilnahmeantrag stellt, ein Angebot legt oder Verhandlungen führt, die auf einer rechtswidrigen Absprache beruhen, die darauf abzielt, den Auftraggeber zur Annahme eines bestimmten Angebots zu veranlassen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig verhindert, dass der Auftraggeber das Angebot annimmt oder dieser seine Leistung erbringt. Wird ohne Zutun des Täters das Angebot nicht angenommen oder die Leistung des Auftraggebers nicht erbracht, so wird er straflos, wenn er sich freiwillig und ernsthaft bemüht, die Annahme des Angebots oder das Erbringen der Leistung zu verhindern.
-
-## § 168c
-<!-- {"label":"§ 168c","id":"NOR40110126","since":"2009-09-01"} -->
-
-**Geschenkannahme durch Bedienstete oder Beauftragte**
-§ 168c. (1) Ein Bediensteter oder Beauftragter eines Unternehmens, der im geschäftlichen Verkehr für die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Übersteigt der Wert des Vorteils 3.000 Euro, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 98/2009)
-
-## § 168d
-<!-- {"label":"§ 168d","id":"NOR40093656","since":"2008-01-01"} -->
-
-**Bestechung von Bediensteten oder Beauftragten**
-§ 168d. Wer einem Bediensteten oder Beauftragten eines Unternehmens im geschäftlichen Verkehr für die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung für ihn oder einen Dritten einen nicht bloß geringfügigen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-
-## § 168e
-<!-- {"label":"§ 168e","id":"NOR40093657","since":"2008-01-01"} -->
-
-**Berechtigung zur Anklage**
-§ 168e. Die strafbaren Handlungen nach § 168c Abs. 1 sowie nach § 168d sind nur auf Verlangen des Verletzten oder eines der nach § 14 Abs. 1 erster Satz des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 - UWG, BGBl. Nr. 448, zur Geltendmachung des Unterlassungsanspruchs Berechtigten zu verfolgen.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR12029715","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -3082,10 +3062,10 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 (3) Wer auf eine im Abs. 1 bezeichnete Weise eine Mitteilung über den Inhalt von Ergebnissen aus einer Auskunft über Vorratsdaten oder Daten einer Nachrichtenübermittlung oder einer Überwachung von Nachrichten oder aus einer optischen oder akustischen Überwachung von Personen unter Verwendung technischer Mittel (§ 134 Z 5 StPO) veröffentlicht, ist, wenn diese Ergebnisse nicht zuvor zum Akt genommen wurden (§ 145 Abs. 2 StPO), mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 302
-<!-- {"label":"§ 302","id":"NOR40059239","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 302","id":"NOR40140764","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
 
 **Zweiundzwanzigster Abschnitt**
-**Strafbare Verletzungen der Amtspflicht und verwandte strafbare Handlungen**
+**Strafbare Verletzungen der Amtspflicht, Korruption und verwandte strafbare Handlungen**
 **Mißbrauch der Amtsgewalt**
 § 302. (1) Ein Beamter, der mit dem Vorsatz, dadurch einen anderen an seinen Rechten zu schädigen, seine Befugnis, im Namen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder einer anderen Person des öffentlichen Rechtes als deren Organ in Vollziehung der Gesetze Amtsgeschäfte vorzunehmen, wissentlich mißbraucht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Wer die Tat bei der Führung eines Amtsgeschäfts mit einer fremden Macht oder einer über- oder zwischenstaatlichen Einrichtung begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Ebenso ist zu bestrafen, wer durch die Tat einen 50 000 Euro übersteigenden Schaden herbeiführt.
@@ -3104,20 +3084,24 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 (2) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 305
-<!-- {"label":"§ 305","id":"NOR40110131","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 305","id":"NOR40140765","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
 
 **Vorteilsannahme**
-§ 305. (1) Ein Amtsträger nach § 74 Abs. 1 Z 4a lit. b bis d oder Schiedsrichter, der für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts entgegen einem dienst- oder organisationsrechtlichen Verbot einen Vorteil für sich oder einen Dritten annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Ebenso ist ein solcher Amtsträger oder Schiedsrichter zu bestrafen, der für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts für sich oder einen Dritten einen Vorteil fordert, es sei denn, dies wäre nach einer dienst- oder organisationsrechtlichen Vorschrift oder einer dienstrechtlichen Genehmigung ausdrücklich erlaubt.
+§ 305. (1) Ein Amtsträger oder Schiedsrichter, der für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts für sich oder einen Dritten einen Vorteil fordert oder einen ungebührlichen Vorteil (Abs. 4) annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 61/2012)
 (3) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(4) Keine ungebührlichen Vorteile sind
+- 1. Vorteile, deren Annahme gesetzlich erlaubt ist, oder die im Rahmen von Veranstaltungen gewährt werden, an deren Teilnahme ein amtlich oder sachlich gerechtfertigtes Interesse besteht,
+- 2. Vorteile für gemeinnützige Zwecke (§ 35 BAO), auf deren Verwendung der Amtsträger oder Schiedsrichter keinen bestimmenden Einfluss ausübt, sowie
+- 3. in Ermangelung von Erlaubnisnormen im Sinne der Z 1 orts- oder landesübliche Aufmerksamkeiten geringen Werts, es sei denn, dass die Tat gewerbsmäßig begangen wird.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR40110128","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 306","id":"NOR40140766","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
 
-**Vorbereitung der Bestechlichkeit oder der Vorteilsannahme**
-§ 306. (1) Ein österreichischer Amtsträger oder Schiedsrichter, ein Amtsträger oder Schiedsrichter eines anderen Mitgliedstaates der Europäischen Union oder ein Gemeinschaftsbeamter, der mit dem Vorsatz, die pflichtwidrige Vornahme oder Unterlassung eines künftigen Amtsgeschäfts anzubahnen, einen Vorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Ebenso ist ein Amtsträger nach § 74 Abs. 1 Z 4a lit. b bis d oder Schiedsrichter zu bestrafen, der mit dem Vorsatz, die pflichtgemäße Vornahme oder Unterlassung eines künftigen Amtsgeschäfts anzubahnen, einen Vorteil für sich oder einen Dritten fordert, es sei denn, dies wäre nach einer dienst- oder organisationsrechtlichen Vorschrift oder einer dienstrechtlichen Genehmigung ausdrücklich erlaubt.
-(3) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+**Vorteilsannahme zur Beeinflussung**
+§ 306. (1) Ein Amtsträger oder Schiedsrichter, der außer in den Fällen der §§ 304 und 305 mit dem Vorsatz, sich dadurch in seiner Tätigkeit als Amtsträger beeinflussen zu lassen, für sich oder einen Dritten einen Vorteil fordert oder einen ungebührlichen Vorteil (§ 305 Abs. 4) annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer die Tat in Bezug auf einen 3 000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren, wer die Tat in Bezug auf einen 50 000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(3) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen lässt, ist nach Abs. 1 nicht zu bestrafen, es sei denn, dass die Tat gewerbsmäßig begangen wird.
 
 ## § 307
 <!-- {"label":"§ 307","id":"NOR40110129","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
@@ -3127,31 +3111,36 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 (2) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 307a
-<!-- {"label":"§ 307a","id":"NOR40110132","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 307a","id":"NOR40140767","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
 
 **Vorteilszuwendung**
-§ 307a. (1) Wer einem Amtsträger nach § 74 Abs. 1 Z 4a lit. b bis d oder Schiedsrichter für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts entgegen einem den Vorteilsempfänger treffenden dienst- oder organisationsrechtlichen Verbot einen Vorteil für ihn oder einen Dritten anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+§ 307a. (1) Wer einem Amtsträger oder Schiedsrichter für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts einen ungebührlichen Vorteil (§ 305 Abs. 4) für ihn oder einen Dritten anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 307b
-<!-- {"label":"§ 307b","id":"NOR40110133","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 307b","id":"NOR40140768","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
 
-**Vorbereitung der Bestechung**
-§ 307b. (1) Wer einem österreichischen Amtsträger oder Schiedsrichter, einem Amtsträger oder Schiedsrichter eines anderen Mitgliedstaates der Europäischen Union oder einem Gemeinschaftsbeamten zur Anbahnung der pflichtwidrigen Vornahme oder Unterlassung eines künftigen Amtsgeschäfts für ihn oder einen Dritten einen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-
-## § 307c
-<!-- {"label":"§ 307c","id":"NOR40110134","since":"2009-09-01"} -->
-
-**Tätige Reue**
-§ 307c. (1) Wegen der in den §§ 304 bis 307b mit Strafe bedrohten Handlungen ist nicht zu bestrafen, wer freiwillig und bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, die Ausführung aufgibt, oder diese, falls mehrere an dem Vorhaben beteiligt sind, verhindert oder den Erfolg abwendet und jedenfalls einen angenommenen Vorteil oder einen Geldbetrag, der dem Wert dieses Vorteils entspricht, im Zug der Selbstanzeige bei der Behörde erlegt.
-(2) Unter den in Abs. 1 genannten Voraussetzungen ist der Täter auch dann nicht zu bestrafen, wenn die Ausführung oder der Erfolg ohne sein Zutun unterbleibt, er sich jedoch in Unkenntnis dessen freiwillig und ernstlich bemüht, die Ausführung zu verhindern oder den Erfolg abzuwenden.
+**Vorteilszuwendung zur Beeinflussung**
+§ 307b. (1) Wer außer in den Fällen der §§ 307 und 307a einem Amtsträger oder Schiedsrichter einen ungebührlichen Vorteil (§ 305 Abs. 4) für ihn oder einen Dritten mit dem Vorsatz anbietet, verspricht oder gewährt, ihn dadurch in seiner Tätigkeit als Amtsträger zu beeinflussen, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer die Tat in Bezug auf einen 3 000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50 000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR40110130","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 308","id":"NOR40140769","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
 
 **Verbotene Intervention**
-§ 308. Wer wissentlich unmittelbar oder mittelbar darauf Einfluss nimmt, dass ein Amtsträger oder ein Schiedsrichter eine in seinen Aufgabenbereich fallende Dienstverrichtung pflichtwidrig vornehme oder unterlasse und für diese Einflussnahme für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen. Wer die Tat in Bezug auf einen 3.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Wer die Tat in Bezug auf einen 50.000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+§ 308. (1) Wer für sich oder einen Dritten dafür einen Vorteil fordert, annimmt oder sich versprechen lässt, dass er einen ungebührlichen Einfluss auf die Entscheidungsfindung eines Amtsträgers oder eines Schiedsrichters nehme, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer einem anderen dafür einen Vorteil anbietet, verspricht oder gewährt, dass dieser einen ungebührlichen Einfluss auf die Entscheidungsfindung eines Amtsträgers oder eines Schiedsrichters nehme.
+(3) Wer die Tat in Bezug auf einen 3 000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Wer die Tat in Bezug auf einen 50 000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(4) Eine Einflussnahme auf die Entscheidungsfindung eines Amtsträgers oder Schiedsrichters ist dann ungebührlich, wenn sie auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäfts abzielt oder mit dem Anbieten, Versprechen oder Gewähren eines ungebührlichen Vorteils (§ 305 Abs. 4) für den Amtsträger oder für ihn an einen Dritten verbunden ist.
+(5) Der Täter ist nicht nach den vorstehenden Absätzen zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
+
+## § 309
+<!-- {"label":"§ 309","id":"NOR40140770","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
+
+**Geschenkannahme und Bestechung von Bediensteten oder Beauftragten**
+§ 309. (1) Ein Bediensteter oder Beauftragter eines Unternehmens, der im geschäftlichen Verkehr für die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer einem Bediensteten oder Beauftragten eines Unternehmens im geschäftlichen Verkehr für die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung für ihn oder einen Dritten einen Vorteil anbietet, verspricht oder gewährt.
+(3) Wer die Tat in Bezug auf einen 3 000 Euro übersteigenden Vorteil begeht, ist mit Freiheitsstrafe bis zu drei Jahren, übersteigt der Vorteil jedoch 50 000 Euro mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 310
 <!-- {"label":"§ 310","id":"NOR12040607","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
