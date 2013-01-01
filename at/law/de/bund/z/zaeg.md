@@ -189,7 +189,7 @@ sind Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgen
 - 16. Einstellung, Unterbrechung, Entziehung, Untersagung, Einschränkung und Wiederaufnahme der Berufsausübung;
 - 17. Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen;
 - 18. Beginn und Ende einer zahnärztlichen Nebentätigkeit;
-- 19. Anerkennung einer Ordinationsstätte als zahnärztliche Lehrpraxis oder einer Gruppenpraxis als zahnärztliche Lehrgruppenpraxis.
+(Anm.: Z 19 aufgehoben durch BGBl. I Nr. 57/2008)
 (3) Die unter Abs. 2 Z 1 bis 2a sowie 8 bis 19 angeführten Daten sind öffentlich. Jeder ist berechtigt, in den öffentlichen Teil der Zahnärzteliste Einsicht zu nehmen sowie gegen Kostenersatz Kopien zu erhalten.
 (4) Angehörige des zahnärztlichen Berufs können darüber hinaus
 - 1. zahnmedizinische Tätigkeitsbereiche,

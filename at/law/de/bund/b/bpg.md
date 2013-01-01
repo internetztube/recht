@@ -421,4 +421,4 @@ vorsehen, bleiben unberührt.
 (2) Mit der Vollziehung sind betraut:
 - 1. hinsichtlich Artikel I § 4, § 11 Abs. 1 Satz 1 und 2 sowie Abs. 2 und § 12 Abs. 2 der Bundesminister für Justiz;
 - 2. hinsichtlich Artikel I § 11 Abs. 3 der Bundesminister für Finanzen;
-- 3. hinsichtlich aller übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Arbeit und Soziales.
+- 3. hinsichtlich aller übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
