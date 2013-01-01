@@ -26,9 +26,9 @@ language_status: "official"
 (2) Auf sonstige Ausstellungen finden die Verbote des § 1 dann keine Anwendung, wenn sich die Ausstellung und deren Zweckbestimmung eindeutig gegen das Ideengut der betreffenden verbotenen Organisation richten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40138698","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40144636","since":"2013-01-01","amended_by":"BGBl. I Nr. 113/2012"} -->
 
-§ 3. (1) Wer einem Verbot des § 1 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 10.000 S oder mit Arrest bis zu einem Monat zu bestrafen. Überwiegen erschwerende Umstände, so können Geld- und Arreststrafen auch nebeneinander verhängt werden.
+§ 3. (1) Wer einem Verbot des § 1 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 4 000 Euro oder mit Arrest bis zu einem Monat zu bestrafen. Überwiegen erschwerende Umstände, so können Geld- und Arreststrafen auch nebeneinander verhängt werden.
 (2) Abzeichen, die den Gegenstand einer strafbaren Handlung im Sinne des § 1 bilden, sind, soweit dies nach der Beschaffenheit der Abzeichen möglich ist, für verfallen zu erklären.
 (3) Der Versuch ist strafbar.
 
