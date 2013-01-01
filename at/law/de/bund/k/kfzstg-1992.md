@@ -26,7 +26,7 @@ language_status: "official"
 (2) Anhänger mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen gelten als Kraftfahrzeuge im Sinne dieses Gesetzes. Für Anhänger, deren Anzahl die der ziehenden steuerpflichtigen Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen desselben Steuerschuldners übersteigt und die, bezogen auf die gesamte Anzahl der Anhänger des Steuerschuldners, die niedrigere Bemessungsgrundlage aufweisen, ist die Steuer nicht zu erheben. Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen werden, sind aus dieser Berechnung auszuscheiden; für sie ist die Steuer für den Kalendermonat, in dem die Verwendung erfolgt, zu erheben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40072282","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40143939","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Steuerbefreiungen**
 § 2. (1) Von der Steuer sind befreit:
@@ -39,7 +39,7 @@ language_status: "official"
 - 7. Zugmaschinen und Motorkarren, die ausschließlich oder vorwiegend in land- und forstwirtschaftlichen Betrieben verwendet werden und ausschließlich von jenen gezogene Anhänger;
 - 8. kraftfahrrechtlich als selbstfahrende Arbeitsmaschine und als Anhänger-Arbeitsmaschine genehmigte Fahrzeuge;
 - 9. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
-- 10. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der zuständigen Behörde hinterlegt werden,
+- 10. Kraftfahrzeuge, für die die Bescheinigung der Zulassung und die Kennzeichentafeln bei der zuständigen Behörde hinterlegt werden,
   - - bei Fahrzeugen, deren höchstes zulässiges Gesamtgewicht mehr als 3,5 Tonnen beträgt, für einen Zeitraum von mindestens zehn Tagen,
   - - bei anderen Fahrzeugen für einen Zeitraum von mindestens 45 Tagen;
 der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werden nicht in die Frist einbezogen.
@@ -54,7 +54,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
   - d) die Steuerbefreiung steht - von zeitlichen Überschneidungen bis zu einer Dauer von einem Monat abgesehen - nur für ein Kraftfahrzeug zu. Unter einem Wechselkennzeichen zum Verkehr zugelassene Kraftfahrzeuge werden von der Steuerbefreiung miterfaßt;
 - 13. Anhänger, die für die Beförderung von Schienenfahrzeugen auf der Straße eingerichtet sind und ausschließlich dafür verwendet werden;
 - 14. in einem inländischen Zulassungsverfahren zugelassene Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen in dem Kalendermonat, in welchem diese ausschließlich im Vor- und Nachlaufverkehr zum kombinierten Verkehr Straße/Schiene für die Zustellung und Abholung von Containern von mindestens 20 Fuß Länge, von auswechselbaren Aufbauten oder von bahnbeförderten Anhängern verwendet werden. Ein Vor- oder Nachlaufverkehr liegt nur dann vor, wenn von der Be- oder Entladestelle der nächstgelegene technisch geeignete inländische Ver- oder Entladebahnhof benützt wird.
-(2) Wird für zwei oder drei Kraftfahrzeuge nur ein Zulassungsschein ausgefertigt (Wechselkennzeichen), so ist die Steuer nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt. In die Berechnung sind auch Kraftfahrzeuge, die der motorbezogenen Versicherungssteuer (§ 6 Abs. 3 VersStG 1953) unterliegen, einzubeziehen. Kraftfahrzeuge, die gemäß Abs. 1 von der Steuer befreit sind, sind nicht zu berücksichtigen. Wird für eines der unter Wechselkennzeichen zugelassenen Kraftfahrzeuge motorbezogene Versicherungssteuer entrichtet, so ist diese, soweit sie auf den Steuerberechnungszeitraum (§ 6 Abs. 3) entfällt, auf die Kraftfahrzeugsteuer anzurechnen.
+(2) Wird für zwei oder drei Kraftfahrzeuge nur eine Zulassungsbescheinigung ausgefertigt (Wechselkennzeichen), so ist die Steuer nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt. In die Berechnung sind auch Kraftfahrzeuge, die der motorbezogenen Versicherungssteuer (§ 6 Abs. 3 VersStG 1953) unterliegen, einzubeziehen. Kraftfahrzeuge, die gemäß Abs. 1 von der Steuer befreit sind, sind nicht zu berücksichtigen. Wird für eines der unter Wechselkennzeichen zugelassenen Kraftfahrzeuge motorbezogene Versicherungssteuer entrichtet, so ist diese, soweit sie auf den Steuerberechnungszeitraum (§ 6 Abs. 3) entfällt, auf die Kraftfahrzeugsteuer anzurechnen.
 (3) 1. Wird ein in einem inländischen Zulassungsverfahren zugelassenes Kraftfahrzeug mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen leer oder beladen im Huckepackverkehr im Inland mit der Eisenbahn befördert, so ermäßigt sich die Steuer für dieses Fahrzeug auf Antrag für jede Bahnbeförderung um 15% der monatlich für dieses Fahrzeug zu entrichtenden Steuer, höchstens jedoch um den Betrag, der für das Fahrzeug im Kalenderjahr an Steuer zu entrichten ist. Kann für das mit der Bahn beförderte Kraftfahrzeug die Ermäßigung nicht in Anspruch genommen werden, weil dieses Fahrzeug gemäß Abs. 1 Z 14 steuerbefreit ist, ermäßigt sich die Steuer auf Antrag für jede Bahnbeförderung dieses Fahrzeuges um 15% der monatlich für ein anderes Kraftfahrzeug desselben Steuerschuldners zu entrichtenden Steuer, soweit dessen höchstes zulässiges Gesamtgewicht jenes des mit der Bahn beförderten Fahrzeuges nicht übersteigt, höchstens jedoch um den Betrag, der für das mit der Bahn beförderte Fahrzeug im Kalenderjahr an Steuer zu entrichten ist.
 2. Der Nachweis, daß die Voraussetzungen für die Ermäßigung der Steuer erfüllt sind, ist für jedes Fahrzeug durch fortlaufend geführte Aufzeichnungen über die Bahnbeförderung und die vom Eisenbahnunternehmen darüber ausgestellte Rechnung zu erbringen.
 
@@ -78,7 +78,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40143940","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40143943","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Steuersatz**
 § 5. (1) Die Steuer beträgt je Monat bei
@@ -147,11 +147,11 @@ Die für einen Anhänger errechnete Monatssteuer ist bis zum 31. Dezember 2000 j
 (5) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug hat der Steuerschuldner den Beginn der inländischen Steuerpflicht beim Grenzübertritt dem Zollamt, wenn ein Zollamt nicht vorhanden ist, innerhalb von 24 Stunden nach Grenzübertritt einem anderen Zollamt bekanntzugeben. Das Zollamt hat die Steuer nach den für den Zoll geltenden Rechtsvorschriften zu erheben. Der Steuerschuldner hat den Bescheid über die Festsetzung der Steuer im Inland mitzuführen und den Organen der Zollbehörde oder der Abgabenbehörde sowie dem Austrittszollamt auf Verlangen zur Überprüfung auszuhändigen. Das Austrittszollamt hat, soweit erforderlich, eine Neufestsetzung unter Anrechnung der vom Eintrittszollamt festgesetzten Steuer vorzunehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40115682","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40143941","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Zuständigkeit zur Erhebung**
 § 7. (1) Für in einem inländischen Zulassungsverfahren zugelassene Kraftfahrzeuge ist für die Erhebung der Steuer nach diesem Bundesgesetz das Wohnsitz- oder Betriebsfinanzamt des Steuerschuldners örtlich zuständig.
-(2) Bei widerrechtlicher Verwendung eines Kraftfahrzeuges (§ 1 Z 3) ist das Finanzamt örtlich zuständig, das als erstes Kenntnis davon erlangt.
+(2) Bei widerrechtlicher Verwendung eines Kraftfahrzeuges (§ 1 Abs. 1 Z 3) ist das Finanzamt örtlich zuständig, das als erstes Kenntnis davon erlangt; befindet sich dessen Sitz in Wien, so ist abweichend davon das Finanzamt Wien 8/16/17 zuständig.
 (3) Im grenzüberschreitenden Verkehr mit nicht im Inland zugelassenen Kraftfahrzeugen ist das Zollamt zuständig, das als erstes befaßt wird oder als erstes einschreitet.
 
 ## § 8
