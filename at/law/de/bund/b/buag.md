@@ -28,7 +28,7 @@ language_status: "official"
 (4) Die Bestimmungen dieses Bundesgesetzes gelten auch für Arbeitnehmer, die von einem Arbeitgeber, dessen Betriebssitz sich im Bundesgebiet befindet, ins Ausland entsendet werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40130009","since":"2011-08-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40144369","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 § 2. (1) Für den Sachbereich der Urlaubsregelung sind Betriebe (Unternehmungen) im Sinne des § 1:
 - a) Baumeisterbetriebe, Maurermeisterbetriebe, Bauunternehmungen, Baueisenbieger- und -verlegerbetriebe, Demolierungsbetriebe, Betriebe der Inhaber von Konzessionen des Maurergewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Erdbewegungsbetriebe (Deichgräberbetriebe), Erdbaubetriebe, Betonbohr- und -schneidebetriebe, Gewässerregulierungsbetriebe, Wildbach- und Lawinenverbauungsbetriebe, Betriebe für Meliorationsarbeiten, Straßenbaubetriebe, Güterwegebaubetriebe, Kaminausschleiferbetriebe, Betriebe für die Beschichtung von Fassaden zum Zwecke der Wärmeisolierung;
@@ -80,7 +80,7 @@ Parkettlegerbetriebe;
 § 3b. Die dem Arbeitnehmer nach diesem Bundesgesetz zustehenden Ansprüche können durch Arbeitsvertrag, Arbeits(Dienst)ordnung, Betriebsvereinbarung und – soweit dieses Bundesgesetz nichts anderes bestimmt – durch Kollektivvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40119891","since":"2011-01-01","amended_by":"BGBl. I Nr. 59/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40144370","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **ABSCHNITT II**
 **URLAUBSBESTIMMUNGEN**
@@ -106,7 +106,7 @@ Parkettlegerbetriebe;
 (3) Der Anspruchsverlust nach Abs. 1 und 2 tritt nicht ein, wenn der Arbeitnehmer nachweist, dass er aus von ihm nicht zu vertretenden berücksichtigungswürdigen Gründen an der rechtzeitigen Geltendmachung von Beschäftigungszeiten gegenüber der Urlaubs- und Abfertigungskasse gehindert war. Ein berücksichtigungswürdiger Grund liegt dann nicht vor, wenn der Anspruchsverlust nach Abs. 1 und 2 dadurch verursacht wird, dass es der Arbeitnehmer unterlässt, sich über bestehende Ansprüche und deren Geltendmachung zu informieren.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40108435","since":"2009-08-01","amended_by":"BGBl. I Nr. 70/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40144371","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Beschäftigungszeiten**
 § 5. Als Beschäftigungszeiten gemäß § 4 Abs. 1 gelten:
@@ -154,7 +154,7 @@ Parkettlegerbetriebe;
 (3) Der Arbeitnehmer hat dem Arbeitgeber nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Arbeitnehmer zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig erfolgt, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Bei Wiederantritt des Dienstes hat der Arbeitnehmer ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn, Dauer und Ursache der Arbeitsunfähigkeit vorzulegen. Erkrankt der Arbeitnehmer während eines Urlaubes im Ausland, so muß dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beigefügt sein, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung stationär oder ambulant in einer Krankenanstalt erfolgte und hierüber eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Arbeitnehmer diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40130011","since":"2011-08-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40144372","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Urlaubsentgelt**
 § 8. (1) Dem Arbeitnehmer gebührt bei Antritt des Urlaubs ein Urlaubsentgelt (Urlaubsgeld zuzüglich Urlaubszuschuss), das den in der Anwartschaftsperiode erworbenen Anwartschaften (§§ 4 Abs. 2 in Verbindung mit 4a Abs. 2) und der Dauer des Urlaubs (§§ 4 Abs. 1 in Verbindung mit 4a Abs. 1) entspricht. Dies gilt sinngemäß bei Antritt eines Urlaubs nach § 4 Abs. 1a. Fällt in die Anwartschaftsperiode eine kollektivvertragliche Lohnerhöhung, so sind für die Berechnung aller Anwartschaften dieser Anwartschaftsperiode jene Zuschlagswerte heranzuziehen, die sich auf Grund der Lohnerhöhung ergeben. Der Anspruch auf das Urlaubsentgelt richtet sich gegen die Urlaubs- und Abfertigungskasse.
@@ -375,10 +375,13 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 § 18. Die näheren Bestimmungen über die Einrichtung und Geschäftsführung der Urlaubs- und Abfertigungskasse und der Verwaltungsorgane werden durch eine Geschäftsordnung geregelt, die vom Ausschuss mit Zwei-Drittel-Mehrheit der abgegebenen Stimmen zu beschließen und vom Bundesminister für Wirtschaft und Arbeit zu genehmigen ist.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40068666","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+<!-- {"label":"§ 18a","id":"NOR40142972","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Ermächtigung**
-§ 18a. Die Urlaubs- und Abfertigungskasse ist ermächtigt, Gesellschaften mit beschränkter Haftung für die Erbringung von Dienstleistungen, die in Zusammenhang mit der Erfüllung ihrer gesetzlichen Aufgaben stehen und diese im Interesse der in den Geltungsbereich dieses Bundesgesetzes fallenden Arbeitnehmer und Arbeitgeber bzw. der jeweiligen Interessenvertretungen verbessern, unterstützen oder ergänzen, zu errichten.
+§ 18a. (1) Die Urlaubs- und Abfertigungskasse ist ermächtigt, Gesellschaften mit beschränkter Haftung für die Erbringung von Dienstleistungen, die in Zusammenhang mit der Erfüllung ihrer gesetzlichen Aufgaben stehen und diese im Interesse der in den Geltungsbereich dieses Bundesgesetzes fallenden Arbeitnehmer und Arbeitgeber bzw. der jeweiligen Interessenvertretungen verbessern, unterstützen oder ergänzen, zu errichten.
+(2) Die Urlaubs- und Abfertigungskasse ist ermächtigt, gegen Ersatz der daraus entstehenden Kosten als Dienstleister im Auftrag des Sozial- und Weiterbildungsfonds nach Abschnitt V des Arbeitskräfteüberlassungsgesetzes – AÜG, BGBl. Nr. 196/1988
+- 1. Beiträge für vom Ausland überlassene Arbeitskräfte einzuheben und
+- 2. die Leistungen des Fonds nach § 22c AÜG nach Maßgabe der Bestimmungen des Dienstleistungsvertrages abzuwickeln.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40130014","since":"2011-08-01","amended_by":"BGBl. I Nr. 51/2011"} -->
@@ -405,7 +408,7 @@ zu fördern.
 (2) Der Beschluß nach Abs. 1 hat auf Grund von Vorschlägen der Gruppen der Arbeitnehmer und Arbeitgeber im Ausschuß zu erfolgen, wobei das Vorschlagsrecht jeder Gruppe für die Hälfte des Gebarungsüberschusses zusteht. Die Gruppen können die Verwendungsmöglichkeiten des Abs. 1 im Rahmen des ihnen zustehenden Anteiles am Gebarungsüberschuß auch wahlweise oder gemeinsam in Anspruch nehmen. Über die Vorschläge der Gruppen ist ein gemeinsamer Beschluß zu fassen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40119897","since":"2011-01-01","amended_by":"BGBl. I Nr. 59/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40144373","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Deckung des Aufwandes; Zuschläge zum Lohn**
 § 21. (1) Der Aufwand der Urlaubs- und Abfertigungskasse an Urlaubsentgelten einschließlich der Leistungen gemäß § 21a Abs. 7, an Abfindungen gemäß § 10, an Nebenleistungen gemäß § 26, ferner der Aufwand der Urlaubs- und Abfertigungskasse an Abfertigungsbeiträgen an die Betriebliche Vorsorgekasse gemäß § 33b und an Abfertigungen gemäß Abschnitt III sowie der Aufwand an Verwaltungskosten wird durch die Entrichtung von Zuschlägen zum Lohn bestritten. Die Höhe dieser Zuschläge ist auf Antrag der zuständigen kollektivvertragsfähigen Körperschaften der Arbeitnehmer und Arbeitgeber durch Verordnung des Bundesministers für Arbeit und Soziales festzusetzen.
@@ -420,7 +423,7 @@ zu fördern.
 (4) Die Urlaubs- und Abfertigungskasse hat der Betrieblichen Vorsorgekasse nach § 33b von den eingehobenen Zuschlägen nach Abs. 3 binnen zwei Wochen nach deren Fälligkeit die Abfertigungsbeiträge zu überweisen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40130016","since":"2012-01-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 21a","id":"NOR40144374","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Zuschlagsentrichtung**
 § 21a. (1) Der Arbeitgeber hat für jeden Arbeitnehmer die gemäß § 21 festgesetzten Zuschläge nach Maßgabe der Abs. 2 bis 8 zu entrichten.
@@ -471,7 +474,7 @@ zu fördern.
 (3) Bei der Überlassung von Arbeitskräften im Sinne des § 3 AÜG zur Verrichtung von Bauleistungen im Sinne des § 19 UStG 1994 hat der Beschäftiger der Urlaubs- und Abfertigungskasse auf Verlangen Auskünfte über die Identität der überlassenen Arbeitnehmer, der von diesen im Rahmen der Überlassung ausgeübten Tätigkeit und über den Überlasserbetrieb zu erteilen. Die erteilten Auskünfte haben jedenfalls die vollständige Angabe von Vor- und Zunamen, der Sozialversicherungsnummer und des Sozialversicherungsträgers des überlassenen Arbeitnehmers zu umfassen und die im Beschäftigerbetrieb ausgeübte Tätigkeit zu beschreiben. Auf Verlangen der Urlaubs- und Abfertigungskasse sind die erteilten Auskünfte durch Unterlagen, wie beispielsweise Überlassungsverträge und (Teil)Rechnungen zu belegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40068669","since":"2006-05-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+<!-- {"label":"§ 24","id":"NOR40144375","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Arbeitnehmerinformation**
 § 24. Die Urlaubs- und Abfertigungskasse hat jeden Arbeitnehmer insbesondere über folgende Punkte vierteljährlich zu informieren:
@@ -553,7 +556,7 @@ zu fördern.
 (2) Barauslagen, die der ersuchten Stelle aus der Hilfeleistung erwachsen, mit Ausnahme von Portokosten, sind von der ersuchenden Stelle zu erstatten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40130022","since":"2011-08-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 31","id":"NOR40144378","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Zusammenarbeit**
 § 31. (1) Die zuständigen Krankenversicherungsträger sind verpflichtet, der Urlaubs- und Abfertigungskasse zum Zweck der Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und der Einbringung von Zuschlägen folgende Daten im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger (§ 31 Abs. 4 Z 3 lit. b ASVG) zu übermitteln: Namen des Beschäftigten, Geburtsdatum, Sozialversicherungsnummer, Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter oder Beschäftigung als freier Dienstnehmer), bei den Krankenversicherungsträgern gemeldete Versicherungszeiten, Bezeichnung des Dienstgebers und dessen Wirtschaftsklassenzuordnung sowie Zeitpunkt der Anmeldung und der Abmeldung des Beschäftigten. Die Urlaubs- und Abfertigungskasse ist in diesem Zusammenhang berechtigt, die Übermittlung dieser Daten nicht nur bezogen auf einen oder mehrere bestimmte Arbeitnehmer zu verlangen, sondern auch bezogen auf einen Dienstgeber dahingehend, dass sämtliche von diesem Dienstgeber gemeldeten Beschäftigten und deren Daten im Sinne des ersten Satzes abgefragt werden können.
@@ -564,14 +567,14 @@ zu fördern.
 (4) Die Finanzstraf- und Abgabenbehörden sind für Zwecke der Erhebungen nach Artikel III des Sozialbetrugsgesetzes sowie nach § 7b AVRAG berechtigt, in die Arbeitnehmer- und Betriebsauskunft der Bauarbeiter-Urlaubs- und Abfertigungskasse Einsicht zu nehmen und dabei folgende Daten abzufragen: Betriebsdaten (Firmenname und –adresse, Firmenbuchnummer) sowie die Daten der bei einem Betrieb beschäftigten Arbeitnehmer über Beschäftigungsverhältnisse (Name, Geburtsdatum, Sozialversicherungsnummer, ausgeübte Tätigkeit, Entgelthöhe, Beschäftigungsdauer, Beschäftigungsort), Entrichtung der Zuschläge nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40138008","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 31a","id":"NOR40144379","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Baustellendatenbank**
 § 31a. (1) Die Urlaubs- und Abfertigungskasse hat zum Zweck des Erfassens und der erleichterten Kontrolle von Baustellen eine Baustellendatenbank zu errichten. Zu diesem Zweck ist sie berechtigt, die in den Meldungen nach § 6 des Bauarbeitenkoordinationsgesetzes (BauKG), BGBl. I Nr. 37/1999, und des § 97 Abs. 1 ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994 in Verbindung mit § 3 Abs. 1 bis 4 und 6 der Bauarbeiterschutzverordnung (BauV), BGBl. Nr. 340/1995, in der Fassung der Verordnung BGBl. II Nr. 3/2011, enthaltenen Daten sowie die bei Baustellenkontrollen erhobenen Daten zu verarbeiten. Die Urlaubs- und Abfertigungskasse hat zur Erstattung der Meldung eine Webanwendung zur Verfügung zu stellen. Hinsichtlich der Baustellendatenbank sind die Urlaubs- und Abfertigungskasse und die Arbeitsinspektion gemeinsamer Auftraggeber gemäß § 4 Z 4 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999.
 (2) Zum Zweck der Kontrolle von Baustellen sind die Abgabenbehörden des Bundes und die Krankenversicherungsträger berechtigt, in die Baustellendatenbank auf automationsunterstütztem Weg Einsicht zu nehmen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40130023","since":"2011-08-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 32","id":"NOR40144380","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Strafbestimmungen**
 § 32. (1) Wer
@@ -677,7 +680,7 @@ zu übermitteln.
 (4) Der Beauftragte nach Abs. 1 Z 3 gilt als Zustellungsbevollmächtigter im Sinne des § 8a des Zustellgesetzes, BGBl. Nr. 200/1982, in der jeweils geltenden Fassung, unabhängig davon, ob dieser einen Hauptwohnsitz im Inland hat, soweit eine Zustellung von Schriftstücken im Sinne des § 1 Abs. 1 des Zustellgesetzes an den Arbeitgeber im Inland oder mangels entsprechender Übereinkommen im Ausland nicht vorgenommen werden kann.
 
 ## § 33h
-<!-- {"label":"§ 33h","id":"NOR40130025","since":"2011-08-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 33h","id":"NOR40144381","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Entrichtung der Zuschläge**
 § 33h. (1) Für die Entrichtung der Zuschläge gelten die §§ 21a, 22 Abs. 4 bis 5, 23, 23a, 23b Abs. 2 und 3, 25 Abs. 1 und 2 mit der Maßgabe, dass als gesetzliche Normalarbeitszeit oder durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit im Sinne des § 21a Abs. 4 die nach dem Arbeitsvertragsstatut auf das jeweilige Arbeitsverhältnis anzuwendende Normalarbeitszeit gilt.
