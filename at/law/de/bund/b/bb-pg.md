@@ -87,10 +87,10 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 (5) Die Abs. 1 bis 4 sind auf Beamte, die vor dem 1. Jänner 1955 geboren sind, nicht anzuwenden.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40058609","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 2b","id":"NOR40137731","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Vorzeitige Versetzung in den Ruhestand auf Antrag**
-§ 2b. (1) Der Beamte ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 450 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten) aufweist.
+§ 2b. (1) Der Beamte ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 480 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten) aufweist.
 (2) § 2 Abs. 1 letzter Satz ist anzuwenden.
 
 ## § 3
@@ -137,7 +137,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) An die Stelle des in Abs. 2 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40137732","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40146269","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Ruhegenussbemessungsgrundlage**
 § 5. (1) 83% der Ruhegenussberechnungsgrundlage bilden die volle Ruhegenussbemessungsgrundlage.
@@ -281,10 +281,10 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) Werden die Voraussetzungen für eine (weitere) Erhöhung zu einem späteren Zeitpunkt erfüllt, gebührt diese auf besonderen Antrag. Wird dieser Antrag innerhalb eines Jahres ab Erfüllung der Voraussetzungen gestellt, gebührt die Erhöhung ab dem Beginn des Monats, in dem die Voraussetzungen erfüllt sind, andernfalls ab dem Beginn des Monats, in dem der Antrag gestellt wurde.
 
 ## § 14c
-<!-- {"label":"§ 14c","id":"NOR40058614","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
+<!-- {"label":"§ 14c","id":"NOR40137733","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Verminderung des Witwen- und Witwerversorgungsbezuges**
-§ 14c. (1) Überschreitet in einem Kalendermonat die Summe aus Versorgungsbezug und sonstigem Einkommen (§ 14 Abs. 4) des überlebenden Ehegatten oder der überlebenden Ehegattin das Zweifache der jeweiligen monatlichen Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange diese Voraussetzung zutrifft – der Versorgungsbezug so weit zu vermindern, dass dieser Betrag nicht überschritten wird. Der Prozentsatz des so ermittelten Versorgungsbezuges ist nach unten hin mit Null begrenzt.
+§ 14c. (1) Überschreitet in einem Kalendermonat die Summe aus Versorgungsbezug und sonstigem Einkommen (§ 14 Abs. 4) des überlebenden Ehegatten oder der überlebenden Ehegattin das Zweifache der für das Jahr 2012 geltenden monatlichen Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange diese Voraussetzung zutrifft – der Versorgungsbezug so weit zu vermindern, dass dieser Betrag nicht überschritten wird. Der Prozentsatz des so ermittelten Versorgungsbezuges ist nach unten hin mit Null begrenzt.
 (2) Die Verminderung des Versorgungsbezuges nach Abs. 1 erfolgt ab dem Beginn des Monats, in dem die Voraussetzungen für die Verminderung vorliegen. Ändert sich die Höhe des Einkommens nach § 14 Abs. 4, so ist diese Änderung bereits in dem Monat, in dem die Änderung eingetreten ist, zu berücksichtigen.
 (3) Wären nach den Abs. 1 und 2 zwei oder mehrere Versorgungsbezüge oder solchen Bezügen entsprechende Leistungen zu vermindern, so ist mit der Verminderung immer beim betraglich geringsten Versorgungsbezug bzw. der entsprechenden Leistung zu beginnen.
 
@@ -774,7 +774,7 @@ angerechnet werden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR40146270","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 53b","id":"NOR40150762","since":"2013-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Erhöhung des Ruhegenusses**
 § 53b. (1) Abs. 2 und die §§ 53c und 53d sind nur auf Beamte anzuwenden, die spätestens mit Ablauf des 30. Juni 2021 gemäß § 2 Abs. 1 Z 3 in der am 31. Dezember 2003 geltenden Fassung auf ihr Ansuchen in den dauernden Ruhestand zu versetzen gewesen wären.
