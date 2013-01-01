@@ -47,7 +47,7 @@ language_status: "official"
 § 3a. Der Fonds und der Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus sowie deren Organe haften nicht für Ersatzansprüche, die auf die Wahrnehmung der Aufgaben nach den Bundesgesetzen, die diese Fonds einrichten, gegründet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40016490","since":"2001-05-28"} -->
+<!-- {"label":"§ 4","id":"NOR40144638","since":"2013-01-01","amended_by":"BGBl. I Nr. 9/2013"} -->
 
 **Antragskomitee**
 § 4. (1) Zur Entscheidung über Anträge auf Leistungen aus dem Fonds wird ein unabhängiges Antragskomitee eingesetzt. Das Antragskomitee fällt seine Entscheidungen mehrheitlich, sofern nicht ausdrücklich Einstimmigkeit vorgesehen ist.
@@ -58,6 +58,7 @@ language_status: "official"
 (3) Können sich die Mitglieder gemäß Z 1 und 2 nicht innerhalb von 60 Tagen nach dem Inkrafttreten dieses Bundesgesetzes auf einen Vorsitzenden einigen, nehmen die Regierung der Vereinigten Staaten von Amerika und die Bundesregierung Beratungen über die Ernennung eines Vorsitzenden auf.
 (4) Die Funktionen im Antragskomitee werden ehrenamtlich ausgeübt.
 (5) Unter möglichster Nutzung seines Geschäftsapparates leistet der Nationalfonds dem Antragskomitee technische und administrative Unterstützung. Daraus entstehende Mehrkosten sind dem Nationalfonds gemäß § 2 Abs. 3 erster Satz zu vergüten.
+(6) Nach Erfüllung seiner Aufgaben erstellt das Antragskomitee bis 1. September 2015 einen Schlussbericht und übermittelt diesen dem Kuratorium. Das Kuratorium übermittelt den Schlussbericht dem Hauptausschuss des Nationalrates. Mit Kenntnisnahme des Schlussberichtes durch den Hauptausschuss ist das Antragskomitee aufgelöst.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40105849","since":"2009-07-01","amended_by":"BGBl. I Nr. 54/2009"} -->
@@ -135,6 +136,12 @@ language_status: "official"
 **Abgaben und Sozialleistungen**
 § 13. (1) Anbringen an den Fonds sowie dessen Leistungen sind von allen bundesgesetzlichen Abgaben befreit.
 (2) (Verfassungsbestimmung) Zahlungen aus dem Fonds berühren nicht Ansprüche des Empfängers auf allfällige österreichische Sozialleistungen.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40144642","since":"2013-01-01","amended_by":"BGBl. I Nr. 9/2013"} -->
+
+**Verjährung**
+§ 13a. Ansprüche auf Leistungen nach Teil 1 dieses Bundesgesetzes verjähren in fünf Jahren nach Ablauf des Tages der Zustellung der Entscheidung des Antragskomitees über den Forderungsbetrag, frühestens jedoch mit Ablauf des 31. Dezember 2017.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40016500","since":"2001-05-28"} -->
@@ -215,7 +222,7 @@ kann das Antragskomitee eine Billigkeitszahlung zuerkennen.
 § 22. Gegen im Billigkeitsverfahren gefällte Entscheidungen des Antragskomitees kann kein Rechtsmittel eingelegt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40016509","since":"2001-05-28"} -->
+<!-- {"label":"§ 23","id":"NOR40144639","since":"2013-01-01","amended_by":"BGBl. I Nr. 9/2013"} -->
 
 **Teil 2**
 **Naturalrestitution**
@@ -230,6 +237,7 @@ kann das Antragskomitee eine Billigkeitszahlung zuerkennen.
 (3) Die Mitglieder sollen mit den einschlägigen Bestimmungen des österreichischen und internationalen Rechts, insbesondere der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, vertraut sein.
 (4) Können sich die Mitglieder gemäß Abs. 2 Z 1 und 2 nicht innerhalb von 60 Tagen nach dem Inkrafttreten dieses Bundesgesetzes auf einen Vorsitzenden einigen, nehmen die Regierung der Vereinigten Staaten von Amerika und die Bundesregierung Beratungen über die Ernennung eines Vorsitzenden auf.
 (5) Die Funktionen in der Schiedsinstanz werden ehrenamtlich ausgeübt. Die Auslagen der Mitglieder sowie der notwendige Personal- und Sachaufwand werden unter möglichster Nutzung des Geschäftsapparates des Fonds vom Bund getragen.
+(6) Nach Erfüllung ihrer Aufgaben erstellt die Schiedsinstanz bis 1. September 2018 einen Schlussbericht und übermittelt diesen dem Kuratorium. Das Kuratorium übermittelt den Schlussbericht dem Hauptausschuss des Nationalrates. Mit Kenntnisnahme des Schlussberichtes durch den Hauptausschuss ist die Schiedsinstanz aufgelöst.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40016510","since":"2001-05-28"} -->
@@ -332,11 +340,11 @@ anderen Anordnungen, aus politischen Gründen, aus Gründen der Abstammung, Reli
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 142/2005)
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40099562","since":"2008-07-03","amended_by":"BGBl. I Nr. 89/2008"} -->
+<!-- {"label":"§ 38","id":"NOR40144640","since":"2013-01-01","amended_by":"BGBl. I Nr. 9/2013"} -->
 
 **Länder und Gemeinden**
-§ 38. (1) Wenn und insoweit Länder oder Gemeinden Naturalrestitution von öffentlichem Vermögen vorsehen, können sie die Schiedsinstanz - nach dem 31. Dezember 2009 mit deren Zustimmung - zur Prüfung von Anträgen auf Naturalrestitution in sinngemäßer Anwendung dieser Bestimmungen vorsehen. Die dadurch anfallenden Kosten sind vom jeweiligen Land oder der jeweiligen Gemeinde zu tragen.
-(2) Abweichend von § 29 endet die Antragsfrist in den Fällen des Abs. 1 am 31. Dezember 2009, jedoch nicht früher als mit Ablauf des 24. Kalendermonats nach dem Zeitpunkt, zu dem das Land oder die Gemeinde von der Möglichkeit des Abs. 1 Gebrauch gemacht hat. Der Allgemeine Entschädigungsfonds hat diese Fristen in geeigneter Weise bekannt zu machen.
+§ 38. (1) Wenn und insoweit Länder oder Gemeinden Naturalrestitution von öffentlichem Vermögen vorsehen, können sie die Schiedsinstanz bis 31. Dezember 2013 zur Prüfung von Anträgen auf Naturalrestitution in sinngemäßer Anwendung dieser Bestimmungen vorsehen. Die dadurch anfallenden Kosten sind vom jeweiligen Land oder der jeweiligen Gemeinde zu tragen.
+(2) Abweichend von § 29 endet die Antragsfrist mit Ablauf des 24. Kalendermonats nach dem Zeitpunkt, zu dem das Land oder die Gemeinde von der Möglichkeit des Abs. 1 Gebrauch gemacht hat. Der Allgemeine Entschädigungsfonds hat diese Fristen in geeigneter Weise bekannt zu machen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40016525","since":"2001-05-28"} -->
