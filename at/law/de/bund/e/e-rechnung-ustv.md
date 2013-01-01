@@ -13,18 +13,13 @@ language_status: "official"
 # E-Rechnung-UStV
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40118895","since":"2010-06-17","amended_by":"BGBl. II Nr. 175/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40145995","since":"2013-01-01","amended_by":"BGBl. II Nr. 516/2012"} -->
 
-§ 1. Die Echtheit der Herkunft und die Unversehrtheit des Inhalts einer auf elektronischem Weg übermittelten Rechnung ist gewährleistet,
-- 1. wenn die Rechnung mit einer Signatur versehen ist, die den Erfordernissen des § 2 Z 3 lit. a bis d Signaturgesetz entspricht und auf einem Zertifikat eines Zertifizierungsdiensteanbieters im Sinne des Signaturgesetzes beruht, oder
-- 2. wenn die Rechnung durch elektronischen Datenaustausch (EDI) gemäß Artikel 2 der Empfehlung 1994/820/EG der Kommission vom 19. Oktober 1994 über die rechtlichen Aspekte des elektronischen Datenaustausches (ABl. EG Nr. L 338, S 98) übermittelt wird, wenn in der Vereinbarung über diesen Datenaustausch der Einsatz von Verfahren vorgesehen ist, die die Echtheit der Herkunft und die Unversehrtheit der Daten gewährleisten, und zusätzlich eine zusammenfassende Rechnung auf Papier oder unter den Voraussetzungen der Z 1 auf elektronischem Weg übermittelt wird.
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR40118914","since":"2011-01-01"} -->
-
-§ 2. Die Anforderungen an eine auf elektronischem Weg übermittelte Rechnung erfüllt auch
-- 1. eine über FinanzOnline an den Bund als Leistungsempfänger übermittelte Rechnung;
-- 2. eine über das Unternehmensserviceportal an den Bund als Leistungsempfänger übermittelte Rechnung.
+§ 1. Die Echtheit der Herkunft und die Unversehrtheit des Inhalts einer elektronischen Rechnung sind jedenfalls gewährleistet,
+- 1. wenn der Unternehmer ein innerbetriebliches Steuerungsverfahren anwendet, durch das ein verlässlicher Prüfpfad zwischen der Rechnung und der Lieferung oder sonstigen Leistung geschaffen wird,
+- 2. wenn eine elektronische Rechnung über das Unternehmensserviceportal oder über PEPPOL (Pan-European Public Procurement OnLine) übermittelt wird,
+- 3. wenn die Rechnung mit einer qualifizierten elektronischen Signatur im Sinne des § 2 Z 3a des Signaturgesetzes, BGBl. I Nr. 190/1999, versehen ist, oder
+- 4. wenn die Rechnung durch elektronischen Datenaustausch (EDI) gemäß Artikel 2 des Anhangs 1 der Empfehlung 94/820/EG der Kommission über die rechtlichen Aspekte des elektronischen Datenaustausches, ABl. Nr. L 338 vom 28.12.1994 S. 98, übermittelt wird, wenn in der Vereinbarung über diesen Datenaustausch der Einsatz von Verfahren vorgesehen ist, die die Echtheit der Herkunft und die Unversehrtheit der Daten gewährleisten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40145996","since":"2012-12-29","amended_by":"BGBl. II Nr. 516/2012"} -->
