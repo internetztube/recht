@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Gewöhnliche Reisepässe werden nach dem Muster der Anlage A ausgestellt; das Format wird mit 8,8 cm x 12,5 cm festgelegt. Die Farbe des Einbandes ist purpurrot, der Paß umfaßt 36 Seiten. Die Seite 2 wird nach dem Bedrucken mit einer Plastikfolie gesichert. Die maschinenlesbare Zone erstreckt sich mit einer Höhe von 2,1 cm entlang des unteren, 12,5 cm langen Randes der Seite 2.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40116006","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40145569","since":"2013-01-01","amended_by":"BGBl. II Nr. 450/2012"} -->
 
-§ 2. (1) Gewöhnliche Reisepässe für bestimmte Anlassfälle (§ 4a Passgesetz 1992) werden nach dem Muster der Anlage A, jedoch mit einem cremefarbenen Einband, ohne symbolische Darstellung des Datenträgers und im Umfang von 24 Seiten, ausgestellt. Die Seite 2 wird nach dem Bedrucken mit einer Plastikfolie gesichert.
+§ 2. (1) Gewöhnliche Reisepässe für bestimmte Anlassfälle (§ 4a Passgesetz 1992) werden nach dem Muster der Anlage A, jedoch mit einem cremefarbenen Einband, ohne symbolische Darstellung des Datenträgers und im Umfang von 36 Seiten, ausgestellt. Die Seite 2 wird nach dem Bedrucken mit einer Plastikfolie gesichert.
 (2) Eintragungen nach Abs. 1 können auch auf einer Vignette aufgebracht in das Dokument eingebracht werden.
 
 ## § 3
@@ -46,14 +46,14 @@ Zwischen den Seiten 2 und 3 ist eine Plastikfolie angebracht, die nach dem Bedru
 § 6. Soweit die technischen Voraussetzungen dazu vorliegen, ist auf der Personalisierungsseite ein zusätzliches Schattenbild mittels Laserperforation einzubringen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40116009","since":"2010-03-06","amended_by":"BGBl. II Nr. 45/2010"} -->
+<!-- {"label":"§ 6a","id":"NOR40145570","since":"2013-01-01","amended_by":"BGBl. II Nr. 450/2012"} -->
 
 **Amtliche Vermerke**
 § 6a. (1) Die Eintragung von personenbezogenen Daten in Reisepässen und Personalausweisen richtet sich nach den technischen Gegebenheiten, wobei der Möglichkeit der gesicherten Identitätsfeststellung der Vorrang einzuräumen ist.
 (2) Auf den Seiten „Amtliche Vermerke“ können in gültigen Reisepässen auf Antrag des Passinhabers insbesondere eingetragen werden:
 - 1. Namen, die wegen ihrer Länge nicht zur Gänze auf der Seite 2 des Reisedokuments eingetragen werden können;
 - 2. akademische Grade, die wegen der Länge des Namens nicht oder nicht zur Gänze auf der Seite 2 des Reisedokuments eingetragen werden können;
-- 3. nachträglich erlangte akademische Grade;
+- 3. akademische Grade, die der Antragsteller bereits zum Zeitpunkt der Ausstellung des Reisepasses zu führen berechtigt war oder nachträglich erlangt hat;
 - 4. medizinische Implantate;
 - 5. die Erklärung von in Namen verwendeten Ligaturen;
 - 6. andere für die Verwendung des Reisedokuments wesentliche Informationen.
@@ -65,10 +65,11 @@ Diese Eintragungen können auch auf einer Vignette aufgebracht in das Dokument e
 § 6b. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR40134482","since":"2011-12-23","amended_by":"BGBl. II Nr. 444/2011"} -->
+<!-- {"label":"§ 6c","id":"NOR40145571","since":"2013-01-01","amended_by":"BGBl. II Nr. 450/2012"} -->
 
 § 6c. (1) Bis zum Verbrauch der bestehenden Vorräte, längstens jedoch bis 31. Dezember 2010, dürfen Personalausweise nach dem Muster der Anlage F entsprechend dem Muster der Anlage F in der Fassung der Verordnung BGBl. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, ausgestellt werden.
 (2) Bis zum Verbrauch der bestehenden Vorräte, längstens jedoch bis 31. Dezember 2011, dürfen Reisepässe nach dem Muster der Anlagen A (ausgenommen gewöhnliche Reisepässe für bestimmte Anlassfälle gemäß § 4a Paßgesetz 1992), D und E entsprechend den Mustern der Anlagen A (ausgenommen gewöhnliche Reisepässe für bestimmte Anlassfälle gemäß § 4a Paßgesetz 1992), D und E in der Fassung der Verordnung BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, ausgestellt werden. Bestehende Vorräte an gewöhnlichen Reisepässen für bestimmte Anlassfälle (§ 4a Paßgesetz 1992) nach dem Muster der Anlage A in der Fassung der Verordnung BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, dürfen bis 31. Dezember 2012 weiter verwendet werden.
+(3) Bis zum Verbrauch bestehender Vorräte, längstens jedoch bis zum 31. Dezember 2015, dürfen gewöhnliche Reisepässe für bestimmte Anlassfälle (§ 2) im Umfang von 24 Seiten ausgestellt werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40145572","since":"2012-12-18","amended_by":"BGBl. II Nr. 450/2012"} -->
