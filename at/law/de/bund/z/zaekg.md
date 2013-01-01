@@ -234,7 +234,7 @@ in die Zahnärzteliste eintragen lassen.
 - 2a. Abschluss von verbindlichen Rahmenbedingungen für Berufshaftpflichtversicherungen gemäß § 26c Zahnärztegesetz (ZÄG), BGBl. I Nr. 126/2005;
 - 3. Errichtung, Beteiligung bzw. Beauftragung einer Einrichtung für zahnärztliche Qualitätssicherung und Mitwirkung bei der Kontrolle von Qualitätssicherungsmaßnahmen;
 - 4. Verleihung von Fort- und Weiterbildungsdiplomen an Berufsangehörige und Anerkennung von im Inland oder Ausland absolvierten fachlichen Fort- und Weiterbildungen;
-- 5. Durchführung von Aus- und Fortbildungen für zahnärztliches Hilfspersonal;
+- 5. Durchführung von Aus-, Weiter- und Fortbildungen für Zahnärztliche Assistenten/Assistentinnen;
 - 6. Überprüfung der für zahnärztliche Leistungen verrechneten Vergütungen einschließlich der in Dienstverträgen vereinbarten Entgelte und Erstattung von Gutachten über die Angemessenheit einer geforderten Vergütung für Gerichte oder Verwaltungsbehörden;
 - 7. Errichtung von Patientenschlichtungsstellen und Kollegialen Schlichtungsstellen sowie Durchführung von Patientenschlichtungsverfahren sowie kollegialer Schlichtungsverfahren;
 - 8. Errichtung und Betreiben von wirtschaftlichen Einrichtungen.
@@ -279,8 +279,8 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Entziehung der Berechtigung zur Ausübung des zahnärztlichen Berufs oder Dentistenberufs;
 - 6. Einschränkung der Ausübung des zahnärztlichen Berufs oder Dentistenberufs;
 - 7. Verleihung und Zurücknahme der Berechtigung zur Führung des Berufstitels „Primarius“/„Primaria“;
-- 7a. Erteilung und Zurücknahme der Befugnis zur praktischen Ausbildung in der Zahnmedizin;
-- 7b. Anerkennung und Zurücknahme der Anerkennung von zahnärztlichen Lehrpraxen, zahnärztlichen Lehrgruppenpraxen, zahnärztlichen Lehrambulatorien und sonstigen zahnärztlichen Ausbildungsstätten;
+- 7a. (Anm.: Tritt mit Ablauf des 31.12.2012 außer Kraft.)
+- 7b. (Anm.: Tritt mit Ablauf des 31.12.2012 außer Kraft.)
 - 8. Ausstellung von Bescheinigungen gemäß Artikel 37 der Richtlinie 2005/36/EG (§ 55 Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005);
 - 9. Ausstellung von Bescheinigungen über die rechtmäßige Ausübung des zahnärztlichen Berufs in Österreich gemäß § 31 Abs. 4 ZÄG;
 - 10. Entgegennahme von Meldungen über die vorübergehende Erbringung von zahnärztlichen Dienstleistungen gemäß § 31 Abs. 2 und 2a ZÄG;
