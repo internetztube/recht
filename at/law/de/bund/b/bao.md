@@ -66,7 +66,7 @@ language_status: "official"
   - 1. für die Vorauszahlungen mit Beginn des Kalendervierteljahres, für das die Vorauszahlungen zu entrichten sind, oder, wenn die Abgabepflicht erst im Lauf des Kalendervierteljahres begründet wird, mit der Begründung der Abgabepflicht;
   - 2. für die zu veranlagende Abgabe mit Ablauf des Kalenderjahres, für das die Veranlagung vorgenommen wird, soweit nicht der Abgabenanspruch nach Z 1 schon früher entstanden ist, oder wenn die Abgabepflicht im Lauf eines Veranlagungszeitraumes erlischt, mit dem Zeitpunkt des Erlöschens der Abgabepflicht;
   - 3. für Steuerabzugsbeträge im Zeitpunkt des Zufließens der steuerabzugspflichtigen Einkünfte;
-- b) bei der Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital hinsichtlich der Vorauszahlungen und der zu veranlagenden Abgabe gemäß lit. a Z 1 und 2;
+(Anm.: lit. b) aufgehoben durch BGBl. I Nr. 14/2013)
 - c) bei der Vermögensteuer und bei sonstigen jährlich wiederkehrend zu entrichtenden Abgaben und Beiträgen mit dem Beginn des Kalenderjahres, für das die Abgabe (der Beitrag) erhoben wird.
 (3) In Abgabenvorschriften enthaltene Bestimmungen über den Zeitpunkt der Entstehung des Abgabenanspruches (der Steuerschuld) bleiben unberührt.
 (4) Der Zeitpunkt der Festsetzung und der Fälligkeit einer Abgabe ist ohne Einfluß auf die Entstehung des Abgabenanspruches.
@@ -108,11 +108,6 @@ angegebene Zeitpunkt.
 
 § 9a. (1) Soweit Personen auf die Erfüllung der Pflichten der Abgabepflichtigen und der in den §§ 80 ff bezeichneten Vertreter tatsächlich Einfluss nehmen, haben sie diesen Einfluss dahingehend auszuüben, dass diese Pflichten erfüllt werden.
 (2) Die in Abs. 1 bezeichneten Personen haften für Abgaben insoweit, als die Abgaben infolge ihrer Einflussnahme nicht eingebracht werden können. § 9 Abs. 2 gilt sinngemäß.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR12043781","since":"1962-01-01"} -->
-
-§ 10. Für Zwangs- und Ordnungs- und Mutwillensstrafen, die gegen Parteienvertreter, ausgenommen Notare, Rechtsanwälte und Wirtschaftstreuhänder, verhängt werden, haftet der Vertretene.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40104626","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -340,7 +335,7 @@ Die Anzeigepflicht gemäß § 41 Abs. 3 besteht gegenüber den Abgabenbehörden,
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40145049","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 43. Die Satzung (§ 41) und die tatsächliche Geschäftsführung (§ 42) müssen, um die Voraussetzung für eine abgabenrechtliche Begünstigung zu schaffen, den Erfordernissen dieses Bundesgesetzes bei der Körperschaftsteuer und bei der Gewerbesteuer während des ganzen Veranlagungszeitraumes, bei den übrigen Abgaben im Zeitpunkt der Entstehung der Abgabenschuld entsprechen.
+§ 43. Die Satzung (§ 41) und die tatsächliche Geschäftsführung (§ 42) müssen, um die Voraussetzung für eine abgabenrechtliche Begünstigung zu schaffen, den Erfordernissen dieses Bundesgesetzes bei der Körperschaftsteuer während des ganzen Veranlagungszeitraumes, bei den übrigen Abgaben im Zeitpunkt der Entstehung der Abgabenschuld entsprechen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40047389","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
@@ -514,7 +509,7 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 § 83. (1) Die Parteien und ihre gesetzlichen Vertreter können sich, sofern nicht ihr persönliches Erscheinen ausdrücklich gefordert wird, durch eigenberechtigte natürliche Personen, juristische Personen oder eingetragene Personengesellschaften vertreten lassen, die sich durch eine schriftliche Vollmacht auszuweisen haben.
 (2) Inhalt und Umfang der Vertretungsbefugnis des Bevollmächtigten richten sich nach der Vollmacht; hierüber sowie über den Bestand der Vertretungsbefugnis auftauchende Zweifel sind nach den Vorschriften des bürgerlichen Rechtes zu beurteilen. Die Abgabenbehörde hat die Behebung etwaiger Mängel unter sinngemäßer Anwendung der Bestimmungen des § 85 Abs. 2 von Amts wegen zu veranlassen.
 (3) Vor der Abgabenbehörde kann eine Vollmacht auch mündlich erteilt werden; hierüber ist eine Niederschrift aufzunehmen.
-(4) Die Abgabenbehörde kann von einer ausdrücklichen Vollmacht absehen, wenn es sich um die Vertretung durch amtsbekannte Familienmitglieder, Haushaltsangehörige oder Angestellte handelt und Zweifel über das Bestehen und den Umfang der Vertretungsbefugnis nicht obwalten.
+(4) Die Abgabenbehörde kann von einer ausdrücklichen Vollmacht absehen, wenn es sich um die Vertretung durch amtsbekannte Angehörige (§ 25), Haushaltsangehörige oder Angestellte handelt und Zweifel über das Bestehen und den Umfang der Vertretungsbefugnis nicht obwalten.
 (5) Die Bestellung eines Bevollmächtigten schließt nicht aus, daß sich die Abgabenbehörde unmittelbar an den Vollmachtgeber selbst wendet oder daß der Vollmachtgeber im eigenen Namen Erklärungen abgibt.
 
 ## § 84
@@ -858,9 +853,9 @@ Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Fü
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40145154","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**2. Anzeigepflicht.**
+**2. Schenkungsmeldung und andere Anzeigepflichten**
 § 120. (1) Die Abgabepflichtigen haben dem Finanzamt alle Umstände anzuzeigen, die hinsichtlich der Einkommensteuer, der Körperschaftsteuer, der Umsatzsteuer oder Abgaben vom Vermögen die persönliche Abgabepflicht begründen, ändern oder beendigen. Sie haben dem Finanzamt auch den Wegfall von Voraussetzungen für die Befreiung von einer solchen Abgabe anzuzeigen.
-(2) Wer einen land- und forstwirtschaftlichen Betrieb, einen gewerblichen Betrieb (eine Betriebsstätte) oder eine sonstige selbständige Erwerbstätigkeit begründet oder aufgibt, hat dies dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt anzuzeigen.
+(2) Wer einen land- und forstwirtschaftlichen Betrieb, einen gewerblichen Betrieb oder eine sonstige selbständige Erwerbstätigkeit begründet oder aufgibt, hat dies dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt anzuzeigen.
 (3) Weiters ist die Beseitigung einer im vorläufigen Bescheid genannten Ungewissheit (§ 200 Abs. 1) und ein Eintritt eines im Bescheid angeführten, in Betracht kommenden rückwirkenden Ereignisses (§ 295a) der für die Erhebung der betreffenden Abgabe zuständigen Abgabenbehörde erster Instanz anzuzeigen.
 
 ## § 120a
@@ -1155,12 +1150,8 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 § 158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
 (2) Die Beantwortung von Ersuchschreiben gemäß Abs. 1 darf mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind.
 (3) Die Dienststellen der Gebietskörperschaften sind ferner verpflichtet, den Abgabenbehörden jede zur Durchführung der Abgabenerhebung dienliche Hilfe zu leisten. Insbesondere haben die Gerichte Abschriften von abgabenrechtlich bedeutsamen Urteilen, Beschlüssen oder sonstigen Aktenstücken nach näherer Anordnung des Bundesministeriums für Justiz, die im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen ist, den zuständigen Abgabenbehörden zu übermitteln.
-(4) Für Zwecke der Abgabenerhebung sind die Abgabenbehörden berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das automationsunterstützt geführte Firmenbuch, in das
-automationsunterstützt geführte zentrale Melderegister, in das
-automationsunterstützt geführte zentrale Gewerberegister, in das
-automationsunterstützt geführte zentrale Vereinsregister, in das
-automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß § 47 Abs. 4 und § 47 Abs. 4a des Kraftfahrgesetzes 1967 und in die automationsunterstützt geführten KFZ Genehmigungs- und Informationsregister der Landesregierungen oder der von den Landesregierungen beauftragten Stellen für Fahrzeuge gemäß §§ 28, 28a, 28b, 29, 31 bis 35 des Kraftfahrgesetzes 1967 zu nehmen. Die Berechtigung zur Einsicht in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs. Die Berechtigung zur Einsicht in das Firmenbuch umfasst auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen. Die Berechtigung zur Einsicht in das Zentrale Melderegister umfasst auch Verknüpfungsabfragen im Sinne des § 16a Abs. 3 Meldegesetz 1991. Die Einsichtnahme in die KFZ Genehmigungs- und Informationsregister der Landesregierungen oder der von ihnen beauftragten Stellen umfasst auch eine automationsunterstützte Weitergabe der Bescheiddaten (Name, Adresse, KFZ-Marke, Type, Fahrgestellnummer und Fahrzeugidentifikationsnummer).
-(4a) Dem Bundesministerium für Finanzen sind in geeigneter elektronischer Form aus dem Zentralen Melderegister einmal die Identitätsdaten sowie die Daten zur Unterkunft aller im Bundesgebiet Angemeldeten und danach periodisch die Änderungen dieser Daten zu übermitteln. Daten, die nicht mehr die aktuelle Wohnsitzsituation eines Menschen wiedergeben oder für die Vollziehung dieses Bundesgesetzes nicht mehr benötigt werden, sind im Datenbestand des Bundesministeriums für Finanzen sofort zu löschen.
+(4) Für Zwecke der Abgabenerhebung sind die Abgabenbehörden berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das automationsunterstützt geführte Firmenbuch, in das automationsunterstützt geführte zentrale Melderegister, in das automationsunterstützt geführte zentrale Gewerberegister, in das automationsunterstützt geführte zentrale Vereinsregister, in das automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß § 47 Abs. 4 und § 47 Abs. 4a des Kraftfahrgesetzes 1967 und in die automationsunterstützt geführten KFZ Genehmigungs- und Informationsregister der Landesregierungen oder der von den Landesregierungen beauftragten Stellen für Fahrzeuge gemäß §§ 28, 28a, 28b, 29, 31 bis 35 des Kraftfahrgesetzes 1967 zu nehmen. Die Berechtigung zur Einsicht in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs. Die Berechtigung zur Einsicht in das Firmenbuch umfasst auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen. Die Berechtigung zur Einsicht in das Zentrale Melderegister umfasst auch Verknüpfungsabfragen im Sinne des § 16a Abs. 3 Meldegesetz 1991. Die Einsichtnahme in die KFZ Genehmigungs- und Informationsregister der Landesregierungen oder der von ihnen beauftragten Stellen umfasst auch eine automationsunterstützte Weitergabe der Bescheiddaten (Name, Adresse, KFZ-Marke, Type, Fahrgestellnummer und Fahrzeugidentifikationsnummer).
+(4a) Das Bundesministerium für Inneres ist verpflichtet, dem Bundesministerium für Finanzen in geeigneter elektronischer Form aus dem Zentralen Melderegister einmal die Identitätsdaten sowie die Daten zur Unterkunft aller im Bundesgebiet Angemeldeten und danach periodisch die Änderungen dieser Daten zu übermitteln. Daten, die nicht mehr die aktuelle Wohnsitzsituation eines Menschen wiedergeben oder für die Vollziehung dieses Bundesgesetzes nicht mehr benötigt werden, sind im Datenbestand des Bundesministeriums für Finanzen sofort zu löschen.
 (4b) Das Bundesministerium für Inneres ist verpflichtet, in geeigneter elektronischer Form die im Kraftfahrzeugzentralregister nach Kraftfahrgesetz 1967 gespeicherten Daten über die Zulassung von Kraftfahrzeugen im Bundesgebiet dem Bundesministerium für Finanzen vierteljährlich zum Zwecke der Erhebung von Abgaben zu übermitteln.
 (4c) Der Verband der Versicherungsunternehmen Österreichs ist verpflichtet, in geeigneter elektronischer Form die in der Genehmigungsdatenbank und der Zulassungsevidenzdatenbank nach Kraftfahrgesetz 1967 geführten Daten über die Zulassung von Kraftfahrzeugen im Bundesgebiet dem Bundesministerium für Finanzen zum Zwecke der Erhebung von Abgaben vierteljährlich zu übermitteln.
 (5) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
@@ -1173,7 +1164,7 @@ automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeug
 ## § 160
 <!-- {"label":"§ 160","id":"NOR40145061","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß § 13 und § 18 Abs. 1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer, Stiftungseingangssteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß § 12 Grunderwerbsteuergesetz 1987, § 3 Abs. 5 Stiftungseingangssteuergesetz oder § 23a Abs. 6 Erbschafts- und Schenkungssteuergesetz 1955 vorliegt.
+§ 160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß § 13, 15 und 16 des Liegenschaftsteilungsgesetzes, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, dass der Eintragung hinsichtlich der Grunderwerbsteuer, der Stiftungseingangssteuer, sowie der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß § 12 des Grunderwerbsteuergesetzes 1987, § 3 Abs. 4 des Stiftungseingangssteuergesetzes oder § 23a Abs. 6 des Erbschafts- und Schenkungssteuergesetzes 1955 vorliegt.
 (2) Eintragungen von Vorgängen in das Firmenbuch, die Gegenstand der Gesellschaftsteuer sind, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Gesellschaftsteuer Bedenken nicht entgegenstehen, oder wenn eine Selbstberechnungserklärung gemäß § 10a Abs. 6 Kapitalverkehrsteuergesetz vorliegt. Eintragungen in das Firmenbuch über geleistete Einzahlungen auf das Gesellschaftskapital einer Kapitalgesellschaft sind hievon ausgenommen.
 (3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs- und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Körperschaftsteuer zuständigen Finanzamtes vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
 (4) Das Finanzamt hat die Bescheinigung gemäß Abs. 1 bis 3 zu erteilen, wenn die maßgebenden Abgaben entrichtet worden sind, wenn Sicherheit geleistet oder wenn Abgabenfreiheit gegeben ist. Es kann die Bescheinigung auch in anderen Fällen erteilen, wenn die Abgabenforderung nicht gefährdet ist.
@@ -1251,7 +1242,7 @@ automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeug
 § 171. (1) Die Aussage darf von einem Zeugen verweigert werden
 - a) wenn er ein Angehöriger (§ 25) des Abgabepflichtigen ist;
 - b) über Fragen, deren Beantwortung dem Zeugen, seinen Angehörigen (§ 25), einer mit seiner Obsorge betrauten Person, seinem Sachwalter oder einem seiner Pflegebefohlenen die Gefahr einer strafgerichtlichen, finanzstrafbehördlichen oder sonstigen abgabenstrafbehördlichen Verfolgung zuziehen würde;
-- c) über Fragen, die er nicht beantworten könnte, ohne eine ihm obliegende gesetzlich anerkannte Pflicht zur Verschwiegenheit, von der er nicht gültig entbunden wurde, zu verletzen oder ein Kunst- oder technisches Betriebsgeheimnis zu offenbaren.
+- c) über Fragen, die er nicht beantworten könnte, ohne eine ihm obliegende gesetzlich anerkannte Pflicht zur Verschwiegenheit, von der er nicht gültig entbunden wurde, zu verletzen oder ein Kunst-, Betriebs- oder Geschäftsgeheimnis zu offenbaren.
 (2) Die zur berufsmäßigen Parteienvertretung befugten Personen und ihre Angestellten können die Zeugenaussage auch darüber verweigern, was ihnen in ihrer Eigenschaft als Vertreter der Partei über diese zur Kenntnis gelangt ist.
 (3) Will ein Zeuge die Aussage verweigern, so hat er die Gründe seiner Weigerung glaubhaft zu machen.
 
@@ -1320,7 +1311,7 @@ automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeug
 
 **e) Augenschein.**
 § 182. (1) Zur Aufklärung der Sache kann die Abgabenbehörde auch einen Augenschein, nötigenfalls mit Zuziehung von Sachverständigen, vornehmen.
-(2) Die Abgabenbehörde hat darüber zu wachen, daß der Augenschein nicht zur Verletzung eines Kunst- oder technischen Betriebsgeheimnisses mißbraucht wird.
+(2) Die Abgabenbehörde hat darüber zu wachen, daß der Augenschein nicht zur Verletzung eines Kunst-, Betriebs- oder Geschäftsgeheimnisses mißbraucht wird.
 
 ## § 183
 <!-- {"label":"§ 183","id":"NOR12043957","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1353,15 +1344,6 @@ automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeug
 (3) Mit der Feststellung des Einheitswertes sind Feststellungen über die Art des Gegenstandes der Feststellung und darüber zu verbinden, wem dieser zuzurechnen ist (§ 24). Sind an dem Gegenstand mehrere Personen beteiligt, so ist auch eine Feststellung darüber zu treffen, wie der festgestellte Betrag sich auf die einzelnen Beteiligten verteilt.
 (4) Die Gemeinden sind für Zwecke der Erhebung der Grundsteuer berechtigt, nach Maßgabe der technischen Möglichkeiten auf automationsunterstütztem Weg Einsicht in die Berechnungsgrundlagen des Einheitswertes zu nehmen.
 
-## § 187
-<!-- {"label":"§ 187","id":"NOR12043961","since":"1962-01-01"} -->
-
-§ 187. Gesondert festgestellt werden die Einkünfte
-- 1. aus Land- und Forstwirtschaft, wenn das Lagefinanzamt (§ 53 Abs. 1 lit. a),
-- 2. aus Gewerbebetrieb, wenn das Betriebsfinanzamt (§ 53 Abs. 1 lit. b),
-- 3. aus selbständiger Arbeit, wenn das Finanzamt, in dessen Bereich der Unternehmer eine feste örtliche Anlage innehat, von der aus er die Berufstätigkeit vorwiegend ausübt,
-nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unternehmers zuständig ist.
-
 ## § 188
 <!-- {"label":"§ 188","id":"NOR40143751","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
 
@@ -1380,17 +1362,10 @@ wenn an den Einkünften mehrere Personen beteiligt sind.
 - d) sich der alleinige Zweck bei einer nach bürgerlichem Recht nicht rechtsfähigen Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit auf die Erfüllung eines einzigen Werkvertrages oder Werklieferungsvertrages beschränkt.
 (5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so gilt dies als Feststellung (Abs. 1) und steht der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den übrigen, denen Einkünfte zugerechnet werden.
 
-## § 189
-<!-- {"label":"§ 189","id":"NOR12043963","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
-
-§ 189. (1) Der gemeine Wert für inländische Aktien, für Anteile an inländischen Gesellschaften mit beschränkter Haftung und für inländische Genußscheine kann einheitlich und gesondert festgestellt werden, wenn für diese Anteile oder Genußscheine keine Steuerkurswerte festgesetzt worden sind und die Anteile oder Genußscheine im Inland auch keinen Kurswert haben.
-(2) Die Feststellung (Abs. 1) hat auf Antrag zu erfolgen, kann aber auch von Amts wegen getroffen werden. Zur Antragstellung sind die Gesellschaften, um deren Anteile oder Genußscheine es sich handelt, sowie diejenigen, denen diese Anteile oder Genußscheine gehören, berechtigt.
-(3) Abs. 1 und 2 sind sinngemäß auf Partizipationsscheine (§ 75 Abs. 4 Bewertungsgesetz 1955, BGBl. Nr. 148) anzuwenden.
-
 ## § 190
 <!-- {"label":"§ 190","id":"NOR40145065","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 190. (1) Auf Feststellungen gemäß §§ 185 bis 189 finden die für die Festsetzung der Abgaben geltenden Vorschriften sinngemäß Anwendung. Die für die vorgenannten Feststellungen geltenden Vorschriften sind sinngemäß für Bescheide anzuwenden, mit denen ausgesprochen wird, daß solche Feststellungen zu unterbleiben haben.
+§ 190. (1) Auf Feststellungen gemäß §§ 185 bis 188 finden die für die Festsetzung der Abgaben geltenden Vorschriften sinngemäß Anwendung. Die für die vorgenannten Feststellungen geltenden Vorschriften sind sinngemäß für Bescheide anzuwenden, mit denen ausgesprochen wird, daß solche Feststellungen zu unterbleiben haben.
 (2) Gesonderte Feststellungen sind, auch wenn sie mit der Festsetzung eines Steuermeßbetrages oder mit der Abgabenfestsetzung in einem Bescheid vereinigt sind, selbständig anfechtbar.
 
 ## § 191
@@ -1398,16 +1373,12 @@ wenn an den Einkünften mehrere Personen beteiligt sind.
 
 § 191. (1) Der Feststellungsbescheid ergeht
 - a) in den Fällen des § 186: an denjenigen, dem die wirtschaftliche Einheit (Untereinheit) zugerechnet wird, wenn jedoch am Gegenstand der Feststellung mehrere beteiligt sind, an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, an der die Beteiligung im Feststellungszeitpunkt bestanden hat;
-- b) in den Fällen des § 187: an den Unternehmer;
+- b) (Anm.: aufgehoben durch BGBl. I Nr. 14/2013)
 - c) in den Fällen des § 188: an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, deren Gesellschaftern (Mitgliedern) gemeinschaftliche Einkünfte zugeflossen sind;
-- d) in den Fällen des § 189: an die juristische Person, um deren Anteile, Genußscheine oder Partizipationsscheine es sich handelt, und wenn der Wert auf Antrag der Inhaber von Anteilen, Genußscheinen oder Partizipationsscheinen festgestellt wurde, auch an die Antragsteller;
+- d) (Anm.: aufgehoben durch BGBl. I Nr. 14/2013)
 - e) in allen übrigen Fällen: an die von der Feststellung Betroffenen.
 (2) Ist eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in dem Zeitpunkt, in dem der Feststellungsbescheid ergehen soll, bereits beendigt, so hat der Bescheid an diejenigen zu ergehen, die in den Fällen des Abs. 1 lit. a am Gegenstand der Feststellung beteiligt waren oder denen in den Fällen des Abs. 1 lit. c gemeinschaftliche Einkünfte zugeflossen sind.
-(3) Einheitliche Feststellungsbescheide wirken gegen alle,
-- a) die am Gegenstand der Feststellung beteiligt sind (§ 186);
-- b) (Anm.: aufgehoben durch BGBl. I Nr. 20/2009)
-- c) denen Anteile, Genußscheine oder Partizipationsscheine gehören (§ 189).
-Feststellungsbescheide (§ 188) wirken gegen alle, denen Einkünfte zugerechnet werden.
+(3) Einheitliche Feststellungsbescheide (§ 186) wirken gegen alle, die am Gegenstand der Feststellung beteiligt sind. Feststellungsbescheide (§ 188) wirken gegen alle, denen im Spruch des Bescheides Einkünfte zugerechnet bzw. nicht zugerechnet werden.
 (4) Ein Feststellungsbescheid, der gemäß § 186 über eine zum Grundbesitz zählende wirtschaftliche Einheit (Untereinheit) oder über eine Gewerbeberechtigung erlassen wird, wirkt auch gegen den Rechtsnachfolger, auf den der Gegenstand der Feststellung nach dem Feststellungszeitpunkt übergegangen ist oder übergeht. Das gleiche gilt bei Nachfolge im Besitz.
 (5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so steht dies der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den übrigen, denen Einkünfte zugerechnet werden.
 
@@ -1549,10 +1520,12 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 ## § 206
 <!-- {"label":"§ 206","id":"NOR40145071","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 206. Die Abgabenbehörde kann von der Festsetzung von Abgaben ganz oder teilweise Abstand nehmen,
+**Abstandnahme von der Abgabenfestsetzung**
+§ 206. (1) Die Abgabenbehörde kann von der Festsetzung von Abgaben ganz oder teilweise Abstand nehmen,
 - a) soweit Abgabepflichtige von den Folgen eines durch höhere Gewalt ausgelösten Notstandes betroffen werden, vor allem soweit abgabepflichtige Vorgänge durch Katastrophenschäden (insbesondere Hochwasser-, Erdrutsch-, Vermurungs- und Lawinenschäden) veranlasst worden sind;
-- b) soweit im Einzelfall auf Grund der der Abgabenbehörde zur Verfügung stehenden Unterlagen und der durchgeführten Erhebungen mit Bestimmtheit anzunehmen ist, dass der Abgabenanspruch nicht durchsetzbar sein wird;
+- b) soweit im Einzelfall auf Grund der der Abgabenbehörde zur Verfügung stehenden Unterlagen und der durchgeführten Erhebungen mit Bestimmtheit anzunehmen ist, dass der Abgabenanspruch gegenüber dem Abgabenschuldner nicht durchsetzbar sein wird;
 - c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht.
+(2) Durch die Abstandnahme (Abs. 1) erlischt der Abgabenanspruch (§ 4) nicht. Die Abstandnahme berührt nicht die Befugnis, diesbezügliche persönliche Haftungen gegenüber Haftungspflichtigen geltend zu machen.
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR40123067","since":"2010-12-15","amended_by":"BGBl. I Nr. 105/2010"} -->
@@ -1684,7 +1657,7 @@ Aussetzungszinsen in Höhe von zwei Prozent über dem jeweils geltenden Basiszin
 
 § 213. (1) Bei den von derselben Abgabenbehörde wiederkehrend zu erhebenden Abgaben und den zu diesen Abgaben zu erhebenden Nebenansprüchen ist, soweit im folgenden nicht anderes bestimmt ist, für jeden Abgabepflichtigen, bei Gesamtschuldverhältnissen für die Gesamtheit der zur Zahlung Verpflichteten, die Gebarung (Lastschriften, Zahlungen und alle sonstigen ohne Rücksicht aus welchem Anlaß entstandenen Gutschriften) in laufender Rechnung zusammengefaßt zu verbuchen.
 (2) Bei den anderen als den im Abs. 1 genannten Abgaben ist die Gebarung für jeden Abgabepflichtigen, bei Gesamtschuldverhältnissen für die Gesamtheit der zur Zahlung Verpflichteten, nach den einzelnen Abgaben getrennt oder zusammengefaßt, jedoch abgesondert von den im Abs. 1 genannten Abgaben zu verbuchen.
-(3) Die Gebarung der Gewerbesteuer ist insoweit jeweils voneinander getrennt zu verbuchen, als mehrere Gewerbebetriebe unterhalten werden oder der einheitliche Steuermeßbetrag gemäß § 30 Abs. 1 Gewerbesteuergesetz 1953, BGBl. Nr. 2/1954, zu zerlegen ist. Die Gebarung der vom Grundsteuermeßbetrag oder vom Einheitswert wirtschaftlicher Einheiten oder Untereinheiten des Grundbesitzes unmittelbar abhängigen Abgaben oder Beiträge ist getrennt nach diesen wirtschaftlichen Einheiten oder Untereinheiten sowie abgesondert von der Gebarung der übrigen Abgaben zu verbuchen. Im Fall des Wechsels von unbeschränkter und beschränkter Steuerpflicht ist die Gebarung der hievon betroffenen Abgaben je nachdem, ob sie sich auf Zeiträume oder Zeitpunkte vor oder nach diesem Wechsel beziehen, getrennt voneinander zu verbuchen. Die Gebarung der im Finanzstrafverfahren verhängten Geldstrafen und Wertersätze und der hiebei angefallenen sonstigen Geldansprüche ist von der Gebarung der Abgaben getrennt zu verbuchen.
+(3) Die Gebarung der vom Grundsteuermeßbetrag oder vom Einheitswert wirtschaftlicher Einheiten oder Untereinheiten des Grundbesitzes unmittelbar abhängigen Abgaben oder Beiträge ist getrennt nach diesen wirtschaftlichen Einheiten oder Untereinheiten sowie abgesondert von der Gebarung der übrigen Abgaben zu verbuchen. Im Fall des Wechsels von unbeschränkter und beschränkter Steuerpflicht ist die Gebarung der hievon betroffenen Abgaben je nachdem, ob sie sich auf Zeiträume oder Zeitpunkte vor oder nach diesem Wechsel beziehen, getrennt voneinander zu verbuchen. Die Gebarung der im Finanzstrafverfahren verhängten Geldstrafen und Wertersätze und der hiebei angefallenen sonstigen Geldansprüche ist von der Gebarung der Abgaben getrennt zu verbuchen.
 (4) Bei Vorliegen eines Gesamtschuldverhältnisses ist eine im Sinn des Abs. 1 oder 2 zusammengefaßte Verbuchung der Gebarung mit der Gebarung der vom Gesamtschuldverhältnis nicht umfaßten Abgaben insoweit zulässig, als zumindest einer der Gesamtschuldner alle diese Abgaben schuldet.
 (5) In den Fällen des § 19 Abs. 2 ist die Gebarung der Abgaben der Personenvereinigung (Personengemeinschaft) auch nach erfolgter Beendigung zusammengefaßt zu verbuchen.
 
@@ -1796,7 +1769,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (2) Die Mahnung wird durch Zustellung eines Mahnschreibens (Mahnerlagscheines) vollzogen, in dem der Abgabepflichtige unter Hinweis auf die eingetretene Vollstreckbarkeit aufgefordert wird, die Abgabenschuld binnen zwei Wochen, von der Zustellung an gerechnet, zu bezahlen (Mahnklausel). Ein Nachweis der Zustellung des Mahnschreibens ist nicht erforderlich; bei Postversand wird die Zustellung des Mahnschreibens am dritten Tag nach der Aufgabe zur Post vermutet.
 (3) Bei Abgabenschuldigkeiten, die durch Postauftrag eingezogen werden sollen, gilt der Postauftrag als Mahnung.
 (4) Eine Mahnung ist nicht erforderlich,
-- a) wenn dem Abgabepflichtigen spätestens eine Woche vor dem Eintritt der Fälligkeit oder, wenn eine Mahnung bis dahin nicht erfolgt sein sollte, spätestens eine Woche vor dem Ablauf einer gesetzlich zustehenden oder durch Bescheid zuerkannten Zahlungsfrist eine Verständigung (Buchungsmitteilung, Lastschriftanzeige) zugesendet wurde, die ihn über Art, Höhe und Zeitpunkt der Zahlungsverpflichtung unterrichtet;
+- a) wenn dem Abgabepflichtigen spätestens eine Woche vor dem Eintritt der Fälligkeit oder, wenn eine Mahnung bis dahin nicht erfolgt sein sollte, spätestens eine Woche vor dem Ablauf einer gesetzlich zustehenden oder durch Bescheid zuerkannten Zahlungsfrist eine Verständigung (Buchungsmitteilung, Lastschriftanzeige) zugesendet wurde, die ihn über Art, Höhe und Zeitpunkt der Zahlungsverpflichtung unterrichtet oder der Abgabepflichtige auf elektronischem Wege (§ 98 Abs. 2) davon in Kenntnis gesetzt wurde, dass auf dem Abgabenkonto Buchungen erfolgt sind;
 - b) wenn eine vom Abgabepflichtigen oder von dem zur Einbehaltung und Abfuhr Verpflichteten selbst zu berechnende Abgabe zum Fälligkeitstag nicht entrichtet wurde;
 - c) insoweit der Zeitpunkt der Entrichtung einer Abgabe durch Bewilligung einer Zahlungserleichterung oder einer Aussetzung der Einhebung hinausgeschoben wurde;
 - d) insoweit ein Ansuchen um Zahlungserleichterungen oder ein Antrag auf Aussetzung der Einhebung abgewiesen wurde;
@@ -1814,14 +1787,14 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 ## § 228
 <!-- {"label":"§ 228","id":"NOR40145079","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 228. Auf Abgabenschuldigkeiten, die infolge einer Umbuchung gemäß § 214 Abs. 7, einer Rückzahlung gemäß § 241 Abs. 1 oder deswegen wiederaufleben, weil eine unrichtige oder nachträglich unrichtig gewordene Verbuchung der Gebarung rückgängig gemacht wird, ist § 227 mit Ausnahme des Abs. 4 anzuwenden. Eine Mahnung ist jedoch nicht erforderlich, wenn dem Abgabepflichtigen spätestens eine Woche vor dem Ablauf der Nachfrist gemäß § 210 Abs. 5 eine Verständigung (Buchungsmitteilung, Lastschriftanzeige) zugesendet wurde, die ihn über Art, Höhe und Zeitpunkt der Zahlungsverpflichtung unterrichtet.
+§ 228. Auf Abgabenschuldigkeiten, die infolge einer Umbuchung gemäß § 214 Abs. 7, einer Rückzahlung gemäß § 241 Abs. 1 oder deswegen wiederaufleben, weil eine unrichtige oder nachträglich unrichtig gewordene Verbuchung der Gebarung rückgängig gemacht wird, ist § 227 mit Ausnahme des Abs. 4 anzuwenden. Eine Mahnung ist jedoch nicht erforderlich, wenn dem Abgabepflichtigen spätestens eine Woche vor dem Ablauf der Nachfrist gemäß § 210 Abs. 5 eine Verständigung (Buchungsmitteilung, Lastschriftanzeige) zugesendet wurde, die ihn über Art, Höhe und Zeitpunkt der Zahlungsverpflichtung unterrichtet oder der Abgabepflichtige auf elektronischem Wege (§ 98 Abs. 2) davon in Kenntnis gesetzt wurde, dass auf dem Abgabenkonto Buchungen erfolgt sind.
 
 ## § 229
 <!-- {"label":"§ 229","id":"NOR40145080","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
+**D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.**
 **1. Rückstandsausweis.**
-§ 229. Als Grundlage für die Einbringung ist über die vollstreckbar gewordenen Abgabenschuldigkeiten ein Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Abgabepflichtigen, den Betrag der Abgabenschuld, zergliedert nach Abgabenschuldigkeiten, und den Vermerk zu enthalten, daß die Abgabenschuld vollstreckbar geworden ist (Vollstreckbarkeitsklausel). Der Rückstandsausweis ist Exekutionstitel für das finanzbehördliche und gerichtliche Vollstreckungsverfahren.
+§ 229. Als Grundlage für die Einbringung ist über die vollstreckbar gewordenen Abgabenschuldigkeiten ein Rückstandsausweis elektronisch oder in Papierform auszustellen. Dieser hat Namen und Anschrift des Abgabepflichtigen, den Betrag der Abgabenschuld, zergliedert nach Abgabenschuldigkeiten, und den Vermerk zu enthalten, daß die Abgabenschuld vollstreckbar geworden ist (Vollstreckbarkeitsklausel). Der Rückstandsausweis ist Exekutionstitel für das finanzbehördliche und gerichtliche Vollstreckungsverfahren.
 
 ## § 229a
 <!-- {"label":"§ 229a","id":"NOR40115720","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
@@ -2412,11 +2385,6 @@ eingebrachter Antrag gemäß § 303 Abs. 1 zugrunde liegt.
 
 § 305. (1) Die Entscheidung über die Wiederaufnahme des Verfahrens steht der Abgabenbehörde zu, die den Bescheid in erster Instanz erlassen hat. Ist im abgeschlossenen Verfahren die Zuständigkeit gemäß § 311 Abs. 4 auf die Abgabenbehörde zweiter Instanz übergegangen, so steht die Entscheidung über die Wiederaufnahme des Verfahrens der Abgabenbehörde erster Instanz zu.
 (2) Wenn die Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, steht die Entscheidung über die Wiederaufnahme der zuletzt zuständig gewordenen Abgabenbehörde zu.
-
-## § 306
-<!-- {"label":"§ 306","id":"NOR12044081","since":"1962-01-01"} -->
-
-§ 306. Zwecks Beurteilung der Frage, ob das Verfahren wiederaufzunehmen ist, sind frühere Ermittlungen und Beweisaufnahmen, die durch die Wiederaufnahmsgründe nicht betroffen werden, keinesfalls zu wiederholen.
 
 ## § 307
 <!-- {"label":"§ 307","id":"NOR40104696","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
