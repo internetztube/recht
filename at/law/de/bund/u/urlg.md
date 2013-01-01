@@ -29,12 +29,12 @@ language_status: "official"
 - 7. Arbeitnehmer im Sinne des § 1 Abs. 1 des Theaterarbeitsgesetzes (TAG), BGBl. I. Nr. 100/2010.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12097971","since":"1995-12-01","amended_by":"BGBl. Nr. 832/1995"} -->
+<!-- {"label":"§ 2","id":"NOR40144614","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 § 2. (1) Dem Arbeitnehmer gebührt für jedes Arbeitsjahr ein ununterbrochener bezahlter Urlaub. Das Urlaubsausmaß beträgt bei einer Dienstzeit von weniger als 25 Jahren 30 Werktage und erhöht sich nach Vollendung des 25. Jahres auf 36 Werktage.
 (2) Der Anspruch auf Urlaub entsteht in den ersten sechs Monaten des ersten Arbeitsjahres im Verhältnis zu der im Arbeitsjahr zurückgelegten Dienstzeit, nach sechs Monaten in voller Höhe. Ab dem zweiten Arbeitsjahr entsteht der gesamte Urlaubsanspruch mit Beginn des Arbeitsjahres. Der Urlaubsanspruch wird durch Zeiten, in denen kein Anspruch auf Entgelt besteht, nicht verkürzt, sofern gesetzlich nicht ausdrücklich anderes bestimmt wird.
 (3) Alle Zeiten, die der Arbeitnehmer in unmittelbar vorangegangenen Arbeits(Lehr)verhältnissen zum selben Arbeitgeber zurückgelegt hat, gelten für die Erfüllung der Wartezeit, die Bemessung des Urlaubsausmaßes und die Berechnung des Urlaubsjahres als Dienstzeiten.
-(4) Durch Kollektivvertrag oder Betriebsvereinbarung kann anstelle des Arbeitsjahres das Kalenderjahr oder ein anderer Jahreszeitraum als Urlaubsjahr vereinbart werden. Solche Vereinbarungen können abweichend von § 12 vorsehen, daß
+(4) Durch Kollektivvertrag, Betriebsvereinbarung oder in Betrieben ohne Betriebsrat durch schriftliche Einzelvereinbarung kann anstelle des Arbeitsjahres das Kalenderjahr oder ein anderer Jahreszeitraum als Urlaubsjahr vereinbart werden. Solche Vereinbarungen können abweichend von § 12 vorsehen, daß
 - 1. Arbeitnehmer, deren Arbeitsvertrag im laufenden Urlaubsjahr begründet wurde und welche die Wartezeit zu Beginn des neuen Urlaubsjahres noch nicht erfüllt haben, für jeden begonnenen Monat ein Zwölftel des Jahresurlaubes erhalten; ist die Wartezeit erfüllt, gebührt der volle Urlaub;
 - 2. ein höheres Urlaubsausmaß erstmals in jenem Kalenderjahr (Jahreszeitraum) gebührt, in das (in den) der überwiegende Teil des Arbeitsjahres fällt;
 - 3. die Ansprüche der zu Beginn des neuen Urlaubsjahres mindestens ein Jahr beim selben Arbeitgeber beschäftigten Arbeitnehmer für den Umstellungszeitraum gesondert berechnet werden.
@@ -121,10 +121,10 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 1 jene Arbeitszeit zugru
 (6) Für den Zusatzurlaub bei Nachtschwerarbeit gilt § 10a.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR12116511","since":"2000-01-01","amended_by":"BGBl. I Nr. 181/1999"} -->
+<!-- {"label":"§ 10a","id":"NOR40144615","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Zusatzurlaub bei Nachtschwerarbeit**
-§ 10a. (1) Arbeitnehmer haben für jedes Arbeitsjahr, in dem sie mindestens 50mal in der Zeit zwischen 22,00 Uhr und 6,00 Uhr mindestens sechs Stunden Schwerarbeit im Sinne des Art. VII Abs. 2, einer Verordnung gemäß Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, geleistet haben, Anspruch auf Zusatzurlaub im Ausmaß von zwei Werktagen. Der Anspruch auf Zusatzurlaub erhöht sich auf vier Werktage, wenn sie fünf Jahre, und auf sechs Werktage, wenn sie 15 Jahre solche Arbeiten geleistet haben.
+§ 10a. (1) Arbeitnehmer haben für jedes Arbeitsjahr, in dem sie mindestens 50mal in der Zeit zwischen 22,00 Uhr und 6,00 Uhr mindestens sechs Stunden Schwerarbeit im Sinne des Art. VII Abs. 2 oder 4, einer Verordnung gemäß Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, geleistet haben, Anspruch auf Zusatzurlaub im Ausmaß von zwei Werktagen. Der Anspruch auf Zusatzurlaub erhöht sich auf vier Werktage, wenn sie fünf Jahre, und auf sechs Werktage, wenn sie 15 Jahre solche Arbeiten geleistet haben.
 (1a) Hat ein Arbeitnehmer in einem Urlaubsjahr weniger als 50mal, mindestens jedoch 40mal Nachtschwerarbeit geleistet, hat er für dieses Urlaubsjahr Anspruch auf einen Zusatzurlaub in dem sich nach Abs. 1 ergebenden Ausmaß, wenn er in diesem und im unmittelbar vorangegangenen Urlaubsjahr insgesamt mindestens 100mal Nachtschwerarbeit geleistet hat.
 (1b) Hat ein Arbeitnehmer zusätzlich zu Nachtschwerarbeit, die zu einem Zusatzurlaub nach Abs. 1 oder Abs. 1a geführt hat, mindestens 50mal Nachtschwerarbeit geleistet, gebührt ihm ein zusätzlicher Urlaubstag.
 (1c) In jedem Urlaubsjahr gebührt jedoch nur ein zusätzlicher Urlaubstag nach Abs. 1b. Nachtschwerarbeit darf für die Berechnung eines Zusatzurlaubs nur einmal herangezogen werden. Drei Jahre nach Ablauf des Urlaubsjahres, in dem Nachtschwerarbeit geleistet wurde, ist diese Nachtschwerarbeit bei der Berechnung eines Zusatzurlaubs nach Abs. 1b nicht mehr heranzuziehen.
@@ -135,7 +135,7 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 1 jene Arbeitszeit zugru
 (6) Für die Bemessung des Urlaubsausmaßes werden nur volle Arbeitsjahre berücksichtigt. Nicht volle Arbeitsjahre werden voll berücksichtigt, wenn die Voraussetzungen der Abs. 1 und 5 erfüllt sind.
 (7) Dem Arbeitnehmer gebührt eine Entschädigung in der höhe des noch ausstehenden Urlaubsentgeltes, wenn das Arbeitsverhältnis nach Entstehung des Anspruches auf Zusatzurlaub, jedoch vor dessen Verbrauch endet. Die Entschädigung gebührt nicht, wenn der Arbeitnehmer ohne wichtigen Grund vorzeitig austritt.
 (8) Dem Arbeitnehmer gebührt eine Abfindung in der Höhe des halben Urlaubsentgelts, wenn er im Arbeitsjahr mindestens 25mal Nachtschwerarbeit geleistet hat und das Arbeitsverhältnis durch Kündigung seitens des Arbeitgebers, einvernehmliche Lösung oder durch den Tod des Arbeitnehmers endet, sofern die Voraussetzung des § 2 Abs. 2 erfüllt ist.
-(9) Der Arbeitnehmer, der in insgesamt 20 Arbeitsjahren Anspruch auf Zusatzurlaub im Sinne des Abs. 1 hatte, behält - wenn er wegen Berufskrankheit oder Arbeitsunfall nicht mehr Nachtschwerarbeit leisten kann - den Anspruch auf Zusatzurlaub in dem vor der Erkrankung oder dem Unfall zuletzt zustehenden Ausmaß. Pfändungsschutz
+(9) Der Arbeitnehmer, der in insgesamt 20 Arbeitsjahren Anspruch auf Zusatzurlaub im Sinne des Abs. 1 hatte, behält – wenn er wegen Berufskrankheit oder Arbeitsunfall nicht mehr Nachtschwerarbeit leisten kann – den Anspruch auf Zusatzurlaub in dem vor der Erkrankung oder dem Unfall zuletzt zustehenden Ausmaß. Pfändungsschutz
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12097982","since":"1991-12-07","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -171,15 +171,17 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 1 jene Arbeitszeit zugru
 - 5. Arbeitsverhältnisse zu Stiftungen, Anstalten oder Fonds, auf die das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40112816","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40144616","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Pflegefreistellung**
 § 16. (1) Ist der Arbeitnehmer nach Antritt des Arbeitsverhältnisses an der Arbeitsleistung
-- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden, erkrankten, nahen Angehörigen oder
-- 2. wegen der notwendigen Betreuung seines Kindes (Wahl- oder Pflegekindes) infolge Ausfalles einer Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 5 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung,
-nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum Höchstausmaß seiner regelmäßigen wöchentlichen Arbeitszeit innerhalb eines Arbeitsjahres. Als nahe Angehörige im Sinne dieses Bundesgesetzes sind der Ehegatte, der eingetragene Partner und Personen anzusehen, die mit dem Arbeitnehmer in gerader Linie verwandt sind, ferner Wahl- und Pflegekinder sowie die Person, mit der der Arbeitnehmer in Lebensgemeinschaft lebt.
-(2) Darüber hinaus besteht Anspruch auf Freistellung von der Arbeitsleistung bis zum Höchstausmaß einer weiteren regelmäßigen wöchentlichen Arbeitszeit innerhalb eines Arbeitsjahres, wenn der Arbeitnehmer den Freistellungsanspruch gemäß Abs. 1 verbraucht hat, wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (Wahl- oder Pflegekindes), welches das zwölfte Lebensjahr noch nicht überschritten hat, an der Arbeitsleistung neuerlich verhindert ist, und ihm für diesen Zeitraum der Dienstverhinderung kein Anspruch auf Entgeltfortzahlung wegen Dienstverhinderung aus wichtigen in seiner Person gelegenen Gründen auf Grund anderer gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages zusteht.
+- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten nahen Angehörigen oder
+- 2. wegen der notwendigen Betreuung seines Kindes (Wahl- oder Pflegekindes) oder eines im gemeinsamen Haushalt lebenden leiblichen Kindes des anderen Ehegatten, des eingetragenen Partners oder Lebensgefährten infolge eines Ausfalls einer Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 5 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung, oder
+- 3. wegen der Begleitung seines erkrankten Kindes (Wahl- oder Pflegekindes) oder eines im gemeinsamen Haushalt lebenden leiblichen Kindes des anderen Ehegatten, des eingetragenen Partners oder Lebensgefährten bei einem stationären Aufenthalt in einer Heil- und Pflegeanstalt, sofern das Kind das zehnte Lebensjahr noch nicht vollendet hat,
+nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum Höchstausmaß seiner regelmäßigen wöchentlichen Arbeitszeit innerhalb eines Arbeitsjahres. Als nahe Angehörige im Sinne dieses Bundesgesetzes sind der Ehegatte, der eingetragene Partner und Personen anzusehen, die mit dem Arbeitnehmer in gerader Linie verwandt sind, ferner Wahl- und Pflegekinder, im gemeinsamen Haushalt lebende leibliche Kinder des anderen Ehegatten oder des eingetragenen Partners oder Lebensgefährten sowie die Person, mit der der Arbeitnehmer in Lebensgemeinschaft lebt.
+(2) Darüber hinaus besteht Anspruch auf Freistellung von der Arbeitsleistung bis zum Höchstausmaß einer weiteren regelmäßigen wöchentlichen Arbeitszeit innerhalb eines Arbeitsjahres, wenn der Arbeitnehmer den Freistellungsanspruch gemäß Abs. 1 verbraucht hat, wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (Wahl- oder Pflegekindes) oder im gemeinsamen Haushalt lebenden leiblichen Kindes des anderen Ehegatten oder eingetragenen Partners oder Lebensgefährten, welches das zwölfte Lebensjahr noch nicht überschritten hat, an der Arbeitsleistung neuerlich verhindert ist, und ihm für diesen Zeitraum der Dienstverhinderung kein Anspruch auf Entgeltfortzahlung wegen Dienstverhinderung aus wichtigen in seiner Person gelegenen Gründen auf Grund anderer gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages zusteht.
 (3) Ist der Anspruch auf Entgeltfortzahlung bei Entfall der Arbeitsleistung aus einem der in Abs. 1 und 2 genannten Dienstverhinderungsgründe erschöpft, kann zu einem in Abs. 2 genannten Zweck Urlaub ohne vorherige Vereinbarung mit dem Arbeitgeber angetreten werden.
+(4) Im Fall der notwendigen Pflege seines erkrankten Kindes (Wahl- oder Pflegekindes) hat auch jener Arbeitnehmer Anspruch auf Freistellung von der Arbeitsleistung nach Abs. 1 Z 1, Abs. 2 und 3, der nicht mit seinem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt lebt.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12097987","since":"1976-08-04"} -->

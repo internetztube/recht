@@ -204,7 +204,7 @@ im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarb
 (3) Der Berechnung des Zuschlages ist der auf die einzelne Arbeitsstunde entfallende Normallohn zugrunde zu legen. Bei Akkord-, Stück- und Gedinglöhnen ist dieser nach dem Durchschnitt der letzten 13 Wochen zu bemessen. Durch Kollektivvertrag kann auch eine andere Berechnungsart vereinbart werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12113700","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 11","id":"NOR40144625","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Abschnitt 3**
 **Ruhepausen und Ruhezeiten**
@@ -212,7 +212,7 @@ im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarb
 § 11. (1) Beträgt die Gesamtdauer der Tagesarbeitszeit mehr als sechs Stunden, so ist die Arbeitszeit durch eine Ruhepause von mindestens einer halben Stunde zu unterbrechen. Wenn es im Interesse der Arbeitnehmer des Betriebes gelegen oder aus betrieblichen Gründen notwendig ist, können anstelle einer halbstündigen Ruhepause zwei Ruhepausen von je einer Viertelstunde oder drei Ruhepausen von je zehn Minuten gewährt werden. Eine andere Teilung der Ruhepause kann aus diesen Gründen durch Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, durch das Arbeitsinspektorat, zugelassen werden. Ein Teil der Ruhepause muß mindestens zehn Minuten betragen.
 (2) Eine Pausenregelung gemäß Abs. 1 zweiter Satz kann, sofern eine gesetzliche Betriebsvertretung besteht, nur mit deren Zustimmung getroffen werden.
 (3) Bei Arbeiten, die werktags und sonntags einen ununterbrochenen Fortgang erfordern, sind den in Wechselschichten beschäftigten Arbeitnehmern anstelle der Pausen im Sinne des Abs. 1 Kurzpausen von angemessener Dauer zu gewähren. Eine derartige Pausenregelung kann auch bei sonstiger durchlaufender mehrschichtiger Arbeitsweise getroffen werden.
-(4) Arbeitnehmern, die Nachtschwerarbeit im Sinne des Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, leisten, ist während jeder Nacht, in der diese Arbeit geleistet wird, jedenfalls eine Kurzpause von mindestens 10 Minuten zu gewähren. Mit dem Arbeitsablauf üblicherweise verbundene Unterbrechungen in der Mindestdauer von zehn Minuten, die zur Erholung verwendet werden können, können auf die Kurzpausen angerechnet werden.
+(4) Arbeitnehmern, die Nachtschwerarbeit im Sinne des Art. VII Abs. 2 oder 4, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, leisten, ist während jeder Nacht, in der diese Arbeit geleistet wird, jedenfalls eine Kurzpause von mindestens 10 Minuten zu gewähren. Mit dem Arbeitsablauf üblicherweise verbundene Unterbrechungen in der Mindestdauer von zehn Minuten, die zur Erholung verwendet werden können, können auf die Kurzpausen angerechnet werden.
 (5) Die Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, das Arbeitsinspektorat, kann eine Verkürzung der Ruhepause auf mindestens 15 Minuten zulassen, wenn es im Interesse der Arbeitnehmer gelegen oder aus betrieblichen Gründen notwendig ist. Wird die Ruhepause gemäß Abs. 1 geteilt, muß ein Teil mindestens 15 Minuten betragen.
 (6) Das Arbeitsinspektorat kann ferner für Betriebe, Betriebsabteilungen oder für bestimmte Arbeiten (zum Beispiel Fließbandarbeiten) über die Bestimmungen des Abs. 1 hinausgehende Ruhepausen anordnen, wenn die Schwere der Arbeit oder der sonstige Einfluß der Arbeit auf die Gesundheit der Arbeitnehmer dies erfordert.
 (7) Kurzpausen im Sinne der Abs. 3 und 4 sowie Ruhepausen im Sinne des Abs. 6 gelten als Arbeitszeit.
@@ -232,7 +232,7 @@ im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarb
 (4) Wenn es aus betrieblichen Gründen notwendig ist, können durch Verordnung für bestimmte Arten oder Gruppen von Betrieben oder im Einzelfall durch Bewilligung des Arbeitsinspektorates Ausnahmen von der Bestimmung des Abs. 3 zugelassen werden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40060404","since":"2004-12-31","amended_by":"BGBl. I Nr. 159/2004"} -->
+<!-- {"label":"§ 12a","id":"NOR40144626","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **ABSCHNITT 3a**
 **Nachtarbeit**
@@ -242,7 +242,7 @@ im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarb
 - 1. regelmäßig oder
 - 2. sofern der Kollektivvertrag nicht anderes vorsieht, in mindestens 48 Nächten im Kalenderjahr
 während der Nacht mindestens drei Stunden arbeiten.
-(3) Nachtschwerarbeiter im Sinne dieses Abschnittes sind Nachtarbeitnehmer, die Nachtarbeit im Sinne des Abs. 1 unter den in Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 NSchG genannten Bedingungen leisten.
+(3) Nachtschwerarbeiter im Sinne dieses Abschnittes sind Nachtarbeitnehmer, die Nachtarbeit im Sinne des Abs. 1 unter den in Art. VII Abs. 2 oder 4, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 NSchG genannten Bedingungen leisten.
 (4) Beträgt in den Fällen der Arbeitsbereitschaft gemäß § 5 die durchschnittliche tägliche Normalarbeitszeit der Nachtarbeitnehmer innerhalb eines Durchrechnungszeitraumes von 26 Wochen mehr als acht Stunden, so gebühren zusätzliche Ruhezeiten. Von der Summe aller Überschreitungen abzüglich der Summe aller Unterschreitungen der täglichen Normalarbeitszeit von acht Stunden im Durchrechnungszeitraum sind insgesamt zwei Drittel als zusätzliche Ruhezeiten zu gewähren.
 (5) Soweit nach diesem Bundesgesetz eine Tagesarbeitszeit von mehr als acht Stunden zulässig ist, darf für Nachtschwerarbeiter die durchschnittliche Arbeitszeit an Nachtarbeitstagen innerhalb eines Durchrechnungszeitraumes von 26 Wochen einschließlich der Überstunden acht Stunden nur dann überschreiten, wenn dies durch Normen der kollektiven Rechtsgestaltung zugelassen wird. In diesen Fällen gebühren zusätzliche Ruhezeiten im Gesamtausmaß der Summe aller Überschreitungen abzüglich der Summe aller Unterschreitungen der Tagesarbeitszeit von acht Stunden an Nachtarbeitstagen im Durchrechnungszeitraum.
 (6) Soweit die zusätzlichen Ruhezeiten nach Abs. 4 und 5 nicht bereits während des Durchrechnungszeitraumes gewährt werden, sind die zusätzlichen Ruhezeiten bis zum Ablauf von vier Kalenderwochen nach Ende des Durchrechnungszeitraumes, bei Schichtarbeit bis zum Ende des nächstfolgenden Schichtturnusses, zu gewähren. Jede zusätzliche Ruhezeit hat mindestens zwölf Stunden zu betragen und kann in Zusammenhang mit einer täglichen Ruhezeit nach § 12 oder einer wöchentlichen Ruhezeit nach dem Arbeitsruhegesetz, BGBl. Nr. 144/1983, gewährt werden.
