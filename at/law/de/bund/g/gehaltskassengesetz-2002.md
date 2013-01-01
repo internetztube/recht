@@ -398,7 +398,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (3) Die Delegiertenversammlung hat Richtlinien über die Gewährung freiwilliger Zuwendungen aus dem Wohlfahrts- und Unterstützungsfonds zu beschließen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40113170","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 41","id":"NOR40139472","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
 
 **Pflichtzuwendungen**
 § 41. (1) Die Gehaltskasse hat aus dem Wohlfahrts- und Unterstützungsfonds Zuschüsse zur gesetzlichen Pension an Mitglieder, ehemalige Mitglieder sowie deren Hinterbliebene zu gewähren.
@@ -410,6 +410,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 - 4. Berechnungsbasis für die Höhe des Pensionszuschusses ist grundsätzlich die Höhe der geleisteten Mitgliedsbeiträge.
 (4) Zusätzlich zu den auf dem Umlageverfahren beruhenden Pensionszuschüssen aus dem Wohlfahrts- und Unterstützungsfonds kann in den Richtlinien auch vorgesehen werden, dass mit einem Teil der Mitgliedsbeiträge eine nach dem Kapitaldeckungsverfahren errechnete Leistung gestaltet wird. Bei einer nach dem Kapitaldeckungsverfahren errechneten Leistung sind bei der Ausgestaltung die Grundsätze des Pensionskassengesetzes, BGBl. Nr. 281/1990, sowie des Betriebspensionsgesetzes, BGBl. Nr. 282/1990, zu beachten.
 (5) Die von der Delegiertenversammlung zu beschließenden Richtlinien können vorsehen, dass die konkreten Berechnungsparameter, der Zeitpunkt und das Ausmaß allfälliger Valorisierungen sowie weitere Detailregelungen vom Vorstand der Gehaltskasse festgelegt werden.
+(6) Für den Fall der Beendigung der Mitgliedschaft zur Gehaltskasse kann das ehemalige Mitglied die Übertragung des auf dem Pensionskonto nach Abs. 4 angesammelten Guthabens in eine Pensionskasse oder eine Einrichtung im Sinne des § 5 Z 4 Pensionskassengesetz, in eine betriebliche Kollektivversicherung oder Gruppenrentenversicherung eines neuen Arbeitgebers, in eine Einrichtung der zusätzlichen Pensionsversicherung nach § 479 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, oder in eine nach dem Kapitaldeckungsverfahren gestaltete Versorgungseinrichtung nach § 50 Abs. 3 der Rechtsanwaltsordnung (RAO), RGBl. Nr. 96/1868, verlangen. Im Fall des Beginns der Mitgliedschaft zur Gehaltskasse kann das Mitglied die Überweisung von Unverfallbarkeitsbeträgen nach den §§ 5 oder 6c des Betriebspensionsgesetzes (BPG), BGBl. Nr. 282/1990, oder eines Betrages aus einer Einrichtung der zusätzlichen Pensionsversicherung nach § 479 ASVG in die Versorgungsleistung nach Abs. 4 verlangen. Die näheren Bestimmungen für die Übertragung oder Überweisung sind in den Richtlinien festzulegen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40026056","since":"2002-01-01"} -->
