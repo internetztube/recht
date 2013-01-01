@@ -43,6 +43,29 @@ language_status: "official"
 - 6. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
 in österreichisches Recht umgesetzt.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40141357","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
+
+**Geltungsbereich**
+§ 3. (1) Die Gesundheits- und Krankenpflegeberufe dürfen nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
+(2) Auf die Ausübung dieser Berufe findet die Gewerbeordnung 1994, BGBl. Nr. 194, keine Anwendung.
+(3) Hilfeleistungen in der Nachbarschafts-, Familien- und Haushaltshilfe sowie die der Gewerbeordnung 1994 unterliegenden Tätigkeiten der Fußpfleger, Kosmetiker und Masseure werden durch dieses Bundesgesetz nicht berührt.
+(4) Durch dieses Bundesgesetz werden das 1. Apothekengesetz, RGBl. Nr. 5/1907,
+- 2. Ärztegesetz 1998 – ÄrzteG 1998, BGBl. I Nr. 169,
+- 3. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
+- 4. Hebammengesetz – HebG, BGBl. Nr. 310/1994,
+- 5. Kardiotechnikergesetz – KTG, BGBl. I Nr. 96/1998,
+- 5a. Medizinische Assistenzberufe-Gesetz – MABG, BGBl. I Nr. 89/2012,
+- 6. Medizinischer Masseur- und Heilmasseurgesetz – MMHmG, BGBl. I Nr. 169/2002,
+- 7. MTF-SHD-G, BGBl. Nr. 102/1961,
+- 8. MTD-Gesetz, BGBl. Nr. 460/1992,
+- 8a. Musiktherapiegesetz – MuthG, BGBl. I Nr. 93/2008,
+- 9. Psychologengesetz, BGBl. Nr. 360/1990,
+- 10. Psychotherapiegesetz, BGBl. Nr. 361/1990,
+- 11. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
+nicht berührt.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 57/2008)
+
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40113497","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
 
@@ -257,7 +280,7 @@ Tätigkeiten.
 - 3. die Verabreichung von Sauerstoff.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40097130","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 15","id":"NOR40141358","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **Mitverantwortlicher Tätigkeitsbereich**
 § 15. (1) Der mitverantwortliche Tätigkeitsbereich umfaßt die Durchführung diagnostischer und therapeutischer Maßnahmen nach ärztlicher Anordnung.
@@ -275,8 +298,9 @@ Tätigkeiten.
 (6) Im Rahmen des mitverantwortlichen Tätigkeitsbereiches sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe ärztlicher Anordnungen gemäß Abs. 1 bis 4 folgende Tätigkeiten weiter zu übertragen und die Aufsicht über deren Durchführung wahrzunehmen:
 - 1. an Angehörige der Pflegehilfe sowie an Teilnehmer eines Pflegehilfelehrganges im Rahmen der praktischen Ausbildung Tätigkeiten gemäß § 84 Abs. 4,
 - 2. an Schüler einer Schule für Gesundheits- und Krankenpflege im Rahmen der praktischen Ausbildung Tätigkeiten des mitverantwortlichen Tätigkeitsbereiches,
-- 3. an Rettungssanitäter gemäß SanG Tätigkeiten im Rahmen des Krankenanstaltenpraktikums der Ausbildung zum Notfallsanitäter und
-- 4. an Notfallsanitäter mit allgemeiner Notfallkompetenz Arzneimittellehre gemäß SanG Tätigkeiten im Rahmen des Krankenanstaltenpraktikums der Ausbildung in der allgemeinen Notfallkompetenz Venenzugang und Infusion.
+- 3. an Rettungssanitäter gemäß SanG Tätigkeiten im Rahmen des Krankenanstaltenpraktikums der Ausbildung zum Notfallsanitäter,
+- 4. an Notfallsanitäter mit allgemeiner Notfallkompetenz Arzneimittellehre gemäß SanG Tätigkeiten im Rahmen des Krankenanstaltenpraktikums der Ausbildung in der allgemeinen Notfallkompetenz Venenzugang und Infusion,
+- 5. an Angehörige der Operationsassistenz und der Ordinationsassistenz oder in Ausbildung zu diesen medizinischen Assistenzberufen stehende Personen im Rahmen der praktischen Ausbildung Tätigkeiten gemäß §§ 8 und 9 MABG.
 (7) Im Rahmen des mitverantwortlichen Tätigkeitsbereichs sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe ärztlicher Anordnungen gemäß Abs. 1 bis 4 folgende Tätigkeiten im Einzelfall an Personen gemäß § 3b und § 3c weiter zu übertragen:
 - 1. Verabreichung von Arzneimitteln,
 - 2. Anlegen von Bandagen und Verbänden,
