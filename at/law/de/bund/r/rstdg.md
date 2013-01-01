@@ -813,7 +813,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40134084","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 66","id":"NOR40145654","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Gehalt des Richters**
 § 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -844,7 +844,7 @@ Ein festes Gehalt gebührt:
 (Anm.: Z 2 aufgehoben durch BGBl. I Nr. 140/2011)
 - 3. wenn der Richter während eines gegen ihn laufenden Disziplinarverfahrens aus dem Dienstverhältnis austritt.
 (8) § 10 Abs. 1 des Gehaltsgesetzes 1956 ist auf Richter mit der Maßgabe anzuwenden, daß an die Stelle des in Z 1 angeführten Hemmungsgrundes folgende Hemmungsgründe treten:
-- 1. Disziplinarerkenntnis, das auf Ausschließung von der Vorrückung lautet; die Hemmung gilt für die im Erkenntnis bestimmte Zeit und beginnt mit dem der Einleitung des Disziplinarverfahrens nächstfolgenden 1. Jänner oder 1. Juli,
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 120/2012)
 - 2. Verhängung einer Disziplinarstrafe, wenn der Richter während des Disziplinarverfahrens vom Dienst suspendiert war; die Hemmung gilt für die Zeit der Suspendierung,
 - 3. eine auf „nicht entsprechend” lautende Gesamtbeurteilung; die Hemmung beginnt mit dem Zeitpunkt der Rechtskraft der Gesamtbeurteilung; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die die Gesamtbeurteilung auf „nicht entsprechend” lautet.
 § 10 Abs. 2 und 3 des Gehaltsgesetzes 1956 ist auf die in den Z 1 bis 3 angeführten Fälle anzuwenden.
@@ -955,22 +955,19 @@ Ein festes Gehalt gebührt:
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40125872","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 72","id":"NOR40145655","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Urlaubsausmaß**
-§ 72. (1) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 200 Stunden. Das Urlaubsausmaß erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag vor dem 1. Juli liegt, auf 240 Stunden. Liegt der 43. Geburtstag im betreffenden Kalenderjahr nach dem 30. Juni, erhöht sich das Urlaubsausmaß ab dem darauf folgenden Kalenderjahr.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
-(4) In dem Kalenderjahr, in dem das öffentlich-rechtliche Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Urlaub. In den ersten sechs Monaten des Dienstverhältnisses darf nur der der Dauer des Dienstverhältnisses entsprechende anteilige Erholungsurlaub verbraucht werden.
-(5) Der Anspruch auf Erholungsurlaub vermindert sich für jenes Kalenderjahr, in das Zeiten
-- 1. eines Karenzurlaubes oder einer Karenz,
-- 2. einer Außerdienststellung,
-- 3. einer Dienstfreistellung gemäß § 75d Abs. 2 oder § 75e Abs. 1 Z 2 oder
-- 4. eines zeitlichen Ruhestandes wegen Mitgliedschaft zu einem unabhängigen Verwaltungssenat
-fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht worden ist - in dem Ausmaß, das dem um diese Zeiten verkürzten Kalenderjahr entspricht.
-(6) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 4 und 5 Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
-(7) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Einem Urlaubstag entsprechen dabei acht Stunden. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß den Abs. 4 oder 5 ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 147/2008)
+§ 72. (1) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 200 Stunden. Das Urlaubsausmaß erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag vor dem 1. Juli liegt, auf 240 Stunden. Liegt der 43. Geburtstag in diesem Kalenderjahr nach dem 30. Juni, erhöht sich das Urlaubsausmaß ab dem darauf folgenden Kalenderjahr.
+(2) In dem Kalenderjahr, in dem das öffentlich-rechtliche Dienstverhältnis begründet wird, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub. Ergeben sich bei der Ermittlung des Urlaubsanspruchs Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
+(3) Das in Abs. 1 und § 72a ausgedrückte Urlaubsausmaß ändert sich entsprechend, wenn die Auslastung einer Richterin oder eines Richters gemäß § 75d Abs. 3, § 76a oder § 76b ermäßigt ist.
+(4) Anlässlich jeder Verfügung einer Änderung im Sinne des Abs. 3 ist das gemäß Abs. 1 und § 72a ausgedrückte Urlaubsausmaß für das jeweilige Kalenderjahr entsprechend der über das gesamte Kalenderjahr gemessenen durchschnittlichen Auslastung neu zu berechnen. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
+(5) Fallen in ein Kalenderjahr Zeiten
+- 1. eines Karenzurlaubs, einer Außerdienststellung oder einer Dienstfreistellung gemäß § 75d Abs. 1 oder 2 oder § 75e Abs. 1 Z 2,
+- 2. einer Karenz nach dem MSchG oder nach dem VKG oder
+- 3. einer ungerechtfertigten Abwesenheit vom Dienst,
+so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer dieser Zeiten verkürzten Kalenderjahr entspricht. In den Fällen der Z 1 tritt die Aliquotierung bereits ab dem Zeitpunkt der jeweiligen Verfügung und im Fall der Z 2 ab Antritt ein.
+(6) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Einem Urlaubstag entsprechen dabei bei Vollauslastung acht Stunden, bei Teilauslastung der dem Ausmaß der Auslastung entsprechende Teil davon. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 2 bis 5 ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
 
 ## § 72a
 <!-- {"label":"§ 72a","id":"NOR40120922","since":"2011-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
@@ -987,10 +984,10 @@ fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht w
 (3) (Anm.: aufgehoben durch Art. IV Z 3 BG, BGBl. Nr. 395/1984)
 
 ## § 72b
-<!-- {"label":"§ 72b","id":"NOR40103832","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 72b","id":"NOR40145656","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Erkrankung während des Erholungsurlaubes**
-§ 72b. (1) Erkrankt der Richter während des Erholungsurlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so sind, wenn die Erkrankung länger als drei Kalendertage gedauert hat, so viele Stunden auf das Urlaubsausmaß nicht anzurechnen, wie der Richter durch die Erkrankung an der Ausübung seiner Tätigkeit verhindert war. § 72 Abs. 7 ist anzuwenden.
+§ 72b. (1) Erkrankt der Richter während des Erholungsurlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so sind, wenn die Erkrankung länger als drei Kalendertage gedauert hat, so viele Stunden auf das Urlaubsausmaß nicht anzurechnen, wie der Richter durch die Erkrankung an der Ausübung seiner Tätigkeit verhindert war. § 72 Abs. 6 ist anzuwenden.
 (2) Der Richter hat der Dienststelle, die den Erholungsurlaub festlegt, nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Richter zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig, wenn sie unmittelbar nach Wegfall des Hindernisgrundes nachgeholt wird. Beim Wiederantritt des Dienstes hat der Richter ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn und Dauer der Dienstunfähigkeit vorzulegen. Erkrankt der Richter während eines Erholungsurlaubes im Ausland, so ist dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beizufügen, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung (stationär oder ambulant) in einer Krankenanstalt erfolgte und hiefür eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Richter diesen Verpflichtungen in zumutbarer Zeit und Weise nicht nach, so ist Abs. 1 nicht anzuwenden.
 (3) Erkrankt ein Richter, der während eines Erholungsurlaubes eine dem Erholungszwecke des Urlaubes widersprechende Erwerbstätigkeit ausübt, so ist Abs. 1 nicht anzuwenden, wenn die Erkrankung mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für den Richter, der infolge eines Unfalles dienstunfähig war.
@@ -1033,22 +1030,22 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 - 3. die kraft Gesetzes eintreten.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40103834","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 75a","id":"NOR40145657","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte**
-§ 75a. (1) Die Zeit eines Karenzurlaubes ist, soweit bundesgesetzlich nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
-(2) Abweichend von Abs. 1 ist die Zeit eines Karenzurlaubes für Rechte, die von der Dauer des Dienstverhältnisses abhängen, in den nachstehend angeführten Fällen bis zum jeweils angeführten zeitlichen Höchstausmaß zu berücksichtigen,
-- 1. wenn der Karenzurlaub kraft Gesetzes eintritt: für die Dauer des Anlasses des Karenzurlaubes;
+§ 75a. (1) Die Zeit eines Karenzurlaubs ist, soweit bundesgesetzlich nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
+(2) Abweichend von Abs. 1 ist die Zeit eines Karenzurlaubs in den nachstehend angeführten Fällen bis zum jeweils angeführten zeitlichen Höchstausmaß für die Vorrückung zu berücksichtigen:
+- 1. wenn der Karenzurlaub kraft Gesetzes eintritt: für die Dauer des Anlasses des Karenzurlaubs;
 - 2. wenn der Karenzurlaub
-  - a) zur Ausbildung des Richters oder Staatsanwalts für seine dienstliche Verwendung gewährt worden ist: höchstens drei Jahre;
+  - a) zur Ausbildung der Richterin oder des Richters für ihre oder seine dienstliche Verwendung gewährt worden ist: höchstens drei Jahre;
   - b) zur
     - aa) Begründung eines Dienstverhältnisses gemäß den §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
     - bb) Teilnahme an Partnerschaftsprojekten im Rahmen von Außenhilfsprogrammen der Europäischen Union (insbesondere so genannten Twinning-Projekten) oder
     - cc) Begründung eines Dienstverhältnisses zu einer anderen inländischen Gebietskörperschaft, zu einem inländischen Gemeindeverband oder zu einer vergleichbaren Einrichtung eines Staates, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist,
 gewährt worden ist: insgesamt höchstens fünf Jahre;
   - c) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, gewährt worden ist: höchstens zehn Jahre.
-(3) In den Fällen des Abs. 2 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages. Ein solcher Antrag ist bei sonstiger Unwirksamkeit spätestens ein Jahr nach Beendigung des Karenzurlaubes zu stellen.
-(4) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 2 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
+(3) Die Zeit eines Karenzurlaubs gemäß Abs. 2 ist bis zum dort angeführten Höchstausmaß auf Antrag für die ruhegenussfähige Bundesdienstzeit zu berücksichtigen.
+(4) Zeiten eines früheren Karenzurlaubs, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 2 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubs, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
 ## § 75b
 <!-- {"label":"§ 75b","id":"NOR40109064","since":"2009-08-19","amended_by":"BGBl. I Nr. 76/2009"} -->
@@ -1102,11 +1099,11 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages des Richters gemäß § 22 GehG ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß.
 
 ## § 75e
-<!-- {"label":"§ 75e","id":"NOR40115596","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 75e","id":"NOR40145659","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Familienhospizfreistellung**
 § 75e. (1) Dem Richter ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 76b Abs. 2 sowie eines Schwiegerkindes oder von Wahl- oder Pflegeeltern oder von Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
-- 1. Ermäßigung des regelmäßigen Dienstes auf die Hälfte (Herabsetzung der Auslastung) unter anteiliger Kürzung seiner Bezüge oder
+- 1. Ermäßigung des regelmäßigen Dienstes bis auf die Hälfte (Herabsetzung der Auslastung) unter anteiliger Kürzung seiner Bezüge oder
 - 2. gänzliche Dienstfreistellung gegen Entfall der Bezüge
 zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1 bis 3 anzuwenden. Dem Richter ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
 (2) Der Richter hat sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen des Dienstgebers ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
@@ -1114,11 +1111,11 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 (4) Die Richterin oder der Richter hat für Kinder ihrer eingetragenen Partnerin oder seines eingetragenen Partners nach Maßgabe der Abs. 1 bis 3 insoweit Anspruch auf Familienhospizfreistellung, als kein Elternteil für die Begleitung oder Betreuung zur Verfügung steht.
 
 ## § 75f
-<!-- {"label":"§ 75f","id":"NOR40125874","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 75f","id":"NOR40145660","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Frühkarenzurlaub für Väter**
-§ 75f. (1) Dem Richter ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 5 Abs. 1 und 2 MSchG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Karenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Kind und der Mutter im gemeinsamen Haushalt lebt und keine wichtigen dienstlichen Interessen entgegenstehen. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden ist, gelten die im § 5 Abs. 1 und 2 MSchG festgelegten Fristen sinngemäß.
-(2) Der Richter hat Beginn und Dauer des Karenzurlaubes spätestens zwei Monate vor dem voraussichtlichen Geburtstermin bekanntzugeben und in weiterer Folge die anspruchsbegründenden sowie die anspruchsbeendenden Umstände darzulegen.
+§ 75f. (1) Dem Richter ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes oder, im Fall von Mehrlingsgeburten, seiner Kinder bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 5 Abs. 1 und 2 MSchG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Karenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Kind (den Kindern) und der Mutter im gemeinsamen Haushalt lebt. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden ist, gelten die im § 5 Abs. 1 und 2 MSchG festgelegten Fristen sinngemäß.
+(2) Der Richter hat Beginn und Dauer des Karenzurlaubs spätestens eine Woche vor dem beabsichtigten Antritt zu melden und die anspruchsbegründenden sowie die anspruchsbeendenden Umstände unverzüglich darzulegen.
 (3) Der Karenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind und der Mutter aufgehoben wird.
 (4) Die Zeit des Karenzurlaubs ist in dienst-, besoldungs- und pensionsrechtlicher Hinsicht wie die Zeit einer Karenz nach dem VKG zu behandeln.
 
@@ -1130,14 +1127,14 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 (2) Konnte ein Richter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Richter aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 75c Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Richter nicht zumutbar ist.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40125876","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 76a","id":"NOR40145661","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Herabsetzung der Auslastung**
 § 76a. (1) Der regelmäßige Dienst des Richters ist auf seinen Antrag zur Pflege
 - 1. eines eigenen Kindes,
 - 2. eines Wahl- oder Pflegekindes oder
 - 3. eines sonstigen Kindes, das dem Haushalt des Richters angehört und für dessen Unterhalt überwiegend er und (oder) sein Ehegatte aufkommt,
-auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
+bis auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (2) Die Herabsetzung der Auslastung nach Abs. 1 darf nur - ausgenommen im Falle des § 76c Abs. 5 - für mindestens ein Jahr und längstens bis zum Schuleintritt des Kindes bewilligt werden.
 (3) Diese Herabsetzung der Auslastung ist nur zulässig, wenn
 - 1. das Kind noch nicht schulpflichtig ist,
@@ -1147,9 +1144,9 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Abweichend von Abs. 2 und 3 ist eine Herabsetzung der Auslastung zur Pflege oder Betreuung eines im gemeinsamen Haushalt lebenden behinderten Kindes, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, bezogen wird, auch nach dem Schuleintritt des Kindes oder über den Schuleintritt des Kindes hinaus zu gewähren. Der gemeinsame Haushalt nach Abs. 3 Z 2 besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR12117535","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 76b","id":"NOR40145662","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
-§ 76b. (1) Der regelmäßige Dienst des Richters kann auf seinen Antrag auf die Hälfte ermäßigt werden (Herabsetzung der Auslastung), wenn
+§ 76b. (1) Der regelmäßige Dienst des Richters kann auf seinen Antrag bis auf die Hälfte ermäßigt werden (Herabsetzung der Auslastung), wenn
 - 1. dies zur Pflege oder Betreuung naher Angehöriger oder zur Betreuung eines schulpflichtigen Kindes (§ 76a Abs. 1) notwendig ist und
 - 2. wichtige dienstliche Interessen nicht entgegenstehen.
 (2) Nahe Angehörige im Sinne des Abs. 1 sind die im § 75c Abs. 2 genannten Personen und die Schwiegereltern.
@@ -1166,13 +1163,13 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40134087","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 76d","id":"NOR40145663","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
-§ 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im halben Ausmaß, wenn
-- 1. seine Auslastung nach den §§ 75e, 76a oder 76b auf die Hälfte herabgesetzt worden ist oder
+§ 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im aliquoten Ausmaß, wenn
+- 1. seine Auslastung nach den §§ 75e, 76a oder 76b herabgesetzt worden ist oder
 - 2. er eine Teilauslastung nach dem MSchG oder nach dem VKG in Anspruch nimmt.
 Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Maßnahme nach der Z 1 oder 2 gilt.
-(2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 halbierten Bezüge, für den Zeitraum der gänzlichen Dienstfreistellung nach § 75e Abs. 1 Z 2 ist kein Pensionsbeitrag zu leisten.
+(2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 aliquotierten Bezüge, für den Zeitraum der gänzlichen Dienstfreistellung nach § 75e Abs. 1 Z 2 ist kein Pensionsbeitrag zu leisten.
 (3) § 15a des Gehaltsgesetzes 1956 und § 59 Abs. 2 des Pensionsgesetzes 1965 sind mit der Maßgabe anzuwenden, daß
 - 1. an die Stelle des Begriffes der Herabsetzung der regelmäßigen Wochendienstzeit der Begriff der Herabsetzung der Auslastung und
 - 2. an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung treten.
@@ -1247,14 +1244,13 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 (4) Die vorstehenden Bestimmungen finden auf Richter des Verwaltungsgerichtshofes mit der Maßgabe Anwendung, daß das Dienstgericht die Vollversammlung des Verwaltungsgerichtshofes ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40043282","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 83","id":"NOR40145664","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
-**Versetzung in den zeitlichen Ruhestand**
-§ 83. (1) Der Richter ist in den zeitlichen Ruhestand zu versetzen, wenn
-- 1. er infolge Krankheit länger als ein Jahr vom Dienst abwesend ist oder
-- 2. er die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt oder
-- 3. mit ihm ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird.
-(2) Die Versetzung in den zeitlichen Ruhestand hat von Amts wegen nach § 91 oder auf Antrag des Richters zu erfolgen.
+**Versetzung in den Ruhestand wegen Dienstunfähigkeit**
+§ 83. (1) Die Richterin oder der Richter ist in den Ruhestand zu versetzen, wenn
+- 1. sie oder er infolge Krankheit länger als ein Jahr vom Dienst abwesend ist oder
+- 2. sie oder er die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt.
+(2) Die Versetzung in den Ruhestand wegen Dienstunfähigkeit hat von Amts wegen nach § 91 oder auf Antrag der Richterin oder des Richters zu erfolgen.
 (3) Bei Berechnung der einjährigen Dauer einer durch Krankheit verursachten Abwesenheit vom Dienst sind zwischenzeitige Abwesenheiten aus anderen Gründen nicht als Unterbrechung anzusehen. Eine zwischenzeitige Dienstleistung ist nur dann als Unterbrechung anzusehen, wenn sie mindestens die halbe Dauer der unmittelbar vorhergegangenen Zeit der Abwesenheiten vom Dienst erreicht. In diesem Fall ist das Jahr erst vom Ende dieser Dienstleistung an zu rechnen. Bei einer zwischenzeitigen Dienstleistung von kürzerer Dauer sind bei Berechnung der einjährigen Abwesenheit die einzelnen Abwesenheitszeiten zusammenzurechnen.
 
 ## § 84
@@ -1280,40 +1276,32 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 (2) Wurde der Richter mit Abfertigung in den zeitlichen Ruhestand versetzt und während des der Berechnung der Abfertigung zugrunde gelegten Zeitraumes reaktiviert, so ist der Mehrbezug binnen zwei Jahren im Wege der Aufrechnung hereinzubringen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40031353","since":"2002-05-29"} -->
+<!-- {"label":"§ 87","id":"NOR40145668","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
-**Anspruch auf Versetzung in den dauernden Ruhestand**
-§ 87. (1) Der Richter ist auf seinen Antrag in den dauernden Ruhestand zu versetzen, wenn er seinen 738. Lebensmonat vollendet hat.
+**Anspruch auf Versetzung in den Ruhestand**
+§ 87. (1) Der Richter ist auf seinen Antrag in den Ruhestand zu versetzen, wenn er seinen 738. Lebensmonat vollendet hat.
 (2) Der Antrag nach Abs. 1 kann schon ein Jahr vor Vollendung des
-738. Lebensmonats abgegeben werden. Der Richter kann ihn bis spätestens einen Monat vor dem Wirksamwerden der Versetzung in den Ruhestand widerrufen. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im “Amtsblatt zur Wiener Zeitung” zur Besetzung ausgeschrieben worden ist.
+738. Lebensmonats abgegeben werden. Der Richter kann ihn bis spätestens einen Monat vor dem Wirksamwerden der Versetzung in den Ruhestand widerrufen. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im „Amtsblatt zur Wiener Zeitung“ zur Besetzung ausgeschrieben worden ist.
 
 ## § 87a
-<!-- {"label":"§ 87a","id":"NOR40060087","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 87a","id":"NOR40145669","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Vorzeitige Versetzung in den Ruhestand auf Antrag**
-§ 87a. (1) Der Richter ist auf seinen Antrag in den dauernden Ruhestand zu versetzen, wenn er sein 62. Lebensjahr vollendet hat und er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 450 Monaten aufweist.
+§ 87a. (1) Der Richter ist auf seinen Antrag in den Ruhestand zu versetzen, wenn er sein 62. Lebensjahr vollendet hat und er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 480 Monaten aufweist.
 (2) § 87 Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40043283","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 88","id":"NOR40145670","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
-**Versetzung in den dauernden Ruhestand von Amts wegen**
-§ 88. Der Richter ist in den dauernden Ruhestand zu versetzen, wenn seine Gesamtbeurteilung für zwei aufeinander folgende Kalenderjahre auf nicht entsprechend lautet.
-
-## § 89
-<!-- {"label":"§ 89","id":"NOR12105237","since":"1991-01-01"} -->
-
-**Unfreiwillige Versetzung in den zeitlichen Ruhestand wegen Mitgliedschaft zu einem unabhängigen Verwaltungssenat**
-§ 89. Der Richter ist vom Dienstgericht in den zeitlichen Ruhestand zu versetzen, wenn
-- 1. mit ihm ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird und
-- 2. er weder aus eigenem seine Versetzung in den Ruhestand beantragt noch der Aufforderung nach § 91 Abs. 2 nachkommt.
+**Versetzung in den Ruhestand von Amts wegen**
+§ 88. Der Richter ist in den Ruhestand zu versetzen, wenn seine Gesamtbeurteilung für zwei aufeinander folgende Kalenderjahre auf nicht entsprechend lautet.
 
 ## § 89a
-<!-- {"label":"§ 89a","id":"NOR40078349","since":"2007-01-01","amended_by":"BGBl. I Nr. 89/2006"} -->
+<!-- {"label":"§ 89a","id":"NOR40145671","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Ärztliche Untersuchung und Wirksamkeit der Versetzung in den Ruhestand**
-§ 89a. (1) Bei der Versetzung in den zeitlichen oder in den dauernden Ruhestand ist – soweit die Beurteilung eines Rechtsbegriffes von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen – von der Versicherungsanstalt öffentlich Bediensteter Befund und Gutachten zu erstatten.
-(2) Die Versetzung in den zeitlichen oder in den dauernden Ruhestand wird mit Ablauf des Monates, in dem der Bescheid oder das Erkenntnis rechtskräftig wird, oder mit Ablauf des darin festgesetzten späteren Monatsletzten wirksam.
+§ 89a. (1) Bei der Versetzung in den Ruhestand wegen Dienstunfähigkeit ist – soweit die Beurteilung eines Rechtsbegriffes von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen – von der Versicherungsanstalt öffentlich Bediensteter Befund und Gutachten zu erstatten.
+(2) Die Versetzung in den Ruhestand wird mit Ablauf des Monates, in dem der Bescheid oder das Erkenntnis rechtskräftig wird, oder mit Ablauf des darin festgesetzten späteren Monatsletzten wirksam.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12105238","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
@@ -1324,18 +1312,18 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 - 2. der Oberste Gerichtshof hinsichtlich aller übrigen Richter und als Rechtsmittelgericht hinsichtlich der in Z 1 genannten Richter.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12116610","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 91","id":"NOR40145672","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Aufforderung an den Richter**
 § 91. (1) Wenn die Gesamtbeurteilung des Richters für zwei aufeinanderfolgende Kalenderjahre auf nicht entsprechend lautet oder Umstände vorliegen, die die Vermutung begründen, daß der Richter die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 2 und 3 nicht mehr erfüllt, so ist er schriftlich aufzufordern, binnen einem Monat nach Zustellung der Aufforderung seine Versetzung in den Ruhestand zum frühestmöglichen Wirksamkeitstermin (§ 89a) zu beantragen.
-(2) Ein Richter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, hat seine Versetzung in den zeitlichen Ruhestand mit Wirksamkeit des Beginns dieses Dienstverhältnisses zu beantragen. Kommt er dieser Pflicht nicht nach, so ist er schriftlich aufzufordern, binnen einer Nachfrist von einer Woche ab Zustellung der Aufforderung seine Versetzung in den Ruhestand zum frühstmöglichen Wirksamkeitstermin (§ 89a) zu beantragen.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 120/2012)
 (3) Die Aufforderung hat der Präsident des Oberlandesgerichtes (Präsident des Obersten Gerichtshofes) hinsichtlich der ihm unterstellten Richter, bezüglich der übrigen Richter der Bundesminister für Justiz zu erlassen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12107831","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 92","id":"NOR40145673","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Nichtbefolgung der Aufforderung**
-§ 92. Kommt der Richter einer Aufforderung nach § 91 Abs. 1 oder 2 nicht nach, so hat die Stelle, die die Aufforderung erlassen hat, das Dienstgericht zu befassen.
+§ 92. Kommt der Richter einer Aufforderung nach § 91 Abs. 1 nicht nach, so hat die Stelle, die die Aufforderung erlassen hat, das Dienstgericht zu befassen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12107832","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -1345,10 +1333,10 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 (2) Gegen das Erkenntnis des Oberlandesgerichtes als Dienstgericht (§ 82 Abs. 1 Z 1 und 2 und § 92) können der betroffene Richter und die Oberstaatsanwaltschaft Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40048399","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 94","id":"NOR40145674","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Kurator**
-§ 94. (1) Bei Vorliegen von Umständen, die die Vermutung begründen, daß der Richter infolge geistiger Gebrechen unfähig ist, seine Angelegenheiten selbst zu besorgen, hat das Oberlandesgericht (Oberster Gerichtshof) als Dienstgericht von Amts wegen für das Verfahren bei der unfreiwilligen Versetzung dieses Richters in den zeitlichen oder dauernden Ruhestand einen Kurator aus dem Kreise der Richter zu bestellen, wenn der betroffene Richter eines gesetzlichen Vertreters entbehrt.
+§ 94. (1) Bei Vorliegen von Umständen, die die Vermutung begründen, daß der Richter infolge geistiger Gebrechen unfähig ist, seine Angelegenheiten selbst zu besorgen, hat das Oberlandesgericht (Oberster Gerichtshof) als Dienstgericht von Amts wegen für das Verfahren bei der unfreiwilligen Versetzung dieses Richters in den Ruhestand einen Kurator aus dem Kreise der Richter zu bestellen, wenn der betroffene Richter eines gesetzlichen Vertreters entbehrt.
 (2) Der Kurator hat für den Richter bis zum Eintreten des gesetzlichen Vertreters am gerichtlichen Verfahren teilzunehmen und, wenn nötig, die Bestellung des gesetzlichen Vertreters durch geeignete Anträge zu veranlassen.
 (3) Ein Richter darf seine Bestellung zum Kurator nur aus wichtigen Gründen binnen zwei Wochen ablehnen. Ob ein Grund als wichtig anzusehen ist, entscheidet das Oberlandesgericht (Oberster Gerichtshof) als Dienstgericht. Im übrigen sind auf den Kurator die Vorschriften des § 120 Abs. 3 zweiter Satz und Abs. 4 sinngemäß anzuwenden.
 
@@ -1378,13 +1366,13 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 98. Gegen den Beschluß, mit dem das Oberlandesgericht als Dienstgericht die Enthebung verfügt hat, kann der betroffene Richter, gegen den Beschluß, mit dem es die Enthebung abgelehnt oder aufgehoben hat, die Oberstaatsanwaltschaft Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40048404","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 99","id":"NOR40145675","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
-**Altersgrenze; Übertritt in den dauernden Ruhestand**
-§ 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den dauernden Ruhestand.
+**Altersgrenze; Übertritt in den Ruhestand**
+§ 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den Ruhestand.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40134134","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 100","id":"NOR40159718","since":"2013-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Auflösung des Dienstverhältnisses**
 § 100. (1) Das Dienstverhältnis wird aufgelöst durch
@@ -1451,12 +1439,6 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (2) Hat der Richter seine Ernennung erschlichen, so ist er im Disziplinarweg zu entlassen.
 (3) Jede Disziplinarstrafe ist in den Standesausweis einzutragen.
 
-## § 105
-<!-- {"label":"§ 105","id":"NOR40048411","since":"2003-12-31"} -->
-
-**Dauer der Ausschließung von der Vorrückung**
-§ 105. Auf Ausschließung von der Vorrückung kann nicht für mehr als drei Jahre erkannt werden.
-
 ## § 109
 <!-- {"label":"§ 109","id":"NOR40048414","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
@@ -1485,7 +1467,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 5. der Oberste Gerichtshof für die Richterinnen und Richter des Obersten Gerichtshofes und für die Präsidentinnen oder Präsidenten und Vizepräsidentinnen oder Vizepräsidenten der Oberlandesgerichte sowie für die Mitglieder der Generalprokuratur und die Leiterinnen und Leiter sowie die Ersten Stellvertreterinnen und Stellvertreter der Leiterinnen und Leiter der Oberstaatsanwaltschaften.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40145677","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 112","id":"NOR40145690","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Besetzung des Disziplinargerichtes**
 § 112. (1) Das Disziplinargericht hat in einem Senat von drei Richterinnen oder Richtern, von denen eine oder einer den Vorsitz führt, zu verhandeln und zu entscheiden.
@@ -1767,10 +1749,10 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (2) Die Beschwerde hat keine aufschiebende Wirkung.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40134107","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 150","id":"NOR40145679","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Kürzung der Bezüge für die Dauer der Suspendierung**
-§ 150. Jede Suspendierung, auch eine einstweilige, hat die Kürzung des Monatsbezuges der oder des Beschuldigten auf zwei Drittel für die Dauer der Suspendierung zur Folge. Das Disziplinargericht kann auf Antrag der oder des Beschuldigten oder von Amts wegen die Kürzung vermindern oder aufheben, wenn und soweit das monatliche Gesamteinkommen der oder des Beschuldigten und ihrer oder seiner Familienangehörigen, für die sie oder er sorgepflichtig ist, die Höhe des Mindestsatzes im Sinne des § 26 Abs. 5 des Pensionsgesetzes 1965 nicht erreicht.
+§ 150. Jede Suspendierung, auch eine einstweilige, hat die Kürzung des Monatsbezuges der oder des Beschuldigten auf zwei Drittel für die Dauer der Suspendierung zur Folge. Nimmt die Richterin oder der Richter während der Suspendierung eine erwerbsmäßige Nebenbeschäftigung auf oder weitet eine solche aus oder übt sie oder er während der Suspendierung eine unzulässige Nebenbeschäftigung aus, erhöht sich die Kürzung des Monatsbezugs um jenen Teil, um den ihre oder seine Einkünfte aus dieser Nebenbeschäftigung ein Drittel ihres oder seines Monatsbezugs übersteigen. Zu diesem Zweck hat die Richterin oder der Richter unverzüglich ihre oder seine Einkünfte aus dieser Nebenbeschäftigung bekannt zu geben. Kommt sie oder er dieser Pflicht nicht nach, so gilt der ihrer oder seiner besoldungsrechtlichen Stellung entsprechende Monatsbezug als monatliches Einkommen aus der Nebenbeschäftigung. Das Disziplinargericht kann auf Antrag der oder des Beschuldigten oder von Amts wegen die Kürzung vermindern oder aufheben, wenn und soweit das monatliche Gesamteinkommen der oder des Beschuldigten und ihrer oder seiner Familienangehörigen, für die sie oder er sorgepflichtig ist, die Höhe des Mindestsatzes im Sinne des § 26 Abs. 5 des Pensionsgesetzes 1965 nicht erreicht.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40048454","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1893,7 +1875,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 166. Auf vor dem 1. Jänner 2012 eingeleitete Disziplinarverfahren sowie auf vor dem 1. Jänner 2012 ausgesprochene (vorläufige) Suspendierungen sind die am 31. Dezember 2011 geltenden Bestimmungen weiter anzuwenden.
 
 ## § 166b
-<!-- {"label":"§ 166b","id":"NOR40020411","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 166b","id":"NOR40159753","since":"2013-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Karenzurlaub**
 § 166b. (1) Auf Karenzurlaube, die gemäß § 75 in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 75 in dieser Fassung weiterhin anzuwenden.
