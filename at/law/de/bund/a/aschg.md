@@ -1595,8 +1595,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 <!-- {"label":"§ 105","id":"NOR40144448","since":"2013-01-01"} -->
 
 **Prüfung**
-§ 105. (1) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Prüfung im Sinne des § 17 Abs. 2 regelt, gilt für die Prüfung von Gegenständen der persönlichen Schutzausrüstung § 90 Abs. 2 und 4 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983, mit der Maßgabe als Bundesgesetz, daß die Prüfungen von Ziviltechnikern des hiefür in Betracht kommenden Fachgebietes oder fachkundigen Personen des Technischen Überwachungsvereins oder sonstigen geeigneten, fachkundigen und hiezu berechtigten Personen durchzuführen sind.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+§ 105. Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Prüfung im Sinne des § 17 Abs. 2 regelt, gilt für die Prüfung von Gegenständen der persönlichen Schutzausrüstung § 90 Abs. 2 und 4 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983, mit der Maßgabe als Bundesgesetz, daß die Prüfungen von Ziviltechnikern des hiefür in Betracht kommenden Fachgebietes oder fachkundigen Personen des Technischen Überwachungsvereins oder sonstigen geeigneten, fachkundigen und hiezu berechtigten Personen durchzuführen sind.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40144449","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
