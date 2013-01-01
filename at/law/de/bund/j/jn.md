@@ -432,14 +432,14 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (4) Das zur Entscheidung berufene höhere Gericht kann alle Verfügungen treffen, welche sich in der Zwischenzeit zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthig erweisen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40112804","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 49","id":"NOR40137591","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Zweiter Theil.**
 **Von der Gerichtsbarkeit in Streitsachen.**
 **Erster Abschnitt.**
 **Bezirksgerichte.**
 **§. 49.**
-(1) Vor die Bezirksgerichte gehören Streitigkeiten über vermögensrechtliche Ansprüche einschließlich der zum Mandatsverfahren gehörigen Streitigkeiten, wenn der Streitgegenstand an Geld oder Geldeswert den Betrag von 10 000 Euro nicht übersteigt, und diese Streitigkeiten nicht ihrer Beschaffenheit nach ohne Rücksicht auf den Wert des Streitgegenstandes Gerichtshöfen erster Instanz zugewiesen sind.
+(1) Vor die Bezirksgerichte gehören Streitigkeiten über vermögensrechtliche Ansprüche einschließlich der zum Mandatsverfahren gehörigen Streitigkeiten, wenn der Streitgegenstand an Geld oder Geldeswert den Betrag von 15 000 Euro nicht übersteigt, und diese Streitigkeiten nicht ihrer Beschaffenheit nach ohne Rücksicht auf den Wert des Streitgegenstandes Gerichtshöfen erster Instanz zugewiesen sind.
 (2) Ohne Rücksicht auf den Wert des Streitgegenstandes gehören vor die Bezirksgerichte:
 - 1. Streitigkeiten über die dem Vater eines unehelichen Kindes gegenüber der Mutter des Kindes gesetzlich obliegenden Pflichten;
 - 2. Streitigkeiten über den aus dem Gesetz gebührenden Unterhalt, mit Ausnahme der Angelegenheiten des gesetzlichen Unterhalts zwischen in gerader Linie verwandten Personen;
@@ -465,10 +465,10 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigkeiten, welche nicht den Bezirksgerichten zugewiesen sind.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40070365","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 51","id":"NOR40137592","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Handelsgerichte.**
-§ 51. (1) Vor die selbständigen Handelsgerichte gehören, falls der Streitgegenstand an Geld oder Geldeswert den Betrag von 10 000 Euro übersteigt:
+§ 51. (1) Vor die selbständigen Handelsgerichte gehören, falls der Streitgegenstand an Geld oder Geldeswert den Betrag von 15 000 Euro übersteigt:
 - 1. Streitigkeiten aus unternehmensbezogenen Geschäften, wenn die Klage gegen einen im Firmenbuch eingetragenen Unternehmer gerichtet ist und das Geschäft auf Seiten des Beklagten ein unternehmensbezogenes Geschäft ist.
 - 2. Streitigkeiten, die aus den Berufsgeschäften von Handelsmaklern (Sensalen), Wägern, Messern und anderen Personen, die zur Vornahme und Bestätigung solcher Geschäfte im Geschäftsverkehr bestellt sind, entstehen, wenn diese Streitigkeiten zwischen ihnen und ihren Auftraggebern geführt werden;
 - 3. Streitigkeiten aus den Rechtsverhältnissen der Unternehmer mit ihren Prokuristen, Handlungsbevollmächtigten und Handlungsgehilfen, ferner aus den Rechtsverhältnissen aller dieser Personen zu Dritten, denen sie sich im Unternehmen des Arbeitgebers verantwortlich gemacht haben, und aus den Rechtsverhältnissen zwischen Dritten und solchen Personen, die wegen mangelnder Prokura oder Handlungsvollmacht haften, sofern es sich nicht um eine Arbeitsrechtssache handelt;
@@ -486,10 +486,10 @@ Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigk
 (3) Wo ein selbständiges Handelsgericht nicht besteht, wird die Gerichtsbarkeit in allen vorgenannten Rechtsstreitigkeiten durch die Handelssenate der Landesgerichte ausgeübt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40021752","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 52","id":"NOR40137593","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **§ 52.**
-(1) An Orten, an denen ein selbständiges Handelsgericht und Bezirksgerichte für Handelssachen bestehen, gehören die im § 51 Abs. 1 angeführten Streitigkeiten, bei denen der Streitgegenstand an Geld oder Geldeswert die Summe von 10 000 Euro nicht übersteigt, vor die Bezirksgerichte für Handelssachen.
+(1) An Orten, an denen ein selbständiges Handelsgericht und Bezirksgerichte für Handelssachen bestehen, gehören die im § 51 Abs. 1 angeführten Streitigkeiten, bei denen der Streitgegenstand an Geld oder Geldeswert die Summe von 15 000 Euro nicht übersteigt, vor die Bezirksgerichte für Handelssachen.
 (2) Im gleichen Umfange sind die etwa an anderen Orten bestehenden besonderen Bezirksgerichte für Handelssachen zur Ausübung der Gerichtsbarkeit in Streitsachen zuständig.
 
 ## § 54
