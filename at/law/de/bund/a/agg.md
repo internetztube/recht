@@ -13,11 +13,11 @@ language_status: "official"
 # Arbeit-und-Gesundheit-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40124437","since":"2011-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40144584","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Ziel**
 § 1. (1) Ziel dieses Bundesgesetzes ist der möglichst langfristige Erhalt der Arbeits- oder Erwerbsfähigkeit erwerbstätiger und arbeitsloser Personen. Zur Erreichung dieses Ziels ist ein flächendeckendes niederschwelliges Informations-, Beratungs- und Unterstützungsangebot zu schaffen. Dieses hat zielgerichtete Informationen über gesundheitsfördernde Themen des Arbeitslebens zur Verfügung zu stellen und einer frühzeitigen Interventionsmöglichkeit bei gesundheitlichen Problemen erwerbstätiger und arbeitsloser Personen zu dienen. Bei Bedarf sollen mittels Case-Managements Maßnahmen zur frühzeitigen Lösung gesundheitlicher Probleme entwickelt werden. Arbeitgeberinnen und Arbeitgeber sollen bei der Entwicklung und Festigung einer gesundheitsförderlichen betrieblichen Arbeitswelt unterstützt werden.
-(2) Das Informations-, Beratungs- und Unterstützungsangebot hat sich insbesondere an beschäftigte und arbeitslose Personen, deren gesundheitlicher Zustand auf eine künftige Erwerbsunfähigkeit schließen lässt, zu richten. Das Informations-, Beratungs- und Unterstützungsangebot richtet sich auch an Arbeitgeberinnen und Arbeitgeber, die einen diesbezüglichen Informationsbedarf äußern.
+(2) Das Informations-, Beratungs- und Unterstützungsangebot hat sich insbesondere an beschäftigte und arbeitslose Personen, deren gesundheitlicher Zustand auf eine künftige Erwerbsunfähigkeit schließen lässt, zu richten. Weiters soll das Case Management auch für jene Personen genutzt werden, bei denen berufliche Maßnahmen der Rehabilitation oder medizinische Maßnahmen der Rehabilitation zweckmäßig und zumutbar sind. Das Informations-, Beratungs- und Unterstützungsangebot richtet sich auch an Arbeitgeberinnen und Arbeitgeber, die einen diesbezüglichen Informationsbedarf äußern.
 (3) Die Inanspruchnahme des Informations-, Beratungs- und Unterstützungsangebots ist freiwillig.
 (4) Das Informations-, Beratungs- und Unterstützungsangebot hat auch zur Bewusstseinsbildung für eine gesundheitsfördernde Arbeitswelt beizutragen. Dies schließt präventive Maßnahmen zur Gesundheitserhaltung ein.
 (5) Das Informations-, Beratungs- und Unterstützungsangebot hat alle Anforderungen des Gleichbehandlungs- und Antidiskriminierungsrechtes sowie die Grundsätze der geschlechtergerechten Haushaltsführung (Gender Budgeting) zu erfüllen.
@@ -29,7 +29,7 @@ language_status: "official"
 § 2. Für die Schaffung, Koordination und Aufrechterhaltung der organisatorischen Voraussetzungen für das Informations-, Beratungs- und Unterstützungsangebot ist das Bundessozialamt zuständig. Das Bundessozialamt kann sich bei der Aufgabenerfüllung Dritter (Dienstleister) bedienen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40124439","since":"2011-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40144585","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Steuerungsgruppe und Beirat**
 § 3. (1) Beim Bundessozialamt werden eine Steuerungsgruppe und ein Beirat eingerichtet.
@@ -41,7 +41,8 @@ language_status: "official"
 - 5. Allgemeine Unfallversicherungsanstalt;
 - 6. Pensionsversicherungsanstalt;
 - 7. einem Vertreter bzw. einer Vertreterin der Krankenversicherungsträger;
-- 8. Arbeitsmarktservice.
+- 8. Arbeitsmarktservice;
+- 9. Hauptverband der österreichischen Sozialversicherungsträger; dieses Mitglied hat nur beratende Stimme.
 (3) Der Beirat besteht aus je einem Mitglied der folgenden Institutionen:
 - 1. Bundesarbeitskammer;
 - 2. Wirtschaftskammer Österreich;
@@ -82,7 +83,7 @@ language_status: "official"
 § 5. Die Behörden des Bundes, die Träger der Sozialversicherung, der Hauptverband und das Arbeitsmarktservice haben bei der Vollziehung dieses Bundesgesetzes mit den Trägern des Informations-, Beratungs- und Unterstützungsangebots zusammen zu wirken.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40124442","since":"2011-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40144586","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Finanzierung**
 § 6. (1) Die Finanzierung des mit diesem Bundesgesetz geschaffenen Informations-, Beratungs- und Unterstützungsangebots hat anteilig durch die Träger der Sozialversicherung, durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz zu Lasten der Gebarung Arbeitsmarktpolitik und durch das Bundessozialamt zu erfolgen.
@@ -95,43 +96,61 @@ language_status: "official"
 - 3. Alle anderen Personen, die nicht unter Z 1 und 2 fallen, sind den Sozialversicherungsträgern zuzurechnen.
 (6) Änderungen der Nutzung des Informations-, Beratungs- und Unterstützungsangebots, die fünf Prozentpunkte der Vorjahresnutzung nicht über- oder unterschreiten, führen zu keiner Änderung der Finanzierungsanteile.
 (7) Die Grundsätze der geschlechtergerechten Haushaltsführung (Gender Budgeting) sind zu beachten.
+(8) Soweit Dienstleistungen zur Lösung der gesundheitlichen Probleme der in die Beratung oder in ein Case Management übernommenen Personen nicht ausreichend vorhanden sind, kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz Vorsorge treffen, dass solche Leistungen auf Grund vertraglicher Vereinbarungen, zB durch Förderung von Pilotprojekten, zur Verfügung gestellt werden. Die für diesen Zweck eingesetzten finanziellen Mittel sind bis zu einer Obergrenze von jeweils einer Million Euro aus der Gebarung Arbeitsmarktpolitik und aus der Pensionsversicherung zu bedecken, wobei in einem Jahr nicht verbrauchte Mittel in einem der Folgejahre zusätzlich ausgegeben werden können. Diese Mittel sind zusätzlich zum jeweiligen Finanzierungsanteil gemäß Abs. 2 bis 5 zu leisten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40124443","since":"2011-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40144587","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Träger des Informations-, Beratungs- und Unterstützungsangebots**
-§ 7. (1) Unbeschadet berufsspezifischer Befugnisse und Verpflichtungen dürfen die Träger des Informations-, Beratungs- und Unterstützungsangebots folgende Daten über die in die Beratung oder in ein Case Management übernommenen Personen verarbeiten, sofern dies für die Zielerreichung erforderlich ist und für sensible Daten (Z 12, 13) eine ausdrückliche Zustimmung der die Beratung aufsuchenden Personen vorliegt:
+§ 7. (1) Unbeschadet berufsspezifischer Befugnisse und Verpflichtungen dürfen die Träger des Informations-, Beratungs- und Unterstützungsangebots folgende Daten über die in die Beratung oder in ein Case Management übernommenen Personen verarbeiten, sofern dies für die Zielerreichung erforderlich ist:
 - 1. Namen (Vornamen, Familiennamen, frühere Namen, einschließlich allfälliger Grade oder Titel);
 - 2. Anschrift;
-- 3. Telefon- und Faxnummer, EMail-Adresse;
+- 3. Telefon- und Faxnummer, E-Mail-Adresse;
 - 4. Geburtsdatum;
-- 5. Staatsbürgerschaft;
+- 5. Sozialversicherungsnummer;
 - 6. Geschlecht;
-- 7. Familienstand;
-- 8. Angaben zum Status der Person (zB erwerbstätig, arbeitslos, Pensionist, selbstversichert, Zugehörigkeit zum Kreis der begünstigten Behinderten gemäß § 2 Abs. 1 BEinstG);
-- 9. Abgeschlossene Ausbildung;
-- 10. Ausgeübte berufliche Tätigkeit;
-- 11. Zuständige Sozialversicherungsträger;
-- 12. Angaben über den Grund der Inanspruchnahme der Beratung (zB Art und Schwere der gesundheitlichen Einschränkungen);
-- 13. Angaben über vereinbarte Verbesserungsmaßnahmen (zB Art und Dauer der die Gesundheit verbessernden Maßnahmen);
-- 14. Angaben über den Beratungs- und Betreuungsverlauf (zB Art, Beginn, Dauer und Beendigung);
-- 15. Angaben über Ergebnisse einer Nachprüfung im Falle einer Evaluierung von Maßnahmen.
-(2) Von den Trägern des Informations-, Beratungs- und Unterstützungsangebots dürfen Auskünfte über die die Beratung in Anspruch nehmenden Personen nur mit deren ausdrücklichen Zustimmung eingeholt oder weitergegeben werden. Die verarbeiteten Daten dürfen, soweit dies nicht nach den folgenden Absätzen ausdrücklich vorgesehen ist, nicht an Dritte übermittelt werden.
-(3) Die in Abs. 1 angeführten Daten sind vom jeweiligen Träger des Informations-, Beratungs- und Unterstützungsangebots dem Bundessozialamt regelmäßig in nicht personenbezogener Form zu überlassen.
-(4) Die Träger des Informations-, Beratungs- und Unterstützungsangebots dürfen Daten über Arbeitgeberinnen und Arbeitgeber, die die Beratung in Anspruch nehmen, insbesondere Angaben über die Betriebsgröße, Branche, Anzahl der Arbeitnehmerinnen und Arbeitnehmer, die konkrete Problemlage und den Beratungsverlauf verarbeiten, sofern dies für die Zielerreichung erforderlich ist und ihnen diese Daten von den Arbeitgeberinnen und Arbeitgebern bekanntgegeben werden. Ohne Zustimmung der die Beratung in Anspruch nehmenden Arbeitgeberinnen und Arbeitgeber dürfen weder Auskünfte eingeholt noch die verarbeiteten Daten an Dritte, ausgenommen für Zwecke wissenschaftlicher oder statistischer Untersuchungen, die keine personenbezogenen Ergebnisse zum Ziel haben, übermittelt werden. Eine Überlassung an das Bundessozialamt ist zulässig.
-(5) Zum Zweck der Prüfung der auftragsgemäßen Durchführung der Dienstleistung darf das Bundessozialamt, soweit dies erforderlich ist, Einsicht in die personenbezogenen Daten, ausgenommen Gesundheitsdaten gemäß Abs. 1 Z 12 und Z 13, nehmen.
+- 7. Staatsangehörigkeit;
+- 8. Familienstand;
+- 9. Angaben zum Status der Person (zB erwerbstätig, arbeitslos, Pensionist, selbstversichert, Zugehörigkeit zum Kreis der begünstigten Behinderten gemäß § 2 Abs. 1 BEinstG);
+- 10. Abgeschlossene Ausbildung;
+- 11. Ausgeübte berufliche Tätigkeit;
+- 12. Zuständige Sozialversicherungsträger;
+- 13. Angaben über den Grund der Inanspruchnahme der Beratung (zB Art und Schwere der gesundheitlichen Einschränkungen);
+- 14. Angaben über vereinbarte Verbesserungsmaßnahmen (zB Art und Dauer der die Gesundheit verbessernden Maßnahmen);
+- 15. Angaben über den Beratungs- und Betreuungsverlauf (zB Art, Beginn, Dauer und Beendigung);
+- 16. Angaben über Ergebnisse einer Nachprüfung im Falle einer Evaluierung von Maßnahmen;
+- 17. Angaben über den Migrationshintergrund.
+(2) Die Träger des Informations-, Beratungs- und Unterstützungsangebots dürfen Daten gemäß Abs. 1 (insbesondere Gutachten der Einheitlichen Begutachtungsstelle gemäß § 307g ASVG) über die die Beratung in Anspruch nehmenden Personen von den Trägern der Sozialversicherung, dem Arbeitsmarktservice und dem Bundessozialamt einholen und diese Daten in jenem Ausmaß, in dem dies im konkreten Einzelfall erforderlich ist, an die Träger der Sozialversicherung, das Arbeitsmarktservice und das Bundessozialamt übermitteln. Die Träger der Sozialversicherung, das Arbeitsmarktservice und das Bundessozialamt dürfen Daten gemäß Abs. 1, insbesondere auch Gutachten, die über den Grund der Inanspruchnahme der Beratungsleistung aufklären oder Lösungsmöglichkeiten aufzeigen, an die Träger des Informations-, Beratungs- und Unterstützungsangebots übermitteln.
+(3) Die Träger des Informations-, Beratungs- und Unterstützungsangebots haben dem Bundessozialamt monatlich elektronisch unter Nutzung einer verschlüsselten Verbindung getrennt voneinander folgende Daten zu übermitteln:
+- 1. Personenbezogene Daten gemäß § 7 Abs. 1 Z 1 bis 6, 9, 12 und 15;
+- 2. Indirekt personenbezogene Daten gemäß § 7 Abs. 1 Z 6 bis 17, einschließlich Geburtsjahr und Postleitzahl.
+Die direkt personenbezogenen Daten gemäß Z 1 dürfen vom Bundessozialamt längstens fünf Jahre aufbewahrt und für folgende Zwecke verwendet werden:
+  - a. zum Abgleich der Inanspruchnahme des Beratungs-, Informations- und Unterstützungsangebots je finanzierenden oder zur Beratung einladenden Träger und Übermittlung der Teilnehmerinnen und Teilnehmer (dies sind die Daten gemäß § 7 Abs. 1 Z 1 bis 6 und 15) an diesen;
+  - b. zur Festlegung der künftigen Finanzierungsanteile gemäß § 6 Abs. 4 und
+  - c. für spätere Befragungen der Teilnehmerinnen und Teilnehmer des Beratungs-, Informations- und Unterstützungsangebots.
+Die indirekt personenbezogenen Daten gemäß Z 2 dürfen nur für Zwecke des laufenden Controllings und der Evaluierung der Tätigkeit der Träger des Beratungs-, Informations- und Unterstützungsangebots verwendet werden. Die Wiederherstellung eines direkten Personenbezuges ist unzulässig. Das Bundessozialamt kann zur Durchführung dieser Aufgaben Dienstleister heranziehen. Dabei dürfen schutzwürdige Interessen Dritter im Sinne des § 1 Abs. 1 des Datenschutzgesetzes nicht verletzt werden. Insbesondere sind bei der Verwendung der Daten dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 DSG zu treffen.
+(4) Die Träger des Informations-, Beratungs- und Unterstützungsangebots dürfen Daten über Arbeitgeberinnen und Arbeitgeber, die die Beratung in Anspruch nehmen, insbesondere Angaben über die Betriebsgröße, Branche, Anzahl der Arbeitnehmerinnen und Arbeitnehmer, die konkrete Problemlage und den Beratungsverlauf verarbeiten, sofern dies für die Zielerreichung erforderlich ist und ihnen diese Daten von den Arbeitgeberinnen und Arbeitgebern bekanntgegeben werden. Ohne Zustimmung der die Beratung in Anspruch nehmenden Arbeitgeberinnen und Arbeitgeber dürfen weder Auskünfte eingeholt noch die verarbeiteten Daten an Dritte, ausgenommen für Zwecke wissenschaftlicher oder statistischer Untersuchungen, die keine personenbezogenen Ergebnisse zum Ziel haben, übermittelt werden. Eine Übermittlung an das Bundessozialamt ist zulässig.
+(5) Zum Zweck der Prüfung der auftragsgemäßen Durchführung der Dienstleistung darf das Bundessozialamt, soweit dies erforderlich ist, Einsicht in die personenbezogenen Daten nehmen.
 (6) Sämtliche von den Trägern des Informations-, Beratungs- und Unterstützungsangebots verarbeiteten personenbezogenen und betriebsspezifischen Daten sind, sobald sie nicht mehr benötigt werden, spätestens aber drei Jahre nach Beendigung der Beratungsleistung oder des Case Managements, zu löschen.
-(7) Die Mitarbeiterinnen und Mitarbeiter der Träger des Informations-, Beratungs- und Unterstützungsangebots sind, soweit gesetzlich nichts anderes bestimmt ist, zur Verschwiegenheit über alle ihnen aus ihrer dienstlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet. Die Verpflichtung zur Verschwiegenheit bleibt auch nach Beendigung des Dienstverhältnisses aufrecht.
+(7) Die Mitarbeiterinnen und Mitarbeiter der Träger des Informations-, Beratungs- und Unterstützungsangebots sind, soweit gesetzlich nichts anderes bestimmt ist, zur Verschwiegenheit über alle ihnen aus ihrer dienstlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet. Die Verpflichtung zur Verschwiegenheit bleibt auch nach Beendigung des Dienstverhältnisses aufrecht. Dies gilt gleichermaßen für Mitarbeiterinnen und Mitarbeiter jener Institutionen und Einrichtungen, denen im Rahmen des Case Managements (Abs. 2) personenbezogene Daten bekannt werden.
 (8) Die Betreuung einer die Beratung aufsuchenden Einzelperson und einer Arbeitgeberin bzw. eines Arbeitgebers, in dem diese Person tätig ist, durch denselben Berater bzw. dieselbe Beraterin ist unzulässig. In jenen Fällen, in denen das Beratungsersuchen der Arbeitgeberin bzw. des Arbeitgebers und die Probleme der betreuten Einzelperson ursächlich miteinander verbunden sind, darf die Betreuung – sofern dies zweckmäßig ist und mit dem Einverständnis der betreuten Person erfolgt – durch einen Case Manager bzw. eine Case Managerin zusammengeführt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40124444","since":"2011-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40144590","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
-**Vollziehung**
-§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz, in Angelegenheiten der Kranken- und Unfallversicherungsträger im Einvernehmen mit dem Bundesminister für Gesundheit, betraut.
+**Statistische und wissenschaftliche Untersuchungen**
+§ 8. (1) Die Träger des Informations-, Beratungs- und Unterstützungsangebots haben die Daten gemäß § 7 Abs. 1 Z 4, 6 bis 17 einschließlich der Postleitzahl der Anschrift, verknüpft mit dem verschlüsselten bereichspezifischen Personenkennzeichen ‚Amtliche Statistik“ (bPK AS), monatlich an die Bundesanstalt Statistik Österreich (Bundesanstalt) zum Zweck der Aufbewahrung und Ermöglichung nachfolgender weitergehender wissenschaftlicher und statistischer Untersuchungen zu übermitteln. Das verschlüsselte bPK AS kann den Trägern des Informations-, Beratungs- und Unterstützungsangebots hierfür im Wege des Bundesozialamtes zur Verfügung gestellt werden. Die von den Trägern des Informations-, Beratungs- und Unterstützungsangebots übermittelten Daten sind von der Bundesanstalt indirekt personenbezogen für 30 Jahre zu speichern.
+(2) Andere Behörden, die Sozialversicherungsträger und das Arbeitsmarktservice dürfen nach gesetzlichen Vorschriften verarbeitete Daten des eigenen staatlichen Tätigkeitsbereichs, verknüpft mit dem verschlüsselten bPK AS, der Bundesanstalt zum Zweck der Zusammenführung mit den Daten gemäß Abs. 1 und der nachfolgenden wissenschaftlichen oder statistischen Auswertung übermitteln. Eine Rückübermittlung zusammengeführter indirekt personenbezogener Daten oder die Rückführung auf einen direkten Personenbezug darf nicht erfolgen. Die Bundesanstalt erstellt die wissenschaftlichen oder statistischen Auswertungen nach Beauftragung durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz. Die Bundesanstalt erbringt ihre Leistungen nach diesem Bundesgesetz gegen Kostenersatz gemäß § 32 Abs. 4 Z 2 des Bundesstatistikgesetzes 2000. Die gemäß diesem Absatz übermittelten und für Zwecke wissenschaftlicher oder statistischer Auswertungen zusammengeführten indirekt personenbezogenen Daten sind nach drei Jahren jedenfalls zu löschen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40124445","since":"2011-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40144588","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Vollziehung**
+§ 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz, in Angelegenheiten der Kranken- und Unfallversicherungsträger im Einvernehmen mit dem Bundesminister für Gesundheit, betraut.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40144589","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Inkrafttreten**
-§ 9. Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
+§ 10. (1) Dieses Bundesgesetz in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(2) § 1 Abs. 2, § 3 Abs. 2, § 6 Abs. 8, § 7 Abs. 1 bis 5 und 7, § 8 samt Überschrift, § 9 und § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit 1. Jänner 2013 in Kraft.
