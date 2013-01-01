@@ -89,7 +89,9 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (1a) Die Voraussetzung der fachlichen Eignung gemäß Abs. 1 Z 3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
 (2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann der Dienstgeber vom Erfordernis der österreichischen Staatsbürgerschaft in begründeten Ausnahmefällen absehen.
 (3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 19, 24, 26, 27a und 28b zu berücksichtigen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
+(4) Die Personalstelle hat vor jeder Neuaufnahme jedenfalls eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277, einzuholen. Soll die Verwendung an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen erfolgen, hat die Personalstelle zusätzlich eine Auskunft gemäß § 9a Strafregistergesetz 1968 einzuholen.
+(5) Strafregisterauskünfte gemäß Abs. 4 sind nach ihrer Überprüfung von der Personalstelle unverzüglich zu löschen.
+(6) Die Abs. 4 und 5 gelten abweichend von § 1 für alle Neuaufnahmen in den Bundesdienst.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40033160","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
