@@ -26,7 +26,7 @@ language_status: "official"
 (4) Auf Arbeitsverhältnisse, für die das Hausgehilfen- und Hausangestelltengesetz (HGHAG), BGBl. Nr. 235/1962, gilt, finden die §§ 2, 2c, 2d, 11 bis 15, für Hausgehilfen und Hausangestellte von physischen Personen finden auch die §§ 3 bis 6 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40033068","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40142985","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Schriftliche Aufzeichnung des Inhalts des Arbeitsvertrages**
 § 2. (1) Der Arbeitgeber hat dem Arbeitnehmer unverzüglich nach Beginn des Arbeitsverhältnisses eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Arbeitsvertrag (Dienstzettel) auszuhändigen. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit.
@@ -39,11 +39,11 @@ language_status: "official"
 - 6. gewöhnlicher Arbeits(Einsatz)ort, erforderlichenfalls Hinweis auf wechselnde Arbeits(Einsatz)orte,
 - 7. allfällige Einstufung in ein generelles Schema,
 - 8. vorgesehene Verwendung,
-- 9. Anfangsbezug (Grundgehalt, -lohn, weitere Entgeltbestandteile wie zB Sonderzahlungen), Fälligkeit des Entgelts,
+- 9. Anfangsbezug (Grundgehalt, lohn, weitere Entgeltbestandteile wie zB Sonderzahlungen), Fälligkeit des Entgelts,
 - 10. Ausmaß des jährlichen Erholungsurlaubes,
 - 11. vereinbarte tägliche oder wöchentliche Normalarbeitszeit des Arbeitnehmers, sofern es sich nicht um Arbeitsverhältnisse handelt, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, anzuwenden ist, und
 - 12. Bezeichnung der auf den Arbeitsvertrag allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Satzung, Mindestlohntarif, festgesetzte Lehrlingsentschädigung, Betriebsvereinbarung) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen,
-- 13. Name und Anschrift der Mitarbeitervorsorgekasse (MV-Kasse) des Arbeitnehmers oder für Arbeitnehmer, die dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/ 1972, unterliegen, Name und Anschrift der Bauarbeiter-Urlaubs- und Abfertigungskasse.
+- 13. Name und Anschrift der Betrieblichen Vorsorgekasse (BV-Kasse) des Arbeitnehmers oder für Arbeitnehmer, die dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, unterliegen, Name und Anschrift der Bauarbeiter-Urlaubs- und Abfertigungskasse.
 (3) Hat der Arbeitnehmer seine Tätigkeit länger als einen Monat im Ausland zu verrichten, so hat der vor der Aufnahme der Auslandstätigkeit auszuhändigende Dienstzettel oder schriftliche Arbeitsvertrag zusätzlich folgende Angaben zu enthalten:
 - 1. voraussichtliche Dauer der Auslandstätigkeit,
 - 2. Währung, in der das Entgelt auszuzahlen ist, sofern es nicht in Euro auszuzahlen ist,
@@ -56,6 +56,7 @@ language_status: "official"
 (5) Die Angaben gemäß Abs. 2 Z 5, 6 und 9 bis 11 und Abs. 3 Z 2 bis 4 können auch durch Verweisung auf die für das Arbeitsverhältnis geltenden Bestimmungen in Gesetzen oder in Normen der kollektiven Rechtsgestaltung oder in betriebsüblich angewendeten Reiserichtlinien erfolgen.
 (6) Jede Änderung der Angaben gemäß Abs. 2 und 3 ist dem Arbeitnehmer unverzüglich, spätestens jedoch einen Monat nach ihrem Wirksamkeitsbeginn schriftlich mitzuteilen, es sei denn, die Änderung erfolgte durch Änderung von Gesetzen oder Normen der kollektiven Rechtsgestaltung, auf die gemäß Abs. 5 verwiesen wurde.
 (7) Hat das Arbeitsverhältnis bereits bei Inkrafttreten dieses Bundesgesetzes bestanden, so ist dem Arbeitnehmer auf sein Verlangen binnen zwei Monaten ein Dienstzettel gemäß Abs. 1 bis 3 auszuhändigen. Eine solche Verpflichtung des Arbeitgebers besteht nicht, wenn ein früher ausgestellter Dienstzettel oder ein schriftlicher Arbeitsvertrag alle nach diesem Bundesgesetz erforderlichen Angaben enthält.
+(8) § 2 gilt nicht für Arbeitsverhältnisse, auf die § 11 des Arbeitskräfteüberlassungsgesetzes (AÜG), BGBl. Nr. 196/1988, anzuwenden ist.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40014851","since":"2001-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
@@ -153,10 +154,10 @@ schriftlich zu informieren. Diese Information kann auch durch Aushang an einer g
 § 7. Beschäftigt ein Arbeitgeber ohne Sitz in Österreich, der nicht Mitglied einer kollektivvertragsfähigen Körperschaft in Österreich ist, einen Arbeitnehmer mit gewöhnlichem Arbeitsort in Österreich, so hat dieser Arbeitnehmer zwingend Anspruch zumindest auf jenes gesetzliche, durch Verordnung festgelegte oder kollektivvertragliche Entgelt, das am Arbeitsort vergleichbaren Arbeitnehmern von vergleichbaren Arbeitgebern gebührt.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40127922","since":"2011-05-01","amended_by":"BGBl. I Nr. 24/2011"} -->
+<!-- {"label":"§ 7a","id":"NOR40142986","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
-**Ansprüche gegen ausländische Arbeitgeber ohne Sitz in einem EWR-Mitgliedstaat**
-§ 7a. (1) § 7 gilt, unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts, zwingend auch für einen Arbeitnehmer, der von einem Arbeitgeber ohne Sitz in einem Mitgliedstaat des Europäischen Wirtschaftsraumes für Arbeiten im Rahmen einer Arbeitskräfteüberlassung oder zur Erbringung einer fortgesetzten Arbeitsleistung nach Österreich entsandt wird.
+**Ansprüche gegen ausländische Arbeitgeber ohne Sitz in einem EU- oder EWR-Mitgliedstaat**
+§ 7a. (1) § 7 gilt, unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts, zwingend auch für eine/n Arbeitnehmer/in, der/die von einem/einer Arbeitgeber/in ohne Sitz in einem Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraumes zur Erbringung einer fortgesetzten Arbeitsleistung nach Österreich entsandt wird.
 (2) Der Arbeitgeber nach Abs. 1 und dessen Auftraggeber als Unternehmer haften als Gesamtschuldner für die sich nach Abs. 1 ergebenden Entgeltansprüche des Arbeitnehmers.
 (3) Ein/e entsandte/r Arbeitnehmer/in eines/einer im Abs. 1 bezeichneten Arbeitgebers/Arbeitgeberin hat unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts für die Dauer der Entsendung zwingend Anspruch auf
 - 1. bezahlten Urlaub nach § 2 des Urlaubsgesetzes (UrlG), BGBl. Nr. 390/1976, sofern das Urlaubsausmaß nach den Rechtsvorschriften des Heimatstaates geringer ist; nach Beendigung der Entsendung behält diese/r Arbeitnehmer/in den der Dauer der Entsendung entsprechenden aliquoten Teil der Differenz zwischen dem nach österreichischem Recht höheren Urlaubsanspruch und dem Urlaubsanspruch, der ihm/ihr nach den Rechtsvorschriften des Heimatstaates zusteht; ausgenommen von dieser Urlaubsregelung sind Arbeitnehmer/innen, für die die Urlaubsregelung des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972, gilt;
@@ -167,10 +168,10 @@ schriftlich zu informieren. Diese Information kann auch durch Aushang an einer g
 Für Arbeitnehmer, die mit Bauarbeiten, die der Errichtung, der Instandsetzung, der Instandhaltung, dem Umbau oder dem Abriß von Bauwerken dienen, insbesondere mit Aushub, Erdarbeiten, Bauarbeiten im engeren Sinne, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltung (Maler- und Reinigungsarbeiten), Sanierung, Reparaturen und Installationen an Anlagen in Kraftwerken beschäftigt sind, gelten die Abs. 1 und 3 jedenfalls ab dem ersten Tag der Beschäftigung in Österreich.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR40127923","since":"2011-05-01","amended_by":"BGBl. I Nr. 24/2011"} -->
+<!-- {"label":"§ 7b","id":"NOR40142987","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
-**Ansprüche gegen ausländische Arbeitgeber mit Sitz in einem EWR-Mitgliedstaat**
-§ 7b. (1) Ein Arbeitnehmer, der von einem Arbeitgeber mit Sitz in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes als Österreich zur Erbringung einer fortgesetzten Arbeitsleistung nach Österreich entsandt wird, hat unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts für die Dauer der Entsendung zwingend Anspruch auf
+**Ansprüche gegen ausländische Arbeitgeber mit Sitz in einem EU- oder EWR-Mitgliedstaat**
+§ 7b. (1) Ein Arbeitnehmer, der von einem Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraumes als Österreich zur Erbringung einer fortgesetzten Arbeitsleistung nach Österreich entsandt wird, hat unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts für die Dauer der Entsendung zwingend Anspruch auf
 - 1. zumindest jenes gesetzliche, durch Verordnung festgelegte oder kollektivvertragliche Entgelt, das am Arbeitsort vergleichbaren Arbeitnehmern von vergleichbaren Arbeitgebern gebührt;
 - 2. bezahlten Urlaub nach § 2 UrlG, sofern das Urlaubsausmaß nach den Rechtsvorschriften des Heimatstaates geringer ist; nach Beendigung der Entsendung behält dieser Arbeitnehmer den der Dauer der Entsendung entsprechenden aliquoten Teil der Differenz zwischen dem nach österreichischem Recht höheren Urlaubsanspruch und dem Urlaubsanspruch, der ihm nach den Rechtsvorschriften des Heimatstaates zusteht; ausgenommen von dieser Urlaubsregelung sind Arbeitnehmer, für die die Urlaubsregelung des BUAG gilt;
 - 3. die Einhaltung der kollektivvertraglich festgelegten Arbeitszeitregelungen;
@@ -198,7 +199,7 @@ Für Arbeitnehmer, die mit Bauarbeiten, die der Errichtung, der Instandsetzung, 
 (9) Wer als Arbeitgeber oder als in Abs. 1 Z 4 bezeichneter Beauftragter
 - 1. die Meldung nach Abs. 3 nicht rechtzeitig erstattet oder
 - 2. die erforderlichen Unterlagen entgegen Abs. 5 nicht bereithält,
-begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von 500 Euro bis 5 000 Euro, im Wiederholungsfall von 1 000 Euro bis 10 000 Euro zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von 500 Euro bis 5 000 Euro, im Wiederholungsfall von 1 000 Euro bis 10 000 Euro zu bestrafen. Bei grenzüberschreitender Entsendung gilt die Verwaltungsübertretung als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich entsandten Arbeitnehmer/innen liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
 (10) Die Abs. 1 bis 9 gelten auch für Arbeitnehmer/innen, die von einem/einer Arbeitgeber/in mit Sitz in der Schweizerischen Eidgenossenschaft zur Erbringung einer fortgesetzten Arbeitsleistung nach Österreich entsandt werden.
 
 ## § 7c
@@ -272,10 +273,10 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 (9) Bei grenzüberschreitender Entsendung oder Arbeitskräfteüberlassung gilt die Verwaltungsübertretung als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich entsandten oder überlassenen Arbeitnehmer/innen liegt, bei wechselnden Arbeits(Einsatzorten) am Ort der Kontrolle.
 
 ## § 7j
-<!-- {"label":"§ 7j","id":"NOR40127931","since":"2011-05-01","amended_by":"BGBl. I Nr. 24/2011"} -->
+<!-- {"label":"§ 7j","id":"NOR40142988","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Untersagung der Dienstleistung**
-§ 7j. (1) Die zuständige Bezirksverwaltungsbehörde hat dem/der Arbeitgeber/in im Sinne der §§ 7, 7a Abs. 1 oder 7b Abs. 1 die Ausübung der den Gegenstand der Dienstleistung bildenden Tätigkeit für die Dauer von mindestens einem Jahr zu untersagen, wenn der/die Arbeitgeber/in wegen Unterschreitung des Grundlohns von mehr als drei Arbeitnehmer/innen oder gemäß § 7i Abs. 3 wegen erstmaliger oder einer weiteren Wiederholung rechtskräftig bestraft wurde.
+§ 7j. (1) Die zuständige Bezirksverwaltungsbehörde hat dem/der Arbeitgeber/in im Sinne der §§ 7, 7a Abs. 1 oder 7b Abs. 1, bei einer grenzüberschreitenden Überlassung dem/der Überlasser/in die Ausübung der den Gegenstand der Dienstleistung bildenden Tätigkeit für die Dauer von mindestens einem Jahr zu untersagen, wenn der/die Arbeitgeber/in wegen Unterschreitung des Grundlohns von mehr als drei Arbeitnehmer/inne/n oder gemäß § 7i Abs. 3 wegen erstmaliger oder einer weiteren Wiederholung rechtskräftig bestraft wurde.
 (2) Wer trotz Untersagung nach Abs. 1 eine Tätigkeit erbringt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 2 000 Euro bis 20 000 Euro zu bestrafen.
 
 ## § 7k
@@ -431,7 +432,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40142990","since":"2012-11-15","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40142991","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
