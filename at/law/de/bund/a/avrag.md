@@ -465,11 +465,10 @@ begründet ist.
 - 26. § 7a Abs. 3, § 7b Abs. 3, Abs. 4 Z 8, Abs. 5, Abs. 9 und 10 sowie die §§ 7d bis 7m samt Überschriften und § 18a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 treten mit 1. Mai 2011 in Kraft. Die §§ 7d bis 7m sind auf Sachverhalte anzuwenden, die sich nach dem 30. April 2011 ereignen.
 - 27. § 2 Abs. 2 Z 13 und Abs. 8, die Überschrift zu § 7a, § 7a Abs. 1, die Überschrift zu § 7b, § 7b Abs. 1 und Abs. 9, § 7j Abs. 1 und § 19 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 treten mit 1. Jänner 2013 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
-- 1a. hinsichtlich des § 7b Abs. 3 und Abs. 6 der Bundesminister für Finanzen;
+- 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
-  - a) für Dienstverhältnisse zum Bund der Bundeskanzler,
-  - b) für die übrigen Arbeitsverhältnisse der Bundesminister für Arbeit und Soziales.
+  - a) für Dienstverhältnisse zum Bund der/die Bundeskanzler/in,
+  - b) für die übrigen Arbeitsverhältnisse der/die Bundesministerin für Arbeit, Soziales und Konsumentenschutz.
 __________________________________________________________
 1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
