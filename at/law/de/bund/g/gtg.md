@@ -357,7 +357,7 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 <!-- {"label":"§ 26","id":"NOR40144537","since":"2013-01-01","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 **Behördliches Verfahren bei Arbeiten mit transgenen Tieren**
-§ 26. Bei Arbeiten mit GVO, für die eine Genehmigung des Tierversuches nach dem Tierversuchsgesetz 1988 erforderlich ist, sind die gemäß Anlage 1 lit. B dieses Bundesgesetzes vorzulegenden Unterlagen dem Antrag auf Genehmigung des Tierversuches beizulegen. Die nach dem Tierversuchsgesetz 1988 zuständige Behörde hat vor ihrer Entscheidung im Wege des Bundesministers für Gesundheit und Frauen eine Stellungnahme des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission einzuholen, wenn
+§ 26. Bei Arbeiten mit GVO, für die eine Genehmigung des Tierversuches nach dem Tierversuchsgesetz 2012, BGBl. I Nr. 114/2012, erforderlich ist, sind die gemäß Anlage 1 lit. B dieses Bundesgesetzes vorzulegenden Unterlagen dem Antrag auf Genehmigung des Tierversuches beizulegen. Die nach dem Tierversuchsgesetz 2012 zuständige Behörde hat vor ihrer Entscheidung im Wege des Bundesministers für Gesundheit eine Stellungnahme des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission einzuholen, wenn
 - 1. über eine Einstufung dieser Arbeit in die Sicherheitsstufe 1 Zweifel bestehen oder
 - 2. bei Arbeiten zu anderen als biomedizinischen Zwecken oder Zwecken der entwicklungsbiologischen Forschung Grund zur Annahme besteht, daß die Artgrenze durchbrochen wird.
 
@@ -365,8 +365,8 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 <!-- {"label":"§ 27","id":"NOR40144538","since":"2013-01-01","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 **Behördliche Entscheidung über Arbeiten mit transgenen Tieren**
-§ 27. (1) Die Anmeldung oder Genehmigung nach dem Tierversuchsgesetz - TVG und den darauf beruhenden Verordnungen ersetzt im Rahmen ihres Geltungsumfanges die nach diesem Bundesgesetz erforderliche Anmeldung von Arbeiten mit transgenen Tieren.
-(2) Die Durchführung des Tierversuches nach dem Tierversuchsgesetz - TVG ist zu untersagen, wenn bei Arbeiten mit GVO die Voraussetzungen der § 9 oder § 10 nicht vorliegen.
+§ 27. (1) Die Anmeldung oder Genehmigung nach dem Tierversuchsgesetz 2012 und den darauf beruhenden Verordnungen ersetzt im Rahmen ihres Geltungsumfanges die nach diesem Bundesgesetz erforderliche Anmeldung von Arbeiten mit transgenen Tieren.
+(2) Die Durchführung des Tierversuches nach dem Tierversuchsgesetz 2012 ist zu untersagen, wenn bei Arbeiten mit GVO die Voraussetzungen der § 9 oder § 10 nicht vorliegen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40031726","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
