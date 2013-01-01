@@ -39,6 +39,15 @@ language_status: "official"
 
 § 1c. Der Faktor Geschlecht darf – vorbehaltlich des § 18f Abs. 7 VAG – nicht zu unterschiedlichen Prämien oder Leistungen für Frauen und Männer führen.
 
+## § 1d
+<!-- {"label":"§ 1d","id":"NOR40144624","since":"2013-01-01","amended_by":"BGBl. I Nr. 12/2013"} -->
+
+**Versicherung für Menschen mit Behinderung**
+§ 1d. (1) Ein Versicherungsverhältnis darf in Ansehung eines versicherbaren Risikos nicht deswegen abgelehnt oder gekündigt werden oder deshalb von einer höheren Prämie abhängig gemacht werden, weil der Versicherungsnehmer oder der Versicherte behindert (§ 3 Bundes-Behindertengleichstellungsgesetz, BGBl. I Nr 82/2005) ist.
+(2) Ein Prämienzuschlag darf nur dann vorgesehen werden, wenn der Gesundheitszustand einen bestimmenden Faktor für die Risikokalkulation in dem betreffenden Versicherungszweig darstellt und der individuelle Gesundheitszustand der versicherten Person eine wesentliche Erhöhung der Gefahr bewirkt. Ein Prämienzuschlag darf nur in dem Ausmaß erfolgen, das sich anhand der Risikokalkulation in dem konkreten Versicherungszweig aufgrund der Gefahrenerhöhung errechnet.
+(3) Der Versicherer hat dem Versicherungsnehmer gegenüber offenzulegen, aufgrund welcher (insbesondere statistischer) Daten er zu einer wesentlichen Erhöhung der Gefahr kommt und aufgrund welcher Änderung in der versicherungsmathematischen Berechnung sich der Prämienzuschlag oder die mangelnde Versicherbarkeit des Risikos nach Abs. 1 ergibt. Fehlen statistische Daten oder sind die Daten unzureichend, so ist die Gefahrenerhöhung auf der Grundlage von für den individuellen Gesundheitszustand der versicherten Person relevantem und verlässlichem medizinischen Wissen darzulegen, wenn der Versicherungsnehmer dies verlangt. Die Gründe für die konkrete Gefahrenerhöhung und den Prämienzuschlag sind in einer gesonderten Urkunde auszuweisen; diese ist dem Versicherungsnehmer spätestens mit dem Versicherungsschein zu übermitteln.
+(4) Die vorstehenden Absätze lassen die Bestimmungen des Bundes-Behindertengleichstellungsgesetzes unberührt und gelten sinngemäß auch für den Fall, dass der mit oder für eine behinderte Person abgeschlossene Versicherungsvertrag Wartefristen, einen Risikoausschluss oder Verminderungen des Leistungsumfangs aufweist.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12037658","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
 
@@ -421,9 +430,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Das gleiche gilt, wenn die Bemessung der höheren Prämie durch irrtümliche Angaben des Versicherungsnehmers über einen solchen Umstand veranlaßt worden ist.
 
 ## § 41b
-<!-- {"label":"§ 41b","id":"NOR12037678","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 41b","id":"NOR40144620","since":"2013-01-01","amended_by":"BGBl. I Nr. 12/2013"} -->
 
-§ 41b. Der Versicherer darf neben der Prämie nur solche Gebühren verlangen, die der Abgeltung von Mehraufwendungen dienen, die durch das Verhalten des Versicherungsnehmers veranlaßt worden sind; die Vereinbarung anderer Nebengebühren ist unwirksam.
+§ 41b. Der Versicherer darf – vorbehaltlich des § 27 Abs. 6 ZaDiG – neben der Prämie nur solche Gebühren verlangen, die der Abgeltung von Mehraufwendungen dienen, die durch das Verhalten des Versicherungsnehmers veranlasst worden sind; die Vereinbarung davon abweichender Nebengebühren ist unwirksam.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12026461","since":"1959-04-06"} -->
@@ -1446,9 +1455,9 @@ Bloß vom Älterwerden des Versicherten oder von der Verschlechterung seines Ges
 (4) Die Erklärung einer rückwirkenden Änderung der Prämie oder des Versicherungsschutzes ist unwirksam; die Erklärung wirkt erst ab dem der Absendung folgenden Monatsersten.
 
 ## § 178g
-<!-- {"label":"§ 178g","id":"NOR40022167","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 178g","id":"NOR40144621","since":"2013-01-01","amended_by":"BGBl. I Nr. 12/2013"} -->
 
-§ 178g. (1) Der Versicherer hat eine Änderung der Prämie oder des Versicherungsschutzes unverzüglich der Wirtschaftskammer Österreich, der Bundesarbeitskammer, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Österreichischen Gewerkschaftsbund, dem Österreichischen Seniorenrat, der Finanzprokuratur und dem Verein für Konsumenteninformation mitzuteilen. Insoweit eine vom Versicherer erklärte Änderung der Prämie oder des Versicherungsschutzes unwirksam ist, besonders weil sie dem § 178f und den allgemeinen Versicherungsbedingungen, nach denen die Versicherungsverträge geschlossen sind, widerspricht, sind diese Stellen berechtigt, vom Versicherer die Unterlassung dieser Änderung zu verlangen. Dieser Anspruch erlischt, wenn er nicht binnen dreier Monate nach Erhalt der Verständigung gerichtlich geltend gemacht wird; der Versicherer und die betreffende Stelle können die Klagefrist einvernehmlich verlängern.
+§ 178g. (1) Der Versicherer hat eine Änderung der Prämie oder des Versicherungsschutzes unverzüglich der Wirtschaftskammer Österreich, der Bundesarbeitskammer, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Österreichischen Gewerkschaftsbund, dem Österreichischen Seniorenrat, der Finanzprokuratur, dem Verein für Konsumenteninformation und der Österreichischen Arbeitsgemeinschaft für Rehabilitation mitzuteilen. Insoweit eine vom Versicherer erklärte Änderung der Prämie oder des Versicherungsschutzes unwirksam ist, besonders weil sie dem § 178f und den allgemeinen Versicherungsbedingungen, nach denen die Versicherungsverträge geschlossen sind, widerspricht, sind diese Stellen berechtigt, vom Versicherer die Unterlassung dieser Änderung zu verlangen. Dieser Anspruch erlischt, wenn er nicht binnen dreier Monate nach Erhalt der Verständigung gerichtlich geltend gemacht wird; der Versicherer und die betreffende Stelle können die Klagefrist einvernehmlich verlängern.
 (2) Für die Klage ist nur das Handelsgericht Wien zuständig. Hat jedoch der Versicherer seinen Sitz im Ausland und keiner der von der umstrittenen Änderung betroffenen Versicherungsnehmer seinen Wohnsitz im Sprengel dieses Gerichts, so ist nach Wahl des Klägers jedes die Gerichtsbarkeit in Handelssachen ausübende Landesgericht zuständig, in dessen Sprengel der Wohnsitz wenigstens eines betroffenen Versicherungsnehmers liegt; klagt außerdem eine andere der im Abs. 1 genannten Stellen denselben Versicherer bei einem anderen Gericht, so ist § 31a Abs. 2 JN sinngemäß anzuwenden.
 (3) Der Wert des Streitgegenstands beträgt höchstens 75 000 Euro.
 
