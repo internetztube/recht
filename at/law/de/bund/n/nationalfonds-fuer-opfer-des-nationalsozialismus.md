@@ -47,7 +47,7 @@ language_status: "official"
 (4) Die Mittel gemäß Abs. 1 Z 4 sind im Rahmen eines eigenen Verrechnungskreises zu verwalten.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40040440","since":"2003-04-26","amended_by":"BGBl. I Nr. 19/2003"} -->
+<!-- {"label":"§ 2b","id":"NOR40144643","since":"2013-01-01","amended_by":"BGBl. I Nr. 9/2013"} -->
 
 § 2b. (1) Unbeschadet der Zuwendungen gemäß § 7 wendet der Bund dem Fonds einen Betrag zu, der insgesamt dem Schillinggegenwert von 150 Millionen US-Dollar im Zeitpunkt 24. Oktober 2000 entspricht und zugezählt wird. Dieser Betrag ist vom Fonds in einem eigenen Verrechnungskreis für Leistungen gemäß Abs. 2 zu verrechnen.
 (2) Dieser Betrag ist für Leistungen an Opfer des Nationalsozialismus im Sinne des Abs. 3 zur endgültigen Abgeltung folgender Kategorien von Vermögensverlusten zu verwenden:
@@ -61,9 +61,10 @@ Die Rückgabe von Kunstgegenständen auf Grund gesetzlicher Regelungen wird durc
 (6) Der Betrag nach Abs. 1 ist auf die Leistungsberechtigten zu gleichen Teilen aufzuteilen. Die Auszahlungen beginnen unmittelbar nach in Kraft treten dieses Bundesgesetzes. Um Leistungen in gleicher Höhe an alle Leistungsberechtigten zu gewährleisten, kann ein Teilbetrag bis zur Höhe von 5% des Betrages nach Abs. 1 vorbehalten werden. Wird dieser Teilbetrag
 - a) bis spätestens ein Jahr nach In-Kraft-Treten dieses Bundesgesetzes oder
 - b) nach Ablauf des vom Kuratorium gemäß Abs. 5 verlängerten Zeitraumes
-nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls zu gleichen Teilen auf die Leistungsberechtigten aufzuteilen.
+nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls zu gleichen Teilen auf die Leistungsberechtigten aufzuteilen. Darüber hinaus verbleibende Mittel sind für Programme zugunsten von Opfern des Nationalsozialismus zu verwenden.
 (7) Die Auszahlung einer Leistung gemäß § 2b dieses Bundesgesetzes hat zur Voraussetzung, dass der Leistungsempfänger eine Erklärung abgibt, mit Erhalt einer Leistung nach diesem Bundesgesetz für sich und seine Erben auf die Geltendmachung sämtlicher Forderungen auf Grund von oder im Zusammenhang mit Vorgängen zwischen dem 13. März 1938 und dem 9. Mai 1945 im Gebiet der heutigen Republik Österreich erlittenen Vermögensverlusten in einer der in Abs. 2 genannten Kategorien gegen die Republik Österreich, österreichische Unternehmen im Sinne des § 5 Abs. 2 des Bundesgesetzes über den Fonds für freiwillige Leistungen der Republik Österreich an ehemalige Sklaven- und Zwangsarbeiter des nationalsozialistischen Regimes (Versöhnungsfonds-Gesetz), BGBl. I Nr. 74/2000 (ausgenommen soweit sie sich gegen die Dorotheum Auktions-, Versatz- und Bank-Gesellschaft m.b.H. richten) sowie Staatsbürger der Republik Österreich zu verzichten.
 (8) Ist der Leistungsberechtigte am oder nach dem 24. Oktober 2000 verstorben, treten an seine Stelle die Erben nach dem jeweiligen nationalen Recht.
+(9) Ansprüche auf Leistungen nach § 2b verjähren in fünf Jahren nach Ablauf des Tages ihrer Zuerkennung durch das Komitee, frühestens jedoch mit Ablauf des 31. Dezember 2017.
 
 ## § 2c
 <!-- {"label":"§ 2c","id":"NOR40134548","since":"2012-01-01","amended_by":"BGBl. I Nr. 128/2011"} -->
