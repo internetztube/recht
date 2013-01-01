@@ -1,0 +1,31 @@
+---
+title: "Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind"
+short: "Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 325/2012"
+source_id: "20008004"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40142676","since":"2013-01-01"} -->
+
+§ 1. Für folgende Bereiche werden variable Auszahlungsgrenzen festgelegt:
+- 1. gesetzliche Pensionsversicherung;
+- 2. gesetzliche Arbeitslosenversicherung;
+- 3. Auszahlungen, die auf Grund finanzausgleichsrechtlicher Vorschriften von der Entwicklung des Abgabenaufkommens abhängig sind;
+- 4. Zweckzuschüsse nach dem Bundesgesetz über Krankenanstalten und Kuranstalten, BGBl. Nr. 1/1957 (Krankenanstaltenfinanzierung);
+- 5. Auszahlungen, die von der Europäischen Union im Rahmen der geteilten Haushaltsverwaltung gemäß Art. 53b der Verordnung Nr. 1605/2002 über die Haushaltsordnung für den Gesamthaushaltsplan der Europäischen Gemeinschaften, ABl. L Nr. 248 vom 16.09.2002, S. 1, refundiert werden (EU-Gebarung);
+- 6. Auszahlungen, die auf Grund der von der Bundesministerin für Finanzen übernommenen Haftungen – mit Ausnahme jener aus Ausfallsbürgschaften (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) – sowie auf Grund § 93a Abs. 3 des Bankwesengesetzes notwendig sind;
+- 7. Auszahlungen, die auf Grund des Vertrages zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM), BGBl. III Nr. 138/2012, notwendig werden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40142677","since":"2013-01-01"} -->
+
+§ 2. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft und ist erstmals bei der Erstellung des Bundesfinanzrahmengesetzes für die Finanzjahre 2013 bis 2016 anzuwenden.
+(2) Die Verordnung BGBl. II Nr. 202/2008 in der Fassung BGBl. II Nr. 323/2012, tritt mit Ablauf des 31. Dezember 2012 mit der Maßgabe außer Kraft, dass sie noch bei Vollziehung des § 122 Abs. 3 BHG 2013 anzuwenden ist.
