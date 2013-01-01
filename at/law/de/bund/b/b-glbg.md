@@ -48,12 +48,12 @@ language_status: "official"
 § 3. Ziel dieses Hauptstückes ist die Gleichstellung von Frauen und Männern.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40052815","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40146089","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **1. Abschnitt**
 **Gleichbehandlungsgebot**
 **Gleichbehandlungsgebote im Zusammenhang mit einem Dienst- oder Ausbildungsverhältnis**
-§ 4. Auf Grund des Geschlechtes - insbesondere unter Bedachtnahme auf den Ehe- oder Familienstand - darf im Zusammenhang mit einem Dienst- oder Ausbildungsverhältnis gemäß § 1 Abs. 1 niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
+§ 4. Auf Grund des Geschlechtes insbesondere unter Bedachtnahme auf den Familienstand oder den Umstand, ob jemand Kinder hat darf im Zusammenhang mit einem Dienst- oder Ausbildungsverhältnis gemäß § 1 Abs. 1 niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
 - 1. bei der Begründung des Dienst- oder Ausbildungsverhältnisses,
 - 2. bei der Festsetzung des Entgelts,
 - 3. bei der Gewährung freiwilliger Sozialleistungen, die kein Entgelt darstellen,
@@ -76,7 +76,7 @@ eine weniger günstige Behandlung erfährt.
 (5) Eine Diskriminierung liegt auch vor, wenn eine Person auf Grund ihres Naheverhältnisses zu einer Person wegen deren Geschlechts diskriminiert wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40052817","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40146088","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Auswahlkriterien**
 § 5. Bei der Auswahlentscheidung zwischen Bewerberinnen und Bewerbern dürfen insbesondere folgende Kriterien nicht diskriminierend herangezogen werden:
@@ -85,7 +85,7 @@ eine weniger günstige Behandlung erfährt.
   - b) Teilbeschäftigung oder
   - c) Herabsetzung der Wochendienstzeit,
 - 2. Lebensalter und Familienstand,
-- 3. eigene Einkünfte der Ehegattin oder Lebensgefährtin oder des Ehegatten oder Lebensgefährten eines Bewerbers oder einer Bewerberin,
+- 3. eigene Einkünfte der Ehegattin, der eingetragenen Partnerin oder Lebensgefährtin oder des Ehegatten, des eingetragenen Partners oder Lebensgefährten eines Bewerbers oder einer Bewerberin,
 - 4. zeitliche Belastungen durch die Betreuung von Kindern oder von pflegebedürftigen Angehörigen und die Absicht, von der Möglichkeit der Teilbeschäftigung oder der Herabsetzung der Wochendienstzeit Gebrauch zu machen.
 
 ## § 6
@@ -95,7 +95,7 @@ eine weniger günstige Behandlung erfährt.
 § 6. Bei der Einreihung von Verwendungen und Arbeitsplätzen in für den Monatsbezug oder das Monatsentgelt bedeutsame Kategorien, wie Besoldungs-, Verwendungs- und Funktionsgruppen oder Dienstklassen, sind keine Kriterien für die Beurteilung der Tätigkeit der Frauen einerseits und der Männer andererseits zu verwenden, die zu einer Diskriminierung führen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40134203","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 6a","id":"NOR40134204","since":"2013-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Einkommensberichte des Bundes**
 § 6a. (1) Die Bundeskanzlerin oder der Bundeskanzler ist verpflichtet, jährlich bis zum 1. Oktober einen Bericht zur Einkommensanalyse der Dienstnehmerinnen und Dienstnehmer des Bundes zu erstellen. Berichtszeitraum ist das jeweilige vorangegangene Kalenderjahr. Dieser Bericht hat Angaben über
@@ -400,15 +400,22 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 **Mehrfachdiskriminierung**
 § 19a. Liegt eine Mehrfachdiskriminierung aus in § 4 oder § 13 Abs. 1 genannten Gründen vor, so ist darauf bei der Bemessung der Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung Bedacht zu nehmen.
 
+## § 19b
+<!-- {"label":"§ 19b","id":"NOR40146094","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+
+**Erlittene persönliche Beeinträchtigung**
+§ 19b. Die Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung ist so zu bemessen, dass dadurch die Beeinträchtigung tatsächlich und wirksam ausgeglichen wird und die Entschädigung der erlittenen Beeinträchtigung angemessen ist sowie solche Diskriminierungen verhindert.
+
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40115745","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40146090","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **2. Abschnitt**
 **Geltendmachung von Ansprüchen**
 **Fristen**
-§ 20. (1) Ansprüche von Bewerberinnen oder Bewerbern nach § 17 und von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 18 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist für die Geltendmachung der Ansprüche nach den §§ 17 und 18 beginnt mit Ablauf des Tages, an dem die Bewerberin, der Bewerber, die Dienstnehmerin oder der Dienstnehmer Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat. Ansprüche von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 19 infolge Belästigung nach §§ 8a und 16 sind binnen eines Jahres gerichtlich geltend zu machen. Eine Anfechtung einer Kündigung, Entlassung oder Auflösung eines Probedienstverhältnisses der vertraglichen Dienstnehmerin oder des vertraglichen Dienstnehmers gemäß § 18c Abs. 1 oder § 20b, sowie die Einbringung einer Feststellungsklage nach § 18c Abs. 2 oder § 20b hat binnen 14 Tagen ab ihrem Zugang bei Gericht zu erfolgen. Ansprüche von vertraglichen Dienstnehmerinnen oder vertraglichen Dienstnehmern nach § 18c Abs. 3 sind binnen sechs Monaten ab Zugang der Kündigung, Entlassung oder Auflösung des Probedienstverhältnisses oder der Beendigung eines Dienstverhältnisses durch Zeitablauf gerichtlich geltend zu machen. Für Ansprüche nach §§ 17a bis 17c und 18b gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches.
-(2) Ansprüche von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 19 infolge sexueller Belästigung nach § 8 sind binnen drei Jahren gerichtlich geltend zu machen. Ansprüche von Beamtinnen oder Beamten nach § 19 infolge sexueller Belästigung nach § 8 sind binnen drei Jahren mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber der Belästigerin oder dem Belästiger nach § 19 infolge Belästigung nach § 8 sind binnen drei Jahren gerichtlich geltend zu machen.
-(3) Ansprüche von Beamtinnen und Beamten nach § 19 infolge Belästigung nach den §§ 8a und 16 sind binnen eines Jahres mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber der Belästigerin oder dem Belästiger nach § 19 infolge Belästigung nach den §§ 8a und 16 sind binnen eines Jahres gerichtlich geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber dem Bund nach § 18a sind binnen sechs Monaten mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Die Frist für die Geltendmachung des Anspruches nach § 18a beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat.
+§ 20. (1) Ansprüche von Bewerberinnen oder Bewerbern nach § 17 und von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 18 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist für die Geltendmachung der Ansprüche nach den §§ 17 und 18 beginnt mit Ablauf des Tages, an dem die Bewerberin, der Bewerber, die Dienstnehmerin oder der Dienstnehmer Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat. Eine Anfechtung einer Kündigung, Entlassung oder Auflösung eines Probedienstverhältnisses der vertraglichen Dienstnehmerin oder des vertraglichen Dienstnehmers gemäß § 18c Abs. 1 oder § 20b, sowie die Einbringung einer Feststellungsklage nach § 18c Abs. 2 oder § 20b hat binnen 14 Tagen ab ihrem Zugang bei Gericht zu erfolgen. Ansprüche von vertraglichen Dienstnehmerinnen oder vertraglichen Dienstnehmern nach § 18c Abs. 3 sind binnen sechs Monaten ab Zugang der Kündigung, Entlassung oder Auflösung des Probedienstverhältnisses oder der Beendigung eines Dienstverhältnisses durch Zeitablauf gerichtlich geltend zu machen.
+(1a) Ansprüche von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 17a bis § 17c und § 18b sind gerichtlich, Ansprüche von Beamtinnen und Beamten nach § 17b, § 17c und § 18b mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Für diese Ansprüche gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811.
+(2) Ansprüche von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 19 infolge sexueller Belästigung nach § 8 und infolge Belästigung nach den §§ 8a und 16 sind binnen drei Jahren gerichtlich geltend zu machen. Ansprüche von Beamtinnen oder Beamten nach § 19 infolge sexueller Belästigung nach § 8 und infolge Belästigung nach den §§ 8a und 16 sind binnen drei Jahren mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber der Belästigerin oder dem Belästiger nach § 19 infolge sexueller Belästigung nach § 8 und infolge Belästigung nach den §§ 8a und 16 sind binnen drei Jahren gerichtlich geltend zu machen.
+(3) Ansprüche von Beamtinnen oder Beamten gegenüber dem Bund nach § 18a sind binnen sechs Monaten mit Antrag bei der Dienstbehörde geltend zu machen, die die Bewerbung oder Beförderung abgelehnt hat. Die Frist für die Geltendmachung des Anspruches nach § 18a beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat.
 (4) Der Antrag auf Erklärung der Rechtsunwirksamkeit der Kündigung und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c Abs. 1 oder § 20b ist binnen 14 Tagen bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Der Antrag auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c Abs. 3 ist binnen sechs Monaten bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Die Frist beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte von der Kündigung Kenntnis erlangt hat.
 (5) Das Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29, und die dazu ergangenen Verordnungen sind auf die Zuständigkeit der Dienstbehörden zur Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte anzuwenden.
 (6) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 4.
@@ -434,6 +441,12 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 - 1. die Art der Verletzung des Gleichbehandlungsgebotes und deren Anzahl sowie
 - 2. die durch die Verletzung des Gleichbehandlungsgebotes eingetretenen Rechtsfolgen
 zu enthalten und ist unverzüglich von der Bundeskanzlerin oder dem Bundeskanzler auf der Website des Bundeskanzleramtes zu veröffentlichen.
+
+## § 20d
+<!-- {"label":"§ 20d","id":"NOR40146095","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+
+**Dialog mit Nichtregierungsorganisationen**
+§ 20d. Die Bundeskanzlerin oder der Bundeskanzler hat mindestens ein Mal pro Jahr einen Dialog mit Nichtregierungsorganisationen zu führen, deren Zielsetzung es ist, Diskriminierungen im Sinne dieses Bundesgesetzes zu bekämpfen und die Einhaltung des Gleichbehandlungsgebotes zu fördern.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40115749","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -508,7 +521,7 @@ Wiederbestellungen sind zulässig.
 (2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung von Frauen und Männern, der Frauenförderung und der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40134210","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 23a","id":"NOR40146091","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Gutachten**
 § 23a. (1) Auf Antrag einer der in Abs. 2 genannten Personen oder Institutionen oder von Amts wegen hat der dafür zuständige Senat der Kommission ein Gutachten zu erstatten,
@@ -525,7 +538,7 @@ behauptet,
 - 4. jede und jeder Gleichbehandlungsbeauftragte für ihren oder seinen Vertretungsbereich.
 (3) Betrifft ein Antrag gemäß Abs. 2 Z 3 oder 4 nicht eine Personengruppe, sondern eine Einzelperson, bedarf der Antrag der nachweislichen Zustimmung der betroffenen Bewerberin oder Dienstnehmerin oder des betroffenen Bewerbers oder Dienstnehmers.
 (4) Die Antragstellerin oder der Antragsteller nach Abs. 2 Z 1 oder 2 hat das Recht, sich durch eine Person ihres oder seines Vertrauens, insbesondere durch eine Vertreterin oder einen Vertreter einer Interessenvertretung oder einer Nichtregierungsorganisation, im Verfahren vor der Kommission vertreten zu lassen. Der Senat hat auf Antrag der von der Diskriminierung betroffenen Person eine Vertreterin oder einen Vertreter einer von dieser Person namhaft gemachten Nichtregierungsorganisation als Auskunftsperson gemäß § 24 Abs. 4a beizuziehen.
-(5) Ein Antrag an die Kommission ist nur binnen sechs Monaten ab Kenntnis der behaupteten Diskriminierung oder Verletzung des Frauenförderungsgebotes zulässig. Abweichend davon ist ein Antrag wegen einer Verletzung des Diskriminierungsverbotes nach § 8 binnen drei Jahren und nach den §§ 8a und 16 binnen eines Jahres zulässig.
+(5) Ein Antrag an die Kommission ist nur binnen sechs Monaten ab Kenntnis der behaupteten Diskriminierung oder Verletzung des Frauenförderungsgebotes zulässig. Abweichend davon ist ein Antrag wegen einer Verletzung des Diskriminierungsverbotes nach § 4 Z 7 oder § 13 Abs. 1 Z 7 oder § 20b in Verbindung mit § 4 Z 7 oder § 13 Abs. 1 Z 7 binnen 14 Tagen und wegen einer Verletzung des Diskriminierungsverbotes nach den §§ 8, 8a und 16 binnen drei Jahren zulässig.
 (6) Sobald ein Verfahren bei der Kommission anhängig ist, hat die oder der Vorsitzende des befassten Senates hievon binnen zwei Wochen zu benachrichtigen:
 - 1. die Antragstellerin oder den Antragsteller,
 - 2. die Vertreterin oder den Vertreter des Dienstgebers, die oder der der Diskriminierung beschuldigt wird.
@@ -542,16 +555,17 @@ behauptet,
 (10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Website des Bundeskanzleramtes kostenlos zu veröffentlichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40126074","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
+<!-- {"label":"§ 24","id":"NOR40146092","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Geschäftsführung der Gleichbehandlungskommission**
 § 24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
 (2) Ein Mitglied des Senates, das verhindert ist, seine Funktion auszuüben, ist durch sein Ersatzmitglied zu vertreten.
+(2a) Die Sitzungen des Senates sind nicht öffentlich. Bildet den Gegenstand des Verfahrens eine behauptete sexuelle Belästigung nach § 8 oder eine behauptete Belästigung nach den §§ 8a oder 16, so kann die oder der Senatsvorsitzende anordnen, dass die Befragungen der oder des von der sexuellen Belästigung Betroffenen und der Person, gegen die sich der Antrag richtet, abgesondert erfolgen.
 (3) Der Senat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
 (4) Der Senat hat seine Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit ist die Meinung angenommen, für die die Vorsitzende oder der Vorsitzende gestimmt hat. Die oder der Vorsitzende hat ihre oder seine Stimme zuletzt abzugeben.
 (4a) Die oder der Senatsvorsitzende kann den Sitzungen des Senates auch sonstige Fachleute mit beratender Stimme beiziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Arbeitsgruppe für Gleichbehandlungsfragen oder der oder des Gleichbehandlungsbeauftragten nach Beiziehung bestimmter Fachleute hat die oder der Vorsitzende zu entsprechen.
 (5) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig und unabhängig. Die Bundesregierung hat das Recht, sich über alle Gegenstände der Geschäftsführung der Kommission zu unterrichten.
-(5a) (Anm.: aufgehoben durch BGBl. I Nr. 6/2011)
+(Anm.: Abs. 5a aufgehoben durch BGBl. I Nr. 6/2011)
 (6) Die Geschäftsordnung der Senate der Kommission ist durch Verordnung der Bundeskanzlerin oder des Bundeskanzlers näher zu regeln.
 (7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
 
