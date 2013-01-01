@@ -46,14 +46,14 @@ language_status: "official"
 § 3. Als Kalendermonat der Neugründung gilt jener, in dem der Betriebsinhaber erstmals werbend nach außen in Erscheinung tritt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40062132","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40143666","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Erklärung der Neugründung**
 § 4. Die Wirkungen nach § 1 treten unter den Voraussetzungen der Abs. 1 bis 4 ein.
 (1) Die Wirkungen nach § 1 Z 1 bis 6 treten nur dann ein, wenn der Betriebsinhaber bei den in Betracht kommenden Behörden einen amtlichen Vordruck vorlegt, in dem die Neugründung erklärt wird. Auf dem amtlichen Vordruck sind zu erklären:
 - 1. das Vorliegen der Voraussetzungen nach § 2,
 - 2. der Kalendermonat nach § 3,
-- 3. jene Abgaben, Gebühren und Beiträge, bei denen die Wirkungen nach § 1 Z 1 bis 6 eintreten sollen.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 112/2012)
 (2) Die Wirkungen nach § 1 Z 7 treten nur dann ein, wenn der Betriebsinhaber ein amtliches Formular im Sinne des Abs. 1 erstellt.
 (3) Auf dem amtlichen Vordruck muß in den Fällen des Abs. 1 und 2 bestätigt sein, daß die Erklärung der Neugründung unter Inanspruchnahme der Beratung jener gesetzlichen Berufsvertretung, der der Betriebsinhaber zuzurechnen ist, erstellt worden ist. Betrifft die Neugründung ein freies Gewerbe, so hat die entsprechend dem vorhergehenden Satz zuständige gesetzliche Berufsvertretung auch zu bestätigen, dass der Betriebsinhaber über grundlegende unternehmerische Kenntnisse verfügt. Kann der Betriebsinhaber keiner gesetzlichen Berufsvertretung zugerechnet werden, ist eine Beratung durch die Sozialversicherungsanstalt der gewerblichen Wirtschaft in Anspruch zu nehmen. Der Bundesminister für Finanzen ist ermächtigt, das Verfahren der Bestätigung sowie die Voraussetzungen, unter denen in Bagatellfällen ein solches Verfahren unterbleiben kann, mit Verordnung festzulegen.
 (4) Konnten die Wirkungen des § 1 zunächst nur deshalb nicht eintreten, weil der amtliche Vordruck zur Erklärung der Neugründung noch nicht aufgelegt war, so treten bei nachträglicher Vorlage (Abs. 1) oder bei Ausstellung (Abs. 2) des amtlichen Vordrucks die Wirkungen des § 1 nachträglich (rückwirkend) ein. Abgaben und Gebühren im Sinne des § 1 Z 1 bis 6 sind in einem solchen Fall zu erstatten.
