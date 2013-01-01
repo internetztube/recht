@@ -618,10 +618,10 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 (8) Nach rechtswirksamer Beendigung eines Finanzstrafverfahrens ist die neuerliche Verfolgung desselben Verdächtigen wegen derselben Tat unzulässig. Die Bestimmungen über die Wiederaufnahme des Verfahrens und die Wiedereinsetzung in den vorigen Stand sowie die Fortführung des Verfahrens nach § 170 bleiben hievon unberührt.
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR40123237","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40143687","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **II. Hauptstück.**
-Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
+**Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.**
 **A. Zuständigkeit.**
 § 58. (1) Zur Durchführung des Finanzstrafverfahrens sind als Finanzstrafbehörden erster Instanz zuständig:
 - a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden, und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften oder andere Rechtsvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, jenes Zollamt, in dessen Bereich diese Finanzvergehen begangen oder entdeckt worden sind;
@@ -630,7 +630,7 @@ Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
 - d) in den Fällen des § 52 jenes Finanzamt oder Zollamt, das für die Verfolgung des dem Berauschten nicht zurechenbaren Finanzvergehens zuständig wäre;
 - e) (Anm.: aufgehoben durch BGBl. I Nr. 104/2010)
 - f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Abgabenvorschriften zuständigen Finanzämter; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
-- g) (Anm.: aufgehoben durch BGBl. I Nr. 99/2006).
+- g) das Finanzamt Wien 9/18/19 Klosterneuburg, wenn in den Fällen der lit. c, d oder f ein Finanzamt mit allgemeinem Aufgabenkreis mit Sitz in Wien zuständig wäre.
 (2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß § 53 gegeben ist, einem Spruchsenat (§ 65) als Organ der Finanzstrafbehörde erster Instanz,
 - a) wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 15 000 Euro, bei allen übrigen Finanzvergehen 33 000 Euro übersteigt,
 - b) wenn der Beschuldigte oder ein Nebenbeteiligter die Fällung des Erkenntnisses durch einen Spruchsenat beantragt. Im Fall eines vorausgegangenen vereinfachten Verfahrens (§ 143) ist ein solcher Antrag im Einspruch gegen die Strafverfügung, in den übrigen Fällen bis zum Beginn der mündlichen Verhandlung oder, wenn eine solche gemäß § 125 Abs. 3 nicht stattfindet, bis zur Abgabe der Verzichtserklärung zu stellen.
@@ -680,11 +680,11 @@ Die Durchführung des Rechtsmittelverfahrens vor der mündlichen Verhandlung obl
 (3) Wenn zwei Spruch- oder Berufungssenate die Zuständigkeit zur Durchführung der mündlichen Verhandlung und zur Entscheidung in demselben Strafverfahren in Anspruch nehmen oder ablehnen, so hat jener Senat das Verfahren weiterzuführen, der zuerst mit der Sache befaßt wurde.
 
 ## Art. 1 § 65
-<!-- {"label":"Art. 1 § 65","id":"NOR40123238","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 65","id":"NOR40143688","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **B. Spruchsenate und Berufungssenate.**
 § 65. (1) Spruchsenate haben bei folgenden Finanzämtern und Zollämtern zu bestehen:
-- a) beim Finanzamt Wien 1/23 als Organ sämtlicher Finanzämter der Länder Wien, Niederösterreich und Burgenland,
+- a) beim Finanzamt Wien 9/18/19 Klosterneuburg als dessen Organ und als Organ sämtlicher Finanzämter der Länder Niederösterreich und Burgenland,
 beim Finanzamt Linz als Organ sämtlicher Finanzämter des Landes Oberösterreich,
 beim Finanzamt Salzburg-Stadt als Organ sämtlicher Finanzämter des Landes Salzburg,
 beim Finanzamt Graz-Stadt als Organ sämtlicher Finanzämter des Landes Steiermark,
@@ -1776,11 +1776,11 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (2) Nach Rechtskraft der Entscheidung im wiederaufgenommenen Strafverfahren sind die nach Abs. 1 aufgeschobenen Rechtshandlungen nachzuholen, das unterbrochene Gerichtsverfahren aufzunehmen oder bereits geleistete Entschädigungsbeträge zurückzufordern, es sei denn, daß der Geschädigte diese Beträge gutgläubig verbraucht hat.
 
 ## Art. 1 § 194a
-<!-- {"label":"Art. 1 § 194a","id":"NOR40062368","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"Art. 1 § 194a","id":"NOR40143697","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **XV. Hauptstück**
 **Finanzstrafregister**
-§ 194a. Zum Zweck der Evidenthaltung der verwaltungsbehördlichen Finanzstrafverfahren hat das Finanzamt Wien 1/23 als Finanzstrafbehörde erster Instanz für das gesamte Bundesgebiet ein Finanzstrafregister zu führen.
+§ 194a. Zum Zweck der Evidenthaltung der verwaltungsbehördlichen Finanzstrafverfahren hat das Finanzamt Wien 9/18/19 Klosterneuburg als Finanzstrafbehörde erster Instanz für das gesamte Bundesgebiet ein Finanzstrafregister zu führen.
 
 ## Art. 1 § 194b
 <!-- {"label":"Art. 1 § 194b","id":"NOR40123261","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
