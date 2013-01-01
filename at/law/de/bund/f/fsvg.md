@@ -20,13 +20,20 @@ language_status: "official"
 **Geltungsbereich**
 § 1. Dieses Bundesgesetz regelt die Kranken-, Unfall- und Pensionsversicherung einiger Gruppen im Inland freiberuflich selbständig Erwerbstätiger nach Maßgabe der folgenden Bestimmungen.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40146619","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+
+**Verweisungen**
+§ 1a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40120580","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40146604","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
 **Pflichtversicherung**
 § 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
 - 1. die Mitglieder der Österreichischen Apothekerkammer in der Abteilung für selbständige Apotheker;
-- 2. die Mitglieder der Österreichischen Patentanwaltskammer.
+- 2. die Mitglieder der Österreichischen Patentanwaltskammer;
+- 3. die Mitglieder der Architekten- und Ingenieurkonsulentenkammern nach § 1 Abs. 1 Z 1 des Ziviltechnikerkammergesetzes 1993, BGBl. Nr. 157/1994, im Folgenden kurz ZiviltechnikerInnen.
 (2) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Unfall- und Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
 - 1. die ordentlichen Kammerangehörigen einer Ärztekammer, wenn sie freiberuflich tätig und nicht als Wohnsitzärzte (§ 47 des Ärztegesetzes 1998, BGBl. I Nr. 169) in die Ärzteliste eingetragen sind;
 - 2. die Mitglieder der Österreichischen Zahnärztekammer, ausgenommen Angehörige des Dentistenberufs, wenn sie freiberuflich tätig und nicht als Wohnsitzzahnärzte/Wohnsitzzahnärztinnen (§ 29 des Zahnärztegesetzes, BGBl. I Nr. 126/2005) in die Zahnärzteliste eingetragen sind.
@@ -53,13 +60,14 @@ Eine freiberufliche Tätigkeit ist auch eine Tätigkeit im Rahmen einer Gruppenp
 (3) Dem Einbehalt nach § 29 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes hat der Versicherungsträger in den Fällen des Abs. 1 Z. 1 die gesamte Pension (Pensionssonderzahlung) zugrunde zu legen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40071658","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40146605","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
 **Ausnahmen von der Pflichtversicherung in der Pensionsversicherung**
 § 5. Von der Pflichtversicherung in der Pensionsversicherung nach § 2 sind ausgenommen
 - 1. Personen im Sinne des § 2 Abs. 2, die die Nichtausübung ihrer freiberuflichen Tätigkeit (Schließung der Ordination) der Ärztekammer oder der Österreichischen Zahnärztekammer angezeigt haben;
-- 2. Personen, die auf Grund einer Beschäftigung in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft oder zu von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds stehen, wenn ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenuß zusteht, oder die auf Grund eines solchen Dienstverhältnisses einen Ruhegenuß beziehen;
-- 3. Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie.
+- 2. Personen im Sinne des § 2 Abs. 1 Z 1 und 2 sowie des Abs. 2, die auf Grund einer Beschäftigung in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft oder zu von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds stehen, wenn ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenuß zusteht, oder die auf Grund eines solchen Dienstverhältnisses einen Ruhegenuß beziehen;
+- 3. Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie;
+- 4. Personen im Sinne des § 2 Abs. 1 Z 3, die das Ruhen ihrer Berufsbefugnis angezeigt haben.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR12098440","since":"1996-08-01","amended_by":"BGBl. Nr. 415/1996"} -->
@@ -76,16 +84,16 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12098442","since":"1992-01-01","amended_by":"BGBl. Nr. 680/1991"} -->
+<!-- {"label":"§ 6","id":"NOR40146606","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
 **Beginn und Ende der Pflichtversicherung in der Kranken- und Pensionsversicherung**
 § 6. (1) Die Pflichtversicherung beginnt
 - 1. mit dem Ersten des Kalendermonates, in dem der für die Versicherung maßgebliche Sachverhalt eingetreten ist;
-- 2. mit dem Tag des Wegfalles des Ausnahmegrundes nach § 5 Z 1;
+- 2. mit dem Tag des Wegfalles des Ausnahmegrundes nach § 5 Z 1 oder 4;
 - 3. mit dem Tag des Wegfalles des Ausnahmegrundes nach § 5 Z 2, wenn er auf einen Monatsersten fällt, sonst mit dem dem Wegfall des Ausnahmegrundes folgenden Monatsersten.
 (2) Die Pflichtversicherung endet
 - 1. mit dem Letzten des Kalendermonates, in dem der für die Versicherung maßgebliche Sachverhalt weggefallen ist;
-- 2. bei Eintritt des Ausnahmegrundes nach § 5 Z 1 mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eingetreten ist;
+- 2. bei Eintritt des Ausnahmegrundes nach § 5 Z 1 oder 4 mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eingetreten ist;
 - 3. bei Eintritt des Ausnahmegrundes nach § 5 Z 2 mit dem Letzten des Kalendermonates, der dem Eintritt des Ausnahmegrundes vorangeht.
 
 ## § 7
@@ -181,10 +189,44 @@ In allen diesen Fällen sind die Beiträge in der zum Zeitpunkt der Antragstellu
 (3) Werden Beiträge nach den Abs. 1 und 2 nicht erstattet, so hat der zuständige Versicherungsträger nach dem Allgemeinen Sozialversicherungsgesetz diese Beiträge an die Sozialversicherungsanstalt der gewerblichen Wirtschaft bis zum 30. Juni 1982 abzuführen. Die abgeführten Beiträge gelten als Beiträge zur Höherversicherung im Rahmen der Bestimmungen des § 33 Abs. 7 des Gewerblichen Sozialversicherungsgesetzes.
 (4) Mit der Erstattung von Beiträgen nach den Abs. 1 und 2 verlieren die in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz zurückgelegten Versicherungszeiten jegliche Wirksamkeit.
 
-## § 20b
-<!-- {"label":"§ 20b","id":"NOR12098458","since":"1992-01-01"} -->
+## § 20c
+<!-- {"label":"§ 20c","id":"NOR40146620","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
-§ 20b. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
+**ABSCHNITT IIIa**
+**Übertragung der Leistungen und Anwartschaften des Pensionsfonds nach dem Statut der Wohlfahrtseinrichtungen der Bundeskammer der Architekten und Ingenieurkonsulenten**
+**Besondere Pensionsleistung statt Leistungen des Pensionsfonds**
+§ 20c. Personen, die am 31. Jänner 2014 Anspruch auf eine Leistung des Pensionsfonds nach dem Statut der Wohlfahrtseinrichtungen der Bundeskammer der Architekten und Ingenieurkonsulenten (im Folgenden kurz Pensionsfonds) haben (kundgemacht in den Amtlichen Nachrichten der Bundes-Architekten- und Ingenieurkonsulentenkammer, Verordnung Nr. 179, zuletzt geändert durch Verordnung Nr. 209), gebührt diese Leistung ab 1. Februar 2014 als Besondere Pensionsleistung nach diesem Bundesgesetz, die von der Sozialversicherungsanstalt der gewerblichen Wirtschaft zu erbringen ist, und zwar in folgender Weise:
+- 1. Die Höhe der Besonderen Pensionsleistung entspricht dem Ausmaß jener Pensionsleistung, die der anspruchsberechtigten Person zum 1. Jänner 2014 gemäß dem Feststellungsbescheid nach § 36 des Statuts der Wohlfahrtseinrichtungen in Verbindung mit § 78 Abs. 5 des Ziviltechnikerkammergesetzes 1993 gebührt.
+- 2. Auf die Besondere Pensionsleistung sind die der Art der bisherigen Leistung des Pensionsfonds (Alterspension oder Berufsunfähigkeitspension oder Hinterbliebenenpension) entsprechenden Bestimmungen des GSVG über den Bezug und die Anpassung von Alterspensionen, Erwerbsunfähigkeitspensionen und Hinterbliebenenpensionen anzuwenden; die §§ 143, 144, 145 Abs. 6a und 149 GSVG bleiben dabei jedenfalls außer Betracht.
+
+## § 20d
+<!-- {"label":"§ 20d","id":"NOR40146621","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+
+**Besondere Pensionsleistung bei Anwartschaften auf eine Leistung des Pensionsfonds**
+§ 20d. Personen, die am 31. Dezember 2012 eine Anwartschaft auf eine Leistung des Pensionsfonds haben, gebührt ab 1. Februar 2014 anstelle dieser Anwartschaft auf Alterspension oder Berufsunfähigkeitspension im Leistungsfall eine Besondere Pensionsleistung nach diesem Bundesgesetz, die von der Sozialversicherungsanstalt der gewerblichen Wirtschaft nach den Bestimmungen des GSVG zu ermitteln und zu erbringen ist, und zwar nach folgenden Maßgaben:
+- 1. Das Bestehen einer Anwartschaft und die Höhe der Besonderen Pensionsleistung ergeben sich aus dem Feststellungsbescheid nach § 33 des Statuts der Wohlfahrtseinrichtungen unter Bedachtnahme auf
+  - a) die Art der beanspruchten Pensionsleistung (Alterspension oder Berufsunfähigkeitspension),
+  - b) die im Bescheid ausgewiesene Leistungshöhe bei Anwartschaften auf Alterspension im Altersklassen- und im Pensionskontensystem sowie bei Anwartschaft auf Berufsunfähigkeitspension, jeweils zu den im Bescheid ausgewiesenen Zeitpunkten,
+  - c) das Alter der antragstellenden Person zum Stichtag (§ 113 Abs. 2 GSVG),
+  - d) die im Bescheid ausgewiesene Verminderung der Alterspension bei Pensionsantritt vor dem im Bescheid ausgewiesenen Regelpensionsalter nach dem Altersklassen- und dem Pensionskontensystem,
+  - e) die im Bescheid ausgewiesene Veränderung der Berufsunfähigkeitspension bei späterer Anspruchsbegründung,
+  - f) die im Bescheid ausgewiesene Mindestpension bei Berufsunfähigkeit, wobei diese nur dann gebührt, wenn die Berufsbefugnis als ZiviltechnikerIn zum Stichtag (§ 113 Abs. 2 GSVG) aufrecht ist, und zwar unter Anrechnung des nach § 29 Abs. 5 des Statuts der Wohlfahrtseinrichtungen festzustellenden Betrages, und
+  - g) die Aufwertung der Anwartschaften (§ 20f) bis zum Stichtag (§ 113 Abs. 2 GSVG).
+- 2. Die Anspruchsvoraussetzungen für die Besondere Pensionsleistung sind in folgender Weise zu prüfen:
+  - a) Eine Alterspension nach dem Statut der Wohlfahrtseinrichtungen kann als Besondere Pensionsleistung beansprucht werden, wenn das im Feststellungsbescheid nach § 33 des Statuts der Wohlfahrtseinrichtungen festgestellte frühestmögliche Pensionsanfallsalter vollendet ist.
+  - b) Eine Berufsunfähigkeitspension nach dem Statut der Wohlfahrtseinrichtungen kann als Besondere Pensionsleistung beansprucht werden, wenn die Anspruchsvoraussetzungen für eine Erwerbsunfähigkeitspension nach dem GSVG erfüllt sind, wobei die Wartezeit (Mindestversicherungszeit) 96 erworbene Beitragsmonate bei Eintritt der Erwerbsunfähigkeit nach Vollendung des 50. Lebensjahres beträgt.
+
+## § 20e
+<!-- {"label":"§ 20e","id":"NOR40146622","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+
+**Besondere Hinterbliebenenpensionsleistung**
+§ 20e. Hinterbliebene (§§ 136 bis 138 GSVG) einer anspruchsberechtigten Person nach § 20c oder einer anwartschaftsberechtigten Person nach § 20d haben Anspruch auf eine Besondere Hinterbliebenenpensionsleistung nach diesem Bundesgesetz, die nach den Bestimmungen über die Hinterbliebenenpensionen nach dem GSVG unter Zugrundelegung des Feststellungsbescheides nach § 20c Z 1 oder nach § 20d Z 1 zu ermitteln ist. Dabei ist für die Berechnung der Witwen(Witwer)pension abweichend von § 145 Abs. 2 GSVG einheitlich der Hundertsatz von 60 anzuwenden.
+
+## § 20f
+<!-- {"label":"§ 20f","id":"NOR40146623","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+
+**Aufwertung der Anwartschaften**
+§ 20f. Die in den Feststellungsbescheiden nach § 33 des Statuts der Wohlfahrtseinrichtungen festgestellten Anwartschaften sind bei der Leistungsermittlung (§ 20d) unter Heranziehung des § 30 des Statuts der Wohlfahrtseinrichtungen aufzuwerten.
 
 ## § 20g
 <!-- {"label":"§ 20g","id":"NOR40146624","since":"2012-10-01","amended_by":"BGBl. I Nr. 4/2013"} -->
@@ -193,87 +235,93 @@ In allen diesen Fällen sind die Beiträge in der zum Zeitpunkt der Antragstellu
 § 20g. Die Bundeskammer der Architekten und Ingenieurkonsulenten sowie die Länderkammern (§ 1 ZTKG) sind verpflichtet, der Sozialversicherungsanstalt der gewerblichen Wirtschaft die in den Feststellungsbescheiden nach den §§ 33 und 36 des Statuts der Wohlfahrtseinrichtungen enthaltenen Daten sowie die folgenden personenbezogenen Daten der in den §§ 2 Abs. 1 Z 3, 20c und 20d genannten Personen zu übermitteln: Namen, akademische Titel, Geschlecht, Sozialversicherungsnummer, Geburtsdatum, Adressen (Berufssitz und Wohnadresse), Beginn und Status der Kammermitgliedschaft (aktiv, ruhend, ausgeschieden) sowie Datum der letzten Statusänderung, Daten über den Bezug einer Eigenpension nach dem Statut der Wohlfahrtseinrichtungen und über die Selbständigenvorsorge nach dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz, BGBl. I Nr. 100/2002, sowie über die Zugehörigkeit zu einer Krankenvorsorgeeinrichtung (Gruppenvertrag). Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist berechtigt, die übermittelten Daten im Zuge der Erfüllung ihrer gesetzlichen Aufgaben zu verwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12098459","since":"1991-12-28","amended_by":"BGBl. Nr. 680/1991"} -->
+<!-- {"label":"§ 21","id":"NOR40146618","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
 **Abschnitt IV**
 **SCHLUSSBESTIMMUNGEN**
+**Vollziehung**
+§ 21. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Bestimmungen des § 9 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der Bestimmungen des § 14 Abs. 3 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz, hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung betraut.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40146607","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+
 **Wirksamkeitsbeginn**
-§ 21. (1) Dieses Bundesgesetz tritt am 1. Jänner 1979 in Kraft.
+§ 22. (1) Dieses Bundesgesetz tritt am 1. Jänner 1979 in Kraft.
 (2) Die §§ 5, 6, 11 Z 1 und 20b in der Fassung des Bundesgesetzes BGBl. Nr. 680/1991 treten mit 1. Jänner 1992 in Kraft.
-(3) § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 680/1991 tritt mit 1. April 1991 in Kraft.
+(3) § 14 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. Nr. 680/1991, tritt mit 1. April 1991 in Kraft.
 (4) Zur Vorbereitung der Durchführung können schon vor dem 1. Jänner 1979 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an Maßnahmen getroffen, hiebei insbesondere Verordnungen nach § 2 Abs. 2 erlassen werden. Solche Verordnungen treten frühestens mit 1. Jänner 1979 in Kraft.
 
-## § 21a
-<!-- {"label":"§ 21a","id":"NOR12098460","since":"1993-05-27","amended_by":"BGBl. Nr. 338/1993"} -->
+## § 23
+<!-- {"label":"§ 23","id":"NOR40146608","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
-§ 21a. Die §§ 12 Abs. 1 und 14 in der Fassung des Bundesgesetzes BGBl. Nr. 338 treten mit 1. Juli 1993 in Kraft.
+**Schlussbestimmung zum Bundesgesetz BGBl. Nr. 338/1993 (8. Novelle)**
+§ 23. Die §§ 12 Abs. 1 und 14 in der Fassung des Bundesgesetzes BGBl. Nr. 338/1993 treten mit 1. Juli 1993 in Kraft.
 
-## § 21b
-<!-- {"label":"§ 21b","id":"NOR12098461","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+## § 24
+<!-- {"label":"§ 24","id":"NOR40146609","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
-§ 21b. § 20 Abs. 1 Z 1 und Abs. 12 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt am 1. Juli 1996 in Kraft.
+**Schlussbestimmung zu Art. 37 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201**
+§ 24. § 20 Abs. 1 Z 1 und Abs. 12 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt am 1. Juli 1996 in Kraft.
 
-## § 21c
-<!-- {"label":"§ 21c","id":"NOR12098462","since":"1996-08-21","amended_by":"BGBl. Nr. 415/1996"} -->
+## § 25
+<!-- {"label":"§ 25","id":"NOR40146610","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
-§ 21c. (1) Die §§ 4 Abs. 1 Z 1, 5 Z 2 und Z 3 sowie 5a und 5b in der Fassung des Bundesgesetzes BGBl. Nr. 415/1996 treten am 1. August 1996 in Kraft.
+**Schlussbestimmungen zum Bundesgesetz BGBl. Nr. 415/1996 (9. Novelle)**
+§ 25. (1) Die §§ 4 Abs. 1 Z 1, 5 Z 2 und Z 3 sowie 5a und 5b in der Fassung des Bundesgesetzes BGBl. Nr. 415/1996 treten am 1. August 1996 in Kraft.
 (2) Personen, die am 31. Juli 1996 nach den in diesem Zeitpunkt geltenden Vorschriften als Pensionisten in der Krankenversicherung pflichtversichert waren, gemäß § 4 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 415/1996 aber nicht mehr pflichtversichert sind, bleiben als Pensionisten in der Krankenversicherung pflichtversichert.
 (3) Hinterbliebene, die auf Grund einer in § 5 Z 2 genannten Beschäftigung einen Versorgungsgenuß beziehen und für die die Ausnahme von der Pflichtversicherung in der Pensionsversicherung gemäß § 5 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 415/1996 entfällt, sind von der Pflichtversicherung in der Pensionsversicherung nach § 2 auf Antrag zu befreien, wenn sie
 - 1. vor dem 1. August 1996 das 50. Lebensjahr vollendet haben oder
 - 2. nach dem Allgemeinen Sozialversicherungsgesetz in der Pensionsversicherung weiterversichert sind bzw. als weiterversichert gelten.
 Der Antrag muß bis längstens 1. August 1997 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt werden. Die Befreiung gilt rückwirkend ab dem Zeitpunkt der Einbeziehung. Die Entscheidung über den Befreiungsantrag obliegt der Sozialversicherungsanstalt der gewerblichen Wirtschaft.
 
-## § 21d
-<!-- {"label":"§ 21d","id":"NOR12112666","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+## § 26
+<!-- {"label":"§ 26","id":"NOR40146611","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
-§ 21d. § 2, § 3 Abs. 1, § 4 Abs. 1 Z 1, § 5 Z 1 sowie § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
+**Schlussbestimmung zu Art. 9 des Arbeits- und SozialrechtsÄnderungsgesetzes 1997, BGBl. I Nr. 139 (10. Novelle)**
+§ 26. § 2, § 3 Abs. 1, § 4 Abs. 1 Z 1, § 5 Z 1 sowie § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
 
-## § 21e
-<!-- {"label":"§ 21e","id":"NOR12116141","since":"1998-08-19","amended_by":"BGBl. I Nr. 141/1998"} -->
+## § 27
+<!-- {"label":"§ 27","id":"NOR40146612","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
-§ 21e. (1) Es treten in Kraft:
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 141/1998 (11. Novelle)**
+§ 27. (1) Es treten in Kraft:
 - 1. mit 1. Jänner 2000 die §§ 2 Abs. 2 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/1998;
 - 2. rückwirkend mit 1.Jänner 1998 § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/1998.
 (2) § 16 tritt rückwirkend mit Ablauf des 31. Dezember 1997 außer Kraft.
 (3) § 16 in der Fassung des Bundesgesetzes BGBl. Nr. 114/1986 ist auf Personen, die am 31.Dezember 1997 auf Grund dieser Bestimmung von der Pflichtversicherung in der Pensionsversicherung ausgenommen waren, weiterhin anzuwenden.
 
-## § 21f
-<!-- {"label":"§ 21f","id":"NOR40021901","since":"2001-07-11","amended_by":"BGBl. I Nr. 67/2001"} -->
+## § 28
+<!-- {"label":"§ 28","id":"NOR40146613","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
-§ 21f. (1) Die §§ 12 Abs. 1 und 20 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2001 treten mit 1. Jänner 2002 in Kraft.
+**Schlussbestimmungen zu Art. 3 des SozialversicherungsWährungsumstellungsBegleitgesetzes, BGBl. I Nr. 67/2001**
+§ 28. (1) Die §§ 12 Abs. 1 und 20 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2001 treten mit 1. Jänner 2002 in Kraft.
 (2) Schillingbeträge, die am 31. Dezember 2001 zur Bemessung einer (künftigen) Geldleistung beim Versicherungsträger (beim Hauptverband) gespeichert sind, sind mit Wirksamkeit vom 1. Jänner 2002 in Euro umzurechnen.
 
-## § 21g
-<!-- {"label":"§ 21g","id":"NOR40026546","since":"2002-01-05","amended_by":"BGBl. I Nr. 5/2002"} -->
+## § 29
+<!-- {"label":"§ 29","id":"NOR40146614","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 5/2002 (12. Novelle)**
-§ 21g. Es treten in Kraft:
+§ 29. Es treten in Kraft:
 - 1. mit 1. Jänner 2002 § 2 Abs. 2 in der Fassung der Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2002;
 - 2. rückwirkend mit 11. November 1998 (Anm.: richtig: mit 1. Jänner 2000) § 2 Abs. 2 in der Fassung der Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2002.
 
-## § 21h
-<!-- {"label":"§ 21h","id":"NOR40060192","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+## § 30
+<!-- {"label":"§ 30","id":"NOR40146615","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 142/2004**
-§ 21h. Die §§ 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
+§ 30. Die §§ 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
 
-## § 21i
-<!-- {"label":"§ 21i","id":"NOR40071660","since":"2005-12-29","amended_by":"BGBl. I Nr. 155/2005"} -->
+## § 31
+<!-- {"label":"§ 31","id":"NOR40146616","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
 **Schlussbestimmung zu Art. 10 des Bundesgesetzes BGBl. I Nr. 155/2005**
-§ 21i. Die §§ 2 Abs. 2, 5 Z 1 und 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
+§ 31. Die §§ 2 Abs. 2, 5 Z 1 und 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
 
-## § 21j
-<!-- {"label":"§ 21j","id":"NOR40120581","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+## § 32
+<!-- {"label":"§ 32","id":"NOR40146617","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
 
 **Schlussbestimmung zu Art. 8 des Bundesgesetzes BGBl. I Nr. 61/2010**
-§ 21j. § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 tritt mit 1. September 2010 in Kraft.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR12098463","since":"1979-01-01"} -->
-
-**Vollziehung**
-§ 22. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Bestimmungen des § 9 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der Bestimmungen des § 14 Abs. 3 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz, hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung betraut.
+§ 32. § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 tritt mit 1. September 2010 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161953","since":"1985-01-01","amended_by":"BGBl. Nr. 114/1986"} -->
