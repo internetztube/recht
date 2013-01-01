@@ -55,10 +55,11 @@ language_status: "official"
 (2) Außerdem ist der Geschädigte vor Zuerkennung einer Schadloshaltung auf die strafgerichtlichen Folgen des Verschweigens einer ihm zustehenden Versicherungsleistung (§§ 146 f. StGB), bei Zuerkennung einer solchen Schadloshaltung auf die verwaltungsstrafrechtlichen Folgen des Unterlassens der Mitteilung eines nachträglich bekanntgewordenen Anspruches (§ 16) aufmerksam zu machen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12012951","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 7","id":"NOR40137904","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 § 7. (1) Ersatzansprüche nach § 2 sind beim Bundesminister für Inneres schriftlich geltend zu machen, der hievon die Finanzprokuratur zu verständigen hat. Macht der Antragsteller auch Amtshaftungsansprüche geltend, so gilt dies als Aufforderung nach dem Amtshaftungsgesetz; die im § 8 Abs. 1 des Amtshaftungsgesetzes genannte dreimonatige Frist beginnt mit dem Einlangen der Verständigung bei der Finanzprokuratur zu laufen.
 (2) Werden Ersatzansprüche, die auf § 2 gestützt werden können, unmittelbar bei der Finanzprokuratur geltend gemacht, so hat sie hievon den Bundesminister für Inneres zu verständigen; dieser hat, sofern ihm nicht bereits ein Antrag gemäß Abs. 1 vorliegt, anzufragen, ob ein solcher gestellt werde. Wird in einem solchen Falle der Ersatzanspruch nach § 2 binnen 14 Tagen geltend gemacht, so gilt der Antrag als am Tage des Einlangens der Verständigung beim Bundesminister für Inneres eingebracht.
+(3) Wird in einem Bundesgesetz die Anwendung des Polizeibefugnis-Entschädigungsgesetzes angeordnet und fällt die Aufgabe in den Wirkungsbereich eines anderen Bundesministers, so tritt in Verfahren nach diesem Bundesgesetz an die Stelle des Bundesministers für Inneres der jeweils zuständige Bundesminister.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40021164","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
