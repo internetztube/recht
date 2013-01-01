@@ -1379,6 +1379,7 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 - 1. Austritt,
 - 2. Verlust der österreichischen Staatsbürgerschaft,
 - 3. Rechtskraft der Disziplinarstrafe der Dienstentlassung,
+- 3a. rechtskräftige Verurteilung durch ein inländisches Gericht ausschließlich oder auch wegen eines ab dem 1. Jänner 2013 begangenen Vorsatzdelikts gemäß den §§ 92, 201 bis 217, 312 und 312a StGB,
 - 4. Amtsverlust gemäß § 27 Abs. 1 des Strafgesetzbuches, BGBl. Nr. 60/1974,
 - 5. Begründung eines unbefristeten Dienstverhältnisses zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates,
 - 6. Eintritt der Unzulässigkeit der Zurückziehung eines Antrages auf Leistung eines besonderen Erstattungsbetrages an das Versorgungssystem der Europäischen Union nach § 2 Abs. 2 des EU-Beamten-Sozialversicherungsgesetzes (EUB-SVG) oder an die Pensionsversicherung für das Staatspersonal nach § 2 Abs. 2 des Bundesgesetzes über die Leistung eines besonderen Erstattungsbetrages anlässlich der Aufnahme in ein Dienstverhältnis zum Fürstentum Liechtenstein als Richter oder Staatsanwalt, BGBl. I Nr. 71/2003.
@@ -1881,6 +1882,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 166b. (1) Auf Karenzurlaube, die gemäß § 75 in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 75 in dieser Fassung weiterhin anzuwenden.
 (2) § 75a Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 ist nicht auf Karenzurlaube anzuwenden, die am Tag des In-Kraft-Tretens des § 75a Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren.
 (3) Für Karenzurlaube nach § 75a Abs. 2 Z 2, die am Tag des In-Kraft-Tretens des § 75a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren, läuft die Frist für eine Antragstellung nach § 75a Abs. 3 bis 30. Juni 2002.
+(4) Auf vor dem 1. Jänner 2013 gewährte Karenzurlaube sind § 75a sowie § 22 Abs. 9 und 9a GehG jeweils in der am 31. Dezember 2012 geltenden Fassung weiter anzuwenden. § 22b Abs. 5 GehG ist auf vor dem 1. Jänner 2013 gewährte oder eingetretene Karenzurlaube (Dienstfreistellungen, Außerdienststellungen) nicht anzuwenden.
 
 ## § 166c
 <!-- {"label":"§ 166c","id":"NOR40031357","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
