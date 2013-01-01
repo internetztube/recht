@@ -67,17 +67,17 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (3) Durch die Abs. 1 und 2 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR40034664","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 2e","id":"NOR40115591","since":"2013-01-01","amended_by":"BGBl. I Nr. 6/2010"} -->
 
 **Wahrnehmung der Dienstgeberzuständigkeit**
-§ 2e. (1) Die obersten Verwaltungsorgane des Bundes sind für die Dienstrechtsangelegenheiten der der Zentralstelle angehörenden Vertragsbediensteten als Personalstelle in erster Instanz zuständig. Die den obersten Verwaltungsorganen nachgeordneten, vom jeweiligen Bundesminister durch Verordnung bezeichneten Dienststellen, die nach ihrer Organisation und personellen Besetzung zur Durchführung der Dienstrechtsangelegenheiten geeignet sind, sind als Personalstellen für die Dienstrechtsangelegenheiten der Vertragsbediensteten ihres Wirkungsbereiches zuständig. In Dienstrechtsangelegenheiten eines Vertragsbediensteten, der eine unmittelbar nachgeordnete Personalstelle leitet oder einer beim obersten Verwaltungsorgan eingerichteten Dienststelle ununterbrochen mehr als zwei Monate zur Dienstleistung zugeteilt ist, ist jedoch das oberste Verwaltungsorgan als Personalstelle zuständig.
+§ 2e. (1) Die obersten Verwaltungsorgane des Bundes sind für die Dienstrechtsangelegenheiten der der Zentralstelle angehörenden Vertragsbediensteten als Personalstelle in erster Instanz zuständig. Die den obersten Verwaltungsorganen nachgeordneten, von der jeweiligen Bundesministerin oder vom jeweiligen Bundesminister im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler durch Verordnung bezeichneten Dienststellen, die nach ihrer Organisation und personellen Besetzung zur Durchführung der Dienstrechtsangelegenheiten geeignet sind, sind als Personalstellen für die Dienstrechtsangelegenheiten der Vertragsbediensteten ihres Wirkungsbereiches zuständig. In Dienstrechtsangelegenheiten eines Vertragsbediensteten, der eine unmittelbar nachgeordnete Personalstelle leitet oder einer beim obersten Verwaltungsorgan eingerichteten Dienststelle ununterbrochen mehr als zwei Monate zur Dienstleistung zugeteilt ist, ist jedoch das oberste Verwaltungsorgan als Personalstelle zuständig.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 87/2002)
 (3) Dienstrechtsangelegenheiten, die ihrer Natur nach einer sofortigen Erledigung bedürfen oder von untergeordneter Bedeutung sind, obliegen dem Leiter der Dienststelle; welche Angelegenheiten dies sind, wird durch Verordnung der Bundesregierung festgestellt. Die Zuständigkeit des Leiters der Dienststelle erstreckt sich in diesem Falle auf alle bei der Dienststelle in Verwendung stehenden Vertragsbediensteten, unabhängig davon, ob diese der Dienststelle angehören oder nur zur Dienstleistung zugewiesen sind; diese Bestimmung ist insoweit nicht anzuwenden, als verfassungsrechtliche Vorschriften über die Ausübung der Diensthoheit entgegenstehen.
 (4) Welche Dienststelle als Personalstelle im einzelnen Fall zuständig ist, richtet sich bei Vertragsbediensteten nach der Dienststelle, der der Bedienstete angehört, und bei der Begründung eines Dienstverhältnisses nach der Dienststelle, bei der die Anstellung angestrebt wird. Ist die Dienststelle, der der Vertragsbedienstete angehört, nicht gleichzeitig Personalstelle, ist für sie jene Personalstelle zuständig, zu der sie auf Grund der Organisationsvorschriften gehört.
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40133893","since":"2012-07-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40185698","since":"2013-01-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Aufnahme**
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -695,7 +695,7 @@ erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungssti
 § 27. Der Vertragsbedienstete hat in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40121135","since":"2011-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 27a","id":"NOR40145411","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Ausmaß des Erholungsurlaubes**
 § 27a. (1) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 200 Stunden. Das Urlaubsausmaß erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag vor dem 1. Juli liegt, auf 240 Stunden. Liegt der 43. Geburtstag in diesem Kalenderjahr nach dem 30. Juni, erhöht sich das Urlaubsausmaß ab dem darauf folgenden Kalenderjahr.
@@ -724,7 +724,7 @@ erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungssti
 (3) Der blinde Vertragsbedienstete hat jedenfalls Anspruch auf Erhöhung des Urlaubsausmaßes um 40 Stunden.
 
 ## § 27c
-<!-- {"label":"§ 27c","id":"NOR40134015","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 27c","id":"NOR40145412","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Änderung des Urlaubsausmaßes**
 § 27c. (1) Das in den §§ 27a und 27b ausgedrückte Urlaubsausmaß ändert sich entsprechend, wenn die oder der Vertragsbedienstete
@@ -794,7 +794,7 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsa
 (7) Die Ersatzleistung nach den Abs. 1, 2, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod des Vertragsbediensteten endet.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40103748","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 29","id":"NOR40145414","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Heimaturlaub**
 § 29. (1) Der Vertragsbedienstete, der an einer Dienststelle des Bundes außerhalb Europas oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Einrichtung außerhalb Europas verwendet wird, hat Anspruch auf Heimaturlaub nach Maßgabe der Abs. 2 bis 8.
@@ -844,7 +844,7 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 (5) Abs. 2 Z 1 und § 30 Abs. 1 Z 7 sind auf alle Bundesbediensteten, nicht jedoch auf Beamte, anzuwenden.
 
 ## § 29c
-<!-- {"label":"§ 29c","id":"NOR40103749","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 29c","id":"NOR40145416","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Berücksichtigung des Karenzurlaubes und der Karenz für zeitabhängige Rechte**
 § 29c. (1) Die Zeit eines Karenzurlaubes ist, soweit im folgenden nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
@@ -1005,7 +1005,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 § 29n. Die §§ 79c bis 79i BDG 1979 sind anzuwenden.
 
 ## § 29o
-<!-- {"label":"§ 29o","id":"NOR40125760","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 29o","id":"NOR40145419","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Frühkarenzurlaub für Väter**
 § 29o. (1) Dem Vertragsbediensteten ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 5 Abs. 1 und 2 MSchG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Karenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Kind und der Mutter im gemeinsamen Haushalt lebt und keine wichtigen dienstlichen Interessen entgegenstehen. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden ist, gelten die im § 5 Abs. 1 und 2 MSchG festgelegten Fristen sinngemäß.
@@ -1118,7 +1118,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40133894","since":"2012-07-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 34","id":"NOR40145421","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Vorzeitige Auflösung des Dienstverhältnisses**
 § 34. (1) Das Dienstverhältnis kann, wenn es für bestimmte Zeit eingegangen wurde (§ 4 Abs. 3), vor Ablauf dieser Zeit, sonst aber ohne Einhaltung einer Kündigungsfrist von jedem Teil aus wichtigen Gründen gelöst werden.
@@ -2617,7 +2617,7 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 | 21 | 2 216,7 | 2 066,5 | 2 017,1 |
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40137681","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 73","id":"NOR40145430","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Funktionszulage**
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
@@ -2736,7 +2736,7 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 § 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1 bis 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40145432","since":"2012-12-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 78a","id":"NOR40145437","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Pensionskassenvorsorge**
 § 78a. (1) Der Bund hat allen
@@ -2778,14 +2778,15 @@ Die Aufhebung der Verordnung kann in den Fällen der lit. a und lit. b nur erfol
 § 79. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 BDG 1979.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"NOR40034712","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 79a","id":"NOR40115592","since":"2013-01-01","amended_by":"BGBl. I Nr. 6/2010"} -->
 
 **Abschnitt VIII**
 **Übergangsbestimmungen**
 **1. Unterabschnitt**
 **Allgemeine Übergangsbestimmungen**
 **Wahrnehmung der Dienstgeberzuständigkeit**
-§ 79a. § 2 der Personalstellenverordnung, BGBl. II Nr. 153/1999, gilt für den Wirkungsbereich des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß § 2e Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassene Verordnung des jeweiligen Bundesministers in Kraft tritt.
+§ 79a. (1) § 2 der Personalstellenverordnung, BGBl. II Nr. 153/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 119/2002, gilt für den Wirkungsbereich der jeweiligen Bundesministerin oder des jeweiligen Bundesministers so lange als Bundesgesetz weiter, bis eine gemäß § 2e Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 erlassene Verordnung der jeweiligen Bundesministerin oder des jeweiligen Bundesministers im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler in Kraft tritt.
+(2) Verordnungen, die gemäß § 2e Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassen wurden, gelten weiter. Änderungen dieser Verordnungen bedürfen jedoch ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 6/2010 des Einvernehmens mit der Bundeskanzlerin oder dem Bundeskanzler.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40034713","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
