@@ -225,7 +225,7 @@ in die Zahnärzteliste eintragen lassen.
 - 2. für die Wahrung des Berufs- und Standesansehens und der Berufs- und Standespflichten des zahnärztlichen Berufs zu sorgen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40135635","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40135647","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Eigener Wirkungsbereich**
 § 19. (1) Im eigenen Wirkungsbereich hat die Österreichische Zahnärztekammer insbesondere folgende Aufgaben wahrzunehmen:
@@ -268,7 +268,7 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Herausgabe eines offiziellen Publikationsorgans der Standesvertretung zur Kundmachung der von der Österreichischen Zahnärztekammer erlassenen Verordnungen und Richtlinien sowie zur Information der Kammermitglieder über die berufsrelevanten fachlichen, rechtlichen und standespolitischen Entwicklungen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40097450","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 20","id":"NOR40097451","since":"2013-01-01","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **Übertragener Wirkungsbereich**
 § 20. (1) Im übertragenen Wirkungsbereich hat die Österreichische Zahnärztekammer folgende Aufgaben wahrzunehmen:
@@ -457,7 +457,7 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 (2) Den Landeszahnärztekammern kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, die ihnen übertragenen Angelegenheiten in eigenem Namen wahrzunehmen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40071867","since":"2006-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40135636","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Aufgabenbereich**
 § 35. (1) Den Landeszahnärztekammern obliegt die Besorgung der Geschäfte der Österreichischen Zahnärztekammer von regionaler Bedeutung.
@@ -468,7 +468,7 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 - 4. Organisation von zahnärztlichen Notdiensten und Vereinbarung der Honorarregelung für diese mit den für das jeweilige Bundesland zuständigen Sozialversicherungsträgern;
 - 5. Vermittlung in Streitigkeiten zwischen Kammermitgliedern in ihrem Bundesland (kollegiale Schlichtungsverfahren);
 - 6. Vermittlung in Streitigkeiten zwischen Kammermitgliedern einerseits und Patienten/Patientinnen bzw. Versicherungen andererseits (Patientenschlichtungsverfahren);
-- 7. Schaffung und Betreiben von Aus- und Fortbildungseinrichtungen für zahnärztliches Hilfspersonal;
+- 7. Durchführung von Lehrgängen für Zahnärztliche Assistenz und Weiterbildungen in der Prophylaxeassistenz nach den Bestimmungen des Zahnärztegesetzes;
 - 8. Durchführung von Fortbildungsveranstaltungen für Angehörige des zahnärztlichen Berufs;
 - 9. Errichtung und Betreiben von wirtschaftlichen Einrichtungen;
 - 10. Entsendung von Vertretern/Vertreterinnen in und Erstattung von Besetzungsvorschlägen für andere Körperschaften und Einrichtungen in ihrem Bundesland, sofern dies durch entsprechende Rechtsvorschriften vorgesehen ist.
