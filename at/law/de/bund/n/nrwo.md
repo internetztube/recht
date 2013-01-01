@@ -33,7 +33,7 @@ language_status: "official"
 (3) Grundsätzlich bildet jeder politische Bezirk, in den Bundesländern Niederösterreich und Vorarlberg jeder Verwaltungsbezirk, und jede Stadt mit eigenem Statut einen Stimmbezirk. In der Stadt Wien ist jeder Gemeindebezirk ein Stimmbezirk.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12013900","since":"1993-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR40143422","since":"2013-01-01","amended_by":"BGBl. I Nr. 106/2012"} -->
 
 **Regionalwahlkreise**
 § 3. (1) Die Stimmbezirke der Landeswahlkreise werden in einem oder mehreren Regionalwahlkreisen zusammengefaßt. Die Regionalwahlkreise führen die Nummer ihres Landeswahlkreises und werden zusätzlich mit Buchstaben in alphabetischer Reihenfolge bezeichnet.
@@ -60,14 +60,10 @@ language_status: "official"
 | 5A | Salzburg Stadt |
 | 5B | Flachgau/Tennengau |
 | 5C | Lungau/Pinzgau/Pongau |
-| 6A | Graz |
-| 6B | Steiermark Mitte |
-| 6C | Steiermark Süd |
-| 6D | Steiermark Süd-Ost |
-| 6E | Steiermark Ost |
-| 6F | Steiermark Nord |
-| 6G | Steiermark Nord-West |
-| 6H | Steiermark West |
+| 6A | Graz und Umgebung |
+| 6B | Oststeiermark |
+| 6C | Weststeiermark |
+| 6D | Obersteiermark |
 | 7A | Innsbruck |
 | 7B | Innsbruck-Land |
 | 7C | Unterland |
@@ -1326,7 +1322,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (4) § 3 Abs. 2 sowie die Anlage 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2012 treten am 1. Jänner 2013 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40137003","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40143425","since":"2013-01-01","amended_by":"BGBl. I Nr. 106/2012"} -->
 
 **Anlage 1**
 | Wahlkreis | Regional-wahlkreis | Bezeichnung | umfaßt |
@@ -1351,14 +1347,10 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 | Salzburg | 5 A | Salzburg Stadt | die Stadt Salzburg |
 | 5 B | Flachgau/Tennengau | die politischen Bezirke: Hallein, Salzburg-Umgebung |
 | 5 C | Lungau/Pinzgau/Pongau | die politischen Bezirke: St. Johann im Pongau, Tamsweg, Zell am See |
-| Steiermark | 6 A | Graz | die Stadt Graz |
-| 6 B | Steiermark Mitte | die politischen Bezirke: Graz-Umgebung, Voitsberg |
-| 6 C | Steiermark Süd | die politischen Bezirke: Deutschlandsberg, Leibnitz |
-| 6 D | Steiermark Süd-Ost | die politischen Bezirke: Feldbach, Fürstenfeld, Radkersburg |
-| 6 E | Steiermark Ost | die politischen Bezirke: Hartberg, Weiz |
-| 6 F | Steiermark Nord | die politischen Bezirke: Bruck a. d. Mur, Mürzzuschlag |
-| 6 G | Steiermark Nord-West | die politischen Bezirke: Leoben, Liezen |
-| 6 H | Steiermark West | die politischen Bezirke: Murau, Murtal |
+| Steiermark | 6 A | Graz und Umgebung | die Stadt Graz und den politischen Bezirk Graz-Umgebung |
+| 6 B | Oststeiermark | die politischen Bezirke: Hartberg-Fürstenfeld, Südoststeiermark und Weiz |
+| 6 C | Weststeiermark | die politischen Bezirke: Deutschlandsberg, Leibnitz und Voitsberg |
+| 6 D | Obersteiermark | die politischen Bezirke: Bruck-Mürzzuschlag, Leoben, Liezen, Murau und Murtal |
 | Tirol | 7 A | Innsbruck | die Stadt Innsbruck |
 | 7 B | Innsbruck-Land | die politischen Bezirke: Innsbruck-Land, Schwaz |
 | 7 C | Unterland | die politischen Bezirke: Kitzbühel, Kufstein |
