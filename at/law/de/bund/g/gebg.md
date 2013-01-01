@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40143944","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40143947","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -305,7 +305,23 @@ Tarifpost
 (2) Wird vom Patentamt zur Geltendmachung von Prioritätsrechten in anderen Ländern gleichzeitig die Herstellung mehrerer Abschriften (Prioritätsbelege) von Patentanmeldungen oder Gebrauchsmusteranmeldungen begehrt, so ist die Gebühr nur für eine Abschrift (Prioritätsbeleg) zu entrichten; auf der zweiten und jeder weiteren Abschrift ist vom Patentamt ein Vermerk über die Gebührenfreiheit nach dieser Bestimmung anzubringen.
 (3) Eingaben gemäß Abs. 1 Z 1 bis 9 und Eingaben um Ausstellung der in Abs. 1 Z 10 und 11 angeführten Schriften sind von der Gebührenpflicht des § 14 Tarifpost 6 Abs. 1 befreit. Beilagen, die einer gemäß Abs. 1 gebührenpflichtigen Eingabe oder Niederschrift beigelegt oder zu dieser nachgereicht werden, sind von der Gebührenpflicht des § 14 Tarifpost 5 befreit. Registerauszüge gemäß Abs. 1 Z 10 sind von der Gebührenpflicht des § 14 Tarifpost 4 Abs. 1 Z 2 und Abschriften von der Gebührenpflicht des § 14 Tarifpost 1 befreit.
 Tarifpost
-11 (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
+**11 Waffendokumente**
+(1) Waffenbesitzkarte
+| 1. | Ausstellung einer Waffenbesitzkarte (§ 21 Abs. 1 WaffG) | 74,40 Euro |
+| a) | sofern der Besitz von mehr als zwei Schusswaffen erlaubt wird (§ 23 Abs. 2 WaffG), zusätzlich | 43 Euro |
+| b) | sofern dadurch eine Ausnahme vom Verbot des § 17 Abs. 1 oder 2 bewilligt wird (§ 17 Abs. 3 WaffG), zusätzlich | 43 Euro |
+(2) Waffenpass
+| 1. | Ausstellung eines Waffenpasses (§ 21 Abs. 2 WaffG) | 118,40 Euro |
+| a) | sofern der Besitz von mehr als zwei Schusswaffen erlaubt wird (§ 23 Abs. 2 WaffG), zusätzlich | 87 Euro |
+| b) | sofern dadurch eine Ausnahme vom Verbot des § 17 Abs. 1 oder 2 WaffG bewilligt wird (§ 17 Abs. 3 WaffG), zusätzlich | 87 Euro |
+| 2. | Ausstellung eines Waffenpasses für Schusswaffen der Kategorie C oder D (§ 35 Abs. 3 WaffG) | 118,40 Euro |
+(3) Der Antrag auf Ausstellung eines Waffendokumentes ist von der Gebührenpflicht des § 14 Tarifpost 6 befreit. Die Ausstellung der in Abs. 1 und 2 genannten Waffendokumente und die Vornahme der darin angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
+(4) Die Gebührenschuld entsteht mit der Hinausgabe (Aushändigung) des Waffendokuments durch die Behörde. Gebührenschuldner ist derjenige, für den das Waffendokument ausgestellt wird. Der Gebührenschuldner hat bei Stellung des Antrags auf Ausstellung eines Waffendokuments eine Vorauszahlung in Höhe der voraussichtlichen Gebühr zu entrichten. Die Vorauszahlung ist auf Antrag zu erstatten, wenn keine Gebührenschuld entsteht. § 241 Abs. 2 und 3 BAO gelten sinngemäß. Die Behörde darf das Waffendokument nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(5) Erfolgt die Ausstellung eines Waffendokuments durch eine Behörde des Landes, steht dieser Gebietskörperschaft je Waffendokument ein Pauschalbetrag zu. Dieser beträgt in den Fällen
+  - - des Abs. 1 Z 1 56,20 Euro
+  - - des Abs. 1 Z 1 lit. a und b 99,20 Euro
+  - - des Abs. 2 Z 1 und 2 100,20 Euro
+  - - des Abs. 2 Z 1 lit. a und b 187,20 Euro.
 Tarifpost
 12 (Anm.: aufgehoben durch BGBl. Nr. 629/1994)
 Tarifpost
@@ -521,7 +537,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40143945","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 33","id":"NOR40143951","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -556,7 +572,7 @@ Tarifpost 5
 (5)
 - 1. Die Hundertsatzgebühr ist vom Bestandgeber, der im Inland einen Wohnsitz, den gewöhnlichen Aufenthalt, seine Geschäftsleitung oder seinen Sitz hat oder eine inländische Betriebsstätte unterhält, selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten.
 - 2. Der Bundesminister für Finanzen kann mit Verordnung Ausnahmen von der Verpflichtung zur Selbstberechnung der Gebühr nach Z 1 für atypische oder gemischte Rechtsgeschäfte, für Rechtsgeschäfte, bei denen Leistungen von einem erst in Zukunft ermittelbaren Betrag abhängen, sowie für Bestandgeber, denen eine persönliche Befreiung von den Gebühren zukommt, bestimmen. Für Fälle, in denen die vom Bestandnehmer zu erbringenden Nebenleistungen in der über das Rechtsgeschäft errichteten Urkunde der Höhe nach nicht festgehalten sind, können weiters mit Verordnung des Bundesministers für Finanzen für Gruppen von Bestandobjekten Durchschnittssätze aufgestellt werden; diese sind auf Grund von Erfahrungen über die Höhe der bei der jeweiligen Gruppe von Bestandobjekten üblicherweise anfallenden Kosten festzusetzen.
-- 3. Der Bestandgeber hat dem Finanzamt eine Anmeldung über das Rechtsgeschäft unter Verwendung eines amtlichen Vordruckes bis zum Fälligkeitstag zu übermitteln, welche die für die Gebührenberechnung erforderlichen Angaben zu enthalten hat; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der den berechneten Gebührenbetrag, das Datum des Tages der Selbstberechnung und die Unterschrift des Bestandgebers enthält.
+- ,3. Der Bestandgeber hat dem Finanzamt über die in einem Kalendermonat abgeschlossenen Bestandverträge eine Anmeldung unter Verwendung eines amtlichen Vordruckes bis zum Fälligkeitstag zu übermitteln, welche die für die Gebührenberechnung erforderlichen Angaben zu enthalten hat; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der den berechneten Gebührenbetrag, das Datum des Tages der Selbstberechnung und die Unterschrift des Bestandgebers enthält. Eine Anmeldung kann unterbleiben, wenn die Gebührenschuld mit Verrechnungsweisung (§ 214 Abs. 4 BAO) im Wege von FinanzOnline bis zum Fälligkeitstag entrichtet wird.
 - 4. Rechtsanwälte, Notare, Wirtschaftstreuhänder sowie Immobilienmakler und Immobilienverwalter im Sinne der Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, in der jeweils geltenden Fassung, (Parteienvertreter) und gemeinnützige Bauvereinigungen im Sinne der Bestimmungen des Wohnungsgemeinnützigkeitsgesetzes 1979, BGBl. Nr. 139, in der jeweils geltenden Fassung, sind befugt, innerhalb der in der Z 1 angeführten Frist die Gebühr für Rechtsgeschäfte gemäß § 33 Tarifpost 5 als Bevollmächtigte des Bestandgebers selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Selbstberechnung erfolgt, zweitfolgenden Monats an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten. Im Übrigen ist § 3 Abs. 4a, 4b und 4c sinngemäß anzuwenden.
 - 5. Für Bestandgeber, zu deren Geschäftstätigkeit laufend der Abschluss von Rechtsgeschäften im Sinne dieser Tarifpost gehört, sind die Bestimmungen des § 3 Abs. 4a über die Führung von Aufschreibungen und die Entrichtung der Hundertsatzgebühr sowie die Bestimmungen des Abs. 4b sinngemäß anzuwenden.
 Tarifpost 6
