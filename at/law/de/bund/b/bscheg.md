@@ -49,9 +49,10 @@ Gerüsteaufbau- und Gerüstverleihbetriebe.
 <!-- {"label":"§ 3","id":"NOR40144366","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
 
 **Schlechtwetter.**
-§ 3. Schlechtwetter im Sinne dieses Bundesgesetzes liegt vor, wenn:
-- a) arbeitsbehindernde atmosphärische Einwirkungen (Regen, Schnee, Frost und dergleichen) so stark oder so nachhaltig sind, daß die Arbeit nicht aufgenommen oder fortgesetzt oder die Aufnahme oder Fortsetzung der Arbeit den Arbeitnehmern nicht zugemutet werden kann oder
+§ 3. (1) Schlechtwetter im Sinne dieses Bundesgesetzes liegt vor, wenn:
+- a) arbeitsbehindernde atmosphärische Einwirkungen (Regen, Schnee, Frost, Hitze und dergleichen) so stark oder so nachhaltig sind, daß die Arbeit nicht aufgenommen oder fortgesetzt oder die Aufnahme oder Fortsetzung der Arbeit den Arbeitnehmern nicht zugemutet werden kann oder
 - b) die Folgewirkungen dieser arbeitsbehindernden atmosphärischen Einwirkungen die Arbeit so erschweren, daß die Aufnahme und Fortsetzung der Arbeit technisch unmöglich ist oder den Arbeitnehmern nicht zugemutet werden kann.
+(2) Die Bauarbeiter-Urlaubs- und Abfertigungskasse hat Kriterien festzulegen, die das Vorliegen von Schlechtwetter im Sinne des Abs. 1 lit. a näher bestimmen (Schlechtwetterkriterien), und dies in geeigneter Weise kundzumachen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40053759","since":"2004-08-01","amended_by":"BGBl. I Nr. 77/2004"} -->
