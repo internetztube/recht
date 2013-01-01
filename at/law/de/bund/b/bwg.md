@@ -605,7 +605,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (4) Werden der FMA zwei oder mehrere Vorhaben betreffend den Erwerb oder die Erhöhung von qualifizierten Beteiligungen an ein und demselben Kreditinstitut angezeigt, so hat die FMA alle interessierten Erwerber auf nicht diskriminierende Art und Weise zu behandeln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40104862","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 21","id":"NOR40144482","since":"2013-01-01","amended_by":"BGBl. I Nr. 119/2012"} -->
 
 **Bewilligungen**
 § 21. (1) Eine besondere Bewilligung der FMA ist erforderlich:
@@ -616,7 +616,8 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 5. für die Errichtung von Zweigstellen in einem Drittland;
 - 6. für die Spaltung von Kreditinstituten gemäß § 1 des Bundesgesetzes über die Spaltung von Kapitalgesellschaften - SpaltG, BGBl. Nr. 304/1996;
 - 7. für jede Verschmelzung oder Vereinigung von Kreditinstituten mit Nichtbanken, ausgenommen Tochterunternehmen gemäß § 59 Abs. 3;
-- 8. für jede Erweiterung des Geschäftsgegenstandes um Tätigkeiten der Versicherungsvermittlung gemäß § 137 GewO.
+- 8. für jede Erweiterung des Geschäftsgegenstandes um Tätigkeiten der Versicherungsvermittlung gemäß § 137 GewO;
+- 9. für jede Erweiterung des Geschäftsgegenstandes durch in Österreich zugelassene Kreditinstitute im Sinne des Art. 4 Nummer 1 der Richtlinie 2006/48/EG um die Tätigkeit der Einstellung von Geboten im Sinne von Art. 3 Z 5 der Verordnung (EU) Nr. 1031/2010 im Namen von Kunden.
 (1a) Vor der Erteilung von Bewilligungen gemäß Abs. 1 Z 1, 6 und 7 hat die FMA die Oesterreichische Nationalbank anzuhören.
 (2) Bei der Erteilung von Bewilligungen nach Abs. 1 gelten die §§ 4 bis 6 sinngemäß; jedoch gelten bei Spaltungen nur § 4 Abs. 2 und § 5 Abs. 2, wenn die Bewilligung gemäß Abs. 1 Z 6 unter der Bedingung erteilt wird, dass der abgespaltene Teil durch ein bestehendes Kreditinstitut aufgenommen oder mit einem solchem verschmolzen wird. Bei Spaltungen zur Neugründung ist unabhängig von der Rechtsform hinsichtlich des Sektorverbundes § 92 Abs. 7 anzuwenden.
 (3) Bewilligungen gemäß Abs. 1 Z 1, 6 und 7 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Verfügungen und Beschlüsse über solche Firmenbucheintragungen auch der FMA und der Oesterreichischen Nationalbank zuzustellen.
@@ -628,6 +629,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 Im übrigen haben Kreditinstitute die die Versicherungsvermittlung betreffenden Ausübungsbestimmungen der GewO 1994 einzuhalten.
 (5) Kreditinstitute, die unmittelbar vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 131/2004 die Tätigkeit der Versicherungsvermittlung allein auf der Grundlage des § 1 Abs. 3 BWG ausgeübt haben, haben dies der FMA innerhalb von sechs Monaten ab In-Kraft-Treten dieses Bundesgesetzes zum Zweck der Eintragung in das Gewerberegister und das Versicherungsvermittlerregister anzuzeigen. Dabei ist anzugeben, in welcher Form die Versicherungsvermittlung ausgeübt werden soll, ob dies als Nebengewerbe erfolgen soll und ob eine Berechtigung zum Empfang von Prämien oder von für den Kunden bestimmten Beträgen besteht. Erfolgt diese Anzeige nicht rechtzeitig, so darf die Tätigkeit der Versicherungsvermittlung nach Ablauf dieser Frist erst wieder auf Grund einer Bewilligung gemäß Abs. 1 Z 8 ausgeübt werden.
 (6) Dienstnehmer, die für ein Kreditinstitut, das unter Abs. 5 fällt, vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 131/2004 regelmäßig direkt bei der Versicherungsvermittlung mitgewirkt haben, gelten als für diese Tätigkeit fachlich geeignet.
+(7) Bei der Erteilung und der Rücknahme von Bewilligungen gemäß Abs. 1 Z 9 hat die FMA die Bestimmungen gemäß Art. 59 der Verordnung (EU) Nr. 1031/2010 anzuwenden.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40081086","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
@@ -2942,7 +2944,7 @@ Die Weiterleitung dieser Auskünfte kann auch über die Europäische Zentralbank
 (9) Dem Staatskommissär und dessen Stellvertreter ist vom Bundesministerium für Finanzen eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und zu den Aufwendungen hiefür steht. Jedem Kreditinstitut, bei dem ein Staatskommissär und dessen Stellvertreter bestellt sind, ist ein vom Bundesministerium für Finanzen zu bestimmender und an das Bundesministerium für Finanzen zu entrichtender jährlicher Pauschalbetrag (Aufsichtsgebühr) vorzuschreiben. Die Aufsichtsgebühr hat in einem angemessenen Verhältnis zu den mit der Aufsicht verbundenen Aufwendungen zu stehen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40134905","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 77","id":"NOR40144483","since":"2013-01-01","amended_by":"BGBl. I Nr. 119/2012"} -->
 
 **Internationale Zusammenarbeit und Datenverarbeitung**
 § 77. (1) Die Erteilung von amtlichen Auskünften durch die FMA an zuständige Behörden im Ausland ist zulässig, wenn
@@ -2952,7 +2954,7 @@ Die Weiterleitung dieser Auskünfte kann auch über die Europäische Zentralbank
 (2) Die FMA kann jederzeit Auskünfte über Tätigkeiten österreichischer Kreditinstitute im Ausland und die Lage ausländischer Kreditinstitute, deren Tätigkeit sich auf das österreichische Bankwesen auswirken kann, einholen, wenn dies im volkswirtschaftlichen Interesse an einem funktionsfähigen Bankwesen oder im Interesse des Gläubigerschutzes erforderlich ist. Werden von einer zuständigen Behörde in einem Mitgliedstaat wesentliche Informationen nicht übermittelt oder ein Ersuchen um Zusammenarbeit, insbesondere um Austausch wesentlicher Informationen, abgewiesen oder einem solchen Ersuchen nicht innerhalb einer angemessenen Frist Folge geleistet, kann die FMA die EBA konsultieren.
 (3) Die Bestimmungen der Abs. 1 und 2 sind nur anzuwenden, soweit in Abs. 5 bis 7 oder in zwischenstaatlichen Vereinbarungen nichts anderes bestimmt ist.
 (4) Die FMA ist zur konventionellen und automatisierten Ermittlung und Verarbeitung von Daten im Sinne des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, ermächtigt, soweit dies in ihrem Aufgabenbereich nach diesem Bundesgesetz liegt; das sind
-- 1. Konzessionen und die für die Erteilung maßgeblichen Umstände;
+- 1. Konzessionen und Bewilligungen sowie die für deren Erteilung und Rücknahme erforderlichen Umstände;
 - 2. Leitung, verwaltungsmäßige und buchhalterische Organisation sowie interne Kontrolle und Revision;
 - 3. Zweigstellen und die Ausübung des freien Dienstleistungsverkehrs;
 - 4. Aktiv- und Passivposten sowie Positionen der Ertragsrechnung;
@@ -3894,7 +3896,7 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40134909","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 105","id":"NOR40144484","since":"2013-01-01","amended_by":"BGBl. I Nr. 119/2012"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3906,6 +3908,7 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 - 2. Richtlinie 2006/49/EG über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201) in der Fassung der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) (ABl. Nr. L 331 vom 15.12.2010, S. 120).
 (6) Soweit in diesem Bundesgesetz auf die Richtlinie 2004/39/EG verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG und der Richtlinie 2000/12/EG und zur Aufhebung der Richtlinie 93/22/EWG (ABl. Nr. L 145 vom 30.04.2004, S. 1) in der Fassung der Richtlinie 2007/44/EG zur Änderung der Richtlinie 92/49/EWG sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09. 2007, S. 1) anzuwenden.
 (7) Soweit in diesem Bundesgesetz auf die Richtlinie 2005/60/EG verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Richtlinie 2005/60/EG zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) in der Fassung der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) (ABl. Nr. L 331 vom 15.12.2010, S. 120) anzuwenden.
+(8) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 1031/2010 verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Fassung der Verordnung (EU) Nr. 1210/2011 zur Änderung der Verordnung (EU) Nr. 1031/2010 insbesondere zur Festlegung der vor 2013 zu versteigernden Menge Treibhausgasemissionszertifikate (ABl. Nr. L 308 vom 24.11.2011, S.2) anzuwenden.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40095330","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
