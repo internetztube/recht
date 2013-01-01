@@ -13,7 +13,7 @@ language_status: "official"
 # Umsatzsteuergesetz 1994 – Anhang (Binnenmarkt)
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40130995","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"Art. 1","id":"NOR40143628","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Innergemeinschaftlicher Erwerb**
 Art. 1. (1) Der Umsatzsteuer unterliegt auch der innergemeinschaftliche Erwerb im Inland gegen Entgelt.
@@ -32,7 +32,7 @@ Eine vorübergehende Verwendung liegt vor, wenn der Unternehmer den Gegenstand v
   - b) zur Ausführung einer Lieferung, deren Lieferort sich nach § 3 Abs. 11 bestimmt;
   - c) zur Ausführung einer gemäß § 7 oder gemäß Art. 7 steuerfreien Lieferung;
 (Anm.: lit. d aufgehoben durch BGBl. Nr. 756/1996)
-  - e) damit an dem Gegenstand durch einen anderen Unternehmer eine sonstige Leistung erbracht wird, sofern der Gegenstand nach Erbringung der sonstigen Leistung wieder zur Verfügung des Auftraggebers in den Mitgliedstaat gelangt, von dem aus der Gegenstand versendet oder befördert worden ist;
+  - e) für Arbeiten an dem Gegenstand oder die Begutachtung dieses Gegenstandes durch einen anderen Unternehmer, sofern der Gegenstand nach Erbringung der sonstigen Leistung wieder zur Verfügung des Auftraggebers in den Mitgliedstaat gelangt, von dem aus der Gegenstand versendet oder befördert worden ist;
   - f) vorübergehend zur Ausführung einer sonstigen Leistung und der Unternehmer im Mitgliedstaat, von dem aus der Gegenstand verbracht wurde, einen Wohnsitz oder Sitz hat;
   - g) während höchstens 24 Monaten, wenn für die Einfuhr des gleichen Gegenstands aus einem Drittland im Hinblick auf eine vorübergehende Verwendung die Regelung über die vollständige Befreiung von Eingangsabgaben bei der vorübergehenden Einfuhr gelten würde;
   - h) zur Ausführung einer Lieferung von Gas über ein Erdgasnetz im Gebiet der Gemeinschaft oder ein an ein solches Netz angeschlossenes Netz, von Elektrizität oder von Wärme oder Kälte über Wärme- oder Kältenetze, wenn sich der Ort dieser Lieferungen nach § 3 Abs. 13 oder 14 bestimmt.
@@ -70,7 +70,7 @@ Diese Einrichtungen gelten nicht als Erwerber im Sinne des Abs. 2 Z 2. Die Abs. 
 Art. 2. Wer im Inland ein neues Fahrzeug liefert, das bei der Lieferung in das übrige Gemeinschaftsgebiet gelangt, wird, wenn er nicht Unternehmer im Sinne des § 2 ist, für diese Lieferung wie ein Unternehmer behandelt. Dasselbe gilt, wenn der Lieferer eines neuen Fahrzeugs Unternehmer im Sinne des § 2 ist und die Lieferung nicht im Rahmen des Unternehmens ausführt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40118940","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"Art. 3","id":"NOR40143629","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Lieferung**
 Art. 3. (1) Als Lieferung gegen Entgelt gilt:
@@ -79,7 +79,7 @@ Art. 3. (1) Als Lieferung gegen Entgelt gilt:
   - b) zur Ausführung einer Lieferung, deren Lieferort sich nach § 3 Abs. 11 bestimmt;
   - c) zur Ausführung einer steuerfreien Lieferung im Sinne des § 7 oder Art. 7;
 (Anm.: lit. d aufgehoben durch BGBl. Nr. 756/1996)
-  - e) damit an dem Gegenstand durch einen anderen Unternehmer eine sonstige Leistung erbracht wird, sofern der Gegenstand nach Erbringung der sonstigen Leistung wieder zur Verfügung des Auftraggebers in den Mitgliedstaat gelangt, von dem aus der Gegenstand versendet oder befördert worden ist;
+  - e) für Arbeiten an dem Gegenstand oder die Begutachtung dieses Gegenstandes durch einen anderen Unternehmer, sofern der Gegenstand nach Erbringung der sonstigen Leistung wieder zur Verfügung des Auftraggebers in den Mitgliedstaat gelangt, von dem aus der Gegenstand versendet oder befördert worden ist;
   - f) vorübergehend zur Ausführung einer sonstigen Leistung und der Unternehmer im Inland einen Wohnsitz oder Sitz hat;
   - g) während höchstens 24 Monaten in dem Gebiet eines anderen Mitgliedstaats, in dem für die Einfuhr des gleichen Gegenstands aus einem Drittland im Hinblick auf eine vorübergehende Verwendung die Regelung über die vollständige Befreiung von Eingangsabgaben bei der vorübergehenden Einfuhr gelten würde.
   - h) zur Ausführung einer Lieferung von Gas über ein Erdgasnetz im Gebiet der Gemeinschaft oder ein an ein solches Netz angeschlossenes Netz, von Elektrizität oder von Wärme oder Kälte über Wärme- oder Kältenetze, wenn sich der Ort dieser Lieferungen nach § 3 Abs. 13 oder 14 bestimmt.
@@ -112,11 +112,12 @@ Art. 3a. (1) Die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgli
 (4) Als Beförderung innerhalb des Gemeinschaftsgebiets im Sinne des Abs. 3 gilt die Beförderung oder der Teil der Beförderung zwischen dem Abgangsort und dem Ankunftsort des Beförderungsmittels im Gemeinschaftsgebiet ohne Zwischenaufenthalt außerhalb des Gemeinschaftsgebiets. Abgangsort im Sinne des ersten Satzes ist der erste Ort innerhalb des Gemeinschaftsgebiets, an dem Reisende in das Beförderungsmittel einsteigen können. Ankunftsort im Sinne des ersten Satzes ist der letzte Ort innerhalb des Gemeinschaftsgebiets, an dem Reisende das Beförderungsmittel verlassen können. Hin- und Rückfahrt gelten als gesonderte Beförderungen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12054193","since":"1995-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR40143630","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Bemessungsgrundlage**
 Art. 4. (1) Bei dem innergemeinschaftlichen Erwerb sind Verbrauchsteuern, die vom Erwerber geschuldet oder entrichtet werden, in die Bemessungsgrundlage (Entgelt) einzubeziehen.
 (2) Der Umsatz wird bei Verbringen eines Gegenstandes im Sinne des Art. 1 Abs. 3 Z 1 und Art. 3 Abs. 1 Z 1 gemäß § 4 Abs. 8 lit. a bemessen.
+(3) § 4 Abs. 9 gilt auch für den innergemeinschaftlichen Erwerb.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR40125875","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -155,14 +156,14 @@ Der Gegenstand der Lieferung kann durch Beauftragte vor der Beförderung oder Ve
 (4) Hat der Unternehmer eine Lieferung als steuerfrei behandelt, obwohl die Voraussetzungen nach Abs. 1 nicht vorliegen, so ist die Lieferung dennoch als steuerfrei anzusehen, wenn die Inanspruchnahme der Steuerbefreiung auf unrichtigen Angaben des Abnehmers beruht und der Unternehmer die Unrichtigkeit dieser Angaben auch bei Beachtung der Sorgfalt eines ordentlichen Kaufmanns nicht erkennen konnte. In diesem Fall schuldet der Abnehmer die entgangene Steuer. In Abholfällen hat der Unternehmer die Identität des Abholenden festzuhalten.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40106442","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"Art. 11","id":"NOR40143631","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Ausstellung von Rechnungen in besonderen Fällen**
-Art. 11. (1) Führt der Unternehmer steuerfreie Lieferungen im Sinne des Art. 6 Abs. 1 aus, so ist er zur Ausstellung von Rechnungen verpflichtet, in denen er auf die Steuerfreiheit hinweist. Soweit Unternehmer Lieferungen im Sinne des Art. 3 Abs. 3 und sonstige Leistungen im Sinne des Art. 3a Abs. 1 im Inland ausführen, sind sie zur Ausstellung von Rechnungen mit gesondertem Ausweis der Steuer verpflichtet. Der erste Satz gilt auch für Fahrzeuglieferer (Art. 2).
+Art. 11. (1) Führt der Unternehmer steuerfreie Lieferungen im Sinne des Art. 6 Abs. 1 aus, so ist er spätestens am fünfzehnten Tag des Kalendermonates, der auf den Kalendermonat folgt, in dem die Lieferung ausgeführt worden ist, zur Ausstellung einer Rechnung verpflichtet, in der er auf die Steuerfreiheit hinweist. Soweit Unternehmer Lieferungen im Sinne des Art. 3 Abs. 3 und sonstige Leistungen im Sinne des Art. 3a Abs. 1 im Inland ausführen, sind sie zur Ausstellung von Rechnungen mit gesondertem Ausweis der Steuer verpflichtet. Der erste Satz gilt auch für Fahrzeuglieferer (Art. 2).
 (2) Wird in Rechnungen über steuerfreie Lieferungen im Sinne des Art. 7 abgerechnet, so sind die Umsatzsteuer-Identifikationsnummer des Unternehmers und die des Leistungsempfängers anzugeben. Das gilt nicht in den Fällen des Art. 1 Abs. 7 und des Art. 2.
 (3) Rechnungen über die innergemeinschaftlichen Lieferungen von neuen Fahrzeugen an die nicht in Art. 1 Abs. 2 Z 2 genannten Erwerber müssen die in Art. 1 Abs. 8 und 9 bezeichneten Merkmale enthalten. Das gilt auch in den Fällen des Art. 2.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 180/2004)
-(5) § 11 Abs. 6 gilt nicht für Rechnungen über innergemeinschaftliche Lieferungen.
+(4) Vereinnahmt der Unternehmer das Entgelt oder einen Teil des Entgeltes für eine noch nicht ausgeführte steuerfreie innergemeinschaftliche Lieferung, besteht hiefür keine Verpflichtung zur Rechnungsausstellung.
+(5) § 11 Abs. 6 gilt nicht für Rechnungen über innergemeinschaftliche Lieferungen und für Rechnungen gemäß Art. 25 Abs. 4.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR40062056","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
@@ -268,7 +269,7 @@ Art. 24a. Die Bestimmungen des § 24a Abs. 1 lit. b und § 24a Abs. 2 lit. a gel
 Art. 24b. Die Verordnungsermächtigung des § 24b gilt sinngemäß für Erwerbe von Gegenständen, die in eine im § 24b Abs. 1 Z 2 genannte Regelung überführt werden sollen.
 
 ## Art. 25
-<!-- {"label":"Art. 25","id":"NOR40118942","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"Art. 25","id":"NOR40143633","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Dreiecksgeschäft**
 Begriff
@@ -283,10 +284,11 @@ Steuerbefreiung beim innergemeinschaftlichen Erwerb von Gegenständen
 - d) die Verfügungsmacht über die erworbenen Gegenstände wird unmittelbar vom ersten Unternehmer oder ersten Abnehmer dem letzten Abnehmer (Empfänger) verschafft;
 - e) die Steuer wird gemäß Abs. 5 vom Empfänger geschuldet.
 Rechnungsausstellung durch den Erwerber
-(4) Die Rechnung muß bei Anwendung der Befreiung des Abs. 3 zusätzlich folgende Angaben enthalten:
+(4) Die Rechnungsausstellung richtet sich nach den Vorschriften des Mitgliedstaates, von dem aus der Erwerber sein Unternehmen betreibt. Wird die Lieferung von der Betriebsstätte des Erwerbers ausgeführt, ist das Recht des Mitgliedstaates maßgebend, in dem sich die Betriebsstätte befindet. Rechnet der Leistungsempfänger, auf den die Steuerschuld übergeht, mittels Gutschrift ab, richtet sich die Rechnungsausstellung nach den Vorschriften des Mitgliedstaates, in dem die Lieferung ausgeführt wird.
+Sind für die Rechnungsausstellung die Vorschriften dieses Bundesgesetzes maßgebend, muss die Rechnung zusätzlich folgende Angaben enthalten:
 - – einen ausdrücklichen Hinweis auf das Vorliegen eines innergemeinschaftlichen Dreiecksgeschäftes und die Steuerschuldnerschaft des letzten Abnehmers,
 - – die Umsatzsteuer-Identifikationsnummer, unter der der Unternehmer (Erwerber) den innergemeinschaftlichen Erwerb und die nachfolgende Lieferung der Gegenstände bewirkt hat, und
-- – die Umsatzsteuer-Identifikationsnummer des Empfängers der Lieferung
+- – die Umsatzsteuer-Identifikationsnummer des Empfängers der Lieferung.
 Steuerschuldner
 (5) Bei einem Dreiecksgeschäft wird die Steuer vom Empfänger der steuerpflichtigen Lieferung geschuldet, wenn die vom Erwerber ausgestellte Rechnung dem Abs. 4 entspricht.
 Pflichten des Erwerbers
