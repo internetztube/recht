@@ -663,9 +663,12 @@ in allen übrigen Fällen.
 **Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
 § 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
 - 1. Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses zugunsten des Auslands (§ 124), Hochverrat (§ 242), Vorbereitung eines Hochverrats (§ 244), staatsfeindliche Verbindungen (§ 246), Angriffe auf oberste Staatsorgane (§§ 249 bis 251), Landesverrat (§§ 252 bis 258) und strafbare Handlungen gegen das Bundesheer (§§ 259 und 260);
-- 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Abs. 1 Z 4) oder österreichischen Amtsträger (§ 74 Abs. 1 Z 4a) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter oder österreichischer Amtsträger begeht.
+- 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Abs. 1 Z 4), einen österreichischen Amtsträger (§ 74 Abs. 1 Z 4a) oder einen österreichischen Schiedsrichter (§ 74 Abs. 1 Z 4c) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter, österreichischer Amtsträger oder österreichischer Schiedsrichter begeht;
+- 2a. außer dem Fall der Z 2 strafbare Verletzungen der Amtspflicht, Korruption und verwandte strafbare Handlungen (§§ 302 bis 309), wenn
+  - a) der Täter zur Zeit der Tat Österreicher war oder
+  - b) die Tat zugunsten eines österreichischen Amtsträgers oder österreichischen Schiedsrichters begangen wurde;
 - 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
-- 4. Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
+- 4. Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a), Folter (§ 312a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
 - 4a. Genitalverstümmelung im Sinne von § 90 Abs. 3, erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, verbotene Adoptionsvermittlung (§ 194), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
   - a) der Täter oder das Opfer Österreicher ist oder seinen gewöhnlichen Aufenthalt im Inland hat,
   - b) durch die Tat sonstige österreichische Interessen verletzt worden sind oder
@@ -3164,6 +3167,14 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 § 312. (1) Ein Beamter, der einem Gefangenen oder einem sonst auf behördliche Anordnung Verwahrten, der seiner Gewalt unterworfen ist oder zu dem er dienstlich Zugang hat, körperliche oder seelische Qualen zufügt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Ebenso ist ein Beamter zu bestrafen, der seine Verpflichtung zur Fürsorge oder Obhut einem solchen Menschen gegenüber gröblich vernachlässigt und dadurch, wenn auch nur fahrlässig, dessen Gesundheit oder dessen körperliche oder geistige Entwicklung beträchtlich schädigt.
 (3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren, hat sie eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge, mit Freiheitsstrafe bis zu fünf Jahren, hat sie den Tod des Geschädigten zur Folge, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
+## § 312a
+<!-- {"label":"§ 312a","id":"NOR40146775","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+
+**Folter**
+§ 312a. (1) Wer als Amtsträger nach § 74 Abs. 1 Z 4a lit. b oder c, auf Veranlassung eines solchen Amtsträgers oder mit ausdrücklichem oder stillschweigendem Einverständnis eines solchen Amtsträgers einer anderen Person, insbesondere um von ihr oder einem Dritten eine Aussage oder ein Geständnis zu erlangen, um sie für eine tatsächlich oder mutmaßlich von ihr oder einem Dritten begangene Tat zu bestrafen, um sie oder einen Dritten einzuschüchtern oder zu nötigen, oder aus einem auf Diskriminierung beruhenden Grund große körperliche oder seelische Schmerzen oder Leiden zufügt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Hat die Tat eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat die Tat den Tod des Geschädigten zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
+(3) Amtsträger im Sinne dieser Bestimmung ist auch, wer im Falle der Abwesenheit oder des Ausfalls der staatlichen Stellen faktisch als Amtsträger handelt.
 
 ## § 313
 <!-- {"label":"§ 313","id":"NOR12029863","since":"1975-01-01"} -->
