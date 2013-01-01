@@ -117,11 +117,12 @@ language_status: "official"
 (2) Bei Berufung auf eine Belästigung sowie bei Berufung auf eine Diskriminierung, die durch Barrieren verursacht wird, obliegt es der beklagten Partei zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die von ihr glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40066750","since":"2006-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40144630","since":"2013-01-01","amended_by":"BGBl. I Nr. 12/2013"} -->
 
 **Verbandsklage**
 § 13. (1) Wird gegen die in diesem Bundesgesetz geregelten gesetzlichen Gebote oder Verbote verstoßen, und werden dadurch die allgemeinen Interessen des durch dieses Gesetz geschützten Personenkreises wesentlich und dauerhaft beeinträchtigt, kann die Österreichische Arbeitsgemeinschaft für Rehabilitation eine Klage auf Feststellung einer Diskriminierung aus dem Grund einer Behinderung einbringen.
-(2) Die Klage kann nur auf Grund einer Empfehlung des Bundesbehindertenbeirats (§ 8 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990) eingebracht werden. Der diesbezügliche Beschluss ist mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen zu fassen.
+(2) Die Klage nach Absatz 1 kann nur auf Grund einer Empfehlung des Bundesbehindertenbeirats (§ 8 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990) eingebracht werden. Der diesbezügliche Beschluss ist mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen zu fassen.
+(3) Verstößt der Versicherer gegen die Regelungen des § 1d VersVG und werden dadurch die allgemeinen Interessen des durch diese Bestimmung geschützten Personenkreises wesentlich und in mehreren Fällen beeinträchtigt, so können die Österreichische Arbeitsgemeinschaft für Rehabilitation, der Klagsverband zur Durchsetzung der Rechte von Diskriminierungsopfern (§ 62 GlBG) und auch der Behindertenanwalt (§ 13b BBG) eine Klage auf Unterlassung des gegen § 1d VersVG verstoßenden Verhaltens einbringen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40066751","since":"2006-01-01"} -->
