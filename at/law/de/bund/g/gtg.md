@@ -354,7 +354,7 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 - 4. eine gutachterliche Befassung des wissenschaftlichen Ausschusses der Gentechnikkommission gemäß §§ 86, 91 und 92 für die Dauer von höchstens drei Wochen, wenn die Behörde ein Feststellungsverfahren gemäß § 7, § 9 Abs. 3 oder § 10 Abs. 3 durchführt oder ein Gutachten gemäß § 26 einholt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40057791","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40144537","since":"2013-01-01","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 **Behördliches Verfahren bei Arbeiten mit transgenen Tieren**
 § 26. Bei Arbeiten mit GVO, für die eine Genehmigung des Tierversuches nach dem Tierversuchsgesetz 1988 erforderlich ist, sind die gemäß Anlage 1 lit. B dieses Bundesgesetzes vorzulegenden Unterlagen dem Antrag auf Genehmigung des Tierversuches beizulegen. Die nach dem Tierversuchsgesetz 1988 zuständige Behörde hat vor ihrer Entscheidung im Wege des Bundesministers für Gesundheit und Frauen eine Stellungnahme des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission einzuholen, wenn
@@ -362,7 +362,7 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 - 2. bei Arbeiten zu anderen als biomedizinischen Zwecken oder Zwecken der entwicklungsbiologischen Forschung Grund zur Annahme besteht, daß die Artgrenze durchbrochen wird.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40031725","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 27","id":"NOR40144538","since":"2013-01-01","amended_by":"BGBl. I Nr. 114/2012"} -->
 
 **Behördliche Entscheidung über Arbeiten mit transgenen Tieren**
 § 27. (1) Die Anmeldung oder Genehmigung nach dem Tierversuchsgesetz - TVG und den darauf beruhenden Verordnungen ersetzt im Rahmen ihres Geltungsumfanges die nach diesem Bundesgesetz erforderliche Anmeldung von Arbeiten mit transgenen Tieren.
@@ -915,7 +915,7 @@ festzulegen. In der Verordnung kann auch angeordnet werden, dass diese Unterlage
 der untersuchten Person zu empfehlen, ihren möglicherweise betroffenen Verwandten zu einer humangenetischen Untersuchung und Beratung zu raten.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40070603","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
+<!-- {"label":"§ 71","id":"NOR40143416","since":"2013-01-01","amended_by":"BGBl. I Nr. 111/2012"} -->
 
 **Datenschutz**
 § 71. (1) Wer genetische Analysen durchführt oder veranlasst, hat die dabei gewonnenen personenbezogenen Daten geheim zu halten und die folgenden Bestimmungen zu beachten:
@@ -930,7 +930,7 @@ der untersuchten Person zu empfehlen, ihren möglicherweise betroffenen Verwandt
   - e) an andere Personen nur, soweit die untersuchte Person hiezu ausdrücklich und schriftlich zugestimmt hat, wobei ein schriftlicher Widerruf dieser Zustimmung jederzeit möglich ist.
 - 5. Daten müssen vor dem Zugriff Unbefugter in geeigneter Weise geschützt werden.
 - 6. Die Verpflichtungen gemäß Z 3 bis 5 gelten auch für Personen, die bei der Durchführung von genetischen Analysen oder bei der Aufbewahrung oder Verwaltung der dabei erhobenen Daten mitwirken.
-(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleiben das Datenschutzgesetz 2000 – DSG 2000, BGBl. I Nr. 165/1999, das Gesundheitstelematikgesetz, BGBl. I Nr. 179/2004, sowie Vorschriften, die besondere Verschwiegenheits- oder Meldepflichten beinhalten, unberührt.
+(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleiben das Datenschutzgesetz 2000 – DSG 2000, BGBl. I Nr. 165/1999, das Gesundheitstelematikgesetz 2012, BGBl. I Nr. 111/2012, sowie Vorschriften, die besondere Verschwiegenheits- oder Meldepflichten beinhalten, unberührt.
 
 ## § 71a
 <!-- {"label":"§ 71a","id":"NOR40070605","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
