@@ -49,14 +49,14 @@ versicherten Personen.
 (2) Als Zeiten einer Pflichtversicherung nach Abs. 1 Z 1 gelten auch Zeiten einer Pflichtversicherung nach § 225 Abs. 1 Z 4 bis 7 ASVG, für die ein Überweisungs- oder Anrechnungsbetrag geleistet wurde, sowie Zeiten einer Anhaltung nach § 506a ASVG.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40088332","since":"2007-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40137780","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **ABSCHNITT 2**
 **Leistungen**
 **Alterspension, Anspruch**
 § 4. (1) Anspruch auf Alterspension hat die versicherte Person nach Vollendung des 65. Lebensjahres (Regelpensionsalter), wenn bis zum Stichtag (§ 223 Abs. 2 ASVG) mindestens 180 Versicherungsmonate nach diesem Bundesgesetz (§ 3) vorliegen, von denen mindestens 84 auf Grund einer Erwerbstätigkeit erworben wurden (Mindestversicherungszeit).
 (2) Abweichend von Abs. 1 kann die Alterspension bereits nach Vollendung des 62. Lebensjahres beansprucht werden (Korridorpension), wenn die versicherte Person
-- 1. mindestens 450 für die Leistung zu berücksichtigende Versicherungsmonate nach diesem oder einem anderen Bundesgesetz erworben hat und
+- 1. mindestens 480 für die Leistung zu berücksichtigende Versicherungsmonate nach diesem oder einem anderen Bundesgesetz erworben hat und
 - 2. am Stichtag (§ 223 Abs. 2 ASVG) weder einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit unterliegt noch ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt.
 (3) Abweichend von Abs. 1 kann bei Vorliegen von Schwerarbeitszeiten die Alterspension bereits nach Vollendung des 60. Lebensjahres beansprucht werden (Schwerarbeitspension), wenn die versicherte Person
 - 1. mindestens 540 Versicherungsmonate nach diesem oder einem anderen Bundesgesetz erworben hat, von denen mindestens 120 Schwerarbeitsmonate (Abs. 4) sind, die innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 223 Abs. 2 ASVG) liegen, und
@@ -77,12 +77,12 @@ ASVG.
 (7) Personen, die die Anspruchsvoraussetzungen für die Schwerarbeitspension – mit Ausnahme der in Abs. 3 Z 2 in Verbindung mit Abs. 6 genannten Voraussetzung – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40080769","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40137781","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Alterspension, Ausmaß**
 § 5. (1) Das Ausmaß der monatlichen Bruttoleistung ergibt sich – unbeschadet eines besonderen Steigerungsbetrages nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG – aus der bis zum Stichtag (§ 223 Abs. 2 ASVG) ermittelten Gesamtgutschrift (§ 11 Z 5) geteilt durch 14.
-(2) Bei einem Pensionsantritt vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) vermindert sich der nach Abs. 1 ermittelte Wert um 0,35% für jeden Monat des früheren Pensionsantrittes. Handelt es sich jedoch um eine Schwerarbeitspension (§ 4 Abs. 3), so beträgt die Verminderung 0,15 % für jeden Monat des früheren Pensionsantrittes. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
-(3) Die Verminderung der Leistung bei einem Pensionsantritt vor dem Regelpensionsalter darf 15% dieser Leistung nicht überschreiten. Besteht bei Eintritt des Versicherungsfalles ein bescheidmäßig zuerkannter Anspruch auf eine Pensionsleistung aus eigener Pensionsversicherung, so gilt die Verminderung nach Abs. 2 für diese Pensionsleistung auch für die hinzutretende Leistung.
+(2) Bei einem Pensionsantritt vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) vermindert sich der nach Abs. 1 ermittelte Wert im Fall der Korridorpension (§ 4 Abs. 2) um 0,425 %, sonst um 0,35% für jeden Monat des früheren Pensionsantrittes. Handelt es sich jedoch um eine Schwerarbeitspension (§ 4 Abs. 3), so beträgt die Verminderung 0,15 % für jeden Monat des früheren Pensionsantrittes. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(3) Besteht bei Eintritt des Versicherungsfalles ein bescheidmäßig zuerkannter Anspruch auf eine Pensionsleistung aus eigener Pensionsversicherung, so gilt die Verminderung nach Abs. 2 für diese Pensionsleistung auch für die hinzutretende Leistung.
 (4) Bei einem Pensionsantritt nach dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) erhöht sich der nach Abs. 1 ermittelte Wert um 0,35% für jeden Monat des späteren Pensionsantrittes, höchstens jedoch um 12,6% der Leistung. Abs. 2 letzter Satz ist anzuwenden.
 
 ## § 6
