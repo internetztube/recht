@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40128675","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40144570","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Gebarung Arbeitsmarktpolitik**
 § 1. (1) Durch die Einnahmen aus
@@ -42,7 +42,7 @@ language_status: "official"
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40128681","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40138046","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Arbeitslosenversicherungsbeitrag**
 § 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Arbeitslosenversicherungspflicht gemäß § 1 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) oder der Arbeitslosenversicherung gemäß § 3 AlVG unterliegen, und den Dienstgebern pflichtversicherter Personen eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt 6 vH der Beitragsgrundlage. Die Beitragsgrundlage für Pflichtversicherte entspricht der nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Beitragsgrundlage für gemäß § 3 Abs. 1 AlVG versicherte Personen ist nach Wahl der versicherten Person ein Viertel, die Hälfte oder drei Viertel der Höchstbeitragsgrundlage gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978. Liegt für gemäß § 3 Abs. 8 AlVG versicherte Personen kein Entgelt im Sinne des § 49 ASVG vor, so ist der dreifache Betrag des jeweils gemäß § 44 Abs. 6 lit. c ASVG geltenden Betrages als täglicher Arbeitsverdienst anzunehmen.
@@ -55,7 +55,7 @@ language_status: "official"
 - b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat,
 - c) für die Zeit einer Arbeitsunterbrechung infolge Urlaubs ohne Entgeltzahlung, solange die Arbeitslosenversicherungspflicht weiter besteht.
 (7) Für Lehrlinge, die in einer Ausbildungseinrichtung gemäß § 8b Abs. 14, § 30 oder § 30b BAG oder § 2 Abs. 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 198/1990, ausgebildet werden, ist der Arbeitslosenversicherungsbeitrag aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen.
-(8) Für Personen, die der Pflichtversicherung unterliegen und das 58. Lebensjahr vor dem 1. Juni 2011 vollendet haben, ist der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung dieses Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen. Ab 1. Jänner 2016 ist für Personen, die der Pflichtversicherung unterliegen und das 58. Lebensjahr vollendet haben, der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung dieses Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen. Ab 1. Jänner 2018 ist für Personen, die der Pflichtversicherung unterliegen und das 57. Lebensjahr vollendet haben, der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung dieses Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen.
+(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 35/2012)
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40099661","since":"2008-07-01","amended_by":"BGBl. I Nr. 84/2008"} -->
@@ -69,6 +69,38 @@ language_status: "official"
 (3) Der vom Dienstgeber zu tragende Anteil beträgt abweichend von § 2 Abs. 3 die Hälfte des gemäß § 2 Abs. 1 und 2 geltenden Arbeitslosenversicherungsbeitrages (Sonderbeitrages).
 (4) Ergibt sich auf Grund von Nachverrechnungen ein höherer Beitragssatz, ist der Differenzbetrag bei der nächsten Beitragsüberweisung abzuführen.
 (5) Der durch die Beitragssenkung bedingte Einnahmenentfall in der Gebarung Arbeitsmarktpolitik ist vom Bund zu tragen.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40138051","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Auflösungsabgabe**
+§ 2b. (1) Zum Ende jedes arbeitslosenversicherungspflichtigen Dienstverhältnisses oder arbeitslosenversicherungspflichtigen freien Dienstverhältnisses hat der Dienstgeber eine Abgabe in Höhe von 110 € zu entrichten. Der zu entrichtende Betrag ist jährlich, erstmals für das Jahr 2013, mit der Aufwertungszahl gemäß § 108 Abs. 2 ASVG zu vervielfachen und kaufmännisch auf einen Euro zu runden sowie vom Bundesminister für Arbeit, Soziales und Konsumentenschutz im Bundesgesetzblatt kundzumachen.
+(2) Die Abgabe gemäß Abs. 1 ist nicht zu entrichten, wenn
+- 1. das Dienstverhältnis oder freie Dienstverhältnis auf längstens sechs Monate befristet war oder
+- 2. die Auflösung des Dienstverhältnisses während des Probemonats erfolgt oder
+- 3. die Dienstnehmerin oder der Dienstnehmer
+  - a) gekündigt hat oder
+  - b) ohne wichtigen Grund vorzeitig ausgetreten ist oder
+  - c) aus gesundheitlichen Gründen vorzeitig ausgetreten ist oder
+  - d) im Zeitpunkt der Auflösung des Dienstverhältnisses einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat oder
+  - e) bei einvernehmlicher Auflösung des Dienstverhältnisses das Regelpensionsalter vollendet hat und die Anspruchsvoraussetzungen für eine Alterspension erfüllt oder
+  - f) bei einvernehmlicher Auflösung des Dienstverhältnisses die Voraussetzungen für die Inanspruchnahme eines Sonderruhegeldes nach Art. X des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, erfüllt oder
+  - g) gerechtfertigt entlassen wurde oder
+- 4. die freie Dienstnehmerin oder der freie Dienstnehmer
+  - a) gekündigt hat oder
+  - b) das freie Dienstverhältnis ohne Vorliegen eines wichtigen Grundes vorzeitig aufgelöst hat oder
+  - c) einen wichtigen Grund gesetzt hat, der den Dienstgeber veranlasst hat, das freie Dienstverhältnis vorzeitig aufzulösen, oder
+  - d) im Zeitpunkt der Auflösung des freien Dienstverhältnisses einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat oder
+  - e) bei einvernehmlicher Auflösung des freien Dienstverhältnisses das Regelpensionsalter vollendet hat und die Anspruchsvoraussetzungen für eine Alterspension erfüllt oder
+- 5. ein Lehrverhältnis aufgelöst wird oder
+- 6. ein verpflichtendes Ferial- oder Berufspraktikum beendet wird oder
+- 7. das Dienstverhältnis oder freie Dienstverhältnis nach § 25 der Insolvenzordnung, RGBl. Nr. 337/1914, gelöst wird oder
+- 8. innerhalb eines Konzerns im unmittelbaren Anschluss an das beendete Dienstverhältnis ein neues Dienstverhältnis begründet wird oder
+- 9. das Dienstverhältnis oder freie Dienstverhältnis durch den Tod der Dienstnehmerin oder freien Dienstnehmerin oder des Dienstnehmers oder freien Dienstnehmers endet.
+(3) Die Abgabe gemäß Abs. 1 ist eine ausschließliche Bundesabgabe zugunsten der zweckgebundenen Gebarung Arbeitsmarktpolitik, die von den Krankenversicherungsträgern im übertragenen Wirkungsbereich einzuheben ist. Die Hälfte der Einnahmen aus der Abgabe gemäß Abs. 1 ist der Arbeitsmarktrücklage gemäß § 50 AMSG zuzuführen und für Beihilfen an Unternehmen zur Förderung der Beschäftigung älterer Personen zu verwenden.
+(4) Die Einhebung der Abgabe gemäß Abs. 1 und die Prüfung der korrekten Einhaltung der Abgabepflicht obliegt dem zuständigen Krankenversicherungsträger nach dem für die Prüfung und die Abfuhr der Dienstgeberbeiträge zur Krankenversicherung geltenden Verfahren, wobei an die Stelle der Beiträge die Abgabe und an die Stelle des Beitragsschuldners der Abgabepflichtige tritt. § 5 Abs. 3 bis 6 sind mit der Maßgabe anzuwenden, dass an die Stelle der Arbeitslosenversicherungsbeiträge die Abgabe gemäß Abs. 1 tritt.
+(5) Die Abgabe gemäß Abs. 1 ist im Monat der Auflösung des Dienstverhältnisses oder freien Dienstverhältnisses gemeinsam mit den Sozialversicherungsbeiträgen fällig und vom Dienstgeber unaufgefordert zu entrichten. Im Falle der Einbringung einer Klage über die Rechtswirksamkeit der Beendigung des Dienstverhältnisses oder freien Dienstverhältnisses ist die Verjährung der Verpflichtung zur Leistung der Abgabe ab der Klagseinbringung bis zur Zustellung der Ausfertigung der rechtskräftigen Entscheidung des Gerichtes oder der Vergleichsausfertigung an den zuständigen Krankenversicherungsträger gehemmt.
+(6) Die Auswirkungen der Auflösungsabgabe sind im Jahr 2014 zu evaluieren.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40128676","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
@@ -99,11 +131,10 @@ language_status: "official"
 (6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Beauftragte bei den Sozialversicherungsträgern in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40104475","since":"2009-01-01","amended_by":"BGBl. I Nr. 12/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40138047","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Sonstige Beiträge und Überweisungen**
-§ 6. (1) Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 11 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, in der in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen.
-(2) Das Arbeitsmarktservice hat ab dem Jahr 2009 aus der Gebarung Arbeitsmarktpolitik für Zwecke der unternehmensbezogenen Arbeitsmarktförderung einen 21 801 850 Euro nicht übersteigenden Betrag in jener Höhe, um den die erforderlichen Zahlungen den Bundesvoranschlag für diesen Zweck überschreiten, an den Bund zu überweisen.
+§ 6. Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 11 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, in der in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40059368","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->

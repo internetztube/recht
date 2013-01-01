@@ -126,10 +126,10 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 (4) § 2b Abs. 1 zweiter und dritter Satz ist anzuwenden.
 
 ## § 2f
-<!-- {"label":"§ 2f","id":"NOR40058655","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 2f","id":"NOR40137723","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Vorzeitige Versetzung in den dauernden Ruhestand auf Antrag**
-§ 2f. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den dauernden Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 von 450 Monaten aufweist.
+§ 2f. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den dauernden Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 von 480 Monaten aufweist.
 (2) § 2b Abs. 1 zweiter und dritter Satz ist anzuwenden.
 
 ## § 3
@@ -174,7 +174,7 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 (4) An die Stelle des in Abs. 3 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40160104","since":"2011-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 5b","id":"NOR40160103","since":"2013-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
@@ -423,7 +423,7 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 (7) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Bundestheaterbedienstete, die ihr 60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,5 Prozentpunkte.
 
 ## § 18d
-<!-- {"label":"§ 18d","id":"NOR40146179","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 18d","id":"NOR40150758","since":"2013-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Erhöhung des Ruhegenusses**
 § 18d. Anläßlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuß gemäß § 18e zu berechnen. Soweit § 18e nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes in der am 31. Dezember 2002 geltenden Fassung sowie die auf dem Gebiete des Pensionsrechtes für Bundesbeamte und ihre Hinterbliebenen jeweils in der am 31. Dezember 2002 geltenden Fassung geltenden bundesgesetzlichen Vorschriften anzuwenden.
