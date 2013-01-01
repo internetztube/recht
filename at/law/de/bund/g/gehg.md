@@ -107,13 +107,16 @@ language_status: "official"
 (3) Der Beamte, dessen Übertritt in den Ruhestand aufgeschoben worden ist, rückt nach dem Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, nicht mehr vor, wenn er die Anwartschaft auf den vollen Ruhegenuß bereits erlangt hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40137654","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40145384","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Hemmung der Vorrückung**
 § 10. (1) Die Vorrückung wird gehemmt
 - 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Länge des Beurteilungszeitraumes, für den diese bescheidmäßige Feststellung gilt, und endet jedenfalls mit einer Versetzung nach § 38 Abs. 3 Z 4 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, oder einer Verwendungsänderung nach § 82 Abs. 3 BDG 1979; der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnisses im Sinne des § 87 Abs. 2 BDG 1979 gleichzuhalten;
 - 2. durch Nichtablegung einer für die dienstrechtliche Stellung des Beamten maßgebenden Prüfung innerhalb der hiefür festgesetzten Frist vom Zeitpunkt des fruchtlosen Ablaufes der Frist bis zum Nachholen der Prüfung; wird jedoch der Beamte wegen Nichtablegens der Prüfung in eine niedrigere Verwendungsgruppe überstellt, so gilt für diese Verwendungsgruppe die Hemmung als nicht eingetreten;
-- 3. durch Antritt eines Karenzurlaubes, soweit nicht gemäß § 75a des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75a des Richter- und Staatsanwaltschaftsdienstgesetzes (RStDG), BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch während einer Karenz nach dem Mutterschutzgesetz - MSchG 1979, BGBl. Nr. 221, oder nach dem Väter-Karenzgesetz - VKG, BGBl. Nr. 651/1989, nicht ein.
+- 3. durch Antritt eines Karenzurlaubes, soweit nicht gemäß § 75a des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75a des Richter- und Staatsanwaltschaftsdienstgesetzes (RStDG), BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch während einer Karenz nach dem Mutterschutzgesetz MSchG 1979, BGBl. Nr. 221, oder nach dem Väter-Karenzgesetz VKG, BGBl. Nr. 651/1989, nicht ein;
+- 4. durch eigenmächtiges Fernbleiben vom Dienst ohne Nachweis eines ausreichenden Entschuldigungsgrundes;
+- 5. für die Dauer der Verbüßung einer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen verhängten Freiheitsstrafe oder der zugleich mit einer solchen Freiheitsstrafe angeordneten, mit Freiheitsentziehung verbundenen Maßnahme;
+- 6. für die Dauer des Bestehens eines Tätigkeitsverbots gemäß § 220b des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974.
 (2) Die Zeit der Hemmung ist für den Lauf der Vorrückungsfrist (§ 8 Abs. 1) nicht zu berücksichtigen.
 (3) Hat sich der Beamte in den Fällen des Abs. 1 Z 1 und 2 nach dem Ablauf des Hemmungszeitraumes durch drei aufeinanderfolgende Jahre tadellos verhalten und ist in diesem Zeitraum keine Hemmung im Sinne des Abs. 1 Z 1 eingetreten, so ist ihm auf Antrag der Hemmungszeitraum für die Vorrückung anzurechnen. Diese Anrechnung wird mit dem auf die Antragstellung folgenden Monatsersten wirksam.
 (4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird für folgende Karenzurlaube mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam:
@@ -127,6 +130,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - b) § 75b RStDG,
   - c) § 58c des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, und
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
+(5) Die Hemmung nach Abs. 1 Z 5 tritt nicht ein, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes (STVG), BGBl. Nr. 144/1969, vollzogen wird.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40145385","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -371,7 +375,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (4) Die Bestimmungen des bürgerlichen Rechtes über die Hemmung und Unterbrechung der Verjährung sind mit der Maßgabe anzuwenden, daß die Geltendmachung eines Anspruches im Verwaltungsverfahren einer Klage gleichzuhalten ist.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40133917","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 13c","id":"NOR40145386","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Ansprüche bei Dienstverhinderung**
 § 13c. (1) Ist der Beamte durch Unfall (ausgenommen Dienstunfall) oder durch Krankheit an der Dienstleistung verhindert, gebührt dem Beamten ab einer Dauer der Dienstverhinderung von 182 Kalendertagen der Monatsbezug in der Höhe von 80% des Ausmaßes, das dem Beamten ohne diese Dienstverhinderung gebührt hätte.
@@ -382,6 +386,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (6) Sinkt der Monatsbezug durch die Maßnahmen nach den Abs. 1 bis 5 unter die nach der jeweiligen Ergänzungszulagenverordnung zum Pensionsgesetz 1965 geltenden Mindestsätze ab, gebührt dem Beamten die dort vorgesehene Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem gekürzten Monatsbezug und den in Betracht kommenden Mindestsätzen. Die für die Ergänzungszulage geltenden Bestimmungen des Pensionsgesetzes 1965 sind anzuwenden. Die Ergänzungszulage darf das Ausmaß der Kürzung des Monatsbezuges nicht übersteigen und ist der Bemessung der Sonderzahlung zugrunde zu legen.
 (7) Allfällige Übergenüsse, die sich aus der Anwendung der Abs. 1 bis 6 ergeben, sind dem Bund abweichend vom § 13a in jedem Fall zu ersetzen.
 (8) Während eines Beschäftigungsverbotes nach dem MSchG (sowohl vor als auch nach der Entbindung) sind die Abs. 1 bis 6 nicht anzuwenden. Ein solches Beschäftigungsverbot beendet alle in den Abs. 1 bis 6 angeführten Fristenläufe.
+(9) Eine Beamtin oder ein Beamter, die oder der infolge einer Berufung gegen eine amtswegige Ruhestandsversetzung gemäß § 14 Abs. 7 BDG 1979 als beurlaubt gilt, gilt in besoldungsrechtlicher Hinsicht als infolge Krankheit länger als 182 Tage an der Dienstleistung verhindert, wenn ihre oder seine Bezüge am Tag der Erlassung des angefochtenen Bescheids bereits gemäß Abs. 1 gekürzt waren.
 
 ## § 13d
 <!-- {"label":"§ 13d","id":"NOR40125609","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -577,7 +582,7 @@ der Grundvergütung.
 (2) Die Fehlgeldentschädigung ist unter Zugrundelegung von Erfahrungswerten nach Billigkeit zu bemessen. Die Bemessung der Fehlgeldentschädigung und ihre Pauschalierung bedürfen der Zustimmung des Bundeskanzlers.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40103626","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 20b","id":"NOR40159144","since":"2013-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Fahrtkostenzuschuss**
 § 20b. (1) Dem Beamten, der durch Erklärung beim Arbeitgeber einen Pauschbetrag gemäß § 16 Abs. 1 Z 6 lit. b oder c EStG 1988 in Anspruch nimmt, gebührt ab dem Tag der Abgabe dieser Erklärung bei seiner Dienstbehörde, frühestens ab 1. Jänner 2008, ein Fahrtkostenzuschuss.
@@ -746,7 +751,7 @@ bleiben außer Betracht. Liegen die Voraussetzungen der Z 1 für einen länger a
 (3) Ist im Zuge der Anmietung einer Wohnung im Sinne des § 21c Abs. 1 eine Kaution zu hinterlegen, kann dem Beamten auf seinen Antrag ein Vorschuss bis zur Höhe der ortsüblichen Kaution gezahlt werden. Diesen Vorschuss hat der Beamte in allen Fällen längstens binnen 30 Tagen nach Enden der Verwendung am ausländischen Dienstort oder, wenn das Mietverhältnis früher endet, binnen 30 Tagen nach Enden des Mietverhältnisses zur Gänze zurück zu zahlen. Die Rückzahlung des ausgezahlten Vorschusses zuzüglich allenfalls erzielter Zinserträge hat entweder in jener Währung zu erfolgen, in der die Kaution entrichtet wurde, oder, wenn dies unzweckmäßig ist, in Euro zum Gegenwert dieser Währung zum Zeitpunkt der Rückzahlung oder deren Fälligkeit. Kommt der Beamte der Rückzahlungspflicht innerhalb der jeweiligen Frist nicht oder nur teilweise nach, ist der aushaftende Betrag binnen kürzestmöglicher Zeit durch Abzug von den Bezügen des Beamten hereinzubringen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40159174","since":"2012-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40172446","since":"2013-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Pensionsbeitrag**
 § 22. (1) Der Beamte, der Anwartschaft auf Pensionsversorgung hat und auf den Abschnitt XIV des Pensionsgesetzes 1965 nicht anzuwenden ist, hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenussfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -1042,7 +1047,7 @@ des Monatsbezuges.
 (3) Die §§ 8 und 10 sind auf die Zeiträume von vier und zwei Jahren anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40134000","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 30","id":"NOR40145391","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Funktionszulage**
 § 30. (1) Dem Beamten des Allgemeinen Verwaltungsdienstes gebührt eine ruhegenußfähige Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 137 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt für Beamte
@@ -1085,7 +1090,7 @@ des Monatsbezuges.
 - 2. außerhalb des Allgemeinen Verwaltungsdienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die einer der angeführten Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
 (3a) Erfüllt ein Beamter mit Anspruch auf eine Funktionszulage der Funktionsstufe 3 der Funktionsgruppe 6 der Verwendungsgruppe A 1 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 der Funktionsgruppe 5 der Verwendungsgruppe A 1, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 der Funktionsgruppe 5.
 (4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppe A 1 und die Funktionsgruppe 8 der Verwendungsgruppe A 2 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(4a) Beamtinnen und Beamte der Funktionsgruppen 5 und 6 der Verwendungsgruppe A 1 und der Funktionsgruppe 8 der Verwendungsgruppe A 2 können bis 31. März 2012 durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
+(4a) Beamtinnen und Beamte der Funktionsgruppen 5 und 6 der Verwendungsgruppe A 1 und der Funktionsgruppe 8 der Verwendungsgruppe A 2 können durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird oder sie nicht bis zum 31. März des Kalenderjahres, für das sie gelten soll, abgegeben wurde.
 (4b) Hat die Beamtin oder der Beamte eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
 (5) Ist ein Beamter einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 (6) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 5 an die Stelle der dauernden Betrauung mit einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der Dienstbehörde ein Jahr übersteigen soll.
@@ -2370,7 +2375,7 @@ für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
 (3) Die §§ 8 und 10 sind auf die Zeiträume von vier und zwei Jahren anzuwenden.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40134002","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 74","id":"NOR40145396","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Funktionszulage**
 § 74. (1) Dem Beamten der Verwendungsgruppe E 1 oder E 2a gebührt eine ruhegenußfähige Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 143 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt:
@@ -2405,7 +2410,7 @@ für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
 - 2. außerhalb des Exekutivdienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die einer der angeführten Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
 (3a) Erfüllt ein Beamter des Exekutivdienstes mit Anspruch auf eine Funktionszulage der Funktionsstufe 3 der Funktionsgruppe 9, 10 oder 11 der Verwendungsgruppe E 1 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 einer niedrigeren im Abs. 3 angeführten Funktionsgruppe, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 dieser niedrigeren Funktionsgruppe. Erfüllt der Beamte die zeitlichen Voraussetzungen für die Funktionsstufe 4 von mehreren dieser niedrigeren Funktionsgruppen, so gebührt ihm anstelle seiner Funktionszulage die Funktionszulage der Funktionsstufe 4 der höchsten dieser Funktionsgruppen.
 (4) Durch die für die Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(4a) Beamtinnen und Beamte der Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 können bis 31. März 2012 durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
+(4a) Beamtinnen und Beamte der Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 können durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird oder sie nicht bis zum 31. März des Kalenderjahres, für das sie gelten soll, abgegeben wurde.
 (4b) Hat die Beamtin oder der Beamte eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
 (5) Ist ein Beamter des Exekutivdienstes einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 
@@ -2807,7 +2812,7 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ablaufs des befristeten Dienstverhältnisses der Militärperson auf Zeit zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind anzuwenden.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40146041","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 91","id":"NOR40146040","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **UNTERABSCHNITT C**
 **Gemeinsame Bestimmungen**
@@ -3588,7 +3593,7 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. D
 (5) Die Abs. 1 bis 4 sind nur auf jene Beamtinnen und Beamte anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 30. Juni 2013 erfolgt ist.
 
 ## § 113i
-<!-- {"label":"§ 113i","id":"NOR40103696","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 113i","id":"NOR40172448","since":"2013-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Fahrtkostenzuschuss**
 § 113i. (1) Dem Beamten, der im Dezember 2007 Anspruch auf Fahrtkostenzuschuss gemäß § 20b in der bis zum 31. Dezember 2007 geltenden Fassung gehabt hat und die Voraussetzungen hiefür auch am 1. Jänner 2008 unverändert erfüllt hätte, gebührt anstelle des Fahrtkostenzuschusses nach § 20b in der ab 1. Jänner 2008 geltenden Fassung ein Fahrtkostenzuschuss nach Maßgabe der Abs. 2 bis 4.
