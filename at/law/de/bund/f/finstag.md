@@ -23,13 +23,13 @@ Betroffene Rechtsträger im Sinne dieses Gesetzes sind:
 Auf Maßnahmen nach diesem Bundesgesetz besteht kein Rechtsanspruch.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40108755","since":"2009-08-19","amended_by":"BGBl. I Nr. 78/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40155657","since":"2013-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Instrumente**
 § 2. (1) Dem Bundesminister für Finanzen stehen nachstehende Instrumente zum Zwecke der Rekapitalisierung zur Verfügung:
 - 1. die Übernahme von Haftungen (insbesondere Garantien, Bürgschaften, Schuldbeitritt) für Verbindlichkeiten des betroffenen Rechtsträgers;
 - 2. die Übernahme von Haftungen (insbesondere Garantien, Bürgschaften, Schuldbeitritt) für Verbindlichkeiten gegenüber dem betroffenen Rechtsträger;
-- 3. die Gewährung von Darlehen sowie Zuführung von Eigenmittel an Kreditinstitute gemäß §§ 23 und 24 BWG und an Versicherungsunternehmen gemäß § 73b VAG;
+- 3. die Gewährung von Darlehen sowie Zuführung von Eigenmitteln (Teil 2 der Verordnung (EU) Nr. 575/2013) an Kreditinstitute und von Kapital gemäß § 73b VAG an Versicherungsunternehmen;
 - 4. der Erwerb von Gesellschaftsanteilen oder Wandelanleihen in Zusammenhang mit Kapitalerhöhungen;
 - 5. der Erwerb von bestehenden Gesellschaftsanteilen durch Rechtsgeschäft;
 - 6. die Übernahme des Gesellschaftsvermögens im Wege der Verschmelzung nach § 235 Aktiengesetz (AktG), BGBl. Nr. 98/1965.
