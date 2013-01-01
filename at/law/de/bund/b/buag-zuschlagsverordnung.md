@@ -37,6 +37,13 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 **Nebenleistungen**
 § 3. Der Gesamtbetrag der zu vergütenden Nebenleistungen gemäß § 26 Abs. 1 BUAG beträgt für Urlaubstage, die nach dem 31. Dezember 2010 liegen, 30,1% des Urlaubsentgelts.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40146285","since":"2013-01-01","amended_by":"BGBl. II Nr. 17/2013"} -->
+
+**Zuschlag Schichturlaub und Anwartschaft**
+§ 3a. (1) Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 2 BUAG zur Bestreitung des Aufwandes für die Zusatzurlaubsregelung für Schichtarbeit gemäß § 4b BUAG einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für eine Anwartschaftswoche das 2,80fache des um 25% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
+(2) Der Arbeitnehmer erwirbt als Anwartschaft 693,43/1000 der in der Anwartschaftsperiode geleisteten Zuschläge (§ 3a Abs. 1).
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40123585","since":"2011-01-01"} -->
 
