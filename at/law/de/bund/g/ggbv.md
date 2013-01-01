@@ -336,13 +336,13 @@ Bei an Samstagen, Sonntagen oder gesetzlichen Feiertagen abgehaltenen Prüfungen
 - 3. andere geeignete organisatorische Maßnahmen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12159380","since":"1999-09-01"} -->
+<!-- {"label":"§ 21","id":"NOR40147400","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
 
 **Sprache**
-§ 21. In den Unterlagen, die den Anträgen auf Anerkennung beizufügen sind, sind den Bedingungen für die Teilnahme an den Schulungen ausreichende Kenntnisse der deutschen Sprache zugrundezulegen. Es können jedoch auch Lehrgänge für Teilnehmer ohne solche Kenntnisse anerkannt werden, wenn durch Nebenbestimmungen im Anerkennungsbescheid gemäß § 15 Abs. 2 Z 6 sichergestellt ist, daß die Lehrgänge korrekt durchgeführt werden.
+§ 21. In den Unterlagen, die den Anträgen auf Anerkennung beizufügen sind, sind den Bedingungen für die Teilnahme an den Schulungen ausreichende Kenntnisse der deutschen Sprache zugrundezulegen. Es können jedoch auch Lehrgänge für Teilnehmer ohne solche Kenntnisse anerkannt werden, wenn durch Nebenbestimmungen im Anerkennungsbescheid gemäß § 15 Abs. 2 Z 5 sichergestellt ist, daß die Lehrgänge korrekt durchgeführt werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40142059","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
+<!-- {"label":"§ 22","id":"NOR40147401","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
 
 **Durchführung der Lehrgänge, Kontrollen**
 § 22. (1) Der Veranstalter hat die Lehrgänge in Räumlichkeiten durchzuführen, die so gelegen und beschaffen sind, daß
@@ -356,6 +356,7 @@ Bei an Samstagen, Sonntagen oder gesetzlichen Feiertagen abgehaltenen Prüfungen
 - 2. absolvierte Lehrgänge einschließlich durchgeführter Prüfungen,
 - 3. ausgestellte Bescheinigungen (jeweils mit Ausstellungsdatum und Ablaufdatum) und
 - 4. Verlängerungen der Gültigkeit der Bescheinigungen.
+Bei Ausstellung ab 1. Jänner 2013 ist statt des Ausstellungsdatums die Nummer der Bescheinigung anzugeben.
 (5) Der Veranstalter hat die Verzeichnisse gemäß Abs. 4 sowie die schriftlichen Prüfungen und Aufzeichnungen gemäß § 23a mindestens sieben Jahre lang aufzubewahren und, soweit dies in § 14 GGBG vorgesehen ist, ohne Aufforderung in der vorgeschriebenen Art und Weise zu übermitteln, sonst auf Verlangen vorzulegen. Ist die Anerkennung erloschen, so sind die vorgenannten Unterlagen dem Landeshauptmann ohne Aufforderung zur Hinterlegung für Kontrollzwecke und zur Ausstellung von Duplikaten der Bescheinigungen gemäß § 23 zu übersenden.
 (6) Der Veranstalter hat dem Landeshauptmann, der den Bescheid über die Anerkennung erlassen hat, Termin und Ort der Lehrgänge rechtzeitig mitzuteilen.
 (7) Der Landeshauptmann, der den Anerkennungsbescheid erlassen hat, kann jederzeit unangesagte Kontrollen der Lehrgänge durchführen, um sich zu vergewissern, daß die Voraussetzungen für die Erteilung der Anerkennung weiterhin gegeben sind und die Lehrgänge entsprechend der Anerkennung durchgeführt werden. Wurde der Anerkennungsbescheid ohne Befristung erteilt, so ist eine solche Kontrolle jedenfalls wenigstens einmal innerhalb eines Zeitraums von fünf Jahren, gerechnet vom Datum des Bescheides oder vom Datum der letzten Kontrolle, durchzuführen. Der Landeshauptmann kann die Behebung von Mängeln verfügen. Seinen Anordnungen ist unverzüglich zu entsprechen. Die Anerkennung ist ganz oder hinsichtlich einzelner Lehrgänge zu widerrufen, wenn der anerkannte Lehrgangsveranstalter
@@ -363,7 +364,7 @@ Bei an Samstagen, Sonntagen oder gesetzlichen Feiertagen abgehaltenen Prüfungen
 - 2. nicht mehr über qualifiziertes Lehrpersonal verfügt oder
 - 3. hinsichtlich seiner Schulungsräumlichkeiten und Lehrmittel die einschlägigen Bestimmungen dieser Verordnung nicht mehr erfüllt oder
 - 4. die Bestimmungen des Anerkennungsbescheids nicht einhält oder
-- 5. zulässt, dass Prüfungen bei ihm nicht gemäß den Bestimmungen des GGBG und dieser Verordnung durchgeführt werden.
+- 5. zulässt, dass Prüfungen oder Ausstellungen von Bescheinigungen über die Gefahrgutlenkerschulung bei ihm nicht gemäß den Bestimmungen des GGBG und dieser Verordnung durchgeführt werden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12159382","since":"1999-09-01"} -->
@@ -399,6 +400,42 @@ Bei an Samstagen, Sonntagen oder gesetzlichen Feiertagen abgehaltenen Prüfungen
 - 1. für den Basiskurs 15 Fragen, wobei die erreichbare Höchstpunktezahl 60 Punkte und die Dauer der Prüfung 30 Minuten beträgt und
 - 2. für jeden Aufbaukurs 10 Fragen, wobei die erreichbare Höchstpunktezahl 40 Punkte und die Dauer der Prüfung 20 Minuten beträgt.
 
+## § 23c
+<!-- {"label":"§ 23c","id":"NOR40147408","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
+
+**Ausstellung der Bescheinigung**
+§ 23c. (1) Das Bundesministerium für Verkehr, Innovation und Technologie hat ein elektronisches Bestellsystem für die Ausstellung der Bescheinigung zur Verfügung zu stellen. Dessen Einrichtung und Betrieb erfolgt durch die Bundesrechenzentrum GmbH (BRZ GmbH). Diese ist funktionell Dienstleister im Sinne des § 4 Z 5 DSG 2000. Dem Schulungsveranstalter ist bis zur Betriebsaufnahme eines GefahrgutlenkerInnen-Registers ein Zugang über Portal Austria zum Zweck der Datenübermittlung zur Herstellung der Bescheinigung, des Ausdrucks der vorläufigen Bescheinigung und der Erstellung der Verzeichnisse gemäß § 22 Abs. 4 einzurichten. Der Landeshauptmann hat dem Schulungsveranstalter mit der Anerkennung oder auf Antrag in einem ergänzenden Bescheid die Zugangsberechtigung zu erteilen und der BRZ GmbH zur Freischaltung folgende Daten zu übermitteln:
+- 1. Name und Anschrift des Schulungsveranstalters,
+- 2. Name und persönliche Emailadresse einer zeichnungsberechtigten Person gemäß § 15 Abs. 2 Z 4,
+- 3. soweit vorhanden Umsatzsteueridentifikationsnummer (UID) und Kennziffer des Unternehmensregisters (KUR) und
+- 4. die als Aussteller zu verwendende Bezeichnung.
+Die zu verwendende Bezeichnung darf nicht mehr als 20 alphanumerische Zeichen umfassen und soll den Namen des Schulungsveranstalters oder dessen gängige Abkürzung erkennen lassen. Der Antrag hat einen Vorschlag für diese Bezeichnung sowie die Angaben zu Z 1 bis 3 zu enthalten. Verfügt der Schulungsveranstalter über Anerkennungsbescheide mehrerer Landeshauptleute oder einer anderen Behörde, so ist er beim Landeshauptmann seines Sitzes einzubringen. In letzterem Fall ist dem Antrag eine Kopie des Anerkennungsbescheides anzuschließen, auf den er sich bezieht. Endet die Anerkennung, so hat der Landeshauptmann die BRZ GmbH zu verständigen, die den Zugang zu sperren hat.
+(2) Für Schulungen gemäß § 14 Abs. 6 und 7 GGBG, nach denen Bescheinigungen gemäß diesem Paragrafen ausgestellt werden sollen, hat das betreffende Bundesministerium die Mitteilung an die BRZ GmbH selbst durchzuführen. Als Ausstellerbezeichnung ist die aus § 1 Abs. 1 Bundesministeriengesetz jeweils abzuleitende Abkürzung zu verwenden.
+(3) Der Schulungsveranstalter hat die für die Gewährleistung der Identität des Bescheinigungswerbers sowie die für die Ausstellung und Zusendung der Bescheinigung nach dem Muster gemäß 8.2.2.8.5 ADR erforderlichen Daten einzugeben. Das sind:
+- 1. Name,
+- 2. Vorname(n),
+- 3. Geburtsdatum und Geburtsort,
+- 4. Akademischer Titel,
+- 5. Anrede,
+- 6. Wohnadresse,
+- 7. Adresse, an die die Bescheinigung zu senden ist,
+- 8. Identitätsnachweis,
+- 9. Staatsangehörigkeit,
+- 10. Lichtbild, mit einer Höhe zwischen 36 und 45 mm und einer Breite zwischen 28 und 35 mm, wobei der Kopf erkennbar und vollständig abgebildet sein muss, in gescannter Form,
+- 11. Unterschrift in gescannter Form,
+- 12. Art der bestandenen Prüfung(en),
+- 13. Datum, bis zu dem die Bescheinigung gültig ist.
+(4) Der Schulungsveranstalter hat jedem Teilnehmer nach erfolgreich abgelegter Prüfung die im Bestellsystem zur Verfügung gestellte vorläufige Bescheinigung gemäß Anhang 1 mit Prüfungsdatum sowie Name und Unterschrift einer zeichnungsberechtigten Person auszustellen und vom Teilnehmer unterzeichnen zu lassen. Diese ersetzt die Bescheinigung gemäß 8.2.2.8.5 ADR in deren Umfang für die Dauer von vier Wochen ab dem Datum der Prüfung für Beförderungen innerhalb Österreichs.
+(5) Unabhängig von dieser Frist gilt die vorläufige Bescheinigung als Bestätigung der Schulung und Prüfung gegenüber anderen Schulungsveranstaltern, wenn bei diesen noch Aufbaukurse geplant sind und die Bescheinigung erst über den gesamten Schulungsumfang ausgestellt werden soll.
+(6) Erteilt der Schulungsveranstalter den Auftrag zur Herstellung der Bescheinigung, so hat die BRZ GmbH den Datensatz dafür grundsätzlich täglich dem Hersteller und Versender zur Verfügung zu stellen. Dieser hat sie grundsätzlich an jedem Arbeitstag zu übernehmen und spätestens am fünften Arbeitstag nach Einlangen die Bescheinigung zu versenden. Für den Fall der Nichtzustellbarkeit ist als Ersatzadresse die des Schulungsveranstalters anzugeben.
+(7) Die neuerliche Ausstellung einer Bescheinigung ohne Schulung und Prüfung ist nur zulässig, wenn ohne Änderung der Geltungsdauer
+- 1. der Umstieg auf das Kartenformat,
+- 2. ein Duplikat einer abhanden gekommenen Bescheinigung oder
+- 3. die Vornahme von Berichtigungen
+gewünscht wird. Der Schulungsveranstalter hat im Fall der Z 3 Hinweise auf den Inhalt der Berichtigung und vorgelegte Nachweise einzugeben. Auch in diesen Fällen ist eine vorläufige Bescheinigung auszustellen. Verfügt im Fall der Z 2 der ursprüngliche Schulungsveranstalter nicht über einen Zugang gemäß Abs. 1 oder sind die Unterlagen gemäß § 22 Abs. 5 zur Hinterlegung übersandt worden, so hat der Landeshauptmann, der über diese Unterlagen oder die Verzeichnisse gemäß § 14 Abs. 2 GGBG verfügt, zum Zweck der neuerlichen Ausstellung bei anderen Schulungsveranstaltern eine Bestätigung über die bestehende Bescheinigung oder abgelegte Prüfungen auszustellen.
+(8) Dem Hersteller und Versender der Bescheinigung ist Kostenersatz in Höhe von 9,90 Euro zu leisten. Dieser ist mit den Schulungsveranstaltern mittels Sammelrechnung ein Mal pro Quartal abzurechnen. Für den Ersatz der Betriebskosten des Bestellsystems hat der Schulungsveranstalter dem Bundesministerium für Verkehr, Innovation und Technologie bei gleichfalls quartalsmäßiger Abrechnung 9,- Euro je Bescheinigung zu leisten.
+(9) Zugriff auf die in Abs. 2 angeführten Daten und die damit verbundenen Verfahrensdaten hat nur jener Schulungsveranstalter, der sie eingegeben oder ihre automatisierte Erstellung bewirkt hat.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12159383","since":"1999-09-01"} -->
 
@@ -423,7 +460,7 @@ Bei an Samstagen, Sonntagen oder gesetzlichen Feiertagen abgehaltenen Prüfungen
 § 26. Die in den gemäß § 2 Z 1 bis 3 GGBG in Betracht kommenden Vorschriften vorgesehene Dokumentation von Unterweisungen gemäß § 25 ist zumindest fünf Jahre lang ab dem Zeitpunkt der Unterweisung aufzubewahren.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40066409","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
+<!-- {"label":"§ 27","id":"NOR40147402","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
 
 **4. Abschnitt**
 **Schulung von an der Beförderung gefährlicher Güter im Seeverkehr beteiligten Personen**
@@ -432,13 +469,13 @@ Bei an Samstagen, Sonntagen oder gesetzlichen Feiertagen abgehaltenen Prüfungen
 (2) Die Schulung umfasst Erstschulungen und Wiederholungsschulungen.
 (3) Über die erfolgreiche Absolvierung der Erstschulung ist ein Zeugnis mit auf drei Jahre befristeter Geltung auszustellen. Das Datum des Ablaufs der Geltungsdauer muss auf dem Zeugnis deutlich vermerkt sein.
 (4) Wird erfolgreich eine Wiederholungsschulung absolviert, so wird die Geltungsdauer des Zeugnisses gemäß § 35 Abs. 5 verlängert. Das neue Datum des Ablaufs der Geltungsdauer muss auf dem Zeugnis deutlich vermerkt sein.
-(5) Die Schulungen dürfen nur im Rahmen von Lehrgängen erfolgen, die vom Bundesminister für Verkehr, Innovation und Technologie gemäß § 24b GGBG anerkannt wurden. Diese Anerkennung gilt als erteilt für
-- 1. Lehrgänge, die der STCW - Verordnung, BGBl. II Nr. 228/2000 unterliegen und
+(5) Die Schulungen dürfen nur im Rahmen von Lehrgängen erfolgen, die vom Bundesminister für Verkehr, Innovation und Technologie gemäß § 31 GGBG anerkannt wurden. Diese Anerkennung gilt als erteilt für
+- 1. Lehrgänge, die der STCW – Verordnung, BGBl. II Nr. 228/2000 unterliegen und
 - 2. Lehrgänge, in denen an der Beförderung gefährlicher Güter im Seeverkehr beteiligte Personen von einer ihrem Unternehmen angehörenden Person geschult werden, die über ein gültiges Zeugnis über die Schulung gemäß diesem Abschnitt verfügt
 Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses Abschnittes zu erfolgen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40066410","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
+<!-- {"label":"§ 28","id":"NOR40147403","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
 
 **Anerkennung der Schulungsveranstalter**
 § 28. (1) Die Anerkennung betrifft Lehrgänge, soweit sie nicht unter § 27 Abs. 5 Z 1 und 2 fallen, für Personal von an der Beförderung gefährlicher Güter mit nachstehenden Tätigkeiten Beteiligten
@@ -468,19 +505,19 @@ Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses
 - 4. Bedingungen für die Teilnahme an der Schulung und Prüfung, wie die Anzahl der Teilnehmer und die Sprache,
 - 5. Katalog der Prüfungsfragen und
 - 6. ausführliches Programm der Prüfung, in welchem die Prüfungsgebiete festgelegt sowie die vorgesehenen Prüfungsmethoden, die Dauer der schriftlichen Prüfung und die erforderliche Mindestnote angegeben sind.
-(4) Der Veranstalter hat dem Bundesminister für Verkehr, Innovation und Technologie unverzüglich jede Änderung hinsichtlich im Spruch des Anerkennungsbescheides gemäß Abs. 2 enthaltener Angaben mitzuteilen. Nachstehende Änderungen erfordern die Erlassung eines Bescheides über die Änderung der Anerkennung gemäß § 24b GGBG:
+(4) Der Veranstalter hat dem Bundesminister für Verkehr, Innovation und Technologie unverzüglich jede Änderung hinsichtlich im Spruch des Anerkennungsbescheides gemäß Abs. 2 enthaltener Angaben mitzuteilen. Nachstehende Änderungen erfordern die Erlassung eines Bescheides über die Änderung der Anerkennung gemäß § 31 GGBG:
 - 1. Änderung des Namens des Veranstalters,
 - 2. Änderung des Umfangs der Anerkennung und
-- 3. Einsatz von Lehrpersonen, die für ein entsprechendes Sachgebiet bislang in keinem gültigen anderen Anerkennungsbescheid gemäß § 24b GGBG aufscheinen, und
+- 3. Einsatz von Lehrpersonen, die für ein entsprechendes Sachgebiet bislang in keinem gültigen anderen Anerkennungsbescheid gemäß § 31 GGBG aufscheinen, und
 - 4. Änderungen bei den Namen der zeichnungsberechtigten Personen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40066411","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
+<!-- {"label":"§ 29","id":"NOR40147404","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
 
 **Qualifikationen des Veranstalters**
 § 29. In den Unterlagen, die den Anträgen auf Anerkennung beizufügen sind, sind Nachweise über folgende Qualifikationen des Veranstalters zu erbringen:
 - 1. Erfüllung der Voraussetzungen im Sinne von § 8 und Fehlen von Ausschließungsgründen im Sinne von § 13 der Gewerbeordnung 1994, BGBl. Nr. 194 und
-- 2. Erfüllung der Voraussetzungen gemäß § 24b Abs. 2 GGBG.
+- 2. Erfüllung der Voraussetzungen gemäß § 31 Abs. 2 GGBG.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40066412","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
@@ -590,7 +627,7 @@ Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses
 - 2. von einer Ausbildungsgenehmigung gemäß § 46 Luftfahrtgesetz (LFG), BGBl. Nr. 253/1957 in der jeweils geltenden Fassung erfasst sind.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40066421","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
+<!-- {"label":"§ 39","id":"NOR40147405","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
 
 **Anerkennung der Schulungsveranstalter**
 § 39. (1) Die Anerkennung betrifft Lehrgänge, soweit sie nicht unter § 38 Abs. 4 Z 1 oder 2 fallen, für Personal, das:
@@ -617,19 +654,19 @@ Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses
 - 2. detaillierte(s) Schulungsprogramm(e) samt Lehrplänen, Zeitplänen und Prüfungsprogrammen,
 - 3. Lehrmittel, bei e-Learning: entsprechendes Lernprogramm,
 - 4. Bedingungen für die Teilnahme an der Schulung und Prüfung, wie die Anzahl der Teilnehmer und die Sprache.
-(4) Der Veranstalter hat der Behörde, die den Anerkennungsbescheid erlassen hat, unverzüglich jede Änderung hinsichtlich im Spruch des Anerkennungsbescheides gemäß Abs. 2 enthaltener Angaben mitzuteilen. Nachstehende Änderungen erfordern die Erlassung eines Bescheides über die Änderung der Anerkennung gemäß § 24c GGBG:
+(4) Der Veranstalter hat der Behörde, die den Anerkennungsbescheid erlassen hat, unverzüglich jede Änderung hinsichtlich im Spruch des Anerkennungsbescheides gemäß Abs. 2 enthaltener Angaben mitzuteilen. Nachstehende Änderungen erfordern die Erlassung eines Bescheides über die Änderung der Anerkennung gemäß § 33 GGBG:
 - 1. Änderung des Namens des Veranstalters,
 - 2. Änderung des Umfangs der Anerkennung und
-- 3. Einsatz von Lehrpersonen, die für ein entsprechendes Sachgebiet bislang in keinem gültigen anderen Anerkennungsbescheid gemäß § 24c GGBG aufscheinen, und
+- 3. Einsatz von Lehrpersonen, die für ein entsprechendes Sachgebiet bislang in keinem gültigen anderen Anerkennungsbescheid gemäß § 33 GGBG aufscheinen, und
 - 4. Änderungen bei den Namen der zeichnungsberechtigten Personen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40066422","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
+<!-- {"label":"§ 40","id":"NOR40147406","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
 
 **Qualifikationen des Veranstalters**
 § 40. In den Unterlagen, die den Anträgen auf Anerkennung beizufügen sind, sind Nachweise über folgende Qualifikationen des Veranstalters zu erbringen:
 - 1. Erfüllung der Voraussetzungen im Sinne von § 8 und Fehlen von Ausschließungsgründen im Sinne von § 13 der Gewerbeordnung 1994, BGBl. Nr. 194 und
-- 2. Erfüllung der Voraussetzungen gemäß § 24c Abs. 2 GGBG.
+- 2. Erfüllung der Voraussetzungen gemäß § 33 Abs. 2 GGBG.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40066423","since":"2005-10-01","amended_by":"BGBl. II Nr. 214/2005"} -->
@@ -733,7 +770,49 @@ Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses
 § 50. Mit dieser Verordnung wird die Richtlinie 2010/61/EU zur erstmaligen Anpassung der Anhänge der Richtlinie 2008/68/EG des Europäischen Parlaments und des Rates über die Beförderung gefährlicher Güter im Binnenland an den wissenschaftlichen und technischen Fortschritt, ABl. Nr. L 233 vom 03.09.2010 S. 27, in österreichisches Recht umgesetzt.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40142069","since":"2005-10-01","amended_by":"BGBl. II Nr. 277/2012"} -->
+<!-- {"label":"§ 51","id":"NOR40147407","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
 
 **In-Kraft-Treten**
-§ 51. Die Änderungen dieser Verordnung durch die Verordnung BGBl. II Nr. 214/2005 treten mit 1. Oktober 2005 in Kraft.
+§ 51. (1) Die Änderungen dieser Verordnung durch die Verordnung BGBl. II Nr. 214/2005 treten mit 1. Oktober 2005 in Kraft.
+(2) Die Änderungen dieser Verordnung durch die Verordnung BGBl. II Nr. 43/2013 treten mit 1. Jänner 2013 in Kraft.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR40147409","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
+
+**Übergangsbestimmungen**
+§ 52. Im Jänner 2013 dürfen Veranstalter von Gefahrgutlenker-Schulungen, die noch keinen Zugang zum elektronischen Bestellsystem gemäß § 23c haben, die vorläufige Bescheinigung ohne dessen Nutzung nach dem vom Bundesministerium für Verkehr, Innovation und Technologie auf seiner Homepage publizierten Muster ausstellen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40147410","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
+
+**Vorläufige**
+**ADR-SCHULUNGSBESCHEINIGUNG FÜR FAHRZEUGFÜHRER**
+**für Beförderungen innerhalb Österreichs**
+NR. DER BESCHEINIGUNG: ......................................................................................................................
+NAME: ............................................................................................................................................................
+VORNAME(N): ..............................................................................................................................................
+GEBURTSDATUM (TT/MM/JJJJ): ..............................................................................................................
+STAATSANGEHÖRIGKEIT: .......................................................................................................................
+AUSSTELLERBEZEICHNUNG: ..................................................................................................................
+| GÜLTIG FÜR KLASSE(N) ODER UN-NUMMERN: |
+| IN TANKS1) | AUSGENOMMEN IN TANKS1) |
+| 1 | 1 |
+| 2 | 2 |
+| 3 | 3 |
+| 4.1, 4.2, 4.3 | 4.1, 4.2, 4.3 |
+| 5.1, 5.2 | 5.1, 5.2 |
+| 6.1, 6.2 | 6.1, 6.2 |
+| 7 | 7 |
+| 8 | 8 |
+| 9 | 9 |
+| 1) Nicht zutreffendes ist zu streichen. |
+| ................................................................................ | .................................................................................. |
+| Zeichnungsberechtigte(r) (§ 15 (2) Z 4 GGBV): | Bescheinigungswerber(in): |
+| Prüfungsdatum, Name, Unterschrift | Unterschrift |
+**Hinweise für Bescheinigungswerber:**
+– Diese vorläufige Bescheinigung gilt nur für Beförderungen innerhalb Österreichs und nur in Verbindung mit einem amtlichen Lichtbildausweis bis zum Erhalt der Bescheinigung im Kartenformat, längstens jedoch für die Dauer von vier Wochen ab dem Datum der Prüfung.
+– Mit Ihrer Unterschrift bestätigen Sie die richtige Wiedergabe Ihrer persönlichen Daten und stimmen der Überlassung der für die Bescheinigung im Kartenformat erforderlichen Daten an den Hersteller ausschließlich zu diesem Zweck zu.
+– Sollten Sie die Schulungsbescheinigung im Kartenformat bestellt, 14 Tage nach Abschluss der Ausbildung aber noch nicht erhalten haben, werden Sie ersucht, sich mit Ihrem Schulungsveranstalter in Verbindung zu setzen.
+Als Zustelladresse haben Sie angegeben:
+..........................................................................................................................................................................
+– Unabhängig von den genannten Fristen gilt diese vorläufige Bescheinigung als Bestätigung der Schulung und Prüfung gegenüber anderen Schulungsveranstaltern, wenn Sie bei diesen noch Aufbaukurse planen und die Bescheinigung erst über den gesamten Schulungsumfang ausgestellt werden soll.
