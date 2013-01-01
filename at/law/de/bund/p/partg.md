@@ -89,6 +89,49 @@ mit dem Ziel ihren Namen, ihr Erscheinungsbild, ihre Tätigkeiten oder ihre Leis
 (_________________
 Anm. 1: siehe dazu § 14 Valorisierungsregel)
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40140603","since":"2013-01-01"} -->
+
+**3. Abschnitt**
+**Rechenschaftspflicht**
+**Rechenschaftsbericht**
+§ 5. (1) Jede politische Partei hat über die Art ihrer Einnahmen und Ausgaben jährlich mit einem Rechenschaftsbericht öffentlich Rechenschaft zu geben. Dieser Bericht hat auch jene Gliederungen der politischen Partei zu erfassen, die keine eigene Rechtspersönlichkeit besitzen. Der Rechenschaftsbericht unterteilt sich in zwei Berichtsteile, wobei im ersten Teil die Einnahmen und Ausgaben der Bundesorganisation und im zweiten Teil jene ihrer territorialen Gliederungen (Landes-, Bezirks-, Gemeindeorganisationen) auszuweisen sind, und zwar unabhängig davon, ob diese eigene Rechtspersönlichkeit besitzen oder selbst Parteien im Sinne des § 1 sind. Der Berichtsteil über die Bezirks- und Gemeindeorganisationen umfasst abweichend von Abs. 4 und 5 eine Gegenüberstellung der Gesamtsumme der Einnahmen und Ausgaben. Die Erstellung des jeweiligen Berichtsinhaltes obliegt der betreffenden Parteiorganisation. Soweit eine politische Partei nach § 1 als territoriale Gliederung bereits von einem Rechenschaftsbericht nach dem dritten Satz erfasst ist, gilt ihre Rechenschaftspflicht als erfüllt.
+(1a) Dem Rechenschaftsbericht ist eine Auflistung der Bezeichnungen jener territorialen Gliederungen (Landes-, Bezirks-, Gemeindeorganisationen) anzuschließen, welche im zweiten Teil des Berichts Berücksichtigung finden.
+(2) Dieser Rechenschaftsbericht muss von zwei nicht durch Kanzleigemeinschaft verbundenen Wirtschaftsprüfern (§ 9) überprüft und unterzeichnet werden (§ 8). Die Wirtschaftsprüfer werden vom Rechnungshof für fünf Jahre aus einem Fünfervorschlag der jeweiligen politischen Partei bestellt. Eine unmittelbar darauffolgende Wiederbestellung ist unzulässig.
+(3) Der Nachweis hinsichtlich der Beschränkung der Wahlwerbungsausgaben (§ 4 Abs. 1) ist im das Wahljahr betreffenden Rechenschaftsbericht in einem eigenen Abschnitt auszuweisen. Weitergehende landesgesetzlich geregelte Rechenschaftspflichten bleiben unberührt.
+(4) Der Rechenschaftsbericht hat zumindest folgende Einnahmen- und Ertragsarten gesondert auszuweisen:
+- 1. Mitgliedsbeiträge,
+- 2. Zahlungen von nahestehenden Organisationen,
+- 3. Fördermittel,
+- 4. Beiträge der der jeweiligen Partei angehörenden Mandatare und Funktionäre,
+- 5. Erträge aus parteieigener wirtschaftlicher Tätigkeit,
+- 6. Erträge aus Unternehmensbeteiligungen,
+- 7. Einnahmen aus sonstigem Vermögen,
+- 8. Spenden (mit Ausnahme der Z 11 und 12),
+- 9. Erträge aus Veranstaltungen, aus der Herstellung und dem Vertrieb von Druckschriften sowie ähnliche sich unmittelbar aus der Parteitätigkeit ergebende Erträge,
+- 10. Einnahmen aus Sponsoring und Inseraten,
+- 11. Einnahmen in Form kostenlos oder ohne entsprechende Vergütung zur Verfügung gestellten Personals (lebende Subventionen),
+- 12. Sachleistungen,
+- 13. Aufnahme von Krediten,
+- 14. sonstige Erträge und Einnahmen, wobei solche von mehr als 5 vH der jeweiligen Jahreseinnahmen gesondert auszuweisen sind.
+(5) Der Rechenschaftsbericht hat zumindest folgende Ausgabenarten gesondert auszuweisen:
+- 1. Personal,
+- 2. Büroaufwand und Anschaffungen, ausgenommen geringwertige Wirtschaftsgüter,
+- 3. Sachaufwand für Öffentlichkeitsarbeit einschließlich Presseerzeugnisse,
+- 4. Veranstaltungen,
+- 5. Fuhrpark,
+- 6. sonstiger Sachaufwand für Administration,
+- 7. Mitgliedsbeiträge und internationale Arbeit,
+- 8. Rechts-, Prüfungs- und Beratungskosten,
+- 9. Kreditkosten und Kreditrückzahlungen,
+- 10. Ausgaben für Reisen und Fahrten,
+- 11. Zahlungen an Unternehmensbeteiligungen,
+- 12. Zahlungen an nahestehende Organisationen,
+- 13. Unterstützung eines Wahlwerbers für die Wahl des Bundespräsidenten,
+- 14. sonstige Aufwandsarten, wobei solche in der Höhe von mehr als 5 vH der jeweiligen Jahresausgaben gesondert auszuweisen sind.
+(6) Dem Rechenschaftsbericht ist eine Liste jener Unternehmen anzuschließen, an denen die Partei und/oder eine ihr nahestehende Organisation und/oder eine Gliederung der Partei, die eigene Rechtspersönlichkeit besitzt, mindestens 5 vH direkte Anteile oder 10 vH indirekte Anteile oder Stimmrechte hält. Nahestehende Organisationen und Gliederungen der Partei, die eigene Rechtpersönlichkeit besitzen, haben dazu der politischen Partei die erforderlichen vollständigen und korrekten Angaben zu übermitteln. Soweit diese Angaben bereits einer übergeordneten territorialen Gliederung einer politischen Partei übermittelt wurden, gilt die Übermittlungspflicht als erfüllt. Der Rechnungshof hat diese ihm bekannt gegebenen Unternehmen den seiner Kontrolle unterliegenden Rechtsträgern mitzuteilen und diese Rechtsträger aufzufordern, ihm binnen eines Monats den Gesamtbetrag der zwischen den Rechtsträgern und jedem einzelnen der angeführten Unternehmen im Berichtszeitraum des Rechenschaftsberichtes abgeschlossenen Rechtsgeschäfte bekannt zu geben.
+(7) Jede politische Partei hat bis zum 30. September des folgenden Jahres den Rechenschaftsbericht samt Spenden-, Sponsoring- und Inseratenlisten und Liste der Beteiligungsunternehmen gemäß Abs. 6 dem Rechnungshof zu übermitteln. Nahestehende Organisationen und Gliederungen der Partei, die eigene Rechtpersönlichkeit besitzen, sowie Abgeordnete und Wahlwerber, die auf einem von der politischen Partei eingebrachten Wahlvorschlag kandidiert haben, haben dazu der politischen Partei die für die Spenden-, Sponsoring- und Inseratenlisten erforderlichen vollständigen und korrekten Angaben zu übermitteln. Die im ersten Satz genannte Frist kann vom Rechnungshof im Falle eines begründeten Ersuchens der politischen Partei um bis 4 Wochen verlängert werden.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40140604","since":"2012-07-01"} -->
 
@@ -134,6 +177,18 @@ Anm. 1: siehe dazu § 14 Valorisierungsregel)
 (3) Die Verpflichtung zur Angabe der Einnahmen aus Sponsoring (§ 2 Z 6) und Inseraten (§ 2 Z 7) besteht auch für alle Gliederungen einer Partei, für Abgeordnete und Wahlwerber, die auf einem von der politischen Partei eingebrachten Wahlvorschlag kandidiert haben, und für nahestehende Organisationen, ausgenommen jener im Sinne des § 4a Abs. 2 Z 3 Einkommensteuergesetz 1988, BGBl. Nr. 400, sowie Einrichtungen, die der Förderung des Breitensports dienen.
 (4) (Verfassungsbestimmung) Abweichend von Abs. 1 bis 3 können durch die Landesgesetzgebung strengere Vorschriften erlassen werden.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR40140606","since":"2013-01-01"} -->
+
+**4. Abschnitt**
+**Kontrolle der Rechenschaftspflicht**
+**Prüfung und Kontrolle**
+§ 8. (1) Die Prüfung der Rechenschaftsberichte hat sich darauf zu erstrecken, ob die Vorschriften dieses Bundesgesetzes eingehalten worden sind. Die Prüfung ist so anzulegen, dass rechnerische Unrichtigkeiten und Verstöße gegen dieses Gesetz bei gewissenhafter Berufsausübung erkannt werden.
+(2) Der Prüfer kann von den Organen oder von diesen dazu ermächtigten Personen alle Aufklärungen und Nachweise verlangen, welche die sorgfältige Erfüllung seiner Prüfungspflicht erfordert. Es ist ihm insoweit auch zu gestatten, die Unterlagen für die Zusammenstellung des Rechenschaftsberichts, die Bücher und Schriftstücke sowie die Kassen- und Vermögensbestände zu prüfen.
+(3) Das Ergebnis der Prüfung ist in einem schriftlichen Prüfungsbericht niederzulegen, der den Leitungsorganen der Partei zu übergeben ist.
+(4) Sind nach dem abschließenden Ergebnis der Prüfung keine Einwendungen zu erheben, so hat der Prüfer durch einen Vermerk zu bestätigen, dass nach pflichtgemäßer Prüfung auf Grund der Bücher der politischen Partei sowie der von den Leitungsorganen oder den vertretungsbefugten Personen erteilten Aufklärungen und Nachweise der Rechenschaftsbericht in dem geprüften Umfang den Vorschriften dieses Gesetzes entspricht. Sind Einwendungen zu erheben, so hat der Prüfer in seinem Prüfungsvermerk die Bestätigung zu versagen oder einzuschränken.
+(5) Der Prüfungsvermerk ist auf dem Rechenschaftsbericht anzubringen. Der Rechenschaftsbericht ist dem Rechnungshof zu übermitteln.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40140607","since":"2012-07-01"} -->
 
@@ -148,7 +203,7 @@ Anm. 1: siehe dazu § 14 Valorisierungsregel)
 (5) Die Bestimmungen des Wirtschaftstreuhandberufsgesetzes, BGBl. I Nr. 58/1999, bleiben unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40140608","since":"2012-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40140609","since":"2013-01-01"} -->
 
 **Prüfung durch den Rechnungshof und Sanktionen**
 § 10. (1) bis (6) (Anm.: Tritt mit 1.1.2013 in Kraft.)
