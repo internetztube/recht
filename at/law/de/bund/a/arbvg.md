@@ -1097,15 +1097,14 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 § 98. Der Betriebsinhaber hat den Betriebsrat über den künftigen Bedarf an Arbeitnehmern und die im Zusammenhang damit in Aussicht genommenen personellen Maßnahmen rechtzeitig zu unterrichten.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12097072","since":"1988-07-01","amended_by":"BGBl. Nr. 196/1988"} -->
+<!-- {"label":"§ 99","id":"NOR40143021","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
-**Mitwirkung bei der Einstellung**
-**von Arbeitnehmern**
+**Mitwirkung bei der Einstellung von Arbeitnehmern**
 § 99. (1) Der Betriebsrat kann dem Betriebsinhaber jederzeit die Ausschreibung eines zu besetzenden Arbeitsplatzes vorschlagen.
 (2) Sobald dem Betriebsinhaber die Zahl der aufzunehmenden Arbeitnehmer, deren geplante Verwendung und die in Aussicht genommenen Arbeitsplätze bekannt sind, hat er den Betriebsrat jener Gruppe, welcher die Einzustellenden angehören würden, darüber zu informieren.
 (3) Hat der Betriebsrat im Zusammenhang mit der Information nach Abs. 2 eine besondere Information (Beratung) über einzelne Einstellungen verlangt, hat der Betriebsinhaber eine besondere Information (Beratung) vor der Einstellung durchzuführen. Das gleiche gilt, wenn eine Information nach Abs. 2 nicht stattgefunden hat. Wenn bei Durchführung einer Beratung die Entscheidung über die Einstellung nicht rechtzeitig erfolgen könnte, ist die Beratung nach erfolgter Einstellung durchzuführen.
 (4) Jede erfolgte Einstellung eines Arbeitnehmers ist dem Betriebsrat unverzüglich mitzuteilen. Diese Mitteilung hat Angaben über die vorgesehene Verwendung und Einstufung des Arbeitnehmers, den Lohn oder Gehalt sowie eine allfällige vereinbarte Probezeit oder Befristung des Arbeitsverhältnisses zu enthalten.
-(5) Der Betriebsrat ist vor der beabsichtigten Aufnahme der Beschäftigung von überlassenen Arbeitskräften zu informieren; auf Verlangen ist eine Beratung durchzuführen. Von der Aufnahme einer solchen Beschäftigung ist der Betriebsrat unverzüglich in Kenntnis zu setzen. Auf Verlangen ist ihm mitzuteilen, welche Vereinbarungen hinsichtlich des zeitlichen Arbeitseinsatzes der überlassenen Arbeitskräfte und hinsichtlich der Vergütung für die Überlassung mit dem Überlasser getroffen wurden. Die §§ 89 bis 92 sind sinngemäß anzuwenden.
+(5) Der Betriebsrat ist vor der beabsichtigten Aufnahme der Beschäftigung von überlassenen Arbeitskräften zu informieren; auf Verlangen ist eine Beratung durchzuführen. Von der Aufnahme einer solchen Beschäftigung ist der Betriebsrat unverzüglich in Kenntnis zu setzen. Auf Verlangen ist ihm mitzuteilen, welche Vereinbarungen hinsichtlich des zeitlichen Arbeitseinsatzes der überlassenen Arbeitskräfte und hinsichtlich der Vergütung für die Überlassung mit dem Überlasser getroffen wurden. Die §§ 89 bis 92b sind sinngemäß anzuwenden.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR12097074","since":"1974-07-01"} -->

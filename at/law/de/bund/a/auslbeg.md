@@ -38,7 +38,7 @@ language_status: "official"
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 25/2011)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40127889","since":"2011-07-01","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40142980","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Als Ausländer im Sinne dieses Bundesgesetzes gilt, wer nicht die österreichische Staatsbürgerschaft besitzt.
@@ -47,11 +47,11 @@ language_status: "official"
 - b) in einem arbeitnehmerähnlichen Verhältnis,
 - c) in einem Ausbildungsverhältnis, einschließlich der Tätigkeiten nach § 3 Abs. 5,
 - d) nach den Bestimmungen des § 18 oder
-- e) überlassener Arbeitskräfte im Sinne des § 3 Abs. 4 des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr. 196/1988.
+- e) überlassener Arbeitskräfte im Sinne des § 3 Abs. 1 und 4 des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr. 196/1988, und des § 5a Abs. 1 des Landarbeitsgesetzes 1984, BGBl. Nr. 287.
 (3) Den Arbeitgebern gleichzuhalten sind
 - a) in den Fällen eines arbeitnehmerähnlichen Beschäftigungsverhältnisses (Abs. 2 lit. b) der Vertragspartner,
 - b) in den Fällen des Abs. 2 lit. c und d der Inhaber des Betriebes, in dem der Ausländer beschäftigt wird, sofern nicht lit. d gilt, oder der Veranstalter,
-- c) in den Fällen des Abs. 2 lit. e auch der Beschäftiger im Sinne des § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes und
+- c) in den Fällen des Abs. 2 lit. e auch der Beschäftiger im Sinne des § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes und des § 5a Abs. 3 des Landarbeitsgesetzes 1984 und
 - d) der ausländische Dienstleistungserbringer, dem eine EU-Entsendebestätigung nach Maßgabe des § 18 Abs. 12 auszustellen ist.
 (4) Für die Beurteilung, ob eine Beschäftigung im Sinne des Abs. 2 vorliegt, ist der wahre wirtschaftliche Gehalt und nicht die äußere Erscheinungsform des Sachverhaltes maßgebend. Eine Beschäftigung im Sinne des Abs. 2 liegt insbesondere auch dann vor, wenn
 - 1. ein Gesellschafter einer Personengesellschaft zur Erreichung des gemeinsamen Gesellschaftszweckes oder
@@ -101,7 +101,7 @@ beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Verrichten Aus
 (10) Die Anzeigebestätigung gemäß Abs. 5 ist zu widerrufen, wenn der Antragsteller anläßlich der Anzeige des Volontariates oder des Ferial- oder Berufspraktikums über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat oder wenn der Ausländer Tätigkeiten verrichtet, die nicht einem Volontariat gemäß Abs. 5 oder Abs. 9 oder dem von der Bildungseinrichtung vorgeschriebenen Ferial- oder Berufspraktikum entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40127891","since":"2011-07-01","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"§ 4","id":"NOR40142981","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Abschnitt II**
 **Beschäftigungsbewilligung**
@@ -130,11 +130,11 @@ es sei denn, er macht glaubhaft, dass die Kündigung oder die Ablehnung der Eins
 - 7. der Ausländer Betriebsentsandter ist (§ 18) oder
 - 8. der Ausländer Rotationsarbeitskraft ist (§ 2 Abs. 10) oder
 - 9. der Ausländer gemäß § 69a NAG besonderen Schutz genießt oder
-- 10. für den Ausländer bereits eine Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes vorliegt oder
+- 10. für den Ausländer bereits eine Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes oder gemäß § 40a Abs. 2 des Landarbeitsgesetzes 1984 vorliegt oder
 - 11. die Beschäftigung aufgrund einer zwischenstaatlichen Vereinbarung ausgeübt werden soll oder
 - 12. der Ausländer einer Personengruppe angehört, für die auch nach Überziehung der Bundeshöchstzahl eine Beschäftigungsbewilligung erteilt werden darf (Abs. 4 und § 14 Abs. 3).
 (4) Nach Überziehung der Bundeshöchstzahl dürfen weitere Beschäftigungsbewilligungen nur mehr für Ausländer erteilt werden, die Anspruch auf Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609, haben oder aufgrund eines Bundesgesetzes, allgemein anerkannter Regeln des Völkerrechts oder sonstiger zwischenstaatlicher Vereinbarungen oder aufgrund einer Verordnung gemäß § 14 Abs. 3 zu einer Beschäftigung zuzulassen sind.
-(5) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes entfallen die Arbeitsmarktprüfung nach Abs. 1 und die Anhörung der kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer, des Regionalbeirates und des Landesdirektoriums (§ 20 Abs. 2 und 3).
+(5) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes oder gemäß § 40a Abs. 2 des Landarbeitsgesetzes 1984 entfallen die Arbeitsmarktprüfung nach Abs. 1 und die Anhörung der kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer, des Regionalbeirates und des Landesdirektoriums (§ 20 Abs. 2 und 3).
 (6) Bei der Beschäftigung eines Gesellschafters gemäß § 2 Abs. 4 gilt Abs. 1 Z 2 nur dann als erfüllt, wenn die Beschäftigung die Lohn- und Arbeitsbedingungen inländischer Arbeitnehmer nicht gefährdet. Eine Gefährdung ist anzunehmen, wenn die Einkünfte des Gesellschafters, beginnend mit der Aufnahme seiner Tätigkeit, unter dem ortsüblichen Entgelt inländischer Arbeitnehmer liegen, die eine vergleichbare Tätigkeit ausüben.
 (7) Die Arbeitsmarktprüfung gemäß Abs. 1 und 2 entfällt bei
 - 1. Familienangehörigen gemäß Abs. 3 Z 4, sofern sie bereits zwölf Monate rechtmäßig im Bundesgebiet niedergelassen sind,
