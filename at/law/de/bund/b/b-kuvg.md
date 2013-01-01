@@ -334,7 +334,7 @@ Ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl. II Nr.
 (3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40137788","since":"2012-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40145263","since":"2013-01-01","amended_by":"BGBl. II Nr. 441/2012"} -->
 
 **Allgemeine Beiträge**
 § 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,70 % der Beitragsgrundlage (§ 19) zu leisten.
@@ -747,7 +747,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (2) Der Anspruch auf Kostenersatz gemäß § 59 Abs. 1 und 3 sowie gemäß § 69 Abs. 6 und auf Pflegekostenzuschüsse gemäß § 68a steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40021448","since":"2002-01-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 51","id":"NOR40150980","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **ABSCHNITT II**
 **Leistungen der Krankenversicherung**
@@ -829,7 +829,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40114676","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 56","id":"NOR40146680","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -864,8 +864,9 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - b) zu den im § 4 Abs. 2 Z 2 GSVG genannten Personen gehört oder
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht oder
-- e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
-(10) Eine im Abs. 2 Z 1, Abs. 3 Z 3 sowie Abs. 6 bis 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet, oder eine Pension auf Grund dieser Erwerbstätigkeit bezieht; dies gilt entsprechend für eine Beschäftigung bei einer internationalen Organisation und den Bezug einer Pension auf Grund dieser Beschäftigung.
+- e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht oder
+- f) einer Berufsgruppe angehörte, die nach § 5 Abs. 1 auch von der Pflichtversicherung in der Krankenversicherung ausgenommen ist, und eine Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung aus einer Einrichtung ihrer gesetzlichen beruflichen Vertretung bezieht. Besondere Pensionsleistungen nach den §§ 20c, 20d und 20e FSVG gelten als Versorgungsleistungen.
+(10) Eine im Abs. 2 und Abs. 3 sowie Abs. 6 bis 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet, oder eine Pension auf Grund dieser Erwerbstätigkeit bezieht; dies gilt entsprechend für eine Beschäftigung bei einer internationalen Organisation und den Bezug einer Pension auf Grund dieser Beschäftigung.
 (11) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
 - 2. ständig in Hausgemeinschaft leben.
@@ -1048,7 +1049,7 @@ für 2018: 19,91 €
 für 2019: 20,31 €)
 
 ## § 65b
-<!-- {"label":"§ 65b","id":"NOR12095542","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 65b","id":"NOR40150981","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Gesundheitsförderung**
 § 65b. (1) Die Versicherungsanstalt als Träger der Krankenversicherung hat allgemein über Gesundheitsgefährdung und über die Verhütung von Krankheiten und Unfällen – ausgenommen Dienstunfälle – aufzuklären sowie darüber zu beraten, wie Gefährdungen vermieden und Krankheiten sowie Unfälle – ausgenommen Dienstunfälle – verhütet werden können.
@@ -1089,12 +1090,13 @@ für 2019: 20,31 €)
 § 68a. Zu den Kosten einer anderweitigen Inanspruchnahme der Anstaltspflege gebührt ein Pflegekostenzuschuss. Dieser ist für Versicherte, die in einer Krankenanstalt nach § 149 Abs. 3 erster Satz ASVG, mit der kein Vertrag besteht, aufgenommen wurden, vom Fonds nach § 149 Abs. 3 zweiter Satz ASVG im Namen der Sozialversicherung in der Höhe zu leisten, die sich aus der Anwendung des § 149 Abs. 3 vorletzter Satz ASVG ergibt. In allen übrigen Fällen ist der Pflegekostenzuschuss in der Satzung der Versicherungsanstalt in dem Ausmaß festzusetzen, der dem Durchschnitt der vom Fonds pro Verpflegstag aufzuwendenden Mittel entspricht.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40110475","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 69","id":"NOR40146681","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Zahnbehandlung und Zahnersatz**
 § 69. (1) Zahnbehandlung ist nach Maßgabe der Bestimmungen der Satzung zu gewähren. Als Leistungen der Zahnbehandlung kommen chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen, letztere soweit sie zur Verhütung von schweren Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind, in Betracht.
 (2) Die Versicherungsanstalt hat den unentbehrlichen Zahnersatz zu gewähren.
-(3) Zahnbehandlung und Zahnersatz werden als Sachleistungen durch Vertragszahnärzte/ Vertragszahnärztinnen oder Vertrags-Gruppenpraxen, Wahlzahnärzte/Wahlzahnärztinnen oder Wahl-Gruppenpraxen, Vertragsdentisten/Vertragsdentistinnen, Wahldentisten/Wahldentistinnen sowie in eigenen Einrichtungen (Ambulatorien) der Versicherungsanstalt und in Vertragseinrichtungen gewährt. § 63 Abs. 2 gilt hiebei entsprechend. Insoweit Zuzahlungen zu den Leistungen der Zahnbehandlung und des Zahnersatzes vorgesehen sind, müssen diese in den Zahnambulatorien und bei den freiberuflich tätigen Vertragszahnärzten/Vertragszahnärztinnen und Vertragsdentisten/Vertragsdentistinnen sowie bei den Vertrags-Gruppenpraxengleich hoch sein. In gesamtvertraglichen Vereinbarungen (§§ 341, 343c Abs. 1 Z 1 ASVG) nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die Gegenstand des letztgültigen Vertrages gemäß § 341 bzw. § 343c Abs. 1 Z 1 ASVG sind oder waren sowie Maßnahmen zur Vorbeugung von Erkrankungen der Zähne, des Mundes und der Kiefer einschließlich der dazugehörigen Gewebe. Für derartige vorbeugende Maßnahmen sind in der Satzung des Versicherungsträgers kostendeckende Kostenbeiträge der/des Versicherten vorzusehen.
+(3) Zahnbehandlung und Zahnersatz werden als Sachleistungen durch Vertragszahnärzte/Vertragszahnärztinnen oder Vertrags-Gruppenpraxen, Wahlzahnärzte/Wahlzahnärztinnen oder Wahl-Gruppenpraxen, Vertragsdentisten/Vertragsdentistinnen, Wahldentisten/Wahldentistinnen, in eigens hiefür ausgestatteten Einrichtungen (Ambulatorien) der Versicherungsanstalt oder in Vertragseinrichtungen gewährt. § 63 Abs. 2 erster und zweiter Satz gelten entsprechend. Insoweit Behandlungsbeiträge zu den Leistungen der Zahnbehandlung und des Zahnersatzes vorgesehen sind, müssen diese in den Zahnambulatorien der Versicherungsanstalt und bei den freiberuflich tätigen Vertragszahnärzten/Vertragszahnärztinnen und Vertragsdentisten/Vertragsdentistinnen sowie bei den Vertrags-Gruppenpraxen gleich hoch sein. Werden in Zahnambulatorien der Versicherungsanstalt Leistungen, die nicht Gegenstand des Gesamtvertrages oder der Satzung sind oder waren, sowie Maßnahmen zur Vorbeugung von Erkrankungen der Zähne, des Mundes und der Kiefer einschließlich der dazugehörigen Gewebe erbracht, so sind dafür Kostenbeiträge der Versicherten vorzusehen. Diese Beiträge sind kostendeckend festzusetzen und auf der Homepage der Versicherungsanstalt sowie durch Aushang im Zahnambulatorium der Versicherungsanstalt zu veröffentlichen.
+(3a) Die Versicherungsanstalt darf in den Zahnambulatorien im Bereich des festsitzenden Zahnersatzes keine kosmetischen Luxusleistungen, ebenso keine umfangreichen festsitzenden Zahnersatzkonstruktionen erbringen, die als Gesamtarbeit wegen ihrer Größe ein außergewöhnliches Risiko darstellen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 171/2004)
 (5) Bei der Inanspruchnahme der Zahnbehandlung (der Gewährung des Zahnersatzes) als Sachleistung hat der Versicherte einen Behandlungsbeitrag zu entrichten. § 63 Abs. 4 ist entsprechend anzuwenden, wobei im Falle der Inanspruchnahme skelettierter Metallprothesen einschließlich der Klammerzähne sowie von kieferorthopädischen Behandlungen die Satzung auch einen höheren Behandlungsbeitrag vorsehen kann.
 (6) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt zur Erbringung der Sachleistung der Zahnbehandlung (des Zahnersatzes) in Anspruch, so gebührt ihm der Ersatz der Kosten einer anderweitigen Zahnbehandlung (der anderweitigen Beschaffung eines unentbehrlichen Zahnersatzes) in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. § 59 ist entsprechend anzuwenden.
@@ -1141,7 +1143,7 @@ für 2019: 20,31 €)
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 66 Abs. 4 bezeichneten Einrichtungen oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation dient, untergebracht ist.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12095552","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 72","id":"NOR40150982","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Krankheitsverhütung**
 § 72. (1) Zur Verhütung des Eintrittes und der Verbreitung von Krankheiten können als freiwillige Leistungen insbesondere gewährt werden:
@@ -1277,7 +1279,7 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 53 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 101).
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12117809","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 90","id":"NOR40146682","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Dienstunfall**
 § 90. (1) Dienstunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit dem die Versicherung begründenden Dienstverhältnis oder mit der die Versicherung begründenden Funktion ereignen.
@@ -1290,7 +1292,7 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 - 6. auf einem Weg von der Dienststätte, den der Versicherte zurücklegt, um während der Dienstzeit, einschließlich der in der Dienstzeit liegenden gesetzlichen sowie kollektivvertraglich oder betrieblich vereinbarten Arbeitspausen, in der Nähe der Dienststätte oder in seiner Wohnung lebenswichtige persönliche Bedürfnisse zu befriedigen, anschließend auf dem Weg zurück zur Dienststätte sowie bei dieser Befriedigung der lebensnotwendigen Bedürfnisse, sofern sie in der Nähe der Dienststätte, jedoch außerhalb der Wohnung des Versicherten erfolgt;
 - 7. auf einem mit der unbaren Überweisung des Entgelts zusammenhängenden Weg von der Dienststätte oder der Wohnung zu einem Geldinstitut zum Zweck der Behebung des Entgelts und anschließend auf dem Weg zurück zur Dienststätte oder zur Wohnung;
 - 8. auf einem Weg zur oder von der Dienststätte, der im Rahmen einer Fahrgemeinschaft von Dienststättenangehörigen oder Versicherten zurückgelegt worden ist, die sich auf einem in der Z. 1 genannten Weg befinden;
-- 9. auf einem Weg eines (einer) Versicherten zur oder von der Dienststätte (Z 1) zu einem Kindergarten (Kindertagesstätte, fremde Obhut) oder zu einer Schule, um das Kind (§ 105 Abs. 2) oder den Schüler (die Schülerin) (§ 8 Abs. 1 Z 3 lit. h des Allgemeinen Sozialversicherungsgesetzes) eines (einer) Versicherten dorthin zu bringen oder von dort abzuholen, wenn dem (der) Versicherten die gesetzliche Aufsicht obliegt.
+- 9. auf einem Weg eines (einer) Versicherten zur oder von der Dienststätte (Z 1) mit dem Zweck, ein Kind zu einer Kinderbetreuungseinrichtung, zur Tagesbetreuung, in fremde Obhut oder zu einer Schule zu bringen oder von dort abzuholen, sofern ihm/ihr für das Kind eine Aufsichtspflicht zukommt.
 (3) Verbotswidriges Handeln schließt die Annahme eines Dienstunfalles nicht aus.
 
 ## § 91
@@ -1898,7 +1900,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Falle auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens der Versicherungsanstalt einzuleiten.
 
 ## § 147a
-<!-- {"label":"§ 147a","id":"NOR40021534","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 147a","id":"NOR40150983","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Zustimmung der Kontrollversammlung**
 § 147a. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
@@ -1945,7 +1947,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Landesstellenausschüsse und der Ausschüsse des Vorstandes mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 149b Abs. 1 Z 1 oder 3 angehören. Abs. 3 dritter Satz ist anzuwenden.
 
 ## § 149b
-<!-- {"label":"§ 149b","id":"NOR40011945","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 149b","id":"NOR40151016","since":"2013-01-01"} -->
 
 **Mitglieder des Beirates**
 § 149b. (1) Der bei der Versicherungsanstalt errichtete Beirat besteht aus Vertretern von
@@ -2662,7 +2664,7 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 (4) Mit dem (der) Versicherten nicht verwandte, andersgeschlechtliche Personen, die nach § 56 Abs. 6 in der am 30. Juni 2007 geltenden Fassung als Angehörige anspruchsberechtigt sind und zu diesem Zeitpunkt das 27. Lebensjahr noch nicht vollendet haben, bleiben weiterhin als Angehörige anspruchsberechtigt, so lange sich der maßgebliche Sachverhalt nicht ändert, längstens jedoch bis zum Ablauf des 31. Dezember 2010.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40094927","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 218","id":"NOR40150984","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Schlussbestimmungen zu Art. 7 des Bundesgesetzes BGBl. I Nr. 101/2007 (34. Novelle)**
 § 218. (1) Es treten in Kraft:
