@@ -697,17 +697,12 @@ erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungssti
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40145411","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
-**Ausmaß des Erholungsurlaubes**
+**Ausmaß des Erholungsurlaubs**
 § 27a. (1) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 200 Stunden. Das Urlaubsausmaß erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag vor dem 1. Juli liegt, auf 240 Stunden. Liegt der 43. Geburtstag in diesem Kalenderjahr nach dem 30. Juni, erhöht sich das Urlaubsausmaß ab dem darauf folgenden Kalenderjahr.
-(2) In dem Kalenderjahr, in dem das Dienstverhältnis als Vertragsbediensteter begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub.
-(3) Fallen in ein Kalenderjahr Zeiten eines Karenzurlaubes, einer Karenz, einer Außerdienststellung, einer Dienstfreistellung gemäß § 29j Abs. 2 oder § 29k oder einer ungerechtfertigten Abwesenheit vom Dienst, so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer dieser Zeiten verkürzten Kalenderjahr entspricht.
-(4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
-(7) Ist dem Dienstverhältnis ein Dienst-, Ausbildungs- oder Lehrverhältnis zum Bund unmittelbar vorangegangen, ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag des früheren Dienst-, Ausbildungs- oder Lehrverhältnisses begonnen hätte. Der im vorangegangenen Dienst-, Ausbildungs- oder Lehrverhältnis zum Bund verbrauchte Erholungsurlaub oder vergleichbare Freistellungsanspruch ist vom gesamten Urlaubsanspruch abzuziehen.
-(8) Das in den Abs. 1 bis 4 und § 27b ausgedrückte Urlaubsausmaß erhöht sich entsprechend, wenn der Vertragsbedienstete einem verlängerten Dienstplan im Sinne des § 48 Abs. 6 BDG 1979 unterliegt.
-(9) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Dem Vertragsbediensteten sind für die Zeit seines Erholungsurlaubes so viele Urlaubsstunden als verbraucht anzurechnen, als er in diesem Zeitraum nach dem Dienstplan Dienst zu leisten hätte. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß den Abs. 2 oder 3 oder gemäß § 27c ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
-(10) (Anm.: aufgehoben durch BGBl. I Nr. 147/2008)
+(2) In dem Kalenderjahr, in dem das Dienstverhältnis als Vertragsbedienstete oder Vertragsbediensteter begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Erholungsurlaub. Ergeben sich bei der Ermittlung des Urlaubsanspruchs Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
+(3) Ist dem Dienstverhältnis ein Dienst-, Ausbildungs- oder Lehrverhältnis zum Bund unmittelbar vorangegangen, ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag des früheren Dienst-, Ausbildungs- oder Lehrverhältnisses begonnen hätte. Der im vorangegangenen Dienst-, Ausbildungs- oder Lehrverhältnis zum Bund verbrauchte Erholungsurlaub oder vergleichbare Freistellungsanspruch ist vom gesamten Urlaubsanspruch abzuziehen.
+(4) Das in den Abs. 1 und 2 und § 27b ausgedrückte Urlaubsausmaß erhöht sich entsprechend, wenn die oder der Vertragsbedienstete einem verlängerten Dienstplan im Sinne des § 48 Abs. 6 BDG 1979 unterliegt.
+(5) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Der oder dem Vertragsbediensteten sind für die Zeit des Erholungsurlaubs so viele Urlaubsstunden als verbraucht anzurechnen, als sie oder er in diesem Zeitraum nach dem Dienstplan Dienst zu leisten hätte. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 2 oder gemäß § 27c ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
 
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR40121136","since":"2011-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
@@ -729,8 +724,14 @@ erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungssti
 **Änderung des Urlaubsausmaßes**
 § 27c. (1) Das in den §§ 27a und 27b ausgedrückte Urlaubsausmaß ändert sich entsprechend, wenn die oder der Vertragsbedienstete
 - 1. nicht vollbeschäftigt ist oder
-- 2. eine Dienstfreistellung, ausgenommen eine solche nach § 25 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967, oder eine Außerdienststellung in Anspruch nimmt.
-(2) Anlässlich jeder Verfügung einer Änderung des Beschäftigungsausmaßes im Sinne des Abs. 1 und des § 27a Abs. 8 ist das gemäß §§ 27a und 27b ausgedrückte Urlaubsausmaß für das jeweilige Kalenderjahr entsprechend dem über das gesamte Kalenderjahr gemessenen durchschnittlichen Beschäftigungsausmaß neu zu berechnen. Ergeben sich bei dieser Neuberechnung Teile von Stunden, sind sie auf ganze Stunden aufzurunden. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
+- 2. eine Dienstfreistellung gemäß § 29g, § 29i in Verbindung mit § 17 Abs. 1 BDG 1979 oder § 29j Abs. 3 in Anspruch nimmt.
+(2) Anlässlich jeder Verfügung einer Änderung des Beschäftigungsausmaßes im Sinne des Abs. 1 und des § 27a Abs. 4 ist das gemäß §§ 27a und 27b ausgedrückte Urlaubsausmaß für das jeweilige Kalenderjahr entsprechend dem über das gesamte Kalenderjahr gemessenen durchschnittlichen Beschäftigungsausmaß neu zu berechnen. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
+(3) Fallen in ein Kalenderjahr Zeiten
+- 1. eines Karenzurlaubs, einer Außerdienststellung gemäß § 29h, § 29i in Verbindung mit § 17 Abs. 3 und 4 BDG 1979 oder § 29i in Verbindung mit § 19 BDG 1979, einer Dienstfreistellung gemäß § 20a, § 29j Abs. 1 oder 2 oder § 29k,
+- 2. einer Karenz nach dem MSchG oder nach dem VKG oder
+- 3. einer ungerechtfertigten Abwesenheit vom Dienst,
+so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer dieser Zeiten verkürzten Kalenderjahr entspricht. In den Fällen der Z 1 tritt die Aliquotierung bereits ab dem Zeitpunkt der jeweiligen Verfügung und im Fall der Z 2 ab Antritt ein.
+(4) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 1 bis 3 Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
 
 ## § 27e
 <!-- {"label":"§ 27e","id":"NOR12108368","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
@@ -799,7 +800,7 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsa
 **Heimaturlaub**
 § 29. (1) Der Vertragsbedienstete, der an einer Dienststelle des Bundes außerhalb Europas oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Einrichtung außerhalb Europas verwendet wird, hat Anspruch auf Heimaturlaub nach Maßgabe der Abs. 2 bis 8.
 (2) Heimaturlaub gebührt an Stelle des Erholungsurlaubes nach einer ununterbrochenen Verwendungsdauer
-- 1. von jeweils zwölf Monaten in Abidjan, Abu Dhabi, Abuja, Addis Abeba, Astana, Bagdad, Bangkok, Brasilia, Dakar, Damaskus, Guatemala City, Hanoi, Havanna, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Kuwait, Manila, Maskat, Mexiko, New Delhi, Peking, Rio de Janeiro, Riyadh, Sao Paulo, Shanghai, Teheran oder Tripolis,
+- 1. von jeweils zwölf Monaten in Abidjan, Abu Dhabi, Abuja, Addis Abeba, Astana, Bagdad, Bangkok, Brasilia, Dakar, Damaskus, Doha, Guatemala City, Hanoi, Havanna, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Kuwait, Manila, Maskat, Mexiko, New Delhi, Peking, Rio de Janeiro, Riyadh, Sao Paulo, Shanghai, Teheran oder Tripolis,
 - 2. von jeweils 18 Monaten in Algier, Amman, Ankara, Beirut, Buenos Aires, Caracas, Harare, Kairo, Lima, Nairobi, Rabat, Santa Fe de Bogota, Santiago, Seoul oder Tokio oder
 - 3. von jeweils 24 Monaten an einem sonstigen Dienstort außerhalb Europas.
 Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzurlaub) unterbrochen.
@@ -807,7 +808,7 @@ Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzur
 (4) Das Ausmaß des Heimaturlaubes beträgt 240 Stunden, jedoch im Fall einer Verwendung in Abuja, Astana, Jakarta, Maskat und Riyadh 320 Stunden.
 (5) Wird ein Vertragsbediensteter vor Ablauf der jeweils erforderlichen Verwendungsdauer gemäß Abs. 2 von einem außerhalb Europas gelegenen Dienstort an einen Dienstort innerhalb Europas versetzt, so gebührt ihm, sofern seit dem letzten Entstehen des Anspruches auf Heimaturlaub seine ununterbrochene Verwendung an Dienstorten gemäß Abs. 2 Z 1 mindestens acht Monate und an Dienstorten gemäß Abs. 2 Z 2 oder 3 mindestens ein Jahr gedauert hat, ein Heimaturlaub im entsprechenden aliquoten Ausmaß.
 (6) Entsteht der Anspruch auf Heimaturlaub in einem Kalenderjahr, für das der Erholungsurlaub bereits ganz oder teilweise verbraucht wurde, so verringert sich das Ausmaß des Heimaturlaubes um die bereits als Erholungsurlaub verbrauchte Zeit.
-(7) § 27a Abs. 8 und 9, die §§ 27b und 27c, § 27e Abs. 1 und die §§ 27f bis 28 gelten auch für den Heimaturlaub.
+(7) § 27a Abs. 4 und 5, die §§ 27b und 27c, § 27e Abs. 1 und die §§ 27f bis 28 gelten auch für den Heimaturlaub.
 (8) Die Abs. 1 bis 7 sind nicht auf den Vertragsbediensteten anzuwenden, der gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, in das Ausland entsendet ist.
 
 ## § 29a
@@ -860,7 +861,7 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
     - cc) Begründung eines Dienstverhältnisses zu einer anderen inländischen Gebietskörperschaft, zu einem inländischen Gemeindeverband oder zu einer vergleichbaren Einrichtung eines Staates, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist,
 gewährt worden ist: insgesamt höchstens fünf Jahre;
   - c) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, gewährt worden ist: höchstens zehn Jahre.
-(5) In den Fällen des Abs. 4 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages. Ein solcher Antrag ist bei sonstiger Unwirksamkeit spätestens ein Jahr nach Beendigung des Karenzurlaubes zu stellen.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 120/2012)
 (6) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 4 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
 ## § 29d
@@ -1008,8 +1009,8 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 <!-- {"label":"§ 29o","id":"NOR40145419","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Frühkarenzurlaub für Väter**
-§ 29o. (1) Dem Vertragsbediensteten ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 5 Abs. 1 und 2 MSchG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Karenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Kind und der Mutter im gemeinsamen Haushalt lebt und keine wichtigen dienstlichen Interessen entgegenstehen. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden ist, gelten die im § 5 Abs. 1 und 2 MSchG festgelegten Fristen sinngemäß.
-(2) Der Vertragsbedienstete hat Beginn und Dauer des Karenzurlaubes spätestens zwei Monate vor dem voraussichtlichen Geburtstermin bekanntzugeben und in weiterer Folge die anspruchsbegründenden sowie die anspruchsbeendenden Umstände darzulegen.
+§ 29o. (1) Dem Vertragsbediensteten ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes oder, im Fall von Mehrlingsgeburten, seiner Kinder bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 5 Abs. 1 und 2 MSchG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Karenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Kind (den Kindern) und der Mutter im gemeinsamen Haushalt lebt. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden ist, gelten die im § 5 Abs. 1 und 2 MSchG festgelegten Fristen sinngemäß.
+(2) Der Vertragsbedienstete hat Beginn und Dauer des Karenzurlaubs spätestens eine Woche vor dem beabsichtigten Antritt zu melden und die anspruchsbegründenden sowie die anspruchsbeendenden Umstände unverzüglich darzulegen.
 (3) Der Karenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind und der Mutter aufgehoben wird.
 (4) Die Zeit des Karenzurlaubes ist in dienst- und besoldungsrechtlicher Hinsicht wie eine Karenz nach dem VKG zu behandeln.
 
@@ -1129,7 +1130,10 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 - d) wenn der Vertragsbedienstete sich weigert, seine Dienstverrichtungen ordnungsgemäß zu versehen oder sich dienstlichen Anordnungen seiner Vorgesetzten zu fügen;
 - e) wenn der Vertragsbedienstete eine Nebenbeschäftigung betreibt, die dem Anstand widerstreitet oder die ihn an der vollständigen oder genauen Erfüllung seiner Dienstpflichten hindert und er diese Beschäftigung trotz Aufforderung nicht aufgibt;
 - f) wenn der Vertragsbedienstete sich eine im § 27g Abs. 2 angeführte Bescheinigung arglistig beschafft oder mißbräuchlich verwendet.
-(3) Ist ein strafgerichtliches Urteil gegen einen Vertragsbediensteten ergangen, das nach den bestehenden gesetzlichen Vorschriften den Verlust jedes öffentlichen Amtes unmittelbar zur Folge hat, so gilt das Dienstverhältnis mit dem Zeitpunkt der Rechtskraft des Urteiles als aufgelöst und jeder Anspruch des Vertragsbediensteten aus dem Dienstvertrag als erloschen.
+(3) Ist ein strafgerichtliches Urteil gegen eine Vertragsbedienstete oder einen Vertragsbediensteten ergangen, das bei einer Beamtin oder einem Beamten
+- 1. den Amtsverlust gemäß § 27 StGB zur Folge hätte oder
+- 2. gemäß § 20 Abs. 1 Z 3a BDG 1979 zur Auflösung des Beamtendienstverhältnisses führen würde,
+so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft des strafgerichtlichen Urteils als aufgelöst, sofern es nicht bereits nach Abs. 2 vorzeitig aufgelöst wurde. Dies ist für aus der Auflösung des Dienstverhältnisses resultierende Ansprüche einer Entlassung gemäß Abs. 2 gleichzuhalten.
 (4) Das gleiche gilt
 - 1. bei Vertragsbediensteten in einer gemäß § 6c Abs. 1 Inländern vorbehaltenen Verwendung für den Fall des Verlustes der österreichischen Staatsbürgerschaft;
 - 2. bei anderen Vertragsbediensteten für den Fall des Wegfalls der Erfüllung der Aufnahmeerfordernisse gemäß § 3 Abs. 1 Z 1 lit. b, wenn nicht die Nachsicht nach § 3 Abs. 2 vor dem Wegfall erteilt worden ist.
@@ -2640,8 +2644,8 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 | v4/2, h2/2 | 37,9 |
 | v4/3, h2/3 | 90,6 |
 (3) Durch die für die Bewertungsgruppen v1/4 und v2/6 vorgesehene Funktionszulage gelten alle Mehrleistungen des Vertragsbediensteten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(3a) Vertragsbedienstete der Bewertungsgruppen v1/4 und v2/6 können bis 31. März 2012 durch schriftliche Erklärung die Anwendbarkeit des Abs. 3 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
-(3b) Hat die Vertragsbedienstete oder der Vertragsbedienstete eine solche schriftliche Erklärung gemäß Abs. 3a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
+(3a) Vertragsbedienstete der Bewertungsgruppen v1/4 und v2/6 können durch schriftliche Erklärung die Anwendbarkeit des Abs. 3 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird oder sie nicht bis zum 31. März des Kalenderjahres, für das sie gelten soll, abgegeben wurde.
+(3b) Hat die oder der Vertragsbedienstete eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
 (4) Ist ein Vertragsbediensteter des Entlohnungsschemas h einer niedrigeren Entlohnungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Entlohnungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Entlohnungsgruppe vorgesehene Funktionszulage anstelle der in seiner Entlohnungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, gebührt sie anstelle der in der höheren Entlohnungsgruppe vorgesehenen Funktionszulage.
 (5) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 4 an die Stelle der dauernden Betrauung einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der gemäß § 2e zuständigen Personalstelle ein Jahr übersteigen soll.
 (6) Während der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 66 besteht kein Anspruch auf Funktionszulage.
