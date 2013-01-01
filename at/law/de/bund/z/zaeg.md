@@ -163,7 +163,7 @@ sind Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgen
 (3) Der/Die Bundesminister/Bundesministerin für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40097414","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40097415","since":"2013-01-01","amended_by":"BGBl. I Nr. 57/2008"} -->
 
 **4. Abschnitt**
 **Zahnärzteliste**
@@ -815,30 +815,11 @@ nach Anhörung der Medizinischen Universitäten zu erteilen.
 (4) In einer zahnärztlichen Lehrpraxis darf jeweils nur ein/eine Studierender/Studierende der Zahnmedizin ausgebildet werden. In einer zahnärztlichen Lehrgruppenpraxis, einem zahnärztlichen Lehrambulatorium oder einer sonstigen zahnärztlichen Ausbildungsstätte darf die Zahl der auszubildenden Studierenden der Zahnmedizin die Zahl der in der zahnärztlichen Lehrgruppenpraxis, im zahnärztlichen Lehrambulatorium oder in der sonstigen zahnärztlichen Ausbildungsstätte beschäftigten Angehörigen des zahnärztlichen Berufs gemäß § 50c nicht überschreiten.
 (5) Durch die Ausbildung in zahnärztlichen Lehrpraxen, zahnärztlichen Lehrgruppenpraxen, zahnärztlichen Lehrambulatorien oder sonstigen zahnärztlichen Ausbildungsstätten wird kein Dienstverhältnis begründet.
 
-## § 51
-<!-- {"label":"§ 51","id":"NOR40097425","since":"2008-04-10"} -->
-
-**8. Abschnitt**
-**Strafbestimmungen**
-§ 51. (1) Wer
-- 1. den zahnärztlichen Beruf oder Dentistenberuf bzw.
-- 2. eine in den §§ 4 oder 58 umschriebene Tätigkeit
-ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 4 000 Euro zu bestrafen.
-(2) Sofern
-- 1. aus der Tat gemäß Abs. 1 eine schwerwiegende Gefahr für Leib, Leben oder Gesundheit einer Person entstanden ist oder
-- 2. der/die Täter/Täterin bereits zweimal wegen unbefugter zahnärztlicher Tätigkeit bestraft worden ist,
-ist der/die Täter/Täterin mit einer Geldstrafe bis zu 25 000 Euro zu bestrafen.
-(3) Wer
-- 1. den in § 5 Abs. 5, § 12 Abs. 1 und 7 zweiter Satz, § 14 Abs. 1, § 16, § 17 Abs. 1, § 18 Abs. 1, 2, 3 und 5, § 19, § 20, § 21 Abs. 1, § 22 Abs. 1, § 23, § 24, § 25, § 26, § 27 Abs. 2 bis 4, § 28 Abs. 2, § 29, § 30, § 31 Abs. 2, 2a und 3 erster Satz, § 33, § 34 Abs. 2, § 35 Abs. 1 bis 3, § 36 Abs. 1, § 37, § 38, § 39, § 43 Abs. 1, § 44 Abs. 1, § 49 Abs. 1, § 50a Abs. 2, § 50e Abs. 1 bis 4, § 54 Abs. 2 und 3, § 59 Abs. 2 und § 62 enthaltenen Anordnungen oder Verboten oder
-- 2. den in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthaltenen Anordnungen oder Verboten
-zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 500 Euro zu bestrafen.
-(4) Auch der Versuch gemäß Abs. 1 bis 3 ist strafbar.
-
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40070425","since":"2006-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR40135613","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **2. Hauptstück**
-**Schluss- und Übergangsbestimmungen**
+**Übergangsbestimmungen des zahnärztlichen Berufs und Dentistenberufs**
 **1. Abschnitt**
 **Fachärzte/Fachärztinnen für Zahn-, Mund- und Kieferheilkunde**
 **Anwendung des 1. Hauptstücks**
@@ -1024,14 +1005,265 @@ ist verboten.
 (4) Angehörige des zahnärztlichen Berufs, Dentisten/Dentistinnen und Gruppenpraxen, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 61/2010 in die Zahnärzteliste eingetragen sind, haben den Nachweis der Berufshaftpflichtversicherung für die freiberufliche zahnärztliche Tätigkeit gemäß § 26c längstens binnen einem Jahr ab dem Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 61/2010 zu erbringen. § 26c Abs. 4 dritter und vierter Satz gilt sinngemäß.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40097428","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 72","id":"NOR40135614","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**3. Hauptstück**
+**Zahnärztliche Assistenz**
+**1. Abschnitt**
+**Der Beruf der Zahnärztlichen Assistenz**
+**Berufsbild**
+§ 72. Der Beruf der Zahnärztlichen Assistenz umfasst die Unterstützung von Angehörigen des zahnärztlichen Berufs und des Dentistenberufs sowie von Fachärzten/Fachärztinnen für Mund-, Kiefer- und Gesichtschirurgie bei der Behandlung und Betreuung der Patienten/Patientinnen einschließlich der Durchführung von organisatorischen und Verwaltungstätigkeiten in der zahnärztlichen Ordination.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR40135615","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Tätigkeitsbereich**
+§ 73. (1) Der Tätigkeitsbereich der Zahnärztlichen Assistenz im Rahmen der Behandlung und Betreuung der Patienten/Patientinnen umfasst insbesondere
+- 1. die Assistenz bei der konservierenden Behandlung einschließlich Polieren von Füllungen und Desensibilisierung von Zahnhälsen,
+- 2. die Assistenz bei der chirurgischen Behandlung,
+- 3. die Assistenz bei der prothetischen Behandlung sowie einfache Labortätigkeiten,
+- 4. die Assistenz bei der parodontologischen Behandlung,
+- 5. die Assistenz bei der kieferorthopädischen Behandlung,
+- 6. die Assistenz bei prophylaktischen Maßnahmen einschließlich Statuserhebung, Information und Demonstration von Mundhygiene, Anfärben, Putzübungen, zahnbezogene Ernährungsberatung und Fluoridierung,
+- 7. die Anfertigung, Entwicklung und Archivierung von Röntgenaufnahmen,
+- 8. die Praxishygiene, Reinigung, Desinfektion, Sterilisation und Wartung der Medizinprodukte und sonstiger Geräte und Behelfe sowie die Abfallentsorgung.
+(2) Angehörige der Zahnärztlichen Assistenz dürfen Tätigkeiten gemäß Abs. 1 nur nach Anordnung und unter Aufsicht von Angehörigen des zahnärztlichen Berufs oder Dentistenberufs oder von Fachärzten/Fachärztinnen für Mund-, Kiefer- und Gesichtschirurgie durchführen.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR40135616","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Berufsausübung**
+§ 74. (1) Die Berufsausübung der Zahnärztlichen Assistenz darf nur im Dienstverhältnis zu
+- 1. einem/einer freiberuflich tätigen Angehörigen des zahnärztlichen Berufs oder Dentistenberufs oder Facharzt/Fachärztin für Mund-, Kiefer- und Gesichtschirurgie,
+- 2. einer zahnärztlichen Gruppenpraxis oder einer ärztlichen Gruppenpraxis, an der mindestens ein/eine Facharzt/Fachärztin für Mund-, Kiefer- und Gesichtschirurgie beteiligt ist,
+- 3. dem Träger einer Universitätsklinik für Zahn-, Mund- und Kieferheilkunde oder Universitätsklinik für Mund-, Kiefer- und Gesichtschirurgie,
+- 4. dem Träger eines Zahnambulatoriums oder einer sonstigen Krankenanstalt im Rahmen der Abteilung oder sonstigen Organisationseinheit für Zahnheilkunde oder für Mund-, Kiefer- und Gesichtschirurgie
+erfolgen.
+(2) Eine freiberufliche Ausübung der Zahnärztlichen Assistenz ist nicht zulässig.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR40135617","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Berufspflichten**
+§ 75. (1) Angehörige der Zahnärztlichen Assistenz haben ihren Beruf ohne Unterschied der Person gewissenhaft auszuüben. Sie haben das Wohl und die Gesundheit der Patienten/Patientinnen unter Einhaltung der hiefür geltenden Vorschriften und nach Maßgabe der fachlichen und wissenschaftlichen Erkenntnisse und Erfahrungen zu wahren und sich berufsspezifisch regelmäßig fortzubilden. Jede eigenmächtige Heilbehandlung ist zu unterlassen.
+(2) Angehörige der Zahnärztlichen Assistenz sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet. § 21 Abs. 2 ist anzuwenden.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR40135618","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Berufsberechtigung**
+§ 76. (1) Zur Ausübung der Zahnärztlichen Assistenz sind Personen berechtigt, die folgende Erfordernisse erfüllen:
+- 1. die für die Berufsausübung erforderliche gesundheitliche Eignung,
+- 2. die für die Berufsausübung erforderliche Vertrauenswürdigkeit,
+- 3. die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache und
+- 4. einen Qualifikationsnachweis gemäß §§ 77 f.
+(2) Die Vertrauenswürdigkeit im Sinne des Abs. 1 Z 2 liegt jedenfalls nicht vor
+- 1. bei Verurteilung zu einer Freiheitsstrafe wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen, solange die Verurteilung nicht getilgt ist, und
+- 2. wenn nach der Eigenart der strafbaren Handlung die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des Berufs zu befürchten ist.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR40135619","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Qualifikationsnachweis – Inland**
+§ 77. (1) Als Qualifikationsnachweis in der Zahnärztlichen Assistenz gilt ein Zeugnis über eine mit Erfolg abgeschlossene Ausbildung in der Zahnärztlichen Assistenz nach den Bestimmungen dieses Bundesgesetzes.
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgehalten ist die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf „Zahnärztliche Fachassistenz“ nach den Bestimmungen der Zahnärztliche Fachassistenz-Ausbildungsordnung, BGBl. II Nr. 200/2009.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR40135620","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Qualifikationsnachweis – Ausland**
+§ 78. (1) Der/Die Bundesminister/Bundesministerin für Gesundheit hat Qualifikationsnachweise in der Zahnärztlichen Assistenz, die einem/einer Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein einem/einer Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis in der Zahnärztlichen Assistenz (Drittlanddiplom), sofern sein/seine Inhaber/Inhaberin
+- 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung der Zahnärztlichen Assistenz berechtigt ist und
+- 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er/sie drei Jahre die Zahnärztliche Assistenz im Hoheitsgebiet dieses Staates ausgeübt hat.
+(3) Drittstaatsangehörige gemäß § 9 Abs. 2 sind Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
+(4) Der/Die Landeshauptmann/Landeshauptfrau hat außerhalb Österreichs ausgestellte Qualifikationsnachweise über eine erfolgreich absolvierte Ausbildung in der Zahnärztlichen Assistenz, die nicht unter Abs. 1 bis 3 fallen, durch Nostrifikation anzuerkennen.
+(5) Der/Die Bundesminister/Bundesministerin für Gesundheit hat nähere Bestimmungen über die Anerkennung gemäß Abs. 1 bis 4 durch Verordnung festzulegen.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR40135621","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Entziehung der Berufsberechtigung**
+§ 79. (1) Die Berechtigung zur Berufsausübung der Zahnärztlichen Assistenz ist durch die nach dem Hauptwohnsitz des/der Betroffenen zuständigen Bezirksverwaltungsbehörde zu entziehen, wenn eine der Voraussetzungen gemäß § 76 bereits anfänglich nicht gegeben war oder weggefallen ist.
+(2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 ist das österreichische Zeugnis (§ 77) oder der Bescheid über die Anerkennung der im Ausland absolvierten Ausbildung (§ 78) einzuziehen.
+(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch eine Person, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf deren Antrag die Berufsberechtigung durch die Bezirksverwaltungsbehörde wiederzuerteilen und die eingezogenen Unterlagen (Abs. 2) wiederauszufolgen.
+(4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat jenes Landes erhoben werden, in dessen Bereich der Hauptwohnsitz des/der Betroffenen gelegen ist.
+(5) Dem Bundesministerium für Gesundheit sind Bescheide gemäß Abs. 1 und 3 sowie Berufungsbescheide gemäß Abs. 4, dem/der Dienstgeber/Dienstgeberin des/der Betroffenen sind Bescheide gemäß Abs. 1 und Berufungsbescheide gemäß Abs. 4 nachrichtlich zur Kenntnis zu bringen.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR40135622","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Berufsbezeichnungen**
+§ 80. (1) Personen, die auf Grund dieses Bundesgesetzes zur Ausübung der Zahnärztlichen Assistenz berechtigt sind, sind berechtigt, die Berufsbezeichnung „Zahnärztlicher Assistent“/„Zahnärztliche Assistentin“ zu führen.
+(2) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die auf Grund dieses Bundesgesetzes zur Ausübung der Zahnärztlichen Assistenz berechtigt sind, dürfen die im Heimat- oder Herkunftsstaat gültigen rechtmäßigen Ausbildungsbezeichnungen bzw. deren Abkürzungen führen, sofern
+- 1. diese nicht mit der Berufsbezeichnung gemäß Abs. 1 identisch sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche Ausbildung voraussetzt, und
+- 2. neben der Berufsbezeichnung Name und Ort der Lehranstalt oder des Prüfungsausschusses, der diese Ausbildungsbezeichnung verliehen hat, angeführt werden.
+(3) Die Führung
+- 1. einer Berufs- oder Ausbildungsbezeichnung gemäß Abs. 1 oder 2 durch hiezu nicht berechtigte Personen oder
+- 2. anderer verwechselbarer Berufs- und Ausbildungsbezeichnungen durch hiezu nicht berechtigte Personen oder
+- 3. anderer als der gesetzlich zugelassenen Berufsbezeichnungen
+ist verboten.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR40135623","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**2. Abschnitt**
+**Ausbildung**
+**Ausbildung in der Zahnärztlichen Assistenz**
+§ 81. (1) Die Ausbildung in der Zahnärztlichen Assistenz erfolgt im Rahmen eines Dienstverhältnisses zu
+- 1. einem/einer Angehörigen des zahnärztlichen Berufs oder Dentistenberufs oder Facharzt/Fachärztin für Mund-, Kiefer- und Gesichtschirurgie,
+- 2. einer zahnärztlichen Gruppenpraxis oder einer ärztlichen Gruppenpraxis, an der mindestens ein/eine Facharzt/Fachärztin für Mund-, Kiefer- und Gesichtschirurgie beteiligt ist,
+- 3. dem Träger einer Universitätsklinik für Zahn-, Mund- und Kieferheilkunde oder Universitätsklinik für Mund-, Kiefer- und Gesichtschirurgie,
+- 4. dem Träger eines Zahnambulatoriums oder einer sonstigen Krankenanstalt im Rahmen der Abteilung oder sonstigen Organisationseinheit für Zahnheilkunde oder für Mund-, Kiefer- und Gesichtschirurgie.
+(2) Die Ausbildung dauert drei Jahre und umfasst eine theoretische und praktische Ausbildung in der Dauer von mindestens 3 600 Stunden, wobei
+- 1. mindestens 600 Stunden auf den theoretischen Unterricht und
+- 2. mindestens 3 000 Stunden auf die praktische Ausbildung
+zu entfallen haben.
+(3) Die theoretische Ausbildung ist an einem Lehrgang für Zahnärztliche Assistenz zu absolvieren.
+(4) Im Rahmen der praktischen Ausbildung nach
+- 1. den Bestimmungen dieses Bundesgesetzes oder
+- 2. der Zahnärztliche Fachassistenz-Ausbildungsordnung (§ 77 Abs. 2)
+sind die Auszubildenden berechtigt, Tätigkeiten gemäß § 73 nach Anordnung und unter Anleitung und Aufsicht eines/einer Angehörigen des zahnärztlichen Berufs oder Dentistenberufs oder eines/einer Facharztes/Fachärztin für Mund-, Kiefer- und Gesichtschirurgie durchzuführen.
+(5) Unter Wahrung der Qualität der Ausbildung kann für die Absolvierung der Ausbildung Teilzeitbeschäftigung im Ausmaß von mindestens 24 Wochenstunden vereinbart werden, sofern dadurch die Geringfügigkeitsgrenze nach § 5 Abs. 2 ASVG nicht unterschritten wird.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR40135624","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Lehrgänge für Zahnärztliche Assistenz**
+§ 82. (1) Die theoretische Ausbildung in der Zahnärztlichen Assistenz hat an Lehrgängen zu erfolgen, die über die für die Erreichung des Ausbildungsziels erforderlichen Lehrkräfte sowie Lehrmittel und Räumlichkeiten verfügen.
+(2) Die Abhaltung von Lehrgängen gemäß Abs. 1 bedarf der Bewilligung des/der Landeshauptmanns/Landeshauptfrau. Die Bewilligung ist zu erteilen, wenn
+- 1. die für die theoretische Ausbildung erforderlichen Lehrkräfte und eine fachlich geeignete Lehrgangsleitung sowie
+- 2. die für die Abhaltung des theoretischen Unterrichts erforderlichen Räumlichkeiten und Lehrmittel und die erforderliche technische Ausstattung
+zur Verfügung stehen.
+(3) Der/Die Landeshauptmann/Landeshauptfrau hat regelmäßig das Vorliegen der Voraussetzungen gemäß Abs. 2 zu überprüfen. Liegen diese nicht oder nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist durch den/die Landeshauptmann/Landeshauptfrau zurückzunehmen.
+(4) Gegen Bescheide des/der Landeshauptmanns/Landeshauptfrau gemäß Abs. 2 und 3 ist eine Berufung nicht zulässig.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR40135625","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Ausbildungsverordnung**
+§ 83. Der/Die Bundesminister/Bundesministerin für Gesundheit hat nähere Bestimmungen über die Ausbildung in der Zahnärztlichen Assistenz, insbesondere über
+- 1. die Inhalte und den Mindestumfang der Ausbildung einschließlich der zu erwerbenden Kompetenzen,
+- 2. die fachlichen Voraussetzungen der Leitung und der Lehrkräfte,
+- 3. die Aufnahme in und den Ausschluss aus einem Lehrgang für Zahnärztliche Assistenz,
+- 4. die Durchführung der theoretischen und praktischen Ausbildung,
+- 5. die Art und Durchführung der Prüfungen einschließlich der Zusammensetzung der Prüfungskommission, die Wertung der Prüfungsergebnisse, die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann, und die Anzahl der Wiederholungsmöglichkeiten,
+- 6. die Anrechnung von Prüfungen und Praktika und
+- 7. die Form und den Inhalt der auszustellenden Zeugnisse,
+nach Maßgabe der Erfordernisse der Berufsausübung in der Zahnärztlichen Assistenz und unter Berücksichtigung methodisch-didaktischer Grundsätze zur Gewährleistung eines bestmöglichen Theorie-Praxis-Transfers und zur Sicherstellung der Ausbildungsqualität durch Verordnung festzulegen.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR40135626","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**3. Abschnitt**
+**Prophylaxeassistenz**
+**Spezialqualifikation Prophylaxeassistenz**
+§ 84. (1) Die Prophylaxeassistenz umfasst über die Tätigkeiten gemäß § 73 hinaus die Durchführung von prophylaktischen Maßnahmen zur Vorbeugung der Erkrankung der Zähne, des Mundes und der Kiefer einschließlich der dazugehörigen Gewebe nach Anordnung und unter Aufsicht von Angehörigen des zahnärztlichen Berufs und des Dentistenberufs.
+(2) Zur Ausübung der Prophylaxeassistenz sind Personen berechtigt, die
+- 1. zur Ausübung der Zahnärztliche Assistenz nach den Bestimmungen dieses Bundesgesetzes berechtigt sind,
+- 2. über eine mindestens zweijährige Berufsausübung in der Zahnärztlichen Assistenz verfügen und
+- 3. eine Weiterbildung in der Prophylaxeassistenz gemäß § 85 erfolgreich absolviert haben.
+(3) Personen, die zur Ausübung der Prophyaxeassistenz berechtigt sind, sind berechtigt, die Berufsbezeichnung „Prophylaxeassistent“/„Prophylaxeassistentin“ zu führen. Hinsichtlich der Führung der Berufs- und Ausbildungsbezeichnung in der Prophylaxeassistenz ist § 80 Abs. 2 und 3 anzuwenden.
+(4) Hinsichtlich der Anerkennung von im Ausland erworbenen Qualifikationsnachweisen in der Prophylaxeassistenz ist § 78 anzuwenden.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR40135627","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Weiterbildung Prophylaxeassistenz**
+§ 85. (1) Die Weiterbildung in der Prophylaxeassistenz umfasst eine theoretische und praktische Ausbildung in der Dauer von mindestens 144 Stunden, wobei
+- 1. mindestens 64 Stunden auf den theoretischen Unterricht und
+- 2. mindestens 80 Stunden auf die praktische Ausbildung
+zu entfallen haben.
+(2) Im Rahmen der praktischen Ausbildung sind die Berufsangehörigen berechtigt, Tätigkeiten gemäß § 84 Abs. 1 nach Anordnung und unter Anleitung und Aufsicht eines/einer Angehörigen des zahnärztlichen Berufs oder Dentistenberufs durchzuführen.
+(3) Die Abhaltung von Weiterbildungen gemäß Abs. 1 bedarf der Bewilligung des/der Landeshauptmanns/Landeshauptfrau. Die Bewilligung ist zu erteilen, wenn
+- 1. die für die theoretische Ausbildung erforderlichen Lehrkräfte und eine fachlich geeignete Leitung sowie
+- 2. die für die Abhaltung des theoretischen Unterrichts erforderlichen Räumlichkeiten und Lehrmittel und die erforderliche technische Ausstattung
+zur Verfügung stehen.
+(4) Liegen die Voraussetzungen gemäß Abs. 2 nicht oder nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist durch den/die Landeshauptmann/Landeshauptfrau zurückzunehmen.
+(5) Gegen Bescheide des/der Landeshauptmanns/Landeshauptfrau gemäß Abs. 3 und 4 ist eine Berufung nicht zulässig.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR40135628","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Weiterbildungsverordnung**
+§ 86. Der/Die Bundesminister/Bundesministerin für Gesundheit hat nähere Bestimmungen über die Weiterbildung für Prophylaxeassistenz, insbesondere über
+- 1. die Inhalte der Weiterbildungen einschließlich der zu erwerbenden Kompetenzen,
+- 2. die fachlichen Voraussetzungen der Leitung und der Lehrkräfte,
+- 3. die Aufnahme in und den Ausschluss aus einer Weiterbildung für Prophylaxeassistenz,
+- 4. die Durchführung der theoretischen und praktischen Ausbildung,
+- 5. die Art und Durchführung der Prüfungen, einschließlich der Zusammensetzung der Prüfungskommission, die Wertung der Prüfungsergebnisse, die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann, und die Anzahl der Wiederholungsmöglichkeiten,
+- 6. die Anrechnung von Prüfungen und Praktika und
+- 7. die Form und den Inhalt der auszustellenden Zeugnisse,
+nach Maßgabe der Erfordernisse der Ausübung der Prophylaxeassistenz und unter Berücksichtigung methodisch-didaktischer Grundsätze zur Sicherstellung der Ausbildungsqualität durch Verordnung festzulegen.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR40135629","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **4. Abschnitt**
-**Schlussbestimmungen**
-**In-Kraft-Treten**
-§ 72. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
+**Übergangsbestimmungen der Zahnärztlichen Assistenz**
+**Zahnärztliche Assistenz**
+§ 87. (1) Personen, die mit Ablauf des 31. Dezember 2012 im Rahmen des Kollektivvertrags zwischen der Österreichischen Zahnärztekammer und dem Österreichischen Gewerkschaftsbund, Gewerkschaft der Privatangestellten, Druck, Journalismus, Papier, Wirtschaftsbereich Gesundheit, Soziale Dienstleistungen, Kinder- und Jugendwohlfahrt, vom 13. Mai 2009
+- 1. in einem Angestelltenverhältnis als zahnärztliche Assistenten/Assistentinnen bei einem/einer Angehörigen des zahnärztlichen Berufs oder Dentistenberufs stehen und
+- 2. den Fachkurs in der Zahnärztlichen Assistenz erfolgreich absolviert haben,
+sind zur Ausübung der Zahnärztlichen Assistenz berechtigt.
+(2) Personen, die nicht die Voraussetzung des Abs. 1 erfüllen, aber eine Ausbildung als zahnärztlicher Assistent/zahnärztliche Assistentin oder zahnärztliche Ordinationshilfe nach den Bestimmungen eines Kollektivvertrags gemäß § 2 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, absolviert haben, sind zur Ausübung der Zahnärztlichen Assistenz berechtigt.
+(3) Personen, die nicht die Voraussetzung des Abs. 1 erfüllen, aber den Lehrgang für zahnärztliche AssistentInnen im Rahmen eines Pilotprojektes gemäß Beschluss der Steiermärkischen Landesregierung vom 9.7.2001, GZ 12-97 Z 3/4-2001, in Kooperation zwischen dem Land Steiermark und der Univ. Klinik für Zahn-, Mund- und Kieferheilkunde am LKH – Univ. Klinikum Graz absolviert haben, sind zur Ausübung der Zahnärztlichen Assistenz berechtigt.
+(4) Ausbildungen gemäß Abs. 1 bis 3 dürfen bis spätestens 31. Dezember 2016 begonnen werden und sind bis spätestens 31. Dezember 2020 abzuschließen. Personen, die diese Ausbildungen erfolgreich absolviert haben, sind zur Ausübung der Zahnärztlichen Assistenz berechtigt.
+(5) Unbeschadet Abs. 4 haben die Träger der Fachkurse gemäß Abs. 1 und Lehrgänge gemäß Abs. 3, die im Jahr 2012 eine Ausbildung in der Zahnärztlichen Assistenz abgehalten haben und beabsichtigen, weitere Ausbildungen durchzuführen, für eine Anerkennung als Lehrgänge für Zahnärztliche Assistenz nach den Bestimmungen dieses Bundesgesetzes dem/der Landeshauptmann/Landeshauptfrau
+- 1. bis 31. März 2013 dies anzuzeigen und zu melden, ab wann die Ausbildung als Lehrgang für Zahnärztliche Assistenz nach den Bestimmungen dieses Bundesgesetzes durchgeführt werden wird, sowie
+- 2. bis spätestens sechs Monate vor Beginn des Lehrgangs für Zahnärztliche Assistenz die erforderlichen Unterlagen für die Prüfung der Voraussetzungen vorzulegen.
+Der/Die Landeshauptmann/Landeshauptfrau hat anlässlich der Meldung und der Vorlage der Unterlagen gemäß Z 1 und 2 die Voraussetzungen für die Abhaltung eines Lehrgangs für Zahnärztliche Assistenz gemäß § 82 zu prüfen. Die Abhaltung des Lehrgangs ist zu versagen, sofern die Voraussetzungen gemäß § 82 nicht nachgewiesen werden; gegen diesen Bescheid ist eine Berufung nicht zulässig.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR40135630","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Prophylaxeassistenz**
+§ 88. (1) Personen, die mit Ablauf des 31. Dezember 2012 im Rahmen des Kollektivvertrags zwischen der Österreichischen Zahnärztekammer und dem Österreichischen Gewerkschaftsbund, Gewerkschaft der Privatangestellten, Druck, Journalismus, Papier, Wirtschaftsbereich Gesundheit, Soziale Dienstleistungen, Kinder- und Jugendwohlfahrt, vom 13. Mai 2009 die Zusatzausbildung in der Prophylaxeassistenz erfolgreich absolviert haben, sind zur Ausübung der Prophylaxeassistenz berechtigt.
+(2) Personen, die nicht die Voraussetzungen des Abs. 1 erfüllen, aber
+- 1. zur Ausübung der Zahnärztlichen Assistenz nach den Bestimmungen dieses Bundesgesetzes berechtigt sind und
+- 2. in Österreich
+  - a) eine entsprechende andere Ausbildung in der Prophylaxeassistenz absolviert haben oder
+  - b) vor dem 1. Jänner 1992 sowie seit 1. Jänner 2007 jeweils mindestens zwei Jahre Tätigkeiten der Prophylaxeassistenz im Dienstverhältnis zu einem/einer Angehörigen des zahnärztlichen Berufs, einem Träger einer Universitätsklinik für Zahn-, Mund- und Kieferheilkunde oder einer Krankenanstalt überwiegend ausgeübt haben,
+sind zur Ausübung der Prophylaxeassistenz berechtigt.
+(3) Über die Tätigkeit gemäß Abs. 2 Z 2 lit. b ist auf Ersuchen des/der Berufsangehörigen eine Bestätigung durch den/die betreffenden/betreffende Dienstgeber/Dienstgeberin auszustellen. Sofern eine Ausstellung dieser Bestätigung nicht mehr möglich ist, ist der/die Angehörige der Zahnärztlichen Assistenz berechtigt, die Abschlussprüfung der Weiterbildung in der Prophylaxeassistenz nach den Bestimmungen dieses Bundesgesetzes zu absolvieren.
+(4) Ausbildungen gemäß Abs. 1 dürfen bis spätestens 31. Dezember 2013 begonnen werden und sind bis spätestens 31. Dezember 2015 abzuschließen. Personen, die diese Ausbildungen erfolgreich absolviert haben, sind zur Ausübung der Prophylaxeassistenz berechtigt.
+(5) Unbeschadet Abs. 4 haben die Träger von Zusatzausbildungen gemäß Abs. 1, die im Jahr 2012 diese Zusatzausbildung abgehalten haben und beabsichtigen, weitere Zusatzausbildungen durchzuführen, für eine Anerkennung als Weiterbildungen in der Prophylaxeassistenz nach den Bestimmungen dieses Bundesgesetzes dem/der Landeshauptmann/Landeshauptfrau
+- 1. bis 31. März 2013 dies anzuzeigen und zu melden, ab wann die Zusatzausbildung als Weiterbildung in der Prophylaxeassistenz nach den Bestimmungen dieses Bundesgesetzes durchgeführt werden wird, sowie
+- 2. bis spätestens sechs Monate vor Beginn dieser Weiterbildung die erforderlichen Unterlagen für die Prüfung der Voraussetzungen vorzulegen.
+Der/Die Landeshauptmann/Landeshauptfrau hat anlässlich der Meldung und der Vorlage der Unterlagen gemäß Z 1 und 2 die Voraussetzungen für die Abhaltung einer Weiterbildung in der Prophylaxeassistenz gemäß § 85 zu prüfen. Die Abhaltung der Weiterbildung ist zu versagen, sofern die Voraussetzungen gemäß § 85 nicht nachgewiesen werden; gegen diesen Bescheid ist eine Berufung nicht zulässig.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR40135631","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**4. Hauptstück**
+**Straf- und Schlussbestimmungen**
+**Strafbestimmungen**
+§ 89. (1) Wer
+- 1. den zahnärztlichen Beruf oder Dentistenberuf bzw.
+- 2. eine in den §§ 4 oder 58 umschriebene Tätigkeit
+ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 4 000 Euro zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer jemanden, der hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift nicht berechtigt ist, zu einer in den §§ 4 oder 58 umschrieben Tätigkeiten heranzieht.
+(3) Sofern
+- 1. aus der Tat gemäß Abs. 1 oder 2 eine schwerwiegende Gefahr für Leib, Leben oder Gesundheit einer Person entstanden ist oder
+- 2. der/die Täter/Täterin bereits zweimal wegen unbefugter zahnärztlicher Tätigkeit bestraft worden ist,
+ist der/die Täter/Täterin mit einer Geldstrafe bis zu 25 000 Euro zu bestrafen.
+(4) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 4 000 Euro zu bestrafen, wer
+- 1. eine Tätigkeit der Zahnärztlichen Assistenz oder Prophylaxeassistenz gemäß §§ 73 oder 84 Abs. 1 ausübt, ohne hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift berechtigt zu sein, oder
+- 2. jemanden, der hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift nicht berechtigt ist, zu einer Tätigkeit der Zahnärztlichen Assistenz oder Prophylaxeassistenz heranzieht.
+(5) Wer
+- 1. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 5, 54, 59, 80 und 84 Abs. 3) ausübt, ohne hiezu berechtigt zu sein,
+- 2. den in § 5 Abs. 5, § 12 Abs. 1 und 7 zweiter Satz, § 14 Abs. 1, § 16, § 17 Abs. 1, § 18 Abs. 1, 2, 3 und 5, § 19, § 20, § 21 Abs. 1, § 22 Abs. 1, § 23, § 24, § 25, § 26, § 27 Abs. 2 bis 4, § 28 Abs. 2, § 29, § 30, § 31 Abs. 2, 2a und 3 erster Satz, § 33, § 34 Abs. 2, § 35 Abs. 1 bis 4, § 36 Abs. 1, § 37, § 38, § 39, § 43 Abs. 1, § 44 Abs. 1, § 49 Abs. 1, § 50a Abs. 2, § 50e Abs. 1 bis 4, § 54 Abs. 2 und 3, § 59 Abs. 2, § 62, § 74, § 75, § 80 Abs. 3, § 82 Abs. 2 und § 85 Abs. 3 enthaltenen Anordnungen oder Verboten oder
+- 3. den in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthaltenen Anordnungen oder Verboten
+zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 4 000 Euro zu bestrafen.
+(6) Auch der Versuch gemäß Abs. 1 bis 5 ist strafbar.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR40135632","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Inkrafttreten**
+§ 90. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2012 treten
-- 1. der 7a. Abschnitt des 1. Hauptstücks, in § 51 Abs. 3 Z 1 der Ausdruck „§ 50a Abs. 2, § 50e Abs. 1bis 4,“ und im Inhaltsverzeichnis der 7a. Abschnitt des 1. Hauptstücks in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2006 sowie
+- 1. der 7a. Abschnitt des 1. Hauptstücks, in § 51 Abs. 3 Z 1 der Ausdruck „§ 50a Abs. 2, § 50e Abs. 1 bis 4,“ und im Inhaltsverzeichnis der 7a. Abschnitt des 1. Hauptstücks in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2006 sowie
 - 2. § 11 Abs. 2 Z 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008
 außer Kraft.
 (3) Mit 1. Jänner 2008 tritt § 46 Abs. 3 Z 2 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007 in Kraft.
@@ -1039,12 +1271,15 @@ außer Kraft.
 (5) Mit 20. Oktober 2007 treten
 - 1. das Inhaltsverzeichnis und §§ 2, 9, 12 Abs. 8, 31 und 55 Abs. 1 und 2 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
 - 2. § 7 Abs. 1 Z 3 und § 10 samt Überschrift außer Kraft.
+(6) Mit 1. Jänner 2013 treten
+- 1. das Inhaltsverzeichnis, die Überschrift des 2. Hauptstücks sowie das 3. und 4. Hauptstück in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2012 in Kraft und
+- 2. der 8. Abschnitt des 1. Hauptstücks und der 4. Abschnitt des 2. Hauptstücks außer Kraft.
 
-## § 73
-<!-- {"label":"§ 73","id":"NOR40070446","since":"2006-01-01"} -->
+## § 91
+<!-- {"label":"§ 91","id":"NOR40135633","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Vollziehung**
-§ 73. Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/Bundesministerin für Gesundheit und Frauen betraut.
+§ 91. Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/Bundesministerin für Gesundheit betraut.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095657","since":"2007-12-29"} -->
