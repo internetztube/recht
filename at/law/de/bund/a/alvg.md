@@ -518,7 +518,7 @@ zu widmen, sind im Fall der Z 1 für längstens sechs Monate und im Fall der Z 2
 - 2. soweit es sich um Pensionsversicherungsbeiträge handelt, vom Bund
 zu tragen und jährlich im Nachhinein abzurechnen.
 (5) Das Arbeitsmarktservice, der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
-(6) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und in den Jahren 2008 bis 2013 7,65 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG.
+(6) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und ab dem Jahr 2008 7,65 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG.
 
 ## Art. 2 § 33
 <!-- {"label":"Art. 2 § 33","id":"NOR40099685","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
@@ -687,11 +687,11 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 ## Art. 2 § 42
 <!-- {"label":"Art. 2 § 42","id":"NOR40150339","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
-§ 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,45 vH der bezogenen Leistung abzugelten.
+§ 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,55 vH der bezogenen Leistung, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6, abzugelten.
 (2) Überdies sind die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen für Krankengeld vom 4. bis 56. Krankenstandstag pro Krankenstandsfall abzugelten. Die Abgeltung hat monatlich gemeinsam mit dem Krankenversicherungsbeitrag auf der Grundlage der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des zweitvorangegangenen Jahres in der Höhe eines Zwölftels der entsprechenden Jahresaufwendungen zu erfolgen. Nach Vorliegen der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des jeweiligen Vorjahres ist der Differenzbetrag zwischen geleisteter und auf Grund der Jahresdaten ermittelter Höhe der Abgeltung im zweiten Quartal des laufenden Jahres auszugleichen.
 (3) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
 (4) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat die regionale Geschäftsstelle zu erstatten. Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
-(5) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und in den Jahren 2008 bis 2013 7,65 vH der bezogenen Leistung.
+(5) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und ab dem Jahr 2008 7,65 vH der bezogenen Leistung.
 (6) Die Aufwendungen der Träger der Krankenversicherung für an gemäß § 34 in der Krankenversicherung versicherte Personen zu erbringende Leistungen sind mit der Maßgabe, dass an die Stelle der im § 43a Abs. 1 Z 1 genannten Tage die Tage der Krankenversicherung gemäß § 34 treten, gemäß § 43a Abs. 1 abzugelten.
 
 ## Art. 2 § 43
