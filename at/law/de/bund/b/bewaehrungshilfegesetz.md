@@ -108,15 +108,14 @@ language_status: "official"
 § 11. Das Bundesministerium für Justiz hat für die fachliche Ausbildung und Fortbildung der Bewährungshelfer zu sorgen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40023089","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40145201","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
 
 **Ehrenamtlich tätige Bewährungshelfer**
 § 12. (1) Personen, die dazu bereit sind, die Tätigkeit eines Bewährungshelfers ehrenamtlich auszuüben und die hiefür geeignet erscheinen (Abs. 3), sind vom Leiter der Dienststelle in ein Verzeichnis aufzunehmen. Sobald sie in das Verzeichnis aufgenommen sind, dürfen sie für diese Dienststelle als ehrenamtlich tätige Bewährungshelfer herangezogen werden. Bei Wegfall der Voraussetzungen sind sie aus dem Verzeichnis auszuscheiden. Der Dienststellenleiter hat jede Eintragung oder Streichung einer Person in diesen Verzeichnissen dem Präsidenten des in Strafsachen tätigen Gerichtshofes erster Instanz, an dessen Sitz die Dienststelle errichtet ist, und dem Bundesministerium für Justiz schriftlich mitzuteilen.
 (2) Als ehrenamtlich tätiger Bewährungshelfer darf nur aufgenommen werden, wer das 24. Lebensjahr, wenn er aber ausnahmsweise aus besonderen Gründen schon vorher zur Ausübung der Tätigkeit eines Bewährungshelfers geeignet erscheint, doch mindestens das 21. Lebensjahr vollendet hat; im übrigen muß er fähig sein, das Amt eines Geschworenen oder Schöffen auszuüben, wobei jedoch vom Erfordernis der österreichischen Staatsbürgerschaft abgesehen werden kann, wenn dies aus besonderen Gründen geboten erscheint, um anfallende Betreuungsaufgaben erfüllen zu können. Personen, die zu Aufgaben der Sicherheits- oder Kriminalpolizei verwendet werden, dürfen nicht als Bewährungshelfer aufgenommen werden.
 (3) Ob eine Person für die Tätigkeit als Bewährungshelfer geeignet erscheint, hat der Leiter der Dienststelle für Bewährungshilfe (Abs. 1) festzustellen. Zu diesem Zweck hat er ein Gespräch mit dem Bewerber zu führen, Einsicht in die von diesem vorzulegenden Urkunden über seine Person, seine Ausbildung und seine berufliche Tätigkeit zu nehmen und eine Auskunft des Strafregisteramtes einzuholen.
-(4) Den ehrenamtlich tätigen Bewährungshelfern gebührt für den mit ihrer Tätigkeit verbundenen Aufwand eine steuerfreie Entschädigung sowie unbeschadet des Abs. 6 der Ersatz der diese Entschädigung übersteigenden Barauslagen, soweit sie für ihre Tätigkeit erforderlich sind. Die Höhe der ohne Nachweis der Barauslagen zu leistenden Entschädigung beträgt je Schützling monatlich 52 Euro; sie erhöht sich jedoch um ein Drittel, wenn nach der Erklärung des Dienststellenleiters die Barauslagen diesen Betrag im Durchschnitt um wenigstens ein Drittel übersteigen.
-(5) Erhöht sich nach dem 1. Jänner 2002 bis zum 1. März eines Kalenderjahres der von der Statistik Österreich errechnete Tariflohnindex gegenüber dem Stand zum 1. März 2001 in einem Ausmaß, dass eine entsprechende Erhöhung des im Abs. 4 genannten Betrages einen wiederum durch zwei Euro teilbaren Betrag ergibt oder übersteigt, so hat der Bundesminister für Justiz durch Verordnung für das folgende Kalenderjahr den im Abs. 4 genannten Betrag auf diesen durch zwei Euro teilbaren Betrag zu erhöhen.
-(6) Die ehrenamtlichen Bewährungshelfer haben Anspruch auf Ersatz der notwendigen Kosten, die ihnen durch die Reise an den Ort der Besprechung (§ 7), durch den Aufenthalt an diesem Ort und durch die Rückreise verursacht werden. Auf diesen Anspruch finden die Bestimmungen des Gebührenanspruchsgesetzes 1965, BGBl. Nr. 179, über die Gebühren der Geschworenen und Schöffen mit der Maßgabe Anwendung, daß die Bestimmung der Gebühren dem Dienststellenleiter und die Entscheidung über eine Beschwerde gegen diese Bestimmung dem Bundesministerium für Justiz zustehen.
+(4) Den ehrenamtlich tätigen Bewährungshelfern gebührt für den mit ihrer Tätigkeit verbundenen Aufwand eine steuerfreie Entschädigung sowie der Ersatz der diese Entschädigung übersteigenden Barauslagen, soweit sie für ihre Tätigkeit erforderlich sind. Die Höhe der ohne Nachweis der Barauslagen zu leistenden Entschädigung beträgt je Schützling monatlich 64 Euro; sie erhöht sich jedoch um ein Drittel, wenn nach der Erklärung des Dienststellenleiters die Barauslagen diesen Betrag im Durchschnitt um wenigstens ein Drittel übersteigen.
+(Anm.: Abs. 5 und 6 aufgehoben durch BGBl. I Nr. 2/2013)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12028139","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -156,12 +155,12 @@ language_status: "official"
 § 16. Das Gericht hat die Entscheidung, mit der Bewährungshilfe angeordnet wird, nach deren Rechtskraft dem Leiter der Dienststelle für Bewährungshilfe, in deren Sprengel der Rechtsbrecher seinen Wohnsitz oder gewöhnlichen Aufenthalt hat, zuzustellen. Der Dienststellenleiter hat die Person des Bewährungshelfers zu bestimmen und diese dem Gericht unverzüglich bekanntzugeben. Zur Vorbereitung der Entscheidung des Dienststellenleiters sind die Bestimmungen des § 19 Abs. 1 bis 3 dem Sinne nach anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40106029","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40145202","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
 
 **Auswahl des Bewährungshelfers**
 § 17. (1) Als Bewährungshelfer darf nur eine solche Person bestimmt werden, die als hauptamtlich tätiger Bewährungshelfer für jene Dienststelle bestellt ist, in deren Sprengel der Rechtsbrecher seinen Wohnsitz oder gewöhnlichen Aufenthalt hat, oder die als ehrenamtlich tätiger Bewährungshelfer in das Verzeichnis (§ 12 Abs. 1) dieser Dienststelle eingetragen ist.
 (2) Stehen mehrere Bewährungshelfer zur Verfügung, so ist derjenige auszuwählen, dessen Bestellung im Hinblick auf seine Kenntnisse und Fähigkeiten sowie im Hinblick auf die Eigenart und die persönlichen Verhältnisse des Rechtsbrechers am besten geeignet erscheint, den Zweck der Bewährungshilfe zu erfüllen.
-(3) Ein hauptamtlich tätiger Bewährungshelfer darf nicht mehr als 35 und ein ehrenamtlich tätiger Bewährungshelfer in der Regel nicht mehr als fünf Schützlinge betreuen; hierauf ist bei der Auswahl Bedacht zu nehmen.
+(3) Für die Betreuung von durchschnittlich 35 Schützlingen neben den für Äußerungen nach § 15 erforderlichen Erhebungen soll ein Vollzeitäquivalent Sozialarbeit zur Verfügung stehen. Ein ehrenamtlicher Bewährungshelfer soll in der Regel nicht mehr als fünf Schützlinge betreuen. Hierauf ist bei der Auswahl Bedacht zu nehmen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12039014","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
