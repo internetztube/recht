@@ -13,7 +13,7 @@ language_status: "official"
 # Erste Außenwirtschaftsverordnung 2011
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40132422","since":"2011-10-29"} -->
+<!-- {"label":"§ 1","id":"NOR40147175","since":"2013-01-10","amended_by":"BGBl. II Nr. 6/2015"} -->
 
 **1. Abschnitt**
 **Verteidigungsgüter**
@@ -21,12 +21,12 @@ language_status: "official"
 § 1. Verteidigungsgüter im Sinne von § 1 Abs. 1 Z 4 AußHG 2011 sind alle Güter der Gemeinsamen Militärgüterliste der Europäischen Union, ABl. Nr. C 86/01 vom 18.03. 2011 S. 1.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40132423","since":"2011-10-29"} -->
+<!-- {"label":"§ 2","id":"NOR40147176","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **2. Abschnitt**
 **Endverwendung**
 **Beurteilung der Endverwendung**
-§ 2. (1) Dokumente zum Nachweis der Endverwendung im Sinne des § 13 AußHG 2011 haben insbesondere folgende Angaben zu enthalten:
+§ 2. (1) Dokumente zum Nachweis der Endverwendung im Sinne des § 13 AußWG 2011 haben insbesondere folgende Angaben zu enthalten:
 - 1. Güterbeschreibung;
 - 2. Menge der Güter;
 - 3. geschätzter Wert der Güter;
@@ -42,7 +42,7 @@ language_status: "official"
 - 2. Verpflichtungserklärung, dass sämtliche Bescheidauflagen hinsichtlich der Zulässigkeit der Weitergabe der gelieferten Güter eingehalten werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40132424","since":"2011-10-29"} -->
+<!-- {"label":"§ 3","id":"NOR40147177","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **3. Abschnitt**
 **Beschränkungen im Verkehr mit Drittstaaten**
@@ -53,16 +53,17 @@ language_status: "official"
 - 3. danach entweder
   - a) diese Güter unverändert in das Versendungsland wieder ausgeführt werden oder
   - b) Güter der gleichen Anzahl und Beschaffenheit in das Versendungsland ausgeführt werden.
-(2) Die nationale Allgemeingenehmigung gemäß Abs. 1 gilt nicht für Ausfuhren
-- 1. von Gütern mit doppeltem Verwendungszweck, die in Anhang II, Teil 2, der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, angeführt sind oder
-- 2. in ein Bestimmungsland, das einer der in Anlage 1 angeführten Drittstaaten ist.
+(2) Die nationale Allgemeingenehmigung gemäß Abs. 1 gilt nicht für Ausfuhren, die
+- 1. bereits einer allgemeinen Ausfuhrgenehmigung der Union gemäß Art. 9 Abs. 1 der Verordnung (EG) Nr. 428/2009 über eine Gemeinschaftsregelung für die Kontrolle der Ausfuhr, der Verbringung, der Vermittlung und der Durchfuhr von Gütern mit doppeltem Verwendungszweck, ABl. Nr. L 134 vom 29.05.2009 S. 1, in der jeweils geltenden Fassung unterliegen, oder
+- 2. Güter mit doppeltem Verwendungszweck betreffen, die in Anhang IIg der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung angeführt sind, oder
+- 3. ein Bestimmungsland haben, das einer der in Anlage 1 angeführten Drittstaaten ist.
 (3) Die Inanspruchnahme einer nationalen Allgemeingenehmigung im Sinne von Abs. 1 ist in der für die Ausfuhr erforderlichen Zollanmeldung unter Anwendung der hierfür geltenden zollrechtlichen Vorschriften festzuhalten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40132425","since":"2011-10-29"} -->
+<!-- {"label":"§ 4","id":"NOR40147178","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **Meldepflichten bei Verwendung von Globalgenehmigungen**
-§ 4. (1) Die Inhaber von Globalgenehmigungen gemäß § 17 AußHG 2011 haben bis spätestens 1. März jedes Kalenderjahres Meldungen über sämtliche im vorangegangenen Kalenderjahr getätigte Lieferungen vorzunehmen.
+§ 4. (1) Die Inhaber von Globalgenehmigungen gemäß § 17 AußWG 2011 haben bis spätestens 1. März jedes Kalenderjahres Meldungen über sämtliche im vorangegangenen Kalenderjahr getätigte Lieferungen vorzunehmen.
 (2) Die Meldungen gemäß Abs. 1 haben insbesondere zu enthalten:
 - 1. Name und Anschrift des Bescheidinhabers;
 - 2. Nummer der Globalgenehmigung;
@@ -94,7 +95,7 @@ language_status: "official"
 (5) In den Fällen eines begründeten Verdachts im Sinne der Abs. 1 Z 1 und Abs. 3 Z 1 ist einer Meldung ein Dokument zum Nachweis der Endverwendung im Sinne von § 2 anzuschließen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40132427","since":"2011-10-29"} -->
+<!-- {"label":"§ 6","id":"NOR40147179","since":"2013-01-10","amended_by":"BGBl. II Nr. 6/2015"} -->
 
 **4. Abschnitt**
 **Embargos**
@@ -115,21 +116,21 @@ language_status: "official"
 § 7. Keiner Genehmigungspflicht unterliegt die Verbringung von Verteidigungsgütern in andere EU-Mitgliedstaaten, wenn diese Güter nach Reparatur, Instandhaltung, Ausstellung oder Verwendung zu Demonstrationszwecken wieder in das Bundesgebiet zurückgesendet werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40132429","since":"2012-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40147180","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **Allgemeingenehmigungen**
-§ 8. (1) Einer Allgemeingenehmigung unterliegen Verbringungsvorgänge gemäß § 28 Abs. 1 Z 1 bis 5 AußHG 2011 innerhalb der Europäischen Union.
-(2) Einer Allgemeingenehmigung unterliegen andere als im Abs. 1 genannte Verbringungsvorgänge innerhalb der Europäischen Union, bei denen bis zu fünf Stück Schusswaffen, die dem Waffengesetz 1996 - WaffG, BGBl. I Nr. 12/1997, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 4/2008, unterliegen, durch Personen oder Gesellschaften, die eine Gewerbeberechtigung zum Handel mit derartigen Waffen besitzen, verbracht werden.
-(3) Für Allgemeingenehmigungen gemäß den Abs. 1 und 2 mit Ausnahme der Allgemeingenehmigungen gemäß § 28 Abs. 1 Z 5 AußHG 2011 gelten Ausfuhrbeschränkungen in die in der Anlage 1 genannten Drittstaaten.
-(4) Eine Allgemeingenehmigung gemäß § 28 Abs. 1 Z 5 AußHG 2011 darf verwendet werden, wenn entweder
+§ 8. (1) Einer Allgemeingenehmigung unterliegen Verbringungsvorgänge gemäß § 28 Abs. 1 Z 1 bis 5 AußWG 2011 innerhalb der Europäischen Union.
+(2) Einer Allgemeingenehmigung unterliegen andere als im Abs. 1 genannte Verbringungsvorgänge innerhalb der Europäischen Union, bei denen bis zu fünf Stück Schusswaffen, die dem Waffengesetz 1996 WaffG, BGBl. I Nr. 12/1997, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 4/2008, unterliegen, durch Personen oder Gesellschaften, die eine Gewerbeberechtigung zum Handel mit derartigen Waffen besitzen, verbracht werden.
+(3) Für Allgemeingenehmigungen gemäß den Abs. 1 und 2 mit Ausnahme der Allgemeingenehmigungen gemäß § 28 Abs. 1 Z 5 AußWG 2011 gelten Ausfuhrbeschränkungen in die in der Anlage 1 genannten Drittstaaten.
+(4) Eine Allgemeingenehmigung gemäß § 28 Abs. 1 Z 5 AußWG 2011 darf verwendet werden, wenn entweder
 - 1. eine Erklärung des Empfängers vorliegt, mit der bescheinigt wird, dass die im Rahmen dieser Genehmigung verbrachten Bestandteile in seine eigenen Güter integriert sind oder integriert werden sollen und daher als solche zu einem späteren Zeitpunkt nicht wieder selbständig verbracht oder ausgeführt werden können, es sei denn zum Zweck der Wartung oder Reparatur, oder
 - 2. die in Abs. 3 genannten Ausfuhrbeschränkungen eingehalten werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40132430","since":"2012-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40147181","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **Meldepflichten bei Verwendung von Globalgenehmigungen**
-§ 9. (1) Die Inhaber von Globalgenehmigungen gemäß § 30 AußHG 2011 haben bis spätestens 1. März jedes Kalenderjahres Meldungen über sämtliche im vorangegangenen Kalenderjahr getätigte Lieferungen vorzunehmen.
+§ 9. (1) Die Inhaber von Globalgenehmigungen gemäß § 30 AußWG 2011 haben bis spätestens 1. März jedes Kalenderjahres Meldungen über sämtliche im vorangegangenen Kalenderjahr getätigte Lieferungen vorzunehmen.
 (2) Die Meldungen gemäß Abs. 1 haben insbesondere zu enthalten:
 - 1. Name und Anschrift des Bescheidinhabers;
 - 2. Nummer der Globalgenehmigung;
@@ -139,15 +140,15 @@ language_status: "official"
 - 6. Menge und Wert der verbrachten Güter.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40132431","since":"2012-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40147182","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **Voraussetzungen für die Zertifizierung von Unternehmen**
-§ 10. (1) Personen oder Gesellschaften haben als Grundvoraussetzung für eine Zertifizierung gemäß den §§ 36 und 37 AußHG 2011 zum Zweck der praktischen Umsetzung der Verbringungskontrolle innerhalb der Organisationsstruktur ein internes Kontrollsystem einzurichten, das in die bestehenden innerbetrieblichen Ablaufprozesse integriert ist. Dieses System muss mit den Systemen zur Ausfuhrkontrolle unmittelbar vernetzt sein, sodass Ausfuhrvorgänge, die auf eine Verbringung folgen, unverzüglich identifiziert werden können.
+§ 10. (1) Personen oder Gesellschaften haben als Grundvoraussetzung für eine Zertifizierung gemäß den §§ 36 und 37 AußWG 2011 zum Zweck der praktischen Umsetzung der Verbringungskontrolle innerhalb der Organisationsstruktur ein internes Kontrollsystem einzurichten, das in die bestehenden innerbetrieblichen Ablaufprozesse integriert ist. Dieses System muss mit den Systemen zur Ausfuhrkontrolle unmittelbar vernetzt sein, sodass Ausfuhrvorgänge, die auf eine Verbringung folgen, unverzüglich identifiziert werden können.
 (2) Umfang und Komplexität der in Abs. 1 genannten Kontrollsysteme sind auf die Größe des Unternehmens abzustellen und sollen eine vollständige und rasche Nachvollziehbarkeit sämtlicher Verbringungs- und Ausfuhrvorgänge ermöglichen.
 (3) Es ist sicherzustellen, dass für die Abwicklung von Ausfuhren oder Verbringungsvorgängen immer mindestens zwei Personen verantwortlich sind.
-(4) Die Führungskraft gemäß § 36 Abs. 2 Z 3 AußHG 2011 muss jedenfalls einer der verantwortlichen Beauftragten im Sinne von § 50 AußHG 2011 und Mitglied der Geschäftsführung des Unternehmens sein. Ihr hat die persönliche Verantwortung für die Umsetzung aller internen Programme zur Einhaltung der Verbringungs- und Ausfuhrkontrollverfahren und der Pflege des Ausfuhrverwaltungssystems des Unternehmens zuzukommen. Überdies hat ihr die Leitung und Aufsicht über das Personal der Ausfuhr- und Verbringungskontrolle im Unternehmen zu obliegen.
+(4) Die Führungskraft gemäß § 36 Abs. 2 Z 3 AußWG 2011 muss jedenfalls einer der verantwortlichen Beauftragten im Sinne von § 50 AußWG 2011 und Mitglied der Geschäftsführung des Unternehmens sein. Ihr hat die persönliche Verantwortung für die Umsetzung aller internen Programme zur Einhaltung der Verbringungs- und Ausfuhrkontrollverfahren und der Pflege des Ausfuhrverwaltungssystems des Unternehmens zuzukommen. Überdies hat ihr die Leitung und Aufsicht über das Personal der Ausfuhr- und Verbringungskontrolle im Unternehmen zu obliegen.
 (5) Es ist sicher zu stellen, dass sämtliche mit Ausfuhr- und Verbringungsvorgängen befasste Mitarbeiter vor ihrem Einsatz in diesem Bereich unverzüglich mit allen für ihren Tätigkeitsbereich maßgeblichen Vorschriften und internen Kontrollverfahren vertraut gemacht werden und über alle Änderungen dieser Vorschriften und Kontrollverfahren unverzüglich informiert werden.
-(6) Ein Antrag auf Zertifizierung im Sinne von § 36 Abs. 1 AußHG 2011 hat insbesondere folgende Angaben zu enthalten:
+(6) Ein Antrag auf Zertifizierung im Sinne von § 36 Abs. 1 AußWG 2011 hat insbesondere folgende Angaben zu enthalten:
 - 1. Informationen über organisatorische, personelle und technische Ressourcen zur Durchführung und Überwachung von Ausfuhr-, Durchfuhr-, Vermittlungs- und Verbringungsvorgängen;
 - 2. Nachweise über Maßnahmen zur Einhaltung der einschlägigen Verbringungs- und Ausfuhrkontrollvorschriften;
 - 3. Darstellung der Hierarchie der Verantwortlichen und der Verteilung der Zuständigkeiten innerhalb des Unternehmens;
@@ -171,22 +172,22 @@ language_status: "official"
 § 12. Für Chemikalien der Kategorien 1 bis 6 gelten die in der Anlage 4 angegebenen Mengenschwellen. Die angegebenen Mengenschwellen beziehen sich immer auf eine berechnete 100% ige Reinheit der Chemikalien.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40132434","since":"2011-10-29"} -->
+<!-- {"label":"§ 13","id":"NOR40147183","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **Mengenschwellen für die Anwendung von Beschränkungen bei Mischungen von Chemikalien und Fertigprodukten**
-§ 13. (1) Die in § 45 Abs. 1 AußHG 2011 genannten Verbote, Bewilligungs- oder Meldepflichten für alle oder einzelne Vorgänge oder Tätigkeiten bei Mischungen und Fertigprodukten, die Chemikalien der Anlage 4 enthalten, gelten nicht, wenn eine von der jeweiligen Beschränkung erfasste Chemikalie die in der Anlage 4 angegebenen Mengen- und Konzentrationsschwellen unterschreitet.
+§ 13. (1) Die in § 45 Abs. 1 AußWG 2011 genannten Verbote, Bewilligungs- oder Meldepflichten für alle oder einzelne Vorgänge oder Tätigkeiten bei Mischungen und Fertigprodukten, die Chemikalien der Anlage 4 enthalten, gelten nicht, wenn eine von der jeweiligen Beschränkung erfasste Chemikalie die in der Anlage 4 angegebenen Mengen- und Konzentrationsschwellen unterschreitet.
 (2) Als Mischung von Chemikalien gelten auch verdünnte Lösungen einer Chemikalie.
 (3) Die in Abs. 1 genannten Befreiungen gelten nicht für Mischungen, die Chemikalien der Kategorie 1 der Anlage 4 enthalten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40132435","since":"2011-10-29"} -->
+<!-- {"label":"§ 14","id":"NOR40147184","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **Meldepflichten**
-§ 14. (1) Erstmeldungen, periodische Meldungen und Meldungen über die Aufgabe einer Tätigkeit im Sinne von § 44 Abs. 2 AußHG 2011 haben für jede gemäß § 44 Abs. 1 Z 2 bis 4 meldepflichtige Chemikalie und jede Konzentration einer solchen Chemikalie getrennt zu erfolgen.
+§ 14. (1) Erstmeldungen, periodische Meldungen und Meldungen über die Aufgabe einer Tätigkeit im Sinne von § 44 Abs. 2 AußWG 2011 haben für jede gemäß § 44 Abs. 1 Z 2 bis 4 meldepflichtige Chemikalie und jede Konzentration einer solchen Chemikalie getrennt zu erfolgen.
 (2) Alle Arten von Meldungen im Sinne von Abs. 1 haben insbesondere zu enthalten:
 - 1. Name und Anschrift des Meldepflichtigen und Anschriften aller Produktionsstätten in Österreich, in denen die betreffende Chemikalie entwickelt, hergestellt oder gelagert wird;
 - 2. Name und Anschrift des Eigentümers oder des Unternehmens, das die Produktionsstätten betreibt;
-- 3. Name, Anschrift sowie, wenn vorhanden, Telefonnummer, Telefax-Nummer und E-Mail-Adresse eines verantwortlichen Beauftragten gemäß § 50 AußHG 2011;
+- 3. Name, Anschrift sowie, wenn vorhanden, Telefonnummer, Telefax-Nummer und E-Mail-Adresse eines verantwortlichen Beauftragten gemäß § 50 AußWG 2011;
 - 4. chemische Bezeichnung laut Nomenklatur der International Union of Pure and Applied Chemistry (IUPAC), Nummer gemäß dem Chemical Abstracts Service (CAS-Nummer) und allfällige Handelsnamen der Chemikalie;
 - 5. Konzentration der Chemikalie;
 - 6. Anzahl der Produktionsanlagen innerhalb eines Produktionsstandortes des Unternehmens, die meldepflichtige Tätigkeiten durchführen;
@@ -197,7 +198,7 @@ language_status: "official"
 (3) Periodische Meldungen für jede der in Abs. 1 genannten Chemikalien und Konzentrationen sind zu folgenden Zeitpunkten zu übermitteln:
 - 1. Jahresvorausmeldungen, die sich auf die für das nachfolgende Kalenderjahr geplanten meldepflichtigen Tätigkeiten beziehen: bis spätestens 30. September jedes Kalenderjahres und
 - 2. Jahresabschlussmeldungen, die sich auf die im vorangegangenen Kalenderjahr erfolgten meldepflichtigen Tätigkeiten beziehen: bis spätestens 1. März jedes Kalenderjahres.
-(4) Periodische Meldungen betreffend Chemikalien im Sinne von § 44 Abs. 1 Z 2 AußHG 2011 haben überdies folgende Daten zu enthalten:
+(4) Periodische Meldungen betreffend Chemikalien im Sinne von § 44 Abs. 1 Z 2 AußWG 2011 haben überdies folgende Daten zu enthalten:
 - 1. Jahresvorausmeldung:
   - a) im folgenden Kalenderjahr voraussichtlich entwickelte, produzierte und umgesetzte Gesamtmengen jeder Chemikalie oder Konzentration und
   - b) für Chemikalien der Kategorie 2 der Zeitraum, in dem die betroffene Chemikalie voraussichtlich produziert werden soll, und
@@ -207,64 +208,64 @@ language_status: "official"
   - c) eingeführte und aus anderen EU-Mitgliedstaaten bezogene Gesamtmengen jeder Chemikalie, ihre Konzentration sowie Aufschlüsselung dieser Mengen nach Herkunftsland, Hersteller, Versender und Verwendungszweck;
   - d) ausgeführte und in andere EU-Mitgliedstaaten verbrachte Gesamtmengen jeder Chemikalie, ihre Konzentration sowie Aufschlüsselung dieser Mengen nach Ausfuhrland, Hersteller, Endverwender, Versender und Verwendungszweck und
   - e) Lagerbestand jeder Chemikalie und ihre Konzentration an allen Standorten des Unternehmens zu Beginn und am Ende des Kalenderjahres.
-(5) Periodische Meldungen betreffend Chemikalien im Sinne von § 44 Abs. 1 Z 3 AußHG 2011 haben überdies folgende Daten zu enthalten:
+(5) Periodische Meldungen betreffend Chemikalien im Sinne von § 44 Abs. 1 Z 3 AußWG 2011 haben überdies folgende Daten zu enthalten:
 - 1. Jahresvorausmeldung:
   - a) im folgenden Kalenderjahr voraussichtlich entwickelte, produzierte und umgesetzte Gesamtmengen jeder Chemikalie oder Konzentration und
   - b) Anzahl der für Chemikalien der Kategorie 4 verwendeten Produktionsanlagen sowie Anzahl der für Chemikalien der Kategorie 5 verwendeten Produktionsanlagen am Produktionsstandort des Unternehmens und
 - 2. Jahresabschlussmeldung:
   - a) im vergangenen Kalenderjahr entwickelte, produzierte und umgesetzte Gesamtmengen jeder Chemikalie oder Konzentration und
   - b) Anzahl der für Chemikalien der Kategorie 4 verwendeten Produktionsanlagen sowie Anzahl der für Chemikalien der Kategorie 5 verwendeten Produktionsanlagen am Produktionsstandort des Unternehmens.
-(6) Bei Chemikalien im Sinne von § 44 Abs. 1 Z 4 AußHG 2011 sind in der Jahresabschlussmeldung überdies folgende Daten anzugeben:
+(6) Bei Chemikalien im Sinne von § 44 Abs. 1 Z 4 AußWG 2011 sind in der Jahresabschlussmeldung überdies folgende Daten anzugeben:
 - 1. im vergangenen Kalenderjahr entwickelte, produzierte und umgesetzte Gesamtmengen jeder Chemikalie und ihre Konzentration;
 - 2. eingeführte und aus anderen EU-Mitgliedstaaten bezogene Gesamtmengen jeder Chemikalie, ihre Konzentration sowie Aufschlüsselung dieser Mengen nach Herkunftsland, Hersteller, Versender und Verwendungszweck;
 - 3. ausgeführte und in andere EU-Mitgliedstaaten verbrachte Gesamtmengen jeder Chemikalie, ihre Konzentration sowie Aufschlüsselung dieser Mengen nach Ausfuhrland, Endverwender, Versender und Verwendungszweck und
 - 4. Lagerbestand jeder Chemikalie oder Konzentration an allen Standorten des Unternehmens zu Beginn und am Ende des Kalenderjahres.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40132436","since":"2011-10-29"} -->
+<!-- {"label":"§ 15","id":"NOR40147185","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **7. Abschnitt**
 **Auflagen**
 **Nachweis des Einlangens von Gütern beim Empfänger**
-§ 15. (1) Personen oder Gesellschaften, die Verteidigungsgüter gemäß Teil ML1 der im § 1 genannten Gemeinsamen Militärgüterliste der Europäischen Union ausführen, durchführen oder vermitteln, ist als Auflage im Sinne von § 54 Abs. 2 Z 3 AußHG 2011 der Nachweis aufzuerlegen, dass die Güter tatsächlich beim angegebenen Empfänger im Sinne der Genehmigung im angegebenen Bestimmungsland eingelangt sind.
+§ 15. (1) Personen oder Gesellschaften, die Verteidigungsgüter gemäß Teil ML1 der im § 1 genannten Gemeinsamen Militärgüterliste der Europäischen Union ausführen, durchführen oder vermitteln, ist als Auflage im Sinne von § 54 Abs. 2 Z 3 AußWG 2011 der Nachweis aufzuerlegen, dass die Güter tatsächlich beim angegebenen Empfänger im Sinne der Genehmigung im angegebenen Bestimmungsland eingelangt sind.
 (2) Dieser Nachweis ist durch eine vom Empfänger eigenhändig unterfertigte Erklärung zu erbringen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40132437","since":"2011-10-29"} -->
+<!-- {"label":"§ 16","id":"NOR40147186","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **8. Abschnitt**
 **Meldepflichten bei der Verwendung von Allgemeingenehmigungen**
 **Meldepflichten**
-§ 16. (1) Zum Zweck der Registrierung ist dem Bundesminister für Wirtschaft, Familie und Jugend die Absicht zur Verwendung einer oder mehrerer Allgemeingenehmigungen im Sinne von § 1 Abs. 1 Z 26 AußHG 2011 vor Durchführung des ersten Vorgangs zu melden.
+§ 16. (1) Zum Zweck der Registrierung ist dem Bundesminister für Wirtschaft, Familie und Jugend die Absicht zur Verwendung einer oder mehrerer Allgemeingenehmigungen im Sinne von § 1 Abs. 1 Z 26 AußWG 2011 vor Durchführung des ersten Vorgangs zu melden.
 (2) Diese Meldung hat für jede Art der Allgemeingenehmigung, die in Anspruch genommen werden soll, insbesondere folgende Daten zu enthalten:
-- 1. Angabe, ob es sich um eine Allgemeingenehmigung gemäß § 1 Abs. 1 Z 26 lit. a, b oder c AußHG 2011 handelt;
+- 1. Angabe, ob es sich um eine Allgemeingenehmigung gemäß § 1 Abs. 1 Z 26 lit. a, b oder c AußWG 2011 handelt;
 - 2. Name und Anschrift der Person oder Gesellschaft, die diese Allgemeingenehmigung in Anspruch nehmen möchte;
 - 3. Beschreibung der Güter oder Güterkategorien, für die diese Allgemeingenehmigung verwendet werden soll, einschließlich Zolltarifnummern und
 - 4. voraussichtliche Empfänger- und Bestimmungsländer.
 (3) Alle registrierten Personen oder Gesellschaften sind zur jährlichen Meldung aggregierter Daten über alle in einem Kalenderjahr im Rahmen einer Allgemeingenehmigung durchgeführten Geschäftsvorgänge verpflichtet. Diese Meldung ist für jede Allgemeingenehmigung, die verwendet wurde, gesondert abzugeben.
 (4) Eine Meldung gemäß Abs. 3 hat bis spätestens 1. März des Folgejahres zu erfolgen.
 (5) Diese Meldung hat insbesondere folgende Daten zu enthalten:
-- 1. Angabe, ob es sich um eine Allgemeingenehmigung gemäß § 1 Abs. 1 Z 26 lit. a, b oder c AußHG 2011 handelt;
+- 1. Angabe, ob es sich um eine Allgemeingenehmigung gemäß § 1 Abs. 1 Z 26 lit. a, b oder c AußWG 2011 handelt;
 - 2. Name und Anschrift der Person oder Gesellschaft, die die Allgemeingenehmigung in Anspruch genommen hat;
 - 3. Beschreibung der Güter oder Güterkategorien, für die die Allgemeingenehmigung verwendet wurde, einschließlich Zolltarifnummern;
 - 4. Empfänger und bekannte Endverwender der Güter und
 - 5. Gesamtmengen und -werte der ausgeführten oder verbrachten Güter.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40132438","since":"2011-10-29"} -->
+<!-- {"label":"§ 17","id":"NOR40147187","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **9. Abschnitt**
 **Aufzeichnungspflichten**
 **Aufzeichnungen bei Waffen**
-§ 17. Personen oder Gesellschaften, die nicht zur Führung eines Waffenbuches im Sinne von § 144 der Gewerbeordnung, BGBl. Nr. 194/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 111/2010, verpflichtet sind, haben bei der Bezeichnung der Güter im Sinne von § 65 Abs. 2 Z 1 AußHG 2011, wenn es sich dabei um Verteidigungsgüter gemäß Teil ML1 der im § 1 genannten Gemeinsamen Militärgüterliste der Europäischen Union handelt, auch die Erzeugungsnummer anzugeben.
+§ 17. Personen oder Gesellschaften, die nicht zur Führung eines Waffenbuches im Sinne von § 144 der Gewerbeordnung, BGBl. Nr. 194/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 111/2010, verpflichtet sind, haben bei der Bezeichnung der Güter im Sinne von § 65 Abs. 2 Z 1 AußWG 2011, wenn es sich dabei um Verteidigungsgüter gemäß Teil ML1 der im § 1 genannten Gemeinsamen Militärgüterliste der Europäischen Union handelt, auch die Erzeugungsnummer anzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40132439","since":"2011-10-29"} -->
+<!-- {"label":"§ 18","id":"NOR40147188","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **10. Abschnitt**
 **Voranfragen**
 **Inhalt der Anträge**
-§ 18. Eine Voranfrage hat sämtliche Angaben zu enthalten, die eine umfassende Beurteilung des beabsichtigten Vorgangs an Hand der Genehmigungskriterien gemäß dem 2. Hauptstück des AußHG 2011 ermöglichen. Es sind insbesondere anzugeben:
+§ 18. Eine Voranfrage hat sämtliche Angaben zu enthalten, die eine umfassende Beurteilung des beabsichtigten Vorgangs an Hand der Genehmigungskriterien gemäß dem 2. Hauptstück des AußWG 2011 ermöglichen. Es sind insbesondere anzugeben:
 - 1. Güterbeschreibung;
 - 2. Menge der Güter;
 - 3. geschätzter Wert der Güter;
@@ -275,34 +276,35 @@ language_status: "official"
 - 8. Bestimmungsland.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40132440","since":"2011-10-29"} -->
+<!-- {"label":"§ 19","id":"NOR40147189","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **11. Abschnitt**
 **Befreiungsbestimmungen bei Einfuhrbeschränkungen**
 **Befreiungsbestimmungen**
-§ 19. Einfuhrbeschränkungen aufgrund von unmittelbar anwendbarem Recht der Europäischen Union im Sinne von § 1 Abs. 1 Z 24 lit. c AußHG 2011 gelten nicht für Einfuhren von
-  - 1. Waren mit einem Wert von bis zu 1 000 Euro;
-  - 2. Rückwaren im Sinne von Artikel 185 des Zollkodex der Gemeinschaften, Verordnung (EWG) Nr. 2913/92, ABl. Nr. L 302 vom 19.10. 1992 S. 1, in der jeweils geltenden Fassung;
-  - 3. Übersiedlungsgut im Sinne der Artikel 3 bis 11 der Verordnung (EG) Nr. 1186/2009 über das gemeinschaftliche System der Zollbefreiungen, ABl. Nr. L 324 vom 10.12. 2009 S. 23, in der jeweils geltenden Fassung;
-  - 4. Erbschaftsgut im Sinne der Artikel 17 bis 20 der Verordnung (EG) Nr. 1186/2009, in der jeweils geltenden Fassung, und
-  - 5. für zur Absatzförderung, zu Prüfungs-, Analyse- oder Versuchszwecken bestimmte Waren sowie Sendungen an die für Urheberrechtsschutz oder gewerblichen Rechtsschutz zuständigen Stellen im Sinne der Artikel 86 bis 102 der Verordnung (EG) Nr. 1186/2009, in der jeweils geltenden Fassung.
+§ 19. Einfuhrbeschränkungen aufgrund von unmittelbar anwendbarem Recht der Europäischen Union im Sinne von § 1 Abs. 1 Z 24 lit. c AußWG 2011 gelten nicht für Einfuhren von
+- 1. Waren mit einem Wert von bis zu 1 000 Euro;
+- 2. Rückwaren im Sinne von Artikel 185 des Zollkodex der Gemeinschaften, Verordnung (EWG) Nr. 2913/92, ABl. Nr. L 302 vom 19.10. 1992 S. 1, in der jeweils geltenden Fassung;
+- 3. Übersiedlungsgut im Sinne der Artikel 3 bis 11 der Verordnung (EG) Nr. 1186/2009 über das gemeinschaftliche System der Zollbefreiungen, ABl. Nr. L 324 vom 10.12. 2009 S. 23, in der jeweils geltenden Fassung;
+- 4. Erbschaftsgut im Sinne der Artikel 17 bis 20 der Verordnung (EG) Nr. 1186/2009, in der jeweils geltenden Fassung, und
+- 5. für zur Absatzförderung, zu Prüfungs-, Analyse- oder Versuchszwecken bestimmte Waren sowie Sendungen an die für Urheberrechtsschutz oder gewerblichen Rechtsschutz zuständigen Stellen im Sinne der Artikel 86 bis 102 der Verordnung (EG) Nr. 1186/2009, in der jeweils geltenden Fassung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40132441","since":"2011-10-29"} -->
+<!-- {"label":"§ 20","id":"NOR40147190","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **12. Abschnitt**
 **Schlussbestimmungen**
 **Hinweis auf Notifikation**
-§ 20. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG, ABl. Nr. L 24 vom 21.06. 1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12. 2006 S. 81, der Europäischen Kommission notifiziert (Notifikationsnummer 2011/318/A).
+§ 20. Die Verordnung BGBl. II Nr. 343/2011 (Notifikationsnummer 2011/318/A) und die Verordnung BGBl. II Nr. 23/2013 (Notifikationsnummer 2012/363/A) wurden unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission notifiziert.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40132442","since":"2011-10-29"} -->
+<!-- {"label":"§ 21","id":"NOR40147191","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
 
 **Inkrafttreten**
-§ 21. Die §§ 7 bis 10 dieser Verordnung sowie deren § 16, soweit er sich auf Allgemeingenehmigungen im Sinne von § 1 Abs. 1 Z 26 lit. c AußHG 2011 bezieht, treten am 1. Juli 2012, die übrigen Bestimmungen dieser Verordnung treten am Tag nach deren Kundmachung in Kraft.
+§ 21. (1) Die §§ 7 bis 10 dieser Verordnung sowie deren § 16, soweit er sich auf Allgemeingenehmigungen im Sinne von § 1 Abs. 1 Z 26 lit. c AußWG 2011 bezieht, treten am 1. Juli 2012, die übrigen Bestimmungen dieser Verordnung treten am Tag nach deren Kundmachung in Kraft.
+(2) Der Verordnungstitel, die §§ 1, 2, 3 Abs. 2, 4, 6, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19, 20 und 21 Abs. 1 sowie die Anlagen 1 und 3 in der Fassung der Verordnung BGBl. II Nr. 23/2013 treten am Tag nach ihrer Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40132443","since":"2011-10-29"} -->
+<!-- {"label":"Anl. 1","id":"NOR40147192","since":"2013-01-10","amended_by":"BGBl. II Nr. 6/2015"} -->
 
 **Anlage 1**
 **Waffenembargoländer**
@@ -316,7 +318,7 @@ language_status: "official"
 **Demokratische Volksrepublik Korea, Iran, Libyen**
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40132445","since":"2011-10-29"} -->
+<!-- {"label":"Anl. 3","id":"NOR40147193","since":"2013-01-10","amended_by":"BGBl. II Nr. 6/2015"} -->
 
 **Anlage 3**
 **Waffenembargos - Ausnahmen**
