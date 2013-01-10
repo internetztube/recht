@@ -2754,6 +2754,13 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 3. mit 1. Jänner 2017 die §§ 20 Abs. 1 und 22 Abs. 1 in der Fassung des Art. 7 Z 2 und 5 des Bundesgesetzes BGBl. I Nr. 101/2007;
 - 4. rückwirkend mit 1. Jänner 2012 § 20 Abs. 1 in der Fassung des Art. 52 Z 1 und § 22 Abs. 1 in der Fassung des Art. 52 Z 3 des Bundesgesetzes BGBl. I Nr. 35/2012.
 
+## § 231
+<!-- {"label":"§ 231","id":"NOR40146689","since":"2013-01-10","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Schlussbestimmungen zu Art. 8 des Bundesgesetzes BGBl. I Nr. 3/2013 (39. Novelle)**
+§ 231. (1) Die §§ 84 Abs. 1, 118b samt Überschrift und 119a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit 1. Jänner 2014 in Kraft.
+(2) Die Versicherungsanstalt hat die Aufwendungen, die in ihrem Bereich durch die Einführung des Rehabilitationsgeldes nach § 143a ASVG bis zum 31. Dezember 2015 entstanden sind, gemeinsam mit der Pensionsversicherungsanstalt bis zum 31. März 2016 zu evaluieren. Der Evaluierungsbericht ist dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundeministerium für Gesundheit vorzulegen.
+
 ## § 232
 <!-- {"label":"§ 232","id":"NOR40146685","since":"2012-12-29","amended_by":"BGBl. I Nr. 123/2012"} -->
 
