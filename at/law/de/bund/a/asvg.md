@@ -10247,6 +10247,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (7) § 460c zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 ist auf BezieherInnen von Leistungen, für die nach dem Pensionsrecht der Dienstordnungen keine kollektivvertragliche Pensionseinkommensgrenze gilt, so anzuwenden, dass an die Stelle der Prozentsätze von 3,3 %, 4,5 % und 6,0 % die Prozentsätze von 3,5 %, 5,0 % und 7,1 % treten.
 (8) § 25 Abs. 3 APG ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2013 liegt.
 
+## § 670
+<!-- {"label":"§ 670","id":"NOR40147168","since":"2013-01-11","amended_by":"BGBl. I Nr. 4/2013"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 4/2013**
+§ 670. Die §§ 5 Abs. 1 Z 15 und 7 Z 1 lit. g in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2013 treten mit 1. Jänner 2013 in Kraft.
+
 ## § 671
 <!-- {"label":"§ 671","id":"NOR40146962","since":"2012-12-29","amended_by":"BGBl. I Nr. 123/2012"} -->
 
