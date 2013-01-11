@@ -298,7 +298,7 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (4) Sämtliche Daten sind jedenfalls 80 Jahre nach dem Zeitpunkt, zu dem die letzte Haft oder Unterbringung beendet wurde, zu löschen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40106114","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40145177","since":"2013-01-11","amended_by":"BGBl. I Nr. 2/2013"} -->
 
 **Dritter Unterabschnitt**
 **Vollzugsgericht**
@@ -315,7 +315,7 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 - 7. über die Anhaltung eines Strafgefangenen in Einzelhaft gegen seinen Willen, wenn diese mehr als vier Wochen dauert (§ 125);
 (Anm.: Z 8 aufgehoben durch BGBl. Nr. 799/1993)
 - 9. über den nachträglichen Aufschub des Strafvollzuges (§ 133);
-- 10. über das vorläufige Absehen vom Strafvollzug wegen Aufenthaltsverbotes (§ 133a);
+- 10. über das vorläufige Absehen vom Strafvollzug wegen Einreiseverbotes oder Aufenthaltsverbotes (§ 133a);
 (Anm.: Z 11 aufgehoben durch BGBl. Nr. 799/1993)
 - 12. über die bedingte Entlassung und die damit zusammenhängenden Anordnungen, über den Widerruf der bedingten Entlassung und darüber, daß die bedingte Entlassung endgültig geworden ist, soweit in den §§ 179 und 180 nichts anderes bestimmt wird (§§ 46, 48 bis 53 und 56 des Strafgesetzbuches).
 
@@ -1816,7 +1816,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, aber der Landespolizeidirektion zu.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40139152","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 181","id":"NOR40145187","since":"2013-01-11","amended_by":"BGBl. I Nr. 2/2013"} -->
 
 **Siebenter Teil**
 **Schlußbestimmungen**
@@ -1844,6 +1844,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (22) §§ 54a Abs. 1 und 150 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (23) § 12 Abs. 2 und § 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2012 treten mit 1. Juli 2012 in Kraft. Gleichzeitig treten § 14 Abs. 4 und § 18 samt Überschrift außer Kraft. Die am 31. Dezember 2011 gemäß § 18 Abs. 3 bestellten Vertrauenspersonen gelten als bis zum Ablauf des 30. Juni 2012 bestellt.
 (24) § 132 Abs. 7 und § 180a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(25) Die §§ 9 Abs. 4, 10 Abs. 2, 24 Abs. 3a, § 41 Abs. 4, 54 Abs. 2, 102b, 106a, 121 Abs. 5, 133a Abs. 1 und Abs. 3 bis 6, 147 Abs. 1,156c Abs. 1a, 156d Abs. 1 und Abs. 3 und 158 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013, treten mit 1. Jänner 2013 in Kraft. § 156c Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013, gilt jedoch für Verurteilte nicht, die am 1. Jänner 2013 bereits im elektronisch überwachten Hausarrest angehalten werden.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12037164","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
