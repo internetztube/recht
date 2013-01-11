@@ -5562,12 +5562,12 @@ vermindert wird.
 (4) Abweichend von § 140 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen im Jahr 2015 ein Betrag von 14 % des jeweiligen Richtsatzes.
 
 ## § 336
-<!-- {"label":"§ 336","id":"NOR40141591","since":"2012-08-03","amended_by":"BGBl. I Nr. 76/2012"} -->
+<!-- {"label":"§ 336","id":"NOR40146709","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Besondere Pensionsanpassung**
 § 336. Alle Pensionen, die am 1. Oktober 2012 bezogen werden, sind zu diesem Zeitpunkt mit dem Faktor 1,011 zu vervielfachen, wenn
 - 1. ihr Stichtag (§ 104 Abs. 2) vor dem 1. Jänner 2007 liegt,
-- 2. ihre Höhe am 1. Jänner 2008 den Betrag von 747 € nicht erreicht hat und
+- 2. ihre Höhe am 31. Dezember 2007 den Betrag von 747 € nicht erreicht hat und
 - 3. sie für das Jahr 2008 nur mit dem Anpassungsfaktor vervielfacht wurden.
 Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
 
@@ -5583,6 +5583,16 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 
 § 338. (1) Personen, die am 31. Dezember 2016 nicht der Pflichtversicherung in der Unfallversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 150 Euro gemäß § 3 Abs. 2 dieses Bundesgesetzes überschreiten, bleiben weiterhin aus der Unfallversicherung ausgenommen, solange nicht eine flächenmäßige Vergrößerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt.
 (2) Personen, die am 31. Dezember 2016 der Pflichtversicherung in der Unfallversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 150 Euro gemäß § 3 Abs. 2 dieses Bundesgesetzes unterschreiten, können bis zum 31. Dezember 2017 bei der Sozialversicherungsanstalt der Bauern beantragen, dass ihre Pflichtversicherung aufrecht bleibt, solange nicht eine flächenmäßige Verringerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt.
+
+## § 339
+<!-- {"label":"§ 339","id":"NOR40146711","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Schlussbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 3/2013 (40. Novelle)**
+§ 339. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2013 die §§ 21, 23 Abs. 1a, 3 und 12, 167 Abs. 1a und 202 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013;
+- 2. mit 1. Jänner 2014 § 163a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013;
+- 3. rückwirkend mit 1. Juni 2012 die §§ 119 Abs. 2 Z 3, 140 Abs. 4 lit. r und 333 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013.
+(2) § 25 Abs. 3 APG ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2013 liegt.
 
 ## § 340
 <!-- {"label":"§ 340","id":"NOR40146702","since":"2012-12-29","amended_by":"BGBl. I Nr. 123/2012"} -->
