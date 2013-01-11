@@ -134,7 +134,7 @@ Die Jahrespauschalbeträge gemäß Z 1 lit. b und Z 2 lit. b unterliegen einer j
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, bezieht sich dieser Verweis auf die jeweils geltende Fassung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40112779","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40144766","since":"2013-01-11","amended_by":"BGBl. I Nr. 1/2013"} -->
 
 **In-Kraft-Treten, Übergangsbestimmungen**
 § 11. (1) Dieses Bundesgesetz tritt mit 1. März 2004 in Kraft.
@@ -154,6 +154,7 @@ Die Jahrespauschalbeträge gemäß Z 1 lit. b und Z 2 lit. b unterliegen einer j
 - 1. den Ländern ist kein Online-Zugriff gemäß § 7 Abs. 2 Z 1 und den zur Ausstellung eines Energieausweises Berechtigten kein Online-Zugriff gemäß § 7 Abs. 2 Z 7 auf die Daten dieses Landes einzuräumen;
 - 2. der Jahrespauschalbetrag gemäß § 1 Abs. 5 Z 2 lit. a und lit. b. wird erstmals in dem Kalenderjahr fällig, in dem die landesrechtlichen Vorschriften in Kraft treten.
 (7) Wenn nach den landesrechtlichen Vorschriften in einem Land in Bauverfahren alle Merkmale gemäß § 4 Abs. 1 Z 2 und 4 zu erheben sind, hat die Bundesanstalt diese Merkmale durch Befragung bei den Eigentümern bzw. Hausverwaltungen der in diesem Land gelegenen Gebäude, Wohnungen und sonstigen Nutzungseinheiten zwecks Eingabe in das Gebäude- und Wohnungsregister zu erheben, soweit sie noch nicht im Gebäude- und Wohnungsregister erfasst sind. Die Bundesanstalt hat für diesen Zweck Erhebungsformulare aufzulegen und vorzusorgen, dass die Auskunftserteilung auch auf elektronischem Wege erfolgen kann. Die Bundesanstalt hat eine entsprechend dem Umfang der zu erhebenden Merkmale angemessene Frist zur Auskunftserteilung festzulegen. Bei der Erhebung findet das Bundesstatistikgesetz 2000 Anwendung und es besteht Auskunftspflicht gemäß § 9 Z 1 leg. cit. Die Grundbuchsgerichte, Finanzbehörden und Gemeinden sind auf Verlangen der Bundesanstalt verpflichtet, bei der Ermittlung und Zuordnung der Eigentümer und Hausverwaltungen zu den Gebäuden, Wohnungen und sonstigen Nutzungseinheiten mitzuwirken. Die Erhebung ist von der Bundesanstalt innerhalb eines Jahres nach Vorliegen der hierfür erforderlichen Daten der Eigentümer und Hausverwaltungen durchzuführen.
+(8) § 7 Abs. 2 Z 4 bis 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2013 tritt mit 1. Jänner 2013 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40050094","since":"2004-03-01"} -->
@@ -162,6 +163,14 @@ Die Jahrespauschalbeträge gemäß Z 1 lit. b und Z 2 lit. b unterliegen einer j
 § 12. Mit der Vollziehung dieses Gesetzes sind betraut:
 - 1. hinsichtlich des § 4 Abs. 4, des § 6 Abs. 1 Z 3 und des § 6 Abs. 3, soweit dieser sich auf den Bundesminister für Inneres bezieht, der Bundesminister für Inneres;
 - 2. im übrigen der Bundesminister für Wirtschaft und Arbeit.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40144767","since":"2013-01-11"} -->
+
+**Artikel 5**
+**Vollziehungsmaßnahmen**
+**(Anm.: Zu § 7, BGBl. I Nr. 9/2004)**
+§ 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40112780","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
