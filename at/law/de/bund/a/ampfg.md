@@ -165,7 +165,7 @@ language_status: "official"
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40142978","since":"2012-11-15","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40144571","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -217,6 +217,8 @@ language_status: "official"
 (46) § 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft und gilt für Personen, die nach dem 1. Juni 1953 geboren wurden. Für Personen, die vor dem 2. Juni 1953 geboren wurden, gilt § 2 weiterhin in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2011.
 (47) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2012 tritt mit 1. Juli 2012 in Kraft.
 (48) § 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 tritt mit 1. Jänner 2013 in Kraft.
+(49) § 1 Abs. 2 Z 13 bis 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit 1. Jänner 2013 in Kraft.
+(50) § 1 Abs. 1 Z 5 bis 7 und § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40108792","since":"2009-08-19","amended_by":"BGBl. I Nr. 90/2009"} -->
@@ -253,3 +255,9 @@ language_status: "official"
 § 15. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat zur Sicherstellung der Finanzierung besonderer arbeitsmarktpolitischer Projekte insbesondere für Jugendliche, Frauen und Ältere Mittel im Ausmaß von jeweils 41 vH der auf Grund der Änderung des § 2 Abs. 8 durch das Bundesgesetz BGBl. I Nr. 39/2011 sowie des Entfalls des § 2 Abs. 8 durch das 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, durch Beitragsleistungen für Personen, die das 60. Lebensjahr noch nicht vollendet haben, erzielten zusätzlichen Mehreinnahmen der Arbeitsmarktrücklage gemäß § 50 AMSG zur Verfügung zu stellen.
 (2) Die betreffenden Mittel sind jeweils zu akontieren und auf der Grundlage einer gesonderten Berechnung des Hauptverbandes der österreichischen Sozialversicherungsträger abzurechnen. Die Abrechnung hat jeweils im September des Folgejahres zu erfolgen. Die Differenz zwischen der Akontierung und den tatsächlichen bei der Abrechnung festgestellten Einnahmen ist mit der jeweils nächstfolgenden Akontierung gegen zu rechnen.
 (3) Die Akontierung der Mittel für das Jahr 2011 hat im Dezember 2011 zu erfolgen. Die Akontierung der Mittel für das Jahr 2012 und für die Folgejahre hat jeweils im Oktober des laufenden Jahres zu erfolgen. Die Akontierung hat auf der Grundlage einer Prognose ausgehend von den bis dahin vorliegenden Daten betreffend die Entwicklung der Beschäftigung und der Einkommen der arbeitslosenversicherungs(beitrags)pflichtigen unselbständig Beschäftigten, die das 58. Lebensjahr vollendet haben, zu erfolgen
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40144573","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Übergangsregelung zur Auflösungsabgabe**
+§ 17. Bei Beendigung eines arbeitslosenversicherungspflichtigen Dienstverhältnisses vor dem 1. Juli 2013 ist keine Abgabe gemäß § 2b zu leisten, wenn der Betrieb (die Unternehmung) bezüglich des betroffenen Arbeitnehmers gemäß § 2 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG) dem Sachbereich der Urlaubsregelung unterliegt und die für diesen Arbeitnehmer gemäß § 21 BUAG festgesetzten Zuschläge gemäß § 21a BUAG entrichtet hat. Die Bauarbeiter-Urlaubs- und Abfertigungskasse hat als Ersatz für die dadurch entgangenen Abgaben bis spätestens 30. Juni 2013 eine Pauschalabgeltung an die zweckgebundene Gebarung Arbeitsmarktpolitik in der Höhe von 4,8 Mio. € zu leisten.
