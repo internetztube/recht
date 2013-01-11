@@ -246,6 +246,14 @@ Das Grunderwerbsteuergesetz 1987, BGBl. Nr. 309/1987, wird wie folgt geändert:
 (Anm.: Z 1 bis 5 betreffen die Änderungen des Grunderwerbsteuergesetzes 1987)
 - 6. Art I Z 1, 2, 4 und 5 ist auf Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1995 verwirklicht worden sind. Art I Z 3 ist anzuwenden, wenn das Ereignis, das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründet, nach dem 31. Dezember 1993 eingetreten ist.
 
+## Art. 5 § 1
+<!-- {"label":"Art. 5 § 1","id":"NOR40144768","since":"2013-01-11"} -->
+
+**Artikel 5**
+**Vollziehungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 1/2013, zu den §§ 12 und 13, BGBl. Nr. 309/1987)**
+§ 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
+
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40112944","since":"2009-12-31"} -->
 
