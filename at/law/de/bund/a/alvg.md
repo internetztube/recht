@@ -341,7 +341,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (3) Durch den Bezug von Karenzgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, während des Bezuges des Karenzgeldes gestorben ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR40138032","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40144547","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Ausmaß des Arbeitslosengeldes**
 § 20. (1) Das Arbeitslosengeld besteht aus dem Grundbetrag und den Familienzuschlägen sowie einem allfälligen Ergänzungsbetrag.
@@ -349,7 +349,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (3) Familienzuschläge sind für Ehegatten (Lebensgefährten), die kein Einkommen erzielen, das die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermonat übersteigt, zu gewähren, wenn der Arbeitslose zu dessen Unterhalt tatsächlich wesentlich beiträgt und mindestens ein Familienzuschlag gemäß Abs. 2 für eine im gemeinsamen Haushalt mit dem Arbeitslosen lebende oder der Obsorge des Arbeitslosen oder des Ehegatten (Lebensgefährten) obliegende Person, die minderjährig ist oder für die eine Familienbeihilfe wegen Behinderung gebührt, gewährt wird.
 (4) Der Familienzuschlag beträgt für jede zuschlagsberechtigte Person täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf einen Cent.
 (5) Abs. 3 ist auf eingetragene Partner(innen) ebenso wie auf Lebensgefährtinnen sinngemäß anzuwenden.
-(6) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice gebührt zusätzlich zum täglichen Arbeitslosengeld zur Abgeltung der mit der Teilnahme an solchen Maßnahmen verbundenen Mehraufwendungen ein Zusatzbetrag in der Höhe von 1,86 € täglich. Der Zusatzbetrag ist jährlich, erstmals für das Jahr 2014, mit dem Anpassungsfaktor gemäß § 108f ASVG zu vervielfachen und kaufmännisch auf einen Cent zu runden.
+(6) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice gebührt zusätzlich zum täglichen Arbeitslosengeld zur Abgeltung der mit der Teilnahme an solchen Maßnahmen verbundenen Mehraufwendungen ein Zusatzbetrag in der Höhe von 1,86 € täglich. Wenn die mit der Teilnahme an Maßnahmen verbundenen Mehrkosten durch eine Zuschussleistung vom Träger der Einrichtung (§ 18 Abs. 6 lit. e) gedeckt werden, gebührt kein Zusatzbetrag. Der Zusatzbetrag ist jährlich, erstmals für das Jahr 2014, mit dem Anpassungsfaktor gemäß § 108f ASVG zu vervielfachen und kaufmännisch auf einen Cent zu runden.
 
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR40124834","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -721,14 +721,14 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (4) Dieses Bundesgesetz tritt, soweit nicht anderes bestimmt ist, mit 1. Jänner 1992 in Kraft.
 
 ## Art. 3 § 44
-<!-- {"label":"Art. 3 § 44","id":"NOR40134510","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"Art. 3 § 44","id":"NOR40144567","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **ARTIKEL III**
 **Verfahren**
 **Zuständigkeit**
 § 44. (1) Die Zuständigkeit der regionalen Geschäftsstellen des Arbeitsmarktservice (in den übrigen Bestimmungen „regionale Geschäftsstellen“ genannt) und der Landesgeschäftsstellen des Arbeitsmarktservice (in den übrigen Bestimmungen „Landesgeschäftsstellen“ genannt) richtet sich
 - 1. soweit Rechte und Pflichten des Arbeitgebers betroffen sind, nach dem Sitz des Betriebes;
-- 2. soweit Rechte und Pflichten der arbeitslosen Person betroffen sind, nach deren Wohnsitz, mangels eines solchen nach deren gewöhnlichem Aufenthaltsort; nach Beendigung des Bezuges einer Leistung nach diesem Bundesgesetz bleibt die bisherige Zuständigkeit auch bei Wechsel des Wohnsitzes oder gewöhnlichen Aufenthaltsortes, insbesondere betreffend den Widerruf oder auch die Rückforderung von Leistungen, so lange aufrecht, bis ein neuer Anspruch geltend gemacht wird.
+- 2. soweit Rechte und Pflichten der arbeitslosen, beschäftigten oder karenzierten Person betroffen sind, nach deren Wohnsitz, mangels eines solchen nach deren gewöhnlichem Aufenthaltsort; nach Beendigung des Bezuges einer Leistung nach diesem Bundesgesetz bleibt die bisherige Zuständigkeit auch bei Wechsel des Wohnsitzes oder gewöhnlichen Aufenthaltsortes, insbesondere betreffend den Widerruf oder auch die Rückforderung von Leistungen, so lange aufrecht, bis ein neuer Anspruch geltend gemacht wird.
 (2) Ist auf Grund internationaler Verträge bei einem Wohnsitz im Ausland der Bezug von Arbeitslosengeld oder Notstandshilfe im Inland zulässig, so ist die regionale Geschäftsstelle zuständig, in deren Bezirk der Arbeitslose zuletzt beschäftigt war. Dies gilt auch für die Geltendmachung des Anspruches (§ 46), die Einhaltung der Kontrollmeldungen (§ 49) und die Erfüllung der Meldepflicht (§ 50). Das gleiche gilt für den Bezug eines Pensionsvorschusses gemäß § 23. Für die Krankenversicherung des Leistungsbeziehers (§ 40 Abs. 1) ist die nach dem Sitz der regionalen Geschäftsstelle örtlich zuständige Gebietskrankenkasse zuständig.
 
 ## Art. 3 § 45
@@ -965,7 +965,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40142977","since":"2012-11-15","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40144568","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1087,13 +1087,16 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (117) § 34 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 tritt mit 1. Jänner 2011 in Kraft.
 (118) § 26 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 tritt mit 1. Juli 2011 in Kraft.
 (119) § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 tritt mit 1. Jänner 2012 in Kraft.
-(10x) § 1 Abs. 2, § 7 Abs. 5 und § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2012 tritt mit 1. Juni 2012 in Kraft.
+(120) § 1 Abs. 2, § 7 Abs. 5 und § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2012 tritt mit 1. Juni 2012 in Kraft.
 (121) § 8 Abs. 4, § 22 Abs. 2 und 3, § 39 und § 45 Abs. 3 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft.
 (122) § 27 Abs. 2, 3, und 5 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft und gelten für Ansprüche auf Altersteilzeitgeld, die zur Gänze für Zeiträume nach Ablauf des 31. Dezember 2012 zuerkannt werden.
 (123) § 23 und § 39a Abs. 4 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft und gelten für Vorschussleistungen auf Grund der Beantragung von im § 23 Abs. 1 genannten Leistungen nach dem 31. Dezember 2012.
 (124) § 1 Abs. 2 lit. e in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft und gilt für Personen, die nach dem 31. Dezember 1952 geboren sind.
 (125) § 20 Abs. 6, § 36 Abs. 7, § 41 Abs. 1 und § 42 Abs. 1 in der Fassung des 2. Stabilitätsgesetzes 2012 BGBl. I Nr. 35/2012 treten mit 1. Jänner 2013 in Kraft und gelten hinsichtlich der Teilnahme an Maßnahmen, die nach dem 31. Dezember 2012 beginnen.
 (126) § 36 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 tritt mit 1. Jänner 2013 in Kraft.
+(127) § 22 Abs. 2 sowie § 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit 1. Jänner 2013 in Kraft und gelten für Vorschussleistungen auf Grund der Beantragung von im § 23 Abs. 1 genannten Leistungen nach dem 31. Dezember 2012.
+(128) § 36 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 tritt mit 1. Juli 2013 in Kraft.
+(129) § 1 Abs. 1, § 6 Abs. 1, Abs. 2 und Abs. 5, § 7 Abs. 4, § 8, § 10 Abs. 4, § 14 Abs. 4, § 15 Abs. 1 Z 4 und Abs. 3 Z 1, § 16 Abs. 1, Abschnitt 3b (§ 39b samt Überschrift), § 40, § 40a und § 41 Abs. 1 sowie die Überschriften vor § 41 und vor § 42 und § 83 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40095449","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
