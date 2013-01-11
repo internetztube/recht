@@ -5177,14 +5177,24 @@ vermindert wird.
 (5) Abweichend von § 149 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen im Jahr 2015 ein Betrag von 14 % des jeweiligen Richtsatzes.
 
 ## § 346
-<!-- {"label":"§ 346","id":"NOR40141590","since":"2012-08-03","amended_by":"BGBl. I Nr. 76/2012"} -->
+<!-- {"label":"§ 346","id":"NOR40146889","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Besondere Pensionsanpassung**
 § 346. Alle Pensionen, die am 1. Oktober 2012 bezogen werden, sind zu diesem Zeitpunkt mit dem Faktor 1,011 zu vervielfachen, wenn
 - 1. ihr Stichtag (§ 113 Abs. 2) vor dem 1. Jänner 2007 liegt,
-- 2. ihre Höhe am 1. Jänner 2008 den Betrag von 747 € nicht erreicht hat und
+- 2. ihre Höhe am 31. Dezember 2007 den Betrag von 747 € nicht erreicht hat und
 - 3. sie für das Jahr 2008 nur mit dem Anpassungsfaktor vervielfacht wurden.
 Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
+
+## § 347
+<!-- {"label":"§ 347","id":"NOR40146891","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 3/2013 (40. Novelle)**
+§ 347. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2013 die §§ 23, 175 Abs. 1a und 214 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013;
+- 2. mit 1. Jänner 2014 § 171a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013;
+- 3. rückwirkend mit 1. Juni 2012 die §§ 128 Abs. 2 Z 3 und 149 Abs. 4 lit. r in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013.
+(2) § 25 Abs. 3 APG ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2013 liegt.
 
 ## § 348
 <!-- {"label":"§ 348","id":"NOR40146873","since":"2012-12-29","amended_by":"BGBl. I Nr. 123/2012"} -->
