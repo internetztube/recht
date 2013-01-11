@@ -70,7 +70,7 @@ Bei Anwendung der Abfertigungsbestimmungen des § 23a Abs. 1 Angestelltengesetz,
 - 9. feuerungstechnische Spezial-Bauarbeiten in heißen Öfen;
 - 10. wenn schwere körperliche Arbeit bei gleichzeitiger besonders belastender Hitzeexposition geleistet wird, wobei der in Z 2 festgelegte belastungsadäquate Grenzwert um 10 vH tiefer anzusetzen ist. Schwere körperliche Arbeit ist gegeben, wenn bei einer achtstündigen Arbeitszeit mindestens 2000 Arbeitskilokalorien verbraucht werden;
 - 11. bei der optischen Endkontrolle der angeregten Bildröhre, sofern diese Tätigkeit für die Gesamttätigkeit bestimmend ist.
-(3) Der Bundesminister für Arbeit und Soziales hat nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer durch Verordnung festzulegen:
+(3) Der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz hat nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer durch Verordnung festzulegen:
 - 1. Kriterien, bei deren Erfüllung die Vergleichbarkeit im Sinne des Abs. 2 Z 2 gegeben ist sowie Zeitpunkt, Art und Weise der Temperaturmessung;
 - 2. Kriterien, bei deren Erfüllung eine Gesundheitsbelastung gemäß Abs. 2 Z 5 gegeben ist;
 - 3. die Konzentrationswerte von Schadstoffen in der Luft am Arbeitsplatz, bei deren Erreichen ein gesundheitsschädliches Einwirken gemäß Abs. 2 Z 8 gegeben ist.
