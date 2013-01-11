@@ -94,7 +94,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Unterricht, Kunst und Kultur, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40147412","since":"2012-12-29","amended_by":"BGBl. I Nr. 24/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40147416","since":"2013-01-11","amended_by":"BGBl. I Nr. 24/2013"} -->
 
 **Anlage 1**
 | I. | Allgemein bildende und berufsbildende Pflichtschulen |
@@ -404,6 +404,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Zulassungsprüfung: |
 | Vorsitzender …………………………………………………………………..………… | 1,1 |
 | Schriftführer …………………………………………………………………..………… | 1,1 |
+| Prüfer: |
 | für den mündlichen Teil ……………………………………………………...…………. | 2,1 |
 | für den schriftlichen Teil ……………………………………………………...………… | 2,8 |
 | für den praktischen Teil …………………………………………………………………. | 2,1 |
