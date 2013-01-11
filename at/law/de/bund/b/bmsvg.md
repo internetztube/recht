@@ -872,7 +872,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40137831","since":"2012-04-25","amended_by":"BGBl. II Nr. 35/2012"} -->
+<!-- {"label":"§ 73","id":"NOR40144763","since":"2013-01-11","amended_by":"BGBl. I Nr. 4/2013"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -892,6 +892,8 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (15) Die §§ 6 Abs. 2 zweiter Satz und 55 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2010 treten mit 1. Jänner 2011 in Kraft.
 (16) § 29 Abs. 1, § 30 Abs. 2 Z 5 und Abs. 3 Z 3, 4 und 7 sowie § 31 Abs. 1 Z 3a und 4 und § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2011 treten mit 1. September 2011 in Kraft.
 (17) § 44 Abs. 1 und § 45 Abs. 1 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Mai 2012 in Kraft.
+(18) § 20 Abs. 2 erster Satz und Abs. 5, § 26 Abs. 3 Z 2 letzter Satz, § 30 Abs. 2 Z 5a, § 30 Abs. 3 Z 4 und 7 sowie § 47 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2013 treten mit 1 Jänner 2013 in Kraft. § 47 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 4/2013 tritt mit Ablauf des 31. Dezember 2012 außer Kraft, auf Grundlage dieser Bestimmung abgeschlossene Übertrittsverträge behalten ihre Gültigkeit.
+(19) § 64 Abs. 1 erster Satz, Abs. 3 Z 4 und Abs. 4, § 67 Abs. 1 Z 1 und Z 3 sowie § 70 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2013 treten mit 1. Jänner 2013 in Kraft. Die §§ 64 Abs. 4 und 70 gelten für Zeiträume der Beitragspflicht ab 1. Jänner 2013 auch für jene Selbständigen gemäß § 62 Abs. 1 Z 6, deren Beitragspflicht gemäß § 64 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 4/2013 vor dem 1. Jänner 2013 begonnen hat. § 64 Abs. 8 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 4/2013 tritt mit Ablauf des 31. Dezember 2012 außer Kraft; auf Grundlage dieser Bestimmung abgeschlossene Beitrittsverträge behalten ihre Gültigkeit.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40131014","since":"2011-08-02"} -->
