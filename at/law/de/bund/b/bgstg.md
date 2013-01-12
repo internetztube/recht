@@ -164,13 +164,14 @@ language_status: "official"
 § 18. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40126135","since":"2011-02-16","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40144631","since":"2013-01-12","amended_by":"BGBl. I Nr. 12/2013"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
 (1a) § 5 Abs. 3, § 9 Abs. 2, § 10 Abs. 3, § 11 und § 20 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2008 treten mit 1. Mai 2008 in Kraft..
 (1b) § 4 und § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2011 treten mit 1. März 2011 in Kraft.
 (1c) § 8 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(1d) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013 tritt mit 1. Jänner 2013 in Kraft.
 (2) Die Bestimmungen dieses Bundesgesetzes hinsichtlich baulicher Barrieren im Zusammenhang mit Bauwerken, die auf Grund einer vor dem 1. Jänner 2006 erteilten Baubewilligung errichtet wurden, sind bis zum 31. Dezember 2015 nur insoweit anzuwenden, als eine bauliche Barriere rechtswidrig errichtet wurde.
 (3) Die Bestimmungen dieses Bundesgesetzes hinsichtlich Barrieren im Zusammenhang mit Verkehrsanlagen, Verkehrseinrichtungen und Schienenfahrzeugen, die vor dem 1. Jänner 2006 auf Grund der entsprechenden gesetzlichen Bestimmungen genehmigt bzw. bewilligt wurden, sind bis zum 31. Dezember 2015 nur insoweit anzuwenden, als eine Barriere rechtswidrig errichtet wurde.
 (4) Die Bestimmungen dieses Bundesgesetzes hinsichtlich Barrieren im Zusammenhang mit öffentlichen Verkehrsmitteln mit Ausnahme von Schienenfahrzeugen (Abs. 3), die vor dem 1. Jänner 2006 auf Grund der entsprechenden gesetzlichen Bestimmungen zugelassen wurden, sind bis zum 31. Dezember 2008 nur insoweit anzuwenden, als eine Barriere rechtswidrig errichtet wurde.
@@ -184,10 +185,11 @@ language_status: "official"
 (10) Betreiber von Verkehrseinrichtungen, Verkehrsanlagen oder öffentlichen Verkehrsmitteln sind verpflichtet, bis zum 31. Dezember 2006 nach Anhörung der Österreichischen Arbeitsgemeinschaft für Rehabilitation einen Plan zum Abbau von Barrieren für die von ihnen genutzten Einrichtungen, Anlagen und öffentlichen Verkehrsmittel zu erstellen und die etappenweise Umsetzung vorzusehen (Etappenplan Verkehr).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40097816","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"§ 20","id":"NOR40144632","since":"2013-01-12","amended_by":"BGBl. I Nr. 12/2013"} -->
 
 **Vollziehung**
 § 20. Mit der Vollziehung dieses Bundesgesetzes sind betraut
 - 1. hinsichtlich des § 8 und des § 10 Abs. 1 die Bundesregierung,
 - 2. hinsichtlich des § 17 die Bundeskanzlerin bzw. der Bundeskanzler,
-- 3. im Übrigen die Bundesministerin bzw. der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz.
+- 3. im Übrigen die Bundesministerin bzw. der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz,
+- 4. hinsichtlich des § 13 Abs. 3 die Bundesministerin bzw. der Bundesminister für Justiz.
