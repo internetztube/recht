@@ -138,25 +138,6 @@ sind.
 (4) Ergänzend zu den nach diesem Bundesgesetz aus Verletzungen von Kennzeichenrechten nach den Abs. 1 und 3 erwachsenden Ansprüchen gelten § 150 Abs. 1 und Abs. 2 lit. b (angemessenes Entgelt und Herausgabe des Gewinns) sowie die §§ 151 (Rechnungslegung) und 152 Abs. 2 (Unternehmerhaftung) des Patentgesetzes 1970, BGBl. Nr. 259, in der jeweils geltenden Fassung, sinngemäß. § 1489 ABGB gilt für alle Ansprüche in Geld und den Anspruch auf Rechnungslegung. Die Verjährung aller dieser Ansprüche wird auch durch die Klage auf Rechnungslegung unterbrochen.
 (5) § 58 des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der jeweils geltenden Fassung, ist hinsichtlich der in den Abs. 1 und 3 genannten Kennzeichen sinngemäß anzuwenden.
 
-## § 9a
-<!-- {"label":"§ 9a","id":"NOR40023665","since":"2002-01-01"} -->
-
-**Zugaben**
-§ 9a. (1) Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbs
-- 1. in öffentlichen Bekanntmachungen oder anderen Mitteilungen, die für einen größeren Personenkreis bestimmt sind, ankündigt, daß er Verbrauchern neben Waren oder Leistungen unentgeltliche Zugaben (Prämien) gewährt, oder Verbrauchern neben periodischen Druckwerken unentgeltliche Zugaben (Prämien) anbietet, ankündigt oder gewährt oder
-- 2. Unternehmern neben Waren oder Leistungen unentgeltliche Zugaben (Prämien) anbietet, ankündigt oder gewährt,
-kann auf Unterlassung und Schadenersatz in Anspruch genommen werden. Dies gilt auch dann, wenn die Unentgeltlichkeit der Zugabe durch Gesamtpreise für Waren oder Leistungen, durch Scheinpreise für eine Zugabe oder auf andere Art verschleiert wird.
-(2) Abs. 1 ist nicht anzuwenden, wenn die Zugabe besteht
-- 1. in handelsüblichem Zugehör zur Ware oder handelsüblichen Nebenleistungen,
-- 2. in Warenproben,
-- 3. in Reklamegegenständen, die als solche durch eine auffallend sichtbare und dauerhafte Bezeichnung des reklametreibenden Unternehmens gekennzeichnet sind,
-- 4. in geringwertigen Zuwendungen (Prämien) oder geringwertigen Kleinigkeiten, sofern letztere nicht für Zusammenstellungen bestimmt sind, die einen die Summe der Werte der gewährten Einzelgegenstände übersteigenden Wert besitzen,
-- 5. in einem bestimmten oder auf bestimmte Art zu berechnenden Geldbetrag, der der Ware nicht beigefügt ist,
-- 6. in einer bestimmten oder lediglich nach Bruchteilen zu berechnenden Menge derselben Ware,
-- 7. in der Erteilung von Auskünften oder Ratschlägen oder
-- 8. in der Einräumung einer Teilnahmemöglichkeit an einem Preisausschreiben (Gewinnspiel), bei dem der sich aus dem Gesamtwert der ausgespielten Preise im Verhältnis zur Zahl der ausgegebenen Teilnahmekarten (Lose) ergebende Wert der einzelnen Teilnahmekarte 0,36 € und der Gesamtwert der ausgespielten Preise 21 600 € nicht überschreitet; dies kann nur mittels eigener Teilnahmekarten erfolgen.
-Z 8 gilt nicht für Zugaben zu periodischen Druckwerken.
-
 ## § 9c
 <!-- {"label":"§ 9c","id":"NOR12035997","since":"1992-04-01"} -->
 
@@ -197,11 +178,11 @@ kann auf Unterlassung in Anspruch genommen werden.
 § 13. Wer den §§ 10 bis 12 zuwiderhandelt, kann außerdem auf Unterlassung und Schadenersatz in Anspruch genommen werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40091895","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 14","id":"NOR40146378","since":"2013-01-12","amended_by":"BGBl. I Nr. 13/2013"} -->
 
 **2. Allgemeine Bestimmungen**
 **Anspruch auf Unterlassung**
-§ 14. (1) In den Fällen der §§ 1, 1a, 2, 2a, 3, 9a, 9c und 10 kann der Anspruch auf Unterlassung von jedem Unternehmer, der Waren oder Leistungen gleicher oder verwandter Art herstellt oder in den geschäftlichen Verkehr bringt (Mitbewerber), oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern geltend gemacht werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. In den Fällen der §§ 1, 1a, 2, 2a, 9a und 9c kann der Anspruch auf Unterlassung auch von der Bundeskammer für Arbeiter und Angestellte, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, vom Österreichischen Gewerkschaftsbund oder von der Bundeswettbewerbsbehörde geltend gemacht werden. In den Fällen aggressiver oder irreführender Geschäftspraktiken nach § 1 Abs. 1 Z 2, Abs. 2 bis 4, §§ 1a oder 2 kann der Unterlassungsanspruch auch vom Verein für Konsumenteninformation geltend gemacht werden.
+§ 14. (1) In den Fällen der §§ 1, 1a, 2, 2a, 3, 9c und 10 kann der Anspruch auf Unterlassung von jedem Unternehmer, der Waren oder Leistungen gleicher oder verwandter Art herstellt oder in den geschäftlichen Verkehr bringt (Mitbewerber), oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern geltend gemacht werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. In den Fällen der §§ 1, 1a, 2, 2a und 9c kann der Anspruch auf Unterlassung auch von der Bundeskammer für Arbeiter und Angestellte, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, vom Österreichischen Gewerkschaftsbund oder von der Bundeswettbewerbsbehörde geltend gemacht werden. In den Fällen aggressiver oder irreführender Geschäftspraktiken nach § 1 Abs. 1 Z 2, Abs. 2 bis 4, §§ 1a oder 2 kann der Unterlassungsanspruch auch vom Verein für Konsumenteninformation geltend gemacht werden.
 (2) Liegt der Ursprung des Verstoßes in den Fällen aggressiver oder irreführender Geschäftspraktiken nach § 1 Abs. 1 Z 2, Abs. 2 bis 4, §§ 1a oder 2 in Österreich, so kann der Anspruch auf Unterlassung auch von jeder der im Amtsblatt der Europäischen Gemeinschaften von der Kommission gemäß Art. 4 Abs. 3 der Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates der Europäischen Union geltend gemacht werden, sofern
 - 1. die von dieser Einrichtung geschützten Interessen in diesem Mitgliedstaat beeinträchtigt werden und
 - 2. der in der Veröffentlichung angegebene Zweck der Einrichtung diese Klagsführung rechtfertigt.
@@ -234,10 +215,10 @@ kann auf Unterlassung in Anspruch genommen werden.
 § 17. Sind für einen Schaden, dessen Ersatz auf Grund dieses Gesetzes zu leisten ist, mehrere Personen verantwortlich, so haften sie zur ungeteilten Hand.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40091897","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 18","id":"NOR40146379","since":"2013-01-12","amended_by":"BGBl. I Nr. 13/2013"} -->
 
 **Bestimmungen über die Haftung für Handlungen im Betrieb eines Unternehmens**
-§ 18. Der Inhaber eines Unternehmens kann wegen einer nach den §§ 1, 1a, 2, 2a, 7, 9, 9a, 9c, 10 Abs. 1, 11 Abs. 2 und 12 unzulässigen Handlung auch dann auf Unterlassung in Anspruch genommen werden, wenn die Handlung im Betrieb seines Unternehmens von einer anderen Person begangen worden ist. Er haftet in diesen Fällen für Schadenersatz, wenn ihm die Handlung bekannt war oder bekannt sein mußte.
+§ 18. Der Inhaber eines Unternehmens kann wegen einer nach den §§ 1, 1a, 2, 2a, 7, 9, 9c, 10 Abs. 1, 11 Abs. 2 und 12 unzulässigen Handlung auch dann auf Unterlassung in Anspruch genommen werden, wenn die Handlung im Betrieb seines Unternehmens von einer anderen Person begangen worden ist. Er haftet in diesen Fällen für Schadenersatz, wenn ihm die Handlung bekannt war oder bekannt sein mußte.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40091898","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
@@ -255,10 +236,10 @@ kann auf Unterlassung in Anspruch genommen werden.
 (BGBl. Nr. 120/1980, Art. I Z 11)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40091899","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 21","id":"NOR40146380","since":"2013-01-12","amended_by":"BGBl. I Nr. 13/2013"} -->
 
 **Einstellung unerlaubter Mitteilungen in Druckwerken**
-§ 21. (1) Wenn eine geschäftliche Kundgebung oder eine Mitteilung, in Ansehung deren ein Exekutionstitel auf Unterlassung im Sinne der §§ 2, 2a, 7, 9 und 9a vorliegt, in einem nicht der Verfügung des Verpflichteten unterliegenden Druckwerk erscheint, kann auf Antrag des betreibenden Gläubigers von dem zur Bewilligung der Exekution zuständigen Gericht an den Inhaber des mit dem Verlag oder der Verbreitung des Druckwerks befaßten Unternehmens (Herausgeber oder Eigentümer der Zeitung) das Gebot (§ 355 EO) erlassen werden, das fernere Erscheinen der Kundgebung oder Mitteilung in den nach Zustellung des Gebots erscheinenden Nummern, Ausgaben oder Auflagen des Druckwerks oder, wenn das Druckwerk nur diese Kundgebung oder Mitteilung enthält, seine fernere Verbreitung einzustellen.
+§ 21. (1) Wenn eine geschäftliche Kundgebung oder eine Mitteilung, in Ansehung deren ein Exekutionstitel auf Unterlassung im Sinne der §§ 2, 2a, 7 und 9 vorliegt, in einem nicht der Verfügung des Verpflichteten unterliegenden Druckwerk erscheint, kann auf Antrag des betreibenden Gläubigers von dem zur Bewilligung der Exekution zuständigen Gericht an den Inhaber des mit dem Verlag oder der Verbreitung des Druckwerks befaßten Unternehmens (Herausgeber oder Eigentümer der Zeitung) das Gebot (§ 355 EO) erlassen werden, das fernere Erscheinen der Kundgebung oder Mitteilung in den nach Zustellung des Gebots erscheinenden Nummern, Ausgaben oder Auflagen des Druckwerks oder, wenn das Druckwerk nur diese Kundgebung oder Mitteilung enthält, seine fernere Verbreitung einzustellen.
 (2) Diese Maßregel kann auch als einstweilige Verfügung im Sinne des § 382 EO nach Maßgabe der Bestimmungen der Exekutionsordnung auf Antrag einer gefährdeten Partei angeordnet werden. § 24 ist anzuwenden.
 (3) Auf den dem Antragsteller wegen Zuwiderhandlungen gegen das Gebot (§ 355 EO) zustehenden Schadenersatzanspruch ist § 16 anzuwenden.
 
@@ -487,7 +468,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40091905","since":"2007-11-14","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 44","id":"NOR40146381","since":"2013-01-12","amended_by":"BGBl. I Nr. 13/2013"} -->
 
 **Inkrafttreten**
 § 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
@@ -497,6 +478,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (5) Die §§ 9a Abs. 2 Z 8, 29 Abs. 2, 30 Abs. 2, 31 Abs. 3, 33 Abs. 1 und 33f in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 (6) § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2006 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) Die §§ 1, 1a, 2, 2a, 3 Abs. 1, 4 Abs. 1 bis 3, 5, 6 Abs. 2, 8 Abs. 1, 14 Abs. 1 und 2, 18, 21, 27 Abs. 5, 28a, 31 Abs. 4, 33a Abs. 3, 45 und der Anhang in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2007 treten mit 12. Dezember 2007 in Kraft. Die §§ 4 Abs. 4, 6a und 19 Abs. 2 treten mit 12. Dezember 2007 außer Kraft.
+(8) § 9a samt seiner Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2013 tritt mit dem der Kundmachung folgenden Tag außer Kraft. § 14 Abs. 1, § 18, § 21 Abs. 1 sowie Z 6 des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40091906","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
@@ -515,7 +497,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S 19, die Richtlinie 97/55/EG zur Änderung der Richtlinie 84/450/EWG über irreführende Werbung zwecks Einbeziehung der vergleichenden Werbung, ABl. Nr. L 290 vom 23. Oktober 1997, S 18, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, und die Richtlinie 99/34/EG zur Änderung der Richtlinie 85/374/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40091907","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"Anl. 1","id":"NOR40146382","since":"2013-01-12","amended_by":"BGBl. I Nr. 13/2013"} -->
 
 **Anhang**
 **Irreführende Geschäftspraktiken**
@@ -527,7 +509,8 @@ Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschut
 - 6. Die Aufforderung zum Kauf von Produkten zu einem bestimmten Preis und dann
   - a. Weigerung, dem Umworbenen den beworbenen Artikel zu zeigen, oder
   - b. Weigerung, Bestellungen dafür anzunehmen oder innerhalb einer vertretbaren Zeit zu liefern, oder
-  - c. Vorführung eines fehlerhaften Exemplars in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch“-Technik).
+  - c. Vorführung eines fehlerhaften Exemplars
+  - in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch“-Technik).
 - 7. Die unrichtige Behauptung, dass das Produkt nur eine sehr begrenzte Zeit oder nur eine sehr begrenzte Zeit zu bestimmten Bedingungen verfügbar sein werde, um so den Verbraucher zu einer sofortigen Entscheidung zu verleiten, so dass er weder Zeit noch Gelegenheit hat, eine informierte Entscheidung zu treffen.
 - 8. Verbrauchern, mit denen das Unternehmen vor Abschluss des Geschäfts in einer Sprache kommuniziert hat, bei der es sich nicht um eine Amtssprache des Mitgliedstaats handelt, in dem das Unternehmen niedergelassen ist, wird eine nach Abschluss des Geschäfts zu erbringende Leistung zugesichert, diese Leistung anschließend aber nur in einer anderen Sprache erbracht, ohne dass der Verbraucher eindeutig hierüber aufgeklärt wird, bevor er das Geschäft tätigt.
 - 9. Die unrichtige Behauptung oder anderweitiges Herbeiführen des unrichtigen Eindrucks, ein Produkt könne rechtmäßig verkauft werden.
