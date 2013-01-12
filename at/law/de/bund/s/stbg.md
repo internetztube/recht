@@ -267,13 +267,13 @@ sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staa
 (2) Der Fremde hat am Verfahren mitzuwirken und der Behörde alle notwendigen Unterlagen und Beweismittel sowie ein Lichtbild zur Verfügung zu stellen. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung festzulegen, welche Urkunden und Beweismittel jedenfalls vorzulegen sind. Diese Verordnung kann auch Form und Art der Antragstellung, einschließlich bestimmter, ausschließlich zu verwendender Antragsformulare, enthalten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40133455","since":"2012-11-01","amended_by":"BGBl. I Nr. 111/2011"} -->
+<!-- {"label":"§ 20","id":"NOR40146972","since":"2013-01-12","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 § 20. (1) Die Verleihung der Staatsbürgerschaft ist einem Fremden zunächst für den Fall zuzusichern, daß er binnen zwei Jahren das Ausscheiden aus dem Verband seines bisherigen Heimatstaates nachweist, wenn
 - 1. er nicht staatenlos ist;
 - 2. weder § 10 Abs. 6 noch die §§ 16 Abs. 2 oder 17 Abs. 4 Anwendung finden und
 - 3. ihm durch die Zusicherung das Ausscheiden aus dem Verband seines bisherigen Heimatstaates ermöglicht wird oder erleichtert werden könnte.
-(2) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 111/2011)
+(2) Die Zusicherung ist zu widerrufen, wenn der Fremde mit Ausnahme von § 10 Abs. 1 Z 7 auch nur eine der für die Verleihung der Staatsbürgerschaft erforderlichen Voraussetzungen nicht mehr erfüllt.
 (3) Die Staatsbürgerschaft, deren Verleihung zugesichert wurde, ist zu verleihen, sobald der Fremde
 - 1. aus dem Verband seines bisherigen Heimatstaates ausgeschieden ist oder
 - 2. nachweist, daß ihm die für das Ausscheiden aus seinem bisherigen Staatsverband erforderlichen Handlungen nicht möglich oder nicht zumutbar waren.
@@ -634,7 +634,7 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40141143","since":"2012-08-17","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 64a","id":"NOR40146981","since":"2013-01-12","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -651,6 +651,8 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 (12) Verfahren auf Grund eines vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 38/2011 erlassenen Zusicherungsbescheides gemäß § 20 Abs. 1 sind nach den Bestimmungen in der am 30. Juni 2011 gültigen Fassung zu Ende zu führen.
 (13) Die §§ 10 Abs. 2 Z 1, 4 bis 6 und Abs. 4 Z 1, 10a Abs. 1 Z 1, Abs. 2 Z 3 und Abs. 4 Z 2, 11a Abs. 1 Z 3, 12 Z 1 und 2, 15 Abs. 1 Z 1 und Abs. 2, 16 Abs. 1 Z 4, 17 Abs. 1, 32, 35, 53 Z 5 lit. e, 59 Abs. 3 und 64a Abs. 11 und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 treten mit 1. Juli 2011 in Kraft. Der § 53 Z 6 tritt mit Ablauf des 30. Juni 2011 außer Kraft.
 (14) Die §§ 10 Abs. 2 Z 4 und 6, 11a Abs. 4 Z 1, 15 Abs. 1 Z 1 und 41 Abs. 4 in der Fassung BGBl. I Nr. 87/2012 treten mit 1. Jänner 2014 in Kraft.
+(Anm.: Abs. 15 und 16 treten mit 1.4.2013 in Kraft)
+(17) § 64a Abs. 15 in der Fassung des Bundesgesetzes BGBl I. Nr. 16/2013 tritt mit 1. April 2013 in Kraft; § 20 Abs. 2 tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Die §§ 41 Abs. 1, 44, 47 Abs. 1, 50, 52 Abs. 3, 53, Abschnitt Va, 63c Abs. 2, 64a Abs. 16 und § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 treten mit Ausnahme von § 47 Abs. 4 mit 1. November 2013 in Kraft; gleichzeitig treten §§ 45, 53 Z 5 lit. a und b und 54 außer Kraft. § 47 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 tritt mit 1. Jänner 2013 in Kraft. Ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag kann ein Testbetrieb für das ZSR eingerichtet werden. Die hiezu verwendeten Daten sind mit Aufnahme des Echtbetriebes zu löschen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40112642","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
