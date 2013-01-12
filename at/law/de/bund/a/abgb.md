@@ -377,9 +377,10 @@ language_status: "official"
 § 141. Soweit die Eltern nach ihren Kräften zur Leistung des Unterhalts nicht imstande sind, schulden ihn die Großeltern nach den den Lebensverhältnissen der Eltern angemessenen Bedürfnissen des Kindes. Im übrigen gilt der § 140 sinngemäß; der Unterhaltsanspruch eines Enkels mindert sich jedoch auch insoweit, als ihm die Heranziehung des Stammes eigenen Vermögens zumutbar ist. Überdies hat ein Großelternteil nur insoweit Unterhalt zu leisten, als er dadurch bei Berücksichtigung seiner sonstigen Sorgepflichten den eigenen angemessenen Unterhalt nicht gefährdet.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR12017832","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 142","id":"NOR40146729","since":"2013-01-12","amended_by":"BGBl. I Nr. 15/2013"} -->
 
-§ 142. Die Schuld eines Elternteils, dem Kind den Unterhalt zu leisten, geht bis zum Wert der Verlassenschaft auf seine Erben über. In den Anspruch des Kindes ist alles einzurechnen, was das Kind nach dem Erblasser durch eine vertragliche oder letztwillige Zuwendung, als gesetzlichen Erbteil, als Pflichtteil oder durch eine öffentlich-rechtliche oder privatrechtliche Leistung erhält. Reicht der Wert der Verlassenschaft nicht aus, um dem Kind den geschuldeten Unterhalt bis zum voraussichtlichen Eintritt der Selbsterhaltungsfähigkeit zu sichern, so mindert sich der Anspruch des Kindes entsprechend.
+**Rechtsnachfolge in Abstammungssachen**
+§ 142. Nach dem Tod der betroffenen Person kann die Feststellung der Abstammung, deren Änderung oder die Feststellung der Nichtabstammung von den Rechtsnachfolgern oder gegen diese bewirkt werden.
 
 ## § 143
 <!-- {"label":"§ 143","id":"NOR12017833","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
