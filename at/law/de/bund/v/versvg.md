@@ -232,9 +232,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 § 15. Soweit sich die Versicherung auf unpfändbare Sachen bezieht, kann die Forderung aus der Versicherung nur an solche Gläubiger des Versicherungsnehmers übertragen werden, die diesem zum Ersatz der zerstörten oder beschädigten Sachen andere Sachen geliefert haben. Die Zwangsvollstreckung in die Forderung aus der Versicherung unterliegt denselben Beschränkungen.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40138455","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 15a","id":"NOR40144618","since":"2013-01-12","amended_by":"BGBl. I Nr. 12/2013"} -->
 
-§ 15a. (1) Auf eine Vereinbarung, die von den Vorschriften des § 1a, § 1b, § 3, § 5 Abs. 1 bis 3, § 5a, § 5b, § 5c, § 6 Abs. 1 bis 3 und Abs. 5, § 8 Abs. 2 und 3, § 11, §§ 11a bis 11d, § 12 und § 14 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
+§ 15a. (1) Auf eine Vereinbarung, die von den Vorschriften der § 1a, § 1b, § 1c, § 1d, § 3, § 5 Abs. 1 bis 3, § 5a, § 5b, § 5c, § 6 Abs. 1 bis 3 und Abs. 5, § 8 Abs. 2 und 3, § 11, § 11a, § 11b, § 11c, § 11d, § 12 und § 14 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
 (2) Wenn die Vertragsparteien nicht die elektronische Kommunikation (§ 5a) vereinbart haben, können sie die Schriftform ausbedingen, sofern dies aus Gründen der Rechtssicherheit sachlich gerechtfertigt und für den Versicherungsnehmer nicht gröblich benachteiligend ist. Eine solche Vereinbarung der Schriftform bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss.
 
 ## § 15b
@@ -1613,7 +1613,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR40138485","since":"2012-04-25","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 191c","id":"NOR40144622","since":"2013-01-12","amended_by":"BGBl. I Nr. 12/2013"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
@@ -1627,6 +1627,8 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (10) §§ 14 Abs. 1, 43 Abs. 5, 77, 157 und 177 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft. Sie sind in Ansehung von Insolvenzverfahren anzuwenden, die nach dem 31. Juli 2010 bei Gericht anhängig werden; in Ansehung von bereits zuvor begonnenen Konkurs- und Ausgleichsverfahren sind die bis zum Ablauf des 31. Juli 2010 bestehenden Vorschriften weiter anzuwenden.
 (11) Der Kurztitel samt Abkürzung sowie die §§ 1b, 3 bis 6, 8, 12, 15a, 16, 18, 34a, 35, 37, 43, 72, 75, 158d, 158e, 158l, 158n, 164, 165a, 176, 178 und 178c in der Fassung des Bundesgesetzes BGBl I Nr. 34/2012 treten mit 1. Juli 2012 in Kraft. Diese Bestimmungen sind auf Vereinbarungen anzuwenden, die nach diesem Zeitpunkt abgeschlossen werden. § 1b Abs. 2 ist auf Erklärungen anzuwenden, die nach dem 30. Juni 2012 abgegeben werden.
 (12) Die §§ 11a bis 11d in der Fassung des Bundesgesetzes BGBl I Nr. 34/2012 treten mit 1. Oktober 2012 in Kraft. Diese Bestimmungen sind auf Vereinbarungen anzuwenden, die nach diesem Zeitpunkt abgeschlossen werden.
+(13) § 1c und die Aufnahme des § 1c in den § 15a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013, treten mit 21. Dezember 2012 in Kraft und sind auf Versicherungsverträge anzuwenden, bei denen der Abschluss eines neuen Vertrags nach dem 20. Dezember 2012 erfolgt. § 1d und die Aufnahme des § 1d in den § 15a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013, treten mit 1. Jänner 2013 in Kraft und sind auf Versicherungsverträge, Änderungen oder Kündigungen derselben anzuwenden, soweit sie nach dem 31. Dezember 2012 abgeschlossen werden oder erfolgen. Die §§ 41b und 178g Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013 treten mit 1. Jänner 2013 in Kraft.
+(14) § 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013, tritt mit 1. Februar 2013 in Kraft und ist auf Verträge anzuwenden, die ab diesem Zeitpunkt geschlossen werden.
 
 ## § 191d
 <!-- {"label":"§ 191d","id":"NOR12041199","since":"1999-08-14","amended_by":"BGBl. I Nr. 150/1999"} -->
