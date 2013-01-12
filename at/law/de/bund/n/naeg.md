@@ -126,12 +126,14 @@ language_status: "official"
 (3) Zwischenstaatliche Übereinkommen auf dem Gebiet des Namensrechts werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40113324","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40147159","since":"2013-01-12","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 § 11. (1) Dieses Bundesgesetz tritt am 1. Juli 1988 in Kraft.
 (2) Ferner treten in Kraft:der § 1 Abs. 1, die §§ 2, 3 Abs. 1 Z 3 bis 8 und Abs. 2, die §§ 4 bis 6, 8, 9, 10 Abs. 2a, die §§ 11 und 12 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1995 mit 1. Mai 1995.
 (2a) Die §§ 2 Abs. 1 Z 7a, 3 Abs. 2 Z 1 lit. c sowie 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.(3) Verordnungen zur Durchführung dieses Bundesgesetzes können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten frühestens mit diesem Bundesgesetz in Kraft.
 (4) Verordnungen zur Durchführung des Bundesgesetzes BGBl. Nr. 25/1995 können von dem der Kundmachung des genannten Bundesgesetzes folgenden Tag an erlassen werden. Sie treten frühestens mit 1. Mai 1995 in Kraft.
+(5) Die §§ 2 und 3 in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013 treten mit 1. April 2013 in Kraft.
+(5) Der § 9 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 tritt mit 1. November 2013 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12065063","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
