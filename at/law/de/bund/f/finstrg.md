@@ -297,14 +297,14 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (3) Wird die im § 15 BAO vorgeschriebene Anzeige innerhalb der dort vorgeschriebenen Frist ordnungsgemäß erstattet, so ist sie einer Selbstanzeige derjenigen, welche die im § 15 BAO bezeichnete Erklärung abzugeben unterlassen oder unrichtig oder unvollständig abgegeben haben, gleichzuhalten; die Bestimmungen des § 29 gelten sinngemäß.
 
 ## Art. 1 § 30a
-<!-- {"label":"Art. 1 § 30a","id":"NOR40123217","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 30a","id":"NOR40144874","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Strafaufhebung in besonderen Fällen (Verkürzungszuschlag)**
 § 30a. (1) Die Abgabenbehörden sind berechtigt, eine Abgabenerhöhung von 10 % der im Zuge einer abgabenrechtlichen Überprüfungsmaßnahme festgestellten Nachforderungen, soweit hinsichtlich der diese begründenden Unrichtigkeiten der Verdacht eines Finanzvergehens besteht, festzusetzen, sofern dieser Betrag für ein Jahr (einen Veranlagungszeitraum) insgesamt 10 000 Euro, in Summe jedoch 33 000 Euro nicht übersteigt, sich der Abgabe- oder Abfuhrpflichtige spätestens 14 Tage nach Festsetzung der Abgabennachforderung mit dem Verkürzungszuschlag einverstanden erklärt oder diesen beantragt und er auf die Erhebung eines Rechtsmittels gegen die Festsetzung der Abgabenerhöhung wirksam verzichtet. Werden die Abgabenerhöhung und die dieser zugrunde liegenden Abgabennachforderungen innerhalb eines Monats nach deren Festsetzung tatsächlich mit schuldbefreiender Wirkung zur Gänze entrichtet, so tritt Straffreiheit hinsichtlich der im Zusammenhang mit diesen Abgabennachforderungen begangenen Finanzvergehen ein. Ein Zahlungsaufschub darf nicht gewährt werden.
 (2) Werden mehrere Überprüfungsmaßnahmen gleichzeitig oder in unmittelbarer Folge durchgeführt, so ist die Summe aller Verkürzungsbeträge für die Zulässigkeit der Festsetzung einer Abgabenerhöhung nach Abs. 1 maßgeblich.
 (3) Tritt wegen Nichteinhaltung der Erfordernisse des Abs. 1 Straffreiheit nicht ein, so entfällt ab diesem Zeitpunkt die Verpflichtung zur Entrichtung der Abgabenerhöhung. Allenfalls bis dahin entrichtete Beträge sind gutzuschreiben.
 (4) Im Falle einer nachträglichen Herabsetzung der Abgabenschuld hat die Berechnung der Abgabenerhöhung unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
-(5) Unbeschadet des § 108 Abs. 2 ZollR-DG ist die Festsetzung einer Abgabenerhöhung im Zusammenhang mit Zöllen und mit Abgaben, die von den Zollämtern zu erheben sind, unzulässig.
+(5) Die Festsetzung der Abgabenerhöhung ist im Zusammenhang mit Zöllen und mit Abgaben, die von den Zollämtern zu erheben sind, unzulässig.
 (6) Die Festsetzung einer Abgabenerhöhung ist weiters ausgeschlossen, wenn hinsichtlich der betroffenen Abgaben bereits ein Finanzstrafverfahren anhängig ist, eine Selbstanzeige vorliegt oder es einer Bestrafung bedarf, um den Täter von der Begehung weiterer Finanzvergehen abzuhalten.
 (7) Die Festsetzung der Abgabenerhöhung stellt keine Verfolgungshandlung dar. Die strafrechtliche Verfolgung einer weiteren, hinsichtlich derselben Abgabenart und desselben Erhebungszeitraumes bewirkten Abgabenverkürzung oder einer Nichtentrichtung (Nichtabfuhr) von Selbstbemessungsabgaben wird dadurch nicht gehindert.
 (8) Die Abgabenerhöhung gilt als Nebenanspruch im Sinne des § 3 BAO.
@@ -340,7 +340,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (5) Die Bestimmungen der Abs. 1 und 3 gelten dem Sinne nach auch für den Haftungsbeteiligten (§ 76 lit. b).
 
 ## Art. 1 § 33
-<!-- {"label":"Art. 1 § 33","id":"NOR40123218","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 33","id":"NOR40144876","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **II. Hauptstück.**
 **Besonderer Teil.**
@@ -351,9 +351,9 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 - b) unter Verletzung der Verpflichtung zur Führung von dem § 76 des Einkommensteuergesetzes 1988 sowie dazu ergangener Verordnungen entsprechenden Lohnkonten eine Verkürzung von Lohnsteuer, Dienstgeberbeiträgen zum Ausgleichsfonds für Familienbeihilfen oder Zuschlägen zum Dienstgeberbeitrag
 bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (3) Eine Abgabenverkürzung nach Abs. 1 oder 2 ist bewirkt,
-- a) wenn Abgaben, die bescheidmäßig festzusetzen sind, zu niedrig festgesetzt wurden oder infolge Unkenntnis der Abgabenbehörde von der Entstehung des Abgabenanspruches mit dem Ablauf der gesetzlichen Erklärungsfrist (Anmeldefrist, Anzeigefrist) nicht festgesetzt werden konnten,
+- a) mit Bekanntgabe des Bescheides, mit dem bescheidmäßig festzusetzende Abgaben zu niedrig festgesetzt wurden oder wenn diese infolge Unkenntnis der Abgabenbehörde von der Entstehung des Abgabenanspruches mit dem Ablauf der gesetzlichen Erklärungsfrist (Anmeldefrist, Anzeigefrist) nicht festgesetzt werden konnten,
 - b) wenn Abgaben, die selbst zu berechnen sind, ganz oder teilweise nicht entrichtet (abgeführt) wurden,
-- c) wenn Abgabengutschriften, die bescheidmäßig festzusetzen sind, zu Unrecht oder zu hoch festgesetzt wurden,
+- c) mit Bekanntgabe des Bescheides, mit dem Abgabengutschriften, die bescheidmäßig festzusetzen sind, zu Unrecht oder zu hoch festgesetzt wurden,
 - d) wenn Abgabengutschriften, die nicht bescheidmäßig festzusetzen sind, zu Unrecht oder zu hoch geltend gemacht wurden,
 - e) wenn eine Abgabe zu Unrecht erstattet oder vergütet oder eine außergewöhnliche Belastung zu Unrecht abgegolten wurde, oder
 - f) wenn auf einen Abgabenanspruch zu Unrecht ganz oder teilweise verzichtet oder eine Abgabenschuldigkeit zu Unrecht ganz oder teilweise nachgesehen wurde.
@@ -471,11 +471,11 @@ Außerdem sind die Bestimmungen der §§ 33, 35 und 37 über den Verfall anzuwen
 (2) Der fahrlässige Eingriff in Monopolrechte wird mit einer Geldstrafe bis zur Hälfte der Bemessungsgrundlage nach § 44 Abs. 2 geahndet.
 
 ## Art. 1 § 46
-<!-- {"label":"Art. 1 § 46","id":"NOR12054019","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 46","id":"NOR40144877","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Monopolhehlerei.**
 § 46. (1) Der Monopolhehlerei macht sich schuldig wer vorsätzlich
-- a) Monopolgegenstände (§ 17 Abs. 4) oder Erzeugnisse aus Monopolgegenständen, hinsichtlich welcher in Monopolrechte eingegriffen wurde, kauft, zum Pfand nimmt oder sonst an sich bringt, verheimlicht oder verhandelt,
+- a) Monopolgegenstände oder Erzeugnisse aus Monopolgegenständen, hinsichtlich welcher in Monopolrechte eingegriffen wurde, kauft, zum Pfand nimmt oder sonst an sich bringt, verheimlicht oder verhandelt,
 - b) den Täter eines in lit. a bezeichneten Finanzvergehens nach der Tat dabei unterstützt, eine Sache oder Erzeugnisse aus einer Sache, hinsichtlich welcher das Finanzvergehen begangen wurde, zu verheimlichen oder zu verhandeln.
 (2) Die Monopolhehlerei wird mit einer Geldstrafe bis zum Einfachen der Bemessungsgrundlage (§ 44 Abs. 2) geahndet. Auf Verfall ist nach Maßgabe des § 17 zu erkennen.
 (3) Wer eine der im Abs. 1 bezeichneten Taten fahrlässig begeht, ist mit einer Geldstrafe bis zur Hälfte der Bemessungsgrundlage (§ 44 Abs. 2) zu bestrafen.
@@ -579,11 +579,11 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 (8) Kann eine Prüfung, ob das Gericht nach den Abs. 1 bis 4 zur Ahndung des Finanzvergehens zuständig sei, noch nicht vorgenommen werden, so hat die Finanzstrafbehörde alle zur Sicherung der Beweise erforderlichen Maßnahmen zu treffen. Solche Maßnahmen der Finanzstrafbehörde sind wegen Unzuständigkeit nicht anfechtbar, wenn sich später die gerichtliche Zuständigkeit herausstellt.
 
 ## Art. 1 § 54
-<!-- {"label":"Art. 1 § 54","id":"NOR40123236","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 54","id":"NOR40144878","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 54. (1) Findet die Finanzstrafbehörde nach Einleitung des Finanzstrafverfahrens, dass für die Ahndung des Finanzvergehens das Gericht zuständig ist, so hat sie das Strafverfahren nach den Bestimmungen des Dritten Unterabschnittes weiter zu führen und hievon den Beschuldigten und die gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zu verständigen; Personen, die sich in vorläufiger Verwahrung oder in Untersuchungshaft der Finanzstrafbehörde befinden, sind dem Gericht zu übergeben. Zugleich ist das verwaltungsbehördliche Finanzstrafverfahren vorläufig einzustellen.
-(2) Über die Beschlagnahme von Gegenständen und über Sicherstellungsmaßnahmen ist der Staatsanwaltschaft unverzüglich zu berichten (§ 100 Abs. 2 Z 2 StPO). Soweit nicht binnen sechs Wochen nach der Verständigung das Gericht seinerseits die Beschlagnahme anordnet (§ 207a), hat die Finanzstrafbehörde die Beschlagnahme oder Sicherstellung unverzüglich aufzuheben.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 44/2007)
+(2) Über die Beschlagnahme von Gegenständen und über Sicherstellungsmaßnahmen ist der Staatsanwaltschaft unverzüglich zu berichten (§ 100 Abs. 2 Z 2 StPO). Sie gelten als gemäß § 110 StPO sichergestellt.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 44/2007)
 (4) Wird ein Strafverfahren wegen eines Finanzvergehens ohne Berichte der Finanzstrafbehörde (§ 100 Abs. 2 StPO) bei der Staatsanwaltschaft oder bei Gericht geführt, so hat die Finanzstrafbehörde, sobald sie von diesem Verfahren Kenntnis erlangt, ein wegen desselben Finanzvergehens geführtes verwaltungsbehördliches Finanzstrafverfahren vorläufig einzustellen. Ist das verwaltungsbehördliche Finanzstrafverfahren bereits rechtskräftig abgeschlossen und der Strafvollzug eingeleitet, so ist er zu unterbrechen.
 (5) Wird durch die Staatsanwaltschaft das Ermittlungsverfahren gemäß § 202 Abs. 1 eingestellt oder wird das gerichtliche Verfahren rechtskräftig durch eine Entscheidung, die auf der Ablehnung der Zuständigkeit beruht (Unzuständigkeitsentscheidung), beendet, so hat die Finanzstrafbehörde das Finanzstrafverfahren fortzusetzen; einer Bestrafung darf aber kein höherer strafbestimmender Wertbetrag zugrunde gelegt werden, als er der finanzstrafbehördlichen Zuständigkeit entspricht. Der unterbrochene Strafvollzug ist fortzusetzen.
 (6) Wird das gerichtliche Verfahren anders als durch Unzuständigkeitsentscheidung rechtskräftig beendet, so hat die Finanzstrafbehörde ihr Verfahren und den Strafvollzug endgültig einzustellen und eine bereits ergangene Entscheidung außer Kraft zu setzen. Eine bereits vollstreckte Strafe hat das Gericht auf die gerichtliche Strafe wegen des Finanzvergehens anzurechnen.
@@ -618,10 +618,10 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 (8) Nach rechtswirksamer Beendigung eines Finanzstrafverfahrens ist die neuerliche Verfolgung desselben Verdächtigen wegen derselben Tat unzulässig. Die Bestimmungen über die Wiederaufnahme des Verfahrens und die Wiedereinsetzung in den vorigen Stand sowie die Fortführung des Verfahrens nach § 170 bleiben hievon unberührt.
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR40143687","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40146293","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **II. Hauptstück.**
-**Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.**
+**Behörden des verwaltungsbehördlichen Finanzstrafverfahrens und organisatorische Bestimmungen zum Beschwerdeverfahren.**
 **A. Zuständigkeit.**
 § 58. (1) Zur Durchführung des Finanzstrafverfahrens sind als Finanzstrafbehörden erster Instanz zuständig:
 - a) für Finanzvergehen, die bei oder im Zusammenhang mit der Ein-, Aus- oder Durchfuhr von Waren begangen werden, und für Finanzvergehen, durch welche sonst Abgaben- oder Monopolvorschriften oder andere Rechtsvorschriften, deren Handhabung der Zollverwaltung oder ihren Organen obliegt, verletzt werden, jenes Zollamt, in dessen Bereich diese Finanzvergehen begangen oder entdeckt worden sind;
@@ -1841,19 +1841,20 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 196a. Das Hauptverfahren wegen gerichtlich strafbarer Finanzvergehen obliegt dem Landesgericht als Schöffengericht.
 
 ## Art. 1 § 199
-<!-- {"label":"Art. 1 § 199","id":"NOR40088730","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 1 § 199","id":"NOR40144958","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Zum 3. Hauptstück**
 § 199. (1) Der Beschuldigte kann zur Unterstützung seines Verteidigers einen Wirtschaftstreuhänder beiziehen.
 (2) Für den Wirtschaftstreuhänder gelten § 57, § 58 Abs. 1, 3 und 4 und § 60 StPO sinngemäß. Er kann gleich einem Verteidiger an mündlichen Verhandlungen teilnehmen. Zu Anträgen und Willenserklärungen für den Vertretenen und zur Ausführung von Rechtsmitteln ist er nicht berechtigt.
+(3) Haftungsbeteiligte im Sinne des § 64 StPO sind auch Personen, die für Wertersätze (§ 19) haften.
 
 ## Art. 1 § 200
-<!-- {"label":"Art. 1 § 200","id":"NOR40088731","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 1 § 200","id":"NOR40144959","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Zu den §§ 67 bis 70**
 § 200. (1) Der Finanzstrafbehörde kommt in dem nicht von ihr geführten Ermittlungsverfahren sowie im Haupt- und im Rechtsmittelverfahren wegen Finanzvergehen kraft Gesetzes die Stellung eines Privatbeteiligten zu.
 (2) Außer den Rechten des Opfers, des Privatbeteiligten und des Subsidiaranklägers hat die Finanzstrafbehörde noch folgende Rechte:
-- a) Sie kann im gleichen Umfang wie der Staatsanwalt gerichtliche Entscheidungen bekämpfen und die Wiederaufnahme des Strafverfahrens verlangen.
+- a) Sie kann im gleichen Umfang wie die Staatsanwaltschaft gerichtliche Entscheidungen bekämpfen und die Wiederaufnahme des Strafverfahrens verlangen.
 - b) Ihre Nichtigkeitsbeschwerde bedarf nicht der Unterschrift eines Verteidigers.
 - c) Die Anberaumung von Haftverhandlungen (§§ 175 und 176 StPO), die Freilassung des Beschuldigten und die Anberaumung von mündlichen Verhandlungen im Rechtsmittelverfahren ist ihr mitzuteilen.
 - d) Ihre Vertreter können bei den Haftverhandlungen und bei den mündlichen Verhandlungen im Rechtsmittelverfahren das Wort ergreifen und Anträge stellen.
@@ -1931,22 +1932,22 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 209. Jede Anklageschrift wegen eines Finanzvergehens ist auch der Finanzstrafbehörde zuzustellen; die Staatsanwaltschaft hat hierauf Bedacht zu nehmen und dem Gerichte auch eine Ausfertigung der Anklageschrift für die Finanzstrafbehörde zu überreichen.
 
 ## Art. 1 § 210
-<!-- {"label":"Art. 1 § 210","id":"NOR40088804","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 1 § 210","id":"NOR40144961","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Zu § 215**
-§ 210. (1) Erachtet der Gerichtshof zweiter Instanz bei der Entscheidung über den Einspruch gegen eine Anklage wegen Finanzvergehens, daß die Gerichte zur Ahndung nicht zuständig seien, so hat er der Anklage keine Folge zu geben und das Verfahren wegen Unzuständigkeit einzustellen.
+§ 210. (1) Erachtet das Oberlandesgericht bei der Entscheidung über den Einspruch gegen eine Anklage wegen Finanzvergehens, daß die Gerichte zur Ahndung nicht zuständig seien, so hat es der Anklage keine Folge zu geben und das Verfahren wegen Unzuständigkeit einzustellen.
 (2) Unter den Voraussetzungen des Abs. 1 ist eine Unzuständigkeitsentscheidung ohne Rücksicht darauf zu fällen, ob der Anklage auch aus anderen Gründen nicht Folge gegeben werden könnte.
 (3) Erfüllt die Anklagetat auch den Tatbestand einer gerichtlich strafbaren Handlung, die kein Finanzvergehen ist, so hat die Einstellung des Strafverfahrens wegen des Finanzvergehens keinen Einfluß auf die Zulässigkeit der Anklage im übrigen.
-(4) Der Gerichtshof zweiter Instanz hat in der Einspruchsentscheidung darzulegen, aus welchen Gründen er die gerichtliche Zuständigkeit zur Ahndung des Finanzvergehens ablehne. Ist diese Zuständigkeit im Anklageeinspruch ausdrücklich angefochten, so hat er auch darzulegen, aus welchen Gründen er sie annehme.
-(5) Eine Einspruchsentscheidung, in der die gerichtliche Zuständigkeit zur Ahndung des Finanzvergehens abgelehnt wird, ist der Finanzstrafbehörde auch zuzustellen, wenn sie nicht als Ankläger statt des Staatsanwaltes einschreitet.
+(4) Das Oberlandesgericht hat in der Einspruchsentscheidung darzulegen, aus welchen Gründen es die gerichtliche Zuständigkeit zur Ahndung des Finanzvergehens ablehne. Ist diese Zuständigkeit im Anklageeinspruch ausdrücklich angefochten, so hat es auch darzulegen, aus welchen Gründen es sie annehme.
+(5) Eine Einspruchsentscheidung, in der die gerichtliche Zuständigkeit zur Ahndung des Finanzvergehens abgelehnt wird, ist der Finanzstrafbehörde auch zuzustellen, wenn sie nicht als Ankläger statt der Staatsanwaltschaft einschreitet.
 (6) Eine Einspruchsentscheidung, die die gerichtliche Zuständigkeit zur Ahndung des Finanzvergehens ausspricht, bindet das Gericht im weiteren Verfahren nicht.
-(7) Nach der Einstellung des Strafverfahrens wegen eines Finanzvergehens durch den Gerichtshof zweiter Instanz kann das gerichtliche Verfahren wegen dieses Vergehens nur fortgesetzt werden, wenn die Wiederaufnahme nach § 220 bewilligt worden ist.
+(7) Nach der Einstellung des Strafverfahrens wegen eines Finanzvergehens durch das Oberlandesgericht kann das gerichtliche Verfahren wegen dieses Vergehens nur fortgesetzt werden, wenn die Wiederaufnahme nach § 220 bewilligt worden ist.
 
 ## Art. 1 § 211
-<!-- {"label":"Art. 1 § 211","id":"NOR12043243","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 211","id":"NOR40144962","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Zu § 227.**
-§ 211. (1) Tritt der Staatsanwalt außerhalb einer Hauptverhandlung von der Anklage eines Finanzvergehens zurück, so hat er die Gründe hiefür sogleich der Finanzstrafbehörde mitzuteilen.
+§ 211. (1) Tritt die Staatsanwaltschaft außerhalb einer Hauptverhandlung von der Anklage eines Finanzvergehens zurück, so hat sie die Gründe hiefür sogleich der Finanzstrafbehörde mitzuteilen.
 (2) Für den Rücktritt von der Anklage in der Hauptverhandlung gilt dies dann, wenn die Finanzstrafbehörde in der Verhandlung nicht vertreten ist.
 
 ## Art. 1 § 212
@@ -1960,12 +1961,12 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (6) Auch wenn die Staatsanwaltschaft in der Hauptverhandlung zur Überzeugung kommt, daß die Gerichte zur Ahndung eines Finanzvergehens nicht zuständig seien, darf sie der gerichtlichen Zuständigkeitsentscheidung nicht durch den Rücktritt von der Anklage vorgreifen.
 
 ## Art. 1 § 213
-<!-- {"label":"Art. 1 § 213","id":"NOR12043245","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 213","id":"NOR40144963","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**Zu §§ 229, 231 und 268.**
+**Zu den §§ 229 und 268**
 § 213. (1) Die Öffentlichkeit der Hauptverhandlung über die Anklage wegen eines Finanzvergehens ist auch auszuschließen,
 - a) wenn der Angeklagte und die Nebenbeteiligten es übereinstimmend verlangen,
-- b) von Amts wegen oder auf Antrag des Staatsanwalts, der Finanzstrafbehörde, des Angeklagten, eines Nebenbeteiligten oder eines Zeugen, wenn und solange zur Aufklärung des Finanzvergehens Verhältnisse oder Umstände des Angeklagten, eines Nebenbeteiligten oder eines Zeugen, die unter die Geheimhaltungspflicht nach § 48a BAO fallen, erörtert werden müssen.
+- b) von Amts wegen oder auf Antrag der Staatsanwaltschaft, der Finanzstrafbehörde, des Angeklagten, eines Nebenbeteiligten oder eines Zeugen, wenn und solange zur Aufklärung des Finanzvergehens Verhältnisse oder Umstände des Angeklagten, eines Nebenbeteiligten oder eines Zeugen, die unter die Geheimhaltungspflicht nach § 48a BAO fallen, erörtert werden müssen.
 (2) War die Öffentlichkeit der Hauptverhandlung nach Abs. 1 ausgeschlossen, so ist sie auch bei der Verkündung der Urteilsentscheidungsgründe auszuschließen, soweit dabei Verhältnisse oder Umstände im Sinne des Abs. 1 zur Sprache kommen.
 
 ## Art. 1 § 214
@@ -2047,18 +2048,18 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 226. Werden neue Tatsachen und Beweismittel, die gegen die gerichtliche Zuständigkeit sprechen, während eines Rechtsmittelverfahrens beigebracht, so entscheidet das Rechtsmittelgericht endgültig, ob die gerichtliche Zuständigkeit zur Ahndung des Finanzvergehens gegeben sei.
 
 ## Art. 1 § 227
-<!-- {"label":"Art. 1 § 227","id":"NOR40047385","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"Art. 1 § 227","id":"NOR40144964","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Zu § 381.**
-§ 227. (1) Zu den Kosten des Strafverfahrens gehören auch die Auslagen, die der Finanzstrafbehörde als Privatbeteiligtem oder Ankläger an Stelle des Staatsanwaltes erwachsen; sie fallen nicht unter die Pauschalkosten.
+§ 227. (1) Zu den Kosten des Strafverfahrens gehören auch die Auslagen, die der Finanzstrafbehörde als Privatbeteiligtem oder Ankläger an Stelle der Staatsanwaltschaft erwachsen; sie fallen nicht unter die Pauschalkosten.
 (2) Die Kosten, die den Finanzstrafbehörden, den Zollämtern und ihren Organen im Dienste der Strafjustiz erwachsen, sind bei der Bestimmung des Pauschalkostenbeitrages zu berücksichtigen, soweit sie nicht nach § 381 Abs. 1, Z 3, 4 oder 5 StPO. besonders zu ersetzen sind.
 (3) Der Finanzverwaltung werden nur Barauslagen und außerdem die Kosten erstattet, die der Finanzprokuratur nach § 5 des Prokuraturgesetzes, StGBl. Nr. 172/1945, gebühren.
 
 ## Art. 1 § 228
-<!-- {"label":"Art. 1 § 228","id":"NOR12043260","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 228","id":"NOR40144965","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Zu § 390.**
-§ 228. Die Finanzstrafbehörde kann als Privatbeteiligter oder Ankläger an Stelle des Staatsanwaltes nicht zum Ersatz der Strafverfahrenskosten verurteilt werden.
+§ 228. Die Finanzstrafbehörde kann als Privatbeteiligter oder Ankläger an Stelle der Staatsanwaltschaft nicht zum Ersatz der Strafverfahrenskosten verurteilt werden.
 
 ## Art. 1 § 228a
 <!-- {"label":"Art. 1 § 228a","id":"NOR12043261","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -2067,13 +2068,13 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 228a. Wird der Angeklagte lediglich wegen Unzuständigkeit der Gerichte zur Ahndung eines Finanzvergehens freigesprochen, so gilt für den Ersatzanspruch § 393a Abs. 2 StPO dem Sinne nach.
 
 ## Art. 1 § 229
-<!-- {"label":"Art. 1 § 229","id":"NOR12043262","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 229","id":"NOR40144966","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Zu § 408.**
-§ 229. (1) Das Gericht hat verfallene Gegenstände, die sich nicht in amtlicher Verwahrung befinden, dem, der sie in seinem Gewahrsam hat, erforderlichenfalls auch zwangsweise abzunehmen. Wurde neben dem Verfall auf Wertersatz erkannt, weil im Zeitpunkt der Entscheidung noch nicht feststand, ob der Verfall vollziehbar sein wird (§ 19 Abs. 2 erster Fall), und können die verfallenen Gegenstände nicht in amtlichen Gewahrsam gebracht werden, so ist vom Verurteilten Wertersatz einzufordern. Kann nur ein Teil der verfallenen Gegenstände in amtlichen Gewahrsam gebracht werden, so hat das Gericht mit Beschluß den Betrag zu bestimmen, der als Wertersatz für die nicht zustande gebrachten Gegenstände einzuheben ist. Gegen diesen Beschluß steht dem Staatsanwalt, der Finanzstrafbehörde und dem Verurteilten die Beschwerde an den Gerichtshof zweiter Instanz zu; die Beschwerde ist binnen vierzehn Tagen einzubringen. Nach Rechtskraft des Beschlusses ist der festgesetzte Betrag als Wertersatz einzufordern.
-(2) Die Verwertung verfallener Gegenstände ist der Finanzstrafbehörde erster Instanz zu überlassen.
+§ 229. (1) Das Gericht hat verfallene Gegenstände, die sich nicht in amtlicher Verwahrung befinden, dem, der sie in seinem Gewahrsam hat, erforderlichenfalls auch zwangsweise abzunehmen. Wurde neben dem Verfall auf Wertersatz erkannt, weil im Zeitpunkt der Entscheidung noch nicht feststand, ob der Verfall vollziehbar sein wird (§ 19 Abs. 2 erster Fall), und können die verfallenen Gegenstände nicht in amtlichen Gewahrsam gebracht werden, so ist vom Verurteilten Wertersatz einzufordern. Kann nur ein Teil der verfallenen Gegenstände in amtlichen Gewahrsam gebracht werden, so hat das Gericht mit Beschluß den Betrag zu bestimmen, der als Wertersatz für die nicht zustande gebrachten Gegenstände einzuheben ist. Nach Rechtskraft des Beschlusses ist der festgesetzte Betrag als Wertersatz einzufordern.
+(2) Die Verwertung verfallener Gegenstände ist der Finanzstrafbehörde zu überlassen.
 (3) Wurde neben dem Verfall auf Wertersatz erkannt, weil Pfand- oder Zurückbehaltungsrechte Dritter an den verfallenen Gegenständen anerkannt worden sind (§ 19 Abs. 2 zweiter Fall), so hat das Gericht die verfallenen Gegenstände zu verwerten, die gesicherten Forderungen aus dem Erlös zu befriedigen und den Betrag, der zur Befriedigung der Forderungen aufgewendet worden ist, als Wertersatz einzufordern.
-(4) Sind nach dem Abs. 3 die Forderungen mehrerer Gläubiger zu befriedigen, so ist bei unzureichendem Verwertungserlös der Rang der Pfand- und Zurückbehaltungsrechte zu berücksichtigen (§ 215 Abs. 1 lit. b). Forderungen mit gleichem Rang, die im Erlös keine Deckung finden, sind im Verhältnis ihrer Höhe zu befriedigen. Gegen den Verteilungsbeschluß steht dem Betroffenen die Beschwerde an den Gerichtshof zweiter Instanz offen; die Beschwerde ist binnen vierzehn Tagen einzubringen. Personen, die am Verfahren nicht beteiligt waren, steht es frei, ihr besseres Recht im Zivilrechtsweg geltend zu machen.
+(4) Sind nach dem Abs. 3 die Forderungen mehrerer Gläubiger zu befriedigen, so ist bei unzureichendem Verwertungserlös der Rang der Pfand- und Zurückbehaltungsrechte zu berücksichtigen (§ 215 Abs. 1 lit. b). Forderungen mit gleichem Rang, die im Erlös keine Deckung finden, sind im Verhältnis ihrer Höhe zu befriedigen. Gegen den Verteilungsbeschluß steht dem Betroffenen die Beschwerde an das Oberlandesgericht offen; die Beschwerde ist binnen vierzehn Tagen einzubringen. Personen, die am Verfahren nicht beteiligt waren, steht es frei, ihr besseres Recht im Zivilrechtsweg geltend zu machen.
 
 ## Art. 1 § 230
 <!-- {"label":"Art. 1 § 230","id":"NOR12043263","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -2116,22 +2117,22 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 237. Hat eine Person, die als Nebenbeteiligter in Betracht kommt, ihren Wohnsitz im Ausland oder hält sie sich nicht nur vorübergehend im Ausland auf, so hat ihr das Gericht, ohne daß dadurch der Fortgang des Verfahrens gehindert würde, anheim zu stellen, einen im Inland wohnhaften Bevollmächtigten zu nennen. Zugleich hat das Gericht sie zu belehren, daß in diesem Fall von der Nennung des Bevollmächtigten an nur dieser am Verfahren beteiligt werde, daß es dem Nebenbeteiligten jedoch unbenommen sei, selbst bei Gericht zu erscheinen und seine Rechte zu vertreten.
 
 ## Art. 1 § 238
-<!-- {"label":"Art. 1 § 238","id":"NOR12043271","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 238","id":"NOR40144967","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 238. Dem Staatsanwalt und allen anderen Verfahrensbeteiligten steht die Berufung zu:
+§ 238. Der Staatsanwaltschaft und allen anderen Verfahrensbeteiligten steht die Berufung zu:
 - a) gegen die ausdrückliche oder stillschweigende Entscheidung darüber, ob ein Nebenbeteiligter das Eigentum an den verfallsbedrohten Gegenständen verliere, ob ein Pfand- oder Zurückbehaltungsrecht eines Nebenbeteiligten an einem verfallsbedrohten Gegenstand anerkannt werde oder ob ein Nebenbeteiligter für die Geldstrafe oder den Wertersatz hafte;
 - b) gegen den Ausspruch über den Rang und die Höhe der gesicherten Forderung.
 
 ## Art. 1 § 239
-<!-- {"label":"Art. 1 § 239","id":"NOR12043272","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 239","id":"NOR40144968","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 239. Soweit dem Staatsanwalt, der Finanzstrafbehörde, den betroffenen Nebenbeteiligten und dem Angeklagten die Berufung nach § 238 zusteht, können sie auch die Wiederaufnahme des Verfahrens begehren.
+§ 239. Soweit der Staatsanwaltschaft, der Finanzstrafbehörde, den betroffenen Nebenbeteiligten und dem Angeklagten die Berufung nach § 238 zusteht, können sie auch die Wiederaufnahme des Verfahrens begehren.
 
 ## Art. 1 § 240
-<!-- {"label":"Art. 1 § 240","id":"NOR12043273","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 240","id":"NOR40144969","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 240. (1) Hat die Wiederaufnahme Erfolg zugunsten eines Nebenbeteiligten, so ist er vom Bund für vermögensrechtliche Nachteile zu entschädigen, die ihm durch das vorangegangene Verfahren und Urteil entstanden sind. Sein Anspruch gegen den Bund geht auf den Verurteilten, der ihm den Schaden ersetzt hat, oder dessen Rechtsnachfolger über.
-(2) Für die Auseinandersetzung zwischen dem Entschädigungswerber und dem Bund sind die Vorschriften der §§ 7 und 8 des Strafrechtlichen Entschädigungsgesetzes, BGBl. Nr. 270/1969, dem Sinne nach anzuwenden.
+(2) Für die Auseinandersetzung zwischen dem Entschädigungswerber und dem Bund sind die Vorschriften der §§ 9 und 12 des Strafrechtlichen Entschädigungsgesetzes 2005 (StEG 2005), BGBl. I Nr. 125/2004 sinngemäß anzuwenden.
 
 ## Art. 1 § 241
 <!-- {"label":"Art. 1 § 241","id":"NOR12043274","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -2139,12 +2140,12 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 241. Nebenbeteiligte können nur zum Ersatz der Strafverfahrenskosten verurteilt werden, die ohne ihr Einschreiten nicht entstanden wären.
 
 ## Art. 1 § 242
-<!-- {"label":"Art. 1 § 242","id":"NOR12043275","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 242","id":"NOR40144970","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 242. (1) Hat das Gericht mit Urteil ausgesprochen, daß eine vom Angeklagten verschiedene Person durch den Verfall ihr Eigentum verliere, ist in dem Urteil die Anerkennung eines Pfand- oder Zurückbehaltungsrechtes unterblieben oder die Haftung für die Geldstrafe oder den Wertersatz ausgesprochen worden, so ist auf Antrag des Betroffenen über den Verfall, das Pfand- oder Zurückbehaltungsrecht oder die Haftung gleichfalls in mündlicher Verhandlung mit Ergänzungsurteil zum Haupturteil zu entscheiden. Antragsberechtigt ist der Betroffene, wenn er ohne seine oder seines Bevollmächtigten Schuld durch einen unabwendbaren Umstand daran gehindert war, am Verfahren teilzunehmen. Der Antrag kann nur binnen sechs Wochen nach Wegfall des Hindernisses und niemals später als drei Jahre nach Rechtskraft des Urteils gestellt werden.
 (2) Wird in dem Ergänzungsurteil der Verfall aufgehoben oder ein Pfand- oder Zurückbehaltungsrecht eines Dritten anerkannt, so hat das Gericht zugleich auf den vom Verurteilten zu leistenden entsprechenden Wertersatz zu erkennen.
 (3) Wenn in dem nachträglichen Verfahren zu entscheiden ist, ob ein Nebenbeteiligter sein Eigentum an dem verfallen erklärten Gegenstand verloren habe, sind auch die Personen der Verhandlung zuzuziehen, die im Haupturteil schuldig gesprochen worden sind; sie haben auch in dem nachträglichen Verfahren die Stellung eines Beschuldigten (Angeklagten).
-(4) Weist das Gericht den Antrag zurück, das nachträgliche Verfahren einzuleiten, so kann der betroffene Nebenbeteiligte die Beschwerde an den Gerichtshof zweiter Instanz erheben; hiefür steht eine Frist von vierzehn Tagen seit Zustellung des ablehnenden Beschlusses offen.
+(4) Weist das Gericht den Antrag zurück, das nachträgliche Verfahren einzuleiten, so kann der betroffene Nebenbeteiligte die Beschwerde an das Oberlandesgericht erheben; hiefür steht eine Frist von vierzehn Tagen seit Zustellung des ablehnenden Beschlusses offen.
 (5) Die Zulässigkeit des nachträglichen Verfahrens kann nur mit Berufung gegen das Ergänzungsurteil angefochten werden.
 (6) Für das nachträgliche Verfahren gelten die Vorschriften über die Hauptverhandlung, das Urteil, dessen Anfechtung und Vollziehung, die Wiederaufnahme des Verfahrens und die Entschädigung für vermögensrechtliche Nachteile.
 
@@ -2160,17 +2161,11 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 244. Die Bestimmungen über die Wiederaufnahme des Strafverfahrens gelten dem Sinne nach auch für das selbständige Verfahren.
 
 ## Art. 1 § 245
-<!-- {"label":"Art. 1 § 245","id":"NOR12043278","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 245","id":"NOR40144971","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 245. (1) Werden die Täter oder andere an der Tat Beteiligte später entdeckt, aber des Finanzvergehens nicht schuldig erkannt, so hat das Gericht über die Pflicht des Bundes zur Entschädigung der Personen zu entscheiden, die durch den Verfall vermögensrechtliche Nachteile erlitten haben (Abs. 3). Die Vorschriften des Strafrechtlichen Entschädigungsgesetzes, BGBl. Nr. 270/1969, sind dem Sinne nach anzuwenden.
-(2) Wird ein gerichtliches Verfahren gegen die Täter oder andere an der Tat Beteiligte nicht eingeleitet, so hat das Gericht über die Entschädigungspflicht des Bundes nur auf Antrag zu entscheiden. Zuständig für die Entscheidung ist das Gericht, dem das Verfahren wegen des Finanzvergehens zukäme.
-(3) Antragsberechtigt sind die früheren Eigentümer der verfallenen Gegenstände und Personen, deren Pfand- oder Zurückbehaltungsrechte an den verfallenen Gegenständen nicht anerkannt worden sind.
-
-## Art. 1 § 246
-<!-- {"label":"Art. 1 § 246","id":"NOR40093049","since":"2008-01-01"} -->
-
-**Zum 23. Hauptstück.**
-§ 246. Die Vorschriften über das Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz sind auf Finanzvergehen nicht anzuwenden.
+§ 245. (1) Werden die Täter oder andere an der Tat Beteiligte später entdeckt, aber des Finanzvergehens nicht schuldig erkannt, so sind jene Personen, die durch den Verfall vermögensrechtliche Nachteile erlitten haben (Abs. 3), vom Bund für vermögensrechtliche Nachteile zu entschädigen.
+(2) Klagsberechtigt sind die früheren Eigentümer der verfallenen Gegenstände und Personen, deren Pfand- oder Zurückbehaltungsrechte an den verfallenen Gegenständen nicht anerkannt worden sind.
+(3) Für die Auseinandersetzung zwischen dem Entschädigungswerber und dem Bund sind die §§ 9 und 12 des Strafrechtlichen Entschädigungsgesetzes 2005 (StEG 2005), BGBl. I Nr. 125/2004, dem Sinne nach anzuwenden.
 
 ## Art. 2 § 2
 <!-- {"label":"Art. 2 § 2","id":"NOR12160465","since":"1986-01-01"} -->
@@ -2277,7 +2272,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40143702","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40144972","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2298,12 +2293,16 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (1p) Die Änderungen im Finanzstrafgesetz in der Fassung des Bundesgesetzes, BGBl. I Nr. 104/2010, treten mit 1. Jänner 2011 in Kraft. Dabei gilt: Die §§ 38, 39, 40 und 44 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 104/2010 geltenden Fassung sind auf vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 104/2010 begangene Finanzvergehen weiterhin anzuwenden. Die Änderungen der Zuständigkeitsgrenzen der §§ 53 und 58 sind auf Verfahren, die bei Inkrafttreten des Bundesgesetzes BGBl. I Nr. 104/2010 bei den Staatsanwaltschaften, Gerichten und Spruchsenaten bereits anhängig sind, nicht anzuwenden. Auf zum 1. Jänner 2011 anhängige Rechtsmittel gegen Bescheide über die Einleitung eines Finanzstrafverfahrens ist § 83 Abs. 2 in der Fassung dieses Bundesgesetzes nicht anzuwenden.
 (1q) (Verfassungsbestimmung) § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 tritt mit 1. Jänner 2014 in Kraft.
 (1r) § 58 Abs. 1 lit. g, § 65 Abs. 1 lit. a und § 194a jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 treten mit 1. Jänner 2013 in Kraft.
+(1s) Die §§ 30a Abs. 5, 33 Abs. 3 lit. a und c, 46 Abs. 1 lit. a, 54 Abs. 2, 199 Abs. 3, 200 Abs. 2 lit. a, 210 Abs. 1, 4, 5 und 7, 211 Abs. 1, 213 Abs. 1 lit. b, 227 Abs. 1, 228, 229 Abs. 4, 238, 239, 240 Abs. 2, 242 Abs. 4 und 245 sowie die Überschrift vor § 213 jeweils in der Fassung des BGBl. I Nr. 14/2013 treten mit dem der Kundmachung des BGBl. I Nr. 14/2013 folgenden Tag in Kraft; zugleich treten § 229 Abs. 1 vierter Satz und § 246 außer Kraft. Die §§ 3, 4 Abs. 2, 14 Abs. 3, 31 Abs. 4 lit. b, 57 Abs. 6, 58 Abs. 1, 2 und 3, 59 Abs. 1, 2 und 3, 60 Abs. 1, 61 Abs. 1, 62, 64 Abs. 3, 65 Abs. 2, 66 Abs. 2, 67, 68 Abs. 1, 2 und 6, 69, 70 Abs. 2, 71, 71a, 72 Abs. 1, 74 Abs. 1 und 3, 80, 81, 82 Abs. 1 und 3, 83 Abs. 2 und 3, 85 Abs. 1 und 4, 87 Abs. 1 und 7, 88 Abs. 1 lit. a und c, Abs. 3 und 5, 90 Abs. 2, 93 Abs. 7, 95, 99 Abs. 6, 102 Abs. 4, 115, 116 Abs. 1, 117 Abs. 2, 118, 119, 120 Abs. 1, 122 Abs. 1, 123 Abs. 1, 124 Abs. 1 und 2, 125 Abs. 2, 127 Abs. 1, 130 Abs. 1 lit. a, 131 Abs. 2, 134, 135 Abs. 1 lit. a, 137 lit. a, 139, 140 Abs. 1, 141 Abs. 2 und 3, 143 Abs. 1, 145 Abs. 1, 2 und 4, 147, 150 Abs. 1, 3 und 4, 151 Abs. 1 und 2, 152, 153 Abs. 1, 2 und 4, 156, 157, 158, 159, 160, 161, 162, 163 Abs. 1, 165 Abs. 3, 4 und 5, 166 Abs. 1, 2, 3, 4 und 6, 167 Abs. 2, 168 Abs. 3, 169, 170 Abs. 2 und 3, 171 Abs. 2, 172 Abs. 1, 175 Abs. 2, 176 Abs. 1, 177 Abs. 1 und 3, 178, 180 Abs. 2, 185 Abs. 5, 187, 194a, 194d Abs. 1, 196 Abs. 3 und 207 Abs. 1 sowie die Überschriften vor den §§ 62, 65, 71a, 156, 161, und die Überschrift des VII. Hauptstückes und dessen Ziffer A jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2013 treten mit 1. Jänner 2014 in Kraft; zugleich treten die §§ 63, 85 Abs. 7, 87 Abs. 2, Abs. 5 zweiter Satz und Abs. 6, 89 Abs. 6, 142 Abs. 2 und 164 außer Kraft. Dabei gilt:
+- a) Die zum 31. Dezember 2013 beim unabhängigen Finanzsenat als Finanzstrafbehörde zweiter Instanz anhängigen Rechtsmittel sind vom Bundesfinanzgericht als Beschwerden im Sinne des Art. 130 Abs. 1 B-VG zu erledigen und wirken bereits gestellte Anträge auch gegenüber dem Bundesfinanzgericht. Die Ausfertigung von noch vor dem 1. Jänner 2014 verkündeten Rechtsmittelentscheidungen hat jedoch noch im Namen des unabhängigen Finanzsenates als Finanzstrafbehörde zweiter Instanz nach den zum 31. Dezember 2013 geltenden Verfahrensbestimmungen zu erfolgen. Nach dem 31. Dezember 2013 wirksam werdende Erledigungen des unabhängigen Finanzsenates als Finanzstrafbehörde zweiter Instanz gelten als Erledigungen des Bundesfinanzgerichtes.
+- b) Die gemäß § 71a Abs. 4 iVm § 68 zu erlassende Geschäftsverteilung für das Jahr 2014 kann bereits vor dem 1. Jänner 2014 durch den Präsidenten des Bundesfinanzgerichtes mit Wirksamkeit bis zum Inkrafttreten einer nach den Bestimmungen des Organisationsgesetzes zustande gekommenen Geschäftsverteilung provisorisch erlassen werden. Sie hat vorzusehen, dass die am 31. Dezember 2013 beim unabhängigen Finanzsenat als Finanzstrafbehörde zweiter Instanz anhängigen Rechtsmittel tunlichst denselben Personen als Richter des Bundesfinanzgerichtshofes, bei Senatszuständigkeit Senaten mit denselben Vorsitzenden zugewiesen werden.
+- c) Bis zum 31. Dezember 2013 vorgenommene Bestellungen gemäß § 67 in der vor dem Bundesgesetz BGBl. I Nr. 14/2013 geltenden Fassung gelten als für das Bundesfinanzgericht bis 31. Dezember 2017 erfolgt.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (Anm.: Abs. 4 wurde durch Art. 2 § 2 Abs. 2 Z 2, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (5) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - a) Hinsichtlich des § 67 Abs. 1 die Bundesregierung;
-- b) hinsichtlich der übrigen Bestimmungen mit Ausnahme des Abs. 3 des vorliegenden Paragraphen nach Maßgabe des Bundesministeriengesetzes 1973, BGBl. Nr. 389, alle Bundesminister.
+- b) hinsichtlich der übrigen Bestimmungen mit Ausnahme des Abs. 3 des vorliegenden Paragraphen nach Maßgabe des Bundesministeriengesetzes 1986, BGBl. Nr. 76, alle Bundesminister.
 (6) Für die Vollziehung des Abs. 3 gilt der Art. III § 6 des Bundesgesetzes vom 17. Dezember 1956, BGBl. Nr. 248, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, sinngemäß.
 
 ## Art. 7 § 2
