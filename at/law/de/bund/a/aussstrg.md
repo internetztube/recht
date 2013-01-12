@@ -801,15 +801,16 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (4) Tritt die Bedingung nach Abs. 1 nicht ein, so ist der Antrag abzuweisen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40046717","since":"2005-01-01"} -->
+<!-- {"label":"§ 89","id":"NOR40146999","since":"2013-01-12","amended_by":"BGBl. I Nr. 15/2013"} -->
 
 **Bewilligung**
-§ 89. Der Bewilligungsbeschluss hat über § 39 hinaus zu enthalten:
+§ 89. (1) Der Bewilligungsbeschluss hat über § 39 hinaus zu enthalten:
 - 1. den Ausspruch über die Bewilligung der Annahme an Kindes statt;
 - 2. den Ausspruch über das Erlöschen der Rechtsbeziehungen des Wahlkindes zu einem leiblichen Elternteil und über den Zeitpunkt, mit dem dieses Erlöschen wirksam wird, sofern eine Einwilligung in dieses Erlöschen vorliegt;
 - 3. Vor- und Familiennamen der Wahleltern und des Wahlkindes, Tag und Ort deren Geburt, Staatsangehörigkeit, Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft sowie einen Hinweis auf die entsprechenden Eintragungen in den Personenstandsbüchern;
 - 4. den Tag des Wirksamwerdens der Annahme;
 - 5. auf Antrag sonstige Angaben, die zur vollständigen Erfassung der Annahme an Kindes statt durch ausländische Personenstandsbehörden erforderlich sind.
+(2) Im Anwendungsbereich des Haager Übereinkommens über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption, BGBl. III Nr. 145/1999, ist in den Beschluss auch die Bescheinigung aufzunehmen, dass die Adoption gemäß den Bestimmungen dieses Übereinkommens zustande gekommen ist, insbesondere wann und vom wem die Zustimmungen der Zentralen Behörden zur Fortsetzung des Adoptionsverfahrens erteilt worden sind; das Gericht hat zu diesem Zweck eine Äußerung des zuständigen Amts der Landesregierung einzuholen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40108859","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
@@ -1001,6 +1002,27 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 
 **Befragung des Jugendwohlfahrtsträgers**
 § 106. Der Jugendwohlfahrtsträger kann vor Verfügungen über Pflege und Erziehung oder über das Recht auf persönlichen Verkehr sowie vor der Genehmigung von Vereinbarungen über diese Angelegenheiten gehört werden.
+
+## § 106a
+<!-- {"label":"§ 106a","id":"NOR40147064","since":"2013-01-12","amended_by":"BGBl. I Nr. 15/2013"} -->
+
+**Familiengerichtshilfe**
+§ 106a. (1) Die Familiengerichtshilfe unterstützt das Gericht auf dessen Auftrag bei der Sammlung der Entscheidungsgrundlagen, der Anbahnung einer gütlichen Einigung und der Information der Parteien in Verfahren über die Obsorge oder die persönlichen Kontakte.
+(2) Die Familiengerichtshilfe ist berechtigt, Personen, die über die Lebensumstände eines minderjährigen Kindes Auskünfte erteilen könnten, zu laden und zu befragen, sowie unmittelbaren Kontakt mit dem Kind herzustellen. Personen, in deren Obhut das Kind steht, sind verpflichtet, einen solchen Kontakt zu dulden. Gegen Personen, die ihre Pflicht zur Mitwirkung an Erhebungen der Familiengerichtshilfe verletzen, kann das Gericht angemessene Zwangsmittel nach § 79 Abs. 2 anordnen. § 20 Abs. 1 erster Satz ist bei Erhebungen der Familiengerichtshilfe nicht anzuwenden.
+(3) Die Sicherheitsbehörden, Staatsanwaltschaften, Gerichte sowie Einrichtungen zur Unterrichtung, Betreuung und Behandlung minderjähriger Personen haben den bei der Familiengerichtshilfe tätigen Personen die erforderlichen Auskünfte zu erteilen und Einsicht in die Akten und Aufzeichnungen zu gewähren; den Jugendwohlfahrtsträger trifft nur die Pflicht zur Auskunftserteilung. Die bei der Familiengerichtshilfe tätigen Personen sind, außer wenn sie eine amtliche Mitteilung zu machen haben, jedermann gegenüber zur Verschwiegenheit über die in Ausübung ihrer Tätigkeit gemachten, im Interesse eines Beteiligten geheim zu haltenden Wahrnehmungen verpflichtet.
+(4) Die bei der Familiengerichtshilfe tätigen Personen erstatten dem Gericht schriftlich oder in der mündlichen Verhandlung Bericht. Für die Ablehnung einer bei der Familiengerichtshilfe tätigen Person gelten die Bestimmungen über die Ablehnung eines Sachverständigen sinngemäß.
+
+## § 106b
+<!-- {"label":"§ 106b","id":"NOR40147065","since":"2013-01-12","amended_by":"BGBl. I Nr. 15/2013"} -->
+
+§ 106b. In Verfahren zur Regelung oder zwangsweisen Durchsetzung des Rechts auf persönliche Kontakte kann das Gericht die Familiengerichtshilfe als Besuchsmittler einsetzen. Als solcher hat sie sich mit den Eltern über die konkrete Ausübung der persönlichen Kontakte zu verständigen und bei Konflikten zwischen diesen zu vermitteln. Sie hat das Recht, bei der Vorbereitung der persönlichen Kontakte zu dem Elternteil, der mit dem Kind nicht im gemeinsamen Haushalt lebt, bei der Übergabe des Kindes an diesen und bei der Rückgabe des Kindes durch diesen anwesend zu sein. Sie hat dem Gericht auf dessen Ersuchen über ihre Wahrnehmungen bei der Durchführung der persönlichen Kontakte schriftlich oder in der mündlichen Verhandlung zu berichten.
+
+## § 106c
+<!-- {"label":"§ 106c","id":"NOR40147066","since":"2013-01-12","amended_by":"BGBl. I Nr. 15/2013"} -->
+
+§ 106c. (1) Die Bundesministerin für Justiz wird ermächtigt, nach Maßgabe der budgetären, organisatorischen, technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit mit Verordnung anzuordnen, für welche Bezirksgerichte eine Familiengerichtshilfe eingerichtet wird. Soweit es möglich und erforderlich ist, sind der Familiengerichtshilfe im Gerichtsgebäude die nötigen Räumlichkeiten und Telekommunikationseinrichtungen unentgeltlich zur Verfügung zu stellen.
+(2) Für jene Bezirksgerichte in Wien, für die keine Familiengerichtshilfe eingerichtet ist, fungiert die Wiener Jugendgerichtshilfe (§ 49 Abs. 1 Jugendgerichtsgesetz 1988) als Familiengerichtshilfe.
+(3) Bei Wahrnehmung ihrer Aufgaben stehen die in der Familiengerichtshilfe tätigen Personen den Beamten im Sinne des § 74 Abs. 1 Z 4 StGB gleich. Sie sind mit einem Dienstausweis des Bundes auszustatten.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40046735","since":"2005-01-01"} -->
@@ -1809,6 +1831,14 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 
 **Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 111/2010**
 § 207h. Die §§ 10 und 46 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Juli 2011 in Kraft. Die §§ 23 und 47 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Mai 2011 in Kraft. § 10 in der Fassung des genannten Bundesgesetzes ist auf Schriftsätze anzuwenden, die nach dem 30. Juni 2011 bei Gericht einlangen. § 46 in der Fassung des Budgetbegleitgesetzes 2011 ist anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 30. Juni 2011 liegt. § 47 in der Fassung des Budgetbegleitgesetzes 2011 ist anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 30. April 2011 liegt.
+
+## § 207i
+<!-- {"label":"§ 207i","id":"NOR40147068","since":"2013-01-12","amended_by":"BGBl. I Nr. 15/2013"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 15/2013**
+§ 207i. (1) Die §§ 89, 106a, 106b und 106c in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013, treten mit dem auf die Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt folgenden Tag in Kraft.
+(2) Die Aufhebung des 3. Abschnitts im II. Hauptstück tritt mit 1. Jänner 2016 in Kraft.
+(3) Die §§ 95, 101, 104, 104a, 105, 106, 107, 107a, 107b, 108, 109, 110, 111, 112, 115, 132 und 140 in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013, treten mit 1. Februar 2013 in Kraft. Die §§ 101 und 107 Abs. 1 Z 1 in der Fassung dieses Bundesgesetzes sind auf Verfahren anzuwenden, in denen der verfahrenseinleitende Antrag nach dem 31. Jänner 2013 bei Gericht angebracht wurde. § 107a Abs. 2 in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn die Maßnahme des Jugendwohlfahrtsträgers nach dem 31. Jänner 2013 beendet wurde.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
