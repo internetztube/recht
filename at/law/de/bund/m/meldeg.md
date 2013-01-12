@@ -55,11 +55,12 @@ language_status: "official"
 (5) Anstelle einer Anmeldung gem. Abs. 1 kann anlässlich der Anzeige der Geburt gem. § 18 Personenstandsgesetz - PStG, BGBl. Nr. 60/1983, unter Anschluss eines entsprechend vollständig ausgefüllten Meldezettels das Kind im Wege der Personenstandsbehörde und bereits vor Unterkunftnahme angemeldet werden. Die Personenstandsbehörde hat diesfalls für die für den Wohnsitz zuständige Meldebehörde die Meldedaten dem Bundesminister für Inneres im Wege eines Änderungszugriffes auf das ZMR zu überlassen. Absatz 4 sowie § 4a gelten sinngemäß, wobei an die Stelle des Anmeldevermerks Amtssiegel und Unterschrift des Standesbeamten treten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40016967","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40147346","since":"2013-01-12","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Unterkunft in Wohnungen; Abmeldung**
 § 4. (1) Wer seine Unterkunft in einer Wohnung aufgibt, ist innerhalb von drei Tagen davor oder danach bei der Meldebehörde abzumelden.
 (2) Die Abmeldung kann anlässlich einer Anmeldung auch bei der für die Anmeldung zuständigen Meldebehörde bei Nachweis der Identität des Meldepflichtigen erfolgen.
+(2a) Nach Maßgabe der technischen Möglichkeiten kann eine Abmeldung auch unter Verwendung der Funktion Bürgerkarte im Datenfernverkehr im Wege des ZMR durchgeführt werden. Die nähere Ausgestaltung der technischen Vorgänge bei Vornahme der Abmeldung unter Inanspruchnahme der Bürgerkartenfunktion sowie der Zeitpunkt, ab dem diese Abmeldung vorgenommen werden kann, werden durch Verordnung des Bundesministers für Inneres festgelegt.
 (3) Für jeden abzumeldenden Menschen ist ein Meldezettel entsprechend vollständig auszufüllen.
 (4) Die Meldebehörde hat die Abmeldung auf der schriftlichen Ausfertigung des Gesamtdatensatzes (§ 16) des Betroffenen oder auf dessen Verlangen auf einer Ausfertigung der zuletzt geänderten Meldedaten durch Anbringung des Meldevermerkes zu bestätigen, der dem Meldepflichtigen als Nachweis der Abmeldung zu übergeben ist. Erfolgt eine Abmeldung bei einer gemäß Abs. 2 oder § 3 Abs. 3 zuständigen Meldebehörde, so erfolgt die Berichtigung des Zentralen Melderegisters durch diese; der betroffenen Meldebehörde (Abs. 1) ist im Wege des Zentralen Melderegisters die Möglichkeit zu bieten, sich darüber in Kenntnis zu setzen.
 
@@ -340,7 +341,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40138786","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40147358","since":"2013-01-12","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 23. (1) Meldungen nach den Bestimmungen des Meldegesetzes 1972, BGBl. Nr. 30/1973, gelten als Meldungen im Sinne dieses Bundesgesetzes. Gästeblätter, die der Anlage B in der Stammfassung dieses Bundesgesetzes entsprechen, dürfen bis 31. Dezember 1996 weiterverwendet werden. Wohnungen, die bisher als ordentlicher Wohnsitz gemeldet waren, sind nunmehr als Hauptwohnsitz gemeldet, es sei denn, der Betroffene hätte mehrere ordentliche Wohnsitze gemeldet. Wird in solchen Fällen der Betroffene an einem ordentlichen Wohnsitz in der Wählerevidenz geführt, so gilt dieser als sein Hauptwohnsitz, sonst ist dies der zuletzt begründete ordentliche Wohnsitz.
@@ -355,6 +356,8 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (9) Die Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2006 tritt mit 1. Juli 2006 in Kraft.
 (10) Die §§ 10 Abs. 3, 11 Abs. 1a, 16 Abs. 1, 17 Abs. 3a sowie 22 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft. Die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (11) § 13 Abs. 2, § 15 Abs. 7 und § 20 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(12) Der Bundesminister für Inneres legt durch Verordnung den Zeitpunkt fest, ab dem ein Gästeverzeichnis gemäß § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 zu führen ist.
+(13) Die §§ 4 Abs. 2, 7 Abs. 3, 13 Abs. 2, 14 Abs. 2 und 3, 16 Abs. 1, 6 und 7, 16a Abs. 3, 16b und 16c samt Überschriften, 19, § 22 Abs. 2a und 3 sowie die Anlagen A und C sowie das Inhaltsverzeichnis betreffend die Einträge zu den §§ 16b und 16c in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 treten mit 1. November 2013 in Kraft, gleichzeitig tritt § 3 Abs. 5 außer Kraft. § 1 Abs. 5, § 5 samt Überschrift, § 7 Abs. 5 und 6, § 10 samt Überschrift, § 22 Abs. 1 und 2 sowie das Inhaltsverzeichnis betreffend den Eintrag zu § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 treten mit dem durch § 23 Abs. 12 festgelegten Zeitpunkt in Kraft, gleichzeitig tritt Anlage B außer Kraft. Die §§ 4 Abs. 3 und 4, 4a Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 treten mit dem durch § 4 Abs. 2a festgelegten Zeitpunkt in Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12063650","since":"1992-03-01"} -->
