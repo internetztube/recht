@@ -273,12 +273,12 @@ language_status: "official"
 § 23. Auf die Arbeitnehmer/innen der Justizbetreuungsagentur sowie die Bewerber/innen um Aufnahme in ein Arbeitsverhältnis zur Justizbetreuungsagentur ist das Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, mit Ausnahme des dritten und vierten Abschnittes des 1. Hauptstückes des II. Teiles und der §§ 11a, 12 und 12a mit der Maßgabe anzuwenden, dass die Justizbetreuungsagentur als Dienststelle und als Zentralstelle gilt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40099821","since":"2009-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40146996","since":"2013-01-12","amended_by":"BGBl. I Nr. 15/2013"} -->
 
 **7. Abschnitt**
 **Sonstige Regelungen**
 **Abgabenbefreiung**
-§ 24. (1) Die Justizbetreuungsagentur ist ein Hoheitsbetrieb im Sinn des § 2 Abs. 5 des Körperschaftsteuergesetzes 1988, BGBl. Nr. 401/1988. Alle dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgaben- und gebührenrechtlichen Begünstigungen finden auch auf die Justizbetreuungsagentur Anwendung, soweit sie in Erfüllung ihrer Aufgaben gemäß § 2 Abs. 1 tätig wird. Die Justizbetreuungsagentur ist von Verwaltungsabgaben befreit.
+§ 24. (1) Die Justizbetreuungsagentur ist ein Hoheitsbetrieb im Sinn des § 2 Abs. 5 des Körperschaftsteuergesetzes 1988, BGBl. Nr. 401/1988. Alle dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgaben- und gebührenrechtlichen Begünstigungen finden auch auf die Justizbetreuungsagentur Anwendung, soweit sie in Erfüllung ihrer Aufgaben gemäß § 2 tätig wird. Die Justizbetreuungsagentur ist von Verwaltungsabgaben befreit.
 (2) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und Vollmachten sind von Stempelgebühren befreit.
 
 ## § 25
@@ -314,11 +314,12 @@ language_status: "official"
 § 29. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40114075","since":"2009-12-31","amended_by":"BGBl. I Nr. 137/2009"} -->
+<!-- {"label":"§ 30","id":"NOR40146997","since":"2013-01-12","amended_by":"BGBl. I Nr. 15/2013"} -->
 
 **Inkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2009 in Kraft.
 (2) § 2 Abs. 5, 5a und 7 sowie § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2009 treten mit 1. Jänner 2010 in Kraft. § 2 Abs. 5b tritt mit 1. Jänner 2014 in Kraft; zu diesem Zeitpunkt bereits bestehende Verträge bleiben aufrecht.
+(3) § 2 Abs. 5 sowie § 24 Abs. 1 in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013, treten mit dem auf die Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40099828","since":"2009-01-01"} -->
