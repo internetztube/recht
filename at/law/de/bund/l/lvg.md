@@ -92,7 +92,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 5. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40128597","since":"2011-05-21","amended_by":"BGBl. II Nr. 30/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40147270","since":"2013-01-12","amended_by":"BGBl. I Nr. 24/2013"} -->
 
 § 6. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -109,6 +109,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 (11) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 tritt mit 1. September 2005 in Kraft.
 (12) § 2 Abs. 2 lit. h und n bis q sowie § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. September 2006 in Kraft.
 (13) § 2 Abs. 2 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2011 tritt mit 1. September 2011 in Kraft.
+(14) Der Titel, § 1 und § 2 Abs. 2 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2013 treten mit 1. September 2012 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40115605","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
