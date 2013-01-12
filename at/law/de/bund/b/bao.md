@@ -635,6 +635,11 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (5) Ist in dem Bescheid eine kürzere oder längere als die gesetzliche Frist angegeben, so gilt das innerhalb der gesetzlichen oder der angegebenen längeren Frist eingebrachte Rechtsmittel als rechtzeitig erhoben.
 (6) Enthält der Bescheid keine oder eine unrichtige Angabe über die Abgabenbehörde, bei welcher das Rechtsmittel einzubringen ist, so ist das Rechtsmittel richtig eingebracht, wenn es bei der Abgabenbehörde, die den Bescheid ausgefertigt hat, oder bei der angegebenen Abgabenbehörde eingebracht wurde.
 
+## § 93a
+<!-- {"label":"§ 93a","id":"NOR40145146","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+
+§ 93a. Die für Bescheide geltenden Bestimmungen (insbesondere die §§ 198 Abs. 2, 200 Abs. 2, 210, 295, 295a, 303) sind, soweit nicht anderes angeordnet ist, sinngemäß auf Erkenntnisse und Beschlüsse der Verwaltungsgerichte sowie auf in der Sache selbst ergangene Entscheidungen des Verwaltungsgerichtshofs anzuwenden.
+
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12043867","since":"1962-01-01"} -->
 
@@ -791,8 +796,9 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40124285","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 118","id":"NOR40145056","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
+**B. Auskunftsbescheid, Forschungsbestätigung**
 **Auskunftsbescheid**
 § 118. (1) Das Finanzamt (Abs. 5) hat auf schriftlichen Antrag (Abs. 4) mit Auskunftsbescheid über die abgabenrechtliche Beurteilung im Zeitpunkt des Antrages noch nicht verwirklichter Sachverhalte (Abs. 2) abzusprechen, wenn daran in Hinblick auf die erheblichen abgabenrechtlichen Auswirkungen ein besonderes Interesse besteht.
 (2) Gegenstand von Auskunftsbescheiden sind Rechtsfragen im Zusammenhang mit Umgründungen, Unternehmensgruppen und Verrechnungspreisen.
@@ -1345,14 +1351,14 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 (4) Die Gemeinden sind für Zwecke der Erhebung der Grundsteuer berechtigt, nach Maßgabe der technischen Möglichkeiten auf automationsunterstütztem Weg Einsicht in die Berechnungsgrundlagen des Einheitswertes zu nehmen.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40143751","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 188","id":"NOR40145064","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 188. (1) Festgestellt werden die Einkünfte (der Gewinn oder der Überschuß der Einnahmen über die Werbungskosten)
 - a) aus Land- und Forstwirtschaft,
 - b) aus Gewerbebetrieb,
 - c) aus selbständiger Arbeit,
 - d) aus Vermietung und Verpachtung unbeweglichen Vermögens,
-wenn an den Einkünften mehrere Personen beteiligt sind.
+wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
 (3) Gegenstand der Feststellung gemäß Abs. 1 ist auch die Verteilung des festgestellten Betrages auf die Teilhaber.
 (4) Die Vorschriften des Abs. 1 finden keine Anwendung, wenn
@@ -1489,8 +1495,9 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§ 202), gilt Abs. 1 sinngemäß für die Endsumme des abzuführenden Betrages.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40062323","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 205","id":"NOR40145069","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
+**Anspruchszinsen**
 § 205. (1) Differenzbeträge an Einkommensteuer und Körperschaftsteuer, die sich aus Abgabenbescheiden unter Außerachtlassung von Anzahlungen (Abs. 3), nach Gegenüberstellung mit Vorauszahlungen oder mit der bisher festgesetzt gewesenen Abgabe ergeben, sind für den Zeitraum ab 1. Oktober des dem Jahr des Entstehens des Abgabenanspruchs folgenden Jahres bis zum Zeitpunkt der Bekanntgabe dieser Bescheide zu verzinsen (Anspruchszinsen). Dies gilt sinngemäß für Differenzbeträge aus
 - a) Aufhebungen von Abgabenbescheiden,
 - b) Bescheiden, die aussprechen, dass eine Veranlagung unterbleibt,
@@ -2306,11 +2313,6 @@ Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 4. Dezember 2019, G 15
 
 § 295a. Ein Bescheid kann auf Antrag der Partei (§ 78) oder von Amts wegen insoweit abgeändert werden, als ein Ereignis eintritt, das abgabenrechtliche Wirkung für die Vergangenheit auf den Bestand oder Umfang eines Abgabenanspruches hat.
 
-## § 296
-<!-- {"label":"§ 296","id":"NOR12044071","since":"1980-04-19"} -->
-
-§ 296. Der Gewerbesteuermeßbescheid ist ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, von Amts wegen durch einen neuen Bescheid zu ersetzen, wenn der Einkommen- oder Körperschaftsteuerbescheid abgeändert oder nachträglich erlassen und dadurch die Höhe des Gewinnes aus Gewerbebetrieb berührt wird. Mit der Erlassung des neuen Gewerbesteuermeßbescheides kann gewartet werden, bis der abändernde oder nachträglich erlassene Einkommen- oder Körperschaftsteuerbescheid rechtskräftig geworden ist.
-
 ## § 297
 <!-- {"label":"§ 297","id":"NOR12044072","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
@@ -2543,7 +2545,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40143756","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 323","id":"NOR40145143","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2586,6 +2588,10 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (33) Die §§ 9a und 282 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, treten mit 1. Jänner 2013 in Kraft. Die §§ 208 Abs. 1. lit. f und 293c, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 76/2011, treten mit 1. Jänner 2013 außer Kraft; dies gilt nicht für vor diesem Tag erfolgte Berichtigungen gemäß § 293c sowie für vor diesem Tag eingebrachte Anträge auf Berichtigung gemäß § 293c.
 (34) § 118a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 tritt mit 1. Jänner 2013 in Kraft.
 (35) § 125 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012 ist erstmals anzuwenden für Einheitswerte, die gemäß § 20c Bewertungsgesetz 1955 festgestellt werden.
+(36) Die §§ 43, 83 Abs. 4, 120 Abs. 2, 158 Abs. 4a, 160 Abs. 1, 171 Abs. 1 lit. c, 182 Abs. 2, 190 Abs. 1, 191 Abs. 1 und 3, 206, 213 Abs. 3, 227 Abs. 4, 228 und 229, jeweils in der Fassung des Bundesgesetzes. BGBl. I Nr. 14/2013, treten mit 1. Jänner 2013 in Kraft. Die §§ 4 Abs. 2 lit. b, 10, 187, 189 und 306 treten mit 1. Jänner 2013 außer Kraft.
+(37) Die §§ 2a, 3 Abs. 2 lit. a (Anm.: richtig: 3 Abs. 2 lit. b), 15 Abs. 1, 52, 76, 78 Abs. 1, 85a, 93a zweiter Satz, 103 Abs. 2, 104, 118 Abs. 9, 120 Abs. 3, 122 Abs. 1, 148 Abs. 3 lit. c, 200 Abs. 5, 201 Abs. 2 und 3 Z 2, 205 Abs. 6, 205a, 209a Abs. 1, 2 und 5, 212 Abs. 2 und 4, 212a Abs. 1 bis 5, 217 Abs. 8, 225 Abs. 1, 238 Abs. 3 lit. c, 243 bis 291, 293a, 294 Abs. 4, 295 Abs. 5, 295a, 299, 300, 303, 304, 305, 308 Abs. 1, 3 und 4, 309, 309a, 310 Abs. 1, 312 sowie 313, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 14/2013, treten mit 1. Jänner 2014 in Kraft und sind, soweit sie Beschwerden betreffen, auch auf alle an diesem Tag unerledigten Berufungen und Devolutionsanträge anzuwenden. Die §§ 209b, 302 Abs. 2 lit. d, 303a, 311 und 311a, treten mit 1. Jänner 2014 außer Kraft.
+(38) Die am 31. Dezember 2013 bei dem unabhängigen Finanzsenat als Abgabenbehörde zweiter Instanz anhängigen Berufungen und Devolutionsanträge sind vom Bundesfinanzgericht als Beschwerden im Sinn des Art. 130 Abs. 1 B-VG zu erledigen. Solche Verfahren betreffende Anbringen wirken mit 1. Jänner 2014 auch gegenüber dem Bundesfinanzgericht. Die Ausfertigung von noch vor dem 1. Jänner 2014 verkündeten Rechtsmittelentscheidungen hat jedoch noch im Namen des unabhängigen Finanzsenates als Abgabenbehörde zweiter Instanz nach den zum 31. Dezember 2013 geltenden Verfahrensbestimmungen zu erfolgen. Nach dem 31. Dezember 2013 wirksam werdende Erledigungen des unabhängigen Finanzsenates als Abgabenbehörde zweiter Instanz gelten als Erledigungen des Bundesfinanzgerichtes.
+(39) Soweit zum 31. Dezember 2013 eine Befugnis zur geschäftsmäßigen Vertretung im Abgabenverfahren vor den Abgabenbehörden zweiter Instanz besteht, ist diese auch im Beschwerdeverfahren vor den Verwaltungsgerichten gegeben.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
