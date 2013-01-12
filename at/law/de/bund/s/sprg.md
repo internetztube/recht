@@ -543,12 +543,19 @@ und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das d
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Schieß- und Sprengmittelgesetzes, BGBl. Nr. 196/1935, verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40139059","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 47","id":"NOR40146920","since":"2013-01-12","amended_by":"BGBl. I Nr. 17/2013"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft, die §§ 11 und 12 treten mit 5. April 2012 in Kraft.
-(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
-(3) § 38 Abs. 1 und 2 und § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(2) § 38 Abs. 1 und 2 und § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(3) Die §§ 11 und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2009 treten mit 5. April 2012 außer Kraft.
+(4) Die §§ 2 Abs. 7 sowie 11 Abs. 1, 3 und 4 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2013 treten mit 5. April 2013 in Kraft. § 11 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2013 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2009 treten mit 5. April 2015 in Kraft.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40146922","since":"2013-01-12","amended_by":"BGBl. I Nr. 17/2013"} -->
+
+**Verordnungen**
+§ 47a. Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40112232","since":"2010-01-01"} -->
