@@ -1336,13 +1336,13 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (5) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40130201","since":"2012-03-01","amended_by":"BGBl. I Nr. 45/2011"} -->
+<!-- {"label":"§ 91","id":"NOR40146425","since":"2013-01-12","amended_by":"BGBl. I Nr. 18/2013"} -->
 
 **8. Abschnitt**
 **Studienbeitrag**
-§ 91. (1) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 45/2011)
-(2) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 45/2011)
-(3) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 45/2011)
+§ 91. (1) Ordentliche Studierende mit der Staatsangehörigkeit eines EU- oder EWR-Staates und ordentliche Studierende, denen Österreich auf Grund eines sonstigen völkerrechtlichen Vertrages dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsangehörigen, haben, wenn sie die vorgesehene Studienzeit eines Bachelor- oder Masterstudiums im Sinne des § 51 Abs. 2 Z 26 und § 54 Abs. 3, wobei 30 ECTS-Anrechnungspunkte einem Semester entsprechen, oder eines Doktoratsstudiums oder eines Studienabschnittes eines Diplomstudiums um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro für jedes Semester zu entrichten. Der Studienbeitrag erhöht sich bei der Entrichtung innerhalb der Nachfrist um 10vH. Auch außerordentliche Studierende, die ausschließlich zum Besuch einzelner Lehrveranstaltungen aus wissenschaftlichen Fächern zugelassen sind, haben unabhängig von ihrer Staatsangehörigkeit einen Studienbeitrag in der Höhe von 363,36 Euro für jedes Semester zu entrichten.
+(2) Von ordentlichen Studierenden aus Drittstaaten, die nicht unter Abs. 1 oder die Personengruppe gemäß § 1 der Verordnung des Bundesministers für Wissenschaft und Verkehr über die Festlegung von Personengruppen bei der Zulassung zu ordentlichen Studien (Personengruppenverordnung), BGBl. II Nr. 211/1997, in der Fassung der Verordnung BGBl. II Nr. 15/1998, fallen und die über eine Aufenthaltsberechtigung für Studierende gemäß § 64 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005 verfügen, ist ein Studienbeitrag von 726,72 Euro pro Semester einzuheben. Allen übrigen ordentlichen Studierenden aus Drittstaaten, die weder unter Abs. 1 noch unter Abs. 2 erster Satz fallen, ist ein Studienbeitrag gemäß Abs. 1 vorzuschreiben.
+(3) Studierende, die zu mehreren Studien, auch an mehreren Universitäten, zugelassen sind, haben den Studienbeitrag nur einmal zu entrichten.
 (4) Der Studienbeitrag ist für jedes Semester im Voraus zu entrichten. Zur Sicherstellung der Einhebung des Studienbeitrages hat die Bundesrechenzentrum GmbH einen Datenverbund der Universitäten zu betreiben, der folgende Daten der Studierenden zum Zweck der Sicherstellung der Einhebung des Studienbeitrags zu enthalten hat:
 - 1. die Matrikelnummer;
 - 2. die Namen einschließlich allfälliger akademischer Grade und das Geschlecht;
@@ -2031,7 +2031,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40138665","since":"2012-06-06","amended_by":"BGBl. I Nr. 52/2012"} -->
+<!-- {"label":"§ 143","id":"NOR40146426","since":"2013-01-12","amended_by":"BGBl. I Nr. 18/2013"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2065,6 +2065,16 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (28) § 66 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 treten mit Ablauf des 30. September 2014 außer Kraft.
 (29) § 12 Abs. 2, Abs. 3 erster Satz und Abs. 5 bis 9 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft, wobei die im Jahr 2012 stattfindenden Verhandlungen für die Leistungsvereinbarungen der Leistungsvereinbarungsperiode 2013 bis 2015 sowie deren Abschlüsse bereits in Hinblick auf die ab 1. Jänner 2013 geltenden Rechtslage erfolgen. Die Verordnung gemäß § 12 Abs. 9 in der Fassung des 2. Stabilitätsgesetzes 2012 kann bereits vor dem 1. Jänner 2013 erlassen werden, sie darf aber frühestens mit 1. Jänner 2013 in Kraft treten.
 (29) § 61 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2012 sind erstmalig für das Wintersemester 2012/2013 anzuwenden. § 90 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2012 ist auf Nostrifizierungsanträge anzuwenden, die nach dem 1. Mai 2012 gestellt werden.
+(30) Studienbeiträge gemäß § 91 Abs. 1 bis 3 in der Fassung BGBl. I Nr. 18/2013 sind ab dem Sommersemester 2013 zu entrichten. Kommt es bis 1. Juni 2014 zu keiner Neuerung der Studienbeitragsregelung, so bleibt die vorliegende Fassung in Geltung. Folgende Regelungen über Studienbeiträge in Satzungen von Universitäten gelten vom 1. Juni 2012 bis zum Wirksamwerden des § 91 Abs. 1 bis 3 in der Fassung BGBl. I Nr. 18/2013 als Bundesgesetze:
+- 1. § 23 und § 23a der Satzung der Universität Wien, kundgemacht im Mitteilungsblatt der Universität Wien vom 2. Mai 2012, 22. Stück, Nr. 129;
+- 2. Satzungsteil Studienbeitrag der Satzung der Universität Graz, kundgemacht im Mitteilungsblatt der Universität Graz vom 6. Juni 2012, 35.a Stück, 38. Sondernummer;
+- 3. § 44 des Satzungsteils Studienrechtliche Bestimmungen der Satzung der Universität Innsbruck, kundgemacht im Mitteilungsblatt der Universität Innsbruck vom 19. Juni 2012, 35. Stück, Nr. 322;
+- 4. § 31 und § 31a des Satzungsteils Studienrecht der Satzung der Technischen Universität Graz, kundgemacht im Mitteilungsblatt der Technischen Universität Graz vom 6. Juni 2012, 17. Stück, Nr. 167;
+- 5. § 22 und § 23 des Satzungsteils 5 der Veterinärmedizinischen Universität Wien, kundgemacht im Mitteilungsblatt der Veterinärmedizinischen Universität Wien vom 1. Juni 2012, 21. Stück, Nr. 49;
+- 6. § 29a und § 29b der Satzung der Wirtschaftsuniversität Wien, kundgemacht im Mitteilungsblatt der Wirtschaftsuniversität Wien vom 16. Mai 2012, 33. Stück, Nr. 208;
+- 7. § 46 und § 47 des Satzungsteils Studienrecht der Satzung der Universität Linz, kundgemacht im Mitteilungsblatt der Universität Linz vom 29. Juni 2012, 26. Stück, Nr. 228;
+- 8. § 1 und § 2 des Satzungsteiles Studienbeitrag der Satzung der Universität Mozarteum Salzburg, kundgemacht im Mitteilungsblatt der Universität Mozarteum Salzburg vom 21. Mai 2012, 23. Stück, Nr. 42;
+- 9. § 121 und § 122 der Satzung der Universität für Musik und darstellende Kunst Graz, kundgemacht im Mitteilungsblatt der Universität für Musik und darstellende Kunst Graz vom 20. Juni 2012, Mitteilungsblatt 20.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40034038","since":"2002-10-01"} -->
