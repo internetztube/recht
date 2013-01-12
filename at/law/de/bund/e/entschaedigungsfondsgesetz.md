@@ -387,10 +387,11 @@ anderen Anordnungen, aus politischen Gründen, aus Gründen der Abstammung, Reli
 (2) Die Definition des Begriffs „österreichische Unternehmen“ im Sinne dieses Bundesgesetzes wird im Anhang zu diesem Bundesgesetz festgelegt.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40105854","since":"2009-06-18","amended_by":"BGBl. I Nr. 54/2009"} -->
+<!-- {"label":"§ 45","id":"NOR40144641","since":"2013-01-12","amended_by":"BGBl. I Nr. 9/2013"} -->
 
 **Inkrafttreten**
-§ 45. § 2 Abs. 1, § 5 Abs. 1, § 5 Abs. 3, 3a und 3b, § 16 Abs. 1 und § 18 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2009, treten mit 1. Juli 2009 in Kraft.
+§ 45. (1) § 2 Abs. 1, § 5 Abs. 1, § 5 Abs. 3, 3a und 3b, § 16 Abs. 1 und § 18 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2009, treten mit 1. Juli 2009 in Kraft.
+(2) § 4 Abs. 6, § 13a, § 23 Abs. 6 und § 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2013 treten am 1. Jänner 2013 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40016531","since":"2001-05-28"} -->
