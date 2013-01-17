@@ -72,10 +72,13 @@ language_status: "official"
 (5) Der durch die Beitragssenkung bedingte Einnahmenentfall in der Gebarung Arbeitsmarktpolitik ist vom Bund zu tragen.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40138051","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 2b","id":"NOR40147201","since":"2013-01-17"} -->
 
 **Auflösungsabgabe**
 § 2b. (1) Zum Ende jedes arbeitslosenversicherungspflichtigen Dienstverhältnisses oder arbeitslosenversicherungspflichtigen freien Dienstverhältnisses hat der Dienstgeber eine Abgabe in Höhe von 110 € zu entrichten. Der zu entrichtende Betrag ist jährlich, erstmals für das Jahr 2013, mit der Aufwertungszahl gemäß § 108 Abs. 2 ASVG zu vervielfachen und kaufmännisch auf einen Euro zu runden sowie vom Bundesminister für Arbeit, Soziales und Konsumentenschutz im Bundesgesetzblatt kundzumachen.
+(Anm.: Höhe der Auflösungsabgabe:
+für 2013: 113 €, vgl. BGBl. II Nr. 29/2013;
+für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (2) Die Abgabe gemäß Abs. 1 ist nicht zu entrichten, wenn
 - 1. das Dienstverhältnis oder freie Dienstverhältnis auf längstens sechs Monate befristet war oder
 - 2. die Auflösung des Dienstverhältnisses während des Probemonats erfolgt oder
