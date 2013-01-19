@@ -13,7 +13,7 @@ language_status: "official"
 # Fahrprüfungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40095609","since":"2008-03-31","amended_by":"BGBl. II Nr. 46/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40147281","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
 
 **1. Abschnitt**
 **Fahrprüfung**
@@ -26,7 +26,7 @@ language_status: "official"
 (3) Die Prüfung hat aus einem Teil mit mindestens zehn allgemeinen Fragen, einschließlich Verkehrszeichen und Vorrangsituationen, und einem Teil mit mindestens fünf klassenspezifischen Fragen jeweils für die angestrebte(n) Klasse(n) zu bestehen, wobei auch noch vertiefte Kenntnisse abgefragt werden können (Zusatzfragen). Im Fall der Ausdehnung der Lenkberechtigung für die Klasse B auf die Klassen A, B+E und/oder F hat die Prüfung jeweils lediglich aus einem Teil mit mindestens zehn klassenspezifischen Fragen zu bestehen, wobei auch noch vertiefte Kenntnisse abgefragt werden können (Zusatzfragen).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40095610","since":"2008-03-31","amended_by":"BGBl. II Nr. 46/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40147282","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
 
 **Beurteilung der theoretischen Fahrprüfung**
 § 2. (1) Eine Frage gilt nur dann als richtig beantwortet, wenn, im Falle daß es auch mehrere richtige Antworten gibt, alle erkannt und markiert worden sind; wird auch nur eine unrichtige Antwort markiert, so gilt die Frage als falsch beantwortet. Die Auswertung der Prüfung erfolgt in Punkten. Wird eine Hauptfrage richtig und die Zusatzfrage falsch beantwortet, so sind die Punkte für die Hauptfrage anzurechnen.
@@ -35,7 +35,7 @@ die „Klassenspezifischen Fragen“ mindestens 60 Prozent der höchstmöglichen
 den „Klassenspezifischen Fragen“ der Klasse C, C+E, D, D+E sowie F (ausgenommen F in Verbindung mit anderen Klassen) und der Unterklassen C1 und C1+E müssen jedoch mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht werden. Im Fall der Ausdehnung der Lenkberechtigung für die Klasse B auf die Klassen A oder B+E (§ 1 Abs. 3 zweiter Satz) müssen mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht werden, damit die Prüfung als bestanden gilt. Wurde die erforderliche Punkteanzahl auch nur in einem Teilbereich nicht erreicht, so gilt die gesamte Prüfung als nicht bestanden und muss zur Gänze wiederholt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40095611","since":"2008-03-31","amended_by":"BGBl. II Nr. 46/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40147283","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
 
 **Abhaltung der theoretischen Fahrprüfung**
 § 3. (1) Die computerunterstützte theoretische Prüfung ist in gemäß § 36 Abs. 1 Z 1 lit. a des Bundesgesetzes über den Führerschein (Führerscheingesetz - FSG), BGBl. I Nr. 120/1997, ermächtigten Prüfungsstellen abzuhalten. Der Bundesminister für Verkehr, Innovation und Technologie hat einen zentralen Prüfungsserver zu betreiben, auf dem die Prüfungsfragen und Prüfmodelle gespeichert sind und der über das Internet erreichbar ist.
@@ -53,7 +53,7 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 (8) Bei gehörlosen oder stark schwerhörigen Personen ist die Prüfungszeit entsprechend zu verlängern.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40110605","since":"2009-09-25","amended_by":"BGBl. II Nr. 307/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40147284","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
 
 **Allgemeine Prüfungsinhalte**
 § 4. Die theoretische Fahrprüfung muß jedenfalls Fragen aus folgenden Themenbereichen enthalten:
@@ -74,7 +74,7 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 - 15. Fahren in Straßentunneln
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40050722","since":"2004-03-09","amended_by":"BGBl. II Nr. 115/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40147285","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
 
 **Inhalte der klassenspezifischen Fragen**
 § 5. (1) Hinsichtlich der Klasse A haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
@@ -119,7 +119,7 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 - 6. Gefahrenlehre.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40140894","since":"2012-07-06","amended_by":"BGBl. II Nr. 244/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40140907","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
 
 **Praktische Fahrprüfung**
 § 6. (1) Die praktische Fahrprüfung ist anhand des für die jeweilige Klasse vorgesehenen Prüfungsprotokolls gemäß der Anlage abzunehmen und hat folgende Teile zu umfassen:
@@ -153,7 +153,7 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
 (14) Der Fahrprüfer hat dem Kandidaten im Fall der bestandenen Fahrprüfung ein Kostenblatt gemäß Anlage 3 auszuhändigen, wobei der Zahlschein auch im oberen Drittel des Kostenblattes enthalten sein kann. Der Kandidat ist darüber in Kenntnis zu setzen, dass die auf dem Kostenblatt ausgewiesenen Gebühren unter Angabe der Antragsnummer zu entrichten sind. Mit der Inanspruchnahme der jeweiligen behördlichen Leistung wird die Gebühr fällig, sie ist jedoch erst nach erfolgreichem Absolvieren der praktischen Fahrprüfung für diese oder eine andere Klasse zu entrichten. Wurden mehrere Lenkberechtigungsklassen beantragt, aber nicht alle bestanden (Abs. 11 dritter Satz), so werden die Gebühren bis zum Erwerb aller beantragter Lenkberechtigungsklassen, höchstens aber 18 Monate gestundet, wenn der Kandidat keine sofortige Ausstellung eines Führerscheines wünscht. Spätestens 18 Monate nach der letzten Fahrprüfung sind alle noch nicht beglichenen Gebühren mit Bescheid vorzuschreiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40140895","since":"2012-09-01","amended_by":"BGBl. II Nr. 244/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40140908","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
 
 **Prüfungsfahrzeuge**
 § 7. (1) Legt der Bewerber um eine Lenkberechtigung die praktische Fahrprüfung auf einem Kraftfahrzeug mit automatischer Kraftübertragung ab, so ist die Lenkberechtigung auf das Lenken solcher Fahrzeuge einzuschränken. Dies gilt nicht für Bewerber um eine Lenkberechtigung für die Klassen C und D, sofern die praktische Fahrprüfung für die Klasse B von diesen Personen auf einem Kraftfahrzeug mit einem mechanisch schaltbaren Getriebe abgelegt wurde. Unter einem Kraftfahrzeug mit automatischer Kraftübertragung ist ein Kraftfahrzeug zu verstehen, das kein Kupplungspedal (bzw. keinen Schalthebel bei Fahrzeugen der Klasse A oder A1) besitzt.
@@ -218,72 +218,91 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
 (4) Bei Fahrprüfungen für die Klasse A gemäß Abs. 2 Z 1 muss eine Funkverbindung verwendet werden, mit der der Fahrprüfer während der Prüfungsfahrt dem Kandidaten die jeweils zu fahrende Strecke mitteilt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40095615","since":"2008-02-05","amended_by":"BGBl. II Nr. 46/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40140896","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
 
 **2. Abschnitt**
 **Fahrprüfer**
-**Bestellung**
-§ 8. (1) Der Landeshauptmann hat zur Begutachtung der fachlichen Befähigung von Personen, Kraftfahrzeuge zu lenken, Fahrprüfer (Sachverständige) zu bestellen.
-(2) Fahrprüfer dürfen praktische Fahrprüfungen nur für jene Fahrzeugklassen abnehmen, für die sie selbst eine gültige Lenkberechtigung besitzen, wobei eine Lenkberechtigung für die Klasse C auch zur Abnahme von Prüfungen für die Klasse D berechtigt. Für die Abnahme der praktischen Fahrprüfung für die Klasse F genügt eine Lenkberechtigung für die Klasse B. Im Bestellungsdekret ist festzuhalten, für welche Klassen der Fahrprüfer die Fahrprüfung abnehmen darf.
-(3) Abs. 2 erster Satz gilt jedoch nicht für Fahrprüfer der Klassen C und D, die
-- 1. bereits gemäß § 126 KFG 1967 als Sachverständige für diese Klassen bestellt sind oder
-- 2. eine Lenkberechtigung für die Klassen C, C+E, D oder D+E durchgehend über einen Zeitraum von mehr als 15 Jahren besessen haben und praktische Fahrprüfungen für die Fahrzeugklassen C, C+E, D oder D+E über mehr als einen Bestellungszeitraum abgenommen haben.
-(4) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
+**Ausbildung und Befähigungsprüfung zum Fahrprüfer**
+§ 8. (1) Die Ausbildung zum Fahrprüfer ist nach dem Lehrplan gemäß Anlage 4 durchzuführen. Eine Unterrichtseinheit (UE) beträgt 50 Minuten.
+(2) Die theoretische Ausbildung zum Fahrprüfer für die Klassen B und BE umfasst insgesamt 32 Unterrichtseinheiten, wobei insbesondere folgende Inhalte zu vermitteln sind:
+- 1. Aufbau und Inhalt des Lehrplans für die theoretische und praktische Ausbildung für die Klasse B gemäß den Anlagen 10a und 10c zur Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 77/1968 (KDV 1967),
+- 2. Fahrzeugtechnische und physikalische Kenntnisse,
+- 3. Kenntnisse, um den Prüfungsablauf genau zu beobachten, zu kontrollieren und zu bewerten,
+- 4. Aufbau und Inhalte des Prüferhandbuchs – Erörterung von Praxissituationen,
+- 5. Kenntnisse in Verkehrssinnbildung und Prüfungspsychologie,
+- 6. Kenntnisse in Gesprächsführung.
+(3) Die praktische Ausbildung zum Fahrprüfer für die Klassen B und BE umfasst insgesamt 48 Unterrichtseinheiten, wobei insbesondere folgende Inhalte zu vermitteln sind:
+- 1. Praktische Übungen gemäß dem Lehrplan für die theoretische und praktische Ausbildung für die Klasse B gemäß der Anlage 10c zur KDV 1967,
+- 2. Fahrzeugtechnische und physikalische Kenntnisse,
+- 3. Aufbau und Inhalte des Prüferhandbuchs – Fehlerbewertung,
+- 4. Ablauf der praktischen Fahrprüfung durch Hospitieren bei Fahrprüfungen.
+(4) Die theoretische Ausbildung zum Fahrprüfer weiterer Klassen umfasst für die
+- 1. Klasse A …………………………………………………………………..4 Unterrichtseinheiten,
+- 2. Klasse CE …………………………………………8 Unterrichtseinheiten (davon 6 C und 2 CE).
+(5) Die praktische Ausbildung zum Fahrprüfer für die Klasse A umfasst 8 klassenspezifische Unterrichtseinheiten, die zum Fahrprüfer für die Klasse CE 12 klassenspezifische Unterrichtseinheiten.
+(6) Die Befähigungsprüfung zum Fahrprüfer ist von der Fahrprüferkommission gemäß § 9 abzunehmen. Vor Prüfungsantritt ist bei jedem Kandidaten die Identität festzustellen. Die Prüfung zur Erlangung der Prüfberechtigung für die Klassen B und BE hat mindestens zu umfassen:
+- 1. einen theoretischen Teil von mindestens 45 Minuten, beinhaltend ein klassenspezifisches Fachgespräch im Umfang von mindestens 30 Minuten sowie ein Fachgespräch im Umfang von ca. 15 Minuten zur Überprüfung der Kenntnisse in Verkehrssinnbildung und Prüfungspsychologie (u.a. Didaktik, Fragetechnik);
+- 2. einen praktischen Teil von mindestens 45 Minuten, wobei der Kandidat selbst einige Inhalte einer klassenspezifischen Fahrprüfung abzulegen hat; weiters ist die Abnahme einer Fahrprüfung der beantragten Klasse unter Supervision der Fahrprüferprüfer zu simulieren, wobei bei dieser simulierten Prüfung die Teilnahme von nur einem Mitglied der Fahrprüferkommission ausreicht.
+Bei der Prüfung zum Erwerb der Prüfberechtigung für weitere Klassen entfällt bei der theoretischen Prüfung die Überprüfung der Kenntnisse in Verkehrssinnbildung und Prüfungspsychologie. Der praktische Teil kann in diesem Fall auf mindestens 30 Minuten verkürzt werden. Das Prüfungsfahrzeug ist vom Kandidaten zur Verfügung zu stellen und hat den Anforderungen des § 7 zu entsprechen. Ist das Prüfungsfahrzeug ein Kraftwagen, so muss ein eigener Sitzplatz für den (die) Fahrprüferprüfer vorhanden sein. Die Bestimmungen des § 6 Abs. 6 und 7 gelten sinngemäß.
+(7) Wurde einer der beiden Prüfungsteile nicht bestanden, so darf dieser frühestens nach Ablauf von einem Monat wiederholt werden. Die theoretische Prüfung ist jedenfalls neuerlich abzulegen, wenn die praktische Prüfung nicht innerhalb von 18 Monaten nach Bestehen der theoretischen Prüfung bestanden wird.
+(8) Die Gesamtgebühr pro Antritt beträgt
+- 1. für die Befähigungsprüfung zum Fahrprüfer für die Klasse B und BE…..……………400 Euro
+- 2. für die Befähigungsprüfung zum Fahrprüfer für die Klassen A oder CE jeweils….….200 Euro.
+(9) Aus den in Abs. 8 genannten Prüfungsgebühren hat der Landeshauptmann einem Fahrprüferprüfer, der dem Personalstand einer Gebietskörperschaft angehört, nicht im Ruhestand ist und die Fahrprüferprüfungen während seiner regelmäßigen Wochendienstzeit abnimmt, 25 vH der in Abs. 8 genannten Beträge zu vergüten. Der Rest gebührt dem Landeshauptmann.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40095616","since":"2008-02-05","amended_by":"BGBl. II Nr. 46/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40140897","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
 
-**Voraussetzungen für die Bestellung zum Fahrprüfer**
-§ 9. (1) Zum Fahrprüfer darf nur bestellt werden,
-- 1. wer das 27. Lebensjahr vollendet hat,
-- 2. ein in Österreich gültiges Reifeprüfungszeugnis, ein gleichwertiges Reifeprüfungszeugnis aus dem EWR oder eine Studienberechtigungsprüfung besitzt,
-- 3. seit mindestens fünf Jahren die Lenkberechtigung für die Klasse B besitzt,
-- 3a. entweder
-  - a) seit mindestens drei Jahren die Lenkberechtigung für die Klasse besitzt, für die er die Fahrprüfung abnehmen will oder
-  - b) die Lenkberechtigung für die Klasse besitzt, für die er die Fahrprüfung abnehmen will und zumindest zwei Jahre als Fahrprüfer für die Klasse B tätig war,
-- 4. während mindestens drei Jahren nachweislich ein Kraftfahrzeug gelenkt hat,
-- 5. innerhalb der letzten drei Jahre vor der Bestellung nicht wegen eines schweren Verkehrsdeliktes gemäß § 7 FSG bestraft wurde und
-- 6. dessen besondere Eignung gemäß § 10 vom Landeshauptmann in geeigneter Weise festgestellt wurde. Beim Nachweis einer mindestens zehnjährigen fachlichen Tätigkeit als Fahrlehrer kann der Landeshauptmann vom Erfordernis der Z 2 Nachsicht erteilen, wenn auf Grund der übrigen Berufslaufbahn anzunehmen ist, daß eine besondere Eignung für eine korrekte Beurteilung des sicheren Lenkens vorliegt.
-(2) Die Voraussetzungen für die Bestellung zum Fahrprüfer liegen jedenfalls bei jenen Personen vor, die
-- 1. bei Inkrafttreten dieser Verordnung bereits gemäß § 126 KFG 1967 zum Sachverständigen bestellt waren oder
-- 2. seit mindestens fünf Jahren Besitzer einer Fahrschullehrerberechtigung sind und während dieses Zeitraums zumindest als Fahrlehrer tätig gewesen sind oder
-- 3. Besitzer einer Fahrschullehrerberechtigung sind, obwohl sie die Anforderung des Abs. 1 Z 2 nicht erfüllen, wenn sie mindestens insgesamt zehn Jahre als Fahrlehrer oder mindestens insgesamt fünf Jahre als Fahrschullehrer tätig waren.
-(3) Bedienstete aus dem Personalstand einer Gebietskörperschaft dürfen vom Landeshauptmann überdies nur dann zum Fahrprüfer bestellt werden, wenn die Zustimmung der Dienstbehörde zu seiner Heranziehung als Sachverständiger, auch hinsichtlich des Ausmaßes und der Zeiten, vorliegt. Durch diese Zustimmung werden die Verpflichtungen des Bediensteten gegenüber seiner Dienstbehörde nicht berührt.
-(4) Besitzer einer Fahrschullehrerberechtigung dürfen nur dann zum Fahrprüfer bestellt werden, wenn und solange sie von ihrer Fahrschullehrerberechtigung keinen Gebrauch machen. Sollte während des Bestellungszeitraumes als Fahrprüfer der Sachverständige wieder aktiv als Fahrschullehrer oder Fahrlehrer tätig werden, so hat er dies unverzüglich dem Landeshauptmann anzuzeigen und ist seiner Funktion als Sachverständiger zu entheben.
+**Fahrprüferkommission**
+§ 9. (1) Die Fahrprüferkommission besteht aus zwei besonders qualifizierten Fahrprüfern oder Sachverständigen für die Lehrbefähigungsprüfung für Fahrschullehrer oder Fahrlehrer, die vom Landeshauptmann aus dem Personalstand einer Gebietskörperschaft herangezogen werden, wobei zumindest ein Mitglied der Kommission die Qualifizierung als Fahrprüfer für jene Klasse besitzen muss, für die der Bewerber die Befähigungsprüfung zum Fahrprüfer erlangen will, wobei für die Klasse D(D1) und DE(D1E) die Klasse CE und für die Klasse F die Klasse B ausreichend ist.
+(2) Zum Fahrprüferprüfer dürfen nur Fahrprüfer oder Sachverständige für die Lehrbefähigungsprüfung für Fahrschullehrer oder Fahrlehrer herangezogen werden, die seit mindestens fünf Jahren als Fahrprüfer oder Sachverständige für die Lehrbefähigungsprüfung für Fahrschullehrer oder Fahrlehrer tätig sind.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12157993","since":"1997-11-01"} -->
+<!-- {"label":"§ 10","id":"NOR40140898","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
 
-**Besondere Eignung**
-§ 10. (1) Die Fahrprüfer müssen für die Begutachtung der fachlichen Befähigung von Personen, Kraftfahrzeuge zu lenken, besonders geeignet sein. Sie müssen zumindest während drei Jahren im Verkehrsbereich tätig gewesen sein, in der Verkehrssinnbildung und in der Prüfungspsychologie geschult und fähig sein,
-- 1. ein fachlich fundiertes Gutachten darüber abzugeben, ob der Prüfungswerber im Rahmen der praktischen Prüfung
-  - a) vor Antritt der Fahrt die erforderliche Fahrzeugkontrolle sachgemäß vornimmt,
-  - b) die vorgeschriebenen Fahrübungen beherrscht und
-  - c) während der Prüfungsfahrt die Betätigungsvorrichtung richtig handhabt, die erforderliche Ruhe, Geistesgegenwart und Selbständigkeit sowie Verständnis für die verschiedenen Verkehrslagen besitzt und die Verkehrsvorschriften beim Lenken des Kraftfahrzeuges einzuhalten vermag und
-- 2. ein fachlich fundiertes Prüfungsgespräch anhand der für die Prüfung vorgegebenen Fragen mit jenen Kandidaten zu führen, denen die mündliche Ablegung der Prüfung bewilligt wurde.
-(2) Der Landeshauptmann hat für eine zumindest alle vier Jahre stattfindende fachliche Fortbildung der von ihm bestellten Fahrprüfer zu sorgen. Zur Qualitätssicherung hat er Richtlinien über die Aus- und Weiterbildung der Fahrprüfer zu erlassen, die vom Bundesminister für Wissenschaft und Verkehr zu genehmigen sind.
+**Weiterbildung der Fahrprüfer**
+§ 10. (1) Im Rahmen der Weiterbildung (§ 34b Abs. 6 FSG) sind die in der Anlage 5 für die jeweilige Führerscheinklasse bestimmten Sachgebiete zu vertiefen.
+(2) Jeder Fahrprüfer hat – ungeachtet der Klassen die er zu prüfen berechtigt ist – jeweils innerhalb von zwei Jahren nach seiner Bestellung eine theoretische Weiterbildung im Umfang von 32 Unterrichtseinheiten nachzuweisen. Der vom Landeshauptmann jährlich zu veranstaltende interaktive Erfahrungsaustausch ist im Umfang von maximal acht Unterrichtseinheiten jährlich auf die Weiterbildungsverpflichtung anzurechnen. Von den modularen Weiterbildungskursen (Punkt I.2. von Anlage 5) hat der Fahrprüfer so viele Module nach seiner Wahl zu besuchen, wie für das Erreichen des Umfanges der theoretischen Weiterbildung erforderlich ist. Ein mehrfacher Besuch des gleichen Moduls ist zulässig.
+(3) Jeder Fahrprüfer hat – ungeachtet der Klassen die er zu prüfen berechtigt ist – jeweils innerhalb von fünf Jahren nach seiner Bestellung eine praktische Weiterbildung im Umfang von 40 Unterrichtseinheiten nachzuweisen. Hierbei stehen die unter Punkt II. des Anhanges 5 genannten Module zur Auswahl, wobei der mehrfache Besuch des gleichen Moduls zulässig ist.
+(4) Die Aus- und Weiterbildung der Fahrprüfungsauditoren ist auf den Umfang der Weiterbildungsverpflichtung nach Abs. 1 bis 3 anzurechnen.
+(5) Hat ein Fahrprüfer die vorgeschriebene Weiterbildung (auch jene gemäß § 34b Abs. 6 FSG) nicht absolviert, so ist dieser Fahrprüfer bis zu Absolvierung der Weiterbildung nicht zur Gutachtenserstellung heranzuziehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40075603","since":"2006-10-01","amended_by":"BGBl. II Nr. 65/2006"} -->
-
-**Fahrprüferliste und Einteilung zur Prüfung**
-§ 11. (1) Die bestellten Fahrprüfer sind vom Landeshauptmann in eine Fahrprüferliste einzutragen. Die Fahrprüferliste ist vom Landeshauptmann oder von einer anderen von ihm bestimmten Stelle zu führen und ist bei Glaubhaftmachung eines rechtlichen Interesses zur Einsicht vorzulegen. Die Eintragung eines Fahrprüfers in die Fahrprüferliste eines anderen Bundeslandes ist nur zulässig, wenn der Landeshauptmann, der den Fahrprüfer bestellt hat, der Eintragung zustimmt.
-(2) Die Fahrprüfer sind vom Landeshauptmann oder von einer von ihm bestellten Stelle über Anforderung der Fahrschulen oder Behörden für die Fahrprüfungen einzuteilen. Fahrprüfer dürfen nicht zu einer Fahrprüfung herangezogen werden, wenn Gründe für eine Befangenheit im Sinne des § 7 Abs. 1 AVG, BGBl. Nr. 51/1991, idF BGBl. Nr. 471/1995 bekannt sind.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12157995","since":"1997-11-01"} -->
+<!-- {"label":"§ 11","id":"NOR40140899","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
 
 **Pflichten der Fahrprüfer**
-§ 12. (1) Fahrprüfer sind verpflichtet, die von ihnen verlangten Gutachten zu dem vom Landeshauptmann bestimmten Zeitpunkt zu erstatten. Ein Fahrprüfer darf die Einteilung zu einer Fahrprüfung nur ablehnen, wenn berücksichtigungswürdige Gründe vorliegen; er ist verpflichtet, die Prüfung von Kandidaten abzulehnen, bei denen für ihn eine Befangenheit im Sinne des § 7 Abs. 1 AVG vorliegt.
+§ 11. (1) Fahrprüfer sind verpflichtet, die von ihnen verlangten Gutachten zu dem vom Landeshauptmann bestimmten Zeitpunkt zu erstatten. Ein Fahrprüfer darf die Einteilung zu einer Fahrprüfung nur ablehnen, wenn berücksichtigungswürdige Gründe vorliegen; er ist verpflichtet, die Prüfung von Kandidaten abzulehnen und darf – soweit dies der Behörde bekannt ist - nicht zu solchen Fahrprüfungen herangezogen werden, wenn eine Befangenheit im Sinne des § 7 Abs. 1 des Allgemeinen Verwaltungsverfahrensgesetzes (AVG), BGBl. Nr. 51/1991 vorliegt.
 (2) Fahrprüfer sind bei der zur Erstattung des Gutachtens vorzunehmenden Prüfung bezüglich der dabei anzuwendenden Hilfsmittel und Methoden, insbesondere hinsichtlich von Verzeichnissen der zu erhebenden Umstände und zu stellenden Fragen, sowie hinsichtlich des Inhaltes und des Umfanges der Prüfung an die Weisungen des Landeshauptmannes gebunden, von dem sie bestellt wurden.
-(3) Fahrprüfer müssen sich laufend über die prüfungsrelevanten Änderungen der straßenverkehrs- und kraftfahrrechtlichen Bestimmungen informieren und die technische Entwicklung auf dem Kraftfahrzeugsektor, soweit sie für die Prüfung maßgebend ist, verfolgen. Sie haben die vom Landeshauptmann vorgeschriebenen Fortbildungskurse in den vom Landeshauptmann festgelegten Zeitabständen zu besuchen, andernfalls ihre Bestellung zu widerrufen ist.
+(3) Fahrprüfer haben im Rahmen der von ihnen abzunehmenden Fahrprüfung ein fachlich fundiertes und nachvollziehbares Gutachten darüber zu erstatten, ob der Kandidat im Rahmen der praktischen Prüfung
+- 1. vor Antritt der Fahrt die erforderliche Fahrzeugkontrolle sachgemäß vornimmt,
+- 2. die vorgeschriebenen Fahrübungen im verkehrsfreien Raum beherrscht,
+- 3. während der Prüfungsfahrt die Betätigungsvorrichtungen richtig handhabt, die erforderliche Ruhe, Geistesgegenwart und Selbständigkeit sowie Verständnis für die verschiedenen Verkehrslagen besitzt und die Verkehrsvorschriften beim Lenken des Kraftfahrzeuges einzuhalten vermag.
+Weiters hat der Fahrprüfer bei Personen mit Verständnis- oder Leseschwierigkeiten im Fall des § 3 Abs. 6 die vorgesehene Unterstützung zu leisten.
+(4) Im Rahmen jeder Fahrprüfung hat der Prüfer das Prüfungsprotokoll gemäß Anlage 1 für die jeweilige Klasse zur Gutachtungserstellung auszufüllen und den Prüfungshergang nachvollziehbar zu dokumentieren; diese Aufzeichnungen sind von der Behörde zumindest fünf Jahre lang aufzubewahren und dem Landeshauptmann bzw. dem Bundesministerium für Verkehr, Innovation und Technologie auf Verlangen vorzulegen.
+(5) Stellt der Fahrprüfer im Rahmen der von ihm durchgeführten Fahrprüfungen Mängel bei Kandidaten, die auf gravierende Ausbildungsmängel bei der Fahrschule hinweisen oder andere prüfungsrelevante Mängel fest, die einen ordnungsgemäßen Ablauf der Prüfung nicht gewährleisten, so hat der Fahrprüfer umgehend den zuständigen Landeshauptmann von diesem Umstand zu verständigen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40140900","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
+
+**Qualitätssicherung**
+§ 12. (1) Zur Qualitätssicherung haben sowohl der Landeshauptmann (oder eine von ihm beauftragte Stelle) als auch das Bundesministerium für Verkehr, Innovation und Technologie geeignete Audits abzuhalten. Der jeweilige Landeshauptmann hat nach einem im Einvernehmen mit dem Bundesministerium für Verkehr, Innovation und Technologie festgelegten Auswahlverfahren zu bestimmen, welche Fahrprüfer vom zuständigen Landeshauptmann oder vom Bundesministerium für Verkehr, Innovation und Technologie zu auditieren sind. Im Rahmen des Audits soll jeder Fahrprüfer bei der Abnahme von zumindest drei Fahrprüfungen, möglichst unterschiedlicher Klassen, beobachtet werden. Der dazu herangezogene Auditor hat dem Landeshauptmann, bei Audits des Bundesministeriums für Verkehr, Innovation und Technologie zusätzlich auch diesem, in geeigneter Weise über das Ergebnis zu berichten. Der Landeshauptmann und das Bundesministerium für Verkehr, Innovation und Technologie haben jeweils über die von ihnen durchgeführten Audits geeignete Aufzeichnungen zu führen und das Ergebnis im Führerscheinregister einzutragen.
+(2) Zum Auditor dürfen nur Fahrprüfer herangezogen werden, die
+- 1. seit mindestens fünf Jahren als Fahrprüfer tätig sind,
+- 2. die Berechtigung zum Fahrprüfer für jene Klasse besitzen, für die sie ein Audit im Rahmen einer Fahrprüfung erstellen sollen, wobei die Klasse C für die Klassen D(D1) und DE (D1E) und die Klasse B für die Klasse F ausreicht und
+- 3. die Ausbildung zum Auditor gemäß Anlage 6 beim Bundesministerium für Verkehr, Innovation und Technologie absolviert haben.
+Die Auditoren haben sich in Zeiträumen von jeweils drei Jahren nach Absolvierung der in Z 3 genannten Ausbildung einer Weiterbildung im Umfang von acht Unterrichtseinheiten zu unterziehen. Diese Weiterbildung in der Dauer von acht Unterrichtseinheiten ist beim Bundesministerium für Verkehr, Innovation und Technologie zu absolvieren und besteht aus der zusammengefassten Auffrischung der drei in Anhang 6 genannten Module der Ausbildung zum Auditor. Darüber hinausgehend können im Bedarfsfall zusätzlich bundesländerübergreifende Zusammenkünfte und Erfahrungsaustausch von Auditoren durchgeführt werden.
+(3) Audits sind dem Fahrprüfer entsprechend anzukündigen und haben nach einem vom Bundesministerium für Verkehr, Innovation und Technologie vorgegebenen Rahmenplan abzulaufen. Der Auditor hat seine Eindrücke während der Beobachtung in einem im Führerscheinregister verfügbaren, standardisiertem Formular elektronisch festzuhalten. In Einzelfällen können vom Bundesministerium für Verkehr, Innovation und Technologie auch die beim Audit angefertigten Unterlagen, wie schriftliche Protokolle, Fotos, etc. angefordert werden und sind vom Landeshauptmann auf elektronischem Weg zu übermitteln.
+(4) Werden im Rahmen des Audits gravierende Mängel an der Kompetenz des Fahrprüfers festgestellt, so ist dem Fahrprüfer vom Landeshauptmann bzw. vom Bundesministerium für Verkehr, Innovation und Technologie Gelegenheit zur Stellungnahme einzuräumen. Weiters sind vom Landeshauptmann – zusätzlich zu den nach § 10 vorgeschriebenen – erforderlichenfalls weitere geeignete Weiterbildungsmaßnahmen vorzuschreiben und vom Fahrprüfer zu absolvieren sowie nach Ablauf einer angemessenen Zeit vom Bundesministerium für Verkehr, Innovation und Technologie oder vom Landeshauptmann in Absprache mit dem Bundesministerium für Verkehr, Innovation und Technologie ein neuerliches Audit durchzuführen. Werden hiebei erneut gravierende Mängel festgestellt, so hat der zuständige Landeshauptmann den Fahrprüfer nicht mehr zur Gutachtenerstellung heranzuziehen. Eine etwaige weitere Heranziehung zur Gutachtenerstellung nach vorläufiger Aussetzung kommt – unbeschadet der Möglichkeit des Widerrufs der Bestellung nach § 13 Abs. 2 – nur nach Absolvierung einer zusätzlichen Weiterbildung in Betracht.
+(5) Wenn es zur Qualitätssicherung notwendig ist, können überdies vom Landeshauptmann oder vom Bundesministerium für Verkehr, Innovation und Technologie im Einvernehmen mit dem Landeshauptmann auch zusätzliche unangekündigte Audits durchgeführt werden.
+(6) Der in § 34b Abs. 8 letzter Satz FSG genannten Berichtspflicht des Landeshauptmannes wird entsprochen, wenn im Führerscheinregister sämtliche relevante Informationen gemäß Abs. 3 zur Verfügung gestellt werden. Einzelauditprotokolle, beim Audit gemachte digitale Aufnahmen oder Kopien, sowie die Auswertung der Audits dieses Jahres samt der Namen der am Audit beteiligten Personen sind nur im Einzelfall auf Verlangen des Bundesministeriums für Verkehr, Innovation und Technologie vom Landeshauptmann auf elektronischem Weg zu übermitteln.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12157996","since":"1997-11-01"} -->
+<!-- {"label":"§ 13","id":"NOR40140901","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
 
 **Widerruf der Bestellung**
-§ 13. (1) Der Fahrprüfer ist vom Landeshauptmann seiner Funktion als Sachverständiger zu entheben, wenn ihm die Lenkberechtigung entzogen wurde. Die Entziehung der Lenkberechtigung mangels gesundheitlicher Eignung ist dann kein Grund für den Widerruf der Bestellung, wenn die Voraussetzungen des § 8 Abs. 3 Z 2 vorliegen.
-(2) Bei Verdacht auf schwere Unzulänglichkeiten bei der Abnahme einer praktischen Fahrprüfung durch einen Fahrprüfer oder wenn seine Prüfungsprotokolle mangelhaft begründet sind, ist der Fahrprüfer vom Landeshauptmann auf seine Eignung zu überprüfen und allenfalls seiner Funktion zu entheben.
+§ 13. (1) Der Fahrprüfer ist vom Landeshauptmann seiner Funktion als Sachverständiger zu entheben, wenn ihm die Lenkberechtigung wegen mangelnder Verkehrszuverlässigkeit entzogen wurde oder er nicht mehr vertrauenswürdig ist (unbeschadet der Bestimmungen des § 128 Abs. 1 KFG 1967).
+(2) Bei Verdacht auf schwere Unzulänglichkeiten bei der Abnahme einer praktischen Fahrprüfung durch einen Fahrprüfer oder wenn er seine Entscheidung in den Prüfungsprotokollen nur mangelhaft begründet, ist der Fahrprüfer vom Landeshauptmann auf seine Eignung zu überprüfen und allenfalls seiner Funktion zu entheben oder zumindest nicht mehr zur Gutachtenserstellung heranzuziehen.
+(3) Wird ein Fahrprüfer von der Behörde seiner Funktion enthoben, so hat die Behörde eine Frist festzulegen, nach deren Ablauf die Wiederbestellung dieses Fahrprüfers möglich ist.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40140902","since":"2012-07-05","amended_by":"BGBl. II Nr. 244/2012"} -->
@@ -296,7 +315,7 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
 (3) Strebt ein Kandidat für die Fahrprüfung neben der Klasse B auch eine oder mehrere der Klassen C(C1), CE(C1E), D(D1) oder DE(D1E) an, so darf die praktische Fahrprüfung für die Klasse B nicht am selben Tag stattfinden wie jene für die Klasse(n) C(C1), CE(C1E), D(D1) oder DE(D1E).
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40110610","since":"2009-10-01","amended_by":"BGBl. II Nr. 307/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40147288","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
 
 **Prüfungsgebühr**
 § 15. (1) Die Prüfungsgebühr beträgt
@@ -317,12 +336,11 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
 (5) Die Prüfungsgebühr ist gemeinsam mit den sonstigen anhand des Lenkberechtigungserteilungsverfahrens anfallenden Gebühren am Kostenblatt auszuweisen. Die Herstellung des Führerscheines darf erst veranlasst werden, wenn alle bislang angefallenen Gebühren, einschließlich jener fälliger Gebührenteile, die für jene Klassen oder Unterklassen angefallen sind, die vorerst nicht erteilt werden, entrichtet wurden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40075607","since":"2006-02-16","amended_by":"BGBl. II Nr. 65/2006"} -->
+<!-- {"label":"§ 17","id":"NOR40140904","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
 
-**Prüfungsfahrzeuge - Übergangsbestimmungen**
-§ 17. (1) (Anm.: aufgehoben durch BGBl. II Nr. 65/2006)
-(2) (Anm.: aufgehoben durch BGBl. II Nr. 65/2006)
-(3) Prüfungsfahrzeuge für die Klassen C, D, B+E, C+E, D+E sowie die Unterklassen C1 und C1+E, die nicht den Anforderungen des § 7 Abs. 2 Z 2.1. bis 4.1. in der Fassung BGBl. II Nr. 115/2004 entsprechen, dürfen bis zum 1. Oktober 2013 verwendet werden, sofern sie der bisherigen Rechtslage entsprechen.
+**Prüfungsfahrzeuge – Übergangsbestimmungen**
+§ 17. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. II Nr. 65/2006)
+(3) Prüfungsfahrzeuge für die Klassen BE, C(C1), D, CE(C1E) und DE, die nicht den Anforderungen des § 7 Abs. 2 Z 2.1. bis 4.1. in der Fassung BGBl. II Nr. 115/2004 entsprechen, dürfen bis zum 1. Oktober 2013 verwendet werden, sofern sie der bisherigen Rechtslage entsprechen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40140905","since":"2012-07-05","amended_by":"BGBl. II Nr. 244/2012"} -->
