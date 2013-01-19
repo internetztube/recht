@@ -228,10 +228,10 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 
 **Vorgangsweise bei der Eintragung**
 § 3. (1) Das Datum der Ersterteilung einer Lenkberechtigung ist für jede Klasse oder Unterklasse bei der Ausstellung von Duplikatführerscheinen oder einem Umtausch gemäß § 40 Abs. 2 oder 4 FSG auf Seite 2 in Spalte 10 erneut einzutragen. Im Fall der Wiedererteilung der Lenkberechtigung ist das Datum der Wiedererteilung einzutragen. Bei der Erteilung einer Lenkberechtigung gemäß § 23 Abs. 3 FSG ist außerdem der Code 70 sowie in Klammern das internationale Unterscheidungszeichen des Staates einzutragen, der die ausländische Lenkberechtigung erteilt hat.
-(2) Bei Erteilung der Lenkberechtigung der Klasse A an Personen, die das 21. Lebensjahr noch nicht vollendet haben, ist auf Seite 2 des Führerscheines bei der für die Vorstufe A vorgesehenen Reihe in der Spalte „10“ das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse A das Datum der Erteilung der Lenkberechtigung der Klasse A gemäß § 18 Abs. 1 letzter Halbsatz FSG.
-(3) Bei Erteilung einer Lenkberechtigung der Klasse C an Personen, die die Voraussetzungen nach § 20 Abs. 2 Z 1 oder 2 FSG nicht erfüllen, ist auf Seite 2 des Führerscheines bei der Unterklasse C1 in der Spalte „10“ das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse C das Datum des 21. Geburtstages des Führerscheinbesitzers. Auf Seite 2 des Führerscheines ist unter der Spalte „11“ bei der Unterklasse C1 das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet zehn Jahre ab Erteilung der Lenkberechtigung für die Unterklasse C1 und bei der Klasse C das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet fünf Jahre ab der Vollendung des 21. Lebensjahres des Führerscheinbesitzers, einzutragen (§ 20 Abs. 3 erster Satz FSG). Anlässlich der ersten Wiederholungsuntersuchung für die Klasse C sind die Gültigkeitsdauer für die Klasse C und die Unterklasse C1 gleichzuschalten.“
+(2) Bei der Erteilung der Klasse AM ist gegebenenfalls der Berechtigungsumfang am Führerschein mit den Zahlencodes 117 oder 118 einzuschränken. Bei der Erteilung der Klasse A1, A2 oder A sind jeweils auch die Klasse AM sowie die Motorradklassen mit dem geringeren Berechtigungsumfang einzutragen. Ebenso ist die Klasse AM bei der Erteilung der Klassen B und/oder F einzutragen. Die in § 17a Abs. 1 FSG vorgesehene Frist ist auf Seite 1 des Führerscheines unter Punkt 4b einzutragen. Anlässlich jeder Neuausstellung eines Führerscheines ist gleichzeitig die in § 17a Abs. 1 FSG vorgesehene Frist neuerlich zu berechnen und einzutragen.
+(3) Bei der Absolvierung der praktischen Fahrprüfung für die Klasse C(CE) oder D(DE) vor Erreichen des für diese Klassen vorgesehenen Mindestalters (§ 20 Abs. 1 letzter Satz FSG) ist auf Seite 2 des Führerscheines bei der Klasse C1(C1E) oder D1(D1E) in der Spalte 10 das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse C(CE) das Datum des 21. bzw. 24. Geburtstages des Führerscheinbesitzers. In Spalte 11 auf Seite 2 des Führerscheines ist bei der Klasse C1(C1E) oder D1(D1E) das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet ab Erteilung der Lenkberechtigung für die Klasse C1(C1E) oder D1(D1E) und bei der Klasse C(CE) oder D(DE) das gleiche Datum einzutragen. Anlässlich der ersten Wiederholungsuntersuchung für die Klasse C(CE), D(DE) sind die Gültigkeitsdauer für die Klasse C(CE), D(DE) einerseits und C1(C1E), D1(D1E) andererseits gleichzuschalten.
 (4) (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
-(5) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag ein neuer Führerschein, der den Zahlencode 111 beinhaltet, auszustellen, wenn die Voraussetzungen des § 2 Abs. 1 Z 2 lit. c FSG und des § 7 erfüllt sind.
+(5) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag ein neuer Führerschein, der den Zahlencode 111 beinhaltet, auszustellen, wenn die Voraussetzungen des § 2 Abs. 1 Z 5 lit. c FSG und des § 7 erfüllt sind.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40146654","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
@@ -251,7 +251,7 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 <!-- {"label":"§ 6","id":"NOR40146657","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
 
 **Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen**
-§ 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für die Klassen A, B, C, F und G sowie die Unterklasse C1 durch theoretische Unterweisung und praktische Übungen in der Dauer von mindestens sechs Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln. Sie hat folgende Sachgebiete zu umfassen:
+§ 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für alle Klassen mit Ausnahme der Klassen AM und D(DE) durch theoretische Unterweisung und praktische Übungen in der Dauer von mindestens sechs Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln. Sie hat folgende Sachgebiete zu umfassen:
   - 1. Bergung aus akuter Gefahr,
   - 2. Lagerung,
   - 3. Maßnahmen bei Atemstillstand,
@@ -265,8 +265,8 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
   - 4. einer Ärztekammer,
   - 5. des Rettungs- oder Krankenbeförderungsdienstes einer Gebietskörperschaft,
   - 6. der Johanniter-Unfall-Hilfe in Österreich,
-  - 7. des Grünen Kreuzes - österreichweiter eigenständiger Rettungs-, Krankentransport und Sanitätshilfsdienst,
-  - 8. sonstiger Einrichtungen, denen gemäß § 45 des Bundesgesetzes über die Ausbildung, Tätigkeiten und Beruf der Sanitäter - SanG, BGBl. I Nr. 30/2002, das Modul zur Ausbildung zum Rettungssanitäter bewilligt wurde.
+  - 7. des Grünen Kreuzes – österreichweiter eigenständiger Rettungs-, Krankentransport und Sanitätshilfsdienst,
+  - 8. sonstiger Einrichtungen, denen gemäß § 45 des Bundesgesetzes über die Ausbildung, Tätigkeiten und Beruf der Sanitäter – SanG, BGBl. I Nr. 30/2002, das Modul zur Ausbildung zum Rettungssanitäter bewilligt wurde.
 (3) Die Bescheinigung gemäß Abs. 2 hat zu enthalten:
   - 1. Vor- und Zuname sowie Geburtsdatum des Unterwiesenen,
   - 2. Name, Anschrift und Unterschrift der Person, die die Unterweisung durchgeführt hat,
@@ -334,8 +334,10 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40146665","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
 
+**4. Abschnitt**
+**Lenkberechtigung für die Klasse AM**
 **Voraussetzungen für den Erwerb der Lenkberechtigung für die Klasse AM**
-§ 11. (1) Ein Mopedausweis darf nur ausgestellt werden, wenn der Bewerber ausreichende Kenntnisse in folgenden Sachgebieten nachweist:
+§ 11. (1) Eine Lenkberechtigung für die Klasse AM darf nur erteilt werden, wenn der Bewerber ausreichende Kenntnisse in folgenden Sachgebieten nachweist:
   - 1. Vorschriften,
   - 1.1. Bedeutung der einzelnen Verkehrszeichen für den Lenker eines Motorfahrrades,
   - 1.2. Vorrangregeln,
@@ -345,11 +347,12 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 (2) Die Kenntnisse sind im Rahmen einer Prüfung nachzuweisen. Die Prüfung hat an Hand der vom Bundesministerium für Wissenschaft und Verkehr genehmigten Prüfungsunterlagen zu erfolgen. Sie ist schriftlich oder EDV-unterstützt vorzunehmen; eine ergänzende mündliche Prüfung ist zulässig. Die Prüfung (Bewertung der schriftlichen Arbeiten, mündliche Prüfung) darf nur von einer qualifizierten Person (Abs. 4) abgenommen werden. Die Kenntnisse gelten als ausreichend, wenn 80 vH der Fragen richtig beantwortet werden; werden jedoch nur mehr als 60 vH der Fragen richtig beantwortet, so hat eine ergänzende mündliche Prüfung stattzufinden. Werden nur 60 vH der Fragen oder weniger richtig beantwortet, gelten die Kenntnisse nicht als ausreichend. Eine Wiederholung der Prüfung darf frühestens in zwei Wochen erfolgen.
 (3) Die Prüfung ist in Räumlichkeiten abzunehmen, die einen ordnungsgemäßen und störungsfreien Prüfungsablauf gewährleisten.
 (4) Die Prüfung dürfen nur abnehmen:
-  - 1. Sachverständige gemäß § 34 FSG,
-  - 2. Besitzer einer Fahrschullehrerberechtigung für die Klasse A,
+  - 1. Sachverständige gemäß § 34a FSG,
+  - 2. Besitzer einer Fahrschullehrerberechtigung,
   - 3. Lehrer, die das einwöchige Seminar für die unverbindliche Übung bzw. für den Schulversuch „Vorbereitung auf die motorisierte Teilnahme am Straßenverkehr in der 9. Schulstufe“ erfolgreich absolviert haben und den entsprechenden Unterricht erteilen,
   - 4. Personen mit mindestens dreijähriger Erfahrung in der Verkehrssicherheitsarbeit oder Jugendarbeit, die in den Bereichen Rechtskunde, Sicherheits- und Gefahrenlehre und psychologische Situationen des Jugendlichen besonders unterwiesen worden sind, wenn sie bei einer in § 12 genannten Institution tätig sind oder
   - 5. Organe der Straßenaufsicht, insbesondere der Bundessicherheitswache und der Bundesgendarmerie, mit besonderen Erfahrungen bei der Vollziehung verkehrsrechtlicher Vorschriften sowie in der Verkehrssicherheitsarbeit oder Jugendarbeit.
+(5) Die ausbildende Stelle hat die Aufzeichnungen über die Ausbildung und Prüfung von Bewerbern um eine Lenkberechtigung für die Klasse AM drei Jahre lang aufzubewahren und auf Verlangen der Behörde zur Einsichtnahme vorzulegen.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40146666","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
