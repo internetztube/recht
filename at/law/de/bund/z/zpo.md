@@ -3671,18 +3671,18 @@ Im Fall des Ausbleibens einer Partei ist über die Berufung dennoch zu verhandel
 (4) Das Gleiche gilt, wenn das Berufungsgericht das Urtheil, durch welches eine Wiederaufnahmsklage als unzulässig erkannt wurde, abändert und die Verhandlung in erster Instanz auf die Frage der Zulässigkeit der Wiederaufnahme des Verfahrens beschränkt war.
 
 ## § 500
-<!-- {"label":"§ 500","id":"NOR40106069","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 500","id":"NOR40146967","since":"2013-01-19","amended_by":"BGBl. I Nr. 26/2013"} -->
 
 § 500. (1) Das Urteil oder der Beschluß des Berufungsgerichts, wodurch die Berufung erledigt wird, ist den Parteien stets in schriftlicher Ausfertigung zuzustellen.
 (2) Das Berufungsgericht hat in seinem Urteil auszusprechen,
 - 1. wenn der Entscheidungsgegenstand nicht ausschließlich in einem Geldbetrag besteht, ob der Wert des Entscheidungsgegenstandes insgesamt
   - a) 5 000 Euro übersteigt oder nicht;
   - b) bei Übersteigen von 5 000 Euro auch 30 000 Euro übersteigt oder nicht;
-- 2. daß die Revision nach § 502 Abs. 2 jedenfalls unzulässig ist, falls dies - auch unter Bedachtnahme auf § 502 Abs. 4 und 5 -
+- 2. daß die Revision nach § 502 Abs. 2 jedenfalls unzulässig ist, falls dies auch unter Bedachtnahme auf § 502 Abs. 4 und 5
 zutrifft;
 - 3. falls Z 2 nicht zutrifft, ob die ordentliche Revision nach § 502 Abs. 1 zulässig ist oder nicht.
-(3) Bei den Aussprüchen nach Abs. 2 Z 1 sind die §§ 54 Abs. 2, 55 Abs. 1 bis 3, 56 Abs. 3, 57, 58 und 60 Abs. 2 JN sinngemäß anzuwenden. Der Ausspruch nach Abs. 2 Z 2 bindet weder die Parteien noch die Gerichte. Der Ausspruch nach Abs. 2 Z 3 ist kurz zu begründen.
-(4) Gegen die Aussprüche nach Abs. 2 Z 1 und 2 findet kein Rechtsmittel statt. Die Unrichtigkeit eines Ausspruchs nach Abs. 2 Z 3 kann - außer in einem Antrag nach § 508 - nur in einer außerordentlichen Revision (§ 505 Abs. 4) beziehungsweise in der Beantwortung einer ordentlichen Revision (§§ 507, 507a) geltend gemacht werden.
+(3) Bei den Aussprüchen nach Abs. 2 Z 1 sind die §§ 54 Abs. 2, 55 Abs. 1 bis 3, 56 Abs. 3, 57, 58 JN sinngemäß anzuwenden. Der Ausspruch nach Abs. 2 Z 2 bindet weder die Parteien noch die Gerichte. Der Ausspruch nach Abs. 2 Z 3 ist kurz zu begründen.
+(4) Gegen die Aussprüche nach Abs. 2 Z 1 und 2 findet kein Rechtsmittel statt. Die Unrichtigkeit eines Ausspruchs nach Abs. 2 Z 3 kann außer in einem Antrag nach § 508 nur in einer außerordentlichen Revision (§ 505 Abs. 4) beziehungsweise in der Beantwortung einer ordentlichen Revision (§§ 507, 507a) geltend gemacht werden.
 
 ## § 500a
 <!-- {"label":"§ 500a","id":"NOR12020643","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
