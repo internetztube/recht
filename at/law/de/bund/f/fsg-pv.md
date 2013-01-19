@@ -129,7 +129,7 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 <!-- {"label":"§ 6","id":"NOR40140907","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
 
 **Praktische Fahrprüfung**
-§ 6. (1) Die praktische Fahrprüfung ist anhand des für die jeweilige Klasse vorgesehenen Prüfungsprotokolls gemäß der Anlage abzunehmen und hat folgende Teile zu umfassen:
+§ 6. (1) Die praktische Fahrprüfung ist anhand des für die jeweilige Klasse vorgesehenen Prüfungsprotokolls gemäß der Anlage 1 abzunehmen und hat folgende Teile zu umfassen:
 - 1. Überprüfung am Fahrzeug,
 - 2. Übungen im verkehrsfreien Raum,
 - 3. Fahren im Verkehr,
@@ -138,7 +138,7 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
 (1a) Die Fahrschule hat bei der Behörde die Beistellung eines Fahrprüfers anzufordern, wenn sie eine entsprechende Auslastung des Prüfers (die einem Zeitaufwand für sechs Fahrprüfungen für die Klasse B oder vier Fahrprüfungen für die Klasse C entspricht) für den Zeitraum, in dem der Fahrprüfer zur Verfügung stehen soll, garantieren kann.
 (2) Im Rahmen der Überprüfung am Fahrzeug (Abs. 1 Z 1) sind je angestrebter Klasse mindestens drei der im Prüfungsprotokoll gemäß der Anlage jeweils in Abschnitt A. genannten Themenbereiche stichprobenartig zu überprüfen. Bei den Klassen BE, CE(C1E) und DE(D1E) hat in den drei überprüften Themenbereichen jedenfalls der Themenbereich “Anhänger an-, abschließen” enthalten zu sein; beim Ankuppeln des Anhängers dürfen das Zugfahrzeug und der Anhänger nicht in einer Linie stehen.
 (3) Im Rahmen der Übungen im verkehrsfreien Raum (Abs. 1 Z 2) für die Klassen A(A1, A2), C(C1), D(D1), BE, CE(C1E), DE(D1E) und F sind die in Abschnitt B. des Prüfungsprotokolls zur jeweiligen Klasse gemäß der Anlage enthaltenen Übungen durchzuführen. Bei der praktischen Fahrprüfung für die Klasse B sind von den in Abschnitt B. des Prüfungsprotokolls enthaltenen Übungen mindestens drei zu überprüfen, wobei das Umkehren und die Parklücke jedenfalls durchzuführen sind. Bei den Übungen für die Klasse A(A1, A2), bei denen im Teil B. des Prüfungsprotokolles eine Mindestgeschwindigkeit angegeben ist, ist die jeweils gefahrene Geschwindigkeit mit einer Geschwindigkeitsmessanlage zu überprüfen. Die Fahrübungen für alle Klassen können auch auf einem geeigneten Übungsplatz durchgeführt werden.
-(4) Im Rahmen der Prüfungsfahrt im Verkehr (Abs. 1 Z 3) sind die Fähigkeiten des Kandidaten anhand der in Abschnitt C. des Prüfungsprotokolls zur jeweiligen Klasse genannten Themenbereiche zu beurteilen. Die Prüfungsfahrt ist unter den am Prüfungsort und in seiner näheren Umgebung zur Verfügung stehenden Straßenverkehrsverhältnissen, wenn möglich auch auf Freilandstraßen, Autobahnen oder in Straßentunneln, vorzunehmen. An der Prüfungsfahrt muss zumindest ein Fahrprüfer und eine Lehrperson der Fahrschule, an der der Kandidat ausgebildet worden ist, teilnehmen. Bei Kandidaten, die gemäß § 122, § 122a KFG 1967 oder § 19 FSG ausgebildet wurden, haben entweder eine Lehrperson der Fahrschule und/oder der Ausbildner und/oder ein Begleiter teilzunehmen. Wird die Prüfungsfahrt für die Klassen A oder F mit einer Zugmaschine, einem Kraftrad oder einem Kraftfahrzeug ohne geeigneten Sitz für zu befördernde Personen durchgeführt, so darf der Kandidat auch von einem anderen Fahrzeug aus oder sonst in geeigneter Weise überwacht werden. Der während der Prüfungsfahrt neben dem Kandidaten Sitzende muss die Lenkberechtigung für die Klasse, für die der Kandidat die Lenkberechtigung beantragt hat, besitzen, wobei eine Lenkberechtigung für die Klasse C zur Teilnahme an Fahrprüfungen für die Klasse D berechtigt.
+(4) Im Rahmen der Prüfungsfahrt im Verkehr (Abs. 1 Z 3) sind die Fähigkeiten des Kandidaten anhand der in Abschnitt C. des Prüfungsprotokolls zur jeweiligen Klasse genannten Themenbereiche zu beurteilen. Die Prüfungsfahrt ist unter den am Prüfungsort und in seiner näheren Umgebung zur Verfügung stehenden Straßenverkehrsverhältnissen, wenn möglich auch auf Freilandstraßen, Autobahnen oder in Straßentunneln, vorzunehmen. An der Prüfungsfahrt muss zumindest ein Fahrprüfer und eine Lehrperson der Fahrschule, an der der Kandidat ausgebildet worden ist, teilnehmen. Bei Kandidaten, die gemäß § 122, § 122a KFG 1967 oder § 19 FSG ausgebildet wurden, haben entweder eine Lehrperson der Fahrschule und/oder der Ausbildner und/oder ein Begleiter teilzunehmen. Wird die Prüfungsfahrt für die Klassen A oder F mit einer Zugmaschine, einem Kraftrad oder einem Kraftfahrzeug ohne geeigneten Sitz für zu befördernde Personen durchgeführt, so darf der Kandidat auch von einem anderen Fahrzeug aus oder sonst in geeigneter Weise überwacht werden. Der während der Prüfungsfahrt neben dem Kandidaten Sitzende muss die Lenkberechtigung für die Klasse, für die der Kandidat die Lenkberechtigung beantragt hat, besitzen, wobei eine Lenkberechtigung für die Klasse C zur Teilnahme an Fahrprüfungen für die Klasse D und die Klasse B zur Teilnahme an Fahrprüfungen für die Klasse F berechtigt. Findet im Rahmen der Fahrprüfung ein Hospitieren durch einen in Ausbildung stehenden Fahrprüfer (§ 8 Abs. 3 Z 4 und Abs. 5) oder ein Audit im Sinne des § 12 statt, so haben alle an der Fahrprüfung Mitwirkenden die Teilnahme des Hospitanten/Auditors zu ermöglichen.
 (5) Der Fahrprüfer hat dem Kandidaten während der Prüfungsfahrt die zu fahrende Strecke jeweils rechtzeitig anzugeben. Er hat sein Augenmerk besonders darauf zu richten, ob der Kandidat die Betätigungsvorrichtungen richtig handhabt und eine entsprechende Bereitschaft zur Verkehrsanpassung und ausreichendes Verständnis für Partner im Verkehr zeigt sowie Verständnis für die verschiedenen Verkehrslagen besitzt. Hierbei ist insbesondere festzustellen, ob der Kandidat die im § 4 angeführten Vorschriften beim Lenken des Kraftfahrzeuges einzuhalten vermag. Die Weisungen des Fahrprüfers sind so deutlich zu erteilen, dass Missverständnisse oder Verwechslungen nicht zu erwarten sind. Er darf nur Weisungen erteilen, durch deren Befolgung bei richtigem Verhalten des Kandidaten und anderer Straßenbenützer voraussichtlich eine Gefährdung der Verkehrssicherheit nicht eintreten kann. Die Befolgung eines Auftrages zu einem verbotenen Verhalten darf nicht zu Ungunsten des Kandidaten gewertet werden.
 (6) Im Zuge der praktischen Prüfung hat der Prüfer bei Zweifeln an einer ausreichenden Verkehrssinnbildung des Kandidaten auch konkret während der Prüfungsfahrt unmittelbar vorher erlebte Situationen aus dem Bereich Gefahrenlehre mit dem Kandidaten zu besprechen (Abs. 1 Z 4) und die richtigen Verhaltensketten zu hinterfragen. Ist der Kandidat nicht in der Lage, im Gespräch die Zweifel des Prüfers zu beseitigen, so ist der Fahrfehler anzurechnen. Dies gilt auch für Personen, die die Fahrprüfung gemäß § 23 Abs. 3 Z 4 FSG ablegen und die deutsche Sprache nicht oder unzureichend beherrschen und auf die Beiziehung eines Dolmetschers verzichtet haben. Für dieses Gespräch ist an geeigneter Stelle zu halten. Die Unterbrechung der Prüfungsfahrt darf höchstens fünf Minuten betragen und ist nicht auf die vorgeschriebene Fahrtdauer der Prüfungsfahrt anzurechnen. Wurden im Zuge der Prüfungsfahrt keine Fahrfehler begangen, die eine Besprechung erforderlich machen, so kann von der Besprechung der erlebten Situationen abgesehen werden.
 (7) Bei der praktischen Fahrprüfung ist festzustellen, ob der Kandidat imstande ist,
@@ -163,21 +163,14 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
 <!-- {"label":"§ 7","id":"NOR40140908","since":"2013-01-19","amended_by":"BGBl. II Nr. 244/2012"} -->
 
 **Prüfungsfahrzeuge**
-§ 7. (1) Legt der Bewerber um eine Lenkberechtigung die praktische Fahrprüfung auf einem Kraftfahrzeug mit automatischer Kraftübertragung ab, so ist die Lenkberechtigung auf das Lenken solcher Fahrzeuge einzuschränken. Dies gilt nicht für Bewerber um eine Lenkberechtigung für die Klassen C und D, sofern die praktische Fahrprüfung für die Klasse B von diesen Personen auf einem Kraftfahrzeug mit einem mechanisch schaltbaren Getriebe abgelegt wurde. Unter einem Kraftfahrzeug mit automatischer Kraftübertragung ist ein Kraftfahrzeug zu verstehen, das kein Kupplungspedal (bzw. keinen Schalthebel bei Fahrzeugen der Klasse A oder A1) besitzt.
+§ 7. (1) Legt der Bewerber um eine Lenkberechtigung die praktische Fahrprüfung auf einem Kraftfahrzeug mit automatischer Kraftübertragung ab, so ist die Lenkberechtigung auf das Lenken solcher Fahrzeuge einzuschränken. Dies gilt nicht für Bewerber um eine Lenkberechtigung für die Klassen C und D, sofern die praktische Fahrprüfung für die Klasse B von diesen Personen auf einem Kraftfahrzeug mit einem mechanisch schaltbaren Getriebe abgelegt wurde. Unter einem Kraftfahrzeug mit automatischer Kraftübertragung ist ein Kraftfahrzeug zu verstehen, das kein Kupplungspedal (bzw. keinen Schalthebel bei Fahrzeugen der Klasse A(A1, A2)) besitzt. Für den Wegfall dieser Einschränkung ist die Ablegung einer praktischen Fahrprüfung auf einem Kraftfahrzeug mit mechanisch schaltbarem Getriebe erforderlich. Im Fall der Ausdehnung der Klasse A1 oder A2 auf eine höherwertige Klasse gemäß § 18a Abs. 1 oder 2 FSG entfällt die Einschränkung auf Kraftfahrzeuge mit automatischer Kraftübertragung auch dann, wenn die in § 18a Abs. 1 und 2 FSG genannte praktische Ausbildung auf einem Motorrad mit mechanisch schaltbarem Getriebe absolviert wurde. Die Absolvierung dieser Ausbildung auf einem Motorrad mit mechanisch schaltbarem Getriebe ist von der Fahrschule zu bestätigen.
 (2) Fahrzeuge, auf denen die Fahrprüfung abgelegt wird, müssen den nachstehenden Mindesterfordernissen genügen:
 - 1. Klasse A:
-- 1.1. Vorstufe A: Krafträder ohne Beiwagen mit
-  - a) einem Hubraum von mehr als 120 ccm,
-  - b) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
-  - c) einer Bauartgeschwindigkeit von mindestens 100 km/h und
-  - d) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
-- 1.2. direkter Zugang: Krafträder ohne Beiwagen mit
-  - a) einer Motorleistung von mindestens 35 kW,
-  - b) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
-  - c) einem Hubraum von mindestens 485 ccm;
-- 1.3. bei Motorrädern mit Beiwagen muss der Beiwagen mit Vorrichtungen ausgerüstet sein, mit denen der im Beiwagen Sitzende die auf das Hinterrad wirkende Bremse betätigen kann;
+- 1.1. Klasse A1: Einspurige Krafträder der Klasse A1 ohne Beiwagen, mit einem Hubraum von mindestens 120 ccm und einer Bauartgeschwindigkeit von mindestens 90 km/h;
+- 1.2. Klasse A2: Einspurige Krafträder ohne Beiwagen, mit einem Hubraum von mindestens 395 ccm und einer Motorleistung von mindestens 25 kW;
+- 1.3. Klasse A: Einspurige Krafträder ohne Beiwagen, mit einem Hubraum von mindestens 595 ccm und einer Motorleistung von mindestens 40 kW;
 - 2. Klasse B: vierrädrige Fahrzeuge der Klasse B, mit einer Bauartgeschwindigkeit von mindestens 100 km/h und mindestens einer Zugangstüre in der Sitzreihe, in der der Fahrprüfer Platz nimmt;
-- 2.1. Klasse B+E: Fahrzeugkombinationen, bestehend aus
+- 2.1. Klasse BE: Fahrzeugkombinationen, bestehend aus
   - a) einem Prüfungsfahrzeug der Klasse B gemäß Z 2 und
   - b) einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1 000 kg, wobei die Gesamtmasse jedoch mindestens 800 kg betragen muss. Der Anhänger hat aus einem geschlossenen Körper zu bestehen, mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist und darf überdies nicht vom Berechtigungsumfang des jeweiligen Prüfungsfahrzeuges der Klasse B umfasst sein;
 - 3. Klasse C: Fahrzeuge der Klasse C mit
@@ -191,7 +184,7 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
   - h) mindestens zwei Plätzen für zu befördernde Personen,
   - i) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist und
   - j) einer Bauartgeschwindigkeit von mindestens 80 km/h;
-- 3.1. Klasse C+E: entweder Sattelkraftfahrzeuge oder Kombinationen aus einem Prüfungsfahrzeug der Klasse C gemäß Z 3 und einem Anhänger mit einer Länge von mindestens 7,5 m, die
+- 3.1. Klasse CE: entweder Sattelkraftfahrzeuge oder Kombinationen aus einem Prüfungsfahrzeug der Klasse C gemäß Z 3 und einem Anhänger mit einer Länge von mindestens 7,5 m, die
   - a) eine höchste zulässige Gesamtmasse von mindestens 20 000 kg und eine Gesamtmasse von mindestens 15 000 kg haben,
   - b) eine Gesamtlänge von mindestens 14 m aufweisen,
   - c) eine Breite von mindestens 2,4 m aufweisen,
@@ -200,14 +193,14 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
   - f) einem Antiblockiersystem,
   - g) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff ausgestattet sind und
   - h) einen Frachtraum aufweisen, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
-- 3.2. Unterklasse C1: Fahrzeuge der Unterklasse C1 mit
+- 3.2. Klasse C1: Fahrzeuge der Klasse C1 mit
   - a) einer höchsten zulässigen Gesamtmasse von mindestens 4 000 kg,
   - b) einer Länge von mindestens 5 m,
   - c) einer Bauartgeschwindigkeit von mindestens 80 km/h,
   - d) einem Antiblockiersystem,
   - e) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff und
   - f) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
-- 3.3. Unterklasse C1+E: Kombinationen aus einem Prüfungsfahrzeug der Unterklasse C1 gemäß Z 3.2. und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von 800 kg und
+- 3.3. Klasse C1E: Kombinationen aus einem Prüfungsfahrzeug der Klasse C1 gemäß Z 3.2. und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von mindestens 800 kg und
   - a) einer Gesamtlänge von mindestens 8 m,
   - b) einer Bauartgeschwindigkeit von mindestens 80 km/h und
   - c) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
@@ -217,10 +210,19 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
   - c) einem Antiblockiersystem,
   - d) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff und
   - e) einer Bauartgeschwindigkeit von mindestens 80 km/h;
-- 4.1. Klasse D+E: Kombinationen aus einem Prüfungsfahrzeug der Klasse D gemäß Z 4 und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von 800 kg und
+- 4.1. Klasse DE: Kombinationen aus einem Prüfungsfahrzeug der Klasse D gemäß Z 4 und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von mindestens 800 kg und
   - a) einer Breite von mindestens 2,4 m,
   - b) einer Bauartgeschwindigkeit von mindestens 80 km/h und
-  - c) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens 2 m breit und 2 m hoch ist.
+  - c) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens 2 m breit und 2 m hoch ist;
+- 4.2. Klasse D1: Fahrzeuge der Klasse D1 mit
+  - a) einer höchsten zulässigen Gesamtmasse von mindestens 4000 kg,
+  - b) einer Länge von mindestens 5 m,
+  - c) einer Bauartgeschwindigkeit von mindestens 80 km/h,
+  - d) einem Antiblockiersystem und
+  - e) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L370 vom 31.12.1985, S.8, zuletzt geändert durch die Verordnung (EU) Nr. 1266/2009, ABl. Nr. L339 vom 22.12.2009 S.3;
+- 4.3. Klasse D1E: Kombinationen aus einem Prüfungsfahrzeug der Klasse D1 gemäß Z 4.2. und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von mindestens 800 kg und
+  - a) einer Bauartgeschwindigkeit von mindestens 80 km/h und
+  - b) einem Frachtraum des Anhängers, der aus einem geschlossenen Körper mit einer Breite und Höhe von mindestens 2 m besteht.
 (3) Praktische Fahrprüfungen für die Klasse F sind sowohl auf Zugmaschinen allein als auch mit einem zum Verkehr zugelassenem Anhänger abzunehmen, dessen Gesamtmasse mindestens 1000 kg beträgt und der eine Bremsanlage gemäß § 6 Abs. 10 erster Satz KFG 1967 aufweist. Die Zugmaschinen müssen nicht mit Rückfahrscheinwerfern ausgerüstet sein. Falls der Fahrprüfer nicht am Prüfungsfahrzeug mitfährt, ist eine Funkverbindung zwischen Kandidat und Fahrprüfer zu verwenden.
 (4) Bei Fahrprüfungen für die Klasse A gemäß Abs. 2 Z 1 muss eine Funkverbindung verwendet werden, mit der der Fahrprüfer während der Prüfungsfahrt dem Kandidaten die jeweils zu fahrende Strecke mitteilt.
 
