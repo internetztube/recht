@@ -13,10 +13,10 @@ language_status: "official"
 # Führerscheingesetz-Gesundheitsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40037059","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40131370","since":"2013-01-19","amended_by":"BGBl. II Nr. 280/2011"} -->
 
 **Begriffsbestimmungen**
-§ 1. (1) Im Sinne dieser Verordnung bedeutet:
+§ 1. Im Sinne dieser Verordnung bedeutet:
 - 1. ärztliches Gutachten: ein von einem Amtsarzt oder von einem gemäß § 34 FSG bestellten sachverständigen Arzt für Allgemeinmedizin gemäß der Anlage erstelltes Gutachten, das in begründeten Fällen auch fachärztliche Stellungnahmen, gegebenenfalls eine Beobachtungsfahrt gemäß § 9 FSG oder erforderlichenfalls auch eine verkehrspsychologische Stellungnahme zu umfassen hat.
 - 2. fachärztliche Stellungnahme: diese hat ein Krankheitsbild zu beschreiben und dessen Auswirkungen auf das Lenken von Kraftfahrzeugen zu beurteilen und ist von einem Facharzt des entsprechenden Sonderfaches abzugeben. In dieser ist gegebenenfalls auch die kraftfahrspezifische Leistungsfähigkeit mitzubeurteilen.
 - 3. verkehrspsychologische Untersuchung eines Bewerbers um eine Lenkberechtigung oder eines Führerscheinbesitzers: diese besteht aus
@@ -24,7 +24,7 @@ language_status: "official"
   - b) der Untersuchung seiner Bereitschaft zur Verkehrsanpassung.
 - 4. amtsärztliche Nachuntersuchung: Grundlage für ein von einem Amtsarzt erstelltes ärztliches Gutachten über die Eignung zum Lenken von Kraftfahrzeugen eines Besitzers einer Lenkberechtigung; sie umfaßt sowohl das Aktenstudium als auch die Beurteilung allfälliger fachärztlicher oder verkehrspsychologischer Stellungnahmen sowie gegebenenfalls eine Beobachtungsfahrt und hat sich auf die gesundheitlichen Mängel zu beschränken, auf Grund derer die Nachuntersuchung vorgeschrieben wurde, es sei denn, anläßlich der Nachuntersuchung treten andere Auffälligkeiten auf.
 - 5. ärztliche Kontrolluntersuchung: Grundlage für eine fachärztliche Stellungnahme, auf Grund bestimmter Leiden, die im Hinblick auf eine Befristung der Lenkberechtigung regelmäßig durchzuführen ist und für die amtsärztliche Nachuntersuchung erforderlich ist.
-- 6. Wiederholungsuntersuchung: Grundlage für das von Besitzern von Lenkberechtigungen der Klassen C oder D gemäß § 20 Abs. 4 oder § 21 Abs. 2 FSG vorzulegende ärztliche Gutachten.
+- 6. Wiederholungsuntersuchung: Grundlage für das von Besitzern von Lenkberechtigungen der Klassen C(C1), CE(C1E), D(DE) und D1(D1E) gemäß § 17a Abs. 2 vorzulegende ärztliche Gutachten.
 - 7. Beobachtungsfahrt: eine Fahrt von mindestens 30 Minuten für die Gruppe 1 und mindestens 45 Minuten für die Gruppe 2 im Beisein eines Amtsarztes und/oder gegebenenfalls eines technischen Sachverständigen. Es ist dabei die Beherrschung des Fahrzeuges, das verkehrsangepaßte und mit Rücksicht auf andere Verkehrsteilnehmer umsichtige Fahren sowie die Kompensation von gesundheitlichen Mängeln zu beobachten. Die Beobachtungsfahrt hat insbesondere zu umfassen:
   - a) Überqueren von mindestens vier ungeregelten Kreuzungen,
   - b) Überholen und Vorbeifahren,
@@ -34,8 +34,8 @@ language_status: "official"
   - f) Rückwärtsfahren,
   - g) Ausparken, Einparken, Umdrehen,
   - h) Slalomfahrt bei Kraftfahrzeugen der Klasse A.
-- 8. Gruppe 1: Kraftfahrzeuge der Klassen A, B, B+E und F,
-- 9. Gruppe 2: Kraftfahrzeuge der Unterklassen C1 und C1+E sowie der Klassen C, D, C+E, D+E und G.
+- 8. Gruppe 1: Kraftfahrzeuge der Klassen AM, A(A1, A2), B, BE und F,
+- 9. Gruppe 2: Kraftfahrzeuge der Klassen C(C1), CE(C1E), D(D1) und DE(D1E).
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40131371","since":"2011-10-01","amended_by":"BGBl. II Nr. 280/2011"} -->
@@ -79,11 +79,11 @@ Der Eintritt dieses Ausgleichs und die Dauer des Vorliegens dieser Eignung ist d
 (5) Personen mit einer fortschreitenden Erkrankung kann eine Lenkberechtigung befristet erteilt oder belassen werden unter der Auflage ärztlicher Kontrolluntersuchungen und amtsärztlicher Nachuntersuchungen. Die Auflage kann aufgehoben werden, sobald sich die Erkrankung oder Behinderung stabilisiert hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12158006","since":"1997-11-01"} -->
+<!-- {"label":"§ 4","id":"NOR40131373","since":"2013-01-19","amended_by":"BGBl. II Nr. 280/2011"} -->
 
 **Körpergröße**
-§ 4. (1) Die Eignung einer Person zum Lenken von Kraftfahrzeugen setzt eine Körpergröße von mindestens 155 cm, bei Kraftfahrzeugen der Klassen C, C1 und D von mindestens 160 cm und bei Kraftfahrzeugen der Klasse A von höchstens 200 cm voraus.
-(2) Personen, deren Körpergröße das im Abs. 1 angeführte Mindestmaß nicht erreicht oder Höchstmaß überschreitet, gelten unter den in § 8 Abs. 3 Z 2 oder 3 FSG angeführten Voraussetzungen als zum Lenken von Kraftfahrzeugen geeignet, wenn dieser Mangel durch die Verwendung von Behelfen, Fahrzeugen mit bestimmten Merkmalen oder Ausgleichkraftfahrzeugen ausgeglichen werden kann.
+§ 4. (1) Die Eignung einer Person zum Lenken von Kraftfahrzeugen setzt eine Körpergröße von mindestens 155 cm und bei Kraftfahrzeugen der Klassen C(C1), CE(C1E), D(D1) und DE(D1E) von mindestens 160 cm voraus.
+(2) Personen, deren Körpergröße das im Abs. 1 angeführte Mindestmaß nicht erreicht, gelten unter den in § 8 Abs. 3 Z 2 oder 3 FSG angeführten Voraussetzungen als zum Lenken von Kraftfahrzeugen geeignet, wenn dieser Mangel durch die Verwendung von Behelfen, Fahrzeugen mit bestimmten Merkmalen oder Ausgleichkraftfahrzeugen ausgeglichen werden kann.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40037062","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
