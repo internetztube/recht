@@ -756,10 +756,10 @@ in allen übrigen Fällen.
 § 71. Auf der gleichen schädlichen Neigung beruhen mit Strafe bedrohte Handlungen, wenn sie gegen dasselbe Rechtsgut gerichtet oder auf gleichartige verwerfliche Beweggründe oder auf den gleichen Charaktermangel zurückzuführen sind.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40114218","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 72","id":"NOR40146774","since":"2013-01-19","amended_by":"BGBl. I Nr. 25/2013"} -->
 
 **Angehörige**
-§ 72. (1) Unter Angehörigen einer Person sind ihre Verwandten und Verschwägerten in gerader Linie, ihr Ehegatte oder eingetragener Partner und die Geschwister des Ehegatten oder eingetragenen Partners, ihre Geschwister und deren Ehegatten oder eingetragene Partner, Kinder und Enkel, die Geschwister ihrer Eltern und Großeltern, ihre Vettern und Basen, der Vater oder die Mutter ihres unehelichen Kindes, ihre Wahl- und Pflegeeltern, ihre Wahl- und Pflegekinder, sowie Personen, über die ihnen die Obsorge zusteht oder unter deren Obsorge sie stehen, zu verstehen.
+§ 72. (1) Unter Angehörigen einer Person sind ihre Verwandten und Verschwägerten in gerader Linie, ihr Ehegatte oder eingetragener Partner und die Geschwister des Ehegatten oder eingetragenen Partners, ihre Geschwister und deren Ehegatten oder eingetragene Partner, Kinder und Enkel, die Geschwister ihrer Eltern und Großeltern, ihre Vettern und Basen, der Vater oder die Mutter ihres Kindes, ihre Wahl- und Pflegeeltern, ihre Wahl- und Pflegekinder, sowie Personen, über die ihnen die Obsorge zusteht oder unter deren Obsorge sie stehen, zu verstehen.
 (2) Personen, die miteinander in Lebensgemeinschaft leben, werden wie Angehörige behandelt, Kinder und Enkel einer von ihnen werden wie Angehörige auch der anderen behandelt.
 
 ## § 73
