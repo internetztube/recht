@@ -17,28 +17,26 @@ language_status: "official"
 
 **1. Abschnitt**
 **Fahrprüfung**
-**Allgemeine Bestimmungen über die theoretische Fahrpüfung**
-**(Anm.: richtig: Fahrprüfung)**
+**Allgemeine Bestimmungen über die theoretische Fahrpüfung (Anm.: richtig: Fahrprüfung)**
 § 1. (1) Bei der theoretischen Fahrprüfung müssen ausreichende Kenntnisse und ausreichendes Verständnis aus folgenden Sachgebieten nachgewiesen werden:
 - 1. die für das Lenken eines Kraftfahrzeuges maßgeblichen kraftfahrrechtlichen Bestimmungen und Verkehrsvorschriften und
 - 2. das für das sichere Lenken von Kraftfahrzeugen maßgebende Verhalten unter Berücksichtigung der technischen Umstände und Gefahren, insbesondere im Hinblick auf Bremswege, Fahrbahnbeschaffenheit, Reaktionsvermögen, Sicherheitsabstand, Sichtverhältnisse und Fahrzeugeigenschaften einschließlich Ladung.
-(2) Die theoretische Fahrprüfung ist computerunterstützt im multiple-choice-Verfahren abzunehmen, wobei die Fragen auf die Eigenart der angestrebten Fahrzeugklasse abzustimmen sind. Die Fragen sind anhand der vom Bundesministerium für Wissenschaft und Verkehr herausgegebenen Prüfungsunterlagen für jeden Kandidaten nach dem Zufallsprinzip zusammenzustellen.
-(3) Die Prüfung hat aus einem Teil mit mindestens zehn allgemeinen Fragen, einschließlich Verkehrszeichen und Vorrangsituationen, und einem Teil mit mindestens fünf klassenspezifischen Fragen jeweils für die angestrebte(n) Klasse(n) zu bestehen, wobei auch noch vertiefte Kenntnisse abgefragt werden können (Zusatzfragen). Im Fall der Ausdehnung der Lenkberechtigung für die Klasse B auf die Klassen A, B+E und/oder F hat die Prüfung jeweils lediglich aus einem Teil mit mindestens zehn klassenspezifischen Fragen zu bestehen, wobei auch noch vertiefte Kenntnisse abgefragt werden können (Zusatzfragen).
+(2) Die theoretische Fahrprüfung ist computerunterstützt im multiple-choice-Verfahren abzunehmen, wobei die Fragen auf die Eigenart der angestrebten Fahrzeugklasse abzustimmen sind. Die Fragen sind anhand des vom Bundesministerium für Verkehr, Innovation und Technologie erstellten Fragenkataloges für jeden Kandidaten nach dem Zufallsprinzip zusammenzustellen.
+(3) Der Fragenkatalog besteht aus folgenden Modulen: GW (Grundwissen; allgemeine Fragen), A, B, C, C1, D, D1, BE, E und F. Der Erstbewerber um eine oder mehrere Lenkberechtigungsklassen (ausgenommen die Klasse AM) hat das Modul GW und das oder die klassenspezifische(n) Modul(e) zu absolvieren. Jedes dieser Module (inklusive das Modul GW) ist als eigenständige Prüfung zu behandeln und zu beurteilen. Werden einzelne Module bestanden und andere nicht bestanden, so sind bei der Wiederholung nur mehr die nicht bestandenen Module zu absolvieren. Für die Ablegung eines klassenspezifischen Moduls ist die Absolvierung des Moduls GW nicht Voraussetzung. Die Absolvierung eines klassenspezifischen Moduls für eine Lenkberechtigungsklasse, für die der Besitz einer anderen Lenkberechtigungsklasse Voraussetzung ist, ist auch dann zulässig, wenn die Theorieprüfung für die letztgenannte Lenkberechtigungsklasse noch nicht positiv absolviert wurde. Im Fall einer Ausdehnung der Lenkberechtigung auf eine oder mehrere weitere Klasse(n) ist (sind) – ausgenommen bei der Ausdehnung der Klasse AM auf andere Klassen – nur das (die) klassenspezifisch(en) Modul(e) der jeweils beantragte(n) Klasse(n) zu absolvieren. Muss die theoretische Fahrprüfung für eine oder mehrere Klassen gemäß § 11 Abs. 6 zweiter Satz FSG neuerlich abgelegt werden, so ist (sind) nur das oder die jeweilige(n) klassenspezifische(n) Modul(e) zu absolvieren. Das gilt auch für den Fall, dass eine oder mehrere Fahrprüfungen für andere Klassen abgelegt werden. Als Theorieprüfung für die Klassen A1, A2 und A ist immer das Modul A zu verwenden. Das Modul E ist keine eigene Lenkberechtigungsklasse, sondern nur in Verbindung mit dem Erwerb einer der Klassen CE(C1E) oder DE(D1E) zu absolvieren. Wird die Klasse BE beantragt, so ist stets das klassenspezifische Modul BE zu absolvieren. Werden mehrere der Klassen CE, C1E, DE oder D1E beantragt, so ist das Modul E nur ein Mal zu absolvieren. Wird eine (oder mehrere) der Klassen CE, C1E, DE oder D1E beantragt und ist der Antragsteller bereits im Besitz einer oder mehrerer dieser Klassen, so muss das Modul E nicht erneut absolviert werden.
+(4) Die Prüfung eines Prüfungsmoduls hat aus mindestens 20 Hauptfragen zu bestehen, bei denen auch jeweils eine oder mehrere Zusatzfrage(n) gestellt werden können. Die Prüfungszeit pro Modul beträgt 30 Minuten, wobei § 3 Abs. 6 und 8 unberührt bleiben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40147282","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
 
 **Beurteilung der theoretischen Fahrprüfung**
 § 2. (1) Eine Frage gilt nur dann als richtig beantwortet, wenn, im Falle daß es auch mehrere richtige Antworten gibt, alle erkannt und markiert worden sind; wird auch nur eine unrichtige Antwort markiert, so gilt die Frage als falsch beantwortet. Die Auswertung der Prüfung erfolgt in Punkten. Wird eine Hauptfrage richtig und die Zusatzfrage falsch beantwortet, so sind die Punkte für die Hauptfrage anzurechnen.
-(2) Alle richtigen Antworten aus den Teilbereichen „Allgemeine Fragen mit Verkehrszeichen und Vorrang“ sowie „Klassenspezifische Fragen“ sind getrennt auszuwerten. Die Prüfung gilt als bestanden, wenn insgesamt mindestens 80 Prozent und für
-die „Klassenspezifischen Fragen“ mindestens 60 Prozent der höchstmöglichen Punkteanzahl erreicht wurden; bei
-den „Klassenspezifischen Fragen“ der Klasse C, C+E, D, D+E sowie F (ausgenommen F in Verbindung mit anderen Klassen) und der Unterklassen C1 und C1+E müssen jedoch mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht werden. Im Fall der Ausdehnung der Lenkberechtigung für die Klasse B auf die Klassen A oder B+E (§ 1 Abs. 3 zweiter Satz) müssen mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht werden, damit die Prüfung als bestanden gilt. Wurde die erforderliche Punkteanzahl auch nur in einem Teilbereich nicht erreicht, so gilt die gesamte Prüfung als nicht bestanden und muss zur Gänze wiederholt werden.
+(2) Ein Prüfungsmodul ist positiv absolviert, wenn mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht worden ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40147283","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
 
 **Abhaltung der theoretischen Fahrprüfung**
-§ 3. (1) Die computerunterstützte theoretische Prüfung ist in gemäß § 36 Abs. 1 Z 1 lit. a des Bundesgesetzes über den Führerschein (Führerscheingesetz - FSG), BGBl. I Nr. 120/1997, ermächtigten Prüfungsstellen abzuhalten. Der Bundesminister für Verkehr, Innovation und Technologie hat einen zentralen Prüfungsserver zu betreiben, auf dem die Prüfungsfragen und Prüfmodelle gespeichert sind und der über das Internet erreichbar ist.
+§ 3. (1) Die computerunterstützte theoretische Prüfung ist in gemäß § 36 Abs. 1 Z 1 lit. a des Bundesgesetzes über den Führerschein (Führerscheingesetz – FSG), BGBl. I Nr. 120/1997, ermächtigten Prüfungsstellen abzuhalten. Der Bundesminister für Verkehr, Innovation und Technologie hat einen zentralen Prüfungsserver zu betreiben, auf dem die Prüfungsfragen und Prüfmodule gespeichert sind und der über das Internet erreichbar ist.
 (2) Als Prüfungsstellen sind Fahrschulen zu ermächtigen, bei denen folgende Voraussetzungen vorhanden sind:
 - 1. mindestens ein Prüfungsverwaltungscomputer mit gesichertem Internetzugang,
 - 2. mindestens sechs Computerplätze, die mit zumindest 15-Zoll-Bildschirmen mit einer Mindestauflösung von 1024x768 pixel ausgestattet sind,
@@ -55,8 +53,8 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40147284","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
 
-**Allgemeine Prüfungsinhalte**
-§ 4. Die theoretische Fahrprüfung muß jedenfalls Fragen aus folgenden Themenbereichen enthalten:
+**Inhalte des Moduls GW**
+§ 4. Das Modul GW der theoretischen Fahrprüfung muss jedenfalls Fragen aus folgenden Themenbereichen enthalten:
 - 1. Verkehrszeichen
 - 2. Vorrangbeispiele
 - 3. Partnerkunde
@@ -69,7 +67,7 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 - 10. Überholen
 - 11. Bewegen im Verkehr
 - 12. Lenkerpflichten, ruhender Verkehr, Dokumente
-- 13. Anhänger, Abschleppen, Eisenbahnkreuzungen
+- 13. Eisenbahnkreuzungen
 - 14. Kreuzungen
 - 15. Fahren in Straßentunneln
 
@@ -77,19 +75,28 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 <!-- {"label":"§ 5","id":"NOR40147285","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
 
 **Inhalte der klassenspezifischen Fragen**
-§ 5. (1) Hinsichtlich der Klasse A haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
+§ 5. (1) Hinsichtlich der Klassen A1, A2 und A haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
 - 1. die für die Klasse A maßgeblichen Rechtsvorschriften,
 - 2. das Verhalten bei Personenbeförderung und Verwenden von Anhängern,
 - 3. spezielle Fahrzeugtechnik,
 - 4. Gefahrenlehre,
 - 5. Fahrtechnik und Blickverhalten,
-- 6. Bekleidung und Schutzausrüstung.
+- 6. Bekleidung und Schutzausrüstung,
+- 7. Verhalten auf Autobahnen,
+- 8. Fahrgeschwindigkeit und Fahren auf Sicht,
+- 9. Überholen,
+- 10. Bewegen im Verkehr.
 (2) Hinsichtlich der Klasse B haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
 - 1. die für die Klasse B maßgeblichen Rechtsvorschriften,
 - 2. das Verhalten bei Personenbeförderung und Verwenden von Anhängern,
-- 3. Gefahrenlehre.
-(3) Hinsichtlich der Klasse C und der Unterklasse C1 haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
-- 1. die für die Klasse C und die Unterklasse C1 maßgeblichen führerscheinrechtlichen und sonstigen Rechtsvorschriften,
+- 3. Gefahrenlehre,
+- 4. Verhalten auf Autobahnen,
+- 5. Fahrgeschwindigkeit und Fahren auf Sicht,
+- 6. Überholen,
+- 7. Bewegen im Verkehr,
+- 8. Anhänger und Abschleppen.
+(3) Hinsichtlich der Klassen C1 und C haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
+- 1. die für die Klassen C1 und C maßgeblichen führerscheinrechtlichen und sonstigen Rechtsvorschriften,
 - 2. die erforderlichen Kenntnisse über besondere Fahrzeuge und Aufbauten,
 - 3. das Verhalten bei Eisenbahnkreuzungen,
 - 4. die erforderlichen Kenntnisse über Langgut- und Wirtschaftsfuhren,
@@ -97,12 +104,12 @@ Die in Z 3 genannten USB-Sticks sind so zu verwahren, dass ein Zugriff durch nic
 - 6. Beladung und Ladungssicherung,
 - 7. Gefahrenlehre,
 - 8. spezielle Fahrzeugtechnik.
-(4) Hinsichtlich der Klasse D haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
-- 1. die für die Klasse D maßgeblichen führerscheinrechtlichen und sonstigen Rechtsvorschriften,
+(4) Hinsichtlich der Klassen D1 und D haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
+- 1. die für die Klassen D1 und D maßgeblichen führerscheinrechtlichen und sonstigen Rechtsvorschriften,
 - 2. die erforderlichen Kenntnisse über die Ausstattung und den Aufbau des Omnibusses,
 - 3. Gefahrenlehre,
 - 4. spezielle Fahrzeugtechnik.
-(5) Hinsichtlich der Klassen B+E, C+E, D+E und der Unterklasse C1+E haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
+(5) Hinsichtlich der Klasse BE einerseits und der Klassen C1E, CE, D1E und DE (Prüfmodul E) andererseits haben sich die Fragen zusätzlich auf folgende Themenbereiche zu erstrecken:
 - 1. Anhängerbremsen,
 - 2. Anhängerlenkung,
 - 3. Beladung und Ladungssicherung,
@@ -318,19 +325,20 @@ Die Auditoren haben sich in Zeiträumen von jeweils drei Jahren nach Absolvierun
 <!-- {"label":"§ 15","id":"NOR40147288","since":"2013-01-19","amended_by":"BGBl. II Nr. 41/2013"} -->
 
 **Prüfungsgebühr**
-§ 15. (1) Die Prüfungsgebühr beträgt
-| 1. | für theoretische Fahrprüfung je Antritt | 8,20 Euro |
-| 2. | für die praktische Fahrprüfung für die Klassen A, B, B+E, und F je Klasse | 32,70 Euro |
-| 3. | für die praktische Fahrprüfung für die Klassen C (C1), D, C+E, C1+E und D+E gemäß § 11 Abs. 4 Z 3 FSG je Klasse oder Unterklasse | 50,80 Euro |
-| 4. | für die praktische Fahrprüfung für die Klassen C (C1) und D gemäß § 11 Abs. 4a FSG | 100 Euro |
-(1a) Von der in Abs. 1 Z 1 genannten Prüfungsgebühr gebühren 0,80 Euro dem Bundesministerium für Verkehr, Innovation und Technologie, die für die Bereitstellung des Prüfprogrammes zu verwenden sind. Die Beträge sind von der Behörde gesammelt zweimal jährlich an das Bundesministerium für Verkehr, Innovation und Technologie abzuführen.
-(2) Sagt ein Prüfungswerber sein Antreten zur praktischen Fahrprüfung nicht bis zwölf Uhr des der anberaumten praktischen Fahrprüfung vorangegangenen Tages, bei der Fahrschule, bei der Behörde oder der vom Landeshauptmann bestellten Stelle ab, so sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr einzuheben oder einzubehalten. Ebenso sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr zu entrichten oder einzubehalten, wenn ein Abbruch der praktischen Fahrprüfung aus den in § 6 Abs. 10 genannten Gründen erfolgt ist. Die Gebühr gemäß Abs. 1 Z 4 reduziert sich auf 75 Euro, wenn der Kandidat im Zuge der Prüfung gemäß § 11 Abs. 4a FSG den Teil zum Erwerb der Lenkberechtigungsklasse C (C1) oder D nicht besteht.
+§ 15.
+(1) Die Prüfungsgebühr beträgt für
+| 1. | für die theoretische Fahrprüfung je Antritt zu einem Modul | 5,50 Euro |
+| 2. | die praktische Fahrprüfung für die Klassen A(A1,A2), B, BE, und F je Klasse | 60 Euro |
+| 3. | die praktische Fahrprüfung für die Klassen C(C1), D(D1), CE(C1E) und DE(D1E) gemäß § 11 Abs. 4 Z 3 FSG je Klasse | 90 Euro |
+| 4. | die praktische Fahrprüfung für die Klassen C(C1) und D(D1) gemäß § 11 Abs. 4a FSG | 180 Euro |
+(1a) Von der in Abs. 1 Z 1 genannten Prüfungsgebühr gebühren 1,50 Euro je Modul dem Bundesministerium für Verkehr, Innovation und Technologie, die für die Bereitstellung des Prüfprogrammes für die theoretische Fahrprüfung sowie für die Qualitätssicherung der praktischen Fahrprüfung (inklusive Audits) zu gleichen Teilen zu verwenden sind. Die Beträge sind von der Behörde dem Landeshauptmann (im Fall der Landespolizeidirektionen dem Bundesministerium für Inneres) zu überweisen und vom Landeshauptmann (dem Bundesministerium für Inneres) gesammelt zweimal jährlich (bis 15. Jänner und 15. Juli eines jeden Jahres für das vorangegangene Halbjahr) an das Bundesministerium für Verkehr, Innovation und Technologie abzuführen.
+(2) Sagt ein Prüfungswerber sein Antreten zur praktischen Fahrprüfung nicht bis zwölf Uhr des der anberaumten praktischen Fahrprüfung vorangegangenen Tages, bei der Fahrschule, bei der Behörde oder der vom Landeshauptmann bestellten Stelle ab, so sind 50 vH der in Abs. 1 Z 2 bis 4 genannten Prüfungsgebühr einzuheben oder einzubehalten. Ebenso sind 50 vH der in Abs. 1 Z 2 bis 4 genannten Prüfungsgebühr zu entrichten oder einzubehalten, wenn ein Abbruch der praktischen Fahrprüfung aus den in § 6 Abs. 10 genannten Gründen erfolgt ist. Die Gebühr gemäß Abs. 1 Z 4 reduziert sich auf 135 Euro, wenn der Kandidat im Zuge der Prüfung gemäß § 11 Abs. 4a FSG den Teil zum Erwerb der Lenkberechtigungsklasse C (C1) oder D(D1) nicht besteht.
 (3) Aus den Prüfungsgebühren hat die Behörde oder die vom Landeshauptmann bestellte Stelle zu vergüten:
 - 1. Für die Gutachtertätigkeit:
-  - a) einem Fahrprüfer, der dem Personalstand einer Gebietskörperschaft angehört, nicht im Ruhestand ist und die Fahrprüfungen während seiner regelmäßigen Wochendienstzeit abnimmt, 25 vH der in Abs. 1 Z 2 und 3 genannten Beträge, wobei der Gesamtbetrag für die Gutachtertätigkeit jährlich 5 813 Euro nicht überschreiten darf;
-  - b) einem Fahrprüfer, der nicht dem Personalstand einer Gebietskörperschaft angehört oder zwar diesem angehört, aber die Fahrprüfungen in seiner Freizeit abnimmt, 90 vH der in Abs. 1 Z 2 und 3 genannten Beträge;
+  - a) einem Fahrprüfer, der dem Personalstand einer Gebietskörperschaft angehört, nicht im Ruhestand ist und die Fahrprüfungen während seiner regelmäßigen Wochendienstzeit abnimmt, 20vH der in Abs. 1 Z 2 bis 4 genannten Beträge, wobei der Gesamtbetrag für die Gutachtertätigkeit jährlich 8 500 Euro nicht überschreiten darf;
+  - b) einem Fahrprüfer, der nicht dem Personalstand einer Gebietskörperschaft angehört oder zwar diesem angehört, aber die Fahrprüfungen in seiner Freizeit abnimmt, 85vH der in Abs. 1 Z 2 bis 4 genannten Beträge;
 - 2. für den Zeitaufwand einem Fahrprüfer gemäß Z 1 lit. b 25 vH der gemäß Abs. 2 verfallenen Prüfungsgebühr;
-- 3. für die entgangenen Dienstleistungen eines Fahrprüfers, der die Tätigkeit während seiner Dienstzeit ausübt, der Gebietskörperschaft, der dieser angehört, 65 vH der Gebühren der in Abs. 1 Z 2 und 3 genannten Beträge;
+- 3. für die entgangenen Dienstleistungen eines Fahrprüfers, der die Tätigkeit während seiner Dienstzeit ausübt, der Gebietskörperschaft, der dieser angehört, 65 vH der Gebühren der in Abs. 1 Z 2 bis 4 genannten Beträge;
 - 4. für die Aufsicht über die theoretische Prüfung der Aufsichtsperson 20 vH der Gebühr gemäß Abs. 1 Z 1.
 (4) Für die Deckung des Aufwandes (Organisation, Gebührenabrechnung, Fahrprüferbestellung, Fahrprüferfortbildung) stehen dem Landeshauptmann oder der von diesem hiefür bestellten Stelle diejenigen Gebührenanteile zu, die nicht gemäß Abs. 3 anderweitig zuzuordnen sind, einschließlich der verfallenen Prüfungsgebühren.
 (5) Die Prüfungsgebühr ist gemeinsam mit den sonstigen anhand des Lenkberechtigungserteilungsverfahrens anfallenden Gebühren am Kostenblatt auszuweisen. Die Herstellung des Führerscheines darf erst veranlasst werden, wenn alle bislang angefallenen Gebühren, einschließlich jener fälliger Gebührenteile, die für jene Klassen oder Unterklassen angefallen sind, die vorerst nicht erteilt werden, entrichtet wurden.
