@@ -205,10 +205,10 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 (3) Spielzeug, das mit Ausnahme der Anforderungen in Anlage 2 Teil III sämtliche Anforderungen dieser Verordnung erfüllt, sofern dieses Spielzeug die Anforderungen in Anlage 2 Teil II Z 3 der Spielzeugverordnung, BGBl. Nr. 823/1994 erfüllt, darf bis zum Abbau der Bestände in Verkehr belassen werden, sofern es vor dem 20. Juli 2013 erstmalig in Verkehr gebracht wurde.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40129604","since":"2011-07-20"} -->
+<!-- {"label":"§ 17","id":"NOR40147228","since":"2013-01-29","amended_by":"BGBl. II Nr. 38/2013"} -->
 
 **Umsetzungshinweis**
-§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG, ABl. Nr. L 170 vom 30. Juni 2009, in österreichisches Recht umgesetzt.
+§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG, ABl. Nr. L 170 vom 30. Juni 2009, geändert durch die Richtlinie 2012/7/EU, ABl. Nr. L 64 vom 3. März 2012, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129605","since":"2011-07-20"} -->
@@ -241,7 +241,7 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 - 19. Mode-Accessoires für Kinder, die nicht als Spielzeug gedacht sind.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40129606","since":"2011-07-20"} -->
+<!-- {"label":"Anl. 2","id":"NOR40147229","since":"2013-01-29","amended_by":"BGBl. II Nr. 38/2013"} -->
 
 **Anlage 2**
 **Besondere Sicherheitsanforderungen**
@@ -281,8 +281,8 @@ II. Entzündbarkeit
 III. Chemische Eigenschaften
 - 1. Spielzeug ist so zu gestalten und herzustellen, dass es bei Gebrauch gemäß § 3 Abs. 1 Z 1 die menschliche Gesundheit im Fall der Exposition gegenüber den chemischen Stoffen oder Gemischen, aus denen es besteht, nicht schädigen kann. Spielzeug muss den einschlägigen Rechtsvorschriften für bestimmte Gruppen von Erzeugnissen bzw. über Einschränkungen für bestimmte Stoffe und Gemische entsprechen.
 - 2. Spielzeug, bei dem es sich selbst um Stoffe oder Gemische handelt, muss auch
-  - a) der Chemikalienverordnung 1999 - ChemV, BGBl. II Nr. 81/2000, zuletzt geändert durch BGBl. II Nr. 186/2002,
-  - b) dem Chemikaliengesetz 1996 - ChemG 1996, BGBl. I Nr. 53/1997, zuletzt geändert durch BGBl. I Nr. 88/2009, und
+  - a) der Chemikalienverordnung 1999 – ChemV, BGBl. II Nr. 81/2000, zuletzt geändert durch BGBl. II Nr. 393/2008,
+  - b) dem Chemikaliengesetz 1996 – ChemG 1996, BGBl. I Nr. 53/1997, zuletzt geändert durch BGBl. I Nr. 7/2012, und
   - c) der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31. Dezember 2008 in der jeweils geltenden Fassung, – soweit anwendbar – in Bezug auf die Einstufung, Verpackung und Kennzeichnung bestimmter Stoffe und Gemische
 entsprechen.
 - 3. Unbeschadet der geltenden Einschränkungen gemäß Z 1 zweiter Satz dürfen Stoffe, die gemäß der Verordnung (EG) Nr. 1272/2008 als karzinogen, mutagen oder reproduktionstoxisch (CMR) der Kategorie 1A, 1B oder 2 eingestuft wurden, in Spielzeug, in Spielzeugkomponenten oder in auf Grund ihrer Mikrostruktur unterscheidbaren Spielzeugkomponenten nicht verwendet werden.
@@ -380,7 +380,7 @@ Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spi
 | Arsen | 3,8 | 0,9 | 47 |
 | Barium | 4 500 | 1 125 | 56 000 |
 | Bor | 1 200 | 300 | 15 000 |
-| Cadmium | 1,9 | 0,5 | 23 |
+| Cadmium | 1,3 | 0,3 | 17 |
 | Chrom (III) | 37,5 | 9,4 | 460 |
 | Chrom (VI) | 0,02 | 0,005 | 0,2 |
 | Cobalt | 10,5 | 2,6 | 130 |
