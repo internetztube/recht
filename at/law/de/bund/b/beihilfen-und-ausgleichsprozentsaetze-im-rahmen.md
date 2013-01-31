@@ -13,32 +13,51 @@ language_status: "official"
 # Beihilfen- und Ausgleichsprozentsätze im Rahmen des Gesundheits- und Sozialbereich-Beihilfengesetzes
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40063462","since":"2005-04-07","amended_by":"BGBl. II Nr. 90/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40147375","since":"2013-01-31","amended_by":"BGBl. II Nr. 42/2013"} -->
 
 § 1. (1) Die Beihilfe gemäß § 1 Abs. 2 GSBG 1996 beträgt 4,3% der Krankenversicherungsaufwendungen. Für die dem Hauptverband der österreichischen Sozialversicherungsträger zugeordneten Sozialversicherungsträger wird die Beihilfe für Zeiträume, die nach dem 31. Dezember 2002 liegen, auf 5,07% der Krankenversicherungsaufwendungen angehoben. Unter Anrechnung auf den Ausgleichssatz von 5,07% sind an den Ausgleichsfonds der Krankenversicherungsträger ein Pauschale in Höhe von 0,585% der Krankenversicherungsaufwendungen und an die Sozialversicherungsanstalt der Bauern ein Pauschale in Höhe von 0,185% der Krankenversicherungsaufwendungen in monatlichen Raten zu überweisen. Auch die an den Ausgleichsfonds der Krankenversicherungsträger und an die Sozialversicherungsanstalt der Bauern überwiesenen Beträge sind vom Hauptverband der Sozialversicherungsträger in die Jahresabrechnung gemäß § 7 GSBG 1996 einzubeziehen.
-(2) Krankenversicherungsaufwendungen sind Ausgaben, die für Zwecke der sozialen Krankenversicherung getätigt werden. Nicht zu diesen Aufwendungen zählen Abschreibungen (zB Absetzung für Abnutzung, Investitionsfreibetrag), Ausgaben der durchlaufenden Gebarung (zB Ausgleichszahlungen nach dem GSBG 1996) und Rücklagenzuführungen, wohl aber Investitionsausgaben.
+(2) Krankenversicherungsaufwendungen sind Ausgaben, die für Zwecke der sozialen Krankenversicherung getätigt werden. Nicht zu diesen Aufwendungen zählen Abschreibungen (zB Absetzung für Abnutzung, Investitionsfreibetrag), Ausgaben der durchlaufenden Gebarung (zB Ausgleichszahlungen nach dem Gesundheits- und Sozialbereich-Beihilfengesetz) und Rücklagenzuführungen, wohl aber Investitionsausgaben.
+(3) Unter Krankenversicherungsaufwendungen ist – abweichend von Abs. 2 – für Tatbestände, die nach dem 31. Dezember 2010 und vor dem 1. Jänner 2014 verwirklicht wurden, die auf folgende Weise berechnete Bemessungsgrundlage der Beihilfe nach § 1 Abs. 2 Gesundheits- und Sozialbereich-Beihilfengesetz, BGBl. I Nr. 746/1996 in der Fassung vor BGBl. I Nr. 22/2012 zu verstehen:
+Die Aufwendungen entsprechend der Erfolgsrechnungen der Sozialversicherungsträger für den Versicherungszweig der Krankenversicherung, wie sie nach den gemäß § 444 Abs. 6 ASVG, BGBl. Nr. 189/1955, erlassenen Weisungen für die Rechnungslegung und Rechnungsführung bei den Sozialversicherungsträgern und dem Hauptverband erstellt werden, werden um die Investitionsausgaben vermehrt, dann um folgende Positionen verringert, soweit sie in die Erfolgsrechnung aufgenommen und nicht aufwandsmindernd verbucht werden:
+- a) Aufwendungen für eigene Kranken- und Kuranstalten einschließlich Investitionsausgaben,
+- b) nicht abziehbare Vorsteuern für Investitionen in eigenen Einrichtungen, soweit sie nicht bereits nach lit. a auszuscheiden waren,
+- c) Kostenersätze jedweder Art durch andere Sozialversicherungsträger,
+- d) Abschreibungen des Anlagevermögens einschließlich Buchwertabgänge,
+- e) Abschreibungen von Regressforderungen,
+- f) Eingänge abgeschriebener Forderungen, soweit ihr Ausfall als Aufwand geltend gemacht wurde,
+- g) Rücklagenzuführungen,
+- h) Pauschal- und Einzelrabatte für Heilmittel oder Heilbehelfe,
+- i) Skontoerträge,
+- j) die in der Erfolgsrechnung unter der Position „Kostenbeteiligungen“ ausgewiesenen Beträge,
+- k) Ersätze für zu Unrecht erbrachte Leistungen,
+- l) Aufwendungen, die im Zusammenhang mit Erträgen aus zwingend umsatzsteuerpflichtigen Tätigkeiten stehen,
+- m) Aufwendungen für Sterbefürsorge mit Ausnahme der Begräbniskostenzuschüsse gemäß § 116 Abs. 5 ASVG,
+- n) Aufwendungen für Zwecke der bloßen Vermögensverwaltung, wie insbesondere
+  - - für Grundstücke, Bauwerke, soweit sie anderen Zwecken als denen der sozialen Krankenversicherung dienen, insbesondere der Erzielung von Einkünften,
+  - - Aufwendungen für das Finanzvermögen einschließlich Wertberichtigungen und Veräußerungsverlusten,
+- o) Aufwendungen, die nach § 12 KStG 1988, BGBl. Nr. 401, nicht als Betriebsausgaben geltend gemacht werden dürfen.
+Die Bestimmungen des § 2 Abs. 5 Gesundheits- und Sozialbereich-Beihilfengesetz bleiben unberührt. Soweit die Weisungen für die Rechnungslegung und Rechnungsführung bei den Sozialversicherungsträgern und dem Hauptverband geändert werden, sind sie in der Fassung anzuwenden, die auf die Erfolgsrechnung 2011 zum 31.12.2011 heranzuziehen war.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12055864","since":"1997-02-26"} -->
+<!-- {"label":"§ 2","id":"NOR40147376","since":"2013-01-31","amended_by":"BGBl. II Nr. 42/2013"} -->
 
-§ 2. (1) Die Ausgleichssätze für die in § 3 Abs. 1 GSBG 1996 genannten Gruppen betragen für die folgenden Fachärzte:
-Augenheilkunde und Optometrie 3,9%
-Chirurgie 4,5%
-Frauenheilkunde und Geburtshilfe 3,1%
-Hals-Nasen-Ohrenkrankheiten 3,3%
-Haut- und Geschlechtskrankheiten 3,4%
-Innere Medizin 4,4%
-Kinder- und Jugendheilkunde 3,3%
-Lungenkrankheiten 4,5%
-Neurologie/Psychiatrie 3,0%
-Orthopädie und orthopädische Chirurgie 3,1%
-Physikalische Medizin 3,3%
-Radiologie, med. Radiologie-Diagnostik,
-Strahlentherapie-Radioonkologie 5,8%
-Unfallchirurgie 4,3%
-Urologie 3,3%
-Zahn-, Mund- und Kieferheilkunde 4,8%
-Medizinische und chemische Labordiagnostik 6,7%.
+§ 2. (1) Die Ausgleichssätze für die in § 3 Abs. 1 Gesundheits- und Sozialbereich-Beihilfengesetz genannten Gruppen betragen für die folgenden Fachärzte:
+| Augenheilkunde und Optometrie | 3,9% |
+| Chirurgie | 4,5% |
+| Frauenheilkunde und Geburtshilfe | 3,1% |
+| Hals-Nasen-Ohrenkrankheiten | 3,3% |
+| Haut- und Geschlechtskrankheiten | 3,4% |
+| Innere Medizin | 4,4% |
+| Kinder- und Jugendheilkunde | 3,3% |
+| Lungenkrankheiten | 4,5% |
+| Neurologie/Psychiatrie | 3,0% |
+| Orthopädie und orthopädische Chirurgie | 3,1% |
+| Physikalische Medizin | 3,3% |
+| Radiologie, med. Radiologie-Diagnostik, Strahlentherapie-Radioonkologie | 5,8% |
+| Unfallchirurgie | 4,3% |
+| Urologie | 3,3% |
+| Zahn-, Mund- und Kieferheilkunde | 4,8% |
+| Medizinische und chemische Labordiagnostik | 6,7%. |
 (2) Für Dentisten gilt der für Zahnärzte angeführte Ausgleichssatz.
 (3) Für Ärzte für Allgemeinmedizin, in Abs. 1 nicht eigens angeführte Fachärzte, Gutachterärzte sowie die sonstigen Vertragspartner, die Leistungen im Sinne des § 6 Abs. 1 Z 19 UStG 1994 bewirken, gilt ein Ausgleichssatz von 3,4%.
 (4) Als Entgelt gilt der in den Tarifverträgen und ähnlichen Verträgen festgelegte Betrag an den Arzt, Dentisten oder sonstigen Vertragspartner, soweit die Leistung im Rahmen eines Vertrages (Einzelvertrag) mit einem Sozialversicherungsträger, einer Krankenfürsorgeeinrichtung oder einem Träger des öffentlichen Fürsorgewesens erbracht wird. Die Auszahlung erfolgt im Zuge der Endabrechnung mit der Sozialversicherung.
@@ -46,27 +65,28 @@ Medizinische und chemische Labordiagnostik 6,7%.
 (6) Für Leistungen für Versicherte gemäß § 80 in Verbindung mit § 85 BSVG wird die Ausgleichszahlung im Ausmaß des jeweiligen nach Abs. 1 bis 3 festgelegten Ausgleichssatzes gewährt. Als Berechnungsgrundlage werden jene Leistungen herangezogen, die vom Versicherungsträger verrechnet werden oder für die dem Versicherten eine Kostenerstattung gebührt. In Fällen einer Kostenerstattung erfolgt die Anweisung an den Vertragspartner durch den Versicherungsträger.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12055865","since":"1997-02-26"} -->
+<!-- {"label":"§ 3","id":"NOR40147377","since":"2013-01-31","amended_by":"BGBl. II Nr. 42/2013"} -->
 
-§ 3. Der Ausgleichssatz für die Alten-, Behinderten- und Pflegeheime gem. § 3 Abs. 2 GSBG 1996 beträgt 4% des Entgelts ohne Ausgleich.
+§ 3. Der Ausgleichssatz für die Alten-, Behinderten- und Pflegeheime gem. § 3 Abs. 2 Gesundheits- und Sozialbereich-Beihilfengesetz beträgt 4% des Entgelts ohne Ausgleich.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40063463","since":"2005-04-07","amended_by":"BGBl. II Nr. 90/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40147378","since":"2013-01-31","amended_by":"BGBl. II Nr. 42/2013"} -->
 
-§ 4. (1) Unter Entgelte aus öffentlichen Mitteln im Sinne des § 2 GSBG 1996 fallen auch Entgelte für nach § 6 Abs. 1 Z 18 und 25 UStG 1994 befreite Leistungen, die an andere Kranken- und Kuranstalten, die nach diesen Umsatzsteuerbestimmungen befreite Leistungen bewirken, erbracht werden.
-(2) Falls eine steuerfreie Leistung einer Kranken- oder Kuranstalt im Zusammenhang mit der Inanspruchnahme der Sonderklasse einem Patienten ganz oder teilweise weiterverrechnet wird, zählt dieser Betrag nicht zu den Entgelten aus öffentlichen Mitteln und fällt unter die Kürzungsbestimmung des § 2 Abs. 1 GSBG 1996. Er ist daher der leistungserbringenden Kranken- oder Kuranstalt mitzuteilen.
-(3) Entgelte für im Ausland versicherte Patienten - soweit sie nicht über einen Landesfonds oder einen inländischen Sozialversicherungsträger abgerechnet werden - sind solchen für Privatpatienten gleichzusetzen und fallen daher unter die Kürzungsbestimmung des § 2 Abs. 1 GSBG 1996. Falls seitens der Kranken- oder Kuranstalt keine Verrechnung mit dem Patienten oder dessen Versicherung erfolgt, ist für die Ermittlung des Kürzungsbetrages vereinfachend der jeweilige anstaltsbezogene Pflegegebührensatz (inklusive Vorsteuerkostenzuschlag) heranzuziehen.
-(4) Für den Landesfonds oder inländischen Sozialversicherungsträger gilt im Einzelfall als Beihilfenäquivalent 11,1% des Entgelts. Sofern durch einen Dritten an den Landesfonds oder den Sozialversicherungsträger eine Kostenerstattung erfolgt, die ein Beihilfenäquivalent beinhaltet, ist dieses an das Finanzamt für Gebühren und Verkehrsteuern in Wien bis zum 20. des auf den Zahlungseingang folgenden Monats abzuführen.
+§ 4. (1) Unter Entgelte aus öffentlichen Mitteln im Sinne des § 2 Gesundheits- und Sozialbereich-Beihilfengesetz fallen auch Entgelte für nach § 6 Abs. 1 Z 18 und 25 UStG 1994 befreite Leistungen, die an andere Kranken- und Kuranstalten, die nach diesen Umsatzsteuerbestimmungen befreite Leistungen bewirken, erbracht werden.
+(2) Falls eine steuerfreie Leistung einer Kranken- oder Kuranstalt im Zusammenhang mit der Inanspruchnahme der Sonderklasse einem Patienten ganz oder teilweise weiterverrechnet wird, zählt dieser Betrag nicht zu den Entgelten aus öffentlichen Mitteln und fällt unter die Kürzungsbestimmung des § 2 Abs. 1 Gesundheits- und Sozialbereich-Beihilfengesetz. Er ist daher der leistungserbringenden Kranken- oder Kuranstalt mitzuteilen.
+(3) Entgelte für im Ausland versicherte Patienten - soweit sie nicht über einen Landesfonds oder einen inländischen Sozialversicherungsträger abgerechnet werden - sind solchen für Privatpatienten gleichzusetzen und fallen daher unter die Kürzungsbestimmung des § 2 Abs. 1 Gesundheits- und Sozialbereich-Beihilfengesetz. Falls seitens der Kranken- oder Kuranstalt keine Verrechnung mit dem Patienten oder dessen Versicherung erfolgt, ist für die Ermittlung des Kürzungsbetrages vereinfachend der jeweilige anstaltsbezogene Pflegegebührensatz (inklusive Vorsteuerkostenzuschlag) heranzuziehen.
+(4) Für den Landesfonds oder inländischen Sozialversicherungsträger gilt im Einzelfall als Beihilfenäquivalent 11,1% des Entgelts. Sofern durch einen Dritten an den Landesfonds oder den Sozialversicherungsträger eine Kostenerstattung erfolgt, die ein Beihilfenäquivalent beinhaltet, ist dieses an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in Wien bis zum 20. des auf den Zahlungseingang folgenden Monats schriftlich zu erklären und abzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40045590","since":"2003-11-01","amended_by":"BGBl. II Nr. 498/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40147379","since":"2013-01-31"} -->
 
-§ 5. Mit der Einhebung und der zwangsweisen Einbringung der Beihilfen, Ausgleichszahlungen und der Beträge gemäß § 9 GSBG 1996 wird das Finanzamt für Gebühren und Verkehrsteuern in Wien betraut.
+§ 5. Mit der Einhebung und der zwangsweisen Einbringung der Beihilfen, Ausgleichszahlungen und der Beträge gemäß § 9 Gesundheits- und Sozialbereich-Beihilfengesetz wird das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in Wien betraut.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40063464","since":"2005-04-07","amended_by":"BGBl. II Nr. 90/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40147380","since":"2013-01-31","amended_by":"BGBl. II Nr. 42/2013"} -->
 
 § 6. (1) § 4 Abs. 3 und 4 treten mit 1. Jänner 1998 in Kraft und sind auf Sachverhalte anzuwenden, die nach dem 31. Dezember 1997 verwirklicht wurden.
 (2) § 2 Abs. 6 entfällt für Leistungen, die nach dem 30. Juni 1998 erbracht werden.
 (3) § 5 tritt mit 1. November 2003 in Kraft. Beihilfen- und Ausgleichzahlungserklärungen, die nach dem 31. Oktober 2003 von den Einreichstellen weitergeleitet werden, sind dem Finanzamt für Gebühren und Verkehrsteuern in Wien zu übermitteln.
 (4) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 90/2005 ist auf Zeiträume anzuwenden, die nach dem 31. Dezember 2003 liegen.
+(5) § 1 Abs. 1 tritt mit 1. März 2014 in Kraft. § 1 Abs. 1 in der Fassung BGBl. II Nr. 90/2005 ist weiterhin auf Sachverhalte anzuwenden, die nach § 1 Abs. 2 des Gesundheits- und Sozialbereich-Beihilfengesetzes, BGBl. Nr. 746/1996 in der Fassung von BGBl. I Nr. 105/2004 zu behandeln sind. § 1 Abs. 2 tritt mit 1. Jänner 2014 außer Kraft. § 1 Abs. 3 ist rückwirkend auf Sachverhalte anzuwenden, die nach dem 1. Jänner 2011 verwirklicht wurden und bis Kundmachung dieser Verordnung noch nicht mit rechtskräftigem Bescheid erledigt worden sind.
