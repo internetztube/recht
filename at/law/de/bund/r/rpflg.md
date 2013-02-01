@@ -204,7 +204,7 @@ language_status: "official"
 (3) Die Ermittlung des Wertes nach Abs. 2 Z 1 lit. a hat nach § 167 AußStrG zu erfolgen. Wird eine Bewertung zum Verkehrswert (§ 167 Abs. 1 AußStrG) oder nach dem Liegenschaftsbewertungsgesetz (§ 167 Abs. 2 AußStrG) vorgenommen, ist der so ermittelte Wert zu Grunde zu legen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40105091","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40147069","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
 
 **Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten**
 § 19. (1) Der Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten umfasst:
@@ -214,7 +214,7 @@ language_status: "official"
 - 4. Verfahren über den gesetzlichen Unterhaltsanspruch volljähriger Kinder.
 (2) Dem Richter bleiben vorbehalten:
 - 1. Verfahren über die Abstammung, Ehelicherklärung, Erklärung der Ehemündigkeit, Entscheidung über das Vorliegen der notwendigen Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit, Genehmigung eines Pflegevertrages, Bewilligung der Annahme an Kindes statt sowie deren Widerruf oder Aufhebung;
-- 2. Verfahren zur Regelung und zur Entziehung einzelner oder aller aus den familienrechtlichen Beziehungen erfließenden rein persönlichen Rechte und Pflichten - ausgenommen die Aufnahme von und die Entscheidung über Vereinbarungen über den persönlichen Verkehr eines Elternteils (von Großeltern) mit seinem Kind (ihrem Enkelkind) und von Vereinbarungen der Eltern darüber, bei welchem Elternteil sich das Kind hauptsächlich aufhalten soll, oder über die Betrauung mit der Obsorge - sowie die Verfahren zur Ersetzung von Einwilligungen und Zustimmungen;
+- 2. Verfahren zur Regelung und zur Entziehung einzelner oder aller aus den familienrechtlichen Beziehungen erfließenden rein persönlichen Rechte und Pflichten, insbesondere über die Obsorge und die persönlichen Kontakte, sowie Verfahren zur Ersetzung von Einwilligungen und Zustimmungen.
 - 3. die Genehmigung von Vertretungshandlungen oder Einwilligungserklärungen gesetzlicher Vertreter, ausgenommen die Genehmigung von Unterhaltsvereinbarungen;
 - 4. die Überwachung der Anlegung, der Verwaltung und der Veränderung am Stand des Vermögens eines Minderjährigen oder sonstigen Pflegebefohlenen, wenn der in sinngemäßer Anwendung des § 18 Abs. 3 ermittelte Wert des Vermögens 100 000 Euro übersteigt;
 - 5. Verfahren zur Bestellung oder Enthebung
