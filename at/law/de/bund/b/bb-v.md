@@ -86,14 +86,15 @@ Rohrleitungen, durch die bei vorhersehbaren Störungen das Leben oder die Gesund
 (3) Sofern es die Sicherheit von Personen erfordert oder es aus Gründen des Umweltschutzes erforderlich ist, sind Bergbauanlagen einzuzäunen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40070921","since":"2005-11-11"} -->
+<!-- {"label":"§ 8","id":"NOR40144977","since":"2013-02-01","amended_by":"BGBl. II Nr. 437/2012"} -->
 
 **Aufzeichnungen**
 § 8. (1) Alle Aufzeichnungen (§§ 6, 18 Abs. 1, 22 Abs. 3, 32 Abs. 5, 33 Abs. 7, 35 Abs. 2, 38 Abs. 4, 39, 40, 52 Abs. 1), Bücher (§§ 49 und 59) und sonstigen Dokumente (§§ 11, 15, 22 Abs. 2, 24, 30 Abs. 4) können auch automationsunterstützt geführt werden. Die gespeicherten Daten sind der Behörde auf Verlangen in einer technischen Form, welche die Behörde zu empfangen in der Lage ist, zu übermitteln.
 (2) Für die Aufbewahrung von Aufzeichnungen gilt Folgendes:
 - 1. Aufzeichnungen nach §§ 6, 18 Abs. 1, 22 Abs. 3 und 38 Abs. 4 sind sieben Jahre aufzubewahren.
 - 2. Aufzeichnungen nach §§ 35 Abs. 2 und 52 Abs. 1 sind bis zum Abschluss der Tätigkeiten aufzubewahren.
-- 3. Sämtliche anderen in dieser Verordnung genannten Aufzeichnungen sind bis zum Ausscheiden der entsprechenden Anlagen aufzubewahren.
+- 3. Für die Aufbewahrung des Bohrlochbildes (§ 40a) eines verfüllten Bohrloches einer Bohrung oder einer Sonde gelten die Bestimmungen des Mineralrohstoffgesetzes über die Aufbewahrung des Bergbaukartenwerkes.
+- 4. Sämtliche anderen in dieser Verordnung genannten Aufzeichnungen sind bis zum Ausscheiden der entsprechenden Anlagen aufzubewahren.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40144980","since":"2012-12-14","amended_by":"BGBl. II Nr. 437/2012"} -->
@@ -421,6 +422,22 @@ Erforderlichenfalls ist es zu ändern. Über die Gasschutzübungen sind Aufzeich
 **Bohrergebnisse**
 § 40. Die petrographische und geologische Art der durchbohrten Schichten ist kontinuierlich festzustellen. Hierüber sind Aufzeichnungen zu führen.
 
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40144981","since":"2013-02-01","amended_by":"BGBl. II Nr. 437/2012"} -->
+
+**Bohrlochbild**
+§ 40a. Der Bergbauberechtigte hat für jede Bohrung ein Bohrlochbild (Längsschnitt) anzufertigen und auf aktuellem Stand zu halten, dem Folgendes zu entnehmen ist:
+- 1. die Bezeichnung der Bohrung,
+- 2. die Koordinaten und die Höhe des Ansatzpunktes der Bohrung; die Koordinaten des Ansatzpunktes der Bohrung haben sich auf das System der Landesvermessung (3-Grad-Streifen-Systeme der Gauß-Krüger-Projektion mit den Bezugsmeridianen 28, 31 und 34 Grad östlich von Ferro) zu beziehen, wobei die Koordinaten in Metern auf zwei Dezimalstellen anzugeben sind, und die Höhenangaben (Höhe des Ansatzpunktes der Bohrung) haben sich auf den Bezugshorizont der Landesvermessung zu beziehen (Höhe über Adria), wobei die Höhe in Metern auf zwei Dezimalstellen anzugeben sind;
+- 3. der Zweck der Bohrung,
+- 4. der Zeitpunkt des Beginns und des Endes der Bohrung,
+- 5. der Bohrlochverlauf in seiner vollen Länge nach Neigung und Richtung (Azimut),
+- 6. die Teufe, petrographische und geologische Art, Beschaffenheit und Mächtigkeit der erbohrten Gebirgsschichten,
+- 7. die Bohrlochdurchmesser sowie Durchmesser und Absetzteufe der Verrohrungen,
+- 8. die Lage der Zementations- und Perforationsstrecken,
+- 9. die Bereiche mit Wasserzuflüssen, Verlusten von Zirkulationsmedien, Öl- oder Gasanzeichen sowie andere sicherheitstechnisch bedeutsame Bereiche,
+- 10. der Zeitpunkt und die Art der Verfüllung.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40070953","since":"2005-11-11"} -->
 
@@ -519,11 +536,11 @@ wiederkehrend;
 (3) Die in Abs. 1 und 2 genannten Prüfungen haben durch eine geeignete und fachkundige Person zu erfolgen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40070961","since":"2005-11-11"} -->
+<!-- {"label":"§ 49","id":"NOR40144978","since":"2013-02-01","amended_by":"BGBl. II Nr. 437/2012"} -->
 
 **Sondenbuch**
 § 49. (1) Der Bergbauberechtigte hat für jede Sonde ein Sondenbuch anzulegen und auf aktuellem Stand zu halten. Das Sondenbuch dient der Dokumentation der Sonde und hat insbesondere folgende Unterlagen und Nachweise zu enthalten:
-- 1. ein Bohrlochbild gemäß § 43 oder § 44 der Markscheideverordnung, BGBl. II Nr. 69/2001, in der jeweils geltenden Fassung;
+- 1. ein Bohrlochbild (§ 40a);
 - 2. einen vollständigen Plan der Ausrüstung des Bohrloches mit den zugehörigen Werkstoffangaben;
 - 3. Aufzeichnungen über Betriebsdrücke sowie Art und Menge der geförderten oder eingeleiteten Medien;
 - 4. Angaben über Zeitpunkt, Art und Umfang der an der Sonde durchgeführten Arbeiten;
