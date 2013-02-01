@@ -1504,7 +1504,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 § 66. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt, der nach § 58 Abs. 6 berufen ist, die Beitragsforderung rechtlich geltend zu machen. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412) gegeben.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40119799","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 67","id":"NOR40150987","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Haftung für Beitragsschuldigkeiten.**
 § 67. (1) Wenn mehrere Dienstgeber im Einvernehmen dieselbe Person, wenn auch gegen gesondertes Entgelt, in einer die Pflichtversicherung begründenden Weise beschäftigen, haften sie zur ungeteilten Hand für die Beiträge, denen das Gesamtentgelt zugrunde zu legen ist.
@@ -1518,8 +1518,8 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 - 3. eine Person mit wesentlichem Einfluß auf die Geschäftsführung des Betriebsvorgängers (zB Geschäftsführer, leitender Angestellter, Prokurist) über, so haftet dieser Betriebsnachfolger ohne Rücksicht auf das dem Betriebsübergang zugrunde liegende Rechtsgeschäft wie ein Erwerber gemäß Abs. 4, solange er nicht nachweist, daß er die Beitragsschulden nicht kannte bzw. trotz seiner Stellung im Betrieb des Vorgängers nicht kennen konnte.
 (7) Angehörige gemäß Abs. 6 Z 1 sind:
 - 1. der Ehegatte/die Ehegattin oder der/die eingetragene PartnerIn;
-- 2. die Verwandten in gerader Linie und die Verwandten zweiten und dritten Grades in der Seitenlinie, und zwar auch dann, wenn die Verwandtschaft auf einer unehelichen Geburt beruht;
-- 3. die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie, und zwar auch dann, wenn die Schwägerschaft auf einer unehelichen Geburt beruht;
+- 2. die Verwandten in gerader Linie und die Verwandten zweiten und dritten Grades in der Seitenlinie;
+- 3. die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie;
 - 4. die Wahl(Pflege)eltern und die Wahl(Pflege)kinder;
 - 5. der Lebensgefährte;
 - 6. unbeschadet der Z 2 die im § 32 Abs. 2 der Insolvenzordnung genannten Personen.
@@ -2547,7 +2547,7 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 (5) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die im Abs. 2 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40146953","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 123","id":"NOR40150988","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Anspruchsberechtigung für Angehörige.**
 § 123. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -2556,9 +2556,8 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 13/1962)
 (2) Als Angehörige gelten:
 - 1. der/die Ehegatte/Ehegattin oder eingetragene Partner/Partnerin;
-- 2. die ehelichen Kinder, die legitimierten Kinder und Wahlkinder;
-- 3. die unehelichen Kinder einer weiblichen Versicherten;
-- 4. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
+- 2. die Kinder und die Wahlkinder;
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 86/2013)
 - 5. die Stiefkinder und Enkel, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben;
 - 6. die Pflegekinder, wenn sie vom Versicherten unentgeltlich verpflegt werden oder das Pflegeverhältnis auf einer behördlichen Bewilligung beruht.
 Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
@@ -3828,14 +3827,13 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 20/1994)
 
 ## § 227a
-<!-- {"label":"§ 227a","id":"NOR40060045","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 227a","id":"NOR40150990","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Ersatzzeiten für Zeiten der Kindererziehung aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005**
 § 227a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes. Im Fall einer Mehrlingsgeburt verlängert sich diese Frist auf 60 Kalendermonate.
 (2) Als Kind im Sinne des Abs. 1 gelten:
-- 1. die ehelichen und die legitimierten Kinder des (der) Versicherten;
-- 2. die unehelichen Kinder einer weiblichen Versicherten;
-- 3. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
+- 1. die Kinder der versicherten Person;
+(Anm.: Z 2 und 3 aufgehoben durch BGBl. I Nr. 86/2013)
 - 4. die Stiefkinder;
 - 5. die Wahlkinder;
 - 6. die Pflegekinder, sofern die Übernahme der unentgeltlichen Pflege nach dem 31. Dezember 1987 erfolgte.
@@ -4301,16 +4299,15 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 101/2000)
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR40147018","since":"2012-06-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 252","id":"NOR40150991","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Kinder**
 § 252. (1) Als Kinder gelten bis zum vollendeten 18. Lebensjahr:
-- 1. die ehelichen, die legitimierten Kinder und die Wahlkinder der Versicherten;
-- 2. die unehelichen Kinder einer weiblichen Versicherten;
-- 3. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
+- 1. die Kinder und die Wahlkinder der versicherten Person;
+(Anm.: Z 2 und 3 aufgehoben durch BGBl. I Nr. 86/2013)
 - 4. die Stiefkinder;
 - 5. die Enkel.
-Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben, die in Z. 5 genannten Personen überdies nur dann, wenn sie gegenüber dem Versicherten im Sinne des § 141 ABGB unterhaltsberechtigt sind und sie und der Versicherte ihren Wohnsitz im Inland haben. Die ständige Hausgemeinschaft besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
+Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben, die in Z. 5 genannten Personen überdies nur dann, wenn sie gegenüber dem Versicherten im Sinne des § 232 ABGB unterhaltsberechtigt sind und sie und der Versicherte ihren Wohnsitz im Inland haben. Die ständige Hausgemeinschaft besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
 (2) Die Kindeseigenschaft besteht auch nach der Vollendung des 18. Lebensjahres, wenn und solange das Kind
 - 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
   - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
@@ -7048,7 +7045,7 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 (4) Jene Stellen, die zur Durchführung der im § 264 Abs. 5 genannten Rechtsvorschriften zuständig sind, gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension oder Pension für hinterbliebene eingetragene PartnerInnen als Versicherungsträger im Sinne des § 321.
 
 ## § 459d
-<!-- {"label":"§ 459d","id":"NOR40071040","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 459d","id":"NOR40150992","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Mitwirkung bei der Feststellung von Kindererziehungszeiten**
 § 459d. (1) Die Niederösterreichische Gebietskrankenkasse als Kompetenzzentrum nach § 24 Abs. 3 KBGG hat zum Zweck der Feststellung von Ersatzzeiten nach § 227a dieses Bundesgesetzes (§ 116a GSVG, § 107a BSVG) bzw. der Pflichtversicherung in der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. g dieses Bundesgesetzes (§ 3 Abs. 3 Z 4 GSVG, § 4a Z 4 BSVG) folgende Daten an den Hauptverband zu übermitteln:
@@ -7057,7 +7054,7 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 - 3. Namen, Wohnadressen, Geschlecht und Versicherungsnummern der nicht Kinderbetreuungsgeld beziehenden Elternteile;
 - 4. Zeitpunkt des Beginnes des Kinderbetreuungsgeldbezuges;
 - 5. Zeitpunkt der Beendigung des Kinderbetreuungsgeldbezuges einschließlich der Gründe hiefür;
-- 6. Angabe über die Ehelichkeit oder Unehelichkeit der in Z 2 genannten Personen;
+(Anm.: Z 6 aufgehoben durch BGBl. I Nr. 86/2013)
 - 7. Angabe über Höhe und Dauer einer dem Kinderbetreuungsgeld gleichartigen ausländischen Leistung einschließlich des beziehenden Elternteiles;
 - 8. Angabe über das Vorliegen einer Mehrlingsgeburt;
 - 9. Angabe über das Vorliegen einer AlleinerzieherInneneigenschaft;
