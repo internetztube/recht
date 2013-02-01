@@ -13,7 +13,7 @@ language_status: "official"
 # FinanzOnline-Erklärungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40147232","since":"2013-01-01","amended_by":"BGBl. II Nr. 40/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40147233","since":"2013-02-01","amended_by":"BGBl. II Nr. 40/2013"} -->
 
 § 1. (1) Die elektronische Übermittlung der Umsatzsteuervoranmeldung, der Zusammenfassenden Meldung, der Einkommen-, Körperschaft- und Umsatzsteuererklärung, der Stiftungseingangssteuererklärung sowie der Steuererklärung zur Feststellung von Einkünften hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 (2) Die elektronische Übermittlung der in § 44 Abs. 1 und 3 EStG 1988 genannten Unterlagen hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
@@ -25,7 +25,8 @@ language_status: "official"
 - 5. §§ 23 Abs. 9, 31 Abs. 3, 38 Abs. 6, 41 Abs. 5 und § 46 Abs. 5 Mineralölsteuergesetz 1995,
 - 6. § 7 Abs. 1 des Stabilitätsabgabegesetz,
 - 7. § 9 Abs. 4 Altlastensanierungsgesetz,
-- 8. § 5 Privatstiftungsgesetz
+- 8. § 5 Privatstiftungsgesetz,
+- 9. § 96 Abs. 3 Einkommensteuergesetz 1988
 hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden.
 (4) Die elektronische Übermittlung der Anträge auf Erstattung von Vorsteuerbeträgen in einem anderen Mitgliedstaat gemäß § 21 Abs. 11 UStG 1994 hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Entscheidung gemäß § 21 Abs. 11 letzter Satz UStG 1994 über die Weiterleitung des Antrages hat im Verfahren FinanzOnline zu erfolgen. Sollte im Zeitpunkt der Entscheidung die Teilnahme des Empfängers an FinanzOnline nicht gegeben sein, so ist die Entscheidung physisch zuzustellen.
 (5) (Anm.: Tritt mit 1.7.2013 in Kraft.)
