@@ -380,10 +380,10 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 § 35b. Der Versicherer kann den Betrag einer fälligen Prämienforderung oder einer anderen ihm aus dem Vertrag zustehenden Forderung von der ihm nach diesem Vertrag obliegenden Leistung abziehen, auch wenn er die Leistung nicht dem Versicherungsnehmer, sondern einem Dritten schuldet.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12026454","since":"1959-04-06"} -->
+<!-- {"label":"§ 36","id":"NOR40144619","since":"2013-02-01","amended_by":"BGBl. I Nr. 12/2013"} -->
 
-§ 36. (1) Erfüllungsort für die Entrichtung der Prämie ist der jeweilige Wohnsitz des Versicherungsnehmers; der Versicherungsnehmer hat jedoch die Prämie auf seine Gefahr und seine Kosten dem Versicherer zu übermitteln.
-(2) Hat der Versicherungsnehmer die Versicherung in seinem Gewerbebetrieb genommen, so tritt, wenn er seine gewerbliche Niederlassung an einem anderen Ort hat, der Ort der Niederlassung an die Stelle des Wohnsitzes.
+§ 36. (1) Erfüllungsort für die Entrichtung der Prämie ist der jeweilige Wohnsitz des Versicherungsnehmers; der Versicherungsnehmer hat jedoch die Prämie auf seine Gefahr und seine Kosten dem Versicherer zu übermitteln. Eine Übermittlung gilt als rechtzeitig, wenn der Versicherungsnehmer die Zahlung bis zum Eintritt der Fälligkeit veranlasst hat und diese in der Folge beim Versicherer einlangt.
+(2) Hat der Versicherungsnehmer die Versicherung im Rahmen seines Unternehmens abgeschlossen, so tritt, wenn er seine Niederlassung an einem anderen Ort hat, der Ort der Niederlassung an die Stelle des Wohnsitzes; die Übermittlung der Prämie ist nur dann rechtzeitig, wenn die Zahlung bei Fälligkeit beim Versicherer eingelangt ist. In Ansehung der Rechtsfolgen nach §§ 38 Abs. 2 und 39 Abs. 2 gilt die Frist als gewahrt, wenn die bis zum Eintritt der Fälligkeit veranlasste Zahlung in der Folge beim Versicherer einlangt.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40138460","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
