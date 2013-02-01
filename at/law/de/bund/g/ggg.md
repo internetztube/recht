@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren. Die Gebühren für Abfragen aus öffentlichen Büchern, Urkundensammlungen sowie einsichtsfähigen Registern und anderen IT-Anwendungen aus dem Tarif sind so zu bemessen, dass sie wenigstens die laufenden Kosten sowie einen angemessenen Zuschlag zu den Wartungs-, Sicherungs- und Weiterentwicklungskosten decken.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40144779","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2013"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40144789","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
 
 **Entstehung der Gebührenpflicht**
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -39,8 +39,8 @@ language_status: "official"
     - cc) für das Schuldenregulierungsverfahren vor dem Bezirksgericht mit der Zustellung des im § 14a Abs. 1 GEG angeführten Beschlusses an den Masseverwalter, im Fall der Bestätigung des Sanierungs- oder Zahlungsplans mit der Verkündung dieses Beschlusses oder – bei unterbliebener Verkündung – mit dessen Zustellung an den Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners mit der Zustellung des jeweiligen Beschlusses an diesen;
     - dd) für das Reorganisationsverfahren mit der Zustellung des Aufhebungs- oder Einstellungsbeschlusses an den Schuldner (§§ 12 und 13 URG);
   - g) für die Verlassenschaftsabhandlung mit dem Zeitpunkt der Abgabe des Einantwortungsbeschlusses an die Geschäftsstelle zur Ausfertigung;
-  - h) für die in der Tarifpost 12 lit. a bis c, f, g und i angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach § 55a Abs. 2 EheG oder einem anderen Vergleich über einen im Verfahren außer Streitsachen geltend zu machenden Anspruch mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
-  - i) für die in der Tarifpost 12 lit. d angeführten außerstreitigen Verfahren mit deren Beendigung, für das in der Tarifpost 12 lit. h Z 1 angeführte Verfahren mit Zustellung des Bestellungsbeschlusses an die Partei, für das in Tarifpost 12 lit. h Z 2 angeführte weitere Verfahren nach Ablauf von sechs Monaten ab Zustellung des Bestellungsbeschlusses beziehungsweise jeweils nach dem Ablauf der weiteren zwölf Monate;
+  - h) für die in der Tarifpost 12 lit. a bis c, f, g und j angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach § 55a Abs. 2 EheG oder einem anderen Vergleich über einen im Verfahren außer Streitsachen geltend zu machenden Anspruch mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
+  - i) für die in der Tarifpost 12 lit. d angeführten außerstreitigen Verfahren mit deren Beendigung, für das in der Tarifpost 12 lit. h Z 1 angeführte Verfahren mit Zustellung des Bestellungsbeschlusses an die Partei, für das in Tarifpost 12 lit. h Z 2 angeführte weitere Verfahren nach Ablauf von sechs Monaten ab Zustellung des Bestellungsbeschlusses beziehungsweise jeweils nach dem Ablauf der weiteren zwölf Monate; für das in der Tarifpost 12 lit. i Z 1 angeführte Verfahren mit Beauftragung der Familiengerichtshilfe, für das in Tarifpost 12 lit. i Z 2 angeführte weitere Verfahren nach Ablauf von drei Monaten ab Beauftragung der Familiengerichtshilfe beziehungsweise jeweils nach dem Ablauf der weiteren drei Monate;
   - j) für die in der Tarifpost 12a sowie die in der Anmerkung 3 zur Tarifpost 13 angeführten Rechtsmittelgebühren mit der Überreichung der Rechtsmittelschrift;
 - 2. bei Eingabengebühren mit der Überreichung der Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift;
 - 3. bei Gebühren für Entscheidungen über Unterhaltsansprüche sowie für Entscheidungen nach Tarifpost 7 lit. c im außerstreitigen Verfahren mit der Zustellung der Entscheidung an den Unterhaltsschuldner beziehungsweise an den gesetzlichen Vertreter, im Falle eines Unterhaltsvergleichs mit der Beurkundung durch das Gericht;
@@ -330,7 +330,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 § 27. Zahlungspflichtig sind der Antragsteller sowie jede Person, deren Unterschrift beglaubigt oder deren Erklärung beurkundet wird.
 
 ## Art. 1 § 28
-<!-- {"label":"Art. 1 § 28","id":"NOR40114078","since":"2010-07-01","amended_by":"BGBl. I Nr. 137/2009"} -->
+<!-- {"label":"Art. 1 § 28","id":"NOR40144788","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
 
 **VI. Pauschalgebühren für sonstige Geschäfte des außerstreitigen Verfahrens**
 § 28. Zahlungspflichtig sind:
@@ -343,7 +343,8 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 - 7. bei Verfahren nach dem Privatstiftungsgesetz der Antragsteller, bei amtswegig eingeleiteten Verfahren derjenige, der die Amtshandlung veranlasst hat oder in dessen Interesse sie stattfindet;
 - 8. bei Verfahren über die Abstammung oder Nichtabstammung der Antragsteller; ist der Antragsteller jedoch minderjährig, entfällt eine Zahlungspflicht nach Tarifpost 12 lit. b Z 2;
 - 9. bei Bestellung eines Kinderbeistands nach § 104a AußStrG jede Partei; den Minderjährigen trifft jedoch keine Gebührenpflicht;
-- 10. in allen übrigen Fällen die Antragsteller.
+- 10. bei Beauftragung der Familiengerichtshilfe nach § 106b AußStrG jede Partei; den Minderjährigen trifft jedoch keine Gebührenpflicht;
+- 11. in allen übrigen Fällen die Antragsteller.
 
 ## Art. 1 § 29
 <!-- {"label":"Art. 1 § 29","id":"NOR40097941","since":"2009-01-01","amended_by":"BGBl. I Nr. 68/2008"} -->
@@ -388,7 +389,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren zusätzlich zu den Änderungen nach Abs. 1 jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40149901","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2013"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40149902","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -535,7 +536,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 5. Die Gebührenpflicht wird dadurch nicht berührt, daß die Entscheidung aufgehoben wird. Die Entscheidungsgebühr ist nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung eine neue Entscheidung gefällt wird.
 6. Wird ein rechtskräftig zuerkannter (verglichener) Unterhaltsbetrag später herabgesetzt oder aberkannt, so findet eine Rückzahlung der Gebühren für die Entscheidungen, mit denen der Unterhalt früher festgesetzt wurde, nicht statt.
 7. Neben den Entscheidungs- und Vergleichsgebühren nach Tarifpost 7 sind in Pflegschafts-, Sachwalterschafts- und Unterhaltssachen mit Ausnahme der in Anmerkung 3a zur Tarifpost 12 sowie der in Tarifpost 12a angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten. Tarifpost 12a ist auch auf Unterhaltsvorschusssachen anzuwenden.
-8. Entscheidungen über die Bestätigung der Pflegschaftsrechnung nach der Tarifpost 7 lit. c Z 2 sind auf Antrag der Partei gebührenfrei, wenn aus der Pflegschaftsrechnung als einziges Vermögen Sparguthaben bis zu 4 202 Euro ersichtlich sind und die ausgewiesenen jährlichen Einkünfte (§§ 266, 276 ABGB) 12 607 Euro nicht übersteigen.
+8. Entscheidungen über die Bestätigung der Pflegschaftsrechnung nach der Tarifpost 7 lit. c Z 2 sind auf Antrag der Partei gebührenfrei, wenn aus der Pflegschaftsrechnung als einziges Vermögen Sparguthaben bis zu 4 202 Euro ersichtlich sind und die ausgewiesenen jährlichen Einkünfte (§§ 229, 276) 12 607 Euro nicht übersteigen.
 | Tarif-post | Gegenstand | Höhe der Gebühren |
 | 8 | B. Verlassenschaftsabhandlungen |
 | Pauschalgebühren für Verlassenschaftsabhandlungen | 5 vT des reinen Nachlaßvermögens, mindestens jedoch 68 Euro |
@@ -768,7 +769,7 @@ Zu Z IV:
 | 5. Regelung der Rechte der Teilhaber einer gemeinschaftlichen Sache nach §§ 835, 836 ABGB, | 244 Euro |
 | 6. Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98 ABGB), | 244 Euro |
 | 7. Anträge auf Feststellung der Rechtmäßigkeit gesonderter Wohnungnahme (§ 92 ABGB), | 74 Euro |
-| 8. Annahme an Kindesstatt (§§ 179 ff ABGB); | 74 Euro |
+| 8. Annahme an Kindesstatt (§ 191 ff ABGB); | 74 Euro |
 | c) | 1. Erklärung der Ehemündigkeit (§ 1 Abs. 2 EheG), | 37 Euro |
 | 2. Todeserklärung und Beweisführung des Todes, | 74 Euro |
 | 3. Kraftloserklärung von Urkunden, | 74 Euro |
@@ -782,11 +783,14 @@ Zu Z IV:
 | 4. Verfahren vor dem Handelsgericht Wien gemäß § 20 des Wertpapierbereinigungsgesetzes; | vom Nennbetrag des Wertpapiers | 1,5 vH |
 | e) Verfahren nach dem Privatstiftungsgesetz; | 402 Euro |
 | f) Verfahren zur gerichtlichen Bestellung eines Schiedsrichters (§ 587 ZPO), über die Ablehnung eines Schiedsrichters (§ 589 Abs. 3 ZPO) und über die Beendigung des Amtes eines Schiedsrichters (§ 590 ZPO); | 402 Euro |
-| g) Besuchsverfahren und Verfahren über Anträge nach § 178 ABGB; | 122 Euro |
+| g) Verfahren über die persönlichen Kontakte und Verfahren über Anträge nach § 189 ABGB; | 122 Euro |
 | h) Verfahren nach dem § 104a AußStrG: |
 | 1. für die ersten sechs Monate ab Bestellung eines oder mehrerer Kinderbeistände | 420 Euro je Partei |
 | 2. für jede weiteren begonnenen zwölf Monate Verfahrensdauer | weitere 263 Euro je Partei |
-| i) sonstige Anträge in außerstreitigen Verfahren (ausgenommen Verfahren nach dem UbG, nach dem HeimAufG sowie Verfahren über die Sachwalterschaft für behinderte Personen und Verfahren über die Obsorge minderjähriger Personen). | 244 Euro |
+| i) Verfahren nach dem § 106b AußStrG: |
+| 1. für die ersten drei Monate ab Beauftragung der Familiengerichtshilfe als Besuchsmittler | 200 Euro je Partei |
+| 2. für jede weiteren begonnenen drei Monate Verfahrensdauer bis zum Abschluss der Tätigkeit des Besuchsmittlers den Parteien gegenüber | weitere 200 Euro je Partei |
+| j) sonstige Anträge in außerstreitigen Verfahren (ausgenommen Verfahren nach dem UbG, nach dem HeimAufG sowie Verfahren über die Sachwalterschaft für behinderte Personen und Verfahren über die Obsorge minderjähriger Personen). | 244 Euro |
 **Anmerkungen**
 1. Die Pauschalgebühren nach Tarifpost 12 sind ohne Rücksicht darauf zu entrichten, ob der Antrag bewilligt, abgewiesen oder zurückgezogen wird. Neben den Pauschalgebühren nach den Tarifposten 12 und 12a sind – mit Ausnahme der in der Anmerkung 3 erwähnten Gebühr für die Vereinbarung nach § 55a Abs. 2 EheG sowie der in der Anmerkung 3a festgelegten Vergleichsgebühr und der in Anmerkung 2a zur Tarifpost 1 vorgesehenen Vergleichsgebühr – keine weiteren Gerichtsgebühren zu entrichten.
 2. Die Pauschalgebühr nach Tarifpost 12 lit. a Z 1 ist für einen Antrag nach § 98 EheG nicht zu entrichten, wenn dieser in einem Verfahren über die Scheidung einer Ehe nach § 55a EheG gestellt wird.
@@ -795,9 +799,11 @@ Zu Z IV:
 3a. Für sonstige Vereinbarungen in einem außerstreitigen Verfahren, deren Gegenstand bei selbständiger Geltendmachung einem anderen außerstreitigen Verfahren zuzuordnen wäre, ist zusätzlich die für das andere außerstreitige Verfahren vorgesehene Pauschal- oder gegebenenfalls Vergleichsgebühr zu entrichten; die für das Außerstreitverfahren, in dem die Vereinbarung geschlossen wurde, entrichtete oder zu entrichtende Pauschalgebühr ist dabei nicht einzurechnen. Dies gilt sinngemäß auch, wenn die Vereinbarung in einem streitigen Verfahren oder als prätorischer Vergleich geschlossen wird.
 4. Wird eine der in Tarifpost 12 lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist eine Gebühr von 122 Euro zu entrichten.
 5. Mit der Pauschalgebühr nach Tarifpost 12 lit. e sind Eintragungsgebühren nach Tarifpost 10 nicht abgegolten.
-6. Die Gebühr nach TP 12 lit. g ist für einen Antrag auf Regelung des Besuchsrechts zu entrichten. Sie ist auch für einen Antrag auf Änderung einer bestehenden Regelung und für einen Antrag auf Durchsetzung zu entrichten.
-7. Die Gebühr nach TP 12 lit. g ist für einen Antrag auf Durchsetzung einer bestehenden Regelung des Besuchsrechts dann nicht zu entrichten, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte. Dasselbe gilt für Anträge nach § 178 Abs. 1 und 2 ABGB, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte.
-- 8. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 12 lit. h wird dadurch nicht berührt, dass die Entscheidung über die Bestellung des Kinderbeistands mit einem Rechtsmittel angefochten wird. Wird die Bestellung eines Kinderbeistands aufgrund eines Rechtmittels aufgehoben, so ist die entrichtete Gebühr rückzuerstatten.
+6. Die Gebühr nach Tarifpost 12 lit. g ist für einen Antrag auf Regelung der persönlichen Kontakte zu entrichten. Bezieht sich der Antrag auf mehrere Kinder, so ist ein Mehrbetrag in sinngemäßer Anwendung des § 19a zu entrichten. Die Gebühr ist auch für einen Antrag auf Änderung einer bestehenden Regelung und für einen Antrag auf Durchsetzung zu entrichten.
+7. Die Gebühr nach Tarifpost 12 lit. g ist für einen Antrag auf Durchsetzung einer bestehenden Regelung der persönlichen Kontakte dann nicht zu entrichten, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte. Dasselbe gilt für Anträge nach § 190 ABGB, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte.
+8. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 12 lit. h wird dadurch nicht berührt, dass die Entscheidung über die Bestellung des Kinderbeistands mit einem Rechtsmittel angefochten wird. Wird die Bestellung eines Kinderbeistands aufgrund eines Rechtsmittels aufgehoben oder stellt sich heraus, dass die Tätigkeit der Familiengerichtshilfe als Besuchsmittler früher geendet hat, so ist die zuviel entrichtete Gebühr rückzuerstatten.
+9. Endet die Bestellung eines Kinderbeistands oder die Beauftragung der Familiengerichtshilfe als Besuchsmittler nach Tarifpost 12 lit. h Z 1 oder lit. i Z 1 innerhalb der ersten zwei Wochen nach Bestellung bzw. Beauftragung, so ermäßigt sich die Pauschalgebühr nach Tarifpost 12 lit. h oder i auf ein Viertel.
+10. Die Pauschalgebühr nach Tarifpost 12 lit. h und i ist jeweils nur einmal zu entrichten, wenn ein Kinderbeistand oder Besuchsmittler für mehrere Kinder eingesetzt wird oder wenn in einem Verfahren mehrere Kinderbeistände oder Besuchsmittler eingesetzt werden.
 **IVa. Rechtsmittelgebühren in den unter II. bis IV. angeführten Verfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 12a | Pauschalgebühren a) für das Rechtsmittelverfahren zweiter Instanz (Rekursverfahren) | das Doppelte der für das Verfahren erster Instanz vorgesehenen Pauschalgebühren |
