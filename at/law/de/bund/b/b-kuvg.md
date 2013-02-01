@@ -829,7 +829,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40146680","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 56","id":"NOR40151014","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -837,9 +837,8 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 - 2. an dem in einem Grenzort (§ 1 Abs. 4) befindlichen Wohnsitz des Versicherten aufhält.
 (2) Als Angehörige gelten:
 - 1. der/die Ehegatte/Ehegattin oder eingetragene Partner/Partnerin;
-- 2. die ehelichen Kinder, die legitimierten Kinder und Wahlkinder;
-- 3. die unehelichen Kinder einer weiblichen Versicherten;
-- 4. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
+- 2. die Kinder und die Wahlkinder;
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 86/2013)
 - 5. die Stiefkinder und Enkel, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben;
 - 6. die Pflegekinder, wenn sie vom Versicherten unentgeltlich verpflegt werden oder das Pflegeverhältnis auf einer behördlichen Bewilligung beruht.
 Die ständige Hausgemeinschaft im Sinne der Z 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
@@ -1467,17 +1466,16 @@ ihrer Versehrtenrente oder der Summe ihrer Versehrtenrenten.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Versehrtenrenten nach diesem Bundesgesetz entsprechend anzuwenden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40146683","since":"2012-06-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 105","id":"NOR40151015","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Kinderzuschuß**
 § 105. (1) Schwerversehrten wird für jedes Kind bis zum vollendeten 18. Lebensjahr ein Kinderzuschuß im Ausmaß von 10 v. H. der Versehrtenrente gewährt. Für die Dauer eines Anspruches auf Kinderzuschuß für ein im Abs. 2 zweiter Satz bezeichnetes Kind gebührt für dieses Kind, wenn es gleichzeitig als Kind im Sinne des Abs. 2 erster Satz gilt, aus diesen Gründen kein weiterer Kinderzuschuß. Der sich aus der Summe von Versehrtenrente und Zusatzrente (§ 104) ergebende Betrag des Kinderzuschusses darf den Betrag von 76,31 € nicht übersteigen. Die Rente und die Kinderzuschüsse dürfen zusammen die Bemessungsgrundlage nicht übersteigen.
 (2) Als Kinder im Sinne des Abs. 1 gelten:
-- 1. die ehelichen Kinder, die legitimierten Kinder und die Wahlkinder der Versicherten;
-- 2. die unehelichen Kinder einer weiblichen Versicherten;
-- 3. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder Anerkenntnis festgestellt ist (§ 163b ABGB);
+- 1. die Kinder und die Wahlkinder der versicherten Person;
+(Anm.: Z 2 und 3 aufgehoben durch BGBl. I Nr. 86/2013)
 - 4. die Stiefkinder;
 - 5. die Enkel.
-Die in Z 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben, die in Z 5 genannten Personen überdies nur dann, wenn sie gegenüber dem Versicherten im Sinne des § 141 ABGB unterhaltsberechtigt sind und sie und der Versicherte ihren Wohnsitz im Inland haben. Die ständige Hausgemeinschaft besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts- (Pflegschafts-)gerichtes in Pflege eines Dritten befindet.
+Die in Z 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben, die in Z 5 genannten Personen überdies nur dann, wenn sie gegenüber dem Versicherten im Sinne des § 232 ABGB unterhaltsberechtigt sind und sie und der Versicherte ihren Wohnsitz im Inland haben. Die ständige Hausgemeinschaft besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts- (Pflegschafts-)gerichtes in Pflege eines Dritten befindet.
 (3) Der Kinderzuschuss ist auch nach Vollendung des 18. Lebensjahres, jedoch nur auf besonderen Antrag zu gewähren oder weiterzugewähren, wenn und solange das Kind
 - 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
   - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
