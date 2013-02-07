@@ -18,9 +18,10 @@ language_status: "official"
 § 1. Arzneispezialitäten, die menschliches Blut enthalten oder aus menschlichem Blut hergestellt werden, dürfen vom Hersteller, Depositeur oder Arzneimittel-Großhändler nur in Verkehr gebracht werden, wenn für das verwendete Plasma ein Plasma-Master-File (PMF) vorliegt, das von der Bundesministerin für Gesundheit und Frauen, der Europäischen Arzneimittel-Agentur oder der zuständigen Behörde einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zertifiziert wurde. Dieses Zertifikat ist dem Bundesministerium für Gesundheit und Frauen vorzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40065534","since":"2005-06-23"} -->
+<!-- {"label":"§ 2","id":"NOR40147431","since":"2013-02-07","amended_by":"BGBl. II Nr. 46/2013"} -->
 
-§ 2. Zur Transfusion bestimmtes Blut oder zur Transfusion bestimmte Blutbestandteile dürfen nur in Verkehr gebracht werden, wenn die in Anhang A genannten Qualitäts- und Sicherheitsanforderungen erfüllt sind. Bei Einfuhren aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind dem Bundesministerium für Gesundheit und Frauen die nach Art. 5 der Richtlinie 2002/98/EG durch die zuständigen Behörden erteilten Genehmigungen vorzulegen.
+§ 2. (1) Zur Transfusion bestimmtes Blut oder zur Transfusion bestimmte Blutbestandteile dürfen nur in Verkehr gebracht werden, wenn die in Anhang A genannten Qualitäts- und Sicherheitsanforderungen erfüllt sind. Bei Einfuhren aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind dem Bundesministerium für Gesundheit und Frauen die nach Art. 5 der Richtlinie 2002/98/EG durch die zuständigen Behörden erteilten Genehmigungen vorzulegen.
+(2) Zur Transfusion bestimmtes Blut oder zur Transfusion bestimmte Blutbestandteile, die aus Staaten, die nicht Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, eingeführt werden, sind den im Anhang IV der Richtlinie 2002/98/EG bezeichneten Tests zu unterziehen. Weiters ist eine Untersuchung nach unspezifischen Immunaktivierungsmarkern durchzuführen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40065535","since":"2005-06-23"} -->
