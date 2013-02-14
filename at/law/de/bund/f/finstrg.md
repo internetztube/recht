@@ -2272,7 +2272,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40144972","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40148267","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2297,6 +2297,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - a) Die zum 31. Dezember 2013 beim unabhängigen Finanzsenat als Finanzstrafbehörde zweiter Instanz anhängigen Rechtsmittel sind vom Bundesfinanzgericht als Beschwerden im Sinne des Art. 130 Abs. 1 B-VG zu erledigen und wirken bereits gestellte Anträge auch gegenüber dem Bundesfinanzgericht. Die Ausfertigung von noch vor dem 1. Jänner 2014 verkündeten Rechtsmittelentscheidungen hat jedoch noch im Namen des unabhängigen Finanzsenates als Finanzstrafbehörde zweiter Instanz nach den zum 31. Dezember 2013 geltenden Verfahrensbestimmungen zu erfolgen. Nach dem 31. Dezember 2013 wirksam werdende Erledigungen des unabhängigen Finanzsenates als Finanzstrafbehörde zweiter Instanz gelten als Erledigungen des Bundesfinanzgerichtes.
 - b) Die gemäß § 71a Abs. 4 iVm § 68 zu erlassende Geschäftsverteilung für das Jahr 2014 kann bereits vor dem 1. Jänner 2014 durch den Präsidenten des Bundesfinanzgerichtes mit Wirksamkeit bis zum Inkrafttreten einer nach den Bestimmungen des Organisationsgesetzes zustande gekommenen Geschäftsverteilung provisorisch erlassen werden. Sie hat vorzusehen, dass die am 31. Dezember 2013 beim unabhängigen Finanzsenat als Finanzstrafbehörde zweiter Instanz anhängigen Rechtsmittel tunlichst denselben Personen als Richter des Bundesfinanzgerichtshofes, bei Senatszuständigkeit Senaten mit denselben Vorsitzenden zugewiesen werden.
 - c) Bis zum 31. Dezember 2013 vorgenommene Bestellungen gemäß § 67 in der vor dem Bundesgesetz BGBl. I Nr. 14/2013 geltenden Fassung gelten als für das Bundesfinanzgericht bis 31. Dezember 2017 erfolgt.
+(1t) § 254 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 tritt mit 1. Jänner 2014 in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (Anm.: Abs. 4 wurde durch Art. 2 § 2 Abs. 2 Z 2, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
