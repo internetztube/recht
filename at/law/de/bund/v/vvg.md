@@ -115,7 +115,7 @@ Die demnach zuständige Behörde entscheidet endgültig.
 § 12. Die den Verwaltungsbehörden in den Verwaltungsvorschriften eingeräumten besonderen Zwangsbefugnisse bleiben unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40139128","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40148243","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Inkrafttreten**
 § 13. (1) § 7 zweiter und dritter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 472/1995 tritt mit 1. Juli 1995 in Kraft.
@@ -124,6 +124,10 @@ Die demnach zuständige Behörde entscheidet endgültig.
 (4) § 1 Abs. 2, § 5 Abs. 4, § 10 Abs. 1 und Abs. 3 zweiter Satz, § 11 Abs. 4 und § 15 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2008 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (5) § 2 Abs. 2, § 10 Abs. 1 letzter Satz und Abs. 3 zweiter Satz, die Überschrift zu § 12, die Überschrift zu § 13, § 13 Abs. 1 und § 14 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011 treten mit 1. Jänner 2012 in Kraft.
 (6) § 1 Abs. 2 und § 10 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(7) In der Fassung des Art. 8 des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
+- 1. § 1 Abs. 2 in der Fassung der Z 3 mit 1. September 2012;
+- 2. § 1a und § 11 Abs. 2 erster Satz mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes;
+- 3. § 1 Abs. 1, § 1 Abs. 2 in der Fassung der Z 4, § 3 Abs. 2, § 7, § 10 und § 11 Abs. 4 letzter Satz mit 1. Jänner 2014; gleichzeitig tritt § 11 Abs. 2 letzter Satz außer Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40132459","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->

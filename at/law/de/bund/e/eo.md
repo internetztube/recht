@@ -4408,10 +4408,13 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 (2) § 382c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 146/1999 tritt mit 1. Jänner 2000 in Kraft.
 
 ## § 405
-<!-- {"label":"§ 405","id":"NOR40138954","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 405","id":"NOR40148269","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 § 405. (1) § 290a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 (2) § 382c Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(3) In der Fassung des Art. 12 des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
+- 1. § 1 Z 10, § 1 Z 12 in der Fassung der Z 2 und § 1 Z 14 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes;
+- 2. § 1 Z 12 in der Fassung der Z 3 mit 1. Jänner 2014.
 
 ## § 406
 <!-- {"label":"§ 406","id":"NOR40058044","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->

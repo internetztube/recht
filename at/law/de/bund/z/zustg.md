@@ -392,7 +392,7 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 § 39. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 30 bis 32 der Bundeskanzler, hinsichtlich der übrigen Bestimmungen die Bundesregierung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40124494","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 40","id":"NOR40148265","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Inkrafttreten**
 § 40. (1) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1998 in Kraft. Die §§ 1 Abs. 2, 2a samt Überschrift, 7 samt Überschrift, die Überschrift vor § 8a, die §§ 8a, 9, 10, 24 samt Überschrift, 26 Abs. 2 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft. § 1 Abs. 3, § 1a und die Überschrift zu § 10 treten mit Ablauf des 31. Dezember 1998 außer Kraft.
@@ -402,6 +402,7 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 (5) Die Bezeichnung des 1. Abschnitts, § 2 Z 2, Z 4, 5, 6 und 8 (Z 3 bis 6 neu) und Z 7 bis 9, die §§ 3 bis 5 samt Überschriften, § 7, § 9 Abs. 1 bis 3 und 6, § 10 samt Überschrift, § 12 samt Überschrift, die Bezeichnung und die Überschrift des 2. Abschnitts, § 13, § 14, § 16 Abs. 1, 3 und 4, § 17, § 18, § 19, § 20 Abs. 1 und 2, § 21 samt Überschrift, § 22 Abs. 2 bis 4, § 23 Abs. 1, 2 und 4, § 24 samt Überschrift, § 24a samt Überschrift, § 25 Abs. 1, § 26 Abs. 1, § 27 samt Überschrift, der 3. Abschnitt, die Bezeichnung des 4. Abschnitts, § 39, § 40 Abs. 5 und § 41 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2008 treten mit 1. Jänner 2008 in Kraft; gleichzeitig treten § 2 Z 3 und 7, die Überschriften nach § 8 (zum früheren § 8a) und nach § 17 (zum früheren § 17a) außer Kraft. § 37 samt Überschrift in der Fassung des Art. 4 Z 48 des Bundesgesetzes BGBl. I Nr. 5/2008 tritt mit 1. Jänner 2009 in Kraft. Die Zustelldiensteverordnung – ZustDV, BGBl. II Nr. 233/2005, gilt in ihrer am 31. Dezember 2007 geltenden Fassung weiter.
 (6) Das Vergabeverfahren gemäß § 32 Abs. 1 ist spätestens neun Monate, nachdem zumindest drei elektronische Zustelldienste zugelassen worden sind, einzuleiten. Bis zur Erteilung des Zuschlags nach § 32 Abs. 1 beträgt das den zugelassenen elektronischen Zustelldiensten zu entrichtende Entgelt für die Leistungen gemäß § 29 Abs. 1 Z 1 bis 9 die Hälfte des in den allgemeinen Geschäftsbedingungen für den reservierten Postdienst (§ 9 Abs. 1 des Postgesetzes 1997) vorgesehenen Standardtarifs für Briefsendungen; erfolgt die Versendung einer Verständigung an die Abgabestelle, erhöht sich das zu entrichtende Entgelt um den Betrag dieses Tarifs.
 (7) § 22 Abs. 3, § 27 Z 3, § 28 Abs. 2, § 29 Abs. 1 Z 10 und 11, § 33 Abs. 1 und § 35 Abs. 9 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(8) § 2 Z 1, 6 und 7, § 10 samt Überschrift, § 11 Abs. 2, § 18 Abs. 1 Z 1, § 19 samt Überschrift, § 22 Abs. 2 und 4, § 25 Abs. 1, § 27 Z 2, § 29 Abs. 1 Z 7, 8 und 11 und § 35 Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40096058","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
