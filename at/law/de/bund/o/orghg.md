@@ -88,22 +88,14 @@ language_status: "official"
 § 12. Die Bestimmungen dieses Abschnittes finden auch Anwendung, wenn der Ersatzanspruch des Rechtsträgers gegen den Nachlaß oder die Erben eines Organs geltend gemacht wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12006806","since":"1968-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40147761","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **III. ABSCHNITT**
 **Schluß- und Übergangsbestimmungen**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1968 in Kraft.
-(2) Mit dem im Abs. 1 genannten Zeitpunkt treten, soweit sich aus § 14 nicht anderes ergibt, die mit den Bestimmungen dieses Bundesgesetzes im Widerspruch stehenden Rechtsvorschriften außer Kraft. Insbesondere verlieren damit die folgenden Rechtsvorschriften, soweit sie noch in Geltung stehen, ihre Wirksamkeit:
-das Patent vom 16. Jänner 1786, JGS. Nr. 516,
-das Hofdekret vom 6. März 1789, JGS. Nr. 984,
-das Hofkammerdekret vom 1. Dezember 1834, JGS. Nr. 2675,
-die §§ 90 bis 98 der Dienstordnung für die der III. Sektion des Handelsministeriums untergeordneten Beamten vom 16. Dezember 1852, Zl. 2649, VdgBl. Nr. 100,
-§ 156 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen, RGBl. Nr. 208/1854,
-Artikel XXXVIII des Gesetzes vom 1. August 1895, RGBl. Nr. 112, betreffend die Einführung des Gesetzes über das gerichtliche Verfahren in bürgerlichen Rechtsstreitigkeiten (Zivilprozeßordnung),
-§ 89 Abs. 2 der Dienstpragmatik, RGBl. Nr. 15/1914,
-§ 97 Abs. 2 der Lehrerdienstpragmatik, RGBl. Nr. 319/1917, und
-§ 2 Abs. 2 der Vollzugsanweisung vom 2. März 1919, StGBl. Nr. 161.
-(3) Die Bestimmung des § 23 Abs. 5 des Gehaltsüberleitungsgesetzes, BGBl. Nr. 22/1947, bleibt durch dieses Bundesgesetz unberührt.
+(2) In der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
+- 1. der Titel, § 1 Abs. 1, § 3 Abs. 2, § 5, § 9 in der Fassung der Z 6, § 10 Abs. 2, § 11 Abs. 2 und 3, die Überschrift zum III. Abschnitt und § 14 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes;
+- 2. § 2 Abs. 1 und § 9 Abs. 1 und 2 in der Fassung der Z 7 mit 1. Jänner 2014.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12006807","since":"1968-01-01"} -->
