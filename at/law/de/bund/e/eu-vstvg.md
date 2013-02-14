@@ -24,7 +24,7 @@ language_status: "official"
 jedoch mit Ausnahme von Entscheidungen der Finanz- und Zollbehörden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40095455","since":"2008-03-01"} -->
+<!-- {"label":"§ 2","id":"NOR40148247","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bezeichnet der Begriff
@@ -44,7 +44,8 @@ Unter den Begriff „Geldstrafe oder Geldbuße“ fallen weder Anordnungen über
 - 5. „Mitgliedstaat“ einen Mitgliedstaat der Europäischen Union;
 - 6. „Entscheidungsstaat“ den Mitgliedstaat, in dem die Entscheidung ergangen ist;
 - 7. „Vollstreckungsstaat“ den Mitgliedstaat, dem die Entscheidung zum Zweck der Vollstreckung übermittelt wurde;
-- 8. „Bescheinigung“ die Bescheinigung nach Art. 4 des Rahmenbeschlusses.
+- 8. „Bescheinigung“ die Bescheinigung nach Art. 4 des Rahmenbeschlusses;
+- 9. „Rahmenbeschluss 2009/299/JI“ den Rahmenbeschluss 2009/299/JI zur Änderung der Rahmenbeschlüsse 2002/584/JI, 2005/214/JI, 2006/783/JI, 2008/909/JI und 2008/947/JI, zur Stärkung der Verfahrensrechte von Personen und zur Förderung der Anwendung des Grundsatzes der gegenseitigen Anerkennung auf Entscheidungen, die im Anschluss an eine Verhandlung ergangen sind, zu der die betroffene Person nicht erschienen ist, ABl. Nr. L 81 vom 27.03.2009 S. 24.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40095456","since":"2008-03-01"} -->
@@ -61,12 +62,12 @@ Unter den Begriff „Geldstrafe oder Geldbuße“ fallen weder Anordnungen über
 § 4. Ist eine österreichische Verwaltungsbehörde, die eine zur Vollstreckung übermittelte Entscheidung im Sinne dieses Bundesgesetzes oder des EU-JZG erhält, nicht zuständig, die erforderlichen Maßnahmen für deren Vollstreckung zu treffen, so hat sie die Entscheidung von Amts wegen der zuständigen Vollstreckungsbehörde oder dem gemäß § 53b Abs. 1 und 2 EU-JZG zuständigen Gericht zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40095458","since":"2008-03-01"} -->
+<!-- {"label":"§ 5","id":"NOR40148248","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Unzulässigkeit der Vollstreckung**
 § 5. (1) Die Vollstreckungsbehörde hat die Vollstreckung der Entscheidung zu verweigern, wenn die Bescheinigung nicht vorliegt, unvollständig ist oder der Entscheidung offensichtlich nicht entspricht. Als Unvollständigkeit gilt auch, wenn nicht zusammen mit der Bescheinigung die Entscheidung oder eine beglaubigte Abschrift der Entscheidung übermittelt wird oder wenn eine Übersetzung der Bescheinigung in die deutsche Sprache fehlt, es sei denn der Entscheidungsstaat hat die Erklärung abgegeben, als Vollstreckungsstaat Bescheinigungen auch in deutscher Sprache zu akzeptieren.
 (2) Die Vollstreckungsbehörde hat die Vollstreckung der Entscheidung zu verweigern, wenn
-- 1. der Bestrafte im Inland nicht über Vermögen verfügt oder Einkommen bezieht, oder sich nicht in der Regel im Inland aufhält bzw. dort seinen Sitz hat,
+- 1. der Bestrafte im Inland weder über Vermögen verfügt noch Einkommen bezieht, oder sich nicht in der Regel im Inland aufhält bzw. dort seinen Sitz hat,
 - 2. gegen den Bestraften wegen derselben Tat eine rechtskräftige Entscheidung im Inland ergangen oder eine in einem anderen Staat als dem Entscheidungsstaat oder Österreich ergangene Entscheidung vollstreckt worden ist,
 - 3. sich die Entscheidung auf eine Tat bezieht, die nach österreichischem Recht keine strafbare Handlung darstellen würde, sofern es sich nicht um einen in der Liste in Anlage 1 aufgezählten Fall handelt,
 - 4. die Vollstreckbarkeit der Entscheidung nach österreichischem Recht verjährt ist und die Entscheidung sich auf eine Tat bezieht, für die österreichisches Strafrecht gilt,
@@ -76,17 +77,23 @@ Unter den Begriff „Geldstrafe oder Geldbuße“ fallen weder Anordnungen über
 - 6. nach österreichischem Recht Immunitäten bestehen, die einer Vollstreckung entgegenstehen,
 - 7. die Entscheidung gegen eine natürliche Person ergangen ist, die nach österreichischem Recht zur Zeit der Tat strafunmündig war,
 - 8. dem Bestraften im Entscheidungsstaat Amnestie oder Begnadigung gewährt worden ist,
-- 9. laut Bescheinigung der Bestrafte
-  - a) im Fall eines schriftlichen Verfahrens nicht persönlich oder über einen nach innerstaatlichem Recht befugten Vertreter von seinem Recht, die Entscheidung anzufechten, und von den Fristen, die für dieses Rechtsmittel gelten, gemäß den Rechtsvorschriften des Entscheidungsstaats unterrichtet worden ist, oder
-  - b) im Verfahren nicht persönlich erschienen ist, es sei denn, aus der Bescheinigung geht hervor, dass der Bestrafte
-    - aa) persönlich oder über einen nach innerstaatlichem Recht befugten Vertreter gemäß den Rechtsvorschriften des Entscheidungsstaats über das Verfahren unterrichtet worden ist oder
-    - bb) angegeben hat, dass er die Entscheidung nicht anficht,
-- 10. die verhängte Geldstrafe oder Geldbuße unter 70 Euro oder dem Gegenwert dieses Betrags liegt oder
-- 11. Grundrechte oder allgemeine Rechtsgrundsätze gemäß Art. 6 des Vertrags über die Europäische Union verletzt wurden.
+- 9. laut Bescheinigung der Bestrafte im Fall eines schriftlichen Verfahrens nicht persönlich oder über einen nach dem Recht des Entscheidungsstaates befugten Vertreter von seinem Recht, die Entscheidung anzufechten, und von den Fristen, die für dieses Rechtsmittel gelten, gemäß den Rechtsvorschriften des Entscheidungsstaats unterrichtet worden ist,
+- 10. laut Bescheinigung der Bestrafte zu der Verhandlung, die zu der Entscheidung geführt hat, nicht persönlich erschienen ist, es sei denn, aus der Bescheinigung geht hervor, dass der Bestrafte im Einklang mit weiteren verfahrensrechtlichen Vorschriften des einzelstaatlichen Rechts des Entscheidungsstaates
+  - a) rechtzeitig
+    - aa) entweder persönlich vorgeladen wurde und dabei von dem vorgesehenen Termin und Ort der Verhandlung in Kenntnis gesetzt wurde, die zu der Entscheidung geführt hat, oder auf andere Weise tatsächlich offiziell von dem vorgesehenen Termin und Ort dieser Verhandlung in Kenntnis gesetzt wurde, und zwar auf eine Weise, dass zweifelsfrei nachgewiesen wurde, dass er von der anberaumten Verhandlung Kenntnis hatte und
+    - bb) davon in Kenntnis gesetzt wurde, dass eine Entscheidung auch dann ergehen kann, wenn er zu der Verhandlung nicht erscheint
+oder
+  - b) in Kenntnis der anberaumten Verhandlung ein Mandat an einen Rechtsbeistand, der entweder vom Bestraften oder vom Staat bestellt wurde, erteilt hat, ihn bei der Verhandlung zu verteidigen, und bei der Verhandlung von diesem Rechtsbeistand tatsächlich verteidigt worden ist oder
+  - c) nachdem ihm die Entscheidung zugestellt und er ausdrücklich von seinem Recht auf Wiederaufnahme des Verfahrens oder auf ein Berufungsverfahren in Kenntnis gesetzt worden ist, an dem der Bestrafte teilnehmen kann und bei dem der Sachverhalt, einschließlich neuer Beweismittel, erneut geprüft werden und die ursprünglich ergangene Entscheidung aufgehoben werden kann
+    - aa) ausdrücklich erklärt hat, dass er die Entscheidung nicht anficht oder
+    - bb) innerhalb der geltenden Frist keine Wiederaufnahme des Verfahrens bzw. kein Berufungsverfahren beantragt hat,
+- 11. laut Bescheinigung der Bestrafte nicht persönlich erschienen ist, es sei denn, aus der Bescheinigung geht hervor, dass er nach ausdrücklicher Unterrichtung über das Verfahren und die Möglichkeit, bei der Verhandlung persönlich zu erscheinen, ausdrücklich erklärt hat, dass er auf das Recht auf mündliche Anhörung verzichtet, und ausdrücklich mitgeteilt hat, dass er die Entscheidung nicht anficht,
+- 12. die verhängte Geldstrafe oder Geldbuße unter 70 Euro oder dem Gegenwert dieses Betrags liegt oder
+- 13. Grundrechte oder allgemeine Rechtsgrundsätze gemäß Art. 6 des Vertrags über die Europäische Union verletzt wurden.
 (3) Die Vollstreckungsbehörde hat die Vollstreckung der Entscheidung zu verweigern, soweit
 - 1. die Republik Österreich den Anwendungsbereich des Rahmenbeschlusses in einer gemäß Art. 20 Abs. 2 des Rahmenbeschlusses abgegebenen Erklärung beschränkt hat oder
 - 2. im Hinblick auf eine vom Entscheidungsstaat gemäß dieser Bestimmung abgegebene Erklärung Gegenseitigkeit fehlt.
-(4) Bevor die Vollstreckungsbehörde in den in Abs. 1 und Abs. 2 Z 4, 9 und 11 genannten Fällen die Vollstreckung einer Entscheidung ganz oder teilweise verweigert, hat sie auf geeignete Art und Weise die zuständige Behörde des Entscheidungsstaats zu konsultieren und diese gegebenenfalls um die unverzügliche Übermittlung aller erforderlichen zusätzlichen Angaben zu bitten.
+(4) Bevor die Vollstreckungsbehörde in den in Abs. 1 und Abs. 2 Z 4, 9, 10, 11 und 13 genannten Fällen die Vollstreckung einer Entscheidung ganz oder teilweise verweigert, hat sie auf geeignete Art und Weise die zuständige Behörde des Entscheidungsstaats zu konsultieren und diese gegebenenfalls um die unverzügliche Übermittlung aller erforderlichen zusätzlichen Angaben zu bitten.
 (5) Bevor die Vollstreckungsbehörde die Eintreibung der zu zahlenden Geldstrafe oder Geldbuße durch das zuständige Gericht veranlasst oder diese selbst vornimmt (§ 3 Abs. 1 VVG), hat sie den Bestraften zu deren Zahlung aufzufordern und ihm Gelegenheit zu geben, sich zu den möglichen Gründen für eine Verweigerung der Vollstreckung der Entscheidung zu äußern, wenn ihm im Inland zugestellt werden kann. Liegen solche Gründe vor, ist die Vollstreckung unzulässig; die Bewilligung einer gerichtlichen Exekution ist vom Gericht auf Antrag des Verpflichteten zu verweigern.
 
 ## § 6
@@ -99,16 +106,16 @@ Unter den Begriff „Geldstrafe oder Geldbuße“ fallen weder Anordnungen über
 (4) Die Vollstreckung der Entscheidung kann für die Zeit ausgesetzt werden, die für eine Anfertigung ihrer Übersetzung benötigt wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40095460","since":"2008-03-01"} -->
+<!-- {"label":"§ 7","id":"NOR40148249","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Anrechnung geleisteter Zahlungen**
-§ 7. Kann der Verpflichtete den Nachweis für eine teilweise oder vollständig geleistete Zahlung in einem Staat erbringen, so hat die Vollstreckungsbehörde nach dem Verfahren des § 5 Abs. 4 die zuständige Behörde des Entscheidungsstaats zu konsultieren. Jeder in einem Staat in welcher Weise auch immer eingetriebene Teil der Geldstrafe oder Geldbuße ist voll auf den einzutreibenden Geldbetrag anzurechnen.
+§ 7. Kann der Bestrafte den Nachweis für eine teilweise oder vollständig geleistete Zahlung in einem Staat erbringen, so hat die Vollstreckungsbehörde nach dem Verfahren des § 5 Abs. 4 die zuständige Behörde des Entscheidungsstaats zu konsultieren. Jeder in einem Staat in welcher Weise auch immer eingetriebene Teil der Geldstrafe oder Geldbuße ist voll auf den einzutreibenden Geldbetrag anzurechnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40095461","since":"2008-03-01"} -->
+<!-- {"label":"§ 8","id":"NOR40148250","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Beendigung der Vollstreckung**
-§ 8. Unterrichtet die zuständige Behörde des Entscheidungsstaats die Vollstreckungsbehörde über eine Entscheidung oder Maßnahme, auf Grund derer die Vollstreckbarkeit der Entscheidung erlischt oder die Vollstreckung Österreich aus anderen Gründen wieder entzogen wird, so ist die Vollstreckung zu beenden.
+§ 8. Unterrichtet die zuständige Behörde des Entscheidungsstaats die Vollstreckungsbehörde über eine Entscheidung oder Maßnahme, auf Grund deren die Vollstreckbarkeit der Entscheidung erlischt oder die Vollstreckung Österreich aus anderen Gründen wieder entzogen wird, so ist die Vollstreckung zu beenden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40095462","since":"2008-03-01"} -->
@@ -152,19 +159,19 @@ zu unterrichten.
 (5) Ist der Strafbehörde nicht bekannt, welche Behörde im Vollstreckungsstaat zuständig ist, so hat sie zu versuchen, diese beim Vollstreckungsstaat mit allen ihr zur Verfügung stehenden Mitteln – auch über die Kontaktstellen des Europäischen Justiziellen Netzes – in Erfahrung zu bringen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40095467","since":"2008-03-01"} -->
+<!-- {"label":"§ 14","id":"NOR40148251","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Beendigung der Vollstreckung**
-§ 14. (1) Die Strafbehörde hat die zuständige Behörde des Vollstreckungsstaats unverzüglich über jede Entscheidung oder Maßnahme zu unterrichten, auf Grund derer die Vollstreckbarkeit der Entscheidung erlischt.
+§ 14. (1) Die Strafbehörde hat die zuständige Behörde des Vollstreckungsstaats unverzüglich über jede Entscheidung oder Maßnahme zu unterrichten, auf Grund deren die Vollstreckbarkeit der Entscheidung erlischt.
 (2) Die Strafbehörde hat dem Vollstreckungsstaat die Vollstreckung wieder zu entziehen, wenn die Voraussetzungen nach § 12 weggefallen sind.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40095469","since":"2008-03-01"} -->
+<!-- {"label":"§ 15","id":"NOR40148252","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Folgen der Übermittlung**
 § 15. (1) Vorbehaltlich des Abs. 2 darf eine gemäß § 13 übermittelte Entscheidung im Inland nicht vollstreckt werden.
 (2) Die Vollstreckung ist wieder zulässig,
-- 1. nachdem der Vollstreckungsstaat die Strafbehörde davon unterrichtet hat, dass bei Anwendung von Art. 7, ausgenommen dessen Abs. 2 Buchstabe a, von Art. 11 Abs. 1 oder von Art. 20 Abs. 3 des Rahmenbeschlusses die Vollstreckung der Entscheidung in ihrer Gesamtheit oder in Teilen nicht erfolgt ist oder die Entscheidung nicht anerkannt wurde, oder
+- 1. nachdem der Vollstreckungsstaat die Strafbehörde davon unterrichtet hat, dass bei Anwendung von Art. 7 des Rahmenbeschlusses in der Fassung des Rahmenbeschlusses 2009/299/JI, ausgenommen dessen Abs. 2 Buchstabe a, von Art. 11 Abs. 1 oder von Art. 20 Abs. 3 des Rahmenbeschlusses die Vollstreckung der Entscheidung in ihrer Gesamtheit oder in Teilen nicht erfolgt ist oder die Entscheidung nicht anerkannt wurde, oder
 - 2. wenn die Strafbehörde den Vollstreckungsstaat davon unterrichtet hat, dass sie ihm die Vollstreckung der Entscheidung gemäß § 14 Abs. 2 wieder entzogen hat.
 (3) Erhält nach Übermittlung einer Entscheidung gemäß § 13 eine österreichische Behörde einen Geldbetrag, den der Bestrafte freiwillig auf Grund der Entscheidung gezahlt hat, so hat sie dies der zuständigen Behörde im Vollstreckungsstaat unverzüglich mitzuteilen. § 7 ist sinngemäß anzuwenden.
 
@@ -183,10 +190,11 @@ zu unterrichten.
 § 17. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40095474","since":"2008-03-01"} -->
+<!-- {"label":"§ 18","id":"NOR40148253","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Inkrafttreten**
-§ 18. Dieses Bundesgesetz tritt mit 1. März 2008 in Kraft. Auf Übertretungen, die vor diesem Datum begangen wurden, ist dieses Gesetz jedoch nicht anzuwenden.
+§ 18. (1) Dieses Bundesgesetz tritt mit 1. März 2008 in Kraft. Auf Übertretungen, die vor diesem Datum begangen wurden, ist dieses Gesetz jedoch nicht anzuwenden.
+(2) § 2 Z 8 und 9, § 5 Abs. 2 Z 1, 9, 10, 11, 12 und 13, § 5 Abs. 4, § 7, § 8, § 14 Abs. 1, § 15 Abs. 2 Z 1 und Buchstabe h Z 3 der Anlage 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40095475","since":"2008-03-01"} -->
@@ -240,7 +248,9 @@ zu unterrichten.
 - – Straftatbestände, die vom Entscheidungsstaat festgelegt wurden und durch Verpflichtungen abgedeckt sind, die sich aus im Rahmen des EG-Vertrags oder des Titels VI des EU-Vertrags erlassenen Rechtsakten ergeben.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40095478","since":"2008-03-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40148254","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-**ANHANG**
-(Anm.: Anlage ist als PDF dokumentiert.)
+ANHANG
+**BESCHEINIGUNG**
+**nach Artikel 4 des Rahmenbeschlusses 2005/214/JI des Rates über die Anwendung des Grundsatzes der gegenseitigen Anerkennung von Geldstrafen und Geldbußen**
+(Anm.: Anhang ist als PDF dokumentiert.)
