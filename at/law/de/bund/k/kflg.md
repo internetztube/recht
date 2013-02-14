@@ -29,7 +29,7 @@ language_status: "official"
 (4) Die Berechtigung zur Personenbeförderung gemäß Abs. 3 (Konzession, Genehmigung) umfaßt auch die Verpflichtung zur unentgeltlichen Beförderung des Handgepäcks und zur Beförderung des Reisegepäcks der Fahrgäste und der Gegenstände des täglichen Bedarfs, letztere jedoch nur, soweit sie mit den für die Personenbeförderung eingesetzten Kraftfahrzeugen vorgenommen werden kann. Ausgenommen von der Verpflichtung zur Beförderung von Gegenständen des täglichen Bedarfs ist der Kraftfahrlinienverkehr innerhalb von Gemeinden mit mehr als 5 000 Einwohnern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40073868","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40147460","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Antragspflicht für Konzessionen und Genehmigungen, Inhalt des Konzessionsantrages**
 § 2. (1) Die Erteilung einer Konzession oder einer Genehmigung bedarf eines Antrages des Personenkraftverkehrsunternehmers. Dieser ist unmittelbar bei der Aufsichtsbehörde (§ 3) einzubringen.
@@ -38,7 +38,7 @@ language_status: "official"
 - 2. bei natürlichen Personen weiters die Anschrift des Wohnortes des Konzessionswerbers, seine Geburtsdaten und den Nachweis seiner Staatsbürgerschaft; falls es sich um keine natürliche Person handelt, den Nachweis des rechtlichen Bestandes;
 - 3. Angaben darüber, ob dem Antragsteller bereits eine Konzession oder Genehmigung erteilt wurde;
 - 4. Angaben und Unterlagen zur Beurteilung, ob der Konzessionswerber zuverlässig und fachlich geeignet ist und die finanzielle Leistungsfähigkeit besitzt; insbesondere ist eine Strafregisterbescheinigung, die bei der Vorlage nicht älter als drei Monate sein darf, vorzulegen;
-- 5. erforderlichenfalls die Nennung eines Betriebsleiters (§ 10 Abs. 5) sowie Angaben und Unterlagen zur Beurteilung, ob dieser zuverlässig und fachlich geeignet ist;
+- 5. die Nennung des Verkehrsleiters (§ 10a) sowie Angaben und Unterlagen zur Beurteilung, ob dieser zuverlässig und fachlich geeignet ist;
 - 6. die Namen der Gemeinden, die von der Kraftfahrlinie berührt werden;
 - 7. die jeden Zweifel ausschließende Bezeichnung der beantragten Strecke und deren Länge in Kilometern;
 - 8. eine Auflistung der Fahrtstrecken der von Verkehrsunternehmen des öffentlichen Personenverkehrs (Eisenbahn- und Kraftfahrlinienunternehmen) in dem von der beantragten Kraftfahrlinie berührten Verkehrsbereich bereits betriebenen öffentlichen Verkehre unter Anführung aller Gleich- und Parallellaufstrecken; weiters eine Darstellung der beantragten Kraftfahrlinie sowie der Strecken der bereits betriebenen öffentlichen Verkehre in verschiedenen Farben auf einer Straßen- oder Landkarte geeigneten Maßstabes;
@@ -51,12 +51,17 @@ language_status: "official"
 (3) Wenn der Konzessionswerber bereits eine Kraftfahrlinie betreibt, kann die Aufsichtsbehörde vom Nachweis der Erfordernisse des Abs. 2 Z 2, 4 und 5 Abstand nehmen. Die Zuverlässigkeit des Konzessionswerbers ist in jedem Fall zu prüfen. Der Bund, die Länder und die Gemeinden sind vom Nachweis des rechtlichen Bestandes befreit.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40074070","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40147461","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Aufsichtsbehörden**
-§ 3. (1) Zur Erteilung der in § 1 vorgesehenen Konzession ist der Landeshauptmann zuständig. Der Antrag auf Erteilung der in § 1 vorgesehenen Konzession für Kraftfahrlinien, die sich über zwei oder mehrere Bundesländer erstrecken, ist nach Wahl des Unternehmens beim Landeshauptmann jenes Bundeslandes einzubringen, in dem sich der Anfangs- oder der Endpunkt der Kraftfahrlinie befindet. Die Zuständigkeit bleibt auf die Dauer der erteilten Konzession unverändert.
-(2) Hinsichtlich grenzüberschreitender Kraftfahrlinien ist der Bundesminister für Verkehr, Innovation und Technologie zur Erteilung der in § 1 vorgesehenen Konzession (Genehmigung) zuständig.
-(3) In jedem Fall ist der Landeshauptmann des betreffenden Bundeslandes für die Feststellung, ob die Straßen, über die eine Kraftfahrlinie geführt werden soll, sich aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für diesen Verkehr eignen (§ 7 Abs. 1 Z 4 lit. a) und zur Erteilung der Genehmigung zur Festsetzung, Verlegung und Auflassung der Haltestellen zuständig.
+§ 3. (1) Zur Erteilung der in § 1 vorgesehenen Konzession ist der Landeshauptmann bzw. die Landeshauptfrau zuständig. Der Antrag auf Erteilung der in § 1 vorgesehenen Konzession für Kraftfahrlinien, die sich über zwei oder mehrere Bundesländer erstrecken, ist nach Wahl des Unternehmens beim Landeshauptmann bzw. bei der Landeshauptfrau jenes Bundeslandes einzubringen, in dem sich der Anfangs- oder der Endpunkt der Kraftfahrlinie befindet. Die Zuständigkeit bleibt auf die Dauer der erteilten Konzession unverändert.
+(2) Hinsichtlich grenzüberschreitender Kraftfahrlinien ist der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie zur Erteilung der in § 1 vorgesehenen Konzession (Genehmigung) zuständig.
+(3) In jedem Fall ist der Landeshauptmann bzw. die Landeshauptfrau des betreffenden Bundeslandes für die Feststellung, ob die Straßen, über die eine Kraftfahrlinie geführt werden soll, sich aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für diesen Verkehr eignen (§ 7 Abs. 1 Z 4 lit. a) und zur Erteilung der Genehmigung zur Festsetzung, Verlegung und Auflassung der Haltestellen zuständig.
+(4) Der Landeshauptmann bzw. die Landeshauptfrau haben dem Bundesministerium für Verkehr, Innovation und Technologie gemäß Artikel 26 Abs. 1 lit. b und c der Verordnung (EG) Nr. 1071/2009 und gemäß Artikel 28 Abs. 4 der Verordnung (EG) Nr. 1073/2009 hinsichtlich der in ihren Kompetenzbereich fallenden Kraftfahrlinienunternehmen folgende Meldungen zu übermitteln:
+- a) die Anzahl der erteilten und entzogenen Zulassungen zum Beruf des Personenkraftverkehrsunternehmers sowie die Angabe der Gründe, die zu dieser Entscheidung geführt haben, aufgeschlüsselt nach Jahr und Art, und
+- b) die Anzahl der Erklärungen, dass ein Verkehrsleiter ungeeignet ist, die Verkehrstätigkeiten eines Unternehmens zu leiten sowie die Angabe der Gründe, die zu dieser Entscheidung geführt haben, aufgeschlüsselt nach Jahr und Art, und
+- c) die Anzahl der jedes Jahr ausgestellten Bescheinigungen über die fachliche Eignung, und
+- d) bis spätestens am 31. Jänner des Folgejahres die Anzahl der bis zum 31. Dezember des vorangegangenen Jahres im Umlauf befindlichen Gemeinschaftslizenzen und der beglaubigten Kopien.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40000901","since":"2000-01-01"} -->
@@ -69,16 +74,39 @@ language_status: "official"
 - 2. das regelmäßige Zusammentreffen der zuständigen Behörden der Vertragsparteien zur Besprechung der Anträge auf Einrichtung, Änderung oder Einstellung des Betriebes von Kraftfahrlinien sowie zur Abstimmung der Fahrpläne, Beförderungspreise und Beförderungsbedingungen;
 - 3. der wechselseitige Entfall nationaler Gebühren und Abgaben für die Erteilung von Konzessionen und mit diesen in Zusammenhang stehenden Bewilligungen.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40147483","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Verkehrsunternehmensregister**
+§ 4a. (1) Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Verkehrsunternehmensregister im Sinne des Artikels 16 Verordnung (EG) Nr. 1071/2009 zu führen. Im Register werden die im Inland zum Beruf des Personenkraftverkehrsunternehmers zugelassenen Unternehmen erfasst. Das Register wird zur Speicherung von Daten geführt, die erforderlich sind, um feststellen zu können, welche Personenkraftverkehrsunternehmen über eine Konzession verfügen, welche Verkehrsleiter oder rechtlichen Vertreter für diese Unternehmen bestellt wurden, über welche Art der Konzession diese Unternehmen verfügen, gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien. Weiters sind in dem Register auch die Anzahl, Kategorie und Art der schwerwiegenden Verstöße gemäß § 9 Abs. 2 und die Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unternehmens zu leiten, zu erfassen.
+(2) Die zuständige Aufsichtsbehörde (§ 3 Abs. 1 und 2) sowie die zuständigen Verwaltungsstrafbehörden (§ 47 Abs. 1 bis 4) haben die erforderlichen Daten online über eine gesicherte Datenverbindung an die Bundesrechenzentrum GmbH zu übermitteln.
+(3) Folgende Daten sind gemäß Artikel 16 Abs. 2 Verordnung (EG) Nr. 1071/2009 in das Verkehrsunternehmensregister einzutragen:
+- 1. Name und Rechtsform des Unternehmens;
+- 2. Anschrift der Niederlassung;
+- 3. Namen der Verkehrsleiter, die zur Erfüllung der Voraussetzungen hinsichtlich Zuverlässigkeit und fachlicher Eignung benannt wurden, oder gegebenenfalls eines rechtlichen Vertreters des Unternehmens;
+- 4. Art der Konzession, Anzahl der im Kraftfahrlinienverkehr eingesetzten Kraftfahrzeuge und gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien;
+- 5. Anzahl, Kategorie und Art der in § 9 Abs. 2 genannten schwerwiegenden Verstöße, die in den vorangegangenen zwei Jahren zu einer rechtskräftigen Verurteilung oder einer Bestrafung geführt haben;
+- 6. Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unter-nehmens zu leiten, solange die Zuverlässigkeit der betreffenden Person nicht wieder hergestellt ist.
+(4) Die in Abs. 2 genannten Behörden können auf die jeweils in Betracht kommenden Daten zugreifen und diese verwenden. Das Verkehrsunternehmensregister hat eine vollständige Protokollierung aller Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Verkehrsunternehmensregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
+(5) Zusätzlich zu den in Abs. 3 genannten Daten sind folgende Daten in das Verkehrsunternehmensregister einzutragen:
+- 1. bei natürlichen Personen das Geburtsdatum;
+- 2. Nummer, Ausstellungsdatum und Ausstellungsland der Bescheinigung der fachlichen Eignung des Verkehrsleiters;
+- 3. soweit vorhanden, die Firmenbuchnummer des Verkehrsunternehmens.
+(6) Auskünfte aus dem Register sind im Wege der Datenfernverarbeitung zu erteilen:
+- 1. den Organen des Bundes, der Länder und der Gemeinden, soweit sie diese für die Wahrnehmung ihrer gesetzlichen Aufgaben benötigen und
+- 2. den zuständigen Behörden anderer Staaten, sofern sich eine solche Verpflichtung aus diesem Bundesgesetz, aus unmittelbar anwendbarem Unionsrecht oder anderen zwischenstaatlichen Abkommen ergibt.
+(7) Die Daten gemäß Abs. 3 Z 1 bis 4 sind öffentlich zugänglich.
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40074071","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40147462","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Abschnitt II**
 **Bestimmungen über Berechtigungen**
 **Verfahrensvorschriften für die Erteilung einer Berechtigung**
-§ 5. (1) Vor der Entscheidung über die Erteilung einer Berechtigung (Konzession oder Genehmigung) sind bei sonstiger Nichtigkeit (§ 68 Abs. 4 Z 4 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51) zu hören:
+§ 5. (1) Vor der Entscheidung über die Erteilung einer Berechtigung (Konzession oder Genehmigung) sind bei sonstiger Nichtigkeit (§ 68 Abs. 4 Z 4 Allgemeines Verwaltungsverfahrensgesetz 1991 AVG, BGBl. Nr. 51) zu hören:
 - 1. jene Unternehmen des öffentlichen Eisenbahnverkehrs und jene Kraftfahrlinienunternehmen, in deren Verkehrsbereich (§ 14) die beantragte Kraftfahrlinie ganz oder teilweise fällt,
-- 2. die Landeshauptmänner, wenn es sich um eine Kraftfahrlinie handelt, die sich über zwei oder mehrere Bundesländer erstreckt (§ 3 Abs. 1),
-- 3. die Landeshauptmänner, wenn der Bundesminister für Verkehr, Innovation und Technologie zur Erteilung der Berechtigung zuständig ist (§ 3 Abs. 2), und es sich nicht um eine grenzüberschreitende Kraftfahrlinie handelt, für die im betreffenden Bundesland keine Haltestelle vorgesehen ist,
+- 2. die Landeshauptmänner bzw. die Landeshauptfrauen, wenn es sich um eine Kraftfahrlinie handelt, die sich über zwei oder mehrere Bundesländer erstreckt (§ 3 Abs. 1),
+- 3. die Landeshauptmänner bzw. die Landeshauptfrauen, wenn der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie zur Erteilung der Berechtigung zuständig ist (§ 3 Abs. 2), und es sich nicht um eine grenzüberschreitende Kraftfahrlinie handelt, für die im betreffenden Bundesland keine Haltestelle vorgesehen ist,
 - 4. die Gemeinden, in deren Gebiet einer der beiden Endpunkte der beantragten Kraftfahrlinie liegt,
 - 5. die Gemeinden, über deren Gebiet die Linie geführt wird, sofern es sich nicht um eine grenzüberschreitende Kraftfahrlinie handelt, für die auf dem Gemeindegebiet keine Haltestelle vorgesehen ist,
 - 6. die Wirtschaftskammern,
@@ -97,66 +125,94 @@ language_status: "official"
 (2) Sofern sich ein Antrag auf Änderung einer Konzession oder Genehmigung nur auf eine bloß in einer einzigen Gemeinde gelegenen Strecke bezieht, ist im Verfahren nach § 5 Abs. 1 Z 4 und 5 nur die betroffene Gemeinde zu hören.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40030077","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40147463","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Voraussetzungen und Ausschließungsgründe für die Erteilung von Berechtigungen**
 § 7. (1) Die Konzession ist zu erteilen, wenn:
-- 1. der Konzessionswerber oder erforderlichenfalls der nach § 10 Abs. 5 vorgesehene Betriebsleiter zuverlässig und fachlich geeignet ist und der Konzessionswerber überdies die entsprechende finanzielle Leistungsfähigkeit besitzt,
-- 2. der Konzessionswerber als natürliche Person die österreichische Staatsbürgerschaft besitzt und das Unternehmen (§ 1 Abs. 2 Z 2) seinen Sitz im Inland hat. Staatsangehörige anderer Mitgliedstaaten der Europäischen Union oder einer sonstigen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum und Unternehmen aus solchen Staaten, die auch einen Sitz oder eine ständige geschäftliche Niederlassung im Inland haben, sind österreichischen Konzessionswerbern gleichgestellt;
+- 1. der Konzessionswerber oder der nach § 10a vorgesehene Verkehrsleiter zuverlässig und fachlich geeignet ist und der Konzessionswerber überdies die entsprechende finanzielle Leistungsfähigkeit besitzt;
+- 2. der Konzessionswerber als natürliche Person die österreichische Staatsbürgerschaft besitzt und das Unternehmen (§ 1 Abs. 2 Z 2) seinen Sitz im Inland hat. Staatsangehörige und Unternehmen anderer Mitgliedstaaten der Europäischen Union oder einer sonstigen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Konzessionswerbern gleichgestellt;
 - 3. die Art der Linienführung eine zweckmäßige und wirtschaftliche Befriedigung des in Betracht kommenden Verkehrsbedürfnisses gewährleistet und
 - 4. die Erteilung einer Konzession auch sonst öffentlichen Interessen nicht zuwiderläuft. Dieser Ausschließungsgrund liegt insbesondere dann vor, wenn
   - a) die Kraftfahrlinie auf Straßen geführt werden soll, die sich aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für diesen Verkehr nicht eignen, oder
-  - b) der beantragte Kraftfahrlinienverkehr die Erfüllung der Verkehrsaufgaben durch die Verkehrsunternehmen, in deren Verkehrsbereich (§ 14 Abs. 1 bis 3) die beantragte Linie ganz oder teilweise fällt, zu gefährden geeignet ist, oder
+  - b) der beantragte Kraftfahrlinienverkehr die Erfüllung der Verkehrsaufgaben durch die Verkehrsunternehmen, in deren Verkehrsbereich (§ 14 Abs. 1 bis 3) die beantragte Linie ganz oder teilweise fällt, zu gefährden geeignet ist; dies gilt nicht im Falle der Gefährdung eines Kraftfahrlinienverkehrs, der im Wesentlichen touristischen Zwecken dient, und die Entscheidung über dessen Gefährdung alleine auf Grund der Angaben des konkurrenzierten Verkehrsunternehmens wegen der geminderten Rentabilität dieses Kraftfahrlinienverkehrs erfolgen würde, oder
   - c) der beantragte Kraftfahrlinienverkehr einer dem öffentlichen Bedürfnis mehr entsprechenden Ausgestaltung des Verkehrs durch die Verkehrsunternehmen, in deren Verkehrsbereich (§ 14 Abs. 4) die beantragte Linie ganz oder teilweise fällt, vorgriffe, und eines von diesen die notwendige Verbesserung der Verkehrsbedienung innerhalb einer von der Aufsichtsbehörde festzusetzenden angemessenen Frist von höchstens sechs Monaten vornimmt.
 (2) Für den Fall der Erteilung einer Genehmigung nach § 1 Abs. 3 haben die Voraussetzungen des Abs. 1 Z 1 und 2 vorzuliegen, und darf der Ausschließungsgrund des Abs. 1 Z 4 lit. a nicht gegeben sein.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40000905","since":"2000-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40147464","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
-**Die Voraussetzungen der Zuverlässigkeit, der fachlichen Eignung und der finanziellen Leistungsfähigkeit**
-§ 8. (1) Die Voraussetzungen der Zuverlässigkeit, der fachlichen Eignung und der finanziellen Leistungsfähigkeit (§ 7 Abs. 1 Z 1) müssen während der gesamten Dauer der Berechtigung vorliegen und sind der Aufsichtsbehörde alle fünf Jahre ab Erteilung der Berechtigung nachzuweisen. Stellt die Aufsichtsbehörde bei dieser Prüfung fest, daß eine der drei Voraussetzungen nicht mehr erfüllt ist, so hat sie die Berechtigung zu widerrufen.
-(2) Bei Wegfall der Zuverlässigkeit oder der fachlichen Eignung ist jedoch zuvor eine angemessene Frist zur Benennung eines Betriebsleiters (§ 10 Abs. 5) einzuräumen. Bei Wegfall der Zuverlässigkeit oder der fachlichen Eignung des Betriebsleiters ist dessen Genehmigung zu widerrufen und eine angemessene Frist zur Nennung eines neuen Betriebsleiters einzuräumen.
-(3) Wenn die finanzielle Leistungsfähigkeit nicht mehr vorliegt, die wirtschaftliche Lage des Unternehmens jedoch annehmen läßt, daß sie in absehbarer Zukunft auf der Grundlage eines Finanzplanes erneut und auf Dauer erfüllt werden wird, so kann eine zusätzliche Frist von längstens einem Jahr zum endgültigen Nachweis ihres Vorliegens eingeräumt werden.
+**Voraussetzungen für die Ausübung des Berufs des Personenkraftverkehrsunternehmers**
+§ 8. (1) Das Vorliegen der Voraussetzungen für die Ausübung des Berufs des Personenkraftverkehrsunternehmers im Sinne der Artikel 3 der Verordnung (EG) Nr. 1071/2009,
+- 1. der Zuverlässigkeit,
+- 2. der finanziellen Leistungsfähigkeit,
+- 3. der fachlichen Eignung und
+- 4. der tatsächlichen und dauerhaften Niederlassung im Inland,
+ist von der Aufsichtsbehörde (§ 3 Abs. 1 und 2) zu prüfen und die Zulassung zum Beruf des Personenkraftverkehrsunternehmers zu genehmigen.
+(2) Die in Abs. 1 Z 1 bis 4 angeführten Voraussetzungen müssen während der gesamten Dauer der Berechtigung vorliegen und sind von der Aufsichtsbehörde zumindest alle fünf Jahre zu überprüfen und deren weiteres Vorliegen bescheidmäßig festzustellen. Überprüfungen im Rahmen der Erteilung einer Gemeinschaftslizenz (Artikel 4 der Verordnung (EG) Nr. 1073/2009) gelten als Überprüfungen im Sinne dieses Absatzes.
+(3) Kommt die Aufsichtsbehörde zu dem Schluss, dass das Unternehmen (§ 1 Abs. 2 Z 2) eine oder mehrere Voraussetzungen des Abs. 1 trotz angemessener Fristsetzungen für die Behebung dieses vorschriftswidrigen Zustandes nicht mehr erfüllt, so hat sie die gemäß Abs. 1 erteilte Genehmigung zu entziehen und die Berechtigung zum Betrieb einer Kraftfahrlinie zu widerrufen (§ 25).
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40147484","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Gemeinschaftslizenz**
+§ 8a. (1) Die Gemeinschaftslizenz und die beglaubigten Kopien gemäß Art. 4 der Verordnung (EG) Nr. 1073/2009 entsprechen dem Muster in Anhang II dieser Verordnung. Die Gestaltung der Gemeinschaftslizenz ist durch Verordnung des Bundesministers bzw. der Bundesministerin für Verkehr, Innovation und Technologie festzulegen.
+(2) Die Seriennummern der Gemeinschaftslizenz und der beglaubigten Kopien, die gemäß § 4a Abs. 3 in das Verkehrsunternehmensregister einzutragen sind, müssen aus lateinischen Buchstaben und arabischen Ziffern bestehen. Die Seriennummer muss mit den Buchstaben „AT“, danach einem Bindestrich gefolgt von einem oder zwei Buchstaben als Bezeichnung der Behörde, die die Gemeinschaftslizenz oder die beglaubigte Kopie ausgibt, beginnen. Auf die Bezeichnung der Behörde haben ein Bindestrich, der Buchstabe „P“, ein Bindestrich, die letzten beiden Stellen der Jahreszahl des Ausgabejahres der Gemeinschaftslizenz, ein weiterer Bindestrich und danach eine fortlaufende Ausgabenummer, bezogen auf das Ausgabejahr, als vierstellige Zahl zu folgen; im Fall einer beglaubigten Kopie ist zusätzlich nach einem weiteren Bindestrich die Nummer der Kopie als vierstellige Zahl anzufügen. Leerstellen in der Seriennummer sind nicht zulässig; die Ausgabenummern und die Nummern der Kopien sind nach dem Muster „0001“ bis „9999“ auszuführen.
+(3) Als Bezeichnung der Behörde (Abs. 2) sind folgende Buchstaben zu verwenden:
+- - für den Landeshauptmann bzw. die Landeshauptfrau von Burgenland: B
+- - für den Landeshauptmann bzw. die Landeshauptfrau von Kärnten: K
+- - für den Landeshauptmann bzw. die Landeshauptfrau von Niederösterreich: N
+- - für den Landeshauptmann bzw. die Landeshauptfrau von Oberösterreich: O
+- - für den Landeshauptmann bzw. die Landeshauptfrau von Salzburg: S
+- - für den Landeshauptmann bzw. die Landeshauptfrau von Steiermark: ST
+- - für den Landeshauptmann bzw. die Landeshauptfrau von Tirol: T
+- - für den Landeshauptmann bzw. die Landeshauptfrau von Vorarlberg: V
+- - für den Landeshauptmann bzw. die Landeshauptfrau von Wien: W
+- - für den Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie: M.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40138770","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40147465","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Zuverlässigkeit**
 § 9. (1) Als zuverlässig (§ 7 Abs. 1 Z 1) ist anzusehen, wer das Unternehmen unter Beachtung der für den Betrieb von Kraftfahrlinien geltenden Vorschriften führt und die Allgemeinheit beim Betrieb des Unternehmens vor Schaden und Gefahren bewahrt.
-(2) Der Personenkraftverkehrsunternehmer als natürliche Person (§ 1 Abs. 2) oder der gemäß § 10 Abs. 5 erforderliche Betriebsleiter ist insbesondere nicht mehr als zuverlässig anzusehen, wenn
-- 1. er wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde und die Verurteilung weder getilgt ist, noch der Beschränkung der Auskunft aus dem Strafregister unterliegt (§ 6 Tilgungsgesetz 1972, BGBl. Nr. 68);
+(2) Der Personenkraftverkehrsunternehmer (§ 1 Abs. 2) oder der Verkehrsleiter (§ 10a) ist insbesondere dann nicht mehr als zuverlässig anzusehen, wenn
+- 1. er von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt wurde, solange die Verurteilung weder getilgt ist noch der Beschränkung der Auskunft aus dem Strafregister unterliegt (§§ 1 bis 6 Tilgungsgesetz 1972, BGBl. Nr. 68), oder
 - 2. ihm auf Grund der geltenden Vorschriften die Berechtigung für den Beruf des Personenkraftverkehrsunternehmers rechtskräftig entzogen wurde;
-- 3. er wegen schwerer Verstöße gegen die Vorschriften über
-  - a) die für den Berufszweig geltenden Entlohnungs- und Arbeitsbedingungen oder
-  - b) die Personenbeförderung auf der Straße, insbesondere die Lenk- und Ruhezeiten der Fahrer, die Gewichte und Abmessungen der eingesetzten Fahrzeuge, die Sicherheit im Straßenverkehr und die Sicherheit der Fahrzeuge und den Umweltschutz sowie die sonstigen Vorschriften hinsichtlich der Berufspflichten
-arbeitsgerichtlich verurteilt oder rechtskräftig bestraft wurde.
+- 3. er wegen schwerwiegender Verstöße
+  - a) gegen die für den Berufszweig geltenden Entlohnungs- und Arbeitsbedingungen oder
+  - b) gegen Gemeinschaftsvorschriften in den in Art. 6 Abs. 1 lit. b der Verordnung (EG) Nr. 1071/2009 genannten Bereichen,
+rechtskräftig bestraft wurde.
 (3) Um die Aufsichtsbehörden vom Wegfall der Voraussetzung der Zuverlässigkeit in Kenntnis zu setzen, haben den Aufsichtsbehörden den Eintritt von Sachverhalten, die den Tatbeständen des Abs. 2 entsprechen, folgende Stellen zu melden:
 - 1. die jeweils andere Aufsichtsbehörde nach Z 2,
 - 2. die Bezirksverwaltungsbehörden nach Z 3 lit. a,
 - 3. die Bezirksverwaltungsbehörden und die Landespolizeidirektionen, soweit diese zugleich Sicherheitsbehörde erster Instanz sind, nach Z 3 lit. b.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40074073","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 10","id":"NOR40147466","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
-**Fachliche Eignung, Bescheinigungen über deren Nachweis, Prüfungskommissionen, Betriebsleiter**
-§ 10. (1) Die Voraussetzung der fachlichen Eignung (§ 7 Abs. 1 Z 1) ist der Aufsichtsbehörde durch die Bescheinigung über die Ablegung einer Prüfung vor einer Prüfungskommission nachzuweisen. Die Prüfungskommission hat über Antrag auf Grund vorgelegter Zeugnisse Bewerber von Prüfungen aus Sachgebieten zu befreien, die vom Prüfungsstoff ihres Universitätsstudiums oder vom Prüfungsstoff ihrer Reifeprüfung an einer berufsbildenden höheren Schule umfaßt waren.
-(2) Dieser Nachweis ist nicht erforderlich, wenn die fachliche Eignung bereits nachgewiesen wurde durch
-- 1. Berechtigungsinhaber, die die Änderung einer bestehenden oder die Erteilung einer weiteren Berechtigung, die Erneuerung einer Genehmigung oder die Wiedererteilung einer Konzession oder die Verlängerung der Konzessionsdauer beantragen;
-- 2. Betriebsleiter, die die Erteilung einer Berechtigung beantragen;
-- 3. Unternehmer oder gewerberechtliche Geschäftsführer des Ausflugswagen-(Stadtrundfahrten)Gewerbes oder des mit Omnibussen betriebenen Mietwagengewerbes, die die Erteilung einer Berechtigung beantragen.
-(3) 1. Die Prüfungskommissionen sind vom Landeshauptmann zu bestellen. Sie bestehen aus
-  - a) einem geeigneten Beamten des höheren Dienstes als Vorsitzenden,
+**Fachliche Eignung, Bescheinigung über deren Nachweis, Prüfungskommissionen**
+§ 10. (1) Die Voraussetzung der fachlichen Eignung (§ 7 Abs. 1 Z 1) ist der Aufsichtsbehörde durch die Bescheinigung über die Ablegung einer Prüfung vor einer Prüfungskommission nachzuweisen. Die Prüfungskommission hat über Antrag auf Grund vorgelegter Zeugnisse Bewerber von Prüfungen aus Sachgebieten zu befreien, die vom Prüfungsstoff ihres Universitätsstudiums oder vom Prüfungsstoff ihres Abschlusses von Fachhochschulen oder ihrer Reifeprüfung an einer berufsbildenden höheren Schule oder auf Grund sonstiger Prüfungszeugnisse umfasst waren.
+(2) Nach Bestehen der Prüfung stellt die Prüfungskommission gemäß Anhang III der Verordnung (EG) Nr. 1071/2009 eine Bescheinigung über die fachliche Eignung für den Personenkraftverkehr aus. Die Gestaltung der Gemeinschaftslizenz ist durch Verordnung des Bundesministers bzw. der Bundesministerin für Verkehr, Innovation und Technologie festzulegen.
+(3) 1. Die Prüfungskommissionen sind vom Landeshauptmann bzw. von der Landeshauptfrau zu bestellen. Sie bestehen aus
+  - a) einem geeigneten öffentlich Bediensteten des höheren Dienstes als Vorsitzenden,
   - b) zwei über Vorschlag der Fachgruppe der Autobusunternehmungen berufenen Personenkraftverkehrsunternehmern als Beisitzer sowie
   - c) zwei weiteren beruflich einschlägig tätigen Beisitzern mit juristischer oder betriebswirtschaftlicher Ausbildung, von denen einer über Vorschlag der zuständigen Kammer für Arbeiter und Angestellte zu bestellen ist.
-- 2. Die Vorschläge nach Z 1 lit. b und c sind binnen vier Wochen einzubringen. Werden die Vorschläge nicht innerhalb dieser Frist erstattet, hat der Landeshauptmann die jeweilige Bestellung nach Anhörung der säumigen Stelle vorzunehmen.
-(4) Nach Bestehen der Prüfung stellt die Prüfungskommission eine Bescheinigung über den Nachweis der fachlichen Eignung aus.
-(5) Der Berechtigungswerber hat der Aufsichtsbehörde einen Betriebsleiter zu benennen, wenn er als natürliche Person die Voraussetzungen der fachlichen Eignung nicht erfüllt, oder wenn er keine natürliche Person ist. Dieser hat die Voraussetzungen der Zuverlässigkeit und der fachlichen Eignung zu erfüllen, den Kraftfahrlinienbetrieb ständig und tatsächlich, jedenfalls aber in dem Ausmaß zu leiten, wie es in § 39 Abs. 2 Z 2 GewO 1994, BGBl. Nr. 194, vorgesehen ist und bedarf der Genehmigung durch die Aufsichtsbehörde.
+- 2. Die Vorschläge nach Z 1 lit. b und c sind binnen vier Wochen einzubringen. Werden die Vorschläge nicht innerhalb dieser Frist erstattet, hat der Landeshauptmann bzw. die Landeshauptfrau die jeweilige Bestellung nach Anhörung der säumigen Stelle vorzunehmen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 32/2013)
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 32/2013)
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40147485","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Verkehrsleiter**
+§ 10a. (1) Der Berechtigungswerber hat der Aufsichtsbehörde gemäß Artikel 4 der Verordnung (EG) Nr. 1071/2009 einen Verkehrsleiter zu benennen, wenn er als natürliche Person die Voraussetzungen der fachlichen Eignung nicht erfüllt, oder wenn er keine natürliche Person ist. Dieser hat die Voraussetzungen der Zuverlässigkeit und der fachlichen Eignung zu erfüllen, den Kraftfahrlinienbetrieb ständig und tatsächlich zu leiten und bedarf der Genehmigung durch die Aufsichtsbehörde.
+(2) Die bisher gemäß § 10 Abs. 5 Kraftfahrliniengesetz, BGBl. I Nr. 203/1999, in der Fassung BGBl. I Nr. 50/2012, bestellten Betriebsleiter gelten als Verkehrsleiter im Sinne des Abs. 1.
+(3) Bestellt ein Unternehmen mehr als einen Verkehrsleiter, so ist der Zuständigkeitsbereich für jeden Verkehrsleiter gesondert festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40000908","since":"2000-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40147467","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Finanzielle Leistungsfähigkeit**
-§ 11. Die finanzielle Leistungsfähigkeit (§ 7 Abs. 1 Z 1) ist gegeben, wenn die zur ordnungsgemäßen Inbetriebnahme und Führung des Unternehmens erforderlichen finanziellen Mittel nachweislich verfügbar sind.
+§ 11. Die finanzielle Leistungsfähigkeit (§ 7 Abs. 1 Z 1) ist gegeben, wenn die Voraussetzungen gemäß Artikel 7 der Verordnung (EG) Nr. 1071/2009 nachweislich vorliegen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40000909","since":"2000-01-01"} -->
@@ -165,15 +221,15 @@ arbeitsgerichtlich verurteilt oder rechtskräftig bestraft wurde.
 § 12. Die Aufsichtsbehörde kann von den Erfordernissen des § 7 Abs. 1 Z 2 erster Satz aus Gründen des öffentlichen Interesses befreien. Staatsangehörige einer Nichtvertragspartei des Europäischen Wirtschaftsraumes sind gegen Nachweis der formellen Reziprozität seitens der zuständigen Behörden ihres Heimatstaates in bezug auf die Einrichtung und den Betrieb eines Kraftfahrlinienunternehmens Inländern gleichgestellt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40074074","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 13","id":"NOR40147468","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Straßeneignung**
 § 13. (1) Die Straßeneignung von Bundesautobahnen und Bundesschnellstraßen (BStG 1971, BGBl. Nr. 286) für den Kraftfahrlinienbetrieb wird unter Berücksichtigung etwaiger Einschränkungen durch die StVO 1960, BGBl. Nr. 159, und durch das KFG 1967, BGBl. Nr. 267, angenommen.
-(2) Die Straßeneignung von Straßen mit der ehemaligen Bezeichnung “Bundesstraßen B” (§ 2 Abs. 1 BStG 1971, BGBl. Nr. 286 in der Fassung BGBl. I Nr. 142/2000) wird unter Berücksichtigung etwaiger Einschränkungen durch die StVO 1960 und durch das KFG 1967 bis zum 31. Dezember 2006 angenommen.
-(3) Sofern keine Verordnung nach § 46 Abs. 2 erlassen wird, ist die Feststellung, ob sich andere Straßen aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eignen (§ 7 Abs. 1 Z 4 lit. a) vom Landeshauptmann unter Einhaltung der Fristen des § 5 Abs. 5 zu treffen; für Straßen gemäß Abs. 2 ist diese Feststellung frühestens am 1. Jänner 2007 zu treffen.
-(4) Die Straßeneignung hat während der gesamten Berechtigungsdauer vorzuliegen. Der Landeshauptmann kann jederzeit von Amts wegen prüfen, ob sich eine von einer Kraftfahrlinie befahrene Straße auch weiterhin aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch die Kraftfahrlinie eignet.
-(5) Hat der Berechtigungsinhaber insbesondere nach Straßenrückbauten oder Straßenumbauten Zweifel, ob die Straßeneignung weiterhin vorliegt, so hat er hievon den Landeshauptmann sowie, wenn der Bundesminister für Verkehr, Innovation und Technologie seine Aufsichtsbehörde ist, auch diesen zu verständigen. Der Landeshauptmann hat unverzüglich zu prüfen, ob die Straßeneignung weiter vorliegt.
-(6) Stellt der Landeshauptmann anlässlich der Prüfung nach Abs. 4 oder 5 fest, dass sich die Straße für die Befahrung durch eine Kraftfahrlinie nicht mehr eignet, so hat er dies bescheidmäßig festzustellen und die Einstellung des Betriebes aller diese Straße benützenden Kraftfahrlinien auf der gesamten Strecke oder für ein Teilstück zu verfügen. Dieser Bescheid ist auch dem Bundesminister für Verkehr, Innovation und Technologie, wenn er Aufsichtsbehörde ist, dem Straßenerhalter und der Straßenaufsichtsbehörde zuzustellen.
+(2) Die Straßeneignung von Straßen mit der ehemaligen Bezeichnung „Bundesstraßen B“ (§ 2 Abs. 1 BStG 1971, BGBl. Nr. 286 in der Fassung BGBl. I Nr. 142/2000) wird unter Berücksichtigung etwaiger Einschränkungen durch die StVO 1960 und durch das KFG 1967 bis zum 31. Dezember 2006 angenommen.
+(3) Sofern keine Verordnung nach § 46 Abs. 2 erlassen wird, ist die Feststellung, ob sich andere Straßen aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eignen (§ 7 Abs. 1 Z 4 lit. a) vom Landeshauptmann bzw. von der Landeshauptfrau unter Einhaltung der Fristen des § 5 Abs. 5 zu treffen; für Straßen gemäß Abs. 2 ist diese Feststellung frühestens am 1. Jänner 2007 zu treffen.
+(4) Die Straßeneignung hat während der gesamten Berechtigungsdauer vorzuliegen. Der Landeshauptmann bzw. die Landeshauptfrau kann jederzeit von Amts wegen prüfen, ob sich eine von einer Kraftfahrlinie befahrene Straße auch weiterhin aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch die Kraftfahrlinie eignet.
+(5) Hat der Berechtigungsinhaber insbesondere nach Straßenrückbauten oder Straßenumbauten Zweifel, ob die Straßeneignung weiterhin vorliegt, so hat er hievon den Landeshauptmann bzw. die Landeshauptfrau sowie, wenn der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie seine Aufsichtsbehörde ist, auch diesen bzw. diese zu verständigen. Der Landeshauptmann bzw. die Landeshauptfrau hat unverzüglich zu prüfen, ob die Straßeneignung weiter vorliegt.
+(6) Stellt der Landeshauptmann bzw. die Landeshauptfrau anlässlich der Prüfung nach Abs. 4 oder 5 fest, dass sich die Straße für die Befahrung durch eine Kraftfahrlinie nicht mehr eignet, so hat er bzw. sie dies bescheidmäßig festzustellen und die Einstellung des Betriebes aller diese Straße benützenden Kraftfahrlinien auf der gesamten Strecke oder für ein Teilstück zu verfügen. Dieser Bescheid ist auch dem Bundesminister bzw. der Bundesministerin für Verkehr, Innovation und Technologie, wenn er bzw. sie Aufsichtsbehörde ist, dem Straßenerhalter und der Straßenaufsichtsbehörde zuzustellen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40074075","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
@@ -221,10 +277,11 @@ Die derart sistierten Auflagen leben wieder auf:
 (3) Auf die Dauer der Teilnahme eines Konzessionsinhabers an einem Gemeinschaftsverkehr oder an einem Verkehrsverbund kann über Antrag das Koppeln eigener Kraftfahrlinien oder Kraftfahrlinienteile mit Kraftfahrlinien oder mit Teilen von Kraftfahrlinien anderer Konzessionsinhaber, die Vertragspartner sind, genehmigt werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40000915","since":"2000-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40147469","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
-**Frist zur Aufnahme des Betriebes**
-§ 18. Im Konzessionsbescheid hat die Aufsichtsbehörde eine angemessene Frist für die Aufnahme des Betriebes festzusetzen; wird der Betrieb bis zum Ablauf dieser Frist nicht im vollen Umfang der Konzession aufgenommen und vermag der Konzessionsinhaber nicht nachzuweisen, daß ihn an dieser Verzögerung kein Verschulden trifft, so kann die Aufsichtsbehörde die Konzession widerrufen. Andernfalls ist die Frist angemessen zu erstrecken.
+**Aufnahme des Betriebes**
+§ 18. (1) Im Konzessionsbescheid hat die Aufsichtsbehörde eine angemessene Frist für die Aufnahme des Betriebes festzusetzen; wird der Betrieb bis zum Ablauf dieser Frist nicht im vollen Umfang der Konzession aufgenommen und vermag der Konzessionsinhaber nicht nachzuweisen, daß ihn an dieser Verzögerung kein Verschulden trifft, so kann die Aufsichtsbehörde die Konzession widerrufen. Andernfalls ist die Frist angemessen zu erstrecken.
+(2) Staatsangehörige und Unternehmen anderer Mitgliedstaaten der Europäischen Union oder einer sonstigen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum haben vor Aufnahme des Betriebes (Abs. 1) einen Sitz oder eine ständige geschäftliche Niederlassung im Inland nachzuweisen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40000916","since":"2000-01-01"} -->
@@ -240,20 +297,20 @@ Die derart sistierten Auflagen leben wieder auf:
 (3) Ist eine Konzession anders als durch Ablauf der Konzessionsdauer ungültig geworden, sind alle Gleichschriften der Konzessionsurkunde unverzüglich einzuziehen. Ist dies nicht möglich, sind sie auf Kosten des Unternehmens für ungültig zu erklären.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40074077","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 20","id":"NOR40147470","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
-**Pflichten des Berechtigungsinhabers und des Fahrzeuglenkers**
+**Pflichten des Berechtigungsinhabers, des Verkehrsleiters und des Fahrzeuglenkers**
 § 20. (1) Die Berechtigung verpflichtet deren Inhaber:
 - 1. die Kraftfahrlinie während der gesamten Berechtigungsdauer gemäß
   - a) den Vorschriften dieses Bundesgesetzes,
-  - b) den Vorschriften der Verordnung (EWG) Nr. 684/92,
-  - c) den Vorschriften der Verordnung (EG) Nr. 12/98 und
+  - b) den Vorschriften der Verordnung (EG) Nr. 1073/2009,
+  - c) den Vorschriften der Verordnung (EG) Nr. 1071/2009 und
   - d) den Vorschriften des Landverkehrsabkommens zwischen der Europäischen Union und der Schweizerischen Eidgenossenschaft sowie
   - e) den Vorschreibungen der Berechtigung und dem Fahrplan entsprechend ununterbrochen
 zu betreiben (Betriebspflicht);
 - 2. soweit seine für den regelmäßigen Betrieb erforderlichen Beförderungsmittel ausreichen und nicht Umstände, die er nicht abwenden konnte und denen er auch nicht abzuhelfen vermag, die Beförderung unmöglich machen, alle Fahrgäste und deren Gepäck den Beförderungsbedingungen entsprechend zu befördern (Beförderungspflicht);
-- 3. die Beförderungspreise und die Beförderungsbedingungen in gleicher Weise gegenüber allen Benützern seiner Kraftfahrlinie zur Anwendung zu bringen; vom Berechtigungsinhaber gewährte Begünstigungen, die nicht unter den gleichen Bedingungen jedermann zugute kommen, sind unzulässig [Anwendungszwang von Beförderungspreisen (Tarifpflicht) und -bedingungen];
-- 4. die Besonderen Beförderungspreise und die Besonderen Beförderungsbedingungen einschließlich allfälliger vom Berechtigungsinhaber gewährte Begünstigungen nach Z 3 zeitgerecht der Aufsichtsbehörde zur Genehmigung vorzulegen (Genehmigungspflicht für Besondere Beförderungspreise und -bedingungen);
+- 3. die Beförderungspreise und die Beförderungsbedingungen in gleicher Weise gegenüber allen Benützern seiner Kraftfahrlinie zur Anwendung zu bringen; vom Berechtigungsinhaber gewährte Begünstigungen, die nicht unter den gleichen Bedingungen jedermann zugute kommen, sind unzulässig [Anwendungszwang von Beförderungspreisen (Tarifpflicht) und bedingungen];
+- 4. die Besonderen Beförderungspreise und die Besonderen Beförderungsbedingungen einschließlich allfälliger vom Berechtigungsinhaber gewährte Begünstigungen nach Z 3 zeitgerecht der Aufsichtsbehörde zur Genehmigung vorzulegen (Genehmigungspflicht für Besondere Beförderungspreise und bedingungen);
 - 5. zur Einhaltung der Vorschriften der §§ 33 bis 35 über Haltestellen (Haltestellenpflicht);
 - 6. die Fahrpläne, sofern in den Linienfahrzeugen keine Abfertigungsgeräte zum Einsatz gelangen auch eine Aufstellung der Fahrpreise (Tarifdreieck), sowie die Beförderungsbedingungen in den Linienfahrzeugen mitzuführen und den Fahrgästen auf Verlangen vorzulegen. Außer bei Verwendung einer Haltestellenanzeige im Linienfahrzeug hat dieser Fahrplan sämtliche Haltestellen der Kraftfahrlinie anzuführen. An den Haltestellen sind gut lesbare Fahrpläne oder Auszüge aus diesen (Durchfahrtszeiten) unter Angabe der die Kraftfahrlinien betreibenden Unternehmen anzuschlagen und zu erhalten. Die Beförderungspreise und die Fahrpläne sind im Österreichischen Kraftfahrlinienkursbuch oder in einem Verbundkursbuch auf Kosten des Berechtigungsinhabers zu veröffentlichen. Die Kursbücher (Fahrplanauskünfte) können als Druckwerke oder in elektronischen Medien veröffentlicht werden. Die Fahrplandaten sind dem jeweiligen Herausgeber des Kursbuches in geeigneter und Kosten sparender Form zu überlassen und jedenfalls aber auch den Verkehrsverbundorganisationsgesellschaften zur Verfügung zu stellen. Fahrpläne von Kraftfahrlinien, die nicht in einem Verkehrsverbund eingebunden sind, haben vom Berechtigungsinhaber in jeder für den Fahrgast geeigneten Form, nach Maßgabe der Möglichkeiten insbesondere auch in elektronischen Medien, veröffentlicht zu werden. In den Linienfahrzeugen ist die Betriebsführung sowie die Durchführung von Auftragsfahrten in der in § 22 Abs. 4 angeführten Weise kenntlich zu machen (Publizitätspflichten).
 - 7. dafür zu sorgen, dass jeder Fahrgast vor oder bei Antritt der Fahrt die Möglichkeit hat, einen Fahrausweis gemäß den jeweiligen Beförderungsbedingungen zu lösen, aus dem der Abfahrts- und Zielort oder die Gültigkeitszonen und der Fahrpreis und bei Zeitkarten überdies die Gültigkeitsdauer hervorgehen. Für entgeltlich befördertes Gepäck ist ein Gepäckschein auszugeben (Fahrscheinpflicht);
@@ -261,20 +318,21 @@ zu betreiben (Betriebspflicht);
 - 9. zur Einhaltung der Vorschriften des § 45 Abs. 2 hinsichtlich der Organe der Aufsicht (Duldungspflichten);
 - 10. für Ordnung, Sicherheit und Regelmäßigkeit des Betriebs zu sorgen. Der Berechtigungsinhaber ist, unbeschadet der Verpflichtungen des Zulassungsbesitzers, insbesondere dafür verantwortlich, dass sich die Linienfahrzeuge stets in verkehrs- und betriebssicherem Zustand befinden, und die bei ihm beschäftigten Personen die für ihre Tätigkeit maßgeblichen Vorschriften kennen und beachten (Ordnungs- und Beaufsichtigungspflicht);
 - 11. für die Durchführung des Dienstes eine Dienstanweisung zu erlassen, soweit dies nach den Größenverhältnissen des Unternehmens erforderlich ist. Eine Dienstanweisung muss erlassen werden, wenn ein Leiter des Betriebsdienstes (§ 41) bestellt wurde (Dienstanweisungspflicht);
-- 12. dafür zu sorgen, dass bei grenzüberschreitenden Kraftfahrlinienverkehren dem Lenker vor Antritt der Fahrt alle Dokumente übergeben werden, die gemäß den in Z 1 zitierten Vorschriften für den Betrieb einer Kraftfahrlinie erforderlich sind.“
+- 12. dafür zu sorgen, dass bei grenzüberschreitenden Kraftfahrlinienverkehren dem Lenker vor Antritt der Fahrt alle Dokumente übergeben werden, die gemäß den in Z 1 zitierten Vorschriften für den Betrieb einer Kraftfahrlinie erforderlich sind.
+(1a) Der Verkehrsleiter ist bei der ständigen und tatsächlichen Leitung des Betriebes verpflichtet die in Abs. 1 zitierten Vorschriften einzuhalten.
 (2) Der Fahrzeuglenker ist verpflichtet:
 - 1. bei der Verrichtung seines Dienstes die Bestimmungen der in Abs. 1 Z 1 zitierten Vorschriften einzuhalten und bei grenzüberschreitenden Kraftfahrlinienverkehren während der gesamten Fahrt alle gemäß diesen Vorschriften für den Betrieb einer Kraftfahrlinie erforderlichen Dokumente mitzuführen und diese Dokumente auf Verlangen den zuständigen Kontrollorganen auszuhändigen;
 - 2. sich im grenzüberschreitenden Kraftfahrlinienverkehr davon zu überzeugen oder dafür zu sorgen, dass jeder Fahrgast bei Antritt der Fahrt einen Fahrausweis besitzt, aus dem jedenfalls der Abfahrts- und Zielort, das Datum der Fahrt und der Fahrpreis hervorgehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40000918","since":"2000-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40147471","since":"2013-02-14"} -->
 
 **Berufungsrecht**
-§ 21. Gegen Bescheide des Landeshauptmannes steht auf Grund dieses Bundesgesetzes die Berufung an den unabhängigen Verwaltungssenat des Landes offen:
-- 1. dem Bewerber um eine Konzession;
+§ 21. Gegen Bescheide des Landeshauptmannes bzw. der Landeshauptfrau steht auf Grund dieses Bundesgesetzes die Berufung an den unabhängigen Verwaltungssenat des Landes offen:
+- 1. dem Bewerber um die Genehmigung zur Zulassung zum Beruf des Personenkraftverkehrsunternehmers (§ 8 Abs. 1) sowie dem Bewerber um eine Konzession;
 - 2. den in § 5 Abs. 1 Z 1 angeführten Stellen, wenn die Entscheidung über das Ansuchen ihrer fristgerechten Stellungnahme widerspricht;
 - 3. im Falle des § 17 Abs. 2 (Koppeln von Kraftfahrlinien) und des § 22 Abs. 2 und 3 (Betriebsführerübertragung und Durchführung aller Kurse mit Auftragsfahrten) dem Konzessionsinhaber und im Falle der §§ 31 Abs. 6 und 32 (Genehmigung der Besonderen Beförderungspreise und der Besonderen Beförderungsbedingungen) dem Konzessionsinhaber;
-- 4. in den Fällen des Widerrufes der Berechtigung (§§ 8, 18 und 25) dem bisherigen Konzessionsinhaber.
+- 4. in den Fällen des Entzuges der Genehmigung zur Zulassung zum Beruf des Personenkraftverkehrsunternehmers (§ 8 Abs. 3) sowie des Widerrufes der Berechtigung (§ 18 Abs. 1 und § 25) dem bisherigen Genehmigungs- bzw. Konzessionsinhaber.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40074078","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
@@ -289,14 +347,14 @@ zu betreiben (Betriebspflicht);
 (5) Der Betriebsführer nach Abs. 2 und der Auftragnehmer nach Abs. 3 sind ohne Zustimmung des Konzessionsinhabers nicht berechtigt, andere Personenkraftverkehrsunternehmer mit der Durchführung der ihnen vom Konzessionsinhaber übertragenen Fahrten zu beauftragen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40074079","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 23","id":"NOR40147472","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Bestellung von Kursen, gemeinwirtschaftlicher Betrieb von Kraftfahrlinien**
 § 23. (1) Werden über das vorgesehene Fahrplanangebot einer Kraftfahrlinie hinaus Kurse bestellt, so hat der Besteller oder für diesen die Verkehrsverbundorganisationsgesellschaft die anwendbaren Bestimmungen des Vergaberechtes zu berücksichtigen. Wird ein anderer Personenkraftverkehrsunternehmer als der Konzessionsinhaber mit der Durchführung der bestellten Kurse betraut, so ist er vom Konzessionsinhaber mit der Durchführung dieser Kurse zu beauftragen (§ 22 Abs. 3).
 (2) Wird die Bedienung von Strecken bestellt, die bisher mangels Eigenwirtschaftlichkeit (§ 3 Abs. 2 ÖPNRV-G 1999) von einer Kraftfahrlinie nicht bedient wurden oder zum Zeitpunkt der Bestellung nicht mehr eigenwirtschaftlich bedient werden können, so hat der Besteller selbst oder für diesen die Verkehrsverbundorganisationsgesellschaft unter Berücksichtigung der anwendbaren Bestimmungen des Vergaberechtes einen geeigneten Personenkraftverkehrsunternehmer zu ermitteln. Von dieser Verpflichtung ausgenommen sind Strecken, die weiterhin eigenwirtschaftlich bedient werden können.
 (3) Dem nach Abs. 2 ermittelten Personenkraftverkehrsunternehmer ist vor Betriebsaufnahme über Antrag eine Kraftfahrlinienkonzession zum gemeinwirtschaftlichen Betrieb (§ 3 Abs. 3 ÖPNRV-G 1999) zu erteilen, sofern die Voraussetzungen des § 7 Abs. 1 Z 1 und 2 gegeben sind, und der Ausschließungsgrund des § 7 Abs. 1 Z 4 lit. a nicht vorliegt.
 (4) Im Verfahren über diesen Antrag findet § 5 keine Anwendung. Die Konzessionsdauer sowie das Betriebsprogramm haben dem Pflichtenheft der Ausschreibung oder dem zwischen Besteller und Personenkraftverkehrsunternehmer geschlossenen Vertrag zu entsprechen, wobei die höchstzulässige Konzessionsdauer (§ 15) nicht überschritten werden darf.
-(5) Auf den Konzessionsinhaber finden diesfalls die Bestimmungen der §§ 16 Abs. 2 Z 2 bis 4, 22, 24, 28 Abs. 4 und 5 und 29 Abs. 1 keine Anwendung.
+(5) Auf den Konzessionsinhaber finden diesfalls die Bestimmungen der §§ 16 Abs. 2 Z 2 bis 4, 22, 24, 28 Abs. 3 und 4 und 29 Abs. 1 keine Anwendung.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40074080","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
@@ -306,20 +364,19 @@ zu betreiben (Betriebspflicht);
 (2) Die Konzession erlischt hinsichtlich des von der Betriebspflichtenthebung betroffenen Streckenteils.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40074081","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 25","id":"NOR40147473","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Widerruf der Berechtigung**
-§ 25. Außer im Fall des § 8 (Wegfall der Zuverlässigkeit, der fachlichen Eignung oder der finanziellen Leistungsfähigkeit) kann die Aufsichtsbehörde die Berechtigung zum Betrieb einer Kraftfahrlinie auch dann widerrufen, wenn der Inhaber der Berechtigung den Bestimmungen des § 20 Abs. 1 wiederholt trotz mindestens zweimaliger schriftlicher Verwarnung zuwiderhandelt. Überdies kann die Aufsichtsbehörde die Konzession widerrufen, wenn aus Verschulden des Konzessionsinhabers der Betrieb der Kraftfahrlinie nicht bis zum Ablauf der im Konzessionsbescheid vorgeschriebenen Frist aufgenommen wird (§ 18).
+§ 25. Außer bei Entzug der Zulassung zum Beruf des Personenkraftverkehrsunternehmers (§ 8 Abs. 3) kann die Aufsichtsbehörde die Berechtigung zum Betrieb einer Kraftfahrlinie auch dann widerrufen, wenn der Inhaber der Berechtigung den Bestimmungen des § 20 Abs. 1 wiederholt trotz mindestens zweimaliger schriftlicher Verwarnung zuwiderhandelt. Überdies kann die Aufsichtsbehörde die Konzession widerrufen, wenn aus Verschulden des Konzessionsinhabers der Betrieb der Kraftfahrlinie nicht bis zum Ablauf der im Konzessionsbescheid vorgeschriebenen Frist aufgenommen wird (§ 18 Abs. 1).
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40000923","since":"2000-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40147474","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Amtshilfe**
-§ 26. (1) Die Aufsichtsbehörde hat Verstöße von ausländischen Unternehmen der zuständigen Heimatbehörde mitzuteilen, wenn die Verstöße einen Widerruftatbestand (§ 25) bilden. Diese Benachrichtigung hat auch die von der Behörde nach dieser Bestimmung getroffenen Maßnahmen zu enthalten.
-(2) Weitergehende gegenseitige Amts- und Rechtshilfeabkommen werden dadurch nicht berührt.
+§ 26. Über Artikel 24 der Verordnung (EG) Nr. 1071/2009 und Artikel 20 der Verordnung (EG) Nr. 1073/2009 hinausgehende gegenseitige Amts- und Rechtshilfeabkommen bleiben aufrecht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40074082","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 27","id":"NOR40147475","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Erlöschen der Berechtigung**
 § 27. Die Berechtigung erlischt in folgenden Fällen:
@@ -327,17 +384,17 @@ zu betreiben (Betriebspflicht);
 - 2. bei Widerruf der Berechtigung (§ 25);
 - 3. bei Ablauf der Konzessionsdauer ohne vorherige zeitgerechte Einbringung eines Antrages auf Konzessionswiedererteilung (§ 29);
 - 4. im Falle der Enthebung von der Betriebspflicht (§ 24 Abs. 2);
-- 5. im Falle der Übertragung der Konzession (§ 28 Abs. 4).
+- 5. im Falle der Übertragung der Konzession (§ 28 Abs. 3)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40074083","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 28","id":"NOR40147476","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Rechtsnachfolge**
-§ 28. (1) Für den Fall des Todes des Inhabers der Berechtigung gelten für die restliche Dauer der Berechtigung sinngemäß die Vorschriften der Gewerbeordnung 1994, BGBl. Nr. 194, über den Fortbetrieb der Verlassenschaft (§ 42 GewO 1994), des überlebenden Ehegatten und der Deszendenten (§ 43 GewO 1994). Das Fortbetriebsrecht ist der Aufsichtsbehörde anzuzeigen. Ebenso kann eine Enthebung von der Betriebspflicht nur bei der Aufsichtsbehörde beantragt werden.
-(2) Vom Nachweis der fachlichen Eignung eines fortbetriebsberechtigten Ehegatten kann abgesehen werden, wenn diese eine praktische Berufserfahrung von mindestens drei Jahren in der laufenden Geschäftsführung dieses Betriebes besitzt. Andernfalls ist ein Betriebsleiter (§ 10 Abs. 5) zu bestellen.
-(3) Im Falle der Geschäftsunfähigkeit des Inhabers der Berechtigung darf der Sachwalter den Betrieb bis zu höchstens einem Jahr weiterführen. Danach muß ein Betriebsleiter bestellt werden.
-(4) Bei Verschmelzungen, Umwandlungen, Einbringungen, Zusammenschlüssen, Realteilungen und Spaltungen kann das ursprüngliche Recht zur Ausübung der Konzession vom bisherigen Konzessionsinhaber auf den Nachfolgeunternehmer übertragen werden, wenn dieser die Voraussetzungen des § 7 Abs. 1 Z 1 und 2 erfüllt.
-(5) Die Übertragung der Konzession nach Abs. 4 ist von der Aufsichtsbehörde (§ 3 Abs. 1 und 2) zu genehmigen, und das Erlöschen der Konzession des bisherigen Konzessionsinhabers ist festzustellen (§ 27 Z 5).
+§ 28. (1) Für den Fall des Todes des Inhabers der Berechtigung gelten die Bestimmungen der §§ 41 bis 43 Gewerbeordnung 1994, BGBl. Nr. 194, über den Fortbetrieb der Verlassenschaft, des überlebenden Ehegatten und der Deszendenten mit der Maßgabe, dass an die Stelle der Bezirksverwaltungsbehörde die Aufsichtsbehörde (§ 3 Abs. 1 und 2) tritt, und das Fortbetriebsrecht einer natürlichen Person spätestens nach sechs Monaten endet, wenn nicht vorher ein Verkehrsleiter bestellt wird; in begründeten Fällen kann die Behörde eine Verlängerung dieser Frist um höchstens drei Monate genehmigen.
+(2) Im Falle der Geschäftsunfähigkeit des Inhabers der Berechtigung, der die Funktion des Verkehrsleiters innehatte, darf der Sachwalter den Betrieb höchstens sechs Monate weiterführen. Danach muss ein Verkehrsleiter bestellt werden, wobei die Aufsichtsbehörde diese Frist um drei Monate verlängern kann.
+(3) Im Falle der Geschäftsunfähigkeit des Inhabers der Berechtigung darf der Sachwalter den Betrieb bis zu höchstens einem Jahr weiterführen. Danach muß ein Betriebsleiter bestellt werden. (Anm.: vgl. Parlamentarische Materialien, Erläuterungen Seite 16.)
+(3) Bei Verschmelzungen, Umwandlungen, Einbringungen, Zusammenschlüssen, Realteilungen und Spaltungen kann das ursprüngliche Recht zur Ausübung der Konzession vom bisherigen Konzessionsinhaber auf den Nachfolgeunternehmer übertragen werden, wenn dieser die Voraussetzungen des § 7 Abs. 1 Z 1 und 2 erfüllt.
+(4) Die Übertragung der Konzession nach Abs. 4 ist von der Aufsichtsbehörde (§ 3 Abs. 1 und 2) zu genehmigen, und das Erlöschen der Konzession des bisherigen Konzessionsinhabers ist festzustellen (§ 27 Z 5).
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40000926","since":"2000-01-01"} -->
@@ -370,19 +427,19 @@ zu betreiben (Betriebspflicht);
 (6) Beabsichtigt der Konzessionsinhaber die Anwendung von Beförderungspreisen, die von den in einzelnen Verbundräumen geltenden Beförderungspreisen oder von den Regelbeförderungspreisen abweichen, so hat er diese Beförderungspreise (Besondere Beförderungspreise) vor ihrer Anwendung der Aufsichtsbehörde zur Genehmigung vorzulegen. Die Aufsichtsbehörde hat diese Beförderungspreise insbesondere darauf zu prüfen, ob sie unter Berücksichtigung der wirtschaftlichen Lage des Unternehmens angemessen sind und mit den öffentlichen Verkehrsinteressen und dem Gemeinwohl in Einklang stehen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40074085","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 32","id":"NOR40147477","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Beförderungsbedingungen**
-§ 32. Die Beförderungsbedingungen sind vor ihrer Anwendung der Aufsichtsbehörde zur Genehmigung vorzulegen, soweit sie für das Unternehmen im Einzelfalle von den Allgemeinen Beförderungsbedingungen (§ 46 Z 4) abweichen (Besondere Beförderungsbedingungen). Diese hat vor ihrer Entscheidung über das betreffende Ansuchen den Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz, die zuständige Wirtschaftskammer und die Kammer für Arbeiter und Angestellte sowie allenfalls von den Besonderen Beförderungsbedingungen betroffene in § 5 Abs. 1 Z 1 bezeichnete Verkehrsunternehmen zu hören. Gleiches gilt für Änderungen der Besonderen Beförderungsbedingungen. Die Aufsichtsbehörde kann überdies eine Änderung der Besonderen Beförderungsbedingungen verlangen, wenn sich die für ihre Genehmigung maßgeblichen Umstände wesentlich geändert haben.
+§ 32. Die Beförderungsbedingungen sind vor ihrer Anwendung der Aufsichtsbehörde zur Genehmigung vorzulegen, soweit sie für das Unternehmen im Einzelfalle von den Allgemeinen Beförderungsbedingungen (§ 46 Z 4) abweichen (Besondere Beförderungsbedingungen). Diese hat vor ihrer Entscheidung über das betreffende Ansuchen den Bundesminister bzw. die Bundesministerin für Wirtschaft, Familie und Jugend, die zuständige Wirtschaftskammer und die Kammer für Arbeiter und Angestellte sowie allenfalls von den Besonderen Beförderungsbedingungen betroffene in § 5 Abs. 1 Z 1 bezeichnete Verkehrsunternehmen zu hören. Gleiches gilt für Änderungen der Besonderen Beförderungsbedingungen. Die Aufsichtsbehörde kann überdies eine Änderung der Besonderen Beförderungsbedingungen verlangen, wenn sich die für ihre Genehmigung maßgeblichen Umstände wesentlich geändert haben.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40138771","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 33","id":"NOR40147478","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Haltestellengenehmigung**
-§ 33. (1) Die Festsetzung sowie die Verlegung von Haltestellen wird über Antrag des Berechtigungsinhabers vom Landeshauptmann auf Grund einer mit einem Lokalaugenschein verbundenen mündlichen Verhandlung bescheidmäßig genehmigt. Zu dieser Verhandlung sind insbesondere der Unternehmer, der Straßenbaulastträger, die Straßenaufsichtsbehörde, die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, auch die Landespolizeidirektion, und die Gemeinde zu laden. Die Auflassung einer Haltestelle kann sowohl über Antrag des Berechtigungsinhabers als auch erforderlichenfalls von Amts wegen vorgenommen werden. Die Durchführung einer mündlichen mit einem Lokalaugenschein verbundenen Verhandlung ist diesfalls nicht erforderlich.
+§ 33. (1) Die Festsetzung sowie die Verlegung von Haltestellen wird über Antrag des Berechtigungsinhabers vom Landeshauptmann bzw. von der Landeshauptfrau auf Grund einer mit einem Lokalaugenschein verbundenen mündlichen Verhandlung bescheidmäßig genehmigt. Zu dieser Verhandlung sind insbesondere der Unternehmer, der Straßenbaulastträger, die Straßenaufsichtsbehörde, die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, auch die Landespolizeidirektion, und die Gemeinde zu laden. Die Auflassung einer Haltestelle kann sowohl über Antrag des Berechtigungsinhabers als auch erforderlichenfalls von Amts wegen vorgenommen werden. Die Durchführung einer mündlichen mit einem Lokalaugenschein verbundenen Verhandlung ist diesfalls nicht erforderlich.
 (2) Über Antrag kann die Mitbenützung einer für eine bestehende Kraftfahrlinie bereits genehmigte Haltestelle durch weitere Kraftfahrlinien desselben oder eines anderen Berechtigungsinhabers genehmigt werden. Es darf diesfalls nur ein Haltestellenzeichen angebracht werden, dessen Erhaltungskosten zu gleichen Teilen zu tragen sind. Die Durchführung einer mündlichen mit einem Lokalaugenschein verbundenen Verhandlung hat nur zu erfolgen, wenn dies sachlich gerechtfertigt und erforderlich ist.
 (3) Befinden sich die Haltestellen mehrerer Linien oder Unternehmer in unmittelbarer Nähe voneinander, so sind sie, sofern nicht aus betrieblichen Gründen mehrere Haltestellenbereiche erforderlich sind, zu einer Haltestelle zusammenzufassen und mit nur einem Haltestellenzeichen kenntlich zu machen und jedenfalls einheitlich zu bezeichnen.
-(4) Aus besonders wichtigen Gründen kann der Landeshauptmann dem Unternehmer die Ausgestaltung von Haltestellen in wirtschaftlich zumutbaren Grenzen, nicht jedoch straßenbauliche Maßnahmen, die Schneeräumung oder die Reinigung der Haltestellen vorschreiben.
+(4) Aus besonders wichtigen Gründen kann der Landeshauptmann bzw. die Landeshauptfrau dem Unternehmer die Ausgestaltung von Haltestellen in wirtschaftlich zumutbaren Grenzen, nicht jedoch straßenbauliche Maßnahmen, die Schneeräumung oder die Reinigung der Haltestellen vorschreiben.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40000931","since":"2000-01-01"} -->
@@ -394,26 +451,26 @@ zu betreiben (Betriebspflicht);
 (4) Der Unternehmer hat nach Erlöschen der Berechtigung sowie an aufgelassenen Haltestellen die Haltestellenzeichen zu entfernen, oder sie bei vorübergehender Betriebseinstellung als ungültig zu kennzeichnen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40030086","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
+<!-- {"label":"§ 35","id":"NOR40147479","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Übergangsbestimmungen für bestehende Haltestellenzeichen**
-§ 35. (1) Innerhalb von zwei Jahren ab Inkrafttreten dieses Bundesgesetzes haben die Haltestellen für mehrere Linien oder mehrere Unternehmen, die sich in unmittelbarer Nähe voneinander befinden, den Bestimmungen des § 33 Abs. 3 zu entsprechen. Die Einhaltung dieser Vorschriften ist vom Berechtigungsinhaber dem Landeshauptmann sowie, wenn dieser Aufsichtsbehörde ist, dem Bundesminister für Verkehr, Innovation und Technologie zu melden.
+§ 35. (1) Innerhalb von zwei Jahren ab Inkrafttreten dieses Bundesgesetzes haben die Haltestellen für mehrere Linien oder mehrere Unternehmen, die sich in unmittelbarer Nähe voneinander befinden, den Bestimmungen des § 33 Abs. 3 zu entsprechen. Die Einhaltung dieser Vorschriften ist vom Berechtigungsinhaber dem Landeshauptmann bzw. der Landeshauptfrau sowie, wenn dieser bzw. diese Aufsichtsbehörde ist, dem Bundesminister bzw. der Bundesministerin für Verkehr, Innovation und Technologie zu melden.
 (2) Zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Verwendung stehende Haltestellenzeichen haben spätestens zehn Jahre nach Inkrafttreten dieses Gesetzes den Bestimmungen des § 34 zu entsprechen.
 (3) Spätestens zum letztgenannten Termin erlöschen auch alle bis zum Inkrafttreten dieses Bundesgesetzes gemäß § 31 Abs. 2 der 1. Durchführungsverordnung zum Kraftfahrliniengesetz 1952, BGBl. Nr. 206/1954, für Form, Farbe und Art der Anbringung erteilten Ausnahmegenehmigungen für Haltestellen.
-(4) Spätestens ein Jahr nach Wiedererteilung der Konzession, Verlängerung der Konzessionsdauer oder Erneuerung einer Genehmigung sind alle Haltestellen der Kraftfahrlinie in einer diesem Bundesgesetz entsprechenden Weise zu erneuern und anzubringen. Die Einhaltung dieser Vorschriften ist vom Berechtigungsinhaber dem Landeshauptmann sowie, wenn er Aufsichtsbehörde ist, dem Bundesminister für Verkehr, Innovation und Technologie zu melden.
-(5) Sobald unabhängig von den Fällen des Abs. 4 für eine Kraftfahrlinie alle Haltestellen diesem Bundesgesetz entsprechen, ist dies vom Berechtigungsinhaber dem Landeshauptmann sowie, wenn dieser Aufsichtsbehörde ist, dem Bundesminister für Verkehr, Innovation und Technologie zu melden.
+(4) Spätestens ein Jahr nach Wiedererteilung der Konzession, Verlängerung der Konzessionsdauer oder Erneuerung einer Genehmigung sind alle Haltestellen der Kraftfahrlinie in einer diesem Bundesgesetz entsprechenden Weise zu erneuern und anzubringen. Die Einhaltung dieser Vorschriften ist vom Berechtigungsinhaber dem Landeshauptmann bzw. der Landeshauptfrau sowie, wenn er bzw. sie Aufsichtsbehörde ist, dem Bundesminister bzw. der Bundesministerin für Verkehr, Innovation und Technologie zu melden.
+(5) Sobald unabhängig von den Fällen des Abs. 4 für eine Kraftfahrlinie alle Haltestellen diesem Bundesgesetz entsprechen, ist dies vom Berechtigungsinhaber dem Landeshauptmann bzw. der Landeshauptfrau sowie, wenn dieser bzw. diese Aufsichtsbehörde ist, dem Bundesminister bzw. der Bundesministerin für Verkehr, Innovation und Technologie zu melden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40074086","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 36","id":"NOR40147480","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Fahrpläne**
-§ 36. (1) Die Fahrpläne für die Kraftfahrlinien gelten für jeweils eine Jahresfahrplanperiode. Sofern vom Bundesminister für Verkehr, Innovation und Technologie aus Zweckmäßigkeitsgründen nicht anderes bestimmt wird, fällt die Jahresfahrplanperiode mit jener des Eisenbahnbetriebes der Österreichischen Bundesbahnen zusammen.
+§ 36. (1) Die Fahrpläne für die Kraftfahrlinien gelten für jeweils eine Jahresfahrplanperiode. Sofern vom Bundesminister bzw. von der Bundesministerin für Verkehr, Innovation und Technologie aus Zweckmäßigkeitsgründen nicht anderes bestimmt wird, fällt die Jahresfahrplanperiode mit jener des Eisenbahnbetriebes der Österreichischen Bundesbahnen zusammen.
 (2) Die Fahrplanentwürfe sind der Aufsichtsbehörde für jede Fahrplanperiode so rechtzeitig vor ihrem Inkrafttreten vorzulegen, daß ihre Übersendung an den Herausgeber des Österreichischen Kraftfahrlinienkursbuches oder den Herausgeber des Verbundkursbuches (§ 20 Abs. 1 Z 6) zur Veröffentlichung zeitgerecht veranlaßt werden kann.
 (3) Die Fahrplanentwürfe müssen den Vorschreibungen der Berechtigungen entsprechen. Sie haben neben dem Namen und der Anschrift des Unternehmens zu enthalten:
 - 1. Die Angabe des Zeitraumes, für den sie gelten sollen, soweit dieser von der unter Abs. 1 bestimmten Fahrplanperiode abweicht;
 - 2. die Haltestellen auf der dem Berechtigungsbescheid entsprechenden Fahrtstrecke unter Angabe der Entfernungen in Kilometern, wobei Strecken ab 500 Meter auf den nächsten Kilometer aufzurunden sind;
 - 3. die Anführung der beabsichtigten Kurse und deren Fahrtzeiten sowie, falls sie nicht täglich ausgeführt werden, die Angabe der Fahrtage unter Verwendung der für den öffentlichen Verkehr bestimmten Zeichen und Symbole. Allfällige Halte- und Bedienungsverbote sind ersichtlich zu machen;
-- 4. die Fahrpreise.
+- 4. die Fahrpreise, sofern diese bei grenzüberschreitenden Verkehren nicht gesondert bekannt gemacht sind.
 (4) Bei innerstädtischen Verkehren sowie in Verkehrsverbünden kann die Angabe der Entfernung und der Fahrpreise entfallen und erforderlichenfalls durch die Angabe einer Verbundzone und des Fahrpreissystems ersetzt werden.
 (5) Die Fahrplanentwürfe sind jeweils vor Beginn der Fahrplanperiode, mindestens aber einmal im Jahr, mit den in § 5 Abs. 1 Z 1, 6 und 7 angeführten Stellen sowie mit den sonst in Betracht kommenden Verkehrsinteressenten zu erörtern. Verkehrswünsche sind nach Maßgabe der wirtschaftlichen Möglichkeiten zu berücksichtigen.
 (6) Die diesbezüglichen Verhandlungen sind von den Verkehrsverbundorganisationsgesellschaften zu führen. In verbundfreien Räumen haben hiezu unter der Leitung der Aufsichtsbehörde (§ 3 Abs. 1) mündliche Verhandlungen (Fahrplankonferenzen) stattzufinden, zu denen die in Abs. 5 genannten Stellen zu laden sind.
@@ -430,10 +487,11 @@ zu betreiben (Betriebspflicht);
 (3) Die Aufsichtsbehörden haben bei ihren Maßnahmen auch die Ziele der Bundes- und Landesplanung zu beachten.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40000935","since":"2000-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40147481","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Rufbusse und Anrufsammeltaxis**
 § 38. (1) Der Kraftfahrlinienverkehr mit Rufbussen bedarf einer Konzession nach § 1 Abs. 3. Die Bestimmungen der §§ 17 Abs. 1 erster Satz und 36 Abs. 2 bis 4 finden jedoch keine Anwendung. Auf den Haltestellenzeichen ist ein Hinweis auf die Rufbusbedienung anzubringen.
+(1a) Sofern eine bestehende Kraftfahrlinie oder ein Teil derselben als Rufbusverkehr geführt werden soll, ist die gemäß § 1 Abs. 3 erteilte Konzession sinngemäß zu ändern (§ 6).
 (2) Dem Taxigewerbe ist das Anwerben von Fahrgästen bei Haltestellen des Kraftfahrlinienverkehrs nicht gestattet, doch dürfen Anrufsammeltaxis diese Haltestellen außerhalb der täglichen Betriebszeiten der Kraftfahrlinien oder mit Billigung des Berechtigungsinhabers auch während der Betriebszeiten als Abfahrtsstellen benützen.
 (3) Im Sinne der Abs. 1 und 2 gelten als
 - 1. Rufbusse Kraftfahrlinienverkehre, die
@@ -442,7 +500,7 @@ zu betreiben (Betriebspflicht);
 - 2. Anrufsammeltaxis Taxiverkehre, die Fahrgäste nach telefonischer Vorbestellung mit eigens als Anrufsammeltaxi gekennzeichneten Taxis zu festen Abfahrtszeiten von besonders bezeichneten Abfahrtsstellen gegen einen fixen Fahrpreis zu einem gewünschten Fahrziel innerhalb eines vorgegebenen abgegrenzten Betriebsgebietes befördern.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40074087","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 39","id":"NOR40147482","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Abschnitt IV**
 **Bestimmungen über die Fahrzeuge**
@@ -452,27 +510,27 @@ zu betreiben (Betriebspflicht);
 - 1. Omnibusse mit Ausnahme von Oberleitungsomnibussen,
 - 2. Omnibusanhänger,
 - 3. Gelenkkraftfahrzeuge,
-- 4. im innerstaatlichen Kraftfahrlinienverkehr in Ausnahmefällen auch Fahrzeuge des mit Personenkraftwagen betriebenen Mietwagengewerbes auf Grund besonderer Bewilligung durch die Konzessionsbehörde.
+- 4. im innerstaatlichen Kraftfahrlinienverkehr sowie im grenzüberschreitenden Kraftfahrlinienverkehr, der innerhalb der Grenzzone betrieben wird, in Ausnahmefällen auch Fahrzeuge des mit Personenkraftwagen betriebenen Mietwagengewerbes auf Grund besonderer Bewilligung durch die Konzessionsbehörde. Als Grenzzone wird ein Gebiet bezeichnet, das einen Radius von jeweils 30 km ab der Grenzübertrittstelle umfasst.
 (3) Fahrzeuge nach Abs. 2 Z 1 dürfen zur Gepäcksbeförderung Anhänger mitführen, die den Bestimmungen des KFG 1967 entsprechen.
 (4) Die als Linienfahrzeuge eingesetzten Omnibusse müssen an der Fahrzeugfront mit einer Fahrzielanzeige ausgestattet sein. Falls diese nicht selbstleuchtend ist, muß sie während der Dämmerung, bei Dunkelheit oder Nebel oder, wenn es die Witterung sonst erfordert, mit weißem Licht ausreichend beleuchtet sein, darf jeoch nicht blenden. Im Ortslinienverkehr kann die Aufsichtsbehörde die Ausrüstung der Linienfahrzeuge mit selbstleuchtenden oder beleuchtbaren Linienbezeichnungen zusätzlich anordnen. Nach Maßgabe der technischen Möglichkeit soll das Fahrziel auch auf der rechten Seite des Linienfahrzeuges nach Abs. 2 Z 1 bis 3 angegeben werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40000937","since":"2000-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40147486","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Zwischenprüfung**
-§ 40. (1) Die Beschaffenheit und die Wirkungsweise der Bremsanlagen und der Lenkung sowie der Zustand der Bereifung sind jeden dritten Monat unter Verantwortung des betriebsführenden Unternehmers oder des Betriebsleiters oder des Leiters des Betriebsdienstes (§ 41) unter Beiziehung geeigneter Fachkräfte genau zu überprüfen.
+§ 40. (1) Die Beschaffenheit und die Wirkungsweise der Bremsanlagen und der Lenkung sowie der Zustand der Bereifung sind jeden dritten Monat unter Verantwortung des Berechtigungsinhabers oder des Verkehrsleiters (§ 10a) oder des Leiters des Betriebsdienstes (§ 41) unter Beiziehung geeigneter Fachkräfte genau zu überprüfen.
 (2) Das Ergebnis dieser Zwischenüberprüfung sowie die allenfalls zur Herstellung des ordnungsgemäßen Betriebszustandes notwendigen Arbeiten sind in das Wagenbuch (§ 48 KDV 1967) unter Angabe des Zustandes der Lenkung und der Bereifung, der Bremsanlagen samt Ergebnis der Bremsproben (Verzögerung der Bremskräfte) einzutragen. Das Wagenbuch ist bei jeder Begutachtung unaufgefordert vorzulegen.
 (3) Vorübergehend außer Verkehr gesetzte Fahrzeuge sind vor erneuter Inbetriebnahme einer Zwischenüberprüfung zu unterziehen, wenn die letzte Zwischenüberprüfung länger als drei Monate zurückliegt. Die Dauer der Stillegung ist im Wagenbuch zu vermerken.
 (4) Werden bei der Zwischenprüfung Mängel festgestellt, die die Verkehrssicherheit beeinträchtigen, so darf das Fahrzeug vor deren Behebung nicht in Betrieb genommen werden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40000938","since":"2000-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40147487","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Leiter des Betriebsdienstes**
-§ 41. (1) Zur Wahrung der Sicherheit des Kraftfahrlinienbetriebes und zur Besorgung der ihm nach § 20 Z 10 obliegenden Aufgaben kann der Unternehmer einen Leiter des Betriebsdienstes, der weder dem Betriebsleiter (§ 10 Abs. 5) noch dem Betriebsführer (§ 22 Abs. 2) gleichzuhalten ist, bestellen.
+§ 41. (1) Zur Wahrung der Sicherheit des Kraftfahrlinienbetriebes und zur Besorgung der ihm nach § 20 Abs. 1 Z 10 obliegenden Aufgaben kann der Unternehmer einen Leiter des Betriebsdienstes bestellen.
 (2) Ein Leiter des Betriebsdienstes ist vom Unternehmer zu bestellen:
 - 1. wenn die Aufsichtsbehörde dies zur Wahrung der Sicherheit des Kraftfahrlinienbetriebes anordnet;
-- 2. wenn im Linienbetrieb mehr als 40 Fahrzeuge regelmäßig verwendet werden und der Unternehmer oder der Betriebsleiter nicht selbst die Voraussetzungen des Abs. 3 erfüllt.
+- 2. wenn im Linienbetrieb mehr als 40 Fahrzeuge regelmäßig verwendet werden und der Unternehmer oder der Verkehrsleiter nicht selbst die Voraussetzungen des Abs. 3 erfüllt.
 (3) Für die Bestellung zum Leiter des Betriebsdienstes ist erforderlich:
 - 1. im Falle des Abs. 1 die abgeschlossene Ausbildung als Kraftfahrzeugmechaniker oder die Lenkberechtigung für die Klasse D;
 - 2. im Falle des Abs. 2 die Abschlußpüfung an einer Technischen Universität oder an einer Höheren Technischen Lehranstalt oder an einer dieser gleichzuhaltenden Schule und eine wenigstens dreijährige einschlägige Fachpraxis sowie die Ausbildung zur Lenkberechtigung für die Klasse D.
@@ -480,15 +538,15 @@ zu betreiben (Betriebspflicht);
 (5) Der Unternehmer kann für bestimmte räumliche oder sachlich abgegrenzte Bereiche des Betriebes eigene Leiter des Betriebsdienstes einsetzen. Auf diese ist Abs. 4 ebenfalls anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40000939","since":"2000-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40147488","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Meldepflichten**
-§ 42. (1) Der Unternehmer, der Betriebsleiter oder der Leiter des Betriebsdienstes hat der Aufsichtsbehörde anzuzeigen:
+§ 42. (1) Der Unternehmer, der Verkehrsleiter oder der Leiter des Betriebsdienstes hat der Aufsichtsbehörde anzuzeigen:
 - 1. Unfälle im Linienbetrieb, bei denen eine Person getötet oder schwer verletzt worden ist;
 - 2. Betriebsstörungen von mehr als 24 Stunden;
 - 3. sonstige Betriebsvorkommnisse von besonderer Bedeutung.
 (2) Bei Unfällen, in die ein Linienfahrzeug verwickelt war und bei denen eine Person getötet oder erkennbar schwer verletzt wurde, ist der Aufsichtsbehörde eine Durchschrift der von den Organen des öffentlichen Sicherheitsdienstes oder der Straßenaufsicht angefertigten Verkehrsunfallsanzeige zu übersenden.
-(3) Der Unternehmer oder der Betriebsleiter haben der Aufsichtsbehörde bis Ende Februar für das abgelaufene Kalenderjahr Meldung zu machen über:
+(3) Der Unternehmer oder der Verkehrsleiter hat der Aufsichtsbehörde bis Ende Februar für das abgelaufene Kalenderjahr Meldung zu machen über:
 - 1. Art und Anzahl der verwendeten Fahrzeuge;
 - 2. die im Linienverkehr zurückgelegten Fahrtkilometer;
 - 3. die Anzahl der beförderten Personen, aufgegliedert nach Schülern, Lehrlingen, Zeitkartenfahrern und sonstigen Fahrgästen.
@@ -510,7 +568,7 @@ In Verkehrsverbünden kann diese Meldung auch von den Verkehrsverbundorganisatio
 § 44. Fahrgäste haben bei Benützung der Linienfahrzeuge die behördlich genehmigten Beförderungsbedingungen zu beachten und den sich darauf beziehenden Anordnungen des Unternehmers und der im Fahrdienst tätigen Personen Folge zu leisten, widrigenfalls sie von der Fahrt ausgeschlossen werden können.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40081353","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+<!-- {"label":"§ 44a","id":"NOR40147489","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Abschnitt V**
 **Bestimmungen über die Aus- und Weiterbildung von Fahrzeuglenkern**
@@ -531,18 +589,18 @@ denen nach dem 9. September 2008 eine Lenkberechtigung für die Klasse D erstmal
 - 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des entsprechenden harmonisierten Gemeinschaftscodes gemäß dem Verzeichnis der Anhänge I und Ia der Richtlinie 91/439/EWG des Rates vom 29.07.1991, ABl. Nr. L 237 vom 24.08.1991, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29.09.2003, ABl. Nr. L 284, S. 1, oder
 - 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG oder
 - 3. eine von der zuständigen Behörde eines Mitgliedstaates ausgestellte Bescheinigung, mit der das Vorliegen der gemäß der Richtlinie 2003/59/EG geforderten Grundqualifikation oder Weiterbildung bestätigt wird.
-(5) Für Lenker, die in § 44d genannt sind, ist von der Bezirksverwaltungsbehörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
+(5) Für Lenker, die in § 44d genannt sind, ist von der Behörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR40081354","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+<!-- {"label":"§ 44b","id":"NOR40147490","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Grundqualifikation**
 § 44b. (1) Lenker von Omnibussen des Kraftfahrlinienverkehrs, denen nach dem 9. September 2008 eine Lenkberechtigung für die Klasse D erstmals erteilt wurde, haben eine Grundqualifikation nachzuweisen. Der Nachweis der Grundqualifikation wird durch eine Bescheinigung über die erfolgreiche Ablegung einer theoretischen Prüfung vor einer Prüfungskommission und einer praktischen Fahrprüfung erbracht.
-(2) Die Prüfungskommissionen sind vom Landeshauptmann zu bestellen. In diese Kommissionen sind zu berufen:
+(2) Die Prüfungskommissionen sind vom Landeshauptmann bzw. von der Landeshauptfrau zu bestellen. In diese Kommissionen sind zu berufen:
 - 1. ein geeigneter rechtskundiger Bediensteter des höheren Dienstes als Vorsitzender und
 - 2. zwei weitere Mitglieder unter Berücksichtigung der Sachgebiete der Prüfung, von denen ein Mitglied auf Grund eines Vorschlages der zuständigen Kammer für Arbeiter und Angestellte und ein Mitglied auf Grund eines Vorschlages des zuständigen Fachverbandes zu bestellen ist.
-Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erstattet, hat der Landeshauptmann die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen. Für die Abnahme der praktischen Fahrprüfung ist ein gemäß § 8 FSG-PV, BGBl. II Nr. 321/1997 in der Fassung BGBl. II Nr. 65/2006, bestellter Fahrprüfer zu berufen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat für die Erlangung der Grundqualifikation durch Verordnung festzulegen:
+Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erstattet, hat der Landeshauptmann bzw. die Landeshauptfrau die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen. Für die Abnahme der praktischen Fahrprüfung ist ein gemäß § 8 FSG-PV, BGBl. II Nr. 321/1997 in der Fassung BGBl. II Nr. 65/2006, bestellter Fahrprüfer zu berufen.
+(3) Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie hat für die Erlangung der Grundqualifikation durch Verordnung festzulegen:
 - 1. die Sachgebiete der Prüfung,
 - 2. die Form und Dauer der Prüfung,
 - 3. die Anforderungen an die Prüfer,
@@ -555,13 +613,13 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 - 10. die Prüfungen, die den Vorgaben der Richtlinie 2003/59/EG entsprechen und daher eine Prüfung gemäß Abs. 1 ersetzen.
 
 ## § 44c
-<!-- {"label":"§ 44c","id":"NOR40081355","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+<!-- {"label":"§ 44c","id":"NOR40147491","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Weiterbildung**
 § 44c. (1) Lenker von Omnibussen des Kraftfahrlinienverkehrs, die Inhaber eines Fahrerqualifizierungsnachweises sind, müssen entweder alle fünf Jahre vor Ablauf der Gültigkeitsdauer des Fahrerqualifizierungsnachweises oder wenn die Gültigkeitsdauer
 bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildung nachweisen. Lenker, denen vor dem 10. September 2008 eine Lenkberechtigung für die Klasse D erteilt wurde, haben spätestens bis zum 10. September 2013 oder, wenn die Tätigkeit zu diesem Zeitpunkt nicht ausgeübt wird, vor Aufnahme der Tätigkeit eine Weiterbildung nachzuweisen.
-(2) Die Weiterbildung darf nur von Ausbildungsstätten auf Grund einer Ermächtigung des Landeshauptmannes durchgeführt werden. Diese ist auf Antrag zu erteilen, wenn der Antragsteller die durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festgelegten Voraussetzungen erfüllt. Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind. Die Ausbildungsstätten haben als Nachweis über eine erfolgte Weiterbildung eine Bescheinigung auszustellen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat mit Verordnung nähere Vorschriften über die Gegenstände, den Umfang und die Art der Ausbildung, sowie über die Voraussetzungen, unter denen eine Ermächtigung gemäß Abs. 2 zu erteilen ist, über die Voraussetzungen, unter denen ein Ausbilder zugelassen wird, über den Weiterbildungsort und über die auszustellenden Bescheinigungen zu erlassen.
+(2) Die Weiterbildung darf nur von Ausbildungsstätten auf Grund einer Ermächtigung des Landeshauptmannes bzw. der Landeshauptfrau durchgeführt werden. Diese ist auf Antrag zu erteilen, wenn der Antragsteller die durch Verordnung des Bundesministers bzw. der Bundesministerin für Verkehr, Innovation und Technologie festgelegten Voraussetzungen erfüllt. Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind. Die Ausbildungsstätten haben als Nachweis über eine erfolgte Weiterbildung eine Bescheinigung auszustellen.
+(3) Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie hat mit Verordnung nähere Vorschriften über die Gegenstände, den Umfang und die Art der Ausbildung, sowie über die Voraussetzungen, unter denen eine Ermächtigung gemäß Abs. 2 zu erteilen ist, über die Voraussetzungen, unter denen ein Ausbilder zugelassen wird, über den Weiterbildungsort und über die auszustellenden Bescheinigungen zu erlassen.
 
 ## § 44d
 <!-- {"label":"§ 44d","id":"NOR40081356","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
@@ -572,32 +630,31 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 (3) Lenker, die ihren Hauptwohnsitz in Österreich haben oder bei einem in Österreich niedergelassenen Unternehmen arbeiten, können die Weiterbildung in Österreich durchlaufen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40030089","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
+<!-- {"label":"§ 45","id":"NOR40147492","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Abschnitt V**
 **(Anm.: richtig: Abschnitt VI)**
 **Übergangs- und Schlußbestimmungen**
 **Aufsicht**
 § 45. (1) Die Aufsicht über die Kraftfahrlinienunternehmen kommt den Aufsichtsbehörden (§ 3) zu.
-(2) Die mit der Durchführung der Aufsicht beauftragten Organe weisen sich mit vom Bundesminister für Verkehr, Innovation und Technologie ausgestellten Legitimationen aus, die zum Betreten sämtlicher Betriebsanlagen und zur Kontrolle aller Linienfahrzeuge berechtigen. Diese Organe haben in Ausübung des Aufsichtsrechtes weiters Anspruch auf freie Fahrt mit den Linienfahrzeugen.
+(2) Die mit der Durchführung der Aufsicht beauftragten Organe weisen sich mit vom Bundesminister bzw. von der Bundesministerin für Verkehr, Innovation und Technologie ausgestellten Legitimationen aus, die zum Betreten sämtlicher Betriebsanlagen und zur Kontrolle aller Linienfahrzeuge berechtigen. Diese Organe haben in Ausübung des Aufsichtsrechtes weiters Anspruch auf freie Fahrt mit den Linienfahrzeugen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40074088","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
+<!-- {"label":"§ 46","id":"NOR40147493","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Verordnungen**
-§ 46. (1) Durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie können insbesondere erlassen werden:
+§ 46. (1) Durch Verordnung des Bundesministers bzw. der Bundesministerin für Verkehr, Innovation und Technologie können insbesondere erlassen werden:
 - 1. die näheren Vorschriften über
   - a) ein Muster des Konzessionsantrages (§ 2 Abs. 2);
   - b) die Gestaltung, den Farbton und die Anbringung der Haltestellenzeichen (§ 34);
   - c) für den Fahrdienst und die Fahrgäste geltende Verbote (§§ 43 und 44);
-- 2. die näheren Vorschriften über die Prüfung der fachlichen Eignung und der finanziellen Leistungsfähigkeit des Berechtigungswerbers. Weiters nähere Bestimmungen über die Eignungsprüfung hinsichtlich
-  - a) der Sachgebiete der Prüfung,
-  - b) der Prüfungstermine,
-  - c) der Anmeldung zur Prüfung und der Verständigung vom Prüfungstermin,
-  - d) des Prüfungsvorganges,
-  - e) des Prüfungszeugnisses,
-  - f) der Prüfungsgebühren,
-  - g) der Bescheinigung über den Nachweis der fachlichen Eignung;
+- 2. die näheren Vorschriften über die Prüfung der fachlichen Eignung und der Form des Nachweises der finanziellen Leistungsfähigkeit. Nähere Bestimmungen über die Eignungsprüfung insbesondere hinsichtlich
+  - a) der Prüfungstermine,
+  - b) der Anmeldung zur Prüfung und der Verständigung vom Prüfungstermin,
+  - c) der Universitäts-, Fachhochschul- und Fachschuldiplome und sonstige Prüfungszeugnisse, die eine Prüfung über Sachgebiete des Anhanges I der Verordnung (EG) Nr. 1071/2009 ersetzen,
+  - d) der Form und Dauer der Prüfung,
+  - e) der Prüfungsgebühren und gegebenenfalls deren Rückzahlung sowie
+  - f) der aus den Prüfungsgebühren zu zahlenden angemessenen Entschädigung der Mitglieder der Prüfungskommission;
 - 3. unter Berücksichtigung von § 39f Familienlastenausgleichsgesetz 1967 in der Fassung des Bundesgesetzes BGBl. Nr. 433/1996 die von der Wirtschaftskammer Österreich angezeigten Regelbeförderungspreise samt etwaigen Zuschlägen sowie deren Erhöhung auf Grund des vom Österreichischen Statistischen Zentralamt festgestellten Preissteigerungsindex für Kraftfahrlinien. Weiters die näheren Bestimmungen über
   - a) Ermäßigungen,
   - b) Zeitkarten,
@@ -612,19 +669,26 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
   - e) die Rückerstattung der Beförderungspreise,
   - f) die Behandlung verlorener oder zurückgelassener Gegenstände,
   - g) die Haftung des Unternehmens.
-(2) Durch Verordnung kann der Landeshauptmann festlegen, dass sich andere Straßen als Bundesautobahnen und Bundesschnellstraßen (BStG 1971, BGBl. Nr. 286) aus Gründen der Verkehrssicherheit und wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eigenen (§ 7 Abs. 1 Z 4 lit. a).
+(2) Durch Verordnung kann der Landeshauptmann bzw. die Landeshauptfrau festlegen, dass sich andere Straßen als Bundesautobahnen und Bundesschnellstraßen (BStG 1971, BGBl. Nr. 286) aus Gründen der Verkehrssicherheit und wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eigenen (§ 7 Abs. 1 Z 4 lit. a).
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40138772","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 47","id":"NOR40147494","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Strafbestimmungen**
-§ 47. (1) Wer als Berechtigungsinhaber gegen die Bestimmungen des § 20 Abs. 1 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
+§ 47. (1) Wer als Berechtigungsinhaber gegen die Bestimmungen des § 20 Abs. 1 und als Verkehrsleiter gegen die Bestimmungen des § 20 Abs. 1a verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
 (2) Wer als Fahrzeuglenker gegen die Bestimmungen des § 20 Abs. 2 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 726 Euro zu bestrafen.
 (3) Wer gegen die Bestimmungen der auf Grund des § 46 Abs. 1 Z 1 lit. c ergangenen Verordnungen verstößt und hierdurch die öffentliche Sicherheit gefährdet, begeht hinsichtlich der Tat dann, wenn sie nicht gerichtlich strafbar ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 726 Euro bis zu 7 267 Euro zu bestrafen.
-(4) Wer eine Kraftfahrlinie ohne die gemäß § 1 Abs. 3 erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 2 180 Euro bis zu 7 267 Euro zu bestrafen. Die rechtskräftige Bestrafung nach dieser Bestimmung zieht überdies den Entfall der Voraussetzung der Zuverlässigkeit des Unternehmers oder des nach § 10 Abs. 5 erforderlichen Betriebsleiters im Sinne des § 7 Abs. 1 Z 1 und des § 9 dieses Gesetzes nach sich, wenn er bereits einmal wegen der gleichen Übertretung rechtskräftig bestraft wurde.
+(4) Wer eine Kraftfahrlinie ohne die gemäß § 1 Abs. 3 erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe von 2 180 Euro bis zu 7 267 Euro zu bestrafen.
 (5) Strafbar nach Abs. 1 ist der Berechtigungsinhaber auch dann, wenn er in § 20 Abs. 1 genannte Pflichten im Ausland verletzt. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel der Lenker im Zuge einer Straßenkontrolle betreten wurde, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte.
 (6) Als vorläufige Sicherheit gemäß § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung nach Abs. 1 und 4 ein Betrag bis zu 7 267 Euro festgesetzt werden, bei Verdacht einer Übertretung nach Abs. 2 ein Betrag bis zu 726 Euro. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmens, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei der Amtshandlung anwesend ist.
-(7) Der Unternehmer haftet für die über die von ihm beschäftigten Lenker verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
+(7) Der Unternehmer haftet für die über die von ihm beschäftigten Lenker und Verkehrsleiter verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
+(8) Wer als selbstständiger Kraftfahrer die Aufzeichnungs- oder Aufbewahrungspflicht gemäß § 61 verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 000 Euro, im Wiederholungsfall von 145 Euro bis 1 500 Euro zu bestrafen.
+(9) Wer als selbstständiger Kraftfahrer
+- 1. die wöchentliche Höchstarbeitszeit gemäß § 58 überschreitet,
+- 2. die gemäß § 59 vorgeschriebenen Ruhepausen nicht einhält,
+- 3. an Tagen, an denen er Nachtarbeit leistet, die gemäß § 60 Abs. 1 erlaubte Tagesarbeitszeit überschreitet oder
+- 4. geleistete Nachtarbeit nicht gemäß § 60 Abs. 2 ausgleicht,
+begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40074090","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
@@ -636,20 +700,21 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 (2) Die Organe der Bundespolizei haben den nach diesem Bundesgesetz zuständigen Organen der Aufsichtsbehörden über deren Ersuchen zur Sicherung der Ausübung des Aufsichtsrechtes gemäß § 45 Abs. 1 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40081357","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+<!-- {"label":"§ 49","id":"NOR40147495","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Verweisungen**
 § 49. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 684/92 verwiesen wird, ist die Verordnung (EWG) Nr. 684/92 zur Einführung gemeinsamer Regeln für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen, ABl. Nr. L 74 vom 20. 3. 1992, S. 1, geändert durch die Verordnung (EG) Nr. 11/98, ABl. Nr. L 4 vom 8. 1. 1998, S. 1, und der Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, ABl. Nr. L 236 vom 23.9.2003, S. 33, anzuwenden.
-(3) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 12/98 verwiesen wird, ist die Verordnung (EG) Nr. 12/98 über die Bedingungen für die Zulassung von Verkehrsunternehmern zum Personenkraftverkehr innerhalb eines Mitgliedstaats, in dem sie nicht ansässig sind, ABl. Nr. L 4 vom 8. 1. 1998, S. 10, geändert durch die Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, ABl. Nr. L 236 vom 23.9.2003, S. 33, anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1071/2009 verwiesen wird, ist die Verordnung (EG) Nr. 1071/2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. Nr. L 300 vom 14.11.2009, S. 51 anzuwenden.
+(3) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1073/2009 verwiesen wird, ist die Verordnung (EG) Nr. 1073/2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/2006, ABl. Nr. L 300 vom 14.11.2009, S. 88 anzuwenden.
 (4) Soweit in diesem Bundesgesetz auf das Landverkehrsabkommen zwischen der Europäischen Union und der Schweizerischen Eidgenossenschaft verwiesen wird, ist das Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Güter- und Personenverkehr auf Schiene und Straße, ABl. Nr. L 114 vom 30.4.2002, S. 91, anzuwenden.
 (5) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35, anzuwenden.
+(6) Soweit in diesem Bundesgesetz auf die Richtlinie 2002/15/EG verwiesen wird, ist die Richtlinie 2002/15/EG zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002, S. 35 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40030093","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
+<!-- {"label":"§ 50","id":"NOR40147496","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Amtsbeschwerden**
-§ 50. Der Bundesminister für Verkehr, Innovation und Technologie kann gegen Bescheide der Unabhängigen Verwaltungssenate Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
+§ 50. Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie kann gegen Bescheide der Unabhängigen Verwaltungssenate Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40138773","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -676,19 +741,69 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 § 53. Die Bestimmungen dieses Bundesgesetzes in der Fassung BGBl. I Nr. 12/2006 sind auch auf strafbare Handlungen anzuwenden, die vor seinem Wirksamkeitsbeginn begangen worden sind, sofern diese schon zur Zeit ihrer Begehung mit Strafe bedroht waren und nicht einer strengeren Behandlung unterliegen als nach den bisher in Geltung gestandenen Vorschriften. Am Tag des In-Kraft-Tretens dieses Bundesgesetzes in der Fassung BGBl. I Nr. 12/2006 anhängige Verfahren sind nach der bis zum In-Kraft-Treten des Bundesgesetzes, BGBl. I Nr. 12/2006, geltenden Rechtslage zu Ende zu führen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40030095","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
+<!-- {"label":"§ 54","id":"NOR40147497","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Vollziehung**
-§ 54. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie betraut.
+§ 54. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie betraut.
 
-## § 55
-<!-- {"label":"§ 55","id":"NOR40081358","since":"2006-09-27"} -->
+## § 56
+<!-- {"label":"§ 56","id":"NOR40147498","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
-**Bezugnahme auf Richtlinien**
-§ 55. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
-- 1. Richtlinie 96/26/EG des Rates vom 29.04.1996, ABl. Nr. L 124 vom 23.05.1996, S. 1, geändert durch die Richtlinie 98/76/EG des Rates vom 01.10.1998, ABl. Nr. L 277 vom 14.10.1998, S. 17, und die Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, ABl. Nr. L 236 vom 23.09.2003, S. 33, sowie die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004,
-S. 35;
-- 2. Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35.
+**Abschnitt VII**
+**Arbeitszeit der selbstständigen Kraftfahrer**
+**Geltungsbereich**
+§ 56. Die §§ 57 bis 61 gelten für die Arbeitszeit von selbstständigen Kraftfahrern im Kraftfahrlinienverkehr (§ 1 Abs. 1), sofern die Linienstrecke mehr als 50 km beträgt.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR40147499","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Begriffsbestimmungen**
+§ 57. Für die Zwecke dieses Bundesgesetzes bezeichnet der Ausdruck
+- 1. selbstständiger Kraftfahrer: alle Personen, deren berufliche Tätigkeit hauptsächlich darin besteht, mit Gemeinschaftslizenz oder einer anderen berufsspezifischen Beförderungsermächtigung gewerbsmäßig Personen im Kraftfahrlinienverkehr zu befördern, die
+  - a) befugt sind, auf eigene Rechnung zu arbeiten,
+  - b) nicht durch einen Arbeitsvertrag oder ein anderes arbeitsrechtliches Abhängigkeitsverhältnis an einen Arbeitgeber gebunden sind,
+  - c) über den erforderlichen freien Gestaltungsspielraum für die Ausübung der betreffenden Tätigkeit verfügen,
+  - d) deren Einkünfte direkt von den erzielten Gewinnen abhängen und
+  - e) die Freiheit haben, als Einzelne oder durch eine Zusammenarbeit zwischen selbständigen Kraftfahrern Geschäftsbeziehungen zu mehreren Kunden zu unterhalten;
+- 2. Arbeitsplatz:
+  - a) den Standort der Hauptniederlassung des Unternehmens, für das der selbstständige Kraftfahrer tätig ist, und seine verschiedenen Zweigniederlassungen, ob sie nun mit seinem Geschäftssitz oder seiner Hauptniederlassung zusammenfallen oder nicht,
+  - b) das Fahrzeug, das der selbstständige Kraftfahrer bei seiner Tätigkeit benutzt und
+  - c) jeden anderen Ort, an dem die mit der Beförderung verbundenen Tätigkeiten ausgeführt werden;
+- 3. Arbeitszeit: die Zeitspanne zwischen Arbeitsbeginn und Arbeitsende, in der sich der selbstständige Kraftfahrer an seinem Arbeitsplatz befindet, dem Kunden zur Verfügung steht, und während der er seine Funktionen oder Tätigkeiten ausübt; dies umfasst nicht allgemeine administrative Tätigkeiten, die keinen direkten Zusammenhang mit der gerade ausgeführten spezifischen Transporttätigkeit aufweisen, sowie die Ruhepausen gemäß § 59;
+- 4. Woche: den Zeitraum von Montag 00.00 Uhr bis Sonntag 24.00 Uhr;
+- 5. Tagesarbeitszeit: die Arbeitszeit innerhalb eines ununterbrochenen Zeitraumes von vierundzwanzig Stunden;
+- 6. Nachtzeit: die Zeit zwischen 0.00 Uhr und 04.00 Uhr;
+- 7. Nachtarbeit: jede Arbeit, die während der Nachtzeit ausgeführt wird.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40147500","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Wöchentliche Höchstarbeitszeit**
+§ 58. Die durchschnittliche wöchentliche Arbeitszeit eines selbstständigen Kraftfahrers darf 48 Stunden nicht überschreiten. Die wöchentliche Höchstarbeitszeit kann bis zu 60 Stunden betragen, sofern der Wochendurchschnitt in einem Zeitraum von sechs Monaten 48 Stunden nicht übersteigt.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR40147501","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Ruhepausen**
+§ 59. (1) Die Tagesarbeitszeit eines selbstständigen Kraftfahrers ist
+- 1. bei einer Gesamtdauer zwischen sechs und neun Stunden durch eine Ruhepause von mindestens 30 Minuten,
+- 2. bei einer Gesamtdauer von mehr als neun Stunden durch eine Ruhepause von mindestens 45 Minuten,
+zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
+(2) Die Ruhepause kann in mehrere Teile von mindestens 15 Minuten aufgeteilt werden.
+(3) Bei Teilung der Ruhepause nach Abs. 2 ist der erste Teil nach spätestens sechs Stunden einzuhalten.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40147502","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Nachtarbeit**
+§ 60. (1) Die Tagesarbeitszeit eines selbstständigen Kraftfahrers darf an Tagen, an denen er Nachtarbeit leistet, zehn Stunden nicht überschreiten.
+(2) Der selbstständige Kraftfahrer hat Nachtarbeit binnen 14 Tagen durch eine Verlängerung einer täglichen oder wöchentlichen Ruhezeit im Ausmaß der geleisteten Nachtarbeit auszugleichen.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR40147503","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Aufzeichnungspflicht**
+§ 61. Jeder selbstständige Kraftfahrer hat Aufzeichnungen über die von ihm geleistete Arbeitszeit zu führen und diese mindestens 2 Jahre lang aufzubewahren. Diese Aufzeichnungen sind der Behörde nach Aufforderung lückenlos und geordnet nach Datum zur Verfügung zu stellen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40030096","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->

@@ -13,24 +13,27 @@ language_status: "official"
 # Gelegenheitsverkehrs-Gesetz 1996
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40073488","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40147504","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. (1) Dieses Bundesgesetz gilt für die gewerbsmäßige Beförderung von Personen mit Kraftfahrzeugen, ausgenommen die gewerbsmäßige Beförderung von Personen im Kraftfahrlinienverkehr auf Grund des Kraftfahrliniengesetzes, BGBl. I Nr. 203/1999.
+§ 1. (1) Dieses Bundesgesetz gilt für
+- 1. die gewerbsmäßige Beförderung von Personen mit Kraftfahrzeugen sowie
+- 2. die Arbeitszeit von selbstständigen Kraftfahrern bei der gewerbsmäßigen Beförderung von Personen mit Omnibussen.
+Dieses Bundesgesetz gilt nicht für die gewerbsmäßige Beförderung von Personen im Kraftfahrlinienverkehr auf Grund des Kraftfahrliniengesetzes, BGBl. I Nr. 203/1999.
 (2) Soweit dieses Bundesgesetz nicht besondere Bestimmungen trifft, gilt für die diesem Bundesgesetz unterliegenden Gewerbezweige (Abs. 1) die Gewerbeordnung 1994, BGBl. Nr. 194, mit der Maßgabe, daß die Gewerbe nach dem Gelegenheitsverkehrsgesetz als reglementierte Gewerbe gelten, auf die § 95 Abs. 2 der GewO 1994 anzuwenden ist.
 (3) (Verfassungsbestimmung) Zu den Angelegenheiten des Gewerbes im Sinne des Artikels 10 Abs. 1 Z 8 B-VG gehören nicht die Angelegenheiten der Beförderung von Personen mit Fahrzeugen, die durch die Kraft von Tieren bewegt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40073489","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40147505","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **ABSCHNITT II**
 **Besondere Bestimmungen über die Konzession**
 **Konzessionspflicht**
 § 2. (1) Die gewerbsmäßige Beförderung von Personen mit Kraftfahrzeugen im Umfang des § 1 Abs. 1 darf nur auf Grund einer Konzession ausgeübt werden.
 (2) Eine Konzession auf Grund des Kraftfahrliniengesetzes, BGBl. I Nr. 203/1999, gilt auch als Konzession für das Ausflugswagen- und Mietwagen-Gewerbe mit Omnibussen. Die Anzahl der für diese Gelegenheitsverkehrs-Gewerbe zulässigen Fahrzeuge richtet sich nach der im Kraftfahrlinienverkehr eingesetzten Anzahl der Fahrzeuge.
-(3) Wer ein Gewerbe gemäß § 3 Abs. 1 ausüben will, hat einen Antrag auf Erteilung einer Konzession bei der Behörde, die für den beabsichtigten Standort zuständig ist, einzubringen. Dem Antrag sind die Belege gemäß § 339 Abs. 3 Z 1 bis 3 GewO 1994 anzuschließen.
+(3) Wer ein Gewerbe gemäß § 3 Abs. 1 ausüben will, hat einen Antrag auf Erteilung einer Konzession bei der Behörde, die für den beabsichtigten Standort zuständig ist, einzubringen. Dem Antrag sind die Belege gemäß § 339 Abs. 3 Z 1 bis 3 GewO 1994 und, die Nachweise der Konzessionsvoraussetzungen gemäß § 5 anzuschließen. Die Frist für die Bearbeitung des Antrags auf Erteilung einer Konzession richtet sich nach § 73 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), BGBl.Nr 51, mit der Maßgabe, dass ab dem Zeitpunkt, zu dem alle erforderlichen Belege bei der Behörde eingelangt sind, für das Ausflugswagen-Gewerbe, das Stadtrundfahrten-Gewerbe und das Mietwagen-Gewerbe mit Omnibussen eine Frist von drei Monaten gemäß Art. 11 Abs. 3 Verordnung (EG) Nr. 1071/09 nicht überschritten werden darf.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40073490","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
@@ -46,49 +49,51 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 24/2006)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40073491","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 4","id":"NOR40147506","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Umfang der Konzession**
 § 4. (1) Die Konzession ist für eine bestimmte Zahl von Fahrzeugen zu erteilen.
 (2) Eine Vermehrung der Zahl der Fahrzeuge bedarf einer Genehmigung, für die, ausgenommen das Erfordernis der Erbringung des Befähigungsnachweises, dieselben Vorschriften wie für die Erteilung der Konzession gelten.
-(3) Setzt der Konzessionsinhaber weniger Kraftfahrzeuge ein, als vom Konzessionsumfang umfasst sind, so bedarf dies keiner Genehmigung. Die finanzielle Leistungsfähigkeit ist jedoch, solange keine entsprechende Änderung des Konzessionsumfanges beantragt wird, weiterhin für den in der Konzession angeführten Umfang nachzuweisen. Wird der Konzessionsumfang eingeschränkt, so sind die überzähligen, gemäß der VO (EWG) Nr. 684/92 ausgestellten Abschriften der Gemeinschaftslizenz unverzüglich bei der Konzessionsbehörde abzugeben.
+(3) Setzt der Konzessionsinhaber weniger Kraftfahrzeuge ein, als vom Konzessionsumfang umfasst sind, so bedarf dies keiner Genehmigung. Die finanzielle Leistungsfähigkeit ist jedoch, solange keine entsprechende Änderung des Konzessionsumfanges beantragt wird, weiterhin für den in der Konzession angeführten Umfang nachzuweisen. Wird der Konzessionsumfang eingeschränkt, so sind die überzähligen, gemäß der Verordnung (EG) Nr. 1073/09 ausgegebenen beglaubigten Abschriften der Gemeinschaftslizenz unverzüglich bei der Konzessionsbehörde abzugeben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40073492","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40147507","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Voraussetzungen für die Erteilung der Konzession**
-§ 5. (1) Die Konzession darf nur erteilt werden, wenn neben den allgemeinen Voraussetzungen für die Ausübung eines reglementierten Gewerbes
+§ 5. (1) Die Konzession darf nur erteilt werden, wenn neben den allgemeinen Voraussetzungen für die Ausübung eines reglementierten Gewerbes folgende Voraussetzungen gemäß Art. 3 Verordnung (EG) Nr. 1071/09 erfüllt sind:
 - 1. die Zuverlässigkeit,
-- 2. die finanzielle Leistungsfähigkeit und
-- 3. die fachliche Eignung (Befähigungsnachweis)
-vorliegen. Der Bewerber hat überdies entsprechend dem beabsichtigten Konzessionsumfang (§ 4) in der in Aussicht genommenen Standortgemeinde oder einer daran unmittelbar angrenzenden Gemeinde über die erforderlichen Abstellplätze außerhalb von Straßen mit öffentlichem Verkehr zu verfügen. Sämtliche Voraussetzungen müssen während der gesamten Dauer der Gewerbeausübung vorliegen. Werden diese Voraussetzungen vom Gewerbetreibenden nicht mehr erfüllt, so ist die Konzession zu entziehen. Die §§ 87 bis 91 GewO 1994 bleiben hiervon unberührt. Die zuständige Gliederung der Landeskammer der gewerblichen Wirtschaft ist vor der Erteilung der Konzession aufzufordern, zur Frage der Leistungsfähigkeit des Betriebes ein Gutachten abzugeben.
+- 2. die finanzielle Leistungsfähigkeit,
+- 3. die fachliche Eignung (Befähigungsnachweis) und
+- 4. eine tatsächliche und dauerhafte Niederlassung in Österreich.
+Z 1 bis 4 gilt auch für die nicht von der Verordnung (EG) Nr. 1071/09 erfassten Gewerbe. Der Bewerber hat überdies entsprechend dem beabsichtigten Konzessionsumfang (§ 4) in der in Aussicht genommenen Standortgemeinde oder einer daran unmittelbar angrenzenden Gemeinde über die erforderlichen Abstellplätze außerhalb von Straßen mit öffentlichem Verkehr zu verfügen. Sämtliche Voraussetzungen müssen während der gesamten Dauer der Gewerbeausübung vorliegen. Werden diese Voraussetzungen vom Gewerbetreibenden nicht mehr erfüllt, so ist die Konzession zu entziehen. Die §§ 87 bis 91 GewO 1994 bleiben hiervon unberührt. Die zuständige Gliederung der Landeskammer der gewerblichen Wirtschaft ist vor der Erteilung der Konzession aufzufordern, zur Frage der Leistungsfähigkeit des Betriebes eine Stellungnahme abzugeben.
 (2) Für das Gästewagen-Gewerbe mit Personenkraftwagen sind die finanzielle Leistungsfähigkeit (Abs. 1 Z 2) und die fachliche Eignung (Befähigungsnachweis) (Abs. 1 Z 3) nicht erforderlich.
-(2a) Beim Ausflugswagen-Gewerbe, Stadtrundfahrten-Gewerbe und Mietwagen-Gewerbe mit Omnibussen sind die Voraussetzungen gemäß Abs. 1 Z 1 bis 3 der zur Erteilung der Konzession zuständigen Behörde mindestens alle fünf Jahre ab Erteilung der Konzession nachzuweisen. Stellt die Behörde bei dieser Prüfung fest, dass die finanzielle Leistungsfähigkeit nicht mehr gegeben ist, kann sie dem Konzessionsinhaber eine zusätzliche, ein Jahr nicht übersteigende Frist für den Nachweis der finanziellen Leistungsfähigkeit setzen, wenn die wirtschaftliche Lage des Unternehmens annehmen lässt, dass die Voraussetzung der finanziellen Leistungsfähigkeit in absehbarer Zukunft auf der Grundlage eines Finanzplanes erneut und auf Dauer erfüllt wird. Überprüfungen im Rahmen der Erteilung einer Gemeinschaftslizenz gemäß Art. 3a in Verbindung mit Art. 3 der VO (EWG) Nr. 684/92 gelten als Überprüfung der Voraussetzungen gemäß Abs. 1 Z 1 bis 3.
-(3) Die Zuverlässigkeit ist insbesondere dann nicht gegeben, wenn
-- 1. der Antragsteller oder Gewerbeberechtigte von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt wurde, solange die Verurteilung weder getilgt ist noch der Beschränkung der Auskunft aus dem Strafregister unterliegt (§§ 1 bis 6 Tilgungsgesetz 1972, BGBl. Nr. 68), oder
-- 2. dem Antragsteller oder Gewerbeberechtigten auf Grund der geltenden Vorschriften die Bewilligung zur Ausübung des Personenbeförderungsgewerbes rechtskräftig entzogen wurde oder
-- 3. der Antragsteller oder Gewerbeberechtigte wegen schwerer Verstöße gegen die Vorschriften über
+(2a) Beim Ausflugswagen-Gewerbe, Stadtrundfahrten-Gewerbe und Mietwagen-Gewerbe mit Omnibussen sind die Voraussetzungen gemäß Abs. 1 Z 1 bis 4 der zur Erteilung der Konzession zuständigen Behörde mindestens alle fünf Jahre ab Erteilung der Konzession nachzuweisen. Überprüfungen im Rahmen der Erteilung einer Gemeinschaftslizenz gemäß Art. 4 der Verordnung (EG) Nr. 1073/09 gelten als Überprüfung der Voraussetzungen gemäß Abs. 1 Z 1 bis 4.
+(3) Die Zuverlässigkeit ist, abgesehen von den in Art. 6 Abs. 1 Verordnung (EG) Nr. 1071/09 geregelten Fällen, insbesondere dann nicht gegeben, wenn
+- 1. der Antragsteller, Gewerbeberechtigte oder der Verkehrsleiter von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt wurde, solange die Verurteilung weder getilgt ist noch der Beschränkung der Auskunft aus dem Strafregister unterliegt (§§ 1 bis 6 Tilgungsgesetz 1972, BGBl. Nr. 68), oder
+- 2. dem Antragsteller, dem Gewerbeberechtigten oder dem Verkehrsleiter aufgrund der geltenden Vorschriften die Bewilligung zur Ausübung des Personenbeförderungsgewerbes rechtskräftig entzogen wurde oder
+- 3. der Antragsteller, der Gewerbeberechtigte oder der Verkehrsleiter wegen schwerwiegender Verstöße gegen die Vorschriften über
   - a) die für den Berufszweig geltenden Entlohnungs- und Arbeitsbedingungen oder
   - b) die Personenbeförderung, insbesondere die Lenk- und Ruhezeiten der Fahrer, die Gewichte und Abmessungen der Kraftfahrzeuge und die Sicherheit im Straßenverkehr und der Kraftfahrzeuge, den Umweltschutz sowie die sonstigen Vorschriften in Bezug auf die Berufspflichten,
 rechtskräftig bestraft wurde.
-(4) Die finanzielle Leistungsfähigkeit ist gegeben, wenn die zur ordnungsgemäßen Inbetriebnahme und Führung des Unternehmens erforderlichen finanziellen Mittel verfügbar sind. Die zur Beurteilung der finanziellen Leistungsfähigkeit für die ordnungsgemäße Inbetriebnahme und Führung des Unternehmens heranzuziehenden Geschäftsdaten, aus denen die wirtschaftliche Lage des Unternehmens ersichtlich ist, und die erforderlichen finanziellen Mittel sind durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festzulegen.
-(5) Die Voraussetzung der fachlichen Eignung (Befähigungsnachweis) wird nachgewiesen durch
-- 1. eine Bescheinigung über die erfolgreiche Ablegung einer Prüfung vor einer Prüfungskommission, die vom Landeshauptmann bestellt wird, oder
-- 2. eine Bescheinigung der Prüfungskommission auf Grund von Universitäts-, Fachhochschul- oder Fachschuldiplomen, die gründliche Kenntnisse aller Sachgebiete der Prüfung im Sinne des Abs. 8 Z 1 gewährleisten. Werden durch die Universitäts-, Fachhochschul- und Fachschuldiplome nicht alle Sachgebiete der Prüfung abgedeckt, so ersetzt die Bescheinigung die Prüfung im Sinne der Z 1 nur für jene Sachgebiete, für die auf Grund der Universitäts-, Fachhochschul- oder Fachschuldiplome gründliche Kenntnisse gewährleistet sind.
-Beim Taxi-Gewerbe und Mietwagen-Gewerbe mit Personenkraftwagen ist zusätzlich eine mindestens dreijährige fachliche Tätigkeit in dem jeweils angestrebten Gewerbe selbst oder in einem Betrieb, in dem dieses Gewerbe gemeinsam mit anderen Gewerben ausgeübt wird, oder in einem dem Gewerbe fachlich nahestehenden Berufszweig durch eine Bestätigung eines Sozialversicherungsträgers nachzuweisen. Die §§ 18 und 19 GewO 1994 sind nicht anzuwenden.
-(6) Die Prüfungskommissionen sind vom Landeshauptmann zu bestellen. In diese Kommissionen hat der Landeshauptmann zwei Personen, die das betreffende Gewerbe als Gewerbeinhaber oder Pächter seit mindestens drei Jahren ohne Unterbrechung ausüben oder in diesem Gewerbe als Geschäftsführer oder Filialgeschäftsführer ebensolange ohne Unterbrechung tätig sind, auf Grund eines Vorschlages der zuständigen Fachgruppe zu berufen. In die Kommissionen sind überdies unter Berücksichtigung der Sachgebiete der Prüfung zwei weitere Fachleute zu berufen; die Berufung eines dieser Fachleute wird vom Landeshauptmann auf Grund eines Vorschlages der zuständigen Kammer für Arbeiter und Angestellte vorgenommen. Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat der Landeshauptmann die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen. Zum Vorsitzenden der Kommission hat der Landeshauptmann einen für diese Aufgabe geeigneten Beamten des höheren Dienstes zu bestellen.
+(4) Die finanzielle Leistungsfähigkeit für das Taxi-Gewerbe, das Mietwagen-Gewerbe mit Personenkraftwagen und das mit Omnibussen ausgeübte Gästewagen-Gewerbe ist gegeben, wenn die zur ordnungsgemäßen Inbetriebnahme und Führung des Unternehmens erforderlichen finanziellen Mittel verfügbar sind. Die zur Beurteilung der finanziellen Leistungsfähigkeit für die ordnungsgemäße Inbetriebnahme und Führung des Unternehmens heranzuziehenden Geschäftsdaten, aus denen die wirtschaftliche Lage des Unternehmens ersichtlich ist, und die erforderlichen finanziellen Mittel sind durch Verordnung der Bundesministerin/des Bundesministers für Verkehr, Innovation und Technologie festzulegen. Die finanzielle Leistungsfähigkeit hinsichtlich des Ausflugswagen-Gewerbes, des Stadtrundfahrten-Gewerbes und des Mietwagen-Gewerbes mit Omnibussen ist gegeben, wenn die Voraussetzungen gemäß Art. 7 Verordnung (EG) Nr. 1071/09 vorliegen und keine erheblichen Rückstände an Steuern oder an Beiträgen zur Sozialversicherung bestehen, die aus unternehmerischer Tätigkeit geschuldet werden. Die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie kann durch Verordnung nähere Bestimmungen über den Nachweis der finanziellen Leistungsfähigkeit festlegen.
+(5) Die Voraussetzung der fachlichen Eignung (Befähigungsnachweis) für das Ausflugswagen-Gewerbe, das Stadtrundfahrten-Gewerbe und das Mietwagen-Gewerbe mit Omnibussen wird nachgewiesen durch eine Bescheinigung gemäß Anhang III der Verordnung (EG) Nr. 1071/09 über die erfolgreiche Ablegung einer Prüfung vor einer Prüfungskommission, die von der Landeshauptfrau/vom Landeshauptmann bestellt wird. Die Gestaltung der Bescheinigung (Sicherheitsmerkmale) ist durch Verordnung der Bundesministerin/des Bundesministers für Verkehr, Innovation und Technologie festzulegen. Die §§ 18 und 19 GewO 1994 sind nicht anzuwenden.
+(5a) Die Voraussetzung der fachlichen Eignung (Befähigungsnachweis) für das Taxi-Gewerbe, das Mietwagen-Gewerbe mit Personenkraftwagen und das mit Omnibussen ausgeübte Gästewagen-Gewerbe wird nachgewiesen durch
+- 1. eine Bescheinigung gemäß Abs. 8 Z 5 über die erfolgreiche Ablegung einer Prüfung vor einer Prüfungskommission, die von der Landeshauptfrau/vom Landeshauptmann bestellt wird, oder
+- 2. eine Bescheinigung der Prüfungskommission aufgrund von Universitäts-, Fachhochschul- oder Fachschuldiplomen sowie sonstigen Prüfungszeugnissen, die gründliche Kenntnisse von Sachgebieten der Prüfung im Sinne des Abs. 8 Z 1 gewährleisten. Werden durch die Universitäts-, Fachhochschul- und Fachschuldiplome sowie sonstigen Prüfungszeugnisse nicht alle Sachgebiete der Prüfung abgedeckt, so ersetzt die Bescheinigung die Prüfung im Sinne der Z 1 nur für jene Sachgebiete, für die aufgrund der Universitäts-, Fachhochschul- oder Fachschuldiplome sowie sonstigen Prüfungszeugnisse gründliche Kenntnisse gewährleistet sind.
+Beim Taxi-Gewerbe und Mietwagen-Gewerbe mit Personenkraftwagen ist zusätzlich eine mindestens dreijährige fachliche Tätigkeit in dem jeweils angestrebten Gewerbe selbst oder in einem Betrieb, in dem dieses Gewerbe gemeinsam mit anderen Gewerben ausgeübt wird, oder in einem dem Gewerbe fachlich nahestehenden Berufszweig durch eine Bestätigung eines Sozialversicherungsträgers nachzuweisen. Bestätigungen über ein geringfügiges Beschäftigungsverhältnis im Sinne des § 5 Abs. 2 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, können auf die mindestens dreijährige fachliche Tätigkeit nicht angerechnet werden. Die §§ 18 und 19 GewO 1994 sind nicht anzuwenden.
+(6) Die Prüfungskommissionen sind von der Landeshauptfrau/vom Landeshauptmann zu bestellen. In diese Kommissionen hat die Landeshauptfrau/der Landeshauptmann zwei Personen, die das betreffende Gewerbe als Gewerbeinhaber oder Pächter seit mindestens drei Jahren ohne Unterbrechung ausüben oder in diesem Gewerbe als Geschäftsführer, Filialgeschäftsführer oder Verkehrsleiter ebensolange ohne Unterbrechung tätig sind, aufgrund eines Vorschlages der zuständigen Fachgruppe zu berufen. In die Kommissionen sind überdies unter Berücksichtigung der Sachgebiete der Prüfung zwei weitere Fachleute zu berufen; die Berufung eines dieser Fachleute wird von der Landeshauptfrau/vom Landeshauptmann auf Grund eines Vorschlages der zuständigen Kammer für Arbeiter und Angestellte vorgenommen. Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat die Landeshauptfrau/der Landeshauptmann die jeweilige Berufung nach Anhörung der säumigen Stelle vorzunehmen. Zum Vorsitzenden der Kommission hat die Landeshauptfrau/der Landeshauptmann einen für diese Aufgabe geeigneten öffentlich Bediensteten des höheren Dienstes zu bestellen.
 (7) Der Befähigungsnachweis ist in den im § 17 Abs. 1 GewO 1994 geregelten Fällen nicht erforderlich, wobei auch folgende Gewerbe als gleiche Gewerbe im Sinne des § 17 Abs. 1 GewO 1994 gelten:
 - 1. das Ausflugswagen-(Stadtrundfahrten)Gewerbe und das mit Omnibussen ausgeübte Mietwagen-Gewerbe;
 - 2. das mit Personenkraftwagen ausgeübte Mietwagen-Gewerbe und das Taxi-Gewerbe.
 Die in Z 1 angeführten Gewerbe gelten jedoch gegenüber den in Z 2 aufgezählten nicht als gleiche Gewerbe im Sinne des § 17 Abs. 1 GewO 1994.
-(8) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf den jeweiligen Stand der Entwicklung des betreffenden Gewerbes, auf die von Personen, die die Leistungen des Gewerbes in Anspruch nehmen, üblicherweise gestellten Anforderungen, auf Gefahren für Leben, Gesundheit oder Eigentum, die von der Gewerbeausübung ausgehen, auf die für die Gewerbeausübung geltenden besonderen Rechtsvorschriften, durch Verordnung
-- 1. die Sachgebiete der Prüfung,
+(8) Die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf den jeweiligen Stand der Entwicklung des betreffenden Gewerbes, auf die von Personen, die die Leistungen des Gewerbes in Anspruch nehmen, üblicherweise gestellten Anforderungen, auf Gefahren für Leben, Gesundheit oder Eigentum, die von der Gewerbeausübung ausgehen, auf die für die Gewerbeausübung geltenden besonderen Rechtsvorschriften, durch Verordnung
+- 1. die Sachgebiete der Prüfung für das Taxi-Gewerbe, das Mietwagen-Gewerbe mit Personenkraftwagen und das mit Omnibussen ausgeübte Gästewagen-Gewerbe,
 - 2. die Form und Dauer der Prüfung,
 - 3. die Anforderungen an die Prüfer,
 - 4. nähere Bestimmungen über die Anberaumung der Termine,
-- 5. die auszustellenden Bescheinigungen nach Abs. 5,
+- 5. die auszustellenden Bescheinigungen für das Taxi-Gewerbe, das Mietwagen-Gewerbe mit Personenkraftwagen und das mit Omnibussen ausgeübte Gästewagen-Gewerbe nach Abs. 5a,
 - 6. nähere Bestimmungen über die Wiederholung der Prüfung,
-- 7. die Universitäts-, Fachhochschul- und Fachschuldiplome, die gründliche Kenntnisse der Sachgebiete im Sinne der Z 1 gewährleisten,
+- 7. die Universitäts-, Fachhochschul- und Fachschuldiplome sowie sonstigen Prüfungszeugnisse, die gründliche Kenntnisse der Sachgebiete im Sinne des Anhangs I der Verordnung (EG) Nr. 1071/09 für das Ausflugswagen-Gewerbe, das Stadtrundfahrten-Gewerbe und das Mietwagen-Gewerbe mit Omnibussen oder im Sinne der Z 1 für das Taxi-Gewerbe, das Mietwagen-Gewerbe mit Personenkraftwagen und das mit Omnibussen ausgeübte Gästewagen-Gewerbe gewährleisten,
 - 8. die vom Prüfling zu zahlende, den besonderen Verwaltungsaufwand einschließlich einer angemessenen Entschädigung der Mitglieder der Prüfungskommission entsprechende Prüfungsgebühr, wobei auch auf die wirtschaftlichen Verhältnisse des Prüflings Bedacht genommen werden kann,
 - 9. die aus den Prüfungsgebühren zu zahlende angemessene Entschädigung der Mitglieder der Prüfungskommission sowie
 - 10. die Voraussetzungen für die Rückzahlung der Prüfungsgebühr bei Nichtablegung oder teilweiser Ablegung der Prüfung sowie die Höhe der rückzuzahlenden Prüfungsgebühr
@@ -105,46 +110,69 @@ festzulegen.
 (4) Tritt in den Betrieb eines Einzelkaufmannes ein Gesellschafter ein, so darf die durch den Eintritt des Gesellschafters entstandene Personengesellschaft auf Grund der diesem Betrieb entsprechenden Konzession des Einzelkaufmannes das Gewerbe durch längstens sechs Monate nach der Eintragung der Personengesellschaft in das Firmenbuch weiter ausüben. Die Personengesellschaft hat die Eintragung und die weitere Ausübung innerhalb von zwei Wochen nach der Eintragung anzuzeigen. Nach Ablauf von sechs Monaten nach der Eintragung endet die Konzession.
 (5) Die Anzeige gemäß Abs. 4 ist bei der für die Erteilung der Konzession zuständigen Behörde zu erstatten. Wenn die im Abs. 4 geforderten Voraussetzungen gegeben sind, hat diese Behörde die Anzeige mit Bescheid zur Kenntnis zu nehmen; sind die im Abs. 4 geforderten Voraussetzungen nicht gegeben, so hat die Behörde dies mit Bescheid festzustellen und die weitere Gewerbeausübung zu untersagen.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40073494","since":"2006-02-17"} -->
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40147519","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
-**Fortbetriebsrechte**
-§ 7. (1) Die Bestimmungen der §§ 41 bis 45 GewO 1994 gelten mit den Maßgaben, dass an die Stelle der Bezirksverwaltungsbehörde die Konzessionsbehörde tritt und dass das Fortbetriebsrecht einer natürlichen Person spätestens nach einem Jahr, endet, wenn nicht vorher ein Geschäftsführer bestellt wird; die Behörde kann eine Verlängerung dieser Frist um höchstens sechs Monate in begründeten Fällen genehmigen.
-(2) Abweichend von Abs. 1 endet das Fortbetriebsrecht nicht und ist die Bestellung eines Geschäftsführers nicht erforderlich, wenn die fortbetriebsberechtigte Person die Voraussetzungen des § 5 erfüllt, wobei vom Nachweis der fachlichen Eignung der fortbetriebsberechtigten Person abgesehen werden kann, wenn diese eine praktische Berufserfahrung von mindestens 3 Jahren in der laufenden Geschäftsführung dieses Betriebes nachweisen kann. Das Vorliegen dieser praktischen Berufserfahrung ist mit Bescheid festzustellen.
+**Verkehrsleiter**
+§ 6a. (1) Für jedes Unternehmen des Ausflugswagen-Gewerbes, des Stadtrundfahrten-Gewerbes und des Mietwagen-Gewerbes mit Omnibussen ist ein Verkehrsleiter gegenüber der konzessionserteilenden Behörde zu benennen. Erfüllt die genannte Person die Voraussetzungen gemäß Artikel 4 der Verordnung (EG) Nr. 1071/09, ist die Benennung mit Bescheid durch die konzessionserteilende Behörde zu genehmigen. Sofern nicht eine andere Person als Verkehrsleiter benannt wird, gilt eine natürliche Person, der eine Konzession gemäß § 5 erteilt wurde, als Verkehrsleiter; ist in einem Unternehmen die Bestellung eines gewerberechtlichen Geschäftsführers gemäß § 39 GewO 1994 von der Behörde bescheidmäßig genehmigt worden, so gilt jedenfalls dieser als Verkehrsleiter; eine bescheidmäßige Genehmigung ist in diesen Fällen nicht erforderlich. Die Aufnahme der Gewerbeausübung ohne Verkehrsleiter ist unzulässig.
+(2) Wird festgestellt, dass bei einem Unternehmer oder einem Geschäftsführer, der auch Verkehrsleiter ist, die Zuverlässigkeit nicht mehr vorliegt, ist jedenfalls gemäß Artikel 14 der Verordnung (EG) Nr. 1071/09 mit Bescheid auszusprechen, dass diese Person ungeeignet ist, die Verkehrstätigkeiten eines Unternehmens zu leiten.
+(3) Verkehrsleiter sind von der konzessionserteilenden Behörde in das Verkehrsunternehmensregister gemäß § 18a Abs. 3 Z 3 einzutragen.
+(4) Die Bestimmungen des Artikel 13 Abs. 1 lit. a Verordnung (EG) Nr. 1071/09 gelten unbeschadet der Bestimmungen der §§ 41 bis 45 GewO 1994 über die Fortbetriebsrechte.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40073495","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40147508","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Bestimmungen über die Gewerbeausübung**
 § 10. (1) Die Fahrten des Ausflugswagen-(Stadtrundfahrten)Gewerbes müssen zum Ausgangspunkt zurückführen; Fahrgäste dürfen nur für die gesamte Fahrtstrecke aufgenommen werden.
 (2) Gewerbetreibende, die zur Ausübung des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2) berechtigt sind, dürfen Plätze weder einzeln noch in Gruppen vergeben, es sei denn, daß sie die Berechtigung zur gewerbsmäßigen Veranstaltung von Gesellschaftsfahrten nach den für Reisebüros geltenden Vorschriften (§ 126 GewO 1994) besitzen.
-(3) Bei den mit Omnibussen ausgeübten gewerbsmäßigen Gelegenheitsverkehren ist durch Anbringung von Hinweistafeln in jedem Fahrzeug sicherzustellen, daß Sitzplätze in der vorderen Wagenhälfte Nichtrauchern zur Verfügung stehen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 32/2013)
 (4) Gewerbetreibende, die zur Ausübung des Taxi-Gewerbes (§ 3 Abs. 1 Z 3) berechtigt sind, sind verpflichtet, den Betrieb ordnungsgemäß einzurichten und die Kraftfahrzeuge entsprechend den Bedürfnissen des Verkehrs bereitzuhalten (Bereithaltepflicht). Der Landeshauptmann hat erforderlichenfalls unter Berücksichtigung der bestehenden Verhältnisse nähere Vorschriften über Umfang und Kontrolle der Bereithaltepflicht durch Verordnung festzulegen.
 (5) Kraftfahrzeuge müssen während ihrer Verwendung zur Ausübung des Gästewagen-Gewerbes außen mit einer Bezeichnung versehen sein, die zumindest den Namen des Gewerbetreibenden (§ 63 GewO 1994), die Art des Betriebes im Sinne des § 3 Abs. 1 Z 4 (zB Hotel, Heilanstalt, Erholungsheim) und den Standort dieses Betriebes in vollständig sichtbarer, dauernd gut lesbarer und unverwischbarer Schrift enthält.
 (6) Die zur gewerbsmäßigen Beförderung von Personen verwendeten Kraftfahrzeuge müssen im Zulassungsschein bzw. in der Zulassungsbescheinigung die der Gewerbeart entsprechende Verwendungsbestimmung gemäß Anlage 4 der Zulassungsstellenverordnung – ZustV, BGBl. II Nr. 464/1998 in der jeweils geltenden Fassung, eingetragen haben.“
 (7) Für weitere Betriebsstätten gelten die Bestimmungen der §§ 46 bis 48 GewO 1994 mit den Maßgaben, dass der Konzessionsinhaber in der Gemeinde der weiteren Betriebsstätte oder einer daran unmittelbar angrenzenden Gemeinde über die für die dort betriebenen Kraftfahrzeuge erforderlichen Abstellplätze außerhalb von Straßen mit öffentlichem Verkehr zu verfügen hat und dass an die Stelle der Bezirksverwaltungsbehörde die Konzessionsbehörde tritt. Werden die erforderlichen Abstellplätze nicht nachgewiesen, so hat die Behörde die Ausübung des Gewerbes in der weiteren Betriebstätte zu untersagen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40138970","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40147509","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Verkehr über die Grenze**
 § 11. (1) Die gewerbsmäßige Beförderung von Personen mit Kraftfahrzeugen von Orten, die außerhalb des Bundesgebietes liegen, in das Bundesgebiet oder durch das Bundesgebiet hindurch, oder von innerhalb des Bundesgebietes liegenden Orten in das Ausland, ist außer den nach §§ 2 und 7 berechtigten Personen auch Unternehmern gestattet, die nach den im Staat des Standortes ihres Unternehmens geltenden gesetzlichen Vorschriften zur Beförderung von Personen befugt sind und Inhaber einer
-- 1. Gemeinschaftslizenz gemäß der Verordnung (EWG) Nr. 684/92 oder
-- 2. Genehmigung des Bundesministers für Verkehr, Innovation und Technologie für den Verkehr nach, durch oder aus Österreich oder
-- 3. Genehmigung aufgrund des Landverkehrsabkommens mit der Schweiz oder
-- 4. auf Grund zwischenstaatlicher Vereinbarungen gemäß § 12 vergebenen Genehmigung des Bundesministers für Verkehr, Innovation und Technologie oder
-- 5. Genehmigung aufgrund des Interbus-Übereinkommens
+- 1. Gemeinschaftslizenz gemäß der Verordnung (EG) Nr. 1073/09 oder
+- 2. Genehmigung der Bundesministerin/des Bundesministers für Verkehr, Innovation und Technologie für den Verkehr nach, durch oder aus Österreich oder
+- 3. Genehmigung aufgrund des Landverkehrsabkommens zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Güter- und Personenverkehr auf Schiene und Straße (Landverkehrsabkommen mit der Schweiz), ABl. Nr. L 114 vom 30.04.2002 S. 91, zuletzt geändert durch den Beschluss Nr. 1/2009, ABl. Nr. L 273 vom 17.10.2009 S. 15, oder
+- 4. auf Grund zwischenstaatlicher Vereinbarungen gemäß § 12 vergebenen Genehmigung der Bundesministerin/des Bundesministers für Verkehr, Innovation und Technologie oder
+- 5. Genehmigung aufgrund des Übereinkommens über die Personenbeförderung im grenzüberschreitenden Gelegenheitsverkehr mit Omnibussen (Interbus-Übereinkommen), ABl. Nr. L 321 vom 26.11.2002 S. 13, zuletzt geändert durch den Beschluss Nr. 1/2011, ABl. Nr. L 8 vom 12.1.2012 S. 38,
 sind oder eine genehmigungsfreie Gelegenheitsfahrt gemäß einer in Z 4 und 5 genannten Rechtsvorschrift oder aufgrund des Bundesgesetzes vom 1. Oktober 1987 zur Durchführung des Übereinkommens über die Personenbeförderung im grenzüberschreitenden Gelegenheitsverkehr mit Kraftomnibussen, BGBl. Nr. 17/1987 (ASOR-Durchführungsgesetz), BGBl. Nr. 521/1987, durchführen.
 (2) Eine Genehmigung nach Abs. 1 Z 2 wird für Einzelfahrten oder auf Zeit erteilt. Die Genehmigung ist zu versagen, wenn (insbesondere auch im Hinblick auf die im Bundesgebiet bereits bestehenden Verkehrseinrichtungen) ein Bedürfnis für die beantragte Personenbeförderung nicht besteht oder der Genehmigungswerber bereits wegen eines schweren Verstoßes oder wiederholter geringfügiger Verstöße gegen die Vorschriften dieses Gesetzes oder des Kraftfahrliniengesetzes, BGBl. I Nr. 203/1999 rechtskräftig bestraft wurde. Eine Genehmigung ist jedoch nicht erforderlich, wenn eine anderslautende Anordnung nach Abs. 4 ergangen ist.
 (3) Nachweise über die Erteilung der Bewilligung nach Abs. 1 sind bei jeder Personenbeförderung über die Grenze mitzuführen und den Organen der Straßenaufsicht (§ 97 Abs. 1 der Straßenverkehrsordnung 1960, BGBl. Nr. 159) und den Zollorganen auf Verlangen vorzuweisen.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem jeweils zuständigen Bundesminister nachgeordnete Behörden, insbesondere auch Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind,, oder Zollstellen, gegebenenfalls unter Beschränkung hinsichtlich Zahl oder Umfang der zu erteilenden Genehmigung, ermächtigen, in seinem Namen und Auftrag die Genehmigung nach Abs. 1 Z 2 auszugeben. Die Ermächtigung kann die Einhebung einer Gebühr zur Abdeckung des zusätzlichen Verwaltungsaufwandes umfassen.
+(4) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem jeweils zuständigen Bundesminister nachgeordnete Behörden, insbesondere auch Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, oder Zollstellen, gegebenenfalls unter Beschränkung hinsichtlich Zahl oder Umfang der zu erteilenden Genehmigung, ermächtigen, in seinem Namen und Auftrag die Genehmigung nach Abs. 1 Z 2 auszugeben. Die Ermächtigung kann die Einhebung einer Gebühr zur Abdeckung des zusätzlichen Verwaltungsaufwandes umfassen.
 (5) Der Bundesminister für Verkehr, Innovation und Technologie kann anordnen, dass die gewerbsmäßige Beförderung von Personen nach, durch oder aus Österreich durch ausländische Unternehmer ohne die in Abs. 1 Z 2 vorgeschriebene Genehmigung gestattet ist, wenn und insoweit der betreffende ausländische Staat in dieser Hinsicht Gegenseitigkeit einräumt oder wenn wirtschaftliche Interessen Österreichs dies rechtfertigen; die Aufnahme neuer Fahrgäste durch ausländische Unternehmen im Bundesgebiet bedarf aber jedenfalls der in Abs. 1 Z 2 vorgeschriebenen Genehmigung.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40147520","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Gemeinschaftslizenz**
+§ 11a. (1) Die Gemeinschaftslizenz gemäß § 11 Abs. 1 Z 1 und die beglaubigten Kopien gemäß § 11 Abs. 1 Z 1 entsprechen dem Muster in Anhang II der Verordnung (EG) Nr. 1073/09. Die Gestaltung der Gemeinschaftslizenz (Sicherheitsmerkmale) ist durch Verordnung der Bundesministerin/des Bundesministers für Verkehr, Innovation und Technologie festzulegen.
+(2) Die Gemeinschaftslizenz wird für die Dauer von fünf Jahren ausgestellt.
+(3) Die Seriennummern der Gemeinschaftslizenz und der beglaubigten Kopien, die gemäß § 18a Abs. 3 in das Verkehrsunternehmensregister einzutragen sind, müssen aus lateinischen Buchstaben und arabischen Ziffern bestehen. Die Seriennummer muss mit den Buchstaben „AT“, danach einem Bindestrich gefolgt von einem oder zwei Buchstaben als Bezeichnung der Behörde, die die Gemeinschaftslizenz oder die beglaubigte Kopie ausgibt, beginnen. Auf die Bezeichnung der Behörde haben ein Bindestrich, der Buchstabe „P“, ein Bindestrich, die letzten beiden Stellen der Jahreszahl des Ausgabejahres der Gemeinschaftslizenz, ein weiterer Bindestrich und danach eine fortlaufende Ausgabenummer, bezogen auf das Ausgabejahr, als vierstellige Zahl zu folgen; im Fall einer beglaubigten Kopie ist zusätzlich nach einem weiteren Bindestrich die Nummer der Kopie als vierstellige Zahl anzufügen. Leerstellen in der Seriennummer sind nicht zulässig; die Ausgabenummern und die Nummern der Kopien sind nach dem Muster „0001“ bis „9999“ auszuführen.
+(4) Als Bezeichnung der Behörde (Abs. 2) sind folgende Buchstaben zu verwenden:
+- – für die Landeshauptfrau/den Landeshauptmann von Burgenland: B
+- – für die Landeshauptfrau/den Landeshauptmann von Kärnten: K
+- – für die Landeshauptfrau/den Landeshauptmann von Niederösterreich: N
+- – für die Landeshauptfrau/den Landeshauptmann von Oberösterreich: O
+- – für die Landeshauptfrau/den Landeshauptmann von Salzburg: S
+- – für die Landeshauptfrau/den Landeshauptmann von Steiermark: ST
+- – für die Landeshauptfrau/den Landeshauptmann von Tirol: T
+- – für die Landeshauptfrau/den Landeshauptmann von Vorarlberg: V
+- – für die Landeshauptfrau/den Landeshauptmann von Wien: W.
+(5) Abgesehen von dem in § 4 Abs. 3 geregelten Fall, sind die Gemeinschaftslizenz sowie sämtliche Abschriften unverzüglich bei der Konzessionsbehörde abzugeben, wenn
+- 1. die Gewerbeberechtigung gemäß § 85 GewO 1994 endigt oder
+- 2. die Konzession wegen Nichterfüllung der Konzessionsvoraussetzungen gemäß § 5 Abs. 1 entzogen wird.
+
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40073497","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 12","id":"NOR40147510","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Zwischenstaatliche Vereinbarungen**
-§ 12. (1) Vereinbarungen über die grenzüberschreitende Beförderung von Personen gemäß § 11 dieses Bundesgesetzes oder über die grenzüberschreitende Beförderung von Personen gemäß § 32 Abs. 4 Z 14 GewO 1994 (nichtlinienmäßiger Personenwerkverkehr) können auf der Grundlage dieses Bundesgesetzes geschlossen werden, wenn der Umfang des zwischenstaatlichen Personenverkehrs dies erfordert. In den Vereinbarungen ist insbesondere vorzusehen, daß Kraftfahrzeuge mit ausländischem Kennzeichen auf der Grundlage der Gegenseitigkeit Fahrten nach, durch und aus Österreich durchführen können. Dabei sind, wenn Kontingente festgelegt werden, die verkehrsmäßigen und wirtschaftlichen Interessen Österreichs zu berücksichtigen. Die Ausgabe der Kontingente kann auch durch den jeweiligen Vertragspartner vorgenommen werden.
+§ 12. (1) Vereinbarungen mit Drittländern über die grenzüberschreitende Beförderung von Personen gemäß § 11 dieses Bundesgesetzes oder über die grenzüberschreitende Beförderung von Personen gemäß § 32 Abs. 4 Z 14 GewO 1994 (nichtlinienmäßiger Personenwerkverkehr) können auf der Grundlage dieses Bundesgesetzes geschlossen werden, wenn der Umfang des zwischenstaatlichen Personenverkehrs dies erfordert. In den Vereinbarungen ist insbesondere vorzusehen, dass Kraftfahrzeuge mit ausländischem Kennzeichen auf der Grundlage der Gegenseitigkeit Fahrten nach, durch und aus Österreich durchführen können. Dabei sind, wenn Kontingente festgelegt werden, die verkehrsmäßigen und wirtschaftlichen Interessen Österreichs zu berücksichtigen. Die Ausgabe der Kontingente kann auch durch den jeweiligen Vertragspartner vorgenommen werden.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie kann die von einem anderen Staat eingeräumte Erlaubnis zur Beförderung von Personen nach, durch und aus dem anderen Staat an österreichische Unternehmer ausgeben, wenn diese – je nach der Art der vorgesehenen Beförderung – entweder zur gewerbsmäßigen Beförderung von Personen mit Kraftfahrzeugen im Sinne dieses Bundesgesetzes oder zur Ausübung des Personenwerkverkehrs berechtigt sind und den Anforderungen des internationalen Verkehrs entsprechen, und wenn volkswirtschaftliche Interessen Österreichs nicht entgegenstehen. Wurde ein Kontingent festgelegt (Abs. 1), so ist bei der Ausgabe der Erlaubnis auch auf den Umfang des Kontingentes Bedacht zu nehmen.
 
 ## § 13
@@ -160,18 +188,18 @@ sind oder eine genehmigungsfreie Gelegenheitsfahrt gemäß einer in Z 4 und 5 ge
 (5) Die Organe der zur Vollziehung der Vorschriften dieses Bundesgesetzes zuständigen Behörden können sich vom ordnungsgemäßen Betrieb der mit Omnibussen ausgeübten gewerbsmäßigen Gelegenheitsverkehre jederzeit überzeugen und dabei, wenn es sich um Betriebe des Mietwagen-Gewerbes handelt, insbesondere überprüfen, ob geforderte Beförderungsentgelte den gemäß § 14 Abs. 3 festgelegten Tarifen entsprechen; die Gewerbetreibenden oder deren Beauftragte haben den mit der Überprüfung betrauten Organen die erforderlichen Auskünfte zu geben und notwendige Unterlagen vorzulegen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40073499","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 14","id":"NOR40147511","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Tarife**
 § 14. (1) Der Landeshauptmann kann auf Anregung der zuständigen Fachgruppe oder von Amts wegen unter Berücksichtigung der bestehenden Verhältnisse (Art und Umfang der verschiedenen Leistungen und des hiefür erforderlichen Aufwandes sowie Interessen der Kunden) für den mit Personenkraftwagen ausgeübten gewerbsmäßigen Gelegenheitsverkehr – ausgenommen Beförderungen von Schülern auf Grund des § 30f des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376 – nach Anhörung der Landeskammer der gewerblichen Wirtschaft und der Kammer für Arbeiter und Angestellte sowie in jenen Fällen, in denen ein Tarif nur für eine Gemeinde festgelegt werden soll, auch dieser, verbindliche Tarife festlegen. In den Fällen, in denen ein Tarif nur für eine Gemeinde gelten soll, kann auch diese die Festlegung verbindlicher Tarife anregen. Die Tarife sind durch Verordnung zu bestimmen und können für das gesamte Bundesland, für einzelne Verwaltungsbezirke oder für einzelne Gemeinden festgelegt werden. Für Beförderungen aus besonderen Anlässen können im Tarif Sondervereinbarungen (Pauschale) festgelegt werden.
-(2) Wenn eine Stadt und der dazugehörige Flughafen in verschiedenen Bundesländern gelegen sind, erfolgt die Festlegung der verbindlichen Tarife für den mit Personenkraftwagen ausgeübten Flughafenzubringer- und -abholverkehr durch den Bundesminister für Verkehr, Innovation und Technologie. Im übrigen gilt Abs. 1 mit der Maßgabe, daß eine Tarifanregung durch den Fachverband für die Beförderungsgewerbe mit Personenkraftwagen erfolgen kann und an Stelle der Landeskammer der gewerblichen Wirtschaft die Wirtschaftskammer Österreich sowie an Stelle der Kammer für Arbeiter und Angestellte die Bundesarbeitskammer anzuhören ist.
+(2) Wenn eine Stadt und der dazugehörige Flughafen in verschiedenen Bundesländern gelegen sind, erfolgt die Festlegung der verbindlichen Tarife für den mit Personenkraftwagen ausgeübten Flughafenzubringer- und abholverkehr durch den Bundesminister für Verkehr, Innovation und Technologie. Im übrigen gilt Abs. 1 mit der Maßgabe, daß eine Tarifanregung durch den Fachverband für die Beförderungsgewerbe mit Personenkraftwagen erfolgen kann und an Stelle der Landeskammer der gewerblichen Wirtschaft die Wirtschaftskammer Österreich sowie an Stelle der Kammer für Arbeiter und Angestellte die Bundesarbeitskammer anzuhören ist.
 (3) Auf Anregung des Fachverbandes der Autobusunternehmen oder von Amts wegen kann der Bundesminister für Verkehr, Innovation und Technologie für das mit Omnibussen ausgeübte Mietwagen-Gewerbe – ausgenommen Beförderungen von Schülern auf Grund des § 30f des Familienlastenausgleichsgesetzes 1967 – nach Anhörung der Wirtschaftskammer Österreich und der Bundesarbeitskammer verbindliche Tarife festlegen. Diese müssen Höchst- und Mindesttarife sein, wobei die Mindesttarife nicht mehr als 25% unter den Höchsttarifen liegen dürfen. Im Tarif können Sondervereinbarungen nach der Art des Verkehrs, der saisonalen Verkehrsnachfrage, der Häufigkeit der im Rahmen eines Auftrages durchgeführten Fahrten und der Anzahl der zu befördernden Personen sowie unter Berücksichtigung des eingesetzten Beförderungsmittels festgelegt werden.
 (4) Die Tarife gemäß Abs. 1 bis 3 haben alle zur Bestimmung des Beförderungsentgeltes notwendigen Angaben zu enthalten und einen angemessenen Gewinn zu berücksichtigen.
-(5) Die genehmigten Tarife sind im Amtsblatt der betroffenen Landesregierung, bei Genehmigung durch den Bundesminister für Verkehr, Innovation und Technologie im „Amtsblatt zur Wiener Zeitung“ kundzumachen und treten frühestens zwei Wochen nach dem Tag ihrer Kundmachung in Kraft.
+(5) Die genehmigten Tarife sind im Amtsblatt der betroffenen Landesregierung, bei Genehmigung durch die Bundesministerin/den Bundesminister für Verkehr, Innovation und Technologie im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
 (6) Die im Abs. 1 festgelegten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40081347","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+<!-- {"label":"§ 14a","id":"NOR40147512","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Fahrerqualifizierungsnachweis**
 § 14a. (1) Lenker von Kraftfahrzeugen für die gewerbsmäßige Beförderung von Personen mit Omnibussen,
@@ -190,7 +218,7 @@ denen nach dem 9. September 2008 eine Lenkberechtigung für die Klasse D erstmal
 - 1. eine von der zuständigen Behörde eines Mitgliedstaates neben der Fahrzeugklasse in Lenkberechtigungen vorgenommene Eintragung des entsprechenden harmonisierten Gemeinschaftscodes gemäß dem Verzeichnis der Anhänge I und Ia der Richtlinie 91/439/EWG des Rates vom 29.07.1991, ABl. Nr. L 237 vom 24.08.1991, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29.09.2003, ABl. Nr. L 284, S. 1, oder
 - 2. ein von der zuständigen Behörde eines Mitgliedstaates ausgestellter Fahrerqualifizierungsnachweis nach dem Modell in Anhang II der Richtlinie 2003/59/EG oder
 - 3. eine von der zuständigen Behörde eines Mitgliedstaates ausgestellte Bescheinigung, mit der das Vorliegen der gemäß der Richtlinie 2003/59/EG geforderten Grundqualifikation oder Weiterbildung bestätigt wird.
-(5) Für Lenker, die in § 14d genannt sind, ist von der Bezirksverwaltungsbehörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
+(5) Für Lenker, die in § 14d genannt sind, ist von der Behörde ein Fahrerqualifizierungsnachweis für jeweils fünf Jahre auszustellen, wenn ein Nachweis über eine Grundqualifikation oder eine Weiterbildung vorgelegt wird. Die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die Form, den Inhalt und die Vorgangsweise bei der Ausstellung des Fahrerqualifizierungsnachweises festzusetzen.
 
 ## § 14b
 <!-- {"label":"§ 14b","id":"NOR40081348","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
@@ -230,30 +258,37 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 (3) Lenker, die ihren Hauptwohnsitz in Österreich haben oder bei einem in Österreich niedergelassenen Unternehmen arbeiten, können die Weiterbildung in Österreich durchlaufen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40073500","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40147513","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **ABSCHNITT III**
 **Schlußbestimmungen**
 **Strafbestimmungen**
-§ 15. (1) Abgesehen von gemäß dem V. Hauptstück der Gewerbeordnung 1994 zu ahndenden Verwaltungsübertretungen begeht eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 7 267 Euro zu ahnden ist, wer als Unternehmer
+§ 15. (1) Abgesehen von gemäß dem V. Hauptstück der GewO 1994 zu ahndenden Verwaltungsübertretungen begeht eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 7 267 Euro zu ahnden ist, wer als Unternehmer
 - 1. die Zahl der Fahrzeuge ohne Genehmigung gemäß § 4 Abs. 2 vermehrt;
 - 2. § 10 zuwiderhandelt;
 - 3. eine Beförderung gemäß § 11 Abs. 1 Z 2 ohne die erforderliche Genehmigung durchführt;
 - 4. die gemäß § 14 festgelegten Tarife nicht einhält;
-- 5. andere als die in Z 1 bis 5 genannten Gebote oder Verbote dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht einhält;
-- 6. nicht dafür sorgt, dass die gemäß der Verordnung (EWG) Nr. 684/92 oder der Verordnung (EG) Nr. 12/98 erforderliche beglaubigte Abschrift der Gemeinschaftslizenz oder das Fahrtenblatt mitgeführt wird;
-- 7. gegen sonstige Gebote oder Verbote der Verordnung (EWG) Nr. 684/92 oder der Verordnung (EG) Nr. 12/98 oder gegen sonstige unmittelbar anwendbare Vorschriften der Europäischen Union über den Personenverkehr auf der Straße verstößt;
-- 8. nicht dafür sorgt, dass die notwendigen Genehmigungen oder Nachweise gemäß dem Landesverkehrsabkommen mit der Schweiz oder gemäß den Vereinbarungen nach § 12 oder gemäß dem Interbusabkommen oder dem Bundesgesetz vom 1. Oktober 1987 zur Durchführung des Übereinkommens über die Personenbeförderung im grenzüberschreitenden Gelegenheitsverkehr mit Kraftomnibussen, BGBl. Nr. 17/1987 (ASOR-Durchführungsgesetz), BGBl. Nr. 521/1987, mitgeführt werden;
+- 5. andere als die in Z 1 bis 4 genannten Gebote oder Verbote dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht einhält;
+- 6. nicht dafür sorgt, dass die gemäß der Verordnung (EG) Nr. 1073/09 erforderliche beglaubigte Abschrift der Gemeinschaftslizenz oder das Fahrtenblatt mitgeführt wird;
+- 7. gegen sonstige Gebote oder Verbote der Verordnung (EG) Nr. 1071/09 und der Verordnung (EG) Nr. 1073/09 oder andere unmittelbar anwendbare Vorschriften der Europäischen Union über den Personenverkehr auf der Straße verstößt;
+- 8. nicht dafür sorgt, dass die notwendigen Genehmigungen oder Nachweise gemäß dem Landesverkehrsabkommen mit der Schweiz oder gemäß den Vereinbarungen nach § 12 oder gemäß dem Interbus-Übereinkommen oder dem Bundesgesetz vom 1. Oktober 1987 zur Durchführung des Übereinkommens über die Personenbeförderung im grenzüberschreitenden Gelegenheitsverkehr mit Kraftomnibussen, BGBl. Nr. 17/1987 (ASOR-Durchführungsgesetz), BGBl. Nr. 521/1987, mitgeführt werden.
 (2) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 1, 4, 6 und 8 sowie bei Verwaltungsübertretungen gemäß Abs. 1 Z 2, wenn es sich um Zuwiderhandlungen gegen § 10 Abs. 2 handelt, hat die Geldstrafe mindestens 363 Euro zu betragen. Bei Verwaltungsübertretungen gemäß Abs. 1 Z 3 und 7 sowie bei Verwaltungsübertretungen gemäß § 366 Abs. 1 Z 1 der Gewerbeordnung 1994 hat die Geldstrafe mindestens 1 453 Euro zu betragen.
 (3) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 4 ist das gewährte unzulässige Entgelt für verfallen zu erklären.
-(4) Strafbar nach Abs. 1 Z 3, 6 und 8 ist ein Unternehmer auch dann, wenn er die Verpflichtungen im Ausland verletzt. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel der Lenker im Zuge einer Straßenkontrolle betreten wird, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte.
+(4) Strafbar nach Abs. 1 Z 3, 6 und 8 ist ein Unternehmer auch dann, wenn er die Verpflichtungen im Ausland verletzt. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel der Lenker im Zuge einer Straßenkontrolle betreten wird, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte. Stellt die Übertretung zugleich einen schwersten Verstoß gemäß Anhang IV der Verordnung (EG) Nr. 1071/09 dar, ist die zuständige Behörde des Niederlassungsmitgliedstaates davon zu verständigen.
 (5) Eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 726 Euro zu ahnden ist, begeht, wer als Lenker
 - 1. Gebote oder Verbote dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht einhält;
-- 2. eine gemäß der Verordnung (EWG) Nr. 684/92 oder der Verordnung (EG) Nr. 12/98 erforderliche Abschrift der Gemeinschaftslizenz oder das Fahrtenblatt nicht mitführt oder auf Verlangen den Kontrollorganen nicht vorweist;
-- 3. gegen sonstige Gebote oder Verbote der Verordnung (EWG) Nr. 684/92 oder der Verordnung (EG) Nr. 12/98 verstößt;
+- 2. eine gemäß der Verordnung (EG) Nr. 1073/09 erforderliche Abschrift der Gemeinschaftslizenz oder das Fahrtenblatt nicht mitführt oder auf Verlangen den Kontrollorganen nicht vorweist;
+- 3. gegen sonstige Gebote oder Verbote der Verordnung (EG) Nr. 1071/09 und der Verordnung (EG) Nr. 1073/09 verstößt;
 - 4. die notwendigen Genehmigungen oder Nachweise gemäß dem Landesverkehrsabkommen mit der Schweiz oder gemäß den Vereinbarungen nach § 12 oder gemäß dem Interbusabkommen oder dem Bundesgesetz vom 1. Oktober 1987 zur Durchführung des Übereinkommens über die Personenbeförderung im grenzüberschreitenden Gelegenheitsverkehr mit Kraftomnibussen, BGBl. Nr. 17/1987 (ASOR-Durchführungsgesetz), BGBl. Nr. 521/1987, nicht mitführt oder auf Verlangen den Kontrollorganen nicht vorweist;
-- 5. gegen unmittelbar anwendbare Vorschriften der Europäischen Union über den Personenverkehr auf der Straße verstößt.
+- 5. gegen sonstige unmittelbar anwendbare Vorschriften der Europäischen Union über den Personenverkehr auf der Straße verstößt.
 (6) Wurde die Bestellung eines Geschäftsführers nach § 39 der Gewerbeordnung 1994 oder nach anderen Verwaltungsvorschriften genehmigt, so ist der Geschäftsführer strafrechtlich verantwortlich und sind Strafen gegen ihn zu verhängen. Dies gilt sinngemäß auch für den Fall der Genehmigung der Bestellung eines Filialgeschäftsführers hinsichtlich der Betriebsstätte, für die er verantwortlich ist.
+(7) Wer als selbstständiger Kraftfahrer
+- 1. die wöchentliche Höchstarbeitszeit gemäß § 18c überschreitet,
+- 2. die gemäß § 18d vorgeschriebenen Ruhepausen nicht einhält,
+- 3. an Tagen, an denen er Nachtarbeit leistet, die gemäß § 18e Abs. 1 erlaubte Tagesarbeitszeit überschreitet oder
+- 4. geleistete Nachtarbeit nicht gemäß § 18e Abs. 2 ausgleicht,
+begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
+(8) Wer als selbstständiger Kraftfahrer die Aufzeichnungs- oder Aufbewahrungspflicht gemäß § 18f verletzt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis 1 000 Euro, im Wiederholungsfall von 145 Euro bis 1 500 Euro zu bestrafen.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40073501","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
@@ -262,47 +297,132 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 § 15a. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Personenverkehr mit Kraftfahrzeugen (§§ 11 und 12) oder einer Zuwiderhandlung gemäß § 15 Abs. 1 Z 3, sowie Z 6 bis 8 ein Betrag bis zu 1 453 Euro festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40138971","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 16","id":"NOR40147514","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Behörden**
-§ 16. (1) Der Landeshauptmann ist zuständig für die Erteilung der Konzessionen für den Betrieb des Ausflugswagen-(Stadtrundfahrten)Gewerbes (§ 3 Abs. 1 Z 1) und des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2) sowie für die Ausstellung und Entziehung der diesen Konzessionen zuzuordnenden Gemeinschaftslizenzen gemäß Art. 3a der Verordnung (EWG) Nr. 684/92 zur Einführung gemeinsamer Regeln für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen, ABl. Nr. L 74 vom 20. März 1992 S 1, in der Fassung der Verordnung (EG) Nr. 11/98, ABl. Nr. L 4 vom 8. Jänner 1998, S 1.
+§ 16. (1) Die Landeshauptfrau/der Landeshauptmann ist zuständig für die Erteilung der Konzessionen für den Betrieb des Ausflugswagen-(Stadtrundfahrten-)Gewerbes (§ 3 Abs. 1 Z 1) und des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2) sowie für die Ausstellung und Entziehung der diesen Konzessionen zuzuordnenden Gemeinschaftslizenzen gemäß der Verordnung (EG) Nr. 1073/09.
 (2) Konzessionen für den Betrieb des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2), sofern die Gewerbeausübung auf den Betrieb mit Personenkraftwagen eingeschränkt wird, für das Platzfuhrwerks-Gewerbe (§ 3 Abs. 1 Z 3) und für das Gästewagen-Gewerbe (§ 3 Abs. 1 Z 4) sowie Bewilligungen zur vorübergehenden Ausübung des Mietwagen-Gewerbes (§ 7) erteilt die Bezirksverwaltungsbehörde.
 (3) Die konzessionserteilende Behörde ist insbesondere auch zuständig für:
 - 1. das Konzessionsentziehungsverfahren;
-- 2. Genehmigung und Widerruf der Bestellung eines Geschäftsführers;
-- 3. Genehmigung und Widerruf der Bestellung eines Filialgeschäftsführers für die Ausübung des Gewerbes in einer weiteren Betriebsstätte;
-- 4. Widerruf der Übertragung der Ausübung eines Gewerbes an einen Pächter;
-- 5. die Verlängerung des Fortbetriebsrechts um höchstens weitere sechs Monate gemäß § 5a Abs. 1;
-- 6. die Feststellung vom Vorliegen der fachlichen Eignung des überlebenden Ehegatten gemäß § 8;
-- 7. die Vollziehung der §§ 41 bis 48 der Gewerbeordnung 1994.
+- 2. die Genehmigung und den Widerruf der Bestellung eines Geschäftsführers;
+- 3. die Genehmigung und den Widerruf der Bestellung eines Filialgeschäftsführers für die Ausübung des Gewerbes in einer weiteren Betriebsstätte;
+- 4. den Widerruf der Übertragung der Ausübung eines Gewerbes an einen Pächter;
+- 5. die Vollziehung der §§ 46 bis 48 der GewO 1994;
+- 6. Kontrollen im Sinne des Art. 19 Abs. 2 Verordnung (EG) Nr. 1073/09;
+- 7. folgende Maßnahmen hinsichtlich des Verkehrsleiters für das Ausflugswagen-Gewerbe, das Stadtrundfahrten-Gewerbe und das Mietwagen-Gewerbe mit Omnibussen:
+  - a) die Genehmigung der Benennung eines Verkehrsleiters gemäß § 6a;
+  - b) die Überprüfung gemäß Art. 11 Verordnung (EG) Nr. 1071/09, ob ein Verkehrsleiter, sofern Zweifel an der Zuverlässigkeit eines Unternehmens bestehen, zum Zeitpunkt der Antragstellung in einem Mitgliedstaat für ungeeignet erklärt wurde;
+  - c) die Erklärung gemäß Art. 14 Verordnung (EG) Nr. 1071/09, dass ein Verkehrsleiter ungeeignet ist, die Verkehrstätigkeiten eines Unternehmens zu leiten;
+- 8. die Eintragung der einschlägigen Daten in das Verkehrsunternehmensregister gemäß § 18a, sowie deren Berichtigung, Übermittlung und Löschung;
+- 9. die Meldung an das Bundesministerium für Verkehr, Innovation und Technologie gemäß Art. 26 Abs. 1 lit. b und c Verordnung (EG) Nr. 1071/09 und gemäß Art. 28 Abs. 4 Verordnung (EG) Nr. 1073/09 hinsichtlich des Ausflugswagen-Gewerbes, des Stadtrundfahrten-Gewerbes und des Mietwagen-Gewerbes mit Omnibussen über
+  - a) die Anzahl der erteilten, ausgesetzten und entzogenen Personenbeförderungskonzessionen sowie die Angabe der Gründe, die zu dieser Entscheidung geführt haben, aufgeschlüsselt nach Jahr und Art,
+  - b) die Anzahl der Erklärungen, dass ein Verkehrsleiter ungeeignet ist, die Verkehrstätigkeiten eines Unternehmens zu leiten sowie die Angabe der Gründe, die zu dieser Entscheidung geführt haben, aufgeschlüsselt nach Jahr und Art,
+  - c) die Anzahl der jedes Jahr erteilten Bescheinigungen über die fachliche Eignung, und
+  - d) die Anzahl der am 31.12. des vorangegangenen Jahres im Umlauf befindlichen Gemeinschaftslizenzen und der beglaubigten Kopien, wobei die Meldung bis zum 31.1. des Folgejahres im Bundesministerium für Verkehr, Innovation und Technologie eingelangt sein muss.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 24/2006)
 (5) Den Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, kommt in ihrem örtlichen Zuständigkeitsbereich die Handhabung der zur gewerbepolizeilichen Regelung auf Grund des § 13 Abs. 1 bis 4 dieses Bundesgesetzes erlassenen Vorschriften für die diesem Bundesgesetz unterliegenden Gewerbe und die Bestrafung der Übertretungen dieser Vorschriften zu.
 (6) In den Fällen, in denen gegen den Bescheid des Landeshauptmannes eine Berufung zulässig ist, entscheiden über die Berufungen in Angelegenheiten dieses Bundesgesetzes die unabhängigen Verwaltungssenate in den Ländern.
 (7) Zuständige Behörde nach § 17 ist jene Behörde, die das zugrundeliegende Verfahren in erster Instanz geführt hat.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40073503","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 17","id":"NOR40147515","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Amtshilfe**
-§ 17. (1) Die Behörde hat Verstöße von Unternehmern, die ihren Wohnsitz oder von Unternehmen, die ihren Sitz in einem anderen Staat haben, der zuständigen Behörde des Staates, in dem der Unternehmer seinen Wohnsitz oder das Unternehmen seinen Sitz hat, mitzuteilen, wenn die Verstöße einen Entziehungstatbestand bilden. Diese Benachrichtigung hat auch die von der Behörde getroffenen Maßnahmen zu enthalten.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 24/2006)
-(3) Weitergehende gegenseitige Amts- und Rechtshilfeabkommen werden dadurch nicht berührt.
+§ 17. Über Art. 24 Verordnung (EG) Nr. 1071/09 und Art. 20 Verordnung (EG) Nr. 1073/09 hinausgehende gegenseitige Amts- und Rechtshilfeabkommen bleiben aufrecht.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40081351","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+<!-- {"label":"§ 18","id":"NOR40147516","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Verweisungen**
 § 18. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Bundesgesetz auf die Verordnung (EWG) Nr. 684/92 verwiesen wird, ist die Verordnung (EWG) Nr. 684/92 des Rates vom 16.3.1992 zur Einführung gemeinsamer Regeln für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen, ABl. Nr. L 74 vom 20.3.1992, S 1, geändert durch die Verordnung (EG) Nr. 11/98 des Rates vom 11.12.1997, ABl. Nr. L 4 vom 8.1.1998, S 1, und die Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, ABl. Nr. L 236 vom 23.9.2003, S 33, in Verbindung mit der Verordnung (EG) Nr. 2121/98 der Kommission vom 2.10.1998 mit Durchführungsvorschriften zu den Verordnungen (EWG) Nr. 684/92 und (EG) Nr. 12/98 des Rates hinsichtlich der Beförderungsdokumente für den Personenverkehr mit Kraftomnibussen, ABl. Nr. L 268 vom 3.10.1998, S 10, geändert durch die Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, ABl. Nr. L 236 vom 23.9.2003, S 33, anzuwenden.
-(3) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 12/98 verwiesen wird, ist die Verordnung (EG) Nr. 12/98 über die Bedingungen für die Zulassung von Verkehrsunternehmern zum Personenkraftverkehr innerhalb eines Mitgliedstaats, in dem sie nicht ansässig sind, ABl. Nr. L 4 vom 8. Jänner 1998, S 10, geändert durch die Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, ABl. Nr. L 236 vom 23.9.2003, S 33, in Verbindung mit der Verordnung (EG) Nr. 2121/98 der Kommission vom 2.10.1998 mit Durchführungsvorschriften zu den Verordnungen (EWG) Nr. 684/92 und (EG) Nr. 12/98 des Rates hinsichtlich der Beförderungsdokumente für den Personenverkehr mit Kraftomnibussen, ABl. Nr. L 268 vom 3.10.1998, S 10, geändert durch die Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, ABl. Nr. L 236 vom 23.9.2003, S 33, anzuwenden.
-(4) Soweit in diesem Bundesgesetz auf das Landverkehrsabkommen mit der Schweiz verwiesen wird, ist das Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Güter- und Personenverkehr auf Schiene und Straße, ABl. Nr. L 114 vom 30.4.2002, S 91, anzuwenden.
-(5) Soweit in diesem Bundesgesetz auf das Interbus-Übereinkommen verwiesen wird, ist das Übereinkommen über die Personenbeförderung im grenzüberschreitenden Gelegenheitsverkehr mit Omnibussen, ABl. Nr. L 321 vom 26.11.2002, S 11, anzuwenden.
-(6) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35, anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf das Landverkehrsabkommen mit der Schweiz verwiesen wird, ist das Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Güter- und Personenverkehr auf Schiene und Straße, ABl. Nr. L 114 vom 30.4.2002, S 91, anzuwenden.
+(3) Soweit in diesem Bundesgesetz auf das Interbus-Übereinkommen verwiesen wird, ist das Übereinkommen über die Personenbeförderung im grenzüberschreitenden Gelegenheitsverkehr mit Omnibussen, ABl. Nr. L 321 vom 26.11.2002, S 11, anzuwenden.
+(4) Soweit in diesem Bundesgesetz auf die Richtlinie 2003/59/EG verwiesen wird, ist die Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35, anzuwenden.
+(5) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1071/09 verwiesen wird, ist die Verordnung (EG) Nr. 1071/2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates, ABl. Nr. L 300 vom 14.11.2009 S. 51, anzuwenden.
+(6) Soweit in diesem Bundesgesetz auf die Verordnung (EG) Nr. 1073/09 verwiesen wird, ist die Verordnung (EG) Nr. 1073/2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/2006, ABl. Nr. L 300 vom 14.11.2009 S. 88, anzuwenden.
 
-## § 19
-<!-- {"label":"§ 19","id":"NOR40073505","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40147521","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **ABSCHNITT IV**
+**Erfassung der Verkehrsunternehmen**
+**Verkehrsunternehmensregister**
+§ 18a. (1) Die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Verkehrsunternehmensregister im Sinne des Art. 16 Verordnung (EG) Nr. 1071/09 zu führen. Im Register werden die im Inland konzessionierten Personenbeförderungsunternehmen für das Ausflugswagen-(Stadtrundfahrten-)Gewerbe und das mit Omnibussen betriebene Mietwagen-Gewerbe erfasst. Das Register wird zur Speicherung von Daten geführt, die erforderlich sind, um feststellen zu können, welche Personenbeförderungsunternehmen über eine Konzession verfügen, welche Verkehrsleiter oder rechtlichen Vertreter für diese Unternehmen bestellt wurden, über welche Art der Konzession diese Unternehmen verfügen, für welche Anzahl von Kraftfahrzeugen die Konzession erteilt wurde, gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien gemäß Art. 4 Verordnung (EG) Nr. 1073/09. Weiters ist in dem Register auch die Anzahl, Kategorie und Art der schwerwiegenden Verstöße gemäß § 5 Abs. 3 Z 3 und die Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unternehmens zu leiten, zu erfassen.
+(2) Die gemäß § 16 Abs. 3 zuständige Behörde sowie die zuständigen Verwaltungsstrafbehörden haben die erforderlichen Daten online über eine gesicherte Datenverbindung an die Bundesrechenzentrum GmbH zu übermitteln.
+(3) Folgende Daten sind gemäß Art. 16 Abs. 2 Verordnung (EG) Nr. 1071/09 in das Verkehrsunternehmensregister einzutragen:
+- 1. Name und Rechtsform des Unternehmens;
+- 2. Anschrift der Niederlassung;
+- 3. Namen der Verkehrsleiter, die zur Erfüllung der Voraussetzungen hinsichtlich Zuverlässigkeit und fachlicher Eignung benannt wurden, oder gegebenenfalls eines rechtlichen Vertreters;
+- 4. Art der Konzession und Anzahl der Kraftfahrzeuge, für die die Konzession erteilt wurde, und gegebenenfalls laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien;
+- 5. Anzahl, Kategorie und Art der in § 5 Abs. 3 Z 3 genannten schwerwiegenden Verstöße, die in den vorangehenden zwei Jahren zu einer rechtskräftigen Verurteilung oder einer Bestrafung geführt haben;
+- 6. Namen der Personen, die für ungeeignet erklärt wurden, als Verkehrsleiter die Verkehrstätigkeiten eines Unternehmens zu leiten, solange die Zuverlässigkeit der betreffenden Person nicht wieder hergestellt ist.
+(4) Die gemäß § 16 Abs. 3 zuständigen Behörden können auf die jeweils in Betracht kommenden Daten zugreifen und diese verwenden. Das Verkehrsunternehmensregister hat eine vollständige Protokollierung aller Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Verkehrsunternehmensregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
+(5) Zusätzlich zu den in Abs. 3 genannten Daten sind folgende Daten in das Verkehrsunternehmensregister einzutragen:
+- 1. bei natürlichen Personen das Geburtsdatum;
+- 2. Nummer, Ausstellungsdatum und Ausstellungsland der Bescheinigung der fachlichen Eignung des Verkehrsleiters;
+- 3. soweit vorhanden, die Firmenbuchnummer des Verkehrsunternehmens.
+(6) Auskünfte aus dem Register sind im Wege der Datenfernverarbeitung zu erteilen:
+- 1. den Organen des Bundes, der Länder und der Gemeinden, soweit sie diese für die Wahrnehmung ihrer gesetzlichen Aufgaben benötigen und
+- 2. den zuständigen Behörden anderer Staaten, sofern sich eine solche Verpflichtung aus diesem Bundesgesetz, aus unmittelbar anwendbarem Gemeinschaftsrecht oder anderen zwischenstaatlichen Abkommen ergibt.
+(7) Die Daten gemäß Abs. 3 Z 1 bis 4 sind öffentlich zugänglich.
+
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR40147522","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**ABSCHNITT V**
+**Arbeitszeit der selbstständigen Kraftfahrer**
+**Begriffsbestimmungen**
+§ 18b. Für die Zwecke dieses Bundesgesetzes bezeichnet der Ausdruck
+- 1. selbstständiger Kraftfahrer: alle Personen, deren berufliche Tätigkeit hauptsächlich darin besteht, mit Gemeinschaftslizenz oder einer anderen berufsspezifischen Beförderungsermächtigung gewerbsmäßig Personen mit Omnibussen zu befördern, die
+  - a) befugt sind, auf eigene Rechnung zu arbeiten,
+  - b) nicht durch einen Arbeitsvertrag oder ein anderes arbeitsrechtliches Abhängigkeitsverhältnis an einen Arbeitgeber gebunden sind,
+  - c) über den erforderlichen freien Gestaltungsspielraum für die Ausübung der betreffenden Tätigkeit verfügen,
+  - d) deren Einkünfte direkt von den erzielten Gewinnen abhängen und
+  - e) die Freiheit haben, als Einzelne oder durch eine Zusammenarbeit zwischen selbständigen Kraftfahrern Geschäftsbeziehungen zu mehreren Kunden zu unterhalten;
+- 2. Arbeitsplatz:
+  - a) den Standort der Hauptniederlassung des Unternehmens, für das der selbstständige Kraftfahrer tätig ist, und seine verschiedenen Zweigniederlassungen, ob sie nun mit seinem Geschäftssitz oder seiner Hauptniederlassung zusammenfallen oder nicht,
+  - b) das Fahrzeug, das der selbstständige Kraftfahrer bei seiner Tätigkeit benutzt und
+  - c) jeden anderen Ort, an dem die mit der Beförderung verbundenen Tätigkeiten ausgeführt werden;
+- 3. Arbeitszeit: die Zeitspanne zwischen Arbeitsbeginn und Arbeitsende, in der sich der selbständige Kraftfahrer an seinem Arbeitsplatz befindet, dem Kunden zur Verfügung steht, und während deren er seine Funktionen oder Tätigkeiten ausübt; dies umfasst nicht allgemeine administrative Tätigkeiten, die keinen direkten Zusammenhang mit der gerade ausgeführten spezifischen Transporttätigkeit aufweisen, sowie die Ruhepausen gemäß § 18d;
+- 4. Woche: den Zeitraum von Montag 00.00 Uhr bis Sonntag 24.00 Uhr;
+- 5. Tagesarbeitszeit: die Arbeitszeit innerhalb eines ununterbrochenen Zeitraumes von vierundzwanzig Stunden;
+- 6. Nachtzeit: die Zeit zwischen 0.00 Uhr und 04.00 Uhr;
+- 7. Nachtarbeit: jede Arbeit, die während der Nachtzeit ausgeführt wird.
+
+## § 18c
+<!-- {"label":"§ 18c","id":"NOR40147523","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Wöchentliche Höchstarbeitszeit**
+§ 18c. Die durchschnittliche wöchentliche Arbeitszeit eines selbstständigen Kraftfahrers darf 48 Stunden nicht überschreiten. Die wöchentliche Höchstarbeitszeit kann bis zu 60 Stunden betragen, sofern der Wochendurchschnitt in einem Zeitraum von sechs Monaten 48 Stunden nicht übersteigt.
+
+## § 18d
+<!-- {"label":"§ 18d","id":"NOR40147524","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Ruhepausen**
+§ 18d. (1) Die Tagesarbeitszeit eines selbstständigen Kraftfahrers ist
+- 1. bei einer Gesamtdauer zwischen sechs und neun Stunden durch eine Ruhepause von mindestens 30 Minuten,
+- 2. bei einer Gesamtdauer von mehr als neun Stunden durch eine Ruhepause von mindestens 45 Minuten,
+zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
+(2) Die Ruhepause kann in mehrere Teile von mindestens 15 Minuten aufgeteilt werden.
+(3) Bei Teilung der Ruhepause nach Abs. 2 ist der erste Teil nach spätestens sechs Stunden einzuhalten.
+
+## § 18e
+<!-- {"label":"§ 18e","id":"NOR40147525","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Nachtarbeit**
+§ 18e. (1) Die Tagesarbeitszeit eines selbstständigen Kraftfahrers darf an Tagen, an denen er Nachtarbeit leistet, zehn Stunden nicht überschreiten.
+(2) Der selbstständige Kraftfahrer hat Nachtarbeit binnen 14 Tagen durch eine Verlängerung einer täglichen oder wöchentlichen Ruhezeit im Ausmaß der geleisteten Nachtarbeit auszugleichen.
+
+## § 18f
+<!-- {"label":"§ 18f","id":"NOR40147526","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**Aufzeichnungspflicht**
+§ 18f. Jeder selbstständige Kraftfahrer hat Aufzeichnungen über die von ihm geleistete Arbeitszeit zu führen und diese mindestens 2 Jahre lang aufzubewahren. Diese Aufzeichnungen sind der Behörde nach Aufforderung lückenlos und geordnet nach Datum zur Verfügung zu stellen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40147517","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+
+**ABSCHNITT VI**
 **Übergangsbestimmungen**
 **Bestehende Berechtigungen**
 § 19. (1) Berechtigungen zur gewerbsmäßigen Beförderung von Personen im Umfang des § 1 Abs. 1 dieses Bundesgesetzes, in der Fassung BGBl. Nr. 129/1993, die auf Grund der bisher in Geltung gestandenen Vorschriften erlangt oder aufrechterhalten worden sind, gelten nach Maßgabe ihres sachlichen Inhaltes und der folgenden Bestimmungen als entsprechende Berechtigungen im Sinne dieses Bundesgesetzes, in der Fassung BGBl. Nr. 129/1993, und der Gewerbeordnung 1994.
@@ -310,6 +430,7 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 (3) Im Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 24/2006, aufrechte Pachtverhältnisse werden nicht beeinträchtigt. Auf Tätigkeiten der Pächter sind die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 111/2002 geltenden Vorschriften der GewO 1994 weiter anzuwenden. Ab dem im ersten Satz genannten Zeitpunkt dürfen Pächter nicht neu bestellt werden. Die Daten über bestehende Pächter und den Widerruf der Übertragung der Ausübung des Gewerbes an einen Pächter sind in den Gewerberegistern weiter zu führen.
 (4) Dieses Bundesgesetz in der Fassung BGBl. I Nr. 24/2006 gilt als Neuregelung im Sinne des § 375 Abs. 4 der GewO 1994.
 (5) § 10 Abs. 6 ist sechs Monate nach In-Kraft-Treten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 24/2006 anzuwenden.
+(6) Natürliche Personen, denen vor dem 4. Dezember 2011 eine Konzession gemäß § 5 erteilt wurde, gelten als Verkehrsleiter im Sinne des Artikels 4 Verordnung (EG) Nr. 1071/09. Ist in einem Unternehmen die Bestellung eines gewerberechtlichen Geschäftsführers gemäß § 39 GewO 1994 zum Zeitpunkt des Inkrafttretens dieses Gesetzes, in der Fassung BGBl. I Nr. …/2013, von der Behörde bescheidmäßig genehmigt worden, so gilt jedenfalls dieser als Verkehrsleiter. Unternehmen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes keinen Verkehrsleiter benannt haben, müssen innerhalb eines Monats einen Verkehrsleiter benennen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12087576","since":"1996-03-08"} -->
@@ -328,9 +449,9 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 (4) § 11 Abs. 4 und § 16 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40081352","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
+<!-- {"label":"§ 22","id":"NOR40147518","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
 
 **Bezugnahme auf Richtlinien**
 § 22. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
-- 1. Richtlinie 96/26/EG des Rates vom 29.04.1996, ABl. Nr. L 124 vom 23.05.96, S. 1, geändert durch die Richtlinie 98/76/EG des Rates vom 01.10.1998, ABl. Nr. L 277 vom 14.10.1998, S. 17, und die Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, ABl. Nr. L 236 vom 23.09.2003, S. 33, sowie die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35;
+- 1. Richtlinie 2002/15/EG des europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002, S. 35;
 - 2. Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15.07.2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. Nr. L 226 vom 10.09.2003, S. 4, geändert durch die Richtlinie 2004/66/EG vom 26.04.2004, ABl. Nr. L 168 vom 01.05.2004, S. 35.
