@@ -127,11 +127,11 @@ Jeder Abgeordnete, dessen Wahlschein in der Parlamentsdirektion hinterlegt ist, 
 (7) Schriftliche Ausfertigungen, die vom Nationalrat ausgehen, sind vom Präsidenten und einem Schriftführer zu unterzeichnen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12015904","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 14","id":"NOR40147674","since":"2013-02-14","amended_by":"BGBl. I Nr. 31/2013"} -->
 
-§ 14
+**§ 14**
 (1) Der Präsident übt das Hausrecht in den Parlamentsgebäuden aus und erläßt nach Beratung in der Präsidialkonferenz die Hausordnung.
-(2) Er erstellt im Einvernehmen mit dem Zweiten und dem Dritten Präsidenten den Voranschlag für den Nationalrat und übermittelt ihn samt Anlagen und Erläuterungen dem Bundesminister für Finanzen. Der Präsident verfügt über die den Nationalrat betreffenden finanzgesetzlichen Ansätze des Bundesvoranschlages.
+(2) Der Präsident erstellt im Einvernehmen mit dem Zweiten und dem Dritten Präsidenten die den Nationalrat betreffenden Unterlagen für das Bundesfinanzrahmengesetz sowie den Voranschlagsentwurf für den Nationalrat und legt im Einvernehmen mit dem Zweiten und dem Dritten Präsidenten die Wirkungsziele für den Bereich des Nationalrates fest. Der Präsident übermittelt rechtzeitig den Voranschlagsentwurf samt Anlagen und Erläuterungen sowie die für die Erstellung des Entwurfes des Bundesfinanzrahmengesetzes und des Strategieberichtes erforderlichen Unterlagen dem Bundesminister für Finanzen. Der Präsident verfügt über die den Nationalrat betreffenden finanzgesetzlichen Ansätze des Bundesvoranschlages.
 (3) Dem Präsidenten des Nationalrates stehen insbesondere auch die Ernennung der Bediensteten der Parlamentsdirektion und alle übrigen Befugnisse in Personalangelegenheiten dieser Bediensteten zu.
 (4) Die Bediensteten der Parlamentsdirektion werden hinsichtlich ihrer Stellung, ihrer Pflichten und Rechte den übrigen Bundesbediensteten gleichgehalten.
 (5) Bei der Vollziehung der dem Präsidenten des Nationalrates nach Art. 30 B-VG zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich im Art. 30 B-VG geregelte Verwaltungsangelegenheiten betreffen.
