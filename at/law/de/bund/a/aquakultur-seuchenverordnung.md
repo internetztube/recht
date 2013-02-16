@@ -460,26 +460,25 @@ Weiters hat die Bezirksverwaltungsbehörde durch den Amtstierarzt oder andere ge
 (2) Mit Ablauf des 30. September 2009 tritt die Fischseuchenverordnung 2005, BGBl. II Nr. 49/2006, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40110893","since":"2009-10-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40147991","since":"2013-02-16","amended_by":"BGBl. II Nr. 55/2013"} -->
 
 **Anhang 1**
 **Anzeigepflichtige Seuchen und dafür empfänglichen Arten**
 | 1. Exotische Seuchen |
 | FISCHE | Epizootische Hämatopoetische Nekrose | Regenbogenforelle (Oncorhynchus mykiss) und Flussbarsch (Perca fluviatilis) |
-| Epizootisches Ulzeratives Syndrom | Genera: Catla, Channa, Labeo, Mastacembelus, Mugil, Puntius und Trichogaster |
 | WEICHTIERE | Infektion mit Bonamia exitiosa | Australische Flachauster (Crassostrea angasi) und Chilenische Flachauster (Crassostrea chilensis) |
 | Infektion mit Perkinsus marinus | Pazifische Auster (Crassostrea gigas) und Amerikanische Auster (Crassostrea virginica) |
 | Infektion mit Microcytos mackini | Pazifische Auster (Crassostrea gigas), Amerikanische Auster (Crassostrea virginica), Westamerikanische Auster (Ostrea conchaphila) und Europäische Auster (Ostrea edulis) |
 | KREBSTIERE | Taura-Syndrom | Golf white shrimp (Penaeus setiferus), Pacific blue shrimp (Penaeus stylirostris) und Pacific white shrimp (Penaeus vannamei) |
 | Yellowhead Disease | Gulf brown shrimp (Penaeus aztecus), Gulf pink shrimp (P. duorarum), Kuruma prawn (P. japonicus), Black tiger shrimp (P. monodon), Gulf white shrimp (P. setiferus), Pacific blue shrimp (P. stylirostris) und Pacific white shrimp (P. vannamei) |
 | 2. Nicht exotische Seuchen |
-| FISCHE | Virale hämorrhagische Septikämie | Hering (Clupea spp.), Coregonen (Coregonus spp.), Hecht (Esox lucius), Schellfisch (Gadus aeglefinus), Pazifischer Kabeljau (Gadus macrocephalus), Dorsch (Gadus morhua), Pazifischer Lachs (Oncorhynchus-Arten), Regenbogenforelle (Oncorhynchus mykiss), Seequappe (Onos mustelus), Forelle (Salmo trutta), Steinbutt (Scophthalmus maximus), Sprotte (Sprattus sprattus), und Äsche (Thymallus thymallus) |
-| Infektiöse hämatopoetische Nekrose | Keta-Lachs (Oncorhynchus keta), Silberlachs (O. kisutch), Japan-Lachs (O. masou), Regenbogenforelle (O. mykiss), Rotlachs (O. nerka), Biwa-Forelle (O. rhodurus), Königslachs (O. tshawytscha) und Atlantischer Lachs (Salmo salar) |
+| FISCHE | Virale hämorrhagische Septikämie (VHS) | Hering (Clupea spp.), Fellchen (Coregonus sp.), Hecht (Esox lucius), Schellfisch (Gadus aeglefinus), Pazifischer Kabeljau (G. macrocephalus), Dorsch (G. morhua), Pazifischer Lachs (Oncorhynchus spp.), Regenbogenforelle (O. mykiss), Seequappe (Onos mustelus), Forelle (Salmo trutta), Steinbutt (Scophthalmus maximus), Sprotte (Sprattussprattus), Äsche (Thymallus thymallus) und japanische Flunder (Paralichthys olivaceus) |
+| Infektiöse hämatopoetische Nekrose (IHN) | Keta-Lachs (Oncorhynchus keta), Silberlachs (O. kisutch), Japan-Lachs (O. masou), Regenbogenforelle (O. mykiss), Rotlachs (O. nerka), Biwa-Forelle (O. rhodurus), Königslachs (O. tshawytscha) und Atlantischer Lachs (Salmo salar) |
 | Koi-Herpes-Viruserkrankung | Karpfen (Cyprinus carpio) |
 | Infektiöse Anämie der Lachse | Regenbogenforelle (Oncorhynchus mykiss), Atlantischer Lachs (Salmo salar) und Forelle (Salmo trutta) |
 | WEICHTIERE | Infektion mit Marteilia refringens | Australische Flachauster (Crassostrea angasi), Chilenische Flachauster (Crassostrea chilensis), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana), Miesmuschel (Mytilus edulis) und Mittelmeer-Miesmuschel (M. galloprovincialis) |
 | Infektion mit Bonamia ostreae | Australische Flachauster (Crassostrea angasi), Chilenische Flachauster (Crassostrea chilensis), Westamerikanische Auster (Ostrea conchaphila), Asiatische Auster (Ostrea denselammellosa), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana) |
-| KREBSTIERE | White spot disease | Alle Krebse der Ordnung Dekapoda |
+| KREBSTIERE | White spot disease | Alle Krebse der Ordnung Dekapoda“ |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110874","since":"2009-10-01"} -->
@@ -612,7 +611,7 @@ Die Kontrolle umfasst:
 - 3. Landesanstalt für vet.med. Untersuchungen Kärnten im Institut für Lebensmittelsicherheit und Veterinärwesen ILV-Kärnten (Nationales Referenzlabor für Krankheiten der Krebse)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40110878","since":"2009-10-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40147992","since":"2013-02-16","amended_by":"BGBl. II Nr. 55/2013"} -->
 
 **Anhang 6**
 **Seuchenfreiheitsstatus in Österreich**
@@ -628,7 +627,9 @@ Derzeit keine Gebiet, Zonen oder Kompartimente.
 | 5 | Alois Jobst | Forellenzucht Jobst Bruggen 25 A-9761 Greifenburg |
 | 6 | Erwin Kölbl | Fischzuchtbetrieb Köbl Voggenberg Hof 238 Bruthaus St. Blasen A-8812 Maria Hof |
 | 7 | Peter Hartl | Teichanlage Nöfing Hagenau 12 A-4963 St. Peter am Hart |
-| 8 | Herbert Piringer | Forellenzucht Herbert Piringer Sonnleiten 11 A-2640 Gloggnitz |
+| 8 | Herbert Piringer | Forellenzucht Herbert Piringer Sonnleiten 11 A-2640 Gloggnitz“ |
+| 9 | Alois Weinberger | Bruthaus Höft Aham 17a A-4962 |
+| 10 | Andreas Hofer | Fischzucht Obir Ebriach A-9135 Bad Eisenkappel |
 **3. Besondere Schutzmaßnahmen zur Erhaltung der Seuchenfreiheit in Gebieten (Zonen, Kompartimenten) gemäß Pkt. 2:**
 - A) Voraussetzungen zur Aufrechterhaltung des Status seuchenfreies Kompartiment hinsichtlich VHS und IHN:
 Kontrolle durch den Betreuungstierarzt unter Aufsicht des Amtstierarztes bei hohem Risiko einmal jährlich, bei mittlerem Risiko alle zwei Jahre und bei geringem Risiko alle vier Jahre.
