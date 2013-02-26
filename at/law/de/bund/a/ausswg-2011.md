@@ -13,7 +13,7 @@ language_status: "official"
 # Außenwirtschaftsgesetz 2011
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40127960","since":"2011-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40147443","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
 
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
@@ -27,8 +27,10 @@ language_status: "official"
 - 6. „Zollgebiet der Europäischen Union“: das in Art. 3 des Zollkodex der Gemeinschaften, Verordnung (EWG) Nr. 2913/92, ABl. Nr. L 302 vom 19.10.1992 S. 1, bestimmte Gebiet;
 - 7. „anderer EU-Mitgliedstaat“: ein Gebiet, das zum Zollgebiet der Europäischen Union, aber nicht zum Bundesgebiet gehört;
 - 8. „Drittstaat“: ein Gebiet, das nicht zum Zollgebiet der Europäischen Union gehört;
-- 9. „Person oder Gesellschaft“: eine natürliche oder juristische Person, Personengesellschaft des Handelsrechts oder eingetragene Erwerbsgesellschaft;
-- 10. „Vorgang“: jedes Geschäft und jede Transaktion, die als Einfuhr, als Ausfuhr im Sinne von Z 11, als Durchfuhr im Sinne von Z 13, als Vermittlung im Sinne von Z 15 oder 16, als Verbringung innerhalb der Europäischen Union im Sinne von Z 18, als technische Unterstützung im Sinne von Z 22 oder als sonstiger Vorgang im Sinne von Z 23 anzusehen ist;
+- 9. „Person oder Gesellschaft“: eine natürliche oder juristische Person oder eingetragene Personengesellschaft;
+- 10. „Vorgang“:
+  - a) jedes Geschäft und jede Transaktion, die als Einfuhr, als Ausfuhr im Sinne von Z 11, als Durchfuhr im Sinne von Z 13, als Vermittlung im Sinne von Z 15 oder 16, als Verbringung innerhalb der Europäischen Union im Sinne von Z 18, als technische Unterstützung im Sinne von Z 22 oder als sonstiger Vorgang im Sinne von Z 23 anzusehen ist und
+  - b) jedes Geschäft und jede Transaktion, die zu einem Erwerb im Sinne von § 25a Abs. 1 führt;
 - 11. „Ausfuhr“:
   - a) das Verbringen von Waren aus dem Bundesgebiet in einen Drittstaat, insbesondere durch ein Ausfuhrverfahren im Sinne von Art. 161 des Zollkodex der Gemeinschaften, eine Wiederausfuhr im Sinne von Art. 182 des Zollkodex der Gemeinschaften oder eine vorübergehende Ausfuhr im Rahmen eines passiven Veredelungsverkehrs im Sinne von Art. 145 des Zollkodex der Gemeinschaften;
   - b) die Übertragung von Software oder Technologie mittels elektronischer Medien, Telefax, Telefon, elektronischer Post oder sonstiger elektronischer Träger vom Bundesgebiet aus in einen Drittstaat;
@@ -97,12 +99,12 @@ language_status: "official"
 (2) Wird eine in ein Zolllager oder Freilager verbrachte Sendung von Waren in diesem aufgeteilt, so ist der maßgebliche Wert für die Überführung in den zollrechtlich freien Verkehr der Wert gemäß Abs. 1 der gesamten ursprünglich ungeteilten Sendung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40127962","since":"2011-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40147444","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
 
 **2. Hauptstück**
 **Genehmigungskriterien**
 **Allgemeine Grundsätze**
-§ 3. (1) Bei Erteilung von Genehmigungen aufgrund dieses Bundesgesetzes oder aufgrund von unmittelbar anwendbarem Recht der Europäischen Union im Sinne von § 1 Abs. 1 Z 24 lit. a oder b sind die Auswirkungen des konkreten Vorgangs im Hinblick auf die in den §§ 4 bis 12 genannten Kriterien eingehend zu prüfen und es ist zu beurteilen, ob Verweigerungsgründe vorliegen. Bei dieser Prüfung ist insbesondere Folgendes zu beachten:
+§ 3. (1) Bei Erteilung von Genehmigungen aufgrund dieses Bundesgesetzes oder aufgrund von unmittelbar anwendbarem Recht der Europäischen Union im Sinne von § 1 Abs. 1 Z 24 lit. a oder b für Vorgänge im Sinne von § 1 Abs. 1 Z 10 lit. a sind die Auswirkungen des konkreten Vorgangs im Hinblick auf die in den §§ 4 bis 12 genannten Kriterien eingehend zu prüfen und es ist zu beurteilen, ob Verweigerungsgründe vorliegen. Bei dieser Prüfung ist insbesondere Folgendes zu beachten:
 - 1. Art und Menge der betroffenen Güter oder Art und Umfang des betroffenen technischen Wissens,
 - 2. das vorgesehene Bestimmungsland,
 - 3. der vorgesehene Endempfänger und
@@ -371,7 +373,7 @@ so hat er dem Ausführer innerhalb von drei Arbeitstagen mit Bescheid mitzuteile
 - 2. Vorgänge, die einer Genehmigungspflicht gemäß § 14 Abs. 1 Z 4, einem Verbot gemäß § 18 Abs. 1 Z 3 oder einer Meldepflicht gemäß § 19 Abs. 1 unterliegen.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40133378","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 25a","id":"NOR40147445","since":"2013-02-26"} -->
 
 **4. Abschnitt**
 **Beschränkung von Beteiligungen an Unternehmen im Interesse der öffentlichen Sicherheit und Ordnung**
@@ -770,11 +772,11 @@ Wird innerhalb dieser Frist kein Bescheid erlassen, so gilt der Vorgang als gene
 (3) Sofern ein Genehmigungsantrag für einen Vorgang gestellt wird, über den schon ein Bescheid aufgrund einer Voranfrage gemäß § 62 ergangen ist, ist auf diesen hinzuweisen und es ist anzugeben, ob und welche Daten zum Vorgang sich gegenüber dem Antrag, der der Voranfrage zu Grunde lag, geändert haben.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40128012","since":"2011-10-01"} -->
+<!-- {"label":"§ 53","id":"NOR40147446","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
 
 **Elektronische Antragstellung**
 § 53. (1) Anträge und Meldungen gemäß § 52 sind mittels elektronischer Medien einzubringen, soweit dies zumutbar ist und die technischen Voraussetzungen dafür sowohl beim Antragsteller als auch bei der Behörde vorhanden und funktionsfähig sind.
-(2) Wer Anträge und Meldungen in einer in Abs. 1 genannten Form einbringt, hat jedenfalls einen oder mehrere verantwortliche Beauftragte im Sinne von § 50 zu bestellen, und es ist nachweislich sicher zu stellen, dass einer dieser Personen die Verantwortung im Sinne von § 50 Abs. 6 für den Antrag oder die Meldung zukommt.
+(2) Wer Anträge und Meldungen, die sich auf Vorgänge im Sinne von § 1 Abs. 1 Z 10 lit. a beziehen, in einer in Abs. 1 genannten Form einbringt, hat jedenfalls einen oder mehrere verantwortliche Beauftragte im Sinne von § 50 zu bestellen, und es ist nachweislich sicher zu stellen, dass einer dieser Personen die Verantwortung im Sinne von § 50 Abs. 6 für den Antrag oder die Meldung zukommt.
 (3) Bei elektronisch eingebrachten Anträgen und Meldungen sind sämtliche dafür erforderlichen Unterlagen in Kopie beizuschließen. Die Originale sind gemäß § 65 aufzubewahren und zur jederzeitigen Vorlage oder Einsicht bereitzuhalten. Auf Ersuchen des Bundesministers für Wirtschaft, Familie und Jugend sind diese Originale unverzüglich an diesen zu übermitteln oder ihm vorzulegen.
 
 ## § 54
@@ -807,10 +809,10 @@ Wird innerhalb dieser Frist kein Bescheid erlassen, so gilt der Vorgang als gene
 (2) Genehmigungen und Importzertifikate sind nicht übertragbar.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40128016","since":"2011-10-01"} -->
+<!-- {"label":"§ 57","id":"NOR40147447","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
 
 **Widerruf und nachträgliche Auflagen**
-§ 57. (1) Genehmigungsbescheide, die sich auf Vorgänge beziehen, für die nach der Bescheiderlassung ein Verbot nach diesem Bundesgesetz, nach einer auf seiner Grundlage erlassenen Verordnung oder aufgrund von unmittelbar anwendbarem Recht der Europäischen Union im Sinne von § 1 Abs. 1 Z 24 lit. a oder b in Kraft tritt, gelten mit Ablauf des Tages der Kundmachung dieses Verbots oder mit dessen Inkrafttreten, falls dieses später ist, kraft Gesetzes als widerrufen, insoweit sie von diesem Verbot betroffen sind.
+§ 57. (1) Genehmigungsbescheide, die sich auf Vorgänge im Sinne von § 1 Abs. 1 Z 10 lit. a beziehen, für die nach der Bescheiderlassung ein Verbot nach diesem Bundesgesetz, nach einer auf seiner Grundlage erlassenen Verordnung oder aufgrund von unmittelbar anwendbarem Recht der Europäischen Union im Sinne von § 1 Abs. 1 Z 24 lit. a oder b in Kraft tritt, gelten mit dessen Inkrafttreten kraft Gesetzes als widerrufen, insoweit sie von diesem Verbot betroffen sind.
 (2) Ist in anderen als den in Abs. 1 genannten Fällen zumindest eine der Voraussetzungen für die Erteilung einer Genehmigung aufgrund dieses Bundesgesetzes oder aufgrund von unmittelbar anwendbarem Recht der Europäischen Union im Sinne von § 1 Abs. 1 Z 24 lit. a oder b oder für die Ausstellung eines Importzertifikats nachträglich nicht mehr gegeben und reicht die Vorschreibung bestimmter Auflagen gemäß § 54 aus, um die Einhaltung sämtlicher Voraussetzungen wieder zu gewährleisten, so hat der Bundesminister für Wirtschaft, Familie und Jugend diese Auflagen mit Bescheid nachträglich vorzuschreiben. Andernfalls hat er die Genehmigung oder das Importzertifikat mit Bescheid zu widerrufen.
 (3) Von einem Widerruf gemäß Abs. 1 oder 2 betroffene Bescheide oder Importzertifikate sind unverzüglich an den Bundesminister für Wirtschaft, Familie und Jugend zurückzusenden.
 (4) Der Bundesminister für Wirtschaft, Familie und Jugend hat den Bundesminister für Finanzen von jedem Bescheid gemäß Abs. 2 unverzüglich zu verständigen, sofern dieser eine Ein-, Aus- oder Durchfuhr oder ein Importzertifikat betrifft. Diese Verständigung hat alle für die Überwachung des vom Widerruf betroffenen Vorgangs durch die Zollbehörden notwendigen Daten zum Ausführer, zu den betroffenen Gütern, dem Bestimmungsland, dem vorgesehenen Empfänger sowie zu den beabsichtigten Beförderungswegen zu enthalten.
@@ -912,10 +914,10 @@ Wird innerhalb dieser Frist kein Bescheid erlassen, so gilt der Vorgang als gene
 (4) Wenn bei der zollamtlichen Abfertigung Zweifel auftreten, ob ein Vorgang einer Meldepflicht, einer Genehmigungspflicht oder einem Verbot aufgrund dieses Bundesgesetzes oder aufgrund von unmittelbar anwendbarem Recht der Europäischen Union gemäß § 1 Abs. 1 Z 24 lit. a oder b unterliegen, ist der Bundesminister für Finanzen befugt, den Bundesminister für Wirtschaft, Familie und Jugend zu verständigen und diesen um Übermittlung weiterer Daten über diesen Vorgang zu ersuchen. Der Bundesminister für Wirtschaft, Familie und Jugend ist ermächtigt, dem Bundesminister für Finanzen alle erforderlichen Daten zu übermitteln.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40128024","since":"2011-10-01"} -->
+<!-- {"label":"§ 65","id":"NOR40147448","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
 
 **Aufzeichnungs- und Aufbewahrungspflichten**
-§ 65. (1) Wer einen Vorgang veranlasst, der einer Genehmigungspflicht oder einer Meldepflicht aufgrund dieses Bundesgesetzes oder aufgrund von unmittelbar anwendbarem Recht der Europäischen Union im Sinne von § 1 Abs. 1 Z 24 lit. a oder b unterliegt oder für den ein Importzertifikat ausgestellt wurde, hat darüber Aufzeichnungen zu führen.
+§ 65. (1) Wer einen Vorgang im Sinne von § 1 Abs. 1 Z 10 lit. a veranlasst, der einer Genehmigungspflicht oder einer Meldepflicht aufgrund dieses Bundesgesetzes oder aufgrund von unmittelbar anwendbarem Recht der Europäischen Union im Sinne von § 1 Abs. 1 Z 24 lit. a oder b unterliegt oder für den ein Importzertifikat ausgestellt wurde, hat darüber Aufzeichnungen zu führen.
 (2) Aufzeichnungen gemäß Abs. 1 müssen insbesondere Geschäftspapiere wie Rechnungen, Ladungsverzeichnisse, Beförderungs- oder sonstige Versandpapiere enthalten, an Hand derer Folgendes festgestellt werden kann:
 - 1. die Bezeichnung der Güter einschließlich der erforderlichen technischen Spezifikationen oder die genaue Bezeichnung und Form der technischen Unterstützung,
 - 2. die Menge und der Wert dieser Güter,
@@ -980,13 +982,13 @@ so hat der Bundesminister für Wirtschaft, Familie und Jugend, sofern er zu der 
 (2) Sofern der Bundesminister für Wirtschaft, Familie und Jugend Grund zur Annahme hat, dass ein zertifiziertes Unternehmen in einem anderen EU-Mitgliedstaat die maßgeblichen Voraussetzungen für die Zertifizierung nicht mehr erfüllt und daher die Gefahr besteht, dass es Ausfuhren tätigen könnte, die den Genehmigungskriterien gemäß dem 2. Hauptstück widersprechen, hat er dies dem betroffenen Mitgliedstaat unverzüglich mitzuteilen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40128029","since":"2011-10-01"} -->
+<!-- {"label":"§ 70","id":"NOR40147449","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
 
 **Internationaler Datenverkehr**
-§ 70. (1) Der Bundesminister für Wirtschaft, Familie und Jugend kann
+§ 70. (1) Der Bundesminister für Wirtschaft, Familie und Jugend kann im Zusammenhang mit Vorgängen im Sinne von § 1 Abs. 1 Z 10 lit. a
 - 1. Daten aus Verfahren und über Bescheide aufgrund dieses Bundesgesetzes oder aufgrund von unmittelbar anwendbarem Recht der Europäischen Union im Sinne von § 1 Abs. 1 Z 24 lit. a und b, mit denen eine Genehmigung erteilt, ein Antrag auf Genehmigung abgelehnt oder ein Verbot ausgesprochen wird, und
-- 2. Daten im Zusammenhang mit dem Verdacht eines Vorgangs, durch den ein zu einer der in den §§ 5 bis 8 und 10 genannten Verwendungen geeignetes Gut an einen Empfänger gelangen könnte, der dieses im Widerspruch zu den Genehmigungskriterien gemäß dem 2. Hauptstück verwenden könnte,
-an die Organe und Mitgliedstaaten der Europäischen Union, sowie an andere Staaten, internationale Organisationen und sonstige zwischenstaatliche Einrichtungen weitergeben, soweit dies aufgrund völkerrechtlicher Verpflichtungen im Sinne von § 4 geboten oder zur Sicherung der internationalen Abrüstung, Rüstungskontrolle und Kontrolle des Verkehrs mit Verteidigungsgütern und anderen Gütern, die zu einer Verwendung gemäß § 5 geeignet sind, erforderlich ist. Sofern es sich dabei nicht nur um Übersichten handelt, darf an der vertraulichen Behandlung personenbezogener Daten durch den Empfänger kein Zweifel bestehen.
+- 2. Daten betreffend den Verdacht eines solchen Vorgangs, durch den ein zu einer der in den §§ 5 bis 8 und 10 genannten Verwendungen geeignetes Gut an einen Empfänger gelangen könnte, der dieses im Widerspruch zu den Genehmigungskriterien gemäß dem 2. Hauptstück verwenden könnte,
+an die Organe und Mitgliedstaaten der Europäischen Union sowie an andere Staaten, internationale Organisationen und sonstige zwischenstaatliche Einrichtungen weitergeben, soweit dies aufgrund völkerrechtlicher Verpflichtungen im Sinne von § 4 geboten oder zur Sicherung der internationalen Abrüstung, Rüstungskontrolle und Kontrolle des Verkehrs mit Verteidigungsgütern und anderen Gütern, die zu einer Verwendung gemäß § 5 geeignet sind, erforderlich ist. Sofern es sich dabei nicht nur um Übersichten handelt, darf an der vertraulichen Behandlung personenbezogener Daten durch den Empfänger kein Zweifel bestehen.
 (2) Der Bundesminister für Wirtschaft, Familie und Jugend hat dem Bundesminister für europäische und internationale Angelegenheiten jährlich Daten über Ausfuhren, Durchfuhren und Vermittlungen von Gütern zwischen Drittstaaten, die aufgrund der §§ 14 und 15 einer Genehmigungspflicht unterliegen, sowie über die Umsetzung einschlägiger Vorschriften des Rechts der Europäischen Union im Rahmen dieses Bundesgesetzes zu übermitteln, damit dieser den Berichtspflichten aufgrund von Vorschriften des Rechts der Europäischen Union nachkommen kann.
 
 ## § 71
@@ -1062,7 +1064,7 @@ an die Organe und Mitgliedstaaten der Europäischen Union, sowie an andere Staat
 (9) Für die Beratertätigkeit des Beirates ist die Anwesenheit von mindestens der Hälfte der Mitglieder erforderlich. Sollte jedoch zu Beginn der Sitzung die erforderliche Zahl der Mitglieder nicht anwesend sein, hat der Beirat eine Stunde nach dem in den Einladungen genannten Termin neuerlich zusammenzutreten und die Tagesordnung ohne Rücksicht auf die Zahl der anwesenden Vertreter zu behandeln.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40133376","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 79","id":"NOR40147450","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
 
 **10. Hauptstück**
 **Strafbestimmungen und zivilrechtliche Begleitbestimmungen**
@@ -1092,10 +1094,10 @@ an die Organe und Mitgliedstaaten der Europäischen Union, sowie an andere Staat
 - 20. die Erlassung eines Untersagungsbescheides gemäß § 20 Abs. 3 Z 2 durch unrichtige oder unvollständige Angaben hintanhält,
 - 21. durch unrichtige oder unvollständige Angaben einen Bescheid aufgrund einer Voranfrage gemäß § 62 über das Nichtbestehen eines Verbots oder einer Genehmigungspflicht für die Einfuhr, Ausfuhr, Durchfuhr, Vermittlung zwischen Drittstaaten, für technische Unterstützung oder sonstige Vorgänge oder über den Umstand, dass ein solcher Vorgang genehmigt werden kann oder dass eine Auflage nicht vorzuschreiben ist, erschleicht,
 - 22. Güter aus der Europäischen Union ohne die für den Vorgang nach dem Recht des EU-Mitgliedstaates, aus dem die Ausfuhr erfolgt, erforderliche Ausfuhrgenehmigung vermittelt,
-- 23. eine Genehmigungspflicht für oder ein Verbot von technischer Unterstützung dadurch umgeht, dass diese technische Unterstützung innerhalb des Bundesgebietes an Personen erbracht wird, die dieses technische Wissen danach außerhalb der Europäischen Union verwerten oder weitergeben sollen,
+- 23. eine Genehmigungspflicht für oder ein Verbot von technischer Unterstützung dadurch umgeht, dass diese technische Unterstützung innerhalb des Bundesgebietes an Personen erbracht wird, die dieses technische Wissen danach außerhalb der Europäischen Union verwerten oder weitergeben sollen, oder
 - 24. ein Verbot im Sinne von Z 1 oder eine Genehmigungspflicht im Sinne von Z 2 dadurch umgeht, dass er Rechte zur Produktion von Gütern in einem Drittstaat oder Immaterialgüterrechte zur Verwertung in einem Drittstaat überträgt,
-- 25. einen Vorgang im Sinne von § 25a Abs. 2 ohne Genehmigung gemäß § 25a Abs. 3 oder 10 durchführt oder gegen eine Auflage in einem Genehmigungsbescheid gemäß § 25a Abs. 8 Z 2 lit. a verstößt oder
-- 26. durch unrichtige oder unvollständige Angaben eine Genehmigung gemäß § 25a Abs. 8 erschleicht oder die Vorschreibung von Auflagen in einem Genehmigungsbescheid gemäß § 25a Abs. 8 hintanhält,
+- 25. einen Vorgang im Sinne von § 1 Abs. 1 Z 10 lit. b ohne Genehmigung gemäß § 25a Abs. 2 oder 11 durchführt oder gegen eine Auflage in einem Genehmigungsbescheid gemäß § 25a Abs. 9 Z 2 lit. a oder gemäß § 25a Abs. 12 iVm Abs. 9 Z 2 lit. a verstößt oder
+- 26. durch unrichtige oder unvollständige Angaben eine Genehmigung gemäß § 25a Abs. 8, 9 oder Abs. 12 erschleicht oder die Vorschreibung von Auflagen in einem Genehmigungsbescheid gemäß § 25a Abs. 9 oder Abs. 12 hintanhält,
 ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Wer eine der in Abs. 1 mit Strafe bedrohten Handlungen
 - 1. gewerbsmäßig, oder
@@ -1184,11 +1186,12 @@ begeht, ist mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren zu bestrafen.
 (5) Insoweit werden die Finanzstrafbehörden, Zollämter und ihre Organe im Dienste der Strafrechtspflege tätig und haben die in der Strafprozessordnung der Kriminalpolizei zukommenden Aufgaben und Befugnisse unter sinngemäßer Anwendung des § 196 Abs. 4 des Finanzstrafgesetzes (FinStrG), BGBl. Nr. 129/1958, wahrzunehmen. Die Finanzstrafbehörden, die Zollämter und ihre Organe haben zur Aufklärung dieser Straftaten nur im Umfang einer darauf gerichteten Anordnung der Staatsanwaltschaft tätig zu werden oder soweit im Rahmen einer Maßnahme nach § 64 oder einer zollamtlichen Abfertigung aufgrund bestimmter Maßnahmen anzunehmen ist, der Beschuldigte habe eine solche Straftat begangen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40128043","since":"2011-10-01"} -->
+<!-- {"label":"§ 84","id":"NOR40147451","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
 
-**Vorläufige Sicherstellung**
-§ 84. (1) Zu Zwecken der Beweissicherung sind die Zollorgane bei Gefahr im Verzug befugt, Gegenstände, auf die sich eine gemäß den §§ 79 bis 82 strafbare Handlung bezieht, vorläufig sicherzustellen. Die Zollorgane haben von der Sicherstellung unverzüglich der zuständigen Staatsanwaltschaft zu berichten. Erklärt diese, dass die Voraussetzungen einer Sicherstellung gemäß § 110 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, nicht vorliegen, so ist die Sicherstellung sogleich aufzuheben. Im Übrigen tritt die vorläufige Sicherstellung außer Kraft, wenn seit ihrer Erlassung sechs Monate vergangen sind oder sobald das Gericht über einen Antrag auf Beschlagnahme rechtskräftig entschieden hat.
-(2) Güter, die nach Ablauf der vorläufigen Sicherstellung gemäß Abs. 1 dem Anmelder gemäß Art. 75 lit. a, 4. Anstrich des Zollkodex der Gemeinschaften (ZK) weiterhin nicht überlassen werden können, weil sie Verboten oder Beschränkungen unterliegen, sind von den Zollbehörden zu beschlagnahmen. Über die erfolgte Beschlagnahme ist der Bundesminister für Wirtschaft, Familie und Jugend unverzüglich zu informieren. Der Bundesminister für Wirtschaft, Familie und Jugend hat zu entscheiden, ob die Beschlagnahme aufzuheben ist und ob die Güter wiederauszuführen, dem Ausführer zurückzustellen oder unter sinngemäßer Anwendung der §§ 37 bis 52 der Abgabenexekutionsordnung (AbgEO), BGBl. Nr. 104/1949, verwertet werden oder vernichtet werden sollen.
+**Sicherstellung**
+§ 84. (1) Wenn bestimmte Tatsachen darauf schließen lassen, dass Güter oder Chemikalien nach oder aus Österreich befördert werden, auf die sich eine nach den §§ 79 bis 82 strafbare Handlung bezieht, so sind die Zollorgane befugt, diese sicher zu stellen. Von der Sicherstellung haben sie unverzüglich der zuständigen Staatsanwaltschaft zu berichten.
+(2) Erklärt die Staatsanwaltschaft, dass die Voraussetzungen für eine Sicherstellung nach § 110 der Strafprozessordnung 1975, BGBl. Nr. 631, nicht vorliegen, und können Güter dem Anmelder gemäß Art. 75 lit. a, vierter Anstrich des Zollkodex der Gemeinschaften nicht überlassen werden, weil sie Verboten oder Beschränkungen unterliegen, so sind sie von den Zollbehörden zu beschlagnahmen. Über die erfolgte Beschlagnahme ist der Bundesminister für Wirtschaft, Familie und Jugend unverzüglich zu informieren. Der Bundesminister für Wirtschaft, Familie und Jugend hat unter Beachtung der Genehmigungskriterien gemäß dem 2. Hauptstück zu entscheiden, ob die Beschlagnahme aufzuheben ist und ob die Güter wiederauszuführen, dem Ausführer zurückzustellen oder unter sinngemäßer Anwendung der §§ 37 bis 52 der Abgabenexekutionsordnung, BGBl. Nr. 104/1949, verwertet werden oder vernichtet werden sollen.
+(3) Im Zusammenhang mit der Kontrolle von Gütern oder Chemikalien, die unter den in Abs. 1 genannten Umständen nach oder aus Österreich befördert werden, dürfen die Zollbehörden personenbezogene Daten ermitteln und verarbeiten (§ 4 Z 9 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999) und diese den zuständigen Strafverfolgungsbehörden übermitteln, soweit dies zur Erfüllung von deren gesetzlichen Aufgaben erforderlich ist.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40128044","since":"2011-10-01"} -->
@@ -1279,17 +1282,16 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 (3) Die Überlassung der Güter zur jeweiligen zollrechtlichen Bestimmung darf erst nach der abgeschlossenen zollamtlichen Behandlung der Genehmigungen oder Überwachungsdokumente erfolgen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40128050","since":"2011-10-01"} -->
+<!-- {"label":"§ 91","id":"NOR40147452","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
 
 **Verhältnis zu anderen Bundesgesetzen**
 § 91. (1) Die Bestimmungen des Strahlenschutzgesetzes, BGBl. Nr. 227/1969, bleiben durch dieses Bundesgesetz unberührt.
-(2) Eine Genehmigung aufgrund dieses Bundesgesetzes ist nicht erforderlich für Vorgänge, die
+(2) Dieses Bundesgesetz ist nicht anzuwenden auf Vorgänge, die
 - 1. dem Kriegsmaterialgesetz, BGBl. Nr. 540/1977, unterliegen,
-- 2. dem Truppenaufenthaltsgesetz, BGBl. I Nr. 57/2001, unterliegen,
-- 3. im Rahmen von Entsendungen aufgrund des Bundesverfassungsgesetzes über die Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, durchgeführt werden,
-- 4. zur Erfüllung der Aufgaben der militärischen Landesverteidigung aufgrund von Art. 79 B-VG, erforderlich sind,
-- 5. dem Sicherheitskontrollgesetz 1991, BGBl. Nr. 415/1992, unterliegen oder
-- 6. dem Bundesgesetz über das Verbot von Streumunition, BGBl. I Nr. 12/2008, unterliegen.
+- 2. im Rahmen von Entsendungen aufgrund des Bundesverfassungsgesetzes über die Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, durchgeführt werden,
+- 3. zur Erfüllung der Aufgaben der militärischen Landesverteidigung aufgrund von Art. 79 B-VG, erforderlich sind,
+- 4. dem Sicherheitskontrollgesetz 1991, BGBl. Nr. 415/1992, unterliegen oder
+- 5. dem Bundesgesetz über das Verbot von Streumunition, BGBl. I Nr. 12/2008, unterliegen.
 (3) Der Bundesminister für Inneres hat dem Bundesminister für Wirtschaft, Familie und Jugend eine Ausfertigung aller Bescheide gemäß dem Kriegsmaterialgesetz unverzüglich nach deren Erlassung zu übermitteln.
 (4) Soweit in diesem Bundesgesetz auf Bestimmungen in anderen Bundesgesetzen oder in unmittelbar anwendbarem Recht der Europäischen Union verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (5) Wo in bundesgesetzlichen Bestimmungen auf Vorschriften hingewiesen wird, die durch dieses Bundesgesetz ersetzt werden, treten an deren Stelle die Bestimmungen dieses Bundesgesetzes.
@@ -1301,7 +1303,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 § 92. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40138707","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 93","id":"NOR40147453","since":"2013-02-26","amended_by":"BGBl. I Nr. 37/2013"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 93. (1) Das 4. Hauptstück und die §§ 55 und 80 dieses Bundesgesetzes treten mit 30. Juni 2012, die übrigen Bestimmungen treten mit 1. Oktober 2011 in Kraft.
@@ -1314,6 +1316,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 (8) Verordnungen aufgrund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 2. Oktober 2011, Verordnungen aufgrund des 4. Hauptstücks frühestens mit 1. Juli 2012 in Kraft gesetzt werden.
 (9) Der 4. Abschnitt im 3. Hauptstück und § 79 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 treten am Tag nach dessen Kundmachung in Kraft.
 (10) § 87 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(11) § 1 Abs. 1 Z 9 und 10, § 3 Abs. 1, § 25a, § 53 Abs. 2, § 57 Abs. 1, § 65 Abs. 1, § 70 Abs. 1, § 79 Abs. 1 Z 25 und 26, § 84 und § 91 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2013 treten mit Ablauf des Tages der Freigabe zur Abfrage im Bundesgesetzblatt in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40128053","since":"2011-10-01"} -->
