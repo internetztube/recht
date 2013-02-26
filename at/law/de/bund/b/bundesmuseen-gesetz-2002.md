@@ -245,7 +245,7 @@ language_status: "official"
 (7) § 5 Abs. 4 erster Satz, § 11a, die Überschrift zu Abschnitt 3 und § 14 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2012, BGBl. I Nr. 112/2011, treten mit 1. Jänner 2012 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40059360","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"Anl. 1","id":"NOR40147439","since":"2013-02-26","amended_by":"BGBl. I Nr. 35/2013"} -->
 
 **Anlage A**
 | Vom jeweiligen Überlassungsvertrag können folgende Liegenschaften bzw. Liegenschaftsteile im derzeit genutzten Ausmaß erfasst sein. Im Überlassungsvertrag sind die Flächen planlich darzustellen: |
@@ -263,8 +263,7 @@ language_status: "official"
 | Naturhistorisches |
 | Museum | 01004 | Innere Stadt | 9 | Zur Gänze |
 | Österreichische | 01006 | Landstraße | 1302 | Teile |
-| Galerie Belvedere | 01006 | Landstraße | 4158 | Zur Gänze |
-| 01006 | Landstraße | 4159 | Zur Gänze |
+| Galerie Belvedere | 01006 | Landstraße | 4159 | Zur Gänze |
 | 01657 | Leopoldstadt | 5805 | Zur Gänze |
 | MAK - Österreichisches | 01004 | Innere Stadt | 1268 | Zur Gänze |
 | Museum für angewandte | Flakturm Arenberg | 3404 | Superädifikat |
@@ -278,3 +277,4 @@ language_status: "official"
 | 01004 | Innere Stadt | 14 | Teile |
 | 01004 | Innere Stadt | 448 | Zur Gänze |
 | 01004 | Innere Stadt | 1747 | Teile |
+| 01004 | Innere Stadt | 1779 | Teile |
