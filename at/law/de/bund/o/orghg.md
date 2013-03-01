@@ -13,11 +13,11 @@ language_status: "official"
 # Organhaftpflichtgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12006794","since":"1968-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40147754","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **I. ABSCHNITT**
 **Haftpflicht**
-§ 1. (1) Personen, die als Organe des Bundes, eines Landes, eines Bezirkes, eines Gemeindeverbandes, einer Gemeinde, eines Trägers der Sozialversicherung oder einer sonstigen Körperschaft oder Anstalt des öffentlichen Rechts – im folgenden Rechtsträger genannt – handeln, haften, soweit dieses Bundesgesetz nicht anderes bestimmt, nach den Bestimmungen des bürgerlichen Rechts für den Schaden am Vermögen, den sie dem Rechtsträger, als dessen Organ sie gehandelt haben, in Vollziehung der Gesetze durch ein schuldhaftes und rechtswidriges Verhalten unmittelbar zugefügt haben (Artikel 23 Abs. 3 des Bundes-Verfassungsgesetzes in der Fassung von 1929). Der Schaden ist nur in Geld zu ersetzen.
+§ 1. (1) Personen, die als Organe des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde, eines Trägers der Sozialversicherung oder einer sonstigen Körperschaft oder Anstalt des öffentlichen Rechts – im folgenden Rechtsträger genannt – handeln, haften, soweit dieses Bundesgesetz nicht anderes bestimmt, nach den Bestimmungen des bürgerlichen Rechts für den Schaden am Vermögen, den sie dem Rechtsträger, als dessen Organ sie gehandelt haben, in Vollziehung der Gesetze durch ein schuldhaftes und rechtswidriges Verhalten unmittelbar zugefügt haben. Der Schaden ist nur in Geld zu ersetzen.
 (2) Organe im Sinne dieses Bundesgesetzes sind alle physischen Personen, wenn sie in Vollziehung der Gesetze (Gerichtsbarkeit oder Hoheitsverwaltung) handeln, gleichviel, ob sie dauernd oder vorübergehend oder für den einzelnen Fall bestellt sind, ob sie gewählte, ernannte oder sonstwie bestellte Organe sind und ob ihr Verhältnis zum Rechtsträger nach öffentlichem oder nach privatem Recht zu beurteilen ist.
 
 ## § 2
@@ -28,10 +28,10 @@ language_status: "official"
 (3) Aus einem Erkenntnis des Verfassungsgerichtshofes, des Obersten Gerichtshofes oder des Verwaltungsgerichtshofes kann ein Ersatzanspruch nicht abgeleitet werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12006796","since":"1984-12-29","amended_by":"BGBl. Nr. 537/1984"} -->
+<!-- {"label":"§ 3","id":"NOR40147756","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 § 3. (1) Beruht die Schädigung, derentwegen das Organ zur Ersatzleistung herangezogen wird, auf einem Versehen, so kann das Gericht aus Gründen der Billigkeit den Ersatz mäßigen oder, sofern der Schaden durch einen minderen Grad des Versehens zugefügt worden ist, auch ganz erlassen.
-(2) Auf die Ausübung der dem Gericht nach Abs. 1 eingeräumten Befugnis sind die Bestimmungen des § 2 Abs. 2 des Dienstnehmerhaftpflichtgesetzes, BGBl. Nr. 80/1965, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 169/1983, sinngemäß anzuwenden.
+(2) Auf die Ausübung der dem Gericht nach Abs. 1 eingeräumten Befugnis sind die Bestimmungen des § 2 Abs. 2 des Dienstnehmerhaftpflichtgesetzes, BGBl. Nr. 80/1965, sinngemäß anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12006797","since":"1968-01-01"} -->
@@ -39,9 +39,9 @@ language_status: "official"
 § 4. Gründet sich der Ersatzanspruch auf eine von einem Kollegialorgan beschlossene Entscheidung oder Verfügung, so haften nur die Stimmführer, die für diese Entscheidung oder Verfügung gestimmt haben. Beruht jedoch die Entscheidung oder Verfügung auf einer unvollständigen oder unrichtigen Darstellung des Sachverhaltes durch den Berichterstatter, so haften auch die Stimmführer, die dafür gestimmt haben, nicht, es sei denn, sie hätten die pflichtgemäße Sorgfalt grob fahrlässig außer acht gelassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12006798","since":"1968-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40147757","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 5. Ersatzansprüche nach § 1 Abs. 1 verjähren in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Rechtsträger bekanntgeworden ist, keinesfalls aber vor einem Jahr nach Eintritt der Rechtskraft einer rechtsverletzenden Entscheidung oder Verfügung. Ist dem Rechtsträger der Schaden nicht bekanntgeworden oder ist der Schaden aus einem Verbrechen entstanden, so verjährt der Ersatzanspruch erst nach zehn Jahren nach der Entstehung des Schadens.
+§ 5. Ersatzansprüche nach § 1 Abs. 1 verjähren in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Rechtsträger bekanntgeworden ist, keinesfalls aber vor einem Jahr nach Eintritt der Rechtskraft einer rechtsverletzenden Entscheidung oder Verfügung. Ist dem Rechtsträger der Schaden nicht bekanntgeworden oder ist der Schaden aus einer gerichtlich strafbaren Handlung, die nur vorsätzlich begangen werden kann und mit mehr als einjähriger Freiheitsstrafe bedroht ist, entstanden, so verjährt der Ersatzanspruch erst nach zehn Jahren nach der Entstehung des Schadens.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12006799","since":"1968-01-01"} -->
@@ -63,24 +63,24 @@ language_status: "official"
 (2) Wird der Ersatzanspruch aus einer Verfügung des Präsidenten eines Gerichtshofs erster Instanz oder eines Oberlandesgerichts oder aus einem kollegialen Beschluß eines dieser Gerichtshöfe abgeleitet, die nach den Bestimmungen dieses Bundesgesetzes unmittelbar oder im Instanzenzuge zuständig wären, so ist vom übergeordneten Gericht unter Bedachtnahme auf die Grundsätze der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis ein anderes Gericht gleicher Gattung zur Verhandlung und Entscheidung der Rechtssache zu bestimmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12006802","since":"1968-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40147758","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 9. (1) Ist die Entscheidung des Rechtsstreites von der Frage der Rechtswidrigkeit des Bescheides einer Verwaltungsbehörde abhängig, über die noch kein Erkenntnis des Verfassungsgerichtshofes oder des Verwaltungsgerichtshofes vorliegt, und hält das Gericht den Bescheid für rechtswidrig, so hat es, sofern die Klage nicht gemäß § 2 abzuweisen ist, das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof mit Beschwerde (Antrag) nach Artikel 131 Abs. 2 des Bundes-Verfassungsgesetzes in der Fassung von 1929 die Feststellung der Rechtswidrigkeit des Bescheides zu begehren. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
-(2) Die Bestimmungen des Abs. 1 gelten nicht, wenn der Bescheid in einer Angelegenheit erlassen wurde, die nach Artikel 133 des Bundes-Verfassungsgesetzes in der Fassung von 1929 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
-(3) Die im Artikel 89 Abs. 2 bis 4 des Bundes-Verfassungsgesetzes festgelegten Verpflichtungen der Gerichte bleiben unberührt.
+§ 9. (1) Ist die Entscheidung des Rechtsstreites von der Frage der Rechtswidrigkeit des Bescheides einer Verwaltungsbehörde abhängig, über die noch kein Erkenntnis des Verwaltungsgerichtshofes oder des Verfassungsgerichtshofes vorliegt, und hält das Gericht den Bescheid für rechtswidrig, so hat es, sofern die Klage nicht gemäß § 2 abzuweisen ist, das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof gemäß Art. 131 Abs. 2 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, die Feststellung der Rechtswidrigkeit des Bescheides zu beantragen. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
+(2) Abs. 1 ist nicht anzuwenden, wenn der Bescheid in einer Angelegenheit erlassen wurde, die gemäß Art. 133 B-VG von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
+(3) Die Verpflichtungen der Gerichte gemäß Art. 89 Abs. 2 und 3 und Art. 139 Abs. 6 B-VG bleiben unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12006803","since":"1968-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40147759","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 § 10. (1) Wenn das Ergebnis eines eingeleiteten Disziplinarverfahrens für die Entscheidung des Rechtsstreites voraussichtlich von Einfluß ist, kann das Gericht, soweit dies im Interesse der Verminderung des Verfahrensaufwandes gelegen ist, selbst vor der für die mündliche Verhandlung bestimmten Tagsatzung auf Antrag oder von Amts wegen das Verfahren bis zur Beendigung des Disziplinarverfahrens unterbrechen.
-(2) Liegt dem Ersatzanspruch eine Rechtsverletzung zugrunde, die bereits Gegenstand einer Anklage gemäß den Artikeln 142 und 143 des Bundes-Verfassungsgesetzes ist, so hat das Gericht das Verfahren bis zur Fällung des Erkenntnisses des Verfassungsgerichtshofes zu unterbrechen. Das Gericht ist an das Erkenntnis des Verfassungsgerichtshofes ebenso wie an ein sonstiges rechtskräftiges verurteilendes Erkenntnis eines Strafgerichtes über das Verschulden eines Organs gebunden (§ 268 der ZPO.).
+(2) Liegt dem Ersatzanspruch eine Rechtsverletzung zugrunde, die bereits Gegenstand einer Anklage gemäß den Art. 142 und 143 B-VG beim Verfassungsgerichtshof ist, so hat das Gericht das Verfahren bis zur Fällung des Erkenntnisses des Verfassungsgerichtshofes zu unterbrechen. Das Gericht ist an das Erkenntnis des Verfassungsgerichtshofes ebenso wie an ein sonstiges rechtskräftiges verurteilendes Erkenntnis eines Strafgerichtes über das Verschulden eines Organs gebunden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12006804","since":"1968-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40147760","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 § 11. (1) Im Verfahren nach diesem Bundesgesetz sind weder das Organ noch die als Zeugen oder Sachverständige zu vernehmenden Personen zur Wahrung des Amtsgeheimnisses verpflichtet.
-(2) Die Öffentlichkeit der Verhandlung ist auf Antrag einer Partei auch dann auszuschließen (§ 172 ZPO.), wenn Tatsachen erörtert oder bewiesen werden müssen, die sonst durch das Amtsgeheimnis gedeckt wären.
-(3) Das Gericht hat überdies den anwesenden Personen auf Antrag einer Partei die Geheimhaltung von Tatsachen, die sonst durch das Amtsgeheimnis gedeckt wären, zur Pflicht zu machen. Dieser Beschluß ist im Verhandlungsprotokoll zu beurkunden. Die Verletzung der Pflicht zur Geheimhaltung ist ebenso zu bestrafen wie eine gesetzwidrige Verlautbarung (§ 309 des Strafgesetzes).
+(2) Die Öffentlichkeit der Verhandlung ist auf Antrag einer Partei auch dann auszuschließen (§ 172 ZPO), wenn Tatsachen erörtert oder bewiesen werden müssen, die sonst durch das Amtsgeheimnis gedeckt wären.
+(3) Das Gericht hat überdies den anwesenden Personen auf Antrag einer Partei die Geheimhaltung von Tatsachen, die sonst durch das Amtsgeheimnis gedeckt wären, zur Pflicht zu machen. Dieser Beschluß ist im Verhandlungsprotokoll zu beurkunden. Die Verletzung der Pflicht zur Geheimhaltung ist ebenso zu bestrafen wie eine verbotene Veröffentlichung (§ 301 des Strafgesetzbuches, BGBl. Nr. 60/1974).
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12006805","since":"1968-01-01"} -->
@@ -88,7 +88,7 @@ language_status: "official"
 § 12. Die Bestimmungen dieses Abschnittes finden auch Anwendung, wenn der Ersatzanspruch des Rechtsträgers gegen den Nachlaß oder die Erben eines Organs geltend gemacht wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40147761","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40147764","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **III. ABSCHNITT**
 **Schluß- und Übergangsbestimmungen**
@@ -98,9 +98,9 @@ language_status: "official"
 - 2. § 2 Abs. 1 und § 9 Abs. 1 und 2 in der Fassung der Z 7 mit 1. Jänner 2014.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12006807","since":"1968-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40147762","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 14. Dieses Bundesgesetz ist nur auf Rechtsverletzungen anzuwenden, die nach dem 31. Dezember 1967 begangen wurden. Für Ersatzansprüche aus Rechtsverletzungen, die vorher begangen wurden, gelten die bisherigen Rechtsvorschriften.
+§ 14. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12006808","since":"1968-01-01"} -->
