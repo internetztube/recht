@@ -136,11 +136,6 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (3) Hat ein Antrag im Senat oder in der Vollversammlung mehr als die Hälfte der Stimmen auf sich vereinigt, so gilt er, soweit das Gesetz nicht anderes vorschreibt, als beschlossen. Hat sich für keine Meinung die erforderliche Mehrheit ergeben, so ist die Umfrage zu wiederholen. Ergibt sich auch hiebei nicht die erforderliche Stimmenanzahl, so ist eine neuerliche Abstimmung vorzunehmen, bei der die Anträge nötigenfalls in mehrere Fragepunkte zu zerlegen sind. In der Vollversammlung gibt bei Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag.
 (4) Der Vorsitzende kann die Beratung und Beschlussfassung in den Fällen des § 12 Abs. 1 Z 1 lit. a, b und f und Z 2 durch Einholung der Zustimmung der anderen Mitglieder des Dreiersenates im Umlaufweg ersetzen, wenn keines dieser Mitglieder widerspricht. Die Zustimmung kann nur schriftlich erteilt werden. Die gefassten Umlaufbeschlüsse sind in der Niederschrift über die nächste Beratung des Dreiersenates anzuführen.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR12011201","since":"1985-01-05"} -->
-
-§ 16. (Entfällt samt Überschrift; BGBl. Nr. 192/1973)
-
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40148054","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
