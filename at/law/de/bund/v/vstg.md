@@ -199,7 +199,7 @@ erlitten hat.
 <!-- {"label":"§ 26","id":"NOR40147711","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Zuständigkeit**
-§ 26. (1) Den Bezirksverwaltungsbehörden steht in erster Instanz die Untersuchung und Bestrafung aller Übertretungen zu, deren Ahndung nicht anderen Verwaltungsbehörden zugewiesen ist.
+§ 26. (1) Enthalten die Verwaltungsvorschriften über die sachliche Zuständigkeit keine Bestimmungen, so sind in Verwaltungsstrafsachen die Bezirksverwaltungsbehörden in erster Instanz zuständig.
 (2) In Verwaltungsstrafsachen in den Angelegenheiten des sachlichen Wirkungsbereiches der Landespolizeidirektionen ist jedoch im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion in erster Instanz zuständig.
 
 ## § 27
