@@ -199,64 +199,9 @@ language_status: "official"
 § 16a. Wenn auf Grund von Änderungen dieses Bundesgesetzes Änderungen im Wirkungsbereich der Bundesministerien vorgesehen sind, so gelten Zuständigkeitsvorschriften in besonderen Bundesgesetzen als entsprechend geändert.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40086324","since":"2007-03-01","amended_by":"BGBl. I Nr. 6/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40147748","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 17. (1) (Entfällt; Abschnitt A Art. III der Kundmachung)
-(2) Mit Ablauf des 31. Dezember 1973 treten alle die Zahl, den allgemeinen Wirkungsbereich und die Einrichtung der Bundesministerien regelnden bundesgesetzlichen und als Bundesgesetze geltenden Rechtsvorschriften sowie die in Durchführung dazu erlassenen Bestimmungen außer Kraft; insbesondere verlieren die nachstehenden Rechtsvorschriften, soweit sie noch in Kraft stehen, ihre Wirksamkeit:
-- 1. Der Ministerialerlaß vom 17. März 1848, Pol. Ges. Slg. Nr. 30, über die Bildung eines verantwortlichen Ministerrates.
-- 2. Das Schreiben des k. k. Finanzministeriums vom 19. Mai 1848, Pol. Ges. Slg. Nr. 69, an sämtliche Landesstellen und Camerial-Gefällen-Verwaltungen, betreffend Auflösung der k. k. Allgemeinen Hofkammer und Organisierung des Ministeriums der Finanzen.
-- 3. Die kaiserliche Verordnung vom 5. Dezember 1848, RGBl. Nr. 8/1849, an den Präsidenten des General-Rechnungsdirektoriums, durch welche die Direktion der administrativen Statistik dem Ministerium des Handels untergeordnet wird.
-- 4. Die Entschließung vom 12. April 1852 betreffend die Wirkungskreise der Ministerien.
-- 5. Die Verordnung der Minister des Innern und der Finanzen vom 2. Juni 1853, RGBl. Nr. 103, die Teilung der im Wirkungskreise des aufgelösten Ministeriums für Landeskultur und Bergwesen gelegenen Geschäfte betreffend.
-- 6. Die Verordnung der Ministerien des Äußern, des Innern und der Finanzen und für Kultus und Unterricht und der Obersten Rechnungskontrollbehörde vom 20. Oktober 1859, RGBl. Nr. 193, womit die durch Allerhöchste Entschließung vom 12. September 1859 angeordnete Teilung der Agenden des aufzulösenden Ministeriums für Handel, Gewerbe und öffentliche Bauten kundgemacht wird.
-- 7. Die Verordnung des Ministeriums des Äußern, des Staatsministeriums, der Ministerien der Finanzen, des Handels und der Volkswirtschaft und der Obersten Rechnungskontrollbehörde vom 20. April 1861, RGBl. Nr. 49, womit die durch Allerhöchste Entschließung vom 10. April 1861 getroffene Bestimmung über den Wirkungskreis des Ministeriums für Handel und Volkswirtschaft kundgemacht wird.
-- 8. Z 1 der Verordnung des Staatsministeriums und des Justizministeriums vom 25. Oktober 1865, RGBl. Nr. 109, womit die mit Allerhöchster Entschließung vom 16. Oktober 1865 angeordnete Übernahme der Leitung und Verwaltung des Gefängniswesens in das Ressort des Justizministeriums kundgemacht wird.
-- 9. Die Verordnung des Ministeriums des Innern vom 11. März 1867, RGBl. Nr. 49, wodurch die Aufhebung des mit Allerhöchstem Handschreiben vom 20. Oktober 1860 errichteten Staatsministeriums und die Errichtung eines „Ministeriums des Innern” zur obersten Leitung der politisch-administrativen Angelegenheiten der nicht zur ungarischen Krone gehörigen Länder der Monarchie bekanntgegeben wird.
-- 10. Die Verordnung des Ministeriums für Landesverteidigung und öffentliche Sicherheit vom 8. Jänner 1868, RGBl. Nr. 11, wodurch die Aufhebung der mit Allerhöchster Entschließung vom 2. März 1867 errichteten Polizeiabteilung des Ministerratspräsidiums und die Errichtung eines Ministeriums für Landesverteidigung und öffentliche Sicherheit zur obersten Leitung der bezüglichen Angelegenheiten in den im Reichsrate vertretenen Königreichen und Ländern bekanntgegeben wird.
-- 11. Die Verordnung des Ackerbauministeriums vom 29. Jänner 1868, RGBl. Nr. 12, womit der Wirkungskreis dieses Ministeriums kundgemacht wird.
-- 12. Die Kundmachung des Ackerbauministeriums vom 24. Jänner 1869, RGBl. Nr. 15, betreffend den Übergang der k. k. Staatsgestüte und Hengstendepots aus dem Wirkungskreis des Reichskriegs- in jenen des Ackerbauministeriums.
-- 13. Die Kundmachung des Ackerbauministeriums vom 14. Feber 1869, RGBl. Nr. 22, betreffend dessen Wirkungskreis in Jagd-, Feldpolizei- und Fischereiangelegenheiten.
-- 14. Die Kundmachung des Ackerbauministeriums vom 27. August 1869, RGBl. Nr. 144, betreffend dessen Wirkungskreis bei den auf die Zusammenlegung und Zerstückelung von Grundstücken bezugnehmenden legislativen Verhandlungen.
-- 15. Die Verordnung des Ministers des Innern vom 15. Feber 1870, RGBl. Nr. 12, betreffend die Übertragung der Angelegenheiten der öffentlichen Sicherheit in den Wirkungskreis des Ministeriums des Innern.
-- 16. Die Kundmachung des Finanzministeriums und des Ackerbauministeriums vom 14. April 1872, RGBl. Nr. 52, in Betreff der Ausscheidung der obersten Verwaltung der Staatsforste, der Staatsdomänen und Montanwerke in Ausschluß der Salinen, dann der Religions- und Studienfondsgüter aus dem Ressort des Finanzministeriums und Überweisung derselben an das Ackerbauministerium.
-- 17. Die Kundmachung des Handelsministers und des Eisenbahnministers vom 9. Jänner 1896, RGBl. Nr. 16, betreffend die Errichtung eines Eisenbahnministeriums und die Erlassung eines neuen Organisationsstatuts für die staatliche Eisenbahnverwaltung für die im Reichsrat vertretenen Königreiche und Länder.
-- 18. Die Verordnung des Ministers des Innern und des Leiters des Handelsministeriums vom 23. September 1905, RGBl. Nr. 151, betreffend die Bestimmung des Wirkungskreises in gewerblichen Angelegenheiten.
-- 19. Die Verordnung des Ministers des Innern und des Ackerbauministers vom 5. August 1906, RGBl. Nr. 174, betreffend die Bestimmung des Wirkungskreises des Ministeriums des Innern bzw. des Ackerbauministeriums in Veterinärangelegenheiten.
-- 20. Das Gesetz vom 27. Juni 1908, RGBl. Nr. 123, womit anläßlich der Errichtung des Ministeriums für öffentliche Arbeiten gesetzliche Bestimmungen über den Wirkungskreis einzelner Ministerien abgeändert werden.
-- 21. Die Kundmachung des Gesamtministeriums vom 6. Juli 1908, RGBl. Nr. 124, betreffend die Errichtung eines Ministeriums für öffentliche Arbeiten für die im Reichsrat vertretenen Königreiche und Länder.
-- 22. Das Gesetz vom 22. Dezember 1917, RGBl. Nr. 499, womit anläßlich der Errichtung des Ministeriums für soziale Fürsorge gesetzliche Bestimmungen über den Wirkungskreis einzelner Ministerien abgeändert werden.
-- 23. Die Kundmachung des Gesamtministeriums vom 27. Dezember 1917, RGBl. Nr. 504, betreffend die Errichtung des Ministeriums für soziale Fürsorge.
-- 24. Das Gesetz vom 27. Juli 1918, RGBl. Nr. 277, womit anläßlich der Errichtung des Ministeriums für Volksgesundheit gesetzliche Bestimmungen über den Wirkungskreis einzelner Ministerien abgeändert werden.
-- 25. Die Kundmachung des Gesamtministeriums vom 8. August 1918, RGBl. Nr. 297, betreffend die Errichtung des Ministeriums für Volksgesundheit.
-- 26. § 12 Abs. 2 und § 13 des Beschlusses der Provisorischen Nationalversammlung vom 30. Oktober 1918, StGBl. Nr. 1, über die grundlegenden Einrichtungen der Staatsgewalt.
-- 27. § 11 Abs. 1 und § 12 des Gesetzes vom 19. Dezember 1918, StGBl. Nr. 139, womit einige Bestimmungen des Beschlusses der Provisorischen Nationalversammlung für Deutschösterreich über die grundlegenden Einrichtungen der Staatsgewalt vom 30. Oktober 1918, StGBl. Nr. 1, abgeändert oder ergänzt werden.
-- 28. Art. 9 und Art. 10 des Gesetzes vom 14. März 1919, StGBl. Nr. 180, über die Staatsregierung.
-- 29. Das Bundesgesetz vom 20. Juli 1922, BGBl. Nr. 527, über die Auflassung des Bundesministeriums für Volksernährung.
-- 30. Die Verordnung der Bundesregierung vom 9. April 1923, BGBl. Nr. 199, über die Besorgung der Geschäfte der obersten Bundesverwaltung.
-- 31. Art. I und Art. II des Bundesgesetzes vom 2. August 1927, BGBl. Nr. 264, über die Errichtung eines Bundesministeriums für Justiz.
-- 32. Die Verordnung der Bundesregierung vom 16. August 1933, BGBl. Nr. 375, betreffend die Übernahme von Angelegenheiten der gärtnerischen Verwaltung in den Wirkungskreis des Bundesministeriums für Land- und Forstwirtschaft.
-- 33. Die Verordnung der Bundesregierung vom 23. März 1934, BGBl. I Nr. 181, betreffend die Übernahme der Angelegenheiten der Staatsdruckerei in den Wirkungskreis des Bundeskanzleramtes.
-- 34. Die Verordnung der Bundesregierung vom 27. April 1934, BGBl. I Nr. 250, betreffend die Übernahme der Angelegenheiten des Bundesamtes für Statistik in den Wirkungsbereich des Bundeskanzleramtes.
-- 35. Das Bundesgesetz vom 9. Mai 1934, BGBl. II Nr. 27, betreffend die Übernahme von Angelegenheiten der körperlichen Ertüchtigung in den Wirkungskreis des Bundeskanzleramtes.
-- 36. Die Verordnung des Bundespräsidenten vom 22. August 1934, BGBl. II Nr. 206, betreffend die Übernahme der Angelegenheiten der montanistischen Hochschule Leoben in den Wirkungskreis des Bundesministeriums für Unterricht.
-- 37. § 1 und § 2 des Bundesgesetzes vom 9. Oktober 1934, BGBl. II Nr. 308, betreffend die Errichtung der „Österreichischen Verkehrswerbung - Werbedienst des Bundesministeriums für Handel und Verkehr”.
-- 38. Die Verordnung des Bundespräsidenten, BGBl. Nr. 298/1936, betreffend die Übernahme der Angelegenheiten der sozialen Frauenschulen in den Wirkungsbereich des Bundesministeriums für Unterricht.
-- 39. Die Verordnung des Bundespräsidenten, BGBl. Nr. 309/1936, betreffend die Änderung des Wirkungsbereiches des Bundeskanzleramtes und des Bundesministeriums für Finanzen.
-- 40. Die die Zahl, den allgemeinen Wirkungsbereich und die Einrichtung der Bundesministerien betreffenden Bestimmungen des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945.
-- 41. Das Bundesgesetz vom 1. Feber 1946, BGBl. Nr. 56, über die Errichtung eines Bundesministeriums für Vermögenssicherung und Wirtschaftsplanung.
-- 42. Das Bundesgesetz vom 25. Juli 1946, BGBl. Nr. 120, über die Besorgung der Geschäfte der obersten Bundesverwaltung.
-- 43. Das Bundesgesetz vom 16. Dezember 1949, BGBl. Nr. 24/1950, über die Auflösung von Bundesministerien und die Neuordnung des Wirkungsbereiches einiger Bundesministerien.
-- 44. Das Bundesgesetz vom 22. November 1950, BGBl. Nr. 244, über die Neuordnung des Wirkungsbereiches des Bundesministeriums für Handel und Wiederaufbau und des Bundesministeriums für Verkehr und verstaatlichte Betriebe in den Angelegenheiten der Luftfahrt.
-- 45. Das Bundesgesetz vom 22. Juni 1955, BGBl. Nr. 142, womit der Wirkungsbereich des Bundeskanzleramtes in Angelegenheiten der Landesverteidigung festgesetzt wird.
-- 46. Das Bundesgesetz vom 11. Juli 1956, BGBl. Nr. 134, über die Errichtung eines Bundesministeriums für Landesverteidigung und über die Neuordnung des Wirkungsbereiches einiger Bundesministerien.
-- 47. Das Bundesgesetz vom 22. Juli 1959, BGBl. Nr. 172, über die Errichtung eines Bundesministeriums für Auswärtige Angelegenheiten.
-- 48. Das Bundesgesetz vom 22. Juli 1959, BGBl. Nr. 173, mit dem der Wirkungsbereich der Bundesregierung und der Bundesministerien hinsichtlich verstaatlichter Unternehmungen neu bestimmt wird und sonstige organisatorische Maßnahmen im Bereich der Bundesverwaltung getroffen werden.
-- 49. Das Bundesgesetz vom 16. April 1963, BGBl. Nr. 76, über die Neuordnung des Wirkungsbereiches einiger Bundesministerien.
-- 50. §§ 1 bis 5, § 6 Abs. 1 erster Satz sowie Abs. 2 und 3, §§ 7 bis 15 und §§ 18 bis 28 des Bundesgesetzes vom 25. Mai 1966, BGBl. Nr. 70, über die Errichtung eines Bundesministeriums für Bauten und Technik und über die Neuordnung des Wirkungsbereiches einiger Bundesministerien.
-- 51. §§ 1, 2 und 3, § 4 Z 1 und Z 2 lit. a, b und d, §§ 5, 6 und 7 sowie § 8 Abs. 1 lit. a des Bundesgesetzes vom 9. Juli 1970, BGBl. Nr. 205, über die Errichtung eines Bundesministeriums für Wissenschaft und Forschung und über die Neuordnung des Wirkungsbereiches einiger Bundesministerien sowie § 11 dieses Bundesgesetzes, soweit er sich auf die genannten Paragraphen bezieht.
-- 52. Artikel 1 §§ 1 bis 3 des Bundesgesetzes vom 21. Jänner 1972, BGBl. Nr. 25, über die Errichtung eines Bundesministeriums für Gesundheit und Umweltschutz.
-(3) § 58 Abs. 8 des Patentgesetzes 1970, BGBl. Nr. 259, bleibt unberührt.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
+§ 17. Wenn auf Grund von Änderungen dieses Bundesgesetzes Änderungen im Wirkungsbereich der Bundesministerien vorgesehen sind, so gelten Zuständigkeitsvorschriften in besonderen Bundesgesetzen als entsprechend geändert.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40040404","since":"2003-04-26","amended_by":"BGBl. I Nr. 17/2003"} -->
@@ -425,7 +370,7 @@ Auf Grund der nach diesem Bundesgesetz eintretenden Änderungen im Wirkungsberei
 (Anm.: Abs. 3 Vollziehungsklausel der Novelle BGBl. Nr. 78/1987)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40103934","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40153332","since":"2013-03-01","amended_by":"BGBl. I Nr. 122/2013"} -->
 
 **Anlage zu § 2**
 TEIL 1
@@ -448,7 +393,7 @@ TEIL 1
 - 17. Legalisierung (Überbeglaubigung) von Urkunden, deren Ausstellung in den Ressortbereich fällt.
 
 ## Anl. 2A
-<!-- {"label":"Anl. 2A","id":"NOR40147765","since":"2012-04-25","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"Anl. 2A","id":"NOR40005085","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
 
 **Anlage zu § 2**
 **TEIL 2**
@@ -520,7 +465,7 @@ Führung des Österreichischen Staatsarchivs; Koordination und Zusammenarbeit mi
 - 17. (Anm.: aufgehoben durch BGBl. I Nr. 3/2009).
 
 ## Anl. 2B
-<!-- {"label":"Anl. 2B","id":"NOR40095778","since":"2007-03-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"Anl. 2B","id":"NOR40005086","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
 
 **Anlage zu § 2**
 **B. Bundesministerium für europäische und internationale Angelegenheiten**
@@ -540,7 +485,7 @@ Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für europ�
 Angelegenheiten der Entwicklungszusammenarbeit sowie Koordination der internationalen Entwicklungspolitik. Angelegenheiten der Zusammenarbeit mit dem UNHCR und dem IKRK.
 
 ## Anl. 2C
-<!-- {"label":"Anl. 2C","id":"NOR40137558","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Anl. 2C","id":"NOR40005117","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
 
 **C. Bundesministerium für Arbeit, Soziales und Konsumentenschutz**
 - 1. Angelegenheiten des Arbeitsrechts, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Justiz fallen.
@@ -581,7 +526,7 @@ Evaluierung der Konsumentenpolitik, Verbraucherforschung, Verbraucherbildung, Ve
 Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.
 
 ## Anl. 2D
-<!-- {"label":"Anl. 2D","id":"NOR40103943","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"Anl. 2D","id":"NOR40005111","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
 
 **Anlage zu § 2**
 **D. BUNDESMINISTERIUM FÜR FINANZEN**
@@ -618,7 +563,7 @@ Dazu gehört insbesondere auch das Finanzcontrolling für ausgegliederte Rechtst
 - 11. Verhandlungen über die Aufnahme von Anleihen bei der Internationalen Bank für Wiederaufbau und Entwicklung oder bei sonstigen Völkerrechtssubjekten. Verhandlungen über die Gewährung von Staatskrediten. Angelegenheiten internationaler Finanzinstitutionen und des Rates für die Zusammenarbeit auf dem Gebiet des Zollwesens sowie des Verkehrs mit diesen.
 
 ## Anl. 2E
-<!-- {"label":"Anl. 2E","id":"NOR40103944","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"Anl. 2E","id":"NOR40005112","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
 
 E. Bundesministerium für Gesundheit
 - 1. Angelegenheiten des Gesundheitswesens.
@@ -663,7 +608,7 @@ Dazu gehören insbesondere auch die Legistik und die Aufsicht in diesen Angelege
 - 13. (Anm.: aufgehoben durch BGBl. I Nr. 3/2009)
 
 ## Anl. 2F
-<!-- {"label":"Anl. 2F","id":"NOR40136988","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"Anl. 2F","id":"NOR40005113","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
 
 **Anlage zu § 2**
 **F. BUNDESMINISTERIUM FÜR INNERES**
@@ -705,7 +650,7 @@ Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und a
 - 13. Angelegenheiten der staatlichen Verwaltung, die nicht ausdrücklich einem anderen Bundesministerium zugewiesen sind.
 
 ## Anl. 2G
-<!-- {"label":"Anl. 2G","id":"NOR40103946","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"Anl. 2G","id":"NOR40040413","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
 
 **Anlage zu § 2**
 G. BUNDESMINISTERIUM FÜR JUSTIZ
@@ -737,7 +682,7 @@ Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslief
 - 12. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 
 ## Anl. 2H
-<!-- {"label":"Anl. 2H","id":"NOR40103947","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"Anl. 2H","id":"NOR40005115","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
 
 **Anlage zu § 2**
 **H. Bundesministerium für Landesverteidigung und Sport**
@@ -756,7 +701,7 @@ Angelegenheiten der Europäischen Verteidigungsagentur.
 - 2. Angelegenheiten des Sports.
 
 ## Anl. 2I
-<!-- {"label":"Anl. 2I","id":"NOR40147778","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"Anl. 2I","id":"NOR40005116","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
 
 **Anlage zu § 2**
 **I. Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft**
@@ -809,7 +754,7 @@ Dazu gehören insbesondere auch Angelegenheiten der Ersatzvornahme bei Abfällen
 - 23. (Anm.: aufgehoben durch BGBl. I Nr. 118/2004)
 
 ## Anl. 2J
-<!-- {"label":"Anl. 2J","id":"NOR40103949","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"Anl. 2J","id":"NOR40005110","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
 
 **Anlage zu § 2**
 **J. Bundesministerium für Unterricht, Kunst und Kultur**
@@ -823,7 +768,7 @@ Dazu gehören insbesondere auch Angelegenheiten der Ersatzvornahme bei Abfällen
 - 8. Angelegenheiten der schulischen, kulturellen und kirchlichen Stiftungen und Fonds.
 
 ## Anl. 2K
-<!-- {"label":"Anl. 2K","id":"NOR40137559","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Anl. 2K","id":"NOR40005118","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
 
 **Anlage zu § 2**
 **K. Bundesministerium für Verkehr, Innovation und Technologie**
@@ -854,7 +799,7 @@ Die Verwaltung der Anteilsrechte des Bundes an der Autobahnen- und Schnellstraß
 - 14. Angelegenheiten des gewerblichen Rechtsschutzes, insbesondere des Patent- und Gebrauchsmusterwesens, einschließlich der Angelegenheiten der Patentanwälte und ihrer beruflichen Vertretung und des Schutzes von Mustern, Marken und anderen Warenbezeichnungen.
 
 ## Anl. 2L
-<!-- {"label":"Anl. 2L","id":"NOR40147779","since":"2009-02-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"Anl. 2L","id":"NOR40014582","since":"2001-01-01","amended_by":"BGBl. I Nr. 141/2000"} -->
 
 **Anlage zu § 2**
 **L. Bundesministerium für Wirtschaft, Familie und Jugend**
@@ -941,7 +886,7 @@ Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der au�
 - 41. Freiwilligenpolitik im Einvernehmen mit dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz.
 
 ## Anl. 2M
-<!-- {"label":"Anl. 2M","id":"NOR40103959","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"Anl. 2M","id":"NOR40086339","since":"2007-03-01","amended_by":"BGBl. I Nr. 6/2007"} -->
 
 **M. Bundesministerium für Wissenschaft und Forschung**
 - 1. Angelegenheiten der Wissenschaften, insbesondere der wissenschaftlichen Forschung und Lehre.
