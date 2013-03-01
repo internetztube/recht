@@ -91,7 +91,7 @@ language_status: "official"
 <!-- {"label":"§ 13","id":"NOR40147764","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **III. ABSCHNITT**
-**Schluß- und Übergangsbestimmungen**
+**Schlussbestimmungen**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1968 in Kraft.
 (2) In der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
 - 1. der Titel, § 1 Abs. 1, § 3 Abs. 2, § 5, § 9 in der Fassung der Z 6, § 10 Abs. 2, § 11 Abs. 2 und 3, die Überschrift zum III. Abschnitt und § 14 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes;
