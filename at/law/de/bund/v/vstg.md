@@ -13,12 +13,12 @@ language_status: "official"
 # Verwaltungsstrafgesetz 1991
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12063083","since":"1991-02-01"} -->
+<!-- {"label":"§ 1","id":"NOR40147705","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **I. Teil: Allgemeine Bestimmungen des Verwaltungsstrafrechts**
 **Allgemeine Voraussetzungen der Strafbarkeit**
 § 1. (1) Als Verwaltungsübertretung kann eine Tat (Handlung oder Unterlassung) nur bestraft werden, wenn sie vor ihrer Begehung mit Strafe bedroht war.
-(2) Die Strafe richtet sich nach dem zur Zeit der Tat geltenden Recht, es sei denn, daß das zur Zeit der Fällung des Bescheides in erster Instanz geltende Recht für den Täter günstiger wäre.
+(2) Die Strafe richtet sich nach dem zur Zeit der Tat geltenden Recht, es sei denn, dass das zur Zeit der Entscheidung geltende Recht in seiner Gesamtauswirkung für den Täter günstiger wäre.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40095481","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
@@ -171,11 +171,11 @@ erlitten hat.
 (2) Unter den in Abs. 1 angeführten Voraussetzungen können die Organe der öffentlichen Aufsicht von der Verhängung einer Organstrafverfügung oder von der Erstattung einer Anzeige absehen; sie können den Täter in solchen Fällen in geeigneter Weise auf die Rechtswidrigkeit seines Verhaltens aufmerksam machen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12063105","since":"1991-02-01"} -->
+<!-- {"label":"§ 22","id":"NOR40147707","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Zusammentreffen von strafbaren Handlungen**
-§ 22. (1) Hat jemand durch verschiedene selbständige Taten mehrere Verwaltungsübertretungen begangen oder fällt eine Tat unter mehrere einander nicht ausschließende Strafdrohungen, so sind die Strafen nebeneinander zu verhängen.
-(2) Dasselbe gilt bei einem Zusammentreffen von Verwaltungsübertretungen mit anderen von einer Verwaltungsbehörde oder einem Gericht zu ahndenden strafbaren Handlungen.
+§ 22. (1) Soweit die Verwaltungsvorschriften nicht anderes bestimmen, ist eine Tat als Verwaltungsübertretung nur dann strafbar, wenn sie nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+(2) Hat jemand durch mehrere selbstständige Taten mehrere Verwaltungsübertretungen begangen oder fällt eine Tat unter mehrere einander nicht ausschließende Strafdrohungen, so sind die Strafen nebeneinander zu verhängen. Dasselbe gilt bei einem Zusammentreffen von Verwaltungsübertretungen mit anderen von einer Verwaltungsbehörde zu ahndenden strafbaren Handlungen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12063106","since":"1991-02-01"} -->
@@ -196,17 +196,21 @@ erlitten hat.
 (2) Die der Entlastung des Beschuldigten dienlichen Umstände sind in gleicher Weise zu berücksichtigen wie die belastenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40147710","since":"2012-09-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40147711","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Zuständigkeit**
 § 26. (1) Den Bezirksverwaltungsbehörden steht in erster Instanz die Untersuchung und Bestrafung aller Übertretungen zu, deren Ahndung nicht anderen Verwaltungsbehörden zugewiesen ist.
 (2) In Verwaltungsstrafsachen in den Angelegenheiten des sachlichen Wirkungsbereiches der Landespolizeidirektionen ist jedoch im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion in erster Instanz zuständig.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12063110","since":"1991-02-01"} -->
+<!-- {"label":"§ 27","id":"NOR40147713","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 § 27. (1) Örtlich zuständig ist die Behörde, in deren Sprengel die Verwaltungsübertretung begangen worden ist, auch wenn der zum Tatbestand gehörende Erfolg in einem anderen Sprengel eingetreten ist.
 (2) Ist danach die Zuständigkeit mehrerer Behörden begründet oder ist es ungewiß, in welchem Sprengel die Übertretung begangen worden ist, so ist die Behörde zuständig, die zuerst eine Verfolgungshandlung (§ 32 Abs. 2) vorgenommen hat.
+(2a) Ist die Verwaltungsübertretung nicht im Inland begangen worden, so richtet sich die Zuständigkeit
+- 1. in Verwaltungsstrafsachen, die sich auf den Betrieb eines Unternehmens oder einer sonstigen dauernden Tätigkeit beziehen: zunächst nach dem Ort, an dem das Unternehmen betrieben oder die Tätigkeit ausgeübt wird, dann nach dem Hauptwohnsitz des Beschuldigten, dann nach seinem Aufenthalt;
+- 2. in sonstigen Verwaltungsstrafsachen: zunächst nach dem Hauptwohnsitz des Beschuldigten, dann nach seinem Aufenthalt.
+Wenn keiner dieser Zuständigkeitsgründe in Betracht kommen kann, ist die Behörde zuständig, die zuerst von der Verwaltungsübertretung Kenntnis erlangt (§ 28).
 (3) Die Organe des öffentlichen Sicherheitsdienstes dürfen bei Gefahr im Verzug zur Vornahme unaufschiebbarer Amtshandlungen die Grenzen des Sprengels ihrer Behörde überschreiten, wenn die örtlich zuständige Behörde die notwendigen Maßnahmen nicht rechtzeitig treffen kann und die Amtshandlungen
 - 1. zur Abwehr einer unmittelbar drohenden Gefahr für die Sicherheit von Menschen oder des Eigentums oder
 - 2. zur Aufklärung oder Verhinderung von strafbaren Handlungen, die von Amts wegen zu verfolgen sind, oder
@@ -231,12 +235,12 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 § 29a. Wenn hiedurch das Verfahren wesentlich vereinfacht oder beschleunigt wird, kann die zuständige Behörde das Strafverfahren oder den Strafvollzug an die sachlich zuständige Behörde übertragen, in deren Sprengel der Beschuldigte seinen Hauptwohnsitz oder Aufenthalt hat. Das Strafverfahren darf nur an eine Behörde im selben Bundesland, der Strafvollzug nur an eine Bezirksverwaltungsbehörde oder Landespolizeidirektion, insoweit diese zugleich Sicherheitsbehörde erster Instanz ist, übertragen werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12063114","since":"1991-02-01"} -->
+<!-- {"label":"§ 30","id":"NOR40147714","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Zusammentreffen verschiedener strafbarer Handlungen**
 § 30. (1) Liegen einem Beschuldigten von verschiedenen Behörden zu ahndende Verwaltungsübertretungen oder eine Verwaltungsübertretung und eine andere von einer Verwaltungsbehörde oder einem Gericht zu ahndende strafbare Handlung zur Last, so sind die strafbaren Handlungen unabhängig voneinander zu verfolgen, und zwar in der Regel auch dann, wenn die strafbaren Handlungen durch ein und dieselbe Tat begangen worden sind.
 (2) Ist aber eine Tat von den Behörden nur zu ahnden, wenn sie nicht den Tatbestand einer in die Zuständigkeit anderer Verwaltungsbehörden oder der Gerichte fallenden strafbaren Handlung bildet, und ist es zweifelhaft, ob diese Voraussetzung erfüllt ist, so hat die Behörde das Strafverfahren auszusetzen, bis über diese Frage von der sonst in Betracht kommenden Verwaltungsbehörde oder vom Gericht rechtskräftig entschieden ist.
-(3) Hat die Behörde vor dieser Entscheidung ein Straferkenntnis gefällt, so darf es vorläufig nicht vollzogen werden. Ergibt sich später, daß das Verwaltungsstrafverfahren nicht hätte durchgeführt werden sollen, so hat die Behörde erster Instanz, wenn aber in der Sache ein unabhängiger Verwaltungssenat entschieden hat, dieser, das Straferkenntnis außer Kraft zu setzen und das Verfahren einzustellen.
+(3) Hat die Behörde vor dieser Entscheidung ein Straferkenntnis erlassen, so darf es vorläufig nicht vollzogen werden. Ergibt sich später, daß das Verwaltungsstrafverfahren nicht hätte durchgeführt werden sollen, so hat die Behörde erster Instanz, wenn aber in der Sache ein unabhängiger Verwaltungssenat entschieden hat, dieser, das Straferkenntnis außer Kraft zu setzen und das Verfahren einzustellen.
 (4) Die Gerichte und die sonst in Betracht kommenden Verwaltungsbehörden haben eine entgegen Abs. 3 vollstreckte Verwaltungsstrafe auf die von ihnen wegen derselben Tat verhängte Strafe anzurechnen.
 
 ## § 31
@@ -349,10 +353,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (2) Diese Aufforderung ist zu eigenen Handen zuzustellen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12063128","since":"1991-02-01"} -->
+<!-- {"label":"§ 43","id":"NOR40147724","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 § 43. (1) Wird der Beschuldigte zur Vernehmung vor die erkennende Behörde geladen oder ihr vorgeführt, so ist das Strafverfahren in mündlicher Verhandlung durchzuführen und nach der Aufnahme der erforderlichen Beweise womöglich sogleich der Bescheid (Straferkenntnis oder Einstellung) zu verkünden.
-(2) Kann der Bescheid nicht sofort auf Grund der mündlichen Verhandlung gefällt werden, so ist dem Beschuldigten, der an der Verhandlung teilgenommen hat, sofern er nicht darauf verzichtet hat, vor der Fällung des Straferkenntnisses Gelegenheit zu geben, sich zum Ergebnis der später vorgenommenen Erhebungen, wenn sie im Straferkenntnis berücksichtigt werden sollen, zu äußern.
+(2) Kann der Bescheid nicht sofort auf Grund der mündlichen Verhandlung erlassen werden, so ist dem Beschuldigten, der an der Verhandlung teilgenommen hat, sofern er nicht darauf verzichtet hat, vor der Erlassung des Straferkenntnisses Gelegenheit zu geben, sich zum Ergebnis der später vorgenommenen Erhebungen, wenn sie im Straferkenntnis berücksichtigt werden sollen, zu äußern.
 (3) Der Beschuldigte kann zur mündlichen Verhandlung eine an der Sache nicht beteiligte Person seines Vertrauens beiziehen.
 
 ## § 44
@@ -463,7 +467,7 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (8) Die Behörde kann die Organe (Abs. 1) ermächtigen, dem Beanstandeten zu gestatten, den einzuhebenden Strafbetrag auch in bestimmten fremden Währungen oder mit Scheck oder Kreditkarte zu entrichten. Wird der Strafbetrag mit Kreditkarte entrichtet, so ist der mit dem Kreditkartenunternehmen vereinbarte Abschlag von demjenigen zu tragen, dem die Geldstrafe gewidmet ist.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40103055","since":"2009-11-01","amended_by":"BGBl. I Nr. 142/2008"} -->
+<!-- {"label":"§ 51","id":"NOR40147733","since":"2013-03-01"} -->
 
 **5. Abschnitt: Rechtsschutz durch unabhängige Verwaltungssenate**
 **Berufung**
@@ -473,7 +477,9 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (4) Der Beschuldigte kann während einer Anhaltung einen Berufungsverzicht (§ 63 Abs. 4 AVG) nicht wirksam abgeben.
 (5) Hat der Beschuldigte innerhalb der Berufungsfrist die Beigebung eines Verteidigers beantragt, so beginnt für ihn die Berufungsfrist mit dem Zeitpunkt zu laufen, in dem der Bescheid über die Bestellung des Rechtsanwalts zum Verteidiger und der anzufechtende Bescheid diesem zugestellt sind. Wird der rechtzeitig gestellte Antrag auf Beigebung eines Verteidigers abgewiesen, so beginnt die Berufungsfrist mit der Zustellung des abweisenden Bescheides an den Beschuldigten zu laufen.
 (6) Auf Grund einer vom Beschuldigten oder auf Grund einer zu seinen Gunsten erhobenen Berufung darf in einer Berufungsentscheidung oder Berufungsvorentscheidung keine höhere Strafe verhängt werden als im angefochtenen Bescheid.
-(7) Sind in einem Verfahren seit dem Einlangen der Berufung gegen ein Straferkenntnis 15 Monate vergangen, so tritt das Straferkenntnis von Gesetzes wegen außer Kraft; das Verfahren ist einzustellen. Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Gemeinschaften ist in diese Frist nicht einzurechnen.
+(7) Sind seit dem Einlangen einer rechtzeitig eingebrachten und zulässigen Berufung des Beschuldigten gegen ein Straferkenntnis 15 Monate vergangen, tritt es von Gesetzes wegen außer Kraft; das Verfahren ist einzustellen. In die Frist werden nicht eingerechnet:
+- 1. die Zeit, während deren wegen der Tat gegen den Täter ein Strafverfahren bei der Staatsanwaltschaft oder beim Gericht anhängig ist;
+- 2. die Zeit eines Verfahrens vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Union.
 
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR40132469","since":"2012-01-01"} -->
@@ -654,11 +660,11 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (4) Die Kostenbeiträge fließen der Gebietskörperschaft zu, die gemäß Abs. 1 den Aufwand für den Strafvollzug zu tragen hatte. Dieser sind uneinbringliche Kostenbeiträge von jener Gebietskörperschaft zu refundieren, in deren Vollzugsbereich die Freiheitsstrafe verhängt wurde.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12063161","since":"1991-02-01"} -->
+<!-- {"label":"§ 55","id":"NOR40147740","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **IV. Teil: Straftilgung, besondere Verfahrensvorschriften, Verfahrenskosten**
 **Tilgung der Strafe**
-§ 55. (1) Ein wegen einer Verwaltungsübertretung verhängtes Straferkenntnis zieht, sofern gesetzlich nicht anderes bestimmt ist, keinerlei Straffolgen nach sich und gilt nach Ablauf von fünf Jahren nach Fällung des Straferkenntnisses als getilgt.
+§ 55. (1) Ein wegen einer Verwaltungsübertretung verhängtes Straferkenntnis zieht, sofern gesetzlich nicht anderes bestimmt ist, keinerlei Straffolgen nach sich und gilt mit Ablauf von fünf Jahren nach Eintritt der Rechtskraft als getilgt.
 (2) Getilgte Verwaltungsstrafen dürfen in amtlichen Leumundszeugnissen oder Auskünften für Zwecke eines Strafverfahrens nicht erwähnt und bei der Strafbemessung im Verwaltungsstrafverfahren nicht berücksichtigt werden.
 
 ## § 56
@@ -714,12 +720,13 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 63. (Entfällt; Art. III Abs. 2 der Kundmachung)
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40024056","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 64","id":"NOR40147743","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Kosten des Strafverfahrens**
 § 64. (1) In jedem Straferkenntnis und in jeder Entscheidung eines unabhängigen Verwaltungssenates, mit der ein Straferkenntnis bestätigt wird, ist auszusprechen, daß der Bestrafte einen Beitrag zu den Kosten des Strafverfahrens zu leisten hat.
-(2) Dieser Beitrag ist für das Verfahren erster Instanz mit 10% der verhängten Strafe, für das Berufungsverfahren mit weiteren 20% der verhängten Strafe, mindestens jedoch mit je 1,50 Euro zu bemessen; bei Freiheitsstrafen ist zur Berechnung der Kosten ein Tag Freiheitsstrafe gleich 15 Euro anzurechnen. Der Kostenbeitrag fließt der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat.
+(2) Dieser Beitrag ist für das Verfahren erster Instanz mit 10% der verhängten Strafe, für das Berufungsverfahren mit weiteren 20% der verhängten Strafe, mindestens jedoch mit 10 Euro zu bemessen; bei Freiheitsstrafen ist zur Berechnung der Kosten ein Tag Freiheitsstrafe gleich 100 Euro anzurechnen. Der Kostenbeitrag fließt der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat.
 (3) Sind im Zuge des Verwaltungsstrafverfahrens Barauslagen erwachsen (§ 76 AVG), so ist dem Bestraften der Ersatz dieser Auslagen aufzuerlegen, sofern sie nicht durch Verschulden einer anderen Person verursacht sind; der hienach zu ersetzende Betrag ist, wenn tunlich, im Erkenntnis (der Strafverfügung), sonst durch besonderen Bescheid ziffernmäßig festzusetzen. Dies gilt nicht für Gebühren, die dem Dolmetscher zustehen, der dem Beschuldigten beigestellt wurde.
+(3a) Einem nach § 51a beigegebenen Verfahrenshilfeverteidiger sind die Kosten eines Dolmetschers, soweit dessen Beiziehung zu den Besprechungen zwischen dem Verteidiger und dem Beschuldigten notwendig war, von jenem Rechtsträger, in dessen Vollziehungsbereich der unabhängige Verwaltungssenat in der Angelegenheit gehandelt hat, in der Höhe der für Dolmetscher geltenden Bestimmungen des Gebührenanspruchsgesetzes – GebAG, BGBl. Nr. 136/1975, zu vergüten. Die Gebühr ist beim unabhängigen Verwaltungssenat, der über den Antrag auf Beigebung eines Verteidigers entschieden hat, geltend zu machen. Der unabhängige Verwaltungssenat hat über den Antrag durch Einzelmitglied zu entscheiden.
 (4) Von der Eintreibung der Kostenbeiträge (Abs. 1 und § 54d) und der Barauslagen ist abzusehen, wenn mit Grund angenommen werden darf, daß sie erfolglos wäre.
 (5) Die §§ 14 und 54b Abs. 1 sind sinngemäß anzuwenden.
 (6) Wird einem Antrag des Bestraften auf Wiederaufnahme des Strafverfahrens nicht stattgegeben, so gelten hinsichtlich der Verpflichtung zur Tragung der Verfahrenskosten sinngemäß die vorhergehenden Bestimmungen.

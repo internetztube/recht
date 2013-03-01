@@ -249,10 +249,10 @@ language_status: "official"
 (2) Nach Wochen, Monaten oder Jahren bestimmte Fristen enden mit dem Ablauf desjenigen Tages der letzten Woche oder des letzten Monats, der durch seine Benennung oder Zahl dem Tag entspricht, an dem die Frist begonnen hat. Fehlt dieser Tag im letzten Monat, so endet die Frist mit Ablauf des letzten Tages dieses Monats.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40095824","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 33","id":"NOR40148217","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 33. (1) Der Beginn und Lauf einer Frist wird durch Sonn- oder Feiertage nicht behindert.
-(2) Fällt das Ende einer Frist auf einen Samstag, Sonntag, gesetzlichen Feiertag oder den Karfreitag, so ist der nächste Werktag letzter Tag der Frist.
+§ 33. (1) Beginn und Lauf einer Frist werden durch Samstage, Sonntage oder gesetzliche Feiertage nicht behindert.
+(2) Fällt das Ende einer Frist auf einen Samstag, Sonntag, gesetzlichen Feiertag, Karfreitag oder 24. Dezember, so ist der nächste Tag, der nicht einer der vorgenannten Tage ist, als letzter Tag der Frist anzusehen.
 (3) Die Tage von der Übergabe an einen Zustelldienst im Sinne des § 2 Z 7 des Zustellgesetzes zur Übermittlung an die Behörde bis zum Einlangen bei dieser (Postlauf) werden in die Frist nicht eingerechnet.
 (4) Durch Gesetz oder Verordnung festgesetzte Fristen können, wenn nicht ausdrücklich anderes bestimmt ist, nicht geändert werden.
 
@@ -303,9 +303,9 @@ language_status: "official"
 § 37. Zweck des Ermittlungsverfahrens ist, den für die Erledigung einer Verwaltungssache maßgebenden Sachverhalt festzustellen und den Parteien Gelegenheit zur Geltendmachung ihrer Rechte und rechtlichen Interessen zu geben. Nach einer Antragsänderung (§ 13 Abs. 8) hat die Behörde das Ermittlungsverfahren insoweit zu ergänzen, als dies im Hinblick auf seinen Zweck notwendig ist.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12063025","since":"1991-02-01"} -->
+<!-- {"label":"§ 38","id":"NOR40148218","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 38. Sofern die Gesetze nicht anderes bestimmen, ist die Behörde berechtigt, im Ermittlungsverfahren auftauchende Vorfragen, die als Hauptfragen von anderen Verwaltungsbehörden oder von den Gerichten zu entscheiden wären, nach der über die maßgebenden Verhältnisse gewonnenen eigenen Anschauung zu beurteilen und diese Beurteilung ihrem Bescheid zugrunde zu legen. Sie kann aber auch das Verfahren bis zur rechtskräftigen Entscheidung der Vorfrage aussetzen, wenn die Vorfrage schon den Gegenstand eines anhängigen Verfahrens bei der zuständigen Behörde bildet oder ein solches Verfahren gleichzeitig anhängig gemacht wird.
+§ 38. Sofern die Gesetze nicht anderes bestimmen, ist die Behörde berechtigt, im Ermittlungsverfahren auftauchende Vorfragen, die als Hauptfragen von anderen Verwaltungsbehörden oder von den Gerichten zu entscheiden wären, nach der über die maßgebenden Verhältnisse gewonnenen eigenen Anschauung zu beurteilen und diese Beurteilung ihrem Bescheid zugrunde zu legen. Sie kann aber auch das Verfahren bis zur rechtskräftigen Entscheidung der Vorfrage aussetzen, wenn die Vorfrage schon den Gegenstand eines anhängigen Verfahrens bei der zuständigen Verwaltungsbehörde bzw. beim zuständigen Gericht bildet oder ein solches Verfahren gleichzeitig anhängig gemacht wird.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40132476","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
@@ -336,15 +336,16 @@ language_status: "official"
 (2) Die Behörde hat darüber zu wachen, daß die Vornahme eines Augenscheins nicht zur Verletzung eines Kunst-, Betriebs- oder Geschäftsgeheimnisses mißbraucht werde.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40132477","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 41","id":"NOR40148219","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 41. (1) Die Anberaumung einer mündlichen Verhandlung hat durch persönliche Verständigung der bekannten Beteiligten zu erfolgen. Wenn noch andere Personen als Beteiligte in Betracht kommen, ist die Verhandlung überdies an der Amtstafel der Gemeinde oder durch Verlautbarung in der für amtliche Kundmachungen der Behörde bestimmten Zeitung kundzumachen.
+§ 41. (1) Die Anberaumung einer mündlichen Verhandlung hat durch persönliche Verständigung der bekannten Beteiligten zu erfolgen. Wenn noch andere Personen als Beteiligte in Betracht kommen, ist die Verhandlung überdies an der Amtstafel der Gemeinde, durch Verlautbarung in der für amtliche Kundmachungen der Behörde bestimmten Zeitung oder durch Verlautbarung im elektronischen Amtsblatt der Behörde kundzumachen.
 (2) Die Verhandlung ist so anzuberaumen, daß die Teilnehmer rechtzeitig und vorbereitet erscheinen können. Die Verständigung (Kundmachung) über die Anberaumung der Verhandlung hat die für Ladungen vorgeschriebenen Angaben einschließlich des Hinweises auf die gemäß § 42 eintretenden Folgen zu enthalten. Falls für Zwecke der Verhandlung Pläne oder sonstige Behelfe zur Einsicht der Beteiligten aufzulegen sind, ist dies bei der Anberaumung der Verhandlung unter Angabe von Zeit und Ort der Einsichtnahme bekanntzugeben.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40095828","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 42","id":"NOR40148220","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 42. (1) Wurde eine mündliche Verhandlung gemäß § 41 Abs. 1 zweiter Satz und in einer in den Verwaltungsvorschriften vorgesehenen besonderen Form kundgemacht, so hat dies zur Folge, dass eine Person ihre Stellung als Partei verliert, soweit sie nicht spätestens am Tag vor Beginn der Verhandlung während der Amtsstunden bei der Behörde oder während der Verhandlung Einwendungen erhebt. Wenn die Verwaltungsvorschriften über die Form der Kundmachung nichts bestimmen, so tritt die im ersten Satz bezeichnete Rechtsfolge ein, wenn die mündliche Verhandlung gemäß § 41 Abs. 1 zweiter Satz und in geeigneter Form kundgemacht wurde. Eine Kundmachungsform ist geeignet, wenn sie sicherstellt, daß ein Beteiligter von der Anberaumung der Verhandlung voraussichtlich Kenntnis erlangt.
+§ 42. (1) Wurde eine mündliche Verhandlung gemäß § 41 Abs. 1 zweiter Satz und in einer in den Verwaltungsvorschriften vorgesehenen besonderen Form kundgemacht, so hat dies zur Folge, dass eine Person ihre Stellung als Partei verliert, soweit sie nicht spätestens am Tag vor Beginn der Verhandlung während der Amtsstunden bei der Behörde oder während der Verhandlung Einwendungen erhebt. Wenn die Verwaltungsvorschriften über die Form der Kundmachung nichts bestimmen, so tritt die im ersten Satz bezeichnete Rechtsfolge ein, wenn die mündliche Verhandlung gemäß § 41 Abs. 1 zweiter Satz und in geeigneter Form kundgemacht wurde.
+(1a) Die Kundmachung im Internet unter der Adresse der Behörde gilt als geeignet, wenn sich aus einer dauerhaften Kundmachung an der Amtstafel der Behörde ergibt, dass solche Kundmachungen im Internet erfolgen können und unter welcher Adresse sie erfolgen. Sonstige Formen der Kundmachung sind geeignet, wenn sie sicherstellen, dass ein Beteiligter von der Verhandlung voraussichtlich Kenntnis erlangt.
 (2) Wurde eine mündliche Verhandlung nicht gemäß Abs. 1 kundgemacht, so erstreckt sich die darin bezeichnete Rechtsfolge nur auf jene Beteiligten, die rechtzeitig die Verständigung von der Anberaumung der Verhandlung erhalten haben.
 (3) Eine Person, die glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, rechtzeitig Einwendungen zu erheben, und die kein Verschulden oder nur ein minderer Grad des Versehens trifft, kann binnen zwei Wochen nach dem Wegfall des Hindernisses, jedoch spätestens bis zum Zeitpunkt der rechtskräftigen Entscheidung der Sache bei der Behörde Einwendungen erheben. Solche Einwendungen gelten als rechtzeitig erhoben und sind von jener Behörde zu berücksichtigen, bei der das Verfahren anhängig ist.
 (4) Versäumt derjenige, über dessen Antrag das Verfahren eingeleitet wurde, die Verhandlung, so kann sie entweder in seiner Abwesenheit durchgeführt oder auf seine Kosten auf einen anderen Termin verlegt werden.
@@ -366,7 +367,7 @@ language_status: "official"
 (3) Sobald die zulässigen Vorbringen aller Beteiligten aufgenommen sind und die Beweisaufnahme beendet ist, hat der Verhandlungsleiter die Verhandlung, gegebenenfalls nach Wiedergabe der Verhandlungsschrift (§ 14 Abs. 3) und nach mündlicher Verkündung des Bescheides (§ 62 Abs. 2), für geschlossen zu erklären.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40124484","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 44a","id":"NOR40148221","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Großverfahren**
 § 44a. (1) Sind an einer Verwaltungssache oder an verbundenen Verwaltungssachen voraussichtlich insgesamt mehr als 100 Personen beteiligt, so kann die Behörde den Antrag oder die Anträge durch Edikt kundmachen.
@@ -375,7 +376,7 @@ language_status: "official"
 - 2. eine Frist von mindestens sechs Wochen, innerhalb derer bei der Behörde schriftlich Einwendungen erhoben werden können;
 - 3. den Hinweis auf die Rechtsfolgen des § 44b;
 - 4. den Hinweis, daß die Kundmachungen und Zustellungen im Verfahren durch Edikt vorgenommen werden können.
-(3) Das Edikt ist im redaktionellen Teil zweier im Bundesland weitverbreiteter Tageszeitungen und im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Ist in den Verwaltungsvorschriften für die Kundmachung der mündlichen Verhandlung eine besondere Form vorgesehen, so ist der Inhalt des Edikts darüber hinaus in dieser Form kundzumachen; im übrigen kann die Behörde jede geeignete Form der Kundmachung wählen. Die Kundmachung im Internet unter der Adresse der Behörde gilt als geeignet. In der Zeit vom 15. Juli bis 25. August und vom 24. Dezember bis 6. Jänner ist die Kundmachung durch Edikt nicht zulässig.
+(3) Das Edikt ist im redaktionellen Teil zweier im Bundesland weitverbreiteter Tageszeitungen und im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Ist in den Verwaltungsvorschriften für die Kundmachung der mündlichen Verhandlung eine besondere Form vorgesehen, so ist der Inhalt des Edikts darüber hinaus in dieser Form kundzumachen; im übrigen kann die Behörde jede geeignete Form der Kundmachung wählen. In der Zeit vom 15. Juli bis 25. August und vom 24. Dezember bis 6. Jänner ist die Kundmachung durch Edikt nicht zulässig.
 
 ## § 44b
 <!-- {"label":"§ 44b","id":"NOR40104716","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -739,13 +740,13 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (7) Auf die Ausübung des der Behörde gemäß den Abs. 2 bis 4 zustehenden Abänderungs- und Behebungsrechts steht niemandem ein Anspruch zu. Mutwillige Aufsichtsbeschwerden und Abänderungsanträge sind nach § 35 zu ahnden.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12066827","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 69","id":"NOR40148230","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Wiederaufnahme des Verfahrens**
 § 69. (1) Dem Antrag einer Partei auf Wiederaufnahme eines durch Bescheid abgeschlossenen Verfahrens ist stattzugeben, wenn ein Rechtsmittel gegen den Bescheid nicht oder nicht mehr zulässig ist und:
 - 1. der Bescheid durch Fälschung einer Urkunde, falsches Zeugnis oder eine andere gerichtlich strafbare Handlung herbeigeführt oder sonstwie erschlichen worden ist oder
 - 2. neue Tatsachen oder Beweismittel hervorkommen, die im Verfahren ohne Verschulden der Partei nicht geltend gemacht werden konnten und allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens voraussichtlich einen im Hauptinhalt des Spruches anders lautenden Bescheid herbeigeführt hätten, oder
-- 3. der Bescheid gemäß § 38 von Vorfragen abhängig war und nachträglich über eine solche Vorfrage von der hiefür zuständigen Behörde (Gericht) in wesentlichen Punkten anders entschieden wurde.
+- 3. der Bescheid gemäß § 38 von Vorfragen abhängig war und nachträglich über eine solche Vorfrage von der zuständigen Verwaltungsbehörde bzw. vom zuständigen Gericht in wesentlichen Punkten anders entschieden wurde.
 (2) Der Antrag auf Wiederaufnahme ist binnen zwei Wochen bei der Behörde einzubringen, die den Bescheid in erster Instanz erlassen hat. Die Frist beginnt mit dem Zeitpunkt, in dem der Antragsteller von dem Wiederaufnahmegrund Kenntnis erlangt hat, wenn dies jedoch nach der Verkündung des mündlichen Bescheides und vor Zustellung der schriftlichen Ausfertigung geschehen ist, erst mit diesem Zeitpunkt. Nach Ablauf von drei Jahren nach Erlassung des Bescheides kann der Antrag auf Wiederaufnahme nicht mehr gestellt werden. Die Umstände, aus welchen sich die Einhaltung der gesetzlichen Frist ergibt, sind vom Antragsteller glaubhaft zu machen.
 (3) Unter den Voraussetzungen des Abs. 1 kann die Wiederaufnahme des Verfahrens auch von Amts wegen verfügt werden. Nach Ablauf von drei Jahren nach Erlassung des Bescheides kann die Wiederaufnahme auch von Amts wegen nur mehr aus den Gründen des Abs. 1 Z 1 stattfinden.
 (4) Die Entscheidung über die Wiederaufnahme steht der Behörde zu, die den Bescheid in letzter Instanz erlassen hat, wenn jedoch in der betreffenden Sache ein unabhängiger Verwaltungssenat entschieden hat, diesem.
@@ -918,13 +919,6 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (20) In der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
 - 1. § 33 Abs. 1 und 2, § 38 zweiter Satz, § 41 Abs. 1 zweiter Satz, § 42 Abs. 1a und § 69 Abs. 1 Z 3 in der Fassung der Z 28 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes; gleichzeitig treten § 42 Abs. 1 letzter Satz, § 44a Abs. 3 dritter Satz und § 82a außer Kraft;
 - 2. § 2, § 17 Abs. 4, § 19 Abs. 4, § 44e Abs. 2, § 53 Abs. 2, § 53a Abs. 2 erster Satz und Abs. 3, § 53b letzter Satz, § 61 Abs. 1 und 4, § 63 Abs. 1 und 2, § 64, die Abschnittsbezeichnung „2. Abschnitt:“, § 68 Abs. 2 und 3, § 69 Abs. 1 Z 3 und 4 in der Fassung der Z 29, § 69 Abs. 4, die Abschnittsbezeichnung „3. Abschnitt:“, § 73 Abs. 2 und 3 und § 78 Abs. 4 mit 1. Jänner 2014; gleichzeitig treten § 19 Abs. 1 zweiter Satz, die §§ 51a bis 51d samt Überschrift, § 53a Abs. 4, § 61a, der 2. Abschnitt des IV. Teiles samt Überschrift, § 70 Abs. 3, § 71 Abs. 6 zweiter Satz, § 72 Abs. 4, § 76a und § 79a samt Überschrift außer Kraft.
-
-## § 82a
-<!-- {"label":"§ 82a","id":"NOR40095851","since":"2008-01-01"} -->
-
-§ 82a. Bis zum Ablauf des 31. Dezember 2010 bedürfen keiner Unterschrift, Beglaubigung oder Amtssignatur:
-- 1. schriftliche Ausfertigungen von elektronisch erstellten Erledigungen;
-- 2. schriftliche Ausfertigungen in Form von elektronischen Dokumenten.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40095853","since":"2008-01-05"} -->

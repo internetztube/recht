@@ -25,6 +25,16 @@ language_status: "official"
 (2) Im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, gilt Abs. 1 Z 1 und 2 auch für die Landespolizeidirektionen in den Angelegenheiten ihres sachlichen Wirkungsbereiches.
 (3) Die öffentlichen Abgaben und Beiträge und die ihnen gesetzlich gleichgehaltenen Geldleistungen werden, soweit durch besondere Vorschriften nicht anderes bestimmt ist, nach den für die Einhebung, Einbringung und Sicherung der öffentlichen Abgaben geltenden Vorschriften von den hiezu berufenen Organen eingebracht.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40148245","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+
+§ 1a. (1) Die Vollstreckung von Verpflichtungen, deren Erfüllung im öffentlichen Interesse gelegen ist, ist von der Vollstreckungsbehörde
+- 1. wenn ein von ihr selbst erlassener Bescheid zu vollstrecken ist, von Amts wegen,
+- 2. wenn ein sonstiger Vollstreckungstitel zu vollstrecken ist, auf Ersuchen der Stelle, von der er ausgegangen ist,
+einzuleiten.
+(2) Die Vollstreckung von Verpflichtungen, auf deren Erfüllung ein Anspruch besteht, ist auf Antrag des Berechtigten (betreibender Gläubiger) einzuleiten.
+(3) Die Vollstreckung ist von Amts wegen durchzuführen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40132455","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
@@ -100,11 +110,11 @@ language_status: "official"
 Die demnach zuständige Behörde entscheidet endgültig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40095513","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40148242","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Kosten**
 § 11. (1) Die Kosten der Vollstreckung fallen dem Verpflichteten zur Last und sind gemäß § 3 einzutreiben.
-(2) Im Fall der Uneinbringlichkeit sind sie von der Partei zu tragen, auf deren Antrag und in deren Interesse die Vollstreckungshandlungen vorgenommen wurden. Hierüber ist von der Vollstreckungsbehörde nach dem AVG zu entscheiden. Die Berufung geht an die nach § 10 Abs. 3 zuständige Behörde, die endgültig entscheidet.
+(2) Wurde die Vollstreckung gemäß § 1a Abs. 2 auf Antrag des Berechtigten (betreibender Gläubiger) eingeleitet, so sind die Kosten im Fall der Uneinbringlichkeit von diesem zu tragen. Hierüber ist von der Vollstreckungsbehörde nach dem AVG zu entscheiden. Die Berufung geht an die nach § 10 Abs. 3 zuständige Behörde, die endgültig entscheidet.
 (3) Wenn die Vollstreckungsbehörde im Fall einer Ersatzvornahme Leistungen erbringt, für die der Verpflichtete, würden sie durch einen von der Behörde beauftragten Dritten erbracht, Barauslagen zu ersetzen hätte, so zählt zu den Kosten auch ein angemessener Beitrag zum Personal- und Sachaufwand der Vollstreckungsbehörde. Dieser darf 10% der bei der Vollstreckung im übrigen anfallenden Barauslagen nicht übersteigen.
 (4) Soweit der Verpflichtete die Kosten der Vollstreckung für Maßnahmen nach § 4 nicht vor der Durchführung der Ersatzvornahme entrichtet hat (§ 4 Abs. 2) und die Durchführung der Ersatzvornahme unaufschiebbar ist, zählen zu den Kosten der Vollstreckung auch angemessene Finanzierungskosten, die ab dem Zeitpunkt entstanden sind, in dem die Behörde in Vorlage getreten ist. Diese Kosten sind jedenfalls angemessen, wenn sie jährlich den jeweils geltenden Basiszinssatz um nicht mehr als 2% übersteigen. Maßgebend ist der Zeitpunkt der Erlassung der Vollstreckungsverfügung durch die Behörde erster Instanz.
 

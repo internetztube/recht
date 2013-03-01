@@ -21,17 +21,17 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Zustellung der von Gerichten und Verwaltungsbehörden in Vollziehung der Gesetze zu übermittelnden Dokumente sowie die durch sie vorzunehmende Zustellung von Dokumenten ausländischer Behörden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40096020","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40148255","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeuten die Begriffe:
-- 1. “Empfänger”: die von der Behörde in der Zustellverfügung (§ 5) namentlich bezeichnete Person, in deren Verfügungsgewalt das zuzustellende Dokument gelangen soll;
-- 2. “Dokument”: eine Aufzeichnung, unabhängig von ihrer technischen Form, insbesondere eine behördliche schriftliche Erledigung;
-- 3. “Zustelladresse”: eine Abgabestelle (Z 4) oder elektronische Zustelladresse (Z 5);
-- 4. “Abgabestelle”: die Wohnung oder sonstige Unterkunft, die Betriebsstätte, der Sitz, der Geschäftsraum, die Kanzlei oder auch der Arbeitsplatz des Empfängers, im Falle einer Zustellung anlässlich einer Amtshandlung auch deren Ort, oder ein vom Empfänger der Behörde für die Zustellung in einem laufenden Verfahren angegebener Ort;
+- 1. „Empfänger“: die von der Behörde in der Zustellverfügung (§ 5) namentlich als solcher bezeichnete Person;
+- 2. „Dokument“: eine Aufzeichnung, unabhängig von ihrer technischen Form, insbesondere eine behördliche schriftliche Erledigung;
+- 3. „Zustelladresse“: eine Abgabestelle (Z 4) oder elektronische Zustelladresse (Z 5);
+- 4. „Abgabestelle“: die Wohnung oder sonstige Unterkunft, die Betriebsstätte, der Sitz, der Geschäftsraum, die Kanzlei oder auch der Arbeitsplatz des Empfängers, im Falle einer Zustellung anlässlich einer Amtshandlung auch deren Ort, oder ein vom Empfänger der Behörde für die Zustellung in einem laufenden Verfahren angegebener Ort;
 - 5. „elektronische Zustelladresse“: eine vom Empfänger der Behörde für die Zustellung in einem anhängigen oder gleichzeitig anhängig gemachten Verfahren angegebene elektronische Adresse;
-- 6. “Post”: die Österreichische Post AG (§ 2 Z 2 des Postgesetzes 1997, BGBl. I Nr. 18/1998);
-- 7. „Zustelldienst“: die Post oder ein anderer Universaldienstbetreiber gemäß § 5 Abs. 1 bis 3 des Postgesetzes 1997 im Anwendungsbereich des 2. Abschnitts sowie ein elektronischer Zustelldienst im Anwendungsbereich des 3. Abschnitts;
+- 6. „Post“: die Österreichische Post AG (§ 3 Z 1 des Postmarktgesetzes – PMG, BGBl. I Nr. 123/2009);
+- 7. „Zustelldienst“: ein Universaldienstbetreiber (§ 3 Z 4 PMG);
 - 8. „Ermittlungs- und Zustelldienst“: der elektronische Zustelldienst, der die Leistungen gemäß § 29 Abs. 2 zu erbringen hat;
 - 9. „Kunde“: Person, gegenüber der sich ein elektronischer Zustelldienst zur Zustellung behördlicher Dokumente verpflichtet hat.
 
@@ -84,20 +84,20 @@ language_status: "official"
 (6) § 8 ist auf den Zustellungsbevollmächtigten sinngemäß anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40096026","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40148256","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-**Namhaftmachung eines Zustellungsbevollmächtigten**
-§ 10. (1) Parteien und Beteiligten, die über keine inländische Abgabestelle verfügen, kann von der Behörde aufgetragen werden, innerhalb einer Frist von mindestens zwei Wochen für bestimmte oder für alle bei dieser Behörde anhängigen oder anhängig zu machenden Verfahren einen Zustellungsbevollmächtigten namhaft zu machen. Kommt die Partei bzw. der Beteiligte diesem Auftrag nicht fristgerecht nach, so ist die Zustellung ohne Zustellversuch durch Hinterlegung bei der Behörde vorzunehmen; auf diese Rechtsfolge ist im Auftrag hinzuweisen.
-(2) Eine Zustellung durch Hinterlegung bei der Behörde ist nicht mehr zulässig, sobald die Partei bzw. der Beteiligte
+**Zustellungsbevollmächtigter; Zustellung durch Übersendung**
+§ 10. (1) Parteien und Beteiligten, die über keine inländische Abgabestelle verfügen, kann von der Behörde aufgetragen werden, innerhalb einer Frist von mindestens zwei Wochen für bestimmte oder für alle bei dieser Behörde anhängigen oder anhängig zu machenden Verfahren einen Zustellungsbevollmächtigten namhaft zu machen. Kommt die Partei bzw. der Beteiligte diesem Auftrag nicht fristgerecht nach, kann die Zustellung ohne Zustellnachweis durch Übersendung der Dokumente an eine der Behörde bekannte Zustelladresse erfolgen. Ein übersandtes Dokument gilt zwei Wochen nach Übergabe an den Zustelldienst als zugestellt. Auf diese Rechtsfolge ist im Auftrag hinzuweisen.
+(2) Eine Zustellung gemäß Abs. 1 ist nicht mehr zulässig, sobald die Partei bzw. der Beteiligte
 - 1. einen Zustellungsbevollmächtigten namhaft gemacht hat oder
-- 2. über eine inländische Abgabestelle verfügt und diese der Behörde bekanntgegeben hat.
+- 2. über eine inländische Abgabestelle verfügt und diese der Behörde bekannt gegeben hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40023993","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40148257","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Besondere Fälle der Zustellung**
 § 11. (1) Zustellungen im Ausland sind nach den bestehenden internationalen Vereinbarungen oder allenfalls auf dem Weg, den die Gesetze oder sonstigen Rechtsvorschriften des Staates, in dem zugestellt werden soll, oder die internationale Übung zulassen, erforderlichenfalls unter Mitwirkung der österreichischen Vertretungsbehörden, vorzunehmen.
-(2) Zur Vornahme von Zustellungen an Ausländer oder internationale Organisationen, denen völkerrechtliche Privilegien und Immunitäten zustehen, ist unabhängig von ihrem Aufenthaltsort oder Sitz die Vermittlung des Bundesministeriums für Auswärtige Angelegenheiten in Anspruch zu nehmen.
+(2) Zur Vornahme von Zustellungen an Ausländer oder internationale Organisationen, denen völkerrechtliche Privilegien und Immunitäten zustehen, ist unabhängig von ihrem Aufenthaltsort oder Sitz die Vermittlung des Bundesministeriums für europäische und internationale Angelegenheiten in Anspruch zu nehmen.
 (3) Zustellungen an Personen, die nach den Vorschriften des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, in das Ausland entsendet wurden, sind im Wege des zuständigen Bundesministers, sofern aber diese Personen anlässlich ihrer Entsendung zu einer Einheit oder zu mehreren Einheiten zusammengefasst wurden, im Wege des Vorgesetzten der Einheit vorzunehmen.
 
 ## § 12
@@ -154,20 +154,20 @@ language_status: "official"
 (4) Die im Wege der Hinterlegung vorgenommene Zustellung ist auch dann gültig, wenn die im Abs. 2 genannte Verständigung beschädigt oder entfernt wurde.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40096032","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 18","id":"NOR40148258","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Nachsendung**
 § 18. (1) Hält sich der Empfänger nicht regelmäßig (§ 17 Abs. 1) an der Abgabestelle auf, so ist das Dokument an eine andere inländische Abgabestelle nachzusenden, wenn es
-- 1. durch Organe eines Zustelldienstes zugestellt werden soll und nach den für die Beförderung von Postsendungen geltenden Vorschriften die Nachsendung vorgesehen ist;
+- 1. durch Organe eines Zustelldienstes zugestellt werden soll und nach den für die Beförderung von Postsendungen geltenden Vorschriften die Nachsendung vorgesehen ist; in diesem Fall ist die neue Anschrift des Empfängers auf dem Zustellnachweis (Zustellschein, Rückschein) zu vermerken;
 - 2. durch Organe der Behörde oder einer Gemeinde zugestellt werden soll, die neue Abgabestelle ohne Schwierigkeit festgestellt werden kann und im örtlichen Wirkungsbereich der Behörde oder der Gemeinde liegt.
 (2) Dokumente, deren Nachsendung durch einen auf ihnen angebrachten Vermerk ausgeschlossen ist, sind nicht nachzusenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40096033","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 19","id":"NOR40148259","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-**Zurückstellung an die Behörde**
-§ 19. (1) Dokumente, die weder zugestellt werden können noch nachzusenden sind oder die zwar durch Hinterlegung zugestellt, aber nicht abgeholt worden sind, sind der Behörde zurückzustellen.
-(2) Auf dem Dokument ist der Grund der Zurückstellung zu vermerken.
+**Rücksendung, Weitersendung und Vernichtung**
+§ 19. (1) Dokumente, die weder zugestellt werden können, noch nachzusenden sind oder die zwar durch Hinterlegung zugestellt, aber nicht abgeholt worden sind, sind entweder an den Absender zurückzusenden, an eine vom Absender zu diesem Zweck bekanntgegebene Stelle zu senden oder auf Anordnung des Absenders nachweislich zu vernichten.
+(2) Auf dem Zustellnachweis (Zustellschein, Rückschein) ist der Grund der Rücksendung, Weitersendung oder Vernichtung zu vermerken.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40096034","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
@@ -184,13 +184,13 @@ language_status: "official"
 § 21. Dem Empfänger zu eigenen Handen zuzustellende Dokumente dürfen nicht an einen Ersatzempfänger zugestellt werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40124488","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 22","id":"NOR40148260","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Zustellnachweis**
 § 22. (1) Die Zustellung ist vom Zusteller auf dem Zustellnachweis (Zustellschein, Rückschein) zu beurkunden.
-(2) Der Übernehmer des Dokuments hat die Übernahme auf dem Zustellnachweis durch seine Unterschrift unter Beifügung des Datums und, wenn er nicht der Empfänger ist, seines Naheverhältnisses zu diesem zu bestätigen. Verweigert er die Bestätigung, so hat der Zusteller die Tatsache der Verweigerung, das Datum und gegebenenfalls das Naheverhältnis des Übernehmers zum Empfänger auf dem Zustellnachweis zu vermerken. Der Zustellnachweis ist der Behörde unverzüglich zu übersenden.
+(2) Der Übernehmer des Dokuments hat die Übernahme auf dem Zustellnachweis durch seine Unterschrift unter Beifügung des Datums und, wenn er nicht der Empfänger ist, seines Naheverhältnisses zu diesem zu bestätigen. Verweigert er die Bestätigung, so hat der Zusteller die Tatsache der Verweigerung, das Datum und gegebenenfalls das Naheverhältnis des Übernehmers zum Empfänger auf dem Zustellnachweis zu vermerken. Der Zustellnachweis ist dem Absender unverzüglich zu übersenden.
 (3) An die Stelle der Übersendung des Zustellnachweises kann die elektronische Übermittlung einer Kopie des Zustellnachweises oder der sich daraus ergebenden Daten treten, wenn die Behörde dies nicht durch einen entsprechenden Vermerk auf dem Zustellnachweis ausgeschlossen hat. Das Original des Zustellnachweises ist mindestens fünf Jahre nach Übermittlung aufzubewahren und der Behörde auf deren Verlangen unverzüglich zu übersenden.
-(4) Liegen die technischen Voraussetzungen dafür vor, so kann die Beurkundung der Zustellung auch elektronisch erfolgen. In diesem Fall hat der Übernehmer auf einer technischen Vorrichtung zu unterschreiben; an die Stelle der Unterschriftsleistung kann auch die Identifikation und Authentifizierung mit der Bürgerkarte (§ 2 Z 10 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) treten. Die die Beurkundung der Zustellung betreffenden Daten sind der Behörde unverzüglich zu übermitteln.
+(4) Liegen die technischen Voraussetzungen dafür vor, so kann die Beurkundung der Zustellung auch elektronisch erfolgen. In diesem Fall hat der Übernehmer auf einer technischen Vorrichtung zu unterschreiben; an die Stelle der Unterschriftsleistung kann auch die Identifikation und Authentifizierung mit der Bürgerkarte (§ 2 Z 10 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) treten. Die die Beurkundung der Zustellung betreffenden Daten sind dem Absender unverzüglich zu übermitteln.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40096037","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
@@ -219,10 +219,10 @@ ausgefolgt werden. Die Ausfolgung ist von der Behörde bzw. von der Dienststelle
 - 2. über keine inländische Abgabestelle verfügt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40096040","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 25","id":"NOR40148261","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Zustellung durch öffentliche Bekanntmachung**
-§ 25. (1) Zustellungen an Personen, deren Abgabestelle unbekannt ist, oder an eine Mehrheit von Personen, die der Behörde nicht bekannt sind, können, wenn es sich nicht um ein Strafverfahren handelt, kein Zustellungsbevollmächtigter bestellt ist und nicht gemäß § 8 vorzugehen ist, durch Anschlag an der Amtstafel, daß ein zuzustellendes Dokument bei der Behörde liegt, vorgenommen werden. Findet sich der Empfänger zur Empfangnahme des Dokuments (§ 24) nicht ein, so gilt, wenn gesetzlich nicht anderes bestimmt ist, die Zustellung als bewirkt, wenn seit dem Anschlag an der Amtstafel der Behörde zwei Wochen verstrichen sind.
+§ 25. (1) Zustellungen an Personen, deren Abgabestelle unbekannt ist, oder an eine Mehrheit von Personen, die der Behörde nicht bekannt sind, können, wenn es sich nicht um ein Strafverfahren handelt, kein Zustellungsbevollmächtigter bestellt ist und nicht gemäß § 8 vorzugehen ist, durch Kundmachung an der Amtstafel, daß ein zuzustellendes Dokument bei der Behörde liegt, vorgenommen werden. Findet sich der Empfänger zur Empfangnahme des Dokuments (§ 24) nicht ein, so gilt, wenn gesetzlich nicht anderes bestimmt ist, die Zustellung als bewirkt, wenn seit der Kundmachung an der Amtstafel der Behörde zwei Wochen verstrichen sind.
 (2) Die Behörde kann die öffentliche Bekanntmachung in anderer geeigneter Weise ergänzen.
 
 ## § 26
@@ -233,12 +233,12 @@ ausgefolgt werden. Die Ausfolgung ist von der Behörde bzw. von der Dienststelle
 (2) Die Zustellung gilt als am dritten Werktag nach der Übergabe an das Zustellorgan bewirkt. Im Zweifel hat die Behörde die Tatsache und den Zeitpunkt der Zustellung von Amts wegen festzustellen. Die Zustellung wird nicht bewirkt, wenn sich ergibt, dass der Empfänger wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40124489","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 27","id":"NOR40148262","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Ausstattung der Dokumente; Zustellformulare; Zustellnachweise**
 § 27. Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere Bestimmungen über
 - 1. die Ausstattung der zuzustellenden Dokumente,
-- 2. die bei der Zustellung zu verwendenden Formulare und
+- 2. die bei der Zustellung verwendbaren Formulare und
 - 3. die für die elektronische Übermittlung gemäß § 22 Abs. 3 sowie für die Speicherung und Übermittlung der die Beurkundung der Zustellung betreffenden Daten erforderlichen technischen Voraussetzungen
 zu erlassen.
 
@@ -252,7 +252,7 @@ zu erlassen.
 (2) Die elektronische Zustellung der Gerichte richtet sich nach den §§ 89a ff des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40124491","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 29","id":"NOR40148263","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Leistungen der Zustelldienste**
 § 29. (1) Jeder Zustelldienst hat nach den näheren Bestimmungen dieses Bundesgesetzes die Zustellung behördlicher Dokumente an seine Kunden vorzunehmen (Zustellleistung). Die Zustellleistung umfasst folgende, nach dem jeweiligen Stand der Technik zu erbringende Leistungen:
@@ -266,11 +266,11 @@ an den Ermittlungs- und Zustelldienst;
 - 4. die Verständigung des Empfängers, dass auf der technischen Einrichtung ein Dokument für ihn zur Abholung bereitliegt (§ 35 Abs. 1 und 2);
 - 5. die gegebenenfalls verschlüsselte (§ 33 Abs. 1 Z 7) Speicherung der zuzustellenden Dokumente;
 - 6. die Bereitstellung eines Verfahrens zur identifizierten und authentifizierten Abholung der bereitgehaltenen Dokumente;
-- 7. die Protokollierung von Daten im Sinn des § 35 Abs. 3 vierter Satz und die Übermittlung dieser Daten an die Behörde;
-- 8. die unverzügliche Verständigung der Behörde, wenn ein Dokument nicht abgeholt wird;
+- 7. die Protokollierung von Daten im Sinn des § 35 Abs. 3 vierter Satz und die Übermittlung dieser Daten an den Absender;
+- 8. die unverzügliche Verständigung des Absenders, wenn ein Dokument nicht abgeholt wird;
 - 9. die Beratung des Empfängers, wenn bei der Abholung von Dokumenten technische Probleme auftreten;
 - 10. die Erstellung von Ausdrucken oder Kopien des zuzustellenden Dokuments auf Papier oder Kopien dieses Dokuments auf Datenträgern sowie die Übermittlung dieser Ausdrucke und Datenträger an den Empfänger auf dessen Verlangen;
-- 11. sofern der Zustelldienst diese Leistung anbietet, die Weiterleitung eines zuzustellenden Dokuments zur elektronischen Übermittlung nach den §§ 89a ff GOG auf Verlangen des Empfängers sowie die Mitteilung an die Behörde, wann das zuzustellende Dokument in den elektronischen Verfügungsbereich des Empfängers (§ 89d GOG) gelangt ist.
+- 11. sofern der Zustelldienst diese Leistung anbietet, die Weiterleitung eines zuzustellenden Dokuments zur elektronischen Übermittlung nach den §§ 89a ff GOG auf Verlangen des Empfängers sowie die Mitteilung an den Absender, wann das zuzustellende Dokument in den elektronischen Verfügungsbereich des Empfängers (§ 89d GOG) gelangt ist.
 Die Behörde hat für die Erbringung der Leistungen gemäß Z 1 bis 9 ein Entgelt zu entrichten, dessen Höhe dem Entgelt entspricht, das dem Zuschlagsempfänger gemäß § 32 Abs. 1 für die Erbringung dieser Leistungen zusteht. Das Entgelt für die Erbringung der Leistung gemäß Z 10 ist vom Empfänger zu entrichten.
 (2) Einer der Zustelldienste hat außerdem folgende Leistungen zu erbringen:
 - 1. die Speicherung der gemäß Abs. 1 Z 1 weitergeleiteten Daten,
@@ -336,7 +336,7 @@ Liegen diese Voraussetzungen vor, so sind die Informationen gemäß § 33 Abs. 1
 (3) Bei der Auswahl zwischen mehreren in Betracht kommenden Zustelldiensten ist jenen der Vorzug zu geben, gegenüber denen der Empfänger Angaben über die inhaltliche Verschlüsselung (§ 33 Abs. 1 Z 7) gemacht hat.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40124493","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40148264","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Zustellung mit Zustellnachweis durch einen Zustelldienst**
 § 35. (1) Der Zustelldienst hat den Empfänger unverzüglich davon zu verständigen, dass ein Dokument für ihn zur Abholung bereitliegt. Diese elektronische Verständigung ist an die dem Zustelldienst bekanntgegebene elektronische Adresse des Empfängers zu versenden. Hat der Empfänger dem Zustelldienst mehrere solcher Adressen bekanntgegeben, so ist die elektronische Verständigung an alle Adressen zu versenden; für die Berechnung der Frist gemäß Abs. 2 erster Satz ist der Zeitpunkt der frühesten Versendung maßgeblich. Die elektronische Verständigung hat jedenfalls folgende Angaben zu enthalten:
@@ -347,7 +347,7 @@ Liegen diese Voraussetzungen vor, so sind die Informationen gemäß § 33 Abs. 1
 - 5. einen Hinweis auf den Zeitpunkt, mit dem die Zustellung wirksam wird.
 Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere Bestimmungen über die Verständigungsformulare zu erlassen.
 (2) Wird das Dokument nicht innerhalb von 48 Stunden abgeholt, so hat eine zweite elektronische Verständigung zu erfolgen; Abs. 1 dritter Satz ist sinngemäß anzuwenden. Wird das Dokument nicht innerhalb von weiteren 24 Stunden abgeholt und hat der Empfänger dem Zustelldienst eine Abgabestelle bekanntgegeben, so ist spätestens am nächsten Werktag außer Samstag eine Verständigung an die dem Zustelldienst bekanntgegebene Abgabestelle zu versenden, es sei denn, das Dokument wurde vorher abgeholt; Abs. 1 dritter Satz erster Halbsatz ist sinngemäß anzuwenden.
-(3) Der Zustelldienst hat sicherzustellen, dass zur Abholung bereitgehaltene Dokumente nur von Personen abgeholt werden können, die zur Abholung berechtigt sind und ihre Identität und die Authentizität der Kommunikation mit der Bürgerkarte (§ 2 Z 10 E-GovG) nachgewiesen haben. Zur Abholung berechtigt sind der Empfänger und, soweit dies von der Behörde nicht ausgeschlossen worden ist, eine zur Empfangnahme bevollmächtigte Person. Identifikation und Authentifizierung können auf Grund einer besonderen Vereinbarung des Empfängers mit dem Zustelldienst auch durch eine an die Verwendung sicherer Technik gebundene automatisiert ausgelöste Signatur erfolgen. Der Zustelldienst hat alle Daten über die Verständigungen gemäß Abs. 1 und 2 und die Abholung des Dokuments zu protokollieren und der Behörde unverzüglich zu übermitteln; die Gesamtheit dieser Daten bildet den Zustellnachweis.
+(3) Der Zustelldienst hat sicherzustellen, dass zur Abholung bereitgehaltene Dokumente nur von Personen abgeholt werden können, die zur Abholung berechtigt sind und ihre Identität und die Authentizität der Kommunikation mit der Bürgerkarte (§ 2 Z 10 E-GovG) nachgewiesen haben. Zur Abholung berechtigt sind der Empfänger und, soweit dies von der Behörde nicht ausgeschlossen worden ist, eine zur Empfangnahme bevollmächtigte Person. Identifikation und Authentifizierung können auf Grund einer besonderen Vereinbarung des Empfängers mit dem Zustelldienst auch durch eine an die Verwendung sicherer Technik gebundene automatisiert ausgelöste Signatur erfolgen. Der Zustelldienst hat alle Daten über die Verständigungen gemäß Abs. 1 und 2 und die Abholung des Dokuments zu protokollieren und dem Absender unverzüglich zu übermitteln; die Gesamtheit dieser Daten bildet den Zustellnachweis.
 (4) Der Zustelldienst hat das Dokument zwei Wochen zur Abholung bereitzuhalten. Wird das Dokument innerhalb dieser Frist nicht abgeholt, ist es zu löschen; andernfalls ist es nach Ablauf der Abholfrist (Abs. 1 Z 3) zwei weitere Wochen bereitzuhalten und danach, wenn zwischen Empfänger und Zustelldienst nicht anderes vereinbart wurde, zu löschen.
 (5) Ein zur Abholung bereitgehaltenes Dokument gilt spätestens mit seiner Abholung als zugestellt.
 (6) Hat der Empfänger dem Zustelldienst keine Abgabestelle bekanntgegeben, so gilt die Zustellung als am ersten Werktag nach der Versendung der zweiten elektronischen Verständigung bewirkt. Sie gilt als nicht bewirkt, wenn sich ergibt, dass die erste elektronische Verständigung im Zeitpunkt der Versendung der zweiten nicht beim Empfänger eingelangt war, doch wird sie mit dem dem Einlangen einer der beiden elektronischen Verständigungen folgenden Tag innerhalb der Abholfrist (Abs. 1 Z 3) wirksam.
