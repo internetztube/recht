@@ -111,7 +111,7 @@ für haftbar erachtet, den Streit zu verkünden (§ 21 ZPO). Diese können dem R
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40148293","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-**III. Abschnitt.**
+**III. Abschnitt**
 **Schlussbestimmungen**
 § 15. In der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
 - 1. der Titel, die Abschnittsbezeichnungen und Abschnittsüberschriften, § 1 Abs. 1, § 3 Abs. 2, § 10 Abs. 1, § 11 in der Fassung der Z 8, § 12 Abs. 2, § 13 Abs. 2 und 3 und § 16 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes; gleichzeitig tritt § 10 Abs. 3 außer Kraft;
