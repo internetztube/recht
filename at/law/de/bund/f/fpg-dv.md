@@ -93,7 +93,7 @@ language_status: "official"
 - 9. zum Nachweis eines Diplomstudiums oder Bachelor- und Masterstudiums in Österreich eine Urkunde über den erfolgreichen Abschluss dieses Studiums.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40129651","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40148624","since":"2013-03-05","amended_by":"BGBl. II Nr. 68/2013"} -->
 
 **Flugtransitvisum**
 § 8. (1) Staatsangehörige der folgenden Staaten sowie Drittstaatsangehörige, deren Reisedokument von einem dieser Staaten ausgestellt wurde, brauchen für den Transit über einen österreichischen Flugplatz ein Flugtransitvisum, sofern sie nicht bereits im Besitz eines anderen Visums oder eines Aufenthaltstitels sind:
@@ -109,6 +109,7 @@ language_status: "official"
 - 10. Somalia
 - 11. Sri Lanka
 - 12. Demokratische Republik Kongo
+(1a) Staatsangehörige von Syrien brauchen für den Transit über einen österreichischen Flugplatz ein Flugtransitvisum.
 (2) Drittstaatsangehörige gemäß Abs. 1 benötigen kein Flugtransitvisum, sofern sie für die Dauer des Transitaufenthaltes im Besitz
 - 1. eines Aufenthaltstitels von Andorra, Japan, Kanada, Monaco, San Marino, Schweiz, des Staates der Vatikanstadt oder der USA sind, der ein absolutes Rückkehrrecht gewährleistet,
 - 2. eines Visums oder Aufenthaltstitels eines Vertragsstaates (§ 2 Abs. 4 Z 7 FPG) oder
@@ -222,7 +223,7 @@ language_status: "official"
 § 20. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40129668","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 21","id":"NOR40148625","since":"2013-03-05","amended_by":"BGBl. II Nr. 68/2013"} -->
 
 **Schlussbestimmung**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -235,6 +236,7 @@ außer Kraft.
 (4) Die §§ 1 samt Überschrift, 3, 5a samt Überschrift, 6a samt Überschrift, 9 Abs. 2 und 12 Abs. 5 sowie die Anlagen A und B in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 497/2009, treten mit 1. Jänner 2010 in Kraft.
 (5) § 1 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 497/2009 ist im Hinblick auf die Verlängerung von Visa ab dem 5. April 2010 anzuwenden.
 (6) Die §§ 4 bis 7 samt Überschriften, 8 und 9, 10 samt Überschrift, 11, 12 und 13 samt Überschriften, 14 bis 21 sowie die Anlage A in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 204/2011, treten mit 1. Juli 2011 in Kraft.
+(7) § 8 Abs. 1a in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 68/2013, tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129669","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
