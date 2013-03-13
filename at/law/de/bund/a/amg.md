@@ -13,20 +13,17 @@ language_status: "official"
 # Arzneimittelgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40144674","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40148004","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **I. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Begriffsbestimmungen**
-§ 1. (1) “Arzneimittel” sind Stoffe oder Zubereitungen aus Stoffen, die nach der allgemeinen Verkehrsauffassung dazu dienen oder nach Art und Form des Inverkehrbringens dazu bestimmt sind, bei Anwendung am oder im menschlichen oder tierischen Körper
-- 1. Krankheiten, Leiden, Körperschäden oder krankhafte Beschwerden zu heilen, zu lindern, zu verhüten oder zu erkennen,
-- 2. die Beschaffenheit, den Zustand oder die Funktionen des Körpers oder seelische Zustände erkennen zu lassen,
-- 3. vom menschlichen oder tierischen Körper erzeugte Wirkstoffe oder Körperflüssigkeiten zu ersetzen,
-- 4. Krankheitserreger , Parasiten oder körperfremde Stoffe abzuwehren, zu beseitigen oder unschädlich zu machen oder
-- 5. die Beschaffenheit, den Zustand oder die Funktionen des Körpers oder seelische Zustände zu beeinflussen.
-(2) Als Arzneimittel gelten
-- 1. Gegenstände, die ein Arzneimittel enthalten oder auf die ein Arzneimittel aufgebracht ist, und die zur Anwendung am oder im menschlichen oder tierischen Körper bestimmt sind, und
-- 2. Stoffe und Zubereitungen aus Stoffen, die die Merkmale des Abs. 1 nicht aufweisen, sofern sie dazu bestimmt sind, für die Herstellung von Arzneimitteln verwendet zu werden.
+§ 1. (1) „Arzneimittel“ sind Stoffe oder Zubereitungen aus Stoffen, die
+- 1. zur Anwendung im oder am menschlichen oder tierischen Körper und als Mittel mit Eigenschaften zur Heilung oder zur Linderung oder zur Verhütung menschlicher oder tierischer Krankheiten oder krankhafter Beschwerden bestimmt sind, oder
+- 2. im oder am menschlichen oder tierischen Körper angewendet oder einem Menschen oder einem Tier verabreicht werden können, um entweder
+  - a) die physiologischen Funktionen durch eine pharmakologische, immunologische oder metabolische Wirkung wiederherzustellen, zu korrigieren oder zu beeinflussen, oder
+  - b) als Grundlage für eine medizinische Diagnose zu dienen.
+(2) Als Arzneimittel gelten Gegenstände, die ein Arzneimittel enthalten oder auf die ein Arzneimittel aufgebracht ist und die zur Anwendung am oder im menschlichen oder tierischen Körper bestimmt sind.
 (3) Keine Arzneimittel sind
 - 1. Lebensmittel gemäß Art. 2 Abs. 1 und 2 der Verordnung (EG) Nr. 178/2002, sofern sie nicht nach der allgemeinen Verkehrsauffassung dazu dienen oder nach Art und Form des In-Verkehr-Bringens dazu bestimmt sind, die Zweckbestimmungen des Abs. 1 Z 1 bis 4 zu erfüllen,
 - 2. Gebrauchsgegenstände und Lebensmittelzusatzstoffe gemäß lebensmittelrechtlichen Bestimmungen,
@@ -45,10 +42,12 @@ language_status: "official"
 (3a) Erfüllt ein Produkt sowohl die Definition des Arzneimittels gemäß Abs. 1 bis 3 als auch die Definition eines in einem anderen Bundesgesetz geregelten Produktes, so sind auf dieses Produkt ausschließlich die Bestimmungen dieses Bundesgesetzes anzuwenden.
 (3b) (3b) Das Bundesamt für Sicherheit im Gesundheitswesen hat auf Antrag einer Person, die ein Produkt in Verkehr bringen will, festzustellen, ob ein Produkt unter die Definition des Arzneimittels fällt. Das Bundesamt für Sicherheit im Gesundheitswesen kann auch von Amts wegen feststellen, ob ein Produkt unter die Definition des Arzneimittels fällt. Im Rahmen dieser Verfahren kann es ein Gutachten des Abgrenzungsbeirats gemäß § 49a einholen.
 (4) “Stoffe” sind
-- 1. chemische Elemente, chemische Verbindungen sowie deren Gemische und Lösungen,
-- 2. Pflanzen, Pflanzenteile und Pflanzenbestandteile in jeglicher Form,
+- 1. chemische Elemente, natürliche chemische Stoffe und durch Verarbeitung auf synthetischem Weg gewonnene chemische Verbindungen,
+- 2. Pflanzen, Pflanzenteile und Pflanzenbestandteile in jeglicher Form, einschließlich durch Extraktion gewonnene Stoffe,
 - 3. Tierkörper sowie Körperteile, -bestandteile und Stoffwechselprodukte von Mensch oder Tier in jeglicher Form und
 - 4. Mikroorganismen und Viren sowie deren Bestandteile oder Produkte.
+(4a) „Wirkstoffe“ sind Stoffe oder Gemische von Stoffen, die dazu bestimmt sind, bei der Herstellung eines Arzneimittels verwendet zu werden und bei ihrer Verwendung in der Arzneimittelherstellung zu arzneilich wirksamen Bestandteilen des Arzneimittels zu werden.
+(4b) „Hilfsstoff“ ist jeder Bestandteil eines Arzneimittels mit Ausnahme des Wirkstoffs und des Verpackungsmaterials.
 (5) „Arzneispezialitäten“ sind Arzneimittel, die im Voraus stets in gleicher Zusammensetzung hergestellt und unter der gleichen Bezeichnung in einer zur Abgabe an den Verbraucher oder Anwender bestimmten Form in Verkehr gebracht werden sowie Arzneimittel zur Abgabe an den Verbraucher oder Anwender, bei deren Herstellung sonst ein industrielles Verfahren zur Anwendung kommt oder die gewerbsmäßig hergestellt werden.
 (6) “Apothekeneigene Arzneispezialitäten” sind Arzneispezialitäten, die, sofern es sich nicht um Bestandteile im Sinne des Abs. 2 Z 2 handelt, nur aus Bestandteilen hergestellt werden, die in der Österreichischen Arzneitaxe angeführt sind, die hinsichtlich der Dosierung und Art der Anwendung nicht der Rezeptpflicht unterliegen und die nur in der Apotheke abgegeben werden, in der sie ganz oder überwiegend hergestellt werden.
 (6a) „Arzneimittel für neuartige Therapien“ sind Gentherapeutika und somatische Zelltherapeutika gemäß Anhang I Teil IV der Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodex für Humanarzneimittel, zuletzt geändert durch die Richtlinie 2009/120/EG, sowie biotechnologisch bearbeitete Gewebeprodukte gemäß Artikel 2 Abs. 1 lit. b der Verordnung (EG) Nr. 1394/2007 des Europäischen Parlaments und des Rates vom 13. November 2007 über Arzneimittel für neuartige Therapien und zur Änderung der Richtlinie 2001/83/EG und der Verordnung (EG) Nr. 726/2004.
@@ -71,44 +70,54 @@ language_status: "official"
 (22) “Pflanzliche Zubereitungen” sind Zubereitungen, die dadurch hergestellt werden, dass pflanzliche Stoffe Behandlungen wie Extraktion, Destillation, Pressung, Fraktionierung, Reinigung, Konzentrierung oder Fermentierung unterzogen werden. Diese umfassen zerriebene oder pulverisierte pflanzliche Stoffe, Tinkturen, Extrakte, ätherische Öle, Presssäfte und verarbeitete Ausscheidungen von Pflanzen.
 (23) “Pflanzliche Arzneimittel” sind alle Arzneimittel, die als Wirkstoffe ausschließlich einen oder mehrere pflanzliche Stoffe oder einen oder mehrere pflanzliche Zubereitungen oder einen oder mehrere solcher pflanzlichen Stoffe in Kombination mit einer oder mehreren solcher pflanzlichen Zubereitungen enthalten.
 (24) “Traditionelle pflanzliche Arzneispezialität” ist ein pflanzliches Arzneimittel, das die in § 12 festgelegten Bedingungen erfüllt.
+(25) „Gefälschtes Arzneimittel“ ist jedes Arzneimittel, bei dem Folgendes gefälscht wurde:
+- 1. seine Identität, einschließlich seiner Verpackung und Kennzeichnung, seines Namens oder seiner Zusammensetzung in Bezug auf jegliche Bestandteile, einschließlich der Hilfsstoffe und des Gehalts dieser Bestandteile, oder
+- 2. seine Herkunft, einschließlich Hersteller, Herstellungsland, Herkunftsland und Zulassungsinhaber oder Registrierungsinhaber, oder
+- 3. die Aufzeichnungen und Dokumente in Zusammenhang mit den genutzten Vertriebswegen.
+(26) „Gefälschter Wirkstoff“ ist ein Wirkstoff, bei dem Folgendes gefälscht wurde:
+- 1. dessen Kennzeichnung auf dem Behältnis hinsichtlich des tatsächlichen Inhalts, oder
+- 2. die Aufzeichnungen und Dokumente in Zusammenhang mit den beteiligten Herstellern oder den genutzten Vertriebswegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40107328","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40148005","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
-§ 2. (1) “Anwender” sind Ärzte, Zahnärzte, Tierärzte, Dentisten, Hebammen, Angehörige des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste und Rechtsträger der Krankenanstalten ohne eigene Anstaltsapotheke und sonstiger Sanitätseinrichtungen, soweit diese Arzneimittel zur Erfüllung ihrer Aufgabe benötigen.
-(2) “Arzneimittel-Großhändler” ist ein Gewerbetreibender, der auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zum Großhandel mit Arzneimitteln berechtigt ist und über eine entsprechende Bewilligung gemäß § 63 Abs. 1 verfügt, sowie ein pharmazeutischer Unternehmer einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, der berechtigt ist, Großhandel mit Arzneimitteln zu treiben.
-(3) “Arzneimittel-Vollgroßhändler” ist ein Arzneimittel-Großhändler, der zufolge ausreichender Lagerhaltung, einer entsprechenden Sortimentgestaltung sowie einer entsprechenden Versorgungsbereitschaft, -regelmäßigkeit und -intensität, in der Lage ist, die Arzneimittelversorgung im Sinne des § 57 in einem bestimmten Gebiet sicherzustellen.
-(3a) “Bulkware” ist jeder Stoff oder jede Zubereitung aus Stoffen gemäß § 1 Abs. 1, die lediglich abgefüllt oder abgepackt werden müssen, um zum Endprodukt zu werden.
-(4) “Charge” ist die im Zuge eines einheitlichen Herstellungsganges gefertigte Menge eines Arzneimittels.
-(5) “Chargenbezeichnung” ist eine charakteristische Kombination von Ziffern oder Buchstaben, die zur eindeutigen Identifizierung einer Charge dient.
+§ 2. (1) „Anwender“ sind Ärzte, Zahnärzte, Tierärzte, Dentisten, Hebammen, Angehörige des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste und Rechtsträger der Krankenanstalten ohne eigene Anstaltsapotheke und sonstiger Sanitätseinrichtungen, soweit diese Arzneimittel zur Erfüllung ihrer Aufgabe benötigen.
+(2) „Arzneimittel-Großhändler“ ist ein Gewerbetreibender, der auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zum Großhandel mit Arzneimitteln berechtigt ist und über eine entsprechende Bewilligung gemäß § 63 Abs. 1 verfügt, sowie ein pharmazeutischer Unternehmer einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, der berechtigt ist, Großhandel mit Arzneimitteln zu treiben.
+(3) „Arzneimittel-Vollgroßhändler“ ist ein Arzneimittel-Großhändler, der zufolge ausreichender Lagerhaltung, einer entsprechenden Sortimentgestaltung sowie einer entsprechenden Versorgungsbereitschaft, regelmäßigkeit und intensität, in der Lage ist, die Arzneimittelversorgung im Sinne des § 57 in einem bestimmten Gebiet sicherzustellen.
+(3a) „Arzneimittelvermittler“ ist eine in einer Vertragspartei des Europäischen Wirtschaftsraumes niedergelassene Person, die befugt ist, die Tätigkeit der Vermittlung von Humanarzneimitteln auszuüben.
+(3b) „Bulkware“ ist ein Arzneimittel, das lediglich abgefüllt oder abgepackt werden muss, um zum Endprodukt zu werden.
+(4) „Charge“ ist die im Zuge eines einheitlichen Herstellungsganges gefertigte Menge eines Arzneimittels.
+(5) „Chargenbezeichnung“ ist eine charakteristische Kombination von Ziffern oder Buchstaben, die zur eindeutigen Identifizierung einer Charge dient.
 (5a) „Compassionate Use Programm“ ist das Inverkehrbringen eines Arzneimittels im Sinne von Art. 83 der Verordnung (EG) Nr. 726/2004.
-(6) “Depositeur” ist
+(6) „Depositeur“ ist
 - 1. ein Gewerbetreibender, der auf Grund der Gewerbeordnung 1994 zum Großhandel mit Arzneimitteln berechtigt ist und über eine entsprechende Bewilligung gemäß § 63 Abs. 1 verfügt, oder
 - 2. der Betreiber einer inländischen öffentlichen Apotheke,
 der ein im Ausland hergestelltes Arzneimittel in seinem Namen in den inländischen Verkehr bringt.
-(6a) “Endprodukt” ist ein Arzneimittel, das alle Phasen der Herstellung durchlaufen hat, aber noch nicht von einer sachkundigen Person freigegeben wurde.
-(7) “Verfahren der gegenseitigen Anerkennung”
-und “dezentralisiertes Verfahren” sind für die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum durch Kapitel 4 die Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, sowie in Kapitel 4 der Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG, festgelegte Verfahren.
-(8) “Haltbarkeit” ist die Eigenschaft eines Arzneimittels, während eines bestimmten Zeitraumes bei ordnungsgemäßer Lagerung seine Beschaffenheit, insbesondere im Hinblick auf Qualität und Wirkung, nicht zu verändern.
-(9) “Handelspackung” ist das Behältnis sowie alle Packungselemente samt Packungsbeilagen und allen Bestandteilen, mit denen das Arzneimittel in Verkehr gebracht wird, mit den jeweiligen Kennzeichnungen.
-(10) “Herstellen” ist das Gewinnen, das Anfertigen, das Zubereiten, das Be- oder Verarbeiten, das Umfüllen einschließlich des Abfüllens und das Abpacken von Arzneimitteln sowie das Kennzeichnen von Arzneispezialitäten und Prüfpräparaten.
-(10a) “Höchstmengen von Rückständen” sind die gemäß Artikel 1 Abs. 1 lit. b der Verordnung (EWG) Nr. 2377/90 zur Schaffung eines Gemeinschaftsverfahrens für die Festsetzung von Höchstmengen für Tierarzneimittelrückstände in Nahrungsmitteln tierischen Ursprungs, ABl. Nr. L 224 vom 18. August 1990, definierten Mengen.
-(11) “Inverkehrbringen” ist das Vorrätighalten, das Feilhalten oder die Abgabe von Arzneimitteln. Ein Inverkehrbringen liegt nicht vor, wenn durch geeignete Maßnahmen sichergestellt ist, daß ein Arzneimittel, das dem Gesetz nicht entspricht, nicht zum Verbraucher oder Anwender gelangt.
-(11a) “Magistrale Zubereitung” bedeutet jedes Arzneimittel, das in einer Apotheke auf Grund einer ärztlichen oder zahnärztlichen Verschreibung für einen bestimmten Patienten oder nach tierärztlicher Verschreibung für ein bestimmtes Tier hergestellt wird.
-(11b) “Offizinale Zubereitung” bedeutet jedes Arzneimittel, das in einer Apotheke nach einer Monographie des Arzneibuches nach § 1 des Arzneibuchgesetzes hergestellt wird und dazu bestimmt ist, in der Apotheke, in der es hergestellt worden ist, unmittelbar an den Verbraucher abgegeben zu werden.
+(6a) „Endprodukt“ ist ein Arzneimittel, das alle Phasen der Herstellung durchlaufen hat, aber noch nicht von einer sachkundigen Person freigegeben wurde.
+(7) „Verfahren der gegenseitigen Anerkennung“ und „dezentralisiertes Verfahren“ sind für die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum durch Kapitel 4 die Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, sowie in Kapitel 4 der Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG, festgelegte Verfahren.
+(7a) „Fernabsatz“ bedeutet Abschluss eines Vertrages unter ausschließlicher Verwendung eines oder mehrerer Fernkommunikationsmittel.
+(7b) „Fernkommunikationsmittel“ sind Kommunikationsmittel, die zum Abschluss eines Vertrages ohne gleichzeitige körperliche Anwesenheit der Parteien verwendet werden können, insbesondere Drucksachen mit oder ohne Anschrift, Kataloge, Pressewerbungen mit Bestellschein, vorgefertigte Standardbriefe, Ferngespräche mit Personen oder Automaten als Gesprächspartner, Hörfunk, Bildtelefon, Telekopie, Teleshopping sowie öffentlich zugängliche elektronische Medien, die eine individuelle Kommunikation ermöglichen, wie etwa das Internet oder die elektronische Post.
+(8) „Haltbarkeit“ ist die Eigenschaft eines Arzneimittels, während eines bestimmten Zeitraumes bei ordnungsgemäßer Lagerung seine Beschaffenheit, insbesondere im Hinblick auf Qualität und Wirkung, nicht zu verändern.
+(9) „Handelspackung“ ist das Behältnis sowie alle Packungselemente samt Packungsbeilagen und allen Bestandteilen, mit denen das Arzneimittel in Verkehr gebracht wird, mit den jeweiligen Kennzeichnungen.
+(10) „Herstellen“ ist das Gewinnen, das Anfertigen, das Zubereiten, das Be- oder Verarbeiten, das Umfüllen einschließlich des Abfüllens und das Abpacken von Arzneimitteln oder Wirkstoffen sowie das Kennzeichnen von Arzneispezialitäten und Prüfpräparaten.
+(10a) „Höchstmengen von Rückständen“ sind die gemäß Artikel 1 Abs. 1 lit. b der Verordnung (EWG) Nr. 2377/90 zur Schaffung eines Gemeinschaftsverfahrens für die Festsetzung von Höchstmengen für Tierarzneimittelrückstände in Nahrungsmitteln tierischen Ursprungs, ABl. Nr. L 224 vom 18. August 1990, definierten Mengen.
+(11) „Inverkehrbringen“ ist das Vorrätighalten, das Feilhalten oder die Abgabe von Arzneimitteln oder Wirkstoffen. Ein Inverkehrbringen liegt nicht vor, wenn durch geeignete Maßnahmen sichergestellt ist, daß ein Arzneimittel, das dem Gesetz nicht entspricht, nicht zum Verbraucher oder Anwender gelangt.
+(11a) „Magistrale Zubereitung“ bedeutet jedes Arzneimittel, das in einer Apotheke auf Grund einer ärztlichen oder zahnärztlichen Verschreibung für einen bestimmten Patienten oder nach tierärztlicher Verschreibung für ein bestimmtes Tier hergestellt wird.
+(11b) „Offizinale Zubereitung“ bedeutet jedes Arzneimittel, das in einer Apotheke nach einer Monographie des Arzneibuches nach § 1 des Arzneibuchgesetzes hergestellt wird und dazu bestimmt ist, in der Apotheke, in der es hergestellt worden ist, unmittelbar an den Verbraucher abgegeben zu werden.
 (11c) „Neuverblisterung“ ist die maschinelle patientenindividuelle Zusammenstellung der Einmal-, Tages-, Wochen- oder Monatsration von Arzneimitteln in Blistern.
-(12) “Nichtklinische Prüfung” ist die pharmakologische oder toxikologische Prüfung eines Arzneimittels, die nicht am Menschen durchgeführt wird.
+(12) „Nichtklinische Prüfung“ ist die pharmakologische oder toxikologische Prüfung eines Arzneimittels, die nicht am Menschen durchgeführt wird.
 (13) Pharmareferenten“ sind Personen, die Ärzte, Zahnärzte, Tierärzte, Dentisten, Hebammen, Apotheker oder im § 59 Abs. 3, 4 und 8 genannte Gewerbetreibende aufsuchen, um diese über Arzneimittel fachlich zu informieren.
-(13a) “Pharmazeutischer Unternehmer” ist ein in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) ansässiger Unternehmer, der dazu berechtigt ist, Arzneimittel unter seinem Namen in Verkehr zu bringen, herzustellen oder damit Großhandel zu treiben.
-(13b) “Sachkundige Person” ist eine Person gemäß Artikel 48 der Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, oder Artikel 52 der Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG, oder Artikel 13 Abs. 1 der Richtlinie 2001/20/EG.
-(14) “Unbedenklichkeit” bedeutet, daß bei bestimmungsgemäßem Gebrauch das vorhersehbare Risiko unerwünschter Wirkungen in Abwägung mit der Wirksamkeit oder Zweckbestimmung nach den Erkenntnissen der medizinischen Wissenschaft vertretbar ist.
-(15) “Verbraucher” sind physische oder juristische Personen, die Arzneimittel für den Eigengebrauch erwerben.
-(16) “Verfalldatum” ist die Bezeichnung jenes Zeitpunktes, nach dem die Haltbarkeit eines Arzneimittels nicht mehr gewährleistet ist.
-(17) (17) Wartezeit ist der Zeitraum, der zwischen der letzten Verabreichung eines Arzneimittels an Tiere unter Einhaltung arzneimittelrechtlicher Bestimmungen und dem Zeitpunkt, bis zu dem diese Tiere nicht zur Gewinnung von Lebensmitteln oder Arzneimitteln herangezogen werden dürfen, einzuhalten ist und der gewährleistet, dass Rückstände der verabreichten Substanzen in diesen Lebensmitteln die gemäß der Verordnung (EWG) Nr. 2377/90 festgelegten zulässigen Höchstmengen für pharmakologisch wirksame Stoffe nicht überschreiten.
-(18) “Wirksamkeit” ist die Eignung eines Arzneimittels, die in § 1 Abs. 1 Z 1 bis 5 genannten Zweckbestimmungen zu erfüllen.
-(19) “Wirkung” ist eine mit naturwissenschaftlichen Methoden nachweisbare Beeinflussung der Beschaffenheit oder der Funktion eines biologischen Objektes.
-(20) “Zentrales Verfahren” ist ein für die Mitgliedstaaten der Europäischen Union durch die Verordnung (EG) Nr. 726/2004, ABl. Nr. L 136/1 vom 31. März 2004, festgelegtes Verfahren für die Zulassung bestimmter Arzneispezialitäten, das für unter den Anhang der genannten Verordnung fallende Arzneispezialitäten verpflichtend, für unter Artikel 3 Abs. 2 der Verordnung fallende Arzneispezialitäten auf Antrag nach Maßgabe der dort genannten Voraussetzungen zur Anwendung gelangt.
-(21) “Zwischenprodukt” ist jeder Stoff oder jede Zubereitung aus Stoffen gemäß § 1 Abs. 1, die noch eine oder mehrere Herstellungsphasen durchlaufen müssen, um zur Bulkware zu werden.
+(13a) „Pharmazeutischer Unternehmer“ ist ein in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) ansässiger Unternehmer, der dazu berechtigt ist, Arzneimittel oder Wirkstoffe unter seinem Namen in Verkehr zu bringen, herzustellen oder damit Großhandel zu treiben.
+(13b) „Sachkundige Person“ ist eine Person gemäß Artikel 48 der Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, oder Artikel 52 der Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG, oder Artikel 13 Abs. 1 der Richtlinie 2001/20/EG.
+(14) „Unbedenklichkeit“ bedeutet, daß bei bestimmungsgemäßem Gebrauch das vorhersehbare Risiko unerwünschter Wirkungen in Abwägung mit der Wirksamkeit oder Zweckbestimmung nach den Erkenntnissen der medizinischen Wissenschaft vertretbar ist.
+(15) „Verbraucher“ sind physische oder juristische Personen, die Arzneimittel für den Eigengebrauch erwerben.
+(15a) „Vermittlung von Arzneimitteln“ sind sämtliche Tätigkeiten, mit Ausnahme des Großhandels, im Zusammenhang mit dem Ver- oder Ankauf von Humanarzneimitteln, die darin bestehen, selbständig und im Namen einer anderen juristischen oder natürlichen Person zu verhandeln, ohne an diesen Arzneimitteln Eigentum zu erwerben oder physisch mit diesen Arzneimitteln umzugehen.
+(16) „Verfalldatum“ ist die Bezeichnung jenes Zeitpunktes, nach dem die Haltbarkeit eines Arzneimittels nicht mehr gewährleistet ist.
+(17) Wartezeit ist der Zeitraum, der zwischen der letzten Verabreichung eines Arzneimittels an Tiere unter Einhaltung arzneimittelrechtlicher Bestimmungen und dem Zeitpunkt, bis zu dem diese Tiere nicht zur Gewinnung von Lebensmitteln oder Arzneimitteln herangezogen werden dürfen, einzuhalten ist und der gewährleistet, dass Rückstände der verabreichten Substanzen in diesen Lebensmitteln die gemäß der Verordnung (EWG) Nr. 2377/90 festgelegten zulässigen Höchstmengen für pharmakologisch wirksame Stoffe nicht überschreiten.
+(18) „Wirksamkeit“ ist die Eignung eines Arzneimittels, die in § 1 Abs. 1 genannten Zweckbestimmungen zu erfüllen.
+(19) „Wirkung“ ist eine mit naturwissenschaftlichen Methoden nachweisbare Beeinflussung der Beschaffenheit oder der Funktion eines biologischen Objektes.
+(20) „Zentrales Verfahren“ ist ein für die Mitgliedstaaten der Europäischen Union durch die Verordnung (EG) Nr. 726/2004, ABl. Nr. L 136/1 vom 31. März 2004, festgelegtes Verfahren für die Zulassung bestimmter Arzneispezialitäten, das für unter den Anhang der genannten Verordnung fallende Arzneispezialitäten verpflichtend, für unter Artikel 3 Abs. 2 der Verordnung fallende Arzneispezialitäten auf Antrag nach Maßgabe der dort genannten Voraussetzungen zur Anwendung gelangt.
+(21) „Zwischenprodukt“ ist ein Arzneimittel, das noch eine oder mehrere Herstellungsphasen durchlaufen muss, um zur Bulkware zu werden.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40143506","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
@@ -175,12 +184,12 @@ Zur Analyse der gesammelten Daten werden epidemiologische Methoden angewendet. N
 (2) Es ist weiters verboten, Tierarzneimittel in Verkehr zu bringen, wenn nach dem jeweiligen Stand der wissenschaftlichen Erkenntnisse und nach den praktischen Erfahrungen nicht als gesichert erscheint, dass das Tierarzneimittel bei bestimmungsgemäßem Gebrauch keine unerwünschten Auswirkungen auf die Umwelt hat, die nicht durch den positiven therapeutischen Nutzen überwogen wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40051341","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40148006","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
-§ 4. (1) Es ist verboten, Arzneimittel herzustellen oder in Verkehr zu bringen, die in ihrer Qualität dem jeweiligen Stand der Wissenschaft nicht entsprechen.
-(2) Arzneimittel entsprechen in ihrer Qualität dem jeweiligen Stand der Wissenschaft insbesondere dann nicht, wenn sie
-- 1. den Qualitätsanforderungen des Arzneibuches im Sinne des § 1 des Arzneibuchgesetzes, BGBl. Nr. 195/1980, oder den Qualitätsanforderungen des Arzneibuches einer anderen Vertragspartei des Europäischen Wirtschaftsraumes,
-- 2. den Qualitätsanforderungen anderer Arzneibücher, deren Standard dem des Arzneibuches im Sinne des § 1 Arzneibuchgesetz gleichgehalten werden kann, sofern keine Normen nach Z 1 bestehen,
+§ 4. (1) Es ist verboten, Arzneimittel oder Wirkstoffe herzustellen oder in Verkehr zu bringen, die in ihrer Qualität dem jeweiligen Stand der Wissenschaft nicht entsprechen.
+(2) Arzneimittel oder Wirkstoffe entsprechen in ihrer Qualität dem jeweiligen Stand der Wissenschaft insbesondere dann nicht, wenn sie
+- 1. den Qualitätsanforderungen des Arzneibuches im Sinne des § 1 des Arzneibuchgesetzes 2012, BGBl. I Nr. 44/2012, oder den Qualitätsanforderungen des Arzneibuches einer anderen Vertragspartei des Europäischen Wirtschaftsraumes,
+- 2. den Qualitätsanforderungen anderer Arzneibücher, deren Standard dem des Arzneibuches im Sinne des § 1 Arzneibuchgesetz 2012 gleichgehalten werden kann, sofern keine Normen nach Z 1 bestehen,
 - 3. sonstigen hiefür bestehenden international anerkannten Mindestnormen, sofern keine Normen nach Z 1 und 2 bestehen, oder
 - 4. den vom Hersteller selbst gemäß dem jeweiligen Stand der Wissenschaft festgelegten Normen, sofern keine Normen nach Z 1 bis 3 bestehen,
 nicht entsprechen.
@@ -192,20 +201,20 @@ nicht entsprechen.
 (4) Arzneispezialitäten, deren Verfalldatum überschritten ist, dürfen für den Fall eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1990, BGBl. Nr. 305, in Verkehr gebracht werden, wenn dies für die Arzneimittelversorgung unerlässlich ist und durch Untersuchungen festgestellt wurde, dass der Schutz der Gesundheit von Mensch und Tier gewahrt bleibt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40107333","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40148007","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
-§ 5. (1) Der Bundesminister für Gesundheit und Umweltschutz hat zur Gewährleistung der Arzneimittelsicherheit, zur Hintanhaltung schädlicher Wirkungen im Sinne des § 3 und zur Sicherung der Qualität im Sinne des § 4 durch Verordnung nähere Bestimmungen über die Verwendung bestimmter Stoffe, Zubereitungen aus Stoffen, Verfahren oder Gegenstände zur Herstellung und Kontrolle von Arzneimitteln und über das Inverkehrbringen, die Einfuhr und die Verwendung von Arzneimitteln zu erlassen.
+§ 5. (1) Der Bundesminister für Gesundheit und Umweltschutz hat zur Gewährleistung der Arzneimittelsicherheit, zur Hintanhaltung schädlicher Wirkungen im Sinne des § 3 und zur Sicherung der Qualität im Sinne des § 4 durch Verordnung nähere Bestimmungen über die Verwendung bestimmter Stoffe, Zubereitungen aus Stoffen, Verfahren oder Gegenstände zur Herstellung und Kontrolle von Arzneimitteln oder Wirkstoffen und über das Inverkehrbringen, die Einfuhr und die Verwendung von Arzneimitteln oder Wirkstoffen zu erlassen.
 (2) Der Bundesminister für Gesundheit und Frauen kann unter Bedachtnahme auf einen Antrag gemäß § 18a oder gemäß Art. 3 der Verordnung (EG) Nr. 726/2004 Arzneispezialitäten vom Anwendungsbereich einer Verordnung gemäß Abs. 1 ausnehmen, sofern dadurch nach dem letzten Stand der medizinischen Wissenschaft eine Gefährdung der Arzneimittelsicherheit nicht zu besorgen ist.
 (3) Der Bundesminister für Gesundheit und Frauen kann unter Bedachtnahme auf eine Stellungnahme des in Art. 27 der Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, oder der in Art. 31 Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG, vorgesehenen Koordinierungsgruppe Arzneispezialitäten, die einer auf der Grundlage des Abs. 1 erlassenen Verordnung nicht entsprechen, durch Bescheid vom Geltungsbereich dieser Verordnung ausnehmen, wenn nach dem letzten Stand der medizinischen Wissenschaft eine Gefährdung der Arzneimittelsicherheit nicht zu besorgen ist. Ein solcher Bescheid ist zu widerrufen, wenn nachträglich bekannt wird, dass die Voraussetzungen hierfür nicht gegeben sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12133170","since":"1984-04-01"} -->
+<!-- {"label":"§ 6","id":"NOR40148008","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **Irreführung**
-§ 6. (1) Es ist verboten, Arzneimittel in Verkehr zu bringen, die den Tatsachen nicht entsprechende Angaben oder sonst zur Irreführung geeignete Bezeichnungen oder Aufmachungen aufweisen.
-(2) Es ist ferner verboten, im Zusammenhang mit dem Inverkehrbringen von Arzneimitteln über diese den Tatsachen nicht entsprechende oder zur Irreführung geeignete Angaben zu machen.
+§ 6. (1) Es ist verboten, Arzneimittel oder Wirkstoffe in Verkehr zu bringen, die den Tatsachen nicht entsprechende Angaben oder sonst zur Irreführung geeignete Bezeichnungen oder Aufmachungen aufweisen.
+(2) Es ist ferner verboten, im Zusammenhang mit dem Inverkehrbringen von Arzneimitteln oder Wirkstoffen über diese den Tatsachen nicht entsprechende oder zur Irreführung geeignete Angaben zu machen.
 (3) Eine Irreführung liegt insbesondere dann vor, wenn
-- 1. den Arzneimitteln eine Wirksamkeit beigemessen wird, die nach dem jeweiligen Stand der wissenschaftlichen Erkenntnis oder nach den praktischen Erfahrungen nicht hinreichend belegt ist, oder
+- 1. den Arzneimitteln eine Wirksamkeit oder den Wirkstoffen eine Eigenschaft beigemessen wird, die nach dem jeweiligen Stand der wissenschaftlichen Erkenntnisse oder nach den praktischen Erfahrungen nicht hinreichend belegt ist, oder
 - 2. fälschlich der Eindruck erweckt wird, daß ein Erfolg mit Sicherheit zu erwarten ist oder daß nach bestimmungsgemäßem oder längerem Gebrauch keine schädlichen Wirkungen eintreten, oder
 - 3. die Bezeichnung oder Aufmachung zur Verwechslung geeignet ist.
 (4) Es ist ferner verboten, Gegenstände anzukündigen oder in Verkehr zu bringen, die zur Anwendung am oder im menschlichen Körper bestimmt sind und die nach Art und Form der Ankündigung oder des Inverkehrbringens geeignet sind, beim Verbraucher fälschlich die Erwartung zu erwecken, diese Gegenstände seien selbst Arzneimittel oder arzneilich wirksam oder sie enthielten Arzneimittel oder auf sie wäre ein Arzneimittel aufgebracht.
@@ -297,7 +306,7 @@ benötigt wird und der Erfolg dieser Behandlung mit einer zugelassenen und verf�
 (4) Für Arzneispezialitäten, die Dentalarzneimittel sind und sich ausschließlich in der Farbe unterscheiden, ist, sofern der jeweilige Farbstoff keinen Einfluss auf die Wirksamkeit, Haltbarkeit oder Verträglichkeit der Arzneispezialität haben kann, ein einziger Antrag ausreichend.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40143510","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 9a","id":"NOR40148009","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **Zulassungsunterlagen**
 § 9a. (1) Einem Antrag auf Zulassung sind beizufügen:
@@ -308,10 +317,11 @@ benötigt wird und der Erfolg dieser Behandlung mit einer zugelassenen und verf�
 - 5. Angaben über das Herstellungsverfahren,
 - 6. Entwurf der vorgesehenen Kennzeichnung gemäß § 17 (Mock-up),
 - 7. Entwurf der vorgesehenen Gebrauchsinformation gemäß § 16,
-- 8. Fachinformation (Zusammenfassung der Produkteigenschaften - SmPC) gemäß § 15,
+- 8. Fachinformation (Zusammenfassung der Produkteigenschaften SmPC) gemäß § 15,
 - 9. auf Verlangen der Behörde ein Muster der Außenverpackung,
 - 10. Gründe für etwaige Vorsichts- und Sicherheitsmaßnahmen bei der Lagerung der Arzneispezialität, ihrer Verabreichung an Patienten und der Beseitigung der Abfallprodukte (zusammen mit einer Angabe potentieller Risken, die die Arzneispezialität für die Umwelt darstellt),
 - 11. Angaben über die vorgesehenen Kontrollen im Rahmen der Herstellung,
+- 11a. bei Humanarzneispezialitäten eine schriftliche Bestätigung des Herstellers, dass er durch Audits die Einhaltung der Guten Herstellungspraxis für Wirkstoffe durch den Wirkstoffhersteller vor Ort überprüft und festgestellt hat; die Bestätigung muss auch das Datum der Audits enthalten,
 - 12. vollständig ausgearbeitete, reproduzierbare Analysen- und Standardisierungsvorschriften für Ausgangs- und Zwischenprodukte und für das Endprodukt, gegebenenfalls ein vollständig ausgearbeitetes, reproduzierbares analytisches Nachweisverfahren zur Feststellung von Rückständen,
 - 13. Angabe der Qualitätskriterien der verwendeten Bestandteile der Arzneispezialität,
 - 14. eine Erklärung, dass die zur Durchführung fachlicher Untersuchungen erforderlichen Substanzproben auf behördliche Anforderung bereitgestellt werden,
@@ -369,9 +379,9 @@ anzuschließen.
 (2) Für homöopathische Arzneispezialitäten, die durch Verdünnung von nur einem Stoff hergestellt werden, ist für den Stoff und seine Verdünnungen ein einziger Antrag ausreichend.
 
 ## § 9c
-<!-- {"label":"§ 9c","id":"NOR40071210","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 9c","id":"NOR40148010","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
-§ 9c. Einem Antrag auf Zulassung einer Arzneispezialität, die einer Monographie des Arzneibuchs im Sinne des § 1 des Arzneibuchgesetzes entspricht, jedoch nicht die Voraussetzungen des § 7 Abs. 2 erfüllt und nicht in § 7 Abs. 9 genannt ist, müssen Unterlagen gemäß § 9a Abs. 1 Z 8, 12 bis 15, 18 bis 21, 24 bis 27 und 29 bis 31 nicht beigefügt werden. Unterlagen gemäß § 9a Abs. 1 Z 5 und 11 müssen dem Antrag nur dann beigefügt werden, wenn bei der Herstellung und Prüfung andere Methoden angewandt oder andere Geräte benützt werden, als im Arzneibuch beschrieben sind.
+§ 9c. Einem Antrag auf Zulassung einer Arzneispezialität, die einer Monographie des Arzneibuchs im Sinne des § 1 des Arzneibuchgesetzes 2012 entspricht, jedoch nicht die Voraussetzungen des § 7 Abs. 2 erfüllt, nicht in § 7 Abs. 9 genannt ist und nicht einer Registrierung gemäß § 12 unterliegt, müssen Unterlagen gemäß § 9a Abs. 1 Z 8, 12 bis 15, 18 bis 21, 24 bis 27 und 29 bis 31 nicht beigefügt werden. Unterlagen gemäß § 9a Abs. 1 Z 5 und 11 müssen dem Antrag nur dann beigefügt werden, wenn bei der Herstellung und Prüfung andere Methoden angewandt oder andere Geräte benützt werden, als im Arzneibuch beschrieben sind.
 
 ## § 9d
 <!-- {"label":"§ 9d","id":"NOR40107344","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
@@ -704,7 +714,7 @@ Weitere Angaben sind zulässig, soweit sie mit der Verabreichung der Arzneispezi
 (2) Die Gebrauchsinformation hat die Ergebnisse der Zusammenarbeit mit Patienten-Zielgruppen widerzuspiegeln. Der Bundesminister für Gesundheit und Frauen kann durch Verordnung nähere Regelungen zur Sicherung der Lesbarkeit, Klarheit und Benutzerfreundlichkeit der Gebrauchsinformation erlassen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40107360","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40148011","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **Kennzeichnung**
 § 17. (1) Arzneispezialitäten, die gemäß § 7 der Zulassung oder gemäß § 11a der Registrierung unterliegen, dürfen, sofern es sich nicht um radioaktive Arzneispezialitäten handelt, nur in Verkehr gebracht werden, wenn auf der Außenverpackung und der Primärverpackung folgende Angaben in deutscher Sprache enthalten sind:
@@ -740,7 +750,7 @@ zu enthalten.
 - 10. Dentalarzneimitteln einen Hinweis darauf, dass es sich um Dentalarzneimittel handelt.
 (4) Die Kennzeichnung traditioneller pflanzlicher Arzneispezialitäten hat zusätzlich zu den Angaben gemäß Abs. 1 und 3 den Hinweis zu enthalten, dass das Produkt eine traditionelle pflanzliche Arzneispezialität zur Verwendung für ein bestimmtes Anwendungsgebiet oder bestimmte Anwendungsgebiete ausschließlich auf Grund langjähriger Anwendung ist und dass der Verbraucher einen Arzt, gegebenenfalls Zahnarzt, konsultieren sollte, wenn die Symptome bei Anwendung der Arzneispezialität weiter bestehen oder andere als in der Gebrauchsinformation erwähnte Nebenwirkungen auftreten; sofern das Bundesamt für Sicherheit im Gesundheitswesen dies bei der Registrierung verlangt, ist auch die Art der betreffenden Tradition anzugeben.
 (5) Die Außenverpackung der Arzneispezialität muss zusätzlich zu den in den Abs. 1 bis 4 genannten Angaben den Namen der Arzneispezialität und die Stärke in Braille-Schrift enthalten. Der Bundesminister für Gesundheit und Frauen kann im Hinblick auf die Sicherheit der Patienten durch Verordnung Regelungen über die Art und die nähere Ausgestaltung der im ersten Satz genannten Kennzeichnungspflicht erlassen.
-(6) Die Abs. 1, 2, 3 und 5 gelten vorbehaltlich der Z 1 dieses Absatzes nicht für radioaktive Arzneispezialitäten. Diese müssen durch folgende Angaben gekennzeichnet sein:
+(6) Die Abs. 1 bis 3, 5 und 5a gelten vorbehaltlich der Z 1 dieses Absatzes nicht für radioaktive Arzneispezialitäten. Diese müssen durch folgende Angaben gekennzeichnet sein:
 - 1. Die Kennzeichnung auf der Abschirmung muss die Angaben gemäß Abs. 1 enthalten. Außerdem hat die Kennzeichnung auf der Abschirmung die auf den Phiolen verwendeten Kodierungen im Klartext zu erklären und gegebenenfalls zu einem gegebenen Zeitpunkt und Datum die Radioaktivitätsmenge pro Dosis oder pro Phiole und die Zahl der Kapseln oder bei Flüssigkeiten die Menge der Milliliter in dem Container anzugeben.
 - 2. Auf Phiolen sind die nachstehenden Angaben aufzuführen:
   - a) Name oder Code des Arzneimittels mit der Bezeichnung oder der chemischen Formel des Radionuklids,
@@ -750,8 +760,8 @@ zu enthalten.
   - e) Menge der Radioaktivität gemäß Z 1.
 - 3. Die Außenverpackung und der Container von Arzneimitteln, die Radionuklide enthalten, sind gemäß den Bestimmungen über den Transport gefährlicher Güter zu kennzeichnen.
 (7) Die Primärverpackung in Form von Blisterpackungen muss zumindest durch die Kurzbezeichnung des Namens und des Zulassungsinhabers sowie der Chargennummer und des Verfalldatums gekennzeichnet sein. Dabei muss sichergestellt sein, dass der Name bis zur Entnahme der letzten Darreichungseinheit lesbar ist.
-(8) Kleine Primärverpackungen müssen - sofern eine Außenverpackung vorhanden ist - nur mit den Angaben gemäß Abs. 1 Z 1, 7, 10, 13 und Inhalt nach Gewicht, Volumen oder Dosierungseinheiten, und der Kurzbezeichnung des Zulassungsinhabers gekennzeichnet sein. Die Angabe des Namens muss die Darreichungsform nicht beinhalten, wenn dadurch die Arzneimittelsicherheit nicht beeinträchtigt wird.
-(9) Der Bundesminister für Gesundheit und Frauen kann, wenn dies aus Gründen der Zweckmäßigkeit, insbesondere im Hinblick auf die Art der Arzneispezialität, deren Primär- oder Außenverpackung geboten und es mit den Grundsätzen der Arzneimittelsicherheit vereinbar ist, unter Bedachtnahme auf die Erfordernisse des Schutzes der Gesundheit von Mensch oder Tier durch Verordnung für bestimmte Arten von Arzneispezialitäten Ausnahmen von den Kennzeichnungserfordernissen der Abs. 1 bis 5 und des § 17a Abs. 1 sowie bei Bedarf darüber hinausgehende Kennzeichnungserfordernisse erlassen.
+(8) Kleine Primärverpackungen müssen sofern eine Außenverpackung vorhanden ist nur mit den Angaben gemäß Abs. 1 Z 1, 7, 10, 13 und Inhalt nach Gewicht, Volumen oder Dosierungseinheiten, und der Kurzbezeichnung des Zulassungsinhabers gekennzeichnet sein. Die Angabe des Namens muss die Darreichungsform nicht beinhalten, wenn dadurch die Arzneimittelsicherheit nicht beeinträchtigt wird.
+(9) Der Bundesminister für Gesundheit und Frauen kann, wenn dies aus Gründen der Zweckmäßigkeit, insbesondere im Hinblick auf die Art der Arzneispezialität, deren Primär- oder Außenverpackung geboten und es mit den Grundsätzen der Arzneimittelsicherheit vereinbar ist, unter Bedachtnahme auf die Erfordernisse des Schutzes der Gesundheit von Mensch oder Tier durch Verordnung für bestimmte Arten von Arzneispezialitäten Ausnahmen von den Kennzeichnungserfordernissen der Abs. 1 bis 5a und des § 17a Abs. 1 sowie bei Bedarf darüber hinausgehende Kennzeichnungserfordernisse erlassen.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40071229","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
@@ -802,11 +812,12 @@ einen Bescheid zu erlassen.
 (5) Betrifft die Anmeldung zur Registrierung eine traditionelle pflanzliche Arzneispezialität, für die vom Ausschuss für pflanzliche Arzneimittel eine gemeinschaftliche Pflanzenmonographie nach Artikel 16h Abs. 3 der Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, erstellt wurde, oder einen pflanzlichen Stoff, eine pflanzliche Zubereitung oder eine Kombination davon, die in der Liste pflanzlicher Stoffe, pflanzlicher Zubereitungen oder Kombinationen davon zur Verwendung in traditionellen pflanzlichen Arzneimitteln gemäß Artikel 16f Abs. 1 der Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, enthalten ist, so gelten Abs. 1 und 2.
 
 ## § 18b
-<!-- {"label":"§ 18b","id":"NOR40143517","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 18b","id":"NOR40148012","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 § 18b. (1) Zuständige nationale Behörde im Sinn der Verordnung (EG) Nr. 726/2004 ist das Bundesamt für Sicherheit im Gesundheitswesen.
 (2) Zuständige nationale Behörde im Sinne der Verordnung (EG) Nr. 1901/2006 des Europäischen Parlaments und des Rates vom 12. Dezember 2006 über Kinderarzneimittel und zur Änderung der Verordnung (EWG) Nr. 1768/92, der Richtlinien 2001/20/EG und 2001/83/EG sowie der Verordnung (EG) Nr. 726/2004 ist das Bundesamt für Sicherheit im Gesundheitswesen.
 (3) Gelangt das Bundesamt für Sicherheit im Gesundheitswesen im Verfahren über die Zulassung oder die Änderung der Zulassung einer Arzneispezialität zum Schluss, dass die vorgelegten Unterlagen nicht mit dem vom Pädiatrieausschuss der Agentur gebilligten pädiatrischen Prüfkonzept übereinstimmen, so ist dies mit Bescheid festzustellen. Gegebenenfalls ist dabei eine Stellungnahme des Pädiatrieausschusses nach Artikel 23 der Verordnung (EG) Nr. 1901/2006 zu berücksichtigen.
+(4) Zuständige nationale Behörde im Sinne der Verordnung (EG) Nr. 1394/2007 des Europäischen Parlaments und des Rates vom 13. November 2007 über Arzneimittel für neuartige Therapien und zur Änderung der Richtlinie 2001/83/EG ist das Bundesamt für Sicherheit im Gesundheitswesen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40143518","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
@@ -1484,7 +1495,7 @@ betrieben werden.
 (4) Laienwerbung muss nicht den Anforderungen des Abs. 2 entsprechen, wenn die Werbung ausschließlich aus dem Namen einer Arzneispezialität (Erinnerungswerbung) besteht, es sei denn, es handelt sich um Werbung für Arzneispezialitäten, die der sportlichen Leistungssteigerung dienen. Der Hinweis gemäß Abs. 2 Z 3 ist aufzunehmen, sofern die Erinnerungswerbung über Plakate, Inserate oder akustische oder audiovisuelle Medien erfolgt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40071255","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 53","id":"NOR40148013","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 § 53. (1) Laienwerbung darf keine Elemente enthalten, die
 - 1. bildliche Darstellungen im Zusammenhang mit Angehörigen der Heilberufe oder Einrichtungen des Gesundheitswesens aufweisen,
@@ -1495,11 +1506,11 @@ betrieben werden.
 - 6. ausschließlich oder hauptsächlich für Kinder bestimmt sind,
 - 7. sich auf eine Empfehlung von Wissenschaftlern, im Gesundheitswesen tätigen Personen oder Personen beziehen, die auf Grund ihrer Bekanntheit zum Arzneimittelverbrauch anregen könnten,
 - 8. das Arzneimittel einem Lebensmittel, einem kosmetischen Mittel oder anderen Gebrauchsgütern gleichsetzen,
-- 9. nahelegen, die Sicherheit oder Wirksamkeit des Arzneimittels sei darauf zurückzuführen, dass es sich um ein “Naturprodukt” handle,
+- 9. nahelegen, die Sicherheit oder Wirksamkeit des Arzneimittels sei darauf zurückzuführen, dass es sich um ein „Naturprodukt“ handle,
 - 10. durch eine ausführliche Beschreibung oder Darstellung der Anamnese zu einer falschen Selbstdiagnose verleiten könnten,
 - 11. sich in missbräuchlicher, besorgniserregender oder irreführender Weise auf Genesungsbescheinigungen beziehen,
 - 12. in missbräuchlicher, besorgniserregender oder irreführender Weise bildliche Darstellungen der Veränderungen des menschlichen oder tierischen Körpers aufgrund von Krankheiten oder Schädigungen oder der Wirkung eines Arzneimittels im menschlichen Körper oder in Körperteilen verwenden,
-- 13. darauf hinwirken, Arzneimittel im Versandhandel zu beziehen.
+- 13. darauf hinwirken, rezeptpflichtige Arzneimittel im Fernabsatz zu beziehen.
 (2) Laienwerbung darf einen Hinweis auf die Zulassung oder Registrierung enthalten, sofern dabei ausschließlich auf die Tatsache der Zulassung oder Registrierung Bezug genommen wird und ein solcher Hinweis nicht dazu geeignet ist, bei Verbrauchern eine falsche Vorstellung im Hinblick auf Sicherheit und Wirksamkeit der betreffenden Arzneispezialität hervorzurufen.
 (3) Die Abgabe von Mustern oder Proben von Arzneimitteln oder von Gutscheinen dafür ist unzulässig. Ebenso ist die Durchführung von Gewinnspielen unzulässig, sofern diese in einem Zusammenhang mit der Abgabe von Arzneimitteln stehen.
 
@@ -1562,7 +1573,7 @@ Dabei ist insbesondere Bedacht zu nehmen, dass jeglicher Anschein der unsachlich
 (2) Wird bei einer Kontrolle gemäß Abs. 1 festgestellt, oder erhält das Bundesamt für Sicherheit im Gesundheitswesen sonst davon Kenntnis, dass gegen die Bestimmungen dieses Abschnittes verstoßen wird, so hat es alle Maßnahmen zu verfügen, die zur Herstellung eines gesetzeskonformen Zustands erforderlich sind.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40107420","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 57","id":"NOR40148014","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **VI. ABSCHNITT**
 **Vertrieb**
@@ -1578,6 +1589,7 @@ Dabei ist insbesondere Bedacht zu nehmen, dass jeglicher Anschein der unsachlich
   - c) zur Aufrechterhaltung der Arzneimittelversorgung im Inland, wenn dies im Zusammenhang mit einer Katastrophe, terroristischen Bedrohung, kriegerischen Auseinandersetzung oder einer Pandemie unbedingt erforderlich ist,
 - 5a. Unternehmen und Organisationen, die der Aufrechterhaltung der Grundversorgung der Bevölkerung dienen und die auf der Grundlage eines zwischen dem Bund oder einem Land und einem Hersteller, Depositeur oder Arzneimittel-Großhändler abgeschlossenen Vertrags über die Sicherstellung der Aufrechterhaltung der Arzneimittelversorgung im Zusammenhang mit einer Pandemie, kriegerischen Auseinandersetzung oder terroristischen Bedrohung ihrerseits Einzelverträge zum direkten Ankauf eines Arzneimittels für den Bedarf der eigenen Mitarbeiter abgeschlossen haben,
 - 6. Einrichtungen des Österreichischen Bundesheeres, die der Arzneimittelversorgung des Bundesheeres dienen,
+- 6a. das Bundesministerium für Inneres, die ihm nachgeordneten Behörden und Betreuungseinrichtungen zur Notfallversorgung, Vorsorge und Betreuung von Einsätzen, sofern diese die Arzneimittel zur Erfüllung ihrer Aufgaben benötigen,
 - 7. Einrichtungen, die vorläufige gerichtliche Verwahrungen beziehungsweise Anhaltungen, gerichtliche Freiheitsstrafen beziehungsweise mit Freiheitsentziehung verbundene vorbeugende gerichtliche Maßnahmen vollziehen, sofern diese Arzneimittel zur Erfüllung ihrer Aufgaben benötigen,
 - 8. wissenschaftliche Institute und Untersuchungsanstalten der Gebietskörperschaften und der Universitäten und die Österreichische Agentur für Gesundheit und Ernährungssicherheit, sofern diese Arzneimittel zur Erfüllung ihrer Aufgaben benötigen, und
 - 9. organisierte Notarztdienste, sofern es sich um Suchtmittel handelt, die diese für ihre notärztliche Tätigkeit benötigen.
@@ -1619,11 +1631,11 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 (3) Über die Empfänger von unverkäuflichen Ärztemustern sowie über Art, Umfang und Zeitpunkt der Abgabe derselben sind Nachweise zu führen und auf Verlangen dem Bundesamt für Sicherheit im Gesundheitswesen vorzulegen. Der Bundesminister hat durch Verordnung nähere Bestimmungen über Art und Form der Nachweise zu erlassen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40071265","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 59","id":"NOR40148015","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **Abgabe im Kleinen**
 § 59. (1) Arzneimittel dürfen nur durch Apotheken abgegeben werden, sofern in den §§ 57 und 58 oder im folgenden nichts anderes bestimmt ist.
-(2) Apothekeneigene Arzneispezialitäten dürfen nur durch die Apotheke abgegeben werden, in der sie ganz oder überwiegend hergestellt werden und deren Betreiber Zulassungsinhaber dieser apothekeneigenen Arzneispezialität ist.
+(2) Apothekeneigene Arzneispezialitäten dürfen nur durch die Apotheke abgegeben werden, in der sie ganz oder überwiegend hergestellt werden und deren Betreiber Registrierungsinhaber dieser apothekeneigenen Arzneispezialität ist.
 (3) Der Bundesminister für Gesundheit und Frauen hat im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit durch Verordnung jene Arzneimittel zu bestimmen, die selbst bei einer nach den Erfahrungen des täglichen Lebens vorhersehbaren nicht bestimmungsgemäßen Verwendung keine Gefährdung der Gesundheit oder des Lebens von Mensch oder Tier besorgen lassen und daher durch Drogisten oder durch Gewerbetreibende, die gemäß Gewerbeordnung 1994 zur Herstellung von Arzneimitteln berechtigt sind, abgegeben werden dürfen.
 (4) Soweit es sich bei Arzneimitteln gemäß Abs. 3 um Kontaktlinsenflüssigkeiten handelt, dürfen diese auch durch Gewerbetreibende abgegeben werden, die gemäß der Gewerbeordnung 1994 zum Kleinhandel mit Kontaktlinsen und der Anpassung von Kontaktlinsen berechtigt sind.
 (5) Arzneispezialitäten, die ausschließlich wirksame Bestandteile enthalten, die in einer Verordnung gemäß Abs. 3 angeführt sind, dürfen gemäß Abs. 3 und 4 abgegeben werden, es sei denn, das Bundesamt für Sicherheit im Gesundheitswesen bestimmt durch Bescheid, daß diese wegen einer Gefährdungsmöglichkeit, die sich aufgrund der besonderen Zusammensetzung oder einer bestimmten Indikation ergibt, im Kleinverkauf den Apotheken vorbehalten ist.
@@ -1631,7 +1643,23 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 (7) Die Abs. 1 bis 6 gelten nicht für Arzneimittel im Sinne des § 7 Abs. 4.
 (7a) Wenn es sich um Arzneispezialitäten für Tiere, die zur äußeren Anwendung an der Haut bestimmt sind, oder um Arzneispezialitäten für Bienen handelt, kann auf Grund der besonderen Zusammensetzung oder der vorgesehenen Indikationen dieser Arzneispezialitäten über Antrag des Zulassungsinhabers das Bundesamt für Sicherheit im Gesundheitswesen durch Bescheid eine Abgabe außerhalb von Apotheken und Drogerien vorsehen. Ein solcher Bescheid ist zu widerrufen, wenn nachträglich bekannt wird, dass die Voraussetzungen hierfür nicht gegeben sind.
 (8) Medizinische Gase dürfen auch durch Gewerbetreibende abgegeben werden, die gemäß der Gewerbeordnung 1994 zur Abgabe von komprimierten technischen Gasen im Kleinverkauf berechtigt sind.
-(9) Die Abgabe von Arzneimitteln in Selbstbedienung oder durch Versandhandel ist verboten.
+(9) Die Abgabe von Arzneimitteln in Selbstbedienung oder durch Fernabsatz ist verboten.
+(10) Das Fernabsatzverbot gemäß Abs. 9 gilt nicht für in Österreich zugelassene oder registrierte nicht rezeptpflichtige Humanarzneispezialitäten, die im Wege des Fernabsatzes
+- 1. (Anm.: tritt ein Jahr nach der Veröffentlichung der Durchführungsrechtsakte der Europäischen Kommission gemäß Art. 85c Abs. 3 der Richtlinie 2001/83/EG im Amtsblatt der Europäischen Union in Kraft (vgl. § 94i Abs. 3).)
+- 2. nach Österreich durch Apotheken einer anderen EWR-Vertragspartei, die nach den dort geltenden Rechtsvorschriften dazu befugt sind,
+abgegeben werden.
+(11) Das Fernabsatzverbot gemäß Abs. 9 gilt nicht für Humanarzneispezialitäten, die den nationalen Rechtsvorschriften einer anderen EWR-Vertragspartei entsprechen, sofern diese dort nicht rezeptpflichtig sind, die im Wege des Fernabsatzes durch öffentliche Apotheken in das Gebiet dieser EWR-Vertragspartei abgegeben werden.
+
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR40148025","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+
+**Fernabsatz**
+§ 59a. (1) bis (4) (Anm.: Abs. 1 bis 4 treten ein Jahr nach der Veröffentlichung der Durchführungsrechtsakte der Europäischen Kommission gemäß Art. 85c Abs. 3 der Richtlinie 2001/83/EG im Amtsblatt der Europäischen Union in Kraft (vgl. § 94 Abs. 3).)
+(5) Humanarzneispezialitäten, die durch Fernabsatz abgegeben werden, dürfen nur in einer dem üblichen persönlichen Bedarf entsprechenden Menge versendet werden, und sind
+- 1. so zu verpacken, transportieren und auszuliefern, dass ihre Qualität und Wirksamkeit nicht beeinträchtigt wird, und
+- 2. nachweislich der Person auszufolgen, die vom Auftraggeber der Bestellung der jeweiligen öffentlichen Apotheke mitgeteilt wurde.
+(6) Im Rahmen des Bestellvorgangs hat eine Beratung auch über allfällige Wechselwirkungen zu erfolgen, wobei nach Maßgabe der technischen Verfügbarkeit auch die e-Medikation gemäß § 16a Gesundheitstelematikgesetz 2012, BGBl. I Nr. 111/2012, zu nutzen ist. Der Bundesminister für Gesundheit hat durch Verordnung nähere Regelungen zu treffen, um ab der technischen Verfügbarkeit auch den Bezug von Arzneimitteln im Wege des Fernabsatzes in die e-Medikation gemäß § 16a Gesundheitstelematikgesetz 2012 einzubeziehen.
+(7) Der Bundesminister für Gesundheit hat unter Bedachtnahme auf die Arzneimittelsicherheit durch Verordnung nähere Bestimmungen hinsichtlich der Anforderungen an die Abgabe von Humanarzneispezialitäten durch Fernabsatz und an deren Versendung, insbesondere über den Bestellvorgang, die Verpackung, den Transport, die Lagerung, die Lieferung, die Abholung, die Sicherstellung der pharmazeutischen Beratung und das Erfordernis eines Qualitätssicherungssystems zu erlassen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40143542","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
@@ -1669,20 +1697,15 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 (3) Bei der Abgabe nach Abs. 1 Z 3 und 4 ist dem Verbraucher oder Anwender ein Begleitpapier zu übergeben, das den Text der Kennzeichnung (§§ 17 und 17a) und der Gebrauchsinformation (§§ 16 und 16a) enthalten muss.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40143543","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 62","id":"NOR40148016","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **VII. ABSCHNITT**
 **Betriebsvorschriften**
 **Betriebsordnung**
-§ 62. (1) Soweit es geboten ist, um die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel und die Versorgung mit Arzneimitteln zu gewährleisten, hat der Bundesminister für Gesundheit und Frauen durch Verordnung Betriebsordnungen für Betriebe, die Arzneimittel herstellen, kontrollieren oder in Verkehr bringen, zu erlassen.
+§ 62. (1) Soweit es geboten ist, um die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel oder Wirkstoffe und die Versorgung mit Arzneimitteln oder Wirkstoffen zu gewährleisten, hat der Bundesminister für Gesundheit durch Verordnung Betriebsordnungen für Betriebe, die Arzneimittel oder Wirkstoffe herstellen, kontrollieren oder in Verkehr bringen, zu erlassen.
 (2) Nicht als Betriebe im Sinne des Abs. 1 gelten
-- 1. öffentliche Apotheken, die Arzneimittel im Rahmen des Apothekenbetriebs gemäß der Apothekenbetriebsordnung 2005, BGBl. II Nr. 65/2005, zuletzt geändert durch BGBl. II Nr. 114/2008, herstellen, kontrollieren oder in Verkehr bringen, es sei denn, die Arzneimittel werden in einer über den Apothekenbetrieb gemäß der Apothekenbetriebsordnung 2005 hinausgehenden Häufigkeit, Anzahl oder Menge abgegeben an
-  - a) öffentliche Apotheken, oder
-  - b) Anstaltsapotheken, oder
-  - c) Krankenanstalten,
-- 2. Anstaltsapotheken, die Arzneimittel im Rahmen des Apothekenbetriebs gemäß der Apothekenbetriebsordnung 2005 herstellen, kontrollieren oder in Verkehr bringen, es sei denn, die Arzneimittel werden in einer über den Apothekenbetrieb gemäß der Apothekenbetriebsordnung 2005 hinausgehenden Häufigkeit, Anzahl oder Menge abgegeben an
-  - a) Anstaltsapotheken, oder
-  - b) Krankenanstalten, außer jeweils an jene, die die Anstaltsapotheke betreibt,
+- 1. Öffentliche Apotheken, die im Rahmen des üblichen Apothekenbetriebs gemäß der Apothekenbetriebsordnung 2005, BGBl. II Nr. 65/2005, in der jeweils geltenden Fassung, Arzneimittel herstellen, kontrollieren oder in Verkehr bringen,
+- 2. Anstaltsapotheken, die im Rahmen des üblichen Apothekenbetriebs gemäß der Apothekenbetriebsordnung 2005 Arzneimittel herstellen, kontrollieren oder in Verkehr bringen,
 - 3. Anstaltsapotheken hinsichtlich der Herstellung von Prüfpräparaten, soweit es sich um das Umfüllen einschließlich des Abfüllens, das Abpacken und das Kennzeichnen handelt, und die Prüfpräparate zur Anwendung in einer Krankenanstalt bestimmt sind,
 - 4. öffentliche Apotheken hinsichtlich der Herstellung von Prüfpräparaten, soweit es sich um das Umfüllen einschließlich des Abfüllens, das Abpacken und das Kennzeichnen handelt, und die Prüfpräparate zur Anwendung in der von der öffentlichen Apotheke belieferten Krankenanstalt gemäß § 20 des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, zuletzt geändert durch BGBl. I Nr. 49/2008, bestimmt sind,
 - 5. ärztliche und tierärztliche Hausapotheken,
@@ -1690,10 +1713,18 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 - 7. Betriebe, die gemäß § 59 Abs. 3, 4, 7a und 8 zur Abgabe von Arzneimitteln berechtigt sind,
 - 8. nuklearmedizinische Institutionen oder Laboratorien, die radioaktive Arzneimittel ausschließlich zum Zwecke der unmittelbaren Anwendung an Patienten herstellen oder diese Arzneimittel an Inhaber einer Bewilligung für den Umgang mit radioaktiven Stoffen gemäß dem Strahlenschutzgesetz, BGBl. Nr. 227/1969, zuletzt geändert durch BGBl. I Nr. 13/2006, abgeben, und
 - 9. Sanitätseinrichtungen des Bundesheeres, in denen für die ärztliche Versorgung von Angehörigen des Bundesheeres Arzneimittel hergestellt werden.
+(2a) Sofern öffentliche Apotheken Arzneimittel über den üblichen Apothekenbetrieb hinaus an andere öffentliche Apotheken, an Anstaltsapotheken oder an Krankenanstalten abgeben, bedürfen diese einer entsprechenden Bewilligung gemäß § 63 Abs. 1. Dies gilt auch für Anstaltsapotheken, die Arzneimittel an andere Anstaltsapotheken oder Krankenanstalten, außer an jene, die die jeweilige Anstaltsapotheke betreibt, abgeben.
+(2b) Bei der Neuverblisterung von Arzneimitteln ist eine Betriebsbewilligung gemäß § 63 Abs. 1 für öffentliche Apotheken oder Anstaltsapotheken erforderlich, sofern die neuverblisterten Arzneimittel an eine über den üblichen Apothekenbetrieb hinausgehende Anzahl von Personen abgegeben werden.
+(2c) Bei der Beurteilung der Überschreitung des üblichen Apothekenbetriebs gemäß Abs. 2a und 2b ist – sofern zutreffend – insbesondere zu prüfen:
+- 1. das Produktions- und Distributionsvolumen der Arzneimittel,
+- 2. das Gefährdungspotential des Herstellungsprozesses,
+- 3. die Häufigkeit der Lieferungen der Arzneimittel, und
+- 4. die Anzahl der mit neuverblisterten Arzneimitteln durchschnittlich versorgten Personen pro Jahr.
+Das Bundesamt für Sicherheit im Gesundheitswesen hat unter Bedachtnahme auf die Arzneimittelsicherheit und die fachliche und personelle Ausstattung einer öffentlichen Apotheke oder Anstaltsapotheke durch Verordnung nähere Regelungen für die Prüfung und Bewertung der Kriterien gemäß Z 1 bis 4 zu erlassen. Die Verordnung ist auf der Homepage des Bundesamtes für Sicherheit im Gesundheitswesen kundzumachen. Das Bundesamt für Sicherheit im Gesundheitswesen hat bei Überschreitung des üblichen Apothekenbetriebs dies mit Bescheid festzustellen.
 (3) Die Verordnung gemäß Abs. 1 hat insbesondere nähere Bestimmungen zu enthalten über
-- 1. Herstellen und Inverkehrbringen von Arzneimitteln,
-- 1a. Personalausstattung und -qualifikation,
-- 2. Art und Umfang der Kontrolle von Arzneimitteln, wie Führung eines Kontrollabors,
+- 1. Herstellen, Inverkehrbringen, Einfuhr und Ausfuhr von Arzneimitteln oder Wirkstoffen,
+- 1a. Personalausstattung und qualifikation,
+- 2. Art und Umfang der Kontrolle von Arzneimitteln oder Wirkstoffen, wie Führung eines Kontrolllabors,
 - 3. Anforderungen an die Hygiene,
 - 4. Beschaffenheit, Größe, Ausstattung, Widmung und Lage der Betriebsräume sowie deren Einrichtung,
 - 5. Beschaffenheit der technischen Ausrüstung,
@@ -1704,6 +1735,7 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 - 10. Dienstbereitschaft für Arzneimittel-Großhändler und Arzneimittel-Vollgroßhändler,
 - 11. Lager- und Vorratshaltung sowie Transport,
 - 12. Rücknahme, Kennzeichnung, Aussonderung oder Vernichtung von nicht verkehrsfähigen Arzneimitteln.
+(3a) In der Verordnung gemäß Abs. 1 kann der Bundesminister für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen zur Umsetzung unionsrechtlicher Vorschriften zollamtliche Überwachungsmaßnahmen bei der Einfuhr und Ausfuhr von Wirkstoffen erlassen, um sicherzustellen, dass diese der Guten Herstellungs- und Vertriebspraxis für Wirkstoffe entsprechen. Dabei kann auch vorgesehen werden, welche Wirkstoffe im Sinne der Verordnung (EWG) Nr. 2658/87 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 256 vom 07. 09. 1987 S 1, zuletzt geändert durch die Durchführungsverordnung (EU) Nr. 155/2012, ABl. Nr. L 50 vom 23.02.2012 S. 1, für die Überwachung durch die Zollämter in Frage kommen.
 (4) Der Bundesminister für Gesundheit und Frauen kann weiters durch Verordnung nähere Bestimmungen hinsichtlich der Anforderungen an Arzneimittel-Vollgroßhändler erlassen, insbesondere hinsichtlich der ausreichenden Lagerhaltung, Sortimentgestaltung, Versorgungsbereitschaft, Versorgungsintensität, Versorgungsregelmäßigkeit und Betriebspflichten unter Berücksichtigung des zu versorgenden Gebietes. Dabei kann auch ein Verfahren zu deren Anerkennung vorgesehen werden.
 
 ## § 62a
@@ -1726,10 +1758,10 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 (2) Die Verordnung gemäß Abs. 1 hat im Hinblick auf ein hohes Gesundheitsschutzniveau für Spender und Empfänger insbesondere die Anforderungen an die personelle Ausstattung sowie die Qualitäts- und Sicherheitsanforderungen zu regeln.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40071268","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 63","id":"NOR40148017","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **Bewilligung**
-§ 63. (1) In Betrieben im Sinne des § 62 Abs. 1 dürfen das Herstellen, das Inverkehrbringen und die Kontrolle von Arzneimitteln erst auf Grund einer Bewilligung des Bundesamtes für Sicherheit im Gesundheitswesen aufgenommen werden.
+§ 63. (1) In Betrieben im Sinne des § 62 Abs. 1 dürfen das Herstellen, das Inverkehrbringen und die Kontrolle von Arzneimitteln oder von Arzneimitteln und Wirkstoffen erst auf Grund einer Bewilligung des Bundesamtes für Sicherheit im Gesundheitswesen aufgenommen werden.
 (2) Dem Antrag auf Erteilung der Bewilligung sind alle zur Beurteilung des Vorliegens der Voraussetzungen gemäß § 64 Abs. 1 erforderlichen Unterlagen, insbesondere über
 - 1. Art, Umfang sowie Ort der beabsichtigten Tätigkeit,
 - 2. Beschaffenheit, Größe, Ausstattung, Widmung und Lage der Betriebsräume sowie deren Einrichtung,
@@ -1739,54 +1771,76 @@ anzuschließen.
 (3) Das Bundesamt für Sicherheit im Gesundheitswesen hat über Anträge gemäß Abs. 2 innerhalb von 90 Tagen nach Einlangen des Antrages zu entscheiden.
 (4) Das Bundesamt für Sicherheit im Gesundheitswesen kann vom Antragsteller ergänzende Angaben hinsichtlich der Unterlagen gemäß Abs. 2 verlangen. In diesem Fall wird die Frist gemäß Abs. 3 bis zum Eingang der zusätzlichen Informationen gehemmt.
 
-## § 64
-<!-- {"label":"§ 64","id":"NOR40071269","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+## § 63a
+<!-- {"label":"§ 63a","id":"NOR40148026","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
-§ 64. (1) Die Bewilligung gemäß § 63 Abs. 1 ist zu erteilen, wenn der Betriebsordnung entsprochen wird und auf Grund der Ausstattung die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel gewährleistet ist.
+§ 63a. (1) Betriebe gemäß § 62 Abs. 1, die ausschließlich Wirkstoffe herstellen, in Verkehr bringen oder kontrollieren, haben beim Bundesamt für Sicherheit im Gesundheitswesen mindestens 60 Tage vor dem beabsichtigten Beginn ihrer Tätigkeit einen Antrag auf Erteilung einer Bewilligung zu stellen. Dem Antrag sind Unterlagen beizufügen, die zumindest folgende Angaben zu enthalten haben:
+- 1. Name oder Firmenname und ständige Anschrift,
+- 2. Wirkstoffe, die hergestellt, in Verkehr gebracht oder kontrolliert werden sollen, und
+- 3. Angaben über die Räumlichkeiten und die technische Ausrüstung.
+(2) Das Bundesamt für Sicherheit im Gesundheitswesen kann auf Grund einer Risikobewertung eine Betriebsüberprüfung beim Antragsteller durchführen. Sofern das Bundesamt für Sicherheit im Gesundheitswesen dem Antragsteller binnen 60 Tagen ab Eingang der Unterlagen gemäß Abs. 1 eine Betriebsüberprüfung ankündigt, darf die Tätigkeit erst nach Bewilligung des Bundesamtes für Sicherheit im Gesundheitswesen aufgenommen werden. Äußert sich das Bundesamt für Sicherheit im Gesundheitswesen nicht innerhalb von 60 Tagen, so gilt der Antrag als bewilligt. Wenn die Voraussetzungen für eine Bewilligung nicht erfüllt sind, hat das Bundesamt für Sicherheit im Gesundheitswesen dies mit Bescheid festzustellen.
+(3) Alle Änderungen, die sich auf die Qualität oder Unbedenklichkeit der hergestellten, in Verkehr gebrachten oder kontrollierten Wirkstoffe auswirken können, bedürfen einer Bewilligung des Bundesamtes für Sicherheit im Gesundheitswesen.
+(4) Die §§ 64 bis 66a, 67 Abs. 1 hinsichtlich der periodischen Überprüfung, 69 und 71 gelten für Betriebe gemäß Abs. 1 sinngemäß.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR40148018","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+
+§ 64. (1) Die Bewilligung gemäß § 63 Abs. 1 ist zu erteilen, wenn der Betriebsordnung entsprochen wird und auf Grund der Ausstattung die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel oder Wirkstoffe gewährleistet ist.
 (2) Das Bundesamt für Sicherheit im Gesundheitswesen kann auch einen Probebetrieb anordnen, wenn dies zur Beurteilung des Vorliegens der Voraussetzungen im Sinne des Abs. 1 erforderlich ist.
-(3) Die Bewilligung ist erforderlichenfalls unter Vorschreibung solcher Auflagen zu erteilen, deren Erfüllung die für den Schutz der Gesundheit und des Lebens von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel gewährleisten soll.
+(3) Die Bewilligung ist erforderlichenfalls unter Vorschreibung solcher Auflagen zu erteilen, deren Erfüllung die für den Schutz der Gesundheit und des Lebens von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel oder Wirkstoffe gewährleisten soll.
 (4) Das Bundesamt für Sicherheit im Gesundheitswesen kann auch eine eingeschränkte Bewilligung im Sinne des § 63 Abs. 1 erteilen, wenn die Voraussetzungen für die Erteilung einer solchen Bewilligung nur in diesem eingeschränkten Ausmaß vorliegen.
-(5) Das Bundesamt für Sicherheit im Gesundheitswesen hat die Daten über die Bewilligung zur Herstellung von Arzneimitteln gemäß § 63 Abs. 1 oder § 65 Abs. 1 der Agentur zu übermitteln.
+(5) Das Bundesamt für Sicherheit im Gesundheitswesen hat die Daten über die Bewilligung zur Herstellung und zum Inverkehrbringen von Arzneimitteln oder Wirkstoffen gemäß § 63 Abs. 1, § 63a Abs. 2 oder 3 oder § 65 Abs. 1 in die Datenbank der Union gemäß Art. 111 Abs. 6 der Richtlinie 2001/83/EG einzugeben.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40107432","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 65","id":"NOR40148019","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
-§ 65. (1) Wesentliche Änderungen hinsichtlich des Herstellens, des Inverkehrbringens oder der Kontrolle der Arzneimittel, insbesondere in Bezug auf die Angaben gemäß § 63 Abs. 2 Z 1 bis 3, die Auswirkungen auf die Beschaffenheit der Arzneimittel oder das Produktions- oder Vertriebsprogramm haben können, bedürfen einer Bewilligung des Bundesamtes für Sicherheit im Gesundheitswesen im Sinne des § 63 Abs. 1. Das Bundesamt für Sicherheit im Gesundheitswesen hat über einen entsprechenden Antrag innerhalb von 30 Tagen nach Einlangen des Antrages zu entscheiden. Diese Frist kann in Ausnahmefällen bis auf 90 Tage verlängert werden.
+§ 65. (1) Wesentliche Änderungen hinsichtlich des Herstellens, des Inverkehrbringens oder der Kontrolle der Arzneimittel oder Wirkstoffe, insbesondere in Bezug auf die Angaben gemäß § 63 Abs. 2 Z 1 bis 3, die Auswirkungen auf die Beschaffenheit der Arzneimittel oder Wirkstoffe oder das Produktions- oder Vertriebsprogramm haben können, bedürfen einer Bewilligung des Bundesamtes für Sicherheit im Gesundheitswesen im Sinne des § 63 Abs. 1. Das Bundesamt für Sicherheit im Gesundheitswesen hat über einen entsprechenden Antrag innerhalb von 30 Tagen nach Einlangen des Antrages zu entscheiden. Diese Frist kann in Ausnahmefällen bis auf 90 Tage verlängert werden.
 (2) Das Bundesamt für Sicherheit im Gesundheitswesen kann vom Antragsteller ergänzende Angaben hinsichtlich der beantragten Änderung gemäß Abs. 1 verlangen. In diesem Fall werden die Fristen gemäß Abs. 1 bis zum Eingang der zusätzlichen Informationen gehemmt.
 (3) Der Inhaber der Bewilligung gemäß § 63 Abs. 1 oder § 65 Abs. 1 hat alle beabsichtigten Änderungen in Bezug auf die sachkundige Person dem Bundesamt für Sicherheit im Gesundheitswesen im Voraus mitzuteilen. Bei einer unvorhergesehenen Änderung in Bezug auf die sachkundige Person hat die Mitteilung unverzüglich zu erfolgen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40071271","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 66","id":"NOR40148020","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
-§ 66. Ergibt sich nach Erteilung der Bewilligung gemäß § 63 Abs. 1 oder § 65 Abs. 1, dass trotz Einhaltung der vorgeschriebenen Auflagen die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel nicht ausreichend gewährleistet ist, so hat das Bundesamt für Sicherheit im Gesundheitswesen andere oder zusätzliche Auflagen vorzuschreiben.
+§ 66. Ergibt sich nach Erteilung der Bewilligung gemäß § 63 Abs. 1 oder § 65 Abs. 1, dass trotz Einhaltung der vorgeschriebenen Auflagen die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel oder Wirkstoffe nicht ausreichend gewährleistet ist, so hat das Bundesamt für Sicherheit im Gesundheitswesen andere oder zusätzliche Auflagen vorzuschreiben.
 
 ## § 66a
 <!-- {"label":"§ 66a","id":"NOR40071272","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
 
 § 66a. Die Bewilligung gemäß § 63 Abs. 1 oder § 65 Abs. 1 ist zurückzunehmen, wenn nachträglich bekannt wird, dass die Voraussetzungen nicht vorgelegen haben. Sie ist zu widerrufen, wenn die Voraussetzungen nicht mehr gegeben sind. An Stelle des Widerrufs kann auch das gänzliche oder teilweise Ruhen der Bewilligung verfügt werden, wenn der Grund für den Widerruf möglicherweise innerhalb angemessener Zeit durch den Inhaber der Betriebsbewilligung beseitigt werden kann. Das Bundesamt für Sicherheit im Gesundheitswesen hat die anderen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die Schweiz und die Kommission davon unverzüglich in Kenntnis zu setzen.
 
+## § 66b
+<!-- {"label":"§ 66b","id":"NOR40148027","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+
+§ 66b. Die Bewilligung gemäß § 63 Abs. 1 oder § 63a Abs. 2 oder 3 oder § 65 Abs. 1 ist aufzuheben, wenn der Inhaber der Betriebsbewilligung auf diese verzichtet.
+
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40143544","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 67","id":"NOR40148021","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **Betriebsüberprüfung**
-§ 67. (1) Das Bundesamt für Sicherheit im Gesundheitswesen hat Betriebe gemäß § 62 Abs. 1 vor Erteilung einer Bewilligung gemäß § 63 Abs. 1 oder erforderlichenfalls vor Erteilung einer Bewilligung gemäß § 65 Abs. 1 und in der Folge periodisch im Hinblick darauf zu überprüfen, ob den Bestimmungen dieses Abschnitts und der auf Grund dieses Abschnitts erlassenen entsprechenden Verordnungen entsprochen wird und die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel gewährleistet ist. Der Bundesminister für Gesundheit und Frauen kann durch Verordnung die Landeshauptmänner ermächtigen, solche Arten von Betrieben im betreffenden Bundesland zu überprüfen, bei denen dies auf Grund der Produktpalette im Hinblick auf die Arzneimittelsicherheit gerechtfertigt erscheint.
+§ 67. (1) Das Bundesamt für Sicherheit im Gesundheitswesen hat Betriebe gemäß § 62 Abs. 1 vor Erteilung einer Bewilligung gemäß § 63 Abs. 1 oder erforderlichenfalls vor Erteilung einer Bewilligung gemäß § 65 Abs. 1 und in der Folge auf Grund einer Risikobewertung periodisch daraufhin zu überprüfen, ob den Bestimmungen dieses Abschnitts oder der auf Grund dieses Abschnitts erlassenen Verordnungen entsprochen wird und die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel oder Wirkstoffe gewährleistet ist. Der Bundesminister für Gesundheit kann durch Verordnung die Landeshauptleute ermächtigen, solche Arten von Betrieben im betreffenden Bundesland zu überprüfen, bei denen dies auf Grund der Produktpalette im Hinblick auf die Arzneimittelsicherheit gerechtfertigt erscheint.
 (1a) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesminister für Gesundheit jährlich bis zum 1. Juli einen risikobasierten Inspektions- und Probenplan über die Durchführung der Betriebsüberprüfungen und über die Kontrollen nach § 76 für das folgende Kalenderjahr zur Genehmigung vorzulegen. Die Genehmigung gilt als erteilt, wenn nicht binnen drei Monaten ab Einlangen Einwände erhoben werden. Das Bundesamt für Sicherheit im Gesundheitswesen hat unter Beachtung des genehmigten Inspektions- und Probenplans vorzugehen und dem Bundesministerium für Gesundheit bis zum 31. März des darauffolgenden Kalenderjahres über den Vollzug zu berichten.
-(2) Die Überprüfungen von Betrieben, die Arzneimittel herstellen oder kontrollieren, sind wenigstens einmal in drei Jahren, von Betrieben, die menschliches Blut oder Blutbestandteile, sofern diese zur Transfusion bestimmt sind, verarbeiten, lagern oder verteilen, einmal in zwei Jahren, von anderen Betrieben wenigstens einmal in fünf Jahren durchzuführen. Sie sind außer bei Gefahr im Verzug oder wenn die begründete Annahme besteht, dass die Wirksamkeit der Amtshandlung dadurch beeinträchtigt wird, vorher anzukündigen. Überprüfungen gemäß Art. 8 der Richtlinie 96/22/EG sind ohne vorherige Ankündigung durchzuführen.
-(3) Der Bundesminister für Gesundheit und Umweltschutz ist ermächtigt, mit den obersten Gesundheitsbehörden jener Staaten, in die Arzneimittel exportiert oder aus denen Arzneimittel importiert werden sollen, Verwaltungsübereinkommen hinsichtlich der Überprüfung der Betriebe, in denen diese Arzneimittel hergestellt werden, der gegenseitigen Anerkennung dieser Überprüfungen und des Austausches von Informationen über diese Betriebe abzuschließen.
-(4) Das Bundesamt für Sicherheit im Gesundheitswesen kann in Drittländern Betriebsüberprüfungen durchführen, wenn aus Drittländern Arzneimittel importiert werden, um festzustellen, ob diese gemäß Standards hergestellt und kontrolliert wurden, die den von der Europäischen Union festgelegten Standards der Guten Herstellungspraxis zumindest gleichwertig sind. Das Bundesamt für Sicherheit im Gesundheitswesen hat mit der Agentur bei der Koordinierung von Inspektionen in Drittländern zusammenzuarbeiten und informiert diese über geplante und durchgeführte Inspektionen.
+(2) Die Überprüfungen von Betrieben, die Arzneimittel oder Wirkstoffe herstellen oder kontrollieren, sind wenigstens einmal in drei Jahren, von Betrieben, die menschliches Blut oder Blutbestandteile, sofern diese zur Transfusion bestimmt sind, verarbeiten, lagern oder verteilen, einmal in zwei Jahren, von anderen Betrieben wenigstens einmal in fünf Jahren durchzuführen. Sie sind außer bei Gefahr im Verzug oder wenn die begründete Annahme besteht, dass die Wirksamkeit der Amtshandlung dadurch beeinträchtigt wird, vorher anzukündigen. Überprüfungen gemäß Art. 8 der Richtlinie 96/22/EG sind ohne vorherige Ankündigung durchzuführen.
+(3) Der Bundesminister für Gesundheit und Umweltschutz ist ermächtigt, mit den obersten Gesundheitsbehörden jener Staaten, in die Arzneimittel oder Wirkstoffe exportiert oder aus denen Arzneimittel oder Wirkstoffe importiert werden sollen, Verwaltungsübereinkommen hinsichtlich der Überprüfung der Betriebe, in denen diese Arzneimittel oder Wirkstoffe hergestellt werden, der gegenseitigen Anerkennung dieser Überprüfungen und des Austausches von Informationen über diese Betriebe abzuschließen.
+(4) Das Bundesamt für Sicherheit im Gesundheitswesen kann in Drittländern Betriebsüberprüfungen von Herstellern von Arzneimitteln durchführen, um festzustellen, ob diese gemäß Standards hergestellt und kontrolliert wurden, die den von der Europäischen Union festgelegten Standards der Guten Herstellungspraxis zumindest gleichwertig sind. Das Bundesamt für Sicherheit im Gesundheitswesen kann bei Vorliegen von Verdachtsgründen eines Verstoßes gegen die Anforderungen dieses Abschnitts oder der auf Grund dieses Abschnitts erlassenen Verordnungen bei in Drittländern niedergelassenen Herstellern oder Vertreibern von Wirkstoffen Betriebsüberprüfungen durchführen. Das Bundesamt für Sicherheit im Gesundheitswesen hat bei der Koordinierung von Betriebsüberprüfungen in Drittländern mit der Agentur zusammenzuarbeiten und diese über geplante und durchgeführte Betriebsüberprüfungen zu informieren.
+(5) Das Bundesamt für Sicherheit im Gesundheitswesen kann bei Vorliegen von Verdachtsgründen eines Verstoßes gegen die Bestimmungen dieses Abschnitts oder der auf Grund dieses Abschnitts erlassenen Verordnungen bei Betrieben, die Hilfsstoffe herstellen oder einführen, Betriebsüberprüfungen durchführen. Das Bundesamt für Sicherheit im Gesundheitswesen kann weiters in Räumlichkeiten von Zulassungsinhabern, Registrierungsinhabern oder Arzneimittelvermittlern Betriebsüberprüfungen durchführen.
+(6) Betriebsüberprüfungen gemäß Abs. 1 und 4 sowie Betriebsüberprüfungen gemäß Abs. 5 von Betrieben, die Hilfsstoffe herstellen oder einführen, können auch auf Ersuchen eines anderen Mitgliedstaates, der Europäischen Kommission oder der Agentur durchgeführt werden. Unbeschadet etwaiger Abkommen zwischen der Europäischen Union und Ländern, die nicht Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sind, kann das Bundesamt für Sicherheit im Gesundheitswesen einen Hersteller in dem Land, das nicht Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, auffordern, sich einer Betriebsüberprüfung nach den Vorgaben der Europäischen Union zu unterziehen
+(7) Das Bundesamt für Sicherheit im Gesundheitswesen hat Betriebsüberprüfungen von Betrieben, die
+- 1. Humanarzneimittel, oder
+- 2. Wirkstoffe
+herstellen, kontrollieren oder in Verkehr bringen gemäß den Leitlinien der Europäischen Kommission nach Artikel 111a der Richtlinie 2001/83/EG durchzuführen und dabei mit der Agentur durch Austausch von Informationen über geplante und durchgeführte Betriebsüberprüfungen zusammenzuarbeiten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40143545","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 68","id":"NOR40148022","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 § 68. (1) Die Organe des Bundesministeriums für Gesundheit und Frauen und des gemäß § 67 Abs. 1 ermächtigten Landeshauptmannes, die Organe des Bundesamts für Sicherheit im Gesundheitswesen sowie die vom Bundesminister für Gesundheit und Frauen oder vom Bundesamt für Sicherheit im Gesundheitswesen beauftragten Sachverständigen sind berechtigt,
-- 1. Betriebe im Sinne des § 62 Abs. 1 und
-- 2. Einrichtungen und Beförderungsmittel solcher Betriebe, die von Betrieben im Sinne des § 62 Abs. 1 mit der Lagerung oder dem Transport beauftragt worden sind, sofern diese zur Lagerung oder zum Transport von Arzneimitteln dienen können,
+- 1. Betriebe gemäß § 62 Abs. 1 und
+- 2. Einrichtungen und Beförderungsmittel solcher Betriebe, die von Betrieben gemäß § 62 Abs. 1 mit der Lagerung oder dem Transport beauftragt worden sind, sofern diese zur Lagerung oder zum Transport von Arzneimitteln oder Wirkstoffen dienen können,
 zu betreten, zu besichtigen, zu überprüfen sowie Proben in der für eine Untersuchung erforderlichen Menge und Einsicht in die Aufzeichnungen des Betriebes zu nehmen, die nach arzneimittelrechtlichen Bestimmungen zu führen sind, und hievon Kopien sowie Fotografien und Videoaufzeichnungen im Betrieb anzufertigen, sofern dies zur Beweissicherung erforderlich ist. Dabei kann auch Einsicht in die Urkunde über die gegebenenfalls erforderliche Gewerbeberechtigung gemäß der Gewerbeordnung 1994 genommen werden. Diese Amtshandlungen sind, außer bei Gefahr im Verzug, während der Betriebszeiten durchzuführen.
 (2) Die Organe und Sachverständigen im Sinne des Abs. 1 haben darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird.
 (3) Für die gemäß Abs. 1 genommenen Proben gebührt keine Entschädigung.
-(4) Über jede Betriebsüberprüfung ist eine Niederschrift gemäß §§ 14f AVG aufzunehmen, deren Inhalt vom Bundesamt für Sicherheit im Gesundheitswesen dem Inhaber der Betriebsbewilligung zur Kenntnis zu bringen ist. Die Niederschriften haben sich inhaltlich an den von der Kommission veröffentlichen Leitlinien gemäß Artikel 51 der Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG, oder Art. 47 der Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, zu orientieren. Auf begründeten Antrag einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz hat das Bundesamt für Sicherheit im Gesundheitswesen diese Niederschrift dem anfordernden Staat zu übermitteln.
-(5) Das Bundesamt für Sicherheit im Gesundheitswesen hat innerhalb von 90 Tagen nach Abschluss einer Betriebsüberprüfung ein Zertifikat darüber auszustellen, wenn die Betriebsüberprüfung ergeben hat, dass der Betrieb den Bestimmungen dieses Abschnitts, der auf Grund dieses Abschnitts erlassenen Verordnungen und der Betriebsbewilligung entspricht. Form und Inhalt des Zertifikats berücksichtigen die von der Kommission veröffentlichte Leitlinie gemäß Artikel 47 der Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, und Art. 51 der Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG. Wenn diese Voraussetzungen nicht erfüllt sind, hat das Bundesamt für Sicherheit im Gesundheitswesen dies innerhalb der genannten Frist mit Bescheid festzustellen. Das Zertifikat ist zurückzunehmen, wenn nachträglich bekannt wird, dass die Voraussetzungen nicht vorgelegen haben. Es ist zu widerrufen, wenn die Voraussetzungen nicht mehr gegeben sind. Das Bundesamt für Sicherheit im Gesundheitswesen ist verpflichtet, die von ihm ausgestellten Zertifikate und Bescheide im Sinne des dritten Satzes in der von der Agentur geführten Datenbank zu registrieren.
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 110/2012)
+(4) Über jede Betriebsüberprüfung ist eine Niederschrift gemäß §§ 14f AVG aufzunehmen, deren Inhalt vom Bundesamt für Sicherheit im Gesundheitswesen dem Inhaber der Betriebsbewilligung zur Kenntnis zu bringen ist. Die Niederschriften haben sich inhaltlich an den von der Europäischen Kommission veröffentlichten Leitlinien gemäß Art. 51 der Richtlinie 2001/82/EG oder Art. 111a der Richtlinie 2001/83/EG zu orientieren. Auf begründeten Antrag einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz hat das Bundesamt für Sicherheit im Gesundheitswesen diese Niederschrift dem anfordernden Staat zu übermitteln.
+(5) Das Bundesamt für Sicherheit im Gesundheitswesen hat innerhalb von 90 Tagen nach Abschluss einer Betriebsüberprüfung ein Zertifikat darüber auszustellen, wenn die Betriebsüberprüfung ergeben hat, dass der Betrieb den Bestimmungen dieses Abschnitts, der auf Grund dieses Abschnitts erlassenen Verordnungen und der Betriebsbewilligung entspricht. Form und Inhalt des Zertifikats haben die von der Europäischen Kommission veröffentlichten Leitlinien gemäß Art. 51 der Richtlinie 2001/82/EG und Art. 111a der Richtlinie 2001/83/EG zu berücksichtigen. Wenn diese Voraussetzungen nicht erfüllt sind, hat das Bundesamt für Sicherheit im Gesundheitswesen dies innerhalb der genannten Frist mit Bescheid festzustellen. Das Zertifikat ist zurückzunehmen, wenn nachträglich bekannt wird, dass die Voraussetzungen nicht vorgelegen haben. Es ist zu widerrufen, wenn die Voraussetzungen nicht mehr gegeben sind.
+(6) Das Bundesamt für Sicherheit im Gesundheitswesen hat die von ihm ausgestellten Zertifikate gemäß Abs. 5 in die Datenbank der Union gemäß Art. 111 Abs. 6 der Richtlinie 2001/83/EG einzugeben. In diese Datenbank hat das Bundesamt für Sicherheit im Gesundheitswesen auch Informationen über Betriebe, die den Vorschriften dieses Bundesgesetzes oder auf Grund dieses Bundesgesetzes erlassener Verordnungen nicht entsprechen, einzugeben. Dies gilt auch für die Registrierung und Löschung von Arzneimittelvermittlern.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40068834","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
@@ -1819,6 +1873,14 @@ zu betreten, zu besichtigen, zu überprüfen sowie Proben in der für eine Unter
 Sie dürfen ihre Tätigkeit erst wieder aufnehmen, wenn sich der Leiter des Betriebes oder sein Stellvertreter auf Grund eines ärztlichen Zeugnisses überzeugt hat, dass durch ihre Tätigkeit die Beschaffenheit der Arzneimittel nicht nachteilig beeinflusst wird.
 (2) Der Leiter des Betriebes oder dessen Stellvertreter hat dafür zu sorgen, dass die in Abs. 1 genannten Personen vor Aufnahme ihrer Tätigkeit und in der Folge einmal jährlich einer ärztlichen Untersuchung unterzogen werden, wobei insbesondere auf das Vorliegen von Krankheiten und Umständen im Sinne des Abs. 1 zu achten ist.
 (3) Die im Abs. 1 genannten Personen sind zu Beginn ihres Dienstverhältnisses über Abs. 1 und 2 sowie über § 83 Z 7 durch den Dienstgeber nachweislich zu belehren.
+
+## § 71a
+<!-- {"label":"§ 71a","id":"NOR40148028","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+
+**Arzneimittelvermittler**
+§ 71a. (1) Ein Arzneimittelvermittler, der einen Sitz in Österreich hat, hat dem Bundesamt für Sicherheit im Gesundheitswesen seinen Namen, den Firmennamen und seine ständige Anschrift zu melden. Jede Änderung dieser Daten ist vom Arzneimittelvermittler unverzüglich zu melden. Das Bundesamt für Sicherheit im Gesundheitswesen hat ein Register über die Meldungen von Arzneimittelvermittlern zu führen. Dieses ist auf der Homepage des Bundesamtes für Sicherheit im Gesundheitswesen öffentlich zugänglich zu machen.
+(2) Das Bundesamt für Sicherheit im Gesundheitswesen hat auf Antrag über die erfolgte Registrierung eine Bestätigung auszustellen. Die Registrierung ist mit Bescheid zu versagen oder zu löschen, wenn die in diesem Bundesgesetz oder auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung vorgegebenen Voraussetzungen nicht erfüllt oder nachträglich weggefallen sind.
+(3) Der Bundesminister für Gesundheit kann durch Verordnung nähere Bestimmungen hinsichtlich der Anforderungen an die Tätigkeit der Vermittlung von Arzneimitteln erlassen, insbesondere über Dokumentationspflichten und Maßnahmen der Qualitätssicherung.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40107441","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
@@ -2038,9 +2100,9 @@ Solche Anträge sind schriftlich zu stellen und zu begründen. Jede Änderung de
 (2) Für Arzneimittel gemäß § 7 Abs. 6a gelten die Meldeverpflichtungen nach §§ 17 und 32 des Gewebesicherheitsgesetzes, dies auch dann, wenn die Arzneimittel Zellen oder Gewebe tierischen Ursprungs enthalten.
 
 ## § 75q
-<!-- {"label":"§ 75q","id":"NOR40143574","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 75q","id":"NOR40148023","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
-**Qualitätsmängel**
+**Qualitätsmängel, gefälschte Arzneimittel**
 § 75q. (1) Qualitätsmängel sind
 - 1. Mängel im Sinne des § 4 und
 - 2. Mängel einer in Verkehr gebrachten Arzneispezialität hinsichtlich Handelspackungen, Zusammensetzung oder Beschaffenheit,
@@ -2051,6 +2113,7 @@ wenn dadurch eine Gefährdung von Leben oder Gesundheit von Mensch oder Tier zu 
 (5) Die Abs. 1 bis 4 gelten sinngemäß auch für den Inhaber einer Registrierung als apothekeneigene oder homöopathische Arzneispezialität.
 (6) Die Abs. 1 bis 4 gelten sinngemäß auch für den Inhaber einer Genehmigung für den Vertrieb im Parallelimport. Weiters hat der Inhaber einer Genehmigung für den Vertrieb im Parallelimport innerhalb der genannten Frist den Zulassungsinhaber oder den Inhaber einer Registrierung als apothekeneigene oder traditionelle pflanzliche Arzneispezialität über diese Meldung zu informieren.
 (7) Besteht auf Grund des Qualitätsmangels eine erhebliche Gefahr für die öffentliche Gesundheit, übermittelt das Bundesamt für Sicherheit im Gesundheitswesen allen anderen Mitgliedstaaten des Europäischen Wirtschaftsraums und allen möglichen Akteuren in der Lieferkette im Inland eine Schnellwarnmeldung. Ist davon auszugehen, dass die Arzneispezialität bereits an Patienten gelangt ist und besteht der begründete Verdacht, dass eine unmittelbare Gefährdung von Leben oder ernstliche und erhebliche Gefährdung der Gesundheit zu besorgen ist, so hat das Bundesamt für Sicherheit im Gesundheitswesen unverzüglich, längstens aber innerhalb von 24 Stunden eine Information der Öffentlichkeit über den Qualitätsmangel und die davon ausgehenden Gefahren zu veranlassen. Allfällige vom Zulassungsinhaber bereits getroffene Maßnahmen sind dabei zu berücksichtigen. § 75c Abs. 2 gilt sinngemäß.
+(8) Die Abs. 2 bis 4, 6 und 7 gelten für gefälschte Arzneimittel sinngemäß.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40068843","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
@@ -2103,9 +2166,9 @@ während der Betriebszeiten zu erfolgen.
 (3) Der Erlös der Verwertung ist nach Abzug der damit verbundenen Auslagen und der allfälligen uneinbringlichen Kosten des Strafverfahrens sowie auf der Sache allenfalls lastenden öffentlichen Verbindlichkeiten an den Bund abzuführen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40143553","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 77","id":"NOR40148024","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
-**Schutzmaßnahmen**
+**Überwachungs- und Schutzmaßnahmen**
 § 77. Wird bei einer Kontrolle gemäß § 76 festgestellt oder erhält das Bundesamt für Sicherheit im Gesundheitswesen sonst davon Kenntnis, dass ein Arzneimittel oder Wirkstoff diesem Bundesgesetz oder auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder sonstiger Verwaltungsakte nicht entspricht, hat das Bundesamt für Sicherheit im Gesundheitswesen Maßnahmen zu verfügen, die das Inverkehrbringen hindern oder beschränken. Gegebenenfalls ist § 76b Abs. 10 anzuwenden.
 
 ## § 78
@@ -2119,13 +2182,18 @@ Im Fall der Z 2 ist jedoch innerhalb von zwei Wochen vom Bundesamt für Sicherhe
 (3) Das Bundesamt für Sicherheit im Gesundheitswesen hat das von ihm beschlagnahmte Arzneimittel oder den beschlagnahmten Wirkstoff als Sicherungsmaßnahme für verfallen zu erklären, wenn von ihm eine ernstliche und erhebliche Gefährdung von Mensch oder Tier ausgeht und der Verfügungsberechtigte nicht gewährleistet, dass das Arzneimittel oder der Wirkstoff nach dessen Freigabe nicht in Verkehr gebracht wird.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40143575","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 78a","id":"NOR40148029","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **Vorläufige Beschlagnahme**
 § 78a. Organe des Bundesamtes für Sicherheit im Gesundheitswesen haben unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes Arzneimittel oder Wirkstoffe vorläufig zu beschlagnahmen, wenn der begründete Verdacht besteht, dass diese
 - 1. entgegen den Bestimmungen dieses Bundesgesetzes oder darauf beruhender Verordnungen oder sonstiger Verwaltungsakte in Verkehr gebracht werden und
 - 2. eine Gefährdung für das Leben oder die Gesundheit von Mensch oder Tier darstellen.
-Die Regelungen des § 76b über die vorläufige Beschlagnahme durch Aufsichtsorgane und über Maßnahmen der Bezirksverwaltungsbehörden im verwaltungsbehördlichen Strafverfahren sowie § 76c sind anzuwenden.
+Die Regelungen des § 76b über die vorläufige Beschlagnahme durch Aufsichtsorgane und über Maßnahmen der Bezirksverwaltungsbehörden im verwaltungsbehördlichen Strafverfahren sowie § 76c sind anzuwenden. Für die zwangsweise Durchsetzung einer vorläufigen Beschlagnahme ist § 78b anzuwenden.
+
+## § 78b
+<!-- {"label":"§ 78b","id":"NOR40148035","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+
+§ 78b. Weigert sich der Geschäfts- oder Betriebsinhaber oder sein Bevollmächtigter, die nach diesem Bundesgesetz vorgesehenen Überwachungs- oder Schutzmaßnahmen zu dulden, können diese erzwungen werden.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12139716","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
@@ -2185,37 +2253,67 @@ Ausfertigungen des Tarifs sind vom Bundeministerium (Anm.: richtig: Bundesminist
 § 82a. (1) Das Bundesamt für Sicherheit im Gesundheitswesen und die Österreichische Agentur für Gesundheit und Ernährungssicherheit stellen im Hinblick auf Unabhängigkeit und Transparenz sicher, dass alle Mitglieder und Ersatzmitglieder des genannten Bundesamts sowie alle im Zusammenhang mit den Aufgaben nach § 8 Abs. 2 Z 13 bis 16 des Gesundheits- und Ernährungssicherheitsgesetzes, BGBl. I Nr. 63/2002, oder mit der Überwachung befasste Bedienstete oder vom Bundesamt für Sicherheit im Gesundheitswesen beauftrage Sachverständige keine finanziellen oder sonstige Interessen in der pharmazeutischen Industrie haben, die ihre Unbefangenheit beeinflussen könnten. Diese Personen sind verpflichtet, dazu jährlich dem Bundesamt für Sicherheit im Gesundheitswesen eine Erklärung abzugeben, die auf Verlangen dem Bundesministerium für Gesundheit zu übermitteln ist.
 (2) Im Rahmen der Durchführung seiner Aufgaben nach diesem Bundesgesetz macht das Bundesamt für Sicherheit im Gesundheitswesen seine Geschäftsordnung sowie die Tagesordnungen und Protokolle der Abstimmungen im Internet allgemein zugänglich. Näheres über die Veröffentlichung der Tagesordnungen und Protokolle wird in der Geschäftsordnung des Bundesamtes geregelt.
 
-## § 83
-<!-- {"label":"§ 83","id":"NOR40143557","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+## § 82b
+<!-- {"label":"§ 82b","id":"NOR40148036","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **XIII. ABSCHNITT**
 **Sanktionen**
+**Gerichtlich strafbare Handlungen**
+§ 82b. (1) Wer Arzneimittel, Wirkstoffe oder Hilfsstoffe mit dem Vorsatz fälscht (§ 1 Abs. 25 und 26), dass sie einem anderen überlassen werden, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer gefälschte Arzneimittel, Wirkstoffe oder Hilfsstoffe einem anderen anbietet, verschafft oder überlässt oder mit dem Vorsatz vorrätig hält, aus- oder einführt, dass sie einem anderen überlassen werden.
+(3) Wer eine Straftat nach Abs. 1 oder 2 als Arzt, Zahnarzt, Tierarzt, Apotheker, Dentist oder Hebamme begeht, ist mit Freiheitsstrafe bis zu fünf Jahren zu bestrafen.
+(4) Ebenso ist zu bestrafen, wer eine Straftat nach Abs. 1 oder 2 in der Absicht begeht, sich durch ihre wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen und schon einmal wegen einer solchen Straftat verurteilt worden ist.
+(5) Wer die Straftat (Abs. 4) überdies als Arzt, Zahnarzt, Tierarzt, Apotheker, Dentist oder Hebamme begeht, ist mit Freiheitsstrafe bis zu zehn Jahren zu bestrafen.
+(6) Hat die Straftat nach Abs. 1 oder 2 den Tod eines Menschen oder schwere Körperverletzungen (§ 84 Abs. 1 StGB) einer größeren Zahl von Menschen zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
+(7) Wer die Handelspackung oder ein anderes Dokument, das sich auf ein Arzneimittel, einen Wirkstoff oder einen Hilfsstoff bezieht, mit dem Vorsatz fälscht oder verfälscht, dass das Dokument dazu verwendet werde, gefälschte Arzneimittel, Wirkstoffe oder Hilfsstoffe einem anderen zu überlassen, ist – sofern der Täter nicht nach Abs. 1 oder 2 zu bestrafen ist – mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(8) Wer einen anderen dazu verleitet oder sonst dazu beiträgt, dass dieser ihm oder einem Angehörigen (§ 72 StGB) gefälschte Arzneimittel verschafft, damit sie bei ihm oder dem Angehörigen angewendet werden, ist nach Abs. 1 bis 7 nicht zu bestrafen.
+
+## § 82c
+<!-- {"label":"§ 82c","id":"NOR40148037","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+
+**Einziehung**
+§ 82c. (1) Gefälschte Arzneimittel, Wirkstoffe, Hilfsstoffe und Dokumente (§ 82b Abs. 7) sind – sofern nicht bereits die Voraussetzungen der Einziehung nach § 26 StGB vorliegen – auch einzuziehen, wenn keine bestimmte Person wegen einer Straftat nach § 82b verfolgt oder verurteilt werden kann, es sei denn, der oder die Verfügungsberechtigte macht einen rechtmäßigen Verwendungszweck glaubhaft und bietet Gewähr dafür, dass das Arzneimittel, der Wirkstoff, der Hilfsstoff oder das Dokument nicht in Verkehr gebracht wird.
+(2) Für das Verfahren gelten die §§ 443 bis 446 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, entsprechend. Für die Anwendung der StPO sind gefälschte Arzneimittel, Wirkstoffe, Hilfsstoffe und Dokumente als Gegenstände zu behandeln, deren Besitz allgemein verboten ist.
+
+## § 82d
+<!-- {"label":"§ 82d","id":"NOR40148038","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+
+**Sicherstellungsbefugnis und Informationspflichten der Zollbehörden**
+§ 82d. (1) Wenn bestimmte Tatsachen darauf schließen lassen, dass gefälschte Arzneimittel, Wirkstoffe, Hilfsstoffe oder Dokumente (§ 82b Abs. 7) nach oder aus Österreich befördert werden, so sind die Zollorgane befugt, diese sicher zu stellen. Von der Sicherstellung haben sie unverzüglich der zuständigen Staatsanwaltschaft zu berichten. Erklärt diese, dass die Voraussetzungen einer Sicherstellung (§ 110 StPO) nicht vorliegen, ist die Sicherstellung sogleich aufzuheben.
+(2) Im Zusammenhang mit der Kontrolle von gefälschten Arzneimitteln, Wirkstoffen, Hilfsstoffen oder Dokumenten dürfen die Zollbehörden personenbezogene Daten verarbeiten (§ 4 Z 9 des Datenschutzgesetzes 2000, DSG 2000, BGBl. I Nr. 165/1999) und diese den zuständigen Strafverfolgungsbehörden übermitteln, soweit dies zur Erfüllung deren gesetzlicher Aufgabe erforderlich ist.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR40148030","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+
 **Verwaltungsstrafbestimmungen**
 § 83. (1) Wer
 - 1. Arzneispezialitäten entgegen § 15 oder einer Verordnung gemäß § 15 Abs. 7 in Verkehr bringt,
 - 2. Arzneispezialitäten entgegen den §§ 16 bis 16b oder einer Verordnung gemäß § 16 Abs. 6, § 16a Abs. 4 oder § 26 Abs. 8 in Verkehr bringt,
-- 3. Arzneispezialitäten entgegen § 17 oder § 17a oder einer Verordnung gemäß § 17 Abs. 9 in Verkehr bringt,
+- 3. Arzneispezialiäten entgegen § 17 oder § 17a oder einer Verordnung gemäß § 17 Abs. 5a oder 9 in Verkehr bringt,
 - 4. als Zulassungsinhaber einer Arzneispezialität die Mitteilungspflicht des § 24 Abs. 1 verletzt,
 - 4a. als Zulassungsinhaber oder Inhaber einer Registrierung den Verpflichtungen nach § 56 nicht nachkommt,
-- 5. Arzneimittel entgegen den §§ 57, 58 und 59 oder entgegen einer durch Verordnung gemäß § 59 Abs. 3 festgelegten Abgabebefugnis abgibt,
+- 5. Arzneimittel entgegen den §§ 57, 58 und 59 oder entgegen einer durch Verordnung gemäß § 59 Abs. 3 festgelegten Abgabebefugnis oder entgegen § 59a Abs. 5 oder 6 oder den Anforderungen einer Verordnung gemäß § 59a Abs. 5 abgibt,
+- 5a. Arzneispezialitäten entgegen § 59a Abs. 1 bis 3 im Fernabsatz anbietet,
 - 6. Arzneispezialitäten entgegen dem § 61 abgibt,
 - 7. als Beschäftigter im Sinne des § 71 Abs. 1 das Vorliegen der in § 71 Abs. 1 Z 1 bis 3 genannten Umstände nicht unverzüglich meldet,
-- 8. in einem Betrieb im Sinne des § 62 Abs. 1 Personen im Sinne des § 71 Abs. 1 beschäftigt, die nicht gemäß § 71 Abs. 3 belehrt wurden,
+- 8. in einem Betrieb im Sinne des § 62 Abs. 1 oder § 63a Abs. 1 Personen im Sinne des § 71 Abs. 1 beschäftigt, die nicht gemäß § 71 Abs. 3 belehrt wurden,
 - 9. als Inhaber einer Betriebsbewilligung gemäß § 63 Abs. 1 oder § 65 Abs. 1 seiner Meldeverpflichtung gemäß § 65 Abs. 3 nicht nachkommt,
 - 10. die Tätigkeit einer sachkundigen Person ohne die erforderliche Qualifikation im Sinne einer Verordnung gemäß § 69a Abs. 2 oder § 70 Abs. 2 ausübt,
 - 11. als sachkundige Person den ihr auf Grund einer Verordnung gemäß § 62 Abs. 1 obliegenden Verpflichtungen zuwiderhandelt,
 - 12. die Tätigkeit eines Pharmareferenten ohne die Voraussetzungen des § 72 oder vorsätzlich entgegen den §§ 73 oder 74 ausübt,
 - 13. als Zulassungsinhaber, Inhaber einer Registrierung oder Inhaber einer Genehmigung für den Vertrieb im Parallelimport seinen Verpflichtungen nach dem IX. Abschnitt oder § 94h nicht nachkommt, oder
-- 14. die Meldepflicht gemäß § 75g oder § 75n verletzt,
+- 14. die Meldepflicht gemäß §§ 75g, 75n oder 75q verletzt,
+- 15. die Tätigkeit eines Arzneimittelvermittlers ohne die Voraussetzungen gemäß § 71a Abs. 1 oder entgegen den Anforderungen einer Verordnung gemäß § 71a Abs. 3 ausübt, oder
+- 16. als Arzneimittelvermittler seiner Verpflichtung gemäß § 94i Abs. 5 nicht nachkommt.
 macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 7 500 Euro, im Wiederholungsfalle bis zu 14 000 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40107461","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 84","id":"NOR40148031","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 § 84. (1) Wer
 - 1. Arzneimittel in Verkehr bringt, die im Sinne des § 3 schädliche Wirkungen haben,
-- 2. Arzneimittel herstellt oder in Verkehr bringt, die den Qualitätsanforderungen des § 4 Abs. 1 und 2 nicht entsprechen, deren Haltbarkeit nicht mehr gegeben ist, deren Verfalldatum überschritten ist oder deren Handelspackungen einen nachteiligen Einfluss auf die Qualität des Arzneimittels haben können,
+- 2. Arzneimittel oder Wirkstoffe herstellt oder in Verkehr bringt, die den Qualitätsanforderungen des § 4 Abs. 1 und 2 nicht entsprechen oder den Verboten des Abs. 3 zuwiderhandelt,
 - 3. einer Verordnung gemäß § 5 Abs. 1 zuwiderhandelt,
 - 4. den Verboten des § 6 zuwiderhandelt,
 - 5. Arzneimittel, die gemäß §§ 7 oder 7a der Zulassung unterliegen, ohne Zulassung oder nicht entsprechend der Zulassung im Inland abgibt oder für die Abgabe im Inland bereithält oder die gemäß § 18 Abs. 3 oder Abs. 4 oder § 24a Abs. 2 vorgeschriebenen Auflagen nicht erfüllt,
@@ -2240,14 +2338,14 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 - 21. als Zulassungsinhaber oder Inhaber einer Registrierung den Verpflichtungen nach § 56 Abs. 1 nicht entspricht,
 - 22. den in § 56a genannten Personen das Betreten, Besichtigen, die Überprüfung oder die Einsicht in Unterlagen verwehrt oder den Anordnungen nach § 56a Abs. 2 nicht nachkommt,
 - 23. Maßnahmen nicht befolgt, die in einer Verordnung gemäß § 57a Abs. 2 vorgesehen sind,
-- 24. einen Betrieb im Sinne des § 62 Abs. 1 entgegen einer gemäß § 62 Abs. 1 erlassenen Betriebsordnung führt oder eine gemäß § 64 Abs. 3, § 66 oder § 69 Abs. 1 Z 2 vorgeschriebene Auflage nicht erfüllt,
-- 25. einen Betrieb im Sinne des § 62 Abs. 1 ohne Bewilligung im Sinne des § 63 Abs. 1 oder § 65 Abs. 1 führt oder eine Bewilligung im Sinne des § 64 Abs. 4 überschreitet,
-- 25a. als mit dem Transport von Arzneimitteln Beauftragter den ihm auf Grund einer Verordnung gemäß § 62 Abs. 1 obliegenden Verpflichtungen zuwiderhandelt,
+- 24. einen Betrieb im Sinne der §§ 62 Abs. 1 oder 63a Abs. 1 entgegen einer gemäß § 62 Abs. 1 erlassenen Betriebsordnung führt oder eine gemäß § 64 Abs. 3, § 66 oder § 69 Abs. 1 Z 2 vorgeschriebene Auflage nicht erfüllt,
+- 25. einen Betrieb im Sinne des § 62 Abs. 1 oder § 63a Abs. 1 ohne Bewilligung im Sinne des § 63 Abs. 1, § 63a Abs. 2 oder § 65 Abs. 1 führt oder eine Bewilligung im Sinne des § 64 Abs. 4 überschreitet,
+- 25a. als mit dem Transport von Arzneimitteln oder Wirkstoffen Beauftragter den ihm auf Grund einer Verordnung gemäß § 62 Abs. 1 obliegenden Verpflichtungen zuwiderhandelt,
 - 26. den in §§ 68 Abs. 1, 76 Abs. 1, 76a Abs. 2 und 76b Abs. 1 genannten Personen das Betreten, Besichtigen, die Überprüfung oder die Entnahme von Proben oder die Einsicht in die nach diesem Bundesgesetz zu führenden Aufzeichnungen verwehrt oder den Anordnungen dieser Personen nicht nachkommt,
 - 27. einer Verfügung gemäß § 69 Abs. 1 Z 1 zuwiderhandelt,
 - 28. mit den Aufgaben einer sachkundigen Person oder mit der Leitung des Kontrolllabors oder der Herstellung eine Person betraut, die die wissenschaftliche Berufsvorbildung oder praktische Ausbildung im Sinne einer Verordnung gemäß § 69a Abs. 2 oder gemäß § 70 Abs. 2 nicht nachweisen kann,
-- 29. in einem Betrieb im Sinne des § 62 Abs. 1 eine Person entgegen dem § 71 Abs. 1 beschäftigt,
-- 30. in einem Betrieb im Sinne des § 62 Abs. 1 Personen im Sinne des § 71 Abs. 1 beschäftigt, die nicht gemäß § 71 Abs. 2 untersucht sind,
+- 29. in einem Betrieb im Sinne des § 62 Abs. 1 oder § 63a Abs. 1 eine Person entgegen dem § 71 Abs. 1 beschäftigt,
+- 30. in einem Betrieb im Sinne des § 62 Abs. 1 oder § 63a Abs. 1 Personen im Sinne des § 71 Abs. 1 beschäftigt, die nicht gemäß § 71 Abs. 2 untersucht sind,
 - 31. eine Person beauftragt, die Tätigkeit eines Pharmareferenten entgegen den §§ 72 bis 74 auszuüben,
 - 32. den Verfügungen gemäß § 77 oder § 78 zuwiderhandelt, oder
 - 33. den Versorgungs- und Bereitstellungsverpflichtungen nach einer Verordnung gemäß § 94d Abs. 2 nicht nachkommt,
@@ -2281,10 +2379,10 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 (6) Die Gerichtsbarkeit in Rechtsstreitigkeiten nach Abs. 1 wird durch die Handelsgerichte ausgeübt. § 51 Abs. 2 Z 10 und § 83c der Jurisdiktionsnorm finden sinngemäß Anwendung.
 
 ## § 85b
-<!-- {"label":"§ 85b","id":"NOR40107489","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 85b","id":"NOR40148032","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 **Mitwirkung der Organe des öffentlichen Sicherheitsdienstes**
-§ 85b. Die Organe des öffentlichen Sicherheitsdienstes haben dem Bundesamt für Sicherheit im Gesundheitswesen und den Organen nach § 76a über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß §§ 47 Abs. 6 und 7a, 56a, 67 bis 69, 76 bis 76b, 77 und 78 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
+§ 85b. Die Organe des öffentlichen Sicherheitsdienstes haben dem Bundesamt für Sicherheit im Gesundheitswesen und den Organen nach § 76a über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß §§ 47 Abs. 6 und 7a, 56a, 67 bis 69, 75f, 76 bis 76b, 77 bis 78b im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40145545","since":"2013-01-01","amended_by":"BGBl. I Nr. 114/2012"} -->
@@ -2483,6 +2581,16 @@ abgegeben werden und
 (11) § 75k Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2012 tritt hinsichtlich der Verpflichtung zur elektronischen Übermittlung regelmäßiger aktualisierter Berichte über die Unbedenklichkeit von Arzneimitteln zwölf Monate nach Bekanntgabe der Agentur auf ihrem Webportal, dass das Datenarchiv für die regelmäßig aktualisierten Unbedenklichkeitsberichte über die entsprechenden Funktionen verfügt, in Kraft. Bis dahin sind die regelmäßigen aktualisierten Berichte über die Unbedenklichkeit von Arzneimitteln dem Bundesamt für Sicherheit im Gesundheitswesen zu übermitteln.
 (12) Das Bundesamt für Sicherheit im Gesundheitswesen hat die Kommission bis 22. Juli 2013 über die Einzelheiten des Systems nach § 75 Abs. 3 zu unterrichten.
 
+## § 94i
+<!-- {"label":"§ 94i","id":"NOR40148039","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+
+**Übergangsregelungen zur Novelle BGBl. I Nr. 48/2013**
+§ 94i. (1) Für Arzneispezialitäten, die vor Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2013 als Arzneibuchmonographie nach § 9c zugelassen wurden und die Voraussetzungen zur Registrierung als traditionelle pflanzliche Arzneispezialität gemäß § 12 erfüllen, müssen die Unterlagen gemäß § 12a bei sonstigem Erlöschen der Zulassung dem Bundesamt für Sicherheit im Gesundheitswesen bis spätestens 2. Jänner 2016 vorgelegt werden. Erfolgt keine zeitgerechte Vorlage, dürfen die Produkte noch bis zum Ablauf des 31. Dezember 2016 in Verkehr gebracht werden. Das Bundesamt für Sicherheit im Gesundheitswesen hat das Erlöschen durch Bescheid festzustellen. Stellt der Zulassungsinhaber bis zum 2. Jänner 2016 einen Antrag auf Registrierung als traditionelle pflanzliche Arzneispezialität, so bleibt die Zulassung bis zur Entscheidung des Bundesamtes für Sicherheit im Gesundheitswesen über die Anmeldung zur Registrierung gültig. Zu diesem Zeitpunkt bereits in Verkehr gebrachte Arzneispezialitäten dürfen noch bis zum jeweiligen Verfalldatum der Arzneispezialität weiter abgegeben werden.
+(2) § 17 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2013 tritt drei Jahre nach der Veröffentlichung des delegierten Rechtsaktes der Europäischen Kommission gemäß Art. 54a der Richtlinie 2001/83/EG im Amtsblatt der Europäischen Union in Kraft. Der Bundesminister für Gesundheit hat durch Verordnung das Datum der Veröffentlichung des delegierten Rechtsaktes sowie den Zeitpunkt des Inkrafttretens des § 17 Abs. 5a im Bundesgesetzblatt Teil II kundzumachen.
+(3) Die §§ 59 Abs. 10 Z 1 und 59a Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2013 treten ein Jahr nach der Veröffentlichung der Durchführungsrechtsakte der Europäischen Kommission gemäß Art. 85c Abs. 3 der Richtlinie 2001/83/EG im Amtsblatt der Europäischen Union in Kraft. Der Bundesminister für Gesundheit hat durch Verordnung das Datum der Veröffentlichung der Durchführungsrechtsakte sowie den Zeitpunkt des Inkrafttretens der §§ 59 Abs. 10 Z 1 und 59a Abs. 1 bis 4 im Bundesgesetzblatt Teil II kundzumachen.
+(4) Betriebe im Sinne des § 62 Abs. 1, die Wirkstoffe herstellen, kontrollieren oder in Verkehr bringen und vor Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2013 gemäß § 63 Abs. 1 bewilligt wurden, gelten als bewilligt gemäß § 63a Abs. 2.
+(5) Arzneimittelvermittler, die ihre Tätigkeit vor Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2013 begonnen haben, müssen sich innerhalb von zwei Monaten nach Kundmachung des Bundesgesetzes BGBl. I Nr. 48/2013 beim Bundesamt für Sicherheit im Gesundheitswesen gemäß § 71a registrieren lassen.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40145546","since":"2012-12-29","amended_by":"BGBl. I Nr. 114/2012"} -->
 
@@ -2516,7 +2624,7 @@ abgegeben werden und
 § 95a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40107480","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 96","id":"NOR40148033","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 § 96. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in Abs. 2 nicht anderes bestimmt ist, der Bundesminister für Gesundheit und Frauen betraut und zwar
 - 1. hinsichtlich des § 59 Abs. 3 und des § 60 Abs. 7 im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit,
@@ -2525,11 +2633,12 @@ abgegeben werden und
 - 4. hinsichtlich des § 85b im Einvernehmen mit dem Bundesminister für Inneres.
 (2) Mit der Vollziehung
 - 1. des § 76a Abs. 6 und 7 – soweit es sich um die Untersuchung auf Stoffe im Sinne des § 1 Abs. 2 Z 1 des Anti-Doping-Bundesgesetzes 2007 handelt – ist der Bundeskanzler;
-- 2. des § 76b Abs. 3 - sofern es sich um eine Sicherstellung oder Beschlagnahme im Verfahren nach der Strafprozessordnung 1975, BGBl. Nr. 631/1975 handelt - und der § 85a dieses Bundesgesetzes ist der Bundesminister für Justiz
+- 2. des § 76b – sofern es sich um eine Sicherstellung oder Beschlagnahme im Verfahren nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631, handelt – und der §§ 82b, 82c und 85a dieses Bundesgesetzes ist der Bundesminister für Justiz,
+- 3. des § 82d ist der Bundesminister für Finanzen
 betraut.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40143563","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 97","id":"NOR40148034","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
 
 § 97. Durch dieses Bundesgesetz werden nachstehende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie 65/65/EWG des Rates vom 26. Jänner 1965 zur Angleichung der Rechts- und Verwaltungsvorschriften über Arzneimittel (ABl. Nr. L 22 vom 9. 2. 1965);
@@ -2560,7 +2669,8 @@ betraut.
 - 26. Richtlinie 96/22/EG des Rates vom 29. April 1996 über das Verbot der Verwendung bestimmter Stoffe mit hormonaler bzw. thyreostatischer Wirkung und von ß-Agonisten in der tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und 88/299/EWG,
 - 27. Die Richtlinie des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. September 2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG des Rates vom 20. November 2006 zur Anpassung bestimmter Richtlinien im Bereich der Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. Dezember 2006, S. 141,
 - 28. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114/6 vom 30. April 2002, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89/30 vom 28. März 2006, BGBl. III Nr. 162/2006,
-- 29. die Richtlinie 2010/84/EU des Europäischen Parlaments und des Rates vom 15. Dezember 2010 zur Änderung der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel hinsichtlich der Pharmakovigilanz, ABl. Nr. L 348 vom 31. Dezember 2010, S 74, in der Fassung der Berichtigung ABl. Nr. L 21 vom 25. Jänner 2011, S 8.
+- 29. die Richtlinie 2010/84/EU des Europäischen Parlaments und des Rates vom 15. Dezember 2010 zur Änderung der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel hinsichtlich der Pharmakovigilanz, ABl. Nr. L 348 vom 31. Dezember 2010, S 74, in der Fassung der Berichtigung ABl. Nr. L 21 vom 25. Jänner 2011, S 8,
+- 30. die Richtlinie 2011/62/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Änderung der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel hinsichtlich der Verhinderung des Eindringens von gefälschten Arzneimitteln in die legale Lieferkette, ABl. Nr. L 174 vom 01.07.2011 S 74.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161722","since":"1998-06-19"} -->
