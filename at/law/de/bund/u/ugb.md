@@ -45,10 +45,10 @@ language_status: "official"
 (3) Auch Land- und Forstwirte sind von der Anwendung der folgenden Abschnitte des Ersten Buches ausgenommen. Sie können sich mit ihrem Unternehmen oder mit einem zu ihrer Land- oder Forstwirtschaft zählenden Nebengewerbe in das Firmenbuch eintragen lassen und damit ebenfalls freiwillig dem Ersten Buch unterstellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40069777","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40148640","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
 
 **Anwendungsbereich der weiteren Bücher**
-§ 5. Der Anwendungsbereich des Zweiten Buches ergibt sich für offene Gesellschaften aus § 105, für Kommanditgesellschaften aus § 161 und für stille Gesellschaften aus § 179. Der Anwendungsbereich des Dritten Buches ergibt sich aus § 189, der des Vierten Buches aus § 343, der des Fünften Buches aus den §§ 1 bis 3.
+§ 5. Der Anwendungsbereich des Zweiten Buches ergibt sich für offene Gesellschaften aus § 105, für Kommanditgesellschaften aus § 161 und für stille Gesellschaften aus § 179. Der Anwendungsbereich des Dritten Buches ergibt sich aus § 189, der des Vierten Buches aus § 343, für dessen Achten Abschnitt aber aus § 455, und der des Fünften Buches aus den §§ 1 bis 3.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40069778","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -2300,12 +2300,6 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 **Verkürzung über die Hälfte**
 § 351. Zulasten eines Unternehmers kann die Anwendung des § 934 ABGB vertraglich ausgeschlossen werden.
 
-## § 352
-<!-- {"label":"§ 352","id":"NOR40069964","since":"2007-01-01"} -->
-
-**Verzugszinsen**
-§ 352. Bei der Verzögerung der Zahlung von Geldforderungen zwischen Unternehmern aus unternehmensbezogenen Geschäften beträgt der gesetzliche Zinssatz acht Prozentpunkte über dem Basiszinssatz. Dabei ist der Basiszinssatz, der am letzten Kalendertag eines Halbjahres gilt, für das nächste Halbjahr maßgebend.
-
 ## § 353
 <!-- {"label":"§ 353","id":"NOR40069965","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
 
@@ -2961,9 +2955,9 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 § 451. Auf die Beförderung von Briefen und briefähnlichen Sendungen sind nicht die Bestimmungen des sechsten Abschnitts (Frachtgeschäft), sondern jene des allgemeinen Zivil- und Unternehmensrechts anzuwenden.
 
 ## § 454
-<!-- {"label":"§ 454","id":"NOR40043963","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 454","id":"NOR40148641","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
 
-**Achter Abschnitt**
+**Siebenter Abschnitt**
 **Investitionsersatz**
 § 454. (1) Ein Unternehmer, der an einem vertikalen Vertriebsbindungssystem als gebundener Unternehmer im Sinne des § 30a KartG oder als selbständiger Handelsvertreter (§ 1 HVertrG) teilnimmt, hat bei Beendigung des Vertragsverhältnisses mit dem bindenden Unternehmer Anspruch auf Ersatz von Investitionen, die er nach dem Vertriebsbindungsvertrag für einen einheitlichen Vertrieb zu tätigen verpflichtet war, soweit sie bei der Vertragsbeendigung weder amortisiert noch angemessen verwertbar sind.
 (2) Der Anspruch besteht nicht, wenn
@@ -2973,6 +2967,49 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 (3) Der gebundene Unternehmer verliert den Anspruch, wenn er dem bindenden Unternehmer nicht innerhalb eines Jahres nach Beendigung des Vertragsverhältnisses mitgeteilt hat, dass er seine Rechte geltend macht.
 (4) Ansprüche nach Abs. 1 können zum Nachteil des gebundenen Unternehmers im Voraus durch Vereinbarung weder aufgehoben noch beschränkt werden.
 (5) Der Ausgleichsanspruch nach § 24 HVertrG bleibt von dieser Bestimmung unberührt.
+
+## § 455
+<!-- {"label":"§ 455","id":"NOR40148643","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+
+**Achter Abschnitt**
+**Zahlungsverzug**
+**Anwendungsbereich**
+§ 455. Dieser Abschnitt gilt für Rechtsgeschäfte zwischen Unternehmern sowie für Rechtsgeschäfte zwischen einem Unternehmer und einer juristischen Person des öffentlichen Rechts.
+
+## § 456
+<!-- {"label":"§ 456","id":"NOR40148644","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+
+**Verzugszinsen**
+§ 456. Bei der Verzögerung der Zahlung von Geldforderungen beträgt der gesetzliche Zinssatz 9,2 Prozentpunkte über dem Basiszinssatz. Dabei ist der Basiszinssatz, der am ersten Kalendertag eines Halbjahres gilt, für das jeweilige Halbjahr maßgebend. Soweit der Schuldner für die Verzögerung aber nicht verantwortlich ist, hat er nur die in § 1000 Abs. 1 ABGB bestimmten Zinsen zu entrichten.
+
+## § 457
+<!-- {"label":"§ 457","id":"NOR40148645","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+
+**Dauer von Abnahme- oder Überprüfungsverfahren**
+§ 457. Die Dauer eines gesetzlich oder vertraglich vorgesehenen Abnahme- oder Überprüfungsverfahrens zur Feststellung der vertragsgemäßen Leistungserbringung darf höchstens 30 Tage ab dem Empfang der Ware oder der Erbringung der Dienstleistung betragen. Die Vereinbarung einer längeren Frist kann nur ausdrücklich getroffen werden und ist nur zulässig, soweit dies für den Gläubiger nicht grob nachteilig ist.
+
+## § 458
+<!-- {"label":"§ 458","id":"NOR40148646","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+
+**Entschädigung für Betreibungskosten**
+§ 458. Bei der Verzögerung der Zahlung von Geldforderungen ist der Gläubiger berechtigt, als Entschädigung für etwaige Betreibungskosten vom Schuldner einen Pauschalbetrag von 40 Euro zu fordern. Für den Ersatz von Betreibungskosten, die diesen Pauschalbetrag übersteigen, ist § 1333 Abs. 2 ABGB anzuwenden.
+
+## § 459
+<!-- {"label":"§ 459","id":"NOR40148647","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+
+**Grob nachteilige Vertragsbestimmungen oder Geschäftspraktiken**
+§ 459. (1) Eine Vertragsbestimmung über den Zahlungstermin, die Zahlungsfrist, den Verzugszinssatz oder die Entschädigung für Betreibungskosten ist nichtig, wenn sie für den Gläubiger grob nachteilig ist. Ebenso wenig können aus einer diese Fragen betreffenden Geschäftspraktik rechtliche Wirkungen abgeleitet werden, wenn sie für den Gläubiger grob nachteilig ist.
+(2) Für die Beurteilung der groben Nachteiligkeit einer Vertragsbestimmung oder Geschäftspraktik ist insbesondere zu berücksichtigen, inwieweit diese von der Übung des redlichen Verkehrs abweicht, ob es einen sachlichen Grund für diese Abweichung gibt und um welche Vertragsleistung es sich handelt. Bei einer zu Lasten des Gläubigers vereinbarten Vertragsbestimmung über eine von § 456 abweichende Höhe der Verzugszinsen oder über eine von § 458 erster Satz abweichende Höhe des pauschalen Entschädigungsbetrags ist auch zu berücksichtigen, ob es einen sachlichen Grund für diese Abweichung gibt.
+(3) Die Vereinbarung einer Zahlungsfrist von bis zu 60 Tagen ist keinesfalls grob nachteilig.
+(4) Der Ausschluss von Verzugszinsen ist jedenfalls grob nachteilig.
+(5) Der Ausschluss der Entschädigung für Betreibungskosten nach § 458 gilt als grob nachteilig, sofern er nicht ausnahmsweise nach den Umständen des jeweiligen Rechtsgeschäfts sachlich gerechtfertigt ist.
+
+## § 460
+<!-- {"label":"§ 460","id":"NOR40148648","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+
+**Verbandsklage**
+§ 460. (1) Ein Unternehmer, der im geschäftlichen Verkehr ohne sachliche Rechtfertigung grob nachteilige Vertragsbestimmungen im Sinn des § 459 verwendet oder grob nachteilige Geschäftspraktiken in diesem Sinn ausübt, kann von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern auf Unterlassung geklagt werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. Der Unterlassungsanspruch kann auch von der Wirtschaftskammer Österreich und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs geltend gemacht werden. Die §§ 24, 25 Abs. 3 bis 7 und 26 UWG 1984 sind sinngemäß anzuwenden.
+(2) Die Gefahr einer Verwendung derartiger Vertragsbestimmungen oder einer Ausübung derartiger Geschäftspraktiken besteht nicht mehr, wenn der Unternehmer nach Abmahnung durch eine nach Abs. 1 klagebefugte Vereinigung binnen angemessener Frist eine mit angemessener Konventionalstrafe (§ 1336 ABGB) besicherte Unterlassungserklärung abgibt.
 
 ## § 474
 <!-- {"label":"§ 474","id":"NOR12021903","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->

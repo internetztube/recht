@@ -4621,22 +4621,15 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 § 904. Ist keine gewisse Zeit für die Erfüllung des Vertrages bestimmt worden; so kann sie sogleich, nähmlich ohne unnöthigen Aufschub, gefordert werden. Hat der Verpflichtete die Erfüllungszeit seiner Willkühr vorbehalten; so muß man entweder seinen Tod abwarten, und sich an die Erben halten; oder, wenn es um eine bloß persönliche, nicht vererbliche, Pflicht zu thun ist, die Erfüllungszeit von dem Richter nach Billigkeit festsetzen lassen. Letzteres findet auch dann Statt, wenn der Verpflichtete die Erfüllung, nach Möglichkeit, oder Thunlichkeit versprochen hat. Uebrigens müssen die Vorschriften, welche oben (§§ 704 – 706) in Rücksicht der den letzten Anordnungen beygerückten Zeitbestimmung gegeben werden, auch hier angewendet werden.
 
 ## § 905
-<!-- {"label":"§ 905","id":"NOR40070120","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 905","id":"NOR40148655","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
 
-§ 905. (1) Kann der Erfüllungsort weder aus der Verabredung noch aus der Natur oder dem Zwecke des Geschäftes bestimmt werden, so ist an dem Orte zu leisten, wo der Schuldner zur Zeit des Vertragsabschlusses seinen Wohnsitz hatte, oder, wenn die Verbindlichkeit im Betriebe des gewerblichen oder geschäftlichen Unternehmens des Schuldners entstand, am Orte der Niederlassung. In Ansehung des Maßes, des Gewichtes und der Geldsorten ist auf den Ort der Erfüllung zu sehen.
-(2) Geldzahlungen hat der Schuldner im Zweifel auf seine Gefahr und Kosten dem Gläubiger an dessen Wohnsitz (Niederlassung) zu übermachen. Hat sich dieser nach der Entstehung der Forderung geändert, so trägt der Gläubiger die dadurch bewirkte Erhöhung der Gefahr und der Kosten.
-3) Aus der Übernahme der Kosten der Versendung durch den Schuldner allein folgt noch nicht, dass der Ort, an den die Versendung zu erfolgen hat, für den Schuldner als Erfüllungsort zu gelten hat.
+§ 905. (1) Kann der Erfüllungsort weder aus der Verabredung noch aus der Natur oder dem Zwecke des Geschäftes bestimmt werden, so ist an dem Orte zu leisten, wo der Schuldner zur Zeit des Vertragsabschlusses seinen Wohnsitz hatte, oder, wenn die Verbindlichkeit im Betriebe des gewerblichen oder geschäftlichen Unternehmens des Schuldners entstand, am Orte der Niederlassung. Für das Maß und das Gewicht ist der Ort der Erfüllung maßgeblich.
+(2) Aus der Übernahme der Kosten der Versendung durch den Schuldner allein folgt noch nicht, dass der Ort, an den die Versendung zu erfolgen hat, für den Schuldner als Erfüllungsort zu gelten hat.
 
 ## § 905a
-<!-- {"label":"§ 905a","id":"NOR40070121","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 905a","id":"NOR40148657","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
 
-§ 905a. (1) Ist eine in ausländischer Währung ausgedrückte Geldschuld im Inland zu zahlen, so kann die Zahlung in inländischer Währung erfolgen, es sei denn, dass die Zahlung in ausländischer Währung ausdrücklich bedungen worden ist.
-(2) Die Umrechnung erfolgt nach dem zur Zeit der Zahlung am Zahlungsort maßgeblichen Kurswert. Wenn der Schuldner die Zahlung verzögert, hat der Gläubiger die Wahl zwischen dem bei Fälligkeit und dem zur Zeit der Zahlung maßgeblichen Kurswert.
-
-## § 905b
-<!-- {"label":"§ 905b","id":"NOR40070122","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
-
-§ 905b. Wird eine nur der Gattung nach bestimmte Sache geschuldet, so ist diese in mittlerer Art und Güte zu leisten.
+§ 905a. Wird eine nur der Gattung nach bestimmte Sache geschuldet, so ist diese in mittlerer Art und Güte zu leisten.
 
 ## § 906
 <!-- {"label":"§ 906","id":"NOR40070123","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -4648,6 +4641,18 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 <!-- {"label":"§ 907","id":"NOR12018631","since":"1812-01-01"} -->
 
 § 907. Wird ein Vertrag ausdrücklich mit Vorbehalt der Wahl geschlossen, und dieselbe durch zufälligen Untergang eines oder mehrerer Wahlstücke vereitelt; so ist der Theil, dem die Wahl zusteht, an den Vertrag nicht gebunden. Unterläuft aber ein Verschulden des Verpflichteten; so muß er dem Berechtigten für die Vereitlung der Wahl haften.
+
+## § 907a
+<!-- {"label":"§ 907a","id":"NOR40148659","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+
+§ 907a. (1) Eine Geldschuld ist am Wohnsitz oder an der Niederlassung des Gläubigers zu erfüllen, indem der Geldbetrag dort übergeben oder auf ein vom Gläubiger bekanntgegebenes Bankkonto überwiesen wird. Haben sich nach der Entstehung der Forderung der Wohnsitz oder die Niederlassung des Gläubigers oder dessen Bankverbindung geändert, so trägt der Gläubiger eine dadurch bewirkte Erhöhung der Gefahr und der Kosten für die Erfüllung.
+(2) Wird eine Geldschuld durch Banküberweisung erfüllt, so hat der Schuldner den Überweisungsauftrag so rechtzeitig zu erteilen, dass der geschuldete Betrag bei Fälligkeit auf dem Konto des Gläubigers wertgestellt ist. Wenn der Fälligkeitstermin nicht schon im Vorhinein bestimmt ist, sondern die Fälligkeit erst durch Erbringung der Gegenleistung, Rechnungsstellung, Zahlungsaufforderung oder einen gleichartigen Umstand ausgelöst wird, hat der Schuldner den Überweisungsauftrag ohne unnötigen Aufschub nach Eintritt des für die Fälligkeit maßgeblichen Umstands zu erteilen. Der Schuldner trägt die Gefahr für die Verzögerung oder das Unterbleiben der Gutschrift auf dem Konto des Gläubigers, soweit die Ursache dafür nicht beim Bankinstitut des Gläubigers liegt.
+
+## § 907b
+<!-- {"label":"§ 907b","id":"NOR40148656","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+
+§ 907b. (1) Ist eine in ausländischer Währung ausgedrückte Geldschuld im Inland zu zahlen, so kann die Zahlung in inländischer Währung erfolgen, es sei denn, dass die Zahlung in ausländischer Währung ausdrücklich bedungen worden ist.
+(2) Die Umrechnung erfolgt nach dem zur Zeit der Zahlung am Zahlungsort maßgeblichen Kurswert. Wenn der Schuldner die Zahlung verzögert, hat der Gläubiger die Wahl zwischen dem bei Fälligkeit und dem zur Zeit der Zahlung maßgeblichen Kurswert.
 
 ## § 908
 <!-- {"label":"§ 908","id":"NOR12018632","since":"1812-01-01"} -->
@@ -5756,10 +5761,10 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 § 1099. Bey Vermiethungen trägt alle Lasten und Abgaben der Vermiether. Bey eigentlichen Pachtungen, wenn sie in Pausch und Bogen geschehen, übernimmt der Pächter mit Ausschluß der eingetragenen Hypothecar-Lasten, alle übrige; wird aber die Pachtung nach einem Anschlage geschlossen, so trägt er jene Lasten, welche von dem Ertrage abgezogen worden sind, oder bloß von den Früchten, und nicht von dem Grunde selbst entrichtet werden müssen.
 
 ## § 1100
-<!-- {"label":"§ 1100","id":"NOR12018829","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1100","id":"NOR40148658","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
 
 **3) Zins.**
-§ 1100. Ist nichts anderes vereinbart oder ortsüblich, so ist der Zins, wenn eine Sache auf ein oder mehrere Jahre in Bestand genommen wird, halbjährlich, bei einer kürzeren Bestandzeit hingegen nach Verlauf derselben zu entrichten.
+§ 1100. Ist nichts anderes vereinbart oder ortsüblich, so ist der Zins, wenn eine Sache auf ein oder mehrere Jahre in Bestand genommen wird, halbjährlich, bei einer kürzeren Bestandzeit hingegen nach Verlauf derselben zu entrichten. Bei der Raummiete ist der Zins monatlich, und zwar jeweils am Fünften des Monats, zu entrichten.
 
 ## § 1101
 <!-- {"label":"§ 1101","id":"NOR12018830","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -7370,10 +7375,10 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1416. Wird die Willensmeinung des Schuldners bezweifelt, oder von dem Gläubiger widersprochen; so sollen zuerst die Zinsen, dann das Capital, von mehreren Capitalien aber dasjenige, welches schon eingefordert, oder wenigstens fällig ist, und nach diesem dasjenige, welches schuldig zu bleiben dem Schuldner am meisten beschwerlich fällt, abgerechnet werden.
 
 ## § 1417
-<!-- {"label":"§ 1417","id":"NOR12019163","since":"1812-01-01"} -->
+<!-- {"label":"§ 1417","id":"NOR40148660","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
 
 **wann;**
-§ 1417. Wenn die Zahlungsfrist auf keine Art bestimmt ist; so tritt die Verbindlichkeit, die Schuld zu zahlen, erst mit dem Tage ein, an welchem die Einmahnung geschehen ist (§. 904).
+§ 1417. Wenn die Zahlungsfrist auf keine Art bestimmt ist; so tritt die Verbindlichkeit, die Schuld zu zahlen, erst mit dem Tage ein, an welchem die Einmahnung geschehen ist (§. 904). Für die Zahlungsfrist bei Erfüllung einer Geldschuld durch Banküberweisung gilt § 907a Abs. 2.
 
 ## § 1418
 <!-- {"label":"§ 1418","id":"NOR12019164","since":"1812-01-01"} -->
@@ -7386,9 +7391,9 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1419. Hat der Gläubiger gezögert, die Zahlung anzunehmen; so fallen die widrigen Folgen auf ihn.
 
 ## § 1420
-<!-- {"label":"§ 1420","id":"NOR12019166","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1420","id":"NOR40148661","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
 
-§ 1420. Wenn der Ort und die Art der Leistung nicht bestimmt sind, so müssen die oben (§ 905) aufgestellten Vorschriften angewendet werden.
+§ 1420. Wenn der Ort und die Art der Leistung nicht bestimmt sind, so müssen die oben (§ 905, § 907a Abs. 1) aufgestellten Vorschriften angewendet werden.
 
 ## § 1421
 <!-- {"label":"§ 1421","id":"NOR40013405","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
@@ -7946,15 +7951,6 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 - 7. Wird ein Kind vor Ablauf von 300 Tagen nach Scheidung oder Aufhebung oder Nichtigerklärung der Ehe geboren, so wird es ehelich, wenn der frühere Ehemann der Mutter ab dem 1. Juli 2004 die Vaterschaft anerkennt. Für ein solches Kind gelten der § 161 Abs. 2 und 3 ABGB sowie die §§ 162a bis 162d ABGB entsprechend. Hinsichtlich der Obsorge gilt § 166 erster Satz ABGB entsprechend, doch können die Eltern dem Gericht eine Vereinbarung über die Betrauung mit der Obsorge nach § 177 ABGB vorlegen; § 177a Abs. 2 ABGB gilt entsprechend.
 - 8. § 159 Abs. 1 erster und dritter Satz und Abs. 2 ABGB treten mit Ablauf des 30. Juni 2004 außer Kraft; ab diesem Zeitpunkt sind neue Beteiligungen des Staatsanwalts nach Art. 3 § 6 Z 4 der Verordnung über die Angleichung familienrechtlicher Vorschriften, dRGBL. 1943 I S 80, nicht mehr zulässig.
 - 9. In gerichtlichen Abstammungsverfahren, die zum Ablauf des 30. Juni 2004 noch anhängig sind, sind die bisher geltenden Bestimmungen mit Ausnahme der §§ 156, 157, 158 und 159 Abs. 1 zweiter Satz ABGB weiter anzuwenden. Gleiches gilt für die Wirkung der Entscheidung in diesen Verfahren. Klagen des Ehemanns und Klagen oder Anträgen des Staatsanwalts gemäß § 159 ABGB ist, vorbehaltlich des § 156a ABGB, stattzugeben, wenn feststeht, dass das Kind nicht vom Ehemann abstammt.
-
-## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40034179","since":"2002-08-01"} -->
-
-**Artikel V**
-**Verbandsklage**
-**(Anm.: Zu den §§ 1000, 1333, 1334 und 1335, JGS Nr. 946/1811)**
-- 1. Ein Unternehmer, der im geschäftlichen Verkehr ohne sachliche Rechtfertigung grob nachteilige Zahlungsbedingungen verwendet, indem er einem anderen unangemessen lange Zahlungsfristen oder wesentlich unter den gesetzlichen Zinsen liegende Verzugszinsen aufzwingt, kann von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern auf Unterlassung geklagt werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. Der Unterlassungsanspruch kann auch von der Wirtschaftskammer Österreich und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs geltend gemacht werden. Die §§ 24, 25 Abs. 3 bis 7 und 26 UWG 1984 sind sinngemäß anzuwenden.
-- 2. Die Gefahr einer Verwendung derartiger Zahlungsbedingungen besteht nicht mehr, wenn der Unternehmer nach Abmahnung durch eine nach Z 1 klagebefugte Vereinigung binnen angemessener Frist eine mit angemessener Konventionalstrafe (§ 1336 ABGB) besicherte Unterlassungserklärung abgibt.
 
 ## Art. 6 § 2
 <!-- {"label":"Art. 6 § 2","id":"NOR12160365","since":"1997-04-01"} -->

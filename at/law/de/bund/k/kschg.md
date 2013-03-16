@@ -205,6 +205,13 @@ language_status: "official"
 - 7. ein Rechtsstreit zwischen dem Unternehmer und dem Verbraucher durch einen oder mehrere Schiedsrichter entschieden werden soll.
 (3) Eine in Allgemeinen Geschäftsbedingungen oder Vertragsformblättern enthaltene Vertragsbestimmung ist unwirksam, wenn sie unklar oder unverständlich abgefaßt ist.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40148651","since":"2013-03-16","amended_by":"BGBl. I Nr. 50/2013"} -->
+
+**Erfüllung einer Geldschuld**
+§ 6a. (1) Sofern nicht nach der Natur des Vertragsverhältnisses – wie etwa bei Zug um Zug zu erfüllenden Verträgen – Barzahlung verkehrsüblich ist, hat der Unternehmer dem Verbraucher für die Erfüllung von dessen Geldschuld ein verkehrsübliches Bankkonto bekanntzugeben. Dies gilt nicht, wenn eine bestimmte andere Art der Erfüllung – etwa im Weg der Einziehung oder mittels Kreditkarte – vereinbart wurde.
+(2) Wird die Geldschuld eines Verbrauchers gegenüber einem Unternehmer durch Banküberweisung erfüllt, so reicht es für die Rechtzeitigkeit der Erfüllung – abweichend von § 907a Abs. 2 erster Satz ABGB – auch bei einem im Vorhinein bestimmten Fälligkeitstermin aus, dass der Verbraucher am Tag der Fälligkeit den Überweisungsauftrag erteilt.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12039270","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
