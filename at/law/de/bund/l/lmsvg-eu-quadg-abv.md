@@ -23,13 +23,13 @@ language_status: "official"
 - 4. zusätzlich erforderliche amtliche Kontrollen gemäß § 24 LMSVG auf Grund der Wahrnehmung eines Verstoßes gegen lebensmittelrechtliche Vorschriften.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40128519","since":"2011-04-28","amended_by":"BGBl. II Nr. 135/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40148769","since":"2013-03-20","amended_by":"BGBl. II Nr. 74/2013"} -->
 
-Pauschbeträge
+**Pauschbeträge**
 § 2. (1) Die Pauschbeträge für Tätigkeiten gemäß § 1 betragen für jedes Aufsichtsorgan gemäß § 24 LMSVG oder Organ gemäß § 47 Abs. 3 LMSVG und jede angefangene halbe Stunde
-| 1. an Werktagen mit Ausnahme von Samstagen zwischen 6.00 Uhr und 22.00 Uhr ......... | 27 € |
-| 2. an Samstagen zwischen 6.00 Uhr und 22.00 Uhr ........................................................... | 41 € |
-| 3. an Werktagen zwischen 22.00 Uhr und 6.00 Uhr und Sonn- und Feiertagen ................ | 54 €. |
+| 1. an Werktagen mit Ausnahme von Samstagen zwischen 6.00 Uhr und 22.00 Uhr ......... | 31 € |
+| 2. an Samstagen zwischen 6.00 Uhr und 22.00 Uhr ........................................................... | 47 € |
+| 3. an Werktagen zwischen 22.00 Uhr und 6.00 Uhr und Sonn- und Feiertagen ................ | 62 €. |
 (2) Der Berechnung der Höhe von Verwaltungsabgaben ist, vorbehaltlich der Abs. 3 und 4, nur die zur Vornahme der Amtshandlung selbst einschließlich allfälliger Begehungen und Besichtigungen aufgewendete Zeit, nicht aber der Zeitaufwand zugrunde zu legen, der mit der Zurücklegung des Hin- und Rückweges zwischen dem Amt und dem Ort des Unternehmens gemäß § 3 Z 10 LMSVG verbunden ist.
 (3) Bei Kontrolltätigkeiten im Sinne des § 1 Z 1 und 4 gilt Abs. 2 mit der Maßgabe, dass der Höhe von Verwaltungsabgaben ein Betrag für die Zurücklegung des Hin- und Rückweges in der Höhe von 50 € hinzuzurechnen ist.
 (4) Bei Benützung öffentlicher Verkehrsmittel werden anstelle des Betrages gemäß Abs. 3 nur die tatsächlichen Fahrtauslagen vergütet.
@@ -47,6 +47,7 @@ Pauschbeträge
 § 4. Für die Erteilung einer Ausfuhrberechtigung ist unbeschadet des § 2 eine Gebühr in der Höhe von 180 € zu entrichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40092207","since":"2008-03-01","amended_by":"BGBl. II Nr. 323/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40148770","since":"2013-03-20","amended_by":"BGBl. II Nr. 74/2013"} -->
 
-§ 5. Die Verordnung in der Fassung BGBl. II Nr. 323/2007 tritt am 1. März 2008 in Kraft.
+§ 5. (1) Die Verordnung in der Fassung BGBl. II Nr. 323/2007 tritt am 1. März 2008 in Kraft.
+(2) Für zum Zeitpunkt des Inkrafttretens anhängige Verfahren gelten die Pauschbeträge in der Fassung BGBl. II Nr. 135/2011.
