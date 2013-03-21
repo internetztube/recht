@@ -638,7 +638,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40132482","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 41a","id":"NOR40148650","since":"2013-03-21","amended_by":"BGBl. I Nr. 50/2013"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -670,6 +670,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (25) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 tritt mit 30. April 2011 in Kraft.
 (26) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2011 tritt mit 31. August 2011 in Kraft.
 (27) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011 tritt mit 1. Jänner 2012 in Kraft.
+(28) § 6a in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013, tritt mit 16. März 2013 in Kraft und ist in dieser Fassung auf Verträge anzuwenden, die ab dem 16. März 2013 geschlossen werden. Auf Verträge, die vor dem 16. März 2013 geschlossen wurden, sind die bisherigen Bestimmungen weiter anzuwenden; wenn solche früher geschlossenen Verträge jedoch wiederholte Geldleistungen vorsehen, gelten die neuen Bestimmungen für diejenigen Zahlungen, die ab dem 16. März 2013 fällig werden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
@@ -714,6 +715,14 @@ Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschut
 **Umsetzung**
 **(Anm.: aus BGBl. I Nr. 48/2001, zu BGBl. Nr. 140/1979)**
 Mit diesem Bundesgesetz wird die Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S 12, umgesetzt.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40148652","since":"2013-03-21"} -->
+
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2013, zu § 6a, BGBl. Nr. 140/1979)**
+Mit diesem Bundesgesetz werden die Richtlinie 2011/7/EU zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 48 vom 23. Februar 2011, S. 1, und die Richtlinie 2011/90/EU zur Änderung von Anhang I Teil II der Richtlinie 2008/48/EG mit zusätzlichen Annahmen für die Berechnung des effektiven Jahreszinses, ABl. Nr. L 296 vom 15. November 2011, S. 35, umgesetzt.
 
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR40079155","since":"2006-07-01"} -->

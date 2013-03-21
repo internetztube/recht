@@ -7840,11 +7840,11 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40146883","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 1503","id":"NOR40148662","since":"2013-03-21","amended_by":"BGBl. I Nr. 50/2013"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
-§ 1503. Für das Inkrafttreten des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I 15/2013, gilt Folgendes:
+§ 1503. (1) Für das Inkrafttreten des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I 15/2013, gilt Folgendes:
 - 1. Das Kindschafts- und Namensrechts-Änderungsgesetzes 2013 tritt, soweit im Folgenden nichts anderes bestimmt ist, mit 1. Februar 2013 in Kraft.
 - 2. Die §§ 93 bis 93c in der Fassung dieses Bundesgesetzes sind auf Ehegatten anzuwenden, die die Ehe nach dem 31. März 2013 schließen.
 - 3. Die §§ 148 Abs. 3 und 152 in der Fassung dieses Bundesgesetzes sind auf zu gerichtlichem Protokoll erklärte Zustimmungen entsprechend anzuwenden.
@@ -7854,6 +7854,8 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 - 7. Rechte und Pflichten zum Gebrauch eines Namens, die auf Grund eines vor dem 1. April 2013 erfolgten namensrechtlich bedeutsamen Ereignisses erworben oder entstanden sind, bleiben unberührt.
 - 8. § 142 samt Überschrift in der Fassung dieses Bundesgesetzes ist, außer in vor dem auf die Kundmachung folgenden Tag anhängig gemachten gerichtlichen Verfahren auch auf Anerkenntnisse anzuwenden, die vor dem Inkrafttreten des § 142 erklärt worden sind. § 142 tritt mit dem auf die Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt folgenden Tag in Kraft.
 - 9. Verordnungen zur Durchführung dieses Bundesgesetzes können ab dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag an erlassen werden; sie treten frühestens mit 1. Februar 2013 in Kraft.
+  - (2) 1. Die §§ 905, 907a, 1417 und 1420 in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013, sowie die Änderung der Paragraphenbezeichnung des bisherigen § 905a in § 907b und des bisherigen § 905b in § 905a durch dieses Bundesgesetz treten mit 16. März 2013 in Kraft. Die genannten Bestimmungen sind in der Fassung des Zahlungsverzugsgesetzes auf Rechtsverhältnisse anzuwenden, die ab dem 16. März 2013 begründet werden. Auf Rechtsverhältnisse, die vor dem 16. März 2013 begründet wurden, sind die bisherigen Bestimmungen weiter anzuwenden; wenn solche früher begründeten Rechtsverhältnisse jedoch wiederholte Geldleistungen vorsehen, gelten die neuen Bestimmungen für diejenigen Zahlungen, die ab dem 16. März 2013 fällig werden.
+  - 2. § 1100 in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013, tritt mit 16. März 2013 in Kraft und ist in dieser Fassung auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen wurden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
@@ -8013,6 +8015,14 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 **Umsetzung**
 **(Anm.: aus BGBl. I Nr. 118/2002, zu den §§ 1000, 1333, 1334 und 1335, JGS Nr. 946/1811)**
 Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 200 vom 8. August 2000, S 35, umgesetzt.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40148654","since":"2013-03-21"} -->
+
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2013, zu den §§ 905, 905a, 905b, 907a, 907b, 1100, 1417 und 1420, JGS Nr. 946/1811)**
+Mit diesem Bundesgesetz werden die Richtlinie 2011/7/EU zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 48 vom 23. Februar 2011, S. 1, und die Richtlinie 2011/90/EU zur Änderung von Anhang I Teil II der Richtlinie 2008/48/EG mit zusätzlichen Annahmen für die Berechnung des effektiven Jahreszinses, ABl. Nr. L 296 vom 15. November 2011, S. 35, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12160107","since":"1984-07-01"} -->

@@ -5592,7 +5592,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40137585","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 906","id":"NOR40148642","since":"2013-03-21","amended_by":"BGBl. I Nr. 50/2013"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5619,6 +5619,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (22) Die §§ 34 Abs. 1 und Abs. 5, 38 Abs. 5, 131 Z 3 und 5, 136 Abs. 2, 141 Abs. und 3 (Anm.: richtig: 141 Abs. 1 und 3), 143 Abs. 1, 144 Abs. 1, 145 Abs. 1 und 2, 146 Abs. 3, 171 Abs. 2, 187 Abs. 1 und 2, die Überschrift vor § 188, § 188 Abs. 1 und 2 sowie §§ 370 Abs. 1, 888 und 889 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft. § 144 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 ist anzuwenden, wenn das Insolvenzverfahren nach dem 30. Juni 2010 eröffnet oder wieder aufgenommen (§ 158 Abs. 2 IO) wurde.
 (23) § 283 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft. § 283 in der Fassung des genannten Bundesgesetzes ist auf Verstöße gegen die in § 283 Abs. 1 genannten Pflichten anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden oder fortdauern. Hat die Offenlegungsfrist vor dem 1. März 2011 geendet und ist die Offenlegung nicht bis zum 28. Februar 2011 erfolgt, so ist mit einer Zwangsstrafverfügung nach § 283 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011 gegen das offenlegungspflichtige Organ sowie die Gesellschaft vorzugehen. Erst bei Unterbleiben der Offenlegung für jeweils weitere zwei Monate nach dem 28. Februar 2011 kommen die Bestimmungen des § 283 Abs. 4 und 5 jeweils in der Fassung des genannten Bundesgesetzes zur Anwendung. In Ansehung von Säumnissen der jeweiligen Organe vor dem 1. Jänner 2011 ist § 283 in der bis dahin geltenden Fassung anzuwenden.
 (24) § 241 Abs. 4 und § 243b Abs. 2 Z 2 und 3 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Juli 2012 in Kraft und sind auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2011 begonnen haben.
+(25) § 5 und der Achte Abschnitt des Vierten Buches mit den §§ 455 bis 460 jeweils in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013, die Änderung der Abschnittsbezeichnung vor § 454 durch dieses Bundesgesetz sowie die Aufhebung des § 352 durch dieses Bundesgesetz treten mit 16. März 2013 in Kraft. Die genannten Bestimmungen sind in der Fassung des Zahlungsverzugsgesetzes auf Verträge anzuwenden, die ab dem 16. März 2013 geschlossen werden. Auf Verträge, die vor dem 16. März 2013 geschlossen wurden, sind die bisherigen Bestimmungen weiter anzuwenden.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
@@ -5697,6 +5698,14 @@ Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlu
 **Hinweis auf Umsetzung**
 **(Anm.: aus BGBl. I Nr. 161/2004, zu den §§ 27, 221, 228, 231, 237, 243, 245 248, 250, 260, 265, 267, 274 und 906, dRGBl. S 219/1897)**
 § 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40148649","since":"2013-03-21"} -->
+
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2013, zu den §§ 5, 454 bis 460, dRGBl. S. 219/1897)**
+Mit diesem Bundesgesetz werden die Richtlinie 2011/7/EU zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 48 vom 23. Februar 2011, S. 1, und die Richtlinie 2011/90/EU zur Änderung von Anhang I Teil II der Richtlinie 2008/48/EG mit zusätzlichen Annahmen für die Berechnung des effektiven Jahreszinses, ABl. Nr. L 296 vom 15. November 2011, S. 35, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12160159","since":"1990-08-01"} -->

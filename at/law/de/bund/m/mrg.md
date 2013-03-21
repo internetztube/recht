@@ -1109,19 +1109,12 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 4,47 Euro)
 § 2. Die Art. I bis III sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1989 liegt.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12160372","since":"1999-09-01"} -->
+<!-- {"label":"Art. 9","id":"NOR40148631","since":"2013-03-21"} -->
 
-**Artikel IX**
-**Inkrafttreten, Übergangsbestimmungen**
-**(Anm.: aus BGBl. I Nr. 147/1999, zu den §§ 17, 24, 33a und 34, BGBl. Nr. 520/1981)**
-- 1. Artikel I Z 24, 25, 34, 36 und 39, Artikel II Z 1 bis 9, Artikel III Z 5 lit. a, Z 6, 7, 8 lit. a und Z 9, Artikel V Z 1 sowie Artikel VI Z 3 und 6 treten mit 1. Jänner 2000 in Kraft.
-- 2. Artikel VII und VIII treten mit 1. Jänner 1999 in Kraft.
-- 3. Im übrigen treten die Bestimmungen dieses Bundesgesetzes mit 1. September 1999 in Kraft.
-(Anm.: Z 3a bis 5 betreffen andere Rechtsvorschriften)
-- 6. Auf am 1. Jänner 2000 anhängige Verfahren gemäß § 22 Abs. 1 Z 7 WGG oder § 37 Abs. 1 Z 9 MRG sind § 16 Abs. 2 WGG, § 17 Abs. 2 MRG und § 24 Abs. 2a MRG jeweils in der Fassung dieses Bundesgesetzes anzuwenden, wenn die Entscheidung erster Instanz nicht bis zum Ablauf des 31. Dezember 1999 ergangen ist. Wenn in einem solchen Verfahren ein Mieter oder sonstiger Nutzungsberechtigter nur wegen der durch Art. I Z 34 oder Art. II Z 3 lit. b dieses Bundesgesetzes vorgesehenen Änderungen unterliegt, hat die Bauvereinigung beziehungsweise der Vermieter dem Mieter oder sonstigen Nutzungsberechtigten ungeachtet dieses Verfahrensausgangs die Kosten des Verfahrens mit Ausnahme der Kosten rechtsfreundlicher Vertretung zu ersetzen.
-- 7. Auf am 1. Jänner 2000 anhängige Verfahren ist nicht § 33a MRG, sondern weiterhin der bisherige § 34 Abs. 3 MRG anzuwenden.
-(Anm.: Z 8 bis 10 betreffen andere Rechtsvorschriften)
-- 11. Im übrigen sind die Bestimmungen dieses Bundesgesetzes ab dem jeweiligen Zeitpunkt ihres Inkrafttretens auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen worden sind.
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2013, zu § 15, BGBl. Nr. 520/1981)**
+Mit diesem Bundesgesetz werden die Richtlinie 2011/7/EU zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 48 vom 23. Februar 2011, S. 1, und die Richtlinie 2011/90/EU zur Änderung von Anhang I Teil II der Richtlinie 2008/48/EG mit zusätzlichen Annahmen für die Berechnung des effektiven Jahreszinses, ABl. Nr. L 296 vom 15. November 2011, S. 35, umgesetzt.
 
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR40047069","since":"2005-01-01"} -->
