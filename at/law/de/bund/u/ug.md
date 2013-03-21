@@ -235,6 +235,102 @@ durchzuführen.
 (8) Die Ergebnisse aller Evaluierungen sind den Entscheidungen der Universitätsorgane zugrunde zu legen. Die Beurteilung der Lehre durch die Studierenden ist bei den Leistungsvereinbarungen zu berücksichtigen.
 (9) Der Aufwand für von der Bundesministerin oder vom Bundesminister veranlasste Evaluierungen ist vom Bund zu tragen.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40148600","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
+
+**2a. Unterabschnitt**
+**Implementierung der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung**
+**Ziele der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung**
+§ 14a. (1) Im Hinblick auf das längerfristige Ziel, die öffentlichen und privaten Ausgaben für den tertiären Bildungssektor nachhaltig und den Ansprüchen einer modernen Wissensgesellschaft entsprechend zu gestalten, werden die Schritte gesetzt, um eine transparente Gestaltung der Finanzierung der Universitäten zu verwirklichen.
+(2) Ziel der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung ist es, eine ausreichende Anzahl von Studienplätzen unter im internationalen Vergleich qualitativ adäquaten Studienbedingungen zur Verfügung zu stellen. Insbesondere sind unter Berücksichtigung der Bedürfnisse des jeweiligen wissenschaftlichen oder künstlerischen Faches die Betreuungsrelationen zu verbessern.
+(3) Im Zuge der Implementierung der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung soll, ohne die Gesamtzahl der an den Universitäten zugelassenen Studierenden zu verringern, der Anteil der prüfungsaktiven Studien und die Zahl der abgeschlossenen Studien gesteigert werden. Gleichzeitig wird unter Berücksichtigung der universitäts- bzw. fachspezifischen Besonderheiten angestrebt, Studienbedingungen zu vermeiden, die Studienabbrüche sowie überdurchschnittliche Studiendauern zur Folge haben.
+
+## § 14b
+<!-- {"label":"§ 14b","id":"NOR40148601","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
+
+**Grundprinzipien der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung**
+§ 14b. (1) Die Universitäten sind vom Bund zu finanzieren. Dabei sind die finanziellen Leistungsmöglichkeiten des Bundes, seine Anforderungen an die Universitäten und die Aufgabenerfüllung der Universitäten zu berücksichtigen. Die Umsetzung der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung erfolgt innerhalb des jeweils gültigen Bundesfinanzrahmens.
+(2) Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen bis spätestens 30. September des zweiten Jahres jeder Leistungsvereinbarungsperiode gemäß § 13 unter Berücksichtigung der erwarteten Studierendenzahlen und der Betreuungsverhältnisse den für die nächste Leistungsvereinbarungsperiode zur Finanzierung der Universitäten zur Verfügung stehenden Gesamtbetrag und dessen Aufteilung in die Teilbeträge für die universitären Leistungsbereiche Lehre, Forschung bzw. Entwicklung und Erschließung der Künste sowie Infrastruktur und klinischer Mehraufwand festzusetzen und darüber das Einvernehmen gemäß § 60 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 62/2012, herzustellen.
+(3) Die Finanzierung der universitären Lehre orientiert sich an der Anzahl der von den Universitäten angebotenen und betreuten Studienplätze. Studienplätze ähnlicher Ausrichtung und Ausstattungsnotwendigkeit werden zu Fächergruppen zusammengefasst, für die jeweils eine einheitliche Gewichtung durch Verordnung der Bundesministerin oder des Bundesministers festgelegt wird. Der Betrag pro Studienplatz ergibt sich aus der Festlegung des Teilbetrags für Lehre gemäß Abs. 2 sowie aus der Anzahl der gewichteten Studienplätze. Für die Feststellung der Anzahl der gewichteten Studienplätze wird der Indikator „„Anzahl“ der prüfungsaktiv betriebenen ordentlichen Bachelor-, Diplom- und Masterstudien mit Gewichtung nach Fächergruppen“ herangezogen.
+
+## § 14c
+<!-- {"label":"§ 14c","id":"NOR40148602","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
+
+**Begriffsbestimmungen**
+§ 14c. (1) Der Begriff „Studienplatz“ im Sinne der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung umfasst jedes ordentliche Studium, das von einer oder einem Studierenden prüfungsaktiv betrieben wird. Prüfungsaktiv bedeutet, dass nur jene Studien berücksichtigt werden, in denen im betreffenden Studienjahr im betreffenden Studium mindestens 16 ECTS-Anrechnungspunkte oder positiv beurteilte Studienleistungen im Umfang von wenigstens 8 Semesterstunden erbracht wurden.
+(2) „Studienwerberinnen und werber“ im Sinne der §§ 14g und 14h sind jene Personen, die an der betreffenden Universität die erstmalige Zulassung zu einem bestimmten Studium beantragen.
+(3) „Studienanfängerinnen und anfänger“ im Sinne der §§ 14g und 14h sind jene Studienwerberinnen und werber, die nach allfälliger Absolvierung eines Aufnahme- oder Auswahlverfahrens gemäß §§ 14g oder 14h tatsächlich zum Studium zugelassen werden.
+(4) Die „Anzahl an Studienplätzen für Studienanfängerinnen und anfänger“ im Zusammenhang mit der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung ist die Summe jener Studienplätze, welche von den Universitäten österreichweit bzw. von einer Universität für Studienanfängerinnen und anfänger pro Studienjahr und Studienfeld zur Verfügung gestellt werden muss. Die Festlegung der Anzahl erfolgt österreichweit durch die Verordnung der Bundesministerin oder des Bundesministers gemäß § 14d Abs. 3 im Einvernehmen mit dem Hauptausschuss des Nationalrats bzw. gemäß § 14h Abs. 2 und auf Universitätsebene durch die Leistungsvereinbarung.
+(5) „Fächergruppen“ im Sinne der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung sind die Zuordnungen der an den österreichischen Universitäten eingerichteten Studien nach Kriterien der fachlichen Ausrichtung und der Ausstattungsnotwendigkeit in verschiedene Gruppen, die nach der fachlichen Ausrichtung und Ausstattungsnotwendigkeit eine Gewichtung erhalten. Die Gewichtung erfolgt gemäß § 14b Abs. 3 durch Verordnung der Bundesministerin oder des Bundesministers.
+(6) „Studium“ im Sinne der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung sind alle Bachelor-, Diplom-, Master- sowie Doktoratsstudien, einschließlich individueller Studien. §§ 14g und 14h umfassen ausschließlich Bachelor- und Diplomstudien ohne Berücksichtigung von individuellen Studien, zu denen eine Zulassung möglich ist.
+(7) „Studienfelder“ im Sinne der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung sind fachliche Zuordnungen der Studien gemäß Abs. 6 nach der ISCED-Klassifikation der UNESCO. Studienfeld entspricht in diesem Zusammenhang dem Kriterium „detailliertes Feld“ in der Klassifikation der Bildungs- und Ausbildungsfelder gemäß EUROSTAT-Handbuch.
+(8) Der Begriff „nichttraditionelle Studienwerberinnen und werber“ umfasst neben Studienwerberinnen und werbern mit Behinderung berufstätige Personen, Personen mit sozialen Verpflichtungen, Personen mit verzögertem Studienbeginn, ältere Personen und Personen mit alternativem Universitätszugang.
+
+## § 14d
+<!-- {"label":"§ 14d","id":"NOR40148603","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
+
+**Gesamtösterreichischer Universitätsentwicklungsplan**
+§ 14d. (1) Als Planungsinstrument für den Ausbau des Universitätswesens hat die Bundesministerin oder der Bundesminister nach vorheriger Anhörung des Wissenschaftsrats sowie von Vertreterinnen und Vertretern der österreichischen Universitäten bis spätestens Ende des zweiten Jahres jeder Leistungsvereinbarungsperiode einen gesamtösterreichischen Universitätsentwicklungsplan zu erstellen.
+(2) Der gesamtösterreichische Universitätsentwicklungsplan hat insbesondere Aussagen zu enthalten über:
+- 1. die übergeordneten bildungspolitischen und wissenschaftspolitischen Zielsetzungen,
+- 2. die übergeordneten forschungspolitischen Zielsetzungen,
+- 3. die angestrebte Entwicklung der Zahl der Studierenden insgesamt und in den einzelnen Fächergruppen dargestellt auf Studienfeldebene (ISCED 3),
+- 4. die angestrebte Entwicklung des Anteils der prüfungsaktiven Studierenden an den Studierenden insgesamt,
+- 5. die angestrebte Entwicklung der Zahl der Absolventinnen und Absolventen,
+- 6. die angestrebten Betreuungsverhältnisse,
+- 7. Erläuterungen zur Entwicklung der Betreuungsverhältnisse,
+- 8. Maßnahmen der Evaluierung und Qualitätssicherung (§ 14) und
+- 9. Bachelor- und Diplomstudien dargestellt auf Studienfeldebene (ISCED 3), in denen die Universitäten berechtigt sind, Zugangsregelungen gemäß § 14g festzulegen, einschließlich der Anzahl an Studienplätzen für Studienanfängerinnen und –anfänger pro Studienjahr und Studienfeld.
+(3) Abs. 2 Z 9 ist durch Verordnung der Bundesministerin oder des Bundesministers im Einvernehmen mit dem Hauptausschuss des Nationalrats zu erlassen.
+(4) Der gesamtösterreichische Universitätsentwicklungsplan wird für die zwei kommenden Leistungsvereinbarungsperioden erstellt.
+
+## § 14e
+<!-- {"label":"§ 14e","id":"NOR40148604","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
+
+**Zusammensetzung des Globalbudgets**
+§ 14e. (1) Die Universitäten erhalten ein durch die Leistungsvereinbarung festgelegtes Globalbudget. Es setzt sich aus den Teil- und Subbeträgen für Lehre, Forschung bzw. Entwicklung und Erschließung der Künste sowie Infrastruktur und klinischen Mehraufwand zusammen. Die Höhe der Teil- und Subbeträge wird unter Berücksichtigung von § 14b Abs. 2 in der Leistungsvereinbarung festgelegt. Die Universitäten können im Rahmen ihrer Aufgaben und der Leistungsvereinbarungen frei über den Einsatz der Globalbudgets verfügen.
+(2) Die Höhe der Teilbeträge wird auf Grund folgender Kriterien ermittelt:
+- 1. Teilbetrag für Lehre:
+Die Höhe des Teilbetrags für Lehre wird auf Grund der Anzahl der prüfungsaktiv betriebenen ordentlichen Bachelor-, Diplom- und Masterstudien mit Gewichtung nach Fächergruppen pro Studienfeld festgelegt.
+Der Teilbetrag für Lehre wird durch einen strategischen Betrag ergänzt, dessen Höhe insbesondere unter Berücksichtigung der gesellschaftlichen Zielsetzungen gemäß § 13 Abs. 2 Z 1 lit. g ermittelt wird.
+- 2. Teilbetrag für Forschung bzw. Entwicklung und Erschließung der Künste:
+Der Teilbetrag für Forschung bzw. Entwicklung und Erschließung der Künste setzt sich aus folgenden Subbeträgen zusammen:
+  - a) Für alle Universitäten aus einem nach Fächergruppen gewichteten Forschungszuschlag zur Anzahl der von der Universität angebotenen und betreuten Studienplätze pro Fächergruppe. Die Gewichtung des Forschungszuschlags ist durch Verordnung der Bundesministerin oder des Bundesministers zu bemessen.
+  - b) Für die Universitäten gemäß § 6 Z 1 bis 15 („wissenschaftliche Universitäten“) aus einem Subbetrag, welcher anhand eines wettbewerbsorientierten Forschungsindikators berechnet wird.
+  - c) Für die Universitäten gemäß § 6 Z 16 bis 21 („künstlerische Universitäten“) aus einem Subbetrag, welcher sowohl anhand eines wettbewerbsorientierten Forschungsindikators als auch eines wettbewerbsorientierten Indikators für die Entwicklung und Erschließung der Künste berechnet wird.
+Der Teilbetrag für Forschung bzw. Entwicklung und Erschließung der Künste sowie die entsprechenden Subbeträge werden jeweils durch einen strategischen Betrag ergänzt, dessen Höhe insbesondere unter Berücksichtigung der gesellschaftlichen Zielsetzungen gemäß § 13 Abs. 2 Z 1 lit. g ermittelt wird.
+- 3. Teilbetrag für Infrastruktur und klinischen Mehraufwand:
+Der Teilbetrag für Infrastruktur und klinischen Mehraufwand setzt sich aus folgenden Subbeträgen zusammen:
+  - a) Subbetrag für Großforschungsinfrastruktur
+  - b) Subbetrag für Gebäude
+  - c) Subbetrag für den klinischen Mehraufwand
+Diese Subbeträge werden unter Berücksichtigung des sachlich gerechtfertigten Bedarfs der Universität in der Leistungsvereinbarung festgelegt.
+
+## § 14f
+<!-- {"label":"§ 14f","id":"NOR40148605","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
+
+**Implementierung der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung**
+§ 14f. (1) Die Implementierung der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung erfolgt schrittweise:
+- 1. Für die Leistungsvereinbarungsperiode 2013 bis 2015 gelten §§ 12 und 13 idF des Bundesgesetzes BGBl. I Nr. 18/2013 in vollem Umfang.
+- 2. Für die Leistungsvereinbarungsperiode 2016 bis 2018 wird ein von der Bundesministerin oder vom Bundesminister festzulegender Anteil im Ausmaß von maximal 60 vH des gemäß §14b Abs. 2 festgesetzten Gesamtbetrages unter Berücksichtigung des § 14e Abs. 2 (kapazitätsorientierte, studierendenbezogene Universitätsfinanzierung) verteilt, der Rest dieses Gesamtbetrages wird auf Basis der §§ 12 und 13 idF des Bundesgesetzes BGBl. I Nr. 18/2013 verteilt.
+- 3. Ab der Leistungsvereinbarungsperiode 2019 bis 2021 kommt die kapazitätsorientierte, studierendenbezogene Universitätsfinanzierung in vollem Umfang zur Anwendung.
+(2) Die Universitäten haben zur Vorbereitung auf das Modell der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung alle geeigneten Maßnahmen zu ergreifen, insbesondere eine Kosten- und Leistungsrechnung gemäß § 16 Abs. 1 nach einheitlichen Standards zu implementieren.
+
+## § 14g
+<!-- {"label":"§ 14g","id":"NOR40148606","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
+
+**Verbesserung der Studienbedingungen/Künftige Kapazitätsregelungen**
+§ 14g. (1) Ziel der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung ist es, eine ausreichende Anzahl von Studienplätzen unter im internationalen Vergleich qualitativ adäquaten Studienbedingungen zur Verfügung zu stellen. Insbesondere sind unter Berücksichtigung der Bedürfnisse des jeweiligen wissenschaftlichen oder künstlerischen Faches die Betreuungsrelationen zu verbessern.
+(2) Übersteigt die Zahl der Studienwerberinnen und werber die in der Leistungsvereinbarung pro Studienjahr festgelegte Anzahl an Studienplätzen für Studienanfängerinnen und –anfänger pro Studienfeld, und handelt es sich um ein Studium gemäß § 14d Abs. 2 Z 9, so kann das Rektorat den Zugang entweder durch ein Aufnahmeverfahren vor der Zulassung oder durch die Auswahl der Studierenden bis längstens ein Semester nach der Zulassung regeln.
+(3) Die Aufteilung der in der Verordnung gemäß § 14d Abs. 3 festgelegten Anzahl an Studienplätzen für Studienanfängerinnen und –anfänger pro Studienjahr und Studienfeld auf die einzelnen Universitäten hat im Rahmen der Leistungsvereinbarungen zu erfolgen, wobei diese Anzahl österreichweit jedenfalls angeboten werden muss.
+(4) Das Aufnahme- bzw. Auswahlverfahren hat insbesondere folgende Vorgaben zu berücksichtigen:
+- 1. Überprüfung der für das den Ausbildungserfordernissen des jeweiligen Studiums entsprechenden leistungsbezogenen Kriterien,
+- 2. Sicherung der Zugänglichkeit für nichttraditionelle Studienwerberinnen und –werber,
+- 3. rechtzeitige Zurverfügungstellung des Prüfungsstoffes auf der Homepage der Universität (bei Aufnahmeverfahren vor der Zulassung spätestens vier Monate vor dem Prüfungstermin, bei Auswahlverfahren nach der Zulassung spätestens zu Beginn des betreffenden Semesters) und
+- 4. eine mehrstufige Gestaltung der Aufnahme- oder Auswahlverfahren. Allfällige mündliche Komponenten können nur ein Teil der Aufnahme- oder Auswahlverfahren sein und dürfen nicht zu Beginn des Aufnahme- oder Auswahlverfahrens stattfinden. Weiters dürfen die mündlichen Komponenten nicht das alleinige Kriterium für das Bestehen des Aufnahme- oder Auswahlverfahrens sein.
+Für die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 des Bundes-Gleichbehandlungsgesetzes – B-GlBG, BGBl. Nr. 100/1993, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 120/2012, anzuwenden.
+(5) Vor der Festlegung des Aufnahme- oder Auswahlverfahrens durch das Rektorat ist dem Senat die Möglichkeit zur Stellungnahme innerhalb von zwei Wochen zu geben. Die Festlegung durch das Rektorat hat bis spätestens 30. April zu erfolgen, um ab dem darauffolgenden Studienjahr wirksam zu werden.
+
 ## § 14h
 <!-- {"label":"§ 14h","id":"NOR40148607","since":"2013-01-01","amended_by":"BGBl. I Nr. 52/2013"} -->
 
@@ -260,6 +356,12 @@ durchzuführen.
 - 4. eine mehrstufige Gestaltung der Aufnahme- oder Auswahlverfahren. Allfällige mündliche Komponenten können nur ein Teil der Aufnahme- oder Auswahlverfahren sein und dürfen nicht zu Beginn des Aufnahme- oder Auswahlverfahrens stattfinden. Weiters dürfen die mündlichen Komponenten nicht das alleinige Kriterium für das Bestehen des Aufnahme- oder Auswahlverfahrens sein.
 Für die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzuwenden.
 
+## § 14i
+<!-- {"label":"§ 14i","id":"NOR40148608","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
+
+**Anwendung von § 66 (Studieneingangs- und Orientierungsphase)**
+§ 14i. Für Studien, zu denen die Zulassung gemäß § 14g oder § 14h geregelt ist, ist § 66 mit der Maßgabe anzuwenden, dass das Auswahlverfahren Teil der Studieneingangs- und Orientierungsphase zu sein hat, wenn es nach der Zulassung stattfindet.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40109704","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
@@ -275,11 +377,12 @@ Für die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzu
 (7) Die Universitäten unterliegen dem Beteiligungs- und Finanzcontrolling gemäß § 15b des Bundeshaushaltsgesetzes – BHG, BGBl. Nr. 213/1986.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40138660","since":"2012-06-06","amended_by":"BGBl. I Nr. 52/2012"} -->
+<!-- {"label":"§ 16","id":"NOR40148599","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
 
 **Rechnungswesen und Berichte**
 § 16. (1) An jeder Universität ist unter der Verantwortung und Leitung des Rektorats ein Rechnungswesen, einschließlich einer Kosten- und Leistungsrechnung, sowie ein Berichtswesen einzurichten, die den Aufgaben der Universität entsprechen. Für das Rechnungswesen ist der erste Abschnitt des dritten Buches des Handelsgesetzbuches sinngemäß anzuwenden.
 (2) Jede Universität kann darüber hinaus weitere Abschnitte des dritten Buches des Bundesgesetzes über besondere zivilrechtliche Vorschriften für Unternehmen (Unternehmensgesetzbuch – UGB), dRGBl. S 219/1897, zuletzt geändert durch das Unternehmensrechts-Änderungsgesetz 2008 – URÄG 2008, BGBl. I Nr. 70/2008, anwenden, um damit ihrer Verpflichtung zur Rechnungslegung bei Wahrung der Vergleichbarkeit mit den anderen Universitäten nachzukommen. Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen durch Verordnung die erforderlichen Regelungen, Anpassungen und Ergänzungen für die Gliederung des Rechnungsabschlusses, bestehend aus Bilanz sowie Gewinn- und Verlustrechnung, für die Bewertung der Vermögensgegenstände und Schulden, für die Anwendung von Bewertungsvereinfachungsverfahren, für die Prüfung des Rechnungsabschlusses, für die Aufnahme entsprechender Erläuterungen und für eine einheitliche Anwendung dieser Grundsätze festzulegen.
+(2a) Die Bundesministerin oder der Bundesminister hat nach Anhörung der Universitäten im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen durch Verordnung einheitliche Standards für die Kosten- und Leistungsrechnung gemäß Abs. 1 sicherzustellen.
 (3) Das Rechnungsjahr der Universitäten entspricht dem Kalenderjahr, soweit nicht in der Verordnung gemäß Abs. 2 etwas anderes angeordnet wird.
 (4) Das Rektorat hat dem Universitätsrat bis 30. April einen Rechnungsabschluss über das abgelaufene Rechnungsjahr zusammen mit einem Bericht einer Abschlussprüferin oder eines Abschlussprüfers vorzulegen. Die Abschlussprüferin oder der Abschlussprüfer ist vom Universitätsrat längstens sechs Monate vor Ablauf des Rechnungsjahres mit der Prüfung des Rechnungswesens und des Rechnungsabschlusses zu beauftragen. Die Abschlussprüferin oder der Abschlussprüfer muss eine von der Universität unabhängige beeidete Wirtschaftsprüferin und Steuerberaterin oder ein von der Universität unabhängiger beeideter Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfungs- und Steuerberatungsgesellschaft sein.
 (5) Der Universitätsrat hat den vom Rektorat vorgelegten Rechnungsabschluss innerhalb von vier Wochen zu genehmigen und an die Bundesministerin oder den Bundesminister weiterzuleiten. Erfolgt bis zu diesem Zeitpunkt keine Genehmigung, ist der Rechnungsabschluss mit einer entsprechenden Stellungnahme dennoch weiterzuleiten.
@@ -1103,11 +1206,12 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 (5) Abs. 1 und 3 sind auf Bewerberinnen und Bewerber mit der Staatsangehörigkeit eines Mitgliedstaats der EU nicht anzuwenden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40127534","since":"2011-03-31","amended_by":"BGBl. I Nr. 13/2011"} -->
+<!-- {"label":"§ 66","id":"NOR40148610","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
 
 **Studieneingangs- und Orientierungsphase**
 § 66. (1) Die Studieneingangs- und Orientierungsphase ist als Teil der Diplom- und Bachelorstudien, zu deren Zulassung keine besonderen gesetzlichen Regelungen bestehen, so zu gestalten, dass sie der oder dem Studierenden einen Überblick über die wesentlichen Inhalte des jeweiligen Studiums und dessen weiteren Verlauf vermittelt und eine sachliche Entscheidungsgrundlage für die persönliche Beurteilung ihrer oder seiner Studienwahl schafft. Die Studieneingangs- und Orientierungsphase kann aus einer oder mehreren Lehrveranstaltungen bestehen, die sich über mindestens ein halbes Semester erstrecken. Die gesamte Studieneingangs- und Orientierungsphase hat ein Semester zu umfassen. Auf den Bedarf berufstätiger Studierender ist nach Möglichkeit Bedacht zu nehmen.
-(1a) § 59 sowie die §§ 72 bis 79 gelten nach Maßgabe dieses Absatzes auch für die Studieneingangs- und Orientierungsphase. Innerhalb der Studieneingangs- und Orientierungsphase müssen mindestens zwei Prüfungen vorgesehen werden, für die in jedem Semester mindestens zwei Prüfungstermine anzusetzen sind. Die Prüfungen der Studieneingangs- und Orientierungsphase dürfen einmal wiederholt werden. In der Satzung kann eine weitere Prüfungswiederholung vorgesehen werden. Der positive Erfolg bei allen Lehrveranstaltungen und Prüfungen der Studieneingangs- und Orientierungsphase berechtigt zur Absolvierung der weiteren Lehrveranstaltungen und Prüfungen sowie zum Verfassen der im Curriculum vorgesehenen Bachelor- oder Diplomarbeiten.
+(1a) § 59 sowie die §§ 72 bis 79 gelten nach Maßgabe dieses Absatzes auch für die Studieneingangs- und Orientierungsphase. Innerhalb der Studieneingangs- und Orientierungsphase müssen mindestens zwei Prüfungen vorgesehen werden, für die in jedem Semester mindestens zwei Prüfungstermine anzusetzen sind. Die Prüfungen der Studieneingangs- und Orientierungsphase dürfen zweimal wiederholt werden. Der positive Erfolg bei allen Lehrveranstaltungen und Prüfungen der Studieneingangs- und Orientierungsphase berechtigt zur Absolvierung der weiteren Lehrveranstaltungen und Prüfungen sowie zum Verfassen der im Curriculum vorgesehenen Bachelor- oder Diplomarbeiten.
+(1b) Die Zulassung zum Studium erlischt, wenn die oder der Studierende bei einer für ihr oder ihn im Rahmen der Studieneingangs- und Orientierungsphase vorgeschriebenen Prüfung auch bei der letzten Wiederholung negativ beurteilt wurde. Die neuerliche Zulassung zu diesem Studium kann in Abweichung von § 63 Abs. 7 frühestens für das drittfolgende Semester nach dem Erlöschung der Zulassung beantragt werden. Die neuerliche Zulassung kann zweimal beantragt werden. Nach jeder neuerlichen Zulassung stehen der Studierenden bzw. dem Studierenden die gesamte Anzahl an Prüfungswiederholungen in der Studieneingangs- und Orientierungsphase gemäß Abs. 1a dritter Satz zu Verfügung.
 (2) Zur studienvorbereitenden Beratung und für eine laufende Studienberatung ist für die Abhaltung von Orientierungslehrveranstaltungen zu sorgen.
 (3) Anlässlich der Zulassung zum Diplom- oder Bachelorstudium sind die Studierenden in geeigneter Form über die wesentlichen Bestimmungen des Universitätsrechts und des Studienförderungsrechts, die studentische Mitbestimmung in den Organen der Universität, die Rechtsgrundlagen der Frauenförderung und den gesetzlichen Diskriminierungsschutz, das Curriculum, das Qualifikationsprofil der Absolventinnen und der Absolventen, die Studieneingangsphase, das empfohlene Lehrangebot in den ersten beiden Semestern sowie insbesondere über die Zahl der Studierenden im Studium, die durchschnittliche Studiendauer, die Studienerfolgsstatistik und die Beschäftigungsstatistik zu informieren.
 (4) Zur studienbegleitenden Beratung sind Anfängerinnen- und Anfängertutorien einzurichten, welche die Studierenden bei der Bewältigung der leistungsmäßigen, organisatorischen und sozialen Anforderungen des ersten Studienjahres unterstützen sollen und von den Studierenden besucht werden können. Es ist zulässig, diese Anfängerinnen- und Anfängertutorien auch im Zusammenwirken mit anderen Rechtsträgern, insbesondere mit der Österreichischen Hochschülerschaft zu veranstalten.
@@ -2031,7 +2135,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40148783","since":"2013-03-01","amended_by":"BGBl. I Nr. 52/2013"} -->
+<!-- {"label":"§ 143","id":"NOR40148612","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
