@@ -966,7 +966,7 @@ ZPO;
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40137612","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 98","id":"NOR40148638","since":"2013-03-21","amended_by":"BGBl. I Nr. 50/2013"} -->
 
 **FÜNFTES HAUPTSTÜCK**
 **Schluß- und Übergangsbestimmungen**
@@ -1001,6 +1001,7 @@ ZPO;
 - 1. treten § 19 Abs. 1 und 5, § 21 Abs. 4 und § 59 Abs. 2 mit 1. Oktober 2012 und
 - 2. tritt § 65 Abs. 1 Z 4 mit 1. Jänner 2014
 in Kraft. Der IV. Abschnitt des Zweiten Hauptstücks tritt mit Ablauf des 30. September 2012 außer Kraft.
+(28) § 49a in der Fassung des Zahlungsverzugsgesetzes, BGBl. I Nr. 50/2013 tritt mit 16. März 2013 in Kraft. Die genannte Bestimmung ist in der Fassung des Zahlungsverzugsgesetzes auf Forderungen anzuwenden, die ab dem 16. März 2013 entstehen. Auf Forderungen, die vor dem 16. März 2013 entstanden sind, sind die bisherigen Bestimmungen weiter anzuwenden.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
@@ -1097,6 +1098,14 @@ Sprengel des jeweiligen Schiedsgerichts der Sozialversicherung haben.
 **Umsetzung**
 **(Anm.: aus BGBl. I Nr. 118/2002, zu den §§ 49a und 93, BGBl. Nr. 104/1985)**
 Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 200 vom 8. August 2000, S 35, umgesetzt.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40148639","since":"2013-03-21"} -->
+
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 50/2013, zu § 49a, BGBl. Nr. 104/1985)**
+Mit diesem Bundesgesetz werden die Richtlinie 2011/7/EU zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 48 vom 23. Februar 2011, S. 1, und die Richtlinie 2011/90/EU zur Änderung von Anhang I Teil II der Richtlinie 2008/48/EG mit zusätzlichen Annahmen für die Berechnung des effektiven Jahreszinses, ABl. Nr. L 296 vom 15. November 2011, S. 35, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40030109","since":"2003-01-01"} -->
