@@ -98,7 +98,7 @@ Folgende Veranstaltungen dürfen nur auf Grund einer Bewilligung durchgeführt w
 (2) Ist im Hinblick auf die Art der Veranstaltung, die Besucheranzahl oder das Erfordernis besonderer Vorkehrungen mit einer Gefährdung der Sicherheit von Menschen oder Sachen zu rechnen, so hat die Behörde die Bewilligung von der Erfüllung bestimmter, zur Abwehr dieser Gefahren geeigneter Auflagen und vom Nachweis des Abschlusses einer ausreichenden Haftpflichtversicherung zur Deckung der nach der Art der Veranstaltung in Betracht kommenden Schäden in der erforderlichen Höhe abhängig zu machen. Reicht es nach der Art der Veranstaltung aus, so genügt es, in der Bewilligung die zur Abwehr der Gefahren erforderlichen Auflagen zu erteilen. Erweisen sich Maßnahmen zur Abwehr von Gefahren oder zur Deckung möglicher Schäden erst nach erteilter Bewilligung als notwendig, so sind diese unter Bestimmung einer angemessenen Frist anzuordnen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40013050","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 7","id":"LBG40014363","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
 
 **§ 7**
 **Bewilligungsverfahren**
@@ -111,7 +111,7 @@ Folgende Veranstaltungen dürfen nur auf Grund einer Bewilligung durchgeführt w
 - 6. die voraussichtliche Zahl der Besucher und
 - 7. Datum und Dauer der Veranstaltung, allenfalls die Anzahl der Veranstaltungen und den Zeitraum, für den die Bewilligung angestrebt wird.
 (2) Vor Erteilung einer Bewilligung ist, soweit es sich nicht um Veranstaltungen im Umherziehen handelt, die Gemeinde des Veranstaltungsortes zu hören.
-(3) Im örtlichen Wirkungsbereich einer Bundespolizeibehörde ist auch diese vor Erteilung einer Bewilligung zu hören.
+(3) Im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust ist auch die Landespolizeidirektion vor Erteilung einer Bewilligung zu hören.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40013051","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
@@ -248,7 +248,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (2) Die Entfernung der Betriebsräumlichkeiten von Kindergärten, Schulen, Horten, Jugendheimen und Jugendzentren muss mehr als 200 Meter Luftlinie (gemessen von der Mitte der Ein- und Ausgänge) betragen. Die Bewilligungswerberin hat die Einhaltung des erforderlichen Abstands mit einem technischen Gutachten nachzuweisen.
 
 ## § 8h
-<!-- {"label":"§ 8h","id":"LBG40013059","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 8h","id":"LBG40014364","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
 
 **§ 8h**
 **Bewilligung von Glücksspielautomaten**
@@ -262,11 +262,11 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 - 6. sich die Bewilligungswerberin verpflichtet, die technischen Voraussetzungen zur elektronischen Anbindung an das Datenrechenzentrum der Bundesrechenzentrum GmbH gemäß § 2 Abs. 3 GSpG zu erfüllen und
 - 7. die Entfernung des Standortes des Automatensalons oder der Betriebsräumlichkeiten bei Einzelaufstellung von Kindergärten, Schulen, Horten, Jugendheimen und Jugendzentren mehr als 200 Meter Luftlinie (gemessen von der Mitte der Ein- und Ausgänge) beträgt. Die Bewilligungswerberin hat die Einhaltung des erforderlichen Abstands mit einem technischen Gutachten nachzuweisen.
 (3) Zur Sicherstellung der für die Bewilligung von Glücksspielautomaten erforderlichen Voraussetzungen kann diese auch mit Bedingungen und Auflagen erteilt werden. Die Bewilligungsdauer darf 10 Jahre nicht übersteigen.
-(4) Eine Abschrift jedes Bewilligungsbescheids ist von der Landesregierung der örtlich zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion dieser, sowie gemäß § 5 Abs. 7 Z 5 GSpG der Bundesministerin oder dem Bundesminister für Finanzen zu übermitteln.
-(5) Der Zeitpunkt der Aufstellung und der erstmaligen Inbetriebnahme jedes bewilligten Glücksspielautomaten ist von der Bewilligungsinhaberin der örtlich zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion dieser, sowie der Bundesministerin oder dem Bundesminister für Finanzen zeitgerecht vor der Inbetriebnahme zu melden.
+(4) Eine Abschrift jedes Bewilligungsbescheids ist von der Landesregierung der örtlich zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, sowie gemäß § 5 Abs. 7 Z 5 GSpG der Bundesministerin oder dem Bundesminister für Finanzen zu übermitteln.
+(5) Der Zeitpunkt der Aufstellung und der erstmaligen Inbetriebnahme jedes bewilligten Glücksspielautomaten ist von der Bewilligungsinhaberin der örtlich zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, sowie der Bundesministerin oder dem Bundesminister für Finanzen zeitgerecht vor der Inbetriebnahme zu melden.
 
 ## § 8i
-<!-- {"label":"§ 8i","id":"LBG40013060","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 8i","id":"LBG40014365","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
 
 **§ 8i**
 **Änderung und Erlöschen der Bewilligung von Glückspielautomaten**
@@ -279,7 +279,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 - 5. das Erlöschen der Ausspielbewilligung der Bewilligungsinhaberin oder
 - 6. durch die Entziehung der Ausspielbewilligung gemäß § 8c Abs. 1 Z 3.
 (3) Die Bewilligungsinhaberin hat jede Entfernung eines bewilligten Glücksspielautomaten von seinem Standort der Landesregierung vor der Entfernung bekanntzugeben.
-(4) Die Landesregierung hat jede Änderung oder jedes Erlöschen der Bewilligung von Glückspielautomaten der örtlich zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion dieser, sowie der Bundesministerin oder dem Bundesminister für Finanzen unverzüglich nach der Bekanntgabe bekanntzugeben.
+(4) Die Landesregierung hat jede Änderung oder jedes Erlöschen der Bewilligung von Glückspielautomaten der örtlich zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, sowie der Bundesministerin oder dem Bundesminister für Finanzen unverzüglich nach der Bekanntgabe bekanntzugeben.
 
 ## § 8j
 <!-- {"label":"§ 8j","id":"LBG40013061","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
@@ -394,14 +394,14 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (3) Die Besuchs- und Spielordnung ist vor Anschlag im Automatensalon sowie der Betriebsräumlichkeit der Vertragspartnerin oder des Vertragspartners der Landesregierung bekanntzugeben und darf die Vorschriften dieses Landesgesetzes nicht verletzen.
 
 ## § 8q
-<!-- {"label":"§ 8q","id":"LBG40013068","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 8q","id":"LBG40014366","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
 
 **§ 8q**
 **Behörden**
 (1) Behörden im Sinne des III. Abschnitts sind
 - 1. die Landesregierung für die Verfahren nach §§ 8b, 8c, 8f, 8h, 8i
-- 2. die Bezirksverwaltungsbehörde, in Städten mit eigenem Statut die Bundespolizeidirektion, für alle sonstigen Verfahren.
-(2) Gegen Bescheide der Bezirksverwaltungsbehörde oder Bundespolizeidirektion kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
+- 2. die Bezirksverwaltungsbehörde, in Städten mit eigenem Statut die Landespolizeidirektion, für alle sonstigen Verfahren.
+(2) Gegen Bescheide der Bezirksverwaltungsbehörde oder Landespolizeidirektion kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
 (3) Der Bundesministerin oder dem Bundesminister für Finanzen kommt in allen Verfahren nach diesem Abschnitt Parteistellung zu. Alle Behörden haben mit der Bundesministerin oder dem Bundesminister für Finanzen in Aufsichtsangelegenheiten verpflichtend zusammenzuarbeiten.
 
 ## § 8r
@@ -426,7 +426,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (5) Zur Durchsetzung der Zutritts- und Überprüfungsrechte dürfen erforderlichenfalls Maßnahmen der unmittelbaren verwaltungsbehördlichen Befehls- und Zwangsgewalt, einschließlich der Anwendung körperlichen Zwangs, gesetzt werden. Die Organe haben sich dabei der jeweils gelindesten noch zum Ziel führenden Maßnahme zu bedienen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40013080","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 9","id":"LBG40014367","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
 
 **IV. Abschnitt**
 **Bestimmungen über die Anmeldung von Veranstaltungen**
@@ -434,7 +434,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 **Anmeldepflichtige Veranstaltungen**
 (1) Alle nicht einer Bewilligung unterliegenden Veranstaltungen hat der Veranstalter - unbeschadet einer allfälligen nach sonstigen Vorschriften erforderlichen Anmeldung oder Bewilligung - schriftlich anzumelden.
 (2) Mehrere Veranstaltungen gleicher Art innerhalb eines Zeitraumes von höchstens einem Jahr können mit einer Eingabe angemeldet werden.
-(3) Der Bürgermeister hat die örtlich zuständige Bezirkshauptmannschaft, im örtlichen Wirkungsbereich einer Bundespolizeibehörde diese, von der Anmeldung unverzüglich in Kenntnis zu setzen.
+(3) Der Bürgermeister hat die örtlich zuständige Bezirkshauptmannschaft, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust die Landespolizeidirektion, von der Anmeldung unverzüglich in Kenntnis zu setzen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG12005141","since":"1994-02-01"} -->
@@ -502,7 +502,7 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 - b) die Veranstaltungsstätte insgesamt nicht mehr als 20 Tage im Jahr für derartige Zwecke genutzt wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12005143","since":"1994-02-01"} -->
+<!-- {"label":"§ 13","id":"LBG40014368","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
 
 **§ 13**
 **Genehmigung von Veranstaltungsstätten und betriebstechnischen Einrichtungen**
@@ -511,18 +511,18 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 (3) Anlagen für die Verwahrung von Tieren müssen insbesondere einen sicheren Schutz gegen ein Entkommen gefährlicher Tiere bieten. Sie haben eine Größe aufzuweisen, die eine Schädigung der Gesundheit der Tiere ausschließen. Ortsfeste Anlagen haben über einen entsprechend großen Bewegungsraum für Tiere zu verfügen.
 (4) Im Genehmigungsbescheid sind zur Wahrung der in den Abs. 1 bis 3 genannten öffentlichen Interessen die erforderlichen Auflagen vorzuschreiben. Ergibt sich nach Genehmigung der Veranstaltungsstätte, daß die Sicherstellung der Erfordernisse der Abs. 1 bis 3 trotz Einhaltung der im Genehmigungsbescheid enthaltenen Vorschreibungen nicht hinreichend gegeben ist, so hat die Behörde andere oder zusätzliche Auflagen vorzuschreiben. Soweit solche Auflagen nicht zur Vermeidung einer Gefährdung des Lebens oder der Gesundheit von Menschen notwendig sind, müssen diese wirtschaftlich zumutbar sein.
 (5) Die Genehmigung hat der Eigentümer der Veranstaltungsstätte oder der hierüber Verfügungsberechtigte bei der Behörde (§ 23 Abs. 2) unter Vorlage der zur Beurteilung der Betriebsanlage im Hinblick auf die nach den Abs. 1 bis 3 zu wahrenden öffentlichen Interesse erforderlichen Unterlagen zu beantragen.
-(6) Bei Veranstaltungsstätten im örtlichen Wirkungsbereich einer Bundespolizeidirektion ist diese vor Erlassung des Genehmigungsbescheides zu hören.
+(6) Bei Veranstaltungsstätten im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust ist die Landespolizeidirektion vor Erlassung des Genehmigungsbescheides zu hören.
 (7) Der Stand der Technik im Sinne dieses Gesetzes ist der auf den einschlägigen wissenschaftlichen Erkenntissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen, Bau- und Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen, Bau- oder Betriebsweisen heranzuziehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40013081","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 14","id":"LBG40014369","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
 
 **VI. Abschnitt**
 **Betriebsvorschriften**
 **§ 14**
 (1) Der Veranstalter - bei juristischen Personen, Personengesellschaften des Handelsrechtes sowie eingetragenen Erwerbsgesellschaften der verantwortliche Beauftragte - hat bei allen Veranstaltungen entweder selbst anwesend zu sein oder dafür zu sorgen, daß eine für die Veranstaltung verantwortliche Person, die die Voraussetzungen des § 5 Abs. 2 erfüllen muß, während der gesamten Dauer der Veranstaltung anwesend ist.
 (2) Der Bewilligungsbescheid oder die Anmeldebestätigung müssen vom Veranstalter bzw. von der für die Veranstaltung verantwortlichen Person während der Dauer der Veranstaltung in Urschrift zur jederzeitigen Einsichtnahme für die Überwachungsorgane bereitgehalten werden.
-(3) Der Bewilligungsbescheid für Veranstaltungen im Umherziehen ist vom Veranstalter bzw. von der für die Veranstaltung verantwortlichen Person vor Beginn der Veranstaltung unter Angabe des Ortes und der Zeit der Veranstaltung der Gemeinde des Veranstaltungsortes und der zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde dieser, zur Einsichtnahme vorzulegen. Diese Einsichtnahme ist auf dem Bewilligungsbescheid zu vermerken.
+(3) Der Bewilligungsbescheid für Veranstaltungen im Umherziehen ist vom Veranstalter bzw. von der für die Veranstaltung verantwortlichen Person vor Beginn der Veranstaltung unter Angabe des Ortes und der Zeit der Veranstaltung der Gemeinde des Veranstaltungsortes und der zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, zur Einsichtnahme vorzulegen. Diese Einsichtnahme ist auf dem Bewilligungsbescheid zu vermerken.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40013072","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
@@ -611,7 +611,7 @@ Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 30 un
 - 5. Zwangsmaßnahmen gemäß § 20 Abs. 5.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40013076","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 23","id":"LBG40014370","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
 
 **IX. Abschnitt**
 **Behörden**
@@ -619,7 +619,7 @@ Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 30 un
 (1) Die Landesregierung ist unbeschadet der Bestimmungen des III. Abschnitts zuständig für die Erteilung der Bewilligung von Veranstaltungen im Umherziehen.
 (2) Die Bezirksverwaltungsbehörde ist unbeschadet der Bestimmungen des III. Abschnitts zuständig für alle sonstigen bewilligungspflichtigen Veranstaltungen, für die Genehmigungen von Veranstaltungsstätten im Sinne des § 13 und für Überwachungen, soweit sie nicht unter Abs. 3 und 4 fallen.
 (3) Die Gemeinde ist zuständig für anmeldepflichtige Veranstaltungen gemäß § 9 Abs. 1 und für deren Überwachung.
-(4) Im örtlichen Wirkungsbereich einer Bundespolizeibehörde ist diese für die Überwachung in sicherheitspolizeilicher Hinsicht zuständig.
+(4) Im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust ist die Landespolizeidirektion für die Überwachung in sicherheitspolizeilicher Hinsicht zuständig.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG12005151","since":"1994-02-01"} -->
@@ -629,7 +629,7 @@ Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 30 un
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 10 Abs. 3 bis 6, 11; 14 Abs. 3.; 17 Abs. 1; 19; 20) fallen in deren eigenen Wirkungsbereich.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40013077","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 25","id":"LBG40014371","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
 
 **X. Abschnitt**
 **§ 25**
@@ -642,7 +642,7 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 
 - 5. Veranstaltungen in einer nicht genehmigten Veranstaltungsstätte durchführt oder gegen gemäß § 13 vorgeschriebene Auflagen verstößt,
 - 6. als Veranstalterin oder Veranstalter oder verantwortliche Beauftragte oder verantwortlicher Beauftragter bei der Veranstaltung nicht anwesend ist oder nicht dafür Sorge trägt, dass eine verlässliche und für die Veranstaltung verantwortliche Person während der ganzen Dauer der Veranstaltung anwesend ist,
 - 7. den Bewilligungsbescheid oder die Anmeldebestätigung nicht während der Dauer der Veranstaltung in Urschrift zur jederzeitigen Einsicht durch die Überwachungsorgane bereithält,
-- 8. den Bewilligungsbescheid für Veranstaltungen im Umherziehen nicht vor Beginn der Veranstaltung der Gemeinde des Veranstaltungsortes und der zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion dieser, zur Einsichtnahme vorlegt,
+- 8. den Bewilligungsbescheid für Veranstaltungen im Umherziehen nicht vor Beginn der Veranstaltung der Gemeinde des Veranstaltungsortes und der zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, zur Einsichtnahme vorlegt,
 - 9. am Ort der Aufstellung von Glücksspielautomaten den Bewilligungsbescheid oder dessen Kopie den überprüfenden Organen auf Verlangen nicht vorweist oder gegen die Mitwirkungs- und Duldungspflichten des § 8s verstößt,
 - 10. nach § 15 Z 1 und 2 und § 16 verbotene Veranstaltungen durchführt,
 - 11. Geschicklichkeitsautomaten innerhalb des im § 15 Z 3 festgelegten Bereichs von 150 m aufstellt sowie betreibt oder wer mehr als drei Geschicklichkeitsautomaten je Veranstaltungsstätte aufstellt sowie betreibt (§ 15 Z 4),

@@ -204,12 +204,12 @@ Die Betreiberinnen und Betreiber von Betrieben oder Anlagen und, falls erforderl
 (3) Die Bestimmungen des § 9 Abs. 1 letzter Satz bleiben hievon unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12003011","since":"1986-04-01"} -->
+<!-- {"label":"§ 13","id":"LBG40014359","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
 
 **§ 13**
 **Richtlinien**
 (1) Die Landesregierung hat durch Verordnung Richtlinien zur einheitlichen Gestaltung der Katastrophenschutzpläne zu erlassen. Sie hat dabei auf den jeweiligen Stand der technischen Wissenschaften und Erfahrungen auf dem Gebiet der Katastrophenvorsorge sowie der Abwehr und der Bekämpfung von Katastrophen Bedacht zu nehmen.
-(2) Vor Erlassung einer Verordnung nach Abs. 1 sind die Sicherheitsdirektion für das Burgenland, das Militärkommando Burgenland, die Interessenvertretungen der Gemeinden, die Kammer der gewerblichen Wirtschaft für das Burgenland, die Burgenländische Landwirtschaftskammer, die Kammer für Arbeiter und Angestellte für das Burgenland, die im Burgenland dem Hilfs- und Rettungswesen dienenden Organisationen und Einrichtungen sowie der Burgenländische Landesverband des Österreichischen Zivilschutzverbandes zu hören.
+(2) Vor Erlassung einer Verordnung nach Abs. 1 sind die Landespolizeidirektion, das Militärkommando Burgenland, die Interessenvertretungen der Gemeinden, die Kammer der gewerblichen Wirtschaft für das Burgenland, die Burgenländische Landwirtschaftskammer, die Kammer für Arbeiter und Angestellte für das Burgenland, die im Burgenland dem Hilfs- und Rettungswesen dienenden Organisationen und Einrichtungen sowie der Burgenländische Landesverband des Österreichischen Zivilschutzverbandes zu hören.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40009847","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
@@ -224,12 +224,12 @@ Die Betreiberinnen und Betreiber von Betrieben oder Anlagen und, falls erforderl
 (4) Die Landesregierung hat durch Verordnung die nach Abs. 1 in Betracht kommenden akustischen Zeichen sowie die nach Abs. 2 in Betracht kommenden akustischen und optischen Zeichen unter Bedachtnahme auf ihre deutliche Unterscheidbarkeit einheitlich festzulegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40009846","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
+<!-- {"label":"§ 15","id":"LBG40014360","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
 
 **§ 15**
 **Aus- und Fortbildung sowie Einsatzübungen**
 (1) Für die Aus- und Fortbildung in den Aufgaben des Katastrophenhilfsdienstes hat, sofern dies nicht durch bestehende Organisationen erfolgt, das Land zu sorgen.
-(2) Die Landesregierung und die Bezirksverwaltungsbehörden haben in angemessenem Umfang Einsatzübungen des Katastrophenhilfsdienstes anzuordnen. Geplante Übungen sind der Landesregierung und der Sicherheitsdirektion für das Burgenland sowie den betroffenen Einrichtungen des Katastrophenhilfsdienstes mitzuteilen.
+(2) Die Landesregierung und die Bezirksverwaltungsbehörden haben in angemessenem Umfang Einsatzübungen des Katastrophenhilfsdienstes anzuordnen. Geplante Übungen sind der Landesregierung und der Landespolizeidirektion sowie den betroffenen Einrichtungen des Katastrophenhilfsdienstes mitzuteilen.
 (3) Die Katastrophenhilfsdienste sind mit Zustimmung der Landesregierung berechtigt, außerhalb des Bundeslandes an Übungen und Leistungsbewerben teilzunehmen sowie über Anforderung Hilfe zu leisten.
 (4) Nähere Bestimmungen über die Maßnahmen gemäß Abs. 1 bis 3 sind durch Verordnung der Landesregierung zu treffen.
 
