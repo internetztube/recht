@@ -13,7 +13,7 @@ language_status: "official"
 # Lohnkontenverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40127674","since":"2011-03-15","amended_by":"BGBl. II Nr. 92/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40148897","since":"2013-03-27","amended_by":"BGBl. II Nr. 84/2013"} -->
 
 § 1. (1) Folgende Daten sind fortlaufend in das Lohnkonto einzutragen:
 - 1. Der gezahlte Arbeitslohn (einschließlich sonstiger Bezüge und Vorteile im Sinne des § 25 EStG 1988) ohne jeden Abzug unter Angabe des Zahltages und des Lohnzahlungszeitraumes,
@@ -21,14 +21,14 @@ language_status: "official"
 - 3. die Beitragsgrundlage für Pflichtbeiträge gemäß § 16 Abs. 1 Z 3 lit. a, Z 4 und 5 EStG 1988,
 - 4. vom Arbeitgeber für lohnsteuerpflichtige Einkünfte einbehaltene Beiträge gemäß § 16 Abs. 1 Z 3 lit. a, Z 4 und 5 EStG 1988,
 - 5. vom Arbeitgeber einbehaltene Beiträge für die freiwillige Mitgliedschaft bei Berufsverbänden und Interessenvertretungen gemäß § 16 Abs. 1 Z 3 lit. b EStG 1988,
-- 6. der Pauschbetrag gemäß § 16 Abs. 1 Z 6 EStG 1988,
+- 6. der Pauschbetrag gemäß § 16 Abs. 1 Z 6 EStG 1988 sowie der Pendlereuro gemäß § 33 Abs. 5 Z 4 EStG 1988.
 - 7. der erstattete (rückgezahlte) Arbeitslohn gemäß § 16 Abs. 2 EStG 1988,
 - 8. die Bemessungsgrundlage für den Beitrag zur BV-Kasse (§ 26 Z 7 lit. d EStG 1988) und der geleistete Beitrag,
 - 9. die Beiträge an ausländische Pensionskassen (einschließlich Beiträge an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes),
 - 10. sofern der Arbeitgeber Betriebsstätten in mehreren Gemeinden hat, die Betriebsstätte gemäß § 4 des Kommunalsteuergesetzes 1993 und der Zeitraum, in dem der Arbeitnehmer bei dieser Betriebsstätte tätig ist, sowie die jeweils erhebungsberechtigte Gemeinde gemäß § 7 des Kommunalsteuergesetzes 1993,
 - 11. die Bemessungsgrundlage für den Dienstgeberbeitrag gemäß § 41 des Familienlastenausgleichsgesetzes 1967 und für den Zuschlag zum Dienstgeberbeitrag gemäß § 122 des Wirtschaftskammergesetzes 1998 sowie die geleisteten Beiträge,
 - 12. die Bezeichnung des für den Arbeitnehmer zuständigen Sozialversicherungsträgers,
-- 13. die Kalendermonate in denen der Arbeitnehmer im Werkverkehr (§ 26 Z 5 EStG 1988) befördert wird, und
+- 13. die Kalendermonate in denen der Arbeitnehmer im Werkverkehr (§ 26 Z 5 EStG 1988) befördert wird und die Kalendermonate in denen dem Arbeitnehmer ein arbeitgebereigenes Kraftfahrzeug für Fahrten zwischen Wohnung und Arbeitsstätte zur Verfügung gestellt wird, und
 - 14. der erhöhte Pensionistenabsetzbetrag (§ 33 Abs. 6 Z 1 EStG 1988).
 (2) Die Daten der Z 1 bis 4 sind getrennt nach
 - - Bezügen, die nach dem Tarif (§ 66 EStG 1988), und
