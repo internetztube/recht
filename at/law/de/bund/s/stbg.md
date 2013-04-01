@@ -634,7 +634,7 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40146981","since":"2013-01-12","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 64a","id":"NOR40146987","since":"2013-04-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -651,7 +651,8 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 (12) Verfahren auf Grund eines vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 38/2011 erlassenen Zusicherungsbescheides gemäß § 20 Abs. 1 sind nach den Bestimmungen in der am 30. Juni 2011 gültigen Fassung zu Ende zu führen.
 (13) Die §§ 10 Abs. 2 Z 1, 4 bis 6 und Abs. 4 Z 1, 10a Abs. 1 Z 1, Abs. 2 Z 3 und Abs. 4 Z 2, 11a Abs. 1 Z 3, 12 Z 1 und 2, 15 Abs. 1 Z 1 und Abs. 2, 16 Abs. 1 Z 4, 17 Abs. 1, 32, 35, 53 Z 5 lit. e, 59 Abs. 3 und 64a Abs. 11 und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 treten mit 1. Juli 2011 in Kraft. Der § 53 Z 6 tritt mit Ablauf des 30. Juni 2011 außer Kraft.
 (14) Die §§ 10 Abs. 2 Z 4 und 6, 11a Abs. 4 Z 1, 15 Abs. 1 Z 1 und 41 Abs. 4 in der Fassung BGBl. I Nr. 87/2012 treten mit 1. Jänner 2014 in Kraft.
-(Anm.: Abs. 15 und 16 treten mit 1.4.2013 in Kraft)
+(15) Ab 1. April 2013 wird das ZSR im Rahmen eines Aufbaubetriebes geführt. Die Evidenzstellen können nach Maßgabe der technischen und organisatorischen Möglichkeiten Staatsbürgerschaftsdaten dem Bundeminister für Inneres überlassen.
+(Anm.: Abs. 16 tritt mit 1.11.2013 in Kraft)
 (17) § 64a Abs. 15 in der Fassung des Bundesgesetzes BGBl I. Nr. 16/2013 tritt mit 1. April 2013 in Kraft; § 20 Abs. 2 tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Die §§ 41 Abs. 1, 44, 47 Abs. 1, 50, 52 Abs. 3, 53, Abschnitt Va, 63c Abs. 2, 64a Abs. 16 und § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 treten mit Ausnahme von § 47 Abs. 4 mit 1. November 2013 in Kraft; gleichzeitig treten §§ 45, 53 Z 5 lit. a und b und 54 außer Kraft. § 47 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 tritt mit 1. Jänner 2013 in Kraft. Ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag kann ein Testbetrieb für das ZSR eingerichtet werden. Die hiezu verwendeten Daten sind mit Aufnahme des Echtbetriebes zu löschen.
 
 ## § 66
