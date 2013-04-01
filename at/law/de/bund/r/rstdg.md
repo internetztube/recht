@@ -342,12 +342,12 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 - 3. der Bundespräsident hinsichtlich der übrigen Richter.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40048364","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 30","id":"NOR40145653","since":"2013-04-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Ausschreibung der Planstellen**
 § 30. (1) Jede zu besetzende Planstelle ist auszuschreiben, mehrere gleichartige Planstellen können gemeinsam ausgeschrieben werden. Mit der Ausschreibung einer Planstelle kann die Ausschreibung der durch die Besetzung dieser Planstelle allenfalls freiwerdenden Planstelle (Folgeposten) verbunden werden.
 (2) Die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes und der Präsidenten der Oberlandesgerichte sind vom Bundesministerium für Justiz auszuschreiben. Mit seiner Ermächtigung sind die anderen Planstellen des Obersten Gerichtshofes vom Präsidenten dieses Gerichtshofes, alle übrigen Planstellen vom Präsidenten des Oberlandesgerichtes, in dessen Sprengel die Planstelle zu besetzen ist, auszuschreiben.
-(3) Die Ausschreibung ist im “Amtsblatt zur Wiener Zeitung” zu veröffentlichen.
+(3) Die Ausschreibung ist auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40048365","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2229,11 +2229,11 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (3) Mit Ermächtigung des Bundesministeriums für Justiz haben der Leiter der Generalprokuratur die Ausschreibung der übrigen Planstellen bei der Generalprokuratur und der Leiter der Oberstaatsanwaltschaft die Ausschreibung der übrigen Planstellen im Bereich der Oberstaatsanwaltschaft zu veranlassen.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40103846","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 178","id":"NOR40145681","since":"2013-04-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 § 178. (1) Die Ausschreibung hat die staatsanwaltschaftliche Planstelle zu bezeichnen und den Hinweis zu enthalten, dass Bewerber die gesetzlichen Voraussetzungen für die Ernennung zum Staatsanwalt erfüllen müssen.
 (2) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
-(3) Die Ausschreibung hat im Amtsblatt zur Wiener Zeitung zu erfolgen. Sie kann daneben auch auf andere geeignete Weise verlautbart werden.
+(3) Die Ausschreibung hat auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im Amtsblatt zur Wiener Zeitung zu erfolgen. Sie kann daneben auch auf andere geeignete Weise verlautbart werden.
 (4) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen soll.
 (5) Sobald eine Staatsanwältin, die bei Justizbehörden in den Ländern, oder bei der Generalprokuratur verwendet wird, die beabsichtigte Inanspruchnahme einer Karenz nach dem MSchG meldet, kann die Ausschreibung der nach dem Allgemeinen Teil des jährlichen Personalplans hiefür vorgesehenen Ersatzplanstelle erfolgen. Die Planstelle kann frühestens mit dem Beginn der mutterschutzbedingten Abwesenheit der Staatsanwältin besetzt werden.
 
