@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40143947","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40143950","since":"2013-04-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -387,11 +387,19 @@ Tarifpost
 (4) Die in den Abs. 1 bis 3 angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 21,80 Euro, in allen anderen Fällen 19,60 Euro je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein oder den Mopedausweis nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
-**17 Katastralumschreibungen**
-(Anm.: Aufgehoben durch § 58 Z 3 BG, BGBl. Nr. 306/1968)
+**17 Eheschließung**
+(1) Verfahren zur Ermittlung der Ehefähigkeit..……………………………………….50 Euro
+(2) Eingaben, Protokolle, und Zeugnisse, die sich im Verfahren gemäß Abs. 1 ergeben, sind von der Gebührenpflicht gemäß § 14 Tarifpost 6, 7 und 14 befreit. Heiratsurkunden, die unmittelbar im Zuge der Eheschließung ausgestellt werden, sind von der Gebührenpflicht gemäß § 14 Tarifpost 4 befreit.
+(3) Ausländische Schriften, die im Verfahren zur Ermittlung der Ehefähigkeit vorgelegt werden (einschließlich darauf angebrachter Beglaubigungsvermerke).………………..………80 Euro
+(4) Die gemäß Abs. 3 vergebührten Schriften sind von der Gebührenpflicht gemäß § 14 Tarifpost 4, 13 und 14 befreit.
+(5) Die Gebührenschuld entsteht mit der Einbringung des Antrages auf Ermittlung der Ehefähigkeit. Gebührenschuldner sind die Antragsteller zur ungeteilten Hand.
 Tarifpost
-**18 Amtshandlungen nach dem Gesetz vom 23. Mai 1883, RGBl. Nr. 83, über die Evidenzhaltung des Grundsteuerkatasters in der Fassung des Bundesgesetzes, BGBl. Nr. 86/1921**
-(Anm.: Aufgehoben durch § 58 Z 3 BG, BGBl. Nr. 306/1968)
+**18 Eingetragene Partnerschaft**
+(1) Ermittlungen der Fähigkeit eine eingetragene Partnerschaft zu begründen.............50 Euro.
+(2) Eingaben, Protokolle, und Zeugnisse, die sich im Verfahren gemäß Abs. 1 ergeben, sind von der Gebührenpflicht gemäß § 14 Tarifpost 6, 7 und 14 befreit. Partnerschaftsurkunden, die unmittelbar im Zuge der Begründung der eingetragenen Partnerschaft ausgestellt werden, sind von der Gebührenpflicht gemäß § 14 Tarifpost 4 befreit.
+(3) Ausländische Schriften, die im Verfahren zur Ermittlung der Fähigkeit, eine eingetragene Partnerschaft begründen zu können, vorgelegt werden (einschließlich darauf angebrachter Beglaubigungsvermerke).………………………………………………………………….…80 Euro
+(4) Die gemäß Abs. 3 vergebührten Schriften sind von der Gebührenpflicht gemäß § 14 Tarifpost 4, 13 und 14 befreit.
+(5) Die Gebührenschuld entsteht mit der Einbringung des Antrages auf Ermittlung der Fähigkeit, eine eingetragene Partnerschaft begründen zu können. Gebührenschuldner sind die Antragsteller zur ungeteilten Hand.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40087680","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
