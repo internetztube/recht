@@ -106,7 +106,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 § 4a. Eine Ausschreibung nach den §§ 2 bis 4 hat auch dann stattzufinden, wenn sich mehr als die Hälfte der Aufgaben des von einer Organisationsänderung betroffenen Arbeitsplatzes (Funktion) ändert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40146276","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40146280","since":"2013-04-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Abschnitt III**
 **Ausschreibung und Bewerbung**
@@ -306,7 +306,7 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (2) Macht der Inhaber der Funktion im Fall des § 17 Abs. 1 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40146277","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40146281","since":"2013-04-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Abschnitt VII**
 **Aufnahme in den Bundesdienst**
@@ -344,10 +344,10 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (6) Betrifft die Ausschreibung einen Arbeitsplatz einer in Funktionsgruppen gegliederten Verwendungsgruppe des Allgemeinen Verwaltungsdienstes, des Exekutivdienstes oder des Militärischen Dienstes und soll dieser Arbeitsplatz von Beginn an im Rahmen eines öffentlich-rechtlichen Dienstverhältnisses besetzt werden, so ist in der Ausschreibung auch bekanntzugeben, welcher Funktionsgruppe der Arbeitsplatz zugeordnet ist oder ob es sich um einen der Grundlaufbahn zugeordneten Arbeitsplatz handelt. Ebenso ist in der Ausschreibung auf Art und Dauer der abweichenden Einstufung des Beamten in der Ausbildungsphase hinzuweisen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40115485","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 23","id":"NOR40146278","since":"2013-04-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Verlautbarung**
-§ 23. (1) Die Ausschreibung ist in der Jobbörse des Bundes beim Bundeskanzleramt zu veröffentlichen.
+§ 23. (1) Die Ausschreibung ist auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ zu veröffentlichen.
 (2) Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden (zum Beispiel an der Amtstafel der das Aufnahmeverfahren durchführenden Dienststelle).
 (3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
 
