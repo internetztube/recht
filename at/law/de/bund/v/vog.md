@@ -31,13 +31,14 @@ Die Erlassung, Änderung und Aufhebung von die Verbrechensopferentschädigung be
 (4) Die Bestimmung des § 7 in der Fassung des Art. I Z. 7 ist auch dann anzuwenden, wenn die Handlung im Sinne des § 1 Abs. 2 in der Fassung des Art. I Z. 1 vor Inkrafttreten dieses Bundesgesetzes gesetzt worden ist.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR40064932","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR40149689","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Artikel II**
 **Kreis der Anspruchsberechtigten**
 § 1. (1) Anspruch auf Hilfe haben österreichische Staatsbürger, wenn mit Wahrscheinlichkeit anzunehmen ist, dass sie
-- 1. durch eine mit einer mehr als sechsmonatigen Freiheitsstrafe bedrohte rechtswidrige und vorsätzliche Handlung eine Körperverletzung oder eine Gesundheitsschädigung erlitten haben oder
-- 2. als Unbeteiligte im Zusammenhang mit einer Handlung im Sinne der Z 1 eine Körperverletzung oder Gesundheitsschädigung erlitten haben, soweit nicht hieraus Ansprüche nach dem Amtshaftungsgesetz, BGBl. Nr. 20/1949, bestehen,
+- 1. durch eine zum Entscheidungszeitpunkt mit einer mehr als sechsmonatigen Freiheitsstrafe bedrohte rechtswidrige und vorsätzliche Handlung eine Körperverletzung oder eine Gesundheitsschädigung erlitten haben oder
+- 2. durch eine an einer anderen Person begangene Handlung im Sinne der Z 1 nach Maßgabe der bürgerlich-rechtlichen Kriterien einen Schock mit psychischer Beeinträchtigung von Krankheitswert erlitten haben oder
+- 3. als Unbeteiligte im Zusammenhang mit einer Handlung im Sinne der Z 1 eine Körperverletzung oder Gesundheitsschädigung erlitten haben, soweit nicht hieraus Ansprüche nach dem Amtshaftungsgesetz, BGBl. Nr. 20/1949, bestehen,
 und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemindert ist. Wird die österreichische Staatsbürgerschaft erst nach der Handlung im Sinne der Z 1 erworben, gebührt die Hilfe nur, sofern diese Handlung im Inland oder auf einem österreichischen Schiff oder Luftfahrzeug (Abs. 6 Z 1) begangen wurde.
 (2) Hilfe ist auch dann zu leisten, wenn
 - 1. die mit Strafe bedrohte Handlung im Zustand der Zurechnungsunfähigkeit begangen worden ist oder der Täter in entschuldigendem Notstand gehandelt hat,
@@ -53,11 +54,11 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (6) Hilfe ist Unionsbürgern sowie Staatsbürgern von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum in gleicher Weise wie österreichischen Staatsbürgern zu leisten, wenn die Handlung nach Abs. 1
 - 1. im Inland oder auf einem österreichischen Schiff oder Luftfahrzeug, unabhängig davon, wo sich dieses befindet, begangen wurde oder
 - 2. im Ausland begangen wurde, die betroffenen Personen ihren rechtmäßigen gewöhnlichen Aufenthalt in Österreich haben und die Handlung nach dessen Begründung begangen wurde.
-(7) Hilfe ist ferner den nicht in den Abs. 1 und 6 genannten Personen zu leisten, wenn die Handlung nach Abs. 1 nach dem 30. Juni 2005 im Inland oder auf einem österreichischen Schiff oder Luftfahrzeug, unabhängig davon, wo sich dieses befindet, begangen wurde und sie sich zum Zeitpunkt der Handlung dort rechtmäßig aufgehalten haben.
+(7) Hilfe ist ferner den nicht in den Abs. 1 und 6 genannten Personen zu leisten, wenn die Handlung nach Abs. 1 nach dem 30. Juni 2005 im Inland oder auf einem österreichischen Schiff oder Luftfahrzeug, unabhängig davon, wo sich dieses befindet, begangen wurde und sie sich zum Zeitpunkt der Handlung dort rechtmäßig aufgehalten haben. Wurde ein unrechtmäßiger Aufenthalt zum Tatzeitpunkt durch einen erlittenen Menschenhandel bewirkt, ist Personen Hilfe solange zu leisten, als sie dafür über ein Aufenthaltsrecht für besonderen Schutz verfügen oder im Anschluss daran weiterhin aufenthaltsberechtigt sind und sie sich gewöhnlich im Inland aufhalten.
 (8) Einer Körperverletzung und einer Gesundheitsschädigung im Sinne des Abs. 1 stehen die Beschädigung eines am Körper getragenen Hilfsmittels, insbesondere einer Brille, von Kontaktlinsen oder von Zahnersatz gleich, wenn die zur Beschädigung führende Handlung nach Abs. 1 nach dem 30. Juni 2005 begangen wurde. Der Ersatz und die Reparatur richten sich nach § 5 Abs. 2.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40105179","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40149690","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Hilfeleistungen**
 § 2. Als Hilfeleistungen sind vorgesehen:
@@ -69,6 +70,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
   - d) Anstaltspflege,
   - e) Zahnbehandlung,
   - f) Maßnahmen zur Festigung der Gesundheit (§ 155 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955);
+- 2a. Kostenübernahme bei Krisenintervention durch klinische Psychologen und Gesundheitspsychologen;
 - 3. orthopädische Versorgung
   - a) Ausstattung mit Körperersatzstücken, orthopädischen und anderen Hilfsmitteln, deren Wiederherstellung und Erneuerung,
   - b) Kostenersatz für Änderungen an Gebrauchsgegenständen sowie für die Installation behinderungsgerechter Sanitärausstattung,
@@ -92,100 +94,108 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 - 10. Pauschalentschädigung für Schmerzengeld.
 
 ## Art. 2 § 3
-<!-- {"label":"Art. 2 § 3","id":"NOR40064936","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 3","id":"NOR40149691","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Ersatz des Verdienst- oder Unterhaltsentganges**
-§ 3. (1) Hilfe nach § 2 Z 1 ist monatlich jeweils in Höhe des Betrages zu erbringen, der dem Beschädigten durch die erlittene Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 3) als Verdienst oder den Hinterbliebenen durch den Tod des Unterhaltspflichtigen als Unterhalt entgangen ist oder künftighin entgeht. Sie darf jedoch zusammen mit dem Einkommen nach Abs. 2 den Betrag von monatlich 2 068,78 Euro nicht überschreiten. Diese Grenze erhöht sich auf 2 963,23 Euro, sofern der Anspruchsberechtigte seinen Ehegatten überwiegend erhält. Die Grenze erhöht sich weiters um 217,07 Euro für jedes Kind (§ 1 Abs. 5). Für Witwen (Witwer) bildet der Betrag von 2 068,78 Euro die Einkommensgrenze. Die Grenze beträgt für Waisen bis zur Vollendung des 24. Lebensjahres 772,37 Euro, falls beide Elternteile verstorben sind 1 160,51 Euro und nach Vollendung des 24. Lebensjahres 1 372,14 Euro, falls beide Elternteile verstorben sind 2 068,78 Euro. Diese Beträge sind ab 1. Jänner 2002 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Die vervielfachten Beträge sind auf Beträge von vollen 10 Cent zu runden; hiebei sind Beträge unter 5 Cent zu vernachlässigen und Beträge von 5 Cent an auf 10 Cent zu ergänzen. Übersteigt die Hilfe nach § 2 Z 1 zusammen mit dem Einkommen nach Abs. 2 die Einkommensgrenze, so ist der Ersatz des Verdienst- oder Unterhaltsentganges um den die Einkommensgrenze übersteigenden Betrag zu kürzen.
+§ 3. (1) Hilfe nach § 2 Z 1 ist monatlich jeweils in Höhe des Betrages zu erbringen, der dem Opfer durch die erlittene Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 3) als Verdienst oder den Hinterbliebenen durch den Tod des Unterhaltspflichtigen als Unterhalt entgangen ist oder künftighin entgeht. Sie darf jedoch zusammen mit dem Einkommen nach Abs. 2 den Betrag von monatlich 2 068,78 Euro nicht überschreiten. Diese Grenze erhöht sich auf 2 963,23 Euro, sofern der Anspruchsberechtigte seinen Ehegatten überwiegend erhält. Die Grenze erhöht sich weiters um 217,07 Euro für jedes Kind (§ 1 Abs. 5). Für Witwen (Witwer) bildet der Betrag von 2 068,78 Euro die Einkommensgrenze. Die Grenze beträgt für Waisen bis zur Vollendung des 24. Lebensjahres 772,37 Euro, falls beide Elternteile verstorben sind 1 160,51 Euro und nach Vollendung des 24. Lebensjahres 1 372,14 Euro, falls beide Elternteile verstorben sind 2 068,78 Euro. Diese Beträge sind ab 1. Jänner 2002 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Die vervielfachten Beträge sind auf Beträge von vollen 10 Cent zu runden; hiebei sind Beträge unter 5 Cent zu vernachlässigen und Beträge von 5 Cent an auf 10 Cent zu ergänzen. Übersteigt die Hilfe nach § 2 Z 1 zusammen mit dem Einkommen nach Abs. 2 die Einkommensgrenze, so ist der Ersatz des Verdienst- oder Unterhaltsentganges um den die Einkommensgrenze übersteigenden Betrag zu kürzen.
 (2) Als Einkommen gelten alle tatsächlich erzielten und erzielbaren Einkünfte in Geld oder Güterform einschließlich allfälliger Erträgnisse vom Vermögen, soweit sie ohne Schmälerung der Substanz erzielt werden können, sowie allfälliger Unterhaltsleistungen, soweit sie auf einer Verpflichtung beruhen. Außer Betracht bleiben bei der Feststellung des Einkommens Familienbeihilfen nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, Leistungen der Sozialhilfe und der freien Wohlfahrtspflege sowie Einkünfte, die wegen des besonderen körperlichen Zustandes gewährt werden (Pflegegeld, Pflegezulage, Blindenzulage und gleichartige Leistungen). Auf einer Verpflichtung beruhende Unterhaltsleistungen sind nicht anzurechnen, soweit sie nur wegen der Handlung im Sinne des § 1 Abs. 1 gewährt werden.
 
 ## Art. 2 § 3a
-<!-- {"label":"Art. 2 § 3a","id":"NOR40064937","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 3a","id":"NOR40149692","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Einkommensabhängige Zusatzleistung**
-§ 3a. Zum Ersatz des Verdienst- und Unterhaltsentganges gebührt eine einkommensabhängige Zusatzleistung in dem Ausmaß, als die Ersatzleistung und das Einkommen im Sinne des § 292 ASVG die Höhe des jeweiligen dem Familienstand des Antragstellers entsprechenden aktuellen Richtsatzes gemäß § 293 ASVG nicht erreicht, sofern kein Anspruch auf eine Ausgleichszulage besteht. Bei der Ermittlung des Einkommens aus Land- und Forstwirtschaft gilt als Stichtag bei Beschädigten der auf die Antragstellung auf Ersatz des Verdienstentganges folgende Monatserste, bei Hinterbliebenen der dem Todestag des Beschädigten folgende Monatserste. Die Sachbezugswerte sind auch dann heranzuziehen, wenn Ausfertigungen der maßgeblichen Einheitswertbescheide nicht mehr verfügbar sind.
+§ 3a. Zum Ersatz des Verdienst- und Unterhaltsentganges gebührt eine einkommensabhängige Zusatzleistung in dem Ausmaß, als die Ersatzleistung und das Einkommen im Sinne des § 292 ASVG die Höhe des jeweiligen dem Familienstand des Antragstellers entsprechenden aktuellen Richtsatzes gemäß § 293 ASVG nicht erreicht, sofern kein Anspruch auf eine Ausgleichszulage besteht. Bei der Ermittlung des Einkommens aus Land- und Forstwirtschaft gilt als Stichtag bei Opfern der auf die Antragstellung auf Ersatz des Verdienstentganges folgende Monatserste, bei Hinterbliebenen der dem Todestag des Opfers folgende Monatserste. Die Sachbezugswerte sind auch dann heranzuziehen, wenn Ausfertigungen der maßgeblichen Einheitswertbescheide nicht mehr verfügbar sind.
 
 ## Art. 2 § 4
-<!-- {"label":"Art. 2 § 4","id":"NOR40064938","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 4","id":"NOR40149693","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Heilfürsorge**
-§ 4. (1) Hilfe nach § 2 Z. 2 ist nur für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 1 zu leisten. Beschädigte, die infolge einer Handlung im Sinne des § 1 Abs. 1 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben können, sowie Hinterbliebene (§ 1 Abs. 4) erhalten Heilfürsorge bei jeder Gesundheitsstörung.
+§ 4. (1) Hilfe nach § 2 Z. 2 ist nur für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 1 zu leisten. Opfer, die infolge einer Handlung im Sinne des § 1 Abs. 1 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben können, sowie Hinterbliebene (§ 1 Abs. 4) erhalten Heilfürsorge bei jeder Gesundheitsstörung.
 (2) Die Hilfe nach § 2 Z. 2 hat,
-- 1. wenn der Beschädigte oder der Hinterbliebene einer gesetzlichen Krankenversicherung unterliegt, freiwillig krankenversichert ist oder für ihn ein Anspruch auf Leistungen der Krankenversicherung besteht, der für ihn zuständige Träger der Krankenversicherung,
+- 1. wenn das Opfer oder der Hinterbliebene einer gesetzlichen Krankenversicherung unterliegt, freiwillig krankenversichert ist oder ein Anspruch auf Leistungen der Krankenversicherung besteht, der zuständige Träger der Krankenversicherung,
 - 2. sonst die örtlich zuständige Gebietskrankenkasse zu erbringen. Die im § 2 Z. 2 angeführten Leistungen gebühren in dem Umfang, in dem sie einem bei der örtlich zuständigen Gebietskrankenkasse Pflichtversicherten auf Grund des Gesetzes und der Satzung zustehen.
 Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungsmäßige Kostenbeteiligungen einschließlich Rezeptgebühren sind nach diesem Bundesgesetz zu übernehmen.
+(2a) Eine Übernahme von Kosten nach Abs. 2 letzter Satz ist bis zu einem Rechnungsbetrag von 100 Euro pro Antragsteller in voller Höhe möglich, sofern der ursächliche Zusammenhang mit der Schädigung glaubhaft ist.
 (3) Der Bund ersetzt einem im Abs. 2 Z. 2 genannten Träger der Krankenversicherung die entstandenen Kosten, einem im Abs. 2 Z. 1 genannten Träger der Krankenversicherung die Kosten, die über den ihnen erwachsenden Kosten liegen, hätten sie die Leistungen auf Grund eines anderen Bundesgesetzes und der Satzung zu erbringen gehabt. Ferner ersetzt der Bund den Trägern der Krankenversicherung einen entsprechenden Anteil an den Verwaltungskosten.
-(4) Haben Beschädigte oder Hinterbliebene die Kosten der Heilfürsorge selbst getragen, so sind ihnen diese Kosten in der Höhe zu ersetzen, die dem Bund erwachsen wären, wenn die Heilfürsorge durch den Träger der Krankenversicherung auf Grund dieses Bundesgesetzes erbracht worden wäre.
-(5) Erbringt der Träger der Krankenversicherung auf Grund der Satzung dem Beschädigten oder dem Hinterbliebenen einen Kostenzuschuß für psychotherapeutische Krankenbehandlung infolge einer Handlung im Sinne des § 1 Abs. 1, so sind die Kosten für die vom Träger der Krankenversicherung bewilligte Anzahl der Sitzungen, die der Beschädigte oder der Hinterbliebene selbst zu tragen hat, bis zur Höhe des dreifachen Betrages des Kostenzuschusses des Trägers der Krankenversicherung zu übernehmen. Eine Kostenübernahme bis zum angeführten Höchstausmaß erfolgt auch, sofern der Träger der Krankenversicherung Kosten im Rahmen der Wahlarzthilfe erstattet.
+(4) Haben Opfer oder Hinterbliebene die Kosten der Heilfürsorge selbst getragen, so sind ihnen diese Kosten in der Höhe zu ersetzen, die dem Bund erwachsen wären, wenn die Heilfürsorge durch den Träger der Krankenversicherung auf Grund dieses Bundesgesetzes erbracht worden wäre.
+(5) Erbringt der Träger der Krankenversicherung auf Grund der Satzung dem Opfer oder dem Hinterbliebenen einen Kostenzuschuß für psychotherapeutische Krankenbehandlung infolge einer Handlung im Sinne des § 1 Abs. 1, so sind die Kosten für die vom Träger der Krankenversicherung bewilligte Anzahl der Sitzungen, die das Opfer oder der Hinterbliebene selbst zu tragen hat, bis zur Höhe des dreifachen Betrages des Kostenzuschusses des Trägers der Krankenversicherung zu übernehmen. Eine Kostenübernahme bis zum angeführten Höchstausmaß erfolgt auch, sofern der Träger der Krankenversicherung Kosten im Rahmen der Wahlarzthilfe erstattet.
+
+## Art. 2 § 4a
+<!-- {"label":"Art. 2 § 4a","id":"NOR40149705","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
+
+**Kostenübernahme bei Krisenintervention durch klinische Psychologen und Gesundheitspsychologen**
+§ 4a. Die Kosten einer Krisenintervention (klinisch-psychologische und gesundheitspsychologische Behandlung) in Notfällen, die Opfer oder Hinterbliebene infolge einer Handlung nach § 1 Abs. 1 zu tragen haben, sind pro Sitzung bis zur Höhe des vierfachen Betrages des Kostenzuschusses nach § 4 Abs. 5 des örtlich zuständigen Trägers der Krankenversicherung zu übernehmen. Eine Kostenübernahme gebührt höchstens für zehn Sitzungen.
 
 ## Art. 2 § 5
-<!-- {"label":"Art. 2 § 5","id":"NOR40064939","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 5","id":"NOR40149694","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Orthopädische Versorgung**
-§ 5. (1) Hilfe nach § 2 Z. 3 ist nur für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 1 zu leisten. Beschädigte, die infolge einer Handlung im Sinne des § 1 Abs. 1 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben können, sowie Hinterbliebene (§ 1 Abs. 4) erhalten orthopädische Versorgung bei jedem Körperschaden.
+§ 5. (1) Hilfe nach § 2 Z. 3 ist nur für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 1 zu leisten. Opfer, die infolge einer Handlung im Sinne des § 1 Abs. 1 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben können, sowie Hinterbliebene (§ 1 Abs. 4) erhalten orthopädische Versorgung bei jedem Körperschaden.
 (2) Hilfe nach § 2 Z 3 lit. a bis d ist nach Maßgabe des § 32 Abs. 3 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, zu gewähren.
-(3) Beschafft sich ein Beschädigter oder ein Hinterbliebener ein Körperersatzstück, ein orthopädisches oder anderes Hilfsmittel selbst, so sind ihm die Kosten zu ersetzen, die dem Bund erwachsen wären, wenn die orthopädische Versorgung auf Grund dieses Bundesgesetzes durch diesen erfolgt wäre.
-(4) Die unvermeidlichen Reisekosten (§ 9d), die einem Beschädigten oder Hinterbliebenen beim Bezuge, der Wiederherstellung oder Erneuerung von Körperersatzstücken, orthopädischen oder anderen Hilfsmitteln erwachsen, sind ihm nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, zu ersetzen.
+(3) Beschafft sich ein Opfer oder ein Hinterbliebener ein Körperersatzstück, ein orthopädisches oder anderes Hilfsmittel selbst, so sind ihm die Kosten zu ersetzen, die dem Bund erwachsen wären, wenn die orthopädische Versorgung auf Grund dieses Bundesgesetzes durch diesen erfolgt wäre.
+(4) Die unvermeidlichen Reisekosten (§ 9d), die einem Opfer oder Hinterbliebenen beim Bezuge, der Wiederherstellung oder Erneuerung von Körperersatzstücken, orthopädischen oder anderen Hilfsmitteln erwachsen, sind ihm nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, zu ersetzen.
 
 ## Art. 2 § 5a
-<!-- {"label":"Art. 2 § 5a","id":"NOR40064940","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 5a","id":"NOR40149695","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Rehabilitation**
-§ 5a. (1) Hilfe nach § 2 Z. 4 bis 6 ist, wenn hiefür nicht durch den zuständigen Träger der Sozialversicherung gesetzliche Vorsorge getroffen wurde, für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 1 oder dann zu leisten, wenn der Beschädigte infolge einer Handlung im Sinne des § 1 Abs. 1 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben kann.
+§ 5a. (1) Hilfe nach § 2 Z. 4 bis 6 ist, wenn hiefür nicht durch den zuständigen Träger der Sozialversicherung gesetzliche Vorsorge getroffen wurde, für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 1 oder dann zu leisten, wenn das Opfer infolge einer Handlung im Sinne des § 1 Abs. 1 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben kann.
 (2) Die Hilfe nach § 2 Z. 4 bis 6 gebührt unter den Voraussetzungen und in dem Umfang, in dem sie einem Versicherten oder Bezieher einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit im Sinne des § 300 des Allgemeinen Sozialversicherungsgesetzes 1955 gegenüber dem Pensionsversicherungsträger zusteht. § 4 Abs. 2 letzter Satz ist sinngemäß auch dann anzuwenden, wenn die Hilfe vom Träger der Sozialversicherung zu erbringen ist.
 (3) Das Bundesamt für Soziales und Behindertenwesen kann die Durchführung der Maßnahmen der Rehabilitation der Pensionsversicherungsanstalt der Arbeiter gegen Ersatz der ausgewiesenen tatsächlichen Kosten und eines entsprechenden Anteiles an den Verwaltungskosten übertragen, wenn dies zur rascheren und ökonomischeren Hilfeleistung zweckmäßig ist.
 (4) Der Bund kann unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen, beruflichen und sozialen Maßnahmen der Rehabilitation mit der Pensionsversicherungsanstalt der Arbeiter die Zahlung jährlicher Pauschbeträge als Kostenersatz vereinbaren.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40064941","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40149696","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Pflegezulagen und Blindenzulagen**
-§ 6. Ist ein Beschädigter infolge einer Handlung im Sinne des § 1 Abs. 1 so hilflos, daß er für lebenswichtige Verrichtungen der Hilfe einer anderen Person bedarf, so ist ihm nach Maßgabe des § 18 des Kriegsopferversorgungsgesetzes 1957 eine Pflegezulage zu gewähren. Ist ein Beschädigter infolge einer Handlung im Sinne des § 1 Abs. 1 erblindet, so ist ihm nach Maßgabe des § 19 des Kriegsopferversorgungsgesetzes 1957 eine Blindenzulage zu gewähren. Hiebei ist eine Körperverletzung oder Gesundheitsschädigung im Sinne des § 1 Abs. 1 einer Dienstbeschädigung im Sinne des Kriegsopferversorgungsgesetzes 1957 gleichzuhalten.
+§ 6. Ist ein Opfer infolge einer Handlung im Sinne des § 1 Abs. 1 so hilflos, dass es für lebenswichtige Verrichtungen der Hilfe einer anderen Person bedarf, so ist ihm nach Maßgabe des § 18 des Kriegsopferversorgungsgesetzes 1957 eine Pflegezulage zu gewähren. Ist ein Opfer infolge einer Handlung im Sinne des § 1 Abs. 1 erblindet, so ist ihm nach Maßgabe des § 19 des Kriegsopferversorgungsgesetzes 1957 eine Blindenzulage zu gewähren. Hiebei ist eine Körperverletzung oder Gesundheitsschädigung im Sinne des § 1 Abs. 1 einer Dienstbeschädigung im Sinne des Kriegsopferversorgungsgesetzes 1957 gleichzuhalten.
 
 ## Art. 2 § 6a
-<!-- {"label":"Art. 2 § 6a","id":"NOR40105180","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"Art. 2 § 6a","id":"NOR40149697","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Pauschalentschädigung für Schmerzengeld**
-§ 6a. Hilfe nach § 2 Z 10 ist für eine schwere Körperverletzung (§ 84 Abs. 1 StGB) infolge einer Handlung im Sinne des § 1 Abs. 1 als einmalige Geldleistung im Betrag von 1 000 € zu leisten. Zieht die Handlung eine Körperverletzung mit schweren Dauerfolgen (§ 85 StGB) nach sich, gebührt ein einmaliger Betrag von 5 000 €.
+§ 6a. (1) Hilfe nach § 2 Z 10 ist für eine schwere Körperverletzung (§ 84 Abs. 1 StGB) infolge einer Handlung im Sinne des § 1 Abs. 1 als einmalige Geldleistung im Betrag von 2 000 Euro zu leisten; sie beträgt 4 000 Euro, sofern die durch die schwere Körperverletzung verursachte Gesundheitsschädigung oder Berufsunfähigkeit länger als drei Monate andauert.
+(2) Zieht die Handlung eine Körperverletzung mit schweren Dauerfolgen (§ 85 StGB) nach sich, gebührt eine einmalige Geldleistung im Betrag von 8 000 Euro; sie beträgt 12 000 Euro, sofern wegen der Körperverletzung mit schweren Dauerfolgen ein Pflegebedarf im Ausmaß von zumindest der Stufe 5 nach dem Bundespflegegeldgesetz (BPGG), BGBl. Nr. 110/1993, besteht.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR40064942","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40149698","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Ersatz der Bestattungskosten**
-§ 7. Hatte eine Handlung im Sinne des § 1 Abs. 1 den Tod eines Menschen zur Folge, dann sind die Kosten der Bestattung demjenigen, der sie bestritten hat, bis zur Höhe des Betrages von 2 068,78 Euro zu ersetzen. Dieser Betrag ist ab 1. Jänner 2002 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf einen Betrag von vollen 10 Cent zu runden; hiebei ist ein Betrag unter 5 Cent zu vernachlässigen und ein Betrag von 5 Cent an auf 10 Cent zu ergänzen. Auf diesen Betrag sind einmalige Leistungen, die aus Anlass des Todes aus Mitteln der Sozialversicherung oder sonstigen öffentlichen Mitteln gewährt werden, anzurechnen.
+§ 7. Hatte eine Handlung im Sinne des § 1 Abs. 1 den Tod eines Menschen zur Folge, dann sind die Kosten der Bestattung demjenigen, der sie bestritten hat, bis zur Höhe des Betrages von 3 300 Euro zu ersetzen. Dieser Betrag ist ab 1. Jänner 2014 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf einen Betrag von vollen 10 Cent zu runden; hiebei ist ein Betrag unter 5 Cent zu vernachlässigen und ein Betrag von 5 Cent an auf 10 Cent zu ergänzen. Auf diesen Betrag sind einmalige Leistungen, die aus Anlass des Todes aus Mitteln der Sozialversicherung oder sonstigen öffentlichen Mitteln gewährt werden, anzurechnen.
 
 ## Art. 2 § 7a
-<!-- {"label":"Art. 2 § 7a","id":"NOR40064943","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 7a","id":"NOR40149699","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Vorläufige Verfügungen**
-§ 7a. (1) Im Falle eines nachgewiesenen dringenden Bedarfes kann das Bundesamt für Soziales und Behindertenwesen Antragstellern noch vor Abschluss des Ermittlungsverfahrens Vorschüsse auf die nach diesem Bundesgesetz zu gewährenden Geldleistungen gewähren, wenn wahrscheinlich ist, dass der angemeldete Anspruch begründet ist. Unter gleichen Voraussetzungen können Beschädigte, die nicht als Versicherte einem Träger der Krankenversicherung angehören, der Gebietskrankenkasse ihres Wohnsitzes zur Durchführung der Heilfürsorge vorläufig zugewiesen werden.
+§ 7a. (1) Im Falle eines nachgewiesenen dringenden Bedarfes kann das Bundesamt für Soziales und Behindertenwesen Antragstellern noch vor Abschluss des Ermittlungsverfahrens Vorschüsse auf die nach diesem Bundesgesetz zu gewährenden Geldleistungen gewähren, wenn wahrscheinlich ist, dass der angemeldete Anspruch begründet ist. Unter gleichen Voraussetzungen können Opfer, die nicht als Versicherte einem Träger der Krankenversicherung angehören, der Gebietskrankenkasse ihres Wohnsitzes zur Durchführung der Heilfürsorge vorläufig zugewiesen werden.
 (2) Die nach Abs. 1 gewährten Vorschüsse sind im Falle der Anerkennung des Anspruches auf die gebührenden Leistungen anzurechnen.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR40064944","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40149700","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Ausschlußbestimmungen**
-§ 8. (1) Von den Hilfeleistungen sind Beschädigte ausgeschlossen, wenn sie
+§ 8. (1) Von den Hilfeleistungen sind Opfer ausgeschlossen, wenn sie
 - 1. an der Tat beteiligt gewesen sind,
 - 2. ohne einen von der Rechtsordnung anerkannten Grund den Täter zu dem verbrecherischen Angriff vorsätzlich veranlaßt oder sich ohne anerkennenswerten Grund grob fahrlässig der Gefahr ausgesetzt haben, Opfer eines Verbrechens zu werden,
 - 3. an einem Raufhandel teilgenommen und dabei die Körperverletzung oder die Gesundheitsschädigung (§ 1 Abs. 1) erlitten haben oder
 - 4. es schuldhaft unterlassen haben, zur Aufklärung der Tat, zur Ausforschung des Täters oder zur Feststellung des Schadens beizutragen.
 (2) Von den Hilfeleistungen sind Hinterbliebene (§ 1 Abs. 4) ausgeschlossen, wenn
-- 1. sie oder der Beschädigte an der Tat beteiligt gewesen sind,
-- 2. sie oder der Beschädigte ohne einen von der Rechtsordnung anerkannten Grund den Täter zu dem verbrecherischen Angriff vorsätzlich veranlaßt haben oder
+- 1. sie oder das Opfer an der Tat beteiligt gewesen sind,
+- 2. sie oder das Opfer ohne einen von der Rechtsordnung anerkannten Grund den Täter zu dem verbrecherischen Angriff vorsätzlich veranlaßt haben oder
 - 3. sie es schuldhaft unterlassen haben, zur Aufklärung der Tat, zur Ausforschung des Täters oder zur Feststellung des Schadens beizutragen.
 (3) Von Hilfeleistungen sind Personen ausgeschlossen, die auf ihre Schadenersatzansprüche aus dem Verbrechen verzichtet haben oder soweit sie auf Grund ausländischer gesetzlicher Vorschriften gleichartige staatliche Leistungen erhalten können.
 (4) Von Hilfeleistungen nach § 2 Z 1, Z 5 lit. c, Z 6 und Z 7 sind Personen ausgeschlossen, die ein ihnen zumutbares Heil- oder Rehabilitationsverfahren ablehnen oder durch ihr Verhalten den Erfolg eines solchen Verfahrens gefährden oder vereiteln.
-(5) Der Ersatz des Verdienst- oder Unterhaltsentganges (§ 2 Z. 1) ist in dem Ausmaß zu mindern, als es der Beschädigte oder Hinterbliebene vorsätzlich oder grob fahrlässig unterlassen hat, zur Minderung des Schadens beizutragen.
+(5) Der Ersatz des Verdienst- oder Unterhaltsentganges (§ 2 Z. 1) ist in dem Ausmaß zu mindern, als es das Opfer oder der Hinterbliebene vorsätzlich oder grob fahrlässig unterlassen hat, zur Minderung des Schadens beizutragen.
 (6) Von der orthopädischen Versorgung (§ 2 Z 3) sind Personen ausgeschlossen, die auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen haben. Schadenersatzansprüche auf Grund bürgerlichrechtlicher Vorschriften gelten nicht als gleichartige Leistungen.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR40064947","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40149701","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Anträge auf Hilfeleistungen und ihre Erledigung**
 § 9. (1) Anträge auf Hilfeleistungen sind vom Bundesamt für Soziales und Behindertenwesen entgegenzunehmen. Erfolgt der Antrag bei einer nicht zuständigen Behörde, bei einem Sozialversicherungsträger oder einem Gemeindeamt, so ist er unverzüglich an das Bundesamt für Soziales und Behindertenwesen weiterzuleiten und gilt als ursprünglich bei der zuständigen Behörde eingebracht.
 (2) Über Anträge auf Gewährung von Hilfeleistungen nach § 2 entscheidet in erster Instanz das Bundesamt für Soziales und Behindertenwesen, in zweiter und letzter Instanz die Bundesberufungskommission.
 (3) Das Bundesamt für Soziales und Behindertenwesen hat festzustellen, ob wegen des dem Antrag zugrunde liegenden Sachverhaltes ein gerichtliches Strafverfahren eingeleitet worden ist und, gegebenenfalls, in welcher Lage sich dieses Verfahren befindet. Die Strafgerichte erster Instanz und die Staatsanwaltschaft haben eine entsprechende Anfrage des Bundesamtes für Soziales und Behindertenwesen unverzüglich zu beantworten. Hat die Staatsanwaltschaft die Anzeige zurückgelegt oder ist sie von der Verfolgung oder der Anklage zurückgetreten, so hat sie die Gründe hiefür mitzuteilen. Ferner haben die Finanzämter, Sicherheitsbehörden, Gemeinden, öffentlichen und privaten Krankenanstalten, Krankenfürsorgeanstalten und Sozialversicherungsträger auf Verlangen über die im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen Auskunft zu geben. Die Auskunftspflicht erstreckt sich jedoch nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind.
-(4) Soweit die Feststellung des Sachverhaltes von Fragen abhängt, die in das Gebiet ärztlichen Fachwissens fallen, sind die laut Verzeichnis des Bundesamtes für Soziales und Behindertenwesen bestellten ärztlichen Sachverständigen zu befragen. Andere als die laut Verzeichnis des Bundesamtes für Soziales und Behindertenwesen bestellten Sachverständigen dürfen nur dann beigezogen werden, wenn Gefahr im Verzug ist, die erforderliche Untersuchung des Beschädigten nicht oder nur mit Erschwernissen möglich wäre oder für ein Fach keine Sachverständigen bestellt sind. Für die Entlohnung für Zeitversäumnis und Mühewaltung der ärztlichen Sachverständigen gilt der § 91 des Kriegsopferversorgungsgesetzes 1957.
+(4) Soweit die Feststellung des Sachverhaltes von Fragen abhängt, die in das Gebiet ärztlichen Fachwissens fallen, sind die laut Verzeichnis des Bundesamtes für Soziales und Behindertenwesen bestellten ärztlichen Sachverständigen zu befragen. Andere als die laut Verzeichnis des Bundesamtes für Soziales und Behindertenwesen bestellten Sachverständigen dürfen nur dann beigezogen werden, wenn Gefahr im Verzug ist, die erforderliche Untersuchung des Opfers nicht oder nur mit Erschwernissen möglich wäre oder für ein Fach keine Sachverständigen bestellt sind. Für die Entlohnung für Zeitversäumnis und Mühewaltung der ärztlichen Sachverständigen gilt der § 91 des Kriegsopferversorgungsgesetzes 1957.
 
 ## Art. 2 § 9a
 <!-- {"label":"Art. 2 § 9a","id":"NOR40064948","since":"2006-01-01","amended_by":"BGBl. I Nr. 48/2005"} -->
@@ -220,10 +230,10 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 9d. Reisekosten, die einem Hilfeleistungsempfänger (Hilfeleistungswerber) dadurch erwachsen, daß er einer Vorladung durch eine zur Durchführung dieses Bundesgesetzes berufene Stelle Folge leistet oder die ihm nach § 5 Abs. 4 entstehen, sind nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957 zu ersetzen.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40105181","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40149702","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Beginn und Ende der Hilfeleistungen, Rückersatz und Ruhen**
-§ 10. (1) Leistungen nach § 2 Z 1, 7 und 9 dürfen nur von dem Monat an erbracht werden, in dem die Voraussetzungen hiefür erfüllt sind, sofern der Antrag binnen sechs Monaten nach der Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 1) bzw. nach dem Tod des Beschädigten (§ 1 Abs. 4) gestellt wird. Für die Leistungen nach § 2 Z 2 bis 6 und Z 8 beträgt diese Frist zwei Jahre. Wird ein Antrag erst nach Ablauf der jeweils vorgesehenen Frist gestellt, so sind die Leistungen nach § 2 Z 1 bis 7 und 9 mit Beginn des auf den Antrag folgenden Monates zu erbringen. Bei erstmaliger Zuerkennung von Ersatz des Verdienst- und Unterhaltsentganges ist von Amts wegen auch darüber zu entscheiden, ob und in welcher Höhe eine einkommensabhängige Zusatzleistung zu gewähren ist. Anträge auf Leistungen gemäß §§ 4 Abs. 5 und 6a unterliegen keiner Frist.
+§ 10. (1) Leistungen nach § 2 dürfen nur von dem Monat an erbracht werden, in dem die Voraussetzungen hiefür erfüllt sind, sofern der Antrag binnen zwei Jahren nach der Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 1) bzw. nach dem Tod des Opfers (§ 1 Abs. 4) gestellt wird. Wird ein Antrag erst nach Ablauf dieser Frist gestellt, so sind die Leistungen nach § 2 Z 1, 2, 3 bis 7 und 9 mit Beginn des auf den Antrag folgenden Monates zu erbringen. Bei erstmaliger Zuerkennung von Ersatz des Verdienst- und Unterhaltsentganges ist von Amts wegen auch darüber zu entscheiden, ob und in welcher Höhe eine einkommensabhängige Zusatzleistung zu gewähren ist. Anträge auf Leistungen gemäß § 4 Abs. 5 unterliegen keiner Frist.
 (2) Die Hilfeleistung endet, wenn sich die für die Hilfeleistung maßgebenden Umstände ändern, nachträglich ein Ausschließungsgrund (§ 8) eintritt oder nachträglich hervorkommt, daß die Voraussetzungen für eine Hilfeleistung nicht gegeben sind.
 (3) Hinsichtlich der Anzeige- und Ersatzpflicht des Leistungsempfängers sind die §§ 57 und 58 des Heeresversorgungsgesetzes anzuwenden.
 (4) Hilfe nach § 2 Z 7 ruht während einer mit voller Verpflegung verbundenen Heilbehandlung ab dem Tag, der auf den Beginn der Heilbehandlung folgt. § 12 Abs. 1 des Heeresversorgungsgesetzes ist sinngemäß anzuwenden.
@@ -243,10 +253,10 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 12. Können Personen, denen Leistungen nach diesem Bundesgesetz erbracht werden, den Ersatz des Schadens, der ihnen durch die Handlung im Sinne des § 1 Abs. 1 erwachsen ist, auf Grund anderer gesetzlicher Vorschriften beanspruchen, so geht der Anspruch auf den Bund insoweit über, als dieser Leistungen nach diesem Bundesgesetz erbringt. Für die Wirksamkeit dieses Forderungsüberganges gegenüber dem Schadenersatzpflichtigen gelten der letzte Satz des § 1395 und der erste Satz des § 1396 des allgemeinen bürgerlichen Gesetzbuches sinngemäß.
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR40130101","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR40149703","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
 
 **Ersatz von Leistungen der Sozial- oder Behindertenhilfe**
-§ 13. (1) Unterstützt ein Träger der Sozial- oder Behindertenhilfe auf Grund einer gesetzlichen Pflicht einen Beschädigten oder Hinterbliebenen für eine Zeit, für die ihm nachträglich Hilfe nach diesem Bundesgesetz gewährt wird, so sind dem Träger der Sozial- oder Behindertenhilfe die von diesem geleisteten Unterstützungen bis zur Höhe der nach diesem Bundesgesetz bewilligten Leistungen durch den Bund zu ersetzen.
+§ 13. (1) Unterstützt ein Träger der Sozial- oder Behindertenhilfe auf Grund einer gesetzlichen Pflicht ein Opfer oder einen Hinterbliebenen für eine Zeit, für die ihm nachträglich Hilfe nach diesem Bundesgesetz gewährt wird, so sind dem Träger der Sozial- oder Behindertenhilfe die von diesem geleisteten Unterstützungen bis zur Höhe der nach diesem Bundesgesetz bewilligten Leistungen durch den Bund zu ersetzen.
 (2) Die Hilfe nach diesem Bundesgesetz vermindert sich um die Beträge, die zur Befriedigung des Ersatzanspruches des Trägers der Sozial- oder Behindertenhilfe aufgewendet wurden.
 
 ## Art. 2 § 14
@@ -262,6 +272,12 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 14a. (1) Sofern sich aus den Vorschriften dieses Bundesgesetzes besondere Härten ergeben, kann der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen auf Antrag oder von Amts wegen einen Ausgleich gewähren.
 (2) Die Bemessung und die erforderlichen Änderungen hat das Bundesamt für Soziales und Behindertenwesen nach den Vorschriften dieses Bundesgesetzes im Rahmen der vom Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz erteilten Bewilligung durchzuführen.
 (3) Gegen die gemäß Abs. 2 erlassenen Bescheide des Bundesamtes für Soziales und Behindertenwesen steht dem Antragsteller das Recht der Berufung an die Bundesberufungskommission und der Vorstellung gemäß § 9c zu.
+
+## Art. 2 § 14b
+<!-- {"label":"Art. 2 § 14b","id":"NOR40149706","since":"2013-04-01","amended_by":"BGBl. I Nr. 58/2013"} -->
+
+**Härteregelung bei ruhenden Pensionsansprüchen von inhaftierten Gewalttätern**
+§ 14b. Sofern sich eine besondere Härte daraus ergibt, dass schadenersatzrechtliche Opferansprüche auf Grund eines Exekutionstitels betreffend eine vom Wirkungsbereich dieses Bundesgesetzes umfasste Vorsatztat wegen Ruhens eines Pensionsanspruches, eines Rentenanspruches oder einer ähnlichen Leistung nach bundesgesetzlichen Regelungen bei Verbüßung einer zwei Jahre übersteigenden Strafhaft oder Anhaltung in den Fällen der §§ 21 Abs. 2, 22 und 23 des StGB nicht hereingebracht werden können und auch sonst unbefriedigt sind, kann dieser Schadenersatzanspruch auf Antrag teilweise oder zur Gänze bis höchstens zum zehnfachen Betrag des jeweiligen Richtsatzes für Pensionsberechtigte aus eigener Pensionsversicherung gemäß § 293 Abs. 1 erster Satz lit. a sublit. bb des ASVG pro Antragsteller übernommen werden.
 
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR12096411","since":"1972-09-01"} -->
