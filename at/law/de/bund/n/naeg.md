@@ -24,7 +24,7 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 25/1995)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40138769","since":"2012-04-28","amended_by":"BGBl. I Nr. 37/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40147155","since":"2013-04-01","amended_by":"BGBl. I Nr. 15/2013"} -->
 
 **Voraussetzungen der Bewilligung**
 § 2. (1) Ein Grund für die Änderung des Familiennamens liegt vor, wenn
@@ -34,19 +34,20 @@ language_status: "official"
 - 4. der Antragsteller den Familiennamen erhalten will, den er bisher in gutem Glauben, dazu berechtigt zu sein, geführt hat;
 - 5. der Antragsteller einen Familiennamen erhalten will, den er früher zu Recht geführt hat;
 - 6. die Vor- und Familiennamen sowie der Tag der Geburt des Antragstellers mit den entsprechenden Daten einer anderen Person derart übereinstimmen, daß es zu Verwechslungen der Personen kommen kann;
-- 7. der Antragsteller einen Familiennamen erhalten will, den er durch eine befristete namensrechtliche Rechtshandlung erlangt hätte, jedoch die rechtzeitige Rechtshandlung ohne sein Verschulden oder bloß mit einem minderen Grad hievon unterlassen hat, oder der Antragsteller einen Doppelnamen nach § 93 Abs. 2 ABGB wünscht oder bereits zu führen hat und den gemeinsamen Familiennamen ohne Voran- oder Nachstellung seines früheren Familiennamens führen will;
-- 7a. der Antragsteller einen Nachnamen erhalten will, der gleich lautet wie der seines eingetragenen Partners; damit kann auch der Antrag verbunden sein, als höchstpersönliches, nicht ableitbares Recht seinen bisherigen Nachnamen voran- oder nachzustellen;
-- 8. der Antragsteller den Familiennamen seiner Eltern oder eines Elternteils erhalten will oder der Antragsteller den Familiennamen einer Person erhalten will, von der er seinen Familiennamen abgeleitet hat und deren Familienname geändert worden ist oder dessen Änderung beantragt ist;
-- 9. der minderjährige Antragsteller den Familiennamen der Person erhalten soll, der die Obsorge für ihn zukommt oder in deren Pflege er sich befindet und das Pflegeverhältnis nicht nur für kurze Zeit beabsichtigt ist;
+- 7. der Antragsteller nach bereits erfolgter Namensbestimmung (§ 93b ABGB) einen Familiennamen nach §§ 93 bis 93c des Allgemeinen bürgerlichen Gesetzbuches – ABGB, JGS Nr. 946/1811 erhalten will;
+- 7a. der Antragsteller einen Nachnamen nach §§ 93 bis 93c ABGB erhalten will;
+- 8. der Antragsteller nach bereits erfolgter Namensbestimmung (§ 157 Abs. 1 ABGB) einen Familiennamen nach § 155 ABGB erhalten will;
+- 9. der Antragsteller einen § 155 ABGB entsprechenden Familiennamen der Person erhalten will, der die Obsorge für ihn zukommt oder in deren Pflege er sich befindet und das Pflegeverhältnis nicht nur für kurze Zeit beabsichtigt ist;
+- 9a. der Antragsteller, der neben der österreichischen Staatsbürgerschaft eine weitere Staatsangehörigkeit besitzt, einen Familiennamen erhalten will, den er nach einem anderen Personalstatut bereits rechtmäßig führt und Ziel der Namensänderung ist, nach den beiden Heimatrechten denselben Namen zu führen;
 - 10. der Antragsteller glaubhaft macht, daß die Änderung des Familiennamens notwendig ist, um unzumutbare Nachteile in wirtschaftlicher Hinsicht oder in seinen sozialen Beziehungen zu vermeiden und diese Nachteile auf andere Weise nicht abgewendet werden können;
 - 11. der Antragsteller aus sonstigen Gründen einen anderen Familiennamen wünscht.
-(2) Die in Abs. 1 Z 1 bis 6, 10 und 11 angeführten Gründe gelten auch für die Änderung von Vornamen; ein Grund liegt weiter vor, wenn
+(2) Die in Abs. 1 Z 1 bis 6, 9a, 10 und 11 angeführten Gründe gelten auch für die Änderung von Vornamen; ein Grund liegt weiter vor, wenn
 - 1. das minderjährige Wahlkind andere als die bei der Geburt gegebenen Vornamen erhalten soll und der Antrag innerhalb von zwei Jahren nach der Bewilligung der Annahme an Kindesstatt oder dem Erwerb der österreichischen Staatsbürgerschaft eingebracht wird;
 - 2. der Antragsteller nach Änderung seiner Religionszugehörigkeit einen zur nunmehrigen Religionsgemeinschaft in besonderer Beziehung stehenden Vornamen erhalten oder einen zur früheren Religionsgemeinschaft in besonderer Beziehung stehenden Vornamen ablegen will und der Antrag innerhalb von zwei Jahren nach der Änderung der Religionszugehörigkeit eingebracht wird;
 - 3. ein Vorname nicht dem Geschlecht des Antragstellers entspricht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40113323","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40147156","since":"2013-04-01","amended_by":"BGBl. I Nr. 15/2013"} -->
 
 **Versagung der Bewilligung**
 § 3. (1) Die Änderung des Familiennamens oder Vornamens darf nicht bewilligt werden, wenn
@@ -57,12 +58,9 @@ language_status: "official"
 - 5. die beantragte Änderung des Familiennamens nach § 2 Abs. 1 Z 1 bis 3, 6, 10 und 11 oder des Vornamens nach § 2 Abs. 2, gegebenenfalls in Verbindung mit § 2 Abs. 1 Z 1 bis 3, 6, 10 und 11, dazu führen würde, daß eine Verwechslungsfähigkeit mit einer anderen Person im Sinn des § 2 Abs. 1 Z 6 eintritt;
 - 6. die beantragte Änderung des Familiennamens oder Vornamens dem Wohl einer hievon betroffenen, nicht eigenberechtigten Person abträglich ist;
 - 7. der beantragte Vorname nicht gebräuchlich ist oder als erster Vorname nicht dem Geschlecht des Antragstellers entspricht;
-- 8. der Antragsteller die Änderung eines Familiennamens oder Vornamens beantragt, den er durch eine Namensänderung auf Grund eines von ihm selbst gestellten Antrags innerhalb der letzten zehn Jahre erhalten hat; dies gilt nicht, wenn die Namensänderung nach § 2 Abs. 1 Z 6 bis 9 erfolgen soll.
+- 8. der Antragsteller die Änderung eines Familiennamens oder Vornamens beantragt, den er durch eine Namensänderung auf Grund eines von ihm selbst gestellten Antrags innerhalb der letzten zehn Jahre erhalten hat; dies gilt nicht, wenn die Namensänderung nach § 2 Abs. 1 Z 5 bis 9a erfolgen soll.
 (2) Die Namensänderung ist jedoch zulässig, wenn
-- 1. im Fall des Abs. 1 Z 4
-  - a) der Antragsteller den Familiennamen einer Person erhalten soll, die rechtmäßig einen aus mehreren Namen zusammengesetzten Familiennamen führt, von dem der Name einer anderen Person abgeleitet werden kann, oder
-  - b) der Antragsteller in sinngemäßer Anwendung des § 93 Abs. 2 ABGB nach der Eheschließung einen Doppelnamen erhalten soll und angeführt wird, welcher Bestandteil des Doppelnamens gemeinsamer Familienname (§ 93 Abs. 1 ABGB) ist, oder
-  - c) der Antragsteller im Falle des § 2 Abs. 1 Z 7a dem durch behördliche Namensänderung erlangten Nachnamen seinen bisherigen Nachnamen voran- oder nachstellen will;
+- 1. eine Namensänderung nach § 2 Abs. 1 Z 7 bis 9a beantragt wird;
 - 2. im Fall des Abs. 1 Z 5 der Antragsteller aus besonders gewichtigen Gründen einen bestimmten Familiennamen wünscht.
 
 ## § 4
