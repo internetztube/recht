@@ -1,0 +1,54 @@
+---
+title: "Sprengmittelkennzeichnungsverordnung"
+short: "SprKennzV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 86/2013"
+source_id: "20008353"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Sprengmittelkennzeichnungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40148859","since":"2013-04-05"} -->
+
+**Eindeutige Kennzeichnung**
+§ 1. (1) Die eindeutige Kennzeichnung umfasst
+- 1. den Namen des Herstellers,
+- 2. die Buchstaben AT zur Kennzeichnung Österreichs als Herstellungs- oder Einfuhrmitgliedstaat,
+- 3. drei Ziffern zur Bezeichnung der Produktionsstätte (§ 11 Abs. 4 SprG),
+- 4. den eindeutigen Produktcode und logistische Informationen, die vom Hersteller anzugeben sind und
+- 5. eine elektronisch lesbare Kennzeichnung als Strichcode oder Matrixcode, die sich unmittelbar auf den alphanumerischen Code (Z 2 bis 4) bezieht.
+(2) Die eindeutige Kennzeichnung hat deutlich lesbar zu sein und ist auf das zu kennzeichnende Schieß- oder Sprengmittel aufzudrucken oder fest und dauerhaft anzubringen.
+(3) Sofern zu kennzeichnende Schieß- oder Sprengmittel zu klein sind, um darauf die eindeutige Kennzeichnung gemäß Abs. 1 anzubringen, können die Informationen nach Abs. 1 Z 1 und 4 weggelassen werden.
+(4) Darüber hinaus sind bei zu kennzeichnenden Schieß- oder Sprengmitteln, die aufgrund ihrer Größe, Form oder Gestaltung auch nicht mit den Informationen gemäß Abs. 1 Z 2, 3 und 5 gekennzeichnet werden können, die Informationen gemäß Abs. 1 auf jeder kleinsten Verpackungseinheit anzubringen. Diese ist zu versiegeln.
+(5) Sprengkapseln oder Booster, die unter die Ausnahmeregelung des Abs. 4 fallen, sind mit den Informationen gemäß Abs. 1 Z 2 und 3 zu kennzeichnen. Sämtliche Informationen gemäß Abs. 1 und die enthaltene Stückzahl sind auf jeder kleinsten Verpackungseinheit anzubringen.
+(6) Zusätzlich zu den in § 2 Z 1 und 3 bis 7 vorgesehenen Formen einer eindeutigen Kennzeichnung kann jeweils auch ein passives inertes Etikett verwendet werden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40148860","since":"2013-04-05"} -->
+
+**Anbringen der Kennzeichnung**
+§ 2. Die eindeutige Kennzeichnung (§ 1) ist
+- 1. bei Schieß- und Sprengmitteln in Patronen oder Säcken mit einem Klebeetikett am Sack oder der Patrone anzubringen oder auf die Patrone oder den Sack aufzudrucken, wobei ein entsprechendes Klebeetikett auf jeder Patronenschachtel anzubringen ist;
+- 2. bei verpackten Zweikomponenten-Schieß- und Sprengmitteln mit einem Klebeetikett auf dem zu kennzeichnenden Schieß- oder Sprengmittel anzubringen oder auf der kleinsten Verpackungseinheit, die beide Komponenten enthält, aufzudrucken;
+- 3. bei Sprengkapseln mit einem Klebeetikett anzubringen oder auf die Sprengkapselhülse aufzudrucken oder zu stempeln, wobei ein entsprechendes Etikett auch auf jedem Behälter mit Sprengkapseln anzubringen ist;
+- 4. bei elektrischen, nicht-elektrischen und elektronischen Zündern entweder mit einem Klebeetikett auf den Drähten oder der Umhüllung anzubringen oder direkt auf die Kapsel des Zünders aufzudrucken oder zu stempeln, wobei ein entsprechendes Etikett auch auf jedem Behälter mit Zündern anzubringen ist;
+- 5. bei Primern, die nicht unter die Ausnahmebestimmung des § 2 Abs. 7 SprG fallen sowie Boostern mit einem Klebeetikett anzubringen oder direkt auf die Primer und Booster aufzudrucken, wobei ein entsprechendes Etikett auch auf jedem Behälter mit Primern oder Boostern anzubringen ist;
+- 6. bei Sprengschnüren mit einem Klebeetikett auf die Rolle anzubringen oder direkt auf die Rolle aufzudrucken, wobei die eindeutige Kennzeichnung entweder alle fünf Meter auf der äußeren Umhüllung oder auf der gepressten inneren Plastikschicht unmittelbar unter der Außenfaser der Sprengschnüre und ein entsprechendes Etikett auch auf jedem Behälter mit Sprengschnüren anzubringen ist; jede Sprengschnur, die unter die Ausnahmeregelung des § 1 Abs. 4 fällt, ist auf der Rolle oder Spule und gegebenenfalls auch zusätzlich auf der kleinsten Verpackungseinheit mit einer eindeutigen Kennzeichnung zu markieren;
+- 7. bei Dosen und Fässern mit Schieß- und Sprengmitteln mit einem Klebeetikett anzubringen oder ist direkt auf die Dose oder das Fass aufzudrucken.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40148861","since":"2013-04-05"} -->
+
+**Kopien des Originaletiketts**
+§ 3. Personen, welche die Kennzeichnungspflicht gemäß § 11 Abs. 1 und 2 SprG trifft, können aufklebbare, ablösbare Kopien des Originaletiketts zur eindeutigen Kennzeichnung durch ihre Kunden an den Schieß- und Sprengmitteln übergeben. Solchermaßen beigegebene Kopien sind deutlich als Kopien des Originaletiketts zu kennzeichnen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40148862","since":"2013-04-05"} -->
+
+**Inkrafttreten**
+§ 4. Diese Verordnung tritt mit 5. April 2013 in Kraft.
