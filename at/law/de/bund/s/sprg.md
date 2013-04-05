@@ -25,7 +25,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Herstellung, die Verarbeitung, den Handel, den Erwerb, den Besitz, die Verbringung, die Ein- und Durchfuhr, das Lagern, das Überlassen, das Entsorgen und das Vernichten von Schieß- und Sprengmitteln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40112186","since":"2010-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40146918","since":"2013-04-05","amended_by":"BGBl. I Nr. 17/2013"} -->
 
 **Ausnahmen vom Geltungsbereich**
 § 2. (1) Dieses Bundesgesetz gilt nicht für Gegenstände, auf die das Pyrotechnikgesetz 1974, BGBl. Nr. 282, das Kriegsmaterialgesetz – KMG, BGBl. Nr. 540/1977, das Waffengesetz 1996 – WaffG, BGBl. I Nr. 12/1997 oder das Munitionslagergesetz 2003, BGBl. I Nr. 9 anzuwenden sind.
@@ -33,13 +33,16 @@ language_status: "official"
 - 1. die Gebietskörperschaften,
 - 2. Personen, die auf Grund ihrer öffentlichen Amtstätigkeit oder öffentlichen Dienstverrichtung mit Schieß- und Sprengmitteln umgehen, und
 - 3. Personen, die auf Grund völkerrechtlicher Vereinbarungen oder anderer gesetzlicher Bestimmungen Schieß- und Sprengmittel besitzen dürfen.
-(3) Dieses Bundesgesetz gilt nicht für die Lagerung von Schieß- und Sprengmitteln, soweit das Lager unter das Mineralrohstoffgesetz - MinroG, BGBl. I Nr. 38/1999 oder das Munitionslagergesetz 2003, BGBl. I Nr. 9 fällt. Dieses Bundesgesetz gilt weiters nicht für Lager oder Anlagen zur Erzeugung oder Verarbeitung von Schieß- und Sprengmitteln, die in den Anwendungsbereich des § 2 Abs. 16 der Gewerbeordnung 1994 - GewO 1994, BGBl. Nr. 194, fallen.
+(3) Dieses Bundesgesetz gilt nicht für die Lagerung von Schieß- und Sprengmitteln, soweit das Lager unter das Mineralrohstoffgesetz – MinroG, BGBl. I Nr. 38/1999 oder das Munitionslagergesetz 2003, BGBl. I Nr. 9 fällt. Dieses Bundesgesetz gilt weiters nicht für Lager oder Anlagen zur Erzeugung oder Verarbeitung von Schieß- und Sprengmitteln, die in den Anwendungsbereich des § 2 Abs. 16 der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194, fallen.
 (4) Diesem Bundesgesetz unterliegen nicht Beschäftigte von Unternehmen hinsichtlich des Besitzes im Rahmen der Geschäftstätigkeit, soweit dieser Unternehmer die Schieß- und Sprengmittel besitzen darf.
 (5) Dieses Bundesgesetz gilt nicht für den Besitz im Rahmen eines Transportes von Schieß- und Sprengmitteln durch
 - 1. öffentliche Einrichtungen, denen die Beförderung oder Aufbewahrung von Gütern obliegt, und
 - 2. Personen, die nach den gewerberechtlichen Vorschriften zur Beförderung von Gütern befugt sind.
 (6) Für Personen und öffentliche Einrichtungen gemäß Abs. 5 aus einem anderen EU-Mitgliedstaat oder Drittstaat gilt die Ausnahmebestimmung gemäß Abs. 5, wenn sie auf Grund gemeinschaftsrechtlicher oder völkerrechtlicher Bestimmungen diese Tätigkeiten in Österreich durchführen dürfen.
-(7) Auf Mischladegeräte (§ 3 Abs. 1 Z 5) sind die Bestimmungen über die Kennzeichnung (§§ 11 und 12) nicht anzuwenden.
+(7) Die Bestimmungen über die Kennzeichnung (§§ 11 und 12) sind nicht anzuwenden auf
+- 1. Pulverzündschnüre (Sicherheitsanzündschnüre) und sonstige Anzündschnüre, die Zündmittel nach diesem Bundesgesetz sind,
+- 2. Sprengmittel, die unverpackt oder in Mischladegeräten transportiert, geliefert und direkt ins Bohrloch geladen werden, und
+- 3. Sprengmittel, die am Ort der beabsichtigten Verwendung hergestellt und unverzüglich nach Herstellung geladen werden (In-situ-Produktion).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40112187","since":"2010-01-01"} -->
@@ -147,11 +150,13 @@ language_status: "official"
 (4) Von den Maßnahmen gemäß Abs. 2 Z 1 und 3 können auch Produkte erfasst werden, deren Überlassung von den Zollbehörden gemäß Art. 27 Abs. 3 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EGW) Nr. 339/93 des Rates ABl. Nr. L 218 vom 13.08.2008 S. 30, ausgesetzt worden ist. Die betreffenden Produkte sind diesfalls in vorübergehender Verwahrung gemäß Art. 50 der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften, ABl. Nr. L 302 vom 19.10.1992 S. 23 (Zollkodex), zu belassen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40112195","since":"2012-04-05"} -->
+<!-- {"label":"§ 11","id":"NOR40146919","since":"2013-04-05","amended_by":"BGBl. I Nr. 17/2013"} -->
 
 **Kennzeichnungspflicht**
-§ 11. (1) Personen, die gemäß den Bestimmungen dieses Bundesgesetzes Schieß- und Sprengmittel herstellen, verarbeiten, nach Österreich verbringen, einführen oder damit handeln, sind verpflichtet, auf dem Schieß- und Sprengmittel eine eindeutige Kennzeichnung anzubringen. Der Bundesminister für Inneres hat durch Verordnung die genaue Art und Weise der eindeutigen Kennzeichnung entsprechend der Richtlinie 2008/43/EG zur Einführung eines Systems zur Identifizierung und Rückverfolgbarkeit von Explosivstoffen für zivile Zwecke, ABl. Nr. L 94 vom 05.04.2008 S. 8, festzulegen.
-(2) Die Ziffern zur Bezeichnung der Produktionsstätte gemäß Art. 3 Abs. 4 und 5 der Richtlinie 2008/43/EG werden vom Bundesminister für Inneres vergeben.
+§ 11. (1) Personen, die gemäß den Bestimmungen dieses Bundesgesetzes Schieß- und Sprengmittel herstellen, verarbeiten, nach Österreich verbringen oder einführen, sind verpflichtet, auf Schieß- und Sprengmitteln und auf jeder kleinsten Verpackungseinheit eine eindeutige Kennzeichnung anzubringen.
+(2) (Anm.: Tritt mit 5.4.2015 in Kraft.)
+(3) Der Bundesminister für Inneres hat durch Verordnung die genaue Art und Weise der eindeutigen Kennzeichnung und deren Anbringung entsprechend der Richtlinie 2008/43/EG zur Einführung eines Verfahrens zur Kennzeichnung und Rückverfolgung von Explosivstoffen für zivile Zwecke gemäß der Richtlinie 93/15/EWG des Rates, ABl. Nr. L 94 vom 04.04.2008 S. 8, in der Fassung der Richtlinie 2012/4/EU, ABl. Nr. L 50 vom 23.02.2012 S. 18, festzulegen.
+(4) Die Ziffern zur Bezeichnung der Produktionsstätte gemäß Art. 3 Abs. 4 und 5 der Richtlinie 2008/43/EG werden vom Bundesminister für Inneres vergeben.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40112197","since":"2010-01-01"} -->
