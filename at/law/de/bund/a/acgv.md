@@ -62,7 +62,7 @@ language_status: "official"
 § 7. Sie ist auf zum Zeitpunkt ihres Inkrafttretens anhängige Verwaltungsverfahren nicht anzuwenden. In diesen Fällen gelten die §§ 77 und 78 AVG 1991, BGBl. Nr. 51, in der Fassung BGBl. Nr. 866/1992.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40147205","since":"2013-01-18","amended_by":"BGBl. II Nr. 30/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40147204","since":"2013-04-08","amended_by":"BGBl. II Nr. 30/2013"} -->
 
 **II. Abschnitt**
 | Gebühr |
@@ -87,9 +87,9 @@ language_status: "official"
 | iii) TRI | € | 385 |
 | iv) MCCI | € | 193 |
 | v) Hubschrauber (nicht gemäß JAR FCL) | € | 289 |
-| vi) (Anm.: Tritt mit 8.4.2013 in Kraft.) |
-| vii) (Anm.: Tritt mit 8.4.2013 in Kraft.) |
-| viii) (Anm.: Tritt mit 8.4.2013 in Kraft.) |
+| vi) MI | € | 97 |
+| vii) FTI | € | 385 |
+| viii) Ausbildungen außerhalb des Hoheitsgebietes zuzüglich des Aufwandes gemäß TP 92 | € | 240 |
 | ix) Sonstige | € | 240 |
 | m) Prüfer |
 | i) TRE | € | 289 |
@@ -98,13 +98,13 @@ language_status: "official"
 | n) Sprechfunk | € | 144 |
 | o) Freigabeberechtigtes Personal gemäß Teil-66 der Verordnung (EG) Nr. 2042/2003 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen, ABl. Nr. L 315 vom 28.11.2003 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 593/2012, ABl. Nr. L 176 vom 06.07.2012 S. 38 | € | 578 |
 | p) Luftfahrzeugwarte, Luftfahrzeugwarte 1. Klasse | € | 433 |
-| q) (Anm.: Tritt mit 8.4.2013 in Kraft.) |
-| r) (Anm.: Tritt mit 8.4.2013 in Kraft.) | 5 |
+| q) Bergflugberechtigung | € | 97 |
+| r) Testflugberechtigung | € | 385 |
 | s) Kunstflugberechtigung | € | 97 |
 | t) Schleppflugberechtigung | € | 97 |
 | u) Nachtflugberechtigung | € | 97 |
 | 2. Erteilung einer Erweiterung in Bezug auf |
-| a) (Anm.: Tritt mit 8.4.2013 in Kraft.) |
+| a) Berechtigungen gemäß TP 1 lit. r-t (Test-, Kunst- und Schleppflug) | € | 97 |
 | b) Lizenzen und Berechtigungen gemäß TP 1 lit. e | € | 80 |
 | c) Lizenzen und Berechtigungen gemäß TP 1 lit. f | € | 144 |
 | d) Lizenzen und Berechtigungen gemäß TP 1 lit. g | € | 112 |
@@ -155,17 +155,19 @@ language_status: "official"
 | d) Streichung einer Beschränkung einer Lehrberechtigung | € | 97 |
 | e) Änderung der Lizenz aufgrund der Änderung des Namens | € | 65 |
 | 11. Erstmalige Autorisierung eines flugmedizinischen Sachverständigen (AME) | € | 1.606 |
-| 11a. (Anm.: Tritt mit 8.4.2013 in Kraft.) |
-| 11b. (Anm.: Tritt mit 8.4.2013 in Kraft.) |
+| 11a. Erstmalige Autorisierung eines flugmedizinischen Sachverständigen in einem Drittstaat zuzüglich des Aufwandes gemäß TP 92 | € | 3.106 |
+| 11b. Anerkennung der Autorisierung eines flugmedizinischen Sachverständigen eines anderen Mitgliedstaates | € | 500 |
 | 12. Neuerliche Autorisierung eines flugmedizinischen Sachverständigen | € | 643 |
-| 12a. (Anm.: Tritt mit 8.4.2013 in Kraft.) |
-| 12b. (Anm.: Tritt mit 8.4.2013 in Kraft.) |
-| 12c. (Anm.: Tritt mit 8.4.2013 in Kraft.) |
+| 12a. Neuerliche Autorisierung eines flugmedizinischen Sachverständigen in einem Drittstaat zuzüglich des Aufwandes gemäß TP 92 | € | 1.643 |
+| 12b. Änderung des AME-Zeugnisses aufgrund MED.D.025 a) 4) der Verordnung (EU) Nr. 1178/2011 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf das fliegende Personal in der Zivilluftfahrt gemäß der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates, ABl. Nr. L 311 vom 25.11.2011 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 290/2012, ABl. Nr. L 100 vom 05.04.2012 S. 1 zuzüglich des Aufwandes gemäß TP 92 | € | 65 |
+| 12c. Ausstellung eines Duplikates eines AME-Zeugnisses | € | 65 |
 | 13. Überprüfung der flugmedizinischen Tauglichkeit in den der Behörde vorbehaltenen Fällen zuzüglich des Aufwandes gemäß TP 92 | € | 161 |
 | 14. Flugmedizinische Tauglichkeitszeugnisse |
 | a) Ausstellung eines Tauglichkeitszeugnisses | € | 112 |
 | b) Ausstellung eines Duplikates eines Tauglichkeitszeugnisses | € | 65 |
-| 15. (Anm.: Tritt mit 8.4.2013 in Kraft.) |
+| 15. Flugmedizinische Lehrgänge |
+| a) Genehmigung eines flugmedizinischen Lehrganges zuzüglich des Aufwandes gemäß TP 92 (je Grund- Aufbau- und Auffrischungslehrgang) | € | 320 |
+| b) Änderung einer Genehmigung eines flugmedizinischen Lehrganges zuzüglich des Aufwandes gemäß TP 92 | € | 161 |
 | 16. Eintragung von Fachärzten und Flugpsychologen (§ 7 Abs. 7 ZLPV 2006) | € | 320 |
 | 16a. Bescheinigung der Sprachkompetenz |
 | a) Level 4 | € | 128 |
@@ -177,8 +179,8 @@ language_status: "official"
 | b) TRTO gemäß JAR-FCL 1.055/2.055 | € | 2.569 |
 | c) FTO gemäß JAR-FCL 1.055/2.055 | € | 4.282 |
 | d) Flugschulen, die nicht gemäß JAR-FCL zu genehmigen sind | € | 2.141 |
-| e) (Anm.: Tritt mit 8.4.2013 in Kraft.) |
-| f) (Anm.: Tritt mit 8.4.2013 in Kraft.) |
+| e) ATO gemäß Anhang VII, Teilabschnitt ATO, Abschnitt I der Verordnung (EU) Nr. 1178/2011 | € | 2.569 |
+| f) ATO gemäß Anhang VII, Teilabschnitt ATO, Abschnitt II der Verordnung (EU) Nr. 1178/2011 | € | 4.282 |
 | 18. Genehmigung von zusätzlichen Luftfahrzeugen zur Verwendung im Rahmen einer FTO oder TRTO zuzüglich des Aufwandes gemäß TP 92 für |
 | a) Luftfahrzeuge bis 1.200 kg | € | 320 |
 | b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 536 |
@@ -197,12 +199,16 @@ language_status: "official"
 | b) TRTO gemäß JAR-FCL 1.055/2.055 | € | 1.284 |
 | c) FTO gemäß JAR-FCL 1.055/2.055 | € | 2.141 |
 | d) Flugschulen, die nicht gemäß JAR-FCL zu genehmigen sind | € | 1.070 |
-| e) (Anm.: Tritt mit 8.4.2013 in Kraft.) |
-| f) (Anm.: Tritt mit 8.4.2013 in Kraft.) |
+| e) ATO gemäß Anhang VII, Teilabschnitt ATO, Abschnitt I der Verordnung (EU) Nr. 1178/2011 | € | 1.284 |
+| f) ATO gemäß Anhang VII, Teilabschnitt ATO, Abschnitt II der Verordnung (EU) Nr. 1178/2011 | € | 2.141 |
 | 20. Verlängerung von Genehmigungen gemäß TP 17 zuzüglich des Aufwandes gemäß TP 92 | € | 1.284 |
 | 20a. Erteilung einer Anwendungsgenehmigung für synthetisches Übungsgerät (user approval) zuzüglich des Aufwandes gemäß TP 92 | € | 857 |
-| 20b. (Anm.: Tritt mit 8.4.2013 in Kraft.) |
-| 20c. (Anm.: Tritt mit 8.4.2013 in Kraft.) |
+| 20b. Organisation, die für die zuständige Behörde eine Beurteilung von Sprachkenntnissen durchführt (Language Assessment Body – LAB) |
+| a) für die Genehmigung bzw. Verlängerung der Genehmigung einer LAB zuzüglich des Aufwandes gemäß TP 92 | € | 320 |
+| b) für die Änderung der Genehmigung einer LAB zuzüglich des Aufwandes gemäß TP 92 | € | 161 |
+| 20c. Ausbildungsorganisation für Flugbegleiter gemäß Teil-CC der Verordnung (EU) Nr. 290/2012 zur Änderung der Verordnung (EU) Nr. 1178/2011 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf das fliegende Personal in der Zivilluftfahrt gemäß der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates, ABl. Nr. L 100 vom 05.04.2012 S. 1 |
+| a) für die Genehmigung zuzüglich des Aufwandes gemäß TP 92 | € | 4.282 |
+| b) für die Änderung der Genehmigung gemäß lit. a) zuzüglich des Aufwandes gemäß TP 92 | € | 2.141 |
 | III. Luftfahrtunternehmen |
 | 21. Erstmalige Ausstellung bzw. Neuausstellung nach Betriebseinstellung eines Air Operator's Certificate (AOC) zuzüglich des Aufwandes gemäß TP 92 |
 | a) für den Betrieb ausschließlich nach Sichtflugregeln 1. von Flugzeugen der Performance Class B |
