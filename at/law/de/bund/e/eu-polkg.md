@@ -325,12 +325,12 @@ zu verwenden.
 (2) Liegen Anhaltspunkte vor, wonach im VIS verarbeitete Daten unrichtig oder unrechtmäßig gespeichert sein könnten, so ist jene Stelle davon in Kenntnis zu setzen, die die Daten in das VIS eingegeben hat.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40113884","since":"2010-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40148916","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
 
 **5. Teil**
 **Schengener Informationssystem**
 **Schengener Informationssystem**
-§ 33. (1) Die Sicherheitsbehörden führen zum Zwecke der Ausschreibung von Personen und Sachen gemeinsam eine zentrale Datenanwendung, das nationale Schengener Informationssystem (N.SIS II).Sie haben diese Daten anderen Mitgliedstaaten im Wege des zentralen Schengener Informationssystems (CS.SIS) zur Verfügung zu stellen. Sie sind ermächtigt, Ausschreibungen der zuständigen Stellen anderer Mitgliedstaaten im Wege des zentralen Schengener Informationssystems zu ermitteln und mit den anderen Daten im N.SIS II weiter zu verarbeiten und zu benützen. Dem Bundesminister für Inneres kommt bei der Führung des nationalen Schengener Informationssystems die Aufgabe des Betreibers gemäß § 50 DSG 2000 zu.
+§ 33. (1) Der Bundesminister für Inneres führt als Auftraggeber im Sinne des § 4 DSG 2000 zum Zweck der Ausschreibung von Personen und Sachen eine zentrale Datenanwendung, das nationale Schengener Informationssystem (N.SIS II). Er hat diese Daten anderen Mitgliedstaaten im Wege des zentralen Schengener Informationssystems (zentrales SIS II) zur Verfügung zu stellen. Er ist ermächtigt, Ausschreibungen der zuständigen Stellen anderer Mitgliedstaaten im Wege des zentralen Schengener Informationssystems zu ermitteln und mit den anderen Daten im N.SIS II weiter zu verarbeiten und zu verwenden.
 (2) Im Schengener Informationssystem dürfen nur folgende Daten zu Personen verarbeitet werden:
 - 1. Nachname(n) und Vorname(n), Geburtsname(n) und frühere(r) Name(n) sowie Aliasnamen;
 - 2. besondere unveränderliche körperliche Merkmale;
@@ -350,26 +350,26 @@ zu verwenden.
 (4) Ausschreibungen müssen jedenfalls die Angaben zu Abs. 2 Z 1, 4 und 12 und zutreffendenfalls Z 11 enthalten. Darüber hinaus sind alle in Abs. 2 genannten Datenarten anzuführen, soweit sie vorhanden sind.
 (5) Ausschreibungen im Schengener Informationssystem dürfen nur vorgenommen werden, wenn dies im Hinblick auf die Maßnahme unbedingt geboten erscheint (§ 29 SPG).
 (6) Von den Sicherheitsbehörden abgesehen und unbeschadet der für die Abgabenbehörden im Bereich des Bundesministeriums für Finanzen nach sonstigen Rechtsvorschriften eingeräumten Abfrageberechtigungen darf eine Abfrageberechtigung im Wege des Datenfernverkehrs nur dem Bundesminister für Justiz sowie den Gerichten und Staatsanwaltschaften für Zwecke eines Strafverfahrens eingeräumt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
-(7) Daten, die gemäß Abs. 1 von den Sicherheitsbehörden verarbeitet werden, dürfen von diesen nicht an Behörden von Drittstaaten oder internationalen Organisationen weitergegeben werden.
+(7) Daten, die gemäß Abs. 1 verarbeitet werden, dürfen von Sicherheitsbehörden nicht an Behörden von Drittstaaten oder internationalen Organisationen weitergegeben werden.
 (8) Über die in Abs. 2 genannten Datenarten hinaus dürfen keine personenbezogenen Daten verarbeitet werden, welche die rassische Herkunft, politische Anschauungen oder religiöse oder andere Überzeugungen erkennen lassen oder die Gesundheit oder das Sexualleben betreffen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40113885","since":"2010-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40148917","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
 
 **Zusatzinformationen**
-§ 34. (1) Die Sicherheitsbehörden stellen dem Sirene-Büro alle Unterlagen zur Verfügung, die den Ausschreibungen im Schengener Informationssystem zu Grunde liegen.
+§ 34. (1) Die Sicherheitsbehörden stellen dem Bundesminister für Inneres im Wege des Sirene-Büros alle Unterlagen zur Verfügung, die den Ausschreibungen im Schengener Informationssystem zu Grunde liegen.
 (2) Soweit Sicherheitsbehörden anderer Mitgliedstaaten Zusatzinformationen zu Ausschreibungen der Sicherheitsbehörden benötigen, werden diese vom Sirene-Büro auf Grund der Unterlagen gemäß Abs. 1 erteilt.
 (3) Erfolgt der Austausch von Zusatzinformationen automationsunterstützt, sind personenbezogene Daten zu löschen, wenn sie für den verfolgten Zweck nicht mehr benötigt werden. Sie sind jedenfalls spätestens ein Jahr nach der Löschung der entsprechenden Ausschreibung zu löschen.
 (4) § 33 Abs. 8 gilt auch für Zusatzinformationen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40113886","since":"2010-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40148918","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
 
 **Ausschreibung von Personen zum Zwecke der Übergabe oder Auslieferung**
-§ 35. (1) Die Sicherheitsbehörden sind ermächtigt, auf Ersuchen der Gerichte oder Staatsanwaltschaften Daten zu Personen in das Schengener Informationssystem einzugeben, nach denen mit Europäischem Haftbefehl zum Zwecke der Übergabe oder nach denen für Zwecke der Auslieferung gesucht wird.
+§ 35. (1) Der Bundesminister für Inneres ist ermächtigt, auf Ersuchen der Gerichte oder Staatsanwaltschaften Daten zu Personen im Schengener Informationssystem zu verarbeiten, nach denen mit Europäischem Haftbefehl zum Zwecke der Übergabe oder nach denen für Zwecke der Auslieferung gesucht wird.
 (2) Abs. 1 gilt auch für Personen, nach denen zum Zwecke der Übergabehaft mit Haftbefehl gefahndet wird, der auf Grund eines Übereinkommens zwischen der EU und einem Drittstaat, in dem eine Ausschreibung solcher Haftbefehle im Schengener Informationssystem vorgesehen ist, ausgestellt wurde.
 (3) Im Falle einer Ausschreibung auf Grund eines Europäischen Haftbefehls ist dieser in einer Kopie des Originals im Schengener Informationssystem zu verarbeiten.
-(4) Im Falle einer Ausschreibung zum Zwecke der Übergabe- oder Auslieferungshaft, hat die ausschreibende Sicherheitsbehörde jedenfalls als Zusatzinformationen (§ 34) den Behörden der anderen Mitgliedstaaten zur Verfügung zu stellen:
+(4) Im Falle einer Ausschreibung zum Zweck der Übergabe- oder Auslieferungshaft sind den Behörden der anderen Mitgliedstaaten als Zusatzinformationen (§ 34) jedenfalls zu Verfügung zu stellen:
 - 1. die Identität und die Staatsangehörigkeit der gesuchten Person;
 - 2. Name, Adresse, Telefon- und Telefaxnummer sowie E-Mail-Adresse der ausstellenden Gerichte oder Staatsanwaltschaften;
 - 3. die Angabe, ob ein vollstreckbares Urteil, ein Haftbefehl oder eine andere vollstreckbare justizielle Entscheidung mit gleicher Rechtswirkung vorliegt;
@@ -377,7 +377,7 @@ zu verwenden.
 - 5. die Beschreibung der Umstände, unter denen die Straftat begangen wurde, einschließlich der Tatzeit, des Tatortes und der Art der Tatbeteiligung der gesuchten Person;
 - 6. im Fall eines rechtskräftigen Urteils die verhängte Strafe oder der für die betreffende Straftat im Ausstellungsmitgliedstaat gesetzlich vorgeschriebene Strafrahmen;
 - 7. soweit möglich, die anderen Folgen der Straftat.
-(5) Ist die Durchführung der Übergabe- oder Auslieferungshaft auf Grund anderer gesetzlicher Bestimmungen oder internationaler Verpflichtungen nicht möglich, so hat die ausschreibende Sicherheitsbehörde das Sirene-Büro jenes Mitgliedstaates, der die Ausschreibung veranlasst hat, zu ersuchen, die Ausschreibung entsprechend zu kennzeichnen. Solcher Art gekennzeichnete Ausschreibungen gelten als Ausschreibungen zur Aufenthaltsermittlung.
+(5) Ist die Durchführung der Übergabe- oder Auslieferungshaft auf Grund anderer gesetzlicher Bestimmungen oder internationaler Verpflichtungen nicht möglich, so ist das Sirene-Büro jenes Mitgliedstaates, der die Ausschreibung veranlasst hat, zu ersuchen, die Ausschreibung entsprechend zu kennzeichnen. Solcher Art gekennzeichnete Ausschreibungen gelten als Ausschreibungen zur Aufenthaltsermittlung.
 (6) Einer Ausschreibung nach Abs. 1 und 2 kommen die Wirkungen einer Anordnung der Festnahme und ihrer Ausschreibung nach den Bestimmungen der Strafprozessordnung 1975 zu. Wird daher eine Person auf Grund einer Ausschreibung gemäß Abs. 1 oder 2 im Inland betreten, so ist sie unter unverzüglicher Verständigung der Staatsanwaltschaft festzunehmen, und in die Justizanstalt des zuständigen Gerichtes einzuliefern (§ 172 StPO).
 
 ## § 36
@@ -387,17 +387,17 @@ zu verwenden.
 § 36. Ist eine Festnahme wegen einer die Festnahme ablehnenden gerichtlichen Entscheidung oder im Falle einer Ausschreibung zum Zwecke der Auslieferungshaft wegen einer noch nicht abgeschlossenen Prüfung nicht möglich, so ist die Ausschreibung als Ausschreibung zur Aufenthaltsermittlung zu behandeln.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40113888","since":"2010-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40148919","since":"2013-04-09"} -->
 
 **Ausschreibung von Abgängigen**
-§ 37. (1) Die Sicherheitsbehörden sind ermächtigt, in den in § 57 Abs. 1 Z 7 bis 9 SPG genannten Fällen Ausschreibungen auch im Schengener Informationssystem vorzunehmen.
+§ 37. (1) Der Bundesminister für Inneres ist ermächtigt, in den in § 57 Abs. 1 Z 7 bis 9 SPG genannten Fällen Ausschreibungen auch im Schengener Informationssystem vorzunehmen.
 (2) Wird eine im Schengener Informationssystem von Sicherheitsbehörden eines anderen Staates als abgängig ausgeschriebene Person angetroffen, ist dem ausschreibenden Sirene-Büro der Aufenthalt des Abgängigen mitzuteilen. Ist die abgängige Person volljährig, bedarf die Mitteilung der Einwilligung des Aufgefundenen. Jedenfalls zulässig ist, das ausschreibende Sirene-Büro sowie die Person, die den Betroffenen als abgängig gemeldet hat, darüber zu informieren, dass die Person aufgefunden wurde, ohne dass dabei Angaben zum Aufenthaltsort mitgeteilt werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40113889","since":"2010-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40148920","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
 
 **Ausschreibung von Personen, die im Hinblick auf ihre Teilnahme an einem Gerichtsverfahren gesucht werden**
-§ 38. (1) Die Sicherheitsbehörden sind ermächtigt, auf Ersuchen der Gerichte oder Staatsanwaltschaften für Zwecke der Feststellung des Wohnsitzes oder des Aufenthalts Daten zu folgenden Personen in das Schengener Informationssystem einzugeben:
+§ 38. (1) Der Bundesminister für Inneres ist ermächtigt, auf Ersuchen der Gerichte oder Staatsanwaltschaften für Zwecke der Feststellung des Wohnsitzes oder des Aufenthalts Daten zu folgenden Personen im Schengener Informationssystem zu verarbeiten:
 - 1. die als Zeugen in einem gerichtlichen Strafverfahren gesucht werden;
 - 2. die als Beschuldigte, die im Rahmen eines Strafverfahrens wegen Taten, deretwegen sie verfolgt werden, vor Gericht geladen sind oder die zum Zwecke der Ladung gesucht werden;
 - 3. denen ein Strafurteil oder andere Schriftstücke im Rahmen eines Strafverfahrens wegen Taten, deretwegen sie verfolgt werden, zuzustellen ist;
@@ -405,10 +405,10 @@ zu verwenden.
 (2) Wird der Wohnsitz oder der Aufenthalt einer nach Abs. 1 ausgeschriebenen Person festgestellt, ist der ausschreibende Mitgliedstaat zu informieren und ihm der Wohnsitz oder der Aufenthalt bekanntzugeben.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40113890","since":"2010-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40148921","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
 
 **Ausschreibung von Personen und Sachen zum Zwecke der verdeckten Kontrolle**
-§ 39. (1) Die Sicherheitsbehörden sind ermächtigt, zur Aufklärung und Verfolgung gerichtlich strafbarer Handlungen sowie zur Abwehr gefährlicher Angriffe Personen für Zwecke einer verdeckten Kontrolle im Schengener Informationssystem auszuschreiben, wenn
+§ 39. (1) Der Bundesminister für Inneres ist ermächtigt, zur Aufklärung und Verfolgung gerichtlich strafbarer Handlungen sowie zur Abwehr gefährlicher Angriffe Personen für Zwecke einer verdeckten Kontrolle im Schengener Informationssystem auszuschreiben, wenn
 - 1. auf Grund bestimmter Tatsachen anzunehmen ist, dass eine Person eine im Anhang 1 zum EU-JZG genannte Straftat plant oder begeht, oder
 - 2. die Gesamtbeurteilung einer Person, insbesondere aufgrund der bisher von ihr begangenen Straftaten, erwarten lässt, dass sie künftig eine im Anhang 1 Teil A zum EU-JZG angeführte Straftat begehen wird.
 (2) Ausschreibungen von Land-, Wasser- und Luftfahrzeugen und Containern für verdeckte Kontrollen im Schengener Informationssystem sind zulässig, wenn Anhaltspunkte dafür vorliegen, dass eine Verbindung zu den in Abs. 1 Z 1 und 2 angeführten Fällen besteht.
@@ -423,10 +423,10 @@ zu verwenden.
 (4) Soweit im Schengener Informationssystem Ausschreibungen für gezielte Kontrollen aufscheinen, sind diese als Ausschreibungen zu verdeckten Kontrollen zu behandeln.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40113891","since":"2010-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40148922","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
 
 **Ausschreibung von Sachen zur Sicherstellung oder Beweissicherung**
-§ 40. (1) Die Sicherheitsbehörden sind ermächtigt, Sachen im Schengener Informationssystem zur Fahndung auszuschreiben, wenn sie zur Sicherstellung oder zur Beweissicherung in Strafverfahren gesucht werden.
+§ 40. (1) Der Bundesminister für Inneres ist ermächtigt, Sachen im Schengener Informationssystem zur Fahndung auszuschreiben, wenn sie entweder zur Sicherstellung nach dem Sicherheitspolizeigesetz oder zur Sicherstellung oder Beweissicherung in Strafverfahren gesucht werden.
 (2) Folgende Sachen können gemäß Abs. 1 ausgeschrieben werden:
 - 1. Kraftfahrzeuge mit einem Hubraum von mehr als 50 ccm, Wasserfahrzeuge und Luftfahrzeuge;
 - 2. Anhänger mit einem Leergewicht von mehr als 750 kg, Wohnwagen, industrielle Ausrüstungen, Außenbordmotoren und Container;
@@ -436,22 +436,22 @@ zu verwenden.
 - 6. gestohlene, unterschlagene, sonst abhanden gekommene oder für ungültig erklärte Kfz-Zulassungsbescheinigungen und Kfz-Kennzeichen;
 - 7. Banknoten (Registriergeld);
 - 8. gestohlene, unterschlagene, sonst abhanden gekommene oder für ungültig erklärte Wertpapiere und Zahlungsmittel wie Schecks, Kreditkarten, Obligationen, Aktien und Anteilspapiere.
-(3) Ergibt eine Abfrage, dass eine Sachenfahndungsausschreibung von Sicherheitsbehörden eines anderen Mitgliedstaates vorliegt, so ist der ausschreibende Mitgliedstaat darüber zu informieren und es sind ihm die näheren Umstände bekannt zu geben. Hierfür ist auch die Übermittlung personenbezogener Daten nach § 33 Abs. 2 Z 1 zulässig. Liegt keine Sicherstellungsanordnung vor, so können die Sicherheitsbehörden von sich aus eine Sicherstellung unter den Voraussetzungen des § 110 Abs. 3 StPO durchführen. Die weitere Vorgangsweise richtet sich nach den Bestimmungen über die Sicherstellung oder die Beschlagnahme von Sachen im Strafverfahren.
+(3) Ergibt eine Abfrage, dass eine Sachenfahndungsausschreibung von Sicherheitsbehörden eines anderen Mitgliedstaates vorliegt, so ist der ausschreibende Mitgliedstaat darüber zu informieren und es sind ihm die näheren Umstände bekannt zu geben. Hierfür ist auch die Übermittlung personenbezogener Daten nach § 33 Abs. 2 Z 1 zulässig. Liegt keine Sicherstellungsanordnung vor, so können die Sicherheitsbehörden von sich aus eine Sicherstellung für Zwecke des Strafverfahrens unter den Voraussetzungen des § 110 Abs. 3 StPO durchführen. Die weitere Vorgangsweise richtet sich diesfalls nach den Bestimmungen über die Sicherstellung oder die Beschlagnahme von Sachen im Strafverfahren.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40113892","since":"2010-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40148923","since":"2013-04-09"} -->
 
 **Speicherfristen**
-§ 41. Die Sicherheitsbehörden haben die von ihnen in das Schengener Informationssystem eingegebenen Ausschreibungen von Personen längstens alle drei Jahre ab ihrer Eingabe auf die Notwendigkeit der weiteren Speicherung hin zu prüfen. Für Zwecke der verdeckten Kontrolle beträgt diese Frist in Bezug auf Personenausschreibungen ein Jahr und auf Sachenausschreibungen fünf Jahre. Ausschreibungen für Zwecke der Sicherstellung oder zur Beweissicherung in Strafverfahren sind längstens alle zehn Jahre daraufhin zu überprüfen, ob eine über diesen Zeitraum hinausgehende Speicherung erforderlich ist.
+§ 41. Der Bundesminister für Inneres hat die in das Schengener Informationssystem eingegebenen österreichischen Ausschreibungen von Personen längstens alle drei Jahre ab ihrer Eingabe auf die Notwendigkeit der weiteren Speicherung hin zu überprüfen. Für Zwecke der verdeckten Kontrolle beträgt diese Frist in Bezug auf Personenausschreibungen ein Jahr und auf Sachenausschreibungen fünf Jahre. Ausschreibungen für Zwecke der Sicherstellung oder zur Beweissicherung in Strafverfahren sind längstens alle zehn Jahre daraufhin zu überprüfen, ob eine über diesen Zeitraum hinausgehende Speicherung erforderlich ist.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40113893","since":"2010-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40148924","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
 
 **Richtigstellung und Ergänzung von Ausschreibungen**
-§ 42. (1) Änderungen, Ergänzungen, Richtigstellungen und Aktualisierungen von Daten im Schengener Informationssystem dürfen Sicherheitsbehörden nur hinsichtlich der von ihnen selbst vorgenommenen Ausschreibungen durchführen.
-(2) Hat eine Sicherheitsbehörde Anhaltspunkte dafür, dass Daten einer Ausschreibung im Schengener Informationssystem unrichtig oder unrechtmäßig gespeichert wurden, teilt sie dies, soweit es sich um Ausschreibungen anderer Mitgliedstaaten handelt, diesen im Wege des Sirene-Büros unverzüglich, jedoch längstens innerhalb von 10 Tagen, mit.
-(3) Kommen Anhaltspunkte hervor, die Zweifel an der eindeutigen Unterscheidbarkeit ausgeschriebener Personen aufkommen lassen, so hat die Sicherheitsbehörde, soweit es sich nicht um eine von ihr selbst veranlasste Ausschreibung handelt, den Sachverhalt abzuklären und im Wege des Sirene-Büros Zusatzinformationen mit der ausschreibenden Stelle auszutauschen. Die Sicherheitsbehörde hat, soweit dies zur eindeutigen Identifizierung einer von ihr ausgeschriebenen Person erforderlich ist, die Ausschreibung um zusätzliche Informationen zu ergänzen.
-(4) Besteht die Möglichkeit, dass eine von einer Ausschreibung nicht betroffene Person mit einer tatsächlich ausgeschriebenen verwechselt wird, darf die Sicherheitsbehörde mit ausdrücklicher Zustimmung des Betroffenen die Ausschreibung um dessen Namen, besondere unveränderliche körperliche Merkmale, Geburtsdatum und –ort, Geschlecht, Lichtbild, Fingerabdruck, Staatsangehörigkeit und Daten von Ausweisdokumenten ergänzen. Betroffene sind auf diese Möglichkeit hinzuweisen. Ihre Daten dürfen nur zur Feststellung, dass sie von der Ausschreibung nicht betroffen sind, verwendet werden.
+§ 42. (1) Änderungen, Ergänzungen, Richtigstellungen und Aktualisierungen von Daten im Schengener Informationssystem dürfen nur hinsichtlich der österreichischen Ausschreibungen durchgeführt werden.
+(2) Hat eine Sicherheitsbehörde Anhaltspunkte dafür, dass Daten einer Ausschreibung im Schengener Informationssystem unrichtig oder unrechtmäßig gespeichert wurden, teilt sie dies, soweit es sich um Ausschreibungen anderer Mitgliedstaaten handelt, diesen im Wege des Bundesministers für Inneres (Sirene-Büros des Bundeskriminalamtes) unverzüglich, jedoch längstens innerhalb von 10 Tagen, mit.
+(3) Kommen Anhaltspunkte hervor, die Zweifel an der eindeutigen Unterscheidbarkeit ausgeschriebener Personen aufkommen lassen, so sind die betreffenden Ausschreibungen um zusätzliche Informationen zu ergänzen. Zu diesem Zweck sind, soweit es sich nicht um eine vom Bundesminister für Inneres veranlasste Ausschreibung handelt, im Wege des Sirene-Büros Zusatzinformationen mit der ausschreibenden Stelle auszutauschen.
+(4) Besteht die Möglichkeit, dass eine Person die tatsächlich Gegenstand einer Ausschreibung ist, mit einer Person, deren Identität missbraucht wurde, verwechselt wird, kann mit ausdrücklicher Zustimmung der betroffenen Person die Ausschreibung um deren Namen, besondere unveränderliche körperliche Merkmale, Geburtsdatum und –ort, Geschlecht, Lichtbild, Fingerabdruck, Staatsangehörigkeit und Daten von Ausweisdokumenten ergänzt werden. Betroffene sind auf diese Möglichkeit hinzuweisen. Ihre Daten dürfen nur zur Feststellung, dass sie von der Ausschreibung nicht betroffen sind, verwendet werden.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40113894","since":"2010-01-01"} -->
