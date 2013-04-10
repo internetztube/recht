@@ -1091,11 +1091,10 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (7) Wenn aus Gründen der Wirtschaftlichkeit die physische Löschung erkennungsdienstlicher Daten auf ausschließlich automationsunterstützt lesbaren Datenträgern nur zu bestimmten Zeitpunkten vorgenommen werden kann, so sind die Daten bis dahin logisch und sodann physisch zu löschen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40136956","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 74","id":"NOR40149277","since":"2013-04-10","amended_by":"BGBl. I Nr. 55/2013"} -->
 
 **Löschen erkennungsdienstlicher Daten auf Antrag des Betroffenen**
-§ 74. (1) Erkennungsdienstliche Daten, die gemäß § 65 Abs. 1 ermittelt wurden, sind, sofern nicht die Voraussetzungen des § 73 vorliegen, auf Antrag des Betroffenen zu löschen, wenn der Verdacht, der für ihre Verarbeitung maßgeblich ist, schließlich nicht bestätigt werden konnte oder wenn die Tat nicht rechtswidrig war.
-(2) Dem Antrag ist nicht stattzugeben, wenn weiteres Verarbeiten deshalb erforderlich ist, weil auf Grund konkreter Umstände zu befürchten ist, der Betroffene werde gefährliche Angriffe begehen.
+§ 74. (Anm.: Abs. 1 und 2 aufgehoben durch VfGH, BGBl. I Nr. 55/2013)
 (3) Erkennungsdienstliche Daten, die gemäß § 68 Abs. 1, 3 oder 4 ermittelt wurden, sind auf Antrag des Betroffenen zu löschen; Abbildungen können dem Betroffenen ausgefolgt werden.
 
 ## § 75
