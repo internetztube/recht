@@ -2834,7 +2834,7 @@ zu erfolgen hat.
 § 263. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40143022","since":"2012-11-15","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 264","id":"NOR40149314","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2878,6 +2878,8 @@ zu erfolgen hat.
 (25) § 133 Abs. 1, Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2010 treten mit 1. Jänner 2011 in Kraft.
 (26) § 22 Abs. 2 tritt mit 1. Juli 2011 außer Kraft.
 (27) § 99 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 tritt mit 1. Jänner 2013 in Kraft.
+(28) § 114 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 tritt mit 1. Juli 2013 in Kraft.
+(29) §§ 144 Abs. 2a, 146 Abs. 2 und 158 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen
 
