@@ -518,12 +518,13 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40137635","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 41","id":"NOR40149095","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 **Inkrafttreten**
 § 41. (1) Dieses Bundesgesetz tritt mit 30. April 2011 in Kraft. § 36 tritt jedoch mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2011 tritt mit 31. Dezember 2011 in Kraft.
 (3) § 29 Abs. 1 bis 11 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
+(4) § 30 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40135006","since":"2011-12-29"} -->
