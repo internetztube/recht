@@ -432,7 +432,7 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 § 33. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40138003","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 34","id":"NOR40149476","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Vollziehung**
 § 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -449,3 +449,4 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 (7) Die §§ 2 Abs. 1a Z 4, 17 Abs. 3a und 7, 19 Abs. 6, 25 Abs. 3 und 27 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003 treten mit 1. Juli 2003 in Kraft. Gleichzeitig tritt § 23 Abs. 4 außer Kraft.
 (8) Die Überschrift zu § 5a, § 5a Abs. 1 und § 30 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2010 treten mit 1. November 2010 in Kraft.
 (9) § 34 Abs. 1 Z 4 in der Fassung vor dem 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, tritt mit Ablauf des 30. Juni 2012 außer Kraft.
+(10) § 6 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
