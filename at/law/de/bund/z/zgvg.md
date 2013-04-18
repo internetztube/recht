@@ -115,3 +115,9 @@ Bei der Erlassung von Verordnungen gemäß Z 1 und 2 ist in Bezug auf den Subrec
 
 **Verweise**
 § 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40149165","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+
+**Inkrafttreten**
+§ 12. § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
