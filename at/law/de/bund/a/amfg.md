@@ -279,13 +279,13 @@ ausgesprochen werden.
 (4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40104472","since":"2009-03-10","amended_by":"BGBl. I Nr. 12/2009"} -->
+<!-- {"label":"§ 53","id":"NOR40149385","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Inkrafttreten und Vollziehung**
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, hinsichtlich der Abschnitte IV und VIII der Bundesminister für Wirtschaft, Familie und Jugend und hinsichtlich der übrigen Abschnitte der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 (3) Die Vertretung des Bundes als Träger von Privatrechten nach diesem Bundesgesetz obliegt dem jeweils zuständigen Bundesminister.
-(4) Die §§ 27a und 35a in der Fassung des Bundesgesetzes BGBl. Nr. 18/1993 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
+(4) Die §§ 27a und 35a in der Fassung des Bundesgesetzes BGBl. Nr. 18/1993 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *) in Kraft.
 (5) Die §§ 16 und 29 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 und 45a in der Fassung der Bundesgesetze BGBl. Nr. 18/1993 und 502/1993 treten mit 1. August 1993 in Kraft.
 (6) § 51 sowie § 51a und die Anlage zu § 51a in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994 treten mit 1. Jänner 1994 in Kraft.
 (7) Die §§ 11 Abs. 2, 13 Abs. 2, 17, 17a, 17b (Anm.: wurde nicht novelliert), 17c, 17d, 17e, 18, 27, 27a, 29 Abs. 1 und 2, 30, 31, 32, 33, 34, 35, 35a, 39, 45a Abs. 1, 5, 6, 7 und 8, 45b Abs. 1, 46 Abs. 1, 47, 47a und 48 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum Inkrafttreten des § 5 Z 1 lit. a des Bundessozialämtergesetzes (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen den jeweiligen Landesgeschäftsstellen und regionalen Geschäftsstellen des Arbeitsmarktservice.
@@ -302,9 +302,9 @@ ausgesprochen werden.
 (18) § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
 (19) § 27 Abs. 1, § 34 und § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 sowie der Entfall der §§ 29 bis 33 treten mit 1. Februar 2009 in Kraft. Diese Bestimmungen sind jedoch auf vor diesem Zeitpunkt vereinbarte Kurzarbeitsbeihilfen in der davor geltenden Fassung weiterhin anzuwenden.
 (20) § 1 Abs. 1 bis 3, § 4 Abs. 2 bis 5, § 26 Abs. 4, § 27a Abs. 3, § 34 Abs. 1, § 35a Abs. 3, § 39 Abs. 1, § 51a Abs. 3 und § 53 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 treten mit 1. Februar 2009 in Kraft.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
-zu einem späteren Zeitpunkt erfolgen.
+(21) § 45a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
+_______________________
+*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12108799","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
