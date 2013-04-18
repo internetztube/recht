@@ -498,7 +498,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Feststellung von Grund und Höhe der Zuwendungen im Sinne des Abschnitts IVa dieses Bundesgesetzes die in § 52 Abs. 2 angeführten Daten von Beziehern einer Dauerleistung aus der gesetzlichen Unfallversicherung oder aus einer gesetzlichen Unfallversorgung zu ermitteln und zu verarbeiten. Diejenigen Daten, die zur Feststellung von Grund und Höhe einer Zuwendung nicht benötigt werden, sind nach Durchführung des Datenabgleichs zu löschen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40130124","since":"2011-07-30","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 54","id":"NOR40149404","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
@@ -518,6 +518,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (12) § 1, § 13 Abs. 5a, § 41 Abs. 1 und 2, § 55 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2010 treten mit 1. September 2010 in Kraft.
 (13) § 9 Abs. 1, § 10 Abs. 1, § 45 Abs. 4 und § 55 Abs. 6 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. Der Abschnitt V samt Überschriften tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 (14) § 13d in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2011 tritt mit 1. August 2011 in Kraft.
+(15) Die §§ 45 Abs. 3 bis 6, § 46, § 51, § 52 Abs. 2 und § 53 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40124750","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
