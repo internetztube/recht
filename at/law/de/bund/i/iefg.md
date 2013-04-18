@@ -250,3 +250,9 @@ language_status: "official"
 
 **Inkrafttreten der Novelle BGBl. I Nr. 29/2010**
 § 30. § 12 Abs. 5 in der Fassung der Novelle BGBl. I Nr. 29/2010 tritt mit 1. Juni 2010 in Kraft.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40149434","since":"2013-04-18"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 71/2013**
+§ 31. § 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
