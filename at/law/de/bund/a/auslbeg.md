@@ -233,7 +233,7 @@ festlegen. Er hat dabei die allgemeine Lage und Entwicklung des Arbeitsmarktes, 
 § 10. Für die Beschäftigung auf Arbeitsplätzen in einem von Streik oder Aussperrung betroffenen Betrieb dürfen Beschäftigungsbewilligungen nicht erteilt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40127896","since":"2011-07-01","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40149813","since":"2013-04-18","amended_by":"BGBl. I Nr. 72/2013"} -->
 
 **Sicherungsbescheinigung**
 § 11. (1) Beabsichtigt ein Arbeitgeber einen Ausländer zu beschäftigen, der über kein Aufenthaltsrecht gemäß § 4 Abs. 1 Z 1 verfügt, so ist ihm auf Antrag eine Sicherungsbescheinigung auszustellen, wenn alle sonstigen Voraussetzungen für die Erteilung einer Beschäftigungsbewilligung (§ 4) erfüllt sind und, sofern der Ausländer quotenpflichtig (§ 12 NAG) oder im Rahmen eines Kontingents gemäß § 5 zugelassen werden soll, ein Quoten- bzw. Kontingentplatz vorhanden ist. Für die Zulassung von Schlüsselkräften (§§ 12 bis 12c), die über kein Aufenthaltsrecht gemäß § 4 Abs. 1 Z 1 verfügen, gilt das Zulassungsverfahren gemäß § 12d.
@@ -241,7 +241,7 @@ festlegen. Er hat dabei die allgemeine Lage und Entwicklung des Arbeitsmarktes, 
 (3) Die Geltungsdauer der Sicherungsbescheinigung ist mit längstens 26 Wochen zu befristen. Dabei ist auf die voraussichtliche Dauer der Einreise und Aufenthaltsnahme des Ausländers Bedacht zu nehmen. Wurde die Sicherungsbescheinigung für eine kürzere Geltungsdauer ausgestellt, ist eine Verlängerung bis zur Gesamtdauer von 26 Wochen zulässig. In begründeten Fällen ist eine Verlängerung bis zu einer Gesamtdauer von 36 Wochen zulässig.
 (4) Wird dem Antrag nicht oder nicht zur Gänze stattgegeben, ist darüber mit Bescheid abzusprechen.
 (5) Die Sicherungsbescheinigung kann widerrufen werden, wenn sich die Umstände, unter denen sie erteilt wurde, wesentlich geändert haben.
-(6) § 4 Abs. 4 gilt für die Ausstellung von Sicherungsbescheinigungen sinngemäß.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 72/2013)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40127897","since":"2011-07-01","amended_by":"BGBl. I Nr. 25/2011"} -->
@@ -277,7 +277,7 @@ und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüll
 § 12c. Ausländer werden zu einer Beschäftigung als Schlüsselkraft zugelassen, wenn sie über einen Abschluss eines Studiums an einer tertiären Bildungseinrichtung mit dreijähriger Mindestdauer verfügen, für eine dieser Ausbildung entsprechende Beschäftigung ein Bruttojahresgehalt erhalten, das dem Eineinhalbfachen des von der Bundesanstalt „Statistik Österreich“ zuletzt veröffentlichten durchschnittlichen österreichischen Bruttojahresgehalts von Vollzeitbeschäftigten entspricht, und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind.
 
 ## § 12d
-<!-- {"label":"§ 12d","id":"NOR40127915","since":"2011-07-01"} -->
+<!-- {"label":"§ 12d","id":"NOR40149373","since":"2013-04-18"} -->
 
 **Zulassungsverfahren**
 § 12d. (1) Vor der Erteilung eines Aufenthaltsvisums zur Arbeitsuche hat die Landesgeschäftsstelle des Arbeitsmarktservice Wien (Zentrale Ansprechstelle) die gemäß § 24a FPG vorgelegten Dokumente zu prüfen und der Vertretungsbehörde mitzuteilen, ob der Antragsteller die Voraussetzungen des § 12 iVm Anlage A erfüllt. Vor Erteilung einer „Rot-Weiß-Rot – Karte“ (§ 41 Abs. 1 NAG) hat die nach dem Wohnsitz des besonders Hochqualifizierten zuständige regionale Geschäftsstelle der nach dem NAG zuständigen Behörde zu bestätigen, dass der besonders Hochqualifizierte aufgrund des vorzulegenden Arbeitsvertrages eine Beschäftigung aufnimmt, die seiner Qualifikation und den sonstigen für die Erteilung des Aufenthaltsvisums maßgeblichen Kriterien entspricht. Liegen diese Voraussetzungen nicht vor, hat die regionale Geschäftsstelle die Zulassung zu versagen und den diesbezüglichen Bescheid unverzüglich der nach dem NAG zuständigen Behörde zur Zustellung an den Arbeitgeber und den Ausländer zu übermitteln.
@@ -287,6 +287,7 @@ und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüll
 - 3. als Schlüsselkraft gemäß § 12b Z 2 (Studienabsolvent) oder
 - 4. als Schlüsselkraft gemäß § 12c (Anwärter auf eine „Blaue Karte EU“)
 erfüllt sind. Die nach dem NAG zuständige Behörde hat die regionale Geschäftsstelle über die Erteilung einer Rot-Weiß-Rot-Karte oder einer Blauen Karte EU unter Angabe der jeweiligen Geltungsdauer zu verständigen. Bei Nichtvorliegen der Voraussetzungen hat die regionale Geschäftsstelle die Zulassung zu versagen und den diesbezüglichen Bescheid unverzüglich der nach dem NAG zuständigen Behörde zur Zustellung an den Arbeitgeber und den Ausländer zu übermitteln.
+(2a) Anträge gemäß Abs. 2 können auch vom Arbeitgeber für den Ausländer im Inland eingebracht werden.
 (3) Die Zulassung gemäß den §§ 12 bis 12c gilt für die Beschäftigung bei dem im Antrag angegebenen Arbeitgeber im gesamten Bundesgebiet. Die regionale Geschäftsstelle des Arbeitsmarktservice hat unverzüglich nach Beginn der Beschäftigung die Anmeldung zur Sozialversicherung zu überprüfen. Entspricht diese nicht den für die Zulassung maßgeblichen Voraussetzungen, ist die nach dem NAG zuständige Behörde zu verständigen (§ 28 Abs. 6 NAG). Bei einem Arbeitgeberwechsel vor Erteilung einer „Rot-Weiß-Rot – Karte plus“ (§ 41a NAG) sind die Abs. 1 und 2 sinngemäß anzuwenden.
 (4) Über die Berufung gegen Bescheide der regionalen Geschäftsstelle des Arbeitsmarktservice entscheidet die Landesgeschäftsstelle des Arbeitsmarktservice nach Anhörung des Landesdirektoriums. Eine weitere Berufung ist nicht zulässig.
 (5) Vor Erteilung einer „Rot-Weiß-Rot – Karte plus“ (§ 41a NAG) hat die regionale Geschäftsstelle des Arbeitsmarktservice der nach dem NAG zuständigen Behörde gegebenenfalls zu bestätigen, dass
@@ -539,10 +540,10 @@ Die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung
 (6) Ein Unternehmen, welches die Erbringung einer Leistung an ein anderes Unternehmen ganz oder teilweise weitergibt, hat das beauftragte Unternehmen vor Beginn der Beschäftigung aufzufordern, binnen einer Woche die nach diesem Bundesgesetz erforderlichen Berechtigungen für die beschäftigten Ausländer nachzuweisen. Kommt das beauftragte Unternehmen dieser Aufforderung nicht fristgerecht nach, hat das Auftrag gebende Unternehmen umgehend die Zentrale Koordinationsstelle für die illegale Beschäftigung des Bundesministeriums für Finanzen zu verständigen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40091882","since":"2008-01-01","amended_by":"BGBl. I Nr. 78/2007"} -->
+<!-- {"label":"§ 27","id":"NOR40149356","since":"2013-04-18","amended_by":"BGBl. I Nr. 72/2013"} -->
 
 **Rechtshilfe und Verständigungspflicht**
-§ 27. (1) Alle Behörden und Ämter, die Bauarbeiter-Urlaubs- und Abfertigungskasse, die Träger der Sozialversicherung und der Hauptverband der Sozialversicherungsträger haben im Rahmen ihres Wirkungsbereiches die Abgabenbehörden nach Maßgabe der Bestimmungen des AVOG, die regionalen Geschäftsstellen und die Landesgeschäftsstellen des Arbeitsmarktservice bei der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, gespeicherte Daten über die Versicherungszeiten auf automationsunterstütztem Weg der zentralen Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach diesem Bundesgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden.
+§ 27. (1) Alle Behörden und Ämter, die Bauarbeiter-Urlaubs- und Abfertigungskasse, die Träger der Sozialversicherung und der Hauptverband der Sozialversicherungsträger haben im Rahmen ihres Wirkungsbereiches die Abgabenbehörden nach Maßgabe der Bestimmungen des AVOG, die Geschäftsstellen des Arbeitsmarktservice und das Bundesverwaltungsgericht bei der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, gespeicherte Daten über die Versicherungszeiten auf automationsunterstütztem Weg der zentralen Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach diesem Bundesgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen den Geschäftsstellen des Arbeitsmarktservice und dem Bundesverwaltungsgericht zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden.
 (2) Die Geschäftsstellen des Arbeitsmarktservice und die Abgabenbehörden nach Maßgabe der Bestimmungen des AVOG haben die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gesundheits- und umweltschutzrechtlicher, abgabenrechtlicher oder gewerberechtlicher Vorschriften vorliegt.
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Überwachungsbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (4) Die Geschäftsstellen des Arbeitsmarktservice haben die für die Erfüllung der Aufgaben nach dem NAG und dem FPG zuständigen Behörden über erteilte Beschäftigungsbewilligungen und hinsichtlich der im Rahmen von Kontingenten gemäß § 5 beschäftigten Ausländer zusätzlich über die vom Arbeitgeber gemeldete Beendigung der Beschäftigung (§ 26 Abs. 5) in Kenntnis zu setzen.
@@ -697,7 +698,7 @@ beschäftigt.
 (10) Verordnungen, die vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 25/2011 aufgrund des § 12a Abs. 2 erlassen wurden, gelten als Verordnungen gemäß § 14 Abs. 3 weiter.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40127910","since":"2011-05-01","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"§ 32a","id":"NOR40149365","since":"2013-04-18","amended_by":"BGBl. I Nr. 72/2013"} -->
 
 **Übergangsbestimmungen zur EU-Erweiterung**
 § 32a. (1) Staatsangehörige der Mitgliedstaaten der Europäischen Union, die am 1. Jänner 2007 aufgrund des Vertrages über den Beitritt der Republik Bulgarien und Rumäniens zur Europäischen Union (Beitrittsvertrag von Luxemburg), Amtsblatt der Europäischen Union Nr. L 157 vom 21. Juni 2005, Seite 11, der Europäischen Union beigetreten sind, genießen keine Arbeitnehmerfreizügigkeit im Sinne des § 1 Abs. 2 lit. l, es sei denn, sie sind Angehörige eines gemeinschaftsrechtlich aufenthaltsberechtigten Staatsangehörigen eines anderen EWR-Mitgliedstaates gemäß § 52 Abs. 1 Z 1 bis 3 NAG.
@@ -713,6 +714,8 @@ beschäftigt.
 (8) Die gesetzliche Vermutung und die Verpflichtung zur Einholung eines Feststellungsbescheides gemäß § 2 Abs. 4 gelten nicht für Gesellschafter, die Staatsangehörige der in Abs. 1 genannten Mitgliedstaaten der Europäischen Union sind. Die Firmenbuchgerichte haben jedoch die Eintragung solcher Gesellschafter in das Firmenbuch der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zu melden, sofern sie Grund zur Annahme haben, dass die Gesellschafter Arbeitsleistungen im Sinne des § 2 Abs. 4 für die Gesellschaft erbringen. Die regionale Geschäftsstelle hat die Tätigkeit des Gesellschafters nach ihrem wahren wirtschaftlichen Gehalt zu prüfen. Die Gesellschafter haben an der Ermittlung des Sachverhaltes mitzuwirken. Stellt die regionale Geschäftsstelle fest, dass die Tätigkeit der Bewilligungspflicht nach diesem Bundesgesetz unterliegt, oder wirkt der Gesellschafter trotz schriftlicher Aufforderung nicht binnen angemessener Frist an der Ermittlung des Sachverhaltes mit, hat sie – sofern keine entsprechende Bewilligung vorliegt – die Beschäftigung zu untersagen und die zuständige Abgabenbehörde zu verständigen.
 (9) Arbeitgebern, die EU-Bürger gemäß Abs. 1 als Fach- oder Schlüsselkräfte zu beschäftigen beabsichtigen, ist auf Antrag eine Beschäftigungsbewilligung zu erteilen, wenn die jeweiligen Zulassungskriterien gemäß Abschnitt IIa erfüllt sind. Ehegatten und minderjährige ledige Kinder solcher Schlüsselkräfte haben unbeschränkten Zugang zum Arbeitsmarkt, der von der regionalen Geschäftsstelle des Arbeitsmarktservice zu bestätigen ist.
 (10) Bürgern der Republik Estland, der Republik Lettland, der Republik Litauen, der Republik Polen, der Slowakischen Republik, der Republik Slowenien, der Tschechischen Republik und der Republik Ungarn nach diesem Bundesgesetz erteilte Berechtigungen und Bestätigungen zur Arbeitsaufnahme verlieren mit Ablauf des 30. April 2011 ihre Gültigkeit.
+(11) Aufgrund des Vertrages über den Beitritt der Republik Kroatien zur Europäischen Union, ABL. Nr. L 112 vom 24.04.2012 S. 10, gelten die Abs. 1 bis 9 ab dem EU-Beitritt Kroatiens sinngemäß für Staatsangehörige der Republik Kroatien und für Arbeitgeber mit Betriebssitz in der Republik Kroatien. Kroatischen Staatsangehörigen, die bis zum Beitritt gemäß § 17 zur Ausübung einer Beschäftigung im gesamten Bundesgebiet berechtigt waren, ist ohne weitere Prüfung ein unbeschränkter Arbeitsmarktzugang zu bestätigen. Die Abs. 3 und 4 sind mit der Maßgabe anzuwenden, dass den dort genannten Familienangehörigen in den ersten zwei Jahren ab dem Beitritt unbeschränkter Arbeitsmarktzugang nur dann zu bestätigen ist, wenn sie mit dem kroatischen Staatsangehörigen, der bereits unbeschränkten Zugang zum Arbeitsmarkt hat, am Tag des Beitritts oder, sofern sie erst später nachziehen, mindestens achtzehn Monate einen gemeinsamen rechtmäßigen Wohnsitz im Bundesgebiet hatten. Diese Frist entfällt, wenn der kroatische Staatsangehörige bis zum Beitritt über eine „Rot-Weiß-Rot – Karte“, eine „Rot-Weiß-Rot – Karte plus“, eine „Blaue Karte EU“ oder einen Aufenthaltstitel „Daueraufenthalt – EG“ verfügt hat.
+(12) Die Abs. 1 bis 9 sind auf Staatsangehörige der Republik Bulgarien und Rumäniens und auf Arbeitgeber mit Betriebssitz in diesen Mitgliedstaaten ab 1. Jänner 2014 nicht mehr anzuwenden. Ihnen nach diesem Bundesgesetz erteilte Berechtigungen oder Bestätigungen zur Arbeitsaufnahme verlieren mit Ablauf des 31. Dezember 2013 ihre Gültigkeit.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12097780","since":"1976-01-01"} -->
@@ -734,7 +737,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40142982","since":"2012-11-15","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 34","id":"NOR40149366","since":"2013-04-18","amended_by":"BGBl. I Nr. 72/2013"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -744,7 +747,7 @@ beschäftigt.
 (5) § 1 Abs. 2 lit. l, § 3 Abs. 7, § 14a Abs. 1 und 3, § 15 Abs. 1, 3 und 4, § 15a Abs. 3 und § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 475/1992 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
 (6) § 4 Abs. 3 Z 7, § 4b, § 20b Abs. 4, § 27 Abs. 4 und § 31a in der Fassung des Bundesgesetzes BGBl. Nr. 475/1992 treten mit 1. Juli 1993 in Kraft.
 (7) § 4 Abs. 3 Z 15, § 14d Abs. 1, § 26 Abs. 5 und § 28 Abs. 1 Z 4 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 19/1993 treten mit 1. Jänner 1993 in Kraft.
-(8) (Anm.: aufgehoben durch Art. III Z 4, BGBl. Nr. 502/1993)
+(Anm.: Abs. 8 aufgehoben durch Art. III Z 4, BGBl. Nr. 502/1993)
 (9) § 28b in der Fassung des Bundesgesetzes BGBl. Nr. 463/1993 tritt mit 1. Juli 1993 in Kraft.
 (10) § 1 Abs. 2 lit. m in der Fassung des Bundesgesetzes BGBl. Nr. 501/1993 tritt gleichzeitig mit dem EWR-Abkommen *) in Kraft.
 (11) § 2 Abs. 4 und § 4 Abs. 10 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 treten mit 1. August 1993 in Kraft.
@@ -778,6 +781,8 @@ beschäftigt.
 (39) Verordnungen gemäß § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 dürfen nicht vor dem 1. Jänner 2012 erlassen werden und nicht vor dem 1. Mai 2012 in Kraft treten. Unbeschadet des § 13 Abs. 1 dürfen mit der erstmalig erlassenen Verordnung Mangelberufe auch für das Kalenderjahr 2012 festgelegt werden.
 (40) Die Registrierung von befristet beschäftigten Ausländern gemäß § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 ist bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag zulässig.
 (41) Die §§ 2 Abs. 2 lit. e und Abs. 3 lit. c und 4 Abs. 3 Z 10 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 treten mit 1. Jänner 2013 in Kraft.
+(42) Die §§ 3 Abs. 1 bis 3, 4 Abs. 1 Z 1, Abs. 3 Z 9 bis 14 und Abs. 4 und 5, 4b, 4c Abs. 2, 6 Abs. 1, 7 Abs. 4 und 7, 11 Abs. 1, 12, 14 samt Überschrift, 15 samt Überschrift, 17, 18 Abs. 10, 19 Abs. 1, 4, 5, 7 und 8 samt Überschrift, 20 samt Überschrift, 20a, 20b Abs. 1 und 2, 20c samt Überschrift, 20d samt Überschrift, 20e samt Überschrift, 20f samt Überschrift, 25, 26 Abs. 1 und 5, 27a Abs. 1 bis 3, 28 Abs. 1, 28a Abs. 1 und 2, 28b Abs. 1 und 4, 28c, 30 Abs. 1, 30a, 32 Abs. 11 und 12, 32a Abs. 2, 5 und 9 und 35 Z 1 und 2 sowie Abschnitt III samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 2 Abs. 8, 4 Abs. 3 Z 2, 3 und 4, 4a samt Überschrift, 6 Abs. 3 und die Abschnitte IIb, IIc, III und VII samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 sowie § 12d samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
+(43) Eine Verordnung gemäß § 4 Abs. 4 in der Fassung dieses Bundesgesetzes kann bereits ab dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 72/2013 folgenden Tag erlassen werden; sie darf jedoch frühestens mit 1. Jänner 2014 in Kraft gesetzt werden.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
