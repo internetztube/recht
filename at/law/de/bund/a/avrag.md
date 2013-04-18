@@ -432,7 +432,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40142991","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40149238","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -464,12 +464,14 @@ begründet ist.
 - 25. § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt mit 1. Juli 2010 in Kraft und ist bei Sanierungs- und Konkursverfahren anzuwenden, die nach dem 30. Juni 2010 eröffnet oder wieder aufgenommen werden.
 - 26. § 7a Abs. 3, § 7b Abs. 3, Abs. 4 Z 8, Abs. 5, Abs. 9 und 10 sowie die §§ 7d bis 7m samt Überschriften und § 18a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 treten mit 1. Mai 2011 in Kraft. Die §§ 7d bis 7m sind auf Sachverhalte anzuwenden, die sich nach dem 30. April 2011 ereignen.
 - 27. § 2 Abs. 2 Z 13 und Abs. 8, die Überschrift zu § 7a, § 7a Abs. 1, die Überschrift zu § 7b, § 7b Abs. 1 und Abs. 9, § 7j Abs. 1 und § 19 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 treten mit 1. Jänner 2013 in Kraft.
+- 28. § 11 Abs. 3a, § 11a samt Überschrift und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 treten mit 1. Juli 2013 in Kraft.
+- 29. § 7e Abs. 6, § 7i Abs. 6 bis 8, § 7k Abs. 5, § 7l Abs. 1 erster Satz, § 7l Abs. 2 und Abs. 3 sowie Abs. 4 dritter und vierter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
   - a) für Dienstverhältnisse zum Bund der/die Bundeskanzler/in,
   - b) für die übrigen Arbeitsverhältnisse der/die Bundesministerin für Arbeit, Soziales und Konsumentenschutz.
-__________________________________________________________
+______________________
 1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 1
