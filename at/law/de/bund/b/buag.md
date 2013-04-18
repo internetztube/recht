@@ -758,7 +758,7 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40144382","since":"2012-12-29","amended_by":"BGBl. I Nr. 117/2012"} -->
+<!-- {"label":"§ 40","id":"NOR40149480","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -796,6 +796,7 @@ zu übermitteln.
 (20) § 18a in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2012 tritt mit 1. Jänner 2013 in Kraft.
 (21) § 2 Abs. 1a, § 4 Abs. 2 zweiter Satz, § 4b, § 5, § 8 Abs. 1, § 21 Abs. 2, § 21a Abs. 2, § 24 Z 3, § 31 Abs. 4, § 31a Abs. 1 und 2, § 32 Abs. 1 sowie § 33h Abs. 1a und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 treten mit 1. Jänner 2013 in Kraft. § 25 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (22) Die Verordnung auf Grund von § 4 Abs. 2 und § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 darf mit Ablauf des Tages seiner Kundmachung erlassen werden; sie darf jedoch frühestens mit dem 1. Jänner 2013 in Kraft treten.
+(24) § 25 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
