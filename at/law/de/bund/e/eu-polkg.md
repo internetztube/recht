@@ -479,11 +479,12 @@ zu verwenden.
 § 45. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40123082","since":"2010-12-15","amended_by":"BGBl. I Nr. 105/2010"} -->
+<!-- {"label":"§ 46","id":"NOR40148925","since":"2013-04-18","amended_by":"BGBl. I Nr. 65/2013"} -->
 
 **Inkrafttreten**
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
 (2) § 5 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 105/2010, tritt mit 1. Dezember 2010 in Kraft.
+(3) Die §§ 33 Abs. 1 und 7, 34 Abs. 1, 35 Abs. 1, 4 und 5, 37 Abs. 1, 38 Abs. 1, 39 Abs. 1, 40 Abs. 1 und 3, 41 und 42 Abs. 1, 2, 3, 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2013 treten mit dem in der Kundmachung der Bundesministerin für Inneres nach § 4 Abs. 3 festgesetzten Zeitpunkt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40113898","since":"2010-01-01"} -->
