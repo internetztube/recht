@@ -788,7 +788,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40126132","since":"2011-02-16","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40149794","since":"2013-04-18","amended_by":"BGBl. I Nr. 72/2013"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -809,13 +809,15 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (13) § 17a Abs. 2 Z 1 und 2 sowie § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 (14) § 7b Abs. 5 und § 7i Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2011 treten mit 1. März 2011 in Kraft.
 (15) § 2 Abs. 1 bis 3, § 6 Abs. 2 lit. d und g, § 8 Abs. 2 und Abs. 6 lit. b, § 9 Abs. 2, § 9a Abs. 1, § 10a Abs. 1 lit. a und j, § 10a Abs. 3a, § 12 Abs. 1 und 3, § 13b Abs. 2, § 14 Abs. 8, § 22a Abs. 1, 3, 4, 7, 8, 9, 10, 11, 13 und 15, § 22b, § 25a sowie § 27 Abs. 8 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(16) Die Überschrift des § 7k, § 7m Abs. 1, § 14 Abs. 8, die Überschrift des § 19, § 19 Abs. 1, § 19a, § 19b, § 22 Abs. 4 und 4a sowie § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten die §§ 13a bis 13g außer Kraft.
+(17) § 2 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 2 Abs. 1 Z 4 außer Kraft.
 
 ## Art. 3 § 25a
-<!-- {"label":"Art. 3 § 25a","id":"NOR40124744","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 3 § 25a","id":"NOR40149382","since":"2013-04-18","amended_by":"BGBl. I Nr. 72/2013"} -->
 
 **Umsetzungshinweis**
 § 25a. (1) Durch die Bestimmungen der §§ 6 Abs. 1a, 7a bis 7r sowie 24a bis 24f dieses Bundesgesetzes wird die Richtlinie 2000/78/EG des Rates vom 27. November 2000 zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303, für den Bereich der Menschen mit Behinderungen im Rahmen der Gesetzgebungskompetenz des Bundes umgesetzt.
-(2) Durch die Bestimmungen des § 2 Abs. 1 Z 1, 3 und 4 wird die Richtlinie 2003/109/EG des Rates vom 25. November 2003 betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen und die Richtlinie 2004/38/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über das Recht der Unionsbürger und ihrer Familienangehörigen umgesetzt.
+(2) Durch die Bestimmungen des § 2 Abs. 1 Z 1 und 3 wird die Richtlinie 2003/109/EG des Rates vom 25. November 2003 betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, die Richtlinie 2004/38/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, und die Richtlinie 2011/98/EU des Europäischen Parlaments und des Rates vom 13. Dezember 2011 über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, umgesetzt.
 
 ## Art. 3 § 26
 <!-- {"label":"Art. 3 § 26","id":"NOR40120868","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->
