@@ -48,11 +48,12 @@ language_status: "official"
 - 4. deren ordnungsgemäße Geschäftsführung gewährleistet ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12113385","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 4","id":"NOR40148907","since":"2013-04-18","amended_by":"BGBl. I Nr. 61/2013"} -->
 
 § 4. (1) Förderungsmittel dürfen nur für die Beratungsstelle gewährt werden, für deren Betrieb der Förderungswerber das Vorliegen eines regionalen oder lokalen Bedarfes glaubhaft macht.
 (2) Der Förderungsbetrag für eine Beratungsstelle ist so zu bemessen, daß er die Kosten für die von einem Rechtsträger betriebene Beratungsstelle, ausgenommen Raum- und Einrichtungskosten, nicht übersteigt. Eine Obergrenze für die Honorarsätze der jeweils anfallenden Beratungsstunden kann mittels Verordnung im Einvernehmen mit dem Bundesminister für Finanzen festgelegt werden.
 (3) Die zugesagten Beträge sind vierteljährlich auszubezahlen.
+(4) Abweichend von Abs. 2 und entsprechend § 8 Abs. 3 Bundes-Behindertengleichstellungsgesetz, BGBl. I Nr. 82/2005, in der jeweils geltenden Fassung, können Kosten für Maßnahmen zur Beseitigung von baulichen und sonstigen Barrieren zusätzlich in die Bemessung der Förderung einbezogen werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12097217","since":"1989-01-01","amended_by":"BGBl. Nr. 734/1988"} -->
@@ -72,9 +73,9 @@ language_status: "official"
 (2) Für den Fall, daß nur ein Teil der Forderung gesetzwidrig verwendet wird (Abs. 1 Z 4 lit. b), ist deren Rückzahlung nur für den gesetzwidrig verwendeten Teil vorzusehen, es sei denn, daß durch die teilweise gesetzwidrige Verwendung der Förderungszweck zur Gänze wegfällt. Für den Fall, daß das Vorhaben nur teilweise nicht durchgeführt werden kann oder durchgeführt worden ist, ist bei Teilbarkeit des geförderten Vorhabens die Rückforderung der Förderung nur nach Maßgabe der Differenz zwischen dem Wert des geförderten Vorhabens und dem Wert der erbrachten Teilleistung vorzusehen, es sei denn, daß die erbrachte Teilleistung für sich allein nicht förderungswürdig ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12097218","since":"1989-01-01","amended_by":"BGBl. Nr. 734/1988"} -->
+<!-- {"label":"§ 6","id":"NOR40148908","since":"2013-04-18","amended_by":"BGBl. I Nr. 61/2013"} -->
 
-§ 6. Dem Familienpolitischen Beirat beim Bundesministerium für Umwelt, Jugend und Familie ist jährlich über die nach diesem Bundesgesetz gewährten Förderungen zu berichten.
+§ 6. Dem Familienpolitischen Beirat beim Bundesministerium für Wirtschaft, Familie und Jugend ist jährlich über die nach diesem Bundesgesetz gewährten Förderungen zu berichten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12097219","since":"1989-01-01","amended_by":"BGBl. Nr. 734/1988"} -->
@@ -82,11 +83,12 @@ language_status: "official"
 § 7. Ein Anspruch auf Gewährung einer Förderung wird durch dieses Bundesgesetz nicht begründet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12097220","since":"1989-01-01","amended_by":"BGBl. Nr. 734/1988"} -->
+<!-- {"label":"§ 8","id":"NOR40148909","since":"2013-04-18","amended_by":"BGBl. I Nr. 61/2013"} -->
 
-§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Umwelt, Jugend und Familie betraut.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Familie und Jugend betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12113387","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 9","id":"NOR40148910","since":"2013-04-18","amended_by":"BGBl. I Nr. 61/2013"} -->
 
-§ 9. Dieses Bundesgesetz tritt am 1. Jänner 1974 in Kraft.
+§ 9. (1) Dieses Bundesgesetz tritt am 1. Jänner 1974 in Kraft.
+(2) § 4 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2013 ist auf Maßnahmen anzuwenden, die ab 1. Jänner 2013 gesetzt und spätestens bis 31. Dezember 2015 abgeschlossen werden und tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
