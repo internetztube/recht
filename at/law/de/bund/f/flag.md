@@ -687,9 +687,10 @@ gewährleisten, auf Ansuchen fördern.
 (2) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 39g
-<!-- {"label":"§ 39g","id":"NOR40124771","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 39g","id":"NOR40148903","since":"2013-04-18","amended_by":"BGBl. I Nr. 60/2013"} -->
 
-§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2009 und 2010 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen € sowie ab dem Jahr 2011 jeweils bis zum 1. Juli ein Pauschalbetrag von 10 Millionen € jährlich zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwal¬tung zu verwenden ist.
+§ 39g. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2009 und 2010 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen € sowie ab dem Jahr 2011 jeweils bis zum 1. Juli ein Pauschalbetrag von 10 Millionen € jährlich zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwal¬tung zu verwenden ist.
+(2) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesministerium für Finanzen) bis zum 1. September 2013 einmalig ein Pauschalbetrag von 300 000 € für die technische Umsetzung der Direktauszahlung nach § 14 zu zahlen.
 
 ## § 39i
 <!-- {"label":"§ 39i","id":"NOR40073547","since":"2006-01-01","amended_by":"BGBl. I Nr. 3/2006"} -->
@@ -1082,7 +1083,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40143529","since":"2013-01-12","amended_by":"BGBl. I Nr. 19/2013"} -->
+<!-- {"label":"§ 55","id":"NOR40148905","since":"2013-04-18","amended_by":"BGBl. I Nr. 60/2013"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1129,6 +1130,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 - b) § 30k Abs. 4 tritt mit 31. August 2012 außer Kraft.
 (21) § 30a Abs. 1 lit. c tritt mit 1. Jänner 2013 in Kraft.
 (22) Bis 31. Dezember 2016 ist § 30a Abs. 1 lit. c auch auf Kinder, die eine Schule für den medizinisch-technischen Fachdienst gemäß Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, besuchen, anzuwenden.
+(23) §§ 8 Abs. 3 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2013 treten mit 1. September 2013 in Kraft. § 39g Abs. 2 in der Fassung des genannten Bundesgesetzes tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 30h Abs. 2, 31d Abs. 4, 31e und 42a Abs. 2 in der Fassung des genannten Bundesgesetzes treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
