@@ -36,23 +36,24 @@ language_status: "official"
 § 3. Der Direktor hat festzulegen, wem die Genehmigung von Entscheidungen im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten ihm die Genehmigung vorbehalten ist und wem die Genehmigung im Fall von Verhinderungen obliegt (Geschäftsordnung).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40136976","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40148927","since":"2013-04-18","amended_by":"BGBl. I Nr. 65/2013"} -->
 
 **Aufgaben**
 § 4. (1) Das Bundesamt ist bundesweit für sicherheits- und kriminalpolizeiliche Angelegenheiten wegen folgender strafbarer Handlungen zuständig:
-- 1. Missbrauch der Amtsgewalt (§ 302 des Strafgesetzbuches - StGB, BGBl. Nr. 60/1974),
+- 1. Missbrauch der Amtsgewalt (§ 302 des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974),
 - 2. Bestechlichkeit (§ 304 StGB),
 - 3. Vorteilsannahme (§ 305 StGB),
-- 4. Vorbereitung der Bestechlichkeit oder der Vorteilsannahme (§ 306 StGB),
+- 4. Vorteilsannahme zur Beeinflussung (§ 306 StGB),
 - 5. Bestechung (§ 307 StGB),
 - 6. Vorteilszuwendung (§ 307a StGB),
-- 7. Vorbereitung der Bestechung (§ 307b StGB),
+- 7. Vorteilszuwendung zur Beeinflussung (§ 307b StGB),
 - 8. Verbotene Intervention (§ 308 StGB),
+- 8a. Verletzung des Amtsgeheimnisses (§ 310 StGB),
 - 9. Untreue unter Ausnützung einer Amtsstellung oder unter Beteiligung eines Amtsträgers (§§ 153 Abs. 2 zweiter Fall, 313 oder in Verbindung mit § 74 Abs. 1 Z 4a StGB),
 - 10. Geschenkannahme durch Machthaber (§ 153a StGB),
 - 11. Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB) und Schwerer Betrug (§ 147 StGB) sowie Gewerbsmäßiger Betrug (§ 148 StGB) auf Grund einer solchen Absprache,
-- 12. Geschenkannahme durch Bedienstete oder Beauftragte (§ 168c Abs. 2 StGB),
-- 13. Geldwäscherei (§ 165 StGB), soweit die Vermögensbestandteile aus einem in Z 1 bis Z 9, Z 11 zweiter und dritter Fall und Z 12 genannten Vergehen oder Verbrechen herrühren, Kriminelle Vereinigung oder Kriminelle Organisation (§§ 278 und 278a StGB), soweit die Vereinigung oder Organisation auf die Begehung der in Z 1 bis Z 9 und Z 11 zweiter und dritter Fall genannten Vergehen oder Verbrechen ausgerichtet ist,
+- 12. Geschenksannahme und Bestechung von Bediensteten oder Beauftragten (§ 309 StGB),
+- 13. Geldwäscherei (§ 165 StGB), soweit die Vermögensbestandteile aus einem in Z 1 bis Z 8, Z 9, Z 11 zweiter und dritter Fall und Z 12 genannten Vergehen oder Verbrechen herrühren, Kriminelle Vereinigung oder Kriminelle Organisation (§§ 278 und 278a StGB), soweit die Vereinigung oder Organisation auf die Begehung der in Z 1 bis Z 9 und Z 11 zweiter und dritter Fall genannten Vergehen oder Verbrechen ausgerichtet ist,
 - 14. strafbare Handlungen nach dem StGB sowie nach den strafrechtlichen Nebengesetzen, soweit diese mit Z 1 bis 13 in Zusammenhang stehen und soweit diese über schriftlichen Auftrag eines Gerichtes oder einer Staatsanwaltschaft vom Bundesamt zu verfolgen sind,
 - 15. strafbare Handlungen nach dem StGB sowie nach den strafrechtlichen Nebengesetzen von öffentlich Bediensteten aus dem Ressortbereich des Bundesministeriums für Inneres, soweit diese über schriftlichen Auftrag eines Gerichtes oder einer Staatsanwaltschaft vom Bundesamt zu verfolgen sind.
 In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dann in Betracht, wenn die genannten Straftaten gemäß § 28 Abs. 1 2. Satz StGB für die Bestimmung der Strafhöhe maßgeblich sind.
@@ -120,11 +121,12 @@ In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dan
 § 12. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die geschlechtsspezifische Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40136978","since":"2012-03-27","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40148928","since":"2013-04-18","amended_by":"BGBl. I Nr. 65/2013"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
 (2) Die §§ 1, 4 und 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2012 treten mit 1. April 2012 in Kraft.
+(3) Der Titel, Kurztitel und die Abkürzung sowie § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2013 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40108479","since":"2010-01-01"} -->
