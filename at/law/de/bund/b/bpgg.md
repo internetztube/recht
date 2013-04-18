@@ -706,7 +706,7 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (10) Auf ein Pflegegeld, das Personen zum 31. Dezember 2011 auf Grund landesgesetzlicher Vorschriften zur Vermeidung einer sozialen Härte geleistet wird, sowie auf Anträge in anhängigen Verfahren, die bis zu diesem Zeitpunkt gestellt werden, sind Abs. 1 bis 4 sinngemäß anzuwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40144598","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 49","id":"NOR40149431","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -738,6 +738,7 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (21) Es treten in Kraft:
 - 1. mit 1. Jänner 2013 § 18 Abs. 1a und § 18a Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013;
 - 2. mit 1. Jänner 2014 § 3 Abs. 1 Z 9 und 10, § 3a Abs. 2 Z 3 und Abs. 3 Z 4, § 6 Abs. 4 letzter Satz, § 22 Abs. 1 Z 5 sowie § 25a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013.
+(22) Die §§ 6 Abs. 5, 21 Abs. 2 und 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161597","since":"1995-07-01"} -->
