@@ -1351,7 +1351,7 @@ Die gemäß den §§ 124 oder 125 zu führenden Bücher und Aufzeichnungen sowie
 (4) Die Gemeinden sind für Zwecke der Erhebung der Grundsteuer berechtigt, nach Maßgabe der technischen Möglichkeiten auf automationsunterstütztem Weg Einsicht in die Berechnungsgrundlagen des Einheitswertes zu nehmen.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40145064","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 188","id":"NOR40149204","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 188. (1) Festgestellt werden die Einkünfte (der Gewinn oder der Überschuß der Einnahmen über die Werbungskosten)
 - a) aus Land- und Forstwirtschaft,
@@ -1366,7 +1366,7 @@ wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
 - b) in den Fällen des Abs. 1 lit. b und lit. c die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit weder ihre Geschäftsleitung, noch ihren Sitz, noch eine Betriebsstätte im Inland hat.
 - c) im Falle des Abs. 1 lit. d hinsichtlich aller Grundstücksanteile Wohnungseigentum besteht, sofern die Feststellung nur allgemeine Teile der Liegenschaft (§ 2 Abs. 4 Wohnungseigentumsgesetz 2002) betreffen würde, oder
 - d) sich der alleinige Zweck bei einer nach bürgerlichem Recht nicht rechtsfähigen Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit auf die Erfüllung eines einzigen Werkvertrages oder Werklieferungsvertrages beschränkt.
-(5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so gilt dies als Feststellung (Abs. 1) und steht der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den übrigen, denen Einkünfte zugerechnet werden.
+(5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so gilt dies als Feststellung (Abs. 1) und steht der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den Übrigen, denen im Spruch des Bescheides Einkünfte zugerechnet bzw. nicht zugerechnet werden.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR40145065","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -1375,18 +1375,18 @@ wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
 (2) Gesonderte Feststellungen sind, auch wenn sie mit der Festsetzung eines Steuermeßbetrages oder mit der Abgabenfestsetzung in einem Bescheid vereinigt sind, selbständig anfechtbar.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40145066","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 191","id":"NOR40149205","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 191. (1) Der Feststellungsbescheid ergeht
 - a) in den Fällen des § 186: an denjenigen, dem die wirtschaftliche Einheit (Untereinheit) zugerechnet wird, wenn jedoch am Gegenstand der Feststellung mehrere beteiligt sind, an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, an der die Beteiligung im Feststellungszeitpunkt bestanden hat;
-- b) (Anm.: aufgehoben durch BGBl. I Nr. 14/2013)
+(Anm.: lit. b) aufgehoben durch BGBl. I Nr. 14/2013)
 - c) in den Fällen des § 188: an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, deren Gesellschaftern (Mitgliedern) gemeinschaftliche Einkünfte zugeflossen sind;
-- d) (Anm.: aufgehoben durch BGBl. I Nr. 14/2013)
+(Anm.: lit. d) aufgehoben durch BGBl. I Nr. 14/2013)
 - e) in allen übrigen Fällen: an die von der Feststellung Betroffenen.
 (2) Ist eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in dem Zeitpunkt, in dem der Feststellungsbescheid ergehen soll, bereits beendigt, so hat der Bescheid an diejenigen zu ergehen, die in den Fällen des Abs. 1 lit. a am Gegenstand der Feststellung beteiligt waren oder denen in den Fällen des Abs. 1 lit. c gemeinschaftliche Einkünfte zugeflossen sind.
 (3) Einheitliche Feststellungsbescheide (§ 186) wirken gegen alle, die am Gegenstand der Feststellung beteiligt sind. Feststellungsbescheide (§ 188) wirken gegen alle, denen im Spruch des Bescheides Einkünfte zugerechnet bzw. nicht zugerechnet werden.
 (4) Ein Feststellungsbescheid, der gemäß § 186 über eine zum Grundbesitz zählende wirtschaftliche Einheit (Untereinheit) oder über eine Gewerbeberechtigung erlassen wird, wirkt auch gegen den Rechtsnachfolger, auf den der Gegenstand der Feststellung nach dem Feststellungszeitpunkt übergegangen ist oder übergeht. Das gleiche gilt bei Nachfolge im Besitz.
-(5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so steht dies der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den übrigen, denen Einkünfte zugerechnet werden.
+(5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so steht dies der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den Übrigen, denen im Spruch des Bescheides Einkünfte zugerechnet bzw. nicht zugerechnet werden.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12043966","since":"1962-01-01"} -->
@@ -2545,7 +2545,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40145143","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 323","id":"NOR40149209","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2592,6 +2592,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (37) Die §§ 2a, 3 Abs. 2 lit. a (Anm.: richtig: 3 Abs. 2 lit. b), 15 Abs. 1, 52, 76, 78 Abs. 1, 85a, 93a zweiter Satz, 103 Abs. 2, 104, 118 Abs. 9, 120 Abs. 3, 122 Abs. 1, 148 Abs. 3 lit. c, 200 Abs. 5, 201 Abs. 2 und 3 Z 2, 205 Abs. 6, 205a, 209a Abs. 1, 2 und 5, 212 Abs. 2 und 4, 212a Abs. 1 bis 5, 217 Abs. 8, 225 Abs. 1, 238 Abs. 3 lit. c, 243 bis 291, 293a, 294 Abs. 4, 295 Abs. 5, 295a, 299, 300, 303, 304, 305, 308 Abs. 1, 3 und 4, 309, 309a, 310 Abs. 1, 312 sowie 313, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 14/2013, treten mit 1. Jänner 2014 in Kraft und sind, soweit sie Beschwerden betreffen, auch auf alle an diesem Tag unerledigten Berufungen und Devolutionsanträge anzuwenden. Die §§ 209b, 302 Abs. 2 lit. d, 303a, 311 und 311a, treten mit 1. Jänner 2014 außer Kraft.
 (38) Die am 31. Dezember 2013 bei dem unabhängigen Finanzsenat als Abgabenbehörde zweiter Instanz anhängigen Berufungen und Devolutionsanträge sind vom Bundesfinanzgericht als Beschwerden im Sinn des Art. 130 Abs. 1 B-VG zu erledigen. Solche Verfahren betreffende Anbringen wirken mit 1. Jänner 2014 auch gegenüber dem Bundesfinanzgericht. Die Ausfertigung von noch vor dem 1. Jänner 2014 verkündeten Rechtsmittelentscheidungen hat jedoch noch im Namen des unabhängigen Finanzsenates als Abgabenbehörde zweiter Instanz nach den zum 31. Dezember 2013 geltenden Verfahrensbestimmungen zu erfolgen. Nach dem 31. Dezember 2013 wirksam werdende Erledigungen des unabhängigen Finanzsenates als Abgabenbehörde zweiter Instanz gelten als Erledigungen des Bundesfinanzgerichtes.
 (39) Soweit zum 31. Dezember 2013 eine Befugnis zur geschäftsmäßigen Vertretung im Abgabenverfahren vor den Abgabenbehörden zweiter Instanz besteht, ist diese auch im Beschwerdeverfahren vor den Verwaltungsgerichten gegeben.
+(40) Die §§ 2a, 201 Abs. 2 und 3, 272 Abs. 5 und 295 Abs. 4, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 70/2013, treten mit 1. Jänner 2014 in Kraft.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
