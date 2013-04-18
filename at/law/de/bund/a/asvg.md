@@ -10263,6 +10263,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (4) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft hat gemeinsam mit der Allgemeinen Unfallversicherungsanstalt zum 31. März 2016 im übertragenen Wirkungsbereich der Träger unter Bindung an die Weisungen des Bundesministers für Gesundheit eine Evaluierung der Aufwendungen, die durch die Einführung der Unterstützungsleistungen bei lang andauernder Krankheit nach § 104a bis zum 31. Dezember 2015 entstanden sind, vorzunehmen. Der Evaluierungsbericht ist dem Bundesministerium für Gesundheit vorzulegen.
 (5) Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 123/2012 können rückwirkend mit 1. Jänner 2013 in Kraft treten.
 
+## § 672
+<!-- {"label":"§ 672","id":"NOR40149710","since":"2013-04-18","amended_by":"BGBl. I Nr. 67/2013"} -->
+
+**Schlussbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 67/2013**
+§ 672. § 44 Abs. 1 Z 13 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 tritt mit 1. Juli 2013 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
