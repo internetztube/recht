@@ -144,7 +144,7 @@ zu leisten.
 § 8h. § 113h des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152/1957, ist sinngemäß anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40094033","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40149328","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 § 9. (1) Dieses Bundesgesetz tritt mit 1. August 1973 in Kraft.
 (2) § 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
@@ -156,6 +156,8 @@ zu leisten.
 (Anm.: Z 1 durch Art. 2 § 2 Abs. 2 Z 12, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 - 2. § 3 Abs. 2 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 tritt mit 1. Jänner 2003 in Kraft.
 (6) Die §§ 2 Abs. 1 lit. c Z 1, 3 Abs. 3 und 5, 8e und 8f in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 und die Aufhebung der §§ 4 und 4a treten mit 1. Juli 2005 in Kraft.
+(7) (Verfassungsbestimmung) § 3 Abs. 1 tritt mit Ablauf des Monats der Kundmachung des Bundesgesetzes BGBl. I Nr. 59/2013 außer Kraft.
+(8) Die §§ 3 Abs. 2 und 3 sowie 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12131787","since":"1992-01-01","amended_by":"BGBl. Nr. 278/1991"} -->
