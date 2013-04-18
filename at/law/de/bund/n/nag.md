@@ -27,7 +27,7 @@ language_status: "official"
 - 3. nach § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40128748","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40149018","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist
@@ -55,7 +55,7 @@ language_status: "official"
 - 1. der Begründung eines Wohnsitzes, der länger als sechs Monate im Jahr tatsächlich besteht;
 - 2. der Begründung eines Mittelpunktes der Lebensinteressen oder
 - 3. der Aufnahme einer nicht bloß vorübergehenden Erwerbstätigkeit.
-(3) Der rechtmäßige Aufenthalt eines Fremden auf Grund einer Aufenthaltsbewilligung (§ 8 Abs. 1 Z 5) gilt nicht als Niederlassung im Sinne des Abs. 2.
+(3) Der rechtmäßige Aufenthalt eines Fremden auf Grund einer Aufenthaltsbewilligung (§ 8 Abs. 1 Z 10) gilt nicht als Niederlassung im Sinne des Abs. 2.
 (4) Im Sinne dieses Bundesgesetzes ist
 - 1. die Minderjährigkeit nach den Bestimmungen des Allgemeinen Bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811;
 - 2. die Annahme an Kindesstatt, in deren Folge eine Aufenthaltsberechtigung nach diesem Bundesgesetz erteilt werden soll, ausschließlich nach den Bestimmungen des österreichischen Rechts und
@@ -112,13 +112,13 @@ In den Fällen der Z 1 und 2 ist die Nichtigerklärung nur binnen 3 Jahren nach 
 betrauen und als dezentrale Informationszentren bezeichnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40128751","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40149022","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **3. Hauptstück**
 **Aufenthalts- und Niederlassungsberechtigungen**
 **Arten und Form der Aufenthaltstitel**
 § 8. (1) Aufenthaltstitel werden erteilt als:
-- 1. Aufenthaltstitel „Rot-Weiß-Rot – Karte“, der zur befristeten Niederlassung und zur Ausübung einer Erwerbstätigkeit, für die eine schriftliche Mitteilung oder ein Gutachten gemäß §§ 12d oder 24 AuslBG erstellt wurde, berechtigt;
+- 1. Aufenthaltstitel „Rot-Weiß-Rot – Karte“, der zur befristeten Niederlassung und zur Ausübung einer Erwerbstätigkeit, für die eine schriftliche Mitteilung oder ein Gutachten gemäß §§ 20d Abs. 1 Z 1 bis 4 oder 24 AuslBG erstellt wurde, berechtigt;
 - 2. Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“, der zur befristeten Niederlassung und zur Ausübung einer selbständigen Erwerbstätigkeit und einer unselbständigen Erwerbstätigkeit gemäß § 17 AuslBG berechtigt;
 - 3. Aufenthaltstitel „Blaue Karte EU“, der zur befristeten Niederlassung und zur Ausübung einer Erwerbstätigkeit, für die eine schriftliche Mitteilung gemäß § 12d Abs. 2 Z 4 AuslBG erstellt wurde, berechtigt;
 - 4. „Niederlassungsbewilligung“, die zur befristeten Niederlassung und zur Ausübung einer selbständigen und einer unselbständigen Erwerbstätigkeit, für die eine entsprechende Berechtigung nach dem Ausländerbeschäftigungsgesetz gilt, berechtigt;
@@ -859,7 +859,7 @@ Unbeschadet eigener Unterhaltsmittel hat der Zusammenführende jedenfalls auch e
 (2) Der Tod des zusammenführenden EWR-Bürgers, sein nicht bloß vorübergehender Wegzug aus dem Bundesgebiet, die Scheidung oder Aufhebung der Ehe sowie die Auflösung der eingetragenen Partnerschaft mit ihm berühren nicht das Aufenthaltsrecht seiner Angehörigen gemäß Abs. 1.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40128789","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 53","id":"NOR40149045","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Anmeldebescheinigung**
 § 53. (1) EWR-Bürger, denen das unionsrechtliche Aufenthaltsrecht zukommt (§§ 51 und 52), haben, wenn sie sich länger als drei Monate im Bundesgebiet aufhalten, dies binnen vier Monaten ab Einreise der Behörde anzuzeigen. Bei Vorliegen der Voraussetzungen (§§ 51 oder 52) ist von der Behörde auf Antrag eine Anmeldebescheinigung auszustellen.
@@ -869,7 +869,7 @@ Unbeschadet eigener Unterhaltsmittel hat der Zusammenführende jedenfalls auch e
 - 3. nach § 51 Abs. 1 Z 3: Nachweise über die Zulassung zu einer Schule oder Bildungseinrichtung und über einen umfassenden Krankenversicherungsschutz sowie eine Erklärung oder sonstige Nachweise über ausreichende Existenzmittel;
 - 4. nach § 52 Abs. 1 Z 1: ein urkundlicher Nachweis des Bestehens der Ehe oder eingetragenen Partnerschaft;
 - 5. nach § 52 Abs. 1 Z 2 und 3: ein urkundlicher Nachweis über das Bestehen einer familiären Beziehung sowie bei Kindern ab Vollendung des 21. Lebensjahres und Verwandten des EWR-Bürgers, seines Ehegatten oder eingetragenen Partners in gerader aufsteigender Linie ein Nachweis über die tatsächliche Unterhaltsgewährung;
-- 6. nach § 52 Abs. 1 Z 4: ein Nachweis des Bestehens einer dauerhaften Beziehung mit dem EWR-Bürger im Herkunftsstaat;
+- 6. nach § 52 Abs. 1 Z 4: ein Nachweis des Bestehens einer dauerhaften Beziehung mit dem EWR-Bürger;
 - 7. nach § 52 Abs. 1 Z 5: ein urkundlicher Nachweis einer zuständigen Behörde des Herkunftsstaates der Unterhaltsleistung des EWR-Bürgers oder des Lebens in häuslicher Gemeinschaft oder der Nachweis der schwerwiegenden gesundheitlichen Gründe, die die persönliche Pflege durch den EWR-Bürger zwingend erforderlich machen.
 
 ## § 53a
@@ -988,12 +988,13 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 - 3. im Fall der Unselbständigkeit eine Sicherungsbescheinigung oder eine Beschäftigungsbewilligung als Künstler nach dem Ausländerbeschäftigungsgesetz vorliegt.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40067993","since":"2006-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR40149048","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Sonderfälle unselbständiger Erwerbstätigkeit**
 § 62. Drittstaatsangehörigen kann eine Aufenthaltsbewilligung zur Ausübung einer unselbständigen Erwerbstätigkeit bei einem bestimmten Arbeitgeber ausgestellt werden, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen und
-- 2. eine Tätigkeit, die vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen ist (§ 1 Abs. 2 bis 4 AuslBG), ausüben.
+- 2. eine Tätigkeit, die vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen ist (§ 1 Abs. 2 bis 4 AuslBG), ausüben und
+- 3. die zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei begründeten Zweifeln auf Anfrage der Behörde das Vorliegen einer Tätigkeit gemäß Z 2 festgestellt hat.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40112610","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -1165,13 +1166,13 @@ unverzüglich unter Darstellung der maßgeblichen Gründe zur Kenntnis zu bringe
 (5) Der Ausweis ist als “Ausweis für Vertriebene” zu bezeichnen, kann verlängert werden und genügt zur Erfüllung der Passpflicht. Der Bundesminister für Inneres legt durch Verordnung die Form und den Inhalt des Ausweises sowie der Bestätigungen gemäß Abs. 1 und 4 fest.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40128802","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 77","id":"NOR40149051","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **3. TEIL**
 **STRAF-, SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN**
 **Strafbestimmungen**
 § 77. (1) Wer
-- 1. eine Änderung des Aufenthaltszweckes während der Gültigkeit des Aufenthaltstitels der Behörde nicht ohne unnötigen Aufschub bekannt gibt (§ 25 Abs. 1) oder Handlungen setzt, die vom Zweckumfang nicht erfasst sind (§ 8 Abs. 5);
+- 1. eine Änderung des Aufenthaltszweckes während der Gültigkeit des Aufenthaltstitels der Behörde nicht ohne unnötigen Aufschub bekannt gibt (§ 26) oder Handlungen setzt, die vom Zweckumfang nicht erfasst sind (§ 8 Abs. 4);
 - 2. ein ungültiges, gegenstandsloses oder erloschenes Dokument nicht bei der Behörde abgibt;
 - 3. zur Erfüllung des Moduls 1 der Integrationsvereinbarung verpflichtet ist und den Nachweis zwei Jahre nach Erteilung des Aufenthaltstitels nach diesem Bundesgesetz aus Gründen, die ausschließlich ihm zuzurechnen sind, nicht erbringt, es sei denn, ihm wurde eine Verlängerung gemäß § 14a Abs. 2 gewährt;
 - 4. eine Anmeldebescheinigung, eine Aufenthaltskarte oder eine Daueraufenthaltskarte nach §§ 53, 54 und 54a nicht rechtzeitig beantragt oder
@@ -1206,7 +1207,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 § 80. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40128803","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 81","id":"NOR40149053","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Übergangsbestimmungen**
 § 81. (1) Verfahren auf Erteilung von Aufenthalts- und Niederlassungsberechtigungen, die bei In-Kraft-Treten dieses Bundesgesetzes anhängig sind, sind nach den Bestimmungen dieses Bundesgesetzes zu Ende zu führen.
@@ -1234,9 +1235,13 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (20) Eine Erfüllung der Integrationsvereinbarung gemäß Abs. 18 oder 19 gilt als Erfüllung des Moduls 1 der Integrationsvereinbarung gemäß § 14a. Eine Nichterfüllung der Integrationsvereinbarung gemäß Abs. 18 oder 19 gilt als Nichterfüllung des Moduls 1 der Integrationsvereinbarung gemäß § 14a.
 (21) Für den Anwendungsbereich des Abs. 19 sind die §§ 15 und 16 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 38/2011 bis 30. Juni 2012 weiter anzuwenden.
 (22) § 21a ist auf Verfahren, die bereits vor dem 1. Juli 2011 anhängig waren, nicht anzuwenden.
+(23) bis (27) (Anm.: Treten mit 1.1.2014 in Kraft)
+(28) Jeder Bescheid, der nach Ablauf des 31. Oktober 2013 genehmigt wird, hat einen Hinweis auf die Rechtsfolge der Abs. 25 zu enthalten.
+(29) bis (33) (Anm.: Treten mit 1.1.2014 in Kraft)
+(34) Gültige Aufenthaltstitel von jenen Drittstaatsangehörigen, die mit 1. Juli 2013 aufgrund des Vertrages über den Beitritt der Republik Kroatien zur Europäischen Union, ABl. Nr. L 112 vom 24. April 2012 S. 10 EWR-Bürger sind, gelten ab 1. Juli 2013 innerhalb ihrer Gültigkeitsdauer als Anmeldebescheinigung gemäß § 53.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40141137","since":"2012-08-17","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 82","id":"NOR40149054","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1256,6 +1261,8 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (15) Die §§ 1 Abs. 1, 2 Abs. 1 Z 14, 15 und 18, 3 Abs. 5, §§ 6, 8, die Überschrift des § 9, 9 Abs. 1 und 2, die Überschrift des § 10, §§ 10 Abs. 1 und 3, 11 Abs. 1 Z 1, 2 und 5 und Abs. 2 Z 6 sowie Abs. 3 Z 8 und 9, §§ 12, 13 Abs. 1 bis 5 und Abs. 7 und 8, §§ 14 bis 15 samt Überschriften, 16 Abs. 1, 2 und 5, 17 Abs. 1a, 18 samt Überschrift, 19 Abs. 1, 2, 7 und 11, 20 Abs. 1, 1a und 4a, 21 Abs. 2 und 6, 21a samt Überschrift, 22 Abs. 2, 23 Abs. 1, 24 Abs. 1 und 3, 25, die Überschrift des § 27, §§ 27, 28 Abs. 1, 5 und 6, 30 Abs. 3, 30a, die Überschrift des § 38, §§ 38 Abs. 3 und 4, 40 Abs. 1 und 2, 41 bis 48 samt Überschriften, die Überschrift des 3. Hauptstückes des 2. Teiles, §§ 49 bis 50a samt Überschriften, die Überschrift des 4. Hauptstückes des 2. Teiles, die Überschrift des § 51, §§ 51 Abs. 3, 52 Abs. 1, 53 Abs. 1 und 2, 53a Abs. 1 und 4, 54 Abs. 1, 2, 4 und 6 und 7, 54a Abs. 1, 55 Abs. 2 bis 5, 56 Abs. 2 und 3, 57, 64, 69a Abs. 1 Z 1 und Abs. 2, 73 Z 1 und 3, 74, 75 Abs. 1, 76 Abs. 3, 77 Abs. 1 Z 3 und 5 und Abs. 2 Z 4 und 5, 81 Abs. 16 bis 22 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 treten mit 1. Juli 2011 in Kraft.
 (16) § 41a Abs. 10, § 43 Abs. 4, § 44b Abs. 1 Z 3 und Abs. 2 sowie § 69a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (17) Die §§ 2 Abs. 1 Z 11 und Abs. 7, 3 Abs. 2, 3a samt Überschrift, 8 Abs. 1 Z 10, 10 Abs. 1 und 1a, 11 Abs. 1 Z 1, 12 Abs. 4 und 6 bis 8, 21 Abs. 6, 24 Abs. 1, 25 Abs. 1, 27 Abs. 2 und 3 Z 3, 28 Abs. 1, 30a Abs. 1, 36 Abs. 2, 37 Abs. 1, 3 und 4, 38 Abs. 3 und 4, 41a Abs. 3, 9 und 10, 43 Abs. 3, 44a, 45 Abs. 2 und 8, 48 Abs. 2, 55 Abs. 3 und 4, 64 Abs. 5 und 81 Abs. 5 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2012 treten mit 1. Jänner 2014 in Kraft. Die §§ 2 Abs. 1 Z 18, 3 Abs. 5, 11 Abs. 1 Z 3, 19 Abs. 10, 41a Abs. 11, 43 Abs. 4 und 5, 44b, 69a samt Überschrift, die Überschrift des 7. Hauptstückes des 2. Teiles, die §§ 73 bis 75 samt Überschriften und die Überschrift des 8. Hauptstückes des 2. Teiles sowie § 76 samt Überschrift in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
+(18) Die §§ 3 Abs. 2 bis 5, 3a, 8 Abs. 1 Z 3, 4, 7 und 8, 10 Abs. 2 und 3 Z 3 und 4, 11 Abs. 3, 12 Abs. 5 und 7, 13 Abs. 2 Z 5, 19 Abs. 8, 20 Abs. 3, 4a und 5, 21 Abs. 3, 21a Abs. 5, 24 Abs. 4, 25 Abs. 1, 28 Abs. 1, 33 Abs. 2, 37 Abs. 3 und 4, die Zitatanpassung in § 41 Abs. 1, §§ 41 Abs. 2 bis 4, 41a Abs. 1 Z 3 und Abs. 2 Z 3 sowie Abs. 7, 8, 9 und 11, die §§ 42 Abs. 1 bis 3, 43 Abs. 1, 3 und 4, die Überschrift des § 45, die §§ 45 Abs. 1, 2, 8, 10 und 12, 46 Abs. 1 Z 2 lit. a, 47 Abs. 4 und 5, die Überschrift des § 49, die §§ 49 Abs. 1 bis 5, die Überschrift des § 50, die §§ 50 Abs. 1, 56 Abs. 3, 61, 64 Abs. 4, die Überschrift des § 65, die §§ 65 und 81 Abs. 23 bis 27 und 29 bis 33 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 8 Abs. 1 Z 9, 48 samt Überschrift und 78 samt Überschrift in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
+(19) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würden.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40112618","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
