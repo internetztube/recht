@@ -26,16 +26,16 @@ language_status: "official"
 - 6. Quartalsstatistiken über betriebswirtschaftliche Kennzahlen zu Mitarbeitern und Investitionen im Telekommunikationssektor.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40055803","since":"2004-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40149812","since":"2013-04-23","amended_by":"BGBl. II Nr. 105/2013"} -->
 
 **Statistische Einheiten**
 § 2. (1) Statistische Einheiten im Sinn dieser Verordnung sind Betreiber von Telekommunikationsnetzen sowie Betreiber von Telekommunikationsdiensten, die
-- 1. im Geschäftsfeld öffentliche Sprachtelefonie an festen Standorten tätig sind, hinsichtlich der Anlagen 1 und 6,
-- 2. im Geschäftsfeld öffentliche Mobilfunkdienste tätig sind, hinsichtlich der Anlagen 2 und 6,
+- 1. im Geschäftsfeld öffentliche Sprachtelefonie an festen Standorten tätig sind, hinsichtlich der Anlagen 1 und 5,
+- 2. im Geschäftsfeld öffentliche Mobilfunkdienste tätig sind, hinsichtlich der Anlagen 2 und 5,
 - 3. im Geschäftsfeld öffentliches Anbieten von Mietleitungen tätig sind, hinsichtlich der Anlage 3,
 - 4. im Geschäftsfeld öffentliches Anbieten von Breitbandzugängen tätig sind, hinsichtlich der Anlage 4,
-- 5. entbündelte Teilnehmeranschlussleitungen an Dritte anbieten, hinsichtlich der Anlage 5.
-(2) Statistische Einheiten im Sinn dieser Verordnung sind hinsichtlich der Anlage 7 sämtliche Betreiber von öffentlichen Telekommunikationsnetzen sowie Betreiber von öffentlichen Telekommunikationsdiensten.
+- 5. (Anm.: aufgehoben durch BGBl. II Nr. 105/2013)
+(2) Statistische Einheiten im Sinn dieser Verordnung sind hinsichtlich der Anlage 6 sämtliche Betreiber von öffentlichen Telekommunikationsnetzen sowie Betreiber von öffentlichen Telekommunikationsdiensten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40055804","since":"2004-10-01"} -->
