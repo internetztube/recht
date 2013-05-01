@@ -67,9 +67,9 @@ zu leisten.
 (4) Eine Entschädigung nach Abs. 2 oder 3 steht einer Entschädigung für später hervorkommende Dauerfolgen nicht entgegen und ist auf eine solche nicht anzurechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40065043","since":"2005-07-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40149324","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
 
-§ 3. (1) (Verfassungsbestimmung) Die Angelegenheiten dieses Bundesgesetzes sind unmittelbar von Bundesbehörden zu versehen.
+§ 3. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 59/2013)
 (2) Über Ansprüche auf Entschädigung nach diesem Bundesgesetz entscheidet in erster Instanz das Bundesamt für Soziales und Behindertenwesen, in zweiter und letzter Instanz die Bundesberufungskommission.
 (3) Soweit dieses Bundesgesetz nicht Abweichendes bestimmt, sind die §§ 2, 31a, 54 bis 60, 65 bis 67, 69 bis 72, 73a, 82, 83 Abs. 1, 85 Abs. 1 erster Satz und Abs. 2, 86, 87, 87a Abs. 1 bis 3, 88 Abs. 3, 92 bis 94a und 98a Abs. 7 und 8 HVG sinngemäß anzuwenden.
 (4) Der Bundesminister für Arbeit und Soziales hat den für den Bereich des ASVG festgesetzten Anpassungsfaktor auch für den Bereich dieses Bundesgesetzes durch Verordnung für verbindlich zu erklären. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden. § 46b HVG ist sinngemäß anzuwenden. Die jährliche Anpassung ist auch hinsichtlich des im § 2a Abs. 2 genannten Betrages vorzunehmen.
