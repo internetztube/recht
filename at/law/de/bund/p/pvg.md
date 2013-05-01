@@ -247,7 +247,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40115499","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40149943","since":"2013-05-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -274,7 +274,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
   - a) die Bediensteten mit Ausnahme des Umweltbereiches und
   - b) die Bediensteten im Bereich der Angelegenheiten der Umwelt,
 - 7. bei den übrigen Bundesministerien je einer.
-(2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof und beim Obersten Gerichtshof sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, dass dem Dienststellenausschuss auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuss auch die Aufgaben des Zentralwahlausschusses zukommen.
+(2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof, beim Obersten Gerichtshof und bei der Datenschutzkommission sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, dass dem Dienststellenausschuss auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuss auch die Aufgaben des Zentralwahlausschusses zukommen.
 (3) Der Zentralausschuss wird von der Gesamtheit der wahlberechtigten Dienstnehmerinnen oder Dienstnehmer des Ressorts, für die der Zentralausschuss errichtet ist, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt.
 (4) Gehören am Stichtag gemäß § 15 Abs. 2 dem Zentralausschussbereich weniger als 2 000 Bedienstete an, so besteht der Zentralausschuss aus vier Mitgliedern. Die Zahl der Mitglieder des Zentralausschusses erhöht sich bis zu 4 000 Bediensteten für je 1 000 Bedienstete und ab 4 000 Bedienstete für je 2 000 Bedienstete jeweils um ein Mitglied, höchstens jedoch auf 12 Mitglieder. § 8 Abs. 2 letzter Satz, Abs. 3 und Abs. 4 ist anzuwenden.
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, dass eine Bedienstete oder ein Bediensteter, die oder der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
@@ -710,6 +710,12 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 - 1. zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige neue Bezirkspolizeikommandantin oder der jeweilige neue Bezirkspolizeikommandant ist,
 - 2. neu geschaffene Arbeitsplätze, die nicht mit einer oder einem Bediensteten aus dem Zuständigkeitsbereich der bisherigen Dienststellenausschüsse besetzt werden, als demjenigen Dienststellenteil angehörig gelten, für den der an diesem Dienstort bisher zuständige Dienststellenausschuss zuständig war.
 (3) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum Zeitpunkt der Zusammenlegung der politischen Bezirke Judenburg und Knittelfeld, Bruck an der Mur und Mürzzuschlag, Feldbach und Bad Radkersburg sowie Fürstenfeld und Hartberg bei den betroffenen Bezirksverwaltungsbehörden eingerichteten Dienststellenausschüsse für die Landeslehrerinnen und Landeslehrer für allgemeinbildende Pflichtschulen in ihrem bisherigen Wirkungsbereich aufrecht.
+
+## § 42h
+<!-- {"label":"§ 42h","id":"NOR40149961","since":"2013-05-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+
+**Weiterführung der Geschäfte bei der Datenschutzkommission**
+§ 42h. Bis 31. Dezember 2013 erstreckt sich die Zuständigkeit des beim Bundeskanzleramt am 30. April 2013 eingerichteten Dienststellenausschusses auch auf die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Datenschutzkommission.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40109125","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
