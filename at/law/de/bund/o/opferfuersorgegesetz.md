@@ -71,10 +71,10 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (2) Die Bestimmungen der §§ 11a, 14, 18, 19 bis 22, 32, 35a, 46b, 49, 51 bis 54a, 55a bis 55c, 61, 62, 64, 91a, 113 und 113a Abs. 8 und 9 des Kriegsopferversorgungsgesetzes 1957 sind sinngemäß anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40136924","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40149288","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
 
 **Anmeldung und Verfahren.**
-§ 3. (1) (Verfassungsbestimmung) Die Angelegenheiten dieses Bundesgesetzes können unmittelbar von Bundesbehörden besorgt werden.
+§ 3. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 59/2013)
 (2) Der Antrag auf Ausstellung einer Amtsbescheinigung oder eines Opferausweises sowie auf orthopädische Versorgung (§ 32 KOVG 1957) und Sterbegeld (§ 12a) ist beim Bundesamt für Soziales und Behindertenwesen einzubringen. Von Personen, die ihren dauernden Aufenthalt im Ausland haben, ist der Antrag bei der österreichischen Vertretungsbehörde, in deren Bereich der Antragsteller seinen Aufenthalt hat, oder beim Bundesamt für Soziales und Behindertenwesen einzubringen. Der Antragsteller hat die Voraussetzungen nach § 1 nachzuweisen.
 (3) Zugleich mit einem Antrag nach Abs. 2 können auch andere Ansprüche nach diesem Bundesgesetz beim Bundesamt für Soziales und Behindertenwesen geltend gemacht werden, soweit die Entscheidung über diese Ansprüche dem Bundesamt für Soziales und Behindertenwesen zusteht.
 (4) Über Anträge nach Abs. 2 und 3 entscheidet in erster Instanz das Bundesamt für Soziales und Behindertenwesen, in zweiter Instanz der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
@@ -583,15 +583,6 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (15) Die §§ 3 Abs. 2 bis 4, 4 Abs. 1 und 3, 11b Abs. 2, 11c Abs. 1 und 2, Abs. 4 erster Satz sowie die Überschrift zu § 11 c, 13d Abs. 1 bis 3, 15 Abs. 4, 15a Abs. 2 und 3, 17 Abs. 1 vierter Satz und 18 Abs. 16 bis 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2012 treten mit 1. April 2012 in Kraft.
 (16) (Verfassungsbestimmung) § 3 Abs. 1 tritt mit Ablauf des Monats der Kundmachung des Bundesgesetzes BGBl. I Nr. 59/2013 außer Kraft.
 (17) Die §§ 2 Abs. 2, 3 Abs. 4, 3a samt Überschrift, 13d Abs. 4 und 5, 15a Abs. 1 und 3, 16 Abs. 1 und 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
-
-## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12161947","since":"1947-09-02"} -->
-
-**ARTIKEL I.**
-**(Verfassungsbestimmung.)**
-**(Anm.: aus BGBl. Nr. 77/1957, zu BGBl. Nr. 183/1947)**
-(1) Angelegenheiten der Fürsorge für die Opfer des Kampfes für ein freies, demokratisches Österreich und die Opfer der politischen Verfolgung sind in Gesetzgebung und Vollziehung auch in den Belangen Bundessache, in denen nicht schon auf Grund bestehender bundesverfassungsgesetzlicher Vorschriften die Zuständigkeit des Bundes zur Gesetzgebung und Vollziehung gegeben ist.
-(2) Die Bestimmungen des Abs. 1 treten rückwirkend mit dem 2. September 1947 in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160965","since":"1984-06-01"} -->
