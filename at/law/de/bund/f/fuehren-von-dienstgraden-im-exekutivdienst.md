@@ -13,10 +13,10 @@ language_status: "official"
 # Führen von Dienstgraden im Exekutivdienst
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40113676","since":"2010-01-01","amended_by":"BGBl. II Nr. 458/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40150366","since":"2013-05-08","amended_by":"BGBl. II Nr. 122/2013"} -->
 
 § 1. (1) Für die Beamten des Exekutivdienstes des Wachkörpers Bundespolizei sind folgende Dienstgrade vorgesehen:
-  - a. in der Verwendungsgruppe E1
+- a. in der Verwendungsgruppe E1
 | Funktionsgruppe | vorgesehener Dienstgrad | Kurzbezeichnung |
 | 12 | General | Gl |
 | 11 | Generalmajor | GenMjr |
@@ -31,7 +31,7 @@ language_status: "official"
 | 2 | Oberleutnant | Oblt |
 | 1 | Oberleutnant | Oblt |
 | Grundlaufbahn | Leutnant | Lt |
-  - b. in der Verwendungsgruppe E2a
+- b. in der Verwendungsgruppe E2a
 | Funktionsgruppe | vorgesehener Dienstgrad | Kurzbezeichnung |
 | 7 | Chefinspektor | ChefInsp |
 | 6 | Chefinspektor | ChefInsp |
@@ -41,18 +41,18 @@ language_status: "official"
 | 2 | Bezirksinspektor | BezInsp |
 | 1 | Gruppeninspektor | GrInsp |
 | Grundlaufbahn | Gruppeninspektor | GrInsp |
-  - c. in der Verwendungsgruppe E2b
+- c. in der Verwendungsgruppe E2b
 | Gehaltsstufe | vorgesehener Dienstgrad | Kurzbezeichnung |
 | ab 12 | Gruppeninspektor | GrInsp |
-| 4 - 11 | Revierinspektor | RevInsp |
+| 4 – 11 | Revierinspektor | RevInsp |
 | 1-3 | Inspektor | Insp |
-  - d. in der Verwendungsgruppe E2c
+- d. in der Verwendungsgruppe E2c
 | vorgesehener Dienstgrad | Kurzbezeichnung |
 | Aspirant | Asp |
 (1a) Abweichend von Abs. 1 führen Beamte des Exekutivdienstes der Verwendungsgruppe E1 in den ersten drei Monaten nach der Überstellung in die Verwendungsgruppe E1 unabhängig von der Funktionsgruppe den Dienstgrad Leutnant.
 (2) Beamtinnen des Exekutivdienstes führen die Dienstgrade, soweit dies sprachlich möglich ist, in der weiblichen Form.
 (2a) Beamte des Exekutivdienstes in der Verwendungsgruppe E1 in der Grundlaufbahn oder in der Funktionsgruppe 2, 3, 4 oder 6 sind nach einer durchgehenden dauernden Verwendung von mehr als fünf Jahren auf demselben oder einem spartengleichen Arbeitsplatz zum Führen des für die nächsthöhere Funktionsgruppe vorgesehenen Dienstgrades berechtigt. Diese Berechtigung steht jedem Bediensteten für denselben Arbeitsplatz nur einmal zu.
-(3) Wird Beamten des Exekutivdienstes ein Arbeitsplatz zugewiesen, auf dem sie einen niedrigeren Dienstgrad als den bisherigen zu führen hätten, ist der bisherige höhere Dienstgrad weiter zu führen, es sei denn, dass sie die Gründe hierfür selbst zu vertreten haben.
+(3) Wird Beamten des Exekutivdienstes ein Arbeitsplatz zugewiesen, auf dem sie einen niedrigeren Dienstgrad als den bisherigen zu führen hätten, ist der bisherige höhere Dienstgrad weiter zu führen, es sei denn, dass sie die Gründe hierfür selbst zu vertreten haben. Sind die Gründe vom Beamten selbst zu vertreten, kann die Führung des bisherigen Dienstgrades gestattet werden, wenn der bisherige Dienstgrad in einem angemessenen Verhältnis zum nunmehr dem Beamten zugewiesenen Arbeitsplatz steht, an der Weiterführung ein im Zusammenhang mit dem Dienst bestehendes berechtigtes Interesse des Beamten gegeben ist und keine sonstigen dienstlichen Interessen einer Weiterführung entgegenstehen.
 (4) Beamten des Exekutivdienstes der Verwendungsgruppe E2b gebührt der in Abs. 1 vorgesehene Dienstgrad „Revierinspektor“ jedenfalls erst nach einer im Exekutivdienst tatsächlich zurückgelegten Gesamtdienstzeit von 6 Jahren.
 (5) War ein Beamter gemäß des § 145a Abs. 2a und Abs. 3 BDG in der Fassung vor der 2. Dienstrechts-Novelle 2003, BGBl. I Nr. 130/2003, aufgrund seiner Funktion zur Führung einer höheren Verwendungsbezeichnung oder eines höheren Amtstitels berechtigt, als sich dies nach dieser Verordnung ergibt, führt der Beamte diesen (höheren) Amtstitel als Dienstgrad so lange weiter, bis nach den Bestimmungen dieser Verordnung ein allfälliger höherer Dienstgrad erworben wird. Abs. 3 gilt. Die vorstehenden Bestimmungen sind mit der Maßgabe anzuwenden, dass für Wachebeamten der Verwendungsgruppe W1 die Bestimmungen für Exekutivbedienstete der Verwendungsgruppe E1 und für Wachebeamten der Verwendungsgruppe W2 die Bestimmungen für Exekutivbedienstete der Verwendungsgruppen E2a und E2b gelten.
 (6) War ein Beamter zum Zeitpunkt des Inkrafttretens dieser Verordnung zur Führung des Amtstitels „Oberinspektor“ berechtigt, führt der Beamte diesen Amtstitel als Dienstgrad so lange weiter, bis nach den Bestimmungen dieser Verordnung ein allfälliger höherer Dienstgrad erworben wird. Abs. 3 gilt sinngemäß.
@@ -82,8 +82,9 @@ language_status: "official"
 § 4. Soweit in dieser Verordnung geschlechtsspezifische Ausdrücke verwendet werden, beziehen sich diese auf Frauen wie Männer gleichermaßen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40142542","since":"2012-09-26","amended_by":"BGBl. II Nr. 315/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40150367","since":"2013-05-08","amended_by":"BGBl. II Nr. 122/2013"} -->
 
 § 5. (1) Diese Verordnung tritt am 2. Juli 2005 in Kraft.
 (2) § 1 Abs. 1a und 2a in der Fassung der Verordnung BGBl. II Nr. 458/2009 tritt mit 1. Jänner 2010 in Kraft.
 (3) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 315/2012 tritt mit 1. Oktober 2012 in Kraft.
+(4) § 1 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 122/2013 tritt mit dem der Kundmachung dieser Verordnung folgenden Tag in Kraft.
