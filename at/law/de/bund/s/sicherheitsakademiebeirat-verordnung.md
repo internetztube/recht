@@ -13,23 +13,22 @@ language_status: "official"
 # Sicherheitsakademiebeirat-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40016401","since":"2001-02-07"} -->
+<!-- {"label":"§ 1","id":"NOR40150364","since":"2013-05-08","amended_by":"BGBl. II Nr. 121/2013"} -->
 
 **Aufgaben**
-§ 1. (1) Dem Sicherheitsakademiebeirat (im folgenden “Beirat”) obliegt die Beratung des Direktors der Sicherheitsakademie (im folgenden “Direktor”).
+§ 1. (1) Dem Sicherheitsakademiebeirat (im folgenden ,,Beirat”) obliegt die Beratung des Direktors der Sicherheitsakademie (im folgenden ,,Direktor”).
 (2) Der Beirat kann Empfehlungen insbesondere hinsichtlich folgender Gegenstände erstatten:
 - 1. der methodischen, inhaltlichen und zeitlichen Gestaltung von Lehrgängen;
 - 2. der Einführung neuer Lehrgänge;
 - 3. Maßnahmen zur Sicherstellung der einheitlichen Beurteilung von Prüfungsleistungen;
 - 4. der Förderung der Kooperation mit anderen Bildungs- und Forschungseinrichtungen.
 (3) Der Bundesminister für Inneres hat den Beirat in folgenden Angelegenheiten zu hören:
-- 1. bei der Bestellung und Abberufung des Direktors und dessen Vertreters;
+- 1. bei der Bestellung und Abberufung des Direktors und dessen Vertreters sowie der Leitung einer Untergliederung der Sicherheitsakademie;
 - 2. bei der Erlassung von Verordnungen, die den Zugang zur Ausbildung und die Durchführung einzelner Lehrgänge, Seminare und Schulungen regeln.
 (4) Der Direktor hat den Beirat in folgenden Angelegenheiten zu hören:
 - 1. bei der Gestaltung und Einführung von Lehrangeboten;
-- 2. bei der Bestellung und Abberufung der administrativen Leitung der Akademie und der hauptberuflich Vortragenden;
-- 3. in grundsätzlichen Fragen der Kooperation mit anderen Bildungs- und Forschungseinrichtungen;
-- 4. bei der Bestimmung von Forschungsschwerpunkten.
+- 2. in grundsätzlichen Fragen der Kooperation mit anderen Bildungs- und Forschungseinrichtungen;
+- 3. bei der Bestimmung von Forschungsschwerpunkten.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40016402","since":"2001-02-07"} -->
@@ -93,3 +92,9 @@ language_status: "official"
 
 **Geschäftsführung**
 § 9. Der Vorsitzende führt die Geschäfte des Beirats. Hiezu sind ihm vom Bundesminister für Inneres das erforderliche Personal und die Sachmittel zur Verfügung zu stellen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40150365","since":"2013-05-08","amended_by":"BGBl. II Nr. 121/2013"} -->
+
+**Inkrafttreten**
+§ 10. § 1 Abs. 3 und 4 in der Fassung BGBl. II Nr. 121/2013 tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
