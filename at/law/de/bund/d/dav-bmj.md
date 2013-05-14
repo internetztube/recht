@@ -79,10 +79,11 @@ oder „Dienstwaffenträgerin“ oder „Gerichtsvollzieher (§§ 24 ff Exekutio
 § 7. Der Dienstausweis eines Gerichtsvollziehers oder einer Gerichtsvollzieherin ersetzt den Gerichtsvollzieherausweis und das Abzeichen gemäß § 41 der Geschäftsordnung für die Gerichte I. und II. Instanz, BGBl. Nr. 264/1951.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40101453","since":"2008-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40150675","since":"2013-05-14","amended_by":"BGBl. II Nr. 127/2013"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 8. (1) Diese Verordnung tritt mit Wirksamkeit vom 1. September 2008 in Kraft.
+(1a) § 7a samt Überschrift, die geänderte Bezeichnung der bisherigen Anlage als ‚Anlage 1‘ sowie die neuen Anlagen 2, 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 127/2013 treten mit Wirksamkeit vom 1. Juni 2013 in Kraft.
 (2) Die herkömmlichen Dienstausweise (graues Formular) verlieren mit Ablauf des 31. Dezember 2008 ihre Gültigkeit, sofern nicht von der Dienstbehörde der Vermerk „im Ruhestand“ angebracht worden ist. Die mit diesem Vermerk versehenen Dienstausweise (graues Formular) dienen nur mehr dem Nachweis der Identität des Inhabers/der Inhaberin.
 
 ## Anl. 1
