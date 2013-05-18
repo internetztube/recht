@@ -13,7 +13,7 @@ language_status: "official"
 # Ersatz von Prüfungsgebieten der Berufsreifeprüfung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115238","since":"2010-02-02","amended_by":"BGBl. II Nr. 39/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40150766","since":"2013-05-18","amended_by":"BGBl. II Nr. 129/2013"} -->
 
 § 1. Die Prüfung gemäß § 3 Abs. 1 Z 3 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, entfällt für Personen, die eine der folgenden Prüfungen erfolgreich abgelegt haben:
 - 1. Bereich Englisch:
@@ -24,10 +24,12 @@ language_status: "official"
   - e) Vantage-Business English Certificate (BEC),
   - f) TELC English, die dem Niveau B2 entsprechen,
   - g) SLP – Prüfungsbestätigung des Sprachinstitutes des Bundesheeres in der lebenden Fremdsprache Englisch mit dem Ergebnis von 2+/2+/2+/2+ bis zu 3/3/3/3,
+  - h) First Certificate in English (FCE),
 - 2. Bereich Französisch:
   - a) Diplôme de Français Professionnel (DFP) Affaires B2,
   - b) Diplôme de Français des Affaires (DFA 2) B2,
   - c) Diplôme d’études en langue française (DELF) B2,
+  - d) Diplome de francais des affaires – DFA 1,
 - 3. Bereich Italienisch:
   - a) Certificato di Conoscenza della Lingua Italiana, Niveau 5,
   - b) Certificato della Lingua Italiana Dante Alighieri Professionale 3 (CLIDA P3),
@@ -35,10 +37,12 @@ language_status: "official"
   - d) Certificato della Lingua Italiana Dante Alighieri Turistico-Commerciale (CLIDA TC),
   - e) Progetto Lingua Italiana Dante Alighieri (PLIDA B2),
   - f) Certificato di Lingua Italiana – livello 3 (CELI 3),
+  - g) certificato di lingua italiana – CELI 2,
+  - h) certificato di italiano commerciale, livello intermedio – CIC 1,
 - 4. Bereich Spanisch: Diplomas de Espanol como Lengua Extranjera, Nivel Intermedio (DELE B2).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40115239","since":"2010-02-02","amended_by":"BGBl. II Nr. 39/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40150767","since":"2013-05-18","amended_by":"BGBl. II Nr. 129/2013"} -->
 
 § 2. Die Prüfung gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, entfällt für Personen, die eine der folgenden Prüfungen erfolgreich abgelegt haben:
 - 1. Abschlussprüfung an Werkmeisterschulen gemäß § 59 Abs. 2a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962,
@@ -49,20 +53,23 @@ language_status: "official"
   - b) Fachakademie für Angewandte Informatik – Schwerpunkt Software-Entwicklung,
   - c) Fachakademie für Angewandte Informatik – Schwerpunkt System-Administration,
   - d) Fachakademie für Automatisierungstechnik,
-  - e) Fachakademie für Fertigungstechnik,
-  - f) Fachakademie für Fertigungstechnik/Produktionsmanagement,
-  - g) Fachakademie für Handel,
-  - h) Fachakademie für Hochbau,
-  - i) Fachakademie für Holzbau, Design, Technologie und Betriebsmanagement,
-  - j) Fachakademie für Holzwirtschaft und -technologie,
-  - k) Fachakademie für Innenausbau/Raumgestaltung,
-  - l) Fachakademie für Konstruktion und Produktdesign,
-  - m) Fachakademie für Marketing,
-  - n) Fachakademie für Marketing Management,
-  - o) Fachakademie für Medieninformatik,
-  - p) Fachakademie für Medieninformatik und Mediendesign,
-  - q) Fachakademie für Rechnungswesen/Controlling,
-  - r) Fachakademie für Umweltschutz,
+  - e) Fachakademie für Elektroenergietechnik – Schwerpunkt Gebäudeenergieeffizienz/ Ökoenergietechnik,
+  - f) Fachakademie für Fertigungstechnik,
+  - g) Fachakademie für Fertigungstechnik/Produktionsmanagement,
+  - h) Fachakademie für Handel,
+  - i) Fachakademie für Hochbau,
+  - j) Fachakademie für Holzbau, Design, Technologie und Betriebsmanagement,
+  - k) Fachakademie für Holzwirtschaft und -technologie,
+  - l) Fachakademie für Industrie-Informatik,
+  - m) Fachakademie für Innenausbau/Raumgestaltung,
+  - n) Fachakademie für Konstruktion und Produktdesign,
+  - o) Fachakademie für Marketing,
+  - p) Fachakademie für Marketing Management,
+  - q) Fachakademie für Medieninformatik,
+  - r) Fachakademie für Medieninformatik und Mediendesign,
+  - s) Fachakademie für Rechnungswesen/Controlling,
+  - t) Fachakademie für Spritzgusstechnik/Automation,
+  - u) Fachakademie für Umweltschutz,
 - 5. erfolgreiche Abschlussprüfung von vierjährigen berufsbildenden mittleren Schulen, sofern im Rahmen der Prüfung eine Abschlussarbeit absolviert wurde,
 - 6. (Anm.: aufgehoben durch BGBl. II Nr. 39/2010)
 - 7. a) Befähigungsprüfung für Kindergärtnerinnen bzw. Kindergärtnerinnen und Horterzieherinnen an einer Bildungsanstalt für Kindergärtnerinnen gemäß Verordnung des Bundesministers für Unterricht und Kunst vom 18. Feber 1975 über die Befähigungsprüfung in den Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher, BGBl. Nr. 120/1975,
@@ -132,7 +139,7 @@ language_status: "official"
     - - für Wagner gemäß BGBl. Nr. 181/1989,
     - - für Zentralheizungsbauer gemäß BGBl. Nr. 880/1984,
   - d) die nach dem 1. Februar 2004 nach der gemäß § 20 der Gewerbeordnung 1994, BGBl. Nr. 194 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2004, erlassenen und im Internet kundgemachten Prüfungsordnung absolviert wurde,
-  - e) die nach der von der zuständigen Fachorganisation oder der Wirtschaftskammer Österreich gemäß den §§ 21 und 22a der Gewerbeordnung 1994, BGBl. Nr. 194 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2004, verordneten und im Internet kundgemachten Prüfungsordnung absolviert wurde und durch die Vorlage des Meisterprüfungszeugnisses in folgenden Handwerken nachgewiesen wird:
+  - e) die nach der von der zuständigen Fachorganisation oder der Wirtschaftskammer Österreich gemäß den §§ 21 und 22a der Gewerbeordnung 1994, BGBl. Nr. 194 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2004 sowie in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2008, verordneten und im Internet kundgemachten Prüfungsordnung absolviert wurde und durch die Vorlage des Meisterprüfungszeugnisses in folgenden Handwerken nachgewiesen wird:
     - - Augenoptik,
     - - Bäcker,
     - - Bandagisten,
@@ -150,6 +157,7 @@ language_status: "official"
     - - Floristen,
     - - Friseur und Perückenmacher (Stylist),
     - - Gärtner,
+    - - Getreidemüller,
     - - Glasbläser und Glasinstrumentenerzeugung,
     - - Glaser, Glasbeleger und Flachglasschleifer,
     - - Gold- und Silberschmiede,
@@ -276,15 +284,29 @@ language_status: "official"
   - - für das Gewerbe der Inkassoinstitute gemäß BGBl. Nr. 490/1993,
   - - für das Gewerbe der Kosmetiker (Schönheitspflege) gemäß BGBl. Nr. 29/1996,
   - - für das gebundene Gewerbe der Masseure gemäß BGBl. Nr. 618/1993,
-  - - für das Waffengewerbe gemäß § 10 der Verordnung BGBl. II Nr. 51/1998,
+- - für das Waffengewerbe gemäß § 10 der Verordnung BGBl. II Nr. 51/1998,
+- 9b. Befähigungsprüfung
+  - a) für das reglementierte Gewerbe der Arbeitsvermittler gemäß der am 30.1.2004 im Internet unter der Internetadresse www.WKO.at kundgemachten Arbeitsvermittlungs-Befähigungsprüfungsordnung der Wirtschaftskammer Österreich,
+  - b) für das Gewerbe der Arbeitskräfteüberlassung gemäß der am 30. Jänner 2004 im Internet unter der Internetadresse www.WKO.at kundgemachten Arbeitskräfteüberlassungs-Prüfungsordnung des allgemeinen Fachverbandes des Gewerbes,
+  - c) für das Gewerbe der Berufsdetektive gemäß der am 30. Jänner 2004 im Internet unter der Internetadresse www.WKO.at kundgemachten Berufsdetektive-Prüfungsordnung des allgemeinen Fachverbandes des Gewerbes,
+  - d) für das Gewerbe der Bestatter gemäß der am 30. Jänner 2004 im Internet unter der Internetadresse www.WKO.at kundgemachten Bestattungs-Prüfungsordnung des Fachverbandes der Bestattung,
+  - e) für das Gewerbe der Drogisten gemäß der am 20.10.2003 im Internet unter der Internetadresse www.WKO.at kundgemachten Drogistengewerbe-Befähigungsprüfungsordnung des Bundesgremiums des Handels mit Arzneimitteln, Drogerie- und Parfümeriewaren sowie Chemikalien und Farben der Wirtschaftskammer Österreich,
+  - f) für das Gewerbe der Fußpfleger gemäß der am 26.01.2004 im Internet unter der Internetadresse www.WKO.at kundgemachten Verordnung der Bundesinnung der Fußpfleger, Kosmetiker und Masseure über die Prüfung für das reglementierte Gewerbe der Fußpflege,
+  - g) für das Gewerbe der Inkassoinstitute gemäß der am 31.1.2004 sowie am 17. November 2005 im Internet unter der Internetadresse www.WKO.at kundgemachten Inkassoinstitute-Befähigungsprüfungsordnung der Wirtschaftskammer Österreich,
+  - h) für das Gewerbe der Kosmetiker (Schönheitspflege) gemäß der am 26.01.2004 im Internet unter der Internetadresse www.WKO.at kundgemachten Verordnung der Bundesinnung der Fußpfleger, Kosmetiker und Masseure über die Prüfung für das reglementierte Gewerbe der Kosmetik (Schönheitspflege),
+  - i) für das gebundene Gewerbe der Masseure gemäß der am 26.01.2004 im Internet unter der Internetadresse www.WKO.at kundgemachten Verordnung der Bundesinnung der Fußpfleger, Kosmetiker und Masseure über die Prüfung für das reglementierte Gewerbe der Massage,
+  - j) für das Waffengewerbe gemäß der am 30.1.2004 im Internet unter der Internetadresse www.WKO.at kundgemachten Waffengewerbe-Befähigungsprüfungsordnung der Wirtschaftskammer Österreich,
 - 10. Fachprüfung “Steuerberater” gemäß BGBl. I Nr. 58/1999,
 - 11. Fachprüfung “Selbständiger Buchhalter” gemäß BGBl. I Nr. 58/1999,
 - 12. Fachprüfung “Wirtschaftsprüfer” gemäß BGBl. I Nr. 58/1999,
 - 13. Bilanzbuchhalterprüfung gemäß
   - a) § 1 Z 1 der Buchhalter-Befähigungsnachweisverordnung, BGBl. II Nr. 399/1999, in der jeweils geltenden Fassung, oder
   - b) §§ 1 bis 23 des Bilanzbuchhaltungsgesetzes, BGBl. I Nr. 161/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2008,
-- 14. Diplomprüfung an Schulen für Sozialbetreuungsberufe mit Öffentlichkeitsrecht, die gemäß dem mit GZ BMBWK-21.635/0003-III/3a/2006 erlassenen und im Verordnungsblatt für die Dienstbereiche der Bundesministerien für Unterricht, Kunst und Kultur und für Wissenschaft und Forschung im 5. Stück unter der Nr. 22/2007 kundgemachten Organisationsstatut geführt werden,
-- 15. nachstehende Zivilluftfahrt-Scheine gemäß § 1 der Verordnung des Bundesministers für Verkehr, Innovation und Technologie über das Zivilluftfahrt-Personal (Zivilluftfahrt-Personalverordnung 2006 – ZLPV 2006), BGBl. II Nr. 205/2006 in der Fassung der Verordnung BGBl. II Nr. 71/2009:
+- 14. Diplomprüfung an Schulen für Sozialbetreuungsberufe mit Öffentlichkeitsrecht, die gemäß dem mit
+  - - GZ BMBWK-21.635/0003-III/3a/2006 erlassenen und im Verordnungsblatt für die Dienstbereiche der Bundesministerien für Unterricht, Kunst und Kultur und für Wissenschaft und Forschung unter der Nr. 22/2007 kundgemachten,
+  - - GZ BMUKK-21.635/0014-III/3a/2010 erlassenen und im Verordnungsblatt für die Dienstbereiche der Bundesministerien für Unterricht, Kunst und Kultur und für Wissenschaft und Forschung unter der Nr. 102/2010 kundgemachten sowie
+  - - GZ BMUKK-21.635/0008-III/3a/2012 erlassenen und im Verordnungsblatt für die Dienstbereiche der Bundesministerien für Unterricht, Kunst und Kultur und für Wissenschaft und Forschung unter der Nr. 67/2012 kundgemachten Organisationsstatuten geführt werden,
+- 15. nachstehende Zivilluftfahrt-Scheine gemäß § 1 der Verordnung des Bundesministers für Verkehr, Innovation und Technologie über das Zivilluftfahrt-Personal (Zivilluftfahrt-Personalverordnung 2006 – ZLPV 2006), BGBl. II Nr. 205/2006 in der Fassung der Verordnungen BGBl. II Nr. 71/2009 sowie BGBl. II Nr. 260/2012:
   - a) Berufspilotenlizenz (Flugzeug),
   - b) Linienpilotenlizenz (Flugzeug),
   - c) Berufspilotenlizenz (Hubschrauber),
@@ -293,9 +315,10 @@ language_status: "official"
   - f) Teil-66 Lizenz für Freigabeberechtigtes Personal.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40115240","since":"2010-02-02","amended_by":"BGBl. II Nr. 39/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40150768","since":"2013-05-18","amended_by":"BGBl. II Nr. 129/2013"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. September 2000 in Kraft.
 (2) § 2 Z 3, 4, 8, 8a, 9, 9a, 12 und 13 sowie § 3 Abs. 3 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 371/2005 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (3) Prüfungskandidaten, die sich zur Berufsreifeprüfung bereits vor dem Zeitpunkt des In-Kraft-Tretens der Verordnung BGBl. II Nr. 371/2005 angemeldet haben, sind berechtigt, die Prüfung gemäß dieser Verordnung in der zum Zeitpunkt der Anmeldung zur Berufsreifeprüfung geltenden Fassung abzulegen.
 (4) § 1 sowie § 2 Z 4, 13, 14 und 15 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 39/2010 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 2 Z 6 außer Kraft.
+(5) § 1 Z 1 lit. h, Z 2 lit. d, Z 3 lit. g und h sowie § 2 Z 4, Z 8 lit. e, Z 9b, Z 14 und Z 15 in der Fassung der Verordnung BGBl. II Nr. 129/2013 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
