@@ -31,46 +31,46 @@ language_status: "official"
 Die im Fahrdienst tätigen Personen haben bei jeder Fahrt einen Abdruck dieser Verordnung mitzuführen und auf Verlangen der Fahrgäste einen Abdruck dieser Verordnung vorzulegen. Diesen Abdruck der Verordnung hat der Gewerbeinhaber dem Lenker zur Verfügung zu stellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40008338","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
+<!-- {"label":"§ 3","id":"LBG40014456","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
 
 **§ 3**
-(1) Dem Lenker eines Fahrzeuges ist untersagt, im Fahrdienst während der Fahrt zu rauchen.
+(1) Dem Lenker eines Fahrzeuges ist untersagt, im Fahrdienst während der Fahrt zu rauchen. Auch den Fahrgästen ist das Rauchen im Fahrzeug nicht gestattet.
 (2) Bei Schülertransporten ist in den hiefür verwendeten Fahrzeugen das Rauchen nicht gestattet.
 (3) An den für Transporte von Schülerinnen oder Schülern verwendeten Personenkraftwagen muss vorne und hinten am Fahrzeug je eine gelbrote, quadratische Tafel aus rückstrahlendem Material von 400 mm Seitenlänge mit einer 30 mm breiten schwarzen Umrandung angebracht sein, die in der Mitte die im Verkehrszeichen nach § 50 Z 12 StVO 1960, BGBl. Nr. 159, zuletzt geändert durch das Gesetz BGBl. I Nr. 152/2006, ersichtliche Darstellung mit einer Höhe von 200 mm zeigt. Bei anderen als Transporten von Schülerinnen oder Schülern sind die Tafeln abzudecken oder zu entfernen. Bei Leerfahrten im Rahmen von Transporten von Schülerinnen oder Schülern müssen die Tafeln nicht abgedeckt oder entfernt werden.
 (4) Der Lenker eines Transports von Schülerinnen oder Schülern hat die Alarmblinkanlage einzuschalten, wenn das Fahrzeug stillsteht und Schülerinnen oder Schüler ein- oder aussteigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40008339","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
+<!-- {"label":"§ 4","id":"LBG40014457","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
 
 **§ 4**
-(1) Personen, die im Fahrzeug rauchen, obwohl das Fahrzeug auf den Außentüren als „Nichtraucher-Taxi” deutlich gekennzeichnet ist, können von der Beförderung ausgeschlossen werden.
-(2) Tiere, die den Fahrbetrieb stören, das Fahrzeug verschmutzen oder nicht ordnungsgemäß verwahrt sind, können von der Beförderung ausgeschlossen werden.
+Tiere, die den Fahrbetrieb stören, das Fahrzeug verschmutzen oder nicht ordnungsgemäß verwahrt sind, können von der Beförderung ausgeschlossen werden. Für besonders ausgebildete Hunde, die den Fahrbetrieb nicht stören, besteht Beförderungspflicht, wenn die zu befördernde Person auf die Begleitung eines besonders ausgebildeten Hundes (zB Blindenführhund) angewiesen ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40008340","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
+<!-- {"label":"§ 5","id":"LBG40014458","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
 
 **II. Besondere Bestimmungen für Taxigewerbe**
 **1. Abschnitt Fahrzeuge**
 **§ 5**
-Im Taxigewerbe dürfen nur Fahrzeuge in Verwendung genommen werden, wenn von der zuständigen Fachgruppe für die Beförderungsgewerbe mit PKW bestätigt wird, dass sie auch den in den §§ 6 und 7 angeführten Voraussetzungen entsprechen.
+Im Taxigewerbe dürfen nur Fahrzeuge in Verwendung genommen werden, wenn von der zuständigen Fachgruppe für die Beförderungsgewerbe mit PKW bestätigt wird, dass sie auch den in den §§ 6 bis 8 angeführten Voraussetzungen entsprechen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40003146","since":"2002-09-01"} -->
+<!-- {"label":"§ 6","id":"LBG40014459","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
 
 **§ 6**
-Kraftfahrzeuge müssen mindestens vier Türen haben und dem Fahrgast ein bequemes Ein- und Aussteigen ermöglichen. Eine Schiebetür darf an Stelle zweier Türen angebracht werden.
+Taxifahrzeuge müssen eine Außenlänge (größte Länge) von mindestens 4 115 mm aufweisen mindestens vier Türen haben und dem Fahrgast ein bequemes Ein- und Aussteigen ermöglichen. Eine Schiebetür darf an Stelle zweier Türen angebracht werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40008341","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
+<!-- {"label":"§ 7","id":"LBG40014460","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
 
 **§ 7**
-Die Kraftfahrzeuge müssen eine Außenlänge (größte Länge) von mindestens 4 115 mm aufweisen.
+(1) Taxifahrzeuge müssen mit einer funktionierenden Klimaanlage ausgestattet sein.
+(2) Taxifahrzeuge müssen mindestens der Emissionsnorm Euro 5 im Sinne der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates vom 20. Juni 2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, entsprechen. Ausgenommen davon sind Elektrofahrzeuge, Hybridfahrzeuge und mit Erdgas betriebene Fahrzeuge.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40003148","since":"2002-09-01"} -->
+<!-- {"label":"§ 8","id":"LBG40014461","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
 
 **§ 8**
-(1) Taxifahrzeuge müssen durch ein auf dem Fahrzeugdach angebrachtes, ausreichend beleuchtbares, gut sichtbares Schild mit der Aufschrift „Taxi” gekennzeichnet sein. Die Beleuchtung des Schildes muss mit weißem oder gelbem Licht erfolgen und darf nicht blenden. Das Schild ist bei Dunkelheit oder bei schlechter Sicht zu beleuchten.
+(1) Taxifahrzeuge müssen durch ein auf dem Fahrzeugdach angebrachtes, ausreichend beleuchtbares, gut sichtbares Schild mit der Aufschrift „Taxi” sowie durch ein Kennzeichen der Kennzeichenserie TX gekennzeichnet sein. Die Beleuchtung des Schildes muss mit weißem oder gelbem Licht erfolgen und darf nicht blenden. Das Schild ist bei Dunkelheit oder bei schlechter Sicht zu beleuchten.
 (2) Ist das Taxifahrzeug besetzt oder außer Betrieb, muss die Beleuchtung des Schildes ausgeschaltet sein.
 (3) Der Informationsgehalt des Schildes darf durch andere Aufschriften oder durch Bemalung nicht beeinträchtigt werden.
 (4) Auf Verlangen des Fahrgastes ist das Schild nach Abs. 1 abzunehmen
@@ -78,11 +78,11 @@ Die Kraftfahrzeuge müssen eine Außenlänge (größte Länge) von mindestens 4 
 - b) bei Fahrten außerhalb der Standortgemeinde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40008342","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
+<!-- {"label":"§ 9","id":"LBG40014462","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
 
 **§ 9**
-(1) Die Verwendung von Ersatzfahrzeugen ist nur vorübergehend und nur unter Einhaltung der in den §§ 6 und 7 angeführten Voraussetzungen hinsichtlich Größe, Ausstattung, Zustand und Kennzeichnung der Fahrzeuge erlaubt.
-(2) Die Kennzeichentafeln des auf den Gewerbetreibenden zugelassenen Taxifahrzeuges, an dessen Stelle ein Ersatzfahrzeug verwendet wird, sind im Ersatzfahrzeug mitzuführen und auf Verlangen den Organen der öffentlichen Straßenaufsicht vorzuweisen.
+(1) Die Verwendung von Ersatzfahrzeugen ist nur vorübergehend und nur unter Einhaltung der in den §§ 6 und 7 angeführten Voraussetzungen erlaubt.
+(2) Die Kennzeichentafeln des auf den Gewerbetreibenden zugelassenen Taxifahrzeuges, an dessen Stelle ein Ersatzfahrzeug verwendet wird, sind im Ersatzfahrzeug mitzuführen und auf Verlangen den Organen der öffentlichen Straßenaufsicht vorzuweisen. Auch das Ersatzfahrzeug ist durch ein Schild im Sinne des § 8 zu kennzeichnen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40003150","since":"2002-09-01"} -->
@@ -103,12 +103,13 @@ Im Fahrzeuginneren sind der Name und der Standort des Gewerbetreibenden sowie da
 Der Platz der Unterbringung des Verbandzeuges ist deutlich zu kennzeichnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40003153","since":"2002-09-01"} -->
+<!-- {"label":"§ 13","id":"LBG40014463","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
 
 **2. Abschnitt Fahrbetrieb**
 **§ 13**
 (1) Für das Taxigewerbe besteht innerhalb von Gemeinden, in denen Tarife festgesetzt sind, Beförderungspflicht, sofern nicht Bestimmungen der Betriebsordnung für den nichtlinienmäßigen Personenverkehr des Bundes oder dieser Verordnung einen Ausschluss von der Beförderung vorsehen. Eine Beförderungspflicht besteht ferner dann nicht, wenn im Einzelfall durch die Erfüllung des Auftrages gegen eine sonstige Rechtsvorschrift verstoßen würde.
 (2) Hat der Taxilenker bei Erhalt seines Fahrauftrages oder während der Fahrt hinsichtlich der Sicherheit etwa im Hinblick auf die Tageszeit, das Fahrziel oder die Fahrtstrecke Bedenken, so kann er die Beförderung oder Weiterbeförderung ablehnen.
+(3) Ein Auffahren und Anwerben von Fahrgästen ist, ausgenommen bei der Verwendung eines Ersatzfahrzeuges unter den Voraussetzungen des § 9, nur mit Taxifahrzeugen mit einem Kennzeichen mit der Kennzeichenserie TX erlaubt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40003154","since":"2002-09-01"} -->
@@ -196,17 +197,18 @@ Andere Personen, ausgenommen bei platzweiser Vergabe der Sitzplätze, oder Tiere
 Übertretungen von Bestimmungen dieser Verordnung sind als Verwaltungsübertretungen nach § 15 Abs. 1 Z 5 des Gelegenheitsverkehrs-Gesetzes zu bestrafen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40008347","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
+<!-- {"label":"§ 25","id":"LBG40014464","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
 
 **VI. Schlussbestimmungen**
 **§ 25**
 (1) Diese Verordnung tritt mit 1. September 2002 in Kraft. Mit Inkrafttreten dieser Verordnung tritt die Burgenländische Betriebsordnung für den nichtlinienmäßigen Personenverkehr 1994, LGBl. Nr. 28/1994, außer Kraft.
-(2) § 7 in der Fassung der Novelle LGBl. Nr. 25/2008 gilt nicht für vor dem 1. Juli 2008 zum Verkehr zugelassene Kraftfahrzeuge.
+(2) § 7 in der Fassung der Novelle LGBl. Nr. 31/2013 gilt nicht für Kraftfahrzeuge, die vor dem Inkrafttreten der Novelle als Taxi oder Mietwagen zum Verkehr zugelassen wurden oder für die zu diesem Zeitpunkt bereits eine verbindliche Bestellung oder ein abgeschlossener Kauf- oder Leasingvertrag vorlag.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40008348","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
+<!-- {"label":"§ 26","id":"LBG40014465","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
 
 **§ 26**
 **Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
 (1) Diese Rechtsvorschrift wurde einem Informationsverfahren im Sinne der Richtlinie 98/34/EG des Europäischen Parlamentes und des Rates über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welche das Verfahren nach der Richtlinie 83/189/EWG, Abl. Nr. L 204 vom 21. Juli 1998, S. 37, in der Fassung der Richtlinie 98/48/EG des Europäischen Parlamentes und des Rates vom 20. Juli 1998 zur Änderung der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften Abl. Nr. L 217 vom 5. August 1998, S. 18, kodifiziert, unterzogen (Notifikationsnummer 2001/481/A).
 (2) § 3 Abs. 2, 3 und 4, § 4 Abs. 2, §§ 5, 7, 9, 18 Abs. 1, § 22 Abs. 1, § 23 Abs. 2, §§ 24 und 25 Abs. 2 in der Fassung der Novelle LGBl. Nr. 25/2008 wurden unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21. 07. 1998 S. 37, in der Fassung der Richtlinien 98/48/EG, ABl. Nr. L 217 vom 05. 08. 1998 S. 18, und 2006/96/EG, ABl. Nr. L 363 vom 20. 12. 2006 S. 81, notifiziert (Notifikationsnummer 2007/561/A).
+(3) § 3 Abs. 1, §§ 4, 5, 6, 7, 8, 9 und 13 Abs. 3 in der Fassung der Novelle LGBl. Nr. 31/2013 wurden unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG vom 20. Juli 1998, ABl. Nr. L 217 vom 05.08.1998 S. 18, notifiziert (Notifikationsnummer 2012/0734/A).
