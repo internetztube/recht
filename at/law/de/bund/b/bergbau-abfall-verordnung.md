@@ -13,7 +13,7 @@ language_status: "official"
 # Bergbau-Abfall-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40117434","since":"2010-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40151007","since":"2013-05-23","amended_by":"BGBl. II Nr. 132/2013"} -->
 
 **Ziele**
 § 1. (1) Diese Verordnung dient
@@ -24,16 +24,17 @@ bei der Bewirtschaftung bergbaulicher Abfälle im Sinne des § 1 Z 27 MinroG.
 (2) Mit dieser Verordnung werden umgesetzt:
 - 1. die Richtlinie 2006/21/EG über die Bewirtschaftung von Abfällen aus der mineralgewinnenden Industrie und zur Änderung der Richtlinie 2004/35/EG, ABl. Nr. L 102 vom 11.04. 2006 S. 15,
 - 2. die Entscheidung 2009/337/EG über die Festlegung der Kriterien für die Einstufung von Abfallentsorgungseinrichtungen gemäß Anhang III der Richtlinie 2006/21/EG, ABl. Nr. L 102 vom 22.04.2009 S. 7,
-- 3. die Entscheidung 2009/359/EG zur Ergänzung der Begriffsbestimmung von „Inertabfälle“ gemäß Artikel 22 Absatz 1 Buchstabe f der Richtlinie 2006/21/EG, ABl. Nr. L 110 vom 01.05.2009 S. 46, und
-- 4. die Entscheidung 2009/360/EG zur Ergänzung der technischen Anforderungen für die Charakterisierung der Abfälle gemäß der Richtlinie 2006/21/EG, ABl. Nr. L 110 vom 01.05.2009 S. 48.
+- 3. die Entscheidung 2009/359/EG zur Ergänzung der Begriffsbestimmung von „Inertabfälle“ gemäß Artikel 22 Absatz 1 Buchstabe f der Richtlinie 2006/21/EG, ABl. Nr. L 110 vom 01.05.2009 S. 46,
+- 4. die Entscheidung 2009/360/EG zur Ergänzung der technischen Anforderungen für die Charakterisierung der Abfälle gemäß der Richtlinie 2006/21/EG, ABl. Nr. L 110 vom 01.05.2009 S. 48, und
+- 5. die Entscheidung 2009/335/EG über technische Leitlinien für die Festsetzung der finanziellen Sicherheitsleistung gemäß der Richtlinie 2006/21/EG, ABl. Nr. L 101 vom 21.04.2009 S. 25.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40117435","since":"2010-05-01"} -->
+<!-- {"label":"§ 2","id":"NOR40151008","since":"2013-05-23","amended_by":"BGBl. II Nr. 132/2013"} -->
 
 **Ausnahmen und Erleichterungen**
 § 2. (1) Diese Verordnung gilt, sofern Abs. 2 und 3 nichts anderes bestimmen, für die Bewirtschaftung von bergbauliche Abfällen; das sind Abfälle, die unmittelbar beim Aufsuchen (§ 1 Z 1 MinroG), Gewinnen (§ 1 Z 2 MinroG), Aufbereiten (§ 1 Z 3 MinroG) und Speichern (§ 1 Z 4 MinroG) mineralischer Rohstoffe anfallen.
 (2) Für nicht gefährliche Abfälle, die beim Aufsuchen mineralischer Rohstoffe anfallen, soweit es sich nicht um Öl oder Evaporite, ausgenommen Gips und Anhydrit, handelt, sowie für unverschmutzten Boden kann die Behörde Erleichterungen oder Ausnahmen von den Anforderungen dieser Verordnung zulassen, wenn gewährleistet ist, dass die Ziele des § 1 Abs. 1 erreicht werden.
-(3) § 5 Abs. 3 letzter Satz, Abs. 4 sowie 5 erster und letzter Satz gilt nicht
+(3) § 5 Abs. 3 vorletzter Satz und Abs. 4 gilt nicht.
 - 1. für Inertabfälle im Sinne der Entscheidung 2009/359/EG,
 - 2. für unverschmutzten Boden sowie
 - 3. für nicht gefährliche Abfälle, die keine Inertabfälle sind,
@@ -46,23 +47,23 @@ es sei denn, die bergbaulichen Abfälle werden in einer Abfallentsorgungsanlage 
 §3. Die Bestimmungen dieser Verordnung richten sich an Bergbauberechtigte; ist jedoch die Durchführung der Tätigkeit einem/einer Fremdunternehmer/-in (§1 Z21 MinroG) übertragen, dann an diesen/diese.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40117437","since":"2010-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR40151009","since":"2013-05-23","amended_by":"BGBl. II Nr. 132/2013"} -->
 
 **Abfallbewirtschaftungsplan Inhalt**
 § 4. Der gemäß § 117a MinroG aufzustellende Abfallbewirtschaftungsplan muss mindestens Folgendes enthalten:
 - 1. die Charakterisierung der bergbaulichen Abfälle nach Anhang II der Richtlinie 2006/21/EG in Verbindung mit der Entscheidung 2009/360/EG und die voraussichtlich während der Betriebsphase anfallende Gesamtmenge der bergbaulichen Abfälle,
 - 2. die Verfahren, bei denen diese bergbaulichen Abfälle entstehen, und jegliche Nachbehandlung, der diese unterzogen werden,
-- 3. Angaben über den Standort der Abfallentsorgungsanlage sowie eine Erhebung der Beschaffenheit der von der Abfallentsorgungsanlage betroffenen Oberfläche,
+- 3. Angaben über den Standort der Abfallentsorgungsanlage sowie eine Erhebung der Beschaffenheit des von der Abfallentsorgungsanlage belasteten Gebietes,
 - 4. die Beschreibung möglicher nachteiliger Auswirkungen auf die Umwelt und die menschliche Gesundheit durch die Ablagerung der bergbaulichen Abfälle und die zu treffenden Vorkehrungen zur Minimierung der Umweltauswirkungen, insbesondere durch verschmutztes Wasser, Sickerwasser, Wasser- und Winderosion, während des Betriebes und nach der Stilllegung unter Berücksichtigung der geologischen, hydrologischen und hydrogeologischen, seismischen und geotechischen Gegebenheiten des Standortes der Abfallentsorgungsanlage,
 - 5. die Maßnahmen zum Schutz von Gewässern, des Bodens und der Luft, insbesondere durch Überwachung der physikalischen und chemischen Stabilität der Abfallentsorgungsanlage, zB durch stets einsatzbereite Mess- und Überwachungsgeräte, regelmäßige Reinigung von Überlaufkanälen und -rinnen,
 - 6. die Kontroll- und Überwachungsmaßnahmen durch eine natürliche Person, die über die technischen Erfordernisse und Erfahrungen für die Überwachung und Inspektion der Abfallentsorgungsanlage verfügt,
 - 7. die Konzeption zur Stilllegung, einschließlich Wiedernutzbarmachung, Nachsorge und Überwachung,
-- 8. die Einstufung der Abfallentsorgungsanlage in Kategorie A gemäß den Kriterien nach Anhang III der Richtlinie 2006/21/EG in Verbindung mit der Entscheidung 2009/337/EG einschließlich der erforderlichen Informationen über die maßgeblichen Tatsachen und Gründe für die Einstufung,
+- 8. die Einstufung der Abfallentsorgungsanlage gemäß den Kriterien nach Anhang III der Richtlinie 2006/21/EG in Verbindung mit der Entscheidung 2009/337/EG einschließlich der erforderlichen Informationen über die maßgeblichen Tatsachen und Gründe für die Einstufung,
 - 9. Vorkehrungen und Maßnahmen zur Begrenzung schwerer Unfälle einschließlich der für die Aufstellung interner Notfallpläne und externer Alarm- und Gefahrenabwehrpläne erforderlichen Informationen gemäß § 119b Abs. 6 MinroG bei Abfallentsorgungsanlagen der Kategorie A und
 - 10. eine Einschätzung der möglichen Gefährdung durch Unfälle bei Anlagen, die nicht der Kategorie A des Anhangs III der Richtlinie 2006/21/EG zuzuordnen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40117438","since":"2010-05-01"} -->
+<!-- {"label":"§ 5","id":"NOR40151010","since":"2013-05-23","amended_by":"BGBl. II Nr. 132/2013"} -->
 
 **Anforderungen an Bau und Betrieb von Abfallentsorgungsanlagen**
 § 5. (1) Es ist sicherzustellen, dass die Abfallentsorgungsanlage die erforderliche Standfestigkeit aufweist und an einem Standort errichtet und betrieben wird, der geologisch, hydrogeologisch und geotechnisch geeignet ist. Die Einrichtung ist so auszulegen, dass die erforderlichen Voraussetzungen zur kurz- und langfristigen Vermeidung einer Verschmutzung von Boden, Luft sowie Grund- und Oberflächenwasser erfüllt sind.
@@ -70,11 +71,12 @@ es sei denn, die bergbaulichen Abfälle werden in einer Abfallentsorgungsanlage 
 - 1. die Bildung von Sickerwasser durch geeignete Maßnahmen zu vermeiden oder so gering wie möglich zu halten,
 - 2. das Sickerwasserbildungspotential der abgelagerten bergbaulichen Abfälle, der Schadstoffgehalt des Sickerwassers und die Wasserbilanz sowohl während der Betriebs- als auch der Nachsorgephase der Abfallentsorgungsanlage zu ermitteln und zu bewerten und
 - 3. verschmutztes Wasser und Sickerwasser aus der Abfallentsorgungsanlage erforderlichenfalls zu behandeln.
-(3) Es sind Vorkehrungen für die Überwachung und Inspektion der Abfallentsorgungsanlage zu treffen. Hiezu ist ein Überwachungsplan aufzustellen, regelmäßig auf den neusten Stand zu bringen und im Betrieb verfügbar zu halten. Entsprechendes gilt für Vorkehrungen im Fall einer Instabilität der Abfallentsorgungsanlage oder einer Kontaminierung von Gewässern oder Boden. Über die Durchführung der Überwachung und Inspektionen sind Aufzeichnungen zu führen. Der Behörde ist mindestens einmal jährlich anhand der Aufzeichnungen nachzuweisen, dass die Anforderungen für den Betrieb der Abfallentsorgungsanlage eingehalten werden.
-(4) Für den Betrieb der Abfallentsorgungsanlage ist eine zuverlässige natürliche Person, die über die technischen Erfordernisse und Erfahrungen für die Überwachung und Inspektion der Abfallentsorgungsanlage verfügt, zu bestellen. Es ist dafür zu sorgen, dass diese Person sich entsprechend den Anforderungen fortbildet.
+(3) Es sind Vorkehrungen für die Überwachung und Inspektion der Abfallentsorgungsanlage zu treffen. Hiezu ist ein Überwachungsplan aufzustellen, regelmäßig auf den neusten Stand zu bringen und im Betrieb verfügbar zu halten. Entsprechendes gilt für Vorkehrungen im Fall einer Instabilität der Abfallentsorgungsanlage oder einer Kontaminierung von Gewässern oder Boden. Über die Durchführung der Überwachung und Inspektionen sind Aufzeichnungen zu führen. Der Behörde ist mindestens einmal jährlich anhand der Aufzeichnungen nachzuweisen, dass die Anforderungen für den Betrieb der Abfallentsorgungsanlage eingehalten werden. Bei einem Wechsel in der Person des Bergbauberechtigten während der Betriebsphase sind die aktuellen Informationen und Aufzeichnungen nachweislich an den neuen Bergbauberechtigten weiterzugeben.
+(4) Für den Betrieb der Abfallentsorgungsanlage ist eine zuverlässige natürliche Person, die über die technischen Erfordernisse und Erfahrungen für die Überwachung und Inspektion der Abfallentsorgungsanlage verfügt, zu bestellen. Es ist dafür zu sorgen, dass diese Person sich entsprechend den Anforderungen fortbildet. Weiters ist für die technische Entwicklung und die Ausbildung des beim Betrieb der Abfallentsorgungsanlage beschäftigten Personals zu sorgen.
+(5) Eine wesentliche Änderung einer Abfallentsorgungsanlage (§ 119a Abs. 8 Z 1 MinroG) liegt vor, wenn die Änderung erhebliche negative Auswirkungen auf die menschliche Gesundheit oder die Umwelt haben kann.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40117439","since":"2010-05-01"} -->
+<!-- {"label":"§ 6","id":"NOR40151011","since":"2013-05-23","amended_by":"BGBl. II Nr. 132/2013"} -->
 
 **Zusätzliche Anforderungen an Absetzteiche, die Zyanid enthalten**
 § 6. (1) Es ist sicherzustellen, dass bei Absetzteichen, die Zyanid enthalten, die Konzentration von leicht freisetzbarem Zyanid mit Hilfe der besten verfügbaren Techniken so weit wie möglich reduziert wird und am Punkt der Einleitung des Bergematerials aus der Aufbereitungsanlage in den Absetzteich folgende Werte nicht überschreitet:
@@ -83,12 +85,7 @@ es sei denn, die bergbaulichen Abfälle werden in einer Abfallentsorgungsanlage 
   - b) 25 ppm ab dem 1. Mai 2013,
   - c) 10 ppm ab dem 1. Mai 2018, und
 - 2. bei Abfallentsorgungsanlagen, die nach dem 1. Mai 2008 zugelassen wurden: 10 ppm.
-(2) Abs. 1 gilt nicht für
-- 1. bis zum 1. Mai 2008 stillgelegte Absetzteiche sowie
-- 2. für Absetzteiche, die
-  - a) die Annahme von Abfällen vor dem 1. Mai 2006 eingestellt haben,
-  - b) im Begriff sind, die Stilllegungsverfahren abzuschließen, und
-  - c) bis zum 31. Dezember 2010 tatsächlich stillgelegt sein werden.
+(2) Abs. 1 gilt nicht für bis zum 1. Mai 2008 stillgelegte Absetzteiche.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40117440","since":"2010-05-01"} -->
