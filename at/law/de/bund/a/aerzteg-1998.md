@@ -755,13 +755,14 @@ aufgenommen werden.
 § 48. Der Arzt darf die Erste Hilfe im Falle drohender Lebensgefahr nicht verweigern.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40120372","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 49","id":"NOR40150141","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Behandlung der Kranken und Betreuung der Gesunden**
 § 49. (1) Ein Arzt ist verpflichtet, jeden von ihm in ärztliche Beratung oder Behandlung übernommenen Gesunden und Kranken ohne Unterschied der Person gewissenhaft zu betreuen. Er hat sich laufend im Rahmen anerkannter Fortbildungsprogramme der Ärztekammern in den Bundesländern oder der Österreichischen Ärztekammer oder im Rahmen anerkannter ausländischer Fortbildungsprogramme fortzubilden und nach Maßgabe der ärztlichen Wissenschaft und Erfahrung sowie unter Einhaltung der bestehenden Vorschriften und der fachspezifischen Qualitätsstandards, insbesondere aufgrund des Gesundheitsqualitätsgesetzes (GQG), BGBl. I Nr. 179/2004, das Wohl der Kranken und den Schutz der Gesunden zu wahren.
 (2) Der Arzt hat seinen Beruf persönlich und unmittelbar, allenfalls in Zusammenarbeit mit anderen Ärzten auszuüben. Zur Mithilfe kann er sich jedoch Hilfspersonen bedienen, wenn diese nach seinen genauen Anordnungen und unter seiner ständigen Aufsicht handeln.
 (2a) Ärzte und Gruppenpraxen haben regelmäßig eine umfassende Evaluierung der Qualität durchzuführen und die jeweiligen Ergebnisse der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH nach Maßgabe der technischen Ausstattung im Wege der elektronischen Datenfernübertragung zu übermitteln.
 (2b) Ergibt die Evaluierung oder Kontrolle eine unmittelbare Gefährdung der Gesundheit oder unterbleibt aus Gründen, die der Arzt oder die Gruppenpraxis zu vertreten hat, die Evaluierung gemäß Abs. 2a, so stellt dies als schwerwiegende Berufspflichtverletzung auch einen Kündigungsgrund im Sinne des § 343 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, dar, sofern die fachspezifischen Qualitätsstandards im Hinblick auf die Prozess- oder Strukturqualität betroffen sind.
+(2c) Ärzte, die zur selbstständigen Berufsausübung berechtigt sind, haben ihre absolvierte Fortbildung zumindest alle drei Jahre gegenüber der Österreichischen Ärztekammer glaubhaft zu machen. Ärzte haben diese Meldungen spätestens bis zum Ablauf von drei Monaten nach dem jeweiligen Fortbildungszeitraum (Sammelzeitraum) zu erstatten. Die Österreichische Ärztekammer hat diese Meldungen zu überprüfen und auszuwerten sowie als Grundlage für die Berichterstattung gemäß § 117b Abs. 1 Z 21 lit. e heranzuziehen. Zur Aufgabenerfüllung kann sich die Österreichische Ärztekammer einer Tochtergesellschaft bedienen.
 (3) Der Arzt kann im Einzelfall an Angehörige anderer Gesundheitsberufe oder in Ausbildung zu einem Gesundheitsberuf stehende Personen ärztliche Tätigkeiten übertragen, sofern diese vom Tätigkeitsbereich des entsprechenden Gesundheitsberufes umfasst sind. Er trägt die Verantwortung für die Anordnung. Die ärztliche Aufsicht entfällt, sofern die Regelungen der entsprechenden Gesundheitsberufe bei der Durchführung übertragener ärztlicher Tätigkeiten keine ärztliche Aufsicht vorsehen.
 (4) Die in Ausbildung stehenden Studenten der Medizin (Diplom- und Doktoratsstudium) sind, sofern sie vertrauenswürdig und gesundheitlich geeignet sind, zur unselbständigen Ausübung der im Abs. 5 genannten Tätigkeiten unter Anleitung und Aufsicht der ausbildenden Ärzte berechtigt. Eine Vertretung dieser Ärzte durch Turnusärzte ist zulässig, wenn der Leiter der Abteilung, in deren Bereich die Ausbildung von Turnusärzten erfolgt, schriftlich bestätigt, daß diese Turnusärzte über die hiefür erforderlichen medizinischen Kenntnisse und Erfahrungen verfügen.
 (5) Tätigkeiten im Sinne des Abs. 4 sind:
@@ -887,7 +888,7 @@ voraus.
 (4) Wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. b sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der Patient vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. a oder eine gemäß § 52c zugelassene Gruppenpraxis über das zugelassene Leistungsangebot hinaus sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt.
 
 ## § 52c
-<!-- {"label":"§ 52c","id":"NOR40120385","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 52c","id":"NOR40150142","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Zulassungsverfahren für Gruppenpraxen im Rahmen der ambulanten öffentlichen Gesundheitsversorgung**
 § 52c. (1) Der Landeshauptmann hat auf Antrag einer Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 52b beabsichtigt, unter Wahrung der Zielsetzung
@@ -908,7 +909,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 - 2. die örtlich zuständige Landesärztekammer sowie
 - 3. die gesetzliche Interessenvertretung privater Krankenanstalten.
 (5) Gegen Bescheide gemäß Abs. 1, 6 und 7 ist eine Berufung unzulässig.
-(6) Wesentliche Änderungen des Leistungsangebots (Abs. 1) bedürfen der Zulassung durch den Landeshauptmann unter Anwendung der Abs. 1 bis 5.
+(6) Wesentliche Änderungen des Leistungsangebots (Abs. 1) bedürfen der Zulassung durch den Landeshauptmann unter Anwendung der Abs. 1 bis 5. Von einer neuerlichen Zulassung ist abzusehen, wenn eine zugelassene Gruppenpraxis ihren Standort innerhalb desselben Einzugsgebietes verlegt.
 (7) Der Landeshauptmann hat unter größtmöglicher Schonung wohl erworbener Rechte Bescheide zurückzunehmen oder abzuändern, wenn sich
 - 1. die für die Zulassung maßgeblichen Umstände geändert haben oder
 - 2. nachträglich hervorkommt, dass eine erforderliche Voraussetzung schon ursprünglich nicht bestanden hat oder
@@ -1784,7 +1785,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (2) Der Wirkungskreis gemäß Abs. 1 gliedert sich in einen eigenen und einen übertragenen Wirkungsbereich.
 
 ## § 117b
-<!-- {"label":"§ 117b","id":"NOR40141309","since":"2012-08-15","amended_by":"BGBl. I Nr. 80/2012"} -->
+<!-- {"label":"§ 117b","id":"NOR40150152","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Eigener Wirkungsbereich**
 § 117b. (1) Die Österreichische Ärztekammer ist berufen, im eigenen Wirkungsbereich insbesondere folgende Aufgaben wahrzunehmen:
@@ -1813,8 +1814,9 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 - 21. Qualitätssicherung der ärztlichen Fort- und Weiterbildung, insbesondere durch
   - a) Akkreditierung von Fortbildungsveranstaltern,
   - b) Approbation von Fortbildungsveranstaltungen,
-  - c) Organisation und Durchführung von Fortbildungsveranstaltungen, wobei auch Fortbildungsveranstaltungen über Arzneimittelökonomie gemeinsam mit gesetzlichen Krankenversicherungsträgern durchzuführen sind, sowie
-  - d) Einrichtung, Organisation und Durchführung von strukturierten Weiterbildungen;
+  - c) Organisation und Durchführung von Fortbildungsveranstaltungen, wobei auch Fortbildungsveranstaltungen über Arzneimittelökonomie gemeinsam mit gesetzlichen Krankenversicherungsträgern durchzuführen sind,
+  - d) Einrichtung, Organisation und Durchführung von strukturierten Weiterbildungen sowie
+  - e) eine zumindest alle zwei Jahre stattfindende und auf der Homepage der Österreichischen Ärztekammer zu veröffentlichende Berichterstattung zur ärztlichen Fort- und Weiterbildung. Diese ist zu gliedern nach niedergelassenen und angestellten Ärzten, Fachgruppen sowie Versorgungsregionen, wobei die Sicherstellung der Anonymität zu gewährleisten ist;
 hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Akademie der Ärzte bedienen,
 - 22. Qualitätssicherung der ärztlichen Berufsausübung durch Durchführung qualitätssichernder Maßnahmen, soweit diese im überwiegenden Interesse der Ärzte gelegen sind (Selbstevaluierung gemäß § 49 Abs. 2a), wobei sich die Österreichische Ärztekammer bei der Aufgabenerfüllung hilfsweise der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH (ÖQMed) bedienen kann,
 - 22a. Abschluss von für die jeweiligen Versicherungsverträge verbindlichen Rahmenbedingungen für Haftpflichtversicherungen gemäß § 52d mit dem Fachverband der Versicherungsunternehmen,
@@ -1843,7 +1845,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 14. Rechnungsabschluss.
 
 ## § 117c
-<!-- {"label":"§ 117c","id":"NOR40141310","since":"2012-08-15","amended_by":"BGBl. I Nr. 80/2012"} -->
+<!-- {"label":"§ 117c","id":"NOR40150153","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
@@ -1852,7 +1854,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 3. Durchführung von Verfahren zur Prüfung der Gleichwertigkeit der ärztlichen Qualifikation von Personen, die eine Bewilligung gemäß §§ 32 oder 33 anstreben,
 - 4. Besorgung von Verwaltungsangelegenheiten im Zusammenhang mit der Erbringung ärztlicher Dienstleistungen gemäß § 37 samt Eintragung in die Ärzteliste und Austragung aus der Ärzteliste gemäß § 37 Abs. 9,
 - 5. Qualitätssicherung der ärztlichen Berufsausübung ausgenommen im Bereich der Fortbildung, im Hinblick auf überwiegende Interessen der Allgemeinheit durch
-  - a) Erarbeitung und Durchführung qualitätssichernder Maßnahmen zur Hebung der Struktur-, Prozess- und Ergebnisqualität,
+  - a) Erarbeitung und Durchführung qualitätssichernder Maßnahmen zur Hebung der Struktur-, Prozess- und Ergebnisqualität, insbesondere zur Wahrnehmung der Ergebnisqualitätsmessung und sicherung im niedergelassenen Bereich gemäß § 7 Gesundheits-Zielsteuerungsgesetz (G-ZG), BGBl. I Nr. 81/2013,
   - b) Qualitätsevaluierung mit Ausnahme der Selbstevaluierung gemäß § 49 Abs. 2a,
   - c) Qualitätskontrolle sowie
   - d) Führung eines Qualitätsregisters.
@@ -2005,6 +2007,13 @@ durchzuführen (spezifische Evaluierung). Zur Teilnahme am Besuch von Ordination
 (3) Die ÖQMed hat das Ergebnis der Evaluierung einschließlich beabsichtigter und durchgeführter Kontrollen eines Vertragsarztes oder einer Vertragsgruppenpraxis jenen gesetzlichen Krankenversicherungsträgern sowie Krankenfürsorgeeinrichtungen unaufgefordert schriftlich bekannt zu geben, die Vertragspartner des Vertragsarztes oder der Vertragsgruppenpraxis sind, wobei diese berechtigt sind, einen Arzt der betreffenden Fachrichtung zur Teilnahme an der Kontrolle zu bestimmen. Im Falle mehrerer Vertragspartner sind diese berechtigt, gemeinsam einen Arzt der betreffenden Fachrichtung zur Teilnahme an der Kontrolle zu bestimmen.
 (4) Die Selbstevaluierungsbögen sowie die Ergebnisse der Evaluierung und Kontrolle sind in ein Qualitätsregister aufzunehmen und zu anonymisieren.
 (5) Die Ergebnisse der Evaluierung und Kontrolle sind dem Bundesminister für Gesundheit anonymisiert zur Verfügung zu stellen.
+
+## § 118f
+<!-- {"label":"§ 118f","id":"NOR40150176","since":"2013-05-24"} -->
+
+**Fortbildung und Qualität**
+§ 118f. (1) Die ÖQMed hat die erbrachte Fortbildungsverpflichtung ab dem nächsten auf den Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 81/2013 folgenden Evaluierungszyklus im Rahmen der Evaluierung und Kontrolle gemäß § 118e zu überprüfen und in die Ergebnisse der Evaluierung und Kontrolle aufzunehmen. § 118e Abs. 2 dritter Satz gilt sinngemäß.
+(2) Die Disziplinaranzeige gemäß § 118e Abs. 2 dritter Satz in Verbindung mit § 118f in der Fassung BGBl. I Nr. 81/2013 kann unterbleiben, wenn der Arzt den Nachweis für die Erfüllung der Fortbildungsverpflichtung aus berücksichtigungswürdigen Gründen nicht erbringen kann.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12142757","since":"1998-11-11"} -->
@@ -3095,6 +3104,12 @@ in Kraft.
 
 **Schlussbestimmung zur Ärztegesetz-Novelle BGBl. I Nr. 80/2012**
 § 231. § 130 Abs. 1 in der Fassung der Ärztegesetz-Novelle BGBl. I Nr. 80/2012 tritt mit 1. April 2012 in Kraft.
+
+## § 233
+<!-- {"label":"§ 233","id":"NOR40150182","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+
+**Schlussbestimmung zu Art. 14 des Bundesgesetzes BGBl. I Nr. 81/2013**
+§ 233. Die Berichterstattung durch die Österreichische Ärztekammer gemäß § 117b Abs. 1 Z 21 lit. e in der Fassung BGBl. I Nr. 81/2013 hat erstmals spätestens zum 31. März 2015 zu erfolgen.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
