@@ -112,7 +112,7 @@ Die Einrichtung reduzierter Organisationsformen ist mit Ausnahme von Departments
 - 2. Herzchirurgie, Transplantationschirurgie, Interventionelle Kardiologie, Onkologische Versorgung und Stammzelltransplantation für Kinder, die das 15. Lebensjahr noch nicht vollendet haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40120522","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40150346","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Hauptstück B.**
 **Allgemeine Bestimmungen für die Errichtung und den Betrieb von Krankenanstalten.**
@@ -123,7 +123,7 @@ Die Einrichtung reduzierter Organisationsformen ist mit Ausnahme von Departments
 - b) das Eigentumsrecht oder sonstige Rechte zur Benützung der für die Anstalt in Aussicht genommenen Betriebsanlage nachgewiesen sind;
 - c) das für die Unterbringung der Anstalt geplante oder bereits vorhandene Gebäude den hinsichtlich der Aufführung oder Verwendung solcher Gebäude vorgesehenen bau-, feuer- und gesundheitspolizeilichen Vorschriften entspricht und
 - d) gegen den Bewerber keine Bedenken bestehen.
-(2a) Die Landesregierung hat von einer Prüfung des Bedarfs abzusehen, wenn nach dem vorgesehenen Leistungsangebot in der Krankenanstalt ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen erbracht werden sollen. Die örtlich zuständige Gebietskrankenkasse ist zur Frage, ob es sich beim Leistungsangebot um ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen handelt, zu hören.
+(2a) Die Landesregierung hat von einer Prüfung des Bedarfs abzusehen, wenn nach dem vorgesehenen Leistungsangebot in der Krankenanstalt ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen erbracht werden sollen. Die örtlich zuständige Gebietskrankenkasse ist zur Frage, ob es sich beim Leistungsangebot um ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen handelt, zu hören. Darüber hinaus ist von der Prüfung des Bedarfes abzusehen, wenn bereits eine Errichtungsbewilligung erteilt wurde und die Verlegung des Standortes innerhalb desselben Einzugsgebietes erfolgt.
 (2b) Für Krankenanstalten, die über Landesgesundheitsfonds abgerechnet werden (im Folgenden: Fondskrankenanstalten), ist ein Bedarf gegeben, wenn die Errichtung nach dem Anstaltszweck und in Aussicht genommenen Leistungsangebot dem jeweiligen mit dem Regionalen Strukturplan Gesundheit (RSG) abgestimmten Landeskrankenanstaltenplan (§10a) entspricht.
 (2c) Für sonstige bettenführende Krankenanstalten ist ein Bedarf gegeben, wenn unter Berücksichtigung der Ergebnisse der Planungen des jeweiligen RSG hinsichtlich
 - 1. der örtlichen Verhältnisse (regionale rurale oder urbane Bevölkerungsstruktur und Besiedlungsdichte),
@@ -144,7 +144,7 @@ eine wesentliche Verbesserung des Versorgungsangebots nachgewiesen werden kann.
 (7) Durch die Landesgesetzgebung sind nähere Vorschriften über die Voraussetzungen zur Bewilligung der Errichtung und des Betriebes sowie die Sperre einer Krankenanstalt, die entgegen den Bestimmungen der Abs. 2 bis 4 betrieben wird, zu erlassen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40120531","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 3a","id":"NOR40150347","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Zulassungsverfahren für selbstständige Ambulatorien**
 § 3a. (1) Selbstständige Ambulatorien bedürfen sowohl zu ihrer Errichtung wie auch zu ihrem Betrieb einer Bewilligung der Landesregierung. Anträge auf Erteilung der Bewilligung zur Errichtung haben den Anstaltszweck und das in Aussicht genommene Leistungsangebot (Leistungsspektrum, Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie Leistungsvolumen einschließlich vorgesehener Personalausstattung, insbesondere vorgesehene Anzahl von Ärzten bzw. Zahnärzten) genau zu bezeichnen. Eine Vorabfeststellung zu den Voraussetzungen des Abs. 3 ist zulässig.
@@ -162,11 +162,11 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 - 3. das Inanspruchnahmeverhalten und die Auslastung von bestehenden Leistungsanbietern, die sozialversicherungsrechtlich erstattungsfähige Leistungen erbringen, durch Pfleglinge,
 - 4. die durchschnittliche Belastung bestehender Leistungsanbieter gemäß Z 3 und
 - 5. der Entwicklungstendenzen in der Medizin bzw. Zahnmedizin.
-(4) Die Landesregierung hat von einer Prüfung nach Abs. 2 Z 1 in Verbindung mit Abs. 3 abzusehen, wenn nach dem vorgesehenen Leistungsangebot im selbstständigen Ambulatorium ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen erbracht werden sollen. Die örtlich zuständige Gebietskrankenkasse ist zur Frage, ob es sich beim Leistungsangebot um ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen handelt, zu hören.
+(4) Die Landesregierung hat von einer Prüfung nach Abs. 2 Z 1 in Verbindung mit Abs. 3 abzusehen, wenn nach dem vorgesehenen Leistungsangebot im selbstständigen Ambulatorium ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen erbracht werden sollen. Die örtlich zuständige Gebietskrankenkasse ist zur Frage, ob es sich beim Leistungsangebot um ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen handelt, zu hören. Darüber hinaus ist von der Prüfung des Bedarfes abzusehen, wenn bereits eine Errichtungsbewilligung erteilt wurde und die Verlegung des Standortes innerhalb desselben Einzugsgebietes erfolgt.
 (5) Im Bewilligungsverfahren bzw. Verfahren zur Vorabfeststellung ist ein Gutachten der Gesundheit Österreich GesmbH oder eines vergleichbaren Planungsinstituts sowie eine begründete Stellungnahme der jeweiligen Landesgesundheitsplattform zum Vorliegen der Kriterien gemäß Abs. 3 einzuholen.
 (6) Die Vorlage von Unterlagen zum Nachweis der Voraussetzungen nach Abs. 2 Z 2 bis 4 ist nicht erforderlich, wenn eine gesonderte Vorabfeststellung zu den Voraussetzungen nach Abs. 3 beantragt wird.
-(7) Die Errichtungsbewilligung hat - ausgenommen im Fall des Abs. 4 - im Rahmen des Antrags jedenfalls das Leistungsvolumen, das Leistungsspektrum und bedarfsgerechte Öffnungszeiten (Berücksichtigung von Tagesrand- und Nachtzeiten und von Sams-, Sonn- und Feiertagen) sowie erforderlichenfalls Bereitschaftszeiten und - soweit sinnvoll - die Verpflichtung zur Durchführung von Hausbesuchen durch Auflagen festzulegen.
-(8) Weiters hat die Landesgesetzgebung vorzusehen, dass in Verfahren zur Erteilung der Bewilligung zur Errichtung eines selbstständigen Ambulatoriums - ausgenommen im Fall des Abs. 4 - betroffene Sozialversicherungsträger, die gesetzliche Interessenvertretung privater Krankenanstalten und die zuständige Landesärztekammer bzw. bei selbstständigen Zahnambulatorien auch die Österreichische Zahnärztekammer, hinsichtlich des Bedarfs Parteistellung im Sinne des § 8 AVG und das Recht der Beschwerde gemäß Art. 131 Abs. 2 B-VG haben. Dies gilt auch für Verfahren zur Vorabfeststellung zu den Voraussetzungen des Abs. 3.
+(7) Die Errichtungsbewilligung hat – ausgenommen im Fall des Abs. 4 – im Rahmen des Antrags jedenfalls das Leistungsvolumen, das Leistungsspektrum und bedarfsgerechte Öffnungszeiten (Berücksichtigung von Tagesrand- und Nachtzeiten und von Sams-, Sonn- und Feiertagen) sowie erforderlichenfalls Bereitschaftszeiten und – soweit sinnvoll – die Verpflichtung zur Durchführung von Hausbesuchen durch Auflagen festzulegen.
+(8) Weiters hat die Landesgesetzgebung vorzusehen, dass in Verfahren zur Erteilung der Bewilligung zur Errichtung eines selbstständigen Ambulatoriums – ausgenommen im Fall des Abs. 4 – betroffene Sozialversicherungsträger, die gesetzliche Interessenvertretung privater Krankenanstalten und die zuständige Landesärztekammer bzw. bei selbstständigen Zahnambulatorien auch die Österreichische Zahnärztekammer, hinsichtlich des Bedarfs Parteistellung im Sinne des § 8 AVG und das Recht der Beschwerde gemäß Art. 131 Abs. 2 B-VG haben. Dies gilt auch für Verfahren zur Vorabfeststellung zu den Voraussetzungen des Abs. 3.
 (9) Die Errichtungsbewilligung für ein selbstständiges Ambulatorium, dessen Rechtsträger ein Krankenversicherungsträger ist, ist zu erteilen, wenn ein Einvernehmen zwischen dem Krankenversicherungsträger und mit der in Betracht kommenden örtlich zuständigen Landesärztekammer bzw. der Österreichischen Zahnärztekammer oder zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer bzw. der Österreichischen Zahnärztekammer vorliegt (§ 339 ASVG). Liegt kein Einvernehmen vor, ist die Bewilligung zur Errichtung zu erteilen, wenn durch die Landesregierung festgestellt wurde, dass eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht werden kann. Der erste und zweite Satz gelten auch dann, wenn der Krankenversicherungsträger Dritte mit dem Betrieb eines selbstständigen Ambulatoriums betraut.
 
 ## § 3b
@@ -227,12 +227,12 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 § 5. Die Verpachtung einer Krankenanstalt, ihre Übertragung – auch einen Teils – auf einen anderen Rechtsträger und jede Änderung ihrer Bezeichnung bedarf gleichfalls der Bewilligung der Landesregierung (§ 3 Abs. 2 lit. d und § 3a Abs. 2 Z 4).
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40129953","since":"2011-07-30","amended_by":"BGBl. I Nr. 69/2011"} -->
+<!-- {"label":"§ 5a","id":"NOR40150348","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Patientenrechte, transparentes Wartelistenregime**
 § 5a. (1) Durch die Landesgesetzgebung sind die Träger von Krankenanstalten unter Beachtung des Anstaltszwecks und des Leistungsangebotes zu verpflichten, daß
 - 1. Pfleglinge Informationen über die ihnen zustehenden Rechte erhalten sowie ihr Recht auf Einsicht in die Krankengeschichte ausüben können;
-- 2. Pfleglinge ihr Recht auf Aufklärung und Information über die Behandlungsmöglichkeiten samt Risken ausüben können;
+- 2. Pfleglinge ihr Recht auf Aufklärung und Information über die Behandlungsmöglichkeiten samt Risken ausüben und sich aktiv an den Entscheidungsprozessen ihren Gesundheitszustand betreffend beteiligen können;
 - 3. auf Wunsch des Pfleglings ihm oder Vertrauenspersonen medizinische Informationen durch einen zur selbständigen Berufsausübung berechtigten Arzt in möglichst verständlicher und schonungsvoller Art gegeben werden;
 - 4. ausreichend Besuchs- und Kontaktmöglichkeiten mit der Außenwelt bestehen und Vertrauenspersonen des Pfleglings im Fall einer nachhaltigen Verschlechterung seines Gesundheitszustands auch außerhalb der Besuchszeiten Kontakt mit dem Pflegling aufnehmen können;
 - 5. auf Wunsch des Pfleglings eine seelsorgerische Betreuung möglich ist;
@@ -246,7 +246,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (3) Die für den Eingriff vorgemerkte Person ist auf ihr Verlangen über die gegebene Wartezeit zu informieren. Dabei ist nach Maßgabe der technischen Möglichkeiten tunlichst eine Auskunftseinholung auf elektronischem Weg zu ermöglichen.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40134457","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
+<!-- {"label":"§ 5b","id":"NOR40150349","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Qualitätssicherung**
 § 5b. (1) Die Landesgesetzgebung hat die Träger von Krankenanstalten zu verpflichten, im Rahmen der Organisation Maßnahmen der Qualitätssicherung vorzusehen und dabei auch ausreichend überregionale Belange zu wahren. Die Maßnahmen sind so zu gestalten, daß vergleichende Prüfungen mit anderen Krankenanstalten ermöglicht werden. Bei der Führung von Fachschwerpunkten ist eine bettenführende Abteilung desselben Sonderfaches einer anderen Krankenanstalt in die Maßnahmen der Qualitätssicherung einzubinden.
@@ -254,7 +254,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (3) Die kollegiale Führung hat die Durchführung umfassender Qualitätssicherungsmaßnahmen sicherzustellen. In Krankenanstalten ohne kollegiale Führung hat der Träger der Krankenanstalt für jeden Bereich dafür zu sorgen, daß die jeweiligen Verantwortlichen die Durchführung von Maßnahmen der Qualitätssicherung sicherstellen.
 (4) In jeder bettenführenden Krankenanstalt ist eine Kommission für Qualitätssicherung einzusetzen, die unter der Leitung einer fachlich geeigneten Person steht. Dieser Kommission haben zumindest ein Vertreter des ärztlichen Dienstes, des Pflegedienstes, des medizinisch-technischen Dienstes und des Verwaltungsdienstes anzugehören. In Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, gehört der Kommission auch das Rektorat oder ein von der Universität vorgeschlagener Universitätsprofessor der Medizinischen Universität an.
 (5) Aufgabe der Kommission ist es, Qualitätssicherungsmaßnahmen zu initiieren, zu koordinieren, zu unterstützen sowie die Umsetzung der Qualitätssicherung zu fördern und die kollegiale Führung der Krankenanstalt bzw. in Krankenanstalten ohne kollegiale Führung den jeweiligen Verantwortlichen über alle hiefür erforderlichen Maßnahmen zu beraten.
-(6) Die Landesgesetzgebung hat die Träger der Krankenanstalten zu verpflichten, an einer regelmäßigen österreichweiten Qualitätsberichterstattung teilzunehmen und die dafür gemäß § 6 des Bundesgesetzes zur Qualität von Gesundheitsleistungen, BGBl. I Nr. 179/2004, erforderlichen nicht personenbezogenen Daten dem für das Gesundheitswesen zuständigen Bundesministerium zur Verfügung zu stellen, soweit diese nicht ohnehin aufgrund anderer Dokumentationsverpflichtungen zu melden sind.
+(6) Die Landesgesetzgebung hat die Träger der Krankenanstalten zu verpflichten, an einer regelmäßigen österreichweiten Qualitätsberichterstattung teilzunehmen und die dafür gemäß § 6 des Bundesgesetzes zur Qualität von Gesundheitsleistungen, BGBl. I Nr. 179/2004, erforderlichen nicht personenbezogenen Daten dem für das Gesundheitswesen zuständigen Bundesministerium zur Verfügung zu stellen, soweit diese nicht ohnehin aufgrund anderer Dokumentationsverpflichtungen zu melden sind. Weiters sind die Träger der Krankenanstalten zu verpflichten, an regelmäßigen sektorenübergreifenden Patientenbefragungen teilzunehmen.
 
 ## § 5c
 <!-- {"label":"§ 5c","id":"NOR40120533","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
@@ -453,9 +453,9 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (5) Die Landesgesetzgebung kann die Rechtsträger von Krankenanstalten ermächtigen, die Speicherung, Verarbeitung und Aufbewahrung von Krankengeschichten anderen Rechtsträgern zu übertragen, wenn für diese Rechtsträger und die in ihnen beschäftigten Personen eine gesetzliche Verschwiegenheitspflicht besteht oder durch die Landesgesetzgebung auferlegt wird. Die Ermächtigung kann auch die Speicherung, Verarbeitung und Aufbewahrung mittels automationsunterstützter Datenverarbeitung beinhalten. Weitergaben von personenbezogenen Daten durch Rechtsträger, denen die Speicherung, Verarbeitung und Aufbewahrung übertragen wurde, sind nur an Ärzte oder Zahnärzte oder Krankenanstalten zulässig, in deren Behandlung der Betroffene steht.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40134460","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
+<!-- {"label":"§ 10a","id":"NOR40150350","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
-§ 10a. (1) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, im Rahmen eines regionalen Strukturplanes Gesundheit für Fondskrankenanstalten einen Landeskrankenanstaltenplan durch Verordnung zu erlassen, der sich im Rahmen des Österreichischen Strukturplanes Gesundheit (im Folgenden: ÖSG) befindet. Dabei sind, um eine verbindliche österreichweit auf einheitlichen Grundsätzen basierende Krankenanstalten- und Großgeräteplanung mit integrierter Leistungsangebotsplanung zu gewährleisten, die im ÖSG vereinbarten Zielvorstellungen, Planungsgrundsätze und -methoden zu berücksichtigen.
+§ 10a. (1) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, auf Basis der gemeinsamen Festlegungen in der partnerschaftlichen Zielsteuerung-Gesundheit im Rahmen eines Regionalen Strukturplanes Gesundheit für Fondskrankenanstalten einen Landeskrankenanstaltenplan durch Verordnung zu erlassen, der sich im Rahmen des Bundes-Zielsteuerungsvertrages gemäß § 8 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 81/2013 und des Österreichischen Strukturplanes Gesundheit (ÖSG) befindet. Dabei sind, um eine verbindliche österreichweit auf einheitlichen Grundsätzen basierende Krankenanstalten- und Großgeräteplanung mit integrierter Leistungsangebotsplanung zu gewährleisten, die im ÖSG vereinbarten Zielvorstellungen, Planungsgrundsätze und -methoden zu berücksichtigen.
 (2) Im Landeskrankenanstaltenplan ist jedenfalls festzulegen:
 - 1. die Standorte der Fondskrankenanstalten,
 - 2. die maximale Gesamtbettenzahlen (für Normalpflege und Intensivbereich) je Standort,
@@ -510,10 +510,10 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 § 11e. Die Landesgesetzgebung hat vorzusehen, daß zur Prüfung allfälliger Beschwerden und auf Wunsch zur Wahrnehmung der Patienteninteressen unabhängige Patientenvertretungen (Patientensprecher, Ombudseinrichtungen oder ähnliche Vertretungen) zur Verfügung stehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12130363","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 12","id":"NOR40150351","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Zurücknahme von Errichtungs- und Betriebsbewilligung**
-§ 12. (1) Die Bewilligung zur Errichtung einer Krankenanstalt bzw. einzelner Abteilungen oder anderer Organisationseinheiten ist abzuändern oder zurückzunehmen, wenn eine für die Erteilung der Bewilligung zur Errichtung vorgeschriebene Voraussetzung weggefallen ist oder ein ursprünglich bestandener und noch fortdauernder Mangel nachträglich hervorkommt.
+§ 12. (1) Die Bewilligung zur Errichtung einer Krankenanstalt bzw. einzelner Abteilungen oder anderer Organisationseinheiten ist abzuändern oder zurückzunehmen, wenn eine für die Erteilung der Bewilligung zur Errichtung vorgeschriebene Voraussetzung, insbesondere durch eine Änderung des Landeskrankenanstaltenplanes weggefallen ist oder ein ursprünglich bestandener und noch fortdauernder Mangel nachträglich hervorkommt.
 (2) Die Bewilligung zum Betrieb einer Krankenanstalt bzw. einzelner Abteilungen oder anderer Organisationseinheiten ist abzuändern oder zurückzunehmen, wenn
 - a) eine für die Erteilung der Bewilligung zum Betrieb vorgeschriebene Voraussetzung weggefallen ist oder ein ursprünglich bestandener und noch fortdauernder Mangel nachträglich hervorkommt;
 - b) der Betrieb der Krankenanstalt entgegen der Vorschriften des § 35 unterbrochen oder die Krankenanstalt aufgelassen worden ist.
@@ -579,7 +579,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (3) Im Falle eines Angliederungsvertrages gelten die von der Hauptanstalt in der angegliederten Anstalt untergebrachten Pfleglinge als Pfleglinge der Hauptanstalt.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40093965","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 19a","id":"NOR40150352","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Arzneimittelkommission**
 § 19a. (1) Die Träger von Krankenanstalten haben hinsichtlich der Auswahl und des Einsatzes von Arzneimitteln Arzneimittelkommissionen einzurichten. Die Landesgesetzgebung kann vorsehen, dass eine Arzneimittelkommission auch für mehrere Krankenanstalten eingerichtet wird.
@@ -587,7 +587,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 - 1. Erstellen einer Liste der Arzneimittel, die in der Krankenanstalt Anwendung finden (Arzneimittelliste);
 - 2. Adaptierung der Arzneimittelliste;
 - 3. Erarbeitung von Richtlinien über die Beschaffung von und den Umgang mit Arzneimitteln.
-(3) Bei der Erfüllung ihrer Aufgaben hat die Arzneimittelkommission insbesondere nachstehende Grundsätze zu berücksichtigen:
+(3) Die Träger von Krankenanstalten haben sicherzustellen, dass die Arzneimittelkommission bei der Erfüllung ihrer Aufgabe die Beschlüsse der Bundes-Zielsteuerungskommission in Angelegenheiten der gemeinsamen Medikamentenkommission gemäß § 13 Abs. 2 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit sowie insbesondere nachstehende Grundsätze berücksichtigt:
 - 1. Für die Anwendung der Arzneimittel ist ausschließlich der Gesundheitszustand der Pfleglinge maßgeblich.
 - 2. Die Auswahl und Anwendung der Arzneimittel darf nur nach den Grundsätzen und anerkannten Methoden der medizinischen und pharmazeutischen Wissenschaft erfolgen.
 - 3. Die Erstellung der Arzneimittelliste hat unter Bedachtnahme auf den Anstaltszweck und das Leistungsangebot so zu erfolgen, dass die gebotene Versorgung der Pfleglinge mit Arzneimitteln sicher gestellt ist.
@@ -698,7 +698,7 @@ notwendig ist.
 (6) Der Beitrag gemäß Abs. 5 wird von den Trägern der Krankenanstalten eingehoben und zur Entschädigung nach Schäden, die durch die Behandlung in diesen Krankenanstalten entstanden sind und bei denen eine Haftung des Rechtsträgers nicht eindeutig gegeben ist, zur Verfügung gestellt. Die Landesgesetzgebung hat eine Entschädigung auch für Fälle vorzusehen, bei denen eine Haftung des Rechtsträgers nicht gegeben ist, wenn es sich um eine seltene, schwerwiegende Komplikation handelt, die zu einer erheblichen Schädigung geführt hat.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR40093968","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 27b","id":"NOR40150353","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Landesgesundheitsfonds**
 § 27b. (1) Die an sozialversicherten Pfleglingen in Fondskrankenanstalten erbrachten Leistungen sind mit Ausnahme allfälliger Sondergebühren gemäß § 27 Abs. 4 über Landesgesundheitsfonds abzurechnen. Die Landesgesetzgebung kann vorsehen, dass auch Leistungen, die für nicht sozialversicherte Pfleglinge in Fondskrankenanstalten erbracht werden, über den Landesgesundheitsfonds abgerechnet werden.
@@ -712,7 +712,7 @@ notwendig ist.
 Bei der Zuordnung zu den Versorgungsstufen sind auch die Versorgungsfunktionen einzelner Abteilungen entsprechend ihrer Anzahl und Struktur zu berücksichtigen.
 (3) Durch die Landesgesetzgebung ist zu bestimmen, in welcher Form Leistungen im Nebenkostenstellenbereich und – bis zur Einführung eines bundesweit einheitlichen Abrechnungssystems für den ambulanten Bereich – ambulante Leistungen an Pfleglingen gemäß Abs. 1 durch den Landesgesundheitsfonds abgegolten werden. Dies kann durch die Landesgesetzgebung auch dem Landesgesundheitsfonds übertragen werden.
 (4) Weiters können im Rahmen der Landesgesundheitsfonds Mittel für Ausgleichszahlungen vorgesehen werden.
-(5) Die Übereinstimmung mit den Zielen des ÖSG und die Übereinstimmung mit dem jeweiligen Landeskrankenanstaltenplan und die Erfüllung der Verpflichtung zur Dokumentation auf Grund des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, zuletzt geändert durch BGBl. I Nr. 179/2004, ist Voraussetzung dafür, dass der Träger der Krankenanstalt Mittel auf der Grundlage der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens erhält.
+(5) Die Übereinstimmung mit den Zielen des ÖSG und die Übereinstimmung mit dem jeweiligen Landeskrankenanstaltenplan und die Erfüllung der Verpflichtung zur Dokumentation auf Grund des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, zuletzt geändert durch BGBl. I Nr. 179/2004, ist Voraussetzung dafür, dass der Träger der Krankenanstalt Mittel auf der Grundlage der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens erhält. § 3 Abs. 3 des Bundesgesetzes zur Qualität von Gesundheitsleistungen, BGBl. I Nr. 179/2004, in der jeweils geltenden Fassung, ist anzuwenden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40060879","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
@@ -1241,6 +1241,13 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 § 65a. (1) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 2 Abs. 1 Z 5 und § 2 Abs. 2 lit. d, § 2 Abs. 2 lit. e, § 2 Abs. 3, die Überschrift vor § 3, § 3 Abs. 1, Abs. 2 lit. a, Abs. 2a, Abs. 2b, Abs. 2c, Abs. 3, Abs. 4 lit. a, Abs. 4 lit. e, Abs. 4 lit. f, Abs. 5, Abs. 6, Abs. 7, §§ 3a, 3b, 3c, und 3d, die Änderungen in § 5, § 5c, § 8a Abs. 5, § 8d, § 10a Abs. 1 und 2 und § 40 Abs. 1 lit.e in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 innerhalb von sechs Monaten zu erlassen.
 (2) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass jedenfalls Verfahren zur Errichtung einer bettenführenden Krankenanstalt bzw. eines selbständigen Ambulatoriums, die ab dem 1. März 2011 anhängig werden, nach der Rechtslage durchzuführen bzw. fortzusetzen sind, die sich aus den entsprechenden Landesausführungsgesetzen in Ausführung des Bundesgesetzes BGBl. I Nr. 61/2010 ergibt.
 (3) (Grundsatzbestimmung) Träger von Krankenanstalten, für die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung des Bundesgesetzes, BGBl. I Nr. 61/2010 eine rechtskräftige Betriebsbewilligung vorliegt, und die nach § 5c zum Abschluss einer Haftpflichtversicherung verpflichtet sind, haben dieser Verpflichtung innerhalb von einem Jahr nach dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 nachzukommen und dies der Landesregierung nachzuweisen.
+
+## § 65b
+<!-- {"label":"§ 65b","id":"NOR40150361","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+
+§ 65b. (1) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 3 Abs. 2a, § 3a Abs. 4, § 5a Abs. 1 Z 2, § 5b Abs. 6, § 10a Abs. 1, § 19a Abs. 3 und § 27b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 innerhalb von sechs Monaten zu erlassen.
+(2) Die §§ 56a, 59, 59a, 59c, 59e, 59g und 59j in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit 1. Jänner 2013 in Kraft.
+(3) Das Vermögen der mit dem Bundesgesetz zur Anpassung von Rechtsvorschriften an die Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens für die Jahre 2008 bis 2013, BGBl. I Nr. 101/2007, eingerichteten Bundesgesundheitsagentur geht mit allen Rechten und Verbindlichkeiten auf die aufgrund dieses Gesetzes einzurichtende Bundesgesundheitsagentur über.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12130433","since":"1957-01-08"} -->
