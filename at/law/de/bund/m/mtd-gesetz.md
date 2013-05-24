@@ -291,7 +291,7 @@ zu führen.
 - 3. Mitteilungen des (der) Angehörigen eines gehobenen medizinisch-technischen Dienstes über den (die) Versicherte(n) an Träger der Sozialversicherung und Krankenfürsorgeanstalten zum Zweck der Honorarabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40049925","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
+<!-- {"label":"§ 12","id":"NOR40150074","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Entziehung der Berufsberechtigung**
 § 12. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes zu entziehen, wenn eine der in § 3 und § 6b genannten Voraussetzungen bereits anfänglich nicht gegeben war oder nachträglich weggefallen ist.
@@ -302,7 +302,7 @@ zu führen.
 - 4. der Berufsausweis
 einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
 (3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf Antrag die Berufsberechtigung durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Unterlagen sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
-(4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12135894","since":"1992-09-01"} -->
@@ -743,7 +743,7 @@ in österreichisches Recht umgesetzt.
 nicht berührt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40141374","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 36","id":"NOR40150081","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -765,3 +765,6 @@ Ergänzungsausbildung und -prüfung“ außer Kraft.
 (11) § 7 Abs. 1 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2008 tritt mit 1. Jänner 2009 in Kraft.
 (12) § 3 Abs. 4 (Anm.: richtig: § 3 Abs. 6), § 6c Abs. 1 Z 3, § 6c Abs. 2, § 6c Abs. 4 Z 2, § 6d Abs. 1, § 6e Abs. 2 und 3 in der Fassung des Qualitätssicherungsrahmengesetzes, BGBl. I Nr. 74/2011, treten mit 1. März 2012 in Kraft.
 (13) § 4 Abs. 3 und 4 und § 35b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012 treten mit 1. Jänner 2013 in Kraft.
+(14) Mit 1. Jänner 2014 treten
+- 1. § 6b Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
+- 2. § 7a Abs. 4, § 8a Abs. 6 letzter Satz, § 9 Abs. 3, § 15 Abs. 4, § 17a Abs. 4, § 26 Abs. 5, § 30 Abs. 2 letzter Satz, § 31 Abs. 2 letzter Satz und § 32 Abs. 2 letzter Satz außer Kraft.
