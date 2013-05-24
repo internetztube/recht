@@ -165,9 +165,10 @@ Bei der Erlassung der Arzneitaxe ist auf die Anordnung entsprechender Nachlässe
 (8) Waren, deren Verkauf den Apotheken nicht ausschließlich vorbehalten ist, ausgenommen Mittel zur Leistung Erster Hilfe und Verbandstoffe, dürfen während der Ladenschlußzeiten der zu ihrem Verkauf gleichfalls berechtigten Handelsgewerbetreibenden in Apotheken nicht abgegeben werden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR12128916","since":"1990-06-30","amended_by":"BGBl. Nr. 362/1990"} -->
+<!-- {"label":"§ 8a","id":"NOR40150102","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 8a. Innerhalb des in § 10 Abs. 3 und 4 genannten Umkreises dürfen dringend benötigte Arzneimittel an Patienten durch apothekeneigene Zustelleinrichtungen zugestellt werden.
+**Apothekeneigene Zustelleinrichtungen**
+§ 8a. Innerhalb eines Umkreises von sechs Straßenkilometern von der Betriebsstätte der bestehenden öffentlichen Apotheke dürfen dringend benötigte Arzneimittel an Patienten durch apothekeneigene Zustelleinrichtungen zugestellt werden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40029560","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
@@ -680,6 +681,16 @@ Die auf Grund der früheren Vorschriften erworbenen Rechte zum Betriebe von Apot
 § 62b. (1) Für Apotheker, die an einer österreichischen Universität den akademischen Grad eines Magisters der Pharmazie erworben haben oder deren ausländischer Studienabschluss von einer österreichischen Universität als dem inländischen Studienabschluss entsprechend nostrifiziert wurde, und die die Prüfung für den Apothekerberuf vor dem 1. Jänner 1994 abgelegt haben, ist die allgemeine Berufsberechtigung gegeben, sofern kein Tatbestand vorliegt, der nach § 3d zu einer Aberkennung oder dem Erlöschen der allgemeinen Berufsberechtigung führt.
 (2) Apotheker, die zum Zeitpunkt des Inkrafttretens des § 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2008 rechtmäßig als vertretungsberechtigter oder leitungsberechtigter Apotheker tätig sind, sind ohne zusätzliche Erteilung der allgemeinen Berufsberechtigung weiterhin berechtigt, als Apotheker tätig zu sein.
 
+## § 63
+<!-- {"label":"§ 63","id":"NOR40150107","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+
+§ 63. Das Gebiet der in den §§ 10 Abs. 2 Z 1, Abs. 3 und 3a, § 28 Abs. 2 und 3, § 29 Abs. 1 Z 2, Abs. 2 und 3 und § 62a genannten Gemeinde ergibt sich aus dem zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 41/2006 nach landesgesetzlichen Vorschriften jeweils festgelegtem Gemeindegebiet.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR40150108","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+
+§ 64. § 62a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
+
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12128979","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
 
@@ -715,7 +726,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40049861","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 68a","id":"NOR40150106","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *1) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
@@ -723,9 +734,9 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 (3) § 3b tritt mit 1. Jänner 2003 in Kraft. Die zu diesem Zeitpunkt anhängigen Verfahren sind nach der vorher geltenden Rechtslage weiterzuführen.
 (4) § 2, § 3 Abs. 1 Z 1, § 3 Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2004 treten mit 1. Juni 2002 in Kraft.
 § 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2004 tritt mit 1. Jänner 2003 in Kraft. Im Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 5/2004 anhängige Verfahren auf Verleihung des staatlichen Apothekerdiploms und Verfahren zur Erteilung einer Konzession zum Betrieb einer bestehenden öffentlichen Apotheke sind nach der vor diesem Zeitpunkt in Kraft gestandenen Rechtslage durchzuführen.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
-zu einem späteren Zeitpunkt erfolgen.
+(5) § 45, § 51 Abs. 3 und § 68a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
+-------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12128983","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
