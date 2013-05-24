@@ -97,10 +97,11 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 - 2. die Gesellschaft schriftlich erklärt, dass sie mangels Verfügbarkeit der notwendigen Ressourcen nicht in der Lage ist, die Leistungen entsprechend den inhaltlichen und zeitlichen Anforderungen des Gesellschafters zu erbringen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40080792","since":"2006-08-01"} -->
+<!-- {"label":"§ 5","id":"NOR40150336","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
-**Tochtergesellschaft**
+**Tochtergesellschaften**
 § 5. (1) Die Gesellschaft hat zur Erbringung von Dienstleistungen für andere öffentliche oder private Auftraggeber/Auftraggeberinnen eine Tochtergesellschaft zu gründen. Bezieht die Tochtergesellschaft in Erfüllung solcher Aufträge Leistungen der Gesellschaft, so hat sie diese der Gesellschaft nach marktüblichen Preisen abzugelten.
+(1a) Weiters hat die Gesellschaft zur Umsetzung ihrer Aufgaben im Rahmen der Zielsteuerung-Gesundheit gemäß des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 81/2013 in der jeweils geltenden Fassung, insbesondere Monitoring (Berichtswesen) und Qualitätsarbeit eine eigene Tochtergesellschaft zu gründen, an der der Bund, vertreten durch die Gesundheit Österreich GmbH, die Länder und die gesetzliche Krankenversicherung, vertreten durch den Hauptverband der österreichischen Sozialversicherungsträger, zu gleichen Teilen (je ein Drittel) zu beteiligen sind. Der Geschäftsführer der Gesundheit Österreich GmbH führt die Geschäfte der Tochtergesellschaft. Bezieht die Tochtergesellschaft in Erfüllung solcher Aufträge Leistungen der Gesellschaft, so ist der entstehende Aufwand der Gesellschaft nach Maßgabe einer abzuschließenden vertraglichen Regelung kostendeckend zu vergüten.
 (2) Aufträge, welche die Tochtergesellschaft im Rahmen ihrer Tätigkeit gemäß Abs. 1 durchführt, sind entsprechend der Auftragserteilung umzusetzen und dürfen durch den Gesellschafter nicht verändert werden. § 2 Abs. 5 ist anzuwenden.
 
 ## § 6
@@ -193,7 +194,7 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (4) Die Ausgestaltung der Beiräte ist in der Geschäftsordnung festzulegen. Über die Ausgestaltung des Beirats gemäß Abs. 3 entscheidet das Kuratorium.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40080801","since":"2006-08-01"} -->
+<!-- {"label":"§ 14","id":"NOR40150337","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Unternehmenskonzept, Planungs- und Berichtssystem, Arbeitsprogramm**
 § 14. (1) Die Gesellschaft ist nach kaufmännischen Grundsätzen, insbesondere jenen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit, zu führen. Der/Die Geschäftsführer/Geschäftsführerin hat innerhalb von drei Monaten ab Bestellung ein Unternehmenskonzept auszuarbeiten und der Generalversammlung zur Genehmigung vorzulegen. Jede Änderung bedarf der Genehmigung der Generalversammlung.
@@ -202,7 +203,7 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 - 2. die Erfüllung der Richtlinien gemäß § 15b Abs. 2 Bundeshaushaltsgesetz (BHG), BGBl. Nr. 213/1986, sichert,
 - 3. eine Bewertung der Zielsetzungen, Maßnahmen und deren Zielerreichung ermöglicht und
 - 4. den Vorgaben der Generalversammlung entspricht.
-(3) Die einzelnen Geschäftsbereiche der Gesellschaft sind in getrennten Rechnungskreisen darzustellen. Leistungen der Gesellschaft an die Tochtergesellschaft sind in einem gesonderten Rechnungskreis zu erfassen und in den Berichten gemäß Abs. 2 auszuweisen.
+(3) Die einzelnen Geschäftsbereiche der Gesellschaft sind in getrennten Rechnungskreisen darzustellen. Leistungen der Gesellschaft an die Tochtergesellschaften sind in einem gesonderten Rechnungskreis zu erfassen und in den Berichten gemäß Abs. 2 auszuweisen.
 (4) Die Gesellschaft hat auf der Grundlage des Unternehmenskonzepts bis spätestens 15. Oktober jeden Jahres ein Arbeitsprogramm für das folgende Kalenderjahr zu erstellen und der Generalversammlung zur Genehmigung vorzulegen. Das Arbeitsprogramm hat auch das nach Geschäftsbereichen gegliederte Budget mit Investitions-, Personal- und Finanzplan zu umfassen.
 
 ## § 15
