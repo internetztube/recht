@@ -630,7 +630,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40134543","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
+<!-- {"label":"§ 44","id":"NOR40150517","since":"2013-05-24","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -640,7 +640,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (5) Die Bestimmungen der §§ 2 Abs. 1, 4 Abs. 1 und 8, 5 Abs. 3, 8 Abs. 7, 9b, 9c Abs. 2, 11 Abs. 2, 11a, 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2004 treten am 1. August 2004 in Kraft.
 (6) §§ 2, 3, 5, 5a, 8, 9, 9a, 10a, 11a, 15, 16a, 17a und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 treten mit 1. Jänner 2005 in Kraft.
 (7) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 tritt mit 1. Jänner 2005 in Kraft. Für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 gilt § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2003 mit der Maßgabe,
-- 1. dass im zweiten Satz des Abs. 1 die Wortfolge „und von in Österreich niedergelassenen Rundfunkveranstaltern“ durch die Wortfolge „soweit es sich nicht um die Bereitsteller von Kommunikationsnetzen und -diensten zur Verbreitung von Rundfunk und Rundfunkzusatzdiensten handelt“ ersetzt wird sowie
+- 1. dass im zweiten Satz des Abs. 1 die Wortfolge „und von in Österreich niedergelassenen Rundfunkveranstaltern“ durch die Wortfolge „soweit es sich nicht um die Bereitsteller von Kommunikationsnetzen und diensten zur Verbreitung von Rundfunk und Rundfunkzusatzdiensten handelt“ ersetzt wird sowie
 - 2. dass
   - a) in Abs. 2 die Wortfolge „oder aus der Veranstaltung von Rundfunk (Branchen), mit Ausnahme des Programmentgelts (§ 31 ORF-G),“,
   - b) in Abs. 5 der letzte Satz,
@@ -657,7 +657,8 @@ entfallen.
 (14) § 17 Abs. 3, § 34a samt Überschrift sowie die Überschrift des § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Jänner 2011 in Kraft.
 (15) Die Überschrift zu § 33 und § 33 Abs. 3a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (16) § 17a samt Überschrift und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2011 treten mit 26. Mai 2011 in Kraft. § 17a Abs. 3 Z 3 findet auf Geschäftsführer Anwendung, die nach dem 26. Mai 2011 bestellt werden.
-(17) § 12 Abs. 1, § 13 Abs. 4 Z 1 und 2, § 35 und § 45 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2011 treten mit 1. Jänner 2012 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria in Angelegenheiten des Medienkooperations- und -förderungs-Transparenzgesetz (MedKF-TG) notwendigen organisatorischen und personellen Maßnahmen können bereits vor Inkrafttreten der Regelungen des MedKF-TG getroffen werden.
+(17) § 12 Abs. 1, § 13 Abs. 4 Z 1 und 2, § 35 und § 45 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2011 treten mit 1. Jänner 2012 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria in Angelegenheiten des Medienkooperations- und förderungs-Transparenzgesetz (MedKF-TG) notwendigen organisatorischen und personellen Maßnahmen können bereits vor Inkrafttreten der Regelungen des MedKF-TG getroffen werden.
+(18) § 3, § 4, § 19, § 22, § 24, § 30, §§ 36 bis 39 und § 41 sowie alle Abschnittsbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013 treten mit 1. Jänner 2014 in Kraft. Die Funktionsperiode der im Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 84/2013 tätigen Mitglieder- und Ersatzmitglieder des Bundeskommunikationssenates wird bis zum Ablauf des 31. Dezember 2013 erstreckt.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40134544","since":"2012-01-01","amended_by":"BGBl. I Nr. 125/2011"} -->
