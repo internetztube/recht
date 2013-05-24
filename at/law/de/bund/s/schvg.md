@@ -312,11 +312,11 @@ language_status: "official"
 § 37. Für die Sacherfordernisse der Schülervertretungen und für die Besorgung ihrer Kanzleigeschäfte ist im Rahmen der Landesschulräte bzw. des Bundesministeriums für Unterricht, Kunst und Sport Vorsorge zu treffen. Die Kosten hat der Bund zu tragen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12122962","since":"1990-09-01"} -->
+<!-- {"label":"§ 38","id":"NOR40150822","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **6. ABSCHNITT**
 **Inkrafttreten und Vollziehung**
 § 38. (1) Dieses Bundesgesetz tritt mit 1. September 1990 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft.
 (3) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz BGBl. Nr. 56/1981 außer Kraft.
-(4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht, Kunst und Sport betraut.
+(4) § 1, § 2 Abs. 2, § 4 Abs. 4, § 9 Abs. 3, § 24 Abs. 1, § 27 Abs. 1 und 2, § 30 Abs. 1 und 3, § 31 Abs. 2, § 34 Abs. 4, § 37, die Überschrift des § 38 und § 39 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt § 18 Abs. 2 letzter Satz außer Kraft.
