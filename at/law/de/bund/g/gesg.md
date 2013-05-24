@@ -361,7 +361,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40133364","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40150196","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Schlussbestimmungen**
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -391,6 +391,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (23) Die Bestimmung des § 18 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 tritt mit 1. Jänner 2008 in Kraft.
 (24) § 6a Abs. 1 Z 6, § 6a Abs. 4 und 6 und § 8 Abs. 2 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2008 treten mit Inkrafttreten des Gewebesicherheitsgesetzes, BGBl. I Nr. 49/2008 in Kraft.
 (25) § 12 Abs. 1a und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 tritt mit 1. Jänner 2012 in Kraft.
+(26) § 6a Abs. 2, 3 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40124898","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
