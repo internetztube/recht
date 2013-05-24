@@ -194,7 +194,7 @@ language_status: "official"
 § 23. Den Bediensteten des Bundes, die bei einer Behörde oder Dienststelle im Sinne des § 13 Abs. 1 beschäftigt sind, die dort zugelassene Sprache einer Volksgruppe beherrschen und sie in Vollziehung dieses Bundesgesetzes verwenden, gebührt nach Maßgabe besoldungsrechtlicher Vorschriften eine Zulage.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40129759","since":"2011-07-27","amended_by":"BGBl. I Nr. 46/2011"} -->
+<!-- {"label":"§ 24","id":"NOR40150418","since":"2013-05-24","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Feber 1977 in Kraft.
 (2) Damit Verordnungen auf Grund dieses Bundesgesetzes bereits zu dem in Abs. 1 bezeichneten Zeitpunkt kundgemacht werden können, können die notwendigen Maßnahmen einschließlich der in diesem Bundesgesetz vorgesehenen Herstellung des Einvernehmens mit dem Hauptausschuß des Nationalrates bereits vor diesem Zeitpunkt getroffen werden. Diese Verordnungen dürfen jedoch frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt kundgemacht und in Kraft gesetzt werden.
@@ -210,6 +210,9 @@ language_status: "official"
 - 6. die Verordnung der Bundesregierung über die Bestimmung der Gerichte, Verwaltungsbehörden und sonstigen Dienststellen, vor denen die slowenische Sprache zusätzlich zur deutschen Sprache als Amtssprache zugelassen wird, BGBl. Nr. 307/1977, in der Fassung der Kundmachung BGBl. II Nr. 428/2000.
 (7) (Verfassungsbestimmung) Die §§ 12 Abs. 1 bis 3, 13 Abs. 1 und § 22a sowie die Anlagen 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2011 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (8) Das Inkrafttreten des Bundesgesetzes BGBl. I Nr. 46/2011 darf nicht dazu verwendet werden, zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende zweisprachige Bezeichnungen und Aufschriften topographischer Natur, die von Gebietskörperschaften oder von sonstigen Körperschaften und Anstalten des öffentlichen Rechts angebracht wurden, zu beseitigen.
+(9) In der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013 treten in Kraft:
+- 1. § 23 mit Ablauf des 26. Juli 2011;
+- 2. § 4 Abs. 1 mit 1. Jänner 2014.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12008788","since":"1977-02-01"} -->
