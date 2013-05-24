@@ -2771,6 +2771,12 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 (2) § 190 Abs. 5 tritt mit Ablauf des 30. Juni 2013 außer Kraft.
 (3) Leidet der (die) Versicherte am 1. Jänner 2013 an einer Krankheit, die erst auf Grund des Bundesgesetzes BGBl. I Nr. 123/2012 als Berufskrankheit gilt, oder ist er (sie) vor dem 1. Jänner 2013 an einer solchen Krankheit gestorben, so sind an ihn (sie) oder an seine (ihre) Hinterbliebenen die Leistungen der Unfallversicherung zu erbringen, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist; die Leistungen sind frühestens ab 1. Jänner 2013 zu erbringen, wenn der Antrag bis zum Ablauf des 31. Dezember 2014 gestellt wird; wird der Antrag nach dem 31. Dezember 2014 gestellt, so gebühren die Leistungen frühestens ab dem Tag der Antragstellung.
 
+## § 235
+<!-- {"label":"§ 235","id":"NOR40150985","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+
+**Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 81/2013**
+§ 235. Die §§ 51 Abs. 1 Z 1 und 5, die Überschrift zu 65b, 65b Abs. 1, 72 Abs. 1 Z 3, 147a Abs. 1 Z 8 und 9 sowie 218 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten rückwirkend mit 1. Jänner 2013 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
