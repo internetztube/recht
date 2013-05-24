@@ -869,7 +869,7 @@ in österreichisches Recht umgesetzt.
 (6) § 54a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40130000","since":"2011-07-30","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 62a","id":"NOR40150039","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 62a. (1) Mit 1. Juni 2002 treten
 - 1. § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 sowie
@@ -881,6 +881,11 @@ in Kraft.
 - 1. §§ 13 und 61a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
 - 2. §§ 14, 14a und 15 samt Überschriften außer Kraft.
 (5) § 11 Abs. 4 und § 13 Abs. 1 in der Fassung des Qualitätssicherungsrahmengesetzes, BGBl. I Nr. 74/2011, tritt mit 1. März 2012 in Kraft.
+(6) (Anm.: wurde nicht vergeben)
+(7) (Anm.: wurde nicht vergeben)
+(8) Mit 1. Jänner 2014 treten
+- 1. § 12 Abs. 2 Z 3 und § 42b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
+- 2. § 12 Abs. 7, § 17 Abs. 4, § 21 Abs. 6 letzter Satz, § 38 Abs. 3 und § 42b Abs. 2 außer Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40097202","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
