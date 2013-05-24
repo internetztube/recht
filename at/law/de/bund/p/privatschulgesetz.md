@@ -300,7 +300,7 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 - c) die §§ 187 bis 203 der Verordnung des Ministeriums für Kultus und Unterricht vom 29. September 1905, RGBl. Nr. 159 (Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen).
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40138446","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 29","id":"NOR40150808","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **§ 29.**
 (1) Dieses Bundesgesetz tritt am 1. November 1962 in Kraft.
@@ -310,6 +310,7 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 - 2. § 24 tritt mit 1. Jänner 2002 in Kraft.
 (4) § 14 Abs. 2 lit. b, § 23 Abs. 2 und 4 sowie § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2008 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (5) § 19 Abs. 1 lit. b, § 21 Abs. 2, § 23 Abs. 3 und § 27 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 tritt mit 1. September 2012 in Kraft.
+(6) § 23 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40098898","since":"2008-06-05","amended_by":"BGBl. I Nr. 71/2008"} -->
