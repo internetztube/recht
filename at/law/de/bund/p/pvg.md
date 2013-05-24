@@ -717,6 +717,12 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 **Weiterführung der Geschäfte bei der Datenschutzkommission**
 § 42h. Bis 31. Dezember 2013 erstreckt sich die Zuständigkeit des beim Bundeskanzleramt am 30. April 2013 eingerichteten Dienststellenausschusses auch auf die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Datenschutzkommission.
 
+## § 42l
+<!-- {"label":"§ 42l","id":"NOR40160136","since":"2013-05-24","amended_by":"BGBl. I Nr. 210/2013"} -->
+
+**Organisatorische Maßnahmen anlässlich der Einrichtung der Personalvertretungsaufsichtsbehörde**
+§ 42l. Die Maßnahmen, die für eine unverzügliche Aufnahme der Tätigkeit der Aufsichtsbehörde erforderlich sind (wie insbesondere die für die Bestellung der Mitglieder der Aufsichtsbehörde notwendigen organisatorischen und personellen Maßnahmen), können bereits mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 82/2013 getroffen werden.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40109125","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
 
