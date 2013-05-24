@@ -163,7 +163,7 @@ Gleiches gilt in den Fällen der Z 1 auch wenn die Personen am 31. März 1996 ni
 (5) Der Bund hat der Versicherungsanstalt des österreichischen Bergbaues aus der Gebarung Arbeitsmarktpolitik den Aufwand für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes in der Höhe von 1 764 764 Schilling abzüglich der Beträge gemäß dem zweiten Satz mit Fälligkeit am 30. April 1996 zu ersetzen. Von vorgenannter Summe sind die Pensionsversicherungsbeiträge (§ 18 Abs. 4), die von den Arbeitgebern für den Monat April 1996 geleistet wurden, abzuziehen.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40124853","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 5","id":"NOR40150362","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Artikel V**
 **Wirksamkeitsbeginn**
@@ -181,7 +181,7 @@ Gleiches gilt in den Fällen der Z 1 auch wenn die Personen am 31. März 1996 ni
 - 4. ihr Dienstverhältnis auf Grund eines vor dem 1. April 1995 geschlossenen gerichtlichen Vergleiches erst später beendet wurde.
 (7a) Abs. 7 Z 1 ist bei Anträgen ab 1. Jänner 2001 nur anzuwenden, wenn der Dienstnehmer zuletzt nicht nur vorübergehend in einem Dienstverhältnis zu einem knappschaftlichen Betrieb im Sinne des § 15 Abs. 1 und 2 ASVG stand.
 (8) § 7 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
-(9) § 1 Abs. 1, § 5, § 7 Abs. 3, § 18 Abs. 3 und 4, § 19 (Anm.: § 19 wurde nicht novelliert) und Art. IV Abs. 3 (Anm.: richtig: und Abs. 4) in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 treten mit 1. April 1996 in Kraft. Art. IV Abs. 4 zweiter Satz ist anzuwenden. Art. V Abs. 7 gilt für § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1955 mit der Maßgabe, daß in § 1 Abs. 1 anstelle des Ausdruckes ,Geltungsbereich dieses Bundesgesetzes` der Ausdruck ,Geltungsbereich des ASVG` und im Art. V Abs. 7 anstelle des Ausdruckes ,1995` jeweils der Ausdruck ,1996` tritt. § 18 Abs. 4 gilt nur bei Ansprüchen, deren Anfallstag nach dem 31. März 1996 liegt.
+(9) § 1 Abs. 1, § 5, § 7 Abs. 3, § 18 Abs. 3 und 4, § 19 (Anm.: § 19 wurde nicht novelliert) und Art. IV Abs. 3 (Anm.: richtig: und Abs. 4) in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 treten mit 1. April 1996 in Kraft. Art. IV Abs. 4 zweiter Satz ist anzuwenden. Art. V Abs. 7 gilt für § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1955 mit der Maßgabe, daß in § 1 Abs. 1 anstelle des Ausdruckes,Geltungsbereich dieses Bundesgesetzes` der Ausdruck,Geltungsbereich des ASVG` und im Art. V Abs. 7 anstelle des Ausdruckes,1995` jeweils der Ausdruck,1996` tritt. § 18 Abs. 4 gilt nur bei Ansprüchen, deren Anfallstag nach dem 31. März 1996 liegt.
 (10) Die §§ 5 Abs. 1, 7 Abs. 1 Z 3, 8 bis 14 und 19 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft. Art. IV Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. April 1996 in Kraft.
 (11) Für Ansprüche auf Sonderunterstützung gemäß Art. IV Abs. 3 in der Fassung des Arbeitsmarktpolitikgesetzes 1996, BGBl. Nr. 153/1996, ist das Sonderunterstützungsgesetz in der Fassung des Arbeitsmarktpolitikgesetzes 1996 weiter anzuwenden. Dabei ist § 51 Abs. 4 des Arbeitslosenversicherungsgesetzes 1977 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 anzuwenden.
 (12) Es treten in Kraft:
@@ -203,6 +203,7 @@ Gleiches gilt in den Fällen der Z 1 auch wenn die Personen am 31. März 1996 ni
 (23) § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt mit 1. Jänner 2010 in Kraft.
 (24) § 5 Abs. 4, § 7 Abs. 3 sowie § 18 Abs. 1, 3 und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (25) § 1 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft und gilt ausnahmslos für Ansprüche auf Sonderunterstützung, die erstmals für Zeitraume nach Ablauf des 31. Dezember 2010 zuerkannt werden.
+(26) § 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 tritt rückwirkend mit 1. Jänner 2013 in Kraft und mit dem durch Verordnung des Bundesministers für Gesundheit gemäß § 675 Abs. 3 ASVG festgestellten Zeitpunkt außer Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12096613","since":"1974-01-01"} -->
