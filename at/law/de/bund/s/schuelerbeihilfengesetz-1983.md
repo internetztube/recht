@@ -391,7 +391,7 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 - 4. im übrigen der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40141396","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40150806","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 § 26. (1) § 1 Abs. 7, § 3 Abs. 2, § 8 Abs. 2, § 11 Abs. 1, § 12 Abs. 9 und 11, § 13, § 16 Abs. 2, § 18 Abs. 2 sowie § 25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
 (2) § 1 Abs. 7, § 3, § 4 Abs. 2, § 5 Z 2, § 6, § 9 Abs. 1, § 10, § 11 Abs. 2, § 12 Abs. 2 bis 6 und 8 bis 10, § 18 Abs. 2 und 3 sowie § 24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 640/1994 treten mit 1. September 1994 in Kraft.
@@ -423,6 +423,7 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 - 2. § 8 Abs. 1 tritt hinsichtlich der 11. Schulstufen von zumindest dreijährigen mittleren und höheren Schulen mit 1. September 2018 und hinsichtlich der weiteren Schulstufen dieser Schularten jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft.
 (14) § 9 Abs. 1, § 13 Z 3 und § 25 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012 treten mit 1. Jänner 2013 in Kraft.
 (15) Bis 31. Dezember 2016 sind § 9 Abs. 1, § 13 Z 3 und § 25 Z 3 auch auf Schulen für den medizinisch-technischen Fachdienst anzuwenden.
+(16) Der Einleitungssatz zu § 13 sowie § 13 Z 2, 3 und 4, § 14 Abs. 3 sowie § 16 Abs. 2 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt § 16 Abs. 4 außer Kraft.
 _____________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
