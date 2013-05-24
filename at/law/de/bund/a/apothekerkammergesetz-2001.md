@@ -847,7 +847,7 @@ insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des vierten Absch
 (3) Die näheren dienstrechtlichen Bestimmungen einschließlich der Anstellungserfordernisse sowie der gehalts- und pensionsrechtlichen Bestimmungen werden in einer Dienstordnung geregelt. Die Dienstordnung ist vom Kammervorstand zu beschließen und unverzüglich dem Bundesminister für soziale Sicherheit und Generationen zur Kenntnis zu bringen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40023393","since":"2001-09-01"} -->
+<!-- {"label":"§ 74","id":"NOR40150125","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **6. Abschnitt**
 **Finanzen und Kontrolle**
@@ -856,7 +856,7 @@ insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des vierten Absch
 (2) Die Umlagenordnung hat nähere Bestimmungen insbesondere über die Festsetzung der Kammerumlage, die Höchstgrenze für selbständige und angestellte Apotheker, die Bemessung, Vorschreibung, Einhebung und Fälligkeit der Kammerumlage sowie über die Einbehaltung der Kammerumlage von Rezepterlösen bei der Pharmazeutischen Gehaltskasse für Österreich vorzusehen. Die Umlagenordnung kann einen Mindestsatz für die Kammerumlage vorsehen.
 (3) Die Apothekenleiter sind verpflichtet, der Apothekerkammer die für die Bemessung der Kammerumlage erforderlichen Daten bekannt zu geben und die notwendigen Auskünfte zu erteilen sowie die erforderlichen Unterlagen zur Verfügung zu stellen. Die Apothekerkammer ist berechtigt, die Vorlage von Nachweisen, insbesondere von steuerbehördlich bestätigten Umsatzsteuererklärungen, zu verlangen. Wird diesen Verpflichtungen nicht rechtzeitig und vollständig entsprochen, kann die Vorschreibung auf Grund einer Schätzung erfolgen; diese ist unter Berücksichtigung aller für die Errechnung der Kammerumlage bedeutsamen Umstände vorzunehmen.
 (4) Erste Instanz für das Verfahren über die Kammerumlage ist der Präsident. Gegen Beschlüsse des Präsidenten steht den Betroffenen das Recht der Beschwerde an eine bei der Apothekerkammer in Wien errichtete Umlagenschiedskommission (§ 75) zu.
-(5) Rückständige Umlagen, Gebühren für Sonderleistungen und sonstige Pflichtbeiträge sind im Verwaltungsweg einzubringen. Der Rückstandsausweis ist ein Exekutionstitel im Sinne des § 1 der Exekutionsordnung, RGBl. Nr. 79/1896.
+(5) Rückständige Umlagen, Gebühren für Sonderleistungen und sonstige Pflichtbeiträge können nach Ausstellung eines Rückstandsausweises durch den Präsidenten nach dem Verwaltungsvollstreckungsgesetz 1991, BGBl. Nr. 53, eingebracht werden.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40023394","since":"2001-09-01"} -->
@@ -955,7 +955,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 § 80. Der Schriftwechsel der Apothekerkammer sowie ihrer Organe mit öffentlichen Behörden und Ämtern ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40120720","since":"2011-01-01","amended_by":"BGBl. I Nr. 78/2010"} -->
+<!-- {"label":"§ 81","id":"NOR40150129","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **8. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -975,6 +975,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 (10) Die §§ 40, 45, 46, 47, 56, 60 und 61 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
 (11) Die §§ 2 und 2a samt Überschriften, § 10 Abs. 1(Anm.: richtig: Abs. 2) Z 3a, 4a und 4b, § 28 samt Überschrift, die Änderungen in den §§ 71, 76 und 77, die §§ 79 bis 79d samt Überschriften und 81 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2009 treten mit 1. Jänner 2010 in Kraft.
 (12) Die §§ 23 Abs. 1 und 2, 37 Abs. 2, 38 Abs. 2, § 81 Abs. 5a und Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2010 treten mit 1. Jänner 2011 in Kraft.
+(13) § 7 Abs. 7, § 9 Abs. 1, § 13 Abs. 1 Z 1, § 17 Abs. 4, § 32 Abs. 6, § 43 Abs. 2, § 45 Abs. 4, § 47 Abs. 3, § 48 Abs. 2 und 3, § 50, § 57 samt Überschrift, § 66 Abs. 2 und 3, § 68 Abs. 1, 3 und 4, § 69, § 70 Abs. 2 und 3, § 74 Abs. 4, § 79b Abs. 2, § 79c Abs. 7 und § 82 Z 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 58 bis 65 samt Überschrift und § 75 samt Überschrift treten mit Ablauf des 31.12.2013 außer Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40023401","since":"2001-09-01"} -->
