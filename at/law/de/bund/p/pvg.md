@@ -731,7 +731,7 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40146748","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 45","id":"NOR40149957","since":"2013-05-24","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -786,6 +786,9 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 (32) In der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten in Kraft:
 - 1. § 11 Abs. 1 Z 1 bis Z 3 sowie § 13 Abs. 1 Z 1 und § 42f samt Überschrift mit 1. Jänner 2014,
 - 2. § 9 Abs. 1 lit. p, § 14 Abs. 1 lit. e, § 21 Abs. 2, § 21 Abs. 3 lit. d, § 42e samt Überschriften mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag in Kraft.
+(33) § 13 Abs. 2 in der Fassung der Z 1a und § 42h samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2013 treten mit 1. Mai 2013 in und mit Ablauf des 31. Dezember 2013 außer Kraft.
+(34) § 10 Abs. 7, § 13 Abs. 2 in der Fassung der Z 1b, § 20 Abs. 2 und 13, § 21 Abs. 6, § 22 Abs. 8, § 23 Abs. 2 lit. e, § 26 Abs. 4, § 39 Abs. 1 bis 5 und die §§ 40 bis 41f samt Überschriften, § 42 lit. d, § 42g samt Überschriften und § 42i samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2013 treten mit 1. Jänner 2014 in Kraft.
+(35) (Verfassungsbestimmung) § 39 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
