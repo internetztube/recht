@@ -1108,7 +1108,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 94. Gegen Bescheide der unabhängigen Verwaltungssenate in den Ländern, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40122333","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 95","id":"NOR40150321","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
@@ -1151,6 +1151,7 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 (16) § 61 Abs. 1 Z 2 und 3 sowie § 67 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2009, BGBl. I Nr. 52, treten rückwirkend mit 1. Jänner 2009 in Kraft.
 (17) §§ 78 und 79 treten mit 1. April 2011 außer Kraft. Gleichzeitig treten § 10 Abs. 7 und 8, § 11 hinsichtlich der Wortfolge „der Codexkommission“, § 12, § 13 Abs. 1, § 14, § 15 und § 24 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2010 in Kraft.
 (18) § 38 Abs. 1 Z 6 und § 74 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2010 sowie § 90 Abs. 4 Z 8 treten mit 1. Jänner 2011 in Kraft.
+(19) § 28 Abs. 2 vorletzter Satz, § 40, § 58 Abs. 3, § 59 Abs. 5, § 91 Abs. 2 und § 94 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft. § 28 Abs. 6, § 39 Abs. 5 und § 45 Abs. 7 treten mit 1. Jänner 2014 außer Kraft.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40074193","since":"2006-01-21"} -->
