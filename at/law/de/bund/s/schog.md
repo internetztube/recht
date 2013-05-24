@@ -732,11 +732,11 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (4) Ferner sind im Lehrplan Bewegung und Sport als unverbindliche Übung und eine lebende Fremdsprache als Freigegenstand vorzusehen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12127405","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 48","id":"NOR40150834","since":"2013-05-24","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 **b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Berufsschulen**
 **§ 48. Aufbau der Berufsschulen**
-(1) Die Berufsschulen umfassen so viele Schulstufen (Schuljahre), wie es der Dauer des Lehrverhältnisses (Ausbildungsverhältnisses im Sinne des § 30 Berufsausbildungsgesetz, BGBl. Nr. 142/1969) entspricht, wobei jeder Schulstufe – soweit es die Schülerzahl zuläßt – eine Klasse zu entsprechen hat.
+(1) Die Berufsschulen umfassen so viele Schulstufen (Schuljahre), wie es der Dauer des Lehrverhältnisses (Ausbildungsverhältnisses) entspricht, wobei jeder Schulstufe – soweit es die Schülerzahl zuläßt – eine Klasse zu entsprechen hat.
 (2) § 11 Abs. 5 findet Anwendung.
 
 ## § 49
@@ -1294,7 +1294,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) Die Anzahl der Klassen an öffentlichen Hauptschulen und an privaten Hauptschulen mit Öffentlichkeitsrecht, die als Neue Mittelschule geführt werden, darf ab den Schuljahren 2012/13 660 zusätzliche erste Klassen, 2013/2014 496 zusätzliche erste Klassen und 2014/15 314 zusätzliche erste Klassen im Bundesgebiet nicht überschreiten. Im Schuljahr 2015/16 ist die Neue Mittelschule an den restlichen ersten Klassen der Hauptschule zu führen, sodass mit Beginn des Schuljahres 2018/19 die Hauptschule durch die Neue Mittelschule ersetzt wird.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40140978","since":"2012-08-15","amended_by":"BGBl. I Nr. 79/2012"} -->
+<!-- {"label":"§ 131","id":"NOR40150949","since":"2013-05-24","amended_by":"BGBl. II Nr. 75/2013"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
