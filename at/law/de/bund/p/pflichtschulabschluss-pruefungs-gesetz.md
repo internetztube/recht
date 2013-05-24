@@ -151,10 +151,11 @@ gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogisc
 § 12. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40141545","since":"2012-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40150802","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Inkrafttreten**
-§ 13. Dieses Bundesgesetz sowie die Anlagen 1 und 2 zu diesem Bundesgesetz treten mit 1. September 2012 in Kraft.
+§ 13. (1) Dieses Bundesgesetz sowie die Anlagen 1 und 2 zu diesem Bundesgesetz treten mit 1. September 2012 in Kraft.
+(2) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40141546","since":"2012-09-01"} -->
