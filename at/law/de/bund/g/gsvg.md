@@ -5202,6 +5202,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (3) Auf Versicherte, deren Zusatzversicherung nach § 9 GSVG zum Inkrafttreten dieses Bundesgesetzes aufrecht ist, ist die bisherige Rechtslage bis zum 31. Dezember 2013 weiterhin anzuwenden. Diese können jedoch unwiderruflich erklären, dass die neue Rechtslage ab dem der Erklärung folgenden Monatsersten angewendet werden soll. Erfolgt bis 31. Dezember 2013 keine derartige Erklärung, ist ab 1. Jänner 2014 die neue Rechtslage anzuwenden. Hat eine Arbeitsunfähigkeit infolge Krankheit vor dem Übertritt oder der Überführung in die neue Rechtslage begonnen, dann sind die Leistungen bis zum Eintritt der Arbeitsfähigkeit oder dem früheren Eintritt der Höchstdauer an Krankengeldbezug nach dem Altrecht zu beurteilen. Die Wartezeit nach § 105 Abs. 2 in der am 31. Dezember 2012 geltenden Fassung ist auf jene in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2012 anzurechnen.
 (4) Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 123/2012 können rückwirkend mit 1. Jänner 2013 in Kraft treten.
 
+## § 351
+<!-- {"label":"§ 351","id":"NOR40150973","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 81/2013**
+§ 351. Die §§ 78 Abs. 1 Z 1 und 5, die Überschrift zu 99b, 99b Abs. 1, 101 Abs. 1 Z 3, 210 Abs. 1 Z 8 und 9 sowie 319 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten rückwirkend mit 1. Jänner 2013 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
