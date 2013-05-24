@@ -965,7 +965,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40149282","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40150341","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1101,9 +1101,10 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (131) Die §§ 7 Abs. 3 Z 2, 14 Abs. 7, 15 Abs. 1 Z 6, 16 Abs. 1 lit. j, 21 Abs. 1 siebenter Satz, 36a Abs. 3, 40, 40a, 41 Abs. 1 zweiter Satz, 50 Abs. 1 letzter Satz und § 83 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 treten mit 1. Juli 2013 in Kraft.
 (132) Die §§ 26 Abs. 1 und 26a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 treten mit 1. Juli 2013 in Kraft und gelten für Ansprüche auf Weiterbildungsgeld und Bildungsteilzeitgeld für Zeiträume nach dem 30. Juni 2013. Für Ansprüche auf Weiterbildungsgeld, die bereits vor dem Ablauf des 30. Juni 2013 begonnen haben, gelten die am 30. Juni 2013 geltenden Regelungen auch nach dem 30. Juni 2013 weiter.
 (133) Die §§ 48 Abs. 1, 56 samt Überschrift und 69 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
+(134) Die §§ 32 Abs. 6 und 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten rückwirkend mit 1. Jänner 2013 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40095449","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40150342","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1120,6 +1121,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (12) § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit Ablauf des 31. Dezember 2008 außer Kraft.
 (13) § 26a tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
 (14) Die Verordnung des Bundesministers für Arbeit und Soziales über die Zulassung von Personen, die im Interesse Österreichs Hilfe im Ausland leisten, zur freiwilligen Selbstversicherung in der Arbeitslosenversicherung, BGBl. Nr. 519/1989, tritt mit Ablauf des 31. Dezember 2008 außer Kraft. Personen, die am 31. Dezember 2008 gemäß dieser Verordnung in der Arbeitslosenversicherung versichert sind, sind ab 1. Jänner 2009 gemäß § 3 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 in der Arbeitslosenversicherung versichert.
+(15) § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit dem durch Verordnung des Bundesministers für Gesundheit gemäß § 675 Abs. 3 ASVG festgestellten Zeitpunkt außer Kraft.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR40095450","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
