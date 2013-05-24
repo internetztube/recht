@@ -304,7 +304,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40138428","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 35","id":"NOR40150831","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -344,6 +344,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereits von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 9/2012 folgenden Tag an erlassen werden, Verordnungen auf Grund der in Z 3 genannten Bestimmung allerdings bis spätestens zum Ablauf des 31. August 2016; sie treten frühestens mit den in Z 2 und 4 genannten Zeitpunkten bzw. mit den in Z 3 genannten Zeitpunkten in Kraft.
 (3i) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 tritt mit 1. September 2012 in Kraft.
 (4) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft gesetzt werden.
+(5) § 31c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40136163","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
