@@ -639,7 +639,7 @@ Die Mitglieder werden dem Bundesminister für Gesundheit namhaft gemacht; für j
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40144493","since":"2012-12-29","amended_by":"BGBl. I Nr. 114/2012"} -->
+<!-- {"label":"§ 44","id":"NOR40150139","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -679,6 +679,9 @@ soweit diese Anlagen und Haltungseinrichtungen jedoch zum In-Kraft-Tretens-Zeitp
 (19) Die §§ 5 Abs. 5, 23 Z 1, 24 Abs. 3, 24a Abs. 2 Z 1 lit. b, 24a Abs. 4, 28 Abs. 1, 39 Abs. 1, 4 und 5, 41a, 42, 42a, 46 Z 1, 2 und 7 sowie die Überschrift von § 31 in der Fassung des Bundesgesetzes, BGBl. I Nr. 80/2010, treten mit dem ersten Tag des auf die Kundmachung folgenden Monats in Kraft, gleichzeitig erlischt die nach den bisherigen Regelungen erfolgte Bestellung der Mitglieder des Tierschutzrates.
 (20) Die §§ 3 Abs. 3 Z 1, 10 sowie 25 Abs. 2 in der Fassung des Tierversuchsrechtsänderungsgesetzes, BGBl. I Nr. 114/2012 treten mit 1. Jänner 2013 in Kraft.
 (21) Die §§ 5 Abs. 2 Z 1 lit. m, § 7 Abs. 5 erster Satz, § 38 Abs. 8 und § 42 Abs. 2 Z10 in der Fassung BGBl. I Nr. 114/2012 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
+(22) Mit 1. Jänner 2014 tritt
+- 1. § 33 Abs. 2 außer Kraft und
+- 2. § 41 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft.
 ____________________________________________________________________
 1 LGBl. für Burgenland Nr. 33/1996, LGBl. für Kärnten Nr. 39/1994 idF Nr. 72/1995, LGBl. für Niederösterreich 0812, LGBl. für Oberösterreich Nr. 71/1995, LGBl. für Salzburg Nr. 119/1995, LGBl. für Steiermark Nr. 65/1995 idF Nr. 66/1995, LGBl. für Tirol Nr. 72/1995 idF Nr. 73/1995, LGBl. für Vorarlberg Nr. 34/1995 idF Nr. 68/1995, LGBl. für Wien Nr. 23/1994 idF Nr. 10/1995.
 
