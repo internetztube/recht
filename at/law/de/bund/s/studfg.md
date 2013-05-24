@@ -1004,7 +1004,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40146428","since":"2013-01-12","amended_by":"BGBl. I Nr. 18/2013"} -->
+<!-- {"label":"§ 78","id":"NOR40150739","since":"2013-05-24","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1036,6 +1036,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (27) § 6 Z 4, § 15 Abs. 3 und Abs. 6, § 17 Abs. 4, § 18 Abs. 6 und 7, § 19 Abs. 3 Z 2 und 3 und Abs. 6, § 20 Abs. 1, § 28, § 29, § 30 Abs. 6, § 31 Abs. 1 und Abs. 4, § 32 Abs. 2 und Abs. 4 Z 2, § 37 Abs. 2, § 39 Abs. 4 und Abs. 8, § 41 Abs. 5, § 48 Abs. 3, § 49 Abs. 3, § 50 Abs. 2, § 52b Abs. 3 Z 2, § 52c Abs. 2 und 4, § 52d, § 56 Abs. 4, § 56d, § 57, § 58, § 61 Abs. 4, § 63, § 64, § 68 Abs. 1 sowie § 75 Abs. 30 und 31 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2008 treten mit 1. September 2008 in Kraft. § 19 Abs. 10, § 20 Abs. 3 bis Abs. 7, § 21, § 22 und § 22a treten mit Ablauf des 31. August 2008 außer Kraft.
 (28) § 75 Abs. 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2008 tritt rückwirkend mit 1. September 2008 in Kraft. § 52c Abs. 2 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 134/2008 tritt mit 1. Jänner 2009 in Kraft.
 (29) § 32 Abs. 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2013 tritt mit 1. September 2013 in Kraft.
+(30) § 19, § 42, § 45 Abs.1, § 46 und § 52b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40113354","since":"2009-12-31"} -->
