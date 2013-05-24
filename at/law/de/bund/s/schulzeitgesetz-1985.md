@@ -182,7 +182,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40138421","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 16a","id":"NOR40150947","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -209,6 +209,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (8) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten wie folgt in Kraft:
 - 1. § 4 Abs. 4 tritt mit 1. September 2012 in Kraft;
 - 2. (Grundsatzbestimmung) die Überschrift des Unterabschnitts A in Abschnitt II tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2012 in Kraft zu setzen.
+(9) § 2 Abs. 4 Z 3, Abs. 5 und 7 sowie § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40096114","since":"2008-01-01","amended_by":"BGBl. I Nr. 29/2008"} -->
