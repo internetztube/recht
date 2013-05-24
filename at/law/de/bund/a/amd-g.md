@@ -851,7 +851,7 @@ nicht nachkommt.
 § 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40119574","since":"2010-07-20","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 69","id":"NOR40150482","since":"2013-05-24","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **In-Kraft-Treten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. August 2001 in Kraft.
@@ -862,4 +862,5 @@ nicht nachkommt.
 (6) § 13 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2006 tritt mit 1. August 2001 in Kraft. Vertragliche Vereinbarungen, die auf Grundlage des § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2001 abgeschlossen wurden, bleiben unberührt. § 20 Abs. 2 und § 67 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2006 treten mit 1. Juli 2006 in Kraft.
 (7) §§ 1, 2, 6, 9, 10, 11, 12, 23, 25, 25a, 26, 28 und 56 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2007 treten mit 1. August 2007 in Kraft. Mit Ablauf des 31. Dezember 2009 tritt die Bestimmung des § 25a Abs. 5 Z 6 außer Kraft; auf diese Bestimmung gestützte Auflagen sind entsprechend zu befristen.
 (8) §§ 36, 44, 45 und 46 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2009 treten mit 1. März 2009 in Kraft.
-(8) §§ 1 bis 23, 25 bis 45, 49 bis 54, 56, 59 bis 64 und 67 samt Abschnittsbezeichnungen, Abschnittsüberschriften, Paragraphenbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Oktober 2010 in Kraft.
+(9) §§ 1 bis 23, 25 bis 45, 49 bis 54, 56, 59 bis 64 und 67 samt Abschnittsbezeichnungen, Abschnittsüberschriften, Paragraphenbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Oktober 2010 in Kraft.
+(10) §§ 1, 2, 4, 5, 6, 9, 11, 21, 23, 25, 25a und 64 sowie die Änderungen in den Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013 treten mit 1. Jänner 2014 in Kraft.
