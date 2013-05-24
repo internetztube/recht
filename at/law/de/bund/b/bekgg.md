@@ -138,10 +138,11 @@ language_status: "official"
 (2) Nach der Kundmachung der Verordnung, mit welcher die Aufhebung der Anerkennung erfolgte, ist binnen drei Werktagen ein Feststellungsbescheid über die Gründe zu erlassen, der den Namen der Religionsgesellschaft und die zuletzt zur Außenvertretung befugten Organe zu enthalten hat und an diese zuzustellen ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12127749","since":"1998-01-10"} -->
+<!-- {"label":"§ 12","id":"NOR40150836","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Schlußbestimmungen**
-§ 12. Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+§ 12. (1) Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12127750","since":"1998-01-10"} -->
