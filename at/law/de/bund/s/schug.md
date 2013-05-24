@@ -715,7 +715,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 - 2. die Personalien des Prüfungskandidaten;
 - 3. die Bezeichnung des Lehrplanes, nach dem unterrichtet wurde;
 - 4. die Themenstellung der abschließenden Arbeit gemäß § 34 Abs. 3 Z 1;
-- 5. die Beurteilung der Leistungen in den einzelnen Prüfungsgebieten der Vorprüfung und der Hauptprüfung (im Falle der Beurteilung eines Prüfungsgebietes der Klausurprüfung nach Ablegen einer zusätzlichen mündlichen Kompensationsprüfung mit „Befriedigend“ oder „Genügend“ auch einen Hinweis auf die Ablegung der mündlichen Kompensationsprüfung);
+- 5. die Beurteilung der Leistungen in den einzelnen Prüfungsgebieten der Vorprüfung und der Hauptprüfung;
 - 6. bei der Hauptprüfung die Gesamtbeurteilung der Leistungen gemäß § 38 Abs. 6;
 - 7. allenfalls die Entscheidung über die Zulässigkeit einer Wiederholung von Teilprüfungen (§ 40);
 - 8. allenfalls Vermerke über durch den Schulbesuch erworbene Berechtigungen (auch im Hinblick auf die EU-rechtliche Anerkennung von Diplomen und beruflichen Befähigungsnachweisen);
