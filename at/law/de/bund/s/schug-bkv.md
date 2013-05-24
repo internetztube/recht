@@ -714,7 +714,7 @@ abzulegen.
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40136198","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 69","id":"NOR40150794","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -729,6 +729,7 @@ abzulegen.
 (7) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 treten wie folgt in Kraft:
 - 1. § 5 Abs. 1 Z 3, § 13 Abs. 5 Z 2, § 28 Abs. 3 sowie § 30 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. der Titel (samt Kurztitel und Abkürzung), das Inhaltsverzeichnis, § 1 samt Überschrift, § 2 samt Überschrift, § 15 Abs. 3, § 18 Abs. 1, § 26 Abs. 1, § 30 sowie § 41a samt Überschrift, § 42 Abs. 1 sowie § 44 Abs. 1 treten mit 1. September 2012 in Kraft.
+(8) § 17 Abs. 3, § 37 Abs. 2 Z 1 und 4 sowie Abs. 6 Z 1, § 57 Abs. 6, § 61 Abs. 4 Z 6, § 62 Abs. 1 erster Satz und Abs. 3 erster Satz, § 63 Abs. 1 zweiter Satz, § 63 Abs. 4, § 65, § 11 Abs. 3, § 34 Abs. 1, § 37 Abs. 2 Z 3, § 46 Abs. 1 und 3, § 58 Abs. 7, § 59 Abs. 3, § 63 Abs. 1 dritter Satz, § 61 Abs. 1 und 3, die Überschrift des § 62, § 62 Abs. 1, 2, 3 und 4, § 63 Abs. 3, 4 und 5 und § 64 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40119720","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
