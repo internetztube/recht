@@ -89,16 +89,16 @@ language_status: "official"
 (4) Gegen die Entscheidung des Bezirksschulrates können die Eltern oder sonstigen Erziehungsberechtigten des Kindes Berufung an den Landesschulrat erheben. Gegen die Entscheidung des Landesschulrates ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40138395","since":"2012-09-02","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 8a","id":"NOR40150686","since":"2013-05-24","amended_by":"BGBl. I Nr. 77/2013"} -->
 
 § 8a. (1) Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf (§ 8 Abs. 1) sind berechtigt, die allgemeine Schulpflicht entweder in einer für sie geeigneten Sonderschule oder Sonderschulklasse oder in einer den sonderpädagogischen Förderbedarf erfüllenden Volksschule, Hauptschule, Neuen Mittelschule, Polytechnischen Schule, Unterstufe einer allgemein bildenden höheren Schule oder Haushaltungsschule zu erfüllen, soweit solche Schulen (Klassen) vorhanden sind und der Schulweg den Kindern zumutbar oder der Schulbesuch auf Grund der mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes erfolgten Unterbringung in einem der Schule angegliederten oder sonst geeigneten Schülerheim möglich ist.
-(2) Der Bezirksschulrat hat anläßlich der Feststellung des sonderpädagogischen Förderbedarfs sowie bei einem Übertritt in eine Sekundarschule die Eltern oder sonstigen Erziehungsberechtigten über die hinsichtlich der Behinderung bestehenden Fördermöglichkeiten in Sonderschulen und allgemeinen Schulen und den jeweils zweckmäßigsten Schulbesuch zu beraten. Die Gutachten gemäß § 8 Abs. 1 haben auch Aussagen für diese Beratung zu enthalten, sofern sie für einen sonderpädagogischen Förderbedarf sprechen. Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme in eine Volksschule, Hauptschule, oder Neue Mittelschule, Polytechnische Schule, Unterstufe einer allgemein bildenden höheren Schule oder Haushaltungsschule, so hat der Bezirksschulrat zu informieren, an welcher nächstgelegenen allgemeinen Schule dem sonderpädagogischen Förderbedarf entsprochen werden kann.
+(2) Der Bezirksschulrat hat anläßlich der Feststellung des sonderpädagogischen Förderbedarfs sowie bei einem Übertritt in eine Sekundarschule die Eltern oder sonstigen Erziehungsberechtigten über die hinsichtlich der Behinderung bestehenden Fördermöglichkeiten in Sonderschulen und allgemeinen Schulen und den jeweils zweckmäßigsten Schulbesuch zu beraten. Die Gutachten gemäß § 8 Abs. 1 haben auch Aussagen für diese Beratung zu enthalten, sofern sie für einen sonderpädagogischen Förderbedarf sprechen. Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme in eine Volksschule, Hauptschule, Neue Mittelschule, Polytechnische Schule, Unterstufe einer allgemein bildenden höheren Schule oder Haushaltungsschule, so hat der Bezirksschulrat zu informieren, an welcher nächstgelegenen allgemeinen Schule dem sonderpädagogischen Förderbedarf entsprochen werden kann.
 (3) Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme des Kindes in eine Volksschule, Hauptschule, Neue Mittelschule, Polytechnische Schule, Unterstufe einer allgemein bildenden höheren Schule oder Haushaltungsschule und bestehen keine entsprechenden Fördermöglichkeiten an einer derartigen Schule, welche das Kind bei einem ihm zumutbaren Schulweg erreichen kann, so hat der Bezirksschulrat unter Bedachtnahme auf die Gegebenheiten im Rahmen seiner Zuständigkeiten Maßnahmen zur Ermöglichung des Besuches der gewünschten Schulart zu ergreifen und - im Falle der Zuständigkeit anderer Stellen - bei diesen die Durchführung der entsprechenden Maßnahmen zu beantragen.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40138401","since":"2012-09-02","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 8b","id":"NOR40150687","since":"2013-05-24","amended_by":"BGBl. I Nr. 77/2013"} -->
 
-§ 8b. Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf, die keine Volksschule, Hauptschule, oder Neue Mittelschule, Polytechnische Schule, Unterstufe einer allgemein bildenden höheren Schule oder Haushaltungsschule gemäß § 8a besuchen, haben ihre allgemeine Schulpflicht in einer der Behinderung entsprechenden Sonderschule oder Sonderschulklasse zu erfüllen. Abschnitt C bleibt davon unberührt.
+§ 8b. Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf, die keine Volksschule, Hauptschule, Neue Mittelschule, Polytechnische Schule, Unterstufe einer allgemein bildenden höheren Schule oder Haushaltungsschule gemäß § 8a besuchen, haben ihre allgemeine Schulpflicht in einer der Behinderung entsprechenden Sonderschule oder Sonderschulklasse zu erfüllen. Abschnitt C bleibt davon unberührt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40079565","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
@@ -283,7 +283,7 @@ language_status: "official"
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40138398","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 30","id":"NOR40151049","since":"2013-05-24","amended_by":"BGBl. I Nr. 77/2013"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -320,7 +320,13 @@ language_status: "official"
 (12) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 treten wie folgt in Kraft:
 - 1. § 8 Abs. 1, § 12 Abs. 1 Z 2, die Überschrift des Unterabschnittes D in Abschnitt I, § 16 Abs. 3, § 18, § 19 und § 31 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 8a Abs. 1 bis 3 und § 8b treten mit 1. September 2012 in Kraft.
-(12) § 5 Abs. 2, § 8 Abs. 1, 2 und 3, § 8a, § 8b, § 18 samt Überschrift und § 19 samt Überschrift dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten mit 2. September 2012 in Kraft.
+(13) § 5 Abs. 2, § 8 Abs. 1, 2 und 3, § 8a, § 8b, § 18 samt Überschrift und § 19 samt Überschrift dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten mit 2. September 2012 in Kraft.
+(14) Die Überschrift des Abschnitt II, § 20 samt Überschrift, § 21 samt Überschrift, § 22 Abs. 4, § 23 Abs. 2a und 4 sowie § 24 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2013 treten mit 1. September 2013 in Kraft.
+(15) § 6 Abs. 2c, § 7 Abs. 5, § 9 Abs. 6 und § 24b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft. Gleichzeitig treten § 6 Abs. 2c letzter Satz, § 7 Abs. 5 letzter Satz, § 8 Abs. 4, § 10 Abs. 2 zweiter Satz, § 10 Abs. 3 zweiter Satz, § 11 Abs. 3 letzter Satz, § 11 Abs. 4 letzter Satz, § 13 Abs. 4, § 22 Abs. 4 letzter Satz und § 23 Abs. 3 letzter Satz außer Kraft.
+(16) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2013 treten wie folgt in Kraft:
+- 1. § 8a Abs. 2 und 3 sowie § 8b treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+- 2. § 24 Abs. 4, § 24a samt Überschrift und § 24b treten mit 1. September 2013 in Kraft.
+(17) § 18 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2013 tritt mit 1. Juni 2013 in Kraft. Gleichzeitig tritt § 19 samt Überschrift außer Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40136182","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
