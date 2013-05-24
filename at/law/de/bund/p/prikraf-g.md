@@ -24,13 +24,14 @@ language_status: "official"
 (4) Als Anspruchsberechtigte im Sinne dieses Gesetzes gelten neben den Versicherten insbesondere auch Anspruchsberechtigte gemäß §§ 122, 123, 134 und 158 ASVG sowie Personen, die einem Krankenversicherungsträger auf Grund gesetzlicher Bestimmungen oder auf Grund von zwischenstaatlichem oder überstaatlichem Recht über soziale Sicherheit zur Gewährung von Sachleistungen nach den für ihn geltenden Rechtsvorschriften zugeordnet sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40059169","since":"2005-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40150413","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **Aufgaben des PRIKRAF**
 § 2. (1) Der PRIKRAF hat insbesondere folgende Aufgaben:
 - 1. Die Abgeltung aller Leistungen von PRIKRAF-Krankenanstalten im stationären und tagesklinischen Bereich einschließlich der aus dem medizinischen Fortschritt resultierenden Leistungen, für die eine Leistungspflicht der Krankenversicherungsträger besteht. Während der stationären Pflege werden alle intra- oder extramuralen Untersuchungen oder Behandlungen durch die Fondsverrechnung abgegolten.
 - 2. Die Leistung von Pflegekostenzuschüssen an Versicherte gemäß § 150 Abs. 2 ASVG, die in einer PRIKRAF-Krankenanstalt behandelt wurden.
-- 3. Sonstige Aufgaben, die dem PRIKRAF durch Gesetze und Verordnungen übertragen werden.
+- 3. Die Festlegung von Qualitätskriterien sowie die Mitwirkung an der Umsetzung und Kontrolle der Einhaltung von Qualitätsvorgaben und die Abstimmung mit der gesamtösterreichischen Gesundheitsplanung.
+- 4. Sonstige Aufgaben, die dem PRIKRAF durch Gesetze und Verordnungen übertragen werden.
 (2) Ambulante Leistungen und Rehabilitations- und Kurleistungen sind aus PRIKRAF-Mittel nicht abzugelten.
 
 ## § 3
@@ -255,10 +256,11 @@ language_status: "official"
 § 23. Der Privatkrankenanstalten-Finanzierungsfonds ist von allen bundesgesetzlich geregelten Abgaben befreit.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40094012","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 24","id":"NOR40150415","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 **In-Kraft-Tretens- und Übergangsbestimmung**
-§ 24. (1) Das Gesetz tritt mit 1. Jänner 2005 in und mit 31. Dezember 2013 außer Kraft. Der PRIKRAF hat jedenfalls die Verpflichtungen, die vor und während der Geltungsdauer dieses Gesetzes entstanden sind, auch nach dem 31. Dezember 2013 zu erfüllen.
+§ 24. (1) Das Gesetz tritt mit 1. Jänner 2005 in und mit dem durch Verordnung des Bundesministers für Gesundheit gemäß § 675 Abs. 3 ASVG festgestellten Zeitpunkt außer Kraft. Der PRIKRAF hat jedenfalls die Verpflichtungen, die vor und während der Geltungsdauer dieses Gesetzes entstanden sind, auch nach dem Außerkrafttreten dieses Gesetzes zu erfüllen.
+(1a) § 21 Abs. 1 und 7 treten mit 1. Jänner 2014 in Kraft.
 (2) Verfahren vor der Schiedskommission, die bei Außerkrafttreten dieses Gesetzes noch anhängig sind, sind zu Ende zu führen.
 (3) Die §§ 12 Abs. 1 und 13 Abs. 3 sowie die Anlage 1 i.d.F. des BGBl. I Nr. 101/2007 treten mit 1. Jänner 2008 in Kraft.
 
