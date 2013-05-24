@@ -500,11 +500,12 @@ language_status: "official"
 (5) Die Wertansätze für das übergegangene Vermögen sind anlässlich der Eröffnungsbilanz festzulegen, die binnen neun Monaten ab Inkrafttreten dieses Bundesgesetzes zu erstellen ist. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven des Fachhochschulrates und des Akkreditierungsrates zu enthalten, die nachvollziehbar und betriebsnotwendig diesem Bereich zuzuordnen sind, und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte und Haftungen zu enthalten, die zu den übergegangenen Betrieben gehören. Die Wertansätze der Eröffnungsbilanz sind durch eine Wirtschaftsprüferin oder einen Wirtschaftsprüfer zu prüfen und zu bestätigen. Die Bestellung der Abschlussprüferin oder des Abschlussprüfers hat durch die zuständige Bundesministerin oder den zuständigen Bundesminister zu erfolgen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40130559","since":"2012-03-01"} -->
+<!-- {"label":"§ 37","id":"NOR40150660","since":"2013-05-24","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Inkrafttreten**
 § 37. (1) Die §§ 4 bis 13 und § 36 Abs. 1 dieses Bundesgesetzes treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft.
 (2) Alle anderen Bestimmungen dieses Bundesgesetzes treten mit 1. März 2012 in Kraft.
+(3) § 25 und § 30 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40130560","since":"2012-03-01"} -->
