@@ -1842,7 +1842,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 § 116a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 6/2004 anhängigen Verfahren gemäß § 10 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40141362","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 117","id":"NOR40150026","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1864,6 +1864,9 @@ in Kraft.
 (12) § 28 Abs. 4 in der Fassung des Qualitätssicherungsrahmengesetzes, BGBl. I Nr. 74/2011, tritt mit 1. März 2012 in Kraft.
 (13) § 65a Abs. 1 Z 5 und § 65b Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012 treten mit 1. März 2012 in Kraft.
 (14) § 3 Abs. 4 und § 15 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012 treten mit 1. Jänner 2013 in Kraft.
+(15) Mit 1. Jänner 2014 treten
+- 1. § 28a Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
+- 2. § 34 Abs. 7, § 36 Abs. 3, § 39 Abs. 6 letzter Satz, § 40 Abs. 4, § 50 Abs. 4, § 60 Abs. 5, § 64 Abs. 4, § 65 Abs. 5 letzter Satz, § 91 Abs. 4, § 96 Abs. 3, § 102 Abs. 5 und § 104a Abs. 4 außer Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
