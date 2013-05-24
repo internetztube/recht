@@ -99,7 +99,7 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (5) Die Widmung von Baulichkeiten und Liegenschaften für Schulzwecke kann vom gesetzlichen Schulerhalter nur mit Bewilligung der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landesschulrates aufgehoben werden. Die nach dem Ausführungsgesetz zuständige Behörde kann nach Anhörung des Landesschulrates die Aufhebung der Widmung von Amts wegen anordnen, wenn die Baulichkeiten oder Liegenschaften für Schulzwecke nicht mehr geeignet sind.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40138407","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40150681","since":"2013-05-24","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 § 13. (1) Für jede öffentliche Pflichtschule hat ein Schulsprengel zu bestehen. Für Vorschulklassen an Volksschulen können von den anderen Stufen der Volksschule abweichende Schulsprengel festgelegt werden.
 (2) Der Schulsprengel kann für Haupt- und Sonderschulen sowie für Neue Mittelschulen - unbeschadet der die Schulpflicht regelnden Vorschriften - in einen Pflichtsprengel und einen Berechtigungssprengel geteilt werden.
@@ -110,7 +110,7 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (4) Soferne sich ein Schulsprengel auf zwei oder mehrere Bundesländer oder auf das gesamte Bundesgebiet erstrecken soll, haben die Bundesländer einvernehmlich vorzugehen.
 (5) Die Festsetzung (Bildung, Änderung und Aufhebung) der Schulsprengel erfolgt durch die nach dem Ausführungsgesetz zuständige Behörde unter Mitwirkung des Landes- oder Bezirksschulrates nach Anhörung aller betroffenen gesetzlichen Schulerhalter und Gebietskörperschaften.
 (6) Jeder Schulpflichtige ist in die für ihn nach der Schulart in Betracht kommende Schule, deren Schulsprengel er angehört, aufzunehmen. Die Aufnahme eines dem Schulsprengel nicht angehörigen Schulpflichtigen kann vom gesetzlichen Schulerhalter der um die Aufnahme ersuchten Schule verweigert werden.
-(7) Sprengelangehörig sind jene Schulpflichtigen, die im Schulsprengel, wenn auch nur zum Zwecke des Schulbesuches, wohnen. Bei Personen, die der Berufsschulpflicht unterliegen, ist statt des Wohnortes der Betriebsstandort maßgeblich; bezüglich jener Personen, die gemäß § 21 Abs. 2 zweiter Satz des Schulpflichtgesetzes 1985, BGBl. Nr. 76, zum Besuch einer Berufsschule berechtigt sind, kann die Ausführungsgesetzgebung den Wohnort als maßgeblich festlegen.
+(7) Sprengelangehörig sind jene Schulpflichtigen, die im Schulsprengel, wenn auch nur zum Zwecke des Schulbesuches, wohnen. Bei Lehrlingen ist statt des Wohnortes der Betriebsstandort, bei mehreren Betriebsstätten die im Lehrvertrag als Hauptbetriebsstätte genannte Betriebsstätte maßgeblich; bei berufsschulpflichtigen Personen in Ausbildungsverhältnissen sowie bei Personen, die gemäß § 20 Abs. 2 und § 21 Abs. 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, zum Besuch der Berufsschule berechtigt sind, kann die Ausführungsgesetzgebung den Standort der Ausbildungseinrichtung oder den Wohnort als maßgeblich festlegen.
 (8) Den Schulpflichtigen sind jene Personen gleichzuhalten, die nach den die Schulpflicht regelnden Vorschriften zum freiwilligen Besuch einer Pflichtschule berechtigt sind.
 
 ## § 14
@@ -152,10 +152,10 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 § 18. Das Wirksamwerden der Aufhebung der auf dem Gesetz vom 24. November 1863, Landes-Gesetz- und Verordnungsblatt für das Herzogtum Salzburg Nr. 18/1864, beruhenden Patronatspflicht des Bundes gegenüber Gemeinden des Landes Salzburg bleibt einem gesonderten Bundesgesetz und einem Ausführungsgesetz des Landes Salzburg vorbehalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40138409","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40150682","since":"2013-05-24","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 **Abschnitt IV.**
-| Gemeinsame Bestimmungen. |
+**Gemeinsame Bestimmungen.**
 § 19. (1) Dieses Bundesgesetz tritt gegenüber den Ländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
 (2) Die Ausführungsgesetze der Bundesländer sind binnen eines Jahres, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen.
 (3) § 4, § 8 Abs. 2 und § 13 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. Nr. 515/1993 treten gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung dieser Novelle im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind hinsichtlich des § 4 und des § 8 Abs. 2 mit 1. September 1993 in Kraft zu setzen.
@@ -169,6 +169,7 @@ mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgeset
 (8) § 14 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2006 in Kraft zu setzen.
 (9) § 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2011 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2011 in Kraft zu setzen.
 (10) § 1 Abs. 1 und 2, §§ 3 bis 4a, § 7 Abs. 3, § 13 Abs. 2, 3 und 3b, § 15 und § 16a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2012 in Kraft zu setzen.
+(11) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2013 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2013 in Kraft zu setzen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118191","since":"1955-08-06"} -->
