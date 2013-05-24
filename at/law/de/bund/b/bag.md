@@ -1006,7 +1006,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 - 4. Dem Bundes-Berufsausbildungsbeirat gemäß § 31 gehören zwei vom Bundesminister für Gesundheit zu bestellende Mitglieder mit beratender Stimme an.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40138078","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 36","id":"NOR40150780","since":"2013-05-24","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr. 142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr. 22/1974 (§ 162 Abs. 1 Z 5), 399/1974 (Art. IV), 475/1974, 232/1978, 381/1986, 536/1986 (Art. VII), 617/1987 (Art. I), 23/1993, 256/1993 (Art. 17), BGBl. I Nr. 67/1997 und BGBl. I Nr. 100/1998 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft. § 8b, § 13 Abs. 2 lit. j und Abs. 6, § 15 Abs. 1 und 2, § 18 Abs. 1, § 27 Abs. 4 und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2000 treten mit 1. September 2000 in Kraft. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft. § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
@@ -1018,6 +1018,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 (7) Die § 2 Abs. 1, 4, 5 lit. c und e, § 3 Abs. 1 Z 1, § 8 Abs. 13 und 14, § 8b Abs. 5, 6, 8, 10, 11, 13 und 14, § 8c, § 12 Abs. 3 Z 2, § 13 Abs. 1, 1a und 2 lit. e, i und h, § 15a Abs. 8, § 19 Abs. 4a, § 20 Abs. 7, § 24 Abs. 2, § 25 Abs. 1 und 5, § 26 Abs. 5, § 27a, § 27c, § 28 Abs. 3, § 29 Abs. 2 und 4, § 29e Abs. 1 § 30b Abs. 1 und 2, § 30c, § 31 Abs. 2 und 3 sowie § 31a Abs. 2, 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2010 treten mit 1. Juli 2010 in Kraft.
 (8) § 19c Abs. 1 bis 4 und 8, die Überschrift vor § 19d, § 19d Abs. 4, § 19e, § 19g Abs. 4, § 23 Abs. 11, § 31b Abs. 1, § 31c samt Überschrift und § 35 in der Fassung des BGBl. I Nr. 148/2011 treten mit 1. Jänner 2012 in Kraft.
 (9) § 34 Abs. 3 Z 1 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft; gleichzeitig tritt § 34 Abs. 3 Z 2 außer Kraft.
+(10) § 30b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2013 tritt mit 1. September 2013 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160797","since":"1978-08-01"} -->
