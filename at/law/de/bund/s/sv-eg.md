@@ -217,6 +217,11 @@ sind den Trägern der Sozialversicherung von der Bundesgesundheitsagentur gemä�
 (3) § 3 in der am 30. April 2010 geltenden Fassung ist auf jene Personen weiterhin anzuwenden, auf die diese Bestimmung an diesem Tag angewendet wurde, wobei an die Stelle der Verweisungen auf die Art. 28 und 28a der Verordnung (EWG) Nr. 1408/71 die Verweisungen auf die Art. 24 und 25 der Verordnung (EG) Nr. 883/2004 treten.
 (4) Der Hauptverband hat dem Bundesminister für Arbeit, Soziales und Konsumentenschutz bis längstens sechs Monate vor Ablauf der Übergangsfrist nach Art. 95 Abs. 1 der Durchführungsverordnung über den Zeitpunkt der technischen Verfügbarkeit und die Einsatzbereitschaft des elektronischen grenzüberschreitenden Datenaustausches zu berichten.
 
+## § 9k
+<!-- {"label":"§ 9k","id":"NOR40150345","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+
+§ 9k. § 7a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 tritt rückwirkend mit 1. Jänner 2013 in Kraft und mit dem durch Verordnung des Bundesministers für Gesundheit gemäß § 675 Abs. 3 ASVG festgestellten Zeitpunkt außer Kraft.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40134502","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
