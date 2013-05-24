@@ -668,11 +668,14 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (3) Auch der Versuch gemäß Abs. 1 und 2 ist strafbar.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40142515","since":"2013-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40150046","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz mit Ausnahme der §§ 27 bis 34 sowie 40 tritt mit 1. Jänner 2013 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit Inkrafttreten dieses Bundesgesetzes in Kraft.
+(3) Mit 1. Jänner 2014 treten
+- 1. § 16 Abs. 3 Z 3, § 19 Abs. 5 und § 23 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
+- 2. § 19 Abs. 4, § 22 Abs. 5, § 36 Abs. 4 und § 38 Abs. 2 letzter Satz, Abs. 4 letzter Satz und Abs. 5 letzter Satz außer Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40142516","since":"2013-01-01"} -->
