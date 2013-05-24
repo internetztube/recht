@@ -923,7 +923,7 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 - 2. im Übrigen die Bundesministerin bzw. der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40130096","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
+<!-- {"label":"§ 80","id":"NOR40150429","since":"2013-05-24","amended_by":"BGBl. I Nr. 78/2013"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -941,6 +941,9 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 - 2. § 65 Abs. 6 mit 1. Februar 2008.
 - 3. § 65a samt Überschrift am 1. Jänner 2011.
 (6) Der Titel, § 8 Abs. 3a, § 35 Z 5, § 39 Abs. 1 sowie § 56 Abs. 1 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 73/2011 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(7) Die nachstehend genannten Bestimmungen dieses Bundegesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2013 treten wie folgt in bzw. außer Kraft:
+- 1. § 17 Abs. 3 Z 2, § 25 sowie § 44 Abs. 1 treten am 1. Jänner 2014 in Kraft.
+- 2. Die den § 26 betreffende Zeile des Inhaltsverzeichnisses, § 26 samt Überschriftsowie § 71 Abs. 6 treten am 31. Dezember 2013 außer Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
