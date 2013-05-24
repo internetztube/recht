@@ -66,11 +66,11 @@ Für die Gesetzgebung der Länder in bestimmten Angelegenheiten der land- und fo
 - d) auf die Privatschule finden die für die entsprechenden öffentlichen Schulen geltenden schulrechtlichen Vorschriften Anwendung, soweit gesetzlich nichts anderes bestimmt ist und soweit sie nicht die Errichtung, Erhaltung und Auflassung, die Sprengel und das Schulgeld betreffen.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40067455","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40150778","since":"2013-05-24","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 **Frist für die Erlassung der Ausführungsgesetze**
 § 7. (1) Die Ausführungsgesetze zu § 2 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 648/1994 sind innerhalb eines Jahres nach dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag zu erlassen.
-(2) Die Ausführungsgesetze der Länder zu § 2 Abs. 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2005 sind innerhalb eines Jahres nach dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag zu erlassen und mit Ablauf des 31. Dezember 2010 außer Kraft zu setzen.
+(2) Die Ausführungsgesetze der Länder zu § 2 Abs. 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2005 sind innerhalb eines Jahres nach dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag zu erlassen.
 (3) Die Ausführungsgesetze der Länder zu § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 sind innerhalb eines Jahres nach der Kundmachung dieses Bundesgesetzes zu erlassen.
 
 ## Art. 1 § 8
