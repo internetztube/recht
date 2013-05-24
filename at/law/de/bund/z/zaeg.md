@@ -145,7 +145,7 @@ erbracht werden.
 gelten als in Österreich nostrifizierte Doktorate der Zahnheilkunde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40135608","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40150083","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Qualifikationsnachweise – EWR**
 § 9. (1) Folgende Qualifikationsnachweise, die einem/einer Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind als zahnärztliche Qualifikationsnachweise nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen:
@@ -157,7 +157,7 @@ gelten als in Österreich nostrifizierte Doktorate der Zahnheilkunde.
 (2) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
 - 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
 - 2. als Angehörige von unionsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern/Österreicherinnen zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
-- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof den Status eines/einer Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines/einer subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben oder
+- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof oder das Bundesverwaltungsgericht den Status eines/einer Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines/einer subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben oder
 - 4. über einen Aufenthaltstitel „Blaue Karte EU“ gemäß § 42 NAG verfügen.
 sind Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
 (3) Der/Die Bundesminister/Bundesministerin für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
@@ -436,7 +436,7 @@ voraus.
 (4) Wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. b sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der/die Patient/Patientin vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. a oder eine gemäß § 26b zugelassene Gruppenpraxis über das zugelassene Leistungsangebot hinaus sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt.
 
 ## § 26b
-<!-- {"label":"§ 26b","id":"NOR40120489","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 26b","id":"NOR40150085","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Zulassungsverfahren für Gruppenpraxen im Rahmen der ambulanten öffentlichen Gesundheitsversorgung**
 § 26b. (1) Der/Die Landeshauptmann/Landeshauptfrau hat auf Antrag einer Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 26a beabsichtigt, zur Wahrung der Zielsetzung der
@@ -456,7 +456,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 - 1. die betroffenen Sozialversicherungsträger,
 - 2. die Österreichische Zahnärztekammer sowie
 - 3. die gesetzliche Interessenvertretung privater Krankenanstalten.
-(5) Wesentliche Änderungen des Leistungsangebots (Abs. 1) bedürfen der Zulassung durch den/die Landeshauptmann/Landeshauptfrau unter Anwendung der Abs. 1 bis 4.
+(5) Wesentliche Änderungen des Leistungsangebots (Abs. 1) bedürfen der Zulassung durch den/die Landeshauptmann/Landeshauptfrau unter Anwendung der Abs. 1 bis 4. Von einer neuerlichen Zulassung ist abzusehen, wenn eine zugelassene Gruppenpraxis ihren Standort innerhalb desselben Einzugsgebietes verlegt.
 (6) Der/Die Landeshauptmann/Landeshauptfrau hat unter größtmöglicher Schonung erworbener Rechte Bescheide zurückzunehmen oder abzuändern, wenn sich
 - 1. die für die Zulassung maßgeblichen Umstände geändert haben oder
 - 2. nachträglich hervorkommt, dass eine erforderliche Voraussetzung schon ursprünglich nicht bestanden hat oder
@@ -1192,7 +1192,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (6) Auch der Versuch gemäß Abs. 1 bis 5 ist strafbar.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40135632","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 90","id":"NOR40150098","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Inkrafttreten**
 § 90. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1208,6 +1208,9 @@ außer Kraft.
 (6) Mit 1. Jänner 2013 treten
 - 1. das Inhaltsverzeichnis, die Überschrift des 2. Hauptstücks sowie das 3. und 4. Hauptstück in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2012 in Kraft und
 - 2. der 8. Abschnitt des 1. Hauptstücks und der 4. Abschnitt des 2. Hauptstücks außer Kraft.
+(7) Mit 1. Jänner 2014 treten
+- 1. § 13 Abs. 2, § 26b Abs. 4, § 43 Abs. 1a, § 46 Abs. 6, § 55 Abs. 4, § 79 Abs. 5, § 87 Abs. 5 und § 88 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
+- 2. § 5 Abs. 4, § 26b Abs. 8, § 31 Abs. 2d letzter Satz, § 42 Abs. 5, § 45 Abs. 3, § 48 Abs. 3, § 79 Abs. 4, § 82 Abs. 4 und § 85 Abs. 5 außer Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40135633","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
