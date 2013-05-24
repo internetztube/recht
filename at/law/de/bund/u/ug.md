@@ -2135,7 +2135,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40148612","since":"2013-03-21","amended_by":"BGBl. I Nr. 52/2013"} -->
+<!-- {"label":"§ 143","id":"NOR40150700","since":"2013-05-24","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2183,6 +2183,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (32) §§ 12 und 13 sind unter Berücksichtigung der §§ 14a bis 14g in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2013 bis spätestens 31. März 2014 zu ändern. Sollte bis zu diesem Zeitpunkt keine entsprechende Änderung der §§ 12 und 13 erfolgt sein, treten die §§ 14a bis 14g mit Ablauf des 31. März 2014 außer Kraft.
 (33) §§ 64 und 66 sind unter Berücksichtigung der §§ 14g und 14i in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2013 bis spätestens 31. März 2014 zu ändern. Sollte bis zu diesem Zeitpunkt keine entsprechende Änderung der §§ 64 und 66 erfolgt sein, tritt § 14i mit Ablauf des 31. März 2014 außer Kraft.
 (34) § 14h tritt mit 1. Jänner 2013 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft. Die Bundesministerin oder der Bundesminister hat die Auswirkungen der Zulassungsvoraussetzungen gemäß § 14h in Zusammenarbeit mit den Universitäten zu evaluieren und dem Nationalrat spätestens im Dezember 2015 einen Bericht über das Ergebnis der Evaluierung vorzulegen. Schwerpunkt der Evaluierung ist die Zusammensetzung der Studienwerberinnen und -werber bzw. der Studierenden in sozialer und kultureller Hinsicht sowie nach Geschlecht und Staatsangehörigkeit.
+(35) § 13 Abs. 9 und 10, § 13a Abs. 6, § 25 Abs. 1 Z 12, § 43 Abs. 7, § 45 Abs. 7, § 46 Abs. 1 und 2, § 79 Abs. 1, § 92 Abs. 8, § 103 Abs. 9 und § 125 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40034038","since":"2002-10-01"} -->
