@@ -300,12 +300,11 @@ Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst,
 (3) Das Fachgespräch soll für jeden Kandidaten 15 Minuten, bei der gleichzeitigen Prüfung über ein weiteres Hauptmodul oder das Spezialmodul 25 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Kandidaten nicht möglich ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40102728","since":"2011-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40151339","since":"2013-05-28"} -->
 
 **Wiederholungsprüfung**
 § 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
-(2) Wenn bis zu drei Gegenstände mit Nicht genügend bewertet wurden, ist die Wiederholungsprüfung auf die mit Nicht genügend bewerteten Gegenstände zu beschränken.
-(3) Wenn mehr als drei Gegenstände mit Nicht genügend bewertet wurden, ist die gesamte Prüfung zu wiederholen.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40102729","since":"2011-01-01"} -->
@@ -333,13 +332,14 @@ Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst,
 (8) Die Beurteilung der Prüfung gemäß Abs. 2 erfolgt durch die Prüfer im Einvernehmen mit dem Vorsitzenden. Im Zweifel gibt die Stimme des Vorsitzenden den Ausschlag.
 (9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR40102732","since":"2008-11-25"} -->
+## § 17
+<!-- {"label":"§ 17","id":"NOR40151352","since":"2013-05-28","amended_by":"BGBl. II Nr. 141/2013"} -->
 
 **Inkrafttreten**
-§ 16. (1) Die Bestimmungen der 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Kraftfahrzeugtechnik treten mit 1. Mai 2009 in Kraft.
+§ 17. (1) Die Bestimmungen der 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Kraftfahrzeugtechnik treten mit 1. Mai 2009 in Kraft.
 (2) Die Bestimmungen der 4 bis 15 betreffend die Lehrabschlussprüfung und die Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung für den Lehrberuf Kraftfahrzeugtechnik treten mit 1. Jänner 2011 in Kraft.
 (3) Die Ausbildungsordnung für den Lehrberufe Kraftfahrzeugtechnik, BGBl. II Nr. 191/2000, zuletzt geändert durch die Verordnung BGBl. II Nr. 273/2005, tritt mit Ablauf des 1. September 2014 außer Kraft. In diesen Lehrberuf kann unbeschadet Abs. 6 ab 1. Mai 2009 nicht mehr eingetreten werden.
 (4) Die Ausbildungsvorschriften für den Lehrberuf Kraftfahrzeugelektriker, BGBl. Nr. 75/1972, zuletzt geändert durch die Verordnung, BGBl. II Nr. 177/2005, treten mit Ablauf des 1. September 2013 außer Kraft. In diesen Lehrberuf kann unbeschadet Abs. 6 ab 1. Mai 2009 nicht mehr eingetreten werden.
 (5) Die Prüfungsordnung für den Lehrberuf Kraftfahrzeugelektriker, BGBl. Nr. 272/1974, in der Fassung der Verordnung BGBl. II Nr. 257/2003, tritt unbeschadet Abs. 6 mit Ablauf des 1. September 2014 außer Kraft.
 (6) Die Ausbildungsordnung für den Lehrberuf Kraftfahrzeugtechnik ist für Lehrverhältnisse ab dem 1. Mai 2009 mit der Maßgabe anzuwenden, dass in solche Lehrverhältnisse nur aufsteigend nach Lehrjahren eingetreten werden kann. Für Lehrlinge, deren erstes Lehrjahr vor dem 30. April 2010, deren zweites Lehrjahr vor dem 30. April 2011 oder deren drittes Lehrjahr vor dem 30. April 2012 endet, ist die Ausbildungsordnung für den Lehrberuf Kraftfahrzeugtechnik gemäß Abs. 3 bzw. die Ausbildungsvorschriften für den Lehrberuf Kraftfahrzeugelektriker gemäß Abs. 4 weiterhin anzuwenden, auch wenn dies auf der Anrechnung von Lehr- oder Ausbildungszeiten beruht. Diese Lehrlinge können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung im Lehrberuf Kraftfahrzeugtechnik auf Grund der in der Ausbildungsordnung gemäß Abs. 3 enthaltenen Prüfungsbestimmungen bzw. im Lehrberuf Kraftfahrzeugelektriker auf Grund der Prüfungsordnung gemäß Abs. 5 antreten.
+(7) § 1 Abs. 3 Z 2, § 1 Abs. 3a, § 1 Abs. 4, § 2 Abs. 5, § 3 Abs. 3 sowie § 16 in der Fassung der Verordnung BGBl. II Nr. 141/2013 treten mit 1. Jänner 2015 in Kraft.
