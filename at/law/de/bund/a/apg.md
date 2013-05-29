@@ -308,6 +308,14 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 (4) Im Fall der Inanspruchnahme einer vorzeitigen Alterspension bei langer Versicherungsdauer nach dem ASVG, GSVG und BSVG (einschließlich einer vorzeitigen Alterspension nach § 607 Abs. 12 ASVG, § 298 Abs. 12 GSVG und § 287 Abs. 12 BSVG sowie § 617 Abs. 13 ASVG, § 306 Abs. 10 GSVG und § 295 Abs. 11 BSVG) ist diese nach § 5 Abs. 1 zu berechnen. Bei einem Pensionsantritt vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) ist das Ausmaß der monatlichen Bruttoleistung um 0,35 % für jeden Monat des früheren Pensionsantrittes zu vermindern. Die Verminderung der Leistung bei einem Pensionsantritt vor dem Regelpensionsalter darf 15 % dieser Leistung nicht überschreiten.
 (5) Für männliche Versicherte, die nach dem 31. Dezember 1954 und vor dem 1. Jänner 1959 und für weibliche Versicherte, die nach dem 31. Dezember 1958 und vor dem 1. Jänner 1964 geboren sind und eine vorzeitige Alterspension nach § 607 Abs. 14 ASVG (§ 298 Abs. 13a GSVG, § 287 Abs. 13a BSVG) in Anspruch nehmen, ist § 5 Abs. 2 so anzuwenden, dass die Verminderung des Wertes nach § 5 Abs. 1 für jeden Monat des früheren Pensionsantrittes 0,15 % beträgt.
 
+## § 26
+<!-- {"label":"§ 26","id":"NOR40151006","since":"2013-05-29","amended_by":"BGBl. I Nr. 86/2013"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 86/2013 (10. Novelle)**
+§ 26. (1) Die §§ 6 Abs. 3, 13 Abs. 4, 15 Abs. 2 Z 8, Abs. 4 Z 2, Abs. 8 und Abs. 9a bis 11 sowie 25 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 treten mit 1. Jänner 2014 in Kraft.
+(2) Besteht am 1. Jänner 2014 Anspruch auf eine Pensionsleistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder aus dem Versicherungsfall der Erwerbsunfähigkeit, so ist die Kontoerstgutschrift abweichend von § 15 in der am 1. Jänner 2014 geltenden Fassung das 14fache der am 31. Dezember 2013 gebührenden Pensionsleistung.
+(3) Wurden in den Fällen des Abs. 2 während des Anspruches auf eine Pensionsleistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit Zeiten der Pflichtversicherung in der Pensionsversicherung nach dem ASVG, GSVG, FSVG oder BSVG auf Grund einer Erwerbstätigkeit vor dem 1. Jänner 2014 erworben, so ist für diese Versicherungsmonate ein Ausgangsbetrag nach § 15 Abs. 2 zu berechnen. Das 14-fache dieses Ausgangsbetrages ist der Kontoerstgutschrift nach Abs. 2 zuzuzählen.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
