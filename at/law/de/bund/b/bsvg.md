@@ -5606,6 +5606,13 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 81/2013**
 § 343. Die §§ 74 Abs. 1 Z 1 und 5, die Überschrift zu 96b, 96b Abs. 1, 101 Abs. 1 Z 3, 198 Abs. 1 Z 8 und 9 sowie 309 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten rückwirkend mit 1. Jänner 2013 in Kraft.
 
+## § 344
+<!-- {"label":"§ 344","id":"NOR40151000","since":"2013-05-29","amended_by":"BGBl. I Nr. 86/2013"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 86/2013 (42. Novelle)**
+§ 344. (1) Die §§ 78 Abs. 2 Z 2, 107a Abs. 2 Z 1 sowie 119 Abs. 1 Z 1 und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 treten rückwirkend mit 1. Februar 2013 in Kraft.
+(2) Die §§ 78 Abs. 2 Z 3 und 4, 107a Abs. 2 Z 2 und 3 sowie 119 Abs. 1 Z 2 und 3 treten rückwirkend mit Ablauf des 31. Jänner 2013 außer Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
