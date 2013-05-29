@@ -10277,6 +10277,18 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (2) Der Hauptverband hat zum 1. Juli 2014 eine konsolidierte Fassung aller zu diesem Zeitpunkt geltenden Gesamtverträge sowie allfälligen Änderungen und Zusatzvereinbarungen im Internet zu veröffentlichen.
 (3) Die §§ 149 Abs. 3a, 322a Abs. 2 und 4, 447a Abs. 10 sowie 447f Abs. 1, 6, 14 und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten rückwirkend mit 1. Jänner 2013 in Kraft und nach Ablauf von sechs Monaten nach Außer-Kraft-Treten der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 105/2008, in der jeweils geltenden Fassung außer Kraft. Den Zeitpunkt des Außer-Kraft-Tretens hat der Bundesminister für Gesundheit durch eine im Einvernehmen mit der Bundesministerin für Finanzen zu erlassende Verordnung festzustellen.
 
+## § 676
+<!-- {"label":"§ 676","id":"NOR40150996","since":"2013-05-29","amended_by":"BGBl. I Nr. 86/2013"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 86/2013 (83. Novelle)**
+§ 676. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2014 die §§ 143c samt Überschrift, 367a samt Überschrift und Abschnitt VIIId des Achten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013;
+- 2. rückwirkend mit 1. Februar 2013 die §§ 67 Abs. 7 Z 2 und 3, 123 Abs. 2 Z 2, 227a Abs. 2 Z 1 sowie 252 Abs. 1 Z 1 und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 1. Jänner 2014 die §§ 291a bis 291j;
+- 2. rückwirkend mit Ablauf des 31. Jänner 2013 die §§ 123 Abs. 2 Z 3 und 4, 227a Abs. 2 Z 2 und 3, 252 Abs. 1 Z 2 und 3 sowie 459d Abs. 1 Z 6.
+(3) Die Mittel des Härteausgleichsfonds sind am 1. Jänner 2014 an den Überbrückungshilfefonds nach § 44a GSVG zu überweisen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
