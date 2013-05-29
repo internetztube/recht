@@ -5208,6 +5208,17 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 81/2013**
 § 351. Die §§ 78 Abs. 1 Z 1 und 5, die Überschrift zu 99b, 99b Abs. 1, 101 Abs. 1 Z 3, 210 Abs. 1 Z 8 und 9 sowie 319 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten rückwirkend mit 1. Jänner 2013 in Kraft.
 
+## § 352
+<!-- {"label":"§ 352","id":"NOR40151035","since":"2013-05-29","amended_by":"BGBl. I Nr. 86/2013"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 86/2013 (42. Novelle)**
+§ 352. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2013 die §§ 3 Abs. 3 Z 3a, 4 Abs. 1 Z 7, 9 und 10, 6 Abs. 1 Z 5, Abs. 3 Z 4 lit. d und e, Abs. 3 Z 6 und Abs. 4 Z 3, 7 Abs. 1 Z 7 und Abs. 2 Z 4, Abs. 2 Z 6 und Abs. 4 Z 4, 18 Abs. 3a Z 4 und 5, 26a, 27e Z 1, 35 Abs. 3, 82 Abs. 4 und 7 sowie 102 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013;
+- 2. rückwirkend mit 1. Februar 2013 die §§ 83 Abs. 2 Z 2, 116a Abs. 2 Z 1 sowie 128 Abs. 1 Z 1 und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013.
+(2) § 44a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 tritt mit 1. Jänner 2014 in Kraft und mit Ablauf des 31. Dezember 2014 außer Kraft.
+(3) Die §§ 83 Abs. 2 Z 3 und 4, 116a Abs. 2 Z 2 und 3 sowie 128 Abs. 1 Z 2 und 3 treten rückwirkend mit Ablauf des 31. Jänner 2013 außer Kraft.
+(4) § 35 Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 ist auf jene Feststellungen der endgültigen Beitragsgrundlage nach § 25 Abs. 6 anzuwenden, die ab dem 1. Jänner 2014 durchgeführt werden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
