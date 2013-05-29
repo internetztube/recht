@@ -712,7 +712,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (2) Im Anwendungsbereich dieses Bundesgesetzes tritt die Gesamtpension nach § 19 Abs. 5 an die Stelle des Ruhebezuges. Das gilt nicht für Bestimmungen, die für die Bemessung des Ruhebezuges nach § 19 Abs. 2 maßgebend sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40146181","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 22","id":"NOR40150761","since":"2013-05-29","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -801,6 +801,10 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 3. § 1 Abs. 1, § 10 Abs. 2a, § 19 Abs. 3 und Abschnitt IIIa mit 1. Jänner 2014.
 (39) § 21d Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 tritt mit 1. Jänner 2014 in Kraft.
 (40) § 5b Abs. 10 tritt mit 1. Jänner 2013 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft.
+(41) In der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 treten in Kraft:
+- 1. § 18d mit 1. Jänner 2013,
+- 2. § 5b Abs. 2a mit 1. Juli 2013 und
+- 3. § 19 Abs. 1 und § 21d Abs. 7 mit 1. Jänner 2014.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
