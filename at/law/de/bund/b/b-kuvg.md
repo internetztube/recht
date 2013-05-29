@@ -2777,6 +2777,16 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 **Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 81/2013**
 § 235. Die §§ 51 Abs. 1 Z 1 und 5, die Überschrift zu 65b, 65b Abs. 1, 72 Abs. 1 Z 3, 147a Abs. 1 Z 8 und 9 sowie 218 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten rückwirkend mit 1. Jänner 2013 in Kraft.
 
+## § 236
+<!-- {"label":"§ 236","id":"NOR40151017","since":"2013-05-29","amended_by":"BGBl. I Nr. 86/2013"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 86/2013 (41. Novelle)**
+§ 236. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2013 § 1 Abs. 1 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013;
+- 2. rückwirkend mit 1. Februar 2013 die §§ 56 Abs. 2 Z 2 sowie 105 Abs. 2 Z 1 und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013;
+- 3. rückwirkend mit 1. Jänner 2013 § 149b Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013.
+(2) Die §§ 56 Abs. 2 Z 3 und 4 sowie 105 Abs. 2 Z 2 und 3 treten rückwirkend mit Ablauf des 31. Jänner 2013 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
