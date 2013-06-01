@@ -180,17 +180,10 @@ language_status: "official"
 § 17. Kinder, die sich in Österreich nur vorübergehend aufhalten, sind unter den gleichen sonstigen Voraussetzungen, wie sie für Schulpflichtige vorgesehen sind, zum Schulbesuch berechtigt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40138396","since":"2012-09-02","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 18","id":"NOR40150701","since":"2013-06-01","amended_by":"BGBl. I Nr. 76/2013"} -->
 
-**Weiterbesuch der Volksschule, der Hauptschule oder der Neuen Mittelschule im 9. Schuljahr**
-§ 18. Schüler, die nach Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht das Lehrziel der letzten Schulstufe der Volksschuloberstufe, der Hauptschule oder der Neuen Mittelschule nicht erreicht haben, sowie weiters Schüler mit sonderpädagogischem Förderbedarf, die im 8. Jahr der allgemeinen Schulpflicht gemäß § 8a Abs. 1 die Volksschuloberstufe, die Hauptschule oder die Neue Mittelschule besucht haben, sind berechtigt, ihre allgemeine Schulpflicht im 9. Schuljahr durch den Weiterbesuch der Volksschuloberstufe, der Hauptschule oder der Neuen Mittelschule an Stelle des Besuches der Polytechnischen Schule zu erfüllen.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40138397","since":"2012-09-02"} -->
-
-**Weiterbesuch der Schule in einem freiwilligen 10. Schuljahr**
-§ 19. (1) Schüler, die ihre allgemeine Schulpflicht im 9. Schuljahr durch den Weiterbesuch einer Volksschule, Hauptschule oder Neuen Mittelschule erfüllt haben, ohne dadurch das Lehrziel der betreffenden Schulart erreicht zu haben, sind berechtigt, in dem der Beendigung ihrer allgemeinen Schulpflicht unmittelbar folgenden Schuljahr die Volksschule, Hauptschule oder Neue Mittelschule weiter zu besuchen.
-(2) Schüler, die nach Erfüllung ihrer allgemeinen Schulpflicht die Polytechnische Schule noch nicht besucht haben, sind – ohne Rücksicht darauf, ob sie das Lehrziel der Volksschule, Hauptschule oder Neuen Mittelschule erreicht haben – berechtigt, die Polytechnische Schule in dem der Beendigung ihrer allgemeinen Schulpflicht unmittelbar folgenden Schuljahr zu besuchen.
+**Weiterbesuch der allgemein bildenden Pflichtschule im 9. und in einem freiwilligen 10. Schuljahr**
+§ 18. Schüler der Volksschuloberstufe, der Hauptschule und der Neuen Mittelschule, die im 8. Jahr der allgemeinen Schulpflicht eine oder mehrere Stufen der besuchten Schule nicht erfolgreich abgeschlossen haben, sind berechtigt, im 9. und in einem freiwilligen 10. Schuljahr die besuchte Schule weiter zu besuchen oder die Polytechnische Schule zu besuchen. Gleiches gilt für Kinder mit sonderpädagogischem Förderbedarf, die gemäß § 8a Abs. 1 eine allgemeine Pflichtschule besuchen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40042684","since":"2009-01-01","amended_by":"BGBl. I Nr. 57/2003"} -->
