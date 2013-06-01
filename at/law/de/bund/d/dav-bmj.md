@@ -78,6 +78,18 @@ oder „Dienstwaffenträgerin“ oder „Gerichtsvollzieher (§§ 24 ff Exekutio
 **Gerichtsvollzieherausweis**
 § 7. Der Dienstausweis eines Gerichtsvollziehers oder einer Gerichtsvollzieherin ersetzt den Gerichtsvollzieherausweis und das Abzeichen gemäß § 41 der Geschäftsordnung für die Gerichte I. und II. Instanz, BGBl. Nr. 264/1951.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40150677","since":"2013-06-01","amended_by":"BGBl. II Nr. 127/2013"} -->
+
+**Sonstige Ausweise**
+§ 7a. (1) Unter sinngemäßer Anwendung der Bestimmungen dieser Verordnung können nach Maßgabe der jeweiligen ausbildungs- bzw. aufgabenmäßigen Erfordernisse gemäß den folgenden Maßgaben jeweils als ‚Ausweis‘ bezeichnete Kunststoffkarten
+- 1. an die in einem Ausbildungsverhältnis zur Justiz stehenden Personen (Anlage 2); und
+- 2. an die von der Justizbetreuungsagentur nach Maßgabe der Bestimmungen des Justizbetreuungsagentur-Gesetzes, BGBl. I Nr. 101/2008, beschäftigten Personen (Anlage 3)
+ausgestellt werden.
+(2) Für die in Abs. 1 Z 1 genannten Personen sind folgende Funktionsbezeichnungen vorgesehen: Rechtspraktikantin, Rechtspraktikant, Verwaltungspraktikantin, Verwaltungspraktikant, Verwaltungsassistentin, Verwaltungsassistent.
+(3) Hinsichtlich der in Abs. 1 Z 2 genannten Personen sind die nach der vorliegenden Verordnung den Dienstbehörden/Personalstellen zukommenden Aufgaben von der Justizbetreuungsagentur wahrzunehmen. Die Justizbetreuungsagentur trägt auch alle mit der Herstellung, Ausgabe und Administrierung von Ausweisen verbundenen Kosten einschließlich jener für den Vertrag mit dem Zertifizierungsdiensteanbieter (vgl. § 60 Abs. 2b BDG 1979). Abweichend von § 6 Abs. 1 Z 1 lit. g ist der Schriftzug ‚Nummer‘ anzuführen. Für die Ausweise ist jeweils die Bereichsbezeichnung ‚Justizbetreuungsagentur‘ zu verwenden. Folgende Funktionsbezeichnungen sind vorgesehen: Betreuungsdienst, Familiengerichtshilfe, Dolmetscherin, Dolmetscher, Expertin, Experte.
+(4) Personen, die auf Grund einer sonstigen privatrechtlichen Vereinbarung vorübergehend Dienstleistungen für die Justiz erbringen, kann unter sinngemäßer Anwendung der Bestimmungen dieser Verordnung nach Maßgabe der jeweiligen aufgabenmäßigen Erfordernisse für die erforderliche Dauer eine als solche bezeichnete ‚Arbeitskarte‘ (Anlage 4) für die Zutritts- und Zugangskontrolle zur Verfügung gestellt werden. Abweichend von § 6 Abs. 1 Z 1 lit. g ist der Schriftzug ‚Nummer‘ anzuführen; als Funktionsbezeichnung ist ‚Externe Mitarbeiterin‘ oder ‚Externer Mitarbeiter‘ vorgesehen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40150675","since":"2013-05-14","amended_by":"BGBl. II Nr. 127/2013"} -->
 
@@ -87,7 +99,37 @@ oder „Dienstwaffenträgerin“ oder „Gerichtsvollzieher (§§ 24 ff Exekutio
 (2) Die herkömmlichen Dienstausweise (graues Formular) verlieren mit Ablauf des 31. Dezember 2008 ihre Gültigkeit, sofern nicht von der Dienstbehörde der Vermerk „im Ruhestand“ angebracht worden ist. Die mit diesem Vermerk versehenen Dienstausweise (graues Formular) dienen nur mehr dem Nachweis der Identität des Inhabers/der Inhaberin.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40101454","since":"2008-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40150676","since":"2013-06-01","amended_by":"BGBl. II Nr. 127/2013"} -->
 
-**Anlage**
-(Anm.: Anlage ist als PDF dokumentiert.)
+**Anlage 1**
+Vorderseite:
+/Dokumente/Bundesnormen/NOR40150676/image001.png
+Rückseite:
+/Dokumente/Bundesnormen/NOR40150676/image002.png
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40150678","since":"2013-06-01","amended_by":"BGBl. II Nr. 127/2013"} -->
+
+**Anlage 2**
+Vorderseite:
+/Dokumente/Bundesnormen/NOR40150678/image001.png
+Rückseite:
+/Dokumente/Bundesnormen/NOR40150678/image002.png
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40150679","since":"2013-06-01","amended_by":"BGBl. II Nr. 127/2013"} -->
+
+**Anlage 3**
+Vorderseite:
+/Dokumente/Bundesnormen/NOR40150679/image001.png
+Rückseite:
+/Dokumente/Bundesnormen/NOR40150679/image002.png
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40150680","since":"2013-06-01","amended_by":"BGBl. II Nr. 127/2013"} -->
+
+**Anlage 4**
+Vorderseite:
+/Dokumente/Bundesnormen/NOR40150680/image001.png
+Rückseite:
+/Dokumente/Bundesnormen/NOR40150680/image002.png
