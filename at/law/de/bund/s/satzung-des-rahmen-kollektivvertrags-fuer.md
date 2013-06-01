@@ -1,0 +1,40 @@
+---
+title: "Satzung des Rahmen-Kollektivvertrags für Orthopädieschuhmacher in Kärnten, Salzburg und Steiermark"
+short: "Satzung des Rahmen-Kollektivvertrags für Orthopädieschuhmacher in Kärnten, Salzburg und Steiermark"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 195/2013"
+source_id: "20008490"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Satzung des Rahmen-Kollektivvertrags für Orthopädieschuhmacher in Kärnten, Salzburg und Steiermark
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40152851","since":"2013-06-01"} -->
+
+**Satzung des Rahmen-Kollektivvertrags für Orthopädieschuhmacher**
+**S 7/2013/V/33/1**
+**Geltungsbereich der Satzung**
+§ 1. Die Satzung gilt für
+- a) Fachlich: Die Landesinnungen der Orthopädieschuhmacher.
+- b) Örtlich: Die Bundesländer Kärnten, Steiermark und Salzburg.
+- c) Persönlich: Alle Arbeitgeber/innen und die von diesen Arbeitgeber/innen beschäftigten Arbeiter/innen und Lehrlinge, sofern ihre Arbeitsverhältnisse nicht schon durch einen gültigen Kollektivvertrag (ausgenommen Kollektivverträge gemäß § 18 Abs. 4 ArbVG) erfasst sind.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40152852","since":"2013-06-01"} -->
+
+**Inhalt der Satzung**
+§ 2. (1) Der zwischen der Bundessparte Gewerbe, Handwerk, Dienstleistung Bundesinnung Bekleidungsgewerbe, Bundesinnung der Kürschner, Handschuhmacher, Gerber, Präparatoren und Säckler, Bundesinnung der Schuhmacher und Orthopädieschuhmacher, Bundesinnung der Sticker, Stricker, Wirker, Weber, Posamentierer und Seiler, Bundesinnung der Tapezierer, Dekorateure und Sattler (für die Berufsgruppe der Lederwarenerzeuger, Taschner, Sattler und Riemer), Bundesinnung der Augenoptiker, Orthopädietechniker, Bandagisten und Hörgeräteakustiker (für die Berufsgruppe der Miederwarenerzeuger) und dem Österreichischen Gewerkschaftsbund, Gewerkschaft Metall-Textil, am 11. April 2002 abgeschlossene
+**Rahmen-Kollektivvertrag,**
+beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz unter Registerzahl KV 231/2002 hinterlegt und im „Amtsblatt zur Wiener Zeitung“ am 15. Juli 2002 kundgemacht,
+**wird zur Satzung erklärt.**
+(2) Von der Satzungserklärung ausgenommen werden die §§ 1, 6 Z 5, 25 und 26.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40152853","since":"2013-06-01"} -->
+
+**Beginn der Wirksamkeit und Geltungsdauer der Satzung**
+§ 3. Als Wirksamkeitsbeginn der Satzung wird der 1. Juni 2013 festgesetzt. Die Geltungsdauer der Satzung richtet sich nach der Geltungsdauer des gesatzten Kollektivvertrages.
