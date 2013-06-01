@@ -173,18 +173,17 @@ language_status: "official"
 (3) Die Prüfung ist nach 105 Minuten zu beenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40000361","since":"1999-09-18"} -->
+<!-- {"label":"§ 11","id":"NOR40151065","since":"2013-06-01"} -->
 
 **Wiederholungsprüfung**
-§ 11. (1) Die Lehrabschlußprüfung kann wiederholt werden.
-(2) Wenn bis zu drei Gegenstände mit „Nicht genügend” bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend” bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzusetzen, wann innerhalb des Zeitraumes von drei bis sechs Monaten nach der nichtbestandenen Lehrabschlußprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
-(3) Wenn mehr als drei Gegenstände mit „Nicht genügend” bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung abgelegt werden.
+§ 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40000362","since":"1999-09-18"} -->
+<!-- {"label":"§ 12","id":"NOR40151066","since":"2013-06-01"} -->
 
 **Eingeschränkte Zusatzprüfung**
-§ 12. Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Blechschlosser oder im Lehrberuf Fahrzeugfertiger oder im Lehrberuf Lackierer oder im Lehrberuf Karosseur oder im Lehrberuf Kraftfahrzeugmechaniker oder im Lehrberuf Spengler kann eine im Vergleich zu § 27 Abs. 2 des Berufsausbildungsgesetzes eingeschränkte Zusatzprüfung im Lehrberuf Karosseriebautechnik abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Für diese Zusatzprüfung gilt § 6.
+§ 12. Nach erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Blechschlosser, Fahrzeugfertiger, Kraftfahrzeugmechaniker, Lackierer, Lackiertechnik, Karosseur/in oder Spengler kann gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes eine eingeschränkte Zusatzprüfung im Lehrberuf Karosseriebautechnik abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Die §§ 6 und 11 sind anzuwenden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40151067","since":"2013-05-28"} -->
