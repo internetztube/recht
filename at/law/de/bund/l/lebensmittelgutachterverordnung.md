@@ -13,45 +13,39 @@ language_status: "official"
 # Lebensmittelgutachterverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12141076","since":"1997-06-20"} -->
+<!-- {"label":"§ 1","id":"NOR40151360","since":"2013-06-07","amended_by":"BGBl. II Nr. 153/2013"} -->
 
-§ 1. Personen, die für die eigenverantwortliche Ausarbeitung von Gutachten in den Bundesanstalten für Lebensmitteluntersuchung herangezogen werden dürfen, müssen die in den §§ 2 bis 5 dieser Verordnung enthaltenen Voraussetzungen der wissenschaftlichen Berufsvorbildung und praktischen Ausbildung erfüllen.
+§ 1. Personen, die für die eigenverantwortliche Ausarbeitung von Gutachten in der Agentur gemäß § 65 LMSVG herangezogen werden dürfen, müssen die in den §§ 2 bis 4 enthaltenen Voraussetzungen der wissenschaftlichen Berufsvorbildung und praktischen Ausbildung erfüllen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12141077","since":"1997-06-20"} -->
+<!-- {"label":"§ 2","id":"NOR40151361","since":"2013-06-07","amended_by":"BGBl. II Nr. 153/2013"} -->
 
-§ 2. Für die wissenschaftliche Berufsvorbildung ist die Erlangung des Diplomgrades oder Doktorates einer inländischen Universität oder Fachhochschule in einer der angestrebten Tätigkeit entsprechenden Ausbildung, wie beispielsweise Chemie, Biologie, Pharmazie, Medizin, Veterinärmedizin, Lebensmittel- und Biotechnologie, Ernährungswissenschaften, oder eines in Österreich nostrifizierten gleichwertigen ausländischen Diplomgrades (Doktorates) nachzuweisen.
+§ 2. Für die wissenschaftliche Berufsvorbildung ist die Erlangung des Diplomgrades, konsekutiven Mastergrades oder Doktorgrades einer inländischen Universität oder Fachhochschule oder eines gleichwertigen Abschlusses in einem Mitglied- oder Vertragsstaat der EU oder EWR-Staat oder der Schweiz in einer der angestrebten Tätigkeit entsprechenden Ausbildung, wie beispielsweise Chemie, Biologie, Pharmazie, Medizin, Veterinärmedizin, Lebensmittel- und Biotechnologie, Ernährungswissenschaften, oder eines in Österreich nostrifizierten gleichwertigen ausländischen Diplomgrades, konsekutiven Mastergrades oder Doktorgrades nachzuweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12141078","since":"1997-06-20"} -->
+<!-- {"label":"§ 3","id":"NOR40151362","since":"2013-06-07","amended_by":"BGBl. II Nr. 153/2013"} -->
 
-§ 3. (1) Für die praktische Ausbildung ist eine nach erlangtem Diplomgrad oder Doktorat absolvierte praktische Tätigkeit auf dem Gebiete von dem Lebensmittelgesetz 1975 unterliegenden Waren nachzuweisen, aus der abgeleitet werden kann, daß Untersuchungen durchgeführt und Gutachten erstattet werden können; hinsichtlich der Gruppe F der Anlage ist eine entsprechende Erfahrung auf dem Gebiet toxikologischer Bewertungen nachzuweisen.
-(2) Die praktische Tätigkeit nach Abs. 1 hat insgesamt fünf Jahre zu betragen; sie hat alle in der Anlage genannten Teilgebiete in entsprechendem Umfang und entsprechender Dauer zu umfassen.
+§ 3. Für die praktische Ausbildung ist eine nach erlangtem Diplomgrad, konsekutivem Mastergrad, Doktorgrad oder gleichwertigem Abschluss absolvierte praktische Tätigkeit auf dem Gebiet von dem LMSVG unterliegenden Waren nachzuweisen, aus der abgeleitet werden kann, dass Untersuchungen durchgeführt und Gutachten entsprechend den lebensmittelrechtlichen Vorschriften erstattet werden können; hinsichtlich der Gruppe F der Anlage ist eine entsprechende Erfahrung auf dem Gebiet toxikologischer Bewertungen nachzuweisen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12141079","since":"1997-06-20"} -->
+<!-- {"label":"§ 4","id":"NOR40151363","since":"2013-06-07","amended_by":"BGBl. II Nr. 153/2013"} -->
 
-§ 4. (1) Bei einer auf ein Teilgebiet der Anlage beschränkten Heranziehung zur Ausarbeitung von Gutachten genügt eine dreijährige praktische Tätigkeit gemäß § 3 Abs. 1 auf diesem Teilgebiet.
-(2) Für eine sich auf ein weiteres Teilgebiet derselben Gruppe der Anlage erstreckende Gutachtertätigkeit ist zusätzlich eine dreimonatige, für ein weiteres Teilgebiet einer anderen Gruppe zusätzlich eine sechsmonatige praktische Tätigkeit gemäß § 3 Abs. 1 auf diesem Teilgebiet nachzuweisen.
+§ 4. (1) Bei einer auf ein Teilgebiet der Anlage beschränkten Heranziehung zur Ausarbeitung von Gutachten genügt eine dreijährige praktische Tätigkeit gemäß § 3 auf diesem Teilgebiet.
+(2) Für eine sich auf ein weiteres Teilgebiet derselben Gruppe der Anlage erstreckende Gutachtertätigkeit ist zusätzlich eine dreimonatige, für ein weiteres Teilgebiet einer anderen Gruppe zusätzlich eine sechsmonatige praktische Tätigkeit gemäß § 3 auf diesem Teilgebiet nachzuweisen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12141080","since":"1997-06-20"} -->
+<!-- {"label":"§ 5","id":"NOR40151365","since":"2013-06-07","amended_by":"BGBl. II Nr. 153/2013"} -->
 
-§ 5. Soweit eine Person eine Lehrbefugnis in einer der angestrebten Tätigkeiten entsprechenden Studienrichtung (Studienzweig) besitzt, verkürzt sich die nach § 3 Abs. 2 geforderte Dauer der praktischen Tätigkeit um die Hälfte, die praktische Tätigkeit nach § 4 Abs. 1 auf zwei Jahre.
+§ 5. Bei Bedarf entscheidet der Bundesminister für Gesundheit auf Antrag eines Staatsangehörigen eines Mitglied- oder Vertragsstaates der EU oder EWR-Staates oder der Schweiz, ob ein Zeugnis über eine Befähigung im Hinblick auf die durch die betreffende Befähigung vermittelten oder bescheinigten Fähigkeiten und Kenntnisse den Anforderungen gemäß § 1 entspricht.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12141081","since":"1997-06-20"} -->
+<!-- {"label":"§ 6","id":"NOR40151366","since":"2013-06-07","amended_by":"BGBl. II Nr. 153/2013"} -->
 
-§ 6. Bei Staatsangehörigen eines EWR-Vertragsstaates (außer Österreich) hat die Bundesministerin für Frauenangelegenheiten und Verbraucherschutz auf Antrag mit Bescheid auszusprechen, ob und inwieweit ein Zeugnis über eine erworbene Ausbildung oder Befähigung im Hinblick auf die durch die betreffende Ausbildung oder Befähigung vermittelten und bescheinigten Fähigkeiten und Kenntnisse den Anforderungen gemäß § 1 gleichwertig ist.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR12141082","since":"1997-06-20"} -->
-
-§ 7. (1) Die Lebensmittelgutachterverordnung, BGBl. Nr. 324/1978, tritt außer Kraft.
+§ 6. (1) Die Lebensmittelgutachterverordnung, BGBl. Nr. 324/1978, tritt außer Kraft.
 (2) Bescheide auf Grund der Lebensmittelgutachterverordnung, BGBl. Nr. 324/1978, bleiben aufrecht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12141083","since":"1997-06-20"} -->
+<!-- {"label":"Anl. 1","id":"NOR40151367","since":"2013-06-07","amended_by":"BGBl. II Nr. 153/2013"} -->
 
 **Anlage**
 **(zu den §§ 3 und 4)**
@@ -71,7 +65,6 @@ language_status: "official"
 **Gruppe D**
 - 11. Trinkwasser, Mineralwasser und sonstige Wässer für den menschlichen Gebrauch
 **Gruppe E**
-- 12. Mikrobiologie/Hygiene der Waren, die dem Lebensmittelgesetz 1975 unterliegen
+- 12. Mikrobiologie/Hygiene der Waren, die dem Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG unterliegen
 **Gruppe F**
-- 13. Toxikologische Bewertung von Waren, die dem Lebensmittelgesetz 1975 unterliegen
-Anmerkung: Das jeweilige Teilgebiet umfaßt auch entsprechende Verzehrprodukte.
+- 13. Toxikologische Bewertung von Waren, die dem Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG unterliegen
