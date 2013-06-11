@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40143143","since":"2012-11-01","amended_by":"BGBl. II Nr. 363/2012"} -->
+<!-- {"label":"Art. 1","id":"NOR40151447","since":"2013-06-11","amended_by":"BGBl. II Nr. 163/2013"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -315,6 +315,18 @@ language_status: "official"
 | (Drogenambulanz) |
 | Innrain 66a |
 | 6020 Innsbruck |
+| Verein Suchtberatung Tirol |
+| Beratungsstelle Innsbruck |
+| Anichstraße 13/III |
+| 6020 Innsbruck |
+| Verein Suchtberatung Tirol |
+| Beratungsstelle Schwaz |
+| Swarovskistraße 15/1 |
+| 6130 Schwaz |
+| Verein Suchtberatung Tirol |
+| Beratungsstelle Wörgl |
+| Bahnhofstraße 42a, City Center |
+| 6300 Wörgl |
 | Stationäres Betreuungsangebot |
 | Haus am Seespitz |
 | Kurzzeittherapie für Drogenabhängige |
