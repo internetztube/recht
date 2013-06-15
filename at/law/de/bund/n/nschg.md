@@ -179,7 +179,7 @@ zu eröffnen. Der Bundesminister für Finanzen ist ermächtigt, die bei den Ans�
 (13) Sind für Arbeitnehmer/innen der Feuerwehr nach Art. VII Abs. 4 zur Begründung des Anspruches auf Sonderruhegeld auch vor dem 1. November 2012 liegende Beitragsmonate im Sinne der §§ 225 und 226 des Allgemeinen Sozialversicherungsgesetzes erforderlich, so gelten jene Beitragsmonate, für die bei früherem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 3/2013 der Nachtschwerarbeits-Beitrag zu entrichten gewesen wäre, als Beitragsmonate im Sinne des Art. XI Abs. 3, soweit sie für die Begründung des Sonderruhegeldanspruches erforderlich sind. Abs. 6 zweiter Satz ist anzuwenden.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"NOR40144611","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"Art. 14","id":"NOR40151928","since":"2013-06-15","amended_by":"BGBl. I Nr. 87/2013"} -->
 
 **ARTIKEL XIV**
 **Inkrafttreten**
@@ -192,6 +192,7 @@ zu eröffnen. Der Bundesminister für Finanzen ist ermächtigt, die bei den Ans�
 (6) Art. XV in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35, tritt mit 1. Juli 2012 in Kraft.
 (7) Die Art. VII Abs. 4 und 5, VIII Abs. 1, IX, XI Abs. 3 und 6, XII Abs. 1 und 3, XIII Abs. 3 und 13 sowie Art. XV Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit 1. Jänner 2013 in Kraft.
 (8) Die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten betreffend Belastungen im Sinne des Art. VII Abs. 2 Z 2, 5 und 8 des Nachtschwerarbeitsgesetzes bei Arbeiten in Bergbaubetrieben, BGBl. Nr. 385/1993, wird aufgehoben. Für die betroffenen Arbeitnehmer/innen ist die Verordnung des Bundesministers für Arbeit und Soziales betreffend Belastungen im Sinne des Art. VII Abs. 2 Z 2, 5 und 8 des Nachtschwerarbeitsgesetzes, BGBl. Nr. 53/1993, anzuwenden.
+(9) Art. XII Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR40144612","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
