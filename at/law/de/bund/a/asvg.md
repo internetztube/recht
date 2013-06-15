@@ -10269,6 +10269,13 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 **Schlussbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 67/2013**
 § 672. § 44 Abs. 1 Z 13 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 tritt mit 1. Juli 2013 in Kraft.
 
+## § 673
+<!-- {"label":"§ 673","id":"NOR40151870","since":"2013-06-15","amended_by":"BGBl. I Nr. 87/2013"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 87/2013 (80. Novelle)**
+§ 673. (1) Die §§ 5 Abs. 1 Z 12, 110 Abs. 1 Z 2, 111a, 308 Abs. 4, 311 Abs. 1, 358 samt Überschrift, 359 Abs. 5, 360a Überschrift und erster Satz, 360b samt Überschrift, 362a samt Überschrift, 411, 412 samt Überschrift, 413 samt Überschrift, 414 samt Überschrift, 415 samt Überschrift, 416 samt Überschrift, 452a samt Überschrift und 545a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013 treten mit 1. Jänner 2014 in Kraft.
+(2) Die Untergliederung des Abschnittes III des Siebenten Teiles samt Überschriften sowie die §§ 357, 410 Abs. 2, 417 und 417a treten mit Ablauf des 31. Dezember 2013 außer Kraft.
+
 ## § 675
 <!-- {"label":"§ 675","id":"NOR40150967","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
