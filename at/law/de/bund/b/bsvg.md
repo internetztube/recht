@@ -5600,6 +5600,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (3) § 265 Abs. 11 tritt mit Ablauf des 30. Juni 2013 außer Kraft.
 (4) Leidet der (die) Versicherte am 1. Jänner 2013 an einer Krankheit, die erst auf Grund des Bundesgesetzes BGBl. I Nr. 123/2012 als Berufskrankheit gilt, oder ist er (sie) vor dem 1. Jänner 2013 an einer solchen Krankheit gestorben, so sind an ihn (sie) oder an seine (ihre) Hinterbliebenen die Leistungen der Unfallversicherung zu erbringen, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist; die Leistungen sind frühestens ab 1. Jänner 2013 zu erbringen, wenn der Antrag bis zum Ablauf des 31. Dezember 2014 gestellt wird; wird der Antrag nach dem 31. Dezember 2014 gestellt, so gebühren die Leistungen frühestens ab dem Tag der Antragstellung.
 
+## § 341
+<!-- {"label":"§ 341","id":"NOR40151910","since":"2013-06-15","amended_by":"BGBl. I Nr. 87/2013"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 87/2013**
+§ 341. Die §§ 44 Abs. 1 Z 2, 212a samt Überschrift und 241a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013 treten mit 1. Jänner 2014 in Kraft.
+
 ## § 343
 <!-- {"label":"§ 343","id":"NOR40150979","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
 
