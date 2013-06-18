@@ -34,10 +34,18 @@ erfolgen.
 (4) Der Bundesminister für Finanzen wird ermächtigt, bei Vergabe von Darlehen nach diesem Bundesgesetz Vorbelastungen gemäß § 45 des Bundeshaushaltsgesetzes einzugehen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40132174","since":"2011-10-08","amended_by":"BGBl. I Nr. 90/2011"} -->
+<!-- {"label":"§ 2a","id":"NOR40151304","since":"2013-06-18","amended_by":"BGBl. I Nr. 89/2013"} -->
 
 § 2a. (1) Zum Zwecke der Unterstützung von Mitgliedstaaten des Euro-Währungsgebiets wird der Bundesminister für Finanzen ermächtigt, in Abstimmung mit anderen Mitgliedstaaten der Europäischen Union namens des Bundes Haftungen in Form von Garantien für die Begebung von Finanzierungen durch die „European Financial Stability Facility“, einer Gesellschaft nach luxemburgischem Recht, oder durch ihren Rechtsnachfolger, bis zum jeweils ausstehenden Gesamtbetrag von 21 Milliarden 639 Millionen 190 Tausend Euro an Kapital zuzüglich Zinsen und Kosten zu übernehmen.
-(2) In Vereinbarungen gemäß Abs. 1 sind von § 66 des Bundeshaushaltsgesetzes abweichende Regelungen zulässig.
+(2) In Vereinbarungen gemäß Abs. 1 sind von § 82 des Bundeshaushaltsgesetzes 2013 abweichende Regelungen zulässig.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40151305","since":"2013-06-18","amended_by":"BGBl. I Nr. 89/2013"} -->
+
+§ 2b. (1) Der Bundesminister für Finanzen wird ermächtigt, in Abstimmung mit anderen Mitgliedstaaten der Europäischen Union namens des Bundes Zuschüsse an die Hellenische Republik zu gewähren. Die Gewährung von Zuschüssen darf nur erfolgen
+- 1. soferne die Hellenische Republik sämtliche Zahlungsverpflichtungen gegenüber den nationalen Zentralbanken des Eurosystems, insbesondere ihre Zahlungsverpflichtungen aus im Rahmen des Programms für die Wertpapiermärkte („SMP“) von nationalen Zentralbanken erworbenen Wertpapieren, ordnungsgemäß bedient sowie
+- 2. bis zu einem Gesamtbetrag von 281 Millionen 200 Tausend Euro, wobei jährlich ein Betrag von 61 Millionen Euro nicht überstiegen werden darf.
+(2) Abs. 1 tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40118378","since":"2010-06-12","amended_by":"BGBl. I Nr. 31/2010"} -->
