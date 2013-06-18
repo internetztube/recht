@@ -44,14 +44,14 @@ language_status: "official"
 (5) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweise auf die jeweils geltende Fassung, sofern in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40128930","since":"2011-05-21","amended_by":"BGBl. I Nr. 35/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40151041","since":"2013-06-18","amended_by":"BGBl. I Nr. 91/2013"} -->
 
 **Anzuwendende Vorschriften**
 § 2. Für die Beförderung gefährlicher Güter gemäß § 1 Abs. 1 gelten folgende Vorschriften:
 - 1. für die Beförderung gemäß § 1 Abs. 1 Z 1
 das Europäische Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, samt Anlagen in der völkerrechtlich jeweils geltenden und im Bundesgesetzblatt kundgemachten Fassung;
 - 2. für die Beförderung gemäß § 1 Abs. 1 Z 2
-das Übereinkommen über den internationalen Eisenbahnverkehr (COTIF), BGBl. III Nr. 122/2006, Anhang C - Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID) samt Anlage, in der völkerrechtlich jeweils geltenden und im Bundesgesetzblatt kundgemachten Fassung;
+das Übereinkommen über den internationalen Eisenbahnverkehr (COTIF), BGBl. III Nr. 122/2006, Anhang C – Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID) samt Anlage, in der völkerrechtlich jeweils geltenden und im Bundesgesetzblatt kundgemachten Fassung;
 - 3. für die Beförderung gemäß § 1 Abs. 1 Z 3
 das Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN), BGBl. III Nr. 67/2008, samt Anlagen in der völkerrechtlich jeweils geltenden und im Bundesgesetzblatt kundgemachten Fassung;
 - 4. für die Beförderung gemäß § 1 Abs. 1 Z 4:
@@ -64,7 +64,7 @@ Kapitel VII des Internationalen Übereinkommens von 1974 zum Schutz des menschli
   - f) Code for Existing Ships Carrying Liquified Gases in Bulk und
 - 5. für die Beförderung gemäß § 1 Abs. 1 Z 5:
 Anhang 18 des Abkommens über die internationale Zivilluftfahrt, BGBl. Nr. 97/1949, mit nachstehenden technischen Anweisungen:
-International Civil Aviation Organization – Technical Instructions for the Safe Transport of Dangerous Goods by Air (ICAO – TI) Edition 2011–2012.
+International Civil Aviation Organization – Technical Instructions for the Safe Transport of Dangerous Goods by Air (ICAO – TI) Edition 2013-2014.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40128931","since":"2011-05-21","amended_by":"BGBl. I Nr. 35/2011"} -->
@@ -584,7 +584,7 @@ Für diese Untersagungen und anderen Maßnahmen gelten die §§ 27 und 28 sinnge
 - 2. für den Bescheid über die Änderung der Anerkennung 72 Euro.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40128961","since":"2011-05-21","amended_by":"BGBl. I Nr. 35/2011"} -->
+<!-- {"label":"§ 32","id":"NOR40151044","since":"2013-06-18","amended_by":"BGBl. I Nr. 91/2013"} -->
 
 **8. Abschnitt**
 **Besondere Bestimmungen über die Beförderung gefährlicher Güter im Rahmen der Zivilluftfahrt**
@@ -595,6 +595,7 @@ Für diese Untersagungen und anderen Maßnahmen gelten die §§ 27 und 28 sinnge
 (4) Der Beförderer, der ohne Luftverkehrsbetreiberzeugnis mit einem Flächenflugzeug oder Hubschrauber Gefahrgut befördert, hat im Rahmen des § 7 Abs. 1 insbesondere jene Pflichten zu erfüllen, die gemäß Abschnitt R der Verordnung (EWG) Nr. 3922/91 zur Harmonisierung der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt, ABl. Nr. L 373 vom 31.12.1991 S. 4, zuletzt geändert durch die Verordnung (EG) Nr. 859/2008, ABl. Nr. L 254 vom 20.09.2008 S. 1, den Luftfahrtunternehmer und den Betreiber eines Flugzeugs treffen. Davon ausgenommen ist die Bewilligungspflicht gemäß OPS 1.1155 und die zwingende Verwendung der englischen Sprache gemäß OPS 1.1195 lit. a Z 3.
 (5) Luftfahrtunternehmen, die Gefahrgut nicht als Fracht befördern, haben jene gemäß § 2 Z 5 in Betracht kommenden Schulungs-, Informations- und Verfahrensvorschriften einzuhalten, die darauf abzielen, diesen Umstand abzusichern.
 (6) Soweit ein Abfertigungsagent in eigener Verantwortung Tätigkeiten des Beförderers oder eines Luftfahrtunternehmens gemäß Abs. 5 übernimmt, tritt er in dessen Pflichten ein und hat sie zu erfüllen. Die behördliche Genehmigung seines Gefahrgut-Schulungsprogramms ist nicht erforderlich.
+(7) Betreiber von Postdiensten müssen über die Verfahren und Genehmigungen verfügen, die in den gemäß § 2 Z 5 in Betracht kommenden Vorschriften für die Annahme von Post und deren Einbringung in die Luftbeförderung vorgesehenen sind, und sie einhalten. In Österreich sind diese Genehmigungen von der Austro Control GmbH mit Bescheid zu erteilen. Dafür ist eine Verwaltungsabgabe in Höhe von 1300 Euro zu entrichten.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40128949","since":"2011-05-21","amended_by":"BGBl. I Nr. 35/2011"} -->
@@ -695,11 +696,11 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (7) In den Fällen des Abs. 2 Z 8 gilt als Tatort der Ort der Kontrolle, an dem die den Tatvorwurf begründenden Mängel festgestellt worden sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40138964","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 38","id":"NOR40151045","since":"2013-06-18","amended_by":"BGBl. I Nr. 91/2013"} -->
 
 **In- und Außerkrafttreten**
 § 38. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
-- 1. das Bundesgesetz über die Beförderung gefährlicher Güter auf der Straße und über eine Änderung des Kraftfahrgesetzes 1967 und der Straßenverkehrsordnung 1960 (Gefahrgutbeförderungsgesetz-Straße - GGSt), BGBl. Nr. 209/1979, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 430/1995;
+- 1. das Bundesgesetz über die Beförderung gefährlicher Güter auf der Straße und über eine Änderung des Kraftfahrgesetzes 1967 und der Straßenverkehrsordnung 1960 (Gefahrgutbeförderungsgesetz-Straße – GGSt), BGBl. Nr. 209/1979, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 430/1995;
 - 2. die Verordnung des Bundesministers für Verkehr über Vergütungen für die Gutachtertätigkeit zur Erstattung der nach dem GGSt von den gemäß § 125 KFG 1967 bestellten Sachverständigen einzuholenden Gutachten, BGBl. Nr. 404/1979;
 - 3. die Verordnung des Bundesministers für Verkehr über die Ausrüstung von Kraftfahrzeugen und Anhängern zur Beförderung gefährlicher Güter, BGBl. Nr. 200/1980 in der Fassung der Verordnung BGBl. Nr. 657/1986;
 - 4. die Verordnung des Bundesministers für Verkehr über Änderung der Kennzeichnungsvorschriften des ADR und über die Eintragung in das Beförderungspapier (3. Ausnahmeverordnung), BGBl. Nr. 207/1980 in der Fassung der Verordnung BGBl. Nr. 142/1981;
@@ -709,11 +710,12 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 8. die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über die besondere Ausbildung der Lenker von Kraftfahrzeugen zur Beförderung gefährlicher Güter (Gefahrgut Lenkerausbildungsverordnung), BGBl. Nr. 506/1987 in der Fassung der Verordnung BGBl. Nr. 687/1992;
 - 9. die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über die einer Streckenbewilligung unterliegenden gefährlichen Güter (Streckenbewilligungsverordnung), BGBl. Nr. 20/1988, zuletzt geändert durch die Verordnung BGBl. Nr. 267/1989;
 - 10. die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über Verpackungen und Versandstücke zur Beförderung gefährlicher Güter auf der Straße (Verpackungsverordnung), BGBl. Nr. 526/1989;
-- 11. die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über Kraftfahrzeuge und Anhänger zur Beförderung gefährlicher Stoffe in festverbundenen Tanks (Tankfahrzeugen), Aufsetztanks und Gefäßbatterien (Gefahrgut-Tankfahrzeugverordnung 1993 - GGTFV 1993), BGBl. Nr. 370/1993 in der Fassung der Verordnung BGBl. Nr. 639/1993 sowie
+- 11. die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über Kraftfahrzeuge und Anhänger zur Beförderung gefährlicher Stoffe in festverbundenen Tanks (Tankfahrzeugen), Aufsetztanks und Gefäßbatterien (Gefahrgut-Tankfahrzeugverordnung 1993 – GGTFV 1993), BGBl. Nr. 370/1993 in der Fassung der Verordnung BGBl. Nr. 639/1993 sowie
 - 12. die Verordnung des Bundesministers für Verkehr über die Beförderung gefährlicher Güter mit österreichischen Frachtschiffen, BGBl. Nr. 565/1982.
 (2) Mit Inkrafttreten der GGBG-Novelle 2011, BGBl. I Nr. 35/2011 tritt außer Kraft:
 die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Beförderung gefährlicher Güter auf Wasserstraßen (ADN-Verordnung), BGBl. II Nr. 13/2005, zuletzt geändert durch BGBl. II Nr. 292/2009.
 (3) § 8 Abs. 6 und § 35 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(4) § 11 Abs. 6 und § 14 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40128954","since":"2011-05-21","amended_by":"BGBl. I Nr. 35/2011"} -->
