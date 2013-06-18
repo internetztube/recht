@@ -62,7 +62,7 @@ Die Einzelfallprüfung entfällt, wenn der Projektwerber/die Projektwerberin die
 (8) Der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung jene Gebiete (Kategorie D des Anhanges 2) des jeweiligen Bundeslandes festlegen, in denen die Immissionsgrenzwerte des Immissionsschutzgesetzes-Luft, BGBl. I Nr. 115/1997, wiederholt oder auf längere Zeit überschritten werden.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40141168","since":"2012-08-03","amended_by":"BGBl. I Nr. 77/2012"} -->
+<!-- {"label":"§ 3a","id":"NOR40151792","since":"2013-06-18","amended_by":"BGBl. I Nr. 95/2013"} -->
 
 **Änderungen**
 § 3a. (1) Änderungen von Vorhaben,
@@ -80,7 +80,7 @@ und die Behörde im Einzelfall feststellt, dass durch die Änderung mit erheblic
 (5) Soweit nicht eine abweichende Regelung in Anhang 1 getroffen wurde, ist für die Beurteilung der UVP-Pflicht eines Änderungsprojektes gemäß Abs. 1 Z 2 sowie Abs. 2 und 3 die Summe der Kapazitäten, die innerhalb der letzten fünf Jahre genehmigt wurden einschließlich der beantragten Kapazitätsausweitung heranzuziehen, wobei die beantragte Änderung eine Kapazitätsausweitung von mindestens 25% des Schwellenwertes oder, wenn kein Schwellenwert festgelegt ist, der bisher genehmigten Kapazität erreichen muss.
 (6) Bei Änderungen von Vorhaben des Anhanges 1, die die in Abs. 1 bis 5 angeführten Schwellenwerte nicht erreichen oder Kriterien nicht erfüllen, die aber mit anderen Vorhaben in einem räumlichen Zusammenhang stehen und mit diesen gemeinsam den jeweiligen Schwellenwert oder das Kriterium des Anhanges 1 erreichen oder erfüllen, hat die Behörde im Einzelfall festzustellen, ob auf Grund einer Kumulierung der Auswirkungen mit erheblichen schädlichen, belästigenden oder belastenden Auswirkungen auf die Umwelt zu rechnen und daher eine Umweltverträglichkeitsprüfung für die geplante Änderung durchzuführen ist. Eine Einzelfallprüfung ist nicht durchzuführen, wenn das beantragte Vorhaben eine Kapazität von weniger als 25% des Schwellenwertes aufweist. Bei der Entscheidung im Einzelfall sind die Kriterien des § 3 Abs. 4 Z 1 bis 3 zu berücksichtigen, § 3 Abs. 7 ist anzuwenden. Die Umweltverträglichkeitsprüfung ist im vereinfachten Verfahren durchzuführen.
 (7) Die Genehmigung der Änderung hat auch das bereits genehmigte Vorhaben soweit zu umfassen, als es wegen der Änderung zur Wahrung der in § 17 Abs. 1 bis 5 angeführten Interessen erforderlich ist.
-(8) Für Maßnahmen, die Gegenstand eines verwaltungsrechtlichen Anpassungs- oder Sanierungsverfahrens sind, ist keine Umweltverträglichkeitsprüfung durchzuführen. Für darüber hinausgehende Maßnahmen gelten die Abs. 1 bis 6 sinngemäß.
+(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 95/2013)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40108720","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
@@ -617,19 +617,19 @@ Die Behörde hat dabei notwendige Ergänzungen des Ermittlungsverfahrens zu vorz
 § 44. Der/die Bundesminister/in für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat dem Nationalrat alle drei Jahre, erstmals 1998, über die Vollziehung dieses Bundesgesetzes und nach anderen Bundesgesetzen durchgeführten Umweltverträglichkeitsprüfungen, unbeschadet diesbezüglicher Angaben im Gewässerschutzbericht gemäß § 33e WRG 1959, zu berichten.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40108749","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
+<!-- {"label":"§ 45","id":"NOR40151805","since":"2013-06-18","amended_by":"BGBl. I Nr. 95/2013"} -->
 
 **Strafbestimmungen**
 § 45. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Behörde zu bestrafen mit einer Geldstrafe
 - 1. bis zu € 35 000, wer ein UVP-pflichtiges Vorhaben (§§ 3, 3a, 23a und 23b) ohne die nach diesem Bundesgesetz erforderliche Genehmigung (§§ 17, 24f) durchführt oder betreibt;
 - 2. bis zu € 17 500, wer
-  - a) das genehmigte Vorhaben nicht projektskonform oder ohne die erforderliche Änderungsgenehmigung (§§ 18b, 24g Abs. 3) durchführt oder betreibt,
+  - a) das genehmigte Vorhaben nicht projektskonform oder ohne die erforderliche Änderungsgenehmigung (§§ 18b, 24g Abs. 1) durchführt oder betreibt,
   - b) Nebenbestimmungen (Auflagen und sonstige Pflichten) nach § 17 Abs. 2 bis 4 und 6, § 20 Abs. 4, § 24f Abs. 1, 2, 3, 5 und 6 sowie § 24h Abs. 2 nicht einhält,
   - c) der Anzeigepflicht gemäß § 20 Abs. 1 oder § 24h Abs. 1 nicht nachkommt,
   - d) entgegen § 23 Abs. 1 und 2 Erhebungen, Kontrollen oder Probenahmen nicht ermöglicht oder behindert oder Auskünfte nicht erteilt oder verlangte Unterlagen nicht zur Verfügung stellt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40141178","since":"2012-08-03","amended_by":"BGBl. I Nr. 77/2012"} -->
+<!-- {"label":"§ 46","id":"NOR40151806","since":"2013-06-18","amended_by":"BGBl. I Nr. 95/2013"} -->
 
 **Inkrafttreten, Außerkraftreten, Übergangsbestimmungen**
 § 46. (1) Dieses Bundesgesetz tritt, sofern im folgenden nichts anderes bestimmt wird, am 1. Juli 1994 in Kraft.
@@ -677,6 +677,12 @@ Die Behörde hat dabei notwendige Ergänzungen des Ermittlungsverfahrens zu vorz
 (21) § 1 Abs. 2 sowie Anhang 1 Z 4 lit. b und c, Z 13 lit. b bis d samt Schlusssatz, Z 29a und Z 89 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2011 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (22) (Verfassungsbestimmung) § 40a in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 tritt mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft. § 19 Abs. 7 letzter Satz sowie der Ausdruck „(Verfassungsbestimmung)“ und die Wortfolge „mit 1. Jänner 2014“ in § 40a treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (23) Auf Vorhaben des Anhanges 1, die erstmals unter den Anwendungsbereich dieses Bundesgesetzes fallen und für die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 77/2012 ein nach den Verwaltungsvorschriften erforderliches Genehmigungsverfahren anhängig ist, ist dieses Bundesgesetz nicht anzuwenden, sofern nicht der Projektwerber/die Projektwerberin bei der Landesregierung die Durchführung der Umweltverträglichkeitsprüfung und des konzentrierten Genehmigungsverfahrens bzw. eine Einzelfallprüfung beantragt. Auf Vorhaben, für die ein Genehmigungsverfahren nach dem dritten Abschnitt vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 77/2012 eingeleitet wurde, sind die Bestimmungen des §§ 24 Abs. 1, 3, 3a und 7, des § 24a Abs. 3, und des § 24f Abs. 6 und 7 in ihrer Fassung vor Inkrafttreten dieser Novelle anzuwenden. Auf Änderungsvorhaben, für die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 77/2012 ein Genehmigungsverfahren nach § 24g anhängig ist, ist diese Bestimmung in der Fassung vor dem Inkrafttreten dieser Novelle anzuwenden.
+(24) § 1 Abs. 2, § 3 Abs. 6, 7 und 7a, § 16 Abs. 3, § 19 Abs. 1 Z 4, § 19 Abs. 3, 4 und 10, § 24 Abs. 5, 5a und 7, § 24f Abs. 8, § 26 Abs. 3, § 27 Abs. 2, § 28 Abs. 2, § 39 Abs. 3, § 40 samt Überschrift, § 42 Abs. 3, § 42a sowie § 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten § 40a und § 42 Abs. 3 außer Kraft. § 3a Abs. 8 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes außer Kraft, § 45 Z 2 tritt mit diesem Datum in Kraft. Abweichend vom Verwaltungsgerichtsbarkeits-Übergangsgesetz, BGBl. I Nr. 33/2013 (Artikel 2), gilt Folgendes:
+- 1. Ist ein Bescheid des Umweltsenates, dessen Zustellung vor dem Ablauf des 31. Dezember 2013 veranlasst worden ist, bis zum Ablauf dieses Tages, wenn auch nur einer Partei, nicht gültig zugestellt worden, so hat, soweit der Bescheid bis 31. Jänner 2014 gemäß den Bestimmungen des Zustellgesetzes nicht als zugestellt gelten würde (§ 2 Abs. 3 des Verwaltungsgerichtsbarkeits-Übergangsgesetzes), das Bundesverwaltungsgericht die Zustellung zu verfügen. § 2 Abs. 3 letzter Satz des Verwaltungsgerichtsbarkeits-Übergangsgesetzes ist nicht anzuwenden.
+- 2. § 3 Abs. 1 und 2 des Verwaltungsgerichtsbarkeits-Übergangsgesetzes gilt auch für Überprüfungsanträge gemäß den §§ 3 Abs. 7a und 24 Abs. 5a in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 95/2013.
+- 3. Die § 3 Abs. 3, § 4 Abs. 2 und 4, sowie § 6 Abs. 2 und 4 des Verwaltungsgerichtsbarkeits-Übergangsgesetzes gelten sinngemäß.
+- 4. Verfahren, die mit Ablauf des 31. Dezember 2013 beim Umweltsenat auf Grund eines Devolutionsantrages gemäß § 73 Abs. 2 AVG anhängig sind, sind vom Bundesverwaltungsgericht als Säumnisbeschwerdeverfahren weiterzuführen.
+- 5. Beschwerden gegen Entscheidungen von Verwaltungsbehörden über Vorhaben nach § 23a, die nach dem 31. Dezember 2013 getroffen werden, in Verfahren, die vor dem 31. Dezember 2012 eingeleitet wurden und gegen die nach der bis zum 31. Dezember 2013 geltenden Rechtslage kein ordentliches Rechtsmittel zulässig gewesen wäre, kommt keine aufschiebende Wirkung zu. § 30 Abs. 2 und 3 VwGG gilt sinngemäß.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40058763","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->
