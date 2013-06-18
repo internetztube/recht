@@ -245,7 +245,7 @@ language_status: "official"
 (7) § 5 Abs. 4 erster Satz, § 11a, die Überschrift zu Abschnitt 3 und § 14 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2012, BGBl. I Nr. 112/2011, treten mit 1. Jänner 2012 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40147439","since":"2013-02-26","amended_by":"BGBl. I Nr. 35/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40151823","since":"2013-06-18","amended_by":"BGBl. I Nr. 93/2013"} -->
 
 **Anlage A**
 | Vom jeweiligen Überlassungsvertrag können folgende Liegenschaften bzw. Liegenschaftsteile im derzeit genutzten Ausmaß erfasst sein. Im Überlassungsvertrag sind die Flächen planlich darzustellen: |
@@ -265,13 +265,14 @@ language_status: "official"
 | Österreichische | 01006 | Landstraße | 1302 | Teile |
 | Galerie Belvedere | 01006 | Landstraße | 4159 | Zur Gänze |
 | 01657 | Leopoldstadt | 5805 | Zur Gänze |
+| 01004 | Innere Stadt | 464 | Teile |
 | MAK - Österreichisches | 01004 | Innere Stadt | 1268 | Zur Gänze |
 | Museum für angewandte | Flakturm Arenberg | 3404 | Superädifikat |
 | Kunst | 01510 | Pötzleinsdorf | 151 | Zur Gänze |
 | 01510 | Pötzleinsdorf | 327 | Zur Gänze |
 | Technisches Museum |
-| Wien mit Österrei- | 01210 | Penzing | 1846 | Zur Gänze |
-| chischer Mediathek | 01009 | Mariahilf | 1190 | Teile |
+| Wien mit Österreichischer Mediathek | 01210 | Penzing | 1846 | Zur Gänze |
+| 01009 | Mariahilf | 1190 | Teile |
 | Österreichische | 01004 | Innere Stadt | 1 | Teile |
 | Nationalbibliothek | 01004 | Innere Stadt | 7 | Zur Gänze |
 | 01004 | Innere Stadt | 14 | Teile |
