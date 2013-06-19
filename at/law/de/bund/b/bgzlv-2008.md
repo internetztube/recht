@@ -296,13 +296,14 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 § 22. Bescheide, welche auf Grund dieses Bundesgesetzes ergehen, können rechtswirksam an einen Vertreter des betreffenden Luftfahrtunternehmens zugestellt werden. Zu Vertretern des Luftfahrtunternehmens zählen insbesondere Bedienstete einer Niederlassung des Unternehmens im Inland oder verantwortliche Piloten von Luftfahrzeugen, die vom betreffenden Unternehmen eingesetzt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40099762","since":"2008-11-01"} -->
+<!-- {"label":"§ 23","id":"NOR40151209","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 23. (1) Dieses Bundesgesetz tritt mit 1. November 2008 in Kraft.
 (2) Mit Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz über den zwischenstaatlichen Luftverkehr (BGzLV 1997), BGBl. I Nr. 101/1997, außer Kraft.
 (3) Am 31. Oktober 2008 gemäß dem BGzLV 1997 geltende Luftverkehrsabkommen und Verwaltungsübereinkommen sowie gemäß dem BGzLV 1997 erteilte Bewilligungen bleiben unberührt.
 (4) Eingeschränkte Luftverkehrsrechte, die gemäß den Bestimmungen des BGzLV 1997 während des Zeitraumes zwischen dem 1. November 2003 und 31. Oktober 2008 von einem Luftfahrtunternehmen der Gemeinschaft mit einer Niederlassung in Österreich ausgeübt wurden, gelten als mit 1. November 2008 dem betreffenden Luftfahrtunternehmen gemäß § 15 vorbehaltlich eines möglichen Widerrufes oder einer möglichen neuerlichen Zuweisung gemäß § 16 unbefristet zugewiesen.
+(5) § 20 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40099763","since":"2008-11-01"} -->
