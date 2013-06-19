@@ -176,11 +176,12 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 14. Vor dem 1. Juli 1997 gebaute Container müssen den Vorschriften dieses Gesetzes ab dem 1. Juli 1998 entsprechen. Auf zugelassene Container ist dieses Bundesgesetz ab seinem Inkrafttreten anzuwenden.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40138027","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 14a","id":"NOR40151189","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **In-Kraft-Treten**
 § 14a. (1) § 3 Abs. 6, § 8 Abs. 4 und § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
 (2) § 10 Abs. 1 Z 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft; gleichzeitig tritt § 10 Abs. 1 Z 3 außer Kraft.
+(3) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12157025","since":"1996-08-01"} -->
