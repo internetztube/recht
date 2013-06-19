@@ -13,14 +13,14 @@ language_status: "official"
 # Umweltförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40094268","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40151542","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **1. Abschnitt**
 **ZIELE**
 § 1. Ziele dieses Bundesgesetzes sind:
 - 1. Schutz der Umwelt durch geordnete Abwasserentsorgung einschließlich betrieblicher Abwässer und Gewährleistung einer ausreichenden Wasserversorgung sowie durch Verbesserung des ökologischen Zustandes der Gewässer (Wasserwirtschaft);
 - 2. Schutz der Umwelt durch Vermeidung oder Verringerung der Belastungen in Form von Luftverunreinigungen, klimarelevanten Schadstoffen (insbesondere Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase), Lärm (ausgenommen Verkehrslärm) und Abfällen (Umweltförderung im Inland);
-- 3. Schutz der Umwelt durch materielle und immaterielle Leistungen bei Maßnahmen im Ausland, die der Umsetzung nationaler, gemeinschaftsrechtlicher oder internationaler Umwelt- und Klimaschutzziele gemäß § 23 Abs. 2 und § 35 ff dienen.
+- 3. Schutz der Umwelt durch materielle und immaterielle Leistungen bei Maßnahmen im Ausland, die der Umsetzung nationaler, gemeinschaftsrechtlicher oder internationaler Umwelt- und Klimaschutzziele gemäß § 35 ff dienen.
 - 4. Schutz der Umwelt durch Sicherung und Sanierung von Altlasten (Altlastensanierung).
 
 ## § 2
@@ -53,34 +53,34 @@ language_status: "official"
 - 2. Ansprüche auf Emissionsreduktionseinheiten gemäß § 35ff angekauft werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40138088","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40151543","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen und Ankäufe von Ansprüchen auf Emissionsreduktionseinheiten werden aufgebracht:
 - 1. für Zwecke der Siedlungswasserwirtschaft (§ 16ff) durch Vorwegabzüge und Kostenbeiträge nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
 - 1a. für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer (§§ 16a ff) einschließlich der Finanzierung von Maßnahmen gemäß § 12 Abs. 9 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 51 Abs. 5a);
-- 2. für Zwecke der Umweltförderung im Inland und der Umweltförderung im Ausland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
+- 2. für Zwecke der Umweltförderung im Inland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
 - 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln.
 (1a) Die Mittel für die Abwicklung der Förderungen und Ankäufe werden aufgebracht:
 - 1. für Zwecke der Wasserwirtschaft (§§ 16 ff) ab dem Jahr 2000 einschließlich der Finanzierung von Maßnahmen gemäß § 12 Abs. 9 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 51 Abs. 5a);
-- 2. für Zwecke der Umweltförderung im Inland und der Umweltförderung im Ausland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
+- 2. für Zwecke der Umweltförderung im Inland (§ 23ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung);
 - 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff), einschließlich der Kosten der Registerstelle (§ 47), aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß
 - 1. in den Jahren 1993 bis 2000 jeweils einem Barwert von insgesamt 283,424 Millionen Euro,
 - 2. im Jahr 2001 einem Barwert von insgesamt 254,355 Millionen Euro,
 - 3. in den Jahren 2002 bis 2007 jeweils einem Barwert von insgesamt 218,019 Millionen Euro,
-- 4. in den Jahren 2008 und 2009 jeweils einem Barwert von insgesamt 215 Millionen Euro und
-- 5. in den Jahren 2010 bis 2013 einen Barwert von maximal 355 Millionen Euro, hievon in den Jahren 2010 und 2011 jeweils maximal 130 Millionen Euro und im Jahr 2012 maximal 95 Millionen Euro
-(Anm: Z 6 aufgehoben durch BGBl. I Nr. 111/2010)
-entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff auf das jeweilige Folgejahr an Förderungen zugesagt oder an Aufträgen gemäß Abs. 1 erteilt werden. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2013 neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden. Der Bundesminister für Land und Forstwirtschaft, Umwelt- und Wasserwirtschaft hat nach Befassung der Kommission gemäß § 7 Z 1 im Einvernehmen mit dem Bundesminister für Finanzen für die gesamte Periode 2008 bis 2013 jenen Barwert festzulegen, der maximal für Maßnahmen der Sanierung gemäß § 17 Abs. 1 Z 4 zugesagt oder vergeben werden kann. Für Wiederinstandsetzungs- oder Ersatzmaßnahmen zur Beseitigung von Schäden auf Grund der Hochwasser im Sommer 2005 an Maßnahmen gemäß § 17 Abs. 1 Z 1 bis 3 können zu Lasten der Zusagerahmen 2005 bis 2007 bis zu insgesamt 20 Millionen Euro zugesagt oder vergeben werden.
-(2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 1993 bis 2000 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 457,839 Millionen € entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können bis Ende 2013 neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden.
+- 4. in den Jahren 2008 und 2009 jeweils einem Barwert von insgesamt 215 Millionen Euro,
+- 5. in den Jahren 2010 bis 2013 einen Barwert von maximal 400 Millionen Euro, hievon in den Jahren 2010 und 2011 jeweils maximal 130 Millionen Euro und im Jahr 2012 maximal 95 Millionen Euro und
+- 6. im Jahr 2014 einem Barwert von insgesamt 100 Millionen Euro
+entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff auf das jeweilige Folgejahr an Förderungen zugesagt oder an Aufträgen gemäß Abs. 1 erteilt werden. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können bis Ende 2014 neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden. Der Bundesminister für Land und Forstwirtschaft, Umwelt- und Wasserwirtschaft hat nach Befassung der Kommission gemäß § 7 Z 1 im Einvernehmen mit dem Bundesminister für Finanzen für die gesamte Periode 2008 bis 2013 jenen Barwert festzulegen, der maximal für Maßnahmen der Sanierung gemäß § 17 Abs. 1 Z 4 zugesagt oder vergeben werden kann. Für Wiederinstandsetzungs- oder Ersatzmaßnahmen zur Beseitigung von Schäden auf Grund der Hochwasser im Sommer 2005 an Maßnahmen gemäß § 17 Abs. 1 Z 1 bis 3 können zu Lasten der Zusagerahmen 2005 bis 2007 bis zu insgesamt 20 Millionen Euro zugesagt oder vergeben werden.
+(2a) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 1993 bis 2000 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 457,839 Millionen € entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können bis Ende 2014 neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden.
 (2b) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann auf Grund von Hochwasserschäden im Jahre 2002 in den Jahren 2002 bis 2004 zusätzlich zu Abs. 2 und 2a im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von 50 Millionen Euro entspricht.
 (2c) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 und 1997 für Zwecke der Altlastensanierung (§§ 29 ff) zu Lasten künftiger Einnahmen aus den Altlastenbeiträgen im Rahmen einer Sondertranche Förderungen in einem Ausmaß zusagen, das insgesamt dem Barwert von 1 000 Millionen Schilling entspricht.
 (2d) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Im Jahr 2007 werden zusätzlich 10 Millionen Euro, im Jahr 2008 20 Millionen Euro und ab dem Jahr 2009 jeweils zusätzlich 53 Millionen Euro zur Verfügung gestellt. Im Jahr 2012 werden darüber hinaus zusätzlich 20 Millionen Euro zur Verfügung gestellt. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung. Als Vorgriff auf Folgejahre können vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich Verpflichtungen im Ausmaß von höchstens 100 Millionen Euro eingegangen werden; darüber hinausgehende Vorgriffe bedürfen des Einvernehmens mit dem Bundesminister für Finanzen.
 (2e) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann in den Jahren 2007 bis 2015 für Zwecke der Verbesserung des ökologischen Zustandes der Gewässer (§§ 16a ff) Förderungen zusagen oder Maßnahmen gemäß § 12 Abs. 9 finanzieren, deren Ausmaß insgesamt dem Barwert von höchstens 140 Millionen Euro entspricht. Davon steht für die Finanzierung von Maßnahmen gemäß § 12 Abs. 9 höchstens ein Barwert von insgesamt 20 Millionen Euro zur Verfügung.
-(2f) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann für Zwecke der Umweltförderung im Inland und der Umweltförderung im Ausland (§§ 23 ff) Förderungen zusagen und Aufträge erteilen, die in den Jahren 2009 bis 2013 jeweils einem Barwert von insgesamt 90,238 Millionen Euro entsprechen. Zusätzlich können der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für Finanzen für die Jahre 2009 und 2010 weitere Zusagerahmen für Förderungen im Rahmen von Konjunkturpaketen festlegen. Weiters können der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für Finanzen für die Jahre 2011 bis 2014 weitere Zusagerahmen für Zwecke der thermischen Sanierung festlegen.
+(2f) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann für Zwecke der Umweltförderung im Inland (§§ 23 ff) Förderungen zusagen und Aufträge erteilen, die in den Jahren 2009 bis 2020 jeweils einen Barwert von insgesamt maximal 90,238 Millionen Euro entsprechen. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden. Zusätzlich können der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für Finanzen für die Jahre 2009 und 2010 weitere Zusagerahmen für Förderungen im Rahmen von Konjunkturpaketen festlegen. Weiters können der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für Finanzen für die Jahre 2011 bis 2016 weitere Zusagerahmen für Zwecke der thermischen Sanierung festlegen.
 (3) Der Aufwand für folgende Aufträge gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen:
 - 1. Aufträge nach § 17 Abs. 1 Z 6 und § 21 unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2 und 2a;
 - 1a. Aufträge nach § 17a Z 6 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds unter Einrechnung in den Zusagerahmen gemäß § 6 Abs. 2e;
@@ -90,12 +90,12 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (4) Der Bundesminister für Umwelt, Jugend und Familie kann für Förderungen nach diesem Bundesgesetz zusätzlich auch Mittel aus den EU-Strukturfonds heranziehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40094288","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40151544","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **Kommissionen**
 § 7. Zur Beratung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bei der Entscheidung über Ansuchen auf Förderung oder Anbote für den Verkauf von Ansprüchen auf Emissionsreduktionseinheiten, der Erstellung der Richtlinien (§ 13) und der Förderungs- und Ankaufsprogramme werden folgende Kommissionen eingerichtet:
 - 1. Kommission in Angelegenheiten der Wasserwirtschaft;
-- 2. Kommission in Angelegenheiten der Umweltförderung im Inland und Umweltförderung im Ausland;
+- 2. Kommission in Angelegenheiten der Umweltförderung im Inland;
 - 3. Kommission in Angelegenheiten der Altlastensanierung;
 - 4. Kommission in Angelegenheiten des österreichischen JI/CDM-Programms.
 
@@ -153,7 +153,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (11) (Anm.: aufgehoben durch BGBl. I Nr. 96/1997)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40106183","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40151545","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **Förderungsverfahren**
 § 12. (1) Förderungsansuchen sind unter Anschluss der erforderlichen Unterlagen, soweit in anderen Bestimmungen dieses Gesetzes nichts anderes bestimmt, bei der Abwicklungsstelle (§ 11) oder bei einer vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in deren Vertretung zur Annahme von Ansuchen ermächtigten Stelle einzubringen.
@@ -161,13 +161,13 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 (3) Auf Anfrage sind dem Förderungswerber die der Beurteilung des Förderungsansuchens zugrundegelegten Unterlagen, wie Regionalstudien, Variantenuntersuchungen und generellen Projekte, bekanntzugeben.
 (4) Der Bundesminister für Umwelt, Jugend und Familie entscheidet über das Förderungsansuchen unter Bedachtnahme auf die Empfehlung der entsprechenden Kommission.
 (5) Nach stattgebender Entscheidung des Bundesministers für Umwelt, Jugend und Familie hat die Abwicklungsstelle einen Förderungsvertrag mit dem Förderungswerber abzuschließen.
-(6) Bei Ablehnung ist der Förderungswerber von der Abwicklungsstelle unter Angabe der für die Entscheidung maßgeblichen Gründe zu verständigen.
+(6) Bei Ablehnung ist der Förderungswerber von der Abwicklungsstelle unter Angabe der für die Entscheidung maßgeblichen Gründe zu verständigen, sofern der Fördernehmer dies im Rahmen der Verständigung gemäß Abs. 2 schriftlich einfordert.
 (7) Im Förderungsvertrag gemäß Abs. 5 sind Bedingungen, Auflagen und Vorbehalte aufzunehmen, die insbesondere der Einhaltung der Ziele dieses Bundesgesetzes dienen.
 (8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann, soweit öffentliche Rücksichten das erfordern, Aufträge zur Durchführung von Maßnahmen nach § 17 Abs. 1 Z 6, § 17a Z 6, § 21, § 24 Z 4 und 5, § 27a, § 30 Z 3 und 4, § 33a und von themenspezifischen Aktionsprogrammen im Zusammenhang mit der Umsetzung der österreichischen Klimastrategie oder von sonstigen, im Zusammenhang mit den Förderungen oder Ankäufen nach diesem Bundesgesetz stehenden Maßnahmen, insbesondere zur Optimierung der Förderungen oder Ankäufe, erteilen. Soweit dem keine Unvereinbarkeitsgründe oder sonstige rechtliche Gründe entgegenstehen, kann die Betrauung auch an die Abwicklungsstelle erfolgen.
 (9) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann nach Befassung der Kommission in Angelegenheiten der Wasserwirtschaft Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer gemäß § 17a Z 1 und 5 finanzieren, wenn der Bund als Träger eines bestehenden wasserrechtlichen Konsenses verpflichtet ist, diese umzusetzen. Diese Maßnahmen müssen mit der ökologischen Prioritätenreihung des Nationalen Gewässerbewirtschaftungsplanes (§ 55c des Wasserrechtsgesetzes 1959, BGBl. Nr. 29) in Einklang stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40094290","since":"2008-01-12","amended_by":"BGBl. I Nr. 34/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40151546","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **Richtlinien**
 § 13. (1) Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien für die Durchführung der Förderungen zu erlassen.
@@ -178,7 +178,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 - 4. – soweit erforderlich – das Verfahren zur Vergabe der Leistungen durch den Förderungsnehmer;
 - 5. Ausmaß und Art der Förderung;
 - 6. Verfahren
-  - a) Ansuchen (Art, Inhalt und Ausstattung der Unterlagen)
+  - a) Ansuchen (Art. Inhalt und Ausstattung der Unterlagen)
   - b) Auszahlungsmodus
   - c) Berichtslegung (Kontrollrechte)
   - d) Einstellung und Rückforderung der Förderung;
@@ -189,11 +189,11 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 - 3. Durchführung, Kontrolle, Abrechnung und Endüberprüfung;
 - 4. Betriebsmaßnahmen und Instandhaltungsmaßnahmen sowie die Gewährleistung der Wirksamkeit von Anlagen.
 Die technischen Richtlinien sind jedenfalls für Angelegenheiten der Siedlungswasserwirtschaft zu erlassen.
-(4) In die Förderungsrichtlinien zur Umweltförderung im Ausland sind für die Bereitstellung von Förderungsmitteln die Prüfkriterien für Maßnahmen in Österreich sinngemäß aufzunehmen, wobei insbesondere die Effizienz der Maßnahme, ihre Relevanz für Österreich und die mit der Umweltbelastung verbundenen Gefahren zu berücksichtigen sind. Für Maßnahmen gemäß § 24 Z 6 lit. b sind darüber hinaus die Prüfkriterien des österreichischen JI/CDM-Programms (§§ 38 bis 43) sinngemäß anzuwenden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2013)
 (5) Bei der Erlassung der Richtlinien ist das Einvernehmen
-- 1. mit dem Bundesminister für Finanzen hinsichtlich der Richtlinien nach Abs. 2 und 4 und
+- 1. mit dem Bundesminister für Finanzen hinsichtlich der Richtlinien nach Abs. 2 und
 - 2. mit dem Bundesminister für Wirtschaft und Arbeit hinsichtlich
-  - a) der Richtlinien nach Abs. 2 betreffend die Siedlungswasserwirtschaft, Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer, die Umweltförderung im Inland und die Umweltförderung im Ausland sowie
+  - a) der Richtlinien nach Abs. 2 betreffend die Siedlungswasserwirtschaft, Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer, die Umweltförderung im Inland sowie
   - b) der Richtlinien nach Abs. 3
 herzustellen.
 (6) Die vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erlassenden Richtlinien (Abs. 2 bis 4) sind im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Diese Verlautbarung kann durch die Bekanntgabe der Erlassung der Richtlinien unter Angabe des Ortes ihres Aufliegens im „Amtsblatt zur Wiener Zeitung“ ersetzt werden.
@@ -308,21 +308,18 @@ herzustellen.
 (4) Bei der Besorgung seiner Aufgaben hat sich der Arbeitskreis der Verbindungsstelle der Bundesländer zu bedienen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40087630","since":"2007-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 23","id":"NOR40151547","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **3. Abschnitt**
-**UMWELTFÖRDERUNG IM INLAND UND UMWELTFÖRDERUNG IM AUSLAND**
+**UMWELTFÖRDERUNG IM INLAND**
 **Ziele**
-§ 23. (1) Ziele der Umweltförderung im Inland sind
+§ 23. Ziele der Umweltförderung im Inland sind
 - 1. die Verwirklichung von Umweltschutzmaßnahmen, deren Erfolg die gemeinschaftsrechtlich vorgegebenen umweltrelevanten Verpflichtungen erheblich übersteigt (zB Vorzieheffekt);
 - 2. die Sicherstellung einer größtmöglichen Verminderung von Emissionen;
-- 3. die Bedachtnahme auf den Grundsatz “Vermeiden vor Verwerten vor Entsorgen”.
-(2) Ziele der Umweltförderung im Ausland sind
-- 1. die von der Tschechischen Republik, der Slowakischen Republik, der Republik Slowenien oder der Republik Ungarn ausgehenden und Österreichs Umwelt belastenden Emissionen wesentlich zu vermindern oder hintanzuhalten sowie
-- 2. die Umsetzung von nationalen, gemeinschaftsrechtlichen oder internationalen Klimaschutzzielen durch Maßnahmen im Ausland gemäß § 24 Z 6 lit. b.
+- 3. die Bedachtnahme auf den Grundsatz „Vermeiden vor Verwerten vor Entsorgen“.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40065350","since":"2005-07-01","amended_by":"BGBl. I Nr. 57/2005"} -->
+<!-- {"label":"§ 24","id":"NOR40151548","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **Förderungsgegenstand**
 § 24. Es können gefördert werden
@@ -332,15 +329,14 @@ herzustellen.
   - b) zur Vermeidung oder Verringerung der Umweltbelastungen durch sonstige Luftverunreinigungen, soweit Anlagen verbessert oder ersetzt werden;
   - c) zur Vermeidung oder Verringerung der Umweltbelastungen durch Lärm, soweit Anlagen verbessert oder ersetzt werden;
   - d) zur Verringerung der Umweltbelastungen durch Behandlung oder Lagerung von gefährlichen Abfällen.
-- 3. Investitionen bei Anlagen, die durch den Einsatz fortschrittlichster Technologien (Stand der Wissenschaft) besonders geeignet erscheinen, die Umweltbelastungen in Form von Luftverunreinigungen, Lärm, ausgenommen Verkehrslärm, oder Abfällen zu verringern (Pilotanlagen);
+  - e) zur Vermeidung oder Verringerung der Umweltbelastungen durch Steigerung der Ressourceneffizienz;
+- 3. Öko-Investitionen, das sind Anlagen gemäß Z 1 und 2, die durch den Einsatz fortschrittlichster Technologien (Stand der Wissenschaft) besonders geeignet erscheinen, die Umweltbelastungen zu verringern (Pilotanlagen);
 - 4. Investitionen für Sofortmaßnahmen, die dringend erforderlich sind, um durch Luftverunreinigungen oder gefährliche Abfälle verursachte Gefahren für das Leben oder die Gesundheit von Menschen abzuwehren, soweit diese Maßnahmen nicht zeitgerecht dem diese Gefahren Verursachenden aufgetragen oder von diesem unter anderem aus wirtschaftlichen Gründen nicht zeitgerecht durchgeführt werden können;
-- 5. immaterielle Leistungen, wie etwa Grundsatzkonzepte, Studien, Gutachten, generelle Projekte und Detailprojekte, die im Zusammenhang mit den in Z 1 bis 3 genannten Maßnahmen notwendig sind, einschließlich der hiefür erforderlichen Vorleistungen und Versuche;
-- 6. materielle und immaterielle Leistungen im Rahmen der Vorbereitung oder Durchführung anlagenbezogener Investitionen
-  - a) in der Tschechischen Republik, der Slowakischen Republik, der Republik Slowenien oder der Republik Ungarn, die der Reinhaltung der Luft oder der Gewässer dienen und durch die wesentliche umweltbelastende Auswirkungen auf Österreich vermindert oder hintangehalten werden;
-  - b) in Ländern, mit denen bilaterale Abkommen zur Reduktion von Emissionen klimarelevanter Gase existieren, die zur Umsetzung nationaler, gemeinschaftsrechtlicher oder internationaler Reduktionsziele gesetzt werden, sofern die Reduktionseinheiten für Österreich anrechenbar sind.
+- 5. immaterielle Leistungen, das sind Planungs- und Projektvorleistungen, Beratungsleistungen sowie Umweltstudien, die im Zusammenhang mit den in Z 1 bis 3 genannten Maßnahmen notwendig sind oder die im Zusammenhang mit diesen Maßnahmen stehen und im Rahmen von regionalen Programmen abgewickelt werden.
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 98/2013)
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40043863","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 25","id":"NOR40151549","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 25. (1) Die Förderung im Bereich der Umweltförderung im Inland setzt jedenfalls voraus, dass
@@ -348,34 +344,32 @@ herzustellen.
 - 2. immaterielle Leistungen, wie etwa Grundsatzkonzepte, Regionalstudien, Gutachten, generelle Projekte und Detailprojekte von hiezu befugten Personen oder Unternehmen erstellt werden.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann zusätzliche Voraussetzungen, wie insbesondere die Prüfung der Wirtschaftlichkeit der Investition, für die Gewährung einer Förderung festlegen.
 (3) Die erforderlichen Nachweise für das Vorliegen der Voraussetzungen obliegen dem Förderungswerber. Die zur Prüfung erforderlichen Unterlagen sind vom Förderungswerber beizubringen.
-(4) Für die Bereitstellung von Förderungsmitteln im Rahmen der Umweltförderung im Ausland sind die Prüfkriterien für Maßnahmen in Österreich sinngemäß anzuwenden, wobei insbesondere die Effizienz der Maßnahme, ihre Relevanz für Österreich und die mit der Umweltbelastung verbundenen Gefahren zu berücksichtigen sind. Für Maßnahmen gemäß § 24 Z 6 lit. b sind darüber hinaus die Prüfkriterien des österreichischen JI/CDM-Programms (§ 35 ff) sinngemäß anzuwenden.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 98/2013)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40028834","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40151550","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **Förderungswerber**
 § 26. (1) Ansuchen im Bereich der Umweltförderung im Inland können von natürlichen oder juristischen Personen, die Maßnahmen gemäß § 24 setzen, gestellt werden.
 (2) Werden Unterlagen gemäß §§ 12 und 25 nicht beigebracht oder werden Investitionen als Sofortmaßnahmen zur Förderung eingereicht, so ist das entsprechend zu begründen.
-(3) Im Rahmen der Umweltförderung im Ausland können Ansuchen gestellt werden von
-- 1. physischen und juristischen Personen mit dem Sitz in einem der in § 1 Z 3 genannten Staaten, die ein Unternehmen betreiben oder zu betreiben beabsichtigen, von dem wesentliche umweltbelastende Auswirkungen auf Österreich ausgehen und
-- 2. Gebietskörperschaften dieser Staaten.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 98/2013)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40028835","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 27","id":"NOR40151551","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **Förderungsausmaß**
-§ 27. Die Höhe der Förderung kann nach dem Wirkungs- und lnnovationsgrad der Investition festgelegt werden und darf in den Fällen gemäß § 24 Z 1 bis Z 5 50 vH der umweltrelevanten Investitionskosten, im Falle des § 24 Z 6 sowie bei Pilotanlagen die förderbaren Kosten nicht übersteigen.
+§ 27. Die Höhe der Förderung kann nach dem Wirkungs- und lnnovationsgrad der Investition festgelegt werden und darf in den Fällen gemäß § 24 Z 1 bis Z 5 50 vH der umweltrelevanten Investitionskosten, bei Pilotanlagen die förderbaren Kosten nicht übersteigen.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40028836","since":"2002-03-27","amended_by":"BGBl. I Nr. 47/2002"} -->
+<!-- {"label":"§ 27a","id":"NOR40151552","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
-§ 27a. Bei Forschungsvorhaben, die den Zwecken der Umweltförderung im Inland und der Umweltförderung im Ausland dienen, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden.
+§ 27a. Bei Forschungsvorhaben, die den Zwecken der Umweltförderung im Inland dienen, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40087640","since":"2007-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 28","id":"NOR40151553","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **Kommission**
-§ 28. Die gemäß § 7 Z 2 (Umweltförderung im Inland und Umweltförderung im Ausland) eingerichtete Kommission besteht aus
+§ 28. Die gemäß § 7 Z 2 (Umweltförderung im Inland) eingerichtete Kommission besteht aus
 - 1. zwei Vertretern des Bundesministeriums für Umwelt, Jugend und Familie;
 - 2. zwei Vertretern des Bundesministeriums für wirtschaftliche Angelegenheiten;
 - 3. je einem Vertreter
@@ -413,12 +407,12 @@ herzustellen.
 - 4. Studien, Projekte, und deren Publikation, die im Zusammenhang mit der Altlastsanierung oder Altlastensicherung notwendig sind, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12136501","since":"1993-04-01"} -->
+<!-- {"label":"§ 31","id":"NOR40151554","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 31. Eine Förderung im Rahmen der Altlastensanierung setzt voraus, daß
 - 1. die zu sichernde oder zu sanierende Altlast vor dem 1. Juli 1989 durch Ablagerungen oder durch das Betreiben von Anlagen entstanden ist;
-- 2. Maßnahmen erst nach Einbringung des Ansuchens durchgeführt werden. Dies gilt nicht für Vorleistungen, Sofortmaßnahmen zur unmittelbaren Gefahrenabwehr sowie für Teile der Maßnahme, die nach der Einbringung des Ansuchens hergestellt wurden;
+- 2. Maßnahmen erst nach Einbringung des Ansuchens durchgeführt werden. Dies gilt nicht für Vorleistungen und Sofortmaßnahmen zur unmittelbaren Gefahrenabwehr;
 - 3. Variantenuntersuchungen, Sanierungskonzepte, Gutachten, generelle Projekte und Detailprojekte von hiezu befugten Personen erstellt wurden;
 - 4. auf die Prioritätenklassifizierung Bedacht genommen wird;
 - 5. das Verursacherprinzip berücksichtigt wird.
@@ -601,15 +595,15 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 (2) Die Berichte gemäß Abs. 1 sind der Öffentlichkeit via Internet zugänglich zu machen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40098468","since":"2008-06-05","amended_by":"BGBl. I Nr. 74/2008"} -->
+<!-- {"label":"§ 49","id":"NOR40151555","since":"2013-06-19","amended_by":"BGBl. I Nr. 98/2013"} -->
 
 **6. Abschnitt**
 **SCHLUSSBESTIMMUNGEN**
 **Vollziehung**
 § 49. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen
-  - a) mit dem Bundesminister für Finanzen hinsichtlich § 11 Abs. 1 sowie der Richtlinien nach § 13 Abs. 2 und 4 und § 43;
-  - b) mit dem Bundesminister für Wirtschaft und Arbeit hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend die Siedlungswasserwirtschaft, Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer, Umweltförderung im Inland und Umweltförderung im Ausland und § 43;
+  - a) mit dem Bundesminister für Finanzen hinsichtlich § 11 Abs. 1 sowie der Richtlinien nach § 13 Abs. 2 und § 43;
+  - b) mit dem Bundesminister für Wirtschaft und Arbeit hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend die Siedlungswasserwirtschaft, Maßnahmen zur Verbesserung des ökologischen Zustandes der Gewässer, Umweltförderung im Inland und § 43;
   - c) mit dem Bundesminister für europäische und internationale Angelegenheiten hinsichtlich der Richtlinien nach § 43;
 - 2. der Bundesminister für Finanzen hinsichtlich § 15;
 - 3. der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Übrigen.
