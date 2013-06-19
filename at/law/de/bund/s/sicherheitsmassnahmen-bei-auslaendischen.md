@@ -173,10 +173,11 @@ Dasselbe gilt, wenn ein ausländisches Luftfahrtunternehmen oder bestimmte ausl�
 §15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder Staatsverträge des Bundes verwiesen wird, sind diese, sofern nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40120021","since":"2010-07-15"} -->
+<!-- {"label":"§ 16","id":"NOR40151207","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **In- und Außerkrafttreten**
-§ 16. Dieses Bundesgesetz tritt mit 15. Juli 2010 in Kraft. Mit Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz über Sicherheitsmaßnahmen bei Luftfahrzeugen aus Drittstaaten, BGBl. I Nr. 150/2006, außer Kraft.
+§ 16. (1) Dieses Bundesgesetz tritt mit 15. Juli 2010 in Kraft. Mit Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz über Sicherheitsmaßnahmen bei Luftfahrzeugen aus Drittstaaten, BGBl. I Nr. 150/2006, außer Kraft.
+(2) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40120022","since":"2010-07-15"} -->
