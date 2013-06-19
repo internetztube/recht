@@ -867,7 +867,7 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (4) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweis auf die jeweils geltende Fassung, sofern in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40138896","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 77","id":"NOR40151703","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Inkrafttreten**
 § 77. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft. Gleichzeitig treten das Chemikaliengesetz, BGBl. Nr. 326/1987, und das Waschmittelgesetz, BGBl. Nr. 300/1984, außer Kraft.
@@ -881,6 +881,7 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (9) In Bezug auf Pflanzenschutzmittel als Gifte im Sinne des § 35 Z 1 finden die §§ 41 und 42 für berufliche Verwender im Sinne des Art. 3 der Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden ab 26. November 2015 keine Anwendung, insoweit die in § 41 Abs. 3 angeführten Berufe bezüglich des verpflichtenden Besitzes einer Ausbildungsbescheinigung im Sinne des Art. 5 der oben genannten Richtlinie (EG) in den Ausführungsgesetzen der Länder zu § 13 des Pflanzenschutzmittelgesetzes 2011 (Grundsatzbestimmung) erfasst sind.
 (6) (Anm.: richtig.: (10) ) § 57 Abs. 3 letzter Satz in der Fassung vor dem 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, tritt mit Ablauf des 30. Juni 2012 außer Kraft.
 (11) § 48 und § 62 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(12) § 67 Abs. 6 sowie die §§ 75, 75a und 75b samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 treten mit 1. Jänner 2014 in Kraft. Mit Ablauf des 31. Dezember 2013 tritt § 61 Abs. 5 letzter Satz außer Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40136333","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->

@@ -40,7 +40,7 @@ language_status: "official"
 (17) Bodenaushubmaterial im Sinne dieses Bundesgesetzes ist Material, das durch Ausheben oder Abräumen von im Wesentlichen natürlich gewachsenem Boden oder Untergrund – auch nach Umlagerung – anfällt. Der Anteil an bodenfremden Bestandteilen, zB mineralischen Baurestmassen, darf nicht mehr als fünf Volumsprozent betragen und es dürfen auch keine mehr als geringfügigen Verunreinigungen, insbesondere mit organischen Abfällen (Kunststoffe, Holz, Papier usw.), vorliegen; diese bodenfremden Bestandteile müssen bereits vor der Aushub- oder Abräumtätigkeit im Boden oder Untergrund vorhanden sein. Das Bodenaushubmaterial kann von einem oder mehreren Standorten stammen, wenn das Vermischungsverbot eingehalten wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40127536","since":"2011-03-31","amended_by":"BGBl. I Nr. 15/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40152020","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -65,7 +65,10 @@ language_status: "official"
 - 8. tierische Nebenprodukte gemäß der Verordnung (EG) Nr. 1774/2002 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 273 vom 10.10.2002 S 1, zuletzt geändert durch die Verordnung (EG) Nr. 829/2007, ABl. Nr. L 191 vom 21.07.2007 S 1, welche nach der in Anhang V Kapitel III dieser Verordnung genannten Methode 1 verarbeitet wurden und für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
 - 9. nicht gefährliche Schlämme aus Anlagen zur Behandlung von Abwässern, sofern die Schlämme für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
 - 10. Rückstände aus dem Betrieb einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, sofern diese Rückstände auf einer dafür genehmigten Deponie abgelagert oder zulässigerweise im Bergversatz verwendet werden.
-- 11. Stahlwerksschlacken, die im technisch notwendigen Ausmaß zulässigerweise im Ingenieur- und Straßenbau für die Herstellung einer Tragschicht mit gering durchlässiger Deckschicht verwendet werden, sofern durch ein Qualitätssicherungssystem gewährleistet wird, dass die erforderliche Qualität gegeben ist.
+- 11. Stahlwerksschlacken (LD-Schlacken, Elektroofenschlacken) und aufbereiteter, qualitätsgesicherter Asphaltaufbruch aus Stahlwerksschlacken, die eine der folgenden Voraussetzungen erfüllen:
+  - a) Stahlwerksschlacken und aufbereiteter Asphaltaufbruch aus Stahlwerksschlacken, die im technisch notwendigen Ausmaß zulässigerweise im Ingenieur- und Straßenbau für die Herstellung einer Tragschicht mit gering durchlässiger Deckschicht verwendet werden, sofern durch ein Qualitätssicherungssystem gewährleistet wird, dass die erforderliche Qualität gegeben ist;
+  - b) Stahlwerksschlacken, die sich für einen Einsatz gemäß lit. a eignen und in ein Monokompartiment oder einen Kompartimentsabschnitt in einer Baurestmassendeponie oder einer Reststoffdeponie eingebracht werden, die im Hinblick auf eine spätere zulässige Verwertung eingerichtet wurden;
+  - c) Stahlwerksschlacken, die als qualitätsgesicherte Ersatzrohstoffe für eine andere Verwertung als nach lit. a in ein Monokompartiment oder einen Kompartimentsabschnitt in einer Reststoffdeponie eingebracht werden, die im Hinblick auf eine spätere zulässige Verwertung eingerichtet wurden.
 Wer eine Ausnahme von der Beitragspflicht gemäß diesem Absatz in Anspruch nimmt, hat auf Verlangen dem Zollamt oder im Rahmen eines Feststellungsverfahrens der Behörde (§ 21) nachzuweisen, dass die Voraussetzungen für die Ausnahme vorliegen.
 (2) Von der Beitragspflicht ausgenommen ist
 - 1. das Umlagern von Abfällen innerhalb einer Deponie oder

@@ -23,13 +23,12 @@ language_status: "official"
 soweit wie möglich sicherstellt.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40120367","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 1a","id":"NOR40151689","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Begriffsbestimmungen**
-§ 1a. (1) Materialien im Sinne dieses Bundesgesetzes sind sowohl biogene als auch nicht biogene unbehandelte Materialien, wobei
-- 1. Biogene Materialien im Sinne dieses Bundesgesetzes unbehandelte Materialien pflanzlicher Herkunft, insbesondere Stroh, Holz, Rebholz, Schilf, Baumschnitt, Grasschnitt und Laub und
-- 2. nicht biogene Materialien im Sinne dieses Bundesgesetzes insbesondere Altreifen, Gummi, Kunststoffe, Lacke, synthetische Materialien, nicht naturbelassenes (behandeltes) Holz, Verbundstoffe und sonstige Stoffe, deren Verbrennung außerhalb dafür bestimmter Anlagen die Luft verunreinigt,
-sind.
+§ 1a. (1) Materialien im Sinne dieses Bundesgesetzes sind sowohl biogene als auch nicht biogene Materialien. Dabei gelten als
+- 1. biogene Materialien unbehandelte Materialien pflanzlicher Herkunft, insbesondere Stroh, Holz, Rebholz, Schilf, Baumschnitt, Grasschnitt und Laub, und
+- 2. nicht biogene Materialien nicht unter Z 1 fallende Materialien, insbesondere Altreifen, Gummi, Kunststoffe, Lacke, synthetische Materialien, nicht naturbelassenes (behandeltes) Holz und Verbundstoffe.
 (2) Eine Anlage im Sinne dieses Bundesgesetzes ist jede technische oder bauliche Einrichtung, die für die Verbrennung der jeweiligen Materialien bestimmt und rechtlich zugelassen ist und dabei eine Reduktion der Luftschadstoffe im Vergleich zum offenen Verbrennen bewirkt.
 (3) Lagerfeuer, und Grillfeuer im Sinne dieses Bundesgesetzes sind Feuer, die ausschließlich mit trockenem unbehandelten Holz oder mittels Holzkohle beschickt werden.
 (4) Feuer im Rahmen von Brauchtumsveranstaltungen im Sinne dieses Bundesgesetzes sind Feuer, die ausschließlich mit biogenen Materialien beschickt werden.
@@ -45,10 +44,10 @@ sind.
 (3) Ausgenommen von den Bestimmungen in Abs. 1 und 2 sind Emissionen von Luftschadstoffen, die durch eine luftreinhalterechtliche Genehmigung gedeckt sind oder bei ordnungsgemäßer landwirtschaftlicher Bewirtschaftung entstehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40120362","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40151690","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Verbrennen von Materialien außerhalb von Anlagen**
-§ 3. (1) Sowohl das punktuelle als auch das flächenhafte Verbrennen von biogenen Materialien sowie das Verbrennen nicht biogener Materialien außerhalb dafür bestimmter Anlagen ist verboten.
+§ 3. (1) Sowohl das punktuelle als auch das flächenhafte Verbrennen von Materialien außerhalb dafür bestimmter Anlagen ist verboten.
 (2) Im Falle des Verstoßes gegen Abs. 1 hat die Bezirksverwaltungsbehörde dem Verpflichteten das unverzügliche Löschen des Feuers aufzutragen und bei Nichtbefolgung des Auftrags die Löschung gegen Ersatz der Kosten durch den Verpflichteten nötigenfalls unverzüglich durchführen zu lassen.
 (3) Vom Verbot des Abs. 1 ausgenommen sind
 - 1. das Verbrennen im Freien im Rahmen von Übungen zur Brand- und Katastrophenbekämpfung des Bundesheeres und der Feuerwehren sowie der von den Feuerwehren durchgeführten Selbstschutzausbildung von Zivilpersonen,
@@ -61,18 +60,18 @@ sind.
 - 2. das Räuchern im Obst- und Weingartenbereich als Maßnahme des Frostschutzes,
 - 3. Feuer im Rahmen von Brauchtumsveranstaltungen,
 - 4. das Abbrennen von Stroh auf Stoppelfeldern, wenn dies zum Anbau von Wintergetreide oder Raps unbedingt erforderlich ist, sofern eine Verrottung des Strohs im Boden auf Grund von Trockenheit nicht zu erwarten ist,
-- 5. das Verbrennen von Rebholz in schwer zugänglichen Lagen im Monat April und
-- 6. das punktuelle Verbrennen biogener Materialien, das auf Grund von Lawinenabgängen die Nutzbarkeit von Weideflächen in schwer zugänglichen alpinen Lagen beeinträchtigt,
+- 5. das punktuelle Verbrennen von abgeschnittenem Rebholz und von abgeschnittenem unerwünschtem Bewuchs auf Trockenrasenflächen in schwer zugänglichen Lagen in den Monaten März und April und
+- 6. das punktuelle Verbrennen biogener Materialien, die auf Grund von Lawinenabgängen die Nutzbarkeit von Weideflächen in schwer zugänglichen alpinen Lagen beeinträchtigen,
 zulassen.
 (5) Sofern keine Verordnung gemäß Abs. 4 besteht, kann die Bezirksverwaltungsbehörde auf Antrag mit Bescheid zeitliche und räumliche Ausnahmen vom Verbot gemäß § 3 Abs. 1 für das Verbrennen von biogenen Materialien gemäß Abs. 4 Z 1 und das Verbrennen von Rebholz in schwer zugänglichen Lagen zulassen.
 (6) Der Landeshauptmann und die Bezirksverwaltungsbehörde haben bei Anordnungen gemäß Abs. 4 bzw. 5 Sicherheitsvorkehrungen vorzusehen, die eine Gefährdung oder unzumutbare Belästigung der Bevölkerung hintanhalten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40120363","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40151691","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
 
-**Behörde**
+**Behörde und Rechtsmittel**
 § 4. (1) Behörde im Sinne dieses Bundesgesetzes ist, soweit nicht anderes bestimmt ist, die Bezirksverwaltungsbehörde.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 77/2010)
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann gegen Bescheide, die eine Verwaltungsbehörde nach diesem Bundesgesetz erlassen hat, wegen Rechtswidrigkeit Beschwerde an das Verwaltungsgericht erheben.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40034578","since":"2002-08-14"} -->
@@ -118,10 +117,10 @@ zulassen.
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40138891","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40151692","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Inkrafttreten; Außerkrafttreten**
-§ 10. (1) Die mit Art. VIII der B-VG-Novelle 1988, BGBl. Nr. 685, in das Bundesrecht übergeleiteten landesrechtlichen Vorschriften über die Luftreinhaltung treten - soweit sie noch als partikuläres Bundesrecht in Geltung stehen - mit In-Kraft-Treten dieses Bundesgesetzes außer Kraft.
+§ 10. (1) Die mit Art. VIII der B-VG-Novelle 1988, BGBl. Nr. 685, in das Bundesrecht übergeleiteten landesrechtlichen Vorschriften über die Luftreinhaltung treten soweit sie noch als partikuläres Bundesrecht in Geltung stehen mit In-Kraft-Treten dieses Bundesgesetzes außer Kraft.
 Dazu zählen insbesondere:
 - 1. Kärntner Luftreinhaltegesetz, LGBl. Nr. 42/1979, in der Fassung der Gesetze LGBl. Nr. 30/1988 und 22/1993;
 - 2. Verordnung der Kärntner Landesregierung betreffend Durchführungsbestimmungen zum Luftreinhaltungsgesetz, LGBl. Nr. 26/1981, in der Fassung der Verordnungen LGBl. Nr. 66/1984, 17/1988, 31/1988, 92/1993 und 15/1994: § 1, § 1a, § 4.
@@ -144,3 +143,4 @@ Dazu zählen insbesondere:
 - 17. Burgenländisches Gasgesetz, LGBl. Nr. 22/1974: § 2.
 (2) Der Titel, § 1a samt Überschrift, § 2 Abs. 2, die §§ 3 und 7 samt Überschriften, § 8 Abs. 1 Z 2 bis 4, die Überschrift zu § 10 sowie § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2010 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft; gleichzeitig treten § 4 Abs. 2 sowie das Bundesgesetz über das Verbot des Verbrennens biogener Materialien außerhalb von Anlagen, BGBl. Nr. 405/1993, außer Kraft.
 (3) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(4) Die §§ 1a Abs. 1 und 3 Abs. 1 und Abs. 4 Z 5 und 6 sowie § 4 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.

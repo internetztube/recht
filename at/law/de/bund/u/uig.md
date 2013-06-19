@@ -243,7 +243,7 @@ oder
 (6) Die Mitteilung von Umweltinformationen nach diesem Bundesgesetz ist soweit im eigenen Wirkungsbereich der Gemeinden und anderer Einrichtungen der Selbstverwaltung zu besorgen, als diese im Rahmen im eigenen Wirkungsbereich zu besorgender Angelegenheiten bundesgesetzlich übertragene Aufgaben im Bereich des Umweltschutzes wahrnehmen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40139159","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 18","id":"NOR40151694","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 10 Abs. 2 mit 1. Juli 1993 in Kraft. § 10 Abs. 2 tritt mit 1. Jänner 1995 in Kraft.
@@ -253,6 +253,7 @@ oder
 (5) Mit den Bestimmungen des Abs. 4 wird auch die Richtlinie 96/82/EG des Rates vom 9. Dezember 1996 zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, ABl. Nr. L 10/13 vom 14. Jänner 1997, CELEX-Nr.: 31996L0082, in österreichisches Recht umgesetzt.
 (6) § 1, § 2 samt Überschrift, § 3 samt Überschrift, § 4 samt Überschrift, § 5, § 6 samt Überschrift, § 7, § 8 Abs. 1, Abs. 3 und Abs. 5, § 9 samt Überschrift, § 10 samt Überschrift, § 11, § 12, § 16 sowie § 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2005 treten mit 14. Februar 2005 in Kraft.
 (7) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(8) § 8 Abs. 4 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 8 Abs. 6 außer Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40062568","since":"2005-02-09","amended_by":"BGBl. I Nr. 6/2005"} -->

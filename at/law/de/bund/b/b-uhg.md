@@ -209,6 +209,12 @@ Der Betreiber hat unter denselben Voraussetzungen Anspruch auf Ersatz der ihm f�
 § 20. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, jedoch hinsichtlich des § 8 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Wirtschaft, Familie und Jugend.
 (2) Mit der Vollziehung der §§ 2 Abs. 4 und 8 Abs. 6 ist der Bundesminister für Justiz betraut.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40151697","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
+
+**Inkrafttreten**
+§ 21. § 8 Abs. 1 erster Satz und § 13 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 treten mit 1. Jänner 2014 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40134817","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
 
