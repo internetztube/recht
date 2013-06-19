@@ -232,12 +232,12 @@ zu bestrafen. Im Fall der Uneinbringlichkeit ist mit einer Ersatzfreiheitsstrafe
 § 16. Durch dieses Bundesgesetz wird die Richtlinie 2004/54/EG über Mindestanforderungen an die Sicherheit von Tunneln im transeuropäischen Straßennetz, ABl. Nr. L 201 vom 7.6.2004, S. 56 in österreichisches Recht umgesetzt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40122699","since":"2007-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40151203","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
 
-**Übergangsbestimmung**
-§ 17. (1) (Anm.: Tritt mit Ablauf des 31.12.2006 außer Kraft.)
-(2) (Anm.: Tritt mit Ablauf des 31.12.2006 außer Kraft.)
+**Inkrafttreten, Außerkrafttreten, Übergangsbestimmungen**
+§ 17. (1) (Anm.: Abs. 1 und 2 treten mit Ablauf des 31.12.2006 außer Kraft)
 (3) Die Abs. 1 und 2 treten mit Ablauf des 31. Dezember 2006 außer Kraft.
+(4) Das Inhaltsverzeichnis und § 13a und § 13b in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten am 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40125585","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
