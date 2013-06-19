@@ -1823,7 +1823,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann durch Verordnung im Interesse der sicheren, geordneten und flüssigen Abwicklung des Flugverkehrs die Bekanntmachung von Anordnungen durch Lichtsignale und Bodensignale udgl. festlegen.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40141166","since":"2012-08-03","amended_by":"BGBl. I Nr. 77/2012"} -->
+<!-- {"label":"§ 173","id":"NOR40152019","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **In- und Außerkrafttreten**
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -1863,6 +1863,7 @@ Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 
 (33) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2008, dürfen bereits vor dem 1. Juli 2008 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 (34) § 134a, § 140d sowie § 169 Abs. 1, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (35) § 145b Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2012 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und gilt für Vorhaben, die bis spätestens 31.12.2022 eingereicht werden.
+(36) Die §§ 120c Abs. 1, § 140 samt Überschrift und § 140b Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013, treten mit 1. Jänner 2014 in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40044263","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->

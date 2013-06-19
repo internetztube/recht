@@ -1180,7 +1180,7 @@ Im Fall einer Wiedererteilung der Lenkberechtigung gehen die vor dem 19. Jänner
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40147670","since":"2013-02-26","amended_by":"BGBl. I Nr. 43/2013"} -->
+<!-- {"label":"§ 43","id":"NOR40151193","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -1207,6 +1207,7 @@ Im Fall einer Wiedererteilung der Lenkberechtigung gehen die vor dem 19. Jänner
 (19) § 1 Abs. 1a und 3 bis 6, § 2, § 3 Abs. 1a, § 4 Abs. 1, § 4a Abs. 1, 3, 4 und 7, § 4b Abs. 1 bis 4, § 4c Abs. 1 und 2, § 5 Abs. 1, 2 und 6, § 6 Abs. 1 und 2, § 8 Abs. 1 und 5, § 10 Abs. 1 und 4, § 11 Abs. 2, 4 und 4a, § 12 Abs. 2 bis 4, § 13 Abs. 1, 2, 4 und 5, § 14 Abs. 1, § 15 Abs. 3, § 16 Abs. 3, § 16a, § 16b Abs. 1, 3, 3a, 4a, 4b und 5, § 17 Abs. 2, §§ 17a bis 18a, § 19 Abs. 1 und 8, §§ 20 und 21, § 23 Abs. 3a und 5, § 24 Abs. 1 und 2, § 24 Abs. 3 neunter Satz, § 27 Abs. 2, § 30, §§ 31 und 32, §§ 34 bis 34b, § 36 Abs. 1, § 37 Abs. 2a und 3, § 38 Abs. 1, § 40 Abs. 5, § 41 Abs. 3 und § 41a jeweils in der Fassung BGBl. I Nr. 61/2011 treten mit 19. Jänner 2013 in Kraft.
 (20) § 35 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft; gleichzeitig tritt § 35 Abs. 2 Z 2 außer Kraft.
 (21) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2013 tritt am 1. März 2013 in Kraft.
+(22) § 22 Abs. 1 und 4, § 35 Abs. 1 und § 36 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40063422","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
