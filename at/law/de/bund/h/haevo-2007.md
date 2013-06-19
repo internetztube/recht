@@ -13,10 +13,10 @@ language_status: "official"
 # Hämovigilanz-Verordnung 2007
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40088539","since":"2007-07-04"} -->
+<!-- {"label":"§ 1","id":"NOR40152101","since":"2013-06-19","amended_by":"BGBl. II Nr. 173/2013"} -->
 
 **Geltungsbereich**
-§ 1. Diese Verordnung findet Anwendung auf Meldungen ernster unerwünschter Reaktionen oder ernster Zwischenfälle im Zusammenhang mit der Gewinnung, Testung, Transfusion, Verarbeitung, Lagerung oder Verteilung von Blut oder Blutbestandteilen oder im Zusammenhang mit produktbezogenen Mängeln bei Blut oder Blutbestandteilen.
+§ 1. Diese Verordnung findet Anwendung auf Meldungen ernster unerwünschter Reaktionen oder ernster Zwischenfälle im Zusammenhang mit der Gewinnung, Testung, Transfusion, Verarbeitung, Lagerung oder Verteilung von Blut oder Blutbestandteilen oder im Zusammenhang mit produktbezogenen Mängeln bei Blut oder Blutbestandteilen, nicht jedoch auf die Gewinnung und Testung von Blut oder Blutbestandteilen von Personen, denen Blut oder Blutbestandteile zu diagnostischen Zwecken im Rahmen ihrer ärztlichen Behandlung entnommen werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40099341","since":"2008-07-01","amended_by":"BGBl. II Nr. 219/2008"} -->
@@ -57,18 +57,19 @@ language_status: "official"
 (7) Ein „Krankenhausblutdepot“ ist ein Blutdepot gemäß § 8f des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 122/2006 und BGBl. I Nr. 6/2007, sowie den jeweils dazu ergangenen Ausführungsbestimmungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40099342","since":"2008-07-01","amended_by":"BGBl. II Nr. 219/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40152102","since":"2013-06-19","amended_by":"BGBl. II Nr. 173/2013"} -->
 
 **Meldungen ernster unerwünschter Reaktionen**
 § 3. (1) Meldepflichtig sind
-- 1. der Leiter/die Leiterin eines Krankenhausblutdepots, wo ein solches nicht besteht, der ärztliche Leiter/die ärztliche Leiterin einer Krankenanstalt,
-- 2. der ärztliche Leiter/die ärztliche Leiterin einer Blutspendeeinrichtung.
+- 1. der ärztliche Leiter/die ärztliche Leiterin eines Krankenhausblutdepots, wo ein solches nicht besteht, der ärztliche Leiter/die ärztliche Leiterin einer Krankenanstalt,
+- 2. niedergelassene Ärztinnen/Ärzte einschließlich Gruppenpraxen und
+- 3. der ärztliche Leiter/die ärztliche Leiterin einer Blutspendeeinrichtung.
 (2) Der Leiter/die Leiterin eines Krankenhausblutdepots, wo ein solches nicht besteht, der ärztliche Leiter/die ärztliche Leiterin einer Krankenanstalt, und der ärztliche Leiter/die ärztliche Leiterin einer Blutspendeeinrichtung haben dem Bundesamt für Sicherheit im Gesundheitswesen
 - 1. vermutete ernste unerwünschte Reaktionen im Rahmen einer Apherese gemäß § 2 Abs. 2 Z 3, 4, 7 und 8 unverzüglich, und
 - 2. ernste unerwünschte Reaktionen gemäß § 2 Abs. 2 Z 1, 2, 5 und 6 bei jeder Art der Spende und gemäß § 2 Abs. 2 Z 3 bei Vollblutspenden (Nicht-Apherese-Spenden) spätestens am nächsten Werktag nach Bekanntwerden
 zu melden.
 (3) Nach Aufklärung der Verdachtsfälle gemäß Abs. 2 Z 1 haben die Meldepflichtigen gemäß Abs. 2 dem Bundesamt für Sicherheit im Gesundheitswesen eine Bestätigungsmeldung zu übermitteln.
-(4) Der Leiter/die Leiterin eines Krankenhausblutdepots, wo ein solches nicht besteht, der ärztliche Leiter/die ärztliche Leiterin einer Krankenanstalt, hat dem Bundesamt für Sicherheit im Gesundheitswesen
+(4) Der Leiter/die Leiterin eines Krankenhausblutdepots, wo ein solches nicht besteht, der ärztliche Leiter/die ärztliche Leiterin einer Krankenanstalt, und niedergelassene Ärztinnen/Ärzte einschließlich Gruppenpraxen haben dem Bundesamt für Sicherheit im Gesundheitswesen
 - 1. jede vermutete ernste unerwünschte Reaktion gemäß § 2 Abs. 3 Z 5 unverzüglich,
 - 2. vermutete ernste unerwünschte Reaktionen gemäß § 2 Abs. 3 Z 1 bis 4 und 6 bis 15 und 18 spätestens am nächsten Werktag nach Bekanntwerden, und
 - 3. ernste unerwünschte Reaktionen gemäß § 2 Abs. 3 Z 16 und 17 jährlich
@@ -77,19 +78,20 @@ zu melden. Gleichzeitig hat der Meldepflichtige in den Fällen der Z 1 und 2 die
 (6) Im Falle einer Abwesenheit der in Abs. 1 genannten Personen trifft die jeweilige Meldepflicht denjenigen/diejenige, der/die mit der Ausübung der jeweiligen Funktion betraut ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40135295","since":"2012-01-10","amended_by":"BGBl. II Nr. 6/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40152103","since":"2013-06-19","amended_by":"BGBl. II Nr. 173/2013"} -->
 
 **Jahresmeldungen ernster unerwünschter Reaktionen und Fehltransfusionen**
-§ 4. Die Meldepflichtigen gemäß § 3 Abs. 1 haben bis spätestens 30. April des Folgejahres dem Bundesamt für Sicherheit im Gesundheitswesen einen vollständigen Bericht über alle ernsten unerwünschten Reaktionen gemäß § 2 Abs. 3 und über alle Fehltransfusionen des vorangegangenen Jahres in ihrem Bereich zu übermitteln. Das Bundesamt für Sicherheit im Gesundheitswesen hat jährlich bis spätestens 1. September einen zusammenfassenden Bericht aller gemeldeten ernsten unerwünschten Reaktionen gemäß § 2 Abs. 3 und aller Fehltransfusionen des vorangegangenen Jahres auf seiner Website zu veröffentlichen.
+§ 4. Die Meldepflichtigen gemäß § 3 Abs. 1 haben bis spätestens 30. April des Folgejahres dem Bundesamt für Sicherheit im Gesundheitswesen einen vollständigen Bericht über alle ernsten unerwünschten Reaktionen gemäß § 2 Abs. 3 und über alle Fehltransfusionen des vorangegangenen Jahres in ihrem Bereich zu übermitteln. Die Jahresmeldung hat die in Anhang II Teil D der Richtlinie 2005/61/EG zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates in Bezug auf die Anforderungen an die Rückverfolgbarkeit und die Meldung ernster Zwischenfälle und ernster unerwünschter Reaktionen, ABl. Nr. L 256 vom 01.10.2005 S. 32, vorgesehenen Inhalte zu umfassen. Das Bundesamt für Sicherheit im Gesundheitswesen hat jährlich bis spätestens 1. September einen zusammenfassenden Bericht aller gemeldeten ernsten unerwünschten Reaktionen gemäß § 2 Abs. 3 und aller Fehltransfusionen des vorangegangenen Jahres auf seiner Website zu veröffentlichen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40099344","since":"2008-07-01","amended_by":"BGBl. II Nr. 219/2008"} -->
+<!-- {"label":"§ 5","id":"NOR40152104","since":"2013-06-19","amended_by":"BGBl. II Nr. 173/2013"} -->
 
 **Meldungen ernster Zwischenfälle**
 § 5. (1) Meldepflichtig sind
 - 1. die verantwortliche Person eines Betriebes, der menschliches Blut oder Blutbestandteile, sofern diese zur Transfusion bestimmt sind, verarbeitet, lagert oder verteilt,
-- 2. der ärztliche Leiter/die ärztliche Leiterin einer Blutspendeeinrichtungen, und
-- 3. der Leiter/die Leiterin eines Krankenhausblutdepots, wo ein solches nicht besteht, der ärztliche Leiter/die ärztliche Leiterin einer Krankenanstalt.
+- 2. der ärztliche Leiter/die ärztliche Leiterin einer Blutspendeeinrichtung,
+- 3. der ärztliche Leiter/die ärztliche Leiterin eines Krankenhausblutdepots, wo ein solches nicht besteht, der ärztliche Leiter/die ärztliche Leiterin einer Krankenanstalt, und
+- 4. niedergelassene Ärztinnen/Ärzte einschließlich Gruppenpraxen.
 (2) Die Meldepflichtigen haben vermutete ernste Zwischenfälle, die auf eine fehlerhafte Ausrüstung zurückzuführen sind, dem Bundesamt für Sicherheit im Gesundheitswesen unverzüglich zu melden.
 (3) Die Meldepflichtigen haben vermutete ernste Zwischenfälle, die auf menschliches Versagen oder auf spenderbezogene Ursachen oder andere Ursachen zurückzuführen sind und die Spender/Spenderinnen oder Empfänger/Empfängerinnen, außer den unmittelbar an dem betreffenden Zwischenfall beteiligten Personen, gefährden können, dem Bundesamt für Sicherheit im Gesundheitswesen spätestens am nächsten Werktag nach Bekanntwerden zu melden.
 (4) Die Meldepflichtigen haben produktbezogene Mängel bei Blut oder Blutbestandteilen, die möglicherweise auf einen ernsten Zwischenfall auf Grund einer fehlerhaften Ausrüstung, menschlichen Versagens oder auf spenderbezogene Ursachen oder andere Ursachen zurückzuführen sind, unverzüglich dem Bundesamt für Sicherheit im Gesundheitswesen zu melden. Gleichzeitig hat der Meldepflichtige gemäß Abs. 1 Z 3 die verantwortliche Person des Betriebes, der das zur Transfusion bestimmte Blut oder die Blutbestandteile verarbeitet, lagert oder verteilt hat, und den ärztlichen Leiter/die ärztliche Leiterin der Blutspendeeinrichtung zu informieren.
@@ -97,10 +99,10 @@ zu melden. Gleichzeitig hat der Meldepflichtige in den Fällen der Z 1 und 2 die
 (6) Im Falle einer Abwesenheit der in Abs. 1 genannten Personen trifft die jeweilige Meldepflicht denjenigen/diejenige, der/die mit der Ausübung der jeweiligen Funktion betraut ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40135296","since":"2012-01-10","amended_by":"BGBl. II Nr. 6/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40152105","since":"2013-06-19","amended_by":"BGBl. II Nr. 173/2013"} -->
 
 **Jahresmeldungen ernster Zwischenfälle**
-§ 6. Die Meldepflichtigen gemäß § 5 Abs. 1 haben bis spätestens 30. April des Folgejahres dem Bundesamt für Sicherheit im Gesundheitswesen einen vollständigen Bericht über alle in ihrem Bereich im vorangegangenen Jahr aufgetretenen ernsten Zwischenfälle, die die Qualität oder Sicherheit von Blut und Blutbestandteilen beeinträchtigt haben, zu übermitteln. Das Bundesamt für Sicherheit im Gesundheitswesen hat jährlich bis spätestens 1. September einen zusammenfassenden Bericht aller gemeldeten ernsten Zwischenfälle des vorangegangenen Jahres auf seiner Website zu veröffentlichen.
+§ 6. Die Meldepflichtigen gemäß § 5 Abs. 1 haben bis spätestens 30. April des Folgejahres dem Bundesamt für Sicherheit im Gesundheitswesen einen vollständigen Bericht über alle in ihrem Bereich im vorangegangenen Jahr aufgetretenen ernsten Zwischenfälle, die die Qualität oder Sicherheit von Blut und Blutbestandteilen beeinträchtigt haben, zu übermitteln. Die Jahresmeldung hat die in Anhang III Teil C der Richtlinie 2005/61/EG vorgesehenen Inhalte zu umfassen. Das Bundesamt für Sicherheit im Gesundheitswesen hat jährlich bis spätestens 1. September einen zusammenfassenden Bericht aller gemeldeten ernsten Zwischenfälle des vorangegangenen Jahres auf seiner Website zu veröffentlichen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40099346","since":"2008-07-01","amended_by":"BGBl. II Nr. 219/2008"} -->
@@ -124,13 +126,14 @@ zu melden. Gleichzeitig hat der Meldepflichtige in den Fällen der Z 1 und 2 die
 - 8. die Anzahl der gemeldeten ernsten Zwischenfälle und unerwünschten Reaktionen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40088546","since":"2007-07-04"} -->
+<!-- {"label":"§ 8","id":"NOR40152106","since":"2013-06-19","amended_by":"BGBl. II Nr. 173/2013"} -->
 
 **Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
-§ 8. Durch diese Verordnung wird die Richtlinie 2005/61/EG zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates in Bezug auf die Anforderungen an die Rückverfolgbarkeit und die Meldung ernster Zwischenfälle und ernster unerwünschter Reaktionen, ABl. Nr. L 256 vom 1.10.2005 S.32, umgesetzt.
+§ 8. Durch diese Verordnung wird die Richtlinie 2005/61/EG umgesetzt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40099347","since":"2008-06-25","amended_by":"BGBl. II Nr. 219/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40152107","since":"2013-06-19","amended_by":"BGBl. II Nr. 173/2013"} -->
 
 **Inkrafttreten**
-§ 9. § 2 Abs. 3 Z 17 und 18, § 3 Abs. 2 bis 5, § 3 Abs. 4 Z 2 und 3, § 4 samt Überschrift, § 5 Abs. 2 bis 5, § 6 und § 7 Abs. 1 in der Fassung der Verordnung, BGBl. II Nr. 219/2008, treten mit 1. Juli 2008 in Kraft.
+§ 9. (1) § 2 Abs. 3 Z 17 und 18, § 3 Abs. 2 bis 5, § 3 Abs. 4 Z 2 und 3, § 4 samt Überschrift, § 5 Abs. 2 bis 5, § 6 und § 7 Abs. 1 in der Fassung der Verordnung, BGBl. II Nr. 219/2008, treten mit 1. Juli 2008 in Kraft.
+(2) Die Jahresmeldungen nach den §§ 4 und 6 haben erstmals für das Jahr 2012 den Anforderungen der §§ 4 und 6 in der Fassung der Verordnung BGBl. II Nr. 173/2013 zu entsprechen.
