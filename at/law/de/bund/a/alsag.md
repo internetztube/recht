@@ -40,7 +40,7 @@ language_status: "official"
 (17) Bodenaushubmaterial im Sinne dieses Bundesgesetzes ist Material, das durch Ausheben oder Abräumen von im Wesentlichen natürlich gewachsenem Boden oder Untergrund – auch nach Umlagerung – anfällt. Der Anteil an bodenfremden Bestandteilen, zB mineralischen Baurestmassen, darf nicht mehr als fünf Volumsprozent betragen und es dürfen auch keine mehr als geringfügigen Verunreinigungen, insbesondere mit organischen Abfällen (Kunststoffe, Holz, Papier usw.), vorliegen; diese bodenfremden Bestandteile müssen bereits vor der Aushub- oder Abräumtätigkeit im Boden oder Untergrund vorhanden sein. Das Bodenaushubmaterial kann von einem oder mehreren Standorten stammen, wenn das Vermischungsverbot eingehalten wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40152020","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40152031","since":"2013-06-21","amended_by":"BGBl. I Nr. 103/2013"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -53,7 +53,7 @@ language_status: "official"
 - 2. das Verbrennen von Abfällen in einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002,
 - 3. das Verwenden von Abfällen zur Herstellung von Brennstoffprodukten,
 - 3a. das Einbringen von Abfällen, ausgenommen hüttenspezifische Abfälle, in einen Hochofen zur Herstellung von Roheisen oder das Verwenden von Abfällen zur Herstellung von Produkten für das Einbringen in einen Hochofen zur Herstellung von Roheisen, ausgenommen hüttenspezifische Abfälle,
-- 4. das Befördern von Abfällen zu einer Tätigkeit gemäß Z 1 bis 3a außerhalb des Bundesgebietes.
+- 4. das Befördern von Abfällen zu einer Tätigkeit gemäß Z 1 bis 3a außerhalb des Bundesgebietes, auch dann, wenn dieser Tätigkeit ein oder mehrere Behandlungsverfahren vorgeschaltet sind, um die jeweilige beitragspflichtige Tätigkeit zu ermöglichen.
 (1a) Von der Beitragspflicht ausgenommen sind
 - 1. Berge (taubes Gestein) und Abraummaterial, die beim Aufsuchen, Gewinnen, Speichern und Aufbereiten mineralischer Rohstoffe anfallen, soweit diese Tätigkeit dem Mineralrohstoffgesetz, BGBl. I Nr. 38/1999, unterliegt; Schlämme und flüssige Rückstände, die bei der Rohstoffgewinnung gemäß Mineralrohstoffgesetz anfallen und wieder in die ursprünglichen Lagerstätten zurückgeführt werden,
 - 2. radioaktive Stoffe gemäß dem Strahlenschutzgesetz, BGBl. Nr. 227/1969,
@@ -337,7 +337,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40127538","since":"2011-03-31","amended_by":"BGBl. I Nr. 15/2011"} -->
+<!-- {"label":"Art. 7","id":"NOR40153634","since":"2013-06-21","amended_by":"BGBl. I Nr. 103/2013"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -367,6 +367,8 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (19) § 3 Abs. 1a und 2 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (20) § 6 Abs. 1, 4 bis 4b, § 9 Abs. 4, § 11 Abs. 3 und § 12 Abs. 1, 2 und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (21) § 3 Abs. 1a und 3b und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2011 treten mit 1. April 2011 in Kraft.
+(Anm.: Abs. 22 tritt mit 1.1.2014 in Kraft)
+(23) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2013 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->
