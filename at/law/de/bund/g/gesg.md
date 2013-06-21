@@ -133,7 +133,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40124896","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40152314","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **Aufgaben der Agentur**
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -147,7 +147,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 7. Mitwirkung, Untersuchung, Diagnose und Begutachtung im Rahmen der Tierseuchen- und Zoonosenbekämpfung und Überwachung der Tiergesundheit sowie im Rahmen der Schlachttier und Fleischuntersuchung, veterinärmedizinische Untersuchungen von Proben und Materialien tierischer Herkunft sowie die Herstellung und Prüfung von Sera, Impfstoffen gegen Tierkrankheiten, Bakterienpräparaten, Hämoderivaten, Arzneimitteln und von Desinfektionsmitteln, Lagerung und In-Verkehr-Bringen von Sera und Impfstoffen gegen Tierkrankheiten;
 - 8. Untersuchung und Begutachtung von Saat- oder Pflanzgut oder Sorten von Saat- oder Pflanzgut im Sinne des Saatgutgesetzes 1997, des Pflanzgutgesetzes 1997 sowie des Sortenschutzgesetzes 2001;
 - 9. Untersuchung und Begutachtung von Futtermitteln, Vormischungen und Zusatzstoffen im Sinne des Futtermittelgesetzes 1999;
-- 10. Untersuchung und Begutachtung von Düngemitteln, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln im Sinne des Düngemittelgesetzes 1994;
+- 10. Untersuchung und Begutachtung von Düngemitteln, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln im Sinne des Düngemittelgesetzes 1994, sowie Untersuchung, Begutachtung und Bewertung von Böden im Hinblick auf die Sicherstellung der Funktion als landwirtschaftliche Produktionsgrundlage;
 - 11. Untersuchung und Begutachtung von Pflanzenschutzmitteln im Sinne des Pflanzenschutzmittelgesetzes 1997 sowie von Proben nach dem Pflanzenschutzgesetz 1995;
 - 12. Untersuchung und Begutachtung von Waren nach dem Qualitätsklassengesetz;
 - 13. Chargenfreigabe von Arzneispezialitäten, analytische Untersuchungen, theoretische Bewertungen und Begutachtungen von Arzneimitteln;
@@ -155,6 +155,13 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 15. Feststellung der Arzneimitteleigenschaft eines Produktes in Abgrenzung zu anderen Produkten,
 - 16. Untersuchung und Begutachtung von menschlichen Zellen und Geweben nach dem Gewebesicherheitsgesetz,
 - 17. Anbau von Pflanzen der Gattung Cannabis zwecks Gewinnung von Suchtgift für die Herstellung von Arzneimitteln sowie damit verbundene wissenschaftliche Zwecke (§ 6a des Suchtmittelgesetzes).
+- 18. Erarbeitung und Umsetzung von Maßnahmen zur Erhaltung und Verbesserung der Bienengesundheit, des Bienenschutzes und der Produktion qualitativ hochwertiger Bienenprodukte;
+- 19. Ermittlung von Radioaktivität in Lebensmitteln gemäß Strahlenschutzgesetz;
+- 20. Radioaktivitätsuntersuchungen gemäß § 37 Abs. 1 Strahlenschutzgesetz soweit nicht von Z 19 erfasst;
+- 21. Mitwirkung bei der Erarbeitung und Umsetzung von Maßnahmen zur Erhaltung und Förderung der biologischen Vielfalt.
+(2a) Die Agentur hat zur Erreichung der im Internationalen Vertrag über Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft, BGBl. III Nr. 98/2006, festgelegten Ziele folgende Aufgaben zu erfüllen, soweit nicht nachgeordnete Dienststellen des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft dafür zuständig sind:
+- 1. Exploration, Sammlung, Charakterisierung, Evaluierung, Dokumentation, Erhaltung und Bereitstellung von pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft sowie Verwaltung in öffentlich zugänglichen Gendatenbanken und Koordination der Dokumentation pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft;
+- 2. Informationsaustausch, Mitwirkung an der nationalen und internationalen Zusammenarbeit und an der Forschung sowie Mitarbeit an einem Globalen Informationssystem.
 (3) Die Forschungs- und Informationstätigkeit der Agentur umfasst insbesondere folgende Aufgaben:
 - 1. die Beratung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, insbesondere Risikobewertung und Erstattung von Vorschlägen für das Risikomanagement im Sinne des 1. Hauptstückes;
 - 2. Ermittlung, Erarbeitung, Sammlung, Dokumentation und Weiterleitung von Erkenntnissen und Daten, die für die Sicherheit oder die Qualität der Ernährung und ihrer gesundheitlichen Auswirkungen oder die Verbrauchererwartung im Verkehr mit Lebensmitteln oder Futtermitteln, für die Wirksamkeit, Sicherheit und Qualität von Arzneimitteln, Gewebe und Medizinprodukten sowie im Zusammenhang mit der Vorsorge vor und der Bekämpfung von Krankheiten maßgeblich sind;
@@ -394,12 +401,12 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (26) § 6a Abs. 2, 3 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40124898","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40151936","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **Vollzugsklausel**
 § 20. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Abs. 2 bis 5 nicht anderes bestimmen, der Bundesminister für Gesundheit und Frauen und der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar hinsichtlich des § 7 Abs. 2 zweiter Satz, Abs. 4 und Abs. 5 zweiter Satz im Einvernehmen mit dem Bundesminister für Finanzen.
-(2) Mit der Vollziehung der §§ 6a - hinsichtlich des Abs. 4 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft -, 8 Abs. 2 Z 1 bis 7 und Z 13 bis 15, 8 Abs. 8, 8a Abs. 2 und 3, 10 Abs. 2 zweiter Satz, 10 Abs. 3 Z 1, 11 Abs. 2, 3, 5a und 6, § 12a, 13 Abs. 1 Z 2, Abs. 1a, Abs. 2a, Abs. 7a und Abs. 8a, 13 Abs. 14 zweiter Satz, 18 Abs. 1 und 1a und 19 Abs. 19 und 20 dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Frauen betraut.
-(3) Mit der Vollziehung der §§ 6 - hinsichtlich des Abs. 4 im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen -, 8 Abs. 2 Z 8 bis 12, 10 Abs. 2 dritter Satz, 10 Abs. 3 Z 2, 11 Abs. 4, 5 und 7, 13 Abs. 1 Z 1, 13 Abs. 2, 13 Abs. 3, 13 Abs. 4, 13 Abs. 5, 13 Abs. 6, 13 Abs. 8, 13 Abs. 9, 13 Abs. 10, 13 Abs. 11, 13 Abs. 14 erster Satz, 18 Abs. 2 und 19 Abs. 2 dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+(2) Mit der Vollziehung der §§ 6a – hinsichtlich des Abs. 4 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft –, 8 Abs. 2 Z 1 bis 7, 13 bis 17 sowie 19, 8 Abs. 8, 8a Abs. 2 und 3, 10 Abs. 2 zweiter Satz, 10 Abs. 3 Z 1, 11 Abs. 2, 3, 5a und 6, § 12a, 13 Abs. 1 Z 2, Abs. 1a, Abs. 2a, Abs. 7a und Abs. 8a, 13 Abs. 14 zweiter Satz, 18 Abs. 1 und 1a und 19 Abs. 19 und 20 dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Frauen betraut.
+(3) Mit der Vollziehung der §§ 6 – hinsichtlich des Abs. 4 im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen –, 8 Abs. 2 Z 8 bis 12, 68, 20 und 21 sowie Abs. 2a, 10 Abs. 2 dritter Satz, 10 Abs. 3 Z 2, 11 Abs. 4, 5 und 7, 13 Abs. 1 Z 1, 13 Abs. 2, 13 Abs. 3, 13 Abs. 4, 13 Abs. 5, 13 Abs. 6, 13 Abs. 8, 13 Abs. 9, 13 Abs. 10, 13 Abs. 11, 13 Abs. 14 erster Satz, 18 Abs. 2 und 19 Abs. 2 dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (4) Mit der Vollziehung der §§ 12, 13 Abs. 13, 14 Abs. 1 dritter Satz, 14 Abs. 2 dritter Satz und 15 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Gesundheit und Frauen betraut.
 (5) Mit der Vollziehung des § 10 Abs. 3 Z 3 und § 12a Abs. 3 – soweit es die Auskunftspflicht des Bundesministers für Finanzen betrifft – ist der Bundesminister für Finanzen betraut.
 (6) Mit der Vollziehung des § 12a Abs. 3 – soweit es die Auskunftspflicht des Bundesministers für Wirtschaft, Familie und Jugend betrifft – ist der Bundesminister für Wirtschaft, Familie und Jugend betraut.
