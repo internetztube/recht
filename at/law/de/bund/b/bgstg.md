@@ -164,7 +164,7 @@ language_status: "official"
 § 18. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40144631","since":"2013-01-12","amended_by":"BGBl. I Nr. 12/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40151320","since":"2013-06-21","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -172,6 +172,7 @@ language_status: "official"
 (1b) § 4 und § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2011 treten mit 1. März 2011 in Kraft.
 (1c) § 8 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (1d) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2013 tritt mit 1. Jänner 2013 in Kraft.
+(1e) § 5 Abs. 3 bis 5, § 8 Abs. 4, § 9 Abs. 2 und 4 und § 20 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2013 treten mit 1. August 2013 in Kraft.
 (2) Die Bestimmungen dieses Bundesgesetzes hinsichtlich baulicher Barrieren im Zusammenhang mit Bauwerken, die auf Grund einer vor dem 1. Jänner 2006 erteilten Baubewilligung errichtet wurden, sind bis zum 31. Dezember 2015 nur insoweit anzuwenden, als eine bauliche Barriere rechtswidrig errichtet wurde.
 (3) Die Bestimmungen dieses Bundesgesetzes hinsichtlich Barrieren im Zusammenhang mit Verkehrsanlagen, Verkehrseinrichtungen und Schienenfahrzeugen, die vor dem 1. Jänner 2006 auf Grund der entsprechenden gesetzlichen Bestimmungen genehmigt bzw. bewilligt wurden, sind bis zum 31. Dezember 2015 nur insoweit anzuwenden, als eine Barriere rechtswidrig errichtet wurde.
 (4) Die Bestimmungen dieses Bundesgesetzes hinsichtlich Barrieren im Zusammenhang mit öffentlichen Verkehrsmitteln mit Ausnahme von Schienenfahrzeugen (Abs. 3), die vor dem 1. Jänner 2006 auf Grund der entsprechenden gesetzlichen Bestimmungen zugelassen wurden, sind bis zum 31. Dezember 2008 nur insoweit anzuwenden, als eine Barriere rechtswidrig errichtet wurde.
