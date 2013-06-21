@@ -475,88 +475,33 @@ erlassen.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nicht unmittelbar anwendbare Regelungen der Europäischen Gemeinschaft umzusetzen, die das Inverkehrbringen von Erzeugnissen gemäß § 1 betreffen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40111472","since":"2009-11-18"} -->
+<!-- {"label":"§ 35","id":"NOR40152210","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **2. Teil**
 **Obstwein**
 **Begriffsbestimmungen und Inverkehrbringen**
-§ 35. (1) Für den 2. Teil dieses Bundesgesetz gelten folgende Begriffsbestimmungen:
-- 1. „Obstwein“ im Sinne dieses Bundesgesetzes ist das durch alkoholische Gärung des Saftes oder der Maische von frischem und dafür geeignetem Kern-, Stein-, Beeren- oder sonstigem Obst hergestellte Getränk, das einen Gehalt an vorhandenem Alkohol von mindestens 1,2% vol. aufweist, sowie die in den Abs. 2 bis 9 aufgezählten Getränke. Obstwein darf auch aus Fruchtsaft, der aus Saftkonzentrat hergestellt wurde, erzeugt werden.
-- 2. „Obstdessertwein“ ist mit Alkohol oder Obstbrand, Zucker, Fruchtsaft oder Fruchtsaftkonzentrat versetzter Obstwein, der pro Liter, den Alkohol in Zucker umgerechnet, mehr als 260 g/l Zucker und mindestens 13,0% vol. Alkohol, höchstens aber 22,0% vol. Alkohol enthält.
-- 3. „Aromatisierter Obstwein“ ist ein Getränk, das aus Obstwein gewonnen wurde, dessen Gehalt an vorhandenem Alkohol mindestens 13,0% vol., höchstens aber 22,0% vol. beträgt, und das einer Aromatisierung unter Verwendung von Aromen, Würzkräutern oder geschmackgebenden Nahrungsmitteln unterzogen wurde. Darüber hinaus dürfen Fruchtsaft, Fruchtsaftkonzentrat, Alkohol, Obstbrand und Zucker zugesetzt werden; der Grundobstweinanteil muss mindestens 75% betragen.
-- 4. Ein „aromatisiertes obstweinhaltiges Getränk“ ist ein Getränk, das aus Obstwein gewonnen wurde, dessen Gehalt an vorhandenem Alkohol mindestens 1,2% vol. jedoch weniger als 13,0% vol. beträgt, und das einer Aromatisierung unter Verwendung von Aromen, Würzkräutern oder geschmackgebenden Nahrungsmitteln unterzogen wurde. Darüber hinaus dürfen Fruchtsaft, Fruchtsaftkonzentrat, Kohlensäure und Zucker zugesetzt werden; der Grundobstweinanteil muss mindestens 50% betragen.
-- 5. „Zider“ ist ein Getränk aus einem Gemenge von Fruchtsaft mit Obstwein derselben Obstartgruppe, das bis zu 5% vol. Alkohol und einen Kohlensäureüberdruck von höchstens 2,5 bar bei 20° C aufweist, der Alkoholgehalt, einschließlich des auf Alkohol umgerechneten noch vorhandenen Zuckers, darf 8% vol. nicht überschreiten.
-- 6. „Obstperlwein“ ist Obstwein, der einen vorhandenen Alkoholgehalt von mindestens 5% vol. und in geschlossenen Behältnissen einen Kohlensäureüberdruck von mindestens 1,0 bar und höchstens 2,5 bar bei 20° C aufweist.
-- 7. „Obstschaumwein“ ist schäumender Obstwein, der durch alkoholische Gärung aus Fruchtsaft oder zweite alkoholische Gärung von Obstwein gewonnen wurde und beim Öffnen des Behältnisses durch Entweichen von Kohlendioxyd gekennzeichnet ist. Der Kohlensäureüberdruck muss in geschlossenen Behältnissen bei 20° C mindestens 3,0 bar betragen.
-- 8. Ein „obstweinhaltiges Getränk“ ist ein Getränk, das aus Obstwein und allenfalls mit Zusatz von Kohlensäure, Zucker, Fruchtsaft, Fruchtsaftkonzentrat oder Wasser (Mineralwasser oder Trinkwasser), hergestellt wurde, welches einen Gehalt an vorhandenem Alkohol von mindestens 1,2% vol. und einen Grundobstweinanteil von mindestens 50% aufweist.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat mit Verordnung eine Liste über die Zuordnung der einzelnen Obstarten zu den Obstartgruppen Kern-, Stein- und Beerenobst zu erstellen. Alle nicht in dieser Liste geführten Obstarten werden dem sonstigen Obst zugeordnet. Weintrauben gehören nicht zum Obst im Sinne dieses Bundesgesetzes.
+§ 35. (1) „Obstweine“ im Sinne dieses Bundesgesetzes sind die durch alkoholische Gärung des Saftes oder der Maische von frischem und dafür geeignetem Kern-, Stein-, Beeren- oder sonstigem Obst hergestellten Getränke, die einen Gehalt an vorhandenem Alkohol von mindestens 1,2% vol. aufweisen, sowie weitere Erzeugnisse des Obstweinbereiches, für deren Herstellung und Bezeichnung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung die Voraussetzungen festzulegen hat. Diese Verordnung hat insbesondere festzulegen, in welchem Ausmaß die weiteren Erzeugnisse des Obstweinbereiches mit Alkohol versetzt, aromatisiert oder durch zweite alkoholische Gärung von Obstwein gewonnen werden dürfen. Bei obstweinhaltigen Getränken hat der Anteil an Grundobstwein mindestens 50 % zu betragen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat mit Verordnung eine Liste über die Zuordnung der einzelnen Obstarten zu den Obstartgruppen Kern-, Stein- und Beerenobst zu erstellen. Alle nicht in dieser Liste geführten Obstarten werden dem sonstigen Obst zugeordnet. Weintrauben fallen nicht unter den Begriff Obst im Sinne dieses Bundesgesetzes.
 (3) Das Inverkehrbringen anderer als in Abs. 1 angeführter und in Österreich hergestellter Obstweine ist verboten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40111473","since":"2009-11-18"} -->
+<!-- {"label":"§ 36","id":"NOR40152211","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **Behandlung von Obstwein**
-§ 36. (1) Für die Behandlung von Obstwein ist zulässig:
-- 1. die Anwendung von Verfahren, die der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung festzulegen hat, und
-- 2. das Verschneiden von Obstweinen verschiedener Obstartgruppen sowie der Zusatz von Fruchtsäften verschiedener Obstartgruppen, falls das Produkt unter der Bezeichnung „Fruchtwein“ in Verkehr gesetzt wird.
-(2) Für die Behandlung von Kernobstwein ist zulässig:
-- 1. das Verschneiden von Apfel- mit Birnenwein,
-- 2. das Zusetzen von Zucker, Fruchtsaft oder Fruchtsaftkonzentrat aus Kernobst in dem Ausmaß, dass der Alkoholgehalt einschließlich des auf Alkohol umgerechneten, etwa noch vorhandenen Zuckers (Gesamtalkohol) von 8% vol. bei Abgabe an den Verbraucher nicht überschritten wird, wobei eine Restsüßeverleihung bis zu 25 g/l zulässig ist, und
-- 3. das Strecken der Maische, des Saftes oder des Obstweines durch Wasserzusatz in dem Maße, dass der gesamte zuckerfreie Extrakt abzüglich der titrierbaren Säure, berechnet als Äpfelsäure, des fertigen Getränkes mindestens 12 g je Liter und sein Alkoholgehalt, einschließlich des auf Alkohol umgerechneten etwa noch vorhandenen Zuckers, mindestens 4% vol. beträgt.
-(3) Für die Behandlung von Steinobst-, Beerenobst- und Fruchtweinen ist zulässig:
-- 1. das Strecken der Maische, des Saftes und des Obstweines durch Wasserzusatz in dem Maße, dass der gesamte zuckerfreie Extrakt abzüglich der titrierbaren Säure, berechnet als Äpfelsäure, des fertigen Getränkes mindestens 12 g je Liter und sein Alkoholgehalt, einschließlich des auf Alkohol umgerechneten etwa noch vorhandenen Zuckers, mindestens 4% vol. beträgt,
-- 2. das Zusetzen von Zucker, Fruchtsaft oder Fruchtsaftkonzentrat der gleichen Obstart(en) oder der gleichen Obstartgruppe(n) in dem Ausmaß, dass das fertige Getränk nicht mehr als 13% vol. Gesamtalkohol enthält, und
-- 3. das Auffärben des von Natur aus roten Beeren- und Steinobstweines mit frischen Trestern oder dem Saft der gleichen Obstartgruppe.
-(4) Zur Herstellung von Obstdessertwein, aromatisiertem Obstwein, Obstperlwein und Obstschaumwein dürfen Obstweine mit Zucker oder Fruchtsaftkonzentrat in höherem als in den Abs. 2 und 3 bezeichnetem Ausmaß versetzt werden.
-(5) Untersagt ist
+§ 36. (1) Für die Behandlung von Obstwein sind zulässig:
+- 1. die Anwendung von Verfahren, die der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung festzulegen hat, wobei zwischen der Behandlung von Kernobstwein, Steinobstwein und Beerenwein zu unterscheiden ist und insbesondere Regelungen betreffend den Zusatz von Zucker, Fruchtsaft und Fruchtsaftkonzentrat vorzusehen sind, sowie
+- 2. das Verschneiden von Obstweinen verschiedener Obstartgruppen sowie der Zusatz von Fruchtsäften verschiedener Obstartgruppen, sofern das Erzeugnis unter der Bezeichnung „Fruchtwein“ in Verkehr gesetzt wird.
+(2) Untersagt ist
 - 1. das Verschneiden von Obstwein mit verdorbenem oder verfälschtem Obstwein,
 - 2. das Verschneiden von Obstwein mit Wein und
 - 3. die Verwendung von Obsttrester oder Obstgelägerwein.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40111474","since":"2009-11-18"} -->
+<!-- {"label":"§ 37","id":"NOR40152212","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **Bezeichnung von Obstwein**
-§ 37. (1) Kernobstwein ist als „Obstwein“, „Obstmost“ oder „Most“, Steinobstwein als „Steinobstwein“ und Beerenwein als „Beerenwein“ zu bezeichnen. Anstelle der Bezeichnung der Obstartgruppe kann eine Zusammensetzung des Wortes „Wein“, bei Kernobst auch „Most“, mit der Bezeichnung der zur Erzeugung verwendeten Obstart treten. Bei Verwendung von sonstigem Obst ist die Bezeichnung der verwendeten Obstart in Verbindung mit dem Wort Wein anzugeben. Das Wort Wein darf nicht von der Obstart (-gruppe) getrennt angegeben und muss in Schriftzeichen gleicher Art, Farbe und Größe angeführt werden. Obstwein, hergestellt aus mehreren Obstartgruppen, ist als Fruchtwein zu bezeichnen. Bei Angabe der verwendeten Obstarten sind diese nach ihrem Mengenanteil in absteigender Reihenfolge in Schriftzeichen gleicher Art, Farbe und Größe anzugeben.
-(2) Obstdessertwein, aromatisierter Obstwein oder aromatisiertes obstweinhaltiges Getränk sind als „Obstdessertwein“, „aromatisierter Obstwein“ oder „aromatisiertes obstweinhaltiges Getränk“ zu bezeichnen. Die Bezeichnung „aromatisiertes obstweinhaltiges Getränk“ kann bei einem Gehalt an vorhandenem Alkohol bis zu 7,0% vol. durch die Bezeichnung „aromatisierter obstweinhaltiger Cocktail“, „aromatisierter Obstweincocktail“ oder „aromatisierter Fruchtweincocktail“ ersetzt werden. Den Bezeichnungen kann die Angabe der zur Erzeugung verwendeten Obstart hinzugefügt werden. Obstdessertwein darf auch als Fruchtdessertwein bezeichnet werden. Die Bezeichnung „Glühmost“ darf bei „aromatisierten obstweinhaltigen Getränken“ die Verkehrsbezeichnung ersetzen oder ergänzen, wenn die Aromatisierung überwiegend mit Zimt und Gewürznelken erfolgt ist. Die Bezeichnung „Obstwermut“ darf bei aromatisiertem Obstwein die Verkehrsbezeichnung ersetzen oder ergänzen, wenn dessen charakteristisches Aroma durch die Verwendung geeigneter, insbesondere aus Artemisia-Arten gewonnener Stoffe, die stets verwendet werden müssen, erzielt wird.
-(3) Zider ist als „Zider“ oder „Cider“ zu bezeichnen. Obstperlwein muss als „Obstperlwein“, Kernobst-Schaumwein als „Obstschaumwein“, Steinobstschaumwein als „Steinobst-Schaumwein“ und Beerenschaumwein als „Beeren-Schaumwein“ oder nach der zur Erzeugung verwendeten Obstart in Verbindung mit dem Wort „Perlwein“ oder „Schaumwein“ bezeichnet werden. Für alle Arten der Obstschaumweine ist auch die Bezeichnung „Fruchtschaumwein“, für Obstperlwein die Bezeichnung „Fruchtperlwein“, zulässig. Die Bezeichnung „Sekt“ darf nicht verwendet werden. Bei Zusatz von Kohlensäure ist die Bezeichnung „mit Kohlensäure versetzt“ anzubringen. Ein obstweinhaltiges Getränk ist als „obstweinhaltiges Getränk“ zu bezeichnen. Diese Verkehrsbezeichnung kann durch eine der Verkehrsbezeichnungen „Obstmost (Obstwein, Most) gespritzt“ oder „g´spritzter Obstmost (Obstwein, Most)“ ersetzt werden, wenn das Getränk zu mindestens 50 % aus Obstwein sowie Wasser und Kohlensäure besteht. Die Bezeichnung „mit Kohlensäure versetzt“ ist anzugeben.
-(4) Obstwein darf nicht mit irreführenden Bezeichnungen, Hinweisen, sonstigen Angaben oder Aufmachungen in Verkehr gebracht, eingeführt oder ausgeführt oder zum Gegenstand der Werbung gemacht werden. Ist nach den Bestimmungen dieses Bundesgesetzes die Verwendung einer Bezeichnung in Schriftform vorgeschrieben, so muss die Schrift deutlich sicht- und lesbar sowie dauerhaft sein. Sämtliche vorgeschriebenen Angaben sind im gleichen Sichtbereich anzubringen. Bei Obstwein sind Bezeichnungen, die auf eine besonders stärkende Wirkung hinweisen wie „Gesundheitsobstwein“ oder „Stärkungsobstwein“, Bezeichnungen wie „natur“, „echt“, „rein“, „alternativ“ sowie Wortverbindungen mit diesen nicht zulässig.
-(5) Die Angabe von Obstartgruppen ist nur dann zulässig, wenn das Produkt zu 100 % aus der angegebenen Obstartgruppe hergestellt wurde. Die Angabe von Obstarten und Sorten ist nur dann zulässig, wenn das Produkt zu mindestens 85 % aus der jeweils angegebenen Obstart oder Sorte hergestellt wurde. Die Angabe eines Jahrgangs ist zulässig, wenn das verwendete Obst zu mindestens 85 % in dem Jahr geerntet wurde, dessen Angabe vorgesehen ist. Obstwein, der mit einer Herkunfts-, Sorten- oder Jahrgangsbezeichnung versehen ist, darf nur dann unter diesen Bezeichnungen in Verkehr gebracht werden, wenn diese in den Ein- und Ausgangsbüchern nachweisbar sind.
-(6) Obstwein hat weiters folgenden Bezeichnungsvorschriften zu entsprechen:
-- 1. Obstwein, der in Behältnissen mit einem Nennvolumen bis zu 60 l in Verkehr gesetzt wird, hat in der Etikettierung den Namen oder den Firmennamen des Herstellers, Abfüllers oder eines sonstigen Vermarktungsteilnehmers, bei eingeführten Obstweinen jedenfalls den Namen oder den Firmennamen des Importeurs sowie die Gemeinde oder den Ortsteil und den Staat, in der oder in dem er seinen Sitz hat, zu enthalten.
-- 2. Bei Angabe des Namens oder des Firmennamens ist der geschäftliche Stand dieser Personen durch entsprechende Begriffe wie „Abfüller“, „abgefüllt für...“, „abgefüllt durch...“, „Hersteller“, „hergestellt durch...“, „Erzeuger“, „Vertrieb“, „Verkäufer“, „Importeur“ oder „importiert durch...“ wiederzugeben.
-(7) Der vorhandene Alkoholgehalt ist in Volumenprozenten mit höchstens einer Dezimalstelle anzugeben. Er ist in Ziffern anzugeben, die bei einem Nennvolumen bis 20 cl mindestens 2 mm, über 20 bis 100 cl mindestens 3 mm und über 100 cl mindestens 5 mm hoch sein müssen. Unbeschadet der Toleranzgrenzen, die sich aus den für die Bestimmung des Alkoholgehaltes verwendeten Analysemethoden ergeben, darf der angegebene Gehalt an vorhandenem Alkohol den durch die Analyse festgestellten Gehalt um nicht mehr als 1,0% vol. über- oder unterschreiten.
-(8) Das Nennvolumen ist in Hektoliter (hl), Liter (l), Zentiliter (cl) oder Milliliter (ml) in Ziffern mit anschließender Benennung der benutzten Volumeneinheiten anzugeben. Die Angabe des Nennvolumens muss in Ziffern erfolgen, die bei einem Nennvolumen von 5 cl mindestens 2 mm, über 5 cl bis 20 cl mindestens 3 mm, über 20 cl bis 100 cl mindestens 4 mm und über 100 cl mindestens 6 mm hoch sein müssen.
-(9) Bei Obstwein ist auf die Verwendung künstlicher Farbstoffe in der Kennzeichnung hinzuweisen, wenn bei der Herstellung Farbstoffe gemäß der Richtlinie 94/36/EG über Farbstoffe, die in Lebensmitteln verwendet werden dürfen, ABl. Nr. L 237 vom 10.9.1994 S. 13, verwendet wurden. Bei Apfel- und Birnenwein ist auf die Verwendung künstlicher Süßungsmittel in der Kennzeichnung hinzuweisen, wenn bei der Herstellung Süßungsmittel gemäß der Richtlinie 94/35/EG über Süßungsmittel, die in Lebensmitteln verwendet werden dürfen, ABl. Nr. L 237 vom 10.9.1994 S. 3, verwendet wurden.
-(10) Bei Obstwein sind eine Loskennzeichnung und – bei einem Gesamtgehalt an Schwefeldioxid von mehr als 10 mg/l – der Hinweis „enthält Sulfite“ anzugeben.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR40111475","since":"2009-11-18"} -->
-
-**Verordnungsermächtigungen**
-§ 38. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die näheren Voraussetzungen für die Herstellung und die Bezeichnung von Obstweinen festzulegen.
-(2) Darüber hinaus hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung nicht unmittelbar anwendbare Regelungen der Europäischen Gemeinschaft umzusetzen, die das Inverkehrbringen von Obstwein betreffen.
-
-## § 39
-<!-- {"label":"§ 39","id":"NOR40111476","since":"2009-11-18"} -->
-
-**Qualitätsobstwein**
-§ 39. Obstwein, der aus Äpfeln und Birnen hergestellt wurde, darf als „Qualitätsobstwein“, „Qualitätsobstmost“ oder „Qualitätsmost“ in Verkehr gebracht werden, wenn
-- 1. der Gehalt an vorhandenem Alkohol mindestens 5% vol. beträgt,
-- 2. kein Wasser oder Zucker zugesetzt wurde,
-- 3. der Gehalt an titrierbarer Säure, berechnet als Weinsäure, mindestens 5 g je Liter beträgt,
-- 4. der Gehalt an flüchtiger Säure, berechnet als Essigsäure, höchstens 0,8 g je Liter beträgt und
-- 5. der Obstwein die der Bezeichnung entsprechende und typische Eigenart aufweist und in Aussehen, Geruch und Geschmack frei von Fehlern ist; bei einer sensorischen Prüfung müssen die Mindesterfordernisse erreicht werden.
-
-## § 40
-<!-- {"label":"§ 40","id":"NOR40111477","since":"2009-11-18"} -->
-
-**Obstmost traditionell bäuerlicher Herstellung**
-§ 40. (1) Obstwein, der aus Äpfeln oder Birnen von landwirtschaftlichen Betrieben erzeugt wurde, darf von diesen mit einem Hinweis auf die traditionell bäuerliche Herstellung (wie zB Bauernmost) in Verkehr gebracht werden, wenn
-- 1. kein Wasserzusatz erfolgt ist,
-- 2. kein Zucker zugesetzt wurde und
-- 3. keine Süßungsmittel, Farbstoffe oder sonstigen Zusatzstoffe, ausgenommen Schwefeldioxid, verwendet wurden.
-(2) Ähnliche Hinweise, die geeignet sind, fälschlich den Eindruck einer traditionell bäuerlichen Herstellung zu erwecken, sind bei Obstwein, der nicht den Bedingungen des Abs. 1 entspricht, unzulässig.
+§ 37. (1) Kernobstwein ist als „Obstwein“, „Obstmost“ oder „Most“, Steinobstwein als „Steinobstwein“ und Beerenwein als „Beerenwein“ zu bezeichnen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat mit Verordnung weitere Bestimmungen für die Bezeichnung von Obstwein festzulegen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40111478","since":"2009-11-18"} -->
@@ -798,7 +743,7 @@ ist, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe be
 (3) Der Ersatz der Kosten der Untersuchungsanstalten, die durch Untersuchung und Begutachtung von amtlich gezogenen Proben entstehen, sowie der Gebühren der Vertreter der Untersuchungsanstalten der Gebietskörperschaften als Gerichtssachverständige sind Einnahmen des Bundes.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40125929","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 61","id":"NOR40152214","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **2. Abschnitt**
 **Verwaltungsstrafverfahren**
@@ -826,8 +771,8 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 - 11. weinfremde Stoffe oder Gemenge solcher Stoffe oder nicht zugelassene Weinbehandlungsmittel entgegen den Bestimmungen des § 32 aufbewahrt oder lagert,
 - 12. gegen die Bestimmungen des § 33 Abs. 1 oder einer Verordnung gemäß § 33 Abs. 2 oder gemäß § 34 Abs. 1 oder 2 zuwiderhandelt,
 - 13. Obstwein entgegen den Bestimmungen gemäß § 35 in Verkehr bringt,
-- 14. Kernobstwein, dem entgegen der Bestimmung des § 36 Abs. 2 Z 2 Zucker, Fruchtsaft oder Fruchtsaftkonzentrat zugesetzt wurde, an den Verbraucher abgibt,
-- 15. Steinobst-, Beerenobst- oder Fruchtwein, dem entgegen der Bestimmung des § 36 Abs. 3 Z 2 Zucker, Fruchtsaft oder Fruchtsaftkonzentrat zugesetzt wurde, an den Verbraucher abgibt,
+- 14. Obstwein entgegen § 36 behandelt,
+- 15. Obstwein entgegen § 37 bezeichnet,
 - 16. verdorbenen Obstwein gemäß § 42 Abs. 1, 2 oder 3 oder einen Verschnitt von Obstwein mit verdorbenem Obstwein gemäß § 43 Abs. 1 Z 6 in Verkehr bringt,
 - 17. beschränkt verkehrsfähigen Obstwein gemäß § 42 Abs. 4 oder 5 an den Verbraucher abgibt oder
 - 18. Prädikatswein exportiert oder in andere Mitgliedstaaten der Europäischen Gemeinschaft verbringt, ohne eine Meldung gemäß § 49 Abs. 1 durchgeführt zu haben, oder Veränderungen entgegen § 49 Abs. 3 vornimmt,
@@ -931,7 +876,7 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 § 70. Durch dieses Bundesgesetz wird das Bundesgesetz gegen den unlauteren Wettbewerb, BGBI. Nr. 448/1984, nicht berührt.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40111508","since":"2009-11-18"} -->
+<!-- {"label":"§ 71","id":"NOR40152215","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **Bezugnahme auf Rechtsvorschriften**
 § 71. (1) Durch dieses Bundesgesetz werden folgende Rechtsvorschriften der Europäischen Gemeinschaft umgesetzt oder durchgeführt:
@@ -945,7 +890,7 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 - 8. Verordnung (EG) Nr. 607/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 hinsichtlich der geschützten Ursprungsbezeichnungen und geografischen Angaben, der traditionellen Begriffe sowie der Kennzeichnung und Aufmachung bestimmter Weinbauerzeugnisse, ABl. Nr. L 193 vom 6.6.2009 S. 1.
 (2) Soweit in diesem Bundesgesetz auf andere Rechtsvorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Folgende unmittelbar anwendbare Rechtsvorschriften sind, soweit sie den Anwendungsbereich dieses Bundesgesetzes betreffen, im Rahmen dieses Bundesgesetzes zu vollziehen:
-- 1. Verordnung (EG) Nr. 466/2001 zur Festsetzung der Höchstgehalte für Kontaminanten in Lebensmitteln, ABl. Nr. L 77 vom 16.3.2009 S. 1;
+- 1. Verordnung (EG) Nr. 1881/2006 zur Festsetzung der Höchstgehalte für bestimmte Kontaminanten in Lebensmitteln, ABl. Nr. L 364 vom 20.12.2006 S. 5;
 - 2. Verordnung (EG) Nr. 178/2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit, ABl. Nr. L 31 vom 1.2.2002 S. 1;
 - 3. Verordnung (EG) Nr. 852/2004 über Lebensmittelhygiene, ABl. Nr. L 226 vom 25.6.2004 S. 3;
 - 4. Verordnung (EG) Nr. 882/2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz, ABl. Nr. L 165 vom 30.4.2004 S. 1;
@@ -969,8 +914,9 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 § 73. Sofern in diesem Bundesgesetz nicht ausdrücklich anderes bestimmt ist, ist mit seiner Vollziehung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, in Angelegenheiten jedoch, die den Wirkungsbereich eines anderen Bundesministers betreffen, dieser Bundesminister betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40125931","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 74","id":"NOR40152410","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 74. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Weingesetz 1999 über den Verkehr mit Wein und Obstwein (Weingesetz 1999), BGBl. I Nr. 141/1999, mit Ausnahme der Verfassungsbestimmung des § 29 (Mengenbeschränkung), außer Kraft.
 (2) § 9 Abs. 1 Z 3, § 11 Abs. 2 Einleitungsteil, § 16 Abs. 2, § 21 Abs. 1 erster Satz, § 34 Abs. 1, § 46 Abs. 1 Z 6 und 7, § 57 Abs. 1 Z 8, § 61 Abs. 1 Z 4, § 67 Abs. 4 sowie § 74 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(4) § 71 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2013 tritt mit 13. Dezember 2014 in Kraft.
