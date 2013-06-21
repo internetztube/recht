@@ -550,11 +550,27 @@ C. Militärisches Luftfahrtpersonal.
 von Militärluftfahrt-Personalausweisen zu erlassen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40099366","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
+<!-- {"label":"§ 57a","id":"NOR40151585","since":"2013-06-21","amended_by":"BGBl. I Nr. 108/2013"} -->
 
 **D. Gemeinschaftsrechtliche Bestimmungen**
-§ 57a. (1) Soweit Bestimmungen über die Erteilung, die Untersagung der Ausübung und den Widerruf einer Erlaubnis für sonstiges ziviles Luftfahrtpersonal oder einer Ausbildungsbewilligung für sonstiges ziviles Luftfahrtpersonal in der Verordnung (EG) Nr. 216/2008 und in der Verordnung (EG) Nr. 2042/2003 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH. Die Bestimmungen über die Prüfungskommissionen gemäß § 37 Abs. 1 und 3, § 38 und § 39 sind sinngemäß anzuwenden
-(2) Soweit für die Anwendung der gemeinschaftsrechtlichen Bestimmungen gemäß Abs. 1 nationale Übergangsbestimmungen zulässig sind, sind diese vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt mit Verordnung festzulegen.
+**Unionsrechtliche Bestimmungen**
+§ 57a. (1) Soweit Bestimmungen in Bezug auf Zivilluftfahrer und sonstiges ziviles Luftfahrtpersonal in der Verordnung (EG) Nr. 216/2008 sowie in der Verordnung (EG) Nr. 2042/2003, in der Verordnung (EU) Nr. 1178/2011, in der Verordnung (EU) Nr. 805/2011 zur Festlegung detaillierter Vorschriften für Fluglotsenlizenzen und bestimmte Zeugnisse gemäß der Verordnung (EG) Nr. 216/2008, ABl. Nr. L 206 vom 11.08.2011 S. 21, und in anderen unionsrechtlichen Durchführungsverordnungen zur Verordnung (EG) Nr. 216/2008 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Die Bestimmungen über die Prüfungskommissionen gemäß § 37 Abs. 1 und 3, § 38 und § 39 sind in Bezug auf freigabeberechtigtes Personal sinngemäß anzuwenden.
+(2) Soweit für die Anwendung der unionsrechtlichen Bestimmungen gemäß Abs. 1 nationale Übergangsbestimmungen zulässig sind, sind diese vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt mit Verordnung festzulegen.
+(3) Zuständige nationale Behörde im Sinne der in Abs. 1 genannten unionsrechtlichen Bestimmungen ist, sofern in den Abs. 4 und 5 nichts anderes bestimmt ist, die Austro Control GmbH. In Bezug auf die Leichtluftfahrzeug-Pilotenlizenzen für Flugzeuge (LAPL(A)) und für Hubschrauber (LAPL(H)) sowie die diesbezüglichen Ausbildungsorganisationen und das diesbezügliche Prüfungswesen ist zuständige nationale Behörde gemäß der Verordnung (EU) Nr. 1178/2011 die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde.
+(4) Zuständige nationale Behörde in Bezug auf Ausbildungsorganisationen gemäß der Verordnung (EU) Nr. 805/2011 ist der Bundesminister für Verkehr, Innovation und Technologie. Die Bestimmungen des § 141 Abs. 2 und 3 sind sinngemäß anzuwenden, wobei der Bundesminister für Verkehr, Innovation und Technologie zur Durchführung der Aufsicht auch qualifizierte Stellen gemäß § 120d Abs. 2 beauftragen kann.
+(5) Zuständige nationale Behörde gemäß der Verordnung (EU) Nr. 1178/2011 ist der Österreichische Aero Club in Bezug auf
+- 1. Leichtluftfahrzeug-Pilotenlizenzen für Segelflugzeuge – LAPL(S),
+- 2. Leichtluftfahrzeug-Pilotenlizenzen für Ballone – LAPL(B)
+- 3. Segelflugpilotenlizenzen (SPL),
+- 4. Ballonpilotenlizenzen (BPL) und
+- 5. Ausbildungsorganisationen (ATO) sowie das Prüfungswesen für die in Z 1 bis 4 genannten Lizenzen.
+(6) Die gemäß Abs. 5 zuständige nationale Behörde ist im Rahmen der Amtshilfe berechtigt, die zur Durchführung ihrer gesetzlichen Aufgaben erforderlichen Auskünfte einzuholen und hat auf Verlangen den Organen des Bundes, der Länder und der Gemeinden sowie der Austro Control GmbH Auskünfte zu erteilen.
+
+## § 57b
+<!-- {"label":"§ 57b","id":"NOR40151663","since":"2013-06-21","amended_by":"BGBl. I Nr. 108/2013"} -->
+
+**Zivilluftfahrtpersonal-Hinweise und Zivilluftfahrtpersonal-Anweisungen**
+§ 57b. Der Bundesminister für Verkehr, Innovation und Technologie kann mit Verordnung festlegen, ob und inwieweit die jeweils zuständige Behörde die zur Vollziehung der nationalen und unionsrechtlichen Bestimmungen über ziviles Luftfahrtpersonal und die Schulung von zivilem Luftfahrtpersonal erforderlichen allgemeinen Hinweise (Zivilluftfahrtpersonal-Hinweise) oder Anweisungen (Zivilluftfahrtpersonal-Anweisungen) vorzuschreiben bzw. zu veröffentlichen hat. Diese Hinweise bzw. Anweisungen sind in luftfahrtüblicher Weise zu veröffentlichen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40099367","since":"2008-06-27","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -1234,18 +1250,19 @@ A. Flugsicherung.
 (2) Den durch die Vorarbeiten verursachten Schaden hat der Bund dem Grundeigentümer zu ersetzen. Wird eine Einigung über die Entschädigung nicht erzielt, so entscheidet das Gericht im Verfahren außer Streitsachen. Entschädigungsansprüche sind spätestens drei Monate nach dem Tage geltend zu machen, an dem der gemäß Abs. 1 zuständige Bundesminister dem Grundeigentümer die Beendigung der Vorarbeiten nachweislich zur Kenntnis gebracht hat.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40099469","since":"2008-06-27","amended_by":"BGBl. I Nr. 83/2008"} -->
+<!-- {"label":"§ 124","id":"NOR40151624","since":"2013-06-21","amended_by":"BGBl. I Nr. 108/2013"} -->
 
 **B. Verhalten im Luftverkehr.**
-**Luftverkehrsregeln**
+| Luftverkehrsregeln |
 § 124. (1) Im Luftverkehr ist jedermann verpflichtet, mit der zur Wahrung der Ordnung und Sicherheit erforderlichen Vorsicht, Aufmerksamkeit und Rücksichtnahme vorzugehen.
-(2) Das Bundesministerium für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf eine sichere und rasche Abwicklung des Luftverkehrs und zur Abwehr der der Allgemeinheit aus dem Luftverkehr drohenden Gefahren die in § 119 bezeichneten Aufgaben der Flugsicherung und das Verhalten im Luftverkehr, insbesondere
-- a) die Bewegungen der Luftfahrzeuge im Luftraum und am Boden,
-- b) die beim Flug einzuhaltenden Flughöhen,
-- c) die anzuwendenden Signale und Zeichen durch Verordnung zu regeln.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat vor der Erlassung der in Abs. 2 bezeichneten Verordnung das Einvernehmen herzustellen:
-- a) mit dem Bundesministerium für Landesverteidigung, soweit es sich nicht um Bestimmungen handelt, die zur Sicherung der internationalen Zivilluftfahrt erforderlich sind,
-- b) mit dem Bundesministerium für Unterricht hinsichtlich der Angelegenheiten des Flugwetterdienstes (§ 119 lit. d), wenn diese mit dem sonstigen Wetterdienst im Zusammenhang stehen.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf eine sichere und rasche Abwicklung des Luftverkehrs und zur Abwehr der der Allgemeinheit aus dem Luftverkehr drohenden Gefahren die in § 119 bezeichneten Aufgaben der Flugsicherung und das Verhalten im Luftverkehr, insbesondere
+- 1. die Bewegungen der Luftfahrzeuge im Luftraum und am Boden,
+- 2. die beim Flug einzuhaltenden Flughöhen sowie
+- 3. die anzuwendenden Signale und Zeichen
+durch Verordnung zu regeln. Soweit unionsrechtliche Bestimmungen über gemeinsame Luftverkehrsregeln in der Durchführungsverordnung (EU) Nr. 923/2012 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH. Die auf Grund dieser Bestimmungen zulässigen nationalen Übergangsbestimmungen und begleitenden oder ausführenden Regelungen können vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt mit Verordnung festgelegt werden.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat vor der Erlassung der in Abs. 2 bezeichneten Verordnung das Einvernehmen herzustellen
+- 1. mit dem Bundesminister für Landesverteidigung und Sport, soweit es sich nicht um Bestimmungen handelt, die zur Sicherung der internationalen Zivilluftfahrt erforderlich sind,
+- 2. mit dem Bundesminister für Wissenschaft und Forschung hinsichtlich der Angelegenheiten des Flugwetterdienstes (§ 119 Abs. 2 lit. c), wenn diese mit dem sonstigen Wetterdienst im Zusammenhang stehen.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40099471","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -1303,7 +1320,7 @@ A. Flugsicherung.
 (3) Ausnahmebewilligungen von den Verboten gemäß Abs. 1 und von den Beschränkungen gemäß Abs. 2 sind vom Bundesminister für Landesverteidigung zu erteilen, wenn militärische Interessen nicht entgegenstehen; sie sind insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies unter Bedachtnahme auf die Interessen der militärischen Landesverteidigung erforderlich ist. Diese Bewilligungen gelten als erteilt, sofern sie nicht innerhalb von sechs Wochen ab dem Einlangen des Antrages versagt werden.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40099479","since":"2008-07-01","amended_by":"BGBl. I Nr. 83/2008"} -->
+<!-- {"label":"§ 131","id":"NOR40151628","since":"2013-06-21","amended_by":"BGBl. I Nr. 108/2013"} -->
 
 C. Betrieb von Zivilluftfahrzeugen.
 | Betriebsvorschriften |
@@ -1316,14 +1333,18 @@ C. Betrieb von Zivilluftfahrzeugen.
 - 5. die Betriebssicherheitsgrenzen für Luftfahrzeuge (Leistungskategorien),
 - 6. die Berücksichtigung von Masse und Schwerpunktlage der Luftfahrzeuge,
 - 7. die besondere Ausrüstung der Luftfahrzeuge bei Ambulanz- und Rettungsflügen, bei Flügen über Wasser und unerschlossenen Gebieten sowie bei Höhenflügen und bei Verwendung in Luftverkehrsunternehmen,
-- 8. die Ausrüstung mit Flug- und Navigationsinstrumenten bei Sicht , Instrumenten- und Nachtflügen,
+- 8. die Ausrüstung mit Flug- und Navigationsinstrumenten bei Sicht-, Instrumenten- und Nachtflügen,
 - 9. die Funkausrüstung der Luftfahrzeuge,
 - 10. die Instandhaltung der Luftfahrzeuge,
 - 11. die maximalen Einsatzzeiten und die minimalen Ruhezeiten für die Besatzung,
-- 12. die erforderlichen Handbücher und sonstigen Unterlagen sowie die Meldungen an die Luftfahrtbehörde und
-- 13. die zur Vermeidung von rechtswidrigen Eingriffen zu treffenden Maßnahmen.
+- 12. die erforderlichen Handbücher und sonstigen Unterlagen sowie die Meldungen an die Luftfahrtbehörde,
+- 13. ob und unter welchen Voraussetzungen die Austro Control GmbH oder eine auf Grund einer Übertragung gemäß § 140b zuständige Behörde allgemeine im Interesse der Sicherheit der Luftfahrt erforderliche oder tunliche Anweisungen oder Hinweise (Betriebstüchtigkeitsanweisungen oder Betriebstüchtigkeitshinweise) im Hinblick auf den sicheren Betrieb von Zivilluftfahrzeugen in luftfahrtüblicher Weise vorzuschreiben bzw. zu veröffentlichen hat und
+- 14. die zur Vermeidung von rechtswidrigen Eingriffen zu treffenden Maßnahmen.
 (3) Zuständige Luftfahrtbehörde zur Vollziehung der gemäß Abs. 2 erlassenen Bestimmungen ist die Austro Control GmbH.
-(4) Die Bestimmungen gemäß Abs. 2 sind insoweit nicht anzuwenden, als Betriebsvorschriften in der Verordnung (EG) Nr. 3922/91 zur Harmonisierung der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt, ABl. Nr. L 373 vom 31.12.1991 S. 4, in der Fassung der Verordnung (EG) Nr. 8/2008, ABl. Nr. L 10 vom 12.1.2008 S. 1, geregelt sind. Zuständige Luftfahrtbehörde im Sinne dieser Bestimmungen ist die Austro Control GmbH.
+(4) Soweit Bestimmungen über den Betrieb von Zivilluftfahrzeugen, die Erteilung, die Aufrechterhaltung, die Änderung, die Einschränkung, die Aussetzung, die Ungültigkeit oder den Widerruf eines Luftverkehrsbetreiberzeugnisses oder von Sondergenehmigungen oder Autorisierungen sowie die Abgabe von Erklärungen über die Befähigung in der Verordnung (EG) Nr. 3922/91 zur Harmonisierung der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt, ABl. Nr. L 373 vom 31.12.1991 S. 4, oder in der Verordnung (EG) Nr. 216/2008 sowie in der Verordnung (EU) Nr. 965/2012 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf den Flugbetrieb gemäß der Verordnung (EG) Nr. 216/2008, ABl. Nr. L 296 vom 25.10.2012 S. 1, und in anderen unionsrechtlichen Durchführungsverordnungen zur Verordnung (EG) Nr. 216/2008 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH.
+(5) Werden die Voraussetzungen, die für die Ausstellung eines Luftverkehrsbetreiberzeugnisses oder zu dessen Aufrechterhaltung erforderlich sind, nicht oder nicht mehr erfüllt und wird der Mangel nicht innerhalb der von der Austro Control GmbH festgesetzten Frist behoben, hat die Austro Control GmbH mit Bescheid von Amts wegen festzustellen, dass das Luftverkehrsbetreiberzeugnis ungültig ist. Gleichzeitig ist die Rückgabe des Luftverkehrsbetreiberzeugnisses vorzuschreiben. Werden lediglich die Voraussetzungen für eine bestimmte Einsatzart bzw. Sondergenehmigung oder Autorisierung nicht mehr erfüllt, kann die Austro Control GmbH unter Beachtung des Interesses der Sicherheit der Luftfahrt feststellen, dass das Luftverkehrsbetreiberzeugnis nur im Hinblick auf diese Einsatzart bzw. Sondergenehmigung oder Autorisierung ungültig ist.
+(6) Wird im Falle einer fehlenden oder nicht bzw. nicht mehr ordnungsgemäßen Erklärung der Befähigung im Sinne der Verordnung (EG) Nr. 216/2008 und der Verordnung (EU) Nr. 965/2012 der Mangel nicht innerhalb der von der Austro Control GmbH festgesetzten Frist behoben, hat die Austro Control GmbH mit Bescheid von Amts wegen festzustellen, dass das Luftfahrzeug nicht verwendet werden darf. Gleichzeitig ist die Rückgabe der ausgestellten Urkunden (§ 12) vorzuschreiben. Werden lediglich die Voraussetzungen für eine bestimmte Einsatzart bzw. Sondergenehmigung oder Autorisierung nicht mehr erfüllt, kann die Austro Control GmbH unter Beachtung des Interesses der Sicherheit der Luftfahrt feststellen, dass das Luftfahrzeug nur im Hinblick auf diese Einsatzart bzw. Sondergenehmigung oder Autorisierung nicht verwendet werden darf.
+(7) Soweit für die Anwendung der unionsrechtlichen Bestimmungen gemäß Abs. 4 nationale Übergangsbestimmungen zulässig sind, sind diese vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt mit Verordnung festzulegen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40099480","since":"2008-06-27","amended_by":"BGBl. I Nr. 83/2008"} -->
@@ -1823,7 +1844,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann durch Verordnung im Interesse der sicheren, geordneten und flüssigen Abwicklung des Flugverkehrs die Bekanntmachung von Anordnungen durch Lichtsignale und Bodensignale udgl. festlegen.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40152019","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 173","id":"NOR40152261","since":"2013-06-21","amended_by":"BGBl. I Nr. 108/2013"} -->
 
 **In- und Außerkrafttreten**
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -1864,6 +1885,11 @@ Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 
 (34) § 134a, § 140d sowie § 169 Abs. 1, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (35) § 145b Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2012 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und gilt für Vorhaben, die bis spätestens 31.12.2022 eingereicht werden.
 (36) Die §§ 120c Abs. 1, § 140 samt Überschrift und § 140b Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013, treten mit 1. Jänner 2014 in Kraft.
+(37) Die Bezeichnung und Überschrift vor § 1, § 5, § 7 Abs. 1, 3 und 5, § 8, § 9 Abs. 2, 5 und 6, § 10 Abs. 1 bis 3, § 10a samt Überschrift, § 12 Abs. 4 und 5, § 15 Abs. 1 und 2, § 16 Abs. 2 und 5, § 18 Abs. 1, § 20 Abs. 3 und 4, § 21 Abs. 1, die Bezeichnung und Überschrift vor § 22, die Bezeichnung und Überschrift vor § 24a, § 24a samt Überschrift, § 24b Abs. 1 und Abs. 2, die Bezeichnungen und Überschriften vor § 25, § 26, § 31, § 33 Abs. 1, 4 und 5, § 34, § 35, die Bezeichnung und Überschrift vor § 44, § 44 Abs. 2 bis 6, § 46 Abs. 1, § 48 samt Überschrift, § 52 Abs. 2, die Bezeichnung und Überschrift vor § 53, die Bezeichnung und Überschrift vor § 57a, die Bezeichnungen und Überschriften vor § 58, § 58 Abs. 2 und 3, § 59, die Bezeichnung und Überschrift vor § 63, § 72 Abs. 2, die Überschrift zu § 74, § 74 Abs. 5 bis 7, § 75 Abs. 1 und 2, § 78, die Bezeichnung und Überschrift vor § 81, § 84 Abs. 1, § 84 Abs. 3, die Bezeichnung und Überschrift vor § 85, § 85, § 87, § 91a Abs. 7, § 91b samt Überschrift, § 92 Abs. 1, § 93 Abs. 2, § 94 Abs. 1 und 2, § 95 Abs. 2, § 95a samt Überschrift, § 96 Abs. 1, § 96a Abs. 4, die Bezeichnung und Überschrift vor § 97, die Bezeichnungen und Überschriften vor § 101, § 101, § 102 Abs. 1, 2 und 4, § 103 Abs. 1, § 106, § 107 Abs. 2, § 108 Abs. 1 und 3, § 110, § 111 samt Überschrift, § 112, § 113, die Bezeichnung und Überschrift vor § 116, die Bezeichnungen und Überschriften vor § 119, § 119 Abs. 2, § 120 Abs. 1 und 6, § 120a Abs. 1 und 2, § 120b Abs. 4, § 120c Abs. 1 und 2, § 120d samt Überschrift, § 120e Abs. 1, 2, 4 und 5, § 121a, § 122 Abs. 1 und Abs. 4a, die Bezeichnung und Überschrift vor § 124, § 125 Abs. 2, § 128 samt Überschrift, die Bezeichnung und Überschrift vor § 131, § 132a samt Überschrift, die Bezeichnung und Überschrift vor § 134a, § 134a, die Bezeichnung und Überschrift vor § 135, § 136, die Bezeichnung und Überschrift vor § 139, § 139, § 140b Abs. 1, 3a und 5, die Überschrift zu 140c, § 141 Abs. 1, 2, 4 und 5, § 141a, § 142 Abs. 1, § 145 Abs. 4, die Gliederungsbezeichnung nach § 145b, die Überschrift zu § 146, § 151 Abs. 1, § 156, § 160 Abs. 1, § 164 Abs. 2, § 165 Abs. 1, § 168 Abs. 2, die Gliederungsbezeichnung vor § 169, § 169 Abs. 1, § 171 Abs. 1, § 171a samt Überschrift, die Bezeichnung und Überschrift vor § 172, § 172a Abs. 1 und 2, § 172b samt Überschrift, § 173 Abs. 31 sowie § 174a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2013 treten mit 1. Oktober 2013 in Kraft. § 57a samt Überschrift, § 57b samt Überschrift, § 124 Abs. 2 und 3 und § 131 Abs. 2 und 4 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2013 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
+(38) Das Inhaltsverzeichnis, § 2, § 4 Abs. 1, die Bezeichnungen und Überschriften vor § 11, § 11 Abs. 1, § 22 Abs. 1, § 130 Abs. 1 und 2, der 4. Abschnitt nach § 24b, § 80b samt Überschrift und § 140 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2013 treten mit 1. Jänner 2014 in Kraft.
+(39) § 45 samt Überschrift, § 51 samt Überschrift und § 91c treten mit Ablauf des 30. September 2013 außer Kraft. § 129 samt Überschrift tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
+(40) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2013 dürfen bereits vor dem 1. Oktober 2013 bzw. vor dem 1. Jänner 2014 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
+(41) Bewilligungen gemäß § 129, die vor dem 1. Jänner 2014 erteilt worden sind, bleiben bis zur Erteilung einer Bewilligung gemäß § 24c oder § 24f, längstens jedoch bis zum Ablauf der jeweiligen Befristung oder im Falle einer unbefristet erteilten Bewilligung bis zum 31. Dezember 2014 aufrecht. Verordnungen gemäß § 85 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 108/2013 gelten als Verordnungen gemäß § 85 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2013.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40044263","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
