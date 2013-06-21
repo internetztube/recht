@@ -13,10 +13,10 @@ language_status: "official"
 # Agrarkontrollgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40124469","since":"2011-06-30"} -->
+<!-- {"label":"§ 1","id":"NOR40151962","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **Ziel des Gesetzes und Aufgabenwahrnehmung**
-§ 1. Zur Sicherstellung einer effizienten Kontrolle unter Nutzung von Synergieeffekten sind zur Bündelung der Kontrolle die gemäß der Kraftstoffverordnung 1999 durchzuführenden Kontrollaufgaben für den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft von der Agrarmarkt Austria (AMA) wahrzunehmen.
+§ 1. Zur Sicherstellung einer effizienten Kontrolle unter Nutzung von Synergieeffekten sind zur Bündelung der Kontrolle die gemäß der Kraftstoffverordnung 2012 durchzuführenden Kontrollaufgaben für den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft von der Agrarmarkt Austria (AMA) wahrzunehmen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40124470","since":"2011-06-30"} -->
