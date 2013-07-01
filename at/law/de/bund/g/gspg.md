@@ -653,7 +653,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 - 7. in Ermittlungs- und Verwaltungsverfahren nach §§ 52 bis 54.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40143648","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 52","id":"NOR40149194","since":"2013-07-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde in den Fällen der Z 1 mit einer Geldstrafe von bis zu 40 000 Euro und in den Fällen der Z 2 bis 11 mit bis zu 22 000 Euro zu bestrafen,
@@ -671,7 +671,7 @@ so hat der Konzessionär unverzüglich die Behörde (Geldwäschemeldestelle (§ 
 (2) Werden in Zusammenhang mit der Teilnahme an Ausspielungen vermögenswerte Leistungen für ein Spiel von über 10 Euro von Spielern oder anderen geleistet, so handelt es sich nicht mehr um geringe Beträge und tritt insoweit eine allfällige Strafbarkeit nach diesem Bundesgesetz hinter eine allfällige Strafbarkeit nach § 168 StGB zurück. Die Befugnisse der Organe der öffentlichen Aufsicht gemäß § 50 Abs. 2 sowie die Befugnisse im Rahmen der behördlichen Sicherungsmaßnahmen nach §§ 53, 54 und 56a bleiben davon unberührt.
 (3) Werden Verwaltungsübertretungen nach Abs. 1 nicht im Inland begangen, gelten sie als an jenem Ort begangen, von dem aus die Teilnahme im Inland erfolgt. Gegenstände, mit deren Hilfe eine verbotene Ausspielung im Sinne des § 2 Abs. 4 durchgeführt oder auf andere Weise in das Glücksspielmonopol des Bundes eingegriffen wird, unterliegen, sofern sie nicht gemäß § 54 einzuziehen sind, dem Verfall.
 (4) Die Teilnahme an Elektronischen Lotterien, für die keine Konzession des Bundesministers für Finanzen erteilt wurde, ist strafbar, wenn die erforderlichen Einsätze vom Inland aus geleistet werden. Der Verstoß gegen dieses Verbot wird bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 7 500 Euro, ansonsten mit einer Geldstrafe bis zu 1 500 Euro geahndet.
-(5) Die Verjährungsfrist (§ 31 Abs. 2 VStG) für Verwaltungsübertretungen gemäß Abs. 1 beträgt ein Jahr.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 70/2013)
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR40119845","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
