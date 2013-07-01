@@ -1347,11 +1347,11 @@ Befugnisse in Angelegenheiten, die ausschließlich die Interessen einer im Betri
 Beratungs- und Informationsrechte der Konzernvertretung richten sich an die Konzernleitung bzw. an die Unternehmensleitung des in Österreich herrschenden Unternehmens. Von der Konzernvertretung abgeschlossene Betriebsvereinbarungen sind für jene Unternehmen verbindlich, deren Leitungen der Vereinbarung beigetreten sind.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12097089","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 114","id":"NOR40149309","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Kompetenzübertragung**
-§ 114. (1) Der Betriebsrat und der Betriebsausschuß können dem Zentralbetriebsrat mit dessen Zustimmung die Ausübung ihrer Befugnisse für einzelne Fälle oder für bestimmte Angelegenheiten übertragen.
-(2) In Angelegenheiten nach §§ 96, 96a und 97, die die Interessen der Arbeitnehmer mehr als eines Unternehmens betreffen und in denen eine einheitliche Vorgangsweise des Konzerns, insbesondere durch Konzernrichtlinien, erfolgt, kann der Zentralbetriebsrat der Konzernvertretung mit deren Zustimmung die Ausübung seiner eigenen und ihm übertragenen Befugnisse übertragen, soweit derartige Angelegenheiten nicht ohnedies gemäß § 113 Abs. 5 in die Zuständigkeit der Konzernvertretung fallen. Besteht kein Zentralbetriebsrat, so kann der Betriebsrat (Betriebsausschuß) eine derartige Kompetenzübertragung vornehmen.
+§ 114. (1) Der Betriebsrat und der Betriebsausschuß können dem Zentralbetriebsrat mit dessen Zustimmung die Ausübung ihrer Befugnisse für einzelne Fälle oder für bestimmte Angelegenheiten übertragen. Die Übertragung kann jederzeit, hinsichtlich in Behandlung stehender Angelegenheiten jedoch nur aus wichtigem Grund, widerrufen werden.
+(2) In Angelegenheiten nach §§ 96, 96a und 97, die die Interessen der Arbeitnehmer mehr als eines Unternehmens betreffen und in denen eine einheitliche Vorgangsweise des Konzerns, insbesondere durch Konzernrichtlinien, erfolgt, kann der Zentralbetriebsrat der Konzernvertretung mit deren Zustimmung die Ausübung seiner eigenen und ihm übertragenen Befugnisse übertragen, soweit derartige Angelegenheiten nicht ohnedies gemäß § 113 Abs. 5 in die Zuständigkeit der Konzernvertretung fallen. Besteht kein Zentralbetriebsrat, so kann der Betriebsrat (Betriebsausschuß) eine derartige Kompetenzübertragung vornehmen. Die Übertragung kann gemäß Abs. 1 widerrufen werden.
 (3) Die Konzernvertretung kann übertragene Befugnisse nur ausüben, wenn eine Kompetenzübertragung durch zumindest zwei Zentralbetriebsräte (Betriebsausschüsse, Betriebsräte) erfolgt ist.
 (4) Beschlüsse im Sinne der Abs. 1 und 2 sind dem Betriebsinhaber umgehend mitzuteilen und erlangen erst mit der Verständigung Rechtswirksamkeit.
 
