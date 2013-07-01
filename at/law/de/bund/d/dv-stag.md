@@ -330,12 +330,12 @@ language_status: "official"
 § 30. Soweit Register, Verzeichnisse und sonstige Hilfseinrichtungen mit Hilfe automationsunterstützter Datenverarbeitung geführt werden, kann das Bundesministerium für Justiz nach Maßgabe der Erfordernisse Abweichungen von den Regelungen dieses Abschnitts verfügen.
 
 ## Art. 1 § 30a
-<!-- {"label":"Art. 1 § 30a","id":"NOR40094371","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 30a","id":"NOR40153488","since":"2013-07-01","amended_by":"BGBl. II Nr. 204/2013"} -->
 
 **Revisoren bei der Staatsanwaltschaft**
 § 30a. (1) Die Revisoren haben Gebührenanträge von Sachverständigen und Dolmetschern, die im Ermittlungsverfahren durch die Staatsanwaltschaft bestellt wurden, zu prüfen und sich binnen vorgegebener Frist dazu zu äußern. Übersteigt die Höhe der beantragten Gebühr den tatsächlich zustehenden Betrag, so sind fristgerecht Einwendungen zu erheben (§ 52 Gebührenanspruchsgesetz 1975). Andernfalls ist eine zustimmende Äußerung abzugeben oder schon vor Fristablauf auf Einwendungen zu verzichten.
 (2) Den Revisoren sind Ausfertigungen oder Ablichtungen jener Aktenteile zu übermitteln, die für die Prüfung der Höhe der geltend gemachten Gebühren oder Kosten erforderlich sind; über Verlangen ist ihnen die Einsicht in den Ermittlungsakt, ausgenommen Verschlusssachen und Aktenteile, die die Staatsanwaltschaft ausdrücklich von der Akteneinsicht ausgenommen hat, zu gewähren.
-(3) Jeder Revisor hat bis zum 31. März einen Bericht über seine Wahrnehmungen anlässlich seiner Prüfungstätigkeit nach Abs. 1 im abgelaufenen Jahr auf dem Dienstweg an den Leiter der Oberstaatsanwaltschaft zu erstatten; dieser trifft die erforderlichen Anordnungen, um die wahrgenommenen Mängel zu beseitigen.
+(3) Die Präsidentin oder der Präsident des Oberlandesgerichts informiert bis zum 31. März des folgenden Jahres die Oberstaatsanwaltschaft am Sitz des Oberlandesgerichts über die während des vorangegangenen Kalenderjahrs von den Revisorinnen und Revisoren anlässlich ihrer Prüfungstätigkeit bei den Staatsanwaltschaften gemachten Wahrnehmungen. Die Leiterin oder der Leiter der Oberstaatsanwaltschaft trifft die erforderlichen Anordnungen, um die wahrgenommenen Mängel zu beseitigen.
 
 ## Art. 1 § 30b
 <!-- {"label":"Art. 1 § 30b","id":"NOR40094373","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
