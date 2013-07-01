@@ -1,0 +1,145 @@
+---
+title: "Produktenbörsegesetz"
+short: "Produktenbörsegesetz"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 104/2013"
+source_id: "20008466"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Produktenbörsegesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40152299","since":"2013-07-01"} -->
+
+**Organisation und Aufgaben**
+§ 1. (1) Die Börse für landwirtschaftliche Produkte in Wien („Produktenbörse“) ist eine auf Selbstverwaltung beruhende juristische Person öffentlichen Rechts, der folgende Aufgaben zukommen:
+- 1. die Marktbeobachtung, Preisermittlung und -notierung bei landwirtschaftlichen Produkten,
+- 2. die Abhaltung von Börseversammlungen,
+- 3. die Festlegung von Usancen für den Geschäftsverkehr,
+- 4. die Erstattung von Gutachten und
+- 5. die Ausübung der Schiedsgerichtsbarkeit.
+(2) Vom Börsehandel umfasst sind landwirtschaftliche Produkte. Als Börsegeschäfte gelten jene Geschäfte, die im Börsesaal während der Börsezeit über solche Produkte geschlossen werden, welche an der Produktenbörse gehandelt werden dürfen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40152300","since":"2013-07-01"} -->
+
+**Organe**
+§ 2. (1) Die Organe der Produktenbörse sind
+- 1. die Börsekammer und deren Ausschüsse,
+- 2. der Präsident und
+- 3. das Präsidium.
+(2) Die Börsekammer besteht aus Börseräten. Das Amt des Börserats ist ein unbesoldetes Ehrenamt und persönlich auszuüben. Zur Besorgung einzelner Aufgaben kann die Börsekammer Ausschüsse einsetzen.
+(3) Die Börsekammer ist zuständig für:
+- 1. die Erlassung der Geschäftsordnung und deren Änderung,
+- 2. die Wahl des Präsidenten und der Vizepräsidenten, Ausschussmitglieder, Kassenverwalter und Rechnungsprüfer,
+- 3. die Abberufung von Börseräten,
+- 4. die Erlassung der Usancen für den Geschäftsverkehr,
+- 5. die Bestellung und Enthebung von Börsesensalen und anderen Vermittlern,
+- 6. die Verwaltung des Börsevermögen und
+- 7. die Erlassung der Dienst- und Bezugsordnung für das Personal der Produktenbörse.
+(4) Der Präsident leitet die Produktenbörse und vertritt sie nach außen. Er entscheidet in allen Angelegenheiten, die nicht der Börsekammer oder ihren Ausschüssen vorbehalten sind. Im Verhinderungsfall wird der Präsident durch einen der Vizepräsidenten gemäß ihrer Reihung vertreten.
+(5) Das Präsidium wird von der Börsekammer gewählt. Es besteht aus dem Präsidenten, dem ersten, zweiten und dritten Vizepräsidenten und dem Kassenverwalter und berät den Präsidenten bei seinen Entscheidungen; in außerordentlichen Angelegenheiten hat der Präsident das Präsidium zu konsultieren. Den Beratungen des Präsidiums ist der Präsident des Schiedsrichterkollegiums beizuziehen.
+(6) Die Bürogeschäfte der Produktenbörse werden durch das Sekretariat (Börsesekretär) besorgt. Mit der zusammenfassenden Behandlung der Geschäfte der Produktenbörse kann ein Generalsekretär betraut werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40152301","since":"2013-07-01"} -->
+
+**Schiedsgerichte**
+§ 3. (1) Die Ausübung der Schiedsgerichtsbarkeit erfolgt durch Schiedsgerichte. Die Schiedsgerichtsordnung hat Bestimmungen über die Zusammensetzung der Schiedsgerichte sowie das Verfahren vor den Schiedsgerichten zu enthalten und ist durch Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Justiz zu erlassen.
+(2) Die Funktion des Schiedsrichters ist ein unbesoldetes Ehrenamt und persönlich auszuüben. Die Funktionsperiode der Schiedsrichter dauert vier Jahre; die mehrmalige Ausübung der Funktion ist zulässig. Die Gesamtheit der Schiedsrichter bildet das Schiedsrichterkollegium. Bei der Bestellung des Schiedsrichterkollegiums ist auf eine fachliche Ausgewogenheit zwischen Sachverständigen aus den landwirtschaftlichen und wirtschaftlichen Bereichen Bedacht zu nehmen. Die näheren Bestimmungen über die Bildung der Schiedsgerichte sind in der Schiedsgerichtsordnung festzulegen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40152302","since":"2013-07-01"} -->
+
+**Grundsätze des Börsebetriebs**
+§ 4. Die Produktenbörse hat die ihr durch dieses Bundesgesetz übertragenen Aufgaben unter Bedachtnahme auf das volkswirtschaftliche Interesse an einem funktionsfähigen Handel und auf die schutzwürdigen Interessen der Marktteilnehmer zu besorgen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40152303","since":"2013-07-01"} -->
+
+**Geschäftsordnung**
+§ 5. (1) Die Tätigkeiten der Produktenbörse werden auf Grundlage einer von der Börsekammer beschlossenen Geschäftsordnung durchgeführt, die vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu genehmigen ist.
+(2) Die Geschäftsordnung hat insbesondere zu regeln:
+- 1. die Geschäftsbereiche der Produktenbörse,
+- 2. die Voraussetzungen für die Börsemitgliedschaft und den Börsebesuch,
+- 3. die Rechte und Pflichten der Börsemitglieder und Börsebesucher,
+- 4. die Wahl bzw. Berufung und Zusammensetzung der Organe sowie deren Rechte, Pflichten und Funktionsdauer,
+- 5. die Erfordernisse für gültige Beschlussfassungen durch die Organe,
+- 6. die Bestimmungen für die Verwaltung und Verwendung des Börsevermögens,
+- 7. die Festlegung der Börsezeit und des Börseorts,
+- 8. die Regeln für den Börsehandel,
+- 9. die Gebühren für Tätigkeiten der Produktenbörse und
+- 10. die Bestimmungen über die Kundmachung der zu verlautbarenden Mitteilungen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40152304","since":"2013-07-01"} -->
+
+**Börsehandel**
+§ 6. (1) Der Handel an der Produktenbörse erfolgt direkt zwischen den Börsebesuchern oder durch Vermittlung von Sensalen oder hiezu von der Börsekammer berechtigten Personen. Soweit Sensale als Vermittler tätig werden, sind die Bestimmungen des Börsesensale-Gesetzes, BGBl. Nr. 3/1949, anzuwenden.
+(2) Der Börsehandel hat nach ausgewogenen und nach dem Prinzip der Gleichbehandlung aller Markteilnehmer entsprechenden Regeln abzulaufen. Es dürfen keine Geschäfte geschlossenen werden, die nur dem Schein oder der Benachteiligung Dritter dienen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40152305","since":"2013-07-01"} -->
+
+**Preisnotierung**
+§ 7. (1) An der Produktenbörse erfolgen durch den zuständigen Ausschuss der Börsekammer Notierungen der vom Börsehandel umfassten landwirtschaftlichen Produkte auf Grund von Preiserfahrungen aus Geschäftsabschlüssen seit der letzten Notierung an dieser Börse.
+(2) Die Produktenbörse hat unverzüglich für die Kundmachung der gemäß Abs. 1 ermittelten Preise in den Kursblättern zu sorgen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40152306","since":"2013-07-01"} -->
+
+**Amtliche Nachrichten**
+§ 8. Die Produktenbörse hat amtliche Nachrichten herauszugeben und diese in geeigneter Form den betroffenen Verkehrskreisen zugänglich zu machen. In den „Amtlichen Nachrichten der Produktenbörse“ sind insbesondere kundzumachen:
+- 1. die Geschäftsordnung,
+- 2. die Usancen für den Geschäftsverkehr,
+- 3. die Kursblätter und die Grundsätze des Preisermittlung und
+- 4. sonstige Kundmachungen aufgrund dieses Bundesgesetzes und den darauf beruhenden Verordnungen sowie aufgrund der Geschäftsordnung.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40152307","since":"2013-07-01"} -->
+
+**Aufsicht**
+§ 9. (1) Die Produktenbörse unterliegt der Aufsicht des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend, welche durch den Börsekommissär ausgeübt wird. Der Börsekommissär hat die Einhaltung der Bestimmungen dieses Bundesgesetzes zu überwachen.
+(2) Die Handelsaufsicht obliegt dem Präsidenten, der diese Aufgabe einem Mitglied des Präsidiums oder einem Mitglied der Börsekammer übertragen kann.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40152308","since":"2013-07-01"} -->
+
+**Börsekommissär**
+§ 10. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend den Börsekommissär und die erforderliche Anzahl von Stellvertretern zu bestellen. Sie sind in ihrer Funktion den Weisungen der Bundesminister unterworfen und können jederzeit abberufen werden.
+(2) Zum Zweck der Ausübung ihrer Aufsichtspflicht sind sie insbesondere berechtigt,
+- 1. an allen Sitzungen der Börsekammer und deren Ausschüsse, des Präsidiums und des Schiedsrichterkollegiums teilzunehmen,
+- 2. jederzeit von den Organen der Produktenbörse und Sensalen alle zur Wahrnehmung ihrer Aufsicht erforderlichen Auskünfte und Einsicht in Aufzeichnungen und Dokumente zu verlangen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40152309","since":"2013-07-01"} -->
+
+**Übergangs- und Schlussbestimmungen**
+§ 11. (1) Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+(2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Rechtsvorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(3) Die Produktenbörse tritt mit 1. Juli 2013 als Gesamtrechtsnachfolgerin in alle bestehenden Rechte und Pflichten der nach dem Gesetz vom 4. Jänner 1903, RGBl. Nr. 10/1903, genehmigten Börse für landwirtschaftliche Produkte in Wien ein.
+(4) Die Organe und Organwalter der Börse für landwirtschaftliche Produkte in Wien sowie die Börsekommissäre, die bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes tätig waren, führen bis zur ihrer Neubestellung ihre Tätigkeit fort.
+(5) Die Geschäftsordnung und die Usancen für den Geschäftsverkehr, die bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Geltung sind, sind bis zur deren Neuerlassung weiter anzuwenden.
+(6) Die derzeit geltende Schiedsgerichtsordnung der Börse für landwirtschaftliche Produkte in Wien, BGBl. II Nr. 347/2009, bleibt durch dieses Bundesgesetz unberührt.
+(7) Die Preisermittlung und -notierung, die die OÖ. Fruchtbörse bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nach den Bestimmungen des Gesetzes vom 4. Jänner 1903, RGBl. Nr. 10/1903, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 555/1989 sowie nach der Verordnung, BGBl. Nr. 362/1924, durchgeführt hat, kann entsprechend dem Statut der OÖ. Fruchtbörse vom 1. August 1964 in der Fassung vom 25. März 1999 weiter ausgeübt werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40152310","since":"2013-07-01"} -->
+
+**Vollzugsklausel**
+§ 12. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar
+- 1. hinsichtlich des § 3 Abs. 2 im Einvernehmen mit dem Bundesminister für Justiz und
+- 2. hinsichtlich der §§ 9 Abs. 1 und 10 Abs. 1 im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40152311","since":"2013-07-01"} -->
+
+**Inkrafttreten**
+§ 13. (1) Dieses Bundesgesetz tritt mit 1. Juli 2013 in Kraft.
+(2) Mit Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
+- 1. die Verordnung der Bundesministerien für Land- und Forstwirtschaft, für Finanzen und für Handel und Verkehr betreffend die Berufung von Mitgliedern in die Leitung der landwirtschaftlichen Börsen, BGBl. Nr. 362/1924 und
+- 2. das Gesetz vom 4. Jänner 1903, mit welchem einige abändernde und ergänzende Bestimmungen zu dem Gesetze vom 1. April 1875, R.G.Bl. Nr. 67, betreffend die Organisierung der Börsen, erlassen werden, RGBl. Nr. 10/1903, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 555/1989.
