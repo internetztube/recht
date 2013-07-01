@@ -13,7 +13,7 @@ language_status: "official"
 # Parteiengesetz 2012
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40140598","since":"2012-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40140599","since":"2013-07-01"} -->
 
 **1. Abschnitt**
 **Politische Parteien und Rechenschaftspflicht**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (Verfassungsbestimmung) (1) Die Existenz und die Vielfalt politischer Parteien sind wesentliche Bestandteile der demokratischen Ordnung der Republik Österreich (Art. 1 B-VG, BGBl. Nr. 1/1930).
 (2) Eine politische Partei ist eine dauernd organisierte Verbindung, die durch gemeinsame Tätigkeit auf eine umfassende Beeinflussung der staatlichen Willensbildung, insbesondere durch die Teilnahme an Wahlen zu allgemeinen Vertretungskörpern und dem Europäischen Parlament, abzielt und deren Satzung beim Bundesministerium für Inneres hinterlegt ist.
 (3) Die Gründung politischer Parteien ist frei, sofern bundesverfassungsgesetzlich nichts anderes bestimmt ist. Ihre Tätigkeit darf keiner Beschränkung durch besondere Rechtsvorschriften unterworfen werden.
-(4) Die politischen Parteien haben Satzungen zu beschließen, die sie beim Bundesministerium für Inneres zu hinterlegen haben. Mit der Hinterlegung der Satzung erlangt die politische Partei Rechtspersönlichkeit. Die Satzungen sind von den politischen Parteien in geeigneter Weise im Internet zu veröffentlichen. Die Satzung hat insbesondere Angaben zu enthalten über die
+(4) Die politischen Parteien haben Satzungen zu beschließen, die sie beim Bundesministerium für Inneres zu hinterlegen haben. Dieses hat dazu ein öffentlich einsehbares Verzeichnis zu führen, das den Namen der politischen Partei und das Datum der Hinterlegung der Satzung zu enthalten hat. Mit der Hinterlegung der Satzung erlangt die politische Partei Rechtspersönlichkeit. Die Satzungen sind von den politischen Parteien in geeigneter Weise im Internet zu veröffentlichen. Die Satzung hat insbesondere Angaben zu enthalten über die
 - 1. Organe der Partei und deren Vertretungsbefugnis, wobei jedenfalls ein Leitungsorgan, eine Mitgliederversammlung und ein Aufsichtsorgan vorgesehen sein müssen,
 - 2. Rechte und Pflichten der Mitglieder,
 - 3. Gliederung der Partei,
