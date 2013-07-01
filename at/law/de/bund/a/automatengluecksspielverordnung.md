@@ -86,13 +86,22 @@ language_status: "official"
 (2) Weitere verpflichtend einzuhaltende Detailspezifikationen und organisatorische Rahmenbedingungen werden in der Anlage dieser Verordnung dargestellt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40137189","since":"2012-03-17"} -->
+<!-- {"label":"§ 5","id":"NOR40137226","since":"2013-07-01"} -->
 
 **Zeitpunkt der elektronischen Anbindung**
 § 5. (1) Der Zeitpunkt der verpflichtenden elektronischen Anbindung aller Glücksspielautomaten wird für Inhaber aufrechter Bewilligungen für Landesausspielungen mit Glücksspielautomaten mit 1.7.2013 festgelegt.
 (2) Zur Prüfung des zentralen Kontrollsystems, des Aufbaus des Netzwerks nach §§ 26, 27 und der Überführung aller bestehenden Glücksspielautomaten in die elektronische Anbindung ist ein Zeitraum von sechs Monaten vor dem Zeitpunkt der verpflichtenden elektronischen Anbindung vorzusehen. Innerhalb dieses Zeitraums ist für jeden zum Einsatz vorgesehenen Glücksspielautomatentyp die Möglichkeit zur Testanbindung hinsichtlich der Funktionsfähigkeit der automatisierten Datenübertragung einzuräumen.
 (3) Bewilligungsinhabern, die nach dem Zeitpunkt des Abs. 1 hinzukommen, ist nach Erteilung der Bewilligung seitens der Bundesrechenzentrum GmbH die Möglichkeit zur Testanbindung hinsichtlich der Funktionsfähigkeit der automatisierten Datenübertragung einzuräumen.
 (4) (Anm.: Tritt mit 1.7.2013 in Kraft)
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40137190","since":"2013-07-01"} -->
+
+**Datenübertragungen**
+§ 6. (1) Datenübertragungen an das Datenrechenzentrum der Bundesrechenzentrum GmbH haben ausschließlich in der in dieser Verordnung festgelegten Form zu erfolgen. Sie gelten erst dann als übermittelt, wenn sie in der zur vollständigen elektronischen Weiterbearbeitung geeigneten Form in der Bundesrechenzentrum GmbH eingelangt sind.
+(2) Automatisierte Datenübertragungen zwischen Glücksspielautomat und zentralem Kontrollsystem müssen über das Point to Point Transport Protocol in der von der Bundesministerin für Finanzen vorgegebenen Version der GSA Point to Point SOAP/HTTPS Transport and Security Specification erfolgen. Die von der Bundesministerin für Finanzen vorgegebene Version der „GSA Point to Point SOAP/https Transport and security Spezifikation“ und des „G2S Message Protokoll“ wird in der Anlage (Detailspezifikation 1) definiert.
+(3) Daten, die technisch erfolgreich übermittelt wurden, hat die Bundesrechenzentrum GmbH in geeigneter Weise zu bestätigen. Bestätigung und Fehlerbehandlung haben gemäß G2S Protokoll Standard zu erfolgen.
+(4) Zur Durchführung der abgaben- und glücksspielrechtlichen Aufsichtsmaßnahmen gemäß § 5 Abs. 7 Z 1 und Z 5 GSpG durch die Bundesministerin für Finanzen, Landesregierungen, Bezirksverwaltungsbehörden, Bundespolizeidirektionen und den öffentlichen Sicherheitsdienst sind im zentralen Kontrollsystem personenbezogene Daten zum Bewilligungsinhaber (Detailspezifikation 7) zu verarbeiten. Dabei tritt die Bundesministerin für Finanzen als datenschutzrechtliche Auftraggeberin und die Bundesrechenzentrum GmbH als datenschutzrechtliche Dienstleisterin im Sinne des § 4 Z 5 DSG 2000 auf.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40137191","since":"2012-03-17"} -->
@@ -121,7 +130,7 @@ language_status: "official"
 (7) Werden mehrere Glücksspielautomaten in Form eines Multispielergerätes betrieben, so ist für jeden einzelnen Glücksspielautomaten die Einhaltung der rechtlichen Bestimmungen sicher zu stellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40137192","since":"2012-03-17"} -->
+<!-- {"label":"§ 8","id":"NOR40137227","since":"2013-07-01"} -->
 
 **Gehäuse-Anforderungen**
 § 8. Glücksspielautomaten müssen so konstruiert sein, dass
@@ -166,6 +175,13 @@ aller am Glücksspielautomaten zur Anwendung gekommenen Spielprogramme verfügen
 (3) Der Glücksspielautomat darf nicht bespielbar sein, wenn eines der elektromechanischen Zählwerke ausgeschaltet oder nicht mit der Elektronik des Glücksspielautomaten verbunden ist.
 (4) Bei einem allfällig notwendigen Austausch von einem oder mehreren elektromechanischen Zählwerken sind die Zählerstände der auszutauschenden und der neuen elektromechanischen Zählwerke im Logbuch des Glücksspielautomaten zu vermerken.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR40137196","since":"2013-07-01"} -->
+
+**USB-Anschluss**
+§ 12. (1) Glücksspielautomaten müssen innerhalb des Logik-Gehäuses eine fix mit der Systemplatine verbundene aktive USB-Schnittstelle (mindestens V2.0) sowie ausreichend Platz zur Anbringung eines Hardware-Tokens mit Krypto-Prozessor mit mindestens 3 cm Breite, 2 cm Höhe und 7 cm Länge haben. Die Schnittstelle, die ausschließlich der Aufnahme des Hardware-Tokens mit Krypto-Prozessor, welcher auch zur Authentisierung des Geräts herangezogen wird, dient, muss nach Öffnen des Logik-Gehäuses gut sichtbar und einfach zugänglich sein.
+(2) Der Hardware-Token mit Krypto-Prozessor selbst muss eine Glücksspielvignette aufweisen und durch Anbringung einer weiteren Glücksspielvignette mit den Abmessungen von ca. 1 cm Breite und 6 cm Länge gegen Abziehen und Entfernen gesichert werden. Die Nummer dieser Glücksspielvignetten muss mit der Nummer der Glücksspielvignette nach § 10 Abs. 2 übereinstimmen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40137197","since":"2012-03-17"} -->
 
@@ -189,7 +205,7 @@ aller am Glücksspielautomaten zur Anwendung gekommenen Spielprogramme verfügen
 § 15. Die Gewinnausschüttungsquote ist pro Einsatzgröße mittels anerkannter Wahrscheinlichkeitsrechnungen ausgehend von einer unendlichen Serie an Einzelspielen zu berechnen. Werden dem Spielteilnehmer in einem Spielprogramm verschiedene Gewinnchancen zur Auswahl angeboten, so darf keine dieser Gewinnchancen für sich alleine betrachtet, ausgehend von einer unendlichen Serie an Einzelspielen, über der festgelegten Gewinnausschüttungsquote des jeweiligen Spielprogramms liegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40137200","since":"2012-03-17"} -->
+<!-- {"label":"§ 16","id":"NOR40137228","since":"2013-07-01"} -->
 
 **Internes Diagnosesystem**
 § 16. (1) Glücksspielautomaten müssen über ein internes Diagnosesystem verfügen, das selbstständig
@@ -215,7 +231,7 @@ aller am Glücksspielautomaten zur Anwendung gekommenen Spielprogramme verfügen
 § 18. Glücksspielautomaten müssen über ein internes Prüfsystem zur Speicherfehlererkennung für veränderbare Speicher (RAM) verfügen. Im Fall unerwarteter Irregularität der insbesondere unter § 9 angeführten Daten oder Datenstrukturen, sind das aktuelle Spiel abzubrechen und der Start eines weiteren Spiels sowie die Geldannahme zu unterbinden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40137203","since":"2012-03-17"} -->
+<!-- {"label":"§ 19","id":"NOR40137229","since":"2013-07-01"} -->
 
 **Elektronische Zähler (Meters)**
 § 19. (1) Neben den unter § 11 angeführten elektromechanischen Zählwerken müssen die Glücksspielautomaten mindestens über die elektronischen Zähler laut Anlage (Detailspezifikation 2) verfügen. Die Zählerstände sind auf Aufforderung den Überwachungsorganen der Behörden am Glücksspielautomaten unter dem für den Spielteilnehmer verwendeten Spielprogrammnamen anzuzeigen und ab dem Zeitpunkt der Anbindung dem zentralen Kontrollsystem zugänglich zu machen.
@@ -236,6 +252,12 @@ verändert werden.
 **Anzeige der letzten Spiele und Einheiten**
 § 20. Glücksspielautomaten müssen auf Anfrage die im internen Diagnosesystem gespeicherten Informationen der letzten 20 Spiele (§ 16 Abs. 1 Z 3) und der letzten 50 akzeptierten Einheiten (§ 16 Abs. 1 Z 4) in zeitlich richtiger Abfolge am Glücksspielautomaten anzeigen.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40137205","since":"2013-07-01"} -->
+
+**Anzeige einer Verbindungsunterbrechung**
+§ 21. Glücksspielautomaten müssen die permanente Verbindung mit dem zentralen Kontrollsystem überwachen (§ 16 Abs. 1 Z 2). Bei Verlust der Verbindung ist sofort für die Dauer der Verbindungsunterbrechung ein für den Spieler lesbarer, eindeutiger Hinweis über diesen Sachverhalt am Glücksspielautomaten anzuzeigen. Der Spielbetrieb kann fortgesetzt werden. Die Bestimmungen der §§ 23 Abs. 3 und 25 sind zu beachten.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40137206","since":"2012-03-17"} -->
 
@@ -245,7 +267,7 @@ verändert werden.
 (3) Dem Spielteilnehmer muss die für das jeweilige Spielprogramm und die gewählte Einsatzgröße mathematisch ermittelte Gewinnausschüttungsquote gemäß § 15 eindeutig und deutlich ablesbar am Glücksspielautomaten angezeigt werden. Es muss für den Spieler erkennbar sein, dass es sich dabei nicht um seine aktuelle Gewinnwahrscheinlichkeit im nächsten Spiel handelt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40137207","since":"2012-03-17"} -->
+<!-- {"label":"§ 23","id":"NOR40137230","since":"2013-07-01"} -->
 
 **3. Hauptstück**
 **Zugriff auf Glücksspielautomaten**
@@ -253,7 +275,7 @@ verändert werden.
 § 23. (Anm.: Tritt mit 1.7.2013 in Kraft)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40137208","since":"2012-03-17"} -->
+<!-- {"label":"§ 24","id":"NOR40137231","since":"2013-07-01"} -->
 
 **3. Hauptstück**
 **Zugriff auf Glücksspielautomaten**
@@ -265,8 +287,122 @@ verändert werden.
 (5) Ab Inbetriebnahme müssen alle Glücksspielautomaten nach Umschalten in einen speziellen Modus die notwendige Eingabemöglichkeit des Startwertes zur lokalen Abfrage der Softwaresignaturwerte (Abs. 2) zur Verfügung stellen und die Softwaresignaturwerte der Komponenten und die Typenidentifikation (§ 33) berechnen und anzeigen. Darüber hinaus müssen das Hardwareidentifikationsmerkmal (Abs. 4) und alle weiteren für die Verifikation erforderlichen Informationen für Systemsoftware, Systemhardware und Spielprogramme auf dem Bildschirm des Glücksspielautomaten angezeigt werden.
 (6) (Anm.: Tritt mit 1.7.2013 in Kraft.)
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR40137209","since":"2013-07-01"} -->
+
+**Service Level für die Anbindung an das zentrale Kontrollsystem**
+§ 25. Die seitens des Bewilligungsinhabers bereitzustellende Netzwerkverbindung zwischen den einzelnen Glücksspielautomaten und dem Anschaltknoten der Bundesrechenzentrum GmbH hat folgende Anforderungen zu erfüllen:
+- 1. Verfügbarkeit:
+  - a) Maximale Gesamtunterbrechungsdauer im Verantwortungsbereich des Bewilligungsinhabers pro Kalendermonat und Glücksspielautomat: 7 Stunden
+  - b) Maximale Einzelunterbrechungsdauer im Verantwortungsbereich des Bewilligungsinhabers pro Kalendermonat und Glücksspielautomat: 4 Stunden
+  - c) Ist die Netzwerkverbindung und damit die Datenübermittlung zwischen dem gesamten Netzwerk des Bewilligungsinhabers und dem Anschaltknoten der Bundesrechenzentrum GmbH unterbrochen, gilt diese Unterbrechungszeit als Unterbrechung zu jedem einzelnen Glücksspielautomaten des Bewilligungsinhabers.
+  - d) Die zulässigen Unterbrechungszeiten beziehen sich auf den einzelnen Glücksspielautomaten. Wird die höchstzulässige Unterbrechungsdauer bei einem Glücksspielautomaten nicht erreicht, darf der verbleibende Zeitraum nicht der höchstzulässigen Unterbrechungsdauer anderer Glücksspielautomaten zugeschlagen werden.
+  - e) Geplante Wartungsarbeiten seitens des Bewilligungsinhabers sind zulässig und sind mindestens 10 Werktage vor Beginn der Bundesrechenzentrum GmbH unter Angabe von Zeitpunkt, Dauer und Art der Wartungstätigkeit anzuzeigen. Nur nach fristgerechter Anzeige wird die Unterbrechung nicht als Unterbrechung im Sinne der Verfügbarkeit gewertet. Ein Spielbetrieb während der wartungsbedingten Unterbrechung ist nicht zulässig.
+  - f) Wartungsarbeiten durch die Bundesrechenzentrum GmbH sind zulässig und werden nicht als Unterbrechung im Sinne der Verfügbarkeit gewertet. Diese Wartungsarbeiten werden mindestens 10 Werktage vor Beginn durch die Bundesrechenzentrum GmbH unter Angabe von Zeitpunkt, Dauer und Art der Wartungstätigkeit angezeigt. Ein Spielbetrieb während dieser wartungsbedingten Unterbrechung ist zulässig.
+- 2. Performance/Antwortzeitverhalten:
+  - a) Bei der Übermittlung von Daten zwischen dem Glücksspielautomaten und dem Anschaltknoten der Bundesrechenzentrum GmbH muss seitens des Bewilligungsinhabers sichergestellt werden, dass die maximale Übermittlungsdauer 7 Sekunden nicht überschreitet. Als Messkriterium ist die Übermittlung von Einzelspieldaten heranzuziehen. Der Beginn der Messung muss ab dem Zeitpunkt der Beendigung eines Spiels auf dem Glücksspielautomaten erfolgen und mit dem vollständigen Einlangen der definierten Daten zu einem Einzelspiel am Anschaltknoten der Bundesrechenzentrum GmbH enden.
+  - b) Es muss gewährleistet sein, dass die Performance-Anforderungen bei gleichzeitiger Einzelspieldatenübertragung von mindestens 20% der Glücksspielautomaten eines Standortes, von mindestens jedoch 3 Glücksspielautomaten, eingehalten werden.
+  - c) Die Überprüfung des Performanceverhaltens hat erstmals zum Zeitpunkt der Inbetriebnahme der Netzwerkverbindung zwischen der Bundesrechenzentrum GmbH und dem Bewilligungsinhaber und danach periodisch im laufenden Betrieb zu erfolgen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40137210","since":"2013-07-01"} -->
+
+**4. Hauptstück**
+**Mindeststandards der elektronischen Anbindung**
+**1. Abschnitt**
+**Netzwerktechnische Rahmenbedingungen**
+**Netzwerk mit abgestimmten IPv4-Adressen nach RFC 1918**
+§ 26. (1) Als Basis zur bidirektionalen Kommunikation zwischen dem zentralen Kontrollsystem, welches durch die Bundesrechenzentrum GmbH in ihren Rechenzentren ausfallsicher aufgebaut wird, und den Glücksspielautomaten, die im privaten Netzwerk des jeweiligen Bewilligungsinhabers angeschaltet sind, wird ein auf Ethernet (IEEE 802.3) basierendes IPv4-Netzwerk (RFC 791) vorausgesetzt. Der Bewilligungsinhaber muss ein solches Netzwerk zur Vernetzung seiner Glücksspielautomaten auf eigene Kosten – sofern nicht vorhanden – errichten, den Anforderungen des Glücksspielgesetzes anpassen und störungsfrei betreiben. Der Bewilligungsinhaber ist für den Betrieb seines Netzwerkes verantwortlich – der Übergabepunkt ist ein definierter Netzwerkzugang in den Systemräumen der Bundesrechenzentrum GmbH. Das Netzwerk muss die Anforderungen gemäß § 25 erfüllen. Konsequenzen, die aus einem Ausfall dieses Netzwerkes resultieren, gehen ausschließlich zu Lasten des Bewilligungsinhabers.
+(2) Die Bundesrechenzentrum GmbH hat dem Bewilligungsinhaber eine der Anzahl seiner betriebenen Glücksspielautomaten entsprechende, angemessene Zahl (inklusive einer Reserve zur Erweiterung) von privaten IPv4-Adressen nach RFC 1918 zur verpflichtenden Verwendung zur Verfügung zu stellen. Jeder Glücksspielautomat ist mit seiner von der Bundesrechenzentrum GmbH zur Verfügung gestellten privaten IP-Adresse nach RFC 1918 zwingend an das Netzwerk anzuschließen und hat damit einen bidirektionalen Kommunikationsweg zwischen dem einzelnen Glücksspielautomaten und dem zentralen Kontrollsystem zu ermöglichen. Sämtliche notwendigen Umstellungsarbeiten (obligatorische Verwendung der von der Bundesrechenzentrum GmbH vorgegebenen IPv4-Adressen, Netzwerkeinstellungen, etc.) im Netzwerk des Bewilligungsinhabers gehen zu Lasten des Bewilligungsinhabers und sind termingerecht vor Anbindung durchzuführen.
+(3) Alternativ zur Verwendung der seitens der Bundesrechenzentrum GmbH zur Verfügung gestellten IPv4-Adressen kann über offizielle IPv4-Adressen mit dem zentralen Kontrollsystem kommuniziert werden, wobei der Bewilligungsinhaber für die Bereitstellung seiner IP-Adressen, die zur Kommunikation seiner Glücksspielautomaten mit dem zentralen Kontrollsystem erforderlich sind, verantwortlich ist. Die Bundesrechenzentrum GmbH hat die entsprechenden offiziellen IP-Adressen für das zentrale Kontrollsystem zur Verfügung zu stellen. Alle anderen Anforderungen bleiben davon unberührt. Die Bundesministerin für Finanzen kann bei Aufnahme von IPv6 in den GSA-Protokoll-Standard innerhalb einer angemessenen Übergangsfrist eine Umstellung auf IPv6-Adressen anordnen.
+(4) Jeder Bewilligungsinhaber muss für den Schutz seines privaten Netzwerkes sowohl gegenüber Angriffen von außen als auch gegenüber anderen Bewilligungsinhabern in hinreichendem Ausmaß sorgen. Die Bundesrechenzentrum GmbH hat die entsprechenden Sicherheitsmaßnahmen für das zentrale Kontrollsystem zur Verfügung zu stellen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40137211","since":"2013-07-01"} -->
+
+**Leitungsanbindung an das zentrale Kontrollsystem**
+§ 27. (1) Die Bundesrechenzentrum GmbH hat zwei Anschaltknoten an zwei unterschiedlichen Standorten zur Verfügung zu stellen, wobei je Bewilligungsinhaber maximal eine Primäranbindung möglich ist. Die Errichtung sowie der Betrieb des redundanten Anschlusses erfolgt unter denselben Vorgaben wie der primäre Anschluss. Der Bewilligungsinhaber hat auf eigene Kosten je eine entsprechende Datenleitung zwischen seinem privaten Netzwerk und diesen beiden Anschaltknoten des Datenrechenzentrums der Bundesrechenzentrum GmbH zu errichten und zu betreiben. Die Wahl des jeweiligen Providers sowie die Anschlusstechnik (ADSL, etc.) obliegen dem Bewilligungsinhaber und sind durch das Bundesministerium für Finanzen nicht geregelt.
+(2) Das zentrale Kontrollsystem ist durch die Bundesrechenzentrum GmbH zu betreiben. Dem Bewilligungsinhaber ist in den Systemräumen der Bundesrechenzentrum GmbH zur Unterbringung seiner übertragungstechnischen Einrichtungen (zB Netzwerkkomponenten) der notwendige Rackplatz (inklusive Stromversorgung [~230V] über zwei verschiedene Stromkreise und klimatisiert) zu überlassen. Der Bewilligungsinhaber hat keinen Anspruch auf einen eigenen 19’’-Netzwerkschrank und darf auch keinen beistellen. Die Netzwerkschränke sind durch die Bundesrechenzentrum GmbH zur Verfügung zu stellen und bleiben in deren Eigentum.
+(3) Für einen das Netzwerk des Bewilligungsinhabers betreffenden Störungsfall ist für die Fehlerbehebung ausschließlich der Bewilligungsinhaber zuständig und verantwortlich. Dem Bewilligungsinhaber ist nach Unterzeichnung eines Non-Disclosure Agreements (NDA, Detailspezifikation 4) der Zutritt zu den in seiner Verantwortung liegenden und in der Bundesrechenzentrum GmbH befindlichen Einrichtungen zu ermöglichen. Die Erstinstallation sowie alle weiteren Aktivitäten, die einen Vororteinsatz in den Systemräumen der Bundesrechenzentrum GmbH erfordern, sind mit dieser terminlich abzustimmen. Dem Personal des Bewilligungsinhabers ist in Begleitung von zutrittsberechtigten Mitarbeitern der Bundesrechenzentrum GmbH der Zutritt zu den Systemräumen der Bundesrechenzentrum GmbH zu ermöglichen. Als Übergabepunkt zur Kopplung an das zentrale Kontrollsystem ist dem Bewilligungsinhaber von der Bundesrechenzentrum GmbH je Anschluss entsprechend der erforderlichen Bandbreite einmal RJ45 (100 Base TX) oder einmal RJ45 (1000 BaseT) inklusive einem vorgegebenen Kopplungsnetz mit 16x IPv4-Adressen (Netmask=255.255.255.240) zur Verfügung zu stellen. Dieser Übergabepunkt stellt die strikte Trennung zwischen den einzelnen Netzwerken dar und definiert gleichzeitig die Zuständigkeitsgrenzen.
+(4) Der Bewilligungsinhaber muss den zur Übertragung der Glücksspieldaten notwendigen Netzwerkadapter seiner Glücksspielautomaten gegen Manipulation in der Art sichern, dass weder ein un- noch ein beabsichtigtes Abziehen der Netzwerkverkabelung ohne Gewalteinwirkung (zB durch mechanischen Schutz) noch eine anderweitige Verwendung (zB Anstecken eines anderen Endgerätes) dieser Verkabelung durch Dritte (zB durch Port-Security auf MAC-Adressen-Basis) stattfinden kann. Für einen durch eine derartige Manipulation auftretenden Schaden im zentralen Kontrollsystem oder bei anderen Bewilligungsinhabern ist der Bewilligungsinhaber haftbar. Der Bewilligungsinhaber ist verpflichtet, alle notwendigen Vorkehrungen für seinen Teil des Netzwerkes zu treffen, die eine Attacke (zB Denial of Service (DoS) – Attacken) auf das Behördennetzwerk und die Netzwerke der anderen Bewilligungsinhaber verhindern. Zusätzlich hat der Bewilligungsinhaber Vorkehrungen zu treffen, dass jegliche Art von Schadprogrammen (Malware) – zB Viren, Trojaner – in sein privates Netzwerk weder eingeführt noch in diesem verbreitet werden können. Für Schäden aus derartigen Attacken ist der verursachende Bewilligungsinhaber gegenüber der Bundesrechenzentrum GmbH und den anderen Bewilligungsinhabern haftbar, sofern die diesbezüglichen Einfluss- und Kontrollmöglichkeiten nicht ausschließlich bei der Bundesrechenzentrum GmbH liegen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40137212","since":"2013-07-01"} -->
+
+**2. Abschnitt**
+**Standards für Datenübertragungen**
+**Vertraulichkeit, Authentizität und Integrität**
+§ 28. Zur Sicherstellung von Vertraulichkeit, Authentizität und Integrität sind Daten verschlüsselt zu übermitteln. Für den Einsatz von Verschlüsselung und kryptographischer Signatur sind folgende Anforderungen zu erfüllen:
+- 1. Jeder Glücksspielautomat hat über zumindest ein kryptographisches asymmetrisches Schlüsselpaar (zB RSA 2048 Bit, etc.) zu verfügen. Dieses erhält der Glücksspielautomat über ein Hardware-Token mit Krypto-Prozessor, das über die in § 12 beschriebene USB-Schnittstelle angeschlossen wird.
+- 2. Daten, die vom Glücksspielautomaten an die Bundesrechenzentrum GmbH gesendet werden, sind mit kryptographischen Schlüsseln, die von den oben genannten Schlüsseln abgeleitet wurden, vom Glücksspielautomaten zu verschlüsseln. Beim Aufbau der Verbindung (HTTP) zwischen dem Glücksspielautomat und dem zentralen Kontrollsystem (in beide Richtungen) wird entsprechend dem Protokoll SSL/TLS dieser abgeleitete kryptographische Schlüssel zwischen dem Glücksspielautomaten und dem zentralen Kontrollsystem vereinbart und damit alle nachfolgenden Datenpakete durch den Einsatz von SSL/TLS (HTTPS) verschlüsselt.
+- 3. Der Glücksspielautomat hat sich mit dem privaten Schlüssel des genannten Schlüsselpaares durch Erstellung einer digitalen Signatur sicher gegenüber der Bundesrechenzentrum GmbH zu authentisieren. Dies hat beim Aufbau der Verbindung zwischen dem Glücksspielautomaten und dem zentralen Kontrollsystem (in beide Richtungen) auf der Ebene des Kommunikationskanals entsprechend dem Protokoll SSL/TLS zu erfolgen.
+- 4. Die möglichen Versionen von SSL und TLS sind in der von der Bundesministerin für Finanzen vorgegebenen Version der „GSA Point to Point SOAP/https Transport and security Spezifikation“ definiert (Detailspezifikation 1).
+- 5. Der Glücksspielautomat hat auf die kryptographischen Schlüssel und Zertifikate am Hardware-Token über PKCS#11 zuzugreifen.
+- 6. Der Bewilligungsinhaber hat dafür Sorge zu tragen, dass das Hardware-Token von der Hard- und Software des Glücksspielautomaten unterstützt wird.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40137213","since":"2013-07-01"} -->
+
+**Protokoll der Datenübertragung**
+§ 29. (1) Alle für den Betrieb des Glücksspielautomaten erforderlichen Vorrichtungen (zB Vorrichtungen zur Abwicklung von Geldbewegungen und Drucker) haben die entsprechenden Klassen des G2S-Protokolls im Glücksspielautomat vollständig zu unterstützen.
+(2) Die in der nachfolgenden Tabelle definierten Klassen des G2S-Standardprotokolls sind vollständig zu implementieren und zu unterstützen. Diese Klassen werden insbesondere zur Übermittlung von
+- 1. speziellen Ereignissen des Glücksspielautomaten (cabinet und eventHandler class),
+- 2. Einzelspieldaten nach Anforderungen durch das zentrale Kontrollsystem (game Play class),
+- 3. Zählerständen nach Anforderungen durch das zentrale Kontrollsystem (meters class und auditMeters class) und
+- 4. Kontrollinformationen zum Glücksspielautomaten (gat class)
+verwendet. Die zu implementierenden Klassen können seitens der Bundesministerin für Finanzen zB aus Gründen des Spielerschutzes erweitert oder abgeändert werden. Die Umsetzung zusätzlicher G2S Klassen seitens des Bewilligungsinhabers ist erlaubt, sofern deren Funktionalität nicht gegen rechtliche Bestimmungen verstößt (zB download class).
+| G2S Klassen | Beschreibung |
+| communication class | monitor control communication between EGM and host systems |
+| cabinet class | physical housing security of EGM; enable, disable, lock from game play |
+| eventHandler class | manages event subscriptions for EGM |
+| meters class | to collect meter information from EGM |
+| gamePlay class | game availability on EGM |
+| gat class | authentication required by regulators |
+| auditMeters class | identify support for audit meter subscription and which host can set it |
+(3) Der Bewilligungsinhaber hat im zentralen Kontrollsystem des Datenrechenzentrums der Bundesrechenzentrum GmbH für jeden Standort das Tagesende eines Spieltags bekannt zu geben. Dieses Tagesende gilt für alle Glücksspielautomaten eines Standorts.
+(4) Für die Speicherung und die Meldung der Zählerstände zum Tagesende an das zentrale Kontrollsystem sind „Auditmeters“ im Glücksspielautomaten bereitzustellen.
+(5) Für jeden Glücksspielautomat ist der aktuelle Stand aller Zähler (Anlage, Detailspezifikation 2) zum Tagesende eines Spieltages in den „Auditmeters“ des Glücksspielautomaten persistent für mindestens 24 Stunden zu speichern.
+(6) Der Bewilligungsinhaber hat sicher zu stellen, dass diese „Auditmeters“ durch das zentrale Kontrollsystem der Bundesrechenzentrum GmbH jederzeit auslesbar sind.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40137214","since":"2013-07-01"} -->
+
+**5. Hauptstück**
+**Technisches Gutachten über die Einhaltung der glücksspielrechtlichen Bestimmungen**
+**Typengutachten**
+§ 30. Der Bewilligungsinhaber hat sicher zu stellen, dass für jeden zum Einsatz kommenden Glücksspielautomatentyp vor der Inbetriebnahme ein technisches Gutachten über die Einhaltung der glücksspielrechtlichen Bestimmungen durch ein geeignetes und befugtes Prüfunternehmen (Typengutachten) vorliegt.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40137215","since":"2013-07-01"} -->
+
+**Prüfunternehmen**
+§ 31. Jedes Prüfunternehmen muss zum Zeitpunkt der Ausstellung des Typengutachtens jede der folgenden Anforderungen erfüllen:
+- 1. im EU-/EWR-Raum oder der Schweiz akkreditiert als Prüf- und Kalibrierlaboratorium für den Bereich der Glücksspielautomaten
+- 2. jeder mit der Erstellung des Typengutachtens betraute Prüfer des Prüfunternehmens weist einen Studienabschluss der Studienrichtung Elektrotechnik, Mechatronik oder technische Informatik oder eine gleichwertige Ausbildung auf oder hat mindestens fünfjährige Erfahrung in der Erstellung von technischen Gutachten im Bereich der Glücksspielautomatentechnik
+- 3. keine wirtschaftliche Abhängigkeit zum Hersteller des geprüften Glücksspielautomaten oder zum Bewilligungsinhaber.
+Die Anforderungen der Z 1 bis 3 sind durch das Prüfunternehmen entsprechend der Anlage (Detailspezifikation 3) zu bestätigen und über Aufforderung nachzuweisen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40137216","since":"2013-07-01"} -->
+
+**Inhalt des Typengutachtens**
+§ 32. (1) Für das im Rahmen der Typenprüfung zu erstellende Typengutachten sind folgende Komponenten sowie alle zum Einsatz vorgesehenen Kombinationen dieser Komponenten zu überprüfen:
+- 1. die Hard- und Softwarekomponenten des Glücksspielautomaten und
+- 2. die Spielesoftware aller einzelnen Spielprogramme und aller für das Spiel relevanten Softwarekomponenten.
+(2) Das Typengutachten hat neben der eindeutigen Bezeichnung des Glücksspielautomatentyps Prüfberichte für jede Komponente sowie einen Prüfbericht für jede zum Einsatz vorgesehene Kombination dieser Komponenten zu enthalten und die Einhaltung aller glücksspielrechtlichen Bestimmungen zu bestätigen. Für alle Hard- und Softwarekomponenten eines Glücksspielautomatentyps müssen die Prüfberichte auch alle für eine spätere Verifikation erforderlichen Informationen beinhalten. Das Typengutachten und die Prüfberichte haben den Vorlagen der Anlage (Detailspezifikationen 5 und 6) zu entsprechen.
+(3) Für die zum Einsatz kommende Komponentenkombination ist eine Typenidentifikation zu errechnen und im Typengutachten auszuweisen. Die Typenidentifikation ist aus den Signaturwerten aller Softwarekomponenten mit einem im Typengutachten auszuweisenden Startwert (§ 24 Abs. 2 und 3) und dem Hardwareidentifikationsmerkmal (§ 24 Abs. 4) durch die XOR-Verknüpfung (mathematisch „exklusiv oder“) zu ermitteln. Das Typenidentifikationsmerkmal ist in der Darstellungsform des Hardwareidentifikationsmerkmales anzugeben.
+(4) Werden Änderungen an Hardware- oder Softwarekomponenten eines Glücksspielautomaten (Abs. 1) vorgenommen, für die kein Typengutachten vorhanden ist, ist ein neues Typengutachten erforderlich.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40137217","since":"2013-07-01"} -->
+
+**Typenanzeige**
+§ 33. (1) Mit der Typenanzeige wird vom Bewilligungsinhaber die Vollständigkeit der Prüfnachweise aller unter § 32 definierten Komponenten für jeden Glücksspielautomatentyp erklärt und das Typengutachten einschließlich der Prüfberichte sowie die Bestätigung gemäß § 31 in das zentrale Kontrollsystem des Datenrechenzentrums der Bundesrechenzentrum GmbH übertragen.
+(2) Mit der Typenanzeige sind der Bundesministerin für Finanzen für jeden Glücksspielautomatentyp Referenzprogramme der Spielprogramme und der Systemsoftware auf einem veränderungssicheren Medium (zB DVD) in einem versiegelten und beschrifteten Kuvert zur Verfügung zu stellen.
+(3) Die Bundesministerin für Finanzen kann jederzeit eine technische Überprüfung anordnen, in der die Übereinstimmung der zur Verfügung gestellten Referenzprogramme mit der am Glücksspielautomaten installierten Software nachgewiesen werden muss. Der Bewilligungsinhaber muss den Quellcode und die Infrastruktur für die Dauer des Einsatzes der geprüften Software in einem Glücksspielautomaten und mindestens drei Jahre danach, vorhalten, um die Erstellung der Referenzprogramme aus den Quellcodes nachvollziehbar und überprüfbar zu machen.
+
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40137218","since":"2012-03-17"} -->
+<!-- {"label":"§ 34","id":"NOR40137233","since":"2013-07-01"} -->
 
 **6. Hauptstück**
 **Maßnahmen bei Fehlfunktionen**
