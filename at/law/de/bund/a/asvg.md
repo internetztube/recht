@@ -1084,7 +1084,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 § 43a. Der zuständige Krankenversicherungsträger (§ 23 Abs. 1) hat auf Anfrage der Beteiligten im Sinne des § 42 Abs. 1 Z 1 bis 4 schriftlich darüber Auskunft zu geben, ob und inwieweit im einzelnen Fall die Vorschriften über das Melde-, Versicherungs- und Beitragswesen anzuwenden sind. Die Auskunft hat mit Rücksicht auf die Auswirkungen für den Versicherten tunlichst innerhalb der in § 42 Abs. 1 genannten Frist zu erfolgen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40145210","since":"2013-01-01","amended_by":"BGBl. II Nr. 441/2012"} -->
+<!-- {"label":"§ 44","id":"NOR40149708","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -4374,7 +4374,7 @@ An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstm
 - 3. auf besonderen Antrag des Pensionisten.
 
 ## § 255
-<!-- {"label":"§ 255","id":"NOR40137763","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 255","id":"NOR40154322","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Begriff der Invalidität.**
 § 255. War der Versicherte überwiegend in erlernten (angelernten) Berufen tätig, gilt er als invalid, wenn seine Arbeitsfähigkeit infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
@@ -8753,7 +8753,7 @@ für jeden Versicherungsmonat für Zeiten der Kindererziehung erhöht. Abs. 12 z
 § 574. Die §§ 8 Abs. 1 Z 1 lit. c, 12 Abs. 6, 17 Abs. 5 lit. d, 30 Abs. 4, 37c samt Überschrift, 56a samt Überschrift, 86 Abs. 5, 89a samt Überschrift, 122 Abs. 2 Z 2 lit. a, 227 Abs. 1 Z 7 und 8, 235 Abs. 3 lit. c sowie 447g Abs. 3 Z 1 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
 ## § 575
-<!-- {"label":"§ 575","id":"NOR40043273","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 575","id":"NOR40146961","since":"2013-07-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 138/1998 (55. Novelle)**
 § 575. (1) Es treten in Kraft:
@@ -8786,7 +8786,7 @@ für jeden Versicherungsmonat für Zeiten der Kindererziehung erhöht. Abs. 12 z
 (14) Die §§ 253c, 261b, 276c und 284b in der am 31. Dezember 1997 geltenden Fassung sind auf (Knappschafts)Gleitpensionen mit einem nach dem 31. Dezember 1997 und vor dem 1. August 1998 liegenden Stichtag weiterhin anzuwenden, wenn dies bis zum 31. Dezember 1998 beantragt wird. Die neubemessene (Knappschafts)Gleitpension gebührt rückwirkend ab Pensionsbeginn.
 (15) § 264 Abs. 1 in der am 31. Dezember 1999 geltenden Fassung gilt weiterhin für die Ermittlung von Witwen(Witwer)pensionen mit Stichtag vor dem 1. Jänner 2001.
 (16) § 278 in der bis zum Ablauf des 31. Juli 1998 geltenden Fassung ist auf jene Personen weiter anzuwenden, die zum Zeitpunkt der Antragstellung der knappschaftlichen Pensionsversicherung zugehörig sind.
-(16a) Besteht am 1. Jänner 1999 kein Gesamtvertrag gemäß § 343c Abs. 1 Z 1 und 2, so dürfen die Zahnambulatorien ab diesem Zeitpunkt Leistungen des festsitzenden Zahnersatzes so lange erbringen, als kein solcher Gesamtvertrag besteht. Die Krankenversicherungsträger haben sich bei der Leistungserbringung des festsitzenden Zahnersatzes auf ständige Ambulatoriumspatienten, auf Patienten mit besonderen medizinischen Indikationen sowie auf Patienten in geringen Einkommens- bzw. Vermögensverhältnissen zu konzentrieren. Die Krankenversicherungsträger dürfen in den Zahnambulatorien im Bereich des festsitzenden Zahnersatzes keine kosmetischen Luxusleistungen, ebenso keine umfangreichen festsitzenden Zahnersatzkonstruktionen erbringen, die als Gesamtarbeit wegen ihrer Größe ein außergewöhnliches Risiko darstellen.
+(Anm.: Abs. 16a aufgehoben durch BGBl. I Nr. 123/2012)
 (17) § 447f Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1998 ist bis zum Ablauf des 31. Dezember 1999 mit der Maßgabe anzuwenden, daß vom Kostenbeitrag auch dann abzusehen ist, wenn von einem solchen nach § 447f Abs. 6 Z 1 in der bis zum Ablauf des 31. Dezember 1998 geltenden Fassung abzusehen gewesen wäre.
 
 ## § 576
@@ -10154,7 +10154,7 @@ des jeweiligen Richtsatzes.
 - 2. mit 1. Jänner 2012 die §§ 70 Abs. 4 und 248c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011.
 
 ## § 662
-<!-- {"label":"§ 662","id":"NOR40134277","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 662","id":"NOR40154339","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Auflösung des Pensionsinstitutes für Verkehr und öffentliche Einrichtungen**
 § 662. Das Pensionsinstitut für Verkehr und öffentliche Einrichtungen wird mit Ablauf des 31. Dezember 2014 aufgelöst. Der Vorstand hat ab 1. Jänner 2014 das Vermögen sowie die Rechte und Verbindlichkeiten des Pensionsinstitutes abzuwickeln. Das Nähere über die Durchführung der Auflösung und ihre Rechtsfolgen wird durch ein eigenes, bis längstens 1. Juli 2013 zu erlassendes Bundesgesetz geregelt.
