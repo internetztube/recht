@@ -2489,7 +2489,7 @@ schriftlich Auskunft über die im Fahrerlaubnis-Register enthaltenen Daten und A
 schriftliche Auskunft über die im Bescheinigungs-Register enthaltenen Daten und Angaben erteilt wird.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40138947","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 162","id":"NOR40151293","since":"2013-07-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **10. Teil**
 **Schlussbestimmungen**
@@ -2513,7 +2513,7 @@ schriftliche Auskunft über die im Bescheinigungs-Register enthaltenen Daten und
 (6) Die Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, und die Organe der Bundespolizei haben an der Vollziehung der §§ 43 Abs. 1, 46, 47 Abs. 1, 47a und 47b sowie der auf Grund des § 49 durch Verordnung erlassenen Vorschriften und des Art. III Abs. 1 Z 2 des Einführungsgesetzes zu den Verwaltungsverfahrensgesetzen 2008 (EGVG), BGBl. I Nr. 87 mitzuwirken durch
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen;
 - 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind, wie insbesondere die Festnahme und Vorführung von auf frischer Tat betretenen Personen (§ 30 Abs. 3, §§ 35 und 36 VStG), die Festsetzung und Einhebung einer vorläufigen Sicherheit (§ 37a VStG) und die Erstattung von Anzeigen;
-- 3. die Ahndung von Verwaltungsübertretungen, die in einem Zuwiderhandeln gegen Bestimmungen einer gemäß § 49 Abs. 3 erlassenen Verordnung bestehen, mit Organstrafverfügungen bis zu einem Höchstbetrag von 70 Euro, und die Ahndung sonstiger Verwaltungsübertretungen mit Organstrafverfügungen bis zu einem Höchstbetrag von 36 Euro (§ 50 VStG).
+- 3. die Ahndung von Verwaltungsübertretungen, die in einem Zuwiderhandeln gegen Bestimmungen einer gemäß § 49 Abs. 3 erlassenen Verordnung bestehen, mit Organstrafverfügungen (§ 50 VStG).
 50 vH der Strafgelder aus jenen Verwaltungsübertretungen, die von Organen der Bundespolizei wahrgenommen werden, fließen der Gebietskörperschaft zu, die den Aufwand für diese Organe zu tragen hat. 20 vH der Strafgelder aus Verwaltungsübertretungen gemäß Abs. 3, die durch eingerichtete bildverarbeitende technische Einrichtungen (§ 50) festgestellt worden sind, fließen dem Eisenbahnunternehmen zu.
 
 ## § 163
