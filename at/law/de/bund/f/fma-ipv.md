@@ -13,7 +13,7 @@ language_status: "official"
 # FMA-Incoming-Plattformverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40143777","since":"2013-01-01","amended_by":"BGBl. II Nr. 384/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40143780","since":"2013-07-01","amended_by":"BGBl. II Nr. 384/2012"} -->
 
 **Ausschließliche elektronische Einbringung**
 § 1. Die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß folgender Bestimmungen haben in elektronischer Form im Wege der Incoming-Plattform der FMA zu erfolgen:
@@ -24,6 +24,7 @@ language_status: "official"
 - 5. § 10 Abs. 3, § 11 Abs. 1, § 13 Abs. 1 und 6, § 21 Abs. 3, § 22 Abs. 1 und § 25 Abs. 7 ZaDiG;
 - 6. § 6 Abs. 3, § 7, § 10 des E-Geldgesetzes 2010 in Verbindung mit § 13 Abs. 1 und 6 ZaDiG, § 15 des E-Geldgesetzes 2010 in Verbindung mit § 21 Abs. 3 und § 22 Abs. 1 ZaDiG und § 14 Abs. 7 des E-Geldgesetzes 2010;
 - 7. gemäß § 6a Abs. 1 und 2, § 7 Abs. 7, § 12 Abs. 5, § 20a Abs. 4, § 21 Abs. 3 und 8, § 25 Abs. 9, § 25a Abs. 3, § 30a Abs. 1, § 31 Abs. 2, § 33b Abs. 1 und 2 sowie § 36 Abs. 1 und 2 PKG;
+- 8. gemäß § 6 WAG 2007 in Verbindung mit § 73 Abs. 1 Z 1 bis 8 und 11 BWG, § 10 Abs. 2, § 11 Abs. 4 Z 1, § 13 Abs. 1, 5, 7 und 9, § 14 Abs. 1, § 26 Abs. 2, § 33, § 73 Abs. 2 und § 74 Abs. 2 WAG 2007.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40143778","since":"2013-01-01","amended_by":"BGBl. II Nr. 384/2012"} -->
