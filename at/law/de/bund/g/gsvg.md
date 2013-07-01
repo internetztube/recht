@@ -57,7 +57,7 @@ language_status: "official"
 aus, so erstreckt sich ihre Pflichtversicherung in der Kranken- und Pensionsversicherung auf jede dieser Tätigkeiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40125170","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40151021","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Teilversicherung in der Kranken- bzw. Pensionsversicherung**
 § 3. (1) Pflichtversichert in der Krankenversicherung sind
@@ -72,6 +72,7 @@ aus, so erstreckt sich ihre Pflichtversicherung in der Kranken- und Pensionsvers
 wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG pensionsversichert waren;
 - 2. Personen, die auf Grund des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst oder einen Auslandsdienst nach § 12b des Zivildienstgesetzes leisten, wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren;
 - 3. Personen, die Übergangsgeld aus der Pensionsversicherung nach diesem Bundesgesetz beziehen, wenn sie nicht nach § 3 Abs. 5 pflichtversichert sind;
+- 3a. Personen, die Wochengeld nach diesem Bundesgesetz beziehen, soweit sie nicht nach Z 4 oder § 2 pflichtversichert sind;
 - 4. Personen, die ihr Kind (§ 116a Abs. 2) in den ersten 48 Kalendermonaten nach der Geburt oder im Fall einer Mehrlingsgeburt ihre Kinder in den ersten 60 Kalendermonaten nach der Geburt tatsächlich und überwiegend im Sinne des § 116a Abs. 4 bis 7 im Inland erziehen, wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren.
 (4) Abs. 3 Z 1, 2 und 4 ist nicht auf Personen in einem pensionsversicherungsfreien Dienstverhältnis (§ 308 Abs. 2 ASVG) anzuwenden, die
 - 1. nach dem 31. Dezember 1954 geboren sind und vor dem 1. Jänner 2005 in das pensionsversicherungsfreie Dienstverhältnis aufgenommen wurden;
@@ -79,7 +80,7 @@ wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG pensionsver
 (5) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 handelt, stehen den Pflichtversicherten in der Pensionsversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40146850","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40154017","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Ausnahmen von der Pflichtversicherung**
 § 4. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung sind ausgenommen:
@@ -124,7 +125,7 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 (4) Die Sozialversicherungsträger haben auf Ersuchen jener gesetzlichen beruflichen Vertretungen (Kammern), deren Mitglieder nach den Abs. 1 bis 3 von der Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, Auskünfte auf automationsunterstütztem Weg über den Hauptverband (§ 183) darüber zu erteilen, ob und bei welchem Versicherungsträger nach Abs. 1 Z 2 ein Kammermitglied in der Krankenversicherung nach § 14b pflichtversichert bzw. nach § l4a oder nach dem ASVG verpflichtend selbstversichert ist. Kosten, die dem Hauptverband dadurch erwachsen, sind diesem von der ersuchenden Stelle zur Gänze zu erstatten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40122585","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40151023","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Beginn der Pflichtversicherung**
 § 6. (1) Die Pflichtversicherung in der Krankenversicherung beginnt
@@ -132,7 +133,7 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 - 2. bei den im § 2 Abs. 1 Z. 2 genannten Gesellschaftern mit dem Tag der Erlangung einer die Pflichtversicherung begründenden Berechtigung durch die Gesellschaft, beim Eintritt des Gesellschafters in die Gesellschaft mit dem Tag der Antragstellung auf Eintragung des Gesellschafters in das Firmenbuch;
 - 3. bei den im § 2 Abs. 1 Z. 3 genannten Gesellschaftern mit dem Tag der Erlangung einer die Pflichtversicherung begründenden Berechtigung durch die Gesellschaft, bei Bestellung des Gesellschafters einer Gesellschaft mit beschränkter Haftung zum Geschäftsführer mit dem Tag der Antragstellung auf Eintragung des Geschäftsführers in das Firmenbuch, bei Eintritt eines Geschäftsführers in die Gesellschaft mit dem Tag des Eintrittes;
 - 4. bei den im § 3 Abs. 2 genannten Pflichtversicherten mit dem Tag des Beginnes der Ausbildung;
-- 5. mit dem Tag nach Wegfall eines Ausnahmegrundes;
+- 5. mit dem Tag nach Wegfall eines Ausnahmegrundes; bei Wegfall der Ausnahme nach § 4 Abs. 1 Z 1 auf Grund einer spätestens ab Ende des Wochengeldbezuges wirksamen Meldung der Wiederaufnahme der selbständigen Tätigkeit mit dem Ersten des Kalendermonates, in dem die selbständige Tätigkeit wieder aufgenommen wird; wird das Wochengeld für den in § 102a Abs. 1 erster Halbsatz genannten Zeitraum bezogen, so beginnt die Pflichtversicherung frühestens vier Kalendermonate nach dem Ende der Pflichtversicherung nach § 7 Abs. 1 Z 7;
 - 6. bei den im § 3 Abs. 1 Z 1 genannten Personen mit dem Tage des Anfalls der Pension oder mit dem Tage, ab dem das Übergangsgeld gebührt;
 - 7. bei den im § 3 Abs. 1 Z 3 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
 (2) Wurde ein Antrag auf Zuerkennung einer Pension (Übergangspension) gestellt, deren Bezug die Krankenversicherung nach § 3 Abs. 1 begründet, und liegt kein Ausnahmegrund vor, so hat der Versicherungsträger zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist dem Pensionswerber zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
@@ -143,19 +144,20 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
   - 4. a) bei den im § 3 Abs. 3 Z 1 genannten Personen mit dem Tag, an dem der Präsenz- oder Ausbildungsdienst angetreten wird;
   - b) bei den im § 3 Abs. 3 Z 2 genannten Personen mit dem Tag, an dem der Zivildienst oder Auslandsdienst angetreten wird;
   - c) bei den im § 3 Abs. 3 Z 3 genannten Personen mit dem Tag, ab dem Übergangsgeld bezogen wird;
-  - d) bei den im § 3 Abs. 3 Z 4 genannten Personen
+  - d) bei den im § 3 Abs. 3 Z 3a genannten Personen mit dem Ersten des Kalendermonates, in dem der Bezug des Wochengeldes beginnt;
+  - e) bei den im § 3 Abs. 3 Z 4 genannten Personen
     - – mit dem der Geburt des Kindes folgenden Kalendermonat,
     - – mit dem Kalendermonat, in dem die Annahme an Kindes Statt oder die Übernahme der unentgeltlichen Pflege erfolgt;
 - 5. bei den im § 3 Abs. 5 genannten Pflichtversicherten mit dem Tag des Beginnes der Ausbildung;
-- 6. mit dem Tag nach Wegfall eines Ausnahmegrundes.
+- 6. mit dem Tag nach Wegfall eines Ausnahmegrundes; bei Wegfall der Ausnahme nach § 4 Abs. 1 Z 1 auf Grund einer spätestens ab Ende des Wochengeldbezuges wirksamen Meldung der Wiederaufnahme der selbständigen Tätigkeit mit dem Ersten des Kalendermonates, in dem die selbständige Tätigkeit wieder aufgenommen wird; wird das Wochengeld für den in § 102a Abs. 1 erster Halbsatz genannten Zeitraum bezogen, so beginnt die Pflichtversicherung frühestens vier Kalendermonate nach dem Ende der Pflichtversicherung nach § 7 Abs. 2 Z 6.
 (4) Bei den im § 2 Abs. 1 Z 4 genannten Personen beginnt die Pflichtversicherung in der Kranken- und Pensionsversicherung
 - 1. mit dem Tag der Aufnahme der betrieblichen Tätigkeit; hat jedoch der Versicherte die Meldung nicht innerhalb der Frist gemäß § 18 erstattet, mit Beginn des Kalenderjahres, in dem die Beitragsgrundlage die Grenzen des § 25 Abs. 4 Z 2 übersteigt, es sei denn, der Versicherte macht glaubhaft, daß er die betriebliche Tätigkeit zu einem späteren Zeitpunkt begonnen hat;
 - 2. bei Personen, bei denen die Ausübung der betrieblichen Tätigkeit von einer berufsrechtlichen Berechtigung abhängt, mit dem Tag der Erlangung der maßgeblichen Berechtigung;
-- 3. mit dem Tag nach Wegfall eines Ausnahmegrundes.
+- 3. mit dem Tag nach Wegfall eines Ausnahmegrundes; bei Wegfall der Ausnahme nach § 4 Abs. 1 Z 10 auf Grund einer spätestens ab Ende des Wochengeldbezuges wirksamen Anzeige der Wiederaufnahme der selbständigen Tätigkeit mit dem Ersten des Kalendermonates, in dem die selbständige Tätigkeit wieder aufgenommen wird; wird das Wochengeld für den in § 102a Abs. 1 erster Halbsatz genannten Zeitraum bezogen, so beginnt die Pflichtversicherung frühestens vier Kalendermonate nach dem Ende der Pflichtversicherung nach § 7 Abs. 4 Z 4.
 (5) Bei den in § 3 Abs. 1 Z 2 genannten Personen beginnt die Pflichtversicherung in der Krankenversicherung mit dem Einlangen der Meldung beim Versicherungsträger.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40122586","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40151024","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Ende der Pflichtversicherung**
 § 7. (1) Die Pflichtversicherung in der Krankenversicherung endet
@@ -165,20 +167,20 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 - 4. bei den im § 3 Abs. 2 genannten Pflichtversicherten mit dem Tag der Beendigung der Ausbildung;
 - 5. bei den im § 3 Abs. 1 Z 3 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt;
 - 6. bei den im § 3 Abs. 1 Z 1 genannten Personen mit dem Ablauf des Kalendermonates, für den letztmalig die Pension oder das Übergangsgeld ausgezahlt wird bzw. in dem die Voraussetzung gemäß § 3 Abs. 1 Z 1 letzter Halbsatz weggefallen ist. Die vorläufige Krankenversicherung (§ 6 Abs. 2) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
-- 7. bei Eintritt eines Ausnahmegrundes mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eintritt.
+- 7. bei Eintritt eines Ausnahmegrundes mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eintritt; bei Eintritt der Ausnahme nach § 4 Abs. 1 Z 1 auf Grund einer frühestens ab Eintritt des Versicherungsfalles der Mutterschaft wirksamen Ruhendmeldung mit dem letzten Tag des Kalendermonates, der dem Eintritt des Ausnahmegrundes vorangeht.
 (2) Die Pflichtversicherung in der Pensionsversicherung endet
 - 1. bei den im § 2 Abs. 1 Z. 1 genannten pflichtversicherten Kammermitgliedern mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung erloschen ist;
 - 2. bei den im § 2 Abs. 1 Z 2 genannten Gesellschaftern nach Maßgabe des Abs. 3 mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung der Gesellschaft erloschen ist, beim Ausscheiden des Gesellschafters aus der Gesellschaft mit dem Letzten des Kalendermonates, in dem die Löschung der Eintragung des Gesellschafters im Firmenbuch beantragt worden ist;
 - 3. bei den in § 2 Abs. 1 Z 3 genannten Gesellschaftern nach Maßgabe des Abs. 3 mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung der Gesellschaft erloschen ist bzw. in dem die Eintragung des Widerrufes der Bestellung zum Geschäftsführer im Firmenbuch beantragt worden ist bzw. in dem der Geschäftsführer als Gesellschafter aus der Gesellschaft ausgeschieden ist;
-- 4. bei den im § 6 Abs. 3 Z 4 genannten Personen mit dem Wegfall des für die Versicherung maßgeblichen Tatbestandes, wobei die Pensionsversicherung nach § 3 Abs. 3 Z 2 jedenfalls nach 14 Monaten des Auslandsdienstes endet und sich das Ende der Pensionsversicherung nach § 3 Abs. 3 Z 4 nach den Bestimmungen des § 116a Abs. 3 richtet.
+- 4. bei den im § 6 Abs. 3 Z 4 genannten Personen mit dem Wegfall des für die Versicherung maßgeblichen Tatbestandes, wobei die Pensionsversicherung nach § 3 Abs. 3 Z 2 jedenfalls nach 14 Monaten des Auslandsdienstes endet und sich das Ende der Pensionsversicherung nach § 3 Abs. 3 Z 4 nach den Bestimmungen des § 116a Abs. 3 richtet. Bei den im § 3 Abs. 3 Z 3a genannten Personen endet die Pflichtversicherung mit dem letzten Tag des Kalendermonates, der dem Ende des Wochengeldbezuges vorangeht; tritt während des Bezuges von Wochengeld eine Pflichtversicherung nach § 3 Abs. 3 Z 4 oder nach § 2 ein, so endet die Pflichtversicherung mit dem letzten Tag des Kalendermonates vor Eintritt dieser Pflichtversicherung.
 - 5. bei den im § 3 Abs. 5 genannten Pflichtversicherten mit dem Tag der Beendigung der Ausbildung;
-- 6. bei Eintritt eines Ausnahmegrundes mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eintritt.
+- 6. bei Eintritt eines Ausnahmegrundes mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eintritt; bei Eintritt der Ausnahme nach § 4 Abs. 1 Z 1 auf Grund einer frühestens ab Eintritt des Versicherungsfalles der Mutterschaft wirksamen Ruhendmeldung mit dem letzten Tag des Kalendermonates, der dem Eintritt des Ausnahmegrundes vorangeht.
 (3) In den Fällen des Abs. 1 Z 2 und 3 und des Abs. 2 Z 2 und 3 endet die Pflichtversicherung unter der Voraussetzung, daß am Stichtag für die Feststellung eines Pensionsanspruches nach diesem oder einem anderen Bundesgesetz das Gesellschaftsverhältnis bzw. die Geschäftsführungsbefugnis erloschen ist, spätestens mit dem Tag vor diesem Stichtag; fällt die Pension vor dem Stichtag an, endet die Pflichtversicherung mit dem Tag vor dem Anfall der Pension.
 (4) Bei den im § 2 Abs. 1 Z 4 genannten Personen endet die Pflichtversicherung mit dem Letzten des Kalendermonates,
 - 1. in dem die Beendigung der betrieblichen Tätigkeiten erfolgt; hat der Versicherte die Abmeldung nicht innerhalb der Frist gemäß § 18 erstattet, mit dem Ende des Kalenderjahres, in dem die Beendigung der betrieblichen Tätigkeiten erfolgt, es sei denn, der Versicherte macht glaubhaft, daß er die betrieblichen Tätigkeiten zu einem früheren Zeitpunkt beendet hat;
 - 2. in dem die berufsrechtliche Berechtigung wegfällt;
 - 3. in dem der Versicherte erklärt, daß seine Einkünfte entgegen der Erklärung im Sinne des § 2 Abs. 1 Z 4 zweiter Satz die in Betracht kommende Versicherungsgrenze (§ 4 Abs. 1 Z 5 oder Z 6) nicht übersteigen werden;
-- 4. in dem ein Ausnahmegrund eintritt.
+- 4. in dem ein Ausnahmegrund eintritt; bei Eintritt der Ausnahme nach § 4 Abs. 1 Z 10 auf Grund einer frühestens ab Eintritt des Versicherungsfalles der Mutterschaft wirksamen Anzeige der Unterbrechung der selbständigen Erwerbstätigkeit mit dem letzten Tag des Kalendermonates, der dem Eintritt des Ausnahmegrundes vorangeht.
 Die Pflichtversicherung endet jedenfalls mit dem Tod des Versicherten.
 (5) Bei den in § 3 Abs. 1 Z 2 genannten Personen endet die Pflichtversicherung in der Krankenversicherung
 - 1. mit dem Letzten des Kalendermonates, in dem die Abmeldung beim Versicherungsträger erfolgt ist oder
@@ -412,7 +414,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40060132","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 18","id":"NOR40151025","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **ABSCHNITT IV**
 **Meldungen und Auskunftspflicht**
@@ -424,7 +426,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 1. für die nach § 3 Abs. 3 Z 1 pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden dem Bundesministerium für Landesverteidigung;
 - 2. für die nach § 3 Abs. 3 Z 2 pflichtversicherten Zivil- oder Auslandsdienstleistenden dem Bundesministerium für Inneres;
 - 3. für die nach § 3 Abs. 3 Z 3 pflichtversicherten BezieherInnen von Übergangsgeld dem Pensionsversicherungsträger;
-- 4. für die nach § 3 Abs. 3 Z 4 pflichtversicherten Erziehenden dem Krankenversicherungsträger.
+- 4. für die nach § 3 Abs. 3 Z 4 pflichtversicherten Erziehenden dem Krankenversicherungsträger;
+- 5. für die nach § 3 Abs. 3 Z 3a pflichtversicherten Bezieherinnen von Wochengeld dem Krankenversicherungsträger.
 (4) Von der Ausstellung von Ausweisen über Berechtigungen zur Ausübung der die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit sowie vom Erlöschen solcher Berechtigungen hat die zuständige Behörde den Versicherungsträger unverzüglich zu verständigen. Dies gilt auch für jene Daten, die gemäß § 365c der Gewerbeordnung 1994, BGBl. Nr. 194, für eine Verarbeitung im Gewerberegister vorgesehen sind, soweit diese zur Wahrnehmung der den Versicherungsträgern gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
 
 ## § 19
@@ -545,12 +548,15 @@ nicht den Betrag nach § 25 Abs. 4 oder nach § 236 lit. b, so ist Beitragsgrund
 (7) Bezieht eine nach diesem Bundesgesetz pflichtversicherte Person auch eine Pension nach dem ASVG oder diesem Bundesgesetz oder eine der in § 1 Abs. 1 Z 7, 12 und 14 lit. b B-KUVG genannten Leistungen, so sind bei der Ermittlung der Beitragsgrundlage in der Krankenversicherung nach § 25 und § 25a die Vorschriften des § 25 Abs. 4 und des § 236 lit. b nicht anzuwenden. Die Abs. 4 und 6 sind so anzuwenden, dass als Beitragsgrundlage nach dem ASVG die Pension nach § 73 ASVG und nach diesem Bundesgesetz die Pension nach § 29 heranzuziehen ist.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40134872","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 26a","id":"NOR40151026","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
-§ 26a. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 560,98 € (Anm. 1), Beitragsgrundlage für die nach § 3 Abs. 3 Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. b pflichtversicherten Ausbildungsdienst Leistenden sind 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001. An die Stelle des im ersten Satz genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag.
-(______________
-Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 1 570,35 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 1 614,32 €)
+§ 26a. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. a, 2 und 4 Pflichtversicherten ist der Betrag von 1 560,98 € (Anm. 1), Beitragsgrundlage für die nach § 3 Abs. 3 Z 3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach § 3 Abs. 3 Z 1 lit. b pflichtversicherten Ausbildungsdienst Leistenden sind 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001. Beitragsgrundlage für die nach § 3 Abs. 3 Z 3a Pflichtversicherten ist das Dreißigfache des täglichen Wochengeldes nach § 102a Abs. 5. An die Stelle des im ersten Satz genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag.
+(_____________
+Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 1 614,32 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 1 649,84 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 1 694,39 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 1 735,06 €
+gemäß BGBl. II Nr. 391/2016 für2017: 1 776,70 €)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40137688","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -597,11 +603,11 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
 
 ## § 27e
-<!-- {"label":"§ 27e","id":"NOR40060138","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 27e","id":"NOR40151027","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Beitrag für Teilversicherte in der Pensionsversicherung**
 § 27e. Die Beiträge für Teilversicherte nach § 3 Abs. 3 sind mit 22,8% der Beitragsgrundlage (§ 26a) zu bemessen. Diese Beiträge sind zu tragen
-- 1. für Teilversicherte nach § 3 Abs. 3 Z 1 lit. a sowie Z 2 und 3 vom Bund;
+- 1. für Teilversicherte nach § 3 Abs. 3 Z 1 lit. a sowie Z 2, 3 und 3a vom Bund;
 - 1a. für Teilversicherte nach § 3 Abs. 3 Z 1 lit. b aus Mitteln des Bundesministeriums für Landesverteidigung;
 - 2. für Teilversicherte nach § 3 Abs. 3 Z 4 zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes.
 
@@ -718,12 +724,12 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 § 34b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40134321","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 35","id":"NOR40151028","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Verzugszinsen**
 § 35. (1) Die Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, mit dem Ablauf des Kalendermonates fällig, für den sie zu leisten sind. Der Beitragsschuldner hat auf seine Gefahr und Kosten die Beiträge an den Versicherungsträger unaufgefordert einzuzahlen. Sie bilden mit den Beiträgen zur Unfallversicherung eine einheitliche Schuld. Soweit der Versicherungsträger Beiträge für die Allgemeine Unfallversicherungsanstalt (§ 250) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Verzugszinsen, sonstigen Nebengebühren (§ 37 Abs. 2), Gerichts- und Justizverwaltungsgebühren sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Teilzahlungen werden anteilsmäßig und bei Beitragsrückständen auf den jeweils ältesten Rückstand angerechnet.
 (2) Werden die Beiträge durch den Versicherungsträger für die Beitragsmonate eines Kalendervierteljahres gemeinsam vorgeschrieben, so sind diese Beiträge mit dem Ablauf des zweiten Monates des betreffenden Kalendervierteljahres fällig. Werden Beiträge auf Grund einer nachträglichen Feststellung der Einkünfte des Versicherten durch die Finanzbehörden vorgeschrieben, so sind sie mit dem Letzten des zweiten Monates des Kalendervierteljahres fällig, in dem die Vorschreibung erfolgt.
-(3) Ergibt die Feststellung der endgültigen Beitragsgrundlage nach § 25 Abs. 6 eine Beitragsschuld des/der Versicherten, so ist diese in dem Kalenderjahr, das der Feststellung der endgültigen Beitragsgrundlage folgt, in vier gleichen Teilbeträgen jeweils am Letzten des zweiten Monates der Kalendervierteljahre abzustatten. Solche Beiträge sind jedenfalls mit Ablauf jenes Kalendermonates fällig, der dem Ende der Pflichtversicherung folgt oder in dem der Stichtag einer Pension aus eigener Pensionsversicherung liegt. Auf Antrag des Versicherten kann, soweit dies nach seinen wirtschaftlichen Verhältnissen gerechtfertigt erscheint, die Beitragsschuld gestundet bzw. deren Abstattung in Raten bewilligt werden. Eine Stundung der Beitragsschuld ist bis zum Ablauf von einem Jahr nach Fälligkeit zulässig. Die Abstattung in Raten hat innerhalb von einem Jahr zu erfolgen.
+(3) Ergibt die Feststellung der endgültigen Beitragsgrundlage nach § 25 Abs. 6 eine Beitragsschuld der versicherten Person, so ist diese in dem Kalenderjahr, das der Feststellung der endgültigen Beitragsgrundlage folgt, in vier gleichen Teilbeträgen jeweils am Letzten des zweiten Monates der Kalendervierteljahre abzustatten. Abweichend davon ist unter Bedachtnahme auf die wirtschaftlichen Verhältnisse die Beitragsschuld auf Antrag der versicherten Person in den der Feststellung der endgültigen Beitragsgrundlage folgenden drei Kalenderjahren in zwölf gleichen Teilbeträgen jeweils am Letzten des zweiten Monates der Kalendervierteljahre abzustatten, soweit die endgültige Beitragsgrundlage nach § 25 Abs. 6 für das Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung und die darauf folgenden zwei Kalenderjahre festgestellt wird; der Antrag kann bis zum 31. März des Kalenderjahres, das der Feststellung der endgültigen Beitragsgrundlage folgt, gestellt werden. Solche Beiträge sind jedenfalls mit Ablauf jenes Kalendermonates fällig, der dem Ende der Pflichtversicherung folgt oder in dem der Stichtag einer Pension aus eigener Pensionsversicherung liegt. Auf Antrag der versicherten Person kann, soweit dies nach ihren wirtschaftlichen Verhältnissen gerechtfertigt erscheint, die Beitragsschuld gestundet bzw. deren Abstattung in Raten bewilligt werden. Eine Stundung der Beitragsschuld ist bis zum Ablauf eines Jahres nach Fälligkeit zulässig. Die Abstattung in Raten hat innerhalb eines Jahres zu erfolgen.
 (4) Ist im Zeitpunkt der Feststellung der endgültigen Beitragsgrundlage gemäß § 25 Abs. 6 die Pflichtversicherung bereits beendet und ergibt sich aus dieser Feststellung eine Beitragsschuld, so sind diese Beiträge mit dem Ablauf des zweiten Kalendermonates fällig, der dieser Beitragsfeststellung folgt. Abs. 3 vierter Satz gilt entsprechend.
 (4a) Guthaben auf dem Beitragskonto sind auf Antrag der versicherten Person unter Bedachtnahme auf § 41 auszuzahlen. Unter einem Guthaben ist jede Gutbuchung auf dem Beitragskonto der versicherten Person zu verstehen, wie sie etwa aus einer Überzahlung, einer Nachbemessung, einer Vergütung im Rahmen des Mehrversicherungsausgleichs nach § 35b Abs. 5 oder einer Erstattung nach § 36 entsteht. Besteht bei der gemeinsamen Vorschreibung für die Beitragsmonate eines Kalendervierteljahres nach Abs. 2 auf dem Beitragskonto der versicherten Person ein Guthaben, so sind die in diesem Kalendervierteljahr fälligen bzw. abzustattenden Beträge mit dem Guthaben zu verrechnen. Eine nach der Verrechnung noch offene Beitragsschuld bleibt mit dem Ablauf des zweiten Monats des laufenden Kalendervierteljahres fällig, ein nach der Verrechnung verbleibendes Guthaben (Rest der Gutbuchung) ist auf Antrag der versicherten Person auszuzahlen.
 (5) Werden die Beiträge nicht innerhalb von 15 Tagen nach der Fälligkeit eingezahlt, so sind von diesen rückständigen Beiträgen Verzugszinsen in einem Hundertsatz der rückständigen Beiträge zu entrichten. Erfolgt die Einzahlung zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der 15-Tage-Frist, so bleibt diese Verspätung ohne Rechtsfolgen. Der Hundertsatz berechnet sich jeweils für ein Kalenderjahr aus dem Basiszinssatz (Art. I § 1 Abs. 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) zuzüglich acht Prozentpunkten; dabei ist der Basiszinssatz, der am 31. Oktober eines Kalenderjahres gilt, für das nächste Kalenderjahr maßgebend. Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Zeitpunkt einer Änderung dieses Hundertsatzes liegen, sind die Verzugszinsen, soweit sie zu diesem Zeitpunkt nicht bereits vorgeschrieben sind, mit dem jeweils geänderten Hundertsatz zu berechnen. § 108 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt entsprechend. Für die Berechnung der Verzugszinsen können die rückständigen Beiträge auf den vollen Eurobetrag abgerundet werden. Der Versicherungsträger kann die Verzugszinsen herabsetzen oder nachsehen, wenn durch die Einhebung in voller Höhe die wirtschaftlichen Verhältnisse des Beitragsschuldners gefährdet wären. Die Verzugszinsen können überdies nachgesehen werden, wenn es sich um einen kurzfristigen Zahlungsverzug handelt und der Beitragsschuldner ansonsten regelmäßig seine Beitragspflicht erfüllt hat.
@@ -1245,15 +1251,16 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (3) Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht. Die Satzung kann die Gewährung der freiwilligen Leistungen von der Zurücklegung einer Versicherungszeit beim Versicherungsträger, die mit höchstens zwölf Monaten festgesetzt werden darf, abhängig machen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40146862","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 82","id":"NOR40151029","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Anspruchsberechtigung**
 § 82. (1) Die Anspruchsberechtigung der Pflicht- und Weiterversicherten (§ 2, § 3 Abs. 1 und 2 und § 8) für sich sowie für ihre mitversicherten Familienangehörigen (§ 10) und für ihre Angehörigen (§ 83) auf Pflichtleistungen der Krankenversicherung entsteht, soweit auf Grund des § 58 nichts anderes bestimmt wird, mit dem Beginn der Versicherung.
 (2) Auf Pflichtleistungen aus dem Versicherungsfall der Krankheit besteht auch dann ein Rechtsanspruch, wenn die Krankheit im Zeitpunkt des Entstehens der Anspruchsberechtigung bestanden hat. Das gleiche gilt für Pflichtleistungen aus dem Versicherungsfall der Mutterschaft wenn dieser bereits zu einem Zeitpunkt der vor dem Entstehen der Anspruchsberechtigung liegt, eingetreten ist und keine Anspruchsberechtigung gegenüber einem anderen gesetzlichen Krankenversicherungsträger besteht.
 (3) Die Anspruchsberechtigung auf Leistungen für mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) steht, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, den Versicherten (§ 2, § 3 Abs. 1 und 2 und § 8) zu.
-(4) Die Anspruchsberechtigung auf Pflichtleistungen erlischt, soweit in den Abs. 5 und 6 nichts anderes bestimmt wird, mit dem Ende der Versicherung.
+(4) Die Anspruchsberechtigung auf Pflichtleistungen erlischt, soweit in den Abs. 5, 6 und 7 nichts anderes bestimmt wird, mit dem Ende der Versicherung.
 (5) Für Pflichtversicherte (§§ 2 und 3 Abs. 1 und 2), für deren mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) besteht über das Ende der Versicherung hinaus ein Anspruch auf Pflichtleistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft sowie auf Leistungen der chirurgischen und konservierenden Zahnbehandlung bis zur vorgesehenen Höchstdauer, längstens jedoch durch 13 Wochen, wenn der Versicherungsfall vor dem Ende der Versicherung eingetreten ist, sofern kein anderweitiger Anspruch auf Leistungen einer gesetzlichen Krankenversicherung bzw. Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist. Dies gilt auch für Anspruchsberechtigte nach § 104a aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit.
 (6) Über die Bestimmungen des Abs. 5 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung längstens jedoch durch 13 Wochen zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
+(7) Endet die Pflichtversicherung auf Grund einer frühestens ab Eintritt des Versicherungsfalles der Mutterschaft wirksamen Ruhendmeldung oder Anzeige der Unterbrechung der selbständigen Tätigkeit durch Eintritt der Ausnahme nach § 4 Abs. 1 Z 1 oder 10, so bleibt die Anspruchsberechtigung auf Pflichtleistungen aus den Versicherungsfällen der Krankheit, Mutterschaft sowie auf Leistungen der chirurgischen und konservierenden Zahnbehandlung aufrecht. Die Anspruchsberechtigung auf Wochengeld nach § 102a besteht nur dann, wenn die Versicherte vor dem Ende der Pflichtversicherung mindestens sechs Monate auf Grund einer selbständigen Erwerbstätigkeit in der Krankenversicherung nach diesem Bundesgesetz pflichtversichert war. Die Anspruchsberechtigung endet in allen Fällen spätestens mit dem Ende des Bezuges des Wochengeldes nach § 102a.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40151030","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
@@ -1601,14 +1608,14 @@ gemäß BGBl. II Nr. 288/2014 für 2015: 18,46 €)
 (3) Der Versicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 gilt entsprechend.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40022482","since":"2001-07-01","amended_by":"BGBl. I Nr. 100/2001"} -->
+<!-- {"label":"§ 102","id":"NOR40151031","since":"2013-07-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Leistungen aus dem Versicherungsfall der Mutterschaft**
 § 102. (1) Der Versicherungsfall der Mutterschaft umfaßt die Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
 (2) Ärztlicher Beistand, Hebammenbeistand und Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern sind als Pflichtleistungen in sinngemäßer Anwendung des § 91 zu gewähren.
 (3) Heilmittel und Heilbehelfe sind in sinngemäßer Anwendung der Bestimmungen der §§ 92 und 93 zu gewähren.
 (4) Für die Entbindung ist Pflege in einer Krankenanstalt (auch in einem Entbindungsheim) für längstens zehn Tage in sinngemäßer Anwendung der Bestimmungen der §§ 95 bis 98 zu gewähren.
-(5) Betriebshilfe bzw. Wochengeld (§ 102a) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
+(5) Betriebshilfe bzw. Wochengeld (§ 102a) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind. Wochengeld gebührt auch weiblichen Personen, die im Zeitraum nach § 102a Abs. 1 auf Grund einer frühestens ab Eintritt des Versicherungsfalles der Mutterschaft wirksamen Ruhendmeldung oder Anzeige der Unterbrechung der selbständigen Tätigkeit nach § 4 Abs. 1 Z 1 oder 10 von der Pflichtversicherung ausgenommen sind, wenn sie vor dem Ende der Pflichtversicherung mindestens sechs Monate auf Grund einer selbständigen Erwerbstätigkeit in der Krankenversicherung nach diesem Bundesgesetz pflichtversichert waren. Zeiten der vorübergehenden Unterbrechung der Pflichtversicherung auf Grund einer selbständigen Erwerbstätigkeit in dem im § 102a Abs. 1 angeführten Zeitraum gelten als der Ausübung einer sozialversicherungspflichtigen Erwerbstätigkeit im Sinne des § 24 Abs. 2 des Kinderbetreuungsgeldgesetzes (KBGG), BGBl. I Nr. 103/2001, gleichgestellt, wenn unmittelbar in den letzten sechs Kalendermonaten zuvor eine Erwerbstätigkeit im Sinne des § 24 Abs. 1 Z 2 KBGG tatsächlich ausgeübt wurde und keine Leistungen aus der Arbeitslosenversicherung bezogen wurden.
 
 ## § 102a
 <!-- {"label":"§ 102a","id":"NOR40146865","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
@@ -2204,7 +2211,7 @@ für 2015: 2 308,11 €)
 für 2016: 2 335,81 €
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40137690","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 133","id":"NOR40154019","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 133. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
