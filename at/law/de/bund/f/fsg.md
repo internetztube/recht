@@ -1061,7 +1061,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (5) Wenn die Fahrschule ihre Mitwirkung am Lenkberechtigungserteilungsverfahren beharrlich verweigert (insbesondere wenn die Fahrschule die Vornahme von Eintragungen im Führerscheinregister entsprechend den Bestimmungen der §§ 16b Abs. 1 verweigert oder diese wiederholt mangelhaft vornimmt) so ist nach einem Zeitraum von drei Monaten von der Behörde eine Verwarnung mit der Androhung des Entzuges der Berechtigung gemäß Abs. 1 Z 1 lit. d und gegebenenfalls der Fahrschulbewilligung anzudrohen. Wurden nach einem weiteren Zeitraum von drei Monaten die Mängel oder Missstände nicht beseitigt, ist die Berechtigung gemäß Abs. 1 Z 1 lit. d zu entziehen. Gleichzeitig kann auch die Vertrauenswürdigkeit gemäß § 109 Abs. 1 lit. b KFG 1967 in Frage gestellt werden und bejahendenfalls die Fahrschulbewilligung entzogen werden. Frühestens ein Monat nach Entziehung der genannten Berechtigung kann die Fahrschule erneut den Antrag auf Zuerkennung der Berechtigung gemäß Abs. 1 Z 1 lit. d und gegebenenfalls der Fahrschulbewilligung stellen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40129873","since":"2013-01-19","amended_by":"BGBl. I Nr. 61/2011"} -->
+<!-- {"label":"§ 37","id":"NOR40171001","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **9. Abschnitt**
 **Strafbestimmungen**
@@ -1077,7 +1077,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 - 1. die Lenkberechtigung entzogen wurde oder
 - 2. gemäß § 30 Abs. 1 ein Lenkverbot ausgesprochen wurde.
 (5) Bei einer Verwaltungsübertretung nach Abs. 3 Z 2 und 3, nach Abs. 4, sowie nach § 37a finden die Bestimmungen der §§ 21 Abs. 2 und 50 VStG, BGBl. Nr. 52/1991, keine Anwendung.
-(6) Bei Übertretung der in §§ 14 Abs. 3, 19 Abs. 5 zweiter Satz und 22 Abs. 2 enthaltenen Bestimmungen kann § 50 VStG mit der Maßgabe angewendet werden, daß Geldstrafen bis 72 Euro sofort eingehoben werden können.
+(Anm.: Abs. 6 aufgehoben durch § 66b Abs. 19 Z 3 VStG, BGBl. Nr. 52/1991)
 (7) Beim Verdacht einer Übertretung der Vorschriften dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen kann von den Organen des öffentlichen Sicherheitsdienstes und der Straßenaufsicht als vorläufige Sicherheit gemäß § 37a VStG ein Betrag bis 726 Euro festgesetzt werden.
 (8) Die eingehobenen Strafgelder fließen der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die das Strafverfahren in erster Instanz durchführt. Sie sind für die Vollziehung dieses Bundesgesetzes zu verwenden.
 
