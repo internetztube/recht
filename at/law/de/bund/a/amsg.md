@@ -573,6 +573,22 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (4) Der Verwaltungsrat hat auf Vorschlag des Vorstandes Grundsätze hinsichtlich der näheren Voraussetzungen des Kombilohnes festzulegen. Die Richtlinie hat insbesondere die Höchstdauer der Beihilfengewährung und eine Entgeltobergrenze festzulegen und die Berücksichtigung von Sonderzahlungen bei der Gewährung der Beihilfe vorzusehen. Die Richtlinie bedarf der Bestätigung des Bundesministers für Wirtschaft und Arbeit.
 (5) Das Arbeitsmarktservice hat für eine Evaluierung des Kombilohnes zu sorgen.
 
+## § 34b
+<!-- {"label":"§ 34b","id":"NOR40149284","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+
+**Fachkräftestipendium**
+§ 34b. (1) Arbeitskräfte oder arbeitslose Personen, können für die Dauer einer Fachkräfteausbildung ein Stipendium erhalten, wenn sie folgende Voraussetzungen erfüllen:
+- 1. Mindestens vier Jahre arbeitslosenversicherungspflichtige unselbständige oder pensionsversicherungspflichtige selbständige Erwerbstätigkeit innerhalb der letzten 15 Jahre;
+- 2. Arbeitslosigkeit oder Karenzierung des bestehenden Dienstverhältnisses (oder Ruhen der selbständigen Erwerbstätigkeit) für die Dauer der Ausbildung;
+- 3. Qualifikation unter dem Fachhochschulniveau;
+- 4. Nachweis der bestandenen Aufnahmeprüfung oder der Erfüllung der sonstigen Aufnahmevoraussetzungen, oder wenn keine solchen Aufnahmebedingungen bestehen, die Absolvierung einer Bildungs- und Karriereberatung sowie die Glaubhaftmachung der Eignung für eine der Richtlinie gemäß Abs. 3 entsprechende Vollzeitausbildung mit einem formalen Bildungsabschluss;
+- 5. Nachweis der Ausbildungsfortschritte.
+(2) Bestehen vor Antritt der Ausbildung Zweifel, ob eine Person die Ausbildung erfolgreich beenden kann, so sind diese auf geeignete Weise, etwa im Wege einer vorgelagerten Berufsorientierungsphase, zu klären.
+(3) Der Verwaltungsrat hat auf Vorschlag des Vorstandes in einer Richtlinie jene Ausbildungen festzulegen, die mit hoher Wahrscheinlichkeit arbeitsmarktpolitisch verwertbar sind. Dabei sind insbesondere jene Ausbildungen (Berufe) zu berücksichtigen, an denen auf dem Arbeitsmarkt ein Mangel herrscht. Die Auswahl hat unter Berücksichtigung von Arbeitsmarkt- und Berufsprognosen zu erfolgen. Werden derartige Ausbildungen an einer Lehranstalt, deren Lehrprogramme zu staatlich anerkannten Lehrzielen führen, angeboten, so dürfen diese durch ein Fachkräftestipendium gefördert werden. Tertiäre Ausbildungen (Studien an Universitäten oder Fachhochschulen) können mit dem Fachkräftestipendium nicht gefördert werden. Der Verwaltungsrat hat weiters auf Vorschlag des Vorstandes Richtlinien hinsichtlich der näheren Voraussetzungen des Fachkräftestipendiums festzulegen. Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Soziales und Konsumentenschutz. Die Richtlinien sind im Internet auf der Homepage des Arbeitsmarktservice kundzumachen.
+(4) Das Stipendium gebührt für die Dauer der Teilnahme an der Ausbildung, jeweils längstens für sechs Monate und insgesamt für längstens drei Jahre. Es beträgt täglich ein Dreißigstel des Ausgleichszulagenrichtsatzes für Alleinstehende gemäß § 293 Abs. 1 lit. a sublit. bb ASVG, abzüglich des Krankenversicherungsbeitrages, ohne Erhöhungsbetrag. Ausbildungsfreie Zeiten (Ferien, Prüfungsvorbereitung ohne Unterricht) unterbrechen den Bezug nur, wenn deren Ausmaß mehr als drei Monate pro Jahr beträgt. Eine geringfügig versicherte Beschäftigung neben dem Stipendium ist möglich.
+(5) Für die Kranken-, Unfall- und Pensionsversicherung gilt das Stipendium als Beihilfe zur Deckung des Lebensunterhaltes. Im Krankheitsfall wird das Stipendium für die ersten 21 Tage der Erkrankung weiter gewährt und gebührt für diese Zeit kein Krankengeld. Im Übrigen gelten, soweit keine besonderen Regelungen getroffen wurden, die für Beihilfen zur Deckung des Lebensunterhaltes geltenden Bestimmungen auch für Fachkräftestipendien.
+(6) Die Bezieher eines Stipendiums sind verpflichtet dem Arbeitsmarktservice sämtliche Umstände und Ereignisse, die der Teilnahme an der Ausbildung entgegen stehen oder einen erfolgreichen Abschluss verhindern können, unverzüglich mitzuteilen. Liegen die Voraussetzungen für einen erfolgreichen Abschluss der Ausbildung nicht mehr vor, so ist das Stipendium einzustellen. Für die Rückforderung des Stipendiums gilt § 38 AMSG.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40066209","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
@@ -1091,6 +1107,12 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 § 79. (1) § 37b in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 tritt mit Ablauf des 31. Dezember 2001 außer Kraft; er ist jedoch auf vor diesem Zeitpunkt erworbene Berechtigungen und Verpflichtungen weiter anzuwenden.
 (2) Die Verordnung des Bundesministers für Arbeit und Soziales über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge zur Arbeitslosen-, Kranken-, Unfall- und Pensionsversicherung für Bezieher einer Beihilfe zur Deckung des Lebensunterhaltes, BGBl. Nr. 432/1994, tritt mit Ablauf des 31. Dezember 2003 außer Kraft.
 (3) § 37b Abs. 3 letzter Satz und Abs. 4 fünfter Satz sowie § 37c Abs. 4 letzter Satz und Abs. 6 fünfter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit Ablauf des 31. Dezember 2015 außer Kraft.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR40149285","since":"2013-07-01"} -->
+
+**Evaluierung**
+§ 80. Das Arbeitsmarktservice Österreich hat die Auswirkungen und die Entwicklung der Inanspruchnahme des mit 1. Juli 2013 eingeführten Fachkräftestipendiums gemäß § 34b im Jahr 2014 zu evaluieren und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz über die Ergebnisse zu berichten.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12112688","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
