@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Diese Verordnung bestimmt Standards für Verteilernetzbetreiber bezüglich der Sicherheit, Zuverlässigkeit und Qualität der gegenüber den Netzbenutzern und anderen Marktteilnehmern zu erbringenden Dienstleistungen sowie Kennzahlen zur Überwachung der Einhaltung dieser Standards.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40145742","since":"2013-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40152826","since":"2013-07-01","amended_by":"BGBl. II Nr. 192/2013"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
@@ -31,13 +31,13 @@ language_status: "official"
 - 4. „Beschwerde“ eine vom Netzbenutzer an den Verteilernetzbetreiber gerichtete Beanstandung in Bezug auf die Netzdienstleistung;
 - 5. „Netzdienstleistung“ die Gesamtheit der im Rahmen des jeweiligen zwischen dem Verteilernetzbetreiber und dem Netzbenutzer sowie anderen Marktteilnehmern abgeschlossenen Vertrags zu erbringenden Dienstleistungen;
 - 6. „regional außergewöhnliche Ereignisse“ Ereignisse, mit denen erfahrungsgemäß in einer bestimmten Region nicht zu rechnen ist und denen auch mit hinreichender Sorgfalt errichtete und betriebene Anlagen nicht störungsfrei standhalten würden;
-- 7. „Versorgungsunterbrechung“ eine zufällige und/oder störungsbedingte (ungeplante) oder vorgesehen und/oder betrieblich notwendige (geplante) Unterbrechung der Versorgung oder der Einspeisemöglichkeit eines oder mehrerer Netzbenutzer.
+- 7. „Versorgungsunterbrechung“ eine zufällige und/oder störungsbedingte (ungeplante) oder vorgesehene und/oder betrieblich notwendige (geplante) Unterbrechung der Versorgung oder der Einspeisemöglichkeit eines oder mehrerer Netzbenutzer.
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 Abs. 1 ElWOG 2010.
 (3) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
-(4) Soweit in dieser Verordnung auf Bestimmungen anderer Bundesgesetz oder Verordnungen verwiesen wird, sind die Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
+(4) Soweit in dieser Verordnung auf Bestimmungen anderer Bundesgesetze oder Verordnungen verwiesen wird, sind die Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40145743","since":"2013-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40152827","since":"2013-07-01","amended_by":"BGBl. II Nr. 192/2013"} -->
 
 **2. Abschnitt**
 **Standards**
@@ -53,7 +53,7 @@ language_status: "official"
 - 6. Anzahl und Lage der Zählerplätze (falls bekannt).
 (4) Sind die Angaben des Antragstellers für die Beantwortung durch den Verteilernetzbetreiber nicht ausreichend, hat dieser die benötigten weiteren Angaben umgehend schriftlich vom Netzbenutzer anzufordern.
 (5) Sind umfangreichere technische Erhebungen für die Bearbeitung der in Abs. 1 und 2 genannten Anträge und Anfragen durch den Verteilernetzbetreiber notwendig, so hat dieser innerhalb der in diesen Absätzen genannten jeweiligen Fristen zumindest eine Ansprechperson zu benennen und einen konkreten Vorschlag zur weiteren Vorgangsweise zu unterbreiten.
-(6) Der Verteilernetzbetreiber hat mit dem Netzbenutzer eine angemessene und verbindliche Frist für die Durchführung des Netzzutritts schriftlich zu vereinbaren und einzuhalten.
+(6) Der Verteilernetzbetreiber hat mit dem Netzbenutzer eine angemessene und verbindliche Frist für die Durchführung des Netzzutritts zu vereinbaren. Wird der Netzzutritt in Abwesenheit des Netzbenutzers hergestellt, ist dieser über die Durchführung umgehend schriftlich zu informieren. Ist für die Durchführung des Netzzutritts die Anwesenheit des Netzbenutzers erforderlich, gilt § 11 Satz 1 sinngemäß.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40145744","since":"2013-01-01"} -->
@@ -125,17 +125,17 @@ language_status: "official"
 (6) Innerhalb der Frist gemäß Abs. 5 sind dem Netzbenutzer oder dem von ihm Bevollmächtigten auf Anfrage die genauen Spezifikationen der Schnittstellen diskriminierungsfrei und kostenlos zur Verfügung zu stellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40145751","since":"2013-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40152828","since":"2013-07-01","amended_by":"BGBl. II Nr. 192/2013"} -->
 
 **Termineinhaltung**
-§ 11. Ist für die Durchführung von Reparaturen und Wartungen die Anwesenheit des Netzbenutzers erforderlich, hat der Verteilernetzbetreiber mit dem Netzbenutzer Zeitfenster von zwei Stunden zu vereinbaren und dabei Terminwünsche des Netzbenutzers möglichst zu berücksichtigen. Ist die Anwesenheit des Netzbenutzers bei der Ablesung erforderlich, hat der Verteilernetzbetreiber den Netzbenutzer ist der Termin gemäß § 10 Abs. 2 ebenfalls als zweistündiges Zeitfenster anzugeben.
+§ 11. Ist für die Durchführung von Reparaturen und Wartungen die Anwesenheit des Netzbenutzers erforderlich, hat der Verteilernetzbetreiber mit dem Netzbenutzer Zeitfenster von zwei Stunden zu vereinbaren und dabei Terminwünsche des Netzbenutzers möglichst zu berücksichtigen. Ist die Anwesenheit des Netzbenutzers bei der Ablesung erforderlich, ist diesem in der Information über den Termin der Ablesung gemäß § 10 Abs. 2 ebenfalls ein zweistündiges Zeitfenster anzugeben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40145752","since":"2013-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40152829","since":"2013-07-01","amended_by":"BGBl. II Nr. 192/2013"} -->
 
 **Kundeninformation und Beschwerdemanagement**
 § 12. (1) Der Verteilernetzbetreiber hat die Einbringung von Anfragen und Beschwerden jedenfalls schriftlich und telefonisch zu ermöglichen und den Netzbenutzer darüber zu informieren. Als Mindeststandard muss die Erreichbarkeit des Verteilernetzbetreibers über eine Kundenhotline innerhalb der allgemeinen Geschäftszeiten gewährleistet sein.
-(2) Anfragen und Beschwerden von Netzbenutzern an den Verteilernetzbetreiber sind von diesem binnen fünf Arbeitstagen ab Einlangen zu beantworten. Ist eine Beantwortung aus nicht vom Verteilernetzbetreiber zu verantwortenden Gründen nicht innerhalb dieser Frist möglich, hat der Verteilernetzbetreiber den Netzbenutzer innerhalb derselben Frist über die weitere Vorgangsweise, die voraussichtliche Bearbeitungsdauer sowie die Kontaktdaten einer Ansprechperson zu informieren.
+(2) Anfragen und Beschwerden von Netzbenutzern an den Verteilernetzbetreiber sind von diesem binnen fünf Arbeitstagen ab Einlagen zu beantworten und dabei abschließend zu erledigen. Ist eine Erledigung innerhalb dieser Frist nicht möglich, so hat die Beantwortung zumindest über die weitere Vorgangsweise, die voraussichtliche Bearbeitungsdauer sowie die Kontaktdaten einer Ansprechperson zu informieren.
 (3) Im Falle einer für den Netzbenutzer nicht zufriedenstellenden Erledigung seiner Beschwerde hat der Verteilernetzbetreiber den Netzbenutzer über die Möglichkeit der Einleitung eines Schlichtungsverfahrens gemäß § 26 E-ControlG in geeigneter Weise zu informieren.
 (4) Der Verteilernetzbetreiber ist verpflichtet, dem Netzbenutzer online die folgenden verrechnungsrelevanten Daten übersichtlich zur Verfügung zu stellen oder die Anforderung dieser Daten über ein Kontaktformular auf der Internetpräsenz des Verteilernetzbetreibers zu ermöglichen und diese binnen fünf Arbeitstagen elektronisch beziehungsweise auf Wunsch des Netzbenutzers auf dem Postweg zu übermitteln. Zusätzlich ist dem Netzbenutzer die Möglichkeit einzuräumen, die Übermittlung dieser Daten schriftlich oder telefonisch anzufragen.
 - 1. Name und Vorname bzw. Firma und Anschrift des Netzbenutzers;
@@ -160,7 +160,7 @@ language_status: "official"
 § 13. Die in §§ 3 bis 6, 7 Abs. 1 bis 3 sowie §§ 10 bis 12 festgelegten Standards gelten als erfüllt, wenn sie vom Verteilernetzbetreiber in 95 % oder mehr der entsprechenden Fälle je Standard eingehalten werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40145754","since":"2013-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40152830","since":"2013-07-01","amended_by":"BGBl. II Nr. 192/2013"} -->
 
 **3. Abschnitt**
 **Kennzahlen**
@@ -176,8 +176,8 @@ language_status: "official"
 - 8. die durchschnittliche leistungsgewichtet ermittelte Nichtverfügbarkeit ASIDI gerechnet auf Basis der ungeplanten Versorgungsunterbrechungen basierend auf einem gleitenden 3-Jahres-Durchschnitt gemäß folgender Formel: ASIDI = Σ(ri*Li)/LT. Versorgungsunterbrechungen bedingt durch regional außergewöhnliche Ereignisse sind nicht zu berücksichtigen.
 (2) Der Verteilernetzbetreiber hat der Regulierungsbehörde die gemäß § 7 Abs. 4 und 5 vorgegebenen Standards in geeigneter Weise nachzuweisen. Dafür sind die folgenden Daten für jede Versorgungsunterbrechung auf der Hoch- und Mittelspannungsebene von mehr als einer Sekunde zu erheben und der Regulierungsbehörde jährlich zum 31. März für das vorangegangene Kalenderjahr zu übermitteln: Angabe ob geplante oder ungeplante Versorgungsunterbrechung unter Angabe der Ursache, der verursachenden und betroffenen Netz- und Spannungsebene(n), des Beginns und der Dauer, der Anzahl und installierte Leistung (MVA) der betroffenen Umspanner (Anlagen), der Anzahl der betroffenen Netzbenutzer und der jeweils betroffenen Leistung und Energie, jeweils getrennt nach Spannungsebenen.
 (3) Der Verteilernetzbetreiber hat der Regulierungsbehörde den gemäß § 8 vorgegebenen Standard jährlich zum 31. März für das vorangegangene Kalenderjahr in geeigneter Weise nachzuweisen. Jeder Verteilernetzbetreiber, der keine eigene Messung durchführt, hat zumindest eine für sein Netzgebiet repräsentative Messung nachzuweisen. Koordinierte Messungen der Verteilernetzbetreiber im gesamten Bundesgebiet sind zulässig. Die Messungen sind in folgendem Modus durchzuführen
-- 1. Es sind jährlich Messungen an 360 verschiedenen Messstellen im gesamten Bundesgebiet für mindestens drei aufeinanderfolgende Wochen durchzuführen. Die Auswahl dieser Messstellen erfolgt jährlich aus der Gesamtheit der im Anhang aufgelisteten Messstellen basierend auf einem statistischen, dem Stand der Technik entsprechenden Auswahlverfahren, das der Regulierungsbehörde vorzulegen und mit ihr abzustimmen ist. 40 weitere Messstellen sind jedes Jahr in den gleichen drei Kalenderwochen zu messen. Die Auswahl dieser Messstellen ist zu begründen und der Regulierungsbehörde vorzulegen und mit ihr abzustimmen.
-- 2. In allen Umspannwerken des gesamten Bundesgebiets sind gemäß § 17 Abs. 3 die Messungen von Spannungseinbrüchen, -erhöhungen sowie -unterbrechungen ganzjährig und durchgehend durchzuführen.
+- 1. Es sind jährlich Messungen an 360 verschiedenen Messstellen im gesamten Bundesgebiet für mindestens drei auf einander folgende Wochen durchzuführen. Die Auswahl dieser Messstellen erfolgt jährlich basierend auf einem statistischen, dem Stand der Technik entsprechenden Auswahlverfahren, das der Regulierungsbehörde vorzulegen und mit ihr abzustimmen ist. 40 weitere Messstellen sind jedes Jahr in den gleichen drei Kalenderwochen zu messen. Die Auswahl dieser Messstellen ist zu begründen und der Regulierungsbehörde vorzulegen und mit ihr abzustimmen.
+- 2. In allen Umspannwerken des gesamten Bundesgebiets sind gemäß § 16 Abs. 3 die Messungen von Spannungseinbrüchen, -erhöhungen sowie -unterbrechungen ganzjährig und durchgehend durchzuführen.
 (4) Sämtliche Daten, die zur Berechnung der in den Absätzen 1 bis 3 aufgelisteten Kennzahlen notwendig sind, hat der Verteilernetzbetreiber für einen Zeitraum von sieben Jahren aufzubewahren und der Regulierungsbehörde auf Nachfrage zu übermitteln.
 
 ## § 15
@@ -190,9 +190,9 @@ language_status: "official"
 (2) § 2 Abs. 1 Z 7, § 2 Abs. 4, § 3 Abs. 6, § 11, § 12 Abs. 2, § 14 Abs. 3 Z 1 und 2, § 16 Abs. 1 und § 16 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 192/2013 treten mit 1. Juli 2013 in Kraft.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40145756","since":"2013-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40152832","since":"2013-07-01","amended_by":"BGBl. II Nr. 192/2013"} -->
 
 **Übergangsbestimmung**
-§ 16. (1) Netzbetreiber haben der Verpflichtung zur Veröffentlichung und Übermittlung an die Regulierungsbehörde gemäß § 15 Abs. 1 Z 1 bis 6 sowie der Verpflichtung zur Übermittlung der in § 15 Abs. 2 und 3 genannten Kennzahlen erstmals am 31. März 2015 auf Basis der im Jahr 2014 erhobenen Daten nachzukommen. Die Kennzahlen gemäß § 15 Abs. 1 Z 7 und 8 sind basierend auf Daten der Jahre 2012 bis 2014 zu ermitteln und bis 31. März 2015 zu veröffentlichen und an die Regulierungsbehörde zu übermitteln.
+§ 16. (1) Netzbetreiber haben der Verpflichtung zur Veröffentlichung und Übermittlung an die Regulierungsbehörde gemäß § 14 Abs. 1 Z 1 bis 6 sowie der Verpflichtung zur Übermittlung der in § 14 Abs. 2 und 3 genannten Kennzahlen erstmals am 31. März 2015 auf Basis der im Jahr 2014 erhobenen Daten nachzukommen. Die Kennzahlen gemäß § 14 Abs. 1 Z 7 und 8 sind erstmals bis 31. März 2015 auf Basis der Daten der Jahre 2012 bis 2014 zu veröffentlichen und an die Regulierungsbehörde zu übermitteln.
 (2) Anstelle der Zurverfügungstellung bzw. Übermittlung der Daten der letzten drei Abrechnungsjahre gemäß § 12 Abs. 4 Z 7 und Z 8 sind im Jahr 2013 die Daten aus dem Jahr 2012 und im Jahr 2014 jene aus den Jahren 2012 und 2013 zur Verfügung zu stellen.
-(3) Messungen gemäß § 15 Abs. 3 Z 2 haben in 10 % der Umspannwerke ab 1. Jänner 2014 erfolgen, in 50 % der Umspannwerke ab 1. Jänner 2016 und in 100 % der Umspannwerke ab 1. Jänner 2020. Die jeweilige Auswahl der Messstellen ist mit der Regulierungsbehörde abzustimmen.
+(3) Messungen gemäß § 14 Abs. 3 Z 2 haben in 10 % der Umspannwerke ab 1. Jänner 2014 zu erfolgen, in 50 % der Umspannwerke ab 1. Jänner 2016 und in 100 % der Umspannwerke ab 1. Jänner 2020. Die jeweilige Auswahl der Messstellen ist mit der Regulierungsbehörde abzustimmen.
