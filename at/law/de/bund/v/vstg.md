@@ -740,7 +740,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (3) Sind im Zuge des Verwaltungsstrafverfahrens Barauslagen erwachsen (§ 76 AVG), so ist dem Bestraften der Ersatz dieser Auslagen aufzuerlegen, sofern sie nicht durch Verschulden einer anderen Person verursacht sind; der hienach zu ersetzende Betrag ist, wenn tunlich, im Erkenntnis (der Strafverfügung), sonst durch besonderen Bescheid ziffernmäßig festzusetzen. Dies gilt nicht für Gebühren, die dem Dolmetscher zustehen, der dem Beschuldigten beigestellt wurde.
 (3a) Einem nach § 51a beigegebenen Verfahrenshilfeverteidiger sind die Kosten eines Dolmetschers, soweit dessen Beiziehung zu den Besprechungen zwischen dem Verteidiger und dem Beschuldigten notwendig war, von jenem Rechtsträger, in dessen Vollziehungsbereich der unabhängige Verwaltungssenat in der Angelegenheit gehandelt hat, in der Höhe der für Dolmetscher geltenden Bestimmungen des Gebührenanspruchsgesetzes – GebAG, BGBl. Nr. 136/1975, zu vergüten. Die Gebühr ist beim unabhängigen Verwaltungssenat, der über den Antrag auf Beigebung eines Verteidigers entschieden hat, geltend zu machen. Der unabhängige Verwaltungssenat hat über den Antrag durch Einzelmitglied zu entscheiden.
 (4) Von der Eintreibung der Kostenbeiträge (Abs. 1 und § 54d) und der Barauslagen ist abzusehen, wenn mit Grund angenommen werden darf, daß sie erfolglos wäre.
-(5) Die §§ 14 und 54b Abs. 1 sind sinngemäß anzuwenden.
+(5) Die §§ 14 und 54b Abs. 1 und 1a sind sinngemäß anzuwenden.
 (6) Wird einem Antrag des Bestraften auf Wiederaufnahme des Strafverfahrens nicht stattgegeben, so gelten hinsichtlich der Verpflichtung zur Tragung der Verfahrenskosten sinngemäß die vorhergehenden Bestimmungen.
 
 ## § 65
