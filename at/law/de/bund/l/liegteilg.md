@@ -105,10 +105,10 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 12. Über Anträge auf Unwirksamerklärung eines Einspruches hat das Gericht nach den Grundsätzen des Verfahrens außer Streitsachen die erforderlichen Erhebungen durchzuführen, wobei eine Einigung unter den Beteiligten anzustreben ist. Wird keine Einigung erzielt, so ist über den Antrag auf Unwirksamerklärung des Einspruches durch Beschluß zu entscheiden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40099957","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40155669","since":"2013-07-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **B. Abschreibung geringwertiger Trennstücke.**
-§ 13. (1) Wenn ein Trennstück oder mehrere Trennstücke lastenfrei oder unter Mitübertragung von Grunddienstbarkeiten abgeschrieben werden sollen und die Voraussetzungen für die Zulässigkeit der Abschreibung nach den Abs. 3 oder 4 offenbar gegeben sind, kann die Vermessungsbehörde den Antrag auf bücherliche Durchführung, die Zustimmung der Buchberechtigten zur lastenfreien Abschreibung und den Titel des Eigentumserwerbs beurkunden.
+§ 13. (1) Wenn ein Trennstück oder mehrere Trennstücke lastenfrei oder unter Mitübertragung von Grunddienstbarkeiten abgeschrieben werden sollen und die Voraussetzungen für die Zulässigkeit der Abschreibung nach den Abs. 3 oder 4 offenbar gegeben sind, kann die Vermessungsbehörde den Antrag auf bücherliche Durchführung, die Zustimmung der Buchberechtigten zur lastenfreien Abschreibung und den Titel des Eigentumserwerbs beurkunden. Der Rang der Eintragung richtet sich nach dem Zeitpunkt, in dem der Beschluss über die Ab- und Zuschreibung der Einlaufstelle übergeben wird.
 (2) Auf Grund dieser Beurkundung und des dem Anmeldungsbogen zugrundeliegenden Planes ist, sofern die in den Abs. 3 oder 4 genannten Voraussetzungen vorliegen, die Ab- und Zuschreibung zu bewilligen. Hiezu bedarf es unbeschadet sonstiger Voraussetzungen weder der Vorlage einer Urkunde noch der Zustimmung oder Aufforderung (§ 4) der Buchberechtigten. Doch sind diese von der Abschreibung zu verständigen.
 (3) Die Abschreibung von einem Grundbuchskörper ist zulässig, wenn sich der Wert der bei dem Grundbuchskörper verbleibenden Grundstücke infolge der Abschreibung jedes einzelnen Trennstücks offenbar um nicht mehr als je 2 000 Euro verringert.
 (4) Die Abschreibung von einem belasteten Grundbuchskörper ist überdies nur zulässig,
@@ -137,9 +137,9 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 - 3. auf aufgelassene Straßenkörper, Wege oder Eisenbahngrundstücke oder das Bett frei gewordener Gewässer.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40099960","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 16","id":"NOR40155670","since":"2013-07-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 16. Die Vermessungsbehörde kann den Antrag auf lastenfreie Ab- und Zuschreibung der in § 15 angeführten Grundstücke beurkunden; wenn der Antragsteller gegenüber der Vermessungsbehörde erklärt, dass bestimmte Dienstbarkeiten, die auf diesen Grundstücken lasten, aufrecht bleiben sollen, ist der Antrag auf Mitübertragung dieser Dienstbarkeiten zu beurkunden. Überdies hat die Vermessungsbehörde in der Beurkundung nach Maßgabe der tatsächlichen Verhältnisse zu bestätigen, dass eine der in § 15 angeführten Anlagen errichtet bzw. aufgelassen wurde.
+§ 16. Die Vermessungsbehörde kann den Antrag auf lastenfreie Ab- und Zuschreibung der in § 15 angeführten Grundstücke beurkunden; wenn der Antragsteller gegenüber der Vermessungsbehörde erklärt, dass bestimmte Dienstbarkeiten, die auf diesen Grundstücken lasten, aufrecht bleiben sollen, ist der Antrag auf Mitübertragung dieser Dienstbarkeiten zu beurkunden. Überdies hat die Vermessungsbehörde in der Beurkundung nach Maßgabe der tatsächlichen Verhältnisse zu bestätigen, dass eine der in § 15 angeführten Anlagen errichtet bzw. aufgelassen wurde. Der Rang der Eintragung richtet sich nach dem Zeitpunkt, in dem der Beschluss über die Ab- und Zuschreibung der Einlaufstelle übergeben wird.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40138414","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
