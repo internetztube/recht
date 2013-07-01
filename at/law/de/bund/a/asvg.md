@@ -4386,7 +4386,7 @@ An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstm
 - 2. mindestens zwölf Monate unmittelbar vor dem Stichtag (§ 223 Abs. 2) als arbeitslos im Sinne des § 12 AlVG gemeldet war,
 - 3. mindestens 360 Versicherungsmonate, davon mindestens 240 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, erworben hat und
 - 4. nur mehr Tätigkeiten mit geringstem Anforderungsprofil, die auf dem Arbeitsmarkt noch bewertet sind, ausüben kann und zu erwarten ist, dass ein Arbeitsplatz in einer der physischen und psychischen Beeinträchtigung entsprechenden Entfernung von ihrem Wohnort innerhalb eines Jahres nicht erlangt werden kann.
-(3b) Tätigkeiten nach Abs. 3a Z 4 sind leichte körperliche Tätigkeiten, die bei durchschnittlichem Zeitdruck und vorwiegend in sitzender Haltung ausgeübt werden und/oder mehrmals täglich einen Haltungswechsel ermöglichen.
+(3b) Tätigkeiten nach Abs. 3a Z 4 sind leichte Tätigkeiten, die bei durchschnittlichem Zeitdruck und vorwiegend in sitzender Haltung ausgeübt werden. Tätigkeiten gelten auch dann als vorwiegend in sitzender Haltung ausgeübt, wenn sie durch zwischenzeitliche Haltungswechsel unterbrochen werden.
 (4) Als invalid gilt auch der (die) Versicherte, der (die) das 60. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer Tätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei sind zumutbare Änderungen dieser Tätigkeit zu berücksichtigen. Fallen in den Zeitraum der letzten 180 Kalendermonate vor dem Stichtag
 - 1. neutrale Monate nach § 234 Abs. 1 Z 2 lit. a oder Monate des Bezuges von Übergangsgeld nach § 306, so verlängert sich der genannte Zeitraum um diese Monate;
 - 2. Monate des Bezuges von Krankengeld nach § 138, so sind diese im Höchstausmaß von 24 Monaten auf die im ersten Satz genannten 120 Kalendermonate anzurechnen.
@@ -7513,6 +7513,56 @@ Für die Berechnung der Zusatzbeiträge und des Ergänzungsbeitrages in der Kran
 § 483. (1) Ab 1. Jänner 2012 hat das Pensionsinstitut ausschließlich beitragsorientiert zu verfahren. Der Geltungsbereich des beitragsorientierten Systems bestimmt sich nach § 38 der Satzung 2006 in der am 1. Jänner 2011 geltenden Fassung. Die Beitragspflicht endet mit Ablauf des 31. Dezember 2013.
 (2) Ab 1. Jänner 2012 kann gegen das Vermögen des Pensionsinstitutes zur Hereinbringung von Ansprüchen aus dem leistungsorientierten System nach Abschnitt V der Satzung 2006 in der am 31. Dezember 2011 geltenden Fassung weder ein Pfandrecht wirksam begründet noch Exekution geführt werden.
 
+## § 484
+<!-- {"label":"§ 484","id":"NOR40154331","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+
+**Übertragung der Vermögensanteile von Leistungen aus dem beitragsorientierten System**
+§ 484. (1) Soweit Personen, die Anspruch auf eine Zuschussleistung aus dem beitragsorientierten System des Pensionsinstitutes haben, nicht bis zum Ablauf des 30. November 2013 von ihrem satzungsmäßigen Recht Gebrauch machen, sich ihren Anspruch durch eine Kapitalabfindung vom Pensionsinstitut ablösen zu lassen, wird der dem Leistungsanspruch zugeordnete Vermögensanteil übertragen, und zwar
+- 1. auf jene Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes oder
+- 2. auf jene betriebliche Kollektivversicherung im Sinne des § 2 Z 1 des Betriebspensionsgesetzes oder
+- 3. auf jene Lebensversicherung im Sinne des § 2 Z 3 des Betriebspensionsgesetzes,
+die vom ehemaligen Dienstgeber bis zum Ablauf des 31. Oktober 2013 ausgewählt wurde. Damit erlischt jeglicher Leistungsanspruch gegenüber dem Pensionsinstitut.
+(2) Hat der ehemalige Dienstgeber bis zum Ablauf des 31. Oktober 2013 weder eine Pensionskassenzusage noch eine betriebliche Kollektivversicherung noch eine Lebensversicherung nach Abs. 1 ausgewählt, so ist der jeweilige Vermögensanteil auf die vom Pensionsinstitut ausgewählte Pensionskassenzusage zu übertragen.
+(3) Auf Verlangen der leistungsberechtigten Person bis zum Ablauf des 30. November 2013 ist der ihrem Leistungsanspruch zugeordnete Vermögensanteil abweichend von Abs. 1 auf die vom Pensionsinstitut ausgewählte Pensionskassenzusage oder auf die vom Pensionsinstitut ausgewählte betriebliche Kollektivversicherung zu übertragen.
+
+## § 485
+<!-- {"label":"§ 485","id":"NOR40154332","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+
+**Übertragung der Vermögensanteile von Anwartschaften aus dem beitragsorientierten System**
+§ 485. Soweit Personen, die am 30. November 2013 eine Anwartschaft auf eine Zuschussleistung aus dem beitragsorientierten System des Pensionsinstitutes haben, nicht bis zum Ablauf des 30. November 2013 von ihrem satzungsmäßigen Recht Gebrauch machen, sich ihre Anwartschaft durch eine Kapitalabfindung vom Pensionsinstitut ablösen zu lassen, wird der der Anwartschaft zugeordnete Vermögensanteil
+- 1. auf jene Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes oder
+- 2. auf jene betriebliche Kollektivversicherung im Sinne des § 2 Z 1 des Betriebspensionsgesetzes oder
+- 3. auf jene Lebensversicherung im Sinne des § 2 Z 3 des Betriebspensionsgesetzes
+übertragen, die vom Dienstgeber bis zum Ablauf des 31. Oktober 2013 ausgewählt wurde. Damit erlischt jegliche Anwartschaft auf eine Leistung gegenüber dem Pensionsinstitut. § 484 Abs. 2 ist sinngemäß anzuwenden.
+
+## § 486
+<!-- {"label":"§ 486","id":"NOR40154333","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+
+**Auswahl einer Pensionskasse und einer betrieblichen Kollektivversicherung durch das Pensionsinstitut**
+§ 486. Zur Übertragung der Vermögensanteile von Leistungen und Anwartschaften aus dem beitragsorientierten System nach den §§ 484 Abs. 2 und 3 sowie 485 letzter Satz hat das Pensionsinstitut im Wege einer Ausschreibung nach dem Bundesvergabegesetz 2006, BGBl. I Nr. 17, bis zum 30. September 2013 eine Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes und eine betriebliche Kollektivversicherung auszuwählen. Die öffentliche Ausschreibung muss sich jedenfalls auf folgende Personengruppen beziehen:
+- 1. auf alle Leistungsberechtigten aus dem beitragsorientiertem System,
+- 2. auf alle Anwartschaftsberechtigten, die bei keinem Mitgliedsbetrieb mehr beschäftigt sind und deren Anwartschaft ruhend gestellt ist, und
+- 3. auf alle Bediensteten des Pensionsinstitutes.
+
+## § 487
+<!-- {"label":"§ 487","id":"NOR40154334","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+
+**Rechtsnachfolge des Pensionsinstitutes in Gerichts- und Verwaltungsverfahren**
+§ 487. (1) Mit 1. Jänner 2015 tritt die Versicherungsanstalt für Eisenbahnen und Bergbau als Rechtsnachfolgerin des Pensionsinstitutes in alle noch anhängigen Verfahren vor den Gerichten oder Verwaltungsbehörden ein, in denen das Pensionsinstitut Verfahrenspartei ist.
+(2) Die Versicherungsanstalt für Eisenbahnen und Bergbau haftet als Rechtsnachfolgerin für Verbindlichkeiten des Pensionsinstitutes bis zur Höhe der von diesem auf die Versicherungsanstalt übertragenen Vermögenswerte.
+
+## § 488
+<!-- {"label":"§ 488","id":"NOR40154335","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+
+**Aufnahme in die zusätzliche Pensionsversicherung des Pensionsinstitutes der Linz AG**
+§ 488. Die Dienstgeber von Betrieben, die dem Pensionsinstitut angeschlossen sind, können im Einvernehmen mit der betrieblichen Vertretung der DienstnehmerInnen bis zum Ablauf des 31. Juli 2013 beantragen, dass ihre DienstnehmerInnen und ehemaligen DienstnehmerInnen in die zusätzliche Pensionsversicherung des Pensionsinstitutes der Linz AG aufgenommen werden. Wird ein solcher Antrag vom Vorstand des Pensionsinstitutes der Linz AG bis zum Ablauf des 15. September 2013 angenommen, so sind die Vermögensanteile von Anwartschaften und Leistungsansprüchen aus dem beitragsorientierten System von Bediensteten und ehemaligen Bediensteten der aufgenommenen Betriebe abweichend von den §§ 484 und 485 auf das Pensionsinstitut der Linz AG zu übertragen.
+
+## § 489
+<!-- {"label":"§ 489","id":"NOR40154337","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+
+**Übernahme der Verwaltung des Pensionsinstitutes**
+§ 489. Die Versicherungsanstalt für Eisenbahnen und Bergbau übernimmt mit 1. Jänner 2014 die Verwaltung des Pensionsinstitutes. Die Funktion des/der leitenden Angestellten des Pensionsinstitutes wird mit diesem Zeitpunkt vom/von der leitenden Angestellten der Versicherungsanstalt für Eisenbahnen und Bergbau wahrgenommen.
+
 ## § 500
 <!-- {"label":"§ 500","id":"NOR12094098","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
@@ -10157,7 +10207,8 @@ des jeweiligen Richtsatzes.
 <!-- {"label":"§ 662","id":"NOR40154339","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Auflösung des Pensionsinstitutes für Verkehr und öffentliche Einrichtungen**
-§ 662. Das Pensionsinstitut für Verkehr und öffentliche Einrichtungen wird mit Ablauf des 31. Dezember 2014 aufgelöst. Der Vorstand hat ab 1. Jänner 2014 das Vermögen sowie die Rechte und Verbindlichkeiten des Pensionsinstitutes abzuwickeln. Das Nähere über die Durchführung der Auflösung und ihre Rechtsfolgen wird durch ein eigenes, bis längstens 1. Juli 2013 zu erlassendes Bundesgesetz geregelt.
+§ 662. (1) Das Pensionsinstitut für Verkehr und öffentliche Einrichtungen wird mit Ablauf des 31. Dezember 2014 aufgelöst. Der Vorstand hat ab 1. Jänner 2014 das Vermögen sowie die Rechte und Verbindlichkeiten des Pensionsinstitutes abzuwickeln. Das Nähere über die Durchführung der Auflösung und ihre Rechtsfolgen wird durch ein eigenes, bis längstens 1. Juli 2013 zu erlassendes Bundesgesetz geregelt.
+(2) Die Übertragung von Zuschussleistungen und Anwartschaften aus dem beitragsorientierten System nach den §§ 484 und 485 auf Grund der Auflösung des Pensionsinstitutes ist der Kündigung eines Pensionskassenvertrages gleichzuhalten.
 
 ## § 663
 <!-- {"label":"§ 663","id":"NOR40134278","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
