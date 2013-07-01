@@ -50,10 +50,10 @@ language_status: "official"
     - aa) deren Dienstverhältnis auf einer dem Vertragsbedienstetengesetz 1948 gleichartigen landesgesetzlichen Regelung beruht und nach Ablauf des 31. Dezember 2000 begründet wird oder
     - bb) auf deren öffentlich-rechtliches Dienstverhältnis nach einer dem § 136b Abs. 4 BDG 1979 gleichartigen landesgesetzlichen Regelung die für Vertragsbedienstete geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
     - cc) deren Dienstverhältnis auf dem Landesvertragslehrergesetz 1966, BGBl. Nr. 172, oder Land- und forstwirtschaftlichen Landesvertragslehrergesetz, BGBl. Nr. 244/1969, beruht und nach Ablauf des 31. Dezember 2000 begründet wird;
-- 18. Personen, die auf Grund eines Dienstverhältnisses nach Z 17 oder Z 22, einer Tätigkeit nach Z 19 oder Z 23 oder einem Arbeitsverhältnis nach Z 21
+- 18. Personen, die ihren Wohnsitz im Inland haben und
   - a) eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, beziehen oder
-  - b) Übergangsgeld gemäß § 306 ASVG beziehen, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind,
-solange sie ihren Wohnsitz im Inland haben;
+  - b) Übergangsgeld nach § 306 ASVG beziehen, ohne dass die Pension nach § 86 Abs. 3 Z 2 letzter Satz ASVG angefallen ist, und die auch nicht nach § 4 Abs. 1 Z 8 ASVG versichert sind,
+wenn sie auf Grund ihrer letzten Beschäftigung vor dem Anfall der Pension oder vor dem Tag, ab dem das Übergangsgeld gebührt, nach Z 17, 19, 21, 22 oder 23 in der Krankenversicherung pflichtversichert waren;
 - 19. Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974;
 - 20. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Versicherungsanstalt öffentlich Bediensteter zuständig ist;
 - 21. ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002;
