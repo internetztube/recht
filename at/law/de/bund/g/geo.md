@@ -110,7 +110,7 @@ language_status: "official"
 (4) Die Justizverwaltungssachen sind in der Geschäftsabteilung des Gerichtsvorstehers zu bearbeiten, auch wenn sie durch Senate oder Kommissionen zu erledigen sind. Auch in diesen Fällen hat der Gerichtsvorsteher die Verfügungen zu treffen, die zur Vorbereitung der Beschlußfassung oder zur Durchführung der gefaßten Beschlüsse nötig sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40141599","since":"2012-10-01","amended_by":"BGBl. II Nr. 262/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40153483","since":"2013-07-01","amended_by":"BGBl. II Nr. 204/2013"} -->
 
 **Justizverwaltungssachen**
 § 11. (1) Die Justizverwaltungssachen werden in folgende Geschäftsgruppen zusammengefasst:
@@ -132,7 +132,7 @@ language_status: "official"
 - 16. Angelegenheiten der Justizanstalten und der Insassen, Haftentweichungen, soweit sie nicht mit einer Disziplinarangelegenheit (Z 11) behandelt werden;
 - 17. Dienstaufsicht, amtliche Untersuchungen der Gerichte, Gebarungs- und Verrechnungsprüfung;
 - 18. Bildung der Geschworenen- und Schöffenlisten, Angelegenheiten der Geschworenen und Schöffen, Angelegenheiten der Strafvollzugskommissionen;
-- 19. Grundbuchsanlegung und -ergänzung im Allgemeinen;
+- 19. Grundbuchsanlegung und ergänzung im Allgemeinen;
 - 20. allgemeine Anordnungen über die Einbringung der Gerichts- und Justizverwaltungsgebühren, Kosten und Geldstrafen, über das Gerichtserlagswesen und über die Verwahrung der Beweisgegenstände; Vollzugsgebühren nach dem VGebG;
 - 21. Amtsbibliothek;
 - 22. Archivwesen und Aktenvernichtung;
@@ -150,10 +150,11 @@ language_status: "official"
 - 34. Bestellung von Patientenanwälten und Kundmachung von Bewohnervertretern;
 - 35. Angelegenheiten der Rechtspraktikanten und Rechtshörer;
 - 36. Angelegenheiten von Eurojust sowie der Europäischen Justiziellen Netze (EJN) in Zivil- und Handelssachen und in Strafsachen;
-- 37. Rechts- und Amtshilfeersuchen aus dem Ausland und an das Ausland sowie andere Auslandssachen, soweit sie nicht unter
-Z 25 oder Z 36 fallen;
+- 37. Rechts- und Amtshilfeersuchen aus dem Ausland und an das Ausland sowie andere Auslandssachen, soweit sie nicht unter Z 25 oder Z 36 fallen;
 - 38. Angelegenheiten der FEX Planungs- und Leitungseinheiten einschließlich der Vergütung nach dem VGebG;
-- 39. Sonstige Justizverwaltungssachen.
+- 39. sicherheitsrelevante Vorfälle;
+- 40. Angelegenheiten des Revisorinnen- und Revisoreneinsatzes;
+- 41. Sonstige Justizverwaltungssachen.
 (2) Der Gerichtsvorsteher kann anordnen, dass nach Bedarf innerhalb der einzelnen Geschäftsgruppen Untergruppen gebildet werden.
 (3) Die Bestimmungen der Abs. 1 und 2 finden keine Anwendung, sofern Geschäftsstücke zu den Personalakten (§ 520) oder Akten über Dienstgerichts- und Disziplinarangelegenheiten (§ 519) gehören.
 
@@ -2279,13 +2280,13 @@ Die Rechnungsbelege sind vom Rechnungsführer sofort nach der Gebarung mit fortl
 (4) Bis zum 31. März des folgenden Jahres erstattet die Präsidentin oder der Präsident des Oberlandesgerichts einen Bericht an das Bundesministerium für Justiz über die Wahrnehmungen zur Dienst- und Fachaufsicht, über die Personalsituation und Aktivitäten im Rahmen der Aus- und Fortbildung sowie über die erfolgten Kontakte zu anderen Institutionen im abgelaufenen Jahr. Im Bericht sind Gebührenauffälligkeiten aufzuzeigen und allfällige Verbesserungsvorschläge für den Tätigkeitsbereich der Revisorinnen und Revisoren anzuführen.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40143873","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
+<!-- {"label":"§ 283","id":"NOR40153484","since":"2013-07-01","amended_by":"BGBl. II Nr. 204/2013"} -->
 
 **Überprüfung der Zeugen-, Sachverständigen- und Dolmetschergebühren**
-(1) Die nach gesetzlichen Bestimmungen eingeräumte Befugnis zur Überprüfung der Zeugen-, Sachverständigen- und Dometschergebühren steht zu:
+§ 283. (1) Die nach gesetzlichen Bestimmungen eingeräumte Befugnis zur Überprüfung der Zeugen-, Sachverständigen- und Dolmetschergebühren steht zu:
 - 1. wenn der Oberste Gerichtshof entscheidet, der Revisorin oder dem Revisor des Oberlandesgerichts Wien;
 - 2. wenn das Oberlandesgericht entscheidet, der Revisorin oder dem Revisor dieses Oberlandesgerichts;
-- 3. wenn die Oberstaatsanwaltschaft oder eine andere Staatsanwaltschaft entscheidet, der Revisorin oder dem Revisor des Oberlandesgerichts, in dessen Sprengel sich der Sitz der jeweiligen Staatsanwaltschaft befindet;
+- 3. wenn die Oberstaatsanwaltschaft oder eine andere Staatsanwaltschaft entscheidet, der Revisorin oder dem Revisor desjenigen Oberlandesgerichts, in dessen Sprengel sich der Sitz der jeweiligen Staatsanwaltschaft befindet;
 - 4. sonst der Revisorin oder dem Revisor des übergeordneten Oberlandesgerichts.
 (2) Nimmt die Revisorin oder der Revisor bei der Bestimmung von Zeugengebühren Fehler grundsätzlicher Natur (zum Beispiel Fehlauslegungen von Vorschriften und Tarifen) wahr, so hat sie oder er einer Wiederholung dieser Fehler durch entsprechende Belehrung der oder des Bediensteten, der oder dem die Bestimmung der Zeugengebühr übertragen ist, vorzubeugen. Werden solche Fehler bei mehreren Gerichten des Sprengels des Oberlandesgerichts festgestellt, so hat die Revisorin oder der Revisor hierüber der Präsidentin oder dem Präsidenten des Oberlandesgerichts zu berichten. Treten solche Fehler besonders häufig bei Gerichten des Sprengels eines Gerichtshofs I. Instanz auf, so hat die Revisorin oder der Revisor darüber auch der Präsidentin oder dem Präsidenten des Gerichtshofs I. Instanz zu berichten.
 (3) Ist die Revisorin oder der Revisor zur Überprüfung der Gebühren (Abs. 1) befugt, so sind ihr bzw. ihm Ausfertigungen oder Gleichschriften von Geschäftsstücken unter Anschluss der Akten im Wege der Einlaufstelle jenes Gerichts (jener Staatsanwaltschaft), an dessen (deren) Sitz die Revisorin bzw. der Revisor ihren bzw. seinen Dienstort im Sinne der Reisegebührenvorschrift gemäß § 280 Abs. 2b hat, zuzustellen. Mit dem Datum des Eingangsvermerks der Einlaufstelle (§ 102 Abs. 1) gilt die Ausfertigung oder Gleichschrift des Geschäftsstücks als der Revisorin bzw. dem Revisor zugestellt. Die Übersendung hat durch die Staatsanwaltschaft zu erfolgen, wenn der Gebührenantrag vor Einbringen der Anklage einlangt, ansonsten aber durch das Gericht.
@@ -2923,17 +2924,25 @@ Ns für alle nicht in ein anderes Register verwiesenen Geschäfte des Strafverfa
 (2) Bei den Gerichtshöfen, die die Kanzleigeschäfte für Schiedsgerichte der Sozialversicherung besorgen, sind für jedes dieser Schiedsgerichte die Register C (GeoForm. Nr. 83) und N (GeoForm. Nr. 109) zu führen.
 
 ## § 366
-<!-- {"label":"§ 366","id":"NOR40143877","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
+<!-- {"label":"§ 366","id":"NOR40153485","since":"2013-07-01","amended_by":"BGBl. II Nr. 204/2013"} -->
 
-**§ 366. Register der Oberlandesgerichte.**
-Bei den Oberlandesgerichten sind folgende Register zu führen, die als GeoFormblätter die nachfolgenden Nummern tragen:
-Jv für Justizverwaltungssachen: Nr. 109;
-Pers für Personalakten: Nr. 123;
-Ds für Dienststrafsachen: Nr. 122;
-R für Rechtsmittel in Zivilsachen, einschließlich der Berufungen: Nr. 108;
-SR für Sachen der Revisorinnen und Revisoren: Nr. 109;
-Bs für Rechtsmittel in Strafsachen: Nr. 119;
-Nc und Ns für alle nicht in ein anderes Register verwiesenen bürgerlichen und Strafsachen: Nr. 109.
+**Register der Oberlandesgerichte**
+§ 366. (1) Bei allen Oberlandesgerichten sind, soweit die fraglichen Geschäfte bei den einzelnen Gerichten überhaupt vorkommen, folgende Register elektronisch zu führen:
+- 1. Jv für Justizverwaltungssachen,
+- 2. Pers für Personalakten,
+- 3. R für Rechtsmittel in Zivilsachen mit Ausnahme der Arbeits- und Sozialrechtssachen,
+- 4. Ra für Rechtsmittel in Arbeitsrechtssachen,
+- 5. Rs für Rechtsmittel in Sozialrechtssachen,
+- 6. Bs für Rechtsmittel in Strafsachen,
+- 7. Rev für Sachen der Revisorinnen und Revisoren,
+- 8. Fsc für Fristsetzungsanträge in Zivilsachen,
+- 9. Fss für Fristsetzungsanträge in Strafsachen,
+- 10. Hc für Rechtshilfesachen in Zivilsachen,
+- 11. Hs für Rechtshilfesachen in Strafsachen,
+- 12. Uv für Unterhaltsvorschüsse,
+- 13. Nc für alle nicht in ein anderes Register verwiesenen Zivilsachen und
+- 14. Ns für alle nicht in ein anderes Register verwiesenen Strafsachen.
+(2) Darüber hinaus sind das Register Ds für Disziplinarsachen sowie beim Oberlandesgericht Wien auch die Register Kt und Nkt für Kartellsachen zu führen.
 
 ## § 367
 <!-- {"label":"§ 367","id":"NOR12004212","since":"1953-01-01"} -->
@@ -3834,15 +3843,11 @@ Anfragen von Behörden oder Parteien über das Ergebnis eines Verfahrens, über 
 (4) Bei Aufnahme eines Scheckprotestes finden die Bestimmungen der Abs. 1 bis 3 entsprechende Anwendung (§ 55 Abs. 3 des Scheckgesetzes).
 
 ## § 477
-<!-- {"label":"§ 477","id":"NOR40143878","since":"2012-12-01","amended_by":"BGBl. II Nr. 386/2012"} -->
+<!-- {"label":"§ 477","id":"NOR40153486","since":"2013-07-01","amended_by":"BGBl. II Nr. 204/2013"} -->
 
-§ 477. (1) Die Revisorinnen und Revisoren (§ 280) haben die ihnen übermittelten Beschlüsse (§§ 283 und 283a) in das SR-Register einzutragen (§ 366).
-(2) In der Bemerkungsspalte ist je nach Lage des einzelnen Falls einzutragen:
-- 1. kein Rekurs (kR),
-- 2. Rekurs ergriffen (Re) und dessen Erfolg.
-(3) Die Sache ist im Fall von Abs. 2 Z 1 sofort, im Fall von Abs. 2 Z 2 nach Erledigung des Rekurses und Eintragung der Erledigung in der Bemerkungsspalte abzustreichen.
-(4) In der Bemerkungsspalte ist jeweils auch der Name der Revisorin bzw. des Revisors zu vermerken, der die Sache bearbeitet hat.
-(5) In der Rekursschrift (§ 520 ZPO) ist neben der Bezeichnung der Beschwerdeführerin bzw. des Beschwerdeführers das Aktenzeichen in Klammer beizusetzen, zum Beispiel: ‚Republik Österreich, vertreten durch die Revisorin bzw. den Revisor (SR 6/2012)’.
+**Register für Sachen der Revisorinnen und Revisoren (Rev)**
+§ 477. (1) Die Revisorinnen und Revisoren (§ 280) haben die ihnen übermittelten Geschäftsstücke (§§ 283 und 283a) in das Register für Sachen der Revisorinnen und Revisoren (Rev-Register) einzutragen (§ 366).
+(2) Wird von der Revisorin oder vom Revisor ein Rekurs ergriffen, ist in der Rekursschrift (§ 520 ZPO) neben der Bezeichnung der Beschwerdeführerin oder des Beschwerdeführers das Aktenzeichen in Klammer beizusetzen, zum Beispiel: „Republik Österreich, vertreten durch die Revisorin oder den Revisor (Rev 6/2012)“.
 
 ## § 478
 <!-- {"label":"§ 478","id":"NOR12004323","since":"1953-01-01"} -->
@@ -4269,14 +4274,11 @@ betreffen, sind zu einem Akt zu vereinigen (Personalakt).
 Das Aktenzeichen besteht aus dem Gattungszeichen, dem Anfangsbuchstaben des Familiennamens und der fortlaufenden Zahl des Personalaktenregisters (zum Beispiel trägt der Personalakt des Richters Dr. Karl Maier, der im Personalaktenregister unter der laufenden Nummer 15 eingetragen ist, das Aktenzeichen Pers M-15). Bei größeren Gerichten kann der Gerichtsvorsteher (Präsident) für die im § 520 Abs. 1 genannten Personengruppen eine Unterteilung anordnen; in diesem Falle ist dem Aktenzeichen die im § 520 Abs. 1 angeführte Nummer der Personengruppe voranzusetzen (zum Beispiel Pers 1-M-15).
 
 ## § 522
-<!-- {"label":"§ 522","id":"NOR12004367","since":"1953-01-01"} -->
+<!-- {"label":"§ 522","id":"NOR40153487","since":"2013-07-01","amended_by":"BGBl. II Nr. 204/2013"} -->
 
-**§ 522. Personalaktenregister.**
-(1) Alle Personalakten werden in ein nach GeoForm. Nr. 123 zu führendes Register “Pers” eingetragen.
-(2) Das Register ist für eine angemessene Reihe von Jahren in Buchform, nach Buchstaben geordnet, zu führen. Die für die einzelnen Anfangsbuchstaben vorbehaltenen Abschnitte sind durch Randleisten hervorzuheben.
-(3) Wenn eine Unterteilung nach § 521 angeordnet wurde, ist für jede dieser Personengruppen ein eigener Abschnitt des Registers (nach Bedarf ein eigenes Buch) zu führen.
-(4) Spalte 1 enthält die fortlaufende Nummer, in Spalte 2 sind Zu- und Vornamen, in Spalte 3 ist der Amtstitel einzutragen. Die fortlaufende Nummer beginnt für jeden Anfangsbuchstaben mit 1 und ist ohne Rücksicht auf den Ablauf des Jahres fortzuführen.
-(5) Ein Bewerbungsgesuch erhält das Aktenzeichen des Personalaktes der Dienststelle des Bewerbers; sein wesentlicher Inhalt ist in jedem Personalakt durch einen Amtsvermerk festzuhalten. Bei den Dienststellen, von denen die Ausschreibung zu bearbeiten ist, sind die Bewerbungsgesuche zu dem die Ausschreibung betreffenden Akt zu nehmen und erhalten dessen Geschäftszahl (§ 512 Abs. 3).
+**Personalaktenregister**
+§ 522. (1) Alle Personalakten sind in das Register „Pers“ (§ 366 Abs. 1 Z 2) einzutragen.
+(2) Ein Bewerbungsgesuch enthält das Aktenzeichen des Personalaktes der Dienststelle der Bewerberin oder des Bewerbers; sein wesentlicher Inhalt ist in jedem Personalakt durch einen Amtsvermerk festzuhalten. Bei den Dienststellen, von denen die Ausschreibung zu bearbeiten ist, sind die Bewerbungsgesuche zu dem die Ausschreibung betreffenden Akt zu nehmen und erhalten dessen Geschäftszahl (§ 512 Abs. 3).
 
 ## § 523
 <!-- {"label":"§ 523","id":"NOR12004368","since":"1953-01-01"} -->
