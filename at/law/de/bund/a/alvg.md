@@ -89,7 +89,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40108761","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40149251","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **ARTIKEL II**
 **Leistungen**
@@ -113,7 +113,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und bei Begleitung von schwerst erkrankten Kindern nach Maßgabe der §§ 29 bis 32.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR40136874","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40149252","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Abschnitt 1**
 **Arbeitslosengeld**
@@ -215,7 +215,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 § 13. Wenn die Arbeitslosigkeit die unmittelbare Folge eines durch Streik verursachten Betriebsstillstandes ist, gebührt während dessen Dauer kein Arbeitslosengeld; das gleiche gilt für den Fall einer Aussperrung in einem Betrieb, sofern sie als Abwehrmaßnahme gegen einen Teilstreik, eine passive Resistenz oder eine sonstige die Fortführung der Arbeiten in diesem Betrieb vereitelnde Kampfmaßnahmen erfolgt.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40099680","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40149253","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Anwartschaft**
 § 14. (1) Bei der erstmaligen Inanspruchnahme von Arbeitslosengeld ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft auf Arbeitslosengeld auch dann erfüllt, wenn der Arbeitslose in den letzten zwölf Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 26 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war.
@@ -234,7 +234,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (8) Sonstige Zeiten der Versicherung in der Arbeitslosenversicherung gemäß Abs. 4 lit. a sind auf die Anwartschaft nur anzurechnen, soweit für diese Beiträge entrichtet wurden.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40136875","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40149254","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 § 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens fünf Jahre um Zeiträume, in denen der Arbeitslose im Inland
 - 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
@@ -266,7 +266,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (9) Die Rahmenfrist verlängert sich um Zeiträume der Ausübung einer öffentlichen Funktion und um Zeiträume einer Bezugsfortzahlung nach dem Ende einer öffentlichen Funktion.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40130048","since":"2011-07-01","amended_by":"BGBl. I Nr. 52/2011"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40149255","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -352,7 +352,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (6) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice gebührt zusätzlich zum täglichen Arbeitslosengeld zur Abgeltung der mit der Teilnahme an solchen Maßnahmen verbundenen Mehraufwendungen ein Zusatzbetrag in der Höhe von 1,86 € täglich. Wenn die mit der Teilnahme an Maßnahmen verbundenen Mehrkosten durch eine Zuschussleistung vom Träger der Einrichtung (§ 18 Abs. 6 lit. e) gedeckt werden, gebührt kein Zusatzbetrag. Der Zusatzbetrag ist jährlich, erstmals für das Jahr 2014, mit dem Anpassungsfaktor gemäß § 108f ASVG zu vervielfachen und kaufmännisch auf einen Cent zu runden.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40124834","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40149263","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 § 21. (1) Für die Festsetzung des Grundbetrages des Arbeitslosengeldes ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen die nach den vorstehenden Sätzen heranzuziehenden Jahresbeitragsgrundlagen nicht vor, so sind jeweils die letzten vorliegenden Jahresbeitragsgrundlagen eines vorhergehenden Jahres heranzuziehen. Durch Teilung des Entgelts der maßgeblichen Jahresbeitragsgrundlagen durch zwölf ergibt sich das monatliche Bruttoeinkommen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, die einen Zeitraum enthalten, in den eine Versicherung gemäß § 1 Abs. 1 lit. e (Entwicklungshelfer) fällt oder in dem Karenz(urlaubs)geld oder Kinderbetreuungsgeld oder ein Kombilohn (§ 34a AMSG) bezogen wurde oder die Normalarbeitszeit zum Zwecke der Sterbebegleitung eines nahen Verwandten oder der Begleitung eines schwerst erkrankten Kindes gemäß § 14a oder § 14b AVRAG oder einer gleichartigen Regelung herabgesetzt wurde, bleiben außer Betracht, wenn diese niedriger als die sonst heranzuziehenden Jahresbeitragsgrundlagen sind. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung älter als ein Jahr, so sind diese mit den Aufwertungsfaktoren gemäß § 108 Abs. 4 ASVG der betreffenden Jahre aufzuwerten. Jahresbeitragsgrundlagen, die Zeiten einer gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommenen krankenversicherungspflichtigen Erwerbstätigkeit enthalten, gelten als Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt. Für Personen, die gemäß § 3 versichert waren, sind die entsprechenden Jahresbeitragsgrundlagen in der Arbeitslosenversicherung heranzuziehen. Bei Zusammentreffen von Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt mit Jahresbeitragsgrundlagen auf Grund der Versicherung gemäß § 3 sind die Gesamtbeitragsgrundlagen heranzuziehen.
 (2) Liegen noch keine Jahresbeitragsgrundlagen vor, so ist für die Festsetzung des Grundbetrages des Arbeitslosengeldes das Entgelt der letzten sechs Kalendermonate vor der Geltendmachung des Arbeitslosengeldes heranzuziehen. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Durch Teilung des Entgelts der letzten sechs Kalendermonate durch sechs ergibt sich das monatliche Bruttoeinkommen. Abs. 1 fünfter und sechster Satz ist anzuwenden.
@@ -430,7 +430,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 77/2004)
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40134508","since":"2011-07-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40154003","since":"2013-07-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Abschnitt 2**
 **Leistungen zur Beschäftigungsförderung**
@@ -549,7 +549,7 @@ zu tragen und jährlich im Nachhinein abzurechnen.
 § 35. Die Notstandshilfe wird jeweils für einen bestimmten, jedoch 52 Wochen nicht übersteigenden Zeitraum gewährt.
 
 ## Art. 2 § 36
-<!-- {"label":"Art. 2 § 36","id":"NOR40142976","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"Art. 2 § 36","id":"NOR40144550","since":"2013-07-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Ausmaß**
 § 36. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer Richtlinien über das Vorliegen einer Notlage im Sinne des § 33 Abs. 3 zu erlassen. Vorbehaltlich einer Minderung des Anspruches durch anzurechnendes Einkommen beträgt das Ausmaß der täglichen Notstandshilfe:
@@ -566,14 +566,14 @@ B. Berücksichtigung des Einkommens des (der) Ehegatten, Ehegattin, eingetragene
 - c) Der Freibetrag nach sublit. a ist unbeschadet sublit. b um 200 vH zu erhöhen, wenn eine Arbeitslose das 54. Lebensjahr vollendet hat und in den letzten 25 Jahren vor Vollendung des 54. Lebensjahres mindestens 180 Monate arbeitslosenversicherungspflichtig beschäftigt war. Der letzte Satz der sublit. b ist anzuwenden.
 - d) Hat der Ehegatte, die Ehegattin, der eingetragene Partner, die eingetragene Partnerin, der Lebensgefährte oder die Lebensgefährtin ein schwankendes Einkommen, wie zB Akkordverdienste, regelmäßige, aber ungleiche Überstundenleistungen, so kann der Anrechnung jeweils das durchschnittliche Erwerbseinkommen der letzten drei vollen Monate für den Anspruch auf Notstandshilfe für die folgende Bezugsdauer von 52 Wochen zu Grunde gelegt werden. Zwischenzeitige Erhöhungen oder Verminderungen des schwankenden Einkommens bewirken keine Änderung der zuerkannten Notstandshilfe. Fällt das schwankende Erwerbseinkommen zur Gänze weg, ist der Anspruch auf Notstandshilfe neu zu bemessen.
 (4) Wird Einkommen auf die Notstandshilfe angerechnet, so ist der anzurechnende Betrag kaufmännisch auf einen vollen Eurobetrag zu runden. Bei Besuch von Aus- oder Weiterbildungsmaßnahmen gewährte Beihilfen und andere Zuwendungen, die zur Abdeckung schulungsbedingter Mehraufwendungen dienen, sind nicht anzurechnen. Finanzielle Zuschüsse des Sozial- und Weiterbildungsfonds gemäß § 22c des Arbeitskräfteüberlassungsgesetzes (AÜG) sind auf die Notstandshilfe nicht anzurechnen.
-(5) Eine Erhöhung der im Abs. 3 lit. B lit. a angeführten Freibeträge in berücksichtigungswürdigen Fällen, wie zB Krankheit, Schwangerschaft, Niederkunft, Todesfall, Hausstandsgründung und dgl. kann im Rahmen der vom Arbeitsmarktservice festgelegten Richtlinien erfolgen.
+(5) Eine Erhöhung der im Abs. 3 lit. B lit. a angeführten Freibeträge in berücksichtigungswürdigen Fällen, wie zB Krankheit, Schwangerschaft, Niederkunft, Todesfall, Hausstandsgründung und dgl. kann im Rahmen der vom Arbeitsmarktservice festgelegten Richtlinien erfolgen. Der Freibetrag für die das anzurechnende Einkommen beziehende Person gemäß Abs. 3 lit. B lit. a ist um 80 € anzuheben, wenn dieser nicht gemäß Abs. 3 lit. B lit. b oder c zu erhöhen ist. Der Anhebungsbetrag ist jährlich, erstmals für das Jahr 2014, mit dem Anpassungsfaktor gemäß § 108f ASVG zu vervielfachen und kaufmännisch auf einen vollen Eurobetrag zu runden.
 (6) Abweichend von Abs. 1 ist bei der Festsetzung des Betrages der Notstandshilfe für Zuerkennungen auf Notstandshilfe bzw. Verlängerungen der Notstandshilfe ab 1. Mai 1996 wie folgt vorzugehen:
 Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 20 Wochen (§ 18 Abs. 1 erster Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Ausgleichszulagenrichtsatz (§ 293 Abs. 1 lit. a lit. bb ASVG) festgelegt werden; wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 30 Wochen (§ 18 Abs. 1 zweiter Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Existenzminimum gemäß § 291a Abs. 2 Z 1 der Exekutionsordnung, RGBl. Nr. 79/1896, festgelegt werden. Bei Anschluß von Notstandshilfe an Karenzgeld oder Arbeitslosengeld gemäß § 18 Abs. 8 ist jenes Ausmaß des Arbeitslosengeldes maßgeblich, das gebührt hätte, wenn anstelle des Karenzgeldes Arbeitslosengeld oder anstelle des Arbeitslosengeldes gemäß § 18 Abs. 8 Arbeitslosengeld gemäß § 18 Abs. 1 beantragt worden wäre. Bei erstmaligen Anträgen auf Notstandshilfe im Anschluß an den Bezug von Arbeitslosengeld bzw. Karenzgeld ist diese Bestimmung erst ab dem ersten Tag des Monats, der auf den Zeitraum von sechs Monaten nach dem Anfallstag folgt, anzuwenden. Der Beurteilung der Bezugsdauer des zugrundeliegenden Arbeitslosengeldes ist § 18 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. Nr. 364/1989 zugrunde zu legen. Hat der Arbeitslose das 45. Lebensjahr vollendet, so ist der Bemessung der Notstandshilfe die längste zuerkannte Bezugsdauer von Arbeitslosengeld zu Grunde zu legen.
 (7) § 20 Abs. 6 und § 21a sind mit der Maßgabe anzuwenden, dass an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 (8) Bei Arbeitslosen, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Pensionsgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, liegt keine Notlage vor. Dies gilt auch für den Bezug einer entsprechenden ausländischen Alterspension, Altersrente oder einer anderen gleichartigen Leistung.
 
 ## Art. 2 § 36a
-<!-- {"label":"Art. 2 § 36a","id":"NOR40047345","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
+<!-- {"label":"Art. 2 § 36a","id":"NOR40149265","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Einkommen**
 § 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 6 lit. a bis e), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), und für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
@@ -659,7 +659,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 - 13. im Jänner bis April 2015 für Frauen 59 Jahre 9 Monate und für Männer 64 Jahre 9 Monate.
 
 ## Art. 2 § 40
-<!-- {"label":"Art. 2 § 40","id":"NOR40080846","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"Art. 2 § 40","id":"NOR40149267","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Abschnitt 4**
 **Krankenversicherung der Leistungsbezieher**
@@ -668,13 +668,13 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (3) Die Bezieher von Leistungen gemäß § 6 Z 1 bis 3, 6 und 7 sind überdies während der Zeit zwischen dem Ende der Anspruchsberechtigung auf die Leistungen der Krankenversicherung und dem Beginn (Wiederbeginn) des Anspruches auf eine Leistung gemäß § 6 Z 1 bis 3, 6 und 7 bei fehlender Schutzfrist nach § 122 Abs. 2 Z 2 ASVG für längstens sechs Wochen in gleicher Weise wie während der Schutzfrist des § 122 Abs. 2 ASVG krankenversichert.
 
 ## Art. 2 § 40a
-<!-- {"label":"Art. 2 § 40a","id":"NOR12113424","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"Art. 2 § 40a","id":"NOR40149268","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Unfallversicherung**
 § 40a. Während einer Bezugsdauer gemäß § 18 Abs. 5 infolge Teilnahme an einer vom Arbeitsmarktservice anerkannten Maßnahme oder gemäß § 18 Abs. 8 infolge Teilnahme an einer Ausbildung im Rahmen der Arbeitsmarktförderung gelten die Bezieher von Arbeitslosengeld als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c des Allgemeinen Sozialversicherungsgesetzes. Gleiches gilt für Bezieher von Arbeitslosengeld (Notstandshilfe) während der Teilnahme an Maßnahmen gemäß § 12 Abs. 5. Abweichend von § 74 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes gilt als Beitragsgrundlage das bezogene Arbeitslosengeld (Notstandshilfe). Abweichend von § 74 Abs. 3 Z 2 des Allgemeinen Sozialversicherungsgesetzes werden die Beiträge aus den Mitteln der Arbeitslosenversicherung bestritten. Im übrigen gilt § 42 Abs. 4 sinngemäß. Die vorstehenden Bestimmungen gelten für Bezieher von Weiterbildungsgeld gemäß § 26 Abs. 1 Z 1 mit der Maßgabe, daß als Beitragsgrundlage das bezogene Weiterbildungsgeld gilt.
 
 ## Art. 2 § 41
-<!-- {"label":"Art. 2 § 41","id":"NOR40138039","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 2 § 41","id":"NOR40149269","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 § 41. (1) Das Krankengeld gebührt in der Höhe der zuletzt bezogenen Leistung nach diesem Bundesgesetz, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 vH erhöhten Leistungsbezuges nach diesem Bundesgesetz, bei Beziehern von Weiterbildungsgeld jedoch in der Höhe, die sich gemäß § 162 Abs. 3 und 4 ASVG aus dem Arbeitsverdienst ergibt, der dem Bezug von Weiterbildungsgeld vorangeht. Wenn es für die Bezieherinnen einer Notstandshilfe günstiger ist, ist das Wochengeld mit der Maßgabe nach § 162 Abs. 3 ASVG zu berechnen, dass für Zeiten des Bezuges von Kinderbetreuungsgeld das bezogene Kinderbetreuungsgeld, höchstens jedoch der nach § 162 Abs. 3a Z 2 ASVG maßgebliche Betrag, und für Zeiten des Bezuges einer Leistung nach diesem Bundesgesetz die jeweils bezogene Leistung, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6, als Arbeitsverdienst heranzuziehen ist. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
 (2) Wenn Ansprüche auf Leistungen der Krankenversicherung davon abhängen, ob der Leistungsbezieher seinen Angehörigen aus seinem Entgelt Unterhalt geleistet hat, gelten die Leistungen nach diesem Bundesgesetz als Entgelt.
@@ -774,7 +774,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Ein Arbeitsloser, der trotz Belehrung über die Rechtsfolgen eine Kontrollmeldung unterläßt, ohne sich mit triftigen Gründen zu entschuldigen, verliert vom Tage der versäumten Kontrollmeldung an bis zur Geltendmachung des Fortbezuges den Anspruch auf Arbeitslosengeld bzw. Notstandshilfe. Liegen zwischen dem Tag der versäumten Kontrollmeldung und der Geltendmachung mehr als 62 Tage, so erhält er für den übersteigenden Zeitraum kein Arbeitslosengeld bzw. keine Notstandshilfe. Der Zeitraum des Anspruchsverlustes verkürzt sich um die Tage einer arbeitslosenversicherungspflichtigen Beschäftigung, die er in diesem Zeitraum ausgeübt hat. Ist die Frage strittig, ob ein triftiger Grund für die Unterlassung der Kontrollmeldung vorliegt, so ist der Regionalbeirat anzuhören.
 
 ## Art. 3 § 50
-<!-- {"label":"Art. 3 § 50","id":"NOR12117827","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"Art. 3 § 50","id":"NOR40149273","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Anzeigen**
 § 50. (1) Wer Leistungen aus der Arbeitslosenversicherung bezieht, ist verpflichtet, die Aufnahme einer Tätigkeit gemäß § 12 Abs. 3 unverzüglich der zuständigen regionalen Geschäftsstelle anzuzeigen. Darüber hinaus ist jede andere für das Fortbestehen und das Ausmaß des Anspruches maßgebende Änderung der wirtschaftlichen Verhältnisse des Arbeitslosen sowie jede Wohnungsänderung der regionalen Geschäftsstelle ohne Verzug, spätestens jedoch binnen einer Woche seit dem Eintritt des Ereignisses anzuzeigen. Bei Bezug von Arbeitslosengeld gemäß § 18 Abs. 5 trifft die Anzeigepflicht auch den Träger der Einrichtung. Bei Bezug von Weiterbildungsgeld trifft die Anzeigepflicht auch den Arbeitgeber.
@@ -1155,7 +1155,7 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (4) Altersteilzeitvereinbarungen, die eine kontinuierliche Arbeitszeitverkürzung vorsehen, vor dem 1. Jänner 2013 wirksam geworden sind und kürzer als fünf Jahre dauern, können auf bis zu fünf Jahre verlängert werden. Außerdem können Altersteilzeitvereinbarungen bis zum frühestmöglichen Pensionsantritt verlängert werden, wenn der Pensionsstichtag für die frühestmögliche Inanspruchnahme einer Pensionsleistung auf Grund von Änderungen im Pensionsrecht auf einen späteren Zeitpunkt fällt. Für die Verlängerungszeit gelten im Übrigen die zuvor geltenden Regelungen weiter.
 
 ## Art. 7 § 83
-<!-- {"label":"Art. 7 § 83","id":"NOR40138044","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 7 § 83","id":"NOR40149275","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Evaluierung**
 § 83. (1) Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Auswirkungen der Änderung des § 22 Abs. 1 durch das Bundesgesetz BGBl. I Nr. 142/2004 bis zum Ende des Jahres 2007 evaluiert werden.
