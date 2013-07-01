@@ -92,7 +92,7 @@ language_status: "official"
 § 5. (1) Der Zeitpunkt der verpflichtenden elektronischen Anbindung aller Glücksspielautomaten wird für Inhaber aufrechter Bewilligungen für Landesausspielungen mit Glücksspielautomaten mit 1.7.2013 festgelegt.
 (2) Zur Prüfung des zentralen Kontrollsystems, des Aufbaus des Netzwerks nach §§ 26, 27 und der Überführung aller bestehenden Glücksspielautomaten in die elektronische Anbindung ist ein Zeitraum von sechs Monaten vor dem Zeitpunkt der verpflichtenden elektronischen Anbindung vorzusehen. Innerhalb dieses Zeitraums ist für jeden zum Einsatz vorgesehenen Glücksspielautomatentyp die Möglichkeit zur Testanbindung hinsichtlich der Funktionsfähigkeit der automatisierten Datenübertragung einzuräumen.
 (3) Bewilligungsinhabern, die nach dem Zeitpunkt des Abs. 1 hinzukommen, ist nach Erteilung der Bewilligung seitens der Bundesrechenzentrum GmbH die Möglichkeit zur Testanbindung hinsichtlich der Funktionsfähigkeit der automatisierten Datenübertragung einzuräumen.
-(4) (Anm.: Tritt mit 1.7.2013 in Kraft)
+(4) Die Bewilligungsinhaber erhalten von der Bundesrechenzentrum GmbH eine Bewilligungsinhaber-Identifikation mit Zugangsdaten, die sorgfältig zu verwahren und vor unberechtigten Zugriffen zu schützen ist. Eine unter einer bestimmten Bewilligungsinhaber-Identifikation durchgeführte Datenübertragung gilt unabhängig davon, wer die Datenübertragung tatsächlich durchgeführt oder veranlasst hat, als Datenübertragung desjenigen, dem diese Bewilligungsinhaber-Identifikation ausgestellt wurde.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40137190","since":"2013-07-01"} -->
@@ -142,7 +142,7 @@ language_status: "official"
   - b) die Verhinderung der Geldannahme und
   - c) eine Fehlermeldung
 ausgelöst und gespeichert werden,
-- 5. (Anm.: Tritt mit 1.7.2013 in Kraft)
+- 5. sie unmittelbar nach einer Spielunterbrechung in den Zustand vor der Spielunterbrechung zurückgesetzt werden und
 - 6. sie ab Anbindung an das Datenrechenzentrum der Bundesrechenzentrum GmbH die Öffnung einer oder mehrerer Gerätetüren sofort an das zentrale Kontrollsystem melden. Erfolgt die Öffnung in stromlosem oder ausgeschaltetem Zustand, so müssen die Meldungen unmittelbar nach Wechsel in den Spielmodus übertragen werden.
 
 ## § 9
@@ -210,7 +210,7 @@ aller am Glücksspielautomaten zur Anwendung gekommenen Spielprogramme verfügen
 **Internes Diagnosesystem**
 § 16. (1) Glücksspielautomaten müssen über ein internes Diagnosesystem verfügen, das selbstständig
 - 1. bei Systemstart und in periodischen Abständen, zumindest aber einmal alle 24 Stunden, automatische Selbsttests des Glücksspielautomaten durchführt,
-- 2. (Anm.: Tritt mit 1.7.2013 in Kraft)
+- 2. die permanente Verbindung mit dem zentralen Kontrollsystem und die Datenübermittlung überwacht,
 - 3. mindestens die letzten 20 Spiele und innerhalb dieser die jeweils letzten 50 Spielereignisse und -ergebnisse zur Anzeige am Glücksspielautomaten (§ 20) und
 - 4. für jede Vorrichtung, die Geld oder Spielkredite in den Glücksspielautomaten einbringt oder auszahlt, den Wert und die gewährten Kredite für die letzten 50 Einheiten (zB Banknote, Geldmünzen, Tickets) zur Anzeige am Glücksspielautomaten (§ 20) speichert.
 (2) Das interne Diagnosesystem hat festgestellte Fehlfunktionen im Sinne des Abs. 1 Z 1 und 2 zu speichern und unmittelbar die Weiterbehandlung im Sinne des § 34 auszulösen.
@@ -242,7 +242,7 @@ aller am Glücksspielautomaten zur Anwendung gekommenen Spielprogramme verfügen
 verändert werden.
 (3) Wenn der Glücksspielautomat unterschiedliche Spielprogramme anbietet, muss er außerdem mit weiteren Zählern ausgestattet sein, die die Daten laut Detailspezifikation 2 getrennt für jedes angebotene Spielprogramm erfassen.
 (4) Die elektronischen Zähler müssen nach Erreichen des maximalen Zählerstandes wieder bei Null beginnen.
-(5) (Anm.: Tritt mit 1.7.2013 in Kraft)
+(5) Ab Anbindung an das Datenrechenzentrum der Bundesrechenzentrum GmbH müssen alle elektronischen Zähler dem von der Bundesministerin für Finanzen vorgegebenen G2S-Standard der Gaming Standard Association (laut Detailspezifikation 1) entsprechend ausgeführt sein.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40137204","since":"2012-03-17"} -->
@@ -272,20 +272,20 @@ verändert werden.
 **3. Hauptstück**
 **Zugriff auf Glücksspielautomaten**
 **Kommunikation mit dem zentralen Kontrollsystem**
-§ 23. (Anm.: Tritt mit 1.7.2013 in Kraft)
+§ 23. (1) Die Glücksspielautomaten müssen unter Verwendung des G2S Message Protokolls in der von der Bundesministerin für Finanzenvorgegebenen (Detailspezifikation 1) Version der Gaming Standards Association (GSA) über ein G2S-Netzwerk eine permanente Verbindung zu multiplen Systemen (Hosts) bedienen können. Eine Verbindung davon ist für das zentrale Kontrollsystem bereitzustellen.
+(2) Alle Glücksspielautomaten müssen ihre lokale Systemzeit mit der Zeit des Global Positioning Systems (GPS) oder des zentralen Zeitservers, der durch die Bundesrechenzentrum GmbH bereitgestellt wird, synchronisieren.
+(3) Bei Verlust der Verbindung ist sicher zu stellen, dass Auditmeters gespeichert werden und dass alle für das zentrale Kontrollsystem vorgesehenen Ereignisse im „eventHandler log“ des G2S Protokolls persistent gespeichert werden. Im „eventHandler log“ müssen bis zur erfolgreichen Übermittlung mindestens die letzten 500 Ereignisse gespeichert werden können.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40137231","since":"2013-07-01"} -->
 
-**3. Hauptstück**
-**Zugriff auf Glücksspielautomaten**
 **Identifikation und Verifikation**
-§ 24. (1) (Anm.: Tritt mit 1.7.2013 in Kraft.)
+§ 24. (1) Vor der erstmaligen Anbindung eines Glücksspielautomaten müssen im zentralen Kontrollsystem die eindeutige Zuordnung des Hardware-Tokens zum Glücksspielautomaten und die Anbringung des Hardware-Tokens mit Krypto-Prozessor über die in § 12 beschriebene USB-Schnittstelle erfolgen.
 (2) Um die Integrität der verwendeten Software zu gewährleisten, ist eine Signierung der verwendeten Software jedes Glücksspielautomatentyps durchzuführen. Die Softwaresignatur ist für jede Anfrage neu zu berechnen. Zur Sicherstellung der Reproduzierbarkeit der Signaturwerte ist eine klare physische Trennung zwischen Programmspeicher und Datenspeicher vorzusehen. Änderungen der Software stellen eine Änderung des Glücksspielautomatentyps dar (§ 32) und erfordern eine erneute Erstellung der Softwaresignaturen.
 (3) Die Softwaresignaturen sind durch die mathematische Hashfunktion Secure Hash Algorithm (SHA-256) zu erstellen. Das SHA-256 Verfahren wird pro Softwarekomponente im Glücksspielautomaten angewandt. Zu signieren ist das gesamte Speichermedium des betreffenden Programmspeichers. Der Startwert (Salt) für die Hashfunktion hat eine Länge von 16 Bytes.
 (4) Um eine eindeutige Identifikation der Systemhardware (Kombination aller Hardwarekomponenten) zu gewährleisten, ist sicherzustellen, dass ein Hardwareidentifikationsmerkmal (256 bit, dargestellt als Hexadezimal-Wert mit 64 Zeichen) unveränderlich im RAM abgelegt ist. Bei Veränderung der Systemhardware ist ein neues Hardwareidentifikationsmerkmal erforderlich.
 (5) Ab Inbetriebnahme müssen alle Glücksspielautomaten nach Umschalten in einen speziellen Modus die notwendige Eingabemöglichkeit des Startwertes zur lokalen Abfrage der Softwaresignaturwerte (Abs. 2) zur Verfügung stellen und die Softwaresignaturwerte der Komponenten und die Typenidentifikation (§ 33) berechnen und anzeigen. Darüber hinaus müssen das Hardwareidentifikationsmerkmal (Abs. 4) und alle weiteren für die Verifikation erforderlichen Informationen für Systemsoftware, Systemhardware und Spielprogramme auf dem Bildschirm des Glücksspielautomaten angezeigt werden.
-(6) (Anm.: Tritt mit 1.7.2013 in Kraft.)
+(6) Ab dem Zeitpunkt der Anbindung an das zentrale Kontrollsystem müssen alle Glücksspielautomaten auf Anforderung des zentralen Kontrollsystems Softwaresignaturwerte (Abs. 2) und das Hardwareidentifikationsmerkmal (Abs. 4) und alle weiteren für die Verifikation erforderlichen Informationen für Systemsoftware, Systemhardware und Spielprogramme an das zentrale Kontrollsystem übermitteln. Der Abgleich mit den im zentralen Kontrollsystem hinterlegten Informationen der Typenanzeige ist zu ermöglichen. Die vorgenannten Informationen müssen dem von der Bundesministerin für Finanzen vorgegebenen G2S-Standard (Detailspezifikation 1) entsprechend bereitgestellt werden. Die Anforderung erfolgt mittels der Commands „getComponentList“ und „doVerification“ des G2S-Protokolls.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40137209","since":"2013-07-01"} -->
@@ -408,11 +408,11 @@ Die Anforderungen der Z 1 bis 3 sind durch das Prüfunternehmen entsprechend der
 **Maßnahmen bei Fehlfunktionen**
 **Maßnahmen bei Fehlfunktionen eines Glücksspielautomaten**
 § 34. (1) Stellt das Diagnosesystem eines Glücksspielautomaten (§ 16) eine Fehlfunktion fest, die eine Auswirkung auf
-- 1. (Anm.: Tritt mit 1.7.2013 in Kraft.)
+- 1. die Datenübermittlung an das zentrale Kontrollsystem im Bereich des Glücksspielautomaten,
 - 2. den Spielablauf, die Zählwerke oder die interne Datenspeicherung oder
 - 3. die Funktionsweise des Diagnosesystems selbst hat,
 so sind die Geldannahme dieses Glücksspielautomaten sofort zu unterbinden und kein weiteres Spiel zuzulassen. Die Art und die Behebung der Fehlfunktion sind im Logbuch (§ 37) zu dokumentieren.
-(2) (Anm.: Tritt mit 1.7.2013 in Kraft.)
+(2) Ab Anbindung sind sämtliche durch das Diagnosesystem festgestellte Fehlfunktionen an das zentrale Kontrollsystem nach den Vorgaben des G2S-Protokolls zu melden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40137219","since":"2012-03-17"} -->
