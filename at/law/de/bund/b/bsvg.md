@@ -2106,7 +2106,7 @@ für 2015: 2 308,11 €
 für 2016: 2 335,81 €)
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40137707","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 124","id":"NOR40154187","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 124. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
@@ -4528,7 +4528,7 @@ der Beiträge gemäß den §§ 24 Abs. 1 und 24a zu entrichten.
 § 264. § 2a Abs. 2 Z 5, § 4 Z 2, § 8 Abs. 1 lit. c, § 9 Abs. 4 lit. c, § 25 samt Überschrift, § 51 Abs. 4, § 55 samt Überschrift, § 107 Abs. 1 Z 3 und § 111 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
 ## § 265
-<!-- {"label":"§ 265","id":"NOR40006380","since":"1999-01-13","amended_by":"BGBl. I Nr. 15/1999"} -->
+<!-- {"label":"§ 265","id":"NOR40146701","since":"2013-07-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Schlußbestimmungen zum Abschnitt I des Bundesgesetzes BGBl. I Nr. 140/1998 (Abschnitt I der 22. Novelle)**
 § 265. (1) Es treten in Kraft:
@@ -4553,7 +4553,7 @@ der Beiträge gemäß den §§ 24 Abs. 1 und 24a zu entrichten.
 (8) Abweichend von den §§ 121 Abs. 3 und 122 Abs. 5 ist bis zum Ablauf des 31. Dezember 1999 ein Antrag auf Alterspension dann zulässig, wenn der (die) Versicherte nicht länger als sechs Monate im Leistungsbezug einer vorzeitigen Alterspension gemäß § 122 oder § 122a gestanden ist und die bezogenen Pensionsleistungen einschließlich allfälliger Zulagen und Zuschüsse an den Versicherungsträger zurückgezahlt hat.
 (9) Die §§ 122b und 134 in der am 31. Dezember 1997 geltenden Fassung sind auf Gleitpensionen mit einem nach dem 31. Dezember 1997 und vor dem 1. August 1998 liegenden Stichtag weiterhin anzuwenden, wenn dies bis zum 31. Dezember 1998 beantragt wird. Die neubemessene Gleitpension gebührt rückwirkend ab Pensionsbeginn.
 (10) § 136 Abs. 1 in der am 31. Dezember 1999 geltenden Fassung gilt weiterhin für die Ermittlung von Witwen(Witwer)pensionen mit Stichtag vor dem 1. Jänner 2001.
-(11) Besteht am 1. Jänner 1999 kein Gesamtvertrag gemäß § 343c Abs. 1 Z 1 und 2 ASVG, so dürfen die Zahnambulatorien ab diesem Zeitpunkt Leistungen des festsitzenden Zahnersatzes so lange erbringen, als kein solcher Gesamtvertrag besteht. Die Krankenversicherungsträger haben sich bei der Leistungserbringung des festsitzenden Zahnersatzes auf ständige Ambulatoriumspatienten, auf Patienten mit besonderen medizinischen Indikationen sowie auf Patienten in geringen Einkommens- bzw. Vermögensverhältnissen zu konzentrieren. Die Krankenversicherungsträger dürfen in den Zahnambulatorien im Bereich des festsitzenden Zahnersatzes keine kosmetischen Luxusleistungen, ebenso keine umfangreichen festsitzenden Zahnersatzkonstruktionen erbringen, die als Gesamtarbeit wegen ihrer Größe ein außergewöhnliches Risiko darstellen.
+(Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 123/2012)
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40006381","since":"1998-08-19","amended_by":"BGBl. I Nr. 140/1998"} -->
