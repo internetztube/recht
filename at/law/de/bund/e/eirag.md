@@ -211,13 +211,13 @@ language_status: "official"
 § 25. Die Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse des Bewerbers betreffende staatliche Prüfung, mit der seine Fähigkeit, den Beruf eines Rechtsanwalts in Österreich auszuüben, beurteilt werden soll. Die Eignungsprüfung muß dem Umstand Rechnung tragen, dass der Bewerber in einem Staat, der Mitglied der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, über eine berufliche Qualifikation zur Ausübung eines Anwaltsberufs verfügt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40094949","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 26","id":"NOR40154442","since":"2013-07-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 **Prüfungskommission**
-§ 26. (1) Die Eignungsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission (§ 3 des Rechtsanwaltsprüfungsgesetzes - RAPG, BGBl. Nr. 556/1985) abzulegen.
+§ 26. (1) Die Eignungsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission (§ 3 des Rechtsanwaltsprüfungsgesetzes – RAPG, BGBl. Nr. 556/1985) abzulegen.
 (2) Die Zuständigkeit der Rechtsanwaltsprüfungskommission richtet sich nach dem Herkunftsstaat des Bewerbers. Danach sind zuständig:
 - 1. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Wien für Bewerber aus dem Königreich Dänemark, aus der Bundesrepublik Deutschland, aus der Republik Finnland, aus der Republik Polen, aus dem Königreich Schweden, aus der Republik Ungarn, aus der Republik Island und aus dem Königreich Norwegen;
-- 2. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Graz für Bewerber aus der Griechischen Republik, aus der Italienischen Republik, aus der Republik Malta, aus der Portugiesischen Republik, aus der Republik Slowenien, aus dem Königreich Spanien und aus der Republik Zypern;
+- 2. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Graz für Bewerber aus der Griechischen Republik, aus der Italienischen Republik, aus der Republik Kroatien, aus der Republik Malta, aus der Portugiesischen Republik, aus der Republik Slowenien, aus dem Königreich Spanien und aus der Republik Zypern;
 - 3. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Linz für Bewerber aus der Republik Bulgarien, aus der Republik Estland, aus der Französischen Republik, aus der Republik Lettland, aus der Republik Litauen, aus Rumänien, aus der Slowakischen Republik, aus dem Vereinigten Königreich Großbritannien und Nordirland und aus Irland;
 - 4. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Innsbruck für Bewerber aus dem Königreich Belgien, dem Großherzogtum Luxemburg, dem Königreich der Niederlande, der Tschechischen Republik, dem Fürstentum Liechtenstein und der Schweizerischen Eidgenossenschaft.
 
@@ -389,12 +389,12 @@ Durch dieses Bundesgesetz werden
 (Anm.: Z 12 bis 30 betreffen andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40086304","since":"2007-01-31","amended_by":"BGBl. II Nr. 24/2007"} -->
+<!-- {"label":"Anl. 1","id":"NOR40154443","since":"2013-07-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 **Anlage zu § 1**
 **Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Union, den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft**
 | – | in Belgien: | Avocat/Advocaat/Rechtsanwalt |
-| – | in Bulgarien: | /Dokumente/Bundesnormen/NOR40086304/hauptdokument.img1is.jpg |
+| – | in Bulgarien: | /Dokumente/Bundesnormen/NOR40154443/hauptdokument.img1is.jpg |
 | – | in Dänemark: | Advokat |
 | – | in Deutschland: | Rechtsanwalt |
 | – | in Estland: | Vandeadvokaat |
@@ -404,6 +404,7 @@ Durch dieses Bundesgesetz werden
 | – | in Großbritannien: | Advocate/Barrister/Solicitor |
 | – | in Irland: | Barrister/Solicitor |
 | – | in Italien: | Avvocato |
+| – | in Kroatien: | Odvjetnik/Odvjetnica |
 | – | in Lettland: | Zverinats advokats |
 | – | in Litauen: | Advokatas |
 | – | in Luxemburg: | Avocat |
