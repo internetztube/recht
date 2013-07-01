@@ -235,7 +235,7 @@ Züchtung und Prüfung neuer und Erhaltung wertvoller alter Trauben- und Obstsor
 - 6. Entwicklung und Prüfung von bautechnischen Verfahren und Materialien im Garten- und Landschaftsbau.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40053934","since":"2005-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40151963","since":"2013-07-01","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **IV. TEIL**
 **Schlussbestimmungen**
@@ -243,12 +243,7 @@ Züchtung und Prüfung neuer und Erhaltung wertvoller alter Trauben- und Obstsor
 § 22. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2004 tritt das Bundesgesetz über die Bundesämter für Land- und Forstwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. Nr. 515/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 59/2002, außer Kraft.
 (3) Die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Geschäfts- und Personaleinteilungen, Geschäftsordnungen und Tarife bleiben bis zu deren Neuerlassung weiter in Geltung.
-(4) An jeder Börse im Sinne des Reichsgesetzes, RGBl. Nr. 10/1903, an der gemäß ihrem Statut Düngemittel, Bodenhilfsstoffe, Kultursubstrate, Pflanzenhilfsmittel und sonstige landwirtschaftliche Betriebsmittel, landwirtschaftliche Produkte, Be- und Verarbeitungsprodukte aus solchen Produkten sowie Hilfs- und Schutzmittel zur Herstellung, Verpackung oder Lagerung solcher Produkte gehandelt und die damit in Verbindung stehenden Geschäfte und Hilfsgeschäfte, insbesondere Versicherungs-, Fracht-, Vermittlungs- und Einlagerungsgeschäfte getätigt werden, ist ein Schiedsgericht nach Maßgabe der Art. XIII a bis XXVII EGZPO einzurichten.
-(5) Die Schiedsgerichtsordnung bedarf der Genehmigung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Justiz.
-(6) Die Funktion des Schiedsrichters ist ein unbesoldetes Ehrenamt und persönlich auszuüben. Die Funktionsperiode der Schiedsrichter dauert vier Jahre; die mehrmalige Ausübung der Funktion ist zulässig. Die Schiedsrichter sind durch das auf Grund des Statuts hiezu berufene Organ der Börse zu bestellen. Die Gesamtheit der Schiedsrichter bildet das Schiedsrichterkollegium. Bei der Bestellung des Schiedsrichterkollegiums ist auf eine fachliche Ausgewogenheit zwischen Sachverständigen aus den landwirtschaftlichen und wirtschaftlichen Bereichen Bedacht zu nehmen. Nähere Bestimmungen über die Bildung und Zusammensetzung der Schiedsgerichte, insbesondere durch Wahl der Schiedsrichter durch die Parteien, sind in der Schiedsgerichtsordnung festzulegen.
-(7) An der Börse erfolgen durch das auf Grund der Statuten hiezu berufene Organ Notierungen (unverbindliche Empfehlungen für Großhandelsabgabepreise) auf Grund von
-- 1. Preiserfahrungen aus Geschäftsabschlüssen seit der letzten Notierung an dieser Börse („Notierung”) oder
-- 2. Preiseinschätzungen für seit der letzten Notierung an dieser Börse nicht gehandelte Verkehrsgegenstände („nominelle Notierung”).
+(4) § 22 Abs. 4 bis 7 in der Fassung vor dem Bundesgesetz BGBl. Nr. 104/2013 (Anm.: richtig: BGBl. I Nr. 104/2013) tritt mit Ablauf des 30. Juni 2013 außer Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40053935","since":"2005-01-01"} -->
