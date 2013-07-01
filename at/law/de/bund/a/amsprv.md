@@ -36,7 +36,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40145601","since":"2013-01-01","amended_by":"BGBl. II Nr. 465/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40152779","since":"2013-07-01","amended_by":"BGBl. II Nr. 188/2013"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -105,14 +105,13 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - a) Arbeitsmarktservice Bruck an der Mur in Bruck an der Mur für den Gerichtsbezirk Bruck an der Mur
   - b) Arbeitsmarktservice Deutschlandsberg in Deutschlandsberg für den politischen Bezirk Deutschlandsberg
   - c) Arbeitsmarktservice Feldbach in Feldbach für den Gerichtsbezirk Feldbach
-  - d) Arbeitsmarktservice Fürstenfeld in Fürstenfeld für den Gerichtsbezirk Fürstenfeld
-  - e) Arbeitsmarktservice Gleisdorf in Gleisdorf für den Gerichtsbezirk Gleisdorf und die Gemeinden Sankt Ruprecht an der Raab und Unterfladnitz
+  - d) Arbeitsmarktservice Fürstenfeld in Fürstenfeld für die Gemeinden Altenmarkt bei Fürstenfeld, Blumau in Steiermark, Burgau, Fürstenfeld, Großsteinbach, Großwilfersdorf, Hainersdorf, Ilz, Loipersdorf bei Fürstenfeld, Nestelbach im Ilztal, Ottendorf an der Rittschein, Söchau, Stein, Übersbach e) Arbeitsmarktservice Gleisdorf in Gleisdorf für den Gerichtsbezirk Gleisdorf und die Gemeinden Sankt Ruprecht an der Raab und Unterfladnitz
   - f) Arbeitsmarktservice Graz-Ost für die Grazer Stadtbezirke 1 (Innere Stadt), 2 (St. Leonhard), 3 (Geidorf), 6 (Jakomini), 7 (Liebenau), 8 (St. Peter), 9 (Waltendorf), 10 (Ries), 11 (Mariatrost), 12 (Andritz)
   - g) Arbeitsmarktservice Graz-West und Umgebung für die Grazer Stadtbezirke 4 (Lend), 5 (Gries), 13 (Gösting), 14 (Eggenberg), 15 (Wetzelsdorf), 16 (Straßgang), 17 (Puntigam) sowie den politischen Bezirk Graz-Umgebung
   - h) Arbeitsmarktservice Gröbming in Gröbming für die politische Expositur Gröbming mit Ausnahme der Gemeinde Niederöblarn
-  - i) Arbeitsmarktservice Hartberg in Hartberg für den Gerichtsbezirk Hartberg
-  - j) Arbeitsmarktservice Judenburg in Judenburg für den Gerichtsbezirk Judenburg
-  - k) Arbeitsmarktservice Knittelfeld in Knittelfeld für den Gerichtsbezirk Knittelfeld
+  - i) Arbeitsmarktservice Hartberg in Hartberg für die Gemeinden Bad Waltersdorf, Blaindorf, Buch-St. Magdalena, Dechantskirchen, Dienersdorf, Ebersdorf, Eichberg, Friedberg, Grafendorf bei Hartberg, Greinbach, Großhart, Hartberg, Hartberg-Umgebung, Hartl, Hofkirchen bei Hartberg, Kaibing, Kaindorf, Lafnitz, Limbach bei Neudau, Mönichwald, Neudau, Pinggau, Pöllau, Pöllauberg, Puchegg, Rabenwald, Riegersberg, Rohrbach an der Lafnitz, Rohr bei Hartberg, Saifen-Boden, Sankt Jakob im Walde, Sankt Johann bei Herberstein, Sankt Johann in der Haide, Sankt Lorenzen am Wechsel, Schachen bei Vorau, Schäffern, Schlag bei Thalberg, Schönegg bei Pöllau, Sebersdorf, Siegersdorf bei Herberstein, Sonnhofen, Stambach, Stubenberg, Tiefenbach bei Kaindorf, Vorau, Vornholz, Waldbach, Wenigzell, Wörth an der Lafnitz
+  - j) Arbeitsmarktservice Judenburg in Judenburg für die Gemeinden Amering, Bretstein, Eppenstein, Fohnsdorf, Hohentauern, Judenburg, Maria Buch-Feistritz, Obdach, Oberkurzheim, Oberweg, Oberzeiring, Pöls, Pusterwald, Reifling, Reisstraße, Sankt Anna am Lavantegg, Sankt Georgen ob Judenburg, Sankt Johann am Tauern, Sankt Oswald-Möderbrugg, Sankt Peter ob Judenburg, Sankt Wolfgang-Kienberg, Unzmarkt-Frauenburg, Weißkirchen in Steiermark, Zeltweg
+  - k) Arbeitsmarktservice Knittelfeld in Knittelfeld für die Gemeinden Apfelberg, Feistritz bei Knittelfeld, Flatschach, Gaal, Großlobming, Kleinlobming, Knittelfeld, Kobenz, Rachau, Sankt Lorenzen bei Knittelfeld, Sankt Marein bei Knittelfeld, Sankt Margarethen bei Knittelfeld, Seckau, Spielberg bei Knittelfeld
   - l) Arbeitsmarktservice Leibnitz in Leibnitz für den olitischen Bezirk Leibnitz
   - m) Arbeitsmarktservice Leoben in Leoben für den politischen Bezirk Leoben
   - n) Arbeitsmarktservice Liezen in Liezen für den politischen Bezirk Liezen einschließlich der Gemeinde Niederöblarn mit Ausnahme der politischen Expositur Gröbming
