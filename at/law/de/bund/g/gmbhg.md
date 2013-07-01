@@ -40,16 +40,16 @@ language_status: "official"
 (2) Wird die Gesellschaft nur durch eine Person errichtet, so wird der Gesellschaftsvertrag durch die Erklärung über die Errichtung der Gesellschaft ersetzt. Auf diese Erklärung sind die Vorschriften über den Gesellschaftsvertrag sinngemäß anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12022989","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 4","id":"NOR40152064","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
 
-§ 4.
+**§ 4.**
 (1) Der Gesellschaftsvertrag muß bestimmen:
 - 1. die Firma und den Sitz der Gesellschaft,
 - 2. den Gegenstand des Unternehmens,
 - 3. die Höhe des Stammkapitals,
 - 4. den Betrag der von jedem Gesellschafter auf das Stammkapital zu leistenden Einlage (Stammeinlage).
 (2) Bestimmungen, die den Vorschriften dieses Gesetzes widersprechen, dürfen im Gesellschaftsvertrage nicht getroffen werden und haben keine rechtliche Wirkung.
-(3) Der Gesellschaftsvertrag bedarf der Beurkundung durch einen Notariatsakt. Die Unterzeichnung durch Bevollmächtigte setzt eine besondere, auf dieses einzelne Geschäft ausgestellte beglaubigte Vollmacht voraus, die dem Vertrage anzuschließen ist.
+(3) Der Gesellschaftsvertrag bedarf der Form eines Notariatsakts. Die Unterzeichnung durch Bevollmächtigte setzt eine besondere, auf dieses einzelne Geschäft ausgestellte beglaubigte Vollmacht voraus, die dem Vertrage anzuschließen ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40070209","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -61,10 +61,10 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12040497","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 6","id":"NOR40152065","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
 
 § 6.
-(1) Stammkapital und Stammeinlage müssen auf einen in Euro bestimmten Nennbetrag lauten. Das Stammkapital muß mindestens 35 000 Euro erreichen und besteht aus den Stammeinlagen der einzelnen Gesellschafter, deren jede mindestens 70 Euro betragen muß.
+(1) Stammkapital und Stammeinlage müssen auf einen in Euro bestimmten Nennbetrag lauten. Das Stammkapital muß mindestens 10 000 Euro erreichen und besteht aus den Stammeinlagen der einzelnen Gesellschafter, deren jede mindestens 70 Euro betragen muß.
 (2) Der Betrag der Stammeinlage kann für die einzelnen Gesellschafter verschieden bestimmt werden.
 (3) Kein Gesellschafter darf bei Errichtung der Gesellschaft mehrere Stammeinlagen übernehmen.
 (4) Soll einem Gesellschafter die Vergütung für Vermögensgegenstände, die von der Gesellschaft übernommen werden, auf die Stammeinlage angerechnet oder sollen einem Gesellschafter besondere Begünstigungen eingeräumt werden, so sind die Person des Gesellschafters, der Gegenstand der Übernahme, der Geldwert, wofür die Vermögensgegenstände übernommen werden, und die besonders eingeräumten Begünstigungen im Gesellschaftsvertrage im einzelnen genau und vollständig festzusetzen.
@@ -103,10 +103,10 @@ language_status: "official"
 (3) Zugleich mit der Anmeldung haben die Geschäftsführer ihre Unterschrift vor dem Registergerichte zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40078408","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 10","id":"NOR40152066","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
 
 § 10.
-(1) Auf jede bar zu leistende Stammeinlage muß mindestens ein Viertel, jedenfalls aber ein Betrag von 70 Euro eingezahlt sein; soweit auf eine Stammeinlage weniger als 70 Euro bar zu leisten sind, muß die Bareinlage voll eingezahlt sein. Auf die bar zu leistenden Einlagen müssen mindestens insgesamt 17 500 Euro eingezahlt sein; sind sie gemäß § 6a Abs. 2 bis 4 niedriger, müssen sie bar voll eingezahlt sein. Insofern auf eine Stammeinlage nach dem Gesellschaftsvertrag die Vergütung für übernommene Vermögensgegenstände angerechnet werden soll, muß die Leistung sofort im vollen Umfang bewirkt werden.
+(1) Auf jede bar zu leistende Stammeinlage muß mindestens ein Viertel, jedenfalls aber ein Betrag von 70 Euro eingezahlt sein; soweit auf eine Stammeinlage weniger als 70 Euro bar zu leisten sind, muß die Bareinlage voll eingezahlt sein. Auf die bar zu leistenden Einlagen müssen mindestens insgesamt 5 000 Euro eingezahlt sein; sind sie gemäß § 6a Abs. 2 bis 4 niedriger, müssen sie bar voll eingezahlt sein. Insofern auf eine Stammeinlage nach dem Gesellschaftsvertrag die Vergütung für übernommene Vermögensgegenstände angerechnet werden soll, muß die Leistung sofort im vollen Umfang bewirkt werden.
 (2) Der vor der Anmeldung der Gesellschaft eingeforderte Betrag kann nur in gesetzlichen Zahlungsmitteln oder durch Gutschrift bei einem Kreditinstitut im Inland oder der Österreichischen Postsparkasse auf ein Konto der Gesellschaft oder der Geschäftsführer zur deren freien Verfügung eingezahlt werden. Forderungen der Geschäftsführer aus diesen Einzahlungen gegen Kreditinstitute und die Österreichische Postsparkasse gelten als Forderungen der Gesellschaft.
 (3) In der Anmeldung ist die Erklärung abzugeben, daß die bar zu leistenden Stammeinlagen in dem eingeforderten Betrag bar eingezahlt sind und daß die eingezahlten Beträge sowie die Vermögensgegenstände, die nach dem Gesellschaftsvertrag nicht bar auf die Stammeinlagen zu leisten sind, sich in der freien Verfügung der Geschäftsführer befinden. Es ist nachzuweisen, daß die Geschäftsführer in der Verfügung über den eingezahlten Betrag nicht, namentlich nicht durch Gegenforderungen, beschränkt sind. Der Nachweis der Einzahlung der in bar zu leistenden Einlagen ist jedenfalls durch Vorlage einer schriftlichen Bestätigung eines Kreditinstituts zu führen; für die Richtigkeit der Bestätigung ist das Kreditinstitut der Gesellschaft verantwortlich. Sind von dem eingezahlten Betrag Abgaben, Gebühren und Kosten bezahlt worden, so ist dies nach Art und Höhe der Beträge nachzuweisen.
 (4) Für einen durch falsche Angaben verursachten Schaden haften die Geschäftsführer der Gesellschaft persönlich zur ungeteilten Hand.
@@ -125,11 +125,11 @@ language_status: "official"
 § 11. Die Eintragung der Gesellschaft wird durch Eintragung des Gesellschaftsvertrags in das Firmenbuch vorgenommen. Bei der Eintragung sind die Firma, der Sitz sowie die für Zustellungen maßgebliche Geschäftsanschrift der Gesellschaft, der Tag des Abschlusses des Gesellschaftsvertrags, die Höhe des Stammkapitals, Name und Geburtsdatum der Gesellschafter, gegebenenfalls die Firmenbuchnummer, die Höhe ihrer Stammeinlagen und der darauf geleisteten Einzahlungen, Name und Geburtsdatum des Vorsitzenden, seines Stellvertreters und der übrigen Mitglieder des Aufsichtsrats, allfällige Bestimmungen des Gesellschaftsvertrags über die Zeitdauer der Gesellschaft sowie Name und Geburtsdatum der Geschaftsführer anzugeben. Ferner ist einzutragen, welche Vertretungsbefugnis die Geschäftsführer haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12022998","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 12","id":"NOR40152067","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
 
-§ 12. In die Veröffentlichung der Eintragung, für die im übrigen die allgemeinen handelsrechtlichen Vorschriften gelten, sind auch aufzunehmen:
-- 1. wenn der Gesellschaftsvertrag Bestimmungen über die Art enthält, in der die von der Gesellschaft ausgehenden Bekanntmachungen zu veröffentlichen sind, diese Bestimmungen;
-- 2. die im § 6 Abs. 4 bezeichneten Bestimmungen des Gesellschaftsvertrags.
+§ 12. Für die Veröffentlichung der Eintragung gilt § 10 UGB mit der Maßgabe, dass die Bekanntmachung im Amtsblatt zur Wiener Zeitung unterbleibt. In die Veröffentlichung sind gegebenenfalls auch folgende Bestimmungen des Gesellschaftsvertrags aufzunehmen:
+- 1. Bestimmungen über die Art, in der die von der Gesellschaft ausgehenden Bekanntmachungen zu veröffentlichen sind;
+- 2. die in § 6 Abs. 4 bezeichneten Bestimmungen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12023001","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -455,11 +455,10 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 (2) Die Gegenstände, die der Beschlußfassung durch die Gesellschafter unterliegen sollen, können im Gesellschaftsvertrag vermehrt oder verringert werden. Jedoch muß über die in Abs. 1 Z 1, 3 und 6 bezeichneten Gegenstände immer, über den in Abs. 1 Z 7 bezeichneten Gegenstand jedenfalls in den ersten zwei Jahren nach der Eintragung der Gesellschaft ein Beschluß der Gesellschafter eingeholt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12023035","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 36","id":"NOR40152069","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
 
-§ 36.
-(1) Die Versammlung hat am Sitze der Gesellschaft stattzufinden, wenn im Gesellschaftsvertrage nichts anderes bestimmt ist. Sie wird durch die Geschäftsführer berufen, soweit nicht nach dem Gesetze oder dem Gesellschaftsvertrage auch andere Personen dazu befugt sind.
-(2) Die Versammlung ist, soweit nicht eine Beschlußfassung außerhalb derselben zulässig ist, mindestens jährlich einmal und außer den im Gesetze oder im Gesellschaftsvertrage ausdrücklich bestimmten Fällen immer dann zu berufen, wenn es das Interesse der Gesellschaft erfordert, insbesondere ohne Verzug dann, wenn sich ergibt, daß die Hälfte des Stammkapitals verloren gegangen ist. Im letzteren Falle gefaßte Beschlüsse der Versammlung hat der Vorstand dem Handelsgerichte mitzuteilen.
+§ 36. (1) Die Versammlung hat am Sitz der Gesellschaft stattzufinden, wenn im Gesellschaftsvertrag nichts anderes bestimmt ist. Sie wird durch die Geschäftsführer einberufen, soweit nicht nach dem Gesetz oder dem Gesellschaftsvertrag auch andere Personen dazu befugt sind.
+(2) Die Versammlung ist, soweit nicht eine Beschlussfassung außerhalb derselben zulässig ist, mindestens jährlich einmal und außer den im Gesetz oder im Gesellschaftsvertrag ausdrücklich bestimmten Fällen immer dann einzuberufen, wenn es das Interesse der Gesellschaft erfordert. Dies hat insbesondere ohne Verzug dann zu geschehen wenn sich ergibt, dass die Hälfte des Stammkapitals verloren gegangen ist oder die Eigenmittelquote (§ 23 URG) weniger als acht vom Hundert und die fiktive Schuldentilgungsdauer (§ 24 URG) mehr als 15 Jahre beträgt. In diesen Fällen haben die Geschäftsführer die von der Versammlung gefassten Beschlüsse dem Firmenbuchgericht mitzuteilen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12023036","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -588,23 +587,23 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 (5) Dies gilt insbesondere von Beschlüssen, durch welche Bestimmungen über das Maß, in dem Einzahlungen auf die Stammeinlagen zu leisten sind, in den Gesellschaftsvertrag aufgenommen oder die darüber in dem Gesellschaftsvertrage enthaltenen Bestimmungen abgeändert werden sollen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12023050","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 51","id":"NOR40152070","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
 
-§ 51.
+**§ 51.**
 (1) Jede Abänderung des Gesellschaftsvertrages ist von sämtlichen Geschäftsführern zum Firmenbuch anzumelden. Der Anmeldung ist der notariell beurkundete Abänderungsbeschluß mit dem Nachweis des gültigen Zustandekommens anzuschließen. Der Anmeldung ist weiters der vollständige Wortlaut des Gesellschaftsvertrags beizufügen; er muß mit der Beurkundung eines Notars versehen sein, daß die geänderten Bestimmungen des Gesellschaftsvertrags mit dem Beschluß über die Änderung des Gesellschaftsvertrags und die unveränderten Bestimmungen mit dem zuletzt zum Firmenbuch eingereichten vollständigen Wortlaut des Gesellschaftsvertrags übereinstimmen.
-(2) Auf die Anmeldung finden die § 11 und 12 sinngemäß Anwendung.
+(2) Auf die Anmeldung finden die § 11 und 12 mit der Maßgabe sinngemäß Anwendung, dass auch die Bekanntmachung im Amtsblatt zur Wiener Zeitung erforderlich ist.
 (3) Die Veröffentlichung von Beschlüssen, die eine Änderung der in früheren Bekanntmachungen verlautbarten Bestimmungen nicht enthalten, hat zu entfallen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12039473","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 52","id":"NOR40152071","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
 
-2. Titel.
-Erhöhung des Stammkapitals.
-§ 52.
+**2. Titel.**
+**Erhöhung des Stammkapitals.**
+**§ 52.**
 (1) Die Erhöhung des Stammkapitals setzt einen Beschluß auf Abänderung des Gesellschaftsvertrages voraus.
 (2) Zur Übernahme der neuen Stammeinlagen können von der Gesellschaft die bisherigen Gesellschafter oder andere Personen zugelassen werden.
 (3) Mangels einer anderweitigen Festsetzung im Gesellschaftsvertrage oder Erhöhungsbeschlusse steht den bisherigen Gesellschaftern binnen vier Wochen vom Tage der Beschlußfassung an ein Vorrecht zur Übernahme der neuen Stammeinlagen nach Verhältnis der bisherigen zu.
-(4) Die Übernahmserklärung bedarf der Beurkundung durch einen Notariatsakt.
+(4) Die Übernahmserklärung bedarf der Form eines Notariatsakts.
 (5) In der Übernahmserklärung dritter Personen muß der Beitritt zur Gesellschaft nach Maßgabe des Gesellschaftsvertrages beurkundet werden. Ferner sind in der Erklärung außer dem Betrage der Stammeinlage auch die sonstigen Leistungen, zu denen der Übernehmer nach dem Gesellschaftsvertrage verpflichtet sein soll, anzugeben.
 (6) Die §§ 6, 6a, 10 und 10a sind auf die Erhöhung des Stammkapitals sinngemäß anzuwenden; bei Kapitalerhöhungen mit Sacheinlagen kann der Beschluß nur gefaßt werden, wenn die Einbringung von Sacheinlagen ausdrücklich und fristgemäß angekündigt worden ist.
 
@@ -616,14 +615,14 @@ Erhöhung des Stammkapitals.
 (2) Der Anmeldung sind die Übernahmserklärungen in notarieller Ausfertigung oder in beglaubigter Abschrift beizuschließen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12040503","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 54","id":"NOR40152072","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
 
-3. Titel.
-Herabsetzung des Stammkapitals.
-§ 54.
+**3. Titel.**
+**Herabsetzung des Stammkapitals.**
+**§ 54.**
 (1) Die Herabsetzung des Stammkapitals kann nur auf Grund eines Beschlusses auf Abänderung des Gesellschaftsvertrages und nach Durchführung des in diesem Gesetze bestimmten Aufgebotsverfahrens erfolgen. Der Beschluß muß den Umfang und den Zweck der Herabsetzung des Stammkapitals bestimmt bezeichnen und die Art der Durchführung festsetzen.
 (2) Als Herabsetzung des Stammkapitals gilt jede Verminderung der im Gesellschaftsvertrage bestimmten Höhe des Stammkapitals, mag diese durch eine Rückzahlung von Stammeinlagen an die Gesellschafter, durch eine Herabsetzung des Nennbetrages der Stammeinlagen oder durch die gänzliche oder teilweise Befreiung der Gesellschafter und ihrer haftungspflichtigen Vormänner von der Verpflichtung zur Volleinzahlung der Stammeinlagen erfolgen.
-(3) Eine Herabsetzung des Stammkapitals unter 35 000 Euro ist unzulässig. Erfolgt die Herabsetzung durch Zurückzahlung von Stammeinlagen oder durch Befreiung von der Volleinzahlung, so darf der verbleibende Betrag jeder Stammeinlage nicht unter 70 Euro herabgesetzt werden.
+(3) Eine Herabsetzung des Stammkapitals unter 10 000 Euro ist unzulässig. Erfolgt die Herabsetzung durch Zurückzahlung von Stammeinlagen oder durch Befreiung von der Volleinzahlung, so darf der verbleibende Betrag jeder Stammeinlage nicht unter 70 Euro herabgesetzt werden.
 (4) Das Stammkapital kann jedoch unter den nach § 6 Abs. 1 zulässigen Mindestnennbetrag herabgesetzt werden, wenn dieser durch eine zugleich mit der Herabsetzung des Stammkapitals beschlossene Erhöhung des Stammkapitals, bei der Sacheinlagen nicht bedungen sind, wieder erreicht wird. § 181 Abs. 2 AktG gilt sinngemäß.
 
 ## § 55
