@@ -38,7 +38,7 @@ language_status: "official"
 - 7. von Kundmachungen über das Inkrafttreten oder das Außerkrafttreten eines Bundesgesetzes oder einer in § 5 Abs. 1 Z 1 oder Z 5 genannten Rechtsvorschrift, soweit an deren Inkrafttreten oder Außerkrafttreten in den im Bundesgesetzblatt I zu verlautbarenden Rechtsvorschriften Rechtsfolgen geknüpft sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40140121","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40147750","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Bundesgesetzblatt II**
 § 4. (1) Das Bundesgesetzblatt II (BGBl. II) ist bestimmt zur Verlautbarung
@@ -48,14 +48,14 @@ language_status: "official"
 - 4. der Kundmachungen der Bundesregierung oder der zuständigen Bundesminister über die Aufhebung einer Verordnung durch den Verfassungsgerichtshof und über den Ausspruch des Verfassungsgerichtshofes, dass eine Verordnung gesetzwidrig war, einschließlich der sonstigen Aussprüche im Erkenntnis des Verfassungsgerichtshofes (Art. 139 Abs. 5 und 6 B-VG; §§ 60 Abs. 2 und 61 VfGG);
 - 5. der Geschäftsordnung des Verwaltungsgerichtshofes (Art. 136 B-VG; § 19 VwGG) und der Geschäftsordnung des Verfassungsgerichtshofes (Art. 148 B-VG; § 14 VfGG);
 - 6. der Geschäftsordnung und der Geschäftsverteilung der Volksanwaltschaft (Art. 148h Abs. 4 B-VG; § 4 VolksanwG);
-- 6a. der Geschäftsordnung des ständigen gemeinsamen Ausschusses gemäß § 9 Abs. 5 F-VG 1948;
+- 6a. der Geschäftsordnung des ständigen gemeinsamen Ausschusses des Nationalrates und des Bundesrates im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 – F-VG 1948, BGBl. Nr. 45/1948 (§ 9 Abs. 9 F-VG 1948);
 - 7. der Vereinbarungen zwischen dem Bund und den Ländern oder zwischen dem Bund und einzelnen Ländern (Art. 15a Abs. 1 B-VG), soweit sie nicht unter § 3 Z 6 fallen;
 - 8. von Kundmachungen über das Inkrafttreten oder das Außerkrafttreten einer in § 5 Abs. 1 Z 1 oder Z 5 genannten Rechtsvorschrift, soweit an deren Inkrafttreten oder Außerkrafttreten in den im Bundesgesetzblatt II zu verlautbarenden Rechtsvorschriften Rechtsfolgen geknüpft sind.
 (2) Sonstige Kundmachungen der Bundesregierung oder der Bundesminister, des Präsidenten des Nationalrates, des Präsidenten des Rechnungshofes, des Präsidenten des Verwaltungsgerichtshofes, des Präsidenten des Verfassungsgerichtshofes und des Vorsitzenden der Volksanwaltschaft, können, soweit sie nicht im Bundesgesetzblatt III zu verlautbaren sind, im Bundesgesetzblatt II dann verlautbart werden, wenn sie verbindliche Kraft haben oder wenn ihre Verlautbarung im Bundesgesetzblatt in anderen Rechtsvorschriften angeordnet ist.
 (3) Durch Verordnung des Bundeskanzlers kann im Einvernehmen mit dem zuständigen Bundesminister die Verlautbarung der Verordnungen anderer Bundesbehörden im Bundesgesetzblatt II angeordnet werden, wenn dies im Interesse der erleichterten Zugänglichkeit gelegen ist. Die sonstigen Kundmachungen der in einer solchen Verordnung genannten Bundesbehörden können im Bundesgesetzblatt II dann verlautbart werden, wenn sie verbindliche Kraft haben oder wenn ihre Verlautbarung im Bundesgesetzblatt II in anderen Rechtsvorschriften angeordnet ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40139427","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40147751","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Bundesgesetzblatt III**
 § 5. (1) Das Bundesgesetzblatt III (BGBl. III) ist bestimmt zur Verlautbarung
@@ -73,7 +73,7 @@ language_status: "official"
 - 3. eine amtlich kundzumachende ausländische Rechtsvorschrift
 nur für einen beschränkten Kreis von Personen von Interesse und würde die Kundmachung dieser Rechtsvorschrift einschließlich ihrer Übersetzung in die deutsche Sprache im Bundesgesetzblatt (insbesondere im Hinblick auf ihren Umfang und die technische Gestaltung) einen wirtschaftlich nicht vertretbaren Aufwand verursachen, so kann der Bundeskanzler durch Verordnung anordnen, auf welche andere Weise (insbesondere durch Auflage zur öffentlichen Einsichtnahme während der Amtsstunden bei Behörden und sonstigen Ämtern) die Kundmachung der Rechtsvorschrift oder einzelner genau zu bezeichnender Teile derselben zu erfolgen hat. Verlautbarungen gemäß dem ersten Satz müssen allgemein zugänglich sein und in ihrer kundgemachten Form vollständig und auf Dauer ermittelt werden können. Hat der Bundeskanzler eine solche Verordnung erlassen, so sind die Kundmachungen und Verordnungen gemäß Abs. 1 Z 6, die diese Rechtsvorschrift (oder nur deren nicht im Bundesgesetzblatt kundgemachte Teile) betreffen, auf dieselbe Weise kundzumachen wie die Rechtsvorschrift (deren nicht im Bundesgesetzblatt kundgemachte Teile) selbst.
 (4) Ist ein Staatsvertrag in mehr als zwei Sprachen authentisch festgelegt worden, reicht es aus, wenn
-- 1. zwei authentischen Sprachfassungen und eine Übersetzung in die deutsche Sprache,
+- 1. zwei authentische Sprachfassungen und eine Übersetzung in die deutsche Sprache,
 - 2. wenn jedoch die deutsche Sprachfassung authentisch ist, diese und eine weitere authentische Sprachfassung
 kundgemacht werden.
 
