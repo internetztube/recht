@@ -70,7 +70,7 @@ language_status: "official"
 (3) Ansprüche auf Leistung von Ehegattenunterhalt oder Kindesunterhalt einschließlich der Ansprüche auf Leistung des einstweiligen Unterhalts sind mit dem Einfachen der Jahresleistung zu bewerten. Abs. 1 letzter Satz und Abs. 2 gelten sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40058254","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40152108","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
 
 § 10. Der Gegenstand ist zu bewerten:
 - 1. in Streitigkeiten über Besitzstörungsklagen mit 580 Euro;
@@ -98,8 +98,9 @@ der Streitwert der mit Streitigkeiten nach lit. a und b verbundenen vermögensre
 - 5. in Sachen des Handels- und des Genossenschaftsregisters, falls aus dem Antrag kein anderer Wert hervorgeht, mit dem Geschäftskapital, mindestens aber mit folgenden Beträgen:
 - a) bei Einzelfirmen mit 2 180 Euro,
 - b) bei Aktiengesellschaften mit 70 000 Euro,
-- c) bei Gesellschaften mit beschränkter Haftung. mit 35 000 Euro,
+- c) bei Gesellschaften mit beschränkter Haftung. mit 10 000 Euro,
 - d) bei anderen Gesellschaften und bei Genossenschaften mit 14 530 Euro;
+bei Anträgen auf Eintragung einer Gesellschaft mit beschränkter Haftung auf der Grundlage einer die Voraussetzungen des § 5 Abs. 8 dritter Satz NTG erfüllenden Erklärung ist der Gegenstand mit 1 000 Euro zu bewerten.
 - 6. in Streitigkeiten über Klagen nach § 1330 ABGB, soweit der Gegenstand nicht aus einem Geldbetrag besteht,
 - a) wenn die Behauptung in einem Medium (§ 1 Z 1 Mediengesetz) verbreitet wurde, höchstens mit 19 620 Euro,
 - b) ansonsten höchstens mit 8 720 Euro;
