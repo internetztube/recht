@@ -243,32 +243,37 @@ Verordnung
 (2) Zum Zweck der Kontrolle der ordnungsgemäßen Entrichtung der Maut und der Durchführung von Verkehrserhebungen (wie Verkehrszählungen u. dgl.) sind die Mautaufsichtsorgane berechtigt, Kraftfahrzeuglenker durch deutlich sichtbare oder hörbare Zeichen zum Anhalten aufzufordern, sie anzuhalten, die Identität des Lenkers und des Zulassungsbesitzers festzustellen, Nachweise über das Eigengewicht des Fahrzeuges und Nachweise, die die Zuordnung von Fahrzeugen zu einer Tarifgruppe gemäß § 9 Abs. 5 und 6 ermöglichen, zu überprüfen und das Fahrzeug, insbesondere das Gerät zur elektronischen Entrichtung der Maut, die Anbringung der Vignette, den Fahrtschreiber, den Wegstreckenmesser und das Kontrollgerät gemäß der Verordnung (EWG) Nr. 3821/85, ABl. Nr. L 370 vom 31. Dezember 1985, S. 8, zuletzt geändert durch die Verordnung (EG) Nr. 432/2004, ABl. Nr. L 71 vom 10. März 2004, S. 3, zu überprüfen. Kraftfahrzeuglenker haben der Aufforderung zum Anhalten Folge zu leisten, an der Identitätsfeststellung mitzuwirken und die Überprüfung des Fahrzeuges zu dulden. In Angelegenheiten des Straßenverkehrs besonders geschulte Mautaufsichtsorgane sind zu diesen Zwecken nach jeweiliger vorheriger Abstimmung mit der für die Handhabung der Verkehrspolizei zuständigen Behörde und einsatzbezogener Absprache mit der örtlich zuständigen Dienststelle der Bundespolizei berechtigt, die aus Gründen der Verkehrssicherheit allenfalls notwendigen Verkehrsbeschränkungen (zB Geschwindigkeitstrichter) im Bereich von Mautkontrollplätzen, Grenzübergängen und Anschlussstellen anzuordnen und durch Straßenverkehrszeichen kundzumachen sowie eine allenfalls notwendige Regelung mit Lichtzeichen vorzunehmen. Für die Anwendung dieser Maßnahmen gilt § 44b Abs. 2 bis 4 Straßenverkehrsordnung 1960, BGBl. Nr. 159.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40091924","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40152053","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
 
 **Ersatzmaut**
 § 19. (1) In der Mautordnung ist für den Fall der nicht ordnungsgemäßen Entrichtung der Maut eine Ersatzmaut festzusetzen, die den Betrag von 250 € einschließlich Umsatzsteuer nicht übersteigen darf.
-(2) Die Mautaufsichtsorgane sind ermächtigt, anlässlich der Betretung bei Verwaltungsübertretungen gemäß § 20 mündlich den Lenker zur Zahlung einer Ersatzmaut aufzufordern. Die Organe der Straßenaufsicht sind ermächtigt, anlässlich der Betretung bei Verwaltungsübertretungen gemäß § 20 Abs. 1 den Lenker mündlich zur Zahlung einer Ersatzmaut aufzufordern. Der Aufforderung wird entsprochen, wenn der Lenker unverzüglich die entsprechende Ersatzmaut zahlt. Hierüber ist eine Bescheinigung auszustellen.
+(2) Die Mautaufsichtsorgane sind ermächtigt, anlässlich der Betretung bei Verwaltungsübertretungen gemäß § 20 Abs. 1 und 2 mündlich den Lenker zur Zahlung einer Ersatzmaut aufzufordern. Die Organe der Straßenaufsicht sind ermächtigt, anlässlich der Betretung bei Verwaltungsübertretungen gemäß § 20 Abs. 1 den Lenker mündlich zur Zahlung einer Ersatzmaut aufzufordern. Der Aufforderung wird entsprochen, wenn der Lenker unverzüglich die entsprechende Ersatzmaut zahlt. Hierüber ist eine Bescheinigung auszustellen.
 (3) Die Mautaufsichtsorgane sind im Fall, dass wegen einer von ihnen dienstlich wahrgenommenen Verwaltungsübertretung gemäß § 20 Abs. 1 keine bestimmte Person beanstandet werden kann, ermächtigt, am Fahrzeug eine schriftliche Aufforderung zur Zahlung der Ersatzmaut zu hinterlassen. Die Aufforderung hat eine Identifikationsnummer und eine Kontonummer zu enthalten. Ihr wird entsprochen, wenn die Ersatzmaut binnen zwei Wochen ab Hinterlassung der Aufforderung dem angegebenen Konto gutgeschrieben wird und der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer enthält.
-(4) Kommt es bei einer Verwaltungsübertretung gemäß § 20 zu keiner Betretung, so ist die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ermächtigt, im Falle einer Verwaltungsübertretung gemäß § 20 Abs. 1 den Zulassungsbesitzer schriftlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht auf automatischer Überwachung beruht, im Falle einer Verwaltungsübertretung gemäß § 20 Abs. 2 den Zulassungsbesitzer schriftlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht. Die Aufforderung hat eine Identifikationsnummer und eine Kontonummer zu enthalten. Ihr wird entsprochen, wenn die Ersatzmaut binnen vier Wochen ab Ausfertigung der Aufforderung dem angegebenen Konto gutgeschrieben wird und der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer enthält.
-(5) Kommt es bei einer Verwaltungsübertretung gemäß § 20 Abs. 2 zu keiner Betretung, so sind die Mautaufsichtsorgane ermächtigt, anlässlich einer Kontrolle der ordnungsgemäßen Entrichtung der Maut jenes Fahrzeuges, mit dem die Tat begangen wurde, den Zulassungsbesitzer mündlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 2 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht und die Tat nicht bereits verjährt ist. Die Aufforderung ist an den Lenker zu richten, der bei der Leistung der Ersatzmaut als Vertreter des Zulassungsbesitzers fungiert. Ihr wird entsprochen, wenn der Lenker unverzüglich die Ersatzmaut zahlt. Hierüber ist eine Bescheinigung auszustellen.
+(4) Kommt es bei einer Verwaltungsübertretung gemäß § 20 zu keiner Betretung, so ist die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ermächtigt, im Falle einer Verwaltungsübertretung gemäß § 20 Abs. 1 den Zulassungsbesitzer schriftlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht auf automatischer Überwachung beruht, im Falle einer Verwaltungsübertretung gemäß § 20 Abs. 2 und 3 den Zulassungsbesitzer schriftlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht. Die Aufforderung hat eine Identifikationsnummer und eine Kontonummer zu enthalten. Ihr wird entsprochen, wenn die Ersatzmaut binnen vier Wochen ab Ausfertigung der Aufforderung dem angegebenen Konto gutgeschrieben wird und der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer enthält.
+(5) Kommt es bei einer Verwaltungsübertretung gemäß § 20 Abs. 2 und 3 zu keiner Betretung, so sind die Mautaufsichtsorgane ermächtigt, anlässlich einer Kontrolle der ordnungsgemäßen Entrichtung der Maut jenes Fahrzeuges, mit dem die Tat begangen wurde, den Zulassungsbesitzer mündlich zur Zahlung einer Ersatzmaut aufzufordern, sofern der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 2 und 3 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht und die Tat nicht bereits verjährt ist. Die Aufforderung ist an den Lenker zu richten, der bei der Leistung der Ersatzmaut als Vertreter des Zulassungsbesitzers fungiert. Ihr wird entsprochen, wenn der Lenker unverzüglich die Ersatzmaut zahlt. Hierüber ist eine Bescheinigung auszustellen.
 (6) Subjektive Rechte des Lenkers und des Zulassungsbesitzers auf mündliche oder schriftliche Aufforderungen zur Zahlung einer Ersatzmaut bestehen nicht.
 (7) Soweit in der Mautordnung bestimmt ist, dass die Ersatzmaut auch in bestimmten fremden Währungen gezahlt oder unbar beglichen werden kann, sind von den Mautaufsichtsorganen Zahlungen auch in diesen Formen entgegenzunehmen. Gebühren, Spesen und Abschläge sind vom Mautgläubiger zu tragen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40091925","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
+<!-- {"label":"§ 20","id":"NOR40152054","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
 
 **6. Teil**
 **Strafbestimmungen**
 **Mautprellerei**
 § 20. (1) Kraftfahrzeuglenker, die Mautstrecken benützen, ohne die nach § 10 geschuldete zeitabhängige Maut ordnungsgemäß entrichtet zu haben, begehen eine Verwaltungsübertretung und sind mit Geldstrafe von 300 € bis zu 3000 € zu bestrafen.
 (2) Kraftfahrzeuglenker, die Mautstrecken benützen, ohne die nach § 6 geschuldete fahrleistungsabhängige Maut ordnungsgemäß zu entrichten, begehen eine Verwaltungsübertretung und sind mit Geldstrafe von 300 € bis zu 3000 € zu bestrafen.
-(3) Taten gemäß Abs. 1 und 2 werden straflos, wenn der Mautschuldner nach Maßgabe des § 19 Abs. 2 bis 5 der Aufforderung zur Zahlung der in der Mautordnung festgesetzten Ersatzmaut entspricht.
+(3) Zulassungsbesitzer, die den Nachweis über die Zuordnung des Fahrzeuges zur erklärten EURO-Emissionsklasse nicht fristgerecht nachholen und dadurch die nicht ordnungsgemäße Entrichtung fahrleistungsabhängiger Maut für die Benützung von Mautstrecken verursachen, begehen eine Verwaltungsübertretung und sind mit Geldstrafe von 300 € bis 3 000 € zu bestrafen.
+(4) Verwaltungsübertretungen gemäß Abs. 3 gelten als an jenem Ort begangen, an dem die Benützung von Mautstrecken mit einem gemäß § 9 Abs. 6 vierter Satz vorläufig einer Tarifgruppe zugeordneten Fahrzeug durch automatische Überwachung oder durch dienstliche Wahrnehmung eines Mautaufsichtsorgans festgestellt wurde.
+(5) Taten gemäß Abs. 1 bis 3 werden straflos, wenn der Mautschuldner nach Maßgabe des § 19 Abs. 2 bis 5 der Aufforderung zur Zahlung der in der Mautordnung festgesetzten Ersatzmaut entspricht.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40091926","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
+<!-- {"label":"§ 21","id":"NOR40152055","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
 
-**Verletzung der Informations- und Anhaltepflicht**
-§ 21. Wer der Bestimmung des § 8 Abs. 4 zuwiderhandelt oder entgegen § 18 Abs. 2 der Aufforderung zum Anhalten nicht Folge leistet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3000 € zu bestrafen.
+**Verletzung der Informations-, Mitwirkungs- und Anhaltepflicht**
+§ 21. Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 3 000 € zu bestrafen, wer
+- 1. der Bestimmung des § 8 Abs. 4 zuwiderhandelt;
+- 2. entgegen § 8c Abs. 3 erster Satz nicht gehörig am Vermittlungsverfahren mitwirkt;
+- 3. entgegen § 18 Abs. 2 der Aufforderung zum Anhalten nicht Folge leistet.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40033317","since":"2003-01-01"} -->
@@ -284,17 +289,17 @@ Verordnung
 (2) Zulassungsbesitzer haben im Strafverfahren gegen den Lenker keine Parteistellung; ein gegen den Lenker ergangener Strafbescheid hat für sie keine bindende Wirkung.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40091927","since":"2007-11-14","amended_by":"BGBl. I Nr. 82/2007"} -->
+<!-- {"label":"§ 24","id":"NOR40152056","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
 
 **Widmung von Strafgeldern**
-§ 24. (1) 80 vH der gemäß §§ 20 und 21 eingehobenen Strafgelder sind der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen. Werden Verwaltungsübertretungen von Organen gemäß § 29 wahrgenommen, sind 60 vH der eingehobenen Strafgelder der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen, 20 vH fließen der Gebietskörperschaft zu, die den Aufwand für diese Organe zu tragen hat.
-(2) 20 vH der gemäß § 20 Abs. 2 eingehobenen Strafgelder fließen der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die die Geldstrafe verhängte.
+§ 24. (1) 80 vH der gemäß §§ 20 und 21 Z 1 und 3 eingehobenen Strafgelder sind der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen. Werden Verwaltungsübertretungen von Organen gemäß § 29 wahrgenommen, sind 60 vH der eingehobenen Strafgelder der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen, 20 vH fließen der Gebietskörperschaft zu, die den Aufwand für diese Organe zu tragen hat.
+(2) 20 vH der gemäß § 20 Abs. 2 und 3 eingehobenen Strafgelder fließen der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die die Geldstrafe verhängte.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40033320","since":"2003-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40152057","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
 
 **Abfahrtsrecht nach Betretung**
-§ 25. (1) Mit Kraftfahrzeugen, deren Lenker bei einer strafbaren Handlung nach § 20 betreten wurden, dürfen Mautstrecken bis zur nächsten Abfahrt benützt werden.
+§ 25. (1) Mit Kraftfahrzeugen, deren Lenker bei einer strafbaren Handlung nach § 20 Abs. 1 und 2 betreten wurden, dürfen Mautstrecken bis zur nächsten Abfahrt benützt werden.
 (2) Wurde aus Anlass einer Betretung bei einer strafbaren Handlung nach § 20 Abs. 1 Ersatzmaut geleistet, eine vorläufige Sicherheit eingehoben oder eine Beschlagnahme vorgenommen, so gilt damit überdies die zeitabhängige Maut für den Tag der Betretung und den darauf folgenden Kalendertag als entrichtet und die ausgestellte Bescheinigung als Nachweis hiefür.
 
 ## § 26
@@ -306,27 +311,32 @@ Verordnung
 § 26. Behörde im Sinne dieses Bundesgesetzes ist die Bezirksverwaltungsbehörde.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40074786","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
+<!-- {"label":"§ 27","id":"NOR40152058","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
 
 **Vorläufige Sicherheit**
-§ 27. (1) Mautaufsichtsorgane sind ermächtigt, von Lenkern, bei denen die Strafverfolgung oder die Strafvollstreckung offenbar unmöglich oder wesentlich erschwert sein wird, eine vorläufige Sicherheit bis zum Betrag von 1 200 € einzuheben, wenn der Verdacht einer Verwaltungsübertretung gemäß § 20 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht und die Betretung in engem zeitlichem Zusammenhang mit der Tat erfolgt.
-(2) Mautaufsichtsorgane sind ermächtigt, von Zulassungsbesitzern aus Anlass der Kontrolle der Lenker ihrer Fahrzeuge eine vorläufige Sicherheit bis zum Betrag von 1 200 € einzuheben, wenn
+§ 27. (1) Mautaufsichtsorgane sind ermächtigt, von Lenkern, bei denen die Strafverfolgung oder die Strafvollstreckung offenbar unmöglich oder wesentlich erschwert sein wird, eine vorläufige Sicherheit einzuheben, wenn der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 1 und 2 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Organs der öffentlichen Aufsicht beruht und die Betretung in engem zeitlichem Zusammenhang mit der Tat erfolgt.
+(2) Mautaufsichtsorgane sind ermächtigt, von Zulassungsbesitzern aus Anlass der Kontrolle der Lenker ihrer Fahrzeuge eine vorläufige Sicherheit einzuheben, wenn
 - 1. der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 2 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Mautaufsichtsorgans beruht,
 - 2. die Verwaltungsübertretung mit dem kontrollierten Fahrzeug begangen wurde und nicht mehr als drei Monate zurückliegt,
 - 3. der Zulassungsbesitzer gemäß § 23 für die zu verhängenden Geldstrafen und die Verfahrenskosten haftet und
 - 4. die Geltendmachung dieser Haftung beim Zulassungsbesitzer offenbar unmöglich oder wesentlich erschwert sein wird.
 Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufigen Sicherheit als Vertreter des Zulassungsbesitzers fungiert.
-(3) Auf nach Abs. 1 und 2 eingehobene vorläufige Sicherheiten ist § 37a Abs. 1 letzter Satz, Abs. 4 und Abs. 5 VStG sinngemäß anzuwenden.
+(3) Mautaufsichtsorgane sind ermächtigt, von Zulassungsbesitzern aus Anlass der Kontrolle der Lenker ihrer Fahrzeuge eine vorläufige Sicherheit einzuheben, wenn
+- 1. der Verdacht einer Verwaltungsübertretung gemäß § 20 Abs. 3 auf automatischer Überwachung oder auf dienstlicher Wahrnehmung eines Mautaufsichtsorgans beruht,
+- 2. die Verwaltungsübertretung mit dem kontrollierten Fahrzeug begangen wurde und nicht mehr als drei Monate zurückliegt und
+- 3. beim Zulassungsbesitzer die Strafverfolgung oder der Strafvollzug offenbar unmöglich oder wesentlich erschwert sein wird.
+Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufigen Sicherheit als Vertreter des Zulassungsbesitzers fungiert.
+(4) Auf nach Abs. 1 bis 3 eingehobene vorläufige Sicherheiten ist § 37a Abs. 1 letzter Satz, Abs. 4 und 5 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40074787","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
+<!-- {"label":"§ 28","id":"NOR40152059","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
 
 **Fahrtunterbrechung**
-§ 28. (1) Unter den in § 27 Abs. 1 und 2 angeführten Bedingungen können die Mautaufsichtsorgane die Unterbrechung der Fahrt anordnen und ihre Fortsetzung durch geeignete Vorkehrungen (Abnahme der Fahrzeugschlüssel und der Fahrzeugpapiere, Anbringung technischer Sperren am Fahrzeug, Abstellung an geeignetem Ort u. dgl.) verhindern, solange die festgesetzte vorläufige Sicherheit nicht geleistet wird. Hierbei ist mit möglichster Schonung der Person vorzugehen; der Grundsatz der Verhältnismäßigkeit ist zu wahren.
+§ 28. (1) Unter den in § 27 Abs. 1 bis 3 angeführten Bedingungen können die Mautaufsichtsorgane die Unterbrechung der Fahrt anordnen und ihre Fortsetzung durch geeignete Vorkehrungen (Abnahme der Fahrzeugschlüssel und der Fahrzeugpapiere, Anbringung technischer Sperren am Fahrzeug, Abstellung an geeignetem Ort u. dgl.) verhindern, solange die festgesetzte vorläufige Sicherheit nicht geleistet wird. Hierbei ist mit möglichster Schonung der Person vorzugehen; der Grundsatz der Verhältnismäßigkeit ist zu wahren.
 (2) Wird die Unterbrechung der Fahrt gemäß Abs. 1 nicht innerhalb von 72 Stunden aufgehoben, so kann die Behörde das Kraftfahrzeug als Sicherheit beschlagnahmen. § 37 Abs. 3 bis 6 VStG ist sinngemäß anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40074788","since":"2006-02-24","amended_by":"BGBl. I Nr. 26/2006"} -->
+<!-- {"label":"§ 29","id":"NOR40152060","since":"2013-07-01","amended_by":"BGBl. I Nr. 99/2013"} -->
 
 **Mitwirkung der Organe der Straßenaufsicht**
 § 29. (1) Die Organe der Straßenaufsicht (§ 97 Abs. 1 Straßenverkehrsordnung 1960, BGBl. Nr. 159) haben an der Vollziehung der Bestimmungen dieses Bundesgesetzes über die zeitabhängige Maut mitzuwirken:
@@ -334,10 +344,9 @@ Das Verlangen ist an den Lenker zu richten, der bei der Leistung der vorläufige
 - 2. durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind,
 - 3. durch Entgegennahme von Zahlungen gemäß § 19 Abs. 2 aus Anlaß der Betretung bei einer Verwaltungsübertretung gemäß § 20 Abs. 1.
 (2) Auf Verwaltungsübertretungen gemäß §§ 20 und 21 ist/sind
-- 1. § 37a VStG mit der Maßgabe anwendbar, dass eine vorläufige Sicherheit bis zum Betrag von 1 200 € eingehoben und Sachen bis zum Wert von 1 200 € beschlagnahmt werden dürfen,
-- 2. § 47 Abs. 1 VStG mit der Maßgabe anwendbar, dass durch Strafverfügung Geldstrafen bis zum Betrag von 600 € festgesetzt werden dürfen,
-- 3. §§ 47 Abs. 2 und 49a VStG mit der Maßgabe anwendbar, dass durch Verordnung Geldstrafen bis zum Betrag von 600 € vorgesehen werden dürfen,
-- 4. § 50 VStG nicht anwendbar.
+- 1. §§ 47 und 49a VStG auch auf strafbares Verhalten anwendbar, das auf Grund automatischer Überwachung festgestellt wird,
+- 2. §§ 47 Abs. 2 und 49a Abs. 1 VStG mit der Maßgabe anwendbar, dass durch Verordnung Geldstrafen bis zum Betrag von 600 € vorgesehen werden dürfen,
+- 3. § 50 VStG nicht anwendbar.
 (3) Zollstellen können auf Rechnung der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft Vignetten verkaufen.
 
 ## § 30
