@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40144570","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40149305","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Gebarung Arbeitsmarktpolitik**
 § 1. (1) Durch die Einnahmen aus
@@ -39,7 +39,7 @@ language_status: "official"
 - 13. für Beiträge nach § 7 Abs. 6a des Betrieblichen Mitarbeiter- und Selbständigen-Vorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, und nach § 39k des Landarbeitsgesetzes 1984, BGBl. Nr. 287, für Bezieher von Weiterbildungsgeld,
 - 14. für Aufwendungen nach dem Arbeit-und-Gesundheit-Gesetz (AGG), BGBl. I Nr. 111/2010, und
 - 15. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
-(3) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden. Sonstige Beihilfen nach dem AMSG wie insbesondere Aktivierungsbeihilfen können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden.
+(3) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sowie sonstige Beihilfen nach dem AMSG wie insbesondere Aktivierungsbeihilfen und Fachkräftestipendien gemäß § 34b AMSG können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 
 ## § 2
@@ -240,9 +240,10 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (3) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 gilt hinsichtlich der nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2008 anfallenden Verpflichtungen auf Grund von Vereinbarungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, weiter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40141589","since":"2012-07-01","amended_by":"BGBl. I Nr. 75/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40149307","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
-§ 13. In den Jahren 2011 bis 2014 sind Ausgaben für Aktivierungsbeihilfen gemäß § 37d AMSG und Ausgaben für Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG wie Ausgaben nach dem AlVG zu behandeln. Für die Bedeckung von Aktivierungsbeihilfen gilt eine Obergrenze, die im Jahr 2012 76 Mio. € und in den übrigen Jahren jeweils 56 Mio. € beträgt.
+**Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
+§ 13. In den Jahren 2011 bis 2014 sind Ausgaben für Aktivierungsbeihilfen gemäß § 37d AMSG, für Beihilfen bei Kurzarbeit gemäß § 37b AMSG und für Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG wie Ausgaben nach dem AlVG zu behandeln. In den Jahren 2013 und 2014 sind Ausgaben für Fachkräftestipendien gemäß § 34b AMSG wie Ausgaben nach dem AlVG zu behandeln. Für die Bedeckung von Aktivierungsbeihilfen gilt eine Obergrenze, die im Jahr 2012 76 Mio. € und in den übrigen Jahren jeweils 56 Mio. € beträgt. Für die Bedeckung von Fachkräftestipendien gilt eine Obergrenze von 25 Mio. € jährlich.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40138049","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -261,7 +262,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (3) Die Akontierung der Mittel für das Jahr 2011 hat im Dezember 2011 zu erfolgen. Die Akontierung der Mittel für das Jahr 2012 und für die Folgejahre hat jeweils im Oktober des laufenden Jahres zu erfolgen. Die Akontierung hat auf der Grundlage einer Prognose ausgehend von den bis dahin vorliegenden Daten betreffend die Entwicklung der Beschäftigung und der Einkommen der arbeitslosenversicherungs(beitrags)pflichtigen unselbständig Beschäftigten, die das 58. Lebensjahr vollendet haben, zu erfolgen
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40144573","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40153959","since":"2013-07-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **Übergangsregelung zur Auflösungsabgabe**
 § 17. Bei Beendigung eines arbeitslosenversicherungspflichtigen Dienstverhältnisses vor dem 1. Juli 2013 ist keine Abgabe gemäß § 2b zu leisten, wenn der Betrieb (die Unternehmung) bezüglich des betroffenen Arbeitnehmers gemäß § 2 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG) dem Sachbereich der Urlaubsregelung unterliegt und die für diesen Arbeitnehmer gemäß § 21 BUAG festgesetzten Zuschläge gemäß § 21a BUAG entrichtet hat. Die Bauarbeiter-Urlaubs- und Abfertigungskasse hat als Ersatz für die dadurch entgangenen Abgaben bis spätestens 30. Juni 2013 eine Pauschalabgeltung an die zweckgebundene Gebarung Arbeitsmarktpolitik in der Höhe von 4,8 Mio. € zu leisten.
