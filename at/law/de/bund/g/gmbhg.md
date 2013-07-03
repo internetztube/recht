@@ -212,9 +212,9 @@ Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschl
 (3) Ist das Einsichtsrecht der Gesellschafter gemäß Abs. 2 ausgeschlossen, die hiefür bestehende gesetzliche Frist verkürzt oder sonstigen Beschränkungen unterworfen worden, so sind der Lagebericht, der Vorschlag der Geschäftsführer für die Gewinnverteilung, der Prüfungsbericht und der Konzernprüfungsbericht jedem Gesellschafter unverzüglich zuzusenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40070213","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 23","id":"NOR40152068","since":"2013-07-03","amended_by":"BGBl. I Nr. 109/2013"} -->
 
-§ 23. Auf große Gesellschaften (§ 221 UGB) sind die §§ 130 und 260 AktG 1965 sinngemäß anzuwenden.
+§ 23. Auf große Gesellschaften (§ 221 UGB) sind § 229 Abs. 4 bis 7 UGB und § 260 AktG sinngemäß anzuwenden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12023011","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -1091,7 +1091,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 222 Abs. 1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40130183","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 127","id":"NOR40152073","since":"2013-07-03","amended_by":"BGBl. I Nr. 109/2013"} -->
 
 § 127.
 (1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
@@ -1105,6 +1105,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (9) Die §§ 25 Abs. 3 Z 2 und 84 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 (10) § 125 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf Verstöße gegen die in § 125 genannten Pflichten anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden.
 (11) § 100 Abs. 1 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, tritt mit 1. August 2011 in Kraft. Auf Verschmelzungen, bei denen vor diesem Zeitpunkt die Übersendung der Unterlagen (§ 97 Abs. 1) erfolgte oder ein Verzicht darauf wirksam wurde, sind die bis dahin geltenden Bestimmungen weiter anzuwenden.
+(12) § 4 Abs. 3, § 6 Abs. 1, § 10 Abs. 1, § 12, § 36, § 51 Abs. 2, § 52 Abs. 4 und § 54 Abs. 3 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2013, BGBl. I Nr. 109/2013, treten mit 1. Juli 2013 in Kraft.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->
