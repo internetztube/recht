@@ -604,6 +604,14 @@ gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 2,40 Euro)
 (Anm.: Z 2 bis 4 betreffen andere Rechtsvorschriften)
 - 5. Der Art. III (Notariatstarifgesetz) ist auf Leistungen der Notare anzuwenden, die nach dem 31. Dezember 2001 bewirkt werden.
 
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR40152100","since":"2013-07-03"} -->
+
+**Artikel 6**
+**Schluss- und Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 109/2013, zu § 5, BGBl. Nr. 576/1973)**
+Artikel 3 dieses Bundesgesetzes (Änderung des Notariatstarifgesetzes) tritt mit 1. Juli 2013 in Kraft. Die geänderte Bestimmung (§ 5 Abs. 8 NTG) ist auf Beurkundungen anzuwenden, die nach dem 30. Juni 2013 vorgenommen werden.
+
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR40073649","since":"2006-01-14"} -->
 
