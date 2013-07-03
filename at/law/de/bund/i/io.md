@@ -3129,6 +3129,12 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 - 25. Konkursordnung durch Insolvenzordnung.
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen der Konkursordnung verwiesen ist, wird das Zitat „Konkursordnung“ durch das Zitat „Insolvenzordnung“ und das Zitat „KO“ durch das Zitat „IO“ ersetzt.
 
+## § 276
+<!-- {"label":"§ 276","id":"NOR40152097","since":"2013-07-03","amended_by":"BGBl. I Nr. 109/2013"} -->
+
+**Inkrafttretensbestimmung zum GesRÄG 2013**
+§ 276. § 69 Abs. 3a in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2013, BGBl. I Nr. 109/2013, tritt mit 1. Juli 2013 in Kraft.
+
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
 
