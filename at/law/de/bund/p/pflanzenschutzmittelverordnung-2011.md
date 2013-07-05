@@ -160,7 +160,7 @@ language_status: "official"
 (7) Werden durch das Aufsichtsorgan bei einer Vor-Ort-Kontrolle Mängel festgestellt, die die Setzung einer Maßnahme nach § 10 Abs. 5 des Pflanzenschutzmittelgesetzes 2011 erfordert, so hat das Aufsichtsorgan den Verantwortlichen über die Rechtswidrigkeit aufzuklären und die festgestellten Mängel und die angeordneten Maßnahmen in der Niederschrift festzuhalten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40130306","since":"2011-06-14"} -->
+<!-- {"label":"§ 15","id":"NOR40152963","since":"2013-07-05","amended_by":"BGBl. II Nr. 198/2013"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 15. (1) Diese Verordnung, ausgenommen § 1 Abs. 1 bis 5, tritt am 14. Juni 2011 in Kraft.
@@ -173,6 +173,7 @@ language_status: "official"
 (8) Pflanzenschutzmittel gemäß § 3 Abs. 4 des Pflanzenschutzmittelgesetzes 1997 dürfen unter der Voraussetzung, dass die Zulassung im Ursprungsmitgliedstaat noch aufrecht ist und die Konformität mit den Rechtsvorschriften der Europäischen Union gegeben ist, bis 31. Dezember 2013 mit einer den Bestimmungen des Pflanzenschutzmittelgesetzes 1997 entsprechenden Kennzeichnung in Verkehr gebracht werden.
 (9) Bewilligungen für wissenschaftliche Versuche gemäß § 26 des Pflanzenschutzmittelgesetzes 1997 und Bestätigungen für die Einfuhr gemäß § 27 des Pflanzenschutzmittelgesetzes 1997 bleiben aufrecht.
 (10) Anträge auf vorläufige Zulassung von Pflanzenschutzmitteln gemäß § 9 des Pflanzenschutzmittelgesetzes 1997, die einen neuen Wirkstoff enthalten, auf den die Übergangsbestimmung des Art. 80 Abs. 1 lit. a der Verordnung (EG) Nr. 1107/2009 anzuwenden ist, sind auch nach dem 14. Juni 2011 möglich.
+(11) § 1 Abs. 8 in der Fassung der Verordnung BGBl. II Nr. 198/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40130307","since":"2011-06-14"} -->
