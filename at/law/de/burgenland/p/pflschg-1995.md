@@ -610,13 +610,16 @@ Gegen die Vorschreibung (§ 43 Abs. 1) und Abrechnung (§ 43 Abs. 3) der Schuler
 Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbeiträgen verpflichtete Gebietskörperschaft den gesetzlichen Verpflichtungen nicht nachkommt, ist nach den Bestimmungen der Gemeindeordnung sowie des Eisenstädter und Ruster Stadtrechtes vorzugehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40008816","since":"2008-07-01","amended_by":"LGBl. Nr. 76/2008"} -->
+<!-- {"label":"§ 47","id":"LBG40014526","since":"2013-07-06","amended_by":"LGBl. Nr. 35/2013"} -->
 
 **§ 47**
 **Auflassung**
 (1) Die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Landesregierung nach Anhörung des Landesschulrates (Kollegium). Im Verfahren zur Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform ist überdies das Schulforum (der Schulgemeinschaftsausschuß) zu hören.
-(2) Die Landesregierung kann nach Anhörung des Landesschulrates (Kollegium) die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform von Amts wegen anordnen, wenn die Voraussetzungen für deren Bestand nicht mehr gegeben sind. Abs. 1 zweiter Satz ist anzuwenden.
-(3) Die Landesregierung hat die Auflassung einer Hauptschule zu verfügen, wenn die Zahl der Schülerinnen oder Schüler am 1. Oktober des jeweiligen Unterrichtsjahres die Zahl 90 unterschreitet; dies gilt nicht für Hauptschulen, an denen ein Modellversuch gemäß § 7a Schulorganisationsgesetz, BGBl. Nr. 242/1962, zuletzt geändert durch das Gesetz BGBl. I Nr. 26/2008, durchgeführt wird. Abs. 1 zweiter Satz ist anzuwenden.
+(2) Die Landesregierung hat nach Anhörung des Landesschulrates (Kollegium) die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform von Amts wegen anzuordnen, wenn die Voraussetzungen für deren Bestand nicht mehr gegeben sind. Abs. 1 zweiter Satz ist anzuwenden.
+(3) Die Landesregierung hat die Auflassung von Volksschulen mit weniger als 10 Schülerinnen und Schülern zu verfügen. Ausgenommen hievon sind die Volksschulen nach § 11 Abs. 4. Sofern eine Gemeinde nur mehr über einen Volksschulstandort verfügt, ist auf Antrag des Schulerhalters von der Auflassung dieser Volksschule abzusehen.
+(4) Die Landesregierung hat ab dem Schuljahr 2016/2017 die Auflassung einer Neuen Mittelschule zu verfügen, wenn die Zahl der Schülerinnen und Schüler im vorangegangenen Unterrichtsjahr die Zahl 80 unterschritten hat. Ausgenommen hievon sind die Neuen Mittelschulen nach § 17b Abs. 3. Wird in einem Verfahren hinsichtlich der Auflassung einer Neuen Mittelschule vom Schulerhalter der aufzulassenden Schule die Errichtung von Expositurklassen beantragt, kann die Landesregierung bei Vorliegen der Voraussetzungen für die Errichtung von Expositurklassen (§ 17b Abs. 1 Z 2) und Zustimmung des Schulerhalters einer in zumutbarer örtlicher Entfernung gelegenen Neuen Mittelschule die Auflassung bei gleichzeitiger Bewilligung der Expositurklassen bewilligen.
+(5) Die Landesregierung hat ab dem Schuljahr 2016/2017 die Auflassung einer Sonderschule zu verfügen, wenn die Voraussetzungen des § 34 nicht mehr gegeben sind; jeder Bezirk hat jedoch über einen Sonderschulstandort zu verfügen.
+(6) Die Landesregierung hat ab dem Schuljahr 2016/2017 die Auflassung einer Polytechnischen Schule zu verfügen, wenn die Voraussetzungen des § 35 Abs. 1 nicht mehr gegeben sind; jeder Bezirk hat jedoch über einen Standort einer Polytechnischen Schule zu verfügen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"LBG40014527","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
@@ -728,6 +731,26 @@ Die Landesregierung kann zur Erprobung von Schulzeitregelungen Schulversuche dur
 **§ 57**
 **Übergangsbestimmung**
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 36/2012, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule.
+
+## § 58
+<!-- {"label":"§ 58","id":"LBG40014536","since":"2013-07-06","amended_by":"LGBl. Nr. 35/2013"} -->
+
+**§ 58**
+**Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
+(1) Die Bestimmungen dieses Gesetzes treten wie folgt in Kraft:
+- 1. § 7, § 10 Abs. 4, § 12 Abs. 2 zweiter Satz, § 14 Abs. 5, § 16 Abs. 3, § 18 Abs. 3, § 19 Abs. 1, § 22 Abs. 4 und § 24 Abs. 3
+hinsichtlich der 3. und 7. Schulstufe mit 1. September 1996 und
+hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
+- 2. die übrigen Bestimmungen dieses Gesetzes mit Ablauf des Tages der Kundmachung im Landesgesetzblatt.
+(2) Mit dem Wirksamwerden dieses Gesetzes treten die Bestimmungen des § 7 Abs. 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland, LGBl. Nr. 40, und das Gesetz vom 14. Juli 1994 über die äußere Organisation der öffentlichen Pflichtschulen und der öffentlichen Schülerheime (Burgenländisches Pflichtschulgesetz - PflSchG), LGBl. Nr. 53, außer Kraft.
+(3) Die §§ 13, 17, 21 in der Fassung der Novelle LGBl. Nr. 56/2007 treten aufsteigend mit den 1. Klassen der entsprechenden Schulart mit 1. September 2007 in Kraft. Die §§ 1, 5, 12, 16 und 25 in der Fassung der Novelle LGBl. Nr. 56/2007 treten mit 1. September in Kraft.
+(4) Die Änderungen des § 38 Abs. 4 und § 47 Abs. 3 in der Fassung der Novelle LGBl. Nr. 76/2008 treten mit 1. Juli 2008 in Kraft. Die Änderungen der Promulgationsklausel, des § 5 Abs. 8, des § 11 Abs. 3 bis 5, der §§ 15 und 17 Abs. 1 und 2, des § 21 Abs. 1, des § 23 Abs. 1 und 3, des § 48 Abs. 6 sowie der Z 6 des Anhangs C in der Fassung der Novelle LGBl. Nr. 76/2008 treten mit 1. September 2008 in Kraft.
+(5) Die Änderungen des § 13 Abs. 1, § 13 Abs. 6, § 17 Abs. 1, § 17 Abs. 6, § 21 Abs. 1, § 25 Abs. 1, § 25 Abs. 5, § 38 Abs. 12 und 13, § 51 Abs. 1, 3 und 4 in der Fassung der Novelle LGBl. Nr. 56/2011 treten mit 1. September 2011 in Kraft.
+(6) Hinsichtlich des Inkrafttretens des Gesetzes LGBl. Nr. 35/2013 wird Folgendes festgelegt:
+- 1. § 2 Abs. 6, § 7 Abs. 4 und 5 und § 12 Abs. 2 mit 1. September 2011;
+- 2. § 1 Abs. 1, § 2 Abs. 1, §§ 5, 11 Abs. 3 Z 1, § 13 Abs. 4 und 5, die Unterabschnittsbezeichnung sowie die Teilabschnittsbezeichnung vor § 14, der Teilabschnitt „2. Neue Mittelschulen“, § 18 Abs. 1 und 3, § 19 Abs. 1, 3, 4 und 6, § 21 Abs. 2, 3 und 4, § 22 Abs. 3 bis 5, § 23 Abs. 1, § 25 Abs. 3 und 4, §§ 31, 33, 34, 35 Abs. 1 und 2, § 38 Abs. 2 bis 4, § 39 Abs. 3, § 47 Abs. 2 bis 6, die Unterabschnittsbezeichnung vor § 48, § 50 Abs. 4, § 56 Abs. 1, § 57 sowie Anhang C mit 1. September 2012;
+- 3. § 47 Abs. 2 bis 6 mit dem auf die Kundmachung folgenden Tag;
+- 4. § 38 Abs. 9, § 42 Abs. 4, 6, 7 und 8 sowie § 43 Abs. 1 und 3 mit 1. Jänner 2014.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40016090","since":"1999-09-28","amended_by":"LGBl. Nr. 46/1996"} -->
