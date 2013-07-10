@@ -54,10 +54,11 @@ language_status: "official"
 Die Meldung ist jeweils bis Ende Februar des Kalenderjahres, das der Verrichtung der Tätigkeiten nach Z 1 folgt, unter sinngemäßer Anwendung des § 41 ASVG zu erstatten. Personen, die nach dem GSVG oder FSVG oder BSVG versichert sind, haben die Meldung der Schwerarbeitszeiten ab dem 1. Jänner 2007 in gleicher Weise selbst zu erstatten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40076340","since":"2007-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40153280","since":"2013-07-10","amended_by":"BGBl. II Nr. 201/2013"} -->
 
 **In-Kraft-Treten**
-§ 6. Diese Verordnung tritt mit 1. Jänner 2007 in Kraft.
+§ 6. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft.
+(2) § 1 Abs. 2 und § 5 in der Fassung der Verordnung BGBl. II Nr. 201/2013 treten mit 1. September 2013 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40076341","since":"2007-01-01"} -->
