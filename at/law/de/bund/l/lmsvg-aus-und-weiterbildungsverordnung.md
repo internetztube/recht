@@ -31,7 +31,7 @@ und legt die Grundsätze der Weiterbildung für diesen Personenkreis fest.
 § 2. Ziel dieser Verordnung ist es, die Aus- und Weiterbildung der in § 1 genannten Personen so zu regeln, dass ihre fachliche Befähigung durch eine standardisierte und hochqualifizierte Aus- und Weiterbildung in Übereinstimmung mit den Aus- und Weiterbildungserfordernissen für diese Berufsgruppen nach der Verordnung (EG) Nr. 882/2004 vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. Nr. L 165 vom 30. April 2004, berichtigt durch ABl. Nr. L 191 vom 28. Mai 2004) und der Verordnung (EG) Nr. 854/2004 vom 29. April 2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs (ABl. Nr. L 139 vom 30. April 2004, berichtigt durch ABl. Nr. L 226 vom 25. Juni 2004) sichergestellt ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40111004","since":"2009-10-03","amended_by":"BGBl. II Nr. 322/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40153490","since":"2013-07-11","amended_by":"BGBl. II Nr. 205/2013"} -->
 
 **2. Abschnitt**
 **Ausbildung**
@@ -39,18 +39,18 @@ und legt die Grundsätze der Weiterbildung für diesen Personenkreis fest.
 § 3. (1) Die Zulassung zur Ausbildung als Aufsichtsorgan gemäß § 24 Abs. 3 bis 5 LMSVG ist unter folgenden Voraussetzungen gegeben:
 - 1. für die Zulassung zur Ausbildung als Aufsichtsorgan gemäß § 24 Abs. 3 LMSVG (Aufsichtsorgan):
   - a) eine Berufsvorbildung durch eine Reife- oder Diplomprüfung an einer
-  - - einschlägigen Höheren technischen und gewerblichen Lehranstalt,
-  - - einschlägigen höheren land- und forstwirtschaftlichen Lehranstalt,
-  - - höheren Lehranstalt für Tourismus oder
-  - - höheren Lehranstalt für wirtschaftliche Berufe, oder
-  - b) ein Kolleg-Abschluss an einer der unter lit. a genannten Lehranstalten, oder
-  - c) eine Reifeprüfung an einer höheren Schule in Verbindung mit einem einschlägigen Lehrabschluss (Lehrabschlussprüfung) mit Praxiskenntnissen, oder
+  - – einschlägigen Höheren technischen und gewerblichen Lehranstalt,
+  - – einschlägigen höheren land- und forstwirtschaftlichen Lehranstalt,
+  - – höheren Lehranstalt für Tourismus oder
+  - – höheren Lehranstalt für wirtschaftliche Berufe, oder
+  - b) ein Kolleg-Abschluss an einer der unter lit. a genannten Lehranstalten oder ein Abschluss an einer Sonderform der unter lit.a genannten Lehranstalten, oder
+  - c) eine Reifeprüfung an einer höheren Schule oder eine Berufsreifeprüfung jeweils in Verbindung mit einem einschlägigen Lehr- oder Facharbeiterabschluss (Abschlussprüfung); oder
   - d) der Abschluss eines Studiums an einer Universität, beispielsweise in den Studienrichtungen Chemie, Biologie, Pharmazie, Medizin, Veterinärmedizin, Lebensmittel- und Biotechnologie, Agrarwissenschaften oder Ernährungswissenschaften, oder ein abgeschlossenes, einschlägiges Studium an einer Fachhochschule, oder
   - e) ein abgeschlossenes Studium der Veterinärmedizin im Fall der Schlachttier- und Fleischuntersuchung sowie für die Hygienekontrollen von Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben.
 Ein zumindest provisorisches Dienstverhältnis zu der entsendenden Behörde ist Voraussetzung für die Zulassung zur Ausbildung.
 - 2. für die Zulassung zur Ausbildung als Aufsichtsorgan nach § 24 Abs. 4 LMSVG (beauftragter amtlicher Tierarzt): eine Berufsvorbildung durch ein Studium der Veterinärmedizin.
 - 3. für die Zulassung zur Ausbildung als Aufsichtsorgan nach § 24 Abs. 5 LMSVG (amtlicher Fachassistent): eine einschlägige Berufsvorbildung mit entsprechendem Abschluss oder eine Reife- oder Diplomprüfung an einer einschlägigen Höheren technischen und gewerblichen Lehranstalt oder an einer einschlägigen höheren land- und forstwirtschaftlichen Lehranstalt. Ebenso ist zumindest ein provisorisches Dienstverhältnis zu der entsendenden Behörde Voraussetzung.
-(2) Für die in Abs. 1 Z 1 und 3 genannten Aufsichtsorgane können Listen mit anerkannten Berufsvorbildungen für die Zulassung zur Ausbildung durch den Ausbildungsrat gemäß dem Ausbildungsgesetz Verbrauchergesundheit - AGVG, BGBl. I Nr. 129/2005, erstellt werden.
+(2) Für die in Abs. 1 Z 1 und 3 genannten Aufsichtsorgane können Listen mit anerkannten Berufsvorbildungen für die Zulassung zur Ausbildung durch den Ausbildungsrat gemäß dem Ausbildungsgesetz Verbrauchergesundheit – AGVG, BGBl. I Nr. 129/2005, erstellt werden.
 (3) Die Zulassung zur Ausbildung als Person, die für die Erstattung von Gutachten in der Agentur oder in einer Untersuchungsanstalt der Länder herangezogen wird, setzt eine wissenschaftliche Berufsvorbildung gemäß § 2 der Lebensmittelgutachterverordnung, BGBl. II Nr. 161/1997, voraus.
 
 ## § 4
