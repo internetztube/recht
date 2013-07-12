@@ -82,14 +82,14 @@ anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspers�
 (3) Sofern nach erfolgter Anerkennung die für diese maßgeblichen Umstände nicht mehr vorliegen, ist das Erlöschen der Anerkennung mit Bescheid auszusprechen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40075776","since":"2006-04-01"} -->
+<!-- {"label":"§ 5","id":"NOR40153428","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Voraussetzungen für die Anerkennung**
 § 5. (1) Die Anerkennung als private Pädagogische Hochschule bzw. als privates Studienangebot (Studiengang, Hochschullehrgang oder Lehrgang) darf nur bei Vorliegen folgender Voraussetzungen erfolgen:
 - 1. die Ausbildung hat in ihren Grundsätzen und in ihrer Qualität jener an öffentlichen Pädagogischen Hochschulen zu entsprechen,
-- 2. an einer privaten Pädagogischen Hochschule sind Studiengänge für das Lehramt für Volksschulen oder für das Lehramt für Hauptschulen und zumindest für ein weiteres Lehramt auf Dauer einzurichten und zu führen,
+- 2. an einer privaten Pädagogischen Hochschule sind Studiengänge für das Lehramt für Volksschulen oder für das Lehramt für Neue Mittelschulen und zumindest für ein weiteres Lehramt auf Dauer einzurichten und zu führen,
 - 3. das Lehrpersonal hat wissenschaftlich-berufsfeldbezogen und pädagogisch-didaktisch qualifiziert zu sein,
-- 4. zur Erreichung der Ziele und zur Sicherung der Grundsätze sind die erforderlichen berufsfeldbezogenen Forschungs- und Entwicklungsarbeiten durch die Lehrenden durchzuführen,
+- 4. zur Erreichung der Ziele und zur Sicherung der Grundsätze sind die erforderlichen wissenschaftlich-berufsfeldbezogenen Forschungs- und Entwicklungsarbeiten durch die Lehrenden durchzuführen,
 - 5. die Autonomie hat wenigstens der an öffentlichen Pädagogischen Hochschulen zu entsprechen,
 - 6. die Mitbestimmung der Studierenden muss gewährleistet sein,
 - 7. die Anrechenbarkeit von bereits absolvierten Studien (Teilen von Studien) muss gewährleistet sein,
@@ -122,27 +122,29 @@ anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspers�
 (6) Im Bereich der Fort- und Weiterbildung sind die zur Erfüllung dieser Aufgaben erforderlichen Subventionen zum Personalaufwand des Lehrpersonals unter sinngemäßer Anwendung der §§ 30 und 31 nach Maßgabe einer jährlich im Einvernehmen mit dem zuständigen Regierungsmitglied festzulegenden Planung zu gewähren. Dies gilt nicht für die religionspädagogische Fort- und Weiterbildung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40130092","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40153431","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **3. Abschnitt**
 **Aufgaben und leitende Grundsätze**
 **Aufgaben der Pädagogischen Hochschule**
-§ 8. (1) Die Pädagogische Hochschule hat die Aufgabe, wissenschaftlich fundierte berufsfeldbezogene Bildungsangebote in den Bereichen der Aus-, Fort- und Weiterbildung in pädagogischen Berufsfeldern, insbesondere in Lehrberufen, zu erstellen, anzubieten und durchzuführen. Den Anforderungen des Lehrberufes ist durch Angebote der humanwissenschaftlichen, fachwissenschaftlichen, fachdidaktischen, pädagogischen und schulpraktischen Ausbildung (Praxisschulen) Rechnung zu tragen.
+§ 8. (1) Die Pädagogische Hochschule hat mit dem Fokus auf die pädagogische Profession und ihre Berufsfelder im Rahmen von Lehre und Forschung nach internationalen Standards sowohl Personen in Lehrberufen sowie nach Maßgabe des Bedarfs in pädagogischen Berufsfeldern aus-, fort- und weiterzubilden als auch Bildungsinstitutionen, vornehmlich Schulen, in ihrer Qualitätsentwicklung zu beraten und zu begleiten. Den Anforderungen des Lehrberufes ist durch Angebote der bildungwissenschaftlichen, fachwissenschaftlichen, fachdidaktischen und schulpraktischen Ausbildung (Praxisschulen) Rechnung zu tragen. In allen pädagogischen Berufsfeldern ist Forschung zu betreiben, um wissenschaftliche Erkenntnisse zur Weiterentwicklung der Lehre zu erlangen.
 (2) An der Pädagogischen Hochschule sind jedenfalls Studiengänge für die Lehrämter an Volksschulen und an Hauptschulen zu führen. Darüber hinaus sind Studiengänge für die Lehrämter an Sonderschulen und an Polytechnischen Schulen anzubieten und bei Bedarf zu führen. An der Pädagogischen Hochschule Kärnten ist zur Heranbildung von Lehrern und Lehrerinnen für Volksschulen und für Hauptschulen gemäß § 12 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, ein ergänzendes Studium in slowenischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Unterrichtspraxis anzubieten und zu führen.
-(3) An der Pädagogischen Hochschule sind weiters Studiengänge für Lehrämter im Bereich der Berufsbildung bei Bedarf anzubieten und zu führen.
+(3) Für Absolventinnen und Absolventen eines Lehramtsstudiums können von den Pädagogischen Hochschulen Induktionslehrveranstaltungen angeboten werden.
 (3a) An der Pädagogischen Hochschule sind weiters Hochschullehrgänge für Freizeitpädagogik (für Erzieherinnen und Erzieher für die Freizeit an ganztägigen Schulformen – Freizeitpädagoginnen und pädagogen) im Umfang von 60 ECTS-Credits bei Bedarf anzubieten und zu führen.
+(3b) An der Pädagogischen Hochschule können weiters nach Maßgabe des Bedarfes facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes gemäß § 35 Z 1b im Umfang von mindestens 60 ECTS-Credits im Auftrag des zuständigen Regierungsmitglieds angeboten und geführt werden.
 (4) In allen pädagogischen Berufsfeldern sind
 - 1. jedenfalls Fortbildungsangebote für Lehrer und Lehrerinnen nach den inhaltlichen Vorgaben des zuständigen Regierungsmitglieds oder in dessen bzw. deren Ermächtigung zur Wahrung der regionalen Erfordernisse der Landesschulräte sowie darüber hinaus
 - 2. weitere Fort- und Weiterbildungsangebote
 zu erstellen.
 (5) An der Pädagogischen Hochschule sind insbesondere Fort- und Weiterbildungsangebote auch in allgemein pädagogischen Angelegenheiten der Betreuung von Kindern und Jugendlichen anzubieten und durchzuführen.
 (6) Die Pädagogische Hochschule hat weiters durch die Schul- bzw. Berufspraxis sowie durch wissenschaftlich-berufsfeldbezogene Forschung und Lehre die Befähigung zur verantwortungsbewussten Ausübung von Berufen im Bereich pädagogischer Berufsfelder, einschließlich jener der Berufspädagogik, zu vermitteln.
+(6a) Die Pädagogische Hochschule hat im Rahmen ihrer wissenschaftlich-berufsfeldbezogenen Lehre und Forschung an der Schulentwicklung sowie durch die Begleitung und Beratung von Schulentwicklungsprozessen zur qualitativen Weiterentwicklung der Schulen beizutragen.
 (7) Im Rahmen jeder Pädagogischen Hochschule kann eine Praxisschule für die Volks- und Hauptschule geführt werden; bei Bedarf sind mit Zustimmung des Schulerhalters auch andere Schulen als Praxisschulen heranzuziehen, sofern an diesen entsprechend ausgebildete Lehrerinnen und Lehrer (Praxislehrerinnen und –lehrer) zur Verfügung stehen.
-(8) Abweichend von den Abs. 2 bis 4 hat die Hochschule für Agrar- und Umweltpädagogik Wien gemäß § 1 Abs. 1 Z 9 die Aufgabe, Studiengänge in land- und forstwirtschaftlichen sowie umweltpädagogischen Berufsfeldern, einschließlich des Beratungs- und Förderungsdienstes, anzubieten und durchzuführen. Die Fort- und Weiterbildung sowie die berufsfeldbezogene Forschung sind neben der Ausbildung ein integraler Teil des Aufgabenbereiches dieser Pädagogischen Hochschule.
+(8) Abweichend von den Abs. 2 bis 4 hat die Hochschule für Agrar- und Umweltpädagogik Wien gemäß § 1 Abs. 1 Z 9 die Aufgabe, Bachelor- und Masterstudien in land- und forstwirtschaftlichen sowie umweltpädagogischen Berufsfeldern, einschließlich des Beratungs- und Förderungsdienstes, anzubieten und durchzuführen. Die Fort- und Weiterbildung sowie die berufsfeldbezogene Forschung sind neben der Ausbildung ein integraler Teil des Aufgabenbereiches dieser Pädagogischen Hochschule.
 (9) Im Rahmen der eigenen Rechtspersönlichkeit (§ 3) ist die Pädagogische Hochschule berechtigt, weitere Bildungsangebote in pädagogischen Berufsfeldern anzubieten und durchzuführen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40119314","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40153432","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Leitende Grundsätze**
 § 9. (1) Die Pädagogischen Hochschulen und sämtliche im Rahmen dieses Bundesgesetzes angebotenen Studiengänge und Studienangebote haben durch die Vermittlung von fundiertem, auf den neuesten wissenschaftlichen Erkenntnissen basierendem Fachwissen und umfassenden Lehrkompetenzen sicher zu stellen, dass die österreichische Lehrerinnen- und Lehrerbildung die Unterrichtsqualität an den österreichischen Schulen gewährleistet.
@@ -167,14 +169,14 @@ zu erstellen.
 - 14. die besondere Berücksichtigung der Erfordernisse von Menschen mit Behinderungen im Sinne des Bundes-Behindertengleichstellungsgesetzes, BGBl. I Nr. 82/2005,
 - 15. die besondere Berücksichtigung der Erfordernisse von besonders begabten und interessierten Studierenden,
 - 16. die Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit der Gebarung.
-(7) Die Lehre an den Pädagogischen Hochschulen ist mit berufsfeldbezogener Forschung und Entwicklung zu verbinden (forschungsgeleitete Lehre).
+(7) Die Forschung an Pädagogischen Hochschulen dient der Gewinnung von wissenschaftlichen Erkenntnissen, die zur Entwicklung der pädagogischen Berufsfelder beitragen.
 (8) Die Pädagogischen Hochschulen haben bei der Erfüllung ihrer Aufgaben die Strategie des Gender Mainstreaming anzuwenden und die Ergebnisse im Bereich der Gender Studies und der gendersensiblen Didaktik zu berücksichtigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40075781","since":"2007-10-01"} -->
+<!-- {"label":"§ 10","id":"NOR40153433","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Wissenschaftliche und organisatorische Kooperation mit anderen Bildungseinrichtungen**
-§ 10. Die Pädagogischen Hochschulen haben hinsichtlich der Erfüllung ihrer Aufgaben untereinander und mit anderen Bildungs- und Forschungseinrichtungen, insbesondere mit in- und ausländischen Universitäten und Fachhochschulen zu kooperieren. Die Kooperation erstreckt sich neben der berufsfeldbezogenen Forschung und Entwicklung auch auf die Evaluation und insbesondere auf die Erstellung der Curricula und auf die Studienangebote sowie deren Durchführung und soll die Durchlässigkeit von Bildungsangeboten im Sinne einer gegenseitigen Anrechenbarkeit von Studien und Studienteilen im Rahmen der bestehenden Möglichkeiten sicherstellen.
+§ 10. Die Pädagogischen Hochschulen haben hinsichtlich der Erfüllung ihrer Aufgaben untereinander und mit anderen Bildungs- und Forschungseinrichtungen, insbesondere mit in- und ausländischen Universitäten und Fachhochschulen zu kooperieren. Die Kooperation erstreckt sich neben der wissenschaftlich-berufsfeldbezogenen Forschung und Entwicklung auch auf die Evaluation und insbesondere auf die Erstellung der Curricula und auf die Studienangebote sowie deren Durchführung und soll die Durchlässigkeit von Bildungsangeboten im Sinne einer gegenseitigen Anrechenbarkeit von Studien und Studienteilen im Rahmen der bestehenden Möglichkeiten sicherstellen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40075782","since":"2007-10-01"} -->
@@ -487,7 +489,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die Pädagogischen Hochschulen unterliegen der Kontrolle durch den Rechnungshof.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40130093","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
+<!-- {"label":"§ 35","id":"NOR40153436","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **2. Hauptstück**
 **Studienrecht**
@@ -496,9 +498,12 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 **Begriffsbestimmungen**
 § 35. Im Anwendungsbereich dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
 - 1. Studiengänge sind sechssemestrige Studien, deren Arbeitsaufwand 180 ECTS-Credits beträgt und die der Erlangung eines Lehramtes dienen.
+- 1a. (Anm.: Tritt mit 1.10.2019 in Kraft.)
+- 1b. Facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes sind berufsbegleitende Studien, die facheinschlägige Studien im Umfang von mindestens 180 ECTS-Credits an einer anerkannten postsekundären Bildungseinrichtung (sowie eine facheinschlägige Berufspraxis) um die didaktischen und pädagogischen Inhalte ergänzen und der Erlangung eines Lehramtes mit nur einem Studienfach im Bereich der Allgemeinbildung oder eines Lehramtes im Bereich der Berufsbildung dienen. Ihr Arbeitsaufwand beträgt mindestens 60 ECTS-Credits. Die genaueren Regelungen insbesondere zu den Aufnahmsvoraussetzungen und dem Arbeitsaufwand sind durch Verordnung des zuständigen Regierungsmitglieds festzulegen.
 - 2. Hochschullehrgänge sind Bildungsangebote, deren Arbeitsaufwand mindestens 60 ECTS-Credits beträgt.
 - 3. Lehrgänge sind Bildungsangebote, die nicht Hochschullehrgänge sind.
 - 4. Gemeinsame Studienprogramme sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren Pädagogischen Hochschulen, österreichischen Universitäten, Erhaltern von Fachhochschul-Studiengängen oder Privatuniversitäten sowie ausländischen anerkannten postsekundären Bildungseinrichtungen in der Form eines joint, double oder multiple degree programs durchgeführt werden, wobei in diesen Vereinbarungen festgelegt sein muss, welche Leistungen die betreffenden Studierenden an den beteiligten Institutionen zu erbringen haben.
+- 4a. Gemeinsam eingerichtete Studien sind Studien gemäß § 10, bei denen zwei oder mehrere Pädagogische Hochschulen oder eine (oder mehrere) Pädagogische Hochschule(n) in Kooperation mit einer (oder mehreren) Universität(en), Erhaltern von Fachhochschul-Studiengängen, BGBl. Nr. 340/1993, bzw. ausländischen Hochschulen ein gleichlautendes Curriculum erlassen, in dem vorzusehen ist, welche Studienteile von welcher Institution durchgeführt werden. In einer Kooperationsvereinbarung sind insbesondere die Arbeits-, die Ressourcenaufteilung sowie die Aufnahmsvoraussetzungen festzulegen.
 - 5. Soweit von Studierenden die Rede ist, sind die betreffenden Bestimmungen auf Studierende der Erstausbildung für ein Lehramt für allgemein bildenden Pflichtschulen, auf Studierende der Erstausbildung für ein Lehramt für berufsbildende Schulen, auf Studierende im Rahmen der Fort- und Weiterbildung (unabhängig von einem allenfalls bestehenden Dienstverhältnis) oder auf sonstige Studierende von Studienangeboten in der (wissenschaftlich-berufsfeldbezogenen) Aus-, Fort- und Weiterbildung und in allgemein pädagogischen Angelegenheiten der Betreuung von Kindern und Jugendlichen jeweils sinngemäß anzuwenden.
 
 ## § 36
@@ -525,13 +530,22 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Studiengänge können auch als gemeinsame Studienprogramme angeboten und geführt werden.
 (4) An Hochschulen für Agrar- und Umweltpädagogik Wien umfasst der akademische Grad des „Bachelor of Education“ auch die „Befähigung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst“.
 
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR40153467","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+
+**Facheinschlägige Studien ergänzende Studien zu Erlangung eines Lehramtes**
+§ 38a. (1) Facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes für die Neue Mittelschule, die Polytechnische Schule oder eines Lehramtes im Bereich der Berufsbildung schließen mit einem „Bachelor of Education“ („BEd“) ab. Sie haben jedenfalls die Bachelorarbeit sowie die jeweils vorgesehenen Studienfachbereiche mit Ausnahme des fachwissenschaftlichen Anteils zu umfassen.
+(1a) Facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes für die Sekundarstufe (Allgemeinbildung) oder eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung) schließen mit einem „Bachelor of Education“ („BEd“) ab. Sie haben jedenfalls die Bachelorarbeit sowie die jeweils vorgesehenen Studienfachbereiche mit Ausnahme des fachwissenschaftlichen Anteils zu umfassen.
+(2) Pädagogische Hochschulen können diese nur für jene Lehrämter anbieten, die sie auch als Bachelorstudien gemäß § 38 Abs. 2 führen.
+(3) Die für Bachelorstudien geltenden Bestimmungen dieses Abschnitts gelten sinngemäß.
+
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40130094","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
+<!-- {"label":"§ 39","id":"NOR40153438","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Lehrgänge, Hochschullehrgänge**
-§ 39. (1) An den Pädagogischen Hochschulen sind Lehrgänge (§ 35 Z 3) und Hochschullehrgänge (§ 35 Z 2), deren Arbeitsaufwand mindestens 60 und höchstens 90 ECTS-Credits beträgt, zur Fort- und Weiterbildung und in allgemein pädagogischen Angelegenheiten der Betreuung von Kindern und Jugendlichen einzurichten. Es sind weiters Hochschullehrgänge (§ 35 Z 2) zur Ausbildung für Erzieherinnen und Erzieher für die Freizeit an ganztägigen Schulformen (Hochschullehrgänge für Freizeitpädagogik) einzurichten, deren Arbeitsaufwand 60 ECTS-Credits beträgt. Die Hochschullehrgänge schließen mit der Bezeichnung „Akademischer bzw. Akademische …“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz ab.
-(2) Im Rahmen der eigenen Rechtspersönlichkeit der Pädagogischen Hochschule können in sämtlichen pädagogischen Berufsfeldern Lehrgänge und Hochschullehrgänge (insbesondere zur wissenschaftlichen berufsfeldbezogenen Fort- und Weiterbildung) eingerichtet werden, die auf andere pädagogische Berufsfelder als jene der Studiengänge ausgerichtet sind. Für die Hochschullehrgänge sind international gebräuchliche Mastergrade festzulegen, wenn deren Arbeitsaufwand mindestens 120 ECTS-Credits beträgt.
-(3) Hochschullehrgänge und Lehrgänge können auch als gemeinsame Studienprogramme und während der sonst lehrveranstaltungsfreien Zeit angeboten und durchgeführt werden.
+§ 39. (1) An den Pädagogischen Hochschulen sind Lehrgänge (§ 35 Z 3) und Hochschullehrgänge (§ 35 Z 2), deren Arbeitsaufwand mindestens 60 und höchstens 90 ECTS-Credits beträgt, zur Fort- und Weiterbildung und in allgemein pädagogischen Angelegenheiten der Betreuung von Kindern und Jugendlichen einzurichten. Es sind weiters Hochschullehrgänge (§ 35 Z 2) zur Ausbildung für Erzieherinnen und Erzieher für die Freizeit an ganztägigen Schulformen (Hochschullehrgänge für Freizeitpädagogik) einzurichten, deren Arbeitsaufwand 60 ECTS-Credits beträgt. Die Hochschullehrgänge schließen mit der Bezeichnung „Akademischer bzw. Akademische …“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz ab. Weiters können Hochschullehrgänge zur wissenschaftlich-berufsfeldbezogenen Weiterbildung im Umfang von mindestens 90 und höchstens 120 ECTS-Credits bedarfsgerecht und nach Prüfung über die Erfüllung der wissenschaftlichen und professionsorientierten Voraussetzungen im Sinne des § 74a Abs. 1 Z 3 nach Maßgabe der Schwerpunktsetzungen des zuständigen Regierungsmitgliedes im Rahmen des öffentlich-rechtlichen Bildungsauftrages eingerichtet werden. Sie schließen mit dem akademischen Grad „Master of Education („MEd“) ab.
+(2) Im Rahmen der eigenen Rechtspersönlichkeit der Pädagogischen Hochschule können in sämtlichen pädagogischen Berufsfeldern Lehrgänge und Hochschullehrgänge (insbesondere zur wissenschaftlichen berufsfeldbezogenen Fort- und Weiterbildung) eingerichtet werden, die auf andere pädagogische Berufsfelder als jene der Bachelor- und Masterstudien ausgerichtet sind. Für die Hochschullehrgänge sind international gebräuchliche Mastergrade festzulegen, wenn deren Arbeitsaufwand mindestens 90 und höchstens 120 ECTS-Credits beträgt.
+(3) Hochschullehrgänge und Lehrgänge können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien und während der sonst lehrveranstaltungsfreien Zeit angeboten und durchgeführt werden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40075811","since":"2007-10-01"} -->
@@ -551,7 +565,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (2) Zur studienbegleitenden Beratung sind im Rahmen der Studiengänge Anfängertutorien einzurichten, welche die Studierenden bei der Bewältigung der leistungsmäßigen, organisatorischen und sozialen Anforderungen des ersten Studienjahres unterstützen sollen. Den Studierenden ist Gelegenheit zu geben, diese Anfängertutorien zu besuchen. Es ist zulässig, diese Anfängertutorien auch im Zusammenwirken mit anderen Rechtsträgern, insbesondere mit der Österreichischen Hochschülerinnen- und Hochschülerschaft zu veranstalten.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40075813","since":"2007-04-01"} -->
+<!-- {"label":"§ 42","id":"NOR40153441","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Curriculum**
 § 42. (1) An den Pädagogischen Hochschulen sind für die einzelnen Studien (ausgenommen Fortbildungslehrgänge mit weniger als 30 ECTS-Credits) Curricula durch die Studienkommission zu verordnen.
@@ -566,7 +580,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 - 3. die Art der Studienveranstaltungen (zB Vorlesung, Seminar, Übung, Praktika),
 - 4. Art und Umfang sowie die näheren Bestimmungen über die Durchführung von Prüfungen (Prüfungsordnung),
 - 5. die Anzahl der durch die Studien zu erwerbenden ECTS-Credits.
-(4) Curricula sind vor deren Erlassung sowie vor wesentlichen Änderungen durch die Studienkommission einem Begutachtungsverfahren zu unterziehen. Im Rahmen dieses Begutachtungsverfahrens ist dem zu begutachtenden Curriculum ein Qualifikationsprofil anzuschließen, welches eine Beschreibung der Umsetzung der Aufgaben und der leitenden Grundsätze beinhaltet und die Vergleichbarkeit mit Curricula gleichartiger Studien darlegt. Die Curricula bedürfen der Genehmigung des Rektorats.
+(4) Curricula sind vor deren Erlassung sowie vor wesentlichen Änderungen durch die Studienkommission einem Begutachtungsverfahren zu unterziehen. Im Rahmen dieses Begutachtungsverfahrens ist dem zu begutachtenden Curriculum ein Qualifikationsprofil anzuschließen, welches eine Beschreibung der Umsetzung der Aufgaben und der leitenden Grundsätze beinhaltet und die Vergleichbarkeit mit Curricula gleichartiger Studien darlegt. Curricula für Studien zur Erlangung eines Lehramtes sind dem Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung zur Stellungnahme zuzuleiten. Die Curricula bedürfen der Genehmigung des Rektorats.
 (5) In den Curricula kann für die Anmeldung zu einzelnen Studien der Nachweis besonderer Vorkenntnisse vorgesehen werden, wenn diese zur Erfüllung des Curriculums erforderlich sind und der allgemeine Zugang dadurch nicht beeinträchtigt wird.
 (6) Im Sinne des Beschlusses 87/327/EWG über ein gemeinschaftliches Aktionsprogramm zur Förderung der Mobilität von Hochschulstudenten (ERASMUS), ABl. Nr. L 166 vom 25.06.1987 S. 20, hat die Studienkommission den Studien ECTS-Credits zuzuteilen. Mit diesen Credits ist der relative Anteil des mit den einzelnen Studienleistungen verbundenen Arbeitspensums zu bestimmen, wobei das Arbeitspensum eines Jahres 1 500 Echtstunden zu betragen hat und diesem Arbeitspensum 60 Credits zugeteilt werden.
 (7) Die Curricula haben auf die zur Verfügung stehenden personellen und finanziellen Ressourcen Bedacht zu nehmen. Die Curricula sind samt den Qualifikationsprofilen dem Hochschulrat und dem zuständigen Regierungsmitglied unter gleichzeitiger Darlegung der personellen und finanziellen Ressourcen zur Kenntnis zu bringen. Das zuständige Regierungsmitglied hat die Curricula aufzuheben, wenn sie gesetzlichen Bestimmungen nicht entsprechen oder wegen ihrer finanziellen Auswirkungen nicht bedeckbar sind.
@@ -658,10 +672,10 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die näheren Bestimmungen über das Verfahren zur Feststellung der Eignung zum Bachelorstudium, über die Voraussetzungen zum Studium von (Hochschul)Lehrgängen sowie über das Aufnahmeverfahren sind durch Verordnung des zuständigen Regierungsmitgliedes sowie weiters nach den Anforderungen der Curricula durch Verordnung der Studienkommission festzulegen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40102143","since":"2009-03-01","amended_by":"BGBl. I Nr. 134/2008"} -->
+<!-- {"label":"§ 52","id":"NOR40153473","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Zulassungsfristen**
-§ 52. Das Rektorat hat nach Anhörung der Studienkommission für die Zulassung zu Studiengängen für jedes Semester die allgemeine Zulassungsfrist sowie für (Hochschul)Lehrgänge besondere Zulassungsfristen festzulegen. Die Studierenden haben innerhalb der Zulassungsfristen ihre Anträge auf Zulassung einzubringen, Studierende gemäß § 69 Abs. 2 weiters den Studienbeitrag zu entrichten.
+§ 52. Das Rektorat hat nach Anhörung der Studienkommission für die Zulassung zu Bachelor- und Masterstudien für jedes Semester die allgemeine Zulassungsfrist sowie für (Hochschul)Lehrgänge und für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes (gemäß § 38a) besondere Zulassungsfristen festzulegen. Die Studierenden haben innerhalb der Zulassungsfristen ihre Anträge auf Zulassung einzubringen, Studierende gemäß § 69 Abs. 2 weiters den Studienbeitrag zu entrichten.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40075824","since":"2007-10-01"} -->
@@ -708,7 +722,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die Beurlaubung ist in der Studierendenevidenz (§ 53) sowie im Studienbuch und im Studienausweis (§ 54) zu vermerken.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40119333","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 59","id":"NOR40153451","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Beendigung des Studiums**
 § 59. (1) Das Studium an einer Pädagogischen Hochschule ist erfolgreich beendet, wenn alle Pflichtveranstaltungen inskribiert und alle im Curriculum vorgesehenen Prüfungen erfolgreich abgelegt worden sind.
@@ -719,6 +733,8 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 - 4. eine im Curriculum vorgesehene Prüfung über eine Pflichtveranstaltung oder eine im Curriculum vorgesehene abschließende Prüfung bzw. Arbeit auch bei der letzten zulässigen Wiederholung (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule) nicht erfolgreich ablegen,
 - 5. die doppelte Mindeststudiendauer überschreiten würden (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule), wobei Zeiten des Präsenz- und Zivildienstes oder einer Beurlaubung nicht einzurechnen sind,
 - 6. in der verpflichtend vorzusehenden schulpraktischen Ausbildung nach einmaliger Wiederholung (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule) negativ beurteilt wurden.
+- 7. (Anm.: tritt mit 1.10.2013 in Kraft)
+- 8. der Lehramtsstudien Berufsschulpädagogik und technisch-gewerbliche Pädagogik aus dem Dienstverhältnis ausscheiden.
 Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von Studiengängen in der Studierendenevidenz (§ 53) zu vermerken und (bei allen Studien) den betroffenen Studierenden schriftlich unter Angabe der Gründe bekannt zu geben. Eine neuerliche Zulassung für das vorzeitig beendete Studium ist durch das Rektorat nur in besonders berücksichtigungswürdigen Fällen zulässig.
 
 ## § 60
@@ -773,10 +789,11 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 (2) Wenn Abs. 1 nicht zur Anwendung kommt, darf die akademische Bezeichnung „Akademischer bzw. Akademische …“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz festgelegt werden, die bei Abschluss jener Hochschullehrgänge zu verleihen ist, die mindestens 60 ECTS-Credits umfassen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40119338","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 65","id":"NOR40153635","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Verleihung des akademischen Grades bzw. der akademischen Bezeichnung nach Abschluss von Studiengängen und Hochschullehrgängen**
 § 65. (1) Der Rektor bzw. die Rektorin der Pädagogischen Hochschule hat Studierenden von Lehramtsstudien nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen und nach Ablieferung der positiv beurteilten wissenschaftlich-berufsfeldbezogenen Bachelorarbeit den akademischen Grad „Bachelor of Education (BEd)“ durch einen schriftlichen Bescheid unverzüglich, jedoch spätestens einen Monat nach Erfüllung aller Voraussetzungen von Amts wegen zu verleihen. Davon unberührt bleibt die Bestimmung des § 65a.
+(1a) Für Studien gemäß § 35 Z 1b gilt Abs. 1 hinsichtlich der Verleihung des akademischen Grades „Bachelor of Education (BEd)“ sinngemäß.
 (2) Der Rektor bzw. die Rektorin der Pädagogischen Hochschule hat Studierenden von Hochschullehrgängen nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen den festgelegten akademischen Mastergrad bzw. die festgelegte akademische Bezeichnung durch einen schriftlichen Bescheid unverzüglich, jedoch spätestens einen Monat nach Erfüllung aller Voraussetzungen von Amts wegen zu verleihen.
 (3) Zur Unterstützung der internationalen Mobilität ist der Urkunde über die Verleihung eine englischsprachige Übersetzung anzuschließen, wobei die Benennung der Pädagogischen Hochschule und des ausstellenden Organs sowie der akademische Grad nicht zu übersetzen sind.
 (4) Die Urkunde über die Verleihung hat jedenfalls folgende Angaben zu enthalten:
@@ -788,13 +805,14 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 (6) Werden die Voraussetzungen für einen akademischen Grad mit demselben Wortlaut mehr als einmal erbracht, so ist derselbe akademische Grad auch mehrfach zu verleihen.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40119339","since":"2011-01-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 65a","id":"NOR40153454","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Verleihung des akademischen Grades „Bachelor of Education“ aufgrund hochschulischer Nachqualifizierung**
 § 65a. (1) Auf Antrag ist Personen, die
-- 1. eine insgesamt sechssemestrige Lehramtsausbildung oder
-- 2. eine Lehramtsausbildung unter sechs Semestern sowie ein zusätzliches Lehramt
-nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvorschriften erfolgreich abgeschlossen bzw. erlangt haben, nach Absolvierung von berufsbegleitenden Ergänzungsstudien sowie einer Bachelorarbeit im Gesamtausmaß von 39 ECTS (davon 9 ECTS für die Bachelorarbeit) der akademische Grad „Bachelor of Education, BEd“ zu verleihen. Der Antrag ist an einer Pädagogischen Hochschule oder an einer anerkannten privaten Pädagogischen Hochschule bzw. an einem anerkannten privaten Studiengang zu stellen, an der das entsprechende Bachelorstudium geführt wird. Das zuständige Regierungsmitglied hat durch Verordnung die näheren Regelungen über die Gestaltung des berufsbegleitenden Ergänzungsstudiums zu erlassen. Dabei können Qualifikationen, die erlangt wurden, zur Gänze oder zum Teil nach den Anforderungen des Rahmencurriculums anerkannt werden. Diesbezüglich kommen beispielsweise einschlägige Ausbildungen wie ein erfolgreich abgeschlossenes Universitäts- oder Fachhochschulstudium, ein weiteres Lehramtsstudium (sofern dieses nicht Zugangsvoraussetzung gemäß § 65a Abs. 1 Z 2 ist), berufsbegleitende Fort- und Weiterbildungen wie Universitäts- oder Hochschullehrgänge, auf Lehramtsstudien aufbauende Studien zur Erlangung zusätzlicher Lehrbefähigungen, Zusatzausbildungen für Sonderschullehrerinnen und –lehrer oder weitere inhaltlich und anforderungsmäßig entsprechende Zusatzqualifikationen, Projektbetreuungen, Führungstätigkeiten im Schulbereich, einschlägige Veröffentlichungen sowie sonstige für den Lehrberuf relevante Qualifikationen in Betracht. Diese sind in einem Kompetenzportfolio zu dokumentieren.
+- 1. eine insgesamt sechssemestrige Lehramtsausbildung,
+- 2. eine Lehramtsausbildung unter sechs Semestern sowie ein zusätzliches Lehramt oder
+- 3. eine Lehramtsausbildung im Bereich der Berufsbildung unter sechs Semestern sowie eine nach den zum Zeitpunkt der Zulassung geltenden Aufnahmevoraussetzungen erforderliche facheinschlägige Vorbildung und bzw. oder Berufspraxis in Vollbeschäftigung im Ausmaß von mindestens einem Jahr
+nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvorschriften erfolgreich abgeschlossen bzw. erlangt haben, nach Absolvierung von berufsbegleitenden Ergänzungsstudien sowie einer Bachelorarbeit im Gesamtausmaß von 39 ECTS (davon 9 ECTS für die Bachelorarbeit) der akademische Grad „Bachelor of Education, BEd“ zu verleihen. Der Antrag ist an einer Pädagogischen Hochschule oder an einer anerkannten privaten Pädagogischen Hochschule bzw. an einem anerkannten privaten Studiengang zu stellen, an der das entsprechende Bachelorstudium geführt wird. Das zuständige Regierungsmitglied hat durch Verordnung die näheren Regelungen über die Gestaltung des berufsbegleitenden Ergänzungsstudiums zu erlassen. Dabei können Qualifikationen, die erlangt wurden, zur Gänze oder zum Teil nach den Anforderungen des Rahmencurriculums anerkannt werden. Diesbezüglich kommen beispielsweise einschlägige Ausbildungen wie ein erfolgreich abgeschlossenes Universitäts- oder Fachhochschulstudium, ein weiteres Lehramtsstudium (sofern dieses nicht Zugangsvoraussetzung gemäß § 65a Abs. 1 Z 2 ist), berufsbegleitende Fort- und Weiterbildungen wie Universitäts- oder Hochschullehrgänge, auf Lehramtsstudien aufbauende Studien zur Erlangung zusätzlicher Lehrbefähigungen, Zusatzausbildungen für Sonderschullehrerinnen und lehrer oder weitere inhaltlich und anforderungsmäßig entsprechende Zusatzqualifikationen, Projektbetreuungen, Führungstätigkeiten im Schulbereich, einschlägige Veröffentlichungen sowie sonstige für den Lehrberuf relevante Qualifikationen in Betracht. Abweichend von § 57 können auch Hausarbeiten sowie andere wissenschaftliche Arbeiten zur Anerkennung kommen, sofern sie den Anforderungen einer Bachelorarbeit an der Pädagogischen Hochschule inhaltlich entsprechen. Die Qualifikationen sind in einem Kompetenzportfolio zu dokumentieren.
 (2) § 65 Abs. 3 und 4 finden Anwendung.
 
 ## § 66
@@ -883,6 +901,32 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 **Veröffentlichungen**
 § 74. Hochschulangehörige haben das Recht, eigene wissenschaftlich-berufsfeldbezogene Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung sind Hochschulangehörige, die einen eigenen wissenschaftlichen Beitrag zu dieser Arbeit geleistet haben, dem geleisteten Beitrag entsprechend zu nennen.
 
+## § 74a
+<!-- {"label":"§ 74a","id":"NOR40153477","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+
+**4a. Hauptstück**
+**Externe Qualitätssicherung der Lehramtsstudien**
+**Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung**
+§ 74a. (1) Die Bundesministerin oder der Bundesminister für Unterricht, Kunst und Kultur hat gemeinsam mit der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung einen Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung zur qualitäts- und bedarfsorientierten, wissenschaftlichen Begleitung der Entwicklung der Lehramtsstudien einzurichten. Dieser hat folgende Aufgaben:
+- 1. Beobachtung und Analyse der Entwicklung der Pädagoginnen- und Pädagogenbildung in Österreich unter Bedachtnahme auf europäische und internationale Entwicklungen sowie Erarbeitung von Vorschlägen zu deren Weiterentwicklung,
+- 2. Beratung der Bundesministerinnen und der Bundesminister sowie der hochschulischen Bildungseinrichtungen in Angelegenheiten der Qualitätssicherung und Bedarfsfragen,
+- 3. studienangebotsspezifische Prüfung der wissenschaftlichen und professionsorientierten Voraussetzungen für die Leistungserbringung von Pädagogischen Hochschulen allenfalls unter Hinzuziehung einer dafür international anerkannten unabhängigen Hochschul-Qualitätssicherungseinrichtung (zB Agentur für Qualitätssicherung und Akkreditierung Austria, oder eine im European Quality Assurance Register eingetragene Qualitätssicherungseinrichtung),
+- 4. Stellungnahme im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der Lehramtsstudien gemäß Anlage hinsichtlich der Umsetzung der berufsrechtlichen Vorgaben (insbesondere der für den Beruf der Pädagoginnen und Pädagogen notwendigen Kompetenzen, des Qualifikationsprofils, die entsprechende Berücksichtigung von im Schulorganisationsgesetz 1962 in der jeweils geltenden Fassung genannten Aufgaben der Schularten und der Anstellungserfordernisse) an die anbietende Bildungsinstitution, sowie
+- 5. jährliche Veröffentlichung eines Berichts über den aktuellen Stand der Pädagoginnen- und Pädagogenbildung in Österreich und Vorlage an den Nationalrat.
+(2) Der Qualitätssicherungsrat besteht aus sechs auf fünf Jahre bestellten Mitgliedern, die als Expertinnen und Experten aus dem Bereich des nationalen bzw. internationalen Hochschulwesens über die für die Aufgaben des Qualitätssicherungsrates wesentlichen Kenntnisse, insbesondere auch des österreichischen Schulsystems, verfügen. Eine Wiederbestellung ist möglich. Der Rat soll je zur Hälfte aus Frauen und Männern bestehen. Mindestens zwei Mitglieder müssen über eine einschlägige internationale Berufserfahrung verfügen. Drei Mitglieder sind von der Bundesministerin oder vom Bundesminister für Unterricht, Kunst und Kultur, drei von der Bundesministerin oder vom Bundesminister für Wissenschaft und Forschung zu bestellen.
+- (3) Die Mitgliedschaft im Qualitätssicherungsrat endet
+- 1. durch Ablauf der Funktionsperiode;
+- 2. durch Verzicht;
+- 3. durch Abberufung;
+- 4. durch Tod.
+(4) Die Bundesministerin oder der Bundesminister kann ein von ihr oder ihm bestelltes Mitglied des Qualitätssicherungsrates wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder wegen mangelnder gesundheitlicher Eignung mit Bescheid von seiner Funktion abberufen.
+(5) Dem Qualitätssicherungsrat dürfen Mitglieder der Bundesregierung oder einer Landesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder des Nationalrats, des Bundesrats, der Landtage und leitende Funktionärinnen und Funktionäre einer politischen Partei auf Bundes- oder Landesebene sowie Personen nicht angehören, die eine derartige Funktion in den letzten zwei Jahren ausgeübt haben. Ebenso ausgeschlossen sind Funktionärinnen und Funktionäre der hochschulischen Bildungseinrichtungen (Mitglieder der Universitäts- und Hochschulräte, Mitglieder der Rektorate sowie die Vorsitzenden der Senate oder Studienkommissionen) sowie Mitarbeiterinnen und Mitarbeiter der für hochschulische Bildungseinrichtungen zuständigen Bundesministerien im aktiven Dienststand.
+(6) Die oder der Vorsitzende des Qualitätssicherungsrates sowie deren oder dessen Stellvertreterin oder Stellvertreter werden von den Mitgliedern mit einfacher Mehrheit aus dem Kreis der Mitglieder gewählt. Sollte es zu keiner Einigung kommen, werden diese Positionen von der Bundesministerin oder dem Bundesminister für Unterricht, Kunst und Kultur im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung bestellt.
+(7) Die in Abs. 1 genannten Aufgaben sind von den Mitgliedern des Qualitätssicherungsrats laufend wahrzunehmen, wobei Arbeitsteilung sowie die Beauftragung externer Begutachtungen im Sinn des Abs. 1 Z 3 möglich ist. Fällt der in Abs. 1 Z 4 genannte Aufgabenbereich in den Vollzugsbereich eines anderen Bundesministeriums, kann seitens dieses Bundesministeriums eine Expertin oder ein Experte mit beratender Funktion bestellt werden. Der Qualitätssicherungsrat hat mindestens viermal jährlich zu Beschlussfassungen zusammenzutreten. Die Inhalte jeder Sitzung sind in einem Protokoll zusammenzufassen. Die Beschlüsse, Stellungnahmen und Empfehlungen des Qualitätssicherungsrates sind zu veröffentlichen. Die Sitzungen sind nicht öffentlich und die darin besprochenen Themen vertraulich zu behandeln.
+(8) Der Qualitätssicherungsrat trifft seine Entscheidungen im Abstimmungsweg. Eine Entscheidung des Qualitätssicherungsrates kommt nur zustande, wenn mindestens vier Mitglieder für einen Antrag gestimmt haben. Die Entscheidungen des Qualitätssicherungsrates sind der Bundesministerin oder dem Bundesminister für Unterricht, Kunst und Kultur und der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung zu übermitteln und zu veröffentlichen. Die näheren Bestimmungen zur Geschäftsführung legt der Qualitätssicherungsrat in seiner Geschäftsordnung fest und erstellt eine Mehrjahresplanung, die der Genehmigung der Bundesministerin oder des Bundesministers für Unterricht, Kunst und Kultur und der Bundesministerin oder des Bundesministers für Wissenschaft und Forschung bedürfen. Die Geschäftsordnung ist zu veröffentlichen. Der Qualitätssicherungsrat wird in seiner Geschäftsführung durch eine Geschäftsstelle unterstützt. Der Personal- und Sachaufwand wird vom Bundesministerium für Wissenschaft und Forschung sowie vom Bundesministerium für Unterricht, Kunst und Kultur je zur Hälfte getragen.
+(9) Die Mitglieder des Qualitätssicherungsrates sind in Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
+(10) Der Qualitätssicherungsrat unterliegt der Aufsicht der Bundesministerin oder des Bundesministers. Die Bundesministerin oder der Bundesminister ist berechtigt von ihr oder ihm angeforderte Unterlagen einzusehen.
+
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40075846","since":"2007-01-01"} -->
 
@@ -915,15 +959,16 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 § 78. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40119334","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 79","id":"NOR40153457","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Vollziehung**
 § 79. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 - 1. hinsichtlich der Hochschule für Agrar- und Umweltpädagogik Wien gemäß § 1 Abs. 1 Z 9 der Bundesminister bzw. die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in den Angelegenheiten der Errichtung, Erhaltung und Auflassung einschließlich der Bestellung von Funktionären und der mit der Finanzgebarung an der Hochschule für Agrar- und Umweltpädagogik Wien im Zusammenhang stehenden Bestimmungen,
+- 1a. hinsichtlich des § 74a die Bundesministerin oder der Bundesminister für Unterricht, Kunst und Kultur und die Bundesministerin oder der Bundesminister für Wissenschaft und Forschung;
 - 2. im Übrigen die Bundesministerin bzw. der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40150429","since":"2013-05-24","amended_by":"BGBl. I Nr. 78/2013"} -->
+<!-- {"label":"§ 80","id":"NOR40153458","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -944,6 +989,11 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 (7) Die nachstehend genannten Bestimmungen dieses Bundegesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2013 treten wie folgt in bzw. außer Kraft:
 - 1. § 17 Abs. 3 Z 2, § 25 sowie § 44 Abs. 1 treten am 1. Jänner 2014 in Kraft.
 - 2. Die den § 26 betreffende Zeile des Inhaltsverzeichnisses, § 26 samt Überschriftsowie § 71 Abs. 6 treten am 31. Dezember 2013 außer Kraft.
+(8) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2013 treten wie folgt in Kraft:
+- 1. Das Inhaltsverzeichnis hinsichtlich der die §§ 38a, und das 4a. Hauptstück betreffenden Zeilen, § 5 Abs. 1 Z 4, § 8 Abs. 1, 3b und 6a, § 9 Abs. 7, § 10, § 35 Z 1b und 4a, § 38a samt Überschrift mit Ausnahme des Abs. 1a, § 39 Abs. 1 bis 3, § 42 Abs. 4, § 52 hinsichtlich der Zulassungsfrist für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes, § 59 Abs. 2 Z 8, § 65 Abs. 1a, § 65a Abs. 1, § 79 Abs. 1a sowie das 4a. Hauptstück treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+- 2. Das Inhaltsverzeichnis hinsichtlich der die §§ 41, 82a und § 82b betreffenden Zeilen, § 5 Abs. 2, § 8 Abs. 7, § 8 Abs. 2 letzter Satz, § 9 Abs. 9, § 30 Abs. 1, § 39 Abs. 2 hinsichtlich des Studienumfanges, § 40 Abs. 3 hinsichtlich der Bachelorstudien, § 41 samt Überschrift, § 42 Abs. 1b, 2 Z 2 und Abs. 4, § 46 Abs. 1a, § 49 hinsichtlich der Bachelorarbeit, § 51 Abs. 1, 2a, 2c und 3, § 59 Abs. 2 Z 3, 5, 6 und 7, § 69 Abs. 1 hinsichtlich Bachelorstudien und Abs. 2 hinsichtlich der Nachfrist, § 82a samt Überschrift sowie § 82b samt Überschrift treten mit 1. Oktober 2013 in Kraft.
+- 3. Das Inhaltsverzeichnis hinsichtlich der die §§ 4, 38 und 65 betreffenden Zeilen, § 1 Abs. 2 Z 2, die Überschrift zu § 4, § 4 Abs. 1 Z 2 und Abs. 2, § 5 Abs. 1 und Abs. 1 Z 2, § 6 Abs. 1 Z 3, § 7 Abs. 1 bis 3, § 8 Abs. 2 mit Ausnahme des letzten Satzes, § 9 Abs. 1, § 32 Abs. 2 Z 1a, § 35 Z 1 und 5, § 38 samt Überschrift, § 39 Abs. 2, § 42 Abs. 1a, § 49, § 52, § 54 Abs. 1, § 55 Abs. 1, § 56 Abs. 1, die Überschrift zu § 57, § 57, § 58 Abs. 1, § 59 Abs. 2, die Überschrift zu § 65, § 65 Abs. 1, § 68 Abs. 1 sowie § 69 Abs. 2 treten hinsichtlich der neu beginnenden Bachelorstudien für die Primarstufe mit 1. Oktober 2015 in Kraft und finden auf Bachelorstudien für die Sekundarstufe im Bereich der Allgemeinbildung und der Berufsbildung ab 1. Oktober 2016 Anwendung. Pädagogische Hochschulen können die Bachelorstudien auch bereits vor den erwähnten Inkrafttretenszeitpunkten anbieten. Mit Ablauf des 30. Septembers 2016 tritt § 38a Abs. 1 außer Kraft, wobei dieser Absatz im Falle eines früheren Angebotes eines achtsemestrigen Bachelorstudiums an einer Pädagogischen Hochschule bereits entsprechend früher nicht mehr zur Anwendung kommt.
+- 4. Das Inhaltsverzeichnis hinsichtlich der die §§ 4, 38, 48a, 57, 65 und 82c betreffenden Zeilen, § 1 Abs. 2 Z 2, § 4 Abs. 1 Z 2 und Abs. 2, § 5 Abs. 1 und Abs. 1 Z 2, § 6 Abs. 1 Z 3, § 7 Abs. 1 bis 3, § 8 Abs. 2 mit Ausnahme des letzten Satzes, § 9 Abs. 1, § 32 Abs. 2 Z 1a, § 35 Z 1a, 5 und 6, § 38 samt Überschrift, § 39 Abs. 2, § 40 Abs. 3, § 42 Abs. 1a, § 48a samt Überschrift, § 49, § 51 Abs. 2b, § 52, § 54 Abs.1, § 55 Abs. 1, § 56 Abs. 1, Überschrift zu § 57, § 57§ 58 Abs. 1, § 59 Abs. 2, § 62 Abs. 2 Z 5, die Überschrift zu § 65, § 65 Abs. 1, § 68 Abs. 1, § 69 Abs. 1 und 2 sowie § 82c samt Überschrift treten hinsichtlich der Masterstudien mit 1. Oktober 2019 in Kraft. Pädagogische Hochschulen können die Masterstudien auch bereits vor dem erwähnten Inkrafttretenszeitpunkt anbieten.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
@@ -960,6 +1010,12 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 - 2. ab dem Studienjahr 2007/08 als Bachelorstudium nach den Bestimmungen dieses Bundesgesetzes sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen fortzuführen.
 (2) Für Studierende, die ihr Studium gemäß Abs. 1 Z 1 fortsetzen, hat die Studienkommission die betreffenden Curricula dahingehend neu zu erlassen, dass das Studium durch den Besuch von Lehrveranstaltungen (Teilen von Lehrveranstaltungen) des Bachelorstudiums (mit oder ohne Auflagen oder Abweichungen) absolviert werden kann. Für einzelne Studierende können individuelle Curricula erlassen werden. Für die Studierenden darf sich aus dieser Umstellung des Curriculums keine Zeitverzögerung im Studium ergeben.
 (3) Im Falle des Abs. 1 Z 2 haben die Studierenden zusätzliche Lehrveranstaltungen im Mindestausmaß von 30 ECTS-Credits erfolgreich zu absolvieren; die Inhalte und Anforderungen dieser Lehrveranstaltungen haben die Differenz der Curricula des Diplomstudiums zum Bachelorstudium abzudecken. Die gemäß § 16 Abs. 2 Z 5 des Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, vorgesehene Höchstdauer des Studiums bleibt auch bei einem Wechsel zum Bachelorstudium aufrecht.
+
+## § 82d
+<!-- {"label":"§ 82d","id":"NOR40153481","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+
+**Übergangsrecht für Studierende sechssemestriger Bachelorstudien**
+§ 82d. Studierende von Bachelorstudien, die ihr Studium nach den vor Inkrafttreten der Novelle des Hochschulgesetzes mit BGBl. I Nr. 124/2013 geltenden Rechtsvorschriften begonnen haben, haben dieses nach den zu Beginn ihres Studiums geltenden Rechtsvorschriften fortzusetzen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40075854","since":"2006-04-01"} -->
@@ -1005,3 +1061,71 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 | Pädagogische Akademie der Erzdiözese Wien Religionspädagogische Akademie der Erzdiözese Wien Evangelische Religionspädagogische Akademie Islamische Religionspädagogische Akademie Jüdische Religionspädagogische Akademie Pädagogisches Institut der Stadt Wien Pädagogisches Institut der Erzdiözese Wien | Pädagogische Hochschule Wien |
 (2) Bei den am 30. September 2007 einer Pädagogischen Akademie als lebende Subventionen als Übungsschullehrer zugewiesenen Bundeslehrern und Bundesvertragslehrern erfolgt die Zuweisung gemäß Abs. 1 zur dauernden Dienstleistung an der der jeweiligen privaten Pädagogischen Hochschule eingegliederten Praxisschule (§ 22 Abs. 1).
 (3) Durch Ernennung oder Betrauung übertragene Leitungsfunktionen an mit Öffentlichkeitsrecht ausgestatteten Religionspädagogischen Akademien und Religionspädagogischen Instituten im Sinne des § 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962, sowie an privaten Pädagogischen Instituten im Sinne des § 14 Abs. 1 des Privatschulgesetzes enden mit Ablauf des 30. September 2007.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40153482","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+
+**Anlage**
+**zu § 74a Abs. 1 Z 4**
+**Rahmenvorgaben für die Begutachtung der Curricula durch den Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung**
+Der Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung orientiert sich in der Erstellung seiner Stellungnahmen im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der neuen Lehramtsstudien an folgenden Rahmenvorgaben zur Studienarchitektur.
+**Rahmenvorgaben für Lehramtsstudien**
+**Für Bachelor- und Masterstudien zur Erlangung eines Lehramtes im Bereich der Primarstufe**
+**Bachelorstudium im Umfang von 240 ECTS-Credits; davon:**
+    - – 40 bis 50 ECTS-Credits für allgemeine bildungswissenschaftliche Grundlagen;
+    - – 120 bis 130 ECTS-Credits für Elementar- und Primarstufenpädagogik und –didaktik mit Schwerpunk im jeweiligen Altersbereich (Elementar- oder Primarstufe);
+    - – 60 bis 80 ECTS-Credits Schwerpunktsetzung (z. B. in einem fachlichen Bildungsbereich, in Inklusiver Pädagogik, in Sonder- und Heilpädagogik, in Sozialpädagogik, in Mehrsprachigkeit usw.);
+    - – pädagogisch-praktische Studien sind zu integrieren.
+Maximal 60 ECTS-Credits können für Absolventinnen und Absolventen einer BAKIP angerechnet werden.
+**Masterstudium im Umfang von mindestens 60 ECTS-Credits:**
+    - – Bezug zur pädagogischen Tätigkeit und zur Wissenschaft;
+    - – der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS-Credits im Gesamtstudium enthalten sind;
+    - – falls nach Absolvierung eines Bachelorstudiums für die Primarstufe die Elementar- und die Primarstufe abgedeckt werden sollen, erhöht sich der Aufwand des Masterstudiums auf mindestens 90 ECTS-Credits.
+Für Absolventinnen und Absolventen eines Lehramtsstudiums im Bereich der Sekundarstufe (Allgemeinbildung) kann ein Erweiterungsstudium für die Primarstufe in Form eines weiteren Masterstudiums im Umfang von 120 ECTS-Credits angeboten werden.
+**Für Bachelor- und Masterstudien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Allgemeinbildung)**
+Ein „Studienfach“ bezieht sich im Folgenden immer auf einen Unterrichtsgegenstand im Bereich der Sekundarstufe (Allgemeinbildung).
+**Bachelorstudium im Umfang von 240 ECTS-Credits; davon:**
+    - – 40 bis 50 ECTS-Credits für allgemeine bildungswissenschaftliche Grundlagen;
+    - – pro Studienfach 95 bis 100 ECTS-Credits für studienfachbezogene Fachdidaktik und Fachwissenschaften bzw. 190 bis 200 ECTS-Credits für mehr als zwei sich gegenseitig inhaltlich überschneidende Fächer (kohärentes Fächerbündel);
+    - – oder statt 2. Studienfach Spezialisierungen im Umfang von 95 bis 100 ECTS Credtis (z. B. Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.);
+    - – pädagogisch-praktische Studien sind zu integrieren.
+**Masterstudium im Umfang von mindestens 90 ECTS-Credits:**
+    - – Bezug zur pädagogischen Tätigkeit und zur Wissenschaft;
+    - – der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS-Credits im Gesamtstudium enthalten sind;
+    - – im Gesamtstudium müssen mindestens 115 ECTS-Credits studienfachbezogene Teile pro Studienfach enthalten sein.
+Für Absolventinnen und Absolventen eines Lehramtsstudiums im Bereich der Primarstufe mit Spezialisierung in einem fachlichen Bildungsbereich kann ein Erweiterungsstudium für die Sekundarstufe (Allgemeinbildung) in Form eines weiteren Masterstudiums im Umfang von mindestens 90 ECTS-Credits angeboten werden.
+**Rahmenvorgaben für Lehramtsstudien für Quereinsteigerinnen und Quereinsteiger**
+**Für Facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Allgemeinbildung)**
+**Zulassungsvoraussetzung:**
+    - – Absolvierung eines facheinschlägigen Studiums an einer tertiären Bildungseinrichtung im Ausmaß von mindestens 180 ECTS-Credits.
+**Bachelorstudium im Umfang von 240 ECTS-Credits, davon:**
+    - – 150 ECTS-Credits, die durch das facheinschlägige Studium angerechnet werden;
+    - – 90 ECTS-Credits für allgemeine bildungswissenschaftliche Grundlagen und Fachdidaktik; davon können maximal 30 ECTS-Credits durch eine mindestens einjährige berufliche Praxis mit pädagogischen Tätigkeitsanteilen angerechnet werden.
+    - – pädagogisch-praktische Studien sind zu integrieren.
+**Masterstudium im Umfang von mindestens 60 ECTS-Credits:**
+    - – Bezug zur pädagogischen Tätigkeit und zur Wissenschaft;
+    - – der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS-Credits im Gesamtstudium enthalten sind;
+    - – Falls im Masterstudium pädagogische Spezialisierungen (z. B. Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.) abgedeckt werden sollen, erhöht sich der Aufwand des Masterstudiums auf mindestens 90 ECTS-Credits.
+**Für Bachelor- und Masterstudien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung)**
+**Zulassungsvoraussetzungen:**
+    - – eine facheinschlägige Berufsabschlussprüfung oder gleichzuhaltende Eignung (z. B. Meisterprüfung, Konzessionsprüfung, Abschluss einer facheinschlägigen BHS usw.);
+    - – eine mindestens 3-jährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Unterricht, Kunst und Kultur zu regeln.
+**Bachelorstudium im Umfang von 240 ECTS-Credits; davon:**
+    - – 60 ECTS-Credits für allgemeine bildungswissenschaftliche Grundlagen; davon können maximal 30 ECTS-Credits für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden;
+    - – 120 ECTS-Credits für berufsfachliche Grundlagen; davon können maximal 120 ECTS-Credits für eine mindestens dreijährige facheinschlägige Berufspraxis angerechnet werden; falls keine mindestens dreijährige facheinschlägige Berufspraxis vorliegt, können maximal 60 ECTS-Credits angerechnet werden;
+    - – 60 ECTS-Credits für Fachdidaktik; davon können maximal 30 ECTS-Credits für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden;
+    - – pädagogisch-praktische Studien sind zu integrieren.
+**Masterstudium im Umfang von mindestens 60 ECTS-Credits:**
+    - – Bezug zur pädagogischen Tätigkeit und zur Wissenschaft;
+    - – Pädagogische Spezialisierungen (z. B. Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.).
+**Für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung):**
+**Zulassungsvoraussetzungen:**
+    - – Absolvierung eines facheinschlägigen Studiums an einer tertiären Bildungseinrichtung im Ausmaß von mindestens 240-300 ECTS-Credits;
+    - – Eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Unterricht, Kunst und Kultur zu regeln.
+**Bachelorstudium im Umfang von 240 ECTS-Credits, davon:**
+    - – 180 ECTS-Credits, die aus dem facheinschlägigen Studium angerechnet werden;
+    - – 60 ECTS-Credits für allgemeine bildungswissenschaftliche Grundlagen und Fachdidaktik;
+    - – pädagogisch-praktische Studien sind zu integrieren.
+**Masterstudium im Umfang von mindestens 60 ECTS-Credits:**
+    - – Bezug zur pädagogischen Tätigkeit und zur Wissenschaft;
+    - – Pädagogische Spezialisierungen (z. B. Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.).
