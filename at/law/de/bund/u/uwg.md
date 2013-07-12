@@ -349,63 +349,45 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (6) Einer gegen die Beschlagnahme (Abs. 4 oder 5) erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40091904","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 33a","id":"NOR40152568","since":"2013-07-12","amended_by":"BGBl. I Nr. 112/2013"} -->
 
-**4a. Ankündigung von Ausverkäufen**
-§ 33a. (1) Unter Ankündigung eines Ausverkaufes im Sinne dieses Bundesgesetzes werden alle öffentlichen Bekanntmachungen oder für einen größeren Kreis von Personen bestimmten Mitteilungen verstanden, die auf die Absicht schließen lassen, Waren in größeren Mengen beschleunigt im Kleinverkauf abzusetzen, und zugleich geeignet sind, den Eindruck zu erwecken, daß der Gewerbetreibende durch besondere Umstände genötigt ist, beschleunigt zu verkaufen, und deshalb seine Waren zu außerordentlich vorteilhaften Bedingungen oder Preisen anbietet. Bekanntmachungen oder Mitteilungen, in denen die Worte „Ausverkauf”, „Liquidationsverkauf”, „Räumungsverkauf”, „Schnellverkauf”, „Verkauf zu Schleuderpreisen”, „Wir räumen unser Lager” oder Worte ähnlichen Sinnes vorkommen, gelten jedenfalls als Ankündigung eines Ausverkaufes.
-(2) Nicht unter die Bestimmungen der §§ 33a bis 33e fallen jedoch Bekanntmachungen und Mitteilungen über Saisonschlußverkäufe, Saisonräumungsverkäufe, Inventurverkäufe und dergleichen und im bezüglichen Geschäftszweig und zu bestimmten Jahreszeiten allgemein übliche Sonderverkäufe (zB „Weiße Woche”, „Mantelwoche”).
-(3) Z 7 des Anhangs bleibt davon unberührt.
-
-## § 33b
-<!-- {"label":"§ 33b","id":"NOR12036008","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
-
-§ 33b. Die Ankündigung eines Ausverkaufes ist nur mit Bewilligung der nach dem Standorte des Ausverkaufes zuständigen Bezirksverwaltungsbehörde zulässig. Das Ansuchen um die Bewilligung ist schriftlich einzubringen und hat nachstehende Angaben zu enthalten:
+**4a. Ankündigung von Ausverkäufen aus besonderen Gründen**
+§ 33a. (1) Die Ankündigung eines Ausverkaufs mit der Behauptung, der Unternehmer werde demnächst sein Geschäft aufgeben oder seine Geschäftsräume verlegen, ist nur mit Bewilligung der nach dem Standort des Ausverkaufs zuständigen Bezirksverwaltungsbehörde zulässig. Das Ansuchen um die Bewilligung ist schriftlich einzubringen und hat nachstehende Angaben samt Unterlagen für die Glaubhaftmachung der Gründe zu enthalten:
 - 1. die zu veräußernden Waren nach Menge, Beschaffenheit und Verkaufswert;
-- 2. den genauen Standort des Ausverkaufes;
+- 2. den genauen Standort des Ausverkaufs;
 - 3. den Zeitraum, währenddessen der Ausverkauf stattfinden soll;
-- 4. die Gründe, aus denen der Ausverkauf stattfinden soll, wie Ableben des Geschäftsinhabers, Einstellung des Gewerbebetriebes oder Auflassung einer bestimmten Warengattung, Übersiedlung des Geschäftes, Elementarereignisse und dergleichen;
-- 5. im Falle der Ausübung des Gewerbes durch einen Pächter die Zustimmungserklärung des Verpächters zur Ankündigung eines Ausverkaufes, wenn die Bewilligung des Ansuchens die Endigung der Gewerbeberechtigung gemäß § 33e Abs. 1 oder die teilweise Endigung der Gewerbeberechtigung gemäß § 33e Abs. 3 nach sich zieht.
-
-## § 33c
-<!-- {"label":"§ 33c","id":"NOR12036009","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
-
-§ 33c. (1) Die Bezirksverwaltungsbehörde hat vor der Entscheidung über das Ansuchen die nach dem Standort des Ausverkaufes zuständige Landeskammer der gewerblichen Wirtschaft aufzufordern, innerhalb einer Frist von zwei Wochen ein Gutachten abzugeben.
-(2) Die Bezirksverwaltungsbehörde hat über das Ansuchen binnen einem Monat nach dessen Einlangen zu entscheiden.
-(3) Die Bewilligung ist zu verweigern, wenn keine Gründe im Sinne des § 33b Z 4 vorliegen oder wenn der Verkauf nicht für einen durchgehenden Zeitraum angekündigt werden soll. Die Bewilligung ist außerdem zu verweigern, wenn der Verkauf in die Zeit vom Beginn der vorletzten Woche vor Ostern bis Pfingsten, vom 15. November bis Weihnachten fallen oder länger als ein halbes Jahr dauern soll, es sei denn, es handelt sich um die Fälle des Todes des Gewerbetreibenden, um Elementarereignisse oder andere ebenso rücksichtswürdige Fälle. Besteht der Gewerbebetrieb noch nicht volle drei Jahre, so ist die Bewilligung nur in den Fällen des Todes des Gewerbetreibenden, von Elementarereignissen oder in anderen ebenso rücksichtswürdigen Fällen zu erteilen.
+- 4. die Gründe, aus denen dieser Ausverkauf stattfinden soll, wie Ableben des Geschäftsinhabers, Einstellung des Gewerbebetriebes, Übersiedlung des Geschäftes oder andere belegbare Tatsachen;
+- 5. im Falle der Ausübung des Gewerbes durch einen Pächter, der noch vor dem Inkrafttreten der Novelle zur Gewerbeordnung 1994, BGBl. I Nr. 111/2002, bestellt wurde, die Zustimmungserklärung des Verpächters zur Ankündigung eines Ausverkaufs, wenn die Bewilligung des Ansuchens die Endigung der Gewerbeberechtigung gemäß § 33b Abs. 1 nach sich zieht.
+(2) Die Bezirksverwaltungsbehörde hat vor der Entscheidung über das Ansuchen die nach dem Standort des Ausverkaufs zuständige Landeskammer der Wirtschaftskammerorganisation aufzufordern, innerhalb einer Frist von zwei Wochen ein Gutachten abzugeben. Die Bezirksverwaltungsbehörde hat über das Ansuchen binnen einem Monat nach dessen Einlangen zu entscheiden.
+(3) Die Bewilligung ist zu verweigern, wenn keine Gründe im Sinne des Abs. 1 Z 4 vorliegen und somit eine unrichtige Behauptung nach Z 15 des Anhangs vorliegt.
 (4) Der Bewilligungsbescheid hat in seinem Spruch nachstehende Angaben zu enthalten:
 - 1. die zu veräußernden Waren nach Menge, Beschaffenheit und Verkaufswert;
-- 2. den genauen Standort des Ausverkaufes;
+- 2. den genauen Standort des Ausverkaufs;
 - 3. den Zeitraum, währenddessen der Ausverkauf stattfinden soll;
 - 4. den Grund, aus dem der Ausverkauf stattfinden soll.
+(5) Jede Ankündigung eines Ausverkaufs gemäß Abs. 1 hat insbesondere die Gründe des Ausverkaufs, den Zeitraum, währenddessen der Ausverkauf stattfinden soll, und eine allgemeine Bezeichnung der zum Verkauf gelangenden Waren zu enthalten. Diese Angaben müssen dem Bewilligungsbescheid entsprechen.
+(6) Die Ankündigung eines Ausverkaufs wegen eines Elementarereignisses ist vor Beginn des beabsichtigten Ausverkaufs bei der nach dem Standort des Ausverkaufs zuständigen Bezirksverwaltungsbehörde anzuzeigen. Bei der Anzeige sind die Angaben gemäß Abs. 1 Z 1 bis 3 samt Unterlagen für die Glaubhaftmachung der Gründe für das konkrete Elementarereignis, wie Hochwasser, Brand und dergleichen, beizubringen.
+(7) Stellt die Bezirksverwaltungsbehörde fest, dass die tatsächliche Ankündigung eines Ausverkaufs gemäß Abs. 1 oder 6 gegen die §§ 1, 1a oder 2 oder den Anhang verstößt, so hat sie, unbeschadet der Bestrafung, dem Gewerbetreibenden unverzüglich die Unterlassung jeder weiteren Ankündigung eines Ausverkaufs gemäß Abs. 1 oder 6 aufzutragen.
 
-## § 33d
-<!-- {"label":"§ 33d","id":"NOR12036010","since":"1992-04-01"} -->
+## § 33b
+<!-- {"label":"§ 33b","id":"NOR40152569","since":"2013-07-12","amended_by":"BGBl. I Nr. 112/2013"} -->
 
-§ 33d. (1) Jede Ankündigung des Ausverkaufes hat die Gründe des beschleunigten Verkaufes, den Zeitraum, währenddessen der Ausverkauf stattfinden soll, und eine allgemeine Bezeichnung der zum Verkauf gelangenden Waren zu enthalten. Diese Angaben müssen dem Bewilligungsbescheid entsprechen.
-(2) Nach Ablauf des im Bewilligungsbescheid angegebenen Verkaufszeitraumes ist jede Ankündigung eines Ausverkaufes zu unterlassen.
-(3) Während des im Bewilligungsbescheid angegebenen Verkaufszeitraumes ist der Verkauf der in der Ankündigung bezeichneten Waren nur in der im Bewilligungsbescheid angegebenen Menge gestattet. Jeder Nachschub von Waren dieser Gattungen ist verboten.
-(4) Hat die Bezirksverwaltungsbehörde eine Übertretung des Abs. 3 festgestellt, so hat sie, unbeschadet der Bestrafung, dem Gewerbetreibenden unverzüglich die Unterlassung jeder weiteren Ankündigung aufzutragen.
+§ 33b. (1) Wurde die Bewilligung zur Ankündigung wegen gänzlicher Auflassung des Geschäftes erteilt, so endigt mit dem Ablauf des im Bewilligungsbescheid angegebenen Verkaufszeitraumes die der Verkaufstätigkeit zugrundeliegende Gewerbeberechtigung bzw. das Recht zur Ausübung des der Verkaufstätigkeit zugrundeliegenden Gewerbes in der betreffenden weiteren Betriebsstätte. Der Inhaber dieser Gewerbeberechtigung sowie im Falle der Verpachtung des Gewerbes auch der Pächter dürfen während der nachfolgenden drei Jahre in der Gemeinde des bisherigen Standortes weder einen gleichartigen Gewerbebetrieb eröffnen noch sich an einem solchen in einer Weise beteiligen, dass ihnen hieraus ein Gewinn zufließen kann. Ist der Träger der Bewilligung eine eingetragene Personengesellschaft, so gilt das Verbot auch für die persönlich haftenden Gesellschafter. Ist der Träger der Bewilligung eine juristische Person, so gilt das Verbot auch für Personen mit einem maßgebenden Einfluss auf den Betrieb der Geschäfte der juristischen Person. Während dieses Zeitraumes dürfen sie sich auch nicht als persönlich haftende Gesellschafter oder Kommanditisten an einer eingetragenen Personengesellschaft beteiligen, die in der Gemeinde des bisherigen Standortes ein gleichartiges Gewerbe ausübt.
+(2) Die Bezirksverwaltungsbehörde kann Ausnahmen von Abs. 1 bewilligen, wenn eine nicht vom Einschreiter verschuldete Änderung der Umstände, die für die Auflassung des Gewerbebetriebes maßgebend war, eingetreten ist oder die Nichtbewilligung der Ausnahme eine schwerwiegende wirtschaftliche Beeinträchtigung des Einschreiters zur Folge hätte. Vor der Entscheidung über ein solches Ansuchen ist die nach dem Standort zuständige Landeskammer der Wirtschaftskammerorganisation aufzufordern, innerhalb einer Frist von vier Wochen ein Gutachten abzugeben.
+(3) Die Abs. 1 und 2 gelten sinngemäß auch dann, wenn jemand den Ausverkauf gemäß § 33a Abs. 1 ohne Bewilligung ankündigt. Die betreffende Gewerbeberechtigung endigt hierbei mit der tatsächlichen Beendigung der Ankündigung des Ausverkaufs; die Bezirksverwaltungsbehörde hat diese Endigung mit Bescheid festzustellen.
 
-## § 33e
-<!-- {"label":"§ 33e","id":"NOR12036011","since":"1992-04-01"} -->
+## § 33c
+<!-- {"label":"§ 33c","id":"NOR40152570","since":"2013-07-12","amended_by":"BGBl. I Nr. 112/2013"} -->
 
-§ 33e. (1) Wurde die Bewilligung zur Ankündigung wegen gänzlicher Auflassung des Geschäftes erteilt, so endigt mit dem Ablauf des im Bewilligungsbescheid angegebenen Verkaufszeitraumes die der Verkaufstätigkeit zugrunde liegende Gewerbeberechtigung bzw. das Recht zur Ausübung des der Verkaufstätigkeit zugrundeliegenden Gewerbes in der betreffenden weiteren Betriebsstätte. Der Inhaber dieser Gewerbeberechtigung sowie im Falle der Verpachtung des Gewerbes auch der Pächter dürfen während der nachfolgenden drei Jahre in der Gemeinde des bisherigen Standortes weder einen gleichartigen Gewerbebetrieb eröffnen oder pachten noch sich an einem solchen in einer Weise beteiligen, daß ihnen hieraus ein Gewinn zufließen kann. Ist der Träger der Bewilligung eine Personengesellschaft des Handelsrechtes oder eine eingetragene Erwerbsgesellschaft, so gilt das Verbot auch für die persönlich haftenden Gesellschafter. Ist der Träger der Bewilligung eine juristische Person, so gilt das Verbot auch für Personen mit einem maßgebenden Einfluß auf den Betrieb der Geschäfte der juristischen Person. Während dieses Zeitraumes dürfen sie sich auch nicht als persönlich haftende Gesellschafter oder Kommanditisten an einer Personengesellschaft des Handelsrechtes oder einer eingetragenen Erwerbsgesellschaft beteiligen, die in der Gemeinde des bisherigen Standortes ein gleichartiges Gewerbe ausübt oder dessen Ausübung einem Pächter überträgt.
-(2) Die Bezirksverwaltungsbehörde kann Ausnahmen von dem Verbot gemäß Abs. 1 bewilligen, wenn eine nicht vom Einschreiter verschuldete Änderung der Umstände, die für die Auflassung des Gewerbebetriebes maßgebend war, eingetreten ist, oder die Nichtbewilligung der Ausnahme eine schwerwiegende wirtschaftliche Beeinträchtigung des Einschreiters zur Folge hätte. Vor der Entscheidung über ein solches Ansuchen ist die nach dem Standort zuständige Landeskammer der gewerblichen Wirtschaft aufzufordern, innerhalb einer Frist von vier Wochen ein Gutachten abzugeben.
-(3) Die Abs. 1 und 2 gelten sinngemäß, wenn die Bewilligung wegen Auflassung einer bestimmten Warengattung erteilt worden ist.
-(4) Die Abs. 1 bis 3 gelten sinngemäß auch dann, wenn jemand den Ausverkauf ohne Bewilligung ankündigt. Die betreffende Gewerbeberechtigung endigt hiebei mit der tatsächlichen Beendigung der Ankündigung des Ausverkaufes; die Bezirksverwaltungsbehörde hat diese Endigung mit Bescheid festzustellen.
-
-## § 33f
-<!-- {"label":"§ 33f","id":"NOR40023670","since":"2002-01-01"} -->
-
-§ 33f. Wer den Bestimmungen der §§ 33b, 33d Abs. 1 bis 3 und 33e Abs. 1, 3 und 4 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 900 € zu bestrafen. Bei Übertretungen des § 33d Abs. 3 ist zusätzlich die Strafe des Verfalls der nachgeschobenen Waren auszusprechen.
+§ 33c. Wer den Bestimmungen der §§ 33a Abs. 1, 5 und 6 und 33b Abs. 1 und 3 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2900 € zu bestrafen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12036013","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+<!-- {"label":"§ 34","id":"NOR40152571","since":"2013-07-12","amended_by":"BGBl. I Nr. 112/2013"} -->
 
-**5. Allgemeine Bestimmungen zu den §§ 27 bis 33f**
+**5. Allgemeine Bestimmungen zu den §§ 27 bis 33c**
 § 34. (1) Den in diesem Abschnitt dem Täter angedrohten Strafen unterliegt auch, wer einen anderen zu der Handlung anstiftet oder wer ihm dazu Beihilfe leistet. § 19 ist entsprechend anzuwenden.
 (2) Eine Verwaltungsübertretung liegt nicht vor, wenn eine in den §§ 29 Abs. 2, 30 Abs. 2, 31 Abs. 3, 33 Abs. 1 und 33f bezeichnete Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
-(3) Wer den Vorschriften dieses Abschnittes zuwiderhandelt, kann unbeschadet der Strafverfolgung auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden. Der Anspruch kann nur im ordentlichen Rechtsweg geltend gemacht werden. Die §§ 14 bis 18 und 20 bis 26 sind entsprechend anzuwenden.
+(3) Wer den Vorschriften nach §§ 27, 28a, 29, 31 und den Verordnungen nach § 32 zuwiderhandelt, kann unbeschadet der Strafverfolgung auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden. Der Anspruch kann nur im ordentlichen Rechtsweg geltend gemacht werden. Die §§ 14 bis 18 und 20 bis 26 sind entsprechend anzuwenden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12033608","since":"1984-11-23"} -->
@@ -497,9 +479,10 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S 19, die Richtlinie 97/55/EG zur Änderung der Richtlinie 84/450/EWG über irreführende Werbung zwecks Einbeziehung der vergleichenden Werbung, ABl. Nr. L 290 vom 23. Oktober 1997, S 18, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, und die Richtlinie 99/34/EG zur Änderung der Richtlinie 85/374/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40146382","since":"2013-01-12","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40152572","since":"2013-07-12","amended_by":"BGBl. I Nr. 112/2013"} -->
 
 **Anhang**
+**Geschäftspraktiken, die unter allen Umständen als unlauter gelten**
 **Irreführende Geschäftspraktiken**
 - 1. Die unrichtige Behauptung eines Unternehmers, zu den Unterzeichnern eines Verhaltenskodex zu gehören.
 - 2. Die Verwendung von Gütezeichen, Qualitätskennzeichen oder Ähnlichem ohne die erforderliche Genehmigung.
@@ -510,7 +493,7 @@ Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschut
   - a. Weigerung, dem Umworbenen den beworbenen Artikel zu zeigen, oder
   - b. Weigerung, Bestellungen dafür anzunehmen oder innerhalb einer vertretbaren Zeit zu liefern, oder
   - c. Vorführung eines fehlerhaften Exemplars
-  - in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch“-Technik).
+in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch“-Technik).
 - 7. Die unrichtige Behauptung, dass das Produkt nur eine sehr begrenzte Zeit oder nur eine sehr begrenzte Zeit zu bestimmten Bedingungen verfügbar sein werde, um so den Verbraucher zu einer sofortigen Entscheidung zu verleiten, so dass er weder Zeit noch Gelegenheit hat, eine informierte Entscheidung zu treffen.
 - 8. Verbrauchern, mit denen das Unternehmen vor Abschluss des Geschäfts in einer Sprache kommuniziert hat, bei der es sich nicht um eine Amtssprache des Mitgliedstaats handelt, in dem das Unternehmen niedergelassen ist, wird eine nach Abschluss des Geschäfts zu erbringende Leistung zugesichert, diese Leistung anschließend aber nur in einer anderen Sprache erbracht, ohne dass der Verbraucher eindeutig hierüber aufgeklärt wird, bevor er das Geschäft tätigt.
 - 9. Die unrichtige Behauptung oder anderweitiges Herbeiführen des unrichtigen Eindrucks, ein Produkt könne rechtmäßig verkauft werden.
@@ -518,7 +501,7 @@ Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschut
 - 11. Redaktionelle Inhalte werden in Medien zu Zwecken der Verkaufsförderung eingesetzt und das Unternehmen hat diese Verkaufsförderung bezahlt, ohne dass dies aus dem Inhalt oder aus für den Verbraucher klar erkennbaren Bildern und Tönen eindeutig hervorgehen würde (als Information getarnte Werbung).
 - 12. Die unrichtige Behauptung über die Art und das Ausmaß der Gefahr für die persönliche Sicherheit des Umworbenen oder seiner Familie für den Fall, dass er das Produkt nicht kauft.
 - 13. Die Werbung für ein Produkt, das einem Produkt eines bestimmten Herstellers ähnlich ist, in einer Weise, die den Umworbenen absichtlich dazu verleitet, zu glauben, das Produkt sei von jenem Hersteller hergestellt worden, obwohl dies nicht der Fall ist.
-- 14. Einführung, Betrieb oder Förderung eines Schneeballsystems (§ 27) zur Verkaufsförderung, bei dem der Verbraucher die Möglichkeit vor Augen hat, eine Vergütung zu erzielen, die überwiegend durch das Einführen neuer Verbraucher in ein solches System und weniger durch den Verkauf oder Verbrauch von Produkten zu erzielen ist.
+- 14. Einführung, Betrieb oder Förderung eines Schneeballsystems zur Verkaufsförderung, bei dem der Verbraucher die Möglichkeit vor Augen hat, eine Vergütung zu erzielen, die überwiegend durch das Einführen neuer Verbraucher in ein solches System und weniger durch den Verkauf oder Verbrauch von Produkten zu erzielen ist.
 - 15. Die unrichtige Behauptung, der Unternehmer werde demnächst sein Geschäft aufgeben oder seine Geschäftsräume verlegen.
 - 16. Die unrichtige Behauptung, Produkte könnten die Gewinnchancen bei Glücksspielen erhöhen.
 - 17. Die unrichtige Behauptung, ein Produkt könne Krankheiten, Funktionsstörungen oder Missbildungen heilen.
@@ -538,4 +521,4 @@ Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschut
 - 30. Der ausdrückliche Hinweis gegenüber dem Verbraucher, dass Arbeitsplatz oder Lebensunterhalt des Unternehmers gefährdet sind, falls der Verbraucher das Produkt oder die Dienstleistung nicht erwirbt.
 - 31. Das Erwecken des unrichtigen Eindrucks, der Verbraucher habe bereits einen Preis gewonnen, werde einen Preis gewinnen oder werde durch eine bestimmte Handlung einen Preis oder einen sonstigen Vorteil gewinnen, obwohl
   - a) es in Wirklichkeit keinen Preis oder sonstigen Vorteil gibt, oder
-  - b) die Möglichkeit des Verbrauchers, Handlungen zur Inanspruchnahme des Preises oder eines sonstigen Vorteils vorzunehmen, von der Zahlung eines Betrags oder der Übernahme von Kosten über Post- oder Telefongebühren zum Standardtarif hinaus durch den Verbraucher abhängig gemacht wird.
+  - b) die Möglichkeit des Verbrauchers, Handlungen zur Inanspruchnahme des Preises oder eines sonstigen Vorteils vorzunehmen, von der Zahlung eines Betrags oder der Übernahme von Kosten durch den Verbraucher abhängig gemacht wird.
