@@ -752,9 +752,10 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (7) §§ 52 und 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit 1. Jänner 2010 in Kraft.
 
 ## § 80a
-<!-- {"label":"§ 80a","id":"NOR40113623","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 80a","id":"NOR40152814","since":"2013-07-12","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 80a. § 24 Abs. 3 und § 29a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+§ 80a. (1) § 24 Abs. 3 und § 29a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+(2) § 6 Abs. 2 und 3, § 7 Abs. 4, § 16 Abs. 1 und 3, § 16c Abs. 3, § 17 Abs. 2, § 23 Abs. 1, §§ 25, 26 Abs. 1 und 2, § 34 Abs. 2 lit. c, § 37 Abs. 4, § 48 Abs. 1 lit. c und Abs. 4, §§ 49, 50, 51 Abs. 1 bis 3, §§ 52, 53, 54 Abs. 1 und 2, § 55 Abs. 1 und 2, §§ 56, 58 Abs. 3, § 60 Abs. 2, § 65 Abs. 3, §§ 69, 71, 72, 77, die Überschrift des VIII. Abschnitts, §§ 77a und 81 Z 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 7a Abs. 1 lit. c und § 81 Z 2 und 4 in der bisher geltenden Fassung außer Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40022786","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
