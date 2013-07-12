@@ -317,11 +317,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Solche Kundmachungen können auch in anderen Gemeinden angeschlagen werden, sie sind jedenfalls anzuschlagen, wenn es die zuständige Bezirkshauptmannschaft, in Städten mit eigenem Statut der Landeshauptmann, anordnet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12013924","since":"1993-05-01"} -->
+<!-- {"label":"§ 27","id":"NOR40152560","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Ausfolgung von Abschriften an die Parteien**
 § 27. (1) Die Gemeinden haben den im Nationalrat vertretenen Parteien sowie anderen Parteien, die sich an der Wahlbewerbung beteiligen wollen, über Verlangen spätestens am ersten Tag der Auflegung des Wählerverzeichnisses Abschriften desselben gegen Ersatz der Kosten auszufolgen.
-(2) Die Antragsteller haben dieses Verlangen spätestens zwei Wochen vor der Auflegung des Wählerverzeichnisses zu stellen. Die Anmeldung verpflichtet zur Bezahlung von 50% der beiläufigen Herstellungskosten. Die restlichen Kosten sind beim Bezug der Abschriften zu entrichten.
+(2) Die Antragsteller haben dieses Verlangen spätestens zwei Tage vor der Auflegung des Wählerverzeichnisses zu stellen. Die Anmeldung verpflichtet zur Bezahlung von 50% der beiläufigen Herstellungskosten. Die restlichen Kosten sind beim Bezug der Abschriften zu entrichten.
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
 
 ## § 28
@@ -382,12 +382,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Desgleichen sind auch die Änderungen der Zahl der wahlberechtigten Personen, die sich durch das Einspruchs- und Berufungsverfahren ergeben, nach Abschluß des Wählerverzeichnisses der Landeswahlbehörde und von dieser unverzüglich der Bundeswahlbehörde zu berichten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40116252","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40152573","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Teilnahme an der Wahl**
 § 36. (1) An der Wahl nehmen nur Wahlberechtigte teil, deren Namen im abgeschlossenen Wählerverzeichnis enthalten sind.
 (2) Jeder Wahlberechtigte hat nur eine Stimme.
-(3) In Gemeinden mit mehr als 1 000 Einwohnern ist den Wahlberechtigten bis spätestens am dritten Tag vor dem Wahltag eine amtliche Wahlinformation im ortsüblichen Umfang zuzustellen, der zumindest der Familienname oder Nachname und Vorname des Wahlberechtigten, sein Geburtsjahr und seine Anschrift, der Wahlort (Wahlsprengel), die fortlaufende Zahl auf Grund seiner Eintragung in das Wählerverzeichnis, der Wahltag, die Wahlzeit und das Wahllokal zu entnehmen sein muß.
+(3) In Gemeinden mit mehr als 1 000 Einwohnern ist den Wahlberechtigten bis spätestens am 13. Tag vor dem Wahltag eine amtliche Wahlinformation im ortsüblichen Umfang zuzustellen, der zumindest der Familienname oder Nachname und Vorname des Wahlberechtigten, sein Geburtsjahr und seine Anschrift, der Wahlort (Wahlsprengel), die fortlaufende Zahl auf Grund seiner Eintragung in das Wählerverzeichnis, der Wahltag, die Wahlzeit und das Wahllokal zu entnehmen sein muß.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12013934","since":"1993-05-01"} -->
@@ -407,12 +407,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Fallen bei einem Wahlberechtigten nachträglich die Voraussetzungen für die Inanspruchnahme einer Wahlkarte aus Gründen des Abs. 2 weg, so hat er die Gemeinde, in deren Bereich er sich aufgehalten hat, rechtzeitig vor dem Wahltag zu verständigen, daß er auf einen Besuch durch eine gemäß § 73 eingerichtete besondere Wahlbehörde verzichtet.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40148866","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40152574","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Ausstellung der Wahlkarte**
 § 39. (1) Die Ausstellung der Wahlkarte ist bei der Gemeinde, von der der Wahlberechtigte in das Wählerverzeichnis eingetragen wurde, beginnend mit dem Tag der Wahlausschreibung schriftlich oder mündlich unter Angabe des Grundes gemäß § 38 Abs. 1 zu beantragen. Eine telefonische Beantragung ist nicht zulässig. Der Antrag kann schriftlich bis spätestens am vierten Tag vor dem Wahltag gestellt werden. Mündlich kann der Antrag bis spätestens am zweiten Tag vor dem Wahltag, 12.00 Uhr, gestellt werden. Ebenfalls bis zum letztgenannten Zeitpunkt kann ein Antrag schriftlich gestellt werden, wenn eine persönliche Übergabe der Wahlkarte an eine vom Antragsteller bevollmächtigte Person möglich ist. Im Ausland kann die Ausstellung und Ausfolgung der Wahlkarte auch im Weg einer österreichischen Vertretungsbehörde beantragt werden. Beim mündlich gestellten Antrag ist die Identität durch ein Dokument glaubhaft zu machen. Beim schriftlich gestellten Antrag kann die Identität, sofern der Antragsteller nicht amtsbekannt ist oder der Antrag im Fall einer elektronischen Einbringung nicht mit einer qualifizierten elektronischen Signatur versehen ist, auch auf andere Weise, insbesondere durch Angabe der Passnummer, durch Vorlage der Ablichtung eines amtlichen Lichtbildausweises oder einer anderen Urkunde glaubhaft gemacht werden. Die Gemeinde ist ermächtigt, die Passnummer im Weg einer Passbehörde und Lichtbildausweise oder andere Urkunden im Weg der für die Ausstellung dieser Dokumente zuständigen Behörde zu überprüfen. Im Fall des § 38 Abs. 2 hat der Antrag das ausdrückliche Ersuchen um den Besuch durch eine besondere Wahlbehörde gemäß § 73 Abs. 1 und die genaue Angabe der Räumlichkeiten, wo der Antragsteller den Besuch durch eine besondere Wahlbehörde erwartet, zu enthalten. Bei Personen, die sich in öffentlichem Gewahrsam befinden, hat der Antrag eine behördliche Bestätigung über die Unterbringung aufzuweisen.
 (2) Ein Wahlberechtigter mit Hauptwohnsitz im Ausland, der in die Wählerevidenz (§ 2a des Wählerevidenzgesetzes 1973) eingetragen ist, ist, sofern seine Wohnadresse in der Wählerevidenz erfasst ist, von der Gemeinde, von der er in die Wählerevidenz eingetragen wurde, umgehend nach Ausschreibung der Wahl des Nationalrats im Postweg über die Möglichkeit der Ausübung des Wahlrechts im Weg der Briefwahl zu verständigen. Hierbei ist er über die Möglichkeiten zur Antragstellung, gegebenenfalls auch über eine Antragstellung per Internet, in Kenntnis zu setzen. Die Verständigung kann per E-Mail erfolgen, wenn der Gemeinde eine E-Mail-Adresse bekannt ist. An Personen, die eine amtswegige Ausstellung der Wahlkarte gemäß § 2a Abs. 6 oder § 9 Abs. 4 des Wählerevidenzgesetzes 1973 beantragt haben, sind Wahlkarten zu übermitteln, sobald der Gemeinde die entsprechenden Vordrucke sowie die amtlichen Stimmzettel zur Verfügung stehen.
-(3) Die Wahlkarte ist als verschließbarer Briefumschlag herzustellen und hat die in der Anlage 3 ersichtlichen Aufdrucke zu tragen. Durch entsprechende technische Vorkehrungen ist sicherzustellen, dass die den Wahlberechtigten betreffenden persönlichen Daten, insbesondere dessen Unterschrift, vor Weiterleitung an die Bezirkswahlbehörde, durch eine verschließbare Lasche abgedeckt sind und dass es nach Verschließen der Wahlkarte durch entsprechende Perforation möglich ist, die persönlichen Daten des Wählers sowie dessen eidesstattliche Erklärung bei der Bezirkswahlbehörde sichtbar zu machen, ohne dass dadurch die Wahlkarte bereits geöffnet wird. Die Lasche hat entsprechend der technischen Beschaffenheit der Wahlkarte Aufdrucke mit Hinweisen zu ihrer Handhabung im Fall der Stimmabgabe mittels Briefwahl sowie zur Weiterleitung der Wahlkarte zu tragen. Bei Wahlkarten, die mittels automationsunterstützter Datenverarbeitung ausgestellt werden, genügt anstelle der Unterschrift des Bürgermeisters die Beisetzung seines Namens; eine Beglaubigung durch die Kanzlei ist nicht erforderlich. Die Wahlkarten-Formulare sind den für die Ausstellung der Wahlkarten zuständigen Behörden aufgrund einer regelmäßig durchzuführenden Bedarfserhebung in ausreichendem Maß zur Verfügung zu stellen.
+(3) Die Wahlkarte ist als verschließbarer Briefumschlag herzustellen und hat die in der Anlage 3 ersichtlichen Aufdrucke zu tragen. Durch entsprechende technische Vorkehrungen ist sicherzustellen, dass die den Wahlberechtigten betreffenden persönlichen Daten, insbesondere dessen Unterschrift, vor Weiterleitung an die Bezirkswahlbehörde, durch eine verschließbare Lasche abgedeckt sind und dass es nach Verschließen der Wahlkarte durch entsprechende Perforation möglich ist, die persönlichen Daten des Wählers sowie dessen eidesstattliche Erklärung bei der Bezirkswahlbehörde sichtbar zu machen, ohne dass dadurch die Wahlkarte bereits geöffnet wird. Die Lasche hat entsprechend der technischen Beschaffenheit der Wahlkarte Aufdrucke mit Hinweisen zu ihrer Handhabung im Fall der Stimmabgabe mittels Briefwahl sowie zur Weiterleitung der Wahlkarte zu tragen. Das Anbringen eines Barcodes durch die Gemeinde ist zulässig. Wahlkarten für Wahlberechtigte mit Hauptwohnsitz im Ausland sind in der entsprechenden Rubrik zu kennzeichnen. Bei Wahlkarten, die mittels automationsunterstützter Datenverarbeitung ausgestellt werden, genügt anstelle der Unterschrift des Bürgermeisters die Beisetzung seines Namens; eine Beglaubigung durch die Kanzlei ist nicht erforderlich. Die Wahlkarten-Formulare sind den für die Ausstellung der Wahlkarten zuständigen Behörden aufgrund einer regelmäßig durchzuführenden Bedarfserhebung in ausreichendem Maß zur Verfügung zu stellen.
 (4) Wird dem Antrag auf Ausstellung einer Wahlkarte stattgegeben, so sind neben der Wahlkarte auch ein amtlicher Stimmzettel und ein verschließbares Wahlkuvert, auf dem die Nummer des Landeswahlkreises aufgedruckt ist, auszufolgen. Letztere sind in den im Abs. 3 genannten Briefumschlag zu legen. Der Briefumschlag ist dem Antragsteller auszufolgen. Der Antragsteller hat den Briefumschlag bis zur Stimmabgabe sorgfältig zu verwahren. Mit dem Briefumschlag sind auch eine Aufstellung gemäß § 49 Abs. 8 sowie eine Aufstellung gemäß § 106 Abs. 7 auszufolgen. Im Fall einer postalischen Versendung ist das Kuvert, in dem sich die Wahlkarte befindet, mit dem Vermerk „Wahlkarte für die Nationalratswahl XXXX“ zu kennzeichnen.
 (5) Für die Ausfolgung oder die Übermittlung beantragter Wahlkarten gilt:
 - 1. Im Fall der persönlichen Ausfolgung einer Wahlkarte hat der Antragsteller eine Übernahmebestätigung zu unterschreiben. Ist der Antragsteller hierzu nicht in der Lage, so ist hierüber ein Aktenvermerk aufzunehmen.
@@ -500,10 +500,10 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 47. Wenn ein Bewerber verzichtet, stirbt, die Wählbarkeit verliert, wegen Mangels der Wählbarkeit oder der schriftlichen Erklärung (§ 43 Abs. 2) gestrichen wird, so kann die Partei ihre jeweilige Landesparteiliste oder Regionalparteiliste durch Nennung eines anderen Bewerbers ergänzen oder die fehlende Erklärung nachbringen. Ergänzungsvorschläge für Parteilisten, die nur der Unterschrift des zustellungsbevollmächtigten Vertreters der Partei bedürfen, sowie die Erklärung müssen jedoch spätestens am fünfundfünfzigsten Tag vor dem Wahltag bis 17 Uhr bei der Landeswahlbehörde einlangen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40148870","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 48","id":"NOR40152575","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Landeswahlvorschläge mit gleichen Wahlwerbern**
-§ 48. (1) Weisen mehrere Landeswahlvorschläge im gleichen Landeswahlkreis den Namen desselben Wahlwerbers auf, so ist dieser von der Landeswahlbehörde aufzufordern, binnen acht Tagen, spätestens jedoch am fünfundfünfzigsten Tag vor dem Wahltag, zu erklären, für welchen der Wahlvorschläge er sich entscheidet. Auf allen anderen Landeswahlvorschlägen wird er gestrichen. Wenn er sich in der vorhergesehenen Frist nicht erklärt, ist er auf dem als ersten eingelangten Landeswahlvorschlag, der seinen Namen trug, zu belassen.
+§ 48. (1) Weisen mehrere Landeswahlvorschläge im gleichen Landeswahlkreis den Namen desselben Wahlwerbers auf, so ist dieser von der Landeswahlbehörde aufzufordern, binnen acht Tagen, spätestens jedoch am fünfundfünfzigsten Tag vor dem Wahltag, zu erklären, für welchen der Wahlvorschläge er sich entscheidet. Auf allen anderen Landeswahlvorschlägen wird er gestrichen. Wenn er sich in der vorgesehenen Frist nicht erklärt, ist er auf dem als ersten eingelangten Landeswahlvorschlag, der seinen Namen trug, zu belassen.
 (2) Weisen Landeswahlvorschläge in zwei oder mehreren Landeswahlkreisen den Namen desselben Bewerbers auf, so ist das Einvernehmen zwischen den betroffenen Landeswahlbehörden herzustellen und sinngemäß nach Abs. 1 vorzugehen. Gelingt ein Einvernehmen nicht, so entscheidet die Bundeswahlbehörde. Die gefällte Entscheidung ist von der Bundeswahlbehörde den betroffenen Landeswahlbehörden bis spätestens am zweiundfünfzigsten Tag vor dem Wahltag bekanntzugeben und ist für die Landeswahlbehörden verbindlich.
 
 ## § 49
@@ -534,7 +534,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 51. Wird ein Landeswahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 43 Abs. 4) zurückzuerstatten.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40136996","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 52","id":"NOR40152576","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **IV. HAUPTSTÜCK**
 **Abstimmungsverfahren**
@@ -542,7 +542,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 **Wahlort und Wahlzeit**
 **Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden, in Wien des Magistrates**
 § 52. (1) Jede Gemeinde ist Wahlort.
-(2) Außerhalb Wiens bestimmen die Gemeindewahlbehörden, ob eine Gemeinde gemäß § 53 in Wahlsprengel einzuteilen ist. Die Gemeindewahlbehörden, in Wien der Magistrat, setzen die Wahlsprengel fest und bestimmen nach Maßgabe der folgenden Vorschriften auch die zugehörigen Wahllokale, die im § 58 Abs. 1 vorgesehenen Verbotszonen und die Wahlzeit. Das Ende der Wahlzeit darf nicht später als auf 17.00 Uhr festgelegt werden. Die Wahlsprengel, Wahllokale, Verbotszonen und die Wahlzeit sind spätestens am einundzwanzigsten Tag vor dem Wahltag festzusetzen.
+(2) Außerhalb Wiens bestimmen die Gemeindewahlbehörden, ob eine Gemeinde gemäß § 53 in Wahlsprengel einzuteilen ist. Die Gemeindewahlbehörden, in Wien der Magistrat, setzen die Wahlsprengel fest und bestimmen nach Maßgabe der folgenden Vorschriften auch die zugehörigen Wahllokale, die im § 58 Abs. 1 vorgesehenen Verbotszonen und die Wahlzeit. Das Ende der Wahlzeit darf nicht später als auf 17.00 Uhr festgelegt werden. Die Wahlsprengel, Wahllokale, Verbotszonen und die Wahlzeit sind spätestens am dreißigsten Tag vor dem Wahltag festzusetzen.
 (3) Die getroffenen Verfügungen sind von der Gemeinde unverzüglich ortsüblich, jedenfalls aber auch durch Anschlag am Gebäude des Wahllokals kundzumachen. In der Kundmachung ist auch an das im § 58 ausgesprochene Verbot der Wahlwerbung, der Ansammlungen und des Waffentragens zu erinnern und darauf hinzuweisen, dass Übertretungen dieser Verbote bestraft werden.
 (4) Die Gemeindewahlbehörden, in Wien der Magistrat, haben zugleich mit der Festsetzung der besonderen Wahlsprengel auch zu bestimmen, wie viele besondere Wahlbehörden gemäß § 73 eingerichtet werden. Diese Verfügung ist ortsüblich kundzumachen.
 (5) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Gemeindebezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte Wähler sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
@@ -637,10 +637,10 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Den Anordnungen des Wahlleiters ist von jedermann unbedingt Folge zu leisten. Die Nichtbefolgung der Anordnungen ist eine Verwaltungsübertretung und wird von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen geahndet.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12013960","since":"1993-05-01"} -->
+<!-- {"label":"§ 63","id":"NOR40152577","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Beginn der Wahlhandlung**
-§ 63. (1) Am Tag der Wahl zur festgesetzten Stunde und in dem dazu bestimmten Wahllokal wird die Wahlhandlung durch den Wahlleiter eingeleitet, der der Wahlbehörde das Wählerverzeichnis nebst dem vorbereiteten Abstimmungsverzeichnis (Muster Anlage 5), die Wahlkuverts und die amtlichen Stimmzettel (§§ 75, 76) übergibt und ihr die Bestimmungen der §§ 17 und 18 über die Beschlußfähigkeit der Wahlbehörde vorhält. Der Wahlleiter hat der Wahlbehörde die Anzahl der gegen Empfangsbestätigung (§ 75 Abs. 3) übernommenen amtlichen Stimmzettel (§§ 75, 76) bekanntzugeben, vor der Wahlbehörde diese Anzahl zu überprüfen und das Ergebnis in der Niederschrift festzuhalten.
+§ 63. (1) Am Tag der Wahl zur festgesetzten Stunde und in dem dazu bestimmten Wahllokal wird die Wahlhandlung durch den Wahlleiter eingeleitet, der der Wahlbehörde das Wählerverzeichnis nebst dem vorbereiteten Abstimmungsverzeichnis (Muster Anlage 5) und allenfalls einem elektronisch geführten Abstimmungsverzeichnis (§ 68 Abs. 5), die Wahlkuverts und die amtlichen Stimmzettel (§§ 75, 76) übergibt und ihr die Bestimmungen der §§ 17 und 18 über die Beschlussfähigkeit der Wahlbehörde zur Kenntnis bringt. Der Wahlleiter hat der Wahlbehörde die Anzahl der gegen Empfangsbestätigung (§ 75 Abs. 3) übernommenen amtlichen Stimmzettel (§§ 75, 76) bekanntzugeben, vor der Wahlbehörde diese Anzahl zu überprüfen und das Ergebnis in der Niederschrift festzuhalten.
 (2) Unmittelbar vor Beginn der Abstimmung hat sich die Wahlbehörde zu überzeugen, daß die zum Hineinlegen der Stimmzettel bestimmte Wahlurne leer ist.
 (3) Die Abstimmung beginnt damit, daß die Mitglieder der Wahlbehörde, ihre etwaigen Hilfskräfte, die Vertrauenspersonen und die Wahlzeugen ihre Stimme abgeben. Soweit sie im Wählerverzeichnis eines anderen Wahlsprengels eingetragen sind, können sie ihr Wahlrecht vor der Wahlbehörde, bei der sie Dienst verrichten, nur auf Grund einer Wahlkarte ausüben. Im übrigen gelten für die Ausübung der Wahl durch Wahlkartenwähler die Bestimmungen der §§ 68 und 70.
 
@@ -678,19 +678,26 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Besitzt der Wähler eine Urkunde oder Bescheinigung der in Abs. 2 bezeichneten Art nicht, so ist er dennoch zur Abstimmung zuzulassen, wenn er der Mehrheit der Mitglieder der Wahlbehörde persönlich bekannt ist und kein Einspruch gemäß § 71 Abs. 1 erhoben wird. Dieser Umstand ist in der Niederschrift über den Wahlvorgang ausdrücklich zu vermerken.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40088051","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 68","id":"NOR40152578","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Stimmabgabe**
 § 68. (1) Der Wähler hat sich zuerst entsprechend auszuweisen (§§ 67 und 70 Abs. 1). Ist er im Wählerverzeichnis eingetragen, so hat ihm der Wahlleiter das leere Wahlkuvert und den amtlichen Stimmzettel zu übergeben. Dem Wahlkartenwähler hat der Wahlleiter nach Öffnung des ihm von diesem zu übergebenden Briefumschlages (§ 39 Abs. 4) den inliegenden amtlichen Stimmzettel samt dem verschließbaren Wahlkuvert auszuhändigen. Dem Wahlkartenwähler aus dem eigenen Regionalwahlkreis hat der Wahlleiter anstelle des entnommenen verschließbaren Wahlkuverts das leere Wahlkuvert zu übergeben. Das verschließbare Wahlkuvert hat der Wahlleiter zu vernichten. Der Wahlleiter hat jeden Wahlkartenwähler ausdrücklich darauf aufmerksam zu machen, daß zur Stimmabgabe der bereits bei der Ausstellung der Wahlkarte ausgefolgte Stimmzettel zu verwenden ist. Hat jedoch ein Wahlkartenwähler diesen Stimmzettel nicht mehr zur Verfügung, so ist ihm, wenn seine Wahlkarte die Bezeichnung des Regionalwahlkreises aufweist, in der auch der Wahlort liegt, ein amtlicher Stimmzettel des Regionalwahlkreises (§ 75), wenn es sich aber um einen Wahlkartenwähler aus einem anderen Regionalwahlkreis handelt, ein leerer amtlicher Stimmzettel auszufolgen (§ 76). Auf den leeren amtlichen Stimmzettel hat der Wahlleiter, bevor er ihn dem Wähler übergibt, die Nummer des Landeswahlkreises und den Buchstaben des Regionalwahlkreises einzusetzen, die auf der Wahlkarte eingetragen sind. Hat ein Wahlkartenwähler aus einem anderen Regionalwahlkreis nicht mehr das verschließbare Wahlkuvert zur Verfügung, so ist ihm ein neues verschließbares Wahlkuvert seines Landeswahlkreises auszufolgen.
 (2) Der Wahlleiter hat den Wähler anzuweisen, sich in die Wahlzelle zu begeben. Dort füllt der Wähler den amtlichen Stimmzettel aus, legt ihn in das Kuvert, tritt aus der Wahlzelle und übergibt das Kuvert dem Wahlleiter. Dieser legt das Wahlkuvert ungeöffnet in die Wahlurne. Falls das Wahlkuvert von einem Wahlkartenwähler stammt, der nicht in einer Gemeinde des Regionalwahlkreises als wahlberechtigt eingetragen ist, hat dieser das Wahlkuvert, bevor er es dem Wahlleiter übergibt, zu verschließen.
 (3) Ist dem Wähler bei der Ausfüllung des amtlichen Stimmzettels ein Fehler unterlaufen, so ist ihm auf sein Verlangen ein weiterer Stimmzettel auszufolgen; hierbei findet Abs. 1 sinngemäß Anwendung. Der Wähler hat den ihm zuerst ausgehändigten amtlichen Stimmzettel vor der Wahlbehörde durch Zerreißen unbrauchbar zu machen und zwecks Wahrung des Wahlgeheimnisses mit sich zu nehmen.
 (4) Die Aushändigung eines weiteren amtlichen Stimmzettels ist in jedem Fall im Abstimmungsverzeichnis festzuhalten.
+(5) Die Verwendung eines elektronisch geführten Abstimmungsverzeichnisses ist mit folgenden Maßgaben zulässig:
+- 1. Der Aufbau eines elektronisch geführten Abstimmungsverzeichnisses hat dem Abstimmungsverzeichnis gemäß Muster Anlage 5 zu entsprechen.
+- 2. Die Daten der Wahlberechtigten dürfen ausschließlich auf einem externen Datenträger gespeichert werden, der nach Abschluss des Wahlvorganges zu vernichten ist.
+- 3. Sobald eine Seite des elektronisch geführten Abstimmungsverzeichnisses vollständig ausgefüllt ist, ist ein Papierausdruck dieser Seite zu erstellen.
+- 4. Die ausgedruckten Seiten des elektronisch geführten Abstimmungsverzeichnisses bilden das der Niederschrift anzuschließende Abstimmungsverzeichnis.
+- 5. Den Mitgliedern der Wahlbehörde, den Vertrauenspersonen, den Wahlzeugen sowie den akkreditierten Personen gemäß § 20a Abs. 3 ist jederzeit Einsicht in das elektronisch geführte Abstimmungsverzeichnis zu gewähren.
+- 6. Bei Ausfall einer der das elektronisch geführte Abstimmungsverzeichnis unterstützenden EDV-Komponenten ist die Wahlhandlung zu unterbrechen. Die nicht auf zuvor erstellten Ausdrucken aufscheinenden Namen der Wahlberechtigten sind anhand des Wählerverzeichnisses zu rekonstruieren und in ein Abstimmungsverzeichnis in Papierform (Muster Anlage 5) einzutragen. Danach ist die Wahlhandlung ohne Heranziehung des elektronisch geführten Abstimmungsverzeichnisses fortzusetzen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40088052","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 69","id":"NOR40152579","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Vermerke im Abstimmungsverzeichnis und im Wählerverzeichnis durch die Wahlbehörde**
-§ 69. (1) Der Name des Wählers, der seine Stimme abgibt, wird von einem Beisitzer in das Abstimmungsverzeichnis unter fortlaufender Zahl und unter Beisetzung der fortlaufenden Zahl des Wählerverzeichnisses eingetragen. Gleichzeitig wird sein Name von einem zweiten Beisitzer im Wählerverzeichnis abgestrichen.
+§ 69. (1) Der Name des Wählers, der seine Stimme abgibt, wird von einem Beisitzer in das Abstimmungsverzeichnis unter fortlaufender Zahl und unter Beisetzung der fortlaufenden Zahl des Wählerverzeichnisses eingetragen oder dementsprechend in einem elektronischen geführten Abstimmungsverzeichnis erfasst. Gleichzeitig wird sein Name von einem zweiten Beisitzer im Wählerverzeichnis abgestrichen.
 (2) Die fortlaufende Zahl des Abstimmungsverzeichnisses wird von dem zweiten Beisitzer in der Rubrik „Abgegebene Stimme“ des Wählerverzeichnisses an entsprechender Stelle (männliche, weibliche Wahlberechtigte) vermerkt.
 
 ## § 70
@@ -735,21 +742,21 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 74. Um den in gerichtlichen Gefangenenhäusern, Strafvollzugsanstalten, im Maßnahmenvollzug oder in Hafträumen Untergebrachten die Ausübung des Wahlrechts zu erleichtern, kann die Gemeindewahlbehörde, in Wien der Magistrat, für den örtlichen Unterbringungsbereich einen oder mehrere besondere Wahlsprengel errichten. Im übrigen sind die Bestimmungen für die Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten (§ 72) sinngemäß zu beachten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40148874","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 75","id":"NOR40152580","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **5. Abschnitt**
 **Amtlicher Stimmzettel**
 **Amtliche Stimmzettel des Landeswahlkreises**
-§ 75. (1) Die amtlichen Stimmzettel für die Regionalwahlkreise des Landeswahlkreises haben für jede wahlwerbende Partei eine gleichgroße Spalte vorzusehen. Sie hat die Listennummer, einen Kreis, die Parteibezeichnung einschließlich der allfälligen Kurzbezeichnung, jeweils darunter einen freien Raum zur Eintragung jeweils eines Bewerbers auf der Bundesparteiliste der gewählten Partei und eines Bewerbers auf der Landesparteiliste der gewählten Partei sowie Bewerberrubriken in der Reihenfolge der Regionalparteiliste mit Kreisen und arabischen Ziffern unter Angabe von Familiennamen oder Nachnamen, Vornamen und Geburtsjahr, im Übrigen aber unter Berücksichtigung der gemäß § 49 erfolgten Veröffentlichung die aus dem Muster Anlage 6 ersichtlichen Angaben zu enthalten. In gleicher Weise sind Stimmzettel-Schablonen (§ 66 Abs. 1) herzustellen. Die amtlichen Stimmzettel und die Stimmzettel-Schablonen dürfen nur auf Anordnung der Landeswahlbehörde und erst nach Einlangen der Mitteilung der Bundeswahlbehörde gemäß § 106 Abs. 6 hergestellt werden.
+§ 75. (1) Die amtlichen Stimmzettel für die Regionalwahlkreise des Landeswahlkreises haben für jede wahlwerbende Partei eine gleichgroße Spalte vorzusehen. Sie hat die Listennummer, einen Kreis, die Parteibezeichnung einschließlich der allfälligen Kurzbezeichnung, jeweils darunter freie Felder zur Eintragung des Namens oder der Reihungsnummer eines Bewerbers auf der jeweiligen Bundesparteiliste der gewählten Partei und eines Bewerbers auf der jeweiligen Landesparteiliste der gewählten Partei sowie Bewerberrubriken in der Reihenfolge der Regionalparteiliste mit Kreisen und arabischen Ziffern unter Angabe von Familiennamen oder Nachnamen, Vornamen und Geburtsjahr, im Übrigen aber unter Berücksichtigung der gemäß § 49 erfolgten Veröffentlichung die aus dem Muster Anlage 6 ersichtlichen Angaben zu enthalten. In gleicher Weise sind Stimmzettel-Schablonen (§ 66 Abs. 1) herzustellen. Die amtlichen Stimmzettel und die Stimmzettel-Schablonen dürfen nur auf Anordnung der Landeswahlbehörde und erst nach Einlangen der Mitteilung der Bundeswahlbehörde gemäß § 106 Abs. 6 hergestellt werden.
 (2) Die Größe der amtlichen Stimmzettel des Landeswahlkreises hat sich nach der Anzahl der im Landeswahlkreis zu berücksichtigenden Listennummern und nach der Anzahl der Regionalbewerber der Parteien zu richten. Das Ausmaß hat zumindest dem Format DIN A3 zu entsprechen. Es sind für alle Parteibezeichnungen die gleiche Größe der Rechtecke und der Druckbuchstaben, für die allfälligen Kurzbezeichnungen einheitlich größtmögliche Druckbuchstaben zu verwenden. Bei mehr als dreizeiligen Parteibezeichnungen kann die Größe der Druckbuchstaben dem zur Verfügung stehenden Raum entsprechend angepaßt werden. Das Wort „Liste“ ist klein zu drucken, für die Listennummern können einheitlich größere Ziffern verwendet werden. Die Farbe aller Aufdrucke hat ausschließlich schwarz zu sein. Die Trennungslinien der Rechtecke und die Kreise haben in gleicher Stärke ausgeführt zu werden. Bei jenen wahlwerbenden Parteien, für die die Bundeswahlbehörde keinen Bundeswahlvorschlag veröffentlicht hat, ist das für die Vergabe von Vorzugsstimmen für die Bundesparteiliste vorgesehene Feld mit einer Schraffierung zu versehen.
 (3) Die amtlichen Stimmzettel des Landeswahlkreises sind durch die Landeswahlbehörde den Sprengelwahlbehörden in Wien unmittelbar, den Gemeinde- und Sprengelwahlbehörden außerhalb Wiens über die Bezirkshauptmannschaft und Gemeinden, bei Städten mit eigenem Statut über diese, entsprechend der endgültigen Zahl der Wahlberechtigten im Bereich der Wahlbehörde, zuzüglich einer Reserve von 15% zu übermitteln. Eine weitere Reserve von 5% ist den Bezirksverwaltungsbehörden für einen allfälligen zusätzlichen Bedarf der Wahlbehörden am Wahltag zur Verfügung zu stellen. Die amtlichen Stimmzettel des Landeswahlkreises sind jeweils gegen eine Empfangsbestätigung in zweifacher Ausfertigung auszufolgen; hierbei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
 (4) Die Kosten der Herstellung des amtlichen Stimmzettels und der Stimmzettel-Schablone (§ 66 Abs. 1) sind vom Bund zu tragen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40148875","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 76","id":"NOR40152581","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Leerer amtlicher Stimmzettel**
-§ 76. (1) Der leere amtliche Stimmzettel hat Rubriken, in die der Wähler die Parteibezeichnung (Kurzbezeichnung) und jeweils einen Bewerber der Bundesparteiliste, der Landesparteiliste und der Regionalparteiliste der von ihm gewählten Partei eintragen kann, sowie die aus dem Muster Anlage 7 ersichtlichen Angaben zu enthalten. Der leere amtliche Stimmzettel darf nur auf Anordnung der Bundeswahlbehörde hergestellt werden.
+§ 76. (1) Der leere amtliche Stimmzettel hat Rubriken, in die der Wähler die Parteibezeichnung (Kurzbezeichnung) und jeweils den Namen oder die Reihungsnummer eines Bewerbers der jeweiligen Bundesparteiliste, der jeweiligen Landesparteiliste und der jeweiligen Regionalparteiliste der von ihm gewählten Partei eintragen kann, sowie die aus dem Muster Anlage 7 ersichtlichen Angaben zu enthalten. Der leere amtliche Stimmzettel darf nur auf Anordnung der Bundeswahlbehörde hergestellt werden.
 (2) Das Ausmaß des leeren amtlichen Stimmzettels hat ungefähr dem Format DIN A5 zu entsprechen.
 (3) Leere amtliche Stimmzettel sind den Gemeinde- und Sprengelwahlbehörden über die Bezirkshauptmannschaften und Gemeinden, bei Städten mit eigenem Statut über diese, in der erforderlichen Anzahl zu übermitteln. § 75 Abs. 3 letzter Satz gilt sinngemäß. Weitere leere amtliche Stimmzettel sind dem Bundesministerium für europäische und internationale Angelegenheiten zur Weitergabe an die österreichischen Vertretungsbehörden zu übermitteln, damit diese leere amtliche Stimmzettel gegebenenfalls ausfolgen können, wenn Wahlkartenwählern der amtliche Stimmzettel abhanden gekommen oder unbrauchbar geworden ist.
 
@@ -771,11 +778,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Der Stimmzettel ist aber auch dann gültig ausgefüllt, wenn der Wille des Wählers auf andere Weise, zum Beispiel durch Anhaken, Unterstreichen, sonstige entsprechende Kennzeichnung einer wahlwerbenden Partei, durch Durchstreichen der übrigen wahlwerbenden Parteien oder durch Bezeichnung mindestens eines Bewerbers einer Parteiliste (§ 79) eindeutig zu erkennen ist.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40148876","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 79","id":"NOR40152582","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Vergabe von Vorzugsstimmen**
 § 79. (1) Der Wähler kann jeweils eine Vorzugsstimme für einen Bewerber der Bundesparteiliste, der Landesparteiliste und der Regionalparteiliste der von ihm gewählten Partei vergeben.
-(2) Eine Vorzugsstimme für einen Bewerber der Bundesparteiliste kann der Wähler durch die Eintragung des Namens des Bewerbers in dem auf dem amtlichen Stimmzettel hierfür vorgesehenen Feld vergeben. Eine Vorzugsstimme für einen Bewerber der Landesparteiliste kann der Wähler durch die Eintragung des Namens des Bewerbers in dem auf dem amtlichen Stimmzettel hierfür vorgesehenen Feld vergeben. Die Eintragung ist gültig, wenn aus ihr eindeutig hervorgeht, welchen Bewerber der gewählten Partei der Wähler bezeichnen wollte. Dies ist insbesondere dann der Fall, wenn die Eintragung mindestens den Familiennamen oder Nachnamen des Bewerbers oder bei Bewerbern derselben Bundesparteiliste oder derselben Landesparteiliste mit gleichen Namen ein entsprechendes Unterscheidungsmerkmal (zum Beispiel Angabe der Reihungsziffern in der Bundesparteiliste oder in der Landesparteiliste, des Vornamens, Geburtsjahres, Berufes oder der Adresse) enthält.
+(2) Eine Vorzugsstimme für einen Bewerber der Bundesparteiliste kann der Wähler durch die Eintragung des Namens oder der Reihungsnummer des Bewerbers der jeweiligen Bundesparteiliste in dem auf dem amtlichen Stimmzettel hierfür vorgesehenen Feld vergeben. Eine Vorzugsstimme für einen Bewerber der Landesparteiliste kann der Wähler durch die Eintragung des Namens oder der Reihungsnummer des Bewerbers der jeweiligen Landesparteiliste in dem auf dem amtlichen Stimmzettel hierfür vorgesehenen Feld vergeben. Die Eintragung ist gültig, wenn aus ihr eindeutig hervorgeht, welchen Bewerber der gewählten Partei der Wähler bezeichnen wollte. Dies ist insbesondere dann der Fall, wenn die Eintragung mindestens den Familiennamen oder Nachnamen des Bewerbers oder die Reihungsnummer der jeweiligen Bundesparteiliste oder der jeweiligen Landesparteiliste oder bei Bewerbern derselben Bundesparteiliste oder derselben Landesparteiliste mit gleichen Namen jedenfalls die Reihungsnummer enthält.
 (3) Eine Vorzugsstimme für einen Regionalbewerber kann der Wähler vergeben, indem er in einem auf dem amtlichen Stimmzettel hierfür vorgesehenen Kreis links von dem Namen des Regionalbewerbers der wahlwerbenden Partei ein liegendes Kreuz oder ein anderes Zeichen mit Kugelschreiber, Farbstift, Bleistift oder dergleichen anbringt, aus dem unzweideutig hervorgeht, dass er für den in derselben Zeile angeführten Regionalbewerber eine Vorzugsstimme vergeben will.
 (4) Die Vorzugsstimme für einen Regionalbewerber ist auch dann gültig, wenn der Wille des Wählers auf andere Weise, zum Beispiel durch Anhaken, Unterstreichen, sonstige entsprechende Kennzeichnung eines Regionalbewerbers oder durch Durchstreichen der übrigen Regionalbewerber eindeutig zu erkennen ist.
 (5) Die Bezeichnung eines Bewerbers durch den Wähler gilt als nicht beigesetzt, wenn mehrere Bewerber bezeichnet wurden oder der Bewerber einer Parteiliste, der nicht Bewerber der vom Wähler gewählten Partei ist.
@@ -791,7 +798,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Sonstige nichtamtliche Stimmzettel, die sich neben einem gültig ausgefüllten amtlichen Stimmzettel im Wahlkuvert befinden, beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40148877","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 81","id":"NOR40152583","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Ungültige Stimmzettel**
 § 81. (1) Der Stimmzettel ist ungültig, wenn
@@ -801,19 +808,19 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 - 4. zwei oder mehrere Parteien angezeichnet wurden, oder
 - 5. eine Liste angezeichnet wurde, die nur eine Listennummer, aber keine Parteibezeichnung enthält (§ 49 Abs. 5), oder
 - 6. nur ein Bewerber bezeichnet wurde, der nicht Bewerber der in der gleichen Spalte angeführten Partei ist, oder
-- 7. nur ein Bewerber in ein Feld eingetragen wurde, das zu einer Landesparteiliste oder zu einer Bundesparteiliste gehört, in dem der Name des Bewerbers auf dem entsprechenden Wahlvorschlag nicht veröffentlicht worden ist, oder
+- 7. nur der Name oder die Reihungsnummer eines Bewerbers in ein Feld eingetragen wurde, das zu einer Landesparteiliste oder zu einer Bundesparteiliste gehört, in der der Name oder die Reihungsnummer des Bewerbers auf dem entsprechenden Wahlvorschlag nicht veröffentlicht worden ist, oder
 - 8. aus dem vom Wähler angebrachten Zeichen oder der sonstigen Kennzeichnung nicht unzweideutig hervorgeht, welche Partei er wählen wollte.
 (2) Leere Wahlkuverts zählen als ungültige Stimmzettel. Enthält ein Wahlkuvert mehrere Stimmzettel, die auf verschiedene Parteien lauten, so zählen sie, wenn sich ihre Ungültigkeit nicht schon aus anderen Gründen ergibt, als ein ungültiger Stimmzettel.
 (3) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzetteln außer zur Kennzeichnung der wahlwerbenden Partei oder der Bezeichnung eines Bewerbers angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hierdurch nicht einer der vorangeführten Ungültigkeitsgründe ergibt. Im Wahlkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40148878","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 82","id":"NOR40152584","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **7. Abschnitt**
 **Gültigkeit und Ungültigkeit des leeren amtlichen Stimmzettels**
 **Gültige Ausfüllung**
 § 82. (1) Der leere amtliche Stimmzettel ist dann gültig ausgefüllt, wenn aus ihm eindeutig zu erkennen ist, welche Partei der Wahlkartenwähler wählen wollte. Dies ist insbesondere der Fall, wenn der Wähler die Parteibezeichnung oder die Kurzbezeichnung einer Partei anführt, die in dem Landeswahlkreis, in welchem er in das Wählerverzeichnis einer Gemeinde eingetragen ist, veröffentlicht wurde.
-(2) Der Wahlkartenwähler kann auf dem ihm ausgefolgten leeren amtlichen Stimmzettel durch Eintragung des Namens eines Bewerbers auf der Bundesparteiliste, eines Bewerbers auf der Landesparteiliste und eines Bewerbers auf der Regionalparteiliste der von ihm ausgewählten Partei jeweils eine Vorzugsstimme gültig vergeben.
+(2) Der Wahlkartenwähler kann auf dem ihm ausgefolgten leeren amtlichen Stimmzettel durch Eintragung des Namens oder der Reihungsnummer eines Bewerbers auf der jeweiligen Bundesparteiliste, eines Bewerbers auf der jeweiligen Landesparteiliste und eines Bewerbers auf der jeweiligen Regionalparteiliste der von ihm gewählten Partei jeweils eine Vorzugsstimme gültig vergeben.
 (3) Die Vorschriften der §§ 78 bis 80 gelten sinngemäß.
 
 ## § 83
@@ -1156,14 +1163,14 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (4) Gibt die Überprüfung keinen Anlaß zur Richtigstellung der Ermittlungen, so hat die Bundeswahlbehörde den Einspruch abzuweisen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40129370","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 111","id":"NOR40152585","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **5. Abschnitt**
 **Nicht gewählte Bewerber**
 **Berufung, Ablehnung, Streichung**
 § 111. (1) Wahlwerber, die nicht gewählt wurden oder eine auf sie gefallene Wahl nicht angenommen haben, sowie solche, die ihr Mandat angenommen, in der Folge aber zurückgelegt haben, bleiben auf der Parteiliste (Regionalparteiliste, Landesparteiliste, Bundesparteiliste), solange sie nicht ausdrücklich ihre Streichung aus der Parteiliste verlangt haben (Abs. 4). Verzichtet ein Mitglied der Bundesregierung oder ein Staatssekretär auf sein Mandat als Mitglied des Nationalrates, so ist ein nicht gewählter Bewerber aus der jeweiligen Parteiliste zur Ausübung dieses Mandates zu berufen. Solche Wahlwerber erhalten nach ihrem Ausscheiden aus dem Amt, in den Fällen des Art. 71 des Bundes-Verfassungsgesetzes, BGBl. Nr. 1/1930, nach der Enthebung von der Betrauung mit der Fortführung der Verwaltung, das Mandat von der zuständigen Wahlbehörde erneut zugewiesen, so sie dieser gegenüber nicht binnen acht Tagen auf dessen Wiederausübung verzichten. Dadurch wird jener Wahlwerber, der das Mandat des vorübergehend ausgeschiedenen Abgeordneten ausübt – sofern aber ein anderer Abgeordneter als Wahlwerber aus der jeweiligen Parteiliste vor seiner Berufung gegenüber der zuständigen Wahlbehörde erklärt hat, das Mandat für den vorübergehend ausgeschiedenen Abgeordneten ausüben zu wollen, dann dieser –, wieder zum nicht gewählten Bewerber der jeweiligen Parteiliste, solange er nicht ausdrücklich seine Streichung aus dieser verlangt hat (Abs. 4). Liegen mehrere derartige Erklärungen vor, gilt die Erklärung desjenigen Abgeordneten, der diese zuletzt abgegeben hat.
 (2) Nicht gewählte Bewerber auf Landeswahlvorschlägen werden von der Landeswahlbehörde, nicht gewählte Bewerber auf Bundeswahlvorschlägen von der Bundeswahlbehörde berufen. Hierbei bestimmt sich die Reihenfolge ihrer Berufung für nicht gewählte Regionalbewerber nach § 98 Abs. 5, bei nicht gewählten Bewerbern auf Landesparteilisten nach § 102 Abs. 5, und bei nicht gewählten Bewerbern auf Bundeswahlvorschlägen nach der Reihenfolge der Bundesparteiliste. Wäre ein so zu berufender Wahlwerber bereits in einem Regionalwahlkreis, einem Landeswahlkreis oder auf einem Bundeswahlvorschlag gewählt, so ist er von der Wahlbehörde, die ihn berufen will, aufzufordern, sich binnen acht Tagen zu erklären, für welchen Wahlvorschlag er sich entscheidet. Trifft innerhalb dieser Frist eine Erklärung nicht ein, so entscheidet für ihn die Wahlbehörde. Die von der Entscheidung berührten Wahlbehörden sind hiervon in Kenntnis zu setzen. Der Name des endgültig berufenen Wahlwerbers ist ortsüblich zu verlautbaren und im Fall der Berufung eines Wahlwerbers von einem Landeswahlvorschlag der Bundeswahlbehörde zum Zweck der Ausstellung des Wahlscheines unverzüglich bekanntzugeben.
-(3) Lehnt ein zu berücksichtigender Wahlwerber, der für ein freigewordenes Mandat berufen wird, diese Berufung ab, so bleibt er dennoch in der Reihe auf der Parteiliste.
+(3) Lehnt ein zu berücksichtigender Wahlwerber, der für ein freigewordenes Mandat berufen wird, diese Berufung ab, so bleibt er dennoch in der Reihe auf der Parteiliste. Einer Ablehnung ist gleichzuhalten, wenn ein zu berücksichtigender Wahlwerber, der ein mit der Ausübung eines Mandats nach bundesgesetzlichen Vorschriften unvereinbares Amt bekleidet, nicht binnen acht Tagen ab Freiwerden des Mandats das unvereinbare Amt nachweislich zurückgelegt.
 (4) Ein Wahlwerber auf einem Landeswahlvorschlag kann jederzeit von der Landeswahlbehörde seine Streichung von diesem verlangen. Eine Streichung von jeweils einer Liste (Landesparteiliste oder Regionalparteiliste) ist zulässig. Ein Wahlwerber auf dem Bundeswahlvorschlag kann jederzeit von der Bundeswahlbehörde seine Streichung aus diesem verlangen. Die erfolgte Streichung ist in jedem Fall von der zuständigen Wahlbehörde zu verlautbaren.
 
 ## § 112
@@ -1255,12 +1262,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Die Ermittlung der Wahlkartenstimmen darf erst dann vorgenommen werden, wenn anzunehmen ist, daß weitere Wahlkuverts von Wahlkartenwählern (§ 120 Abs. 2, 3, 5 und 6) nicht mehr einlangen werden.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40136999","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 122","id":"NOR40152586","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **VIII. HAUPTSTÜCK**
 **Schlußbestimmungen**
 **Schriftliche Anbringen und Sofortmeldungen**
-§ 122. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, können schriftliche Anbringen nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden.
+§ 122. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, können schriftliche Anbringen nach Maßgabe der zur Verfügung stehenden technischen Mittel eingebracht werden.
 (2) Gleiches gilt für Sofortmeldungen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
 
 ## § 123
@@ -1306,6 +1313,12 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 - 4. Nach dem Wirksamwerden einer Gebietsänderung erfassen die neu gebildeten Bezirkswahlbehörden die danach einlangenden Wahlkarten (§ 60 Abs. 4) und werten diese sowie die von Bezirkswahlbehörden gemäß Z 3 weitergeleiteten Wahlkarten unter Beachtung des § 90 aus.
 - 5. Nach dem Wirksamwerden einer Gebietsänderung ist die Verlautbarung der Mandatszahlen (§ 5 Abs. 1) neuerlich durchzuführen. Mit dieser Kundmachung tritt die letzte Kundmachung der Mandatsverteilung außer Kraft.
 
+## § 127a
+<!-- {"label":"§ 127a","id":"NOR40152591","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
+
+**Verweisungen**
+§ 127a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
 ## § 128
 <!-- {"label":"§ 128","id":"NOR40129377","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
@@ -1313,7 +1326,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 7, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40148889","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"§ 129","id":"NOR40152587","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Inkrafttreten**
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
@@ -1327,7 +1340,8 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 - 1. § 48 Abs. 1 und § 49 Abs. 1 mit 1. Oktober 2011;
 - 2. die sonstigen Bestimmungen mit 1. April 2012.
 (4) § 3 Abs. 2 sowie die Anlage 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2012 treten am 1. Jänner 2013 in Kraft.
-(4) Die §§ 39 Abs. 3 und 4, 42 Abs. 1, 46 Abs. 2 und 3, 47, 48 Abs. 1 und 2, 49 Abs. 1, 3 und 8, 50 Abs. 1 und 2, 54, 75 Abs. 1 und 2, 76 Abs. 1, 79 Abs. 1 und 2, 81 Abs. 1 Z 7 und 8, 82 Abs. 2, 83 Abs. 1 Z 5 und 6, 84 Abs. 6, 86 Abs. 2, 90 Abs. 4, 96 Abs. 2, 98 Abs. 3, 99 Abs. 2 lit. f, 102 Abs. 3, 103 Abs. 2 lit. f und Abs. 3, 106 Abs. 2, 106 Abs. 6, 7 und 8, 108 sowie die Anlagen 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2013 treten mit XX.XX.201X in Kraft.
+(5) Die §§ 39 Abs. 3 und 4, 42 Abs. 1, 46 Abs. 2 und 3, 47, 48 Abs. 1 und 2, 49 Abs. 1, 3 und 8, 50 Abs. 1 und 2, 54, 75 Abs. 1 und 2, 76 Abs. 1, 79 Abs. 1 und 2, 81 Abs. 1 Z 7 und 8, 82 Abs. 2, 83 Abs. 1 Z 5 und 6, 84 Abs. 6, 86 Abs. 2, 90 Abs. 4, 96 Abs. 2, 98 Abs. 3, 99 Abs. 2 lit. f, 102 Abs. 3, 103 Abs. 2 lit. f und Abs. 3, 106 Abs. 2, 106 Abs. 6, 7 und 8, 108 sowie die Anlagen 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2013 treten mit XX.XX.201X in Kraft.
+(6) Die § 12 Abs. 5, § 20a Z 5 (Anm.: richtig: § 20a Abs. 4 Z 5), § 25 Abs. 2 bis 5, § 26 Abs. 1, das Wort „Berichtigungsanträge“ in der Überschrift zu § 28, § 28, § 29, die Wortfolge „Entscheidung über Berichtigungsanträge“ in der Überschrift zu § 30, § 30, das Wort „Beschwerden“ in der Überschrift zu § 32, § 32, die Wortfolge „Behandlung der nach dem Wählerevidenzgesetz 1973 erhobenen Berichtigungsanträge und Beschwerden“ in der Überschrift zu § 33, § 33, § 34 Abs. 1 und § 35 Abs. 2 in der Fassung BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40143425","since":"2013-01-01","amended_by":"BGBl. I Nr. 106/2012"} -->
@@ -1381,12 +1395,12 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 /Dokumente/Bundesnormen/NOR40129375/image001.jpg
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40129376","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"Anl. 3","id":"NOR40152592","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
-Anlage 3, Vorderseite Papierfarbe: weiß
-/Dokumente/Bundesnormen/NOR40129376/image001.png
+**Anlage 3, Vorderseite Papierfarbe: weiß**
+/Dokumente/Bundesnormen/NOR40152592/image001.png
 **Anlage 3, Rückseite**
-/Dokumente/Bundesnormen/NOR40129376/image002.jpg
+/Dokumente/Bundesnormen/NOR40152592/image002.png
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40116280","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
@@ -1401,13 +1415,13 @@ Anlage 3, Vorderseite Papierfarbe: weiß
 /Dokumente/Bundesnormen/NOR12014031/image001.png
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40148890","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"Anl. 6","id":"NOR40152593","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Anlage 6**
-/Dokumente/Bundesnormen/NOR40148890/image001.png
+/Dokumente/Bundesnormen/NOR40152593/hauptdokument.img1is.png
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40148891","since":"2013-04-18","amended_by":"BGBl. I Nr. 66/2013"} -->
+<!-- {"label":"Anl. 7","id":"NOR40152594","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Anlage 7**
-/Dokumente/Bundesnormen/NOR40148891/image001.png
+/Dokumente/Bundesnormen/NOR40152594/hauptdokument.img1is.png
