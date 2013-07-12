@@ -103,8 +103,9 @@ ist. Die Beschwerde gemäß Art. 130 Abs. 1 Z 2 B-VG kann bis zum Ablauf des 12.
 § 10. Soweit nicht ausdrücklich anderes bestimmt ist, gelten Verweisungen in diesem Bundesgesetz auf Bestimmungen des B-VG als Verweisungen auf diese Bestimmungen in der mit 1. Jänner 2014 geltenden Fassung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40147912","since":"2013-03-01"} -->
+<!-- {"label":"§ 11","id":"NOR40153325","since":"2013-07-12","amended_by":"BGBl. I Nr. 122/2013"} -->
 
 **Inkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt mit Ablauf des Monats seiner Kundmachung in Kraft.
 (2) Entgegenstehende Bestimmungen in Bundesgesetzen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits kundgemacht sind, bleiben unberührt.
+(3) Der Gesetzestitel, § 4 Abs. 2 und § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2013 treten mit Ablauf des Monats der Kundmachung in Kraft. Entgegenstehende Bestimmungen in Bundesgesetzen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits kundgemacht sind, bleiben unberührt.
