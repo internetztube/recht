@@ -216,6 +216,11 @@ language_status: "official"
 
 § 25a. Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR40152690","since":"2013-07-12","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+§ 25b. § 16 Abs. 2 und § 23 Abs. 3 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40059592","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
