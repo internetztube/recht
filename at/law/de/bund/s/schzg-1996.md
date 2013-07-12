@@ -78,12 +78,13 @@ language_status: "official"
 (3) Für Jahresgebühren, deren Fälligkeitstag vor dem In-Kraft-Treten des genannten Bundesgesetzes liegt, sind § 4 und § 11 Abs. 2 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Dies gilt auch für Jahresgebühren, deren Fälligkeitstag nach dem In-Kraft-Treten des genannten Bundesgesetzes liegt, die aber vor dem In-Kraft-Treten des genannten Bundesgesetzes bereits ordnungsgemäß gezahlt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40092072","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 11","id":"NOR40152692","since":"2013-07-12","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 11. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Schutzzertifikatsgesetz, BGBl. Nr. 635/1994, außer Kraft.
 (2) § 2 Abs. 1 und § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 treten mit 1. Jänner 2002 in Kraft.
 (3) § 2 Abs. 1, § 5 Abs. 2, § 6 Abs. 2, §§ 7, 10 und 10a in der Fassung des BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten die Überschrift des § 4 und § 4 außer Kraft.
 (4) Die Überschrift des § 2, die §§ 2 und 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2007 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(5) § 7 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40024965","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
