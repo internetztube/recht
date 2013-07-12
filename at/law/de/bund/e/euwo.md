@@ -844,7 +844,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 90. Mit der Vollziehung des § 2 Abs. 1 und 2 ist die Bundesregierung, mit der Vollziehung des § 9a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, betraut. Mit der Vollziehung der übrigen Bestimmungen mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres, hinsichtlich der §§ 9a Abs. 4, 27 Abs. 1, 39 Abs. 8 und 69 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 46 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport, betraut. Die Vollziehung des § 86 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40137017","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 91","id":"NOR40152902","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Inkrafttreten**
 § 91. (1) Die §§ 16 Abs. 4, 31 Abs. 5 und 6, 45 Abs. 3, 48 Abs. 3, 50 Abs. 2, 52 Abs. 4 und 61 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
@@ -860,6 +860,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (9) In der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten in Kraft:
 - 1. § 29 und § 36 Abs. 1 mit 1. Oktober 2011;
 - 2. die sonstigen Bestimmungen mit 1. April 2012.
+(10) Die Bezeichnung „Berichtigungsanträge“, die Wortfolge „Entscheidung über Berichtigungsanträge“, die Bezeichnung „Beschwerden“, die Wortfolge „Berichtigungsanträge und Beschwerden“ und die Bezeichnung „Abgabenfreiheit“ im Inhaltsverzeichnis, § 5 Abs. 3, § 9a Abs. 4 Z 5, § 13 Abs. 2 bis 5, § 14 Abs. 1, das Wort „Berichtigungsanträge“ in der Überschrift zu § 16, § 16, § 17, die Wortfolge „Entscheidung über Berichtigungsanträge“ in der Überschrift zu § 18, § 18, das Wort „Beschwerden“ in der Überschrift zu § 20, § 20, die Wortfolge „Behandlung der nach dem Europa-Wählerevidenzgesetz erhobenen Berichtigungsanträge und Beschwerden“ in der Überschrift zu § 21, § 21, § 22 Abs. 1, § 23 Abs. 2, § 27 Abs. 2 und 3, § 49 Abs. 1 erster Satz, § 54 Abs. 6, § 55 Abs. 1 erster Satz, § 61 Abs. 2, § 63 Abs. 2, das Wort „Abgabenfreiheit“ in der Überschrift zu § 86, die Anlage 2 und die Anlage 5 in der Fassung BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129420","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
