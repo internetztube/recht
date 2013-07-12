@@ -1111,6 +1111,14 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 (1) Art. 8 (Änderung der Jurisdiktionsnorm) tritt mit 1. Jänner 2013 mit der Maßgabe in Kraft, dass sich die Betragshöhe danach richtet, ob die Klage oder der verfahrenseinleitende Antrag in dem jeweiligen in Z 1, 2 oder 3 genannten Zeitraum bei Gericht angebracht wird.
 (2) Die Gerichtstagsverordnung, BGBl. Nr. 174/1986, zuletzt geändert durch Verordnung BGBl. Nr. 757/1993, wird aufgehoben; sie tritt mit Ablauf des 30. September 2012 außer Kraft.
 
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR40153157","since":"2013-07-12"} -->
+
+**Artikel 12**
+**Inkrafttretensbestimmung zu Art. 11**
+**(Anm.: aus BGBl. I Nr. 126/2013, zu § 53, RGBl. Nr. 111/1895)**
+§ 53 Jurisdiktionsnorm in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2013 tritt mit 1. Jänner 2014 in Kraft und ist auf Verfahren anzuwenden, bei denen die Klage nach dem 31. Dezember 2013 eingebracht wurde.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40106052","since":"2009-06-18"} -->
 
