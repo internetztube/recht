@@ -206,7 +206,7 @@ language_status: "official"
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40147749","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 17b","id":"NOR40153331","since":"2013-07-12","amended_by":"BGBl. I Nr. 122/2013"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -275,6 +275,7 @@ language_status: "official"
 - 2. Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 mit 25. April 2012;
 - 3. die neue Paragraphenbezeichnung des § 16a (§ 17 neu), die Überschriften zur Anlage zu § 2, zu den Teilen 1 und 2 dieser Anlage und zu den Abschnitten A bis M dieser Teile, Abschnitt A Z 3 des Teiles 2 der Anlage zu § 2 und Abschnitt D Z 2a des Teiles 2 der Anlage zu § 2 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes; gleichzeitig tritt § 17 außer Kraft.
 (24) Mit 1. Jänner 2014 werden jene Bediensteten des Bundesvergabeamtes, die nicht rechtsprechende Aufgaben zu besorgen haben, in das Bundeskanzleramt übernommen. Auf Verlangen eines betroffenen Bediensteten stellt der Bundesminister für Wirtschaft, Familie und Jugend fest, ob der Bedienstete mit Ablauf des 31. Dezember 2013 solche Aufgaben des Bundesvergabeamtes zu besorgen hatte. Den in das Bundeskanzleramt übernommenen Bediensteten ist, sofern nicht wichtige dienstliche Interessen entgegenstehen, eine Verwendung im Aufgabenbereich des Bundesverwaltungsgerichtes zuzuweisen, die der bisherigen Verwendung des Bediensteten zumindest gleichwertig ist.
+(25) Abschnitt A Z 3 des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2013 tritt mit Ablauf des 28. Februar 2013 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
