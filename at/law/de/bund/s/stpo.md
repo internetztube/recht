@@ -4417,7 +4417,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40145194","since":"2013-01-11","amended_by":"BGBl. I Nr. 2/2013"} -->
+<!-- {"label":"§ 514","id":"NOR40152335","since":"2013-07-12","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4446,6 +4446,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (20) § 511 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (21) §§ 20a Abs. 1 Z 5 und 20b Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 61/2012, treten mit 1. Jänner 2013 in Kraft.
 (22) §§ 183 Abs. 3 und 4 und 185 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr.2/2013 treten mit 1. Jänner 2013 in Kraft.
+(23) § 66 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4475,6 +4476,15 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 
 **Vollziehung**
 § 517. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40152336","since":"2013-07-12"} -->
+
+**Artikel 3**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 116/2003, zu § 66, BGBl. Nr. 631/1975)**
+(1) Artikel 1 Z 3, 4, 12 bis 18 sowie 22 und Artikel 2 Z 1 dieses Bundesgesetzes dienen der Umsetzung der Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 18 vom 21.1.2012 S. 7.
+(2) Artikel 1 Z 5 dieses Bundesgesetzes dient der Umsetzung der Richtlinie 2011/36/EU zur Verhütung und Bekämpfung des Menschenhandels und zum Schutz seiner Opfer sowie zur Ersetzung des Rahmenbeschlusses 2002/629/JI, ABl. Nr. L 101 vom 15.4.2011 S. 1.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40110153","since":"2009-08-19"} -->

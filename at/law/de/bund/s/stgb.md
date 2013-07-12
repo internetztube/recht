@@ -3299,12 +3299,13 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 (2) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40132536","since":"2012-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40152333","since":"2013-07-12"} -->
 
 **Artikel 3**
-**Umsetzung von Richtlinien der europäischen Union**
-**(Anm.: aus BGBl. I Nr. 103/2011, zu den §§ 177b, 177d, 177e, 181b, 181c, 181f, 181g, 181h, 181i und 183a, BGBl. Nr. 60/1974)**
-Artikel 1 Z 2 bis 10 dieses Bundesgesetzes dient der Umsetzung der Richtlinie 2008/99/EG über den Schutz der Umwelt durch das Strafrecht, ABl. L 328 vom 6.12.2008, S. 28.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 116/2013, zu den §§ 64, 74, 104a, 207b, 208, 208a, 215a und 220b, BGBl. Nr. 60/1974)**
+(1) Artikel 1 Z 3, 4, 12 bis 18 sowie 22 und Artikel 2 Z 1 dieses Bundesgesetzes dienen der Umsetzung der Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 18 vom 21.1.2012 S. 7.
+(2) Artikel 1 Z 5 dieses Bundesgesetzes dient der Umsetzung der Richtlinie 2011/36/EU zur Verhütung und Bekämpfung des Menschenhandels und zum Schutz seiner Opfer sowie zur Ersetzung des Rahmenbeschlusses 2002/629/JI, ABl. Nr. L 101 vom 15.4.2011 S. 1.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40110135","since":"2009-08-19"} -->
