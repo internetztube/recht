@@ -958,7 +958,7 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40138628","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 98","id":"NOR40152367","since":"2013-07-12","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 §. 98.
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -984,6 +984,11 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 - 3. § 89c Abs. 5 Z 3 und 4 mit 1. Oktober 2012;
 - 4. § 89c Abs. 5 Z 5 bis 7 mit 1. Jänner 2014.
 (16) § 16 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juni 2012 in Kraft. § 29 tritt mit Ablauf des 30. September 2012 mit der Maßgabe außer Kraft, dass § 29 in der bis zum Ablauf des 30. September 2012 geltenden Fassung für die nach Anlage 2 der Vereinbarung gemäß Art.15a B-VG zwischen dem Bund und dem Land Niederösterreich über die bezirksgerichtliche Organisation im Land Niederösterreich, BGBl. Nr. 585/1991, vorgesehenen Gerichtstage weiterhin auslaufend anzuwenden ist.
+(17) In der Fassung des Bundesgesetzes BGBl. I Nr. 119/2013 treten in Kraft:
+- 1. § 26 Abs. 1, § 27 Abs. 1, 3 und 5, § 32 Abs. 1, § 34 Abs. 1 und § 45 Abs. 1 GOG mit 1. September 2013 mit der Maßgabe, dass die Änderungen erstmals auf die Geschäftsverteilungen für das Geschäftsverteilungsjahr vom 1. Jänner 2014 bis 31. Dezember 2014 anzuwenden sind;
+- 2. § 26a Abs. 2 und 3, § 48a Abs. 1, § 48b, § 78d, die Überschrift des § 79 und § 89o samt Überschrift mit 1. September 2013;
+- 3. § 47b samt Überschrift mit 1. September 2013 mit der Maßgabe, dass für Bedienstete, die zum Zeitpunkt des Inkrafttretens bereits mit einem bewerteten Arbeitsplatz in einem Justiz-Servicecenter betraut sind, keine Verpflichtung zur Ablegung der Zusatzausbildung besteht, doch bei Bedarf eine Teilnahme und Absolvierung auch von Teilen davon im Rahmen der Fortbildung ermöglicht werden soll;
+- 4. § 89c Abs. 5 mit 1. Jänner 2014, wobei § 89c Abs. 5 Z 5 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2012 nicht in Kraft tritt.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
