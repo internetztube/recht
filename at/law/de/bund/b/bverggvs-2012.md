@@ -13,12 +13,12 @@ language_status: "official"
 # Bundesvergabegesetz Verteidigung und Sicherheit 2012
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40136353","since":"2012-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40150662","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
 
 **1. Teil**
 **Regelungsgegenstand und Begriffsbestimmungen**
 **Regelungsgegenstand**
-§ 1. (1) Dieses Bundesgesetz regelt
+§ 1. Dieses Bundesgesetz regelt
 - 1. die Verfahren zur Beschaffung von Leistungen (Vergabeverfahren) im Verteidigungs- und Sicherheitsbereich, das sind die Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen durch Auftraggeber, deren Leistungsgegenstand folgendes umfasst:
   - a) die Lieferung von Militärausrüstung, einschließlich dazugehöriger Teile, Bauteile und/oder Bausätze,
   - b) die Lieferung von sensibler Ausrüstung, einschließlich dazugehöriger Teile, Bauteile und/oder Bausätze,
@@ -36,7 +36,7 @@ language_status: "official"
 (3) Die Entscheidung über die Vergabe eines einzigen Vertrages darf nicht mit der Zielsetzung erfolgen, die Anwendung des BVergG 2006 oder dieses Bundesgesetzes zu umgehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40136355","since":"2012-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40150663","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Geltungsbereich dieses Bundesgesetzes sind folgende Begriffsbestimmungen maßgebend:
@@ -66,7 +66,7 @@ language_status: "official"
     - aa) im nicht offenen Verfahren mit vorheriger Bekanntmachung: die Ausschreibung (Aufforderung zur Abgabe eines Teilnahmeantrages); die Nicht-Zulassung zur Teilnahme; die Aufforderung zur Angebotsabgabe; sonstige Festlegungen während der Angebotsfrist; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
     - bb) im Verhandlungsverfahren mit vorheriger Bekanntmachung: die Ausschreibung (Aufforderung zur Abgabe eines Teilnahmeantrages); die Nicht-Zulassung zur Teilnahme; die Aufforderung zur Angebotsabgabe; sonstige Festlegungen während der Verhandlungsphase bzw. während der Angebotsfrist; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
     - cc) im Verhandlungsverfahren ohne vorherige Bekanntmachung: die Aufforderung zur Angebotsabgabe; sonstige Festlegungen während der Verhandlungsphase bzw. während der Angebotsfrist; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
-    - dd) bei der Rahmenvereinbarung: hinsichtlich des zum Abschluss der Rahmenvereinbarung führenden Verfahrens die gesondert anfechtbaren Entscheidungen gemäß sublit. aa), cc) oder dd) mit Ausnahme der Zuschlagsentscheidung; die Entscheidung, mit welchem Unternehmer bzw. mit welchen Unternehmern die Rahmenvereinbarung abgeschlossen werden soll; bei einer Rahmenvereinbarung, die mit mehreren Unternehmern abgeschlossen wurde, der erneute Aufruf zum Wettbewerb; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
+    - dd) bei der Rahmenvereinbarung: hinsichtlich des zum Abschluss der Rahmenvereinbarung führenden Verfahrens die gesondert anfechtbaren Entscheidungen gemäß sublit. aa) bis cc) mit Ausnahme der Zuschlagsentscheidung; die Entscheidung, mit welchem Unternehmer bzw. mit welchen Unternehmern die Rahmenvereinbarung abgeschlossen werden soll; bei einer Rahmenvereinbarung, die mit mehreren Unternehmern abgeschlossen wurde, der erneute Aufruf zum Wettbewerb; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
     - ee) beim wettbewerblichen Dialog: die Ausschreibung; die Nicht-Zulassung zur Teilnahme; die Aufforderung zur Teilnahme; die Nichtberücksichtigung einer Lösung in der Dialogphase; den Abschluss der Dialogphase; die Aufforderung zur Angebotsabgabe, das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
     - ff) bei der Direktvergabe: die Wahl des Vergabeverfahrens;
     - gg) bei der Direktvergabe mit vorheriger Bekanntmachung: die Wahl des Vergabeverfahrens; die Bekanntmachung.
@@ -466,19 +466,19 @@ anzugeben.
 (2) Auftraggeber können Aufträge über geistige Dienstleistungen in einem Verhandlungsverfahren ohne vorherige Bekanntmachung mit nur einem Unternehmer vergeben, sofern die Durchführung eines wirtschaftlichen Wettbewerbes auf Grund der Kosten des Beschaffungsvorganges für den Auftraggeber wirtschaftlich nicht vertretbar ist und der geschätzte Auftragswert 50vH des Schwellenwertes gemäß § 10 Abs. 1 Z 1 nicht erreicht.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40136384","since":"2012-04-01"} -->
+<!-- {"label":"§ 32","id":"NOR40150664","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
 
 **Direktvergabe**
-§ 32. (1) Für die Vergabe von Aufträgen durch Auftraggeber im Wege der Direktvergabe gelten ausschließlich die §§ 1, 2, 3 Z 16, 4 bis 9, 11 bis 14, 16 Abs. 1, 17 Abs. 1 bis 4, 23 Abs. 8, 34 Abs. 2, 69, 70, der 3. und 4. Teil sowie die Vorschriften der Abs. 2 bis 4.
+§ 32. (1) Für die Vergabe von Aufträgen durch Auftraggeber im Wege der Direktvergabe gelten ausschließlich die §§ 1, 2, 3 Z 16, 4 bis 9, 11 bis 14, 16 Abs. 1, 17 Abs. 1 bis 4, 23 Abs. 8, 34 Abs. 2, 69, 70, der 3. bis 5. Teil sowie die Vorschriften der Abs. 2 bis 4.
 (2) Eine Direktvergabe ist nur zulässig, wenn der geschätzte Auftragswert 75 000 Euro nicht erreicht.
 (3) Die bei der Durchführung einer Direktvergabe gegebenenfalls eingeholten Angebote oder unverbindlichen Preisauskünfte sind entsprechend zu dokumentieren.
 (4) Die Befugnis, Leistungsfähigkeit und Zuverlässigkeit des erfolgreichen Bieters muss spätestens zum Zeitpunkt des Zuschlages vorliegen. An Unternehmer, über deren Vermögen ein Insolvenzverfahren eröffnet wurde oder die sich in Liquidation befinden oder die ihre gewerbliche Tätigkeit einstellen, können jedoch Aufträge im Wege der Direktvergabe vergeben werden, wenn ihre Leistungsfähigkeit dazu hinreicht.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40136385","since":"2012-04-01"} -->
+<!-- {"label":"§ 33","id":"NOR40150665","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
 
 **Direktvergabe mit vorheriger Bekanntmachung**
-§ 33. (1) Für die Vergabe von Aufträgen durch Auftraggeber im Wege der Direktvergabe mit vorheriger Bekanntmachung gelten ausschließlich der 1. Teil mit Ausnahme des § 3 Z 22, die §§ 4 bis 9, 11 bis 14, 16 Abs. 1, 17 Abs. 1 bis 4, 23 Abs. 8, 34 Abs. 3, 35 Abs. 1 und 2, 69, 70, 111 Abs. 1, 115 Abs. 9, der 3. und 4. Teil sowie die Vorschriften der Abs. 2 bis 7.
+§ 33. (1) Für die Vergabe von Aufträgen durch Auftraggeber im Wege der Direktvergabe mit vorheriger Bekanntmachung gelten ausschließlich der 1. Teil mit Ausnahme des § 3 Z 22, die §§ 4 bis 9, 11 bis 14, 16 Abs. 1, 17 Abs. 1 bis 4, 23 Abs. 8, 34 Abs. 3, 35 Abs. 1 und 2, 69, 70, 111 Abs. 1, 115 Abs. 9, der 3. bis 5. Teil sowie die Vorschriften der Abs. 2 bis 7.
 (2) Eine Direktvergabe mit vorheriger Bekanntmachung ist nur zulässig, wenn der geschätzte Auftragswert
 - 1. bei Liefer- und Dienstleistungsaufträgen 200 000 Euro und
 - 2. bei Bauaufträgen 500 000 Euro
@@ -1760,21 +1760,26 @@ Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprü
 § 143. Wird ein Bescheid einer Vergabekontrollbehörde vom Verfassungs- oder Verwaltungsgerichtshof aufgehoben und wurde vor der Entscheidung des Verfassungs- oder des Verwaltungsgerichtshofes der Zuschlag erteilt, so haben sowohl das aufhebende Erkenntnis als auch die gegebenenfalls nachfolgende Feststellung der Vergabekontrollbehörde, dass die angefochtene Entscheidung des Auftraggebers rechtswidrig war, keine Auswirkungen auf den abgeschlossenen Vertrag.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40136496","since":"2012-04-01"} -->
+<!-- {"label":"§ 144","id":"NOR40150672","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
 
-**6. Teil**
-**Straf-, Schluss- und Übergangsbestimmungen**
+**5. Teil**
+**Straf-, Schluss und Übergangsbestimmungen**
 **Strafbestimmungen**
 § 144. (1) Wer als Auftraggeber, dessen Organe nicht gemäß Art. 20 B-VG weisungsgebunden sind, oder als von einem Verfahren im Anwendungsbereich dieses Bundesgesetzes zwischen der Republik Österreich und der Kommission betroffene vergebende Stelle oder betroffener Unternehmer seine Mitteilungs-, Auskunfts- oder Vorlagepflichten gemäß den §§ 36, 37 oder 138 oder gemäß dem § 313 Abs. 1 BVergG 2006 verletzt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
-(2) Verwaltungsstrafen gemäß Abs. 1 sind von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion von dieser, zu verhängen.
+(2) Verwaltungsstrafen gemäß Abs. 1 sind von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, zu verhängen.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40136497","since":"2012-04-01"} -->
+<!-- {"label":"§ 145","id":"NOR40150673","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
 
 **Inkrafttretens- und Übergangsvorschriften**
 § 145. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung zweitfolgenden Monatsersten in Kraft.
 (2) § 44 Abs. 1 gilt bis neun Monate nach dem Zeitpunkt des Inkrafttretens gemäß Abs. 1 mit der Maßgabe, dass der Bundeskanzler und die Landesregierungen für den jeweiligen Vollziehungsbereich durch Verordnung jeweils ein Publikationsmedium festzulegen haben, in welchem die Auftraggeber Bekanntmachungen veröffentlichen können oder jedenfalls zu veröffentlichen haben.
 (3) Die im Zeitpunkt des Inkrafttretens gemäß Abs. 1 bereits nach den Bestimmungen des BVergG 2006 eingeleiteten Vergabeverfahren sind nach der bisherigen Rechtslage zu Ende zu führen. Im Zeitpunkt des Inkrafttretens beim Bundesvergabeamt anhängige Verfahren sind vom Bundesvergabeamt nach der bisherigen Rechtslage fortzuführen. Hinsichtlich der Vergabeverfahren, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits beendet sind, richtet sich die Durchführung von Feststellungsverfahren nach der bisherigen Rechtslage.
+(4) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 128/2013 neu gefassten Bestimmungen gilt Folgendes:
+- 1. Der Eintrag zur Überschrift des 5. Teiles im Inhaltsverzeichnis, § 3 Z 16 lit. a sublit. dd, § 32 Abs. 1, § 33 Abs. 1, die Bezeichnung und Überschrift nach § 143, § 144 Abs. 2 und die Einfügungen in Anhang V treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt die Absatzbezeichnung in § 1 außer Kraft.
+- 2. Der Eintrag zur Überschrift des 3. Teiles im Inhaltsverzeichnis, § 3 Z 37, die Überschrift des 3. Teiles, die §§ 136 und 137 samt Überschriften, § 142 Abs. 2 Schlussteil, § 142 Abs. 4 und § 143 treten mit 1. Jänner 2014 in Kraft.
+- 3. Die im Zeitpunkt des Inkrafttretens gemäß Z 2 laufenden Entscheidungsfristen nach dem 3. Teil dieses Bundesgesetzes in Verfahren vor dem Bundesvergabeamt, deren Zuständigkeit zur Weiterführung gemäß Art. 151 Abs. 51 Z 8 B-VG mit Ablauf des 31. Dezember 2013 auf das Bundesverwaltungsgericht übergeht, beginnen mit 1. Jänner 2014 neu zu laufen.
+- 4. Enthält oder enthielt im Zeitpunkt des Inkrafttretens gemäß Z 2 eine Ausschreibung die Angabe, dass das Bundesvergabeamt die zuständige Vergabekontrollbehörde ist, ist der Antrag auch dann fristgerecht gestellt, wenn er an das Bundesvergabeamt adressiert und unter Nachweis des Versuches der fristgerechten Einbringung beim Bundesvergabeamt unverzüglich beim Bundesverwaltungsgericht eingebracht wurde.
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR40136498","since":"2012-04-01"} -->
@@ -1948,7 +1953,7 @@ __________________
 1) Mit Ausnahme von Arbeitsverträgen.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40136507","since":"2012-04-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40150674","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
 
 **Anhang V**
 **Liste der einschlägigen Berufs- und Handelsregister bzw. Bescheinigungen und eidesstattlichen Erklärungen gemäß den §§ 60 Z 1 und 61 Abs. 2 Z 1 *)**
@@ -1957,9 +1962,10 @@ __________________
 - – für Bulgarien das „Търговски регистър“;
 - – für Dänemark das „Erhvervs-og Selskabsstyrelsen“;
 - – für Deutschland das „Handelsregister“ und die „Handwerksrolle“;
-- – für Griechenland das „Μητρώο Εργοληπτικών Επιχειρήσεων“ - MEEΠ des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (ΥΠΕΧΩΔΕ)/„Mitróo Ergoliptikón Epichiríseon“ – M.E.E.P. des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (YPECHODE);
+- – für Griechenland das „Μητρώο Εργοληπτικών Επιχειρήσεων“ MEEΠ des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (ΥΠΕΧΩΔΕ)/„Mitróo Ergoliptikón Epichiríseon“ – M.E.E.P. des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (YPECHODE);
 - – für Spanien das „Registro oficial de Empresas Clasificadas del Ministerio de Hacienda“;
 - – für Frankreich das „Registre du commerci et des sociétés“ und das „Répertoire des métiers“;
+- – für Kroatien das „Sudski registar trgovačkih društava u Republici Hrvatskoj or Obrtni registar Republike Hrvatske“;
 - – im Fall Irlands kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder des „Registrar of Friendly Societies“ oder über die von ihm abgegebene eidesstattliche Erklärung vorzulegen, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firmenbezeichnung ausübt;
 - – für Italien das „Registro della Camera di commercio, industria, agricoltura e artigianato“;
 - – für Luxemburg das „Registre aux firmes“ und die „Rôle de la Chambre des métiers“;
@@ -1993,6 +1999,7 @@ _________________
 - – für Griechenland das „Βιοτεχνικό ή Βιομηχανικό ή Εμπορικό Επιμελητήριο“/„Viotechnikó í Viomichanikó í Emporikó Epimelitírio“;
 - – für Spanien das „Registro Mercantil“ oder im Fall nicht eingetragener Einzelpersonen eine Bescheinigung, dass diese eidesstattlich erklärt haben, den betreffenden Beruf auszuüben;
 - – für Frankreich das „Registre du commerce et des sociétés“ und das „Répertoire des métiers“;
+- – für Kroatien das „Sudski registar trgovačkih društava u Republici Hrvatskoj or Obrtni registar Republike Hrvatske“;
 - – im Fall Irlands kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder des „Registrar of Friendly Societies“ vorzulegen, aus der hervorgeht, dass die Lieferfirma „incorporated“ oder „registered“ ist, oder anderenfalls eine Bescheinigung über die von dem Betreffenden abgegebene eidesstattliche Erklärung, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firma ausübt;
 - – für Italien das „Registro della Camera di commercio, industria, agricoltura e artigianato“ und das „Registro delle Commissioni provinciali per l’artigianato“;
 - – für Luxemburg das „Registre aux firmes“ und die „Rôle de la Chambre des métiers“;
@@ -2024,6 +2031,7 @@ _________________
 - – für Griechenland kann von dem Dienstleistungserbringer eine vor dem Notar abgegebene eidesstattliche Erklärung über die Ausübung des betreffenden Berufes verlangt werden; in den von den geltenden nationalen Rechtsvorschriften vorgesehenen Fällen für die Durchführung der Studienaufträge gemäß Anhang III das Berufsregister „Μητρώο Μελετητών“ sowie das „Μητρώο Γραφείων Μελετών“/„Mitróo Meletitón“ sowie das „Mitróo Grafeíon Meletón“;
 - – für Spanien das „Registro Oficial de Empresas Clasificadas del Ministerio de Hacienda“;
 - – für Frankreich das „Registre du commerce“ und das „Répertoire des métiers“;
+- – für Kroatien das „Sudski registar trgovačkih društava u Republici Hrvatskoj or Obrtni registar Republike Hrvatske“;
 - – im Fall Irlands kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder des „Registrar of Friendly Societies“ oder über die von dem Betreffenden abgegebene eidesstattliche Erklärung vorzulegen, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firma ausübt;
 - – für Italien das „Registro della Camera di commercio, industria, agricoltura e artigianato“, das „Registro delle Commissioni provinciali per l’artigianato“ oder der „Consiglio nazionale degli ordini professionali“;
 - – für Luxemburg das „Registre aux firmes“ und die „Rôle de la Chambre des métiers“;
@@ -2035,7 +2043,7 @@ _________________
 - – für Schweden das „aktiebolags-, handels- eller föreningsregistren“;
 - – im Fall des Vereinigten Königreichs kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder über die von dem Betreffenden abgegebene eidesstattliche Erklärung vorzulegen, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firma ausübt;
 - – für Island die „Firmaskrá“ und die „Hlutafélagaskrá“;
-- – für Liechtenstein das “Gewerberegister“;
+- – für Liechtenstein das „Gewerberegister“;
 - – für Norwegen das „Foretaksregisteret“;
 - – für die Tschechische Republik das „obchodní rejstřík“;
 - – für Estland das „Registrite ja Infosüsteemide Keskus“;
