@@ -426,7 +426,7 @@ der zu zahlenden Anmeldegebühr;
 § 39. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40128454","since":"2011-05-21","amended_by":"BGBl. I Nr. 36/2011"} -->
+<!-- {"label":"§ 40","id":"NOR40152777","since":"2013-07-12","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 40. (1) Dieses Bundesgesetz tritt mit Beginn des siebenten auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 149/2004 folgenden Monats in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
@@ -441,6 +441,7 @@ der zu zahlenden Anmeldegebühr;
 (11) § 13 Abs. 1 und 9 in der Fassung des Budgetbegleitgesetzes 2011 tritt am 1. April 2011 in Kraft.
 (12) § 3 Abs. 1, § 15 Abs. 1, § 24 Abs. 1a und 1b sowie § 31 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011 treten am 1. Jänner 2012 in Kraft.
 (13) § 28 Abs. 1 Z 2 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2011 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(14) § 13 Abs. 8, §§ 28 und 37 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40113656","since":"2011-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
