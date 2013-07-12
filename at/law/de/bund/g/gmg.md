@@ -510,13 +510,14 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 (8) § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40113518","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 53a","id":"NOR40152656","since":"2013-07-12","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 53a. (1) § 4 Abs. 1 und § 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (2) Die §§ 15 und 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit 1. Jänner 2006 in Kraft.
 (3) § 1 Abs. 1, § 3 Abs. 2 und 3, § 4 Abs. 2 und § 51a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2007 treten mit dem In-Kraft-Treten der revidierten Fassung des Europäischen Patentübereinkommens in Kraft.
 (4) § 39 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2007 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (5) § 3 Abs. 2 letzter Satz und Abs. 4 sowie § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(6) § 33 Abs. 1 Z 2 und 3, § 36 Abs. 2, § 39 Abs. 1, 4 und 6, § 44 Abs. 1, die Überschrift des VII. Hauptstücks, §§ 46 bis 50d samt Überschriften, §§ 51b und 54 Z 4 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 33 Abs. 1 Z 4, §§ 35, 37 und 37a samt Überschriften in der bisher geltenden Fassung außer Kraft.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40059648","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
