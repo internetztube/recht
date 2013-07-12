@@ -224,14 +224,14 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 § 17. Die Krankenversicherungsträger haben den Abgabenbehörden die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen. Dies sind insbesondere Name, Sozialversicherungsnummer, Geschlecht und Adresse der bezugsberechtigten Person, Name und Sozialversicherungsnummer des Kindes, für welches Kinderbetreuungsgeld bezogen wird, Anspruchsvoraussetzung gemäß § 9, die Höhe des Auszahlungsbetrages, die Länge des Bezugszeitraumes dieser Leistung sowie Name, Geschlecht und Sozialversicherungsnummer des zweiten Elternteils bei Abgabepflicht gemäß § 18 Abs. 1 Z 1 und 2.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40134780","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 24","id":"NOR40152713","since":"2013-07-12","amended_by":"BGBl. I Nr. 117/2013"} -->
 
 **Abschnitt 5**
 **Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens**
 **Anspruchsberechtigung**
 § 24. (1) Anspruch auf Kinderbetreuungsgeld nach diesem Abschnitt hat ein Elternteil (Adoptivelternteil, Pflegeelternteil) für sein Kind (Adoptivkind, Pflegekind), sofern
 - 1. die Anspruchsvoraussetzungen nach § 2 Abs. 1 Z 1, 2, 4 und 5 erfüllt sind,
-- 2. dieser Elternteil in den letzten 6 Kalendermonaten unmittelbar vor der Geburt des Kindes, für das Kinderbetreuungsgeld bezogen werden soll, durchgehend erwerbstätig gemäß Abs. 2 war sowie in diesem Zeitraum keine Leistungen aus der Arbeitslosenversicherung erhalten hat, wobei sich Unterbrechungen von insgesamt nicht mehr als 14 Kalendertagen nicht anspruchsschädigend auswirken, und
+- 2. dieser Elternteil in den letzten 6 Monaten unmittelbar vor der Geburt des Kindes, für das Kinderbetreuungsgeld bezogen werden soll, durchgehend erwerbstätig gemäß Abs. 2 war sowie in diesem Zeitraum keine Leistungen aus der Arbeitslosenversicherung erhalten hat, wobei sich Unterbrechungen von insgesamt nicht mehr als 14 Kalendertagen nicht anspruchsschädigend auswirken, und
 - 3. dieser Elternteil während des Bezuges des Kinderbetreuungsgeldes keine Erwerbseinkünfte, erzielt, wobei sich ein Gesamtbetrag an maßgeblichen Einkünften (§ 8 Abs. 1) von nicht mehr als 6 100 € pro Kalenderjahr nicht schädlich auswirkt, und keine Leistungen aus der Arbeitslosenversicherung erhält.
 (2) Unter Erwerbstätigkeit im Sinne dieses Bundesgesetzes versteht man die tatsächliche Ausübung einer in Österreich sozialversicherungspflichtigen Erwerbstätigkeit. Als der Ausübung einer sozialversicherungspflichtigen Erwerbstätigkeit gleichgestellt gelten Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 6 Monate andauernden Erwerbstätigkeit während eines Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221, oder gleichartigen anderen österreichischen Rechtsvorschriften, sowie Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 6 Monate andauernden Erwerbstätigkeit zum Zwecke der Kindererziehung während Inanspruchnahme einer Karenz nach dem MSchG oder Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder gleichartigen anderen österreichischen Rechtsvorschriften, bis maximal zum Ablauf des zweiten Lebensjahres eines Kindes.
 
@@ -267,10 +267,11 @@ Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe
 - 2. der Nachweis bis spätestens zur Vollendung des dritten Lebensjahres des Kindes nachgebracht wird.
 
 ## § 24d
-<!-- {"label":"§ 24d","id":"NOR40111591","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 24d","id":"NOR40152714","since":"2013-07-12","amended_by":"BGBl. I Nr. 117/2013"} -->
 
 **Anzuwendende Bestimmungen**
-§ 24d. § 1, 2 Abs. 2, 3, 5 und 6, § 4, § 5 Abs. 3 bis 6, § 6, § 7 Abs. 1, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein einmaliger Umstieg vom Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld nach § 5c ist pro Elternteil binnen drei Jahren ab Bezugsbeginn dieses Elternteiles möglich, sofern der für diesen Elternteil nach § 24a Abs. 1 ermittelte Tagesbetrag unter 33 € liegt oder dieser Elternteil die Anspruchsvoraussetzung nach § 24 Abs. 1 Z 2 nicht erfüllt. Der Umstieg bewirkt einen Anspruch auf Kinderbetreuungsgeld nach § 5c, so als ob diese Leistungsart anstatt des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens beantragt und bezogen worden wäre, der Antrag auf Umstieg bindet jedoch abweichend von § 26a nicht den anderen Elternteil. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche. Der Bezug von Kinderbetreuungsgeld nach diesem Abschnitt schließt einen Bezug von Kinderbetreuungsgeld nach Abschnitt 2 aus.
+§ 24d. (1) § 1, § 2 Abs. 2, 3, 5 und 6, § 4, § 5 Abs. 3 bis 6, § 6, § 7 Abs. 1, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein einmaliger Umstieg vom Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld nach § 5c ist pro Elternteil binnen drei Jahren ab der erstmaligen Antragstellung dieses Elternteiles möglich, sofern der für diesen Elternteil nach § 24a Abs. 1 ermittelte Tagesbetrag unter 33 € liegt oder dieser Elternteil die Anspruchsvoraussetzung nach § 24 Abs. 1 Z 2 nicht erfüllt. Der Umstieg bewirkt einen Anspruch auf Kinderbetreuungsgeld nach § 5c, so als ob diese Leistungsart anstatt des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens beantragt und bezogen worden wäre, der Antrag auf Umstieg bindet jedoch abweichend von § 26a nicht den anderen Elternteil. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche. Der Bezug von Kinderbetreuungsgeld nach diesem Abschnitt schließt einen Bezug von Kinderbetreuungsgeld nach Abschnitt 2 aus.
+(2) (Anm.: Tritt mit 1.1.2014 in Kraft.)
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40134782","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
@@ -545,10 +546,14 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (24) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft und ist auf Geburten nach dem 30. September 2009 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40134793","since":"2011-12-29","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 50","id":"NOR40152718","since":"2013-07-12","amended_by":"BGBl. I Nr. 117/2013"} -->
 
 § 50. (1) §§ 24a Abs. 1, 25 Abs. 2 und 3, 31 Abs. 4, 32 Abs. 1 und 3, 36 Abs. 2, 37 Abs. 1, 38 Abs. 2 und 3, 42 und 43 samt Überschriften sowie 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
 (2) §§ 8 Abs. 1 Z 2, 8b Abs. 1 Z 1 und 2, 24 Abs 1 Z 2 und Abs. 2 sowie 24a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind für Geburten nach dem 31. Dezember 2011 anzuwenden.
 (3) §§ 8 Abs. 1 Z 1, 9 Abs. 3 und 24 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind auf Bezugszeiträume ab 1. Jänner 2012 anzuwenden.
 (4) § 40 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2011 tritt mit Ablauf des 31. Dezember 2011 außer Kraft, ist jedoch für Geburten bis 31. Dezember 2009 weiter anzuwenden.
 (5) § 48 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 tritt mit 1. Jänner 2012 in Kraft, ist jedoch in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2011 für Geburten bis 31. Dezember 2009 weiter anzuwenden.
+(6) § 8 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2013 tritt mit 1. Jänner 2010 in Kraft und ist auf Bezugszeiträume ab 1. Jänner 2010 anzuwenden.
+(7) §§ 9 Abs. 3 und 24 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2013 treten mit 1. Jänner 2014 in Kraft und sind auf Bezugszeiträume ab 1. Jänner 2014 anzuwenden.
+(8) §§ 24d Abs. 2, 26a und 36 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2013 treten mit 1. Jänner 2014 in Kraft und sind auf erstmalige Antragstellungen ab 1. Jänner 2014 anzuwenden.
+(9) § 31 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2013 tritt mit 1. Jänner 2013 in Kraft.
