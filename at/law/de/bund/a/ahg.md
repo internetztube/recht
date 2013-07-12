@@ -109,13 +109,14 @@ für haftbar erachtet, den Streit zu verkünden (§ 21 ZPO). Diese können dem R
 § 14. Die Bestimmungen dieses Abschnittes finden auch Anwendung, wenn der Rückersatzanspruch des Rechtsträgers gegen den Nachlaß oder die Erben eines Organes geltend gemacht wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40148293","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40153329","since":"2013-07-12","amended_by":"BGBl. I Nr. 122/2013"} -->
 
 **III. Abschnitt**
 **Schlussbestimmungen**
-§ 15. In der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
+§ 15. (1) In der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
 - 1. der Titel, die Abschnittsbezeichnungen und Abschnittsüberschriften, § 1 Abs. 1, § 3 Abs. 2, § 10 Abs. 1, § 11 in der Fassung der Z 8, § 12 Abs. 2, § 13 Abs. 2 und 3 und § 16 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes; gleichzeitig tritt § 10 Abs. 3 außer Kraft;
 - 2. § 2 Abs. 2 und § 11 Abs. 1 und 2 in der Fassung der Z 9 mit 1. Jänner 2014.
+(2) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2013 tritt mit Ablauf des 28. Februar 2013 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40148291","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
