@@ -25,7 +25,7 @@ language_status: "official"
 § 1. Die Universitäten sind berufen, der wissenschaftlichen Forschung und Lehre, der Entwicklung und der Erschließung der Künste sowie der Lehre der Kunst zu dienen und hiedurch auch verantwortlich zur Lösung der Probleme des Menschen sowie zur gedeihlichen Entwicklung der Gesellschaft und der natürlichen Umwelt beizutragen. Universitäten sind Bildungseinrichtungen des öffentlichen Rechts, die in Forschung und in forschungsgeleiteter akademischer Lehre auf die Hervorbringung neuer wissenschaftlicher Erkenntnisse sowie auf die Erschließung neuer Zugänge zu den Künsten ausgerichtet sind. Im gemeinsamen Wirken von Lehrenden und Studierenden wird in einer aufgeklärten Wissensgesellschaft das Streben nach Bildung und Autonomie des Individuums durch Wissenschaft vollzogen. Die Förderung des wissenschaftlichen Nachwuchses geht mit der Erarbeitung von Fähigkeiten und Qualifikationen sowohl im Bereich der wissenschaftlichen und künstlerischen Inhalte als auch im Bereich der methodischen Fertigkeiten mit dem Ziel einher, zur Bewältigung der gesellschaftlichen Herausforderungen in einer sich wandelnden humanen und geschlechtergerechten Gesellschaft beizutragen. Um den sich ständig wandelnden Erfordernissen organisatorisch, studien- und personalrechtlich Rechnung zu tragen, konstituieren sich die Universitäten und ihre Organe in größtmöglicher Autonomie und Selbstverwaltung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40033896","since":"2002-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40153050","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Leitende Grundsätze**
 § 2. Die leitenden Grundsätze für die Universitäten bei der Erfüllung ihrer Aufgaben sind:
@@ -33,7 +33,7 @@ language_status: "official"
 - 2. Verbindung von Forschung und Lehre, Verbindung der Entwicklung und Erschließung der Künste und ihrer Lehre sowie Verbindung von Wissenschaft und Kunst;
 - 3. Vielfalt wissenschaftlicher und künstlerischer Theorien, Methoden und Lehrmeinungen;
 - 4. Lernfreiheit;
-- 5. Berücksichtigung der Erfordernisse der Berufszugänge;
+- 5. Berücksichtigung der Erfordernisse der Berufszugänge, insbesondere für das Lehramt an Schulen bzw. Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen;
 - 6. Mitsprache der Studierenden, insbesondere bei Studienangelegenheiten, bei der Qualitätssicherung der Lehre und der Verwendung der Studienbeiträge;
 - 7. nationale und internationale Mobilität der Studierenden, der Absolventinnen und Absolventen sowie des wissenschaftlichen und künstlerischen Universitätspersonals;
 - 8. Zusammenwirken der Universitätsangehörigen;
@@ -43,7 +43,7 @@ language_status: "official"
 - 12. Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit der Gebarung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40033897","since":"2002-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40153051","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Aufgaben**
 § 3. Die Universitäten erfüllen im Rahmen ihres Wirkungsbereichs folgende Aufgaben:
@@ -51,7 +51,7 @@ language_status: "official"
 - 2. Bildung durch Wissenschaft und durch die Entwicklung und Erschließung der Künste;
 - 3. wissenschaftliche, künstlerische, künstlerisch-pädagogische und künstlerisch-wissenschaftliche Berufsvorbildung, Qualifizierung für berufliche Tätigkeiten, die eine Anwendung wissenschaftlicher Erkenntnisse und Methoden erfordern, sowie Ausbildung der künstlerischen und wissenschaftlichen Fähigkeiten bis zur höchsten Stufe;
 - 4. Heranbildung und Förderung des wissenschaftlichen und künstlerischen Nachwuchses;
-- 5. Weiterbildung, insbesondere der Absolventinnen und Absolventen von Universitäten;
+- 5. Weiterbildung, insbesondere der Absolventinnen und Absolventen von Universitäten und von Pädagoginnen und Pädagogen;
 - 6. Koordinierung der wissenschaftlichen Forschung (Entwicklung und Erschließung der Künste) und der Lehre innerhalb der Universität;
 - 7. Unterstützung der nationalen und internationalen Zusammenarbeit im Bereich der wissenschaftlichen Forschung und Lehre sowie der Kunst;
 - 8. Unterstützung der Nutzung und Umsetzung ihrer Forschungsergebnisse in der Praxis und Unterstützung der gesellschaftlichen Einbindung von Ergebnissen der Entwicklung und Erschließung der Künste;
@@ -151,7 +151,7 @@ language_status: "official"
 (13) Die Bundesministerin oder der Bundesminister kann im Falle der drohenden oder eingetretenen Zahlungsunfähigkeit der Universität ein Sanierungskonzept als verbindlichen Rahmen für ihre Wirtschaftsführung vorgeben, welches dem Ziel dient, im Rahmen einer geordneten Gebarung die künftige, dauerhafte Leistungsfähigkeit der Universität zu erreichen. Das Sanierungskonzept kann die Bestellung einer Universitätskuratorin, eines Universitätskurators oder von mehreren Universitätskuratorinnen oder Universitätskuratoren beinhalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40109703","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40153053","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Leistungsvereinbarung**
 § 13. (1) Die Leistungsvereinbarung ist ein öffentlich-rechtlicher Vertrag. Sie ist zwischen den einzelnen Universitäten und dem Bund im Rahmen der Gesetze für jeweils drei Jahre abzuschließen.
@@ -178,11 +178,12 @@ Die Universität hat ihre Aktivitäten zur gemeinsamen Nutzung von Organisations
   - j) Festlegung von Indikatoren:
 Es sind Indikatoren festzulegen, anhand derer die Erreichung von bestimmten Leistungsvereinbarungszielen gemessen werden kann; die betreffenden Indikatoren sind in die Wissensbilanz der Universität aufzunehmen.
   - k) an den Medizinischen Universitäten:
-In den Studien Humanmedizin und Zahnmedizin die Festlegung der Anzahl der Studienplätze im Sinne einer bedarfsgerechten Studienplatzentwicklung, sodass unter Wahrung der in § 124b Abs. 5 geregelten Schutzinteressen sichergestellt ist, dass bis zum Wintersemester 2015/16 bis zu 2.000 Studienanfängerinnen und -anfängern die Aufnahme des Studiums möglich ist; bei der Aufteilung der Studierenden zwischen den Universitäten sind die bisherigen Studierendenzahlen zu berücksichtigen. Die Aufteilung der Studierenden auf die Studien Humanmedizin und Zahnmedizin ist zu regeln.
+In den Studien Humanmedizin und Zahnmedizin die Festlegung der Anzahl der Studienplätze im Sinne einer bedarfsgerechten Studienplatzentwicklung, sodass unter Wahrung der in § 124b Abs. 5 geregelten Schutzinteressen sichergestellt ist, dass bis zum Wintersemester 2015/16 bis zu 2.000 Studienanfängerinnen und anfängern die Aufnahme des Studiums möglich ist; bei der Aufteilung der Studierenden zwischen den Universitäten sind die bisherigen Studierendenzahlen zu berücksichtigen. Die Aufteilung der Studierenden auf die Studien Humanmedizin und Zahnmedizin ist zu regeln.
   - l) an der Veterinärmedizinischen Universität Wien:
-Im Diplomstudium Veterinärmedizin die Festlegung der Anzahl der Studienplätze im Sinne einer bedarfsgerechten Studienplatzentwicklung, sodass sichergestellt ist, dass bis zum Wintersemester 2015/16 bis zu 250 Studienanfängerinnen und -anfängern die Aufnahme des Studiums möglich ist.
+Im Diplomstudium Veterinärmedizin die Festlegung der Anzahl der Studienplätze im Sinne einer bedarfsgerechten Studienplatzentwicklung, sodass sichergestellt ist, dass bis zum Wintersemester 2015/16 bis zu 250 Studienanfängerinnen und anfängern die Aufnahme des Studiums möglich ist.
   - m) an den Universitäten Wien, Salzburg, Graz, Innsbruck und Klagenfurt:
-Im Studium Psychologie die Festlegung der Anzahl der Studienplätze im Sinne einer bedarfsgerechten Studienplatzentwicklung, sodass sichergestellt ist, dass bis zum Wintersemester 2015/16 bis zu 2.300 Studienanfängerinnen und -anfängern die Aufnahme des Studiums möglich ist; bei der Aufteilung der Studierenden zwischen den Universitäten sind die bisherigen Studierendenzahlen zu berücksichtigen.
+Im Studium Psychologie die Festlegung der Anzahl der Studienplätze im Sinne einer bedarfsgerechten Studienplatzentwicklung, sodass sichergestellt ist, dass bis zum Wintersemester 2015/16 bis zu 2.300 Studienanfängerinnen und anfängern die Aufnahme des Studiums möglich ist; bei der Aufteilung der Studierenden zwischen den Universitäten sind die bisherigen Studierendenzahlen zu berücksichtigen.
+  - n) in Bezug auf Studien für das Lehramt an Schulen bzw. Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen: Grundlage der Leistungsvereinbarung ist bei neu eingerichteten Studien eine positive Stellungnahme des Qualitätssicherungsrates für Pädagoginnen- und Pädagogenbildung.
 - 2. die Leistungsverpflichtung des Bundes: Zuteilung des Grundbudgets, unter Berücksichtigung der Kriterien für das Grundbudget;
 - 3. Inhalt, Ausmaß und Umfang der Ziele sowie Zeitpunkt der Zielerreichung;
 - 4. Aufteilung der Zuweisung des Grundbudgets auf das Budgetjahr;
@@ -901,7 +902,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 § 50. Die Universität sowie Gesellschaften, deren Geschäftsanteile die Universität mittelbar oder unmittelbar zu mehr als 50 vH hält, sind berechtigt, sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, gegen Entgelt rechtlich beraten und vertreten zu lassen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40109723","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 51","id":"NOR40153054","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **II. Teil**
 **Studienrecht**
@@ -939,6 +940,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 - 27. Gemeinsame Studienprogramme sind ordentliche Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren österreichischen Universitäten, Erhaltern von Fachhochschul-Studiengängen, Privatuniversitäten oder Pädagogischen Hochschulen sowie ausländischen anerkannten postsekundären Bildungseinrichtungen in der Form eines joint, double oder multiple degree programs durchgeführt werden, wobei in diesen Vereinbarungen festgelegt sein muss, welche Leistungen die betreffenden Studierenden an den beteiligten Institutionen zu erbringen haben.
 - 28. Nostrifizierung ist die Anerkennung eines ausländischen Studienabschlusses als Abschluss eines inländischen ordentlichen Studiums.
 - 29. Qualifikationsprofil ist jener Teil des Curriculums, der beschreibt, welche wissenschaftlichen und beruflichen Qualifikationen die Studierenden durch die Absolvierung des betreffenden Studiums erwerben.
+- 30. Induktionslehrveranstaltungen sind Lehrveranstaltungen, die den Absolventinnen und Absolventen von Lehramtsstudien während ihrer Berufseinstiegsphase an einer österreichischen Schule zur wissenschaftlichen Begleitung und Reflexion der Praxis im jeweiligen pädagogisch-praktischen Berufsfeld dienen.
 (3) Studierende sind die nach den Bestimmungen dieses Bundesgesetzes durch das Rektorat zum Studium an der Universität zugelassenen Personen.
 (4) Das Recht, als Vertreterin oder als Vertreter der Studierenden in Kollegialorganen tätig zu werden, richtet sich nach dem Hochschülerinnen- und Hochschülerschaftsgesetz 1998, BGBl. I Nr. 22/1999.
 
@@ -956,7 +958,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 (2) Die Aufgliederung der vorgesehenen Unterrichtseinheiten auf unterrichtliche Betreuung und Selbststudium, das Lehrangebot und die vorgesehenen Lernmaterialien sind den Studierenden vor Beginn der Fernstudieneinheit in geeigneter Weise bekannt zu machen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40109748","since":"2012-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 54","id":"NOR40153055","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **2. Abschnitt**
 **Studien**
@@ -973,11 +975,15 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 - 9. Medizinische Studien;
 - 10. Lehramtsstudien.
 (2) Neu einzurichtende Studien dürfen nur als Bachelor-, Master- oder Doktoratsstudien eingerichtet werden.
-(3) Der Arbeitsaufwand für Bachelorstudien hat 180 ECTS-Anrechnungspunkte und für Masterstudien mindestens 120 ECTS-Anrechnungspunkte zu betragen. Der Arbeitsaufwand für ein Bachelorstudium kann in Ausnahmefällen, wenn dies zur Erlangung der Beschäftigungsfähigkeit zwingend erforderlich ist und diese Studiendauer international vergleichbar ist, bis zu 240 ECTS-Anrechnungspunkte betragen. Zur Beschäftigungsfähigkeit ist die Vorlage eines nach international anerkannten wissenschaftlichen Kriterien erstellten Gutachtens erforderlich. In den Humanmedizinischen und Zahnmedizinischen Studien kann der Arbeitsaufwand für das Bachelor- und das Masterstudium insgesamt 360 ECTS-Anrechnungspunkte betragen. Die Berufsberechtigung für den Beruf der Ärztin oder des Arztes und der Zahnärztin oder des Zahnarztes bzw. für sonstige Gesundheitsberufe richtet sich ausschließlich nach den jeweiligen berufsrechtlichen Regelungen, insbesondere nach der Richtlinie des Europäischen Parlaments und des Rates über die Anerkennung von Berufsqualifikationen vom 7. September 2005, 2005/36/EG.
+(3) Der Arbeitsaufwand für Bachelorstudien hat 180 ECTS-Anrechnungspunkte und für Masterstudien mindestens 120 ECTS-Anrechnungspunkte zu betragen. Der Arbeitsaufwand für ein Bachelorstudium kann in Ausnahmefällen, wenn dies zur Erlangung der Beschäftigungsfähigkeit zwingend erforderlich ist und diese Studiendauer international vergleichbar ist, bis zu 240 ECTS-Anrechnungspunkte betragen. Zur Beschäftigungsfähigkeit ist die Vorlage eines nach international anerkannten wissenschaftlichen Kriterien erstellten Gutachtens erforderlich. In den Humanmedizinischen und Zahnmedizinischen Studien kann der Arbeitsaufwand für das Bachelor- und das Masterstudium insgesamt 360 ECTS-Anrechnungspunkte betragen. Die Berufsberechtigung für den Beruf der Ärztin oder des Arztes und der Zahnärztin oder des Zahnarztes bzw. für sonstige Gesundheitsberufe richtet sich ausschließlich nach den jeweiligen berufsrechtlichen Regelungen, insbesondere nach der Richtlinie des Europäischen Parlaments und des Rates über die Anerkennung von Berufsqualifikationen vom 7. September 2005, 2005/36/EG. (3) Der Arbeitsaufwand für Masterstudien hat mindestens 60 ECTS-Anrechnungspunkte zu betragen, wenn das gemäß § 64 Abs. 5 zu Grunde liegende Bachelorstudium 240 ECTS-Anrechnungspunkte betragen hat. Für das Bachelorstudium für das Lehramt an Schulen beträgt der Arbeitsaufwand 240 ECTS-Anrechnungspunkte und es ist kein Gutachten zur Beschäftigungsfähigkeit zu erstellen, für Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen beträgt der Arbeitsaufwand mindestens 180 ECTS-Anrechnungspunkte. Masterstudien zur Erlangung eines Lehramtes im Bereich Sekundarstufe (Allgemeinbildung) haben mindestens 90 ECTS-Anrechnungspunkte zu umfassen.
 (3a) Die Curricula für Bachelorstudien haben ein Qualifikationsprofil (§ 51 Abs. 2 Z 29) zu enthalten. Bei der Gestaltung der Curricula für Bachelorstudien ist überdies sicherzustellen, dass Auslandsstudien ohne Verlust von Studienzeiten möglich sind.
 (4) Die Dauer von Doktoratsstudien beträgt mindestens drei Jahre. Das Studium darf als „Doctor of Philosophy“-Doktoratsstudium bezeichnet und der akademische Grad „Doctor of Philosophy“, abgekürzt „PhD“, verliehen werden.
-(5) Curricula und deren Änderungen sind vor der Beschlussfassung dem Rektorat und dem Universitätsrat, Curricula theologischer Studien auch den zuständigen kirchlichen Stellen zur Stellungnahme zuzuleiten. Curricula und deren Änderungen treten bei Veröffentlichung im Mitteilungsblatt vor dem 1. Juli mit dem 1. Oktober desselben Jahres in Kraft; bei Veröffentlichung nach dem 30. Juni treten sie mit 1. Oktober des nächsten Jahres in Kraft.
+(5) Curricula und deren Änderungen sind vor der Beschlussfassung dem Rektorat, Curricula theologischer Studien auch den zuständigen kirchlichen Stellen sowie Curricula zu Studien für das Lehramt an Schulen bzw. Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen auch dem Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung zur Stellungnahme zuzuleiten. Curricula und deren Änderungen treten bei Veröffentlichung im Mitteilungsblatt vor dem 1. Juli mit dem 1. Oktober desselben Jahres in Kraft; bei Veröffentlichung nach dem 30. Juni treten sie mit 1. Oktober des nächsten Jahres in Kraft.
 (6) Für die pädagogische und fachdidaktische Ausbildung in Lehramtsstudien sind in den Curricula unbeschadet der schulpraktischen Ausbildung 20 bis 25 vH des gesamten Arbeitspensums für das jeweilige Unterrichtsfach vorzusehen.
+(6a) Für Absolventinnen und Absolventen eines Lehramtsstudiums können von den Universitäten Induktionslehrveranstaltungen angeboten werden.
+(6b) Das Rektorat einer Universität ist berechtigt, jenen allgemeinbildenden oder berufsbildenden höheren Schulen, die bei der Durchführung von Praxisveranstaltungen für Studierende der Bachelor- und Master-Lehramtsstudien kooperieren, die Bezeichnung „Kooperationsschule“ mit dem Zusatz der jeweiligen Universität zu verleihen.
+(6c) Angebote von Bachelor- und Masterstudien zur Erlangung eines Lehramtes für Volksschulen, Sonderschulen, Polytechnische Schulen, Hauptschulen, Neue Mittelschulen oder für den Bereich der Berufsbildung können nur in Form eines mit einer (oder mehreren) Pädagogischen Hochschulen gemeinsam eingerichteten Studiums angeboten und geführt werden.
+(6d) Für Studien für das Lehramt an Schulen bzw. Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen ist § 66 mit der Maßgabe anzuwenden, dass das Auswahlverfahren Teil der Studieneingangs- und Orientierungsphase zu sein hat, wenn es nach der Zulassung stattfindet.
 (7) Im Curriculum darf als Voraussetzung für die Anmeldung zu Lehrveranstaltungen, deren Verständnis besondere Vorkenntnisse erfordert, der Nachweis dieser Vorkenntnisse durch die positive Beurteilung bei einer oder mehreren Prüfungen oder in anderer zweckmäßiger Form festgelegt werden. Diese Festlegungen gelten auch für Studierende, die sich zu der betreffenden Lehrveranstaltung im Rahmen der Nutzung des Lehrangebotes oder eines individuellen Studiums anmelden.
 (8) Im Curriculum ist für Lehrveranstaltungen mit einer beschränkten Zahl von Teilnehmerinnen und Teilnehmern die Anzahl der möglichen Teilnehmerinnen und Teilnehmer sowie das Verfahren zur Vergabe der Plätze festzulegen. Dabei ist zu beachten, dass den bei einer Anmeldung zurückgestellten Studierenden daraus keine Verlängerung der Studienzeit erwächst. Im Bedarfsfall sind überdies Parallellehrveranstaltungen, allenfalls auch während der sonst lehrveranstaltungsfreien Zeit, anzubieten.
 (9) Studien dürfen auch gemeinsam mit anderen Universitäten sowie mit Privatuniversitäten gemäß § 3 des Universitäts-Akkreditierungsgesetzes, BGBl. I Nr. 168/1999, Erhaltern von Fachhochschul-Studiengängen gemäß § 2 des Bundesgesetzes über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993, und Pädagogischen Hochschulen gemäß § 1 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, durchgeführt werden. Bei Beteiligung von anderen als den in § 6 genannten Bildungseinrichtungen haben die beteiligten Bildungseinrichtungen eine Vereinbarung über die Durchführung, insbesondere die Zuständigkeiten (Zulassung, Ausstellung von Zeugnissen, Anerkennung von Prüfungen etc.) zu schließen. In dem von den beteiligten Bildungseinrichtungen gleichlautend zu erlassenden Curriculum ist die Zuordnung der Fächer oder Lehrveranstaltungen zu der jeweiligen Bildungseinrichtung ersichtlich zu machen. Gesetzliche Zuständigkeiten bleiben von dieser Bestimmung unberührt.
@@ -1099,7 +1105,7 @@ Weitere Gründe können in der Satzung festgelegt werden.
 (4) Über die Meldung der Fortsetzung des Studiums hat die Universität den Studierenden Studienbestätigungen auszustellen. Diese müssen jedenfalls Namen, Geburtsdatum, Matrikelnummer und Sozialversicherungsnummer der oder des Studierenden sowie den Studierendenstatus, das Studium und das Semester enthalten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40127533","since":"2011-03-31","amended_by":"BGBl. I Nr. 13/2011"} -->
+<!-- {"label":"§ 63","id":"NOR40153056","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Zulassung zu ordentlichen Studien**
 § 63. (1) Die Zulassung zu einem ordentlichen Studium setzt voraus:
@@ -1108,6 +1114,7 @@ Weitere Gründe können in der Satzung festgelegt werden.
 - 3. die Kenntnis der deutschen Sprache;
 - 4. die künstlerische Eignung für die Studien an den Universitäten gemäß § 6 Z 16 bis 21 und
 - 5. die körperlich-motorische Eignung für das Lehramtsstudium im Unterrichtsfach Bewegung und Sport und das Studium der Sportwissenschaften;
+- 5a. die Eignung für das Lehramt an Schulen bzw. Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen;
 - 6. für die erstmalige Zulassung zu einem Bachelor- oder Diplomstudium, nach Maßgabe des Vorliegens einer Verordnung der Bundesministerin oder des Bundesministers im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Unterricht, Kunst und Kultur, den Nachweis, dass die Studienwerberin oder der Studienwerber vor dem Studium eine Studienberatung in Anspruch genommen hat.
 (2) Personen, die zu dem Studium, für das die Zulassung beantragt wird, bereits an einer anderen inländischen Universität zugelassen waren, haben mit dem Antrag auf Zulassung die Abgangsbescheinigung dieser Universität vorzulegen.
 (3) Bei Nachweis der allgemeinen und der besonderen Universitätsreife sind unbefristet zuzulassen:
@@ -1130,6 +1137,10 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 - 3. es sich um Prüfungen auf der Grundlage neuer Medien, insbesondere von On-line-Studienangeboten handelt.
 (10) Personen, deren Muttersprache nicht Deutsch ist, haben die Kenntnis der deutschen Sprache, sofern und soweit diese für einen erfolgreichen Studienfortgang erforderlich ist, nachzuweisen. Der Nachweis wird insbesondere durch ein Reifezeugnis auf Grund des Unterrichts in deutscher Sprache erbracht.
 (11) Kann der Nachweis der deutschen Sprache nicht erbracht werden, so hat das Rektorat die Ablegung einer Ergänzungsprüfung vorzuschreiben, die vor der Zulassung abzulegen ist. In den künstlerischen Studien kann im Curriculum festgelegt werden, dass die Ablegung der Ergänzungsprüfung spätestens vor der Meldung der Fortsetzung des Studiums für das dritte Semester nachzuweisen ist.
+(12) Das Aufnahme- bzw. Auswahlverfahren für das Lehramt an Schulen bzw. Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen hat insbesondere folgende Vorgaben zu berücksichtigen:
+- 1. Überprüfung der für die Ausbildungserfordernisse für das Lehramt an Schulen bzw. Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen entsprechenden leistungsbezogenen, persönlichen, fachlichen und pädagogischen Eignung gemäß der für den Beruf der Pädagoginnen und Pädagogen notwendigen Kompetenzen;
+- 2. Berücksichtigung der wissenschaftlichen Kriterien für Eignungsverfahren;
+- 3. rechtzeitige Zurverfügungstellung von Informationen und Materialien auf der Homepage der Universität; bei Aufnahmeverfahren vor der Zulassung spätestens sechs Monate vor der Durchführung, bei Auswahlverfahren nach der Zulassung spätestens zu Beginn des betreffenden Semesters.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40109730","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
@@ -2135,7 +2146,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40150700","since":"2013-05-24","amended_by":"BGBl. I Nr. 79/2013"} -->
+<!-- {"label":"§ 143","id":"NOR40153057","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2160,13 +2171,13 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (19) Auf Anträge auf Anerkennung von Diplom- und Masterarbeiten bzw. künstlerische Diplom- und Masterarbeiten, die vor dem 1. Jänner 2011 gestellt wurden, ist § 85 in der Fassung des Tages vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 81/2009 weiterhin anzuwenden.
 (20) Verfahren für die Wahl der Funktion der Rektorin oder des Rektors, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 81/2009 bereits durch Übermittlung der Ausschreibung an den Universitätsrat zur Stellungnahme eingeleitet wurden, sind nach den Bestimmungen für die Wahl der Rektorin oder des Rektors in der Fassung des Tages vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 81/2009 fortzuführen.
 (21) Bis zum 1. Oktober 2013 ist für jedes an der Universität eingerichtete Bachelorstudium im Curriculum ein Qualifikationsprofil zu erstellen und im Mitteilungsblatt zu verlautbaren. Ist der Senat bei der Erlassung des Qualifikationsprofils säumig, hat der Universitätsrat von Amts wegen ein Qualifikationsprofil zu erstellen. Ist der Universitätsrat säumig, hat die Bundesministerin oder der Bundesminister die Ersatzvornahme vorzunehmen.
-(22) (Anm.: Tritt mit Ablauf des 28.2.2013 außer Kraft.)
+(Anm.: Abs. 22 aufgehoben durch BGBl. I Nr. 52/2013)
 (23) Die Regelungen über die Zulassungsvoraussetzungen zu Masterstudien und „PhD“-Doktoratsstudien gemäß § 64 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2009 treten mit Ablauf des 31. Dezember 2016 außer Kraft. Die Bundesministerin oder der Bundesminister hat die Auswirkungen der Zulassungsvoraussetzungen gemäß § 64 in Zusammenarbeit mit den Universitäten zu evaluieren und dem Nationalrat spätestens im Dezember 2015 einen Bericht über das Ergebnis der Evaluierung vorzulegen.
 (24) § 124b in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2009 tritt mit 1. Juli 2009 in Kraft und mit Ablauf des 31. Dezember 2016 außer Kraft. Die Bundesministerin oder der Bundesminister hat die Auswirkungen des § 124b auf die Anzahl der Studierenden zu evaluieren und dem Nationalrat spätestens im Dezember 2015 einen Bericht über das Ergebnis der Evaluierung vorzulegen.
 (25) § 29 Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2009 ist nur auf jene Vereinbarungen über die Zusammenarbeit anzuwenden, die nach dem Inkrafttreten dieser Bestimmung abgeschlossen werden.
 (26) Personen, die am 30. September 2009 als Universitätsprofessorin oder Universitätsprofessor gemäß § 99 aufgenommen sind, haben das Recht, Anträge auf Verlängerung ihrer Bestellung zu stellen, wobei insgesamt eine Bestellungsdauer von bis zu fünf Jahren zulässig ist.
 (27) § 60 Abs. 1b sowie § 66 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 sind auf Studierende, die das Studium ab dem Wintersemester 2011/2012 beginnen, anzuwenden.
-(28) (Anm.: Tritt mit Ablauf des 28.2.2013 außer Kraft.)
+(Anm.: Abs. 28 aufgehoben durch BGBl. I Nr. 52/2013)
 (29) § 12 Abs. 2, Abs. 3 erster Satz und Abs. 5 bis 9 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft, wobei die im Jahr 2012 stattfindenden Verhandlungen für die Leistungsvereinbarungen der Leistungsvereinbarungsperiode 2013 bis 2015 sowie deren Abschlüsse bereits in Hinblick auf die ab 1. Jänner 2013 geltenden Rechtslage erfolgen. Die Verordnung gemäß § 12 Abs. 9 in der Fassung des 2. Stabilitätsgesetzes 2012 kann bereits vor dem 1. Jänner 2013 erlassen werden, sie darf aber frühestens mit 1. Jänner 2013 in Kraft treten.
 (29) § 61 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2012 sind erstmalig für das Wintersemester 2012/2013 anzuwenden. § 90 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2012 ist auf Nostrifizierungsanträge anzuwenden, die nach dem 1. Mai 2012 gestellt werden.
 (30) Studienbeiträge gemäß § 91 Abs. 1 bis 3 in der Fassung BGBl. I Nr. 18/2013 sind ab dem Sommersemester 2013 zu entrichten. Kommt es bis 1. Juni 2014 zu keiner Neuerung der Studienbeitragsregelung, so bleibt die vorliegende Fassung in Geltung. Folgende Regelungen über Studienbeiträge in Satzungen von Universitäten gelten vom 1. Juni 2012 bis zum Wirksamwerden des § 91 Abs. 1 bis 3 in der Fassung BGBl. I Nr. 18/2013 als Bundesgesetze:
@@ -2184,6 +2195,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (33) §§ 64 und 66 sind unter Berücksichtigung der §§ 14g und 14i in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2013 bis spätestens 31. März 2014 zu ändern. Sollte bis zu diesem Zeitpunkt keine entsprechende Änderung der §§ 64 und 66 erfolgt sein, tritt § 14i mit Ablauf des 31. März 2014 außer Kraft.
 (34) § 14h tritt mit 1. Jänner 2013 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft. Die Bundesministerin oder der Bundesminister hat die Auswirkungen der Zulassungsvoraussetzungen gemäß § 14h in Zusammenarbeit mit den Universitäten zu evaluieren und dem Nationalrat spätestens im Dezember 2015 einen Bericht über das Ergebnis der Evaluierung vorzulegen. Schwerpunkt der Evaluierung ist die Zusammensetzung der Studienwerberinnen und -werber bzw. der Studierenden in sozialer und kultureller Hinsicht sowie nach Geschlecht und Staatsangehörigkeit.
 (35) § 13 Abs. 9 und 10, § 13a Abs. 6, § 25 Abs. 1 Z 12, § 43 Abs. 7, § 45 Abs. 7, § 46 Abs. 1 und 2, § 79 Abs. 1, § 92 Abs. 8, § 103 Abs. 9 und § 125 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(35) § 63 Abs. 1 Z 5a und Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2013 sind auf Studierende, die das Studium ab dem Wintersemester 2014/2015 beginnen, anzuwenden.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40034038","since":"2002-10-01"} -->
