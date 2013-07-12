@@ -4680,6 +4680,15 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 **Arbeitsrechtssachen**
 § 618. Für Schiedsverfahren in Arbeitsrechtssachen nach § 50 Abs. 1 ASGG gilt § 617 Abs. 2 bis Abs. 7 sinngemäß.
 
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40152970","since":"2013-07-12"} -->
+
+**Artikel 3**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 118/2013, zu den §§ 615, 616, 617 und 618, RGBl. Nr. 113/1895)**
+(1) Art. 1 (Änderung der Zivilprozessordnung) tritt mit 1. Jänner 2014 in Kraft.
+(2) § 615, § 616 Abs. 1, § 617 Abs. 8 bis 11 und § 618 ZPO in der Fassung des Art. 1 dieses Bundesgesetzes sind anzuwenden, wenn der das gerichtliche Verfahren einleitende Schriftsatz nach dem 31. Dezember 2013 bei Gericht angebracht wird.
+
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40128066","since":"2011-05-01"} -->
 
