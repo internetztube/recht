@@ -30,17 +30,14 @@ language_status: "official"
 - 10. „Mitgliedstaat“: jeder Staat, der Vertragspartei des Vertrages über die Europäische Union ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40137374","since":"2012-04-01"} -->
+<!-- {"label":"§ 2","id":"NOR40152595","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Online-Sammelsysteme**
 § 2. (1) Ein Organisator, der beabsichtigt, Unterstützungsbekundungen zu einer Bürgerinitiative mittels eines Online-Sammelsystems zu sammeln und mit diesem in Österreich zu speichern, hat bei der Bundeswahlbehörde die Ausstellung einer Bescheinigung gemäß Art. 6 Abs. 3 der Verordnung zu beantragen.
 (2) Zu diesem Zweck hat ein Organisator der Bundeswahlbehörde ein Online-Sammelsystem in elektronischer Form samt den erforderlichen Nachweisen, insbesondere technischen Spezifikationen, Betriebs- und Sicherheitskonzepten, vorzulegen, damit die Bundeswahlbehörde überprüfen kann, ob das Online-Sammelsystem den von der Kommission gemäß Art. 6 Abs. 5 der Verordnung verabschiedeten technischen Spezifikationen für die Umsetzung von Art. 6 Abs. 4 der Verordnung entspricht. Sofern der Antragsteller für das Online-Sammelsystem die Software verwendet, die die Kommission nach Art. 6 Abs. 2 der Verordnung zur Verfügung stellt, genügt es für den Nachweis der Erfüllung der Voraussetzungen an die Software, wenn der Antragsteller nachweist, dass er diese Software unverändert verwendet.
-(3) Die Beantragung der Ausstellung einer Bescheinigung gemäß § 2 Abs. 1 ist nur zulässig, wenn
-- 1. die Bürgerinitiative bei der Kommission gemäß Art. 4 Abs. 1 der Verordnung angemeldet worden ist und
-- 2. dem Online-Sammelsystem nicht schon in einem anderen Mitgliedstaat die Ausstellung der Bescheinigung gemäß Art. 6 Abs. 3 der Verordnung versagt worden ist.
-(4) Für ein vorgelegtes Online-Sammelsystem, das den Voraussetzungen des Abs. 3 entspricht, hat die Bundeswahlbehörde innerhalb von einem Monat ab der Antragstellung gemäß Abs. 1 eine Bescheinigung gemäß Art. 6 Abs. 3 der Verordnung auszustellen, wenn eine Überprüfung des Online-Sammelsystems ergeben hat, dass dieses die Voraussetzungen des Art. 6 Abs. 4 und 5 der Verordnung erfüllt.
-(5) Zum Zweck der Überprüfung gemäß Abs. 4 hat sich die Bundeswahlbehörde einer Bestätigungsstelle gemäß § 19 des Signaturgesetzes, BGBl. I Nr. 190/1999, zu bedienen, die die Voraussetzungen des Art. 6 Abs. 4 der Verordnung und die Einhaltung der relevanten Normen gemäß der Durchführungsverordnung zu prüfen hat. Soweit erforderlich, hat ein Organisator technische Gutachten und Zertifizierungen von technischen Komponenten vorzulegen.
-(6) Für den Fall, dass dem Antrag gemäß Abs. 1 nicht stattgegeben wird, hat die Bundeswahlbehörde den Antragsteller hierüber schriftlich zu verständigen. Die Mitgliedstaaten sowie die Kommission sind hierüber ebenfalls unverzüglich in Kenntnis zu setzen.
+(3) Für ein vorgelegtes Online-Sammelsystem, das den Voraussetzungen des Abs. 3 entspricht, hat die Bundeswahlbehörde innerhalb von einem Monat ab der Antragstellung gemäß Abs. 1 eine Bescheinigung gemäß Art. 6 Abs. 3 der Verordnung auszustellen, wenn eine Überprüfung des Online-Sammelsystems ergeben hat, dass dieses die Voraussetzungen des Art. 6 Abs. 4 und 5 der Verordnung erfüllt.
+(4) Zum Zweck der Überprüfung gemäß Abs. 4 hat sich die Bundeswahlbehörde einer Bestätigungsstelle gemäß § 19 des Signaturgesetzes, BGBl. I Nr. 190/1999, zu bedienen, die die Voraussetzungen des Art. 6 Abs. 4 der Verordnung und die Einhaltung der relevanten Normen gemäß der Durchführungsverordnung zu prüfen hat. Soweit erforderlich, hat ein Organisator technische Gutachten und Zertifizierungen von technischen Komponenten vorzulegen.
+(5) Für den Fall, dass dem Antrag gemäß Abs. 1 nicht stattgegeben wird, hat die Bundeswahlbehörde den Antragsteller hierüber schriftlich zu verständigen. Die Mitgliedstaaten sowie die Kommission sind hierüber ebenfalls unverzüglich in Kenntnis zu setzen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40137375","since":"2012-04-01"} -->
@@ -68,10 +65,10 @@ language_status: "official"
 (8) Innerhalb von einem Monat nach der Ausstellung der Bescheinigung gemäß Abs. 6, frühestens jedoch nach Ablauf der Frist gemäß § 4 Abs. 1, hat die Bundeswahlbehörde alle Unterstützungsbekundungen sowie etwaige Kopien davon zu vernichten und die Datenbank gemäß Abs. 2 zu löschen, sofern nicht beim Verfassungsgerichtshof eine Anfechtung gemäß § 4 anhängig ist. In diesem Fall hat die Vernichtung innerhalb einer Woche nach Abschluss des Verfahrens vor dem Verfassungsgerichtshof zu erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40137376","since":"2012-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR40152596","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Anfechtung der Bürgerinitiative**
-§ 4. (1) Innerhalb von vier Wochen nach dem Tag einer Verständigung gemäß § 2 Abs. 6 oder § 3 Abs. 4 oder nach dem Tag der Verlautbarung gemäß § 3 Abs. 7 kann die Feststellung der Bundeswahlbehörde wegen Rechtswidrigkeit des Verfahrens von einem Organisator beim Verfassungsgerichtshof angefochten werden. Die Anfechtung hat den begründeten Antrag auf Nichtigerklärung der Feststellung der Bundeswahlbehörde zu enthalten. In der Anfechtung ist auch ein bevollmächtigter Vertreter namhaft zu machen.
+§ 4. (1) Innerhalb von vier Wochen nach dem Tag einer Verständigung gemäß § 2 Abs. 5 oder § 3 Abs. 4 oder nach dem Tag der Verlautbarung gemäß § 3 Abs. 7 kann die Feststellung der Bundeswahlbehörde wegen Rechtswidrigkeit des Verfahrens von einem Organisator beim Verfassungsgerichtshof angefochten werden. Die Anfechtung hat den begründeten Antrag auf Nichtigerklärung der Feststellung der Bundeswahlbehörde zu enthalten. In der Anfechtung ist auch ein bevollmächtigter Vertreter namhaft zu machen.
 (2) Auf das Verfahren über solche Anfechtungen sind die Bestimmungen der §§ 68 Abs. 2, 69 Abs. 1 sowie 70 Abs. 1 und 4 des Verfassungsgerichtshofgesetzes 1953, BGBl. Nr. 85/1953, sinngemäß anzuwenden. Der Verfassungsgerichtshof hat in seinem Erkenntnis gegebenenfalls auch die ziffernmäßige Ermittlung der Bundeswahlbehörde richtigzustellen.
 
 ## § 5
