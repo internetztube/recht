@@ -242,7 +242,7 @@ geltend gemacht werden. Den juristischen Personen nach Z 2 sind Gesellschaften g
 (4) Für Anträge, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, ist § 9 Abs. 3 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Anträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, sind § 132 Abs. 1 und 3 und § 168 Abs. 1, 2 und 3 erster Satz des Patentgesetzes 1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden. Für Wiedereinsetzungsanträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, ist § 17 letzter Halbsatz in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40078574","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
+<!-- {"label":"§ 27","id":"NOR40152706","since":"2013-07-12","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **Inkrafttreten**
 § 27. (1) Dieses Bundesgesetz tritt mit dem Beginn des dritten auf seine Kundmachung folgenden Monates in Kraft.
@@ -252,6 +252,7 @@ geltend gemacht werden. Den juristischen Personen nach Z 2 sind Gesellschaften g
 (5) § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2005 (Biotechnologie-Richtlinie – Umsetzungsnovelle) tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (6) § 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 (7) §§ 21 und 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2006 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(8) § 16 Abs. 3, 6 und 7, §§ 17, 23 Abs. 1 und § 26b Abs. 5 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40059603","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
