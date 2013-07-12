@@ -93,15 +93,16 @@ Die nach diesem Bundesgesetz errichteten Körperschaften bilden in ihrer Gesamth
 (3) Die Landeskammern, die Bundeskammer und die Fachverbände sind zur Führung des Bundeswappens berechtigt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12090030","since":"1999-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40152440","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Führung der Bezeichnung Kammer**
-§ 9. (1) Die Führung der Bezeichnung Kammer mit einem auf die Wirtschaft oder auf einen Wirtschaftszweig hinweisenden Zusatz durch andere Rechtsträger ist nur mit Genehmigung des Bundesministers für wirtschaftliche Angelegenheiten zulässig.
+§ 9. (1) Die Führung der Bezeichnung Kammer mit einem auf die Wirtschaft oder auf einen Wirtschaftszweig hinweisenden Zusatz durch andere Rechtsträger ist nur mit Genehmigung des Bundesministers für Wirtschaft, Familie und Jugend zulässig.
 (2) Die Genehmigung gemäß Abs. 1 darf nur erteilt werden, wenn der Genehmigungswerber eine Tätigkeit von größerer wirtschaftlicher Bedeutung erwarten läßt und Verwechslungen mit den nach diesem Bundesgesetz errichteten Körperschaften ausgeschlossen werden können. Vor Erteilung der Genehmigung ist die Bundeskammer zu hören.
 (3) Die unbefugte Führung der Bezeichnung Kammer ist als Verwaltungsübertretung zu verfolgen. Außerdem kann von den Kammern ein Anspruch auf Unterlassung geltend gemacht werden.
 (4) Die Genehmigung ist zu widerrufen,
 - 1. bei mißbräuchlicher Führung oder
 - 2. wenn nicht mehr alle Voraussetzungen, die zur Genehmigung geführt haben, gegeben sind.
+(5) Gegen Bescheide des Bundesministers für Wirtschaft, Familie und Jugend kann binnen vier Wochen ab Zustellung Beschwerde an das Verwaltungsgericht erhoben werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40025846","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -361,10 +362,10 @@ sowie in jeder Sparte
 (4) In Fällen besonderer Dringlichkeit ist die Bundeskammer berechtigt, Berichte, Gutachten und Vorschläge gemäß Abs. 2 unmittelbar abzugeben. Die betroffenen Landeskammern und Bundessparten sind jedoch darüber zu informieren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40025864","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 32","id":"NOR40152442","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Übertragener Wirkungsbereich**
-§ 32. (1) Der Bundeskammer obliegt im übertragenen Wirkungsbereich, an der staatlichen Verwaltung in den durch besondere Rechtsvorschriften vorgesehenen Fällen mitzuwirken und im Auftrag internationaler Organisationen tätig zu werden.
+§ 32. Der Bundeskammer obliegt im übertragenen Wirkungsbereich, an der staatlichen Verwaltung in den durch besondere Rechtsvorschriften vorgesehenen Fällen mitzuwirken und im Auftrag internationaler Organisationen tätig zu werden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40025872","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -479,13 +480,13 @@ sowie in jeder Sparte
 - 5. Angelegenheiten, die der Bundeskammer durch besondere Rechtsvorschriften übertragen sind.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40135120","since":"2012-01-11","amended_by":"BGBl. I Nr. 3/2012"} -->
+<!-- {"label":"§ 40","id":"NOR40152444","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Generalsekretär**
 § 40. (1) Der Generalsekretär leitet das Generalsekretariat nach Maßgabe der Beschlüsse der Organe der Bundeskammer und führt die laufenden Geschäfte.
 (2) Der Generalsekretär und seine Stellvertreter werden über Vorschlag des Präsidenten durch das Präsidium der Bundeskammer bestellt. Sie müssen über jenes Maß an Fachwissen und Erfahrungen verfügen, das die einwandfreie Erfüllung ihrer Aufgaben gewährleistet.
 (3) Der Wirkungsbereich der Generalsekretär-Stellvertreter wird durch das Präsidium im Einvernehmen mit dem Generalsekretär bestimmt. Einzelne Organisationseinheiten oder Aufgabenbereiche des Generalsekretariats können der ausschließlichen Leitung und Verantwortung eines Stellvertreters übertragen werden.
-(4) Der Generalsekretär und die Generalsekretär-Stellvertreter zeichnen im Rahmen ihres Wirkungsbereiches gemeinsam mit dem Präsidenten gemäß § 34 Abs. 2 die Ausfertigungen des Generalsekretariats. Insbesondere jene Ausfertigungen, welche die im § 39 Abs. 3 angeführten Angelegenheiten betreffen, zeichnen sie jeweils allein.
+(4) Der Generalsekretär und die Generalsekretär-Stellvertreter zeichnen im Rahmen ihres Wirkungsbereiches gemeinsam mit dem Präsidenten gemäß § 34 Abs. 1 Z 3 die Ausfertigungen des Generalsekretariats. Insbesondere jene Ausfertigungen, welche die im § 39 Abs. 3 angeführten Angelegenheiten betreffen, zeichnen sie jeweils allein.
 (5) Der Generalsekretär und seine Stellvertreter sind berechtigt, im Interesse einer raschen und zweckmäßigen Geschäftsführung bestimmte Angelegenheiten ihres Wirkungsbereiches an Mitarbeiter zur Besorgung und Erledigung zu übertragen. Diese Mitarbeiter sind berechtigt, die Kammer in diesen Angelegenheiten zu vertreten.
 
 ## § 43
@@ -604,10 +605,16 @@ Hiezu gehören insbesondere:
 § 51. Die Funktionsdauer der Organe der nach diesem Bundesgesetz gebildeten Organisationen beträgt fünf Jahre. Sie endet beim Einzelorgan mit der Neuwahl, bei den Kollegialorganen mit dem Zusammentritt des neugewählten Organs.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40078084","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 52","id":"NOR40152446","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Suspendierung**
-§ 52. Funktionäre, gegen welche wegen einer mit Vorsatz begangenen strafbaren Handlung, die mit einer mehr als einjährigen Freiheitsstrafe bedroht ist, ein Strafverfahren eingeleitet wurde, sind bis zum rechtskräftigen Abschluss des Strafverfahrens von der zuständigen Hauptwahlkommission zu suspendieren.
+§ 52. (1) Ein Funktionär ist von der zuständigen Hauptwahlkommission bis zum rechtskräftigen Abschluss des Strafverfahrens zu suspendieren, wenn
+- 1. über ihn die Untersuchungshaft verhängt wurde oder
+- 2. gegen ihn eine rechtswirksame Anklageschrift wegen eines Vorsatzdelikts, welches mit einer mehr als einjährigen Freiheitsstrafe bedroht ist, vorliegt.
+(2) Die Gerichte haben die zuständige Hauptwahlkommission umgehend zu verständigen
+- 1. von der Verhängung einer Untersuchungshaft über einen Funktionär oder
+- 2. vom Vorliegen einer rechtswirksamen Anklageschrift gegen einen Funktionär wegen eines in Abs. 1 Z 2 angeführten Delikts.
+(3) (Anm.: Tritt mit 1.1.2014 in Kraft.)
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12090074","since":"1999-01-01"} -->
@@ -627,12 +634,12 @@ Hiezu gehören insbesondere:
 (2) Ein Antrag auf Abberufung kann von jedem Mitglied des Kollegialorgans gestellt werden. Der Antrag ist schriftlich einzubringen und zu begründen. Die Sitzung des zuständigen Kollegialorgans ist unverzüglich, spätestens jedoch einen Monat nach Einlangen des Antrags einzuberufen. Die Abstimmung hat frühestens zwei und spätestens vier Monate nach Einlangen des Antrags stattzufinden. Für die Abstimmung ist die Anwesenheit von drei Viertel der Mitglieder und eine Mehrheit von zwei Drittel der abgegebenen gültigen Stimmen erforderlich. Stimmen bei der Abstimmung über den Antrag so viele Mitglieder des Kollegialorgans dagegen wie der einfachen Mehrheit der Mitglieder jener Wählergruppe entspricht, welcher das Einzelorgan angehört, ist der Antrag abgelehnt.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40025910","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 55","id":"NOR40152448","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **7. Abschnitt**
 **Personal**
 **Allgemeine Bestimmungen**
-§ 55. (1) Das gesamte Personal der nach diesem Bundesgesetz errichteten Organisationen der gewerblichen Wirtschaft bildet einen einheitlichen Körper.
+§ 55. (1) Das gesamte Personal der nach diesem Bundesgesetz errichteten Organisationen der gewerblichen Wirtschaft bildet einen einheitlichen Körper. Fachorganisationen und Arbeitsgemeinschaften gemäß § 16 ist es untersagt, eigenständig und direkt Personal einzustellen oder Arbeitskräfteüberlasser in Anspruch zu nehmen.
 (2) Soweit sich aus Abs. 3 nichts anderes ergibt, unterstehen die Mitarbeiter in dienstrechtlicher und fachlicher Hinsicht dem Präsidenten der jeweiligen Wirtschaftskammer. Mitarbeiter, welche im Bereich von Sparten oder Fachverbänden (Fachgruppen) beschäftigt sind, unterstehen in fachlicher Hinsicht jedoch dem jeweiligen Einzelorgan.
 (3) Die näheren dienstrechtlichen Bestimmungen einschließlich der Anstellungserfordernisse sowie der gehalts- und pensionsrechtlichen Bestimmungen werden in der Dienstordnung geregelt. Die Dienstordnung ist vom Erweiterten Präsidium der Bundeskammer zu beschließen.
 (4) Bei Entscheidungen des Präsidenten der Bundeskammer, welche einzelne Mitarbeiter betreffen, die bei Fachverbänden oder Sparten der Bundeskammer verwendet werden, ist das Einvernehmen mit dem leitenden Organ dieser Körperschaft oder Dienststelle anzustreben.
@@ -688,10 +695,10 @@ Hiezu gehören insbesondere:
 (7) Die Sitzungen der übrigen Kollegialorgane sind nicht öffentlich.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40135122","since":"2012-01-11","amended_by":"BGBl. I Nr. 3/2012"} -->
+<!-- {"label":"§ 61","id":"NOR40152449","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Beschlusserfordernisse**
-§ 61. (1) Die in diesem Bundesgesetz angeführten Kollegialorgane sind beschlussfähig, wenn sämtliche Mitglieder ordnungsgemäß geladen und, sofern gesetzlich nichts anderes bestimmt ist, mindestens ein Drittel, bei den Präsidien der Kammern und der Sparten, den Erweiterten Präsidien und dem Kontrollausschuss mindestens die Hälfte, der Mitglieder anwesend sind. In den Fällen der Stimmrechtsübertragungen gemäß § 62 Abs. 2 ist für die Beschlussfähigkeit die Anzahl der Stimmrechte maßgebend. Die Fachgruppentagung ist jedenfalls beschlussfähig, wenn die Einladung samt der Tagesordnung in der Kammerzeitung oder einem anderen allen Mitgliedern zugänglichen Publikationsorgan oder in der Fachzeitschrift der Fachgruppe verlautbart wurde, wobei die Verlautbarung mindestens 14 Tage vor dem Sitzungstermin erfolgen muss.
+§ 61. (1) Die in diesem Bundesgesetz angeführten Kollegialorgane sind beschlussfähig, wenn sämtliche Mitglieder ordnungsgemäß geladen und, sofern gesetzlich nichts anderes bestimmt ist, mindestens ein Drittel, bei den Präsidien der Kammern und der Sparten, den Erweiterten Präsidien und dem Kontrollausschuss mindestens die Hälfte, der Mitglieder anwesend sind. In den Fällen der Stimmrechtsübertragungen gemäß § 62 Abs. 2 ist für die Beschlussfähigkeit die Anzahl der Stimmrechte maßgebend. Die Fachgruppentagung ist jedenfalls beschlussfähig, wenn die Einladung samt der Tagesordnung in der Kammerzeitung oder einem anderen allen Mitgliedern zugänglichen Publikationsorgan wie der Fachzeitschrift der Fachgruppe oder dem Internet verlautbart wurde, wobei die Verlautbarung mindestens 14 Tage vor dem Sitzungstermin erfolgen muss.
 (2) Über eine Erhöhung der Grundumlage gemäß § 123 Abs. 3 kann nur ein Beschluss gefasst werden, wenn dieser Tagesordnungspunkt auf der Einladung zur Fachgruppentagung aufscheint und zudem eine Einladung an alle Mitglieder dieser Fachgruppe ausgesendet wurde. Vor der Beschlussfassung über die Erhöhung der Grundumlage ist die Meinung der grundsätzlich betroffenen Mitglieder der jeweiligen Fachgruppe (im Falle des § 123 Abs. 5 des jeweiligen Fachverbandes) auf geeignete Weise zu erkunden, wenn insgesamt eine Erhöhung des Grundumlagenaufkommens innerhalb der jeweiligen betroffenen Fachorganisation bezweckt ist. Die näheren Bestimmungen kann die Geschäftsordnung treffen.
 (3) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, werden die Beschlüsse mit einfacher Mehrheit der abgegebenen gültigen Stimmen gefasst. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Jedes Mitglied eines Kollegialorgans hat nur eine Stimme, selbst wenn es in mehrfacher Funktion Mitglied dieses Organs ist. Stimmrechtsübertragungen sind jedoch nach Maßgabe des § 62 zulässig.
 (4) Die Beschlüsse der Kammerpräsidien gemäß § 23 und § 35, der Spartenpräsidien, der Fachgruppen- und Fachverbandsausschüsse sowie der Fachvertreter können auch im Umlaufwege gefasst werden. Umlaufbeschlüsse bedürfen der Einstimmigkeit der abgegebenen Stimmen und sind im Protokoll der nächsten Sitzung des Organs anzuführen.
@@ -804,7 +811,7 @@ Hiezu gehören insbesondere:
 (5) Die Organisationen der gewerblichen Wirtschaft unterliegen bei Erfüllung der ihnen übertragenen Aufgaben nicht dem 3. Abschnitt des E-Commerce-Gesetzes, BGBl. I Nr. 152/2001.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40120695","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 73","id":"NOR40152450","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **3. Hauptstück**
 **Wahlen**
@@ -816,7 +823,7 @@ Hiezu gehören insbesondere:
 (3) Wahlberechtigt sind alle Mitglieder der Landeskammern, sofern sie die das Wahlrecht begründende Berechtigung zum Stichtag der Wahl nicht ruhend gemeldet haben. Mitglieder, deren Berechtigung zum Stichtag ruhend gemeldet ist, sind auf Antrag in die Wählerliste aufzunehmen. Die Wahlkundmachung hat einen diesbezüglichen Hinweis zu enthalten. Das Wahlrecht juristischer Personen und sonstiger Rechtsträger ist durch mit Firmenvollmacht ausgestattete Vertreter auszuüben.
 (4) Ausgeschlossen vom Wahlrecht und seiner Ausübung nach Abs. 3 sind alle physischen Personen,
 - 1. die das 18. Lebensjahr noch nicht vollendet haben;
-- 2. die vom Wahlrecht in den Nationalrat ausgeschlossen sind oder bei Besitz der Staatsbürgerschaft ausgeschlossen wären.
+- 2. die wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt wurden, bis zum Ablauf von sechs Monaten nach Vollstreckung der Strafe (dem Vollzug oder Wegfall einer mit der Freiheitsentziehung verbundenen vorbeugenden Maßnahme), im Falle der Verbüßung der Strafe durch Anrechnung einer Vorhaft mit Rechtskraft des Urteils, oder sonst vom Wahlrecht zum Nationalrat ausgeschlossen sind oder bei Besitz der Staatsbürgerschaft ausgeschlossen wären.
 (5) Ausgeschlossen vom Wahlrecht sind ferner alle physischen und juristischen Personen und sonstigen Rechtsträger, über deren Vermögen ein Insolvenzverfahren mit Ausnahme eines Sanierungsverfahrens mit Eigenverwaltung eröffnet ist oder bei denen innerhalb der letzten zwei Jahre ein Insolvenzverfahren mangels kostendeckenden Vermögens nicht eröffnet oder aufgehoben wurde.
 (6) Wählbar sind alle wahlberechtigten Personen, wenn die das Wahlrecht begründende Berechtigung durch den Wahlwerber, die juristische Person oder den sonstigen Rechtsträger, deren Vertreter gewählt werden soll, ausgeübt wird. Ein Ruhen der Berechtigung gilt als Nichtausübung; zur Ausübung eines Saisonbetriebes berechtigte Personen sind jedoch wählbar, wenn die Berechtigung in den letzten zwölf Monaten vor dem Stichtag wenigstens zeitweise ausgeübt wurde und sie in der Wählerliste eingetragen sind.
 (7) Von der Wählbarkeit ausgeschlossen sind alle
@@ -965,7 +972,7 @@ Hiezu gehören insbesondere:
 (3) Eine Änderung in der Person des Zustellungsbevollmächtigten ist von der Wählergruppe der Hauptwahlkommission anzuzeigen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40135126","since":"2012-01-11","amended_by":"BGBl. I Nr. 3/2012"} -->
+<!-- {"label":"§ 84","id":"NOR40152451","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **3. Abschnitt**
 **Ausschreibung der Wahlen, aktives und passives Wahlrecht**
@@ -982,7 +989,7 @@ Hiezu gehören insbesondere:
   - a) Den Stichtag, die Wahltage, Wahlorte und Wahllokale sowie die Wahlzeiten, wobei unterschiedliche Wahltage und Wahlzeiten für verschiedene Wahlsprengel nach Gesichtspunkten örtlicher Zweckmäßigkeit festgelegt werden können;
   - b) den Hinweis, an welcher Stelle sowie innerhalb welcher Zeit die Wählerlisten zur Einsichtnahme bereitgestellt werden;
   - c) den Hinweis, dass Kammermitglieder, deren Berechtigung zum Stichtag der Wahl ruhend gemeldet ist, über ihren Antrag in die Wählerliste aufgenommen werden;
-  - d) die Aufforderung, dass Wahlvorschläge für die Urwahlen schriftlich bei der Hauptwahlkommission spätestens sechs Wochen vor dem ersten möglichen Wahltag eingebracht werden können;
+  - d) die Aufforderung, dass Wahlvorschläge für die Urwahlen schriftlich bei der Hauptwahlkommission spätestens sieben Wochen vor dem ersten möglichen Wahltag eingebracht werden können;
   - e) die Bestimmung, dass Wahlvorschläge von wahlberechtigten Mitgliedern der jeweiligen Fachorganisation unterstützt werden müssen. Die Zahl der Unterstützer hat zu betragen:
 | Bei einer Anzahl von bis zu 25 Wahlberechtigten | 1 |
 | von 26 bis zu 100 Wahlberechtigten | 2 |
@@ -1043,7 +1050,7 @@ Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3.
 (6) Änderungen in der Anzahl der Wahlberechtigten durch Einsprüche oder Anträge auf Aufnahme in die Wählerliste sowie durch natürliche Zu- und Abgänge haben keinen Einfluss auf die gemäß § 84 Abs. 3 Z 1 lit. e und f erforderliche Anzahl an Unterstützern.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40135129","since":"2012-01-11","amended_by":"BGBl. I Nr. 3/2012"} -->
+<!-- {"label":"§ 88","id":"NOR40152452","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Wahlvorschläge**
 § 88. (1) Wählergruppen, die sich an der Wahl beteiligen wollen, haben ihre Wahlvorschläge auf Grund der Inhalte der Wahlkundmachung für die jeweiligen Fachgruppen und Fachvertretungen der Hauptwahlkommission schriftlich vorzulegen. Die Wahlvorschläge müssen bis spätestens sieben Wochen vor dem ersten möglichen Wahltag bei der Hauptwahlkommission eingelangt sein. Die Hauptwahlkommission hat den Empfang des Wahlvorschlages unter Angabe des Tages und der Zeit seines Einlangens zu bestätigen.
@@ -1052,7 +1059,7 @@ Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3.
 - 1. Die Unterstützungserklärungen der Wahlberechtigten.
 - 2. Die Zustimmung des Bewerbers zu seiner Aufnahme in den Wahlvorschlag (Zustimmungserklärung).
 - 3. Die Erklärung der juristischen Person oder des sonstigen Rechtsträgers gemäß § 85 Abs. 4 (Einverständniserklärung). Die Unterstützungserklärung und die Zustimmungserklärung sind vom Unterstützer (Bewerber) zu unterfertigen, die Einverständniserklärung ist firmenmäßig zu zeichnen.
-(4) Jeder Wahlvorschlag hat eine von bereits eingereichten oder gemäß § 89 Abs. 5 von der Hauptwahlkommission der Bundeskammer zu reihenden Wahlvorschlägen eindeutig unterscheidbare Bezeichnung zu führen. Fehlt eine solche Bezeichnung, so ist der Wahlvorschlag nach dem Listenführer, das ist der an erster Stelle vorgeschlagene Bewerber, zu benennen.
+(4) Jeder Wahlvorschlag hat eine von bereits eingereichten oder gemäß § 89 Abs. 6 von der Hauptwahlkommission der Bundeskammer zu reihenden Wahlvorschlägen eindeutig unterscheidbare Bezeichnung zu führen. Fehlt eine solche Bezeichnung, so ist der Wahlvorschlag nach dem Listenführer, das ist der an erster Stelle vorgeschlagene Bewerber, zu benennen.
 (5) Innerhalb einer Fachgruppe oder Fachvertretung kann jeder Wahlwerber nur im Wahlvorschlag einer Wählergruppe aufscheinen. Wenn er auch im Wahlvorschlag einer anderen Wählergruppe enthalten ist, ist er von der Geschäftsstelle der Hauptwahlkommission unter gleichzeitiger Übermittlung einer Abschrift des Schreibens an die Zustellungsbevollmächtigten der betroffenen Wählergruppen aufzufordern, binnen drei Tagen nach Zustellung der Aufforderung zu erklären, für welchen der Wahlvorschläge er sich entscheidet. Von allen anderen Wahlvorschlägen ist er zu streichen. Die Zustellung hat an die vom Wahlwerber auf der Zustimmungserklärung angegebene Zustelladresse zu erfolgen, sofern er nicht eine Änderung derselben der Hauptwahlkommission mitgeteilt hat. Kann die Zustellung nicht vorgenommen werden, so geht dies zu Lasten des Wahlwerbers. Sie gilt im Falle einer Hinterlegung auch dann als mit dem ersten Tag der Bereithaltung der Sendung zur Abholung bewirkt, wenn der Wahlwerber wegen Abwesenheit von der Abgabestelle oder in Folge der Änderung derselben nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte. Die Erklärung muss bis spätestens zum Ablauf des dritten Tages nach der Zustellung bei der Hauptwahlkommission eingelangt sein. Wenn er sich nicht oder nicht rechtzeitig erklärt, ist er von allen Wahlvorschlägen zu streichen.
 (6) Bereits eingereichte gültige Wahlvorschläge bleiben gültig, auch wenn nachträglich eine Verminderung der im Wahlvorschlag bezeichneten Bewerber oder Unterstützer eintritt.
 
@@ -1291,7 +1298,7 @@ Die Mitteilung gemäß lit. a) oder lit. b) muss bis spätestens drei Tage nach 
 (8) § 98 gilt sinngemäß.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40135137","since":"2012-01-11","amended_by":"BGBl. I Nr. 3/2012"} -->
+<!-- {"label":"§ 107","id":"NOR40152454","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **7. Abschnitt**
 **Fachverbände**
@@ -1300,7 +1307,7 @@ Die Mitteilung gemäß lit. a) oder lit. b) muss bis spätestens drei Tage nach 
 (2) Die Zustellungsbevollmächtigten jener Wählergruppen, die bei den Urwahlen der in den Wirkungsbereich des jeweiligen Fachverbandes fallenden Fachgruppen (Fachvertretungen) Mandate erreicht haben, können innerhalb des zeitlichen Rahmens gemäß Abs. 1 einen Besetzungsvorschlag für den Fachverbandsausschuss einreichen. Für die Einreichung der Besetzungsvorschläge gelten die Bestimmungen der §§ 85 Abs. 3 bis 6 und 88 sinngemäß. Hat eine Wählergruppe eine Bundesorganisation, ist der Besetzungsvorschlag von dieser einzubringen.
 (3) Die Zustellungsbevollmächtigten jener Wählergruppen, die berechtigt sind einen Besetzungsvorschlag gemäß Abs. 2 einzureichen, können der Hauptwahlkommission der Bundeskammer auch mitteilen, dass die Wählergruppe
 - a) sich für die Besetzung des Fachverbandsausschusses mit einer anderen Wählergruppe vereinigt und dass von dieser (vereinigten) Wählergruppe ein Besetzungsvorschlag eingebracht wird oder
-- b) das Mandat (die Mandate), welche(s) sie bei der Urwahl in den betreffenden Fachgruppen (Fachvertretungen) erreicht hat, einer oder mehreren anderen Wählergruppe(n), die einen Besetzungsvorschlag einbringt (einbringen), zurechnen lässt.
+- b) das Mandat (die Mandate), welche(s) sie bei der Urwahl in den betreffenden Fachgruppen (Fachvertretungen) erreicht hat, einer oder mehreren anderen Wählergruppe(n), die einen Besetzungsvorschlag einbringt (einbringen), zurechnen lässt, wobei sie diesfalls auch bekanntzugeben hat, welches der zugerechneten Mandate einer Person zugewiesen ist, die eine Funktion als Obmann einer Fachgruppe (Vorsitzender der Fachvertreter) innehat.
 Die Mitteilung gemäß § 107 Abs. 3 lit. a) oder lit. b) muss bis spätestens drei Tage nach dem letzten Wahltag bei der Hauptwahlkommission bei der Bundeskammer eingelangt sein. Sie ist ab dem Zeitpunkt ihres Einlangens in der Geschäftsstelle der Hauptwahlkommission unwiderrufbar.
 (4) Die Hauptwahlkommission der Bundeskammer hat die Besetzungsvorschläge zu prüfen und vorhandene Mängel innerhalb einer Woche nach Ablauf der Einreichfrist dem Zustellungsbevollmächtigten der Wählergruppe mitzuteilen. Zur Behebung der Mängel ist eine Frist von einer Woche zu setzen.
 (5) Die Hauptwahlkommission der Bundeskammer hat nach Abschluss der Mängelbehebung gemäß Abs. 4 den Wählergruppen die Mandate zuzuteilen. Von den Zustellungsbevollmächtigten gemäß Abs. 3 lit. b mitgeteilte Zurechnungen sind ebenso zu berücksichtigen wie die Zurechnung der Obmänner der zugehörigen Fachgruppen (Vorsitzende der Fachvertreter) zu der betreffenden Wählergruppe. Die Anzahl der auf die einzelnen Wählergruppen bei den Urwahlen in den betreffenden Fachgruppenausschüssen (bei den Fachvertretern) entfallenen Mandate entspricht dabei der Anzahl der abgegebenen gültigen Stimmen. Wird von einer Wählergruppe, der ein Fachgruppenobmann (Vorsitzender der Fachvertreter) angehört, kein Besetzungsvorschlag eingereicht oder steht der betreffenden Wählergruppe aufgrund des Ermittlungsverfahrens kein Mandat zu, gehört der betreffende Fachgruppenobmann (Vorsitzende der Fachvertreter) dennoch dem Fachverbandsausschuss an; das Mandat eines solchen Fachgruppenobmannes (Vorsitzenden einer Fachvertretung) ist in diesen Fällen der im Wahlkatalog festgesetzten Mandatszahl hinzuzuschlagen, doch muss sich eine Wählergruppe, die aus einer Vereinigung mit einer anderen (Abs. 3 lit. a) hervorgegangen ist oder der Mandate zugerechnet wurden (Abs. 3 lit. b), jene Obmänner zurechnen lassen, deren Mandat bei der Vereinigung übergegangen ist oder zugerechnet wurde.
@@ -1461,7 +1468,7 @@ Die Mitteilung gemäß lit. a) oder lit. b) muss bis spätestens drei Tage nach 
 (2) Die finanzielle Inanspruchnahme der Mitglieder durch Umlagen darf nur in jener Höhe erfolgen, die zur Deckung der den Organisationen der gewerblichen Wirtschaft erwachsenden Aufwendungen und zur Bildung angemessener Rücklagen erforderlich ist. Dabei sind sonstige Erträge und Einnahmen sowie die Einnahmen der Organisationen der gewerblichen Wirtschaft als Träger von Privatrechten einschließlich der Leistungsentgelte zu berücksichtigen.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40025999","since":"2004-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 122","id":"NOR40152455","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Kammerumlagen**
 § 122. (1) Zur Bedeckung der in den genehmigten Jahresvoranschlägen vorgesehenen und durch sonstige Erträge nicht gedeckten Aufwendungen der Landeskammern und der Bundeskammer kann von den Kammermitgliedern eine Umlage nach dem Grundsatz der Verhältnismäßigkeit der Inanspruchnahme eingehoben werden; die Verhältnismäßigkeit ist auch an dem Verhältnis zwischen den Umlagebeträgen und der Differenz zwischen Einkaufs- und Verkaufspreisen zu messen. Ist an einer Gesellschaft bürgerlichen Rechts ein Kammermitglied, dem für die im Rahmen der Gesellschaft ausgeübten Tätigkeiten keine Unternehmereigenschaft im Sinne der Umsatzsteuer zukommt, gemeinsam mit einer oder mehreren physischen oder juristischen Personen beteiligt, so gelten die Bemessungsgrundlagen der Gesellschaft bürgerlichen Rechts als Bemessungsgrundlage für die Umlage; diesfalls kann die Erhebung der Umlage bei der Gesellschaft bürgerlichen Rechts erfolgen. Die Umlage ist in einem Tausendsatz zu berechnen von jenen Beträgen, die
@@ -1484,6 +1491,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (6) Die Umlage gemäß Abs. 1 und 2 ist von den Abgabenbehörden des Bundes an die Bundeskammer zu überweisen. Die auf die Landeskammern entfallenden Anteile sind nach Maßgabe der Eingänge zu verrechnen und von der Bundeskammer an die Landeskammern zu überweisen. Die Aufteilung des Landeskammeranteiles auf die einzelnen Landeskammern erfolgt nach dem Verhältnis der Zahl der Kammermitglieder der Landeskammern; das Erweiterte Präsidium der Bundeskammer kann Sockelbeträge vorsehen.
 (7) Die Landeskammern können zur Bedeckung ihrer Aufwendungen festlegen, dass die Kammermitglieder eine weitere Umlage zu entrichten haben. Diese ist beim einzelnen Kammermitglied von der Summe der in seiner Unternehmung (seinen Unternehmungen) nach § 2 anfallenden Arbeitslöhne zu berechnen, wobei als Bemessungsgrundlage die Beitragsgrundlage nach § 41 Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, gilt (Zuschlag zum Dienstgeberbeitrag). Die Umlage ist in einem Hundertsatz dieser Beitragsgrundlage zu berechnen. Der Hundertsatz ist vom Wirtschaftsparlament der Landeskammer festzusetzen; er darf 0,29 vH der Beitragsgrundlage nicht übersteigen. Hat ein Kammermitglied gemeinsam mit einem oder mit mehr als einem anderen Kammermitglied eine Arbeitsgemeinschaft gebildet, so wird die weitere Umlage hinsichtlich der Arbeitslöhne, die bei der Arbeitsgemeinschaft anfallen, durch diese entrichtet. Bei einer Personengesellschaft des Handelsrechts, bei der ein Komplementär eine juristische Person oder eine Personengesellschaft des Handelsrechts ist, gehören die diesbezüglichen, bei der Komplementärgesellschaft anfallenden Arbeitslöhne auch dann zur Beitragsgrundlage, wenn die Komplementärgesellschaft keine Berechtigung nach § 2 besitzt. Die Bestimmungen der §§ 42a und 43 Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, finden auf die Umlage sinngemäß Anwendung. Über Rechtsmittel, mit denen die Umlagepflicht dem Grunde nach bestritten wird, hat der Präsident der Landeskammer zu entscheiden. Solche Rechtsmittel gelten als Berufungen nach § 128 Abs. 3; § 128 Abs. 3 und Abs. 5 sind sinngemäß anzuwenden. Ein im Verhältnis zur Summe der Arbeitslöhne der Arbeitnehmer der Mitglieder der einzelnen Landeskammern ungleichgewichtiges Aufkommen aus der weiteren Umlage ist zwischen den Landeskammern auszugleichen (Finanzausgleich).
 (8) Die Bundeskammer kann zur Bedeckung ihrer Aufwendungen eine Umlage nach Abs. 7 festlegen. Abs. 7 ist mit der Maßgabe anzuwenden, dass die Umlage 0,15 vH der dort angeführten Beitragsgrundlage nicht übersteigen darf.
+(9) Das Erweiterte Präsidium der Bundeskammer kann beschließen, dass Teile der Bemessungsgrundlagen außer Betracht bleiben, soweit deren Berücksichtigung zu einer unverhältnismäßigen Inanspruchnahme von Mitgliedern führen würde, die als Betreiber eines Alten- oder Pflegeheims tätig sind. Solche Beschlüsse können auch rückwirkend in Kraft gesetzt werden.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR40078108","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
