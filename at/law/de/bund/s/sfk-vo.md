@@ -144,9 +144,10 @@ nachweist.
 (2) Anhängige Anerkennungsverfahren gemäß § 48 der Bergpolizeiverordnung über verantwortliche Personen gelten mit In-Kraft-Treten dieser Verordnung als eingestellt. Anträge gemäß § 48 der Bergpolizeiverordnung über verantwortliche Personen werden mit In-Kraft-Treten dieser Verordnung gegenstandslos.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40086295","since":"2007-01-11","amended_by":"BGBl. II Nr. 13/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40153540","since":"2013-07-16","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Inkrafttreten**
 § 10. (1) Diese Verordnung tritt am 1. Juni 1995 in Kraft.
 (2) Der Titel der Verordnung sowie die §§ 1 Abs. 3a und 4, 3 Abs. 4, 9 Abs. 3a, 8a und 9a treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (3) § 3 Abs. 4 und § 3a, jeweils in der Fassung BGBl. II Nr. 13/2007, treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(4) Die § 3 Abs. 4, §§ 5, 6 Abs. 1 u. 2 und § 8 jeweils in der Fassung BGBl. II Nr. 210/2013 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. § 3a Abs. 7 in der Fassung BGBl. II Nr. 210/2013 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
