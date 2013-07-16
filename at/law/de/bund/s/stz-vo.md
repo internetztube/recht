@@ -77,8 +77,9 @@ language_status: "official"
 - 3. Das Zentrum muß weiters über die in § 4 Abs. 2, 3, 5 und 6 AMZ VO und § 4 Abs. 4 dieser Verordnung genannten Räume und Einrichtungen verfügen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12115258","since":"1999-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40153544","since":"2013-07-16","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **3. Abschnitt**
 **Schlußbestimmungen**
-§ 7. Die Verordnung tritt mit 1. Jänner 1999 in Kraft.
+§ 7. (1) Die Verordnung tritt mit 1. Jänner 1999 in Kraft.
+(2) § 1 Abs. 1 in der Fassung BGBl. II Nr. 210/2013 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
