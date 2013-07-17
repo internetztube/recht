@@ -567,7 +567,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 56. (Anm.: Änderung des Allgemeinen Grundbuchsanlegungsgesetzes, BGBl. Nr. 2/1930)
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40138272","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 57","id":"NOR40150009","since":"2013-07-17","amended_by":"BGBl. I Nr. 129/2013"} -->
 
 **ABSCHNITT XIII**
 **Schlußbestimmungen**
@@ -604,6 +604,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (8) Bis zur Erlassung einer Verordnung gemäß § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 bleibt § 46 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 100/2008 in Kraft.
 (9) Mit erfolgter Umschreibung des Grundbuches gemäß § 2a Abs. 1 GUG sind je Katastralgemeinde alle umgeschriebenen Grundstücke im Amtsblatt für das Vermessungswesen kundzumachen. Innerhalb von sechs Monaten nach dieser Kundmachung können die betroffenen Eigentümer Rechtsmittel oder Rechtsbehelfe hinsichtlich der Richtigkeit der Grenzkatastereigenschaft der umgeschriebenen Grundstücke beim Vermessungsamt erheben. Nach Ablauf von sechs Monaten nach Kundmachung im Amtsblatt für das Vermessungswesen können keine Rechtsmittel oder Rechtsbehelfe mehr gegen die Einverleibung eines Grundstückes in den Grenzkataster mehr erhoben werden.
 (10) § 3 Abs. 2 und Abs. 4, § 9a Abs. 2 Z 7, § 18a Abs. 2, § 37 Abs. 3, § 39 Abs. 5, § 43 Abs. 4 und Abs. 6, § 47 Abs. 5, § 57 Abs. 9 in der Fassung BGBl. I Nr. 31/2012 treten mit 7. Mai 2012 in Kraft.
+(11) Die §§ 3 Abs. 4 und 51 Abs. 4 treten am 1. Jänner 2014 in Kraft.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12147488","since":"1969-01-01"} -->
