@@ -908,11 +908,12 @@ Dabei ist jeweils das gelindeste noch zum Ziel führende Mittel anzuwenden.
 § 70. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Familie und Jugend, hinsichtlich des § 12b im Einvernehmen mit dem Bundesminister für Gesundheit, hinsichtlich der §§ 27 und 28 im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, hinsichtlich des § 57 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40058976","since":"2004-12-11","amended_by":"BGBl. I Nr. 137/2004"} -->
+<!-- {"label":"§ 71","id":"NOR40149997","since":"2013-07-17","amended_by":"BGBl. I Nr. 129/2013"} -->
 
 § 71. (1) § 63 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Die §§ 12b und 70 Abs. 2 in der Fassung des Maß- und Eichgesetzes 2002, BGBl. I Nr. 146/2002, treten mit 1. Jänner 2003 in Kraft.
 (3) Der § 8 Abs. 1 Z 11 und 12 in der Fassung des Strahlenschutz-EU-Anpassungsgesetzes 2004, BGBl. I Nr. 137/2004, tritt mit der Kundmachung in Kraft.
+(4) Die §§ 32 Abs. 6 und 63 Abs. 2 treten am 1. Jänner 2014 in Kraft.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40124167","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
