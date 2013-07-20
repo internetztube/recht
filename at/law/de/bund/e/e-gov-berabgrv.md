@@ -52,6 +52,12 @@ language_status: "official"
 **Zugriff der Stammzahlenregisterbehörde**
 § 6. Die Stammzahlenregisterbehörde hat zum Zweck der Generierung bereichsspezifischer Personenkennzeichen gemäß § 10 Abs. 2 E-GovG Zugriff auf die im Datenverarbeitungsregister in den Datenanwendungen registrierten Bereichskennungen.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR40153747","since":"2013-07-20","amended_by":"BGBl. II Nr. 213/2013"} -->
+
+**Inkrafttreten**
+§ 7. Die Überschrift zu § 4 sowie § 4 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 213/2013 treten mit 1. Jänner 2014 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40054144","since":"2004-07-16"} -->
 
