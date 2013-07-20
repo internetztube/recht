@@ -70,10 +70,12 @@ language_status: "official"
 (4) Die so gewählten Vorsitzenden bleiben im Amt, bis mindestens einer der an der Ausübung ihrer Funktionen verhinderten Präsidenten sein Amt wieder ausüben kann.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12012428","since":"1989-01-01","amended_by":"BGBl. Nr. 720/1988"} -->
+<!-- {"label":"§ 7","id":"NOR40153505","since":"2013-07-20","amended_by":"BGBl. I Nr. 131/2013"} -->
 
-§ 7
-Abgeordnete derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Für die Anerkennung eines solchen Zusammenschlusses ist die Zahl von mindestens fünf Mitgliedern erforderlich. Abgeordnete, die nicht derselben wahlwerbenden Partei angehören, können sich in einem Klub nur mit Zustimmung des Nationalrates zusammenschließen. Die Ergebnisse der Konstituierung eines Klubs sowie Veränderungen derselben sind dem Präsidenten unverzüglich schriftlich mitzuteilen.
+§ 7. (1) Abgeordnete derselben wahlwerbenden Partei haben zu Beginn einer Gesetzgebungsperiode, spätestens jedoch einen Monat vom Tag des ersten Zusammentrittes des Nationalrates an gerechnet, das Recht, sich in einem – einzigen – Klub zusammenzuschließen. Wird von Abgeordneten einer wahlwerbenden Partei dem Präsidenten mehr als ein Zusammenschluss mitgeteilt, so ist die zahlenmäßig größere Gruppe von Abgeordneten als Klub anzuerkennen. Bei gleicher Personenzahl ist jene Gruppe von Abgeordneten als Klub anzuerkennen, der der Listenerste des jeweiligen Bundeswahlvorschlages angehört.
+(2) Abgeordnete, die nicht derselben wahlwerbenden Partei angehören, können sich zu Beginn einer Gesetzgebungsperiode, spätestens jedoch einen Monat vom Tag des ersten Zusammentrittes des Nationalrates an gerechnet, nur mit Zustimmung des Nationalrates in einem Klub zusammenschließen.
+(3) Für den Zusammenschluss zu einem Klub und den Bestand eines Klubs ist die Zahl von mindestens fünf Mitgliedern erforderlich.
+(4) Die Ergebnisse der Konstituierung eines Klubs sowie Veränderungen derselben sind dem Präsidenten unverzüglich schriftlich mitzuteilen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40133172","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
@@ -248,7 +250,7 @@ Berichte der Bundesregierung und ihrer Mitglieder im Sinne des § 28b Abs. 1 bis
 § 22. Die im § 21 angeführten Gegenstände der Verhandlung mit Ausnahme der Petitionen und Bürgerinitiativen gelten als Bestandteile der Verhandlungen in den öffentlichen Sitzungen des Nationalrates (Art. 33 B-VG). Dasselbe gilt für die Berichte der Ausschüsse beziehungsweise die Minderheitsberichte gemäß § 42 Abs. 4 und die Stellungnahmen gemäß § 42 Abs. 5.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40141041","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40153506","since":"2013-07-20","amended_by":"BGBl. I Nr. 132/2013"} -->
 
 **§ 23**
 (1) Nach Einlangen von Vorlagen der Bundesregierung, Vorlagen über Initiativen und Beschlüsse des Europäischen Rates und des Rates gemäß Art. 23i Abs. 1, 3 und 4 B-VG sowie Art. 23j Abs. 1 B-VG, Gesetzesanträgen des Bundesrates, Volksbegehren, Einsprüchen des Bundesrates, Stenographischen Protokollen über parlamentarische Enqueten, Berichten von Enquete-Kommissionen, Berichten der Bundesregierung und ihrer Mitglieder, Berichten des Rechnungshofes beziehungsweise Bundesrechnungsabschlüssen, Berichten der Volksanwaltschaft sowie schriftlichen Anfragen und schriftlichen Anfragebeantwortungen verfügt der Präsident deren Vervielfältigung sowie Verteilung an die Abgeordneten. Die Vervielfältigung und Verteilung von Berichten der vom Nationalrat oder von Nationalrat und Bundesrat in internationale parlamentarische Organisationen entsendeten Delegierten sowie der an Veranstaltungen der Interparlamentarischen Union teilnehmenden Mitglieder des Nationalrates und des Bundesrates verfügt der Präsident nach Rücksprache mit den Mitgliedern der Präsidialkonferenz zu einem geeignet erscheinenden Zeitpunkt.
@@ -477,7 +479,7 @@ Wenn der Hauptausschuss nichts anderes beschließt, sind Stellungnahmen und Besc
 (5) Für diesen Unterausschuß gelten die Bestimmungen über Organisation und Verfahren der Unterausschüsse sowie die Bestimmungen des § 32b Abs. 2.
 
 ## § 32f
-<!-- {"label":"§ 32f","id":"NOR40143200","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+<!-- {"label":"§ 32f","id":"NOR40153507","since":"2013-07-20","amended_by":"BGBl. I Nr. 132/2013"} -->
 
 § 32f. (1) Der Budgetausschuss wählt gemäß Art. 50d Abs. 3 B-VG
 (Anm.: Z 1 tritt in Kraft, sobald der Präsident des Nationalrates nach Beratung in der Präsidialkonferenz dem Bundeskanzler mitteilt, dass die erforderlichen bundesgesetzlichen Bestimmungen betreffend den Umgang mit sekundärmarktrelevanten Informationen in Kraft sind.)
@@ -1200,7 +1202,7 @@ Eine Teiländerung der Bundesverfassung ist nach Beendigung des Verfahrens gemä
 Der Nationalrat ist befugt, die Geschäftsführung der Bundesregierung zu überprüfen, deren Mitglieder über alle Gegenstände der Vollziehung zu befragen und alle einschlägigen Auskünfte zu verlangen. Diesem Fragerecht unterliegen insbesondere Regierungsakte sowie Angelegenheiten der behördlichen Verwaltung oder der Verwaltung des Bundes als Träger von Privatrechten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12012493","since":"1989-01-01","amended_by":"BGBl. Nr. 720/1988"} -->
+<!-- {"label":"§ 91","id":"NOR40153508","since":"2013-07-20","amended_by":"BGBl. I Nr. 132/2013"} -->
 
 § 91
 (1) Anfragen, die ein Abgeordneter innerhalb einer Tagung an die Bundesregierung oder eines ihrer Mitglieder richten will, sind dem Präsidenten schriftlich mit mindestens vier Abschriften zu übergeben. Sie müssen mit den eigenhändig beigesetzten Unterschriften von wenigstens fünf Abgeordneten, den Fragesteller eingeschlossen, versehen sein und sind dem Befragten durch die Parlamentsdirektion mitzuteilen.
@@ -1209,7 +1211,7 @@ Der Nationalrat ist befugt, die Geschäftsführung der Bundesregierung zu überp
 (4) Der Befragte hat innerhalb von zwei Monaten nach Übergabe der Anfrage an den Präsidenten mündlich oder schriftlich zu antworten. Ist dem Befragten eine Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen. Jeder schriftlichen Beantwortung sind mindestens vier Abschriften beizulegen. Auf mündliche Beantwortungen finden die Bestimmungen der §§ 19 Abs. 2 und 81 sinngemäß Anwendung.
 
 ## § 91a
-<!-- {"label":"§ 91a","id":"NOR40141059","since":"2012-07-26","amended_by":"BGBl. I Nr. 66/2012"} -->
+<!-- {"label":"§ 91a","id":"NOR40153509","since":"2013-07-20","amended_by":"BGBl. I Nr. 132/2013"} -->
 
 § 91a. (1) Anfragen, die ein Abgeordneter innerhalb einer Tagung an den Präsidenten des Rechnungshofes richten will, sind dem Präsidenten des Nationalrates zu übergeben. Diesem Fragerecht unterliegen die Gegenstände des Wirkungsbereiches des Präsidenten des Rechnungshofes, soweit sie die Haushaltsführung im Sinne des Bundeshaushaltsgesetzes, die Diensthoheit im Sinne des Art. 125 Abs. 3 B-VG und die Organisation des Rechnungshofes im Sinne des § 26 Abs. 2 Rechnungshofgesetz betreffen.
 (2) Im übrigen gelten die Bestimmungen des § 91 sinngemäß.
