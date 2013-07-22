@@ -13,15 +13,15 @@ language_status: "official"
 # Investmentfondsgesetz 2011
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40130750","since":"2011-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40153818","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich**
-§ 1. Dieses Bundesgesetz legt Bedingungen fest, zu denen OGAW (§ 2) in Österreich aufgelegt, verwaltet und vertrieben werden dürfen. Weiters wird festgelegt, zu welchen Bedingungen Andere Sondervermögen, Pensionsinvestmentfonds und Spezialfonds in Österreich aufgelegt, verwaltet und vertrieben werden dürfen sowie die Bedingungen für die Zulassung zum öffentlichen Vertrieb Alternativer Investmentfonds aus anderen Mitgliedstaaten oder aus Drittstaaten in Österreich.
+§ 1. Dieses Bundesgesetz legt Bedingungen fest, zu denen OGAW (§ 2) in Österreich aufgelegt, verwaltet und vertrieben werden dürfen. Weiters wird festgelegt, zu welchen Bedingungen Andere Sondervermögen, Pensionsinvestmentfonds und Spezialfonds in Österreich unter Bedachtnahme auf § 48 Abs. 3 und 4 Alternative Investmentfonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, aufgelegt, verwaltet und vertrieben werden dürfen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40130751","since":"2011-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40153819","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Organismen zur gemeinsamen Veranlagung in Wertpapieren (OGAW)**
 § 2. (1) Ein Organismus zur gemeinsamen Veranlagung in Wertpapieren (OGAW)
@@ -29,10 +29,10 @@ language_status: "official"
 - 2. seine Anteile werden auf Verlangen der Anteilinhaber unmittelbar oder mittelbar zu Lasten des Vermögens des OGAW zurückgenommen und ausgezahlt; diesen Rücknahmen und Auszahlungen gleichgestellt sind Handlungen, mit denen sichergestellt werden soll, dass der Kurs der Anteile des OGAW nicht erheblich von deren Nettoinventarwert abweicht; und
 - 3. er ist gemäß § 50 bewilligt oder gemäß Art. 5 der Richtlinie 2009/65/EG in seinem Herkunftmitgliedstaat bewilligt.
 (2) Ein OGAW kann in Österreich nur als Sondervermögen gemäß § 46, das in gleiche, in Wertpapieren verkörperte Anteile zerfällt und im Miteigentum der Anteilinhaber steht, errichtet werden. Sofern in diesem Bundesgesetz Pflichten des OGAW festgelegt werden, bezieht sich eine daraus folgende Handlungspflicht auf die diesen OGAW verwaltende Verwaltungsgesellschaft.
-(3) Ein OGAW kann sich aus verschiedenen Teilfonds zusammensetzen; für die Zwecke des 2. Teiles 3. Hauptstück 3. Abschnitt gilt jeder Teilfonds eines OGAW als eigener OGAW. Für die Zwecke des 2. Teiles 3. Hauptstück 6. Abschnitt und 4. Hauptstück schließt ein OGAW die dazugehörigen Teilfonds ein.
+(3) Ein OGAW kann sich aus verschiedenen Teilfonds zusammensetzen; für die Zwecke des 2. Teiles 3. Hauptstück 3. Abschnitt gilt jeder Teilfonds eines OGAW als eigener OGAW. Für die Zwecke des 2. Teiles 3. Hauptstück 6. Abschnitt und 4. Hauptstück schließt ein OGAW die dazugehörigen Teilfonds ein. Für jeden Teilfonds ist ein eigenes KID zu erstellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40130752","since":"2011-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40153820","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Begriffsbestimmungen**
 § 3. (1) Auf den Inhalt der in diesem Bundesgesetz verwendeten Begriffe sind, soweit in diesem Bundesgesetz nicht eigene Begriffsbestimmungen festgelegt sind, die Begriffsbestimmungen des Bankwesengesetzes – BWG (BGBl. Nr. 532/1993), des Kapitalmarktgesetzes – KMG (BGBl. Nr. 625/1991) sowie der Verordnungen (EU) Nr. 583/2010 und (EU) Nr. 584/2010 anzuwenden.
@@ -63,8 +63,8 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
   - a) von denen mindestens zwei in unterschiedlichen Mitgliedstaaten bewilligt sind oder
   - b) die in demselben Mitgliedstaat bewilligt sind, zu einem neu gegründeten und in einem anderen Mitgliedstaat bewilligten OGAW;
 - 17. inländische Verschmelzung: eine Verschmelzung von OGAW, die im gleichen Mitgliedstaat bewilligt sind, wenn mindestens einer der betroffenen OGAW gemäß § 139 notifiziert worden ist;
-- 18. Anteilscheine: Wertpapiere, die Miteigentumsanteile an den Vermögenswerten des Kapitalanlagefonds und die Rechte der Anteilinhaber gegenüber der Verwaltungsgesellschaft sowie der Depotbank verkörpern sowie als Finanzinstrumente gemäß § 1 Z 6 lit. c Wertpapieraufsichtsgesetz 2007 - WAG 2007 (BGBl. I Nr. 60/2007) zu qualifizieren sind;
-- 19. Kapitalanlagefonds: OGAW in der Form eines Sondervermögens gemäß § 2 Abs. 2 und Alternative Investmentfonds (AIF) gemäß § 3 Abs. 2 Z 31 lit. a und c;
+- 18. Anteilscheine: Wertpapiere, die Miteigentumsanteile an den Vermögenswerten des Kapitalanlagefonds und die Rechte der Anteilinhaber gegenüber der Verwaltungsgesellschaft sowie der Depotbank verkörpern sowie als Finanzinstrumente gemäß § 1 Z 6 lit. c Wertpapieraufsichtsgesetz 2007 – WAG 2007 (BGBl. I Nr. 60/2007) zu qualifizieren sind;
+- 19. Kapitalanlagefonds: OGAW in der Form eines Sondervermögens gemäß § 2 Abs. 2 und Alternative Investmentfonds (AIF) gemäß § 3 Abs. 2 Z 31;
 - 20. Kunde: jede natürliche oder juristische Person oder jedes andere Unternehmen einschließlich eines OGAW oder AIF, für die oder das eine Verwaltungsgesellschaft eine Dienstleistung der kollektiven Portfolioverwaltung oder Dienstleistungen gemäß § 5 Abs. 2 Z 3 oder 4 erbringt;
 - 21. Relevante Person: in Bezug auf eine Verwaltungsgesellschaft
   - a) ein Gesellschafter oder eine vergleichbare Person oder ein Mitglied der Geschäftsleitung der Verwaltungsgesellschaft,
@@ -78,11 +78,8 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 - 27. operationelles Risiko: das Verlustrisiko für den OGAW, das aus unzureichenden internen Prozessen sowie aus menschlichem oder Systemversagen bei der Verwaltungsgesellschaft oder aus externen Ereignissen resultiert und Rechts- und Dokumentationsrisiken sowie Risiken, die aus den für den OGAW betriebenen Handels-, Abrechnungs- und Bewertungsverfahren resultieren, einschließt;
 - 28. Neugewichtung des Portfolios: eine signifikante Änderung der Zusammensetzung des Portfolios eines OGAW;
 - 29. synthetische Risiko- und Ertragsindikatoren: synthetische Indikatoren im Sinne von Artikel 8 der Verordnung (EU) Nr. 583/2010;
-- 30. Investmentfonds: OGAW und AIF gemäß Z 31 lit. a und c unabhängig von ihrer Rechtsform;
-- 31. Alternative Investmentfonds (AIF): Organismen für gemeinsame Anlagen, die entweder
-  - a) gemäß dem 3. Teil 1. Hauptstück als Sondervermögen gebildet werden und bewilligt sind, in gleiche, in Wertpapieren verkörperte Anteile zerfallen und im Miteigentum der Anteilinhaber stehen; oder
-  - b) Immobilien-Investmentfonds gemäß dem Immobilien-Investmentfondsgesetz – ImmoInvFG (BGBl. I 80/2003) sind; oder
-  - c) Investmentfonds, die keine OGAW sind und gemäß dem 3. Teil 2. Hauptstück zum Vertrieb in Österreich zugelassen sind;
+- 30. Investmentfonds: OGAW unabhängig von ihrer Rechtsform und AIF gemäß Z 31;
+- 31. Alternative Investmentfonds (AIF): Organismen für gemeinsame Anlagen, die gemäß dem 3. Teil 1. Hauptstück als Sondervermögen gebildet werden und bewilligt sind, in gleiche, in Wertpapieren verkörperte Anteile zerfallen und im Miteigentum der Anteilinhaber stehen;
 - 32. Indexfonds: ein OGAW, dessen Fondsbestimmungen ausdrücklich vorsehen, als Ziel seiner Anlagestrategie einen bestimmten, von der Finanzmarktaufsichtsbehörde (FMA) anerkannten Aktien- oder Schuldtitelindex nachzubilden;
 - 33. Kundeninformationsdokument (KID): Dokument mit wesentlichen Anlegerinformationen gemäß Art. 3 der Verordnung (EU) Nr. 583/2010.
 
@@ -93,7 +90,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 § 4. Dürfen die Anteile gemäß den Fondsbestimmungen oder der Satzung nur an das Publikum in Drittstaaten vertrieben werden, oder die Anteile nicht an das Publikum in Österreich oder in anderen Mitgliedstaaten vertrieben werden, so findet der 2. Teil dieses Bundesgesetzes keine Anwendung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40130754","since":"2011-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40153821","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **2.Teil**
 **Verwaltung und Beaufsichtigung von OGAW**
@@ -117,17 +114,17 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
     - hh) Kontraktabrechnungen (einschließlich Versand der Zertifikate),
     - ii) Führung von Aufzeichnungen;
   - c) Vertrieb;
-- 2. zusätzlich zur Verwaltung von OGAW gemäß Z 1 die Verwaltung von AIF gemäß § 3 Abs. 2 Z 31 lit. a, sofern die Verwaltungsgesellschaft diesbezüglich der Aufsicht der FMA unterliegt;
+- 2. zusätzlich zur Verwaltung von OGAW gemäß Z 1 die Verwaltung von AIF gemäß AIFMG sofern der Verwaltungsgesellschaft diesbezüglich eine Konzession nach AIFMG erteilt wurde;
 - 3. zusätzlich zur Verwaltung von OGAW gemäß Z 1 die individuelle Verwaltung von Portfolios – einschließlich der Portfolios von Pensionsfonds – mit einem Ermessensspielraum im Rahmen des Mandats der Anleger, sofern die betreffenden Portfolios eines oder mehrere der im Anhang I Abschnitt C der Richtlinie 2004/39/EG genannten Instrumente enthalten (§ 3 Abs. 2 Z 2 WAG 2007);
 - 4. folgende Nebentätigkeiten:
   - a) Anlageberatung in Bezug auf eines oder mehrere der im Anhang I Abschnitt C der Richtlinie 2004/39/EG genannten Instrumente;
   - b) Verwahrung und technische Verwaltung in Bezug auf die Anteile von OGAW.
 (3) Die ausschließliche Erbringung von Dienstleistungen gemäß Abs. 2 Z 3 und 4 oder die Erbringung von Nebendienstleistungen gemäß Abs. 2 Z 4, ohne Berechtigung zur Erbringung von Dienstleistungen gemäß Abs. 2 Z 3 ist im Rahmen der Konzession als Verwaltungsgesellschaft nicht zulässig. § 1 Abs. 3 BWG gilt für Verwaltungsgesellschaften nicht.
 (4) Die unter Abs. 2 Z 3 und 4 angeführten Dienstleistungen beziehen sich nicht auf Dienstleistungen, die von einer Gegenpartei dem Staat, der Zentralbank eines Mitgliedstaates oder anderen nationalen Einrichtungen mit ähnlichen Aufgaben im Rahmen der Geld-, Wechselkurs-, Staatsschuld- oder Reservepolitik des betreffenden Mitgliedstaates erbracht werden.
-(5) Verwaltungsgesellschaften, die ausschließlich von der FMA bewilligte OGAW und gegebenenfalls AIF verwalten, können Aufgaben gemäß Abs. 2 Z 1 lit. b sublit. cc bis hh an die Depotbank übertragen, wenn dies im Prospekt vorgesehen ist.
+(5) Verwaltungsgesellschaften, die ausschließlich von der FMA bewilligte OGAW und gegebenenfalls AIF verwalten, können Aufgaben gemäß Abs. 2 Z 1 lit. b sublit. cc bis hh hinsichtlich der verwalteten OGAW an die Depotbank übertragen, wenn dies im Prospekt vorgesehen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40130755","since":"2011-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40153822","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Konzessionsantrag und Konzessionserteilung**
 § 6. (1) Der Antragsteller hat dem Antrag auf Erteilung einer Konzession die in § 4 Abs. 3 Z 1, 2, 4, 5 und 6 BWG genannten Angaben und Unterlagen anzuschließen sowie einen Geschäftsplan, aus dem der organisatorische Aufbau der Verwaltungsgesellschaft, die geplanten Strategien und Verfahren zur Überwachung, Steuerung und Begrenzung der in § 86 Abs. 3 beschriebenen Risken und die Verfahren und Pläne gemäß §§ 86 bis 89 hervorgehen.
@@ -148,7 +145,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
   - b) die Geschäftsleiter zusätzlich zu den Voraussetzungen der Z 10 die Voraussetzungen gemäß § 3 Abs. 5 Z 3 WAG 2007 erfüllen;
   - c) die Bedingungen des § 3 Abs. 5 Z 4 WAG 2007 eingehalten werden;
 - 13. sowie die Voraussetzungen des § 5 Abs. 1 Z 2 bis 4a, 6, 7 und 9 bis 14 BWG erfüllt sind.
-(3) Die FMA hat dem Antragsteller binnen sechs Monaten nach Eingang des Antrages oder, wenn dieser unvollständig ist, binnen sechs Monaten nach Übermittlung aller für den Bescheid erforderlichen Angaben entweder die Konzession zu erteilen oder die Ablehnung des Antrages mittels Bescheid schriftlich mitzuteilen. Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen; sie kann mit entsprechenden Bedingungen und Auflagen versehen werden, wobei auch festzulegen ist, inwieweit die Verwaltungsgesellschaft zur Erbringung von Dienstleistungen gemäß § 5 Abs. 2 Z 2 bis 4 berechtigt ist und gegebenenfalls auf welche Arten von OGAW und AIF sich ihre Bewilligung zur kollektiven Portfolioverwaltung erstreckt.
+(3) Die FMA hat dem Antragsteller binnen sechs Monaten nach Eingang des Antrages oder, wenn dieser unvollständig ist, binnen sechs Monaten nach Übermittlung aller für den Bescheid erforderlichen Angaben entweder die Konzession zu erteilen oder die Ablehnung des Antrages mittels Bescheid schriftlich mitzuteilen. Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen; sie kann mit entsprechenden Bedingungen und Auflagen versehen werden, wobei auch festzulegen ist, inwieweit die Verwaltungsgesellschaft zur Erbringung von Dienstleistungen gemäß § 5 Abs. 2 Z 2 bis 4 berechtigt ist und gegebenenfalls auf welche Arten von OGAW sich ihre Bewilligung zur kollektiven Portfolioverwaltung erstreckt.
 (4) Die §§ 5 Abs. 2 Satz 1 und 3 BWG und § 160 Abs. 1 dieses Bundesgesetzes sind auf das Verfahren zur Erteilung der Konzession anzuwenden.
 
 ## § 7
@@ -1713,10 +1710,10 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 (3) Sofern in Vereinbarungen zum Nachteil des Verbrauchers im Sinne des § 1 Abs. 1 Z 2 und Abs. 3 KSchG von den Bestimmungen dieses Bundesgesetzes abgewichen wird, sind diese unwirksam.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40130879","since":"2011-07-01"} -->
+<!-- {"label":"§ 130","id":"NOR40153829","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Schutz von Bezeichnungen**
-§ 130. (1) Die Bezeichnungen „Kapitalanlagegesellschaft“, „Kapitalanlagefonds“, „Investmentfondsgesellschaft“, „Investmentfonds“, „Miteigentumsfonds“, „Wertpapierfonds“, „Aktienfonds“, „Obligationenfonds“, „Investmentanteilscheine“, „Investmentzertifikate“, „Pensionsinvestmentfonds“, „Spezialfonds“, „Indexfonds“, „Anleihefonds“, „Rentenfonds“, „Dachfonds“, „thesaurierende Kapitalanlagefonds“, „Geldmarktfonds“, „Geldmarktfonds mit kurzer Laufzeitstruktur“ oder gleichbedeutende Bezeichnungen oder Abkürzungen von solchen Bezeichnungen dürfen nur für Kapitalanlagefonds und deren Anteilscheine verwendet sowie nur in die Firma von Verwaltungsgesellschaften aufgenommen werden. Die Bezeichnung „OGAW“ darf nur für OGAW und deren Anteile verwendet werden. Der Zusatz „mündelsicher“ oder gleichbedeutende Bezeichnungen oder Abkürzungen dürfen in der Bezeichnung von Kapitalanlagefonds und deren Anteilscheinen nur für OGAW gemäß § 46 Abs. 3 verwendet werden.
+§ 130. (1) Die Bezeichnungen „Kapitalanlagegesellschaft“, „Kapitalanlagefonds“, „Investmentfondsgesellschaft“, „Investmentfonds“, „Miteigentumsfonds“, „Wertpapierfonds“, „Aktienfonds“, „Obligationenfonds“, „Investmentanteilscheine“, „Investmentzertifikate“, „Pensionsinvestmentfonds“, „Spezialfonds“, „Indexfonds“, „Anleihefonds“, „Rentenfonds“, „Dachfonds“, „thesaurierende Kapitalanlagefonds“, „Geldmarktfonds“, „Geldmarktfonds mit kurzer Laufzeitstruktur“, „OGAW-ETF“, „UCITS ETF“, „ETF“, „Exchange-Traded Fund“ oder gleichbedeutende Bezeichnungen oder Abkürzungen von solchen Bezeichnungen dürfen nur für Kapitalanlagefonds und deren Anteilscheine verwendet sowie nur in die Firma von Verwaltungsgesellschaften aufgenommen werden. Die Bezeichnung „OGAW“ darf nur für OGAW und deren Anteile verwendet werden. Der Zusatz „mündelsicher“ oder gleichbedeutende Bezeichnungen oder Abkürzungen dürfen in der Bezeichnung von Kapitalanlagefonds und deren Anteilscheinen nur für OGAW gemäß § 46 Abs. 3 verwendet werden.
 (2) Verwaltungsgesellschaften aus einem EWR-Mitgliedstaat dürfen für die Ausübung ihrer Tätigkeit im Rahmen des 2. Teiles 1. Hauptstück 3. Abschnitt dieselben allgemeinen Bezeichnungen führen, die sie in ihrem Sitzstaat führen. Sie müssen jedoch solchen Bezeichnungen geeignete klarstellende Zusätze beifügen, wenn die Gefahr der Irreführung besteht.
 
 ## § 131
@@ -1772,12 +1769,12 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 (3) Soweit Anteilscheine nicht von der Verwaltungsgesellschaft verwahrt werden oder diese die Übermittlung von Informationen selbst nicht vornehmen kann, hat sie den depotführenden Stellen der Anteilinhaber die Informationen in angemessener Weise für eine Übermittlung an die Anteilinhaber bereitzustellen. Die depotführenden Stellen haben die Informationen unverzüglich nach der Bereitstellung den Anteilinhabern zu übermitteln.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40130883","since":"2011-07-01"} -->
+<!-- {"label":"§ 134","id":"NOR40153830","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **3. Abschnitt**
 **Wesentliche Informationen für den Anleger – Kundeninformationsdokument**
-**Kundeninformationsdokument - KID**
-§ 134. (1) Die Verwaltungsgesellschaft hat für jeden OGAW, den sie verwaltet, ein kurzes Dokument mit wesentlichen Informationen für den Anleger zu erstellen. Dieses Dokument wird in der Verordnung (EU) Nr. 583/2010 als „Wesentliche Anlegerinformation“ und in diesem Bundesgesetz als „Kundeninformationsdokument“ oder kurz „KID“ bezeichnet. Der Ausdruck „Wesentliche Anlegerinformation“ ist im KID klar und deutlich in den in § 142 Abs. 1 Z 3 genannten Sprachen zu erwähnen.
+**Kundeninformationsdokument KID**
+§ 134. (1) Die Verwaltungsgesellschaft hat für jeden OGAW, den sie verwaltet, ein kurzes Dokument mit wesentlichen Informationen für den Anleger zu erstellen. Dieses Dokument wird in der Verordnung (EU) Nr. 583/2010 als „Wesentliche Anlegerinformation“ und in diesem Bundesgesetz als „Kundeninformationsdokument“ oder kurz „KID“ bezeichnet. Der Ausdruck „Wesentliche Anlegerinformation“ ist im KID klar und in deutscher Sprache zu erwähnen.
 (2) Das Kundeninformationsdokument ist eine vorvertragliche Information. Es muss redlich, eindeutig und nicht irreführend sein und mit den einschlägigen Teilen des Prospekts übereinstimmen. Die zentralen Elemente (§ 135 Abs. 2) des KID müssen stets auf dem neuesten Stand (§ 131 Abs. 6) sein.
 (3) Aufgrund des KID, einschließlich der Übersetzung, alleine kann der Anleger noch keine zivilrechtliche Haftung ableiten, es sei denn, die Informationen sind irreführend, unrichtig oder nicht mit den einschlägigen Teilen des Prospekts vereinbar. Das KID muss eine eindeutige diesbezügliche Warnung enthalten.
 (4) Das KID ist kurz zu halten und in allgemein verständlicher Sprache abzufassen. Es ist in einem einheitlichen Format zu erstellen, um Vergleiche zu ermöglichen, und in einer Weise zu präsentieren, die für Kleinanleger im Sinne von § 1 Z 14 WAG 2007 aller Voraussicht nach verständlich ist. Dabei sind die Vorgaben der Verordnung (EU) Nr. 583/2010 einzuhalten. Die FMA kann mittels Verordnung unter Berücksichtigung der europäischen Gepflogenheiten in diesem Bereich nähere Angaben zu Art. 8 und Art. 10 Abs. 2 Buchstabe b sowie Annex I der Verordnung (EU) Nr. 583/2010 insbesondere im Hinblick auf die Übergangsbestimmungen, die Beschreibung eines synthetischen Indikators, auf die Risikokategorien, die Wertentwicklungen des OGAW sowie die laufenden Kosten festlegen.
@@ -2200,6 +2197,11 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 - 5. den Pflichten des § 142 nicht entsprochen wird.
 (4) Die Untersagung des Vertriebes ist den zuständigen Stellen des EWR-Mitgliedstaates, in dem die Verwaltungsgesellschaft ihren Sitz hat, mitzuteilen und im Amtsblatt zur Wiener Zeitung zu veröffentlichen. Die Verpflichtungen aus dem öffentlichen Vertrieb, die sich aus diesem Bundesgesetz ergeben, enden frühestens drei Monate nach der Veröffentlichung der beabsichtigten Untersagung des Vertriebes. Im Interesse der Anteilinhaber kann die FMA eine Verlängerung dieses Zeitraumes sowie eine diesbezügliche Veröffentlichung anordnen.
 
+## § 162a
+<!-- {"label":"§ 162a","id":"NOR40153836","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
+
+§ 162a. Die Bestimmungen der §§ 163 bis 174 finden nach Maßgabe des AIFMG Anwendung.
+
 ## § 163
 <!-- {"label":"§ 163","id":"NOR40130912","since":"2011-09-01"} -->
 
@@ -2325,127 +2327,6 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 - 1. Wenn beim Anteilinhaber die Voraussetzungen für Leistungen gemäß § 108b Abs. 1 Z 2 des Einkommensteuergesetzes 1988 eingetreten sind und
 - 2. der Anteilinhaber das depotführende Kreditinstitut beauftragt, den Gegenwert der zum Zeitpunkt der Erfüllung der Voraussetzungen gemäß Z 1 vorhandenen Anteile, oder die Anteile selbst, an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anteilinhaber nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988) zu überweisen.
 
-## § 175
-<!-- {"label":"§ 175","id":"NOR40130924","since":"2011-09-01"} -->
-
-**2. Hauptstück**
-**Vorschriften über den Vertrieb von Anteilen an ausländischen AIF im Inland**
-**Geltungsbereich**
-§ 175. (1) Für ein öffentliches Angebot im Inland von Anteilen an einem ausländischem Recht unterstehenden Vermögen, das nach dem Grundsatz der Risikostreuung (ausländische Kapitalanlagefondsanteile) angelegt ist, gelten die Vorschriften dieses Abschnitts, des 4. Hauptstückes des 2. Teiles sowie des 4. und 5. Teiles.
-(2) Die Vorschriften dieses Abschnitts gelten nicht für ausländische Kapitalanlagefondsanteile, die an einer inländischen Börse zum amtlichen Handel oder zum geregelten Freiverkehr zugelassen sind, sofern, mit Ausnahme der von der Börse vorgeschriebenen Bekanntmachungen, kein öffentliches Angebot im Sinne des Abs. 1 stattfindet.
-
-## § 176
-<!-- {"label":"§ 176","id":"NOR40130925","since":"2011-09-01"} -->
-
-**Voraussetzungen für die Zulässigkeit eines öffentlichen Angebots**
-§ 176. Das öffentliche Anbieten von ausländischen Kapitalanlagefondsanteilen ist zulässig, wenn
-- 1. die ausländische Verwaltungsgesellschaft der FMA ein Kreditinstitut, das die Voraussetzungen des § 41 Abs. 1 erfüllt, als Repräsentanten benennt,
-- 2. das Fondsvermögen von einer Depotbank oder von einer Institution, die zum Depotgeschäft berechtigt ist, verwahrt wird, oder, soweit es sich um Grundstücke handelt, deren Bestand von einer Depotbank oder von einer Institution, die zum Depotgeschäft berechtigt ist, überwacht wird, welche die Anteilinhaber in einer den Vorschriften des § 40 vergleichbaren Weise sichern, wobei die §§ 6 Abs. 2 Z 8 und 9, 28 Abs. 1 Z 5 und 44 zu beachten sind,
-- 3. ein oder mehrere Kreditinstitute, die die Voraussetzungen des § 41 Abs. 1 erster Satz erfüllen, als Zahlstellen benannt werden, über welche von den Anteilinhabern geleistete oder für sie bestimmte Zahlungen geleitet werden können; werden Zahlungen und Überweisungen über eine Zahlstelle geleitet, so ist sicherzustellen, dass die Beträge unverzüglich an die Depotbank oder an die Anteilinhaber weitergeleitet werden und
-- 4. die Fondsbestimmungen oder die Satzung der Kapitalanlagegesellschaft vorsehen, dass
-  - a) dem Käufer unverzüglich nach Zahlung des Kaufpreises Anteile in entsprechender Höhe übertragen werden,
-  - b) die Anteilinhaber die Auszahlung des auf den Anteil entfallenden Vermögensteils verlangen können, sofern die entsprechenden Anteile nicht an der Wertpapierbörse eines OECD-Mitgliedstaates oder an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt eines solchen Staates gehandelt werden,
-  - c) bei der für einen mehrjährigen Zeitraum vereinbarten Abnahme von Anteilen höchstens ein Drittel von jeder der für das erste Jahr vereinbarten Zahlungen für die Deckung von Kosten verwendet wird und die restlichen Kosten auf alle späteren Zahlungen gleichmäßig verteilt werden,
-  - d) die zum Fondsvermögen gehörenden Vermögensgegenstände nicht verpfändet oder sonst belastet werden dürfen, es sei denn, es handelt sich um Kreditaufnahmen gemäß lit. e,
-  - e) Kredite zu Lasten des Fondsvermögens nur kurzfristig in Höhe von 10 vH des Fondsvermögens, zu Lasten von Grundstücksvermögen nur im Rahmen einer ordnungsgemäßen Wirtschaftsführung bis zu insgesamt 50 vH des Verkehrswertes der im Vermögen befindlichen Grundstücke aufgenommen werden dürfen und die Kreditaufnahmen der Zustimmung der Depotbank zu den Darlehensbedingungen bedürfen und
-  - f) keine Geschäfte zu Lasten des Fondsvermögens vorgenommen werden, die den Verkauf nicht zum Fondsvermögen gehörender Vermögensgegenstände zum Gegenstand haben, es sei denn, es handelt sich um derivative Geschäfte gemäß § 73, wobei § 73 Abs. 3 nicht zur Anwendung kommt.
-
-## § 177
-<!-- {"label":"§ 177","id":"NOR40130926","since":"2011-09-01"} -->
-
-**Publizitätsbestimmungen**
-§ 177. (1) Dem Erwerber eines ausländischen Kapitalanlagefondsanteils sind die Fondsbestimmungen und/oder die Satzung der Kapitalanlagegesellschaft, ein Prospekt der ausländischen Kapitalanlagegesellschaft und eine Durchschrift des Antrags auf Vertragsabschluss vor Vertragsabschluss kostenlos auszuhändigen. Der Antragsvordruck muss einen Hinweis auf die Höhe des Ausgabeaufschlags und auf die jährlich an die Kapitalanlagegesellschaft zu zahlende Vergütung enthalten.
-(2) Der Prospekt muss alle Angaben enthalten, die im Zeitpunkt der Antragstellung für die Beurteilung der ausländischen Kapitalanlagefondsanteile von wesentlicher Bedeutung sind. Ein Prospekt, der nicht wenigstens die in Anlage 1 Schema A geforderten Angaben enthält, ist unvollständig, es sei denn, der Prospekt begründet schlüssig das Fehlen einzelner Angaben. Der Prospekt hat weiters insbesondere Angaben zu enthalten
-- 1. über Name oder Firma, Rechtsform, Sitz und Eigenkapital (Grund- oder Stammkapital abzüglich der ausstehenden Einlagen zuzüglich der Rücklagen) der ausländischen Investmentgesellschaft, des Unternehmens, das über die Anlage des eingelegten Geldes bestimmt (Verwaltungsgesellschaft), des Unternehmens, das den Vertrieb der Kapitalanlagefondsanteile übernommen hat (Vertriebsgesellschaft), und der Depotbank;
-- 2. über Firma, Sitz und Anschrift des Repräsentanten und der Zahlstellen;
-- 3. darüber, welche Gegenstände für das Vermögen erworben werden dürfen, nach welchen Grundsätzen sie ausgewählt werden, ob nur zum Börsenhandel und gegebenenfalls an welchen Börsen zugelassene Wertpapiere erworben werden, wie die Erträge des Vermögens verwendet werden und ob und gegebenenfalls innerhalb welcher Grenzen ein Teil des Vermögens in Bankguthaben gehalten wird;
-- 4. über die Voraussetzungen und Bedingungen, zu denen die Anteilinhaber die Auszahlung des auf den Anteil entfallenden Vermögensteils verlangen können sowie über die hiefür zuständigen Stellen.
-Für Angaben gemäß Z 1 bis 4 gilt Abs. 2 zweiter Satz sinngemäß. Außerdem ist in den Prospekt ein Rechenschaftsbericht, dessen Stichtag nicht länger als achtzehn Monate zurückliegen darf, und, wenn der Stichtag des Rechenschaftsberichts länger als neun Monate zurückliegt, auch ein Halbjahresbericht aufzunehmen oder dem Prospekt als Anlage beizufügen. Der Prospekt muss ferner einen Hinweis darüber enthalten, dass die ausländische Verwaltungsgesellschaft keiner staatlichen Aufsicht durch eine österreichische Behörde untersteht. Die FMA kann verlangen, dass in den Prospekt weitere Angaben aufgenommen werden, wenn dies im Interesse der inländischen Anleger erforderlich ist. Der Prospekt und dessen Änderungen sind vom Repräsentanten als Prospektkontrollor mit der Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters im Sinne des § 39 BWG auf ihre Richtigkeit und Vollständigkeit zu kontrollieren. Für die Erstellung, die Änderung, die Kontrolle und für die Verantwortung für den Inhalt des Prospektes gelten sowohl für den Emittenten als auch für den Prospektkontrollor die §§ 6, 8 Abs. 1 und 2a sowie § 11 KMG sinngemäß; der Repräsentant (Prospektkontrollor) haftet nicht für prospektwidrige Handlungen oder Unterlassungen der ausländischen Kapitalanlagegesellschaft oder Investmentgesellschaft oder sonstiger am Investmentprozess beteiligter Dritter. Für die Veröffentlichungen des Prospekts und dessen Änderungen gilt § 10 Abs. 3 und Abs. 8 KMG.
-
-## § 178
-<!-- {"label":"§ 178","id":"NOR40130927","since":"2011-09-01"} -->
-
-**Rechenschaftsbericht, Vermögensaufstellung, Ausgabe- und Rücknahmepreis**
-§ 178. (1) Die ausländische Kapitalanlagegesellschaft hat zu veröffentlichen (§ 136 Abs. 4):
-- 1. für den Schluss eines jeden Geschäftsjahres unter Beachtung der Anlage I Schema B dieses Bundesgesetzes oder gegebenenfalls Anlage B Schema B des ImmoInvFG einen Rechenschaftsbericht, der eine nach der Art der Aufwendungen und Erträge aufgegliederte Aufwands- und Ertragsrechnung, eine Aufstellung der zu dem Vermögen gehörenden Vermögensgegenstände unter Angabe von Art, Nennbetrag oder Zahl und Kurswert, eine Aufstellung der zu dem Vermögen gehörenden Grundstücke unter Angabe von Grundstücksgröße, Art und Lage, Bau- und Erwerbsjahr, Gebäudenutzfläche, Verkehrswert und sonstiger wesentlicher Merkmale, den Stand der zum Vermögen gehörenden Konten sowie den Unterschied zwischen der Anzahl der im Berichtszeitraum ausgegebenen und zurückgenommenen Anteile zu enthalten hat; bei der Angabe der zum Vermögen gehörenden Vermögensgegenstände und des Standes der zum Vermögen gehörenden Konten sind auch jeweils die Veränderungen gegenüber dem letzten Bericht anzugeben,
-- 2. für die Mitte eines jeden Geschäftsjahres, sofern sie nicht für diesen Stichtag einen weiteren Rechenschaftsbericht gemäß Z 1 veröffentlicht, eine Aufstellung der zum Vermögen gehörenden Vermögensgegenstände mit den für die Aufstellung nach Z 1 vorgeschriebenen Angaben, den Stand der zum Vermögen gehörenden Konten sowie den Unterschied zwischen der Anzahl der im Berichtszeitraum ausgegebenen und zurückgenommenen Anteile; der letzte Halbsatz von Z 1 findet Anwendung,
-- 3. die Ausgabe- und Rücknahmepreise täglich in einer im Prospekt anzugebenden hinreichend verbreiteten Wirtschafts- oder Tageszeitung mit Erscheinungsort im Inland; dabei ist der für den niedrigsten Anlagebetrag berechnete Ausgabe- und Rücknahmepreis zu nennen.
-(2) Ausgabe- und Rücknahmepreis dürfen in Veröffentlichungen und Werbeschriften nur gemeinsam genannt werden; der letzte Halbsatz des Abs. 1 Z 3 findet Anwendung.
-
-## § 179
-<!-- {"label":"§ 179","id":"NOR40130928","since":"2011-09-01"} -->
-
-**Maßgeblicher deutscher Wortlaut**
-§ 179. Die Veröffentlichungen, Werbeschriften und die maßgeblichen Unterlagen sind in deutscher Sprache abzufassen oder mit einer deutschen Übersetzung zu versehen; der deutsche Wortlaut ist maßgeblich.
-
-## § 180
-<!-- {"label":"§ 180","id":"NOR40130929","since":"2011-09-01"} -->
-
-**Repräsentant**
-§ 180. (1) Der Repräsentant vertritt die ausländische Kapitalanlagegesellschaft gerichtlich und außergerichtlich. Er gilt als zum Empfang der für die Kapitalanlagegesellschaft, die Verwaltungsgesellschaft, die Vertriebsgesellschaft und den öffentlichen Anbieter bestimmten Schriftstücke ermächtigt. Diese Befugnisse können nicht beschränkt werden.
-(2) Für Klagen gegen eine ausländische Kapitalanlagegesellschaft, eine Verwaltungsgesellschaft oder eine Vertriebsgesellschaft, die auf den Vertrieb von ausländischen Kapitalanlagefondsanteilen im Inland Bezug haben, und für Klagen gegen den öffentlichen Anbieter ist das für den Repräsentanten örtlich zuständige Gericht zuständig. Dieser Gerichtsstand kann durch Vereinbarung nicht ausgeschlossen werden.
-(3) Die Bestellung des Repräsentanten und die Beendigung seiner Stellung sind von der ausländischen Kapitalanlagegesellschaft im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
-
-## § 181
-<!-- {"label":"§ 181","id":"NOR40130930","since":"2011-09-01"} -->
-
-**Anzeigepflicht**
-§ 181. (1) Die ausländische Kapitalanlagegesellschaft hat die Absicht, ausländische Kapitalanlagefondsanteile im Inland öffentlich anzubieten, der FMA anzuzeigen.
-(2) Der Anzeige sind beizufügen:
-- 1. Alle wesentlichen Angaben über die ausländische Kapitalanlagegesellschaft, ihre Organe und ihre in- und ausländischen Repräsentanten sowie über die Verwaltungsgesellschaft, die Vertriebsgesellschaften, die Depotbank und die Zahlstellen,
-- 2. die Vertragsbedingungen oder die Satzung der Kapitalanlagegesellschaft sowie der vom Repräsentanten als Prospektkontrollor unterfertigte Prospekt,
-- 3. Rechenschaftsberichte, die den Anforderungen des § 178 entsprechen, für die letzten drei Geschäftsjahre oder, wenn die Kapitalanlagegesellschaft und/oder der Kapitalanlagefonds noch nicht so lange bestehen, für die bisherigen Geschäftsjahre, und eine Übersicht der Gegenstände des Vermögens, an dem die Anteile bestehen, die nicht älter als zwei Monate sein darf und die in § 178 genannten Angaben zu enthalten hat; diese Unterlagen müssen mit dem uneingeschränkten Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein,
-- 4. die festgestellten Jahresbilanzen der letzten drei Geschäftsjahre oder, wenn die Kapitalanlagegesellschaft noch nicht so lange besteht, der bisherigen Geschäftsjahre, nebst Gewinn- und Verlustrechnung (Jahresabschluss), die mit dem uneingeschränkten Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein müssen, und
-- 5. die Erklärung der ausländischen Kapitalanlagegesellschaft, dass sie sich verpflichtet,
-  - a) der FMA den Jahresabschluss und den Rechenschaftsbericht des Fonds spätestens sechs Monate nach Ende jeden Geschäftsjahres sowie den Halbjahresbericht spätestens drei Monate nach Ende jeden Geschäftshalbjahres einzureichen; der Jahresabschluss und der Rechenschaftsbericht müssen mit dem Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein,
-  - b) die FMA über alle wesentlichen Änderungen von Umständen, die bei der Anzeige der Absicht des Vertriebes angegeben worden sind, zu unterrichten,
-  - c) der FMA auf Verlangen zu einem von dieser bestimmten Stichtag eine Aufstellung mit Wertangaben des in Verwahrung der Depotbank befindlichen Vermögens einzureichen, die mit dem Bestätigungsvermerk eines Prüfers versehen ist, der auf Grund seiner beruflichen Erfahrung in der Lage ist, den Wert der Gegenstände des Vermögens zu beurteilen, und der in den letzten drei Jahren nicht die Rechenschafts- und Halbjahresberichte des ausländischen Kapitalanlagefonds oder die Jahresabschlüsse der Verwaltungsgesellschaft geprüft hat,
-  - d) der FMA das vorübergehende Unterbleiben der Rücknahme der Anteilscheine, wobei außergewöhnliche Umstände gemäß § 56 Abs. 1 vorliegen müssen, und die Wiederaufnahme der Rücknahme der Anteilscheine unverzüglich anzuzeigen sowie die Anleger durch öffentliche Bekanntmachung über das Unterbleiben der Rücknahme der Anteilscheine und die Wiederaufnahme von deren Rücknahme zu unterrichten,
-  - e) jede Änderung des Prospektes der FMA spätestens zwei Monate vor Inkrafttreten derselben vorzulegen und
-  - f) ein Risikomanagement im Sinne des § 85 Abs. 1 und 2 für die Anlageverwaltung anzuwenden,
-- 6. der Nachweis über die Entrichtung der Gebühr nach Abs. 3.
-Fremdsprachige Unterlagen sind mit einer deutschen Übersetzung vorzulegen.
-(3) Für die Bearbeitung der Anzeige gemäß Abs. 1 ist an die FMA eine Gebühr von 4 500 Euro zu entrichten. Diese Gebühr erhöht sich bei Fonds, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Fonds um 1 000 Euro. Für die Prüfung der nach Abs. 2 Z 5 vorgeschriebenen Angaben und Unterlagen ist weiters zu Beginn eines jeden Kalenderjahres, spätestens bis zum 15. Jänner dieses Jahres, eine jährliche Gebühr von 2 500 Euro an die FMA zu entrichten; diese Gebühr erhöht sich bei Fonds, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Teilfonds um 600 Euro. Gebührenbeiträge, die nicht spätestens am Fälligkeitstag entrichtet wurden, sind vollstreckbar. Die FMA hat einen als Exekutionstitel geltenden Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Gebührenpflichtigen, den Betrag der Schuld und den Vermerk zu enthalten, dass die Schuld vollstreckbar geworden ist. Die nicht fristgerechte Entrichtung der Gebühr ist ein Vertriebsuntersagungsgrund gemäß § 182 Abs. 2.
-(4) Die ausländische Kapitalanlagegesellschaft hat die Absicht, den öffentlichen Vertrieb von Anteilen einzustellen, der FMA anzuzeigen und unter Hinweis auf die Rechtsfolgen zu veröffentlichen. Die Verpflichtungen aus dem öffentlichen Vertrieb, die sich aus diesem Bundesgesetz ergeben, enden frühestens drei Monate nach der erfolgten Vertriebseinstellung. Die FMA kann im Interesse der Anteilinhaber eine Verlängerung dieses Zeitraums sowie eine diesbezügliche Veröffentlichung anordnen.
-
-## § 182
-<!-- {"label":"§ 182","id":"NOR40130931","since":"2011-09-01"} -->
-
-**Wartefrist - Vertriebsuntersagung**
-§ 182. (1) Der Vertrieb von ausländischen Kapitalanlagefondsanteilen darf erst aufgenommen werden, wenn seit dem Eingang der vollständigen Anzeige vier Monate verstrichen sind, ohne dass die FMA die Aufnahme des Vertriebes untersagt hat; § 13 Abs. 3 letzter Satz AVG kommt hinsichtlich der Berechnung der Frist von vier Monaten nicht zur Anwendung. Bei der Anzeige eines Teilfonds einer bereits diesem Hauptstück unterliegenden Umbrella-Konstruktion beträgt diese Frist zwei Monate. Die Aufnahme des Vertriebes ist zu untersagen, wenn die ausländische Kapitalanlagegesellschaft eine Voraussetzung nach § 176 nicht erfüllt oder die Anzeige nach § 181 nicht ordnungsgemäß erstattet.
-(2) Die FMA hat den weiteren Vertrieb ausländischer Kapitalanlagefondsanteile zu untersagen, wenn
-- 1. die Anzeige nach § 181 nicht erstattet worden ist,
-- 2. eine Voraussetzung nach § 176 weggefallen ist,
-- 3. die der FMA gegenüber nach § 181 Abs. 2 Z 5 übernommenen Verpflichtungen trotz Mahnung nicht eingehalten werden,
-- 4. beim öffentlichen Angebot der ausländischen Kapitalanlagefondsanteile erheblich gegen gesetzliche Vorschriften verstoßen worden ist,
-- 5. ein durch rechtskräftiges Urteil oder gerichtlichen Vergleich gegenüber der ausländischen Kapitalanlagegesellschaft, der Verwaltungsgesellschaft oder der Vertriebsgesellschaft festgestellter Anspruch eines Anteilinhabers nicht erfüllt worden ist,
-- 6. die in den §§ 177 und 178 vorgesehenen Verpflichtungen nicht ordnungsgemäß erfüllt werden,
-- 7. bei dem Vertrieb der ausländischen Kapitalanlagefondsanteile erheblich gegen die Vertragsbedingungen oder die Satzung verstoßen worden ist oder
-- 8. die Zulassung durch die zuständigen Stellen des Staates, in dem die Kapitalanlagegesellschaft ihren Sitz hat, entzogen worden ist.
-Die Verpflichtungen aus dem öffentlichen Vertrieb, die sich aus diesem Bundesgesetz ergeben, enden frühestens drei Monate nach der Veröffentlichung der Untersagung des Vertriebes. Im Interesse der Anteilinhaber kann die FMA eine Verlängerung dieses Zeitraumes sowie eine diesbezügliche Veröffentlichung anordnen.
-(3) Hat die FMA die Aufnahme des Vertriebs oder den weiteren Vertrieb ausländischer Kapitalanlagefondsanteile untersagt, darf die ausländische Kapitalanlagegesellschaft die Absicht, diese ausländischen Kapitalanlagefondsanteile im Geltungsbereich dieses Bundesgesetzes zu vertreiben, frühestens gemäß § 181 wieder anzeigen, wenn seit dem Tag der Untersagung ein Jahr verstrichen ist.
-(4) Die FMA kann bei Umbrella-Konstruktionen auch den Vertrieb von ausländischen Kapitalanlagefondsanteilen, die im Geltungsbereich dieses Bundesgesetzes vertrieben werden dürfen, unter Beachtung des Abs. 2 (Schlussteil) untersagen, wenn weitere ausländische Kapitalanlagefondsanteile von Teilfonds derselben Umbrella-Konstruktion im Geltungsbereich dieses Bundesgesetzes vertrieben werden, die das Anzeigeverfahren nach § 181 nicht ordnungsgemäß durchlaufen haben.
-
-## § 183
-<!-- {"label":"§ 183","id":"NOR40130932","since":"2011-09-01"} -->
-
-**Werbung**
-§ 183. (1) Werbung mit dem Hinweis auf die Befugnisse der FMA nach diesem Gesetz ist untersagt.
-(2) Die Werbung darf nur unter Einhaltung des § 128 Abs. 1 bis 3 erfolgen.
-(3) Verstößt die ausländische Kapitalanlagegesellschaft, ihr Repräsentant oder eine mit dem Vertrieb befasste Person gegen Abs. 1 oder 2 und werden die Verstöße trotz Verwarnung nicht eingestellt, so hat die FMA den weiteren Vertrieb von Anteilen zu untersagen.
-
-## § 184
-<!-- {"label":"§ 184","id":"NOR40130933","since":"2011-09-01"} -->
-
-**Kostenloses Zur-Verfügung-Stellen von Prospekten, Rechenschaftsbericht und Halbjahresbericht**
-§ 184. Dem potenziellen Erwerber eines ausländischen Kapitalanlagefondsanteils sind vor Vertragsabschluss sowie dem interessierten Anteilinhaber aber auch der Prospekt in der jeweils geltenden Fassung, der zuletzt veröffentlichte Rechenschaftsbericht und der anschließende Halbjahresbericht, sofern er veröffentlicht ist, kostenlos und in deutscher Sprache, zur Verfügung zu stellen.
-
-## § 185
-<!-- {"label":"§ 185","id":"NOR40130934","since":"2011-09-01"} -->
-
-**Weiterverwendung von allgemeinen Bezeichnungen**
-§ 185. Die Kapitalanlagegesellschaft darf dieselben allgemeinen Bezeichnungen verwenden, die sie in dem Staat, in dem sie ihren Sitz hat, berechtigterweise führt. Sie muss jedoch solchen Bezeichnungen geeignete klarstellende Zusätze beifügen, wenn die Gefahr der Irreführung besteht.
-
 ## § 186
 <!-- {"label":"§ 186","id":"NOR40130935","since":"2012-04-01"} -->
 
@@ -2481,7 +2362,7 @@ Erfolgt eine Ausschüttung, gelten für steuerliche Zwecke zunächst die laufend
 § 188. Die Bestimmungen des § 186 sind auch für ausländische Kapitalanlagefonds anzuwenden. Als solche gilt, ungeachtet der Rechtsform, jedes einem ausländischen Recht unterstehende Vermögen, das nach dem Gesetz, der Satzung oder der tatsächlichen Übung nach den Grundsätzen der Risikostreuung angelegt ist. Veranlagungsgemeinschaften im Sinne des § 42 des Immobilien-Investmentfondsgesetzes sind ausgenommen.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40130938","since":"2011-09-01"} -->
+<!-- {"label":"§ 189","id":"NOR40153840","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **5. Teil**
 **Strafbestimmungen, Übergangs- und Schlussbestimmungen**
@@ -2489,8 +2370,8 @@ Erfolgt eine Ausschüttung, gelten für steuerliche Zwecke zunächst die laufend
 **Strafbestimmungen**
 **Gerichtliche Strafen**
 § 189. (1) Wer im Zusammenhang mit einem öffentlichen Angebot von ausländischen Investmentfondsanteilen solche Anteile im Inland anbietet, obwohl
-- 1. die Anzeige nach § 181 nicht erstattet worden ist, oder
-- 2. die Wartefrist gemäß § 182 noch nicht verstrichen ist, oder
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 135/2013)
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 135/2013)
 - 3. die FMA die Aufnahme des Vertriebes untersagt hat, oder
 - 4. die FMA den weiteren Vertrieb untersagt hat, oder
 wer im Zusammenhang mit einem öffentlichen Angebot von inländischen Investmentfondsanteilen solche Anteile im Inland anbietet, obwohl der in Österreich aufgelegte Fonds nicht gemäß § 50 oder § 95 von der FMA bewilligt worden ist,
@@ -2574,7 +2455,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 § 194. Wer Investmentfondsanteile ohne die erforderliche Berechtigung ausgibt oder vertreibt, hat auf alle mit diesen Geschäften verbundenen Vergütungen, Kosten und Entgelte keinen Anspruch. Die Rechtsunwirksamkeit der mit diesen Geschäften verbundenen Vereinbarungen zieht nicht die Rechtsunwirksamkeit des ganzen Geschäfts nach sich. Entgegenstehende Vereinbarungen sowie mit diesen Geschäften verbundene Bürgschaften und Garantien sind rechtsunwirksam.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40130944","since":"2011-07-01"} -->
+<!-- {"label":"§ 195","id":"NOR40153842","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **2. Hauptstück**
 **Übergangs- und Schlussbestimmungen**
@@ -2584,6 +2465,8 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (3) Wertpapierfirmen im Sinne von § 3 Abs. 2 Z 1 WAG 2007 und Wertpapierdienstleistungsunternehmen gemäß § 4 WAG 2007 können um eine Konzession gemäß § 5 ansuchen, um OGAW zu verwalten und selbst als Verwaltungsgesellschaften aufzutreten, wenn sie gleichzeitig ihre Konzession nach dem WAG 2007 für den Fall der Erteilung einer Konzession als Verwaltungsgesellschaft zurücklegen.
 (4) Verwaltungsgesellschaften, die bereits vor dem 1. Juli 2011 in ihrem Herkunftmitgliedstaat gemäß der Richtlinie 85/611/EWG eine Zulassung für die Verwaltung von OGAW in Form eines Investmentfonds oder einer Investmentgesellschaft erhalten haben, gelten im Sinne dieser Bestimmung als konzessioniert, wenn die Rechtsvorschriften des Herkunftmitgliedstaates vorsehen, dass die Gesellschaften zur Aufnahme dieser Tätigkeit Bedingungen genügen müssen, die den in den Artikeln 7 und 8 der Richtlinie 2009/65/EG genannten gleichwertig sind. Sofern solche Verwaltungsgesellschaften unter Einhaltung des § 32a InvFG 1993 bereits Tätigkeiten in Österreich erbringen oder gemäß § 36 InvFG 1993 OGAW-Anteile in Österreich vertreiben, ist eine Erneuerung der Bescheinigung gemäß § 36 dieses Bundesgesetzes nicht erforderlich. Beabsichtigen solche Verwaltungsgesellschaften die kollektive Portfolioverwaltung eines in Österreich aufgelegten OGAW, so sind die §§ 36 und 50 dieses Bundesgesetzes sowie die Bestimmungen des 4. Hauptstückes einzuhalten. Der Vertrieb neuer Anteilsgattungen oder Teilfonds ist jedoch gemäß § 141 Abs. 3 mitzuteilen.
 (5) Kapitalanlagefonds im Sinne des InvFG 1993, die bereits vor dem 1. September 2011 von der FMA bewilligt worden sind, sind je nach Bewilligungsbescheid OGAW oder AIF im Sinne dieses Bundesgesetzes und bedürfen keiner neuerlichen Bewilligung. Sie haben die Bestimmungen der §§ 134 und 135 spätestens ab dem 1. Juli 2012 einzuhalten; bis dahin können sie weiterhin anstelle des KID einen vereinfachten Prospekt gemäß Anlage E Schema E InvFG 1993 zur Verfügung stellen.
+(6) Verwaltungsgesellschaften, die vor dem 22. Juli 2013 Tätigkeiten gemäß dem 3. Teil dieses Bundesgesetzes ausüben, haben alle erforderlichen Maßnahmen zu setzen, um den aufgrund des AIFMG erlassenen Vorschriften nachzukommen und haben binnen eines Jahres nach Ablauf dieses Datums einen Antrag auf Bewilligung als AIFM zu stellen, widrigenfalls die Berechtigung zur Verwaltung von AIF gemäß dem 3. Teil dieses Bundesgesetzes entfällt.
+(7) Für AIFM welche vor dem 22. Juli 2013 Anteile an AIF in Österreich gemäß 3. Teil 2. Hauptstück öffentlich vertreiben dürfen, sind §§ 175 bis 180, § 181 Abs. 3 und 4 und §§ 182 bis 185 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 bis 31. Dezember 2014 weiterhin anzuwenden.
 
 ## § 196
 <!-- {"label":"§ 196","id":"NOR40130945","since":"2011-09-01"} -->
