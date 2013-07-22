@@ -13,19 +13,21 @@ language_status: "official"
 # Immobilien-Investmentfondsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40080872","since":"2006-08-03","amended_by":"BGBl. I Nr. 134/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40153748","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Immobilienfonds**
-§ 1. (1) Ein Immobilienfonds ist ein überwiegend aus Vermögenswerten im Sinne des § 21 bestehendes Sondervermögen, das in gleiche, in Wertpapieren verkörperte Anteile zerfällt und nach den Bestimmungen dieses Bundesgesetzes gebildet wird.
+§ 1. (1) Ein Immobilienfonds ist ein überwiegend aus Vermögenswerten im Sinne des § 21 bestehendes Sondervermögen, das in gleiche, in Wertpapieren verkörperte Anteile zerfällt.
+(1a) Die §§ 2 bis 39 gelten für Sondervermögen gemäß Abs. 1, deren Anteile für den Vertrieb an Privatkunden gemäß § 2 Abs. 1 Z 36 Alternative Investmentfonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, bestimmt sind.
+(1b) Die §§ 40 bis 42 gelten für Sondervermögen gemäß Abs. 1, für AIF in Immobilien im Sinne des AIFMG sowie für jede einem ausländischen Recht unterstehende Veranlagungsgemeinschaft in Immobilien, die nach Gesetz, Satzung oder tatsächlicher Übung nach den Grundsätzen der Risikostreuung errichtet ist.
 (2) Das Fondsvermögen eines Immobilienfonds steht im Eigentum der Kapitalanlagegesellschaft für Immobilien, die dieses treuhändig für die Anteilinhaber hält und verwaltet.
 (3) Ein Immobilienspezialfonds ist ein Sondervermögen gemäß Abs. 1, dessen Anteilscheine auf Grund der Fondsbestimmungen jeweils von nicht mehr als zehn Anteilinhabern, die der Kapitalanlagegesellschaft für Immobilien bekannt sein müssen und die keine natürliche Personen sind, gehalten werden. Als ein solcher Anteilinhaber gilt auch eine Gruppe von solchen Anteilinhabern, sofern sämtliche Rechte dieser Anteilinhaber im Verhältnis zur Kapitalanlagegesellschaft für Immobilien einheitlich durch einen gemeinsamen Vertreter ausgeübt werden. Die Fondsbestimmungen haben eine Regelung darüber zu enthalten, dass eine Übertragung der Anteilscheine von den Anteilinhabern nur mit Zustimmung der Kapitalanlagegesellschaft für Immobilien erfolgen darf. Das Erfordernis der zumindest zweimaligen Wertermittlung im Monat (§ 8 Abs. 4) kann in den Fondsbestimmungen des Immobilienspezialfonds abweichend von den Bestimmungen dieses Bundesgesetzes festgelegt werden. Bei Immobilienspezialfonds können die Kapitalanlagegesellschaften für Immobilien den Veröffentlichungspflichten nach diesem Bundesgesetz dadurch genügen, dass sie alle Anteilinhaber jeweils nachweislich schriftlich oder auf eine andere mit den jeweiligen Anteilinhabern vereinbarte Art informieren. Bei Immobilienspezialfonds ist eine Mitteilung der Kapitalanlagegesellschaft für Immobilien, die Rücknahme der Anteilscheine auszusetzen, nur den Anteilinhabern in geeigneter Weise mitzuteilen; diese sind auch über die Wiederaufnahme der Rücknahme zu unterrichten. Eine diesbezügliche Anzeige an die Finanzmarktaufsichtsbehörde kann bei Immobilienspezialfonds unterbleiben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40043677","since":"2003-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40153749","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Kapitalanlagegesellschaft für Immobilien**
-§ 2. (1) Wer zur Verwaltung von Immobilienfonds berechtigt ist (§ 1 Abs. 1 Z 13a BWG), ist eine Kapitalanlagegesellschaft für Immobilien und unterliegt den Vorschriften dieses Bundesgesetzes.
-(2) Kapitalanlagegesellschaften für Immobilien dürfen außer den Geschäften, die zur Anlage des eigenen Vermögens erforderlich sind, nur das Immobilienfondsgeschäft und Geschäfte, die mit dem Immobilienfondsgeschäft im Zusammenhang stehen, betreiben. Sie können mehrere Immobilienfonds mit verschiedenen Bezeichnungen verwalten.
+§ 2. (1) Ein AIFM (§ 2 Abs. 1 Z 2 AIFMG), der zur Verwaltung von Immobilienfonds berechtigt ist (§ 1 Abs. 1 Z 13a BWG), ist eine Kapitalanlagegesellschaft für Immobilien und unterliegt den Vorschriften dieses Bundesgesetzes.
+(2) Kapitalanlagegesellschaften für Immobilien dürfen außer den Geschäften, die zur Anlage des eigenen Vermögens erforderlich sind, nur das Immobilienfondsgeschäft und Geschäfte, die mit dem Immobilienfondsgeschäft im Zusammenhang stehen und Geschäfte zu denen sie laut AIFMG berechtigt sind, betreiben. Sie können mehrere Immobilienfonds mit verschiedenen Bezeichnungen verwalten.
 (3) Das Immobilienfondsgeschäft darf nur von Aktiengesellschaften oder Gesellschaften mit beschränkter Haftung betrieben werden.
 (4) Die Aktien einer Kapitalanlagegesellschaft für Immobilien müssen auf Namen lauten. Die Übertragung von Aktien oder Geschäftsanteilen einer Kapitalanlagegesellschaft für Immobilien bedarf der Zustimmung des Aufsichtsrates der Gesellschaft.
 (5) Bei Kapitalanlagegesellschaften für Immobilien in der Rechtsform einer Gesellschaft m.b.H. ist ein Aufsichtsrat zu bestellen.
@@ -428,6 +430,12 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 
 **Vollzugsklausel**
 § 43. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 37 der Bundesminister für Justiz betraut, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
+
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR40153755","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
+
+**Übergangsvorschriften**
+§ 43a. Kapitalanlagegesellschaften für Immobilien, die vor dem 22. Juli 2013 Tätigkeiten nach diesem Bundesgesetz ausüben, haben alle erforderlichen Maßnahmen zu setzen, um den aufgrund des AIFM-Gesetzes erlassenen Vorschriften nachzukommen und haben binnen eines Jahres nach Ablauf dieses Datums einen Antrag auf Konzession als AIFM zu stellen. Ansonsten entfällt die Berechtigung zur Verwaltung der Immobilienfonds.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40149132","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
