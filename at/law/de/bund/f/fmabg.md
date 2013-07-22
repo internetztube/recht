@@ -417,6 +417,11 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
   - c) die OeNB hat für die betreffenden Beamten die in § 78c Abs. 4 Beamten-Dienstrechtsgesetz 1979 genannten Leistungen an die FMA zu entrichten. § 15 Abs. 4 ist auf diese Beamten weiterhin anzuwenden.
 - 3. (zu § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007) Der Erstattungsbetrag ist der Oesterreichischen Nationalbank erstmals für das Geschäftsjahr 2008 auf Grund der im Jahr 2009 gemäß § 79 Abs. 4b BWG mitgeteilten direkten Kosten im Geschäftsjahr 2010 zu erstatten.
 
+## § 26c
+<!-- {"label":"§ 26c","id":"NOR40153812","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
+
+§ 26c. Bis 31. Dezember 2013 zählt zur Bankenaufsicht auch die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Alternative Investmentfonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, geregelt und der FMA zugewiesen sind.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40020513","since":"2001-08-08"} -->
 
