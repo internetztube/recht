@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40130282","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40153768","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -41,7 +41,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 - 12. die Entgegennahme von Bauspareinlagen und die Vergabe von Bauspardarlehen nach dem Bausparkassengesetz (Bauspargeschäft);
 - 13. die Verwaltung von Investmentfonds nach dem Investmentfondsgesetz 2011 – InvFG 2011, BGBl. I Nr. 77/2011 (Investmentgeschäft);
 - 13a. die Verwaltung von Immobilienfonds nach dem Immobilien-Investmentfondsgesetz - ImmoInvFG, BGBl. I Nr. 80/2003 (Immobilienfondsgeschäft);
-- 14. die Errichtung oder Verwaltung von Beteiligungsfonds nach dem Beteiligungsfondsgesetz, BGBl. Nr. 111/1982 (Beteiligungsfondsgeschäft);
+- 14. (Anm.: aufgehoben durch BGBl. I Nr. 135/2013)
 - 15. das Finanzierungsgeschäft durch Erwerb von Anteilsrechten und deren Weiterveräußerung (Kapitalfinanzierungsgeschäft);
 - 16. der Ankauf von Forderungen aus Warenlieferungen oder Dienstleistungen, die Übernahme des Risikos der Einbringlichkeit solcher Forderungen - ausgenommen die Kreditversicherung - und im Zusammenhang damit der Einzug solcher Forderungen (Factoringgeschäft);
 - 17. der Betrieb von Geldmaklergeschäften im Interbankenmarkt;
@@ -265,7 +265,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 76. Freiwillige Rentenzahlungen: zusätzliche Pensionsleistungen, die einem Mitarbeiter von einem Kreditinstitut nach Ermessen im Rahmen seines variablen Vergütungspakets gewährt werden. Diese Leistungen umfassen keine Zusatzpensionen, auf die im Rahmen der betrieblichen Vorsorge ein Anspruch besteht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40134913","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40153769","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -296,6 +296,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 4. Sozialversicherungsträger;
 - 5. Unternehmen, die das Pfandleihgewerbe betreiben;
 - 6. anerkannte Wertpapierfirmen gemäß § 2 Z 31 lit. b, Lokale Firmen, die Geschäfte im Sinne von Art. 3 Nummer 1 lit. p der Richtlinie 2006/49/EG betreiben und Unternehmen mit Sitz in einem Drittland gemäß § 15 Abs. 1 Z 3, 4 und 6 BörseG, jeweils hinsichtlich der Geschäfte gemäß § 1 Abs. 1 Z 7 lit. b bis f und Z 7a, die sie im Rahmen ihrer Mitgliedschaft bei einer Wertpapierbörse gewerblich betreiben, soweit sie sich im Inland ausschließlich auf die gewerbliche Durchführung der von der Zulassung als Börsemitglied erfassten Geschäfte beschränken;
+- 7. AIFM gemäß Art. 2 Abs. 1 Buchstaben a bis c der Richtlinie 2011/61/EU, soweit sie den Umfang ihrer Zulassung gemäß dieser Richtlinie nicht überschreiten;
 (4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäftes berechtigt sind, sind die §§ 4 und 5 sowie die übrigen Bestimmungen dieses Bundesgesetzes nur soweit anzuwenden, wie das InvFG 2011 dies anordnet; Abs. 8 ist anzuwenden.
 (4a) Für Kreditinstitute, die zum Betrieb des Immobilienfondsgeschäfts gemäß § 1 Abs. 1 Z 13a berechtigt sind, gilt, dass
 - 1. die §§ 22 bis 22q, § 23 Abs. 6, 26, 26a sowie 39a nicht anwendbar sind;
@@ -2677,10 +2678,10 @@ Z 4 und 7 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zus
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40134902","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 69","id":"NOR40153770","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **XIV. Aufsicht**
-§ 69. (1) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des BMSVG, des Immobilien-Investmentfondgesetzes und des Finanzkonglomerategesetzes durch
+§ 69. (1) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des BMSVG, des Immobilien-Investmentfondgesetzes und des Finanzkonglomerategesetzes durch
 - 1. Kreditinstitute gemäß § 1 Abs. 1,
 - 2. Kreditinstitute gemäß § 1 Abs. 1, die im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in anderen Mitgliedstaaten tätig werden, nach Maßgabe des § 16 Abs. 1,
 - 3. in einem Mitgliedstaat zugelassene Kreditinstitute im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, die ihren Sitz in dem betreffenden Mitgliedstaat haben und im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in Österreich tätig werden, nach Maßgabe des § 15,
@@ -2727,7 +2728,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 9. unter Wahrung der Amtsverschwiegenheit eine zusammenfassende Beschreibung der Ergebnisse der aufsichtlichen Überprüfung und eine Beschreibung der bei Verstößen gegen § 22d Abs. 10 und 11 und § 22f Abs. 3 bis 9 verhängten Maßnahmen in Form eines jährlichen Berichts bis spätestens 31. März des Folgejahres; eine laufende unterjährige Aktualisierung hat nicht zu erfolgen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40136903","since":"2012-03-28","amended_by":"BGBl. I Nr. 20/2012"} -->
+<!-- {"label":"§ 70","id":"NOR40153772","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 § 70. (1) In ihrem Zuständigkeitsbereich als Bankenaufsichtsbehörde (§ 69 Abs. 1 Z 1 und 2) kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit zur Beaufsichtigung der Kreditinstitute, Kreditinstituts-Verbünde und der Kreditinstitutsgruppen
 - 1. von den Kreditinstituten, Kreditinstituts-Verbünden sowie von übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Kreditinstituten, Kreditinstituts-Verbünden sowie von den übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe und deren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger Einsicht nehmen; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 anzuwenden;
@@ -2759,7 +2760,7 @@ Im Prüfungsprogramm sind jeweils institutsbezogen die Prüfungsschwerpunkte sow
 - 1. einen Rechtsanwalt oder
 - 2. einen Wirtschaftstreuhänder
 vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Bestellung eines Rechtsanwaltes oder Wirtschaftsprüfers nach dem ersten Satz außer Kraft.
-(4) Liegt eine Konzessionsvoraussetzung gemäß § 5 Abs. 1 Z 1 bis 14 oder gemäß § 5 Abs. 4 nach Erteilung der Konzession nicht mehr vor oder verletzt ein Kreditinstitut Bestimmungen dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMSVG, des Immobilien-Investmentfondsgesetzes, des Finanzkonglomerategesetzes, einer auf Grund dieser Bundesgesetze erlassenen Verordnung oder eines Bescheides, so hat die FMA
+(4) Liegt eine Konzessionsvoraussetzung gemäß § 5 Abs. 1 Z 1 bis 14 oder gemäß § 5 Abs. 4 nach Erteilung der Konzession nicht mehr vor oder verletzt ein Kreditinstitut Bestimmungen dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des E-Geldgesetzes, des BMSVG, des Immobilien-Investmentfondsgesetzes, des Finanzkonglomerategesetzes, einer auf Grund dieser Bundesgesetze erlassenen Verordnung oder eines Bescheides, so hat die FMA
 - 1. dem Kreditinstitut unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist;
 - 2. im Wiederholungs- oder Fortsetzungsfall den Geschäftsleitern des Kreditinstitutes die Geschäftsführung ganz oder teilweise zu untersagen, es sei denn, daß dies nach Art und Schwere des Verstoßes unangemessen wäre, und die Wiederherstellung des rechtmäßigen Zustandes durch nochmaliges Vorgehen gemäß Z 1 erwartet werden kann; in diesem Fall ist die erstverhängte Zwangsstrafe zu vollziehen und der Auftrag unter Androhung einer höheren Zwangsstrafe zu wiederholen;
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Funktionsfähigkeit des Kreditinstitutes nicht sicherstellen können.
@@ -3896,7 +3897,7 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40144484","since":"2013-01-01","amended_by":"BGBl. I Nr. 119/2012"} -->
+<!-- {"label":"§ 105","id":"NOR40153773","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3909,6 +3910,7 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 (6) Soweit in diesem Bundesgesetz auf die Richtlinie 2004/39/EG verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG und der Richtlinie 2000/12/EG und zur Aufhebung der Richtlinie 93/22/EWG (ABl. Nr. L 145 vom 30.04.2004, S. 1) in der Fassung der Richtlinie 2007/44/EG zur Änderung der Richtlinie 92/49/EWG sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09. 2007, S. 1) anzuwenden.
 (7) Soweit in diesem Bundesgesetz auf die Richtlinie 2005/60/EG verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Richtlinie 2005/60/EG zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) in der Fassung der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) (ABl. Nr. L 331 vom 15.12.2010, S. 120) anzuwenden.
 (8) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 1031/2010 verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Fassung der Verordnung (EU) Nr. 1210/2011 zur Änderung der Verordnung (EU) Nr. 1031/2010 insbesondere zur Festlegung der vor 2013 zu versteigernden Menge Treibhausgasemissionszertifikate (ABl. Nr. L 308 vom 24.11.2011, S.2) anzuwenden.
+(9) Soweit in diesem Bundesgesetz auf die Richtlinie 2011/61/EU verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 155 vom 27.04.2012 S. 35, anzuwenden.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40095330","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
