@@ -457,14 +457,14 @@ zu entnehmen und in einem zugelassenen Laboratorium untersuchen zu lassen. Die P
 - 2. keine Krankheit, Verletzung oder Störung des Allgemeinbefindens vorliegt, durch welche zu erwarten ist, dass die Verwendbarkeit des Fleisches für den menschlichen Genuss beeinträchtigt oder ausgeschlossen ist.
 Bei dieser Untersuchung sind auch die Aufzeichnungen nach § 36 zu überprüfen und die Einhaltung allfälliger Wartezeiten zu kontrollieren. Hierüber ist eine Bestätigung (Begleitpapier) gemäß Abs. 6 auszustellen.
 (4) Wird die Herde in mehreren Partien, jedoch innerhalb von 16 Tagen geschlachtet, so sind dem für den Schlachtbetrieb zuständigen amtlichen Tierarzt im Sinne des LMSVG die Aufzeichnungen nach § 36 Abs. 1 beim Eintreffen jeder Teilpartie der Herde im Schlachtbetrieb zur Einsichtnahme und Beurteilung zur Verfügung zu stellen. Der Betriebsinhaber hat hiefür in das Herdenbestandsblatt nach § 36 Abs. 1 jene Angaben einzutragen, die zur Identifizierung des Schlachtgeflügels erforderlich sind (Name und Anschrift des Geflügelmastbetriebes, Transportmittel, sonstige Identitätskennzeichen).
-(5) Ist der Zeitraum zwischen der Schlachtung der ersten und der letzten Partie gemäß Abs. 2 größer als 16 Tage, so ist für jene Partien, die erst nach Ablauf der sechszehntägigen Frist geschlachtet werden, eine neuerliche Untersuchung gemäß Abs. 1 erforderlich.
+(Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 219/2013)
 (6) Der Betreuungstierarzt hat über die Ergebnisse der nach Abs. 1, 2 und 3 durchgeführten Untersuchungen eine Bestätigung (Begleitpapier) auszustellen. Diese Bestätigung muss mindestens folgende Angaben enthalten:
 - 1. Name und Anschrift des Geflügelmastbetriebes (Ursprungsbetrieb),
 - 2. Name und Anschrift des Schlachtbetriebes,
 - 3. Angabe des Transportmittels (bei Transport in einen Schlachtbetrieb),
 - 4. Identifizierung des Schlachtgeflügels nach Art, Zahl und allfälligen sonstigen Identitätskennzeichen,
 - 5. Datum, Zeitpunkt und Ergebnisse der gemäß Abs. 1 bzw. Abs. 2 durchgeführten Salmonellenkontrollen,
-- 6. (Anm.: aufgehoben durch BGBl. II Nr. 219/2013)
+(Anm.: Z 6 aufgehoben durch BGBl. II Nr. 219/2013)
 - 7. die Bestätigung, dass das zur Schlachtung bestimmte Geflügel für klinisch gesund befunden wurde sowie dass keine Anzeichen und auch kein Verdacht auf eine nach dem Tierseuchengesetz anzeigepflichtige Krankheit bestehen und dass auch sonst keine Verdachtsmomente bestehen, welche die Verwendbarkeit des Fleisches als Lebensmittel beeinträchtigen oder ausschließen könnten.
 (7) Der Landeshauptmann hat amtliche Probenahmen bei Mastgeflügel von Gallus gallus mindestens nach den Vorgaben der Verordnung (EU) Nr. 200/2012 über ein Unionsziel zur Verringerung von Salmonella enteritidis und Salmonella typhimurium bei Masthähnchenherden gemäß der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates (ABl. L 71vom 9. 3. 2012, S. 31) durchzuführen.
 (8) Der Landeshauptmann hat amtliche Probenahmen bei Puten mindestens nach den Vorgaben der Verordnung (EG) Nr. 584/2008 der Kommission vom 20. Juni 2008 zur Durchführung der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates im Hinblick auf das Gemeinschaftsziel zur Senkung der Prävalenz von Salmonella Enteritidis und Salmonella Typhimurium bei Puten durchzuführen.
