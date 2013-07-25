@@ -447,7 +447,7 @@ zu entnehmen und in einem zugelassenen Laboratorium untersuchen zu lassen. Die P
 (2) Die Aufzeichnungen nach Abs. 1 sowie je eine Kopie der gemäß § 35 vorgelegten Zeugnisse und der gemäß Anhang I Kapitel X der Verordnung (EG) Nr. 854/2004 ausgestellten Bestätigung (Gesundheitsbescheinigung) sind mindestens drei Jahre lang aufzubewahren, und auf Verlangen der Behörde zur Einsicht vorzulegen. Die Bestimmungen des TAKG (Aufzeichnungspflicht durch den Tierarzt) sowie der Rückstandskontrollverordnung, BGBl. II Nr. 110/2006 idgF bleiben unberührt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40154040","since":"2012-11-01","amended_by":"BGBl. II Nr. 219/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40154047","since":"2013-07-25","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **Untersuchung vor Abgabe zur Schlachtung**
 § 37. (1) Der Betriebsinhaber hat frühestens drei Wochen vor der beabsichtigten Schlachtung zu veranlassen, dass vom Betreuungstierarzt zwei paarige Stiefeltupferproben je Herde entnommen und in einem zugelassenen Laboratorium auf Salmonellen untersucht werden. Die Ergebnisse dieser Untersuchung sind vom Untersuchungslabor in die Datenbank des Geflügelgesundheitsdienstes Österreich einzutragen. Bei Schlachtung der Herde in mehreren Partien ist diese Untersuchung bei den noch zu schlachtenden Tieren zu wiederholen, wenn ein Teil der Herde später als 36 Tage – bei Masthühnern und Puten mit einem Alter von weniger als hundert Tagen (ausgenommen Puten aus biologischer Haltung im Sinne der Verordnung (EG) Nr. 889/2008) später als 21 Tage – nach der Beprobung geschlachtet wird.
@@ -568,213 +568,6 @@ Für die Möglichkeit einer auf diesen Verdacht folgenden Aufhebung der Vermarkt
 **Aufzeichnung der Probenergebnisse**
 § 43. Die Ergebnisse von Beprobungen nach dieser Verordnung sind vom zugelassenen Labor in die Datenbank des Geflügelgesundheitsdienstes Österreich einzutragen.
 
-## § 44
-<!-- {"label":"§ 44","id":"NOR40087354","since":"2007-05-01"} -->
-
-**7. HAUPTSTÜCK**
-**Besondere Bestimmungen für den Handel mit anderen Mitgliedstaaten des Europäischen Wirtschaftsraumes (EWR)**
-§ 44. (1) Betriebe, die beabsichtigen, Geflügel oder Bruteier von Geflügel in andere Vertragsstaaten des EWR zu verbringen, unterliegen zusätzlich zu den sonstigen Bestimmungen auch dem
-7. Hauptstück dieser Verordnung.
-(2) Werden Geflügel und Bruteier in kleinen Partien von weniger als 20 Tieren beziehungsweise Eiern für den Handel mit anderen Vertragsstaaten des EWR in Verkehr gebracht, so müssen diese abweichend von den besonderen Bestimmungen dieses Hauptstückes nur die Bedingungen des § 51 sowie des § 56 erfüllen. Dies gilt jedoch nicht für Sendungen von Laufvögeln oder Bruteiern von Laufvögeln.
-(3) Werden von einem Vertragsstaat des EWR besondere zusätzliche, von der Kommission der Europäischen Gemeinschaften anerkannte Garantien nach den Art. 13 und 14 der Richtlinie des Rates 90/539/EWG (ABl. Nr. L 303 vom 31. Oktober 1990), verlangt, so müssen diese unbeschadet der Bestimmungen dieser Verordnung erfüllt werden. Diese zusätzlichen Garantien sind vom Bundesminister für Gesundheit, Familie und Jugend in den „Amtlichen Veterinärnachrichten“ kundzumachen.
-(4) Die besonderen Bestimmungen für den Handel mit anderen Vertragsstaaten des EWR gelten nicht für Geflügel, das für Ausstellungen, Leistungsschauen oder Wettbewerbe bestimmt ist.
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR40087355","since":"2007-05-01"} -->
-
-**Zulassung von Betrieben**
-§ 45. (1) Betriebe, welche diesem Hauptstück unterliegen, bedürfen einer Zulassung im Sinne des § 57 EBVO 2001 und sind von der Bezirksverwaltungsbehörde dahingehend zu überprüfen, ob die Bestimmungen dieser Verordnung eingehalten werden. Die Betriebsinhaber haben sich für die Überprüfung bei der Bezirksverwaltungsbehörde anzumelden.
-(2) Wird bei einer Überprüfung gemäß Abs. 1 oder bei einer späteren behördlichen Kontrolle festgestellt, dass die Voraussetzungen für eine Zulassung nicht oder nicht mehr gegeben sind, so hat die Bezirksverwaltungsbehörde auf Verlangen der Partei hierüber mit Bescheid abzusprechen.
-(3) Die Bezirksverwaltungsbehörde hat dem Landeshauptmann das Ergebnis der Überprüfungen und Kontrollen mitzuteilen. Dieser hat dem Bundesminister für Gesundheit, Familie und Jugend mindestens einmal jährlich eine Liste jener Betriebe zu übermitteln, bei denen die Voraussetzungen für eine Zulassung gemäß Abs. 4 gegeben sind. Der Landeshauptmann hat auch alle Änderungen dieser Liste unverzüglich dem Bundesministerium schriftlich bekannt zu geben.
-(4) Der Bundesminister für Gesundheit, Familie und Jugend hat die Betriebe und Einrichtungen gemäß Abs. 3 durch Kundmachung in den „Amtlichen Veterinärnachrichten“ zuzulassen, wenn das Überprüfungsverfahren nach Abs. 1 ergeben hat, dass die Voraussetzungen für eine Zulassung gemäß dieser Verordnung vorliegen. Die Zulassung wird mit dem Tag der Veröffentlichung wirksam. Den zugelassenen Betrieben ist eine Kennnummer zuzuordnen, deren Zusammensetzung dem § 2 der Verordnung über Erzeugung und Vermarktung von Bruteiern und Küken von Hausgeflügel, BGBl. Nr. 580/1995, zu entsprechen hat.
-(5) Eine Zulassung im Sinne der Abs. 1 bis 4 ist bei jenen Betrieben nicht erforderlich, die ausschließlich Schlachtgeflügel in Verkehr bringen.
-
-## § 46
-<!-- {"label":"§ 46","id":"NOR40087356","since":"2007-05-01"} -->
-
-**Aussetzung von Zulassungen**
-§ 46. (1) Die Zulassung eines Betriebes gemäß § 45 ist von der Bezirksverwaltungsbehörde in folgenden Fällen mit Bescheid auszusetzen:
-- 1. Wenn bei einer gemäß dieser Verordnung vorgesehenen Kontrolle durch den amtlichen Tierarzt festgestellt wird, dass den Bedingungen dieser Verordnung hinsichtlich Hygiene, Einrichtung oder Funktionsweise von Anlagen oder Ausstattungsgegenständen nicht mehr entsprochen wird;
-- 2. wenn den in dieser Verordnung vorgesehenen Maßnahmen zur ständigen Gesundheitsüberwachung nur unzureichend entsprochen wird beziehungsweise wenn seitens des Betriebsinhabers die dafür erforderliche Unterstützung nicht gewährt wird oder wenn die vorgesehenen Aufzeichnungen nicht oder nur mangelhaft geführt werden;
-- 3. bis zur Klärung eines im Betrieb bestehenden Verdachtes auf Geflügelpest oder Newcastle-Krankheit gemäß der Geflügelpest Verordnung, BGBl. Nr. 465/1995, oder gemäß der NCD-Verordnung, BGBl. Nr. 466/1995, jedenfalls auch dann, wenn
-  - a) sich der Betrieb nach der jeweils betreffenden, genannten Verordnung in einer eingerichteten Schutz- oder Überwachungszone befindet oder
-  - b) der Betrieb Geflügel oder Bruteier aus einem Betrieb erhalten hat, der sich in einer solchen Schutz- oder Überwachungszone befindet, oder
-  - c) wenn zwischen dem Betrieb und einem Herd der Geflügelpest oder Newcastle-Krankheit ein anderer Kontakt stattgefunden hat, durch den eine Infektion erfolgt sein könnte;
-- 4. bis zur Durchführung von
-  - a) Untersuchungen nach § 25 (amtliche Probenahme nach positivem Befund bei Salmonellen) oder
-  - b) neuerlichen Untersuchungen durch den amtlichen Tierarzt, wenn die im § 44 vorgesehenen Kontrollen auf eine Infektion mit Mycoplasma gallisepticum beziehungsweise Mycoplasma meleagridis hindeuten;
-- 5. bis zur Vollziehung geeigneter Maßnahmen, die der amtliche Tierarzt auf Grund von Sachverhalten gemäß Z 1 oder 2 angeordnet hat.
-(2) Der Aussetzungsbescheid nach Abs. 1 ist aufzuheben, wenn der Grund für die Aussetzung nicht mehr gegeben ist.
-
-## § 47
-<!-- {"label":"§ 47","id":"NOR40087357","since":"2007-05-01"} -->
-
-**Entzug von Zulassungen**
-§ 47. (1) Die Zulassung eines Betriebes gemäß § 45 ist zu entziehen, wenn
-- 1. in dem betreffenden Betrieb die Geflügelpest oder die Newcastle-Krankheit gemäß der Geflügelpest-Verordnung oder der NCD-Verordnung festgestellt wurde,
-- 2. durch eine Untersuchung nach § 46 Abs. 1 Z 4 das Vorliegen einer Infektion mit Salmonella gallinarum pullorum beziehungsweise Mykoplasmen bestätigt wird oder
-- 3. die auf Grund von Sachverhalten gemäß Abs. 1 Z 1 oder 2 angeordneten Maßnahmen auch nach Ablauf einer vom amtlichen Tierarzt gestellten Frist nicht durchgeführt wurden.
-(2) Der Entzug einer Zulassung gemäß Abs. 1 hat durch Bescheid der Bezirksverwaltungsbehörde zu erfolgen.
-
-## § 48
-<!-- {"label":"§ 48","id":"NOR40087358","since":"2007-05-01"} -->
-
-**Neuerliche Betriebszulassung**
-§ 48. Betriebe dürfen nach Erfüllung folgender Bedingungen erneut gemäß § 45 zugelassen werden:
-- 1. bei Zulassungsentzug wegen des Auftretens von Geflügelpest oder Newcastle-Krankheit
-  - a) nach Durchführung der in der Geflügelpest-Verordnung beziehungsweise der NCD-Verordnung für Seuchengehöfte vorgesehenen Maßnahmen und
-  - b) nach Aufhebung der Schutz- und Überwachungszone;
-- 2. bei Zulassungsentzug wegen Infektionen mit Salmonella gallinarum pullorum, Salmonella arizonae, Salmonella typhimurium oder Salmonella enteritidis
-  - a) nach Durchführung der gemäß § 27 vorgesehenen Maßnahmen und
-  - b) nachdem bei allen sonstigen sich im selben Betrieb befindlichen Herden zwei Veterinärkontrollen (Kontrolluntersuchungen nach dem Untersuchungsschema gemäß § 19 Abs. 1 Z 2 lit. b oder Z 3 lit. b und c) im Abstand von mindestens 21 Tagen mit negativem Ergebnis durchgeführt wurden;
-- 3. bei Zulassungsentzug wegen Infektionen mit Mycoplasma gallisepticum oder Mycoplasma meleagridis, nachdem in der Herde zwei Veterinärkontrollen (Kontrolluntersuchungen nach dem Untersuchungsschema gemäß § 49 Abs. 2 und 3) im Abstand von mindestens 60 Tagen mit negativem Ergebnis durchgeführt wurden.
-
-## § 49
-<!-- {"label":"§ 49","id":"NOR40087359","since":"2007-05-01"} -->
-
-**Gesundheitskontrollprogramm bei Zuchtgeflügel**
-§ 49. (1) Unbeschadet der gemäß den §§ 19, 20, 21, 33 und 37 vorgesehenen Untersuchungen sind bei Zuchtgeflügel der nachstehenden Arten mindestens folgende Untersuchungen auf die genannten Erreger durchzuführen (Gesundheitskontrollprogramm):
-- 1. bei Hühnern: Untersuchungen auf Infektionen mit Mycoplasma gallisepticum;
-- 2. bei Puten: Untersuchungen auf Infektionen mit Mycoplasma gallisepticum und Mycoplasma meleagridis.
-(2) Für die Untersuchung auf Mycoplasma gallisepticum und Mycoplasma meleagridis sind durch den Betreuungstierarzt Proben in der in § 19 Abs. 1 Z 1 lit. b sublit. cc festgelegten Anzahl pro Herde zu folgenden Zeitpunkten zu entnehmen:
-- 1. bei Hühnern im Alter von 16 Wochen und bei Puten im Alter von 20 Wochen;
-- 2. bei Legebeginn;
-- 3. anschließend laufende Probenahmen im Abstand von höchstens zwölf Wochen.
-(3) Als Probenmaterial dürfen je nach Fall Blut, Sperma, Abstriche beziehungsweise Tupferproben von Tracheen, Luftsäcken oder Kloaken sowie Eintagsküken verwendet werden. Die gleichzeitige Verwendung von gemäß §§ 19 bis 21 entnommenem Probenmaterial ist zulässig.
-(4) Begründet eine vom Betreuungstierarzt durchgeführte Untersuchung den Verdacht auf eine der in Abs. 1 genannten Infektionen, so sind zur Bestätigung dieses Verdachtes die Proben an ein zugelassenes Laboratorium einzusenden und einer serologischen beziehungsweise bakteriologischen Untersuchung unterziehen zu lassen.
-
-## § 50
-<!-- {"label":"§ 50","id":"NOR40087360","since":"2007-05-01"} -->
-
-**Vorgehen bei positiven Befunden**
-§ 50. (1) Ergibt eine Untersuchung nach § 49 einen positiven Befund, so ist hievon die Bezirksverwaltungsbehörde zu verständigen und gemäß den §§ 46 und 47 vorzugehen.
-(2) Die Bezirksverwaltungsbehörde kann von Maßnahmen gemäß den §§ 46 bis 48 für gesunde Herden eines befallenen Betriebes Abstand nehmen, wenn durch den Betreuungstierarzt bestätigt wird, dass die betreffenden Herden auf Grund ihrer Struktur, ihres Umfangs und ihrer Funktionen hinsichtlich Unterbringung, Haltung und Fütterung im Sinne des § 27 Z 1 lit. c vollständig gesonderte Produktionseinheiten darstellen, sodass sich die betreffende Infektion nicht von einer Herde auf die andere ausbreiten kann.
-
-## § 51
-<!-- {"label":"§ 51","id":"NOR40087361","since":"2007-05-01"} -->
-
-**Bedingungen für den Versand**
-§ 51. (1) Zum Zeitpunkt des Versandes von Bruteiern, Eintagsküken, Zucht-, Nutz- oder Schlachtgeflügel gelten für den Ursprungsbetrieb folgende Bedingungen:
-- 1. Der Ursprungsbetrieb darf keinen tierseuchenrechtlichen Beschränkungen für Geflügel unterworfen sein;
-- 2. der Ursprungsbetrieb darf auch nicht in einem Gebiet liegen, für welches tierseuchenrechtliche Beschränkungen betreffend Geflügel bestehen;
-- 3. die Ursprungsherde muss frei von klinischen Symptomen einer ansteckenden Geflügelkrankheit und frei von einem diesbezüglichen Verdacht sein.
-(2) Impfungen dürfen nur in Übereinstimmung mit § 12 TSG erfolgen.
-
-## § 52
-<!-- {"label":"§ 52","id":"NOR40087362","since":"2007-05-01"} -->
-
-**Besondere Bestimmungen für den Versand von Bruteiern**
-§ 52. (1) Die Ursprungsherden der Bruteier müssen sich zum Zeitpunkt des Versandes bereits seit mehr als sechs Wochen in einem nach § 45 zugelassenen Betrieb befinden.
-(2) Handelt es sich bei der Ursprungsherde um NCD-geimpfte Tiere, so ist die Herde entweder
-- 1. innerhalb von 72 Stunden vor dem Versand vom Betreuungstierarzt, im Verhinderungsfall vom zuständigen amtlichen Tierarzt, auf das Freisein von klinischen Symptomen einer ansteckenden Krankheit und auf das Freisein von einem diesbezüglichen Seuchenverdacht zu untersuchen oder
-- 2. einmal pro Monat vom zuständigen amtlichen Tierarzt, auf Krankheitssymptome zu untersuchen; in diesem letzteren Fall darf zum Zeitpunkt des Versandes die letzte Untersuchung höchstens 31 Tage zurückliegen; der aktuelle Gesundheitsstatus der Herde ist durch Prüfung diesbezüglicher Aufzeichnungen gemäß § 16 sowie anhand von neuesten Informationen, welche von der für die Herde verantwortlichen Person innerhalb von 72 Stunden vor dem Versand vorzulegen sind, zu bewerten; geben diese Aufzeichnungen und Informationen Anlass zu einem Krankheitsverdacht, so muss der Betreuungstierarzt oder amtliche Tierarzt die Herde gemäß Z 1 untersuchen, um auszuschließen, dass eine ansteckende Geflügelkrankheit vorliegt.
-(3) Die Bruteier müssen desinfiziert und gemäß der Verordnung über Erzeugung und Vermarktung von Bruteiern und Küken von Hausgeflügel, BGBl. Nr. 580/1995, gekennzeichnet worden sein.
-
-## § 53
-<!-- {"label":"§ 53","id":"NOR40087363","since":"2007-05-01"} -->
-
-Besondere Bestimmungen für den Versand von Eintagsküken
-§ 53. Eintagsküken müssen
-- 1. aus Bruteiern hervorgegangen sein, die den Bestimmungen dieser Verordnung (insbesondere § 51 Abs. 1 und § 52) entsprechen, und
-- 2. zum Zeitpunkt des Versandes frei von jeglichen Symptomen einer Krankheit und auf Grund von Aufzeichnungen nach § 31 frei von jedem diesbezüglichen Verdacht sein.
-
-## § 54
-<!-- {"label":"§ 54","id":"NOR40087364","since":"2007-05-01"} -->
-
-Besondere Bestimmungen für den Versand von Zucht- und Nutzgeflügel
-§ 54. Zucht- und Nutzgeflügel muss
-- 1. sich seit dem Schlupf oder seit mehr als sechs Wochen vor dem Versand in einem nach § 45 zugelassenen Betrieb befunden haben und
-- 2. innerhalb von 48 Stunden vor dem Versand vom Betreuungstierarzt, im Verhinderungsfall vom zuständigen amtlichen Tierarzt, auf die Einhaltung der Bedingungen gemäß § 51 Abs. 1 Z 3 untersucht worden sein.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR40087365","since":"2007-05-01"} -->
-
-Besondere Bestimmungen für den Versand von Schlachtgeflügel
-§ 55. Schlachtgeflügel muss
-- 1. sich seit dem Schlupf oder seit mehr als 21 Tagen im selben Betrieb befunden haben und
-- 2. innerhalb von fünf Tagen vor dem Versand vom zuständigen amtlichen Tierarzt, auf die Einhaltung der Bedingungen gemäß § 51 Abs. 1 Z 3 untersucht worden sein.
-
-## § 56
-<!-- {"label":"§ 56","id":"NOR40101873","since":"2008-09-01"} -->
-
-**Besondere Bestimmungen für den Versand von Geflügel, das für die Aufstockung von Wildbeständen bestimmt ist**
-§ 56. Für Geflügel, das für die Aufstockung von Wildbeständen bestimmt ist, gilt Folgendes:
-- 1. Es muss sich seit dem Schlupf oder seit mehr als 21 Tagen im selben Betrieb befunden haben;
-- 2. es darf mindestens zwei Wochen vor dem Versand nicht mit neu in die Herde aufgenommenem Geflügel in Kontakt gekommen sein;
-- 3. es muss innerhalb von 24 Stunden vor dem Versand vom Betreuungstierarzt, im Verhinderungsfall vom zuständigen amtlichen Tierarzt, auf die Einhaltung der Bedingungen gemäß § 51 Abs. 1 Z 3 untersucht worden sein;
-- 4. es muss mit negativen Ergebnissen einer serologischen Untersuchung auf das Virus der Aviären Influenza der Typen H5 und H7 unterzogen worden sein, wobei jeweils Stichproben aus dem Ursprungsbetrieb stammen, aus dem die Sendung entnommen werden soll, und zwar:
-  - a) 50 Proben bei Enten und Gänsen oder
-  - b) 20 Proben bei anderem Hausgeflügel;
-- 5. bei unter einem Monat alten Geflügel muss zusätzlich während der Woche vor der Versendung eine Untersuchung auf die Aviäre Influenza durchgeführt werden, und zwar entweder durch Virusisolation oder PCR an 20 Kloakenabstrichen und 20 Luftröhren-/Oropharynxabstrichen des zu versendenden Geflügels.
-
-## § 57
-<!-- {"label":"§ 57","id":"NOR40087367","since":"2007-05-01"} -->
-
-**Besondere Bestimmungen für den Versand kleiner Partien**
-§ 57. (1) Geflügel und Bruteier in Partien von weniger als 20 Tieren oder Eiern müssen zum Zeitpunkt ihres Versandes aus Herden stammen, die
-- 1. die Bedingungen gemäß § 51 erfüllen und
-- 2. sich seit dem Schlupf oder seit mindestens drei Monaten im Gebiet des EWR befinden.
-(2) Alle Zuchttiere einer Sendung müssen innerhalb eines Monats vor dem Versand bei serologischen Untersuchungen auf Salmonella gallinarum pullorum negativ reagiert haben oder – sofern sie einer Impfung gegen Salmonellen unterzogen wurden – muss bei einer bakteriologischen Untersuchung der Tiere ein negatives Ergebnis erzielt worden sein. Die Anzahl der zu entnehmenden Blutproben beziehungsweise Kotproben ist nach der Tabelle gemäß § 19 Abs. 1 Z 1 lit. b sublit. cc festzulegen.
-(3) Bei Bruteiern und Eintagsküken ist die Ursprungsherde innerhalb von drei Monaten vor dem Versand einer serologischen oder bakteriologischen Untersuchung im Sinne des Abs. 2 auf Salmonella gallinarum pullorum zu unterziehen.
-
-## § 58
-<!-- {"label":"§ 58","id":"NOR40087368","since":"2007-05-01"} -->
-
-**Besondere Bestimmungen für den Versand in bestimmte Gebiete**
-§ 58. Beim Versand in einen Vertragsstaat des EWR oder in eine Region eines Vertragsstaates des EWR, dessen beziehungsweise deren Status durch die Kommission der EG gemäß Art. 12 Abs. 2 der Richtlinie 90/539/EWG als „nicht gegen Newcastle-Krankheit impfend“ anerkannt worden ist, gelten zusätzlich folgende Bedingungen:
-- 1. Bruteier müssen aus Herden stammen, die
-  - a) nicht geimpft sind oder
-  - b) mit einem inaktivierten Impfstoff geimpft sind oder
-  - c) mit einem lebenden Impfstoff geimpft sind, wenn die Impfung mindestens 30 Tage vor dem Einsammeln der Eier vorgenommen wurde.
-- 2. Eintagsküken müssen
-  - a) aus Bruteiern hervorgegangen sein, welche die Bedingungen nach Z 1 erfüllen oder
-  - b) aus einer Brüterei stammen, durch deren Einrichtung und Arbeitsmethode sichergestellt ist, dass diese Eier völlig getrennt von solchen Eiern bebrütet werden, welche die Bedingungen nach Z 1 nicht erfüllen.
-- 3. Für Zucht- und Nutzgeflügel gilt Folgendes:
-  - a) Es darf nicht gegen Newcastle-Krankheit geimpft sein;
-  - b) es muss 14 Tage lang vor dem Versand in einem Betrieb oder in einer Quarantänestation unter Überwachung des amtlichen Tierarztes isoliert worden sein; dabei darf keinerlei Geflügel, das sich im Ursprungsbetrieb oder in der Quarantänestation befand, während 21 Tagen vor dem Versand gegen Newcastle-Krankheit geimpft worden sein und kein Vogel außer den zur Sendung gehörenden Tieren während dieses Zeitraums in den Betrieb oder die Quarantänestation verbracht worden sein; weiters darf in der Quarantänestation keinerlei Impfung vorgenommen werden;
-  - c) es muss vom amtlichen Tierarzt innerhalb von 14 Tagen vor dem Versand einer repräsentativen serologischen Untersuchung zur Feststellung von Antikörpern gegen Erreger der Newcastle-Krankheit (gemäß Entscheidung der Kommission 92/340/EWG, ABl. Nr. L 188 vom 8. Juli 1992) mit negativem Befund unterzogen worden sein.
-- 4. Schlachtgeflügel muss aus Herden stammen, die folgende Voraussetzungen erfüllen:
-  - a) Wenn die Tiere nicht gegen die Newcastle-Krankheit geimpft sind, so müssen sie den Anforderungen der Z 3 lit. c entsprechen;
-  - b) wenn sie geimpft sind, müssen sie vom amtlichen Tierarzt innerhalb von 14 Tagen vor dem Versand auf der Grundlage einer repräsentativen Stichprobe einem Test zur Isolierung des Virus der Newcastle-Krankheit unterzogen worden sein.
-
-## § 59
-<!-- {"label":"§ 59","id":"NOR40087369","since":"2007-05-01"} -->
-
-**Transportbehälter für Bruteier und Eintagsküken**
-§ 59. (1) Für Schachteln, Käfige und sonstige Transportbehälter, in denen Bruteier oder Eintagsküken transportiert werden, gilt Folgendes:
-- 1. Sie dürfen ausschließlich Bruteier oder Eintagsküken enthalten, die nach Geflügelart, -kategorie und -typ identisch sind und aus demselben Betrieb stammen;
-- 2. sie müssen mit folgenden Angaben versehen sein:
-  - a) Name des EWR-Ursprungsvertragsstaates und der Ursprungsregion des Vertragsstaates,
-  - b) Kennnummer des Ursprungsbetriebes gemäß § 45 Abs. 4,
-  - c) Anzahl der in jedem Behälter befindlichen Eier oder Küken und
-  - d) Geflügelart, zu der die Eier oder Küken gehören.
-(2) Werden Transportbehältnisse gemäß Abs. 1 für die Beförderung zu größeren Verpackungseinheiten zusammengefasst, so sind auf diesen die Anzahl der zusammengefassten Behältnisse sowie die unter Abs. 1 Z 2 angeführten Angaben zu vermerken.
-
-## § 60
-<!-- {"label":"§ 60","id":"NOR40087370","since":"2007-05-01"} -->
-
-**Transportbehälter für Zucht- und Nutzgeflügel**
-§ 60. Für Schachteln, Käfige und sonstige Transportbehälter, in denen Zucht- oder Nutzgeflügel transportiert wird, gilt Folgendes:
-- 1. Sie dürfen nur Geflügel enthalten, das nach Art, Kategorie und Typ identisch ist und aus demselben Betrieb stammt;
-- 2. sie müssen mit der Kennnummer des Ursprungsbetriebes gemäß § 45 Abs. 4 versehen sein.
-
-## § 61
-<!-- {"label":"§ 61","id":"NOR40087371","since":"2007-05-01"} -->
-
-**Transport durch Schutz- und Überwachungszonen**
-§ 61. Lebendes Geflügel darf nicht durch ein Gebiet transportiert werden, das tierseuchenrechtlichen Beschränkungen für Geflügel unterworfen ist („Schutz- und Überwachungszone“ gemäß der Geflügelpest-Verordnung oder der NCD-Verordnung), außer wenn dieser Transport über die vom Landeshauptmann bestimmten Fernverkehrsstraßen oder Eisenbahnstrecken geführt wird.
-
-## § 62
-<!-- {"label":"§ 62","id":"NOR40087372","since":"2007-05-01"} -->
-
-**Gesundheitsbescheinigungen**
-§ 62. Für Geflügel und Bruteier im Handel mit anderen Vertragsstaaten des EWR muss während des Transportes nach dem Bestimmungsort eine Gesundheitsbescheinigung mitgeführt werden, die
-- 1. mit dem entsprechenden Muster nach Anhang IV der Richtlinie 90/539/EWG übereinstimmt,
-- 2. am Verladetag in der (den) Amtssprache(n) des Versandmitgliedstaates und des Bestimmungsmitgliedstaates ausgefertigt wurde,
-- 3. eine Geltungsdauer von fünf Tagen hat,
-- 4. grundsätzlich nur für einen einzigen Empfänger bestimmt ist und
-- 5. mit Stempel und Unterschrift eines amtlichen Tierarztes versehen ist, die sich farblich von der Bescheinigung abheben.
-
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40087373","since":"2007-05-01"} -->
 
@@ -784,12 +577,13 @@ Besondere Bestimmungen für den Versand von Schlachtgeflügel
 § 63. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40101874","since":"2008-10-07","amended_by":"BGBl. II Nr. 355/2008"} -->
+<!-- {"label":"§ 64","id":"NOR40154046","since":"2013-07-25","amended_by":"BGBl. II Nr. 219/2013"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten**
 § 64. (1) Diese Verordnung tritt, mit 1. Mai 2007, § 39 dieser Verordnung tritt mit 1. September 2007 in Kraft.
 (2) Die Geflügelhygieneverordnung 2000, BGBl. II Nr. 243/2000, tritt mit Ablauf des 30. April 2007 außer Kraft.
 (3) § 1 Abs. 2 Z 2, § 2 Z 9, die Überschrift zu § 3, § 3 Abs. 3 § 4 Abs. 1, § 6 Abs. 1, § 9 Abs. 2, § 10 Abs. 3, § 14 Abs. 2, § 25 Abs. 1 Z 1, § 25 Abs. 2, § 27 Abs. 2, § 28, § 33Abs. 2, § 36 Abs. 1 Z 11, § 37, § 39 Abs. 1 Z 1, § 41 Abs. 1, 3 und 4, § 42, § 43, § 56 Z 4 und Anhang B Z 6 in der Fassung des BGBl. II Nr. 355/2008 treten am 1. September 2008 in Kraft.
+(4) § 1 Abs. 3, § 2, § 7 Abs. 1, § 9 Abs. 2, 5 und 6, § 15 Abs. 2, § 18, § 19 Abs. 1, § 22 Abs. 1, §§ 24 bis 28, § 30 Abs. 3, § 33 Abs. 2, § 34 Abs. 1, § 37 Abs. 1, 2, 6 und 7, § 38 Abs. 2 Z 4, § 39 Abs. 1 Z 1, § 40 Abs. 1, § 41 Abs. 1 bis 3, § 42 sowie Anhang A und Anhang B in der Fassung des BGBl. II Nr. 219/2013 treten am 1. November 2012 in Kraft.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40087375","since":"2007-05-01"} -->
