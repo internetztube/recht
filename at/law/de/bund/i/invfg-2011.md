@@ -427,11 +427,11 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 - 3. Interessenkonflikte, die aus der Ausübung von Stimmrechten resultieren, verhindern oder regeln.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40130776","since":"2011-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40153823","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Anlegerschutz bei individueller Portfolioverwaltung**
 § 27. Eine Verwaltungsgesellschaft, deren Konzession sich auch auf die Portfolioverwaltung mit Ermessensspielraum gemäß § 5 Abs. 2 Z 3 erstreckt,
-- 1. darf das Vermögen des Anlegers weder ganz noch teilweise in Anteilen der von ihr verwalteten OGAW oder AIF anlegen, es sei denn, der Kunde hat zuvor eine allgemeine Zustimmung gegeben; und
+- 1. darf das Vermögen des Anlegers weder ganz noch teilweise in Anteilen der von ihr verwalteten OGAW anlegen, es sei denn, der Kunde hat zuvor eine allgemeine Zustimmung gegeben; und
 - 2. unterliegt in Bezug auf die Dienstleistungen gemäß § 5 Abs. 2 Z 3 den Vorschriften gemäß § 93 Abs. 2a BWG.
 
 ## § 28
@@ -462,13 +462,14 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (5) Die Verwaltungsgesellschaft hat bei der Wahrnehmung ihrer Aufgaben unabhängig und ausschließlich im Interesse der Anteilinhaber zu handeln.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40130779","since":"2011-07-01"} -->
+<!-- {"label":"§ 30","id":"NOR40153824","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Sorgfaltspflichten**
 § 30. (1) Die Verwaltungsgesellschaft hat im besten Interesse der OGAW und der Marktintegrität bei der Auswahl und laufenden Überwachung der Anlagen besondere Sorgfalt walten zu lassen. Dabei hat die Verwaltungsgesellschaft auch sicherzustellen, dass sie über ausreichendes Wissen und ausreichendes Verständnis über die Anlagen, in die die OGAW investiert werden, verfügt. Die Verwaltungsgesellschaft hat schriftliche Grundsätze und Verfahren zur Einhaltung der Sorgfaltspflichten festzulegen und wirksame Vorkehrungen zu treffen, um zu gewährleisten, dass Anlageentscheidungen, die für die OGAW getroffen werden, mit deren Zielen, Anlagestrategie und Risikolimits übereinstimmen.
 (2) Bei der Umsetzung ihrer Risikomanagement-Grundsätze (§ 86) und soweit dies unter Berücksichtigung der Art einer geplanten Anlage angemessen ist, in Bezug auf den Beitrag, den die Anlage zur Zusammensetzung des OGAW-Portfolios, zu dessen Liquidität und zu dessen Risiko- und Ertragsprofil leistet, hat die Verwaltungsgesellschaft vor Tätigung der Anlage Prognosen abzugeben und Analysen anzustellen. Diese Analysen dürfen sich quantitativ wie qualitativ nur auf verlässliche und aktuelle Daten stützen.
 (3) Wenn die Verwaltungsgesellschaft mit Dritten Vereinbarungen (§ 28) über die Ausführung von Tätigkeiten im Bereich des Risikomanagements schließt, solche Vereinbarungen verwaltet oder beendet, hat sie dabei die gebotene Sachkenntnis, Sorgfalt und Gewissenhaftigkeit anzuwenden. Vor dem Abschluss solcher Vereinbarungen hat sich die Verwaltungsgesellschaft zu vergewissern, dass der Dritte über die erforderlichen Fähigkeiten und Kapazitäten verfügt, um die betreffenden Tätigkeiten zuverlässig, professionell und wirksam auszuführen. Die Verwaltungsgesellschaft hat auch Methoden für die laufende Bewertung der Leistungen des Dritten festzulegen.
 (4) Die Verwaltungsgesellschaft hat alle für die Ausübung ihrer Tätigkeit geltenden Vorschriften im besten Interesse ihrer Anleger und der Integrität des Marktes einzuhalten. Sie hat dabei dem Anleger auch alle Informationen zur Verfügung zu stellen, damit dieser seinen steuerrechtlichen Offenlegungs- und Nachweispflichten nachkommen kann.
+(5) Die Verwaltungsgesellschaft hat geeignete und dokumentierte Verfahren und Vorkehrungen vorzusehen, die für den Fall, dass die Depotbank die Erfüllung ihrer Aufgaben nicht mehr gewährleisten kann, einen raschen Wechsel der Depotbank ermöglichen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40130780","since":"2011-07-01"} -->
@@ -682,7 +683,7 @@ Die in Z 2 genannten Pflichten sind so zu formulieren, dass weder die zuständig
 § 45. Die der Verwaltungsgesellschaft nach den Fondsbestimmungen für die Verwaltung zustehende Vergütung und der Ersatz für die mit der Verwaltung zusammenhängenden Aufwendungen sind von der Depotbank zu Lasten der für den Fonds geführten Konten zu bezahlen. Die Depotbank darf die ihr für die Verwahrung der Wertpapiere des Fonds und für die Kontenführung zustehende Vergütung dem Fonds anlasten. Bei diesen Maßnahmen darf die Depotbank nur auf Grund eines Auftrages der Verwaltungsgesellschaft handeln.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40130795","since":"2011-07-01"} -->
+<!-- {"label":"§ 46","id":"NOR40153825","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **3. Hauptstück**
 **OGAW**
@@ -692,10 +693,10 @@ Die in Z 2 genannten Pflichten sind so zu formulieren, dass weder die zuständig
 § 46. (1) Ein OGAW in der Form eines Sondervermögens gemäß § 2 Abs. 2 hat keine eigene Rechtspersönlichkeit; es zerfällt in gleiche, in Wertpapieren verkörperte Anteile (Anteilscheine). Die Anteilscheine sind Finanzinstrumente (§ 1 Z 6 lit. c WAG 2007); sie verkörpern die Miteigentumsanteile an den Vermögenswerten des OGAW und die Rechte der Anteilinhaber gegenüber der Verwaltungsgesellschaft sowie der Depotbank. Die Anteilscheine können auf den Inhaber oder auf Namen lauten. Lauten sie auf Namen, so gelten für sie die §§ 61 Abs. 2 bis 5, 62 und 63 Aktiengesetz – AktG (BGBl. Nr. 98/1965) sinngemäß.
 (2) Die Anteilscheine sind von der Verwaltungsgesellschaft sowie einem Geschäftsleiter oder einem dazu beauftragten Angestellten der Depotbank zu unterzeichnen. § 13 AktG ist sinngemäß anzuwenden. Die Anteilscheine können über einen oder mehrere Anteile oder Bruchteile davon ausgestellt werden.
 (3) Anteilscheine an Sondervermögen sind zur Anlage von Mündelgeld geeignet, sofern aufgrund der Fondsbestimmungen
-- 1. das Fondsvermögen ausschließlich in Wertpapieren gemäß § 230b ABGB veranlagt werden darf;
+- 1. das Fondsvermögen ausschließlich in Wertpapieren gemäß § 217 ABGB veranlagt werden darf;
 - 2. Bankguthaben neben den Erträgnissen 10 vH des Fondsvermögens nicht überschreiten dürfen;
 - 3. Geschäfte mit derivativen Produkten im Sinne des § 73 ausschließlich zur Absicherung des Fondsvermögens durchgeführt werden dürfen.
-Wertpapierleihgeschäfte gemäß § 84 sind zulässig. Solche Anteilscheine sind auch für die Anlage im Deckungsstock einer inländischen Bank für Spareinlagen gemäß § 230a ABGB geeignet.
+Wertpapierleihgeschäfte gemäß § 84 sind zulässig. Solche Anteilscheine sind auch für die Anlage im Deckungsstock einer inländischen Bank für Spareinlagen gemäß § 216 ABGB geeignet.
 (4) Nach Maßgabe der Fondsbestimmungen (§ 53 Abs. 3 Z 7 und 14) können für ein Sondervermögen mehrere Gattungen von Anteilscheinen ausgegeben werden, insbesondere im Hinblick auf die Ertragsverwendung, den Ausgabeaufschlag, den Rücknahmeabschlag, die Währung des Anteilswertes, die Verwaltungsvergütung oder eine Kombination der genannten Kriterien. Die Kosten bei Einführung neuer Anteilsgattungen für bestehende Sondervermögen müssen zu Lasten der Anteilspreise der neuen Anteilsgattungen in Rechnung gestellt werden. Der Wert des Anteils ist für jede Anteilsgattung gesondert zu errechnen.
 (5) Ein Angebot von Anteilscheinen darf im Inland nur unter Einhaltung von § 50 und der Bestimmungen des 4. Hauptstückes erfolgen.
 
@@ -840,10 +841,10 @@ Im Fall der Rücknahme der Bewilligung gemäß Z 1, 2 oder 3 hat die Depotbank g
 § 59. Die Vergütung und der Kostenersatz, die die Verwaltungsgesellschaft aus dem Fondsvermögen entnehmen darf, sowie die Art der Berechnung sind in den Fondsbestimmungen zu regeln. Findet sich dort keine Regelung, so steht der Verwaltungsgesellschaft kein Anspruch auf Kostenersatz oder Vergütung aus dem Fondsvermögen zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40130809","since":"2011-07-01"} -->
+<!-- {"label":"§ 60","id":"NOR40153826","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Beendigung der Verwaltung durch die Verwaltungsgesellschaft**
-§ 60. (1) Die Verwaltungsgesellschaft kann die Verwaltung eines OGAW nach Einholung der Bewilligung der FMA unter Einhaltung einer Kündigungsfrist von mindestens sechs Monaten durch öffentliche Bekanntmachung (§ 136 Abs. 4) kündigen. Die Bewilligung ist dann zu erteilen, wenn die Interessen der Anteilinhaber ausreichend gewahrt sind. Die Veröffentlichung kann unterbleiben, wenn die Kündigung sämtlichen Anteilinhabern gemäß § 133 nachweislich mitgeteilt wird. In diesem Fall tritt die Kündigung mit dem in der Mitteilung angegebenen Tag, frühestens jedoch 30 Tage nach Mitteilung an die Anteilinhaber, in Kraft.
+§ 60. (1) Die Verwaltungsgesellschaft kann die Verwaltung eines OGAW nach Einholung der Bewilligung der FMA unter Einhaltung einer Kündigungsfrist von mindestens sechs Monaten durch öffentliche Bekanntmachung (§ 136 Abs. 4) kündigen. Die Bewilligung ist dann zu erteilen, wenn die Interessen der Anteilinhaber ausreichend gewahrt sind. Die Veröffentlichung kann unterbleiben, wenn die Kündigung sämtlichen Anteilinhabern gemäß § 133 nachweislich mitgeteilt wird. In diesem Fall gelten die Interessen der Anteilinhaber als ausreichend gewahrt und tritt die Kündigung mit dem in der Mitteilung angegebenen Tag, frühestens jedoch 30 Tage nach Mitteilung an die Anteilinhaber, in Kraft.
 (2) Die Verwaltungsgesellschaft kann die Verwaltung unter gleichzeitiger Anzeige an die FMA ohne Einhaltung einer Kündigungsfrist mit dem Tag der öffentlichen Bekanntmachung kündigen, wenn das Fondsvermögen 1 150 000 Euro unterschreitet. Eine Kündigung wegen Unterschreitung des Fondsvermögens ist während einer Kündigung der Verwaltung des Fondsvermögens gemäß Abs. 1 nicht zulässig.
 (3) Das Recht der Verwaltungsgesellschaft zur Verwaltung eines OGAW erlischt mit dem Wegfall der Konzession für das Investmentgeschäft (§ 1 Abs. 1 Z 13 BWG in Verbindung mit § 6 Abs. 2 dieses Bundesgesetzes) oder der Zulassung gemäß Art. 6 der Richtlinie 2009/65/EG oder mit dem Beschluss ihrer Auflösung oder mit dem Entzug der Berechtigung gemäß § 50 Abs. 7.
 
@@ -875,10 +876,10 @@ Dem Anteilinhaber dürfen durch diese Vorgangsweise keine Kosten und keine Nacht
 (4) Abs. 1 ist nicht anzuwenden, wenn ein auf bestimmte Laufzeit errichteter OGAW (§ 53 Abs. 3 Z 11) ausläuft; sofern sich ein OGAW durch vollständige Rückgabe aller Anteile (ohne Kündigung) auflöst, ist dies von der Verwaltungsgesellschaft der FMA unverzüglich gemäß § 151 mitzuteilen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40130813","since":"2011-07-01"} -->
+<!-- {"label":"§ 64","id":"NOR40153827","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Umwandlung in einen Spezialfonds**
-§ 64. Die Umwandlung eines OGAW, dessen Fondsbestimmungen gemäß § 50 bewilligt worden sind, in einen Spezialfonds (§ 163) ist unter gleichzeitiger Anzeige an die FMA nur zulässig, wenn alle Anteilinhaber nachweislich zustimmen, der OGAW nicht gemäß § 139 zum Vertrieb in einem anderen Mitgliedstaat notifiziert ist und die Voraussetzungen des § 163 hinsichtlich der Mindestinvestitionssumme vorliegen, der OGAW nicht in einem anderen Mitgliedstaat vertrieben wird und sämtliche Anteilinhaber vorher von der Verwaltungsgesellschaft über sämtliche Rechtsfolgen, die sich für die Anteilinhaber aus der Umwandlung ergeben, aufgeklärt wurden. Die Anteilinhaber sind gemäß § 133 zu informieren. Bei Vorliegen bereits angezeigter Übertragungen gemäß § 28 hat die Verwaltungsgesellschaft der FMA unverzüglich mitzuteilen, ob jene Übertragungen weiterhin aufrecht sind. Im Falle einer gleichzeitigen Übertragung der Verwaltung auf eine andere Verwaltungsgesellschaft hat diese jene Mitteilung vorzunehmen.
+§ 64. Die Umwandlung eines OGAW, dessen Fondsbestimmungen gemäß § 50 bewilligt worden sind, in einen Spezialfonds (§ 163) ist unter gleichzeitiger Antragstellung gemäß § 29 AIFMG an die FMA nur zulässig, wenn alle Anteilinhaber nachweislich zustimmen, der OGAW nicht gemäß § 139 zum Vertrieb in einem anderen Mitgliedstaat notifiziert ist und die Voraussetzungen des § 163 hinsichtlich der Mindestinvestitionssumme vorliegen, der OGAW nicht in einem anderen Mitgliedstaat vertrieben wird und sämtliche Anteilinhaber vorher von der Verwaltungsgesellschaft über sämtliche Rechtsfolgen, die sich für die Anteilinhaber aus der Umwandlung ergeben, aufgeklärt wurden. Die Anteilinhaber sind gemäß § 133 zu informieren. Bei Vorliegen bereits angezeigter Übertragungen gemäß § 28 hat die Verwaltungsgesellschaft der FMA unverzüglich mitzuteilen, ob jene Übertragungen weiterhin aufrecht sind. Im Falle einer gleichzeitigen Übertragung der Verwaltung auf eine andere Verwaltungsgesellschaft hat diese jene Mitteilung vorzunehmen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40130814","since":"2011-07-01"} -->
@@ -980,10 +981,10 @@ erworben werden.
 - 3. die Kriterien, betreffend die Definition, Bezeichnung, Veröffentlichungspflichten, Anlegerinformation und Anlagebeschränkungen von Geldmarktfonds und Geldmarktfonds mit kurzer Laufzeitstruktur unter Bedachtnahme auf die europäischen Gepflogenheiten in diesem Bereich festlegen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40130820","since":"2011-07-01"} -->
+<!-- {"label":"§ 71","id":"NOR40153828","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Anteile an OGAW und OGA**
-§ 71. (1) Anteile von nach der Richtlinie 2009/65/EG bewilligten OGAW dürfen für das Fondsvermögen erworben werden, wenn der OGAW, dessen Anteile erworben werden sollen, nach seinen Vertragsbedingungen oder seiner Satzung insgesamt höchstens 10 vH seines Sondervermögens in Anteilen anderer OGAW oder OGA anlegen darf.
+§ 71. (1) Anteile von nach der Richtlinie 2009/65/EG bewilligten OGAW dürfen für das Fondsvermögen erworben werden, wenn der OGAW, dessen Anteile erworben werden sollen, nach seinen Vertragsbedingungen oder seiner Satzung insgesamt höchstens 10 vH seines Sondervermögens in Anteilen anderer OGAW oder OGA anlegen darf. Ein OGA ist ein AIF im Sinne des AIFMG, welcher die Voraussetzungen des Abs. 2 erfüllt.
 (2) Anteile an OGA dürfen unabhängig davon, ob sie in einem Mitgliedstaat niedergelassen sind, für das Fondsvermögen erworben werden, sofern
 - 1. sie nach Rechtsvorschriften bewilligt wurden, die sie einer Aufsicht unterstellen, welche nach Auffassung der FMA derjenigen nach dem Unionsrecht gleichwertig ist, und ausreichende Gewähr für die Zusammenarbeit zwischen den Behörden besteht,
 - 2. das Schutzniveau der Anteilinhaber der OGA dem Schutzniveau der Anteilinhaber eines OGAW gleichwertig ist und insbesondere die Vorschriften für die getrennte Verwahrung des Sondervermögens, die Kreditaufnahme, die Kreditgewährung und Leerverkäufe von Wertpapieren und Geldmarktinstrumenten den Anforderungen der Richtlinie 2009/65/EG gleichwertig sind,
@@ -2242,7 +2243,7 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 § 165. Die Verwaltungsgesellschaft hat der FMA und der Oesterreichischen Nationalbank unverzüglich jeweils nach dem 30. Juni und 31. Dezember in der Form einer Sammelaufstellung die im abgelaufenen Halbjahr aufgelegten und geschlossenen Spezialfonds (§ 163) anzuzeigen. In der Aufstellung sind außer der Bezeichnung der Sondervermögen, der Fondstyp, die Zahl der Anleger, die Depotbank sowie das Geschäftsjahr anzugeben. Tritt bei einem bereits angezeigten Sondervermögen eine Änderung dieser Angaben ein, so ist dies der FMA und der Oesterreichischen Nationalbank innerhalb von zwei Monaten nach Wirksamwerden der Änderung anzuzeigen. Auflagen und Verschmelzungen von Spezialfonds sind überdies der FMA unverzüglich anzuzeigen. Die FMA kann nach Anhörung der Oesterreichischen Nationalbank durch Verordnung vorschreiben, dass die Anzeigen gemäß dem ersten und dritten Satz ausschließlich in elektronischer Form zu erfolgen sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA und die Oesterreichische Nationalbank gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR40130915","since":"2011-09-01"} -->
+<!-- {"label":"§ 166","id":"NOR40153832","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **2. Abschnitt**
 **Anderes Sondervermögen**
@@ -2250,34 +2251,40 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 - 1. Anteile an ein und demselben OGAW oder OGA gemäß § 71 in Verbindung mit § 77 Abs. 1, unabhängig davon, ob der OGAW nach seinen Fondsbestimmungen oder seiner Satzung insgesamt höchstens 10 vH des Fondsvermögens in Anteilen anderer OGAW anlegen darf, jeweils bis zu 50 vH des Fondsvermögens;
 - 2. Anteile an ein und demselben inländischen Spezialfonds im Sinne dieses Bundesgesetzes bis zu 50 vH des Fondsvermögens, sofern das erwerbende Andere Sondervermögen selbst ein Spezialfonds ist und alle Anteilinhaber des zu erwerbenden Spezialfonds vor dem Erwerb ihre diesbezügliche Zustimmung erteilen;
 - 3. Anteile an Organismen für gemeinsame Anlagen, die nach dem Gesetz, der Satzung oder der tatsächlichen Übung nach den Grundsätzen der Risikostreuung veranlagt sind und die nicht den Anforderungen des § 71 in Verbindung mit § 77 Abs. 1 entsprechen, jeweils bis zu 10 vH des Fondsvermögens; solche Organismen für gemeinsame Anlagen dürfen auch in Anlagen investieren, die nur beschränkt marktgängig sind, hohen Kursschwankungen unterliegen, begrenzte Risikostreuung aufweisen oder deren Bewertung erschwert ist, wobei eine Nachzahlungspflicht für den Anleger nicht vorgesehen sein darf;
-- 4. Anteile an ein und demselben Immobilienfonds gemäß § 1 Immobilien-Investmentfondsgesetz – ImmoInvFG (BGBl. I Nr. 80/2003) und Anteile an ein und demselben Immobilienfonds, der von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet wird bis 10 vH des Fondsvermögens. Insgesamt dürfen Anteile an Immobilienfonds gemäß § 1 ImmoInvFG und Anteile an Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, 20 vH des Fondsvermögens nicht überschreiten. Der Erwerb von Anteilen an Immobilienspezialfonds gemäß § 1 Abs. 3 ImmoInvFG und Anteilen an Immobilienspezialfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, ist zulässig, sofern das erwerbende Andere Sondervermögen selbst ein Spezialfonds ist und alle Anteilinhaber des zu erwerbenden Immobilienspezialfonds vor dem Erwerb ihre diesbezügliche Zustimmung erteilen;
+- 4. Anteile an ein und demselben Immobilienfonds gemäß § 1 Immobilien-Investmentfondsgesetz – ImmoInvFG (BGBl. I Nr. 80/2003) und Anteile an ein und demselben offenen Immobilienfonds, der von einem EU-AIFM verwaltet wird bis 10 vH des Fondsvermögens. Insgesamt dürfen Anteile an Immobilienfonds gemäß § 1 ImmoInvFG und Anteile an offenen Immobilienfonds, die von einem EU-AIFM verwaltet werden, 20 vH des Fondsvermögens nicht überschreiten. Der Erwerb von Anteilen an Immobilienspezialfonds gemäß § 1 Abs. 3 ImmoInvFG und Anteilen an Immobilienspezialfonds, die von einem EU-AIFM verwaltet werden, ist zulässig, sofern das erwerbende Andere Sondervermögen selbst ein Spezialfonds ist und alle Anteilinhaber des zu erwerbenden Immobilienspezialfonds vor dem Erwerb ihre diesbezügliche Zustimmung erteilen;
 - 5. § 78 Abs. 2 Z 5 ist nicht anwendbar;
 - 6. Anteile an ein und demselben Anderen Sondervermögen gemäß dieser Bestimmung jeweils bis zu 10 vH des Fondsvermögens. Diese Anlagegrenze kann auf 50 vH des Fondsvermögens angehoben werden, sofern dieses Andere Sondervermögen nach seinen Fondsbestimmungen insgesamt höchstens 10 vH des Fondsvermögens in Anteile an Organismen für gemeinsame Anlagen gemäß Z 3 anlegen darf.
 „Andere Sondervermögen“ sind keine OGAWs gemäß Art. 1 Abs. 2 der Richtlinie 2009/65/EG.
 (2) Die in den §§ 66 bis 84 festgelegten Anlagegrenzen finden auf die unter Abs. 1 Z 1 bis 4 und 6 genannten Veranlagungen keine Anwendung.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40130916","since":"2011-09-01"} -->
+<!-- {"label":"§ 167","id":"NOR40153833","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Anwendbare Bestimmungen**
-§ 167. (1) Die Bestimmungen des 2. Teiles dieses Bundesgesetzes mit Ausnahme der §§ 36 bis 38 finden auf Andere Sondervermögen Anwendung, soweit in § 166 und in den Abs. 2 bis 7 dieser Bestimmung nicht ausdrücklich anderes angeordnet ist. Die §§ 50 bis 65 finden mit der Maßgabe Anwendung, dass im Fall eines Vertriebes eines Anderen Sondervermögens im Ausland die jeweils zuständige Aufsichtsbehörde sowie die Anteilinhaber über die erfolgte Abspaltung zu informieren sind.
+§ 167. (1) Die Bestimmungen des 2. Teiles dieses Bundesgesetzes mit Ausnahme der §§ 36 bis 38 und 131 finden auf Andere Sondervermögen Anwendung, soweit in § 166 und in den Abs. 2 bis 8 dieser Bestimmung nicht ausdrücklich anderes angeordnet ist. Die §§ 50 bis 65 finden mit der Maßgabe Anwendung, dass im Fall eines Vertriebes eines Anderen Sondervermögens im Ausland die jeweils zuständige Aufsichtsbehörde sowie die Anteilinhaber über die erfolgte Abspaltung zu informieren sind.
 (2) Andere Sondervermögen können in den Fondsbestimmungen vorsehen, dass
 - 1. die Anteilsausgabe sowie abweichend von § 55 Abs. 2 die Anteilsrückgabe nur zu bestimmten Terminen, jedoch mindestens einmal in jedem Kalendervierteljahr erfolgen kann;
 - 2. die Verwaltungsgesellschaft oder Depotbank abweichend von § 57 Abs. 3 den Ausgabe- und Rücknahmepreis mindestens einmal im Monat veröffentlicht. Die Veröffentlichung hat jedenfalls auch bei jeder Ausgabe und Rücknahme der Anteile zu erfolgen.
 (3) Die Verwaltungsgesellschaft darf für Rechnung eines „Anderen Sondervermögens“, das mehrheitlich in Anlagen gemäß § 166 Abs. 1 Z 3 veranlagt, kurzfristige Kredite bis zur Höhe von 20 vH des Fondsvermögens aufnehmen, wenn die Fondsbestimmungen dies vorsehen. Die FMA kann nach sorgfältiger Prüfung des Einzelfalls die Aufnahme höherer Kredite gestatten oder deren Herabsetzung anordnen.
 (4) Die für „Andere Sondervermögen“ geltenden Veranlagungs- und Emittentengrenzen sind in den Fondsbestimmungen festzulegen. Der Grundsatz der Risikostreuung gilt auch dann als gewahrt, wenn die für die „Anderen Sondervermögen“ zu erwerbenden Kapitalanlagefonds in nicht unerheblichem Umfang Anteile an einem oder mehreren anderen Kapitalanlagefonds beinhalten und diese anderen Kapitalanlagefonds unmittelbar oder mittelbar nach dem Grundsatz der Risikostreuung veranlagen.
 (5) Die Geschäftsleiter der Verwaltungsgesellschaft, die „Andere Sondervermögen“ verwalten, müssen den beabsichtigten Veranlagungen entsprechend qualifiziert sein.
-(6) Der Prospekt gemäß § 131 und das Kundeninformationsdokument gemäß § 134 haben einen besonderen Hinweis auf besondere Bewertungs- und Rückzahlungsmodalitäten gemäß Abs. 2 zu enthalten. Bei Anderen Sondervermögen, die zu mehr als 10 vH in Veranlagungen gemäß § 166 Abs. 1 Z 3 anlegen, haben das Kundeninformationsdokument und der Prospekt diesbezüglich einen Warnhinweis zu beinhalten. Der Warnhinweis bedarf der Bewilligung der FMA. In der Werbung für Anteilscheine von Anderen Sondervermögen muss der Warnhinweis stets in der von der FMA bewilligten Form eingesetzt werden.
-(7) Der Erwerb von Anteilen an einem ausländischen Kapitalanlagefonds oder einer Investmentgesellschaft des offenen Typs oder an einem Immobilienfonds, der von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet wird, durch ein Anderes Sondervermögen begründet für sich allein kein öffentliches Anbot im Inland (§ 129 Abs. 1, § 140 und § 175 Abs. 1).
-(8) „Andere Sondervermögen“ sind von der FMA gemäß den §§ 143 bis 154 zu beaufsichtigen.
+(6) Das Kundeninformationsdokument gemäß § 134 hat einen besonderen Hinweis auf besondere Bewertungs- und Rückzahlungsmodalitäten gemäß Abs. 2 zu enthalten. Bei Anderen Sondervermögen, die zu mehr als 10 vH in Veranlagungen gemäß § 166 Abs. 1 Z 3 anlegen, hat das Kundeninformationsdokument diesbezüglich einen Warnhinweis zu beinhalten. Der Warnhinweis bedarf der Bewilligung der FMA. In der Werbung für Anteilscheine von Anderen Sondervermögen muss der Warnhinweis stets in der von der FMA bewilligten Form eingesetzt werden.
+(7) Der Erwerb von Anteilen an einem ausländischen Kapitalanlagefonds oder einer Investmentgesellschaft des offenen Typs oder an einem offenen Immobilienfonds, der von EU-AIFM verwaltet wird, durch ein Anderes Sondervermögen begründet für sich allein kein öffentliches Anbot im Inland (§ 129 Abs. 1, § 140 und § 175 Abs. 1).
+(8) Die Bestimmungen der §§ 128, 132, 133, 137 und 138 sind für andere Sondervermögen mit der Maßgabe anzuwenden, dass die Bestimmungen betreffend den Prospekt keine Anwendung finden.
+(9) „Andere Sondervermögen“ sind von der FMA gemäß den §§ 143 bis 154 zu beaufsichtigen.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40130917","since":"2011-09-01"} -->
+<!-- {"label":"§ 168","id":"NOR40153834","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **3. Abschnitt**
 **Pensionsinvestmentfonds**
 **Anwendbare Vorschriften**
-§ 168. Ein Pensionsinvestmentfonds ist ein aus liquiden Finanzanlagen im Sinne von § 67 Abs. 1 bestehendes Sondervermögen, das in gleiche, in Wertpapieren verkörperte Anteile zerfällt, im Miteigentum der Anteilinhaber steht und nach den Bestimmungen dieses Bundesgesetzes gebildet wird, der gemäß den Fondsbestimmungen die Bezeichnung Pensionsinvestmentfonds führt. Für Pensionsinvestmentfonds gelten die Bestimmungen des 2. Teiles dieses Bundesgesetzes sinngemäß, soweit sich aus den nachfolgenden Vorschriften dieses Abschnittes nichts anderes ergibt. Ein Pensionsinvestmentfonds ist kein OGAW gemäß Art. 1 Abs. 2 der Richtlinie 2009/65/EG, der sämtliche Bestimmungen dieser Richtlinie erfüllt. Pensionsinvestmentfonds sind von der FMA gemäß den §§ 143 bis 154 zu beaufsichtigen.
+§ 168. Ein Pensionsinvestmentfonds ist ein aus liquiden Finanzanlagen im Sinne von § 67 Abs. 1 bestehendes Sondervermögen, das in gleiche, in Wertpapieren verkörperte Anteile zerfällt, im Miteigentum der Anteilinhaber steht und nach den Bestimmungen dieses Bundesgesetzes gebildet wird, der gemäß den Fondsbestimmungen die Bezeichnung Pensionsinvestmentfonds führt. Für Pensionsinvestmentfonds gelten die Bestimmungen des 2. Teiles mit Ausnahme des § 131 dieses Bundesgesetzes sinngemäß, soweit sich aus den nachfolgenden Vorschriften dieses Abschnittes nichts anderes ergibt. Ein Pensionsinvestmentfonds ist kein OGAW gemäß Art. 1 Abs. 2 der Richtlinie 2009/65/EG, der sämtliche Bestimmungen dieser Richtlinie erfüllt. Pensionsinvestmentfonds sind von der FMA gemäß den §§ 143 bis 154 zu beaufsichtigen.
+
+## § 168a
+<!-- {"label":"§ 168a","id":"NOR40153837","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+
+§ 168a. Die Bestimmungen der §§ 128, 132, 133, 137 und 138 sind für Pensionsinvestmentfonds mit der Maßgabe anzuwenden, dass die Bestimmungen betreffend den Prospekt keine Anwendung finden.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR40130918","since":"2011-09-01"} -->
@@ -2309,10 +2316,10 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 § 172. Für einen Pensionsinvestmentfonds ist der Erwerb derivativer Produkte gemäß § 73 nur zur Absicherung von Vermögensgegenständen des Fondsvermögens zulässig.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40130922","since":"2011-09-01"} -->
+<!-- {"label":"§ 173","id":"NOR40153835","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
-**Prospekt**
-§ 173. Im Prospekt und im Kundeninformationsdokument von Pensionsinvestmentfonds ist darauf hinzuweisen, dass der Pensionsinvestmentfonds für Zwecke der Altersvorsorge dient und deshalb eine langfristige Anlagepolitik verfolgt.
+**Kundeninformationsdokument**
+§ 173. Im Kundeninformationsdokument von Pensionsinvestmentfonds ist darauf hinzuweisen, dass der Pensionsinvestmentfonds für Zwecke der Altersvorsorge dient und deshalb eine langfristige Anlagepolitik verfolgt.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40130923","since":"2011-09-01"} -->
@@ -2328,23 +2335,33 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 - 2. der Anteilinhaber das depotführende Kreditinstitut beauftragt, den Gegenwert der zum Zeitpunkt der Erfüllung der Voraussetzungen gemäß Z 1 vorhandenen Anteile, oder die Anteile selbst, an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anteilinhaber nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988) zu überweisen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40130935","since":"2012-04-01"} -->
+<!-- {"label":"§ 186","id":"NOR40153838","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **4. Teil**
 **Steuern**
 **Steuern vom Einkommen, vom Ertrag und vom Vermögen**
-§ 186. (1) Die ausgeschütteten Erträge aus Einkünften im Sinne des § 27 des Einkommensteuergesetzes 1988 abzüglich der damit in Zusammenhang stehenden Aufwendungen eines Kapitalanlagefonds sind beim Anteilinhaber steuerpflichtige Einnahmen. Ergibt sich aus den Einkünften im Sinne des § 27 Abs. 3 und 4 des Einkommensteuergesetzes 1988 nach Abzug der damit in Zusammenhang stehenden Aufwendungen ein Verlust, ist dieser mit anderen Einkünften des Fonds auszugleichen. Ist ein solcher Ausgleich nicht möglich, hat eine Verrechnung mit Einkünften des Fonds in den Folgejahren, vorrangig mit Einkünften des Fonds im Sinne des § 27 Abs. 3 und 4 des Einkommensteuergesetzes 1988 zu erfolgen.
-Erfolgt eine Ausschüttung, gelten für steuerliche Zwecke zunächst die laufenden und die in den Vorjahren erzielten Einkünfte im Sinne des § 27 des Einkommensteuergesetzes 1988 und danach Beträge, die keine Einkünfte im Sinne des § 27 des Einkommensteuergesetzes 1988 darstellen, als ausgeschüttet.
+§ 186. (1) Die ausgeschütteten Erträge aus Einkünften im Sinne des § 27 des Einkommensteuergesetzes 1988 abzüglich der damit in Zusammenhang stehenden Aufwendungen eines
+- 1. Kapitalanlagefonds oder eines
+- 2. AIF im Sinne des AIFMG, dessen Herkunftsmitgliedstaat Österreich ist, ausgenommen AIF in Immobilien im Sinne des AIFMG,
+sind beim Anteilinhaber steuerpflichtige Einnahmen. Ergibt sich aus den Einkünften im Sinne des § 27 des Einkommensteuergesetzes 1988 nach Abzug der damit in Zusammenhang stehenden Aufwendungen ein Verlust, ist dieser mit Einkünften im Sinne des § 27 des Einkommensteuergesetzes 1988 in den Folgejahren zu verrechnen, wobei die Verrechnung vorrangig mit Einkünften des Fonds im Sinne des § 27 Abs. 3 und 4 des Einkommensteuergesetzes 1988 zu erfolgen hat. Werden anteilige Einkünfte aus der Überlassung von Kapital gemäß § 27 Abs. 2 Z 2 des Einkommensteuergesetzes 1988 in der Rechnungslegung des Fonds abgegrenzt, gelten diese bereits als Einkünfte im Sinne des § 27 Abs. 2 des Einkommensteuergesetzes 1988.
 - (2) 1. Erfolgt keine tatsächliche Ausschüttung im Sinne des Abs. 1 oder werden nicht sämtliche Erträge im Sinne des Abs. 1 ausgeschüttet, gelten mit Auszahlung der Kapitalertragsteuer (§ 58 Abs. 2 erster Satz) sämtliche Erträge aus der Überlassung von Kapital im Sinne des § 27 Abs. 2 des Einkommensteuergesetzes sowie 60 vH des positiven Saldos aus Einkünften im Sinne des § 27 Abs. 3 und 4 Einkommensteuergesetz 1988 abzüglich der damit in Zusammenhang stehenden Aufwendungen eines Kapitalanlagefonds an die Anteilinhaber in dem aus dem Anteilrecht sich ergebenden Ausmaß als ausgeschüttet (ausschüttungsgleiche Erträge). Wird diese Auszahlung nicht innerhalb von vier Monaten nach Ende des Geschäftsjahres vorgenommen, gelten die ausschüttungsgleichen Erträge nach Ablauf dieser Frist als ausgeschüttet. Bei in einem Betriebsvermögen gehaltenen Anteilscheinen gilt der gesamte positive Saldo aus Einkünften im Sinne des § 27 Abs. 3 und 4 des Einkommensteuergesetzes 1988 abzüglich der damit in Zusammenhang stehenden Aufwendungen als ausgeschüttet. Werden die als ausgeschüttet geltenden Erträge später tatsächlich ausgeschüttet, sind sie steuerfrei.
 - 2. Die Bemessung und Höhe der Kapitalertragsteuer auf die Ausschüttung im Sinne des Abs. 1 und die ausschüttungsgleichen Erträge im Sinne der Z 1 sind der Meldestelle gemäß § 129 Abs. 2 durch einen steuerlichen Vertreter zum Zwecke der Veröffentlichung bekannt zu geben. Als steuerlicher Vertreter kann nur ein inländischer Wirtschaftstreuhänder oder eine Person bestellt werden, die vergleichbare fachliche Qualifikationen nachweist. Lehnt die Meldestelle einen steuerlichen Vertreter wegen Zweifel an der Vergleichbarkeit der Qualifikation ab, entscheidet der Bundesminister für Finanzen. Der steuerliche Vertreter hat überdies die Aufgliederung der Zusammensetzung der ausschüttungsgleichen Erträge und tatsächlichen Ausschüttung sowie die notwendigen Änderungen der Anschaffungskosten gemäß Abs. 3 der Meldestelle zu übermitteln. Diese Aufgliederung ist von der Meldestelle in geeigneter Form zu veröffentlichen. Frist, Inhalt und Struktur der Übermittlung, allfällige Korrekturen sowie Art und Weise der Veröffentlichung durch die Meldestelle sind durch Verordnung des Bundesministers für Finanzen näher zu regeln. § 12 Abs. 1 letzter Satz KMG ist sinngemäß anzuwenden.
 - 3. Erfolgt keine Meldung gemäß Z 2 betreffend der Ausschüttung, ist die Ausschüttung zur Gänze steuerpflichtig. Erfolgt keine Meldung gemäß Z 2 betreffend der ausschüttungsgleichen Erträge im Sinne der Z 1, sind diese in Höhe von 90 vH des Unterschiedsbetrages zwischen dem ersten und letzten im Kalenderjahr festgesetzten Rücknahmepreis, mindestens jedoch in Höhe von 10 vH des am Ende des Kalenderjahres festgesetzten Rücknahmepreises zu schätzen. Die auf diese Weise ermittelten ausschüttungsgleichen Erträge gelten jeweils als zum 31. Dezember eines jeden Jahres zugeflossen. Der Anteilinhaber kann die Höhe der ausschüttungsgleichen Erträge oder die Steuerfreiheit der tatsächlichen Ausschüttung unter Beilage der dafür notwendigen Unterlagen nachweisen.
 - 4. Wurde Kapitalertragsteuer abgezogen, ist der Nachweis gemäß Z 3 gegenüber dem Abzugsverpflichteten zu erbringen. Dieser hat, wenn noch keine Realisierung im Sinne des Abs. 3 erfolgt ist, die Kapitalertragsteuer zu erstatten oder nachzubelasten und die Anschaffungskosten gemäß Abs. 3 zu korrigieren.
-(3) Die realisierte Wertsteigerung bei Veräußerung des Anteilscheines unterliegt der Besteuerung gemäß § 27 Abs. 3 des Einkommensteuergesetzes 1988. Ausschüttungsgleiche Erträge erhöhen, steuerfreie Ausschüttungen im Sinne des Abs. 2 Z 1 letzter Satz und Ausschüttungen, die nicht als Einkünfte im Sinne des § 27 des Einkommensteuergesetzes 1988 gelten, vermindern beim Anteilinhaber die Anschaffungskosten des Anteilscheines im Sinne des § 27a Abs. 3 Z 2 des Einkommensteuergesetzes 1988. Bei einer Abspaltung im Sinne des § 65 sind die steuerlich maßgebenden Anschaffungskosten der Anteile am abspaltenden Kapitalanlagefonds in dem Ausmaß zu vermindern und im gleichen Ausmaß als Anschaffungskosten der Anteile des abgespaltenen Kapitalanlagefonds anzusetzen, in dem sich die Werte, die in einer Anteilswertberechnung im Sinne des § 57 Abs. 1 eingehen, durch die Abspaltung verschieben. Die Gewährung neuer Anteile aufgrund einer Abspaltung gilt nicht als Tausch. Die Auszahlung des Anteilscheines gemäß § 55 Abs. 2 und die Abwicklung gemäß § 63 gelten als Veräußerung.
+(3) Die realisierte Wertsteigerung bei Veräußerung des Anteilscheines oder des Anteils an einem AIF unterliegt der Besteuerung gemäß § 27 Abs. 3 des Einkommensteuergesetzes 1988. Ausschüttungsgleiche Erträge erhöhen, steuerfreie Ausschüttungen im Sinne des Abs. 2 Z 1 letzter Satz und Ausschüttungen, die keine Einkünfte im Sinne des Einkommensteuergesetzes 1988 sind, vermindern beim Anteilinhaber die Anschaffungskosten (§ 27a Abs. 3 Z 2 des Einkommensteuergesetzes 1988) des Anteilscheines oder des Anteils an einem AIF. Bei einer Abspaltung im Sinne des § 65 sind die steuerlich maßgebenden Anschaffungskosten der Anteile am abspaltenden Kapitalanlagefonds in dem Ausmaß zu vermindern und im gleichen Ausmaß als Anschaffungskosten der Anteile des abgespaltenen Kapitalanlagefonds anzusetzen, in dem sich die Werte, die in einer Anteilswertberechnung im Sinne des § 57 Abs. 1 eingehen, durch die Abspaltung verschieben. Die Gewährung neuer Anteile aufgrund einer Abspaltung gilt nicht als Tausch. Die Auszahlung des Anteilscheines gemäß § 55 Abs. 2 und die Abwicklung gemäß § 63 gelten als Veräußerung.
 (4) Bei Verschmelzungen gemäß §§ 114 bis 127 gilt:
 - 1. Die Anschaffungskosten sämtlicher Vermögenswerte des übertragenden Fonds sind vom übernehmenden Fonds fortzuführen, wenn es zu keiner endgültigen Verschiebung stiller Reserven kommt. Ansonsten gelten sämtliche Vermögenswerte des übertragenden Fonds am Verschmelzungsstichtag als zum gemeinen Wert veräußert (Liquidationsfiktion).
 - 2. Die bis zum Verschmelzungsstichtag auf Grund der Z 1 entstandenen sowie sämtliche anderen ausschüttungsgleichen Erträge (Abs. 2) des übertragenden Fonds gelten am Verschmelzungsstichtag als zugeflossen und Verlustvorträge im Sinne des Abs. 1 des übertragenden Fonds gehen unter. Die Anschaffungskosten sind gemäß Abs. 3 zweiter Satz zu erhöhen und es ist ein Betrag gemäß § 58 Abs. 2 erster Satz auszuzahlen.
 - 3. Der Umtausch von Anteilen auf Grund einer Verschmelzung gilt nicht als Realisierung im Sinne des Abs. 3 und die gemäß Z 2 erhöhten Anschaffungskosten der Anteile des übertragenden Fonds sind als Anschaffungskosten der Anteile des übernehmenden Fonds fortzuführen.
 - 4. Barauszahlungen (§ 126 Abs. 1 Z 2 und § 126 Abs. 2 Z 2) gelten beim Anteilsinhaber als realisierte Wertsteigerungen gemäß Abs. 3 erster Satz.
+(5) Für Erträge, die keine Einkünfte gemäß § 27 des Einkommensteuergesetzes 1988 sind, gilt Folgendes:
+- 1. Auf Erträge, die Bewirtschaftungs- und Aufwertungsgewinnen im Sinne des § 14 Abs. 2 Z 1 und 2 des Immobilieninvestmentfondsgesetzes entsprechen, ist § 40 des Immobilieninvestmentfondsgesetzes sinngemäß anzuwenden.
+- 2. Die ausgeschütteten Erträge aus anderen Einkünften im Sinne des Einkommensteuergesetzes 1988 abzüglich der damit in Zusammenhang stehenden Aufwendungen sind beim Anteilinhaber steuerpflichtige Einkünfte. Erfolgt keine tatsächliche Ausschüttung oder werden nicht sämtliche Erträge ausgeschüttet, gelten sämtliche Erträge als in jenem Zeitpunkt ausgeschüttet, der auch für die ausschüttungsgleichen Erträge gemäß Abs. 2 Z 1 maßgeblich ist.
+(6) Erfolgt eine Ausschüttung, gelten für steuerliche Zwecke als ausgeschüttet:
+- 1. zunächst die laufenden und die in den Vorjahren erzielten Einkünfte im Sinne des § 27 des Einkommensteuergesetzes 1988,
+- 2. danach die laufenden und die in den Vorjahren erzielten anderen Einkünfte im Sinne des Einkommensteuergesetzes 1988 und
+- 3. zuletzt Beträge, die keine Einkünfte im Sinne des Einkommensteuergesetzes 1988 darstellen.
+(7) AIF im Sinne des AIFMG, auf die die Abs. 1 bis 6 Anwendung finden, gelten für Zwecke der Körperschaftsteuer nicht als Körperschaften im Sinne des § 1 des Körperschaftsteuergesetzes 1988.
 
 ## § 187
 <!-- {"label":"§ 187","id":"NOR40130936","since":"2011-09-01"} -->
@@ -2356,10 +2373,17 @@ Erfolgt eine Ausschüttung, gelten für steuerliche Zwecke zunächst die laufend
 - 3. Der Umtausch von Anteilen in andere Anteile an Pensionsinvestmentfonds im Sinne des 3. Teiles 1. Hauptstück 3. Abschnitt, welche die Voraussetzungen des § 108h Abs. 1 Z 2 bis 5 des Einkommensteuergesetzes 1988 erfüllen, oder zur Erfüllung des Auszahlungsplanes ist in Bezug auf die Realisierung gemäß § 27 Abs. 3 des Einkommensteuergesetzes 1988 wie eine unentgeltliche Übertragung zu behandeln.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40130937","since":"2012-04-01"} -->
+<!-- {"label":"§ 188","id":"NOR40153839","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Anwendung auf ausländische Kapitalanlagefonds**
-§ 188. Die Bestimmungen des § 186 sind auch für ausländische Kapitalanlagefonds anzuwenden. Als solche gilt, ungeachtet der Rechtsform, jedes einem ausländischen Recht unterstehende Vermögen, das nach dem Gesetz, der Satzung oder der tatsächlichen Übung nach den Grundsätzen der Risikostreuung angelegt ist. Veranlagungsgemeinschaften im Sinne des § 42 des Immobilien-Investmentfondsgesetzes sind ausgenommen.
+§ 188. (1) Die Bestimmungen des § 186 sind auch auf ausländische Kapitalanlagefonds anzuwenden. Als solche gelten:
+- 1. OGAW, deren Herkunftsmitgliedstaat nicht Österreich ist;
+- 2. AIF im Sinne des AIFMG, deren Herkunftsmitgliedstaat nicht Österreich ist, ausgenommen AIF in Immobilien im Sinne des AIFMG;
+- 3. jeder einem ausländischen Recht unterstehende Organismus, unabhängig von seiner Rechtsform, dessen Vermögen nach dem Gesetz, der Satzung oder tatsächlichen Übung nach den Grundsätzen der Risikostreuung angelegt ist, wenn er nicht unter Z 1 oder 2 fällt und eine der folgenden Voraussetzungen erfüllt:
+  - a) Der Organismus unterliegt im Ausland tatsächlich direkt oder indirekt keiner der österreichischen Körperschaftsteuer vergleichbaren Steuer.
+  - b) Die Gewinne des Organismus unterliegen im Ausland einer der österreichischen Körperschaftsteuer vergleichbaren Steuer, deren anzuwendender Steuersatz um mehr als 10 Prozentpunkte niedriger als die österreichische Körperschaftsteuer gemäß § 22 Abs. 1 KStG 1988 ist.
+  - c) Der Organismus ist im Ausland Gegenstand einer umfassenden persönlichen oder sachlichen Befreiung.
+(2) Abs. 1 gilt nicht für Veranlagungsgemeinschaften in Immobilien im Sinne des § 42 des Immobilien-Investmentfondsgesetzes.
 
 ## § 189
 <!-- {"label":"§ 189","id":"NOR40153840","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
@@ -2382,38 +2406,40 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (5) Die FMA ist von der Einleitung und der Beendigung eines gerichtlichen Strafverfahrens nach Abs. 1 oder 2 zu verständigen.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40137825","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 190","id":"NOR40153841","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Verwaltungsstrafen**
 § 190. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer
 - 1. in einem veröffentlichten Prospekt oder in einem Kundeninformationsdokument eines Investmentfonds oder in einer einen solchen Prospekt ändernden oder ergänzenden Angabe oder in einem Rechenschafts- oder Halbjahresbericht eines Investmentfonds oder im Rahmen der Information gemäß § 120 über erhebliche Umstände unrichtige vorteilhafte Angaben macht oder die Angabe nachteiliger Tatsachen unterlässt;
-- 2. sonst gegen die Vorschriften der §§ 129 oder 177 bis 185 verstößt;
+- 2. sonst gegen die Vorschrift des § 129 verstößt;
 - 3. entgegen § 128 ohne einen veröffentlichten Prospekt oder ein verfügbares KID für einen OGAW wirbt,
 - 4. in der Werbung für einen OGAW die in § 128 genannte Inhalte unterlässt;
 - 5. sonst gegen die §§ 132, 133, 136, 138, 140, 141 oder 142 dieses Bundesgesetzes oder gegen die Art. 3 bis 5 oder 7 bis 36 oder 38 der Verordnung (EU) Nr. 583/2010 oder gegen Art. 1 der Verordnung (EU) Nr. 584/2010 verstößt;
-- 6. ohne hiezu berechtigt zu sein, die Bezeichnungen „Kapitalanlagegesellschaft“, „Kapitalanlagefonds“, „Investmentfondsgesellschaft“, „Investmentfonds“, „Miteigentumsfonds“, „Wertpapierfonds“, „Aktienfonds“, „Obligationenfonds“, „Investmentanteilscheine“, „Investmentzertifikate“, „Pensionsinvestmentfonds“, „Spezialfonds“, „Indexfonds“, „Anleihefonds“, „Rentenfonds“, „Dachfonds“, „thesaurierende Kapitalanlagefonds“, „Geldmarktfonds“, „Geldmarktfonds mit kurzer Laufzeitstruktur“, den Zusatz „mündelsicher“ oder gleichbedeutende Bezeichnungen oder Abkürzungen von solchen Bezeichnungen entgegen § 130 führt.
+- 6. ohne hiezu berechtigt zu sein, die Bezeichnungen „Kapitalanlagegesellschaft“, „Kapitalanlagefonds“, „Investmentfondsgesellschaft“, „Investmentfonds“, „Miteigentumsfonds“, „Wertpapierfonds“, „Aktienfonds“, „Obligationenfonds“, „Investmentanteilscheine“, „Investmentzertifikate“, „Pensionsinvestmentfonds“, „Spezialfonds“, „Indexfonds“, „Anleihefonds“, „Rentenfonds“, „Dachfonds“, „thesaurierende Kapitalanlagefonds“, „Geldmarktfonds“, „Geldmarktfonds mit kurzer Laufzeitstruktur“, „OGAW-ETF“, „UCITS-ETF“, „ETF“, „Exchange-Traded-Fund“, den Zusatz „mündelsicher“ oder gleichbedeutende Bezeichnungen oder Abkürzungen von solchen Bezeichnungen entgegen § 130 führt.
 (2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer als Verantwortlicher (§ 9 VStG) einer Kapitalanlagegesellschaft oder einer Verwaltungsgesellschaft,
 - 1. die Anzeigepflichten gemäß §§ 37, 113 Abs. 1, 125 Abs. 3, 137 oder 151 verletzt;
 - 2. die Meldepflichten gemäß §§ 152 oder 153 verletzt;
 - 3. die Pflichten gemäß §§ 10 bis 35, 39 Abs. 1, 41 Abs. 4, 42 oder 45 verletzt;
-- 4. die §§ 46 Abs. 2 und 3, 47 Abs. 1 und 2, 49, 52, 53 Abs. 4, 57, 59, 60 Abs. 1 oder 2, 61, 63, 64, 65 verletzt;
+- 4. die §§ 46 Abs. 2 und 3, 47 Abs. 1 und 2, 49, 52, 53 Abs. 4, 57, 59, 60 Abs. 1 oder 2, 61, 63 oder 65 verletzt;
 - 5. die Rücknahme oder Auszahlung von Anteilen gemäß § 55 ohne Vorliegen außergewöhnlicher Gründe im Sinne des § 56 Abs. 1 aussetzt oder die Pflicht zur Information der Anleger oder der Behörden in anderen Mitgliedstaaten gemäß § 56 Abs. 2 verletzt;
 - 6. die Veranlagungsbestimmungen der §§ 66 bis 84 oder die Bestimmungen über das Risikomanagement der §§ 85 bis 92 verletzt;
 - 7. die Bestimmungen der §§ 120 bis 124 oder 127 Abs. 2 oder 3 verletzt;
 - 8. die Bestimmungen der § 163 Abs. 2, § 164 Abs. 1 oder 3 Z 1 bis 8, Abs. 4 bis 6 oder § 165 verletzt;
 - 9. die Bestimmungen der § 166, § 167 Abs. 1, 3, 5 oder 6 verletzt;
 - 10. die Bestimmungen der §§ 168 bis 174 verletzt;
-- 11. im Rahmen der Erbringung der Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 die §§ 17 bis 26 und 29 bis 57 sowie 58 Abs. 4, 60 Abs. 3 oder 4 oder §§ 73 oder 74 WAG 2007 verletzt.
+- 11. im Rahmen der Erbringung der Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 die §§ 17 bis 26 und 29 bis 57 sowie 58 Abs. 4, 60 Abs. 3 oder 4 oder §§ 73 oder 74 WAG 2007 verletzt;
+- 12. gegen die von der FMA bewilligten Fondsbestimmungen verstößt;
+- 13. gegen eine gemäß diesem Bundesgesetz von der FMA erlassene Verordnung verstößt.
 (3) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer als Verantwortlicher (§ 9 VStG) einer Verwaltungsgesellschaft aus einem anderen Mitgliedstaat gemäß § 36
 - 1. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung die §§ 10 bis 28 oder 36 Abs. 1 bis 6 und 9 verletzt;
-- 2. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung die §§ 46 Abs. 2 und 3, 47 Abs. 1 und 2, 49, 52, 53 Abs. 4, 57, 59, 60, 61, 63 Abs. 1 bis 3, 64, 65 verletzt;
+- 2. im Rahmen der kollektiven Portfolioverwaltung die §§ 46 Abs. 2 und 3, 47 Abs. 1 und 2, 49, 52, 53 Abs. 4, 57, 59, 60, 61, 63 Abs. 1 bis 3 oder 65 verletzt;
 - 3. die Rücknahme oder Auszahlung von Anteilen gemäß § 55 ohne Vorliegen außergewöhnlicher Gründe im Sinne des § 56 Abs. 1 aussetzt oder die Pflicht zur Information der Anleger oder der Behörden in anderen Mitgliedstaaten gemäß § 56 Abs. 2 verletzt;
 - 4. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung die Veranlagungsbestimmungen der §§ 66 bis 92 verletzt;
 - 5. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung gegen die §§ 96 bis 106, 107 Abs. 2, 111, 112, 113 Abs. 2 und 3 verstößt.
 - 6. im Rahmen der Erbringung der Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 die §§ 17 bis 26 und 29 bis 57 sowie 58 Abs. 4, 60 Abs. 3 oder 4 oder §§ 73 oder 74 WAG 2007 verletzt.
 (4) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer als Verantwortlicher (§ 9 VStG) einer Zweigstelle einer Verwaltungsgesellschaft aus einem anderen Mitgliedstaat gemäß § 36
 - 1. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung die §§ 10 bis 35 oder 36 Abs. 1 bis 6 und 9 verletzt;
-- 2. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung die §§ 46 Abs. 2 und 3, 47 Abs. 1 und 2, 49, 52, 53 Abs. 4, 57, 59, 60, 61, 63 Abs. 1 bis 3, 64, 65 verletzt;
+- 2. die §§ 46 Abs. 2 und 3, 47 Abs. 1 und 2, 49, 52, 53 Abs. 4, 57, 59, 60, 61, 63 Abs. 1 bis 3 oder 65 verletzt;
 - 3. die Rücknahme oder Auszahlung von Anteilen gemäß § 55 ohne Vorliegen außergewöhnlicher Gründe im Sinne des § 56 Abs. 1 aussetzt oder die Pflicht zur Information der Anleger oder der Behörden in anderen Mitgliedstaaten gemäß § 56 Abs. 2 verletzt;
 - 4. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung die Veranlagungsbestimmungen der §§ 66 bis 92 verletzt;
 - 5. im Rahmen der Tätigkeit der kollektiven Portfolioverwaltung gegen die §§ 96 bis 106, 107 Abs. 2, 111, 112, 113 Abs. 2 und 3 verstößt;
@@ -2500,12 +2526,12 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 § 197. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40133324","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 198","id":"NOR40153843","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Außer-Kraft-Treten**
 § 198. (1) Das Investmentfondsgesetz – InvFG 1993 (BGBl. Nr. 532/1993) in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 wird mit Ablauf des 31. August 2011 aufgehoben; die §§ 6 Abs. 1, 20a Abs. 7, 21a Abs. 1, 2 und 3, 23f und 35 sowie Anlage E Schema E jeweils betreffend den vereinfachten Prospekt sind auf OGAW und AIF, die vor dem 1. September 2011 bewilligt wurden und solange für diese der FMA noch kein KID übermittelt wurde, bis zum Ablauf des 30. Juni 2012 anzuwenden. Die §§ 3 Abs. 2 und 14 Abs. 4 sind auf Zusammenlegungen von Kapitalanlagefonds anzuwenden, hinsichtlich derer bis zum Ablauf des 31. August 2011 bei der FMA ein vollständiger Antrag auf Bewilligung eingereicht wurde. § 44 InvFG 1993 ist auf Taten, die vor dem 1. September 2011 gesetzt wurden, uneingeschränkt weiter anzuwenden.
 (2) Folgende Bestimmungen des Investmentfondsgesetzes 1993 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 111/2010 bleiben in Geltung:
-- 1. Die § 13 4. Satz, § 40 Abs. 1 und 2 sowie§ 42 Abs. 1 und 3 sind unbeschadet den Bestimmungen des § 200 Abs. 2 erster Satz für Geschäftsjahre des Fonds, die im Kalenderjahr 2012 beginnen, weiter anzuwenden. § 42 Abs. 2 und 4 sind bis zum 31. März 2012 anzuwenden.
+- 1. Die § 13 4. Satz, § 40 Abs. 1 und 2 sowie§ 42 Abs. 1 und 3 sind unbeschadet den Bestimmungen des § 200 Abs. 2 erster Satz für Geschäftsjahre des Fonds, die im Kalenderjahr 2012 beginnen, weiter anzuwenden. Nicht verbrauchte Verlustvorträge können in späteren Geschäftsjahren mit Einkünften des Kapitalanlagefonds gemäß § 27 Abs. 3 und 4 des Einkommensteuergesetzes 1988 verrechnet werden, wobei bei nicht im Betriebsvermögen gehaltenen Anteilscheinen 25 vH der Verlustvorträge verrechnet werden können. Für Zwecke der Kapitalertragsteuer ist einheitlich von diesem Prozentsatz auszugehen; die Aufgliederung der Zusammensetzung der ausschüttungsgleichen Erträge gemäß § 186 Abs. 2 Z 2 für Geschäftsjahre, die im Kalenderjahr 2013 beginnen, hat den Gesamtbetrag der nicht verbrauchten Verlustvorträge auszuweisen. § 42 Abs. 2 und 4 sind bis zum 31. März 2012 anzuwenden.
 - 2. Das in § 40 Abs. 1 zweiter Satz genannte Ausmaß von einem Fünftel erhöht sich für
   - a) Geschäftsjahre des Fonds, die nach dem 30. Juni 2011 beginnen, auf einen Prozentsatz von 30 vH;
   - b) Geschäftsjahre des Fonds, die im Kalenderjahr 2012 beginnen, auf einen Prozentsatz von 40 vH;
@@ -2522,7 +2548,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40149126","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 200","id":"NOR40153844","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2533,13 +2559,21 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (4) § 190 Abs. 1 bis 6 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
 (5) § 53 Abs. 4 und § 61 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2012 treten mit 1. Juli 2012 in Kraft.
 (6) § 193 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
+(7) § 1, § 2 Abs. 3, § 3Abs. 2 Z 19, 30 und Z 31, § 5 Abs. 2 Z 2, § 5 Abs. 5, § 6 Abs. 3, § 130, § 134 Abs. 1, § 162a, und § 195 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 22. Juli 2013 in Kraft. § 27, § 30 Abs. 5, § 46 Abs. 3, § 60 Abs. 1, § 64, § 71 Abs. 1, § 166 Abs. 1 Z 4, § 167 Abs. 1 und 6 bis 9, § 168, § 173 samt Überschrift, § 190 Abs. 1 Z 2 und 6, Abs. 2 Z 11 bis 13, Abs. 3 Z 2, Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit dem der Kundmachung folgenden Tag in Kraft. § 144 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 tritt mit 1. Jänner 2014 in Kraft. § 175 bis § 185 samt Überschriften und § 189 Abs. 1 Z 1 und 2 treten mit Ablauf des 21. Juli 2013 außer Kraft.
+(8) §§ 186 und 188 in der Fassung BGBl. I Nr. 135/2013 gelten erstmals für Geschäftsjahre von Kapitalanlagefonds, die nach dem 21. Juli 2013 beginnen. § 186 Abs. 1 zweiter und dritter Satz in der Fassung BGBl. I Nr. 135/2013 dürfen bereits in Geschäftsjahren angewendet werden, die nach dem 31. Dezember 2012 beginnen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40130953","since":"2011-09-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40153817","since":"2013-07-30"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 77/2011, zu den §§ 1 bis 198 und Anlage 1, BGBl. I Nr. 77/2011)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. Nr. L 302 vom 17.11.2009, S. 32) sowie der Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. L 176 vom 10.07.2010, S. 42) und der Richtlinie 2010/42/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren (ABl. L 176 vom 10.07.2010, S. 28) sowie der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120). Im Rahmen der Neufassung des Investmentfondsgesetzes (Artikel 2) wird auch die bereits mit BGBl. I Nr. 69/2008 umgesetzte Richtlinie 2007/16/EG berücksichtigt.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 135/2013, zu den §§ 1, 2, 3, 5, 6, 27, 30, 46, 60, 64, 71, 130, 134, 144, 162a, 166, 167, 168, 168a, 173, 186, 188, 190, 195 und 198, BGBl. I Nr. 77/2011)**
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 155 vom 27.04.2012 S. 35 umgesetzt sowie
+- 2. die Voraussetzungen für das Wirksamwerden der
+  - a) Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S 1 und
+  - b) Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04,2013, S 18 und
+geschaffen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40130950","since":"2011-09-01"} -->
