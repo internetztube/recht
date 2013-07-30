@@ -3942,7 +3942,7 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40149088","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 107","id":"NOR40153774","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3983,6 +3983,7 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 (31) § 1 Abs. 1 Z 20, § 2 Z 58, § 3 Abs. 6, § 5 Abs. 4, § 9 Abs. 1, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 2. April 2002 in Kraft und § 103 Z 21 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 tritt mit 2. April 2002 außer Kraft.
 (32) § 1 Abs. 1 Z 21, § 2 Z 59, § 3 Abs. 6 und 7, § 5 Abs. 5, § 69, § 70 Abs. 4, § 93 Abs. 2a Z 3 und 4 und § 93 Abs. 3d Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 (33) Die Bestimmungen der §§ 30 Abs. 2a und 5 sowie 73 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2002 treten mit 1. September 2002 in Kraft.
+(34) (Anm.: wurde nicht vergeben)
 (35) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 4 Abs. 6, die Überschrift zum X. Abschnitt, die Überschrift zu § 39, § 39 Abs. 3, die Überschrift zu § 40, § 40 Abs. 1, 8 und 9, § 41 Abs. 1 Z 2 und 3, § 44 Abs. 1 und § 99 Z 17, in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 treten mit 15. Juni 2003 in Kraft.
 (36) § 40 Abs. 2 und 2a treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 mit 1. Oktober 2003 in Kraft.
 (37) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 1 Abs. 1 Z 22 und 23, der Entfall von § 1 Abs. 2 Z 2, § 1 Abs. 3, § 3 Abs. 1 Z 8 und 9 und Abs. 5 Z 2, § 4 Abs. 3 Z 6 und 7, § 35 Abs. 3, § 69 Z 3 bis 5, § 69a Abs. 8, § 70 Abs. 10, § 73 Abs. 1 Z 13 und 14 und Abs. 2, § 94 Abs. 1, § 98 Abs. 3 Z 11a, § 103 Z 1 und der Entfall von § 103 Z 2 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 treten mit 1. Jänner 2004 in Kraft.
@@ -4026,6 +4027,8 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 (75) § 98 Abs. 1 bis 5 und § 99 Abs. 1 und 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Mai 2012 in Kraft.
 (76) § 21 Abs. 1 Z 8 und Z 9, § 21 Abs. 7, § 77 Abs. 4 Z 1, § 105 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2012 treten mit 1. Januar 2013 in Kraft.
 (77) § 41 Abs. 3 und § 99b in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 treten mit 1. Jänner 2014 in Kraft.
+(78) (Anm.: wurde nicht vergeben)
+(79) § 3 Abs. 3 Z 7, § 69 Abs. 1, § 70 Abs. 4 und § 105 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 22. Juli 2013 in Kraft. § 69a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 tritt mit 1. Jänner 2014 in Kraft. § 1 Abs. 1 Z 14 tritt mit 21. Juli 2013 außer Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -4043,13 +4046,17 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40134915","since":"2011-12-29"} -->
+<!-- {"label":"Art. 1","id":"NOR40153775","since":"2013-07-30"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 145/2011, zu den §§ 2, 3, 8, 10, 15, 20b, 22, 22d, 22p, 23, 24, 26, 27, 30, 39c, 40, 40a, 41, 69, 73, 74, 77 77c, 105 und Z 13 der Anlage zu § 39b (dokumentalistisch Anlage 4), BGBl. Nr. 532/1993)**
-Dieses Bundesgesetz dient der Umsetzung der
-- 1. Richtlinie 2010/76/EU zur Änderung der Richtlinien 2006/48/EG, 2006/49/EG im Hinblick auf die Eigenkapitalanforderungen für Handelsbuch und Wiederverbriefungen und im Hinblick auf die aufsichtliche Überprüfung der Vergütungspolitik (ABl. Nr. L 329/ vom 14.12.2010, S. 3) sowie
-- 2. Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) (ABl. Nr. L 331 vom 15.12.2010, S. 120).
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 135/2013, zu den §§ 1, 3, 69, 69a, 70 und 105, BGBl. Nr. 532/1993)**
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 155 vom 27.04.2012 S. 35 umgesetzt sowie
+- 2. die Voraussetzungen für das Wirksamwerden der
+  - a) Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S 1 und
+  - b) Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04,2013, S 18 und
+geschaffen.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
