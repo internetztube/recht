@@ -364,18 +364,20 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 (3) Legt die BV-Kasse Bedingungen für eine genauere Zuweisung der Erträgnisse fest (§ 33 Abs. 2), so sind diese Bedingungen in die Veranlagungsbestimmungen aufzunehmen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40144758","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+<!-- {"label":"§ 30","id":"NOR40153738","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Veranlagungsvorschriften**
-§ 30. (1) Die BV-Kasse hat die MV-Kassengeschäfte im Interesse der Anwartschaftsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
+§ 30. (1) Die BV-Kasse hat die Betrieblichen Vorsorgekassengeschäfte im Interesse der Anwartschaftsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
 (2) Die Veranlagung des einer Veranlagungsgemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
 - 1. Guthaben bei Kreditinstituten und Kassenbestände,
 - 2. Darlehen und Kredite, die bei Anwendung der Bestimmung des § 27 Abs. 6 Z 1 BWG einer Nullgewichtung unterliegen würden,
 - 3. Forderungswertpapiere, für die kein Tilgungsbetrag geschuldet wird, der um mehr als 2 vH niedriger ist, als der Ausgabekurs,
 - 4. sonstige Forderungswertpapiere sowie Beteiligungswertpapiere,
-- 5. Anteilscheine von Investmentfonds gemäß § 3 Abs. 2 Z 30 Investmentfondsgesetz 2011 - InvFG 2011 (BGBl. I Nr. 77/2011);
-- 5a. Anteilscheine von Investmentfonds gemäß § 3 Abs. 2 Z 31 lit. c InvFG 2011, die in Österreich nicht zum Vertrieb zugelassen sind, soferne § 176 Z 2 und 4 InvFG 2011 eingehalten wird;
-- 6. Immobilienfonds gemäß § 1 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sofern die Fondsbestimmungen des Fonds ausschließlich die Veranlagung des Fondsvermögens in in einem EWR-Mitgliedstaat oder OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude vorsehen.
+- 5. Anteilscheine von Investmentfonds gemäß § 3 Abs. 2 Z 30 Investmentfondsgesetz 2011 – InvFG 2011 (BGBl. I Nr. 77/2011);
+- 5a. Anteilscheine von AIF, die materiell einem Spezialfonds gemäß § 163 InvFG 2011 gleichwertig sind und von einem EU-AIFM verwaltet werden, der nicht als Kapitalanlagegesellschaft gemäß § 1 Abs. 1 Z 13 BWG in Verbindung mit § 6 Abs. 2 InvFG 2011 konzessioniert ist;
+- 6. Immobilienfonds gemäß § 1 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie offene Immobilienfonds, die von einem EU-AIFM verwaltet werden, sofern die Fondsbestimmungen des Fonds ausschließlich die Veranlagung des Fondsvermögens in einem EWR-Mitgliedstaat oder OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude als auch Grundstücks-Gesellschaften gemäß § 23 ImmoInvFG vorsehen.
+- 7. AIF, die gemäß §§ 29, 30, 31, 38 oder 47 Alternative Investmentfonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, in Österreich zum Vertrieb an professionelle Anleger oder gemäß Art. 31, 32, 36 oder 42 der Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 155 vom 27.04.2012 S. 35, zum Vertrieb in einem anderen Mitgliedstaat zugelassen sind und nicht zusätzlich unter Abs. 2 Z 5a oder 6 fallen;
+- 8. sonstige AIF.
 (3) Die Veranlagungen des Abs. 2 dürfen nur unter den folgenden Voraussetzungen und Beschränkungen erfolgen:
 - 1. Vermögensgegenstände gemäß Abs. 2 Z 1 dürfen nur bis zu einer Höhe von 25 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens bei der gleichen Kreditinstitutsgruppe (§ 30 BWG) gehalten werden;
 - 2. Wertpapiere gemäß Abs. 2 Z 3 und 4, ausgenommen Wertpapiere des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder einer sonstigen Regionalregierung eines anderen EWR-Mitgliedstaates,
@@ -384,13 +386,15 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 - 3. abweichend von Z 2 dürfen Wertpapiere gemäß Abs. 2 Z 3 und 4, die von Unternehmen mit Sitz im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD begeben werden und deren Wert jederzeit oder zumindest in den in § 57 Abs. 3 InvFG 2011 vorgesehenen Zeitabständen genau bestimmt werden kann, bis höchstens 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens erworben werden;
 - 4. Veranlagungen gemäß Abs. 2 Z 5 und 5a
   - a) müssen von einer Verwaltungsgesellschaft begeben werden, die ihren Sitz in einem EWR-Mitgliedstaat oder OECD-Mitgliedstaat hat,
-  - b) sind entsprechend der tatsächlichen Gestionierung auf die Veranlagungen gemäß Abs. 2 Z 1 bis 6 aufzuteilen,
+  - b) sind entsprechend der tatsächlichen Gestionierung auf die Veranlagungen gemäß Abs. 2 Z 1 bis 8 aufzuteilen,
   - c) dürfen derivative Produkte gemäß § 73 InvFG 2011, die nicht zur Absicherung von Kursrisiken erworben wurden, bis zu 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
   - d) dürfen Anteile an Organismen für gemeinsame Anlagen (OGA) gemäß § 71 Abs. 2 und 3 InvFG 2011 bis zu 30 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
   - e) dürfen Veranlagungen gemäß § 166 Abs. 1 Z 3 InvFG 2011 bis zu 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
 - 5. Veranlagungen in Vermögenswerten gemäß Abs. 2 Z 4 sind mit höchstens 40 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
 - 6. Veranlagungen in auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 2 Z 1 bis 5 sind mit insgesamt höchstens 50 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt; unbeschadet dieser Grenze sowie der Grenze gemäß Z 4 sind Veranlagungen in auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 2 Z 4 mit höchstens 25 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
-- 7. Veranlagungen gemäß Abs. 2 Z 5, die in AIF gemäß § 3 Abs. 2 Z 31 lit. c InvFG 2011 erfolgen, und Veranlagungen gemäß Abs. 2 Z 5a sind insgesamt mit höchstens 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
+- 7. Veranlagungen gemäß Abs. 2 Z 7 sind mit höchstens 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
+- 7a. Veranlagungen gemäß Abs. 2 Z 8 sind mit höchstens 1 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
+- 7b. Veranlagungen gemäß Abs. 2 Z 7 und 8 dürfen gemeinsam nicht mehr als 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens betragen;
 - 8. für Veranlagungen gemäß Abs. 2 Z 3 und 4 sind folgende Beschränkungen anzuwenden:
   - a) Wertpapiere desselben Ausstellers dürfen nur bis zu 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens erworben werden, wobei der Gesamtwert der Wertpapiere von Emittenten, in deren Wertpapieren mehr als 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens angelegt sind, 40 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens nicht übersteigen darf. Wertpapiere von zwei Wertpapierausstellern, von denen der eine am Grundkapital des anderen unmittelbar oder mittelbar mit mehr als 50 vH beteiligt ist, gelten als Wertpapiere desselben Ausstellers. Optionsscheine sind dem Aussteller des Wertpapieres zuzurechnen, auf das die Option ausgeübt werden kann. Wertpapiere eines EWR-Mitgliedstaates müssen nicht mit Wertpapieren von Emittenten, an deren Gesellschaftskapital der betreffende EWR-Mitgliedstaat mittelbar oder unmittelbar zu mehr als 50 vH beteiligt ist, zusammengerechnet werden;
   - b) Wertpapiere, die von demselben Zentralstaat, der gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wäre, oder die vom Bund oder den Ländern oder von internationalen Organisationen öffentlich-rechtlichen Charakters, denen ein oder mehrere EWR-Mitgliedstaaten angehören, begeben oder garantiert werden, dürfen bis zu 35 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens erworben werden;
@@ -404,7 +408,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 (6) Die Höchstsätze des Abs. 3 Z 1 dürfen während des ersten Jahres ab Bildung einer Veranlagungsgemeinschaft und nach Beginn der Abwicklung des der Veranlagungsgemeinschaft zugeordneten Vermögens vorübergehend überschritten werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40131011","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
+<!-- {"label":"§ 31","id":"NOR40153739","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Bewertungsregeln**
 § 31. (1) Die der Veranlagungsgemeinschaft zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -413,7 +417,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 - 3. Forderungswertpapiere und Beteiligungswertpapiere sind
   - a) mit dem jeweiligen Börsenkurs oder dem jeweiligen Preis am anerkannten Wertpapiermarkt anzusetzen oder
   - b) mit dem Marktwert zu bewerten; existiert für einen Vermögenswert kein liquider Markt, so kann als Marktwert jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von Marktbedingungen ergibt;
-- 3a. Abweichend von Z 3 sind direkt oder über Spezialfonds gemäß § 163 InvFG 2011 oder vergleichbare ausländische Spezialfonds, bei denen die BV-Kasse einziger Anteilinhaber ist, veranlagte
+- 3a. Abweichend von Z 3 sind direkt oder über Spezialfonds gemäß § 163 InvFG 2011 oder vergleichbare ausländische Spezialfonds im Sinne des § 30 Abs. 2 Z 5a, bei denen die BV-Kasse einziger Anteilinhaber ist, veranlagte
   - a) Schuldverschreibungen des Bundes, eines Bundeslandes oder eines anderen Staates, der Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist (Vertragsstaat), eines Gliedstaates eines anderen Vertragsstaates oder eines sonstigen Vollmitgliedstaates der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) und Wertpapiere, für deren Rückzahlung und Verzinsung der Bund, ein Bundesland, ein anderer Vertragsstaat, ein Gliedstaat eines anderen Vertragsstaates oder ein sonstiger Vollmitgliedstaat der OECD haftet, und die Veranlagung gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wäre,
   - b) Schuldverschreibungen von Kreditinstituten, die gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wären, und Wertpapiere, für deren Rückzahlung und Verzinsung ein Kreditinstitut, das gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wäre, haftet,
   - c) investment grade corporate bonds,
@@ -536,19 +540,19 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 unverzüglich bekannt zu geben.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40137829","since":"2012-05-01","amended_by":"BGBl. II Nr. 35/2012"} -->
+<!-- {"label":"§ 44","id":"NOR40153741","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
-§ 44. (1) Wer als Verantwortlicher (§ 9 Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52) einer BV-Kasse seinen Meldepflichten gegenüber der FMA und der Oesterreichischen Nationalbank gemäß § 39 nicht nachkommt oder die in § 31 Abs. 1 Z 3a festgelegten Grenzen verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
-(2) Die Verjährungsfrist (§ 31 VStG) beträgt bei Verwaltungsübertretungen nach Abs. 1 18 Monate.
+§ 44. (1) Wer als Verantwortlicher (§ 9 Verwaltungsstrafgesetz 1991 VStG, BGBl. Nr. 52) einer BV-Kasse seinen Meldepflichten gegenüber der FMA und der Oesterreichischen Nationalbank gemäß § 39 nicht nachkommt oder die in § 31 Abs. 1 Z 3a festgelegten Grenzen verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(2) Bei Verwaltungsübertretungen nach dieser Bestimmung gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40137830","since":"2012-05-01","amended_by":"BGBl. II Nr. 35/2012"} -->
+<!-- {"label":"§ 45","id":"NOR40153742","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 § 45. (1) Wer den Bestimmungen der §§ 22 und 23 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA bei vorsätzlicher
 Begehung mit einer Geldstrafe bis zu 60 000 Euro, bei fahrlässiger
 Begehung mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (2) Dem Zuwiderhandelnden ist aufzutragen, seine gesetzwidrige Handlung unverzüglich einzustellen.
-(3) Die Verjährungsfrist (§ 31 VStG) beträgt bei Verwaltungsübertretungen nach Abs. 1 18 Monate.
+(3) Bei Verwaltungsübertretungen nach dieser Bestimmung gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40094128","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
@@ -872,7 +876,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40149240","since":"2013-04-18","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"§ 73","id":"NOR40153743","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -895,13 +899,20 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (18) § 20 Abs. 2 erster Satz und Abs. 5, § 26 Abs. 3 Z 2 letzter Satz, § 30 Abs. 2 Z 5a, § 30 Abs. 3 Z 4 und 7 sowie § 47 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2013 treten mit 1 Jänner 2013 in Kraft. § 47 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 4/2013 tritt mit Ablauf des 31. Dezember 2012 außer Kraft, auf Grundlage dieser Bestimmung abgeschlossene Übertrittsverträge behalten ihre Gültigkeit.
 (19) § 64 Abs. 1 erster Satz, Abs. 3 Z 4 und Abs. 4, § 67 Abs. 1 Z 1 und Z 3 sowie § 70 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2013 treten mit 1. Jänner 2013 in Kraft. Die §§ 64 Abs. 4 und 70 gelten für Zeiträume der Beitragspflicht ab 1. Jänner 2013 auch für jene Selbständigen gemäß § 62 Abs. 1 Z 6, deren Beitragspflicht gemäß § 64 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 4/2013 vor dem 1. Jänner 2013 begonnen hat. § 64 Abs. 8 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 4/2013 tritt mit Ablauf des 31. Dezember 2012 außer Kraft; auf Grundlage dieser Bestimmung abgeschlossene Beitrittsverträge behalten ihre Gültigkeit.
 (20) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 tritt mit 1. Juli 2013 in Kraft.
+(21) § 30 Abs. 1, § 30 Abs. 2 Z 5a, 6, 7 und 8, § 30 Abs. 3 Z 4, 7, 7a und 7b, § 31Abs. 1 Z 3a, § 44 Abs. 2 und § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit dem der Kundmachung folgenden Tag in Kraft. § 40 Abs. 6 und § 45a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40131014","since":"2011-08-02"} -->
+<!-- {"label":"Art. 1","id":"NOR40153745","since":"2013-07-30"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 77/2011, zu den §§ 29 – 31 und 44, BGBl. I Nr. 100/2002)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. Nr. L 302 vom 17.11.2009, S. 32) sowie der Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. L 176 vom 10.07.2010, S. 42) und der Richtlinie 2010/42/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren (ABl. L 176 vom 10.07.2010, S. 28) sowie der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120). Im Rahmen der Neufassung des Investmentfondsgesetzes (Artikel 2) wird auch die bereits mit BGBl. I Nr. 69/2008 umgesetzte Richtlinie 2007/16/EG berücksichtigt.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 135/2013, zu den §§ 30, 31, 40, 44, 45 und 45a, BGBl. I Nr. 100/2002)**
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 155 vom 27.04.2012 S. 35 umgesetzt sowie
+- 2. die Voraussetzungen für das Wirksamwerden der
+  - a) Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S 1 und
+  - b) Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04,2013, S 18 und
+geschaffen.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061645","since":"2004-12-31"} -->
