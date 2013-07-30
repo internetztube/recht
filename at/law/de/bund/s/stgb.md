@@ -2805,12 +2805,12 @@ so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Hat die Vereinigung zu keiner strafbaren Handlung der geplanten Art geführt, so ist kein Mitglied zu bestrafen, wenn sich die Vereinigung freiwillig auflöst oder sich sonst aus ihrem Verhalten ergibt, dass sie ihr Vorhaben freiwillig aufgegeben hat. Ferner ist wegen krimineller Vereinigung nicht zu bestrafen, wer freiwillig von der Vereinigung zurücktritt, bevor eine Tat der geplanten Art ausgeführt oder versucht worden ist; wer an der Vereinigung führend teilgenommen hat, jedoch nur dann, wenn er freiwillig durch Mitteilung an die Behörde (§ 151 Abs. 3) oder auf andere Art bewirkt, dass die aus der Vereinigung entstandene Gefahr beseitigt wird.
 
 ## § 278a
-<!-- {"label":"§ 278a","id":"NOR40033827","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 278a","id":"NOR40153563","since":"2013-07-30","amended_by":"BGBl. I Nr. 134/2013"} -->
 
 **Kriminelle Organisation**
 § 278a. Wer eine auf längere Zeit angelegte unternehmensähnliche Verbindung einer größeren Zahl von Personen gründet oder sich an einer solchen Verbindung als Mitglied beteiligt (§ 278 Abs. 3),
 - 1. die, wenn auch nicht ausschließlich, auf die wiederkehrende und geplante Begehung schwerwiegender strafbarer Handlungen, die das Leben, die körperliche Unversehrtheit, die Freiheit oder das Vermögen bedrohen, oder schwerwiegender strafbarer Handlungen im Bereich der sexuellen Ausbeutung von Menschen, der Schlepperei oder des unerlaubten Verkehrs mit Kampfmitteln, Kernmaterial und radioaktiven Stoffen, gefährlichen Abfällen, Falschgeld oder Suchtmitteln ausgerichtet ist,
-- 2. die dadurch eine Bereicherung in großem Umfang oder erheblichen Einfluß auf Politik oder Wirtschaft anstrebt und
+- 2. die dadurch eine Bereicherung in großem Umfang anstrebt und
 - 3. die andere zu korrumpieren oder einzuschüchtern oder sich auf besondere Weise gegen Strafverfolgungsmaßnahmen abzuschirmen sucht,
 ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 278 Abs. 4 gilt entsprechend.
 
@@ -2843,7 +2843,7 @@ wenn die Tat geeignet ist, eine schwere oder längere Zeit anhaltende Störung d
 (3) Die Tat gilt nicht als terroristische Straftat, wenn sie auf die Herstellung oder Wiederherstellung demokratischer und rechtsstaatlicher Verhältnisse oder die Ausübung oder Wahrung von Menschenrechten ausgerichtet ist.
 
 ## § 278d
-<!-- {"label":"§ 278d","id":"NOR40033830","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 278d","id":"NOR40153564","since":"2013-07-30","amended_by":"BGBl. I Nr. 134/2013"} -->
 
 **Terrorismusfinanzierung**
 § 278d. (1) Wer Vermögenswerte mit dem Vorsatz bereitstellt oder sammelt, dass sie, wenn auch nur zum Teil, zur Ausführung
@@ -2855,8 +2855,12 @@ wenn die Tat geeignet ist, eine schwere oder längere Zeit anhaltende Störung d
 - 6. einer strafbaren Handlung, die auf eine in den §§ 185 oder 186 geschilderte Weise gegen ein Schiff oder eine feste Plattform, gegen eine Person, die sich an Bord eines Schiffes oder auf einer festen Plattform befindet, gegen die Ladung eines Schiffes oder eine Schifffahrtseinrichtung begangen wird,
 - 7. der Beförderung eines Sprengsatzes oder einer anderen tödlichen Vorrichtung an einen öffentlichen Ort, zu einer staatlichen oder öffentlichen Einrichtung, einem öffentlichen Verkehrssystem oder einer Versorgungseinrichtung oder des Einsatzes solcher Mittel mit dem Ziel, den Tod oder eine schwere Körperverletzung eines anderen oder eine weitgehende Zerstörung des Ortes, der Einrichtung oder des Systems zu verursachen, sofern die Zerstörung geeignet ist, einen erheblichen wirtschaftlichen Schaden herbeizuführen,
 - 8. einer strafbaren Handlung, die den Tod oder eine schwere Körperverletzung einer Zivilperson oder einer anderen Person, die in einem bewaffneten Konflikt nicht aktiv an den Feindseligkeiten teilnimmt, herbeiführen soll, wenn diese Handlung auf Grund ihres Wesens oder der Umstände darauf abzielt, eine Bevölkerungsgruppe einzuschüchtern oder eine Regierung oder eine internationale Organisation zu einem Tun oder Unterlassen zu nötigen,
-verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die finanzierte Tat androht.
-(2) Der Täter ist nach Abs. 1 nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
+verwendet werden, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(1a) Ebenso ist zu bestrafen, wer Vermögenswerte für
+- 1. eine andere Person, von der er weiß, dass sie Handlungen nach Abs. 1 begeht, oder
+- 2. ein Mitglied einer terroristischen Vereinigung, von der er weiß, dass sie darauf ausgerichtet ist, Handlungen nach Abs. 1 zu begehen,
+bereitstellt oder sammelt.
+(2) Der Täter ist nach Abs. 1 oder Abs. 1a nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
 ## § 278e
 <!-- {"label":"§ 278e","id":"NOR40123665","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
