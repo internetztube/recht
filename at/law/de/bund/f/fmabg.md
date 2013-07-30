@@ -309,16 +309,16 @@ berechtigt und verpflichtet.
 nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Person oder Einrichtung gleichzeitig mit der Aufforderung zur Nachholung für den Fall, dass sie erfolglos bleibt, oder nach vorangegangener erfolgloser Aufforderung die Zahlung einer Säumnisgebühr bis 7 000 Euro an den Bund vorschreiben. Hiebei ist auf das Ausmaß der Verspätung sowie auf die Behinderung der Überwachung der Geschäftsgebarung und die Mehrkosten Bedacht zu nehmen, die durch die verspätete Vorlage verursacht werden. Der Vorgang der Vorschreibung der Säumnisgebühr kann bis zum Wegfall der Säumnis mehrmals wiederholt werden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40135037","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 22b","id":"NOR40153808","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Unerlaubter Geschäftsbetrieb und Verstöße im Zusammenhang mit der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
-§ 22b. (1) Zur Verfolgung der in § 98 Abs. 1 und 5 BWG, § 99 Abs. 1 Z 9 und Abs. 2 BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 28 Abs. 1 E-Geldgesetz 2010, § 29 Abs. 10 E-Geldgesetz 2010, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 108a Abs. 3 VAG und § 110 VAG genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
+§ 22b. (1) Zur Verfolgung der in § 98 Abs. 1 und 5 BWG, § 99 Abs. 1 Z 9 und Abs. 2 BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 28 Abs. 1 E-Geldgesetz 2010, § 29 Abs. 10 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 108a Abs. 3 VAG und § 110 VAG genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
 (2) Nach anderen als in Abs. 1 genannten Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40146521","since":"2013-07-01","amended_by":"BGBl. I Nr. 21/2013"} -->
+<!-- {"label":"§ 22c","id":"NOR40153809","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
-§ 22c. (1) Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gegen § 98 Abs. 1 und 5 BWG, § 99 Abs. 1 Z 9 und Abs. 2 BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 28 Abs. 1 E-Geldgesetz 2010, § 29 Abs. 10 E-Geldgesetz 2010, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 108a Abs. 3 VAG und § 110 VAG gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben.
+§ 22c. (1) Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gegen § 98 Abs. 1 und 5 BWG, § 99 Abs. 1 Z 9 und Abs. 2 BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 28 Abs. 1 E-Geldgesetz 2010, § 29 Abs. 10 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 108a Abs. 3 VAG und § 110 VAG gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben.
 - 1. Im Falle einer Amtshandlung in einem laufenden Verfahren hat die FMA die Nennung der Namen der betroffenen Beteiligten zu unterlassen, es sei denn, diese sind bereits öffentlich bekannt oder es besteht ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis dieser Namen.
 - 2. Im Falle der Verhängung einer Sanktion kann die FMA die Namen der Personen oder Unternehmen, gegen die die Sanktion verhängt wurde, die Namen der Unternehmen, für die Personen verantwortlich sind, gegen die eine Sanktion verhängt wurde, sowie die verhängte Sanktion beauskunften oder veröffentlichen. Als Sanktionen im Sinne dieser Bestimmung gelten alle von der FMA nach Abschluss eines Verfahrens mit Bescheid gesetzten Rechtsakte.
 - 3. Die FMA hat von der Erteilung einer Auskunft über Amtshandlungen oder einer diesbezüglichen Veröffentlichung abzusehen, wenn
@@ -328,9 +328,9 @@ nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Perso
 (2) Der von der Veröffentlichung oder Beauskunftung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung oder Beauskunftung gemäß Abs. 1 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung oder Beauskunftung festgestellt, so hat die FMA die Veröffentlichung oder Beauskunftung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung oder Beauskunftung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40135039","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 22d","id":"NOR40153810","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
-§ 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 BWG, § 66 Abs. 1 ZaDiG, „§ 28 Abs. 1 E-Geldgesetz 2010, § 94 Abs. 1 WAG 2007, § 48 Abs. 1 Z 1 BörseG, § 47 PKG oder § 110 VAG, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
+§ 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 BWG, § 66 Abs. 1 ZaDiG, „§ 28 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007, § 48 Abs. 1 Z 1 BörseG, § 47 PKG oder § 110 VAG, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
 (2) Liegen die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 zweiter Satz nicht mehr vor und ist zu erwarten, dass in Hinkunft jene konzessionsrechtlichen Vorschriften, deren Nichteinhaltung für die Maßnahmen nach Abs. 1 zweiter Satz bestimmend waren, von dem Unternehmen eingehalten werden, das die Tätigkeit ausüben will, so hat die FMA auf Antrag dieses Unternehmens die mit Bescheid gemäß Abs. 1 zweiter Satz getroffenen Maßnahmen ehestens zu widerrufen.
 
 ## § 22e
@@ -429,7 +429,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40149082","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40153811","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -453,6 +453,8 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (20) Die §§ 2 Abs. 1, 21a, 21b und 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2011 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (21) § 2 Abs. 3 und § 22c in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2013 treten mit 1. Juli 2013 in Kraft.
 (22) § 22 Abs. 2 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft. § 23 samt Überschrift tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
+(23) (Anm.: wurde nicht vergeben)
+(24) § 26c in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 tritt mit 22. Juli 2013 in Kraft. § 22b Abs. 1, § 22c und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit dem der Kundmachung folgenden Tag in Kraft. § 2 Abs. 1 und 3 und § 19 Abs. 4 und 10 treten mit 1. Jänner 2014 in Kraft und sind auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2013 beginnen. Die Wortfolgen in § 2 Abs. 1 entfallen mit Ablauf des 31. Dezember 2013.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
@@ -463,10 +465,14 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40135040","since":"2011-12-29"} -->
+<!-- {"label":"Art. 1","id":"NOR40153813","since":"2013-07-30"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 145/2011, zu den §§ 2, 18, 19 und 22b – 22d, BGBl. I Nr. 97/2001)**
-Dieses Bundesgesetz dient der Umsetzung der
-- 1. Richtlinie 2010/76/EU zur Änderung der Richtlinien 2006/48/EG, 2006/49/EG im Hinblick auf die Eigenkapitalanforderungen für Handelsbuch und Wiederverbriefungen und im Hinblick auf die aufsichtliche Überprüfung der Vergütungspolitik (ABl. Nr. L 329/ vom 14.12.2010, S. 3) sowie
-- 2. Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) (ABl. Nr. L 331 vom 15.12.2010, S. 120).
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 135/2013, zu den §§ 2, 19, 22b, 22c, 22d und 26c, BGBl. I Nr. 97/2001)**
+Mit diesem Bundesgesetz werden
+- 1. die Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 155 vom 27.04.2012 S. 35 umgesetzt sowie
+- 2. die Voraussetzungen für das Wirksamwerden der
+  - a) Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S 1 und
+  - b) Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04,2013, S 18 und
+geschaffen.
