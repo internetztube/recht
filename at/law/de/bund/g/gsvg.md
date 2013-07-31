@@ -5233,6 +5233,15 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (3) Die §§ 83 Abs. 2 Z 3 und 4, 116a Abs. 2 Z 2 und 3 sowie 128 Abs. 1 Z 2 und 3 treten rückwirkend mit Ablauf des 31. Jänner 2013 außer Kraft.
 (4) § 35 Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 ist auf jene Feststellungen der endgültigen Beitragsgrundlage nach § 25 Abs. 6 anzuwenden, die ab dem 1. Jänner 2014 durchgeführt werden.
 
+## § 353
+<!-- {"label":"§ 353","id":"NOR40154023","since":"2013-07-31","amended_by":"BGBl. I Nr. 139/2013"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 139/2013**
+§ 353. Es treten in Kraft:
+- 1. mit 1. Juli 2013 die §§ 4 Abs. 1 Z 7 und 133 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013;
+- 2. mit 1. August 2013 die §§ 83 Abs. 3, 137 und 145 Abs. 10 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013;
+- 3. mit 1. Jänner 2014 § 194 Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
