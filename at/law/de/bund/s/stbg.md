@@ -634,7 +634,7 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40146987","since":"2013-04-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 64a","id":"NOR40154280","since":"2013-07-31","amended_by":"BGBl. I Nr. 136/2013"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -654,6 +654,9 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 (15) Ab 1. April 2013 wird das ZSR im Rahmen eines Aufbaubetriebes geführt. Die Evidenzstellen können nach Maßgabe der technischen und organisatorischen Möglichkeiten Staatsbürgerschaftsdaten dem Bundeminister für Inneres überlassen.
 (Anm.: Abs. 16 tritt mit 1.11.2013 in Kraft)
 (17) § 64a Abs. 15 in der Fassung des Bundesgesetzes BGBl I. Nr. 16/2013 tritt mit 1. April 2013 in Kraft; § 20 Abs. 2 tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Die §§ 41 Abs. 1, 44, 47 Abs. 1, 50, 52 Abs. 3, 53, Abschnitt Va, 63c Abs. 2, 64a Abs. 16 und § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 treten mit Ausnahme von § 47 Abs. 4 mit 1. November 2013 in Kraft; gleichzeitig treten §§ 45, 53 Z 5 lit. a und b und 54 außer Kraft. § 47 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 tritt mit 1. Jänner 2013 in Kraft. Ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag kann ein Testbetrieb für das ZSR eingerichtet werden. Die hiezu verwendeten Daten sind mit Aufnahme des Echtbetriebes zu löschen.
+(Anm.: Abs. 18 und 19 treten mit 1.8.2013 in Kraft)
+(20) Die §§ 6 Z 5, 7 und 7a samt Überschriften, 8 Abs. 3, 10 Abs. 1 Z 7 und Abs. 1b, 5 und 7, 10a Abs. 1 Z 2, Abs. 2 Z 1 bis 3, Abs. 5 Z 1 und Abs. 6, 11a Abs. 6, 11b, 12, 17 Abs. 1 bis 2, 21, 25, 28 Abs. 2, 29, 37 Abs. 1 Z 3, 52, 53 Z 3 lit. a und Z 5 lit. c, die Überschrift des Abschnittes VI, §§ 57, 59 Abs. 1, die Überschrift des Abschnittes VII, die §§ 60, 64a Abs. 18 und 19 sowie 66 Z 1 lit. b in der Fassung BGBl. I Nr. 136/2013 treten mit 1. August 2013 in Kraft. Die §§ 53 Z 5 lit. f, 56a Abs. 2 und 61 in der Fassung BGBl. I Nr. 136/2013 treten mit 1. November 2013 in Kraft. Die §§ 8 Abs. 2, 52 Abs. 2 und § 66 Z 1 lit. d in der Fassung vor dem BGBl. I Nr. 136/2013 treten mit Ablauf des 31. Juli 2013 außer Kraft. § 52 Abs. 3 in der Fassung vor dem BGBl. I Nr. 136/2013 tritt am 1. November 2013 außer Kraft.
+(21) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 136/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Bundesgesetz BGBl. I Nr. 16/2013 erhalten würde.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40112642","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
