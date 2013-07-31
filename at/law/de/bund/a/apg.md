@@ -316,6 +316,12 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 (2) Besteht am 1. Jänner 2014 Anspruch auf eine Pensionsleistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder aus dem Versicherungsfall der Erwerbsunfähigkeit, so ist die Kontoerstgutschrift abweichend von § 15 in der am 1. Jänner 2014 geltenden Fassung das 14fache der am 31. Dezember 2013 gebührenden Pensionsleistung.
 (3) Wurden in den Fällen des Abs. 2 während des Anspruches auf eine Pensionsleistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit Zeiten der Pflichtversicherung in der Pensionsversicherung nach dem ASVG, GSVG, FSVG oder BSVG auf Grund einer Erwerbstätigkeit vor dem 1. Jänner 2014 erworben, so ist für diese Versicherungsmonate ein Ausgangsbetrag nach § 15 Abs. 2 zu berechnen. Das 14-fache dieses Ausgangsbetrages ist der Kontoerstgutschrift nach Abs. 2 zuzuzählen.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR40154109","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
+
+**Schlussbestimmung zu Art. 11 des Bundesgesetzes BGBl. I Nr. 138/2013 (11. Novelle)**
+§ 27. Die §§ 3 Abs. 1 Z 2 sowie 4 Abs. 5 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
