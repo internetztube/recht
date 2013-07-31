@@ -957,10 +957,16 @@ Durch Art. I (§§ 8a, 8b, 8c, 9 Abs. 4 und 5, 9a, 12 Abs. 3 und 4 sowie 21b Abs
 § 3. §§ 24, 24a, 24b, 25 Abs. 1 und 4, 26 Abs. 1a und 39 RAO (Art. 1) und §§ 7 Abs. 1, 9 Abs. 2, 59 Abs. 2 und 62 Abs. 1 DSt (Art. 5) sind anzuwenden, wenn die darin vorgesehenen Wahlen nach dem 31. Dezember 2009 durchgeführt werden; die Amtsdauer der vor dem Inkrafttreten dieses Bundesgesetzes gewählten Organe bleibt unberührt. Wahlen zu Mitgliedern des Ausschusses aus dem Kreis der Rechtsanwaltsanwärter (§ 24 Abs. 1 Z 3 RAO) und zu Mitgliedern des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter (§ 7 Abs. 1 DSt) sind spätestens in der ersten Plenarversammlung nach dem Inkrafttreten dieses Bundesgesetzes durchzuführen.
 
 ## Art. 11 § 4
-<!-- {"label":"Art. 11 § 4","id":"NOR40114115","since":"2009-12-31"} -->
+<!-- {"label":"Art. 11 § 4","id":"NOR40154317","since":"2013-07-31"} -->
 
-**(Anm.: aus BGBl. I Nr. 141/2009, zu den § 27, RGBl. Nr. 96/1868)**
-§ 4. § 27 Abs. 2 RAO (Art. 1) ist mit der Maßgabe anzuwenden, dass eine Festsetzung von Beiträgen der Kammermitglieder aus dem Kreis der Rechtsanwaltsanwärter nach § 27 Abs. 1 lit. d RAO erst für die Zeit nach dem 31. Dezember 2010 zu erfolgen hat.
+**(Anm.: aus BGBl. I Nr. 159/2013, zu § 2, RGBl. Nr. 96/1868)**
+§ 4. § 2 Abs. 1 RAO (Art. 1) ist auf Praxiszeiten bei einem Wirtschaftsprüfer oder Steuerberater anzuwenden, die nach dem 31. August 2013 zurückgelegt worden sind.
+
+## Art. 11 § 12
+<!-- {"label":"Art. 11 § 12","id":"NOR40154318","since":"2013-07-31"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu den §§ 2, 9, 16, 21a, 21c, 24a, 26, 34, 36, 39, 50 und 53, RGBl. Nr. 96/1868)**
+§ 12. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## Art. 11 § 15
 <!-- {"label":"Art. 11 § 15","id":"NOR40115359","since":"2009-12-31"} -->
