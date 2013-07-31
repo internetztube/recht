@@ -88,7 +88,7 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40139430","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40154138","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **In-Kraft-Treten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2003 in Kraft.
@@ -96,6 +96,7 @@ language_status: "official"
 (3) § 3 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 sowie die Aufhebung des § 3 Abs. 2 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (4) § 2, § 5 Abs. 2 und § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 treten mit 1. Jänner 2006 in Kraft.
 (5) (Verfassungsbestimmung) § 1a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 tritt mit 1. Jänner 2014 in Kraft.
+(6) Der Kurztitel und die Abkürzung sowie die §§ 1 Abs. 1, 8 Abs. 3 und 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten zu dem Zeitpunkt in Kraft, in dem der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung (Anm.: vgl. BGBl. II Nr. 59/2014) feststellt, dass die notwendigen organisatorischen und technischen Voraussetzungen für die Vollziehung dieser Bestimmungen gegeben sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40035698","since":"2003-01-01"} -->
