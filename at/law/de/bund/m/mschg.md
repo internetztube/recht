@@ -345,10 +345,10 @@ Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Dienstge
 § 15i. Die Dienstnehmerin, die keinen Anspruch auf Teilzeitbeschäftigung nach § 15h Abs. 1 oder 4 hat, kann mit dem Dienstgeber eine Teilzeitbeschäftigung einschließlich Beginn, Dauer, Ausmaß und Lage längstens bis zum Ablauf des vierten Lebensjahres des Kindes vereinbaren.
 
 ## § 15j
-<!-- {"label":"§ 15j","id":"NOR40111598","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 15j","id":"NOR40154094","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Gemeinsame Bestimmungen zur Teilzeitbeschäftigung**
-§ 15j. (1) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach den §§ 15h und 15i ist, dass die Dienstnehmerin mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 167 Abs. 2, 177 oder 177b des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich der Vater nicht gleichzeitig in Karenz befindet.
+§ 15j. (1) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach den §§ 15h und 15i ist, dass die Dienstnehmerin mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 177 Abs. 4 oder 179 des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich der Vater nicht gleichzeitig in Karenz befindet.
 (2) Die Dienstnehmerin kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens zwei Monate dauern.
 (3) Die Teilzeitbeschäftigung kann frühestens im Anschluss an die Frist gemäß § 5 Abs. 1 und 2, einen daran anschließenden Gebührenurlaub oder eine Dienstverhinderung wegen Krankheit (Unglücksfall) angetreten werden. In diesem Fall hat die Dienstnehmerin dies dem Dienstgeber einschließlich Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach § 5 Abs. 1 bekannt zu geben.
 (4) Beabsichtigt die Dienstnehmerin die Teilzeitbeschäftigung zu einem späteren Zeitpunkt anzutreten, hat sie dies dem Dienstgeber einschließlich Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens drei Monate vor dem beabsichtigten Beginn bekannt zu geben. Beträgt jedoch der Zeitraum zwischen dem Ende der Frist gemäß § 5 Abs. 1 und dem Beginn der beabsichtigten Teilzeitbeschäftigung weniger als drei Monate, so hat die Dienstnehmerin die Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach § 5 Abs. 1 bekannt zu geben.
@@ -639,7 +639,7 @@ liegen.
 (5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40149478","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40154097","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 § 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -678,3 +678,4 @@ liegen.
 - 2. § 23 Abs. 6 mit 1. September 2013,
 - 3. § 22a, § 23 Abs. 10a, § 23 Abs. 11 Z 2, § 23 Abs. 15 und17 mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag.
 (20) § 35 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
+(21) § 15c, § 15d, § 15o sowie § 15q in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. August 2013 in Kraft und gelten für Mütter, deren Kinder nach dem 31. Juli 2013 adoptiert oder in unentgeltliche Pflege genommen werden.
