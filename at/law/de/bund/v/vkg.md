@@ -140,10 +140,10 @@ Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Arbeitge
 § 8a. Der Arbeitnehmer, der keinen Anspruch auf Teilzeitbeschäftigung nach § 8 Abs. 1 oder 4 hat, kann mit dem Arbeitgeber eine Teilzeitbeschäftigung einschließlich Beginn, Dauer, Ausmaß und Lage längstens bis zum Ablauf des vierten Lebensjahres des Kindes vereinbaren.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40111594","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 8b","id":"NOR40154100","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Gemeinsame Bestimmungen zur Teilzeitbeschäftigung**
-§ 8b. (1) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach den §§ 8 und 8a ist, dass der Arbeitnehmer mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 167 Abs. 2, 177 oder 177b des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich die Mutter nicht gleichzeitig in Karenz befindet.
+§ 8b. (1) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach den §§ 8 und 8a ist, dass der Arbeitnehmer mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 177 Abs. 4 oder 179 des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich die Mutter nicht gleichzeitig in Karenz befindet.
 (2) Der Arbeitnehmer kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens zwei Monate dauern.
 (3) Die Teilzeitbeschäftigung kann frühestens
 - 1. mit dem Ablauf eines Beschäftigungsverbotes der Mutter nach der Geburt eines Kindes (§ 5 Abs. 1 MSchG oder gleichartige österreichische Rechtsvorschriften, gleichartige Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes) oder
@@ -315,7 +315,7 @@ liegen.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40146675","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40154103","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -338,6 +338,7 @@ liegen.
 - 1. § 10 Abs. 13 Z 1 mit 1. Jänner 2013,
 - 2. § 10 Abs. 8 mit 1. September 2013,
 - 3. § 10 Abs. 12a, § 10 Abs. 13 Z 2 sowie § 10 Abs. 16 und 19 mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag.
+(14) § 5, § 6, § 8g sowie § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. August 2013 in Kraft und gelten für Väter, deren Kinder nach dem 31. Juli 2013 adoptiert oder in unentgeltliche Pflege genommen werden.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
