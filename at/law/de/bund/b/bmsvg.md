@@ -876,7 +876,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40153743","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 73","id":"NOR40154002","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -900,6 +900,8 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (19) § 64 Abs. 1 erster Satz, Abs. 3 Z 4 und Abs. 4, § 67 Abs. 1 Z 1 und Z 3 sowie § 70 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2013 treten mit 1. Jänner 2013 in Kraft. Die §§ 64 Abs. 4 und 70 gelten für Zeiträume der Beitragspflicht ab 1. Jänner 2013 auch für jene Selbständigen gemäß § 62 Abs. 1 Z 6, deren Beitragspflicht gemäß § 64 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 4/2013 vor dem 1. Jänner 2013 begonnen hat. § 64 Abs. 8 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 4/2013 tritt mit Ablauf des 31. Dezember 2012 außer Kraft; auf Grundlage dieser Bestimmung abgeschlossene Beitrittsverträge behalten ihre Gültigkeit.
 (20) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 tritt mit 1. Juli 2013 in Kraft.
 (21) § 30 Abs. 1, § 30 Abs. 2 Z 5a, 6, 7 und 8, § 30 Abs. 3 Z 4, 7, 7a und 7b, § 31Abs. 1 Z 3a, § 44 Abs. 2 und § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit dem der Kundmachung folgenden Tag in Kraft. § 40 Abs. 6 und § 45a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 1. Jänner 2014 in Kraft.
+(22) (Anm.: wurde nicht vergeben)
+(23) Die §§ 6 Abs. 4, 7 Abs. 6, 52 Abs. 1a, 52 Abs. 2 dritter Satz und 55 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft. Diese Bestimmungen finden auf Freistellungen gegen Entfall des Entgelts oder Herabsetzungen der Normalarbeitszeit nach den §§ 14a oder 14b AVRAG Anwendung, soweit diese nach dem 31. Dezember 2013 beginnen. Auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes laufende Freistellungen gegen Entfall des Entgelts oder Herabsetzungen der Normalarbeitszeit nach den §§ 14a oder 14b AVRAG kommt § 7 Abs. 6 in der Fassung vor dem In-Kraft-Treten dieses Bundesgesetzes zur Anwendung. Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Eigenpension aus der gesetzlichen Pensionsversicherung beziehen und der Selbständigenvorsorge nach dem 4. Teil unterliegen, können bis zum 31. Dezember 2014 schriftlich gegenüber der Sozialversicherungsanstalt der Gewerblichen Wirtschaft erklären, keine Beiträge nach dem 4. Teil mehr zu leisten. Die Beitragspflicht endet mit Ende des Kalendermonats, in dem diese Erklärung bei der Sozialversicherungsanstalt der Gewerblichen Wirtschaft einlangt. Der Verfügungsanspruch entsteht mit dem auf das Ende der Beitragspflicht folgenden Monatsersten.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40153745","since":"2013-07-30"} -->
