@@ -450,14 +450,13 @@ zu fördern.
 (9) Für überlassene Arbeitnehmer kann der Beschäftiger die Zuschläge entrichten, mit der Wirkung, dass insoweit die Zuschlagspflicht des Überlassers entfällt. Der Beschäftiger hat dabei den Überlasser, die Arbeitnehmer und die Zeiträume, für die die Zuschläge entrichtet werden, eindeutig zu bezeichnen und den der Berechnung der Lohnzuschläge der jeweiligen Arbeitnehmer zugrundeliegenden kollektivvertraglichen Stundenlohn bekannt zu geben. Die entrichteten Zuschläge wirken für den Beschäftiger gegenüber dem Überlasser schuldbefreiend. Soweit der Beschäftiger für überlassene Arbeitnehmer die Zuschläge entrichtet, entfällt seine Haftung gemäß § 14 des Arbeitskräfteüberlassungsgesetzes (AÜG), BGBl. Nr. 196/1988. Der Beschäftiger hat den Überlasser zu informieren, wenn er beabsichtigt, die Lohnzuschläge für überlassene Arbeitnehmer zu entrichten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40068668","since":"2006-05-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40153944","since":"2013-07-31","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **ABSCHNITT V**
 **VERFAHRENSVORSCHRIFTEN**
 **Meldepflicht; Vorschreibung der Zuschlagsleistungen**
 § 22. (1) Ein Arbeitgeber, der Arbeitnehmer im Sinne des § 1 Abs. 1 beschäftigt, hat diese bei Aufnahme einer Tätigkeit nach den §§ 1 bis 3 unter Bekanntgabe aller für die Berechnung der Zuschläge (§ 21a) maßgebenden Lohnangaben der Urlaubs- und Abfertigungskasse binnen zwei Wochen zu melden.
-(2) In der Folge hat der Arbeitgeber für jeden Zuschlagszeitraum von jedem beschäftigten Arbeitnehmer alle für die Berechnung der Zuschläge maßgebenden Lohnangaben und deren Veränderungen einschließlich des allfälligen Beginns und Endes des Arbeitsverhältnisses der Urlaubs- und Abfertigungskasse zwischen dem
-1. und 15. des dem Zuschlagszeitraum folgenden Monats mittels der ihm von der Urlaubs- und Abfertigungskasse übermittelten Vordrucke zu melden.
+(2) In der Folge hat der Arbeitgeber für jeden Zuschlagszeitraum von jedem beschäftigten Arbeitnehmer alle für die Berechnung der Zuschläge maßgebenden Lohnangaben und deren Veränderungen einschließlich des allfälligen Beginns und Endes des Arbeitsverhältnisses der Urlaubs- und Abfertigungskasse zwischen dem 1. und 15. des dem Zuschlagszeitraum folgenden Monats zu melden.
 (3) Beschäftigt der Arbeitgeber keine Arbeitnehmer im Sinne des § 1 Abs. 1 mehr, so hat er diesen Umstand der Urlaubs- und Abfertigungskasse bekanntzugeben. Werden nur saisonbedingt vorübergehend keine Arbeitnehmer mehr beschäftigt, so besteht die Verpflichtung zur Meldung gemäß Abs. 2 in Form einer Leermeldung bis zur Dauer von vier Zuschlagszeiträumen weiter.
 (4) Der Zuschlagszeitraum umfasst jeweils einen Kalendermonat.
 (5) Die Urlaubs- und Abfertigungskasse hat für den Zuschlagszeitraum die Zuschlagsleistungen auf Grund der Meldung des Arbeitgebers zu errechnen. Bei Nichteinhaltung der Meldepflicht kann die Urlaubs- und Abfertigungskasse die Zuschlagsleistungen des Arbeitgebers unter Zugrundelegung der letzten erstatteten Meldung oder auf Grund eigener Ermittlungen errechnen.
@@ -758,7 +757,7 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40149480","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40153949","since":"2013-07-31","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -797,6 +796,8 @@ zu übermitteln.
 (21) § 2 Abs. 1a, § 4 Abs. 2 zweiter Satz, § 4b, § 5, § 8 Abs. 1, § 21 Abs. 2, § 21a Abs. 2, § 24 Z 3, § 31 Abs. 4, § 31a Abs. 1 und 2, § 32 Abs. 1 sowie § 33h Abs. 1a und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 treten mit 1. Jänner 2013 in Kraft. § 25 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (22) Die Verordnung auf Grund von § 4 Abs. 2 und § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2012 darf mit Ablauf des Tages seiner Kundmachung erlassen werden; sie darf jedoch frühestens mit dem 1. Jänner 2013 in Kraft treten.
 (24) § 25 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
+(25) § 13a Abs. 5, § 13k Abs. 4, § 13l Abs. 1 bis 4 und 6 bis 9, § 13m bis § 13p, § 21a Abs. 3, § 21b, § 22 Abs. 1a und 2a sowie § 31 Abs. 1a und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2013 treten mit 1. Jänner 2014 in Kraft. § 13l Abs. 5 tritt mit 1. Jänner 2017 in Kraft. Leistungen gemäß den §§ 13l und 13m gebühren ab 1. Jänner 2015. Die Überbrückungsabgeltung gemäß § 13m gebührt Arbeitnehmern bzw. für Arbeitnehmer ab dem Geburtsjahrgang 1957. Der Zuschlag gemäß § 13o beträgt im Jahr 2014 für eine Kalenderwoche (Beschäftigungswoche) das 0,8fache des kollektivvertraglichen Stundenlohns.
+(26) § 9 Abs. 1 und 3 bis 5 treten mit 1. November 2014 in Kraft. § 5 lit. b, § 7 Abs. 2 und 6, § 8 Abs. 2, § 9 Abs. 2, § 10 Abs. 1und 1a, § 11, § 13j Abs. 2, § 21a Abs. 2, § 24 Z 4 und 5 sowie § 33f Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2013 treten mit 1. Jänner 2015 in Kraft. § 7 Abs. 5 und 5a treten mit Ablauf des 31. Dezember 2014 außer Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
