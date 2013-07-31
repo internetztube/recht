@@ -998,7 +998,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40150341","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40154016","since":"2013-07-31","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1188,7 +1188,7 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (4) Altersteilzeitvereinbarungen, die eine kontinuierliche Arbeitszeitverkürzung vorsehen, vor dem 1. Jänner 2013 wirksam geworden sind und kürzer als fünf Jahre dauern, können auf bis zu fünf Jahre verlängert werden. Außerdem können Altersteilzeitvereinbarungen bis zum frühestmöglichen Pensionsantritt verlängert werden, wenn der Pensionsstichtag für die frühestmögliche Inanspruchnahme einer Pensionsleistung auf Grund von Änderungen im Pensionsrecht auf einen späteren Zeitpunkt fällt. Für die Verlängerungszeit gelten im Übrigen die zuvor geltenden Regelungen weiter.
 
 ## Art. 7 § 83
-<!-- {"label":"Art. 7 § 83","id":"NOR40149275","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 7 § 83","id":"NOR40154014","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Evaluierung**
 § 83. (1) Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Auswirkungen der Änderung des § 22 Abs. 1 durch das Bundesgesetz BGBl. I Nr. 142/2004 bis zum Ende des Jahres 2007 evaluiert werden.
@@ -1197,6 +1197,8 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat dafür zu sorgen, dass die Auswirkungen des mit 1. Jänner 2013 eingeführten Zusatzbetrages gemäß § 20 Abs. 6 nach zwei Jahren evaluiert werden.
 (5) (Anm.: tritt mit 1.1.2014 in Kraft)
 (6) Das Arbeitsmarktservice Österreich hat die Auswirkungen und die Entwicklung der Inanspruchnahme des mit 1. Juli 2013 eingeführten Bildungsteilzeitgeldes gemäß § 26a im Jahr 2014 zu evaluieren und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz über die Ergebnisse zu berichten.
+(7) bis (11) (Anm.: wurden nicht vergeben)
+(12) Die Voraussetzungen des § 26 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 gelten nicht für Personen, die sich auf Grund einer vor dem 1. Jänner 2017 erfolgten Geburt in einer Karenz nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, nach dem Väter-Karenzgesetz, BGBl. Nr. 651/1989, oder nach einer gleichartigen anderen Rechtsvorschrift befunden haben und binnen sechs Monaten nach dem Ende einer solchen Karenz eine Bildungskarenz antreten.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
