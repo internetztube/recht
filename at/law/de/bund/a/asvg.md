@@ -1336,7 +1336,7 @@ und als Zusatzbeitrag 0,25%,
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2004)
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR40146951","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 53b","id":"NOR40154287","since":"2013-07-31","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Zuschüsse an die Dienstgeber/innen**
 § 53b. (1) Den Dienstgeber/inne/n können Zuschüsse aus Mitteln der Unfallversicherung zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung einschließlich allfälliger Sonderzahlungen im Sinne des § 3 EFZG oder vergleichbarer österreichischer Rechtsvorschriften an bei der Allgemeinen Unfallversicherungsanstalt oder der Versicherungsanstalt für Eisenbahnen und Bergbau unfallversicherte Dienstnehmer/innen geleistet werden.
@@ -1528,7 +1528,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (10) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Gesellschaft, Kommanditgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40120588","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 67a","id":"NOR40154290","since":"2013-07-31","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Haftung bei Beauftragung zur Erbringung von Bauleistungen**
 § 67a. (1) Wird die Erbringung von Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 von einem Unternehmen (Auftrag gebendes Unternehmen) an ein anderes Unternehmen (beauftragtes Unternehmen) ganz oder teilweise weitergegeben, so haftet das Auftrag gebende Unternehmen für alle Beiträge und Umlagen (§ 58 Abs. 6), die das beauftragte Unternehmen an österreichische Krankenversicherungsträger abzuführen hat oder für die es nach dieser Bestimmung haftet, bis zum Höchstausmaß von 20 % des geleisteten Werklohnes, wenn kein Befreiungsgrund nach Abs. 3 vorliegt.
@@ -1559,7 +1559,7 @@ Wird dem Antrag nicht stattgegeben, so ist das Guthaben mit offenen Beitragsschu
 (13) Ansprüche aus der Haftung der Auftrag gebenden Unternehmen sind im Zivilrechtsweg vor den zur Ausübung der Gerichtsbarkeit in Handelssachen berufenen Gerichten geltend zu machen.
 
 ## § 67b
-<!-- {"label":"§ 67b","id":"NOR40099733","since":"2009-09-01","amended_by":"BGBl. I Nr. 91/2008"} -->
+<!-- {"label":"§ 67b","id":"NOR40154292","since":"2013-07-31","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Liste der haftungsfreistellenden Unternehmen (HFU-Liste)**
 § 67b. (1) Unternehmen, die insgesamt mindestens drei Jahre lang Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 erbracht haben, sind auf schriftlichen Antrag, der an das Dienstleistungszentrum (§ 67c) zu richten ist, vom beitragskontenführenden Krankenversicherungsträger in eine von diesem jeweils tagesaktuell zu führende elektronische HFU-Liste aufzunehmen, wenn sie zum Antragszeitpunkt keine rückständigen Beiträge (§ 59) für Zeiträume bis zu dem der Antragstellung zweitvorangegangenen Kalendermonat aufweisen und keine Beitragsnachweisungen nach § 34 Abs. 2 für diesen Zeitraum ausständig sind; eine förmliche Entscheidung über das Bestehen eines Beitragsrückstandes ist nicht erforderlich. Außer Betracht bleiben dabei Beitragsrückstande, die 10 % der im Kalendermonat vor Antragstellung abzuführenden Beiträge nicht übersteigen, sowie vereinbarungsgemäße Beitragsstundungen und Ratenzahlungen. Über die Versagung der Aufnahme in die HFU-Liste ist das Unternehmen zu verständigen; ein Bescheid ist nur dann zu erlassen, wenn dies das Unternehmen im Fall der Versagung verlangt.
@@ -8297,7 +8297,7 @@ nach den §§ 21 bis 24 der Bundesabgabenordnung für Abgaben zu beurteilen sind
 § 544. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 545
-<!-- {"label":"§ 545","id":"NOR40099839","since":"2009-09-01","amended_by":"BGBl. I Nr. 91/2008"} -->
+<!-- {"label":"§ 545","id":"NOR40154341","since":"2013-07-31","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Vollzug des Bundesgesetzes.**
 § 545. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes angeordnet ist, hinsichtlich der Bestimmungen der §§ 370 bis 407 das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung, hinsichtlich aller übrigen Bestimmungen das Bundesministerium für soziale Verwaltung im Einvernehmen mit den beteiligten Bundesministerien betraut.
@@ -10346,6 +10346,13 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 1. mit Ablauf des 1. Jänner 2014 die §§ 291a bis 291j;
 - 2. rückwirkend mit Ablauf des 31. Jänner 2013 die §§ 123 Abs. 2 Z 3 und 4, 227a Abs. 2 Z 2 und 3, 252 Abs. 1 Z 2 und 3 sowie 459d Abs. 1 Z 6.
 (3) Die Mittel des Härteausgleichsfonds sind am 1. Jänner 2014 an den Überbrückungshilfefonds nach § 44a GSVG zu überweisen.
+
+## § 679
+<!-- {"label":"§ 679","id":"NOR40153985","since":"2013-07-31","amended_by":"BGBl. I Nr. 137/2013"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 137/2013**
+§ 679. (1) Die §§ 8 Abs. 1 Z 4 und 5, 36 Abs. 1 Z 19 und 20, 44 Abs. 1 Z 19 und 20, 52 Abs. 3a, 138 Abs. 2 lit. g und h sowie 162 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2013 treten mit 1. Jänner 2014 in Kraft.
+(2) Die Pensionsversicherungsanstalt leistet an die BauarbeiterUrlaubs- und Abfertigungskasse am 1. Juni 2014 einen Betrag von 6,5 Millionen Euro. Die Pensionsversicherungsanstalt leistet am 1. Jänner eines jeden Jahres, erstmals am 1. Jänner 2015, einen Betrag in der Höhe von 13 Millionen Euro, soweit mindestens 1 700 Personen jährlich einen Antrag auf Gewährung von Überbrückungsgeld nach § 13l des BauarbeiterUrlaubs- und Abfertigungsgesetzes oder auf Gewährung einer Überbrückungsabgeltung bei Nichtinanspruchnahme von Überbrückungsgeld nach § 13m des BauarbeiterUrlaubs- und Abfertigungsgesetzes stellen. Werden weniger Anträge gestellt, so gebührt der aliquote Teil dieses Betrages. Der Betrag ab dem Jahr 2015 ist in den Monaten Jänner, Juni, September und Oktober als Vorauszahlung jeweils in der Höhe eines Viertels des Gesamtbetrages zu leisten. Die Differenz zwischen der Vorauszahlung und der Abrechnung auf der Grundlage der tatsächlich erfolgten Anträge ist mit der jeweils nächstfolgenden Vorauszahlung gegenzurechnen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
