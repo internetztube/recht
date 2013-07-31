@@ -2793,6 +2793,15 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 3. rückwirkend mit 1. Jänner 2013 § 149b Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013.
 (2) Die §§ 56 Abs. 2 Z 3 und 4 sowie 105 Abs. 2 Z 2 und 3 treten rückwirkend mit Ablauf des 31. Jänner 2013 außer Kraft.
 
+## § 237
+<!-- {"label":"§ 237","id":"NOR40154148","since":"2013-07-31","amended_by":"BGBl. I Nr. 139/2013"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 139/2013**
+§ 237. (1) Es treten in Kraft:
+- 1. mit 1. August 2013 die §§ 56 Abs. 2a, 113 Abs. 7 sublit. bb und 114a in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013;
+- 2. mit 1. Jänner 2014 § 129 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013.
+(2) § 114 Abs. 2 tritt mit Ablauf des 31. Juli 2013 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
