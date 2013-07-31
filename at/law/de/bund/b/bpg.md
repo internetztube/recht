@@ -403,7 +403,7 @@ vorsehen, bleiben unberührt.
 - 3. der/die Arbeitnehmer/in nicht die Übertragung dieser Versicherung gemäß § 6c Abs. 3 zweiter Satz verlangen kann.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40149317","since":"2013-04-18","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 6","id":"NOR40154005","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Artikel VI**
 **Inkrafttreten und Vollziehung**
@@ -419,6 +419,7 @@ vorsehen, bleiben unberührt.
 - 10. Die §§ 7 Abs. 6a und 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft. § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 gilt für Insolvenzverfahren, die nach dem 31. Juli 2010 eröffnet oder wieder aufgenommen werden.
 - 11. § 1 Abs. 5, § 2 Z 1, § 3 Abs. 1 erster Satz und Z 2 und Z 2a und Abs. 4 vorletzter und letzter Satz, § 5 Abs. 1 zweiter Satz und Abs. 1a Z 2 und Abs. 2 Z 2 und Z 2a und Abs. 3 und Abs. 4 vorletzter und letzter Satz und Abs. 5, § 5a samt Überschrift, § 6a Abs. 1 Z 2 und Z 2a und Abs. 4 vorletzter und letzter Satz, § 6c Abs. 2 Z 2 und Z 2a und Abs. 3 bis Abs. 5, § 6e samt Überschrift, § 11 Abs. 1a und Abs. 4, § 20 Abs. 3, Artikel V Abs. 10 und 11 sowie Artikel VI Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2012 treten mit 1. Jänner 2013 in Kraft. § 5 Abs. 1 zweiter Satz gilt nur für Arbeitsverhältnisse, deren vertraglich vereinbarter Beginn nach dem 31. Dezember 2012 liegt.
 - 12. § 3 Abs. 4 und § 6a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 treten mit 1. Juli 2013 in Kraft.
+- 13. Die §§ 3 Abs. 4 und 6a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft.
 (2) Mit der Vollziehung sind betraut:
 - 1. hinsichtlich Artikel I § 4, § 11 Abs. 1 Satz 1 und 2 sowie Abs. 2 und § 12 Abs. 2 der Bundesminister für Justiz;
 - 2. hinsichtlich Artikel I § 11 Abs. 3 der Bundesminister für Finanzen;
