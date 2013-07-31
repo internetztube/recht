@@ -10347,6 +10347,12 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 2. rückwirkend mit Ablauf des 31. Jänner 2013 die §§ 123 Abs. 2 Z 3 und 4, 227a Abs. 2 Z 2 und 3, 252 Abs. 1 Z 2 und 3 sowie 459d Abs. 1 Z 6.
 (3) Die Mittel des Härteausgleichsfonds sind am 1. Jänner 2014 an den Überbrückungshilfefonds nach § 44a GSVG zu überweisen.
 
+## § 678
+<!-- {"label":"§ 678","id":"NOR40154279","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
+
+**Schlussbestimmung zu Art. 10 des Bundesgesetzes BGBl. I Nr. 138/2013**
+§ 678. Die §§ 8 Abs. 1 Z 2 lit. j, 10 Abs. 6b Z 8 und 9, 14 Abs. 1 Z 13 und 14, 18b Abs. 1a, 31c Abs. 3, 36 Abs. 1 Z 18 und 19, 41 Abs. 4, 44 Abs. 1 Z 18 und 19, 52 Abs. 4 erster Satz sowie Z 5 und 6, 143 Abs. 1, 162 Abs. 3 lit. c und 166 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft.
+
 ## § 679
 <!-- {"label":"§ 679","id":"NOR40153985","since":"2013-07-31","amended_by":"BGBl. I Nr. 137/2013"} -->
 
