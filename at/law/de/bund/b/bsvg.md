@@ -5619,6 +5619,16 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 § 344. (1) Die §§ 78 Abs. 2 Z 2, 107a Abs. 2 Z 1 sowie 119 Abs. 1 Z 1 und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 treten rückwirkend mit 1. Februar 2013 in Kraft.
 (2) Die §§ 78 Abs. 2 Z 3 und 4, 107a Abs. 2 Z 2 und 3 sowie 119 Abs. 1 Z 2 und 3 treten rückwirkend mit Ablauf des 31. Jänner 2013 außer Kraft.
 
+## § 345
+<!-- {"label":"§ 345","id":"NOR40154194","since":"2013-07-31","amended_by":"BGBl. I Nr. 139/2013"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 139/2013**
+§ 345. (1) Es treten in Kraft:
+- 1. mit 1. Juli 2013 § 124 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013;
+- 2. mit 1. August 2013 die §§ 78 Abs. 3, 128, 136 Abs. 10 lit. b, 149o Abs. 3 sublit. bb und 149t in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013;
+- 3. mit 1. Jänner 2014 § 182 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013.
+(2) § 149q Abs. 2 tritt mit Ablauf des 31. Juli 2013 außer Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
