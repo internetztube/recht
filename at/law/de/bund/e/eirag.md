@@ -359,6 +359,14 @@ language_status: "official"
 **(Anm.: aus BGBl. I Nr. 59/2004, zu § 26 und Anlage 1, BGBl. I Nr. 27/2000)**
 Durch Artikel I (Änderung des § 26 sowie der Anlage zu § 1 des Bundesgesetzes über den freien Dienstleistungsverkehr und die Niederlassung von europäischen Rechtsanwälten in Österreich) werden die Richtlinien 98/5/EG und 77/249/EWG des Europäischen Parlaments und des Rates in der Fassung des Beitrittsvertrages zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten mit der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik umgesetzt.
 
+## Art. 11 § 12
+<!-- {"label":"Art. 11 § 12","id":"NOR40154444","since":"2013-08-01"} -->
+
+**Artikel 11**
+**Inkrafttreten, Übergangsbestimmungen, Vollziehung und personenbezogene Ausdrücke**
+**(Anm.: aus BGBl. I Nr. 159/2013, zu den §§ 6, 26 und Anlage 1, BGBl. I Nr. 27/2000)**
+§ 12. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40094961","since":"2007-12-29"} -->
 
