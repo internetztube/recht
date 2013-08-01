@@ -1862,6 +1862,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 (2) Die Aufhebung des 3. Abschnitts im II. Hauptstück tritt mit 1. Jänner 2016 in Kraft.
 (3) Die §§ 95, 101, 104, 104a, 105, 106, 107, 107a, 107b, 108, 109, 110, 111, 112, 115, 132 und 140 in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013, treten mit 1. Februar 2013 in Kraft. Die §§ 101 und 107 Abs. 1 Z 1 in der Fassung dieses Bundesgesetzes sind auf Verfahren anzuwenden, in denen der verfahrenseinleitende Antrag nach dem 31. Jänner 2013 bei Gericht angebracht wurde. § 107a Abs. 2 in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn die Maßnahme des Jugendwohlfahrtsträgers nach dem 31. Jänner 2013 beendet wurde.
 
+## § 207j
+<!-- {"label":"§ 207j","id":"NOR40154224","since":"2013-08-01","amended_by":"BGBl. I Nr. 158/2013"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 158/2013**
+§ 207j. Der 9a. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2013 tritt mit 1. November 2013 in Kraft. Er ist auch auf die Anerkennung, Vollstreckbarerklärung und Vollstreckung von Entscheidungen, die vor seinem Inkrafttreten getroffen wurden, sowie auf im Zeitpunkt ihres Inkrafttretens bereits anhängige Verfahren anzuwenden.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
