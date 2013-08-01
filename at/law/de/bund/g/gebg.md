@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40143950","since":"2013-04-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40161372","since":"2013-08-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -128,16 +128,16 @@ Tarifpost
 | 2. | Ernennung zum Notare, Handelsmakler, Zulassung als Steuerberater oder Wirtschaftsprüfer, Eintragung als Rechtsanwalt oder Patentanwalt …….…. | 285,90 Euro, |
 | 3. | Verleihung der österreichischen Staatsbürgerschaft |
 | a) | in den Fällen des § 10 StbG, soweit es sich nicht um solche des § 10 Abs. 4 StbG handelt, ……………………………………………….…. | 976,80 Euro, |
-| b) | in den Fällen der §§ 10 Abs. 4, 11a Abs. 2, oder 25 Abs. 2 StbG ….… | 217,10 Euro, |
-| c) | in den Fällen der §§ 12 Z 3 und 17 ..………………………………….. | 217,10 Euro, |
-| d) | in anderen als in lit. a bis c genannten Fällen …..…………………….. | 759,70 Euro, |
-| 4. | Bergführerbücher ………………….…………………………….………….. | 16,50 Euro, |
-| 5. | Trägerlegitimationen ……………………………………………………….. | 14,30 Euro, |
-| 6. | Ausstellung eines Leichenpasses …………………………………………… | 83,60 Euro, |
-| 7. | Bewilligung zur Enterdigung einer Leiche …………………………………. | 83,60 Euro, |
-| 8. | Erteilung einer bergrechtlichen Suchbewilligung oder Verlängerung von deren Geltungsdauer, Erteilung einer bergrechtlichen Bewilligung zum Suchen und Erforschen nichtkohlenwasserstofführender geologischer Strukturen …………………………………………………………………... | 382,60 Euro, |
-| 9. | a) | Verleihung einer Bergwerksberechtigung für ein Grubenmaß oder eine Überschar, Genehmigung der Übertragung einer Bergwerksberechtigung durch Rechtsgeschäft unter Lebenden ……… | 95,60 Euro, |
-| b) | Anerkennung eines bergrechtlichen Gewinnungsfeldes, Erteilung einer bergrechtlichen Speicherbewilligung oder Genehmigung der Übertragung einer Speicherbewilligung durch Rechtsgeschäft unter Lebenden ……………………………………………………………… | 797 Euro, |
+| b) | in den Fällen der §§ 10 Abs. 4, 11a Abs. 2, 11b oder 12 Abs. 2 StbG | 217,10 Euro, |
+| c) | in den Fällen der §§ 12 Abs. 1 Z 3, 17 und 25 StbG ..…………… | 217,10 Euro, |
+| d) | in anderen als in lit. a bis c genannten Fällen …..………………… | 759,70 Euro, |
+| 4. | Bergführerbücher ………………….…………………………….……… | 16,50 Euro, |
+| 5. | Trägerlegitimationen …………………………………………………… | 14,30 Euro, |
+| 6. | Ausstellung eines Leichenpasses ……………………………………… | 83,60 Euro, |
+| 7. | Bewilligung zur Enterdigung einer Leiche …………………………… | 83,60 Euro, |
+| 8. | Erteilung einer bergrechtlichen Suchbewilligung oder Verlängerung von deren Geltungsdauer, Erteilung einer bergrechtlichen Bewilligung zum Suchen und Erforschen nichtkohlenwasserstofführender geologischer Strukturen …………………………………………………………… | 382,60 Euro, |
+| 9. | a) | Verleihung einer Bergwerksberechtigung für ein Grubenmaß oder eine Überschar, Genehmigung der Übertragung einer Bergwerksberechtigung durch Rechtsgeschäft unter Lebenden … | 95,60 Euro, |
+| b) | Anerkennung eines bergrechtlichen Gewinnungsfeldes, Erteilung einer bergrechtlichen Speicherbewilligung oder Genehmigung der Übertragung einer Speicherbewilligung durch Rechtsgeschäft unter Lebenden ………………………………………………………… | 797 Euro, |
 | 10. | Bewilligung zur Änderung des Familiennamens oder des Vornamens | 382,60 Euro. |
 (2) Wird die unter Z 10 genannte Bewilligung mittels eines Bescheides gleichzeitig einer Mehrheit von Personen erteilt, für die sie nicht schon kraft gesetzlicher Bestimmung gilt, so ist die Gebühr so oftmals zu entrichten, als die Anzahl dieser Personen beträgt. Die Gebührenentrichtung obliegt allen Personen zur ungeteilten Hand, denen die Bewilligung erteilt wurde oder für die sie kraft gesetzlicher Bestimmung wirkt.
 (3) (Anm.: Aufgehoben durch Art. III B. Z 2 BG, BGBl. Nr. 170/1983)
