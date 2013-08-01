@@ -82,11 +82,11 @@ eingetragen werden.
 (3) Die Haftung des Bundes ist weiters für Inhalte ausgeschlossen, die die allgemein beeideten und gerichtlich zertifizierten Sachverständigen gemäß § 3a Abs. 4 und 5 in die Gerichtssachverständigen- und Gerichtsdolmetscherliste eingetragen oder über diese Liste mittels Link zugänglich gemacht haben. Diese Daten stehen in der alleinigen Verantwortung des allgemein beeideten und gerichtlich zertifizierten Sachverständigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40047106","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40154459","since":"2013-08-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 **Eintragungsverfahren**
 § 4. (1) Die Eintragung des allgemein beeideten und gerichtlich zertifizierten Sachverständigen darf nur auf Grund eines schriftlichen Antrags vorgenommen werden. Im Antrag sind die Angaben nach § 3a Abs. 2 zwingend anzuführen. Angaben nach § 3a Abs. 3 können gemacht werden. Eintragungen nach § 3a Abs. 5 kann der allgemein beeidete und gerichtlich zertifizierte Sachverständige erst nach seiner Eintragung in der Gerichtssachverständigen- und Gerichtsdolmetscherliste vornehmen.
-(2) Der Bewerber hat die Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben a, b, f, g und i sowie Z 1a nachzuweisen. Hat der entscheidende Präsident Zweifel am Vorliegen der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben c, d, e oder h, so hat er dem Bewerber die Bescheinigung dieser Voraussetzungen aufzutragen. Über das Vorliegen der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben a und b sowie Z 1a hat der entscheidende Präsident ein Gutachten einer Kommission (§ 4a) einzuholen.
+(2) Der Bewerber hat die Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben a, b, f, g und i sowie Z 1a nachzuweisen. Hat der entscheidende Präsident Zweifel am Vorliegen der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben c, d, e oder h, so hat er dem Bewerber die Bescheinigung dieser Voraussetzungen aufzutragen. Über das Vorliegen der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben a und b sowie Z 1a hat der entscheidende Präsident ein Gutachten einer Kommission (§ 4a) einzuholen. Im Rahmen der Prüfung des Vorliegens der Voraussetzungen nach § 2 Abs. 2 Z 1 lit. a und b haben der entscheidende Präsident und die Kommission (§ 4a) auch sämtliche in anderen Staaten erworbene Qualifikationen des Antragstellers angemessen zu berücksichtigen.
 (3) Der entscheidende Präsident hat über das Gutachten der Kommission hinaus alle ihm erforderlich scheinenden Ermittlungen anzustellen. Der Bewerber hat keinen Anspruch auf Eintragung.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 115/2003)
 
@@ -270,6 +270,11 @@ eingetragen werden.
 
 § 16d. Die §§ 6 und 16c in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 treten mit 1. April 2009 in Kraft. § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 ist auf Rezertifizierungsverfahren anzuwenden, bei denen die Befristung der aufrechten Eintragung nach dem 31. Dezember 2009 endet.
 
+## § 16f
+<!-- {"label":"§ 16f","id":"NOR40154460","since":"2013-08-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+
+§ 16f. Die §§ 3a und 4 Abs. 2 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2013 treten mit 1. September 2013 in Kraft. § 4 Abs. 2 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2013 ist auf Anträge anzuwenden, die nach dem 31. August 2013 gestellt werden.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40095163","since":"2007-12-29","amended_by":"BGBl. I Nr. 111/2007"} -->
 
@@ -283,6 +288,12 @@ eingetragen werden.
 **Justizverwaltungsmaßnahmen**
 **(Anm.: aus BGBl. I Nr. 115/2003, zu den §§ 1 bis 4a, 6 bis 10, 12, 14, 14a, 16a und 16b, BGBl. Nr. 137/1975)**
 Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Treten die notwendigen organisatorischen und personellen Maßnahmen getroffen werden.
+
+## Art. 11 § 12
+<!-- {"label":"Art. 11 § 12","id":"NOR40154461","since":"2013-08-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu den §§ 3a, 4 und 16f, BGBl. Nr. 137/1975)**
+§ 12. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40095164","since":"2007-12-29"} -->
