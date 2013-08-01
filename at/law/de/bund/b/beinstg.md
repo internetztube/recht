@@ -107,14 +107,14 @@ language_status: "official"
 § 7. Das Entgelt, das den im Sinne dieses Bundesgesetzes beschäftigten begünstigten Behinderten gebührt, darf aus dem Grunde der Behinderung nicht gemindert werden.
 
 ## Art. 2 § 7a
-<!-- {"label":"Art. 2 § 7a","id":"NOR40066770","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7a","id":"NOR40151327","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Schutz vor Diskriminierung in der Arbeitswelt – Geltungsbereich**
 § 7a. (1) Die Bestimmungen der §§ 7b bis 7q gelten für den Bereich der Arbeitswelt; dazu zählen
 - 1. Dienstverhältnisse aller Art, die auf privatrechtlichem Vertrag beruhen,
-- 2. der Zugang zu allen Formen und allen Ebenen der Berufsberatung, der Berufsausbildung, der beruflichen Weiterbildung und der Umschulung einschließlich der praktischen Berufserfahrung,
+- 2. alle Formen und alle Ebenen der Berufsberatung, der Berufsausbildung, der beruflichen Weiterbildung und der Umschulung einschließlich der praktischen Berufserfahrung,
 - 3. die Mitgliedschaft und Mitwirkung in einer Arbeitnehmer- oder Arbeitgeberorganisation oder einer Organisation, deren Mitglieder einer bestimmten Berufsgruppe angehören, einschließlich der Inanspruchnahme der Leistungen solcher Organisationen, und
-- 4. Bedingungen für den Zugang zu selbständiger Erwerbstätigkeit,
+- 4. die Gründung, Einrichtung oder Erweiterung eines Unternehmens sowie die Aufnahme oder Ausweitung jeglicher anderen Art von selbständiger Tätigkeit,
 sofern dies in die Regelungskompetenz des Bundes fällt.
 (2) Die Bestimmungen der §§ 7b bis 7q gelten weiters für
 - 1. öffentlich-rechtliche Dienstverhältnisse zum Bund,
@@ -131,7 +131,7 @@ Für den Anwendungsbereich der §§ 7b bis 7q gelten die Beschäftigungsverhält
 nach Österreich entsandt werden, für die Dauer der Entsendung.
 
 ## Art. 2 § 7b
-<!-- {"label":"Art. 2 § 7b","id":"NOR40126130","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"Art. 2 § 7b","id":"NOR40151328","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Diskriminierungsverbot**
 § 7b. (1) Auf Grund einer Behinderung darf im Zusammenhang mit einem Dienstverhältnis gemäß § 7a Abs. 1 Z 1, Abs. 2 und 4 sowie in der sonstigen Arbeitswelt im Sinne des § 7a Abs. 1 Z 2 bis 4 niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
@@ -142,9 +142,9 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 - 5. beim beruflichen Aufstieg, insbesondere bei Beförderungen und der Zuweisung höher entlohnter Verwendungen (Funktionen),
 - 6. bei den sonstigen Arbeitsbedingungen,
 - 7. bei der Beendigung des Dienstverhältnisses,
-- 8. beim Zugang zur Berufsberatung, Berufsausbildung, beruflichen Weiterbildung und Umschulung außerhalb eines Dienstverhältnisses,
+- 8. bei der Berufsberatung, Berufsausbildung, beruflichen Weiterbildung und Umschulung außerhalb eines Dienstverhältnisses,
 - 9. bei der Mitgliedschaft und Mitwirkung in einer Arbeitnehmer- oder Arbeitgeberorganisation oder einer Organisation, deren Mitglieder einer bestimmten Berufsgruppe angehören, einschließlich der Inanspruchnahme der Leistungen solcher Organisationen,
-- 10. bei den Bedingungen für den Zugang zu selbständiger Erwerbstätigkeit.
+- 10. bei der Gründung, Einrichtung oder Erweiterung eines Unternehmens sowie der Aufnahme oder Ausweitung jeglicher anderen Art von selbständiger Tätigkeit.
 (2) Betriebliche Einstufungsregelungen und Normen der kollektiven Rechtsgestaltung dürfen bei der Regelung der Entlohnungskriterien keine Kriterien vorschreiben, die zu einer Diskriminierung auf Grund einer Behinderung führen.
 (3) Bei der Einreihung von Verwendungen und Arbeitsplätzen der öffentlichen Verwaltung in für den Monatsbezug oder das Monatsentgelt bedeutsame Kategorien, wie Besoldungs-, Verwendungs- und Funktionsgruppen oder Dienstklassen, sind keine Kriterien für die Beurteilung der Tätigkeit zu verwenden, die zu einer Diskriminierung auf Grund einer Behinderung führen.
 (4) Auf den Behinderungsbegriff der Abs. 1 bis 3 ist § 3 mit der Maßgabe anzuwenden, dass ein festgestellter Grad der Behinderung nicht erforderlich ist.
@@ -170,12 +170,22 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (9) Spezifische Maßnahmen zur Förderung der Gleichstellung im Berufsleben, mit denen Benachteiligungen wegen einer Behinderung verhindert oder ausgeglichen werden, gelten nicht als Diskriminierung im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 7d
-<!-- {"label":"Art. 2 § 7d","id":"NOR40097801","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"Art. 2 § 7d","id":"NOR40151329","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Belästigung**
-§ 7d. (1) Eine Diskriminierung liegt auch bei Belästigung vor. Belästigung liegt vor, wenn im Zusammenhang mit einer Behinderung für die betroffene Person unerwünschte, unangebrachte oder anstößige Verhaltensweisen gesetzt werden, die bezwecken oder bewirken, dass die Würde der betroffenen Person verletzt, und ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person geschaffen wird.
-(2) Eine Diskriminierung liegt auch dann vor, wenn ein Dienstgeber es schuldhaft unterlässt, im Falle einer Belästigung durch Dritte eine auf Grund gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages angemessene Abhilfe zu schaffen.
-(3) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Belästigung vor.
+§ 7d. (1) Eine Diskriminierung liegt auch bei Belästigung vor, wenn eine Person
+- 1. vom Dienstgeber selbst belästigt wird,
+- 2. durch den Dienstgeber dadurch diskriminiert wird, indem dieser es schuldhaft unterlässt, im Falle einer Belästigung durch Dritte eine auf Grund gesetzlicher Bestimmungen, Normen der kollektiven Rechtsgestaltung oder des Arbeitsvertrages angemessene Abhilfe zu schaffen,
+- 3. durch Dritte in Zusammenhang mit seinem Dienstverhältnis belästigt wird oder
+- 4. durch Dritte außerhalb eines Dienstverhältnisses belästigt wird.
+(2) Belästigung liegt vor, wenn im Zusammenhang mit einer Behinderung eine unerwünschte Verhaltensweise gesetzt wird,
+- 1. die die Würde der betroffenen Person verletzt oder dies bezweckt,
+- 2. die für die betroffene Person unerwünscht, unangebracht oder anstößig ist und
+- 3. die ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person schafft oder dies bezweckt.
+(3) Eine Diskriminierung liegt auch vor
+- 1. bei Anweisung zur Belästigung einer Person,
+- 2. wenn die Zurückweisung oder Duldung einer Belästigung durch die belästigte Person zur Grundlage einer diese Person berührenden Entscheidung gemacht wird,
+- 3. wenn eine Person auf Grund ihres Naheverhältnisses zu einer Person wegen deren Behinderung belästigt wird.
 
 ## Art. 2 § 7e
 <!-- {"label":"Art. 2 § 7e","id":"NOR40097802","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
@@ -195,20 +205,20 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 - 2. für bis zu drei Monate, wenn der Dienstgeber nachweisen kann, dass der dem Bediensteten durch die Diskriminierung entstandene Schaden allein darin besteht, dass die Berücksichtigung seiner Bewerbung verweigert wurde.
 
 ## Art. 2 § 7f
-<!-- {"label":"Art. 2 § 7f","id":"NOR40097803","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"Art. 2 § 7f","id":"NOR40151330","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Rechtsfolgen der Diskriminierung im Zusammenhang mit der Beendigung eines Dienstverhältnisses**
 § 7f. (1) Ist das Dienstverhältnis vom Dienstgeber wegen einer Behinderung des Dienstnehmers oder wegen der offenbar nicht unberechtigten Geltendmachung von Ansprüchen nach diesem Bundesgesetz gekündigt oder vorzeitig beendigt worden oder ist das Probedienstverhältnis wegen eines solchen Grundes aufgelöst worden (§ 7b Abs. 1 Z 7), so kann die Kündigung, Entlassung oder Auflösung des Probedienstverhältnisses unter der Voraussetzung des § 7k bei Gericht angefochten werden. Ist ein befristetes, auf die Umwandlung in ein unbefristetes Dienstverhältnis angelegtes Dienstverhältnis wegen einer Behinderung des Dienstnehmers oder wegen der nicht offenbar unberechtigten Geltendmachung von Ansprüchen nach diesem Bundesgesetz durch Zeitablauf beendet worden, so kann unter der Voraussetzung des § 7k auf Feststellung des unbefristeten Bestehens des Dienstverhältnisses geklagt werden. Lässt der Dienstnehmer die Beendigung gegen sich gelten, so hat er Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (2) Ist das Dienstverhältnis eines Beamten wegen einer Behinderung oder wegen der offenbar nicht unberechtigten Geltendmachung von Ansprüchen nach diesem Bundesgesetz gekündigt oder vorzeitig beendigt worden, oder ist der Beamte wegen einer Behinderung amtswegig in den Ruhestand versetzt worden, so ist die Kündigung, Entlassung oder Ruhestandsversetzung auf Grund eines Antrages des betroffenen Dienstnehmers für rechtsunwirksam zu erklären.
-(3) Abs. 1 und 2 sind nicht anzuwenden auf Kündigungen, für die § 8 gilt.
+(3) Abs. 1 und 2 sind nicht anzuwenden auf Kündigungen, für die § 8 Abs. 2 gilt.
 
 ## Art. 2 § 7g
-<!-- {"label":"Art. 2 § 7g","id":"NOR40066776","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7g","id":"NOR40151331","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Sonstige Rechtsfolgen der Diskriminierung im Zusammenhang mit einem Dienstverhältnis**
 § 7g. (1) Erhält ein behinderter Dienstnehmer wegen Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 2 durch den Dienstgeber für gleiche Arbeit oder für eine Arbeit, die als gleichwertig anerkannt wird, ein geringeres Entgelt als ein anderer Dienstnehmer, so hat er gegenüber dem Dienstgeber Anspruch auf Bezahlung der Differenz und eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (2) Bei Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 3 hat der Dienstnehmer Anspruch auf Gewährung der betreffenden Sozialleistung oder auf Ersatz des Vermögensschadens sowie auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
-(3) Bei Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 4 hat der Dienstnehmer Anspruch auf Einbeziehung in die entsprechenden betrieblichen Aus- und Weiterbildungsmaßnahmen oder auf Ersatz des Vermögensschadens sowie auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
+(3) Bei Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 4 hat der Dienstnehmer Anspruch auf Einbeziehung in die entsprechenden betrieblichen Aus- und Weiterbildungs- sowie Umschulungsmaßnahmen oder auf Ersatz des Vermögensschadens sowie auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (4) Bei Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 6 hat der behinderte Dienstnehmer Anspruch auf Gewährung der gleichen Arbeitsbedingungen wie ein anderer Dienstnehmer oder auf Ersatz des Vermögensschadens sowie auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 
 ## Art. 2 § 7h
@@ -227,10 +237,10 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (2) Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots des § 7b Abs. 1 darf der betroffene Dienstnehmer durch den Dienstgeber nicht entlassen, gekündigt oder anders benachteiligt werden. Auch ein anderer Dienstnehmer, der als Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde eines anderen Dienstnehmers unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots nicht entlassen, gekündigt oder anders benachteiligt werden. §§ 7e bis 7g, 7i Abs. 1, 7j bis 7m, 7o und 7p gelten sinngemäß.
 
 ## Art. 2 § 7j
-<!-- {"label":"Art. 2 § 7j","id":"NOR40097806","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"Art. 2 § 7j","id":"NOR40151332","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Höhe des Schadenersatzes**
-§ 7j. Bei der Bemessung der Höhe des immateriellen Schadenersatzes (§§ 7e bis 7i) ist insbesondere auf die Dauer der Diskriminierung, die Schwere eines allfälligen Verschuldens, die Erheblichkeit der Beeinträchtigung und Mehrfachdiskriminierungen Bedacht zu nehmen.
+§ 7j. Die Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung ist so zu bemessen, dass dadurch die Beeinträchtigung tatsächlich und wirksam ausgeglichen wird und die Entschädigung der erlittenen Beeinträchtigung angemessen ist sowie Diskriminierungen verhindert. Dabei ist insbesondere auf die Dauer der Diskriminierung, die Schwere eines allfälligen Verschuldens, die Erheblichkeit der Beeinträchtigung und auf Mehrfachdiskriminierungen Bedacht zu nehmen.
 
 ## Art. 2 § 7k
 <!-- {"label":"Art. 2 § 7k","id":"NOR40097807","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
@@ -271,10 +281,10 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (3) Ansprüche aus einer Belästigung gegen den Dienstgeber sind binnen eines Jahres bei der Dienstbehörde geltend zu machen.
 
 ## Art. 2 § 7n
-<!-- {"label":"Art. 2 § 7n","id":"NOR40066783","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7n","id":"NOR40151333","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Geltendmachung von nicht dienstrechtlichen Ansprüchen bei Diskriminierung in Vollziehung der Gesetze**
-§ 7n. Ansprüche gemäß § 7h Abs. 3 (Bedingungen für den Zugang zu selbständiger Erwerbstätigkeit) können, wenn die Diskriminierung in Vollziehung der Gesetze erfolgt ist, nach dem Amtshaftungsgesetz (AHG), BGBl. Nr. 20/1949, geltend gemacht werden. Das Schlichtungsverfahren gemäß §§ 14 ff BGStG ersetzt dabei das Aufforderungsverfahren gemäß § 8 AHG.
+§ 7n. Ansprüche gemäß § 7h Abs. 3 (die Gründung, Einrichtung oder Erweiterung eines Unternehmens sowie die Aufnahme oder Ausweitung jeglicher anderen Art von selbständiger Tätigkeit) können, wenn die Diskriminierung in Vollziehung der Gesetze erfolgt ist, nach dem Amtshaftungsgesetz (AHG), BGBl. Nr. 20/1949, geltend gemacht werden. Das Schlichtungsverfahren gemäß §§ 14 ff BGStG ersetzt dabei das Aufforderungsverfahren gemäß § 8 AHG.
 
 ## Art. 2 § 7o
 <!-- {"label":"Art. 2 § 7o","id":"NOR40066784","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
