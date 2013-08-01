@@ -3942,7 +3942,7 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40153774","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 107","id":"NOR40154509","since":"2013-08-01","amended_by":"BGBl. I Nr. 160/2013"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -4027,7 +4027,7 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 (75) § 98 Abs. 1 bis 5 und § 99 Abs. 1 und 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Mai 2012 in Kraft.
 (76) § 21 Abs. 1 Z 8 und Z 9, § 21 Abs. 7, § 77 Abs. 4 Z 1, § 105 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2012 treten mit 1. Januar 2013 in Kraft.
 (77) § 41 Abs. 3 und § 99b in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 treten mit 1. Jänner 2014 in Kraft.
-(78) (Anm.: wurde nicht vergeben)
+(78) §§ 71a und 71b in der Fassung des Bundesgesetzes BGBl. I Nr. 160/2013 treten mit 1. Jänner 2014 in Kraft.
 (79) § 3 Abs. 3 Z 7, § 69 Abs. 1, § 70 Abs. 4 und § 105 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 22. Juli 2013 in Kraft. § 69a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 tritt mit 1. Jänner 2014 in Kraft. § 1 Abs. 1 Z 14 tritt mit 21. Juli 2013 außer Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
