@@ -68,13 +68,13 @@ language_status: "official"
 § 7. Die eingetragenen Partner behalten ihren bisherigen Namen bei.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40112709","since":"2010-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40154955","since":"2013-08-01","amended_by":"BGBl. I Nr. 179/2013"} -->
 
 **Rechte und Pflichten**
 § 8. (1) Die persönlichen Rechte und Pflichten der eingetragenen Partner im Verhältnis zueinander sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, gleich.
 (2) Die eingetragenen Partner sind einander zur umfassenden partnerschaftlichen Lebensgemeinschaft und Vertrauensbeziehung, besonders zum gemeinsamen Wohnen, zur anständigen Begegnung und zum Beistand, verpflichtet.
 (3) Die eingetragenen Partner sollen ihre Lebensgemeinschaft unter Rücksichtnahme aufeinander mit dem Ziel voller Ausgewogenheit ihrer Beiträge einvernehmlich gestalten. Von einer einvernehmlichen Gestaltung kann ein eingetragener Partner abgehen, wenn dem nicht ein wichtiges Anliegen des anderen entgegensteht oder, auch wenn ein solches Anliegen vorliegt, persönliche Gründe des einen Partners als gewichtiger anzusehen sind.
-(4) Die eingetragenen Partner dürfen nicht gemeinsam ein Kind an Kindesstatt oder die Kinder des jeweils anderen an Kindesstatt annehmen.
+(4) Die eingetragenen Partner dürfen nicht gemeinsam ein Kind an Kindesstatt oder die Wahlkinder des jeweils anderen an Kindesstatt annehmen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40112710","since":"2010-01-01"} -->
@@ -366,7 +366,7 @@ Müsste der Exekutionstitel im Ausland erwirkt oder müssten die angeführten Ex
 (4) Im Fall des Abs. 2 ist für den Unterhaltsanspruch nach § 21 Abs. 1 nicht ausschlaggebend, welcher eingetragene Partner die Nichtigkeitsklage erhoben hat.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40118903","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40154956","since":"2013-08-01","amended_by":"BGBl. I Nr. 179/2013"} -->
 
 **7. Abschnitt**
 **Sinngemäß anwendbares Bundesrecht**
@@ -396,7 +396,8 @@ Müsste der Exekutionstitel im Ausland erwirkt oder müssten die angeführten Ex
 - 23. § 177 Versicherungsvertragsgesetz 1958, BGBl. Nr. 2/1959;
 - 24. §§ 3, 13, 15 Wohnungseigentumsgesetz 2002, BGBl. I Nr. 70/2002;
 - 25. §§ 29, 45a, 57, 321, 322, 460, 483a, 502 Zivilprozessordnung, RGBl. Nr. 113/1895;
-- 26. die Regelungen des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984, über die Gebühren für das Verfahren über den Ehegattenunterhalt und für die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten aus dem Eheverhältnis, für das Verfahren über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse, für das Verfahren der Scheidung einer Ehe nach § 55a EheG, für das Verfahren zur Anerkennung oder Nichtanerkennung ausländischer Eheentscheidungen, für das Verfahren über die Abgeltung der Mitwirkung des Ehegatten im Erwerb des anderen und für das Verfahren über die Rechtmäßigkeit gesonderter Wohnungnahme.
+- 26. die Regelungen des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984, über die Gebühren für das Verfahren über den Ehegattenunterhalt und für die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten aus dem Eheverhältnis, für das Verfahren über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse, für das Verfahren der Scheidung einer Ehe nach § 55a EheG, für das Verfahren zur Anerkennung oder Nichtanerkennung ausländischer Eheentscheidungen, für das Verfahren über die Abgeltung der Mitwirkung des Ehegatten im Erwerb des anderen und für das Verfahren über die Rechtmäßigkeit gesonderter Wohnungnahme;
+- 27. die jeweiligen, die gemeinsamen Kinder betreffenden ehe- und kindschaftsrechtlichen Bestimmungen, die die Gestaltung der ehelichen Lebensgemeinschaft sowie die Voraussetzungen und Folgen der Auflösung oder Scheidung der Ehe regeln.
 (2) Die bundesgesetzlichen Sonderbestimmungen über das bäuerliche Erbrecht, die für Eheangelegenheiten oder Ehegatten anwendbar sind, sind auf eingetragene Partnerschaften oder eingetragene Partner sinngemäß anzuwenden.
 (3) Bundesgesetzliche Bestimmungen, die auch auf eingetragene Partner anzuwenden sind und die Schwägerschaft betreffen, gelten in den für die Schwägerschaft maßgeblichen Linien und Graden auch für die Verwandten des eingetragenen Partners.
 
