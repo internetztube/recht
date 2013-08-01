@@ -13,16 +13,16 @@ language_status: "official"
 # Gleichbehandlungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40052881","since":"2004-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40151371","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **I. Teil**
 **Gleichbehandlung von Frauen und Männern in der Arbeitswelt**
 **Geltungsbereich**
 § 1. (1) Die Bestimmungen des I. Teiles gelten für den Bereich der Arbeitswelt, dazu zählen
 - 1. Arbeitsverhältnisse aller Art, die auf privatrechtlichem Vertrag beruhen;
-- 2. der Zugang zu allen Formen und allen Ebenen der Berufsberatung, der Berufsausbildung, der beruflichen Weiterbildung und der Umschulung einschließlich der praktischen Berufserfahrung;
+- 2. alle Formen und alle Ebenen der Berufsberatung, der Berufsausbildung, der beruflichen Weiterbildung und der Umschulung einschließlich der praktischen Berufserfahrung;
 - 3. die Mitgliedschaft und Mitwirkung in einer Arbeitnehmer/innen/- oder Arbeitgeber/innen/organisation oder einer Organisation, deren Mitglieder einer bestimmten Berufsgruppe angehören, einschließlich der Inanspruchnahme der Leistungen solcher Organisationen;
-- 4. Bedingungen für den Zugang zu selbständiger Erwerbstätigkeit,
+- 4. die Gründung, Einrichtung oder Erweiterung eines Unternehmens sowie die Aufnahme oder Ausweitung jeglicher anderen Art von selbständiger Tätigkeit,
 sofern dies in die Regelungskompetenz des Bundes fällt.
 (2) Ausgenommen sind Arbeitsverhältnisse
 - 1. der land- und forstwirtschaftlichen Arbeiter/innen im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
@@ -44,10 +44,10 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 § 2. Ziel dieses Abschnittes ist die Gleichstellung von Frauen und Männern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40052883","since":"2004-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40151372","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Gleichbehandlungsgebot im Zusammenhang mit einem Arbeitsverhältnis**
-§ 3. Auf Grund des Geschlechtes, insbesondere unter Bezugnahme auf den Ehe- oder Familienstand, darf im Zusammenhang mit einem Arbeitsverhältnis niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
+§ 3. Auf Grund des Geschlechtes, insbesondere unter Bezugnahme auf den Familienstand oder den Umstand, ob jemand Kinder hat, darf im Zusammenhang mit einem Arbeitsverhältnis niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
 - 1. bei der Begründung des Arbeitsverhältnisses,
 - 2. bei der Festsetzung des Entgelts,
 - 3. bei der Gewährung freiwilliger Sozialleistungen, die kein Entgelt darstellen,
@@ -57,13 +57,13 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 - 7. bei der Beendigung des Arbeitsverhältnisses.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40052884","since":"2004-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40151373","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Gleichbehandlungsgebot in der sonstigen Arbeitswelt**
-§ 4. Auf Grund des Geschlechtes, insbesondere unter Bezugnahme auf den Ehe- oder Familienstand, darf niemand unmittelbar oder mittelbar diskriminiert werden
-- 1. beim Zugang zur Berufsberatung, Berufausbildung, beruflichen Weiterbildung und Umschulung außerhalb eines Arbeitsverhältnisses,
+§ 4. Auf Grund des Geschlechtes, insbesondere unter Bezugnahme auf den Familienstand oder den Umstand, ob jemand Kinder hat, darf niemand unmittelbar oder mittelbar diskriminiert werden
+- 1. bei der Berufsberatung, Berufsausbildung, beruflichen Weiterbildung und Umschulung außerhalb eines Arbeitsverhältnisses,
 - 2. bei der Mitgliedschaft und Mitwirkung in einer Arbeitnehmer/innen/- oder Arbeitgeber/innen/organisation oder einer Organisation, deren Mitglieder einer bestimmten Berufsgruppe angehören, einschließlich der Inanspruchnahme der Leistungen solcher Organisationen,
-- 3. bei den Bedingungen für den Zugang zu selbständiger Erwerbstätigkeit.
+- 3. bei der Gründung, Einrichtung oder Erweiterung eines Unternehmens sowie der Aufnahme oder Ausweitung jeglicher anderen Art von selbständiger Tätigkeit.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40126080","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
@@ -111,23 +111,23 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 § 8. Die in Gesetzen, in Verordnungen, in Instrumenten der kollektiven Rechtsgestaltung oder in generellen mehrere Arbeitnehmer/innen umfassende Verfügungen des/der Arbeitgebers/Arbeitgeberin getroffenen Maßnahmen zur Förderung der Gleichstellung von Frauen und Männern, insbesondere durch Beseitigung tatsächlich bestehender Ungleichheiten im Sinne des Art. 7 Abs. 2 B-VG, gelten nicht als Diskriminierungen im Sinne dieses Gesetzes. Dies gilt auch für Maßnahmen zur Förderung der Gleichstellung von Frauen und Männern in den in § 4 genannten Bereichen. Der Bund kann für besondere Aufwendungen, die Arbeitgeber/inne/n bei der Durchführung solcher Maßnahmen entstehen, Förderungen gewähren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40126083","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40151374","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Gebot der geschlechtsneutralen Stellenausschreibung**
 § 9. (1) Der/die Arbeitgeber/in oder private/r Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts darf einen Arbeitsplatz weder öffentlich noch innerhalb des Betriebes (Unternehmens) nur für Männer oder nur für Frauen ausschreiben oder durch Dritte ausschreiben lassen, es sei denn, ein bestimmtes Geschlecht ist unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit. Die Ausschreibung darf auch keine zusätzlichen Anmerkungen enthalten, die auf ein bestimmtes Geschlecht schließen lassen.
-(2) Der/die Arbeitgeber/in oder private Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts ist verpflichtet, in der Ausschreibung das für den ausgeschriebenen Arbeitsplatz geltende kollektivvertragliche oder das durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geltende Mindestentgelt anzugeben und auf die Bereitschaft zur Überzahlung hinzuweisen, wenn eine solche besteht.
+(2) Der/die Arbeitgeber/in oder private Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts ist verpflichtet, in der Ausschreibung das für den ausgeschriebenen Arbeitsplatz geltende kollektivvertragliche oder das durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geltende Mindestentgelt anzugeben und auf die Bereitschaft zur Überzahlung hinzuweisen, wenn eine solche besteht. Dies gilt sinngemäß für Arbeitsverträge in Wirtschaftsbereichen, in denen es kein kollektivvertraglich oder durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geregeltes Mindestentgelt gibt, ausgenommen Arbeitnehmer/innen gemäß § 10 Abs. 2 Z 2 Arbeiterkammergesetz 1992, BGBl. Nr. 626/1991. In der Stellenausschreibung ist jenes Entgelt anzugeben, das als Mindestgrundlage für die Arbeitsvertragsverhandlungen zur Vereinbarung des Entgelts dienen soll.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40126084","since":"2012-01-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40151375","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Strafbestimmungen**
-§ 10. (1) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 9 Abs. 1 einen Arbeitsplatz nur für Männer oder Frauen ausschreibt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder einer Regionalanwältin von der Bezirksverwaltungsbehörde mit Geldstrafe bis 360 Euro zu bestrafen.
-(2) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 9 Abs. 2 in die Stellenausschreibung die in Abs. 2 angeführten Angaben nicht aufnimmt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder einer Regionalanwältin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
+§ 10. (1) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 9 Abs. 1 einen Arbeitsplatz nur für Männer oder Frauen ausschreibt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder des/der Regionalanwalts/Regionalanwältin von der Bezirksverwaltungsbehörde mit Geldstrafe bis 360 Euro zu bestrafen.
+(2) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 9 Abs. 2 in die Stellenausschreibung die in Abs. 2 angeführten Angaben nicht aufnimmt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder des/der Regionalanwalts/Regionalanwältin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
 (3) Wer als Arbeitgeber/in
 - 1. entgegen den Bestimmungen des § 9 Abs. 1 einen Arbeitsplatz nur für Männer oder Frauen ausschreibt oder
 - 2. entgegen den Bestimmungen des § 9 Abs. 2 in die Stellenausschreibung die in darin angeführten Angaben nicht aufnimmt,
-ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder einer Regionalanwältin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
-(4) In einem auf Antrag der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder einer Regionalanwältin eingeleiteten Verwaltungsstrafverfahren wegen Verletzung des § 9 sind die Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder die Regionalanwältin Partei. Der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder der Regionalanwältin steht das Recht auf Berufung gegen Bescheide und Einspruch gegen Strafverfügungen zu.
+ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder des/der Regionalanwalts/Regionalanwältin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
+(4) In einem auf Antrag des/der Anwalts/Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder des/der Regionalanwalts/Regionalanwältin eingeleiteten Verwaltungsstrafverfahren wegen Verletzung des § 9 ist diese/r Partei. Dem/der Anwalt/Anwältin oder dem/der Regionalanwalt/Regionalanwältin steht das Recht auf Beschwerde gegen Bescheide und Einspruch gegen Strafverfügungen zu.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40052891","since":"2004-07-01"} -->
@@ -151,7 +151,7 @@ zu enthalten. Das Arbeitsentgelt von Teilzeitbeschäftigten ist auf Vollzeitbesc
 (6) Die in Abs. 3 genannten Organe der Arbeitnehmerschaft haben oder – soweit diese nicht bestehen – der/die Arbeitnehmer/in hat nach Maßgabe des Abs. 3 Anspruch auf Erstellung und Übermittlung bzw. Information über den Einkommensbericht. Der Anspruch ist gerichtlich geltend zu machen. Es gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches, wobei die Frist mit dem Ablauf des ersten Quartals des auf das Berichtsjahr folgenden Kalenderjahres zu laufen beginnt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40126085","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 12","id":"NOR40151376","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
 § 12. (1) Ist das Arbeitsverhältnis wegen Verletzung des Gleichbehandlungsgebotes des § 3 Z 1 nicht begründet worden, so ist der/die Arbeitgeber/in gegenüber dem/der Stellenwerber/in zum Ersatz des Vermögensschadens und zu einer Entschädigung für die erlittene persönliche Beeinträchtigung verpflichtet. Der Ersatzanspruch beträgt
@@ -171,6 +171,7 @@ zu enthalten. Das Arbeitsentgelt von Teilzeitbeschäftigten ist auf Vollzeitbesc
 (11) Bei einer sexuellen Belästigung nach § 6 oder einer geschlechtsbezogenen Belästigung nach § 7 hat die betroffene Person gegenüber dem/der Belästiger/in und im Fall des § 6 Abs. 1 Z 2 oder § 7 Abs. 1 Z 2 auch gegenüber dem/der Arbeitgeber/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 1 000 Euro Schadenersatz.
 (12) Insoweit sich im Streitfall die betroffene Person auf einen Diskriminierungstatbestand im Sinne der §§ 3, 4, 6 oder 7 beruft, hat er/sie diesen glaubhaft zu machen. Dem/der Beklagten obliegt es bei Berufung auf §§ 3 oder 4 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes vom/von der Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne des § 5 Abs. 2 vorliegt. Bei Berufung auf §§ 6 oder 7 obliegt es dem/der Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die vom/von der Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
 (13) Liegt eine Mehrfachdiskriminierung vor, so ist darauf bei der Bemessung der Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung Bedacht zu nehmen.
+(14) Die Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung ist so zu bemessen, dass dadurch die Beeinträchtigung tatsächlich und wirksam ausgeglichen wird und die Entschädigung der erlittenen Beeinträchtigung angemessen ist sowie Diskriminierungen verhindert.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40100138","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
@@ -185,12 +186,12 @@ zu enthalten. Das Arbeitsentgelt von Teilzeitbeschäftigten ist auf Vollzeitbesc
 § 14. Die Richtlinien über die Vergabe von Förderungen des Bundes an Unternehmen haben Förderungen nur für Unternehmen vorzusehen, die die Bestimmungen des I. Teiles beachten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40100139","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
+<!-- {"label":"§ 15","id":"NOR40151377","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Fristen für die Geltendmachung von Ansprüchen**
-§ 15. (1) Ansprüche nach § 12 Abs. 1 und 5 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist zur Geltendmachung der Ansprüche nach § 12 Abs. 1 und 5 beginnt mit der Ablehnung der Bewerbung oder Beförderung. Ansprüche nach § 12 Abs. 11 sind binnen eines Jahres gerichtlich geltend zu machen. Für Ansprüche nach § 12 Abs. 2, 3, 4, 6, 8, 9 und 10 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches.
+§ 15. (1) Ansprüche nach § 12 Abs. 1 und 5 sind binnen sechs Monaten gerichtlich geltend zu machen. Die Frist zur Geltendmachung der Ansprüche nach § 12 Abs. 1 und 5 beginnt mit der Ablehnung der Bewerbung oder Beförderung. Ansprüche nach § 12 Abs. 11 wegen geschlechtsbezogener Belästigung sind binnen eines Jahres, Ansprüche nach § 12 Abs. 11 wegen sexueller Belästigung sind binnen drei Jahren gerichtlich geltend zu machen. Für Ansprüche nach § 12 Abs. 2, 3, 4, 6, 8, 9 und 10 gilt die dreijährige Verjährungsfrist gemäß § 1486 des Allgemeinen Bürgerlichen Gesetzbuches.
 (1a) Eine Kündigung, Entlassung oder Auflösung des Probearbeitsverhältnisses gemäß § 12 Abs. 7 ist binnen 14 Tagen ab ihrem Zugang bei Gericht anzufechten; eine Feststellungsklage nach § 12 Abs. 7 zweiter Satz ist binnen 14 Tagen ab Beendigung des Arbeitsverhältnisses durch Zeitablauf bei Gericht einzubringen. Ansprüche nach § 12 Abs. 7 letzter Satz sind binnen 6 Monaten ab Zugang der Kündigung, Entlassung oder Auflösung des Probearbeitsverhältnisses oder Beendigung des Arbeitsverhältnisses durch Zeitablauf gerichtlich geltend zu machen.
-(2) Die Einbringung des Antrages oder das Einlangen eines Verlangens eines Organs der Gleichbehandlungsanwaltschaft auf Prüfung der Verletzung des Gleichbehandlungsgebotes oder ein amtswegiges Tätigwerden der Kommission zur Prüfung der Verletzung des Gleichbehandlungsgebotes bewirken die Hemmung der Fristen zur gerichtlichen Geltendmachung.
+(2) Die Einbringung eines Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes oder ein amtswegiges Tätigwerden der Kommission zur Prüfung der Verletzung des Gleichbehandlungsgebotes bewirken die Hemmung der Fristen zur gerichtlichen Geltendmachung.
 (3) Wird dem/der Arbeitnehmer/in nachweislich
 - 1. ein Prüfungsergebnis der Kommission im Einzelfall oder
 - 2. ein Schreiben der Geschäftsführung der Kommission, aus dem hervorgeht, dass die Voraussetzungen für die Prüfung einer Verletzung des Gleichbehandlungsgebotes im Einzelfall nicht bzw. nicht mehr vorliegen,
@@ -198,16 +199,16 @@ zugestellt, beendet die Zustellung die Hemmung der Fristen zur gerichtlichen Gel
 (4) Ansprüche nach § 12, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen gerichtlich geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 7k, 7n und 7o Behinderteneinstellungsgesetz, BGBl. Nr. 22/1970.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40052896","since":"2004-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40151378","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **II.Teil**
 **Gleichbehandlung in der Arbeitswelt ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung (Antidiskriminierung)**
 **Geltungsbereich**
 § 16. (1) Die Bestimmungen des II. Teiles gelten für den Bereich der Arbeitswelt, dazu zählen
 - 1. Arbeitsverhältnisse aller Art, die auf privatrechtlichem Vertrag beruhen;
-- 2. der Zugang zu allen Formen und allen Ebenen der Berufsberatung, der Berufsausbildung, der beruflichen Weiterbildung und der Umschulung einschließlich der praktischen Berufserfahrung;
+- 2. alle Formen und alle Ebenen der Berufsberatung, der Berufsausbildung, der beruflichen Weiterbildung und der Umschulung einschließlich der praktischen Berufserfahrung;
 - 3. die Mitgliedschaft und Mitwirkung in einer Arbeitnehmer/innen/- oder Arbeitgeber/innen/organisation oder einer Organisation, deren Mitglieder einer bestimmten Berufsgruppe angehören, einschließlich der Inanspruchnahme der Leistungen solcher Organisationen;
-- 4. Bedingungen für den Zugang zu selbständiger Erwerbstätigkeit,
+- 4. die Gründung, Einrichtung oder Erweiterung eines Unternehmens sowie die Aufnahme oder Ausweitung jeglicher anderen Art von selbständiger Tätigkeit,
 sofern dies in die Regelungskompetenz des Bundes fällt.
 (2) Ausgenommen sind Arbeitsverhältnisse
 - 1. der land- und forstwirtschaftlichen Arbeiter/innen im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
@@ -237,13 +238,13 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (2) Abs. 1 berührt nicht die Vorschriften und die Bedingungen für die Einreise von Staatsangehörigen dritter Staaten oder staatenloser Personen oder deren Aufenthalt sowie eine Behandlung, die sich aus der Rechtsstellung von Staatsangehörigen dritter Staaten oder staatenloser Personen ergibt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40052898","since":"2004-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40151379","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Gleichbehandlungsgebot in der sonstigen Arbeitswelt**
 § 18. Aus den im § 17 genannten Gründen darf niemand unmittelbar oder mittelbar diskriminiert werden
-- 1. beim Zugang zur Berufsberatung, Berufsausbildung, beruflichen Weiterbildung und Umschulung außerhalb eines Arbeitsverhältnisses,
+- 1. bei der Berufsberatung, Berufsausbildung, beruflichen Weiterbildung und Umschulung außerhalb eines Arbeitsverhältnisses,
 - 2. bei der Mitgliedschaft und Mitwirkung in einer Arbeitnehmer/innen/- oder Arbeitgeber/innen/organisation oder einer Organisation, deren Mitglieder einer bestimmten Berufsgruppe angehören, einschließlich der Inanspruchnahme der Leistungen solcher Organisationen,
-- 3. bei den Bedingungen für den Zugang zu selbständiger Erwerbstätigkeit.
+- 3. bei der Gründung, Einrichtung oder Erweiterung eines Unternehmens sowie der Aufnahme oder Ausweitung jeglicher anderen Art von selbständiger Tätigkeit.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40126086","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
@@ -293,23 +294,23 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 § 22. Die in Gesetzen, in Verordnungen, in Instrumenten der kollektiven Rechtsgestaltung oder in generellen mehrere Arbeitnehmer/innen umfassende Verfügungen des/der Arbeitgebers/Arbeitgeberin getroffenen spezifischen Maßnahmen zur Förderung der Gleichstellung im Berufsleben, mit denen Benachteiligungen wegen eines Diskriminierungsgrundes nach § 17 verhindert oder ausgeglichen werden, gelten nicht als Diskriminierung im Sinne dieses Gesetzes. Dies gilt auch für Maßnahmen zur Förderung der Gleichstellung im Berufsleben in den in § 18 genannten Bereichen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40126088","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 23","id":"NOR40151380","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Gebot der diskriminierungsfreien Stellenausschreibung**
 § 23. (1) Der/die Arbeitgeber/in oder private/r Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts darf einen Arbeitsplatz weder öffentlich noch innerhalb des Betriebes (Unternehmens) in diskriminierender Weise ausschreiben oder durch Dritte ausschreiben lassen, es sei denn, das betreffende Merkmal stellt auf Grund der Art einer bestimmten beruflichen Tätigkeit oder der Bedingungen ihrer Ausübung eine wesentliche und entscheidende berufliche Anforderung dar, sofern es sich um einen rechtmäßigen Zweck und eine angemessene Anforderung handelt.
-(2) Der/die Arbeitgeber/in oder private Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts ist verpflichtet, in der Ausschreibung das für den ausgeschriebenen Arbeitsplatz geltende kollektivvertragliche oder das durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geltende Mindestentgelt anzugeben und auf die Bereitschaft zur Überzahlung hinzuweisen, wenn eine solche besteht.
+(2) Der/die Arbeitgeber/in oder private Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts ist verpflichtet, in der Ausschreibung das für den ausgeschriebenen Arbeitsplatz geltende kollektivvertragliche oder das durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geltende Mindestentgelt anzugeben und auf die Bereitschaft zur Überzahlung hinzuweisen, wenn eine solche besteht. Dies gilt sinngemäß für Arbeitsverträge in Wirtschaftsbereichen, in denen es kein kollektivvertraglich oder durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geregeltes Mindestentgelt gibt, ausgenommen Arbeitnehmer/innen gemäß § 10 Abs. 2 Z 2 Arbeiterkammergesetz 1992, BGBl. Nr. 626/1991. In der Stellenausschreibung ist jenes Entgelt anzugeben, das als Mindestgrundlage für die Arbeitsvertragsverhandlungen zur Vereinbarung des Entgelts dienen soll.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40126089","since":"2012-01-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 24","id":"NOR40151381","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Strafbestimmungen**
-§ 24. (1) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 23 Abs. 1 einen Arbeitsplatz in diskriminierender Weise ausschreibt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder eines/einer Regionalvertreters/Regionalvertreterin von der Bezirksverwaltungsbehörde mit Geldstrafe bis 360 Euro zu bestrafen.
-(2) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 23 Abs. 2 in die Stellenausschreibung die in Abs. 2 angeführten Angaben nicht aufnimmt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder eines/einer Regionalvertreters/Regionalvertreterin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
+§ 24. (1) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 23 Abs. 1 einen Arbeitsplatz in diskriminierender Weise ausschreibt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder des/der Regionalanwalts/Regionalanwältin von der Bezirksverwaltungsbehörde mit Geldstrafe bis 360 Euro zu bestrafen.
+(2) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 23 Abs. 2 in die Stellenausschreibung die in Abs. 2 angeführten Angaben nicht aufnimmt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder des/der Regionalanwalts/Regionalanwältin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
 (3) Wer als Arbeitgeber/in
 - 1. entgegen den Bestimmungen des § 23 Abs. 1 einen Arbeitsplatz in diskriminierender Weise ausschreibt oder
 - 2. entgegen den Bestimmungen des § 23 Abs. 2 in die Stellenausschreibung die darin angeführten Angaben nicht aufnimmt,
-ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder eines/einer Regionalvertreters/Regionalvertreterin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
-(4) In einem auf Antrag des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder eines/einer Regionalvertreters/Regionalvertreterin eingeleiteten Verwaltungsstrafverfahren sind der/die Anwalt/Anwältin für die Gleichbehandlung oder der/die Regionalvertreter/in Partei. Dem/der Anwalt/Anwältin für die Gleichbehandlung oder dem/der Regionalvertreter/in steht das Recht auf Berufung gegen Bescheide und Einspruch gegen Strafverfügungen zu.
+ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder des/der Regionalanwalts/Regionalanwältin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
+(4) In einem auf Antrag des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder des/der Regionalanwalts/Regionalanwältin eingeleiteten Verwaltungsstrafverfahren ist diese/r Partei. Dem/der Anwalt/Anwältin oder dem/der Regionalanwalt/Regionalanwältin steht das Recht auf Beschwerde gegen Bescheide und Einspruch gegen Strafverfügungen zu.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40052905","since":"2004-07-01"} -->
@@ -318,7 +319,7 @@ ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwä
 § 25. Betriebliche Einstufungsregelungen und Normen der kollektiven Rechtsgestaltung haben bei der Regelung der Entlohnungskriterien den Grundsatz des gleichen Entgelts für gleiche Arbeit oder eine Arbeit, die als gleichwertig anerkannt wird, zu beachten und dürfen keine Kriterien vorschreiben, die zu einer Diskriminierung wegen eines in § 17 genannten Grundes führen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40126090","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 26","id":"NOR40151382","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
 § 26. (1) Ist das Arbeitsverhältnis wegen Verletzung des Gleichbehandlungsgebotes des § 17 Abs. 1 Z 1 nicht begründet worden, so ist der/die Arbeitgeber/in gegenüber dem/der Stellenwerber/in zum Ersatz des Vermögensschadens und zu einer Entschädigung für die erlittene persönliche Beeinträchtigung verpflichtet. Der Ersatzanspruch beträgt
@@ -338,6 +339,7 @@ ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwä
 (11) Bei einer Belästigung nach § 21 hat die betroffene Person gegenüber dem/der Belästiger/in und im Fall des § 21 Abs. 1 Z 2 auch gegenüber dem/der Arbeitgeber/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 1 000 Euro Schadenersatz.
 (12) Insoweit sich im Streitfall die betroffene Person auf einen Diskriminierungstatbestand im Sinne der §§ 17, 18, oder 21 beruft, hat er/sie diesen glaubhaft zu machen. Dem/der Beklagten obliegt es bei Berufung auf §§ 17 oder 18 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes vom/von der Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder ein Rechtfertigungsgrund im Sinne der §§ 19 Abs. 2 oder 20 vorliegt. Bei Berufung auf § 21 obliegt es dem/der Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die vom/von der Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
 (13) Liegt eine Mehrfachdiskriminierung vor, so ist darauf bei der Bemessung der Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung Bedacht zu nehmen.
+(14) Die Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung ist so zu bemessen, dass dadurch die Beeinträchtigung tatsächlich und wirksam ausgeglichen wird und die Entschädigung der erlittenen Beeinträchtigung angemessen ist sowie Diskriminierungen verhindert.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40100144","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
@@ -383,10 +385,10 @@ sofern dies in die unmittelbare Regelungskompetenz des Bundes fällt.
 (4) Soweit für Versicherungsverträge das Versicherungsvertragsgesetz 1958, BGBl. Nr. 2/1959, und das Versicherungsaufsichtsgesetz, BGBl. Nr. 569/1978, besondere Regelungen enthalten, sind diese anzuwenden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40126092","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 31","id":"NOR40151383","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Gleichbehandlungsgebot**
-§ 31. (1) Auf Grund des Geschlechts oder der ethnischen Zugehörigkeit darf niemand unmittelbar oder mittelbar beim Zugang zu und bei der Versorgung mit Gütern und Dienstleistungen, die der Öffentlichkeit zur Verfügung stehen, einschließlich Wohnraum, diskriminiert werden. Diskriminierungen von Frauen auf Grund von Schwangerschaft oder Mutterschaft sind unmittelbare Diskriminierungen auf Grund des Geschlechts.
+§ 31. (1) Auf Grund des Geschlechts, insbesondere unter Bezugnahme auf den Familienstand oder den Umstand, ob jemand Kinder hat, oder der ethnischen Zugehörigkeit darf niemand unmittelbar oder mittelbar beim Zugang zu und bei der Versorgung mit Gütern und Dienstleistungen, die der Öffentlichkeit zur Verfügung stehen, einschließlich Wohnraum, diskriminiert werden. Diskriminierungen von Frauen auf Grund von Schwangerschaft oder Mutterschaft sind unmittelbare Diskriminierungen auf Grund des Geschlechts.
 (2) Ziel ist die Gleichstellung von Frauen und Männern sowie der Abbau von sonstigen Diskriminierungen.
 (3) Auf Grund der ethnischen Zugehörigkeit darf darüber hinaus niemand unmittelbar oder mittelbar diskriminiert werden
 - 1. beim Sozialschutz, einschließlich der sozialen Sicherheit und der Gesundheitsdienste,
@@ -435,25 +437,26 @@ gelten als Diskriminierung.
 § 36. Niemand darf Wohnraum in diskriminierender Weise inserieren oder durch Dritte inserieren lassen. Eine Diskriminierung liegt nicht vor, wenn die Anforderung an das betreffende Merkmal durch ein legitimes Ziel gerechtfertigt ist und die Mittel zur Erreichung dieses Ziels angemessen und erforderlich sind. Eine Diskriminierung liegt insbesondere dann nicht vor, wenn durch die Bereitstellung von Wohnraum ein besonderes Nahe- oder Vertrauensverhältnis der Parteien oder ihrer Angehörigen begründet wird.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40126098","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 37","id":"NOR40151384","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Strafbestimmungen**
-§ 37. (1) Wer Wohnraum entgegen den Bestimmungen des § 36 in diskriminierender Weise inseriert, ist auf Antrag eines/einer Interessenten/Interessentin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied des Geschlechts oder der ethnischen Zugehörigkeit in sonstigen Bereichen beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
-(2) In einem auf Antrag des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied des Geschlechts oder der ethnischen Zugehörigkeit in sonstigen Bereichen eingeleiteten Verwaltungsstrafverfahren wegen Verletzung des § 36 ist der/die Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied des Geschlechts oder der ethnischen Zugehörigkeit in sonstigen Bereichen Partei. Dem/der Anwalt/Anwältin für die Gleichbehandlung ohne Unterschied des Geschlechts oder der ethnischen Zugehörigkeit in sonstigen Bereichen steht das Recht auf Berufung gegen Bescheide und Einspruch gegen Strafverfügungen zu.
+§ 37. (1) Wer Wohnraum entgegen den Bestimmungen des § 36 in diskriminierender Weise inseriert, ist auf Antrag eines/einer Interessenten/Interessentin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied des Geschlechts oder der ethnischen Zugehörigkeit in sonstigen Bereichen oder des/der Regionalanwaltes/Regionalanwältin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
+(2) In einem auf Antrag des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied des Geschlechts oder der ethnischen Zugehörigkeit in sonstigen Bereichen oder des/der Regionalanwaltes/Regionalanwältin eingeleiteten Verwaltungsstrafverfahren wegen Verletzung des § 36 ist dieser/diese Anwalt/Anwältin oder dieser/diese Regionalanwalt/Regionalanwältin Partei. Diesem/dieser Anwalt/Anwältin oder diesem/dieser Regionalanwalt/Regionalanwältin steht das Recht auf Beschwerde gegen Bescheide und Einspruch gegen Strafverfügungen zu.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40126099","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 38","id":"NOR40151385","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
 § 38. (1) Bei Verletzung des Gleichbehandlungsgebotes des § 31 hat die betroffene Person Anspruch auf Ersatz des Vermögensschadens und eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 (2) Bei einer Belästigung oder sexuellen Belästigung nach § 35 hat die betroffene Person gegenüber dem/der Belästiger/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 1 000 Euro Schadenersatz.
 (3) Insoweit sich im Streitfall die betroffene Person auf einen Diskriminierungstatbestand im Sinne der §§ 31 oder 35 beruft, hat er/sie diesen glaubhaft zu machen. Dem/der Beklagten obliegt es bei Berufung auf § 31 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes vom/von der Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder ein Rechtfertigungsgrund im Sinne des § 32 Abs. 2 oder des § 33 vorliegt. Bei Berufung auf § 35 obliegt es dem/der Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die vom/von der Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
-(4) Die Einbringung des Antrages oder das Einlangen eines Verlangens eines Organs der Gleichbehandlungsanwaltschaft auf Prüfung der Verletzung des Gleichbehandlungsgebotes oder ein amtswegiges Tätigwerden der Kommission zur Prüfung der Verletzung des Gleichbehandlungsgebotes bewirken die Hemmung der Fristen zur gerichtlichen Geltendmachung.
+(4) Die Einbringung eines Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes oder ein amtswegiges Tätigwerden der Kommission zur Prüfung der Verletzung des Gleichbehandlungsgebotes bewirken die Hemmung der Fristen zur gerichtlichen Geltendmachung.
 (5) Wird dem/der von der Diskriminierung Betroffenen nachweislich
 - 1. ein Prüfungsergebnis der Kommission im Einzelfall oder
 - 2. ein Schreiben der Geschäftsführung der Kommission, aus dem hervorgeht, dass die Voraussetzungen für die Prüfung einer Verletzung des Gleichbehandlungsgebotes im Einzelfall nicht bzw. nicht mehr vorliegen,
 zugestellt, beendet die Zustellung die Hemmung der Fristen zur gerichtlichen Geltendmachung. Nach der Zustellung steht dem/der Betroffenen zur Erhebung der Klage zumindest noch eine Frist von drei Monaten offen. War die ursprüngliche Frist kürzer, so steht dem/der Betroffenen nur diese offen.
-(6) Ansprüche nach Abs. 1 und 2, die auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundessozialamt gerichtlich geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 10 und 11 des Bundes-Behindertengleichstellungsgesetzes, BGBl. I Nr. 82/2005.
+(6) Ansprüche nach Abs. 1 und 2, die auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen gerichtlich geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 10 und 11 des Bundes-Behindertengleichstellungsgesetzes, BGBl. I Nr. 82/2005.
+(7) Die Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung ist so zu bemessen, dass dadurch die Beeinträchtigung tatsächlich und wirksam ausgeglichen wird und die Entschädigung der erlittenen Beeinträchtigung angemessen ist sowie Diskriminierungen verhindert.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40126100","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
@@ -513,10 +516,10 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 § 42. Ziel ist die Gleichstellung zwischen Frauen und Männern sowie der Abbau von sonstigen Diskriminierungen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40052923","since":"2004-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR40151386","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Gleichbehandlungsgebot**
-§ 43. (1) Auf Grund des Geschlechtes, insbesondere unter Bezugnahme auf den Ehe- und Familienstand, darf im Zusammenhang mit einem Arbeitsverhältnis niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
+§ 43. (1) Auf Grund des Geschlechtes, insbesondere unter Bezugnahme auf den Familienstand oder den Umstand, ob jemand Kinder hat, darf im Zusammenhang mit einem Arbeitsverhältnis niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
 - 1. bei der Begründung des Arbeitsverhältnisses,
 - 2. bei der Festsetzung des Entgelts,
 - 3. bei der Gewährung freiwilliger Sozialleistungen, die kein Entgelt darstellen,
@@ -594,13 +597,13 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 § 48. Die in Gesetzen, in Verordnungen, in Instrumenten der kollektiven Rechtsgestaltung oder in generellen mehrere Arbeitnehmer/innen umfassende Verfügungen des/der Arbeitgebers/Arbeitgeberin getroffenen spezifischen Maßnahmen zur Förderung der Gleichstellung im Berufsleben, mit denen Benachteiligungen wegen des Geschlechtes oder eines Diskriminierungsgrundes nach § 43 Abs. 2 verhindert oder ausgeglichen werden, gelten nicht als Diskriminierung im Sinne dieses Gesetzes.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40126111","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 49","id":"NOR40151387","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Gebot der geschlechtsneutralen und diskriminierungsfreien Stellenausschreibung**
 § 49. (1) Der/die Arbeitgeber/in darf einen Arbeitsplatz weder öffentlich noch innerhalb des Betriebes (Unternehmens) nur für Männer oder nur für Frauen ausschreiben oder durch Dritte ausschreiben lassen, es sei denn, ein bestimmtes Geschlecht ist unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit. Die Ausschreibung darf auch keine zusätzlichen Anmerkungen enthalten, die auf ein bestimmtes Geschlecht schließen lassen.
 (2) Der/die Arbeitgeber/in darf einen Arbeitsplatz weder öffentlich noch innerhalb des Betriebes (Unternehmens) in sonst diskriminierender Weise ausschreiben oder durch Dritte ausschreiben lassen, es sei denn, das betreffende Merkmal stellt auf Grund der Art einer bestimmten beruflichen Tätigkeit oder der Bedingungen ihrer Ausübung eine wesentliche und entscheidende berufliche Anforderung dar, sofern es sich um einen rechtmäßigen Zweck und eine angemessene Anforderung handelt.
 (3) Das Gebot der geschlechtsneutralen und diskriminierungsfreien Stellenausschreibung richtet sich in gleicher Weise an private Arbeitsvermittler/innen gemäß §§ 2 ff des Arbeitsmarktförderungsgesetzes und an mit der Arbeitsvermittlung betraute juristische Personen öffentlichen Rechts.
-(4) Der/die Arbeitgeber/in oder private Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts ist verpflichtet, in der Ausschreibung das für den ausgeschriebenen Arbeitsplatz geltende kollektivvertragliche oder das durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geltende Mindestentgelt anzugeben und auf die Bereitschaft zur Überzahlung hinzuweisen, wenn eine solche besteht.
+(4) Der/die Arbeitgeber/in oder private Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts ist verpflichtet, in der Ausschreibung das für den ausgeschriebenen Arbeitsplatz geltende kollektivvertragliche oder das durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geltende Mindestentgelt anzugeben und auf die Bereitschaft zur Überzahlung hinzuweisen, wenn eine solche besteht. § 9 Abs. 2 vorletzter und letzter Satz gelten sinngemäß.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40052930","since":"2004-07-01"} -->
@@ -609,7 +612,7 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 § 50. Betriebliche Einstufungsregelungen und Normen der kollektiven Rechtsgestaltung haben bei der Regelung der Entlohnungskriterien den Grundsatz des gleichen Entgelts für gleiche Arbeit oder eine Arbeit, die als gleichwertig anerkannt wird, zu beachten und dürfen weder Kriterien für die Beurteilung der Arbeit der Frauen einerseits und der Arbeit der Männer andererseits vorschreiben, die zu einer Diskriminierung führen, noch Kriterien vorschreiben, die zu einer Diskriminierung wegen eines in § 43 Abs. 2 genannten Grundes führen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40126112","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 51","id":"NOR40151388","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
 § 51. (1) Ist das Arbeitsverhältnis wegen Verletzung des Gleichbehandlungsgebotes des § 43 Abs. 1 Z 1 oder des § 43 Abs. 2 Z 1 nicht begründet worden, so ist der/die Arbeitgeber/in gegenüber dem/der Stellenwerber/in zum Ersatz des Vermögensschadens und zu einer Entschädigung für die erlittene persönliche Beeinträchtigung verpflichtet. Der Ersatzanspruch beträgt
@@ -626,6 +629,7 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 (8) Bei einer sexuellen Belästigung nach § 46 oder einer Belästigung nach § 47 hat der/die Arbeitnehmer/in gegenüber dem/der Belästiger/in und im Fall des § 46 Abs. 1 Z 2 oder 47 Abs. 1 Z 2 auch gegenüber dem/der Arbeitgeber/in Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht nur in einer Vermögenseinbuße besteht, hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 1 000 Euro Schadenersatz.
 (9) Insoweit sich im Streitfall die betroffene Person auf einen Diskriminierungstatbestand im Sinne der §§ 43, 46, oder 47 beruft, hat er/sie diesen glaubhaft zu machen. Dem/der Beklagten obliegt es bei Berufung auf § 43 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes vom/von der Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne der §§ 44 Abs. 2 oder 45 vorliegt. Bei Berufung auf §§ 46 oder 47 obliegt es dem/der Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die vom/von der Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
 (10) Liegt eine Mehrfachdiskriminierung vor, so ist darauf bei der Bemessung der Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung Bedacht zu nehmen.
+(11) Die Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung ist so zu bemessen, dass dadurch die Beeinträchtigung tatsächlich und wirksam ausgeglichen wird und die Entschädigung der erlittenen Beeinträchtigung angemessen ist sowie Diskriminierungen verhindert.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40100161","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
@@ -697,10 +701,16 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 § 61. In einem gerichtlichen Verfahren wegen Verletzung des Gleichbehandlungsgebotes hat sich das Gericht mit einem Gutachten oder einem Prüfungsergebnis der Gleichbehandlungskommission im Einzelfall zu befassen und ein davon abweichendes Urteil zu begründen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40052942","since":"2004-07-01"} -->
+<!-- {"label":"§ 62","id":"NOR40151389","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Nebenintervention**
-§ 62. Der Klageverband zur Durchsetzung der Rechte von Diskriminierungsopfern kann, wenn es ein/e Betroffene/r verlangt, einem Rechtsstreit zur Durchsetzung von Ansprüchen nach diesem Bundesgesetz als Nebenintervenient (§§ 17 bis 19 ZPO) beitreten.
+§ 62. Der Klagsverband zur Durchsetzung der Rechte von Diskriminierungsopfern kann, wenn es ein/e Betroffene/r verlangt, einem Rechtsstreit zur Durchsetzung von Ansprüchen nach diesem Bundesgesetz als Nebenintervenient (§§ 17 bis 19 ZPO) beitreten.
+
+## § 62a
+<!-- {"label":"§ 62a","id":"NOR40151392","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
+
+**Dialog mit Nichtregierungsorganisationen**
+§ 62a. Der Bundeskanzler/die Bundeskanzlerin führt mindestens ein Mal pro Jahr einen Dialog mit Nichtregierungsorganisationen, deren Zielsetzung es ist, Diskriminierungen im Sinne dieses Gesetzes zu bekämpfen und die Einhaltung des Gleichbehandlungsgrundsatzes zu fördern.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40151390","since":"2013-06-21","amended_by":"BGBl. I Nr. 107/2013"} -->
@@ -716,11 +726,12 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 (8) Das Inhaltsverzeichnis, § 1 Abs. 1 Z 2 und 4, § 3, § 4, § 9 Abs. 2, § 10, § 12 Abs. 14, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 2 und 4, § 18 Z 1 und 3, § 23 Abs. 2, § 24 Abs. 1 bis 4, § 26 Abs. 14, § 31 Abs. 1, § 37, § 38 Abs. 4, 6 und 7, § 43 Abs. 1, § 49 Abs. 4 letzter Satz, § 51 Abs. 11, § 62, § 62a sowie § 64 Abs. 1 Z 1 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2013 treten mit 1. August 2013 in Kraft. Die Ausführungsgesetze zu § 43 Abs. 1, § 49 Abs. 4 letzter Satz und § 51 Abs. 11 sind binnen sechs Monaten ab dem der Kundmachung folgenden Tag zu erlassen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40126115","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 64","id":"NOR40151391","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Vollziehung**
 § 64. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut
-- 1. hinsichtlich der §§ 14, 28 und 37 der/die jeweils für die Förderungen zuständige Bundesminister/in,
+- 1. hinsichtlich der §§ 14, 28 und 40 der/die jeweils für die Förderungen zuständige Bundesminister/in,
 - 2. hinsichtlich der §§ 61 und 62 der/die Bundesminister/in für Justiz,
+- 2a. hinsichtlich des § 62a der/die Bundeskanzler/in,
 - 3. im Übrigen der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz.
 (2) Mit der Wahrnehmung der dem Bund nach Art. 15 Abs. 8 B-VG hinsichtlich des III. Teiles, 2. Abschnitt, zustehenden Rechte ist der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz betraut. Mit der Wahrnehmung der dem Bund nach Art. 15 Abs. 8 B-VG hinsichtlich des IV. Teiles zustehenden Rechte ist hinsichtlich des § 54 Abs. 3 der/die Bundesminister/in für Justiz, im Übrigen der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz betraut.

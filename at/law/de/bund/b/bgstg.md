@@ -43,13 +43,20 @@ language_status: "official"
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 7/2011)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40097811","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"§ 5","id":"NOR40151317","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Diskriminierung**
 § 5. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund einer Behinderung in einer vergleichbaren Situation eine weniger günstige Behandlung erfährt, als eine andere Person erfährt, erfahren hat oder erfahren würde.
 (2) Eine mittelbare Diskriminierung liegt vor, wenn dem Anschein nach neutrale Vorschriften, Kriterien oder Verfahren sowie Merkmale gestalteter Lebensbereiche Menschen mit Behinderungen gegenüber anderen Personen in besonderer Weise benachteiligen können, es sei denn, die betreffenden Vorschriften, Kriterien oder Verfahren sowie Merkmale gestalteter Lebensbereiche sind durch ein rechtmäßiges Ziel sachlich gerechtfertigt und die Mittel sind zur Erreichung dieses Zieles angemessen und erforderlich.
-(3) Eine Diskriminierung liegt auch bei Belästigung vor. Belästigung liegt vor, wenn im Zusammenhang mit einer Behinderung für die betroffene Person unerwünschte, unangebrachte oder anstößige Verhaltensweisen gesetzt werden, die bezwecken oder bewirken, dass die Würde der betroffenen Person verletzt, und ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person geschaffen wird.
-(4) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung aus dem Grund einer Behinderung sowie bei Anweisung einer Person zur Belästigung vor.
+(3) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung aus dem Grund einer Behinderung vor.
+(4) Eine Diskriminierung liegt auch bei Belästigung vor. Belästigung liegt vor, wenn im Zusammenhang mit einer Behinderung eine unerwünschte Verhaltensweise gesetzt wird,
+- 1. die die Würde der betroffenen Person verletzt oder dies bezweckt,
+- 2. die für die betroffene Person unerwünscht, unangebracht oder anstößig ist und
+- 3. die ein einschüchterndes, feindseliges, entwürdigendes, beleidigendes oder demütigendes Umfeld für die betroffene Person schafft oder dies bezweckt.
+(5) Eine Diskriminierung liegt auch vor
+- 1. bei Anweisung zur Belästigung einer Person,
+- 2. wenn die Zurückweisung oder Duldung einer Belästigung durch die belästigte Person zur Grundlage einer diese Person berührenden Entscheidung gemacht wird,
+- 3. wenn eine Person auf Grund ihres Naheverhältnisses zu einer Person wegen deren Behinderung belästigt wird.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40066743","since":"2006-01-01"} -->
@@ -74,21 +81,22 @@ language_status: "official"
 § 7. Spezielle Maßnahmen zur Herbeiführung der gleichberechtigten Teilhabe von Menschen mit Behinderungen am Leben in der Gesellschaft gelten nicht als Diskriminierung im Sinne dieses Bundesgesetzes.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40124797","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40151318","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Verpflichtung des Bundes**
 § 8. (1) Auf das Diskriminierungsverbot des § 4 Abs. 1 ist in jeder Lage des Verwaltungsverfahrens Bedacht zu nehmen. Aus einer rechtskonformen Anwendung materiellrechtlicher Vorschriften allein kann keinesfalls eine Verletzung des Diskriminierungsverbots abgeleitet werden. Jede Verletzung des Diskriminierungsverbots durch eine Bedienstete oder einen Bediensteten des Bundes verletzt die Verpflichtungen, die sich aus dem Dienstverhältnis ergeben, und ist nach den dienst- und disziplinarrechtlichen Vorschriften zu verfolgen.
 (2) Der Bund verpflichtet sich, die geeigneten und konkret erforderlichen Maßnahmen zu ergreifen, um Menschen mit Behinderungen den Zugang zu seinen Leistungen und Angeboten zu ermöglichen. Insbesondere hat er bis zum 31. Dezember 2006 nach Anhörung der Österreichischen Arbeitsgemeinschaft für Rehabilitation einen Plan zum Abbau baulicher Barrieren für die von ihm genutzten Gebäude zu erstellen und die etappenweise Umsetzung vorzusehen (Etappenplan Bundesbauten). Alle Bundesministerien, der Präsident bzw. die Präsidentin des Verfassungsgerichtshofes, des Verwaltungsgerichtshofes, des Rechnungshofes, des Nationalrates und des Bundesrates sowie die Volksanwaltschaft haben den für ihren Zuständigkeitsbereich bis 31. Dezember 2010 erstellten Teiletappenplan auf ihrer Homepage kundzumachen. Wenn der Teiletappenplan kundgemacht ist, liegt eine mittelbare Diskriminierung im Sinne des § 5 Abs. 2 wegen baulicher Barrieren in vom Bund genutzten Gebäuden nur vor, soweit die Beseitigung der Barrieren in diesem Teiletappenplan vorgesehen ist und bis zum 31. Dezember 2019 noch nicht umgesetzt wurde.
 (3) Die Richtlinien über die Vergabe von Förderungen des Bundes haben vorzusehen, dass bei der Vergabe von Förderungen an natürliche oder juristische Personen die Beachtung dieses Bundesgesetzes sowie des Diskriminierungsverbots gemäß § 7b BEinstG durch die Förderungswerberin oder den Förderungswerber zu berücksichtigen ist, und sichergestellt ist, dass das geförderte Vorhaben den Grundsätzen dieses Bundesgesetzes nicht widerspricht.
+(4) Die Bundesministerin bzw. der Bundesminister für Arbeit, Soziales und Konsumentenschutz führt mindestens ein Mal pro Jahr einen Dialog mit Nichtregierungsorganisationen, deren Zielsetzung es ist, Diskriminierungen im Sinne dieses Bundesgesetzes sowie der §§ 7a bis 7q des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, zu bekämpfen und die Gleichstellung von Menschen mit Behinderungen zu fördern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40126134","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40151319","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Rechtsfolgen bei Verletzung des Diskriminierungsverbots**
 § 9. (1) Bei Verletzung des Diskriminierungsverbots gemäß § 4 Abs. 1 hat die betroffene Person jedenfalls Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
-(2) Bei einer Belästigung gemäß § 5 Abs. 3 hat die betroffene Person gegenüber der Belästigerin oder dem Belästiger jedenfalls Anspruch auf Ersatz des erlittenen Schadens. Neben dem Ersatz eines allfälligen Vermögensschadens hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf 1 000 €.
+(2) Bei einer Belästigung gemäß § 5 Abs. 4 hat die betroffene Person gegenüber der Belästigerin oder dem Belästiger jedenfalls Anspruch auf Ersatz des erlittenen Schadens. Neben dem Ersatz eines allfälligen Vermögensschadens hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf 1 000 €.
 (3) Ist die Belästigung in Vollziehung der Gesetze erfolgt, besteht der Anspruch auch gegen den zuständigen Rechtsträger.
-(4) Bei der Bemessung der Höhe des immateriellen Schadenersatzes ist insbesondere auf die Dauer der Diskriminierung, die Schwere des Verschuldens, die Erheblichkeit der Beeinträchtigung und Mehrfachdiskriminierungen Bedacht zu nehmen.
+(4) Die Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung ist so zu bemessen, dass dadurch die Beeinträchtigung tatsächlich und wirksam ausgeglichen wird und die Entschädigung der erlittenen Beeinträchtigung angemessen ist sowie Diskriminierungen verhindert. Dabei ist insbesondere auf die Dauer der Diskriminierung, die Schwere des Verschuldens, die Erheblichkeit der Beeinträchtigung und auf Mehrfachdiskriminierungen Bedacht zu nehmen.
 (5) Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots darf die betroffene Person nicht benachteiligt werden. Auch eine andere Person, die als Zeugin oder Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde einer betroffenen Person unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots nicht benachteiligt werden. Abs. 1 und 2 sowie §§ 12 und 14 ff gelten sinngemäß.
 
 ## § 10
@@ -186,11 +194,11 @@ language_status: "official"
 (10) Betreiber von Verkehrseinrichtungen, Verkehrsanlagen oder öffentlichen Verkehrsmitteln sind verpflichtet, bis zum 31. Dezember 2006 nach Anhörung der Österreichischen Arbeitsgemeinschaft für Rehabilitation einen Plan zum Abbau von Barrieren für die von ihnen genutzten Einrichtungen, Anlagen und öffentlichen Verkehrsmittel zu erstellen und die etappenweise Umsetzung vorzusehen (Etappenplan Verkehr).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40144632","since":"2013-01-12","amended_by":"BGBl. I Nr. 12/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40151321","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Vollziehung**
 § 20. Mit der Vollziehung dieses Bundesgesetzes sind betraut
-- 1. hinsichtlich des § 8 und des § 10 Abs. 1 die Bundesregierung,
+- 1. hinsichtlich des § 8 Abs. 1 bis 3 und des § 10 Abs. 1 die Bundesregierung,
 - 2. hinsichtlich des § 17 die Bundeskanzlerin bzw. der Bundeskanzler,
 - 3. im Übrigen die Bundesministerin bzw. der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz,
 - 4. hinsichtlich des § 13 Abs. 3 die Bundesministerin bzw. der Bundesminister für Justiz.
