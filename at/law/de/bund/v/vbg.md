@@ -49,7 +49,7 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 <!-- {"label":"§ 1b","id":"NOR40160461","since":"2013-08-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Eingetragene Partnerschaft**
-§ 1b. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Vertragsbediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 29f Abs. 2, § 84 Abs. 3 mit Ausnahme der Z 2 lit. b sowie § 84 Abs. 3a.
+§ 1b. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Vertragsbediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 29b Abs. 4 Z 1 lit. c, § 29f Abs. 2, § 84 Abs. 3 und § 84 Abs. 3a.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40093673","since":"2002-08-10","amended_by":"BGBl. I Nr. 96/2007"} -->
