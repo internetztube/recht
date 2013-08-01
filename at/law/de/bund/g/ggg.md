@@ -917,7 +917,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40152978","since":"2013-07-12","amended_by":"BGBl. I Nr. 118/2013"} -->
+<!-- {"label":"Art. 6","id":"NOR40154200","since":"2013-08-01","amended_by":"BGBl. I Nr. 158/2013"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1000,6 +1000,8 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 - 51. § 31a in der Fassung der Grundbuchsgebührennovelle, BGBl. I Nr. 1/2013, ist auf die dort mit Verweis auf §§ 26 Abs. 4 und 31 Abs. 1, Anmerkungen 1a und 6 zur Tarifpost 9 sowie Anmerkung 1a zur Tarifpost 10 angeführten Beträge mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung dieser Beträge die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 - 52. §§ 2, 28 sowie die Anmerkung 8 zur Tarifpost 7, die Tarifpost 12 lit. b Z 8, lit. g, i und j sowie die Anmerkungen 6 bis 10 zur Tarifpost 12 in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013, treten mit 1. Februar 2013 in Kraft. § 31a ist auf die mit dem Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013 neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung dieser Beträge die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 - 53. Die Tarifposten 3 und 12 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2013 treten mit 1. Jänner 2014 in Kraft. Sie sind anzuwenden, wenn der das gerichtliche Verfahren einleitende Schriftsatz nach dem 31. Dezember 2013 bei Gericht angebracht wird. § 31a ist auf die mit diesem Bundesgesetz in den Tarifposten 3 lit. b und 12. lit. f neu geschaffenen Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung dieser Gebührenbeträge die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
+- 54. (Anm. wurde nicht vergeben)
+- 55. Die Tarifpost 12 lit. a Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2013 tritt mit 1. November 2013 in Kraft. § 31a ist auf die in dieser Tarifpost neugeschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung des zugrundeliegenden Betrags die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
