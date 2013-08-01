@@ -134,15 +134,15 @@ language_status: "official"
 (2) Die Entschädigung ist vom Bund in Geld zu leisten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12007919","since":"1974-01-09"} -->
+<!-- {"label":"§ 18","id":"NOR40154762","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Verfahrensbestimmungen**
-§ 18. Auf das Verfahren des Bundesamtes für Eich- und Vermessungswesen und des Vermessungsamtes nach § 8 ist das AVG 1950 anzuwenden.
+§ 18. Auf das Verfahren des Bundesamtes für Eich- und Vermessungswesen und des Vermessungsamtes nach § 8 ist das des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991 anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12007920","since":"1974-01-09"} -->
+<!-- {"label":"§ 19","id":"NOR40154763","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 19. Hält sich eine Person, gegen die nach § 5, 6 oder 8 ein Bescheid erlassen werden soll, im Ausland auf und wurde eine Zustellung an sie bereits erfolglos versucht, so ist § 11 AVG 1950 auch dann anzuwenden, wenn ihr Aufenthalt bekannt ist.
+§ 19. Hält sich eine Person, gegen die nach § 5, 6 oder 8 ein Bescheid erlassen werden soll, im Ausland auf und wurde eine Zustellung an sie bereits erfolglos versucht, so ist § 11 AVG auch dann anzuwenden, wenn ihr Aufenthalt bekannt ist.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12007921","since":"1974-01-09"} -->
@@ -159,13 +159,13 @@ language_status: "official"
 (4) Wird der Antrag auf gerichtliche Festsetzung der Entschädigung zurückgezogen, so gilt die von der Bezirksverwaltungsbehörde bestimmte Entschädigung als vereinbart. Stimmt der Antragsgegner der Zurückziehung des Antrages nicht zu, so hat der Antragsteller, wenn die Parteien nichts anderes vereinbaren, dem Antragsgegner alle durch dieses Verfahren verursachten, zur zweckentsprechenden Rechtsverfolgung oder Rechtsverteidigung notwendigen Kosten zu ersetzen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12007923","since":"1974-01-09"} -->
+<!-- {"label":"§ 22","id":"NOR40154765","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Meldepflicht von Dienststellen der Gebietskörperschaften**
 § 22. Alle Dienststellen des Bundes und der Gemeinden sowie die Ämter der Landesregierungen und die Bezirksverwaltungsbehörden haben, soweit sie hievon durch eigene Wahrnehmungen oder auf andere Art Kenntnis erhalten, zu melden:
 - 1. Verstöße gegen die §§ 4, 5, 6 und 10 Abs. 2 der zuständigen Bezirksverwaltungsbehörde,
 - 2. Verstöße gegen § 8 dem zuständigen Vermessungsamt,
-- 3. alle Tatsachen und Umstände, die Staatsgrenzzeichen betreffen und nach § 23 von Bedeutung sein können, dem Bundesministerium für Bauten und Technik und
+- 3. alle Tatsachen und Umstände, die Staatsgrenzzeichen betreffen und nach § 23 von Bedeutung sein können, dem Bundesministerium für Wirtschaft, Familie und Jugend und
 - 4. alle Tatsachen und Umstände, die Einrichtungen der im § 9 genannten Art betreffen und nach § 23 von Bedeutung sein können, dem zuständigen Amt der Landesregierung.
 
 ## § 23
@@ -208,19 +208,21 @@ language_status: "official"
 § 29. Das Gesetz vom 1. Oktober 1920, StGBl. Nr. 458, betreffend die Durchführung der Grenzregelung auf Grund des Staatsvertrages von St. Germain, tritt mit dem Inkrafttreten dieses Bundesgesetzes außer Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12007931","since":"1974-01-09"} -->
+<!-- {"label":"§ 30","id":"NOR40154766","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Vollziehung**
 § 30. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der §§ 2, 3 sowie 13 Abs. 2 Z 3 der Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Inneres,
-- 2. hinsichtlich der §§ 8, 12, 13 Abs. 2 Z 1, 14 Abs. 1 und 15 Abs. 2, der §§ 16 und 17, soweit sie sich auf § 15 Abs. 2 beziehen, des § 18, des § 19, soweit er sich auf § 8 bezieht, und des § 20 Abs. 2 der Bundesminister für Bauten und Technik,
-- 3. hinsichtlich des § 13 Abs. 2 Z 4, soweit sich diese Bestimmung auf Angehörige des Bundesheeres bezieht, der Bundesminister für Landesverteidigung,
+- 1. hinsichtlich der §§ 2, 3 sowie 13 Abs. 2 Z 3 der Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Inneres,
+- 2. hinsichtlich der §§ 8, 12, 13 Abs. 2 Z 1, 14 Abs. 1 und 15 Abs. 2, der §§ 16 und 17, soweit sie sich auf § 15 Abs. 2 beziehen, des § 18 und des § 19, soweit er sich auf § 8 bezieht der Bundesminister für Wirtschaft, Familie und Jugend,
+- 3. hinsichtlich des § 13 Abs. 2 Z 4, soweit sich diese Bestimmung auf Angehörige des Bundesheeres bezieht, der Bundesminister für Landesverteidigung und Sport,
 - 4. hinsichtlich des § 21, soweit er sich auf § 15 Abs. 1 bezieht, der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz,
-- 5. hinsichtlich des § 21, soweit er sich auf § 15 Abs. 2 bezieht, der Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Justiz,
+- 5. hinsichtlich des § 21, soweit er sich auf § 15 Abs. 2 bezieht, der Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Justiz,
 - 6. hinsichtlich des § 27, soweit er sich auf die Bundesverwaltungsabgaben bezieht, die Bundesregierung, soweit er sich auf die Gerichts- und Justizverwaltungsgebühren bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Finanzen und
 - 7. hinsichtlich der übrigen Bestimmungen der Bundesminister für Inneres.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40021194","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 31","id":"NOR40154767","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 31. Die §§ 23 und 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
+**Schlussbestimmungen**
+§ 31. (1) Die §§ 23 und 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
+(2) §§ 18, 19, 22 Z 3 sowie § 30 Z 1 bis 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft. § 21 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 20 außer Kraft.
