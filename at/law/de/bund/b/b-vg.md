@@ -56,12 +56,12 @@ Artikel 6. (1) Für die Republik Österreich besteht eine einheitliche Staatsbü
 (4) In den Angelegenheiten der Durchführung der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern und zum Europäischen Parlament, der Wahl des Bürgermeisters durch die zur Wahl des Gemeinderates Berechtigten, in den Angelegenheiten der Durchführung von Volksbegehren, Volksabstimmungen und Volksbefragungen auf Grund der Bundesverfassung oder einer Landesverfassung sowie in den Angelegenheiten der unmittelbaren Mitwirkung der zum Gemeinderat Wahlberechtigten an der Besorgung der Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde gelten für die Dauer einer Festnahme oder Anhaltung im Sinne des Bundesverfassungsgesetzes über den Schutz der persönlichen Freiheit, BGBl. Nr. 684/1988, die letzten Wohnsitze und der letzte Hauptwohnsitz vor der Festnahme oder Anhaltung als Wohnsitze beziehungsweise Hauptwohnsitz der festgenommenen oder angehaltenen Person.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40045877","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 7","id":"NOR40152496","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 7. (1) Alle Staatsbürger sind vor dem Gesetz gleich. Vorrechte der Geburt, des Geschlechtes, des Standes, der Klasse und des Bekenntnisses sind ausgeschlossen. Niemand darf wegen seiner Behinderung benachteiligt werden. Die Republik (Bund, Länder und Gemeinden) bekennt sich dazu, die Gleichbehandlung von behinderten und nichtbehinderten Menschen in allen Bereichen des täglichen Lebens zu gewährleisten.
 (2) Bund, Länder und Gemeinden bekennen sich zur tatsächlichen Gleichstellung von Mann und Frau. Maßnahmen zur Förderung der faktischen Gleichstellung von Frauen und Männern insbesondere durch Beseitigung tatsächlich bestehender Ungleichheiten sind zulässig.
 (3) Amtsbezeichnungen können in der Form verwendet werden, die das Geschlecht des Amtsinhabers oder der Amtsinhaberin zum Ausdruck bringt. Gleiches gilt für Titel, akademische Grade und Berufsbezeichnungen.
-(4) Den öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist die ungeschmälerte Ausübung ihrer politischen Rechte gewährleistet.
+(4) Den öffentlich Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist die ungeschmälerte Ausübung ihrer politischen Rechte gewährleistet.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR40066723","since":"2005-09-01","amended_by":"BGBl. I Nr. 81/2005"} -->
@@ -146,10 +146,10 @@ Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in
 - 4. die Befugnis, in bestimmten Fällen Auskünfte und die Vorlage von Akten zu verlangen, soweit dies zur Ausübung anderer Befugnisse notwendig ist.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR40045738","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 12","id":"NOR40152497","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung in folgenden Angelegenheiten:
-- 1. Armenwesen; Bevölkerungspolitik, soweit sie nicht unter Art. 10 fällt; Volkspflegestätten, Mutterschafts-, Säuglings- und Jugendfürsorge; Heil- und Pflegeanstalten; vom gesundheitlichen Standpunkt aus an Kurorte sowie Kuranstalten und Kureinrichtungen zu stellende Anforderungen; natürliche Heilvorkommen;
+- 1. Armenwesen; Bevölkerungspolitik, soweit sie nicht unter Art. 10 fällt; Volkspflegestätten; Mutterschafts-, Säuglings- und Jugendfürsorge; Heil- und Pflegeanstalten; vom gesundheitlichen Standpunkt aus an Kurorte sowie Kuranstalten und Kureinrichtungen zu stellende Anforderungen; natürliche Heilvorkommen;
 - 2. öffentliche Einrichtungen zur außergerichtlichen Vermittlung von Streitigkeiten;
 - 3. Bodenreform, insbesondere agrarische Operationen und Wiederbesiedelung;
 - 4. Schutz der Pflanzen gegen Krankheiten und Schädlinge;
@@ -194,26 +194,26 @@ Artikel 14. (1) Bundessache ist die Gesetzgebung und die Vollziehung auf dem Geb
 (11) (Anm.: Aufgehoben durch Art. I Z 2 BVG, BGBl. Nr. 316/1975.)
 
 ## Art. 14a
-<!-- {"label":"Art. 14a","id":"NOR40139506","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 14a","id":"NOR40152499","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
-Artikel 14a. (1) Auf dem Gebiet des land- und forstwirtschaftlichen Schulwesens sowie auf dem Gebiet des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime, ferner in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Lehrer und Erzieher an den unter diesen Artikel fallenden Schulen und Schülerheimen sind Gesetzgebung und Vollziehung Landessache, soweit in den folgenden Absätzen nicht anderes bestimmt ist. Angelegenheiten des Hochschulwesens gehören nicht zum land- und forstwirtschaftlichen Schulwesen.
+Artikel 14a. (1) Auf dem Gebiet des land- und forstwirtschaftlichen Schulwesens sowie auf dem Gebiet des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime, ferner in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Lehrer und Erzieher an den unter diesen Artikel fallenden Schulen und Schülerheimen sind Gesetzgebung und Vollziehung Landessache, soweit in den folgenden Absätzen nicht anderes bestimmt ist. Angelegenheiten des Universitäts- und Hochschulwesens gehören nicht zum land- und forstwirtschaftlichen Schulwesen.
 (2) Bundessache ist die Gesetzgebung und Vollziehung in folgenden Angelegenheiten:
-  - a) höhere land- und forstwirtschaftliche Lehranstalten sowie Anstalten für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen;
-  - b) Fachschulen für die Ausbildung von Forstpersonal;
-  - c) öffentliche land- und forstwirtschaftliche Fachschulen, die zur Gewährleistung von lehrplanmäßig vorgesehenen Übungen mit einer der unter den lit. a und b genannten öffentlichen Schulen oder mit einer land- und forstwirtschaftlichen Versuchsanstalt des Bundes organisatorisch verbunden sind;
-  - d) Schülerheime, die ausschließlich oder vorwiegend für Schüler der unter den lit. a bis c genannten Schulen bestimmt sind;
-  - e) Dienstrecht und Personalvertretungsrecht der Lehrer und Erzieher für die unter den lit. a bis d genannten Einrichtungen;
-  - f) Subventionen zum Personalaufwand der konfessionellen land- und forstwirtschaftlichen Schulen;
-  - g) land- und forstwirtschaftliche Versuchsanstalten des Bundes, die mit einer vom Bund erhaltenen land- und forstwirtschaftlichen Schule zur Gewährleistung von lehrplanmäßig vorgesehenen Übungen an dieser Schule organisatorisch verbunden sind.
+- a) höhere land- und forstwirtschaftliche Lehranstalten sowie Anstalten für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen;
+- b) Fachschulen für die Ausbildung von Forstpersonal;
+- c) öffentliche land- und forstwirtschaftliche Fachschulen, die zur Gewährleistung von lehrplanmäßig vorgesehenen Übungen mit einer der unter den lit. a und b genannten öffentlichen Schulen oder mit einer land- und forstwirtschaftlichen Versuchsanstalt des Bundes organisatorisch verbunden sind;
+- d) Schülerheime, die ausschließlich oder vorwiegend für Schüler der unter den lit. a bis c genannten Schulen bestimmt sind;
+- e) Dienstrecht und Personalvertretungsrecht der Lehrer und Erzieher für die unter den lit. a bis d genannten Einrichtungen;
+- f) Subventionen zum Personalaufwand der konfessionellen land- und forstwirtschaftlichen Schulen;
+- g) land- und forstwirtschaftliche Versuchsanstalten des Bundes, die mit einer vom Bund erhaltenen land- und forstwirtschaftlichen Schule zur Gewährleistung von lehrplanmäßig vorgesehenen Übungen an dieser Schule organisatorisch verbunden sind.
 (3) Soweit es sich nicht um die im Abs. 2 genannten Angelegenheiten handelt, ist Bundessache die Gesetzgebung, Landessache die Vollziehung in den Angelegenheiten
-  - a) des Religionsunterrichtes;
-  - b) des Dienstrechtes und des Personalvertretungsrechtes der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und der Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind, ausgenommen jedoch die Angelegenheiten der Behördenzuständigkeit zur Ausübung der Diensthoheit über diese Lehrer und Erzieher.
+- a) des Religionsunterrichtes;
+- b) des Dienstrechtes und des Personalvertretungsrechtes der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und der Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind, ausgenommen jedoch die Angelegenheiten der Behördenzuständigkeit zur Ausübung der Diensthoheit über diese Lehrer und Erzieher.
 In den auf Grund der Bestimmungen unter lit. b ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen; hiebei finden die Bestimmungen des Art. 15 Abs. 6 sinngemäß Anwendung. Durchführungsverordnungen zu diesen Bundesgesetzen sind, soweit darin nicht anderes bestimmt ist, vom Bund zu erlassen.
 (4) Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung
-  - a) hinsichtlich der land- und forstwirtschaftlichen Berufsschulen: in den Angelegenheiten der Festlegung sowohl des Bildungszieles als auch von Pflichtgegenständen und der Unentgeltlichkeit des Unterrichtes sowie in den Angelegenheiten der Schulpflicht und des Übertrittes von der Schule eines Landes in die Schule eines anderen Landes;
-  - b) hinsichtlich der land- und forstwirtschaftlichen Fachschulen: in den Angelegenheiten der Festlegung der Aufnahmevoraussetzungen, des Bildungszieles, der Organisationsformen, des Unterrichtsausmaßes und der Pflichtgegenstände, der Unentgeltlichkeit des Unterrichtes und des Übertrittes von der Schule eines Landes in die Schule eines anderen Landes;
-  - c) in den Angelegenheiten des Öffentlichkeitsrechtes der privaten land- und forstwirtschaftlichen Berufs- und Fachschulen mit Ausnahme der unter Abs. 2 lit. b fallenden Schulen;
-  - d) hinsichtlich der Organisation und des Wirkungskreises von Beiräten, die in den Angelegenheiten des Abs. 1 an der Vollziehung der Länder mitwirken.
+- a) hinsichtlich der land- und forstwirtschaftlichen Berufsschulen: in den Angelegenheiten der Festlegung sowohl des Bildungszieles als auch von Pflichtgegenständen und der Unentgeltlichkeit des Unterrichtes sowie in den Angelegenheiten der Schulpflicht und des Übertrittes von der Schule eines Landes in die Schule eines anderen Landes;
+- b) hinsichtlich der land- und forstwirtschaftlichen Fachschulen: in den Angelegenheiten der Festlegung der Aufnahmevoraussetzungen, des Bildungszieles, der Organisationsformen, des Unterrichtsausmaßes und der Pflichtgegenstände, der Unentgeltlichkeit des Unterrichtes und des Übertrittes von der Schule eines Landes in die Schule eines anderen Landes;
+- c) in den Angelegenheiten des Öffentlichkeitsrechtes der privaten land- und forstwirtschaftlichen Berufs- und Fachschulen mit Ausnahme der unter Abs. 2 lit. b fallenden Schulen;
+- d) hinsichtlich der Organisation und des Wirkungskreises von Beiräten, die in den Angelegenheiten des Abs. 1 an der Vollziehung der Länder mitwirken.
 (5) Die Errichtung der im Abs. 2 unter den lit. c und g bezeichneten land- und forstwirtschaftlichen Fachschulen und Versuchsanstalten ist nur zulässig, wenn die Landesregierung des Landes, in dem die Fachschule beziehungsweise Versuchsanstalt ihren Sitz haben soll, der Errichtung zugestimmt hat. Diese Zustimmung ist nicht erforderlich, wenn es sich um die Errichtung einer land- und forstwirtschaftlichen Fachschule handelt, die mit einer Anstalt für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen zur Gewährleistung von lehrplanmäßig vorgesehenen Übungen organisatorisch verbunden werden soll.
 (6) Dem Bund steht die Befugnis zu, in den Angelegenheiten, die nach Abs. 3 und 4 in die Vollziehung der Länder fallen, die Einhaltung der von ihm erlassenen Vorschriften wahrzunehmen.
 (7) Die Bestimmungen des Art. 14 Abs. 5a, 6, 6a, 7, 7a und 9 gelten sinngemäß auch für die im ersten Satz des Abs. 1 bezeichneten Gebiete.
@@ -275,14 +275,14 @@ Artikel 15a. (1) Bund und Länder können untereinander Vereinbarungen über Ang
 (3) Die Grundsätze des völkerrechtlichen Vertragsrechtes sind auf Vereinbarungen im Sinne des Abs. 1 anzuwenden. Das Gleiche gilt auch für Vereinbarungen im Sinne des Abs. 2, soweit nicht durch übereinstimmende Verfassungsgesetze der betreffenden Länder anderes bestimmt ist.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"NOR40045743","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 16","id":"NOR40152500","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 16. (1) Die Länder können in Angelegenheiten, die in ihren selbständigen Wirkungsbereich fallen, Staatsverträge mit an Österreich angrenzenden Staaten oder deren Teilstaaten abschließen.
 (2) Der Landeshauptmann hat die Bundesregierung vor der Aufnahme von Verhandlungen über einen solchen Staatsvertrag zu unterrichten. Vor dessen Abschluss ist vom Landeshauptmann die Zustimmung der Bundesregierung einzuholen. Die Zustimmung gilt als erteilt, wenn die Bundesregierung nicht binnen acht Wochen von dem Tage, an dem das Ersuchen um Zustimmung beim Bundeskanzleramt eingelangt ist, dem Landeshauptmann mitgeteilt hat, dass die Zustimmung verweigert wird. Die Bevollmächtigung zur Aufnahme von Verhandlungen und der Abschluss des Staatsvertrages obliegen dem Bundespräsidenten auf Vorschlag der Landesregierung und mit Gegenzeichnung des Landeshauptmannes.
 (3) Auf Verlangen der Bundesregierung sind Staatsverträge nach Abs. 1 vom Land zu kündigen. Kommt ein Land dieser Verpflichtung nicht rechtzeitig nach, so geht die Zuständigkeit dazu auf den Bund über.
 (4) Die Länder sind verpflichtet, Maßnahmen zu treffen, die in ihrem selbständigen Wirkungsbereich zur Durchführung von Staatsverträgen erforderlich werden; kommt ein Land dieser Verpflichtung nicht rechtzeitig nach, so geht die Zuständigkeit zu solchen Maßnahmen, insbesondere zur Erlassung der notwendigen Gesetze, auf den Bund über. Eine gemäß dieser Bestimmung vom Bund getroffene Maßnahme, insbesondere ein solcherart erlassenes Gesetz oder eine solcherart erlassene Verordnung, tritt außer Kraft, sobald das Land die erforderlichen Maßnahmen getroffen hat.
-(5) Ebenso hat der Bund bei Durchführung völkerrechtlicher Verträge das Überwachungsrecht auch in solchen Angelegenheiten, die zum selbständigen Wirkungsbereich der Länder gehören. Hiebei stehen dem Bund die gleichen Rechte gegenüber den Ländern zu wie bei den Angelegenheiten der mittelbaren Bundesverwaltung (Art. 102).
-(6) (Anm.: aufgehoben durch BGBl. Nr. 1013/1994)
+(5) Ebenso hat der Bund bei Durchführung von Staatsverträgen das Überwachungsrecht auch in solchen Angelegenheiten, die zum selbständigen Wirkungsbereich der Länder gehören. Hiebei stehen dem Bund die gleichen Rechte gegenüber den Ländern zu wie bei den Angelegenheiten der mittelbaren Bundesverwaltung (Art. 102).
+(Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 1013/1994)
 
 ## Art. 17
 <!-- {"label":"Art. 17","id":"NOR40045744","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -775,13 +775,13 @@ Artikel 51d. (1) Die Mitwirkung des Nationalrates an der Haushaltsführung oblie
 (2) Weitere über Art. 51b Abs. 2 und 51c Abs. 3 hinausgehende Berichte sind dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuss des Nationalrates nach Maßgabe besonderer bundesgesetzlicher Vorschriften zu übermitteln.
 
 ## Art. 52
-<!-- {"label":"Art. 52","id":"NOR40094609","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 52","id":"NOR40152502","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 52. (1) Der Nationalrat und der Bundesrat sind befugt, die Geschäftsführung der Bundesregierung zu überprüfen, deren Mitglieder über alle Gegenstände der Vollziehung zu befragen und alle einschlägigen Auskünfte zu verlangen sowie ihren Wünschen über die Ausübung der Vollziehung in Entschließungen Ausdruck zu geben.
 (1a) Die zuständigen Ausschüsse des Nationalrates und des Bundesrates sind befugt, die Anwesenheit des Leiters eines gemäß Art. 20 Abs. 2 weisungsfreien Organs in den Sitzungen der Ausschüsse zu verlangen und diesen zu allen Gegenständen der Geschäftsführung zu befragen.
 (2) Kontrollrechte gemäß Abs. 1 bestehen gegenüber der Bundesregierung und ihren Mitgliedern auch in bezug auf Unternehmungen, an denen der Bund mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist und die der Kontrolle des Rechnungshofes unterliegen. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen gleichzuhalten. Dies gilt auch für Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
 (3) Jedes Mitglied des Nationalrates und des Bundesrates ist befugt, in den Sitzungen des Nationalrates oder des Bundesrates kurze mündliche Anfragen an die Mitglieder der Bundesregierung zu richten.
-(4) Die nähere Regelung hinsichtlich des Fragerechtes wird durch das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, sowie durch die Geschäftsordnung des Bundesrates getroffen.
+(4) Die nähere Regelung hinsichtlich des Fragerechtes wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates sowie durch die Geschäftsordnung des Bundesrates getroffen.
 
 ## Art. 52a
 <!-- {"label":"Art. 52a","id":"NOR40045776","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -851,11 +851,11 @@ Artikel 59a. (1) Dem öffentlich Bediensteten ist, wenn er sich um ein Mandat im
 (3) Kann ein öffentlich Bediensteter wegen der Ausübung seines Mandates an seinem bisherigen Arbeitsplatz nicht eingesetzt werden, so hat er Anspruch darauf, dass ihm eine zumutbar gleichwertige mit seiner Zustimmung auch eine nicht gleichwertige Tätigkeit zugewiesen wird. Die Dienstbezüge richten sich nach der vom Bediensteten tatsächlich ausgeübten Tätigkeit.
 
 ## Art. 59b
-<!-- {"label":"Art. 59b","id":"NOR12015876","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"Art. 59b","id":"NOR40152503","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 59b. (1) Zur Kontrolle der Bezüge von öffentlich Bediensteten, die zu Mitgliedern des Nationalrates oder des Bundesrates gewählt wurden, wird bei der Parlamentsdirektion eine Kommission eingerichtet. Der Kommission gehören an:
 - 1. je ein von jedem Präsidenten des Nationalrates namhaft gemachter Vertreter,
-- 2. zwei vom Präsidenten des Bundesrates mit Zustimmung der Vizepräsidenten namhaft gemachte Vertreter,
+- 2. zwei vom Vorsitzenden des Bundesrates mit Zustimmung seiner Stellvertreter namhaft gemachte Vertreter,
 - 3. zwei Vertreter der Länder,
 - 4. zwei Vertreter der Gemeinden und
 - 5. ein Mitglied, das früher ein richterliches Amt ausgeübt hat.
@@ -1061,10 +1061,10 @@ Artikel 80. (1) Den Oberbefehl über das Bundesheer führt der Bundespräsident.
 Artikel 81. Durch Bundesgesetz wird geregelt, inwieweit die Länder bei der Ergänzung, Verpflegung und Unterbringung des Heeres und der Beistellung seiner sonstigen Erfordernisse mitwirken.
 
 ## Art. 81a
-<!-- {"label":"Art. 81a","id":"NOR40045799","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 81a","id":"NOR40152504","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 **5. Schulbehörden des Bundes**
-Artikel 81a. (1) Die Verwaltung des Bundes auf dem Gebiet des Schulwesens und auf dem Gebiet des Erziehungswesens in den Angelegenheiten der Schülerheime ist vom zuständigen Bundesminister und - soweit es sich nicht um das Hochschul- und Kunstakademiewesen sowie um das land- und forstwirtschaftliche Schulwesen und das land- und forstwirtschaftliche Erziehungswesen in den Angelegenheiten der Schülerheime handelt - von den dem zuständigen Bundesminister unterstehenden Schulbehörden des Bundes zu besorgen. Zur Führung von Verzeichnissen der Schulpflichtigen können im übertragenen Wirkungsbereich des Bundes die Gemeinden herangezogen werden.
+Artikel 81a. (1) Die Verwaltung des Bundes auf dem Gebiet des Schulwesens und auf dem Gebiet des Erziehungswesens in den Angelegenheiten der Schülerheime ist vom zuständigen Bundesminister und - soweit es sich nicht um das Universitäts- und Hochschulwesen sowie um das land- und forstwirtschaftliche Schulwesen und das land- und forstwirtschaftliche Erziehungswesen in den Angelegenheiten der Schülerheime handelt - von den dem zuständigen Bundesminister unterstehenden Schulbehörden des Bundes zu besorgen. Zur Führung von Verzeichnissen der Schulpflichtigen können im übertragenen Wirkungsbereich des Bundes die Gemeinden herangezogen werden.
 (2) Für den Bereich jedes Landes ist eine als Landesschulrat und für den Bereich jedes politischen Bezirkes eine als Bezirksschulrat zu bezeichnende Schulbehörde einzurichten. Im Land Wien hat der Landesschulrat auch die Aufgaben des Bezirksschulrates zu besorgen und die Bezeichnung Stadtschulrat für Wien zu führen. Der sachliche Wirkungsbereich der Landes- und Bezirksschulräte ist durch Bundesgesetz zu regeln.
 (3) Für die durch Gesetz zu regelnde Einrichtung der Schulbehörden des Bundes gelten folgende Richtlinien:
   - a) Im Rahmen der Schulbehörden des Bundes sind Kollegien einzurichten. Die stimmberechtigten Mitglieder der Kollegien der Landesschulräte sind nach dem Stärkeverhältnis der Parteien im Landtag, die stimmberechtigten Mitglieder der Kollegien der Bezirksschulräte nach dem Verhältnis der für die im Landtag vertretenen Parteien bei der letzten Landtagswahl im Bezirk abgegebenen Stimmen zu bestellen. Die Bestellung aller oder eines Teiles der Mitglieder der Kollegien durch den Landtag ist zulässig.
@@ -1503,7 +1503,7 @@ Artikel 126d. (1) Der Rechnungshof erstattet dem Nationalrat über seine Tätigk
 (2) Für die Verhandlung der Berichte des Rechnungshofes wird im Nationalrat ein ständiger Ausschuss eingesetzt. Bei der Einsetzung ist der Grundsatz der Verhältniswahl einzuhalten.
 
 ## Art. 127
-<!-- {"label":"Art. 127","id":"NOR40110999","since":"2009-10-20","amended_by":"BGBl. I Nr. 106/2009"} -->
+<!-- {"label":"Art. 127","id":"NOR40152543","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 127. (1) Der Rechnungshof hat die in den selbständigen Wirkungsbereich der Länder fallende Gebarung sowie die Gebarung von Stiftungen, Fonds und Anstalten zu überprüfen, die von Organen eines Landes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen eines Landes bestellt sind. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken; sie umfasst jedoch nicht die für die Gebarung maßgebenden Beschlüsse der verfassungsmäßig zuständigen Vertretungskörper.
 (2) Die Landesregierungen haben alljährlich die Voranschläge und Rechnungsabschlüsse dem Rechnungshof zu übermitteln.
@@ -1512,7 +1512,7 @@ Artikel 127. (1) Der Rechnungshof hat die in den selbständigen Wirkungsbereich 
 (5) Das Ergebnis seiner Überprüfung gibt der Rechnungshof der betreffenden Landesregierung bekannt. Diese hat hiezu Stellung zu nehmen und die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten dem Rechnungshof mitzuteilen.
 (6) Der Rechnungshof erstattet dem Landtag über seine Tätigkeit im vorausgegangenen Jahr, die sich auf das betreffende Land bezieht, spätestens bis 31. Dezember jeden Jahres Bericht. Überdies kann der Rechnungshof über einzelne Wahrnehmungen jederzeit an den Landtag berichten. Der Rechnungshof hat jeden Bericht gleichzeitig mit der Vorlage an den Landtag der Landesregierung sowie der Bundesregierung mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an den Landtag zu veröffentlichen.
 (7) Der Rechnungshof hat auf Beschluss des Landtages oder auf Verlangen einer durch Landesverfassungsgesetz zu bestimmenden Anzahl von Mitgliedern eines Landtages, die ein Drittel nicht übersteigen darf, in seinen Wirkungsbereich fallende besondere Akte der Gebarungsprüfung durchzuführen. Solange der Rechnungshof auf Grund eines solchen Antrages dem Landtag noch keinen Bericht erstattet hat, darf ein weiterer derartiger Antrag nicht gestellt werden. Desgleichen hat der Rechnungshof auf begründetes Ersuchen der Landesregierung solche Akte durchzuführen und das Ergebnis der ersuchenden Stelle mitzuteilen.
-(8) Die Bestimmungen dieses Artikels gelten auch für die Überprüfung der Gebarung der Stadt Wien, wobei an die Stelle des Landtages der Gemeinderat und an Stelle der Landesregierung der Stadtsenat tritt.
+(8) Die Bestimmungen dieses Artikels gelten auch für die Überprüfung der Gebarung der Stadt Wien, wobei an die Stelle des Landtages der Gemeinderat und an die Stelle der Landesregierung der Stadtsenat tritt.
 
 ## Art. 127a
 <!-- {"label":"Art. 127a","id":"NOR40123315","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
@@ -1788,14 +1788,14 @@ Artikel 146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes nac
 (2) Die Exekution der übrigen Erkenntnisse des Verfassungsgerichtshofes liegt dem Bundespräsidenten ob. Sie ist nach dessen Weisungen durch die nach seinem Ermessen hiezu beauftragten Organe des Bundes oder der Länder einschließlich des Bundesheeres durchzuführen. Der Antrag auf Exekution solcher Erkenntnisse ist vom Verfassungsgerichtshof beim Bundespräsidenten zu stellen. Die erwähnten Weisungen des Bundespräsidenten bedürfen, wenn es sich um Exekutionen gegen den Bund oder gegen Bundesorgane handelt, keiner Gegenzeichnung nach Art. 67.
 
 ## Art. 147
-<!-- {"label":"Art. 147","id":"NOR40139707","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 147","id":"NOR40152550","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
 (2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder und Ersatzmitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren eines rechtswissenschaftlichen Faches an einer Universität zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Vorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte des Dienststandes, die zu Mitgliedern oder Ersatzmitgliedern ernannt werden, sind unter Entfall ihrer Bezüge außer Dienst zu stellen. Dies gilt nicht für zum Ersatzmitglied ernannte Verwaltungsbeamte, die von allen weisungsgebundenen Tätigkeiten befreit worden sind, für die Dauer dieser Befreiung.
 (3) Die Mitglieder und die Ersatzmitglieder des Verfassungsgerichtshofes müssen das Studium der Rechtswissenschaften oder die rechts- und staatswissenschaftlichen Studien abgeschlossen haben und über eine zehnjährige juristische Berufserfahrung verfügen.
 (4) Dem Verfassungsgerichtshof können Mitglieder der Bundesregierung, einer Landesregierung, eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments nicht angehören; für Mitglieder eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, die auf eine bestimmte Gesetzgebungs- oder Funktionsperiode gewählt wurden, dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort. Endlich können dem Verfassungsgerichtshof Personen nicht angehören, die Angestellte oder sonstige Funktionäre einer politischen Partei sind.
 (5) Zum Präsidenten oder Vizepräsidenten des Verfassungsgerichtshofes kann nicht ernannt werden, wer eine der im Abs. 4 bezeichneten Funktionen in den letzten fünf Jahren ausgeübt hat.
-(6) Auf die Mitglieder und die Ersatzmitglieder des Verfassungsgerichtshofes finden Art. 87 Abs. 1 und 2 und Art. 88 Abs. 2 Anwendung; die näheren Bestimmungen werden in dem gemäß Art. 148 ergehenden Bundesgesetz geregelt. Als Altersgrenze, nach deren Erreichung ihr Amt endet, wird der 31. Dezember des Jahres bestimmt, in dem der Richter das siebzigste Lebensjahr vollendet hat.
+(6) Auf die Mitglieder und die Ersatzmitglieder des Verfassungsgerichtshofes finden Art. 87 Abs. 1 und 2 und Art. 88 Abs. 2 Anwendung; die näheren Bestimmungen werden in dem gemäß Art. 148 ergehenden Bundesgesetz geregelt. Als Altersgrenze, nach deren Erreichung ihr Amt endet, wird der 31. Dezember des Jahres bestimmt, in dem das Mitglied oder das Ersatzmitglied das siebzigste Lebensjahr vollendet hat.
 (7) Wenn ein Mitglied oder Ersatzmitglied drei aufeinanderfolgenden Einladungen zu einer Verhandlung des Verfassungsgerichtshofes ohne genügende Entschuldigung keine Folge geleistet hat, so hat dies nach seiner Anhörung der Verfassungsgerichtshof festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft oder der Eigenschaft als Ersatzmitglied zur Folge.
 
 ## Art. 148
@@ -1842,9 +1842,9 @@ Artikel 148d. (1) Die Volksanwaltschaft hat dem Nationalrat und dem Bundesrat j�
 Artikel 148e. Auf Antrag der Volksanwaltschaft erkennt der Verfassungsgerichtshof über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde.
 
 ## Art. 148f
-<!-- {"label":"Art. 148f","id":"NOR40045864","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 148f","id":"NOR40152551","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
-Artikel 148f. Entstehen zwischen der Volksanwaltschaft und der Bundesregierung oder einem Bundesminister Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, so entscheidet auf Antrag der Bundesregierung oder der Volksanwaltschaft der Verfassungsgerichtshof in nichtöffentlicher Verhandlung.
+Artikel 148f. Entstehen zwischen der Volksanwaltschaft und der Bundesregierung oder einem Bundesminister Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, so entscheidet auf Antrag der Bundesregierung oder der Volksanwaltschaft der Verfassungsgerichtshof.
 
 ## Art. 148g
 <!-- {"label":"Art. 148g","id":"NOR40135024","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
@@ -1896,7 +1896,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40153296","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"Art. 151","id":"NOR40153297","since":"2013-08-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
