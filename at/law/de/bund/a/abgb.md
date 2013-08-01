@@ -763,11 +763,13 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (2) Das Anhörungsrecht eines im Abs. 1 genannten Berechtigten entfällt, wenn er als gesetzlicher Vertreter des Wahlkindes den Annahmevertrag geschlossen hat; ferner, wenn er nicht oder nur mit unverhältnismäßigen Schwierigkeiten gehört werden könnte.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40146809","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 197","id":"NOR40154952","since":"2013-08-01","amended_by":"BGBl. I Nr. 179/2013"} -->
 
 **Wirkungen**
 § 197. (1) Zwischen dem Annehmenden und dessen Nachkommen einerseits und dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen andererseits entstehen mit diesem Zeitpunkt die gleichen Rechte, wie sie durch die Abstammung begründet werden.
-(2) Wird das Wahlkind durch Ehegatten als Wahleltern angenommen, so erlöschen mit den im § 198 bestimmten Ausnahmen die nicht bloß in der Verwandtschaft an sich (§ 40) bestehenden familienrechtlichen Beziehungen zwischen den leiblichen Eltern und deren Verwandten einerseits und dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen andererseits mit diesem Zeitpunkt. Wird das Wahlkind nur durch einen Wahlvater (eine Wahlmutter) angenommen, so erlöschen diese Beziehungen lediglich hinsichtlich des leiblichen Vaters (der leiblichen Mutter) und dessen (deren) Verwandten; insoweit danach diese Beziehungen aufrecht bleiben würden, hat das Gericht, wenn der in Frage kommende Elternteil darin eingewilligt hat, das Erlöschen diesem Elternteil gegenüber auszusprechen; das Erlöschen wirkt vom Zeitpunkt der Abgabe der Einwilligungserklärung, frühestens jedoch vom Zeitpunkt des Wirksamwerdens der Annahme.
+(2) Wird das Wahlkind durch Ehegatten als Wahleltern angenommen, so erlöschen mit den in § 198 bestimmten Ausnahmen die nicht bloß in der Verwandtschaft an sich (§ 40) bestehenden familienrechtlichen Beziehungen zwischen den leiblichen Eltern und deren Verwandten einerseits und dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen andererseits mit diesem Zeitpunkt.
+(3) Wird das Wahlkind nur durch einen Wahlvater (eine Wahlmutter) angenommen, so erlöschen die familienrechtlichen Beziehungen nach Maßgabe des Abs. 2 zum leiblichen Vater (zur leiblichen Mutter) und zu dessen (deren) Verwandten. Dem nicht verdrängten leiblichen Elternteil gegenüber hat das Gericht das Erlöschen auszusprechen, wenn dieser dem zustimmt. Das Erlöschen wirkt vom Zeitpunkt der Abgabe der Zustimmungserklärung an, frühestens jedoch vom Zeitpunkt des Wirksamwerdens der Annahme an.
+(4) Nimmt ein Ehegatte, ein eingetragener Partner oder ein Lebensgefährte das Kind seines Ehegatten, eingetragenen Partners oder Lebensgefährten an, so erlöschen die familienrechtlichen Beziehungen nach Maßgabe des Abs. 2 lediglich zum anderen Elternteil und zu dessen Verwandten.
 
 ## § 198
 <!-- {"label":"§ 198","id":"NOR40146810","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -777,10 +779,11 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (3) Die nach den Abs. 1 und 2 aufrecht bleibenden Pflichten stehen jedoch den durch die Annahme begründeten gleichen Pflichten im Range nach.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40146811","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 199","id":"NOR40154953","since":"2013-08-01","amended_by":"BGBl. I Nr. 179/2013"} -->
 
 § 199. (1) Die im Erbrecht begründeten Rechte zwischen den leiblichen Eltern und deren Verwandten einerseits und dem Wahlkind und dessen im Zeitpunkt des Wirksamwerdens der Annahme minderjährigen Nachkommen andererseits bleiben aufrecht.
-(2) Bei der gesetzlichen Erbfolge in das Vermögen des Wahlkindes in der zweiten Linie gehen die Wahleltern und deren Nachkommen einerseits den leiblichen Eltern und deren Nachkommen andererseits vor; ist das Wahlkind nur durch einen Wahlvater (eine Wahlmutter) angenommen worden und sind sowohl der Wahlvater (die Wahlmutter) oder dessen (deren) Nachkommen als auch die leibliche Mutter (der Vater) oder deren (dessen) Nachkommen vorhanden, so fällt der Nachlass je zur Hälfte auf den Stamm des Wahlvaters (der Wahlmutter) und den der leiblichen Mutter (des Vaters).
+(2) Bei der gesetzlichen Erbfolge in das Vermögen des Wahlkindes in der zweiten Linie gehen die Wahleltern und deren Nachkommen einerseits den leiblichen Eltern und deren Nachkommen andererseits vor.
+(3) Ist das Wahlkind nur durch eine Person angenommen worden und sind sowohl diese Person oder deren Nachkommen als auch der nicht verdrängte leibliche Elternteil oder dessen Nachkommen vorhanden, so fällt der Nachlass – ungeachtet eines allfälligen Erlöschens der familienrechtlichen Beziehungen nach § 197 Abs. 3 zweiter Satz – je zur Hälfte auf den Stamm der annehmenden Person und des nicht verdrängten leiblichen Elternteils.
 
 ## § 200
 <!-- {"label":"§ 200","id":"NOR40146812","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -796,12 +799,12 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (3) Einem Dritten, der im Vertrauen auf die Gültigkeit der Annahme an Kindesstatt vor dem Widerruf Rechte erworben hat, kann nicht eingewendet werden, dass die Bewilligung widerrufen worden ist. Zum Nachteil eines der Vertragsteile, der den Widerrufsgrund bei Abschließung des Annahmevertrages nicht gekannt hat, kann ein Dritter nicht die Wirkungen des Widerrufes beanspruchen.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40146816","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 201","id":"NOR40154954","since":"2013-08-01","amended_by":"BGBl. I Nr. 179/2013"} -->
 
 § 201. (1) Die Wahlkindschaft ist vom Gericht aufzuheben:
 - 1. wenn die Erklärung eines Vertragsteiles oder eines Zustimmungsberechtigten durch List oder ungerechte und gegründete Furcht veranlasst worden ist und der Betroffene die Aufhebung binnen Jahresfrist nach Entdeckung der Täuschung oder Wegfall der Zwangslage beantragt;
 - 2. von Amts wegen, wenn die Aufrechterhaltung der Wahlkindschaft das Wohl des nicht eigenberechtigten Wahlkindes ernstlich gefährden würde;
-- 3. auf Antrag des Wahlkindes, wenn die Aufhebung nach Auflösung oder Nichtigerklärung der Ehe der Wahleltern oder nach dem Tode des Wahlvaters (der Wahlmutter) dem Wohle des Wahlkindes dient und nicht einem gerechtfertigten Anliegen des (der) von der Aufhebung betroffenen, wenn auch bereits verstorbenen Wahlvaters (Wahlmutter) widerspricht;
+- 3. auf Antrag des Wahlkindes, wenn die Aufhebung nach Auflösung oder Nichtigerklärung der Ehe der Wahleltern oder des leiblichen Elternteils mit dem Wahlelternteil oder nach Auflösung oder Nichtigerklärung der eingetragenen Partnerschaft des leiblichen Elternteils mit dem Wahlelternteil oder nach dem Tode des Wahlvaters (der Wahlmutter) dem Wohle des Wahlkindes dient und nicht einem gerechtfertigten Anliegen des (der) von der Aufhebung betroffenen, wenn auch bereits verstorbenen Wahlvaters (Wahlmutter) widerspricht;
 - 4. wenn der Wahlvater (die Wahlmutter) und das eigenberechtigte Wahlkind die Aufhebung beantragen.
 (2) Besteht die Wahlkindschaft gegenüber einem Wahlvater und einer Wahlmutter, so darf die Aufhebung im Sinne des Abs. 1 nur beiden gegenüber bewilligt werden; die Aufhebung gegenüber einem von ihnen allein ist nur im Falle der Auflösung oder Nichtigerklärung ihrer Ehe zulässig.
 
