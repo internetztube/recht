@@ -1333,6 +1333,24 @@ Dauer des Urheberrechtes.
 (2) Mit seiner Vollziehung ist der Bundesminister für Justiz betraut, hinsichtlich des § 90a Abs. 1 bis 4 jedoch im Einvernehmen dem Bundesminister für Finanzen.
 (3) Auf Grund dieses Bundesgesetzes können Verordnungen von dem auf seine Kundmachung folgenden Tag an erlassen werden; doch treten sie frühestens mit diesem Gesetz in Kraft.
 
+## § 115
+<!-- {"label":"§ 115","id":"NOR40153687","since":"2013-08-01","amended_by":"BGBl. I Nr. 150/2013"} -->
+
+**Verhältnis zum Recht der Europäischen Union**
+§ 115. Mit § 60 Abs. 2, § 67 Abs. 1 sowie § 76 Abs. 5 und 7 bis 9 und § 116 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 wird die Richtlinie 2011/77/EU zur Änderung der Richtlinie 2006/116/EG über die Schutzdauer des Urheberrechts und bestimmter verwandter Schutzrechte (kodifizierte Fassung) umgesetzt.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR40153688","since":"2013-08-01","amended_by":"BGBl. I Nr. 150/2013"} -->
+
+**Inkrafttreten von Novellen**
+§ 116. (1) §§ 60, 67 Abs. 1 und 1a, § 76 Abs. 5 und 7 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 treten mit 1. November 2013 in Kraft.
+(2) § 60 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 gilt für Werkverbindungen, wenn zumindest eines der verbundenen Werke am 1. November 2013 in zumindest einem Mitgliedstaat des Europäischen Wirtschaftsraums noch geschützt ist.
+(3) Hat der Urheber (§ 10 Abs. 2 UrhG) vor dem 1. November 2013 ein Werknutzungsrecht begründet, eine Werknutzungsbewilligung erteilt oder über einen gesetzlichen Vergütungsanspruch verfügt, so erstreckt sich diese Verfügung im Zweifel nicht auf den Zeitraum der durch dieses Bundesgesetz bewirkten Verlängerung der Schutzfristen; wer jedoch ein Werknutzungsrecht oder eine Werknutzungsbewilligung gegen Entgelt erworben hat, bleibt gegen Zahlung einer angemessenen Vergütung zur Werknutzung auch während dieser Verlängerung berechtigt.
+(4) Soweit der Schutz von Werken, für die die Schutzfrist nach den bisher geltenden Bestimmungen schon abgelaufen war, nach Abs. 2 wiederauflebt, dürfen vor dem 1. November 2011 bereits begonnene Vervielfältigungen solcher Werke auch nach dem 31. Oktober 2013 vollendet und diese Vervielfältigungen sowie vor dem 1. November 2011 bereits vorhandene Vervielfältigungsstücke auch nach dem 31. Oktober 2013 verbreitet werden. Ferner kann derjenige, der eine Werknutzungsbewilligung über die Benutzung eines mit einem gemeinfreien Werk verbundenen Werkes vor dem 1. November 2013 entgeltlich erworben hat, die Nutzung des vormals gemeinfreien Werkes, dessen Schutz wiederauflebt, nach dem 1. November 2013 zu angemessenen Bedingungen verlangen.
+(5) § 67 Abs. 1 sowie § 76 Abs. 5 und 7 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 gelten für Darbietungen und Schallträger, für die am 1. November 2013 die Schutzfrist nach den bisher geltenden Bestimmungen noch nicht abgelaufen ist.
+(6) Hat eine im § 66 Abs. 1 bezeichnete Person ihre ausschließlichen Rechte dem Hersteller vor dem 1. November 2013 eingeräumt, so erstreckt sich diese Verfügung im Zweifel auf den Zeitraum der durch das Bundesgesetz BGBl. I Nr. 150/2013 bewirkten Verlängerung der Schutzfrist. Im Übrigen ist Abs. 3 sinngemäß anzuwenden.
+(7) Die Verlängerung der Schutzdauer durch das Bundesgesetz BGBl. I Nr. 150/2013 rechtfertigt weder eine Erhöhung der Tarife der Verwertungsgesellschaften für die Vergütungen nach § 42b in Verbindung mit § 76 Abs. 4 oder nach § 76 Abs. 3 noch eine Änderung der Verteilung der Einnahmen aus diesen Vergütungen zwischen verschiedenen Rechteinhabergruppen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40078178","since":"2006-06-22"} -->
 
