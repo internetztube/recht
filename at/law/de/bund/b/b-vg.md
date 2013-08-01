@@ -1914,7 +1914,7 @@ Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassung
 (10) Art. 87 Abs. 3 und Art. 88a in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 506/1994 treten mit 1. Juli 1994 in Kraft.
 (11) Für das Inkrafttreten durch das Bundesverfassungsgesetz BGBl. Nr. 1013/1994 neu gefasster oder eingefügter Bestimmungen, für das Außerkrafttreten durch dasselbe Bundesverfassungsgesetz aufgehobener Bestimmungen dieses Bundesverfassungsgesetzes sowie für den Übergang zur neuen Rechtslage gilt folgendes:
 - 1. Der Gesetzestitel, Art. 21 Abs. 6 und 7, Art. 56 Abs. 2 und 4, Art. 122 Abs. 3 bis 5, Art. 123 Abs. 2, Art. 123a Abs. 1, Art. 124, Art. 147 Abs. 2 zweiter Satz sowie Art. 150 Abs. 2 treten mit 1. Jänner 1995 in Kraft.
-- 2. Die Überschrift des Ersten Hauptstückes, die Überschrift des Abschnitts A im Ersten Hauptstück, Art. 10 Abs. 1 Z 18, Art. 16 Abs. 4, Abschnitt B des Ersten Hauptstückes, Art. 30 Abs. 3, Art. 59, Art. 73 Abs. 2, Art. 117 Abs. 2, Art. 141 Abs. 1 und 2, Art. 142 Abs. 2 lit. c und Bezeichnungen der nunmehrigen lit. d bis i sowie Art. 142 Abs. 3 bis 5 treten zugleich mit dem Staatsvertrag über den Beitritt der Republik Österreich zur Europäischen Union *1) in Kraft.
+- 2. Die Überschrift des Ersten Hauptstückes, die Überschrift des Abschnitts A im Ersten Hauptstück, Art. 10 Abs. 1 Z 18, Art. 16 Abs. 4, Abschnitt B des Ersten Hauptstückes, Art. 30 Abs. 3, Art. 59, Art. 73 Abs. 2, Art. 117 Abs. 2, Art. 141 Abs. 1 und 2, Art. 142 Abs. 2 lit. c und Bezeichnungen der nunmehrigen lit. d bis i sowie Art. 142 Abs. 3 bis 5 treten zugleich mit dem Staatsvertrag über den Beitritt der Republik Österreich zur Europäischen Union in Kraft.
 - 3. Zugleich mit dem Inkrafttreten der in Z 2 genannten Bestimmungen treten Art. 10 Abs. 4 bis 6 und Art. 16 Abs. 6 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 276/1992 außer Kraft.
 - 4. Art. 122 Abs. 1 und Art. 127b treten mit 1. Jänner 1997 in Kraft. Sie gelten für dem 31. Dezember 1994 nachfolgende Gebarungsvorgänge.
 - 5. Solange die Vertreter Österreichs im Europäischen Parlament nicht auf Grund einer allgemeinen Wahl gewählt sind, werden sie vom Nationalrat aus dem Kreis der Mitglieder der Bundesversammlung entsendet. Diese Entsendung erfolgt auf Grund von Vorschlägen der im Nationalrat vertretenen Parteien nach Maßgabe ihrer Stärke gemäß dem Grundsatz der Verhältniswahl. Für die Dauer der Entsendung können Mitglieder des Nationalrates und des Bundesrates gleichzeitig Mitglieder des Europäischen Parlamentes sein. Im Übrigen gilt Art. 23b Abs. 1 und 2 sinngemäß. Wenn ein in das Europäische Parlament entsendetes Mitglied des Nationalrates auf sein Mandat als Mitglied des Nationalrates verzichtet, dann gilt Art. 56 Abs. 2 und 3.
@@ -2008,8 +2008,6 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 - 4. Art. 94 Abs. 2 mit 1. Jänner 2014;
 - 5. Art. 89 Abs. 2 bis 4, Art. 139 Abs. 1, 1a, 1b, 3 letzter Satz, 4 und 7 und Art. 140 Abs. 1, 1a, 1b, 3 letzter Satz, 4 und 8 mit 1. Jänner 2015.
 (55) Art. 6 Abs. 4, Art. 10 Abs. 1 Z 1, Art. 130 Abs. 5 und Art. 141 Abs. 1 lit. g in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
-___________________________
-*1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 152
 <!-- {"label":"Art. 152","id":"NOR12013625","since":"1991-11-01","amended_by":"BGBl. Nr. 565/1991"} -->
