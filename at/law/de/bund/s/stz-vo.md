@@ -13,12 +13,12 @@ language_status: "official"
 # Sicherheitstechnische Zentren
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12115246","since":"1999-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40153543","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **1. Abschnitt**
 **Sicherheitstechnische Zentren**
 **Fachliche Leitung und weitere Sicherheitsfachkräfte**
-§ 1. (1) Die fachliche Leitung des sicherheitstechnischen Zentrums muß einer Sicherheitsfachkraft im Sinne des § 74 Abs. 1 ASchG übertragen werden, die die sicherheitstechnische Betreuung im Ausmaß der wöchentlichen Normalarbeitszeit, mindestens aber im Ausmaß von regelmäßig 38 Stunden wöchentlich, ausübt.
+§ 1. (1) Die fachliche Leitung des sicherheitstechnischen Zentrums muß einer Sicherheitsfachkraft im Sinne des § 74 Abs. 1 ASchG übertragen werden, die die sicherheitstechnische Betreuung hauptberuflich, mindestens aber im Ausmaß von regelmäßig 20 Stunden wöchentlich, ausübt.
 (2) Im sicherheitstechnischen Zentrum müssen weitere Sicherheitsfachkräfte im Sinne des § 74 Abs. 1 ASchG beschäftigt werden, sodaß das Zentrum eine regelmäßige sicherheitstechnische Betreuung im Ausmaß von mindestens 70 Stunden wöchentlich ausüben kann, wobei auf dieses Ausmaß nur die Einsatzzeit von Sicherheitsfachkräften anzurechnen ist, die regelmäßig mindestens acht Stunden wöchentlich beschäftigt werden.
 (3) Zur sicherheitstechnischen Betreuung im Sinne des Abs. 1 zählen die Beratung von Arbeitgebern, Arbeitnehmern, Sicherheitsvertrauenspersonen und Belegschaftsorganen auf dem Gebiet der Arbeitssicherheit und der menschengerechten Arbeitsgestaltung, die Unterstützung der Arbeitgeber bei der Erfüllung ihrer Pflichten auf diesem Gebiet sowie die für die fachliche Leitung des Zentrums notwendigen Koordinations- und Leitungstätigkeiten.
 
