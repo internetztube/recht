@@ -199,26 +199,26 @@ nachweist.
 (8) Sind die Voraussetzungen gemäß Abs. 1 bis 5 nicht erfüllt, ist zur Erlangung eines Zeugnisses gemäß § 11 die Absolvierung einer Ausbildung und erfolgreiche Ablegung einer Prüfung nach dieser Verordnung erforderlich.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40140559","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40153517","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Melde- und Auskunftspflichten**
-§ 13. (1) Die Ausbildungseinrichtung hat dem Bundesministerium für Wirtschaft und Arbeit unverzüglich zu melden:
+§ 13. (1) Die Ausbildungseinrichtung hat dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz unverzüglich zu melden:
 - 1. jede Änderung des Ausbildungsplans und der Prüfungsordnung,
 - 2. jede Änderung der Ausbildungsleitung,
 - 3. jede wesentliche Änderung der Voraussetzungen gemäß § 9 Abs. 2 und 3.
-(2) Den in Abs. 1 genannten zuständigen Bundesministerien ist jeder Prüfungstermin zeitgerecht zu melden. Sie sind berechtigt, jeweils eine/n Vertreter/in zu den Prüfungen zu entsenden.
-(3) Den in Abs. 1 genannten Bundesministerien sind bis 31. Jänner des Folgejahres über die im abgelaufenen Kalenderjahr durchgeführten Ausbildungen und Prüfungen, getrennt nach Arten der Fachkenntnisse im Sinn dieser Verordnung, folgende Daten bekannt zu geben:
+(2) Dem in Abs. 1 genannten Bundesministerium ist jeder Prüfungstermin zeitgerecht zu melden. Es ist berechtigt, eine/n Vertreter/in zu den Prüfungen zu entsenden.
+(3) Dem in Abs. 1 genannten Bundesministerium sind bis 31. Jänner des Folgejahres über die im abgelaufenen Kalenderjahr durchgeführten Ausbildungen und Prüfungen, getrennt nach Arten der Fachkenntnisse im Sinn dieser Verordnung, folgende Daten bekannt zu geben:
 - 1. Anzahl der Ausbildungsveranstaltungen,
 - 2. Anzahl der männlichen und Anzahl der weiblichen Ausbildungsteilnehmer/innen,
 - 3. Anzahl der ausgestellten Zeugnisse gemäß § 11 Abs. 1 Z 1,
 - 4. soweit es sich um eine Ausbildungseinrichtung gemäß § 12 Abs. 1 handelt, weiters die Anzahl der ausgestellten Zeugnisse gemäß § 11 Abs. 1 Z 2.
-(4) Auf Verlangen der in Abs. 1 genannten Bundesministerien sind die in der Ausbildung verwendeten Lehrmittel, insbesondere Skripten und Unterlagen zum Selbststudium, und das Prüfungsprotokoll zur Einsichtnahme zu übermitteln.
+(4) Auf Verlangen des in Abs. 1 genannten Bundesministeriums sind die in der Ausbildung verwendeten Lehrmittel, insbesondere Skripten und Unterlagen zum Selbststudium, und das Prüfungsprotokoll zur Einsichtnahme zu übermitteln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40140560","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40153518","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Ermächtigung von Ausbildungseinrichtungen**
-§ 14. (1) Auf Antrag des Betreibers/der Betreiberin der Ausbildungseinrichtung hat der Bundesminister für Wirtschaft und Arbeit die Ermächtigung zur Ausstellung von Zeugnissen gemäß § 63 Abs. 1 ASchG zu erteilen, wenn
+§ 14. (1) Auf Antrag des Betreibers/der Betreiberin der Ausbildungseinrichtung hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz die Ermächtigung zur Ausstellung von Zeugnissen gemäß § 63 Abs. 1 ASchG zu erteilen, wenn
 - 1. die vorgesehene Ausbildung §§ 5 bis 8 sowie dem Anhang entspricht,
 - 2. die notwendigen Voraussetzungen gemäß §§ 9f vorliegen und
 - 3. die vorgesehenen Prüfungen und Zeugnisse §§ 10 und 11, bei einer als öffentlich-rechtlichen Körperschaft eingerichteten Ausbildungseinrichtung weiters § 12 Abs. 1 bis 4, entsprechen.

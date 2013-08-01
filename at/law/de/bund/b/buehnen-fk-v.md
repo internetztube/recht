@@ -78,7 +78,7 @@ Unterrichtseinheiten umfassen:
 (7) Als einschlägig im Sinne des Abs. 2 und 4 gilt eine Tätigkeit im Rahmen der bühnentechnischen oder beleuchtungstechnischen Umsetzung von Inszenierungen in Theaterbetrieben, sonstigen örtlich gebundenen Veranstaltungsstätten oder Produktionsstätten für Hörfunk- oder Fernsehaufnahmen, die über bühnentechnische oder beleuchtungstechnische Einrichtungen im Sinne dieser Verordnung verfügen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40044750","since":"2003-10-01"} -->
+<!-- {"label":"§ 4","id":"NOR40153529","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Prüfungen**
 § 4. (1) Die Ausbildungseinrichtung hat Prüfungen durchzuführen. Sie darf zu den Prüfungen nur Personen zulassen, die eine von ihr durchgeführte Ausbildung gemäß §§ 2 und 3 absolviert haben.
@@ -91,13 +91,13 @@ Unterrichtseinheiten umfassen:
 - 3. Datum und Ort der Prüfung,
 - 4. Vor- und Zuname sowie Geburtsdaten der geprüften Person,
 - 5. Ergebnisse der schriftlichen, praktischen und, wird eine solche durchgeführt, mündlichen Prüfung.
-(6) Das Prüfungsprotokoll ist von den Mitgliedern der Prüfungskommission zu unterfertigen und von der Ausbildungseinrichtung mindestens 40 Jahre aufzubewahren. Das Prüfungsprotokoll ist auf Verlangen dem Bundesministerium für Wirtschaft und Arbeit vorzulegen.
+(6) Das Prüfungsprotokoll ist von den Mitgliedern der Prüfungskommission zu unterfertigen und von der Ausbildungseinrichtung mindestens 40 Jahre aufzubewahren. Das Prüfungsprotokoll ist auf Verlangen dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40044751","since":"2003-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40153530","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Zeugnisse zum Nachweis der Fachkenntnisse**
-§ 5. (1) Ausbildungseinrichtungen dürfen Zeugnisse zum Nachweis der jeweiligen Fachkenntnisse nur ausstellen, wenn sie dazu vom Bundesminister für Wirtschaft und Arbeit gemäß § 8 ermächtigt wurden,
+§ 5. (1) Ausbildungseinrichtungen dürfen Zeugnisse zum Nachweis der jeweiligen Fachkenntnisse nur ausstellen, wenn sie dazu vom Bundesminister für Arbeit, Soziales und Konsumentenschutz gemäß § 8 ermächtigt wurden,
 1. nach Durchführung einer den §§ 2 und 3 entsprechenden Ausbildung und erfolgreicher Ablegung einer Prüfung gemäß § 4 oder 2. auf Grund einer entsprechenden Ausbildung im Ausland gemäß § 6.
 (2) Wird die Prüfung in Form von Teilprüfungen abgelegt, darf erst nach erfolgreicher Absolvierung aller Teilprüfungen ein Abschlusszeugnis ausgestellt werden.
 (3) Abweichend von Abs. 1 Z 1 darf die Ausbildungseinrichtung ein Zeugnis an eine Person ausstellen, die den erfolgreichen Abschluss einer vergleichbaren Ausbildung nachweisen kann, die nicht zur Gänze den zur Erlangung des Nachweises der Fachkenntnisse
@@ -105,10 +105,10 @@ Unterrichtseinheiten umfassen:
 - 2. in § 2 Abs. 3 und 5 für beleuchtungstechnische Vorbereitungs- und Organisationsarbeiten
 angeführten Ausbildungsinhalten entspricht, nachdem diese Person über die nicht oder nicht ausreichend vermittelten Ausbildungsinhalte eine Zusatzprüfung erfolgreich abgelegt hat, für die § 4 Abs. 4 bis 6 gilt.
 (4) Das Zeugnis ist in Form eines Lichtbildausweises auszustellen.
-(5) Wenn ein Originalzeugnis in Verlust geraten ist, hat die Ausbildungseinrichtung über von ihr ausgestellte Zeugnisse Duplikate auszustellen. Duplikate sind mit dem Vermerk “DUPLIKAT” zu versehen.
+(5) Wenn ein Originalzeugnis in Verlust geraten ist, hat die Ausbildungseinrichtung über von ihr ausgestellte Zeugnisse Duplikate auszustellen. Duplikate sind mit dem Vermerk „DUPLIKAT“ zu versehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40140556","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40153531","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Ausbildung im Ausland**
 § 6. (1) Eine gemäß § 8 ermächtigte Ausbildungseinrichtung, die als öffentlich-rechtliche Körperschaft eingerichtet ist, muss auf Antrag an Staatsangehörige eines Mitgliedstaates der Europäischen Union ohne Absolvierung einer Ausbildung und Ablegung einer Prüfung nach dieser Verordnung ein Zeugnis gemäß § 5 ausstellen, wenn diese Person nachweist einen entsprechenden Befähigungs- oder Ausbildungsnachweis zu besitzen, der in einem anderen Mitgliedstaat erforderlich ist, um in dessen Hoheitsgebiet die Erlaubnis zur Aufnahme oder Ausübung dieses Berufs zu erhalten.
@@ -116,27 +116,27 @@ angeführten Ausbildungsinhalten entspricht, nachdem diese Person über die nich
 - 1. den Abschluss einer die jeweiligen Fachkenntnisse vermittelnden reglementierten Ausbildung im Sinn des Artikels 3 Abs. 1 lit. e) der Richtlinie 2005/36/EG oder
 - 2. eine einschlägige Berufserfahrung von zumindest zweijähriger Dauer im Ausmaß der Normalarbeitszeit in den letzten zehn Jahren nachweist.
 (3) Abs. 1 und 2 gilt sinngemäß für außerhalb der Europäischen Union nachweislich abgeschlossene Ausbildungen und erworbene Berufserfahrungen von Staatsangehörigen eines Mitgliedstaats der Europäischen Union oder von Staatsangehörigen eines Vertragsstaats des Europäischen Wirtschaftsraumes (EWR), der Schweizerischen Eidgenossenschaft oder der Türkei, wenn die Ausbildung in einem dieser Staaten abgeschlossen oder die Berufserfahrung in einem dieser Staaten erworben wurde.
-(4) Befähigungs- oder Ausbildungsnachweise, die außerhalb der Europäischen Union oder den in Abs. 3 genannten Staaten erworben wurden und bereits in einem Mitgliedstaat der Europäischen Union nach der Richtlinie über die Anerkennung von Berufsqualifikationen 2005/36/EG anerkannt worden sind, gelten als Nachweis der Fachkenntnisse und sind durch die Ausbildungseinrichtung (Abs. 1) auf Antrag durch Zeugnisausstellung gemäß § 5 Z 2 anzuerkennen. Wurden solche Befähigungs- oder Ausbildungsnachweise noch nicht in einem Mitgliedstaat der Europäischen Union anerkannt, haben Ausbildungseinrichtungen (Abs. 1) auf Antrag solche Nachweise durch Zeugnisausstellung gemäß § 5 als Nachweis der Fachkenntnisse nach dieser Verordnung anzuerkennen, wenn die Gewähr dafür gegeben ist, dass Fachkenntnisse im Sinn dieser Verordnung vorliegen. Ist auf Grund der vorgelegten Nachweise nicht eindeutig feststellbar, dass zumindest Fachkenntnisse vorliegen, die den Fachkenntnissen nach dieser Verordnung entsprechen, hat sich die Ausbildungseinrichtung vom Vorliegen ausreichender Fachkenntnisse durch eine theoretische und/oder praktische Prüfung zu überzeugen.
+(4) Befähigungs- oder Ausbildungsnachweise, die außerhalb der Europäischen Union oder den in Abs. 3 genannten Staaten erworben wurden und bereits in einem Mitgliedstaat der Europäischen Union nach der Richtlinie über die Anerkennung von Berufsqualifikationen 2005/36/EG anerkannt worden sind, gelten als Nachweis der Fachkenntnisse und sind durch die Ausbildungseinrichtung (Abs. 1) auf Antrag durch Zeugnisausstellung gemäß § 5 Abs. 1 Z 2 anzuerkennen. Wurden solche Befähigungs- oder Ausbildungsnachweise noch nicht in einem Mitgliedstaat der Europäischen Union anerkannt, haben Ausbildungseinrichtungen (Abs. 1) auf Antrag solche Nachweise durch Zeugnisausstellung gemäß § 5 als Nachweis der Fachkenntnisse nach dieser Verordnung anzuerkennen, wenn die Gewähr dafür gegeben ist, dass Fachkenntnisse im Sinn dieser Verordnung vorliegen. Ist auf Grund der vorgelegten Nachweise nicht eindeutig feststellbar, dass zumindest Fachkenntnisse vorliegen, die den Fachkenntnissen nach dieser Verordnung entsprechen, hat sich die Ausbildungseinrichtung vom Vorliegen ausreichender Fachkenntnisse durch eine theoretische und/oder praktische Prüfung zu überzeugen.
 (5) Antragsberechtigt ist jene Person, die über einen Befähigungs- oder Ausbildungsnachweis oder im Fall des Abs. 2 über eine nachweisliche einschlägige Berufserfahrung verfügt, oder deren Arbeitgeber/in im Inland.
 (6) Eine ermächtigte Ausbildungseinrichtung nach Abs. 1 gilt als zuständige benannte Stelle gemäß Artikel 56 Abs. 3 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen im Anwendungsbereich dieser Verordnung. Sie hat dem/der Antragsteller/in binnen eines Monats den Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Sie hat über Anträge ohne unnötigen Verzug, spätestens aber binnen drei Monaten nach Einreichung der vollständigen Unterlagen zu entscheiden.
 (7) Gegen Entscheidungen der ermächtigten Ausbildungseinrichtung ist eine Berufung an den Bundesminister für Wirtschaft und Arbeit zulässig.
 (8) Sind die Voraussetzungen gemäß Abs. 1, 2, 3 oder 4 nicht erfüllt, ist zur Erlangung eines Zeugnisses gemäß § 5 die Absolvierung einer Ausbildung und erfolgreiche Ablegung einer Prüfung nach dieser Verordnung erforderlich.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40044753","since":"2003-10-01"} -->
+<!-- {"label":"§ 7","id":"NOR40153532","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Melde- und Auskunftspflichten**
-§ 7. (1) Die Ausbildungseinrichtung hat dem Bundesministerium für Wirtschaft und Arbeit unverzüglich zu melden:
+§ 7. (1) Die Ausbildungseinrichtung hat dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz unverzüglich zu melden:
 - 1. jede Änderung des Ausbildungsplans und der Prüfungsordnung,
 - 2. jede Änderung der Ausbildungsleitung,
 - 3. jede wesentliche Änderung der Voraussetzungen gemäß § 3 Abs. 4 und 5.
-(2) Dem Bundesministerium für Wirtschaft und Arbeit ist jeder Prüfungstermin zeitgerecht zu melden. Es ist berechtigt, eine/n Vertreter/in zu den Prüfungen zu entsenden.
-(3) Dem Bundesministerium für Wirtschaft und Arbeit sind bis 31. Jänner des Folgejahres über die im abgelaufenen Kalenderjahr durchgeführten Ausbildungen und Prüfungen, getrennt nach Fachkenntnissen für bühnentechnische und beleuchtungstechnische Arbeiten, folgende Daten bekannt zu geben:
+(2) Dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz ist jeder Prüfungstermin zeitgerecht zu melden. Es ist berechtigt, eine/n Vertreter/in zu den Prüfungen zu entsenden.
+(3) Dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz sind bis 31. Jänner des Folgejahres über die im abgelaufenen Kalenderjahr durchgeführten Ausbildungen und Prüfungen, getrennt nach Fachkenntnissen für bühnentechnische und beleuchtungstechnische Arbeiten, folgende Daten bekannt zu geben:
 - 1. Anzahl der Ausbildungsveranstaltungen,
 - 2. Anzahl der Teilnehmer sowie Anzahl der Teilnehmerinnen an diesen Ausbildungsveranstaltungen,
 - 3. Anzahl der ausgestellten Zeugnisse gemäß § 5 Abs. 1 Z 1,
 - 4. Anzahl der ausgestellten Zeugnisse gemäß § 5 Abs. 1 Z 2.
-(4) Auf Verlangen sind die in den Kursen verwendeten Lehrmittel, insbesondere Skripten und Unterlagen zum Selbststudium, dem Bundesministerium für Wirtschaft und Arbeit zur Einsichtnahme zu übermitteln.
+(4) Auf Verlangen sind die in den Kursen verwendeten Lehrmittel, insbesondere Skripten und Unterlagen zum Selbststudium, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz zur Einsichtnahme zu übermitteln.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40044754","since":"2003-10-01"} -->
