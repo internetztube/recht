@@ -269,34 +269,35 @@ geendet hat.
 (6) Wird die aufgeschobene Karenz im Rahmen eines anderen Dienstverhältnisses als jenem, das zur Zeit der Geburt des Kindes bestanden hat, in Anspruch genommen, bedarf es vor Antritt der aufgeschobenen Karenz jedenfalls einer Vereinbarung mit dem neuen Dienstgeber.
 
 ## § 15c
-<!-- {"label":"§ 15c","id":"NOR40022207","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 15c","id":"NOR40154092","since":"2013-08-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Karenz der Adoptiv- oder Pflegemutter**
 § 15c. (1) Eine Dienstnehmerin, die ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat,
-- 1. allein oder mit ihrem Ehegatten an Kindes Statt angenommen hat (Adoptivmutter), oder
+- 1. an Kindes Statt angenommen hat (Adoptivmutter), oder
 - 2. in der Absicht, ein Kind an Kindes Statt anzunehmen, dieses in unentgeltliche Pflege genommen hat (Pflegemutter),
 und die mit dem Kind im selben Haushalt lebt, hat Anspruch auf Karenz.
 (2) Die §§ 15 bis 15b sind mit folgenden Abweichungen anzuwenden:
-- 1. Die Karenz nach den §§ 15 und 15a beginnt mit dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege oder im Anschluss an eine Karenz des Vaters, Adoptiv- oder Pflegevaters;
+- 1. Die Karenz nach den §§ 15 und 15a beginnt mit dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege oder im Anschluss an eine Karenz des anderen Elternteils, Adoptiv- oder Pflegeelternteils;
 - 2. nimmt die Dienstnehmerin ihre Karenz nach den §§ 15 und 15a unmittelbar ab dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege in Anspruch, hat sie Beginn und Dauer der Karenz dem Dienstgeber unverzüglich bekannt zu geben;
-- 3. nimmt eine Dienstnehmerin ein Kind nach Ablauf des 18. Lebensmonates, jedoch vor Vollendung des zweiten Lebensjahres an Kindes Statt an oder in unentgeltliche Pflege, kann sie Karenz bis zu sechs Monaten auch über das zweite Lebensjahr hinaus in Anspruch nehmen.
-(3) Nimmt die Dienstnehmerin ein Kind nach Ablauf des zweiten Lebensjahres, jedoch vor Ablauf des siebenten Lebensjahres des Kindes an Kindes Statt an oder nimmt sie es in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege, hat die Dienstnehmerin Anspruch auf Karenz in der Dauer von sechs Monaten. Die Karenz beginnt mit dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege oder im Anschluss an eine Karenz des Vaters, Adoptiv- oder Pflegevaters.
+- 3. nimmt eine Dienstnehmerin ein Kind nach Ablauf des 18. Lebensmonates, jedoch vor Vollendung des zweiten Lebensjahres an Kindes Statt an oder in unentgeltliche Pflege, kann sie Karenz bis zu sechs Monaten auch über das zweite Lebensjahr hinaus in Anspruch nehmen;
+- 4. an die Stelle des Begriffes „Vater“ in der jeweils verwendeten grammatikalischen Form tritt der Begriff „anderer Elternteil“ in der jeweils richtigen grammatikalischen Form.
+(3) Nimmt die Dienstnehmerin ein Kind nach Ablauf des zweiten Lebensjahres, jedoch vor Ablauf des siebenten Lebensjahres des Kindes an Kindes Statt an oder nimmt sie es in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege, hat die Dienstnehmerin Anspruch auf Karenz in der Dauer von sechs Monaten. Die Karenz beginnt mit dem Tag der Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege oder im Anschluss an eine Karenz des anderen Elternteils, Adoptiv- oder Pflegeelternteils.
 (4) Die §§ 10, 11, 12 Abs. 1, 2 und 4, 13 und 16 sind auf Karenz nach Abs. 1 und 3 mit der Maßgabe anzuwenden, dass anstelle der Bekanntgabe der Schwangerschaft (§ 10 Abs. 2) die Mitteilung von der Annahme an Kindes Statt oder von der Übernahme in Pflege tritt; in beiden Fällen muss mit der Mitteilung das Verlangen auf Gewährung einer Karenz verbunden sein.
 
 ## § 15d
-<!-- {"label":"§ 15d","id":"NOR40052557","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 15d","id":"NOR40154093","since":"2013-08-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
-**Karenz bei Verhinderung des Vaters**
-§ 15d. (1) Ist der Vater, Adoptiv- oder Pflegevater durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind selbst zu betreuen, so ist der Dienstnehmerin auf ihr Verlangen für die Dauer der Verhinderung, längstens jedoch bis zum Ablauf des zweiten Lebensjahres des Kindes eine Karenz zu gewähren. Dasselbe gilt bei Verhinderung eines Vaters, Adoptiv- oder Pflegevaters, der zulässigerweise nach Ablauf des zweiten Lebensjahres des Kindes Karenz in Anspruch nimmt.
+**Karenz bei Verhinderung des anderen Elternteils**
+§ 15d. (1) Ist der andere Elternteil, Adoptiv- oder Pflegeelternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind selbst zu betreuen, so ist der Dienstnehmerin auf ihr Verlangen für die Dauer der Verhinderung, längstens jedoch bis zum Ablauf des zweiten Lebensjahres des Kindes eine Karenz zu gewähren. Dasselbe gilt bei Verhinderung eines anderen Elternteils, Adoptiv- oder Pflegeelternteils, der zulässigerweise nach Ablauf des zweiten Lebensjahres des Kindes Karenz in Anspruch nimmt.
 (2) Ein unvorhersehbares und unabwendbares Ereignis liegt nur vor bei:
 - 1. Tod,
 - 2. Aufenthalt in einer Heil- und Pflegeanstalt,
 - 3. Verbüßung einer Freiheitsstrafe sowie bei einer anderweitigen auf behördlicher Anordnung beruhenden Anhaltung,
 - 4. schwerer Erkrankung,
-- 5. Wegfall des gemeinsamen Haushaltes des Vaters, Adoptiv- oder Pflegevaters mit dem Kind oder der Betreuung des Kindes.
+- 5. Wegfall des gemeinsamen Haushaltes des anderen Elternteils, Adoptiv- oder Pflegeelternteils mit dem Kind oder der Betreuung des Kindes.
 (3) Die Dienstnehmerin hat Beginn und voraussichtliche Dauer der Karenz unverzüglich bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
 (4) Der Anspruch auf Karenz steht auch dann zu, wenn die Dienstnehmerin bereits Karenz verbraucht, eine vereinbarte Teilzeitbeschäftigung angetreten oder beendet oder für einen späteren Zeitpunkt Karenz oder Teilzeitbeschäftigung angemeldet hat.
-(5) Besteht Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 nicht bereits auf Grund anderer Bestimmungen dieses Bundesgesetzes, so beginnt der Kündigungs- und Entlassungsschutz bei Inanspruchnahme einer Karenz oder einer Teilzeitbeschäftigung wegen Verhinderung des Vaters mit der Meldung und endet vier Wochen nach Beendigung der Karenz oder der Teilzeitbeschäftigung.
+(5) Besteht Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 nicht bereits auf Grund anderer Bestimmungen dieses Bundesgesetzes, so beginnt der Kündigungs- und Entlassungsschutz bei Inanspruchnahme einer Karenz oder einer Teilzeitbeschäftigung wegen Verhinderung des anderen Elternteils, Adoptiv- oder Pflegeelternteils mit der Meldung und endet vier Wochen nach Beendigung der Karenz oder der Teilzeitbeschäftigung.
 
 ## § 15e
 <!-- {"label":"§ 15e","id":"NOR40022209","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
@@ -397,10 +398,10 @@ Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Dienstge
 (3) Wird während der Teilzeitbeschäftigung ohne Zustimmung des Dienstgebers eine weitere Erwerbstätigkeit aufgenommen, kann der Dienstgeber binnen acht Wochen ab Kenntnis entgegen Abs. 1 und 2 eine Kündigung wegen dieser Erwerbstätigkeit aussprechen.
 
 ## § 15o
-<!-- {"label":"§ 15o","id":"NOR40052566","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 15o","id":"NOR40154095","since":"2013-08-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Teilzeitbeschäftigung der Adoptiv- oder Pflegemutter**
-§ 15o. Die §§ 15h bis 15n gelten auch für eine Adoptiv- oder Pflegemutter mit der Maßgabe, dass die Teilzeitbeschäftigung frühestens mit der Annahme oder der Übernahme des Kindes beginnen kann. Beabsichtigt die Dienstnehmerin die Teilzeitbeschäftigung zum frühest möglichen Zeitpunkt, hat sie dies dem Dienstgeber einschließlich Beginn, Dauer, Ausmaß und Lage unverzüglich bekannt zu geben.
+§ 15o. Die §§ 15h bis 15n gelten auch für eine Adoptiv- oder Pflegemutter mit der Maßgabe, dass die Teilzeitbeschäftigung frühestens mit der Annahme oder der Übernahme des Kindes beginnen kann. Beabsichtigt die Dienstnehmerin die Teilzeitbeschäftigung zum frühest möglichen Zeitpunkt, hat sie dies dem Dienstgeber einschließlich Beginn, Dauer, Ausmaß und Lage unverzüglich bekannt zu geben. § 15j Abs. 1 ist weiters mit der Maßgabe anzuwenden, dass an Stelle des Ausdrucks „der Vater“ der Ausdruck „der andere Elternteil“ tritt.
 
 ## § 15p
 <!-- {"label":"§ 15p","id":"NOR40052567","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
@@ -409,11 +410,11 @@ Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Dienstge
 § 15p. Die §§ 15h bis 15o sind auch für eine von der Dienstnehmerin beabsichtigte Änderung der Lage der Arbeitszeit mit der Maßgabe anzuwenden, dass das Ausmaß der Arbeitszeit außer Betracht bleibt.
 
 ## § 15q
-<!-- {"label":"§ 15q","id":"NOR40052568","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 15q","id":"NOR40154096","since":"2013-08-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Spätere Geltendmachung der Karenz**
-§ 15q. (1) Lehnt der Dienstgeber des Vaters eine Teilzeitbeschäftigung ab und nimmt der Vater keine Karenz für diese Zeit in Anspruch, so kann die Dienstnehmerin für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes Karenz in Anspruch nehmen.
-(2) Die Dienstnehmerin hat Beginn und Dauer der Karenz unverzüglich nach der Ablehnung der Teilzeitbeschäftigung durch den Dienstgeber des Vaters bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
+§ 15q. (1) Lehnt der Dienstgeber des anderen Elternteils eine Teilzeitbeschäftigung ab und nimmt der andere Elternteil keine Karenz für diese Zeit in Anspruch, so kann die Dienstnehmerin für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes Karenz in Anspruch nehmen.
+(2) Die Dienstnehmerin hat Beginn und Dauer der Karenz unverzüglich nach der Ablehnung der Teilzeitbeschäftigung durch den Dienstgeber des anderen Elternteils bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
 
 ## § 15r
 <!-- {"label":"§ 15r","id":"NOR40111599","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
