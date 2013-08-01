@@ -602,6 +602,18 @@ Mit der Vollziehung dieses Bundesgesetzes sind betraut
 **(Anm.: aus BGBl. I Nr. 141/2009, zu den §§ 7, 9, 59 und 62, BGBl. Nr. 474/1990)**
 § 3. §§ 24, 24a, 24b, 25 Abs. 1 und 4, 26 Abs. 1a und 39 RAO (Art. 1) und §§ 7 Abs. 1, 9 Abs. 2, 59 Abs. 2 und 62 Abs. 1 DSt (Art. 5) sind anzuwenden, wenn die darin vorgesehenen Wahlen nach dem 31. Dezember 2009 durchgeführt werden; die Amtsdauer der vor dem Inkrafttreten dieses Bundesgesetzes gewählten Organe bleibt unberührt. Wahlen zu Mitgliedern des Ausschusses aus dem Kreis der Rechtsanwaltsanwärter (§ 24 Abs. 1 Z 3 RAO) und zu Mitgliedern des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter (§ 7 Abs. 1 DSt) sind spätestens in der ersten Plenarversammlung nach dem Inkrafttreten dieses Bundesgesetzes durchzuführen.
 
+## Art. 11 § 9
+<!-- {"label":"Art. 11 § 9","id":"NOR40154439","since":"2013-08-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu den §§ 15, 27 und 28, BGBl. Nr. 474/1990)**
+§ 9. §§ 15, 27 und 28 DSt (Art. 5) sind auf Disziplinarvergehen anzuwenden, die nach dem 31. August 2013 begangen werden.
+
+## Art. 11 § 12
+<!-- {"label":"Art. 11 § 12","id":"NOR40154440","since":"2013-08-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu den §§ 7, 15, 19, 27, 28 und 70, BGBl. Nr. 474/1990)**
+§ 12. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 11 § 15
 <!-- {"label":"Art. 11 § 15","id":"NOR40115343","since":"2009-12-31"} -->
 

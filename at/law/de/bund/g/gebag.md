@@ -988,6 +988,12 @@ fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, So
 - 4. Maßnahmen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an getroffen werden. Sie dürfen frühestens mit dem Inkrafttreten der betreffenden Bestimmung in Wirksamkeit gesetzt werden.
 - 5. Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
+## Art. 11 § 12
+<!-- {"label":"Art. 11 § 12","id":"NOR40154447","since":"2013-08-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu den §§ 40 und 52, BGBl. Nr. 136/1975)**
+§ 12. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR40105118","since":"2009-04-01"} -->
 
