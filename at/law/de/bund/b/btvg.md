@@ -207,7 +207,7 @@ language_status: "official"
 begeht – sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt – eine Verwaltungsübertretung und ist im Fall der Z 1 mit einer Geldstrafe bis zu 14 000 Euro, in den Fällen der Z 2 und 3 mit einer solchen bis zu 28 000 Euro zu bestrafen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40119943","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40154427","since":"2013-08-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 **Inkrafttreten, Verweisungen und Vollziehungsklausel**
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft. Es ist auf nach seinem Inkrafttreten geschlossene Bauträgerverträge über Bauvorhaben anzuwenden, bei denen der Baubeginn nach dem 30. November 1996 der Baubehörde angezeigt worden ist.
@@ -217,3 +217,10 @@ begeht – sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Hand
 (5) § 1 in der in Abs. 4 genannten Fassung ist auf Bauträgerverträge anzuwenden, die nach dem 31. Dezember 2001 abgeschlossen worden sind. § 17 in der in Abs. 4 genannten Fassung ist auf strafbare Handlungen anzuwenden, die nach dem 31. Dezember 2001 begangen worden sind.
 (6) Die §§ 1, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14 und 18 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2008 treten mit 1. Juli 2008 in Kraft. Sie sind auf Bauträgerverträge anzuwenden, die nach dem 30. Juni 2008 abgeschlossen werden.
 (7) Die §§ 9 Abs. 4, 12 Abs. 3 und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
+(8) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2013 tritt mit 1. September 2013 in Kraft.
+
+## Art. 11 § 12
+<!-- {"label":"Art. 11 § 12","id":"NOR40154428","since":"2013-08-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu § 12, BGBl. I Nr. 7/1997)**
+§ 12. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
