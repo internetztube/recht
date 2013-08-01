@@ -13,12 +13,12 @@ language_status: "official"
 # Automatenglücksspielverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40137185","since":"2012-03-17"} -->
+<!-- {"label":"§ 1","id":"NOR40155253","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **1. Teil**
 **Allgemeiner Teil**
 **Anwendungsbereich**
-§ 1. Die Glücksspielautomatenverordnung regelt die bau- und spieltechnischen Merkmale von Glücksspielautomaten im Sinne des § 5 GSpG, deren elektronische Anbindung an das Datenrechenzentrum der Bundesrechenzentrum GmbH, die zu übermittelnden Datensätze, den Zugriff der Behörden für aufsichts- und abgabenrechtliche Zwecke auf die einzelnen Glücksspielautomaten der Bewilligungsinhaber, die Art des technischen Gutachtens über die Einhaltung der glücksspielrechtlichen Bestimmungen sowie Aufzeichnungs- und Aufbewahrungspflichten.
+§ 1. Die Automatenglücksspielverordnung regelt die bau- und spieltechnischen Merkmale von Glücksspielautomaten im Sinne des § 2 Abs. 3 GSpG und Video Lotterie Terminals im Sinne des § 12a GSpG (VLT), deren elektronische Anbindung an das Datenrechenzentrum der Bundesrechenzentrum GmbH, die zu übermittelnden Datensätze, den Zugriff der Behörden für aufsichts- und abgabenrechtliche Zwecke auf die einzelnen Glücksspielautomaten und VLT der Bewilligungsinhaber und Konzessionäre, die Art des technischen Gutachtens über die Einhaltung der glücksspielrechtlichen Bestimmungen, Aufzeichnungs- und Aufbewahrungspflichten sowie die Sonderbestimmungen hinsichtlich Video Lotterie Systemen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40137186","since":"2012-03-17"} -->
@@ -27,52 +27,62 @@ language_status: "official"
 § 2. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40137187","since":"2012-03-17"} -->
+<!-- {"label":"§ 3","id":"NOR40155254","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **Abkürzungen und Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung ist oder sind:
 | 1. | API | Application Programming Interface (Programmierschnittstelle in der Informatik) |
-| 2. | Anschaltknoten | Physische Kommunikationsschnittstelle vom Netzwerk des Bewilligungsinhabers zum jeweiligen Standort der Bundesrechenzentrum GmbH |
+| 2. | Anschaltknoten | Physische Kommunikationsschnittstelle vom Netzwerk des Bewilligungsinhabers oder Konzessionärs zum jeweiligen Standort der Bundesrechenzentrum GmbH |
 | 3. | Auditmeters | Spezielle Zähler zur Persistierung eines aktuellen 24h gültigen Abbildes aller Zähler zum Tagesende eines Spieltags (gemäß „auditMeters class“ des G2S Protokoll) |
-| 4. | Benutzer | Eine vom Bewilligungsinhaber benannte und berechtigte Person, die im Rahmen der Teilnahme an der automatisierten Datenübertragung eine Aufgabe wahrnimmt (zB Administrator) |
+| 4. | Benutzer | Eine vom Bewilligungsinhaber oder Konzessionär benannte und berechtigte Person, die im Rahmen der Teilnahme an der automatisierten Datenübertragung eine Aufgabe wahrnimmt (zB Administrator) |
 | 5. | Bewilligungsinhaber | Inhaber einer aufrechten Bewilligung zu Landesausspielungen mit Glücksspielautomaten im Sinne des § 5 GSpG |
 | 6. | Credit Meter | Anzeige am Glücksspielgerät zur Darstellung der dem Spielteilnehmer zur Verfügung stehenden, einsetzbaren Beträge in Kredit- oder Geldwerten |
 | 7. | Diagnosesystem | Glücksspielautomateninternes Prüfsystem zur Überwachung der ordnungsgemäßen Funktionalität des Glücksspielautomaten |
 | 8. | EGM | Electronic Gaming Machine (Glücksspielautomat) |
-| 9. | Softwaresignierung | Mit elektronischen Informationen verknüpfte Daten, mit denen man den Unterzeichner bzw. Signaturhersteller identifizieren und die Integrität der signierten elektronischen Informationen prüfen kann |
-| 10. | Gewinnausschüt-tungsquote | Quotient aus Total Wins (Gesamtgewinnsumme) und Turnover (Gesamteinsatzsumme) eines Spielprogramms, dargestellt in Teilen von Hundert (zB 95 %) |
-| 11. | Glücksspiel-automatentyp | Beschreibt den Aufbau eines Glücksspielautomaten in Bezug auf dessen Hard- und Softwarekomponenten, deren mögliche Kombinationen und Zusammenspiel |
-| 12. | Glücksspielvignette | Eindeutiges, eine Nummer aufweisendes Identifikationsmerkmal für bewilligte Glücksspielautomaten im Sinne des § 5 GSpG |
-| 13. | Hardwareidentifi-kationsmerkmal | Unveränderliche, im Speicher der Systemplatine des Glücksspielautomaten abgelegte Zeichenkette, die die konkrete Zusammenstellung der vorliegenden Hardware eindeutig definiert |
-| 14. | Hardware-Token mit Krypto-Prozessor | Hardware-Einheit, in welcher ein kryptographischer Schlüssel kopiergeschützt gespeichert ist |
-| 15. | Hashfunktion | Beliebige Abbildung, die zu einer Eingabe aus einer großen Quellmenge eine Ausgabe aus einer typischerweise kleineren Zielmenge erzeugt, den so genannten Hashcode (oder Hashwert) |
-| 16. | G2S Protokoll | Game to System Protokoll |
-| 17. | Gat | Game authentication terminal |
-| 18. | GSA | Gaming Standards Association |
-| 19. | GSpG | Glücksspielgesetz |
+| 9. | Gewinnausschüt-tungsquote | Quotient aus Total Wins (Gesamtgewinnsumme) und Turnover (Gesamteinsatzsumme) eines Spielprogramms, dargestellt in Teilen von Hundert (zB 95 %) |
+| 10. | G2S Protokoll | Game to System Protokoll |
+| 11. | Gat | Game authentication terminal |
+| 12. | Geräte-Seriennummer | Weltweit eindeutige Identifikationsnummer, die auf der Herstellerplakette aufgedruckt wird; ab dem Zeitpunkt der elektronischen Anbindung gemäß § 5 Abs. 1 gleichzusetzen mit jener Nummer, die im G2S-Protokoll zur Identifikation des Automaten verwendet wird (egmId) |
+| 13. | Glücksspiel-automatentyp | Beschreibung des Aufbaus eines Glücksspielautomaten in Bezug auf dessen Hard- und Softwarekomponenten sowie auf außerhalb des Glücksspielautomaten zugelassene Softwarekomponenten eines Managementsystems, deren mögliche Kombinationen und Zusammenspiel |
+| 14. | Glücksspielvignette | Eindeutiges, eine Nummer aufweisendes Identifikationsmerkmal für bewilligte Glücksspielautomaten im Sinne des § 5 GSpG |
+| 15. | GSA | Gaming Standards Association |
+| 16. | GSpG | Glücksspielgesetz |
+| 17. | Hardwareidentifi-kationsmerkmal | Unveränderliche, im Speicher der Systemplatine des Glücksspielautomaten abgelegte Zeichenkette, die die konkrete Zusammenstellung der vorliegenden Hardware des Glücksspielautomaten eindeutig definiert |
+| 18. | Hardware-Token mit Krypto-Prozessor | Hardware-Einheit, in welcher ein kryptographischer Schlüssel kopiergeschützt gespeichert ist |
+| 19. | Hashfunktion | Beliebige Abbildung, die zu einer Eingabe aus einer großen Quellmenge eine Ausgabe aus einer typischerweise kleineren Zielmenge erzeugt, den so genannten Hashcode (oder Hashwert) |
 | 20. | HTTP | Hypertext Transfer Protocol |
 | 21. | HTTPS | Hypertext Transfer Protocol Secure |
-| 22. | Meters | Zähler; nichtflüchtige Variable zur Speicherung von Glücksspielautomateninformationen (insbesondere von Ereignissen und Buchhaltungsdaten) |
-| 23. | Multispielergerät | Ein in sich geschlossenes Gerät, bei dem die Spielentscheidung in mehreren durch ein gemeinsames Gehäuse verbundenen Glücksspielautomaten auf einem gemeinsamen Ergebnis desselben Zufallszahlengenerators basiert |
-| 24. | PKCS#11 | Spezifiziert als Cryptographic Token Interface Standard eine API namens Cryptoki für Geräte, die kryptographische Informationen enthalten oder kryptographische Funktionen ausführen |
-| 25. | Programmspeicher | Speicher der binären Ausführformen der Programme, Routinen und Subroutinen des Glücksspielautomaten |
-| 26. | RAM | Random Access Memory (elektronische Komponente, verwendet als Arbeitsspeicher und zur Speicherung von Betriebsdaten und elektronischen Zählerständen des Glücksspielautomaten) |
-| 27. | Salt | Eingabe-Parameter in Verbindung mit einer Hashfunktion |
-| 28. | Referenzprogramme | Ablauffähige Spielprogramme (Binärdateien) und alle Softwarekomponenten und Hilfsprogramme, die zur Erstellung der Spielprogramme aus den Quellcodes notwendig sind (insbesondere Make Files, Batch Files, Build Outputs, Map Files, Assembler, Linker) |
-| 29. | SHA-256 | Secure Hash Algorithm (Verschlüsselungsalgorithmus) |
-| 30. | Spielereignis | Beobachtbares Geschehen eines Spieles (zB Auslösung von eventuellen Spiel-Features oder eventuellen Zusatzspielen) sowie die Eingaben des Spielers (zB bei Pokerspielen die Auswahl der zu behaltenden Karten nach der ersten Ziehung) |
-| 31. | Spielergebnis | Endresultat eines Spieles |
-| 32. | Spielmodus | Zustand eines Glücksspielautomaten, in dem dieser bespielbar ist |
-| 33. | Spielprogramm | Für einen Spieler unterscheidbare Software-Anwendung auf einem Glücksspielautomaten, die für geleistete Einsätze Gewinnchancen anbietet |
-| 34. | SSL | Secure Socket Layer |
-| 35. | Systemhardware | Durch das Hardwareidentifikationsmerkmal eindeutig identifizierte Kombination aller Hardwarekomponenten eines Glücksspielautomaten (zB Systemplatine, elektromechanische Zähler, Vorrichtungen zur Abwicklung von Geldbewegungen und Drucker) |
-| 36. | Systemplatine | Zentrale Hardware-Komponente des Glücksspielautomaten mit allen für den Betrieb des Glücksspielautomaten wesentlichen Bauteilen (insbesondere Prozessor, RAM); auch Motherboard oder Mainboard genannt |
-| 37. | Tagesende | Zeitpunkt, an dem für alle Glücksspielautomaten eines Standorts der Spieltag endet |
-| 38. | TLS | Transport Layer Security |
-| 39. | Total Wins | Gesamtbetrag der gewonnenen Spielbeträge aus allen Spielen, unabhängig davon, ob die Gewinne direkt ausbezahlt oder dem Credit Meter gutgeschrieben wurden |
-| 40. | Turnover | Gesamtbetrag aller eingesetzten Spielbeträge, unabhängig, wie sich der Betrag ergibt (insbesondere Münzen, Hardware-Token, Geldscheine, Belege, Gutscheine, Abbuchungen vom Credit Meter) |
-| 41. | Verifikation | Integritätsprüfung zur Feststellung, ob die im Glücksspielautomaten eingesetzten und verwendeten Komponenten unverändert, vollständig und unversehrt den im Typengutachten geprüften und freigegebenen Komponenten entsprechen |
-| 42. | Zentrales Kontrollsystem | Alle IT-Systeme des Datenrechenzentrums der Bundesrechenzentrum GmbH nach § 2 Abs. 3 GSpG |
+| 22. | Konzessionär | Inhaber einer Konzession gemäß § 14 Abs. 1 GSpG |
+| 23. | Managementsystem | Alle mit dem Betrieb von Glücksspielautomaten zusammenhängenden, außerhalb des Glücksspielautomaten befindlichen IT-Systeme eines Bewilligungsinhabers |
+| 24. | Managementsystem-identifikations-merkmal | Unveränderliche, im Speicher der Systemplatine des Glücksspielautomaten abgelegte Zeichenkette, die jene Softwarekomponenten eines Managementsystems eindeutig definiert, die die Funktionalität eines Glücksspielautomaten beeinflussen |
+| 25. | Meters | Zähler; nichtflüchtige Variable zur Speicherung von Glücksspielautomateninformationen (insbesondere von Ereignissen und Buchhaltungsdaten) |
+| 26. | Multispielergerät | Ein in sich geschlossenes Gerät, bei dem die Spielentscheidung in mehreren durch ein gemeinsames Gehäuse verbundenen Glücksspielautomaten auf einem gemeinsamen Ergebnis desselben Zufallszahlengenerators basiert |
+| 27. | PKCS#11 | Spezifiziert als Cryptographic Token Interface Standard eine API namens Cryptoki für Geräte, die kryptographische Informationen enthalten oder kryptographische Funktionen ausführen |
+| 28. | Programmspeicher | Speicher der binären Ausführformen der Programme, Routinen und Subroutinen des Glücksspielautomaten |
+| 29. | QR-Symbol | Quick Response Symbol |
+| 30. | RAM | Random Access Memory (elektronische Komponente, verwendet als Arbeitsspeicher und zur Speicherung von Betriebsdaten und elektronischen Zählerständen des Glücksspielautomaten) |
+| 31. | Referenzprogramme | Ablauffähige Spielprogramme (Binärdateien) und alle Softwarekomponenten und Hilfsprogramme, die zur Erstellung der Spielprogramme aus den Quellcodes notwendig sind (insbesondere Make Files, Batch Files, Build Outputs, Map Files, Assembler, Linker) |
+| 32. | Salt | Eingabe-Parameter in Verbindung mit einer Hashfunktion |
+| 33. | SHA-256 | Secure Hash Algorithm (Verschlüsselungsalgorithmus) |
+| 34. | Softwaresignierung | Mit elektronischen Informationen verknüpfte Daten, mit denen man den Unterzeichner bzw. Signaturhersteller identifizieren und die Integrität der signierten elektronischen Informationen prüfen kann |
+| 35. | Spielereignis | Beobachtbares Geschehen eines Spieles (zB Auslösung von eventuellen Spiel-Features oder eventuellen Zusatzspielen) sowie die Eingaben des Spielers (zB bei Pokerspielen die Auswahl der zu behaltenden Karten nach der ersten Ziehung) |
+| 36. | Spielergebnis | Endresultat eines Spieles |
+| 37. | Spielmodus | Zustand eines Glücksspielautomaten, in dem dieser bespielbar ist |
+| 38. | Spielprogramm | Für einen Spieler unterscheidbare Software-Anwendung auf einem Glücksspielautomaten, die für geleistete Einsätze Gewinnchancen anbietet |
+| 39. | SSL | Secure Socket Layer |
+| 40. | Systemhardware | Durch das Hardwareidentifikationsmerkmal eindeutig identifizierte Kombination aller Hardwarekomponenten eines Glücksspielautomaten (zB Systemplatine, elektromechanische Zähler, Vorrichtungen zur Abwicklung von Geldbewegungen und Drucker) |
+| 41. | Systemplatine | Zentrale Hardware-Komponente des Glücksspielautomaten mit allen für den Betrieb des Glücksspielautomaten wesentlichen Bauteilen (insbesondere Prozessor, RAM); auch Motherboard oder Mainboard genannt |
+| 42. | Tagesende | Zeitpunkt, an dem für alle Glücksspielautomaten eines Standorts der Spieltag endet |
+| 43. | TLS | Transport Layer Security |
+| 44. | Total Wins | Gesamtbetrag der gewonnenen Spielbeträge aus allen Spielen, unabhängig davon, ob die Gewinne direkt ausbezahlt oder dem Credit Meter gutgeschrieben wurden |
+| 45. | Turnover | Gesamtbetrag aller eingesetzten Spielbeträge, unabhängig, wie sich der Betrag ergibt (insbesondere Münzen, Hardware-Token, Geldscheine, Belege, Gutscheine, Abbuchungen vom Credit Meter) |
+| 46. | Verifikation | Integritätsprüfung zur Feststellung, ob die im Glücksspielautomaten eingesetzten und verwendeten Komponenten unverändert, vollständig und unversehrt den im Typengutachten geprüften und freigegebenen Komponenten entsprechen |
+| 47. | Video Lotterie Server (VLT-Server) | Zentraler Teil des Video Lotterie Systems, der die Zufallszahlen ermittelt und an die VLT überträgt |
+| 48. | Video Lotterie System (VLT-System) | Alle Hard- und Software-Komponenten für den Betrieb von VLT |
+| 49. | Video Lotterie Server Typ (VLT-Server Typ) | Beschreibung des Aufbaus eines VLT-Servers in Bezug auf dessen Hard- und Softwarekomponenten, deren mögliche Kombinationen und Zusammenspiel |
+| 50. | Video Lotterie Terminal Typ (VLT-Typ) | Beschreibung des Aufbaus eines VLT in Bezug auf dessen Hard- und Softwarekomponenten sowie auf außerhalb des VLT zugelassene Hard- und Softwarekomponenten eines VLT-Servers, eines Managementsystems sowie deren mögliche Kombinationen und Zusammenspiel |
+| 51. | Zentrales Kontrollsystem | Alle IT-Systeme des Datenrechenzentrums der Bundesrechenzentrum GmbH nach § 2 Abs. 3 GSpG“ |
+| 52. | Zufallszahlen-generator-identifikations-merkmal | Unveränderliche, im Speicher der Systemplatine des Glücksspielautomaten abgelegte Zeichenkette, die jene Softwarekomponenten eines VLT-Servers eindeutig definiert, die für die Spielentscheidung (zB Generierung und Übertragung von Zufallszahlen) relevant sind |
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40137188","since":"2012-03-17"} -->
@@ -86,10 +96,10 @@ language_status: "official"
 (2) Weitere verpflichtend einzuhaltende Detailspezifikationen und organisatorische Rahmenbedingungen werden in der Anlage dieser Verordnung dargestellt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40137226","since":"2013-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40155255","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **Zeitpunkt der elektronischen Anbindung**
-§ 5. (1) Der Zeitpunkt der verpflichtenden elektronischen Anbindung aller Glücksspielautomaten wird für Inhaber aufrechter Bewilligungen für Landesausspielungen mit Glücksspielautomaten mit 1.7.2013 festgelegt.
+§ 5. (1) Der Zeitpunkt der verpflichtenden elektronischen Anbindung aller Glücksspielautomaten wird für Inhaber aufrechter Bewilligungen für Landesausspielungen mit Glücksspielautomaten mit 1. August 2013 festgelegt.
 (2) Zur Prüfung des zentralen Kontrollsystems, des Aufbaus des Netzwerks nach §§ 26, 27 und der Überführung aller bestehenden Glücksspielautomaten in die elektronische Anbindung ist ein Zeitraum von sechs Monaten vor dem Zeitpunkt der verpflichtenden elektronischen Anbindung vorzusehen. Innerhalb dieses Zeitraums ist für jeden zum Einsatz vorgesehenen Glücksspielautomatentyp die Möglichkeit zur Testanbindung hinsichtlich der Funktionsfähigkeit der automatisierten Datenübertragung einzuräumen.
 (3) Bewilligungsinhabern, die nach dem Zeitpunkt des Abs. 1 hinzukommen, ist nach Erteilung der Bewilligung seitens der Bundesrechenzentrum GmbH die Möglichkeit zur Testanbindung hinsichtlich der Funktionsfähigkeit der automatisierten Datenübertragung einzuräumen.
 (4) Die Bewilligungsinhaber erhalten von der Bundesrechenzentrum GmbH eine Bewilligungsinhaber-Identifikation mit Zugangsdaten, die sorgfältig zu verwahren und vor unberechtigten Zugriffen zu schützen ist. Eine unter einer bestimmten Bewilligungsinhaber-Identifikation durchgeführte Datenübertragung gilt unabhängig davon, wer die Datenübertragung tatsächlich durchgeführt oder veranlasst hat, als Datenübertragung desjenigen, dem diese Bewilligungsinhaber-Identifikation ausgestellt wurde.
@@ -104,7 +114,7 @@ language_status: "official"
 (4) Zur Durchführung der abgaben- und glücksspielrechtlichen Aufsichtsmaßnahmen gemäß § 5 Abs. 7 Z 1 und Z 5 GSpG durch die Bundesministerin für Finanzen, Landesregierungen, Bezirksverwaltungsbehörden, Bundespolizeidirektionen und den öffentlichen Sicherheitsdienst sind im zentralen Kontrollsystem personenbezogene Daten zum Bewilligungsinhaber (Detailspezifikation 7) zu verarbeiten. Dabei tritt die Bundesministerin für Finanzen als datenschutzrechtliche Auftraggeberin und die Bundesrechenzentrum GmbH als datenschutzrechtliche Dienstleisterin im Sinne des § 4 Z 5 DSG 2000 auf.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40137191","since":"2012-03-17"} -->
+<!-- {"label":"§ 7","id":"NOR40155256","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **2. Hauptstück**
 **Bau-und spieltechnische Merkmale von Glücksspielautomaten**
@@ -118,13 +128,15 @@ language_status: "official"
 - 4. eindeutig einem geprüften Glücksspielautomatentyp zugeordnet sein.
 (2) Glücksspielautomaten dürfen
 - 1. keine anderen Funktionen haben als jene, die in den Dokumenten nach Abs. 3 bis 6 angeführt und beschrieben sind,
-- 2. kein Anschließen von Geräten außerhalb des Glücksspielautomaten ermöglichen, die die Funktionalität des Glücksspielautomaten oder den Spielausgang beeinflussen können - ausgenommen Geräte, die für die Erstinbetriebnahme oder Diagnosezwecke außerhalb des Spielmodus durch vom Bewilligungsinhaber autorisierte Personen nötig sind,
+- 2. kein Anschließen von Geräten außerhalb des Glücksspielautomaten ermöglichen, die die Funktionalität des Glücksspielautomaten oder den Spielausgang beeinflussen können – ausgenommen zur Unterstützung automatenübergreifender Maßnahmen für den Spielerschutz (zB zur Einleitung und Durchführung einer spielerorientierten Abkühlungsphase) sowie Geräte, die für die Erstinbetriebnahme oder Diagnosezwecke außerhalb des Spielmodus durch vom Bewilligungsinhaber autorisierte Personen nötig sind,
 - 3. im Spielmodus keinerlei Einfluss durch Geräte und Systeme außerhalb des Glücksspielautomaten auf die Entscheidung über das Spielergebnis des Glücksspielautomaten zulassen,
 - 4. keine Vorrichtungen enthalten, mit denen mittels elektronischer Transaktionen Geld in den Glücksspielautomaten eingebracht werden können (zB Bankomatkarte),
 - 5. zur gleichen Zeit nur ein Spiel gemäß § 13 ermöglichen und
 - 6. zum Zwecke des Spielerschutzes über die Einbaumöglichkeit eines Kartenlesegerätes verfügen.
 (3) Zu jedem Glücksspielautomaten gehört ein technisches Handbuch in deutscher Sprache in Papierform, das aus einem spielerorientierten und einem behördenorientierten Teil besteht.
-(4) Der spielerorientierte Teil des technischen Handbuches muss am Gehäuse außen leicht zugänglich angebracht sein. Dieser hat neben der eindeutigen Bezeichnung des Glücksspielautomaten gemäß (§ 10 Abs. 1) eine Beschreibung der für den Spieler relevanten Funktionen des Glücksspielautomaten zu enthalten. Die Funktionsbeschreibungen der Spiele müssen leicht verständlich abgefasst und anschaulich dargestellt sein.
+(4) Der spielerorientierte Teil des technischen Handbuches muss
+- 1. an einem leicht zugänglichen Ort innerhalb des Standorts und gut ersichtlich für jeden Spielteilnehmer zur Entnahme verfügbar sein und
+- 2. am Gehäuse außen leicht zugänglich angebracht sein oder direkt am Glücksspielautomat über eine für den Spielteilnehmer gut ersichtliche Schaltfläche digital angezeigt werden können.
 (5) Der behördenorientierte Teil des technischen Handbuchs hat pro Glücksspielautomatentyp neben der Bezeichnung des Glücksspielautomatentyps gemäß § 32 Abs. 2 eine Beschreibung jeder verfügbaren Funktion des Glücksspielautomaten und eine schematische Zeichnung des Glücksspielautomaten sowie eine Konstruktionszeichnung des Inhalts des Logik-Gehäuses (insbesondere der Lage der USB-Schnittstelle gemäß § 12) zu enthalten.
 (6) Bei einer Veränderung des Glücksspielautomatentyps (zB im Zuge eines Software- oder Hardwareupdates), sind die Veränderungen in gleicher Form zu beschreiben und zu dokumentieren.
 (7) Werden mehrere Glücksspielautomaten in Form eines Multispielergerätes betrieben, so ist für jeden einzelnen Glücksspielautomaten die Einhaltung der rechtlichen Bestimmungen sicher zu stellen.
@@ -152,14 +164,15 @@ ausgelöst und gespeichert werden,
 § 9. Glücksspielautomaten müssen die Daten der elektronischen Zähler laut Anlage (Detailspezifikation 2), die unter ‎§ 16 Abs. 1 Z 3 angeführten Informationen der letzten 20 Spiele, die unter § 16 Abs. 1 Z 4 angeführten Informationen der letzten 50 Einheiten und die für die Weiterführung des Betriebs relevanten Daten in der Form speichern, dass diese Daten für mindestens 30 Tage auch bei kontinuierlicher Stromunterbrechung gespeichert bleiben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40137194","since":"2012-03-17"} -->
+<!-- {"label":"§ 10","id":"NOR40155257","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **Geräte-Identifikation**
 § 10. (1) An jedem Glücksspielautomaten muss eine lesbare Herstellerplakette sichtbar angebracht sein, die zumindest folgende Informationen aufweist:
 - 1. Name des Herstellers,
 - 2. Geräte-Seriennummer,
 - 3. Modellbezeichnung und
-- 4. Herstellungsdatum,
+- 4. Herstellungsdatum.
+Diese Informationen müssen zusätzlich als QR-Symbol an einer gut zugänglichen und mit einem entsprechenden Lesegerät einlesbaren Stelle am Glücksspielautomat angebracht werden.
 (2) Ein Glücksspielautomat hat als eindeutiges Identifikationsmerkmal eine im Zuge der Inbetriebnahme anzubringende Glücksspielvignette aufzuweisen, die von außen gut sichtbar und leicht ablesbar ist.
 
 ## § 11
@@ -259,10 +272,10 @@ verändert werden.
 § 21. Glücksspielautomaten müssen die permanente Verbindung mit dem zentralen Kontrollsystem überwachen (§ 16 Abs. 1 Z 2). Bei Verlust der Verbindung ist sofort für die Dauer der Verbindungsunterbrechung ein für den Spieler lesbarer, eindeutiger Hinweis über diesen Sachverhalt am Glücksspielautomaten anzuzeigen. Der Spielbetrieb kann fortgesetzt werden. Die Bestimmungen der §§ 23 Abs. 3 und 25 sind zu beachten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40137206","since":"2012-03-17"} -->
+<!-- {"label":"§ 22","id":"NOR40155258","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **Anzeige von spielerschutzbezogenen Informationen**
-§ 22. (1) Glücksspielautomaten in Automatensalons dürfen bei Erreichen der maximalen gesetzlich erlaubten Spieldauer eines Spielteilnehmers nach Ablauf des aktuell laufenden Spiels kein weiteres Spiel zulassen (Abkühlungsphase) und müssen das aktuelle Guthaben des Spielers auszahlen. Die Abkühlungsphase muss mindestens 5 Minuten andauern. Die aufgezeichnete Spieldauer darf erst dann auf Null zurückgesetzt werden, wenn für die Dauer der gesetzlich geregelten Abkühlungsphase kein Spiel durchgeführt wurde. Glücksspielautomaten dürfen während der Dauer der Abkühlungsphase nur spielerschutzbezogene Informationen anzeigen. Der Eintritt der Abkühlungsphase ist am Bildschirm des Glücksspielautomaten zeitgerecht anzukündigen.
+§ 22. (1) Glücksspielautomaten in Automatensalons dürfen bei Erreichen der maximalen gesetzlich erlaubten ununterbrochenen Spieldauer eines Spielteilnehmers nach Ablauf des aktuell laufenden Spiels kein weiteres Spiel zulassen (Abkühlungsphase) und müssen das aktuelle Guthaben des Spielers auszahlen. Die Abkühlungsphase muss mindestens fünf Minuten andauern. Als Unterbrechung der Spieldauer eines Spielteilnehmers gilt, wenn für die Dauer der gesetzlich geregelten Abkühlungsphase von diesem Spielteilnehmer kein Spiel durchgeführt wird. Glücksspielautomaten dürfen während der Dauer der Abkühlungsphase nur spielerschutzbezogene Informationen anzeigen. Der Eintritt der Abkühlungsphase ist am Bildschirm des Glücksspielautomaten zeitgerecht anzukündigen.
 (2) Glücksspielautomaten in Einzelaufstellung dürfen bei Erreichen der maximalen Tagesspieldauer eines Spielers für die Dauer von mindestens 5 Minuten nur spielerschutzbezogene Informationen anzeigen. Der Eintritt des Erreichens der maximalen Tagesspieldauer bei Einzelaufstellungen ist am Bildschirm des Glücksspielautomaten zeitgerecht anzukündigen.
 (3) Dem Spielteilnehmer muss die für das jeweilige Spielprogramm und die gewählte Einsatzgröße mathematisch ermittelte Gewinnausschüttungsquote gemäß § 15 eindeutig und deutlich ablesbar am Glücksspielautomaten angezeigt werden. Es muss für den Spieler erkennbar sein, dass es sich dabei nicht um seine aktuelle Gewinnwahrscheinlichkeit im nächsten Spiel handelt.
 
@@ -277,15 +290,16 @@ verändert werden.
 (3) Bei Verlust der Verbindung ist sicher zu stellen, dass Auditmeters gespeichert werden und dass alle für das zentrale Kontrollsystem vorgesehenen Ereignisse im „eventHandler log“ des G2S Protokolls persistent gespeichert werden. Im „eventHandler log“ müssen bis zur erfolgreichen Übermittlung mindestens die letzten 500 Ereignisse gespeichert werden können.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40137231","since":"2013-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40155259","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **Identifikation und Verifikation**
 § 24. (1) Vor der erstmaligen Anbindung eines Glücksspielautomaten müssen im zentralen Kontrollsystem die eindeutige Zuordnung des Hardware-Tokens zum Glücksspielautomaten und die Anbringung des Hardware-Tokens mit Krypto-Prozessor über die in § 12 beschriebene USB-Schnittstelle erfolgen.
 (2) Um die Integrität der verwendeten Software zu gewährleisten, ist eine Signierung der verwendeten Software jedes Glücksspielautomatentyps durchzuführen. Die Softwaresignatur ist für jede Anfrage neu zu berechnen. Zur Sicherstellung der Reproduzierbarkeit der Signaturwerte ist eine klare physische Trennung zwischen Programmspeicher und Datenspeicher vorzusehen. Änderungen der Software stellen eine Änderung des Glücksspielautomatentyps dar (§ 32) und erfordern eine erneute Erstellung der Softwaresignaturen.
-(3) Die Softwaresignaturen sind durch die mathematische Hashfunktion Secure Hash Algorithm (SHA-256) zu erstellen. Das SHA-256 Verfahren wird pro Softwarekomponente im Glücksspielautomaten angewandt. Zu signieren ist das gesamte Speichermedium des betreffenden Programmspeichers. Der Startwert (Salt) für die Hashfunktion hat eine Länge von 16 Bytes.
-(4) Um eine eindeutige Identifikation der Systemhardware (Kombination aller Hardwarekomponenten) zu gewährleisten, ist sicherzustellen, dass ein Hardwareidentifikationsmerkmal (256 bit, dargestellt als Hexadezimal-Wert mit 64 Zeichen) unveränderlich im RAM abgelegt ist. Bei Veränderung der Systemhardware ist ein neues Hardwareidentifikationsmerkmal erforderlich.
-(5) Ab Inbetriebnahme müssen alle Glücksspielautomaten nach Umschalten in einen speziellen Modus die notwendige Eingabemöglichkeit des Startwertes zur lokalen Abfrage der Softwaresignaturwerte (Abs. 2) zur Verfügung stellen und die Softwaresignaturwerte der Komponenten und die Typenidentifikation (§ 33) berechnen und anzeigen. Darüber hinaus müssen das Hardwareidentifikationsmerkmal (Abs. 4) und alle weiteren für die Verifikation erforderlichen Informationen für Systemsoftware, Systemhardware und Spielprogramme auf dem Bildschirm des Glücksspielautomaten angezeigt werden.
-(6) Ab dem Zeitpunkt der Anbindung an das zentrale Kontrollsystem müssen alle Glücksspielautomaten auf Anforderung des zentralen Kontrollsystems Softwaresignaturwerte (Abs. 2) und das Hardwareidentifikationsmerkmal (Abs. 4) und alle weiteren für die Verifikation erforderlichen Informationen für Systemsoftware, Systemhardware und Spielprogramme an das zentrale Kontrollsystem übermitteln. Der Abgleich mit den im zentralen Kontrollsystem hinterlegten Informationen der Typenanzeige ist zu ermöglichen. Die vorgenannten Informationen müssen dem von der Bundesministerin für Finanzen vorgegebenen G2S-Standard (Detailspezifikation 1) entsprechend bereitgestellt werden. Die Anforderung erfolgt mittels der Commands „getComponentList“ und „doVerification“ des G2S-Protokolls.
+(3) Die Softwaresignaturen sind durch die mathematische Hashfunktion Secure Hash Algorithm (SHA-256) zu erstellen. Das SHA-256 Verfahren ist pro Softwarekomponente eines Glücksspielautomatentyps anzuwenden. Zu signieren ist das gesamte Speichermedium des betreffenden Programmspeichers. Signaturwerte, die in Typengutachten aufgeführt werden, müssen mit einem Startwert für die Hashfunktion, der Null (0000 0000 0000 0000) entspricht, ermittelt werden.
+(4) Um eine eindeutige Identifikation der Systemhardware (Kombination aller Hardwarekomponenten) zu gewährleisten, ist sicherzustellen, dass ein Hardwareidentifikationsmerkmal (256 bit, dargestellt als Hexadezimal-Wert mit 64 Zeichen) gegen Stromunterbrechungen gesichert im RAM oder im Programmspeicher abgelegt ist. Bei Veränderung der Systemhardware ist ein neues Hardwareidentifikationsmerkmal erforderlich.
+(5) Um eine eindeutige Identifikation der Komponenten eines Managementsystems (Kombination aller Komponenten), welche die Funktionalität des Glücksspielautomaten beeinflussen (§ 7 Abs. 2 Z 2), zu gewährleisten, ist sicherzustellen, dass ein Managementsystemidentifikationsmerkmal (256 bit, dargestellt als Hexadezimal-Wert mit 64 Zeichen) im RAM des Glücksspielautomaten abgelegt ist. Das Managementsystemidentifikationsmerkmal muss beim Systemstart des Glücksspielautomaten, bei einer lokalen Abfrage (Abs. 6) und auf Anforderung des zentralen Kontrollsystems (Abs. 7) vom Managementsystem angefordert, zum Glücksspielautomaten übertragen und im RAM neu abgelegt werden. Bei Veränderung dieser Komponenten des Managementsystems ist ein neues Typengutachten inklusive eines neuen Managementsystemidentifikationsmerkmals erforderlich.
+(6) Ab Inbetriebnahme müssen alle Glücksspielautomaten nach Umschalten in einen speziellen Modus die notwendige Eingabemöglichkeit des Startwertes zur lokalen Abfrage der Softwaresignaturwerte (Abs. 2) zur Verfügung stellen sowie die Softwaresignaturwerte der Komponenten und die Typenidentifikation (§ 33) berechnen und anzeigen. Darüber hinaus müssen das Hardwareidentifikationsmerkmal (Abs. 4), ein allfälliges Managementsystemidentifikationsmerkmal (Abs. 5) und alle weiteren für die Verifikation erforderlichen Informationen für Systemsoftware, Systemhardware und Spielprogramme auf dem Bildschirm des Glücksspielautomaten angezeigt werden.
+(7) Ab dem Zeitpunkt der Anbindung an das zentrale Kontrollsystem müssen alle Glücksspielautomaten auf Anforderung des zentralen Kontrollsystems Softwaresignaturwerte (Abs. 2), ein allfälliges Managementsystemidentifikationsmerkmal (Abs. 5), das Hardwareidentifikationsmerkmal (Abs. 4) und alle weiteren für die Verifikation erforderlichen Informationen für Systemsoftware, Systemhardware und Spielprogramme an das zentrale Kontrollsystem übermitteln. Der Abgleich mit den im zentralen Kontrollsystem hinterlegten Informationen der Typenanzeige ist zu ermöglichen. Die vorgenannten Informationen müssen dem von der Bundesministerin für Finanzen vorgegebenen G2S-Standard (Detailspezifikation 1) entsprechend bereitgestellt werden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40137209","since":"2013-07-01"} -->
@@ -318,16 +332,16 @@ verändert werden.
 (4) Jeder Bewilligungsinhaber muss für den Schutz seines privaten Netzwerkes sowohl gegenüber Angriffen von außen als auch gegenüber anderen Bewilligungsinhabern in hinreichendem Ausmaß sorgen. Die Bundesrechenzentrum GmbH hat die entsprechenden Sicherheitsmaßnahmen für das zentrale Kontrollsystem zur Verfügung zu stellen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40137211","since":"2013-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40155260","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **Leitungsanbindung an das zentrale Kontrollsystem**
 § 27. (1) Die Bundesrechenzentrum GmbH hat zwei Anschaltknoten an zwei unterschiedlichen Standorten zur Verfügung zu stellen, wobei je Bewilligungsinhaber maximal eine Primäranbindung möglich ist. Die Errichtung sowie der Betrieb des redundanten Anschlusses erfolgt unter denselben Vorgaben wie der primäre Anschluss. Der Bewilligungsinhaber hat auf eigene Kosten je eine entsprechende Datenleitung zwischen seinem privaten Netzwerk und diesen beiden Anschaltknoten des Datenrechenzentrums der Bundesrechenzentrum GmbH zu errichten und zu betreiben. Die Wahl des jeweiligen Providers sowie die Anschlusstechnik (ADSL, etc.) obliegen dem Bewilligungsinhaber und sind durch das Bundesministerium für Finanzen nicht geregelt.
 (2) Das zentrale Kontrollsystem ist durch die Bundesrechenzentrum GmbH zu betreiben. Dem Bewilligungsinhaber ist in den Systemräumen der Bundesrechenzentrum GmbH zur Unterbringung seiner übertragungstechnischen Einrichtungen (zB Netzwerkkomponenten) der notwendige Rackplatz (inklusive Stromversorgung [~230V] über zwei verschiedene Stromkreise und klimatisiert) zu überlassen. Der Bewilligungsinhaber hat keinen Anspruch auf einen eigenen 19’’-Netzwerkschrank und darf auch keinen beistellen. Die Netzwerkschränke sind durch die Bundesrechenzentrum GmbH zur Verfügung zu stellen und bleiben in deren Eigentum.
 (3) Für einen das Netzwerk des Bewilligungsinhabers betreffenden Störungsfall ist für die Fehlerbehebung ausschließlich der Bewilligungsinhaber zuständig und verantwortlich. Dem Bewilligungsinhaber ist nach Unterzeichnung eines Non-Disclosure Agreements (NDA, Detailspezifikation 4) der Zutritt zu den in seiner Verantwortung liegenden und in der Bundesrechenzentrum GmbH befindlichen Einrichtungen zu ermöglichen. Die Erstinstallation sowie alle weiteren Aktivitäten, die einen Vororteinsatz in den Systemräumen der Bundesrechenzentrum GmbH erfordern, sind mit dieser terminlich abzustimmen. Dem Personal des Bewilligungsinhabers ist in Begleitung von zutrittsberechtigten Mitarbeitern der Bundesrechenzentrum GmbH der Zutritt zu den Systemräumen der Bundesrechenzentrum GmbH zu ermöglichen. Als Übergabepunkt zur Kopplung an das zentrale Kontrollsystem ist dem Bewilligungsinhaber von der Bundesrechenzentrum GmbH je Anschluss entsprechend der erforderlichen Bandbreite einmal RJ45 (100 Base TX) oder einmal RJ45 (1000 BaseT) inklusive einem vorgegebenen Kopplungsnetz mit 16x IPv4-Adressen (Netmask=255.255.255.240) zur Verfügung zu stellen. Dieser Übergabepunkt stellt die strikte Trennung zwischen den einzelnen Netzwerken dar und definiert gleichzeitig die Zuständigkeitsgrenzen.
-(4) Der Bewilligungsinhaber muss den zur Übertragung der Glücksspieldaten notwendigen Netzwerkadapter seiner Glücksspielautomaten gegen Manipulation in der Art sichern, dass weder ein un- noch ein beabsichtigtes Abziehen der Netzwerkverkabelung ohne Gewalteinwirkung (zB durch mechanischen Schutz) noch eine anderweitige Verwendung (zB Anstecken eines anderen Endgerätes) dieser Verkabelung durch Dritte (zB durch Port-Security auf MAC-Adressen-Basis) stattfinden kann. Für einen durch eine derartige Manipulation auftretenden Schaden im zentralen Kontrollsystem oder bei anderen Bewilligungsinhabern ist der Bewilligungsinhaber haftbar. Der Bewilligungsinhaber ist verpflichtet, alle notwendigen Vorkehrungen für seinen Teil des Netzwerkes zu treffen, die eine Attacke (zB Denial of Service (DoS) – Attacken) auf das Behördennetzwerk und die Netzwerke der anderen Bewilligungsinhaber verhindern. Zusätzlich hat der Bewilligungsinhaber Vorkehrungen zu treffen, dass jegliche Art von Schadprogrammen (Malware) – zB Viren, Trojaner – in sein privates Netzwerk weder eingeführt noch in diesem verbreitet werden können. Für Schäden aus derartigen Attacken ist der verursachende Bewilligungsinhaber gegenüber der Bundesrechenzentrum GmbH und den anderen Bewilligungsinhabern haftbar, sofern die diesbezüglichen Einfluss- und Kontrollmöglichkeiten nicht ausschließlich bei der Bundesrechenzentrum GmbH liegen.
+(4) Der Bewilligungsinhaber muss den zur Übertragung der Glücksspieldaten notwendigen Netzwerkadapter seiner Glücksspielautomaten gegen Manipulation in der Art sichern, dass weder ein un- noch ein beabsichtigtes Abziehen der Netzwerkverkabelung ohne Gewalteinwirkung (zB durch mechanischen Schutz) noch eine anderweitige Verwendung (zB Anstecken eines anderen Endgerätes) dieser Verkabelung durch Dritte stattfinden kann. Für einen durch eine derartige Manipulation auftretenden Schaden im zentralen Kontrollsystem oder bei anderen Bewilligungsinhabern ist der Bewilligungsinhaber haftbar. Der Bewilligungsinhaber ist verpflichtet, alle notwendigen Vorkehrungen für seinen Teil des Netzwerkes zu treffen, die eine Attacke (zB Denial of Service (DoS) – Attacken) auf das Behördennetzwerk und die Netzwerke der anderen Bewilligungsinhaber verhindern. Zusätzlich hat der Bewilligungsinhaber Vorkehrungen zu treffen, dass jegliche Art von Schadprogrammen (Malware) – zB Viren, Trojaner – in sein privates Netzwerk weder eingeführt noch in diesem verbreitet werden können. Für Schäden aus derartigen Attacken ist der verursachende Bewilligungsinhaber gegenüber der Bundesrechenzentrum GmbH und den anderen Bewilligungsinhabern haftbar, sofern die diesbezüglichen Einfluss- und Kontrollmöglichkeiten nicht ausschließlich bei der Bundesrechenzentrum GmbH liegen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40137212","since":"2013-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR40155261","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **2. Abschnitt**
 **Standards für Datenübertragungen**
@@ -339,9 +353,10 @@ verändert werden.
 - 4. Die möglichen Versionen von SSL und TLS sind in der von der Bundesministerin für Finanzen vorgegebenen Version der „GSA Point to Point SOAP/https Transport and security Spezifikation“ definiert (Detailspezifikation 1).
 - 5. Der Glücksspielautomat hat auf die kryptographischen Schlüssel und Zertifikate am Hardware-Token über PKCS#11 zuzugreifen.
 - 6. Der Bewilligungsinhaber hat dafür Sorge zu tragen, dass das Hardware-Token von der Hard- und Software des Glücksspielautomaten unterstützt wird.
+- 7. Zum Betrieb des Hardware-Tokens im Glücksspielautomaten hat die Bundesrechenzentrum GmbH für ausgewählte Betriebssysteme PKCS#11-Treiber zur Verfügung zu stellen. Der Bewilligungsinhaber hat dafür zu sorgen, dass vor der Inbetriebnahme des Glücksspielautomaten die Funktionsfähigkeit des Automaten unter der Verwendung eines von der Bundesrechenzentrum GmbH zur Verfügung gestellten Treibers getestet und gegeben ist. Sollte ein Bewilligungsinhaber einen eigenen PKCS#11-Treiber entwickeln, so hat die Bundesrechenzentrum GmbH dem Bewilligungsinhaber die notwendigen Informationen auf Anforderung zur Verfügung zu stellen. Ein vom Bewilligungsinhaber eigens entwickelter Treiber fällt unter die zu prüfenden Softwarekomponenten gemäß § 32 Abs. 1 Z 1 (Detailspezifikation 6).
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40137213","since":"2013-07-01"} -->
+<!-- {"label":"§ 29","id":"NOR40155262","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **Protokoll der Datenübertragung**
 § 29. (1) Alle für den Betrieb des Glücksspielautomaten erforderlichen Vorrichtungen (zB Vorrichtungen zur Abwicklung von Geldbewegungen und Drucker) haben die entsprechenden Klassen des G2S-Protokolls im Glücksspielautomat vollständig zu unterstützen.
@@ -363,6 +378,7 @@ verwendet. Die zu implementierenden Klassen können seitens der Bundesministerin
 (4) Für die Speicherung und die Meldung der Zählerstände zum Tagesende an das zentrale Kontrollsystem sind „Auditmeters“ im Glücksspielautomaten bereitzustellen.
 (5) Für jeden Glücksspielautomat ist der aktuelle Stand aller Zähler (Anlage, Detailspezifikation 2) zum Tagesende eines Spieltages in den „Auditmeters“ des Glücksspielautomaten persistent für mindestens 24 Stunden zu speichern.
 (6) Der Bewilligungsinhaber hat sicher zu stellen, dass diese „Auditmeters“ durch das zentrale Kontrollsystem der Bundesrechenzentrum GmbH jederzeit auslesbar sind.
+(7) Sofern für die Kommunikation das G2S-Protokoll in Version v1.1 verwendet wird (Detailspezifikation 1), so hat die Übermittlung der „Auditmeters“ gemäß dem durch die Bundesministerin für Finanzen zur Verfügung gestellten XML-Schema zu erfolgen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40137214","since":"2013-07-01"} -->
@@ -383,23 +399,26 @@ verwendet. Die zu implementierenden Klassen können seitens der Bundesministerin
 Die Anforderungen der Z 1 bis 3 sind durch das Prüfunternehmen entsprechend der Anlage (Detailspezifikation 3) zu bestätigen und über Aufforderung nachzuweisen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40137216","since":"2013-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR40155263","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **Inhalt des Typengutachtens**
-§ 32. (1) Für das im Rahmen der Typenprüfung zu erstellende Typengutachten sind folgende Komponenten sowie alle zum Einsatz vorgesehenen Kombinationen dieser Komponenten zu überprüfen:
-- 1. die Hard- und Softwarekomponenten des Glücksspielautomaten und
-- 2. die Spielesoftware aller einzelnen Spielprogramme und aller für das Spiel relevanten Softwarekomponenten.
-(2) Das Typengutachten hat neben der eindeutigen Bezeichnung des Glücksspielautomatentyps Prüfberichte für jede Komponente sowie einen Prüfbericht für jede zum Einsatz vorgesehene Kombination dieser Komponenten zu enthalten und die Einhaltung aller glücksspielrechtlichen Bestimmungen zu bestätigen. Für alle Hard- und Softwarekomponenten eines Glücksspielautomatentyps müssen die Prüfberichte auch alle für eine spätere Verifikation erforderlichen Informationen beinhalten. Das Typengutachten und die Prüfberichte haben den Vorlagen der Anlage (Detailspezifikationen 5 und 6) zu entsprechen.
-(3) Für die zum Einsatz kommende Komponentenkombination ist eine Typenidentifikation zu errechnen und im Typengutachten auszuweisen. Die Typenidentifikation ist aus den Signaturwerten aller Softwarekomponenten mit einem im Typengutachten auszuweisenden Startwert (§ 24 Abs. 2 und 3) und dem Hardwareidentifikationsmerkmal (§ 24 Abs. 4) durch die XOR-Verknüpfung (mathematisch „exklusiv oder“) zu ermitteln. Das Typenidentifikationsmerkmal ist in der Darstellungsform des Hardwareidentifikationsmerkmales anzugeben.
-(4) Werden Änderungen an Hardware- oder Softwarekomponenten eines Glücksspielautomaten (Abs. 1) vorgenommen, für die kein Typengutachten vorhanden ist, ist ein neues Typengutachten erforderlich.
+§ 32. (1) Für das im Rahmen der Typenprüfung zu erstellende Typengutachten sind alle für den Betrieb des Glücksspielautomaten relevanten Komponenten zu überprüfen. Dies gilt insbesondere für
+- 1. die Hard- und Softwarekomponenten des Glücksspielautomaten,
+- 2. die Spielesoftware aller einzelnen Spielprogramme und aller für das Spiel relevanten Softwarekomponenten des Glücksspielautomaten,
+- 3. die außerhalb des Glücksspielautomaten zugelassenen Softwarekomponenten eines Managementsystems, die die Funktionalität des Glücksspielautomaten beeinflussen (§ 7 Abs. 2 Z 2), und die sichere Übertragung des Managementidentifikationsmerkmals zum Glücksspielautomaten (§ 24 Abs. 5) sowie
+- 4. alle zum Einsatz vorgesehenen Kombinationen der für den Betrieb des Glücksspielautomaten relevanten Komponenten.
+(2) Das Typengutachten hat neben der eindeutigen Bezeichnung des Glücksspielautomatentyps Prüfberichte für jede Komponente sowie einen Prüfbericht für jede zum Einsatz vorgesehene Kombination dieser Komponenten zu enthalten und die Einhaltung aller glücksspielrechtlichen Bestimmungen zu bestätigen. Für alle Hard- und Softwarekomponenten eines Glücksspielautomatentyps müssen die Prüfberichte auch alle für eine spätere Verifikation erforderlichen Informationen beinhalten. Das Typengutachten und die Prüfberichte haben den Vorlagen der Anlage (Detailspezifikationen 5 und 6) zu entsprechen. Aus den Prüfberichten muss nachvollziehbar hervorgehen, wie die einzelnen Komponenten geprüft wurden.
+(3) Für die zum Einsatz kommende Komponentenkombination ist eine Typenidentifikation zu errechnen und im Typengutachten auszuweisen. Die Typenidentifikation ist aus den Signaturwerten aller Softwarekomponenten mit einem im Typengutachten auszuweisenden Startwert (§ 24 Abs. 2 und 3), dem Hardwareidentifikationsmerkmal (§ 24 Abs. 4) und dem Managementsystemidentifikationsmerkmal (§ 24 Abs. 5) durch die XOR-Verknüpfung (mathematisch „exklusiv oder“) zu ermitteln. Das Typenidentifikationsmerkmal ist in der Darstellungsform des Hardwareidentifikationsmerkmales anzugeben.
+(4) Werden Änderungen an Hardware- oder Softwarekomponenten eines Glücksspielautomatentyps (Abs. 1) vorgenommen, für die kein Typengutachten vorhanden ist, ist ein neues Typengutachten erforderlich.
+(5) Im Falle kurzfristig notwendiger, spielerschutz- oder sicherheitsrelevanter Änderungen kann die Bundesministerin für Finanzen auf Antrag des Bewilligungsinhabers den zeitlich begrenzten Einsatz von Hardware- oder Softwarekomponenten genehmigen, auch wenn für diese noch kein Typengutachten vorliegt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40137217","since":"2013-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR40155264","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **Typenanzeige**
 § 33. (1) Mit der Typenanzeige wird vom Bewilligungsinhaber die Vollständigkeit der Prüfnachweise aller unter § 32 definierten Komponenten für jeden Glücksspielautomatentyp erklärt und das Typengutachten einschließlich der Prüfberichte sowie die Bestätigung gemäß § 31 in das zentrale Kontrollsystem des Datenrechenzentrums der Bundesrechenzentrum GmbH übertragen.
-(2) Mit der Typenanzeige sind der Bundesministerin für Finanzen für jeden Glücksspielautomatentyp Referenzprogramme der Spielprogramme und der Systemsoftware auf einem veränderungssicheren Medium (zB DVD) in einem versiegelten und beschrifteten Kuvert zur Verfügung zu stellen.
-(3) Die Bundesministerin für Finanzen kann jederzeit eine technische Überprüfung anordnen, in der die Übereinstimmung der zur Verfügung gestellten Referenzprogramme mit der am Glücksspielautomaten installierten Software nachgewiesen werden muss. Der Bewilligungsinhaber muss den Quellcode und die Infrastruktur für die Dauer des Einsatzes der geprüften Software in einem Glücksspielautomaten und mindestens drei Jahre danach, vorhalten, um die Erstellung der Referenzprogramme aus den Quellcodes nachvollziehbar und überprüfbar zu machen.
+(2) Mit der Typenanzeige sind der Bundesministerin für Finanzen für jeden Glücksspielautomatentyp Referenzprogramme der Spielprogramme und der Systemsoftware sowie Referenzprogramme allfälliger außerhalb des Glücksspielautomaten zugelassenen Softwarekomponenten eines Managementsystems, die die Funktionalität des Glücksspielautomaten beeinflussen (§ 7 Abs. 2 Z 2), auf einem veränderungssicheren Medium (zB DVD) in einem versiegelten und beschrifteten Kuvert zur Verfügung zu stellen.
+(3) Die Übereinstimmung der zur Verfügung gestellten Referenzprogramme mit der am Glücksspielautomaten installierten oder im Managementsystem enthaltenen, die Funktionalität des Glücksspielautomaten beeinflussenden, Software muss im Falle einer technischen Überprüfung gemäß § 2 Abs. 3 GSpG nachgewiesen werden. Der Bewilligungsinhaber hat dabei umfassend Auskünfte zu erteilen, umfassende Überprüfungen zu ermöglichen und den Quellcode und die Infrastruktur für die Dauer des Einsatzes der geprüften Software in einem Glücksspielautomaten und mindestens drei Jahre danach bereitzustellen oder dafür zu sorgen, dass der Quellcode und die Infrastruktur innerhalb angemessener Frist bereitgestellt werden, um die Erstellung der Softwarekomponenten aus den Quellcodes nachvollziehbar und überprüfbar zu machen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40137233","since":"2013-07-01"} -->
@@ -451,225 +470,83 @@ so sind die Geldannahme dieses Glücksspielautomaten sofort zu unterbinden und k
 (3) Der Abgabepflichtige hat auf seine Kosten innerhalb von maximal 3 Tagen diejenigen Hilfsmittel zur Verfügung zu stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beizubringen. Dauerhafte Wiedergaben sind in Form von Datenträgern oder als „Export- oder Druckfiles“ zur Verfügung zu stellen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40137223","since":"2012-03-17"} -->
+<!-- {"label":"§ 39","id":"NOR40155266","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
 **4. Teil**
-**Schlussbestimmungen**
-**Anwendungszeitpunkt der Bestimmungen der Glücksspielautomatenverordnung**
-§ 39. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im BGBl in Kraft. Ihre Vorschriften und Verpflichtungen sind mit Inbetriebnahme des jeweiligen Glücksspielautomaten einzuhalten.
-(2) Abweichend von Abs. 1 treten die Bestimmungen der
-- 1. §§ 5 Abs. 4, 6, 8 Z 5, 12, 16 Abs. 1 Z 2, 19 Abs. 5, 21, 23, 24 Abs. 1, 24 Abs. 6, 25 bis 33, 34 Abs. 1 Z 1 und 34 Abs. 2 und
-- 2. §§ 7 bis 9 und 11 bis 35 für vor dem Zeitpunkt des Inkrafttretens dieser Verordnung erteilte Landesbewilligungen im Sinne des § 5 GSpG
-erst mit 1.7.2013 in Kraft.
+**Sonderbestimmungen für VLT-Systeme**
+**Anforderungen an VLT-Systeme**
+§ 39. (1) VLT-Systeme müssen
+- 1. durch geeignete Vorkehrungen gegen unberechtigten Zugang und Manipulation von außen geschützt sein,
+- 2. gegen Datenverlust bei Stromausfall und gegen elektromagnetische, elektrostatische oder durch Radiowellen hervorgerufene Einflüsse gesichert sein,
+- 3. nach Stromunterbrechungen oder sonstigen Betriebsausfällen in der Lage sein, den Betrieb ohne Verlust von Daten wieder aufzunehmen und
+- 4. sicherstellen, dass ein Auslesen von Spielergebnissen vor Spielauslösung unmöglich ist.
+(2) Der VLT-Server muss eindeutig einem VLT-Server-Typ zugeordnet sein.
+(3) Der VLT-Server muss für den Zeitraum der letzten 20 Übertragungen von Zufallszahlen pro VLT automatisch folgende Daten speichern und auf Anforderung zur Anzeige bringen:
+- 1. alle Änderungen der Parameter mit Datum und Uhrzeit,
+- 2. alle Zugriffe auf das System,
+- 3. alle Fehlfunktionen des Systems,
+- 4. die angeschlossenen und teilnehmenden VLT,
+- 5. den Zeitpunkt und die Anzahl der übermittelten Zufallszahlen pro VLT.
+(4) VLT-Server müssen über ein internes Diagnosesystem verfügen, das selbstständig
+- 1. bei Systemstart und in periodischen Abständen, zumindest aber einmal in 24 Stunden, automatische Selbsttests des VLT-Systems durchführt,
+- 2. die permanente Verbindung mit den angeschlossenen und teilnehmenden VLT und die Übertragung der Zufallszahlen überwacht sowie
+- 3. Fehlfunktionen speichert und unmittelbar die Weiterbehandlung im Sinne des § 34 auslöst.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40155267","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
+
+**Anwendungsbestimmungen für VLT**
+§ 40. (1) Für Konzessionäre und deren VLT gelten die Bestimmungen der §§ 1 bis 38 sinngemäß.
+(2) Abweichend von § 5 Abs. 1 wird der Zeitpunkt der verpflichtenden elektronischen Anbindung aller VLT mit Ausnahme jener gemäß § 60 Abs. 25 Z 1 GSpG mit 1. Jänner 2014 festgelegt.
+(3) In VLT-Systemen ist ergänzend zu § 7 Abs. 2 Z 2 und 3 ein Anschließen der für einen Betrieb von VLT-Systemen notwendigen Geräte an ein VLT erlaubt. Diese dürfen außer den für das VLT-System notwendigen Funktionenkeinen Einfluss auf die Funktionalität des VLT oder den Spielausgang haben.
+(4) § 14 Abs. 1 gilt mit der Maßgabe, dass die Entscheidung über das Spielergebnis ausschließlich auf Zufallszahlen basieren darf, die vom zentralen VLT-Server von einem Zufallszahlengenerator erzeugt und nach Anforderung durch den VLT empfangen wurden. Der Zufallszahlengenerator muss mechanisch, elektromechanisch, elektronisch über mathematische Algorithmen oder elektronisch über einen hardwaregesteuerten Zufallszahlengenerator realisiert sein. Die Zuverlässigkeit des Zufallszahlengenerators und die Zufälligkeit der erzeugten Zahl sind durch anerkannte Wahrscheinlichkeitsberechnungen und andere anerkannte Verfahren im Rahmen der Prüfungen für das VLT-Server-Typengutachten nachzuweisen. Der initiale Startwert (Seed) eines auf mathematischen Algorithmen basierenden Zufallszahlengenerators muss zufällig gewählt werden.
+(5) Sofern die Zufallszahlen vom zentralen VLT-Server an die VLT in Paketen mit mehreren Zufallszahlen übermittelt werden, so müssen diese für die Spielergebnisermittlung in jener Reihenfolge angewendet werden, in der sie generiert wurden. VLT, die aufgrund einer Störung nicht mit dem VLT-Server kommunizieren können, dürfen weiter betrieben werden, so lange vom zentralen VLT-Server übermittelte Zufallszahlen zur Verfügung stehen.
+(6) Um eine eindeutige Identifikation der für die Spielentscheidung relevanten Komponenten eines VLT-Servers (Kombination aller für die Spielentscheidung relevanten Komponenten) zu gewährleisten, ist sicherzustellen, dass ein Zufallszahlengeneratoridentifikationsmerkmal (256 bit, dargestellt als Hexadezimal-Wert mit 64 Zeichen) im RAM des VLT abgelegt ist. Das Zufallszahlengeneratoridentifikationsmerkmal muss beim Systemstart des VLT, bei einer lokalen Abfrage (Abs. 6) und auf Anforderung des zentralen Kontrollsystems (Abs. 7) vom VLT-Server angefordert, zum VLT übertragen und im RAM neu abgelegt werden. Bei Veränderung dieser Komponenten des VLT-Servers ist ein neues Typengutachten inklusive eines neuen Zufallszahlengeneratoridentifikationsmerkmals erforderlich.
+(7) An VLT muss ergänzend zu § 24 Abs. 6 auch das Zufallszahlengeneratoridentifikationsmerkmal angezeigt werden können.
+(8) Von VLT ist ergänzend zu § 24 Abs. 7 auch das Zufallszahlengeneratoridentifikationsmerkmal an das zentrale Kontrollsystem zu übermitteln.
+(9) Im Typengutachten für VLT sind ergänzend zu § 32 Abs. 1 die für die Spielentscheidung relevanten Komponenten des VLT-Servers sowie alle zum Einsatz vorgesehenen Kombinationen dieser Komponenten und die sichere Übertragung des Zufallszahlengeneratoridentifikationsmerkmals zum VLT zu prüfen. Zusätzlich ist für VLT zu prüfen, dass für die Ermittlung des Spielausgangs nur Zufallszahlen von VLT-Servern verwendet werden, die für eine Übertragung von Zufallszahlen an den VLT gemäß Typengutachten (§ 42) geprüft sind.
+(10) In das Typenidentifikationsmerkmal des VLT ist ergänzend zu § 32 Abs. 3 das Zufallszahlengeneratoridentifikationsmerkmal einzubeziehen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40155268","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
+
+**Verifikation von VLT-Servern**
+§ 41. Um die Integrität der verwendeten Software und eine eindeutige Identifikation der Systemhardware zu gewährleisten, gilt § 24 Abs. 2 bis 4 und 6 für VLT-Server sinngemäß.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40155269","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
+
+**Technisches Gutachten über VLT-Server**
+§ 42. (1) Der Konzessionär hat sicher zu stellen, dass für jeden zum Einsatz kommenden VLT-Server vor der Inbetriebnahme ein technisches Gutachten über die Einhaltung der glücksspielrechtlichen Bestimmungen durch ein geeignetes und befugtes Prüfunternehmen gemäß § 31 vorliegt (Typengutachten).
+(2) Für das im Rahmen der Typenprüfung zu erstellende Typengutachten sind folgende Komponenten zu überprüfen:
+- 1. die Hard- und Softwarekomponenten des VLT-Servers und
+- 2. die Spielesoftware aller einzelnen am VLT-System teilnehmenden Spielprogramme des VLT-Servers
+(3) Das Typengutachten hat neben der eindeutigen Bezeichnung des VLT-Servers Prüfberichte für jede Komponente sowie einen Prüfbericht für jede zum Einsatz vorgesehene Kombination dieser Komponenten zu enthalten und die Einhaltung aller glücksspielrechtlichen Bestimmungen zu bestätigen. Für alle Hard- und Softwarekomponenten eines VLT-Servers müssen die Prüfberichte auch alle für eine spätere Verifikation erforderlichen Informationen beinhalten. Das Typengutachten muss die eindeutige Bezeichnung der VLT und der Spielprogramme enthalten, die für die Einbindung in das VLT-System des VLT-Servers getestet wurden. Das Typengutachten und die Prüfberichte haben den Vorlagen der Anlage (Detailspezifikationen 8 und 9) zu entsprechen.
+(4) Für die zum Einsatz kommende Komponentenkombination ist für jeden VLT-Server-Typ eine Typenidentifikation zu errechnen und im Typengutachten auszuweisen. Die Typenidentifikation ist aus den Signaturwerten aller Softwarekomponenten mit einem im Typengutachten auszuweisenden Startwert (§ 24 Abs. 2 und 3) und dem Hardwareidentifikationsmerkmal (§ 24 Abs. 4) durch die XOR-Verknüpfung (mathematisch „exklusiv oder“) zu ermitteln. Das Typenidentifikationsmerkmal (VLT-Server-Identifikationsmerkmal) ist in der Darstellungsform des Hardwareidentifikationsmerkmales anzugeben.
+(5) Werden Änderungen an Hardware- oder Softwarekomponenten eines VLT-Servers (Abs. 1) vorgenommen, für die kein Typengutachten vorhanden ist, ist ein neues Typengutachten erforderlich.
+(6) Im Falle kurzfristig notwendiger, spielerschutz- oder sicherheitsrelevanter Änderungen kann die Bundesministerin für Finanzen auf Antrag des Konzessionärs den zeitlich begrenzten Einsatz von Hardware- oder Softwarekomponenten genehmigen, auch wenn für diese noch kein Typengutachten vorliegt.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40155270","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
+
+**Typenanzeige**
+§ 43. (1) Für die Typenanzeige durch den Konzessionär gelten die Bestimmungen des § 33 für VLT-Server sinngemäß.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40155265","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
+
+**5. Teil**
+**Inkrafttreten**
+§ 44. (1) Die Bestimmungen
+- 1. § 5 Abs. 4, § 6, § 8 Z 6, § 12, § 16 Abs. 1 Z 2, § 19 Abs. 5, § 23, § 24 Abs. 1 und 6, §§ 25 bis 33, § 34 Abs. 1 Z 1 und § 34 Abs. 2 sowie
+- 2. §§ 7 bis 9 und §§ 11 bis 35 für vor dem Zeitpunkt des Inkrafttretens der Glücksspielautomatenverordnung, BGBl. II Nr. 69/2012, erteilte Landesbewilligungen im Sinne des § 5 GSpG,
+jeweils in der Fassung der Verordnung BGBl. II Nr. 69/2012, treten mit 1. August 2013 in Kraft:
+(2) Der Titel, das Inhaltsverzeichnis, § 1, § 3, § 5 Abs. 1, § 7 Abs. 2 und 4, § 10 Abs. 1, § 22 Abs. 1, § 24 Abs. 3 bis 7, § 27 Abs. 4, § 28 Z 7, § 29 Abs. 7, § 32, § 33 Abs. 2 und 3, §§ 39 bis 44 sowie die Anlage, jeweils in der Fassung der Verordnung, BGBl. II Nr. 234/2013, treten mit 1. August 2013 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40137224","since":"2012-03-17"} -->
+<!-- {"label":"Anl. 1","id":"NOR40155271","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
-**Anlage zur Glücksspielautomatenverordnung**
+**Anlage zur Automatenglücksspielverordnung**
 **Detailspezifikation 1:**
 **GSA-Protokolle der Gaming Standards Association**
-| Protokoll | Version ++++++-. hsd |
-| G2S Message Protokoll | Version v1.1 entsprechend der Spezifikation "G2S™ Message Protocol v1.1, Document ID gsa-p0075.024.00, released 2011/03/04 by Gaming Standards Association (GSA)" oder eine dazu kompatible höhere Version |
-| P2P Message Protokoll | Version v1.1.3 entsprechend der Spezifikation "GSA Point to Point SOAP/HTTPS Transport and Security Specification v1.1.3, Document ID gsa-p0065.036.00, released 2011/01/07 by Gaming Standards Association (GSA)" oder eine dazu kompatible höhere Version |
-| SSL/TLS | Version analog der aktuellen P2P Message Protokoll Spezifikation |
-Die Versionsbeschreibungen können über die Web-Seite der Gaming Standards Association http://www.gamingstandards.com abgerufen werden.
-**Detailspezifikation 2:**
-**Elektronische Zähler (Meters)**
-**Buchhaltungszähler**
-| Zähler | Zählerinhalt | Zählervarianten |
-| Turnover Meter | Gesamtbetrag aller eingesetzten Spielbeträge | - Gesamtzähler - je ein Subzähler pro Spielprogramm und Gewinnausschüttungsquote |
-| Total Wins Meter | Gesamtbetrag aller gewonnenen Spielbeträge | - Gesamtzähler - je ein Subzähler pro Spielprogramm und Gewinnausschüttungsquote |
-| In Meter | Summe aller eingebrachten und verbuchten Spielbeträge | - Gesamtzähler - je ein Subzähler pro Einbringungsmöglichkeit und Gewinnausschüttungsquote |
-| Out Meter | Summe aller ausbezahlten Spielbeträge | - Gesamtzähler - je ein Subzähler pro Auszahlungsmöglichkeit und Gewinnausschüttungsquote |
-| Cancelled Credits Meter | Gesamtbetrag aller außerhalb des Glücksspielautomaten ausbezahlten Spielbeträge (Handkassa) | - Gesamtzähler |
-**Ereigniszähler**
-| Zähler | Zählerinhalt | Zählervarianten |
-| Games Meter since initialization | Gesamtanzahl Spiele seit Inbetriebnahme | - Gesamtzähler - je ein Subzähler pro Spielprogramm und Gewinnausschüttungsquote |
-| Games Meter since power reset | Gesamtanzahl Spiele seit Einschalten | - Gesamtzähler - je ein Subzähler pro Spielprogramm und Gewinnausschüttungsquote |
-| Games Meter since door closed | Gesamtanzahl Spiele seit Gerätetürschließung | - Gesamtzähler - je ein Subzähler pro Spielprogramm und Gewinnausschüttungsquote |
-| Door Meters | Gesamtanzahl der Türöffnungen | - Gesamtzähler pro Tür |
-**Detailspezifikation 3:**
-**Anforderungsbestätigung für Prüfunternehmen gem. § 31 Glücksspielautomatenverordnung**
-**Confirmation of authorization of a Test Institute according to § 31 Glücksspielautomatenverordnung (EGM Regulation)**
-| Prüfunternehmen Test Institute |
-- 1. Prüfstelle
-Testing Center
-| Ausstellende Niederlassung [Name, Adresse] Issuing Office [name, address] |
-| Durchführende Niederlassung [Name, Adresse] Evaluating Office [name, address] |
-- 2. Typengutachten
-Type Certificate
-| Typengutachten Nr. Type Certificate No. |
-| Ausstelldatum Date of issue |
-- 3. Bestätigung der Anforderungen
-Confirmation of the requirements
-Das oben angeführte Prüfunternehmen bestätigt, dass zum Zeitpunkt der Erstellung des Typengutachtens folgende Anforderungen erfüllt waren:
-The above-mentioned Testing Institute confirms that the requirements listed below were fulfilled at the time of creation of the Type Certificate:
-| Anforderung Requirement | erfüllt [ja/nein] complied [yes/no] |
-| Akkreditiert gem. § 31 Z 1 Glücksspielautomatenverordnung Accredited according § 31 Z 1 Glücksspielautomatenverordnung (EGM Regulation) |
-| Prüferqualifikation gem. § 31 Z 2 Glücksspielautomatenverordnung Tester Experience according § 31 Z 2 Glücksspielautomatenverordnung (EGM Regulation) |
-| Keine wirtschaftlichen Abhängigkeiten gem. § 31 Z 3 Glücksspielautomatenverordnung No economic dependency according § 31 Z 3 Glücksspielautomatenverordnung (EGM Regulation) |
-[Datum, Unterschrift Zeichnungsberechtigter]
-[Date, signature by authorized signatory]
-**Detailspezifikation 4:**
-**Non-Disclosure-Agreement**
-**Geheimhaltungsvereinbarung**
-für den Zutritt des Bewilligungsinhabers in die Bundesrechenzentrum GmbH gemäß § 27 Abs. 3 Glücksspielautomatenverordnung
-**(einseitig)**
-**zwischen**
-**Bundesrechenzentrum GmbH**
-**Hintere Zollamtstraße 4**
-**1030 Wien**
-**(im Folgenden "BRZ GmbH" genannt)**
-**und**
-**XXXXX XXXXX**
-**XXXXX XX**
-**XXXX XXXXX**
-**(im Folgenden "PARTNER " genannt)**
-- 1. Während der Geschäftsbeziehung mit XXXXX XXXXX stellt die BRZ GmbH dem PARTNER im Sinne der Vertraulichkeit schutzwürdige Informationen zur Verfügung.
-Zur Regelung der hiermit zusammenhängenden Fragen wird Folgendes vereinbart:
-- 2. Vertrauliche Informationen im Sinne dieser Vereinbarung sind sämtliche (Er)Kenntnisse technischer, kommerzieller oder organisatorischer Art, unabhängig von deren physikalischen Ausprägungen (körperlich oder unkörperlich) also in schriftlicher, mündlicher oder sonstiger Form (Dokumente einschließlich maschinenlesbarer Informationen und Dokumente, Software, Gegenstände, sonstige Materialien etc.). Als vertrauliche Informationen gelten auch alle Analysen, Daten, Studien und Ergebnisse sowie alle Dokumente, Verträge und sonstigen Informationen, welche dem PARTNER über die BRZ GmbH und/oder deren Kunden offen gelegt oder sonst bekannt werden. Als vertrauliche Information gilt auch der Umstand, dass die BRZ GmbH und der PARTNER in Vertragsverhandlungen eingetreten sind, sowie der Umstand, Zugang zu Informationen im Sinne des Punktes 2 zu haben.
-- 3. Alle Informationen im Sinne des Punktes 2, die dem PARTNER zugänglich oder auf andere Weise bekannt wurden, sind vor Dritten (ausgenommen Subunternehmern gemäß Pkt. 4) geheim zu halten. Die Überlassung der Informationen erfolgt ausschließlich für den in Punkt 1 genannten Zweck. Er wird sie nur denjenigen seiner MitarbeiterInnen seiner verbundenen Gesellschaften oder für ihn bzw. seine verbundenen Gesellschaften tätigen Beratern zugänglich machen, die diese zu dem vorgesehenen Zweck benötigen und die zu einer dieser Vereinbarung mindestens gleichwertigen Geheimhaltung aufgrund ihres Arbeitsvertrages oder aufgrund sonstiger schriftlicher Vereinbarung verpflichtet sind, solange und soweit die Informationen nicht
-  - a) dem Empfänger bereits vorher ohne Verpflichtung zur Geheimhaltung bekannt waren oder
-  - b) allgemein bekannt sind oder werden, ohne dass dies der Empfänger zu vertreten hat oder
-  - c) dem Empfänger von einem Dritten ohne Geheimhaltungsverpflichtung mitgeteilt bzw. überlassen werden oder
-  - d) vom Empfänger nachweislich unabhängig entwickelt worden sind oder
-  - e) aufgrund rechtlicher Vorschriften Gerichten oder Behörden zugänglich zu machen sind oder
-  - f) von der BRZ GmbH zur Bekanntmachung bereits schriftlich freigegeben worden sind.
-Das Vorliegen einer der vorgenannten Ausnahmen ist (ausgenommen lit. a, b und f) vor der Nutzung oder Veröffentlichung der Informationen der BRZ GmbH schriftlich nachzuweisen.
-- 4. Der PARTNER wird alle Rechte und Pflichten dieser Vereinbarung (ausgenommen Punkt 7) jedem/r seiner MitarbeiterInnen sowie jedem seiner Subunternehmer überbinden. Der PARTNER haftet der BRZ GmbH jedenfalls für alle seine MitarbeiterInnen und Subunternehmer, die er für die Erbringung der Leistungen gemäß Punkt 1 einsetzt, eingesetzt hat oder einsetzen wird, unabhängig davon, ob und in welcher vertraglichen Beziehung diese zu ihm stehen. Es haben ausschließlich nur Personen Zugriff, die zweckgebundene Resultate erarbeiten („Need To Know“).
-- 5. Der PARTNER gewährleistet hinsichtlich der Informationen Folgendes:
-    - - Verwahrung unter Verschluss.
-    - - Der PARTNER hat den Verlust von Informationen unverzüglich schriftlich anzuzeigen. Dies gilt auch für Verluste auf Grund von Raub, Einbruch, Diebstahl o.ä.
-    - - Informationen sind bei der Verwahrung sowie beim Transport gegen Einsichtnahme durch unberechtigte Dritte mit Maßnahmen zu schützen, die dem aktuellen Stand der Technik entsprechen.
-- 6. Unterlagen und auf Datenträger gespeicherte Informationen, welche die Voraussetzungen des Punktes 2 erfüllen, sowie sämtliche Kopien davon sind auf schriftliche Aufforderung der BRZ GmbH dieser unverzüglich zurückzugeben oder, wenn sie es wünscht, zu vernichten. Eine entsprechende Mitteilung hat bis spätestens drei Monate nach Beendigung der unter Punkt 1 genannten Zusammenarbeit schriftlich zu erfolgen.
-- 7. Im Falle jeden Verstoßes gegen diese Geheimhaltungsvereinbarung hat der PARTNER, sofern er den Verstoß verursacht hat, unabhängig vom Verschulden, eine Vertragsstrafe in der Höhe von EUR 25.000.- zu leisten.
-- 8. Diese Vereinbarung tritt mit ihrer Unterzeichnung durch den PARTNER in Kraft und gilt zeitlich unbefristet.
-- 9. Alle Änderungen und Ergänzungen dieser Vereinbarung bedürfen zu ihrer Rechtswirksamkeit der Schriftform. Auf dieses Formerfordernis kann nur schriftlich verzichtet werden.
-- 10. Diese Vereinbarung unterliegt österreichischem Recht unter Ausschluss seiner Verweisungsnormen. Zur Entscheidung von Streitigkeiten aus diesem Vertrag oder im Zusammenhang mit seiner Durchführung ist ausschließlich das sachlich zuständige Gericht in Wien berufen.
-- 11. Sollten eine oder mehrere Bestimmungen dieses Vertrages unwirksam sein oder werden oder sollte sich eine Regelungslücke herausstellen, so berührt dies die Gültigkeit der übrigen Bestimmungen dieses Vertrages nicht. Die Vertragspartner werden sich in diesen Fällen um Regelungen bemühen, die im wirtschaftlichen Ergebnis der unwirksamen Bestimmung möglichst nahe kommen.
-[Datum, Unterschrift Zeichnungsberechtigter]
-[Date, signature by authorized signatory]
-**Detailspezifikation 5i:**
-**Typengutachten**
-**Type Certificate**
-| Prüfunternehmen Test Institute |
-| Prüfer [Name] Tester [name] |
-| Type Certificate Nr. Type Certificate No. |
-| Ausstelldatum Date of issue |
-- 1. Prüfstelle
-Testing Center
-| Ausstellende Niederlassung [Name, Adresse] Issuing Office [name, address] |
-| Durchführende Niederlassung [Name, Adresse] Evaluating Office [name, address] |
-- 2. Auftraggeber
-Client / Applicant
-| Auftraggeber [Name, Adresse] Client/Applicant [name, address] |
-- 3. Glücksspielautomatentyp-Informationen
-EGM Type Information
-| Typenidentifikation (§ 32 Abs. 3 Glücksspielautomatenverordnung) Type Identifier |
-| Glücksspielautomatenhersteller [Name] EGM Manufacturer [name] |
-| Modellbezeichnung des Glücksspielautomaten Type/Product designation of the EGM |
-| Seriennummer (getesteter Glücksspielautomat) Serial number (tested EGM) |
-| Beschreibung des Glücksspielautomatentyps EGM Type Description |
-| Dokumentationsverweis(e) zum Glücksspiel-automatentyp EGM Type Documentation References |
-| Detaillierte Informationen zur System Hardware des Glücksspielautomatentyps Detailed Information on System Hardware of EGM Type |
-| System Hardware Hersteller[Name] Manufacturer [name] | System Hardware Bezeichnung[Name] System Hardware [name] | Hardwareidentifikationsmerkmal System Hardware ID |
-| Detaillierte Informationen zu den SW-Komponenten des Glücksspielautomatentyps Detailed Information on Software Components of the EGM Type |
-| Methode Prüfsummenermittlung/Start Wert Checksum method/Salt | SHA-256/ |
-| Komponenten Hersteller [Name] Component Manufacturer (name) | Komponenten Bezeichnung [Name] Component name | Komponentenart Component Type | Komponenten ID Component ID | Signaturwert Signature |
-| Systemsoftware Systemsoftware |
-| Spielprogramme Game Software |
-- 4. Angaben zur Prüfung
-Details on Testing
-| Prüfungsziel Test Objectives | Komponenten ID Component ID | Prüfberichtnummer Test Report No. | Ergebnis Result | Prüfbericht Dokumentname Designator Test Report |
-| Systemhardware Systemhardware |
-| Systemsoftware Systemsoftware |
-| Spielprogramme Game Software |
-Das oben angeführte Prüfunternehmen bestätigt, dass die unter Glücksspielautomatentyp-Informationen definierten Kombinationen von Hardware- und Softwarekomponenten den Bestimmungen des österreichischen Glücksspielgesetzes, der zu diesem Gesetz ergangenen Glücksspielautomatenverordnung und den nachfolgend angeführten Landesgesetzen entsprechen:
-The above-mentioned Testing Institute certifies that the combination of Hardware- and Software Components listed in section 3. (EGM Type Information) comply with the requirements of the Austrian Glücksspielgesetz (Gambling Act), with the orders of the Austrian Glücksspielautomatenverordnung (EGM Regulation) issued with the Gambling Act and with the State Laws listed below:
-| Bundesland Federal State | Landesgesetz State Law |
-[Datum, Unterschrift Zeichnungsberechtigter]
-[Date, signature by authorized signatory]
-**Detailspezifikation 6i:**
-**Prüfberichte für Hard- und Softwarekomponenten**
-**Prüfbericht Hardware**
-**Test Report Hardware**
-| Prüfunternehmen Test Institute |
-| Prüfer [Name] Tester [name] |
-| Prüfbericht Nr. Test Report No. |
-| Prüfbericht Dokumentname Designator Test Report |
-| Ausstelldatum Date of issue |
-- 1. Prüfstelle
-Testing Center
-| Ausstellende Niederlassung [Name, Adresse] Issuing Office [name, address] |
-| Durchführende Niederlassung [Name, Adresse] Evaluating Office [name, address] |
-- 2. Auftraggeber
-Client / Applicant
-| Auftraggeber [Name, Adresse] Client / Applicant [name, address] |
-- 3. Hardware-Komponenteninformationen
-Hardware Component Information
-| Komponentenhersteller [Name] Manufacturer [name] |
-| Komponentenbezeichnung Component Name |
-| Komponentenart Component Type |
-| Hardwareidentifikationsmerkmal System Hardware ID |
-| Komponentenbeschreibung Component Description |
-| Komponentendokumentation(en) Component Documentation Reference(s) |
-| Detaillierte Informationen zu Hardware-Komponenten Detailed Information on Hardware Components |
-| Hersteller Manufacturer | Komponenten ID / Modellnummer Product ID / Model No. | Funktion Function |
-- 4. Angaben zur Prüfung (je vorgesehener Komponentenkombination)
-Details on Testing (for each intended component combination)
-| Typenidentifikation der getesteten Komponentenkombination(§ 32 Abs. 3 Glücksspielautomatenverordnung) Type Identifier of the tested component combination |
-| Komponenten ID Component ID | Prüfungsschwerpunkt Test focus | Referenz-nummer des Tests Test reference No. | Ergeb-nis Result | Zusätzliche Details Additional details | Testbericht Anlagen-Nr. Test report attachment No. |
-| Funktionsweise Functionality |
-| Komponentenspezifische Tests Device Specific Tests |
-| Sonstige Hardware-Überprüfungen Further Hardware tests |
-Das oben angeführte Prüfungsunternehmen bestätigt, dass die unter Hardware-Komponenteninformation angeführte(n) Hardware-Komponente(n) den Bestimmungen des österreichischen Glücksspielgesetzes, der zu diesem Gesetz ergangenen Glücksspielautomatenverordnung und den nachfolgend angeführten Landesgesetzen entsprechen:
-The above-mentioned Testing Institute certifies that the Hardware Components listed in section 3. (Hardware Component Information) comply with the requirements of the Austrian Glücksspielgesetz (Gambling Act), with the orders of the Austrian Glücksspielautomatenverordnung (EGM Regulation) issued with the Gambling Act and with the State Laws listed below:
-| Bundesland Federal State | Landesgesetz State Law |
-[Datum, Unterschrift Zeichnungsberechtigter]
-[Date, signature by authorized signatory]
-**Prüfbericht Software**
-**Test Report Software**
-| Prüfunternehmen Test Institute |
-| Prüfer [Name] Tester [name] |
-| Prüfbericht Nr. Test Report No. |
-| Prüfbericht Dokumentname Designator Test Report |
-| Ausstelldatum Date of issue |
-- 1. Prüfstelle
-Testing Center
-| Ausstellende Niederlassung ([Name, Adresse] Issuing Office [name, address] |
-| Durchführende Niederlassung [Name, Adresse] Evaluating Office [name, address] |
-- 2. Auftraggeber
-Client / Applicant
-| Auftraggeber [Name, Adresse] Client / Applicant [name, address] |
-- 3. Software-Komponenteninformationen
-Software Component Information
-| Komponentenhersteller [Name] Manufacturer [name] |
-| Komponentenbezeichnung Component Name |
-| Komponentenart Component Type |
-| Komponentenbeschreibung Component Description |
-| Komponentendokumentation(en) Component Documentation |
-| Detaillierte Informationen zu System-Software-Komponente(n) / Spielprogramm-Komponente(n) Detailed Information on Software Components / Game Components |
-| Methode Prüfsummenermittlung/Start Wert Checksum method/Salt | SHA-256/ |
-| Komponenten ID Component ID | Speicher Medium Storage Media Type | Funktion Function | Position Position | Größe Size | Signaturwert Signature |
-- 4. Angaben zur Prüfung
-Details on Testing
-| Typenidentifikation der getesteten Komponentenkombination (§ 32 Abs. 3 Glücksspielautomatenverordnung) Type Identifier of the tested component combination |
-| Komponenten ID Component ID | Prüfungsschwerpunkt Test focus | Referenz-nummer des Tests Test refer-ence No. | Ergeb-nis Result | Zusätzliche Details Additional details | Testbericht Anlagen-Nr. Test Report attachment No. |
-| Zufallszahlengenerator Random number generator |
-| Gewinnausschüttungsquote Payout ratio |
-| G2S Kompatibilität G2S interoperability |
-| Sonstige Software-Überprüfungen Further Software tests |
-Das oben angeführte Prüfungsunternehmen bestätigt, dass die unter Software-Komponenteninformation angeführte(n) Software-Komponente(n) den Bestimmungen des österreichischen Glücksspielgesetzes, der zu diesem Gesetz ergangenen Glücksspielautomatenverordnung und den nachfolgend angeführten Landesgesetzen entsprechen:
-The above-mentioned Testing Institute certifies that the Software Components listed in section 3. (Software Component Information) comply with the requirements of the Austrian Glücksspielgesetz (Gambling Act), with the orders of the Austrian Glücksspielautomatenverordnung (EGM Regulation) issued with the Gambling Act and with the State Laws listed below:
-| Bundesland Federal State | Landesgesetz State Law |
-[Datum, Unterschrift Zeichnungsberechtigter]
-[Date, signature by authorized signatory]
-**Detailspezifikation 7:**
-Folgende personenbezogene Daten des und zum Bewilligungsinhaber werden gespeichert:
-| Juristische Person | Firmenname, Rechtsform, Umsatzsteuernummer, Glücksspielsteuernummer, Umsatzsteueridentifikation (UID), Steuersubjektidentifikation (SID) |
-| Adresse | Land, Postleitzahl, Ort, Gemeindekennziffer, Straße, Telefon, Telefax, Email-Adresse, Geographische Position (Längen und Breitengradinformation) |
-| Bewilligung | Geschäftszahl der Bewilligung, Beginn und Ende der Bewilligung, vergebende Stelle, Status (aufrecht/nicht aufrecht), Anzahl der Automaten, Beginn und Ende des Automatenbetriebes, Öffnungszeiten des Auotmatensalons |
-| Automat | Seriennummer, Typenidentifikation, Hersteller, Vignettennummer |
-| Automatentyp | Modellbezeichnung, Versionsnummer, Typenidentifikation, Typengutachten |
-| Technische Komponente | Bezeichnung, Versionsnummer, Herstellungsdatum, Kennzeichen über Funktionstüchtigkeit, Signaturwert, bautechnische Funktionalität, Hardwareidentifikationsmerkmal, Prüfbericht, Status (zB geprüft, beantragt) |
-| Automatenlogbuch | Inbetriebnahmedatum Automat, Status Automat (gültig/in Betrieb/außer Betrieb/ungültig), Anzahl der durchgeführten Spiele eines Spieltages, Gesamtbetrag der eingebrachten, eingesetzten, gewonnenen und ausbezahlten Geldbeträge eines Spieltages, Einzelspieldaten, Automatenereignisse |
+(Die Anlage zur Automatenglücksspielverordnung ist als PDF dokumentiert.)
