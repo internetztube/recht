@@ -41,13 +41,13 @@ language_status: "official"
 (4) Die Kanzleigeschäfte der Obersten Berufungs- und Disziplinarkommission werden vom Oberlandesgericht Wien geführt. Die hiefür beigezogenen Kanzleibediensteten und Schriftführer sind in dieser Eigenschaft an die Weisungen des Präsidenten der Obersten Berufungs- und Disziplinarkommission gebunden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40114150","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40154402","since":"2013-08-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 § 5. (1) Die für die festgelegten Wissensgebiete erforderliche Ergänzungsprüfung ist vor einem Senat der Ausbildungsprüfungskommission abzulegen. Der Antrag auf Durchführung der Ergänzungsprüfung kann nicht vor Rechtskraft der Entscheidung nach § 3 Abs. 4 gestellt werden. Ihm ist der Beleg über die Einzahlung der Prüfungsgebühr anzuschließen.
 (2) Die Ausbildungsprüfungskommissionen bestehen bei den Oberlandesgerichten. Ihr gehören der Präsident des Oberlandesgerichts als Präses, der Vizepräsident des Oberlandesgerichts als sein Stellvertreter und als weitere Mitglieder (Prüfungskommissäre) die erforderliche, durch den Präses zu bestimmende Anzahl von Richtern sowie von Universitätsprofessoren mit einer Lehrbefugnis an einer österreichischen Universität (Fakultät) für ein Fach aus einem der in § 3 Abs. 2 RAO, § 6a Abs. 2 NO beziehungsweise § 2a Abs. 2 RStDG genannten rechtswissenschaftlichen Wissensgebiete an.
 (3) Die Prüfungskommissäre aus dem Kreis der Richter werden vom Präsidenten des Oberlandesgerichts für jeweils fünf Jahre bestellt. Die Prüfungskommissäre aus dem Kreis der Universitätsprofessoren werden auf Vorschlag der für die Erlassung der curricula zuständigen Kollegialorgane jener Universitäten nach dem Universitätsgesetz 2002, die ein Studium des österreichischen Rechts (§ 3 RAO, § 6a NO und § 2a RStDG) eingerichtet haben, von der Österreichischen Universitätenkonferenz für jedes der vier Oberlandesgerichte für den gleichen Zeitraum bestellt, wobei jeweils zumindest ein Prüfungskommissär dem Bereich des Zivilrechts, ein Prüfungskommissär dem Bereich des Strafrechts und ein Prüfungskommissär dem Bereich des öffentlichen Rechts zuzuordnen sein muss.
 (4) Die Zuständigkeit der Ausbildungsprüfungskommission richtet sich nach dem Staat, über dessen Recht der Bewerber sein Universitätsdiplom erworben hat. Danach sind zuständig:
-- 1. die Ausbildungsprüfungskommission beim Oberlandesgericht Graz für die Griechische Republik, die Italienische Republik, die Republik Malta, die Portugiesische Republik, die Republik Slowenien, das Königreich Spanien und die Republik Zypern;
+- 1. die Ausbildungsprüfungskommission beim Oberlandesgericht Graz für die Griechische Republik, die Italienische Republik, die Republik Kroatien, die Republik Malta, die Portugiesische Republik, die Republik Slowenien, das Königreich Spanien und die Republik Zypern;
 - 2. die Ausbildungsprüfungskommission beim Oberlandesgericht Innsbruck für das Königreich Belgien, die Französische Republik, das Großherzogtum Luxemburg, das Königreich der Niederlande, das Fürstentum Liechtenstein und die Schweizerische Eidgenossenschaft;
 - 3. die Ausbildungsprüfungskommission beim Oberlandesgericht Linz für die Republik Bulgarien, die Republik Estland, die Republik Lettland, die Republik Litauen, Rumänien, die Slowakische Republik und die Tschechische Republik;
 - 4. die Ausbildungsprüfungskommission beim Oberlandesgericht Wien für das Königreich Dänemark, die Bundesrepublik Deutschland, die Republik Finnland, Irland, die Republik Island, das Königreich Norwegen, die Republik Polen, das Königreich Schweden, die Republik Ungarn, das Vereinigte Königreich Großbritannien und Nordirland sowie für alle sonstigen, nicht in den Z 1 bis 4 genannten Staaten.
@@ -153,6 +153,18 @@ language_status: "official"
 **Artikel III**
 (1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des Art. I § 6 Abs. 2 letzter Satz im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
+
+## Art. 11 § 8
+<!-- {"label":"Art. 11 § 8","id":"NOR40154404","since":"2013-08-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu § 12, BGBl. Nr. 523/1987)**
+§ 8. § 12 ABAG (Art. 3), §§ 12, 13 und 20 NPG (Art. 8) sowie § 12 RAPG (Art. 9) sind anzuwenden, wenn der Antrag auf Zulassung zur Prüfung beziehungsweise zur ersten Teilprüfung nach dem 31. August 2013 bei der Prüfungskommission eingebracht wird. Im Fall der Wiederholung der Prüfung ist insoweit der Zeitpunkt der erstmaligen Antragstellung maßgeblich.
+
+## Art. 11 § 12
+<!-- {"label":"Art. 11 § 12","id":"NOR40154405","since":"2013-08-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu den §§ 2, 5 und 12, BGBl. Nr. 523/1987)**
+§ 12. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## Art. 11 § 15
 <!-- {"label":"Art. 11 § 15","id":"NOR40115377","since":"2009-12-31"} -->
