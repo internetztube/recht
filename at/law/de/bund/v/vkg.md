@@ -63,31 +63,32 @@ language_status: "official"
 (7) Im Übrigen gilt § 2 Abs. 6 bis 8.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40057692","since":"2004-11-16","amended_by":"BGBl. I Nr. 124/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40154098","since":"2013-08-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Karenz des Adoptiv- oder Pflegevaters**
 § 5. (1) Anspruch auf Karenz unter den in §§ 2, 3 und 4 genannten Voraussetzungen und Bedingungen hat, sofern im Folgenden nicht anderes bestimmt ist, auch ein Arbeitnehmer, der ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat,
-- 1. allein oder mit seiner Ehegattin an Kindes Statt angenommen hat (Adoptivvater);
+- 1. an Kindes Statt angenommen hat (Adoptivvater);
 - 2. in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen hat (Pflegevater).
-(2) Bei Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege beginnt die Karenz mit dem Tag der Annahme, der Übernahme oder im Anschluss an eine Karenz der Mutter, Adoptiv- oder Pflegemutter.
+(2) Bei Annahme an Kindes Statt oder der Übernahme in unentgeltliche Pflege beginnt die Karenz mit dem Tag der Annahme, der Übernahme oder im Anschluss an eine Karenz des anderen Elternteils, Adoptiv- oder Pflegeelternteils.
 (3) Nimmt der Arbeitnehmer Karenz zum frühest möglichen Zeitpunkt in Anspruch, hat er seinem Arbeitgeber unverzüglich Beginn und Dauer der Karenz nach §§ 2 oder 3 bekannt zu geben. Unbeschadet des Ablaufs dieser Frist kann Karenz nach den §§ 2 oder 3 vereinbart werden.
 (4) Nimmt ein Arbeitnehmer ein Kind nach Ablauf des 18. Lebensmonates, jedoch vor Vollendung des zweiten Lebensjahres an Kindes Statt an oder nimmt er es in unentgeltliche Pflege in der Absicht, es an Kindes Statt anzunehmen, kann er Karenz im Ausmaß bis zu sechs Monaten auch über das zweite Lebensjahr des Kindes in Anspruch nehmen.
 (5) Nimmt ein Arbeitnehmer ein Kind nach Ablauf des zweiten Lebensjahres, jedoch vor Vollendung des siebenten Lebensjahres des Kindes an Kindes Statt an oder nimmt er es in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege, hat er aus Anlass der Adoption oder Übernahme in unentgeltliche Pflege Anspruch auf Karenz im Ausmaß von sechs Monaten. Im Übrigen gelten die §§ 2 und 3.
+(6) Die §§ 3 und 4 sind mit der Maßgabe anzuwenden, dass an die Stelle des Begriffs „ die Mutter“ in der jeweils verwendeten grammatikalischen Form der Begriff „ der andere Elternteil“ in der jeweils richtigen grammatikalischen Form tritt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40022228","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40154099","since":"2013-08-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
-**Karenz bei Verhinderung der Mutter**
-§ 6. (1) Ist die Mutter, Adoptiv- oder Pflegemutter durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind selbst zu betreuen, ist dem Arbeitnehmer (Vater, Adoptiv- oder Pflegevater im Sinne des § 5 Abs. 1) auf sein Verlangen für die Dauer der Verhinderung, längstens jedoch bis zum Ablauf des zweiten Lebensjahres des Kindes, jedenfalls Karenz zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt. Dasselbe gilt bei Verhinderung einer Mutter, Adoptiv- oder Pflegemutter, die zulässigerweise nach Ablauf des zweiten Lebensjahres des Kindes Karenz in Anspruch nimmt.
+**Karenz bei Verhinderung des anderen Elternteils**
+§ 6. (1) Ist der andere Elternteil, Adoptiv- oder Pflegeelternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind selbst zu betreuen, ist dem Arbeitnehmer (Vater, Adoptiv- oder Pflegevater im Sinne des § 5 Abs. 1) auf sein Verlangen für die Dauer der Verhinderung, längstens jedoch bis zum Ablauf des zweiten Lebensjahres des Kindes, jedenfalls Karenz zu gewähren, wenn er mit dem Kind im gemeinsamen Haushalt lebt. Dasselbe gilt bei Verhinderung eines anderen Elternteils, Adoptiv- oder Pflegeelternteils, der zulässigerweise nach Ablauf des zweiten Lebensjahres des Kindes Karenz in Anspruch nimmt.
 (2) Ein unvorhersehbares und unabwendbares Ereignis liegt nur vor bei:
 - 1. Tod,
 - 2. Aufenthalt in einer Heil- und Pflegeanstalt,
 - 3. Verbüßung einer Freiheitsstrafe sowie bei einer anderweitigen auf behördlicher Anordnung beruhenden Anhaltung,
 - 4. schwerer Erkrankung,
-- 5. Wegfall des gemeinsamen Haushaltes der Mutter, Adoptiv- oder Pflegemutter mit dem Kind oder der Betreuung des Kindes.
+- 5. Wegfall des gemeinsamen Haushaltes des anderen Elternteils, Adoptiv- oder Pflegeelternteils mit dem Kind oder der Betreuung des Kindes.
 (3) Der Anspruch auf Karenz steht auch dann zu, wenn der Arbeitnehmer bereits Karenz verbraucht, eine vereinbarte Teilzeitbeschäftigung angetreten oder beendet oder für einen späteren Zeitpunkt Karenz oder Teilzeitbeschäftigung angemeldet hat.
 (4) Der Arbeitnehmer hat Beginn und voraussichtliche Dauer der Karenz seinem Arbeitgeber unverzüglich bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
-(5) Die §§ 7 bis 7c sind anzuwenden.
+(5) Die §§ 7 bis 7c sind mit der Maßgabe anzuwenden, dass an die Stelle des Begriffs „ die Mutter“ in der jeweils verwendeten grammatikalischen Form der Begriff „ der andere Elternteil“ in der jeweils richtigen grammatikalischen Form tritt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40052586","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
@@ -195,10 +196,10 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 (3) Wird während der Teilzeitbeschäftigung ohne Zustimmung des Arbeitgebers eine weitere Erwerbstätigkeit aufgenommen, kann der Arbeitgeber binnen acht Wochen ab Kenntnis entgegen Abs. 1 und 2 eine Kündigung wegen dieser Erwerbstätigkeit aussprechen.
 
 ## § 8g
-<!-- {"label":"§ 8g","id":"NOR40052595","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 8g","id":"NOR40154101","since":"2013-08-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Teilzeitbeschäftigung des Adoptiv- oder Pflegevaters**
-§ 8g. Die §§ 8 bis 8f gelten auch für einen Adoptiv- oder Pflegevater mit der Maßgabe, dass die Teilzeitbeschäftigung frühestens mit der Annahme oder der Übernahme des Kindes beginnen kann. Beabsichtigt der Arbeitnehmer die Teilzeitbeschäftigung zum frühest möglichen Zeitpunkt, hat er dies dem Arbeitgeber einschließlich Beginn, Dauer, Ausmaß und Lage unverzüglich bekannt zu geben.
+§ 8g. Die §§ 8 bis 8f gelten auch für einen Adoptiv- oder Pflegevater mit der Maßgabe, dass die Teilzeitbeschäftigung frühestens mit der Annahme oder der Übernahme des Kindes beginnen kann. Beabsichtigt der Arbeitnehmer die Teilzeitbeschäftigung zum frühest möglichen Zeitpunkt, hat er dies dem Arbeitgeber einschließlich Beginn, Dauer, Ausmaß und Lage unverzüglich bekannt zu geben. § 8b Abs. 1 ist weiters mit der Maßgabe anzuwenden, dass an Stelle des Ausdrucks „die Mutter“ der Ausdruck „der andere Elternteil“ tritt.
 
 ## § 8h
 <!-- {"label":"§ 8h","id":"NOR40052596","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
@@ -207,13 +208,13 @@ angetreten werden. In diesem Fall hat der Arbeitnehmer dies dem Arbeitgeber eins
 § 8h. Die §§ 8 bis 8g sind auch für eine vom Arbeitnehmer beabsichtigte Änderung der Lage der Arbeitszeit mit der Maßgabe anzuwenden, dass das Ausmaß der Arbeitszeit außer Betracht bleibt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40052597","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40154102","since":"2013-08-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Abschnitt 4**
 **Sonstige Bestimmungen**
 **Spätere Geltendmachung der Karenz**
-§ 9. (1) Lehnt der Arbeitgeber der Mutter, Adoptiv- oder Pflegemutter eine Teilzeitbeschäftigung ab und nimmt die Mutter keine Karenz für diese Zeit in Anspruch, so kann der Arbeitnehmer für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes, Karenz in Anspruch nehmen.
-(2) Der Arbeitnehmer hat Beginn und Dauer der Karenz unverzüglich nach Ablehnung der Teilzeitbeschäftigung durch den Arbeitgeber der Mutter bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
+§ 9. (1) Lehnt der Arbeitgeber des anderen Elternteils, Adoptiv- oder Pflegeelternteils eine Teilzeitbeschäftigung ab und nimmt der andere Elternteil keine Karenz für diese Zeit in Anspruch, so kann der Arbeitnehmer für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes, Karenz in Anspruch nehmen.
+(2) Der Arbeitnehmer hat Beginn und Dauer der Karenz unverzüglich nach Ablehnung der Teilzeitbeschäftigung durch den Arbeitgeber des anderen Elternteils bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40111595","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
