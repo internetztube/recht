@@ -47,7 +47,7 @@ language_status: "official"
 - 3. ein Vorname nicht dem Geschlecht des Antragstellers entspricht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40147156","since":"2013-04-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40154695","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Versagung der Bewilligung**
 § 3. (1) Die Änderung des Familiennamens oder Vornamens darf nicht bewilligt werden, wenn
@@ -60,7 +60,7 @@ language_status: "official"
 - 7. der beantragte Vorname nicht gebräuchlich ist oder als erster Vorname nicht dem Geschlecht des Antragstellers entspricht;
 - 8. der Antragsteller die Änderung eines Familiennamens oder Vornamens beantragt, den er durch eine Namensänderung auf Grund eines von ihm selbst gestellten Antrags innerhalb der letzten zehn Jahre erhalten hat; dies gilt nicht, wenn die Namensänderung nach § 2 Abs. 1 Z 5 bis 9a erfolgen soll.
 (2) Die Namensänderung ist jedoch zulässig, wenn
-- 1. eine Namensänderung nach § 2 Abs. 1 Z 7 bis 9a beantragt wird;
+- 1. im Fall des Abs. 1 Z 4 eine Namensänderung nach § 2 Abs. 1 Z 5, 7 bis 9a beantragt wird;
 - 2. im Fall des Abs. 1 Z 5 der Antragsteller aus besonders gewichtigen Gründen einen bestimmten Familiennamen wünscht.
 
 ## § 4
@@ -124,14 +124,15 @@ language_status: "official"
 (3) Zwischenstaatliche Übereinkommen auf dem Gebiet des Namensrechts werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40147159","since":"2013-01-12","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40154697","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 11. (1) Dieses Bundesgesetz tritt am 1. Juli 1988 in Kraft.
 (2) Ferner treten in Kraft:der § 1 Abs. 1, die §§ 2, 3 Abs. 1 Z 3 bis 8 und Abs. 2, die §§ 4 bis 6, 8, 9, 10 Abs. 2a, die §§ 11 und 12 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1995 mit 1. Mai 1995.
 (2a) Die §§ 2 Abs. 1 Z 7a, 3 Abs. 2 Z 1 lit. c sowie 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.(3) Verordnungen zur Durchführung dieses Bundesgesetzes können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten frühestens mit diesem Bundesgesetz in Kraft.
 (4) Verordnungen zur Durchführung des Bundesgesetzes BGBl. Nr. 25/1995 können von dem der Kundmachung des genannten Bundesgesetzes folgenden Tag an erlassen werden. Sie treten frühestens mit 1. Mai 1995 in Kraft.
 (5) Die §§ 2 und 3 in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013 treten mit 1. April 2013 in Kraft.
-(5) Der § 9 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 tritt mit 1. November 2013 in Kraft.
+(6) Der § 9 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 tritt mit 1. November 2013 in Kraft.
+(7) § 3 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 tritt mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. April 2013 in Kraft (wobei die Z 5 des Artikel 8 des Kindschafts- und Namensrechts-Änderungsgesetz 2013 gleichzeitig entfällt). § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12065063","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
