@@ -2128,22 +2128,22 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 (3) Artikel VI ist auf alle Erklärungen anzuwenden, die nach dem 30. Juni 2007 beim Notar oder Rechtsanwalt bzw. bei der Österreichischen Notariatskammer einlangen.
 
 ## Art. 11 § 5
-<!-- {"label":"Art. 11 § 5","id":"NOR40114752","since":"2009-12-31"} -->
+<!-- {"label":"Art. 11 § 5","id":"NOR40154385","since":"2013-08-01"} -->
 
-**(Anm.: aus BGBl. I Nr. 141/2009, zu § 14, RGBl. Nr. 75/1871)**
-§ 5. § 14 Abs. 1 und 2 NO (Art. 2) ist anzuwenden, wenn die Ernennung zum Notar nach dem 31. Dezember 2009 erfolgt.
+**(Anm.: aus BGBl. I Nr. 159/2013, zu § 121, RGBl. Nr. 75/1871)**
+§ 5. § 121 Abs. 1 NO (Art. 2) ist auf Bestellungen anzuwenden, die nach dem 31. August 2013 erfolgen.
 
 ## Art. 11 § 6
-<!-- {"label":"Art. 11 § 6","id":"NOR40114753","since":"2009-12-31"} -->
+<!-- {"label":"Art. 11 § 6","id":"NOR40154386","since":"2013-08-01"} -->
 
-**(Anm.: aus BGBl. I Nr. 141/2009, zu § 62a, RGBl. Nr. 75/1871)**
-§ 6. § 62a NO (Art. 2) ist auf Notariatsakte und notarielle Protokolle anzuwenden, die nach dem 31. Dezember 2009 errichtet werden.
+**(Anm.: aus BGBl. I Nr. 159/2013, zu den §§ 127 und 160, RGBl. Nr. 75/1871)**
+§ 6. § 127 Abs. 2, § 160 Abs. 1 Z 1 und 3 und § 160 Abs. 5 NO (Art. 2) sind auf pflichtwidrige Verhaltensweisen anzuwenden, die nach dem 31. August 2013 gesetzt werden.
 
 ## Art. 11 § 7
-<!-- {"label":"Art. 11 § 7","id":"NOR40114754","since":"2009-12-31"} -->
+<!-- {"label":"Art. 11 § 7","id":"NOR40154387","since":"2013-08-01"} -->
 
-**(Anm.: aus BGBl. I Nr. 141/2009, zu § 69, RGBl. Nr. 75/1871)**
-§ 7. § 69 Abs. 3 NO (Art. 2) ist auf Notariatsakte anzuwenden, die nach dem 31. Dezember 2009 errichtet werden.
+**(Anm.: aus BGBl. I Nr. 159/2013, zu § 171, RGBl. Nr. 75/1871)**
+§ 7. § 171 Abs. 2 erster Satz NO (Art. 2) ist anzuwenden, wenn die darin vorgesehenen Wahlen nach dem 31. August 2013 durchgeführt werden; die Amtsdauer der vor dem Inkrafttreten dieses Bundesgesetzes gewählten Organe bleibt unberührt.
 
 ## Art. 11 § 8
 <!-- {"label":"Art. 11 § 8","id":"NOR40114755","since":"2009-12-31"} -->
@@ -2168,6 +2168,12 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 
 **(Anm.: aus BGBl. I Nr. 141/2009, zu § 183, RGBl. Nr. 75/1871)**
 § 11. § 183 Abs. 1 und 1a NO (Art. 2) ist auf Verfahren zur Prüfung der bleibenden Unfähigkeit zur Amtsführung anzuwenden, die nach dem 31. Dezember 2009 eingeleitet werden.
+
+## Art. 11 § 12
+<!-- {"label":"Art. 11 § 12","id":"NOR40154388","since":"2013-08-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu den §§ 11, 87, 89a, 103, 121, 127, 140b, 146, 160, 165, 171 und 173, RGBl. Nr. 75/1871)**
+§ 12. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## Art. 11 § 15
 <!-- {"label":"Art. 11 § 15","id":"NOR40115414","since":"2009-12-31"} -->
