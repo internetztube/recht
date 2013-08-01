@@ -62,14 +62,14 @@ language_status: "official"
 (3) Wird in einem Bundesgesetz die Anwendung des Polizeibefugnis-Entschädigungsgesetzes angeordnet und fällt die Aufgabe in den Wirkungsbereich eines anderen Bundesministers, so tritt in Verfahren nach diesem Bundesgesetz an die Stelle des Bundesministers für Inneres der jeweils zuständige Bundesminister.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40021164","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40154741","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 8. (1) Der Bundesminister für Inneres hat über den Antrag einen Bescheid zu erlassen. Hiebei hat er, ohne an eine vom Antragsteller allenfalls vorgenommene nähere Bestimmung des Anspruches gebunden zu sein, über das Bestehen einer Ersatzpflicht und - nach Erfordernis - über
 - 1. die im Verhältnis zu einem allenfalls bestehenden Verschulden des Antragstellers gerechtfertigte Ersatzquote sowie
 - 2. die sich daraus und aus dem erlittenen Schaden ergebende Schadloshaltung
 abzusprechen.
-(2) Übersteigt der Betrag der Schadloshaltung, die einem Geschädigten zuerkannt werden soll, 2 180 Euro, so hat der Bundesminister für Inneres ein Gutachten der Finanzprokuratur nach § 1 Abs. 1 Z 2 des Prokuraturgesetzes, StGBl. Nr. 172/1945, einzuholen.
-(3) Hat der Bundesminister für Inneres im Rahmen des Parteiengehörs (§ 45 Abs. 3 AVG 1950) den Antragsteller auch darüber in Kenntnis gesetzt, wie er gemäß Abs. 1 zu entscheiden beabsichtigt, so bedarf ein dementsprechend abgefaßter Bescheid keiner Begründung, wenn der Antragsteller binnen einer ihm einzuräumenden Frist von mindestens zwei Wochen der in Aussicht genommenen Entscheidung ausdrücklich zugestimmt hat.
+(2) Übersteigt der Betrag der Schadloshaltung, die einem Geschädigten zuerkannt werden soll, 2 180 Euro, so hat der Bundesminister für Inneres ein Gutachten der Finanzprokuratur nach § 2 Abs. 1 Z 6 des Finanzprokuraturgesetzes – ProkG, BGBl. I Nr. 110/2008, einzuholen.
+(3) Hat der Bundesminister für Inneres im Rahmen des Parteiengehörs (§ 45 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991) den Antragsteller auch darüber in Kenntnis gesetzt, wie er gemäß Abs. 1 zu entscheiden beabsichtigt, so bedarf ein dementsprechend abgefaßter Bescheid keiner Begründung, wenn der Antragsteller binnen einer ihm einzuräumenden Frist von mindestens zwei Wochen der in Aussicht genommenen Entscheidung ausdrücklich zugestimmt hat.
 (4) Die Anfechtung von Bescheiden gemäß Abs. 1 und 3 bei Verwaltungs- oder Verfassungsgerichtshof ist unzulässig.
 
 ## § 9
@@ -87,10 +87,10 @@ abzusprechen.
 § 10. Wurde wegen desselben Schadens auch nach dem Amtshaftungsgesetz ein Ersatzanspruch gegen den Bund geltend gemacht, so steht dies einer Entscheidung gemäß § 8 nicht entgegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12012602","since":"1989-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40154743","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 11. (1) Der Rückersatz (§ 4) ist vom Bundesminister für Inneres mit Bescheid zu fordern.
-(2) Hat der Bundesminister für Inneres im Rahmen des Parteiengehörs (§ 45 Abs. 3 AVG 1950) den Entschädigten auch darüber in Kenntnis gesetzt, welchen Rückersatz er zu fordern beabsichtige, so bedarf ein dementsprechend abgefaßter Bescheid keiner Begründung, wenn der Antragsteller binnen einer ihm einzuräumenden Frist von mindestens zwei Wochen der in Aussicht genommenen Entscheidung ausdrücklich zugestimmt hat.
+(2) Hat der Bundesminister für Inneres im Rahmen des Parteiengehörs (§ 45 Abs. 3 AVG) den Entschädigten auch darüber in Kenntnis gesetzt, welchen Rückersatz er zu fordern beabsichtige, so bedarf ein dementsprechend abgefaßter Bescheid keiner Begründung, wenn der Antragsteller binnen einer ihm einzuräumenden Frist von mindestens zwei Wochen der in Aussicht genommenen Entscheidung ausdrücklich zugestimmt hat.
 (3) In allen Fällen ist eine angemessene Leistungsfrist zu bestimmen. Über Antrag des Geschädigten ist aus berücksichtigungswürdigen Gründen die Zahlung in Teilbeträgen zu bewilligen.
 (4) Die Anfechtung von Bescheiden gemäß Abs. 1 und 2 bei Verwaltungs- oder Verfassungsgerichtshof ist unzulässig.
 
@@ -134,12 +134,13 @@ Schäden im Sinne des § 1 verursacht worden sind, hat der Bund im Umfang und un
 (2) Bei der Bemessung der Strafe ist insbesondere auf die Schwere des den Täter treffenden Vorwurfes und auf die Höhe der nicht mitgeteilten Versicherungsleistung Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40138840","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 17","id":"NOR40154745","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 17. (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1989 in Kraft und ist nur auf solche Fälle anzuwenden, in denen die Ausübung der Zwangsbefugnisse nicht vor diesem Tage erfolgte. § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juli 1996 in Kraft.
 (2) Die §§ 8 Abs. 2 und 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (3) § 7 Abs. 3 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft.
 (4) § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(5) § 8 Abs. 2 und 3 sowie § 11 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft. § 3 Abs. 2, § 5 Abs. 1, § 8 Abs. 4, § 9 Abs. 2, § 11 Abs. 4 sowie § 12 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12012609","since":"1989-01-01"} -->

@@ -13,19 +13,19 @@ language_status: "official"
 # Bundes-Gemeindeaufsichtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12006755","since":"1967-04-06"} -->
+<!-- {"label":"§ 1","id":"NOR40154654","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 1. (1) Die Aufsicht des Bundes über die Gemeinden im Sinne des Artikels 119a des Bundes-Verfassungsgesetzes in der Fassung von 1929 ist nach den Bestimmungen dieses Bundesgesetzes auszuüben.
-(2) Die Bestimmungen dieses Bundesgesetzes - ausgenommen § 11 - gelten nicht für die Bundeshauptstadt Wien.
-(3) Aufgaben der Gemeinde im Sinne dieses Bundesgesetzes sind Vollzugsakte (Maßnahmen), die von der Gemeinde in Angelegenheiten aus dem Bereiche der Bundesvollziehung im eigenen Wirkungsbereiche (Artikel 118 des Bundes-Verfassungsgesetzes in der Fassung von 1929; B.-VG.) zu besorgen sind.
+§ 1. (1) Die Aufsicht des Bundes über die Gemeinden im Sinne des Artikels 119a des Bundes-Verfassungsgesetzes (B-VG), BGBl. Nr. 1/1930 ist nach den Bestimmungen dieses Bundesgesetzes auszuüben.
+(2) Die Bestimmungen dieses Bundesgesetzes – ausgenommen § 11 – gelten nicht für die Bundeshauptstadt Wien.
+(3) Aufgaben der Gemeinde im Sinne dieses Bundesgesetzes sind Vollzugsakte (Maßnahmen), die von der Gemeinde in Angelegenheiten aus dem Bereiche der Bundesvollziehung im eigenen Wirkungsbereiche (Artikel 118 B-VG) zu besorgen sind.
 (4) Die Bestimmungen dieses Bundesgesetzes sind auf die Aufsicht über Gemeindeverbände entsprechend anzuwenden, soweit diese Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde aus dem Bereich der Bundesvollziehung besorgen.
-(5) Die Aufsicht des Bundes nach Artikel 15 Abs. 2 und Artikel 102 Abs. 7 B.-VG. wird durch dieses Bundesgesetz nicht berührt.
+(5) Die Aufsicht des Bundes nach Artikel 15 Abs. 2 B-VG wird durch dieses Bundesgesetz nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12006757","since":"1967-04-06"} -->
+<!-- {"label":"§ 2","id":"NOR40155013","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 2. (1) Die Aufsicht des Bundes ist dahin auszuüben, daß die Gemeinde bei Besorgung ihrer Aufgaben (§ 1 Abs. 3) die Gesetze und Verordnungen nicht verletzt, insbesondere ihren Wirkungsbereich nicht überschreitet und die ihr gesetzlich obliegenden Aufgaben erfüllt.
-(2) Wenn von der Gemeinde Vollzugsakte rechtswidrig gesetzt oder unterlassen werden, ist, soweit die nach Artikel 10 B.-VG. erlassenen Bundesgesetze nicht anderes bestimmen, nach Maßgabe dieses Bundesgesetzes Abhilfe zu schaffen.
+(2) Wenn von der Gemeinde Vollzugsakte rechtswidrig gesetzt oder unterlassen werden, ist, soweit die nach Artikel 10 B-VG erlassenen Bundesgesetze nicht anderes bestimmen, nach Maßgabe dieses Bundesgesetzes Abhilfe zu schaffen.
 (3) Auf die Ausübung des Aufsichtsrechtes durch die Aufsichtsbehörde steht außer in den Fällen der §§ 5 und 7 ein Rechtsanspruch nicht zu.
 
 ## § 3
@@ -64,10 +64,10 @@ language_status: "official"
 (6) Gegen den Bescheid eines Organs einer Stadt mit eigenem Statut ist eine Vorstellung nicht zulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12006766","since":"1967-04-06"} -->
+<!-- {"label":"§ 8","id":"NOR40154656","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 8. (1) Außer im Falle des § 7 kann ein rechtskräftiger Bescheid eines Gemeindeorgans von der Aufsichtsbehörde nur aus den Gründen des § 68 Abs. 3 und 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172, aufgehoben werden.
-(2) Nach Ablauf von drei Jahren nach Erlassung eines Bescheides ist dessen Nichtigerklärung aus den Gründen des § 68 Abs. 4 lit. a des Allgemeinen Verwaltungsverfahrensgesetzes 1950 nicht mehr zulässig.
+(2) Nach Ablauf von drei Jahren nach Erlassung eines Bescheides ist dessen Nichtigerklärung aus den Gründen des § 68 Abs. 4 Z 1 AVG nicht mehr zulässig.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12006767","since":"1967-04-06"} -->
@@ -83,17 +83,17 @@ language_status: "official"
 (2) Die Fortführung der Aufgaben der Gemeinde bis zur Neuwahl des Gemeinderates richtet sich nach den hiefür bestehenden landesgesetzlichen Vorschriften.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12006769","since":"1967-04-06"} -->
+<!-- {"label":"§ 11","id":"NOR40155014","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 11. (1) Auf Antrag einer Gemeinde kann der Landeshauptmann die Besorgung einzelner Angelegenheiten des eigenen Wirkungsbereiches (§ 1 Abs. 3) durch Verordnung auf eine staatliche Behörde übertragen. Die Übertragung auf eine Bundesbehörde darf nur mit Zustimmung der Bundesregierung, die Übertragung auf eine Landesbehörde nur mit Zustimmung der Landesregierung erfolgen.
-(2) Eine Übertragung nach Abs. 1 bewirkt, daß die davon betroffenen Angelegenheiten als solche der Bundesverwaltung zu behandeln sind. Die Übertragung erstreckt sich nicht auf das Verordnungsrecht nach Artikel 118 Abs. 6 B.-VG.
+(2) Eine Übertragung nach Abs. 1 bewirkt, daß die davon betroffenen Angelegenheiten als solche der Bundesverwaltung zu behandeln sind. Die Übertragung erstreckt sich nicht auf das Verordnungsrecht nach Artikel 118 Abs. 6 B-VG.
 (3) Eine Verordnung nach Abs. 2 ist aufzuheben, sobald die für ihre Erlassung maßgebenden Gründe weggefallen sind. § 6 Abs. 2 findet Anwendung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12006770","since":"1967-04-06"} -->
+<!-- {"label":"§ 12","id":"NOR40154659","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 12. (1) Der Bescheid eines Gemeindeorgans, gegen den eine Vorstellung zulässig ist, hat eine Belehrung über die Bestimmungen des § 7 Abs. 1 bis 3 dieses Bundesgesetzes zu enthalten.
-(2) Für das Verfahren vor der Aufsichtsbehörde, ausgenommen jenes nach den §§ 6 und 11, finden ohne Rücksicht auf den Gegenstand des Verfahrens, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1950 Anwendung. Im Verfahren zur Vollstreckung von Kostenvorschreibungen nach § 9 Abs. 3 sind jedoch die Bestimmungen des Verwaltungsvollstreckungsgesetzes 1950, BGBl. Nr. 172, anzuwenden.
+(2) Für das Verfahren vor der Aufsichtsbehörde, ausgenommen jenes nach den §§ 6 und 11, finden ohne Rücksicht auf den Gegenstand des Verfahrens, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, die Bestimmungen des AVG Anwendung. Im Verfahren zur Vollstreckung von Kostenvorschreibungen nach § 9 Abs. 3 sind jedoch die Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991, anzuwenden.
 (3) Im aufsichtsbehördlichen Verfahren - ausgenommen in jenem nach den §§ 6 und 11 - kommt jedenfalls der Gemeinde, im Verfahren nach den §§ 7 und 8 auch jenen Personen Parteistellung zu, die als Parteien an dem von der Gemeinde durchgeführten Verwaltungsverfahren beteiligt waren.
 (4) Gegen aufsichtsbehördliche Bescheide ist eine Berufung nur im Falle des § 10 Abs. 1 zulässig. Über die Berufung entscheidet das Bundesministerium für Inneres.
 (5) Die Gemeinde ist berechtigt, gegen die Aufsichtsbehörde vor dem Verwaltungsgerichtshof (Artikel 131 und 132 B.-VG.) und vor dem Verfassungsgerichtshof (Artikel 144 B.-VG.) Beschwerde zu führen sowie nach § 6 Abs. 2 erlassene Verordnungen der Aufsichtsbehörde vor dem Verfassungsgerichtshof (Artikel 139 Abs. 1 B.-VG.) anzufechten.
@@ -107,3 +107,8 @@ language_status: "official"
 <!-- {"label":"§ 14","id":"NOR12006772","since":"1967-04-06"} -->
 
 § 14. Die Vollziehung dieses Bundesgesetzes obliegt hinsichtlich der Bestimmungen der §§ 10 Abs. 1, 12 Abs. 4 und 13 dem Bundesministerium für Inneres, im übrigen jeweils dem Bundesministerium, das für die von der Gemeinde im eigenen Wirkungsbereich besorgte Angelegenheit zuständig ist.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40154663","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+
+§ 15. § 1 Abs. 1, 3 und 5, § 2 Abs. 2, § 8 Abs. 2, § 11 Abs. 2 und § 12 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft. § 2 Abs. 3, § 8 Abs. 1, § 12 Abs. 3 und 5 und § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten §§ 7 und 12 Abs. 1 und 4 außer Kraft.
