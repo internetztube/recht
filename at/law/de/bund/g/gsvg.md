@@ -1264,7 +1264,7 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (7) Endet die Pflichtversicherung auf Grund einer frühestens ab Eintritt des Versicherungsfalles der Mutterschaft wirksamen Ruhendmeldung oder Anzeige der Unterbrechung der selbständigen Tätigkeit durch Eintritt der Ausnahme nach § 4 Abs. 1 Z 1 oder 10, so bleibt die Anspruchsberechtigung auf Pflichtleistungen aus den Versicherungsfällen der Krankheit, Mutterschaft sowie auf Leistungen der chirurgischen und konservierenden Zahnbehandlung aufrecht. Die Anspruchsberechtigung auf Wochengeld nach § 102a besteht nur dann, wenn die Versicherte vor dem Ende der Pflichtversicherung mindestens sechs Monate auf Grund einer selbständigen Erwerbstätigkeit in der Krankenversicherung nach diesem Bundesgesetz pflichtversichert war. Die Anspruchsberechtigung endet in allen Fällen spätestens mit dem Ende des Bezuges des Wochengeldes nach § 102a.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40151030","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 83","id":"NOR40154018","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 83. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -1277,7 +1277,7 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 - 5. die Stiefkinder und Enkel, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben,
 - 6. die Pflegekinder, wenn sie vom Versicherten unentgeltlich verpflegt werden oder das Pflegeverhältnis auf einer behördlichen Bewilligung beruht.
 Die ständige Hausgemeinschaft im Sinne der Z 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
-(3) Stiefkinder einer Person sind die nicht von ihr abstammenden leiblichen Kinder ihres Ehegatten, und zwar auch dann, wenn der andere leibliche Elternteil des Kindes noch lebt. Die Stiefkindschaft besteht nach Auflösung oder Nichtigerklärung der sie begründenden Ehe weiter.
+(3) Stiefkinder einer Person sind die nicht von ihr abstammenden leiblichen Kinder ihrer Ehegattin/ihres Ehegatten oder ihrer eingetragenen Partnerin/ihres eingetragenen Partners, und zwar auch dann, wenn der andere leibliche Elternteil des Kindes noch lebt. Die Stiefkindschaft besteht nach Auflösung oder Nichtigerklärung der sie begründenden Ehe oder der eingetragenen Partnerschaft weiter.
 (4) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten als Angehörige bis zur Vollendung des 18. Lebensjahres. Nach diesem Zeitpunkt gelten sie als Angehörige, wenn und solange sie
 - 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
   - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
@@ -2288,10 +2288,10 @@ deren (dessen) Ehe mit dem (der) Versicherten für nichtig erklärt, aufgehoben 
 sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40114551","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 137","id":"NOR40154020","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Pension für hinterbliebene eingetragene PartnerInnen**
-§ 137. Die Bestimmungen über die Witwen(Witwer)pension nach § 136 mit Ausnahme dessen Abs. 3 Z 1, nach § 145 mit Ausnahme des Abs. 10 Z 3 lit. b, sowie nach § 146 sind auf hinterbliebene eingetragene PartnerInnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
+§ 137. Die Bestimmungen über die Witwen(Witwer)pension nach den §§ 136, 145 und 146 sind auf hinterbliebene eingetragene PartnerInnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
 
 ## § 138
 <!-- {"label":"§ 138","id":"NOR12098633","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
@@ -2351,7 +2351,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40137691","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 145","id":"NOR40154021","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 145. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -2380,8 +2380,8 @@ Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein bes
   - h) des § 163 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333,
   - i) des Bundesbahn-Pensionsgesetzes, BGBl. I Nr. 86/2001,
   - j) der Dienst(Pensions)ordnungen für (ehemalige) DienstnehmerInnen von
-    - - öffentlich-rechtlichen Körperschaften und
-    - - Fonds, Stiftungen, Anstalten und Betrieben, die von den Organen einer Gebietskörperschaft verwaltet werden,
+    - – öffentlich-rechtlichen Körperschaften und
+    - – Fonds, Stiftungen, Anstalten und Betrieben, die von den Organen einer Gebietskörperschaft verwaltet werden,
   - k) sonstiger nach § 5 Abs. 1 Z 3 ASVG pensionsversicherungsfreier Dienstverhältnisse,
   - l) vertraglicher Pensionszusagen einer Gebietskörperschaft,
 - 4. außerordentliche Versorgungsbezüge, Administrativpensionen und laufende Überbrückungszahlungen auf Grund von Sozialplänen, die einer Administrativpension entsprechen,
@@ -2402,9 +2402,11 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG für das Kalenderjahr 2
 - 2. die Ehe mindestens fünfzehn Jahre gedauert und
 - 3. die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat. Die unter Z 3 genannte Voraussetzung entfällt, wenn
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
-  - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 128 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 128 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
+  - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 128 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam oder als Stiefkind an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 128 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 1 812,34 €)
+Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 1 812,34 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 1 855,84 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 1 887,39 €)
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12098642","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
