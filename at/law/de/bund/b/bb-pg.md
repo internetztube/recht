@@ -51,10 +51,10 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 (4) Sobald sie nicht mehr benötigt werden, sind nach Abs. 1 übermittelte Daten zu löschen oder zu vernichten.
 
 ## § 1b
-<!-- {"label":"§ 1b","id":"NOR40115902","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 1b","id":"NOR40160120","since":"2013-08-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Eingetragene Partnerschaften**
-§ 1b. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten, auf eingetragene Partnerschaften und infolge deren Begründung und Auflösung nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: die §§ 13 bis 14e, § 18, § 20, § 22 hinsichtlich des überlebenden Ehegatten, § 24, § 42, § 49 und § 70 Abs. 2.
+§ 1b. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten, auf eingetragene Partnerschaften und infolge deren Begründung und Auflösung nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: Die §§ 13 bis 14e, 16, 18, 20, 22, 23, 24, 42, 44, 49 und § 70 Abs. 2.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40078483","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
@@ -364,17 +364,17 @@ der sich gemäß § 4 ergebenden Ruhegenussberechnungsgrundlage des Beamten. § 
 (4) Auf den Waisenversorgungsbezug eines Wahl- oder Stiefkindes sind wiederkehrende Unterhaltsleistungen anzurechnen, die das Kind von oder nach seinen leiblichen Eltern erhält. Erhält das Kind statt wiederkehrender Unterhalts- oder Versorgungsleistungen eine Kapitalabfindung, so ist auf den monatlichen Waisenversorgungsbezug ein Zwölftel des Betrages anzurechnen, der sich bei Annahme eines jährlichen Ertrages von 4 vH des Abfindungskapitals ergeben würde. Geht das Abfindungskapital ohne vorsätzliches Verschulden der Waise unter, so entfällt die Anrechnung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40067074","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 18","id":"NOR40160121","since":"2013-08-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Versorgungsbezug des früheren Ehegatten**
-§ 18. (1) Die Bestimmungen über den Versorgungsanspruch des überlebenden Ehegatten und über das Ausmaß der Versorgung des überlebenden Ehegatten - ausgenommen die Bestimmungen der §§ 20 Abs. 3 bis 6 und 22 - gelten, soweit im Folgenden nichts anderes bestimmt ist, sinngemäß für den früheren Ehegatten des verstorbenen Beamten, wenn dieser zur Zeit seines Todes auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor der Auflösung oder Nichtigerklärung der Ehe schriftlich eingegangenen Verpflichtung für den Lebensunterhalt seines früheren Ehegatten aufzukommen oder dazu beizutragen hatte.
+§ 18. (1) Die Bestimmungen über den Versorgungsanspruch des überlebenden Ehegatten und über das Ausmaß der Versorgung des überlebenden Ehegatten ausgenommen die Bestimmungen der §§ 20 Abs. 3 bis 6 und 22 gelten, soweit im Folgenden nichts anderes bestimmt ist, sinngemäß für den früheren Ehegatten des verstorbenen Beamten, wenn dieser zur Zeit seines Todes auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor der Auflösung oder Nichtigerklärung der Ehe schriftlich eingegangenen Verpflichtung für den Lebensunterhalt seines früheren Ehegatten aufzukommen oder dazu beizutragen hatte.
 (1a) Abs. 1 ist auch dann anzuwenden, wenn die Ehe mindestens zehn Jahre gedauert und der verstorbene Beamte auf Grund einer gesetzlichen Unterhaltsverpflichtung seinem früheren Ehegatten
 - 1. zumindest für die Dauer des letzten Jahres vor seinem Tod oder,
 - 2. falls der Tod des Beamten früher als vor Ablauf eines Jahres nach Rechtskraft der Nichtigerklärung, Aufhebung oder Scheidung der Ehe eingetreten ist, durchgehend vom Zeitpunkt des Eintrittes der Rechtskraft bis zu seinem Tod
 nachweislich regelmäßig Unterhaltszahlungen geleistet hat.
 (2) Der Versorgungsgenuss gebührt dem früheren Ehegatten nur auf Antrag. Er fällt, wenn der Antrag binnen sechs Monaten nach dem Tod des Beamten gestellt wird, mit dem auf den Sterbetag folgenden Monatsersten an. In allen übrigen Fällen gebührt der Versorgungsgenuss von dem der Einbringung des Antrages folgenden Monatsersten an; wird der Antrag an einem Monatsersten gestellt, so gebührt der Versorgungsgenuss von diesem Tag an.
 (3) Hat der frühere Ehegatte gegen den verstorbenen Beamten nur einen befristeten Anspruch auf Unterhaltsleistungen gehabt, so besteht der Versorgungsanspruch längstens bis zum Ablauf der Frist.
-(4) Der Versorgungsbezug - ausgenommen die Ergänzungszulage - darf
+(4) Der Versorgungsbezug ausgenommen die Ergänzungszulage darf
 - 1. die Unterhaltsleistung, auf die der frühere Ehegatte im Fall des Abs. 1 gegen den verstorbenen Beamten an dessen Sterbetag Anspruch gehabt hat, oder
 - 2. die durchschnittlichen monatlichen Unterhaltszahlungen, die der verstorbene Beamte im Fall des Abs. 1a regelmäßig längstens in den letzten drei Jahren vor seinem Tod geleistet hat,
 nicht übersteigen.
@@ -383,7 +383,7 @@ nicht übersteigen.
 - 2. die Ehe mindestens 15 Jahre gedauert und
 - 3. der frühere Ehegatte im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteils das 40. Lebensjahr vollendet hat. Diese Voraussetzung entfällt, wenn
   - a) der frühere Ehegatte seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteils erwerbsunfähig ist oder
-  - b) aus der geschiedenen Ehe ein Kind hervorgegangen oder durch diese Ehe ein Kind legitimiert worden ist oder die Ehegatten gemeinsam ein Wahlkind angenommen haben und das Kind am Sterbetag des Beamten dem Haushalt des früheren Ehegatten angehört und Anspruch auf Waisenversorgungsgenuss hat; das Erfordernis der Haushaltszugehörigkeit entfällt bei nachgeborenen Kindern.
+  - b) aus der geschiedenen Ehe ein Kind hervorgegangen oder durch diese Ehe ein Kind legitimiert worden ist oder die Ehegatten gemeinsam ein Wahl- oder Stiefkind angenommen haben und das Kind am Sterbetag des Beamten dem Haushalt des früheren Ehegatten angehört und Anspruch auf Waisenversorgungsgenuss hat; das Erfordernis der Haushaltszugehörigkeit entfällt bei nachgeborenen Kindern.
 (5) Versorgungsgenüsse mehrerer früherer Ehegatten dürfen zusammen 60% des Ruhegenusses, auf den der verstorbene Beamte Anspruch gehabt hätte, nicht übersteigen. Die Versorgungsgenüsse sind gegebenenfalls im gleichen Verhältnis zu kürzen.
 (6) Eine Erhöhung der Unterhaltsleistungen im letzten Jahr vor dem Sterbetag des Beamten ist nur beachtlich, wenn sie entweder in einem rechtskräftigen Urteil ausgesprochen oder schriftlich vereinbart worden ist und wenn sie ihren Grund in einer Steigerung der Leistungsfähigkeit des Beamten oder in einer Steigerung der Bedürfnisse des früheren Ehegatten gehabt hat.
 (7) Unterhaltsleistungen, die die Erben des verstorbenen Beamten auf Grund gesetzlicher Verpflichtungen dem früheren Ehegatten erbringen, sind auf den Versorgungsbezug des früheren Ehegatten anzurechnen.
