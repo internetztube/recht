@@ -2550,7 +2550,7 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 (5) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die im Abs. 2 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40150988","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 123","id":"NOR40154296","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Anspruchsberechtigung für Angehörige.**
 § 123. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -2564,7 +2564,7 @@ eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit
 - 5. die Stiefkinder und Enkel, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben;
 - 6. die Pflegekinder, wenn sie vom Versicherten unentgeltlich verpflegt werden oder das Pflegeverhältnis auf einer behördlichen Bewilligung beruht.
 Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
-(3) Stiefkinder einer Person sind die nicht von ihr abstammenden leiblichen Kinder ihres Ehegatten, und zwar auch dann, wenn der andere leibliche Elternteil des Kindes noch lebt. Die Stiefkindschaft besteht nach Auflösung oder Nichtigerklärung der sie begründenden Ehe weiter.
+(3) Stiefkinder einer Person sind die nicht von ihr abstammenden leiblichen Kinder ihrer Ehegattin/ihres Ehegatten oder ihrer eingetragenen Partnerin/ihres eingetragenen Partners, und zwar auch dann, wenn der andere leibliche Elternteil des Kindes noch lebt. Die Stiefkindschaft besteht nach Auflösung oder Nichtigerklärung der sie begründenden Ehe oder der eingetragenen Partnerschaft weiter.
 (4) Kinder und Enkel (Abs. 2 Z. 2 bis 6) gelten als Angehörige bis zur Vollendung des 18. Lebensjahres. Nach diesem Zeitpunkt gelten sie als Angehörige, wenn und solange sie
 - 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
   - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
@@ -3624,7 +3624,7 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals 
 (5) In den Fällen des Abs. 1 kann der Versicherungsträger unter Bedachtnahme auf die Familienverhältnisse des Verstorbenen und die wirtschaftliche Lage der Hinterbliebenen einen Zuschuß zu den Kosten der Überführung des Leichnams an den Ort des Wohnsitzes des Verstorbenen gewähren oder die Überführungskosten in voller Höhe übernehmen.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR12093710","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 215","id":"NOR40154301","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Witwen(Witwer)rente**
 § 215. (1) Wurde der Tod des (der) Versicherten durch einen Arbeitsunfall oder eine Berufskrankheit verursacht, so gebührt der Witwe (dem Witwer) bis zu ihrem (seinem) Tod oder ihrer (seiner) Wiederverheiratung eine Witwen(Witwer)rente von jährlich 20 vH der Bemessungsgrundlage.
@@ -3645,7 +3645,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat. Die 
 - d) der Arbeitsunfall (die Berufskrankheit), durch den (die) der Tod des (der) Versicherten verursacht wurde, im Zeitpunkt der Rechtskraft des Scheidungsurteiles bereits eingetreten war.
 Die unter lit. c genannte Voraussetzung entfällt, wenn
   - aa) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
-  - bb) nach dem Tod des Mannes (der Frau) eine Waisenrente für ein Kind im Sinne des § 252 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 252 Abs. 1 letzter Satz) mit dem anderen Elternteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
+  - bb) nach dem Tod des Mannes (der Frau) eine Waisenrente für ein Kind im Sinne des § 252 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam oder als Stiefkind an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 252 Abs. 1 letzter Satz) mit dem anderen Elternteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 
 ## § 215a
 <!-- {"label":"§ 215a","id":"NOR12093711","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -3660,19 +3660,19 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (5) Werden laufende Unterhaltsleistungen bzw. Einkünfte im Sinne des Abs. 4 bereits im Zeitpunkt des Wiederauflebens der Witwen(Witwer)rente bezogen, wird die Anrechnung ab diesem Zeitpunkt wirksam; in allen anderen Fällen mit dem Beginn des Kalendermonates, der auf den Eintritt des Anrechnungsgrundes folgt.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR40121027","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 216","id":"NOR40154302","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Rente für hinterbliebene eingetragene Partner/Partnerinnen**
-§ 216. Die Bestimmungen über die Witwen(Witwer)rente nach § 215 mit Ausnahme des Abs. 4 sublit. bb und nach den §§ 215a und 220 sind auf hinterbliebene eingetragene Partner/Partnerinnen sinngemäß anzuwenden.
+§ 216. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 215, 215a, 217 und 220 sind auf hinterbliebene eingetragene Partner/Partnerinnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40114493","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 217","id":"NOR40154303","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Eheschließung nach dem Eintritt des Versicherungsfalles.**
 § 217. (1) Die Witwe (der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn,
 - 1. daß in dieser Ehe ein Kind geboren oder durch die Ehe legitimiert wurde oder
 - 2. daß die Witwe sich im Zeitpunkt des Todes des Versicherten erwiesenermaßen im Zustand der Schwangerschaft befunden hat.
-(2) Die hinterbliebene eingetragene Partnerin (der hinterbliebene eingetragene Partner) hat keinen Anspruch auf Rente, wenn die eingetragene Partnerschaft erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der eingetragenen Partnerschaft eingetreten ist.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 139/2013)
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR12093714","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
@@ -4441,10 +4441,10 @@ deren (dessen) Ehe mit dem (der) Versicherten für nichtig erklärt, aufgehoben 
 sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR40114505","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 259","id":"NOR40154323","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Pension für hinterbliebene eingetragene PartnerInnen**
-§ 259. Die Bestimmungen über die Witwen(Witwer)pension nach § 258 mit Ausnahme des Abs. 3 Z 1, nach § 264 mit Ausnahme des Abs. 10 Z 3 lit. b und nach § 265 sind auf hinterbliebene eingetragene PartnerInnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
+§ 259. Die Bestimmungen über die Witwen(Witwer)pension nach den §§ 258, 264 und 265 sind auf hinterbliebene eingetragene PartnerInnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
 
 ## § 260
 <!-- {"label":"§ 260","id":"NOR12093773","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
@@ -4479,7 +4479,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40145225","since":"2013-01-01","amended_by":"BGBl. II Nr. 441/2012"} -->
+<!-- {"label":"§ 264","id":"NOR40154329","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -4531,7 +4531,7 @@ das 60fache der Höchstbeitragsgrundlage für das Kalenderjahr 2012 (§ 45), so 
 - 2. die Ehe mindestens fünfzehn Jahre gedauert und
 - 3. die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat. Die unter Z 3 genannte Voraussetzung entfällt, wenn
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
-  - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 252 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 252 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
+  - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 252 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam oder als Stiefkind an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 252 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR40110546","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
