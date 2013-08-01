@@ -205,6 +205,24 @@ language_status: "official"
 (9) Die im Art. I § 28 dieses Bundesgesetzes vorgesehene Verordnung kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Ab diesem Zeitpunkt können auch nach Art. I dieses Bundesgesetzes erforderliche organisatorische Maßnahmen getroffen werden. Die Verordnung und die Maßnahmen können jedoch frühestens mit 1. Juli 1986 in Kraft beziehungsweise in Wirksamkeit gesetzt werden.
 (10) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des Art. I § 27 der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern, des Art. I § 28 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, des Art. II Z 10 und des Art. VI Abs. 2 lit. b Z 1 und Abs. 6 der Bundesminister für Inneres, hinsichtlich der übrigen Bestimmungen der Bundesminister für Justiz betraut.
 
+## Art. 11 § 8
+<!-- {"label":"Art. 11 § 8","id":"NOR40154455","since":"2013-08-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu § 12, BGBl. Nr. 556/1985)**
+§ 8. § 12 ABAG (Art. 3), §§ 12, 13 und 20 NPG (Art. 8) sowie § 12 RAPG (Art. 9) sind anzuwenden, wenn der Antrag auf Zulassung zur Prüfung beziehungsweise zur ersten Teilprüfung nach dem 31. August 2013 bei der Prüfungskommission eingebracht wird. Im Fall der Wiederholung der Prüfung ist insoweit der Zeitpunkt der erstmaligen Antragstellung maßgeblich.
+
+## Art. 11 § 10
+<!-- {"label":"Art. 11 § 10","id":"NOR40154456","since":"2013-08-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu § 4, BGBl. Nr. 556/1985)**
+§ 10. § 4 RAPG (Art. 9) ist anzuwenden, wenn die darin vorgesehenen Wahlen nach dem 31. August 2013 durchgeführt werden; die Amtsdauer der vor dem Inkrafttreten dieses Bundesgesetzes gewählten Organe bleibt unberührt.
+
+## Art. 11 § 12
+<!-- {"label":"Art. 11 § 12","id":"NOR40154457","since":"2013-08-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 159/2013, zu den §§ 4 und 12, BGBl. Nr. 556/1985)**
+§ 12. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40095121","since":"2007-12-29"} -->
 
