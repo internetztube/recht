@@ -55,8 +55,9 @@ des Dienststandes von dem mit der Leitung jenes Bundesministeriums betrauten Bun
 § 6. Wer den Bestimmungen des § 3 zuwiderhandelt oder die Medaille in einer ihre Bedeutung herabwürdigenden Weise verwendet, begeht, sofern dadurch kein gerichtlich zu ahndender Tatbestand verwirklicht wird, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe bis zu 3 000 S zu bestrafen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40138958","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40153526","since":"2013-08-01","amended_by":"BGBl. I Nr. 153/2013"} -->
 
 § 7. (1) Dieses Bundesgesetz tritt mit 1. Dezember 1985 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Finanzen, der Bundesminister für Inneres und der Bundesminister für Justiz insoweit betraut, als sie oberste Dienstbehörde sind.
 (3) § 1 Z 1 lit. a und b, § 2 Z 1 und 2 sowie § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(Anm.: (4)) Der Titel, die §§ 1, 2, 2a, 2b, 4, 5 Abs. 2a und 5 sowie § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2013 treten mit 1. September 2013 in Kraft.
