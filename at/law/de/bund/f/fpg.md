@@ -1552,7 +1552,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 5 000 Euro bis zu
 (7) Die Kosten, die der Behörde für Rechtsberatung gemäß §§ 84 und 85 erwachsen, sind von jenem Rechtsträger zu tragen, in dessen Namen die Behörde gehandelt hat.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40112557","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 114","id":"NOR40154400","since":"2013-08-01","amended_by":"BGBl. I Nr. 144/2013"} -->
 
 **2. Abschnitt**
 **Strafbestimmungen**
@@ -1567,6 +1567,7 @@ begeht, ist vom Gericht mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahre
 (4) Wer die Tat nach Abs. 1 als Mitglied einer kriminellen Vereinigung oder auf eine Art und Weise begeht, dass dabei das Leben des Fremden, auf den sich die strafbare Handlung bezieht, gefährdet wird, ist vom Gericht mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (5) Fremde, deren rechtswidrige Einreise oder Durchreise durch die Tat gefördert wird, sind nicht als Beteiligte (§ 12 StGB) zu bestrafen. Mit ihrer Zurück- oder Abschiebung darf zugewartet werden, wenn und solange dies erforderlich ist, um sie zum Sachverhalt zu vernehmen.
 (6) Die Organe des öffentlichen Sicherheitsdienstes sind bei Gefahr im Verzug ermächtigt, Gegenstände, die der Täter mit sich führt, oder zur Tatbegehung verwendete Beförderungsmittel oder Behältnisse zur Sicherung der Abschöpfung der Bereicherung (§ 20 StGB), des Verfalls (§ 20b StGB) oder der Einziehung (§ 26 StGB) vorläufig sicherzustellen. Die Ladung des Beförderungsmittels kann dem Zulassungsbesitzer oder seinem Beauftragten ausgefolgt werden. Von den getroffenen Maßnahmen ist das Gericht unverzüglich zu verständigen.
+(7) Die Abs. 1 bis 4 gelten für im Ausland begangene Straftaten, unabhängig von den Strafgesetzen des Tatorts, wenn durch die Tat österreichische Interessen verletzt worden sind.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR40112558","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
