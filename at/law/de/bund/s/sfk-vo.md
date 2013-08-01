@@ -44,13 +44,13 @@ language_status: "official"
 - 5. Lernkontrollen und Prüfungen müssen sich an Lernzielen orientieren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40086293","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40153535","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Lernkontrollen und Prüfung**
 § 3. (1) Während der Fachausbildung ist der Lernfortschritt durch zweckentsprechende Lernkontrollen zu überprüfen.
 (2) Die Fachausbildung ist mit einer Prüfung abzuschließen. Die Prüfung ist sowohl schriftlich als auch mündlich abzuhalten. Die Prüfung kann wiederholt werden.
 (3) Über den erfolgreichen Abschluß der Fachausbildung ist ein Zeugnis auszustellen. Bei blockweiser Durchführung der Fachausbildung ist den Teilnehmern und Teilnehmerinnen eine Bestätigung über die Teilnahme an den einzelnen Ausbildungsabschnitten auszustellen.
-(4) Das Bundesministerium für Arbeit und Soziales und das Bundesministerium für öffentliche Wirtschaft und Verkehr sind vom Prüfungstermin zeitgerecht zu verständigen und sind berechtigt, eine(n) Vertreter(in) zur Prüfung zu entsenden.
+(4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz ist vom Prüfungstermin zeitgerecht zu verständigen und ist berechtigt, eine/n Vertreter/in zur Prüfung zu entsenden.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40086294","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
@@ -75,21 +75,21 @@ nachweist.
 § 4. Die Ausbildungseinrichtung hat eine Person zu bestellen, die für die organisatorische Kursbetreuung zuständig ist (Ausbildungsleiter(in)). Diese Person muß zumindest auf einem Teilgebiet der Fachausbildung über fachliche Kenntnisse verfügen und außerdem Fähigkeiten in organisatorischer und pädagogischer Hinsicht besitzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12110329","since":"1995-06-01"} -->
+<!-- {"label":"§ 5","id":"NOR40153537","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Antrag auf Anerkennung**
-§ 5. Die Ausbildungseinrichtung hat den Antrag auf Anerkennung der Fachausbildung beim Bundesminister für Arbeit und Soziales einzubringen. Folgende Unterlagen sind anzuschließen:
+§ 5. Die Ausbildungseinrichtung hat den Antrag auf Anerkennung der Fachausbildung beim Bundesminister für Arbeit, Soziales und Konsumentenschutz einzubringen. Folgende Unterlagen sind anzuschließen:
 - 1. ein Ausbildungsplan, der die einzelnen Ausbildungsgegenstände samt Zahl der vorgesehenen Unterrichtseinheiten und bei blockweiser Ausbildung auch die zeitliche Einteilung enthalten muß,
 - 2. allgemeine Angaben über die organisatorische und fachliche Qualifikation der Ausbildungsleiter(innen) und über die fachliche Qualifikation der vorgesehenen Lehrkräfte,
 - 3. zweckentsprechende Angaben über die Ausstattung und Lehrmittel der Einrichtung,
 - 4. Angaben über die Organisation, den Ablauf und Inhalt der Prüfungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12110330","since":"1995-06-01"} -->
+<!-- {"label":"§ 6","id":"NOR40153538","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Anerkennung der Fachausbildung**
-§ 6. (1) Die Fachausbildung ist vom Bundesminister für Arbeit und Soziales mit Bescheid anzuerkennen, wenn der vorgelegte Ausbildungsplan § 1 entspricht und gewährleistet ist, daß die personellen und sachlichen Voraussetzungen der Ausbildungseinrichtung zur Erreichung des Ausbildungszieles gegeben sind.
-(2) Den gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer und dem Bundesministerium für öffentliche Wirtschaft und Verkehr ist im Verfahren Gelegenheit zur Stellungnahme zu geben sowie eine Ablichtung des Bescheides zu übermitteln.
+§ 6. (1) Die Fachausbildung ist vom Bundesminister für Arbeit, Soziales und Konsumentenschutz mit Bescheid anzuerkennen, wenn der vorgelegte Ausbildungsplan § 1 entspricht und gewährleistet ist, daß die personellen und sachlichen Voraussetzungen der Ausbildungseinrichtung zur Erreichung des Ausbildungszieles gegeben sind.
+(2) Den gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer ist im Verfahren Gelegenheit zur Stellungnahme zu geben sowie eine Ablichtung des Bescheides zu übermitteln.
 (3) Die Anerkennung kann unter Vorschreibung von Auflagen hinsichtlich Organisation, Ausstattung, Lehrmittel und Prüfung erteilt werden, soweit dies erforderlich ist, um eine ordnungsgemäße Ausbildung zu gewährleisten.
 (4) Die Anerkennung ist zu widerrufen, wenn
 - 1. die vorgeschriebenen Auflagen nicht erfüllt werden oder
@@ -108,10 +108,10 @@ nachweist.
 - 2. durch Ablegung einer Aufnahmeprüfung an der Ausbildungseinrichtung nachgewiesen haben, daß sie über ausreichende Grundkenntnisse auf technischem Gebiet verfügen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12110332","since":"1995-06-01"} -->
+<!-- {"label":"§ 8","id":"NOR40153539","since":"2013-08-01","amended_by":"BGBl. II Nr. 210/2013"} -->
 
 **Meldepflichten**
-§ 8. Die Ausbildungseinrichtung hat dem Bundesministerium für Arbeit und Soziales zu melden:
+§ 8. Die Ausbildungseinrichtung hat dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz zu melden:
 - 1. Beginn und Beendigung der Ausbildungstätigkeit der Ausbildungseinrichtung,
 - 2. jede wesentliche Änderung zu den in § 5 Z 1 bis 4 angeführten Angaben.
 
