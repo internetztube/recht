@@ -224,7 +224,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (3) Das Gericht hat nach Anhörung der Staatsanwaltschaft den Verurteilten nach Möglichkeit von der Strafnachsicht in Kenntnis zu setzen, sofern Abs. 1 anzuwenden ist. Andernfalls hat das Gericht das Strafregisteramt davon zu verständigen, dass die Voraussetzungen nach Abs. 1 nicht vorliegen, und die Berichtigung des Strafregisters zu veranlassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40139291","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40154817","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Schlußbestimmungen**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1968 in Kraft.
@@ -242,6 +242,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (9) § 3 Abs. 2 Z 9 und 10 und Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2011 treten mit 1. Oktober 2011 in Kraft.
 (10) Die §§ 2 Abs. 1 Z 8 und 9, 2 Abs. 1a, 3 Abs. 2 Z 2 und 5 und Abs. 4a, 8 Abs. 1 und 4, 9 Abs. 1 Z 2 und 3, 9a Abs. 1 Z 5 und Abs. 2, 9b, 9c, 10, 10a, 10b, 11 Abs. 4, 5 und 6, 11a, 12 und 14a in der Fassung des Bundesgesetzes, BGBl. I Nr. 29/2012, treten am 27. April 2012 in Kraft.
 (11) § 1 Abs. 2, § 3 Abs. 1, 2a und 4a, § 4 Abs. 1 bis 5, § 5 Abs. 1 und 3, §§ 6 und 7, § 9 Abs. 1, § 9a Abs. 1 und 2, § 10 Abs. 1 und 4, § 11 Abs. 3, §§ 13 und 13a sowie § 13b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(12) § 2 Abs. 1 Z 4 und Abs. 3, § 3 Abs. 1, 2a und 4a, § 4 Abs. 1, 2 und 5, § 5 Abs. 2, § 6 Z 1 und 2, § 7, § 9a Abs. 1 Z 1, § 11a, § 12, § 13b Abs. 1, 2 und 3 sowie § 13c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 10 Abs. 4 außer Kraft.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40138139","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
