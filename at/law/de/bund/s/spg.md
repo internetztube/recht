@@ -286,14 +286,14 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (3) Die Sicherheitsbehörde hat Menschen, denen durch den Aufschub des Einschreitens ein Schaden entstanden ist, über diesen sowie über die ihnen gemäß § 92 Z 1 offenstehende Möglichkeit zu informieren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40136943","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 24","id":"NOR40154239","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Fahndung**
 § 24. (1) Den Sicherheitsbehörden obliegt die Ermittlung des Aufenhaltsortes eines Menschen, nach dem gesucht wird (Personenfahndung), weil
 - 1. eine Anordnung zur Festnahme nach Art. 4 Abs. 1, 2 oder 4 des Bundesverfassungsgesetzes über den Schutz der persönlichen Freiheit, BGBl. Nr. 684/1988, besteht;
 - 2. befürchtet wird, ein Abgängiger werde Selbstmord begehen oder sei Opfer einer Gewalttat oder eines Unfalles geworden;
 - 3. der Mensch auf Grund einer psychischen Behinderung hilflos ist oder Leben oder Gesundheit anderer ernstlich und erheblich gefährdet;
-- 4. ein Ersuchen gemäß § 146b ABGB vorliegt, an der Ermittlung des Aufenthaltes eines Minderjährigen mitzuwirken.
+- 4. ein Ersuchen gemäß § 162 Abs. 1 ABGB vorliegt, an der Ermittlung des Aufenthaltes eines Minderjährigen mitzuwirken.
 (2) Den Sicherheitsbehörden obliegt das Aufsuchen von Gegenständen, die einem Menschen durch einen gefährlichen Angriff gegen das Vermögen entzogen worden sind oder die für die Klärung eines gefährlichen Angriffes (§ 22 Abs. 3) benötigt werden (Sachenfahndung).
 
 ## § 25
@@ -408,7 +408,7 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 § 34. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, von Menschen Auskunft zu verlangen, von denen anzunehmen ist, sie könnten in Fällen der ersten allgemeinen Hilfeleistungspflicht sachdienliche Hinweise über das Vorliegen einer Gefährdung und über die Gefahrenquelle geben. Die Ausübung von Zwangsgewalt zur Durchsetzung dieser Befugnis ist unzulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40093210","since":"2008-01-01","amended_by":"BGBl. I Nr. 113/2007"} -->
+<!-- {"label":"§ 35","id":"NOR40154240","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Identitätsfeststellung**
 § 35. (1) Die Organe des öffentlichen Sicherheitsdienstes sind zur Feststellung der Identität eines Menschen ermächtigt,
@@ -419,7 +419,7 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 - 3. wenn er sich anscheinend im Zustand der Hilflosigkeit befindet und die Feststellung der Identität für die Hilfeleistung erforderlich scheint;
 - 4. wenn der dringende Verdacht besteht, daß sich an seinem Aufenthaltsort Fremde befinden, die nicht zum Aufenthalt im Bundesgebiet berechtigt sind;
 - 5. wenn auf Grund bestimmter Tatsachen anzunehmen ist, es handle sich
-  - a) um einen abgängigen Minderjährigen (§ 146b ABGB) oder
+  - a) um einen abgängigen Minderjährigen (§ 162 Abs. 1 ABGB) oder
   - b) um einen Menschen, der auf Grund einer psychischen Krankheit das Leben oder die Gesundheit anderer ernstlich und erheblich gefährdet oder
   - c) um einen Untersuchungshäftling oder Strafgefangenen, der sich der Haft entzogen hat.
 - 6. wenn nach den Umständen anzunehmen ist, der Betroffene habe im Zuge einer noch andauernden Reisebewegung die Binnengrenze überschritten oder werde sie überschreiten;
@@ -857,7 +857,7 @@ Die §§ 8 und 9 DSG 2000 sind nicht anzuwenden. Für die Übermittlung personen
 Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datenschutzrat zu hören. Von der Behörde gemäß Abs. 1 Z 3a übermittelte Daten sowie vom Vertragspartner gemäß Z 4 angefertigte Protokolle sind vom Österreichischen Fußballbund und der Österreichischen Fußball-Bundesliga mit Ablauf eines gemäß Abs. 1 Z 3a verhängten Sportstättenbetretungsverbotes, spätestens aber nach Ablauf von zwei Jahren ab dem Zeitpunkt der Übermittlung zu löschen. Hat der jeweilige Vertragspartner innerhalb von sechs Monaten ab dem Zeitpunkt der Übermittlung kein Sportstättenbetretungsverbot gegen den Betroffenen verhängt, sind die Daten und Protokolle mit Ablauf dieser Frist zu löschen. Der Betroffene ist von der Sicherheitsbehörde von Datenübermittlungen nach Abs. 1 Z 3a schriftlich zu verständigen. Sicherheitsbehörden sind ermächtigt zu überprüfen, ob die Vertragspartner ihren Pflichten nach Z 1 bis 4 nachkommen. Kommt ein Vertragspartner einer Pflicht nach Z 1 bis 5 nicht nach, ist eine erneute Datenübermittlung an diesen erst nach Ablauf von drei Jahren ab Feststellung der Vertragsverletzung zulässig.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40136949","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 57","id":"NOR40154249","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Zentrale Informationssammlung; Zulässigkeit der Ermittlung, Verarbeitung und Übermittlung**
 § 57. (1) Soweit dies jeweils für die Erreichung des Zweckes der Datenanwendung erforderlich ist, dürfen die Sicherheitsbehörden Namen, Geschlecht, frühere Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten sowie ein Lichtbild eines Menschen ermitteln und im Rahmen einer Zentralen Informationssammlung samt dem für die Speicherung maßgeblichen Grund, einer allenfalls vorhandenen Beschreibung des Aussehens eines Menschen und seiner Kleidung sowie einem Hinweis auf bereits vorhandene, gemäß § 75 Abs. 1 verarbeitete erkennungsdienstliche Daten und einem allenfalls erforderlichen Hinweis auf das gebotene Einschreiten für Auskünfte auch an andere Behörden verarbeiten, wenn
@@ -869,7 +869,7 @@ Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datens
 - 6. gegen den Betroffenen Ermittlungen im Dienste der Strafrechtspflege eingeleitet worden sind;
 - 7. auf Grund bestimmter Tatsachen zu befürchten ist, der Betroffene, dessen Aufenthalt unbekannt ist, habe Selbstmord begangen oder sei Opfer einer Gewalttat oder eines Unfalles geworden;
 - 8. der Betroffene unbekannten Aufenthaltes und auf Grund einer psychischen Behinderung hilflos ist;
-- 9. der Betroffene minderjährig und unbekannten Aufenthaltes ist, sofern ein Ersuchen gemäß § 146b ABGB vorliegt;
+- 9. der Betroffene minderjährig und unbekannten Aufenthaltes ist, sofern ein Ersuchen gemäß § 162 Abs. 1 ABGB vorliegt;
 - 10. der Betroffene Opfer einer gerichtlich strafbaren Handlung wurde und die Speicherung der Klärung der Tat oder der Verhinderung anderer Taten dient;
 - 10a. der Betroffene Opfer eines Missbrauchs seiner Identität durch einen nach Z 1 bis 4 ausgeschriebenen oder nach Z 5, 6, 11 und 11a von den dort aufgeführten Ermittlungsmaßnahmen betroffenen Menschen wurde und der Betroffene der Verarbeitung nach Maßgabe des § 68 Abs. 1 zugestimmt hat;
 - 11. der Betroffene einen gefährlichen Angriff begangen hat und zu befürchten ist, er werde im Falle einer gegen ihn geführten Amtshandlung einen gefährlichen Angriff gegen Leben, Gesundheit oder Freiheit begehen;
@@ -1337,7 +1337,7 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40139197","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 94","id":"NOR40154262","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1375,6 +1375,9 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 (31) Das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2012 tritt mit 1. Juli 2012 in Kraft. Gleichzeitig treten die §§ 15a bis 15c samt Überschriften und § 93 Abs. 2 letzter Satz außer Kraft.
 (32) Die §§ 10 Abs. 2 Z 5a und Abs. 7, 16 Abs. 2 Z 4 und 5, 21 Abs. 3, 24 Abs. 1 Z 2, 38 Abs. 2 und 5, 49b, 53 Abs. 1 Z 6 und 7, 53 Abs. 3b und 5, 54 Abs. 2a, 55a Abs. 2 Z 1 und Abs. 4, 57 Abs. 1 Einleitungsteil sowie Z 1 und 10a, 58 Abs. 1 Z 8, 58c Abs. 2, 63 Abs. 1a und 1b, 65 Abs. 1, 68 Abs. 1, 73 Abs. 6, 74 Abs. 3, 75 Abs. 1, 76 Abs. 1, 2 und 6, 80 Abs. 1, 81 Abs. 1, 82 Abs. 1, 83 Abs. 1, 83a Abs. 1, 83b samt Überschrift, 84 Abs. 1 und 1a, 86 Abs. 2, 91c Abs. 1 bis 3, 91 d Abs. 4, die Überschrift des 7. Teiles, 92 samt Überschrift, 93a Abs. 1 samt Überschrift sowie die Einträge in das Inhaltsverzeichnis zu den §§ 83b, 92 und 93a und zum 7. Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 treten mit 1. April 2012 in Kraft, gleichzeitig tritt § 76 Abs. 7 außer Kraft. § 13a samt Überschrift und der Eintrag in das Inhaltsverzeichnis zu § 13a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 treten mit 1. Jänner 2014 in Kraft, gleichzeitig treten die Absatzbezeichnung in § 13 und § 13 Abs. 2 außer Kraft.
 (33) § 4 Abs. 2, § 5 Abs. 4 und 6, § 6 Abs. 1, §§ 7 und 8 samt Überschriften, § 9 Abs. 1 und 3, § 10 und § 12 samt Überschrift, § 13 Abs. 1 und 2, § 14 Abs. 1 bis 3, § 14a, § 15 Abs. 1 und 2, § 35a Abs. 1, 3 und 5, § 58b Abs. 1 und 3, § 60 Abs. 1 und 2, § 76 Abs. 1, 2 und 6, § 80 Abs. 2, § 86 Abs. 1 und 2, § 92a Abs. 2, § 93a Abs. 2, § 96 Abs. 6 und 7 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft. Die §§ 13 Abs. 2 und 14a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
+(Anm.: Abs. 34 wurde nicht vergeben)
+(35) Die §§ 35 Abs. 1 Z 8, 38a samt Überschrift, 45 Abs. 2, 56 Abs. 1 Z 7 und 8, 58c Abs. 2, 84 Abs. 1 Z 2 und § 92 Z 2 und der Eintrag in das Inhaltsverzeichnis zu § 38a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2013 treten mit 1. September 2013 in Kraft.
+(36) § 14a samt Überschrift, § 38a, § 49c Abs. 4, § 53a Abs. 6, § 58b Abs. 2, § 58c Abs. 2, § 58d Abs. 2, § 60 Abs. 2, § 77 Abs. 2, § 85, die Überschrift zu § 86, § 88 Abs. 1 bis 4, § 89 Abs. 1, 2 und 4, § 90, § 91 Abs. 1, 1a und 2 samt Überschrift, § 91d Abs. 3 sowie die Einträge im Inhaltsverzeichnis zu § 14a, § 86 und § 91 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 89 Abs. 5 außer Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->

@@ -509,19 +509,19 @@ language_status: "official"
 (2) Über den Ablehnungsantrag entscheidet die Behörde endgültig.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40024014","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 53a","id":"NOR40154649","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Gebühren der nichtamtlichen Sachverständigen**
-§ 53a. (1) Nichtamtliche Sachverständige haben für ihre Tätigkeit im Verfahren Anspruch auf Gebühren nach den §§ 24 bis 37 und 43 bis 51 des Gebührenanspruchsgesetzes 1975. Die Gebühr ist gemäß § 38 des Gebührenanspruchsgesetzes 1975 bei der Behörde geltend zu machen, die den Sachverständigen herangezogen hat.
+§ 53a. (1) Nichtamtliche Sachverständige haben für ihre Tätigkeit im Verfahren Anspruch auf Gebühren, die durch Verordnung der Bundesregierung in Pauschalbeträgen (nach Tarifen) festzusetzen sind. Soweit keine solchen Pauschalbeträge (Tarife) festgesetzt sind, sind auf den Umfang der Gebühr die §§ 24 bis 37, 43 bis 49 und 51 des Gebührenanspruchsgesetzes – GebAG, BGBl. Nr. 136/1975, sinngemäß anzuwenden. Die Gebühr ist gemäß § 38 des Gebührenanspruchsgesetzes 1975 bei der Behörde geltend zu machen, die den Sachverständigen herangezogen hat.
 (2) Die Gebühr ist von der Behörde, die den Sachverständigen herangezogen hat, zu bestimmen; ein unabhängiger Verwaltungssenat hat durch das zuständige Mitglied zu entscheiden. Vor der Gebührenbestimmung kann der Sachverständige aufgefordert werden, sich über Umstände, die für die Gebührenberechnung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen vorzulegen. Die Gebührenbeträge sind auf volle 10 Cent aufzurunden.
 (3) Gegen den Bescheid, mit dem eine Sachverständigengebühr bestimmt oder über einen Vorschuß entschieden wird, steht dem Sachverständigen das Recht der Berufung an die im Instanzenzug übergeordnete Behörde, wenn aber in der Sache eine Berufung an den unabhängigen Verwaltungssenat vorgesehen ist, an diesen zu.
 (4) Für die Zahlung der Gebühr gilt § 51c.
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR12066812","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 53b","id":"NOR40154651","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Gebühren der nichtamtlichen Dolmetscher**
-§ 53b. Nichtamtliche Dolmetscher haben für ihre Tätigkeit im Verfahren Anspruch auf Gebühren nach den §§ 24 bis 33, 34 Abs. 1 in Verbindung mit Abs. 2 erster Satz, Abs. 4 und 5, 36, 37 Abs. 2, 53 Abs. 2 und 54 des Gebührenanspruchsgesetzes 1975. § 53a Abs. 1 zweiter Satz und Abs. 2 bis 4 ist anzuwenden.
+§ 53b. Nichtamtliche Dolmetscher haben für ihre Tätigkeit im Verfahren Anspruch auf Gebühren, die durch Verordnung der Bundesregierung in Pauschalbeträgen (nach Tarifen) festzusetzen sind. Soweit keine solchen Pauschalbeträge (Tarife) festgesetzt sind, sind auf den Umfang der Gebühr die §§ 24 bis 34, 36 und 37 Abs. 2 des Gebührenanspruchsgesetzes – GebAG, BGBl. Nr. 136/1975, mit den in § 53 Abs. 1 GebAG genannten Besonderheiten und § 54 GebAG sinngemäß anzuwenden. Unter nichtamtlichen Dolmetschern im Sinne dieses Bundesgesetzes sind auch die nichtamtlichen Übersetzer zu verstehen. § 53a Abs. 1 letzter Satz und Abs. 2 bis 4 ist sinngemäß anzuwenden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12063044","since":"1991-02-01"} -->
@@ -885,7 +885,7 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 § 81. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40148236","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 82","id":"NOR40154653","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -919,6 +919,7 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (20) In der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
 - 1. § 33 Abs. 1 und 2, § 38 zweiter Satz, § 41 Abs. 1 zweiter Satz, § 42 Abs. 1a und § 69 Abs. 1 Z 3 in der Fassung der Z 28 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes; gleichzeitig treten § 42 Abs. 1 letzter Satz, § 44a Abs. 3 dritter Satz und § 82a außer Kraft;
 - 2. § 2, § 17 Abs. 4, § 19 Abs. 4, § 44e Abs. 2, § 53 Abs. 2, § 53a Abs. 2 erster Satz und Abs. 3, § 53b letzter Satz, § 61 Abs. 1 und 4, § 63 Abs. 1 und 2, § 64, die Abschnittsbezeichnung „2. Abschnitt:“, § 68 Abs. 2 und 3, § 69 Abs. 1 Z 3 und 4 in der Fassung der Z 29, § 69 Abs. 4, die Abschnittsbezeichnung „3. Abschnitt:“, § 73 Abs. 2 und 3 und § 78 Abs. 4 mit 1. Jänner 2014; gleichzeitig treten § 19 Abs. 1 zweiter Satz, die §§ 51a bis 51d samt Überschrift, § 53a Abs. 4, § 61a, der 2. Abschnitt des IV. Teiles samt Überschrift, § 70 Abs. 3, § 71 Abs. 6 zweiter Satz, § 72 Abs. 4, § 76a und § 79a samt Überschrift außer Kraft.
+(21) § 53a Abs. 1 und § 53b in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40095853","since":"2008-01-05"} -->

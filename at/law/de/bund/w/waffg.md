@@ -109,13 +109,14 @@ language_status: "official"
 § 10. Bei der Anwendung der in diesem Bundesgesetz enthaltenen Ermessensbestimmungen sind private Rechte und Interessen nur insoweit zu berücksichtigen, als dies ohne unverhältnismäßige Beeinträchtigung des öffentlichen Interesses, das an der Abwehr der mit dem Gebrauch von Waffen verbundenen Gefahr besteht, möglich ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40119225","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40154789","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Jugendliche**
 § 11. (1) Der Besitz von Waffen, Munition und Knallpatronen ist Menschen unter 18 Jahren verboten.
 (2) Die Behörde kann auf Antrag des gesetzlichen Vertreters Menschen nach Vollendung des 16. Lebensjahres für Schusswaffen der Kategorie C oder D Ausnahmen vom Verbot des Abs. 1 für jagdliche oder sportliche Zwecke bewilligen, wenn der Jugendliche verläßlich und reif genug ist, die mit dem Gebrauch von Waffen verbundenen Gefahren einzusehen und sich dieser Einsicht gemäß zu verhalten.
 (3) Abs. 1 gilt nicht, wenn und insoweit Waffen und Munition bei der beruflichen Ausbildung Jugendlicher im Rahmen eines gesetzlich anerkannten Lehr- oder Ausbildungsverhältnisses benötigt werden.
 (4) Rechtsgeschäfte, die dem Verbot des Abs. 1 zuwiderlaufen, sind nichtig, soweit keine Ausnahme gemäß Abs. 2 bewilligt wurde.
+(5) Sportliche Zwecke im Sinne des Abs. 2 umfassen auch die Mitgliedschaft in einer traditionellen Schützenvereinigung; eine Bewilligung gemäß Abs. 2 für ein Mitglied einer traditionellen Schützenvereinigung ist auf den in § 35 Abs. 2 Z 3 umschriebenen Umfang beschränkt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40119226","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -244,12 +245,16 @@ sicherzustellen, wenn sie Grund zur Annahme haben, daß deren Besitzer durch mi�
 (2) Ein Bedarf im Sinne des § 21 Abs. 2 ist jedenfalls als gegeben anzunehmen, wenn der Betroffene glaubhaft macht, daß er außerhalb von Wohn- oder Betriebsräumen oder seiner eingefriedeten Liegenschaften besonderen Gefahren ausgesetzt ist, denen am zweckmäßigsten mit Waffengewalt wirksam begegnet werden kann.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40119234","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40154791","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Anzahl der erlaubten Waffen**
 § 23. (1) Im Waffenpaß und in der Waffenbesitzkarte ist die Anzahl der Schusswaffen der Kategorie B, die der Berechtigte besitzen darf, festzusetzen.
-(2) Die Anzahl der Schusswaffen der Kategorie B, die der Berechtigte besitzen darf, ist grundsätzlich mit nicht mehr als zwei festzusetzen. Eine größere Anzahl darf - außer in den Fällen des Abs. 3 - nur erlaubt werden, sofern auch hierfür eine Rechtfertigung glaubhaft gemacht wird. Als solche Rechtfertigung gilt insbesondere die Ausübung der Jagd oder des Schießsports. Das Sammeln von Schusswaffen der Kategorie B kommt nur insoweit als Rechtfertigung in Betracht, als sich der Antragsteller mit dem Gegenstand der Sammlung und dem Umgang mit solchen Waffen vertraut erweist, und außerdem nachweist, daß er für die sichere Verwahrung der Schußwaffen vorgesorgt hat.
+(2) Die Anzahl der Schusswaffen der Kategorie B, die der Berechtigte besitzen darf, ist grundsätzlich mit nicht mehr als zwei festzusetzen. Eine größere Anzahl darf außer in den Fällen des Abs. 3 nur erlaubt werden, sofern auch hierfür eine Rechtfertigung glaubhaft gemacht wird. Als solche Rechtfertigung gilt insbesondere die Ausübung der Jagd oder des Schießsports. Das Sammeln von Schusswaffen der Kategorie B kommt nur insoweit als Rechtfertigung in Betracht, als sich der Antragsteller mit dem Gegenstand der Sammlung und dem Umgang mit solchen Waffen vertraut erweist, und außerdem nachweist, daß er für die sichere Verwahrung der Schußwaffen vorgesorgt hat.
 (2a) Schusswaffen der Kategorie B, deren Modell vor 1871 entwickelt wurde, sind in die von der Behörde festgelegte Anzahl nicht einzurechnen.
+(2b) Beantragt der Inhaber einer Waffenbesitzkarte mehr Schusswaffen der Kategorie B besitzen zu dürfen, als ihm bislang erlaubt war und liegt kein Grund vor, bereits gemäß Abs. 2 eine größere Anzahl zu bewilligen, so ist ihm für die Ausübung des Schießsports eine um höchstens zwei größere aber insgesamt fünf nicht übersteigende Anzahl zu bewilligen, wenn
+- 1. seit der vorangegangenen Festsetzung der Anzahl mindestens fünf Jahre vergangen sind,
+- 2. keine Übertretungen des Waffengesetzes vorliegen,
+- 3. glaubhaft gemacht werden kann, dass für die sichere Verwahrung der größeren Anzahl an Schusswaffen Vorsorge getroffen wurde.
 (3) Für den Besitz von Teilen von Schusswaffen der Kategorie B, wie Trommel, Verschluß oder Lauf, muß keine gesonderte Rechtfertigung glaubhaft gemacht werden, wenn sie Zubehör einer solchen Waffe des Betroffenen sind. Eine dafür erteilte zusätzliche Bewilligung ist durch einen Vermerk im waffenrechtlichen Dokument zu kennzeichnen. Diese erlischt, sobald der Teil kein Zubehör einer Schusswaffe der Kategorie B des Betroffenen mehr ist.
 
 ## § 24
@@ -669,7 +674,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 (6) Ausnahmebewilligungen gemäß § 11 Abs. 2 des Waffengesetzes 1986 behalten ihre Gültigkeit. Beziehen sich diese Bewilligungen auch auf den Besitz verbotener Waffen, so gilt dies nur bis zum Ablauf eines Jahres nach Inkrafttreten dieses Bundesgesetzes. In diesen Fällen stellt die Behörde auf Antrag eine entsprechende Waffenbesitzkarte aus, wenn nicht wesentliche Änderungen in den Voraussetzungen, die zur Erteilung der Ausnahmebewilligung geführt haben, eingetreten sind. Bis zur Rechtskraft der Entscheidung ist der Betroffene zum Besitz berechtigt.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40140651","since":"2012-10-01","amended_by":"BGBl. I Nr. 63/2012"} -->
+<!-- {"label":"§ 58","id":"NOR40154800","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Übergangsbestimmungen**
 § 58. (1) Der Bundesminister für Inneres legt durch Verordnung den Zeitpunkt fest, ab dem die Registrierungspflicht gemäß § 33 eintritt.
@@ -677,7 +682,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 (3) Menschen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung BGBl. I Nr. 43/2010 bereits im Besitz einer Schusswaffe der Kategorie D sind, trifft die Registrierungspflicht gemäß § 33 nicht. Werden diese Schusswaffen einem Dritten überlassen, ist der Erwerber verpflichtet, diese registrieren zu lassen; eine freiwillige Registrierung gemäß Abs. 2 ist zulässig.
 (4) Waffenrechtliche Bewilligungen, die auf Grund der vor dem Inkrafttreten dieses Bundesgesetzes in Geltung gewesenen Bestimmungen erteilt worden sind, bleiben unberührt.
 (5) Abweichend von § 42b Abs. 1 und 2 gilt eine Schusswaffe, die nicht Kriegsmaterial ist, und die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 63/2012 verwendungsunfähig gemacht worden ist, als gemäß § 42b deaktiviert, wenn glaubhaft gemacht werden kann, dass ein Rückbau der Schusswaffe einen Aufwand bedeutet, der einer Neuanfertigung entspricht.
-(6) Menschen, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 63/2012 bereits im Besitz von als Kriegsmaterial gemäß § 1 Art. I Z 1 lit. a und b der Verordnung betreffend Kriegsmaterial anzusehenden Schusswaffen sowie von Läufen und Verschlüssen gemäß § 1 Art. I Z 1 lit. c dieser Verordnung sind, die nach anderen Kriterien als nach den in § 42b genannten dauernd unbrauchbar gemacht wurden und denen keine Ausnahmebewilligung nach § 18 Abs. 2 erteilt wurde, haben binnen zwölf Monaten ab Inkrafttreten durch einen gemäß § 42b Abs. 3 ermächtigten Gewerbetreibenden eine Kennzeichnung gemäß § 42b Abs. 1 vornehmen zu lassen.
+(6) Menschen, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 63/2012 bereits im Besitz von als Kriegsmaterial gemäß § 1 Art. I Z 1 lit. a und b der Verordnung betreffend Kriegsmaterial anzusehenden Schusswaffen sowie von Läufen und Verschlüssen gemäß § 1 Art. I Z 1 lit. c dieser Verordnung sind, die nach anderen Kriterien als nach den in § 42b genannten dauernd unbrauchbar gemacht wurden und denen keine Ausnahmebewilligung nach § 18 Abs. 2 erteilt wurde, haben binnen 36 Monaten ab Inkrafttreten durch einen gemäß § 42b Abs. 3 ermächtigten Gewerbetreibenden eine Kennzeichnung gemäß § 42b Abs. 1 vornehmen zu lassen.
 (7) Erfüllt das gemäß Abs. 6 einem gemäß § 42b Abs. 3 ermächtigten Gewerbetreibenden vorgelegte Kriegsmaterial nicht die Voraussetzungen für eine Kennzeichnung als deaktivierter Gegenstand, so hat der Besitzer binnen vier Wochen ab Vorliegen des Prüfungsergebnisses entweder eine Deaktivierung gemäß § 42b vornehmen zu lassen oder einen Antrag auf Erteilung einer Ausnahmebewilligung gemäß § 18 Abs. 2 zu stellen oder das Kriegsmaterial bei der Behörde abzuliefern oder einem zum Besitz Berechtigten zu überlassen und dies jeweils dem Bundesminister für Landesverteidigung und Sport nachzuweisen.
 (8) Abweichend von § 18 Abs. 1 gilt der Besitz von Kriegsmaterial gemäß Abs. 6 bis zum Ablauf der jeweiligen Fristen nach Abs. 6 und 7 oder bis zur erfolgten Kennzeichnung durch ermächtigte Gewerbetreibende oder Fachorgane gemäß § 42b Abs. 3 oder bis zur rechtskräftigen Beendigung des Verfahrens zur Erteilung einer Ausnahmebewilligung als erlaubt, sofern dieser Besitz vor dem Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 63/2012 begründet wurde.
 (9) Wird in den Fällen des Abs. 7 das betreffende Kriegsmaterial bei der Behörde abgeliefert, so geht das Eigentum daran auf den Bund über. Dem ehemaligen Besitzer ist dabei vom Bundesminister für Landesverteidigung und Sport eine angemessene Entschädigung zu leisten, wenn dies binnen sechs Monaten ab Eigentumsübergang verlangt wird.
@@ -723,7 +728,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
   - f) des § 47 Abs. 2 und 3 im Einvernehmen mit den Bundesministern für Wirtschaft, Familie und Jugend und europäische und internationale Angelegenheiten.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40144635","since":"2012-12-29","amended_by":"BGBl. I Nr. 115/2012"} -->
+<!-- {"label":"§ 62","id":"NOR40154802","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 62. (1) Dieses Bundesgesetz tritt am 1. Juli 1997 in Kraft. Gleichzeitig treten das Waffengesetz 1986, BGBl. Nr. 443, sowie das Waffengesetz-Übergangsrecht 1986, BGBl. Nr. 443, und Artikel II der 2. Waffengesetznovelle 1994, BGBl. Nr. 1107, außer Kraft.
@@ -746,6 +751,8 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 - 6. § 58 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2012 (wobei Z 86 der Waffengesetz-Novelle 2010, BGBl. I Nr. 43/2010, mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 63/2012 als entsprechend geändert gilt).
 (13) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden, sie dürfen jedoch frühestens zugleich mit diesem Bundesgesetz in Kraft gesetzt werden.
 (14) § 42 Abs. 4 bis 6 sowie § 51 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2012 treten am 1. Jänner 2013 in Kraft, wobei Art 30 Z 1 und 2 des 2. Stabilitätsgesetzes, BGBl. I 35/2012, mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 115/2012 als entsprechend geändert gilt.
+(15) § 8 Abs. 4, § 12 Abs. 3, Abs. 5 Z 1 und Abs. 7, § 25 Abs. 5, § 38 Abs. 5, § 39 Abs. 2, 2a und 3, § 41 Abs. 3, § 47 Abs. 3, § 49 samt Überschrift, § 50 Abs. 1, § 51 Abs. 1, § 58 Abs. 10 sowie der Eintrag im Inhaltsverzeichnis zu § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten § 39 Abs. 2 letzter Satz und § 47 Abs. 3 letzter Satz außer Kraft.
+(16) §§ 11 Abs. 5, 23 Abs. 2b und 58 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033894","since":"2002-08-14"} -->
