@@ -538,11 +538,11 @@ zu einer Freiheitsstrafe verurteilt oder gegen den wegen einer solchen Handlung 
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind zur Erfüllung der den Sicherheitsbehörden gemäß Abs. 2 übertragenen Aufgaben zur Feststellung der Identität einer Person nach den Vorschriften des Sicherheitspolizeigesetzes ermächtigt, wenn aufgrund bestimmter Tatsachen anzunehmen ist, sie stehe unter gerichtlicher Aufsicht und habe die ihr erteilten Weisungen nicht befolgt oder sonst ein Verhalten gesetzt, das mit den Zwecken der gerichtlichen Aufsicht nicht vereinbar ist.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40105134","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 53","id":"NOR40152315","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Widerruf der bedingten Strafnachsicht und der bedingten Entlassung aus einer Freiheitsstrafe**
-§ 53. (1) Wird der Rechtsbrecher wegen einer während der Probezeit begangenen strafbaren Handlung verurteilt, so hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung aus einer Freiheitsstrafe zu widerrufen und die Strafe, den Strafteil oder den Strafrest vollziehen zu lassen, wenn dies in Anbetracht der neuerlichen Verurteilung zusätzlich zu dieser geboten erscheint, um den Rechtsbrecher von weiteren strafbaren Handlungen abzuhalten. Die bedingte Nachsicht des Teiles einer Freiheitsstrafe und die bedingte Entlassung aus dem nicht bedingt nachgesehenen Strafteil können nur gemeinsam widerrufen werden. Im Fall des Widerrufs der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe steht der Strafrest hinsichtlich der zeitlichen Voraussetzungen für eine abermalige bedingte Entlassung einer Freiheitsstrafe von zehn Jahren gleich. Eine strafbare Handlung, die der Rechtsbrecher in der Zeit zwischen der Entscheidung erster Instanz und der Rechtskraft der Entscheidung über die Gewährung der bedingten Strafnachsicht oder der bedingten Entlassung oder während einer behördlichen Anhaltung, die in die Probezeit nicht einzurechnen ist (§ 49), begangen hat, steht einer in der Probezeit verübten strafbaren Handlung gleich.
-(2) Wenn der Rechtsbrecher während des vom Gericht bestimmten Zeitraumes eine Weisung trotz förmlicher Mahnung mutwillig nicht befolgt oder sich beharrlich dem Einfluß des Bewährungshelfers entzieht, hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung zu widerrufen und die Strafe oder den Strafrest vollziehen zu lassen, wenn dies nach den Umständen geboten erscheint, um den Rechtsbrecher von der Begehung strafbarer Handlungen abzuhalten. Abs. 1 Satz 2 und 3 gilt entsprechend.
+§ 53. (1) Wird der Rechtsbrecher wegen einer während der Probezeit begangenen strafbaren Handlung verurteilt, so hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung aus einer Freiheitsstrafe zu widerrufen und die Strafe, den Strafteil oder den Strafrest vollziehen zu lassen, wenn dies in Anbetracht der neuerlichen Verurteilung zusätzlich zu dieser geboten erscheint, um den Rechtsbrecher von weiteren strafbaren Handlungen abzuhalten. Im Fall des Widerrufs der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe steht der Strafrest hinsichtlich der zeitlichen Voraussetzungen für eine abermalige bedingte Entlassung einer Freiheitsstrafe von zehn Jahren gleich. Eine strafbare Handlung, die der Rechtsbrecher in der Zeit zwischen der Entscheidung erster Instanz und der Rechtskraft der Entscheidung über die Gewährung der bedingten Strafnachsicht oder der bedingten Entlassung oder während einer behördlichen Anhaltung, die in die Probezeit nicht einzurechnen ist (§ 49), begangen hat, steht einer in der Probezeit verübten strafbaren Handlung gleich.
+(2) Wenn der Rechtsbrecher während des vom Gericht bestimmten Zeitraumes eine Weisung trotz förmlicher Mahnung mutwillig nicht befolgt oder sich beharrlich dem Einfluß des Bewährungshelfers entzieht, hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung zu widerrufen und die Strafe oder den Strafrest vollziehen zu lassen, wenn dies nach den Umständen geboten erscheint, um den Rechtsbrecher von der Begehung strafbarer Handlungen abzuhalten. Abs. 1 Satz 2 gilt entsprechend.
 (3) Wird in den Fällen der Abs. 1 und 2 die bedingte Strafnachsicht oder Entlassung nicht widerrufen, so kann das Gericht die Probezeit, falls sie kürzer bestimmt war, bis auf höchstens fünf Jahre verlängern; im Falle der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe kann das Gericht die Probezeit bis auf höchstens fünfzehn Jahre verlängern. Zugleich hat es zu prüfen, ob und welche Weisungen neu zu erteilen sind und ob, falls das noch nicht geschehen sein sollte, Bewährungshilfe anzuordnen ist.
 (4) Bestehen gegen Ende der ursprünglichen oder verlängerten Probezeit nach bedingter Entlassung aus einer lebenslangen Freiheitsstrafe oder aus einer Freiheitsstrafe wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung von mehr als fünf Jahren sonst besondere Gründe zur Annahme, dass es einer weiteren Erprobung des Rechtsbrechers bedarf, so kann das Gericht die Probezeit um höchstens drei Jahre verlängern. Eine wiederholte Verlängerung ist zulässig.
 
@@ -658,7 +658,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40146773","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 64","id":"NOR40152316","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
 § 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
@@ -669,7 +669,7 @@ in allen übrigen Fällen.
   - b) die Tat zugunsten eines österreichischen Amtsträgers oder österreichischen Schiedsrichters begangen wurde;
 - 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
 - 4. Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a), Folter (§ 312a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
-- 4a. Genitalverstümmelung im Sinne von § 90 Abs. 3, erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, verbotene Adoptionsvermittlung (§ 194), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
+- 4a. Genitalverstümmelung im Sinne von § 90 Abs. 3, erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, verbotene Adoptionsvermittlung (§ 194), Vergewaltigung (§ 201), geschlechtliche Nötigung (§ 202), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
   - a) der Täter oder das Opfer Österreicher ist oder seinen gewöhnlichen Aufenthalt im Inland hat,
   - b) durch die Tat sonstige österreichische Interessen verletzt worden sind oder
   - c) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
@@ -711,10 +711,10 @@ in allen übrigen Fällen.
 (5) Nach den österreichischen Gesetzen vorgesehene vorbeugende Maßnahmen sind, wenn die Voraussetzungen hiefür zutreffen, gegen einen Österreicher auch dann anzuordnen, wenn er aus einem der Gründe des vorhergehenden Absatzes im Inland nicht bestraft werden kann.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12039047","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 65a","id":"NOR40152317","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
-**Geltungsbereich des Verfalls und der Einziehung**
-§ 65a. Der Verfall und die Einziehung treffen alle Vermögenswerte und Gegenstände, die sich im Inland befinden.
+**Erweiterter Geltungsbereich des Verfalls und der Einziehung bei Auslandstaten**
+§ 65a. Der Verfall und die Einziehung treffen auch im Inland befindliche Vermögenswerte und Gegenstände in Bezug auf Taten, die auch durch die Gesetze des Tatorts mit Strafe bedroht sind, aber nach den §§ 62 bis 65 nicht den österreichischen Strafgesetzen unterliegen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12029609","since":"1975-01-01"} -->
@@ -769,16 +769,16 @@ in allen übrigen Fällen.
 § 73. Sofern das Gesetz nicht ausdrücklich auf die Verurteilung durch ein inländisches Gericht abstellt, stehen ausländische Verurteilungen inländischen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40140763","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
+<!-- {"label":"§ 74","id":"NOR40152318","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Andere Begriffsbestimmungen**
 § 74. (1) Im Sinn dieses Bundesgesetzes ist
 - 1. unmündig: wer das vierzehnte Lebensjahr noch nicht vollendet hat;
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 19/2001)
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 19/2001)
 - 3. minderjährig: wer das achtzehnte Lebensjahr noch nicht vollendet hat;
 - 4. Beamter: jeder, der bestellt ist, im Namen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder einer anderen Person des öffentlichen Rechtes, ausgenommen einer Kirche oder Religionsgesellschaft, als deren Organ allein oder gemeinsam mit einem anderen Rechtshandlungen vorzunehmen, oder sonst mit Aufgaben der Bundes-, Landes- oder Gemeindeverwaltung betraut ist; als Beamter gilt auch, wer nach einem anderen Bundesgesetz oder auf Grund einer zwischenstaatlichen Vereinbarung bei einem Einsatz im Inland einem österreichischen Beamten gleichgestellt ist;
 - 4a. Amtsträger: jeder, der
-  - a. (Anm.: aufgehoben durch BGBl. I Nr. 61/2012)
+(Anm.: lit. a aufgehoben durch BGBl. I Nr. 61/2012)
   - b. für den Bund, ein Land, einen Gemeindeverband, eine Gemeinde, für eine andere Person des öffentlichen Rechts, ausgenommen eine Kirche oder Religionsgesellschaft, für einen anderen Staat oder für eine internationale Organisation Aufgaben der Gesetzgebung, Verwaltung oder Justiz als deren Organ oder Dienstnehmer wahrnimmt,
   - c. sonst im Namen der in lit. b genannten Körperschaften befugt ist, in Vollziehung der Gesetze Amtsgeschäfte vorzunehmen, oder
   - d) als Organ oder Bediensteter eines Unternehmens tätig ist, an dem eine oder mehrere inländische oder ausländische Gebietskörperschaften unmittelbar oder mittelbar mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt sind, das eine solche Gebietskörperschaft allein oder gemeinsam mit anderen solchen Gebietskörperschaften betreibt oder durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen tatsächlich beherrscht, jedenfalls aber jedes Unternehmens, dessen Gebarung der Überprüfung durch den Rechnungshof, dem Rechnungshof gleichartige Einrichtungen der Länder oder einer vergleichbaren internationalen oder ausländischen Kontrolleinrichtung unterliegt.
@@ -788,7 +788,9 @@ in allen übrigen Fällen.
 - 6. Entgelt: jede einer Bewertung in Geld zugängliche Gegenleistung, auch wenn sie einer anderen Person zugute kommen soll als der, der sie angeboten oder gegeben wird;
 - 7. Urkunde: eine Schrift, die errichtet worden ist, um ein Recht oder ein Rechtsverhältnis zu begründen, abzuändern oder aufzuheben oder eine Tatsache von rechtlicher Bedeutung zu beweisen;
 - 8. Computersystem: sowohl einzelne als auch verbundene Vorrichtungen, die der automationsunterstützten Datenverarbeitung dienen;
-- 9. Prostitution: die Vornahme geschlechtlicher Handlungen oder die Duldung geschlechtlicher Handlungen am eigenen Körper gegen Entgelt in der Absicht, sich oder einem Dritten durch die wiederkehrende Vornahme oder Duldung eine fortlaufende Einnahme zu verschaffen;
+- 9. Prostitution: die Vornahme geschlechtlicher Handlungen oder die Duldung geschlechtlicher Handlungen am eigenen Körper gegen Entgelt durch
+  - a) eine minderjährige Person oder
+  - b) eine volljährige Person in der Absicht, sich oder einem Dritten durch die wiederkehrende Vornahme oder Duldung eine fortlaufende Einnahme zu verschaffen;
 - 10. unbares Zahlungsmittel: jedes personengebundene oder übertragbare körperliche Zahlungsmittel, das den Aussteller erkennen lässt, durch Codierung, Ausgestaltung oder Unterschrift gegen Fälschung oder missbräuchliche Verwendung geschützt ist und im Rechtsverkehr bargeldvertretende Funktion hat oder der Ausgabe von Bargeld dient.
 (2) Im Sinne dieses Bundesgesetzes sind Daten sowohl personenbezogene und nicht personenbezogene Daten als auch Programme.
 (3) Unter leitenden Angestellten sind Angestellte eines Unternehmens, auf dessen Geschäftsführung ihnen ein maßgeblicher Einfluss zusteht, zu verstehen. Ihnen stehen Geschäftsführer, Mitglieder des Vorstands oder Aufsichtsrats und Prokuristen ohne Angestelltenverhältnis gleich.
@@ -1035,16 +1037,14 @@ so ist der Täter nach Abs. 1 nicht zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer bewirkt, daß ein anderer versklavt oder in eine sklavereiähnliche Lage gebracht wird oder daß sich ein anderer in Sklaverei oder eine sklavereiähnliche Lage begibt.
 
 ## § 104a
-<!-- {"label":"§ 104a","id":"NOR40050380","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 104a","id":"NOR40152319","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Menschenhandel**
-§ 104a. (1) Wer
-- 1. eine minderjährige Person oder
-- 2. eine volljährige Person unter Einsatz unlauterer Mittel (Abs. 2) gegen die Person
-mit dem Vorsatz, dass sie sexuell, durch Organentnahme oder in ihrer Arbeitskraft ausgebeutet werde, anwirbt, beherbergt oder sonst aufnimmt, befördert oder einem anderen anbietet oder weitergibt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Unlautere Mittel sind die Täuschung über Tatsachen, die Ausnützung einer Autoritätsstellung, einer Zwangslage, einer Geisteskrankheit oder eines Zustands, der die Person wehrlos macht, die Einschüchterung und die Gewährung oder Annahme eines Vorteils für die Übergabe der Herrschaft über die Person.
-(3) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer die Tat unter Einsatz von Gewalt oder gefährlicher Drohung begeht.
-(4) Wer die Tat gegen eine unmündige Person, im Rahmen einer kriminellen Vereinigung, unter Anwendung schwerer Gewalt oder so begeht, dass durch die Tat das Leben der Person vorsätzlich oder grob fahrlässig gefährdet wird oder die Tat einen besonders schweren Nachteil für die Person zur Folge hat, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+§ 104a. (1) Wer eine volljährige Person mit dem Vorsatz, dass sie ausgebeutet werde (Abs. 3), unter Einsatz unlauterer Mittel (Abs. 2) gegen diese Person anwirbt, beherbergt oder sonst aufnimmt, befördert oder einem anderen anbietet oder weitergibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Unlautere Mittel sind der Einsatz von Gewalt oder gefährlicher Drohung, die Täuschung über Tatsachen, die Ausnützung einer Autoritätsstellung, einer Zwangslage, einer Geisteskrankheit oder eines Zustands, der die Person wehrlos macht, die Einschüchterung und die Gewährung oder Annahme eines Vorteils für die Übergabe der Herrschaft über die Person.
+(3) Ausbeutung umfasst die sexuelle Ausbeutung, die Ausbeutung durch Organentnahme, die Ausbeutung der Arbeitskraft, die Ausbeutung zur Bettelei sowie die Ausbeutung zur Begehung mit Strafe bedrohter Handlungen.
+(4) Wer die Tat im Rahmen einer kriminellen Vereinigung, unter Anwendung schwerer Gewalt oder so begeht, dass durch die Tat das Leben der Person vorsätzlich oder grob fahrlässig gefährdet wird oder die Tat einen besonders schweren Nachteil für die Person zur Folge hat, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(5) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist auch zu bestrafen, wer eine minderjährige Person mit dem Vorsatz, dass sie ausgebeutet werde (Abs. 3), anwirbt, beherbergt oder sonst aufnimmt, befördert oder einem anderen anbietet oder weitergibt.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12029648","since":"1975-01-01"} -->
@@ -1666,10 +1666,10 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (4) Wer eine Sache im Wert von mehr als 50 000 Euro verhehlt oder wer die Hehlerei gewerbsmäßig betreibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist der Hehler zu bestrafen, wenn die mit Strafe bedrohte Handlung, durch die die Sache erlangt worden ist, aus einem anderen Grund als wegen gewerbsmäßiger Begehung mit einer Freiheitsstrafe bedroht ist, die fünf Jahre erreicht oder übersteigt, und der Hehler die Umstände kennt, die diese Strafdrohung begründen.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40118723","since":"2010-07-01","amended_by":"BGBl. I Nr. 38/2010"} -->
+<!-- {"label":"§ 165","id":"NOR40152320","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Geldwäscherei**
-§ 165. (1) Wer Vermögensbestandteile, die aus einem Verbrechen, einer mit Strafe bedrohten Handlung gegen fremdes Vermögen, die mit mehr als einjähriger Freiheitsstrafe bedroht ist, einem Vergehen nach den §§ 223, 224, 225, 229, 230, 269, 278, 288, 289, 293, 295 oder 304 bis 308, einem gewerbsmäßig begangenen Vergehen gegen Vorschriften des Immaterialgüterrechts oder einem in die Zuständigkeit der Gerichte fallenden Finanzvergehen des Schmuggels oder der Hinterziehung von Eingangs- oder Ausgangsabgaben herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere, indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+§ 165. (1) Wer Vermögensbestandteile, die aus einem Verbrechen, einer mit Strafe bedrohten Handlung gegen fremdes Vermögen, die mit mehr als einjähriger Freiheitsstrafe bedroht ist, einem Vergehen nach den §§ 223, 224, 225, 229, 230, 269, 278, 288, 289, 293, 295 oder 304 bis 309, einem gewerbsmäßig begangenen Vergehen gegen Vorschriften des Immaterialgüterrechts oder einem in die Zuständigkeit der Gerichte fallenden Finanzvergehen des Schmuggels oder der Hinterziehung von Eingangs- oder Ausgangsabgaben herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere, indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer wissentlich Vermögensbestandteile an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt, die aus einer in Abs. 1 genannten mit Strafe bedrohten Handlung eines anderen stammen.
 (3) Ebenso ist zu bestrafen, wer wissentlich der Verfügungsmacht einer kriminellen Organisation (§ 278a) oder einer terroristischen Vereinigung (§ 278b) unterliegende Vermögensbestandteile in deren Auftrag oder Interesse an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt.
 (4) Wer die Tat in Bezug auf einen 50 000 Euro übersteigenden Wert oder als Mitglied einer kriminellen Vereinigung begeht, die sich zur fortgesetzten Geldwäscherei verbunden hat, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
@@ -2059,10 +2059,13 @@ auf eine Weise Unfug treibt, die geeignet ist, berechtigtes Ärgernis zu erregen
 (2) Der Täter ist nur dann zu bestrafen, wenn die eingetragene Partnerschaft wegen der Täuschung erfolgreich aufgelöst worden ist. Auch ist er nur auf Verlangen des Verletzten zu verfolgen.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40050385","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 194","id":"NOR40152321","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Verbotene Adoptionsvermittlung**
-§ 194. (1) Wer bewirkt, dass eine zustimmungsberechtigte Person gegen Gewährung eines Vorteils für sich oder einen Dritten der Adoption einer minderjährigen Person durch eine andere Person zustimmt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+§ 194. (1) Wer
+- 1. bewirkt, dass eine zustimmungsberechtigte Person gegen Gewährung eines Vorteils für sich oder einen Dritten der Adoption einer minderjährigen Person durch eine andere Person zustimmt, oder
+- 2. sonst als Vermittler die Zustimmung einer zustimmungsberechtigten Person zur Adoption einer minderjährigen Person entgegen Art. 4 des Haager Übereinkommens über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption, BGBl. III 145/1999, herbeiführt,
+ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Handelt der Täter, um sich oder einem Dritten einen Vermögensvorteil zu verschaffen, so ist er mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (3) Annehmende und Wahlkinder, zwischen denen die Adoption vermittelt wird, sind nicht als Beteiligte (§ 12 StGB) zu bestrafen.
 
@@ -2105,45 +2108,46 @@ auf eine Weise Unfug treibt, die geeignet ist, berechtigtes Ärgernis zu erregen
 § 200. Wer ein Kind unterschiebt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40050386","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 201","id":"NOR40152322","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Zehnter Abschnitt**
 **Strafbare Handlungen gegen die sexuelle Integrität und Selbstbestimmung**
 **Vergewaltigung**
-§ 201. (1) Wer eine Person mit Gewalt, durch Entziehung der persönlichen Freiheit oder durch Drohung mit gegenwärtiger Gefahr für Leib oder Leben (§ 89) zur Vornahme oder Duldung des Beischlafes oder einer dem Beischlaf gleichzusetzenden geschlechtlichen Handlung nötigt, ist mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren zu bestrafen.
+§ 201. (1) Wer eine Person mit Gewalt, durch Entziehung der persönlichen Freiheit oder durch Drohung mit gegenwärtiger Gefahr für Leib oder Leben (§ 89) zur Vornahme oder Duldung des Beischlafes oder einer dem Beischlaf gleichzusetzenden geschlechtlichen Handlung nötigt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft der vergewaltigten Person zur Folge oder wird die vergewaltigte Person durch die Tat längere Zeit hindurch in einen qualvollen Zustand versetzt oder in besonderer Weise erniedrigt, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat die Tat aber den Tod der vergewaltigten Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR40105140","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 202","id":"NOR40152323","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Geschlechtliche Nötigung**
 § 202. (1) Wer außer den Fällen des § 201 eine Person mit Gewalt oder durch gefährliche Drohung zur Vornahme oder Duldung einer geschlechtlichen Handlung nötigt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft der genötigten Person zur Folge oder wird die genötigte Person durch die Tat längere Zeit hindurch in einen qualvollen Zustand versetzt oder in besonderer Weise erniedrigt, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren, hat die Tat aber den Tod der genötigten Person zur Folge, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
+(2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft der genötigten Person zur Folge oder wird die genötigte Person durch die Tat längere Zeit hindurch in einen qualvollen Zustand versetzt oder in besonderer Weise erniedrigt, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat die Tat aber den Tod der genötigten Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40105141","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 205","id":"NOR40152324","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person**
-§ 205. (1) Wer eine wehrlose Person oder eine Person, die wegen einer Geisteskrankheit, wegen einer geistigen Behinderung, wegen einer tiefgreifenden Bewusstseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, die Bedeutung des Vorgangs einzusehen oder nach dieser Einsicht zu handeln, unter Ausnützung dieses Zustands dadurch missbraucht, dass er an ihr eine geschlechtliche Handlung vornimmt oder von ihr an sich vornehmen lässt oder sie zu einer geschlechtlichen Handlung mit einer anderen Person oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine geschlechtliche Handlung an sich selbst vorzunehmen, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen. Hat die Tat jedoch den Tod der missbrauchten Person zur Folge, so ist der Täter mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
+§ 205. (1) Wer eine wehrlose Person oder eine Person, die wegen einer Geisteskrankheit, wegen einer geistigen Behinderung, wegen einer tiefgreifenden Bewusstseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, die Bedeutung des Vorgangs einzusehen oder nach dieser Einsicht zu handeln, unter Ausnützung dieses Zustands dadurch missbraucht, dass er mit ihr den Beischlaf oder eine dem Beischlaf gleichzusetzende Handlung vornimmt oder sie zur Vornahme oder Duldung des Beischlafes oder einer dem Beischlaf gleichzusetzenden geschlechtlichen Handlung mit einer anderen Person oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine dem Beischlaf gleichzusetzende geschlechtliche Handlung an sich selbst vorzunehmen, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Wer außer dem Fall des Abs. 1 eine wehrlose oder psychisch beeinträchtigte Person (Abs. 1) unter Ausnützung dieses Zustands dadurch missbraucht, dass er an ihr eine geschlechtliche Handlung vornimmt oder von ihr an sich vornehmen lässt oder sie zu einer geschlechtlichen Handlung mit einer anderen Person oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine geschlechtliche Handlung an sich selbst vorzunehmen, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft der missbrauchten Person zur Folge oder wird die missbrauchte Person durch die Tat längere Zeit hindurch in einen qualvollen Zustand versetzt oder in besonderer Weise erniedrigt, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat die Tat aber den Tod der missbrauchten Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40023134","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 206","id":"NOR40152325","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Schwerer sexueller Mißbrauch von Unmündigen**
 § 206. (1) Wer mit einer unmündigen Person den Beischlaf oder eine dem Beischlaf gleichzusetzende geschlechtliche Handlung unternimmt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer eine unmündige Person zur Vornahme oder Duldung des Beischlafes oder einer dem Beischlaf gleichzusetzenden geschlechtlichen Handlung mit einer anderen Person oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine dem Beischlaf gleichzusetzende geschlechtliche Handlung an sich selbst vorzunehmen.
-(3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft der unmündigen Person zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
-(4) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als drei Jahre, besteht die geschlechtliche Handlung nicht in der Penetration mit einem Gegenstand und hat die Tat weder eine schwere Körperverletzung (§ 84 Abs. 1) noch den Tod der unmündigen Person zur Folge, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das 13. Lebensjahr noch nicht vollendet.
+(3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft der unmündigen Person zur Folge oder wird die unmündige Person durch die Tat längere Zeit hindurch in einen qualvollen Zustand versetzt oder in besonderer Weise erniedrigt, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
+(4) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als drei Jahre, wird die unmündige Person durch die Tat weder längere Zeit hindurch in einen qualvollen Zustand versetzt noch in besonderer Weise erniedrigt und hat die Tat weder eine schwere Körperverletzung (§ 84 Abs. 1) noch den Tod der unmündigen Person zur Folge, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das 13. Lebensjahr noch nicht vollendet.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40105142","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 207","id":"NOR40152326","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Sexueller Mißbrauch von Unmündigen**
 § 207. (1) Wer außer dem Fall des § 206 eine geschlechtliche Handlung an einer unmündigen Person vornimmt oder von einer unmündigen Person an sich vornehmen läßt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer eine unmündige Person zu einer geschlechtlichen Handlung (Abs. 1) mit einer anderen Person oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine geschlechtliche Handlung an sich selbst vorzunehmen.
-(3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
-(4) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als vier Jahre und ist keine der Folgen des Abs. 3 eingetreten, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das zwölfte Lebensjahr noch nicht vollendet.
+(3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge oder wird die unmündige Person durch die Tat längere Zeit hindurch in einen qualvollen Zustand versetzt oder in besonderer Weise erniedrigt, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
+(4) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als vier Jahre, wird die unmündige Person durch die Tat weder längere Zeit hindurch in einen qualvollen Zustand versetzt noch in besonderer Weise erniedrigt und ist keine der Folgen des Abs. 3 eingetreten, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das zwölfte Lebensjahr noch nicht vollendet.
 
 ## § 207a
 <!-- {"label":"§ 207a","id":"NOR40105143","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
@@ -2169,29 +2173,32 @@ soweit es sich um reißerisch verzerrte, auf sich selbst reduzierte und von ande
 - 2. eine pornographische Darstellung einer mündigen minderjährigen Person nach Abs. 4 Z 4 zu seinem eigenen Gebrauch herstellt oder besitzt, sofern mit der Tat keine Gefahr der Verbreitung der Darstellung verbunden ist.
 
 ## § 207b
-<!-- {"label":"§ 207b","id":"NOR40033821","since":"2002-08-14","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 207b","id":"NOR40152327","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Sexueller Missbrauch von Jugendlichen**
 § 207b. (1) Wer an einer Person, die das 16. Lebensjahr noch nicht vollendet hat und aus bestimmten Gründen noch nicht reif genug ist, die Bedeutung des Vorgangs einzusehen oder nach dieser Einsicht zu handeln, unter Ausnützung dieser mangelnden Reife sowie seiner altersbedingten Überlegenheit eine geschlechtliche Handlung vornimmt, von einer solchen Person an sich vornehmen lässt oder eine solche Person dazu verleitet, eine geschlechtliche Handlung an einem Dritten vorzunehmen oder von einem Dritten an sich vornehmen zu lassen, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Wer an einer Person, die das 16. Lebensjahr noch nicht vollendet hat, unter Ausnützung einer Zwangslage dieser Person eine geschlechtliche Handlung vornimmt, von einer solchen Person an sich vornehmen lässt oder eine solche Person dazu verleitet, eine geschlechtliche Handlung an einem Dritten vorzunehmen oder von einem Dritten an sich vornehmen zu lassen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Wer an einer Person, die das 18. Lebensjahr noch nicht vollendet hat, unter Ausnützung einer Zwangslage dieser Person eine geschlechtliche Handlung vornimmt, von einer solchen Person an sich vornehmen lässt oder eine solche Person dazu verleitet, eine geschlechtliche Handlung an einem Dritten vorzunehmen oder von einem Dritten an sich vornehmen zu lassen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (3) Wer eine Person, die das 18. Lebensjahr noch nicht vollendet hat, unmittelbar durch ein Entgelt dazu verleitet, eine geschlechtliche Handlung an ihm oder einem Dritten vorzunehmen oder von ihm oder einem Dritten an sich vornehmen zu lassen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40050390","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 208","id":"NOR40152328","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Sittliche Gefährdung von Personen unter sechzehn Jahren**
 § 208. (1) Wer eine Handlung, die geeignet ist, die sittliche, seelische oder gesundheitliche Entwicklung von Personen unter sechzehn Jahren zu gefährden, vor einer unmündigen Person oder einer seiner Erziehung, Ausbildung oder Aufsicht unterstehenden Person unter sechzehn Jahren vornimmt, um dadurch sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen, es sei denn, daß nach den Umständen des Falles eine Gefährdung der unmündigen oder Person unter sechzehn Jahren ausgeschlossen ist.
-(2) Übersteigt das Alter des Täters im ersten Fall des Abs. 1 das Alter der unmündigen Person nicht um mehr als vier Jahre, so ist der Täter nicht zu bestrafen, es sei denn, die unmündige Person hätte das zwölfte Lebensjahr noch nicht vollendet.
+(2) Ebenso ist zu bestrafen, wer, außer dem Fall des Abs. 1, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, bewirkt, dass eine unmündige Person eine geschlechtliche Handlung wahrnimmt.
+(3) Wer, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, bewirkt, dass eine unmündige Person eine strafbare Handlung nach den §§ 201 bis 207 oder 207b wahrnimmt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(4) Übersteigt das Alter des Täters im ersten Fall des Abs. 1 und im Abs. 2 das Alter der unmündigen Person nicht um mehr als vier Jahre, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das zwölfte Lebensjahr noch nicht vollendet.
 
 ## § 208a
-<!-- {"label":"§ 208a","id":"NOR40134360","since":"2012-01-01","amended_by":"BGBl. I Nr. 130/2011"} -->
+<!-- {"label":"§ 208a","id":"NOR40152329","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Anbahnung von Sexualkontakten zu Unmündigen**
 § 208a. (1) Wer einer unmündigen Person in der Absicht, an ihr eine strafbare Handlung nach den §§ 201 bis 207a Abs. 1 Z 1 zu begehen,
 - 1. im Wege einer Telekommunikation, unter Verwendung eines Computersystems oder
 - 2. auf sonstige Art unter Täuschung über seine Absicht
 ein persönliches Treffen vorschlägt oder ein solches mit ihr vereinbart und eine konkrete Vorbereitungshandlung zur Durchführung des persönlichen Treffens mit dieser Person setzt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig und bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, sein Vorhaben aufgibt und der Behörde sein Verschulden offenbart.
+(1a) Wer zu einer unmündigen Person in der Absicht, eine strafbare Handlung nach § 207a Abs. 3 oder 3a in Bezug auf eine pornographische Darstellung (§ 207a Abs. 4) dieser Person zu begehen, im Wege einer Telekommunikation oder unter Verwendung eines Computersystems Kontakt herstellt, ist mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Nach Abs. 1 und 1a ist nicht zu bestrafen, wer freiwillig und bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, sein Vorhaben aufgibt und der Behörde sein Verschulden offenbart.
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12029760","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
@@ -2237,22 +2244,22 @@ unter Ausnützung seiner Stellung dieser Person gegenüber eine geschlechtliche 
 § 215. Wer eine Person der Prostitution zuführt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 
 ## § 215a
-<!-- {"label":"§ 215a","id":"NOR40134358","since":"2012-01-01","amended_by":"BGBl. I Nr. 130/2011"} -->
+<!-- {"label":"§ 215a","id":"NOR40152330","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Förderung der Prostitution und pornographischer Darbietungen Minderjähriger**
-§ 215a. (1) Wer eine minderjährige Person, mag sie auch bereits der Prostitution nachgehen, zur Ausübung der Prostitution oder zur Mitwirkung an einer pornographischen Darbietung anwirbt oder einem anderen zu einem solchen Zweck anbietet oder vermittelt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer eine minderjährige Person, die der Prostitution nachgeht oder an einer pornographischen Darbietung mitwirkt, ausnützt, um sich oder einem anderen einen Vermögensvorteil zuzuwenden.
-(2) Wer die Tat im Rahmen einer kriminellen Vereinigung, unter Anwendung schwerer Gewalt oder so begeht, dass durch die Tat das Leben der Person vorsätzlich oder grob fahrlässig gefährdet wird oder die Tat einen besonders schweren Nachteil für die Person zur Folge hat, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Wer die Tat gegen eine unmündige Person begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+§ 215a. (1) Wer eine minderjährige Person, mag sie auch bereits der Prostitution nachgehen, zur Ausübung der Prostitution oder zur Mitwirkung an einer pornographischen Darbietung anwirbt oder einem anderen zu einem solchen Zweck anbietet oder vermittelt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist zu bestrafen, wer eine minderjährige Person, die der Prostitution nachgeht oder an einer pornographischen Darbietung mitwirkt, ausnützt, um sich oder einem anderen einen Vermögensvorteil zuzuwenden.
+(2) Wer die Tat gegen eine unmündige Person, im Rahmen einer kriminellen Vereinigung, unter Anwendung schwerer Gewalt oder so begeht, dass durch die Tat das Leben der Person vorsätzlich oder grob fahrlässig gefährdet wird oder die Tat einen besonders schweren Nachteil für die Person zur Folge hat, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (2a) Wer wissentlich eine pornographische Darbietung, an der eine mündige minderjährige Person mitwirkt, betrachtet, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen. Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer wissentlich eine pornographische Darbietung, an der eine unmündige Person mitwirkt, betrachtet.
 (3) An einer pornographischen Darbietung wirkt mit, wer dabei eine auf sich selbst reduzierte, von anderen Lebensäußerungen losgelöste und der sexuellen Erregung eines Betrachters dienende geschlechtliche Handlung an sich selbst, an einer anderen Person oder mit einem Tier vornimmt, eine solche geschlechtliche Handlung an sich vornehmen lässt oder auf solche Weise seine Genitalien oder seine Schamgegend zur Schau stellt.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR40050396","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 216","id":"NOR40152331","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Zuhälterei**
-§ 216. (1) Wer mit dem Vorsatz, sich aus der Prostitution einer anderen Person eine fortlaufende Einnahme zu verschaffen, diese Person ausnützt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
-(2) Wer mit dem Vorsatz, sich aus der Prostitution einer anderen Person eine fortlaufende Einnahme zu verschaffen, diese Person ausbeutet, sie einschüchtert, ihr die Bedingungen der Ausübung der Prostitution vorschreibt oder mehrere solche Personen zugleich ausnützt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(3) Wer die Tat (Abs. 1 und 2) als Mitglied einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(4) Mit Freiheitsstrafe bis zu drei Jahren ist auch zu bestrafen, wer durch Einschüchterung eine Person davon abhält, die Prostitution aufzugeben.
+§ 216. (1) Wer mit dem Vorsatz, sich aus der Prostitution einer anderen Person eine fortlaufende Einnahme zu verschaffen, diese Person ausnützt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer mit dem Vorsatz, sich aus der Prostitution einer anderen Person eine fortlaufende Einnahme zu verschaffen, diese Person ausbeutet, sie einschüchtert, ihr die Bedingungen der Ausübung der Prostitution vorschreibt oder mehrere solche Personen zugleich ausnützt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(3) Wer die Tat (Abs. 1 und 2) als Mitglied einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(4) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist auch zu bestrafen, wer durch Einschüchterung eine Person davon abhält, die Prostitution aufzugeben.
 
 ## § 217
 <!-- {"label":"§ 217","id":"NOR40050397","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
@@ -2285,10 +2292,10 @@ belästigt, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer
 § 220a. Wer in einem Druckwerk, in einem Laufbild oder sonst öffentlich zur Unzucht mit Tieren auffordert oder sie in einer Art gutheißt, die geeignet ist, solche Unzuchtshandlungen nahezulegen, ist, sofern er nicht als Beteiligter (§ 12) mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 220b
-<!-- {"label":"§ 220b","id":"NOR40105145","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 220b","id":"NOR40152332","since":"2013-08-01","amended_by":"BGBl. I Nr. 116/2013"} -->
 
 **Tätigkeitsverbot**
-§ 220b. (1) Hat der Täter eine strafbare Handlung gegen die sexuelle Integrität und Selbstbestimmung einer minderjährigen Person begangen und im Tatzeitpunkt eine Erwerbstätigkeit oder sonstige Tätigkeit in einem Verein oder einer anderen Einrichtung ausgeübt oder auszuüben beabsichtigt, welche die Erziehung, Ausbildung oder Beaufsichtigung Minderjähriger einschließt, so ist ihm für eine Dauer von mindestens einem und höchstens fünf Jahren die Ausübung dieser und vergleichbarer Tätigkeiten zu untersagen, sofern die Gefahr besteht, dass er sonst unter Ausnützung einer ihm durch eine solche Tätigkeit gebotenen Gelegenheit eine weitere derartige strafbare Handlung mit nicht bloß leichten Folgen begehen werde.
+§ 220b. (1) Hat der Täter eine strafbare Handlung gegen die sexuelle Integrität und Selbstbestimmung einer minderjährigen Person begangen und im Tatzeitpunkt eine Erwerbstätigkeit oder sonstige Tätigkeit in einem Verein oder einer anderen Einrichtung ausgeübt oder auszuüben beabsichtigt, welche die Erziehung, Ausbildung oder Beaufsichtigung Minderjähriger oder sonst intensive Kontakte mit Minderjährigen einschließt, so ist ihm für eine Dauer von mindestens einem und höchstens fünf Jahren die Ausübung dieser und vergleichbarer Tätigkeiten zu untersagen, sofern die Gefahr besteht, dass er sonst unter Ausnützung einer ihm durch eine solche Tätigkeit gebotenen Gelegenheit eine weitere derartige strafbare Handlung mit nicht bloß leichten Folgen begehen werde.
 (2) Besteht die Gefahr, dass der Täter bei Ausübung der Tätigkeit strafbare Handlungen der in Abs. 1genannten Art mit schweren Folgen begehen werde, oder hat der Täter unter Ausnützung der ihm durch seine Tätigkeit gebotenen Gelegenheit eine strafbare Handlung der in Abs. 1 genannten Art begangen, obwohl ihm zum Zeitpunkt der Tat die Ausübung dieser Tätigkeit strafgerichtlich untersagt war, so ist das Verbot auf unbestimmte Zeit auszusprechen.
 (3) Wenn nachträglich Umstände eintreten oder bekannt werden, bei deren Vorliegen im Zeitpunkt des Urteils kein Tätigkeitsverbot ausgesprochen worden wäre, hat das Gericht das Tätigkeitsverbot aufzuheben.
 (4) Im Falle eines auf unbestimmte Zeit ausgesprochenen Tätigkeitsverbotes hat das Gericht mindestens alle fünf Jahre zu überprüfen, ob die Voraussetzungen nach Abs. 2 vorliegen.
