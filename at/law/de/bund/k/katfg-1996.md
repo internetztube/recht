@@ -20,10 +20,10 @@ language_status: "official"
 (2) Über die Gebarung des Fonds und die Verwendung der Mittel ist vom Bundesminister für Finanzen jeweils alle zwei Jahre bis 31. März des Folgejahres dem Nationalrat zu berichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12055013","since":"1996-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40154613","since":"2013-08-01","amended_by":"BGBl. I Nr. 165/2013"} -->
 
 **Aufbringung von Fondsmitteln**
-§ 2. Die Mittel des Fonds werden durch Anteile am Aufkommen an Einkommensteuer und Körperschaftsteuer gemäß dem jeweils geltenden Finanzausgleichsgesetz aufgebracht. Sie sind dem Fonds jeweils monatlich zu überweisen und auf einem Sonderkonto des Bundes unter der Bezeichnung „Katastrophenfonds“ nutzbringend anzulegen.
+§ 2. Die Mittel des Fonds werden durch Anteile am Aufkommen an Einkommensteuer und Körperschaftsteuer gemäß dem jeweils geltenden Finanzausgleichsgesetz aufgebracht. Sie sind dem Fonds jeweils monatlich zu überweisen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40097796","since":"2008-05-07","amended_by":"BGBl. I Nr. 66/2008"} -->
@@ -60,10 +60,10 @@ language_status: "official"
 § 4. Bei Bedarf können auf die nach diesem Bundesgesetz zu erwartenden Mittel Vorschüsse geleistet werden. Dem Bund ist es vorbehalten, die widmungsgemäße Verwendung sämtlicher Mittel zu überprüfen und diese bei widmungswidriger Verwendung zurückzufordern.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40106821","since":"2009-07-16","amended_by":"BGBl. I Nr. 67/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40154615","since":"2013-08-01","amended_by":"BGBl. I Nr. 165/2013"} -->
 
 **Bereitstellung und Verwendung von Reserven des Fonds**
-§ 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen. Die Höhe der Rücklage ist mit insgesamt 29 Millionen Euro begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 38 Abs. 1 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, zu verwenden.
+§ 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven. Die Höhe der Rücklage ist mit insgesamt 30 Millionen Euro begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 48 Abs. 1 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, zu verwenden.
 (2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
 (2a) Insoweit die in § 3 Z 4 lit. h vorgesehenen 3 Millionen Euro am Ende des Haushaltsjahres 2003 noch nicht in Anspruch genommen wurden, erhöht sich die in Abs. 1 normierte Obergrenze für die Rücklage und ist im Jahr 2004 der Erhöhungsbetrag der Rücklage für die Zwecke gemäß § 3 Z 4 lit. h zu verwenden.
 (2b) In den Jahren 2006 bis 2011 werden die Mittel zur Beschaffung von Einsatzgeräten der Feuerwehren gemäß § 3 Z 2 aus der Rücklage erforderlichenfalls um den Betrag erhöht, um den die Summe aus den Überweisungen des Bundes an die Länder aus der Feuerschutzsteuer in diesen Jahren auf Basis des Aufkommens in den Monaten Oktober des Vorjahres bis September des laufenden Jahres (§ 18 Abs. 3 des Finanzausgleichsgesetzes 2005, BGBl. I Nr. 156/2004 bzw. des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007) und aus den Anteilen gemäß § 3 Z 2 auf Basis der Aufkommen an Einkommensteuer und Körperschaftsteuer in den Monaten November des Vorjahres bis Oktober des laufenden Jahres den Betrag von 90 Millionen Euro in den Jahren 2006 bis 2008 bzw. von 93 Millionen Euro in den Jahren 2009 bis 2011 unterschreitet.
