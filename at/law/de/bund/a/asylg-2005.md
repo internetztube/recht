@@ -211,13 +211,13 @@ und kein Fall der §§ 8 Abs. 3a oder 9 Abs. 2 vorliegt.
 Nach Abschluss des Zulassungsverfahrens vor dem Bundesasylamt ist der Aufenthalt des Fremden, solange ihm faktischer Abschiebeschutz zukommt, im gesamten Bundesgebiet geduldet.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40128896","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 12a","id":"NOR40154394","since":"2013-08-01","amended_by":"BGBl. I Nr. 144/2013"} -->
 
 **Faktischer Abschiebeschutz bei Folgeanträgen**
 § 12a. (1) Hat der Fremde einen Folgeantrag (§ 2 Abs. 1 Z 23) nach einer zurückweisenden Entscheidung gemäß § 5 oder nach jeder weiteren, einer zurückweisenden Entscheidung gemäß § 5 folgenden, zurückweisenden Entscheidung gemäß § 68 Abs. 1 AVG gestellt, kommt ihm ein faktischer Abschiebeschutz nicht zu, wenn
 - 1. gegen ihn eine aufrechte Ausweisung besteht oder eine Rückkehrentscheidung erlassen wurde,
 - 2. kein Fall des § 39 Abs. 2 vorliegt und
-- 3. eine Zuständigkeit des anderen Staates weiterhin besteht oder dieser die Zuständigkeit weiterhin oder neuerlich anerkennt.
+- 3. eine Zuständigkeit des anderen Staates weiterhin besteht oder dieser die Zuständigkeit weiterhin oder neuerlich anerkennt und sich seit der Entscheidung gemäß § 5 die Umstände im zuständigen anderen Staat im Hinblick auf Art. 3 EMRK nicht mit hinreichender Wahrscheinlichkeit maßgeblich verschlechtert haben..
 (2) Hat der Fremde einen Folgeantrag (§ 2 Abs. 1 Z 23) gestellt und liegt kein Fall des Abs. 1 vor, kann das Bundesasylamt den faktischen Abschiebeschutz des Fremden aufheben, wenn
 - 1. gegen ihn eine aufrechte Ausweisung besteht oder eine Rückkehrentscheidung erlassen wurde,
 - 2. der Antrag voraussichtlich zurückzuweisen ist, weil keine entscheidungswesentliche Änderung des maßgeblichen Sachverhalts eingetreten ist, und
