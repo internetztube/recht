@@ -230,7 +230,7 @@ language_status: "official"
 (2) Im Rahmen der Maßnahmen gemäß Abs. 1 wird die AMA ermächtigt, Richtlinien für die Vergabe und Verwendung von Gütezeichen zur Kennzeichnung qualitativ hochwertiger landwirtschaftlicher Erzeugnisse und daraus hergestellter Erzeugnisse festzulegen. Diese Richtlinien bedürfen der Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen kein schriftlicher Widerspruch durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erfolgt.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40089458","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 21b","id":"NOR40153593","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Begriffsbestimmungen**
 § 21b. Im Sinne dieses Abschnitts sind:
@@ -247,16 +247,14 @@ Abnehmer im Sinne des Art. 5 lit. e der Verordnung (EG) Nr. 1788/2003 über die 
 - 10. Gartenbauerzeugnisse: Schnittblumen, Zierpflanzen, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut);
 - 11. Großhandel: Weiterverkauf einer Ware ohne eigene Bearbeitung oder Verarbeitung an andere als an Letztverbraucher;
 - 12. Übernahme: Erwerb der Verfügungsmacht über eine Ware;
-- 13. Erzeugerzusammenschluß: Vereinigung mehrerer Erzeuger in welcher Rechtsform auch immer zum Zweck der gemeinsamen Vermarktung von Obst, Gemüse und Kartoffeln;
-- 14. Weingartenflächen: im Rebflächenverzeichnis eingetragene und bepflanzte Flächen;
-- 15. Wein: Tafelwein, Landwein und Qualitätswein im Sinne des Weingesetzes 1999, BGBl. I Nr. 141/1999;
-- 16. Erstmaliges Inverkehrbringen von Wein:
-  - a) Zukauf von Wein in Behältnissen mit einem Inhalt über 50 Liter samt Abfüllung dieses zugekauften Weines in Behältnissen mit einem Inhalt bis zu 50 Liter oder
-  - b) Erzeugung von Wein aus zugekauften Trauben samt Abfüllung dieses aus zugekauften Trauben erzeugten Weines in Behältnissen mit einem Inhalt bis zu 50 Liter oder
-  - c) Verbringung oder Export dieses zugekauften oder aus zugekauften Trauben erzeugten Weines in Behältnissen mit einem Inhalt über 50 Liter außerhalb des Bundesgebietes.
+  - 13. Erzeugerzusammenschluß: Vereinigung mehrerer Erzeuger in welcher Rechtsform auch immer zum Zweck der gemeinsamen Vermarktung von Obst, Gemüse und Kartoffeln;
+- 14. Wein: Wein, Landwein, Qualitätswein, Schaumwein, Schaumwein mit zugesetzter Kohlensäure, Perlwein, Perlwein mit zugesetzter Kohlensäure und Sturm im Sinn der Gemeinsamen Organisation der Agrarmärkte und des österreichischen Weingesetzes;
+- 15. Ernte- und Erzeugungsmeldung: Meldung gemäß der Gemeinsamen Organisation der Agrarmärkte und des österreichischen Weingesetzes;
+- 16. Bestandsmeldung: Meldung gemäß der Gemeinsamen Organisation der Agrarmärkte und des österreichischen Weingesetzes;
+- 17. Begleitpapiere: Papiere gemäß der Gemeinsamen Organisation der Agrarmärkte und des österreichischen Weingesetzes.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40089459","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 21c","id":"NOR40153594","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Beitragsgegenstand**
 § 21c. (1) Bei
@@ -267,16 +265,17 @@ Abnehmer im Sinne des Art. 5 lit. e der Verordnung (EG) Nr. 1788/2003 über die 
 - 5. Erzeugung von Gemüse und Obst,
 - 6. Erzeugung von Kartoffeln (ausgenommen Kartoffeln zur Stärke- und Alkoholerzeugung),
 - 7. Erzeugung oder Kultivierung von Gartenbauerzeugnissen,
-- 8. Bewirtschaftung von Weingartenflächen,
-- 9. erstmaligem Inverkehrbringen von Wein
+- 8. Ernte einer Traubenmenge pro Weinwirtschaftsjahr (1. August bis 31. Juli), die mehr als 3 000 l Wein entspricht,
+- 9. Abfüllung und Verkauf von mehr als 3 000 l Wein in Behältnissen mit einem Inhalt bis zu 60 l sowie Verbringung oder Export von Wein in Behältnissen mit einem Inhalt über 60 l außerhalb des Bundesgebietes und
 ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 (2) Auf eingeführte Waren mit Ursprung im Ausland werden keine Beiträge erhoben, wenn vom Beitragsschuldner der Ursprung im Ausland nachgewiesen wird.
+(3) Auf außerhalb des Bundesgebiets verbrachten oder exportierten Wein wird kein Beitrag erhoben, wenn vom Beitragsschuldner nachgewiesen wird, dass dieser Wein im Ausland nicht als Wein im Sinne des § 21b Z 14 in Behältnissen mit einem Inhalt unter 60 l vermarktet wird.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40089461","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 21d","id":"NOR40154163","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Beitragshöhe**
-§ 21d. (1) Die AMA hat durch Verordnung die Beitragshöhe für die in § 21c Abs. 1 Z 1 bis 7 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
+§ 21d. (1) Die AMA hat durch Verordnung die Beitragshöhe für die in § 21c Abs. 1 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
 (1a) Die durch Verordnung der AMA, Verlautbarungsblatt der AMA Nr. 11/2006, für das Kalenderjahr 2007 festgesetzten Beitragssätze bleiben bis zu einer Neufestsetzung gemäß Abs. 1 weiter in Geltung.
 (2) Der Höchstbeitrag in Euro je Bezugseinheit beträgt für
 | 1. | Milch ………………………………………….. | 5,50 € je t übernommene Milch |
@@ -295,12 +294,16 @@ ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 | 14. | sonstiges Verarbeitungsgemüse ………………... | 15,00 € je ha |
 | 15. | Intensivobstbau ………………………………… | 73,00 € je ha |
 | 16. | Kartoffeln ………………………………………. | 29,50 € je ha |
-| 17. | Gartenbauerzeugnisse ………………………….. | 2,50 € je zehn Flächeneinheiten. |
-(3) Für Wein beträgt der Beitrag 55,00 € je ha Weingartenfläche (Flächenbeitrag) und 1,10 € je 100 l Wein (Literbeitrag).
-(4) Die AMA wird ermächtigt, durch Verordnung hinsichtlich der Entrichtung des Agrarmarketingbeitrags für Wein nähere Bestimmungen festzulegen, insbesondere die Voraussetzungen und näheren Bedingungen, unter denen ein bereits entrichteter Flächenbeitrag auf den Literbeitrag angerechnet werden kann.
+| 17. | Gartenbauerzeugnisse ………………………….. | 2,50 € je zehn Flächeneinheiten |
+| 18. | Wein …………………………………………….. | 1,50 € je 100 l Wein oder einer |
+| entsprechenden Traubenmenge laut Ernte- und Erzeugungsmeldung sowie 1,50 € je 100 l Wein laut Bestandsmeldung oder Begleitpapieren. |
+(3) Die AMA wird ermächtigt, durch Verordnung die in Abs. 2 angeführten Höchstbeträge neu festzusetzen, sobald und soweit sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2010 oder der an seine Stelle tretende Index gegenüber der für März 2012 veröffentlichten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 5 vH geändert hat. Die neuen Beträge sind aus den Höchstbeträgen gemäß Abs. 2 im Verhältnis der Veränderung der für März 2012 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden aktuellen Indexzahl zu berechnen. Die so berechneten Beträge sind auf 0,50 €-Beträge kaufmännisch zu runden. Die neuen Beträge gelten mit Beginn des nächstfolgenden Kalenderjahres bzw. im Falle des Abs. 2 Z 18 mit Beginn des nächstfolgenden Weinwirtschaftsjahres.
+(4) (Anm.: Tritt mit 7.8.2013 in Kraft.)
+(5) Die AMA wird ermächtigt, durch Verordnung hinsichtlich der Entrichtung des Agrarmarketingbeitrags für Wein nähere Bestimmungen festzulegen und in Hinblick auf § 21f Abs. 1 Z 6 sowie unter Berücksichtigung des Abs. 6 Übergangsregelungen vorzusehen, um beim Wechsel von Kalenderjahr auf Weinwirtschaftsjahr sowie beim Abgang von der quartalsweisen Entrichtung Doppelzahlungen sowie einen möglichen Ausfall von Zahlungen zu verhindern.
+(6) (Anm.: Tritt mit 7.8.2013 in Kraft.)
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR40089462","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 21e","id":"NOR40153596","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Beitragsschuldner**
 § 21e. (1) Beitragsschuldner ist:
@@ -313,16 +316,16 @@ ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 - 7. für Kartoffeln der Bewirtschafter der Kartoffelanbauflächen, die je Bewirtschafter ein Mindestausmaß von 0,5 ha aufweisen;
 - 8. für Gartenbauerzeugnisse der Inhaber des Betriebs, der Schnittblumen, Zierpflanzen, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut) auf einer Mindestgrundfläche von 200 Flächeneinheiten erzeugt oder kultiviert. Als Flächeneinheiten gelten folgende Anbauflächen:
   - a) bei Schnittblumen, Zierpflanzen oder deren Pflanzgut:
-10,0 m² Freiland, 2,0 m² Niederglasflächen (befestigte Mist- und Frühbeete), 1,0 m² Gewächshaus oder beheizbares Folienhaus.
+10,0 m2 Freiland, 2,0 m2 Niederglasflächen (befestigte Mist- und Frühbeete), 1,0 m2 Gewächshaus oder beheizbares Folienhaus.
   - b) bei Zier- und Nutzgehölzen oder deren Pflanzgut: 20,0 m2 Freiland.
 Werden die unter den lit. a und b genannten Pflanzen miteinander im zeitlichen Wechsel oder gemischt angebaut, gelten als Flächeneinheit die Quadratmetersätze derjenigen Pflanzen, deren Anbau überwiegt;
-- 9. für Wein hinsichtlich des Flächenbeitrags der Bewirtschafter der Weingartenflächen, die je Bewirtschafter ein Gesamtausmaß von 0,5 ha übersteigen, sowie hinsichtlich des Literbeitrags die Winzergenossenschaft oder der Inhaber des Handelsbetriebes, die (der) Wein erstmals in Verkehr bringt.
+- 9. für Wein jeder Inhaber eines Betriebs, der laut Ernte- und Erzeugungsmeldung eine Traubenmenge pro Weinwirtschaftsjahr geerntet hat, die mehr als 3 000 l Wein entspricht, sowie jeder Inhaber eines Betriebs, der laut Bestandsmeldung mindestens 3 000 l Wein in Behältnisse mit einem Inhalt bis zu 60 l abfüllt und verkauft oder laut Begleitpapieren in Behältnissen mit einem Inhalt über 60 l außerhalb des Bundesgebietes verbringt oder exportiert.
 (2) Der Verwaltungsrat kann festlegen, in welchem Ausmaß in den Fällen des Abs. 1 Z 1, 2, 3 und 4 der zu entrichtende Beitrag auf den jeweiligen Erzeuger überwälzt werden kann.
 ______________
 (Anm. 1: Art. 3 Z 23 der Novelle BGBl. I Nr. 55/2007 lautet: „In § 21e Abs. 1 Z 3 wird die Wortfolge „Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982“ durch die Wortfolge „Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006 in der jeweils geltenden Fassung,“ ersetzt.“. Die Anweisung konnte nur teilweise durchgeführt werden, da der Begriff „Fleischuntersuchungsgeetz“ bereits mit Novelle BGBl. I Nr. 13/2006 ersetzt wurde.
 
 ## § 21f
-<!-- {"label":"§ 21f","id":"NOR40022998","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 21f","id":"NOR40153597","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Entstehung der Beitragsschuld**
 § 21f. (1) Die Beitragsschuld entsteht
@@ -330,28 +333,38 @@ ______________
 - 2. in den Fällen des § 21c Abs. 1 Z 2 im Zeitpunkt der Vermahlung des Getreides,
 - 3. in den Fällen des § 21c Abs. 1 Z 3 im Zeitpunkt der Schlachtung,
 - 4. in den Fällen des § 21c Abs. 1 Z 4 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober für die in den vorangegangenen drei Monaten jeweils am Quartalsende gehaltenen Legehennen,
-- 5. in den Fällen des
-  - a) § 21c Abs. 1 Z 5 und 6 jeweils am 15. Oktober für die im laufenden Kalenderjahr für die Erzeugung von Gemüse, Obst und Kartoffeln genutzten Flächen,
-  - b) § 21c Abs. 1 Z 7 jeweils am 15. April für die im vorangegangenen Kalenderjahr mit Gartenbauerzeugnissen bebauten Flächeneinheiten und
-  - c) in den Fällen des § 21c Abs. 1 Z 8 jeweils am 1. Jänner für die im vorangegangenen Kalenderjahr bewirtschafteten Weingartenflächen,
-- 6. in den Fällen des § 21c Abs. 1 Z 9 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober, erstmals aber am 1. April 1995 für die in den vorangegangenen drei Monaten erstmals in Verkehr gebrachten Mengen an Wein in Behältnissen mit einem Inhalt bis zu 50 Liter sowie erstmals am 1. Jänner 2000 für die in den vorangegangenen drei Monaten außerhalb des Bundesgebietes verbrachten Mengen an Wein in Behältnissen mit einem Inhalt über 50 Liter.
-(2) Der Beitrag ist spätestens am letzten Tag des der Entstehung folgenden Kalendermonats an die AMA zu entrichten.
+- 5. in den Fällen
+  - a) des § 21c Abs. 1 Z 5 und 6 jeweils am 15. Oktober für die im laufenden Kalenderjahr für die Erzeugung von Gemüse, Obst und Kartoffeln genutzten Flächen und
+  - b) des § 21c Abs. 1 Z 7 jeweils am 15. April für die im vorangegangenen Kalenderjahr mit Gartenbauerzeugnissen bebauten Flächeneinheiten,
+- 6. in den Fällen
+  - a) des § 21c Abs. 1 Z 8 jeweils am 1. Jänner für die im laufenden Weinwirtschaftsjahr geerntete Menge an Trauben bzw. Wein und
+  - b) des § 21c Abs. 1 Z 9 jeweils am 1. September für die im vorangegangenen Weinwirtschaftsjahr abgefüllten und verkauften Mengen an Wein in Behältnissen mit einem Inhalt bis zu 60 l sowie außerhalb des Bundesgebietes verbrachten oder exportierten Mengen an Wein in Behältnissen mit einem Inhalt über 60 l.
+(2) Der Beitrag ist spätestens am letzten Tag des der Entstehung folgenden Kalendermonats, in den Fällen des Abs. 1 Z 6 spätestens vier Monate nach dem Zeitpunkt der Entstehung an die AMA zu entrichten.
 (3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 363 € ist, kann die AMA eine Entrichtung für jeweils drei Kalendermonate genehmigen oder verfügen. Die abweichende Entrichtungsform ist zu widerrufen, wenn die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 363 € beträgt oder wenn die Einbringlichkeit gefährdet erscheint.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40089463","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 21g","id":"NOR40153598","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Beitragserklärung**
-§ 21g. (1) Der Beitragsschuldner hat bis zu dem in § 21f Abs. 2 oder 3 genannten Termin unter Verwendung eines hiefür von der AMA aufgelegten Vordrucks eine Beitragserklärung einzureichen, in der er in den Fällen des § 21f Abs. 1 Z 1 bis 3 den für den Vormonat zu entrichtenden Beitrag, in den Fällen des § 21f Abs. 1 Z 5 lit. a den für das laufende Jahr und in den Fällen des § 21f Abs. 1 Z 5 lit. b und c den für das Vorjahr und in den Fällen des § 21f Abs. 1 Z 4 und 6 den für die jeweils vorangehenden drei Monate zu entrichtenden Beitrag selbst zu berechnen hat.
+§ 21g. (1) Der Beitragsschuldner hat bis zu dem sich aus § 21f Abs. 2 oder 3 ergebenden Termin unter Verwendung eines hierfür von der AMA aufgelegten Vordrucks eine Beitragserklärung einzureichen, in der er in den Fällen
+- 1. des § 21f Abs. 1 Z 1 bis 3 den für den Vormonat,
+- 2. des § 21f Abs. 1 Z 5 lit. a und § 21f Abs. 1 Z 6 lit. a den für das laufende Kalender- bzw. Weinwirtschaftsjahr,
+- 3. des § 21f Abs. 1 Z 4 den für die jeweils vorangehenden drei Monate und
+- 4. des § 21f Abs. 1 Z 5 lit. b und § 21f Abs. 1 Z 6 lit. b den für das vorangegangene Kalender- bzw. Weinwirtschaftsjahr
+zu entrichtenden Beitrag selbst zu berechnen hat.
+(1a) Als Einreichung der Beitragserklärung im Sinne des Abs. 1 gelten im Falle
+- 1. des § 21f Abs. 1 Z 6 lit. a die Ernte- und Erzeugungsmeldung sowie
+- 2. des § 21f Abs. 1 Z 6 lit. b die Bestandsmeldung sowie die Begleitpapiere,
+die der AMA vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in Form eines Online-Zugangs zur Weindatenbank zugänglich zu machen sind.
 (2) Wird der Beitrag vom Beitragsschuldner nicht, nicht rechtzeitig oder nicht in der richtigen Höhe entrichtet, so hat die AMA den Beitrag mit Bescheid vorzuschreiben.
 (3) Stellt die AMA fest, dass der Beitrag nicht oder nicht in der richtigen Höhe entrichtet wurde, kann sie eine Erhöhung bis zum Zweifachen des Beitrags vorschreiben. Bei der Festsetzung dieser Erhöhung ist zu berücksichtigen, inwieweit dem Beitragsschuldner bei Beachtung der Bestimmungen dieses Bundesgesetzes das Erkennen der Beitragsschuld zugemutet werden konnte und die Nichtentrichtung oder nicht richtige Entrichtung erstmalig oder wiederholt erfolgt ist. Bei verspäteter Entrichtung kann die AMA, soweit es im Einzelfall keine unbillige Härte bedeutet, Säumniszuschläge vorschreiben.
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR12092173","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
+<!-- {"label":"§ 21h","id":"NOR40154669","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Aufzeichnungspflicht**
 § 21h. (1) Der Beitragsschuldner hat zur Feststellung des Beitrags und der Grundlage seiner Berechnung geeignete Aufzeichnungen zu führen, die mindestens zu enthalten haben:
-- 1. Tag, Monat und Jahr des Entstehens der Beitragsschuld in den Fällen des § 21c Abs. 1 Z 1 bis 4 und 9,
+- 1. Tag, Monat und Jahr des Entstehens der Beitragsschuld in den Fällen des § 21c Abs. 1 Z 1 bis 4,
 - 2. Flächeneinheiten, aufgeschlüsselt nach einzelnen Kategorien gemäß § 21e Z 8 lit. a und b und deren überwiegender Bebauung mit den einzelnen Gartenbauerzeugnissen im vergangenen Jahr, in den Fällen des § 21c Abs. 1 Z 7,
 - 3. Art und Menge des vermahlenen Getreides in den Fällen des § 21c Abs. 1 Z 2,
 - 4. Art und Menge der übernommenen Erzeugnisse in den Fällen des § 21c Abs. 1 Z 1,
@@ -359,8 +372,8 @@ ______________
 - 6. Anzahl der gehaltenen Legehennen in den Fällen des § 21c Abs. 1 Z 4,
 - 7. Art und Ausmaß der für die Gemüse-, Obst- und Kartoffelerzeugung genutzten Flächen in den Fällen des § 21c Abs. 1 Z 5 und 6,
 - 8. Anzahl der Flächeneinheiten in den Fällen des § 21c Abs. 1 Z 7,
-- 9. Ausmaß der Weingartenflächen in den Fällen des § 21c Abs. 1 Z 8,
-- 10. Menge des erstmals in Behältnissen mit einem Inhalt bis zu 50 Liter in Verkehr gebrachten Weins oder in Behältnissen mit einem Inhalt von 50 Liter oder mehr außerhalb des Bundesgebietes verbrachten Weins in den Fällen des § 21c Abs. 1 Z 9,
+- 9. Menge der geernteten Trauben pro Weinwirtschaftsjahr, die mehr als 3 000 l Wein entspricht, in den Fällen des § 21c Abs. 1 Z 8,
+- 10. Menge des abgefüllten und verkauften Weins, soweit diese 3 000 l Wein übersteigt, in Behältnissen mit einem Inhalt bis zu 60 l sowie Verbringung oder Export von Wein in Behältnissen mit einem Inhalt über 60 l außerhalb des Bundesgebietes in den Fällen des § 21c Abs. 1 Z 9,
 - 11. Name und Anschrift des Beitragsschuldners.
 (2) Die der AMA im Zusammenhang mit der Beitragserhebung bekanntgewordenen Daten dürfen ohne ausdrückliche schriftliche Zustimmung des Beitragsschuldners nur zur Wahrnehmung der auf Grund dieses Abschnitts durchzuführenden Aufgaben herangezogen werden.
 
@@ -382,7 +395,7 @@ ______________
 (3) Die restlichen Einnahmen aus dem Beitragsaufkommen bei Wein sind der österreichischen Weinmarketingservice GesmbH als Finanzierungsanteil des Bundes zur Durchführung von Marketingmaßnahmen im Weinbereich zur Verfügung zu stellen. Soweit diese Einnahmen bei der Österreichischen Weinmarketingservice GesmbH nicht zur Durchführung von Marketingmaßnahmen im Weinbereich verwendet werden oder werden können, gilt Abs. 2.
 
 ## § 21k
-<!-- {"label":"§ 21k","id":"NOR40023001","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 21k","id":"NOR40153602","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Auskunftspflicht und Überprüfung**
 § 21k. (1) Die AMA wird ermächtigt, zur Überprüfung der Einhaltung der Bestimmungen dieses Abschnitts durch ihre Organe oder die von ihr beauftragten Sachverständigen im gesamten Bundesgebiet die in Betracht kommenden Wirtschaftsräume, Betriebsflächen, Transportmittel und Aufzeichnungen zu überprüfen sowie von den Beitragsschuldnern Berichte und Nachweise zu fordern. Insbesondere
@@ -390,7 +403,8 @@ ______________
 - 2. ist Auskunft über einschlägige Betriebsvorgänge zu geben,
 - 3. sind auf Verlangen vorhandene einschlägige Aufzeichnungen und Unterlagen, aus denen sich insbesondere die Menge der in § 21c genannten Erzeugnisse, die Anzahl der Schlachtungen, die Anzahl der Legehennen, das Ausmaß und die Art der Nutzung der der Gemüse-, Obst- und Kartoffelerzeugung dienenden Flächen, die Anzahl der Flächeneinheiten und die Art der Bebauung dieser Flächeneinheiten mit bestimmten Gartenbauerzeugnissen und das Ausmaß der Flächen ergibt, vorzulegen und ist in diese Einsicht zu gewähren und
 - 4. sind auf Verlangen vorhandene einschlägige Betriebseinrichtungen kostenlos zur Verfügung zu stellen, um eine Überprüfung abwickeln zu können.
-(2) In den Fällen des § 21c Abs. 1 Z 8 und 9 wird - unbeschadet der Kontrolle durch Organe der AMA oder von ihr beauftragte Sachverständige - auch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (Bundeskellereiinspektion) ermächtigt, Kontrollen gemäß Abs. 1 durchzuführen.
+(2) In den Fällen des § 21c Abs. 1 Z 8 und 9 wird – unbeschadet der Kontrolle durch Organe der AMA oder von ihr beauftragte Sachverständige – auch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (Bundeskellereiinspektion) ermächtigt, Kontrollen gemäß Abs. 1 durchzuführen.
+(3) Stellt die AMA bei der Wahrnehmung der auf Grund dieses Abschnittes durchzuführenden Aufgaben fest, dass Informationen oder Unterlagen nach § 21g Abs. 1a unvollständig oder unrichtig sind, sind der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie die Bundeskellereiinspektion von den festgestellten Abweichungen unverzüglich zu verständigen.
 
 ## § 21l
 <!-- {"label":"§ 21l","id":"NOR40089464","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
