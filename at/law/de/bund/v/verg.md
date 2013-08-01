@@ -106,12 +106,12 @@ language_status: "official"
 § 10. Für Versammlungen, die von einem Verein abgehalten werden, gilt das Versammlungsgesetz 1953, BGBl. Nr. 98/1953, mit der Maßgabe, dass die Mitglieder des Vereins als geladene Gäste gemäß § 2 Abs. 1 dieses Gesetzes anzusehen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40029822","since":"2002-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40154776","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **2. Abschnitt**
 **Entstehung des Vereins**
 **Anzeige der Vereinserrichtung**
-§ 11. Die Errichtung eines Vereins (§ 2 Abs. 1) ist der Vereinsbehörde von den Gründern oder den bereits bestellten organschaftlichen Vertretern unter Angabe ihres Namens, ihres Geburtsdatums, ihres Geburtsorts und ihrer für Zustellungen maßgeblichen Anschrift (§ 4 Zustellgesetz, BGBl. Nr. 200/1982) mit einem Exemplar der vereinbarten Statuten schriftlich anzuzeigen. Bereits bestellte organschaftliche Vertreter haben zudem ihre Funktion und den Zeitpunkt ihrer Bestellung anzugeben. Sofern bereits vorhanden, ist auch die für Zustellungen maßgebliche Anschrift des Vereins bekannt zu geben.
+§ 11. Die Errichtung eines Vereins (§ 2 Abs. 1) ist der Vereinsbehörde von den Gründern oder den bereits bestellten organschaftlichen Vertretern unter Angabe ihres Namens, ihres Geburtsdatums, ihres Geburtsorts und ihrer für Zustellungen maßgeblichen Anschrift (§ 2 Z 4 Zustellgesetz, BGBl. Nr. 200/1982) mit einem Exemplar der vereinbarten Statuten schriftlich anzuzeigen. Bereits bestellte organschaftliche Vertreter haben zudem ihre Funktion und den Zeitpunkt ihrer Bestellung anzugeben. Sofern bereits vorhanden, ist auch die für Zustellungen maßgebliche Anschrift des Vereins bekannt zu geben.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40029823","since":"2002-07-01"} -->
@@ -356,12 +356,12 @@ begeht – wenn die Tat nicht von den Strafgerichten zu verfolgen ist – eine V
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40139166","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 33","id":"NOR40154783","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **In-Kraft-Treten, Außer-Kraft-Treten und Übergangsbestimmungen**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 2002 in Kraft, gleichzeitig tritt das Vereinsgesetz 1951, BGBl. Nr. 233/1951, außer Kraft.
 (2) Zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängige Verfahren sind nach den Bestimmungen des Vereinsgesetzes 1951 zu Ende zu führen.
-(3) Vereinsstatuten der zu diesem Zeitpunkt bestehenden Vereine sind - soweit erforderlich - bis spätestens 30. Juni 2006 an die Bestimmungen dieses Bundesgesetzes anzupassen.
+(3) Vereinsstatuten der zu diesem Zeitpunkt bestehenden Vereine sind – soweit erforderlich – bis spätestens 30. Juni 2006 an die Bestimmungen dieses Bundesgesetzes anzupassen.
 (4) Die Bestimmungen über die Rechnungslegung (§ 21) und über die qualifizierte Rechnungslegung für große Vereine (§ 22) sind erstmalig auf Rechnungsjahre anzuwenden, die nach dem 31. Dezember 2002 beginnen. Die Rechtsfolgen der Größenmerkmale gemäß § 22 Abs. 1 und 2 treten ein, wenn diese Merkmale an den beiden dem 1. Jänner 2005 vorangehenden Abschlussstichtagen zutreffen; hat ein Verein ein vom Kalenderjahr abweichendes Rechnungsjahr (§ 21 Abs. 1 letzter Satz), entsprechend später.
 (5) § 19 in der Fassung des Artikels 6 des Bundesgesetzes BGBl. I Nr. 10/2004 tritt mit 1. März 2004 in Kraft. Die §§ 18 Abs. 3 und 31 Z 4 lit. e in der Fassung des Artikels 6 des Bundesgesetzes BGBl. I Nr. 10/2004 treten drei Monate nach dem durch Verordnung des Bundesministers für Inneres gemäß § 19 Abs. 4 festzulegenden Zeitpunkt der Aufnahme des Echtbetriebes des Zentralen Vereinsregisters in Kraft.
 (6) § 22 Abs. 1 und 2 und § 24 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2005 treten mit 1. Jänner 2007 in Kraft.
@@ -370,6 +370,7 @@ begeht – wenn die Tat nicht von den Strafgerichten zu verfolgen ist – eine V
 (9) § 19 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (10) § 5 Abs. 2, § 19 Abs. 2, § 22 Abs. 4 und § 24 samt Überschrift in der Fassung der Vereinsgesetz-Novelle 2011, BGBl. I Nr. 137/2011, treten mit 1. Jänner 2012 in Kraft. Die Bestimmungen des § 24 Abs. 1, 5 und 6 in der Fassung dieses Bundesgesetzes sind auf Handlungen und Unterlassungen anzuwenden, die nach dem 31. Dezember 2011 gesetzt werden. § 24 Abs. 7 in dieser Fassung ist anzuwenden, wenn die Haftpflichtversicherung nach dem 31. Dezember 2011 abgeschlossen wird.
 (11) § 9 Abs. 1 und 2, § 16 Abs. 5 und § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(12) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 tritt mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft. § 9 Abs. 1 und 2, § 12 Abs. 4, § 16 Abs. 1, § 17 Abs. 1, § 18 Abs. 2 und 3 sowie § 19 Abs. 1 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 13 Abs. 2 letzter Satz außer Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40029845","since":"2002-07-01"} -->
