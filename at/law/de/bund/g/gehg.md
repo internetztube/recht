@@ -68,10 +68,10 @@ language_status: "official"
 (7) Auf die Dauer des gänzlichen Entfalls des Monatsbezuges entfällt auch der Kinderzuschuss.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40114950","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40159140","since":"2013-08-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Eingetragene Partnerschaften**
-§ 5. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 21a Z 7, § 21g Abs. 11 mit Ausnahme des letzten Satzes, § 26 Abs. 3 mit Ausnahme der Z 2 lit. b zweiter Fall und § 112e Abs. 3.
+§ 5. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 10 Abs. 4 Z 1 lit. c, § 21a Z 7, § 21d Z 3, § 21g Abs. 11 § 26 Abs. 3 und § 112e Abs. 3.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40145383","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
