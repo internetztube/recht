@@ -829,7 +829,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40151014","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 56","id":"NOR40154143","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -842,6 +842,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 - 5. die Stiefkinder und Enkel, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben;
 - 6. die Pflegekinder, wenn sie vom Versicherten unentgeltlich verpflegt werden oder das Pflegeverhältnis auf einer behördlichen Bewilligung beruht.
 Die ständige Hausgemeinschaft im Sinne der Z 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Pflegschaftsgerichtes in Obsorge eines Dritten befindet.
+(2a) Stiefkinder einer Person sind die nicht von ihr abstammenden leiblichen Kinder ihrer Ehegattin/ihres Ehegatten oder ihrer eingetragenen Partnerin/ihres eingetragenen Partners, und zwar auch dann, wenn der andere leibliche Elternteil des Kindes noch lebt. Die Stiefkindschaft besteht nach Auflösung oder Nichtigerklärung der sie begründenden Ehe oder der eingetragenen Partnerschaft weiter.
 (3) Kinder und Enkel (Abs. 2 Z. 2 bis 6) gelten als Angehörige bis zur Vollendung des 18. Lebensjahres. Nach diesem Zeitpunkt gelten sie als Angehörige, wenn und solange sie
 - 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
   - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
@@ -1554,7 +1555,7 @@ erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag
 (7) Werden laufende Unterhaltsleistungen bzw. Einkünfte im Sinne des Abs. 6 bereits im Zeitpunkt des Wiederauflebens des Versorgungsbezuges bezogen, wird die Anrechnung ab diesem Zeitpunkt wirksam, in allen anderen Fällen mit dem Beginn des Kalendermonates, der auf den Eintritt des Anrechnungsgrundes folgt.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR12095599","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"§ 113","id":"NOR40154144","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Rente der früheren Ehefrau (des früheren Ehemannes)**
 § 113. (1) Die Bestimmungen über den Anspruch auf Witwen(Witwer)rente und das Ausmaß der Witwen(Witwer)rente – ausgenommen die Bestimmungen des § 112 Abs. 3 und 4 – gelten, soweit im folgenden nichts anderes bestimmt ist, sinngemäß für die frühere Ehefrau (den früheren Ehemann) des (der) verstorbenen Versicherten, wenn dieser (diese) zur Zeit seines (ihres) Todes aufgrund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor der Auflösung oder Nichtigerklärung der Ehe schriftlich eingegangenen Verpflichtung für den Lebensunterhalt seiner früheren Ehefrau (ihres früheren Ehemannes) aufzukommen oder dazu beizutragen hatte.
@@ -1570,20 +1571,20 @@ erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag
 - d) der Dienstunfall (die Berufskrankheit), durch den (die) der Tod des (der) Versicherten verursacht wurde, im Zeitpunkt der Rechtskraft des Scheidungsurteiles bereits eingetreten war.
 Die unter lit. c genannte Voraussetzung entfällt, wenn
   - aa) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
-  - bb) nach dem Tod des Mannes (der Frau) eine Waisenrente für ein Kind im Sinne des § 56 Abs. 2 Z 2 und Abs. 3 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 56 Abs. 2 Z 6) mit dem anderen Elternteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
+  - bb) nach dem Tod des Mannes (der Frau) eine Waisenrente für ein Kind im Sinne des § 56 Abs. 2 Z 2 und Abs. 3 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam oder als Stiefkind an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 56 Abs. 2 Z 6) mit dem anderen Elternteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40114678","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 114","id":"NOR40154145","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Eheschließung nach dem Eintritt des Versicherungsfalles**
 § 114. (1) Die Witwe (Der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn, daß aus der Ehe ein Kind hervorgegangen ist oder hervorgeht oder daß durch die Ehe ein Kind legitimiert wurde.
-(2) Die hinterbliebene eingetragene Partnerin (der hinterbliebene eingetragene Partner) hat keinen Anspruch auf Rente, wenn die eingetragene Partnerschaft erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der eingetragenen Partnerschaft eingetreten ist.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 139/2013)
 
 ## § 114a
-<!-- {"label":"§ 114a","id":"NOR40120576","since":"2010-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 114a","id":"NOR40154146","since":"2013-08-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Rente für hinterbliebene eingetragene Partner/Partnerinnen**
-§ 114a. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 112, 113 und 116 sind auf hinterbliebene eingetragene Partner/Partnerinnen mit Ausnahme des § 113 Abs. 7 lit. d sublit. bb sinngemäß anzuwenden.
+§ 114a. Die Bestimmungen über die Witwen(Witwer)rente nach den §§ 112 bis 114 und 116 sind auf hinterbliebene eingetragene Partner/Partnerinnen und eingetragene Partnerschaften nach dem EPG sinngemäß anzuwenden.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12095601","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
