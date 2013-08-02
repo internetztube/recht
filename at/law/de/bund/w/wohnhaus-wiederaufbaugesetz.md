@@ -194,16 +194,6 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 (2) Wer zum Zwecke der Umgehung oder Vereitelung der Bestimmungen dieses Bundesgesetzes unwahre oder unvollständige Angaben macht, sonst diese Bestimmungen zu umgehen sucht, insbesondere zu diesem Zwecke Leistungen verspricht oder sich versprechen läßt, zu solchem Verhalten anstiftet oder hiebei mitwirkt, ist in gleicher Weise strafbar.
 (3) Die verhängten Geldstrafen fließen dem Fonds zu.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR40023070","since":"2002-01-01"} -->
-
-§ 25. Wer Geldbeträge, die ihm auf Grund dieses Bundesgesetzes gewährt worden sind, ihrer Bestimmung entzieht und dadurch die Erreichung des in diesem Bundesgesetz vorgesehenen Zweckes vereitelt oder gefährdet, wird mit Freiheitsstrafe bis zu einem Jahr, wenn aber der zweckwidrig verwendete Barbetrag 2 000 Euro übersteigt, mit Freiheitsstrafe von ein bis fünf Jahren bestraft. Neben der Freiheitsstrafe kann eine Geldstrafe bis zu 360 Tagessätzen verhängt werden.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR12145146","since":"1975-01-01"} -->
-
-§ 26. Die Mitglieder der Kommission (§ 5), die während der Dauer ihrer Bestellung oder nach Erlöschen ihrer Funktion ein ihnen bei Ausübung ihrer Tätigkeit bekannt gewordenes und als solches bezeichnetes Geschäfts- oder Betriebsgeheimnis durch Mitteilung oder Veröffentlichung verletzen oder es zu ihrem oder eines anderen Vorteil verwerten, werden, wenn die Handlung nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu zwei Jahren bestraft.
-
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40214066","since":"1956-12-08"} -->
 
@@ -245,15 +235,6 @@ Das Bundesministerium für Handel und Wiederaufbau hinsichtlich der §§ 1 bis 6
 (3) § 8a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt am 1. Jänner 2011 in Kraft.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
-
-## Art. 12
-<!-- {"label":"Art. 12","id":"NOR40023827","since":"2002-01-01"} -->
-
-**Artikel XII**
-**Übergangsbestimmung**
-**(Anm.: zu § 25, BGBl. Nr. 130/1948)**
-(1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
-(Anm.: Abs. 2 betrifft das Strafgesetzbuch)
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12161727","since":"1973-01-01"} -->
