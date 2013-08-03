@@ -13,10 +13,10 @@ language_status: "official"
 # Katastrophenfondsgesetz 1996
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12055012","since":"1996-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40154612","since":"2013-08-03","amended_by":"BGBl. I Nr. 165/2013"} -->
 
 **Katastrophenfonds**
-§ 1. (1) Für die zusätzliche Finanzierung von Maßnahmen zur Vorbeugung gegen künftige und zur Beseitigung von eingetretenen Katastrophenschäden sowie zur Erhebung der Wassergüte gemäß Hydrographiegesetz, BGBl. Nr. 58/1979, wird ein Katastrophenfonds als Verwaltungsfonds geschaffen.
+§ 1. (1) Für die zusätzliche Finanzierung von Maßnahmen zur Vorbeugung gegen künftige und zur Beseitigung von eingetretenen Katastrophenschäden sowie zur Erhebung der Wassergüte gemäß §§ 59c bis 59i des Wasserrechtsgesetzes 1959, BGBl. Nr. 215/1959, wird ein Katastrophenfonds als Verwaltungsfonds geschaffen.
 (2) Über die Gebarung des Fonds und die Verwendung der Mittel ist vom Bundesminister für Finanzen jeweils alle zwei Jahre bis 31. März des Folgejahres dem Nationalrat zu berichten.
 
 ## § 2
@@ -26,7 +26,7 @@ language_status: "official"
 § 2. Die Mittel des Fonds werden durch Anteile am Aufkommen an Einkommensteuer und Körperschaftsteuer gemäß dem jeweils geltenden Finanzausgleichsgesetz aufgebracht. Sie sind dem Fonds jeweils monatlich zu überweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40097796","since":"2008-05-07","amended_by":"BGBl. I Nr. 66/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40154614","since":"2013-08-03","amended_by":"BGBl. I Nr. 165/2013"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2, jedoch ab dem Jahr 2008 mit Ausnahme von 10 Millionen Euro jährlich und von allfälligen Aufstockungsbeträgen, sind wie folgt zu verwenden:
@@ -38,7 +38,7 @@ language_status: "official"
   - b) für Zuschüsse zu außergewöhnlichen Aufwendungen, die im Zusammenhang mit der BSE-Krise entstehen, im Ausmaß von bis zu 230 Millionen Schilling im Jahr 2001 und von bis zu 10,9 Millionen Euro im Jahr 2002, sowie von bis zu 9 Millionen Euro bis 31. Dezember 2003. Der Bundesminister für Finanzen wird ermächtigt, nähere Bestimmungen hinsichtlich der Aufbringung der Mittel, Höhe und sonstigen Voraussetzungen der Gewährung des Zuschusses durch Verordnung zu regeln. In diesem Zusammenhang ist vorzusehen, dass die Länder für einen Teilbetrag von 130 Millionen Schilling in den Monaten Jänner bis April 2001 einen gleich hohen Zuschuss wie der Bund zur Verfügung stellen, für die weiteren Zuschüsse hingegen in Höhe von zwei Dritteln des Zuschusses des Bundes. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen haben nach Anhörung des Bundesministers für Finanzen die Abwicklung, insbesondere Art der Aufwendungen und den Begünstigtenkreis, festzulegen.
 - 4. im Jahr 2002: 73,36 vH in den Jahren 2003 und 2004: 73,67 vH und in den Jahren ab 2005: 73,27 vH
   - a) zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden, zur Finanzierung von passiven Hochwasserschutzmaßnahmen im Sinne des Wasserbautenförderungsgesetzes 1985, BGBl. Nr. 148/1985;
-  - b) zur Erhebung der Wassergüte gemäß Hydrographiegesetz, BGBl. Nr. 58/1979;
+  - b) zur Erhebung der Wassergüte gemäß §§ 59c bis 59i des Wasserrechtsgesetzes 1959, BGBl. Nr. 215/1959;
   - c) zur Finanzierung des Warn- und Alarmsystems in der Höhe von maximal 3 634 000 Euro jährlich. Voraussetzung hiefür ist das Bestehen einer diesbezüglichen Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern;
   - d) zur Förderung der Frost- und Hagelversicherungsprämien gemäß §§ 1 und 2 des Hagelversicherungs-Förderungsgesetzes, BGBl. Nr. 64/1955.
   - e) zur Deckung außerordentlicher Erfordernisse, die dem Bund oder einem Land durch finanzielle Hilfe zur Beseitigung außergewöhnlicher, im Jahr 2001 entstandener Dürreschäden an landwirtschaftlichen Kulturen im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften entstanden sind, in der Höhe von maximal 75 Millionen Schilling. Dürreschäden sind nur anzuerkennen, soweit sie Grünland und Feldfutter betreffen. Anträge der Länder auf die Gewährung der Fondsmittel sind beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft einzubringen; in den Anträgen ist Art und Höhe der Dürreschäden darzustellen. Beihilfen des Bundes sind unter der Voraussetzung zu gewähren, dass das jeweilige Land für den einzelnen Schadensfall Landesmittel zumindest in Höhe der Bundesmittel bereitstellt; bei Zuschüssen an ein Land dürfen die Fondsmittel im einzelnen Schadensfall 50 vH der Beihilfe des Landes nicht übersteigen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat nach Anhörung des Bundesministers für Finanzen die Abwicklung festzulegen, wobei auch bei der Leistung von Beihilfen des Bundes eine Abwicklung durch die Länder vorzusehen ist.
@@ -48,6 +48,7 @@ language_status: "official"
   - i) zur Deckung außerordentlicher Erfordernisse, die dem Bund durch finanzielle Hilfe zum Zukauf von Raufutter und Raufutterersatzprodukten in Folge der Hochwasserereignisse im Sommer 2005 entstehen, bis zu 1,5 Millionen Euro. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen die Abwicklung festzulegen, wobei ein gleich hoher Beitrag der Länder vorzusehen ist.
   - j. zur Deckung außerordentlicher Erfordernisse, die dem Bund durch finanzielle Hilfe zum Zukauf von Raufutter, Raufutterersatzprodukten und sonstigen pflanzlichen Ersatzfuttermitteln im Zusammenhang mit den Schäden an Futterflächen und Futtergrundlagen auf Grund widriger Witterungsverhältnisse des Jahres 2006 entstehen, in der Höhe von maximal 1,25 Millionen Euro; die nicht verbrauchten Mittel gemäß lit. i sind für diese Zwecke zu verwenden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen die Abwicklung festzulegen, wobei ein gleich hoher Beitrag der Länder vorzusehen ist.
   - k) für Zuschüsse zu Investitionen von physischen oder juristischen Personen mit Ausnahme der Gebietskörperschaften in Höhe von maximal 3 Millionen Euro für die Lagerung von inländischem, im Jahr 2008 angefallenen Holz auf Holzlagern mit künstlicher Beregnung (Nasslager). Nasslager sind nur anzuerkennen, soweit sie auf Flächen außerhalb des Waldes angelegt werden. Die Investitionen umfassen die Kosten für die Errichtung der Anlage und der vorgesehenen Infrastruktur. Anträge auf Gewährung der Fondsmittel sind beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft einzubringen. In den Anträgen ist Art und Höhe der Anlage und die vorgesehene Infrastruktur der Nasslager darzustellen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen die Abwicklung festzulegen. Der Zuschuss kann im Einzelfall bis zu 40 % der Investitionen, maximal jedoch 100 000 Euro betragen, wobei ein 50%iger Anteil der Länder vorzusehen ist.
+  - l. zur Finanzierung von 16,7 Millionen Euro der Landesmittel des Landes Steiermark gemäß dem Wasserbautenförderungsgesetz 1985 für Maßnahmen in Folge der Hochwasserschäden des Jahres 2012.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40097797","since":"2008-05-08","amended_by":"BGBl. I Nr. 66/2008"} -->
@@ -60,7 +61,7 @@ language_status: "official"
 § 4. Bei Bedarf können auf die nach diesem Bundesgesetz zu erwartenden Mittel Vorschüsse geleistet werden. Dem Bund ist es vorbehalten, die widmungsgemäße Verwendung sämtlicher Mittel zu überprüfen und diese bei widmungswidriger Verwendung zurückzufordern.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40154615","since":"2013-08-01","amended_by":"BGBl. I Nr. 165/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40154617","since":"2013-08-03","amended_by":"BGBl. I Nr. 165/2013"} -->
 
 **Bereitstellung und Verwendung von Reserven des Fonds**
 § 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven. Die Höhe der Rücklage ist mit insgesamt 30 Millionen Euro begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 48 Abs. 1 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, zu verwenden.
@@ -97,7 +98,7 @@ Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung
 § 6. Der Bundesminister für Finanzen ist ermächtigt, zu Ende des Jahres 1995 bestehende Rücklagen von Katastrophenfondsmitteln aufzulösen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40094195","since":"2007-12-29","amended_by":"BGBl. I Nr. 103/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40154616","since":"2013-08-03","amended_by":"BGBl. I Nr. 165/2013"} -->
 
 § 7. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1996 in Kraft.
 (2) Zum Zeitpunkt der Kundmachung dieses Bundesgesetzes beim Bundesministerium für Finanzen nach dem Katastrophenfondsgesetz 1986 anhängige Anträge sind nach dem Katastrophenfondsgesetz 1996 abzuwickeln. Im Jahr 1996 bereits erfolgte Zahlungen sind auf die Mittel nach diesem Bundesgesetz anzurechnen.
@@ -108,6 +109,7 @@ Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung
 (2e) § 3 Z 3 und § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2001 treten mit 1. Jänner 2001, § 3 Z 4 lit. c und § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2001 treten mit 1. Jänner 2002 in Kraft.
 (2f) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2002 tritt mit 1. Jänner 2002 in Kraft.
 (2g) Der Einleitungssatz des § 3, § 3 Z 1 letzter Satz und § 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2007 treten mit 1. Jänner 2008 in Kraft.
+(2h) § 2 und § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2013 treten mit 1. August 2013 in Kraft.
 (3) Dem Nationalrat ist vom Bundesminister für Finanzen bis 31. März 1997 über die Gebarung des Fonds und die Verwendung der Mittel nach dem Katastrophenfondsgesetz 1986 im Jahr 1995 zu berichten.
 (4) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
