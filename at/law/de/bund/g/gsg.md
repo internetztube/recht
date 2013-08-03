@@ -202,7 +202,7 @@ erlassen.
 (3) Die Gewebebanken haben sicherzustellen, dass ein genaues, rasches und überprüfbares Verfahren etabliert ist, mit dem jedes verteilte Produkt, das mit einem schwerwiegenden Zwischenfall oder einer schwerwiegenden unerwünschten Reaktion in Verbindung stehen könnte, zurückgerufen werden kann.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40096683","since":"2008-03-20"} -->
+<!-- {"label":"§ 16","id":"NOR40153063","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 **Dokumentation**
 § 16. (1) Gewebebanken haben eine dem Stand der Wissenschaften entsprechende Dokumentation über ihre Tätigkeit zu führen. In dieser sind jedenfalls Art und Menge der entgegengenommenen, getesteten, verarbeiteten, gelagerten und verteilten oder anderweitig verwendeten und verworfenen Zellen und Gewebe, deren Ursprung und deren Bestimmungsort festzuhalten.
@@ -210,7 +210,7 @@ erlassen.
 (3) Die Dokumentation hat schriftlich, elektronisch oder auf einem sonstigen Datenträger, sofern sichergestellt ist, dass die erforderlichen Angaben während der Dauer der Aufbewahrungsfrist verfügbar sind, zu erfolgen.
 (4) Jede Gewebebank hat Datensicherheitsmaßnahmen gemäß §§ 14f Datenschutzgesetz 2000 zu ergreifen.
 (5) Die Dokumentation ist durch mindestens zehn Jahre - jene Teile, die für die lückenlose Rückverfolgbarkeit unerlässlich sind, durch mindestens 30 Jahre - aufzubewahren und zur jederzeitigen Einsichtnahme durch die nach diesem Bundesgesetz zuständigen Kontrollorgane bereitzuhalten.
-(6) Gewebebanken sind verpflichtet, dem Bundesamt für Sicherheit im Gesundheitswesen bis zum 30. Juni jährlich einen Bericht über ihre Tätigkeit im vorangegangenen Kalenderjahr vorzulegen.
+(6) Gewebebanken sind verpflichtet, dem Bundesamt für Sicherheit im Gesundheitswesen bis zum 30. Juni jährlich einen Bericht über ihre Tätigkeit im vorangegangenen Kalenderjahr vorzulegen. Das Bundesamt ist verpflichtet, diese Berichte im Internet auf der Homepage des Bundesamtes für Sicherheit im Gesundheitswesen öffentlich zugänglich zu machen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40096684","since":"2008-03-20"} -->
@@ -468,13 +468,14 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 36. Die Organe des öffentlichen Sicherheitsdienstes haben dem Bundesamt für Sicherheit im Gesundheitswesen über dessen Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß §§ 26, 27 Abs. 2 und 3 und 37 Abs. 3 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40096704","since":"2008-03-20"} -->
+<!-- {"label":"§ 37","id":"NOR40153064","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 37. (1) Wer zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes Zellen oder Gewebe gewinnt oder eine Gewebebank betreibt und diesen Betrieb weiterführen möchte, hat innerhalb von sechs Monaten nach Inkrafttreten dieses Bundesgesetzes beim Bundesamt für Sicherheit im Gesundheitswesen eine Meldung gemäß § 19 zu erstatten bzw. eine Bewilligung gemäß § 22 zu beantragen.
 (2) Bis zur Entscheidung über den nach Abs. 1 gestellten Antrag dürfen bestehende Gewebebanken weiterbetrieben werden, sofern die einwandfreie Beschaffenheit der Produkte und der Schutz der Gesundheit des Empfängers gewährleistet sind.
 (3) Bereits vor der Entscheidung über den nach Abs. 1 gestellten Antrag hat das Bundesamt für Sicherheit im Gesundheitswesen unverzüglich die Beseitigung von Missständen mit Bescheid anzuordnen, die geeignet sind, die einwandfreie Beschaffenheit der Produkte und der Schutz der Gesundheit des Empfängers zu gewährleisten. Bei Gefahr in Verzug ist die Entnahmeeinrichtung bzw. die Gewebebank durch das Bundesamt für Sicherheit im Gesundheitswesen zu schließen.
 (4) Unterlässt der Betreiber einer Entnahmeeinrichtung die Meldung bzw. einer Gewebebank die Antragstellung für eine Bewilligung an das Bundesamt für Sicherheit im Gesundheitswesen innerhalb der angegebenen Frist, oder wird seitens des Betreibers den Anordnungen gemäß Abs. 3 nicht entsprochen, so hat das Bundesamt für Sicherheit im Gesundheitswesen den Betrieb mit Bescheid zu untersagen.
+(5) Die Verpflichtung nach § 16 Abs. 6 zweiter Satz betrifft erstmals die Berichte für das Kalenderjahr 2012.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40096705","since":"2008-03-20"} -->
