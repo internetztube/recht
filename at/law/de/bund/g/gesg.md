@@ -90,7 +90,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Sachverständige der Kommission und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft können die Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen der in Abs. 1 angeführten Bundesgesetze begleiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40202179","since":"2013-03-13","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 6a","id":"NOR40202180","since":"2013-08-03","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Bundesamt für Sicherheit im Gesundheitswesen**
 § 6a. (1) Die Vollziehung folgender Aufgaben obliegt dem Bundesamt für Sicherheit im Gesundheitswesen:
@@ -133,7 +133,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40152314","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40153067","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 **Aufgaben der Agentur**
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -141,7 +141,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 1. Untersuchung, Diagnose und Begutachtung im Zusammenhang mit Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten;
 - 2. Führung von Referenzzentralen und Erfassung und Beobachtung der epidemiologischen Situation betreffend übertragbare Krankheiten, Beratung und Unterstützung der zur Vollziehung von Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten zuständigen Behörden durch die Referenzzentralen, Vorbereitung der Erstellung eines österreichischen Zoonoseberichtes;
 - 3. Durchführung von mikrobiologisch-hygienischen, serologischen und physikalisch-chemischen Untersuchungen sowie Erhebung von Antibiotikaresistenzen und Immunitätsdaten;
-- 4. Qualitätssicherung, insbesondere durch die Erstellung von Qualitätskriterien für mikrobiologische Labors;
+- 4. Qualitätssicherung, insbesondere durch die Erstellung von Qualitätskriterien für mikrobiologische Labors sowie durch die Führung von Referenzzentren zur technischen Qualitätssicherung im Rahmen der Anwendung von ionisierender Strahlung auf den Menschen zu medizinischen Zwecken;
 - 5. Verarbeitung von Badegewässerdaten;
 - 6. Untersuchungen und Begutachtungen von Proben nach dem LMSVG 2006 und der unmittelbar anzuwendenden lebensmittelrechtlichen Vorschriften der EU;
 - 7. Mitwirkung, Untersuchung, Diagnose und Begutachtung im Rahmen der Tierseuchen- und Zoonosenbekämpfung und Überwachung der Tiergesundheit sowie im Rahmen der Schlachttier und Fleischuntersuchung, veterinärmedizinische Untersuchungen von Proben und Materialien tierischer Herkunft sowie die Herstellung und Prüfung von Sera, Impfstoffen gegen Tierkrankheiten, Bakterienpräparaten, Hämoderivaten, Arzneimitteln und von Desinfektionsmitteln, Lagerung und In-Verkehr-Bringen von Sera und Impfstoffen gegen Tierkrankheiten;
@@ -240,13 +240,13 @@ Die Mitglieder des Aufsichtsrates sind gegenüber dem jeweils bestellenden Bunde
 (8) Zur Beratung der Agentur, des Bundesministers für Gesundheit und Frauen sowie des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in fachübergreifenden Angelegenheiten kann eine Konferenz der wissenschaftlichen Beiräte für Gesundheit und Ernährungssicherheit einberufen werden, in die jeder Beirat zwei Mitglieder entsendet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40133363","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 12","id":"NOR40153068","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 **Bundesmittel**
 § 12. (1) Der Bund hat der Agentur für Aufwendungen, die ihr im Zusammenhang mit der Erfüllung der in den §§ 6 und 8 Abs. 1, Abs. 2 Z 1 bis 12 einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben entstehen, für das Jahr 2006 eine Basiszuwendung in der Höhe von 55,2313 Millionen Euro und ab dem Jahr 2007 eine Basiszuwendung in der Höhe von 54,5046 Millionen Euro jährlich zu leisten.
 (1a) Die in Abs. 1 genannte Basiszuwendung wird für das Jahr 2012 um 15,8 Millionen Euro und ab dem Jahre 2013 um jeweils 19,8 Millionen Euro erhöht.
 (2) Der Bund hat der Agentur jeweils ein Zwölftel der Basiszuwendung zum ersten Tag jeden Monats im Voraus zu überweisen.
-(3) Die in den Abs. 1, 2 und 8 genannten Beträge sind bis zum Ablauf des 31. Dezember 2006 jeweils zur Hälfte vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und vom Bundesministerium für Gesundheit und Frauen zu tragen. Ab 1. Jänner 2007 sind diese Beträge zu 40 vH Teilen vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und zu 60 vH Teilen vom Bundesministerium für Gesundheit und Frauen zu tragen. Die Erhöhung der Basiszuwendung gemäß Abs. 1a ist ausschließlich vom Bundesministerium für Gesundheit zu tragen, wobei das erste Zwölftel dieser Erhöhung im Jahr 2012 – abweichend von Abs. 2 – erst am 1. Februar 2012 zu überweisen ist.
+(3) Die in den Abs. 1, 2 und 8 genannten Beträge sind bis zum Ablauf des 31. Dezember 2006 jeweils zur Hälfte vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und vom Bundesministerium für Gesundheit und Frauen zu tragen. Ab 1. Jänner 2007 sind diese Beträge zu 40 vH Teilen vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und zu 60 vH Teilen vom Bundesministerium für Gesundheit und Frauen zu tragen. Die Erhöhung der Basiszuwendung gemäß Abs. 1a dient auch für Aufwände aus den Aufgaben nach den §§ 6a und 8 Abs. 2 Z 13 bis 16 und den diesbezüglichen Aufgaben aus § 8 Abs. 3, 6 und 7 und ist ausschließlich vom Bundesministerium für Gesundheit zu tragen, wobei das erste Zwölftel dieser Erhöhung im Jahr 2012 – abweichend von Abs. 2 – erst am 1. Februar 2012 zu überweisen ist.
 (4) Das Bundesministerium für Gesundheit und Frauen hat der Agentur nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel für Aufwendungen, die ihr mit der Erfüllung der im § 6a und § 8 Abs. 2 Z 13 bis 16 übertragenen Aufgaben entstehen, eine Leistungsabgeltung zu gewähren. Voraussetzung dafür ist, dass zwischen dem Bundesministerium für Gesundheit und Frauen und der Geschäftsführung der Agentur eine Leistungsvereinbarung über die Eckdaten der Leistungserfüllung abgeschlossen wird, und diese Leistungsvereinbarung auch erfüllt wird.
 (5) Zusätzlich zu den Zuwendungen gemäß Abs. 1 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diesen Zweck vorgesehenen Mittel die Erhöhung von Aufwendungen gemäß Abs. 1 unter der Voraussetzung vergüten, dass dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Agentur und wirtschaftlicher Führung der Geschäfte unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 (6) Werden der Agentur weitere Aufgaben gemäß § 8 Abs. 8 oder § 19 Abs. 2 übertragen, so sind die damit verbundenen Aufwendungen durch das jeweils übertragende Bundesministerium zu tragen, wenn dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Agentur und wirtschaftlicher Führung der Geschäfte unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
