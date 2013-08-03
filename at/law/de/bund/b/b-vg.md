@@ -167,7 +167,7 @@ Artikel 13. (1) Die Zuständigkeiten des Bundes und der Länder auf dem Gebiet d
 (3) Bund, Länder und Gemeinden haben bei der Haushaltsführung die tatsächliche Gleichstellung von Frauen und Männern anzustreben.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"NOR40064335","since":"2005-06-10","amended_by":"BGBl. I Nr. 31/2005"} -->
+<!-- {"label":"Art. 14","id":"NOR40154560","since":"2013-08-03","amended_by":"BGBl. I Nr. 164/2013"} -->
 
 Artikel 14. (1) Bundessache ist die Gesetzgebung und die Vollziehung auf dem Gebiet des Schulwesens sowie auf dem Gebiet des Erziehungswesens in den Angelegenheiten der Schüler- und Studentenheime, soweit in den folgenden Absätzen nicht anderes bestimmt ist. Zum Schul- und Erziehungswesen im Sinne dieses Artikels zählen nicht die im Art. 14a geregelten Angelegenheiten.
 (2) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Lehrer für öffentliche Pflichtschulen, soweit im Abs. 4 lit. a nicht anderes bestimmt ist. In diesen Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen; hiebei finden die Bestimmungen des Art. 15 Abs. 6 sinngemäß Anwendung. Durchführungsverordnungen zu diesen Bundesgesetzen sind, soweit darin nicht anderes bestimmt ist, vom Bund zu erlassen.
@@ -180,8 +180,8 @@ Artikel 14. (1) Bundessache ist die Gesetzgebung und die Vollziehung auf dem Geb
   - a) Behördenzuständigkeit zur Ausübung der Diensthoheit über die Lehrer für öffentliche Pflichtschulen auf Grund der gemäß Abs. 2 ergehenden Gesetze; in den Landesgesetzen ist hiebei zu bestimmen, dass die Schulbehörden des Bundes in den Ländern und politischen Bezirken bei Ernennungen, sonstigen Besetzungen von Dienstposten und bei Auszeichnungen sowie im Qualifikations- und Disziplinarverfahren mitzuwirken haben. Die Mitwirkung hat bei Ernennungen, sonstigen Besetzungen von Dienstposten und bei Auszeichnungen jedenfalls ein Vorschlagsrecht der Schulbehörde erster Instanz des Bundes zu umfassen;
   - b) Kindergartenwesen und Hortwesen.
 (5) Abweichend von den Bestimmungen der Abs. 2 bis 4 ist Bundessache die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
-  - a) Öffentliche Übungsschulen, Übungskindergärten, Übungshorte und Übungsschülerheime, die einer öffentlichen Schule zum Zweck lehrplanmäßig vorgesehener Übungen eingegliedert sind;
-  - b) öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der in lit. a genannten Übungsschulen bestimmt sind;
+  - a) Öffentliche Praxisschulen, Übungskindergärten, Übungshorte und Übungsschülerheime, die einer öffentlichen Schule zum Zweck lehrplanmäßig vorgesehener Übungen eingegliedert sind;
+  - b) öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der in lit. a genannten Praxisschulen bestimmt sind;
   - c) Dienstrecht und Personalvertretungsrecht der Lehrer, Erzieher und Kindergärtnerinnen für die in lit. a und b genannten öffentlichen Einrichtungen.
 (5a) Demokratie, Humanität, Solidarität, Friede und Gerechtigkeit sowie Offenheit und Toleranz gegenüber den Menschen sind Grundwerte der Schule, auf deren Grundlage sie der gesamten Bevölkerung, unabhängig von Herkunft, sozialer Lage und finanziellem Hintergrund, unter steter Sicherung und Weiterentwicklung bestmöglicher Qualität ein höchstmögliches Bildungsniveau sichert. Im partnerschaftlichen Zusammenwirken von Schülern, Eltern und Lehrern ist Kindern und Jugendlichen die bestmögliche geistige, seelische und körperliche Entwicklung zu ermöglichen, damit sie zu gesunden, selbstbewussten, glücklichen, leistungsorientierten, pflichttreuen, musischen und kreativen Menschen werden, die befähigt sind, an den sozialen, religiösen und moralischen Werten orientiert Verantwortung für sich selbst, Mitmenschen, Umwelt und nachfolgende Generationen zu übernehmen. Jeder Jugendliche soll seiner Entwicklung und seinem Bildungsweg entsprechend zu selbständigem Urteil und sozialem Verständnis geführt werden, dem politischen, religiösen und weltanschaulichen Denken anderer aufgeschlossen sein sowie befähigt werden, am Kultur- und Wirtschaftsleben Österreichs, Europas und der Welt teilzunehmen und in Freiheits- und Friedensliebe an den gemeinsamen Aufgaben der Menschheit mitzuwirken.
 (6) Schulen sind Einrichtungen, in denen Schüler gemeinsam nach einem umfassenden, festen Lehrplan unterrichtet werden und im Zusammenhang mit der Vermittlung von allgemeinen oder allgemeinen und beruflichen Kenntnissen und Fertigkeiten ein umfassendes erzieherisches Ziel angestrebt wird. Öffentliche Schulen sind jene Schulen, die vom gesetzlichen Schulerhalter errichtet und erhalten werden. Gesetzlicher Schulerhalter ist der Bund, soweit die Gesetzgebung und Vollziehung in den Angelegenheiten der Errichtung, Erhaltung und Auflassung von öffentlichen Schulen Bundessache ist. Gesetzlicher Schulerhalter ist das Land oder nach Maßgabe der landesgesetzlichen Vorschriften die Gemeinde oder ein Gemeindeverband, soweit die Gesetzgebung oder Ausführungsgesetzgebung und die Vollziehung in den Angelegenheiten der Errichtung, Erhaltung und Auflassung von öffentlichen Schulen Landessache ist. Öffentliche Schulen sind allgemein ohne Unterschied der Geburt, des Geschlechtes, der Rasse, des Standes, der Klasse, der Sprache und des Bekenntnisses, im Übrigen im Rahmen der gesetzlichen Voraussetzungen zugänglich. Das Gleiche gilt sinngemäß für Kindergärten, Horte und Schülerheime.
@@ -1076,9 +1076,9 @@ Artikel 81a. (1) Die Verwaltung des Bundes auf dem Gebiet des Schulwesens und au
 (5) Der zuständige Bundesminister kann sich persönlich oder durch Organe des von ihm geleiteten Bundesministeriums vom Zustand und von den Leistungen auch jener Schulen und Schülerheime überzeugen, die dem Bundesministerium im Wege der Landesschulräte unterstehen. Festgestellte Mängel - soweit es sich nicht um solche im Sinne des Art. 14 Abs. 8 handelt - sind dem Landesschulrat zum Zweck ihrer Abstellung bekanntzugeben.
 
 ## Art. 81b
-<!-- {"label":"Art. 81b","id":"NOR40045800","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 81b","id":"NOR40154581","since":"2013-08-03","amended_by":"BGBl. I Nr. 164/2013"} -->
 
-Artikel 81b. (1) Die Landesschulräte haben Dreiervorschläge zu erstatten
+Artikel 81b. (1) Die Landesschulräte haben gereihte Dreiervorschläge zu erstatten
   - a) für die Besetzung der Dienstposten des Bundes für Schulleiter, sonstige Lehrer und Erzieher an den den Landesschulräten unterstehenden Schulen und Schülerheimen,
   - b) für die Besetzung der Dienstposten des Bundes für die bei den Landes- und Bezirksschulräten tätigen Schulaufsichtsbeamten sowie für die Betrauung von Lehrern mit Schulaufsichtsfunktionen,
   - c) für die Bestellung der Vorsitzenden und der Mitglieder der Prüfungskommissionen für das Lehramt an Hauptschulen und an Sonderschulen.
@@ -1896,7 +1896,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40153297","since":"2013-08-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"Art. 151","id":"NOR40154585","since":"2013-08-03","amended_by":"BGBl. I Nr. 164/2013"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
@@ -2008,6 +2008,10 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 - 4. Art. 94 Abs. 2 mit 1. Jänner 2014;
 - 5. Art. 89 Abs. 2 bis 4, Art. 139 Abs. 1, 1a, 1b, 3 letzter Satz, 4 und 7 und Art. 140 Abs. 1, 1a, 1b, 3 letzter Satz, 4 und 8 mit 1. Jänner 2015.
 (55) Art. 6 Abs. 4, Art. 10 Abs. 1 Z 1, Art. 130 Abs. 5 und Art. 141 Abs. 1 lit. g in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
+(56) In der Fassung des Schulbehörden – Verwaltungsreformgesetzes 2013, BGBl. I Nr. 164/2013, treten in Kraft:
+- 1. Art. 14 Abs. 5 lit. a und b sowie der Einleitungssatz des Art. 81b Abs. 1 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
+- 2. Art. 81a Abs. 1 mit 1. September 2013,
+- 3. Art. 14 Abs. 3 lit. a, Abs. 4 lit. a, Art. 81a Abs. 2 und Abs. 3, Art. 81b Abs. 1 (sofern nicht von Z 1 erfasst), Art. 132 Abs. 1 und 4 sowie Art. 133 Abs. 6 mit 1. August 2014.
 
 ## Art. 152
 <!-- {"label":"Art. 152","id":"NOR12013625","since":"1991-11-01","amended_by":"BGBl. Nr. 565/1991"} -->
