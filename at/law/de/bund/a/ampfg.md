@@ -168,7 +168,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40153958","since":"2013-07-31","amended_by":"BGBl. I Nr. 137/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40154364","since":"2013-08-03","amended_by":"BGBl. I Nr. 163/2013"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -224,6 +224,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (50) § 1 Abs. 1 Z 5 bis 7 und § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit 1. Jänner 2014 in Kraft.
 (51) § 1 Abs. 3 und § 13 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 treten mit 1. Juli 2013 in Kraft.
 (52) § 17 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2013 tritt mit 1. Juli 2013 in Kraft.
+(53) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40108792","since":"2009-08-19","amended_by":"BGBl. I Nr. 90/2009"} -->
