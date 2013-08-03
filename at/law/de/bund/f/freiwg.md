@@ -423,9 +423,10 @@ sein.
 § 45. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40137477","since":"2012-06-01"} -->
+<!-- {"label":"§ 46","id":"NOR40154361","since":"2013-08-03","amended_by":"BGBl. I Nr. 163/2013"} -->
 
-§ 46. Dieses Bundesgesetz tritt mit 1. Juni 2012 in Kraft.
+§ 46. (1) Dieses Bundesgesetz tritt mit 1. Juni 2012 in Kraft.
+(2) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft; der Ausdruck „Rettungswesen,“ in § 9 Abs. 1 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40137478","since":"2012-06-01"} -->
