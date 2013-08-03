@@ -13,12 +13,12 @@ language_status: "official"
 # Glücksspielgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40143640","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40154620","since":"2013-08-03","amended_by":"BGBl. I Nr. 167/2013"} -->
 
 **Allgemeiner Teil**
 **Glücksspiele**
 § 1. (1) Ein Glücksspiel im Sinne dieses Bundesgesetzes ist ein Spiel, bei dem die Entscheidung über das Spielergebnis ausschließlich oder vorwiegend vom Zufall abhängt.
-(2) Glücksspiele im Sinne dieses Bundesgesetzes sind insbesondere die Spiele Roulette, Beobachtungsroulette, Poker, Black Jack, Two Aces, Bingo, Keno, Baccarat und Baccarat chemin de fer und deren Spielvarianten. Der Bundesminister für Finanzen ist ermächtigt, aus Gründen der Rechtssicherheit durch Verordnung weitere Spiele als Glücksspiele im Sinne des Abs. 1 zu bezeichnen.
+(2) Glücksspiele im Sinne dieses Bundesgesetzes sind insbesondere die Spiele Roulette, Beobachtungsroulette, Black Jack, Two Aces, Bingo, Keno, Baccarat und Baccarat chemin de fer und deren Spielvarianten. Der Bundesminister für Finanzen ist ermächtigt, aus Gründen der Rechtssicherheit durch Verordnung weitere Spiele als Glücksspiele im Sinne des Abs. 1 zu bezeichnen.
 (3) In Angelegenheiten des Glücksspiels kann der Bundesminister für Finanzen Amtssachverständige bestellen.
 (4) Der Bundesminister für Finanzen hat eine Stelle für Spielerschutz einzurichten, deren Aufgabe die inhaltliche, wissenschaftliche und finanzielle Unterstützung des Spielerschutzes ist. Zur Finanzierung der Arbeit dieser Stelle wird ab 1. Jänner 2011 ein Finanzierungsbeitrag von 1 vT der jeweiligen Bemessungsgrundlage nach § 28 sowie nach § 57 Abs. 4 gemeinsam mit den jeweiligen Abgaben erhoben.
 
@@ -366,12 +366,6 @@ diese ist mit mindestens 10 vH des Grundkapitals des Konzessionärs festzusetzen
 (9) Der Konzessionär hat dem Bundesminister für Finanzen für unmittelbar im Spielbetrieb eingesetzte Personen, insbesondere Croupiers, eine Ausbildungsordnung vorzulegen.
 (10) Der Bundesminister für Finanzen ist ermächtigt, durch Verordnung bau- und spieltechnische Merkmale von Glücksspielautomaten in Spielbanken näher zu regeln sowie Aufzeichnungs- und Aufbewahrungspflichten festzulegen. Glücksspielautomaten in Spielbanken sind verpflichtend an die Bundesrechenzentrum GmbH elektronisch anzubinden. Der Bundesminister für Finanzen kann im Wege einer Verordnung den Zeitpunkt dieser Anbindung festlegen. Darüber hinaus kann der Bundesminister für Finanzen zu den Details der elektronischen Anbindung und den zu übermittelnden Datensätzen in dieser Verordnung Mindeststandards festsetzen, wobei auch der Zugriff der Behörde auf einzelne Glücksspielautomaten in Spielbanken zu regeln ist. Die für die Errichtung auf zehn Jahre verteilten Kosten sowie die Kosten für den laufenden Betrieb des Datenrechenzentrums sind vom Bundesminister für Finanzen den Konzessionären auf Grundlage einer durchzuführenden Abrechnung über die durch die Konzessionäre verursachten Kosten jährlich bescheidmäßig vorzuschreiben. Im Rahmen des laufenden Betriebs des Datenrechenzentrums kann der Bundesminister für Finanzen ferner jederzeit eine technische Überprüfung von Glücksspielautomaten in Spielbanken, der über diese laufende Software sowie deren zentraler Vernetzung vornehmen oder die Vorlage eines unabhängigen technischen Gutachtens über die Einhaltung der glücksspielrechtlichen Bestimmungen verlangen. Mit der Errichtung des Datenrechenzentrums und der elektronischen Anbindung sind dem Bundesminister für Finanzen Quellcodes oder Referenzprogramme der Spielprogramme der daran anzubindenden Glücksspielautomaten in Spielbanken gesondert vorab zu hinterlegen.
 (11) Bei nachträglichem Wegfall des Konzessionsbescheides hat der Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens 18 Monaten festzusetzenden Frist weiter zu betreiben. Wird über fristgerecht eingebrachte Anträge nach § 21 nicht vor Ablauf der Konzessionsdauer entschieden, hat der zuletzt berechtigte Konzessionär die Glücksspiele während einer vom Bundesminister für Finanzen mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Diese Fristen sind so zu bestimmen, dass mit ihrem Ablauf der Bund oder ein neuer Konzessionär die Glücksspiele durchführen können.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40120806","since":"2010-08-19"} -->
-
-**Pokersalon**
-§ 22. Der Bundesminister für Finanzen kann das Recht zum Betrieb einer weiteren Spielbank durch Erteilung einer Konzession gemäß § 21 übertragen, wenn er diese zum ausschließlichen Betrieb eines Pokersalons für Pokerspiele ohne Bankhalter im Lebendspiel beschränkt. Dabei reduziert sich das erforderliche eingezahlte Grundkapital auf mindestens 5 Millionen Euro.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40143644","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -796,7 +790,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (6) Für die Erhebung der Gebühren ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in erster Instanz zuständig. Die Gebühren fließen dem Bund zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40149197","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 60","id":"NOR40154621","since":"2013-08-03","amended_by":"BGBl. I Nr. 167/2013"} -->
 
 § 60. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
@@ -821,7 +815,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (21) Die Änderungen in § 12a und in § 25 Abs. 6 in der Fassung des Bundesgesetzes, BGBl. I Nr. 37/2010, treten mit 1. Juli 2010 in Kraft.
 (22) Nach erfolgter Notifikation im Sinne der RL 98/34/EG (Nr. 2008/522/A) und nach am 23. Februar 2009 abgelaufener Sperrfirst des Art. 8 RL 98/34/EG treten alle anderen Änderungen jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 54/2010, am Tag nach Kundmachung dieses Bundesgesetzes in Kraft. §§ 57 bis 59 treten mit 1. Jänner 2011 in Kraft. § 20 in der Fassung dieses Bundesgesetzes kommt erstmals für das Kalenderjahr 2011 zur Anwendung.
 (23) Der Bundesminister für Finanzen kann mit Verordnung, wenn es organisatorisch zweckmäßig ist und einer wirksamen, einfachen und kostensparenden Vollziehung dient, die Zuweisung einzelner Aufgaben an Abgabenbehörden übertragen.
-(24) Bis 31.12.2012, steht § 2 in der Fassung dieses Bundesgesetzes dem Betrieb eines Pokersalons für Pokerspiele ohne Bankhalter im Lebendspiel dann nicht entgegen, wenn dieser Betrieb bereits auf Grundlage der Rechtslage zum 1. Jänner 2010 zulässig gewesen wäre und bereits vor dem 15. März 2010 auf Basis einer aufrechten gewerberechtlichen Bewilligung erfolgt ist.
+(24) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 167/2013)
 (25) Nach erfolgter Notifikation im Sinne der RL 98/34/EG (Nr. 2010/228/A) und nach am 16. Juli 2010 abgelaufener Sperrfirst des Art. 8 RL 98/34/EG treten die Änderungen jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 73/2010, am Tag nach Kundmachung dieses Bundesgesetzes, BGBl. I Nr. 73/2010, im Bundesgesetzblatt in Kraft. Dabei gelten jedoch folgende Sonderbestimmungen:
 - 1. Zum 1. Jänner 2011 bestehende VLT-Outlets oder VLT-Outlets, die bis 31. Dezember 2010 vom Bundesminister für Finanzen bescheidmäßig genehmigt sind, müssen spätestens mit 31. Dezember 2014 den Vorschriften des § 12a in der Fassung dieses Bundesgesetzes entsprechen. Dies gilt nicht für § 12a Abs. 2 dritter Satz für zum 1. Jänner 2010 bereits bestehende VLT-Outlets.
 - 2. Glücksspielautomaten, die aufgrund landesgesetzlicher Bewilligung gemäß § 4 Abs. 2 in der Fassung vor diesem Bundesgesetz zugelassen worden sind, dürfen längstens bis zum Ablauf des 31. Dezember 2014 betrieben werden (Übergangszeit). Wenn in einem Bundesland die nach § 5 Abs. 1 höchstzulässige Anzahl an Glücksspielautomaten zum 31. Dezember 2009 um mehr als das Doppelte überschritten worden ist, dürfen in diesem Bundesland Glücksspielautomaten, die aufgrund landesgesetzlicher Bewilligung gemäß § 4 Abs. 2 in der Fassung vor diesem Bundesgesetz zugelassen worden sind, längstens bis zum Ablauf des 31. Dezember 2015 betrieben und bis dahin an bereits bestehenden Standorten und im bestehenden Ausmaß auch verlängert werden.
