@@ -13,7 +13,7 @@ language_status: "official"
 # Rezeptpflichtgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40096239","since":"2008-01-12","amended_by":"BGBl. I Nr. 36/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40153251","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 § 1. (1) Der Bundesminister für Gesundheit und Frauen hat unter Bedachtnahme auf den jeweiligen Stand der medizinischen Wissenschaft durch Verordnung zu bestimmen, welche Arzneimittel auch bei bestimmungsgemäßem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche, zahnärztliche oder tierärztliche Überwachung angewendet werden und welche deshalb nur auf Grund einer Verschreibung (Rezept) eines Arztes, Zahnarztes, Tierarztes, Dentisten oder persönlich an eine Hebamme oder einen Viehschneider abgegeben werden dürfen. Dabei ist vor allem auch zu beachten, dass vor dem Hintergrund des Informationsgehalts von Kennzeichnung und Gebrauchsinformation sowie der Beratungsfunktion von Arzt und Apotheker der Gebrauch von nicht verschreibungspflichtigen Arzneispezialitäten im Falle geringfügiger Beschwerden angezeigt sein kann, dies jedoch unter Berücksichtigung vor allem der notwendigen Behandlungsdauer sowie der besonderen Anforderungen im Hinblick auf bestimmte Verbrauchergruppen.
 (1a) Bei Tierarzneimitteln, die für zur Gewinnung von Lebensmitteln genutzte Tiere bestimmt sind, kann von der Pflicht der tierärztlichen Verschreibung und damit von der Aufnahme in die Verordnung nach Abs. 1 abgesehen werden, wenn
@@ -28,7 +28,7 @@ language_status: "official"
 (2) An Hebammen dürfen solche Arzneimittel abgegeben werden, zu deren Bezug sie auf Grund einer Anforderung gemäß § 5 Abs. 5 Hebammengesetz, BGBl. Nr. 310/1994, berechtigt sind.
 (2a) An Viehschneider dürfen solche Arzneimittel abgegeben werden, die zur tierschutzgerechten Ausübung ihrer gewerberechtlichen Befugnisse notwendig sind.
 (3) Der Bundesminister für soziale Sicherheit und Generationen hat in einer Verordnung gemäß Abs. 1 auch festzulegen, in welchem Umfang die Arzneimittel der Verschreibungspflicht unterliegen.
-(3a) Wurde eine Änderung der Zulassung im Sinne einer Rezeptfreistellung gemäß § 24 Abs. 3 Arzneimittelgesetz bewilligt, so dürfen die dazu herangezogenen Daten signifikanter nichtklinischer oder klinischer Versuche für den Zeitraum von einem Jahr nach Rechtskraft des Bescheides nicht als Basis für die Änderung einer Verordnung gemäß Abs. 1 im Hinblick auf den betreffenden Wirkstoff herangezogen werden.
+(3a) Wurde eine Änderung der Zulassung im Sinne einer Rezeptfreistellung gemäß § 24 Abs. 9 Arzneimittelgesetz bewilligt, so dürfen die dazu herangezogenen Daten signifikanter nichtklinischer oder klinischer Versuche für den Zeitraum von einem Jahr nach Rechtskraft des Bescheides nicht als Basis für die Änderung einer Verordnung gemäß Abs. 1 im Hinblick auf den betreffenden Wirkstoff herangezogen werden.
 (4) Arzneimittel dürfen nur entsprechend ihrer gemäß § 2 oder in einer Verordnung gemäß Abs. 1 festgelegten Einstufung in Verkehr gebracht werden.
 (5) Arzneimittel, die der Verschreibungspflicht unterliegen, dürfen, sofern es sich nicht um die Abgabe durch Hersteller, Depositeure oder Arzneimittelgroßhändler (§§ 57 und 58 des Arzneimittelgesetzes) handelt, nur in Apotheken zur Abgabe bereitgehalten, angeboten oder abgegeben werden.
 
@@ -44,31 +44,47 @@ language_status: "official"
 § 2a. Es ist verboten, Arzneimittel mit verbotenen Wirkstoffen gemäß § 1 Abs. 2 Z 1 Anti-Doping-Bundesgesetz 2007, BGBl. I Nr. 30, zu Zwecken des Dopings im Sport zu verschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40095901","since":"2008-01-01","amended_by":"BGBl. I Nr. 8/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40153252","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 § 3. (1) Ein Rezept im Sinne des Bundesgesetzes hat zu enthalten:
 - a) Den Namen und Berufssitz des gemäß § 1 zur Verschreibung Berechtigten;
-- b) den Namen der Person oder der Krankenanstalt, für die das Medikament bestimmt ist;
-- c) die Bezeichnung des verordneten Arzneimittels;
+- b) den Namen der Person oder der Krankenanstalt, für die das Arzneimittel bestimmt ist;
+- c) den Namen des verordneten Arzneimittels;
 - d) die Darreichungsform, Menge und Stärke des verordneten Arzneimittels;
-- e) die Gebrauchsanweisung - bei Arzneispezialitäten jedoch nur dann, wenn der Verschreibende eine von der beigedruckten oder beigelegten Gebrauchsanweisung abweichende anordnet;
+- e) die Gebrauchsanweisung – bei Arzneispezialitäten jedoch nur dann, wenn der Verschreibende eine von der beigedruckten oder beigelegten Gebrauchsanweisung abweichende anordnet;
 - f) bei Verschreibungen für ein Kind dessen Geburtsjahr;
 - g) das Ausstellungsdatum und
 - h) die Unterschrift oder qualifizierte elektronische Signatur des Verschreibenden.
 (2) Fehlen die im Abs. 1 lit. d, e und g angeführten Angaben, so darf der Apotheker nach eingeholter Weisung des Arztes die fehlenden Angaben nachtragen.
 (3) Fehlt die im Abs. 1 lit. f angeführte Angabe, so hat der Apotheker dies nach Feststellung zu ergänzen.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40153256","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+
+§ 3a. (1) Verlangt ein Patient ein Rezept, um es in einer anderen Vertragspartei des Abkommens über den europäischen Wirtschaftsraum zu verwenden, hat dieses mindestens zu enthalten:
+- a) den Namen sowie Angaben zur beruflichen Qualifikation und Berufssitz des gemäß § 1 zur Verschreibung Berechtigten, samt dessen E-Mailadresse und Telefon- oder Fax-Nummer mit internationaler Vorwahl,
+- b) den Namen und das Geburtsdatum der Person, für die das Arzneimittel bestimmt ist,
+- c) den von der Weltgesundheitsorganisation empfohlenen internationalen Freinamen (INN), falls ein INN für das Arzneimittel besteht, oder den einschlägigen chemischen Namen,
+- d) die Darreichungsform, Menge und Stärke des verordneten Arzneimittels,
+- e) das Dosierungsschema,
+- f) das Ausstellungsdatum und
+- g) die Unterschrift oder qualifizierte elektronische Signatur des Verschreibenden.
+(2) Abweichend von Abs. 1 lit. c hat das Rezept jedoch den Namen des Arzneimittels gemäß § 1 Abs. 15 Arzneimittelgesetz zu enthalten, wenn
+- 1. es sich um ein biologisches Arzneimittel gemäß § 1 Abs. 11a Arzneimittelgesetz handelt oder
+- 2. der Verschreibende es aus medizinischen Gründen für erforderlich hält. In diesem Fall hat das Rezept auch eine kurze Begründung zu enthalten, warum der Name gemäß § 1 Abs. 15 Arzneimittelgesetz verwendet wird.
+
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40043907","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40153253","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 § 4. (1) Ein Rezept verliert zwölf Monate nach seinem Ausstellungsdatum seine Gültigkeit, sofern nicht der Verschreibende einen kürzeren Gültigkeitszeitraum auf dem Rezept vermerkt hat, oder die erste Abgabe nicht spätestens einen Monat nach dem auf dem Rezept angegebenen Ausstellungsdatum erfolgt.
 (2) Sofern vom Verschreibenden auf dem Rezept nichts anderes vermerkt ist, darf die Abgabe fünfmal wiederholt werden. Die wiederholte Abgabe ist verboten, wenn das Arzneimittel auf Grund der gemäß § 1 erlassenen Verordnungen einer solchen Abgabebeschränkung (Wiederholungsverbot) unterworfen ist und der Verschreibende auf dem Rezept nicht ausdrücklich die wiederholte Abgabe angeordnet hat.
 (3) Bei jeder Abgabe eines rezeptpflichtigen Arzneimittels ist auf dem Rezept die Bezeichnung der Apotheke, der Tag der Abgabe und das Kennzeichen des Expedierenden zu vermerken.
 (4) Die Abgabe eines rezeptpflichtigen Arzneimittels auf Grund eines Rezeptes, das nicht den Vorschriften des § 3 entspricht oder dessen Gültigkeit abgelaufen ist, ist verboten.
-(5) Der Apotheker ist berechtigt, in besonderen Notfällen Arzneimittel auch ohne Vorliegen eines Rezeptes abzugeben; jedoch nur in der kleinsten im Handel erhältlichen Packung.
+(5) Die Abs. 1 bis 4 gelten sinngemäß auch für Rezepte, die in anderen Vertragsparteien des Abkommens über den europäischen Wirtschaftsraum zur grenzüberschreitenden Verwendung ausgestellt wurden und in Österreich zur Abgabe vorgelegt werden.
+(6) Der Apotheker ist berechtigt, in besonderen Notfällen Arzneimittel auch ohne Vorliegen eines Rezeptes abzugeben; jedoch nur in der kleinsten im Handel erhältlichen Packung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12141885","since":"1998-06-19","amended_by":"BGBl. I Nr. 78/1998"} -->
+<!-- {"label":"§ 5","id":"NOR40153254","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 § 5. (1) Beim Bundesministerium für Gesundheit und Umweltschutz ist als beratendes Organ in Fragen der Abgabebeschränkung von Arzneimitteln eine Kommission (Rezeptpflichtkommission) einzurichten.
 (2) Der Rezeptpflichtkommission haben als Mitglieder anzugehören:
@@ -77,11 +93,11 @@ language_status: "official"
 - 3. ein Vertreter der Österreichischen Ärztekammer;
 - 4. ein Vertreter der Bundeskammer der Tierärzte Österreichs;
 - 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger;
-- 6. ein Vertreter des Bundesinstitutes für Arzneimittel;
+- 6. ein fachkundiger Vertreter der Österreichischen Agentur für Gesundheit und Ernährungssicherheit;
 - 7. ein Experte der Hersteller pharmazeutischer Produkte.
 (3) Für jedes Mitglied ist ein Stellvertreter zu bestellen.
 (4) Die Mitglieder der Rezeptpflichtkommission und deren Stellvertreter sind, soweit es sich um Mitglieder des Lehrkörpers einer österreichischen Universität handelt, im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung, die in Abs. 2 Z 2 bis 5 und 7 genannten Mitglieder und deren Stellvertreter nach Anhören der beteiligten Interessenvertretungen vom Bundesminister für Gesundheit und Umweltschutz für die Dauer von fünf Jahren zu bestellen. Die Tätigkeit in der Rezeptpflichtkommission ist ehrenamtlich auszuüben. Allfällige Reisekosten sind den Mitgliedern der Rezeptpflichtkommission nach den Bestimmungen der für Bundesbedienstete jeweils geltenden Reisegebührenvorschrift zu ersetzen.
-(5) Der Bundesminister für Gesundheit und Umweltschutz hat einen Beamten seines Ministeriums mit dem Vorsitz in der Rezeptpflichtkommission zu betrauen.
+(5) Der Bundesminister für Gesundheit und Umweltschutz hat einen Bediensteten seines Ministeriums mit dem Vorsitz in der Rezeptpflichtkommission zu betrauen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40096241","since":"2008-01-12","amended_by":"BGBl. I Nr. 36/2008"} -->
@@ -119,13 +135,15 @@ mitzuwirken.
 § 7a. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR40096242","since":"2008-01-12","amended_by":"BGBl. I Nr. 36/2008"} -->
+<!-- {"label":"§ 7b","id":"NOR40153255","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
 
-**Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
+**Umsetzung von Unionsrecht**
 § 7b. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodex für Humanarzneimittel (ABl. L 311 vom 28.11.2001, S. 67), zuletzt geändert durch die Richtlinie 2004/24/EG (ABl. L 136 vom 30.4.2004, S. 85) und die Richtlinie 2004/27/EG (ABl. L 136 vom 30.4.2004, S. 34);
 - 2. Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodex für Tierarzneimittel (ABl. L 311 vom 28.11.2001, S. 1), zuletzt geändert durch die Richtlinie 2004/28/EG (ABl. L 136 vom 30.4.2004, S. 58);
-- 3. Richtlinie 2006/130/EG der Kommission vom 11. Dezember 2006 zur Durchführung der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates in Bezug auf die Festlegung von Kriterien für die Ausnahme bestimmter Tierarzneimittel, die für zur Nahrungsmittelerzeugung genutzte Tiere bestimmt sind (ABl. L 349 vom 12.12.2006, S. 15 ).
+- 3. Richtlinie 2006/130/EG der Kommission vom 11. Dezember 2006 zur Durchführung der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates in Bezug auf die Festlegung von Kriterien für die Ausnahme bestimmter Tierarzneimittel, die für zur Nahrungsmittelerzeugung genutzte Tiere bestimmt sind (ABl. L 349 vom 12.12.2006, S. 15 );
+- 4. Richtlinie 2011/24/EU des Europäischen Parlaments und des Rates vom 9. März 2011 über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung (ABl. L 88 vom 4.4.2011, S. 45);
+- 5. Durchführungsrichtlinie 2012/52/EU der Kommission vom 20. Dezember 2012 mit Maßnahmen zur Erleichterung der Anerkennung von in einem anderen Mitgliedstaat ausgestellten ärztlichen Verschreibungen (ABl. L 356 vom 22.12.2012, S. 68).
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40139002","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -154,11 +172,3 @@ mitzuwirken.
 **Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
 **(Anm.: aus BGBl. I Nr. 8/2008, zu § 3, BGBl. Nr. 413/1972)**
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.7.1998, S. 37 in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5.8.1998, S. 18, unter der Notifikationsnummer 2007/456/A notifiziert.
-
-## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161721","since":"1998-06-19"} -->
-
-**Artikel 6**
-**Schlußbestimmung**
-**(Anm.: aus BGBl. I Nr. 78/1998, zu § 5, BGBl. Nr. 413/1972)**
-Eine allfällige Änderung der Rechtsform des Bundesinstitutes für Arzneimittel bleibt einem eigenen Bundesgesetz vorbehalten.
