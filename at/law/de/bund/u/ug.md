@@ -2146,7 +2146,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40153057","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 143","id":"NOR40154622","since":"2013-08-03","amended_by":"BGBl. I Nr. 168/2013"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2180,16 +2180,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (Anm.: Abs. 28 aufgehoben durch BGBl. I Nr. 52/2013)
 (29) § 12 Abs. 2, Abs. 3 erster Satz und Abs. 5 bis 9 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft, wobei die im Jahr 2012 stattfindenden Verhandlungen für die Leistungsvereinbarungen der Leistungsvereinbarungsperiode 2013 bis 2015 sowie deren Abschlüsse bereits in Hinblick auf die ab 1. Jänner 2013 geltenden Rechtslage erfolgen. Die Verordnung gemäß § 12 Abs. 9 in der Fassung des 2. Stabilitätsgesetzes 2012 kann bereits vor dem 1. Jänner 2013 erlassen werden, sie darf aber frühestens mit 1. Jänner 2013 in Kraft treten.
 (29) § 61 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2012 sind erstmalig für das Wintersemester 2012/2013 anzuwenden. § 90 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2012 ist auf Nostrifizierungsanträge anzuwenden, die nach dem 1. Mai 2012 gestellt werden.
-(30) Studienbeiträge gemäß § 91 Abs. 1 bis 3 in der Fassung BGBl. I Nr. 18/2013 sind ab dem Sommersemester 2013 zu entrichten. Kommt es bis 1. Juni 2014 zu keiner Neuerung der Studienbeitragsregelung, so bleibt die vorliegende Fassung in Geltung. Folgende Regelungen über Studienbeiträge in Satzungen von Universitäten gelten vom 1. Juni 2012 bis zum Wirksamwerden des § 91 Abs. 1 bis 3 in der Fassung BGBl. I Nr. 18/2013 als Bundesgesetze:
-- 1. § 23 und § 23a der Satzung der Universität Wien, kundgemacht im Mitteilungsblatt der Universität Wien vom 2. Mai 2012, 22. Stück, Nr. 129;
-- 2. Satzungsteil Studienbeitrag der Satzung der Universität Graz, kundgemacht im Mitteilungsblatt der Universität Graz vom 6. Juni 2012, 35.a Stück, 38. Sondernummer;
-- 3. § 44 des Satzungsteils Studienrechtliche Bestimmungen der Satzung der Universität Innsbruck, kundgemacht im Mitteilungsblatt der Universität Innsbruck vom 19. Juni 2012, 35. Stück, Nr. 322;
-- 4. § 31 und § 31a des Satzungsteils Studienrecht der Satzung der Technischen Universität Graz, kundgemacht im Mitteilungsblatt der Technischen Universität Graz vom 6. Juni 2012, 17. Stück, Nr. 167;
-- 5. § 22 und § 23 des Satzungsteils 5 der Veterinärmedizinischen Universität Wien, kundgemacht im Mitteilungsblatt der Veterinärmedizinischen Universität Wien vom 1. Juni 2012, 21. Stück, Nr. 49;
-- 6. § 29a und § 29b der Satzung der Wirtschaftsuniversität Wien, kundgemacht im Mitteilungsblatt der Wirtschaftsuniversität Wien vom 16. Mai 2012, 33. Stück, Nr. 208;
-- 7. § 46 und § 47 des Satzungsteils Studienrecht der Satzung der Universität Linz, kundgemacht im Mitteilungsblatt der Universität Linz vom 29. Juni 2012, 26. Stück, Nr. 228;
-- 8. § 1 und § 2 des Satzungsteiles Studienbeitrag der Satzung der Universität Mozarteum Salzburg, kundgemacht im Mitteilungsblatt der Universität Mozarteum Salzburg vom 21. Mai 2012, 23. Stück, Nr. 42;
-- 9. § 121 und § 122 der Satzung der Universität für Musik und darstellende Kunst Graz, kundgemacht im Mitteilungsblatt der Universität für Musik und darstellende Kunst Graz vom 20. Juni 2012, Mitteilungsblatt 20.
+(30) Studienbeiträge gemäß § 91 Abs. 1 bis 3 in der Fassung BGBl. I Nr. 18/2013 sind ab dem Sommersemester 2013 zu entrichten. Kommt es bis 1. Juni 2014 zu keiner Neuerung der Studienbeitragsregelung, so bleibt die vorliegende Fassung in Geltung.
 (31) § 143 Abs. 22 und 28 treten mit Ablauf des 28. Februar 2013 außer Kraft. § 66 Abs. 1, Abs. 1a und Abs. 1b treten mit Ablauf des 31. Dezember 2015 außer Kraft. Die Bundesministerin oder der Bundesminister hat die Auswirkungen der Studieneingangs- und Orientierungsphase in Zusammenarbeit mit den Universitäten zu evaluieren und dem Nationalrat spätestens im Dezember 2015 einen Bericht über das Ergebnis der Evaluierung vorzulegen.
 (32) §§ 12 und 13 sind unter Berücksichtigung der §§ 14a bis 14g in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2013 bis spätestens 31. März 2014 zu ändern. Sollte bis zu diesem Zeitpunkt keine entsprechende Änderung der §§ 12 und 13 erfolgt sein, treten die §§ 14a bis 14g mit Ablauf des 31. März 2014 außer Kraft.
 (33) §§ 64 und 66 sind unter Berücksichtigung der §§ 14g und 14i in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2013 bis spätestens 31. März 2014 zu ändern. Sollte bis zu diesem Zeitpunkt keine entsprechende Änderung der §§ 64 und 66 erfolgt sein, tritt § 14i mit Ablauf des 31. März 2014 außer Kraft.
