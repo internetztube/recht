@@ -95,7 +95,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 **Bundesamt für Sicherheit im Gesundheitswesen**
 § 6a. (1) Die Vollziehung folgender Aufgaben obliegt dem Bundesamt für Sicherheit im Gesundheitswesen:
 - 1. Vollziehung des Arzneimittelgesetzes, BGBl. Nr. 185/1983, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
-- 2. Vollziehung des Arzneiwareneinfuhrgesetzes 2002, BGBl. I Nr. 28, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
+- 2. Vollziehung des Arzneiwareneinfuhrgesetzes 2010, BGBl. I Nr. 79/2010, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
 - 3. Vollziehung des Blutsicherheitsgesetzes, BGBl. I Nr. 44/1999, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
 - 4. Vollziehung des Medizinproduktegesetzes, BGBl. Nr. 657/1996, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
 - 5. Vollziehung des Rezeptpflichtgesetzes, BGBl. Nr. 413/1972, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
