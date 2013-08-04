@@ -570,7 +570,7 @@ beizufügen. Soweit dies das Bundesamt für Sicherheit im Gesundheitswesen zur B
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40153984","since":"2013-08-04","amended_by":"BGBl. I Nr. 162/2013"} -->
 
-Produktinformation
+**Produktinformation**
 **Fachinformation (Zusammenfassung der Produkteigenschaften –SmPC)**
 § 15. (1) Über Arzneispezialitäten, die gemäß § 7 der Zulassung oder gemäß § 12 der Registrierung unterliegen, ist Ärzten, Zahnärzten, Dentisten, Hebammen, Tierärzten, Apothekern und den im § 59 Abs. 3 genannten Gewerbetreibenden eine Fachinformation in deutscher Sprache zugänglich zu machen, sofern es sich nicht um Arzneispezialitäten gemäß § 9c handelt.
 (2) Die Fachinformation hat zumindest folgende Angaben in nachstehender Reihenfolge zu enthalten:
@@ -622,7 +622,7 @@ Produktinformation
 Die Angaben gemäß Abs. 2 Z 5 lit. c sowie Z 14 entfallen.
 (4) In der Fachinformation für eine traditionelle pflanzliche Arzneispezialität entfallen die Angaben nach Abs. 2 Z 5.
 (5) Für Zulassungen nach § 10 müssen die Teile der Fachinformation des Referenzarzneimittels, die sich auf Anwendungsgebiete, Dosierungen oder andere Gegenstände eines Patents beziehen, die zum Zeitpunkt des In-Verkehr-Bringens eines Generikums noch unter das Patentrecht fielen, nicht enthalten sein.
-(6) Die Fachinformation sowie jede Änderung der Fachinformation gemäß den §§ 24 oder 25, der Verordnung (EG) Nr. 1234/2008 sind von der Österreichischen Apothekerkammer unter Mitwirkung der Österreichischen Ärztekammer zu veröffentlichen. Die Veröffentlichung hat das Datum der Erstellung der Fachinformation, im Falle einer Änderung der Fachinformation das Datum der letzten Änderung aufzuweisen.
+(6) Die Fachinformation sowie jede Änderung der Fachinformation gemäß der Verordnung (EG) Nr. 1234/2008 oder gemäß den §§ 24 oder 25 sind von der Österreichischen Apothekerkammer unter Mitwirkung der Österreichischen Ärztekammer zu veröffentlichen. Die Veröffentlichung hat das Datum der Erstellung der Fachinformation, im Falle einer Änderung der Fachinformation das Datum der letzten Änderung aufzuweisen.
 (7) Der Bundesminister für Gesundheit und Frauen hat durch Verordnung zu bestimmen, welche weiteren Informationen, die für die Anwendung von Bedeutung sind, in die Fachinformation aufzunehmen sind und nähere Bestimmungen über die Art der Veröffentlichung und die Verfügbarkeit der Fachinformation sowie über Änderungen derselben und, sofern dies im Hinblick auf die Arzneimittelsicherheit erforderlich ist, über Inhalt, Art und Form der in Abs. 2 und 3 genannten Angaben zu erlassen.
 
 ## § 16
