@@ -395,28 +395,31 @@ anzuschließen.
 - 2. Angaben über die qualitativen und quantitativen Besonderheiten des Eluats oder Sublimats.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40143511","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40153260","since":"2013-08-04","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 **Bezugnehmende Zulassung**
 § 10. (1) Abweichend von § 9a Abs. 1 Z 19, 20 und 28 ist der Antragsteller nicht verpflichtet, die Ergebnisse der nichtklinischen Versuche und klinischen Prüfungen bzw. Versuche und die Ergebnisse der Unbedenklichkeits- und Rückstandsversuche vorzulegen, wenn er nachweisen kann, dass es sich bei dem Arzneimittel um ein Generikum eines Referenzarzneimittels handelt und
 - 1. die erstmalige Zulassung in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum mindestens acht Jahre zurückliegt, oder
 - 2. der Zulassungsinhaber des Referenzarzneimittels einer Bezugnahme auf die der Zulassung zugrundeliegenden Unterlagen schriftlich und unwiderruflich zugestimmt hat.
 (2) Ein Generikum, das gemäß Abs. 1 zugelassen wurde, darf erst nach Ablauf von zehn Jahren nach Erteilung der erstmaligen Zulassung für das Referenzarzneimittel in Verkehr gebracht werden.
-(3) Wenn der Zulassungsinhaber eines humanen Referenzarzneimittels innerhalb der ersten acht Jahre nach Erteilung der erstmaligen Zulassung die Zulassung eines oder mehrerer neuer Anwendungsgebiete erwirkt, die bei der wissenschaftlichen Bewertung vor ihrer Zulassung durch das Bundesamt für Sicherheit im Gesundheitswesen gemäß § 24 Abs. 13 als von bedeutendem klinischen Nutzen im Vergleich zu den bestehenden Therapien angesehen werden, wird der in Abs. 2 vorgesehene Zeitraum auf 11 Jahre verlängert.
+(3) Wenn der Zulassungsinhaber eines humanen Referenzarzneimittels innerhalb der ersten acht Jahre nach Erteilung der erstmaligen Zulassung die Zulassung eines oder mehrerer neuer Anwendungsgebiete erwirkt, die bei der wissenschaftlichen Bewertung vor ihrer Zulassung durch das Bundesamt für Sicherheit im Gesundheitswesen gemäß Abs. 14 als von bedeutendem klinischen Nutzen im Vergleich zu den bestehenden Therapien angesehen werden, wird der in Abs. 2 vorgesehene Zeitraum auf 11 Jahre verlängert.
 (4) Der in Abs. 2 genannte Zeitraum verlängert sich bei Arzneispezialitäten,
 - 1. die zur Anwendung bei Fischen oder Bienen bestimmt sind, auf 13 Jahre, und
-- 2. die zur Anwendung bei einer oder mehreren Tierarten bestimmt sind, die der Gewinnung von Lebensmitteln dienen, und die einen neuen Wirkstoff enthalten, der mit Ablauf des 30. April 2004 noch nicht in der Union zugelassen war, bei jeder Änderung gemäß § 24 Abs. 2 Z 7 auf eine weitere Tierart, die der Gewinnung von Lebensmitteln dient, die innerhalb von fünf Jahren nach erstmaliger Zulassung erwirkt wird, um jeweils ein Jahr. Dieser Zeitraum kann jedoch höchstens 13 Jahre betragen.
+- 2. die zur Anwendung bei einer oder mehreren Tierarten bestimmt sind, die der Gewinnung von Lebensmitteln dienen, und die einen neuen Wirkstoff enthalten, der mit Ablauf des 30. April 2004 noch nicht in der Union zugelassen war, bei jeder Änderung auf eine weitere Tierart, die der Gewinnung von Lebensmitteln dient, die innerhalb von fünf Jahren nach erstmaliger Zulassung erwirkt wird, um jeweils ein Jahr. Dieser Zeitraum kann jedoch höchstens 13 Jahre betragen.
 Die in Z 2 genannte Verlängerung erfolgt jedoch nur dann, wenn der Zulassungsinhaber ursprünglich auch die Festsetzung der Rückstandshöchstmengen gemäß der Verordnung (EWG) Nr. 2377/90 für die von der Änderung der Zulassung betroffenen Tierarten beantragt hat.
 (5) Abs. 1 findet auch dann Anwendung, wenn das Referenzarzneimittel nicht in Österreich zugelassen ist, sofern es in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zugelassen wurde. In diesem Fall hat der Antragsteller im Antragsformular den Namen der Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum anzugeben, in dem das Referenzarzneimittel zugelassen ist oder wurde. Das Bundesamt für Sicherheit im Gesundheitswesen hat in diesem Fall die zuständige Behörde der anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zu ersuchen, binnen eines Monats eine Bestätigung darüber zu übermitteln, dass das Referenzarzneimittel genehmigt ist oder wurde, sowie die vollständige Zusammensetzung des Referenzarzneimittels und andere Unterlagen, sofern diese für die Zulassung des Generikums erforderlich sind. Im Falle der Genehmigung des Arzneimittels durch die Union ersucht das Bundesamt für Sicherheit im Gesundheitswesen die Agentur um die entsprechenden Angaben und Unterlagen.
-(6) Wurden bei einem Antrag gemäß § 24 für ein neues Anwendungsgebiet eines Humanarzneimittels in Bezug auf einen bereits gut etablierten Wirkstoff nichtklinische oder klinische Studien im Zusammenhang mit dem neuen Anwendungsgebiet durchgeführt, die vom Bundesamt für Sicherheit im Gesundheitswesen gemäß § 24 Abs. 13 als bedeutend angesehen wurden, so kann bei einem Antrag gemäß § 10 oder § 24 ein Jahr nicht auf diese Daten Bezug genommen werden. Diese Ausschließlichkeitsfrist ist nicht kumulierbar.
+(6) Wurden bei einem Änderungsantrag für ein neues Anwendungsgebiet eines Humanarzneimittels in Bezug auf einen bereits gut etablierten Wirkstoff nichtklinische oder klinische Studien im Zusammenhang mit dem neuen Anwendungsgebiet durchgeführt, die vom Bundesamt für Sicherheit im Gesundheitswesen gemäß Abs. 14 als bedeutend angesehen wurden, so kann bei einem Antrag gemäß § 10 oder gemäß der Verordnung (EG) Nr. 1234/2008 über die Prüfung von Änderungen der Zulassung von Human- und Tierarzneimitteln, ABl. Nr. L 334 vom 12.12.2008 S. 7 in der Fassung der Verordnung (EU) Nr. 712/2012, ABl. Nr. L 209 vom 4.8.2012 S. 4, ein Jahr nicht auf diese Daten Bezug genommen werden. Diese Ausschließlichkeitsfrist ist nicht kumulierbar.
 (7) Wird die Zulassung oder deren Änderung einer Tierarzneispezialität, deren Wirkstoff oder Wirkstoffe seit mindestens zehn Jahren in der Union allgemein tiermedizinisch verwendet werden, für eine andere zur Gewinnung von Lebensmitteln bestimmte Zieltierart erwirkt, und werden dazu neue Rückstandsversuche gemäß der Verordnung (EWG) Nr. 2377/90 und neue klinische Versuche vorgelegt, so kann bei einem Antrag gemäß § 10 oder § 24 drei Jahre nicht auf diese Daten Bezug genommen werden.
 (8) Erfüllt eine Arzneispezialität, die einem biologischen Referenzarzneimittel ähnlich ist, die Definition des Generikums nicht, weil insbesondere die Rohstoffe oder der Herstellungsprozess des biologischen Arzneimittels sich von dem des biologischen Referenzarzneimittels unterscheiden, so sind die Ergebnisse geeigneter nichtklinischer Versuche oder klinischer Prüfungen bzw. Versuche hinsichtlich dieser Unterschiede vorzulegen. Die Art und Anzahl der vorzulegenden zusätzlichen Daten müssen dem Anhang I der Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG bzw. der Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG, entsprechen.
 (9) Fällt die Arzneispezialität nicht unter die Definition eines Generikums oder kann die Bioäquivalenz nicht durch Bioverfügbarkeitsstudien nachgewiesen werden, sowie bei einer Änderung des Wirkstoffes oder der Wirkstoffe, der Anwendungsgebiete, der Stärke, der Darreichungsform oder des Verabreichungsweges gegenüber dem Referenzarzneimittel, sind die Ergebnisse der entsprechenden nichtklinischen Versuche oder klinischen Prüfungen bzw. Versuche sowie die Ergebnisse der entsprechenden Unbedenklichkeits- und Rückstandsversuche vorzulegen.
 (10) Ist für eine Arzneispezialität eine Zulassung gemäß § 7 erteilt worden, so werden für die Zwecke der Abs. 1 bis 9 und 12 alle weiteren zugelassenen Stärken, Darreichungsformen, Verabreichungswege und Verabreichungsformen, sowie alle Änderungen und Erweiterungen als Bestandteil derselben umfassenden Genehmigung angesehen.
 (11) Dem Antragsteller kann die Vorlage der Bioverfügbarkeitsstudien erlassen werden, wenn er nachweisen kann, dass das Generikum die relevanten Kriterien erfüllt, die nach dem Stand der Wissenschaft den Nachweis der Bioäquivalenz als nicht erforderlich erscheinen lassen.
 (12) Der Bundesminister für Gesundheit und Frauen hat durch Verordnung weitere Tierarten zu bestimmen, bei denen sich der Schutzzeitraum auf 13 Jahre im Sinne des Abs. 4 Z 1 verlängert, wenn sie in einer entsprechenden Entscheidung der Kommission nach Befassung des Ständigen Ausschusses für Tierarzneimittel für die Anpassung der Richtlinien zur Beseitigung der technischen Handelshemmnisse auf dem Gebiet der Tierarzneimittel an den technischen Fortschritt genannt werden.
-(13) Hinsichtlich der Durchführung der für die Erlangung einer Zulassung nach Abs. 1 sowie einer Änderung nach § 24 Abs. 2 erforderlichen Studien und Versuche und den sich daraus ergebenden praktischen Anforderungen gelten § 22 Abs. 1 Patentgesetz 1970 und § 4 Abs. 1 Gebrauchsmustergesetz.
-(14) Die in dieser Bestimmung enthaltenen Schutzfristen gemäß Abs. 1, 2, 3, 4 und 12 gelten für Anträge auf Zulassung eines Referenzarzneimittels, für die der Antrag auf Zulassung nach dem Ablauf des 30. Oktober 2005 gestellt wurde.
+(13) Hinsichtlich der Durchführung der für die Erlangung einer Zulassung nach Abs. 1 sowie einer Änderung einer Zulassung erforderlichen Studien und Versuche und den sich daraus ergebenden praktischen Anforderungen gelten § 22 Abs. 1 Patentgesetz 1970 und § 4 Abs. 1 Gebrauchsmustergesetz.
+(14) Im Rahmen der Prüfung eines Änderungsantrags für ein neues Anwendungsgebiet hat das Bundesamt für Sicherheit im Gesundheitswesen auf Antrag darüber zu entscheiden,
+- 1. ob die neuen Anwendungsgebiete von bedeutendem klinischen Nutzen im Vergleich zu den bestehenden Therapien anzusehen sind und
+- 2. ob bei einem bereits gut etablierten Wirkstoff bedeutende nichtklinische oder klinische Studien im Zusammenhang mit dem neuen Anwendungsgebiet durchgeführt wurden.
+(15) Die in dieser Bestimmung enthaltenen Schutzfristen gemäß Abs. 1, 2, 3, 4 und 12 gelten für Anträge auf Zulassung eines Referenzarzneimittels, für die der Antrag auf Zulassung nach dem Ablauf des 30. Oktober 2005 gestellt wurde.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40143512","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
@@ -565,7 +568,7 @@ beizufügen. Soweit dies das Bundesamt für Sicherheit im Gesundheitswesen zur B
 § 14. Der Bundesminister für Gesundheit und Frauen kann unter Bedachtnahme auf die Erfordernisse einer eingehenden und raschen Prüfung des Antrages und der Zulassungs- und Registrierungsunterlagen durch Verordnung nähere Bestimmungen über die Anträge und Mitteilungen sowie über Inhalt, Umfang, Form, Beschaffenheit und Vorlage der Muster und Unterlagen gemäß §§ 9a bis 12a und 24 erlassen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40153262","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40153984","since":"2013-08-04","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 Produktinformation
 **Fachinformation (Zusammenfassung der Produkteigenschaften –SmPC)**
@@ -862,13 +865,13 @@ einen Bescheid zu erlassen.
 § 19b. Das Bundesamt für Sicherheit im Gesundheitswesen ist verpflichtet, die Agentur über alle Zulassungen, die unter Bedingungen oder Auflagen nach den §§ 18 Abs. 3, 19 Abs. 4 und 19a Abs. 1 und 2 erteilt worden sind, zu unterrichten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40143530","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40153263","since":"2013-08-04","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 **Gültigkeit der Zulassung und Registrierung**
 § 20. (1) Eine Zulassung einer Arzneispezialität und eine Registrierung einer traditionellen pflanzlichen, homöopathischen oder apothekeneigenen Arzneispezialität sind grundsätzlich fünf Jahre gültig.
 (2) Der Zulassungsinhaber einer Humanarzneispezialität bzw. der Registrierungsinhaber einer traditionellen pflanzlichen, homöopathischen oder apothekeneigenen Arzneispezialität kann beim Bundesamt für Sicherheit im Gesundheitswesen frühestens vier Jahre nach Rechtskraft des Zulassungs- bzw. Registrierungsbescheides bis spätestens neun Monate vor Ablauf von fünf Jahren nach Rechtskraft des Zulassungs- bzw. Registrierungsbescheides den Antrag auf Verlängerung der Zulassung bzw. Registrierung stellen, wenn die Zulassungs- bzw. Registrierungsvoraussetzungen nach dem Stand der Wissenschaften gegeben sind. Zu diesem Zweck hat der Zulassungs- bzw. Registrierungsinhaber eine konsolidierte Fassung der Zulassungs- bzw. Registrierungsunterlagen in Bezug auf Qualität, Sicherheit und Wirksamkeit vorzulegen, in der alle seit Erteilung der Zulassung bzw. Registrierung vorgenommenen Änderungen berücksichtigt wurden. Darin sind auch die Bewertungen von Daten aus den Berichten über vermutete Nebenwirkungen und den regelmäßigen aktualisierten Berichten über die Unbedenklichkeit von Arzneimitteln zu berücksichtigen. Wird eine konsolidierte Fassung dieser Unterlagen rechtzeitig und vollständig vorgelegt, so bleibt die Zulassung bzw. Registrierung bis zur Entscheidung des Bundesamts für Sicherheit im Gesundheitswesen über die Verlängerung der Zulassung bzw. Registrierung gültig.
 (3) Der Zulassungsinhaber einer Tierarzneispezialität bzw. der Registrierungsinhaber einer homöopathischen Arzneispezialität kann beim Bundesamt für Sicherheit im Gesundheitswesen frühestens vier Jahre nach Rechtskraft des Zulassungs- bzw. Registrierungsbescheides bis spätestens sechs Monate vor Ablauf von fünf Jahren nach Rechtskraft des Zulassungs- bzw. Registrierungsbescheides den Antrag auf Verlängerung der Zulassung bzw. Registrierung stellen, wenn die Zulassungs- bzw. Registrierungsvoraussetzungen nach dem letzten Stand der Wissenschaften gegeben sind. Zu diesem Zweck hat der Zulassungsinhaber eine konsolidierte Liste aller übermittelten Unterlagen in Bezug auf Qualität, Unbedenklichkeit und Wirksamkeit vorzulegen, in der alle seit Erteilung der Zulassung vorgenommenen Änderungen berücksichtigt wurden. Das Bundesamt für Sicherheit im Gesundheitswesen kann den Zulassungsinhaber jederzeit auffordern, die aufgelisteten Unterlagen vorzulegen. Wird eine konsolidierte Liste dieser Unterlagen rechtzeitig vorgelegt, so bleibt die Zulassung bis zur Entscheidung des Bundesamts für Sicherheit im Gesundheitswesen über die Verlängerung der Zulassung gültig.
-(3a) Der Zulassungsinhaber bzw. Registrierungsinhaber kann die Änderung des in Abs. 2 und 3 vorgesehenen Zeitraums nach § 24 Abs. 4 beantragen.
+(3a) Der Zulassungsinhaber bzw. Registrierungsinhaber kann die Änderung des in Abs. 2 und 3 vorgesehenen Zeitraums beantragen, was der Zustimmung des Bundesamtes für Sicherheit im Gesundheitswesen bedarf.
 (4) Wird die Zulassung bzw. Registrierung gemäß Abs. 2 und 3 vom Bundesamt für Sicherheit im Gesundheitswesen verlängert, so gilt diese ohne zeitliche Begrenzung, sofern nicht das Bundesamt für Sicherheit im Gesundheitswesen aus Gründen der Pharmakovigilanz, einschließlich einer zu geringen Anzahl an Personen, bei denen die betreffende Arzneispezialität angewendet wird, eine weitere Befristung von fünf Jahren festsetzt.
 
 ## § 21
@@ -917,55 +920,41 @@ einen Bescheid zu erlassen.
 (8) Wenn ein Aufhebungsgrund gemäß Abs. 5 Z 1 oder 2, Abs. 6 Z 1 oder 2 oder Abs. 7 Z 1 oder 2 vorliegt, dieser jedoch möglicherweise innerhalb angemessener Zeit durch den Registrierungsinhaber beseitigt werden kann, kann das Bundesamt für Sicherheit im Gesundheitswesen das Ruhen der Registrierung verfügen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40143531","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 24","id":"NOR40153265","since":"2013-08-04","amended_by":"BGBl. I Nr. 162/2013"} -->
 
-**Änderungen**
-§ 24. (1) Jede Änderung der Daten, die für die Zulassung oder Registrierung als traditionelle pflanzliche oder apothekeneigene Arzneispezialität maßgebend waren, ist dem Bundesamt für Sicherheit im Gesundheitswesen unverzüglich mitzuteilen. Der Zulassungsinhaber bzw. Inhaber einer Registrierung als traditionelle pflanzliche Arzneispezialität hat dem Bundesamt für Sicherheit im Gesundheitswesen insbesondere unverzüglich alle Beschränkungen und Verbote durch die zuständigen Behörden jedes Staates, in dem die Arzneispezialität in Verkehr gebracht wird, sowie alle anderen neuen Informationen, welche die Beurteilung des Nutzens und der Risiken der betreffenden Arzneispezialität beeinflussen könnten, mitzuteilen. Zu diesen Informationen gehören sowohl positive als auch negative Ergebnisse von klinischen Prüfungen, die sich nicht nur auf die in der Zulassung genannten, sondern auf alle Anwendungsgebiete und Bevölkerungsgruppen beziehen können, und von Nicht-interventionellen Studien sowie Angaben über eine Anwendung der Arzneispezialität, die über die Bestimmungen der Zulassung hinausgeht. Weiters sind Schlussfolgerungen aus Bewertungen und Empfehlungen, die nach Art. 26 der Verordnung (EG) Nr. 726/2004 über das europäische Internetportal für Arzneimittel veröffentlicht werden, zu berücksichtigen.
+**Änderungen registrierter Arzneispezialitäten und Änderung des Rezeptpflichtstatus**
+§ 24. (1) Jede Änderung der Daten, die für die Bewilligung nach § 7a oder die Registrierung nach § 11a oder 12 maßgebend waren, ist dem Bundesamt für Sicherheit im Gesundheitswesen unverzüglich mitzuteilen.
 (2) Änderungen einer Arzneispezialität hinsichtlich
 - 1. Name,
-- 2. Zusammensetzung,
-- 3. Abgabe im Kleinen und Rezeptpflicht, es sei denn es handelt sich um eine Rezeptfreistellung, die sich durch Außer-Kraft-Treten der Rezeptpflichtstellung gemäß § 2 Abs. 1 des Rezeptpflichtgesetzes, BGBl. Nr. 413/1972, ergibt,
-- 4. Anwendungsgebiete, ausgenommen deren Einschränkungen,
-- 5. Art der Anwendung,
-- 6. Dosierung und
-- 7. Zieltierarten
-bedürfen der Zulassung durch das Bundesamt für Sicherheit im Gesundheitswesen.
-(3) Wird ein Antrag auf Rezeptfreistellung gemäß Abs. 2 Z 3 auf Grund von signifikanten nichtklinischen oder klinischen Versuchen vom Bundesamt für Sicherheit im Gesundheitswesen genehmigt, so kann innerhalb eines Jahres nach Rechtskraft dieses Bescheides auf Basis dieser Daten eine Rezeptfreistellung von Arzneispezialitäten anderer Zulassungsinhaber mit demselben Wirkstoff nicht erfolgen.
-(4) Änderungen
-- 1. des in § 20 Abs. 2 und 3 vorgesehenen Zeitraums für den Antrag auf Verlängerung der Zulassung bzw. Registrierung sowie der in der in § 75b Abs. 4 vorgesehenen oder gemäß § 18 Abs. 3 vorgeschriebenen PSUR-Vorlagefristen,
-- 2. der Abpackung einer Arzneispezialität, wenn die zu ändernden Packungselemente mit der Arzneispezialität voll anliegend in dauernder Berührung stehen, und
-- 3. der Kennzeichnung, Gebrauchsinformation oder Fachinformation einer Arzneispezialität hinsichtlich
-  - a) Eigenschaften und Wirksamkeit,
-  - b) Gegenanzeigen,
-  - c) Nebenwirkungen,
-  - d) Wechselwirkungen,
-  - e) Gewöhnungseffekte,
-  - f) besonderer Warnhinweise zur sicheren Anwendung und
-  - g) Wartezeit
+- 2. qualitativer und quantitativer Zusammensetzung,
+- 3. Abgabe im Kleinen,
+- 4. Anwendungsgebiete, ausgenommen deren Einschränkungen, und
+- 5. Dosierung und Art der Anwendung
+bedürfen der Genehmigung durch das Bundesamt für Sicherheit im Gesundheitswesen.
+(3) Änderungen
+- 1. der Abpackung einer Arzneispezialität, wenn die zu ändernden Packungselemente mit der Arzneispezialität voll anliegend in dauernder Berührung stehen, und
+- 2. der Kennzeichnung, Gebrauchsinformation oder Fachinformation einer Arzneispezialität hinsichtlich
+  - a) Gegenanzeigen,
+  - b) besondere Warnhinweise und Vorsichtsmaßnahmen für die Anwendung,
+  - c) Wechselwirkungen mit anderen Arzneimitteln und sonstige Wechselwirkungen,
+  - d) Fertilität, Schwangerschaft und Stillzeit,
+  - e) Auswirkungen auf die Verkehrstüchtigkeit und die Fähigkeit zum Bedienen von Maschinen,
+  - f) Nebenwirkungen,
+  - g) Überdosierung,
+  - h) Gewöhnungseffekte, und
+  - i) Wartezeit
 bedürfen der Zustimmung durch das Bundesamt für Sicherheit im Gesundheitswesen, es sei denn, diese Änderungen der Kennzeichnung, Gebrauchsinformation oder Fachinformation sind ausschließlich im Hinblick auf eine verbesserte Produktsicherheit erforderlich.
-(5) Die Zustimmung nach Abs. 4 gilt als erteilt, wenn der Änderung nicht innerhalb einer Frist von sechs Monaten widersprochen worden ist.
-(6) Änderungen an einer Arzneispezialität, die nicht unter Abs. 2 oder 4 fallen, sind dem Bundesamt für Sicherheit im Gesundheitswesen zu melden.
-(7) Einem Antrag gemäß Abs. 2 oder 4 und einer Meldung gemäß Abs. 6 sind jene Unterlagen anzuschließen, die eine Beurteilung der Änderung ermöglichen.
-(8) Arzneispezialitäten, an denen Änderungen gemäß Abs. 2, 4 oder 6 oder gemäß § 25 durchgeführt werden, dürfen ohne diese Änderungen
-- 1. vom pharmazeutischen Unternehmer innerhalb eines Jahres nach der Zulassung gemäß Abs. 2, der Zustimmung gemäß Abs. 4 oder der Meldung gemäß Abs. 6,
-- 2. von anderen zur Abgabe Berechtigten bis zum jeweiligen Verfalldatum der Arzneispezialität
-in Verkehr gebracht werden, es sei denn, diese Übergangsfrist ist aus Gründen der Arzneimittelsicherheit nicht vertretbar.
-(9) Inhaber einer Genehmigung für den Parallelimport haben alle zur Wahrung der Übereinstimmung im Sinne des § 10c notwendigen Änderungen innerhalb der Frist, die dem pharmazeutischen Unternehmer gemäß Abs. 8 eingeräumt ist, nachzuvollziehen.
-(10) Die Abs. 1, 2 und 4 bis 6 gelten nicht für Arzneispezialitäten, die der Verordnung (EG) Nr. 1084/2003 über die Prüfung von Änderungen einer Zulassung, die von einer zuständigen Behörde einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum erteilt wurde, oder der Verordnung (EG) Nr. 1085/2003 über die Prüfung von Änderungen einer Zulassung gemäß der Verordnung (EG) Nr. 726/2004 unterliegen.
-(11) Änderungen homöopathischer Arzneispezialitäten im Sinne des § 11 Abs. 1 sind dem Bundesamt für Sicherheit im Gesundheitswesen zu melden, es sei denn, es handelt sich um Änderungen der Zusammensetzung im Hinblick auf therapeutisch relevante Bestandteile oder um Änderungen des Namens, sofern diese Änderungen nicht auf Grund des Standes der Wissenschaft erforderlich sind. Einer Meldung sind jene Unterlagen anzuschließen, die eine Beurteilung der Änderung ermöglichen. Änderungen der Zusammensetzung im Hinblick auf therapeutisch relevante Bestandteile oder des Namens, sofern diese Änderungen nicht auf Grund des Standes der Wissenschaft erforderlich sind, unterliegen einer Neuanmeldung gemäß § 11 Abs. 1 und einer Registrierung gemäß § 27.
-(12) Homöopathische Arzneispezialitäten gemäß § 11 Abs. 1, an denen Änderungen gemäß Abs. 11 durchgeführt werden, dürfen ohne diese Änderungen
-- 1. vom pharmazeutischen Unternehmer innerhalb eines Jahres nach der Meldung gemäß Abs. 11,
-- 2. von anderen zur Abgabe Berechtigten bis zum jeweiligen Verfalldatum der Arzneispezialität
-in Verkehr gebracht werden, es sei denn, diese Übergangsfrist ist aus Gründen der Arzneimittelsicherheit nicht vertretbar.
-(13) Im Rahmen der Prüfung eines Änderungsantrags gemäß Abs. 2 Z 4 hat das Bundesamt für Sicherheit im Gesundheitswesen auf Antrag darüber zu entscheiden,
-- 1. ob die neuen Anwendungsgebiete von bedeutendem klinischen Nutzen im Vergleich zu den bestehenden Therapien anzusehen sind und
-- 2. ob bei einem bereits gut etablierten Wirkstoff bedeutende nichtklinische oder klinische Studien im Zusammenhang mit dem neuen Anwendungsgebiet durchgeführt wurden.
-(14) Soll eine gemäß § 9a Abs. 5 zugelassene Arzneispezialität im Europäischen Wirtschaftsraum in Verkehr gebracht werden, so ist dies dem Bundesamt für Sicherheit im Gesundheitswesen zuvor zu melden.
+(4) Die Zustimmung nach Abs. 3 gilt als erteilt, wenn der Änderung nicht innerhalb einer Frist von sechs Monaten widersprochen worden ist.
+(5) Änderungen an einer Arzneispezialität, die nicht unter Abs. 2 oder 3 fallen, sind dem Bundesamt für Sicherheit im Gesundheitswesen zu melden.
+(6) Einem Antrag gemäß Abs. 2 oder 3 und einer Meldung gemäß Abs. 5 sind jene Unterlagen anzuschließen, die eine Beurteilung der Änderung ermöglichen.
+(7) Änderungen homöopathischer Arzneispezialitäten im Sinne des § 11 Abs. 1 sind dem Bundesamt für Sicherheit im Gesundheitswesen zu melden, es sei denn, es handelt sich um Änderungen der Zusammensetzung im Hinblick auf therapeutisch relevante Bestandteile oder um Änderungen des Namens, sofern diese Änderungen nicht auf Grund des Standes der Wissenschaft erforderlich sind. Einer Meldung sind jene Unterlagen anzuschließen, die eine Beurteilung der Änderung ermöglichen. Änderungen der Zusammensetzung im Hinblick auf therapeutisch relevante Bestandteile oder des Namens, sofern diese Änderungen nicht auf Grund des Standes der Wissenschaft erforderlich sind, unterliegen einer Neuregistrierung gemäß § 11.
+(8) Jede Änderung der Daten, die für den Rezeptpflichtstatus einer Arzneispezialität maßgebend waren, ist dem Bundesamt für Sicherheit unverzüglich mitzuteilen. Änderungen der Rezeptpflicht bedürfen der Genehmigung des Bundesamtes für Sicherheit im Gesundheitswesen, es sei denn, es handelt sich um eine Rezeptfreistellung, die sich durch Außer-Kraft-Treten der Rezeptpflichtstellung gemäß § 2 Abs. 1 des Rezeptpflichtgesetzes, BGBl. Nr. 413/1972, ergibt.
+(9) Wird ein Antrag auf Rezeptfreistellung auf Grund von signifikanten nichtklinischen oder klinischen Versuchen vom Bundesamt für Sicherheit im Gesundheitswesen genehmigt, so kann innerhalb eines Jahres nach Rechtskraft dieses Bescheides auf Basis dieser Daten eine Rezeptfreistellung von Arzneispezialitäten anderer Zulassungsinhaber mit demselben Wirkstoff nicht erfolgen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40071240","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 24a","id":"NOR40153266","since":"2013-08-04","amended_by":"BGBl. I Nr. 162/2013"} -->
 
-§ 24a. (1) Die Zulassung einer Änderung im Sinne des § 24 ist
+§ 24a. (1) Die Zulassung einer Änderung gemäß der Verordnung (EG) Nr. 1234/2008 oder gemäß § 24 ist
 - 1. bei Vorliegen eines Grundes gemäß § 19 Abs. 1 und 2 oder
 - 2. bei Änderungen, die das grundsätzliche Wesen der Arzneispezialität betreffen,
 zu versagen.
@@ -979,13 +968,23 @@ zu versagen.
 (3) Der Zulassungsinhaber einer Tierarzneispezialität ist verpflichtet, auf Verlangen dem Bundesamt für Sicherheit im Gesundheitswesen unentgeltlich Proben der Arzneispezialität in so ausreichender Menge zur Verfügung zu stellen, dass Kontrollen zur Identifizierung von Rückständen der betreffenden Arzneispezialität durchgeführt werden können. Weiters ist der Zulassungsinhaber verpflichtet, auf Verlangen des Bundesamtes für Sicherheit im Gesundheitswesen das ihm verfügbare Fachwissen zugänglich zu machen, um die Durchführung der analytischen Nachweismethode zur Ermittlung von Tierarzneimittelrückständen durch das nach der Richtlinie 92/23/EG des Rates vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen bestimmte nationale Referenzlabor zu erleichtern.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40071242","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 25","id":"NOR40153267","since":"2013-08-04","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 **Rechtsübergang**
 § 25. Gehen die Rechte an einer zugelassenen oder registrierten Arzneispezialität durch Rechtsgeschäft unter Lebenden oder im Erbwege vom Zulassungsinhaber bzw. Registrierungsinhaber auf einen anderen gemäß § 9 zur Antragstellung auf Zulassung bzw. Anmeldung zur Registrierung dieser Arzneispezialität Berechtigten über, so sind dem Bundesamt für Sicherheit im Gesundheitswesen
 - 1. sofern es sich um ein Rechtsgeschäft unter Lebenden handelt, vom bisherigen Zulassungsinhaber bzw. Registrierungsinhaber eine Verzichtserklärung auf die Zulassung bzw. Registrierung der Arzneispezialität und
-- 2. von demjenigen, auf den die Rechte an der Arzneispezialität übergegangen sind, eine Übernahmeerklärung sowie alle gemäß § 24 erforderlichen Mitteilungen
+- 2. von demjenigen, auf den die Rechte an der Arzneispezialität übergegangen sind, eine Übernahmeerklärung sowie alle gemäß der Verordnung (EG) Nr. 1234/2008 oder gemäß § 24 erforderlichen Mitteilungen
 vorzulegen. Nach Einlangen dieser Erklärungen im Bundesamt für Sicherheit im Gesundheitswesen gilt der Berechtigte im Sinne der Z 2 als Zulassungsinhaber bzw. Registrierungsinhaber der Arzneispezialität. Er tritt in alle Rechte und Pflichten ein, die im Zusammenhang mit der Zulassung oder der Registrierung der Arzneispezialität stehen.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40153277","since":"2013-08-04","amended_by":"BGBl. I Nr. 162/2013"} -->
+
+**Abverkaufsfristen nach Änderung oder Rechtsübergang**
+§ 25a. (1) Arzneispezialitäten, an denen Änderungen gemäß der Verordnung (EG) Nr. 1234/2008 oder gemäß §§ 24 oder 25 durchgeführt werden, dürfen ohne diese Änderung
+- 1. vom pharmazeutischen Unternehmer innerhalb eines Jahres nach behördlicher Genehmigung oder Meldung dieser Änderung,
+- 2. von anderen zur Abgabe Berechtigten bis zum jeweiligen Verfalldatum der Arzneispezialität
+in Verkehr gebracht werden, es sei denn, diese Übergangsfrist ist aus Gründen der Arzneimittelsicherheit nicht vertretbar.
+(2) Inhaber einer Genehmigung für den Vertrieb im Parallelimport haben alle zur Wahrung der Übereinstimmung im Sinne des § 10c erforderlichen Änderungen innerhalb der Frist, die dem pharmazeutischen Unternehmer gemäß Abs. 1 eingeräumt ist, nachzuvollziehen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40143532","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
@@ -2287,14 +2286,14 @@ Ausfertigungen des Tarifs sind vom Bundeministerium (Anm.: richtig: Bundesminist
 (2) Im Zusammenhang mit der Kontrolle von gefälschten Arzneimitteln, Wirkstoffen, Hilfsstoffen oder Dokumenten dürfen die Zollbehörden personenbezogene Daten verarbeiten (§ 4 Z 9 des Datenschutzgesetzes 2000, DSG 2000, BGBl. I Nr. 165/1999) und diese den zuständigen Strafverfolgungsbehörden übermitteln, soweit dies zur Erfüllung deren gesetzlicher Aufgabe erforderlich ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40148030","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+<!-- {"label":"§ 83","id":"NOR40153272","since":"2013-08-04","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 83. (1) Wer
 - 1. Arzneispezialitäten entgegen § 15 oder einer Verordnung gemäß § 15 Abs. 7 in Verkehr bringt,
 - 2. Arzneispezialitäten entgegen den §§ 16 bis 16b oder einer Verordnung gemäß § 16 Abs. 6, § 16a Abs. 4 oder § 26 Abs. 8 in Verkehr bringt,
-- 3. Arzneispezialiäten entgegen § 17 oder § 17a oder einer Verordnung gemäß § 17 Abs. 5a oder 9 in Verkehr bringt,
-- 4. als Zulassungsinhaber einer Arzneispezialität die Mitteilungspflicht des § 24 Abs. 1 verletzt,
+- 3. Arzneispezialitäten entgegen § 17 oder § 17a oder einer Verordnung gemäß § 17 Abs. 5a oder 9 in Verkehr bringt,
+- 4. als Inhaber einer Bewilligung nach § 7a oder Inhaber einer Registrierung einer Arzneispezialität die Mitteilungspflicht des § 24 Abs. 1, 2, 5 oder 7 verletzt,
 - 4a. als Zulassungsinhaber oder Inhaber einer Registrierung den Verpflichtungen nach § 56 nicht nachkommt,
 - 5. Arzneimittel entgegen den §§ 57, 58 und 59 oder entgegen einer durch Verordnung gemäß § 59 Abs. 3 festgelegten Abgabebefugnis oder entgegen § 59a Abs. 5 oder 6 oder den Anforderungen einer Verordnung gemäß § 59a Abs. 5 abgibt,
 - 5a. Arzneispezialitäten entgegen § 59a Abs. 1 bis 3 im Fernabsatz anbietet,
@@ -2313,14 +2312,14 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 (2) Der Versuch ist strafbar.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40148031","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+<!-- {"label":"§ 84","id":"NOR40153273","since":"2013-08-04","amended_by":"BGBl. I Nr. 162/2013"} -->
 
 § 84. (1) Wer
 - 1. Arzneimittel in Verkehr bringt, die im Sinne des § 3 schädliche Wirkungen haben,
 - 2. Arzneimittel oder Wirkstoffe herstellt oder in Verkehr bringt, die den Qualitätsanforderungen des § 4 Abs. 1 und 2 nicht entsprechen oder den Verboten des Abs. 3 zuwiderhandelt,
 - 3. einer Verordnung gemäß § 5 Abs. 1 zuwiderhandelt,
 - 4. den Verboten des § 6 zuwiderhandelt,
-- 5. Arzneimittel, die gemäß §§ 7 oder 7a der Zulassung unterliegen, ohne Zulassung oder nicht entsprechend der Zulassung im Inland abgibt oder für die Abgabe im Inland bereithält oder die gemäß § 18 Abs. 3 oder Abs. 4 oder § 24a Abs. 2 vorgeschriebenen Auflagen nicht erfüllt,
+- 5. Arzneimittel, die gemäß §§ 7 der Zulassung oder 7a der Bewilligung unterliegen, ohne Zulassung bzw. Bewilligung oder nicht entsprechend der Zulassung bzw. Bewilligung im Inland abgibt oder für die Abgabe im Inland bereithält oder die gemäß § 18 Abs. 3 oder 4, § 19a Abs. 1 oder § 24a Abs. 2 vorgeschriebenen Auflagen nicht erfüllt,
 - 6. Arzneimittel, die gemäß der Verordnung (EG) Nr. 724/2004, der Verordnung (EG) Nr. 724/2004 in Verbindung mit der Verordnung (EG) Nr. 1901/2006, oder der Verordnung (EG) Nr. 1394/2007 der Zulassung unterliegen, im Inland ohne entsprechende Zulassung oder nicht entsprechend einer solchen Zulassung abgibt oder für die Abgabe bereithält,
 - 6a. seinen Verpflichtungen nach der Verordnung (EG) Nr. 1901/2006 nicht oder nicht rechtzeitig nachkommt,
 - 7. homöopathische Arzneispezialitäten im Sinne des § 11 Abs. 1 im Inland abgibt oder für die Abgabe bereithält, ohne dass sie gemäß § 27 registriert wurden,
@@ -2328,11 +2327,11 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 - 8. traditionelle pflanzliche Arzneispezialitäten im Sinne des § 12 im Inland abgibt oder für die Abgabe bereithält, ohne dass sie gemäß § 27 registriert wurden,
 - 9. Arzneispezialitäten, die gemäß § 10c der Genehmigung für den Vertrieb im Parallelimport unterliegen, ohne Genehmigung oder nicht entsprechend der Genehmigung abgibt oder für die Abgabe im Inland bereithält oder die gemäß § 18 Abs. 5 vorgeschriebenen Auflagen nicht erfüllt,
 - 10. als Zulassungsinhaber oder Inhaber einer Registrierung der Meldeverpflichtung nach § 21 nicht nachkommt,
-- 11. die Verpflichtung nach § 24 Abs. 8, 9 oder 12 nicht erfüllt,
-- 12. Arzneimittel im Sinne der Z 5 im Inland abgibt oder für die Abgabe im Inland bereithält, an denen Änderungen durchgeführt wurden, die nicht gemäß § 24 Abs. 2 zugelassen, denen nicht gemäß § 24 Abs. 3 oder 4 die Zustimmung erteilt wurde, oder die nicht gemäß § 24 Abs. 5 gemeldet wurden,
+- 11. (Anm.: aufgehoben durch BGBl. I Nr. 162/2013)
+- 12. Arzneimittel, die gemäß § 7 der Zulassung unterliegen, im Inland abgibt oder für die Abgabe im Inland bereithält, an denen Änderungen durchgeführt wurden, die nicht gemäß der Verordnung (EG) Nr. 1234/2008 akzeptiert oder abgelehnt wurden,
 - 13. als Zulassungsinhaber oder Inhaber einer Registrierung seinen Verpflichtungen nach § 24b nicht nachkommt,
-- 14. Arzneispezialitäten entgegen der Verordnung (EG) Nr. 1084/2003 oder der Verordnung (EG) Nr. 1085/2003 im Inland abgibt oder für die Abgabe bereithält,
-- 15. homöopathische Arzneispezialitäten im Sinne des § 11 Abs. 1 im Inland abgibt oder für die Abgabe im Inland bereithält, an denen Änderungen durchgeführt wurden, die nicht gemäß § 24 Abs. 11 gemeldet wurden,
+- 14. die Verpflichtung nach § 24 Abs. 8 nicht erfüllt,
+- 15. die Verpflichtungen nach § 25a nicht erfüllt,
 - 16. Arzneispezialitäten im Sinne des § 26 Abs. 1 oder 2 in Verkehr bringt, deren Charge nicht freigegeben ist,
 - 17. Arzneispezialitäten, Bulkware, Zwischenprodukte oder Prüfpräprate (Anm.: richtig: Prüfpräparate) von außerhalb des Europäischen Wirtschaftsraumes importiert und entgegen § 26a in Verkehr bringt,
 - 18. bei der klinischen Prüfung eines Arzneimittels am Menschen den §§ 28 bis 47 oder bei der klinischen oder nichtklinischen Prüfung eines Arzneimittels einer Verordnung gemäß § 48 zuwiderhandelt,
