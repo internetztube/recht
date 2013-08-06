@@ -190,13 +190,13 @@ Sendungsbegleitende Inhalte sind jeweils durch Angabe der Bezeichnung und des Au
 (5) Das Online-Angebot gemäß Abs. 1 bis 4 darf erst nach Erstellung eines Angebotskonzeptes (§ 5a) bereitgestellt werden und ist keiner Auftragsvorprüfung zu unterziehen. Sind durch die kommerzielle Verwertung der Angebote gemäß Abs. 1 die Voraussetzungen des § 6 erfüllt, ist eine Auftragsvorprüfung (§§ 6 bis 6b) durchzuführen.
 
 ## § 4f
-<!-- {"label":"§ 4f","id":"NOR40136836","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
+<!-- {"label":"§ 4f","id":"NOR40154433","since":"2013-08-06","amended_by":"BGBl. I Nr. 169/2013"} -->
 
 **Bereitstellung weiterer Online-Angebote**
 § 4f. (1) Der Österreichische Rundfunk hat nach Maßgabe der technischen Entwicklung und der wirtschaftlichen Tragbarkeit über das Angebot nach § 4e hinaus weitere Online-Angebote bereitzustellen, die einen wirksamen Beitrag zur Erfüllung des öffentlich-rechtlichen Kernauftrags (§ 4) leisten. Darunter fallen auch Abrufdienste. Solche Angebote dürfen nur nach Erstellung eines Angebotskonzepts (§ 5a) erbracht werden; sind die Voraussetzungen des § 6 erfüllt, ist eine Auftragsvorprüfung (§§ 6 bis 6b) durchzuführen.
 (2) Folgende Online-Angebote dürfen nicht im Rahmen des öffentlich-rechtlichen Auftrags bereitgestellt werden:
 - 1. Anzeigenportale, Anzeigen oder Kleinanzeigen,
-- 2. Branchenregister und -verzeichnisse,
+- 2. Branchenregister und verzeichnisse,
 - 3. Preisvergleichsportale sowie Berechnungsprogramme (z. B. Preisrechner, Versicherungsrechner),
 - 4. Bewertungsportale für Dienstleistungen, Einrichtungen und Produkte, soweit kein Bezug zu einer konkreten Sendung oder zu einem konkreten Angebotsinhalt besteht,
 - 5. Partner-, Kontakt- und Stellenbörsen,
@@ -219,7 +219,7 @@ Sendungsbegleitende Inhalte sind jeweils durch Angabe der Bezeichnung und des Au
 - 22. Veranstaltungskalender, soweit sie nicht Angebote nach § 4e Abs. 1 und § 4f Abs. 1 begleiten und nicht ein umfassendes und eigenständiges Angebot darstellen;
 - 23. Foren, Chats und sonstige Angebote zur Veröffentlichung von Inhalten durch Nutzer; zulässig sind jedoch redaktionell begleitete, nicht-ständige Angebote zur Übermittlung oder Veröffentlichung von Inhalten durch Nutzer in inhaltlichem Zusammenhang mit österreichweit gesendeten Fernseh- oder Hörfunkprogrammen. Voraussetzung für die Veröffentlichung von Nutzerinhalten in solchen Angeboten ist die Registrierung des Nutzers unter Angabe von Vorname und Familienname oder Nachname und der Wohnadresse. Die Registrierung ist nur zulässig, wenn der Nutzer ohne Zwang und in Kenntnis der Sachlage für den konkreten Fall in die Verwendung seiner Daten ausdrücklich eingewilligt hat. Der Österreichische Rundfunk hat Nutzer bei begründetem Verdacht auf unrichtige Registrierungsangaben zum Nachweis der Richtigkeit der Angaben binnen angemessener Frist bei sonstiger Löschung des Registrierungsprofils aufzufordern und Nutzer mit offenkundig unrichtigen Angaben von vornherein von der Registrierung auszuschließen. Die bei der Registrierung übermittelten Daten dürfen zu keinem über die Registrierung hinausgehenden Zweck verwendet werden. Auf Verlangen des Nutzers sind sämtliche Daten, einschließlich des Registrierungsprofils, zu löschen;
 - 24. Verlinkungen, die nicht der Ergänzung, Vertiefung oder Erläuterung eines Eigeninhalts (auch von Beteiligungsunternehmen) dienen; diese dürfen nicht unmittelbar zu Kaufaufforderungen führen;
-- 25. soziale Netzwerke sowie Verlinkungen zu und sonstige Kooperationen mit diesen, ausgenommen im Zusammenhang mit der eigenen tagesaktuellen Online-Überblicksberichterstattung;
+- 25. soziale Netzwerke;
 - 26. Fach- und Zielgruppenangebote, die in Form und Inhalt über ein nicht-spezialisiertes Angebot von allgemeinem Interesse hinausgehen, soweit es sich nicht um sendungsbegleitende Angebote handelt; zulässig sind jedenfalls Angebote zu wohltätigen Zwecken;
 - 27. Ratgeberportale ohne Sendungsbezug;
 - 28. eigens für mobile Endgeräte gestaltete Angebote.
