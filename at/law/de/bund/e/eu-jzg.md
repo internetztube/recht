@@ -13,7 +13,7 @@ language_status: "official"
 # Justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40154862","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40154898","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
 
 **I. Hauptstück**
 **Allgemeine Bestimmungen**
@@ -1140,9 +1140,9 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (2) Bis zum Abschluss der Konsultationen hat die Staatsanwaltschaft die Justizbehörde des anderen Mitgliedstaates über die wesentlichen Verfahrensschritte zu informieren, insbesondere das Verfahren beendigende Entscheidungen zu übermitteln und Ersuchen um Übermittlung zusätzlicher Informationen nachzukommen, soweit nicht österreichische Sicherheitsinteressen beeinträchtigt oder die Sicherheit von Personen gefährdet wären. In jedem Fall ist der Verfahrensausgang mitzuteilen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40052035","since":"2004-05-01"} -->
+<!-- {"label":"§ 60","id":"NOR40154883","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
 
-**Zweiter Abschnitt**
+**Dritter Abschnitt**
 **Bildung gemeinsamer Ermittlungsgruppen**
 **Allgemeine Voraussetzungen**
 § 60. (1) Gemeinsame Ermittlungsgruppen zur Durchführung strafrechtlicher Ermittlungen werden durch besondere Vereinbarung zwischen den zuständigen Behörden von zwei oder mehreren Mitgliedstaaten für einen bestimmten Zweck und einen bestimmten Zeitraum gebildet. Zweck, Dauer und Zusammensetzung der gemeinsamen Ermittlungsgruppe können im Einvernehmen aller beteiligten Mitgliedstaaten geändert werden.
@@ -1170,7 +1170,7 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (3) Zur Verwendung der von einem österreichischen Mitglied im Ausland erlangten Informationen zu anderen als in Abs. 2 genannten Zwecken und Verfahren ist die vorherige Zustimmung jenes Mitgliedstaats einzuholen, in dem die Informationen erlangt worden sind.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40154884","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 63","id":"NOR40154967","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
 
 **Dritter Abschnitt**
 **Eurojust**
@@ -1264,7 +1264,7 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 (4) Den justiziellen Anlauf- und Kontaktstellen ist Zugang zu dem bei Eurojust eingerichteten Fallbearbeitungssystem zu verschaffen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40154889","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 69","id":"NOR40154968","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
 
 **Vierter Abschnitt**
 **Europäisches Justizielles Netz**
@@ -1280,9 +1280,9 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 (3) Die Gerichte und Staatsanwaltschaften haben die Kontaktstellen in ihrer Arbeit zu unterstützen und sich der Kontaktstellen zur Erleichterung der justiziellen Zusammenarbeit, insbesondere zur Einholung kurzer Auskünfte über die ausländische Rechtslage sowie von Informationen über den Fortgang ausländischer Straf- und Rechtshilfeverfahren zu bedienen, soweit diese Auskünfte nicht im unmittelbaren Behördenverkehr mit der befassten ausländischen Behörde erlangt werden konnten.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40095420","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 71","id":"NOR40154891","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
 
-**Fünfter Abschnitt**
+**Sechster Abschnitt**
 **Kontrollierte Lieferung**
 **Allgemeiner Grundsatz**
 § 71. Die kontrollierte Lieferung ist der Transport von verkehrsbeschränkten oder verbotenen Waren aus dem oder durch das Bundesgebiet, soweit die Staatsanwaltschaft berechtigt wäre, gemäß § 99 Abs. 4 StPO vorzugehen.
@@ -1303,9 +1303,9 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 (5) Nach Abschluss der kontrollierten Lieferung hat die Staatsanwaltschaft zu prüfen, ob Anlass besteht, jenen Staat, in dem die Verdächtigen betreten wurden, um die Übernahme der Strafverfolgung zu ersuchen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40095422","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 73","id":"NOR40154892","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
 
-**Sechster Abschnitt**
+**Siebenter Abschnitt**
 **Verdeckte Ermittlungen**
 **Voraussetzungen**
 § 73. (1) Der Einsatz eines verdeckt oder unter falscher Identität handelnden Beamten eines Mitgliedstaats im Inland ist nur auf Grund einer vor Beginn des Einsatzes erfolgten Anordnung jener Staatsanwaltschaft, in deren Sprengel der Einsatz voraussichtlich beginnen soll, und nur auf Grund eines Ersuchens einer Justizbehörde eines Mitgliedstaats zulässig, die diesen Einsatz in einem bereits eingeleiteten Strafverfahren oder Ermittlungsverfahren bewilligt hat.
@@ -1325,9 +1325,9 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 112/2007)
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40134713","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 75","id":"NOR40154893","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
 
-**Siebenter Abschnitt**
+**Achter Abschnitt**
 **Erwirkung der Rechtshilfe**
 **Erster Unterabschnitt**
 **Zustellung von Verfahrensurkunden**
@@ -1806,6 +1806,60 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 1. für welchen zusätzlichen Zeitraum es die Überwachung für erforderlich erachtet, wobei die entsprechende Mitteilung vor Ablauf des von der zuständigen Behörde des Vollstreckungsstaats mitgeteilten höchstzulässigen Zeitraums für die Überwachung erfolgt;
 - 2. von jeder Entscheidung entsprechend § 109 Abs. 1 und der allfälligen Einlegung eines Rechtsmittels gegen eine solche Entscheidung.
 
+## § 122
+<!-- {"label":"§ 122","id":"NOR40154894","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
+
+**VI. Hauptstück**
+**Schluss-, Inkrafttretens- und Übergangsbestimmungen**
+**Verweisungen**
+§ 122. In diesem Bundesgesetz enthaltene Verweisungen auf andere Rechtsvorschriften des Bundes oder völkerrechtliche Vereinbarungen sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR40154895","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
+
+**Inkrafttretens- und Übergangsbestimmungen zur Stammfassung**
+§ 123. (1) Dieses Bundesgesetz tritt mit Ausnahme des Zweiten Abschnitts des III. Hauptstücks mit 1. Mai 2004 in Kraft. Ab diesem Zeitpunkt sind im Verhältnis zu jenen Mitgliedstaaten, die den europäischen Haftbefehl bereits anwenden, folgende völkerrechtliche Vereinbarungen durch dieses Bundesgesetz ersetzt:
+- 1. das Europäische Auslieferungsübereinkommen vom 13. Dezember 1957, BGBl. Nr. 320/1969, das dazugehörige Zweite Zusatzprotokoll vom 17. März 1978, BGBl. Nr. 297/1983, der Vertrag vom 31. Jänner 1972 zwischen der Republik Österreich und der Bundesrepublik Deutschland über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung, BGBl. Nr. 35/1977, der Vertrag vom 20. Februar 1973 zwischen der Republik Österreich und der Italienischen Republik über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung, BGBl. Nr. 559/1977, und das Europäische Übereinkommen zur Bekämpfung des Terrorismus vom 27. Jänner 1977, BGBl. Nr. 446/1978, soweit es sich auf die Auslieferung bezieht,
+- 2. das Übereinkommen zwischen den Mitgliedstaaten der Europäischen Gemeinschaften über die Vereinfachung und Modernisierung der Verfahren zur Übermittlung von Auslieferungsersuchen vom 26. Mai 1989, BGBl. III Nr. 136/1999,
+- 3. das Übereinkommen vom 10. März 1995 über das vereinfachte Auslieferungsverfahren zwischen den Mitgliedstaaten der Europäischen Union, BGBl. III Nr. 169/2000,
+- 4. das Übereinkommen vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union, BGBl. III Nr. 143/2001,
+- 5. der Titel III Kapitel 4 des Übereinkommens vom 19. Juni 1990 zur Durchführung des Übereinkommens von Schengen vom 14. Juni 1985 betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen, BGBl. III Nr. 90/1997.
+(2) (Verfassungsbestimmung) Bis zum 1. Jänner 2009 ist die Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger auch dann abzulehnen, wenn die Tat, derentwegen der Europäische Haftbefehl erlassen worden ist, nach österreichischem Recht nicht mit gerichtlicher Strafe bedroht ist.
+(3) Dieses Bundesgesetz findet auf Auslieferungsersuchen keine Anwendung, die vor dem In-Kraft-Treten dieses Bundesgesetzes bei den österreichischen Behörden eingegangen sind.
+(4) Dieses Bundesgesetz gilt nicht für die Vollstreckung Europäischer Haftbefehle anderer Mitgliedstaaten, wenn die diesen Haftbefehlen zu Grunde liegenden Taten zumindest teilweise vor dem 7. August 2002 begangen worden sind. Auf solche Europäischen Haftbefehle sind das ARHG in der im Zeitpunkt der Entscheidung geltenden Fassung, in diesem Zeitpunkt geltendes Recht der Europäischen Union sowie andere zwischenstaatliche Vereinbarungen anzuwenden, die am 1. Jänner 2004 in Geltung standen.
+(5) Ersucht ein Mitgliedstaat nach dem In-Kraft-Treten dieses Bundesgesetzes um die Übergabe einer Person wegen Taten, die ausschließlich nach dem 7. August 2002 begangen worden sind, ohne dass ein Europäischer Haftbefehl besteht, so ist dieses Bundesgesetz auch anzuwenden, wenn ein gerichtlicher Haftbefehl oder eine Urkunde gleicher Wirksamkeit oder eine vollstreckbare verurteilende Entscheidung dieses Staats vorliegt, die die Angaben eines Europäischen Haftbefehls enthält. § 19 Abs. 2 gilt sinngemäß.
+(6) Die Erwirkung einer Übergabe aus Frankreich wegen Taten, die zumindest teilweise vor dem 1. November 1993 begangen worden sind, und aus Italien wegen Taten, die zumindest teilweise vor dem 7. August 2002 begangen worden sind, richtet sich nach den Bestimmungen des ARHG und den am 7. August 2002 mit diesen Staaten in Geltung gestandenen zwischenstaatlichen Vereinbarungen.
+(7) Der Zweite Abschnitt des III. Hauptstücks tritt mit 1. Jänner 2005 in Kraft.
+
+## § 124
+<!-- {"label":"§ 124","id":"NOR40154896","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
+
+**Inkrafttretens- und Übergangsbestimmungen zu Novellen**
+§ 124. (1) Die §§ 24 und 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft.
+(2) Die §§ 1, 2, 52 bis 52n und 53 bis 53m sowie die Anhänge I, V und VI in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2007 treten mit 1. Juli 2007 in Kraft.
+(3) Die Bestimmungen der §§ 3 Abs. 1, 4 Abs. 2, 7 Abs. 3, 16 Abs. 1 und Abs. 2, 17 Abs. 2 und Abs. 3, 19 Abs. 2 und Abs. 3, 20 Abs. 1 bis Abs. 4, 21 Abs. 1, Abs. 2 und Abs. 4, 23 Abs. 2, 24 Abs. 2 bis Abs. 4, 25 Abs. 1 und Abs. 2, 27 Abs. 1, 29 Abs. 1 bis Abs. 3, 31 Abs. 4 und Abs. 6, 43 Abs. 1 und Abs. 2, 44 Abs. 1, 46 Abs. 1 und Abs. 2, 48 Abs. 1, 50, 61 Abs. 1 bis Abs. 3 und Abs. 5, 68 Abs. 1, 70 Abs. 1 und Abs. 2, 71, 72 Abs. 1 und Abs. 3, 73 Abs. 1 und Abs. 2, 74, 76 Abs. 1 und Abs. 3 sowie die Überschrift vor § 13 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
+(4) (Verfassungsbestimmung) § 5 Abs. 6 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 tritt mit 1. Jänner 2008 in Kraft.
+(5) Vorbehaltlich Abs. 7 treten die §§ 2, 11, 21 Abs. 1, 29 Abs. 1, 32 Abs. 4, 39 bis 42g, 49, 52a Abs. 1 Z 8, 52b Abs. 1, 52d Abs. 3, 53a Z 10 und 10a, 53b Abs.1, und 53d Abs. 4 und 57a sowie die Anhänge II, V, VI, VII und VIII in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2011 mit 1. Jänner 2012 in Kraft. Ab diesem Zeitpunkt ersetzen die §§ 39 bis 42g im Verhältnis zu jedem Mitgliedstaat, in dem entsprechende Regelungen zur Vollstreckung ausländischer Freiheitsstrafen und mit Freiheitsentziehung verbundener vorbeugender Maßnahmen in Kraft getreten sind, zum Zeitpunkt deren Inkrafttretens die folgenden völkerrechtlichen Vereinbarungen:
+- 1. das Übereinkommen über die Überstellung verurteilter Personen vom 21. März.1983, ETS Nr. 112, BGBl. Nr. 524/1986, und das dazugehörige Zusatzprotokoll vom 18. Dezember 1997, ETS Nr. 167, BGBl. III Nr. 26/2001;
+- 2. das Übereinkommen über die internationale Geltung von Strafurteilen vom 28. Mai 1970, ETS Nr. 70, BGBl. Nr. 249/1980; und
+- 3. Titel III Kapitel 5 des Übereinkommens vom 19. Juni 1990 zur Durchführung des Übereinkommens von Schengen vom 14. Juni 1985 betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen, BGBl. III Nr. 90/1997.
+(6) Die §§ 77 bis 80 sowie der Anhang IX in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2011 treten mit 27. April 2012 in Kraft.
+(7) Im Verhältnis zu Italien treten die §§ 11, 40 Z 9, 52a Abs. 1 Z 8, 53a Z 10 und 10a sowie die Anhänge II, V und VI in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2011 mit 1. Jänner 2014 in Kraft.
+(8) Die Bestimmungen des Ersten Unterabschnitts des Ersten Abschnitts des III. Hauptstücks finden auf Urteile samt Bescheinigungen nach Anhang VII, die vor dem 5. Dezember 2011 bei den österreichischen Behörden eingegangen sind, keine Anwendung.
+(9) Im Verhältnis zu Lettland, Litauen, den Niederlanden und Polen richtet sich die Vollstreckung von Freiheitsstrafen und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen sowie deren Erwirkung in den Fällen, in denen das Urteil vor Ablauf des 5. Dezember 2011 ergangen ist, nach den anwendbaren Bestimmungen des ARHG und den zum betreffenden Zeitpunkt mit den betreffenden Staaten in Geltung stehenden zwischenstaatlichen Vereinbarungen.
+(10) Im Verhältnis zu Polen setzt in jenen Fällen, in denen das Urteil vor Ablauf des 5. Dezember 2016 ergangen ist,
+- 1. die Zulässigkeit der Vollstreckung abweichend von § 39 Abs. 1 Z 1 lit. a sowie
+- 2. die Erwirkung der Vollstreckung abweichend von § 42 Abs. 1 Z 1 lit. a
+die Zustimmung des Verurteilten voraus.
+(11) § 53b Abs. 4, § 53i Z 1 und § 79 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(12) Die §§ 1 Abs. 1 Z 1 lit. e und f, 2 Z 2, Z 3, Z 3a, Z 7 lit. c, d, f und g sowie Z 11, 5a, 16a, 24 Abs. 4, 29 Abs. 2a, 41j Z 1, 42b, 42e Abs. 1 und 3, 42f Abs. 1, 45 Abs. 2, 47 Abs. 1 Z 3, 52, 52a Abs. 1 Z 9, 52b Abs. 2, 52c Abs. 2 Z 4 und Abs. 4, 52e Abs. 1 Z 3 und Abs. 3 (Anm.: richtig: Abs. 2), 52f Z 2, 52i Z 6, 52l Abs. 3, 52m, 53 Abs. 3, 57a, 59a bis 59c, 63, 64, 65 Abs. 2, 67, 68, 68a, 69, 70 Abs. 1 und 2, sowie §§ 81 bis 99 und 100 bis 121 und die Anhänge X bis XIII in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2013 treten mit 1. August 2013 in Kraft.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR40154897","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
+
+**Vollziehung**
+§ 125. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für Justiz und für Inneres – je nach ihrem Wirkungsbereich – betraut.
+
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095426","since":"2007-12-29"} -->
 
@@ -2039,3 +2093,39 @@ Formblatt nach Artikel 10 des Rahmenbeschlusses 2009/829/JI des Rates über die 
 **Anhang XIII**
 Formblatt nach Artikel 19 des Rahmenbeschlusses 2009/829/JI des Rates über die Anwendung – zwischen den Mitgliedstaaten der Europäischen Union – des Grundsatzes der gegenseitigen Anerkennung auf Entscheidungen über Überwachungsmaßnahmen als Alternative zur Untersuchungshaft
 (Anm.: Anhang XIII ist als PDF dokumentiert.)
+
+## Anl. 14
+<!-- {"label":"Anl. 14","id":"NOR40154950","since":"2013-08-07"} -->
+
+**Anhang XIV**
+Liste des Mindestinhalts der Verständigungen Eurojusts (§ 67 Abs. 3)
+- 1. Für Verständigungen gemäß § 67 Abs. 1 Z 1 (Gemeinsame Ermittlungsgruppen):
+  - a) Teilnehmende Mitgliedstaaten,
+  - b) Art der betreffenden Straftaten,
+  - c) Datum der Vereinbarung über die Einsetzung der Gruppe,
+  - d) voraussichtliche Dauer der Arbeit der Gruppe, einschließlich Änderung dieser Dauer,
+  - e) Angaben über den Leiter der Gruppe für jeden teilnehmenden Mitgliedstaat,
+  - f) kurze Zusammenfassung der Ergebnisse der gemeinsamen Ermittlungsgruppen.
+- 2. Für Verständigungen gemäß § 67 Abs. 1 Z 2:
+  - a) Angaben zur Identifizierung der Person, Vereinigung oder Körperschaft, die Gegenstand strafrechtlicher Ermittlungen oder strafrechtlicher Verfolgung ist,
+  - b) betroffene Mitgliedstaaten,
+  - c) die betreffende Straftat und ihre Tatumstände,
+  - d) Angaben über gestellte Ersuchen um justizielle Zusammenarbeit insbesondere nach diesem Bundesgesetz, einschließlich:
+    - i) Datum des Ersuchens,
+    - ii) ersuchende oder ausstellende Behörde,
+    - iii) ersuchte oder erledigende Behörde,
+    - iv) Art des Ersuchens (geforderte Maßnahmen),
+    - v) ob das Ersuchen erledigt wurde oder nicht, wenn nicht, aus welchen Gründen.
+- 3. Für Verständigungen gemäß § 67 Abs. 1 Z 3 (parallele Verfahren):
+  - a) betroffene Mitgliedstaaten und zuständige Behörden,
+  - b) Angaben zur Identifizierung der Person, Vereinigung oder Körperschaft, die Gegenstand strafrechtlicher Ermittlungen oder strafrechtlicher Verfolgung ist,
+  - c) die betreffende Straftat und ihre Tatumstände.
+- 4. Für Verständigungen gemäß § 67 Abs. 1 Z 4 (kontrollierte Lieferung):
+  - a) betroffene Mitgliedstaaten und zuständige Behörden,
+  - b) Angaben zur Identifizierung der Person, Vereinigung oder Körperschaft, die Gegenstand strafrechtlicher Ermittlungen oder strafrechtlicher Verfolgung ist,
+  - c) Art der Lieferung,
+  - d) Art der Straftat, in deren Zusammenhang die kontrollierte Lieferung durchgeführt wird.
+- 5. Für Verständigungen gemäß § 67 Abs. 1 Z 5 (Weigerungen und Schwierigkeiten):
+  - a) ersuchender oder ausstellender Staat,
+  - b) ersuchter oder erledigender Staat,
+  - c) Beschreibung der Schwierigkeiten.
