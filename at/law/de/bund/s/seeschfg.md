@@ -144,15 +144,15 @@ language_status: "official"
 (8) Der Eigentümer eines österreichischen Seeschiffes ist im Falle des Erlöschens bzw. des Widerrufes der Zulassung verpflichtet, binnen sechs Wochen den Seebrief dem Bundesministerium für Verkehr, Innovation und Technologie zurückzustellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40138802","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40155123","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **III. ABSCHNITT**
 **Sondervorschriften für Jachten**
 **Allgemeines**
-§ 11. (1) (Anm.: aufgehoben durch BGBl. I Nr. 46/2012)
+§ 11. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 46/2012)
 (2) Für die Zulassung von Jachten ist abweichend von den Bestimmungen der § 2 Z 10, § 4 Abs. 5, § 7 Abs. 1 und 3, § 8 Abs. 7 sowie § 10 Abs. 6 und 8 der Landeshauptmann zuständig, in dessen Bereich der Wohnsitz (Sitz) des Eigentümers der Jacht liegt; in Ermangelung eines Wohnsitzes ist der Landeshauptmann von Wien zuständig.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 41/2005)
-(4) Für die Zulassung von Jachten ist abweichend von § 8 Abs. 1 Z 2 und 3 ein Sitz in Österreich erforderlich; abweichend von § 8 Abs. 8 und § 11 Abs. 1 müssen Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ihren Hauptwohnsitz in Österreich haben.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 41/2005)
+(4) Für die Zulassung von Jachten ist abweichend von § 8 Abs. 1 Z 2 und 3 ein Sitz in Österreich erforderlich; abweichend von § 8 Abs. 8 müssen Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ihren Hauptwohnsitz in Österreich haben.
 (5) Die Zulassung von Jachten ist abweichend von § 7 Abs. 1 auf zehn Jahre zu befristen.
 (6) Die Zulassungen von Jachten mit einer Länge von 24 m oder mehr gelten nach Maßgabe deren Befristung bis zu deren Ablauf weiter.
 
@@ -241,8 +241,19 @@ im Internet auf der Webseite des Bundesministeriums für Verkehr, Innovation und
 **Hilfeleistung in Seenot**
 § 24. Der Kapitän eines österreichischen Seeschiffes hat bei dessen Führung die Bestimmmungen der in Österreich rechtswirksamen internationalen Übereinkommen betreffend in Gefahr oder Seenot befindlichen Seeschiffen oder Personen sowie die diese Übereinkommen erfüllenden Gesetze zu befolgen.
 
+## § 33
+<!-- {"label":"§ 33","id":"NOR40155125","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+
+**VI. ABSCHNITT**
+**Besatzung**
+**Seedienstbuch**
+§ 33. (1) Österreichischen Staatsbürgerinnen und Staatsbürgern sowie Staatsangehörigen eines anderen Mitgliedstaats der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft mit Hauptwohnsitz im Inland kann bei einer Verheuerung auf Seeschiffen von der Bundesministerin bzw. dem Bundesminister für Verkehr, Innovation und Technologie über Antrag ein Seedienstbuch ausgestellt werden; eine Verpflichtung zum Besitz eines Seedienstbuchs besteht nicht.
+(2) Die Ausstellung des Seedienstbuchs muss auf ausreichende urkundliche Belege gestützt sein, aus denen insbesondere die Staatsangehörigkeit, die Identität, die Art der Befähigung der Bewerberin bzw. des Bewerbers und das Heuerverhältnis hervorgehen.
+(3) Die näheren Ausführungen über Form, Inhalt und Führung des Seedienstbuchs unter Berücksichtigung der Abs. 1 und 2 sind durch Verordnung zu erlassen. Teil M der Seeschifffahrts-Verordnung, BGBl. Nr. 189/1981 in der Fassung BGBl. II Nr. 169/2012, gilt als Ausführungsverordnung im Sinne dieser Bestimmung.
+(4) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat über die von ihr bzw. ihm ausgestellten Seedienstbücher ein Verzeichnis zu führen.
+
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40138811","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
+<!-- {"label":"§ 34","id":"NOR40187508","since":"2013-08-07","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **VI. ABSCHNITT**
 **Besatzung österreichischer Seeschiffe**
@@ -436,7 +447,7 @@ Die Bestimmung gemäß Z 1 gilt als erfüllt, wenn der Nachweis der Voraussetzun
 (2) § 3 Abs. 4, § 4 Abs. 1, § 7 Abs. 1 letzter Satz, § 8 Abs. 1 Z 1 lit. b, c und e, § 8 Abs. 2 Z 1 und Z 6 bis 9, § 8 Abs. 5 und 6, § 10 Abs. 1 Z 5, § 10 Abs. 2 Z 3, 5, 7 und 8, § 10 Abs. 3 bis 5, § 11 Abs. 1, §§ 16 und 17 samt Überschriften, §§ 19 bis 21 samt Überschriften, § 23 samt Überschrift, §§ 25 bis 33 samt Überschriften, § 34 Z 3 bis 5, §§ 35 bis 44 samt Überschriften, § 54 Abs. 2 Z 8 bis 13, 16 bis 25 und 27 bis 30 sowie § 60 Abs. 1 Z 1 und 5 treten mit Ablauf des Tages der Kundmachung des Bundesgesetzes, mit dem das Seeschiffahrtsgesetz und das Bundesgesetz zur Erfüllung des Internationalen Schiffsvermessungs-Übereinkommens von 1969 geändert werden, BGBl. I Nr. 46/2012, außer Kraft.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40151220","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 59","id":"NOR40155124","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **XIII. ABSCHNITT**
 **Inkrafttreten**
@@ -445,6 +456,7 @@ Die Bestimmung gemäß Z 1 gilt als erfüllt, wenn der Nachweis der Voraussetzun
 (3) § 54 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
 (4) § 1, § 2 Z 5, § 9, § 11 Abs. 2 und 6, § 13 Abs. 2 und 4, § 15, § 15a, § 18, § 54 Abs. 2 Z 4, 6, 14 und 26 und Abs. 4, § 56 Abs. 5 bis 7 sowie § 60 Abs. 1 Z 3, 4, 6 und 8 in der Fassung des Bundesgesetzes, mit dem das Seeschifffahrtsgesetz und das Bundesgesetz zur Erfüllung des Internationalen Schiffsvermessungs-Übereinkommens von 1969 geändert werden, BGBl. I Nr. 46/2012, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (5) § 55 in der Fassung BGBl. I Nr. 96/2013 tritt mit 1. Jänner 2014 in Kraft.
+(6) § 11 Abs. 4 und § 33 in der Fassung BGBl. I Nr. 180/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40138816","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
