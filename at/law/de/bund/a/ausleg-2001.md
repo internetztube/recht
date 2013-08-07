@@ -132,7 +132,7 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 § 10. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Gesetze, sofern nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40124681","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40155532","since":"2013-08-07","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **In- und Außerkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt, mit Ausnahme des § 5 Abs. 3 und § 11 Abs. 5, mit 1. Juli 2001 in Kraft.
@@ -145,6 +145,8 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 (2f) §§ 2 Abs. 1 und 3 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2008, treten mit 1. Jänner 2008 in Kraft.
 (2g) § 4 Abs. 3, § 5 Abs. 1, § 7 Abs. 1 sowie § 13, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009, treten mit 1. September 2009 in Kraft.
 (2h) § 3 Abs. 3 und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(2i) Das Inhaltsverzeichnis, § 6a samt Überschrift und § 12 Abs. 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2011, sind mit 22. November 2011 in Kraft getreten.
+(2j) § 2 Abs. 2, § 5 Abs. 4, § 6, die Überschrift zu § 7 sowie § 7 Abs. 1, 3 und 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 181/2013, treten mit 1. Jänner 2014 in Kraft.
 (3) Mit Ablauf des 30. Juni 2001 treten außer Kraft
 - 1. das Auslandseinsatzgesetz (AuslEG), BGBl. Nr. 233/1965,
 - 2. Art. XII des Bundesgesetzes vom 15. Juli 1971, mit dem wehrrechtliche Bestimmungen neuerlich geändert werden, BGBl. Nr. 272, soweit er sich auf das Auslandseinsatzgesetz bezieht,
@@ -157,6 +159,7 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 (4) § 12 Abs. 4 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 (4a) § 12 Abs. 5 und 6 tritt mit Ablauf des 30. Juni 2005 außer Kraft.
 (4b) § 12 Abs. 7 tritt mit Ablauf des 31. August 2009 außer Kraft.
+(4c) § 12 Abs. 1 bis 3 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 (5) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 
 ## § 12
