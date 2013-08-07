@@ -85,13 +85,14 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 § 6a. Auf Verfahren nach diesem Bundesgesetz ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40139030","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40155557","since":"2013-08-07","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 § 7. (1) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 (2) § 1 Abs. 5 und § 3 Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2002 treten mit 1. Dezember 2002 in Kraft.
 (3) § 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2003 tritt mit 1. Jänner 2004 in Kraft.
 (4) § 1 Abs. 3, § 2 Abs. 2 und 3, § 3 Abs. 5 sowie § 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009, treten mit 1. September 2009 in Kraft.
 (5) § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(6) § 1 Abs. 1, § 3 Abs. 2 und 4 bis 6, § 4 Abs. 2 bis 4, § 5 Abs. 1 und § 6a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 181/2013, treten mit 1. Jänner 2014 in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40027951","since":"2002-03-01"} -->
