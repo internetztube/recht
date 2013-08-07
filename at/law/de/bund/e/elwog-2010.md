@@ -13,12 +13,12 @@ language_status: "official"
 # Elektrizitätswirtschafts- und -organisationsgesetz 2010
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40146328","since":"2013-01-12","amended_by":"BGBl. I Nr. 6/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40154969","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **1. Teil**
 **Grundsätze**
 **Verfassungsbestimmung**
-§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 11, § 19, § 22 Abs. 1, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 76, § 78, § 79, § 81 bis § 84, § 88 Abs. 3 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 19, § 22 Abs. 1, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 72, § 73 Abs. 2 und Abs. 3, § 76, § 77a bis § 79a, § 81 bis § 84a, § 88 Abs. 3 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40123910","since":"2011-03-03"} -->
@@ -73,12 +73,13 @@ language_status: "official"
 § 6. (Grundsatzbestimmung) Die Ausführungsgesetze haben vorzusehen, dass Elektrizitätsunternehmen als kunden- und wettbewerbsorientierte Anbieter von Energiedienstleistungen nach den Grundsätzen einer sicheren, kostengünstigen, umweltverträglichen und effizienten Bereitstellung der nachgefragten Dienstleistungen sowie eines wettbewerbsorientierten und wettbewerbsfähigen Elektrizitätsmarktes agieren. Diese Grundsätze sind als Unternehmensziele zu verankern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40123915","since":"2011-03-03"} -->
+<!-- {"label":"§ 7","id":"NOR40154971","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Begriffsbestimmungen**
 § 7. (Grundsatzbestimmung) (1) Im Sinne dieses Bundesgesetzes bezeichnet der Ausdruck
 - 1. „Agentur“ die Agentur für die Zusammenarbeit der Energieregulierungsbehörden gemäß Verordnung 2009/713/EG zur Gründung einer Agentur für die Zusammenarbeit der Energieregulierungsbehörden, ABl. Nr. L 211 vom 14.08.2009 S. 1;
 - 2. „Anschlussleistung“ jene für die Netznutzung an der Übergabestelle vertraglich vereinbarte Leistung;
+- 2a. „Ausfallsreserve“ jenen Anteil der Sekundärregelung, der automatisch oder manuell angesteuert werden kann und vorrangig der Abdeckung des Ausfalls des größten Kraftwerkblocks in der Regelzone dient;
 - 3. „Ausgleichsenergie“ die Differenz zwischen dem vereinbarten Fahrplanwert und dem tatsächlichen Bezug oder der tatsächlichen Lieferung der Bilanzgruppe je definierter Messperiode, wobei die Energie je Messperiode tatsächlich erfasst oder rechnerisch ermittelt werden kann;
 - 4. „Bilanzgruppe“ die Zusammenfassung von Lieferanten und Kunden zu einer virtuellen Gruppe, innerhalb derer ein Ausgleich zwischen Aufbringung (Bezugsfahrpläne, Einspeisungen) und Abgabe (Lieferfahrpläne, Ausspeisungen) erfolgt;
 - 5. „Bilanzgruppenkoordinator“ eine natürliche oder juristische Person oder eingetragene Personengesellschaft, die eine Verrechnungsstelle betreibt;
@@ -131,6 +132,7 @@ language_status: "official"
 - 45. „Lieferant“ eine natürliche oder juristische Person oder eingetragene Personengesellschaft, die Elektrizität anderen natürlichen oder juristischen Personen zur Verfügung stellt;
 - 46. „Marktregeln“ die Summe alle Vorschriften, Regelungen und Bestimmungen auf gesetzlicher oder vertraglicher Basis, die Marktteilnehmer im Elektrizitätsmarkt einzuhalten haben, um ein geordnetes Funktionieren dieses Marktes zu ermöglichen und zu gewährleisten;
 - 47. „Marktteilnehmer“ Bilanzgruppenverantwortliche, Versorger, Stromhändler, Erzeuger, Lieferanten, Netzbenutzer, Kunden, Endverbraucher, Bilanzgruppenkoordinatoren, Strombörsen, Übertragungsnetzbetreiber, Verteilernetzbetreiber und Regelzonenführer;
+- 47a. „Nachweis“ eine Bestätigung, die den Primärenergieträger, aus dem eine bestimmte Einheit elektrischer Energie erzeugt wurde, belegt. Hierunter fallen insbesondere Nachweise für Strom aus fossilen Energiequellen, Herkunftsnachweise für Strom aus hocheffizienter KWK sowie Herkunftsnachweise gemäß § 10 ÖSG 2012;
 - 48. „Netzanschluss“ die physische Verbindung der Anlage eines Kunden oder Erzeugers von elektrischer Energie mit dem Netzsystem;
 - 49. „Netzbenutzer“ jede natürliche oder juristische Person oder eingetragene Personengesellschaft, die Elektrizität in ein Netz einspeist oder aus einem Netz entnimmt;
 - 50. „Netzbereich“ jener Teil eines Netzes, für dessen Benutzung dieselben Preisansätze gelten;
@@ -145,8 +147,8 @@ language_status: "official"
 - 59. „Regelzone“ die kleinste Einheit des Verbundsystems, die mit einer Leistungs-Frequenz-Regelung ausgerüstet und betrieben wird;
 - 60. „Regelzonenführer“ denjenigen, der für die Leistungs-Frequenz-Regelung in einer Regelzone verantwortlich ist, wobei diese Funktion auch seitens eines dritten Unternehmens, das seinen Sitz in einem anderen Mitgliedstaat der Europäischen Union hat, erfüllt werden kann;
 - 61. „Reservestrom“ den Strom, der über das Elektrizitätsnetz in den Fällen geliefert wird, in denen der KWK-Prozess unter anderem durch Wartungsarbeiten unterbrochen oder abgebrochen ist;
-- 62. „Sekundärregelung“ automatisch wirksam werdende Wiederherstellung der Sollfrequenz nach Störung des Gleichgewichtes zwischen erzeugter und verbrauchter Wirkleistung mit Hilfe von zentralen oder dezentralen Regeleinrichtungen. Die Wiederherstellung der Sollfrequenz kann im Bereich von mehreren Minuten liegen;
-- 63. „Sicherheit“ sowohl die Sicherheit der Elektrizitätsversorgung und -bereitstellung als auch die Betriebssicherheit;
+- 62. „Sekundärregelung“ die automatisch wirksam werdende und erforderlichenfalls ergänzend manuell angesteuerte Rückführung der Frequenz und der Austauschleistung mit anderen Regelzonen auf die Sollwerte nach Störung des Gleichgewichtes zwischen erzeugter und verbrauchter Wirkleistung mit Hilfe von zentralen oder dezentralen Einrichtungen. Die Sekundärregelung umfasst auch die Ausfallsreserve. Die Wiederherstellung der Sollfrequenz kann im Bereich von mehreren Minuten liegen;
+- 63. „Sicherheit“ sowohl die Sicherheit der Elektrizitätsversorgung und bereitstellung als auch die Betriebssicherheit;
 - 64. „standardisiertes Lastprofil“ ein durch ein geeignetes Verfahren für eine bestimmte Einspeiser- oder Entnehmergruppe charakteristisches Lastprofil;
 - 65. „Stromhändler“ eine natürliche oder juristische Person oder eingetragene Personengesellschaft, die Elektrizität in Gewinnabsicht verkauft;
 - 66. „Systembetreiber“ einen Netzbetreiber, der über die technisch-organisatorischen Einrichtungen verfügt, um alle zur Aufrechterhaltung des Netzbetriebes notwendigen Maßnahmen setzen zu können;
@@ -245,10 +247,11 @@ sind unzulässig.
 § 15. (Grundsatzbestimmung) Netzbetreiber sind durch die Ausführungsgesetze zu verpflichten, Netzzugangsberechtigten den Netzzugang zu den genehmigten Allgemeinen Bedingungen und bestimmten Systemnutzungsentgelten zu gewähren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40123924","since":"2011-03-03"} -->
+<!-- {"label":"§ 16","id":"NOR40154972","since":"2013-08-07"} -->
 
 **Organisation des Netzzuganges**
-§ 16. (Grundsatzbestimmung) Die Ausführungsgesetze haben einen Rechtsanspruch der Berechtigten gemäß § 15 vorzusehen, auf Grundlage der genehmigten Allgemeinen Bedingungen und den von der Regulierungsbehörde bestimmten Systemnutzungsentgelten die Benutzung des Netzes zu verlangen (geregeltes Netzzugangssystem).
+§ 16. (1) (Grundsatzbestimmung) Die Ausführungsgesetze haben einen Rechtsanspruch der Berechtigten gemäß § 15 vorzusehen, auf Grundlage der genehmigten Allgemeinen Bedingungen und den von der Regulierungsbehörde bestimmten Systemnutzungsentgelten die Benutzung des Netzes zu verlangen (geregeltes Netzzugangssystem).
+(2) Jeder Zählpunkt ist durch den Netzbetreiber einer Netzbenutzerkategorie zuzuordnen. Die Regulierungsbehörde hat mit Verordnung Netzbenutzerkategorien, jeweils getrennt nach Einspeisern und Entnehmern, und den Zeitrahmen für diese Zuordnung festzulegen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40123925","since":"2011-03-03"} -->
@@ -330,7 +333,7 @@ entscheiden die Gerichte. Eine Klage eines Netzzugangsberechtigten gemäß Z 1 s
 (3) Unbeschadet der Bestimmung des Abs. 2 kann eine Klage wegen Ansprüchen, die sich auf eine Verweigerung des Netzzuganges gründen, erst nach Rechtskraft der Entscheidung der Regulierungsbehörde über die Rechtmäßigkeit der Verweigerung des Netzzuganges eingebracht werden; bildet eine solche Entscheidung eine Vorfrage für das gerichtliche Verfahren, so ist dieses bis zur Rechtskraft der Entscheidung der Regulierungsbehörde zu unterbrechen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40123931","since":"2011-03-03"} -->
+<!-- {"label":"§ 23","id":"NOR40154973","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **2. Hauptstück**
 **Regelzonen**
@@ -389,12 +392,13 @@ entscheiden die Gerichte. Eine Klage eines Netzzugangsberechtigten gemäß Z 1 s
   - b) mit Einrichtungen zum Zwecke des Datenaustausches zur Erstellung eines Indexes;
   - c) mit Strombörsen über die Weitergabe von Daten;
   - d) mit Lieferanten (Erzeugern und Stromhändlern) über die Weitergabe von Daten.
+(4a) Der Bilanzgruppenkoordinator hat bei der Übernahme und Auswertung der Messdaten gemäß Abs. 4 Z 4 eine getrennte Bilanzierung der Erzeugungsdaten in von der Regulierungsbehörde mit Verordnung festzulegende Netzbenutzerkategorien vorzunehmen. Betreiber von Verteilernetzen haben dazu bei der Erfüllung ihrer Pflichten gemäß § 45 Z 1 die für die unterschiedliche Kategorisierung und Bilanzierung der erzeugten Einspeisemengen erforderlichen Daten zur Verfügung zu stellen. Der Bundesminister für Wirtschaft, Familie und Jugend sowie die Regulierungsbehörde sind ermächtigt, auf die gemäß Satz 1 ausgewerteten Daten zuzugreifen.
 (5) (Grundsatzbestimmung) Im Rahmen der Berechnung und Zuordnung der Ausgleichsenergie sind vom Bilanzgruppenkoordinator – sofern nicht besondere Regelungen im Rahmen von Verträgen gemäß § 113 Abs. 2 bestehen – jedenfalls
 - 1. die Differenz von Fahrplänen zu Messdaten zu übernehmen und daraus Ausgleichsenergie zu ermitteln, zuzuordnen und zu verrechnen;
 - 2. die Preise für Ausgleichsenergie entsprechend dem im § 10 Verrechnungsstellengesetz beschriebenen Verfahren zu ermitteln und in geeigneter Form ständig zu veröffentlichen;
 - 3. die Entgelte für Ausgleichsenergie zu berechnen und den Bilanzgruppenverantwortlichen und Regelzonenführern mitzuteilen;
 - 4. die verwendeten standardisierten Lastprofile zu verzeichnen, zu archivieren und in geeigneter Form zu veröffentlichen;
-- 5. Informationen über die zur Sicherung eines transparenten und diskriminierungsfreien und möglichst liquiden Regelenergiemarktes erforderlichen Maßnahmen den Marktteilnehmern zu gewähren. Dazu zählen jedenfalls eine aktuelle Darstellung der eingelangten Angebote für Regelenergie und –leistung (ungewollter Austausch, Primär-, Sekundär-, und Tertiärregelung) oder ähnliche Marktinstrumente sowie eine aktuelle Darstellung der abgerufenen Angebote.
+- 5. Informationen über die zur Sicherung eines transparenten und diskriminierungsfreien und möglichst liquiden Regelenergiemarktes erforderlichen Maßnahmen den Marktteilnehmern zu gewähren. Dazu zählt die Veröffentlichung der in Anspruch genommenen Primärregelleistung und Sekundärregelleistung hinsichtlich Dauer und Höhe sowie der Ergebnisse des Ausschreibungsverfahrens gemäß § 67 sowie gemäß § 69.
 (6) (Grundsatzbestimmung) Die Ausführungsgesetze haben vorzusehen, dass die Regelzonenführer die erfolgte Benennung des Bilanzgruppenkoordinators der Behörde anzuzeigen haben. Erstreckt sich die Tätigkeit eines Regelzonenführers über mehrere Länder, ist die Benennung allen in ihrem Wirkungsbereich berührten Landesregierungen zur Anzeige zu bringen. Liegen die gemäß Abs. 3 nachzuweisenden Voraussetzungen nicht vor, hat die Behörde dies mit Bescheid festzustellen. Vor Erlassung eines Bescheides hat die Behörde mit jenen Landesregierungen das Einvernehmen herzustellen, in deren Wirkungsbereich die Regelzone liegt.
 (7) (Grundsatzbestimmung) Wird innerhalb von sechs Monaten nach Anzeige gemäß Abs. 6 kein Feststellungsbescheid erlassen und stellt innerhalb dieser Frist keine Landesregierung einen Antrag gemäß Art. 15 Abs. 7 B-VG, haben die Ausführungsgesetze vorzusehen, dass der Benannte berechtigt ist, die Tätigkeit eines Bilanzgruppenkoordinators auszuüben. Die Ausführungsgesetze haben vorzusehen, dass die Berechtigung zur Ausübung einer Tätigkeit eines Bilanzgruppenkoordinators abzuerkennen ist, wenn die Voraussetzungen gemäß Abs. 3 nicht mehr vorliegen. Das im Abs. 6 letzter Satz vorgesehene Verfahren ist anzuwenden.
 (8) (Grundsatzbestimmung) In den Fällen, in denen
@@ -790,7 +794,7 @@ nachzukommen.
 (5) Die Regulierungsbehörde und Netzbetreiber haben dem Regulierungsbeirat sämtliche für die Beurteilung des Verordnungsentwurfes notwendigen Unterlagen zu übermitteln sowie Auskünfte zu geben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40146329","since":"2013-01-12","amended_by":"BGBl. I Nr. 6/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40154975","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Regulierungskonto**
 § 50. (1) Differenzbeträge zwischen den tatsächlich erzielten und den der Systemnutzungsentgelte-Verordnung zu Grunde liegenden Erlösen sind bei der Feststellung der Kostenbasis für die nächsten zu erlassenden Systemnutzungsentgelte-Verordnungen auszugleichen.
@@ -799,7 +803,7 @@ nachzukommen.
 (4) Wurde ein Kostenbescheid von der Regulierungskommission abgeändert, ist eine abweichende Kostenfeststellung im Bescheid der Regulierungskommission bei der Feststellung der Kostenbasis für die nächsten Entgeltperioden gemäß Abs. 1 zu berücksichtigen.
 (5) Wird eine Systemnutzungsentgelte-Verordnung oder eine aufgrund des § 25 Elektrizitätswirtschafts- und -organisationsgesetzes, BGBl. I Nr. 143/1998, erlassene Verordnung vom Verfassungsgerichtshof aufgehoben oder hat der Verfassungsgerichtshof ausgesprochen, dass eine Verordnung gesetzwidrig war, und ergeben sich daraus Minder- oder Mehrerlöse, sind diese bei der Feststellung der Kostenbasis über einen angemessenen Zeitraum zu berücksichtigen.
 (6) Netzbetreiber, deren Kosten nicht festgestellt wurden, können binnen drei Monaten nach In-Kraft-Treten der jeweiligen Systemnutzungsentgelte-Verordnung einen Antrag auf Kostenfeststellung für die zur Festsetzung der Systemnutzungsentgelte herangezogene Kostenperiode stellen. Stellt ein Netzbetreiber einen Antrag auf Kostenfeststellung, sind die Kosten sämtlicher Netzbetreiber des Netzbereichs für diese Kostenperiode von Amts wegen festzustellen. Die festgestellten Kosten sind bei der Festsetzung der Systemnutzungsentgelte und der Ausgleichszahlungen für die nächste Entgeltperiode im betroffenen Netzbereich zu berücksichtigen.
-(7) Die Ansprüche und Verpflichtungen, die vom Regulierungskonto erfasst werden und Verpflichtungen, die die Netzverlustenergiebeschaffung und die Beschaffung der Sekundärregelung betreffen, sind im Rahmen des Jahresabschlusses zu aktivieren oder zu passivieren. Die Bewertung der Posten richten sich nach den geltenden Rechnungslegungsvorschriften.
+(7) Die Ansprüche und Verpflichtungen, die vom Regulierungskonto erfasst werden, und Ansprüche und Verpflichtungen, die die Netzverlustenergiebeschaffung und die Beschaffung der Sekundärregelung betreffen, sind im Rahmen des Jahresabschlusses zu aktivieren oder zu passivieren. Die Bewertung der Posten richtet sich nach den geltenden Rechnungslegungsvorschriften.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40123959","since":"2011-03-03"} -->
@@ -873,13 +877,13 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 (4) Die zur Verrechnung des Systemdienstleistungsentgelts notwendigen Daten sind von den zur Zahlung verpflichteten Erzeugern dem Regelzonenführer jährlich bekannt zu geben.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40123965","since":"2011-03-03"} -->
+<!-- {"label":"§ 57","id":"NOR40154976","since":"2013-08-07"} -->
 
 **Entgelt für Messleistungen**
 § 57. (1) Durch das vom Netzbenutzer zu entrichtende Entgelt für Messleistungen werden dem Netzbetreiber jene direkt zuordenbaren Kosten abgegolten, die mit der Errichtung und dem Betrieb von Zähleinrichtungen einschließlich notwendiger Wandler, der Eichung und der Datenauslesung verbunden sind.
 (2) Die festgesetzten Entgelte für Messleistungen sind Höchstpreise und gelten für die jeweils eingesetzte Art der Messung. Das Entgelt für Messleistungen ist regelmäßig sowie grundsätzlich aufwandsorientiert zu verrechnen. Soweit Messeinrichtungen von den Netzbenutzern selbst beigestellt werden, ist es entsprechend zu vermindern.
 (3) Das Entgelt für Messleistungen ist auf einen Zeitraum von einem Monat zu beziehen und ist im Zuge von nicht monatlich erfolgenden Abrechnungen tageweise zu aliquotieren.
-(4) Eine Ab- bzw. Auslesung der Zähleinrichtung hat – mit Ausnahme von Lastprofilzählern, die vom Netzbetreiber jedenfalls zumindest monatlich ausgelesen werden – zumindest einmal jährlich zu erfolgen. Dabei hat mindestens alle drei Jahre eine Ab- bzw. Auslesung durch den Netzbetreiber selbst zu erfolgen. Werden die Ablesung und die Übermittlung der Messdaten durch den Netzbenutzer erledigt, so ist der Netzbetreiber zur Durchführung einer Plausibilitätskontrolle der übermittelten Daten verpflichtet. Eine rechnerische Ermittlung der Messwerte ist nur in jenen Fällen zulässig, in denen der Netzbenutzer von der ihm angebotenen Möglichkeit zur Selbstablesung und Übermittlung der Daten an den Netzbetreiber keinen Gebrauch gemacht hat und ein Ableseversuch durch den Netzbetreiber, aus einem Grund, der dem Verantwortungsbereich des Netzbenutzers zuzuordnen ist, erfolglos blieb.
+(4) Eine Ab- bzw. Auslesung der Zähleinrichtung hat – mit Ausnahme von Lastprofilzählern, die vom Netzbetreiber jedenfalls zumindest monatlich ausgelesen werden, sowie intelligenten Messgeräten, die gemäß § 84 Abs. 1 ausgelesen werden, – zumindest einmal jährlich zu erfolgen. Dabei hat mindestens alle drei Jahre eine Ab- bzw. Auslesung durch den Netzbetreiber selbst zu erfolgen. Werden die Ablesung und die Übermittlung der Messdaten durch den Netzbenutzer erledigt, so ist der Netzbetreiber zur Durchführung einer Plausibilitätskontrolle der übermittelten Daten verpflichtet. Eine rechnerische Ermittlung der Messwerte ist nur in jenen Fällen zulässig, in denen der Netzbenutzer von der ihm angebotenen Möglichkeit zur Selbstablesung und Übermittlung der Daten an den Netzbetreiber keinen Gebrauch gemacht hat und ein Ableseversuch durch den Netzbetreiber, aus einem Grund, der dem Verantwortungsbereich des Netzbenutzers zuzuordnen ist, erfolglos blieb.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40123966","since":"2011-03-03"} -->
@@ -888,7 +892,7 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 § 58. Die Netzbetreiber sind berechtigt, Netzbenutzern für die Erbringung sonstiger Leistungen, die nicht durch die Entgelte gemäß § 51 Abs. 2 Z 1 bis 6 und 8 abgegolten sind, und vom Netzbenutzer unmittelbar verursacht werden, ein gesondertes Entgelt zu verrechnen. Die Entgelte für sonstige Leistungen sind von der Regulierungsbehörde durch Verordnung in angemessener Höhe festzulegen, wobei über die in Abs. 1 festgelegten Grundsätze hinausgehend auf die soziale Verträglichkeit Bedacht zu nehmen ist. Entgelte für sonstige Leistungen sind insbesondere für Mahnspesen, sowie die vom Netzbenutzer veranlassten Änderungen der Messeinrichtung festzusetzen. Das für die Abschaltung gemäß § 82 Abs. 3 und Wiederherstellung des Netzzuganges zu entrichtende Entgelt darf insgesamt 30 Euro nicht übersteigen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40124078","since":"2013-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR40155015","since":"2013-08-07"} -->
 
 **3. Hauptstück**
 **Grundsätze der Kosten- und Mengenermittlung**
@@ -906,6 +910,7 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 - 5. für Landesabgaben zur Nutzung öffentlichen Grundes (Gebrauchsabgabe);
 - 6. aufgrund gesetzlicher Vorschriften im Zuge von Ausgliederungen, welche dem Grunde nach zum Zeitpunkt der Vollliberalisierung des Elektrizitätsmarktes mit 1. Oktober 2001 bestanden haben. Die näheren Kostenarten sind spätestens nach Ablauf von 3 Monaten ab Inkrafttreten dieses Gesetzes durch eine Verordnung der Regulierungskommission festzulegen.
 (7) Die Kosten für die Bestimmung der Netzverlust- und Netznutzungsentgelte sind bezogen auf die jeweiligen Netzebenen auf Basis der festgestellten Gesamtkosten abzüglich vereinnahmter Messentgelte, Entgelte für sonstige Leistungen sowie der anteiligen Auflösung von passivierten Netzbereitstellungs- und Netzzutrittsentgelten sowie unter angemessener Berücksichtigung etwaiger Erlöse aus grenzüberschreitenden Transporten zu ermitteln. Die festgestellten Gesamtkosten sind um vereinnahmte Förderungen und Beihilfen zu reduzieren.
+(8) Sofern die angewandte Regulierungssystematik für ein- oder mehrjährige Regulierungsperioden gemäß Abs. 1 bis Abs. 6 einen Zeitverzug in der Abgeltung durch die Systemnutzungsentgelte bewirkt, können entsprechende Differenzbeträge im Rahmen des Jahresabschlusses aktiviert werden bzw. sind diese im Rahmen des Jahresabschlusses als Rückstellung zu passivieren. Die Bewertung der Posten richtet sich nach den geltenden Rechnungslegungsvorschriften.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40123968","since":"2011-03-03"} -->
@@ -1027,49 +1032,55 @@ Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 70 Ab
 § 70. (Grundsatzbestimmung) Die Ausführungsgesetze haben die Möglichkeit zur Errichtung und zum Betrieb von Direktleitungen vorzusehen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40123979","since":"2011-03-03"} -->
+<!-- {"label":"§ 71","id":"NOR40154978","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **8. Teil**
-**KWK-Anlagen**
-**Kriterien für den Wirkungsgrad der KWK**
+**Nachweise für Strom aus fossilen Energiequellen**
+**Besondere Bestimmungen über Nachweise für Strom aus hocheffizienter KWK**
 § 71. (Grundsatzbestimmung) (1) Zur Bestimmung der Effizienz der KWK nach Anlage IV können die Ausführungsgesetze die Behörde ermächtigen, Wirkungsgrad-Referenzwerte für die getrennte Erzeugung von Strom und Wärme festzulegen. Diese Wirkungsgrad-Referenzwerte haben aus einer Matrix von Werten, aufgeschlüsselt nach relevanten Faktoren wie Baujahr und Brennstofftypen zu bestehen, und müssen sich auf eine ausführlich dokumentierte Analyse stützen, bei der unter anderem die Betriebsdaten bei realen Betriebsbedingungen, der grenzüberschreitende Stromhandel, der Energieträgermix, die klimatischen Bedingungen und die angewandten KWK-Technologien gemäß den Grundsätzen in Anlage IV zu berücksichtigen sind.
 (2) Bei der Bestimmung der Wirkungsgrad-Referenzwerte gemäß Abs. 1 sind die von der Europäischen Kommission gemäß Art. 4 der KWK-Richtlinie in der Entscheidung 2007/74/EG festgelegten harmonisierten Wirkungsgrad-Referenzwerte zu berücksichtigen.
+(3) Die Landesregierung hat auf Grundlage der harmonisierten Wirkungsgrad-Referenzwerte gemäß Abs. 2 auf Antrag mit Bescheid jene KWK-Anlagen zu benennen, für die vom Netzbetreiber, an dessen Netz die Anlage angeschlossen ist, Nachweise für Strom aus hocheffizienter Kraft-Wärme-Kopplung gemäß § 7 Abs. 1 Z 27, entsprechend der Menge an erzeugter Energie aus hocheffizienter KWK gemäß Anlage III und gemäß der Entscheidung 2008/952/EG der Europäischen Kommission, auf Basis der Vorgaben gemäß § 72 Abs. 2 ausgestellt werden dürfen. Die erfolgten Benennungen von Anlagen sind der Regulierungsbehörde unverzüglich mitzuteilen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40123980","since":"2011-03-03"} -->
+<!-- {"label":"§ 72","id":"NOR40154979","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
-**Herkunftsnachweis für Strom aus hocheffizienter KWK**
-§ 72. (Grundsatzbestimmung) (1) Die Landesregierung hat auf Grundlage der harmonisierten Wirkungsgrad-Referenzwerte gemäß § 71 Abs. 2 auf Antrag mit Bescheid jene KWK-Anlagen zu benennen, für die vom Netzbetreiber, an dessen Netz die Anlage angeschlossen ist, Herkunftsnachweise für Strom aus hocheffizienter Kraft-Wärme-Kopplung gemäß § 7 Abs. 1 Z 27 ausgestellt werden dürfen. Die erfolgten Benennungen von Anlagen sind der Regulierungsbehörde unverzüglich mitzuteilen.
-(2) Der vom Netzbetreiber gemäß Abs. 1 ausgestellte Herkunftsnachweis hat zu umfassen:
-- 1. die Menge an erzeugter Energie aus hocheffizienter KWK gemäß Anlage III und gemäß der Entscheidung 2008/952/EG der Europäischen Kommission;
+**Nachweis für Strom aus fossilen Energiequellen**
+§ 72. (1) Die Netzbetreiber, an deren Netzen Einspeiser von Strom aus fossilen Energiequellen von mehr als 100 kW Engpassleistung angeschlossen sind, haben über die aus diesen Anlagen in ihr Netz eingespeisten Mengen an elektrischer Energie dem Anlagenbetreiber durch Eingabe der in das öffentliche Netz eingespeisten Nettostromerzeugungsmengen in der automationsunterstützten Registerdatenbank für Nachweise bzw. Herkunftsnachweise gemäß § 71 auszustellen. Alle Einspeiser, für deren Anlage kein Bescheid gemäß § 71 Abs. 3 erlassen wurde, haben zu diesem Zweck eine Zertifizierung ihrer Anlage vorzunehmen. Die Zertifizierung ist von einer nach dem Akkreditierungsgesetz zugelassenen Überwachungs-, Prüf- oder Zertifizierungsstelle vorzunehmen. § 3 Akkreditierungsgesetz gilt sinngemäß.
+(2) Der vom Netzbetreiber gemäß Abs. 1 ausgestellte Nachweis hat zu umfassen:
+- 1. die Menge an erzeugter Energie;
 - 2. die Bezeichnung, Art und Engpassleistung der Erzeugungsanlage;
 - 3. den Zeitraum und den Ort der Erzeugung;
 - 4. die eingesetzten Primärenergieträger;
-- 5. den unteren Heizwert des Primärenergieträgers;
-- 6. die Nutzung der zusammen mit dem Strom erzeugten Wärme;
-- 7. die Primärenergieeinsparungen, die gemäß Anlage IV auf der Grundlage der in § 71 Abs. 2 genannten, von der Europäischen Kommission festgelegten harmonisierten Wirkungsgrad-Referenzwerte berechnet worden sind;
-- 8. das Datum der Inbetriebnahme der Anlage;
-- 9. genaue Angaben über erhaltene Förderungen und die Art der Förderregelung;
-- 10. die Bezeichnung der ausstellenden Behörde und des ausstellenden Staates;
-- 11. das Ausstellungsdatum des Herkunftsnachweises.
-(3) Die Landesregierung hat die Ausstellung der Herkunftsnachweise regelmäßig zu überwachen.
-(4) Mit der Ausstellung von Herkunftsnachweisen ist kein Recht auf Inanspruchnahme von Fördermechanismen verbunden.
+- 5. das Datum der Inbetriebnahme der Anlage;
+- 6. die Bezeichnung der ausstellenden Behörde und des ausstellenden Staates;
+- 7. das Ausstellungsdatum und eine eindeutige Kennnummer.
+(3) Zusätzlich zu den Angaben des Abs. 2 haben Nachweise gemäß § 71 Abs. 3 folgende Informationen zu enthalten:
+- 1. den unteren Heizwert des Primärenergieträgers;
+- 2. die Nutzung der zusammen mit dem Strom erzeugten Wärme;
+- 3. die Primärenergieeinsparungen, die gemäß Anlage IV auf der Grundlage der in § 71 Abs. 2 genannten, von der Europäischen Kommission festgelegten harmonisierten Wirkungsgrad-Referenzwerte berechnet worden sind;
+- 4. genaue Angaben über allenfalls erhaltene Förderungen und die Art der Förderregelung.
+(4) Für die Überwachung der Ausstellung, der Übertragung und der Entwertung der Nachweise wird die E-Control als zuständige Stelle benannt. Dies hat mittels automationsunterstützter Registerdatenbank zu erfolgen.
+(5) Ein Nachweis muss spätestens in dem der Erzeugung der entsprechenden Energieeinheit folgenden Kalenderjahr verwendet werden. Ein Nachweis ist nach seiner Verwendung zu entwerten.
+(6) Für jede Einheit erzeugte Energie darf nur ein Nachweis ausgestellt werden. Ein Nachweis gilt standardmäßig für 1 MWh, wobei eine Untergliederung bis zur dritten Nachkommastelle zulässig ist. Mit der Ausstellung von Nachweisen ist kein Recht auf Inanspruchnahme von Fördermechanismen verbunden.
+(7) Bei automationsunterstützter Ausstellung der Nachweise ist monatlich eine Bescheinigung auf Basis des ersten Clearings auszustellen und an die Einspeiser zu übermitteln.
+(8) Die Einspeiser haften für die Richtigkeit ihrer Angaben über die eingesetzten Energieträger.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40123981","since":"2011-03-03"} -->
+<!-- {"label":"§ 73","id":"NOR40154980","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
-**Anerkennung von Herkunftsnachweisen aus anderen Staaten**
-§ 73. (Grundsatzbestimmung) (1) Herkunftsnachweise für Strom aus hocheffizienter Kraft-Wärme-Kopplung aus Anlagen mit Standort in einem anderen EU-Mitgliedstaat oder EWR-Vertragstaat gelten als Herkunftsnachweis im Sinne dieses Gesetzes, wenn sie zumindest den Anforderungen des Art. 5 Abs. 5 der Richtlinie 2004/8/EG entsprechen.
-(2) Im Zweifelsfall hat die Landesregierung über Antrag oder von Amts wegen mit Bescheid festzustellen, ob die Voraussetzungen für die Anerkennung vorliegen.
+**Anerkennung von Nachweisen aus anderen Staaten**
+§ 73. (1) (Grundsatzbestimmung) Nachweise für Strom aus hocheffizienter Kraft-Wärme-Kopplung aus Anlagen mit Standort in einem anderen EU-Mitgliedstaat oder EWR-Vertragsstaat gelten als Herkunftsnachweis im Sinne dieses Gesetzes, wenn sie zumindest den Anforderungen des Art. 5 Abs. 5 der Richtlinie 2004/8/EG entsprechen. Im Zweifelsfall hat die Landesregierung über Antrag oder von Amts wegen mit Bescheid festzustellen, ob die Voraussetzungen für die Anerkennung vorliegen.
+(2) Nachweise aus Anlagen mit Standort in einem anderen EU-Mitgliedstaat, einem EWR-Vertragsstaat oder in einem Drittstaat gelten als Nachweise im Sinne dieses Bundesgesetzes, wenn sie zumindest den Anforderungen des § 72 Abs. 2 und 3 entsprechen. Im Zweifelsfalle hat die E-Control über Antrag oder von Amts wegen mit Bescheid festzustellen, ob die Voraussetzungen für die Anerkennung vorliegen. Sie kann durch Verordnung Staaten benennen, in denen Nachweise für Strom aus fossilen Energiequellen die Voraussetzungen gemäß Satz 1 erfüllen.
+(3) Betreffend die Anerkennung von Nachweisen für die Zwecke der Stromkennzeichnung sind die Bedingungen in der Verordnung gemäß § 79 Abs. 11 ElWOG 2010 festzulegen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40123982","since":"2011-03-03"} -->
+<!-- {"label":"§ 74","id":"NOR40154981","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Berichtswesen**
 § 74. (Grundsatzbestimmung) (1) Die Landesregierungen haben dem Bundesminister für Wirtschaft, Familie und Jugend jährlich vorzulegen:
 - 1. eine im Einklang mit der in Anlage III und der Entscheidung 2008/952/EG der Europäischen Kommission dargelegten Methode erstellte Statistik über die nationale Erzeugung von Strom und Wärme aus KWK und
 - 2. eine Statistik über die KWK-Kapazitäten sowie die für KWK eingesetzten Brennstoffe.
-(2) Die Landesregierungen haben dem Bundesminister für Wirtschaft, Familie und Jugend jährlich einen Bericht über ihre Überwachungstätigkeit gemäß § 72 Abs. 3 vorzulegen. Der Bericht hat insbesondere jene Maßnahmen, die ergriffen wurden, um die Zuverlässigkeit des Nachweissystems zu gewährleisten, zu enthalten.
+(2) Die Landesregierungen haben dem Bundesminister für Wirtschaft, Familie und Jugend jährlich einen Bericht über ihre Tätigkeit gemäß § 71 vorzulegen. Der Bericht hat insbesondere jene Maßnahmen, die ergriffen wurden, um die Zuverlässigkeit des Nachweissystems zu gewährleisten, zu enthalten.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40123983","since":"2011-03-03"} -->
@@ -1081,32 +1092,51 @@ Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 70 Ab
 (2) Elektrizitätsunternehmen können den Netzzugang im Namen ihrer Kunden begehren.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40123984","since":"2011-03-03"} -->
+<!-- {"label":"§ 76","id":"NOR40154982","since":"2013-08-07"} -->
 
-**Wechsel des Lieferanten oder der Bilanzgruppe**
-§ 76. (1) Die Dauer des für den Wechsel des Lieferanten und der Bilanzgruppe maßgeblichen Verfahrens darf, unbeschadet bestehender zivilrechtlicher Verpflichtungen, drei Wochen, gerechnet ab Kenntnisnahme des Lieferantenwechsels durch den Netzbetreiber, nicht übersteigen. Die Regulierungsbehörde ist ermächtigt, das für den Wechsel des Lieferanten und der Bilanzgruppe sowie das für die Neuanmeldung von Endverbrauchern maßgebliche Verfahren durch Verordnung näher zu regeln. Bei der Ausgestaltung der Verfahren ist insbesondere auf die im Zusammenhang mit einem Wechsel vom Netzbetreiber zu treffenden technischen und organisatorischen Vorkehrungen, die Vereinbarkeit der Fristen und Termine mit der Bilanzierung nach dem Bilanzgruppensystem, die Gewährleistung der Versorgungssicherheit sowie die Durchsetzung des Kundenwillens zu achten.
-(2) Der Lieferantenwechsel ist für den Endverbraucher mit keinen gesonderten Kosten verbunden.
-(3) Der Netzbetreiber hat die durch die Regulierungsbehörde mit Verordnung festzulegenden, für den Datenabgleich in den in Abs. 1 genannten Verfahren notwendigen Daten, insbesondere Name, Adresse und Zählpunktbezeichnung, über eine durch die Verrechnungsstelle zu betreibende Plattform dezentral in nicht diskriminierender Weise sämtlichen Lieferanten und Bilanzgruppenverantwortlichen in standardisierter, elektronisch strukturierter Form auf Anfrage zur Verfügung zu stellen. Der Betrieb der Plattform hat unter Wahrung des Datenschutzes zu erfolgen; die unerlaubte Weitergabe der Daten unterliegt der Sanktion gemäß § 108. Die Regulierungsbehörde ist weiters ermächtigt, die Form der Datenübermittlung vom Netzbetreiber über die durch die Verrechnungsstelle betriebene Plattform an Lieferanten und Bilanzgruppenverantwortliche durch Verordnung näher zu regeln.
-(4) Die ordentliche Kündigung von Haushalten oder Kleinunternehmen gegenüber dem Lieferanten ist unter Einhaltung einer Frist von zwei Wochen möglich. Sind Bindungsfristen vertraglich vereinbart, so ist die ordentliche Kündigung zum Ende des ersten Vertragsjahres und in weiterer Folge zum Ende des jeweiligen Monatsletzten möglich. Die ordentliche Kündigung des Lieferanten gegenüber Haushalten oder Kleinunternehmen kann nur unter Einhaltung einer Frist von minimal acht Wochen erfolgen.
+**Verfahren für Wechsel, Anmeldung, Abmeldung und Widerspruch**
+§ 76. (1) Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmen können Verträge mit ihrem Lieferanten unter Einhaltung einer Frist von zwei Wochen kündigen, ohne einen gesonderten Kündigungstermin einhalten zu müssen. Lieferanten können Verträge mit Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmen nur unter Einhaltung einer Frist von zumindest acht Wochen kündigen. Sind Bindungsfristen vertraglich vereinbart, so ist die ordentliche Kündigung spätestens zum Ende des ersten Vertragsjahres und in weiterer Folge für Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmen unter Einhaltung einer Frist von zwei Wochen sowie für Lieferanten unter Einhaltung einer Frist von zumindest acht Wochen möglich.
+(2) Die Dauer des für den Lieferantenwechsel maßgeblichen Verfahrens darf, unbeschadet weiterer bestehender zivilrechtlicher Verpflichtungen, höchstens drei Wochen, gerechnet ab Kenntnisnahme des Lieferantenwechsels durch den Netzbetreiber, in Anspruch nehmen. Bei der Ausgestaltung des Verfahrens ist insbesondere auf die im Zusammenhang mit einem Wechsel vom Netzbetreiber zu treffenden technischen und organisatorischen Vorkehrungen, die Vereinbarkeit der Fristen und Termine mit der Bilanzierung nach dem Bilanzgruppensystem, die Gewährleistung der Versorgungssicherheit sowie die Durchsetzung des Kundenwillens zu achten. Der Lieferantenwechsel ist für den Endverbraucher mit keinen gesonderten Kosten verbunden.
+(3) Endverbraucher ohne Lastprofilzähler können für die Einleitung und Durchführung des Wechsels relevante Willenserklärungen gegenüber Lieferanten elektronisch über von diesen anzubietende Websites zu jeder Zeit formfrei vornehmen. Wird ein Lieferant durch den Endverbraucher zur Abgabe von Willenserklärungen bevollmächtigt, so ist die Bevollmächtigung Netzbetreibern und anderen Lieferanten glaubhaft zu machen. Der Netzbetreiber hat den Endverbraucher unverzüglich über die Einleitung des Wechselprozesses in Kenntnis zu setzen. Die Lieferanten haben benutzerfreundliche Vorkehrungen zu treffen, welche die Identifikation und Authentizität des Endverbrauchers sicherstellen. Die Regulierungsbehörde hat im Rahmen des Tarifkalkulators (§ 22 E-ControlG) durch Setzung von Hyperlinks eine Auffindung der Websites der Lieferanten zu ermöglichen. Die Lieferanten haben die hiefür erforderlichen, aktuellen Informationen der Regulierungsbehörde unaufgefordert zur Verfügung zu stellen.
+(4) Sämtliche für die Vornahme des Wechsels, der Neuanmeldung, der Abmeldung und des Widerspruchs erforderlichen Prozesse werden elektronisch im Wege der von der Verrechnungsstelle zu betreibenden Plattform durchgeführt. Dies gilt insbesondere für die Endverbraucheridentifikation, die Bindungs- und Kündigungsabfrage sowie die Datenaktualisierung und Verbrauchsdatenübermittlung. Netzbetreiber und Lieferanten haben ausschließlich die für die genannten Verfahren notwendigen Daten, nämlich bei der Endverbraucheridentifikation Name, Adresse, Zählpunktbezeichnung, Lastprofiltyp, Zählertyp, bestehender Lieferant, sowie bei der Bindungs- und Kündigungsfristenabfrage Kündigungsfristen, Kündigungstermine sowie Bindungsfristen über die durch die Verrechnungsstelle zu betreibende Plattform dezentral in nicht diskriminierender Weise sämtlichen bevollmächtigten Lieferanten in standardisierter, elektronisch strukturierter Form auf Anfrage zur Verfügung zu stellen. Netzbetreiber und Lieferanten sind ebenfalls verpflichtet, sich an diese Plattform anzubinden. Lieferanten dürfen keine in diesem Absatz genannten Prozesse ohne Willenserklärung eines Endverbrauchers einleiten.
+(5) Das für die Plattform (Abs. 4) eingesetzte Datenkommunikationsverfahren (Kommunikationsprotokoll) ist nach dem Stand der Technik methodisch zu entwickeln und unabhängig zu überprüfen. Die Verrechnungsstelle hat insbesondere Vorkehrungen zu treffen, welche die Identifizierung und Authentifizierung der anfragenden neuen Netzbetreiber und Lieferanten sicherstellen.
+(6) Die Verrechnungsstelle sowie die Netzbetreiber und Lieferanten haben jede über die Plattform nach Abs. 4 durchgeführte Anfrage und Auskunftserteilung betreffend Endverbraucherdaten revisionssicher zu protokollieren. Diese Protokollierung hat auf Seiten der Verrechnungsstelle die Vornahme sämtlicher über die Wechselplattform vorzunehmender Verfahrensschritte, insbesondere die Dauer der Verfahrensschritte, die Inanspruchnahme der für die Verfahrensschritte vorgesehenen Fristen für eine etwaige Vollmachtsprüfung, die Zugriffe durch authentifizierte Personen sowie die Verfügbarkeit der Schnittstellen der IT-Systeme der Lieferanten und Netzbetreiber mit der Plattform zu umfassen. Netzbetreiber und Lieferanten haben Datum und Uhrzeit der Anfrage und Auskunftserteilung, die anfragende und auskunftserteilende Stelle sowie den Zweck der Anfrage bzw. Auskunftserteilung zu erfassen. Lieferanten haben zusätzlich Angaben zur Identifizierung des betroffenen Endverbrauchers sowie eine eindeutige Kennung, welche eine Identifizierung der Person ermöglicht, die eine Anfrage nach Abs. 4 durchgeführt oder veranlasst hat, zu erfassen. Sämtliche Protokolldaten sind drei Jahre ab Entstehung aufzubewahren und dürfen ausschließlich zu Zwecken der Kontrolle der Rechtmäßigkeit einer Anfrage, zur Auskunftserteilung und zu Zwecken des Verwaltungsstrafrechts sowie des § 24 und § 26 E-Control-Gesetz verwendet werden. Die Verrechnungsstelle hat bei Verdacht missbräuchlicher Anfragen sowie davon unabhängig in regelmäßigen Abständen stichprobenartige Überprüfungen der getätigten Anfragen auf ihre Rechtmäßigkeit durchzuführen. Über die Ergebnisse dieser Prüfung hat sie alle zwei Jahre einen Bericht an die Regulierungsbehörde zu legen; diese hat den Bericht in anonymisierter Form zu veröffentlichen.
+(7) Die Regulierungsbehörde ist ermächtigt, sämtliche für den Lieferantenwechsel sowie die für die Neuanmeldung und die Abmeldung von Endverbrauchern maßgeblichen Verfahren durch Verordnung näher zu regeln. Die Regulierungsbehörde ist weiters ermächtigt, die Art und den Umfang der in Abs. 4 genannten Daten und die zur Erfüllung der genannten Zielsetzungen darüber hinausgehend erforderlichen weiteren Datenarten durch Verordnung zu regeln. Ebenso ist die Regulierungsbehörde ermächtigt, Mindestsicherheitsstandards für die Form der Datenübermittlung (Abs. 4 und 5) von Netzbetreibern und Lieferanten über die durch die Verrechnungsstelle betriebene Plattform sowie Einzelheiten der erforderlichen Datensicherheitsmaßnahmen, insbesondere der Protokollierung, durch Verordnung näher zu regeln. Die Regulierungsbehörde ist weiters ermächtigt, bestimmte Prozesse von der gemäß Abs. 4 erster und zweiter Satz vorgesehenen verpflichtenden, im Wege der von der Verrechnungsstelle zu betreibenden Plattform erfolgenden elektronischen Durchführung auszunehmen, wenn ihr die für eine einfachere und kosteneffizientere Abwicklung erforderlich scheint.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40123985","since":"2011-03-03"} -->
+<!-- {"label":"§ 77","id":"NOR40154983","since":"2013-08-07"} -->
 
-**Versorger letzter Instanz**
-§ 77. (Grundsatzbestimmung) (1) Stromhändler und sonstige Lieferanten, zu deren Tätigkeitsbereich die Versorgung von Haushaltskunden zählt, haben ihren Allgemeinen Tarif für die Versorgung in letzter Instanz von Haushaltskunden in geeigneter Weise (zB Internet) zu veröffentlichen. Sie sind verpflichtet, zu ihren geltenden Allgemeinen Geschäftsbedingungen und zu diesem Tarif Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmen, die sich ihnen gegenüber auf die Grundversorgung berufen, mit elektrischer Energie zu beliefern (Pflicht zur Grundversorgung). Die Ausführungsgesetze haben nähere Bestimmungen über die Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG für die Versorgung letzter Instanz vorzusehen.
+**Grundversorgung**
+§ 77. (Grundsatzbestimmung) (1) Stromhändler und sonstige Lieferanten, zu deren Tätigkeitsbereich die Versorgung von Haushaltskunden zählt, haben ihren Allgemeinen Tarif für die Grundversorgung von Haushaltskunden in geeigneter Weise (zB Internet) zu veröffentlichen. Sie sind verpflichtet, zu ihren geltenden Allgemeinen Geschäftsbedingungen und zu diesem Tarif Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmen, die sich ihnen gegenüber auf die Grundversorgung berufen, mit elektrischer Energie zu beliefern (Pflicht zur Grundversorgung). Die Ausführungsgesetze haben nähere Bestimmungen über die Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG für die Grundversorgung vorzusehen.
 (2) Der Allgemeine Tarif der Grundversorgung für Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG darf nicht höher sein als jener Tarif, zu dem die größte Anzahl ihrer Kunden, die Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG sind, versorgt werden. Der Allgemeine Tarif der Grundversorgung für Unternehmer im Sinne des § 1 Abs. 1 Z 1 KSchG darf nicht höher sein als jener Tarif, der gegenüber vergleichbaren Kundengruppen Anwendung findet. Dem Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG der sich auf die Grundversorgung beruft, darf im Zusammenhang mit der Aufnahme der Belieferung keine Sicherheitsleistung oder Vorauszahlung abverlangt werden, welche die Höhe einer Teilbetragszahlung für einen Monat übersteigt.
 (3) Gerät der Verbraucher während sechs Monaten nicht in weiteren Zahlungsverzug, so ist ihm die Sicherheitsleistung rückzuerstatten und von einer Vorauszahlung abzusehen, solange nicht erneut ein Zahlungsverzug eintritt.
+(4) Bei Berufung von Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmen auf die Pflicht zur Grundversorgung sind Netzbetreiber, unbeschadet bis zu diesem Zeitpunkt vorhandener Zahlungsrückstände, zur Netzdienstleistung verpflichtet. Verbrauchern darf im Zusammenhang mit dieser Netzdienstleistung keine Sicherheitsleistung oder Vorauszahlung abverlangt werden, welche die Höhe einer Teilbetragszahlung für einen Monat übersteigt. Abs. 3 gilt sinngemäß. Im Falle eines nach Berufung auf die Pflicht zur Grundversorgung erfolgenden erneuten Zahlungsverzuges, sind Netzbetreiber bis zur Bezahlung dieser ausstehenden Beträge zur physischen Trennung der Netzverbindung berechtigt, es sei denn der Kunde verpflichtet sich zur Vorausverrechnung mittels Prepaymentzahlung für künftige Netznutzung und Lieferung. § 82 Abs. 3 gilt im Falle des erneuten Zahlungsverzugs sinngemäß. Die Verpflichtung der Prepaymentzahlung besteht nicht für Kleinunternehmen mit einem Lastprofilzähler.
+(5) Eine im Rahmen der Grundversorgung eingerichtete Prepaymentfunktion ist auf Kundenwunsch zu deaktivieren, wenn der Endverbraucher seine im Rahmen der Grundversorgung angefallenen Zahlungsrückstände beim Lieferanten und Netzbetreiber beglichen hat oder wenn ein sonstiges schuldbefreiendes Ereignis eingetreten ist.
+
+## § 77a
+<!-- {"label":"§ 77a","id":"NOR40155006","since":"2013-08-07"} -->
+
+**Ersatzversorgung mit Energie**
+§ 77a. (1) Kündigt eine Verrechnungsstelle den Vertrag mit dem Bilanzgruppenverantwortlichen oder löst das Vertragsverhältnis mit sofortiger Wirkung auf, hat der Bilanzgruppenkoordinator das Ende des Vertragsverhältnis und den Zeitpunkt der Vertragsbeendigung der Regulierungsbehörde und den Netzbetreibern mitzuteilen, in deren Netz sich betroffene Zählpunkte befinden. Das gilt sinngemäß auch für eine Beendigung des Vertragsverhältnisses zwischen dem Lieferanten und dem Bilanzgruppenverantwortlichen, wobei in diesem Fall der Bilanzgruppenverantwortliche die Verständigungen durchzuführen hat.
+(2) Für jeden Netzbereich, in dem der betroffene Lieferant Kunden hat, hat die Regulierungsbehörde mit Losentscheid zu bestimmen, welchem Lieferanten die in der Bilanzgruppe verbleibenden Zählpunkte zuzuordnen sind. Der jeweilige Netzbetreiber ist zur Mitwirkung verpflichtet, insbesondere hat er der Regulierungsbehörde umgehend mitzuteilen, welche Lieferanten im Netzbereich tätig sind. Der Losentscheid ist zwischen allen verbleibenden Lieferanten vorzunehmen, die im jeweiligen Netzbereich Kunden versorgen. Sollte ein Lieferant mitteilen, dass er die betroffenen Kunden nicht versorgen möchte, ist der Losentscheid zu wiederholen. Eine Ablehnung der Versorgung nur hinsichtlich eines Teiles der Kunden ist unzulässig.
+(3) Die betroffenen Kunden sind vom neuen Lieferanten zu informieren. Die Netzbetreiber haben dem neuen Lieferanten die Daten, die bei einem Lieferantenwechsel zu übermitteln sind, elektronisch zu übermitteln.
+(4) Bis zum Beginn der Wirksamkeit der Ersatzversorgung sind allfällige Ausgleichsenergiemengen, die sich aus der fehlenden Energieaufbringung des Lieferanten ergeben, aus den beim Bilanzgruppenkoordinator erliegenden individuellen Sicherheiten zu befriedigen. Wenn diese nicht ausreichen, sind die entstehenden Aufwendungen in die Ausgleichsenergieverrechnung über ein Jahr verteilt einzupreisen.
+(5) Der neue Lieferant hat die zugeordneten Kunden zu angemessenen Preisen zu versorgen, wobei Haushaltskunden nicht zu höheren Preisen versorgt werden dürfen als die Kunden, die zu den Haushaltstarifen des jeweiligen Lieferanten versorgt werden.
+(6) Wird über einen Zählpunkt eingespeist, übernimmt der neue Lieferant die eingespeiste Energie zu Marktpreisen abzüglich der aliquoten Aufwendungen für Ausgleichsenergie für die eingespeiste Energie.
+(7) Die Versorgung der zugeordneten Kunden erfolgt zu den bei der Behörde angezeigten Allgemeinen Bedingungen, soweit diese Bedingungen auf die jeweilige Kundengruppe anwendbar sind. In den Allgemeinen Bedingungen enthaltene Bindungsfristen, Fristen und Termine für eine Kündigung des Vertrages gelten nicht.
+(8) Der zugeordnete Kunde kann den Vertrag jedenfalls unter Einhaltung einer zweiwöchigen Frist kündigen. Der neue Lieferant kann den Vertrag unter Einhaltung einer achtwöchigen Frist kündigen.
+(9) Alle betroffenen Marktteilnehmer haben sich wechselseitig nach bestem Vermögen zu unterstützen, um die lückenlose Versorgung der betroffenen Kunden sicherzustellen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40123986","since":"2011-03-03"} -->
+<!-- {"label":"§ 78","id":"NOR40154984","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Ausweisung der Herkunft (Labeling)**
-§ 78. (1) Stromhändler und sonstige Lieferanten, die in Österreich Endverbraucher beliefern, sind verpflichtet, auf oder als Anhang zu ihrer Stromrechnung (Jahresabrechnung) sowie auf relevantem Informationsmaterial für Endverbraucher den Versorgermix auszuweisen, der die gesamte Stromaufbringung des Stromhändlers für Endverbraucher berücksichtigt. Diese Verpflichtung besteht auch hinsichtlich des an Endverbraucher gerichteten kennzeichnungspflichtigen Werbematerials (§ 7 Abs. 1 Z 32). Die Ausweisung hat auf Basis der gesamten vom Versorger an Endverbraucher verkauften elektrischen Energie (Versorgermix) zu erfolgen.
-(2) Stromhändler und sonstige Lieferanten, die in Österreich Endverbraucher beliefern, sind verpflichtet, auf oder als Anhang zu ihrer Stromrechnung (Jahresabrechnung) für Endverbraucher die Umweltauswirkungen, zumindest über CO2-Emissionen und radioaktiven Abfall aus der durch den Versorgermix erzeugten Elektrizität, auszuweisen. Diese Verpflichtung besteht auch hinsichtlich des an Endverbraucher gerichteten Werbematerials.
+§ 78. (1) Stromhändler und sonstige Lieferanten, die in Österreich Endverbraucher beliefern, sind verpflichtet, einmal jährlich auf oder als Anhang zu ihrer Stromrechnung sowie auf relevantem Informationsmaterial für Endverbraucher den Versorgermix auszuweisen, der die gesamte Stromaufbringung des Stromhändlers für Endverbraucher berücksichtigt. Diese Verpflichtung besteht auch hinsichtlich des an Endverbraucher gerichteten kennzeichnungspflichtigen Werbematerials (§ 7 Abs. 1 Z 32). Die Ausweisung hat auf Basis der gesamten vom Versorger an Endverbraucher verkauften elektrischen Energie (Versorgermix) zu erfolgen.
+(2) Stromhändler und sonstige Lieferanten, die in Österreich Endverbraucher beliefern, sind verpflichtet, einmal jährlich auf oder als Anhang zu ihrer Stromrechnung für Endverbraucher die Umweltauswirkungen, zumindest über CO2-Emissionen und radioaktiven Abfall aus der durch den Versorgermix erzeugten Elektrizität, auszuweisen. Diese Verpflichtung besteht auch hinsichtlich des an Endverbraucher gerichteten Werbematerials.
 (3) Die Überwachung der Richtigkeit der Angaben der Unternehmen hat durch die Regulierungsbehörde zu erfolgen. Bei unrichtigen Angaben ist der betroffene Stromhändler mit Bescheid aufzufordern, die Angaben richtig zu stellen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40123987","since":"2011-03-03"} -->
+<!-- {"label":"§ 79","id":"NOR40154985","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Besondere Bestimmungen zum Labeling**
 § 79. (1) Die Kennzeichnung gemäß § 78 hat nach einer prozentmäßigen Aufschlüsselung, auf Basis der an Endverbraucher gelieferten elektrischen Energie (kWh), der Primärenergieträger in feste oder flüssige Biomasse, Biogas, Deponie- und Klärgas, geothermische Energie, Wind- und Sonnenenergie, Wasserkraft, Erdgas, Erdöl und dessen Produkte, Kohle, Nuklearenergie sowie sonstige zu erfolgen.
@@ -1115,11 +1145,18 @@ Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 70 Ab
 (4) Die Kennzeichnung hat deutlich lesbar zu erfolgen. Andere Vermerke und Hinweise auf der Stromrechnung dürfen nicht geeignet sein, zur Verwechslung mit der Kennzeichnung zu führen.
 (5) Stromhändler haben die Grundlagen zur Kennzeichnung zu dokumentieren. In der Dokumentation muss die Aufbringung der von ihnen an Endverbraucher gelieferten Mengen, gegliedert nach den Primärenergieträgern schlüssig dargestellt werden.
 (6) Die Dokumentation muss, sofern der Stromhändler eine Gesamtabgabe an Endverbraucher von 100 GWh nicht unterschreitet, von einem Wirtschaftsprüfer oder einem allgemein beeideten und gerichtlich zertifizierten Sachverständigen aus dem Gebiet der Elektrotechnik geprüft sein. Das Ergebnis ist in übersichtlicher Form und vom Prüforgan bestätigt in einem Anhang zum Geschäftsbericht des Stromhändlers zu veröffentlichen.
-(7) Die Nachweise gemäß Abs. 6 müssen Angaben zu den Primärenergieträgern, mit denen die elektrische Energie erzeugt worden ist, zu Ort und Zeitraum der Erzeugung sowie über Namen und Anschrift des Erzeugers enthalten. Sie sind von einer nach dem Akkreditierungsgesetz zugelassenen Überwachungs-, Prüf- oder Zertifizierungsstelle zu bestätigen. § 3 des Akkreditierungsgesetzes gilt sinngemäß. Als Nachweis für Stromerzeugung aus erneuerbaren Energieträgern werden ausschließlich Herkunftsnachweise gemäß § 8 und § 9 des Ökostromgesetzes bzw. gemäß den Bestimmungen in Art. 15 der EU-Richtlinie 2009/28/EG anerkannt.
+(7) Ab 1. Jänner 2015 sind den an Endverbraucher in einem Kalenderjahr gelieferten Mengen Nachweise für Strom, der in diesem Kalenderjahr erzeugt wurde, zuzuordnen. Als Nachweise für die Dokumentation gemäß Abs. 6 können ausschließlich Nachweise, die gemäß § 10 Ökostromgesetz 2012, § 71 oder gemäß § 72 ausgestellt bzw. gemäß § 11 Ökostromgesetz 2012 oder gemäß § 73 anerkannt wurden, verwendet werden.
 (8) Das Ergebnis der Dokumentation, die spätestens vier Monate nach Ablauf des Kalender- oder Wirtschaftsjahres oder des tatsächlichen Lieferzeitraumes erstellt sein muss, ist auf die Dauer von drei Jahren zur Einsicht durch Endverbraucher am Sitz (Hauptwohnsitz) des Stromhändlers oder – liegt dieser im Ausland – am Sitz des inländischen Zustellungsbevollmächtigten bereitzuhalten.
 (9) Stromhändler haben auf Verlangen der Regulierungsbehörde innerhalb einer angemessenen Frist die Nachweise gemäß Abs. 5 bis 7 und alle notwendigen Unterlagen vorzulegen, die erforderlich sind, um die Richtigkeit der Angaben überprüfen zu können.
 (10) Stromhändler oder sonstige Lieferanten haben, sofern eine Pflicht zur Veröffentlichung von Jahresabschlüssen gemäß § 8 Abs. 1 besteht, in diesen Jahresabschlüssen den Versorgermix gemäß Abs. 3, unter Angabe der jeweilig verkauften oder abgegebenen Mengen an elektrischer Energie, anzugeben.
 (11) Die Regulierungsbehörde hat durch Verordnung nähere Bestimmungen über die Stromkennzeichnung zu erlassen. Dabei sind insbesondere der Umfang der gemäß § 78 Abs. 1 und Abs. 2 bestehenden Verpflichtungen sowie die Vorgaben für Ausgestaltung der Nachweise zu den verschiedenen Primärenergieträgern und der Stromkennzeichnung gemäß dieser Rechtsvorschrift näher zu bestimmen.
+
+## § 79a
+<!-- {"label":"§ 79a","id":"NOR40155007","since":"2013-08-07"} -->
+
+**Verpflichtende Stromkennzeichnung**
+§ 79a. (1) Lieferanten, die in Österreich Endverbraucher beliefern, sind verpflichtet, die gesamte an ihre Kunden zum Zwecke des Endverbrauchs gelieferten Strommengen mit Nachweisen zu belegen, wobei Lieferungen von elektrischer Energie an Kunden, die keine Haushaltskunden sind, ab 1. Jänner 2015 vollständig mit Nachweisen zu belegen sind.
+(2) In Abweichung von Abs. 1, § 78 und § 79 gilt, dass für jene Strommengen, die an Pumpspeicherkraftwerke geliefert werden, Nachweise durch den Stromhändler bzw. sonstigen Lieferanten dem Betreiber dieser Kraftwerke in der automationsunterstützten Registerdatenbank zu übertragen sind. Dabei sind im Verhältnis zur Herkunft des Stroms 25% der Nachweise zu löschen. Die Pumpspeicherkraftwerke haben bei der Erzeugung der elektrischen Energie die abgenommenen Strommengen durch den Stromhändler bzw. sonstigen Lieferanten mit den übertragenen Nachweisen in der Stromkennzeichnung zu belegen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40123988","since":"2011-03-03"} -->
@@ -1140,62 +1177,103 @@ Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 70 Ab
 (5) Durch die Regelungen der Abs. 1 bis 4 bleiben die Bestimmungen des KSchG und des ABGB unberührt.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40123989","since":"2011-03-03"} -->
+<!-- {"label":"§ 81","id":"NOR40154986","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Mindestanforderungen an Rechnungen und Informations- und Werbematerial**
 § 81. (1) An Endverbraucher gerichtetes Informations- und Werbematerial sowie Rechnungen sind transparent und konsumentenfreundlich zu gestalten. Soweit über das Systemnutzungsentgelt und den Preis für die elektrische Energie gemeinsam informiert, diese gemeinsam beworben oder der Abschluss eines gemeinsamen Vertrages angeboten wird oder ein solcher abgerechnet werden soll, sind die Komponenten des Systemnutzungsentgelts, die Zuschläge für Steuern und Abgaben sowie der Preis für elektrische Energie in transparenter Weise getrennt auszuweisen. Die Angabe des Energiepreises hat jedenfalls in Cent/kWh sowie unter Anführung eines allfälligen Grundpreises zu erfolgen. Eine elektronische Übermittlung der Rechnungen ist über Kundenwunsch zulässig, das Recht des Kunden auf Rechnungslegung in Papierform darf jedoch vertraglich nicht ausgeschlossen werden. Für die Rechnungslegung in Papierform dürfen dem Kunden keinerlei Mehrkosten verrechnet werden.
 (2) Endverbrauchern ist auf Anfrage eine unterjährige Abrechnung zu gewähren.
-(3) Auf Rechnungen über die Systemnutzung sind die einzelnen Komponenten des Systemnutzungsentgelts sowie Steuern, Abgaben und Zuschläge auf Grund bundes- oder landesgesetzlicher Vorschriften gesondert auszuweisen. Darüber hinaus sind insbesondere folgende Informationen anzugeben:
+(3) Auf Rechnungen über die Systemnutzung sind Steuern, Abgaben und Zuschläge auf Grund bundes- oder landesgesetzlicher Vorschriften gesondert auszuweisen. Die einzelnen Komponenten des Systemnutzungsentgelts sind einmal jährlich gesondert auszuweisen. Darüber hinaus sind insbesondere folgende Informationen anzugeben:
 - 1. die Zuordnung der Kundenanlagen zu den Netzebenen gemäß § 63;
 - 2. das vereinbarte bzw. erworbene Ausmaß für die Inanspruchnahme des Netzes in kW;
 - 3. die Zählpunktsbezeichnungen;
 - 4. die Zählerstände, die für die Abrechnung herangezogen wurden;
-- 5. Informationen über die Art der Zählerstandsermittlung; es ist dabei anzugeben, ob eine Zählerablesung durch den Netzbetreiber, eine Selbstablesung durch den Kunden oder eine rechnerische Ermittlung von Zählerständen vorgenommen wurde;
+- 5. Informationen über die Art der Zählerstandsermittlung; es ist dabei anzugeben, ob eine Zählerablesung durch den Netzbetreiber, eine Selbstablesung durch den Kunden, eine Fernablesung oder eine rechnerische Ermittlung von Zählerständen vorgenommen wurde;
 - 6. der Energieverbrauch im Abrechnungszeitraum je Tarifzeit sowie den Vergleich zum Vorjahreszeitraum;
 - 7. die Möglichkeit der Selbstablesung durch den Kunden;
-- 8. telefonische Kontaktdaten für Störfälle.
-(4) Der Netzbetreiber hat dem Netzbenutzer die Informationen gemäß Abs. 3 sowie sämtliche gespeicherten, ihn betreffenden Verbrauchsdaten der letzten zwölf Monate auf Anfrage an ihn bzw. bei ausdrücklicher Anweisung an einen genannten Dritten unentgeltlich zu übermitteln. § 84 bleibt unberührt.
+- 8. telefonische Kontaktdaten für Störfälle;
+- 9. Vorgehen zur Einleitung von Streitbeilegungsverfahren gemäß § 26 Energie-ControlG.
+(4) Netzbetreiber und Lieferanten haben Verbrauchs- und Abrechnungsdaten für eine Dauer von drei Jahren ab Verfügbarkeit für Zwecke der nachträglichen Kontrolle der Richtigkeit, Rechtmäßigkeit und für Auskünfte gegenüber berechtigten Endverbrauchern aufzubewahren und unentgeltlich an ihn und nur bei ausdrücklicher Anweisung durch den Endverbraucher an einen genannten Dritten zu übermitteln. Dies gilt unbeschadet der Befugnisse der Landesregierungen und der Regulierungsbehörde nach § 88, sofern diese Daten unmittelbar nach deren Auslesung mit Daten von anderen Endverbrauchern weitestmöglich aggregiert und anschließend anonymisiert werden und nur in dieser anonymisierten Form verwendet werden.
+(5) Teilbeträge sowohl für die Netznutzung als auch für die Energielieferung sind auf sachliche und angemessene Weise auf Basis des Letztjahresverbrauches zu berechnen. Liegt kein Jahresverbrauch vor, so sind die Teilbeträge auf Basis des zu erwartenden Stromverbrauchs, aufgrund der Schätzung des Verbrauchs vergleichbarer Kunden, zu berechnen. Die der Teilbetragsberechnung zugrundliegende Menge in kWh ist dem Kunden schriftlich oder auf dessen Wunsch elektronisch mitzuteilen.
+(6) Sind intelligente Messgeräte installiert, haben Endverbraucher zumindest das Wahlrecht zwischen einer monatlichen Rechnung und einer Jahresrechnung.
+(7) Die Regulierungsbehörde kann bei begründetem Verdacht auf intransparentes Marktverhalten in Bezug auf Mehrfachtarifzeiten in Verbindung mit intelligenten Messgeräten mit Verordnung Vorgaben zur Transparenz dieser Tarife für Lieferanten vorschreiben. Außerdem kann die Regulierungsbehörde vorgeben, dass Lieferanten jedenfalls einen zeitunabhängigen Tarif anbieten müssen.
+(8) Lieferanten haben auf der Rechnung über die Möglichkeit eines Streitbeilegungsverfahrens gemäß § 26 Energie-ControlG zu informieren.
+
+## § 81a
+<!-- {"label":"§ 81a","id":"NOR40155008","since":"2013-08-07"} -->
+
+**Verbrauchs- und Stromkosteninformation bei Messung durch intelligente Messgeräte**
+§ 81a. (1) Endverbrauchern, deren Verbrauch mithilfe eines intelligenten Messgeräts gemessen wird, ist vom Lieferanten monatlich innerhalb von einer Woche nach Übermittlung der durch ein intelligentes Messgerät erfassten Messwerte gemäß § 84 Abs. 1 eine aufgrund der gemessenen Tageswerte oder, soweit sie verrechnungsrelevant sind, der Viertelstundenwerte erstellte, detaillierte, klare und verständliche Verbrauchs- und Stromkosteninformation über die Gesamtkosten kostenlos auf elektronischem Wege zu übermitteln. Auf ausdrücklichen Wunsch des Endverbrauchers ist diese Verbrauchs- und Stromkosteninformation nicht zu übermitteln. Dem Endverbraucher ist die Wahlmöglichkeit einzuräumen, die Verbrauchs- und Stromkosteninformation auf Verlangen wahlweise auch kostenlos in Papierform zu erhalten.
+(2) Im Fall einer gesonderten Rechnungslegung durch den Netzbetreiber gilt Abs. 1 für diesen sinngemäß.
+(3) Endverbraucher sind über ihre Rechte auf Zugang zu ihren Verbrauchsdaten nach Abs. 1 transparent, verständlich und kostenlos zu informieren.
+(4) Die Regulierungsbehörde kann mit Verordnung die Mindestanforderungen an den Detaillierungsgrad und die Form der Bereitstellung der Verbrauchs- und Stromkosteninformation gemäß Abs. 1 und Abs. 2 festlegen. Sie hat dabei die Verständlichkeit sowie die Eignung der Information zur Bewirkung von Effizienzsteigerungen zu berücksichtigen.
+
+## § 81b
+<!-- {"label":"§ 81b","id":"NOR40155009","since":"2013-08-07"} -->
+
+**Verbrauchs- und Stromkosteninformation ohne Messung durch intelligente Messgeräte**
+§ 81b. Endverbrauchern ohne Lastprofilzähler, deren Verbrauch nicht mithilfe eines intelligenten Messgeräts gemessen wird, ist eine detaillierte, klare und verständliche Verbrauchs- und Stromkosteninformation mit der Rechnung zu übermitteln. Darüber hinaus hat der Netzbetreiber diesen Endverbrauchern die Möglichkeit einzuräumen, einmal vierteljährlich Zählerstände bekannt zu geben. Der Netzbetreiber ist im Fall der Zählerstandsbekanntgabe verpflichtet, dem Lieferanten unverzüglich, spätestens jedoch binnen zehn Tagen nach Übermittlung durch den Endverbraucher, die Verbrauchsdaten zu senden. Dem Endverbraucher ist innerhalb von zwei Wochen eine detaillierte, klare und verständliche Verbrauchs- und Stromkosteninformation kostenlos auf elektronischem Wege zu übermitteln. § 81a gilt sinngemäß. Auf ausdrücklichen Wunsch des Endverbrauchers ist diese Verbrauchs- und Stromkosteninformation nicht zu übermitteln.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40123990","since":"2011-03-03"} -->
+<!-- {"label":"§ 82","id":"NOR40154987","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Abschaltung der Netzverbindung und Information der Kunden**
-§ 82. (1) Netzbetreiber haben Endverbrauchern folgende Informationen einfach und unmittelbar zugänglich im Internet sowie im Rahmen eines der Rechnung beizulegenden Informationsblattes kostenlos zur Verfügung zu stellen:
+§ 82. (1) Netzbetreiber haben Endverbrauchern folgende Informationen einfach und unmittelbar zugänglich im Internet sowie im Rahmen eines einmal jährlich einer Rechnung beizulegenden Informationsblattes kostenlos zur Verfügung zu stellen:
 - 1. Name und Anschrift des Unternehmens,
 - 2. erbrachte Leistungen und angebotene Qualitätsstufen sowie Zeitpunkt für den Erstanschluss,
 - 3. Art der angebotenen Wartungsdienste,
 - 4. Art und Weise, wie aktuelle Informationen über alle geltenden Tarife erhältlich sind,
 - 5. Vertragsdauer, Bedingungen für eine Verlängerung und Beendigung der Leistungen und des Vertragsverhältnisses, Rücktrittsrechte,
 - 6. etwaige Entschädigungs- und Erstattungsregelungen bei Nichteinhaltung der vertraglich vereinbarten Leistungsqualität, einschließlich fehlerhafter und verspäteter Abrechnung,
-- 7. Vorgehen zur Einleitung von Streitbeilegungsverfahren,
-- 8. etwaige Ausführungen der Europäischen Kommission über die Rechte der Energieverbraucher.
-(2) Lieferanten haben Endverbrauchern folgende Informationen einfach und unmittelbar zugänglich im Internet sowie im Rahmen eines der Rechnung beizulegenden Informationsblattes kostenlos zur Verfügung zu stellen:
+- 7. über das Recht auf Versorgung gemäß § 77,
+- 8. etwaige Ausführungen der Europäischen Kommission über die Rechte der Energieverbraucher,
+- 9. Informationen über die Rechte der Endverbraucher gemäß § 81b,
+- 10. Informationen über die Rechte der Endverbraucher gemäß § 84.
+(2) Lieferanten haben Endverbrauchern folgende Informationen einfach und unmittelbar zugänglich im Internet sowie im Rahmen eines einmal jährlich einer Rechnung beizulegenden Informationsblattes kostenlos zur Verfügung zu stellen:
 - 1. Name und Anschrift des Unternehmens,
 - 2. Art und Weise, wie aktuelle Informationen über alle geltenden Preise erhältlich sind,
 - 3. Vertragsdauer, Bedingungen für eine Verlängerung und Beendigung der Leistungen und des Vertragsverhältnisses, Rücktrittsrechte,
-- 4. Vorgehen zur Einleitung von Streitbeilegungsverfahren,
+- 4. Informationen über die Rechte der Endverbraucher gemäß § 81b,
 - 5. über das Recht auf Versorgung gemäß § 77,
 - 6. etwaige Entschädigungs- und Erstattungsregelungen bei Nichteinhaltung der vertraglich vereinbarten Leistungsqualität, einschließlich fehlerhafter und verspäteter Abrechnung,
 - 7. etwaige Ausführungen der Europäischen Kommission über die Rechte der Energieverbraucher.
-(3) Der Netzbetreiber ist in Fällen der Vertragsverletzung zur physischen Trennung der Netzverbindung nur berechtigt, wenn dem eine zweimalige Mahnung inklusive jeweils mindestens zweiwöchiger Nachfristsetzung vorangegangen ist. Die zweite Mahnung hat auch eine Information über die Folge einer Abschaltung des Netzzuganges nach Verstreichen der zweiwöchigen Nachfrist sowie über die damit einhergehenden voraussichtlichen Kosten einer allfälligen Abschaltung zu enthalten. Die letzte Mahnung hat mit eingeschriebenem Brief zu erfolgen.
-(4) Netzbetreiber und bisheriger Lieferant haben dem Kunden spätestens sechs Wochen nach Vollziehung des Lieferantenwechsels oder nach Vertragsbeendigung die Rechnung zu legen. Der Netzbetreiber hat die Rechnung für die Netznutzung innerhalb von drei Wochen an den bisherigen Lieferanten zu übermitteln, sofern der bisherige Lieferant auch die Rechnung für die Netznutzung legt.
-(5) Ein Prepaymentzähler ist zu deinstallieren, wenn der Endverbraucher über einen Zeitraum von sechs Monaten seine Rechnungen beglichen hat.
+(3) Der Netzbetreiber ist in Fällen der Vertragsverletzung, insbesondere bei Zahlungsverzug oder Nichtleistung einer Vorauszahlung oder Sicherheitsleistung, verpflichtet zumindest zweimal inklusive einer jeweils mindestens zweiwöchigen Nachfristsetzung zu mahnen. Die zweite Mahnung hat auch eine Information über die Folge einer Abschaltung des Netzzuganges nach Verstreichen der zweiwöchigen Nachfrist sowie über die damit einhergehenden voraussichtlichen Kosten einer allfälligen Abschaltung zu enthalten. Die letzte Mahnung hat mit eingeschriebenem Brief zu erfolgen. Netzbetreiber haben bei jeder Mahnung im Sinne des ersten Satzes auf die Möglichkeit zur Inanspruchnahme von Beratungsstellen gemäß Abs. 7 hinzuweisen. Wurde der Vertrag zur Belieferung mit elektrischer Energie (Energieliefervertrag) verletzt, so hat der Lieferant dieses Mahnverfahren einzuhalten.
+(4) Im Falle der Beendigung eines Energieliefervertrages aufgrund ordentlicher Kündigung, Zeitablauf oder Widerspruch gemäß § 80 Abs. 2 ist weder durch Netzbetreiber noch durch Lieferanten ein Mahnverfahren gemäß Abs. 3 durchzuführen. Dies gilt auch bei missbräuchlichem Verhalten des Endverbrauchers, wie etwa Manipulation von Messeinrichtungen.
+(5) Wird eine Sicherheitsleistung oder Vorauszahlung durch den Netzbetreiber oder Lieferanten gefordert, hat jeder Endverbraucher ohne Lastprofilzähler, unbeschadet der ihm gemäß § 77 eingeräumten Rechte, stattdessen das Recht auf Nutzung eines Zählgerätes mit Prepaymentfunktion.
+(6) Netzbetreiber und bisheriger Lieferant haben dem Kunden spätestens sechs Wochen nach Vollziehung des Lieferantenwechsels oder nach Vertragsbeendigung die Rechnung zu legen. Der Netzbetreiber hat die Rechnung für die Netznutzung innerhalb von drei Wochen an den bisherigen Lieferanten zu übermitteln, sofern der bisherige Lieferant auch die Rechnung für die Netznutzung legt.
+(7) Lieferanten, die mehr als 49 Beschäftigte und einen Umsatz von über 10 Millionen Euro oder eine Bilanzsumme von über 10 Millionen Euro aufweisen, haben ab 1. Jänner 2015 eine Anlauf- und Beratungsstelle für ihre Kunden für Fragen zu den Themen Stromkennzeichnung, Lieferantenwechsel, Energieeffizienz, Stromkosten und Energiearmut einzurichten.
+(8) Abschaltungen von Anlagen von Haushaltskunden und Kleinunternehmen in Folge von Zahlungsverzug dürfen nicht am letzten Arbeitstag vor Wochenenden oder gesetzlichen Feiertagen vorgenommen werden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40123991","since":"2011-03-03"} -->
+<!-- {"label":"§ 83","id":"NOR40154989","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Intelligente Messgeräte**
-§ 83. (1) Der Bundesminister für Wirtschaft, Familie und Jugend kann nach Durchführung einer Kosten/Nutzanalyse die Einführung intelligenter Messseinrichtungen festlegen. Dies hat nach Anhörung der Regulierungsbehörde und der Vertreter des Konsumentenschutzes durch Verordnung zu erfolgen. Die Netzbetreiber sind im Fall der Erlassung dieser Verordnung zu verpflichten, jene Endverbraucher, deren Verbrauch nicht über einen Lastprofilzähler gemessen wird, mit intelligenten Messgeräten auszustatten.
-(2) Die Regulierungsbehörde hat jene Anforderungen durch Verordnung zu bestimmen, denen diese intelligenten Messgeräte zu entsprechen haben und gemäß § 59 bei der Ermittlung der Kostenbasis für die Entgeltbestimmung in Ansatz zu bringen. Der Betrieb von intelligenten Messgeräten hat unter Wahrung des Daten- und Konsumentenschutzes zu erfolgen; die Regulierungsbehörde hat die Vertreter des Konsumentenschutzes sowie die Datenschutzkommission weitestmöglich einzubinden.
+§ 83. (1) Der Bundesminister für Wirtschaft, Familie und Jugend kann nach Durchführung einer Kosten/Nutzanalyse die Einführung intelligenter Messseinrichtungen festlegen. Dies hat nach Anhörung der Regulierungsbehörde und der Vertreter des Konsumentenschutzes durch Verordnung zu erfolgen. Die Netzbetreiber sind im Fall der Erlassung dieser Verordnung zu verpflichten, jene Endverbraucher, deren Verbrauch nicht über einen Lastprofilzähler gemessen wird, mit intelligenten Messgeräten auszustatten, über die Einführung, insbesondere auch über die Kostensituation, die Netzsituation, Datenschutz und Datensicherheit und Verbrauchsentwicklung bei den Endverbrauchern, Bericht zu erstatten und die Endverbraucher zeitnah über den Einbau eines intelligenten Messgeräts sowie die damit verbundenen Rahmenbedingungen zu informieren. Im Rahmen der durch die Verordnung bestimmten Vorgaben für die Installation intelligenter Messgeräte hat der Netzbetreiber den Wunsch eines Endverbrauchers, kein intelligentes Messgerät zu erhalten, zu berücksichtigen. Die Regulierungsbehörde hat die Aufgabe, die Endverbraucher über allgemeine Aspekte der Einführung von intelligenten Messgeräten zu informieren und über die Einführung von intelligenten Messgeräten, insbesondere auch über die Kostensituation, die Netzsituation, Datenschutz und Datensicherheit, soweit bekannt, den Stand der Entwicklungen auf europäischer Ebene und über die Verbrauchsentwicklung bei den Endverbrauchern, jährlich einen Bericht zu erstatten.
+(2) Die Regulierungsbehörde hat jene Anforderungen durch Verordnung zu bestimmen, denen diese intelligenten Messgeräte zu entsprechen haben und gemäß § 59 bei der Ermittlung der Kostenbasis für die Entgeltbestimmung in Ansatz zu bringen. Die Verordnung hat zumindest jene Mindestfunktionalitäten vorzuschreiben, die intelligente Messgeräte enthalten müssen, um die in Abs. 3 bis Abs. 5 sowie in § 84 und § 84a festgelegten Aufgaben zu erfüllen. Die intelligenten Messgeräte sind jedenfalls dahingehend auszustatten, dass eine Messung und Speicherung von Zählerständen in einem Intervall von 15 Minuten möglich ist, die Speicherung der Werte für 60 Kalendertage im intelligenten Messgerät erfolgt, eine Fernauslesung der im Gerät gespeicherten Messdaten über eine bidirektionale Kommunikationsschnittstelle sowie eine Unterbrechung und Freigabe der Anlage aus der Ferne möglich ist und eine Abrufbarkeit der Daten durch den Endverbraucher über eine unidirektionale Kommunikationsschnittstelle erfolgen kann. Die Regulierungsbehörde hat die Vertreter des Konsumentenschutzes sowie die Datenschutzbehörde und den Datenschutzrat weitestmöglich einzubinden. Der Betrieb von intelligenten Messgeräten sowie ihre Kommunikation, auch zu externen Geräten, sind nach anerkanntem Stand der Technik abzusichern, um Unberechtigten den Zugriff über den aktuellen Zählerstand hinaus nicht zu ermöglichen. Der Betrieb von intelligenten Messgeräten hat den maß- und eichgesetzlichen und datenschutzrechtlichen Bestimmungen sowie dem anerkannten Stand der Technik zu entsprechen.
+(3) Die Sichtanzeige am intelligenten Messgerät ist standardmäßig so zu konfigurieren, dass nur der aktuelle Zählerstand abgelesen werden kann. Zu Zwecken der Überprüfung von darüber hinausgehenden, im Messgerät gespeicherten verrechnungsrelevanten Werten ist auf Kundenwunsch die Anzeige des intelligenten Messgerätes dahingehend freizugeben, dass eine Überprüfung dieser Werte anhand der Anzeige des intelligenten Messgeräts selbst ermöglicht wird. Diese Freigabe hat kostenlos und ohne unverhältnismäßigen Zusatzaufwand für den Endverbraucher zu erfolgen. Auf ausdrücklichen Wunsch des Endverbrauchers ist die Sichtanzeige zeitnah und kostenlos wieder in ihren ursprünglichen Konfigurationsstand zurückzusetzen.
+(4) Es sind insbesondere im Falle von Wechsel oder Auflösung des Vertragsverhältnisses mit dem Netzbetreiber die Anzeige der historischen Messwerte der vorhergehenden Vertragsverhältnisse, sofern vorhanden, dahingehend abzusichern, dass eine Ablesung anhand der Anzeige oder Auslesung anhand einer unidirektionalen Schnittstelle des intelligenten Messgerätes durch Nichtberechtigte verhindert wird. Diese Sperrung ist unverzüglich und kostenlos aufzuheben, sobald keine Messwerte des vorhergehenden Vertragsverhältnisses mehr im intelligenten Messgerät selbst zur Verfügung stehen. Davon unabhängig sind jedoch die aus gesetzlichen Vorschriften und aus dem gegenwärtigen Vertragsverhältnis entstehenden Verpflichtungen des Netzbetreibers zur Bereitstellung der Werte gemäß § 84 Abs. 1 und Abs. 2 und der Übermittlung an den Lieferanten gemäß § 84a Abs. 2.
+(5) Die Verpflichtung des Netzbetreibers zur Absicherung der im intelligenten Messgerät gespeicherten Messwerte gegen einen Zugriff Nichtberechtigter im Sinne des Abs. 2 gilt sinngemäß auch für alle weiteren vorhandenen Schnittstellen des Gerätes.
+(6) Sofern es die Gewährleistung von Datenschutz und Datensicherheit im Zusammenhang mit dem Betrieb von intelligenten Messsystemen erfordert, kann der Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundeskanzler mit Verordnung unter Bedachtnahme auf die relevanten internationalen Vorschriften sowie die technische und wirtschaftlich vertretbare Umsetzbarkeit nähere Bestimmungen zum Stand der Technik festlegen, denen ein Netzbetreiber zu entsprechen hat. Dabei sind insbesondere die jährlichen Berichte der Regulierungsbehörde nach Abs. 1 sowie internationale Sicherheitsstandards zu berücksichtigen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40123992","since":"2011-03-03"} -->
+<!-- {"label":"§ 84","id":"NOR40154990","since":"2013-08-07"} -->
 
 **Messdaten von intelligenten Messgeräten**
-§ 84. (1) Netzbetreiber sind verpflichtet, spätestens sechs Monate ab dem Zeitpunkt der Installation eines intelligenten Messgeräts beim jeweiligen Endverbraucher täglich dessen verbrauchsspezifische Zählerstände zu erfassen und für Zwecke der Verrechnung, Kundeninformation und Energieeffizienz zu speichern. Netzbetreiber sind weiters verpflichtet, jenen Endverbrauchern, deren Verbrauch über ein intelligentes Messgerät gemessen wird, sämtliche Verbrauchsdaten spätestens einen Tag nach deren erstmaliger Verarbeitung im Internet kostenlos zur Verfügung zu stellen.
-(2) Netzbetreiber sind verpflichtet, sofern der Kunde nicht widerspricht, monatlich Messwerte jener Endverbraucher, deren Verbrauch mithilfe eines intelligenten Messgeräts gemessen wird, an die jeweiligen Lieferanten zu übermitteln. Die Lieferanten sind verpflichtet, innerhalb von zwei Wochen nach Übermittlung der Messwerte den Endverbrauchern eine aufgrund der gemessenen Werte erstellte Verbrauchs- und Stromkosteninformation kostenlos zu senden. Dem Endverbraucher ist die Wahlmöglichkeit einzuräumen, die Verbrauchsinformation auf Verlangen kostenlos in Papierform zu erhalten.
-(3) Endverbrauchern, deren Verbrauch nicht mithilfe eines intelligenten Messgeräts gemessen wird, ist eine detaillierte Verbrauchsinformation mit der Rechnung zu übermitteln. Darüber hinaus hat der Netzbetreiber allen Endverbrauchern die Möglichkeit einzuräumen, einmal vierteljährlich Zählerstände bekannt zu geben. Der Netzbetreiber ist im Fall der Zählerstandsbekanntgabe verpflichtet, dem Endverbraucher innerhalb von zwei Wochen eine zeitnahe Verbrauchsinformation zu übermitteln.
-(4) Die Regulierungsbehörde kann mit Verordnung die gemäß Abs. 2 vom Netzbetreiber an den Lieferanten zu übermittelnden Daten sowie den Detaillierungsgrad und die Form der Bereitstellung der Verbrauchsinformation gemäß Abs. 1 bis 3 festlegen. Sie hat dabei die Verständlichkeit sowie die Eignung der Information zur Bewirkung von Effizienzsteigerungen zu berücksichtigen.
+§ 84. (1) Netzbetreiber haben dafür zu sorgen, dass spätestens sechs Monate ab dem Zeitpunkt der Installation eines intelligenten Messgeräts beim jeweiligen Endverbraucher einmal täglich ein Verbrauchswert sowie sämtliche Viertelstundenwerte im intelligenten Messgerät erfasst und zur Verfügbarkeit für den Kunden für 60 Kalendertage im intelligenten Messgerät zu Zwecken der Verrechnung, Kundeninformation (§ 81a), Energieeffizienz, der Energiestatistik und der Aufrechterhaltung eines sicheren und effizienten Netzbetriebes gespeichert werden. Jedes installierte intelligente Messgerät ist dabei einer Netzbenutzerkategorie gemäß § 16 Abs. 2 zuzuordnen.
+(2) Netzbetreiber sind verpflichtet, jenen Endverbrauchern, deren Verbrauch über ein intelligentes Messgerät gemessen wird, jedenfalls die täglichen Verbrauchswerte sowie, auf ausdrücklichen Wunsch je nach vertraglicher Vereinbarung oder Zustimmung, Viertelstundenwerte spätestens zwölf Stunden nach deren Auslesung aus dem Messgerät jedenfalls über ein kundenfreundliches Web-Portal kostenlos zur Verfügung zu stellen. Die Auslesung dieser Verbrauchswerte aus dem Messgerät hat dabei zumindest einmal täglich zu erfolgen. Dazu haben die Netzbetreiber Vorkehrungen für eine sichere Identifizierung und Authentifizierung der Endverbraucher auf dem Web-Portal sowie für eine verschlüsselte Übermittlung der Daten nach dem Stand der Technik zu treffen. Endverbrauchern, die über keinen Internetzugang verfügen oder die nur auf unzumutbare Weise Zugang zum Internet haben, ist nach Möglichkeit ein vergleichbarer Informationsstand zu ermöglichen.
+(3) Die Endverbraucher sind im Falle der Inanspruchnahme der Informationsmöglichkeiten über den Weg des Web-Portal gemäß Abs. 2 durch einen ausdrücklichen Hinweis transparent zu informieren, dass die Inanspruchnahme dieser Möglichkeit die Fernauslesung ihrer Verbrauchsdaten aus dem intelligenten Messgerät zur Voraussetzung hat und die Datenbereitstellung im Web-Portal jeweils nach Ablauf von 36 Monaten ab Verfügbarkeit sowie im Falle der Auflösung des Vertragsverhältnisses mit dem Netzbetreiber endet. Dieser ausdrückliche Hinweis hat zumindest in den Allgemeinen Bedingungen von Netzbetreibern sowie gleichlautend unmittelbar bei der Registrierung im Web-Portal zu erfolgen.
+(4) Endverbrauchern ist die Möglichkeit einzuräumen, ihr Nutzerkonto im Web-Portal gemäß Abs. 2 kostenfrei jederzeit wieder vollständig entweder selbständig oder durch den Netzbetreiber ohne unverhältnismäßigen Mehraufwand für den Endverbraucher zu löschen. Diesfalls hat für Zwecke der Bereitstellung im Web-Portal die weitere Auslesung und Verarbeitung von Verbrauchsdaten aus dem intelligenten Messgerät des betroffenen Endverbrauchers zu unterbleiben. Darüber hinaus ist den Endverbrauchern auch die Möglichkeit einzuräumen, im Web-Portal Verbrauchswerte zumindest monatsweise nach Kenntnisnahme zu löschen, wobei Gelegenheit zur lokalen Sicherung im Hinblick auf die Rechnungsprüfung zu bieten ist.
+(5) Endverbrauchern ist vom Netzbetreiber darüber hinaus auf ausdrücklichen Wunsch die Möglichkeit einzuräumen, über eine unidirektionale Kommunikationsschnittstelle des intelligenten Messgeräts alle in diesem Gerät erfassten Messwerte auszulesen. Es sind dabei sämtliche im Messgerät erfassten Daten über diese Schnittstelle in einem derart zeitnahen Zyklus auszugeben, dass die in der Anlage des Endverbrauchers verfügbaren Anwendungen, welche diesbezügliche Daten benötigen, sinnvoll und effizient betrieben werden können. Der Zugriff sowie die Spezifikationen dieser Kommunikationsschnittstelle sind auf Wunsch allen Berechtigten, diskriminierungsfrei und kostenlos zur Verfügung zu stellen.
+(6) Endverbraucher sind über ihre Rechte gemäß Abs. 1 bis Abs. 5 auf Zugang zu ihren Verbrauchsdaten durch den Netzbetreiber transparent und verständlich zu informieren.
+(7) Die Regulierungsbehörde kann mit Verordnung die Anforderungen an den Detaillierungsgrad und die Form der Bereitstellung der Verbrauchsinformation im Web-Portal gemäß Abs. 2 feststellen. Erforderlichenfalls kann die Regulierungsbehörde den Detaillierungsgrad der Daten, die von der Schnittstelle gemäß Abs. 5 bereitgestellt werden, festlegen. Sie hat dabei die Verständlichkeit sowie die Eignung der Information zur Bewirkung von Effizienzsteigerungen zu berücksichtigen. Weiters kann die Regulierungsbehörde Anforderungen an die standardisierte Übermittlung der Daten sowie deren Format vom Netzbetreiber an den Endverbraucher oder an vom Endverbraucher bevollmächtigte Dritte festlegen, wobei ein Direktzugriff Dritter auf das Web-Portal jedenfalls unzulässig ist.
+
+## § 84a
+<!-- {"label":"§ 84a","id":"NOR40155010","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+
+§ 84a. (1) Eine Auslesung samt Verwendung von Viertelstundenwerten der Endverbraucher durch den Netzbetreiber ist nur bei ausdrücklicher Zustimmung des Endverbrauchers oder zur Erfüllung von Pflichten aus einem vom Kunden gewählten, auf Viertelstundenwerten basierenden Liefervertrag zulässig. Davon abgesehen dürfen Netzbetreiber diese Daten in begründeten lokalen Einzelfällen auch ohne Zustimmung des Endverbrauchers aus dem intelligenten Messgerät auslesen, soweit dies für den Zweck der Aufrechterhaltung eines sicheren und effizienten Netzbetriebes unabdingbar ist. Die bezüglichen Daten sind unverzüglich zu löschen, sobald sie für die Erfüllung des Zwecks nicht mehr benötigt werden. Netzbetreiber haben der Regulierungsbehörde jährlich einen Bericht über die Anlassfälle für derartige Datenauslesungen zu legen. Weiters dürfen Viertelstundenwerte auf Anordnung des Bundesministers für Wirtschaft, Familie und Jugend zum Zweck der Elektrizitätsstatistik gemäß § 92, insbesondere zu dem Zweck, Entwicklungen der tageszeitlichen Schwankungen (Tagesganglinien) der Erzeugung aus erneuerbaren Energieträgern sowie Entwicklungen der tageszeitlichen Schwankungen der Stromabnahme aus dem öffentlichen Netz auszuwerten, und auf Anordnung der Regulierungsbehörde zum Zweck der Energielenkung gemäß Energielenkungsgesetz 2012 sowie zum Zweck der Überwachung nach § 88 aus dem intelligenten Messgerät ausgelesen werden, sofern sie unmittelbar nach deren Auslesung mit Daten von anderen Endverbrauchern weitestmöglich aggregiert werden und anschließend anonymisiert und nur in dieser anonymisierten Form verwendet werden. Daten dürfen aus einem intelligenten Messgerät für Zwecke der Statistik nur dann ausgelesen werden, wenn bei Netzbetreibern die hierfür erforderlichen statistischen Daten nicht vorhanden sind. Der Endverbraucher ist im Falle einer Auslesung der Viertelstundenwerte ohne Einwilligung zeitnah darüber zu informieren.
+(2) Netzbetreiber sind verpflichtet, am Beginn des darauffolgenden Kalendermonats unverzüglich, spätestens jedoch zum Fünften dieses Monats, alle täglich erhobenen Verbrauchswerte jener Endverbraucher, deren Verbrauch mithilfe eines intelligenten Messgeräts gemessen wird, an die jeweiligen Lieferanten zu den in § 81a genannten Zwecken sowie zu Zwecken der Verrechnung zu übermitteln; Viertelstundenwerte dürfen nur nach ausdrücklicher Zustimmung des Endverbrauchers oder zur Erfüllung vertraglicher Pflichten an den Lieferanten übermittelt werden. Die Regulierungsbehörde kann mit Verordnung die Anforderungen an die standardisierte Übermittlung dieser Daten sowie deren Format vom Netzbetreiber an den Lieferanten oder an vom Endverbraucher bevollmächtigte Dritte festlegen.
+(3) Erfordert ein Vertrag die Auslesung samt Verwendung von Viertelstundenwerten oder erteilt der Endverbraucher seine Zustimmung zur Auslesung samt Verwendung von Viertelstundenwerten unter Angabe deren Zwecks, so ist der Endverbraucher durch einen ausdrücklichen Hinweis transparent zu informieren, dass mit Vertragsabschluss bzw. mit Erteilung der Zustimmung die Datenverwendung zulässig ist. Dieser ausdrückliche Hinweis hat unter Angabe des Zwecks der Datenverwendung in den Allgemeinen Bedingungen von Netzbetreibern sowie in den Allgemeinen Bedingungen und im Vertragsformblatt der Lieferanten zu erfolgen.
+(4) Erfolgt die Installation eines intelligenten Messgerätes gemäß § 83 Abs. 1 bei einem Endverbraucher mit aufrechtem Vertragsverhältnis, dessen Weiterführung aufgrund einer bestehenden tageszeitabhängigen Verrechnung zwingend die Auslesung von Verbrauchswerten, die über einen täglichen Verbrauchswert hinausgehen, erfordern würde, so ist der Endverbraucher über diesen Umstand nachweislich, transparent und verständlich zu informieren. Weiters ist der Endverbraucher über die Möglichkeit des Umstiegs auf eine Verrechnung, die nur die Auslesung von täglichen Verbrauchswerten erfordert, nachweislich, transparent und verständlich zu informieren. Für die Fortsetzung des Vertragsverhältnisses zu den ursprünglichen Bedingungen bedarf es der ausdrücklichen Zustimmung des Endverbrauchers.
+(5) Eine Verwendung von mittels intelligenten Messgeräten gemessenen Verbrauchsdaten für andere als die in Abs. 1 bis Abs. 4 sowie § 76, § 81, § 81a, und § 84 genannten Zwecke, für verwaltungsrechtliche, verwaltungsgerichtliche oder zivilgerichtliche Verfahren, die sich nicht unmittelbar auf Zwecke dieses Gesetzes beziehen, ist unzulässig.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40123993","since":"2011-03-03"} -->
@@ -1298,16 +1376,16 @@ laufend zu beobachten und
 - 2. der Bundesminister für Wirtschaft , Familie und Jugend in den Fällen des Art. 12 Abs. 3 B-VG.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40123999","since":"2011-03-03"} -->
+<!-- {"label":"§ 91","id":"NOR40154993","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **13. Teil**
 **Besondere organisatorische Bestimmungen**
 **Landeselektrizitätsbeirat**
-§ 91. (Grundsatzbestimmung) (1) Zur Beratung der Landesregierung in grundsätzlichen elektrizitätswirtschaftlichen Angelegenheiten haben die Ausführungsgesetze einen Elektrizitätsbeirat vorzusehen.
+§ 91. (Grundsatzbestimmung) (1) Zur Beratung der Landesregierung in grundsätzlichen elektrizitätswirtschaftlichen Angelegenheiten können die Ausführungsgesetze einen Elektrizitätsbeirat vorsehen.
 (2) Die Ausführungsgesetze haben Personen, die an einem auf Grund eines Ausführungsgesetzes durchgeführten Verfahren teilnehmen, zur Verschwiegenheit zu verpflichten.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40124000","since":"2011-03-03"} -->
+<!-- {"label":"§ 92","id":"NOR40154994","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Anordnung und Durchführung statistischer Erhebungen**
 § 92. (1) Der Bundesminister für Wirtschaft, Familie und Jugend wird ermächtigt, statistische Erhebungen, einschließlich Preiserhebungen und Erhebungen sonstiger Marktdaten, insbesondere Wechselzahlen und Neukundenzahlen nach Kundengruppen und sonstige statistische Arbeiten über Elektrizität anzuordnen. Die Durchführung der statistischen Erhebungen und sonstigen statistischen Arbeiten hat durch die Regulierungsbehörde zu erfolgen.
@@ -1323,6 +1401,7 @@ laufend zu beobachten und
 (3) Weigert sich ein Meldepflichtiger, Daten zu melden, kann die Regulierungsbehörde die Meldepflicht mit Bescheid feststellen und die Meldung der Daten mit Bescheid anordnen.
 (4) Die Weitergabe von Einzeldaten an die Bundesanstalt „Statistik Österreich“ für Zwecke der Bundesstatistik ist zulässig.
 (5) Die Durchführung der Erhebungen sowie die Verarbeitung der auf Grund dieser Erhebungen beschafften Daten hat unter sinngemäßer Anwendung der Bestimmungen des Bundesstatistikgesetzes 2000 zu erfolgen.
+(6) Die von der Regulierungsbehörde erhobenen statistischen Daten sind zu veröffentlichen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40124001","since":"2011-03-03"} -->
@@ -1354,12 +1433,6 @@ laufend zu beobachten und
 **Automationsunterstützter Datenverkehr in der Ausführungsgesetzgebung**
 § 96. (Grundsatzbestimmung) Die Ausführungsgesetze haben sicherzustellen, dass personenbezogene Daten, die für die Durchführung von Verfahren in Elektrizitätsangelegenheiten erforderlich sind, die die Behörden in Erfüllung ihrer Aufsichtstätigkeit benötigen oder die der Landesregierung zur Kenntnis zu bringen sind, automationsunterstützt ermittelt und verarbeitet werden dürfen, sowie nach den sich aus § 93 ergebenden Grundsätzen die Weitergabe von bearbeiteten Daten an Dritte zu regeln.
 
-## § 97
-<!-- {"label":"§ 97","id":"NOR40124005","since":"2011-03-03"} -->
-
-**Berichtspflicht der Landesregierungen**
-§ 97. (Verfassungsbestimmung) Die Landesregierungen haben bis spätestens 30. Juni jeden Jahres dem Bundesminister für Wirtschaft, Familie und Jugend einen Bericht über die Erfahrungen mit dem Funktionieren des Elektrizitätsbinnenmarktes und der Vollziehung der auf Grund dieses Bundesgesetzes erlassenen Ausführungsgesetze vorzulegen.
-
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40124006","since":"2011-03-03"} -->
 
@@ -1374,7 +1447,7 @@ laufend zu beobachten und
 - 3. von allen übrigen Unternehmen gegen die Bestimmung des § 21 Abs. 1, § 23 Abs. 2 oder 5, § 37 Abs. 1, § 40, § 42 Abs. 1, 3, 5, 6 oder 7, § 45, § 66 Abs. 2, § 67 Abs. 2 § 77, § 80 Abs. 1, 3 oder 4, § 87 Abs. 1, 2 oder 3 oder § 88 Abs. 2 eine wirksame, verhältnismäßige und abschreckende Sanktion festzulegen ist.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40124007","since":"2011-03-03"} -->
+<!-- {"label":"§ 99","id":"NOR40154995","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **2. Hauptstück**
 **Verwaltungsübertretungen**
@@ -1383,23 +1456,25 @@ laufend zu beobachten und
 - 1. den in § 17 Abs. 4, 5 oder 6 oder § 18 festgelegten Verpflichtungen nicht nachkommt;
 - 2. den im § 27 Abs. 2 Z 3 festgelegten Verpflichtungen nicht nachkommt;
 - 3. den in § 32 Abs. 1 festgelegten Verpflichtungen nicht nachkommt;
-- 4. bewirkt, dass die in § 76 Abs. 1 festgesetzte Wechselfrist nicht eingehalten wird.
+- 4. bewirkt, dass die in § 76 Abs. 2 vorgesehene Wechselfrist nicht eingehalten wird;
+- 5. entgegen § 76 Abs. 4 letzter Satz einen Prozess ohne Willenserklärung eines Endverbrauchers einleitet;
+- 6. seinen Verpflichtungen gemäß § 76 Abs. 5 bis Abs. 7 nicht entspricht;
 (2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung oder einen Geldbußentatbestand bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 75 000 Euro zu bestrafen, wer
 - 1. den in § 8 Abs. 1, 2 oder 3 oder § 9 festgelegten Verpflichtungen nicht nachkommt;
 - 2. seiner Verpflichtung zur Auskunft und Gewährung der Einsichtnahme gemäß § 10 nicht nachkommt;
 - 3. seiner Anzeigepflicht gemäß § 14 oder § 80 Abs. 2 nicht nachkommt;
 - 4. den aufgrund einer Verordnung der Regulierungsbehörde gemäß § 19 festgelegten Verpflichtungen nicht entspricht;
-- 5. seinen Verpflichtungen zur Datenübermittlung gemäß § 19 Abs. 4 oder § 76 Abs. 3 nicht nachkommt;
+- 5. seinen Verpflichtungen zur Datenübermittlung gemäß § 19 Abs. 4 oder § 76 Abs. 4 nicht nachkommt;
 - 6. seiner Verpflichtung als Erzeuger gemäß § 23 Abs. 9 nicht nachkommt;
 - 7. seinen Verpflichtungen gemäß § 37 Abs. 7, § 38 Abs. 1 oder § 39 Abs. 1, 2, 3 oder 4 nicht nachkommt;
 - 8. seinen Verpflichtungen gemäß § 69 nicht nachkommt;
 - 9. seinen Verpflichtungen als Lieferant oder Stromhändler gemäß § 65 oder § 78 Abs. 1 oder 2 nicht nachkommt.
 - 10. seiner Verpflichtung gemäß § 79 nicht entspricht;
-- 11. seinen Verpflichtungen gemäß § 81 nicht nachkommt;
-- 12. seinen Verpflichtungen gemäß § 82 nicht nachkommt
-- 13. seinen Verpflichtungen gemäß § 83 Abs. 1 nicht nachkommt;
-- 14. intelligente Messgeräte verwendet, die den in der Verordnung gemäß § 83 Abs. 3 festgelegten Standards nicht entsprechen;
-- 15. seinen Verpflichtungen gemäß § 84 Abs. 1, 2 oder 3 nicht entspricht;
+- 11. seinen Verpflichtungen gemäß § 81 bis § 81b nicht nachkommt;
+- 12. den aufgrund einer Verordnung gemäß § 81a, § 81b, § 83, § 84 oder § 84a festgelegten Verpflichtungen nicht entspricht;
+- 13. seinen Verpflichtungen gemäß § 82 oder § 83 nicht nachkommt;
+- 14. seinen Verpflichtungen gemäß § 84 nicht entspricht;
+- 15. seinen Verpflichtungen gemäß § 84a nicht entspricht;
 - 16. seiner Verpflichtung gemäß § 87 Abs. 4 nicht nachkommt;
 - 17. seiner Verpflichtung gemäß § 88 Abs. 4, 5, 6 oder 8 nicht nachkommt;
 - 18. den auf Grund einer Verordnung gemäß § 92 Abs. 2 angeordneten statistischen Erhebungen nicht nachkommt;
@@ -1410,7 +1485,7 @@ laufend zu beobachten und
 - 23. Bestimmungen der auf Grund der Richtlinien 2009/72/EG oder 2009/73/EG erlassenen Leitlinien nicht entspricht;
 - 24. Entscheidungen, die auf Leitlinien, die Grund der Richtlinien 2009/72/EG oder 2009/73/EG erlassenen wurden, beruhen, nicht entspricht.
 (3) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung oder einen Geldbußentatbestand bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 000 Euro zu bestrafen, wer
-- 1. entgegen § 11, § 48 Abs. 2, § 76 Abs. 3 oder § 84 Abs. 1 Daten widerrechtlich offenbart;
+- 1. entgegen § 11, § 48 Abs. 2, § 76 oder § 84 Daten widerrechtlich offenbart;
 - 2. den für eigentumsrechtlich entflochtene Übertragungsnetzbetreiber in § 24 festgelegten Verpflichtungen nicht nachkommt;
 - 3. den für unabhängige Netzbetreiber und Übertragungsnetzeigentümer in § 25, § 26 oder § 27 festgelegten Verpflichtungen, mit Ausnahme von § 27 Abs. 2 Z 3, nicht nachkommt;
 - 4. den für unabhängige Übertragungsnetzbetreiber in § 28, § 29, § 30, § 31 oder § 32 festgelegten Verpflichtungen, mit Ausnahme von § 30 Abs. 1 Z 3 und § 32 Abs. 1, nicht nachkommt;
@@ -1438,10 +1513,11 @@ laufend zu beobachten und
 (2) Der unzulässige Mehrbetrag ist für verfallen zu erklären.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40124011","since":"2011-03-03"} -->
+<!-- {"label":"§ 103","id":"NOR40154996","since":"2013-08-07"} -->
 
-**Verjährung**
-§ 103. Die Verjährungsfrist (§ 31 Abs. 2 VStG) für Verwaltungsübertretungen gemäß § 99 bis § 102 beträgt ein Jahr.
+**Besondere Bestimmungen über Verwaltungsstrafverfahren**
+§ 103. (1) Die Verjährungsfrist (§ 31 Abs. 2 VStG) für Verwaltungsübertretungen gemäß § 99 bis § 102 beträgt ein Jahr.
+(2) Der Versuch ist strafbar. Ein erzielter Vermögensvorteil ist als verfallen zu erklären.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR40124012","since":"2011-03-03"} -->
@@ -1479,37 +1555,40 @@ laufend zu beobachten und
 § 107. Eine Geldbuße darf nur verhängt werden, wenn der Antrag binnen fünf Jahren ab Beendigung der Rechtsverletzung gestellt wurde.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40124016","since":"2011-03-03"} -->
+<!-- {"label":"§ 108","id":"NOR40154997","since":"2013-08-07"} -->
 
 **4. Hauptstück**
 **Gerichtlich strafbare Handlungen**
 **Widerrechtliche Offenbarung oder Verwertung von Daten**
-§ 108. Wer entgegen § 11, § 48 Abs. 2, § 76 Abs. 3 oder § 84 Abs. 1 Daten widerrechtlich offenbart oder verwertet und deren Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse des Betroffenen zu verletzen, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+§ 108. (1) Wer entgegen § 11, § 48 Abs. 2, § 76 Abs. 4 oder § 84 Daten widerrechtlich offenbart oder verwertet und deren Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse des Betroffenen zu verletzen, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 (2) Die Öffentlichkeit in der Hauptverhandlung ist von Amts wegen oder auf Antrag auszuschließen, wenn das im Interesse der Verfahrensbeteiligten oder von am Verfahren nicht beteiligter Personen geboten ist.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40124017","since":"2011-03-03"} -->
+<!-- {"label":"§ 109","id":"NOR40154998","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **15. Teil**
 **Übergangs- und Schlussbestimmungen**
 **Inkrafttreten und Aufhebung von Rechtsvorschriften des Bundes**
-§ 109. (1) (Verfassungsbestimmung) § 1, § 21 Abs. 2, § 23 Abs. 9, § 41, § 47, § 86 Abs. 5, § 87 Abs. 4, § 88 Abs. 8, § 97, § 109 Abs. 1, § 113 Abs. 2 und § 114 Abs. 2 treten mit 3. März 2011 in Kraft; gleichzeitig treten § 12 Abs. 3, § 20 Abs. 2, § 22 Abs. 2 Z 5a, § 22a Abs. 5, § 24, § 31, § 46 Abs. 5, § 47 Abs. 4, § 61, § 66b, § 70 Abs. 2 und § 71 Abs. 3 sowie 9 bis 11 des Elektrizitätswirtschafts- und -organisationsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, außer Kraft.
-(2) Die Bestimmungen unmittelbar anwendbaren Bundesrechts dieses Bundesgesetzes treten, soweit Abs. 3 nichts anderes bestimmt, mit 3. März 2011 in Kraft; gleichzeitig treten die Bestimmungen unmittelbar anwendbaren Bundesrechts des Elektrizitätswirtschafts- und -organisationsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, mit Ausnahme von § 68a Abs. 6 und § 69, außer Kraft.
-(3) § 112 Abs. 1 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 35 tritt mit 3. März 2013 in Kraft. § 59 Abs. 6 Z 6 tritt mit 1. Jänner 2014 in Kraft.
+§ 109. (1) (Verfassungsbestimmung) § 1, § 21 Abs. 2, § 23 Abs. 9, § 41, § 47, § 86 Abs. 5, § 87 Abs. 4, § 88 Abs. 8, § 97, § 109 Abs. 1, § 113 Abs. 2 und § 114 Abs. 2 treten mit 3. März 2011 in Kraft; gleichzeitig treten § 12 Abs. 3, § 20 Abs. 2, § 22 Abs. 2 Z 5a, § 22a Abs. 5, § 24, § 31, § 46 Abs. 5, § 47 Abs. 4, § 61, § 66b, § 70 Abs. 2 und § 71 Abs. 3 sowie 9 bis 11 des Elektrizitätswirtschafts- und organisationsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, außer Kraft.
+(2) Die Bestimmungen unmittelbar anwendbaren Bundesrechts dieses Bundesgesetzes treten, soweit Abs. 3 nichts anderes bestimmt, mit 3. März 2011 in Kraft; gleichzeitig treten die Bestimmungen unmittelbar anwendbaren Bundesrechts des Elektrizitätswirtschafts- und organisationsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, mit Ausnahme von § 68a Abs. 6 und § 69, außer Kraft.
+(3) § 112 Abs. 1 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 35 tritt mit 3. März 2013 in Kraft. (3) § 59 Abs. 6 Z 6 tritt mit 1. Jänner 2013 in Kraft.
+(4) § 2 Z 5 und 6 samt Schlussteil, § 10a, § 99 Abs. 1 Z 7 bis Z 16, § 99 Abs. 4 und 5 und § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten mit dem, der Kundmachung folgenden Monatsersten in Kraft. § 48 Abs. 2, § 50 Abs. 4 und § 89 Abs. 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten am 1. Jänner 2014 in Kraft
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40124018","since":"2011-03-03"} -->
+<!-- {"label":"§ 110","id":"NOR40154999","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Inkrafttreten von Grundsatzbestimmungen und Ausführungsgesetzen**
 § 110. (1) Die als Grundsatzbestimmungen bezeichneten Bestimmungen dieses Bundesgesetzes treten mit 3. März 2011 in Kraft; gleichzeitig treten die als Grundsatzbestimmungen bezeichneten Bestimmungen des Elektrizitätswirtschaftsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, mit Ausnahme von § 68a Abs. 1 bis 3, außer Kraft.
 (2) Die Ausführungsgesetze der Länder sind binnen sechs Monaten nach dem der Kundmachung folgenden Tag zu erlassen.
+(3) § 23 Abs. 7 und § 90, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten am 1. Jänner 2014 in Kraft.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40124019","since":"2011-03-03"} -->
+<!-- {"label":"§ 111","id":"NOR40155000","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Übergangsbestimmungen**
-§ 111. (1) Die auf Grund des Elektrizitätswirtschafts- und –organisationsgesetzes, BGBl. I Nr. 143/1998, vor Inkrafttreten dieses Bundesgesetzes erlassenen Verordnungen bleiben bis zur Neuregelung der entsprechenden Sachgebiete durch Verordnungen auf Grund dieses Bundesgesetzes in Geltung.
-(2) Auf Verfahren betreffend Verwaltungsübertretungen, die vor dem Inkrafttreten dieses Bundesgesetzes begangen wurden, finden weiterhin die Bestimmungen des Elektrizitätswirtschafts- und -organisationsgesetzes, BGBl. I Nr. 143/1998, in der zum Zeitpunkt der Begehung der Tat anwendbaren Fassung Anwendung.
+§ 111. (1) Die auf Grund des Elektrizitätswirtschafts- und –organisationsgesetzes, BGBl. I Nr. 143/1998, vor Inkrafttreten dieses Bundesgesetzes erlassenen Verordnungen bleiben bis zur Neuregelung der entsprechenden Sachgebiete durch Verordnungen auf Grund dieses Bundesgesetzes in Geltung. Die aufgrund von Rechtsvorschriften dieses Bundesgesetzes erlassenen Verordnungen bleiben im Fall der Novelle dieses Bundesgesetzes weiterhin in Geltung.
+(2) Auf Verfahren betreffend Verwaltungsübertretungen, die vor dem Inkrafttreten dieses Bundesgesetzes begangen wurden, finden weiterhin die Bestimmungen des Elektrizitätswirtschafts- und organisationsgesetzes, BGBl. I Nr. 143/1998, in der zum Zeitpunkt der Begehung der Tat anwendbaren Fassung Anwendung.
+(3) Pumpspeicherkraftwerke und Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Erdgas, die erstmals nach Inkrafttreten dieser Bestimmung bis Ende 2020 in Betrieb genommen werden, haben keine der für den Bezug elektrischer Energie bis Ende 2020 verordneten Netznutzungsentgelte und Netzverlustentgelte zu entrichten.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40124594","since":"2011-03-03"} -->
@@ -1528,11 +1607,11 @@ laufend zu beobachten und
 (3) Soweit auf einer Starkstromleitung, die die Staatsgrenze gegenüber einem Drittstaat überschreitet, ein marktorientiertes Verfahren zur Kapazitätszuteilung betrieben wird, sind Energielieferungen, die ausschließlich der Erfüllung von zum Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden völkerrechtlichen Verpflichtungen gegenüber dem betreffenden Drittstaat dienen, von dem Verfahren zur Kapazitätszuteilung ausgenommen, soweit die Energielieferung 10 vH der technisch verfügbaren Kapazität der Leitung nicht übersteigt.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40124022","since":"2011-03-03"} -->
+<!-- {"label":"§ 114","id":"NOR40155001","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Vollziehung**
 § 114. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG ist hinsichtlich der in diesem Bundesgesetz enthaltenen Grundsatzbestimmungen der Bundesminister für Wirtschaft, Familie und Jugend betraut.
-(2) (Verfassungsbestimmung) Mit der Vollziehung von § 1, § 21 Abs. 2, § 23 Abs. 9, § 41, § 47, § 86 Abs. 5, § 87 Abs. 4, § 97, § 109 Abs. 1, § 113 Abs. 2 und § 114 Abs. 2 ist die Bundesregierung betraut.
+(2) (Verfassungsbestimmung) Mit der Vollziehung von § 1, § 21 Abs. 2, § 23 Abs. 9, § 41, § 47, § 86 Abs. 5, § 87 Abs. 4, § 109 Abs. 1, § 113 Abs. 2 und § 114 Abs. 2 ist die Bundesregierung betraut.
 (3) Mit der Vollziehung der Bestimmungen unmittelbar anwendbaren Bundesrechts sind betraut:
 - 1. hinsichtlich § 22 Abs. 2 und 3 sowie § 104 bis § 108 der Bundesminister für Justiz;
 - 2. hinsichtlich § 112 Abs. 1 der Bundesminister für Finanzen;
@@ -1572,17 +1651,17 @@ Die Unternehmen, auf die in § 64 Abs. 1 Z 2 Bezug genommen wird, sind:
   - k) Jede andere Technologie oder Kombination von Technologien, für die die Begriffsbestimmung des § 7 Abs. 1 Z 36 gilt.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40124028","since":"2011-03-03"} -->
+<!-- {"label":"Anl. 3","id":"NOR40155002","since":"2013-08-07"} -->
 
 **Anlage III**
-**(zu § 72 und § 73)**
+**(zu § 71)**
 **Berechnung des KWK-Stroms**
 Die Werte für die Berechnung des KWK-Stroms sind auf der Grundlage des tatsächlichen oder erwarteten Betriebs des Blocks unter normalen Einsatzbedingungen zu bestimmen. Für Mikro-KWK-Anlagen kann die Berechnung auf zertifizierten Werten beruhen.
   - a) Die Stromerzeugung aus KWK ist in folgenden Fällen mit der jährlichen Gesamtstromerzeugung des Blocks, gemessen an den Klemmen der Hauptgeneratoren, gleichzusetzen:
     - i) bei KWK-Blöcken des Typs gemäß Anlage II lit. b und d bis h mit einem von der Regulierungsbehörde festgelegten jährlichen Gesamtwirkungsgrad von mindestens 75 % und
     - ii) bei KWK-Blöcken des Typs gemäß Anlage II lit. a und c mit einem von der Regulierungsbehörde festgelegten jährlichen Gesamtwirkungsgrad von mindestens 80 %.
   - b) Bei KWK-Blöcken mit einem jährlichen Gesamtwirkungsgrad unter dem in lit. a sublit. i genannten Wert (KWK-Blöcke des Typs gemäß Anlage II lit. b und d bis h oder mit einem jährlichen Gesamtwirkungsgrad unter dem in lit. a sublit. ii genannten Wert (KWK-Blöcke des Typs gemäß Anlage II lit. a und c wird die KWK nach folgender Formel berechnet:
-EKWK = QKWK C
+**EKWK = QKWK C**
 | – | Hierbei ist: |
 | – | EKWK | die Strommenge aus KWK |
 | – | C | die Stromkennzahl |

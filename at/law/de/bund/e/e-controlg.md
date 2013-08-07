@@ -13,13 +13,14 @@ language_status: "official"
 # Energie-Control-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40133025","since":"2011-11-22","amended_by":"BGBl. I Nr. 107/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40155174","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Verfassungsbestimmung**
 § 1. (1) (Verfassungsbestimmung) Die Erlassung, Aufhebung sowie die Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesem Bundesgesetz geregelten Angelegenheiten können unmittelbar von den in diesen Vorschriften vorgesehenen Einrichtungen besorgt werden.
 (2) Durch dieses Bundesgesetz werden umgesetzt:
-- 1. die Richtlinie 2009/72/EG über gemeinsame Vorschriften für den Elektrizitätsbinnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG, ABl. Nr. L 211 vom 14.08.2009 S. 55, und
+- 1. die Richtlinie 2009/72/EG über gemeinsame Vorschriften für den Elektrizitätsbinnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG, ABl. Nr. L 211 vom 14.08.2009 S. 55,
 - 2. die Richtlinie 2009/73/EG über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG, ABl. Nr. L 211 vom 14.08.2009 S. 94.
+- 3. die Verordnung (EU) Nr. 1227/2011 über die Integrität und Transparenz des Energiegroßhandelsmarkts ABl. Nr. L 326 vom 08.12.2011, S. 1.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40124033","since":"2011-03-03"} -->
@@ -55,7 +56,7 @@ language_status: "official"
 - 8. Beiträge zur Verwirklichung hoher Standards bei der Gewährleistung der Grundversorgung und der Erfüllung gemeinwirtschaftlicher Verpflichtungen im Bereich der Strom- und Erdgasversorgung, zum Schutz benachteiligter Kunden und im Interesse der Kompatibilität der beim Anbieterwechsel von Kunden erforderlichen Datenaustauschverfahren.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40133026","since":"2011-11-22","amended_by":"BGBl. I Nr. 107/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40155177","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Organe**
 § 5. (1) Organe der E-Control sind:
@@ -64,7 +65,7 @@ language_status: "official"
 - 3. der Aufsichtsrat.
 (2) Die Organe der E-Control und ihre Mitglieder sind mit Ausnahme der Angelegenheiten des Abs. 4 in Ausübung ihres Amtes an keine Weisungen gebunden und handeln unabhängig von Marktinteressen. Insbesondere dürfen sie keine Funktionen ausüben, die ihre Unabhängigkeit gefährden. Den Organen der E-Control dürfen Mitglieder der Bundesregierung, einer Landesregierung, eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments nicht angehören.
 (3) Der Bundesminister für Wirtschaft, Familie und Jugend hat das Recht, sich jederzeit über alle Gegenstände der Geschäftsführung und Aufgabenerfüllung zu unterrichten. Alle Organe der E-Control haben dem Bundesminister für Wirtschaft, Familie und Jugend unverzüglich und auf Verlangen schriftlich alle diesbezüglichen Anfragen zu beantworten.
-(4) Die im ÖSG, mit Ausnahme des § 6 und § 9, im ÖSG 2012, mit Ausnahme des § 6, § 10 Abs. 1 und § 11, im Preistransparenzgesetz, im Energielenkungsgesetz 1982, mit Ausnahme des § 20i und § 20j, im KWK-Gesetz, in § 69 ElWOG, BGBl. I Nr. 143/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, in § 92 ElWOG 2010 und in § 147 GWG 2011 der E-Control übertragenen Aufgaben werden von der E-Control unter der Leitung und nach den Weisungen des Bundesministers für Wirtschaft, Familie und Jugend besorgt.
+(4) Die im ÖSG, mit Ausnahme des § 6 und § 9, im ÖSG 2012, mit Ausnahme des § 6, § 10 Abs. 1 und § 11, im Preistransparenzgesetz, im Energielenkungsgesetz 2012, mit Ausnahme des § 15 Abs. 2 und § 27 Abs. 2, im KWK-Gesetz, in § 69 ElWOG, BGBl. I Nr. 143/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, in § 92 ElWOG 2010 und in § 147 GWG 2011 der E-Control übertragenen Aufgaben werden von der E-Control unter der Leitung und nach den Weisungen des Bundesministers für Wirtschaft, Familie und Jugend besorgt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40124037","since":"2011-03-03"} -->
@@ -266,14 +267,14 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (8) Bei den Beratungen über die Gewährung von Förderungen mittels Investitionszuschüssen gemäß ÖSG, Wärme- und Kälteleitungsausbaugesetz und KWK-Gesetz gemäß Abs. 2 Z 1 hat weiters je ein Vertreter der im Hauptausschuss des Nationalrates vertretenen parlamentarischen Klubs dem Beirat anzugehören. Auf diese Vertreter finden Abs. 3 bis 5 sinngemäß Anwendung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40133031","since":"2011-11-22","amended_by":"BGBl. I Nr. 107/2011"} -->
+<!-- {"label":"§ 21","id":"NOR40155180","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Aufgaben der Regulierungsbehörde**
 § 21. (1) (Verfassungsbestimmung) Die E-Control ist für die Besorgung der Aufgaben, die ihr durch dieses Bundesgesetz sowie insbesondere durch folgende Gesetze, die darauf basierenden Verordnungen sowie das EU-Recht übertragen sind, zuständig:
 - 1. Bundesgesetz, mit dem die Organisation auf dem Gebiet der Elektrizitätswirtschaft neu geregelt wird (Elektrizitätswirtschafts- und -organisationsgesetz 2010 – ElWOG 2010), BGBl. I Nr. 143/1998;
 - 2. Bundesgesetz, mit dem die Ausübungsvoraussetzungen, die Aufgaben und die Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie geregelt werden, BGBl. I Nr. 121/2000;
 - 3. Bundesgesetz, mit dem Neuregelungen auf dem Gebiet der Erdgaswirtschaft erlassen werden (Gaswirtschaftsgesetz 2011 – GWG 2011), BGBl. I Nr. 107/2011;
-- 4. Bundesgesetz über Lenkungsmaßnahmen zur Sicherung der Energieversorgung (Energielenkungsgesetz 1982), BGBl. Nr. 545/1982;
+- 4. Bundesgesetz über Lenkungsmaßnahmen zur Sicherung der Energieversorgung (Energielenkungsgesetz 2012 – EnLG 2012), BGBl. I Nr. 41/2013;
 - 5. Bundesgesetz, mit dem Neuregelungen auf dem Gebiet der Elektrizitätserzeugung aus erneuerbaren Energieträgern und auf dem Gebiet der Kraft-Wärme-Kopplung erlassen werden (Ökostromgesetz – ÖSG), BGBl. I Nr. 149/2002;
 - 6. Bundesgesetz, mit dem Bestimmungen auf dem Gebiet der Kraft-Wärme-Kopplung neu erlassen werden (KWK-Gesetz), BGBl. I Nr. 111/2008;
 - 7. Verordnung (EG) Nr. 713/2009 und die auf Basis dieser Verordnung erlassenen Leitlinien;
@@ -366,13 +367,13 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (3) Ist die E-Control der Auffassung, dass eine den grenzüberschreitenden Handel betreffende Entscheidung einer anderen Regulierungsbehörde nicht im Einklang mit den gemäß der Richtlinie 2009/72/EG oder der Verordnung 714/2009/EG erlassenen Leitlinien steht, ist sie befugt, die Europäische Kommission davon in Kenntnis setzen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40133034","since":"2011-11-22","amended_by":"BGBl. I Nr. 107/2011"} -->
+<!-- {"label":"§ 28","id":"NOR40155182","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Berichtspflichten**
 § 28. (1) Die E-Control hat jährlich einen Tätigkeitsbericht zu erstellen und diesen dem Bundesminister für Wirtschaft, Familie und Jugend zu übermitteln. In diesem Bericht sind insbesondere die angefallenen und erledigten Geschäftsfälle, die Personalentwicklung und die aufgewendeten Finanzmittel darzustellen. Der Bericht ist in geeigneter Weise zu veröffentlichen. Der Bericht ist vom Bundesminister für Wirtschaft, Familie und Jugend im Wege des Ministerrates dem Nationalrat vorzulegen.
-(2) Die E-Control hat jährlich einen Marktbericht zu erstellen und diesen dem Bundesminister für Wirtschaft, Familie und Jugend, der Agentur sowie der Europäischen Kommission zu übermitteln. In dem Bericht ist darzulegen, welche Maßnahmen zur Erreichung der in § 4 genannten Ziele getroffen und welche Ergebnisse erzielt wurden. Im Rahmen dieses Berichts ist auch auf die Wirksamkeit der Maßnahmen zum Schutz der Kunden, insbesondere der Maßnahmen für die schutzbedürftigen Kunden, die Abschaltung von Kunden sowie das voranzugehende Mahnverfahren und die Inanspruchnahme einer Versorgung letzter Instanz, Bezug zu nehmen. Der Bericht ist in geeigneter Weise zu veröffentlichen.
+(2) Die E-Control hat jährlich einen Marktbericht zu erstellen und diesen dem Bundesminister für Wirtschaft, Familie und Jugend, der Agentur sowie der Europäischen Kommission zu übermitteln. In dem Bericht ist darzulegen, welche Maßnahmen zur Erreichung der in § 4 genannten Ziele getroffen und welche Ergebnisse erzielt wurden. Im Rahmen dieses Berichts ist auch auf die Wirksamkeit der Maßnahmen zum Schutz der Kunden, insbesondere der Maßnahmen für die schutzbedürftigen Kunden, die Abschaltung von Kunden sowie das voranzugehende Mahnverfahren und die Inanspruchnahme einer Grundversorgung, Bezug zu nehmen. Der Bericht ist in geeigneter Weise zu veröffentlichen.
 (3) Die E-Control hat jährlich jeweils bis 31. Juli einen Bericht über das Ergebnis ihres Monitorings der Versorgungssicherheit gemäß § 20i und § 20j Energielenkungsgesetz 1982 zu erstellen und in geeigneter Weise zu veröffentlichen und der Europäischen Kommission zu übermitteln. Bei der Erstellung dieses Berichtes können die Ergebnisse des Netzentwicklungsplans und der langfristigen Planung (§ 22 GWG 2011, § 37 ElWOG 2010) herangezogen werden.
-(4) Zur Beratung der Regulierungsbehörde in allgemeinen konsumentenschutzrechtlichen Fragen sowie bei Erstellung des Berichts gemäß Abs. 2 in Bezug auf Maßnahmen zum Schutz der Kunden, insbesondere der Maßnahmen für die schutzbedürftigen Kunden, die Abschaltung von Kunden sowie das voranzugehende Mahnverfahren und die Inanspruchnahme einer Versorgung letzter Instanz, wird eine Taskforce bei der Regulierungsbehörde eingerichtet. Ihr haben ua. auch Vertreter des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz, der Bundesarbeitskammer sowie des Österreichischen Gewerkschaftsbundes anzugehören.
+(4) Zur Beratung der Regulierungsbehörde in allgemeinen konsumentenschutzrechtlichen Fragen sowie bei Erstellung des Berichts gemäß Abs. 2 in Bezug auf Maßnahmen zum Schutz der Kunden, insbesondere der Maßnahmen für die schutzbedürftigen Kunden, die Abschaltung von Kunden sowie das voranzugehende Mahnverfahren und die Inanspruchnahme einer Grundversorgung, wird eine Taskforce bei der Regulierungsbehörde eingerichtet. Ihr haben ua. auch Vertreter des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz, der Bundesarbeitskammer sowie des Österreichischen Gewerkschaftsbundes anzugehören.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40124060","since":"2011-03-03"} -->
@@ -478,11 +479,12 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 § 41. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40124073","since":"2011-03-03"} -->
+<!-- {"label":"§ 42","id":"NOR40155183","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Inkrafttreten**
 § 42. (1) (Verfassungsbestimmung) Die Bestimmungen der § 1, § 6 Abs. 6, § 12 Abs. 1, 2 und 4 sowie § 21 Abs. 1 dieses Bundesgesetzes treten mit 3. März 2011 in Kraft. Gleichzeitig tritt das Energie-Regulierungsbehördengesetz, BGBl. I Nr. 121/2000, außer Kraft.
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 3. März 2011 in Kraft.
+(3) § 2, § 3 Z 7, § 4 Z 9, § 21 Abs. 1 Z 12, § 24 Abs. 1 Z 4, § 25a und § 25b in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013 treten mit dem, der Kundmachung folgenden Monatsersten in Kraft. § 9 und § 12 Abs. 4, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten mit 1. Jänner 2014 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40124074","since":"2011-03-03"} -->
