@@ -255,8 +255,6 @@ im Internet auf der Webseite des Bundesministeriums für Verkehr, Innovation und
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40187508","since":"2013-08-07","amended_by":"BGBl. I Nr. 46/2012"} -->
 
-**VI. ABSCHNITT**
-**Besatzung österreichischer Seeschiffe**
 **Krankenfürsorge an Bord**
 § 34. Um den an Bord von österreichischen Seeschiffen befindlichen Personen im Krankheitsfalle zu helfen, sind durch Verordnung Vorschriften über
 - 1. Ausrüstung der Seeschiffe und ihrer Rettungsboote mit Arznei- und anderen Hilfsmitteln der Krankenfürsorge;
