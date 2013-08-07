@@ -132,6 +132,12 @@ sind die Zweckzuschussanteile für das Jahr 2016 unverzüglich an den Bund zurü
 **Vollziehung**
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz, in Hinblick auf § 1 Abs. 1, § 3 Abs. 3, § 5 Abs. 4 und § 6 Abs. 3 im Einvernehmen mit der Bundesministerin für Finanzen, betraut.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40154705","since":"2013-08-07","amended_by":"BGBl. I Nr. 173/2013"} -->
+
+**Inkrafttreten**
+§ 10. (1) Der Titel sowie die §§ 2 Abs. 2 erster Satz, 2a, 3 Abs. 1 bis 4, 4 erster Satz, 5 Abs. 1 letzter Satz, 6 Abs. 3 letzter Satz und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 173/2013 treten rückwirkend mit 30. Juli 2011 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40130500","since":"2011-07-30"} -->
 
