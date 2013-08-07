@@ -19,11 +19,11 @@ language_status: "official"
 **Allgemeine Bestimmungen**
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die Zusammenarbeit zwischen den Justizbehörden der Republik Österreich und jenen der anderen Mitgliedstaaten der Europäischen Union in Strafverfahren gegen natürliche Personen und gegen Verbände (§ 1 Abs. 2 und 3 des Verbandsverantwortlichkeitsgesetzes – VbVG, BGBl. I Nr. 151/2005). Diese Zusammenarbeit umfasst
-- 1. die Anerkennung und Vollstreckung justizieller Entscheidungen insbesondere durch
-  - a) Übergabe von Personen,
-  - b) Sicherstellung von Beweismitteln und Vermögensgegenständen,
-  - c) Vollstreckung von vermögensrechtlichen Anordnungen und
-  - d) Vollstreckung von Geldsanktionen.
+- 1. die Anerkennung und Vollstreckung justizieller Entscheidungen, insbesondere durch
+  - a) Übergabe von Personen;
+  - b) Sicherstellung von Beweismitteln und Vermögensgegenständen;
+  - c) Vollstreckung von vermögensrechtlichen Anordnungen;
+  - d) Vollstreckung von Geldsanktionen;
   - e) Überwachung von Entscheidungen, in denen Bewährungsmaßnahmen angeordnet oder alternative Sanktionen verhängt wurden; und
   - f) Überwachung von Entscheidungen über die Anwendung gelinderer Mittel.
 - 2. die Rechtshilfe in Strafsachen, einschließlich der Bildung gemeinsamer Ermittlungsgruppen, der Zusammenarbeit mit Eurojust und dem Europäischen Justiziellen Netz (EJN) sowie der Zustellung von Urkunden;
@@ -1172,7 +1172,7 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40154967","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
 
-**Dritter Abschnitt**
+**Vierter Abschnitt**
 **Eurojust**
 **Aufgaben und Ziele**
 § 63. (1) Die Ziele, Zuständigkeiten, Aufgaben, innere Organisation und Arbeitsweise von Eurojust ergeben sich aus dem Beschluss 2002/187/JI über die Errichtung von Eurojust zur Verstärkung der Bekämpfung der schweren Kriminalität, ABl. L 2002/63, 1, in der Fassung des Beschlusses 2009/426/JI zur Stärkung von Eurojust und zur Änderung des Beschlusses 2002/187/JI über die Errichtung von Eurojust zur Verstärkung der Bekämpfung der schweren Kriminalität, ABl. L 2009/138, 14. Eurojust handelt durch seine nationalen Mitglieder oder das Kollegium.
@@ -1266,7 +1266,7 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40154968","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
 
-**Vierter Abschnitt**
+**Fünfter Abschnitt**
 **Europäisches Justizielles Netz**
 **Aufgaben und Ziele**
 § 69. Das Europäische Justizielle Netz (EJN) dient der Erleichterung des unmittelbaren Behördenverkehrs und der Zusammenarbeit zwischen Justizbehörden der Mitgliedstaaten durch aktive Vermittlung und Herstellung von direkten Kontakten unter Einschaltung der zuständigen Kontaktstellen anderer Mitgliedstaaten. Das EJN besteht aus den von den Mitgliedstaaten benannten Kontaktstellen. Darüber hinaus ergeben sich Aufgaben, Zusammensetzung und Arbeitsweise des EJN aus dem Beschluss 2008/976/JI über das Europäische Justizielle Netz, ABl. L 2008/348, 130.
