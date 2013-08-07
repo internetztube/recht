@@ -74,19 +74,19 @@ language_status: "official"
 § 7. Abweichend von Art. 7 der Verordnung (EG) Nr. 561/2006 und § 15 AZG kann bei Lenkerinnen und Lenkern an Tagen, an denen sie ausschließlich von Straßenbauämtern für den Winterdienst eingesetzt werden, die Lenkpause entfallen.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40114936","since":"2010-01-01"} -->
+<!-- {"label":"§ 7a","id":"NOR40154327","since":"2013-08-07","amended_by":"BGBl. II Nr. 231/2013"} -->
 
 **Regionaler Kraftfahrlinienverkehr**
-§ 7a. Abweichend von § 17 Abs. 1 AZG kann bei der Verwendung des Kontrollgerätes im Ortslinienverkehr im Sinne des § 103 Abs. 3b erster Halbsatz KFG unter der Voraussetzung, dass die jeweiligen Aufzeichnungen in der Betriebsstätte aufliegen, bis zum Ablauf des 31. Dezember 2013 von folgenden Bestimmungen des Arbeitszeitgesetzes und der Verordnung (EWG) Nr. 3821/85 abgewichen werden:
+§ 7a. Abweichend von § 17 Abs. 1 AZG kann bei der Verwendung des Kontrollgerätes im Ortslinienverkehr im Sinne des § 103 Abs. 3b erster Halbsatz KFG unter der Voraussetzung, dass die jeweiligen Aufzeichnungen in der Betriebsstätte aufliegen, bis zum Ablauf des 31. Dezember 2014 von folgenden Bestimmungen des Arbeitszeitgesetzes und der Verordnung (EWG) Nr. 3821/85 abgewichen werden:
 - 1. von der Verpflichtung zur Mitführung eines Nachweises über Zeiten während des laufenden Tages und der vergangenen 28 Tage, in denen sich die Lenkerin oder der Lenker in Krankenstand oder Urlaub befunden hat oder ein Fahrzeug gelenkt hat, für das keine Kontrollgerätepflicht besteht;
 - 2. von der Verpflichtung zur Mitführung der Schaublätter gemäß § 17a Abs. 1 Z 2 AZG in Verbindung mit Art. 15 Abs. 7 der Verordnung (EWG) Nr. 3821/85, soweit es sich um Lenkzeiten für den selben Betrieb handelt;
 - 3. von der Verpflichtung zur manuellen Eingabe gemäß § 17a Abs. 1 Z 1 AZG in Verbindung mit § 102a Abs. 6 und 8 KFG und Anhang I B Kapitel III Punkt 6.2. der Verordnung (EWG) Nr. 3821/85, wenn ein Lenkerwechsel erfolgt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40114937","since":"2010-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40154328","since":"2013-08-07","amended_by":"BGBl. II Nr. 231/2013"} -->
 
 **ABSCHNITT 4**
 **Schlussbestimmungen**
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 2010 in Kraft.
 (2) Die Lenker/innen-Ausnahmeverordnung (L-AVO), BGBl. II Nr. 23/2008, tritt mit Ablauf des 31. Dezember 2009 außer Kraft.
-(3) § 7a tritt mit Ablauf des 31. Dezember 2013 außer Kraft. Er ist jedoch weiterhin auf Sachverhalte anzuwenden, die sich bis zu diesem Zeitpunkt ergeben haben.
+(3) § 7a tritt mit Ablauf des 31. Dezember 2014 außer Kraft. Er ist jedoch weiterhin auf Sachverhalte anzuwenden, die sich bis zu diesem Zeitpunkt ergeben haben.
