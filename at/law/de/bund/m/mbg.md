@@ -863,7 +863,7 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 § 60. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Gesetze, sofern nicht ausdrücklich anderes bestimmt ist, in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40138790","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 61","id":"NOR40155548","since":"2013-08-07","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **In- und Außerkrafttreten**
 § 61. (1) Dieses Bundesgesetz tritt, mit Ausnahme des § 61 Abs. 4, mit 1. Juli 2001 in Kraft.
@@ -877,6 +877,7 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 (1h) § 1 Abs. 2, § 9 Abs. 1, § 10 Abs. 1, § 22a Abs. 1 und 2, § 24 Abs. 1, § 25 Abs. 1 bis 6, § 26 Abs. 4, § 31 Abs. 2, § 33 Abs. 3, § 48 Abs. 2 und 3, § 54 Abs. 2 und 6, § 56, § 57 Abs. 1 bis 3 und 5 sowie § 63, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009, treten mit 1. September 2009 in Kraft.
 (1i) (Verfassungsbestimmung) § 22 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009 tritt mit 1. September 2009 in Kraft.
 (1j) § 58 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(1k) Das Inhaltsverzeichnis, § 11 Abs. 2 und 5, § 22 Abs. 3 bis 5, § 23 Abs. 2, § 31 Abs. 3, § 32 Abs. 1, § 35 Abs. 3 und 4, § 54, § 56 samt Überschrift, § 57 Abs. 6 und § 58 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 181/2013, treten mit 1. Jänner 2014 in Kraft.
 (2) Mit Ablauf des 30. Juni 2001 treten außer Kraft:
 - 1. das Militärleistungsgesetz, BGBl. Nr. 174/1968, und
 - 2. der Art. I Z 8 des III. Hauptstückes des Militärstrafgesetzes.
@@ -884,6 +885,7 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 (3a) § 22 Abs. 9 tritt mit Ablauf des 30. September 2002 außer Kraft.
 (3b) § 62 Abs. 1 tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
 (3c) Die §§ 1 Abs. 10 und 62 Abs. 3a treten mit Ablauf des 31. August 2009 außer Kraft.
+(3d) § 31 Abs. 2, § 49 Abs. 2 und § 55 samt Überschrift treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (4) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 
 ## § 62
@@ -897,12 +899,13 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 (Anm.: Abs. 4 ist mit Ablauf des 31. 12. 2001 außer Kraft getreten)
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40109911","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 63","id":"NOR40155549","since":"2013-08-07","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **Vollziehung**
 § 63. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 59,
   - a) soweit es sich um Stempel- und Rechtsgebühren sowie um Bundesverwaltungsabgaben handelt, der Bundesminister für Finanzen und,
   - b) soweit es sich um Gerichts- und Justizverwaltungsgebühren handelt, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
-- 2. hinsichtlich der von den Gerichten anzuwendenden Bestimmungen der Bundesminister für Justiz und
+- 2. hinsichtlich der von den Gerichten anzuwendenden Bestimmungen der Bundesminister für Justiz,
+- 2a. hinsichtlich der Bestimmungen über das Bundesverwaltungsgericht der Bundeskanzler und
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Landesverteidigung und Sport.
