@@ -38,18 +38,19 @@ language_status: "official"
 (6) Das Geschäftsjahr des Forschungszentrums ist das Kalenderjahr.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40067139","since":"2005-08-11","amended_by":"BGBl. I Nr. 87/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40154475","since":"2013-08-07","amended_by":"BGBl. I Nr. 178/2013"} -->
 
 **Bundesamt für Wald**
 § 3. (1) Das Bundesamt für Wald hat seinen Sitz in Wien.
 (2) Der hoheitliche Wirkungsbereich des Bundesamtes für Wald umfasst die Wahrnehmung der dem Bundesamt für Wald
-- 1. gemäß Pflanzenschutzgesetz 1995, BGBl. Nr. 532, für forstliche Pflanzen gemäß Anhang zum Forstgesetz 1975, BGBl. Nr. 440, und deren Pflanzenerzeugnissen sowie
-- 2. gemäß Forstlichem Vermehrungsgutgesetz 2002, BGBl. I Nr. 110,
+- 1. gemäß Pflanzenschutzgesetz 2011, BGBl. I Nr. 10/2011, für forstliche Pflanzen gemäß Anhang zum Forstgesetz 1975, BGBl. Nr. 440/1975, und deren Pflanzenerzeugnissen,
+- 2. gemäß Forstlichem Vermehrungsgutgesetz 2002, BGBl. I Nr. 110/2002, sowie
+- 3. gemäß Holzhandelsüberwachungsgesetz, BGBl. I Nr. 178/2013,
 übertragenen Vollzugsaufgaben.
 (3) Gegen Bescheide des Bundesamtes für Wald ist in Angelegenheiten gemäß Abs. 2 Berufung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zulässig, wobei dieser auch sachlich in Betracht kommende Oberbehörde ist.
 (4) Bei der Wahrnehmung seiner Aufgaben gemäß Abs. 2 hat das Bundesamt für Wald die Verwaltungsverfahrensgesetze anzuwenden.
 (5) Das Bundesamt für Wald hat sich, um die Vollziehung der in Abs. 2 angeführten Aufgaben zu bewirken, auch des Forschungszentrums zu bedienen, fachlich befähigte Kontrollorgane einzusetzen und ihnen zu diesem Zwecke eine entsprechende Ausweisurkunde auszustellen.
-(6) Für Tätigkeiten des Bundesamtes für Wald anlässlich der Vollziehung der in Abs. 2 angeführten hoheitlichen Aufgaben ist eine Gebühr nach Maßgabe eines Tarifes (§ 57 AVG) zu entrichten, den das Bundesamt für Wald mit Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen kostendeckend festzusetzen hat. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen im jeweiligen Ressort kein schriftlicher Widerspruch durch zumindest einen der angeführten Bundesminister erfolgt. In diesem Tarif können Vorschriften über die Einhebung der Gebühr, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden. Bis zur Erlassung dieses Tarifs bleiben die nach den in Abs. 2 angeführten Bundesgesetzen jeweils erlassenen Tarife in Geltung. Gebühren für Tätigkeiten anlässlich der Kontrolle, ausgenommen solcher, welche nach gemeinschaftsrechtlichen Vorschriften vorgeschrieben sind, fallen jedoch nur dann an, wenn Zuwiderhandlungen gegen Bestimmungen der in Abs. 1 angeführten Bundesgesetze festgestellt werden. Im Verwaltungsstrafverfahren sind im Straferkenntnis dem Beschuldigten neben einer Verwaltungsstrafe die Gebühren vorzuschreiben; diese sind unmittelbar an das Bundesamt für Wald zu entrichten.
+(6) Für Tätigkeiten des Bundesamtes für Wald anlässlich der Vollziehung der in Abs. 2 angeführten hoheitlichen Aufgaben ist eine Gebühr nach Maßgabe eines Tarifes (§ 57 AVG) zu entrichten, den das Bundesamt für Wald mit Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen kostendeckend festzusetzen hat. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen im jeweiligen Ressort kein schriftlicher Widerspruch durch zumindest einen der angeführten Bundesminister erfolgt. In diesem Tarif können Vorschriften über die Einhebung der Gebühr, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden. Bis zur Erlassung dieses Tarifs bleiben die nach den in Abs. 2 angeführten Bundesgesetzen jeweils erlassenen Tarife in Geltung. Gebühren für Tätigkeiten anlässlich der Kontrolle, ausgenommen solcher, welche nach unionsrechtlichen Vorschriften vorgesehen sind, fallen jedoch nur dann an, wenn Zuwiderhandlungen gegen Bestimmungen der in Abs. 2 angeführten Bundesgesetze festgestellt werden. Im Verwaltungsstrafverfahren sind im Straferkenntnis dem Beschuldigten neben einer Verwaltungsstrafe die Gebühren vorzuschreiben; diese sind unmittelbar an das Bundesamt für Wald zu entrichten.
 (7) Das Bundesamt für Wald hat ein Amtsblatt herauszugeben und dieses in geeigneter Form den betroffenen Verkehrskreisen zugänglich zu machen. In diesem Amtsblatt sind insbesondere kundzumachen:
 - 1. Verlautbarungen aufgrund der in Abs. 2 angeführten Bundesgesetze;
 - 2. der Tarif gemäß Abs. 6.
