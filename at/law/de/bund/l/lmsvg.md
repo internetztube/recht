@@ -966,7 +966,7 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 (5) Die WECO hat sich eine Geschäftsordnung zu geben, die der Genehmigung des Bundesministers für Gesundheit bedarf.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40074177","since":"2006-01-21"} -->
+<!-- {"label":"§ 81","id":"NOR40153560","since":"2013-08-07","amended_by":"BGBl. I Nr. 171/2013"} -->
 
 **4. Hauptstück**
 **Strafbestimmungen**
@@ -975,7 +975,7 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 **Tatbestände**
 § 81. (1) Wer gesundheitsschädliche Lebensmittel, Gebrauchsgegenstände oder kosmetische Mittel in Verkehr bringt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Hat die im Abs. 1 mit Strafe bedrohte Tat die Gefahr der Verbreitung einer übertragbaren Krankheit unter Menschen zur Folge, so ist der Täter mit Freiheitsstrafe bis zu zwei Jahren, hat sie aber den Tod eines Menschen oder eine Gefahr für Leib oder Leben einer größeren Zahl von Menschen zur Folge, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(3) Wer Fleisch, welches nach den Bestimmungen dieses Bundesgesetzes der Untersuchungspflicht unterliegt, oder Zubereitungen von solchem Fleisch als Lebensmittel in Verkehr bringt, ohne dass es den vorgeschriebenen Untersuchungen unterzogen wurde, oder genussuntaugliches Fleisch als Lebensmittel in Verkehr bringt, ist, sofern die Handlung nicht nach Abs. 1 mit Strafe bedroht ist, mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(3) Wer Fleisch, welches nach den Bestimmungen dieses Bundesgesetzes der Untersuchungspflicht unterliegt, oder Zubereitungen von solchem Fleisch als Lebensmittel in Verkehr bringt, ohne dass es den vorgeschriebenen Untersuchungen unterzogen wurde, oder genussuntaugliches Fleisch als Lebensmittel in Verkehr bringt, ist, sofern die Handlung nicht nach Abs. 1 mit Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40074178","since":"2006-01-21"} -->
@@ -1036,7 +1036,7 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 § 89. Das Gericht oder die Staatsanwaltschaft haben den jeweils zuständigen Landeshauptmann und den Bundesminister für Gesundheit über den Ausgang der nach diesem Abschnitt anhängigen Strafverfahren zu verständigen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40122351","since":"2011-01-01","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 90","id":"NOR40153561","since":"2013-08-07","amended_by":"BGBl. I Nr. 171/2013"} -->
 
 **2. Abschnitt**
 **Verwaltungsstrafbestimmungen**
@@ -1048,18 +1048,18 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 - 4. kosmetische Mittel, deren bestimmungsgemäße Verwendbarkeit nicht gewährleistet ist oder die mit irreführenden Angaben oder verbotenen krankheitsbezogenen Angaben versehen sind, oder in irreführender oder verbotener krankheitsbezogener Aufmachung,
 - 5. Gebrauchsgegenstände, die bei bestimmungsgemäßem Gebrauch geeignet sind, Lebensmittel derart zu beeinflussen, dass diese für den menschlichen Verzehr ungeeignet oder wertgemindert sind,
 - 6. Gebrauchsgegenstände, die bei bestimmungsgemäßem Gebrauch geeignet sind, kosmetische Mittel derart zu beeinflussen, dass deren bestimmungsgemäße Verwendbarkeit nicht gewährleistet ist oder sie wertgemindert sind,
-in Verkehr bringt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall bis zu 40 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+in Verkehr bringt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall bis zu 100 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen. Bei vorsätzlichen Verstößen gegen Z 1 und 2, die in Kenntnis der Rechtwidrigkeit des Handelns begangen werden, ist, sofern die Folgen der Übertretung nicht unbedeutend sind, eine Geldstrafe in der Höhe von zumindest 700 Euro, bei Wiederholung von 4000 Euro festzusetzen. Im Fall der Uneinbringlichkeit ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
 (2) Wer
 - 1. Lebensmittel mit irreführenden oder krankheitsbezogenen Angaben oder in irreführender oder krankheitsbezogener Aufmachung,
 - 2. Gebrauchsgegenstände mit irreführenden oder krankheitsbezogenen Angaben oder in irreführender oder krankheitsbezogener Aufmachung,
 - 3. kosmetische Mittel mit irreführenden Angaben oder verbotenen krankheitsbezogenen Angaben oder in irreführender oder verbotener krankheitsbezogener Aufmachung,
-bewirbt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall bis zu 40 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+bewirbt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall bis zu 100 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen. Bei vorsätzlichen Verstößen gegen Z 1, die in Kenntnis der Rechtswidrigkeit des Handelns begangen werden, ist, sofern die Folgen der Übertretung nicht unbedeutend sind, eine Geldstrafe in der Höhe von zumindest 700 Euro, bei Wiederholung von 4000 Euro festzusetzen. Im Fall der Uneinbringlichkeit ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
 (3) Wer
 - 1. den in der Anlage genannten unmittelbar anwendbaren Rechtsakten der Europäischen Gemeinschaft oder den näheren Vorschriften zur Durchführung dieser Rechtsakte gemäß § 4 Abs. 3 oder § 15 zuwiderhandelt,
 - 2. den Bestimmungen einer auf Grund der §§ 6, 7 Abs. 1, 9 Abs. 2, 10 Abs. 7 oder 8, 11, 12, 13, 14, 19, 20, 34, 47 Abs. 2 oder 57 Abs. 1 erlassenen Verordnung zuwiderhandelt,
 - 3. den Bestimmungen der in den §§ 96 und 97 angeführten Rechtsvorschriften zuwiderhandelt,
 - 4. den Bestimmungen des in § 24 Abs. 1 Z 1 angeführten unmittelbar anwendbaren Rechtsaktes der Europäischen Gemeinschaft zuwiderhandelt.
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall bis zu 40 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall bis zu 100 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (4) Wer
 - 1. den Bestimmungen der §§ 9 Abs. 1, 10 Abs. 1 oder 17 Abs. 1 zuwiderhandelt,
 - 2. den Verpflichtungen der §§ 21, 22, 36 Abs. 7, 38, 47 Abs. 1 oder 52 zuwiderhandelt,
@@ -1069,7 +1069,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 6. Anordnungen von Maßnahmen gemäß § 49 Abs. 3 oder 6 nicht Folge leistet,
 - 7. ohne Bewilligung gemäß § 73 entgeltlich Untersuchungen durchführt und Gutachten im Sinne dieses Bundesgesetzes erstattet, den Bestimmungen des § 73 Abs. 3, 4 oder 6 zuwiderhandelt oder die Durchführung der Bestimmung des § 73 Abs. 5 verweigert,
 - 8. der Verpflichtung des § 74 zuwiderhandelt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall bis zu 40 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall bis zu 100 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (5) Wer der Bestimmung des § 8 Abs. 1 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 10 000 Euro, im Wiederholungsfall bis zu 20 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (6) Wer
 - 1. sich als beauftragter amtlicher Tierarzt oder amtlicher Fachassistent vorsätzlich oder grob fahrlässig nicht an Weisungen über die Durchführungen der Untersuchungen und Kontrollen hält,
@@ -1108,7 +1108,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 94. Gegen Bescheide der unabhängigen Verwaltungssenate in den Ländern, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40150321","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 95","id":"NOR40153562","since":"2013-08-07","amended_by":"BGBl. I Nr. 171/2013"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
@@ -1152,6 +1152,7 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 (17) §§ 78 und 79 treten mit 1. April 2011 außer Kraft. Gleichzeitig treten § 10 Abs. 7 und 8, § 11 hinsichtlich der Wortfolge „der Codexkommission“, § 12, § 13 Abs. 1, § 14, § 15 und § 24 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2010 in Kraft.
 (18) § 38 Abs. 1 Z 6 und § 74 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2010 sowie § 90 Abs. 4 Z 8 treten mit 1. Jänner 2011 in Kraft.
 (19) § 28 Abs. 2 vorletzter Satz, § 40, § 58 Abs. 3, § 59 Abs. 5, § 91 Abs. 2 und § 94 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft. § 28 Abs. 6, § 39 Abs. 5 und § 45 Abs. 7 treten mit 1. Jänner 2014 außer Kraft.
+(20) Auf strafbare Handlungen, die vor dem Inkrafttreten der § 81 Abs. 3 und § 90 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2013 begangen worden sind, sind die gerichtlichen Strafbestimmungen und die Verwaltungsstrafbestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 anzuwenden.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40074193","since":"2006-01-21"} -->
