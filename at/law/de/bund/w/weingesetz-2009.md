@@ -365,13 +365,13 @@ die politischen Bezirke Leibnitz, Graz Stadt, Graz Umgebung, Deutschlandsberg, V
 erlassen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40111460","since":"2009-11-18"} -->
+<!-- {"label":"§ 23","id":"NOR40153636","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **2. Abschnitt**
 **Sonstige Vorschriften**
 **Mengenbeschränkung**
 § 23. (1) Weinbautreibende (Bewirtschafter von Weingartenflächen) dürfen je Ernte eines Jahrgangs nicht mehr als die Hektarhöchstmenge an Wein gemäß § 8, an Land-, Qualitäts- oder Prädikatswein oder an für deren Erzeugung bestimmte Weintrauben in Verkehr bringen.
-(2) Die Hektarhöchstmenge beträgt 9000 kg Weintrauben oder 6750 l Wein je Hektar im Rebflächenverzeichnis eingetragener und bepflanzter Weingartenfläche zur Herstellung von Wein gemäß § 8 oder von Land-, Qualitäts- oder Prädikatswein.
+(2) Die Hektarhöchstmenge beträgt 9 000 kg Weintrauben oder 6 750 l Wein je Hektar im Rebflächenverzeichnis eingetragener und bepflanzter Weingartenfläche zur Herstellung von Wein gemäß § 8 oder von Land-, Qualitäts- oder Prädikatswein. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung auf Antrag des Nationalen Weinkomitees die Hektarhöchstmenge für die Ernte eines Jahres um bis zu 20 % senken oder erhöhen, falls dies die klimatischen oder weinwirtschaftlichen Rahmenbedingungen für dieses Jahr erfordern.
 (3) Wird die Hektarhöchstmenge gemäß Abs. 2 überschritten, so darf die gesamte Menge der Ernte eines Jahrgangs nur als Wein ohne Rebsorten- und Jahrgangsbezeichnung in Verkehr gebracht werden.
 
 ## § 24
@@ -427,11 +427,11 @@ erlassen.
 § 28. Zur Sicherung einer ausreichenden Überwachung der Beförderung von Weinbauerzeugnissen im Inland, innerhalb der Gemeinschaft sowie bei der Ein- und Ausfuhr hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die näheren Bestimmungen über Art, Form, Inhalt und Verwendung von Begleitpapieren und deren Überwachung durch Verordnung zu regeln.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40111466","since":"2009-11-18"} -->
+<!-- {"label":"§ 29","id":"NOR40153637","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Ernte- und Erzeugungsmeldung und Bestandsmeldung**
-§ 29. (1) Jeder Erzeuger von Trauben, aus denen Wein gewonnen wurde, hat mit Stichtag 30. November jährlich bis zum 15. Dezember der Gemeinde, in deren Bereich die Betriebsstätte liegt, eine Ernte- und Erzeugungsmeldung und ebenfalls jährlich bis zu diesem Datum ein aktualisiertes Stammdatenerhebungsblatt abzugeben oder diese Mitteilungen im Wege der Weindatenbank beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erstatten. Im Falle einer wiederholten Zuwiderhandlung gegen diese Verpflichtung darf für die gesamte Menge der Ernte des zuletzt betroffenen Jahrganges kein Antrag zur Erlangung der staatlichen Prüfnummer für Qualitätswein gestellt und diese lediglich als Wein ohne nähere Herkunftsangabe als Österreich und ohne Rebsorten- oder Jahrgangsbezeichnung in Verkehr gebracht werden. Die Verhängung einer Verwaltungsstrafe wegen eines Verstoßes gegen eine der obigen Meldepflichten, lässt die Verpflichtung zur Meldung unberührt.
-(2) Jeder Erzeuger von Trauben, aus denen Wein gewonnen wurde, hat mit Stichtag 31. Juli jährlich bis zum 15. August an diejenige Gemeinde eine Bestandsmeldung (Meldung der vorhandenen Menge an Wein) abzugeben, in deren Bereich die Betriebsstätte liegt. Bestandsmeldungen sind auch von Weinhandelsbetrieben und Winzergenossenschaften abzugeben.
+§ 29. (1) Jeder Erzeuger von Trauben hat eine Erntemeldung abzugeben. Jeder Erzeuger von Trauben, aus denen mehr als 3 000 Liter Wein gewonnen wurde, hat mit Stichtag 30. November jährlich bis zum 15. Dezember beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Wege der Weindatenbank eine Ernte- und Erzeugungsmeldung sowie ein aktualisiertes Stammdatenerhebungsblatt abzugeben. Ist die elektronische Übermittlung mangels technischer Voraussetzungen für diesen Erzeuger unzumutbar oder werden eine geringere Menge an Trauben erzeugt, so können die Ernte- und Erzeugungsmeldung sowie das Stammdatenerhebungsblatt bei der Gemeinde, in deren Bereich die Betriebsstätte liegt, abgegeben werden. Im Falle einer wiederholten Zuwiderhandlung gegen diese Verpflichtung darf für die gesamte Menge der Ernte des zuletzt betroffenen Jahrganges kein Antrag zur Erlangung der staatlichen Prüfnummer für Qualitätswein gestellt und diese lediglich als Wein ohne nähere Herkunftsangabe als Österreich und ohne Rebsorten- oder Jahrgangsbezeichnung in Verkehr gebracht werden. Die Verhängung einer Verwaltungsstrafe wegen eines Verstoßes gegen eine der obigen Meldepflichten, lässt die Verpflichtung zur Meldung unberührt.
+(2) Jeder Erzeuger von Trauben hat eine Bestandsmeldung abzugeben. Jeder Erzeuger von Trauben aus denen mehr als 3 000 Liter Wein gewonnen wurde, hat mit Stichtag 31. Juli jährlich bis zum 15. August beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Wege der Weindatenbank eine Bestandsmeldung (Meldung der vorhandenen Menge an Wein) abzugeben. Ist die elektronische Übermittlung mangels technischer Voraussetzungen für diesen Erzeuger unzumutbar oder werden eine geringere Menge an Trauben erzeugt, so kann die Bestandsmeldung bei der Gemeinde, in deren Bereich die Betriebsstätte liegt, abgegeben werden. Bestandsmeldungen sind auch von Weinhandelsbetrieben und Winzergenossenschaften beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Wege der Weindatenbank abzugeben.
 (3) Die Gemeinde hat die Ernte- und Erzeugungsmeldungen sowie die Bestandsmeldungen umgehend an die Bundeskellereiinspektion weiterzuleiten.
 
 ## § 30
@@ -914,9 +914,11 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 § 73. Sofern in diesem Bundesgesetz nicht ausdrücklich anderes bestimmt ist, ist mit seiner Vollziehung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, in Angelegenheiten jedoch, die den Wirkungsbereich eines anderen Bundesministers betreffen, dieser Bundesminister betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40152410","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 74","id":"NOR40154162","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 74. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Weingesetz 1999 über den Verkehr mit Wein und Obstwein (Weingesetz 1999), BGBl. I Nr. 141/1999, mit Ausnahme der Verfassungsbestimmung des § 29 (Mengenbeschränkung), außer Kraft.
 (2) § 9 Abs. 1 Z 3, § 11 Abs. 2 Einleitungsteil, § 16 Abs. 2, § 21 Abs. 1 erster Satz, § 34 Abs. 1, § 46 Abs. 1 Z 6 und 7, § 57 Abs. 1 Z 8, § 61 Abs. 1 Z 4, § 67 Abs. 4 sowie § 74 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (4) § 71 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2013 tritt mit 13. Dezember 2014 in Kraft.
+(4) (Verfassungsbestimmung) Das Weingesetz 1999, BGBl. I Nr. 141/1999, tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 177/2013 außer Kraft.
+(5) Die §§ 23 und 29 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
