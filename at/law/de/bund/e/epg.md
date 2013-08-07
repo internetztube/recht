@@ -409,9 +409,10 @@ Müsste der Exekutionstitel im Ausland erwirkt oder müssten die angeführten Ex
 § 44. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40112746","since":"2010-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40154957","since":"2013-08-07","amended_by":"BGBl. I Nr. 179/2013"} -->
 
-§ 45. Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
+§ 45. (1)Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
+(2) §§ 8 und 43 in der Fassung des Adoptionsrechts-Änderungsgesetzes 2013, BGBl. I Nr. 179/2013, treten mit 1. August 2013 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40112747","since":"2010-01-01"} -->
