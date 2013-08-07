@@ -24,43 +24,43 @@ language_status: "official"
 (4) Der 2., 6. und 7. Teil – ausgenommen die §§ 6 Abs. 2 bis 6, 26 Abs. 3 und 4, 37 Abs. 1 und 2, 38 Abs. 1 bis 3, 107, 109 Abs. 7, 122 Abs. 1 und 135 – gelten nicht für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau sowie für den Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40125612","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40155127","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten als
-- 1. “Fahrzeuge”: Binnenschiffe einschließlich Kleinfahrzeuge, Fahrgastschiffe, Sportfahrzeuge, Fähren, schwimmende Geräte und Seeschiffe (§ 2 Z 2 des Seeschifffahrtsgesetzes, BGBl. Nr. 174/1981);
-- 2. “Fahrgastschiffe”: Fahrzeuge, die zur Beförderung von mehr als zwölf Fahrgästen zugelassen sind;
-- 3. “Kleinfahrzeuge”: Fahrzeuge, deren Länge gemessen am Schiffskörper, weniger als 20 m beträgt, ausgenommen Fahrgastschiffe;
+- 1. „Fahrzeuge“: Binnenschiffe einschließlich Kleinfahrzeuge, Fahrgastschiffe, Sportfahrzeuge, Fähren, schwimmende Geräte und Seeschiffe (§ 2 Z 2 des Seeschifffahrtsgesetzes, BGBl. Nr. 174/1981);
+- 2. „Fahrgastschiffe“: Fahrzeuge, die zur Beförderung von mehr als zwölf Fahrgästen zugelassen sind;
+- 3. „Kleinfahrzeuge“: Fahrzeuge, deren Länge gemessen am Schiffskörper, weniger als 20 m beträgt, ausgenommen Fahrgastschiffe;
 - 4. „Sportfahrzeug“: Fahrzeug, das für Sport- oder Erholungszwecke bestimmt ist, und kein Fahrgastschiff ist;
-- 5. “Fähre”: Fahrzeug, das dem Fährverkehr dient;
-- 6. “Schwimmendes Gerät”: schwimmende Konstruktion mit technischen Einrichtungen, die für Arbeiten auf Gewässern bestimmt ist (zB Bagger, Elevator, Hebebock, Kran);
-- 7. “Motorfahrzeug”: Fahrzeug, das mit einem Maschinenantrieb ausgestattet ist; als Ausstattung gilt Einbau, Anhängen oder sonstiges Mitführen eines zur Fortbewegung des Fahrzeuges bestimmten Maschinenantriebes;
-- 8. “Segelfahrzeug”: Fahrzeug, das seinen Antrieb ausschließlich durch Wind erhält;
-- 9. “Ruderfahrzeug”: Fahrzeug, das seinen Antrieb ausschließlich durch menschliche Muskelkraft erhält;
+- 5. „Fähre“: Fahrzeug, das dem Fährverkehr dient;
+- 6. „Schwimmendes Gerät“: schwimmende Konstruktion mit technischen Einrichtungen, die für Arbeiten auf Gewässern bestimmt ist (zB Bagger, Elevator, Hebebock, Kran);
+- 7. „Motorfahrzeug“: Fahrzeug, das mit einem Maschinenantrieb ausgestattet ist; als Ausstattung gilt Einbau, Anhängen oder sonstiges Mitführen eines zur Fortbewegung des Fahrzeuges bestimmten Maschinenantriebes;
+- 8. „Segelfahrzeug“: Fahrzeug, das seinen Antrieb ausschließlich durch Wind erhält;
+- 9. „Ruderfahrzeug“: Fahrzeug, das seinen Antrieb ausschließlich durch menschliche Muskelkraft erhält;
 - 10. „Raft“: aufblasbares Ruderfahrzeug, das zum Befahren von Flüssen mit hoher Strömungsgeschwindigkeit (Wildwasser) bestimmt ist;
-- 11. “Verband”: Zusammenstellung aus einem oder mehreren geschleppten, geschobenen oder gekuppelten Fahrzeugen oder Schwimmkörpern und einem oder mehreren schleppenden oder schiebenden Motorfahrzeugen;
-- 12. “Schwimmkörper”: Flöße und andere fahrtaugliche Konstruktionen, Zusammenstellungen oder Gegenstände mit oder ohne Maschinenantrieb, die weder Fahrzeuge noch schwimmende Anlagen sind (zB Segelbretter, unbemannte Schlepp- und Wasserschischleppgeräte);
-- 13. “Floß”: schwimmende Zusammenstellung von Auftriebskörpern, insbesondere von Hölzern;
-- 14. “Schwimmende Anlage”: schwimmende Einrichtung, die nicht zur Fortbewegung bestimmt ist (zB schwimmende Schifffahrtsanlagen, Badeanstalten, Einrichtungen, die dem Wohnen oder dem Sport dienen);
-- 15. “Länge”: Länge über alles (ohne Anhänge, wie zB Bugspriet oder Steuer);
-- 16. “Antriebsleistung”: Leistung der Antriebsmaschinen, bei Außenbordmotoren die Leistung an der Propellerwelle;
-- 17. “Schifffahrtszeichen”: Zeichen, die der Verkehrsregelung oder der Bezeichnung des Fahrwassers oder der Fahrrinne dienen;
-- 18. “Wasserstraße”: Gewässer, auf dem wegen seiner besonderen Bedeutung für die gewerbsmäßige Schifffahrt oder auf Grund zwischenstaatlicher Vereinbarungen erhöhte Anforderungen hinsichtlich der Schifffahrt gestellt und Maßnahmen zur Gewährleistung der Flüssigkeit des Verkehrs, der Ordnung an Bord sowie der Ordnung beim Stilliegen getroffen werden müssen;
-- 19. “Schifffahrtsanlage”: Anlage, die unmittelbar Zwecken der Schifffahrt dient (zB Hafen, Lände, Schleuse, Fähranlage, Schiffumschlagsanlage, Versorgungsanlage, Sportanlage); eine Anlage an Land, die nur mittelbar Zwecken der Schifffahrt dient (zB Tanklager, Lagerhaus, Werkstätte), ist keine Schifffahrtsanlage;
-- 20. “Hafen”: Schifffahrtsanlage, die aus mindestens einem Becken besteht und mit Einrichtungen zum Festmachen von Fahrzeugen zum Zweck des Umschlages, der Versorgung oder des Schutzes ausgestattet ist;
-- 21. “Landungsplatz”: jeder Platz, an dem eine mechanische Verbindung zwischen einem Fahrzeug oder Schwimmkörper und dem Ufer hergestellt wird;
-- 22. “Liegeplatz”: ein zum Stilliegen von Fahrzeugen oder Schwimmkörpern bestimmter Platz;
-- 23. “Lände”: Landungsplatz mit Einrichtungen zum Festmachen von Fahrzeugen oder Schwimmkörpern, ausgenommen Häfen;
-- 24. “Versorgungsanlage”: Schifffahrtsanlage zur Versorgung von Fahrzeugen oder Schwimmkörpern mit Treibstoffen und Betriebsstoffen (zB Bunkerstation, Schiffstankstelle); eine Versorgungsanlage gilt nicht als Mineralölumschlagsanlage;
-- 25. “Sportanlage”: Schifffahrtsanlage, die Sport- oder Vergnügungszwecken dient; eine Anlage, die auch gewerblichen Zwecken dient, gilt nicht als Sportanlage;
-- 26. “Treppelweg”: an den Ufern oder auf oder neben den Dämmen von Wasserstraßen entlangführende Wege und deren Verbindung zu Straßen mit öffentlichem Verkehr, soweit sie in der Verfügungsberechtigung des Bundes stehen; sie dienen nicht dem öffentlichen Verkehr;
-- 27. “Verfügungsberechtigter”: ein auf Grund eines Rechtstitels zur Benützung einer Sache Berechtigter (zB Eigentümer, Bestandnehmer, Leasingnehmer, Entlehner);
-- 28. “Linienverkehr”: eine dem öffentlichen Verkehr dienende, fahrplanmäßige Beförderung von Fahrgästen zwischen bestimmten Anlegestellen;
-- 29. “Gelegenheitsverkehr”: eine dem öffentlichen Verkehr dienende, nicht fahrplanmäßige Beförderung von Fahrgästen;
-- 30. “Remork”: das Schleppen, Schieben oder gekuppelte Mitführen von Fahrzeugen oder Schwimmkörpern, soweit diese nicht in der Verfügungsberechtigung des Remorkierenden stehen, mit Motorfahrzeugen;
-- 31. “Fährverkehr”: eine dem öffentlichen Verkehr dienende, fahrplanmäßige Beförderung von Fahrgästen oder Gütern zwischen bestimmten Anlegestellen einander gegenüberliegender Ufer eines Gewässers;
-- 32. (Anm.: aufgehoben durch BGBl. I Nr. 78/2008)
-- 33. “Waterbike (Personal Watercraft – Wassermotorrad)”:
+- 11. „Verband“: Zusammenstellung aus einem oder mehreren geschleppten, geschobenen oder gekuppelten Fahrzeugen oder Schwimmkörpern und einem oder mehreren schleppenden oder schiebenden Motorfahrzeugen;
+- 12. „Schwimmkörper“: Flöße und andere fahrtaugliche Konstruktionen, Zusammenstellungen oder Gegenstände mit oder ohne Maschinenantrieb, die weder Fahrzeuge noch schwimmende Anlagen sind (zB Segelbretter, auch maschinengetriebene; unbemannte Schlepp- und Wasserschischleppgeräte; maschinengetriebene Konstruktionen, bei denen Antrieb oder Steuerung nicht auf hydrodynamischer Wirkung beruhen; Amphibienfahrzeuge sowie sonstige schwimmfähig gemachte Landfahrzeuge; auf Auftriebskörpern aufgebaute gebäudeähnliche Konstruktionen);
+- 13. „Floß“: schwimmende Zusammenstellung von Auftriebskörpern, insbesondere von Hölzern;
+- 14. „Schwimmende Anlage“: schwimmende Einrichtung, die nicht zur Fortbewegung bestimmt ist (zB schwimmende Schifffahrtsanlagen, Badeanstalten, Einrichtungen, die dem Wohnen oder dem Sport dienen);
+- 15. „Länge“: Länge über alles (ohne Anhänge, wie zB Bugspriet oder Steuer);
+- 16. „Antriebsleistung“: Leistung der Antriebsmaschinen, bei Außenbordmotoren die Leistung an der Propellerwelle;
+- 17. „Schifffahrtszeichen“: Zeichen, die der Verkehrsregelung oder der Bezeichnung des Fahrwassers oder der Fahrrinne dienen;
+- 18. „Wasserstraße“: Gewässer, auf dem wegen seiner besonderen Bedeutung für die gewerbsmäßige Schifffahrt oder auf Grund zwischenstaatlicher Vereinbarungen erhöhte Anforderungen hinsichtlich der Schifffahrt gestellt und Maßnahmen zur Gewährleistung der Flüssigkeit des Verkehrs, der Ordnung an Bord sowie der Ordnung beim Stilliegen getroffen werden müssen;
+- 19. „Schifffahrtsanlage“: Anlage, die unmittelbar Zwecken der Schifffahrt dient (zB Hafen, Lände, Schleuse, Fähranlage, Schiffumschlagsanlage, Versorgungsanlage, Sportanlage); eine Anlage an Land, die nur mittelbar Zwecken der Schifffahrt dient (zB Tanklager, Lagerhaus, Werkstätte), ist keine Schifffahrtsanlage;
+- 20. „Hafen“: Schifffahrtsanlage, die aus mindestens einem Becken besteht und mit Einrichtungen zum Festmachen von Fahrzeugen zum Zweck des Umschlages, der Versorgung oder des Schutzes ausgestattet ist;
+- 21. „Landungsplatz“: jeder Platz, an dem eine mechanische Verbindung zwischen einem Fahrzeug oder Schwimmkörper und dem Ufer hergestellt wird;
+- 22. „Liegeplatz“: ein zum Stilliegen von Fahrzeugen oder Schwimmkörpern bestimmter Platz;
+- 23. „Lände“: Landungsplatz mit Einrichtungen zum Festmachen von Fahrzeugen oder Schwimmkörpern, ausgenommen Häfen;
+- 24. „Versorgungsanlage“: Schifffahrtsanlage zur Versorgung von Fahrzeugen oder Schwimmkörpern mit Treibstoffen und Betriebsstoffen (zB Bunkerstation, Schiffstankstelle); eine Versorgungsanlage gilt nicht als Mineralölumschlagsanlage;
+- 25. „Sportanlage“: Schifffahrtsanlage, die Sport- oder Vergnügungszwecken dient; eine Anlage, die auch gewerblichen Zwecken dient, gilt nicht als Sportanlage;
+- 26. „Treppelweg“: an den Ufern oder auf oder neben den Dämmen von Wasserstraßen entlangführende Wege und deren Verbindung zu Straßen mit öffentlichem Verkehr, soweit sie in der Verfügungsberechtigung des Bundes stehen; sie dienen nicht dem öffentlichen Verkehr;
+- 27. „Verfügungsberechtigter“: ein auf Grund eines Rechtstitels zur Benützung einer Sache Berechtigter (zB Eigentümer, Bestandnehmer, Leasingnehmer, Entlehner);
+- 28. „Linienverkehr“: eine dem öffentlichen Verkehr dienende, fahrplanmäßige Beförderung von Fahrgästen zwischen bestimmten Anlegestellen;
+- 29. „Gelegenheitsverkehr“: eine dem öffentlichen Verkehr dienende, nicht fahrplanmäßige Beförderung von Fahrgästen;
+- 30. „Remork“: das Schleppen, Schieben oder gekuppelte Mitführen von Fahrzeugen oder Schwimmkörpern, soweit diese nicht in der Verfügungsberechtigung des Remorkierenden stehen, mit Motorfahrzeugen;
+- 31. „Fährverkehr“: eine dem öffentlichen Verkehr dienende, fahrplanmäßige Beförderung von Fahrgästen oder Gütern zwischen bestimmten Anlegestellen einander gegenüberliegender Ufer eines Gewässers;
+(Anm.: Z 32 aufgehoben durch BGBl. I Nr. 78/2008)
+- 33. „Waterbike (Personal Watercraft – Wassermotorrad)“:
 Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit Strahlpumpenantrieb als Hauptantrieb ausgestattet ist und der dazu bestimmt ist, von einer oder mehreren Personen gefahren zu werden, die nicht in, sondern auf dem Rumpf sitzen, stehen oder knien;
 - 34. „Binnenschifffahrtsinformationsdienste (River Information Services – RIS)“: die harmonisierten Informationsdienste zur Unterstützung des Verkehrs- und Transportmanagements in der Binnenschifffahrt einschließlich – sofern technisch durchführbar – der Schnittstellen mit anderen Verkehrsträgern; RIS betreffen nicht die internen kommerziellen Tätigkeiten zwischen beteiligten Unternehmen, sind jedoch offen für die Verknüpfung mit geschäftlichen Aktivitäten; RIS umfassen Dienste wie Fahrwasser- und Verkehrsinformationen, Verkehrsmanagement, Unterstützung der Unfallbekämpfung, Informationen für das Transportmanagement, Statistik und Zolldienste sowie Wasserstraßenabgaben und Hafengebühren;
 - 35. „Fahrwasserinformation“: geographische, hydrologische und administrative Angaben über die Wasserstraße (das Fahrwasser). Die Fahrwasserinformation ist eine unidirektionale Information: Land-Schiff oder Land-Büro (des Nutzers);
@@ -94,13 +94,28 @@ Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit S
 (2) Über die Ausübung der Schifffahrt auf Privatgewässern entscheiden die über diese Gewässer Verfügungsberechtigten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40104732","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40155128","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **2. Hauptstück**
 **Schifffahrtsbetrieb**
 **Schiffsbesatzung und Ordnung an Bord**
 § 5. (1) Fahrzeuge und Schwimmkörper müssen eine Besatzung haben, die nach Zahl und Befähigung ausreicht, die Sicherheit des Schiffes und von Personen, die Sicherheit der Schifffahrt, die sichere Beförderung von Gütern sowie die sichere und ordnungsgemäße Durchführung des Schiffsbetriebes zu gewährleisten.
-(2) Ein Fahrzeug, Schwimmkörper oder Verband muß unter der Führung einer hiefür befähigten sowie geistig und körperlich geeigneten Person (Schiffsführer) stehen. Als Nachweis der Befähigung gilt ein von der Behörde ausgestellter Befähigungsausweis zur selbständigen Führung eines entsprechenden Fahrzeuges. Der Schiffsführer muß, auch wenn ein Befähigungsausweis nicht vorgeschrieben ist, dem Gewässer sowie seinem Fahrzeug oder Schwimmkörper entsprechend nautische Kenntnisse und Kenntnisse der Verkehrsvorschriften besitzen; bei ungenügender Kenntnis des Gewässers ist ein streckenkundiger Steuermann (Streckensteuermann) heranzuziehen.
+(2) Ein Fahrzeug, Schwimmkörper oder Verband muss unter der Führung einer hiefür befähigten sowie geistig und körperlich geeigneten Person (Schiffsführer) stehen. Als Nachweis der Befähigung gilt ein von der Behörde ausgestellter Befähigungsausweis zur selbstständigen Führung eines entsprechenden Fahrzeugs.
+(2a) Die Schiffsführerin bzw. der Schiffsführer muss
+- 1. dem Gewässer sowie dem Fahrzeug oder Schwimmkörper entsprechend nautische Kenntnisse und
+- 2. Kenntnisse der Verkehrsvorschriften besitzen.
+Bei ungenügender Kenntnis des Gewässers ist eine Schiffsführerin bzw. ein Schiffsführer mit Streckenkenntnis heranzuziehen.
+(2b) Für die Führung von Fahrzeugen oder Schwimmkörpern, für die ein Befähigungsausweis vorgeschrieben ist, zu Zwecken der gewerbsmäßigen Schulung von Schiffsführern muss die Schiffsführerin bzw. der Schiffsführer zusätzlich zu den Anforderungen gemäß Abs. 2 und 2a
+- 1. über eine Ausbildung für die Leistung Erster Hilfe verfügen und
+- 2. mindestens zwei Jahre Inhaberin bzw. Inhaber eines dem Fahrzeug oder Schwimmkörper entsprechenden Befähigungsausweises sein.
+(2c) Die Anforderungen gemäß Abs. 2 und Abs. 2a gelten auch, wenn für die Führung eines Fahrzeugs oder Schwimmkörpers ein Befähigungsausweis nicht vorgeschrieben ist.
+(2d) Wird die Schifffahrt mit Fahrzeugen oder Schwimmkörpern, für die kein Befähigungsausweis vorgeschrieben ist, gewerbsmäßig ausgeübt, muss die Schiffsführerin bzw. der Schiffsführer zusätzlich zu den Anforderungen gemäß Abs. 2c über
+- 1. eine dem Gewässertyp und dem Fahrzeug oder Schwimmkörper entsprechende Fahrpraxis,
+- 2. eine Ausbildung für die Leistung Erster Hilfe,
+- 3. Kenntnisse über dem Gewässertyp und seinem Fahrzeug oder Schwimmkörper entsprechende Rettungs- und Bergemaßnahmen,
+- 4. Kenntnisse über die Planung und Durchführung von Touren, sowie
+- 5. über Grundsätze der Gruppenführung und der Einschätzung der Fähigkeiten und Belastbarkeit der Teilnehmer
+verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Touren gilt dies für die Schiffsführerin bzw. den Schiffsführer des Führungsfahrzeugs. Für Lehrpersonen bei der gewerbsmäßigen Schulung von Schiffsführern gelten diese Anforderungen mit Ausnahme der Z 4 und 5.
 (3) Der Schiffsführer hat für die sichere Durchführung des Schiffsbetriebes sowie die Aufrechterhaltung der Ordnung auf seinem Fahrzeug durch Erteilung von Anweisungen zu sorgen und den Dienst der Besatzung einzuteilen. Dabei hat er die Pflichten aller an Bord beschäftigten Personen bei Eintreten besonderer Vorfälle, insbesondere bei einem Brand, bei Leckwerden des Fahrzeuges und bei Ertrinkungsgefahr von Personen, durch Anweisungen zu regeln (Sicherheitsrolle), diese Anweisungen den Beschäftigten zur Kenntnis zu bringen, sie wiederkehrend in ihren Pflichten und im Gebrauch der entsprechenden Ausrüstungsgegenstände zu schulen und die Ausrüstungsgegenstände regelmäßig auf ihre Verwendbarkeit zu überprüfen; sofern Arbeitnehmer an Bord beschäftigt sind, hat er dabei auch die Arbeitnehmerschutzbestimmungen zu beachten.
 (4) Der Schiffsführer hat für die Befolgung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen, soweit sie sein Fahrzeug betreffen, zu sorgen. Läßt er sich zeitweilig durch eine Person mit entsprechendem Befähigungsausweis vertreten, so trifft diese Verpflichtung den Stellvertreter; dem Schiffsführer verbleibt jedoch die Verpflichtung zur Durchführung der Bestimmungen des Abs. 3.
 (5) Die Besatzung hat die Anweisungen des Schiffsführers zu befolgen, die dieser im Rahmen seiner Verpflichtungen gemäß Abs. 3 und 4 erteilt, zur Einhaltung der Vorschriften beizutragen und ihre Aufgaben unter Bedachtnahme auf die Sicherheit der Schifffahrt und von Personen sowie auf die Ordnung an Bord zu erfüllen.
@@ -133,15 +148,16 @@ Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit S
 (6) Die Art der Schulung der Organe gemäß § 38 Abs. 2 sowie die für eine Untersuchung der Atemluft geeigneten Geräte sind unter Bedachtnahme auf den Zweck der Untersuchung gemäß Abs. 2 sowie den jeweiligen Stand der Technik durch Verordnung zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40104734","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40155129","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Allgemeine Sorgfaltspflicht**
 § 7. (1) Schiffsführer haben alle Vorsichtsmaßnahmen zu treffen, welche die Rücksicht auf die Sicherheit der Schifffahrt und von Personen sowie die berufliche Übung gebieten, um folgendes zu vermeiden:
-- 1. Gefährdungen von Menschen;
-- 2. Beschädigungen von anderen Fahrzeugen oder Schwimmkörpern, von Ufern, Bauten oder Anlagen jeder Art im Gewässer oder am Ufer;
+- 1. die Gefährdung von Menschenleben;
+- 2. die Beschädigung von Fahrzeugen oder Schwimmkörpern, Ufern, Regulierungsbauwerken und Anlagen jeder Art im Gewässer oder am Ufer;
 - 3. Behinderungen der Schifffahrt oder der Berufsfischerei;
-- 4. Verunreinigungen der Gewässer.
-(2) Dies gilt auch für Personen, unter deren Obhut schwimmende Anlagen gestellt sind.
+- 4. das Zufügen von Schäden an Besatzungsmitgliedern und anderen an Bord des Fahrzeugs, Verbandes oder Schwimmkörpers befindlichen Personen, an Hafen- oder Kaianlagen und der Umwelt;
+- 5. Verunreinigungen der Gewässer.
+(2) Die Bestimmungen des Abs. 1 gelten auch für Personen, unter deren Obhut schwimmende Anlagen gestellt sind.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12158367","since":"1997-07-01"} -->
@@ -309,7 +325,7 @@ Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit S
 (5) Eine Kundmachung durch „Nachrichten für die Binnenschifffahrt“ im Wege eines Binnenschifffahrts-Informationsdienstes gilt als Fahrbefehl.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40125615","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40155130","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Binnenschifffahrts-Informationsdienste**
 § 24. (1) Auf Wasserstraßen hat die Behörde unter den Voraussetzungen des § 16 Abs. 1 Z 1 oder 2 Fahrwasserinformationen bereitzustellen. Diese umfassen Informationen, Hinweise und Empfehlungen hinsichtlich des Verhaltens der Fahrzeuge im Verkehr und beim Stillliegen, über die Beschaffenheit bzw. die Lage des Fahrwassers, der Landungsplätze oder Häfen, über Gefahren und sonstige verkehrswichtige Umstände einschließlich der Wasserstands- und Eisberichte.
@@ -325,7 +341,7 @@ Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit S
 (11) Schiffsbezogene Identitäts- und Positionsmeldungen gemäß Abs. 10 können auch ohne gesetzliche Verpflichtung insbesondere zur Erstellung von taktischen und strategischen Verkehrsinformationen abgegeben werden.
 (12) Der Schiffsführer hat für die Eingabe der schiffs- und reisebezogenen Daten bei der Übermittlung von schiffsbezogenen Identitäts- und Positionsmeldungen gemäß Abs. 10 und 11 zu sorgen.
 (13) Die gemäß Abs. 10 und 11 übermittelten schiffsbezogenen Identitäts- und Positionsmeldungen können zur Erfüllung der in nationalen und internationalen Vorschriften festgelegten Ziele zur Verbesserung der Sicherheit der Schifffahrt, zur Erstellung von taktischen und strategischen Verkehrsinformationen sowie zur Rekonstruktion von Unfällen in RIS-Anwendungen bis zu 15 Monate gespeichert werden.
-(14) Daten gemäß Abs. 7, 8, 10 und 11, die im Zusammenhang mit einer Havarie gemäß § 31 stehen, können auf Anweisung der Schifffahrtsaufsicht, auf Ersuchen der Unfalluntersuchungsstelle, oder bei Unfällen mit Personenschaden auf Ersuchen der Sicherheits- oder Justizbehörden sowie auf Antrag eines an der Havarie Beteiligten bis zum rechtskräftigen Abschluss von Verwaltungs- oder Gerichtsverfahren gespeichert werden, um als Beweismittel verwendet werden zu können.
+(14) Daten gemäß Abs. 7, 8, 10 und 11, die im Zusammenhang mit einer Havarie gemäß § 31 oder mit einer groben Verletzung der schifffahrtsrechtlichen Vorschriften im Sinne des § 129 Abs. 1 Z 2 stehen, können auf Anweisung der Schifffahrtsaufsicht, auf Ersuchen der Unfalluntersuchungsstelle, oder bei Unfällen mit Personenschaden auf Ersuchen der Sicherheits- oder Justizbehörden sowie auf Antrag eines an der Havarie Beteiligten bis zum rechtskräftigen Abschluss von Verwaltungs- oder Gerichtsverfahren gespeichert werden, um als Beweismittel verwendet werden zu können.
 (15) Durch Verordnung sind unter Berücksichtigung der Verordnungen der Kommission gemäß Artikel 5 der Richtlinie 2005/44/EG Bestimmungen für die Zuweisung der einheitlichen Europäischen Schiffsnummer im Rahmen von Binnenschifffahrtinformationsdiensten zu erlassen.
 (16) Die Daten zur Identifizierung von Fahrzeugen mit einer einheitlichen Europäischen Schiffsnummer sind in RIS-Anwendungen bis zur nachweislichen Verschrottung des Fahrzeugs zu speichern.
 (17) Die Daten gemäß Abs. 7 bis 16 sind den zuständigen Behörden anderer Staaten zur Verfügung zu stellen, sofern ein gegenseitiger Datenaustausch gesetzlich vereinbart wurde. Diese Daten dürfen anderen Behörden ausschließlich im Rahmen ihrer gesetzlichen Zuständigkeiten und privaten RIS-Benutzern ausschließlich mit Zustimmung des Betroffenen zur Verfügung gestellt werden. Davon ausgenommen ist die Weitergabe von Informationen an Rettungskräfte zu Zwecken der Hilfeleistung.
@@ -341,16 +357,17 @@ Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit S
 (3) Durch Verordnung sind Form, Aussehen, Anbringung, Aufstellung und Bedeutung der Schifffahrtszeichen und der Zusatzzeichen unter Beachtung zwischenstaatlicher Vereinbarungen zu regeln.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40104749","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40155131","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Verpflichtung zur Errichtung und Tragung der Kosten von Schifffahrtszeichen**
-§ 26. (1) Auf Wasserstraßen müssen Brücken, Schleusen, Wehre, Leitungen, die das Gewässer überqueren oder in dieses hineinragen, und Seilfähren durch entsprechende Schifffahrtszeichen bezeichnet werden. Ebenso sind Länden und Häfen zu bezeichnen, ausgenommen Privatländen und Privathäfen, die lediglich dem Sport dienen.
+§ 26. (1) Auf Wasserstraßen müssen Brücken, Schleusen, Wehre, Leitungen, die das Gewässer überqueren oder in dieses hineinragen, sonstige Anlagen und Seilfähren durch entsprechende Schifffahrtszeichen bezeichnet werden. Ebenso sind Länden und Häfen zu bezeichnen, ausgenommen Privatländen und Privathäfen, die lediglich dem Sport dienen.
 (2) Auf anderen Gewässern als Wasserstraßen besteht die Pflicht zur Anbringung von Schifffahrtszeichen gemäß Abs. 1 nur dann, wenn dies aus Gründen der Sicherheit der Schifffahrt und von Personen geboten ist.
-(3) Die Kosten der Errichtung, der Erhaltung, des Betriebes, der Änderung und der Entfernung von Schifffahrtszeichen, die der Bezeichnung oder dem Betrieb von Brücken, Schleusen, Wehren, Leitungen, Seilfähren, Häfen oder Länden dienen, sind vom Inhaber der schifffahrtsrechtlichen oder wasserrechtlichen Bewilligung zu tragen.
+(3) Die Kosten der Errichtung, der Erhaltung, des Betriebes, der Änderung und der Entfernung von Schifffahrtszeichen, die der Bezeichnung oder dem Betrieb von Brücken, Schleusen, Wehren, Leitungen, sonstigen Anlagen, Seilfähren, Häfen oder Länden dienen, sind vom Inhaber der schifffahrtsrechtlichen oder wasserrechtlichen Bewilligung zu tragen.
 (4) Die Kosten der Errichtung, der Erhaltung, des Betriebes, der Änderung und der Entfernung von Schifffahrtszeichen, die aus Gründen der Sicherheit und Ordnung der Schifffahrt oder der Flüssigkeit des Verkehrs
 - 1. wegen oder im Interesse einzelner natürlicher Personen, Personengesellschaften oder juristischer Personen angebracht werden müssen, sind von diesen zu tragen;
 - 2. wegen Arbeiten in den Gewässern oder an ihren Ufern angebracht werden müssen, sind von dem zu tragen, in dessen Auftrag und für dessen Rechnung die Arbeiten vorgenommen werden;
 - 3. wegen der Abhaltung von Veranstaltungen angebracht werden müssen, sind vom Veranstalter zu tragen.
+(5) Durch Verordnung sind im Interesse der Einfachheit und Zweckmäßigkeit Bestimmungen über eine Pauschalierung der Kosten für die Errichtung, die Erhaltung, den Betrieb, die Änderung und die Entfernung von schwimmenden Fahrwasserzeichen auf Wasserstraßen nach dem Grundsatz der Deckung der für die Behörde entstehenden Personal- und Sachkosten festzulegen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40104750","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
@@ -372,15 +389,16 @@ Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit S
 (5) Die Bestimmungen der Abs. 1 und 2 gelten nicht für Maßnahmen zu Zwecken der Landesverteidigung, sofern für die Sicherheit und Ordnung der Schifffahrt in geeigneter Weise gesorgt ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40104752","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 29","id":"NOR40155132","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Beseitigung von Schifffahrtshindernissen**
-§ 29. (1) Verursacht ein in einem Gewässer festgefahrenes oder gesunkenes Fahrzeug oder ein zur Ausrüstung oder Ladung eines Fahrzeuges gehörender und in das Gewässer gefallener Gegenstand eine Beeinträchtigung der Sicherheit der Schifffahrt oder von Personen oder eine Verunreinigung des Gewässers, auf Wasserstraßen auch eine Beeinträchtigung der Ordnung der Schifffahrt, der Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt oder nachteilige Veränderungen der Stromsohle oder bestehender Wasserbauten oder ist anzunehmen, daß dadurch eine derartige Beeinträchtigung entstehen könnte, so sind der Schiffsführer und der Verfügungsberechtigte verpflichtet, unverzüglich alle erforderlichen Vorkehrungen zu treffen, um das Hindernis zu beseitigen.
-(2) Kommt der Verfügungsberechtigte seiner Pflicht zur Beseitigung des Hindernisses nicht umgehend nach, hat ihm die Behörde unter Setzung einer dem Ausmaß der Behinderung der Schifffahrt oder dem Ausmaß nachteiliger Veränderungen der Stromsohle oder bestehender Wasserbauten entsprechenden, nicht erstreckbaren Frist die Beseitigung des Hindernisses mit Bescheid aufzutragen. Werden durch das Hindernis auf Wasserstraßen die Sicherheit der Schifffahrt oder von Personen beeinträchtigt oder die Stromsohle oder bestehende Wasserbauten nachteilig verändert oder auf anderen Gewässern die Sicherheit der Schifffahrt oder von Personen beeinträchtigt, ist von der Behörde die aufschiebende Wirkung der Berufung auszuschließen.
-(3) Bei Gefahr im Verzug hat die Behörde die Beseitigung sowie erforderlichenfalls den Abtransport sowie die Entsorgung des Hindernisses gegen Ersatz der Kosten durch den Verfügungsberechtigten unverzüglich selbst zu veranlassen. Wenn in der Zwischenzeit ein Eigentumsübergang eingetreten ist, haftet für die Kosten der Veräußerer unbeschränkt, der Erwerber bis zur Höhe des Verkehrswertes des Fahrzeuges bzw. Gegenstandes.
-(4) Auf Wasserstraßen hat die Behörde bei einer Beeinträchtigung der Sicherheit der Schifffahrt oder wenn das Hindernis eine Unterbrechung der Schifffahrt oder nachteilige Veränderungen der Stromsohle oder bestehender Wasserbauten verursacht und keine wirtschaftlich vertretbare andere Möglichkeit besteht, im Zuge der Beseitigung des Hindernisses auch dessen gänzliche oder teilweise Zerstörung zu veranlassen, ohne daß dem Verpflichteten eine Entschädigung zusteht.
-(5) Die in den Abs. 1 bis 4 vorgesehenen Maßnahmen sind auch auf Schwimmkörper, schwimmende Anlagen und Schifffahrtsanlagen, die gesunken oder festgefahren sind, und auf sonst in das Gewässer gelangte Sachen anzuwenden, wenn dadurch eine in Abs. 1 angeführte Beeinträchtigung entsteht.
-(6) Die in den Abs. 1 bis 4 vorgesehenen Maßnahmen sind auch auf Fahrzeuge und Schwimmkörper anzuwenden, für die keine Zulassung (6. Teil dieses Bundesgesetzes) besteht und die im Fahrwasser, insbesondere an öffentlichen Länden, die in der Verwaltung des Bundes stehen, so still liegen, dass sie die Sicherheit der Schifffahrt oder von Personen, die Ordnung der Schifffahrt oder die Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt beeinträchtigen oder eine Verunreinigung des Gewässers herbeiführen oder dass bei höheren Wasserführungen eine derartige Beeinträchtigung oder Verunreinigung befürchtet werden muss.
+§ 29. (1) Verursacht ein in einem Gewässer festgefahrenes oder gesunkenes Fahrzeug oder ein zur Ausrüstung oder Ladung eines Fahrzeugs gehörender und in das Gewässer gefallener Gegenstand eine Beeinträchtigung der Sicherheit der Schifffahrt oder von Personen oder eine Verunreinigung des Gewässers, auf Wasserstraßen auch eine Beeinträchtigung der Ordnung der Schifffahrt, der Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt oder nachteilige Veränderungen der Gewässersohle oder bestehender Wasserbauten oder ist anzunehmen, dass dadurch eine derartige Beeinträchtigung entsteht, sind der Schiffsführer und der Verfügungsberechtigte verpflichtet, unverzüglich alle erforderlichen Vorkehrungen zu treffen, um das Hindernis zu beseitigen. Führt auf Wasserstraßen ein festgefahrenes oder gesunkenes Fahrzeug zu einer Beeinträchtigung der Sicherheit der Schifffahrt oder von Personen oder der Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt, die eine Verkehrsregelung durch die Schifffahrtsaufsicht an Ort und Stelle erforderlich macht, sind ab dem vierten Kalendertag nach dem Entstehen des Hindernisses vom Verfügungsberechtigten Überwachungsgebühren gemäß § 66 Abs. 5 zu entrichten.
+(2) Kommt der Verfügungsberechtigte seiner Pflicht zur Beseitigung des Hindernisses nicht umgehend nach, hat ihm die Behörde unter Setzung einer dem Ausmaß der Behinderung der Schifffahrt oder dem Ausmaß nachteiliger Veränderungen der Stromsohle oder bestehender Wasserbauten entsprechenden, nicht erstreckbaren Frist die Beseitigung des Hindernisses mit Bescheid aufzutragen. Werden durch das Hindernis auf Wasserstraßen die Sicherheit der Schifffahrt oder von Personen oder die Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt beeinträchtigt, das Gewässer verunreinigt oder die Gewässersohle oder bestehende Wasserbauten nachteilig verändert, auf anderen Gewässern die Sicherheit der Schifffahrt oder von Personen beeinträchtigt, ist der Bescheid gemäß § 57 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991 in der jeweils geltenden Fassung, zu erlassen.
+(3) Bei Gefahr im Verzug, auf Wasserstraßen bei Nichtbefolgung der bescheidmäßigen Verpflichtungen gemäß Abs. 2 auch bei einer Beeinträchtigung der Sicherheit der Schifffahrt oder von Personen oder einer Verunreinigung des Gewässers, einer erheblichen Beeinträchtigung der Ordnung der Schifffahrt oder der Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt oder bei nachteiligen Veränderungen der Gewässersohle oder bestehender Wasserbauten, hat die Behörde die Beseitigung sowie erforderlichenfalls den Abtransport sowie die Entsorgung des Hindernisses unverzüglich zu veranlassen, auf Wasserstraßen mittels Auftrags gemäß § 10 Abs. 1 Z 2 lit. f des Wasserstraßengesetzes, BGBl. I Nr. 177/2004. Der Verfügungsberechtigte hat auf Wasserstraßen der beauftragten Gesellschaft, ansonsten der Behörde die Kosten zu ersetzen; für diese Kosten haftet auch der Eigentümer des Fahrzeugs bzw. Gegenstands zur ungeteilten Hand. Wenn in der Zwischenzeit ein Eigentumsübergang eingetreten ist, haftet unbesehen der Haftung des Verfügungsberechtigten für die Kosten der Veräußerer unbeschränkt, der Erwerber bis zur Höhe des Verkehrswerts des Fahrzeugs bzw. Gegenstands. Abweichend von § 1 Abs. 1 und 2 des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991 in der jeweils geltenden Fassung, kann die Behörde auf Wasserstraßen über Ersuchen der beauftragten Gesellschaft unter den Voraussetzungen gemäß § 8 VVG einstweilige Verfügungen treffen.
+(4) Bei Maßnahmen gemäß Abs. 3 besteht nach Maßgabe der Bestimmungen des § 4 VVG im Falle einer Beschädigung des Fahrzeugs bzw. Gegenstands einschließlich seiner Ladung kein Anspruch auf Entschädigung. Auf Wasserstraßen hat die Behörde, wenn keine wirtschaftlich vertretbare andere Möglichkeit besteht, im Zuge der Beseitigung des Hindernisses auch dessen gänzliche oder teilweise Zerstörung zu veranlassen, ohne dass dem Verpflichteten eine Entschädigung zusteht.
+(5) Die in den Abs. 1 bis 4 und 7 vorgesehenen Maßnahmen sind auch auf Schwimmkörper, schwimmende Anlagen und Schifffahrtsanlagen, die gesunken oder festgefahren sind, und auf sonst in das Gewässer gelangte Sachen anzuwenden, wenn dadurch eine in Abs. 1 angeführte Beeinträchtigung entsteht.
+(6) Die in den Abs. 1 bis 4 und 7 vorgesehenen Maßnahmen sind auch auf Fahrzeuge und Schwimmkörper anzuwenden, für die keine Zulassung (6. Teil dieses Bundesgesetzes) besteht und die im Fahrwasser, insbesondere an öffentlichen Länden, die in der Verwaltung des Bundes stehen, so still liegen, dass sie die Sicherheit der Schifffahrt oder von Personen, die Ordnung der Schifffahrt oder die Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt beeinträchtigen oder eine Verunreinigung des Gewässers herbeiführen oder dass bei einer Änderung der Wasserführung eine derartige Beeinträchtigung oder Verunreinigung befürchtet werden muss.
+(7) Für im Zusammenhang mit der Beseitigung eines Hindernisses von der Behörde gemäß § 38 Abs. 1 Z 4 erbrachte Hilfeleistung hat der Verfügungsberechtigte ab dem vierten Kalendertag nach dem Entstehen des Hindernisses Kostenersatz zu leisten. Hinsichtlich Haftung zu ungeteilter Hand und Eigentumsübergangs gilt Abs. 3 sinngemäß. Die Höhe des Kostenersatzes ist nach dem Grundsatz der Deckung der für die Behörde entstehenden Personal- und Sachkosten durch Verordnung festzulegen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40125616","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -532,7 +550,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (3) Betraute Personen sind Hilfsorgane der in § 38 Abs. 2 genannten Organe und in Ausübung ihrer schifffahrtspolizeilichen Aufgaben an deren Weisungen gebunden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40104759","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 42","id":"NOR40155133","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **8. Hauptstück**
 **Schlußbestimmungen**
@@ -540,7 +558,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 § 42. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nicht nach anderen Verwaltungsvorschriften mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
 - 1. als Verfügungsberechtigter ein Fahrzeug oder einen Schwimmkörper ohne nach Zahl und Befähigung ausreichende Besatzung einsetzt (§ 5 Abs. 1);
-- 2. als Schiffsführer ein Fahrzeug oder einen Schwimmkörper ohne entsprechende geistige und körperliche Eignung oder ohne entsprechende Befähigung führt (§§ 5 Abs. 2 und 6 Abs. 1); der Versuch ist strafbar;
+- 2. als Schiffsführer ein Fahrzeug oder einen Schwimmkörper ohne entsprechende geistige und körperliche Eignung oder ohne entsprechende Befähigung führt (§ 5 Abs. 2 bis 2d und § 6 Abs. 1); der Versuch ist strafbar;
 - 3. bei Vorliegen der Voraussetzungen des § 6 sich nicht einer Untersuchung der Atemluft auf Alkoholgehalt unterzieht, sich nicht einem Arzt vorführen läßt oder sich nicht der ärztlichen Untersuchung hinsichtlich einer Beeinträchtigung seiner geistigen oder körperlichen Eignung unterzieht (§ 6 Abs. 2 und 4);
 - 4. als Schiffsführer nicht für die sichere Durchführung des Schiffsbetriebes und die Aufrechterhaltung der Ordnung auf seinem Fahrzeug sorgt (§ 5 Abs. 3);
 - 5. als Schiffsführer nicht dafür sorgt, daß die Bestimmungen dieses Teiles und der nach diesem Teil erlassenen Verordnungen von der Besatzung und allen übrigen Personen an Bord befolgt werden (§ 5 Abs. 4);
@@ -593,7 +611,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 § 44. Die nach den bisherigen Rechtsvorschriften ausgestellten Schifferausweise gelten bis zum Ablauf ihrer Gültigkeitsdauer weiter; eine Verlängerung ist unzulässig.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40104761","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 45","id":"NOR40155134","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **3. Teil**
 **Schifffahrtsanlagen**
@@ -601,7 +619,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 45. (1) Dieser Teil gilt für die im § 1 Abs. 1 genannten Gewässer.
-(2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für Schifffahrtsanlagen, die der gewerbsmäßigen Schifffahrt, der Vermietung oder Schulungszwecken dienen.
+(2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für Schifffahrtsanlagen, die der gewerbsmäßigen Schifffahrt, der Vermietung oder anderen gewerblichen Zwecken dienen.
 (3) Dieser Teil und die auf Grund dieses Teiles erlassenen Verordnungen gelten nicht für Schifffahrtsanlagen, die bei einem Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a oder b des Wehrgesetzes 2001 oder dessen Vorbereitung verwendet werden; sie gelten auch nicht für die in den §§ 66 und 67 angeführten sonstigen Anlagen und Arbeiten bei einem derartigen Einsatz des Bundesheeres oder dessen Vorbereitung. Die Sicherheit der Schifffahrt und von Personen darf jedoch nicht beeinträchtigt werden.
 
 ## § 46
@@ -635,7 +653,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 - 6. die Angabe, ob die Anlage eine öffentliche oder eine private Schifffahrtsanlage sein soll.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40104765","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 49","id":"NOR40155135","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Erteilung der Bewilligung**
 § 49. (1) Die Bewilligung ist zu erteilen, wenn bestehende Rechte (Abs. 3) nicht entgegenstehen und Bedacht genommen wurde auf
@@ -660,7 +678,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 - 5. der Betrieb von Kraftwerken;
 - 6. die Regulierung und Instandhaltung von Wasserstraßen.
 (6) Im Bewilligungsbescheid ist festzustellen, ob die Schifffahrtsanlage als öffentliche oder als private Anlage zu gelten hat.
-(7) Auf Wasserstraßen darf die Bewilligung zur Errichtung von Schifffahrtsanlagen für den gewerbsmäßigen Umschlag unbeschadet des Abs. 1 nur erteilt werden, wenn hiefür ein volkswirtschaftliches Interesse besteht; dabei ist auf die gesetzlich vorgesehenen Pflichten bereits bewilligter öffentlicher Häfen Bedacht zu nehmen.
+(7) Auf Wasserstraßen darf die Bewilligung zur Errichtung von Schifffahrtsanlagen für den gewerbsmäßigen Umschlag unbeschadet des Abs. 1 nur erteilt werden, wenn hiefür ein volkswirtschaftliches Interesse besteht; dabei ist auf die gesetzlich vorgesehenen Pflichten bereits bewilligter öffentlicher Häfen Bedacht zu nehmen. Eine Ausfertigung der Bewilligung ist der Bundesanstalt Statistik Österreich zuzustellen.
 (8) Im Verfahren hinsichtlich Schifffahrtsanlagen an Wasserstraßen, ausgenommen in die Landesvollziehung fallende, ist zur Gewährleistung der Erfordernisse der Schifffahrt (Abs. 4) der örtlich zuständigen Schifffahrtsaufsicht Gelegenheit zur Stellungnahme zu geben.
 (9) Ist der Bewilligungsinhaber auch Eigentümer der Schifffahrtsanlage, so geht im Falle der Übertragung des Eigentums die Bewilligung auf den neuen Eigentümer über. Die Übertragung ist vom neuen Bewilligungsinhaber der Behörde binnen zwei Wochen ab Eigentumsübergang anzuzeigen.
 
@@ -680,10 +698,10 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (4) Fristverlängerungen sind zulässig, wenn vor Ablauf der Frist unter Angabe berücksichtigungswürdiger Gründe darum angesucht wird; die vorherige Anhörung der Parteien ist nicht erforderlich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40104766","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 52","id":"NOR40155136","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Benützungsbewilligung; Überprüfung von Schifffahrtsanlagen**
-§ 52. (1) Neuerrichtete oder wesentlich geänderte Schifffahrtsanlagen, die der gewerbsmäßigen Schifffahrt, anderen gewerblichen Zwecken oder Schulungszwecken dienen, dürfen nach der Anzeige über die Bauvollendung erst benützt und betrieben werden, wenn die Behörde die erstmalige Überprüfung (Erstüberprüfung) vorgenommen und die Bewilligung zur Benützung erteilt hat.
+§ 52. (1) Neuerrichtete oder wesentlich geänderte Schifffahrtsanlagen, die der gewerbsmäßigen Schifffahrt oder anderen gewerblichen Zwecken dienen, dürfen nach der Anzeige über die Bauvollendung erst benützt und betrieben werden, wenn die Behörde die erstmalige Überprüfung (Erstüberprüfung) vorgenommen und die Bewilligung zur Benützung erteilt hat.
 (2) Schifffahrtsanlagen gemäß Abs. 1 sind von der Behörde wiederkehrend zu überprüfen (Nachüberprüfung). Die Überprüfungsfristen, die im Fall eines schlechten Erhaltungszustandes der Anlage entsprechend zu verkürzen sind, betragen
 - 1. ein Jahr bei Umschlagsanlagen für gefährliche Güter;
 - 2. drei Jahre bei Fähranlagen sowie bei Schifffahrtsanlagen, die der Fahrgastschifffahrt oder Schulungszwecken dienen;
@@ -972,13 +990,17 @@ werden.
 (3) Das Anbieten einer den Gegenstand eines Schifffahrtsgewerbes bildenden Tätigkeit an einen größeren Kreis von Personen oder bei Ausschreibungen wird der Ausübung des Schifffahrtsgewerbes gleichgehalten.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40104785","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 76","id":"NOR40155138","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Ausnahme**
 § 76. (1) Eine Konzession gemäß § 75 ist nicht erforderlich für
 - 1. Werkverkehr (Abs. 2);
 - 2. Personen- und Güterbeförderung sowie Remork durch ausländische Schifffahrtsunternehmen im grenzüberschreitenden Verkehr unter den Voraussetzungen des Abs. 4;
-- 3. Durchführung von Transporten, deren Quell- und Zielpunkt sich auf österreichischem Hoheitsgebiet befinden, gemäß der Verordnung (EWG) Nr. 3921/91 des Rates vom 16. Dezember 1991 (CELEX-Nr. 391R3921, ABl. Nr. L 373 vom 31. Dezember 1991, S 1 ff.) über die Bedingungen für die Zulassung von Verkehrsunternehmen im Binnenschiffsgüter- und Personenverkehr innerhalb eines Mitgliedstaates, in dem sie nicht ansässig sind (Kabotage).
+- 3. Durchführung von Transporten, deren Quell- und Zielpunkt sich auf österreichischem Hoheitsgebiet befinden, gemäß der Verordnung (EWG) Nr. 3921/91 des Rates vom 16. Dezember 1991 (CELEX-Nr. 391R3921, ABl. Nr. L 373 vom 31. Dezember 1991, S 1 ff.) über die Bedingungen für die Zulassung von Verkehrsunternehmen im Binnenschiffsgüter- und Personenverkehr innerhalb eines Mitgliedstaates, in dem sie nicht ansässig sind (Kabotage);
+- 4. Personenbeförderung im Gelegenheitsverkehr mit Ruder- oder Segelfahrzeugen, für die gemäß § 101 keine Zulassung erforderlich ist und bei denen gewöhnlich die Mitwirkung von Personen, die sich zusätzlich zum Schiffsführer an Bord des Fahrzeuges befinden, an der Fortbewegung des Fahrzeuges notwendig ist;“
+- 5. Erbringung sonstiger Leistungen mit Fahrzeugen, ausgenommen Bugsieren in Häfen, durch ausländische Unternehmen unter den Voraussetzungen des Abs. 4;
+- 6. Schifffahrt zur gewerbsmäßigen Schulung von Schiffsführern;
+- 7. Schifffahrt auf Flüssen mit hoher Strömungsgeschwindigkeit (Wildwasser) mit aufblasbaren Ruderfahrzeugen (Rafting).
 (2) Werkverkehr ist
 - 1. die Beförderung von Arbeitnehmern eines Unternehmens, soweit sie ausschließlich der Erreichung des Unternehmens, der jeweiligen Arbeitsstätte des Unternehmens oder der Wohnung der Arbeitnehmer dient, oder
 - 2. die Beförderung von Gütern, soweit
@@ -987,9 +1009,21 @@ werden.
   - c) die Beförderung nur eine Hilfstätigkeit im Rahmen des Unternehmens darstellt,
 mit Fahrzeugen, die in der Verfügungsberechtigung des Unternehmens stehen und deren Besatzungsmitglieder Arbeitnehmer des Unternehmens sind, sowie ohne Inanspruchnahme einer Remorkleistung.
 (3) Die Aufnahme eines Werkverkehrs ist der Behörde unter Angabe folgender Merkmale anzuzeigen: Befahrenes Verkehrsgebiet, Kennzeichen, Antriebsleistung und Tragfähigkeit bzw. zulässige Fahrgastanzahl jedes verwendeten Fahrzeuges oder Schwimmkörpers sowie die Art der beförderten Güter. Die Einstellung des Betriebes sowie Änderungen, die die vorstehenden Merkmale berühren, sind der Behörde ebenfalls anzuzeigen.
-(4) Die Ausnahme von der Konzessionspflicht gemäß Abs. 1 Z 2 gilt nur in dem Ausmaß,
+(3a) Die Aufnahme eines Schifffahrtsbetriebs zur gewerbsmäßigen Schulung von Schiffsführern mit Fahrzeugen, für die ein Befähigungsausweis erforderlich ist, ist der Behörde unter Angabe folgender Merkmale mindestens zwei Wochen im Voraus anzuzeigen:
+- 1. Befahrene Gewässer, Ein- und Austiegsstellen;
+- 2. Eingesetzte Fahrzeuge unter Angabe der amtlichen Kennzeichen;
+- 3. Eingesetzte Lehrpersonen unter Angabe ihrer Befähigung und der Voraussetzungen gemäß § 5 Abs. 2b.
+Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale berühren, sind der Behörde in gleicher Weise anzuzeigen.
+(3b) Die Aufnahme eines Schifffahrtsbetriebs zu gewerbsmäßigem Rafting ist der Behörde unter Angabe folgender Merkmale mindestens zwei Wochen im Voraus anzuzeigen:
+- 1. Befahrene Gewässer, Ein- und Austiegsstellen, vorgesehene Betriebszeiten;
+- 2. Eingesetzte Fahrzeuge einschließlich Hersteller, Type, Baujahr und höchstzulässiger Anzahl von Personen an Bord;
+- 3. Eingesetzte Schiffsführer unter Angabe der Voraussetzungen gemäß § 5 Abs. 2d;
+- 4. Dokumentation über die Abstimmung des Betriebs mit den öffentlichen Interessen des Wasserrechts und des Naturschutzes;
+- 5. Bestehen einer Betriebshaftpflichtversicherung.
+Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale berühren, sind der Behörde in gleicher Weise anzuzeigen.
+(4) Die Ausnahme von der Konzessionspflicht gemäß Abs. 1 Z 2 und 5 gilt nur in dem Ausmaß,
 - 1. als dies in zwischenstaatlichen Abkommen vereinbart ist oder
-- 2. - sofern keine zwischenstaatlichen Abkommen bestehen - als der Staat, in dem die ausländischen Schifffahrtsunternehmen ihren Sitz haben, österreichischen Schifffahrtsunternehmen die Schifffahrt ohne Konzession auf seinen Gewässern gestattet.
+- 2. – sofern keine zwischenstaatlichen Abkommen bestehen – als der Staat, in dem die ausländischen Schifffahrtsunternehmen ihren Sitz haben, österreichischen Schifffahrtsunternehmen die Schifffahrt ohne Konzession auf seinen Gewässern gestattet.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40104786","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
@@ -1008,24 +1042,22 @@ mit Fahrzeugen, die in der Verfügungsberechtigung des Unternehmens stehen und d
 (2) Die Konzessionen gemäß Abs. 1 können einzeln oder nebeneinander erteilt werden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40125621","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 78","id":"NOR40155139","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Voraussetzungen für die Erteilung einer Konzession**
 § 78. (1) Die Konzession darf nur erteilt werden
 - 1. einer natürlichen, eigenberechtigten Person, wenn sie
-  - a) EWR-Staatsangehöriger ist,
-  - b) in bezug auf die Ausübung der Schifffahrt verläßlich ist und
-  - c) als Unternehmer einen Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung im Inland hat;
-- 2. einer Personengesellschaft, wenn die Mehrheit ihrer persönlich haftenden und zur Vertretung berechtigten Gesellschafter die Voraussetzungen gemäß Z 1 lit. a und b erfüllen und die Gesellschaft ihren Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung im Inland hat; stehen Anteilsrechte an der Personengesellschaft einer juristischen Person oder einer Personengesellschaft zu, so hat diese nach den Vorschriften einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Staat) errichtet zu sein und ihren Sitz in einem EWR-Staat zu haben;
-- 3. einer juristischen Person, wenn die Stimmrecht gewährenden Anteilsrechte zu mehr als 50 vom Hundert EWR-Staatsangehörigen, dem Bund, einem Land, einer Gemeinde oder einem Gemeindeverband zustehen, die Mehrheit der Mitglieder jedes ihrer leitenden Organe (wie Geschäftsführer, Vorstand) einschließlich des Vorsitzenden die Voraussetzungen gemäß Z 1 lit. a und b erfüllen und die juristische Person ihren Sitz oder eine nicht nur vorübergehende geschäftliche Niederlassung im Inland hat; stehen Anteilsrechte an der juristischen Person einer Personengesellschaft oder einer juristischen Person zu, so hat diese nach den Vorschriften eines EWR-Staates errichtet zu sein und ihren Sitz in einem EWR-Staat zu haben;
+  - a) Staatsangehörige bzw. -angehöriger eines Mitgliedstaats der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft ist;
+  - b) in Bezug auf die Ausübung der Schifffahrt verlässlich ist;
+- 2. einer Personengesellschaft, wenn die Mehrheit ihrer persönlich haftenden und zur Vertretung berechtigten Gesellschafter die Voraussetzungen gemäß Z 1 lit. a und b erfüllen; stehen Anteilsrechte an der Personengesellschaft einer juristischen Person oder einer Personengesellschaft zu, so hat diese nach den Vorschriften einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Staat) errichtet zu sein und ihren Sitz in einem EWR-Staat zu haben;
+- 3. einer juristischen Person, wenn die Stimmrecht gewährenden Anteilsrechte zu mehr als 50 vom Hundert EWR-Staatsangehörigen, dem Bund, einem Land, einer Gemeinde oder einem Gemeindeverband zustehen, die Mehrheit der Mitglieder jedes ihrer leitenden Organe (wie Geschäftsführer, Vorstand) einschließlich des Vorsitzenden die Voraussetzungen gemäß Z 1 lit. a und b erfüllen; stehen Anteilsrechte an der juristischen Person einer Personengesellschaft oder einer juristischen Person zu, so hat diese nach den Vorschriften eines EWR-Staates errichtet zu sein und ihren Sitz in einem EWR-Staat zu haben;
 - 4. dem Bund, den Ländern, den Gemeinden und den Gemeindeverbänden.
 (2) Die Konzession darf darüber hinaus nur erteilt werden,
 - 1. wenn der Konzessionswerber fachlich geeignet ist; erfüllt dieser als natürliche Person diese Voraussetzung nicht oder ist er keine natürliche Person, so hat er der Behörde eine Person zu benennen, die das Unternehmen zumindest auf der Grundlage einer Handlungsvollmacht (§ 54 Abs. 1 Unternehmensgesetzbuch – UGB) tatsächlich und ständig leitet (Betriebsleiter). Der Betriebsleiter hat die Voraussetzungen der Verläßlichkeit (Abs. 1 Z 1 lit. b) und der fachlichen Eignung zu erfüllen und ist von der Behörde zu genehmigen,
 - 2. wenn der Konzessionswerber finanziell leistungsfähig ist,
-- 3. wenn der Konzessionswerber um eine Konzession gemäß § 77 Abs. 1 Z 1, 2, 5, 6 oder 7 nachweist, daß er an den vorgesehenen Anlegestellen über die erforderlichen Schifffahrtsanlagen wird verfügen können,
-- 4. wenn der Bewilligungswerber nachweist, daß er über die erforderlichen Fahrzeuge oder Schwimmkörper wird verfügen können und,
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 180/2013)
 - 5. sofern die Schifffahrt auf einem Privatgewässer (§ 3 des Wasserrechtsgesetzes 1959) ausgeübt werden soll, wenn der über das Gewässer Verfügungsberechtigte der Ausübung der Schifffahrt durch den Konzessionswerber in der von diesem beabsichtigten Art zustimmt.
-(3) Abweichend von Abs. 2 ist für die Erteilung folgender Konzessionen die Erfüllung der in Abs. 2 Z 3, 4 und 5 normierten Voraussetzungen ausreichend:
+(3) Abweichend von Abs. 2 ist für die Erteilung folgender Konzessionen die Erfüllung der in Abs. 2 Z 5 normierten Voraussetzung ausreichend:
 - 1. Güterbeförderung auf Binnengewässern, die keine Verbindung mit dem Binnenwasserstraßennetz eines EWR-Staates haben,
 - 2. Güterbeförderung mit Fahrzeugen mit einer Tragfähigkeit von nicht mehr als 200 metrischen Tonnen bei höchstzulässigem Tiefgang,
 - 3. Fährverkehr,
@@ -1088,14 +1120,14 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 (5) Die in den Abs. 1, 3 und 4 genannten Nachweise dürfen bei Antragstellung nicht älter als drei Monate sein.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40104791","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 83","id":"NOR40155140","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Bedingungen, Auflagen und Einschränkungen**
 § 83. (1) In der Konzession kann die Anzahl und Art der zu verwendenden Fahrzeuge oder Schwimmkörper sowie die zulässige Zahl der Fahrgäste bzw. die größte Tragfähigkeit jedes Fahrzeuges oder Schwimmkörpers unter Bedachtnahme auf die Interessen der Verkehrspolitik, insbesondere der Schifffahrt, sowie unter Berücksichtigung der Erfordernisse des § 16 Abs. 1 Z 3 bis 6 und 11 festgesetzt werden.
 (2) Die Konzession kann aus den in Abs. 1 angeführten Gründen auch zeitlich, örtlich oder auf einen bestimmten Personenkreis eingeschränkt werden; eine Konzession für Personenbeförderung im Linienverkehr sowie eine Konzession für Fährverkehr kann ferner, wenn es die Herstellung einer Verbindung zu anderen Verkehrsträgern oder das Verkehrsbedürfnis der Uferbewohner erfordern und es dem Konzessionswerber wirtschaftlich zumutbar ist, unter der Auflage erteilt werden, den Betrieb ganzjährig oder während eines bestimmten Zeitraumes des Jahres zu führen.
 (3) Die in der Konzession angeführte Art von Schifffahrt darf nur mit Fahrzeugen oder Schwimmkörpern ausgeübt werden, die in der Verfügungsberechtigung des Konzessionsinhabers stehen, die – sofern sie gemäß § 3 Abs. 3 der Schiffsregisterordnung, dRGBl. I S 1591/1940 in der jeweils geltenden Fassung, eingetragen werden können – in einem österreichischen Schiffsregister eingetragen sind und die – sofern es sich um Motorfahrzeuge oder Fahrzeuge für den Transport gefährlicher Güter handelt – über eine dem Gewässer entsprechende gültige Zulassung eines EWR-Staates verfügen.
 (4) Die Konzession gemäß § 77 Abs. 1 Z 1, 2, 5, 6 oder 7 darf nur ausgeübt werden, wenn der Konzessionsinhaber über die erforderlichen Schifffahrtsanlagen oder Mitbenützungsrechte an Schifffahrtsanlagen bei den vorgesehenen Anlegestellen verfügt.
-(5) In der Konzession ist für die Aufnahme des Schifffahrtsbetriebes eine angemessene Frist von höchstens einem Jahr festzusetzen. Der Konzessionsinhaber hat der Behörde die Aufnahme des Schifffahrtsbetriebes zu melden. Dabei sind die Nachweise über die Erfüllung der in Abs. 3 angeführten Betriebsbedingungen vorzulegen.
+(5) In der Konzession ist für die Aufnahme des Schifffahrtsbetriebes eine angemessene Frist von höchstens einem Jahr festzusetzen. Der Konzessionsinhaber hat der Behörde die Aufnahme des Schifffahrtsbetriebes zu melden. Dabei sind die Nachweise über die Erfüllung der in Abs. 3 angeführten Betriebsbedingungen sowie über das Vorhandensein eines Sitzes oder einer nicht nur vorübergehenden geschäftlichen Niederlassung im Inland vorzulegen.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40104792","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
@@ -1147,7 +1179,7 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 § 87. Die Schifffahrtsunternehmen unterliegen hinsichtlich der Einhaltung der in diesem Bundesgesetz geregelten Angelegenheiten und der sich aus der Konzession ergebenden Verpflichtungen der Aufsicht der nach § 86 zuständigen Behörde; sie haben der Behörde die dafür erforderlichen Auskünfte zu erteilen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40125623","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 88","id":"NOR40155141","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **4. Hauptstück**
 **Schlußbestimmungen**
@@ -1156,18 +1188,21 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
 - 1. als Schifffahrttreibender die Schifffahrt mittels Fahrzeugen oder Schwimmkörpern auf den in § 74 genannten Gewässern gewerbsmäßig ohne Konzession ausübt (§ 75 Abs. 1) oder anbietet (§ 75 Abs. 3);
 - 2. als Schifffahrttreibender der Behörde die Aufnahme eines Werkverkehrs unter Angabe der vorgeschriebenen Merkmale, die Einstellung des Werkverkehrs oder Änderungen, die die vorgenannten Merkmale berühren, nicht anzeigt (§ 76 Abs. 3);
+- 2a. als Schifffahrttreibender der Behörde die Aufnahme eines Schifffahrtsbetriebs zur gewerbsmäßigen Schulung von Schiffsführern mit Fahrzeugen, für die ein Befähigungsausweis erforderlich ist, unter Angabe der vorgeschriebenen Merkmale, die Einstellung des Betriebs oder Änderungen, die die vorgeschriebenen Merkmale berühren, nicht anzeigt (§ 76 Abs. 3a);
+- 2b. als Schifffahrttreibender der Behörde die Aufnahme eines Schifffahrtsbetriebs zu gewerbsmäßigem Rafting unter Angabe der vorgeschriebenen Merkmale, die Einstellung des Betriebs oder Änderungen, die die vorgeschriebenen Merkmale berühren, nicht anzeigt (§ 76 Abs. 3b);
 - 3. als Konzessionsinhaber Auflagen oder Einschränkungen, unter denen die Konzession erteilt wurde, nicht einhält (§ 83);
 - 4. als Konzessionsinhaber die Bestimmungen hinsichtlich der Beförderungspreise, Beförderungsbedingungen und Fahrpläne im Fahrgastverkehr (§ 84 Abs. 2) oder hinsichtlich der Beförderungspflicht (§ 84 Abs. 3) nicht einhält;
 - 5. als Konzessionsinhaber der Behörde die erforderlichen Auskünfte gemäß § 87 nicht erteilt.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12158445","since":"1997-07-01"} -->
+<!-- {"label":"§ 89","id":"NOR40155142","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Übergangsbestimmung**
-§ 89. Nach den Bestimmungen des Binnenschiffahrtsverwaltungsgesetzes, BGBl. Nr. 550/1935, in der Fassung des Bundesgesetzes BGBl. Nr. 12/1973, des Binnenschiffahrts-Konzessionsgesetzes, BGBl. Nr. 533/1978, sowie des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989, in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995 erteilte Konzessionen gelten als Konzessionen im Sinne dieses Teiles.
+§ 89. (1) Nach den Bestimmungen des Binnenschiffahrtsverwaltungsgesetzes, BGBl. Nr. 550/1935, in der Fassung des Bundesgesetzes BGBl. Nr. 12/1973, des Binnenschiffahrts-Konzessionsgesetzes, BGBl. Nr. 533/1978, sowie des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989, in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995 erteilte Konzessionen gelten als Konzessionen im Sinne dieses Teiles.
+(2) Nach den Bestimmungen dieses Teils vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 für Rafting erteilte Konzessionen ersetzen die Anzeige gemäß § 76 Abs. 3b.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40104797","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 90","id":"NOR40155143","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **5. Teil**
 **Schiffseichung**
@@ -1175,7 +1210,7 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 90. (1) Dieser Teil gilt für Fahrzeuge auf den im § 1 Abs. 1 genannten Gewässern.
-(2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für Fahrzeuge, die der gewerbsmäßigen Schifffahrt, der Vermietung oder Schulungszwecken dienen.
+(2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für Fahrzeuge, die der gewerbsmäßigen Schifffahrt, der Vermietung oder anderen gewerblichen Zwecken dienen.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12158447","since":"1997-07-01"} -->
@@ -1199,13 +1234,17 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 (2) Fahrzeuge, die nicht der Schiffseichpflicht gemäß § 91 unterliegen, können über Antrag geeicht werden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40064659","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 93","id":"NOR40155144","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **2. Hauptstück**
 **Verfahren**
 **Allgemeine Bestimmungen**
 § 93. (1) Die Eichung (Neueichung, Eichprüfung oder Nacheichung) erfolgt über Antrag des Verfügungsberechtigten durch eine vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid anerkannte Klassifikationsgesellschaft (§ 108 Abs. 2) oder einen Ingenieurkonsulenten für Maschinenbau (Schiffstechnik). Die Eichung ist gemäß den Bestimmungen dieses Teiles und der aufgrund dieses Teiles erlassenen Verordnungen durchzuführen. Die Kosten sind vom Verfügungsberechtigten zu tragen.
 (2) Die anerkannten Klassifikationsgesellschaften und die Ingenieurkonsulenten für Maschinenbau (Schiffstechnik) sind ermächtigt, über das Ergebnis der Eichung (Neueichung oder Nacheichung) gemäß Abs. 1 für das Schiffseichamt eine befristete Urkunde (Eichschein), getrennt für Fahrzeuge, die zur Güterbeförderung bestimmt sind, und solche, die nicht zur Güterbeförderung bestimmt sind, auszustellen. Über Antrag des Verfügungsberechtigten ist nach einer positiven Eichprüfung eine Verlängerung der Geltungsdauer zulässig.
+(2a) Die gemäß Abs. 2 ermächtigten Stellen dürfen Eichscheine nur für Fahrzeuge ausstellen,
+- 1. die in einem österreichischen Schiffsregister eingetragen sind oder
+- 2. wenn der Eichschein für die Eintragung in einem österreichischen Schiffsregister benötigt wird.
+Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unterliegen, muss der Sitz bzw. Hauptwohnsitz der oder des Verfügungsberechtigten im Inland liegen.
 (3) Eine anerkannte Klassifikationsgesellschaft oder ein Ingenieurkonsulent für Maschinenbau (Schiffstechnik) hat vor Ausstellung des ersten Eichscheines bei der Behörde die Zuteilung eines Satzes von fortlaufend nummerierten Eichzeichen zur eigenverantwortlichen Verwaltung zu beantragen. Die Zuteilung der Eichzeichen erfolgt mit Bescheid.
 (4) Eine Abschrift jedes ausgestellten Eichscheines ist der Behörde zu übermitteln, die darüber ein Eichverzeichnis führt, das den gemäß Abs. 2 ermächtigten Stellen zugänglich gemacht wird.
 (5) Personen, die ein rechtliches Interesse glaubhaft machen, ist über die Eichdaten eines Fahrzeuges Auskunft zu geben.
@@ -1262,7 +1301,7 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 § 98. Nach den Bestimmungen des Schiffseichgesetzes, BGBl. Nr. 206/1963, sowie des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989, in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995 ausgestellte Eichscheine gelten als Eichscheine im Sinne dieses Teiles.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40104799","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 99","id":"NOR40155145","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **6. Teil**
 **Schiffszulassung**
@@ -1270,8 +1309,8 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 99. (1) Dieser Teil gilt unter der Einschränkung des § 1 Abs. 4 für Fahrzeuge auf den im § 1 Abs. 1 genannten Gewässern.
-(2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für Fahrzeuge, die der gewerbsmäßigen Schifffahrt, der Vermietung oder Schulungszwecken dienen.
-(3) Die Bestimmungen des § 107 gelten auch für Schwimmkörper; für Flöße, die der gewerbsmäßigen Schifffahrt oder Schulungszwecken dienen, gelten darüber hinaus die §§ 100, 102 bis 106, 108 Abs. 1, 2 und 6, 109 bis 115.
+(2) Auf sonstigen schiffbaren Privatgewässern gilt dieser Teil nur für Fahrzeuge, die der gewerbsmäßigen Schifffahrt, der Vermietung oder anderen gewerblichen Zwecken dienen.
+(3) Die Bestimmungen des § 107 gelten auch für Schwimmkörper; für Flöße, die der gewerbsmäßigen Schifffahrt oder anderen gewerblichen Zwecken dienen, gelten darüber hinaus die §§ 100, 102 bis 106, 108 Abs. 1, 2 und 6, 109 bis 115.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40104800","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
@@ -1280,7 +1319,7 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 (2) Ein von einem Mitgliedstaat der Europäischen Union gemäß der Richtlinie 2006/87/EG ausgestelltes Gemeinschaftszeugnis gilt als Zulassungsurkunde gemäß § 103 Abs. 1.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40104801","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 101","id":"NOR40155146","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Ausnahme**
 § 101. (1) Eine Zulassung nach § 100 ist unter den Voraussetzungen der Abs. 2 bis 7 nicht erforderlich für:
@@ -1297,9 +1336,9 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 (2) Die Ausnahme gemäß Abs. 1 Z 1 gilt nur für
 - 1. Fahrzeuge, für die eine entsprechende gültige ausländische Zulassungsurkunde vorliegt, in dem Ausmaß, als dies in zwischenstaatlichen Abkommen vereinbart ist, sowie für Fahrzeuge, für die ein gemäß Artikel 22 der Revidierten Rheinschifffahrtsakte erteiltes gültiges Schiffsattest vorliegt;
 - 2. Fahrzeuge für die Beförderung von gefährlichen Gütern, für die darüber hinaus ein Gefahrgut-Zulassungszeugnis gemäß dem Übereinkommen über die internationale Beförderung von gefährlichen Gütern (ADN), BGBl. III Nr. 67/2008 in der geltenden Fassung, oder gemäß der Richtlinie 2008/68/EG vorliegt.
-(3) Die Ausnahme gemäß Abs. 1 Z 2 gilt nur für Sportfahrzeuge, für die eine entsprechende ausländische Zulassungsurkunde oder ein nach den Empfehlungen der Europäischen Wirtschaftskommission ausgestelltes Internationales Zulassungszertifikat für Sportfahrzeuge vorliegt und bei denen der Sitz oder Hauptwohnsitz des Verfügungsberechtigten im Ausland liegt. Für Sportfahrzeuge, die der Sportboot-Richtlinie unterliegen, ohne CE-Kennzeichnung gemäß § 109 Abs. 3 gilt diese Ausnahme für nicht mehr als drei Monate im Kalenderjahr.
-(4) Die Ausnahmen gemäß Abs. 1 Z 3 bis 6 gelten nicht für Fahrzeuge, die der gewerbsmäßigen Schifffahrt dienen.
-(5) Fahrzeuge gemäß Abs. 1 Z 3 bis 7, 9 und 10 und Rafts sowie Waterbikes mit einer CE-Kennzeichnung gemäß § 109 Abs. 3 können über Antrag zugelassen werden. Für Waterbikes gelten die Bestimmungen der §§ 102, 104 bis 107, 109 Abs. 5 sowie 112 bis 114 sinngemäß.
+(3) Die Ausnahme gemäß Abs. 1 Z 2 gilt nur für Sportfahrzeuge, für die eine entsprechende ausländische Zulassungsurkunde oder ein nach den Empfehlungen der Wirtschaftskommission für Europa der Vereinten Nationen ausgestelltes Internationales Zulassungszertifikat für Sportfahrzeuge vorliegt und bei denen der Sitz oder Hauptwohnsitz des Verfügungsberechtigten im Ausland liegt. Für Sportfahrzeuge, die der Sportboot-Richtlinie unterliegen, ohne CE-Kennzeichnung gemäß § 109 Abs. 3 gilt diese Ausnahme für nicht mehr als drei Monate im Kalenderjahr.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 180/2013)
+(5) Fahrzeuge gemäß Abs. 1 Z 3 bis 7, 9 und 10 sowie Waterbikes mit einer CE-Kennzeichnung gemäß § 109 Abs. 3 können über Antrag zugelassen werden. Für Waterbikes gelten die Bestimmungen der §§ 102, 104 bis 107, 109 Abs. 5 sowie 112 bis 114 sinngemäß.
 (6) Zulassungspflichtige Fahrzeuge dürfen ohne Zulassung nur zur Erprobung oder Überstellung verwendet werden; diese Verwendung ist an die Zuweisung eines Probekennzeichens gebunden (§ 104 Abs. 2).
 (7) Die in Abs. 1 und 6 bezeichneten Fahrzeuge dürfen nur dann verwendet werden, wenn sie sich in einem fahrtauglichen Zustand gemäß § 107 befinden.
 
@@ -1323,15 +1362,15 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 (9) Bei wiederkehrenden Überprüfungen, Sonderüberprüfungen oder freiwilligen Überprüfungen gemäß § 109 Abs. 2 Z 2, 3 und 5 von Fahrzeugen, die bereits über ein Gemeinschaftszeugnis gemäß § 100 Abs. 2 verfügen, hat der Antragsteller gegebenenfalls seine Antragsberechtigung durch Vorlage einer Bestätigung des im Gemeinschaftszeugnis eingetragenen Eigentümers bzw. dessen Bevollmächtigten nachzuweisen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40125624","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 103","id":"NOR40155147","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Zulassungsurkunde**
 § 103. (1) Die Zulassung ist mit einer Urkunde (Zulassungsurkunde) zu erteilen; diese gilt als Bescheid.
 (2) Die Zulassung für den Transport gefährlicher Güter ist in einer die Urkunde gemäß Abs. 1 ergänzenden Urkunde (Gefahrgut-Zulassungszeugnis) zu erteilen; diese gilt als Bescheid.
 (3) In die Urkunden gemäß Abs. 1 und 2 sind behördliche Vorschreibungen gemäß § 102 Abs. 4, die Ergebnisse von Überprüfungen des Fahrzeuges sowie Verlängerungen deren Geltungsdauer einzutragen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 111/2010)
 (5) Die Urkunden gemäß Abs. 1 und 2 sind stets im Original an Bord mitzuführen.
-(6) Durch Verordnung sind Art, Form und Inhalt der Zulassungsurkunden sowie der Gefahrgut-Zulassungszeugnisse unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für die Vereinheitlichung der Anforderungen für die Zulassung von Fahrzeugen und der Zulassungsurkunden zu regeln, soweit sie nicht den Bestimmungen von internationalen Übereinkommen unterliegen; dabei sind für Fahrzeuge, die der gewerbsmäßigen Schifffahrt, der Vermietung oder Schulungszwecken dienen, sowie für Fahrzeuge der Feuerwehren Erleichterungen hinsichtlich der Verpflichtung zum Mitführen der Zulassungsurkunde vorzusehen.
+(6) Durch Verordnung sind Art, Form und Inhalt der Zulassungsurkunden sowie der Gefahrgut-Zulassungszeugnisse unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für die Vereinheitlichung der Anforderungen für die Zulassung von Fahrzeugen und der Zulassungsurkunden zu regeln, soweit sie nicht den Bestimmungen von internationalen Übereinkommen unterliegen; dabei sind für Fahrzeuge, die der gewerbsmäßigen Schifffahrt, der Vermietung oder anderen gewerblichen Zwecken dienen, sowie für Fahrzeuge der Feuerwehren Erleichterungen hinsichtlich der Verpflichtung zum Mitführen der Zulassungsurkunde vorzusehen.
 (7) Sofern für ein Fahrzeug mehrere verschiedene gültige Zulassungsurkunden, die zur Fahrt auf österreichischen Gewässern berechtigen, vorliegen, sind diese bei Widersprüchen oder Unterschieden hinsichtlich der darin angegebenen Bedingungen, Auflagen, Einschränkungen und anderen Vorschreibungen in folgender Reihenfolge anzuwenden:
 - 1. von einem anderen Mitgliedstaat der Europäischen Union ausgestellte Gemeinschaftszeugnisse (§ 100 Abs. 2);
 - 2. gemäß Artikel 22 der Revidierten Rheinschifffahrtsakte erteilte Schiffsatteste (§ 101 Abs. 2);
@@ -1811,99 +1850,19 @@ ist das Erfordernis gemäß § 125 Abs. 2 Z 3 für die Dauer von sechs Monaten, 
 (2) Die Bestimmungen der §§ 131 und 134 Abs. 1 gelten sinngemäß auch für Befähigungsausweise, die gemäß Abs. 1 weiter gelten.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR12158496","since":"1997-07-01"} -->
+<!-- {"label":"§ 140","id":"NOR40155167","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **8. Teil**
-**Schiffsführerschulen**
-**1. Hauptstück**
-**Allgemeine Bestimmungen**
-**Geltungsbereich**
-§ 140. Dieser Teil gilt für die gewerbsmäßige (§ 75 Abs. 2) Schulung von Schiffsführern für Motor- oder Segelfahrzeuge.
+Schiffsführerschulen
 
-## § 141
-<!-- {"label":"§ 141","id":"NOR12158497","since":"1997-07-01"} -->
-
-**Bewilligungspflicht**
-§ 141. Die gewerbsmäßige Schulung von Schiffsführern bedarf einer Bewilligung.
-
-## § 142
-<!-- {"label":"§ 142","id":"NOR40104813","since":"2009-03-26"} -->
-
-**2. Hauptstück**
-**Verfahren**
-**Voraussetzungen**
-§ 142. (1) Die Bewilligung darf nur erteilt werden
-- 1. einer natürlichen Person, wenn sie
-  - a) EWR-Staatsangehöriger ist,
-  - b) die persönliche Verläßlichkeit (§ 79) besitzt,
-  - c) das 24. Lebensjahr vollendet hat;
-- 2. einer Personengesellschaft unter den in § 78 Abs. 1 Z 2 genannten Voraussetzungen;
-- 3. einer juristischen Person unter den in § 78 Abs. 1 Z 3 genannten Voraussetzungen.
-(2) Der Standort der Schiffsführerschule hat sich im Inland zu befinden. Als Standort gilt der Ort der theoretischen Ausbildung (Schulungsräume); die Begründung mehrerer Standorte im Inland ist zulässig. Ein Fahrzeug begründet keinen Standort.
-(3) Die Schiffsführerschule hat eine Bezeichnung zu führen, die den Namen des Inhabers zu enthalten hat.
-(4) Die Schulung hat durch Lehrpersonen zu erfolgen, die über einen Befähigungsausweis verfügen, der in seinem Berechtigungsumfang zumindest der vorgesehenen Ausbildung entspricht.
-(5) Der Bewerber hat für die praktische Ausbildung über ein für Schulungszwecke zugelassenes Fahrzeug, welches in seiner Art, Größe und Antriebsleistung dem Berechtigungsumfang des angestrebten Befähigungsausweises entspricht, und über eine für Schulungszwecke gewidmete Schifffahrtsanlage zu verfügen.
-
-## § 143
-<!-- {"label":"§ 143","id":"NOR12158499","since":"1997-07-01"} -->
-
-**Antrag**
-§ 143. Bei Antragstellung sind die Nachweise über die Erfüllung der in § 142 Abs. 1, 4 und 5 angeführten Voraussetzungen vorzulegen sowie die Bezeichnung, die Standorte der Schiffsführerschule sowie die Lehrpersonen bekanntzugeben.
-
-## § 144
-<!-- {"label":"§ 144","id":"NOR12158500","since":"1997-07-01"} -->
-
-**Verfahren**
-§ 144. (1) Auf Grund des Antrages hat die Behörde zu prüfen, ob die Voraussetzungen gemäß § 142 vorliegen. Über das Ergebnis ihrer Feststellungen hat die Behörde einen Bescheid zu erlassen, sofern nicht die Bestimmung des Abs. 2 anzuwenden ist.
-(2) Liegen die Voraussetzungen gemäß § 142 vor, hat die Behörde eine Bescheinigung auszustellen, aus der der Antragsteller, die genaue Bezeichnung des Gewerbes (Schiffsführerschule), die Bezeichnung der Schiffsführerschule und deren Standorte ersichtlich sind; in diesem Falle gilt die Bescheinigung als Bescheid.
-
-## § 145
-<!-- {"label":"§ 145","id":"NOR12158501","since":"1997-07-01"} -->
-
-**Erlöschen und Widerruf der Bewilligung**
-§ 145. (1) Die Bewilligung erlischt
-- 1. durch Zurücklegung der Bewilligung;
-- 2. mit dem Tod oder dem Erlöschen der Rechtspersönlichkeit des Bewilligungsinhabers.
-(2) Die Bewilligung ist zu widerrufen,
-- 1. wenn eine der im § 142 angeführten Voraussetzungen nicht mehr gegeben ist;
-- 2. wenn die Schulung länger als zwei Jahre nicht ausgeübt wird.
-
-## § 146
-<!-- {"label":"§ 146","id":"NOR40064698","since":"2005-06-10"} -->
-
-**3. Hauptstück**
-**Behörden und Organe**
-**Behörden und ihre Zuständigkeit**
-§ 146. (1 ) Behörden erster Instanz im Sinne dieses Teiles sind:
-- 1. der Landeshauptmann;
-- 2. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
-(2) Behörden zweiter Instanz im Sinne dieses Teiles sind:
-- 1. der Bundesminister für Verkehr, Innovation und Technologie für Angelegenheiten gemäß Abs. 1 Z 1;
-- 2. der unabhängige Verwaltungssenat für Verwaltungsstrafverfahren.
-
-## § 147
-<!-- {"label":"§ 147","id":"NOR40104814","since":"2009-03-26"} -->
-
-**4. Hauptstück**
-**Schlußbestimmungen**
-**Strafbestimmungen**
-§ 147. (1) Wer gegen die Vorschriften dieses Teiles verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
-(2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
-- 1. die Schulung von Schiffsführern ohne Bewilligung durchführt (§ 141);
-- 2. als Bewilligungsinhaber
-  - a) die Schulung außerhalb eines Standortes durchführt (§ 142 Abs. 2);
-  - b) eine andere als in der Bewilligung genannte Bezeichnung der Schiffsführerschule verwendet (§ 142 Abs. 3);
-  - c) die Schulung ohne entsprechendes Lehrpersonal durchführt (§ 142 Abs. 4);
-  - d) die praktische Ausbildung nicht auf einem hiefür bewilligten Fahrzeug oder nicht von einer hiefür gewidmeten Schifffahrtsanlage aus durchführt (§ 142 Abs. 5).
-
-## § 148
-<!-- {"label":"§ 148","id":"NOR12158504","since":"1997-07-01"} -->
+## § 148a
+<!-- {"label":"§ 148a","id":"NOR40155171","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Übergangsbestimmung**
-§ 148. Nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, sowie des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989, in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995 erteilte Bewilligungen gelten als Bewilligungen im Sinne dieses Teiles.
+§ 148a. Die nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, sowie des 8. Teils in der bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung erteilten Bewilligungen ersetzen die Anzeige gemäß § 76 Abs. 3a.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40151218","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 149","id":"NOR40155168","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1918,12 +1877,14 @@ ist das Erfordernis gemäß § 125 Abs. 2 Z 3 für die Dauer von sechs Monaten, 
 (8) § 112 Abs. 5 tritt mit 1. Juli 2009 in Kraft.
 (9) § 6 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (10) Die §§ 37, 71, 86, 96, 113, 134, 137, und 146 jeweils in der Fassung BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
+(11) Der 7. Teil samt Inhaltsverzeichnis in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Juli 2014 in Kraft. § 52 Abs. 2 in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Jänner 2015 in Kraft. § 2 Z 12, § 5 Abs. 2 bis 2d, § 7, § 24 Abs. 14, § 26 Abs. 1, 3 und 5, § 29, § 42 Abs. 2 Z 2, § 45 Abs. 2, § 49 Abs. 7, § 52 Abs. 1, § 76 Abs. 1, 3a, 3b und 4, § 78 Abs. 1 Z 1 und Abs. 3, § 83 Abs. 5, § 88 Abs. 2 Z 2a und 2b, § 89, § 90 Abs. 2, § 93 Abs. 2a, § 99 Abs. 2 und 3, § 101 Abs. 3 und 5, § 103 Abs. 6, § 148a sowie Anlage 1 Z 2 in der Fassung BGBl. I Nr. 180/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12158506","since":"1997-07-01"} -->
+<!-- {"label":"§ 150","id":"NOR40155169","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Außerkrafttreten bestehender Rechtsvorschriften**
-§ 150. Mit Inkrafttreten dieses Bundesgesetzes tritt das Schiffahrtsgesetz 1990, BGBl. Nr. 87/1989, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
+§ 150. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Schiffahrtsgesetz 1990, BGBl. Nr. 87/1989, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
+(2) § 78 Abs. 2 Z 3 und 4, § 101 Abs. 4 sowie § 140 bis § 148 treten mit Ablauf des Tages der Kundmachung von BGBl. I Nr. 180/2013 außer Kraft.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR12158507","since":"1997-07-01"} -->
@@ -1937,6 +1898,19 @@ ist das Erfordernis gemäß § 125 Abs. 2 Z 3 für die Dauer von sechs Monaten, 
 **Anwendung anderer bundesgesetzlicher Vorschriften**
 § 152. Die in diesem Bundesgesetz zitierten bundesgesetzlichen Vorschriften sind in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 152a
+<!-- {"label":"§ 152a","id":"NOR40155172","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+
+**Umsetzungshinweis**
+§ 152a. Durch die Bestimmungen dieses Bundesgesetzes werden umgesetzt:
+- 1. die Richtlinie 87/540/EWG über den Zugang zum Beruf des Unternehmers im innerstaatlichen und grenzüberschreitenden Binnenschiffsgüterverkehr und über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise für diesen Beruf, ABl. Nr. L 322 vom 12.11.1987 S. 20;
+- 2. die Richtlinie 91/672/EWG über die gegenseitige Anerkennung der einzelstaatlichen Schifferpatente für den Binnenschiffsgüter- und -personenverkehr, ABl. Nr. L 373 vom 31.12.1991 S. 29, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
+- 3. die Richtlinie 94/25/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Sportboote, ABl. Nr. L 164 vom 30.6.1994 S. 15, zuletzt geändert durch Verordnung (EU) Nr. 1025/2012, ABl. Nr. L 316 vom 14.11.2012 S. 12;
+- 4. die Richtlinie 96/50/EG über die Harmonisierung der Bedingungen für den Erwerb einzelstaatlicher Schifferpatente für den Binnenschiffsgüter- und -personenverkehr in der Gemeinschaft, ABl. Nr. L 235 vom 17.9.1996 S. 31, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
+- 5. die Richtlinie 2005/44/EG über harmonisierte Binnenschifffahrtsinformationsdienste (RIS) auf den Binnenwasserstraßen der Gemeinschaft, ABl. Nr. L 255 vom 30.9.2005 S. 152, zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. Nr. L 87 vom 31.03.2009 S. 109;
+- 6. die Richtlinie 2006/87/EG über die technischen Vorschriften für Binnenschiffe und zur Aufhebung der Richtlinie 82/714/EWG des Rates, ABl. Nr. L 389 vom 30.12.2006 S. 1, zuletzt geändert durch Richtlinie 2012/49/EU, ABl. Nr. L 6 vom 10.01.2013 S. 49;
+- 7. die Richtlinie 2009/100/EG über die gegenseitige Anerkennung von Schiffsattesten für Binnenschiffe, ABl. Nr. L 259 vom 02.10.2009 S. 8.
+
 ## § 153
 <!-- {"label":"§ 153","id":"NOR40064699","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
 
@@ -1948,10 +1922,10 @@ ist das Erfordernis gemäß § 125 Abs. 2 Z 3 für die Dauer von sechs Monaten, 
 (5) Mit der Vollziehung des 6. Teiles dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, soweit Angelegenheiten der Bedienung und Wartung von Schiffsmaschinen berührt werden, im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12158510","since":"1997-07-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40155170","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
 
 **Anlage 1**
-**zu § 1 Abs. 1**
+zu § 1 Abs. 1
 Verzeichnis der Gewässer:
 - 1. Im Burgenland:
 Lacken im Seewinkel
@@ -1991,7 +1965,7 @@ St. Leonharder Seen
 Turnersee
 Turrachsee
 Weißensee
-Wörther See
+Wörthersee
 - 3. In Niederösterreich:
 Erlaufsee
 Lunzer See
