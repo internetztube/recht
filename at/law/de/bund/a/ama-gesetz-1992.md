@@ -13,9 +13,9 @@ language_status: "official"
 # AMA-Gesetz 1992
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40089448","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40153591","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
 
-§ 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie im vorliegenden Bundesgesetz enthalten sind, sowie deren Vollziehung sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Soweit durch Bundesgesetz oder durch Verordnungen, die auf Grund von Bundesgesetzen erlassen werden, Aufgaben an die Agrarmarkt Austria (AMA) übertragen werden, können diese Angelegenheiten von der AMA unmittelbar als Bundesbehörde versehen werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie im vorliegenden Bundesgesetz enthalten sind, sowie deren Vollziehung sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Soweit durch Bundesgesetz oder durch Verordnungen, die auf Grund von Bundesgesetzen erlassen werden, Aufgaben an die Agrarmarkt Austria (AMA) übertragen werden, können diese Angelegenheiten von der AMA unmittelbar als Bundesbehörde besorgt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12078575","since":"1993-07-01"} -->
@@ -148,13 +148,14 @@ language_status: "official"
 (2) Die Ersatzmitglieder sind ehrenamtlich tätig und haben Anspruch auf Reise- und Aufenthaltsgebühren sowie allfällige Sitzungsgelder, die durch die Geschäftsordnung festzulegen sind, wobei für Reise- und Aufenthaltsgebühren höchstens die für die Gebührenstufe 3 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der jeweils geltenden Fassung vorgesehenen Sätze festgelegt werden können.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12078587","since":"1992-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40153592","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Sitzungen des Verwaltungsrats**
 § 14. (1) Der Vorsitzende hat die Sitzungen des Verwaltungsrats durch rechtzeitige Einladung aller Mitglieder einzuberufen. Gleichzeitig hat er die vorläufige Tagesordnung bekanntzugeben.
 (2) Der Verwaltungsrat ist beschlußfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder ein Stellvertreter befinden muß, anwesend sind. Ist die Mitgliedschaft eines Mitglieds erloschen und wurde ein Nachfolger noch nicht bestellt, verringert sich bis zur Neubestellung die Gesamtzahl der Mitglieder entsprechend.
 (3) Der Verwaltungsrat faßt gültige Beschlüsse mit einer Mehrheit von vier Fünfteln der abgegebenen Stimmen.
 (4) Beschlüsse des Verwaltungsrats sind vom Vorsitzenden oder im Verhinderungsfall von dessen Stellvertreter zu unterzeichnen.
+(5) Zu den Sitzungen des Verwaltungsrats sind der Vorsitzende des Zentralbetriebsrats, oder wenn nur ein Betriebsrat besteht, der Vorsitzende des Betriebsrats sowie ein weiteres vom Zentralbetriebsrat bzw. Betriebsrat namhaft gemachtes Mitglied einzuladen. Ebenso sind ihnen die Sitzungsprotokolle und sonstigen Sitzungsunterlagen zur Verfügung zu stellen. Über vertrauliche Angaben haben sie Stillschweigen zu bewahren.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40089452","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
@@ -272,7 +273,7 @@ ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 (3) Auf außerhalb des Bundesgebiets verbrachten oder exportierten Wein wird kein Beitrag erhoben, wenn vom Beitragsschuldner nachgewiesen wird, dass dieser Wein im Ausland nicht als Wein im Sinne des § 21b Z 14 in Behältnissen mit einem Inhalt unter 60 l vermarktet wird.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40154163","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21d","id":"NOR40154164","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Beitragshöhe**
 § 21d. (1) Die AMA hat durch Verordnung die Beitragshöhe für die in § 21c Abs. 1 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
@@ -387,12 +388,12 @@ die der AMA vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasser
 (4) Die AMA ist berechtigt, im Interesse der Raschheit, Zweckmäßigkeit und Wirtschaftlichkeit fällige Beiträge unter Anwendung des § 1438 ABGB aufzurechnen gegen von der AMA auszubezahlende Förderungen, die dem Beitragsschuldner gewährt werden, soweit nicht nach anderen Vorschriften eine Aufrechnung ausgeschlossen wird.
 
 ## § 21j
-<!-- {"label":"§ 21j","id":"NOR12083547","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 21j","id":"NOR40153601","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Finanzierung**
 § 21j. (1) Der Beitrag ist eine Einnahme der AMA. Die AMA hat aus dem Beitragsaufkommen die Kosten, die ihr durch die Beitragserhebung erwachsen, sowie die Verwaltungskosten im Zusammenhang mit der Förderung des Agrarmarketings zu bedecken.
 (2) Das restliche Beitragsaufkommen und allfällige Zinsen sind durch die AMA für die in § 21a genannten Zwecke zu verwenden.
-(3) Die restlichen Einnahmen aus dem Beitragsaufkommen bei Wein sind der österreichischen Weinmarketingservice GesmbH als Finanzierungsanteil des Bundes zur Durchführung von Marketingmaßnahmen im Weinbereich zur Verfügung zu stellen. Soweit diese Einnahmen bei der Österreichischen Weinmarketingservice GesmbH nicht zur Durchführung von Marketingmaßnahmen im Weinbereich verwendet werden oder werden können, gilt Abs. 2.
+(3) Die restlichen Einnahmen aus dem Beitragsaufkommen bei Wein sind der Österreich Wein Marketing GmbH als Finanzierungsanteil des Bundes zur Durchführung von Marketingmaßnahmen im Weinbereich zur Verfügung zu stellen. Soweit diese Einnahmen bei der Österreich Wein Marketing GmbH nicht zur Durchführung von Marketingmaßnahmen im Weinbereich verwendet werden oder werden können, gilt Abs. 2.
 
 ## § 21k
 <!-- {"label":"§ 21k","id":"NOR40153602","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
@@ -524,12 +525,11 @@ die der AMA vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasser
 § 30. Die AMA ist berechtigt, in den von ihr durchzuführenden behördlichen Verfahren die Bezirksverwaltungsbehörden um Beweisaufnahmen und Erhebungen zu ersuchen (§ 55 AVG).
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40089468","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 31","id":"NOR40153604","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Gebühren- und Abgabenbefreiung**
 § 31. (1) Die AMA ist von den Stempel- und Rechtsgebühren und von den Bundesverwaltungsabgaben befreit.
-(2) Zuschüsse, die von der AMA geleistet werden, sind beim Empfänger keine Entgelte im Sinne der umsatzsteuerrechtlichen Vorschriften.
-(3) Eingaben und Amtshandlungen im Rahmen der Vollziehung des gemeinschaftlichen Marktordnungsrechts im Sinne des § 3 MOG 2007 sind von den Stempelgebühren sowie von den Bundesverwaltungsabgaben befreit.
+(2) Eingaben und Amtshandlungen im Rahmen der Vollziehung des gemeinschaftlichen Marktordnungsrechts im Sinne des § 3 MOG 2007 sind von den Stempelgebühren sowie von den Bundesverwaltungsabgaben befreit.
 
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR12086602","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
@@ -626,7 +626,7 @@ zu bedecken.
 § 39a. Die AMA kann für die Durchführung der ihr gemäß § 3 Abs. 1 zugewiesenen Aufgaben Kapitalgesellschaften in Form von Gesellschaften mit beschränkter Haftung errichten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40089470","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 40","id":"NOR40153605","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Datenverkehr**
 § 40. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann der AMA konventionell oder automationsunterstützt verarbeitete personenbezogene Daten betreffend den Außenhandel mit Waren sowie Daten betreffend absatzfördernde Maßnahmen für solche Waren übermitteln, soweit diese Daten zur Vollziehung der der AMA gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
@@ -640,6 +640,7 @@ zu bedecken.
 übermitteln, soweit dies zur Erfüllung der diesen Stellen gesetzlich übertragenen Aufgaben erforderlich ist.
 (7) Der AMA sind personenbezogene Daten, die im Rahmen des Veterinärinformationssystems (VIS) gemäß § 3 Tierkennzeichnungs- und Registrierungsverordnung 2005, BGBl. II Nr. 210, erstellt wurden, zu übermitteln, soweit diese Daten eine wesentliche Voraussetzung für die Vollziehung der ihr übertragenen Aufgaben bilden.
 (8) Daten, die von der AMA im Rahmen der Vollziehung von ihr gemäß § 3 Abs. 2 Z 3 übertragenen Aufgaben ermittelt und verarbeitet werden, dürfen im Rahmen der Durchführung der Klassifizierungssysteme innerhalb der AMA und mit den von den zugelassenen Klassifizierungsdiensten erhobenen Daten zum Zwecke des wechselweisen Datenabgleichs übermittelt werden.
+(9) Der AMA sind personenbezogene Daten, die im Rahmen von Zulassungen und Registrierungen gemäß § 5 Abs. 1 Z 8 Vermarktungsnormengesetz, BGBl. I Nr. 68/2007, in der jeweils geltenden Fassung erfasst werden, zu übermitteln, soweit diese Daten im Zusammenhang mit der Erfüllung von gesetzlich übertragenen Aufgaben nach dem 2. Abschnitt erforderlich sind.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12078615","since":"1992-07-01"} -->
@@ -654,16 +655,15 @@ zu bedecken.
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR40023016","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 42a","id":"NOR40153606","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Strafbestimmungen**
-§ 42a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung, wer entgegen einer Vorschrift in Verordnungen auf Grund des § 12 Z 12 einer Meldungs-, Aufzeichnungs- oder Aufbewahrungspflicht zuwiderhandelt. Die Verwaltungsübertretung ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 630 €
-zu bestrafen.
+§ 42a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung, wer entgegen einer Vorschrift in Verordnungen auf Grund des § 12 Z 10 einer Meldungs-, Aufzeichnungs- oder Aufbewahrungspflicht zuwiderhandelt. Die Verwaltungsübertretung ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 630 € zu bestrafen.
 (2) Der Versuch ist strafbar. Für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieser Bestimmung anhängigen Strafverfahren zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40094046","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 43","id":"NOR40153607","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
 
 **Inkrafttreten**
 § 43. (1) Dieses Bundesgesetz tritt
@@ -683,11 +683,16 @@ zu bestrafen.
 - 14. (Anm.: Durch Art. 2 § 2 Abs. 2 Z 45, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 - 15. hinsichtlich des § 4 Abs. 1, des § 12 Z 7 bis 11, des Entfalls von § 12 Z 14, des Entfalls der §§ 15 und 16, des § 17 Abs. 7, des § 18 Abs. 1, des § 19 Abs. 2, 4 und 5, des Entfalls von § 19a, des § 19b, des § 20 Abs. 1 und 4, des § 21a, des § 21b Z 3, 8 und 16, des § 21c Abs. 1 Z 9, des § 21d Abs. 1, 1a, 2 und 4, des § 21e Abs. 1 Z 3, 6 und 9, des § 21g Abs. 1 und 3, des § 21l Abs. 2a, des § 25 Abs. 1, des § 29 Abs. 3 und 4, des § 31 Abs. 1 und 3, des § 39a und des § 40 Abs. 3 und 5 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2007 mit 1. Juli 2007,
 - 16. hinsichtlich des § 11 Abs. 1 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2007 mit 1. August 2007,
-- 17. hinsichtlich des § 21d Abs. 3 und des § 22 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2007 mit 1. Jänner 2008
+- 17. hinsichtlich des § 21d Abs. 3 und des § 22 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2007 mit 1. Jänner 2008,
+- 18. (Verfassungsbestimmung) hinsichtlich des § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit dem der Kundmachung folgenden Tag,
+- 19. hinsichtlich der § 14 Abs. 5, § 21d Abs. 4 und 6, § 21j Abs. 3, § 31 Abs. 2, § 40 Abs. 9, § 42a Abs. 1 und § 43 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit dem der Kundmachung folgenden Tag,
+- 20. hinsichtlich der § 21b Z 14 bis 17, § 21c Abs. 1 Z 8 und 9, § 21c Abs. 3, § 21d Abs. 1, § 21d Abs. 2 Z 18, § 21d Abs. 3 und 5, § 21e Abs. 1 Z 9, § 21f Abs. 1 Z 5 und 6, § 21f Abs. 2, § 21g Abs. 1 und 1a, § 21h Abs. 1 und § 21k Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit 1. August 2013 und
+- 21. hinsichtlich der § 21b Z 8, § 21d Abs. 2 Z 7, 9 und 10, § 21f Abs. 1 Z 4, § 21i Abs. 2 und 3 und § 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit 1. Jänner 2014 in Kraft.
 in Kraft.
 (2) Die für die Errichtung erforderlichen Maßnahmen können bereits ab der Verlautbarung dieses Bundesgesetzes getroffen werden. Die für die ordnungsgemäße Abwicklung der Aufgaben der AMA notwendigen Verordnungen können ab der Verlautbarung dieses Bundesgesetzes erlassen werden, sie treten jedoch mit Ausnahme der Geschäftsordnung frühestens mit 1. Juli 1993 in Kraft. Die Geschäftsordnung kann bereits ab 1. Oktober 1992 in Kraft treten.
 (3) Verordnungen gemäß § 21d können ab dem Tag der Verlautbarung dieses Bundesgesetzes erlassen werden. Sie treten jedoch frühestens mit 1. November 1994 in Kraft.
 (4) Verordnungen gemäß § 21d in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 können ab dem Tag der Verlautbarung dieses Bundesgesetzes erlassen werden. Sie treten jedoch frühestens mit 1. Jänner 2002 in Kraft.
+(5) Verordnungen gemäß § 21d in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 können bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden. Sie dürfen jedoch hinsichtlich Wein gemäß § 21d Abs. 2 Z 18 frühestens mit 1. August 2013 und hinsichtlich der in § 21d Abs. 2 Z 7, 9 und 10 genannten Produkte frühestens mit 1. Jänner 2014 in Kraft treten.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40023018","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
