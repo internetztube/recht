@@ -81,7 +81,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 § 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag von der auf Grund des Hauptwohnsitzes zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40141370","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 6b","id":"NOR40155756","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Zulassung zur Berufsausübung - EWR**
 § 6b. (1) Qualifikationsnachweise in den gehobenen medizinisch-technischen Diensten, die einem (einer) Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
@@ -102,7 +102,7 @@ sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der 
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
 - 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
 - 5. einen Nachweis eines Wohnsitzes oder eines (einer) Zustellungsbevollmächtigten in Österreich
-vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des (der) Zustellungsbevollmächtigten (Z 5) hat der (die) Antragsteller(in) die Behörde umgehend zu benachrichtigen.
+vorzulegen. Über eine Änderung des Wohnsitzes oder des (der) Zustellungsbevollmächtigten (Z 5) hat der (die) Antragsteller(in) die Behörde umgehend zu benachrichtigen.
 (7) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 (8) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs. 5 die Vorschreibung von Ausgleichsmaßnahmen erfordern, ist der (die) Antragsteller(in) berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
 - 1. neue Nachweise gemäß Abs. 6 Z 3 und 4 und
@@ -743,7 +743,7 @@ in österreichisches Recht umgesetzt.
 nicht berührt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40150081","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40155796","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -768,3 +768,12 @@ Ergänzungsausbildung und -prüfung“ außer Kraft.
 (14) Mit 1. Jänner 2014 treten
 - 1. § 6b Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
 - 2. § 7a Abs. 4, § 8a Abs. 6 letzter Satz, § 9 Abs. 3, § 15 Abs. 4, § 17a Abs. 4, § 26 Abs. 5, § 30 Abs. 2 letzter Satz, § 31 Abs. 2 letzter Satz und § 32 Abs. 2 letzter Satz außer Kraft.
+(15) Mit 25. Oktober 2013 treten der Eintrag zu § 7b im Inhaltsverzeichnis, § 3 Abs. 6 Z 1 und 3, § 7b samt Überschrift, § 11a Abs. 2, § 34 b und § 35a Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 in Kraft.
+(16) Mit 1. Jänner 2014 treten
+- 1. der Eintrag zu § 6b im Inhaltsverzeichnis, die Überschrift zu § 6b, § 6b Abs. 1, 2 und 5, Abs. 6 Z 1, Abs. 7 bis 9, § 6c Abs. 1 und 2, § 6c Abs. 4 Z 2, § 6d Abs. 1, § 6e Abs. 2, § 34a Abs. 4 und § 35 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 in Kraft sowie
+- 2. § 6b Abs. 3 in der Fassung des 1. Verwaltungsgerichtsbarkeits-Anpassungsgesetz – Bundesministerium für Gesundheit, BGBl. I Nr. 80/2013, § 6b Abs. 4, § 6e Abs. 3 und § 35a Z 4 bis 6 außer Kraft.
+(17) Mit 1. Jänner 2019 treten im Inhaltsverzeichnis die Einträge zum 2. Abschnitt sowie der 2. Abschnitt außer Kraft.“
+(18) Mit 1. Juni 2015 treten
+- 1. die Einträge zu §§ 3 und 4 und §§ 11d und 11e im Inhaltsverzeichnis, § 3 Abs. 1 Z 3 bis 5, § 6b Abs. 6 Z 3 und 4, § 8a Abs. 9, §§ 11d und 11e samt Überschriften, § 12 Abs. 2 und 3 sowie § 34c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 in Kraft,
+- 2. die Einträge zu §§ 6 und 6a im Inhaltsverzeichnis, § 5 und § 11 Abs. 2 außer Kraft sowie
+- 3. § 6b Abs. 9 zweiter Satz außer Kraft.
