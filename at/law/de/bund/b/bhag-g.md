@@ -27,22 +27,23 @@ language_status: "official"
 (4) Die Buchhaltungsagentur ist nicht auf Gewinn ausgerichtet. Das Geschäftsjahr der Buchhaltungsagentur ist das Kalenderjahr.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40051475","since":"2004-05-01"} -->
+<!-- {"label":"§ 2","id":"NOR40153565","since":"2013-08-08","amended_by":"BGBl. I Nr. 183/2013"} -->
 
 **2. Abschnitt**
 **Aufgaben, Pflichten**
 **Aufgaben**
-§ 2. (1) Aufgabe der Buchhaltungsagentur ist die Führung der Buchhaltung des Bundes für die anweisenden Organe gemäß § 5 Abs. 2 Z 1, 4, 6 und 7 BHG, in der Folge Organe des Bundes genannt, und für die vom Bund verwalteten Rechtsträger (§ 7 Abs. 4 BHG) unter Anwendung der Haushaltsvorschriften des Bundes, insbesondere des BHG. Die Buchhaltungsagentur ist insoweit ausführendes Organ gemäß § 4 Abs. 1 BHG.
-(2) Die Aufgaben gemäß § 7 Abs. 1 und 4 BHG sind Aufgaben der Buchhaltungsagentur, für die Betriebspflicht besteht. Der Bundesminister für Finanzen hat mit Zustimmung der Bundesregierung mit der Buchhaltungsagentur eine Rahmenvereinbarung abzuschließen, in der die Art und Weise der Erfüllung dieser Aufgaben näher bestimmt und Grundsätze für das dafür zu leistende Entgelt festgelegt werden.
-(3) Sonstige Aufgaben darf sie aufgrund einer Vereinbarung übernehmen, wenn diese ihrer Art nach mit der Haushaltsverrechnung des Bundes in Zusammenhang stehen und hierdurch die zeit- und ordnungsgemäße Wahrnehmung der Aufgaben gemäß § 2 Abs. 1 nicht beeinträchtigt wird.
-(4) Die Buchhaltungsagentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erreichung des Anstaltszweckes notwendig und nützlich erscheinen, insbesondere zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen, sofern hierdurch die zeit- und ordnungsgemäße Wahrnehmung der Aufgaben gemäß § 2 Abs. 1 nicht beeinträchtigt wird. Die Wahrnehmung von Aufgaben gemäß Abs. 1 bis 3 für andere Rechtsträger als den Bund und die vom Bund verwalteten Rechtsträger (§ 7 Abs. 4 BHG) ist jedoch unzulässig.
-(5) Die Tätigkeiten der Buchhaltungsagentur aufgrund dieses Bundesgesetzes unterliegen nicht den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194.
+§ 2. (1) Aufgabe der Buchhaltungsagentur ist die Führung der Buchhaltung des Bundes für die haushaltsführenden Stellen nach § 7 Abs. 1 Z 1, 2, 4 und 5 BHG 2013, in der Folge Organe des Bundes genannt, und für die vom Bund verwalteten Rechtsträger (§ 9 Abs. 5 BHG 2013) unter Anwendung der Haushaltsvorschriften des Bundes, insbesondere des BHG 2013. Die Buchhaltungsagentur ist insoweit ausführendes Organ nach § 5 Abs. 1 BHG 2013.
+(2) Für die Aufgaben nach § 9 Abs. 3 und 5 BHG 2013 besteht Betriebspflicht. Der Bundesminister für Finanzen hat mit Zustimmung der Bundesregierung mit der Buchhaltungsagentur eine Rahmenvereinbarung abzuschließen, in der die Art und Weise der Erfüllung dieser Aufgaben näher bestimmt und Grundsätze für das dafür zu leistende Entgelt festgelegt werden.
+(3) Sonstige Aufgaben für die Organe des Bundes und die vom Bund verwalteten Rechtsträger (Abs. 1) darf die Buchhaltungsagentur auf Grund einer Vereinbarung übernehmen, wenn diese ihrer Art nach mit der Haushaltsverrechnung des Bundes in Zusammenhang stehen und hierdurch die zeit- und ordnungsgemäße Wahrnehmung der Aufgaben nach Abs. 1 nicht beeinträchtigt wird.
+(4) Die Buchhaltungsagentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erreichung des Anstaltzweckes notwendig und nützlich erscheinen. Dazu zählen insbesondere die Berechtigung Tochtergesellschaften zu gründen, Gesellschaftsverhältnisse einzugehen und Beteiligungen zu erwerben, sofern der Gesellschaftszweck die Erbringung von Rechnungswesenleistungen für Gebietskörperschaften oder für Rechtsträger, die mittelbar oder unmittelbar im Ausmaß von mindestens 25% im Eigentum von Gebietskörperschaften stehen, ist. Die Buchhaltungsagentur darf jedoch keinesfalls die Stellung eines persönlich haftenden Gesellschafters übernehmen. Sie darf sich im Einvernehmen mit dem jeweiligen Auftraggeber zur Erfüllung der Aufgaben nach Abs. 3 dieser Gesellschaften als Subunternehmer bedienen. Die Aufgaben nach Abs. 1 und 2 sind jedenfalls von der Buchhaltungsagentur unmittelbar zu besorgen. Die zeit- und ordnungsgemäße Wahrnehmung der Aufgaben nach Abs. 1 darf nicht beeinträchtigt werden.
+(5) Die Tätigkeiten der Buchhaltungsagentur für den Bund und die Gebietskörperschaften auf Grund dieses Bundesgesetzes unterliegen nicht den Bestimmungen des Bilanzbuchhaltergesetzes, BGBl. I Nr. 161/2006, und des Wirtschaftstreuhandberufsgesetzes, BGBl. I Nr. 58/1999.
+(6) Die Buchhaltungsagentur und ihre Gesellschaften (Abs. 4) sind nach Maßgabe einer Bevollmächtigung ihrer Auftraggeber berechtigt, diese im Umfang des § 2 Abs. 1 Z 5 und 6 des Bilanzbuchhaltungsgesetzes (BibuG), BGBl. I Nr. 161/2006, zu vertreten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40051476","since":"2004-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR40153566","since":"2013-08-08","amended_by":"BGBl. I Nr. 183/2013"} -->
 
 **Grundsätze bei der Aufgabenerfüllung**
-§ 3. (1) Die Agentur hat alle Organe des Bundes und die vom Bund verwalteten Rechtsträger (§ 7 Abs. 4 BHG) gleich zu behandeln.
+§ 3. (1) Die Agentur hat alle Organe des Bundes und die vom Bund verwalteten Rechtsträger (§ 9 Abs. 5 BHG 2013) gleich zu behandeln.
 (2) Die Buchhaltungsagentur hat ein elektronisches Aktensystem, das den sicheren und zuverlässigen Austausch von elektronischen Akten mit Organen des Bundes gewährleistet, sowie ein elektronisches Haushaltsverrechnungssystem, das den sicheren und zuverlässigen Austausch von Buchhaltungsdaten gewährleistet, einzurichten.
 (3) Arbeitnehmer der Buchhaltungsagentur, die Leistungen für das Bundesministerium für Landesverteidigung erbringen oder berechtigt sind, auf dessen Daten zuzugreifen, können vor der Betrauung mit dieser Aufgabe einer Verlässlichkeitsprüfung unterzogen werden. Im Rahmen der Aufgabenerfüllung soll den besonderen Sicherheitsinteressen durch Vereinbarung zwischen dem Bundesminister für Landesverteidigung und dem Bundesminister für Finanzen Rechnung getragen werden, etwa über technische Rahmenbedingungen oder entsprechende Kontrollmechanismen.
 
@@ -132,10 +133,10 @@ language_status: "official"
 (2) Im Geschäftsführungskonzept gemäß § 8 Abs. 5, in den Jahresbudgets gemäß § 9 Abs. 1, in den gemäß § 10 Abs. 1 vom Geschäftsführer dem Aufsichtsrat zu erstattenden Berichten, im Planungs- und Berichtssystem gemäß § 11 sowie im Rechnungswesen der Buchhaltungsagentur sind jedenfalls die gesetzlichen Aufgaben gemäß § 2 Abs. 2 sowie die sonstigen Aufgaben gemäß § 2 Abs. 3 in getrennten Rechnungskreisen darzustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40051485","since":"2004-05-01"} -->
+<!-- {"label":"§ 12","id":"NOR40153567","since":"2013-08-08","amended_by":"BGBl. I Nr. 183/2013"} -->
 
 **Vertretung der Buchhaltungsagentur**
-§ 12. (1) Die Buchhaltungsagentur wird in allen Angelegenheiten durch den Geschäftsführer vertreten. Die Buchhaltungsagentur wird durch die von ihm in ihrem Namen geschlossenen Rechtsgeschäfte berechtigt und verpflichtet; es ist gleichgültig, ob das Geschäft ausdrücklich im Namen der Buchhaltungsagentur geschlossen worden ist oder ob die Umstände ergeben, dass es nach dem Willen der Beteiligten für die Buchhaltungsagentur geschlossen werden sollte. Der Geschäftsführer ist mit Zustimmung des Aufsichtsrates ermächtigt, geeignete Bedienstete für bestimmte Angelegenheiten der Buchhaltungsagentur gemäß § 54 des Handelsgesetzbuches zu bevollmächtigen.
+§ 12. (1) Die Buchhaltungsagentur wird in allen Angelegenheiten durch den Geschäftsführer vertreten. Die Buchhaltungsagentur wird durch die von ihm in ihrem Namen geschlossenen Rechtsgeschäfte berechtigt und verpflichtet; es ist gleichgültig, ob das Geschäft ausdrücklich im Namen der Buchhaltungsagentur geschlossen worden ist oder ob die Umstände ergeben, dass es nach dem Willen der Beteiligten für die Buchhaltungsagentur geschlossen werden sollte. Der Geschäftsführer ist mit Zustimmung des Aufsichtsrates ermächtigt, geeignete Bedienstete für bestimmte Angelegenheiten der Buchhaltungsagentur gemäß den §§ 54 und 55 des Bundesgesetzes über besondere zivilrechtliche Vorschriften für Unternehmen (Unternehmensgesetzbuch UGB), dRGBl. S 219/1897, zu bevollmächtigen.
 (2) Der Geschäftsführer ist der Buchhaltungsagentur gegenüber verpflichtet, alle Beschränkungen einzuhalten, die in diesem Gesetz oder in einer verbindlichen Anordnung des Aufsichtsrates oder des Bundesministers für Finanzen für den Umfang seiner Befugnis, die Buchhaltungsagentur zu vertreten, festgesetzt sind.
 (3) Gegen dritte Personen hat eine Beschränkung der Vertretungsbefugnis gemäß Abs. 2 jedoch keine rechtliche Wirkung. Dies gilt insbesondere für den Fall, dass die Vertretung sich nur auf gewisse Geschäfte oder Arten von Geschäften erstreckt oder nur unter gewissen Umständen oder für eine gewisse Zeit oder an einzelnen Orten stattfinden soll, oder dass die Zustimmung des Aufsichtsrates für einzelne Geschäfte gefordert wird.
 (4) Der Geschäftsführer sowie das Erlöschen oder eine Änderung seiner Vertretungsbefugnis sind ohne Verzug zum Firmenbuch anzumelden. Der Anmeldung ist der Nachweis der Bestellung oder der Änderung in beglaubigter Form beizufügen. Das Erlöschen der Vertretungsbefugnis kann auch vom abberufenen oder zurückgetretenen Geschäftsführer unter Bescheinigung der Abberufung oder des Zugangs der Rücktrittserklärung zur Eintragung in das Firmenbuch angemeldet werden. Ein neuer Geschäftsführer hat seine Unterschrift vor dem Gericht zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen. Ist eine Person als Geschäftsführer eingetragen oder bekanntgemacht, so kann ein Mangel ihrer Bestellung einem Dritten nur entgegengehalten werden, wenn der Mangel diesem bekannt war.
@@ -143,10 +144,10 @@ language_status: "official"
 (6) Die Abgabe einer Erklärung und die Zustellung von Vorladungen und andere Zustellungen an die Buchhaltungsagentur können mit rechtlicher Wirkung an jede Person, die zu zeichnen oder mitzuzeichnen befugt ist, erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40051486","since":"2004-05-01"} -->
+<!-- {"label":"§ 13","id":"NOR40153568","since":"2013-08-08","amended_by":"BGBl. I Nr. 183/2013"} -->
 
 **Jahresabschluss, Lagebericht**
-§ 13. Unter sinngemäßer Anwendung der §§ 189 bis 243 des Handelsgesetzbuches sind ein Jahresabschluss und ein Lagebericht der Buchhaltungsagentur zu erstellen, durch einen Abschlussprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 leg. cit. zu prüfen und dem Aufsichtsrat zur Prüfung vorzulegen. Der vom Bundesminister für Finanzen festgestellte Jahresabschluss ist in den Bundesrechnungsabschluss aufzunehmen (§ 98 Abs. 2 Z 5 BHG) und beim Firmenbuch einzureichen.
+§ 13. Unter sinngemäßer Anwendung der §§ 189 bis 243 UGB sind ein Jahresabschluss und ein Lagebericht der Buchhaltungsagentur zu erstellen, durch einen Abschlussprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 UGB zu prüfen und dem Aufsichtsrat zur Prüfung vorzulegen. Der vom Bundesminister für Finanzen festgestellte Jahresabschluss ist in den Bundesrechnungsabschluss aufzunehmen (§ 119 Abs. 3 Z 4 BHG 2013) und beim Firmenbuch einzureichen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40051487","since":"2004-05-01"} -->
@@ -226,10 +227,10 @@ language_status: "official"
 (7) Die Mitglieder des Aufsichtsrates gemäß § 14 Abs. 1 Z 1 und 2 sind gegenüber dem Bundesminister für Finanzen und gegenüber den sie entsendenden Organen über die Beschlüsse des Aufsichtsrates zur Auskunftserteilung verpflichtet.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40051491","since":"2004-05-01"} -->
+<!-- {"label":"§ 18","id":"NOR40153569","since":"2013-08-08","amended_by":"BGBl. I Nr. 183/2013"} -->
 
 **Beirat**
-§ 18. (1) Der Beirat besteht aus Vertretern aller haushaltsleitenden Organe (§ 5 Abs. 1 BHG). Jedes haushaltsleitende Organ hat einen fachkundigen Vertreter (für den ein Stellvertreter zu bestimmen ist) in den Beirat zu entsenden. Die Gewerkschaft des öffentlichen Dienstes kann einen nominierten Vertreter zur Teilnahme an den Sitzungen des Beirates entsenden. Der Beirat wählt in seiner konstituierenden Sitzung aus seiner Mitte einen Vorsitzenden sowie allfällige weitere Organe und erlässt eine Geschäftsordnung. Zu den ordentlichen Sitzungen des Beirates sind der Geschäftsführer der Gesellschaft und die Mitglieder des Aufsichtsrates zu laden. Der Beirat muss mindestens vierteljährlich eine Sitzung abhalten.
+§ 18. (1) Der Beirat besteht aus Vertretern aller haushaltsleitenden Organe (§ 6 Abs. 1 BHG 2013). Jedes haushaltsleitende Organ hat einen fachkundigen Vertreter (für den ein Stellvertreter zu bestimmen ist) in den Beirat zu entsenden. Die Gewerkschaft des öffentlichen Dienstes kann einen nominierten Vertreter zur Teilnahme an den Sitzungen des Beirates entsenden. Der Beirat wählt in seiner konstituierenden Sitzung aus seiner Mitte einen Vorsitzenden sowie allfällige weitere Organe und erlässt eine Geschäftsordnung. Zu den ordentlichen Sitzungen des Beirates sind der Geschäftsführer der Gesellschaft und die Mitglieder des Aufsichtsrates zu laden. Der Beirat muss mindestens vierteljährlich eine Sitzung abhalten.
 (2) Der Beirat hat insbesondere die Aufgaben:
 - 1. Unterstützung eines regelmäßigen wechselseitigen Informationsflusses zwischen der Buchhaltungsagentur und den Nutzern;
 - 2. Erstattung von Empfehlungen in Bezug auf die Aufgaben der Buchhaltungsagentur;
@@ -349,12 +350,13 @@ language_status: "official"
 § 30. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40115374","since":"2010-01-14","amended_by":"BGBl. I Nr. 7/2010"} -->
+<!-- {"label":"§ 31","id":"NOR40153570","since":"2013-08-08","amended_by":"BGBl. I Nr. 183/2013"} -->
 
 **In-Kraft-Treten**
 § 31. (1) Dieses Bundesgesetz tritt mit 1. Mai 2004 in Kraft.
 (2) Die §§ 9 Abs. 1 sowie 17 Abs. 5 Z 5, Z 6 und Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2010 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 26 Abs. 3 tritt mit Ablauf des 31. Dezember 2008 außer Kraft.
+(4) § 2 Abs. 1, Abs. 2 erster Satz, Abs. 3 bis 6, § 3 Abs. 1, § 12 Abs. 1 letzter Satz, § 13 und § 18 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40051505","since":"2004-05-01"} -->
