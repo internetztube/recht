@@ -280,7 +280,7 @@ Tätigkeiten.
 - 3. die Verabreichung von Sauerstoff.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40141358","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 15","id":"NOR40155711","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Mitverantwortlicher Tätigkeitsbereich**
 § 15. (1) Der mitverantwortliche Tätigkeitsbereich umfaßt die Durchführung diagnostischer und therapeutischer Maßnahmen nach ärztlicher Anordnung.
@@ -293,8 +293,9 @@ Tätigkeiten.
 - 3. Vorbereitung und Anschluß von Infusionen bei liegendem Gefäßzugang, ausgenommen Transfusionen,
 - 4. Blutentnahme aus der Vene und aus den Kapillaren,
 - 5. Setzen von transurethralen Blasenkathetern zur Harnableitung, Instillation und Spülung,
-- 6. Durchführung von Darmeinläufen und
-- 7. Legen von Magensonden.
+- 6. Durchführung von Darmeinläufen,
+- 7. Legen von Magensonden,
+- 8. Anleitung und Unterweisung von Patienten sowie Personen, denen gemäß § 50a oder § 50b ÄrzteG 1998 einzelne ärztliche Tätigkeiten übertragen wurden, nach Maßgabe der ärztlichen Anordnung.
 (6) Im Rahmen des mitverantwortlichen Tätigkeitsbereiches sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe ärztlicher Anordnungen gemäß Abs. 1 bis 4 folgende Tätigkeiten weiter zu übertragen und die Aufsicht über deren Durchführung wahrzunehmen:
 - 1. an Angehörige der Pflegehilfe sowie an Teilnehmer eines Pflegehilfelehrganges im Rahmen der praktischen Ausbildung Tätigkeiten gemäß § 84 Abs. 4,
 - 2. an Schüler einer Schule für Gesundheits- und Krankenpflege im Rahmen der praktischen Ausbildung Tätigkeiten des mitverantwortlichen Tätigkeitsbereiches,
@@ -308,6 +309,7 @@ Tätigkeiten.
 - 4. Blutentnahme aus der Kapillare zur Bestimmung des Blutzuckerspiegels mittels Teststreifens,
 - 5. einfache Wärme- und Lichtanwendungen.
 § 3b Abs. 3 bis 6 und § 3c Abs. 2 bis 5 sind anzuwenden.
+(8) Im Rahmen des mitverantwortlichen Tätigkeitsbereichs sind Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt, nach Maßgabe ärztlicher Anordnungen gemäß Abs. 1 bis 4 an Personen gemäß § 50a ÄrzteG 1998 einzelne ärztliche Tätigkeiten weiter zu übertragen und die erforderliche Anleitung und Unterweisung zu erteilen. Sie haben sich zu vergewissern, dass diese über die erforderlichen Fähigkeiten zur Durchführung der Tätigkeiten verfügen, und auf die Möglichkeit der Ablehnung der Übertragung der entsprechenden ärztlichen Tätigkeiten gesondert hinzuweisen. Sonstige familien- und pflegschaftsrechtlich gebotene Maßnahmen bleiben unberührt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12140587","since":"1997-09-01"} -->
@@ -715,18 +717,15 @@ aufgenommen werden.
 - 2. ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40097145","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 40","id":"NOR40155732","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Entziehung der Berufsberechtigung**
 § 40. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 27 Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind.
-(2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
-- 1. das Diplom gemäß § 28 oder der Zulassungsbescheid gemäß § 28a Abs. 4 oder der Nostrifikationsbescheid gemäß § 32 Abs. 7 und
-- 2. der Berufsausweis (§ 10)
-einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
+(2) Über die Entziehung der Berufsberechtigung gemäß Abs. 1 sind die Landeshauptmänner und der Bundesminister für Gesundheit zu benachrichtigen.
 (3) Wenn
 - 1. die Voraussetzungen gemäß § 27 Abs. 1 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken mehr bestehen,
-ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Unterlagen sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
+ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und der Bundesminister für Gesundheit sind zu benachrichtigen.
 (4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 41
@@ -1485,18 +1484,15 @@ erfolgen.
 - 2. die Pflegequalität und die Pflegekontinuität nach Maßgabe der Struktur der Einrichtung und des Pflege- und Betreuungsbedarfs der Patienten, Klienten oder pflegebedürftigen Menschen gewährleisten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40049985","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 91","id":"NOR40155743","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Entziehung der Berufsberechtigung**
 § 91. (1) Die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 85 bereits anfänglich nicht gegeben waren oder weggefallen sind.
-(2) Anläßlich der Entziehung der Berufsberechtigung gemäß Abs. 1 sind
-- 1. das Zeugnis gemäß § 86 oder der Zulassungsbescheid gemäß § 87 Abs. 2 oder der Nostrifikationsbescheid gemäß § 89 und
-- 2. der Berufsausweis (§ 10)
-einzuziehen. Die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen sind zu benachrichtigen.
+(2) Über die Entziehung der Berufsberechtigung gemäß Abs. 1 sind die Landeshauptmänner und der Bundesminister für Gesundheit zu benachrichtigen.
 (3) Wenn
 - 1. die Voraussetzungen gemäß § 85 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken mehr bestehen,
-ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Unterlagen sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
+ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und der Bundesminister für Gesundheit sind zu benachrichtigen.
 (4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 92
@@ -1837,12 +1833,13 @@ sind berechtigt, das vierte Ausbildungsjahr einer Ausbildung im Krankenpflegefac
 unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung von Ausbildungsjahren berechtigt, die Ausbildung nach den Bestimmungen dieses Bundesgesetzes fortzusetzen und abzuschließen.
 
 ## § 116a
-<!-- {"label":"§ 116a","id":"NOR40049992","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 116a","id":"NOR40155746","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
 
-§ 116a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 6/2004 anhängigen Verfahren gemäß § 10 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+§ 116a. (1) Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 6/2004 anhängigen Verfahren gemäß § 10 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+(2) Die mit Ablauf des 30. Juni 2015 anhängigen Verfahren gemäß § 65b sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40150026","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 117","id":"NOR40155749","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1867,6 +1864,13 @@ in Kraft.
 (15) Mit 1. Jänner 2014 treten
 - 1. § 28a Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
 - 2. § 34 Abs. 7, § 36 Abs. 3, § 39 Abs. 6 letzter Satz, § 40 Abs. 4, § 50 Abs. 4, § 60 Abs. 5, § 64 Abs. 4, § 65 Abs. 5 letzter Satz, § 91 Abs. 4, § 96 Abs. 3, § 102 Abs. 5 und § 104a Abs. 4 außer Kraft.
+(16) Mit 25. Oktober 2013 treten § 2a Z 3, § 5 Abs. 3 und § 36 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 in Kraft.
+(17) Mit 1. Jänner 2014 treten
+- 1. der Eintrag zu § 28a im Inhaltsverzeichnis, die Überschrift zu § 28a, § 28a Abs. 1, 2, 5 Z 1 und Abs. 6 bis 8, § 30 Abs. 2, § 32 Abs. 6, § 87 Abs. 1, 2, 3, 6 und 7 und § 116a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 in Kraft sowie
+- 2. § 2a Z 4 bis 6, § 28a Abs. 3 und 4 und § 87 Abs. 2a außer Kraft.
+(18) Mit 1. Juli 2015 treten
+- 1. der Eintrag zu § 65c im Inhaltsverzeichnis, § 65a Abs. 1, die Überschrift zu § 65c und § 65c Abs. 1, 2, 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2013 in Kraft sowie
+- 2. der Eintrag zu § 65b im Inhaltsverzeichnis und § 65b samt Überschrift außer Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
