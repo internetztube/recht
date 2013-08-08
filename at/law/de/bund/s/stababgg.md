@@ -92,10 +92,11 @@ Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemä�
 § 8. Die Erhebung der Stabilitätsabgabe obliegt dem für die Erhebung der Körperschaftsteuer des Kreditinstitutes oder der Zweigstelle zuständigen Finanzamt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40124214","since":"2011-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40155736","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Inkrafttreten**
-§ 9. Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
+§ 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
+(2) § 2 Abs. 2 erster Satz und Z 3 und § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft. § 2 Abs. 2 Z 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit 1. Jänner 2015 in Kraft. § 2 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40137517","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
@@ -105,3 +106,10 @@ Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemä�
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (3) Der Bundesminister für Finanzen hat im Hinblick auf die Entwicklungen in der Europäischen Union die Stabilitätsabgabe unter Einbeziehung der Oesterreichischen Nationalbank spätestens bis 30. September 2012 und im Hinblick auf die Wirkungsweise des Fonds gemäß § 7a Abs. 3 spätestens bis 30. September 2013 zu evaluieren.
 (4) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40155738","since":"2013-08-08"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 2 und 4, BGBl. I Nr. 111/2010)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
