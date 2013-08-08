@@ -447,7 +447,7 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 § 43a. Kapitalanlagegesellschaften für Immobilien, die vor dem 22. Juli 2013 Tätigkeiten nach diesem Bundesgesetz ausüben, haben alle erforderlichen Maßnahmen zu setzen, um den aufgrund des AIFM-Gesetzes erlassenen Vorschriften nachzukommen und haben binnen eines Jahres nach Ablauf dieses Datums einen Antrag auf Konzession als AIFM zu stellen. Ansonsten entfällt die Berechtigung zur Verwaltung der Immobilienfonds.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40153753","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 44","id":"NOR40155667","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
@@ -462,19 +462,14 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 (10) § 38 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 (11) § 1 Abs. 1, 1a und 1b, § 2 Abs. 1 und 2 und § 43a mit Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 22. Juli 2013 in Kraft. § 2 Abs. 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 tritt mit 1. Jänner 2014 in Kraft.
 (12) § 40 bis § 42 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 gelten erstmals für Geschäftsjahre von Immobilienfonds und AIF in Immobilien im Sinne des AIFMG, die nach dem 21. Juli 2013 beginnen.
+(13) § 33 Abs. 1 und § 35 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40153756","since":"2013-07-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40155668","since":"2013-08-08"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 135/2013, zu den §§ 1, 2, 40, 41, 42 und 43a, BGBl. I Nr. 80/2003)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 155 vom 27.04.2012 S. 35 umgesetzt sowie
-- 2. die Voraussetzungen für das Wirksamwerden der
-  - a) Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S 1 und
-  - b) Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04,2013, S 18 und
-geschaffen.
+**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 33 und 35, BGBl. I Nr. 80/2003)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40043720","since":"2003-09-01"} -->

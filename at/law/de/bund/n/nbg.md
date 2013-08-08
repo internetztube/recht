@@ -12,6 +12,13 @@ language_status: "official"
 
 # Nationalbankgesetz 1984
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40155703","since":"2013-08-08"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 38 und 44c, BGBl. Nr. 50/1984)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
+
 ## Art. 1 § 1
 <!-- {"label":"Art. 1 § 1","id":"NOR40130219","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
 
@@ -565,7 +572,7 @@ Die Echtheitsprüfung der Euro-Banknoten hat gemäß Art. 6 Abs. 1 der Verordnun
 Die Bestimmung gelangt erstmalig für das Geschäftsjahr 2013 zur Anwendung.
 
 ## Art. 16 § 89
-<!-- {"label":"Art. 16 § 89","id":"NOR40148805","since":"2013-04-18","amended_by":"BGBl. I Nr. 64/2013"} -->
+<!-- {"label":"Art. 16 § 89","id":"NOR40155701","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Inkrafttretensbestimmung**
 § 89. (1) § 67 Abs. 1 und 3, § 69 Abs. 1 Z 1, Abs. 3 und 4, die Überschrift vor § 88 und § 88 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 treten am 1. Jänner 1998 in Kraft. § 69 Abs. 1 Z 1, Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 sind erstmals auf den Jahresabschluß über das Geschäftsjahr 1997 anzuwenden.
@@ -576,3 +583,4 @@ Die Bestimmung gelangt erstmalig für das Geschäftsjahr 2013 zur Anwendung.
 (6) § 44b in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 tritt mit 1. Jänner 2008 in Kraft.
 (7) § 1, § 2 Abs. 2, § 2 Abs. 5, § 7 Abs. 1, § 7 Abs. 4, § 8, § 9, § 10 Abs. 1, § 10 Abs. 2, § 10 Abs. 3, § 11, § 12, § 13, § 14, § 16 Z 3, § 16 Z 4, § 16 Z 5, § 16 Z 6, § 16 Z 7, § 16 Z 9, § 17, § 18, § 19, § 21 Abs. 2 Z 4, § 21 Abs. 2 Z 5, § 22 Abs. 2, § 22 Abs. 3, § 22 Abs. 4, § 22 Abs. 5, § 23, § 28 Abs. 2, § 29 Abs. 3, § 33 Abs. 2, § 33 Abs. 3, § 34 Abs. 1, § 35 Abs. 2, § 37, § 41 Abs. 1, § 42, § 43, § 44 Abs. 1, § 44 Abs. 2, § 45, § 47 Z 1, § 49, § 50, § 52 Abs. 2, § 68 Abs. 4, § 68a, § 69 Abs. 1 Z 1, § 69 Abs. 3, § 69 Abs. 4, § 75 Abs. 1, § 78 Abs. 2, § 79, § 79a, § 82 Abs. 1, § 82b, § 87 Z 9, § 87 Z 10, § 88 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2011 treten mit 1. August 2011 in Kraft.
 (8) § 7 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2013 treten mit 1. Jänner 2014 in Kraft.
+(9) § 38 Abs. 4 und § 44c in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
