@@ -126,11 +126,12 @@ language_status: "official"
 (2) Gesetzliche Bestimmungen über die Anfechtbarkeit oder Nichtigkeit von Rechtsgeschäften werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40122573","since":"2010-11-18","amended_by":"BGBl. I Nr. 90/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40155662","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Schlussbestimmungen**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. Dezember 2003 in Kraft.
 (2) §§ 2 bis 5, 7 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2010 treten mit 30. Juni 2011 in Kraft.
+(3) § 2 Abs. 1 Z 2 und Z 3 lit. a und c, § 3 Abs. 1 Z 15 und § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40046930","since":"2003-12-01"} -->
@@ -144,8 +145,8 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf andere Richtlinien verwiesen wird, beziehen sich die Verweise auf die jeweils am 30. Juni 2011 geltende Fassung dieser Richtlinien.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40131023","since":"2011-08-02"} -->
+<!-- {"label":"Art. 1","id":"NOR40155664","since":"2013-08-08"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 77/2011, zu § 2, BGBl. I Nr. 117/2003)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. Nr. L 302 vom 17.11.2009, S. 32) sowie der Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. L 176 vom 10.07.2010, S. 42) und der Richtlinie 2010/42/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren (ABl. L 176 vom 10.07.2010, S. 28) sowie der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120). Im Rahmen der Neufassung des Investmentfondsgesetzes (Artikel 2) wird auch die bereits mit BGBl. I Nr. 69/2008 umgesetzte Richtlinie 2007/16/EG berücksichtigt.
+**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 2, 3 und 14, BGBl. I Nr. 184/2013)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
