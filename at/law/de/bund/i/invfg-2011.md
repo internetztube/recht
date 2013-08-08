@@ -2548,7 +2548,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40153844","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 200","id":"NOR40155686","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2561,19 +2561,14 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (6) § 193 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 (7) § 1, § 2 Abs. 3, § 3Abs. 2 Z 19, 30 und Z 31, § 5 Abs. 2 Z 2, § 5 Abs. 5, § 6 Abs. 3, § 130, § 134 Abs. 1, § 162a, und § 195 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 22. Juli 2013 in Kraft. § 27, § 30 Abs. 5, § 46 Abs. 3, § 60 Abs. 1, § 64, § 71 Abs. 1, § 166 Abs. 1 Z 4, § 167 Abs. 1 und 6 bis 9, § 168, § 173 samt Überschrift, § 190 Abs. 1 Z 2 und 6, Abs. 2 Z 11 bis 13, Abs. 3 Z 2, Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit dem der Kundmachung folgenden Tag in Kraft. § 144 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 tritt mit 1. Jänner 2014 in Kraft. § 175 bis § 185 samt Überschriften und § 189 Abs. 1 Z 1 und 2 treten mit Ablauf des 21. Juli 2013 außer Kraft.
 (8) §§ 186 und 188 in der Fassung BGBl. I Nr. 135/2013 gelten erstmals für Geschäftsjahre von Kapitalanlagefonds, die nach dem 21. Juli 2013 beginnen. § 186 Abs. 1 zweiter und dritter Satz in der Fassung BGBl. I Nr. 135/2013 dürfen bereits in Geschäftsjahren angewendet werden, die nach dem 31. Dezember 2012 beginnen.
+(9) § 3 Abs. 1, § 6 Abs. 2 Z 5, § 8 Abs. 2, § 10 Abs. 6, § 74 Abs. 1, § 145 Abs. 4, § 148 Abs. 5, § 150 Abs. 1, § 151 Z 3a und 11, § 190 Abs. 7, § 191 samt Überschrift und § 196 Abs. 2 Z 2 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft. § 10 Abs. 7 und § 151 Z 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2015 in Kraft. § 10 Abs. 6 und § 151 Z 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit Ablauf des 31. Dezember 2014 außer Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40153817","since":"2013-07-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40155689","since":"2013-08-08"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 135/2013, zu den §§ 1, 2, 3, 5, 6, 27, 30, 46, 60, 64, 71, 130, 134, 144, 162a, 166, 167, 168, 168a, 173, 186, 188, 190, 195 und 198, BGBl. I Nr. 77/2011)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 155 vom 27.04.2012 S. 35 umgesetzt sowie
-- 2. die Voraussetzungen für das Wirksamwerden der
-  - a) Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S 1 und
-  - b) Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04,2013, S 18 und
-geschaffen.
+**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 3, 6, 8, 10, 74, 145, 148, 150, 151, 190, 191 und 196, BGBl. I Nr. 77/2011)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40130950","since":"2011-09-01"} -->
