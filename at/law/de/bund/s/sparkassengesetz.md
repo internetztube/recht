@@ -416,7 +416,7 @@ language_status: "official"
 § 40. (1) Wird in den Rechtsvorschriften des Bundes auf Bestimmungen hingewiesen, an deren Stelle mit dem Inkrafttreten dieses Gesetzes neue Bestimmungen wirksam werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40115452","since":"2009-12-31","amended_by":"BGBl. I Nr. 152/2009"} -->
+<!-- {"label":"§ 42","id":"NOR40155717","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
@@ -430,6 +430,7 @@ language_status: "official"
 (8) § 17 Abs. 7 und 8 und § 44 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 treten mit 1. Jänner 2008 in Kraft.
 (9) § 13 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 tritt mit 1. April 2009 in Kraft.
 (10) § 28 Abs. 3 und § 44 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 treten mit 1. Jänner 2010 in Kraft.
+(11) § 1 Abs. 1 und 2, § 17 Abs. 3, § 19 Abs. 1, § 22 Abs. 1 und 2, § 27a Abs. 6 und § 9 Abs. 1 bis 3 der Anlage zu § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40020795","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2002"} -->
@@ -459,11 +460,11 @@ im § 2 Abs. 1, § 17 Abs. 3 und 5, § 18 Abs. 4 und § 39 Abs. 3 werden die Wor
 in § 2 Abs. 1 entfällt der Klammerausdruck „(§ 8a KWG)“, in § 17 Abs. 3 und 5, § 18 Abs. 4 und § 79 Abs. 3 (Anm.: richtig: § 39 Abs. 3) wird der Verweis auf „§ 8a“ durch „§ 92 BWG“ ersetzt; im § 22 Abs. 2 werden die Verweise auf „§ 12 Abs. 2 KWG“ durch „§ 22 Abs. 1 BWG“ und die Ausdrücke „das Haftkapital“ durch „die Eigenmittel“ ersetzt.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40104841","since":"2009-03-26"} -->
+<!-- {"label":"Art. 1","id":"NOR40155718","since":"2013-08-08"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 22/2009, zu § 13, BGBl. Nr. 64/1979)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/44/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Änderung der Richtlinie 92/49/EWG des Rates sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09.2007, S. 1)
+**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 1, 17, 19, 22 und 27a, sowie § 9 (Prüfungsordnung für Sparkassen), BGBl. Nr. 64/1979)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160536","since":"1987-01-01"} -->
