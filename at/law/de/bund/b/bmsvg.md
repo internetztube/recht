@@ -876,7 +876,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40154002","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 73","id":"NOR40155846","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -900,21 +900,15 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (19) § 64 Abs. 1 erster Satz, Abs. 3 Z 4 und Abs. 4, § 67 Abs. 1 Z 1 und Z 3 sowie § 70 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2013 treten mit 1. Jänner 2013 in Kraft. Die §§ 64 Abs. 4 und 70 gelten für Zeiträume der Beitragspflicht ab 1. Jänner 2013 auch für jene Selbständigen gemäß § 62 Abs. 1 Z 6, deren Beitragspflicht gemäß § 64 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 4/2013 vor dem 1. Jänner 2013 begonnen hat. § 64 Abs. 8 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 4/2013 tritt mit Ablauf des 31. Dezember 2012 außer Kraft; auf Grundlage dieser Bestimmung abgeschlossene Beitrittsverträge behalten ihre Gültigkeit.
 (20) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2013 tritt mit 1. Juli 2013 in Kraft.
 (21) § 30 Abs. 1, § 30 Abs. 2 Z 5a, 6, 7 und 8, § 30 Abs. 3 Z 4, 7, 7a und 7b, § 31Abs. 1 Z 3a, § 44 Abs. 2 und § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit dem der Kundmachung folgenden Tag in Kraft. § 40 Abs. 6 und § 45a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 1. Jänner 2014 in Kraft.
-(22) (Anm.: wurde nicht vergeben)
+(22) § 20 Abs. 1, § 30 Abs. 2 Z 2 und Abs. 3 Z 8 lit. b sowie § 31 Abs. 1 Z 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (23) Die §§ 6 Abs. 4, 7 Abs. 6, 52 Abs. 1a, 52 Abs. 2 dritter Satz und 55 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten mit 1. Jänner 2014 in Kraft. Diese Bestimmungen finden auf Freistellungen gegen Entfall des Entgelts oder Herabsetzungen der Normalarbeitszeit nach den §§ 14a oder 14b AVRAG Anwendung, soweit diese nach dem 31. Dezember 2013 beginnen. Auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes laufende Freistellungen gegen Entfall des Entgelts oder Herabsetzungen der Normalarbeitszeit nach den §§ 14a oder 14b AVRAG kommt § 7 Abs. 6 in der Fassung vor dem In-Kraft-Treten dieses Bundesgesetzes zur Anwendung. Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Eigenpension aus der gesetzlichen Pensionsversicherung beziehen und der Selbständigenvorsorge nach dem 4. Teil unterliegen, können bis zum 31. Dezember 2014 schriftlich gegenüber der Sozialversicherungsanstalt der Gewerblichen Wirtschaft erklären, keine Beiträge nach dem 4. Teil mehr zu leisten. Die Beitragspflicht endet mit Ende des Kalendermonats, in dem diese Erklärung bei der Sozialversicherungsanstalt der Gewerblichen Wirtschaft einlangt. Der Verfügungsanspruch entsteht mit dem auf das Ende der Beitragspflicht folgenden Monatsersten.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40153745","since":"2013-07-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40155847","since":"2013-08-08"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 135/2013, zu den §§ 30, 31, 40, 44, 45 und 45a, BGBl. I Nr. 100/2002)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 155 vom 27.04.2012 S. 35 umgesetzt sowie
-- 2. die Voraussetzungen für das Wirksamwerden der
-  - a) Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S 1 und
-  - b) Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04,2013, S 18 und
-geschaffen.
+**(Anm.: aus BGBl. I Nr. 184/2013 zu den §§ 20, 30 und 31, BGBl. I Nr. 100/2002)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061645","since":"2004-12-31"} -->
