@@ -251,7 +251,7 @@ Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 (9) Die FMA kann die zuständigen Behörden des Herkunftsmitgliedstaates ersuchen, die Bildung eines separaten Abrechnungsverbandes für jene aus der Tätigkeit in Österreich stammenden Verbindlichkeiten und entsprechenden Vermögenswerte zu verlangen, die von einer Einrichtung gemäß Abs. 1 verwaltet werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40139478","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40155833","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Veranlagungs- und Risikogemeinschaft**
 § 12. (1) Die Anwartschafts- und Leistungsberechtigten einer Pensionskasse bilden hinsichtlich der versicherungstechnischen Risiken und der Veranlagungsrisiken grundsätzlich eine Gemeinschaft (Veranlagungs- und Risikogemeinschaft – VRG).
@@ -272,15 +272,16 @@ Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist 
 - 2. Bis zum Zeitpunkt des Abrufes der Pensionskassenleistung kann der Anwartschaftsberechtigte höchstens dreimal und jeweils nach nachweislicher Information gemäß § 19b gegenüber der Pensionskasse schriftlich den Wechsel in eine andere VRG oder Sub-VG erklären. Diese Erklärung muss bis 31. Oktober eines Kalenderjahres bei der Pensionskasse eingehen, damit der Wechsel zum 1. Jänner des folgenden Kalenderjahres wirksam wird; abweichend davon kann die Erklärung spätestens mit Abruf der Pensionskassenleistung abgegeben werden, der Wechsel wird dann mit der ersten Pensionsleistung wirksam. Die Erklärung kann auch mit Abruf einer Hinterbliebenenpension nach dem Ableben eines Anwartschaftsberechtigten abgegeben werden, der Wechsel wird dann mit der ersten Pensionsleistung wirksam.
 - 3. Abweichend von Z 2 wird für einen Anwartschaftsberechtigten der Wechsel in eine andere VRG oder Sub-VG zu festgesetzten Stichtagen wirksam, sofern dies im Pensionskassenvertrag entsprechend dem Kollektivvertrag, der Betriebsvereinbarung oder der Vereinbarung gemäß Vertragsmuster vereinbart wurde. Der Anwartschaftsberechtigte kann diesen Wechsel durch eine Erklärung gemäß Z 2 abändern. Die Anzahl der Wechselmöglichkeiten und die Fristen der Z 2 sind anzuwenden.
 Der Übertragungsbetrag errechnet sich aus der für den Anwartschaftsberechtigten oder Hinterbliebenen zum Übertragungsstichtag gebildeten Deckungsrückstellung und Schwankungsrückstellung. Für Leistungsberechtigte ist ein Wechsel unzulässig.
+(8) In einer VRG und in einer VRG mit Sub-VG gemäß Abs. 6 können Pensionskassenzusagen sowohl mit als auch ohne Wechselmöglichkeiten gemäß Abs. 7 verwaltet werden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40139500","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 12a","id":"NOR40155834","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Veranlagungs- und Risikogemeinschaft mit Garantie**
 § 12a. (1) Die Pensionskasse hat, sofern nicht Abs. 6 angewendet wird, abweichend von § 12 Abs. 2 und 4 eine auf Veranlagungssicherheit und Pensionsstabilität ausgerichtete VRG zu führen (Sicherheits-VRG), die folgende Bedingungen erfüllen muss:
 - 1. Es dürfen weder Pensionskassenzusagen
   - a) mit Mindestertragsgarantie noch
-  - b) mit unbeschränkter Nachschusspflicht des Arbeitgebers
+  - b) mit Nachschusspflicht des Arbeitgebers
 verwaltet werden.
 - 2. Die Pensionskasse hat zu garantieren, dass die dem Leistungsberechtigten gebührende monatliche Pension zu keinem Zeitpunkt geringer ist, als jene erste Monatspension, die sich zum Zeitpunkt des erstmaligen Abrufes der Pensionskassenleistung aus der Verrentung der für den Leistungsberechtigten gebildeten Deckungsrückstellung ergibt.
 - 3. Der Wert der garantierten ersten Monatspension gemäß Z 2 ist nach jeweils fünf Jahren zum nächstfolgenden Bilanzstichtag mit jenem Zinssatz aufzuzinsen, der sich für das vorangegangene Geschäftsjahr aus der Hälfte der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Indexes der vorangegangenen 60 Monate abzüglich 0,75 Prozentpunkte errechnet. Dieser Zinssatz darf nicht negativ sein.
@@ -301,6 +302,7 @@ verwaltet werden.
 - 4. Unterschreitet die dem Anwartschaftsberechtigten zugeordnete Schwankungsrückstellung den Dotierungsbetrag gemäß Z 1 oder 2, so ist der Fehlbetrag der Deckungsrückstellung des Anwartschaftsberechtigten zu entnehmen.
 (5) Abweichend von § 17 Abs. 1 verbleiben bei Kündigung des Pensionskassenvertrages die Leistungsberechtigten der Sicherheits-VRG bei der Pensionskasse. § 15 Abs. 3a ist mit der Maßgabe anzuwenden, dass durch Abs. 1 Z 5 bedingte Änderungen des Pensionskassenvertrages zulässig sind.
 (6) Sofern eine Pensionskasse keine Sicherheits-VRG eingerichtet hat, hat sie mit einer überbetrieblichen Pensionskasse einen Kooperationsvertrag abzuschließen, damit für jene Anwartschaftsberechtigten der Pensionskasse, die von der Wahlmöglichkeit gemäß Abs. 2 Gebrauch machen, der Übertragungsbetrag gemäß Abs. 4 in eine Sicherheits-VRG der überbetrieblichen Pensionskasse übertragen werden kann. Die überbetriebliche Pensionskasse hat den Anwartschaftsberechtigten gemäß § 19b zu informieren. In der Betriebsvereinbarung oder im Kollektivvertrag über die Errichtung einer betrieblichen Pensionskasse kann vereinbart werden, dass weder eine Sicherheits-VRG eingerichtet noch ein Kooperationsvertrag mit einer überbetrieblichen Pensionskasse abgeschlossen wird.
+(7) Soferne der Anwartschaftsberechtigte aus einer Pensionskassenzusage mit Mindestertragsgarantie einen Wechsel in die Sicherheits-VRG gemäß Abs. 2 erklärt, bedarf es im Pensionskassenvertrag sowie im Kollektivvertrag, in der Betriebsvereinbarung oder in der Vereinbarung gemäß Vertragsmuster nach dem Betriebspensionsgesetz sowie in der Erklärung gemäß § 3 Abs. 2 PKVG oder einer gleichartigen landesgesetzlichen Vorschrift keiner Vereinbarung über den Ausschluss der Mindestertragsgarantie gemäß § 2 Abs. 1. Eine allfällige Leistung aus der Mindestertragsgarantie ist bei einem Wechsel mit Abruf der Pensionskassenleistung bei der Ermittlung der garantieren ersten Monatspension gemäß Abs. 1 Z 2 nicht zu berücksichtigen. Bei einem Wechsel gemäß Abs. 3 hat die Pensionskasse wieder den Mindestertrag zu garantieren, wobei der Berechnungszeitraum gemäß § 2 Abs. 2 bis 4 neu beginnt.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12076912","since":"1990-07-01"} -->
@@ -455,7 +457,7 @@ anzugeben.
 § 19a. Die Gebietskrankenkassen sind verpflichtet, die Todesmeldungen gemäß § 360 Abs. 5 ASVG in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten an die Pensionskassen weiterzuleiten.
 
 ## § 19b
-<!-- {"label":"§ 19b","id":"NOR40139501","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 19b","id":"NOR40155835","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 § 19b. (1) Die Pensionskasse hat einem Anwartschaftsberechtigten, Hinterbliebenen oder Versicherten (§ 18f VAG) auf Anfrage vor einer Entscheidung gemäß § 12 Abs. 7 oder § 12a Abs. 2 dieses Bundesgesetzes oder § 5 Abs. 5, § 5a Abs. 1, § 6c Abs. 5 oder § 6e Abs. 1 BPG auf einem dauerhaften Datenträger gemäß § 16 Abs. 1 WAG 2007 zu informieren. Die Pensionskasse hat über die Information und Entscheidung des Anwartschaftsberechtigten Aufzeichnungen zu führen und diese mindestens sieben Jahre aufzubewahren. Die Aufzeichnungen sind auf einem Datenträger aufzubewahren, damit diese der FMA auch in Zukunft unverzüglich zugänglich gemacht werden können.
 (2) Die Information gemäß Abs. 1 hat abhängig von der Art der beabsichtigten Entscheidung
@@ -466,9 +468,10 @@ anzugeben.
   - a) die voraussichtliche Höhe der garantierten ersten Monatspension,
   - b) die Modalitäten der Valorisierung der garantierten ersten Monatspension,
   - c) die Veranlagungsstrategie sowie Ertragschancen und –risken,
-  - d) die Höhe der Vergütung für die Veranlagung des Vermögens der Sicherheits-VRG gemäß § 16a Abs. 4a sowie
-  - e) einen besonders hervorgehobenen Hinweis auf den Verbleib der Leistungsberechtigten in der Sicherheits-VRG bei Kündigung des Pensionskassenvertrages;
-- 5. hinsichtlich der Wahlmöglichkeit einer VRG oder Sub-VG (§ 12 Abs. 7) die Veranlagungsstrategie sowie die Ertragschancen und -risken;
+  - d) die Auswirkungen eines Wechsels aus einer Pensionskassenzusage mit Mindestertragsgarantie in die Sicherheits-VRG,
+  - e) die Höhe der Vergütung für die Veranlagung des Vermögens der Sicherheits-VRG gemäß § 16a Abs. 4a sowie
+  - f) einen besonders hervorgehobenen Hinweis auf den Verbleib der Leistungsberechtigten in der Sicherheits-VRG bei Kündigung des Pensionskassenvertrages;
+- 5. hinsichtlich der Wahlmöglichkeit einer VRG oder Sub-VG (§ 12 Abs. 7) die Veranlagungsstrategie sowie die Ertragschancen und risken;
 - 6. vor einer Entscheidung gemäß § 6c Abs. 5 oder § 6e Abs. 1 BPG eine Darstellung der Unterschiede zwischen der betrieblichen Kollektivversicherung und einer Pensionskassenzusage;
 - 7. auf Basis der bisher erworbenen Anwartschaft oder des Unverfallbarkeitsbetrages gemäß § 6c Abs. 1 BPG unter Annahme des Gleichbleibens der zuletzt geleisteten Beiträge oder Prämienleistungen des Arbeitgebers und Arbeitnehmers Prognosen der jeweils künftigen Entwicklung der Anwartschaft und der Pensionsleistung, wobei den Berechnungen neben dem geschäftsplanmäßigen Rechnungszins auch mindestens drei unterschiedliche Annahmen über die Ertragsentwicklung zu Grunde zu legen sind,
 zu enthalten.
@@ -1147,7 +1150,7 @@ unterliegt einer pauschalen Einkommensteuer von 25%. Die pauschale Einkommensteu
 (4) Der durch die Vorwegbesteuerung im Jahr 2012 erzielte Ertrag wird bei der Einkommensteuer (ohne Kapitalertragsteuer gemäß § 93 EStG 1988 in Verbindung mit § 27 Abs. 2 Z 2 Abs. 3 und 4 EStG 1988) vor der Teilung auf die Gebietskörperschaften abgezogen. Dieser Abzug ist ein Abzug im Sinne des § 8 Abs. 2 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007, und kürzt das Nettoaufkommen. Die Einnahmen aus der Vorwegbesteuerung fließen in den „Fonds für Maßnahmen gemäß FinStaG“ (§ 7a Abs. 3 des Stabilitätsabgabegesetzes, BGBl. I Nr. 111/2010) und sind im Rahmen dieses Fonds zweckgebunden für Maßnahmen, die im Bundesgesetz über Maßnahmen zur Sicherung der Stabilität des Finanzmarktes, BGBl. I Nr. 136/2008, vorgesehen sind, zu verwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40139498","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 49","id":"NOR40155840","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Übergangsbestimmungen**
 § 49. (1) Nach Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
@@ -1155,7 +1158,7 @@ unterliegt einer pauschalen Einkommensteuer von 25%. Die pauschale Einkommensteu
 - 2. (Zu § 24a) Wird in der Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft einer Pensionskasse (Formblatt A) zum 31. Dezember 1996 ein Fehlbetrag gemäß § 24 Abs. 5 PKG (Formblatt A, Aktiva, Pos. XV.) ausgewiesen, so ist dieser binnen längstens drei Jahren aufzulösen.
 - 3. (Zu § 25) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Veranlagungen, die die Grenzen des § 25 überschreiten, dürfen nicht mehr erhöht werden; sie sind bis innerhalb eines Jahres nach Inkrafttreten dieses Bundesgesetzes an die Grenzen des § 25 anzupassen.
 - 4. (zu § 25 Abs. 4 Z 2)
-In § 25 Abs. 4 Z 2 ist das Wort „Euro” bis 1. Jänner 1999 durch das Wort „Schilling” zu ersetzen.
+In § 25 Abs. 4 Z 2 ist das Wort „Euro“ bis 1. Jänner 1999 durch das Wort „Schilling“ zu ersetzen.
 - 5. (zu § 25 Abs. 2 Z 2, Abs. 4 Z 2 und Abs. 7)
 Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 3. Stufe der WWU teilnehmen, sind den auf Euro lautenden Veranlagungen gleichzusetzen.
 - 6. Die Strafbarkeit von Verwaltungsübertretungen gemäß §§ 46 und 46a in der bis 31. März 2002 geltenden Fassung wird durch das In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 97/2001 nicht berührt; derartige Übertretungen bleiben nach §§ 46 und 46a in der Fassung vor BGBl. I Nr. 97/2001 strafbar.
@@ -1171,7 +1174,7 @@ Für die Prüfung des Jahresabschlusses für das erste Geschäftsjahr, das nach 
 Der Ausschluss des Mindestertrages für Fünfjahreszeiträume (§ 2 Abs. 2), die vor dem 1. Jänner 2005 enden, ist nicht zulässig.
 - 15. Zu § 7:
 Der Bezugswert für die Mindestertragsrücklage zum Bilanzstichtag 31. Dezember 2005 ist der Gesamtwert der Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum Bilanzstichtag 31. Dezember 2004 abzüglich jener Teile der Deckungsrückstellung, für die mit Wirksamkeit vom 1. Jänner 2005 auf die Garantie des Mindestertrages durch die Pensionskasse verzichtet wurde. Wird im Pensionskassenvertrag die Garantie des Mindestertrages durch die Pensionskasse mit Wirksamkeit ab dem 1. Jänner 2005 ausgeschlossen (§ 2 Abs. 1) und diese Vertragsanpassung bis spätestens 30. November 2005 vereinbart, ist eine in der Bilanz der Pensionskasse zum 31. Dezember 2004 gebildete und nicht für Verpflichtungen aus dem Mindestertrag verwendete Mindestertragsrücklage in jenem Ausmaß aufzulösen, in dem die Mindestertragsrücklage in Bezug auf diesen Pensionskassenvertrag gebildet wurde. Die aufgelöste Mindestertragsrücklage ist den Anwartschafts- und Leistungsberechtigten und den Arbeitgebern insoweit gutzuschreiben, als diese zu ihrer Bildung beigetragen haben. Erfolgt der Verzicht bis zur Feststellung der Bilanz für das Geschäftsjahr 2004 und wird die Dotierung der Mindestertragsrücklage für das Geschäftsjahr 2004 nicht für die Erfüllung von Mindestertragsverpflichtungen für die vom Verzicht betroffenen Anwartschafts- und Leistungsberechtigten für den nicht vom Verzicht erfassten Zeitraum bis 31. Dezember 2004 benötigt, so kann die Dotierung der Mindestertragsrücklage in diesen Fällen für das Geschäftsjahr 2004 unterbleiben.
-§ 7 Abs. 6 in Verbindung mit § 20 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2003 kann letztmalig in der Bilanz zum Stichtag 31. Dezember 2005 angewendet werden. Wird zum 31. Dezember 2005 in der Bilanz der Pensionskasse ein “Unterschiedsbetrag nach § 7 Abs. 6 PKG” ausgewiesen, so ist dieser bis längstens 31. Dezember 2009 aufzulösen.
+§ 7 Abs. 6 in Verbindung mit § 20 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2003 kann letztmalig in der Bilanz zum Stichtag 31. Dezember 2005 angewendet werden. Wird zum 31. Dezember 2005 in der Bilanz der Pensionskasse ein „Unterschiedsbetrag nach § 7 Abs. 6 PKG“ ausgewiesen, so ist dieser bis längstens 31. Dezember 2009 aufzulösen.
 - 16. Zum Entfall einer Wortfolge in § 20 Abs. 2 Z 3:
 Für Pensionskassenverträge, die vor dem 23. September 2005 abgeschlossen wurden und die nicht § 16a entsprechen, sind, sofern sie nicht an § 16a angepasst werden, hinsichtlich der Verwaltungskosten die Bestimmungen des Geschäftsplanes in der vor dem 23. September 2005 zuletzt von der FMA bewilligten Fassung weiter anzuwenden.
 - 17. Zu § 24a Abs. 7:
@@ -1194,7 +1197,7 @@ Alle Leistungsberechtigten zum Stichtag 31. Dezember 2012 mit einer Pensionskass
   - a) in eine Veranlagungs- und Risikogemeinschaft oder Sub-VG mit einem gemäß § 20 Abs. 2a zulässigen Rechnungszins,
   - b) in eine Sicherheits-VRG oder
   - c) in eine betriebliche Kollektivversicherung
-erklären. Der Wechsel wird zum 1. Jänner 2014 wirksam. Der Übertragungsbetrag errechnet sich aus der für den Leistungsberechtigten zum Übertragungsstichtag gebildeten Deckungsrückstellung und Schwankungsrückstellung. Bei einer Übertragung gemäß lit. b ist § 12a Abs. 4 anzuwenden; § 12a Abs. 1 Z 2 ist mit der Maßgabe anzuwenden, dass die Garantie auf die für Jänner 2014 gewährte Monatspension zu beziehen ist. Bei einer Übertragung gemäß lit. c ist eine Information gemäß § 18k VAG nachzuweisen.
+erklären. Der Wechsel wird zum 1. Jänner 2014 wirksam. Der Übertragungsbetrag errechnet sich aus der für den Leistungsberechtigten zum Übertragungsstichtag gebildeten Deckungsrückstellung und Schwankungsrückstellung. Bei einer Übertragung gemäß lit. b ist § 12a Abs. 4 anzuwenden; § 12a Abs. 1 Z 2 ist mit der Maßgabe anzuwenden, dass die Garantie auf die für Jänner 2014 gewährte Monatspension zu beziehen ist. Bei einer Übertragung gemäß lit. c ist eine Information gemäß § 18k VAG nachzuweisen. Soferne der Leistungsberechtigte aus einer Pensionskassenzusage mit Mindestertragsgarantie einen Wechsel in die Sicherheits-VRG gemäß lit. b erklärt, bedarf es im Pensionskassenvertrag sowie im Kollektivvertrag, in der Betriebsvereinbarung oder in der Vereinbarung gemäß Vertragsmuster nach dem Betriebspensionsgesetz sowie in der Erklärung gemäß § 3 Abs. 2 PKVG oder einer gleichartigen landesgesetzlichen Vorschrift keiner Vereinbarung über den Ausschluss der Mindestertragsgarantie gemäß § 2 Abs. 1.
 - 2. Zu § 12a Abs. 4:
 Bei Errichtung der Sicherheits-VRG beträgt das prozentuelle Ausmaß der zu bildenden Schwankungsrückstellung 5 vH des den Anwartschafts- und Leistungsberechtigten zugeordneten Vermögens (§ 20 Abs. 2 Z 5), das zu diesem Zeitpunkt in die Sicherheits-VRG übertragen wird.
 - 3. Zu § 15 Abs. 3 Z 7a und 15a:
@@ -1228,7 +1231,7 @@ Für zum 1. Jänner 2013 beauftragte Depotbanken ist die Erklärung des Kreditin
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40149167","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 51","id":"NOR40155841","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft, die §§ 2 Abs. 2, 24 Abs. 1, 3, 4, 6 und 7 sowie 48 in der Fassung des Bundesgesetzes BGBl. Nr. 20/1992 treten mit 1. Jänner 1991 in Kraft.
@@ -1257,8 +1260,7 @@ Für zum 1. Jänner 2013 beauftragte Depotbanken ist die Erklärung des Kreditin
 (24) § 12 Abs. 4 Z 3 und Abs. 5, § 20a Abs. 4, § 21 Abs. 3, Abs. 5, Abs. 8 und Abs. 9, § 31 Abs. 3 und Abs. 4 Z 2 bis 4 und § 33 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2005 treten mit 1. Juli 2005 in Kraft. § 21 Abs. 10 tritt mit 1. Juli 2005 außer Kraft.
 (25) § 7 Abs. 5 Z 5, § 19 Abs. 4, § 20 Abs. 4, § 25a Abs. 1 Z 6, § 30a Abs. 1, § 36 Abs. 3 und § 46a Abs. 1 Z 5 und 5a und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2005 treten mit 24. September 2005 in Kraft.
 (26) § 31 Abs. 1 und 2, § 31a und § 49 Z 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 1. Jänner 2006 in Kraft.
-(27) § 25 Abs. 3, § 49 Z 18 lit. e und die Pos. VII. 3. und VIII.
-3. der Anlage 2 zu Artikel I, § 30 Formblatt A – Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft, Aktiva, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 24. September 2005 in Kraft.
+(27) § 25 Abs. 3, § 49 Z 18 lit. e und die Pos. VII. 3. und VIII. 3. der Anlage 2 zu Artikel I, § 30 Formblatt A – Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft, Aktiva, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2005 treten mit 24. September 2005 in Kraft.
 (28) § 23 Abs. 1 Z 3a lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 tritt mit 1. Jänner 2007 in Kraft.
 (29) § 20 Abs. 3a bis 3d in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2007 tritt mit 1. Jänner 2008 in Kraft.
 (30) § 1 Abs. 6 und § 3 Abs. 4 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2009 treten mit 1. Jänner 2009 in Kraft.
@@ -1269,13 +1271,14 @@ Für zum 1. Jänner 2013 beauftragte Depotbanken ist die Erklärung des Kreditin
 (35) § 46 Abs. 1, § 46 Abs. 1 bis 5 (Anm.: richtig: § 46a Abs. 1 bis 5), § 47 und die Überschrift zu § 51 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Mai 2012 in Kraft.
 (36) § 3 Abs. 3, § 5 Z 4a, § 7 Abs. 2a, § 12 Abs. 1, 6 und 7, § 12a samt Überschrift, § 15 Abs. 3 Z 7a und 15a und Abs. 3a, § 16 Abs. 4, § 16a Abs. 4a, 4b und 6, § 17 Abs. 1, 3 und 4, § 19 Abs. 2, 5a bis 5c und 7, § 19b, § 20 Abs. 2a, § 20a Abs. 1, § 23 Abs. 1 Z 3a, § 24 Abs. 2, § 24a Abs. 3, § 25 Abs. 1 Z 5 lit. b, Abs. 2 Z 1, Abs. 5, 7 bis 10, § 25a Abs. 1a und 3, § 26 Abs. 1 und 1a, § 27 Abs. 1a und 5 Z 2a, 2b und 3a, § 29 Abs. 1 und 2, § 31 Abs. 4 Z 3a, § 36 Abs. 1 Z 8 und 10a und Abs. 2, § 36a samt Überschrift, § 46a Abs. 1 sowie § 49 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2012 treten mit 1. Jänner 2013 in Kraft. § 9 Z 12, § 25 Abs. 11 sowie die Verordnung der Finanzmarktaufsichtsbehörde vom 22. September 2006 über die besonderen Veranlagungsvorschriften für Pensionskassen, BGBl. II Nr. 361, treten mit Ablauf des 31. Dezember 2012 außer Kraft.
 (37) § 47a in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
+(38) § 23 Abs. 1 Z 3a, § 25 Abs. 1 Z 5 lit. a, § 27 Abs. 5 Z 2b und § 33 Abs. 8 bis 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40130682","since":"2011-08-02"} -->
+<!-- {"label":"Art. 1","id":"NOR40155842","since":"2013-08-08"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 77/2011, zu den §§ 23, 25 und 33 g, BGBl. Nr. 281/1990)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. Nr. L 302 vom 17.11.2009, S. 32) sowie der Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. L 176 vom 10.07.2010, S. 42) und der Richtlinie 2010/42/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren (ABl. L 176 vom 10.07.2010, S. 28) sowie der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120). Im Rahmen der Neufassung des Investmentfondsgesetzes (Artikel 2) wird auch die bereits mit BGBl. I Nr. 69/2008 umgesetzte Richtlinie 2007/16/EG berücksichtigt.
+**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 12, 12a, 19b, 23, 25, 27, 33 und 49, BGBl. Nr. 281/1990)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061643","since":"2004-12-31"} -->
