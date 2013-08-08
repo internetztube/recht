@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40152982","since":"2013-07-09","amended_by":"BGBl. II Nr. 199/2013"} -->
+<!-- {"label":"Art. 1","id":"NOR40154289","since":"2013-08-08","amended_by":"BGBl. II Nr. 233/2013"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -276,6 +276,11 @@ language_status: "official"
 | Psychosoziales Zentrum Graz Umgebung Süd |
 | Marktplatz 2-4 |
 | 8071 Hausmannstätten |
+| I.K.A. „Papiermühlgasse“ |
+| Interdisziplinäre Kontakt- und Anlaufstelle |
+| Basismedizinische Suchtkrankenversorgung |
+| Papiermühlgasse 28 |
+| 8020 Graz |
 | Landesnervenklinik Sigmund Freud |
 | Abteilung für Abhängigkeitserkrankungen |
 | Wagner Jauregg - Platz 13 |
@@ -304,6 +309,10 @@ language_status: "official"
 | Abteilung für Abhängigkeitserkrankungen |
 | Wagner Jauregg – Platz 13 |
 | 8053 Graz |
+| Therapiestation für Drogenkranke „Walkabout“ |
+| des Krankenhauses der Barmherzigen Brüder Graz-Eggenberg |
+| Pirkenhofweg 10 |
+| 8047 Kaindorf bei Graz |
 | Verein Grüner Kreis – „Johnsdorf“ |
 | Johnsdorf 1 |
 | 8350 Fehring |
