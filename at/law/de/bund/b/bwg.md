@@ -3942,7 +3942,7 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40154509","since":"2013-08-01","amended_by":"BGBl. I Nr. 160/2013"} -->
+<!-- {"label":"§ 107","id":"NOR40156186","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -4029,6 +4029,15 @@ Kreditinstitute können im Rahmen der Gründung eines Kreditinstitute-Verbundes 
 (77) § 41 Abs. 3 und § 99b in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 treten mit 1. Jänner 2014 in Kraft.
 (78) §§ 71a und 71b in der Fassung des Bundesgesetzes BGBl. I Nr. 160/2013 treten mit 1. Jänner 2014 in Kraft.
 (79) § 3 Abs. 3 Z 7, § 69 Abs. 1, § 70 Abs. 4 und § 105 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 treten mit 22. Juli 2013 in Kraft. § 69a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2013 tritt mit 1. Jänner 2014 in Kraft. § 1 Abs. 1 Z 14 tritt mit 21. Juli 2013 außer Kraft.
+(80)
+- 1. Das Inhaltsverzeichnis hinsichtlich des V., VI. und XIV. Abschnitts samt Überschriften und der §§ 1a, 21a, 21b und 103 bis 103q samt Überschriften, sowie § 1a, § 2 Z 1, 1a, 1b, 22, 26, 27, 28, 41, 42, 43, 44, 44a, 44b und 45, § 3 Abs. 1, § 3 Abs. 2, 3, 4a, 5 und 6, § 3 Abs. 7, § 3 Abs. 10, § 4 Abs. 3 Z 5a, § 4 Abs. 5 Z 1 bis 3, § 5 Abs. 1 Z 7, § 6 Abs. 2 Z 2, § 8, § 9 Abs. 1 und 2, § 9 Abs. 3 Z 1, § 9 Abs. 6, 7, 7a und 8, § 10 Abs. 4 bis 6, § 11 Abs. 1, Abs. 2 Z 1, Abs. 4, Abs. 5 Z 1 und Abs. 6, § 13 Abs. 1, Abs. 2 Z 3 und 5, Abs. 4 und Abs. 5, § 15 Abs. 1, 1a, 3, 5, 6, 7 und 8, § 16 Abs. 1, § 17 Abs. 1, 1a, 4 und 5, § 18 Abs. 1, 5 und 6, § 20 Abs. 4 und 7, § 20a Abs. 2, Abs. 4 Z 2 und Abs. 5 Z 1 bis 3, § 20b Abs. 1 Z 1 und 2 und Abs. 3, § 21 Abs. 1 Z 1 und 2, §§ 21a und 21b samt Überschriften, die Überschrift des V. Abschnitts, §§ 22, 22a und 23d samt Überschriften, §§ 24 und 24a samt Überschriften, die Überschrift des VI. Abschnitts, die Überschrift des 1. Unterabschnitts des VI. Abschnitts, § 25, die Überschrift des 2. Unterabschnitts des VI. Abschnitts, §§ 26, 26a, 26b, 27 und 27a samt Überschriften, die Überschrift des 3. Unterabschnitts des VI. Abschnitts, § 28a Abs. 2a bis 2c, Abs. 3 Z 2, Abs. 5 und Abs. 6, §§ 28b und 29 samt Überschriften, die Überschrift des 4. Unterabschnitts des VI. Abschnitts, die Überschrift des § 30, § 30 Abs. 1 bis 3, Abs. 4 Z 2, Abs. 7a bis 10, §§ 30a, 30b, 30c, 30d samt Überschriften, § 39 Abs. 2, 2b bis 5, § 39c Abs. 2 und 3, § 39d samt Überschrift, § 40 Abs. 2, § 42 Abs. 6 Z 3 und 4, § 43 Abs. 1 und 3, § 57 Abs. 1 und 5, § 59 Abs. 3 und 7, § 59a, § 60 Abs. 1 und 3, § 61 Abs. 2, § 62 Z 1a, 6a und 17, § 62a, § 63 Abs. 2, 3 und 3a, § 63 Abs. 4 Z 2, 3, 6 und 9 bis 11, § 63 Abs. 4a, § 64 Abs. 1 und Abs. 2 bis 6, § 65 Abs. 2 Z 1 und Abs. 2a Z 1, § 65a samt Überschrift, die Überschrift des XIV. Abschnitts, die Überschrift des § 69, § 69 Abs. 1, 2, 3a, 3b und 5, die Überschrift des § 69a, § 69a Abs. 4, § 69b samt Überschrift, die Überschrift des § 70, § 70 Abs. 1 Z 1, Abs. 1b, 1e, 2 und 4 bis 4d, die Überschrift des § 70a, § 70a Abs. 1, 2, 4 und 5, die Überschrift des § 71, die Überschrift des § 72, § 73 Abs. 1 Z 2, 3, 8, 9, 12, 16 und 17, § 73 Abs. 3, 4 und 4a Z 3, § 73a, § 74, § 74b samt Überschrift, die Überschrift des § 75, § 75 Abs. 1 Z 1, 3 und 5, § 75 Abs. 1a, 2 und 5, § 75 Abs. 7 Z 4, die Überschrift des § 77, § 77 Abs. 4 Z 15 und 19, Abs. 5, Abs. 6 Z 2 bis 8 und Abs. 7, die Überschrift des § 77a, § 77a Abs. 1 und 4, § 77b Abs. 1, 2 und 3 Z 4, Abs. 4 Z 3 bis 6, § 77c Abs. 1, 1a, 2, 2a und 5 bis 9, § 79 Abs. 2, Abs. 3 Z 2 und Abs. 6, § 81 Abs. 3, § 93 Abs. 5 Z 1, 1a, 2, 8 und 12, § 98 Abs. 1a, Abs. 2 Z 1, 2, 7, 8 und 11, Abs. 5a und 6, § 99 Abs. 1 Z 3, 4 und 6a, § 99c, § 99d Abs. 1, 2, 4 und 5, § 99e bis § 99g, § 101a, § 103 Z 16, § 103q, § 105 Abs. 5 und 10, die Z 3, 6a, 7 lit. c, 7 lit. d sublit. cc, 8a, 8b, 9a, 11 lit. b, 12 lit. a, 12 lit. d der Anlage zu § 39b, die Z 6a, 7, 8, 8a, 8b und 12 der Anlage 2 zu Artikel I § 43, Teil 1 Passiva, die Z 4 und 5 der Anlage 2 zu Artikel I § 43, Teil 1 Passiva Posten unter der Bilanz und Abschnitt IX. der Anlage 2 zu Artikel I § 43, Teil 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
+- 2. § 5 Abs. 1 Z 9a und § 28a Abs. 5 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Juli 2014 in Kraft.
+- 3. § 3 Abs. 2a, die Überschrift des § 74 (Anm.: richtig: § 74a), § 74a Abs. 1 Einleitungssatz, Z 2 und 3 und § 74a Abs. 2 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 31. Dezember 2014 in Kraft.
+- 4. § 74a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 tritt mit 31. Dezember 2015 in Kraft.
+- 5. Die §§ 23 bis 23c samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2016 in Kraft.
+- 6. Das Inhaltsverzeichnis hinsichtlich des XXIII. Abschnitts samt Überschrift und der §§ 102 und 102a, sowie § 2 Z 2, 3, 5a bis 7, 9 bis 12, 15, 16, 23 bis 25b, 30 bis 32, 34, 36, 37, 48, 53, 56 bis 57e, 60 bis 70 und 76, § 5 Abs. 4, § 21c bis § 21h samt Überschriften, die Überschriften des 1. bis 6. Unterabschnitts des V. Abschnitts, § 24b samt Überschrift, die Überschriften des 7. bis 9. Unterabschnitts des V. Abschnitts, § 29a samt Überschrift, § 30 Abs. 4 Z 3, § 42 Abs. 4 Z 2 und 6, § 63 Abs. 4 Z 7, § 69 Abs. 6, § 70 Abs. 11 § 73 Abs. 1 Z 17a bis 19, § 98 Abs. 2 Z 3, 4, 4b und 9, § 99 Abs. 1 Z 5, die Überschrift des XXIII. Abschnitts, §§ 102 und 102a, § 103 Z 9 lit. b und c, die Anlagen 1 und 2 zu § 22 und die Z 7 der Anlage 2 zu Artikel I § 43, Teil 1 Passiva Posten unter der Bilanz treten mit Ablauf des 31. Dezember 2013 außer Kraft.
+- 7. Das Inhaltsverzeichnis hinsichtlich des 1. Unterabschnitts des VI. Abschnitts samt Überschrift, § 3 Abs. 2 Z 7, die Überschrift des 1. Unterabschnitts des VI. Abschnitts, § 25 samt Überschrift und § 74 Abs. 6 Z 3 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit Ablauf des 31. Dezember 2014 außer Kraft.
+(81) § 98 Abs. 1, § 98 Abs. 5 und § 99d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -4046,17 +4055,11 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40153775","since":"2013-07-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40156219","since":"2013-08-08"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 135/2013, zu den §§ 1, 3, 69, 69a, 70 und 105, BGBl. Nr. 532/1993)**
-Mit diesem Bundesgesetz werden
-- 1. die Richtlinie 2011/61/EU über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 ABl. Nr. L 174 vom 01.07.2011 S. 1, in der Fassung der Berichtigung ABl. Nr. L 155 vom 27.04.2012 S. 35 umgesetzt sowie
-- 2. die Voraussetzungen für das Wirksamwerden der
-  - a) Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S 1 und
-  - b) Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04,2013, S 18 und
-geschaffen.
+**(Anm.: aus BGBl. I Nr. 184/2013, zu den §§ 1a – 6, 8 – 11, 13, 15 – 18, 20 – 21b, 22, 22a, 23 – 24a, 25 – 29, 30 – 30d, 39, 39c – 40, 42, 43, 57, 59 – 63, 64 – 65a, 69 – 75, 77 – 77c, 79, 81, 93, 98, 99, 99c – 99g, 101a 103, 103q, 105 und Anlage 4 – 6, BGBl. Nr. 532/1993)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
