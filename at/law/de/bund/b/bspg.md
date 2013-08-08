@@ -222,7 +222,7 @@ S 372/1933.
 S 285/1932.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40137912","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 18","id":"NOR40155591","since":"2013-08-08","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1994 in Kraft.
@@ -232,6 +232,7 @@ S 285/1932.
 (1d) § 8 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2004 tritt mit 1. August 2004 in Kraft.
 (1e) § 1 Abs. 1, Abs. 4 und Abs. 5, § 2 Abs. 1 Z 2, 5 und 6 und § 10 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2005 treten mit 1. September 2005 in Kraft.
 (1f) § 15 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
+(1g) § 2 Abs. 1 Z 2 lit. b, die Z 10 bis 11 und Z 15 der Anlage zu Artikel III, § 12, Teil 1 Passiva und die Z 3 und 4 der Anlage zu Artikel III, § 12, Teil 1 Passiva Posten unter der Bilanz in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) Soweit in diesem Bundesgesetz auf das Bankwesengesetz verwiesen wird, ist dieses in seiner jeweils geltenden Fassung anzuwenden.
 
@@ -243,6 +244,13 @@ S 285/1932.
 - 1. hinsichtlich des § 15 der Bundesminister für Justiz;
 - 2. hinsichtlich des § 12 Abs. 1 und 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40155593","since":"2013-08-08"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 184/2013, zu § 2 und Anlage 1, BGBl. Nr. 532/1993)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40020811","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
