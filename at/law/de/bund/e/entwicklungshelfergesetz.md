@@ -19,9 +19,9 @@ language_status: "official"
 (2) Dienstverhältnisse zu den Ländern, den Gemeinden und den Gemeindeverbänden werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12010660","since":"1983-11-26"} -->
+<!-- {"label":"§ 2","id":"NOR40155243","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
 
-§ 2. Fachkräfte sind eigenberechtigte Personen, die im Auftrag einer österreichischen Entwicklungshilfeorganisation in Entwicklungsländern zu dem Zweck tätig sind, im Rahmen eines Vorhabens (Projektes), das den Grundsätzen des Entwicklungshilfeprogramms entspricht, an der wirtschaftlichen und sozialen Entwicklung dieser Länder mitzuarbeiten oder die von einer Entwicklungshilfeorganisation für einen solchen Einsatz vorbereitet werden.
+§ 2. Fachkräfte sind eigenberechtigte Personen, die im Auftrag einer österreichischen Entwicklungshilfeorganisation in Entwicklungsländern zu dem Zweck tätig sind, im Rahmen eines Vorhabens, das den Grundsätzen des Entwicklungszusammenarbeitsgesetzes entspricht, an der wirtschaftlichen und sozialen Entwicklung dieser Länder mitzuarbeiten oder die von einer Entwicklungshilfeorganisation für einen solchen Einsatz vorbereitet werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12010661","since":"1983-11-26"} -->
@@ -51,31 +51,37 @@ language_status: "official"
 § 6. Die Arbeitszeit darf nur innerhalb der in den §§ 9 und 12 des Arbeitszeitgesetzes, BGBl. Nr. 461/1968 (Anm.: Richtig: BGBl. Nr. 461/1969), in der jeweils geltenden
 Fassung vorgegebenen Höchstgrenzen vereinbart werden.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40113375","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40155251","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
 
-§ 7. (1) Die Entwicklungshilfeorganisation ist verpflichtet, auf ihre Kosten die Fachkraft einschließlich deren allfällig mitreisenden Ehegatten, Kindern und Stiefkindern sowie allfällig mitreisender eingetragener Partner für die Dauer ihres Einsatzes und ihrer Vorbereitung in einem Entwicklungsland entsprechend den besonderen Risken zusätzlich zur österreichischen gesetzlichen Sozialversicherung bei einem in Österreich zum Geschäftsbetrieb zugelassenen Versicherer zu versichern. Die Höhe der Versicherungssummen wird zwischen der Entwicklungshilfeorganisation und dem Versicherer jährlich neu vereinbart und ist dem Bundeskanzler zur Kenntnis zu bringen.
+§ 6a. Ist die Fachkraft arbeitsunfähig und befindet sich zur Behandlung in ihrem Heimatland, so behält sie während dieser Zeit, längstens aber bis zum Ende ihres Einsatzvertrages, den Anspruch auf Entschädigung für zusätzliche Aufwendungen während des Einsatzes gemäß § 4 Z 3.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40155244","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
+
+§ 7. (1) Die Entwicklungshilfeorganisation ist verpflichtet, auf ihre Kosten die Fachkraft einschließlich deren allfällig mitreisenden Ehegatten, Kindern und Stiefkindern sowie allfällig mitreisender eingetragener Partner für die Dauer ihres Einsatzes und ihrer Vorbereitung in einem Entwicklungsland entsprechend den besonderen Risken zusätzlich zur österreichischen gesetzlichen Sozialversicherung bei einem in Österreich oder einem Mitgliedstaat der EU, einem Vertragsstaat des EWR oder der Schweiz zum Geschäftsbetrieb zugelassenen Versicherer zu versichern. Die Höhe der Versicherungssummen wird zwischen der Entwicklungshilfeorganisation und dem Versicherer vereinbart und ist dem Bundesminister für europäische und internationale Angelegenheiten zur Kenntnis zu bringen.“
 (2) Die zusätzliche Versicherung gemäß Abs. 1 hat insbesondere zu beinhalten:
-- 1. Für die Fachkraft: Heilkostenversicherung, Ablebens- und Invaliditätsversicherung, Haftpflichtversicherung für das Lenken von Kraftfahrzeugen, Privat- und Berufshaftpflichtversicherung und Versicherung der beweglichen Habe bis zur Höhe der Versicherungssummen gemäß Abs. 1;
-- 2. für allfällig mitreisende Ehegatten oder eingetragene Partner: Heilkostenversicherung, Ablebensversicherung und Versicherung der beweglichen Habe bis zur Höhe der Versicherungssummen gemäß Abs. 1;
-- 3. für allfällig mitreisende Kinder: Heilkostenversicherung bis zur Höhe der Versicherungssummen gemäß Abs. 1.
+- 1. für die Fachkraft: Heilkostenversicherung, Ablebens- und Invaliditätsversicherung, Haftpflichtversicherung für das Lenken von Kraftfahrzeugen, Privat- und Berufshaftpflichtversicherung und Versicherung der beweglichen Habe bis zur Höhe der Versicherungssummen gemäß Abs. 1;
+- 2. für allfällig mitreisende Ehegatten oder eingetragene Partner mit keinem Einkommen oder einem Einkommen, das monatlich die doppelte Höhe des in § 5 Abs. 2 Z 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung genannten Betrags nicht übersteigt: Heilkostenversicherung, Ablebensversicherung und Versicherung der beweglichen Habe bis zur Höhe der Versicherungssummen gemäß Abs. 1;
+- 3. für allfällig mitreisende Ehegatten oder eingetragene Partner mit mehr als geringfügigem Einkommen: Ablebensversicherung mit einer gegenüber der vereinbarten Höhe der Versicherungssumme gemäß Abs. 1 reduzierten Versicherungssumme;
+- 4. für allfällig mitreisende Kinder: Heilkostenversicherung bis zur Höhe der Versicherungssummen gemäß Abs. 1.
 (3) Sollte die Rechtslage im Entwicklungsland den Abschluß bestimmter Versicherungsverträge in diesem Land vorschreiben, so sind diese Verträge auf Kosten der Entwicklungshilfeorganisation abzuschließen.
 (4) Kommt die Entwicklungshilfeorganisation der Verpflichtung zum Abschluss einer Versicherung gemäß Abs. 1 und 2 bzw. gegebenenfalls auch der Verpflichtung zum Abschluss einer Versicherung gemäß Abs. 3 nicht nach, so ist sie verpflichtet, unbeschadet sonstiger Ersatzansprüche die durch die Versicherung im Normalfall abgedeckten Risken für die Fachkraft einschließlich deren allfällig mitreisenden Ehegatten, Kindern und Stiefkindern sowie allfällig mitreisender eingetragener Partner zu tragen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40113376","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40155245","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
 
 § 8. (1) Die gemäß § 4 Z 5 zu erstattenden Reisekosten haben die Kosten aller Reisen zu umfassen, die die Fachkraft im Auftrag oder mit Zustimmung der Entwicklungshilfeorganisation unternimmt. Hält sich die Fachkraft schuldhaft nicht an die entsprechenden Anordnungen der Entwicklungshilfeorganisation, so entfällt der Ersatzanspruch.
-(2) Weiters haben die Reisekosten die Kosten der Reise für den Ehegatten, die Kinder und die Stiefkinder der Fachkraft sowie für den eingetragenen Partner vom Wohnsitz zum Einsatzort und zurück zu umfassen, falls der Ehegatte oder der eingetragene Partner und die Kinder nicht selbst einen Einsatzvertrag als Fachkraft oder ein anderes bezahltes Arbeitsverhältnis im Entwicklungsland eingehen oder in Österreich bleiben.
+(2) Weiters haben die Reisekosten die Kosten der Reise für den Ehegatten, die Kinder und die Stiefkinder der Fachkraft sowie für den eingetragenen Partner vom Wohnsitz zum Einsatzort und zurück zu umfassen, falls der Ehegatte oder der eingetragene Partner und die Kinder nicht selbst einen Einsatzvertrag als Fachkraft oder ein anderes bezahltes Arbeitsverhältnis im Einsatzland mit einem Einkommen, das monatlich die doppelte Höhe des in § 5 Abs. 2 Z 2 ASVG, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung genannten Betrags übersteigt, eingehen. Reisekosten für Ehegatten, eingetragene Partner, Kinder und Stiefkinder, die im Heimatland der Fachkraft bleiben und nur vorübergehend mit der Fachkraft zusammenleben, sind nicht zu erstatten.
 (3) Der Anspruch der Fachkraft auf Ersatz der Kosten gemäß Abs. 1 und 2 besteht auch dann, wenn das Beschäftigungsverhältnis aus Verschulden der Fachkraft vorzeitig aufgelöst wurde.
 (4) Die Reisekosten für den Ehegatten, die Kinder und die Stiefkinder der Fachkraft sowie für den eingetragenen Partner sind nur dann zu ersetzen, wenn der Einsatz mindestens ein Jahr dauert bzw. im Falle der Verehelichung bzw. der Begründung einer eingetragenen Partnerschaft während des Einsatzes dieser Einsatz nach der Eheschließung bzw. der Begründung einer eingetragenen Partnerschaft noch mindestens ein halbes Jahr andauert.
-(5) Die Reisekosten und die Nebenkosten zu den Reisekosten für die Kinder sind nur dann zu ersetzen, wenn die Kinder mit der Fachkraft im gemeinsamen Haushalt leben und soweit für die Kinder außerdem Anspruch auf Familienbeihilfe besteht.
+(5) Die Reisekosten und die Nebenkosten zu den Reisekosten für die Kinder sind nur dann zu ersetzen, wenn die Kinder mit der Fachkraft im gemeinsamen Haushalt leben und soweit für die Kinder außerdem Anspruch auf Familienbeihilfe besteht. Vom Erfordernis des gemeinsamen Haushaltes kann abgesehen werden, wenn dieser aus Gründen einer Ausbildung im Einsatzland nicht besteht.
 (6) Die Nebenkosten zu den Reisekosten, die der Fachkraft, ihrem Ehegatten, ihren Kindern und Stiefkindern sowie ihrem eingetragenen Partner erwachsen, wie insbesondere die Kosten für die notwendigen Sichtvermerke sowie für die notwendigen und empfohlenen medizinischen Untersuchungen und Impfungen, sind der Fachkraft zu erstatten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12010667","since":"1983-11-26"} -->
+<!-- {"label":"§ 9","id":"NOR40155246","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
 
-§ 9. (1) Die Dauer des Dienstvertrages gemäß § 4 ist so zu bemessen, daß unmittelbar nach Beendigung eines mindestens einjährigen Einsatzes in einem Entwicklungsland der Fachkraft ein Zeitraum im Mindestausmaß von einem Monat in Österreich zwecks Berichterstattung, Absolvierung der notwendigen medizinischen Untersuchungen und Wiedereingliederung verbleibt. Während dieses Zeitraumes erhält die Fachkraft das ihr vertraglich zustehende Entgelt gemäß § 4 Z 2.
+§ 9. (1) Die Dauer des Dienstvertrages gemäß § 4 ist so zu bemessen, dass unmittelbar nach Beendigung eines mindestens einjährigen Einsatzes in einem Entwicklungsland der Fachkraft ein Zeitraum im Mindestausmaß von einem Monat in Österreich bzw. im Land des nachfolgenden Wohnsitzes zwecks Berichterstattung, Absolvierung der notwendigen medizinischen Untersuchungen und Wiedereingliederung verbleibt. Der Anspruch darauf ist nicht gegeben, wenn die Person unmittelbar nach dem Einsatz ein neues Beschäftigungsverhältnis beginnt. Während dieses Zeitraumes erhält die Fachkraft das ihr vertraglich zustehende Entgelt gemäß § 4 Z 2.
 (2) Der Anspruch gemäß Abs. 1 auf das Entgelt besteht auch dann, wenn der Dienstvertrag aus Verschulden der Fachkraft vorzeitig aufgelöst wurde.
 
 ## § 10
@@ -94,15 +100,15 @@ Fassung vorgegebenen Höchstgrenzen vereinbart werden.
 § 12. Die der Fachkraft nach diesem Bundesgesetz zustehenden Rechte können durch Vertrag oder Normen der kollektiven Rechtsgestaltung zum Nachteil der Fachkraft nicht verändert werden. Für die Fachkraft günstigere bestehende oder abzuschließende Regelungen sind zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40113377","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40155247","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
 
-§ 13. (1) Fachkräfte, die die österreichische Staatsbürgerschaft besitzen, werden während der Dauer der Vorbereitung und des Einsatzes hinsichtlich des Anspruches auf Familienbeihilfe, Geburtenbeihilfe und den Abgeltungsbetrag gemäß § 35 des Einkommensteuergesetzes 1972, BGBl. Nr. 440, in der jeweils geltenden Fassung so behandelt, als ob sie ausschließlich im Bundesgebiet ihren Wohnsitz hätten und sich im Einsatzland nicht ständig aufhielten. Das gleiche gilt für deren Ehegatten oder eingetragene Partner, sofern sie mit diesen in dauernder Haushaltsgemeinschaft leben, sowie für die Kinder und Stiefkinder der Fachkraft, die zu ihrem Haushalt gehören.
-(2) Die Fachkräfte unterliegen hinsichtlich ihrer Einkünfte aus dem Einsatzvertrag den Bestimmungen des § 3 Z 14a des Einkommensteuergesetzes 1972, BGBl. Nr. 440, in der jeweils geltenden Fassung.
+§ 13. (1) Fachkräfte und die mit ihnen im gemeinsamen Haushalt lebenden Familienmitglieder, sofern diese Personen österreichische Staatsbürger oder diesen durch das Recht der Europäischen Union gleich gestellte Personen sind, werden während der Dauer der Vorbereitung und des Einsatzes hinsichtlich des Anspruches auf Leistungen aus dem Ausgleichsfonds für Familienbeihilfen und auf den Kinderabsetzbetrag gemäß § 33 Abs. 3 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in der jeweils geltenden Fassung so behandelt, als ob sie sich im Einsatzland nicht ständig aufhielten.
+(2) Die Fachkräfte unterliegen hinsichtlich ihrer Einkünfte aus dem Einsatzvertrag den Bestimmungen des § 3 Abs. 1 Z 11 EStG 1988, BGBl. Nr. 400, in der jeweils geltenden Fassung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12010672","since":"1983-11-26"} -->
+<!-- {"label":"§ 14","id":"NOR40155248","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
 
-§ 14. Die Entwicklungshilfeorganisation ist verpflichtet, den Bundeskanzler vor dem Einsatz einer Fachkraft in einem Entwicklungsland über die vorgesehene Art und Dauer des Einsatzes zu unterrichten. Der Bundeskanzler wird den Bundesminister für Auswärtige Angelegenheiten darüber unverzüglich informieren.
+§ 14. Die Entwicklungshilfeorganisation ist verpflichtet, den Bundesminister für europäische und internationale Angelegenheiten vor dem Einsatz einer Fachkraft in einem Entwicklungsland über die vorgesehene Art und Dauer des Einsatzes zu unterrichten.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12016622","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -117,14 +123,20 @@ Fassung vorgegebenen Höchstgrenzen vereinbart werden.
 § 16. Dieses Bundesgesetz ist mit Ausnahme der §§ 4, 5, 7 und 8 auch auf Dienstverträge anzuwenden, die vor dem Inkrafttreten dieses Bundesgesetzes abgeschlossen wurden.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR12016623","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 16a","id":"NOR40155249","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
 
-§ 16a. § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
+§ 16a. (1) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
+(2) § 2, § 6a, § 7 Abs. 1 und 2, § 8 Abs. 2 und 5, § 9 Abs. 1 und die §§ 13, 14, 16a und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 187/2013 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12010675","since":"1983-11-26"} -->
+<!-- {"label":"§ 17","id":"NOR40155250","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
 
-§ 17. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler, hinsichtlich der zivilrechtlichen Bestimmungen der Bundesminister für Justiz, hinsichtlich des § 6, des § 10, des § 11 und des § 12 der Bundesminister für soziale Verwaltung, hinsichtlich des § 13 der Bundesminister für Finanzen sowie hinsichtlich des § 15 jener Bundesminister, dessen Wirkungsbereich durch diese Regelung jeweils betroffen wird, im Einvernehmen mit dem Bundeskanzler betraut.
+§ 17. Mit der Vollziehung dieses Bundesgesetzes ist
+- 1. hinsichtlich der zivilrechtlichen Bestimmungen der Bundesminister für Justiz,
+- 2. hinsichtlich des § 6, des § 10, des § 11 und des § 12 der Bundesminister für Arbeit, Soziales und Konsumentenschutz,
+- 3. hinsichtlich des § 13 der Bundesminister für Finanzen,
+- 4. hinsichtlich des § 15 jener Bundesminister, dessen Wirkungsbereich durch diese Regelung jeweils betroffen ist, im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und
+- 5. im Übrigen der Bundesminister für europäische und internationale Angelegenheiten betraut.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40113374","since":"2009-12-31"} -->
