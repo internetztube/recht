@@ -265,12 +265,6 @@ verändert werden.
 **Anzeige der letzten Spiele und Einheiten**
 § 20. Glücksspielautomaten müssen auf Anfrage die im internen Diagnosesystem gespeicherten Informationen der letzten 20 Spiele (§ 16 Abs. 1 Z 3) und der letzten 50 akzeptierten Einheiten (§ 16 Abs. 1 Z 4) in zeitlich richtiger Abfolge am Glücksspielautomaten anzeigen.
 
-## § 21
-<!-- {"label":"§ 21","id":"NOR40137205","since":"2013-07-01"} -->
-
-**Anzeige einer Verbindungsunterbrechung**
-§ 21. Glücksspielautomaten müssen die permanente Verbindung mit dem zentralen Kontrollsystem überwachen (§ 16 Abs. 1 Z 2). Bei Verlust der Verbindung ist sofort für die Dauer der Verbindungsunterbrechung ein für den Spieler lesbarer, eindeutiger Hinweis über diesen Sachverhalt am Glücksspielautomaten anzuzeigen. Der Spielbetrieb kann fortgesetzt werden. Die Bestimmungen der §§ 23 Abs. 3 und 25 sind zu beachten.
-
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40155258","since":"2013-08-01","amended_by":"BGBl. II Nr. 234/2013"} -->
 
