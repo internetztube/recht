@@ -13,11 +13,11 @@ language_status: "official"
 # Postbus – Weiterbildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40134626","since":"2011-12-24"} -->
+<!-- {"label":"§ 1","id":"NOR40155272","since":"2013-08-09","amended_by":"BGBl. II Nr. 235/2013"} -->
 
 § 1. (1) Die Verordnung regelt die Dienstpflicht und Kostentragung von Weiterbildungsmaßnahmen gem. der „Grundqualifikations- und Weiterbildungsverordnung - Berufskraftfahrer - GWB“, BGBl. II Nr. 139/2008.
 (2) Die Teilnahme an diesen Weiterbildungsmaßnahmen ist für beamtete OmnibuslenkerInnen insoweit Dienstpflicht, als die Teilnahme von der Dienstbehörde angeordnet wird. Es obliegt ausschließlich der Dienstbehörde, die Weiterbildungsmaßnahme den dafür in Frage kommenden OmnibuslenkerInnen zu ermöglichen, wobei die Dienstbehörde die gesetzlich angeordneten Weiterbildungspflichten für OmnibuslenkerInnen umzusetzen hat.
 (3) Die Kosten der Weiterbildungsmaßnahmen sind vom Dienstgeber zu tragen.
 (4) Der Besuch der Weiterbildungsmaßnahmen erfolgt innerhalb der Dienstzeit.
-(5) Für die auf den Besuch der Weiterbildungsmaßnahmen entfallende Dienstzeit gebührt kein Gehalt.
-(6) Für die auf den Besuch der Weiterbildungsmaßnahmen entfallende Dienstzeit gebührt ein Pauschalbetrag in Höhe von EUR 63,00.
+(5) (Anm.: aufgehoben durch VfGH, BGBl. II Nr. 235/2013)
+(6) (Anm.: aufgehoben durch VfGH, BGBl. II Nr. 235/2013)
