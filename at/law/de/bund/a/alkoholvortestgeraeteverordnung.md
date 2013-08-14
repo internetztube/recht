@@ -13,11 +13,12 @@ language_status: "official"
 # Alkoholvortestgeräteverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40071583","since":"2005-12-15"} -->
+<!-- {"label":"§ 1","id":"NOR40155306","since":"2013-08-14","amended_by":"BGBl. II Nr. 238/2013"} -->
 
 **Gerät und gerätespezifischer Wert**
-§ 1. (1) Als Gerät, das geeignet ist, die Atemluft von Personen auf den Verdacht der Beeinträchtigung durch Alkohol zu überprüfen (§ 5 Abs. 2a StVO) wird folgendes Gerät bestimmt:
-| Gerätebezeichnung: | AlcoQuant 6020 |
+§ 1. (1) Als Geräte, die geeignet sind, die Atemluft von Personen auf den Verdacht der Beeinträchtigung durch Alkohol zu überprüfen (§ 5 Abs. 2a StVO) werden folgende Geräte bestimmt:
+| Gerätebezeichnungen: | AlcoQuant6020 |
+| AlkoQuant6020plus |
 | Hersteller: | EnviteC – Wismar GmbH |
 (2) Der gerätespezifische Wert, ab dem auf das Vorliegen des Verdachts der Beeinträchtigung durch Alkohol im Sinne des § 5 Abs. 2a StVO geschlossen werden kann, wird mit 0,22 mg/l bestimmt.
 
@@ -43,7 +44,8 @@ language_status: "official"
 § 4. Die Überprüfung der Atemluft auf den Verdacht der Beeinträchtigung durch Alkohol ist am Ort der Amtshandlung unter größtmöglicher Schonung des Ansehens des Probanden vorzunehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40071587","since":"2005-12-15"} -->
+<!-- {"label":"§ 5","id":"NOR40155307","since":"2013-08-14","amended_by":"BGBl. II Nr. 238/2013"} -->
 
 **In-Kraft-Treten**
-§ 5. Diese Verordnung tritt mit 15. Dezember 2005 in Kraft.
+§ 5. (1) Diese Verordnung tritt mit 15. Dezember 2005 in Kraft.
+(2) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 238/2013 tritt mit Ablauf des Tages der Kundmachung in Kraft.
