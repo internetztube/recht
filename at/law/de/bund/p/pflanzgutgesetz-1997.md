@@ -13,14 +13,14 @@ language_status: "official"
 # Pflanzgutgesetz 1997
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40109961","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40151929","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für das Inverkehrbringen von
 - 1. Pflanzgut von Zierpflanzen, das zur Gewinnung von Erzeugnissen für Zierzwecke bestimmt ist, auch wenn es unter die Z 2 und 3 dieses Absatzes sowie Abs. 2 Z 1 bis 3 fällt,
-- 2. Pflanzgut von Gemüsearten der im Anhang II der Richtlinie 92/33/EWG angeführten Gattungen und Arten sowie deren Hybriden,
+- 2. Pflanzgut von Gemüsearten der im Anhang II der Richtlinie 2008/72/EG angeführten Gattungen und Arten sowie deren Hybriden,
 - 3. Pflanzgut von Obstarten zur Fruchterzeugung der im Anhang I der Richtlinie 2008/90/EG angeführten Gattungen und Arten sowie deren Hybriden sowie für Unterlagen und andere Pflanzenteile von anderen als den in Anhang I der Richtlinie 2008/90/EG angeführten Gattungen und Arten oder deren Hybriden, wenn sie Edelreiser der in Anhang I der Richtlinie 2008/90/EG angeführten Gattungen und Arten oder deren Hybriden tragen oder tragen sollen.
 (2) Dieses Bundesgesetz ist nicht anzuwenden auf
 - 1. Saatgut landwirtschaftlicher Pflanzen (Betarüben, Futterpflanzen, Getreide, Pflanzkartoffel, Öl- und Faserpflanzen sowie Gemüsearten),
@@ -218,7 +218,7 @@ zu sein hat. Der Hinweis auf die Sorte kann auch bei einer Sorte erfolgen, die a
 (7) Einzelheiten über die Methodik der Diagnose bei Probenahme und Untersuchung von Proben sind vom Bundesamt für Ernährungssicherheit festzulegen und in den „Amtlichen Nachrichten des Bundesamtes für Ernährungssicherheit“ kundzumachen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40109968","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40151930","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Sorten von Zierpflanzenarten und Obstarten**
 § 12. (1) Die Registrierung einer Sorte hat zu erfolgen durch Eintragung in
@@ -231,7 +231,7 @@ zu sein hat. Der Hinweis auf die Sorte kann auch bei einer Sorte erfolgen, die a
 (3) Allgemein bekannte Sorten dürfen in Verkehr gebracht werden, wenn
 - 1. sie in einem anderen Mitgliedstaat amtlich eingetragen sind,
 - 2. in einem Mitgliedstaat ein Antrag auf amtliche Eintragung oder ein Antrag auf Sortenschutz gemäß Abs.1 gestellt wurde, oder
-- 3. sie bereits vor dem 30. September 2012 im Bundesgebiet oder im Hoheitsgebiet eines anderen Mitgliedstaates in Verkehr gebracht wurden und eine amtlich anerkannte Beschreibung der betreffenden Sorte vorliegt.
+- 3. sie bereits vor dem 30. September 2012 im Bundesgebiet oder im Hoheitsgebiet eines anderen Mitgliedstaates in Verkehr gebracht wurden und eine durch die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau amtlich anerkannte Beschreibung der betreffenden Sorte vorliegt.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40109969","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
@@ -317,7 +317,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 14. die Richtlinie 2008/90/EG über das Inverkehrbringen von Vermehrungsmaterial und Pflanzen von Obstarten zur Fruchterzeugung (ABl. Nr. L 267 vom 8.10.2008 S 1).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40109973","since":"2009-08-19","amended_by":"BGBl. I Nr. 86/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40151932","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Inkrafttreten und Außerkrafttreten von Rechtsvorschriften**
 § 20. (1) Dieses Bundesgesetz tritt mit 1. Dezember 1997 in Kraft.
@@ -326,6 +326,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Obstbaumschulen, die im Sinne des Bundesgesetzes über den Verkehr mit Obstpflanzgut, BGBl. Nr. 243/1958, in der Fassung BGBl. Nr. 504/1974 als Markenbaumschulen anerkannt sind, gelten bis zur Erlassung eines Bescheids gemäß Abs. 3 - spätestens jedoch bis 1. Dezember 1998 - als anerkannte Markenbaumschulen im Sinne dieses Bundesgesetzes.
 (5) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 tritt mit 1. Jänner 2002 in Kraft.
 (6) Die §§ 1, 2 Abs. 1, 2 Abs. 2, 3, 4 Abs. 3, 6, 8 samt Überschrift, 9 samt Überschrift, 11 Abs. 5, 12 samt Überschrift und 13 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2009 treten mit 30. September 2012 in Kraft. Nach dem Pflanzgutgesetz 1997 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2002 zugelassene Versorger gelten als registrierte Versorger nach dem Pflanzgutgesetz 1997 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2009.
+(7) § 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40009080","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->

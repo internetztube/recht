@@ -162,13 +162,14 @@ die Verordnung zur Wahrung von Rechten der Wehrmachtsangehörigen vom 27. August
 (Zu Abs. 2 und 3: BGBl. Nr. 178/1947, § 1.)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40007762","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40151833","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Übergang.**
 § 17. (1) §§ 1, 2 Abs. 1, §§ 4, 5 Abs. 3 und 4, § 7 Abs. 1 bis 3, § 8 Abs. 1 und 3, § 9 Abs. 1 und 2, § 10 Abs. 2 bis 4, § 11 Abs. 2, §§ 12 und 15 in der Fassung des Bundesgesetzes BGBl. Nr. 901/1993 treten mit 1. Jänner 1994 in Kraft.
 (2) § 9 Abs. 5 tritt mit Ablauf des 31. Dezember 1993 außer Kraft.
 (3) Die §§ 1 Abs. 2, 2 Abs. 2 und 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft.
 (4) § 15 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Juni 2000 in Kraft. Er ist in dieser Fassung auf alle Schriften und Amtshandlungen anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr nach dem 31. Mai 2000 begründet wird.
+(5) Die Überschrift zu Abschnitt I., die §§ 1 und 2 samt Überschriften, § 3, § 5 Abs. 4, die Überschrift zu § 7, § 7 Abs. 3 und 4, § 7a Abs. 3 und § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten § 6 samt Überschrift und Abschnitt II. außer Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12058526","since":"1950-09-01"} -->
