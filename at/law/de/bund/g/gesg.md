@@ -63,21 +63,21 @@ language_status: "official"
 - 2. auf die berechtigte Verbrauchererwartung hinsichtlich Zusammensetzung, Qualität, Aufmachung, Kennzeichnung und Art des Inverkehrbringens des Lebensmittels Bedacht zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40068991","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 6","id":"NOR40151933","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Zweites Hauptstück**
 **Einrichtung des Bundesamtes für Ernährungssicherheit, des Bundesamtes für Sicherheit im Gesundheitswesen und Errichtung der Agentur**
 **Erster Abschnitt**
 **Bundesamt für Ernährungssicherheit**
-§ 6. (1) Die Vollziehung der in den Z 1 bis 8 angeführten Aufgaben obliegt dem Bundesamt für Ernährungsssicherheit:
-- 1. Vollziehung des Saatgutgesetzes 1997, soweit nach den bestehenden gesetzlichen Bestimmungen die Vollziehung am 1. Juni 2002 durch das Bundesamt und Forschungszentrum für Landwirtschaft und das Bundesamt für Agrarbiologie zu erfolgen hätte;
-- 2. Vollziehung des Pflanzgutgesetzes 1997, soweit nach den bestehenden gesetzlichen Bestimmungen die Vollziehung am 1. Juni 2002 durch das Bundesamt und Forschungszentrum für Landwirtschaft zu erfolgen hätte;
-- 3. Vollziehung des Sortenschutzgesetzes 2001, soweit nach den bestehenden gesetzlichen Bestimmungen die Vollziehung am 1. Juni 2002 durch das Bundesamt und Forschungszentrum für Landwirtschaft zu erfolgen hätte;
-- 4. Vollziehung des Pflanzenschutzmittelgesetzes 1997, soweit nach den bestehenden gesetzlichen Bestimmungen die Vollziehung am 1. Juni 2002 durch das Bundesamt und Forschungszentrum für Landwirtschaft zu erfolgen hätte;
-- 5. Vollziehung des Pflanzenschutzgesetzes 1995, soweit nach den bestehenden gesetzlichen Bestimmungen die Vollziehung am 1. Juni 2002 durch das Bundesamt und Forschungszentrum für Landwirtschaft und das Bundesamt für Agrarbiologie zu erfolgen hätte;
-- 6. Vollziehung des Futtermittelgesetzes 1999, soweit nach den bestehenden gesetzlichen Bestimmungen die Vollziehung am 1. Juni 2002 durch das Bundesamt und Forschungszentrum für Landwirtschaft und das Bundesamt für Agrarbiologie zu erfolgen hätte;
-- 7. Vollziehung des Düngemittelgesetzes 1994, soweit nach den bestehenden gesetzlichen Bestimmungen die Vollziehung am 1. Juni 2002 durch das Bundesamt und Forschungszentrum für Landwirtschaft und das Bundesamt für Agrarbiologie zu erfolgen hätte;
-- 8. Vollziehung des Qualitätsklassengesetzes, soweit nach den bestehenden gesetzlichen Bestimmungen die Vollziehung am 1. Juni 2002 durch das Bundesamt und Forschungszentrum für Landwirtschaft zu erfolgen hätte.
+§ 6. (1) Dem Bundesamt für Ernährungssicherheit obliegt die Vollziehung derjenigen Aufgaben, die ihm in den nachfolgenden Bundesgesetzen zugewiesen sind:
+- 1. Düngemittelgesetz 1994,
+- 2. Futtermittelgesetz 1999,
+- 3. Pflanzenschutzgesetz 2011,
+- 4. Pflanzenschutzmittelgesetz 2011,
+- 5. Pflanzgutgesetz 1997,
+- 6. Saatgutgesetz 1997,
+- 7. Sortenschutzgesetz 2001 und
+- 8. Vermarktungsnormengesetz.
 (2) Gegen Bescheide des Bundesamtes für Ernährungssicherheit ist in Angelegenheiten gemäß Abs. 1 Berufung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zulässig, wobei dieser auch sachlich in Betracht kommende Oberbehörde ist.
 (3) Bei der Wahrnehmung seiner Aufgaben hat das Bundesamt für Ernährungssicherheit als Behörde die Verwaltungsverfahrensgesetze anzuwenden.
 (4) Ein Mitglied der Geschäftsführung ist durch Ernennungsbescheid, der vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen zu erlassen ist, mit der Leitung des Bundesamtes für Ernährungssicherheit zu betrauen. In dieser Funktion führt dieses Mitglied der Geschäftsführung den Amtstitel “Direktor des Bundesamtes für Ernährungssicherheit”.
@@ -133,7 +133,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40153067","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40154468","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Aufgaben der Agentur**
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -148,8 +148,8 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 8. Untersuchung und Begutachtung von Saat- oder Pflanzgut oder Sorten von Saat- oder Pflanzgut im Sinne des Saatgutgesetzes 1997, des Pflanzgutgesetzes 1997 sowie des Sortenschutzgesetzes 2001;
 - 9. Untersuchung und Begutachtung von Futtermitteln, Vormischungen und Zusatzstoffen im Sinne des Futtermittelgesetzes 1999;
 - 10. Untersuchung und Begutachtung von Düngemitteln, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln im Sinne des Düngemittelgesetzes 1994, sowie Untersuchung, Begutachtung und Bewertung von Böden im Hinblick auf die Sicherstellung der Funktion als landwirtschaftliche Produktionsgrundlage;
-- 11. Untersuchung und Begutachtung von Pflanzenschutzmitteln im Sinne des Pflanzenschutzmittelgesetzes 1997 sowie von Proben nach dem Pflanzenschutzgesetz 1995;
-- 12. Untersuchung und Begutachtung von Waren nach dem Qualitätsklassengesetz;
+- 11. Untersuchung und Begutachtung von Pflanzenschutzmitteln im Sinne des Pflanzenschutzmittelgesetzes 2011 sowie von Proben nach dem Pflanzenschutzgesetz 2011;
+- 12. Untersuchung und Begutachtung von Waren nach dem Vermarktungsnormengesetz;
 - 13. Chargenfreigabe von Arzneispezialitäten, analytische Untersuchungen, theoretische Bewertungen und Begutachtungen von Arzneimitteln;
 - 14. Untersuchung und Bewertung von Medizinprodukten sowie die Marktüberwachung des Medizinproduktemarktes,
 - 15. Feststellung der Arzneimitteleigenschaft eines Produktes in Abgrenzung zu anderen Produkten,
@@ -226,13 +226,13 @@ Die Mitglieder des Aufsichtsrates sind gegenüber dem jeweils bestellenden Bunde
 (5) In der Erklärung über die Errichtung der Agentur können Regelungen für die Geschäftsordnung der Geschäftsführung, insbesondere für Maßnahmen bei Gefahr im Verzug, und des Aufsichtsrates sowie Regelungen, dass bestimmte Maßnahmen, die Geschäftsordnung der Geschäftsführung oder die Geschäftsordnung des Aufsichtrates der Zustimmung des Bundesministers für Gesundheit und Frauen und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedürfen, enthalten sein. Das Recht des Bundesministers für Gesundheit und Frauen oder des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, den Geschäftsführern Weisungen zu erteilen, bleibt unberührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40068999","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40151934","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Wissenschaftliche Beiräte für Gesundheit und Ernährungssicherheit**
 § 11. (1) Für die Beratung der Agentur, des Bundesministers für Gesundheit und Frauen sowie des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft werden wissenschaftliche Beiräte eingerichtet.
 (2) Zur Beratung der Agentur und des Bundesministers für Gesundheit und Frauen in Angelegenheiten des Lebensmittelgesetzes ist die gemäß den §§ 52 bis 55 des Lebensmittelgesetzes 1975 (Anm.:ab 21.1.2006: Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006) eingerichtete Codexkommission heranzuziehen.
 (3) Zur Beratung der Agentur und des Bundesministers für Gesundheit und Frauen in Angelegenheiten des Veterinärwesens ist ein Wissenschaftlicher Beirat für das Veterinärwesen einzurichten und heranzuziehen.
-(4) Zur Beratung der Agentur und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in Angelegenheiten landwirtschaftlicher Produktionsgrundlagen in Bezug auf den Boden ist der Fachbeirat für Bodenfruchtbarkeit heranzuziehen.
+(4) Zur Beratung der Agentur und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in Angelegenheiten landwirtschaftlicher Produktionsgrundlagen in Bezug auf den Boden ist der Fachbeirat für Bodenfruchtbarkeit und Bodenschutz heranzuziehen.
 (5) Zur Beratung der Agentur und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in sonstigen Angelegenheiten der landwirtschaftlichen Produktionsgrundlagen sowie des Pflanzenschutzes ist ein Wissenschaftlicher Beirat für landwirtschaftliche Betriebsmittel einzurichten und heranzuziehen.
 (5a) Zur Beratung der Agentur und des Bundesministers für Gesundheit und Frauen in Angelegenheiten des Arzneimittelwesens ist der Arzneimittelbeirat heranzuziehen.
 (6) Zur Beratung der Agentur und des Bundesministers für Gesundheit und Frauen kann der Bundesminister für Gesundheit und Frauen durch Verordnung weitere Beiräte einrichten.
@@ -412,6 +412,12 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (5) Mit der Vollziehung des § 10 Abs. 3 Z 3 und § 12a Abs. 3 – soweit es die Auskunftspflicht des Bundesministers für Finanzen betrifft – ist der Bundesminister für Finanzen betraut.
 (6) Mit der Vollziehung des § 12a Abs. 3 – soweit es die Auskunftspflicht des Bundesministers für Wirtschaft, Familie und Jugend betrifft – ist der Bundesminister für Wirtschaft, Familie und Jugend betraut.
 (7) Mit der Vollziehung des § 15a ist der Bundesminister für Gesundheit betraut.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40151937","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
+
+**Inkrafttreten von Novellenvorschriften**
+§ 21. § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095653","since":"2007-12-29"} -->
