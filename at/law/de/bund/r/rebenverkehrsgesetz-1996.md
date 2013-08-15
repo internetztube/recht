@@ -288,11 +288,12 @@ und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 270 €
 § 21. Verweise in diesem Bundesgesetz auf andere Rechtsvorschriften sind als Verweis auf die jeweils geltende Fassung zu verstehen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40022985","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40151946","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 22. (1) Mit dem Inkrafttreten dieses Bundesgesetzes wird das Rebenverkehrsgesetz, BGBl. Nr. 108/1948, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 502/1974, aufgehoben.
 (2) § 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 tritt mit 1. Jänner 2002 in Kraft.
+(3) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40033507","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
