@@ -193,11 +193,11 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 (3) Die Landesgesetzgebung hat vorzusehen, dass Landesaktionspläne zumindest alle fünf Jahre zu überprüfen und zu aktualisieren sind sowie dass für die Erstellung oder Änderung der Landesaktionspläne die Bestimmungen über die Öffentlichkeitsbeteiligung gemäß Art. 2 der Richtlinie 2003/35/EG über die Beteiligung der Öffentlichkeit bei der Ausarbeitung bestimmter umweltbezogener Pläne und Programme und zur Änderung der Richtlinien 85/337/EWG und 96/61/EG des Rates in Bezug auf die Öffentlichkeitsbeteiligung, ABl. Nr. L 156 vom 25.6.2003 S. 17, Anwendung finden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40153981","since":"2013-08-01","amended_by":"BGBl. I Nr. 143/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40151924","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **4. Abschnitt**
 **Straf-, Schluss- und Übergangsbestimmungen**
-**Strafbestimmungen**
+**Strafbestimmungen und Zuständigkeiten**
 § 15. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
 - 1. mit Geldstrafe bis zu 15 000 €, im Wiederholungsfall bis 30 000 €, wer
   - a) Tätigkeiten entgegen § 3 Abs. 1 oder 2 oder § 4 Abs. 1 ausübt,
@@ -249,7 +249,7 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 - 5. Pflanzenschutzmittelgebührentarif 2003 - PGT 2003, BGBl. II Nr. 332/2003.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40153982","since":"2013-08-01","amended_by":"BGBl. I Nr. 143/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40151925","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Übergangs- und sonstige Bestimmungen**
 § 18. (1) Die mit Inkrafttreten dieses Bundesgesetzes im Pflanzenschutzmittelregister gemäß § 22 PMG 1997 eingetragenen Pflanzenschutzmittel sind zugelassene oder genehmigte Pflanzenschutzmittel im Sinne dieses Bundesgesetzes.
@@ -262,6 +262,7 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 (8) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung bestimmter natürlicher Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (9) Personenbezogene Daten im Sinne des Datenschutzgesetzes 2000, die in Vollziehung dieses Bundesgesetzes oder bei der Besorgung von Geschäften der Privatwirtschaftsverwaltung aufgrund dieses Bundesgesetzes ermittelt worden sind, sind an Organe des Bundes und der Länder in personenbezogener Form zu übermitteln, soweit diese Daten für den Empfänger eine wesentliche Voraussetzung zur Wahrnehmung ihm gesetzlich übertragener Aufgaben bilden.
 (10) Das Inverkehrbringen von Pflanzenschutzmitteln mit dem Wirkstoff Glyphosate ist hinsichtlich der Indikation „Sikkation“ verboten, sofern das Erntegut für Lebens- oder Futtermittelzwecke bestimmt ist.
+(10) § 15 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
 (11) Das Inverkehrbringen von Pflanzenschutzmitteln, die mindestens einen der Wirkstoffe Clothianidin, Thiamethoxam und Imidacloprid enthalten, ist hinsichtlich der Indikation Winterweizen, Winterdinkel, Wintertriticale und Winterroggen (Aussaat zwischen Juli und Dezember), sofern das Erntegut für Lebens- oder Futtermittelzwecke bestimmt ist, verboten.
 (12) Das Pflanzenschutzmittelregister gemäß § 4 Abs. 2 ist vom Bundesamt für Ernährungssicherheit hinsichtlich der Anforderungen der Abs. 10 und 11 von Amts wegen zu berichtigen.
 (13) Die Aufbrauchfrist gemäß Art. 4 der Verordnung (EU) Nr. 485/2013 zur Änderung der Durchführungsverordnung (EU) Nr. 540/2011 hinsichtlich der Bedingungen für die Genehmigung der Wirkstoffe Clothianidin, Thiamethoxam und Imidacloprid sowie des Verbotes der Anwendung und des Verkaufs von Saatgut, das mit diese Wirkstoffe enthaltenden Pflanzenschutzmitteln behandelt wurde (ABl. Nr. L 139 vom 25.5.2013 S 12), wird mit 1. Oktober 2013 festgelegt.
