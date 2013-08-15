@@ -914,11 +914,12 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 § 73. Sofern in diesem Bundesgesetz nicht ausdrücklich anderes bestimmt ist, ist mit seiner Vollziehung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, in Angelegenheiten jedoch, die den Wirkungsbereich eines anderen Bundesministers betreffen, dieser Bundesminister betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40154162","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 74","id":"NOR40154474","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 74. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Weingesetz 1999 über den Verkehr mit Wein und Obstwein (Weingesetz 1999), BGBl. I Nr. 141/1999, mit Ausnahme der Verfassungsbestimmung des § 29 (Mengenbeschränkung), außer Kraft.
 (2) § 9 Abs. 1 Z 3, § 11 Abs. 2 Einleitungsteil, § 16 Abs. 2, § 21 Abs. 1 erster Satz, § 34 Abs. 1, § 46 Abs. 1 Z 6 und 7, § 57 Abs. 1 Z 8, § 61 Abs. 1 Z 4, § 67 Abs. 4 sowie § 74 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(3) § 25 Abs. 15, § 46 Abs. 6 und § 46 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 treten am 1. Jänner 2014 in Kraft.
 (4) § 71 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2013 tritt mit 13. Dezember 2014 in Kraft.
 (4) (Verfassungsbestimmung) Das Weingesetz 1999, BGBl. I Nr. 141/1999, tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 177/2013 außer Kraft.
 (5) Die §§ 23 und 29 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.

@@ -384,3 +384,9 @@ sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundeleg
 im Einvernehmen mit dem Bundesminister für Finanzen.
 (2) Mit der Vollziehung des § 18 Abs. 1 Z 2 ist der Bundesminister für Finanzen betraut.
 (3) Mit der Vollziehung der §§ 8 Abs. 3 bis 5, 21 Abs. 2 zweiter Satz und Abs. 3, 22 Abs. 6 sowie 23 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40151904","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
+
+**Inkrafttreten von Novellenvorschriften**
+§ 27. § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
