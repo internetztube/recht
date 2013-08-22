@@ -246,6 +246,11 @@ je eine Ausfertigung des Heimarbeitstarifes unter Angabe der Nummer und des Kund
 
 § 20. § 1 Abs. 3, § 2 Abs. 1 erster Satz und Abs. 3, § 6 Abs. 10, § 7 Abs. 2 erster Satz, § 8 Abs. 1 und 2, § 9, § 11, § 14, § 16, § 17 Abs. 4 und 6, die Bestimmungen des Abschnittes 6 sowie die Anlagen 1 bis 5 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 142/2012 treten mit 1. Mai 2012 in Kraft.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40154964","since":"2013-08-22","amended_by":"BGBl. II Nr. 242/2013"} -->
+
+§ 21. § 6 Abs. 9 in der Fassung der Verordnung BGBl. II Nr. 242/2013 tritt mit 1. Jänner 2014 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40139060","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
