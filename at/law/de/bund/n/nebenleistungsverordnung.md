@@ -198,12 +198,13 @@ der Lehrverpflichtungsgruppe II.
 2 Wochenstunden der Lehrverpflichtungsgruppe II je Pädagogische Hochschule die Leitung der Betriebsküchen, in denen Betriebsküchenunterricht erteilt wird.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40131456","since":"2011-08-31","amended_by":"BGBl. II Nr. 288/2011"} -->
+<!-- {"label":"§ 14","id":"NOR40155328","since":"2013-08-27","amended_by":"BGBl. II Nr. 251/2013"} -->
 
 § 14. (1) Diese Verordnung tritt mit 1. Dezember 2004 in Kraft.
 (2) Die Verordnung des Bundesministers für Unterricht und Kunst vom 29. Juni 1973 über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, und die Verordnung des Bundesministers für Unterricht, Kunst und Sport über das Ausmaß der Lehrverpflichtung der Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien und Pädagogischen Instituten, BGBl. Nr. 688/1990 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, treten mit Ablauf des 30. November 2004 außer Kraft.
 (3) Die nachstehend genannten Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 294/2007 treten wie folgt in Kraft:
 - 1. Der Titel mit 1. März 2007,
 - 2. § 3 Abs. 1 und 2, § 5 Abs. 1 Z 3 und 4, § 8 Abs. 1 Z 7 sowie die §§ 11 bis 13 mit 1. Oktober 2007.
-(4) § 3 Abs. 1 Z 3, § 4 Abs. 1 und §§ 6, 7 und 10 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 358/2009 treten mit 1. September 2009 in Kraft. §§ 6, 7 und 10 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 358/2009 treten mit Ablauf des 31. August 2013 außer Kraft. §§ 6, 7 und 10 in der Fassung der Verordnung BGBl. II Nr. 481/2004 treten mit 1. September 2013 wieder in Kraft.
+(4) § 3 Abs. 1 Z 3, § 4 Abs. 1 und §§ 6, 7 und 10 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 358/2009 treten mit 1. September 2009 in Kraft. §§ 6, 7 und 10 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 358/2009 treten mit Ablauf des 31. August 2014 außer Kraft. §§ 6, 7 und 10 in der Fassung der Verordnung BGBl. II Nr. 481/2004 treten mit 1. September 2014 wieder in Kraft.
 (5) § 3 Abs. 2 sowie § 14 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 288/2011 treten mit 31. August 2011 in Kraft.
+(6) § 14 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 251/2013 tritt mit dem der Kundmachung folgenden Tag in Kraft; §§ 11, 12 und 13 dieser Verordnung treten mit Ablauf des 30. September 2013 außer Kraft.
