@@ -476,7 +476,7 @@ Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisati
 (2) Die Bestimmungen der §§ 2 Abs. 3, 30 Abs. 1 und 39 Abs. 1, 2 und 4 sowie der §§ 40 bis 46 sind auf solche Schülerheime sinngemäß mit der Maßgabe anzuwenden, daß unter Erhaltung eines Schülerheimes auch die Beistellung der erforderlichen Erzieher zu verstehen ist.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40014522","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 38","id":"LBG40016242","since":"2013-09-01","amended_by":"LGBl. Nr. 32/2014"} -->
 
 **§ 38**
 **Schulsprengel**
@@ -491,16 +491,17 @@ Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisati
 - a) einem Schulpflichtigen einer sprachlichen Minderheit, wenn die Gemeinde seines Wohnortes einem Volksschulsprengel für diese sprachliche Minderheit nicht angehört,
 - b) einem Kind mit sonderpädagogischem Förderbedarf, das die Aufnahme in eine außerhalb des eigenen Schulsprengels liegende allgemeine Schule deshalb anstrebt, weil im eigenen Schulsprengel eine allgemeine Schule, an der die entsprechende Förderung erfolgen kann, in zumutbarer Entfernung nicht besteht, und
 - c) einem Schulpflichtigen, der gemäß § 49 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 113/2006, vom Besuch einer Schule ausgeschlossen wurde und den Besuch einer außerhalb des eigenen Schulsprengels liegenden allgemeinen Pflichtschule anstrebt.
-(9) Sprengelangehörig sind jene Schulpflichtigen, die im Schulsprengel, wenn auch nur zum Zwecke des Schulbesuches wohnen. Bei Personen, die der Berufsschulpflicht unterliegen, ist statt des Wohnortes der Betriebsstandort maßgeblich; dies gilt nicht bezüglich jener Personen, die in einem Lehrberuf in Ausbildungseinrichtungen nach § 30 Berufsausbildungsgesetz, BGBl. Nr. 142/1969, in der Fassung des Gesetzes BGBl. I Nr. 38/2012, ausgebildet werden sowie jener Personen, die gemäß § 21 Abs. 2 zweiter Satz des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der Fassung des Gesetzes BGBl. I Nr. 75/2013, zum Besuch einer Berufsschule berechtigt sind.
+(9) Sprengelangehörig sind jene Schulpflichtigen, die im Schulsprengel, wenn auch nur zum Zwecke des Schulbesuches wohnen. Bei Lehrlingen ist statt des Wohnortes der Betriebsstandort, bei mehreren Betriebsstätten die im Lehrvertrag als Hauptbetriebsstätte genannte Betriebsstätte maßgeblich; bei berufsschulpflichtigen Personen in Ausbildungsverhältnissen sowie bei Personen, die gemäß § 20 Abs. 2 und § 21 Abs. 2 Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Gesetzes BGBl. I Nr. 77/2013, zum Besuch der Berufsschule berechtigt sind, ist der Wohnort maßgeblich.
 (10) Den Schulpflichtigen sind jene Personen gleichzuhalten, die nach den die Schulpflicht regelnden Vorschriften zum freiwilligen Besuch einer Pflichtschule berechtigt sind.
-(11) Die Erziehungsberechtigten haben einen beabsichtigten sprengelfremden Schulbesuch des Schulpflichtigen an einer allgemeinbildenden Pflichtschule spätestens zwei Monate vorher der Bezirksverwaltungsbehörde anzuzeigen. Diese hat hiezu von der Leitung und dem Schulerhalter sowohl der sprengelmäßig zuständigen als auch der sprengelfremden Schule je eine Stellungnahme einzuholen.
-(12) Der sprengelfremde Schulbesuch nach Abs. 11 ist unbeschadet der Bestimmungen des Abs. 8 von der Bezirksverwaltungsbehörde nach Anhörung des Bezirksschulrates (Kollegium) zu untersagen, wenn
-- a) in der sprengelmäßig zuständigen Schule eine Klassenzusammenlegung eintreten,
-- b) in der sprengelmäßig zuständigen Schule eine gesetzlich festgelegte Mindestanzahl von Klassenschülerinnen oder Klassenschülern unterschritten oder
-- c) in der um die Aufnahme ersuchten sprengelfremden Schule eine Vermehrung der Anzahl der Klassen eintreten
+(11) Die Erziehungsberechtigten haben einen beabsichtigten sprengelfremden Schulbesuch des Schulpflichtigen an einer allgemeinbildenden Pflichtschule spätestens zwei Monate vorher der Bezirksverwaltungsbehörde anzuzeigen. Diese hat hiezu von der Leitung und dem Schulerhalter sowohl der sprengelmäßig zuständigen als auch der sprengelfremden Schule je eine Stellungnahme einzuholen sowie den Landesschulrat anzuhören.
+(12) Der sprengelfremde Schulbesuch nach Abs. 11 ist von der Bezirksverwaltungsbehörde zu untersagen, wenn
+- a) der gesetzliche Schulerhalter die Aufnahme des dem Schulsprengel nicht angehörigen Schulpflichtigen verweigert (Abs. 8),
+- b) in der sprengelmäßig zuständigen Schule eine Klassenzusammenlegung eintreten,
+- c) in der sprengelmäßig zuständigen Schule eine gesetzlich festgelegte Mindestanzahl von Klassenschülerinnen oder Klassenschülern unterschritten oder
+- d) in der um die Aufnahme ersuchten sprengelfremden Schule eine Vermehrung der Anzahl der Klassen eintreten
 würde.
-(13) Der sprengelfremde Schulbesuch nach Abs. 11 kann von der Bezirksverwaltungsbehörde nach Anhörung des Bezirksschulrates (Kollegium) untersagt werden, wenn der beabsichtigte Schulwechsel nicht mit dem Beginn des Schuljahres zusammenfällt oder die mit dem sprengelfremden Schulbesuch für den Schulpflichtigen verbundenen Vorteile die bei der Schulsprengelfestsetzung berücksichtigten Interessen nicht überwiegen.
-(14) Zur Entscheidung nach Abs. 12 und 13 berufen ist diejenige Bezirksverwaltungsbehörde und zur Anhörung berufen jener Bezirksschulrat (Kollegium), in deren Bereich die Schule liegt, deren Sprengel der Schulpflichtige angehört. Erstreckt sich der Schulsprengel auf den Bereich mehrerer Verwaltungsbezirke oder liegt die um Aufnahme ersuchte Schule in einem anderen Verwaltungsbezirk, so ist die Landesregierung zur Entscheidung berufen und tritt an die Stelle des anzuhörenden Bezirksschulrates der Landesschulrat (Kollegium).
+(13) Der sprengelfremde Schulbesuch nach Abs. 11 kann von der Bezirksverwaltungsbehörde untersagt werden, wenn der beabsichtigte Schulwechsel nicht mit dem Beginn des Schuljahres zusammenfällt oder die mit dem sprengelfremden Schulbesuch für den Schulpflichtigen verbundenen Vorteile die bei der Schulsprengelfestsetzung berücksichtigten Interessen nicht überwiegen.
+(14) Zur Entscheidung nach Abs. 12 und 13 berufen ist diejenige Bezirksverwaltungsbehörde, in deren Bereich die Schule liegt, deren Sprengel der Schulpflichtige angehört. Erstreckt sich der Schulsprengel auf den Bereich mehrerer Verwaltungsbezirke oder liegt die um Aufnahme ersuchte Schule in einem anderen Verwaltungsbezirk, so ist die Landesregierung zur Entscheidung berufen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"LBG40014523","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
