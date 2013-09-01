@@ -59,10 +59,10 @@ language_status: "official"
 (4) Gibt der allgemein beeidete und gerichtlich zertifizierte Sachverständige Wien als neuen Ort des gewöhnlichen Aufenthalts oder der beruflichen Tätigkeit bekannt, so bestimmt sich die sachliche Zuständigkeit nach dem zahlenmäßigen Überwiegen der Fachgebiete (Abs. 2), mangels eines solchen nach jenem Fachgebiet, dessen Eintragung am weitesten zurückliegt, bei gleichzeitiger Eintragung mehrerer Fachgebiete nach dem Fachgebiet, das der Bewerber im Antrag auf Eintragung zuerst genannt hat.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40047103","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+<!-- {"label":"§ 3a","id":"NOR40154458","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 § 3a. (1) In der Gerichtssachverständigen- und Gerichtsdolmetscherliste sind die allgemein beeideten und gerichtlich zertifizierten Sachverständigen nach Fachgruppen und innerhalb der Fachgruppen nach Fachgebieten unter Anführung eines allenfalls eingeschränkten sachlichen Wirkungsbereichs einzutragen.
-(2) Die allgemein beeideten und gerichtlich zertifizierten Sachverständigen sind mit Vor- und Familiennamen, Datum der Geburt, Beruf und Zustellanschrift, Telefonnummer, den von der Zertifizierung umfassten Fachgruppen und Fachgebieten samt den sich aus der Zertifizierung ergebenden Beschränkungen und der Zertifizierungsdauer einzutragen.
+(2) Die allgemein beeideten und gerichtlich zertifizierten Sachverständigen sind mit Vor- und Familiennamen, Jahr der Geburt, Beruf und Zustellanschrift, Telefonnummer, den von der Zertifizierung umfassten Fachgruppen und Fachgebieten samt den sich aus der Zertifizierung ergebenden Beschränkungen und der Zertifizierungsdauer einzutragen.
 (3) Auf Ersuchen der allgemein beeideten und gerichtlich zertifizierten Sachverständigen können
 - 1. eine allfällige Spezialisierung innerhalb ihres Fachgebiets,
 - 2. eine zweite Zustellanschrift,
@@ -82,7 +82,7 @@ eingetragen werden.
 (3) Die Haftung des Bundes ist weiters für Inhalte ausgeschlossen, die die allgemein beeideten und gerichtlich zertifizierten Sachverständigen gemäß § 3a Abs. 4 und 5 in die Gerichtssachverständigen- und Gerichtsdolmetscherliste eingetragen oder über diese Liste mittels Link zugänglich gemacht haben. Diese Daten stehen in der alleinigen Verantwortung des allgemein beeideten und gerichtlich zertifizierten Sachverständigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40154459","since":"2013-08-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40154462","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 **Eintragungsverfahren**
 § 4. (1) Die Eintragung des allgemein beeideten und gerichtlich zertifizierten Sachverständigen darf nur auf Grund eines schriftlichen Antrags vorgenommen werden. Im Antrag sind die Angaben nach § 3a Abs. 2 zwingend anzuführen. Angaben nach § 3a Abs. 3 können gemacht werden. Eintragungen nach § 3a Abs. 5 kann der allgemein beeidete und gerichtlich zertifizierte Sachverständige erst nach seiner Eintragung in der Gerichtssachverständigen- und Gerichtsdolmetscherliste vornehmen.
