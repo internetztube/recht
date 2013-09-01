@@ -284,6 +284,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 - 9. Verordnung (EG) Nr. 715/2009 und die auf Basis dieser Verordnung erlassenen Leitlinien;
 - 10. Leitlinien auf Basis der Richtlinie 2009/72/EG;
 - 11. Leitlinien auf Basis der Richtlinie 2009/73/EG.
+- 12. Verordnung (EU) Nr. 1227/2011 und die auf Basis dieser Verordnung erlassenen Leitlinien, delegierten Rechtsakte und Durchführungsrechtsakte.
 (2) Die E-Control macht Untersuchungen und erstattet Gutachten und Stellungnahmen über die Markt- und Wettbewerbsverhältnisse im Elektrizitäts- und Erdgasbereich.
 (3) Die E-Control nimmt die den Regulatoren durch das Bundesgesetz gegen Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz 2005 – KartG 2005), BGBl. I Nr. 61/2005, eingeräumten Antrags- und Stellungnahmerechte wahr.
 (4) Im Rahmen der Sachgebiete, die von den in Abs. 1 genannten Gesetzen abgedeckt werden, können sowohl die E-Control als auch Angehörige ihres Personalstandes als unabhängige Sachverständige in Gerichts- und Verwaltungsverfahren beigezogen werden. Für diese Tätigkeit ist der E-Control ein angemessenes Entgelt zu erstatten.

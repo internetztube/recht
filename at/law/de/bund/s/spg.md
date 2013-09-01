@@ -424,7 +424,7 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
   - c) um einen Untersuchungshäftling oder Strafgefangenen, der sich der Haft entzogen hat.
 - 6. wenn nach den Umständen anzunehmen ist, der Betroffene habe im Zuge einer noch andauernden Reisebewegung die Binnengrenze überschritten oder werde sie überschreiten;
 - 7. wenn der Betroffene entlang eines vom internationalen Durchzugsverkehr benützten Verkehrsweges unter Umständen angetroffen wird, die für grenzüberschreitend begangene gerichtlich strafbare Handlungen typisch sind;
-- 8. wenn dies für die Verhängung eines Betretungsverbotes in einer Schutzzone und die Durchsetzung desselben (§ 36a Abs. 3 und 4) notwendig ist;
+- 8. wenn dies für die Verhängung eines Betretungsverbotes nach den §§ 36a Abs. 3 und 4 und 38a Abs. 1 und 6 sowie für die Überprüfung und Durchsetzung desselben notwendig ist;
 - 9. wenn dies für die Verhängung eines Betretungsverbots in einem Sicherheitsbereich bei Sportgroßveranstaltungen gemäß § 49a und die Durchsetzung desselben notwendig ist.
 (2) Die Feststellung der Identität ist das Erfassen der Namen, des Geburtsdatums und der Wohnanschrift eines Menschen in dessen Anwesenheit. Sie hat mit der vom Anlaß gebotenen Verläßlichkeit zu erfolgen.
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben Menschen, deren Identität festgestellt werden soll, hievon in Kenntnis zu setzen. Jeder Betroffene ist verpflichtet, an der Feststellung seiner Identität mitzuwirken und die unmittelbare Durchsetzung der Identitätsfeststellung zu dulden.
