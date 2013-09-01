@@ -408,7 +408,7 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 § 34. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, von Menschen Auskunft zu verlangen, von denen anzunehmen ist, sie könnten in Fällen der ersten allgemeinen Hilfeleistungspflicht sachdienliche Hinweise über das Vorliegen einer Gefährdung und über die Gefahrenquelle geben. Die Ausübung von Zwangsgewalt zur Durchsetzung dieser Befugnis ist unzulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40154240","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40154241","since":"2013-09-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Identitätsfeststellung**
 § 35. (1) Die Organe des öffentlichen Sicherheitsdienstes sind zur Feststellung der Identität eines Menschen ermächtigt,
@@ -481,16 +481,35 @@ Die Sicherheitsbehörde hat in diesen Fällen die Organe des öffentlichen Siche
 (5) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Menschen, der ohne Rechtsgrund und ohne Duldung des Besitzers dessen Grundstück oder Raum betreten hat und durch sein Verharren vor Ort schwerwiegend in die Rechte des Besitzers eingreift, auf Verlangen des Besitzers wegzuweisen.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40108483","since":"2009-08-04","amended_by":"BGBl. I Nr. 72/2009"} -->
+<!-- {"label":"§ 38a","id":"NOR40154229","since":"2013-09-01","amended_by":"BGBl. I Nr. 152/2013"} -->
 
-**Wegweisung und Betretungsverbot bei Gewalt in Wohnungen**
-§ 38a. (1) Ist auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen, es stehe ein gefährlicher Angriff auf Leben, Gesundheit oder Freiheit bevor, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einen Menschen, von dem die Gefahr ausgeht, aus einer Wohnung, in der ein Gefährdeter wohnt, und deren unmittelbarer Umgebung wegzuweisen. Sie haben ihm zur Kenntnis zu bringen, auf welchen räumlichen Bereich sich die Wegweisung bezieht; dieser Bereich ist nach Maßgabe der Erfordernisse eines wirkungsvollen vorbeugenden Schutzes zu bestimmen.
-(2) Unter den Voraussetzungen des Abs. 1 sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einem Menschen das Betreten eines nach Abs. 1 festzulegenden Bereiches zu untersagen; die Ausübung von Zwangsgewalt zur Durchsetzung dieses Betretungsverbotes ist jedoch unzulässig. Bei einem Verbot, in die eigene Wohnung zurückzukehren, ist besonders darauf Bedacht zu nehmen, daß dieser Eingriff in das Privatleben des Betroffenen die Verhältnismäßigkeit (§ 29) wahrt. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, dem Betroffenen alle in seiner Gewahrsame befindlichen Schlüssel zur Wohnung abzunehmen; sie sind verpflichtet, ihm Gelegenheit zu geben, dringend benötigte Gegenstände des persönlichen Bedarfs mitzunehmen und sich darüber zu informieren, welche Möglichkeiten er hat, unterzukommen. Sofern sich die Notwendigkeit ergibt, daß der Betroffene die Wohnung, deren Betreten ihm untersagt ist, aufsucht, darf er dies nur in Gegenwart eines Organs des öffentlichen Sicherheitsdienstes tun.
-(3) Im Falle eines Betretungsverbotes sind die Organe des öffentlichen Sicherheitsdienstes verpflichtet, vom Betroffenen die Bekanntgabe einer Abgabestelle für Zwecke der Zustellung der Aufhebung des Betretungsverbotes oder einer einstweiligen Verfügung nach §§ 382b und 382e EO zu verlangen. Unterläßt er dies, kann die Zustellung solcher Schriftstücke so lange durch Hinterlegung ohne vorausgehenden Zustellversuch erfolgen, bis eine Bekanntgabe erfolgt; darauf ist der Betroffene hinzuweisen.
-(4) Die Organe des öffentlichen Sicherheitsdienstes sind weiters verpflichtet, den Gefährdeten von der Möglichkeit einer einstweiligen Verfügung nach §§ 382b und 382e EO und von geeigneten Opferschutzeinrichtungen (§ 25 Abs. 3) zu informieren.
-(5) Bei der Dokumentation der Anordnung eines Betretungsverbotes ist nicht bloß auf die für das Einschreiten maßgeblichen Umstände, sondern auch auf jene Bedacht zu nehmen, die für ein Verfahren nach §§ 382b und 382e EO von Bedeutung sein können.
-(6) Die Anordnung eines Betretungsverbotes ist der Sicherheitsbehörde unverzüglich bekanntzugeben und von dieser binnen 48 Stunden zu überprüfen. Hiezu kann die Sicherheitsbehörde alle Einrichtungen und Stellen beiziehen, die zur Feststellung des maßgeblichen Sachverhaltes beitragen können. Die Bezirksverwaltungsbehörde als Sicherheitsbehörde kann überdies die im öffentlichen Sanitätsdienst stehenden Ärzte heranziehen. Stellt die Sicherheitsbehörde fest, daß die Voraussetzungen für die Anordnung des Betretungsverbotes nicht bestehen, so hat sie dieses dem Betroffenen gegenüber unverzüglich aufzuheben; der Gefährdete ist unverzüglich darüber zu informieren, daß das Betretungsverbot aufgehoben werde; die Aufhebung des Betretungsverbotes sowie die Information des Gefährdeten haben nach Möglichkeit mündlich oder telefonisch durch ein Organ des öffentlichen Sicherheitsdienstes oder schriftlich durch persönliche Übergabe zu erfolgen. Die nach Abs. 2 abgenommenen Schlüssel sind mit Aufhebung des Betretungsverbotes dem Betroffenen auszufolgen, im Falle eines Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO bei Gericht zu erlegen.
-(7) Die Einhaltung eines Betretungsverbotes ist zumindest einmal während der ersten drei Tage seiner Geltung durch Organe des öffentlichen Sicherheitsdienstes zu überprüfen. Das Betretungsverbot endet zwei Wochen nach seiner Anordnung; es endet im Falle eines binnen dieser Frist eingebrachten Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO mit der Zustellung der Entscheidung des Gerichts an den Antragsgegner, spätestens jedoch vier Wochen nach Anordnung des Betretungsverbotes. Von der Einbringung eines Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO hat das Gericht die Sicherheitsbehörde unverzüglich in Kenntnis zu setzen.
+**Betretungsverbot und Wegweisung zum Schutz vor Gewalt**
+§ 38a. (1) Ist auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen, es stehe ein gefährlicher Angriff auf Leben, Gesundheit oder Freiheit bevor, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einen Menschen, von dem die Gefahr ausgeht (Gefährder), das Betreten
+- 1. einer Wohnung, in der ein Gefährdeter wohnt, und deren unmittelbarer Umgebung;
+- 2. und, sofern es sich bei dem Gefährdeten um einen unmündigen Minderjährigen handelt, darüber hinaus das Betreten
+  - a) einer vom gefährdeten Unmündigen zur Erfüllung der allgemeinen Schulpflicht im Sinne des Schulpflichtgesetzes, BGBl. Nr. 76/1985, besuchten Schule oder
+  - b) einer von ihm besuchten institutionellen Kinderbetreuungseinrichtung oder
+  - c) eines von ihm besuchten Horts
+samt eines Bereichs im Umkreis von fünfzig Metern,
+zu untersagen.
+(2) Bei Anordnung eines Betretungsverbotes haben die Organe des öffentlichen Sicherheitsdienstes
+- 1. dem Gefährder den räumlichen Bereich, auf den sich das Betretungsverbot bezieht, zur Kenntnis zu bringen, wobei der Geltungsbereich des Betretungsverbotes nach Abs. 1 Z 1 nach Maßgabe der Erfordernisse eines wirkungsvollen vorbeugenden Schutzes zu bestimmen ist,
+- 2. ihn, im Falle einer Weigerung, den vom Betretungsverbot nach Abs. 1 umfassten Bereich zu verlassen, wegzuweisen,
+- 3. dem Gefährder alle in seiner Gewahrsame befindlichen Schlüssel zur Wohnung gemäß Abs. 1 Z 1 abzunehmen,
+- 4. ihm Gelegenheit zu geben, dringend benötigte Gegenstände des persönlichen Bedarfs mitzunehmen und sich darüber zu informieren, welche Möglichkeiten er hat, unterzukommen.
+Bei einem Verbot, in die eigene Wohnung zurückzukehren, ist besonders darauf Bedacht zu nehmen, dass dieser Eingriff in das Privatleben des Betroffenen die Verhältnismäßigkeit (§ 29) wahrt. Sofern sich die Notwendigkeit ergibt, dass der Betroffene die Wohnung, deren Betreten ihm untersagt ist, aufsucht, darf er dies nur in Gegenwart eines Organs des öffentlichen Sicherheitsdienstes tun.
+(3) Die Organe des öffentlichen Sicherheitsdienstes sind verpflichtet, vom Gefährder die Bekanntgabe einer Abgabestelle für Zwecke der Zustellung der Aufhebung des Betretungsverbotes oder einer einstweiligen Verfügung nach §§ 382b und 382e EO zu verlangen. Unterlässt er dies, kann die Zustellung solcher Schriftstücke so lange durch Hinterlegung ohne vorausgehenden Zustellversuch erfolgen, bis eine Bekanntgabe erfolgt; darauf ist der Gefährder hinzuweisen.
+(4) Die Organe des öffentlichen Sicherheitsdienstes sind weiters verpflichtet,
+- 1. den Gefährdeten von der Möglichkeit einer einstweiligen Verfügung nach §§ 382b und 382e EO und von geeigneten Opferschutzeinrichtungen (§ 25 Abs. 3) und
+- 2. sofern Unmündige gefährdet sind, unverzüglich
+  - a. den örtlich zuständigen Kinder- und Jugendhilfeträger gemäß § 37 Bundes-Kinder- und Jugendhilfegesetz 2013 (B-KJHG 2013), BGBl. I Nr. 69, und
+  - b. den Leiter einer Einrichtung gemäß Abs. 1 Z 2 für die das Betretungsverbot verhängt wurde
+zu informieren.
+(5) Bei der Dokumentation der Anordnung eines Betretungsverbotes ist nicht bloß auf die für das Einschreiten maßgeblichen Umstände, sondern auch auf jene Bedacht zu nehmen, die für ein Verfahren nach §§ 382b und 382e EO oder für eine Gefährdungsabklärung im Sinne des § 22 B-KJHG 2013 durch den zuständigen Kinder- und Jugendhilfeträger von Bedeutung sein können.
+(6) Die Anordnung eines Betretungsverbotes ist der Sicherheitsbehörde unverzüglich bekanntzugeben und von dieser binnen 48 Stunden zu überprüfen. Stellt die Sicherheitsbehörde fest, dass das Betretungsverbot nicht hätte angeordnet werden dürfen, so hat sie dieses dem Gefährder gegenüber unverzüglich aufzuheben; der Gefährdete ist unverzüglich darüber zu informieren, dass das Betretungsverbot aufgehoben werde; die Aufhebung des Betretungsverbotes sowie die Information des Gefährdeten haben nach Möglichkeit mündlich oder schriftlich durch persönliche Übergabe zu erfolgen. Die nach Abs. 2 abgenommenen Schlüssel sind mit Aufhebung des Betretungsverbotes dem Gefährder auszufolgen, im Falle eines Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO bei Gericht zu erlegen.
+(7) Soweit ein Betretungsverbot auch für den örtlichen Wirkungsbereich einer anderen Sicherheitsbehörde (§§ 8 und 9) angeordnet wird, ist diese unverzüglich zu verständigen. Der über die Überprüfung des Betretungsverbotes (Abs. 6) hinausgehende Vollzug obliegt der jeweils örtlich zuständigen Sicherheitsbehörde.
+(8) Die Einhaltung eines Betretungsverbotes ist zumindest einmal während der ersten drei Tage seiner Geltung durch Organe des öffentlichen Sicherheitsdienstes zu überprüfen. Das Betretungsverbot endet zwei Wochen nach seiner Anordnung.Wird die Sicherheitsbehörde binnen dieser Frist vom Gericht über die Einbringung eines Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO informiert, so verlängert sich das Betretungsverbot bis zum Zeitpunkt der Zustellung der Entscheidung des Gerichts an den Antragsgegner, längstens jedoch auf vier Wochen ab Anordnung. Im Falle einer Zurückziehung des Antrages endet das Betretungsverbot zwei Wochen nach seiner Anordnung, bei Zurückziehung des Antrags nach Eintritt der Verlängerung des Betretungsverbotes, sobald die Sicherheitsbehörde von der Zurückziehung durch Mitteilung des Gerichts Kenntnis erlangt.
+(9) Das Gericht hat die örtlich zuständige Sicherheitsbehörde von der Einbringung eines Antrages auf Erlassung einer einstweiligen Verfügung nach §§ 382b und 382e EO und dessen Umfang sowie von einer allfälligen Zurückziehung unverzüglich in Kenntnis zu setzen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40093229","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
@@ -565,7 +584,7 @@ In den Fällen der Z 1 und 2 ist dem Betroffenen eine Bestätigung über die Sic
 (3) In Anspruch genommene Sachen dürfen zur Abwehr des Angriffes oder zur Hilfeleistung (Abs. 1) gebraucht werden und sind danach einem Berechtigten zurückzustellen. Hiebei ist er über Schäden, die beim Gebrauch entstanden sind, zu informieren. Jedenfalls ist ihm über die Inanspruchnahme eine Bestätigung auszuhändigen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40093231","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
+<!-- {"label":"§ 45","id":"NOR40154230","since":"2013-09-01","amended_by":"BGBl. I Nr. 152/2013"} -->
 
 **Eingriffe in die persönliche Freiheit**
 § 45. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt,
@@ -575,7 +594,7 @@ zum Zwecke der sofortigen Feststellung des Sachverhaltes festzunehmen, wenn sie 
 (2) Unmündige, die
 - 1. gemäß Abs. 1 festgenommen werden oder
 - 2. in der Zeit zwischen 00.00 und 05.00 Uhr ohne Aufsicht an einem öffentlichen Ort angetroffen werden und gefährlichen Angriffen besonders ausgesetzt wären,
-sind unverzüglich – in den Fällen der Z 1 nach Feststellung des Sachverhaltes – einem Menschen zu übergeben, dem ihre Pflege und Erziehung zukommt; dies gilt in den Fällen der Z 1 nicht, wenn das vom Sachverhalt in Kenntnis gesetzte Pflegschaftsgericht eine andere Verfügung trifft. Ist die Übergabe – aus welchem Grunde immer – nicht möglich, so ist eine Entscheidung des Jugendwohlfahrtsträgers einzuholen und der Unmündige allenfalls diesem zu übergeben.
+sind unverzüglich – in den Fällen der Z 1 nach Feststellung des Sachverhaltes – einem Menschen zu übergeben, dem ihre Pflege und Erziehung zukommt; dies gilt in den Fällen der Z 1 nicht, wenn das vom Sachverhalt in Kenntnis gesetzte Pflegschaftsgericht eine andere Verfügung trifft. Ist die Übergabe – aus welchem Grunde immer – nicht möglich, so ist eine Entscheidung des Kinder- und Jugendhilfeträgers einzuholen und der Unmündige allenfalls diesem zu übergeben.
 (3) Menschen, die gemäß Abs. 1 Z 1 festgenommen werden, sind, sofern weder gemäß § 9 des Unterbringungsgesetzes (UbG), BGBl. Nr. 155/1990, vorzugehen ist, noch ein richterlicher Beschluß gemäß § 429 StPO ergeht, nach Feststellung des Sachverhaltes zu entlassen. Andernfalls ist die Sicherheitsbehörde ermächtigt, einen Angehörigen, der mit dem Betroffenen wohnt, oder für ihn sorgt, sofern kein solcher bekannt ist, einen Angehörigen aus dem Kreis der Kinder, Ehegatten und Eltern von der Amtshandlung zu verständigen.
 
 ## § 46
@@ -832,7 +851,7 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten, auch
 - 2. Maßnahmen zur Gewährleistung der nachträglichen Feststellbarkeit des Zuganges zu solchen Informationen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40113671","since":"2010-01-04","amended_by":"BGBl. I Nr. 131/2009"} -->
+<!-- {"label":"§ 56","id":"NOR40154231","since":"2013-09-01","amended_by":"BGBl. I Nr. 152/2013"} -->
 
 **Zulässigkeit der Übermittlung**
 § 56. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten nur übermitteln
@@ -843,7 +862,8 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten, auch
 - 4. an einen Menschen, dessen Rechtsgut durch einen gefährlichen Angriff bedroht ist, soweit dies für seine Kenntnis von Art und Umfang der Bedrohung erforderlich ist (§ 22 Abs. 4);
 - 5. wenn lebenswichtige Interessen eines Menschen die Übermittlung erfordern, sensible Daten nur, soweit die Zustimmung des Betroffenen nicht rechtzeitig eingeholt werden kann;
 - 6. für die Zwecke des § 71 Abs. 3 Z 1 an Medienunternehmen oder durch Veröffentlichung durch die Sicherheitsbehörde selbst;
-- 7. für Zwecke wissenschaftlicher Forschung und Statistik nach Maßgabe des § 46 DSG 2000.
+- 7. für Zwecke wissenschaftlicher Forschung und Statistik nach Maßgabe des § 46 DSG 2000;
+- 8. im Fall einer Anordnung eines Betretungsverbotes gemäß § 38a Abs. 1 Z 2, an den Leiter der jeweiligen Einrichtung zur Veranlassung von im Rahmen der Aufsichtspflicht zum Schutz des gefährdeten Unmündigen erforderlichen Maßnahmen. Zu übermitteln sind ausschließlich der Name des Gefährders und des gefährdeten Unmündigen sowie die Dauer des Betretungsverbotes und die Information über eine allfällige Aufhebung desselben.
 Die §§ 8 und 9 DSG 2000 sind nicht anzuwenden. Für die Übermittlung personenbezogener Daten für Zwecke der internationalen polizeilichen Amtshilfe sind die Bestimmungen des Polizeikooperationsgesetzes, BGBl. I Nr. 104/1997, anzuwenden.
 (2) Die Übermittlung personenbezogener Daten ist aktenkundig zu machen. Übermittlungen aus einer automationsunterstützt geführten Evidenz können statt dessen protokolliert werden; die Protokollaufzeichnungen können nach drei Jahren gelöscht werden. Von der Protokollierung ausgenommen sind automatisierte Abfragen gemäß § 54 Abs. 4b, es sei denn, es handelt sich um einen Trefferfall.
 (3) Erweisen sich übermittelte personenbezogene Daten im nachhinein als unvollständig oder unrichtig, so sind sie gegenüber dem Empfänger zu berichtigen, wenn dies zur Wahrung schutzwürdiger Interessen des Betroffenen erforderlich scheint.
@@ -914,11 +934,11 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 (4) Lichtbilder sind bei Entlassung des Betroffenen zu löschen. Daten von Häftlingen, die nach dem Verwaltungsstrafgesetz oder wegen eines Finanzvergehens angehalten werden, sind nach Ablauf von zwei Jahren ab Entlassung des Betroffenen zu löschen. Alle anderen Daten sind nach Ablauf von drei Jahren ab Entlassung für Zugriffe der Behörden zu sperren. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR40136951","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 58c","id":"NOR40154232","since":"2013-09-01","amended_by":"BGBl. I Nr. 152/2013"} -->
 
 **Zentrale Gewaltschutzdatei**
 § 58c. (1) Die Sicherheitsbehörden sind ermächtigt, für den Vollzug von § 38a in einem vom Bundesminister für Inneres betriebenen Informationsverbundsystem gemeinsam hinsichtlich Personen, gegen die sich eine Maßnahme nach § 38a richtet, Identifikationsdaten einschließlich der Erreichbarkeitsdaten und Vormerkungen wegen Gewaltdelikten, Angaben zu Grund und Umfang (räumlich und zeitlich) der verhängten Maßnahme einschließlich früherer Maßnahmen gemäß § 38a und Verfahrensdaten, sowie hinsichtlich zu schützender Menschen ausschließlich Alter, Geschlecht, Staatsangehörigkeit sowie Angehörigkeitsverhältnis zum Gefährder zu verarbeiten und im Zusammenhang mit der Beurteilung der Frage, ob ein dem § 38a unterfallender Tatbestand vorliegt, gemeinsam zu benützen.
-(2) Im Übrigen sind Übermittlungen von Daten an Sicherheitsbehörden nur für Zwecke des Vollzugs der §§ 8 und 12 Waffengesetz 1996, BGBl. I Nr. 12/1997, sowie an Staatsanwaltschaften und Gerichte für Zwecke der Strafrechtspflege zulässig. Sofern besondere gesetzliche Regelungen dies vorsehen, ist darüber hinaus eine Übermittlung von Daten auch an Jugendwohlfahrtsträger in Angelegenheiten der Jugendfürsorge zulässig.
+(2) Im Übrigen sind Übermittlungen von Daten an Sicherheitsbehörden nur für Zwecke des Vollzugs der §§ 8 und 12 Waffengesetz 1996, BGBl. I Nr. 12/1997, sowie an Staatsanwaltschaften und Gerichte für Zwecke der Strafrechtspflege zulässig. Sofern besondere gesetzliche Regelungen dies vorsehen, ist darüber hinaus eine Übermittlung von Daten auch an Kinder- und Jugendhilfsträger in Angelegenheiten der Kinder- und Jugendhilfe zulässig.
 (3) Die Daten sind zu löschen, wenn ein Betretungsverbot gemäß § 38a Abs. 6 aufgehoben wurde. Sonst sind die Daten von Personen, gegen die sich eine Maßnahme nach § 38a richtet, und der jeweils Gefährdeteten ein Jahr nach Aufnahme in die zentrale Gewaltschutzdatei zu löschen, im Falle mehrerer Speicherungen ein Jahr nach der letzten.
 
 ## § 58d
@@ -1191,12 +1211,12 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die im Sinne des Abs. 1 geschützten grafischen Darstellungen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40136964","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 84","id":"NOR40154233","since":"2013-09-01","amended_by":"BGBl. I Nr. 152/2013"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
 - 1. einem mit Verordnung gemäß § 36 Abs. 1 erlassenen Verbot zuwider einen Gefahrenbereich betritt oder sich in ihm aufhält oder
-- 2. ein Betretungsverbot gemäß § 38a Abs. 2 mißachtet oder
+- 2. trotz eines Betretungsverbotes nach § 38a den vom Betretungsverbot gemäß § 38a Abs. 1 umfassten Bereich betritt oder
 - 3. einer mit Verordnung gemäß § 49 Abs. 1 getroffenen Maßnahme, deren Nichtbefolgung mit Verwaltungsstrafe bedroht ist, zuwiderhandelt oder
 - 4. trotz eines Betretungsverbotes eine Schutzzone nach § 36a betritt oder
 - 5. trotz eines Betretungsverbotes einen Sicherheitsbereich bei Sportgroßveranstaltungen nach § 49a betritt oder
@@ -1301,14 +1321,14 @@ sowohl zugunsten als auch zum Nachteil des Betroffenen Beschwerde wegen Rechtswi
 (4) Der Rechtsschutzbeauftragte erstattet dem Bundesminister für Inneres jährlich bis spätestens 31. März einen Bericht über seine Tätigkeit und Wahrnehmungen im Rahmen seiner Aufgabenerfüllung; insbesondere ist darin auf Ermächtigungen nach § 91c Abs. 3 Bezug zu nehmen. Diesen Bericht hat der Bundesminister für Inneres dem ständigen Unterausschuss des Ausschusses für innere Angelegenheiten zur Überprüfung von Maßnahmen zum Schutz der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit auf dessen Verlangen im Rahmen des Auskunfts- und Einsichtsrechtes nach Art. 52a Abs. 2 B-VG zugänglich zu machen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40136968","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 92","id":"NOR40154234","since":"2013-09-01","amended_by":"BGBl. I Nr. 152/2013"} -->
 
 **7. Teil**
 **Entschädigung und Kostenersatzpflicht**
 **Entschädigung**
 § 92. Der Bund haftet für Schäden,
 - 1. die entstehen, weil eine Sicherheitsbehörde das Einschreiten aufgeschoben hat (§ 23), soweit die Schäden sonst verhindert hätten werden können;
-- 2. die beim Gebrauch in Anspruch genommener Sachen zur Abwehr eines gefährlichen Angriffes an diesen Sachen entstehen;
+- 2. die beim Gebrauch in Anspruch genommener Sachen im Rahmen der ersten allgemeinen Hilfeleistungspflicht (§ 19) oder zur Abwehr eines gefährlichen Angriffes an diesen Sachen entstehen;
 - 3. die entstehen, weil Urkunden, die über die Identität eines Menschen täuschen (§ 54a), im Rechtsverkehr verwendet werden.
 Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit Entschädigungsansprüchen richten sich nach dem Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1988.
 
