@@ -219,7 +219,7 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (3) Der Präsident des Gerichtshofes erster Instanz kann aus dienstlichen Interessen vom Abs. 2 abweichende Vertretungsregelungen treffen. Erforderlichenfalls kann er auch Richter anderer Gerichte desselben Gerichtshofsprengels mit der Vertretung in Justizverwaltungsangelegenheiten betrauen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40124615","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40152357","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 § 26. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Bezirksgericht zufallenden gerichtlichen Geschäfte sind jeweils im vorhinein für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung der Leiter der einzelnen Gerichtsabteilungen erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind.
 (2) Für die systemisierten Richterplanstellen - abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung - sind Gerichtsabteilungen zu eröffnen. Weder für die Sprengelrichter (§ 65a RDG) noch für die Vertretungsrichter (§ 77 Abs. 3 bis 6 und 8 RDG) dürfen eigene Gerichtsabteilungen eröffnet werden.
@@ -231,7 +231,7 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (7) Die Jugendstrafsachen und die Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG) sind denselben Gerichtsabteilungen zuzuweisen. Eine weitere derartige Gerichtsabteilung darf nur dann eröffnet werden, wenn in den schon bestehenden Gerichtsabteilungen eine Auslastung von zumindest 50 vH in diesen Geschäftssparten verbleibt.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR12017347","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 26a","id":"NOR40152358","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 § 26a. (1) Bei der Verteilung der Geschäfte sind gesetzlich vorgesehene Einschränkungen der Auslastung, wie insbesondere nach § 23 Abs. 5a in Verbindung mit § 15c des Mutterschutzgesetzes 1979, BGBl. Nr. 221, nach §§ 76a und 76b des Richterdienstgesetzes, nach § 79 des Richterdienstgesetzes in Verbindung mit § 17 Abs. 1 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr 333, und nach § 37 Abs. 3 des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993, sowie Dienstzuteilungen nach § 78 des Richterdienstgesetzes entsprechend zugrunde zu legen.
 (2) Bis zu einer gesetzlichen Regelung der Vertretung der Richter sind für folgende Funktionen Einschränkungen der Auslastung im nachgenannten Ausmaß zugrunde zu legen:
@@ -241,7 +241,7 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (4) Die Ausübung anderer Funktionen in den im Abs. 2 genannten Organisationen kann bei der Verteilung der Geschäfte berücksichtigt werden, wenn eine Einschränkung der Auslastung im Hinblick auf die besondere Bedeutung und den erheblichen Umfang der mit der Funktion verbundenen Aufgaben gerechtfertigt ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12014775","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 27","id":"NOR40152359","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 § 27. (1) Der Vorsteher des Bezirksgerichtes hat den Entwurf der Geschäftsverteilung für das nächste Geschäftsverteilungsjahr vom 15. Dezember bis einschließlich 10. Jänner beim Bezirksgericht zur Einsicht aufzulegen (Einsichtsfrist). Der Entwurf ist auch denjenigen Richtern anderer Gerichte, die als Vertreter aufscheinen, zur Kenntnis zu bringen.
 (2) Jeder von der Geschäftsverteilung betroffene Richter ist berechtigt, während der Einsichtsfrist schriftlich Einwendungen gegen den Entwurf zu erheben. Die Einwendungen müssen eine Begründung und einen Abänderungsantrag enthalten. Der Personalsenat hat vor dem Geschäftsverteilungsbeschluß über die Einwendungen zu beraten. Eine abgesonderte Beschlußfassung über die Einwendungen hat zu unterbleiben.
@@ -286,7 +286,7 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (3) Falls der Präsident verhindert ist, seinen Aufgaben nach Abs. 1 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach Abs. 1 dem Vizepräsidenten (bei mehreren Vizepräsidenten bestimmt sich die Reihenfolge nach § 36 Abs. 3 des Richterdienstgesetzes), in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Präsident des Oberlandesgerichtes aus dienstlichen Interessen eine andere Anordnung trifft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40124616","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 32","id":"NOR40152360","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 § 32. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Gerichtshof zufallenden gerichtlichen Geschäfte sind jeweils für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung aller Richter des Gerichtshofes erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 31 Abs. 2) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind. Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
 (2) Gerichtsabteilungen dürfen nur nach Maßgabe der systemisierten Richterplanstellen abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung eröffnet werden. Weder für die Sprengelrichter noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Richter dürfen eigene Gerichtsabteilungen eröffnet werden. Die Leitung einer Gerichtsabteilung schließt nicht aus, daß der Richter in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
@@ -311,7 +311,7 @@ _____________________________
 (2) In der Geschäftsverteilung ist auch festzulegen, welche Richter gegebenenfalls gemäß § 77 Abs. 3 und 4 des Richterdienstgesetzes bei welchen Bezirksgerichten Vertretungsaufgaben wahrzunehmen haben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12014784","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 34","id":"NOR40152361","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 § 34. (1) Der Präsident des Gerichtshofes hat den Entwurf der Geschäftsverteilung für das nächste Geschäftsverteilungsjahr jeweils nach Anhörung des Personalsenates vom 15. Dezember bis einschließlich 10. Jänner im Präsidium des Gerichtshofes zur Einsicht aufzulegen (Einsichtsfrist).
 (2) § 26a, § 27 Abs. 2 bis 6, § 27a, § 28 Abs. 1 und § 28a sind anzuwenden, § 27 Abs. 3 jedoch mit der Maßgabe, daß die Begründung beim Gerichtshof zur Einsicht aufzulegen ist, und § 27a Abs. 3 mit der Maßgabe, daß der Antrag vom Präsidenten des Gerichtshofes zuzustellen ist.
@@ -395,7 +395,7 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 § 44. Falls der Präsident verhindert ist, seinen Aufgaben nach § 42 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach § 42 dem Vizepräsidenten, in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Bundesminister für Justiz aus dienstlichen Interessen eine andere Anordnung trifft.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40072331","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+<!-- {"label":"§ 45","id":"NOR40152362","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 § 45. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Oberlandesgericht zufallenden gerichtlichen Geschäfte sind jeweils im vorhinein für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so auf die einzelnen Senatsabteilungen zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung der einzelnen Senatsabteilungen und der in diesen Abteilungen tätigen Richter erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 43 Abs. 1) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird.
 (2) Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
@@ -422,6 +422,18 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 **Justiz-Ombudsstellen**
 § 47a. Bei jedem Oberlandesgericht ist eine Justiz-Ombudsstelle zur Behandlung von Anfragen und Beschwerden über die Tätigkeit der Gerichte einzurichten.
 
+## § 47b
+<!-- {"label":"§ 47b","id":"NOR40152368","since":"2013-09-01"} -->
+
+**Justiz-Servicecenter**
+§ 47b. (1) Nach Maßgabe des Bedarfs der rechtsuchenden Bevölkerung und der regionalen Bedeutung eines Standorts, jedenfalls aber
+- 1. an solchen Standorten, an denen Landes- und Bezirksgericht im selben Gebäude untergebracht sind, sowie
+- 2. bei Bezirksgerichten mit zumindest fünf oder mehr systemisierten vollen Richterinnen- bzw. Richterplanstellen
+kann die Bundesministerin für Justiz zur Behandlung insbesondere von einfachen und rasch zu erledigenden Ansuchen und Auskünften ein Justiz-Servicecenter einrichten.
+(2) Ein Justiz-Servicecenter kann auch gemeinsam mit einer Staatsanwaltschaft geführt werden.
+(3) Zur Mitarbeit in einem Justiz-Servicecenter sind nur solche Bedienstete des Fachdienstes heranzuziehen, die über eine entsprechende Ausbildung und mehrjährige Erfahrung im Kanzleibereich insbesondere auch in Bezug auf die Informationstechnik-Anwendungen der Justiz sowie eine entsprechende Zusatzausbildung in Fragen der Kommunikation, der Kundinnen- und Kundenbetreuung sowie eine Schulung hinsichtlich praxisbezogener Fragestellungen in kundenorientierten Bereichen verfügen. Die näheren Festlegungen für diese spezifische Zusatzausbildung sind von der Bundesministerin für Justiz zu treffen.
+(4) Für eine entsprechende personelle und räumliche Ausstattung der einzelnen Justiz-Servicecenter-Einrichtungen sowie für deren informationstechnische Anbindung an die IT-Applikationen der Justiz ist jeweils Sorge zu tragen.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12000123","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
@@ -430,13 +442,13 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 Soweit im gegenwärtigen Gesetze oder in der Jurisdictionsnorm, der Civilprocessordnung, der Executionsordnung und in den dazu erlassenen Einführungsgesetzen nicht etwas anderen angeordnet ist, bleiben die Vorschriften der mit Ministerialverordnung vom 19. Jänner 1853, R. G. Bl. Nr. 10, kundgemachten Allerhöchsten Entschließung vom 14. September 1852, über die Einrichtung der Gerichtsbehörden, die Vorschriften des Gesetzes vom 26. April 1873, R. G. Bl. Nr. 62, betreffend den Vorgang bei Änderungen in den Sprengeln der Gerichtshöfe erster Instanz, und die Bestimmungen des §. 2 des Gesetzes vom 11. Juni 1868, R. G. Bl. Nr. 59, betreffend die Organisirung der Bezirksgerichte, in Wirksamkeit.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR40020402","since":"2001-09-01","amended_by":"BGBl. I Nr. 95/2001"} -->
+<!-- {"label":"§ 48a","id":"NOR40152363","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 § 48a. (1) Nach Maßgabe der personellen und technischen Voraussetzungen sind die Bestimmungen des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, über die Entscheidungsdokumentation Justiz und die allgemeine Zugänglichkeit von Entscheidungen auch auf rechtskräftige Entscheidungen der Gerichte erster und zweiter Instanz, soweit sie von allgemeinem, über den Einzelfall hinausgehenden Interesse sind, sinngemäß anzuwenden.
 (2) Nach Maßgabe der personellen und technischen Voraussetzungen ist von den Bezirksgerichten hinsichtlich bestimmt bezeichneter Entscheidungen durch Erteilung anonymisierter Ausdrucke (§ 15 Abs. 3 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968) gegen Kostenersatz Einsicht in die Entscheidungsdokumentation Justiz zu gewähren.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40020405","since":"2001-09-01","amended_by":"BGBl. I Nr. 95/2001"} -->
+<!-- {"label":"§ 48b","id":"NOR40152364","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 § 48b. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen Ausstattungen und Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit die Speicherung des Wortlauts rechtskräftiger gerichtlicher Entscheidungen und ihrer Aufbereitung im Sinne des § 14 Abs. 2 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, mittels automationsunterstützter Datenverarbeitung im Rahmen der Entscheidungsdokumentation Justiz - JUDOK (§ 15 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968) anzuordnen.
 
@@ -658,7 +670,7 @@ Der Vorsteher des Bezirksgerichtes hat jedoch, soweit dies für die Wahrnehmung 
 (4) Berichtsaufträge und Berichte in Angelegenheiten der Justizverwaltung sind unter Nutzung der Möglichkeiten moderner Kommunikationstechnologie zu erstellen und weiterzuleiten.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12013007","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 79","id":"NOR40152365","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 **Fünfter Abschnitt.**
 Behandlung der Geschäfte bei den Gerichten.
