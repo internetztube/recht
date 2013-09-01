@@ -13,23 +13,38 @@ language_status: "official"
 # Exekutivdienst- und Anerkennungszeichengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40138955","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40153521","since":"2013-09-01","amended_by":"BGBl. I Nr. 153/2013"} -->
 
-§ 1. Zur Würdigung einer tatsächlichen einwandfreien Dienstleistung während 30 Jahren, die
+§ 1. (1) Zur Würdigung einer tatsächlichen einwandfreien Dienstleistung während 30 Jahren, die
   - 1. a) als Exekutivbeamter oder Wachebeamter oder
-  - b) als Beamter des rechtskundigen Dienstes bei den Bundespolizeidirektionen, Sicherheitsdirektionen oder Landespolizeidirektionen
+  - b) als sonstiger Bediensteter
 im Exekutivdienst des Bundes oder
 - 2. als Beamter des höheren Dienstes an Justizanstalten in einer dem Exekutivdienst gleichzuhaltenden Verwendung
 zurückgelegt worden ist, wird das Exekutivdienstzeichen (EDZ) geschaffen.
+(2) Zur Anerkennung besonderer Verdienste von Menschen um die Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, einschließlich der ersten allgemeinen Hilfeleistungspflicht, wird das Anerkennungszeichen des Bundesministeriums für Inneres bzw. des Bundesministeriums für Justiz geschaffen. Die §§ 3 und 4 sind sinngemäß anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40138956","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40153522","since":"2013-09-01","amended_by":"BGBl. I Nr. 153/2013"} -->
 
 § 2. Das EDZ ist
 - 1. Exekutivbeamten oder Wachebeamten,
-- 2. Beamten des rechtskundigen Dienstes bei den Landespolizeidirektionen und
+- 2. sonstigen Bediensteten bei den Sicherheitsbehörden
 - 3. Beamten des höheren Dienstes an Justizanstalten
-des Dienststandes von dem mit der Leitung jenes Bundesministeriums betrauten Bundesminister zu verleihen, dessen Personalstand der betreffende Beamte angehört. Über die Verleihung ist eine Urkunde auszustellen.
+des Dienststandes von der für den betreffenden Bediensteten zuständigen Dienstbehörde oder Personalstelle zu verleihen. Über die Verleihung ist eine Urkunde auszustellen.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40153527","since":"2013-09-01","amended_by":"BGBl. I Nr. 153/2013"} -->
+
+§ 2a. Für eine besonders herausragende Leistung in einem örtlichen, zeitlichen und ursächlichen Zusammenhang mit seiner unmittelbaren Ausübung der exekutivdienstlichen Pflichten bei Aufsuchen der Gefahr oder des Verbleibens im Gefahrenbereich, obwohl eine derartige Leistung in zumutbarer Weise von Bediensteten nicht zu erwarten war, kann das EDZ unabhängig von § 1 Abs. 1 als Abzeichen für besondere Tapferkeit im Dienst an Angehörige des Wachkörpers Bundespolizei oder der Justizwache von der mit der Leitung jenes Bundesministeriums betrauten Bundesministerin verliehen werden, dessen Personalstand der betreffende Bedienstete angehört, sofern für diese Leistung nicht eine andere sichtbare Auszeichnung verliehen werden kann. Eine mehrmalige Verleihung ist möglich.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40153528","since":"2013-09-01","amended_by":"BGBl. I Nr. 153/2013"} -->
+
+§ 2b. (1) Als Anerkennung für besondere Verdienste, insbesondere für
+- 1. besonderen persönlichen Einsatz bei der Rettung von Menschen aus Not oder
+- 2. andere besonders herausragende Verdienste bei Hilfseinsätzen unter besonders physischer oder psychischer Beanspruchung
+kann das Anerkennungszeichen des Bundesministeriums für Inneres oder des Bundesministeriums für Justiz verliehen werden, sofern für diese Leistung nicht eine andere sichtbare Auszeichnung verliehen werden kann.
+(2) Die Verleihung des Anerkennungszeichens obliegt im Bereich des Bundesministeriums für Inneres jenem Landespolizeidirektor, in dessen Wirkungsbereich die anerkennungswürdige Leistung vollbracht wurde, im Bereich des Bundesministeriums für Justiz dem Leiter der Vollzugsdirektion. Eine mehrmalige Verleihung ist möglich.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12061479","since":"1985-12-01"} -->
@@ -37,22 +52,24 @@ des Dienststandes von dem mit der Leitung jenes Bundesministeriums betrauten Bun
 § 3. Das EDZ wird Eigentum des Beamten und darf nur von ihm getragen werden. Der Beamte darf das EDZ zu seinen Lebzeiten niemandem anderen überlassen. Nach dem Tod des Beamten darf das EDZ zu keinen anderen als Erinnerungszwecken verwendet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12061480","since":"1985-12-01"} -->
+<!-- {"label":"§ 4","id":"NOR40153523","since":"2013-09-01","amended_by":"BGBl. I Nr. 153/2013"} -->
 
-§ 4. Die mit der Verleihung des EDZ verbundenen Kosten sind vom Bund zu tragen.
+§ 4. Die mit der Verleihung des EDZ oder eines Anerkennungszeichens verbundenen Kosten sind vom Bund zu tragen. Auf die Verleihung des EDZ oder des Anerkennungszeichens besteht kein Rechtsanspruch.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12061481","since":"1985-12-01"} -->
+<!-- {"label":"§ 5","id":"NOR40153524","since":"2013-09-01","amended_by":"BGBl. I Nr. 153/2013"} -->
 
 § 5. (1) Das EDZ besteht aus einer Medaille und einem dreieckig gefalteten Band.
-(2) Die doppelseitig geprägte Medaille ist kreisrund und versilbert. Sie hat einen Durchmesser von 40 mm. Auf der Vorderseite zeigt die Medaille die von einem Lorbeerkranz eingefaßte Inschrift „30“ und die Umschrift „Für treue Dienste - Republik Österreich“. Auf der Rückseite zeigt die Medaille das Bundeswappen. Die Verbindung mit dem dreieckig gefalteten Band wird durch eine versilberte Öse und einen versilberten schmalen Ring hergestellt.
+(2) Die doppelseitig geprägte Medaille ist kreisrund und versilbert. Sie hat einen Durchmesser von 40 mm. Auf der Vorderseite zeigt die Medaille die von einem Lorbeerkranz eingefaßte Inschrift „30“ und die Umschrift „Für treue Dienste Republik Österreich“. Auf der Rückseite zeigt die Medaille das Bundeswappen. Die Verbindung mit dem dreieckig gefalteten Band wird durch eine versilberte Öse und einen versilberten schmalen Ring hergestellt.
+(2a) Das Abzeichen für besondere Tapferkeit besteht aus einem leicht gewölbten, achtspitzigen, weiß emaillierten, golden bordierten Kreuz von 60 mm Durchmesser mit rot emaillierten Rändern. In der Mitte der Kreuzbalken befindet sich ein weiß emailliertes, golden bordiertes, kreisrundes Medaillon mit glattem, rot emaillierten Ring. Der Ring enthält die innere Umschrift „Bundesministerium für Inneres“ oder „Bundesministerium für Justiz“ sowie in der Mitte die Aufschrift „VERDIENST“.
 (3) Das Band ist weiß, 45 mm breit, mit einem 9 mm breiten rot-weiß-roten Mittelstreifen und beiderseits mit einem je 1 mm breiten roten Vorstoß versehen.
 (4) Das EDZ wird an der linken Brustseite zur Uniform und zur Zivilkleidung getragen. Das Tragen von Bandspangen zur Uniform und das Tragen der Medaille in bildgetreuem verkleinertem Maßstab sowie das Tragen von schmalen Leisten zur Zivilkleidung ist gestattet.
+(5) Das Aussehen und die Art des Tragens des Anerkennungszeichens wird im Bereich des Bundesministeriums für Inneres durch Verordnung der Bundesministerin für Inneres festgelegt, im Bereich des Bundesministeriums für Justiz durch Verordnung der Bundesministerin für Justiz.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40138957","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40153525","since":"2013-09-01","amended_by":"BGBl. I Nr. 153/2013"} -->
 
-§ 6. Wer den Bestimmungen des § 3 zuwiderhandelt oder die Medaille in einer ihre Bedeutung herabwürdigenden Weise verwendet, begeht, sofern dadurch kein gerichtlich zu ahndender Tatbestand verwirklicht wird, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe bis zu 3 000 S zu bestrafen.
+§ 6. Wer den Bestimmungen des § 3 zuwiderhandelt oder die Medaille in einer ihre Bedeutung herabwürdigenden Weise verwendet, begeht, sofern dadurch kein gerichtlich zu ahndender Tatbestand verwirklicht wird, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe bis zu 220 Euro zu bestrafen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40153526","since":"2013-08-01","amended_by":"BGBl. I Nr. 153/2013"} -->
