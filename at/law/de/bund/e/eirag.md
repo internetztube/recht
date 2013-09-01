@@ -53,10 +53,10 @@ language_status: "official"
 (3) Die Abs. 1 und 2 gelten nicht, wenn der dienstleistende europäische Rechtsanwalt mit Erfolg die im 3. Hauptstück des 3. Teils geregelte Eignungsprüfung abgelegt hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40007623","since":"2000-05-24"} -->
+<!-- {"label":"§ 6","id":"NOR40154441","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 **Zustellungen**
-§ 6. Für Zustellungen in gerichtlichen und behördlichen Verfahren haben dienstleistende europäische Rechtsanwälte bei ihrer ersten Verfahrenshandlung einen im Inland wohnhaften Zustellungsbevollmächtigten namhaft zu machen. Wurde kein Zustellungsbevollmächtigter namhaft gemacht, so gilt in den im § 5 Abs. 1 angeführten Verfahren der Einvernehmensrechtsanwalt als Zustellungsbevollmächtigter. In allen anderen Fällen ist in sinngemäßer Anwendung des § 10 Zustellgesetz, BGBl. Nr. 200/1982, vorzugehen und die Zustellung nach erfolgloser Aufforderung an den dienstleistenden europäischen Rechtsanwalt durch Hinterlegung beim Gericht oder bei der Behörde vorzunehmen.
+§ 6. Für Zustellungen in den in § 5 Abs. 1 erster Satz angeführten Verfahren kann dienstleistenden europäischen Rechtsanwälten, die keine Abgabestelle im Inland haben, aufgetragen werden, innerhalb einer gleichzeitig zu bestimmenden, mindestens vierzehntägigen Frist ab Zustellung des Auftrags für dieses Verfahren einen Zustellungsbevollmächtigten namhaft zu machen. Einer Person, die keine Abgabestelle im Inland hat, kann dabei eine Zustellungsvollmacht nicht wirksam erteilt werden. Wurde kein Zustellungsbevollmächtigter namhaft gemacht, so gilt der Einvernehmensrechtsanwalt als Zustellungsbevollmächtigter.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40007624","since":"2000-05-24"} -->
