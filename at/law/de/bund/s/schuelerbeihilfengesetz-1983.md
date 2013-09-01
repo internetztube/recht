@@ -50,10 +50,10 @@ Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowi
 - 4. Flüchtlinge im Sinne des Artikels 1 des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955.
 
 ## Art. 2 § 1b
-<!-- {"label":"Art. 2 § 1b","id":"NOR40136204","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"Art. 2 § 1b","id":"NOR40153545","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Begriffsbestimmungen**
-§ 1b. (1) Als Polytechnische Schulen, mittlere Schulen und höhere Schulen im Sinne dieses Bundesgesetzes gelten
+§ 1b. (1) Als Polytechnische Schulen, Sonderschulen, mittlere Schulen und höhere Schulen im Sinne dieses Bundesgesetzes gelten
 - 1. die entsprechenden öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen einer im Schulorganisationsgesetz, BGBl. Nr. 242/1962, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelten Schulart einschließlich der Sonderformen der mittleren und höheren Schulen,
 - 2. die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten land- und forstwirtschaftlichen Fachschulen im Sinne des Art. 14a Abs. 2 lit. c des Bundes-Verfassungsgesetzes und des Bundesgesetzes betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr. 320/1975,
 - 3. die Forstfachschulen im Sinne des Forstgesetzes 1975, BGBl. Nr. 440,
@@ -67,29 +67,21 @@ ist sie bei der Anwendung dieses Bundesgesetzes so zu behandeln, als ob das Öff
 (3) Sofern in diesem Bundesgesetz von Schülern die Rede ist, sind darunter auch Studierende an in Semester gegliederten Sonderformen zu verstehen.
 (3a) An in Semester gegliederten Schulen (Schularten, Schulformen) entspricht ein Semester einer Schulstufe im Sinne dieses Bundesgesetzes.
 (3b) An in Semester gegliederten Sonderformen mit modularer Unterrichtsorganisation entsprechen Module über Pflichtgegenstände und verbindliche Übungen in einem Gesamtausmaß, wie es der durchschnittlichen Gesamtwochenstundenzahl von Pflichtgegenständen und verbindlichen Übungen eines Semesters der Ausbildung entspricht, einer Schulstufe im Sinne dieses Bundesgesetzes. Jede innerhalb der Gesamtwochenstundenzahl der Ausbildung erfolgte tatsächliche Über- oder Unterschreitung der durchschnittlichen Gesamtwochenstundenzahl in einem Halbjahr bildet die Grundlage für das prozentuelle Ausmaß der Gewährung der Beihilfe.
-(4) Schüler, die nur wegen mangelnder Kenntnis der Unterrichtssprache (§ 3 Abs. 1 lit. b des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, oder gleichartige Bestimmung) oder wegen Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) als außerordentliche Schüler aufgenommen wurden, sind ordentlichen Schülern gleichgestellt. Ferner sind jene außerordentlichen Schüler ordentlichen Schülern gleichgestellt, die alle Pflichtgegenstände besuchen, ausgenommen jene, deren Besuch in Folge einer Behinderung ausgeschlossen ist, sofern die besuchten Pflichtgegenstände beurteilt werden und das Ausmaß dieser Pflichtgegenstände die in Abs. 1 angeführte Mindestzahl an Wochen- bzw. Unterrichtsstunden erreicht.
+(4) Schüler, die nur wegen mangelnder Kenntnis der Unterrichtssprache (§ 3 Abs. 1 lit. b des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, oder gleichartige Bestimmung) oder wegen Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) als außerordentliche Schüler aufgenommen wurden, sind ordentlichen Schülern gleichgestellt.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40087588","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40153546","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Voraussetzungen**
-§ 2. (1) Voraussetzung für die Gewährung von Schulbeihilfen und Heimbeihilfen (einschließlich Fahrtkostenbeihilfen) ist außer den in § 1a, sowie den §§ 9, 11 und 11a genannten Bedingungen, dass der Schüler
-- 1. bedürftig ist,
-- 2. zumindest einen günstigen Schulerfolg nachweist,
-- 3. die gleiche Schulstufe noch nicht besucht hat und
-- 4. den Schulbesuch, für den Schülerbeihilfe beantragt wird, vor Vollendung des 30. Lebensjahres begonnen hat; diese Altersgrenze erhöht sich für Selbsterhalter im Sinne des § 12 Abs. 2 Z 2 und 3
+§ 2. Voraussetzung für die Gewährung von Schulbeihilfen und Heimbeihilfen (einschließlich Fahrtkostenbeihilfen) ist außer den in §§ 1a, 9, 11 und 11a genannten Bedingungen, dass der Schüler
+- 1. bedürftig ist und
+- 2. den Schulbesuch, für den Schülerbeihilfe beantragt wird, vor Vollendung des 35. Lebensjahres begonnen hat; diese Altersgrenze erhöht sich für Selbsterhalter im Sinne des § 12 Abs. 2 Z 2 und 3
   - a) um ein weiteres Jahr für jedes volle Jahr, in dem sie sich länger als vier Jahre zur Gänze selbst erhalten haben, sowie
   - b) um die Hälfte der Zeit, die sie Kinder auf Grund einer gesetzlichen Verpflichtung bis zum vollendeten zweiten Lebensjahr gepflegt und erzogen haben,
 höchstens jedoch um insgesamt fünf Jahre.
-(2) Der günstige Schulerfolg ist nicht nachzuweisen, wenn der Schüler eine Schulstufe freiwillig, wegen Nichtablegung einer Nachtragsprüfung oder wegen Nichtbestehens einer Nachtragsprüfung wiederholt oder der günstige Schulerfolg nicht erreicht wurde, weil die für die Gewährung einer Nachtragsprüfung vorgesehenen Gründe vorlagen. Im letzteren Falle hat die zur Entscheidung in erster Instanz zuständige Behörde ein Gutachten der Lehrerkonferenz einzuholen.
-(3) Blinde und gehörlose Schüler und Schüler, die hochgradig seh- bzw. hörbehindert sind, sodaß ihre Behinderung bezüglich der schulischen Leistungsfähigkeit den Auswirkungen der Blindheit bzw. Gehörlosigkeit nahekommt, haben den günstigen Schulerfolg nicht nachzuweisen, sofern sie keine einschlägige Sonderform besuchen.
-(4) Die freiwillige Wiederholung einer Schulstufe (§ 27 Abs. 2 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) und die Wiederholung einer Schulstufe wegen Nichtantritts zu einer vorgesehenen Nachtragsprüfung (§ 20 Abs. 3 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen Nichtbestehens einer Nachtragsprüfung steht der Gewährung von Schülerbeihilfen nicht entgegen.
-(5) Der Besuch der 5. Klasse einer allgemeinbildenden höheren Schule oder der 1. Klasse/des I. Jahrganges einer mittleren Schule oder höheren Schule gilt nicht als Wiederholung der 9. Schulstufe, wenn im unmittelbar vorangehenden Schuljahr
-- 1. eine Übergangsstufe oder die Polytechnische Schule erfolgreich besucht wurde, oder
-- 2. eine mittlere oder höhere Schule deshalb besucht wurde, weil der Schüler trotz Erfüllung der Aufnahmsvoraussetzungen wegen Platzmangels nicht aufgenommen werden konnte und während dieses Schuljahres keine Beihilfe nach diesem Bundesgesetz bezogen wurde.
 
 ## Art. 2 § 3
-<!-- {"label":"Art. 2 § 3","id":"NOR40113327","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Art. 2 § 3","id":"NOR40153547","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Beurteilung der Bedürftigkeit**
 § 3. (1) Maßgebend für die Bedürftigkeit im Sinne dieses Bundesgesetzes sind
@@ -107,7 +99,7 @@ des Schülers, seiner Eltern und seines Ehegatten.
 Über Sonderausgaben, allfällige steuerfreie Bezüge, Beträge gemäß § 5 Z 2 sowie ausländische Einkünfte ist eine Erklärung abzugeben. Es können, insbesondere bei ausländischen Einkünften, auch andere Nachweise über das Einkommen oder Teile desselben gefordert werden.
 (4) Das im Kalenderjahr der Antragstellung zu erwartende Jahreseinkommen ist für die Beurteilung der Bedürftigkeit zu schätzen, wenn es voraussichtlich eine mindestens ein Jahr dauernde Verminderung um mindestens 10 Prozent gegenüber dem gemäß Abs. 3 zu berücksichtigenden Einkommen erfährt. Eine Schätzung ist nicht zulässig bei Einkommensschwankungen infolge von Zahlungen gemäß den §§ 67 und 68 EStG 1988 oder bei saisonal bedingten Einkommensschwankungen.
 (5) Bei Ableben eines Elternteils, dessen Einkommen zur Beurteilung der Bedürftigkeit heranzuziehen gewesen wäre, ist das zu erwartende Einkommen aller für die Beurteilung maßgeblichen Personen zu schätzen. Diese Schätzung hat die infolge des Todesfalles anfallenden, regelmäßig wiederkehrenden Einkünfte zum Zeitpunkt der Antragstellung, umgerechnet auf ein Kalenderjahr, heranzuziehen.
-(6) Einkünfte aus Erwerbstätigkeit eines Schülers sowie seines Ehegatten oder eingetragenen Partners sind zur Beurteilung der Bedürftigkeit nicht heranzuziehen, wenn vor der ersten Zuerkennung von Schul- oder Heimbeihilfe (einschließlich Fahrtkostenbeihilfe) die Berufstätigkeit zur Aufnahme oder Intensivierung des Schulbesuches für mindestens ein Jahr aufgegeben wurde. Steuerfreie Einkünfte gemäß § 5 Z 1 und 3 sind zur Beurteilung der Bedürftigkeit nicht heranzuziehen, wenn ab der Zuerkennung von Schul- oder Heimbeihilfe (einschließlich Fahrtkostenbeihilfe) mindestens ein Jahr, abgesehen von Kapitalerträgen im Sinne des § 97 Abs. 1 und 2 EStG 1988 bis zu einem Höchstbetrag von 364 €, kein Einkommen mehr bezogen wird.
+(6) Einkünfte aus Erwerbstätigkeit eines Schülers sowie seines Ehegatten oder eingetragenen Partners sind zur Beurteilung der Bedürftigkeit nicht heranzuziehen, wenn vor der ersten Zuerkennung von Schul- oder Heimbeihilfe (einschließlich Fahrtkostenbeihilfe) die Berufstätigkeit zur Aufnahme oder Intensivierung des Schulbesuches für mindestens ein Jahr aufgegeben wurde. Steuerfreie Einkünfte gemäß § 5 Z 1 und 3 sind zur Beurteilung der Bedürftigkeit nicht heranzuziehen, wenn ab der Zuerkennung von Schul- oder Heimbeihilfe (einschließlich Fahrtkostenbeihilfe) mindestens ein Jahr kein Einkommen mehr bezogen wird.
 
 ## Art. 2 § 4
 <!-- {"label":"Art. 2 § 4","id":"NOR40087589","since":"2007-09-01","amended_by":"BGBl. I Nr. 24/2007"} -->
@@ -139,22 +131,6 @@ des Schülers, seiner Eltern und seines Ehegatten.
 - 2. bei Einkünften aus Land- und Forstwirtschaft, für die keine Veranlagung erfolgt, weitere 10 Prozent des Einheitswertes des land- und forstwirtschaftlichen Vermögens,
 - 3. bei Einkünften aus selbständiger Arbeit oder Gewerbebetrieb 10 Prozent dieser Einkünfte.
 
-## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR40136205","since":"2012-09-01"} -->
-
-**Günstiger Schulerfolg**
-§ 8. (1) Der günstige Schulerfolg ist gegeben:
-- 1. für die Schulbeihilfe, wenn der Schüler im Jahreszeugnis über die der besuchten Schulstufe jeweils vorangehende Schulstufe keinen schlechteren Notendurchschnitt in den Pflichtgegenständen als 2,9 hat,
-- 2. für die Heimbeihilfe, wenn der Schüler im Jahreszeugnis über die der besuchten Schulstufe jeweils vorangehende Schulstufe keinen schlechteren Notendurchschnitt in den Pflichtgegenständen als 3,1 hat.
-(2) Beim Besuch von in Semester gegliederten Sonderformen ist der günstige Schulerfolg für das erste Semester gegeben, wenn das Jahreszeugnis über die 8. Schulstufe den Bestimmungen des Abs. 1 entspricht.
-(3) Abweichend von Abs. 1 erfolgt an in Semester gegliederten Sonderformen mit modularer Unterrichtsorganisation der Nachweis des günstigen Schulerfolges durch Zeugnisse über Module und bezieht sich der Notendurchschnitt auf die Module über Pflichtgegenstände.
-(4) An den Schulen für den medizinisch-technischen Fachdienst ist der Nachweis des günstigen Schulerfolges zu erbringen:
-- 1. im ersten Jahr der Ausbildung durch Vorlage eines Jahreszeugnisses über die neunte Schulstufe, das den Bestimmungen des Abs. 1 entspricht;
-- 2. im zweiten bzw. dritten Jahr der Ausbildung durch Vorlage einer Bestätigung der Schulleitung über die jeweils im vorangegangenen Jahr der Ausbildung abgelegten Einzelprüfungen, deren Notendurchschnitt
-  - a) für die Schulbeihilfe nicht schlechter als 2,9,
-  - b) für die Heimbeihilfe nicht schlechter als 3,1 sein darf;
-welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedachtnahme auf die Ausbildungs- und Prüfungsvorschriften durch Verordnung festzulegen.
-
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR40141393","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
 
@@ -167,7 +143,7 @@ welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedac
 (5) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Schulbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Reife- und Diplom-, Diplom- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40136206","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40153548","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Besondere Schulbeihilfe für Schüler höherer Schulen für Berufstätige im Prüfungsstadium**
 § 10. (1) Besondere Schulbeihilfe gebührt Studierenden an höheren Schulen (einschließlich deren Sonderformen) für Berufstätige, die sich zum Zweck der Vorbereitung auf die abschließende Prüfung gegen Entfall der Bezüge beurlauben lassen oder jede Berufstätigkeit nachweislich einstellen, sofern sie sich durch eine zumindest einjährige Berufstätigkeit selbst erhalten haben.
@@ -177,21 +153,22 @@ welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedac
 (3) Die besondere Schulbeihilfe ist auf Antrag in Teilbeträgen zu gewähren, sofern die Prüfungsvorschrift die Ablegung der mündlichen Reifeprüfung in Teilen zu verschiedenen Terminen vorsieht.
 (4) Auf die nach Abs. 1 bis 1b zustehende besondere Schulbeihilfe ist ein für den gleichen Monat allenfalls zustehender Anspruch auf Schulbeihilfe gemäß § 9 anzurechnen.
 (5) Erhält der Schüler eine Leistung auf Grund des Arbeitsmarktförderungsgesetzes oder des Arbeitslosenversicherungsgesetzes 1977, so vermindert sich die besondere Schulbeihilfe um jenen Betrag, der sich durch den Abzug der Hälfte der nach Abs. 1 bis 1b zustehenden besonderen Schulbeihilfe von den Leistungen auf Grund des Arbeitsmarktförderungsgesetzes oder des Arbeitslosenversicherungsgesetzes 1977 für den selben Zeitraum ergibt.
+(6) Erhält der Schüler Waisenpension, so vermindert sich die besondere Schulbeihilfe um die Höhe der Waisenpension, die für denselben Zeitraum bezogen wird.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR40087593","since":"2007-09-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR40153549","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Heimbeihilfe**
-§ 11. (1) Heimbeihilfe gebührt nach Maßgabe dieses Bundesgesetzes für den Besuch einer Polytechnischen Schule oder einer mittleren oder höheren Schule auf der 9. Schulstufe als ordentlicher Schüler sowie für den Besuch einer in § 9 Abs. 1 genannten Schule als ordentlicher Schüler, wenn der Schulbesuch außerhalb des Wohnortes der Eltern erfolgt, weil
+§ 11. (1) Heimbeihilfe gebührt nach Maßgabe dieses Bundesgesetzes für den Besuch einer Polytechnischen Schule, einer Sonderschule oder einer mittleren oder höheren Schule ab der 9. Schulstufe als ordentlicher Schüler sowie für den Besuch einer in § 9 Abs. 1 genannten Schule als ordentlicher Schüler, wenn der Schulbesuch außerhalb des Wohnortes der Eltern erfolgt, weil
 - 1. dieser Wohnort vom Schulort soweit entfernt ist, daß der tägliche Hin- und Rückweg nicht zumutbar ist und die Aufnahme in eine gleichartige öffentliche Schule, bei der der Hin- und Rückweg zumutbar wäre, nicht möglich war, oder
-2.(Anm.: aufgehoben durch BGBl. I Nr. 24/2007)
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 24/2007)
 - 3. sie auf Grund des § 123 des Fortgesetzes 1975 in dem mit einer Forstfachschule verbundenen Schülerheim untergebracht sind oder
 - 4. sie wegen des Besuches einer land- oder forstwirtschaftlichen Schule gesetzlich verpflichtet sind, in einem mit der Schule verbundenen Schülerheim zu wohnen.
 An die Stelle des Wohnortes der Eltern tritt bei Halbwaisen der Wohnort eines Elternteils, bei Vollwaisen der Wohnort sonstiger Unterhaltsverpflichteter und bei Vollwaisen ohne Unterhaltsverpflichteten der eigener gewöhnliche Wohnort.
 (2) Bei der Berechnung der Höhe der Heimbeihilfe ist von einem jährlichen Grundbetrag von 1 380 € auszugehen.
 (3) Der Grundbetrag erhöht oder vermindert sich nach Maßgabe des § 12.
 (4) Heimbeihilfen sind jeweils auf volle Euro zu runden. Beträge von weniger als 50 Cent sind dabei zu vernachlässigen und Beträge von 50 Cent und mehr auf volle Euro aufzurunden.
-(5) (Anm.: aufgehoben durch BGBl. Nr. 640/1994)
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 640/1994)
 (6) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Heimbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Reife- und Diplom-, Diplom- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
 
 ## Art. 2 § 11a
@@ -202,7 +179,7 @@ An die Stelle des Wohnortes der Eltern tritt bei Halbwaisen der Wohnort eines El
 (2) § 11 Abs. 6 findet Anwendung.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40136207","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40153550","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Erhöhung und Verminderung der Grundbeträge für die Schulbeihilfe und die Heimbeihilfe**
 § 12. (1) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen oder vermindern sich nach Maßgabe der Abs. 2 bis 8; steht nur die Schulbeihilfe oder nur die Heimbeihilfe zu, erhöht bzw. vermindert sich der jeweilige Grundbetrag nur um die Hälfte der sich aus den Abs. 2 bis 8 ergebenden Beträge.
@@ -213,9 +190,9 @@ An die Stelle des Wohnortes der Eltern tritt bei Halbwaisen der Wohnort eines El
 - 4. der Schüler verheiratet ist oder in eingetragener Partnerschaft lebt und weder mit einem leiblichen Elternteil (Wahlelternteil) noch mit einem leiblichen Elternteil (Wahlelternteil) seines Ehepartners oder eingetragenen Partners im gemeinsamen Haushalt lebt.
 Zeiten eines Präsenz-, Ausbildungs- oder Zivildienstes sind für die Dauer des Selbsterhaltes gemäß Z 2 und 3 jedenfalls zu berücksichtigen.
 (3) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um insgesamt 1 298 €, sofern es sich beim Schüler um ein erheblich behindertes Kind im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, handelt.
-(4) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um 404 €, wenn der Schüler die für die Beurteilung des günstigen Schulerfolges gemäß § 8 maßgebende Schulstufe unter Anwendung des § 22 Abs. 2 lit. g des Schulunterrichtsgesetzes mit Auszeichnung abgeschlossen hat. Ein ausgezeichneter Schulerfolg in den Schulen für den medizinisch-technischen Fachdienst ist gegeben, wenn die Prüfungsergebnisse im jeweils vorangegangenen Jahr der Ausbildung im Sinne der Vorschriften über die Leistungsbeurteilung für eine Schulstufe mit ,ausgezeichnet` zu bewerten sind.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 154/2013)
 (5) Die Grundbeträge für die Schul- und Heimbeihilfe vermindern sich um
-- 1. die gemäß Abs. 6 zu errechnende zumutbare Unterhaltsleistung der leiblichen Eltern (Wahleltern), sofern nicht Abs. 2 Z 2 oder 3 anzuwenden ist;
+- 1. die gemäß Abs. 6 zu errechnende zumutbare Unterhaltsleistung der leiblichen Eltern (Wahleltern), sofern nicht Abs. 2 Z 2, 3 oder 4 anzuwenden ist;
 - 2. die 2 090 € übersteigende Hälfte
   - a) der Bemessungsgrundlage für ein eigenes Einkommen (einschließlich Waisenpension) des Schülers und/oder
   - b) der auf Grund eines Exekutionstitels gemäß Abs. 7 bestimmten Unterhaltsleistung oder der tatsächlichen Unterhaltsleistung unter Bedachtnahme auf Unterhaltsvorschüsse, die der Schüler erlangt hat oder erlangen könnte (§§ 3 ff. des Unterhaltsvorschußgesetzes, BGBl. Nr. 250/1976);
@@ -229,7 +206,7 @@ Zeiten eines Präsenz-, Ausbildungs- oder Zivildienstes sind für die Dauer des 
 der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 des einen Elternteiles (Wahlelternteiles) vermindert das Einkommen des anderen Elternteiles (Wahlelternteiles) nicht. Leben die leiblichen Eltern (Wahleltern) jedoch nicht in Wohngemeinschaft, so beträgt die zumutbare Unterhaltsleistung die Summe der zunächst von jedem Eltern(Wahleltern)teil getrennt zu berechnenden Unterhaltsleistungen; diese Bestimmung findet keine Anwendung, wenn die Voraussetzungen des Abs. 7 zutreffen.
 (7) Sofern die leiblichen Eltern (Wahleltern) nicht in Wohngemeinschaft leben und ein Elternteil (Wahlelternteil) auf Grund eines Exekutionstitels gegenüber dem Schüler zur Unterhaltsleistung verpflichtet ist, entfällt auf Antrag die Berücksichtigung seines Einkommens gemäß Abs. 6 und ist bezüglich dieser Unterhaltsleistung Abs. 5 Z 2 anzuwenden. Einer Unterhaltsleistung im Sinne des ersten Satzes sind ein Vorschuss auf Grund des Unterhaltsvorschussgesetzes sowie ein Antrag auf Festsetzung der Unterhaltsleistung gleich zu halten.
 (8) Als zumutbare Unterhaltsleistung des Ehegatten oder des eingetragenen Partners sind 30 Prozent des 4 263 übersteigenden Teiles der Bemessungsgrundlage anzusehen.
-(9) Als jeweilige Bemessungsgrundlage ist das Einkommen der leiblichen Eltern (Wahleltern) des Schülers, sowie des Ehegatten oder eingetragenen Partners des Schülers gemäß §§ 4 bis 6 abzüglich nachstehender Absetzbeträge für die folgenden Personen, für die entweder der Schüler, einer seiner leiblichen Elternteile (Wahlelternteile) oder sein Ehegatte oder eingetragener Partner kraft Gesetzes Unterhalt leistet, anzusehen:
+(9) Als jeweilige Bemessungsgrundlage ist das Einkommen des Schülers, der leiblichen Eltern (Wahleltern) des Schülers, sowie des Ehegatten oder eingetragenen Partners des Schülers gemäß §§ 4 bis 6 abzüglich nachstehender Absetzbeträge für die folgenden Personen, für die entweder der Schüler, einer seiner leiblichen Elternteile (Wahlelternteile) oder sein Ehegatte oder eingetragener Partner kraft Gesetzes Unterhalt leistet, anzusehen:
 - 1. für jede noch nicht schulpflichtige Person 2 442 €;
 - 2. für jede schulpflichtige Person bis einschließlich zur
 - 8. Schulstufe 2 984 €;
@@ -243,7 +220,7 @@ Die Absetzbeträge vermindern sich um das 1 447 € übersteigende Einkommen die
   - b) wenn nur bei einem Elternteil Einkünfte im Sinne der lit. a herangezogen werden, bei diesem 2 550 €;
 - 2. beim Schüler, seinen Eltern und seinem Ehegatten oder eingetragenen Partner, sofern ausschließlich Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 und steuerfreie Bezüge gemäß § 5 Z 1 und 3 zur Berechnung herangezogen werden, jeweils weitere 1 631 €.
 Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 nicht überschreiten.
-(11) (Anm.: aufgehoben durch BGBl. Nr. 640/1994)
+(Anm.: Abs. 11 aufgehoben durch BGBl. Nr. 640/1994)
 
 ## Art. 2 § 13
 <!-- {"label":"Art. 2 § 13","id":"NOR40141394","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
@@ -256,45 +233,70 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 - 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12128498","since":"1999-04-10","amended_by":"BGBl. I Nr. 54/1999"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40153552","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Anträge**
 § 14. (1) Anträge auf Gewährung von Beihilfen können jederzeit eingebracht werden. Die Fahrtkostenbeihilfe gemäß § 11a bedarf keines besonderen Antrages.
 (2) Sofern der Schüler minderjährig ist, sind die Anträge von den Erziehungsberechtigten einzubringen.
-(3) Die Anträge sind zusammen mit den vorgeschriebenen Nachweisen der Bedürftigkeit bei der in erster Instanz zuständigen Behörde einzubringen.
+(3) Die Anträge sind zusammen mit den vorgeschriebenen Nachweisen bei der in erster Instanz zuständigen Behörde einzubringen, sofern diese Nachweise nicht von der Schülerbeihilfenbehörde automationsunterstützt eingeholt werden.
 (4) Unvollständige Anträge sind zur Ergänzung zurückzustellen; bis zum Ablauf des Unterrichtsjahres nicht ergänzte Anträge gelten als zurückgezogen.
 (5) Für den Antrag und die Nachweise der Bedürftigkeit sind die von den zuständigen Bundesministerien aufzulegenden Formblätter zu verwenden. Sofern das elterliche Einkommen maßgebend ist und der Antrag nicht von einem Elternteil (Wahlelternteil) gestellt wird, sind die Angaben der Familien- und Einkommensverhältnisse von einem Elternteil (Wahlelternteil) zu unterfertigen.
-(6) Die Erfüllung der Voraussetzungen des § 2 Abs. 1 Z 3 und Abs. 2 sowie der §§ 8 und 12 Abs. 4 ist von der Leitung der Schule, die der Schüler besucht, auf dem Antrag zu bestätigen.
+(6) Anträge auf Schülerbeihilfe können auch im elektronischen Verfahren eingebracht werden. Der für die Schülerbeihilfe zuständige Bundesminister hat den Beginn und die Durchführung dieser Form der Antragstellung nach Maßgabe der technischen und organisatorischen Möglichkeiten und die Verwendung sicherer elektronischer Signaturen nach dem Signaturgesetz, BGBl. I Nr. 190/1999, durch Verordnung zu bestimmen.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40043484","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40153553","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Nachweis der Bedürftigkeit**
 § 15. (1) Personen, deren Einkommen zur Ermittlung der Bedürftigkeit nachzuweisen ist, haben dem Antragsteller die erforderlichen Nachweise an die Hand zu geben oder auf Verlangen der Behörde die für den Anspruch auf Beihilfen bedeutsamen Umstände offenzulagen. Die Träger der Sozialversicherung haben über Ersuchen der im § 13 angeführten Behörden die Versicherungsverhältnisse und deren Dauer sowie die Arbeitgeber von Personen, deren Einkommen zur Ermittlung der Bedürftigkeit nachzuweisen ist, bekannt zu geben, sofern der Betroffene gegenüber der im § 13 angeführten Behörden seine Zustimmung zu dieser Vorgangsweise schriftlich erklärt hat.
 (2) Arbeitgeber, bezugsliquidierende und sonstige Stellen, die Beträge im Sinne der §§ 4 und 5 anweisen, haben alle Angaben, die zur Feststellung der Bedürftigkeit notwendig sind, binnen vier Wochen mitzuteilen.
 (3) Die Verpflichtungen gemäß Abs. 1 und 2 können durch Verhängung von Zwangsstrafen erzwungen werden.
 (4) Offenlegungen, Meldungen und Nachweise nach diesem Bundesgesetz müssen vollständig und wahrheitsgetreu erfolgen.
-(5) Die Abgabenbehörden haben für Personen, deren Einkommen zur Beurteilung der Bedürftigkeit im Sinne des § 3 heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten den in § 13 angeführten Behörden bekannt zu geben, sofern
-- 1. dies vom Beihilfenwerber beantragt wird und die betroffenen Personen der Datenübermittlung ausdrücklich schriftlich zustimmen oder
-- 2. der Beihilfenwerber oder die in Abs. 1 genannten Personen ihrer Mitwirkungsverpflichtung im Verfahren vor der Beihilfenbehörde erster Instanz nicht oder nicht ausreichend nachgekommen sind und die gemäß § 13 zuständige Behörde dies beantragt.
-Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung gilt für die in § 13 angeführten Behörden sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf solche Daten, die aus vorgelegten Abgabenbescheiden ersichtlich sind.
+(5) Die Abgabenbehörden haben für Personen, deren Einkommen zur Beurteilung der Bedürftigkeit im Sinne des § 3 heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten den in § 13 angeführten Behörden bekanntzugeben, sofern der Beihilfenwerber oder die in Abs. 1 genannten Personen ihrer Mitwirkungsverpflichtung im Verfahren vor der Beihilfenbehörde nicht oder nicht ausreichend nachgekommen sind und die gemäß § 13 zuständige Behörde dies beantragt. Die abgabenrechtliche Geheimhaltungspflicht des § 48 der Bundesabgabenordnung, BGBl. Nr. 194/1961 i.d.g.F., gilt sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf solche Daten, die aus vorgelegten Abgabenbescheiden ersichtlich sind.
+(6) Im Verfahren zu Gewährung von Beihilfen nach diesem Bundesgesetz sind die Beihilfenbehörden berechtigt, die hierfür notwendigen personenbezogenen Daten der Personen, deren Einkommen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen ist, automationsunterstützt zu verarbeiten. Das sind folgende Daten:
+- 1. Name, Titel, Anschrift und Telefonnummer,
+- 2. Geburtsdatum und Versicherungsnummer gemäß § 31 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955 i.d.g.F.,
+- 3. Staatsbürgerschaft,
+- 4. Familienstand und Geschlecht,
+- 5. Beruf bzw. Tätigkeit,
+- 6. Dauer der Versicherungsverhältnisse,
+- 7. Name und Anschrift des Dienstgebers,
+- 8. die für die Ermittlung der Schülerbeihilfe erforderlichen Daten des Einkommens im Sinne des § 4 Abs. 1,
+- 9. Schulbesuchsnachweise des Beihilfenwerbers,
+- 10. Bankdaten des Beihilfenwerbers bzw. seines Vertreters,
+- 11. Gewährung von Familienbeihilfe,
+- 12. Höhe und Bezugsdauer der Studienbeihilfe,
+- 13. Höhe und Bezugsdauer von Krankengeld,
+- 14. Höhe und Bezugsdauer von Wochengeld.
+(7) Die folgenden Einrichtungen haben den Schülerbeihilfenbehörden auf Anfrage die zur Überprüfung der Anspruchsvoraussetzungen notwendigen und in ihrem Bereich verfügbaren in Abs. 6 aufgezählten Daten, wenn möglich im automationsunterstützten Datenverkehr zu übermitteln:
+- 1. die Abgabenbehörden des Bundes,
+- 2. die Träger der Sozialversicherung,
+- 3. das Arbeitsmarktservice,
+- 4. das Bundesamt für Soziales und Behindertenwesen,
+- 5. das Bundesrechenzentrum,
+- 6. das zentrale Melderegister,
+- 7. die Studienbeihilfenbehörde.
+(8) Die vom Antragsteller besuchten Schulen haben der Schülerbeihilfenbehörde auf Anfrage die zur Überprüfung der Anspruchsvoraussetzungen notwendigen und in ihrem Bereich verfügbaren Daten über Schulbesuch und Abschlüsse, wenn möglich im automationsunterstützten Datenverkehr zu übermitteln.
+(9) Die Beschreibung der Daten, der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 7 und 8 sind vom für die Schülerbeihilfe zuständigen Bundesminister nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
+(10) Den Schülerbeihilfenbehörden sind Verknüpfungen der nach Abs. 6 bis 8 ermittelten Daten gestattet.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40136208","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40153555","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Besondere Verfahrensvorschriften**
 § 16. (1) Die Beihilfen gemäß §§ 9 und 11 sind jeweils für ein Schuljahr, an in Semester gegliederten Sonderformen für ein Halbjahr, zu gewähren. Bei den Schulen für den medizinisch-technischen Fachdienst gilt ein Jahr der Ausbildung als Schuljahr.
 (2) Die Anwendung des § 57 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 ist auch ohne Vorliegen der dort angeführten Voraussetzungen auf Verfahren auf Grund dieses Bundesgesetzes zulässig.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 75/2001)
+(3) Unrichtigkeiten in Bescheiden, die durch die unrichtige oder unvollständige Übermittlung von Daten gemäß § 15 Abs. 6 bewirkt wurden, kann die Schülerbeihilfenbehörde jederzeit von Amts wegen berichtigen.
 (4) Berufungen gegen Bescheide, in denen das Erlöschen und das Sinken des Anspruches auf Beihilfe bei geänderter Bedürftigkeit festgestellt wird, haben keine aufschiebende Wirkung.
 (5) Wird der Bezug einer Beihilfe erschlichen, so ist der Bescheid, mit dem sie zuerkannt wird, nichtig.
 (6) über Anträge in Schülerbeihilfenangelegenheiten ist ohne unnötigen Aufschub, spätestens aber binnen drei Monaten, zu entscheiden.
+(7) (Anm.: Tritt mit 1.1.2014 in Kraft.)
+(8) Die Schülerbeihilfenbehörde hat sich beim schriftlichen Verkehr mit den Schülern bzw. Studierenden nach Möglichkeit moderner Kommunikationstechnologien, insbesondere der automationsunterstützten Datenübertragung zu bedienen.
 
 ## Art. 2 § 17
-<!-- {"label":"Art. 2 § 17","id":"NOR40113330","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Art. 2 § 17","id":"NOR40153556","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Ansuchen um Erhöhung von Beihilfen**
-§ 17. (1) Tritt während des Schuljahres, für das um die Schulbeihilfe bzw. Heimbeihilfe angesucht worden ist, durch den Tod, eine schwere Erkrankung, die Pensionierung (Berentung) eines leiblichen Elternteiles (Wahlelternteiles) oder des Ehepartners oder eingetragenen Partners des Schülers, wegen Krankheit, Unfall oder Erreichung der Altersgrenze oder durch Arbeitslosigkeit oder ein gleich schweres, von außen kommendes Ereignis, ferner wegen Aufgabe oder Einschränkung der Berufstätigkeit durch den Schüler eine wesentliche Verminderung des Einkommens ein, kann die Erhöhung der Beihilfe beantragt werden. Für derartige Ansuchen sind § 3 Abs. 3 und 4 sowie die §§ 14 bis 16 sinngemäß anzuwenden.
+§ 17. (1) Tritt während des Schuljahres, für das um die Schulbeihilfe bzw. Heimbeihilfe angesucht worden ist, durch den Tod, eine schwere Erkrankung, die Pensionierung (Berentung) eines leiblichen Elternteiles (Wahlelternteiles) oder des Ehepartners oder eingetragenen Partners des Schülers, wegen Krankheit, Unfall oder Erreichung der Altersgrenze oder durch Arbeitslosigkeit oder ein gleich schweres, von außen kommendes Ereignis, ferner wegen Aufgabe oder Einschränkung der Berufstätigkeit durch den Schüler eine wesentliche Verminderung des Einkommens ein, kann die Erhöhung der Beihilfe beantragt werden. Für derartige Ansuchen sind § 3 Abs. 3 und 4 sowie die §§ 14 bis 16 sinngemäß anzuwenden. Unter diesen Voraussetzungen kann auch nach Erhalt eines mangels Bedürftigkeit abweisenden Bescheides ein Antrag auf Zuerkennung einer Beihilfe ab dem Zeitpunkt eines oben genannten Ereignisses gestellt werden.
 (2) Im Falle eines Anspruches auf Erhöhung der Beihilfe gebührt je ein zehntel der erhöhten Beihilfe für jeden auf den Eintritt des maßgeblichen Ereignisses folgenden Monat, wobei Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen sind. Für den betreffenden Zeitraum bereits gewährte Beihilfen gleicher Art sind anzurechnen.
 
 ## Art. 2 § 18
