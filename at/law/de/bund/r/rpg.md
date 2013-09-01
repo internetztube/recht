@@ -57,26 +57,35 @@ language_status: "official"
 (4) Wünschen des Rechtspraktikanten zu der vom Präsidenten des Oberlandesgerichtes und vom Vorsteher des Gerichtes zu treffenden Auswahl soll nach Maßgabe der Erfordernisse der Ausbildung und der dienstlichen Interessen tunlichst entsprochen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40124625","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40152217","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 **Gestaltung der Ausbildung**
-§ 6. (1) Die Ausbildung ist so zu gestalten, daß der Rechtspraktikant durch Mithilfe an der Bearbeitung der bei Gericht vorkommenden Angelegenheiten der Rechtspflege einen möglichst umfassenden Einblick in die richterliche Tätigkeit sowie in die Aufgaben der Geschäftsstelle erhält und die sonstigen gerichtlichen Einrichtungen kennenlernt. Er ist soviel wie möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit heranzuziehen. Er ist - soweit dies mit dem Zweck der Ausbildung vereinbar ist - auch als Schriftführer einzusetzen. Die Verwendung als Schriftführer hat grundsätzlich nicht im bloßen Schreiben nach Ansage zu bestehen.
+§ 6. (1) Die Ausbildung ist so zu gestalten, daß der Rechtspraktikant durch Mithilfe an der Bearbeitung der bei Gericht vorkommenden Angelegenheiten der Rechtspflege einen möglichst umfassenden Einblick in die richterliche Tätigkeit sowie in die Aufgaben der Geschäftsstelle erhält und die sonstigen gerichtlichen Einrichtungen kennenlernt. Er ist soviel wie möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit heranzuziehen. Er ist – soweit dies mit dem Zweck der Ausbildung vereinbar ist – auch als Schriftführer einzusetzen. Die Verwendung als Schriftführer hat grundsätzlich nicht im bloßen Schreiben nach Ansage zu bestehen.
 (2) Nach Absolvierung der Gerichtspraxis in jenem Ausmaß, in dem die Gerichtspraxis als Berufs-, Ernennungs- oder Eintragungserfordernis vorgesehen ist (§ 2 Abs. 1), gilt § 10 Abs. 1 RStDG sinngemäß.
-(3) Rechtspraktikanten können nach einer fünfmonatigen Ausbildung bei Gericht oder einer Staatsanwaltschaft unter sinngemäßer Anwendung dieses Bundesgesetzes auch beim Oberlandesgericht, bei einer Justizanstalt oder beim Bundesministerium für Justiz ausgebildet werden.
+(3) Rechtspraktikantinnen und Rechtspraktikanten können nach einer fünfmonatigen Ausbildung bei einem Bezirks- und Landesgericht (bzw. bei einer Staatsanwaltschaft) unter sinngemäßer Anwendung dieses Bundesgesetzes auch
+- 1. bei einem Oberlandesgericht,
+- 2. bei einer Oberstaatsanwaltschaft,
+- 3. beim Obersten Gerichtshof, wie insbesondere im Evidenzbüro,
+- 4. bei der Generalprokuratur,
+- 5. in einer Justizanstalt,
+- 6. in der Vollzugsdirektion und
+- 7. im Bundesministerium für Justiz
+ausgebildet werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40124626","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40152218","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 **Übungskurse**
-§ 7. (1) Rechtspraktikanten, die die Aufnahme in den richterlichen Vorbereitungsdienst anstreben (Aufnahmewerber), haben an den für Richteramtsanwärter eingerichteten Übungskursen (§ 14 RStDG) teilzunehmen. Nach Maßgabe der personellen und räumlichen Voraussetzungen können für Aufnahmewerber auch eigene Übungskurse eingerichtet werden.
-(2) Den Rechtspraktikanten, die die Aufnahme in den richterlichen Vorbereitungsdienst nicht anstreben, steht es frei, an den für Aufnahmewerber eingerichteten Übungskursen teilzunehmen.
+§ 7. Rechtspraktikantinnen und Rechtspraktikanten haben – nach Maßgabe der organisatorischen, personellen und räumlichen Möglichkeiten – an den für Richteramtsanwärterinnen und Richteramtsanwärter eingerichteten Übungskursen (§ 14 RStDG) oder an für Rechtspraktikantinnen und Rechtspraktikanten eingerichteten eigenen Übungskursen teilzunehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40106149","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40152219","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 **Ausbildungsausweis und Beurteilung**
-§ 8. (1) Für den Rechtspraktikanten, der die Aufnahme in den richterlichen Vorbereitungsdienst nicht anstrebt, ist ein Ausbildungsausweis zu führen, in dem jeweils nach Ablauf einer Zuweisung das Gericht, der Ausbildungszeitraum, die Geschäftssparten und der mit der Ausbildung betraute Richter sowie die von diesem festgesetzte Gesamtnote einzutragen sind. Die Gesamtnote ist in sinngemäßer Anwendung des § 54 Abs. 3 RStDG festzusetzen und dem Rechtspraktikanten auf dessen Ersuchen mündlich mitzuteilen. Nach Beendigung der Gerichtspraxis ist der Ausbildungsausweis vom Präsidenten des Oberlandesgerichtes aufzubewahren.
-(2) Bei Aufnahmewerbern ist § 12 Abs. 1 und 2 RStDG sinngemäß anzuwenden.
+§ 8. (1) Für Rechtspraktikantinnen und Rechtspraktikanten ist ein Ausbildungsausweis zu führen, in dem jeweils nach Ablauf einer Zuweisung das Gericht bzw. die Staatsanwaltschaft, der Ausbildungszeitraum, die Geschäftssparten und die oder der mit der Ausbildung betraute Richterin oder Richter bzw. die oder der mit der Ausbildung betraute Staatsanwältin oder Staatsanwalt sowie die von dieser oder diesem abgegebene Beurteilung anzuführen sind.
+(2) Die Beurteilung der jeweils erbrachten Leistungen hat unter sinngemäßer Anwendung der Bestimmungen der §§ 12 Abs. 1 und 2 sowie 54 Abs. 3 RStDG zu erfolgen.
+(3) Bei Rechtspraktikantinnen und Rechtspraktikanten, die eine Aufnahme in den richterlichen Vorbereitungsdienst nicht anstreben, kann sich die Begründung der Beurteilung auf eine komprimierte Beschreibung und zusammenfassende Darstellung der Erwägungen beschränken.
+(4) Nach Beendigung der Gerichtspraxis ist der Ausbildungsausweis von der Präsidentin bzw. vom Präsidenten des Oberlandesgerichts aufzubewahren.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40124627","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -112,12 +121,12 @@ language_status: "official"
 (5) Tritt nachträglich ein Umstand ein oder kommt hervor, auf Grund dessen der Rechtspraktikant nicht zur Gerichtspraxis zugelassen worden wäre, ist mit einer Ausschließung vorzugehen; Abs. 4 ist sinngemäß anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12034238","since":"1988-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40152220","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 **Freistellung**
-§ 13. (1) Für ein Ausbildungsjahr hat der Rechtspraktikant Anspruch auf Freistellung im Ausmaß von 25 Arbeitstagen. Der Verbrauch des Freistellungsanspruches ist jedoch in den ersten sechs Monaten eines Ausbildungsjahres auf zwei Arbeitstage für jeden in der Gerichtspraxis zurückgelegten Kalendermonat beschränkt.
-(2) Die Freistellung hat unter Bedachtnahme auf die Erfordernisse der Ausbildung durch den Vorsteher des Gerichtes, dem der Rechtspraktikant zur Ausbildung zugewiesen ist, im Einvernehmen mit dem Rechtspraktikanten zu erfolgen. Kommt ein Einvernehmen nicht zustande, entscheidet über die Freistellung der Präsident des Oberlandesgerichtes.
-(3) Aus wichtigen persönlichen Gründen kann dem Rechtspraktikanten vom Vorsteher des Gerichtes über das im Abs. 1 angeführte Ausmaß hinaus eine dem Anlaß angemessene Freistellung bis zu drei Arbeitstagen im Ausbildungsjahr gewährt werden.
+§ 13. (1) Bezogen auf ein Ausbildungsjahr hat die Rechtspraktikantin oder der Rechtspraktikant Anspruch auf Freistellung im Ausmaß von 25 Arbeitstagen. Der Verbrauch des Freistellungsanspruches ist jedoch in den ersten drei Monaten der Gerichtspraxis auf zwei Arbeitstage für jeden in der Gerichtspraxis zurückgelegten Kalendermonat beschränkt.
+(2) Die Freistellung hat unter Bedachtnahme auf die Erfordernisse der Ausbildung durch die Leitung der jeweiligen Dienststelle, dem die Rechtspraktikantin oder der Rechtspraktikant zur Ausbildung zugewiesen ist, im Einvernehmen mit der Rechtspraktikantin oder dem Rechtspraktikanten zu erfolgen. Kommt ein Einvernehmen nicht zustande, entscheidet über die Freistellung die Präsidentin oder der Präsident des Oberlandesgerichts.
+(3) Aus wichtigen persönlichen Gründen kann der Rechtspraktikantin oder dem Rechtspraktikanten von der Leitung der jeweiligen Dienststelle über das im Abs. 1 angeführte Ausmaß hinaus eine dem Anlass angemessene Freistellung bis zu drei Arbeitstagen im Ausbildungsjahr gewährt werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12039977","since":"1997-06-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -128,10 +137,10 @@ language_status: "official"
 (3) Ist eine Gerichtspraxis 27 Monate unterbrochen, so gilt sie als beendet.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12034240","since":"1988-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40152221","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 **Unterbrechung durch Zeitablauf**
-§ 15. Ist ein Rechtspraktikant aus anderen Gründen als wegen Freistellung in einem Ausbildungsjahr länger als zwölf Arbeitstage von der Gerichtspraxis abwesend, so gilt seine Gerichtspraxis als unterbrochen.
+§ 15. Ist eine Rechtspraktikantin oder ein Rechtspraktikant aus anderen Gründen als wegen Freistellung insgesamt länger als zwölf Arbeitstage von der Gerichtspraxis abwesend, so gilt ihre oder seine Gerichtspraxis als unterbrochen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12034241","since":"1988-01-01"} -->
@@ -215,10 +224,11 @@ language_status: "official"
 § 25. Personen, die an einer ausländischen Hochschule ein rechtswissenschaftliches Studium erfolgreich abgeschlossen haben und der deutschen Sprache so weit mächtig sind, daß sie dem Gang einer Gerichtsverhandlung zu folgen vermögen, können nach Maßgabe der budgetären, personellen und räumlichen Möglichkeiten zur Gerichtspraxis zugelassen werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12034251","since":"1988-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40152222","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 **Amtsbestätigung**
-§ 26. Der Rechtspraktikant hat Anspruch auf eine Amtsbestätigung über die in der Gerichtspraxis zurückgelegten Zeiten. Diese Amtsbestätigung ist nur auf Antrag auszustellen.
+§ 26. (1) Die Rechtspraktikantin oder der Rechtspraktikant hat Anspruch auf eine Amtsbestätigung über die Gerichtspraxis. Die Amtsbestätigung ist nur auf Antrag auszustellen.
+(2) In der Amtsbestätigung ist der wesentliche Inhalt des Ausbildungsausweises und der jeweiligen Beurteilungen hinsichtlich der absolvierten Ausbildungsstationen (§ 8) darzustellen.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR40034564","since":"2002-09-01"} -->
