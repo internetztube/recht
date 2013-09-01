@@ -135,15 +135,26 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40124754","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40148899","since":"2013-09-01","amended_by":"BGBl. I Nr. 60/2013"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Ab 1. Jänner 2003 beträgt die Familienbeihilfe für jedes Kind monatlich 105,4 €; sie erhöht sich für jedes Kind ab Beginn des Kalendermonats, in dem dieses das 3. Lebensjahr vollendet, um monatlich 7,3 €; sie erhöht sich weiters für jedes Kind ab Beginn des Kalendermonats, in dem dieses das 10. Lebensjahr vollendet, um monatlich 18,2 €; sie erhöht sich weiters ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 21,8 €. Diese Beträge gelten für eine Vollwaise (§ 6) entsprechend.
-(3) Ab 1. Jänner 2008 erhöht sich der monatliche Gesamtbetrag an Familienbeihilfe
-- a) für zwei Kinder um 12,8 €,
-- b) für drei Kinder um 47,8 €,
-- c) für vier Kinder um 97,8 €, und
-- d) für jedes weitere Kind um 50 €.
+(3) Ab 1. September 2013 erhöht sich die Familienbeihilfe monatlich für jedes Kind, wenn sie
+  - a) für zwei Kinder gewährt wird, um 6,4 € für jedes Kind,
+  - b) für drei Kinder gewährt wird, um 15,94 € für jedes Kind,
+  - c) für vier Kinder gewährt wird, um 24,45 € für jedes Kind,
+  - d) für fünf Kinder gewährt wird, um 29,56 € für jedes Kind,
+  - e) für sechs Kinder gewährt wird, um 32,97 € für jedes Kind,
+  - f) für sieben Kinder gewährt wird, um 35,4 € für jedes Kind,
+  - g) für acht Kinder gewährt wird, um 37,23 € für jedes Kind,
+  - h) für neun Kinder gewährt wird, um 38,65 € für jedes Kind,
+  - i) für zehn Kinder gewährt wird, um 39,78 € für jedes Kind,
+  - j) für elf Kinder gewährt wird, um 40,71 € für jedes Kind,
+  - k) für zwölf Kinder gewährt wird, um 41,49 € für jedes Kind,
+  - l) für dreizehn Kinder gewährt wird, um 42,14 € für jedes Kind,
+  - m) für vierzehn Kinder gewährt wird, um 42,7 € für jedes Kind,
+  - n) für fünfzehn Kinder gewährt wird, um 43,19 € für jedes Kind und
+  - o) für sechzehn und mehr Kinder gewährt wird, um 50 € für jedes Kind.
 (4) Ab 1. Jänner 2003 erhöht sich die Familienbeihilfe für jedes Kind, das erheblich behindert ist, monatlich um 138,3 €.
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind § 14 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung, und die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend nähere Bestimmungen über die Feststellung des Grades der Behinderung (Einschätzungsverordnung) vom 18. August 2010, BGBl. II Nr. 261/2010, in der jeweils geltenden Fassung anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung des Bundesamtes für Soziales und Behindertenwesen auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die diesbezüglichen Kosten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
@@ -206,6 +217,14 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 <!-- {"label":"§ 13","id":"NOR12111645","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 13. Über Anträge auf Gewährung der Familienbeihilfe hat das nach dem Wohnsitz oder dem gewöhnlichen Aufenthalt der antragstellenden Person zuständige Finanzamt zu entscheiden. Insoweit einem Antrag nicht oder nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40148906","since":"2013-09-01","amended_by":"BGBl. I Nr. 60/2013"} -->
+
+§ 14. (1) Ein volljähriges Kind, für das Anspruch auf die Familienbeihilfe besteht, kann beim zuständigen Finanzamt beantragen, dass die Überweisung der Familienbeihilfe auf sein Girokonto erfolgt. Der Antrag kann sich nur auf Zeiträume beziehen, für die noch keine Familienbeihilfe ausgezahlt wurde.
+(2) Eine Überweisung nach Abs. 1 bedarf der Zustimmung der Person, die Anspruch auf die Familienbeihilfe hat. Diese Zustimmung kann jederzeit widerrufen werden, allerdings nur für Zeiträume, für die noch keine Familienbeihilfe ausgezahlt wurde.
+(3) Es kann auch die Person, die Anspruch auf die Familienbeihilfe für ein Kind hat, beantragen, dass die Überweisung der Familienbeihilfe auf ein Girokonto dieses Kindes erfolgt. Der Antrag kann sich nur auf Zeiträume beziehen, für die noch keine Familienbeihilfe ausgezahlt wurde. Dieser Antrag kann jederzeit widerrufen werden, allerdings nur für Zeiträume, für die noch keine Familienbeihilfe ausgezahlt wurde.
+(4) Der Betrag an Familienbeihilfe für ein Kind, der nach Abs. 1 oder 3 zur Überweisung gelangt, richtet sich nach § 8 Abs. 2 bis 4.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12111646","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
