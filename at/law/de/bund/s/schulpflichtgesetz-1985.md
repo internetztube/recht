@@ -186,40 +186,49 @@ language_status: "official"
 § 18. Schüler der Volksschuloberstufe, der Hauptschule und der Neuen Mittelschule, die im 8. Jahr der allgemeinen Schulpflicht eine oder mehrere Stufen der besuchten Schule nicht erfolgreich abgeschlossen haben, sind berechtigt, im 9. und in einem freiwilligen 10. Schuljahr die besuchte Schule weiter zu besuchen oder die Polytechnische Schule zu besuchen. Gleiches gilt für Kinder mit sonderpädagogischem Förderbedarf, die gemäß § 8a Abs. 1 eine allgemeine Pflichtschule besuchen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40042684","since":"2009-01-01","amended_by":"BGBl. I Nr. 57/2003"} -->
+<!-- {"label":"§ 20","id":"NOR40150702","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
 
-**ABSCHNITT II**
-**Berufsschulpflicht**
+**Abschnitt II**
+**Berufsschulpflicht, Besuch der Berufsschule**
 **Personenkreis**
-§ 20. (1) Für alle Lehrlinge im Sinne des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, sowie für Personen, die in einem Lehrberuf in besonderen selbständigen Ausbildungseinrichtungen gemäß § 30 des Berufsausbildungsgesetzes ausgebildet werden, besteht Berufsschulpflicht nach Maßgabe dieses Abschnittes.
-(2) (Anm.: tritt mit Ablauf des 31. Dezember 2008 außer Kraft)
+§ 20. (1) Berufsschulpflicht besteht nach Maßgabe dieses Abschnittes für
+- 1. alle Lehrlinge im Sinne des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969,
+- 2. Personen, die in einem Lehrberuf in einer überbetrieblichen integrativen Berufsausbildung gemäß § 8c des Berufsausbildungsgesetzes hinsichtlich einer Ausbildung gemäß § 8b Abs. 1 des Berufsausbildungsgesetzes ausgebildet werden, und
+- 3. Personen, die in einem Lehrberuf in einer überbetrieblichen Lehrausbildung gemäß § 30 oder § 30b des Berufsausbildungsgesetzes ausgebildet werden.
+(2) Für
+- 1. Personen in Ausbildungsverhältnissen gemäß § 8b Abs. 2 des Berufsausbildungsgesetzes, und
+- 2. Personen, die in einem Lehrberuf in einer überbetrieblichen integrativen Berufsausbildung gemäß § 8c des Berufsausbildungsgesetzes hinsichtlich einer Ausbildung gemäß § 8b Abs. 2 des Berufsausbildungsgesetzes ausgebildet werden,
+besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in Verbindung mit § 8b des Berufsausbildungsgesetzes die Pflicht bzw. das Recht zum Besuch der Berufsschule.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12121427","since":"1987-05-01","amended_by":"BGBl. Nr. 161/1987"} -->
+<!-- {"label":"§ 21","id":"NOR40150703","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
 
-**Dauer der Berufsschulpflicht**
-§ 21. (1) Die Berufsschulpflicht beginnt mit dem Eintritt in ein Lehrverhältnis oder in ein Ausbildungsverhältnis gemäß § 30 des Berufsausbildungsgesetzes und dauert bis zu dessen Ende, längstens aber bis zum erfolgreichen Abschluß der letzten lehrplanmäßig vorgesehenen Schulstufe der in Betracht kommenden Berufsschule.
-(2) Berufsschüler, deren Lehrverhältnis oder Ausbildungsverhältnis gemäß § 30 des Berufsausbildungsgesetzes während eines Schuljahres geendet hat, sind berechtigt, bis zum Ende dieses Schuljahres die Berufsschule zu besuchen, sofern sie nicht die letzte lehrplanmäßig vorgesehene Schulstufe erfolgreich abgeschlossen haben. Ferner sind Berufsschüler, die die Zurücklegung von mindestens der Hälfte der für den Lehrberuf festgesetzten Lehrzeit nachweisen und glaubhaft machen, daß sie einen Lehrvertrag für die auf die für den Lehrberuf festgesetzte Dauer der Lehrzeit nicht abschließen können, berechtigt, die Berufsschule während jener Zeit zu besuchen, während der sie bei einem aufrechten Lehrverhältnis zum Berufsschulbesuch verpflichtet oder im Sinne des ersten Satzes berechtigt wären. (BGBl. Nr. 322/1985, Art. I Z 12)
+**Dauer der Berufsschulpflicht bzw. des Berufsschulbesuches**
+§ 21. (1) Die Berufsschulpflicht beginnt hinsichtlich der von § 20 Abs. 1 umfassten Personen sowie hinsichtlich der von § 20 Abs. 2 umfassten Personen im Falle der Festlegung der Berufsschulpflicht mit dem Eintritt in ein Lehrverhältnis oder in ein Ausbildungsverhältnis und dauert bis zu dessen Ende, längstens aber bis zum erfolgreichen Abschluss der letzten lehrplanmäßig vorgesehenen Schulstufe der in Betracht kommenden Berufsschule.
+(2) Das Recht zum Besuch der Berufsschule beginnt hinsichtlich der von § 20 Abs. 2 umfassten Personen im Falle der Festlegung des Rechts zum Besuch der Berufsschule mit dem Eintritt in ein entsprechendes Ausbildungsverhältnis und dauert bis zu dessen Ende, längstens aber bis zum erfolgreichen Abschluss der letzten lehrplanmäßig vorgesehenen Schulstufe der in Betracht kommenden Berufsschule.
+(3) Berufsschüler, deren Lehrverhältnis oder Ausbildungsverhältnis während eines Schuljahres geendet hat, sind berechtigt, bis zum Ende dieses Schuljahres die Berufsschule zu besuchen, sofern sie nicht die letzte lehrplanmäßig vorgesehene Schulstufe erfolgreich abgeschlossen haben. Ferner sind Lehrlinge, die die Zurücklegung von mindestens der Hälfte der für den Lehrberuf festgesetzten Lehrzeit nachweisen und glaubhaft machen, dass sie einen Lehrvertrag für die für den Lehrberuf festgesetzte Dauer der Lehrzeit nicht abschließen können, berechtigt, die Berufsschule während jener Zeit zu besuchen, während der sie bei einem aufrechten Lehrverhältnis zum Berufsschulbesuch verpflichtet oder im Sinne des ersten Satzes berechtigt wären.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12121428","since":"1985-02-22"} -->
+<!-- {"label":"§ 22","id":"NOR40150704","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 **Erfüllung der Berufsschulpflicht**
-§ 22. (1) Die Berufsschulpflicht ist durch den Besuch einer dem Lehrberuf entsprechenden Berufsschule zu erfüllen. (BGBl. Nr. 322/1975, Art. I Z 13)
+§ 22. (1) Die Berufsschulpflicht ist durch den Besuch einer dem Lehrberuf entsprechenden Berufsschule zu erfüllen.
 (2) Unter Berufsschulen im Sinne dieses Abschnittes sind öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Berufsschulen zu verstehen, soweit nicht ausdrücklich anderes bestimmt ist.
 (3) Die Bestimmungen des § 9 Abs. 1 bis 6 über den Schulbesuch und das Fernbleiben vom Unterricht sind sinngemäß mit der Maßgabe anzuwenden, daß bei Anwendung des § 9 Abs. 6 zur Erteilung der Erlaubnis zum Fernbleiben für einzelne Stunden bis zu einem Tag der Schulleiter und darüber hinaus der Landesschulrat zuständig ist.
-(4) Die Berufsschulpflicht kann auch durch den Besuch einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule erfüllt werden, doch ist in diesem Fall der zureichende Erfolg des Unterrichtes durch eine Prüfung über den Jahreslehrstoff am Ende eines jeden Schuljahres an einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule nachzuweisen. Wird ein solcher Nachweis nicht erbracht, so hat der Landesschulrat anzuordnen, daß der Berufsschulpflichtige fernerhin eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Berufsschule zu besuchen hat. Gegen die Entscheidung des Landesschulrates ist kein ordentliches Rechtsmittel zulässig.
+(4) Die Berufsschulpflicht kann auch durch den Besuch einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule oder einer anderen in- oder ausländischen beruflichen Bildungseinrichtung erfüllt werden, doch ist in diesem Fall der zureichende Erfolg des Unterrichtes durch eine Prüfung über den Jahreslehrstoff am Ende eines jeden Schuljahres an einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule nachzuweisen. Der Landesschulrat hat von einer Prüfung abzusehen, wenn der zureichende Erfolg durch die Vorlage von Zeugnissen einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule oder einer anderen in- oder ausländischen beruflichen Bildungseinrichtung glaubhaft gemacht wird. Wird ein solcher Nachweis nicht erbracht, so hat der Landesschulrat anzuordnen, daß der Berufsschulpflichtige fernerhin eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Berufsschule zu besuchen hat. Gegen die Entscheidung des Landesschulrates ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40067423","since":"2005-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 23","id":"NOR40150705","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 **Befreiung vom Besuch der Berufsschule**
 § 23. (1) Berufsschulpflichtige sind auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen vom Besuch der Berufsschule insoweit zu befreien, als sie einen dem Lehrplan der betreffenden Berufsschule entsprechenden oder gleichwertigen Berufsschulunterricht oder einen mindestens gleichwertigen anderen Unterricht bereits mit Erfolg besucht haben. Die Gleichwertigkeit stellt der Bundesminister für Unterricht und kulturelle angelegenheiten nach Anhören der Landesschulräte (Kollegium) allgemein oder auf Antrag eines Landesschulrates im Einzelfall fest. Die Feststellung der Gleichwertigkeit hat gemäß § 11 Abs. 7 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986 in der jeweils geltenden Fassung, zu erfolgen.
 (2) Außerdem können Berufsschulpflichtige auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen aus gesundheitlichen, wirtschaftlichen, sozialen oder sonstigen in ihrer Person liegenden Gründen vom Besuch der Berufsschule ganz oder teilweise, mit oder ohne Verpflichtung zur Ablegung von Prüfungen, befreit werden. Unter wirtschaftlichen Gründen im Sinne dieser Bestimmung sind auch besondere wirtschaftliche Umstände des Betriebes, in dem der Berufsschulpflichtige tätig ist, zu verstehen, wobei jedoch die Befreiung nur bei Schülern von ganzjährigen Berufsschulen zulässig ist und im Laufe eines Schuljahres zwei Unterrichtstage nicht übersteigen darf; in diesem Fall kann das Ansuchen um Befreiung auch vom Lehrberechtigten (Leiter des Ausbildungsbetriebes) gestellt werden.
+(2a) Personen in verkürzten überbetrieblichen Lehrausbildungen im Auftrag des Arbeitsmarktservice gemäß § 30b Abs. 5 des Berufsausbildungsgesetzes sind auf Antrag vom Besuch der Berufsschule zu befreien, wenn berufliche oder sonstige in der Person des Berufsschulpflichtigen gelegenen Gründe dem regelmäßigen Besuch der Berufsschule entgegenstehen.
 (3) Ansuchen um Befreiung vom Besuch der Berufsschule gemäß Abs. 2 sind beim Schulleiter einzubringen. Zuständig zur Entscheidung ist der nach dem Wohnort des Berufsschulpflichtigen, sofern der Berufsschulpflichtige jedoch bereits eine Berufsschule besucht, der nach deren Standort örtlich zuständige Landesschulrat oder in dessen Auftrag der Schulleiter. Gegen die Entscheidung des Landesschulrates bzw. des Schulleiters ist kein ordentliches Rechtsmittel zulässig.
+(4) Ansuchen um Befreiung vom Besuch der Berufsschule gemäß Abs. 2a sind beim Schulleiter, allenfalls auch über den Leiter der Ausbildungseinrichtung im Zuge der Meldungspflicht gemäß § 24 Abs. 3 erster Satz, einzubringen. Zuständig zur Entscheidung ist der Leiter der Berufsschule, dessen Schulsprengel der Schüler angehört.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40019338","since":"2002-01-01","amended_by":"BGBl. I Nr. 75/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40150950","since":"2013-09-01","amended_by":"BGBl. I Nr. 77/2013"} -->
 
 **ABSCHNITT III**
 **Gemeinsame Bestimmungen**
@@ -230,7 +239,7 @@ language_status: "official"
 (4) Die Nichterfüllung der in den Abs. 1 bis 3 angeführten Pflichten stellt eine Verwaltungsübertretung dar und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 220 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR12121421","since":"1985-02-22"} -->
+<!-- {"label":"§ 24a","id":"NOR40150689","since":"2013-09-01","amended_by":"BGBl. I Nr. 77/2013"} -->
 
 **Freiheit von Stempelgebühren und Verwaltungsabgaben**
 § 24a. Ansuchen, Bestätigungen und Bescheide auf Grund dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen sind von allen Stempelgebühren und Verwaltungsabgaben des Bundes befreit. (BGBl. Nr. 322/1975, Art. I Z 17)
