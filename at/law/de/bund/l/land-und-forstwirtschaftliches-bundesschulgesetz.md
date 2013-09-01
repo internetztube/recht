@@ -358,3 +358,9 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 - 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2 sowie § 20 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen;
 - 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Unterricht, Kunst und Kultur und dem Bundesminister für Finanzen;
 - 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Unterricht, Kunst und Kultur.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40136168","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+
+**Schulversuche zur neuen Oberstufe**
+§ 38. In den Schuljahren 2013/14 bis 2016/17 können die Bestimmungen zur neuen Oberstufe (§§ 8a, 15) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 im Wege von Schulversuchen probeweise angewendet werden. Auf solche Schulversuche findet § 6 mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
