@@ -20,9 +20,10 @@ language_status: "official"
 § 1. Die Prüfung der Gleichwertigkeit eines von einem Staatsangehörigen der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft an einer Universität zurückgelegten und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenen Studiums eines anderen als des österreichischen Rechts sowie einer allfälligen, der Vorbereitung auf einen Rechtsberuf dienlichen praktischen Ausbildung mit einem Studium des österreichischen Rechts nach § 3 RAO, § 6a NO und § 2a RStDG hat nach Maßgabe der folgenden Bestimmungen zu erfolgen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40114148","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40154401","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
-§ 2. Eine Prüfung der Gleichwertigkeit nach § 1 erfolgt nur auf Antrag. Dem Antrag sind vom Bewerber das rechtswissenschaftliche Universitätsdiplom, Prüfungszeugnisse, sämtliche sonstigen Befähigungsnachweise und Nachweise über eine berufsbezogene praktische Ausbildung sowie der Beleg über die Einzahlung der Antragsgebühr anzuschließen. Der Antrag und die beizufügenden Unterlagen sind, soweit sie vom Bewerber stammen, in deutscher Sprache einzureichen; sonstige Unterlagen sind mit einer beglaubigten Übersetzung vorzulegen. Soweit erforderlich hat der Bewerber Auskünfte über den Inhalt der praktischen Ausbildung und sonstige für die Antragstellung maßgebliche Umstände zu erteilen.
+§ 2. (1) Eine Prüfung der Gleichwertigkeit nach § 1 erfolgt nur auf Antrag. Dem Antrag sind vom Bewerber das rechtswissenschaftliche Universitätsdiplom, Prüfungszeugnisse, sämtliche sonstigen Befähigungsnachweise und Nachweise über eine berufsbezogene praktische Ausbildung sowie der Beleg über die Einzahlung der Antragsgebühr anzuschließen. Der Antrag und die beizufügenden Unterlagen sind, soweit sie vom Bewerber stammen, in deutscher Sprache einzureichen; sonstige Unterlagen sind mit einer beglaubigten Übersetzung vorzulegen. Soweit erforderlich hat der Bewerber Auskünfte über den Inhalt der praktischen Ausbildung und sonstige für die Antragstellung maßgebliche Umstände zu erteilen.
+(2) Von der Antragstellung sind der Österreichische Rechtsanwaltskammertag und die Österreichische Notariatskammer in Kenntnis zu setzen. Diesen steht es frei, Einsicht in den Antrag und die mit diesem vorgelegten Unterlagen sowie die Ergebnisse der vom Präses der Ausbildungsprüfungskommission damit im Zusammenhang gepflogenen Erhebungen zu nehmen und allfällige Ergänzungen anzuregen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40094930","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -41,7 +42,7 @@ language_status: "official"
 (4) Die Kanzleigeschäfte der Obersten Berufungs- und Disziplinarkommission werden vom Oberlandesgericht Wien geführt. Die hiefür beigezogenen Kanzleibediensteten und Schriftführer sind in dieser Eigenschaft an die Weisungen des Präsidenten der Obersten Berufungs- und Disziplinarkommission gebunden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40154402","since":"2013-08-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40154406","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 § 5. (1) Die für die festgelegten Wissensgebiete erforderliche Ergänzungsprüfung ist vor einem Senat der Ausbildungsprüfungskommission abzulegen. Der Antrag auf Durchführung der Ergänzungsprüfung kann nicht vor Rechtskraft der Entscheidung nach § 3 Abs. 4 gestellt werden. Ihm ist der Beleg über die Einzahlung der Prüfungsgebühr anzuschließen.
 (2) Die Ausbildungsprüfungskommissionen bestehen bei den Oberlandesgerichten. Ihr gehören der Präsident des Oberlandesgerichts als Präses, der Vizepräsident des Oberlandesgerichts als sein Stellvertreter und als weitere Mitglieder (Prüfungskommissäre) die erforderliche, durch den Präses zu bestimmende Anzahl von Richtern sowie von Universitätsprofessoren mit einer Lehrbefugnis an einer österreichischen Universität (Fakultät) für ein Fach aus einem der in § 3 Abs. 2 RAO, § 6a Abs. 2 NO beziehungsweise § 2a Abs. 2 RStDG genannten rechtswissenschaftlichen Wissensgebiete an.
@@ -96,11 +97,11 @@ language_status: "official"
 (3) Dem Antrag auf Zulassung zur Ergänzungsprüfung sind das Zeugnis über die bestandene andere Berufsprüfung, der Staatsbürgerschaftsnachweis sowie der Beleg über die Einzahlung der Prüfungsgebühr beizuschließen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40094939","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40154403","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 § 12. Gegenstand der Ergänzungsprüfung sind für einen Prüfungswerber,
 - 1. der die Notariatsprüfung bestanden hat und die Rechtsanwaltsprüfung ablegen will:
-  - a) Vertretung vor österreichischen Gerichten im Zivilprozess (§ 20 Z 2 RAPG);
+  - a) (Anm.: aufgehoben durch BGBl. I Nr. 159/2013);
   - b) Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Strafrechts sowie Verteidigung und Vertretung vor österreichischen Strafgerichten (§ 20 Z 3 RAPG);
   - c) Vertretung im Anwendungsbereich des österreichischen Strafvollzugsgesetzes (§ 20 Z 4 RAPG);
   - d) Falllösung im Rahmen der Rechtsberatung, Rechtsdurchsetzung und Rechtsverteidigung im Bereich des österreichischen Immaterialgüterrechts sowie Vertretung im Verfahren über den gewerblichen Rechtsschutz (§ 20 Z 5 RAPG);
@@ -119,7 +120,7 @@ language_status: "official"
 - 4. der die Richteramtsprüfung bestanden hat und die Notariatsprüfung ablegen will:
   - a) Falllösung im Bereich des notariellen Beurkundungsrechts (§ 20 Abs. 1 Z 3 NPG);
   - b) Berufs- und Standesrecht der Notare (§ 20 Abs. 1 Z 6 NPG);
-  - c) Falllösung im Rahmen der Rechtsberatung und Vertretung vor österreichischen Verwaltungsbehörden einschließlich der Vertretung vor den österreichischen Gerichten des öffentlichen Rechts (§ 20 Abs. 2 Z 4 NPG);
+  - c) Falllösung im Rahmen der Rechtsberatung und Vertretung vor österreichischen Verwaltungsbehörden einschließlich der Vertretung vor den österreichischen Gerichten des öffentlichen Rechts (§ 20 Abs. 1 Z 7 NPG);
   - d) Falllösung und Vertretung im österreichischen Abgabenrecht einschließlich des Finanzstrafverfahrens (§ 20 Abs. 2 Z 5 NPG);
   - e) Maßnahmen zur Verhinderung von Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) im Notariat (§ 20 Abs. 2 Z 6 NPG);
   - f) Vorschriften über die Amtsführung der Notare sowie Tarifrecht (§ 20 Abs. 2 Z 7 NPG);
