@@ -13,7 +13,7 @@ language_status: "official"
 # Berufsreifeprüfungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40141389","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 1","id":"NOR40141388","since":"2013-09-01","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Personen ohne Reifeprüfung können nach Maßgabe dieses Bundesgesetzes durch die Ablegung der Berufsreifeprüfung die mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen erwerben, wenn sie eine der nachstehend genannten Prüfungen bzw. Ausbildungen erfolgreich abgelegt bzw. absolviert haben:
@@ -26,7 +26,7 @@ language_status: "official"
 - 7. Befähigungsprüfung gemäß § 22 der Gewerbeordnung 1994, BGBl. Nr. 194,
 - 8. land- und forstwirtschaftliche Meisterprüfung gemäß § 12 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990,
 - 9. Dienstprüfung gemäß § 28 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979 bzw. § 67 des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86/1948, in Verbindung mit § 28 BDG 1979 für eine entsprechende oder höhere Einstufung in die Verwendungs- bzw. Entlohnungsgruppen A 4, D, E 2b, W 2, M BUO 2, d oder die Bewertungsgruppe v4/2, jeweils gemeinsam mit einer tatsächlich im Dienstverhältnis verbrachten Dienstzeit von mindestens drei Jahren nach Vollendung des 18. Lebensjahres,
-- 10. erfolgreicher Abschluss des III. Jahrganges einer berufsbildenden höheren Schule oder der 3. Klasse einer höheren Anstalt der Lehrer- und Erzieherbildung jeweils gemeinsam mit einer mindestens dreijährigen beruflichen Tätigkeit sowie erfolgreicher Abschluss des 4. Semesters einer als Schule für Berufstätige geführten Sonderform bzw. aller Module über Pflichtgegenstände der ersten vier Semester einer mit modularer Unterrichtsorganisation geführten Schule für Berufstätige der genannten Schularten,
+- 10. erfolgreicher Abschluss sämtlicher Pflichtgegenstände in allen Semestern der 10. und 11. Schulstufe einer berufsbildenden höheren Schule oder einer höheren Anstalt der Lehrer- und Erzieherbildung jeweils gemeinsam mit einer mindestens dreijährigen beruflichen Tätigkeit sowie erfolgreicher Abschluss aller Module über Pflichtgegenstände der ersten vier Semester einer berufsbildenden höheren Schule für Berufstätige oder einer höheren Anstalt der Lehrer- und Erzieherbildung für Berufstätige,
 - 11. erfolgreicher Abschluss eines gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, durch Verordnung des zuständigen Bundesministers genannten Hauptstudienganges an einem Konservatorium,
 - 12. erfolgreicher Abschluss eines mindestens dreijährigen künstlerischen Studiums an einer Universität gemäß Universitätsgesetz 2002, BGBl. I Nr. 120, oder an einer Privatuniversität gemäß Universitäts-Akkreditierungsgesetz, BGBl. I Nr. 168/1999, für welches die allgemeine Universitätsreife mittels positiv beurteilter Zulassungsprüfung nachzuweisen war,
 - 13. erfolgreicher Abschluss einer Ausbildung zum Heilmasseur gemäß dem Bundesgesetz über die Berufe und die Ausbildung zum medizinischen Masseur und Heilmasseur – MMHmG, BGBl. I Nr. 169/2002,
