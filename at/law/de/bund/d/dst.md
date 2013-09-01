@@ -62,9 +62,13 @@ language_status: "official"
 (3) Ist ein gemeinsamer Disziplinarrat errichtet, so sind die Beitragsleistungen der beteiligten Rechtsanwaltskammern zu den Kosten des Disziplinarrats, sofern zwischen ihnen nichts anderes vereinbart wird, nach dem Verhältnis der Anzahl der in die Liste dieser Kammern eingetragenen Rechtsanwälte zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40114653","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40154430","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
-§ 7. (1) Der Präsident und die übrigen Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwälte sowie der Kammeranwalt und dessen Stellvertreter werden von der Vollversammlung auf dieselbe Art wie die Mitglieder des Ausschusses aus dem Kreis der Rechtsanwälte auf vier Jahre, die Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter auf zwei Jahre gewählt (§ 24 RAO). Im Fall eines gemeinsamen Disziplinarrats (§ 6) ist die Wahl in einer gemeinsamen Vollversammlung der beteiligten Rechtsanwaltskammern vorzunehmen. Diese Vollversammlung ist von der Rechtsanwaltskammer einzuberufen, an deren Sitz der gemeinsame Disziplinarrat zu errichten ist.
+§ 7. (1) In der Vollversammlung werden
+- 1. der Präsident, der Kammeranwalt und dessen Stellvertreter durch alle Kammermitglieder,
+- 2. die übrigen Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwälte durch die in die Liste eingetragenen Rechtsanwälte und
+- 3. die Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter durch die in die Liste eingetragenen Rechtsanwaltsanwärter
+gewählt (§ 24 RAO), wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktionen vier Jahre, bei der in Z 3 genannten Funktion zwei Jahre beträgt. Im Fall eines gemeinsamen Disziplinarrats (§ 6) ist die Wahl in einer gemeinsamen Vollversammlung der beteiligten Rechtsanwaltskammern vorzunehmen. Diese Vollversammlung ist von der Rechtsanwaltskammer einzuberufen, an deren Sitz der gemeinsame Disziplinarrat zu errichten ist.
 (2) Ein Rechtsanwalt oder Rechtsanwaltsanwärter, gegen den rechtskräftig eine Disziplinarstrafe verhängt worden ist, kann vor deren Tilgung nicht zu einem der im Abs. 1 genannten Ämter gewählt werden.
 (3) Ein Mitglied des Ausschusses darf nicht zugleich Mitglied des Disziplinarrats sein.
 (4) Der Disziplinarrat hat aus seiner Mitte einen, bei 21 Mitgliedern zwei und bei 35 Mitgliedern vier Vizepräsidenten aus dem Kreis der Rechtsanwälte zu wählen.
@@ -109,9 +113,9 @@ language_status: "official"
 (2) Die Mitglieder des Disziplinarrats, der Kammeranwalt und dessen Stellvertreter üben ihre Tätigkeit als Ehrenamt aus. Barauslagen sind ihnen nach Maßgabe der Geschäftsordnung aus der Kammerkasse zu ersetzen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40114656","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40154434","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
-§ 15. (1) Der Disziplinarrat verhandelt und entscheidet in Senaten, die aus einem Vorsitzenden und, außer im Fall des § 29, aus vier weiteren Mitgliedern aus dem Kreis der Rechtsanwälte bestehen. Jedem Senat gehört ferner eines der beiden Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter an. Diese haben an den Verhandlungen und Entscheidungen des Senats nur unter der Voraussetzung mitzuwirken, dass Beschuldigter ein Rechtsanwaltsanwärter ist. Den Vorsitz führt der Präsident oder ein Vizepräsident, bei deren Verhinderung das Mitglied des Senats mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich. Jedes Mitglied des Disziplinarrats darf mehreren Senaten angehören.
+§ 15. (1) Der Disziplinarrat verhandelt und entscheidet in Senaten, die aus einem Vorsitzenden und, außer im Fall des § 29, aus vier weiteren Mitgliedern aus dem Kreis der Rechtsanwälte bestehen. Jedem Senat gehört ferner eines der beiden Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter an. Diese haben an den Verhandlungen und Entscheidungen des Senats nur unter der Voraussetzung mitzuwirken, dass ein Rechtsanwaltsanwärter Beschuldigter ist, wobei das betreffende Senatsmitglied entsprechend einer im Vorhinein in der Geschäftsverteilung (Abs. 2) zu treffenden Regelung an die Stelle eines der Mitglieder aus dem Kreis der Rechtsanwälte tritt; in dieser Zusammensetzung hat der Senat auch dann zu verhandeln und zu entscheiden, wenn die gegen einen Rechtsanwalt und einen Rechtsanwaltsanwärter wegen Beteiligung an demselben Disziplinarvergehen anhängigen Disziplinarverfahren gemeinsam geführt werden. Den Vorsitz führt der Präsident oder ein Vizepräsident, bei deren Verhinderung das Mitglied des Senats mit der längsten Amtsdauer; bei gleicher Amtsdauer ist das Lebensalter maßgeblich. Jedes Mitglied des Disziplinarrats darf mehreren Senaten angehören.
 (2) Der Präsident des Disziplinarrats hat die Senate, die über einstweilige Maßnahmen beschließen (§ 19), sowie die erkennenden Senate (§ 30) jährlich nach der Vollversammlung der Rechtsanwaltskammer zu bilden und die Geschäfte unter ihnen im vorhinein zu verteilen. Gleichzeitig ist die Reihenfolge zu bestimmen, in der die weiteren Mitglieder des Disziplinarrats bei Verhinderung eines Senatsmitglieds in die Senate eintreten. Die Geschäftsverteilung ist durch Anschlag in der Rechtsanwaltskammer bekanntzugeben. Die Zusammensetzung der Senate darf nur im Fall unbedingten Bedarfs abgeändert werden.
 (3) Alle anderen zu bildenden Senate hat der Präsident des Disziplinarrats unter Bedachtnahme auf eine möglichst gleichmäßige Belastung der einzelnen Mitglieder sowie auf mögliche Ausschließungs- und Befangenheitsgründe zusammenzusetzen.
 (4) Die Entscheidungen des Disziplinarrats (Erkenntnisse, Beschlüsse) werden mit einfacher Stimmenmehrheit gefaßt. Die Disziplinarstrafen der Streichung von der Liste und der Untersagung der Ausübung der Rechtsanwaltschaft darf der Disziplinarrat nur verhängen, die einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft nur beschließen, wenn mindestens vier Senatsmitglieder dafür stimmen.
@@ -146,7 +150,7 @@ language_status: "official"
 § 18. Nach Verhängung der Disziplinarstrafe der Streichung von der Liste kann ein Rechtsanwalt erst dann erneut in die Liste einer Rechtsanwaltskammer eingetragen werden, wenn er seit der Streichung die Rechtsanwaltschaft insgesamt drei Jahre nicht ausgeübt hat. Wegen Vertrauensunwürdigkeit kann die erneute Eintragung auch nach Ablauf dieses Zeitraums von jeder Rechtsanwaltskammer verweigert werden (§ 5 Abs. 2 der Rechtsanwaltsordnung).
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40094893","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40154435","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 **Vierter Abschnitt**
 **Einstweilige Maßnahmen**
@@ -161,10 +165,10 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (3) Einstweilige Maßnahmen sind:
 - 1. bei Rechtsanwälten
   - a) die Überwachung der Kanzleiführung durch den Ausschuß der Rechtsanwaltskammer;
-  - b) die Entziehung des Vertretungsrechts vor bestimmten oder allen Gerichten oder Verwaltungsbehörden;
+  - b) die Entziehung des Vertretungsrechts vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden;
   - c) das vorläufige Verbot der Aufnahme von Rechtsanwaltsanwärtern zur praktischen Verwendung;
   - d) die vorläufige Untersagung der Ausübung der Rechtsanwaltschaft;
-- 2. bei Rechtsanwaltsanwärtern die Entziehung des Rechts, einen Rechtsanwalt vor bestimmten oder allen Gerichten oder Verwaltungsbehörden zu vertreten.
+- 2. bei Rechtsanwaltsanwärtern die Entziehung des Rechts, einen Rechtsanwalt vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden zu vertreten.
 (4) Einstweilige Maßnahmen sind aufzuheben, zu ändern oder durch eine andere zu ersetzen, wenn sich ergibt, daß die Voraussetzungen für die Anordnung nicht oder nicht mehr vorliegen oder sich die Umstände wesentlich geändert haben. Die nach Abs. 1 Z 1, 4 oder Abs. 1a beschlossene einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft tritt spätestens nach sechs Monaten außer Kraft. Sie kann aber mit Beschluß des Disziplinarrats verlängert werden, wenn dies zur Vermeidung von schweren Nachteilen für die Interessen der rechtsuchenden Bevölkerung unbedingt erforderlich ist, und tritt auch in diesem Fall jeweils spätestens nach weiteren sechs Monaten außer Kraft.
 (5) Mit der rechtskräftigen Beendigung des Disziplinarverfahrens treten einstweilige Maßnahmen unbeschadet des § 72 Abs. 3 jedenfalls außer Kraft.
 (6) Beschlüsse über einstweilige Maßnahmen sind dem Rechtsanwalt, dem Kammeranwalt sowie der Oberstaatsanwaltschaft zuzustellen und dem Ausschuß der Rechtsanwaltskammer mitzuteilen.
@@ -227,19 +231,19 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (5) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Präsident des Disziplinarrats. Ist hievon der Präsident des Disziplinarrats selbst betroffen, so entscheidet der Präsident der Obersten Berufungs- und Disziplinarkommission. Gegen diese Entscheidungen ist ein Rechtsmittel nicht zulässig. Nach Beginn der mündlichen Verhandlung entscheidet der erkennende Senat (§ 30) durch Beschluß, gegen den ein abgesondertes Rechtsmittel nicht zulässig ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40094897","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 27","id":"NOR40154436","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
-§ 27. (1) Beantragt der Kammeranwalt die Bestellung eines Untersuchungskommissärs, so hat der Präsident, wenn nicht nach § 29 vorgegangen wird, ein Mitglied des Disziplinarrats als Untersuchungskommissär zu bestellen und hievon den Beschuldigten unter Bekanntgabe der wesentlichen Verdachtsgründe sowie den Kammeranwalt zu verständigen. Der Anzeiger ist von der Anordnung einer Untersuchung zu benachrichtigen.
+§ 27. (1) Beantragt der Kammeranwalt die Bestellung eines Untersuchungskommissärs, so hat der Präsident, wenn nicht nach § 29 vorgegangen wird, ein Mitglied des Disziplinarrats als Untersuchungskommissär zu bestellen und hievon den Beschuldigten unter Bekanntgabe der wesentlichen Verdachtsgründe sowie den Kammeranwalt zu verständigen. Mit der Bestellung des Untersuchungskommissärs kann der Präsident anordnen, dass die gegen einen Rechtsanwalt und einen Rechtsanwaltsanwärter wegen der Beteiligung an demselben Disziplinarvergehen anhängigen Disziplinarverfahren gemeinsam geführt werden. Der Anzeiger ist von der Anordnung einer Untersuchung zu benachrichtigen.
 (2) Der Untersuchungskommissär hat die erforderlichen Erhebungen zu pflegen und dem Beschuldigten Gelegenheit zur Stellungnahme zu geben. Er kann den Beschuldigten und Zeugen vernehmen, Sachverständige beiziehen und Augenscheine vornehmen.
 (3) Rechtsanwälte und Rechtsanwaltsanwärter sind zur Zeugenaussage vor dem Untersuchungskommissär verpflichtet; andere Personen können hiezu nicht verhalten werden. Die Beeidigung von Zeugen und Sachverständigen durch den Untersuchungskommissär ist unzulässig.
 (4) Der Untersuchungskommissär kann um die Vornahme von Vernehmungen oder anderen Erhebungen auch die jeweils zuständige Staatsanwaltschaft um Rechtshilfe ersuchen. Dieses hat hiebei nach den Bestimmungen der Strafprozeßordnung vorzugehen. Zu Vernehmungen, Befundaufnahmen und zur Vornahme eines Augenscheins sind der Untersuchungskommissär, der Kammeranwalt, der Beschuldigte und dessen Verteidiger zu laden. Diesen Personen steht das Fragerecht nach der Strafprozeßordnung zu.
 (5) Dem Beschuldigten, seinem Verteidiger sowie dem Kammeranwalt steht das Recht auf Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind die Entwürfe des Untersuchungskommissärs und Beratungsprotokolle. Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12035269","since":"1991-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40154437","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 § 28. (1) Nach Abschluß der Untersuchung hat der Präsident des Disziplinarrats einen Senat zu bestellen, dem der Untersuchungskommissär als Mitglied anzugehören hat. Der Untersuchungskommissär hat dem Senat einen Bericht über das Ergebnis der Erhebungen und einen Entwurf für den zu fassenden Beschluß vorzulegen. Der Senat hat nach Anhörung des Kammeranwalts durch Beschluß zu erkennen, ob Grund zu einer Disziplinarbehandlung des Beschuldigten in mündlicher Verhandlung vorliegt. Bei der Beratung und Abstimmung des Senats darf der Kammeranwalt nicht anwesend sein.
-(2) Der Beschluß, daß Grund zur Disziplinarbehandlung in mündlicher Verhandlung vorliegt (Einleitungsbeschluß), hat unter Angabe der näheren Umstände die Tathandlungen, deren der Beschuldigte verdächtigt wird, anzuführen. Der Beschluß ist dem Beschuldigten und dem Kammeranwalt zuzustellen. Gegen diesen Beschluß ist ein Rechtsmittel nicht zulässig.
+(2) Der Beschluß, daß Grund zur Disziplinarbehandlung in mündlicher Verhandlung vorliegt (Einleitungsbeschluß), hat unter Angabe der näheren Umstände die Tathandlungen, deren der Beschuldigte verdächtigt wird, anzuführen. Mit dem Einleitungsbeschluss kann der zuständige Senat auch anordnen, dass die gegen einen Rechtsanwalt und einen Rechtsanwaltsanwärter wegen der Beteiligung an demselben Disziplinarvergehen anhängigen Disziplinarverfahren gemeinsam geführt werden. Der Beschluß ist dem Beschuldigten und dem Kammeranwalt zuzustellen. Gegen diesen Beschluß ist ein Rechtsmittel nicht zulässig.
 (3) Der Beschluß, daß kein Grund zur Disziplinarbehandlung vorliegt (Einstellungsbeschluß), ist dem Beschuldigten, dem Kammeranwalt und der Oberstaatsanwaltschaft zuzustellen. Eine Abschrift dieses Beschlusses ist dem Ausschuß der Rechtsanwaltskammer zu übermitteln. Der Anzeiger ist nach Rechtskraft von dem Ergebnis zu verständigen.
 
 ## § 29
@@ -504,10 +508,10 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 69. Ist eine Entscheidung, mit der die Streichung von der Liste oder die Untersagung der Ausübung der Rechtsanwaltschaft ausgesprochen wurde, zu vollziehen, so hat der Ausschuß für den Rechtsanwalt unverzüglich und tunlichst nach dessen Anhörung einen mittlerweiligen Stellvertreter zu bestellen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40045485","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 70","id":"NOR40154438","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
-§ 70. (1) In den Fällen des § 69 hat der Ausschuß dem Bundesministerium für Justiz und den Präsidenten des Obersten Gerichtshofs, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs sowie der Oberlandesgerichte die über den Rechtsanwalt verhängte Disziplinarstrafe sowie die Bestellung des mittlerweiligen Stellvertreters mitzuteilen. Außerdem sind diese Umstände im Internet auf der Homepage des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) und im “Österreichischen Anwaltsblatt” bekanntzumachen.
-(2) In den Fällen der Entziehung des Vertretungsrechts vor bestimmten oder allen Gerichten oder Verwaltungsbehörden und der Entziehung des Rechts, einen Rechtsanwalt vor bestimmten oder allen Gerichten oder Verwaltungsbehörden zu vertreten, sind die betreffenden Gerichte und Verwaltungsbehörden, soweit dies erforderlich ist, zu verständigen.
+§ 70. (1) In den Fällen des § 69 hat der Ausschuß dem Bundesministerium für Justiz und den Präsidenten des Obersten Gerichtshofs, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs sowie der Oberlandesgerichte die über den Rechtsanwalt verhängte Disziplinarstrafe sowie die Bestellung des mittlerweiligen Stellvertreters mitzuteilen. Außerdem sind diese Umstände im Internet auf der Homepage des Österreichischen Rechtsanwaltskammertags (http://www.rechtsanwaelte.at) und im „Österreichischen Anwaltsblatt“ bekanntzumachen.
+(2) In den Fällen der Entziehung des Vertretungsrechts vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden und der Entziehung des Rechts, einen Rechtsanwalt vor bestimmten oder allen Gerichten, Staatsanwaltschaften oder Verwaltungsbehörden zu vertreten, sind die betreffenden Gerichte, Staatsanwaltschaften oder Verwaltungsbehörden, soweit dies erforderlich ist, zu verständigen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12035312","since":"1991-01-01"} -->

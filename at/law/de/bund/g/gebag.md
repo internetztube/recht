@@ -391,7 +391,7 @@ Soll eine Person zur endgültigen Tragung der nach Z 1 ausgezahlten Gebühren ve
 (4) Hat der Sachverständige seine Gebühr nach § 34 Abs. 1 geltend gemacht und wird nachträglich hinsichtlich dieser Sachverständigengebühr die Verfahrenshilfe bewilligt, so wird der zuvor abgegebene Verzicht des Sachverständigen auf Zahlung seiner Gebühr aus Amtsgeldern unwirksam. Wurde bereits die Gebühr bestimmt und der Beschluß über die Verpflichtung zur Bezahlung dieser Gebühr nach § 42 Abs. 1 erster Satz gefaßt, so ist mit dem Beschluß über die Bewilligung der Verfahrenshilfe auch auszusprechen, daß der Gebührenbestimmungsbeschluß und der nach § 42 Abs. 1 erster Satz gefaßte Beschluß aufgehoben werden. Der Sachverständige ist vom Gericht aufzufordern, binnen 14 Tagen seine Gebühr nach § 34 Abs. 2 geltend zu machen. Das Gericht hat dann erneut die Gebühr des Sachverständigen zu bestimmen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40105076","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 40","id":"NOR40154445","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 **Zustellung**
 § 40. (1) Der Beschluss, mit dem die Gebühr bestimmt wird, ist den Parteien zuzustellen. Parteien sind folgende Personen:
@@ -400,7 +400,7 @@ Soll eine Person zur endgültigen Tragung der nach Z 1 ausgezahlten Gebühren ve
 - 3. in Zivil- und Strafsachen die Revisorinnen und Revisoren, es sei denn,
   - a. die Gebühr kann zur Gänze aus einem bereits erlegten Vorschuss bezahlt werden, oder
   - b. die Sachverständigen haben nach § 34 Abs. 1 oder § 37 Abs. 2 wirksam auf Auszahlung aus Amtsgeldern verzichtet oder
-  - c. der nach Abschluss der Tätigkeit verzeichnete Gebührenbetrag übersteigt nicht 200 Euro;
+  - c. der nach Abschluss der Tätigkeit verzeichnete Gebührenbetrag übersteigt nicht 300 Euro;
 - 4. die Sachverständigen.
 (2) Der Beschluß über die Gewährung eines Vorschusses ist nur dem Sachverständigen zuzustellen.
 
@@ -865,11 +865,11 @@ Anm. 6: ab 1.7.2007: 22,70 €
 ab 1.1.2024: 32,90 Euro)
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40105078","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 52","id":"NOR40154446","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 **Besonderheiten im Ermittlungsverfahren der Staatsanwaltschaft (§ 103 Abs. 2 StPO)**
 § 52. (1) Die Bestimmungen des III. Abschnitts sind auf von der Staatsanwaltschaft gemäß § 126 Abs. 3 StPO bestellte Sachverständige mit der Maßgabe anzuwenden, dass an Stelle des Gerichts außer in Ansehung des Gebührenbestimmungsverfahrens die Staatsanwaltschaft tritt, vor der die Beweisaufnahme stattgefunden hat.
-(2) Die Staatsanwaltschaft hat der Revisorin oder dem Revisor, wenn der nach Abschluss der Tätigkeit verzeichnete Gebührenbetrag 200 Euro überschreitet, sowie jenen Personen, gegen die sich das Verfahren richtet, Gelegenheit zur Äußerung zum Gebührenantrag zu geben; § 39 Abs. 1a gilt sinngemäß. Davor kann die Staatsanwaltschaft die Sachverständigen auffordern, sich über Umstände, die zur Prüfung des Gebührenanspruchs maßgeblich sind, zu äußern und innerhalb einer bestimmten Frist noch fehlende Bestätigungen über ihren Aufwand vorzulegen.
+(2) Die Staatsanwaltschaft hat der Revisorin oder dem Revisor, wenn der nach Abschluss der Tätigkeit verzeichnete Gebührenbetrag 300 Euro überschreitet, sowie jenen Personen, gegen die sich das Verfahren richtet, Gelegenheit zur Äußerung zum Gebührenantrag zu geben; § 39 Abs. 1a gilt sinngemäß. Davor kann die Staatsanwaltschaft die Sachverständigen auffordern, sich über Umstände, die zur Prüfung des Gebührenanspruchs maßgeblich sind, zu äußern und innerhalb einer bestimmten Frist noch fehlende Bestätigungen über ihren Aufwand vorzulegen.
 (3) Werden innerhalb der Frist keine Einwendungen erhoben oder verzichten die in Abs. 2 genannten Personen auf Einwendungen, und hegt die Staatsanwaltschaft selbst keine Bedenken gegen die Höhe der Gebühren, ordnet sie die Auszahlung der verzeichneten Gebühren aus Amtsgeldern an. Andernfalls stellt sie bei dem für das Ermittlungsverfahren zuständigen Gericht den Antrag auf Bestimmung der Gebühr (§§ 39 ff; § 101 StPO). Das Gericht kann von einer neuerlichen Zustellung des Gebührenantrags an die in Abs. 2 genannten Personen absehen.
 (4) Auf Antrag kann die Staatsanwaltschaft einen angemessenen Vorschuss auszahlen.
 
