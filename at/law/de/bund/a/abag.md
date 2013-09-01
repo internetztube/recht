@@ -52,6 +52,7 @@ language_status: "official"
 - 2. die Ausbildungsprüfungskommission beim Oberlandesgericht Innsbruck für das Königreich Belgien, die Französische Republik, das Großherzogtum Luxemburg, das Königreich der Niederlande, das Fürstentum Liechtenstein und die Schweizerische Eidgenossenschaft;
 - 3. die Ausbildungsprüfungskommission beim Oberlandesgericht Linz für die Republik Bulgarien, die Republik Estland, die Republik Lettland, die Republik Litauen, Rumänien, die Slowakische Republik und die Tschechische Republik;
 - 4. die Ausbildungsprüfungskommission beim Oberlandesgericht Wien für das Königreich Dänemark, die Bundesrepublik Deutschland, die Republik Finnland, Irland, die Republik Island, das Königreich Norwegen, die Republik Polen, das Königreich Schweden, die Republik Ungarn, das Vereinigte Königreich Großbritannien und Nordirland sowie für alle sonstigen, nicht in den Z 1 bis 4 genannten Staaten.
+Hat der Absolvent sein rechtswissenschaftliches Studium, das kein Studium des österreichischen Rechts nach § 3 RAO, § 6a NO und § 2a RStDG ist, an einer österreichischen Universität abgeschlossen, so ist die Ausbildungsprüfungskommission des Oberlandesgerichts zuständig, in dessen Sprengel die betreffende Universität liegt.
 (5) Die Kanzleigeschäfte der Ausbildungsprüfungskommissionen werden von den Oberlandesgerichten geführt.
 
 ## § 6
