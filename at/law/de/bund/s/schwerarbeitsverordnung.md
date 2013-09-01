@@ -13,7 +13,7 @@ language_status: "official"
 # Schwerarbeitsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40076335","since":"2007-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40153278","since":"2013-09-01","amended_by":"BGBl. II Nr. 201/2013"} -->
 
 **Besonders belastende Berufstätigkeiten**
 § 1. (1) Als Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht werden, gelten alle Tätigkeiten, die geleistet werden
@@ -23,7 +23,7 @@ language_status: "official"
 - 4. als schwere körperliche Arbeit, die dann vorliegt, wenn bei einer achtstündigen Arbeitszeit von Männern mindestens 8 374 Arbeitskilojoule (2 000 Arbeitskilokalorien) und von Frauen mindestens 5 862 Arbeitskilojoule (1 400 Arbeitskilokalorien) verbraucht werden, oder
 - 5. zur berufsbedingten Pflege von erkrankten oder behinderten Menschen mit besonderem Behandlungs- oder Pflegebedarf, wie beispielsweise in der Hospiz- oder Palliativmedizin, oder
 - 6. trotz Vorliegens einer Minderung der Erwerbsfähigkeit (§ 14 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970) von mindestens 80%, sofern für die Zeit nach dem 30. Juni 1993 Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze bestanden hat.
-(2) Als besonders belastende Berufstätigkeiten gelten jedenfalls auch alle Tätigkeiten, für die ein Nachtschwerarbeits-Beitrag nach Art. XI Abs. 3 NSchG geleistet wurde, ohne dass daraus ein Anspruch auf Sonderruhegeld nach Art. X NSchG entstanden ist.
+(2) Als besonders belastende Berufstätigkeiten gelten jedenfalls auch alle Tätigkeiten, für die ein Nachtschwerarbeits-Beitrag nach Art. XI Abs. 3 NSchG geleistet wurde, ohne dass daraus ein Anspruch auf Sonderruhegeld nach Art. X NSchG entstanden ist, sowie alle Tätigkeiten, für die Zuschläge zum Sachbereich Urlaub der BauarbeiterUrlaubs- und Abfertigungskasse nach den §§ 21 und 21a des BauarbeiterUrlaubs- und Abfertigungsgesetzes, BGBl. Nr. 414/1972, zu entrichten sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40076336","since":"2007-01-01"} -->
@@ -44,14 +44,15 @@ language_status: "official"
 § 4. Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem eine oder mehrere Tätigkeiten nach § 1 Abs. 1 zumindest in jenem Ausmaß ausgeübt wurden, das einen Versicherungsmonat im Sinne des § 231 Z 1 lit. a ASVG begründet. Arbeitsunterbrechungen bleiben dabei außer Betracht, solange die Pflichtversicherung in der Pensionsversicherung weiter besteht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40076339","since":"2007-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40153279","since":"2013-09-01","amended_by":"BGBl. II Nr. 201/2013"} -->
 
 **Meldung der Schwerarbeitszeiten**
-§ 5. Die DienstgeberInnen haben dem Träger der Krankenversicherung ab dem 1. Jänner 2007 folgende Daten der bei ihnen beschäftigten männlichen Versicherten, die bereits das 40. Lebensjahr vollendet haben, und weiblichen Versicherten, die bereits das 35. Lebensjahr vollendet haben, gesondert zu melden:
-- 1. alle Tätigkeiten, die auf das Vorliegen von Schwerarbeit schließen lassen,
+§ 5. (1) Die DienstgeberInnen haben dem Träger der Krankenversicherung ab dem 1. Jänner 2007 folgende Daten der bei ihnen beschäftigten männlichen Versicherten, die bereits das 40. Lebensjahr vollendet haben, und weiblichen Versicherten, die bereits das 35. Lebensjahr vollendet haben, gesondert zu melden:
+- 1. alle im § 1 Abs. 1 genannten Tätigkeiten, die auf das Vorliegen von Schwerarbeit schließen lassen,
 - 2. die Namen und Versicherungsnummern jener Personen, die Tätigkeiten nach Z 1 verrichten, und
 - 3. die Dauer der Tätigkeiten nach Z 1.
 Die Meldung ist jeweils bis Ende Februar des Kalenderjahres, das der Verrichtung der Tätigkeiten nach Z 1 folgt, unter sinngemäßer Anwendung des § 41 ASVG zu erstatten. Personen, die nach dem GSVG oder FSVG oder BSVG versichert sind, haben die Meldung der Schwerarbeitszeiten ab dem 1. Jänner 2007 in gleicher Weise selbst zu erstatten.
+(2) Die BauarbeiterUrlaubs- und Abfertigungskasse hat alle Tätigkeiten, für die im § 1 Abs. 2 genannte Zuschläge zu entrichten sind, unter sinngemäßer Anwendung des Abs. 1 an den Hauptverband der österreichischen Sozialversicherungsträger zu melden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40153280","since":"2013-07-10","amended_by":"BGBl. II Nr. 201/2013"} -->
