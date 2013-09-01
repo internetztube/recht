@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 19, § 22 Abs. 1, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 72, § 73 Abs. 2 und Abs. 3, § 76, § 77a bis § 79a, § 81 bis § 84a, § 88 Abs. 3 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40123910","since":"2011-03-03"} -->
+<!-- {"label":"§ 2","id":"NOR40154970","since":"2013-09-01"} -->
 
 **Bezugnahme auf Unionsrecht**
 § 2. Durch dieses Bundesgesetz werden, unter Berücksichtigung der Verordnung 2009/713/EG zur Gründung einer Agentur für die Zusammenarbeit der Energieregulierungsbehörden, ABl. Nr. L 211 vom 14.08.2009 S. 1,
@@ -29,7 +29,9 @@ language_status: "official"
 - 2. die Richtlinie 2004/8/EG über die Förderung einer am Nutzwärmebedarf orientierten Kraft-Wärme-Kopplung im Energiebinnenmarkt und zur Änderung der Richtlinie 92/42/EWG, ABl. Nr. L 52 vom 21.02.2004 S. 50, (KWK-Richtlinie),
 - 3. die Richtlinie 2006/32/EG über Endenergieeffizienz und Energiedienstleistungen, ABl. Nr. L 114 vom 27.04.2006 S. 64, und
 - 4. die Richtlinie 2008/27/EG zur Förderung von Energie aus erneuerbaren Quellen, ABl. Nr. L 140 vom 05.06.2009 S. 16, umgesetzt sowie
-- 5. die in der Verordnung 2009/714/EG über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung 2003/1228/EG, ABl. Nr. L 211 vom 14.08.2009 S. 15, der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgeführt.
+- 5. die in der Verordnung (EG) Nr. 714/2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003, ABl. Nr. L 211 vom 14.08.2009 S. 15, und
+- 6. die in der Verordnung (EU) Nr. 1227/2011 über die Integrität und Transparenz des Energiegroßhandelsmarkts, ABl. Nr. L 326 vom 08.12.2011 S. 1,
+der Durchführung durch die Mitgliedstaaten vorbehaltenen Bestimmungen durchgeführt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40123911","since":"2011-03-03"} -->
@@ -205,6 +207,12 @@ Die interne Buchführung hat für jede Tätigkeit eine Bilanz sowie eine Ergebni
 
 **Auskunfts- und Einsichtsrechte**
 § 10. Elektrizitätsunternehmen sind verpflichtet, den Behörden, einschließlich der Regulierungsbehörde, jederzeit Einsicht in alle betriebswirtschaftlich relevanten Unterlagen und Aufzeichnungen zu gewähren sowie Auskünfte über alle, den jeweiligen Vollzugsbereich betreffenden Sachverhalte zu erteilen. Diese Pflicht zur Duldung der Einsichtnahme und Erteilung der Auskunft besteht ohne konkreten Anlassfall auch dann, wenn diese Unterlagen oder Auskünfte zur Klärung oder zur Vorbereitung der Klärung entscheidungsrelevanter Sachverhalte in künftig durchzuführenden Verfahren erforderlich sind. Insbesondere haben Elektrizitätsunternehmen alle Informationen zur Verfügung zu stellen, die der Behörde eine sachgerechte Beurteilung ermöglichen. Kommt das Elektrizitätsunternehmen dieser Verpflichtung nicht nach, kann die Behörde ihrer Beurteilung eine Schätzung zugrunde legen.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40155003","since":"2013-09-01"} -->
+
+**Mitteilung von Insider-Informationen**
+§ 10a. Jeder Marktteilnehmer, der im Sinne des Art. 4 der Verordnung (EU) Nr. 1227/2011 zur Veröffentlichung von Insider-Informationen verpflichtet ist, hat die zu veröffentlichenden Tatsachen zeitgleich mit der Veröffentlichung auch der E-Control mitzuteilen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40123919","since":"2011-03-03"} -->
@@ -1447,7 +1455,7 @@ laufend zu beobachten und
 - 3. von allen übrigen Unternehmen gegen die Bestimmung des § 21 Abs. 1, § 23 Abs. 2 oder 5, § 37 Abs. 1, § 40, § 42 Abs. 1, 3, 5, 6 oder 7, § 45, § 66 Abs. 2, § 67 Abs. 2 § 77, § 80 Abs. 1, 3 oder 4, § 87 Abs. 1, 2 oder 3 oder § 88 Abs. 2 eine wirksame, verhältnismäßige und abschreckende Sanktion festzulegen ist.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40154995","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 99","id":"NOR40155011","since":"2013-09-01","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **2. Hauptstück**
 **Verwaltungsübertretungen**
@@ -1562,6 +1570,26 @@ laufend zu beobachten und
 **Widerrechtliche Offenbarung oder Verwertung von Daten**
 § 108. (1) Wer entgegen § 11, § 48 Abs. 2, § 76 Abs. 4 oder § 84 Daten widerrechtlich offenbart oder verwertet und deren Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse des Betroffenen zu verletzen, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 (2) Die Öffentlichkeit in der Hauptverhandlung ist von Amts wegen oder auf Antrag auszuschließen, wenn das im Interesse der Verfahrensbeteiligten oder von am Verfahren nicht beteiligter Personen geboten ist.
+
+## § 108a
+<!-- {"label":"§ 108a","id":"NOR40155012","since":"2013-09-01","amended_by":"BGBl. I Nr. 174/2013"} -->
+
+**Missbrauch einer Insider-Information**
+§ 108a. (1) Personen im Sinne des Art. 3 Abs. 2 lit. a bis lit. d der Verordnung (EU) Nr. 1227/2011, das sind
+- 1. Mitglieder der Verwaltungs-, Geschäftsführungs- und Aufsichtsorgane eines Unternehmens,
+- 2. Personen mit Beteiligung am Kapital eines Unternehmens,
+- 3. Personen, die im Rahmen der Ausübung ihrer Arbeit oder ihres Berufes oder der Erfüllung ihrer Aufgaben Zugang zu Informationen haben und
+- 4. Personen, die sich diese Informationen auf kriminelle Weise beschafft haben,
+die Insider-Informationen im Sinne des Art. 2 Z 1 der Verordnung (EU) Nr. 1227/2011 in Bezug auf Strom betreffende Energiegroßhandelsprodukte im Sinne des Art. 2 Z 4 der Verordnung (EU) Nr. 1227/2011 mit dem Vorsatz ausnützen, sich oder einem Dritten einen Vermögensvorteil zu verschaffen, indem sie
+- a. diese Informationen im Wege des Erwerbs oder der Veräußerung derartiger Energiegroßhandelsprodukte, auf die sich die Information bezieht, für eigene oder fremde Rechnung direkt oder indirekt nutzen,
+- b. diese Informationen an Dritte weitergeben, soweit dies nicht im normalen Rahmen der Ausübung ihrer Arbeit oder ihres Berufes oder der Erfüllung ihrer Aufgaben geschieht, oder
+- c. auf der Grundlage von Insider-Informationen anderen Personen empfehlen oder andere Personen dazu verleiten, derartige Energiegroßhandelsprodukte, auf die sich die Information bezieht, zu erwerben oder zu veräußern,
+sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Wer als Insider gemäß Abs. 1 Z 1 bis 4 eine Insider-Information im Sinne des Art. 2 Z 1 der Verordnung (EU) Nr. 1227/2011 in Bezug auf Strom betreffende Energiegroßhandelsprodukte im Sinne des Art. 2 Z 4 der Verordnung (EU) Nr. 1227/2011 auf die in Abs. 1 bezeichnete Weise, jedoch ohne den Vorsatz, sich oder einem Dritten einen Vermögensvorteil zu verschaffen, verwendet, ist vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(3) Die Tat ist nach Abs. 1 und 2 nicht strafbar, wenn
+- 1. ein Übertragungsnetzbetreiber im Sinne des Art. 3 Abs. 3 der Verordnung (EU) Nr. 1227/2011 Strom kauft, um den sicheren Netzbetrieb zu gewährleisten, oder
+- 2. die jeweils in Art. 3 Abs. 4 lit. a bis c der Verordnung (EU) Nr. 1227/2011 genannten Marktteilnehmer in der dort beschriebenen Weise tätig werden.
+(4) Die Zuständigkeit zur Durchführung des Hauptverfahrens wegen Missbrauchs einer Insider- Information obliegt dem Landesgericht für Strafsachen Wien. Dies gilt auch für das Verfahren wegen einer Tat, die zugleich den Tatbestand des Missbrauchs einer Insider-Information und den einer gerichtlich strafbaren Handlung anderer Art erfüllt.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR40154998","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
