@@ -708,7 +708,7 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 327/1988)
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12127755","since":"1998-01-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 46","id":"NOR40150832","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 **TEIL B.**
 **Berufsbildende Schulen.**
@@ -721,7 +721,7 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (3) Zur Vorbereitung auf die Berufsreifeprüfung sind interessierte Schüler nach Möglichkeit durch Differenzierungsmaßnahmen im Unterricht und durch Freigegenstände zu fördern.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40067213","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 47","id":"NOR40150833","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 § 47. Lehrplan der Berufsschulen.
 (1) Im Lehrplan (§ 6) der Berufsschulen sind als Pflichtgegenstände vorzusehen:
@@ -1420,11 +1420,10 @@ Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können 
 (29) § 4 Abs. 4, § 6 Abs. 3 vierter Satz, § 8a Abs. 2 zweiter Satz, § 16 Abs. 5, § 21b Abs. 4, § 29 Abs. 2, § 43 Abs. 1, § 55a Abs. 2, § 57 Abs. 1, § 68a Abs. 2, § 71 Abs. 1, § 100 Abs. 1, § 108 Abs. 1, § 128c Abs. 3 und 4, § 6 Abs. 1, § 8a Abs. 2 erster Halbsatz, § 6 Abs. 3, § 8a Abs. 2 zweiter Halbsatz, § 8b Abs. 2, § 128c Abs. 8 und § 7 Abs. 6 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12118548","since":"1962-08-09"} -->
+<!-- {"label":"§ 132","id":"NOR40136134","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
-§ 132.
-(1) Mit dem jeweiligen Wirksamwerden der Bestimmungen dieses Bundesgesetzes (§ 131) treten die entsprechenden bisherigen gesetzlichen Vorschriften über die Organisation der in diesem Bundesgesetz geregelten Schularten außer Kraft.
-(2) Die Bestimmungen des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, werden durch dieses Bundesgesetz nur insoweit berührt, als die Vorschriften dieses Bundesgesetzes über die Organisation der entsprechenden Schularten auch für die für die Minderheit in Betracht kommenden Schulen und Einrichtungen gelten.
+**Schulversuche zur neuen Oberstufe**
+§ 132. An zumindest dreijährigen mittleren und höheren Schulen können die Bestimmungen zur neuen Oberstufe (§§ 8a, 43, 57, 71, 100, 108) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 in den Schuljahren 2013/14 bis 2016/17 im Wege von Schulversuchen probeweise angewendet werden. Auf solche Schulversuche findet § 7 mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40136135","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
