@@ -716,19 +716,19 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 **Berufsbildende Pflichtschulen (Berufsschulen)**
 **a) Unmittelbar anzuwendendes Bundesrecht.**
 **§ 46. Aufgabe der Berufsschule**
-(1) Die Berufsschule hat die Aufgabe, in einem berufsbegleitenden fachlich einschlägigen Unterricht den berufsschulpflichtigen Personen die grundlegenden theoretischen Kenntnisse zu vermitteln, ihre betriebliche Ausbildung zu fördern und zu ergänzen sowie ihre Allgemeinbildung zu erweitern.
+(1) (1) Die Berufsschule hat die Aufgabe, berufsschulpflichtigen Personen in Lehr- und Ausbildungsverhältnissen sowie Personen in Ausbildungsverhältnissen, die zum Besuch der Berufsschule berechtigt sind, in einem fachlich einschlägigen Unterricht grundlegende theoretische Kenntnisse zu vermitteln, ihre betriebliche oder berufspraktische Ausbildung zu fördern und zu ergänzen sowie ihre Allgemeinbildung zu erweitern.
 (2) Die Schüler sind im betriebswirtschaftlichen und fachtheoretischen Unterricht durch die Einrichtung von Leistungsgruppen zu fördern, sofern hiefür eigene Schülergruppen gemäß den auf Grund des § 8a Abs. 3 erlassenen Ausführungsgesetzen einzurichten sind.
 (3) Zur Vorbereitung auf die Berufsreifeprüfung sind interessierte Schüler nach Möglichkeit durch Differenzierungsmaßnahmen im Unterricht und durch Freigegenstände zu fördern.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40150833","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
 
-§ 47. Lehrplan der Berufsschulen.
+**§ 47. Lehrplan der Berufsschulen.**
 (1) Im Lehrplan (§ 6) der Berufsschulen sind als Pflichtgegenstände vorzusehen:
 - a) Religion (nach Maßgabe der Bestimmungen des Religionsunterrichtsgesetzes), Deutsch und Kommunikation, Berufsbezogene Fremdsprache, Politische Bildung;
 - b) betriebswirtschaftliche und die für den betreffenden Lehrberuf erforderlichen theoretischen und praktischen Unterrichtsgegenstände.
 (2) An jenen Berufsschulen, an denen Religion nach den Bestimmungen des Religionsunterrichtsgesetzes nicht als Pflichtgegenstand gelehrt wird, ist Religion als Freigegenstand vorzusehen.
-(3) In einem, zwei oder drei Pflichtgegenständen im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichtes sind zwei Leistungsgruppen vorzusehen. Hievon hat eine Leistungsgruppe die zur Erfüllung der Aufgabe der Berufsschule notwendigen Erfordernisse und die andere ein erweitertes oder vertieftes Bildungsangebot zu vermitteln.
+(3) In einem, zwei oder drei Pflichtgegenständen in den Bereichen des betriebswirtschaftlichen und des fachtheoretischen Unterrichts sind zwei Leistungsgruppen vorzusehen. In den Lehrplänen kann vorgesehen werden, dass der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst wird; in diesem Fall sind jene Teile des Pflichtgegenstandes, die in zwei Leistungsgruppen zu unterrichten sind, auszuweisen. Jeweils eine Leistungsgruppe hat die zur Erfüllung der Aufgabe der Berufsschule notwendigen Erfordernisse, die andere ein erweitertes oder vertieftes Bildungsangebot zu vermitteln.
 (4) Ferner sind im Lehrplan Bewegung und Sport als unverbindliche Übung und eine lebende Fremdsprache als Freigegenstand vorzusehen.
 
 ## § 48
