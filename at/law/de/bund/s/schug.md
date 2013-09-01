@@ -42,7 +42,7 @@ language_status: "official"
 (3) Im Sinne dieses Bundesgesetzes sind unter Freizeitpädagogen Erzieher für die Freizeit an ganztägigen Schulformen gemäß § 8 lit. m des Schulorganisationsgesetzes zu verstehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40096096","since":"2008-01-01","amended_by":"BGBl. I Nr. 27/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40150769","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 **2. ABSCHNITT**
 **AUFNAHME IN DIE SCHULE**
@@ -581,7 +581,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 9/2012)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40150930","since":"2013-06-01","amended_by":"BGBl. I Nr. 76/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40150904","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 **Höchstdauer des Schulbesuches**
 § 32. (1) Der Besuch einer allgemeinbildenden Pflichtschule ist längstens bis zum Ende des Unterrichtsjahres des auf die Erfüllung der allgemeinen Schulpflicht folgenden Schuljahres zulässig, soweit in den nachstehenden Absätzen nicht anderes bestimmt ist.
@@ -596,7 +596,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (8) Auf Ansuchen des Schülers kann der Schulleiter die Verlängerung der Dauer für den Abschluß einer mindestens dreistufigen mittleren oder höheren Schule um ein weiteres Schuljahr bewilligen, wenn der längere Schulbesuch durch Krankheit, Wiederholung einer Schulstufe gemäß § 27 Abs. 2 oder gleichwertige Gründe bedingt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40019416","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 33","id":"NOR40150770","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
 
 **Beendigung des Schulbesuches**
 § 33. (1) Ein Schüler hört auf, Schüler einer Schule zu sein, wenn er die lehrplanmäßig letzte Schulstufe abgeschlossen hat. Wenn ein Schüler zur Wiederholung der lehrplanmäßig letzten Schulstufe berechtigt ist (§ 27) und von diesem Recht Gebrauch macht, bleibt er bis zum Abschluß der Wiederholung weiterhin Schüler.
@@ -738,6 +738,25 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 § 41. (1) Der Prüfungskandidat ist berechtigt, im Rahmen der abschließenden Prüfung an einer höheren Schule Zusatzprüfungen zur Reifeprüfung abzulegen, wenn solche gesetzlich vorgesehen sind und an der Schule geeignete Prüfer zur Verfügung stehen. Die Zulassung zur Zusatzprüfung erfolgt auf Antrag des Prüfungskandidaten. Der Prüfungskommission (§ 35) gehört in diesem Fall auch der Prüfer und bei mündlichen Teilprüfungen auch der Beisitzer des Prüfungsgebietes der Zusatzprüfung an. Die Beurteilung der Leistungen des Prüfungskandidaten bei der Zusatzprüfung hat keinen Einfluss auf die Gesamtbeurteilung der abschließenden Prüfung gemäß § 38 Abs. 6; sie ist jedoch, sofern die Zusatzprüfung bestanden wird, im Prüfungszeugnis (§ 39) zu beurkunden.
 (2) Personen, die eine Reifeprüfung, eine Reife- und Diplomprüfung oder eine Reife- und Befähigungsprüfung einer höheren Schule bereits erfolgreich abgelegt haben, sind auf ihr Ansuchen vom Schulleiter einer in Betracht kommenden höheren Schule zur Ablegung von Zusatzprüfungen zur Reifeprüfung zuzulassen. Eine solche Zusatzprüfung kann auch außerhalb der Termine für die abschließende Prüfung der betreffenden Schule stattfinden.
 (3) Die §§ 35 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
+
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40119635","since":"2013-09-01","amended_by":"BGBl. I Nr. 52/2010"} -->
+
+**Bundes-Reifeprüfungskommission**
+§ 41a. (1) Der zuständige Bundesminister hat eine Bundes-Reifeprüfungskommission einzurichten. Diese hat die Aufgaben, alle zentralen Elemente der abschließenden Prüfung gemäß Abschnitt 8a auf Grundlage der vom BIFIE vorgelegten Auswertungs- und Evaluierungsergebnisse begleitend zu evaluieren und den zuständigen Bundesminister bezüglich der Abwicklung der Prüfung strategisch zu beraten.
+(2) Die Bundes-Reifeprüfungskommission besteht aus 13 Mitgliedern, die jährlich zu entsenden sind. Diese sind:
+- - der zuständige Bundesminister oder ein von ihm namhaft zu machender Vertreter als Vorsitzender,
+- - ein Mitglied, das vom zuständigen Bundesminister zu bestellen ist als stellvertretender Vorsitzender,
+- - alternierend je zwei amtsführende Präsidenten der Landesschulräte bzw. des Stadtschulrates für Wien, die durch den zuständigen Bundesminister zu bestellen sind,
+- - drei Experten der Fachdidaktik aus dem universitären Bereich Österreichs, welche durch den zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu entsenden sind,
+- - ein Mitglied, das vom Bundesminister für Wissenschaft und Forschung zu bestellen ist,
+- - ein Mitglied, das von der Universitätskonferenz zu entsenden ist,
+- - ein Mitglied, das vom Zentralausschuss für die Bundeslehrer an allgemein bildenden Schulen und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler an diesen Schulen bestimmt sind (§ 13 Abs. 1 Z 3 lit. a des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 284/1971), zu entsenden ist,
+- - ein Mitglied, das vom Zentralausschuss für die Bundeslehrer an berufsbildenden Schulen und der Anstalten der Lehrer- und Erzieherbildung und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler an diesen Schulen bestimmt sind (§ 13 Abs. 1 Z 3 lit. b des Bundes-Personalvertretungsgesetzes), zu entsenden ist,
+- - ein Mitglied, das von der Bundesschülervertretung zu entsenden ist und
+- - ein Mitglied, das vom Elternbeirat im Bundesministerium für Unterricht, Kunst und Kultur zu entsenden ist.
+(3) Die Bundes-Reifeprüfungskommission hat auf Einladung des Vorsitzenden mindestens zweimal jährlich zusammenzutreten. Die Inhalte jeder Sitzung sind in einem Protokoll festzuhalten.
+(4) Die Bundes-Reifeprüfungskommission ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Die näheren Bestimmungen über die Geschäftsführung sind in einer Geschäftsordnung der Bundes-Reifeprüfungskommission festzulegen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40136260","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
