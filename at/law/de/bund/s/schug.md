@@ -1397,6 +1397,13 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (2) An berufsbildenden höheren Schulen, an höheren Anstalten der Lehrer- und Erzieherbildung, am Werkschulheim und am Realgymnasium sowie am Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik können in den Schuljahren 2012/13 bis 2014/15 neue Formen der Reife- und Diplomprüfung gemäß dem Abschnitt 8 in Verbindung mit § 23 Abs. 1a erprobt werden. Abs. 1 letzter Satz findet Anwendung.
 (3) Die Bestimmungen des Abschnitts 8 und deren Anwendung auf Teilprüfungen der Berufsreifeprüfung an anerkannten Lehrgängen gemäß § 8 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, welche ab 1. April 2016 abgelegt werden, sind der Anerkennung von Lehrgängen zur Vorbereitung auf die Berufsreifeprüfung zu Grunde zu legen.
 
+## § 78c
+<!-- {"label":"§ 78c","id":"NOR40136264","since":"2013-09-01"} -->
+
+**Schulversuche zur neuen Oberstufe**
+§ 78c. (1) An zumindest dreijährigen mittleren und höheren Schulen können in den Schuljahren 2013/14 bis 2016/17 im Wege von Schulversuchen nachstehende Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 probeweise angewendet werden: §§ 11, 19, 19a, 20, 22, 22a, 23 (in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010), 23a, 23b, 25, 26b, 26c, 27, 29, 31e, 36, 36a (in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010), 42, 43, 45, 51, 55c, 61, 64, 70, 71).
+(2) Auf Schulversuche gemäß Abs. 1 findet § 7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
+
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12121799","since":"1986-09-06"} -->
 
