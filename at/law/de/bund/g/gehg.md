@@ -346,7 +346,7 @@ entspricht.
 Spätere Vorrückungen sind sowohl beim Monatsbezug gemäß Z 1 als auch bei demjenigen gemäß Z 2 zu berücksichtigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40031042","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40031043","since":"2013-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Bezüge bei Suspendierung**
 § 13. Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -2243,7 +2243,7 @@ pro Stunde. Auf die für die Höhe dieser Vergütung maßgebende Zahl der Studie
 des Gehalts der Gehaltsstufe 11 der Verwendungsgruppe L 1.
 
 ## § 63b
-<!-- {"label":"§ 63b","id":"NOR40133954","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 63b","id":"NOR40145395","since":"2013-09-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Abgeltung für die Vorbereitung auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung**
 § 63b. (1) Für die Vorbereitung von Prüfungskandidaten auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung nach der Klausurprüfung gebührt
@@ -2257,6 +2257,12 @@ für jede Monatswochenstunde je Klasse im Höchstausmaß der vor der Klausurprü
 - 1. für Lehrer der Verwendungsgruppen L PH und L 1 um 25,7 € und
 - 2. für Lehrer der übrigen Verwendungsgruppen um 22,4 €
 für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
+
+## § 63c
+<!-- {"label":"§ 63c","id":"NOR40139635","since":"2013-09-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Abgeltung für die individuelle Lernbegleitung**
+§ 63c. Für die auf Anordnung der Schulleitung geleistete individuelle Lernbegleitung gemäß § 55c und § 78c des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, gebührt der Lehrperson eine Vergütung. Sie beträgt je abgehaltener Betreuungsstunde 1,5 von Hundert des Gehaltes der Dienstklasse V Gehaltsstufe 2.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12117410","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
