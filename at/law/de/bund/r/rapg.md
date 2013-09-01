@@ -29,9 +29,9 @@ language_status: "official"
 § 3. Die Rechtsanwaltsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission abzulegen. Die Rechtsanwaltsprüfungskommissionen bestehen bei den Oberlandesgerichten für den jeweiligen Oberlandesgerichtssprengel. Ihr gehören an der Präsident des Oberlandesgerichts als Präses, der Vizepräsident des Oberlandesgerichts als sein Stellvertreter und als weitere Mitglieder (Prüfungskommissäre) die erforderliche, durch den Präses im Einvernehmen mit den beteiligten Rechtsanwaltskammern zu bestimmende Anzahl von Richtern und die gleiche Anzahl von Rechtsanwälten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12033858","since":"1986-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40154453","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
-§ 4. Die Prüfungskommissäre aus dem Kreis der Rechtsanwälte werden von den Plenarversammlungen der beteiligten Rechtsanwaltskammern entsprechend dem Verhältnis ihrer Mitgliederzahl für jeweils fünf Jahre gewählt. Die Prüfungskommissäre aus dem Kreis der Richter werden vom Präsidenten des Oberlandesgerichts im Einvernehmen mit den beteiligten Rechtsanwaltskammern für den gleichen Zeitraum bestellt.
+§ 4. Die Prüfungskommissäre aus dem Kreis der Rechtsanwälte werden von den Plenarversammlungen der beteiligten Rechtsanwaltskammern entsprechend dem Verhältnis ihrer Mitgliederzahl für jeweils vier Jahre gewählt. Die Prüfungskommissäre aus dem Kreis der Richter werden vom Präsidenten des Oberlandesgerichts im Einvernehmen mit den beteiligten Rechtsanwaltskammern für den gleichen Zeitraum bestellt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12033887","since":"1986-07-01"} -->
@@ -70,10 +70,10 @@ language_status: "official"
 § 11. Der Prüfungssenat besteht aus vier Mitgliedern, davon zwei aus dem Kreis der Richter und zwei aus dem Kreis der Rechtsanwälte; den Vorsitz führt der Präses oder sein Stellvertreter, bei deren Verhinderung der an Lebensjahren älteste Prüfungskommissär aus dem Kreis der Richter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40095119","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40154454","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
 § 12. (1) Der Vorsitzende des Prüfungssenats hat im Einvernehmen mit den übrigen Mitgliedern des Prüfungssenats die Aufteilung der Prüfungsgegenstände vorzunehmen. Die Aufgaben für die schriftliche Prüfung gemäß § 13 Z 1 und 2 sind jedenfalls von den Prüfungskommissären aus dem Kreis der Rechtsanwälte auszuwählen.
-(2) Die Rechtsgebiete gemäß § 20 Z 4 bis 10 sind jedenfalls von den Rechtsanwälten zu prüfen.
+(2) Die Rechtsgebiete gemäß § 20 Z 5 bis 10 sind jedenfalls von den Rechtsanwälten zu prüfen.
 (3) Bei den mündlichen Prüfungen sind die Mitglieder des Prüfungssenats berechtigt, Fragen auch aus den von ihnen nicht übernommenen Prüfungsgegenständen zu stellen, sofern sie mit ihrem Prüfungsgegenstand in Zusammenhang stehen.
 
 ## § 13
