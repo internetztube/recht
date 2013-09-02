@@ -55,7 +55,7 @@ language_status: "official"
 § 5. Z 7 der Anlage in der Fassung der Z 9 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2011/12 außer Kraft. Z 8 der Anlage in der Fassung der Z 11 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2012/13 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40147209","since":"2013-01-24","amended_by":"BGBl. II Nr. 36/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40147210","since":"2013-09-02","amended_by":"BGBl. II Nr. 36/2013"} -->
 
 **Anlage**
 **Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992 erfüllen:**
@@ -166,7 +166,7 @@ language_status: "official"
 | Komposition | 12 |
 | Instrumental- bzw. Gesangspädagogik (IGP) | 8 |
 **6. Franz Schubert-Konservatorium für Musik und Darstellende Kunst in Wien**
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 | Musiktheorie und Komposition | 12 |
 | Dirigieren | 12 |
 | Blockflöte | 12 |
@@ -266,7 +266,7 @@ language_status: "official"
 | Elementarmusikerziehung | 8 |
 | Gitarre, Harfe | 12 |
 | Instrumentalpädagogik (Gitarre) | 8 |
-| Musical, Modern Dance, Operette, Oper, Schauspiel | 8 |
+| Musical, Operette, Oper | 8 |
 | Jazz (Jazzinstrumente, Jazzgesang und Jazztheorie) | 8 |
 | Instrumental/Gesangspädagogik für Jazz | 8 |
 | Popmusik (Popinstrumente, Pop-Gesang, Songwriting, Instrumental-/Gesangspädagogik) | 8 |
@@ -279,7 +279,7 @@ language_status: "official"
 | Konzertfach-Diplom | 12 |
 | Alte Musik-Diplom | 12 |
 **10. Gustav Mahler Konservatorium**
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 | Tonsatz | 8 |
 | Komposition | 8 |
 | Klavier | 12 |
@@ -315,10 +315,10 @@ language_status: "official"
 | Jazz- und Popularmusik | 8 |
 | Instrumental(Gesangs)pädagogik für Jazz- und Popularmusik | 8 |
 **12. Konservatorium Sunrise_Studios des Herrn Mike Loewenrosen**
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 | Musical | 8 |
 **13. Internationales Musikkonservatorium (IMUK) Graz des Herrn Che-Chu Chen**
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 | Klavier | 12 |
 | Cembalo | 12 |
 | Orgel | 12 |
@@ -341,7 +341,7 @@ language_status: "official"
 | Schlagwerk | 12 |
 | Gesang | 12 |
 **14. Jam Music Lab – Conservatory for Jazz and Popular Music Vienna der Jam Music Lab GmbH**
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 | Gesang | 8 |
 | Klavier | 8 |
 | Gitarre | 8 |
