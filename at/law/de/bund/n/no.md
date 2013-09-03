@@ -2261,11 +2261,23 @@ Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) und die Richtlinie 2006/70/EG der Kommission vom 1. August 2006 mit Durchführungsbestimmungen für die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates hinsichtlich der Begriffsbestimmung von „politisch exponierten Personen“ und der Festlegung der technischen Kriterien für vereinfachte Sorgfaltspflichten sowie für die Befreiung in Fällen, in denen nur gelegentlich oder in sehr eingeschränktem Umfang Finanzgeschäfte getätigt werden (ABl. Nr. L 214 vom 4.8.2006, S. 29), in Art. I (§§ 8a bis 8f, 9, 9a und 12 RAO im Verein mit den geltenden §§ 21b Abs. 2 und 23 RAO sowie dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter – Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) und Art. II (§§ 36a bis 36f, 37, 37a, 49 und 154 NO im Verein mit dem geltenden § 117 sowie den Bestimmungen des X. Hauptstücks der NO) sowie Art. XX (§ 20 RAPG und § 20 NPG) umgesetzt,
 - 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr. L 255 vom 30.9.2005, S. 22) in Art. III (ABAG) und Art. V (§§ 24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG) umgesetzt.
 
-## Art. 17 § 6
-<!-- {"label":"Art. 17 § 6","id":"NOR40114709","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+## Art. 17 § 3
+<!-- {"label":"Art. 17 § 3","id":"NOR40156020","since":"2013-09-03"} -->
 
-**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 6, 6a, 11 und 117a, RGBl. Nr. 75/1871)**
-§ 6. §§ 1 Abs. 2, 2 Abs. 4, 3, 5 Abs. 1a, 15 Abs. 2 und 30 Abs. 1, 1a und 3 RAO (Art. I), §§ 6 Abs. 1, 6a, 11 und 117a NO (Art. II), § 7 Notariatsprüfungsgesetz (Art. X) sowie § 2 Abs. 1 und § 7 Rechtsanwaltsprüfungsgesetz (Art. XI) sind erst auf rechtswissenschaftliche Studien anzuwenden, die nach dem 31. August 2009 begonnen werden, wobei die Fortsetzung des Studiums an einer anderen Universität keinen Einfluss auf den schon begonnen Fristenlauf hat; liegen dem zur Ausübung der Rechtsanwaltschaft oder für die Ernennung zum Notar erforderlichen Studium des österreichischen Rechts (§§ 3 RAO, 6a NO) mehrere Studien zu Grunde (§ 54 ff. Universitätsgesetz 2002), so ist die ab dem 1. September 2009 geltende Rechtslage auch bereits dann anzuwenden, wenn lediglich das abschließende rechtswissenschaftliche Studium, durch dessen Absolvierung die Voraussetzungen des § 3 RAO bzw. § 6a NO insgesamt erfüllt werden, nach dem 31. August 2009 begonnen wird.
+**(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 5, 21, 36c, 117a, 118a, 125, 132, 134, 137, 138, 141b, 141f, 153, 164, 167, 169 und 171, RGBl. Nr. 75/1871)**
+§ 3. Die Zuständigkeit zur Weiterführung der mit Ablauf des 31. Dezember 2013 beim Ständigen Ausschuss der Österreichischen Notariatskammer in Angelegenheiten nach §§ 117a Abs. 4 und 118a Abs. 3 NO anhängigen Verfahren geht auf das Oberlandesgericht als Dienstgericht für Notare über.
+
+## Art. 17 § 4
+<!-- {"label":"Art. 17 § 4","id":"NOR40156021","since":"2013-09-03"} -->
+
+**(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 5, 21, 36c, 117a, 118a, 125, 132, 134, 137, 138, 141b, 141f, 153, 164, 167, 169 und 171, RGBl. Nr. 75/1871)**
+§ 4. Die Zuständigkeit zur Weiterführung der mit Ablauf des 31. Dezember 2013 beim Berufungssenat in Ordnungsstrafsachen gemäß § 168 Abs. 1 NO anhängigen Verfahren geht auf das Oberlandesgericht als Disziplinargericht für Notare über.
+
+## Art. 17 § 6
+<!-- {"label":"Art. 17 § 6","id":"NOR40156022","since":"2013-09-03"} -->
+
+**(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 5, 21, 36c, 117a, 118a, 125, 132, 134, 137, 138, 141b, 141f, 153, 164, 167, 169 und 171, RGBl. Nr. 75/1871)**
+§ 6. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## Art. 17 § 7
 <!-- {"label":"Art. 17 § 7","id":"NOR40094882","since":"2007-12-29"} -->
