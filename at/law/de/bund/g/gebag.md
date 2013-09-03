@@ -1017,6 +1017,12 @@ fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, So
 (7) Art. 7 Z 4 (§ 41 Abs. 1 GebAG) ist auf Entscheidungen anzuwenden, die nach dem 30. Juni 2009 ergangen sind.
 (Anm.: Abs. 8 bis 13 betreffen andere Rechtsvorschriften)
 
+## Art. 17 § 6
+<!-- {"label":"Art. 17 § 6","id":"NOR40155625","since":"2013-09-03"} -->
+
+**(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 20,22 und 23a, BGBl. Nr. 136/1975)**
+§ 6. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
 ## Art. 17 § 19
 <!-- {"label":"Art. 17 § 19","id":"NOR40095151","since":"2007-12-29"} -->
 
