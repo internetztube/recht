@@ -1019,10 +1019,10 @@ Durch dieses Bundesgesetz werden
 § 5. § 1a Abs. 5 RAO (Art. I) ist auf Anträge anzuwenden, die nach dem 31. Dezember 2007 beim Firmenbuchgericht einlangen.
 
 ## Art. 17 § 6
-<!-- {"label":"Art. 17 § 6","id":"NOR40114081","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"Art. 17 § 6","id":"NOR40155917","since":"2013-09-03"} -->
 
-**(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 1, 2, 3, 5, 15 und 30, RGBl. Nr. 96/1868)**
-§ 6. §§ 1 Abs. 2, 2 Abs. 4, 3, 5 Abs. 1a, 15 Abs. 2 und 30 Abs. 1, 1a und 3 RAO (Art. I), §§ 6 Abs. 1, 6a, 11 und 117a NO (Art. II), § 7 Notariatsprüfungsgesetz (Art. X) sowie § 2 Abs. 1 und § 7 Rechtsanwaltsprüfungsgesetz (Art. XI) sind erst auf rechtswissenschaftliche Studien anzuwenden, die nach dem 31. August 2009 begonnen werden, wobei die Fortsetzung des Studiums an einer anderen Universität keinen Einfluss auf den schon begonnen Fristenlauf hat; liegen dem zur Ausübung der Rechtsanwaltschaft oder für die Ernennung zum Notar erforderlichen Studium des österreichischen Rechts (§§ 3 RAO, 6a NO) mehrere Studien zu Grunde (§ 54 ff. Universitätsgesetz 2002), so ist die ab dem 1. September 2009 geltende Rechtslage auch bereits dann anzuwenden, wenn lediglich das abschließende rechtswissenschaftliche Studium, durch dessen Absolvierung die Voraussetzungen des § 3 RAO bzw. § 6a NO insgesamt erfüllt werden, nach dem 31. August 2009 begonnen wird.
+**(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 5a, 8c, 23, 24b, 26, 30, 34, 45a, 56a und 58, RGBl. Nr. 96/1868)**
+§ 6. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## Art. 17 § 7
 <!-- {"label":"Art. 17 § 7","id":"NOR40094779","since":"2007-12-29"} -->
