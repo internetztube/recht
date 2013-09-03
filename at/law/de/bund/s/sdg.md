@@ -270,6 +270,11 @@ eingetragen werden.
 
 § 16d. Die §§ 6 und 16c in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 treten mit 1. April 2009 in Kraft. § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2009 ist auf Rezertifizierungsverfahren anzuwenden, bei denen die Befristung der aufrechten Eintragung nach dem 31. Dezember 2009 endet.
 
+## § 16e
+<!-- {"label":"§ 16e","id":"NOR40155698","since":"2013-09-03","amended_by":"BGBl. I Nr. 190/2013"} -->
+
+§ 16e. § 4 Abs. 3, § 6 Abs. 2 und § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 treten mit 1. Jänner 2014 in Kraft und sind in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 auf alle nach dem 31. Dezember 2013 offenen Anträge und Entscheidungen anzuwenden.
+
 ## § 16f
 <!-- {"label":"§ 16f","id":"NOR40154460","since":"2013-08-01","amended_by":"BGBl. I Nr. 159/2013"} -->
 
@@ -304,3 +309,9 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) und die Richtlinie 2006/70/EG der Kommission vom 1. August 2006 mit Durchführungsbestimmungen für die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates hinsichtlich der Begriffsbestimmung von „politisch exponierten Personen“ und der Festlegung der technischen Kriterien für vereinfachte Sorgfaltspflichten sowie für die Befreiung in Fällen, in denen nur gelegentlich oder in sehr eingeschränktem Umfang Finanzgeschäfte getätigt werden (ABl. Nr. L 214 vom 4.8.2006, S. 29), in Art. I (§§ 8a bis 8f, 9, 9a und 12 RAO im Verein mit den geltenden §§ 21b Abs. 2 und 23 RAO sowie dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter – Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) und Art. II (§§ 36a bis 36f, 37, 37a, 49 und 154 NO im Verein mit dem geltenden § 117 sowie den Bestimmungen des X. Hauptstücks der NO) sowie Art. XX (§ 20 RAPG und § 20 NPG) umgesetzt,
 - 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr. L 255 vom 30.9.2005, S. 22) in Art. III (ABAG) und Art. V (§§ 24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG) umgesetzt.
+
+## Art. 17 § 6
+<!-- {"label":"Art. 17 § 6","id":"NOR40155699","since":"2013-09-03"} -->
+
+**(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 4, 6 und 11, BGBl. Nr. 137/1975)**
+§ 6. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
