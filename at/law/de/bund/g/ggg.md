@@ -63,12 +63,12 @@ language_status: "official"
 (3) Die im Tarif „für jede Seite“ festgesetzte Gebühr ist im vollen Betrag zu bezahlen, auch wenn die Seite nur teilweise beschrieben ist. Unbeschriebene Seiten sind bei der Berechnung der Gebühr nicht zu berücksichtigen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40144780","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2013"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40155720","since":"2013-09-03","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **II. Art der Gebührenentrichtung**
 § 4. (1) Die Gebühren nach diesem Bundesgesetz und sonstige nach dem GEG einzubringende Beträge können durch Verwendung von Bankkarten mit Bankomatfunktion oder Kreditkarten, durch Einzahlung oder Überweisung auf das Konto des zuständigen Gerichts oder durch Bareinzahlung bei diesem Gericht entrichtet werden.
 (2) Wird der Anspruch des Bundes auf die Gebühren mit der Überreichung der Eingabe begründet, so ist die Entrichtung der Gebühren durch Befestigung eines Beleges auf dem Schriftsatz nachzuweisen.
-(3) Sämtliche Gebühren können auch durch Abbuchung und Einziehung entrichtet werden, wenn die Justiz zur Einziehung der Gebühren auf eines der Justizkonten ermächtigt ist und die Eingabe die Angabe des Kontos, von dem die Gebühren einzuziehen sind, und allenfalls den höchstens abzubuchenden Betrag enthält. Durch die Angabe des Kontos, von dem die Gerichtsgebühren einzuziehen sind, oder des Anschriftscodes, unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, gilt als Zustimmung zum Gebühreneinzug im Sinne des § 34 ZaDiG.
+(3) Sämtliche Gebühren können auch durch Abbuchung und Einziehung entrichtet werden, wenn die Justiz zur Einziehung der Gebühren auf eines der Justizkonten ermächtigt ist und die Eingabe die Angabe des Kontos, von dem die Gebühren einzuziehen sind, und allenfalls den höchstens abzubuchenden Betrag enthält. Die Angabe des Kontos, von dem die Gerichtsgebühren einzuziehen sind, oder des Anschriftscodes, unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, gilt als Zustimmung zum Gebühreneinzug im Sinne des § 34 ZaDiG.
 (4) Wird eine Eingabe im Weg des elektronischen Rechtsverkehrs (§§ 89a bis 89d GOG) eingebracht, so sind jene Gebühren, bei denen der Anspruch des Bundes auf die Gebühren mit der Überreichung der Eingabe begründet wird (einschließlich der Gebühren nach Tarifpost 10 Z I lit. b Z 5a), durch Abbuchung und Einziehung zu entrichten; in diesem Fall darf ein höchstens abzubuchender Betrag nicht angegeben werden.
 (5) Die Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG ist nach Maßgabe dieser Gesetzesbestimmung durch Abbuchung und Einziehung zu entrichten.
 (6) Die Bundesministerin für Justiz hat nach den Grundsätzen einer einfachen und sparsamen Verwaltung durch Verordnung die näheren Umstände für den Nachweis der Gebührenentrichtung (Abs. 2) sowie für das Abbuchungs- und Einziehungsverfahren (Abs. 3 bis 5) zu regeln. Für das Abbuchungs- und Einziehungsverfahren ist jeweils ein Justizkonto zu bestimmen und nach Maßgabe der technischen Möglichkeiten der Zeitpunkt festzulegen, ab dem Gebühren durch Abbuchung und Einziehung entrichtet werden können.
@@ -917,7 +917,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40154200","since":"2013-08-01","amended_by":"BGBl. I Nr. 158/2013"} -->
+<!-- {"label":"Art. 6","id":"NOR40155724","since":"2013-09-03","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1000,7 +1000,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 - 51. § 31a in der Fassung der Grundbuchsgebührennovelle, BGBl. I Nr. 1/2013, ist auf die dort mit Verweis auf §§ 26 Abs. 4 und 31 Abs. 1, Anmerkungen 1a und 6 zur Tarifpost 9 sowie Anmerkung 1a zur Tarifpost 10 angeführten Beträge mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung dieser Beträge die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 - 52. §§ 2, 28 sowie die Anmerkung 8 zur Tarifpost 7, die Tarifpost 12 lit. b Z 8, lit. g, i und j sowie die Anmerkungen 6 bis 10 zur Tarifpost 12 in der Fassung des Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013, treten mit 1. Februar 2013 in Kraft. § 31a ist auf die mit dem Kindschafts- und Namensrechts-Änderungsgesetzes 2013, BGBl. I Nr. 15/2013 neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung dieser Beträge die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 - 53. Die Tarifposten 3 und 12 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2013 treten mit 1. Jänner 2014 in Kraft. Sie sind anzuwenden, wenn der das gerichtliche Verfahren einleitende Schriftsatz nach dem 31. Dezember 2013 bei Gericht angebracht wird. § 31a ist auf die mit diesem Bundesgesetz in den Tarifposten 3 lit. b und 12. lit. f neu geschaffenen Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung dieser Gebührenbeträge die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
-- 54. (Anm. wurde nicht vergeben)
+- 54. Die Anmerkung 2 zur Tarifpost 1, die Anmerkung 1a zur Tarifpost 2 und die Anmerkung 1a zur Tarifpost 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 treten mit 1. Juli 2013 in Kraft, und sind anzuwenden, wenn der die Gebühren auslösende Schriftsatz nach dem 30. Juni 2013 bei Gericht einlangt oder der Beginn der Niederschrift nach diesem Zeitpunkt liegt. § 2 Z 1 lit. k, § 7 Abs. 1 Z 1a, § 21 Abs. 4, § 30 Abs. 3 und 3a, und die Tarifpost 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 treten mit 1. Jänner 2014 in Kraft. Tarifpost 13a ist auf Rechtsmittelverfahren nicht anzuwenden, in denen das Rechtsmittel vor dem 1. Jänner 2014 bei der Behörde eingelangt ist. § 31a ist auf die mit dem Bundesgesetz BGBl. I Nr. 190/2013 neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung jeweils die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist, wobei die erstmalige Neufestsetzung erst dann zu erfolgen hat, wenn der Schwellenwert des § 31a zum zweiten Mal überschritten wird.
 - 55. Die Tarifpost 12 lit. a Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2013 tritt mit 1. November 2013 in Kraft. § 31a ist auf die in dieser Tarifpost neugeschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung des zugrundeliegenden Betrags die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 
 ## Art. 7
@@ -1072,6 +1072,12 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 **(Anm.: aus BGBl. I Nr. 106/1999, zu § 10, BGBl. Nr. 501/1984)**
 - 1. Die Z 4, 5 und 11 des Art. XVII treten mit 1. Oktober 1999 in Kraft; im übrigen tritt Art. XVII mit 1. Jänner 2000 in Kraft.
 - 2. Auf die Pauschalgebühren in zivilgerichtlichen Verfahren und Exekutionsverfahren (Tarifposten 1 bis 4), auf die Eintragungsgebühren für bücherliche Eintragungen im Rahmen eines Exekutionsverfahrens (Tarifpost 9 lit. b in Verbindung mit Anmerkung 3 zur Tarifpost 4) sowie auf die Eintragungsgebühren für Vormerkungen von Pfandrechten gemäß § 38 lit. c GBG 1955 ist § 10 GGG, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift, der Exekutionsantrag oder das Grundbuchsgesuch nach dem 30. September 1999 bei Gericht angebracht wird, in der Fassung dieses Bundesgesetzes, ansonsten aber in der bisher in Geltung gestandenen Fassung anzuwenden.
+
+## Art. 17 § 6
+<!-- {"label":"Art. 17 § 6","id":"NOR40155725","since":"2013-09-03"} -->
+
+**(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 2, 4, 7, 21, 30 und 32, BGBl. Nr. 501/1984)**
+§ 6. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## Art. 18 § 1
 <!-- {"label":"Art. 18 § 1","id":"NOR40109629","since":"2010-01-01"} -->
