@@ -129,3 +129,11 @@ language_status: "official"
 Überschussbeträge sind in Eurobeträgen zurückzuzahlen;
 Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wertkarten sind bis spätestens 30. Juni 2002 der zuständigen Verwahrungsabteilung zur Prüfung zurückzustellen.
 (Anm.: Z 6 und Z 7 betreffen andere Rechtsvorschriften)
+
+## Art. 17 § 6
+<!-- {"label":"Art. 17 § 6","id":"NOR40155642","since":"2013-09-03"} -->
+
+**Artikel 17**
+**Inkrafttreten, Übergangsbestimmungen, Vollziehung und personenbezogene Ausdrücke**
+**(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 6 und 8, BGBl. Nr. 182/1962)**
+§ 6. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
