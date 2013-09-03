@@ -192,7 +192,7 @@ Insbesondere verlieren ihre Wirksamkeit:
   - h) vom 28. März 1935, Deutsche Justiz S. 480, in der Fassung der Allgemeinen Verfügungen vom 7. Februar 1942, Deutsche Justiz S. 117, vom 24. Juli 1944, Deutsche Justiz S. 219, und vom 8. September 1944, Deutsche Justiz S. 238, sowie die Allgemeinen Verfügungen vom 25. Oktober 1941, Deutsche Justiz S. 1022, vom 7. April 1943, Deutsche Justiz S. 231, und vom 6. August 1943, Deutsche Justiz S. 405, über den Erlaß von Gerichtskosten und anderen Justizverwaltungsabgaben.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40144776","since":"2013-01-11","amended_by":"BGBl. I Nr. 1/2013"} -->
+<!-- {"label":"§ 19a","id":"NOR40155904","since":"2013-09-03","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 19a. (1) § 6 Abs. 1 und § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
 (2) § 1 Z 2 bis 4, § 2 Abs. 2, § 6 Abs. 1, § 6a, § 7 Abs. 2 und 7, § 9 Abs. 1 bis 4, § 11 Abs. 3 und 4, § 13 Abs. 1a, § 14a und § 18 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft. § 9 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 ist anzuwenden, wenn der Stundungs- oder Nachlassantrag nach dem 31. Dezember 2001 eingebracht wird.
@@ -204,6 +204,13 @@ Insbesondere verlieren ihre Wirksamkeit:
 (8) § 14a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2009 tritt mit 1. Juli 2010 in Kraft und ist auf alle Insolvenzverfahren anzuwenden, die nach dem 30. Juni 2010 eröffnet werden. Wird das Insolvenzverfahren wieder aufgenommen (§ 158 Abs. 2 IO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
 (9) § 5 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft und ist auf Verwahrnisse anzuwenden, die sich nach dem 31. Dezember 2010 in Verwahrung befinden.
 (10) §§ 6 Abs. 1 und 7 Abs. 5 in der Fassung der Grundbuchsgebührennovelle, BGBl. I Nr. 1/2013, treten mit 1. Jänner 2013 in Kraft. § 7 Abs. 5 ist anzuwenden, wenn der Berichtigungsantrag nach dem 31. Dezember 2012 eingebracht wird.
+(11) § 1 Z 2, §§ 6 bis 7, § 8 Abs. 1 und 2, § 9 Abs. 3 und 4 und § 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 7a, 14 und 15 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
+(12) Gegen Entscheidungen der Einbringungsbehörden nach diesem Bundesgesetz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 190/2013, die vor Ablauf des 31. Dezember 2013 ergangen (Genehmigungsdatum) sind, jedoch erst nach Ablauf des 31. Dezember 2013 zugestellt werden, kann die Partei, der die Entscheidung erst nach Ablauf des 31. Dezember 2013 zugestellt wird, wie folgt Rechtsmittel ergreifen:
+- 1. War gegen eine solche Entscheidung ein ordentliches Rechtsmittel zulässig, so kann innerhalb von vier Wochen Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG an das Bundesverwaltungsgericht erhoben werden. Eine solche Beschwerde und eine Beschwerde nach § 3 Abs. 1 Verwaltungsgerichtsbarkeits-Übergangsgesetz, für die sich die Rechtsmittelfrist bis zum 29. Jänner 2014 verlängert, ist bei der nach § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 zuständigen Behörde einzubringen, die nach Maßgabe des § 14 VwGVG eine Beschwerdevorentscheidung erlassen kann.
+- 2. War gegen eine solche Entscheidung eine Beschwerde gemäß Art. 130 Abs. 1 lit. a B-VG in der bis zum Ablauf des 31. Dezember 2013 geltenden Fassung beim Verwaltungsgerichtshof zulässig, so kann innerhalb von sechs Wochen in sinngemäßer Anwendung des Art. 133 Abs. 1 Z 1 B-VG Revision beim Verwaltungsgerichtshof erhoben werden.
+- 3. War gegen eine solche Entscheidung eine Beschwerde gemäß Art. 144 Abs. 1 B-VG in der bis zum Ablauf des 31. Dezember 2013 geltenden Fassung beim Verfassungsgerichtshof zulässig, so kann innerhalb von sechs Wochen Beschwerde gemäß Art. 144 Abs. 1 B-VG beim Verfassungsgerichtshof erhoben werden.
+Jeder Bescheid, der nach Ablauf des 30. September 2013 genehmigt wird, hat einen Hinweis auf diese Rechtsfolgen zu enthalten.
+(13) Ist der Bescheid einer Einbringungsbehörde, die mit Ende des 31. Dezember 2013 zur Erlassung dieses Bescheides zuständig war, die mit 1. Jänner 2014 jedoch nicht mehr dafür zuständig ist, vor Ablauf des 31. Dezember 2013 ergangen (Genehmigungsdatum), und wurde dieser Bescheid der Partei nicht bis zum Ablauf des 30. Juni 2014 gültig zugestellt, so tritt der Bescheid in Ansehung dieser Partei von Gesetzes wegen außer Kraft. Die Zuständigkeit zur Weiterführung der bei den Einbringungsbehörden nach diesem Bundesgesetz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 190/2013 mit Ablauf des 31. Dezember 2013 anhängigen oder wieder anhängig gewordenen Rechtsmittelverfahren geht nach Maßgabe des Art. 151 Abs. 51 Z 8 B-VG in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 auf das Bundesverwaltungsgericht über; in Verfahren, die bis zum Ablauf des 31. Dezember 2013 vom Kostenbeamten geführt wurden, entscheidet nach Ablauf des 31. Dezember 2013 die nach § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 zuständige Behörde; diese Behörde entscheidet auch in allen noch oder wieder in erster Instanz anhängigen Verfahren und über die Wiederaufnahme von und die Wiedereinsetzung in den vorigen Stand in solchen Verfahren.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12027001","since":"1962-11-01"} -->
@@ -229,6 +236,12 @@ Insbesondere verlieren ihre Wirksamkeit:
 - 4. Bis zum Ablauf des 31. Dezember 2001 nicht verwendete Gerichtskostenmarken können bis 30. Juni 2002 an die Rechnungsführer der Gerichte gegen entsprechende Eurobeträge rückverkauft werden.
 - 5. Freistempelmaschinen mit Gebühreneinstellung sind bis spätestens 30. Juni 2002 der zuständigen Verwahrungsabteilung beim Oberlandesgericht zur Vorschussabrechnung vorzuführen; Überschussbeträge sind in Eurobeträgen zurückzuzahlen; Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wertkarten sind bis spätestens 30. Juni 2002 der zuständigen Verwahrungsabteilung zur Prüfung zurückzustellen.
 (Anm.: Z 6 und 7 betreffen andere Rechtsvorschriften)
+
+## Art. 17 § 6
+<!-- {"label":"Art. 17 § 6","id":"NOR40155906","since":"2013-09-03"} -->
+
+**(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 1, 6, 6a, 6b, 7, 8, 9, 11a und 19a, BGBl. Nr. 288/1962)**
+§ 6. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160354","since":"1998-01-01"} -->
