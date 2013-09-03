@@ -527,7 +527,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 § 36. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40109055","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40155859","since":"2013-09-03","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **6. Teil**
 **In-Kraft-Treten, Schluss- und Übergangsbestimmungen**
@@ -535,6 +535,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 § 37. (1) § 1 Z 6 bis 8, § 2, § 3 Z 1, 1a und 4, § 4 Z 1 und 2, § 5 Abs. 1 bis 4, § 7 Z 6, 8 und 12 bis 14, § 11 Abs. 1, 1a und 3, § 12, § 14 bis § 19, § 21 Abs. 1, § 22 bis § 27d, § 28 Abs. 7 und 8, § 30 Abs. 3 und 4, § 31 Abs. 3, § 33 Abs. 1 bis 3 und 7, § 34, § 35 Abs. 1 und 2 und § 37 bis § 39 in der Fassung des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, treten mit 20. Mai 2006 in Kraft.
 (2) §§ 1, 16 und 27d in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 treten am 15. Dezember 2007 in Kraft.
 (3) § 24 Abs. 2, § 26a Abs. 3 und § 27a Abs. 5 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft. § 27a Abs. 5 ist auf Hauptversammlungen anzuwenden, die nach dem 31. Juli 2009 einberufen werden.
+(4) § 30 Abs. 1 und 2, § 30a und § 35 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013, treten mit 1. Jänner 2014 in Kraft. § 30a in der Fassung dieses Bundesgesetzes ist auf Bescheide der Übernahmekommission anzuwenden, die nach dem 31. Dezember 2013 erlassen wurden. Auf bis zu diesem Zeitpunkt erlassene Bescheide sind die bis dahin in Geltung stehenden Vorschriften weiter anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40078296","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
@@ -598,3 +599,9 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 **Schlussbestimmungen**
 (Anm.: aus BGBl. I Nr. 71/2009, zu den §§ 1, 16, 24, 26a und 27a, BGBl. I Nr. 127/1998)
 § 2. Mit diesem Bundesgesetz wird die Richtlinie 2007/36/EG des Europäischen Parlaments und des Rates vom 11. Juli 2007 über die Ausübung bestimmter Rechte von Aktionären in börsenotierten Gesellschaften, ABl. Nr. L 184 vom 14.7.2007, S. 17, umgesetzt.
+
+## Art. 17 § 6
+<!-- {"label":"Art. 17 § 6","id":"NOR40155861","since":"2013-09-03"} -->
+
+(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 30, 30a und 35, BGBl. I Nr. 127/1998)
+§ 6. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
