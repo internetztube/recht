@@ -240,7 +240,7 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 38. Soweit in anderen Gesetzen auf die Vorschriften des Gesetzes vom 6. Februar 1869, R. G. Bl. Nr. 18, verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Gesetzes.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40138417","since":"2012-04-21","amended_by":"BGBl. I Nr. 30/2012"} -->
+<!-- {"label":"§ 39","id":"NOR40155671","since":"2013-09-03","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 39. (1) Mit der Vollziehung dieses Gesetzes, das drei Monate nach seiner Kundmachung in Kraft tritt, ist der Bundesminister für Justiz betraut.
 (2) §§ 2, 13, 14 Abs. 1, §§ 15, 16, 18 bis 20, 22, 32, 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 treten mit 1. Jänner 2009 in Kraft. Gleichzeitig treten §§ 17, 22a, 28a und 30 außer Kraft.
@@ -248,6 +248,7 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 (4) Auf Pläne und Bescheinigungen, die nach dem 31. Dezember 2008 noch nicht im Geschäftsregister der Vermessungsbehörde gespeichert sind, ist § 2 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 100/2008 geltenden Fassung weiter anzuwenden.
 (5) Nach dem 31. Dezember 2008 sind die §§ 13, 15, 16, 18 und 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 auch dann anzuwenden und § 17 ist auch dann nicht mehr anzuwenden, wenn der Anmeldungsbogen vor dem 1. Jänner 2009 beim Grundbuchsgericht eingelangt ist.
 (6) § 2, § 3 Abs. 3, § 4 Abs. 4, § 18, § 20 Abs. 1 und § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2012 treten mit 1. Mai 2012 in Kraft. § 3a in der Fassung dieses Bundesgesetzes tritt mit 1. November 2012 in Kraft.
+(7) § 13 Abs. 1 und § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 treten mit 1. Juli 2013 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160184","since":"1961-07-06"} -->
@@ -255,6 +256,12 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 **Artikel II.**
 **(Anm.: aus BGBl. Nr. 166/1961, zu § 13, BGBl. Nr. 3/1930)**
 Bei der Anwendung des § 13 Abs. 5 lit. c des Liegenschaftteilungsgesetzes sind lastenfreie Abschreibungen von einem belasteten Grundbuchskörper, die vor dem Wirksamwerden dieses Bundesgesetzes vorgenommen worden sind, solchen auf Grund des § 13 Abs. 5 lit. c des Liegenschaftsteilungesgesetzes in seiner nunmehrigen Fassung gleichzuhalten.
+
+## Art. 17 § 6
+<!-- {"label":"Art. 17 § 6","id":"NOR40155672","since":"2013-09-03"} -->
+
+**(Anm.: aus BGBl. I Nr. 190/2013, zu den §§ 13 und 16, BGBl. Nr. 3/1930)**
+§ 6. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR40046948","since":"2005-01-01"} -->
