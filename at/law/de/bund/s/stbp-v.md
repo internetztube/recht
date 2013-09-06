@@ -76,32 +76,47 @@ aufweisen. Alle übrigen Prüfungsarbeiten sind mit „Nicht bestanden“ zu beu
 **Sprachliche Gleichbehandlung**
 § 7. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40155831","since":"2013-09-06","amended_by":"BGBl. II Nr. 260/2013"} -->
+
+**Inkrafttreten**
+§ 9. Die §§ 2 Abs. 1 Z 1, 3 Abs.1 und 2, 4 Abs. 4 bis 6, 5 Abs. 2 Z 2 und der Schlusssatz, § 6 Abs. 1 und 1a sowie § 8 in der Fassung BGBl. II Nr. 260/2013 treten mit 1. November 2013 in Kraft. § 6 Abs. 1a in der Fassung BGBl. II Nr. 260/2013 tritt mit Ablauf des 31. Dezember 2013 außer Kraft. § 6 Abs. 4 in der Fassung BGBl. II Nr. 260/2013 tritt mit 1. Jänner 2014 in Kraft.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40076914","since":"2006-04-04"} -->
+<!-- {"label":"Anl. 1","id":"NOR40155832","since":"2013-09-06","amended_by":"BGBl. II Nr. 260/2013"} -->
 
 **Anlage A**
 **Prüfungsstoffabgrenzung I**
-nach § 10a Abs. 6 StbG
+**nach § 10a Abs. 6 StbG**
 **Vorwort**
-Die Prüfungsstoffabgrenzung I dient als Leitfaden für die inhaltliche und methodische Vermittlung der Grundkenntnisse der demokratischen Ordnung und der Geschichte Österreichs. Sie hat sich inhaltlich und methodisch-didaktisch am Lehrplan der 4. Klasse Hauptschule für den Unterrichtsgegenstand „Geschichte und Sozialkunde“ zu orientieren.
-Das erworbene Wissen des Staatsbürgerschaftswerbers soll jedoch keinen Abschluss einer Schulausbildung im genannten Unterrichtsfach im herkömmlichen Sinn ersetzen, sondern dazu beitragen, dem Staatsbürgerschaftswerber die politischen und staatlichen Institutionen, die Rechte und Pflichten der Staatsbürger sowie die Grundzüge der Geschichte Österreichs näher zu bringen.
-Die Ablegung der Prüfung dient im Hinblick auf den erfolgreichen Abschluss seiner Integration in Österreich vor allem dazu, festzustellen, ob sich der Staatsbürgerschaftswerber mit den genannten Themenbereichen ausreichend auseinandergesetzt und sich diese angeeignet hat. Bei der Prüfung ist dem Staatsbürgerschaftswerber die Gelegenheit zu geben, seine erworbenen Kenntnisse und Fähigkeiten über die betreffenden Themenbereiche nachzuweisen.
-**A. Prüfungsgebiet 1: Grundkenntnisse der demokratischen Ordnung der Republik Österreich**
+Die Prüfungsstoffabgrenzung I dient als Leitfaden für die inhaltliche und methodische Vermittlung der Grundkenntnisse der demokratischen Ordnung und der sich daraus ableitbaren Grundprinzipien sowie der Geschichte Österreichs. Sie hat sich inhaltlich am Niveau des Lehrplanes der 4. Klasse Hauptschule für den Unterrichtsgegenstand „Geschichte und Sozialkunde“ zu orientieren.
+Das erworbene Wissen des Staatsbürgerschaftswerbers soll jedoch keinen Abschluss einer Schulausbildung im genannten Unterrichtsfach im herkömmlichen Sinn ersetzen, sondern dazu beitragen, dem Staatsbürgerschaftswerber die politischen und staatlichen Institutionen, die Rechte und Pflichten der Staatsbürger als Grundlagen für ein gedeihliches und geordnetes Zusammenleben sowie die Grundzüge der Geschichte Österreichs näher zu bringen.
+Die Ablegung der Prüfung dient im Hinblick auf den erfolgreichen Abschluss seiner Integration in Österreich vor allem dazu, festzustellen, ob sich der Staatsbürgerschaftswerber mit den genannten Themenbereichen ausreichend auseinandergesetzt und sich das zugrundeliegende Wissen angeeignet hat. Bei der Prüfung ist dem Staatsbürgerschaftswerber die Gelegenheit zu geben, seine erworbenen Kenntnisse und Fähigkeiten über die betreffenden Themenbereiche nachzuweisen.
+**A. Prüfungsgebiet 1**
+**Grundkenntnisse der demokratischen Ordnung der Republik Österreich und die sich daraus ableitbaren Grundprinzipien**
 Themenbereiche:
-- 1. Aufbau und Organisation der Republik Österreich;
-- 2. Staatliche Institutionen und politisches System;
-- 3. Grund- und Freiheitsrechte;
-- 4. Rechtsschutzmöglichkeiten;
-- 5. Möglichkeiten politischer Mitbestimmung und Mitverantwortung, insbesondere Wahlrecht.
-**B. Prüfungsgebiet 2: Grundkenntnisse über die Geschichte Österreichs**
+- 1. Die Menschenwürde
+- 2. Österreich als liberaler Staat
+- 3. Österreich als Rechtsstaat
+- 4. Österreich als Demokratie
+- 5. Österreich als Republik
+- 6. Österreich als Bundesstaat
+- 7. Gewaltenteilung in Österreich
+- 8. Österreich als Mitglied der Europäischen Union
+**B. Prüfungsgebiet 2**
+**Grundkenntnisse über die Geschichte Österreichs**
 Themenbereiche:
-- 1. Geschichtlicher Kurzüberblick über die Geschichte Österreichs ab 996
-- 2. Demokratie, Entstehung und Bedingungen diktatorischer Systeme, Methoden totalitärer Herrschaft: Faschismus, Nationalsozialismus, Kommunismus;
-- 3. Entwicklung und Krise der Demokratie in Österreich – Verfassung, Parteien, Wehrverbände, autoritäres System, Bürgerkrieg, NS-Zeit;
-- 4. Österreich – die Zweite Republik;
-- 5. Europa und seine Integration.
+- 1. Frühe Siedler
+- 2. Die Herrschaft der Habsburger und die Auswirkungen auf das heutige Österreich
+- 3. Umbrüche im 19. Jahrhundert
+- 4. Der Aufstieg der Nationalstaaten und das Ende der Habsburger-Monarchie
+- 5. 1918-1938: das Ende der Monarchie, die Erste Republik und der Ständestaat
+- 6. Der Nationalsozialismus und der Zweite Weltkrieg
+- 7. Die Zweite Republik: ein Neuanfang
+- 8. Das Moderne Österreich
+- 9. Aufbruch nach Europa
 **C. Methodische und didaktische Grundsätze**
-Bei den genannten Themenbereichen handelt es sich um sehr umfangreiche Wissensgebiete, sodass im Hinblick auf den Zweck der Prüfung bei der Zusammenstellung der Prüfungsfragen ausschließlich auf den Erwerb von Grundkenntnissen Rücksicht zu nehmen ist. Der Staatsbürgerschaftswerber soll lediglich über einen groben Überblick über die demokratische Ordnung und die Geschichte Österreichs vom 20. Jahrhundert bis heute verfügen.
+Bei den genannten Themenbereichen handelt es sich um sehr umfangreiche Wissensgebiete, sodass im Hinblick auf den Zweck der Prüfung bei der Zusammenstellung der Prüfungsfragen ausschließlich auf den Erwerb von Grundkenntnissen Rücksicht zu nehmen ist. Der Staatsbürgerschaftswerber soll lediglich über einen Überblick über die demokratische Ordnung und die sich daraus ableitbaren Grundprinzipien sowie die Geschichte Österreichs verfügen.
 Der inhaltliche Schwerpunkt wäre hier auf die Zweite Republik, das bestehende politische System, die außenpolitische Orientierung Österreichs und die Möglichkeit der politischen Mitbestimmung und Mitverantwortung des einzelnen Staatsbürgers zu legen. Darüber hinaus sollte der Staatsbürgerschaftswerber einen Überblick über die Europäische Integration, insbesondere über die Mitgliedschaft Österreichs in der Europäischen Union, und die Grundwerte eines europäischen demokratischen Staates und seiner Gesellschaft erhalten.
 
 ## Anl. 2
