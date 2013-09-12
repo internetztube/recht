@@ -46,13 +46,14 @@ language_status: "official"
 (2) Unter abgegrenzten Ertragsansprüchen in Anlage 2, 3, 5 und 6 sind jene Ansprüche aus Erträgnissen der veranlagten Vermögenswerte zu verstehen, die sich zum Quartalsultimo abgegrenzt berechnen lassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40131351","since":"2011-08-18","amended_by":"BGBl. II Nr. 269/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40156063","since":"2013-09-12","amended_by":"BGBl. II Nr. 269/2013"} -->
 
 **In-Kraft-Treten**
 § 5. (1) Diese Verordnung ist erstmals auf den Quartalsausweis zum 30. Juni 2004 anzuwenden.
 (2) Die Anlagen 1, 2, 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 437/2006 sind erstmals auf den Quartalsausweis zum 31. März 2007 anzuwenden.
 (3) Die Verordnung in der Fassung der Verordnung BGBl. II Nr. 150/2010 ist erstmals auf den Quartalsausweis zum 30. Juni 2010 anzuwenden.
 (4) § 1 Abs. 1 sowie die Anlagen in der Fassung der Verordnung BGBl. II Nr. 269/2011 sind erstmals auf den Quartalsausweis zum 30. September 2011 anzuwenden.
+(5) Die Anlagen 2, 3, 5, 6 und 7 in der Fassung der Verordnung BGBl. II Nr. 269/2013 sind erstmals auf den Quartalsausweis zum 31. Dezember 2013 anzuwenden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40053296","since":"2004-06-18"} -->
@@ -69,7 +70,7 @@ language_status: "official"
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40131355","since":"2011-08-18","amended_by":"BGBl. II Nr. 269/2011"} -->
+<!-- {"label":"Anl. 2","id":"NOR40156064","since":"2013-09-12","amended_by":"BGBl. II Nr. 269/2013"} -->
 
 **Anlage 2**
 **Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die Vermögensaufstellung jeder Veranlagungsgemeinschaft (§ 30 BMSVG) für das Betriebliche Vorsorgekassengeschäft**
@@ -77,7 +78,7 @@ language_status: "official"
 (Anm.: Anlage 2 ist als PDF dokumentiert.)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40131356","since":"2011-08-18","amended_by":"BGBl. II Nr. 269/2011"} -->
+<!-- {"label":"Anl. 3","id":"NOR40156065","since":"2013-09-12","amended_by":"BGBl. II Nr. 269/2013"} -->
 
 **Anlage 3**
 **Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die Vermögensaufstellung jeder Veranlagungsgemeinschaft (§ 30 Abs. 3 BMSVG) für das Betriebliche Vorsorgekassengeschäft**
@@ -93,7 +94,7 @@ language_status: "official"
 (Anm.: Anlage 4 ist als PDF dokumentiert.)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40131358","since":"2011-08-18","amended_by":"BGBl. II Nr. 269/2011"} -->
+<!-- {"label":"Anl. 5","id":"NOR40156066","since":"2013-09-12","amended_by":"BGBl. II Nr. 269/2013"} -->
 
 **Anlage 5**
 **Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die Vermögensaufstellung jeder Veranlagungsgemeinschaft (§ 30 Abs. 3 BMSVG) für das Zukunftsvorsorgegeschäft (§ 108h Abs. 2 EStG 1988)**
@@ -101,7 +102,7 @@ language_status: "official"
 (Anm.: Anlage 5 ist als PDF dokumentiert.)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40131363","since":"2011-08-18","amended_by":"BGBl. II Nr. 269/2011"} -->
+<!-- {"label":"Anl. 6","id":"NOR40156067","since":"2013-09-12","amended_by":"BGBl. II Nr. 269/2013"} -->
 
 **Anlage 6**
 **Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die Vermögensaufstellung jeder Veranlagungsgemeinschaft (§ 30 Abs. 3 BMSVG) für das Zukunftsvorsorgegeschäft (§ 108h Abs. 2 EStG 1988)**
@@ -109,10 +110,10 @@ language_status: "official"
 (Anm.: Anlage 6 ist als PDF dokumentiert.)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40131364","since":"2011-08-18","amended_by":"BGBl. II Nr. 269/2011"} -->
+<!-- {"label":"Anl. 7","id":"NOR40156068","since":"2013-09-12","amended_by":"BGBl. II Nr. 269/2013"} -->
 
 **Anlage 7**
-**Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die gemäß § 31 Abs 1 Z 3a BMSVG bewerteten Wertpapiere für das Betriebliche Vorsorgekassengeschäft**
+**Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die gemäß § 31 Abs. 1 Z 3a BMSVG bewerteten Wertpapiere für das Betriebliche Vorsorgekassengeschäft**
 (Anm.: Anlage 7 ist als PDF dokumentiert.)
 
 ## Anl. 8
