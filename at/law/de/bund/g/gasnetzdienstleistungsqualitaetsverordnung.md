@@ -131,13 +131,6 @@ Ersetzt ein intelligentes Messgerät eines der in den Z 1 bis 3 genannten Messge
 (8) Der Netzbenutzer ist vom Verteilernetzbetreiber in geeigneter Weise darüber zu informieren, dass im Falle einer Selbstablesung der abgelesene Zählerstand der Verbrauchsermittlung und -information zugrunde gelegt wird und damit eine exaktere Mengenermittlung verglichen mit einem rechnerisch ermittelten Wert erfolgt.
 (9) Der Verteilernetzbetreiber ist verpflichtet, dem Netzbenutzer einmal jährlich in geeigneter Weise Informationen über die Standards gemäß § 4 bis § 13 zu übermitteln.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40139881","since":"2013-01-01"} -->
-
-**Netzbenutzerzufriedenheit**
-§ 12. (1) Der Verteilernetzbetreiber ist verpflichtet, eine regelmäßige, repräsentative und für alle Verteilernetzbetreiber standardisierte Befragung zur Zufriedenheit der Netzbenutzer in Bezug auf die Zuverlässigkeit, Sicherheit und Qualität der erbrachten Netzdienstleistung durchzuführen.
-(2) Die Ergebnisse der Befragung zur Zufriedenheit der Netzbenutzer sind der Regulierungsbehörde jährlich zu melden.
-
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40139882","since":"2013-01-01"} -->
 
@@ -161,12 +154,13 @@ Ersetzt ein intelligentes Messgerät eines der in den Z 1 bis 3 genannten Messge
 - 8. Anzahl und Gesamtdauer der Versorgungsunterbrechungen und Einschränkungen der Einspeisemöglichkeit, getrennt nach geplanten und ungeplanten Ereignissen und Netzebenen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40139884","since":"2013-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40156112","since":"2013-09-19","amended_by":"BGBl. II Nr. 271/2013"} -->
 
 **4. Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen**
 **Inkrafttreten**
-§ 15. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft, soweit § 16 nichts anderes bestimmt.
+§ 15. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft, soweit § 16 nichts anderes bestimmt.
+(2) § 2 Abs. 5, § 4 Abs. 4, § 5 Abs, 4, § 5 Abs. 1, 5, § 6 Abs. 1 und 4, § 7 Abs. 1, § 8a, § 9 Abs. 1 bis 3, § 11 Abs. 3, 4, 6, 7, 8 und 10, § 14, § 16 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 271/2013 treten mit 1. Jänner 2014 in Kraft. § 12 in der Fassung der Verordnung BGBl. II Nr. 172/2012 tritt mit Kundmachung dieser Verordnung außer Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40139885","since":"2013-01-01"} -->
