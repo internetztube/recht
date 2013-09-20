@@ -1,0 +1,80 @@
+---
+title: "Pendlerverordnung"
+short: "Pendlerverordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 276/2013"
+source_id: "20008584"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Pendlerverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40156247","since":"2013-09-20"} -->
+
+**Entfernung zwischen Wohnung und Arbeitsstätte**
+§ 1. (1) Die Entfernung zwischen Wohnung und Arbeitsstätte umfasst die gesamte Wegstrecke, die unter Verwendung eines Massenbeförderungsmittels, ausgenommen eines Schiffes oder Luftfahrzeuges, unter Verwendung eines privaten Personenkraftwagens oder auf Gehwegen (Abs. 7) zurückgelegt werden muss, um nach Maßgabe des Abs. 2 in der kürzesten möglichen Zeitdauer (§ 2 Abs. 2) die Arbeitsstätte von der Wohnung aus zu erreichen. Entsprechendes gilt nach Maßgabe des Abs. 3 für die Entfernung zwischen Arbeitsstätte und Wohnung.
+(2) Der Ermittlung der Entfernung zwischen Wohnung und Arbeitsstätte sind die Verhältnisse zu Grunde zu legen, die vorliegen, wenn die Arbeitsstätte in einem Zeitraum von 60 Minuten vor dem tatsächlichen Arbeitsbeginn bis zum tatsächlichen Arbeitsbeginn erreicht wird.
+(3) Der Ermittlung der Entfernung zwischen Arbeitsstätte und Wohnung sind die Verhältnisse zu Grunde zu legen, die vorliegen, wenn die Arbeitsstätte in einem Zeitraum vom tatsächlichen Arbeitsende bis zu einem Zeitpunkt, der 60 Minuten später liegt, verlassen wird.
+(4) Besteht die Möglichkeit gleitender Arbeitszeit ist der Ermittlung der Entfernung ein Arbeitsbeginn oder Arbeitsende zu Grunde zu legen, das der Ankunfts- bzw. Abfahrtszeit von Massenbeförderungsmitteln am besten entspricht.
+(5) Sind die zeitlichen und örtlichen Umstände der Erbringung der Arbeitsleistung während des gesamten Kalendermonats im Wesentlichen gleich und ergeben sich nach Abs. 2 einerseits und Abs. 3 andererseits abweichende Entfernungen, ist jene Entfernung maßgebend, die sich aufgrund der längeren Zeitdauer gemäß § 2 Abs. 2 ergibt.
+(6) Sind die zeitlichen oder örtlichen Umstände der Erbringung der Arbeitsleistung während des gesamten Kalendermonats nicht im Wesentlichen gleich, ist jene Entfernung maßgebend, die im Kalendermonat überwiegend zurückgelegt wird. Liegt kein Überwiegen vor, ist jene Entfernung maßgebend, die sich aufgrund der längeren Zeitdauer gemäß § 2 Abs. 2 ergibt.
+(7) Gehwege sind Teilstrecken, auf denen kein Massenbeförderungsmittel verkehrt und die einen Kilometer nicht übersteigen.
+(8) Ist die Benützung eines Massenbeförderungsmittels zumutbar (§ 2 Abs. 1), bemisst sich die Entfernung nach den Streckenkilometern des Massenbeförderungsmittels und allfälliger zusätzlicher Straßenkilometer und Gehwege. Beträgt die Gesamtstrecke zumindest 20 Kilometer, sind angefangene Kilometer auf volle Kilometer aufzurunden.
+(9) Ist die Benützung eines Massenbeförderungsmittels unzumutbar (§ 2 Abs. 1), bemisst sich die Entfernung nach der kürzesten Straßenverbindung. Beträgt die Gesamtstrecke zumindest zwei Kilometer, sind angefangene Kilometer auf volle Kilometer aufzurunden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40156248","since":"2013-09-20"} -->
+
+**Zumutbarkeit und Unzumutbarkeit der Benützung eines Massenbeförderungsmittels**
+§ 2. (1) Die Zumutbarkeit bzw. Unzumutbarkeit der Benützung eines Massenbeförderungsmittels ist nach Z 1 und Z 2 zu beurteilen. Dabei sind die Verhältnisse gemäß § 1 zu Grunde zu legen. Die Umstände, die die Zumutbarkeit bzw. Unzumutbarkeit begründen, müssen jeweils überwiegend im Kalendermonat vorliegen.
+- 1. Unzumutbarkeit der Benützung eines Massenbeförderungsmittels liegt vor, wenn,
+  - a) zumindest für die Hälfte der Entfernung zwischen Wohnung und Arbeitsstätte oder zwischen Arbeitsstätte und Wohnung nach Maßgabe des § 1 kein Massenbeförderungsmittel zur Verfügung steht oder
+  - b) der Steuerpflichtige über einen gültigen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159, in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2013 verfügt oder
+  - c) die Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder wegen Blindheit für den Steuerpflichtigen im Behindertenpass (§ 42 Abs. 1 Bundesbehindertengesetz BGBl. Nr. 283/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002) eingetragen ist.
+- 2. Kommt Z 1 nicht zur Anwendung, gilt unter Zugrundelegung der Zeitdauer (Abs. 2) Folgendes:
+  - a) Bis 60 Minuten Zeitdauer ist die Benützung eines Massenbeförderungsmittels stets zumutbar.
+  - b) Bei mehr als 120 Minuten Zeitdauer ist die Benützung eines Massenbeförderungsmittels stets unzumutbar.
+  - c) Übersteigt die Zeitdauer 60 Minuten nicht aber 120 Minuten, ist auf die entfernungsabhängige Höchstdauer abzustellen. Diese beträgt 60 Minuten zuzüglich einer Minute pro Kilometer der Entfernung, jedoch maximal 120 Minuten. Angefangene Kilometer sind dabei auf volle Kilometer aufzurunden. Übersteigt die kürzeste mögliche Zeitdauer die entfernungsabhängige Höchstdauer, ist die Benützung eines Massenbeförderungsmittels unzumutbar.
+(2) Die Zeitdauer umfasst die gesamte Zeit, die vom Verlassen der Wohnung bis zum Arbeitsbeginn bzw. vom Arbeitsende bis zum Eintreffen bei der Wohnung verstreicht; sie umfasst auch Wartezeiten. Stehen verschiedene Massenbeförderungsmittel zur Verfügung, ist der Ermittlung der Zeitdauer die Benützung des schnellsten öffentlichen Verkehrsmittels zu Grunde zu legen. Zudem ist die optimale Kombination zwischen Massenbeförderungsmittel und Individualverkehrsmittel zu berücksichtigen; dabei ist davon auszugehen, dass für mehr als die Hälfte der Wegstrecke zur Verfügung stehende Massenbeförderungsmitteln verwendet werden.
+(3) Sind die zeitlichen und örtlichen Umstände der Erbringung der Arbeitsleistung während des gesamten Kalendermonates im Wesentlichen gleich, und ergeben sich nach § 1 Abs. 2 und 3 unterschiedliche Zeitdauern, ist die längere Zeitdauer maßgebend.
+(4) Sind die zeitlichen oder örtlichen Umstände der Erbringung der Arbeitsleistung während des gesamten Kalendermonats nicht im Wesentlichen gleich, ist jene Zeit maßgebend, die erforderlich ist, um die Entfernung von der Wohnung zur Arbeitsstätte bzw. von der Arbeitsstätte zur Wohnung im Lohnzahlungszeitraum überwiegend zurückzulegen. Liegt kein Überwiegen vor, ist die längere Zeitdauer gemäß § 2 Abs. 2 maßgebend.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40156249","since":"2013-09-20"} -->
+
+**Pendlerrechner**
+§ 3. (1) Für die Ermittlung der Entfernung zwischen Wohnung und Arbeitsstätte bzw. zwischen Arbeitsstätte und Wohnung (§ 1) und für die Beurteilung, ob die Benützung eines Massenbeförderungsmittels zumutbar oder unzumutbar ist (§ 2), ist für Verhältnisse innerhalb Österreichs der vom Bundesministerium für Finanzen im Internet zur Verfügung gestellte Pendlerrechner zu verwenden.
+(2) Dem Pendlerrechner sind die Verhältnisse zu Grunde zu legen, die für den abgefragten Tag bestehen.
+(3) Entsprechen die zeitlichen und örtlichen Umstände der Erbringung der Arbeitsleistung während des gesamten Kalendermonats im Wesentlichen jenen, die für den abgefragten Tag im Pendlerrechner bestehen, kann angenommen werden, dass das unter Verwendung des Pendlerrechners für den abgefragten Tag ermittelte Ergebnis mit dem übereinstimmt, das sich für alle maßgebenden Tage des Kalendermonats ergibt.
+(4) Liegen für verschiedene abgefragte Tage unter Verwendung des Pendlerrechners unterschiedliche Ergebnisse vor, ist jenes maßgebend, das für einen abgefragten Tag (Abs. 3) ermittelt wurde, der jenem Kalenderjahr zuzurechnen ist, für das die Entfernung zwischen Wohnung und Arbeitsstätte und die Beurteilung, ob die Benützung eines Massenbeförderungsmittels zumutbar ist, zu beurteilen ist. In allen anderen Fällen ist die zeitnähere Abfrage nach Abs. 3 maßgebend.
+(5) Das Ergebnis des Pendlerrechners ist nicht heranzuziehen, wenn nachgewiesen wird, dass
+- 1. die Entfernung zwischen Wohnung und Arbeitsstätte bzw. die Entfernung zwischen Arbeitsstätte und Wohnung (§ 1) oder
+- 2. die Beurteilung, ob die Benützung eines Massenbeförderungsmittels unzumutbar ist (§ 2)
+nicht den maßgebenden tatsächlichen Verhältnissen entspricht. Dieser Nachweis kann vom Steuerpflichtigen nur im Rahmen der Einkommensteuerveranlagung erbracht werden.
+(6) Der Ausdruck des ermittelten Ergebnisses des Pendlerrechners gilt als amtlicher Vordruck im Sinne des § 16 Abs. 1 Z 6 lit. g EStG 1988. Erfolgt keine Berücksichtigung des Pendlerpauschales und des Pendlereuro durch den Arbeitgeber bei Anwendung des Lohnsteuertarifs, hat der Arbeitnehmer einen Ausdruck des ermittelten Ergebnisses des Pendlerrechners für Zwecke der Berücksichtigung bei der Einkommensteuerveranlagung aufzubewahren.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40156250","since":"2013-09-20"} -->
+
+**Familienwohnsitz**
+§ 4. (1) Ein Familienwohnsitz (§ 16 Abs. 1 Z 6 lit. f und § 20 Abs. 1 Z 2 lit. e EStG 1988) liegt dort, wo
+- 1. ein in (Ehe)Partnerschaft oder in Lebensgemeinschaft lebender Steuerpflichtiger oder
+- 2. ein alleinstehender Steuerpflichtiger
+seine engsten persönlichen Beziehungen (zB Familie, Freundeskreis) und einen eigenen Hausstand (Abs. 2) hat.
+(2) Der Steuerpflichtige hat einen eigenen Hausstand, wenn er eine Wohnung besitzt, deren Einrichtung seinen Lebensbedürfnissen entspricht. Ein eigener Hausstand liegt jedenfalls nicht vor, wenn der Steuerpflichtige Räumlichkeiten innerhalb eines Wohnverbandes einer oder mehrerer Person(en), die nicht (Ehe)Partner sind oder mit denen eine Lebensgemeinschaft besteht, mitbewohnt.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40156251","since":"2013-09-20"} -->
+
+**Inkrafttreten**
+§ 5. (1) Diese Verordnung ist vorbehaltlich des Abs. 2 anzuwenden, wenn
+- 1. die Einkommensteuer veranlagt wird, bei der Veranlagung für das Kalenderjahr 2014,
+- 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben oder durch Veranlagung festgesetzt wird, für Lohnzahlungszeiträume, die nach dem 31. Dezember 2013 enden.
+(2) Diese Verordnung ist solange nicht anzuwenden, als der Pendlerrechner nicht im Internet auf der Homepage des Bundesministeriums für Finanzen zur Verfügung gestellt wird. Wird der Pendlerrechner erst nach dem 1. Jänner 2014 zur Verfügung gestellt, gilt Folgendes:
+- 1. Die Verordnung ist rückwirkend für den Zeitraum vom 1. Jänner 2014 bis zur Zurverfügungstellung des Pendlerrechners anwendbar, wenn dies für den Steuerpflichtigen mit keinen steuerlichen Nachteilen verbunden ist.
+- 2. Trifft Z 1 zu, hat eine Aufrollung gemäß § 77 Abs. 3 EStG 1988 so bald als möglich, jedoch spätestens bis 30. September 2014 zu erfolgen, sofern die technischen und organisatorischen Möglichkeiten beim Arbeitgeber dazu vorliegen und ein aufrechtes Dienstverhältnis bei demselben Arbeitgeber vorliegt.
+- 3. Wurde bereits vor der Anwendbarkeit der Verordnung vom Arbeitnehmer eine Erklärung zur Berücksichtigung des Pendlerpauschales (amtlicher Vordruck L 34) abgegeben, so hat dieser einen Ausdruck des ermittelten Ergebnisses des Pendlerrechners (§ 3 Abs. 6) bis spätesten 30. Juni 2014 beim Arbeitgeber abzugeben.
