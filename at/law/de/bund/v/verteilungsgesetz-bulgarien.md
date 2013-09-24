@@ -141,12 +141,12 @@ und unter die zu den vorstehenden Gesetzen ergangenen Verordnungen fallen, ist d
 § 17. Zur Verteilung der im § 1 Abs. 3 genannten Mittel wird die Bundesverteilungskommission beim Bundesministerium für Finanzen in Wien errichtet. Sie entscheidet in Feststellungssenaten und in einem Verteilungssenat.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12006316","since":"1964-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40153586","since":"2013-09-24","amended_by":"BGBl. I Nr. 194/2013"} -->
 
 § 18. (1) Die Bundesverteilungskommission besteht aus einem Vorsitzenden, seinem Stellvertreter und der erforderlichen Anzahl von sonstigen Mitgliedern.
 (2) Der Vorsitzende der Bundesverteilungskommission, sein Stellvertreter und die Vorsitzenden der Feststellungssenate und des Verteilungssenates müssen Richter sein.
 (3) Feststellungssenate der Bundesverteilungskommission können auch bei einer Finanzlandesdirektion gebildet werden.
-(4) Die Mitglieder der Bundesverteilungskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
+(4) Die Mitglieder der Bundesverteilungskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Der Bundesminister für Finanzen und der Bundesminister für Justiz haben das Recht, sich über alle Gegenstände der Geschäftsführung der Bundesverteilungskommission zu unterrichten und Mitglieder der Bundesverteilungskommission aus wichtigem Grund abzuberufen.
 (5) Die Entscheidungen der Bundesverteilungskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungsweg.
 
 ## § 19
@@ -296,11 +296,14 @@ nicht zur Leistung kommen, werden vorläufig nicht verteilt.
 § 38. Dieses Bundesgesetz tritt am ersten Tage jenes Monats in Kraft, der dem Monat folgt, in welchem der Vertrag in Kraft getreten ist. Tritt der Vertrag am ersten Tage eines Monats in Kraft, tritt auch dieses Bundesgesetz mit diesem Tage in Kraft.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12006337","since":"1964-07-01"} -->
+<!-- {"label":"§ 39","id":"NOR40153587","since":"2013-09-24","amended_by":"BGBl. I Nr. 194/2013"} -->
 
-§ 39. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in den folgenden Absätzen nichts anderes bestimmt ist, das Bundesministerium für Finanzen betraut.
-(2) Mit der Vollziehung des § 19 Abs. 1 und des § 22 Abs. 1, soweit er sich auf Richter bezieht, ist das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für Finanzen betraut.
-(3) Mit der Vollziehung des § 37 Abs. 3 ist das Bundesministerium für Finanzen, soweit es sich um die Befreiung von Verwaltungsabgaben handelt, das Bundeskanzleramt, und soweit es sich um Befreiung von Gerichtsgebühren handelt, das Bundesministerium für Justiz betraut.
+§ 39. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in den folgenden Absätzen nichts anderes bestimmt ist, der Bundesminister für Finanzen betraut.
+(2) Mit der Vollziehung des § 19 Abs. 1 und des § 22 Abs. 1, soweit er sich auf Richter bezieht, ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(3) Mit der Vollziehung des § 37 Abs. 3 ist der Bundesminister für Finanzen, soweit es sich um die Befreiung von Verwaltungsabgaben handelt, der Bundeskanzler, und soweit es sich um Befreiung von Gerichtsgebühren handelt, der Bundesminister für Justiz betraut.
+(4) § 17 und § 18 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 194/2013 treten mit 1. Jänner 2014 in Kraft. § 18 Abs. 3 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
+(5) Mit Ablauf des 31. Dezember 2013 nach diesem Bundesgesetz bei der Bundesverteilungskommission anhängige Verfahren sind von der Bundesverteilungskommission in der Fassung des Bundesgesetzes BGBl. I Nr. 194/2013 weiter zu führen.
+(6) Die Verordnung des Bundesministeriums für Finanzen vom 31. August 1964, mit der die Geschäftsordnung der Bundesverteilungskommission erlassen wird, BGBl. Nr. 233/1954, gilt als auf Grund dieses Bundesgesetzes in der Fassung BGBl. I Nr. 194/2013 ergangen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12006338","since":"1964-07-01"} -->
