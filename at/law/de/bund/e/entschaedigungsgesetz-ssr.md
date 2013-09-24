@@ -347,9 +347,10 @@ gewerblichen Betrieb zum land- und forstwirtschaftlichen Vermögen gehörten, du
 (2) Die durch die Bestimmungen dieses Bundesgesetzes unmittelbar veranlaßten Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundesverwaltungsabgaben befreit.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12008414","since":"1975-09-09"} -->
+<!-- {"label":"§ 45","id":"NOR40153584","since":"2013-09-24","amended_by":"BGBl. I Nr. 194/2013"} -->
 
-§ 45. Dieses Bundesgesetz tritt gleichzeitig mit dem Vertrag zwischen der Republik Österreich und der Tschechoslowakischen Sozialistischen Republik vom 19. Dezember 1974 zur Regelung bestimmter finanzieller und vermögensrechtlicher Fragen in Kraft.
+§ 45. (1) Dieses Bundesgesetz tritt gleichzeitig mit dem Vertrag zwischen der Republik Österreich und der Tschechoslowakischen Sozialistischen Republik vom 19. Dezember 1974 zur Regelung bestimmter finanzieller und vermögensrechtlicher Fragen in Kraft.
+(2) Die §§ 35, 41, 42 Abs. 1, 42a Abs. 1, 2 und 5 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 194/2013 treten mit 1. Jänner 2014 in Kraft. § 36 Abs. 2 und 3 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12008415","since":"1975-09-09"} -->
