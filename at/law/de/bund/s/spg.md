@@ -1125,7 +1125,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen erkennungsdienstlichen Evidenz gespeicherten Daten zu benützen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Behörden für Zwecke der Sicherheitspolizei, der Strafrechtspflege und in anderen Aufgabenbereichen der Sicherheitsverwaltung, soweit dies für Zwecke der Wiedererkennung erforderlich ist, zulässig. Im Übrigen sind Übermittlungen zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40139192","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 76","id":"NOR40153731","since":"2013-09-24","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **Besondere Behördenzuständigkeit**
 § 76. (1) Erkennungsdienstliche Maßnahmen über Antrag (§ 68 Abs. 1) sind von der Bezirksverwaltungsbehörde, innerhalb ihres örtlichen Wirkungsbereiches von der Landespolizeidirektion als Sicherheitsbehörde erster Instanz (§ 8) vorzunehmen, an die sich der Einschreiter wendet.
@@ -1133,7 +1133,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (3) Die Übermittlung erkennungsdienstlicher Daten obliegt im Falle des § 72 dem Bundesminister für Inneres, in den Fällen des § 71 Abs. 4 und 5 jener Sicherheitsbehörde, von der die maßgebliche Amtshandlung geführt wird.
 (4) Die Verständigung gemäß § 73 Abs. 3 obliegt jener Sicherheitsbehörde, bei der die erkennungsdienstlichen Daten gemäß § 70 verarbeitet werden. Die Verständigung von der Löschung der Daten aus der Zentralen Erkennungsdienstlichen Evidenz obliegt jener Behörde, die sie dieser übermittelt hat.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 104/2002)
-(6) Die Löschung erkennungsdienstlicher Daten über Antrag des Betroffenen (§ 74) ist von der Landespolizeidirektion zu veranlassen, in deren Wirkungsbereich die Daten verarbeitet werden. Diesen Behörden obliegt die Mitteilung nach § 27 Abs. 4 DSG 2000. Erfolgt die Verarbeitung im Auftrag des Bundesministers für Inneres, so obliegt diesem die Behandlung des Antrags nach § 74 und die Mitteilung nach § 27 Abs. 4 DSG 2000.
+(6) Die Löschung erkennungsdienstlicher Daten über Antrag des Betroffenen ist von der Landespolizeidirektion zu veranlassen, in deren Wirkungsbereich die Daten verarbeitet werden. Diesen Behörden obliegt die Mitteilung nach § 27 Abs. 4 DSG 2000. Erfolgt die Verarbeitung im Auftrag des Bundesministers für Inneres, so obliegt diesem die Behandlung des Antrags und die Mitteilung nach § 27 Abs. 4 DSG 2000.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 13/2012)
 
 ## § 77
@@ -1357,7 +1357,7 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40154262","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 94","id":"NOR40154467","since":"2013-09-24","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1395,7 +1395,7 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 (31) Das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2012 tritt mit 1. Juli 2012 in Kraft. Gleichzeitig treten die §§ 15a bis 15c samt Überschriften und § 93 Abs. 2 letzter Satz außer Kraft.
 (32) Die §§ 10 Abs. 2 Z 5a und Abs. 7, 16 Abs. 2 Z 4 und 5, 21 Abs. 3, 24 Abs. 1 Z 2, 38 Abs. 2 und 5, 49b, 53 Abs. 1 Z 6 und 7, 53 Abs. 3b und 5, 54 Abs. 2a, 55a Abs. 2 Z 1 und Abs. 4, 57 Abs. 1 Einleitungsteil sowie Z 1 und 10a, 58 Abs. 1 Z 8, 58c Abs. 2, 63 Abs. 1a und 1b, 65 Abs. 1, 68 Abs. 1, 73 Abs. 6, 74 Abs. 3, 75 Abs. 1, 76 Abs. 1, 2 und 6, 80 Abs. 1, 81 Abs. 1, 82 Abs. 1, 83 Abs. 1, 83a Abs. 1, 83b samt Überschrift, 84 Abs. 1 und 1a, 86 Abs. 2, 91c Abs. 1 bis 3, 91 d Abs. 4, die Überschrift des 7. Teiles, 92 samt Überschrift, 93a Abs. 1 samt Überschrift sowie die Einträge in das Inhaltsverzeichnis zu den §§ 83b, 92 und 93a und zum 7. Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 treten mit 1. April 2012 in Kraft, gleichzeitig tritt § 76 Abs. 7 außer Kraft. § 13a samt Überschrift und der Eintrag in das Inhaltsverzeichnis zu § 13a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 treten mit 1. Jänner 2014 in Kraft, gleichzeitig treten die Absatzbezeichnung in § 13 und § 13 Abs. 2 außer Kraft.
 (33) § 4 Abs. 2, § 5 Abs. 4 und 6, § 6 Abs. 1, §§ 7 und 8 samt Überschriften, § 9 Abs. 1 und 3, § 10 und § 12 samt Überschrift, § 13 Abs. 1 und 2, § 14 Abs. 1 bis 3, § 14a, § 15 Abs. 1 und 2, § 35a Abs. 1, 3 und 5, § 58b Abs. 1 und 3, § 60 Abs. 1 und 2, § 76 Abs. 1, 2 und 6, § 80 Abs. 2, § 86 Abs. 1 und 2, § 92a Abs. 2, § 93a Abs. 2, § 96 Abs. 6 und 7 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft. Die §§ 13 Abs. 2 und 14a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
-(Anm.: Abs. 34 wurde nicht vergeben)
+(34) § 76 Abs. 6 in der Fassung des BGBl. I Nr. 195/2013 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (35) Die §§ 35 Abs. 1 Z 8, 38a samt Überschrift, 45 Abs. 2, 56 Abs. 1 Z 7 und 8, 58c Abs. 2, 84 Abs. 1 Z 2 und § 92 Z 2 und der Eintrag in das Inhaltsverzeichnis zu § 38a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2013 treten mit 1. September 2013 in Kraft.
 (36) § 14a samt Überschrift, § 38a, § 49c Abs. 4, § 53a Abs. 6, § 58b Abs. 2, § 58c Abs. 2, § 58d Abs. 2, § 60 Abs. 2, § 77 Abs. 2, § 85, die Überschrift zu § 86, § 88 Abs. 1 bis 4, § 89 Abs. 1, 2 und 4, § 90, § 91 Abs. 1, 1a und 2 samt Überschrift, § 91d Abs. 3 sowie die Einträge im Inhaltsverzeichnis zu § 14a, § 86 und § 91 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 89 Abs. 5 außer Kraft.
 

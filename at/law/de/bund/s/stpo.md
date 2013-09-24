@@ -4417,7 +4417,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40152335","since":"2013-07-12","amended_by":"BGBl. I Nr. 116/2013"} -->
+<!-- {"label":"§ 514","id":"NOR40153725","since":"2013-09-24","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4447,6 +4447,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (21) §§ 20a Abs. 1 Z 5 und 20b Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 61/2012, treten mit 1. Jänner 2013 in Kraft.
 (22) §§ 183 Abs. 3 und 4 und 185 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr.2/2013 treten mit 1. Jänner 2013 in Kraft.
 (23) § 66 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2013 tritt mit 1. Jänner 2014 in Kraft.
+(23) Die §§ 18, 20a Abs. 6 (Anm.: richtig: § 20a Abs. 1 Z 6), 50, 52 Abs. 1, 56, 66 Abs. 1 Z 5, 106 Abs. 1, Abs. 3 und Abs. 5, 107 Abs. 1, 126 Abs. 2a und 2b, 164 Abs. 1, 171 Abs. 3 und Abs. 4, 198 Abs. 3, 381 Abs. 6 und § 393 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4470,6 +4471,13 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (7a) Die WKStA ist für die in § 20a Abs. 1 Z 2, 3, 4 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2010 genannten Straftaten zuständig, soweit das Ermittlungsverfahren nach dem 31. August 2012 angefallen ist.
 (8) Darüber hinaus kann die Oberstaatsanwaltschaft Wien Ermittlungsverfahren, die am 1. September 2011 bei einer Staatsanwaltschaft in ihrem Sprengel wegen der in § 20a Abs. 1 in der Fassung BGBl. I Nr. 108/2010 genannten Straftaten anhängig sind, der zuständigen Staatsanwaltschaft abnehmen und der WKStA übertragen, soweit dies aus den in § 20b Abs. 1 in der Fassung BGBl. I Nr. 108/2010genannten Gründen und zur Wahrung der Kontinuität des Ermittlungsverfahrens erforderlich ist.
 (9) Die Bestimmungen der §§ 194 Abs. 3 Z 1 und 209a Abs. 1 Z 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 108/2010, sind, soweit sie auf die Zuständigkeit der WKStA verweisen, bis zum Inkrafttreten der Bestimmungen über die Zuständigkeit der WKStA gemäß § 514 Abs. 13 in der Fassung des Bundesgesetzes, BGBl. I Nr. 108/2010 auf die KStA anzuwenden.
+
+## § 516a
+<!-- {"label":"§ 516a","id":"NOR40153726","since":"2013-09-24","amended_by":"BGBl. I Nr. 195/2013"} -->
+
+**Umsetzung von Richtlinien der Europäischen Union**
+§ 516a. (1) §§ 50, 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren ABl. Nr. L 142 vom 01. 06. 2012 S 1.
+(2) §§ 56, 164 Abs. 1, 381 Abs. 6 und 393 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2010/64/EU über das Recht auf Dolmetschleistungen und Übersetzungen in Strafverfahren, ABl. Nr. L 280 vom 26. 10.2010 S 1.
 
 ## § 517
 <!-- {"label":"§ 517","id":"NOR40050678","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
