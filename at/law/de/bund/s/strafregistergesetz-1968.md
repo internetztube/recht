@@ -224,7 +224,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (3) Das Gericht hat nach Anhörung der Staatsanwaltschaft den Verurteilten nach Möglichkeit von der Strafnachsicht in Kenntnis zu setzen, sofern Abs. 1 anzuwenden ist. Andernfalls hat das Gericht das Strafregisteramt davon zu verständigen, dass die Voraussetzungen nach Abs. 1 nicht vorliegen, und die Berichtigung des Strafregisters zu veranlassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40154817","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40153729","since":"2013-09-24","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **Schlußbestimmungen**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1968 in Kraft.
@@ -243,6 +243,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (10) Die §§ 2 Abs. 1 Z 8 und 9, 2 Abs. 1a, 3 Abs. 2 Z 2 und 5 und Abs. 4a, 8 Abs. 1 und 4, 9 Abs. 1 Z 2 und 3, 9a Abs. 1 Z 5 und Abs. 2, 9b, 9c, 10, 10a, 10b, 11 Abs. 4, 5 und 6, 11a, 12 und 14a in der Fassung des Bundesgesetzes, BGBl. I Nr. 29/2012, treten am 27. April 2012 in Kraft.
 (11) § 1 Abs. 2, § 3 Abs. 1, 2a und 4a, § 4 Abs. 1 bis 5, § 5 Abs. 1 und 3, §§ 6 und 7, § 9 Abs. 1, § 9a Abs. 1 und 2, § 10 Abs. 1 und 4, § 11 Abs. 3, §§ 13 und 13a sowie § 13b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (12) § 2 Abs. 1 Z 4 und Abs. 3, § 3 Abs. 1, 2a und 4a, § 4 Abs. 1, 2 und 5, § 5 Abs. 2, § 6 Z 1 und 2, § 7, § 9a Abs. 1 Z 1, § 11a, § 12, § 13b Abs. 1, 2 und 3 sowie § 13c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 10 Abs. 4 außer Kraft.
+(12) Die §§ 10 Abs. 1a und 1b, sowie 11 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40138139","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
@@ -250,6 +251,12 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 **Übergangsbestimmung**
 § 14a. (1) Die Bundespolizeidirektion Wien ist ermächtigt, mit Inkrafttreten dieses Bundesgesetzes (§ 14 Abs. 6) Mitteilungen gemäß § 4 Abs. 5 nachträglich zu erfassen und Kennzeichnungen gemäß § 2 Abs. 1a vorzunehmen.
 (2) Für die Dauer des Ausfalls des elektronischen Übermittlungswegs hat die Datenübermittlung in einer Form zu erfolgen, die die Erstellung einer schriftlichen Fassung unter Bedingungen ermöglicht, die dem Empfänger die Feststellung der Echtheit gestatten.
+
+## § 14b
+<!-- {"label":"§ 14b","id":"NOR40153730","since":"2013-09-24","amended_by":"BGBl. I Nr. 195/2013"} -->
+
+**Umsetzung von Richtlinien der Europäischen Union**
+§ 14b. § 10 Abs. 1 und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013, dient der Umsetzung der Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI, ABl. Nr. L 335 vom 17.12.2011 S 1, in der Fassung der Berichtigung ABl. Nr. L 18 vom 21.01.2012 S 7.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12027829","since":"1974-01-01","amended_by":"BGBl. Nr. 101/1972"} -->
