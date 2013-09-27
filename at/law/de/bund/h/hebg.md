@@ -24,7 +24,7 @@ language_status: "official"
 (3) Die Führung einer Berufs- oder Ausbildungsbezeichnung gemäß Abs. 1 und 2 oder die Führung anderer verwechselbarer Berufs- und Ausbildungsbezeichnungen durch hiezu nicht berechtigte Personen ist verboten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40097174","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40156283","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **Tätigkeitsbereich**
 § 2. (1) Der Hebammenberuf umfaßt die Betreuung, Beratung und Pflege der Schwangeren, Gebärenden und Wöchnerin, die Beistandsleistung bei der Geburt sowie die Mitwirkung bei der Mutterschafts- und Säuglingsfürsorge.
@@ -45,9 +45,11 @@ language_status: "official"
 - 2. Ärztegesetz 1998 – ÄrzteG 1998, BGBl. I Nr. 169,
 - 3. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997,
 - 4. Kardiotechnikergesetz – KTG, BGBl. I Nr. 96/1998,
+- 4a. Medizinische Assistenzberufe-Gesetz – MABG, BGBl. I Nr. 89/2012,
 - 5. Medizinischer Masseur- und Heilmasseurgesetz – MMHmG, BGBl. I Nr. 169/2002,
 - 6. MTD-Gesetz, BGBl. Nr. 460/1992,
 - 7. MTF-SHD-G, BGBl. Nr. 102/1961,
+- 7a. Musiktherapiegesetz – MuthG, BGBl. I Nr. 93/2008,
 - 8. Psychologengesetz, BGBl. Nr. 360/1990,
 - 9. Psychotherapiegesetz, BGBl. Nr. 361/1990,
 - 10. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
@@ -93,11 +95,11 @@ nicht berührt.
 - 7. bei Tod der Wöchnerin oder des Kindes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40031681","since":"2002-06-26","amended_by":"BGBl. I Nr. 92/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40156284","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **Arzneimittel**
 § 5. (1) Hebammen ist bei gegebener Indikation in der Eröffnungsperiode die Anwendung eines krampflösenden oder schmerzstillenden Arzneimittels, das für die Geburtshilfe nach Maßgabe der Wissenschaft und Erfahrung angezeigt ist, ohne ärztliche Anordnung erlaubt, sofern es sich nicht um ein Suchtgift im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, handelt.
-(2) Hebammen ist die intramuskuläre und subkutane Anwendung von Wehenmitteln oder wehenhemmenden Mitteln bei Gefahr im Verzug ohne ärztliche Anordnung erlaubt, wenn
+(2) Hebammen ist die Anwendung von Wehenmitteln oder wehenhemmenden Mitteln bei Gefahr im Verzug ohne ärztliche Anordnung erlaubt, wenn
 - 1. ärztliche Hilfe nicht rechtzeitig erreichbar ist oder
 - 2. die rechtzeitige Einweisung in eine Krankenanstalt nicht möglich ist.
 (3) Hebammen ist die intramuskuläre Anwendung von Arzneimitteln zur Rhesus-Prophylaxe erlaubt, wenn die Notwendigkeit der Anwendung von einer Ärztin/einem Arzt festgestellt worden ist.
@@ -167,7 +169,7 @@ zu enthalten.
 - 5. in das Hebammenregister eingetragen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40129998","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40156287","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **Qualifikationsnachweis – Inland**
 § 11. (1) Als Qualifikationsnachweis gilt ein Diplom über eine Ausbildung an
@@ -185,7 +187,7 @@ zu enthalten.
 (4) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat
 - 1. bei der Bearbeitung der Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung zur Hebamme zwei von der Bundesministerin/vom Bundesminister für Gesundheit nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 beizuziehen,
 - 2. bei der Entscheidung über Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung zur Hebamme das Einvernehmen der Bundesministerin / des Bundesministers für Gesundheit einzuholen,
-- 3. eine Abschrift der Entscheidung über die Akkreditierung, die Änderung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung zur Hebamme der Bundesministerin / dem Bundesminister für Gesundheit zu übermitteln und
+- 3. eine Abschrift der Entscheidung über die Akkreditierung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung zur Hebamme der Bundesministerin / dem Bundesminister für Gesundheit zu übermitteln und
 - 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen zur Hebamme im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres der Bundesministerin / dem Bundesminister für Gesundheit zu erstatten.
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 3 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei von der Bundesministerin / vom Bundesminister für Gesundheit nominierte Sachverständige beizuziehen.
 
@@ -315,195 +317,13 @@ aufgenommen werden.
 (4) Vor der Zurücknahme bzw. Wiedererteilung der Berufsberechtigung ist das Österreichische Hebammengremium zu hören. Jede Zurücknahme und jede Wiedererteilung der Berufsberechtigung ist diesem mitzuteilen. Gegen die Zurücknahme der Berufsberechtigung hat das Österreichische Hebammengremium das Recht der Berufung.
 (5) Gegen Bescheide gemäß Abs. 1 und 3 steht die Berufung an den unabhängigen Verwaltungssenat des Landes offen.
 
-## § 23
-<!-- {"label":"§ 23","id":"NOR12137396","since":"1994-04-29"} -->
-
-**4. Abschnitt**
-**Ausbildung**
-§ 23. (1) Die Ausbildung zur Hebamme dauert drei Jahre. Für diplomiertes Krankenpflegepersonal dauert die Ausbildung zwei Jahre.
-(2) Die Ausbildung erfolgt an dafür eingerichteten Hebammenakademien.
-
-## § 24
-<!-- {"label":"§ 24","id":"NOR12137397","since":"1994-04-29"} -->
-
-**Ausbildungsinhalt**
-§ 24. (1) Die Ausbildung hat alle Kenntnisse und Fertigkeiten zu vermitteln, die für eine den wissenschaftlichen Erkenntnissen und Erfahrungen der Hebammenkunde entsprechende Ausübung des Hebammenberufes erforderlich sind.
-(2) Die Ausbildung umfaßt theoretischen Unterricht insbesondere auf nachstehend angeführten Gebieten:
-- 1. Grundbegriffe der medizinischen Biologie;
-- 2. Anatomie und Physiologie;
-- 3. Embryologie und Entwicklung des Fötus;
-- 4. Grundbegriffe der Pathologie;
-- 5. Grundbegriffe der Hygiene einschließlich Bakteriologie, Virologie und Parasitologie;
-- 6. Grundbegriffe der Biophysik, Biochemie und Radiologie;
-- 7. Grundzüge des Sanitäts-, Sozialversicherungs- und Arbeitsrechts;
-- 8. Aufbau des Gesundheitswesens und Grundzüge der Sozialarbeit;
-- 9. Gesundheitsförderung und Gesundheitsvorsorge einschließlich Früherkennung von Krankheiten;
-- 10. Grundbegriffe der Soziologie, Sozialmedizin einschließlich Kommunikationstraining und Konfliktbewältigung;
-- 11. Psychologie und Pädagogik;
-- 12. Hebammenkunde einschließlich kulturelle Vergleiche, Ethik, Nottaufe;
-- 13. Pharmakologie einschließlich Analgesie und Anästhesie;
-- 14. Sexualerziehung und Familienplanung;
-- 15. Erste Hilfe;
-- 16. Fach-Englisch;
-- 17. Dokumentation und EDV;
-- 18. Krankenhausorganisation;
-- 19. Ernährungslehre und Diätetik unter besonderer Berücksichtigung der Ernährung der Frau, des Neugeborenen und des Säuglings;
-- 20. Instrumenten- und Gerätelehre;
-- 21. Vorbereitung auf die Geburt einschließlich Kenntnisse von Geburtshilfeinstrumenten und ihrer Verwendung;
-- 22. Schwangerschaft, Geburt und Wochenbett;
-- 23. Pflege der Frau, des Neugeborenen und des Säuglings;
-- 24. Schwangerenberatung, Vorbereitung auf die Geburt und die Elternschaft;
-- 25. Gynäkologie und Geburtshilfe unter besonderer Berücksichtigung der Pathologie;
-- 26. Kinderheilkunde unter besonderer Berücksichtigung des Neugeborenen.
-(3) Die Ausbildung umfaßt praktischen Unterricht insbesondere auf nachstehend angeführten Gebieten:
-- 1. Beratung und Untersuchung von Schwangeren;
-- 2. Überwachung und Pflege von Gebärenden;
-- 3. Selbständige Durchführung von und Teilnahme an Geburten;
-- 4. Mithilfe an Steißgeburten;
-- 5. Durchführung des Dammschnitts und Einführung in das Vernähen der Wunde;
-- 6. Überwachung und Pflege von gefährdeten Schwangeren, Gebärenden und Wöchnerinnen;
-- 7. Untersuchung von Wöchnerinnen und gesunden Neugeborenen;
-- 8. Überwachung und Pflege von Wöchnerinnen und Neugeborenen einschließlich von Frühgeborenen, Spätgeborenen sowie von Untergewicht aufweisenden und kranken Neugeborenen;
-- 9. Pflege pathologischer Fälle auf dem Gebiet der Gynäkologie und Geburtshilfe, Krankheiten von Neugeborenen und Säuglingen;
-- 10. Einführung in die Pflege allgemeiner pathologischer Fälle in Medizin und Chirurgie.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR12137398","since":"1994-04-29"} -->
-
-**Hebammenakademien**
-§ 25. (1) Hebammenakademien dürfen nur in Verbindung mit Krankenanstalten errichtet werden, welche die zur praktischen Ausbildung erforderlichen Fachabteilungen besitzen und über eine zur Erreichung des Ausbildungszweckes notwendige Personal- und Sachausstattung verfügen.
-(2) Die Errichtung und Führung einer Hebammenakademie bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn nachgewiesen wird, daß
-- 1. die für die Abhaltung des theoretischen und praktischen Unterrichts erforderlichen Räumlichkeiten und Lehrmittel sowie Sozialräume zur Verfügung stehen,
-- 2. das für die theoretische und praktische Ausbildung erforderliche Lehrpersonal, welches hiezu fachlich und pädagogisch geeignet ist und über die notwendige Berufserfahrung verfügt, vorhanden ist,
-- 3. das Erfordernis gemäß Abs. 1 erfüllt ist und
-- 4. die Absolventinnen/Absolventen die erforderlichen Kenntnisse und Fertigkeiten gemäß § 24 erlangen können.
-(3) Der Landeshauptmann hat regelmäßig das Vorliegen der Voraussetzungen gemäß Abs. 2 zu überprüfen. Wenn diese nicht oder nicht mehr vorliegen, ist die Bewilligung zurückzunehmen.
-(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 2 und 3 ist ein Rechtsmittel nicht zulässig.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR12137399","since":"1994-04-29"} -->
-
-**Akademieleitung**
-§ 26. (1) Die fachspezifische und organisatorische Leitung einschließlich der Dienstaufsicht obliegt einer/einem hiefür fachlich und pädagogisch geeigneten Direktorin/Direktor, die/der zur Ausübung des Hebammenberufes berechtigt ist und über die notwendige Berufserfahrung verfügt.
-(2) Die medizinisch-wissenschaftliche Leitung der Akademie obliegt einer Fachärztin/einem Facharzt für Frauenheilkunde und Geburtshilfe.
-(3) Für die Direktorin/den Direktor und für die medizinisch-wissenschaftliche Leiterin/den medizinisch-wissenschaftlichen Leiter ist eine Stellvertretung vorzusehen.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR12137400","since":"1994-04-29"} -->
-
-**Akademieordnung**
-§ 27. (1) Die Leitung der Akademie hat den im Rahmen der Ausbildung durchzuführenden Dienst- und Unterrichtsbetrieb durch eine Akademieordnung festzulegen und für deren Einhaltung zu sorgen.
-(2) Die Akademieordnung ist spätestens drei Monate vor Aufnahme des Akademiebetriebes dem Landeshauptmann zur Genehmigung vorzulegen. Wird die Genehmigung innerhalb eines Zeitraumes von drei Monaten nicht untersagt, gilt sie als erteilt.
-(3) Die Akademieordnung ist den Studierenden nachweislich zur Kenntnis zu bringen.
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR12137401","since":"1994-04-29"} -->
-
-**Vertretung der Studierenden**
-§ 28. (1) Zur Mitgestaltung und Mitbestimmung am Akademieleben ist die Vertretung der Studierenden berufen.
-(2) Die Mitbestimmungsrechte der Vertretung der Studierenden umfassen insbesondere das Recht auf Mitentscheidung bei der Aufnahme (§ 30) in und beim Ausschluß (§ 31) der Studierenden aus der Akademie.
-(3) Die Mitgestaltungsrechte gegenüber der Akademieleitung und dem Lehrpersonal umfassen insbesondere
-- 1. das Recht auf Anhörung,
-- 2. das Recht auf Information und Abgabe von Vorschlägen und Stellungnahmen über alle Angelegenheiten, die die Studierenden allgemein betreffen,
-- 3. das Recht auf Mitsprache bei der Gestaltung des Unterrichtes im Rahmen des Lehrplanes,
-- 4. das Recht auf Beteiligung an der Wahl der Unterrichtsmittel und
-- 5. das Recht auf Teilnahme an Konferenzen des Lehrpersonals, ausgenommen Beratungen und Beschlußfassungen über Angelegenheiten der Leistungsbeurteilung der Studierenden.
-(4) Alle Studierenden der Hebammenakademie sind aktiv und passiv wahlberechtigt.
-(5) Jeder Ausbildungsjahrgang hat innerhalb der ersten fünf Wochen nach Jahrgangsbeginn aus der Mitte der Studierenden eine Jahrgangssprecherin/einen Jahrgangssprecher sowie eine Stellvertreterin/einen Stellvertreter zu wählen. Die Leitung der Wahl obliegt der Lehrhebamme.
-(6) Die Jahrgangssprecherinnen und -sprecher sowie deren Stellvertreterinnen und -vertreter haben aus ihrer Mitte eine Akademiesprecherin/einen Akademiesprecher sowie eine Stellvertreterin/einen Stellvertreter zu wählen. Die Leitung der Wahl obliegt der Direktorin/dem Direktor.
-(7) Die Wahlen gemäß Abs. 5 und 6 haben in gleicher, unmittelbarer, geheimer und persönlicher Wahl zu erfolgen. Gewählt ist, wer mehr als die Hälfte der abgegebenen gültigen Stimmen erhält. Erhält niemand die erforderliche Mehrheit, so findet eine Stichwahl zwischen jenen beiden statt, die die meisten Stimmen im ersten Wahlgang auf sich vereinigt haben. Bei Stimmengleichheit entscheidet das Los.
-(8) Die Funktionen gemäß Abs. 6 und 7 enden durch Zeitablauf, Ausscheiden aus dem Jahrgang oder der Akademie, Rücktritt oder Abwahl. Die jeweilige Wahlleitung hat die Wahlberechtigten zur Abwahl und Neuwahl einzuberufen, wenn ein Drittel der Wahlberechtigten dies verlangt.
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR12143559","since":"1999-07-23"} -->
-
-**Aufnahme in eine Hebammenakademie**
-§ 29. (1) Personen, die sich um die Aufnahme in eine Hebammenakademie bewerben, haben nachzuweisen:
-- 1. die Vollendung des 18. Lebensjahres,
-- 2. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung,
-- 3. die Unbescholtenheit,
-- 4. die Reifeprüfung einer allgemeinbildenden höheren Schule, oder die Reife- und Diplomprüfung an einer berufsbildenden höheren Schule, einer Bildungsanstalt für Kindergartenpädagogik oder einer Bildungsanstalt für Sozialpädagogik oder die vor dem Wirksamwerden der diesbezüglichen Bestimmungen des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, an einer Mittelschule oder einer anderen mittleren Lehranstalt abgelegte Reifeprüfung oder die Berufsreifeprüfung, oder
-- 5. einen in Österreich nostrifizierten, der Reifeprüfung gleichwertigen Abschluß im Ausland, oder
-- 6. ein Diplom im Krankenpflegefachdienst gemäß dem Krankenpflegegesetz, oder
-- 7. die Studienberechtigungsprüfung für das Studium der Medizin.
-(2) Im Rahmen eines Vermittlungs- oder Austauschprogrammes können Studierende einer anderen österreichischen oder ausländischen Ausbildungseinrichtung für Hebammen für die Dauer des Programmes in eine Hebammenakademie aufgenommen werden, sofern die erforderliche Sach- und Personalausstattung gegeben und die Erreichung des Ausbildungszieles gewährleistet ist. Über die Aufnahme entscheidet die Direktorin/der Direktor der Hebammenakademie.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR12137404","since":"1994-04-29"} -->
-
-**Aufnahmekommission**
-§ 30. (1) Über die Aufnahme der angemeldeten Personen in die Hebammenakademie entscheidet eine Kommission. Diese setzt sich zusammen aus
-- 1. der Direktorin/dem Direktor der Hebammenakademie oder deren/dessen Stellvertretung (Vorsitz),
-- 2. der medizinisch-wissenschaftlichen Leiterin/dem medizinisch-wissenschaftlichen Leiter der Hebammenakademie oder deren/dessen Stellvertretung,
-- 3. einer Vertreterin/einem Vertreter des Rechtsträgers der Hebammenakademie,
-- 4. der Akademiesprecherin/dem Akademiesprecher der Studierenden an der Hebammenakademie oder deren/dessen Stellvertretung und
-- 5. einer Vertreterin/einem Vertreter des Österreichischen Hebammengremiums.
-(2) Die Kommission ist beschlußfähig, wenn alle Kommissionsmitglieder von der Direktorin/dem Direktor der Hebammenakademie ordnungsgemäß geladen wurden und neben der/dem Vorsitzenden mindestens drei weitere Kommissionsmitglieder oder deren Stellvertretung anwesend sind. Die Kommission entscheidet mit einfacher Stimmenmehrheit. Bei Stimmengleichheit entscheidet die Stimme der/des Vorsitzenden.
-(3) Die Kommission entscheidet in nichtöffentlicher Sitzung.
-(4) Der Beschluß über die Auswahl der Aufnahmewerberinnen/-werber hat unter Bedachtnahme auf die Erfordernisse des Hebammenberufes zu erfolgen.
-
-## § 31
-<!-- {"label":"§ 31","id":"NOR12137405","since":"1994-04-29"} -->
-
-**Ausschluß von der Ausbildung**
-§ 31. (1) Studierende können vom weiteren Besuch der Hebammenakademie ausgeschlossen werden, wenn sie sich aus folgenden Gründen während der Ausbildung zur Ausübung des Hebammenberufes als untauglich erweisen:
-- 1. wegen einer rechtskräftigen Verurteilung solcher strafrechtlicher Verfehlungen, die eine verläßliche Berufsausübung nicht erwarten lassen, oder
-- 2. wegen schwerwiegender Pflichtverletzungen im Rahmen der theoretischen oder praktischen Ausbildung oder wegen schwerwiegender Verstöße gegen die Akademieordnung, die eine verläßliche Berufsausübung nicht erwarten lassen.
-(2) Über den Ausschluß entscheidet die Aufnahmekommission gemäß § 30.
-(3) Vor Beschlußfassung über den Ausschluß ist
-- 1. die leitende Sanitätsbeamtin/der leitende Sanitätsbeamte zu hören und
-- 2. der/dem Betroffenen Gelegenheit zur Rechtfertigung vor der Kommission zu geben.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR40099844","since":"2008-07-04"} -->
-
-**Ausbildungsverordnung**
-§ 32. Nähere Bestimmungen über den Lehrbetrieb, den Lehrplan, den Mindestumfang des theoretischen und praktischen Unterrichts, die fachlichen Voraussetzungen und Aufgaben der Akademieleitung sowie des erforderlichen Lehrpersonals sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz unter Bedachtnahme auf die wissenschaftlichen Erkenntnisse und Erfahrungen der Hebammenkunde sowie der Ausbildungs- und Berufsanforderungen durch Verordnung festzulegen. Hiebei sind insbesondere auch die Ausbildungsbedingungen festzulegen. Die Ausbildungszeit ist so zu begrenzen, daß sie die jeweils gesetzlich festgelegte Normalarbeitszeit nicht überschreitet.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR12137407","since":"1994-04-29"} -->
-
-**Anrechnungen**
-§ 33. (1) Haben Studierende einer Hebammenakademie bereits erfolgreich Prüfungen im Rahmen der Ausbildung in den Krankenpflegefachdiensten oder in den gehobenen medizinisch-technischen Diensten oder im Rahmen eines Universitätsstudiums vor nicht mehr als fünf Jahren abgelegt, so sind die erwähnten Prüfungen auf die abzulegenden Prüfungen durch die Direktorin/den Direktor der Hebammenakademie insoweit anzurechnen, als sie nach entsprechendem Inhalt und Umfang gleichwertig sind. Die Anrechnung befreit von der Ablegung der Prüfungen aus den jeweiligen Fächern und von der Verpflichtung zur Teilnahme am theoretischen und praktischen Unterricht der jeweiligen Fächer.
-(2) Eine Anrechnung von Prüfungen auf die Diplomprüfung ist nicht zulässig.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR12137408","since":"1994-04-29"} -->
-
-**Prüfungen – Prüfungskommission**
-§ 34. (1) Während der gesamten Ausbildungszeit hat sich das Lehrpersonal laufend vom Ausbildungserfolg der Studierenden zu überzeugen. Zur Beurteilung des Ausbildungserfolges im Rahmen der theoretischen Ausbildung sind durch das Lehrpersonal Prüfungen abzuhalten. Am Ende des jeweiligen Ausbildungsjahres ist darüber ein Zeugnis auszustellen.
-(2) Nach Abschluß der Gesamtausbildung ist eine kommissionelle Diplomprüfung von einer Prüfungskommission zur Feststellung darüber abzulegen, ob sich die/der Studierende die für die Ausübung des Hebammenberufes erforderlichen Kenntnisse und Fertigkeiten angeeignet hat und in der Lage ist, die berufliche Tätigkeit selbständig und fachgerecht auszuführen.
-(3) Die Prüfungskommission gemäß Abs. 2 setzt sich zusammen aus
-- 1. der leitenden Sanitätsbeamtin/dem leitenden Sanitätsbeamten des Landes oder deren/dessen Stellvertretung (Vorsitz),
-- 2. einer Vertreterin/einem Vertreter des Rechtsträgers der Hebammenakademie,
-- 3. der Direktorin/dem Direktor der Hebammenakademie oder deren/dessen Stellvertretung,
-- 4. der medizinisch-wissenschaftlichen Leiterin/dem medizinisch-wissenschaftlichen Leiter der Hebammenakademie oder deren/dessen Stellvertretung,
-- 5. dem Lehrpersonal der entsprechenden Diplomprüfungsfächer und
-- 6. den Lehrhebammen des letzten Ausbildungsjahres.
-(4) Bei Verhinderung der Kommissionsmitglieder gemäß Abs. 3 Z 5 oder 6 hat die Direktorin/der Direktor der Hebammenakademie für diese eine Stellvertretung zu bestimmen.
-(5) Die Kommission ist beschlußfähig, wenn alle Kommissionsmitglieder von der Direktorin/dem Direktor der Hebammenakademie ordnungsgemäß geladen wurden und neben der/dem Vorsitzenden oder deren/dessen Stellvertretung mindestens drei weitere Kommissionsmitglieder oder deren/dessen Stellvertretung anwesend sind. Die Kommission entscheidet mit einfacher Stimmenmehrheit. Bei Stimmengleichheit entscheidet die Stimme der/des Vorsitzenden.
-(6) Die Kommission entscheidet in nichtöffentlicher Sitzung.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12137409","since":"1994-04-29"} -->
-
-**Diplom**
-§ 35. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, erhalten ein Diplom, in dem die Berufsbezeichnung „Hebamme“ anzuführen ist.
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR12137410","since":"1994-04-29"} -->
-
-§ 36. Nähere Vorschriften über die Art und Durchführung der Prüfungen, die Anrechnung von Prüfungen, die Antrittsvoraussetzungen für die Diplomprüfung, die Wertung der Prüfungsergebnisse, die Voraussetzungen, unter denen eine Prüfung oder ein Ausbildungsjahr wiederholt werden kann, die Anzahl der Wiederholungsmöglichkeiten sowie über die Form und den Inhalt der auszustellenden Zeugnisse und des Diploms sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz durch Verordnung zu erlassen.
-
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12137411","since":"1994-04-29"} -->
+<!-- {"label":"§ 37","id":"NOR40156291","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **5. Abschnitt**
 **Fortbildung**
 § 37. (1) Zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten und zur Information über die neuesten Entwicklungen und Erkenntnisse der Hebammenkunde sowie der medizinischen Wissenschaft sind Personen, die gemäß § 10 zur Ausübung des Hebammenberufes berechtigt sind, verpflichtet, in Abständen von fünf Jahren Fortbildungskurse im Ausmaß von fünf Tagen zu besuchen. Der Besuch eines Fortbildungskurses ist weiters nach einer mehr als zweijährigen Berufsunterbrechung verpflichtend.
-(2) Die Fortbildungskurse sind, sofern nicht die Erreichung des Ausbildungszieles anderes erfordert, am Sitz einer Hebammenakademie oder in geburtshilflichen Abteilungen von Schwerpunkt- und Zentralkrankenanstalten unter Bedachtnahme auf einen geordneten, zweckmäßigen Kursbetrieb einzurichten.
-(3) Fortbildungskurse sind dem Landeshauptmann mindestens sechs Wochen vor Beginn anzuzeigen. Dieser hat die Abhaltung eines Kurses binnen sechs Wochen nach Anzeige zu untersagen,
-wenn die sachlichen und fachlichen Voraussetzungen für die Vermittlung einer den Berufserfordernissen entsprechenden Fortbildung nicht gewährleistet sind.
+(Anm.: Abs. 2 und 3 aufgehoben durch BGBl. I Nr. 197/2013)
 (4) Für die Durchführung der Fortbildungskurse hat das Österreichische Hebammengremium zu sorgen.
 (5) Die regelmäßige Teilnahme ist vom Österreichischen Hebammengremium im Fortbildungspaß zu bestätigen.
 (6) Das Österreichische Hebammengremium kann absolvierte fachspezifische Kurse unter der Voraussetzung der Gleichwertigkeit anrechnen und eine entsprechende Bestätigung im Fortbildungspaß ausstellen.
@@ -534,7 +354,7 @@ eingerichtet werden.
 (3) Die Landesgeschäftsstellen des Österreichischen Hebammengremiums haben in ihre Aufschrift einen auf ihren Wirkungskreis hinweisenden Zusatz aufzunehmen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40097185","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 40","id":"NOR40156292","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **Wirkungskreis**
 § 40. (1) Das Österreichische Hebammengremium nimmt die gemeinsamen beruflichen, sozialen und wirtschaftlichen Belange der in Österreich tätigen Hebammen wahr, überwacht die Erfüllung der Berufspflichten der Hebammen und sorgt für die Wahrung des Berufsansehens des Hebammenstandes.
@@ -553,7 +373,9 @@ eingerichtet werden.
 - 2. die Aufgaben gemäß Abs. 2 Z 4 bis 9 im eigenen Wirkungsbereich
 wahrzunehmen.
 (3) Das Österreichische Hebammengremium hat alljährlich bis spätestens 30. Juni eines jeden Jahres dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz Berichte sowie Vorschläge zur Behebung wahrgenommener Mängel zu erstatten.
-(4) Das Österreichische Hebammengremium ist im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung zur Ermittlung und Verarbeitung von persönlichen berufsbezogenen Daten der Hebammen ermächtigt. Eine Weitergabe dieser Daten ist untersagt.
+(4) Das Österreichische Hebammengremium ist unter Beachtung des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ermächtigt, im Rahmen seines Wirkungsbereichs zur Durchführung der ihm gesetzlich übertragenen Aufgaben
+- 1. persönliche berufsbezogene Daten seiner Mitglieder zu ermitteln und zu verarbeiten sowie
+- 2. öffentliche Daten seiner Mitglieder zu übermitteln.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40099845","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
@@ -738,6 +560,19 @@ hat.
 § 50. (1) Den Landesgeschäftsstellen obliegt die Besorgung jener Geschäfte des Österreichischen Hebammengremiums, die sich nur auf den Wirkungskreis eines Bundeslandes beziehen.
 (2) Nähere Bestimmungen über den Wirkungskreis der Landesgeschäftsstellen und ihrer Zusammensetzung sind durch Satzung festzulegen.
 
+## § 50a
+<!-- {"label":"§ 50a","id":"NOR40156300","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
+
+**Bundesgeschäftsstelle**
+§ 50a. (1) Die Bundesgeschäftsstelle hat die zur Erfüllung der Aufgaben des Österreichischen Hebammengremiums notwendigen fachlichen und administrativen Aufgaben zu erbringen.
+(2) Die Bundesgeschäftsstelle hat insbesondere
+- 1. die Beschlüsse der Organe des Österreichischen Hebammengremiums unparteiisch durchzuführen,
+- 2. die von den Organen des Österreichischen Hebammengremiums angeforderten Stellungnahmen auszuarbeiten,
+- 3. den Organen des Österreichischen Hebammengremiums zweckdienliche Vorschläge zu unterbreiten und
+- 4. für Information und Beratung der Mitglieder und der Landesgeschäftsstellen zu sorgen.
+(2) Die Bundesgeschäftsstelle leitet eine fachkompetente Person, die der/dem Präsidentin/Präsidenten gegenüber weisungsgebunden ist.
+(3) Die/Der Leiter/in der Bundesgeschäftsstelle wird auf Vorschlag der/des Präsidentin/Präsidenten vom Gremialvorstand ernannt.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12137425","since":"1994-04-29"} -->
 
@@ -840,15 +675,14 @@ Der Einhebungsmodus ist in der Beitragsordnung des Österreichischen Hebammengre
 (3) Ergänzungsausbildungen, die gemäß § 14 Abs. 6 in der Fassung vor der Novelle BGBl. I Nr. 57/2008 im Rahmen der Nostrifikation vorgeschrieben wurden, dürfen nach der vor diesem Zeitpunkt geltenden Rechtslage absolviert werden und sind bis spätestens 31. Dezember 2010 abzuschließen.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40120587","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 61b","id":"NOR40156295","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
 
-**Umsetzung von Gemeinschaftsrecht**
+**Umsetzung von Unionsrecht**
 § 61b. Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
 - 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
-- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
-- 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
+- 4. und 5. (Anm.: aufgehoben durch BGBl. I Nr. 197/2013)
 in österreichisches Recht umgesetzt.
 
 ## § 61c
@@ -869,7 +703,7 @@ in österreichisches Recht umgesetzt.
 (6) § 54a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40150039","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 62a","id":"NOR40156296","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 § 62a. (1) Mit 1. Juni 2002 treten
 - 1. § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 sowie
@@ -881,7 +715,11 @@ in Kraft.
 - 1. §§ 13 und 61a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
 - 2. §§ 14, 14a und 15 samt Überschriften außer Kraft.
 (5) § 11 Abs. 4 und § 13 Abs. 1 in der Fassung des Qualitätssicherungsrahmengesetzes, BGBl. I Nr. 74/2011, tritt mit 1. März 2012 in Kraft.
-(6) (Anm.: wurde nicht vergeben)
+(6) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 197/2013 geänderten oder eingefügten Bestimmungen und für das Außerkrafttreten der durch das genannte Bundesgesetz aufgehobenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 8 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 197/2013 tritt mit 1. November 2013 in Kraft.
+- 2. Das Inhaltsverzeichnis, § 22, § 22a und § 42d Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 197/2013 treten mit 1. Jänner 2014 in Kraft.
+- 3. § 9 Abs. 1 und 2, § 9a, § 12 Abs. 1 und Abs. 4, § 12 Abs. 5 Z 1, § 40 Abs. 2 Z 8a, § 41 Abs. 6 und § 61b Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 197/2013 treten mit 25. Oktober 2013 in Kraft; gleichzeitig tritt § 12 Abs. 2 außer Kraft.
+- 4. § 2 Abs. 3 Z 4a und Z 7a, § 5 Abs. 2, § 11 Abs. 4 Z 3, § 40 Abs. 4, § 50a und die Überschrift zu § 61b in der Fassung des Bundesgesetzes BGBl. I Nr. 197/2013 treten mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig treten der 4. Abschnitt, § 37 Abs. 2 und 3 und § 61b Z 4 und 5 außer Kraft. Ausbildungen an Hebammenakademien, die vor diesem Zeitpunkt begonnen worden sind, sind nach den bis zu diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen.
 (7) (Anm.: wurde nicht vergeben)
 (8) Mit 1. Jänner 2014 treten
 - 1. § 12 Abs. 2 Z 3 und § 42b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
