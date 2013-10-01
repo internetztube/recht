@@ -137,66 +137,6 @@ der Lehrverpflichtungsgruppe II. § 6 Abs. 3 dritter Satz findet sinngemäß Anw
 
 § 10. Werden dieselben IT-Arbeitsplätze von mehreren Schulen gemeinsam benutzt, so darf die Gesamteinrechnung gemäß den §§ 6 bis 8 nur einmal erfolgen, wobei im Falle der §§ 6 und 7 die Schüler und Lehrkräfte der betreffenden Schulen zusammenzuzählen sind.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40091576","since":"2007-10-01"} -->
-
-§ 11. (1) Die pädagogisch-fachliche Betreuung von IT-Arbeitsplätzen an den öffentlichen Pädagogischen Hochschulen gemäß § 1 Abs. 1 Z 1 bis 8 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, ist in dem unten angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
-- 1. die anwendungsnahe Hard- und Softwareunterstützung einschließlich Internetanbindung und Anwenderprogramme,
-- 2. unterrichtsorganisatorische Arbeiten,
-- 3. die Betreuung der Lehrer und der Studierenden im IT-Betrieb der Pädagogischen Hochschule,
-- 4. die Mitwirkung am facheinschlägigen Beschaffungswesen,
-- 5. die Führung der Fachbibliothek und
-- 6. die Erstellung eigener und die Evidenthaltung elektronischer Publikationen des Fachgebietes.
-(2) Das Ausmaß der Einrechnung in die Lehrverpflichtung beträgt für
-10 bis 30 IT-Arbeitsplätze ..................... 4 Wochenstunden,
-31 bis 60 IT-Arbeitsplätze ..................... 5 Wochenstunden,
-61 bis 90 IT-Arbeitsplätze ..................... 6 Wochenstunden,
-91 bis 120 IT-Arbeitsplätze .................... 7 Wochenstunden
-der Lehrverpflichtungsgruppe II und für jede weitere begonnene
-Einheit von 30 IT-Arbeitsplätzen je eine weitere Wochenstunde der
-Lehrverpflichtungsgruppe II. Diese Einrechnung gebührt jedoch nur in
-folgendem Höchstausmaß:
-Bis zu 150 Studierenden je Pädagogische
-Hochschule ..................................... 2 Wochenstunden,
-von 151 bis 500 Studierenden je Pädagogische
-Hochschule ..................................... 4 Wochenstunden,
-von 501 bis 900 Studierenden je Pädagogische
-Hochschule ..................................... 6 Wochenstunden,
-von 901 bis 1 300 Studierenden je Pädagogische
-Hochschule ..................................... 8 Wochenstunden,
-von 1 301 bis 1 700 Studierenden je
-Pädagogische Hochschule ........................ 10 Wochenstunden,
-von 1 701 bis 2 100 Studierenden je
-Pädagogische Hochschule ........................ 12 Wochenstunden,
-von 2 100 bis 3 000 Studierenden je
-Pädagogische Hochschule ........................ 14 Wochenstunden,
-mehr als 3 000 Studierende je Pädagogische
-Hochschule ....................................... 16 Wochenstunden
-der Lehrverpflichtungsgruppe II.
-(3) Unter IT-Arbeitsplätzen im vorstehenden Sinn sind sowohl nicht vernetzte als auch vernetzte inventarisierte IT-Arbeitsplätze (einschließlich Intranet) zu verstehen, die für den Unterricht notwendig sind. Die Anzahl der IT-Arbeitsplätze sowie die Anzahl der Studierenden bemessen sich für das jeweilige Studienjahr auf Grund des Stichtags der Gesamtevidenz der Studierenden an der Pädagogischen Hochschule.
-(4) Werden dieselben IT-Arbeitsplätze von mehreren Pädagogischen Hochschulen benutzt, so darf die Gesamteinrechnung gemäß § 11 nur einmal erfolgen, wobei die Studierenden der betreffenden Pädagogischen Hochschulen zusammenzuzählen sind.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR40091577","since":"2007-10-01"} -->
-
-§ 12. (1) Die pädagogisch-fachliche Betreuung der für den Unterricht auf der Grundlage der Curricula zur Erreichung facheinschlägiger Berufsqualifikationen erforderlichen IT-Arbeitsplätze an den öffentlichen Pädagogischen Hochschulen gemäß § 1 Abs. 1 Z 1 bis 8 des Hochschulgesetzes 2005 mit hochwertigem und umfassendem Softwareeinsatz (insbesondere CAD, CAM-, CAE- oder CAX-Anlagen) ist in dem nachfolgend angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich jedenfalls
-- 1. die anwendungsnahe Hard- und Softwareunterstützung einschließlich Internetanbindung und Anwenderprogramme,
-- 2. unterrichtsorganisatorische Arbeiten,
-- 3. die Betreuung der Lehrer und der Studierenden im IT-Betrieb der Pädagogischen Hochschule,
-- 4. die Mitwirkung am facheinschlägigen Beschaffungswesen,
-- 5. die Führung der Fachbibliothek,
-- 6. die Erstellung eigener und die Evidenthaltung elektronischer Publikationen des Fachgebietes sowie gegebenenfalls
-- 7. je nach Spezifikation der Abteilung CAD/CAM-Anlagen, CAE- oder CAX-Anlagen, Anlagen für analoge und digitale Simulation und Schaltungsentwürfe in der Elektronik, Arbeitsplätze für die multimediale Ausbildung von Multimedia-Designern oder -Producern, Arbeitsplätze für die elektronisch unterstützte Arbeitsvorbereitung und für künstlerische Gestaltung sowie Anlagen für elektronisch unterstützte Schnittgradierung und Textilmusterentwurf.
-(2) Das Ausmaß der Einrechnung in die Lehrverpflichtung beträgt bis 10 IT-Arbeitsplätze mit hochwertigem und umfassendem Softwareeinsatz 2 Wochenstunden der Lehrverpflichtungsgruppe II, von 11 bis 15 IT-Arbeitsplätzen mit hochwertigem und umfassendem Softwareeinsatz 3 Wochenstunden der Lehrverpflichtungsgruppe II und für jede weitere begonnene Einheit von 5 IT-Arbeitsplätzen mit hochwertigem und umfassendem Softwareeinsatz je eine weitere Wochenstunde, höchstens jedoch 10 Wochenstunden der Lehrverpflichtungsgruppe II.
-(3) Unter IT-Arbeitsplätzen im vorstehenden Sinn sind sowohl nicht vernetzte als auch vernetzte inventarisierte IT-Arbeitsplätze (einschließlich Intranet) zu verstehen, die für den Unterricht notwendig sind. Die Anzahl dieser IT-Arbeitsplätze bemisst sich für das jeweilige Studienjahr auf Grund des Stichtags der Gesamtevidenz der Studierenden an der Pädagogischen Hochschule.
-(4) Werden dieselben IT-Arbeitsplätze von mehreren Pädagogischen Hochschulen benutzt, so darf die Gesamteinrechnung gemäß § 12 nur einmal erfolgen, wobei die Studierenden der betreffenden Pädagogischen Hochschulen zusammenzuzählen sind. Erfolgt eine Einrechnung auf Grund des § 12, so ist für diese IT-Arbeitsplätze § 11 nicht anzuwenden.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR40091578","since":"2007-10-01"} -->
-
-§ 13. Die nachstehende durch § 9 Abs. 3 des Bundeslehrer-Lehrverpflichtungsgesetzes nicht erfasste Nebenleistung an den öffentlichen Pädagogischen Hochschulen gemäß § 1 Abs. 1 Z 1 bis 8 des Hochschulgesetzes 2005 ist, soweit sie von Lehrern der Verwendungsgruppen L 1 und L 2 erbracht wird, im nachstehenden Ausmaß in die Lehrverpflichtung einzurechnen:
-2 Wochenstunden der Lehrverpflichtungsgruppe II je Pädagogische Hochschule die Leitung der Betriebsküchen, in denen Betriebsküchenunterricht erteilt wird.
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40155328","since":"2013-08-27","amended_by":"BGBl. II Nr. 251/2013"} -->
 
