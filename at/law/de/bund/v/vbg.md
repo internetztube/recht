@@ -1667,6 +1667,25 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 **An Pädagogischen Hochschulen mitverwendete Lehrpersonen**
 § 48c. Die Zuweisung zur Mitverwendung an einer Pädagogischen Hochschule ist auf Antrag des Rektorats jeweils für die Periode vom 1. September bis zum 31. August des Folgejahres zulässig, in begründeten Fällen auch für einen Teil dieser Periode.
 
+## § 48e
+<!-- {"label":"§ 48e","id":"NOR40145426","since":"2013-10-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+
+**Abschnitt IIb**
+**Sonderbestimmungen für Vertragshochschullehrpersonen**
+**Anwendungsbereich**
+§ 48e. (1) Die Gruppe der Vertragshochschullehrpersonen umfasst die Entlohnungsgruppen ph 1, ph 2 und ph 3. Die in den §§ 4a, 200b, 248a Abs. 2 BDG 1979 und in der Anlage 1 zum BDG 1979 enthaltenen Bestimmungen über die Ernennungserfordernisse für Hochschullehrpersonen gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen ph 1, ph 2 und ph 3. Hiebei entspricht
+der Verwendungsgruppe PH 1 die Entlohnungsgruppe ph 1,
+der Verwendungsgruppe PH 2 die Entlohnungsgruppe ph 2,
+der Verwendungsgruppe PH 3 die Entlohnungsgruppe ph 3.
+(2) Dieser Abschnitt ist auf jene Vertragsbediensteten im Sinne des Abs. 1 anzuwenden, die ausschließlich an Pädagogischen Hochschulen im Sinne des Hochschulgesetzes 2005 oder an privaten Pädagogischen Hochschulen, Studiengängen oder Lehrgängen gemäß § 4 Hochschulgesetz 2005 verwendet werden.
+(3) Dieser Abschnitt ist auf Vertragslehrpersonen, die einer der Pädagogischen Hochschule eingegliederten Praxisschule zur Dienstleistung zugewiesen sind, nicht anzuwenden.
+(4) Auf Vertragshochschullehrpersonen ist der Abschnitt I anzuwenden, soweit Abschnitt IIa nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen des Abschnittes I, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen. § 27a Abs. 4 ist nicht anzuwenden.
+(5) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3), wenn es von vornherein auf Perioden (Studienjahr, Semester) abgestellt ist.
+(6) § 4 Abs. 4 ist nicht anzuwenden. Übersteigt die Dauer der mit einer Vertragshochschullehrperson aufeinanderfolgend eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis. Die neuerliche Begründung eines Dienstverhältnisses oder eine Verwendung über diesen Zeitpunkt hinaus ist nur im Falle der Bewährung bei der Erfüllung der Aufgaben gemäß § 48g zulässig.
+(7) Planstellen der Entlohnungsgruppe ph 2 können von der zuständigen Personalstelle mit der Widmung Assistenz versehen werden. Diese Planstellen dürfen mit Personen besetzt werden, die über eine der Verwendung entsprechende abgeschlossene Universitätsausbildung durch den Erwerb eines Diplom- oder Mastergrades gemäß § 87 Abs. 1 Universitätsgesetz 2002 bzw. § 66 Abs. 1 UniStG verfügen und ein Doktoratsstudium in einem für ihre Verwendung einschlägigen Fachbereich betreiben. § 4 Abs. 4 ist nicht anzuwenden. Das Dienstverhältnis ist zunächst auf zwei Jahre zu befristen, eine Verlängerung um weitere zwei Jahre ist im Falle der Bewährung bei der Erfüllung der Aufgaben gemäß § 48g zulässig.
+(8) Das Dienstverhältnis gemäß Abs. 7 verlängert sich um Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, einer Karenz nach dem MSchG oder dem VKG, der Leistung des Präsenz-, Ausbildungs- oder Zivildienstes, längstens jedoch um zwei Jahre. Solche Verlängerungen treten nicht ein, wenn die Assistenz als Ersatzkraft für eine unter Entfall der Bezüge beurlaubte Vertragshochschullehrperson aufgenommen worden ist.
+(9) Einer Überstellung in die Entlohnungsgruppe ph 1 hat ein Ausschreibungs- und Bewerbungsverfahren (§ 20 Hochschulgesetz 2005) voranzugehen.
+
 ## § 48f
 <!-- {"label":"§ 48f","id":"NOR40139727","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
 
@@ -1747,6 +1766,23 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 **Wissenschaftlich-berufsfeldbezogene Forschung**
 § 48m. (1) Wirkt die Vertragshochschullehrperson bei wissenschaftlich-berufsfeldbezogener Forschung mit, sind Art und Umfang ihrer Mitarbeit in der Veröffentlichung zu bezeichnen.
 (2) Die Vertragshochschullehrperson hat das Recht, eigene wissenschaftlich-berufsfeldbezogene Arbeiten selbstständig zu veröffentlichen. Soweit jedoch die Veröffentlichung unter Berufung auf seine Zugehörigkeit zur Pädagogischen Hochschule erfolgen soll, ist hiefür die Zustimmung des Institutsleiters erforderlich.
+
+## § 48n
+<!-- {"label":"§ 48n","id":"NOR40172578","since":"2013-10-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+
+**Sonderbestimmungen**
+§ 48n. (1) Auf Vertragshochschullehrpersonen ist § 27a Abs. 4 nicht anzuwenden.
+(2) Auf die Vertragshochschullehrperson sind mit folgenden Maßgaben anzuwenden:
+- 1. § 5 Abs. 1 in Verbindung mit den §§ 45a und 45b BDG 1979 (Mitarbeitergespräch, Teamarbeitsbesprechung) mit der Maßgabe, dass als Vorgesetzte oder Vorgesetzter je nach organisatorischer Zuordnung neben der Institutsleiterin oder dem Institutsleiter auch die Vizerektorin, der Vizerektor, die Rektorin oder der Rektor in Betracht kommt;
+- 2. § 5 Abs. 1 in Verbindung mit § 46 Abs. 1 bis 4 BDG 1979 (Amtsverschwiegenheit) mit der Maßgabe, dass auch über Tatsachen, deren Geheimhaltung im Interesse des privaten Trägers geboten ist, Stillschweigen zu bewahren ist;
+- 3. § 27e Abs. 1 (Erholungsurlaub) mit der Maßgabe, dass die Vereinbarung über den Verbrauch des Erholungsurlaubes nicht der Terminisierung der Lehrveranstaltungsstunden (§ 48h Abs. 2) widersprechen darf, im Übrigen aber nicht an die lehrveranstaltungsfreie Zeit gebunden ist; der Verbrauch der Urlaubsstunden ist nur in ganzen Tagen zulässig, einem Urlaubstag entsprechen dabei acht Stunden;
+- 4. § 20 mit der Maßgabe, dass § 47a, § 48 Abs. 1, Abs. 2 dritter Satz, Abs. 2a erster und zweiter Satz und Abs. 3 bis 6, die §§ 48a bis 48e und § 49 BDG 1979 nicht anzuwenden sind;
+- 5. § 20a (Sabbatical) mit den Maßgaben und dem zeitlichen Anwendungsbereich, die für Vertragslehrpersonen im § 47a vorgesehen sind.
+(3) Auf Vertragshochschullehrpersonen ist § 83 Abs. 3 (Lehrervermittlungs- und Austauschprogramm) anzuwenden.
+(4) Für Zeiträume, die vor dem 1. September 2017 liegen, darf bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen, die vor dem 1. September 2012 in ein (nunmehr) der Pädagogischen Hochschule zugeordnetes Dienstverhältnis aufgenommen worden sind und seit diesem Zeitpunkt ununterbrochen in einem solchen Dienstverhältnis stehen, die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) aus besonderen fachlichen oder organisatorischen Gründen unterschritten werden.
+(5) Für Zeiträume, die vor dem 1. September 2017 liegen, darf bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen, die überwiegend in der Fortbildung eingesetzt sind, die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) um bis zu 160 Lehrveranstaltungsstunden unterschritten werden, wenn dies aus Gründen, die in der fachlichen Spezialisierung in Verbindung mit dem Bedarf gelegen sind, erforderlich ist.
+(6) Vertragshochschullehrpersonen der Entlohnungsgruppen ph 2 und ph 3 dürfen aus dienstlichen Gründen mit ihrer Zustimmung im Rahmen der Festlegung der Dienstpflichten (§ 48h) im Höchstausmaß von vier Wochenstunden an der der (privaten) Pädagogischen Hochschule eingegliederten Praxisschule mitverwendet werden; dabei entspricht eine Wochenstunde 30 Lehrveranstaltungsstunden im Sinne des § 48h Abs. 2.
+(7) Das Ausmaß des Erholungsurlaubes beträgt für Vertragshochschullehrpersonen, die vor dem 1. September 2013 in ein (nunmehr) der Pädagogischen Hochschule zugeordnetes Dienstverhältnis aufgenommen worden sind und seit diesem Zeitpunkt ununterbrochen in einem solchen Dienstverhältnis stehen, in jedem Kalenderjahr 240 Stunden.
 
 ## § 48o
 <!-- {"label":"§ 48o","id":"NOR40139736","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
