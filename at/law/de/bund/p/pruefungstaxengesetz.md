@@ -95,7 +95,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Unterricht, Kunst und Kultur, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40147416","since":"2013-01-11","amended_by":"BGBl. I Nr. 24/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40147417","since":"2013-10-01","amended_by":"BGBl. I Nr. 24/2013"} -->
 
 **Anlage 1**
 | I. | Allgemein bildende und berufsbildende Pflichtschulen |
@@ -217,7 +217,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Prüfer: |
 | für den mündlichen oder praktischen Teil ………………………………………………. | 1,4 |
 | für den schriftlichen Teil …………………………………………………………...…… | 2,1 |
-| 6 Prüfungen für die Nostrifikation ausländischer Zeugnisse (§ 75 Abs. 4 SchUG): |
+| 6. Prüfungen für die Nostrifikation ausländischer Zeugnisse (§ 75 Abs. 4 SchUG): |
 | wie Z 4 |
 | 7. Zusatzprüfungen zur Reifeprüfung, die nicht im Rahmen der Reifeprüfung abgelegt werden (§ 41 SchUG bzw. § 41 SchUG-BKV): |
 | wie Z 1 |
@@ -257,10 +257,10 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Fachvorstand oder Werkstättenleiter …………………………………………...……….. | 2,1 |
 | Prüfer: |
 | für den schriftlichen, graphischen oder praktischen Teil ………………..……………… | 6,3 |
-| für das gesamte Prüfungsgebiet "Projekt" bzw. "Betriebswirtschaftliche Diplomarbeit als fächerübergreifende Projektarbeit" für die ersten 10 Stunden ………………………. | 11,1 |
-| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes "Projekt" bzw. "Betriebswirtschaftliche Diplomarbeit") für jede weitere Stunde ………………………………………………………………….. | 1,1 |
-| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes "Projekt" bzw. "Betriebswirtschaftliche Diplomarbeit") für den mündlichen Teil ……………………………………………………..………….. | 3,5 |
-| für den mündlichen Teil (für das Prüfungsgebiet "Schwerpunktfach") ……………..….. | 7,0 |
+| für das gesamte Prüfungsgebiet „Projekt“ bzw. „Betriebswirtschaftliche Diplomarbeit als fächerübergreifende Projektarbeit“ für die ersten 10 Stunden ………………………. | 11,1 |
+| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes „Projekt“ bzw. „Betriebswirtschaftliche Diplomarbeit“) für jede weitere Stunde ………………………………………………………………….. | 1,1 |
+| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes „Projekt“ bzw. „Betriebswirtschaftliche Diplomarbeit“) für den mündlichen Teil ……………………………………………………..………….. | 3,5 |
+| für den mündlichen Teil (für das Prüfungsgebiet „Schwerpunktfach“) ……………..….. | 7,0 |
 | Schriftführer | 2,1 |
 | 2. Vorprüfung (§§ 34 ff. SchUG): |
 | Vorsitzender ………………………………………………………………..…………… | 2,8 |
@@ -287,10 +287,10 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Schriftführer ……………………………………………………………………..…… | 4,1 |
 | Prüfer: |
 | für den schriftlichen, graphischen oder praktischen Teil ……………………..……… | 6,3 |
-| für das gesamte Prüfungsgebiet "Projekt" bzw. "Betriebswirtschaftliche Diplomarbeit als fächerübergreifende Projektarbeit" für die ersten 10 Stunden …..… | 11,1 |
-| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes "Projekt" bzw. "Betriebswirtschaftliche Diplomarbeit") für jede weitere Stunde …………………………………………………….………… | 1,1 |
-| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes "Projekt" bzw. "Betriebswirtschaftliche Diplomarbeit") für den mündlichen Teil …………………………………………………..………….. | 4,1 |
-| für den mündlichen Teil (für das Prüfungsgebiet "Schwerpunktfach") …………….... | 7,0 |
+| für das gesamte Prüfungsgebiet „Projekt“ bzw. „Betriebswirtschaftliche Diplomarbeit als fächerübergreifende Projektarbeit“ für die ersten 10 Stunden …..… | 11,1 |
+| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes „Projekt“ bzw. „Betriebswirtschaftliche Diplomarbeit“) für jede weitere Stunde …………………………………………………….………… | 1,1 |
+| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes „Projekt“ bzw. „Betriebswirtschaftliche Diplomarbeit“) für den mündlichen Teil …………………………………………………..………….. | 4,1 |
+| für den mündlichen Teil (für das Prüfungsgebiet „Schwerpunktfach“) …………….... | 7,0 |
 | b) Vorprüfung: |
 | Vorsitzender ……………………………………………………..…………………… | 2,8 |
 | Abteilungsvorstand oder Fachvorstand …………………………………….………... | 2,1 |
@@ -310,7 +310,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Prüfer: |
 | für den mündlichen Teil ……………………………………………………..………….. | 1,4 |
 | für den schriftlichen, graphischen oder praktischen Teil ……………………………..… | 2,1 |
-| 5 Sonstige Externistenprüfungen (§ 42 SchUG bzw. § 42 SchUG-BKV): |
+| 5. Sonstige Externistenprüfungen (§ 42 SchUG bzw. § 42 SchUG-BKV): |
 | Vorsitzender ………………………………………………………………………..…… | 1,1 |
 | Prüfer: |
 | für den mündlichen Teil ……………………………………………………………..….. | 2,1 |
@@ -324,9 +324,9 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Klassenvorstand ……………………………………………..…………………..……… | 3,5 |
 | Prüfer: |
 | für den schriftlichen, graphischen oder praktischen Teil ……………………………….. | 6,3 |
-| für das gesamte Prüfungsgebiet "Projekt" für die ersten 10 Stunden …………………… | 11,1 |
-| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes "Projekt") für jede weitere Stunde ………………………………………………………………….. | 1,1 |
-| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes "Projekt") für den mündlichen Teil ………………………………………………………………… | 3,5 |
+| für das gesamte Prüfungsgebiet „Projekt“ für die ersten 10 Stunden …………………… | 11,1 |
+| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes „Projekt“) für jede weitere Stunde ………………………………………………………………….. | 1,1 |
+| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes „Projekt“) für den mündlichen Teil ………………………………………………………………… | 3,5 |
 | 7. Externistenabschlussprüfung (§§ 42 ff SchUG bzw. §§ 42 ff SchUG-BKV): |
 | a) Hauptprüfung: |
 | Vorsitzender …………………………………………………………………….……. | 4,1 |
@@ -334,9 +334,9 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Schriftführer …………………………………………………………………….……. | 4,1 |
 | Prüfer: |
 | für den schriftlichen, graphischen oder praktischen Teil …………………….………. | 6,3 |
-| für das gesamte Prüfungsgebiet "Projekt" für die ersten 10 Stunden …………...…… | 11,1 |
-| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes "Projekt") für jede weitere Stunde ………………………………………………………….…… | 1,1 |
-| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes "Projekt") für den mündlichen Teil ……………………………………………………...…...….. | 4,7 |
+| für das gesamte Prüfungsgebiet „Projekt“ für die ersten 10 Stunden …………...…… | 11,1 |
+| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes „Projekt“) für jede weitere Stunde ………………………………………………………….…… | 1,1 |
+| (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes „Projekt“) für den mündlichen Teil ……………………………………………………...…...….. | 4,7 |
 | b) Zulassungsprüfung: |
 | Vorsitzender …………………………………………………………….……………. | 0,6 |
 | Schriftführer …………………………………………………………….……………. | 1,4 |
@@ -428,8 +428,8 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Vorsitzender der Prüfungskommission ……………………….………………………… | 1,7 |
 | Prüfer (je Prüfungsteil) …………………………………….……………………………. | 2,1 |
 | Schriftführer ………………………………………….…………………….…………… | 1,1 |
-| VI. | Pädagogische Hochschulen: |
-| Das Rektorat einer Pädagogischen Hochschule gemäß § 1 Abs. 1 und § 4 Abs. 1 Z 1 sowie die Studiengangsleitung eines privaten Studienganges gemäß § 4 Abs. 1 Z 2 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, können im Einvernehmen mit dem zuständigen Dienststellenausschuss im Rahmen eines zur Verfügung stehenden Betrages Lehrerinnen und Lehrern an der Pädagogischen Hochschule für die Begutachtung der Bachelorarbeit sowie Lehrerinnen und Lehrern an der Pädagogischen Hochschule, die im Studienjahr 2012/2013 besondere Leistungen im Rahmen der Prüfungstätigkeit im Bereich eines Studienganges gemäß § 38 des Hochschulgesetzes 2005 erbracht haben, eine besondere Prüfungsprämie gewähren. Die zuständige Bundesministerin gemäß § 7 stellt für die Gewährung der besonderen Prüfungsprämien für das Studienjahr 2012/2013 für jeden für das betreffende Studienjahr im Bereich eines Studienganges inskribierten Studierenden einen der Anwendung des § 5 nicht zu unterziehenden Betrag von 110 Euro zur Verfügung. |
+| VI. | VI. Pädagogische Hochschulen: |
+| Das Rektorat einer Pädagogischen Hochschule gemäß § 1 Abs. 1 und § 4 Abs. 1 Z 1 sowie die Studiengangsleitung eines privaten Studienganges gemäß § 4 Abs. 1 Z 2 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, können im Einvernehmen mit dem zuständigen Dienststellenausschuss im Rahmen eines zur Verfügung stehenden Betrages Lehrerinnen und Lehrern an der Pädagogischen Hochschule für die Begutachtung der Bachelorarbeit sowie Lehrerinnen und Lehrern an der Pädagogischen Hochschule, die im Studienjahr 2010/2011 besondere Leistungen im Rahmen der Prüfungstätigkeit im Bereich eines Studienganges gemäß § 38 des Hochschulgesetzes 2005 erbracht haben, eine besondere Prüfungsprämie gewähren. Die zuständige Bundesministerin gemäß § 7 stellt für die Gewährung der besonderen Prüfungsprämien für das Studienjahr 2010/2011 für jeden für das betreffende Studienjahr im Bereich eines Studienganges inskribierten Studierenden einen der Anwendung des § 5 nicht zu unterziehenden Betrag von 110 Euro zur Verfügung. |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40054748","since":"2004-09-01","amended_by":"BGBl. I Nr. 104/2004"} -->
