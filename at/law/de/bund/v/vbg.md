@@ -1667,6 +1667,20 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 **An Pädagogischen Hochschulen mitverwendete Lehrpersonen**
 § 48c. Die Zuweisung zur Mitverwendung an einer Pädagogischen Hochschule ist auf Antrag des Rektorats jeweils für die Periode vom 1. September bis zum 31. August des Folgejahres zulässig, in begründeten Fällen auch für einen Teil dieser Periode.
 
+## § 48d
+<!-- {"label":"§ 48d","id":"NOR40189323","since":"2013-10-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+
+**Sonderbestimmungen für Vertragslehrpersonen an Pädagogischen Hochschulen**
+§ 48d. (1) Die sowohl am 30. September 2013 als auch am 1. Oktober 2013 in einem einer Pädagogischen Hochschule oder einer privaten Pädagogischen Hochschule, einem Studiengang, Hochschullehrgang oder Lehrgang gemäß § 4 Hochschulgesetz 2005 zugeordneten vertraglichen Lehrerdienstverhältnis zum Bund stehenden Personen gelten, wenn sie nicht der der (privaten) Pädagogischen Hochschule eingegliederten Praxisschule zur Dienstleistung zugewiesen sind, ab 1. Oktober 2013 als Vertragshochschullehrpersonen im Sinne des IIa. Abschnittes. Dabei werden Bundesvertragslehrer
+- 1. der Entlohnungsgruppe l ph der Entlohnungsgruppe ph 1,
+- 2. der Entlohnungsgruppe l 1 der Entlohnungsgruppe ph 2 und
+- 3. der Entlohnungsgruppen l 2 der Entlohnungsgruppe ph 3
+zugeordnet. Hinsichtlich der zeitlichen Befristung des Dienstverhältnisses tritt dadurch keine Änderung ein.
+(2) Liegt eine teilweise Zuweisung zur eingegliederten Praxisschule vor, wird die Zuordnung gemäß Abs. 1 wirksam, wenn die Verwendung im Schul- bzw. Studienjahr 2011/2012 (bei Aufnahmen im Schul- bzw. Studienjahr 2012/2013 in diesem Schul- bzw. Studienjahr) überwiegend im Bereich außerhalb der Praxisschule erfolgt ist.
+(3) Einer Werteinheit des Beschäftigungsausmaßes entsprechen 5% der Vollbeschäftigung; Bruchteile von Werteinheiten sind aliquot zu berücksichtigen.
+(4) In befristeten Dienstverhältnissen gemäß Abs. 1 zurückgelegte Zeiten sind auf die Fünfjahresgrenze des § 48e Abs. 6 anzurechnen.
+(5) Insoweit in einem Bundesgesetz, einer Verordnung, einem Erlass oder einem Vertrag des Bundes die Entlohnungsgruppe l ph genannt wird, sind die Bestimmungen für die Entlohnungsgruppe ph 1 heranzuziehen.
+
 ## § 48e
 <!-- {"label":"§ 48e","id":"NOR40145426","since":"2013-10-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
