@@ -23,7 +23,7 @@ language_status: "official"
 (3) Der Abschnitt I dieses Bundesgesetzes findet auf alle Beamten Anwendung, soweit nicht in den folgenden Abschnitten etwas anderes bestimmt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12116456","since":"1999-10-01","amended_by":"BGBl. I Nr. 161/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40139616","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 **Besoldungsrechtliche Einteilung der Beamten**
 § 2. Die Bezüge der Beamten richten sich nach der Zugehörigkeit zu einer der folgenden Besoldungsgruppen:
@@ -31,6 +31,7 @@ language_status: "official"
   - b) Beamte der Allgemeinen Verwaltung und Beamte in handwerklicher Verwendung,
 - 2. Richteramtsanwärter, Richter und Staatsanwälte,
 - 3. Universitätslehrer,
+- 3a. Hochschullehrpersonen,
 - 4. Lehrer,
   - 5. a) Schul- und Fachinspektoren,
   - b) Beamte des Schulaufsichtsdienstes,
@@ -1601,6 +1602,61 @@ in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Verg
 | 3. § 177 BDG 1979 | 10 Monatsbezüge. |
 (3) Wird ein ehemaliger Universitätsassistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst oder in ein Arbeitsverhältnis zu einer Universität aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
 
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR40139617","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Abschnitt IVa**
+**Hochschullehrpersonen**
+**Gehalt**
+§ 54a. (1) Auf das Gehalt der Hochschullehrperson sind anzuwenden:
+- 1. in der Verwendungsgruppe PH 1 die Bestimmungen über das Gehalt der Verwendungsgruppe L PH,
+- 2. in der Verwendungsgruppe PH 2 die Bestimmungen über das Gehalt der Verwendungsgruppe L 1,
+- 3. in der Verwendungsgruppe PH 3 die Bestimmungen über das Gehalt der Verwendungsgruppe L 2a 2.
+(2) § 10 Abs. 1 Z 1 und § 10 Abs. 3 sind mit der Maßgabe anzuwenden, dass an die Stelle des Kalenderjahres das Studienjahr tritt.
+
+## § 54b
+<!-- {"label":"§ 54b","id":"NOR40139618","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Dienstalterszulage**
+§ 54b. Der Hochschullehrperson gebührt eine Dienstalterszulage gemäß § 56.
+
+## § 54c
+<!-- {"label":"§ 54c","id":"NOR40139619","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Dienstzulagen**
+§ 54c. (1) Der Hochschullehrperson gebührt eine ruhegenussfähige Dienstzulage. Sie beträgt
+- 1. in der Verwendungsgruppe PH 1: 450 €,
+- 2. in den übrigen Verwendungsgruppen: 250 €.
+71,35% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
+(2) Durch das Gehalt und die Dienstzulage gemäß Abs. 1 sind alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht abgegolten. Auf Hochschullehrpersonen sind die §§ 16 bis 18 nicht anzuwenden.
+(3) Der Hochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine ruhegenussfähige Dienstzulage in der Höhe von 557,9 €.
+(4) Hochschullehrpersonen der Verwendungsgruppen PH 3, die die Ernennungserfordernisse für die Verwendungsgruppe PH 2 gemäß Anlage 1 Z 22b BDG 1979 erfüllen, gebührt eine ruhegenussfähige Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt der Verwendungsgruppe PH 2 in der Gehaltsstufe, die sich im Falle einer Überstellung in diese Verwendungsgruppe ergeben würde.
+(5) Während der Dauer einer Dienstzuteilung gemäß § 200c Abs. 2 BDG 1979 ruht der Anspruch auf Dienstzulage gemäß Abs. 1 und sind die für Lehrpersonen geltenden besoldungsrechtlichen Bestimmungen (Abschnitt V) anzuwenden.
+
+## § 54d
+<!-- {"label":"§ 54d","id":"NOR40139620","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Lehrvergütung**
+§ 54d. (1) Der Hochschullehrperson, die im Rahmen der Festlegung der Dienstpflichten mit der Abhaltung von mehr als 320 Lehrveranstaltungsstunden (§ 200e Abs. 2 BDG 1979) betraut ist, gebührt eine monatliche Vergütung.
+(2) Die Vergütung beträgt für jeweils 32 Lehrveranstaltungsstunden, die den Grenzwert gemäß Abs. 1 oder 4 übersteigen,
+- 1. in der Verwendungsgruppe PH 1: 80,0 €,
+- 2. in den übrigen Verwendungsgruppen: 40,0 €.
+Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 erreicht wird, gebührt der aliquote Betrag.
+(3) Auf die Vergütung gemäß Abs. 1 ist § 15 Abs. 5 anzuwenden.
+(4) Bei einer Hochschullehrperson, die mit der Leitung eines Institutes einer Pädagogischen Hochschule betraut ist (§ 200f BDG 1979), tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 64 Lehrveranstaltungsstunden.
+(5) Bei Hochschullehrpersonen der Verwendungsgruppen PH 1 und PH 2, die mit mehr als der Hälfte des Beschäftigungsausmaßes Aufgaben gemäß § 200e Abs. 3 BDG 1979 wahrzunehmen haben, tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 160 Lehrveranstaltungsstunden.
+(6) Bei einer Hochschullehrperson mit herabgesetzter Wochendienstzeit oder in Teilzeitbeschäftigung nach MSchG oder VKG tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die ihrem Beschäftigungsausmaß entsprechende Zahl von Lehrveranstaltungsstunden.
+(7) Lehrveranstaltungsstunden an der Praxisschule (§ 200l Abs. 6 BDG 1979) sind für den Anspruch auf die Lehrvergütung nicht zu berücksichtigen.
+
+## § 54e
+<!-- {"label":"§ 54e","id":"NOR40139621","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Leistungsprämien**
+§ 54e. (1) Der Hochschullehrperson können jederzeit widerrufbare Leistungsprämien gezahlt werden.
+(2) Die Rektorin oder der Rektor kann der Hochschullehrperson in engem zeitlichem Zusammenhang mit der Erbringung einer besonderen Leistung durch die Hochschullehrperson und unter Bedachtnahme auf deren Leistungsbereitschaft im Rahmen der ihr oder ihm für Leistungsprämien zur Verfügung stehenden finanziellen Mittel eine Leistungsprämie geben.
+(3) Für die Leistungsprämie sind alljährlich 2,14% der Bezugssumme (Monatsbezüge und Sonderzahlungen) der Hochschullehrpersonen bereitzustellen. Diese finanziellen Mittel sind auf die einzelnen Pädagogischen Hochschulen entsprechend ihren Personalständen an Hochschullehrpersonen aufzuteilen und den Rektorinnen und Rektoren zur Vergabe von Leistungsprämien zur Verfügung zu stellen.
+(4) § 19 ist auf Hochschullehrpersonen nicht anzuwenden.
+
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40133939","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
@@ -1749,7 +1805,7 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40139627","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 59","id":"NOR40139628","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern, die mit der Leitung eines Instituts einer Pädagogischen Hochschule oder einer Praxisschule, die einer Pädagogischen Hochschule eingegliedert ist, betraut sind, gebührt eine Dienstzulage in der Höhe von 557,9 €.
@@ -1961,7 +2017,7 @@ der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter 
 § 59d. Die Dienstzulagen nach den §§ 57 bis 59c, 71 und 71a und die Ergänzungszulagen nach § 58 Abs. 8 sind ruhegenussfähig.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40139632","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 60","id":"NOR40139633","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
@@ -2288,6 +2344,12 @@ für jede vorzubereitende Kandidatin oder jeden vorzubereitenden Kandidaten. Abs
 § 64a. (1) Erfüllt ein Lehrer an Volksschulen die für Lehrer an Volksschulen der Verwendungsgruppe L 2a 2 vorgesehenen Ernennungserfordernisse nicht gemäß der Anlage Artikel II Abschnitt 2 Z 2 LDG 1984, sondern lediglich gemäß der Anlage Artikel II Abschnitt 2 Z 3 Abs. 2 (allenfalls in Verbindung mit Z 3 Abs. 3) LDG 1984 in der gemäß Anlage Artikel 1 Abs. 2 LDG 1984 anzuwendenden Fassung, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L 2a 1 maßgebend war oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L 2a 2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
 (2) Erfüllt ein Religionslehrer an Volksschulen die für Religionslehrer an Volksschulen der Verwendungsgruppe L 2a 2 vorgesehenen Ernennungserfordernisse nicht gemäß Anlage Artikel II Abschnitt 2 Z 4 LDG 1984, sondern lediglich gemäß Anlage Artikel II Abschnitt 2 Z 4 Abs. 2 (allenfalls in Verbindung mit Z 4 Abs. 3) LDG 1984 in der gemäß Anlage Artikel 1 Abs. 2 LDG 1984 anzuwendenden Fassung, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L 2a 1 maßgebend war oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L 2a 2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
 (3) Erfüllt ein Lehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen die für Lehrer für einzelne Unterrichtsgegenstände an land- und forstwirtschaftlichen Berufs- und Fachschulen vorgesehenen Ernennungserfordernisse nicht gemäß Anlage Artikel II Abschnitt 2 Z 2.3 des Land- und Forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes (LLDG 1985), BGBl. Nr. 296/1985, sondern lediglich gemäß § 125b LLDG 1985, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der Verwendungsgruppe L2a1 maßgebend war, oder wäre, in dem Ausmaß in der neuen Verwendungsgruppe L2a2 zurückgelegt hätte, um das diese Zeit einen Zeitraum von zwei Jahren übersteigt.
+
+## § 64b
+<!-- {"label":"§ 64b","id":"NOR40139636","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**An Pädagogische Hochschulen dienstzugeteilte Lehrpersonen**
+§ 64b. Auf gemäß § 223 BDG 1979 dienstzugeteilte Lehrpersonen und auf gemäß den §§ 22 und 23 LDG 1984 oder LLDG 1985 einer Pädagogischen Hochschule außerhalb der Praxisschule oder einer privaten Pädagogischen Hochschule außerhalb der Praxisschule, einem Studiengang, Hochschullehrgang oder Lehrgang gemäß § 4 Hochschulgesetz 2005 dienstzugeteilte Lehrpersonen sind die §§ 54c bis 54e anzuwenden. Nicht anzuwenden sind auf diese Lehrpersonen § 61 und § 50 LDG 1984 sowie § 69 LLDG 1985.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40133955","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -3687,15 +3749,6 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 § 115. (1) Die Dienstzulage gemäß § 58 Abs. 6 erhöht sich für Fremdsprachlehrer der Verwendungsgruppe L 3 mit der Lehrbefähigung für den Fremdsprachenunterricht an Volksschulen, Neuen Mittelschulen und Hauptschulen um 46,8 €.
 (2) Übungskindergärtnerinnen der Verwendungsgruppe L 3 gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage im Ausmaß der Dienstzulage gemäß § 58 Abs. 6.
 
-## § 115a
-<!-- {"label":"§ 115a","id":"NOR40060401","since":"2004-09-01"} -->
-
-**Dienstzulage gemäß § 59 Abs. 3 oder 4**
-§ 115a. Bei Lehrern, die im Schuljahr 2001/2002 in einer Verwendung gestanden sind, die einen Anspruch auf eine Dienstzulage
-- 1. gemäß § 59 Abs. 3 oder
-- 2. gemäß § 59 Abs. 4 Z 2
-begründet hat, ist im Falle der ununterbrochenen Fortsetzung dieser Verwendung im folgenden Schuljahr oder in den folgenden Schuljahren im Fall der Z 1 Anlage 1 Z 22 und im Fall der Z 2 Anlage 1 Z 23.4 BDG 1979 in der bis zum 31. August 2002 geltenden Fassung anzuwenden, wenn es für sie jeweils günstiger ist.
-
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12109247","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
@@ -5078,6 +5131,12 @@ bewirken, daß auf sie statt der Abs. 1 bis 4 die Besoldungsregelung des § 71 a
 (2) Die Anpassung der besonderen Dienstalterszulage nach Abs. 1 wird rückwirkend, frühestens jedoch mit 1. Jänner 1994 wirksam.
 (3) Rechtswirksam sind Anträge gemäß Abs. 1, wenn sie vor Ablauf des 30. Juni 2004 gestellt werden.
 (4) Für besoldungs- und pensionsrechtliche Ansprüche, die aus der Anwendung des Abs. 1 für Zeiten entstehen, die vor dem 1. Juli 2004 liegen, ist der Zeitraum vom 30. September 2003 bis zum 30. Juni 2004 nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes und des § 40 des Pensionsgesetzes 1965 anzuwenden.
+
+## § 169c
+<!-- {"label":"§ 169c","id":"NOR40139639","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Zeitkonto**
+§ 169c. Bis zum Ablauf des 31. August 2013 nicht durch Freistellung verbrauchte Wochen-Werteinheiten sind gemäß § 61 Abs. 18 zu vergüten; die Zuordnung zu den Verwendungsgruppen PH 1, PH 2 und PH 3 (§ 248c BDG 1979) gilt als Überstellung im Sinne des § 61 Abs. 18 Z 3.
 
 ## § 169f
 <!-- {"label":"§ 169f","id":"NOR40246059","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2022"} -->
