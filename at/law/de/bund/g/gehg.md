@@ -5132,6 +5132,18 @@ bewirken, daß auf sie statt der Abs. 1 bis 4 die Besoldungsregelung des § 71 a
 (3) Rechtswirksam sind Anträge gemäß Abs. 1, wenn sie vor Ablauf des 30. Juni 2004 gestellt werden.
 (4) Für besoldungs- und pensionsrechtliche Ansprüche, die aus der Anwendung des Abs. 1 für Zeiten entstehen, die vor dem 1. Juli 2004 liegen, ist der Zeitraum vom 30. September 2003 bis zum 30. Juni 2004 nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes und des § 40 des Pensionsgesetzes 1965 anzuwenden.
 
+## § 169b
+<!-- {"label":"§ 169b","id":"NOR40145398","since":"2013-10-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+
+**Unterabschnitt K**
+**Hochschullehrpersonen**
+**Lehrvergütung**
+§ 169b. (1) Auf Hochschullehrpersonen der Verwendungsgruppe PH 2 und auf im Sinne des § 64b dienstzugeteilte Lehrpersonen der Verwendungsgruppe L 1 ist der Vergütungssatz des § 54d Abs. 2 Z 1 anzuwenden, wenn sie nach dem 30. September 2007 für mindestens ein Semester in einer Verwendung gestanden sind, die einen Anspruch auf eine Dienstzulage gemäß § 59 Abs. 3 (allenfalls in Verbindung mit § 115a) in der bis zum 30. September 2013 geltenden Fassung begründet hat.
+(2) Bei Hochschullehrpersonen, deren besoldungsrechtliche Stellung am 1. Oktober 2012
+- 1. in der Verwendungsgruppe L 1 ein Gehalt der Gehaltsstufe 16 oder einer höheren Gehaltsstufe,
+- 2. in den übrigen Verwendungsgruppen ein Gehalt der Gehaltsstufe 15 oder einer höheren Gehaltsstufe
+ergibt, erhöht sich der Vergütungssatz des § 54d Abs. 2 ab der 481. Lehrveranstaltungsstunde um 25%.
+
 ## § 169c
 <!-- {"label":"§ 169c","id":"NOR40139639","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
 
