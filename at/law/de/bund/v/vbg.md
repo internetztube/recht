@@ -1475,7 +1475,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 | l 3 | 853,2 |
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40139655","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 44a","id":"NOR40139656","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 § 44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -1645,10 +1645,155 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 § 48. (1) Die Kündigungsbeschränkung des § 32 Abs. 4 gilt nicht für teilbeschäftigte Vertragslehrer.
 (2) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden. § 33a ist auf die Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
 
-## § 49a
-<!-- {"label":"§ 49a","id":"NOR40060272","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+## § 48a
+<!-- {"label":"§ 48a","id":"NOR40139722","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
 
-**Abschnitt IIa**
+**Lehrpersonen an Pädagogischen Hochschulen eingegliederten Praxisschulen**
+§ 48a. (1) § 37a Abs. 1 ist auf Lehrpersonen an (privaten) Pädagogischen Hochschulen eingegliederten Praxisschulen nicht anzuwenden.
+(2) Eine Verwendung an der Pädagogischen Hochschule außerhalb der Praxisschule ist, soweit sie nicht im Rahmen eines Lehrbeauftragtenverhältnisses erbracht wird, nach den Bestimmungen des § 48c zu behandeln, wobei die Zuweisung der Rektorin oder dem Rektor obliegt.
+(3) Die Leitung der einer Pädagogischen Hochschule eingegliederten Praxisschule gemäß § 22 Abs. 1 Hochschulgesetz 2005 erfolgt im Rahmen einer auf die Dauer von bis zu fünf Schuljahren vorzunehmenden Betrauung. Neuerliche Betrauungen sind zulässig. Die mit der Leitung betraute Lehrperson führt die Verwendungsbezeichnung „Direktorin“ oder „Direktor“.
+
+## § 48b
+<!-- {"label":"§ 48b","id":"NOR40139723","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**An Pädagogische Hochschulen dienstzugeteilte Lehrpersonen**
+§ 48b. (1) Auf Lehrpersonen, die einer Pädagogischen Hochschule außerhalb der Praxisschule oder einer privaten Pädagogischen Hochschule außerhalb der Praxisschule, einem Studiengang, Hochschullehrgang oder Lehrgang gemäß § 4 Hochschulgesetz 2005 zur vorübergehenden Dienstleistung zugewiesen sind (§ 6a), sind die §§ 48g, 48h, 48j, 48k, 48l, 48m und § 48n Abs. 2 Z 1 bis 4, Abs. 4 bis 6 sowie gegebenenfalls § 48i anzuwenden. Weiters sind die urlaubsrechtlichen Bestimmungen mit den sich aus § 48n Abs. 2 Z 3 ergebenden Maßgaben anzuwenden; das Ausmaß des Erholungsurlaubes beträgt für Lehrpersonen, deren Dienstzuteilung gemäß Satz 1 vor dem 1. September 2013 begonnen hat und seit diesem Zeitpunkt ununterbrochen andauert, in jedem Kalenderjahr 240 Stunden.
+(2) Das BLVG ist auf gemäß Abs. 1 verwendete Lehrpersonen nicht anzuwenden.
+(3) Auf gemäß Abs. 1 dienstzugeteilte Lehrpersonen und auf einer Pädagogischen Hochschule oder einer privaten Pädagogischen Hochschule, einem Studiengang oder Lehrgang gemäß § 4 Hochschulgesetz 2005 außerhalb der Praxisschule dienstzugeteilte Landesvertragslehrpersonen sind § 48o Abs. 3 bis 6 und die §§ 48p und 48q anzuwenden.
+
+## § 48c
+<!-- {"label":"§ 48c","id":"NOR40140350","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**An Pädagogischen Hochschulen mitverwendete Lehrpersonen**
+§ 48c. Die Zuweisung zur Mitverwendung an einer Pädagogischen Hochschule ist auf Antrag des Rektorats jeweils für die Periode vom 1. September bis zum 31. August des Folgejahres zulässig, in begründeten Fällen auch für einen Teil dieser Periode.
+
+## § 48f
+<!-- {"label":"§ 48f","id":"NOR40139727","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Vorübergehende (zusätzliche) Verwendung**
+§ 48f. (1) Die Vertragshochschullehrperson kann bei Bedarf mit ihrer Zustimmung unter Freistellung von den Pflichten als Vertragshochschullehrperson einer Dienststelle der Bundesverwaltung vorübergehend zur Dienstleistung zugewiesen werden. Sie unterliegt für die Dauer einer solchen Verwendung den für die Vertragsbediensteten der Verwaltungsdienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
+(2) Die Vertragshochschullehrperson kann aus wichtigen dienstlichen Gründen mit ihrer Zustimmung einer Schule (Praxisschule) vorübergehend zur Dienstleistung zugewiesen werden. Sie unterliegt für die Dauer einer solchen Verwendung den Bestimmungen des II. Abschnittes.
+(3) Die Vertragshochschullehrperson kann aus dienstlichen Gründen im Auftrag der Personalstelle mit ihrer Zustimmung vorübergehend auch an einer anderen (privaten) Pädagogischen Hochschule, einem Studiengang, Hochschullehrgang oder Lehrgang (§§ 1 und 4 Hochschulgesetz 2005) verwendet werden.
+
+## § 48g
+<!-- {"label":"§ 48g","id":"NOR40139728","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Dienstpflichten**
+§ 48g. (1) Die Vertragshochschullehrperson hat zur Erfüllung aller der den Pädagogischen Hochschulen gemäß § 8 Abs. 1 bis 6 und 8 des Hochschulgesetzes 2005 übertragenen Aufgaben beizutragen und die sich daraus ergebenden Obliegenheiten wahrzunehmen.
+(2) Nach Maßgabe ihrer Qualifikation und der Beauftragung hat sie insbesondere
+- 1. Lehrveranstaltungen (einschließlich solcher unter Einbeziehung von Formen des Fernstudiums und elektronischen Lernumgebungen) sowie Prüfungen abzuhalten,
+- 2. Aufgaben in der wissenschaftlich-berufsfeldbezogenen Forschung zu erfüllen,
+- 3. Studierende zu beraten und, insbesondere bei der Abfassung von Bachelorarbeiten, zu betreuen,
+- 4. an Organisations- und Verwaltungsaufgaben, einschließlich der Evaluierung und Qualitätssicherung, mitzuwirken,
+- 5. Bildungsangebote zu entwickeln und zu betreuen und
+- 6. Schulentwicklungsprozesse zu begleiten.
+(3) Vertragshochschullehrpersonen in der Funktion Assistenz (§ 48e Abs. 7) haben an der Erfüllung der Aufgaben gemäß Abs. 1 mitzuwirken.
+
+## § 48h
+<!-- {"label":"§ 48h","id":"NOR40139729","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Festlegung der Dienstpflichten, Lehrverpflichtung**
+§ 48h. (1) Der Rektor hat die dienstlichen Aufgaben der Vertragshochschullehrperson (§ 48g) unter Berücksichtigung des Bedarfs der Pädagogischen Hochschule und der Qualifikation der Vertragshochschullehrperson jeweils für den Zeitraum vom 1. September bis zum 31. August des Folgejahres schriftlich festzulegen.
+(2) Die Aufgaben in der Lehre haben sich auf die Abhaltung von Lehrveranstaltungen im Rahmen von Studiengängen, Hochschullehrgängen oder Lehrgängen im Bereich der Aus-, Fort- oder Weiterbildung zu beziehen. Für den in Abs. 1 genannten Zeitraum ist
+- 1. in der Entlohnungsgruppe ph 1 eine Beauftragung mit 160 bis 480 Lehrveranstaltungsstunden,
+- 2. in den Entlohnungsgruppen ph 2 und ph 3 eine Beauftragung mit 320 bis 480 Lehrveranstaltungsstunden
+vorzunehmen. Die Beauftragung darf im Bedarfsfall bis zu 320 weitere Lehrveranstaltungsstunden umfassen, wobei in der Entlohnungsgruppe ph 1 die Beauftragung mit mehr als 64 weiteren Lehrveranstaltungsstunden, in den übrigen Entlohnungsgruppen die Beauftragung mit mehr als 160 weiteren Lehrveranstaltungsstunden der Zustimmung der Vertragshochschullehrperson bedarf. Bei Vertragshochschullehrpersonen der Entlohnungsgruppe ph 2, die mit mehr als der Hälfte des Beschäftigungsausmaßes Aufgaben gemäß Abs. 3 wahrzunehmen haben, darf die in Z 2 festgelegte Zahl von 320 Lehrveranstaltungsstunden um bis zu 160 Lehrveranstaltungsstunden unterschritten werden.
+(3) Die Festlegung von Aufgaben in der wissenschaftlich-berufsfeldbezogenen Forschung hat im Rahmen des genehmigten Ziel- und Leistungsplans der Pädagogischen Hochschule oder einer Kooperation gemäß § 10 Hochschulgesetz 2005 zu erfolgen.
+(4) Auf Antrag einer Universität und mit Zustimmung der Vertragshochschullehrperson darf die Beauftragung, wenn dies im Hinblick auf Kooperationen gemäß § 10 Hochschulgesetz 2005 und die Aufgaben der Pädagogischen Hochschule in deren Interesse gelegen ist, gegen Kostenersatz auch Lehrveranstaltungen an der Universität oder unmittelbar mit dem Lehr- und Studienbetrieb zusammenhängende Aufgaben an der Universität umfassen.
+(5) Auf Vertragshochschullehrpersonen mit herabgesetzter Wochendienstzeit, in Teilbeschäftigung oder Teilzeitbeschäftigung nach MSchG oder VKG tritt an die Stelle der in Abs. 2 genannten Zahlen von Lehrveranstaltungsstunden die ihrem Beschäftigungsausmaß entsprechende Zahl von Lehrveranstaltungsstunden.
+(6) Die Vertragshochschullehrperson hat die gemäß Abs. 1 bis 5 festgelegten Dienstpflichten persönlich an der Pädagogischen Hochschule nach den Erfordernissen des Hochschulbetriebes in zeitlicher und örtlicher Bindung zu erfüllen. Im Rahmen der Festlegung der Dienstpflichten gemäß Abs. 1 kann, soweit dadurch die Erfüllung der dienstlichen Aufgaben nicht beeinträchtigt wird und die Erreichbarkeit der Vertragshochschullehrperson für eine dienstliche Inanspruchnahme sichergestellt ist, bestimmt werden, dass einzelne Aufgaben ohne örtliche Bindung an die Pädagogische Hochschule wahrgenommen werden dürfen.
+(7) Für Vertragshochschullehrpersonen in der Funktion Assistenz hat sich die Beauftragung mit Aufgaben in der Lehre zumindest auf die Mitwirkung an der Abhaltung von Lehrveranstaltungen im Ausmaß von 160 Lehrveranstaltungsstunden zu beziehen. Im Rahmen der Festlegung der Dienstpflichten gemäß Abs. 1 ist auf die für den Erwerb des Doktorats erforderliche Zeit Bedacht zu nehmen.
+(8) Das BLVG ist auf Vertragshochschullehrpersonen nicht anzuwenden.
+
+## § 48i
+<!-- {"label":"§ 48i","id":"NOR40139730","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Institutsleitung**
+§ 48i. (1) Für die Vertragshochschullehrperson, die mit der Leitung eines Institutes einer Pädagogischen Hochschule betraut ist, ist eine Festlegung gemäß § 48h Abs. 1 bis 5 nicht vorzunehmen. Diese Vertragshochschullehrperson hat neben der Leitung des Instituts im gemäß Organisationsplan festgelegten Wirkungsbereich des Instituts nach Festlegungen des Rektorates Aufgaben im Sinne des § 48g Abs. 2 Z 3 bis 6 wahrzunehmen.
+(2) Einer Vertragshochschullehrperson gemäß Abs. 1 dürfen mit ihrer Zustimmung bis zu 192 Lehrveranstaltungsstunden, allenfalls unter Anwendung des § 48h Abs. 4, übertragen werden.
+
+## § 48j
+<!-- {"label":"§ 48j","id":"NOR40139731","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Freistellung für Forschungs- oder Lehrzwecke**
+§ 48j. (1) Die Bundesministerin oder der Bundesminister, die oder der für die Personalangelegenheiten der Pädagogischen Hochschule zuständig ist, kann Vertragshochschullehrpersonen der Entlohnungsgruppe ph 1, nach jeweils sieben Jahren ununterbrochener Beschäftigung an der Pädagogischen Hochschule, für Forschungs- oder Lehrzwecke, die in ihren wissenschaftlich-berufsfeldbezogenen Forschungsaufgaben begründet sind, eine bis zu sechsmonatige Freistellung von den Dienstpflichten gewähren, die ihre Anwesenheit an der Pädagogischen Hochschule erfordern. Die Gewährung der Freistellung bis zum Höchstausmaß von einem Monat obliegt namens der Bundesministerin oder des Bundesministers der Rektorin oder dem Rektor der Pädagogischen Hochschule.
+(2) Eine solche Freistellung kann
+- 1. unter Beibehaltung der Bezüge oder
+- 2. unter Entfall der Bezüge
+gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen, soweit sie eine Gesamtdauer von fünf Jahren nicht übersteigen.
+(3) Bei der Anwendung des Abs. 2 ist auf vermögenswerte Leistungen, die die Vertragshochschullehrperson auf Grund einer während der Freistellung ausgeübten Tätigkeit oder im Zusammenhang mit der Freistellung erhält, sowie auf notwendige Mehraufwendungen aus Anlass der Freistellung Bedacht zu nehmen.
+
+## § 48k
+<!-- {"label":"§ 48k","id":"NOR40139732","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Dienstzeit**
+§ 48k. (1) Die Institutsleiterin oder der Institutsleiter hat im Auftrag der Rektorin oder des Rektors die Wochendienstzeit für die regelmäßig zu erfüllenden Aufgaben im Voraus einzuteilen und für ihre Einhaltung zu sorgen. Auf die Aufgaben des Institutes und die Notwendigkeiten der Beratung und Betreuung von Studierenden und der Zusammenarbeit mit anderen Organisationseinheiten der Pädagogischen Hochschule sowie die berechtigten Interessen der Vertragshochschullehrperson ist dabei Bedacht zu nehmen.
+(2) Die Vertragshochschullehrperson hat die in der Einteilung nach Abs. 1 festgelegte Dienstzeit einzuhalten, wenn sie nicht vom Dienst befreit, enthoben oder gerechtfertigt vom Dienst abwesend ist.
+(3) Soweit die Vertragshochschullehrperson keinem Institut zugeordnet ist, obliegen die Einteilung der Wochendienstzeit und die Sorge für ihre Einhaltung gemäß Abs. 1 der Rektorin oder dem Rektor.
+
+## § 48l
+<!-- {"label":"§ 48l","id":"NOR40139733","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Verwendungsbezeichnungen**
+§ 48l. (1) Vertragshochschullehrpersonen führen
+- 1. in der Entlohnungsgruppe ph 1 die Verwendungsbezeichnung „Hochschulprofessorin“ oder „Hochschulprofessor“,
+- 2. in den Entlohnungsgruppen ph 2 und ph 3 die Verwendungsbezeichnung „Professorin“ oder „Professor“.
+(2) Vertragshochschullehrpersonen, die mit der Leitung eines Institutes einer Pädagogischen Hochschule betraut sind, führen abweichend von Abs. 1 die Verwendungsbezeichnung „Institutsleiterin“ oder „Institutsleiter“.
+(3) Vertragshochschullehrpersonen in der Funktion Assistenz führen abweichend von Abs. 1 Z 2 die Verwendungsbezeichnung „Assistentin“ oder „Assistent“.
+
+## § 48m
+<!-- {"label":"§ 48m","id":"NOR40139734","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Wissenschaftlich-berufsfeldbezogene Forschung**
+§ 48m. (1) Wirkt die Vertragshochschullehrperson bei wissenschaftlich-berufsfeldbezogener Forschung mit, sind Art und Umfang ihrer Mitarbeit in der Veröffentlichung zu bezeichnen.
+(2) Die Vertragshochschullehrperson hat das Recht, eigene wissenschaftlich-berufsfeldbezogene Arbeiten selbstständig zu veröffentlichen. Soweit jedoch die Veröffentlichung unter Berufung auf seine Zugehörigkeit zur Pädagogischen Hochschule erfolgen soll, ist hiefür die Zustimmung des Institutsleiters erforderlich.
+
+## § 48o
+<!-- {"label":"§ 48o","id":"NOR40139736","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Monatsentgelt und Dienstzulagen**
+§ 48o. (1) Auf das Monatsentgelt der Vertragshochschullehrperson sind anzuwenden:
+- 1. in der Entlohnungsgruppe ph 1 die Bestimmungen des § 41 Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l ph,
+- 2. in der Entlohnungsgruppe ph 2 die Bestimmungen des § 41 Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l 1,
+- 3. in der Entlohnungsgruppe ph 3 die Bestimmungen des § 41 Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l 2a 2.
+(2) Vertragshochschullehrpersonen in der Funktion Assistenz gebührt abweichend von Abs. 1 ein Fixentgelt im Ausmaß von 80% des Monatsentgelts der Entlohnungsgruppe l 1, Entlohnungsstufe 1. Mit dem Fixentgelt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Die § 16 bis 18 GehG sind nicht anzuwenden.
+(3) Der Vertragshochschullehrperson, auf die Abs. 2 nicht anzuwenden ist, gebührt eine Dienstzulage. Sie beträgt
+- 1. in der Entlohnungsgruppe ph 1: 450,0 €,
+- 2. in den übrigen Entlohnungsgruppen: 250,0 €.
+71,35% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
+(4) Durch das Monatsentgelt und die Dienstzulage gemäß Abs. 3 sind alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht abgegolten. Auf Vertragshochschullehrpersonen sind die §§ 16 bis 18 GehG nicht anzuwenden.
+(5) Der Vertragshochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine Dienstzulage in der Höhe von € 557,9.
+(6) Vertragshochschullehrpersonen der Entlohnungsgruppe ph 3, die die Anstellungserfordernisse für die Entlohnungsgruppe ph 2 gemäß Anlage 1 Z 22b BDG 1979 erfüllen, gebührt eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Monatsentgelt und dem Entgelt der Entlohnungsgruppe ph 2 in der Entlohnungsstufe, die sich im Falle einer Überstellung in diese Entlohnungsgruppe ergeben würde.
+(7) Während der Dauer einer Dienstzuteilung gemäß § 48f Abs. 2 ruht der Anspruch auf Dienstzulage gemäß Abs. 3 und sind die für Lehrpersonen geltenden besoldungsrechtlichen Bestimmungen (Abschnitt II) anzuwenden.
+
+## § 48p
+<!-- {"label":"§ 48p","id":"NOR40139737","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Lehrvergütung**
+§ 48p. (1) Der Vertragshochschullehrperson, die im Rahmen der Festlegung der Dienstpflichten mit der Abhaltung von mehr als 320 Lehrveranstaltungsstunden (§ 48h Abs. 2) betraut ist, gebührt eine monatliche Vergütung.
+(2) Die Vergütung beträgt für jeweils 32 Lehrveranstaltungsstunden, die den Grenzwert gemäß Abs. 1 oder 4 übersteigen,
+- 1. in der Entlohnungsgruppe ph 1: 80,0 €,
+- 2. in den übrigen Entlohnungsgruppen: 40,0 €.
+Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 erreicht wird, gebührt der aliquote Betrag.
+(3) Auf die Vergütung gemäß Abs. 1 ist § 15 Abs. 5 GehG anzuwenden.
+(4) Auf Vertragshochschullehrpersonen, die mit der Leitung eines Institutes einer Pädagogischen Hochschule betraut sind (§ 48i), tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 64 Lehrveranstaltungsstunden.
+(5) Bei Vertragshochschullehrpersonen der Entlohnungsgruppen ph 1 und ph 2, die mit mehr als der Hälfte des Beschäftigungsausmaßes Aufgaben gemäß § 48h Abs. 3 wahrzunehmen haben, tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 160 Lehrveranstaltungsstunden.
+(6) Auf Vertragshochschullehrpersonen mit herabgesetzter Wochendienstzeit, in Teilbeschäftigung oder Teilzeitbeschäftigung nach MSchG oder VKG tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die ihrem Beschäftigungsausmaß entsprechende Zahl von Lehrveranstaltungsstunden.
+(7) Lehrveranstaltungsstunden an der Praxisschule (§ 48n Abs. 6) sind für den Anspruch auf die Lehrvergütung nicht zu berücksichtigen.
+
+## § 48q
+<!-- {"label":"§ 48q","id":"NOR40139738","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Leistungsprämien**
+§ 48q. (1) Der Vertragshochschullehrperson können jederzeit widerrufbare Leistungsprämien gezahlt werden.
+(2) Die Rektorin oder der Rektor kann der Vertragshochschullehrpersonen in engem zeitlichem Zusammenhang mit der Erbringung einer besonderen Leistung durch die Vertragshochschullehrperson und unter Bedachtnahme auf deren Leistungsbereitschaft im Rahmen der ihr oder ihm für Leistungsprämien zur Verfügung stehenden finanziellen Mittel eine Leistungsprämie geben.
+(3) Für die Leistungsprämie sind alljährlich 2,14% der Entgeltsumme (Monatsentgelte, Dienstzulagen und Sonderzahlungen) der Vertragshochschullehrpersonen bereitzustellen. Diese finanziellen Mittel sind auf die einzelnen Pädagogischen Hochschulen entsprechend ihren Personalständen an Vertragshochschullehrpersonen aufzuteilen und den Rektorinnen und Rektoren zur Vergabe von Leistungsprämien zur Verfügung zu stellen.
+(4) § 19 GehG ist auf Vertragshochschullehrpersonen nicht anzuwenden.
+
+## § 49a
+<!-- {"label":"§ 49a","id":"NOR40139741","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Abschnitt IIb**
 **Sonderbestimmungen für das wissenschaftliche und künstlerische Personal an Universitäten**
 **1. Unterabschnitt**
 **Bestimmungen für alle Universitätslehrer**
@@ -2923,7 +3068,7 @@ nicht auf die dreijährige Verjährungsfrist des § 18a dieses Bundesgesetzes an
 § 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40134014","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 84","id":"NOR40172505","since":"2013-10-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Abfertigung**
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
@@ -3131,6 +3276,21 @@ gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 (3) Bei Vertragslehrpersonen des Entlohnungsschemas II L ist der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgelts dasjenige Monatsentgelt zu Grunde zu legen, das sich bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergibt.
 (4) Wird ein Vertragslehrer des Entlohnungsschemas II L gemäß § 42g in das Entlohnungsschema I L eingereiht, besteht kein Anspruch auf Abfertigung.
 (5) Ist ein Vertragslehrer des Entlohnungsschemas II L aus dem Dienstverhältnis ausgeschieden und wird er innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein öffentlichrechtliches Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anlässlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
+
+## § 92d
+<!-- {"label":"§ 92d","id":"NOR40139746","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**3a. Unterabschnitt**
+**Vertragshochschullehrpersonen**
+**Lehrvergütung**
+§ 92d. (1) Auf Vertragshochschullehrpersonen der Entlohnungsgruppe ph 2 und auf im Sinne des § 48b Abs. 1 dienstzugeteilte Lehrpersonen der Entlohnungsgruppe l 1 ist der Vergütungssatz des § 48p Abs. 2 Z 1 anzuwenden, wenn sie nach dem 30. September 2007 für mindestens ein Semester in einer Verwendung gestanden sind, die einen Anspruch auf eine Dienstzulage gemäß § 41 Abs. 2 in Verbindung mit § 59 Abs. 3 GehG in der bis zum 30. September 2013 geltenden Fassung begründet hat.
+(2) Bei Vertragshochschullehrpersonen, deren Monatsentgelt am 1. Oktober 2012 nach der Entlohnungsstufe 15 oder einer höheren Entlohnungsstufe zu bemessen ist, erhöht sich der Vergütungssatz des § 48p Abs. 2 ab der 481. Lehrveranstaltungsstunde um 25 %.
+
+## § 92e
+<!-- {"label":"§ 92e","id":"NOR40139747","since":"2013-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+
+**Zeitkonto**
+§ 92e. Bis zum Ablauf des 31. August 2013 nicht durch Freistellung verbrauchte Wochen-Werteinheiten sind gemäß § 61 Abs. 18 GehG zu vergüten; die Zuordnung zu den Verwendungsgruppen ph 1, ph 2 und ph 3 (§ 48d) gilt als Überstellung im Sinne des § 61 Abs. 18 Z 3 GehG.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12116859","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
