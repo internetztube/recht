@@ -30,61 +30,75 @@ language_status: "official"
 (2) Die im Abs. 1 genannten Aufgaben werden im Hinblick auf die in den Wirkungsbereich des Bundeskanzleramtes fallenden Angelegenheiten der allgemeinen Regierungspolitik einschließlich der Koordination der gesamten Verwaltung des Bundes sowie des Hinwirkens auf das einheitliche Zusammenarbeiten zwischen den Gebietskörperschaften wahrgenommen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40019010","since":"2001-06-30"} -->
+<!-- {"label":"§ 3","id":"NOR40142762","since":"2013-10-01","amended_by":"BGBl. II Nr. 335/2012"} -->
 
 **Zusammensetzung der Bioethikkommission**
 § 3. (1) Der Kommission gehören 15 Mitglieder an. Bei Bedarf können weitere Mitglieder bestellt werden, maximal jedoch 25 Mitglieder.
 (2) Der Kommission sollen Fachleute insbesondere aus den folgenden Fachgebieten angehören:
-- 1. Medizin (insbesondere Fortpflanzungsmedizin, Gynäkologie, Psychiatrie, Onkologie, Pathologie);
+- 1. Medizin;
 - 2. Molekularbiologie und Genetik;
 - 3. Rechtswissenschaften;
-- 4. Soziologie;
+- 4. Sozialwissenschaften;
 - 5. Philosophie;
-- 6. Theologie.
+- 6. Theologie;
+- 7. Psychologie.
+(3) Der Bundeskanzler kann nach Bedarf Beobachterinnen oder Beobachter bestellen. Deren Zahl darf ein Fünftel der Mitglieder der Kommission nicht überschreiten. Sie können an den Sitzungen der Kommission beratend ohne Stimmrecht teilnehmen. Im Übrigen finden § 4 Abs. 1, 4 und 5 sowie § 5 Anwendung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40070885","since":"2005-11-08","amended_by":"BGBl. II Nr. 362/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40142763","since":"2013-10-01","amended_by":"BGBl. II Nr. 335/2012"} -->
 
 **Bestellung der Mitglieder**
-§ 4. (1) Die Mitglieder der Kommission werden vom Bundeskanzler auf zwei Jahre bestellt. Wiederbestellungen sind zulässig.
-(2) Aus dem Kreis der Mitglieder bestellt der Bundeskanzler den Vorsitzenden der Kommission und zwei Stellvertreter des Vorsitzenden auf zwei Jahre.
-(3) Die Mitgliedschaft in der Kommission ist ein unbesoldetes Ehrenamt. Es besteht jedoch Anspruch auf Ersatz der Reiseaufwendungen.
+§ 4. (1) Die Mitglieder der Kommission werden vom Bundeskanzler auf drei Jahre bestellt. Wiederbestellungen sind zulässig. Die dreijährige Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder der neu bestellten Kommission. Scheidet ein Mitglied vorzeitig aus, erfolgen Neubestellungen auf den Rest der Funktionsperiode. Nach Ablauf der Funktionsperiode hat die Kommission die Geschäfte so lange weiterzuführen, bis die neu bestellte Kommission zusammentritt.
+(2) Bei der Bestellung der Mitglieder ist auf ein ausgewogenes Geschlechterverhältnis besonders Bedacht zu nehmen.
+(3) Aus dem Kreis der Mitglieder bestellt der Bundeskanzler die Vorsitzende oder den Vorsitzenden der Kommission und zwei Personen als Stellvertreterin oder Stellvertreter.
+(4) Die Mitglieder haben in der ersten Sitzung der Kommission nach deren Bestellung möglicherweise entstehende Interessenskonflikte bei der Wahrnehmung der Aufgaben in der Kommission offen zu legen. Danach sind Änderungen in den Interessenskonflikten unverzüglich der oder dem Vorsitzenden bekannt zu geben. Die Geschäftsstelle hat die offen gelegten Interessenskonflikte öffentlich zugänglich zu machen.
+(5) Die Mitgliedschaft in der Kommission ist ein unbesoldetes Ehrenamt. Es besteht jedoch Anspruch auf Ersatz der Reiseaufwendungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40019012","since":"2001-06-30"} -->
+<!-- {"label":"§ 5","id":"NOR40142764","since":"2013-10-01","amended_by":"BGBl. II Nr. 335/2012"} -->
 
-**Einberufung der Sitzungen**
-§ 5. (1) Der Bundeskanzler oder der Vorsitzende berufen die Kommission zu Sitzungen ein. Die Einberufung hat nach Bedarf zu erfolgen; mindestens vierteljährlich.
-(2) Die Einladung zur Sitzung soll nach Möglichkeit spätestens drei Wochen vor dem Sitzungstermin den Mitgliedern zugestellt werden und hat die vorläufige Tagesordnung zu enthalten.
-(3) Die Kommission kann zu ihren Sitzungen Experten/Innen zur fachlichen Erörterung eines Tagesordnungspunktes bzw. sonstige Auskunftspersonen beiziehen.
+**Beendigung der Mitgliedschaft**
+§ 5. (1) Die Mitgliedschaft endet durch Zeitablauf.
+(2) Der Bundeskanzler kann aus wichtigem Grund Mitglieder der Kommission vor Ablauf der Funktionsperiode abberufen.
+(3) Mitglieder können jederzeit ihre Funktion mittels Schreiben an den Bundeskanzler zurücklegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40019013","since":"2001-06-30"} -->
+<!-- {"label":"§ 6","id":"NOR40142765","since":"2013-10-01","amended_by":"BGBl. II Nr. 335/2012"} -->
 
-**Arbeitsgruppen**
-§ 6. Die Kommission kann zur Vorberatung von Gegenständen Arbeitsgruppen einsetzen.
+**Einberufung der Sitzungen**
+§ 6. (1) Der Bundeskanzler oder die / der Vorsitzende berufen die Kommission nach Bedarf, mindestens jedoch vierteljährlich, zu Sitzungen ein.
+(2) Mitglieder und allenfalls bestellte Beobachterinnen und Beobachter sind mit der vorläufigen Tagesordnung schriftlich (postalisch, E-Mail oder Telefax) zur Sitzung einzuladen.
+(3) Die Kommission kann zu ihren Sitzungen Auskunftspersonen zur fachlichen Erörterung eines Tagesordnungspunktes beiziehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40019014","since":"2001-06-30"} -->
+<!-- {"label":"§ 7","id":"NOR40142766","since":"2013-10-01","amended_by":"BGBl. II Nr. 335/2012"} -->
 
 **Leitung und Ablauf der Sitzungen**
-§ 7. (1) Der Vorsitzende eröffnet und leitet die Sitzung. Hat der Bundeskanzler zur Sitzung eingeladen, so obliegt ihm im Falle der Teilnahme an der Sitzung die Vorsitzführung. Zu Beginn der Sitzung ist die endgültige Tagesordnung festzulegen.
-(2) Zur Beschlussfähigkeit der Kommission ist die Anwesenheit von mindestens einem Drittel der Mitglieder erforderlich. Die Kommission hat bei der Beschlussfassung einen größtmöglichen Konsens anzustreben. Sie fällt ihre Beschlüsse mit Stimmenmehrheit, eine Stimmenthaltung ist unzulässig.
-(3) Die Kommission kann beschließen, dass über ihre Beratungen und die diesen zu Grunde liegenden Unterlagen Vertraulichkeit zu bewahren ist.
+§ 7. (1) Die oder der Vorsitzende eröffnet und leitet die Sitzung. Zu Beginn der Sitzung ist die endgültige Tagesordnung von der Kommission zu beschließen.
+(2) Die Kommission kann beschließen, dass über ihre Beratungen und die diesen zu Grunde liegenden Unterlagen oder Unterlagenteile Vertraulichkeit zu bewahren ist.
+(3) Über die Ergebnisse der Beratungen der Kommission ist ein Protokoll zu erstellen. Darin sind gegebenenfalls auch die von der überwiegenden Meinung abweichenden Auffassungen festzuhalten.
+(4) Die Sitzungen der Kommission sind nicht öffentlich. Die Kommission tagt im Plenum. Zur Vorbereitung von Gegenständen kann die Kommission Arbeitsgruppen einsetzen.
+(5) Zur Beschlussfähigkeit der Kommission ist die Anwesenheit von mindestens einem Drittel der Mitglieder erforderlich. Die Kommission hat bei der Beschlussfassung einen größtmöglichen Konsens anzustreben. Sie fällt ihre Beschlüsse mit Stimmenmehrheit; eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit entscheidet die Vorsitzenden-Stimme.
+(6) Ein Mitglied der Kommission kann ein anderes Mitglied schriftlich durch Mitteilung an die Geschäftsstelle mit seiner Vertretung bei einer einzelnen Sitzung betrauen. Jedes Mitglied kann nur eine solche Vertretung übernehmen. Das vertretene Mitglied ist bei der Feststellung der Beschlussfähigkeit nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden. Sind sowohl Vorsitzende als auch Stellvertreterinnen bzw. Stellvertreter verhindert, führt auf die Dauer der Verhinderung das an Jahren älteste Mitglied den Vorsitz.
+(7) Die Kommission erstattet einen jährlichen Tätigkeitsbericht an den Bundeskanzler.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40019015","since":"2001-06-30"} -->
+<!-- {"label":"§ 8","id":"NOR40142767","since":"2013-10-01","amended_by":"BGBl. II Nr. 335/2012"} -->
 
-**Öffentlichkeit**
-§ 8. Die Sitzungen der Kommission sind nicht öffentlich.
+**Geschäftsordnung**
+§ 8. Nähere Regelungen betreffend die Führung der Geschäfte legt die Kommission in einer Geschäftsordnung fest. Sie bedarf der Genehmigung des Bundeskanzlers.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40019016","since":"2001-06-30"} -->
+<!-- {"label":"§ 9","id":"NOR40142768","since":"2013-10-01","amended_by":"BGBl. II Nr. 335/2012"} -->
 
-**Niederschrift, Dokumentation, Berichte**
-§ 9. (1) Über die Ergebnisse der Beratungen der Kommission ist ein Protokoll zu erstellen. Darin sind gegebenenfalls auch die von der überwiegenden Meinung abweichenden Auffassungen festzuhalten.
-(2) Die Protokollführung und die Dokumentation der Arbeitsunterlagen der Kommission obliegen dem Bundeskanzleramt.
-(3) Die Kommission erstattet einen jährlichen Tätigkeitsbericht an den Bundeskanzler.
+**Geschäftsstelle**
+§ 9. (1) Das Bundeskanzleramt unterstützt als Geschäftsstelle die Kommission und deren Organe bei der Erfüllung der Aufgaben.
+(2) Dabei obliegt der Geschäftsstelle insbesondere:
+  - 1. Führung der laufenden Geschäfte der Kommission;
+  - 2. Vorbereitung der Sitzungen der Kommission;
+  - 3. Erstellung der Sitzungsprotokolle;
+  - 4. Dokumentation der Arbeitsunterlagen der Kommission;
+  - 5. Abwicklung der Abgeltung der Reiseaufwendungen der Mitglieder, Beobachterinnen und Beobachter der Kommission.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40142769","since":"2012-10-05","amended_by":"BGBl. II Nr. 335/2012"} -->
