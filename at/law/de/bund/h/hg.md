@@ -94,7 +94,7 @@ anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspers�
 - 6. die Mitbestimmung der Studierenden muss gewährleistet sein,
 - 7. die Anrechenbarkeit von bereits absolvierten Studien (Teilen von Studien) muss gewährleistet sein,
 - 8. die erforderliche Personal-, Raum- und Sachausstattung muss für die Dauer der Anerkennung vorhanden sein.
-(2) Bei der Errichtung einer Pädagogischen Hochschule im Burgenland ist abweichend von Abs. 1 Z 2 zumindest eines der genannten Lehrämter auf Dauer einzurichten und zu führen. Darüber hinaus ist zur Heranbildung von Lehrern und Lehrerinnen für Volksschulen und für Hauptschulen gemäß § 3 und § 8 des Minderheiten-Schulgesetzes für das Burgenland, BGBl. Nr. 641/1994, je ein ergänzendes Studium in kroatischer und ungarischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Unterrichtspraxis anzubieten und zu führen.
+(2) Bei der Errichtung einer Pädagogischen Hochschule im Burgenland ist abweichend von Abs. 1 Z 2 zumindest eines der genannten Lehrämter auf Dauer einzurichten und zu führen. Darüber hinaus ist zur Heranbildung von Lehrern und Lehrerinnen für Volksschulen und für Neue Mittelschulen gemäß § 3 und § 8 des Minderheiten-Schulgesetzes für das Burgenland, BGBl. Nr. 641/1994, je ein ergänzendes Studium in kroatischer und ungarischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Unterrichtspraxis anzubieten und zu führen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40075777","since":"2006-04-01"} -->
@@ -128,7 +128,7 @@ anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspers�
 **Aufgaben und leitende Grundsätze**
 **Aufgaben der Pädagogischen Hochschule**
 § 8. (1) Die Pädagogische Hochschule hat mit dem Fokus auf die pädagogische Profession und ihre Berufsfelder im Rahmen von Lehre und Forschung nach internationalen Standards sowohl Personen in Lehrberufen sowie nach Maßgabe des Bedarfs in pädagogischen Berufsfeldern aus-, fort- und weiterzubilden als auch Bildungsinstitutionen, vornehmlich Schulen, in ihrer Qualitätsentwicklung zu beraten und zu begleiten. Den Anforderungen des Lehrberufes ist durch Angebote der bildungwissenschaftlichen, fachwissenschaftlichen, fachdidaktischen und schulpraktischen Ausbildung (Praxisschulen) Rechnung zu tragen. In allen pädagogischen Berufsfeldern ist Forschung zu betreiben, um wissenschaftliche Erkenntnisse zur Weiterentwicklung der Lehre zu erlangen.
-(2) An der Pädagogischen Hochschule sind jedenfalls Studiengänge für die Lehrämter an Volksschulen und an Hauptschulen zu führen. Darüber hinaus sind Studiengänge für die Lehrämter an Sonderschulen und an Polytechnischen Schulen anzubieten und bei Bedarf zu führen. An der Pädagogischen Hochschule Kärnten ist zur Heranbildung von Lehrern und Lehrerinnen für Volksschulen und für Hauptschulen gemäß § 12 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, ein ergänzendes Studium in slowenischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Unterrichtspraxis anzubieten und zu führen.
+(2) An der Pädagogischen Hochschule sind jedenfalls Studiengänge für die Lehrämter an Volksschulen und an Hauptschulen zu führen. Darüber hinaus sind Studiengänge für die Lehrämter an Sonderschulen und an Polytechnischen Schulen anzubieten und bei Bedarf zu führen. An der Pädagogischen Hochschule Kärnten ist zur Heranbildung von Lehrern und Lehrerinnen für Volksschulen und für Neue Mittelschulen gemäß § 12 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, ein ergänzendes Studium in slowenischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Unterrichtspraxis anzubieten und zu führen.
 (3) Für Absolventinnen und Absolventen eines Lehramtsstudiums können von den Pädagogischen Hochschulen Induktionslehrveranstaltungen angeboten werden.
 (3a) An der Pädagogischen Hochschule sind weiters Hochschullehrgänge für Freizeitpädagogik (für Erzieherinnen und Erzieher für die Freizeit an ganztägigen Schulformen – Freizeitpädagoginnen und pädagogen) im Umfang von 60 ECTS-Credits bei Bedarf anzubieten und zu führen.
 (3b) An der Pädagogischen Hochschule können weiters nach Maßgabe des Bedarfes facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes gemäß § 35 Z 1b im Umfang von mindestens 60 ECTS-Credits im Auftrag des zuständigen Regierungsmitglieds angeboten und geführt werden.
@@ -139,7 +139,7 @@ zu erstellen.
 (5) An der Pädagogischen Hochschule sind insbesondere Fort- und Weiterbildungsangebote auch in allgemein pädagogischen Angelegenheiten der Betreuung von Kindern und Jugendlichen anzubieten und durchzuführen.
 (6) Die Pädagogische Hochschule hat weiters durch die Schul- bzw. Berufspraxis sowie durch wissenschaftlich-berufsfeldbezogene Forschung und Lehre die Befähigung zur verantwortungsbewussten Ausübung von Berufen im Bereich pädagogischer Berufsfelder, einschließlich jener der Berufspädagogik, zu vermitteln.
 (6a) Die Pädagogische Hochschule hat im Rahmen ihrer wissenschaftlich-berufsfeldbezogenen Lehre und Forschung an der Schulentwicklung sowie durch die Begleitung und Beratung von Schulentwicklungsprozessen zur qualitativen Weiterentwicklung der Schulen beizutragen.
-(7) Im Rahmen jeder Pädagogischen Hochschule kann eine Praxisschule für die Volks- und Hauptschule geführt werden; bei Bedarf sind mit Zustimmung des Schulerhalters auch andere Schulen als Praxisschulen heranzuziehen, sofern an diesen entsprechend ausgebildete Lehrerinnen und Lehrer (Praxislehrerinnen und –lehrer) zur Verfügung stehen.
+(7) Im Rahmen jeder Pädagogischen Hochschule kann eine Praxisschule für die Volksschule und die Neue Mittelschule geführt werden; bei Bedarf sind mit Zustimmung des Schulerhalters auch andere Schulen als Praxisschulen heranzuziehen, sofern an diesen entsprechend ausgebildete Lehrerinnen und Lehrer (Praxislehrerinnen und –lehrer) zur Verfügung stehen.
 (8) Abweichend von den Abs. 2 bis 4 hat die Hochschule für Agrar- und Umweltpädagogik Wien gemäß § 1 Abs. 1 Z 9 die Aufgabe, Bachelor- und Masterstudien in land- und forstwirtschaftlichen sowie umweltpädagogischen Berufsfeldern, einschließlich des Beratungs- und Förderungsdienstes, anzubieten und durchzuführen. Die Fort- und Weiterbildung sowie die berufsfeldbezogene Forschung sind neben der Ausbildung ein integraler Teil des Aufgabenbereiches dieser Pädagogischen Hochschule.
 (9) Im Rahmen der eigenen Rechtspersönlichkeit (§ 3) ist die Pädagogische Hochschule berechtigt, weitere Bildungsangebote in pädagogischen Berufsfeldern anzubieten und durchzuführen.
 
@@ -171,6 +171,7 @@ zu erstellen.
 - 16. die Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit der Gebarung.
 (7) Die Forschung an Pädagogischen Hochschulen dient der Gewinnung von wissenschaftlichen Erkenntnissen, die zur Entwicklung der pädagogischen Berufsfelder beitragen.
 (8) Die Pädagogischen Hochschulen haben bei der Erfüllung ihrer Aufgaben die Strategie des Gender Mainstreaming anzuwenden und die Ergebnisse im Bereich der Gender Studies und der gendersensiblen Didaktik zu berücksichtigen.
+(9) Die Pädagogische Hochschule hat die Situation berufstätiger Studierender bei der Angebotserstellung zu berücksichtigen. Bei Bedarf kann die Mindeststudiendauer berufsbegleitender Studienangebote bei gleichbleibendem Umfang an ECTS-Credits verlängert werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40153433","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
@@ -570,9 +571,11 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 
 **Curriculum**
 § 42. (1) An den Pädagogischen Hochschulen sind für die einzelnen Studien (ausgenommen Fortbildungslehrgänge mit weniger als 30 ECTS-Credits) Curricula durch die Studienkommission zu verordnen.
+(1a) (Anm.: tritt mit 1.10.2015 in Kraft)
+(1b) Für Studierende mit einer Behinderung im Sinne des § 3 des Bundes-Behindertengleichstellungsgesetzes, BGBl. I Nr. 82/2005, sind die Anforderungen der Curricula – allenfalls unter Bedachtnahme auf gemäß § 63 Abs. 1 Z 7 beantragte abweichende Prüfungsmethoden – zu modifizieren (individuelles Curriculum), wobei das Ausbildungsziel des gewählten Studiums erreichbar sein muss.
 (2) Das zuständige Regierungsmitglied hat durch Verordnung nach den Aufgaben der Pädagogischen Hochschule sowie nach der Dauer der Ausbildung Grundsätze für die nähere Gestaltung der Curricula (einschließlich der Prüfungsordnungen) festzulegen, wenn dies im Hinblick auf eine einheitliche Ausbildung erforderlich ist. Die Verordnung hat insbesondere vorzusehen:
 - 1. die Bildungsziele,
-- 2. eine Gliederung in Studienabschnitte, wenn dies im Hinblick auf die Dauer und die Inhalte des Studiums zweckmäßig ist,
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 124/2013)
 - 3. den Umfang der jedenfalls verpflichtend vorzusehenden Studienfachbereiche,
 - 4. nähere Bestimmungen über die Bachelorprüfungen.
 (3) Die Curricula haben unter Bedachtnahme auf die Verordnung gemäß Abs. 2 sowie weiters unter Bedachtnahme auf die Bestimmungen dieses Bundesgesetzes jedenfalls zu enthalten:
@@ -735,11 +738,11 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (2) Das Studium an einer Pädagogischen Hochschule gilt als vorzeitig beendet, wenn Studierende
 - 1. sich vom weiteren Studium an der Pädagogischen Hochschule schriftlich beim Rektor bzw. bei der Rektorin abmelden,
 - 2. nicht inskribieren, ohne beurlaubt worden zu sein,
-- 3. über einen Zeitraum von zwei aufeinander folgenden Semestern zu keiner für den jeweiligen Studienabschnitt vorgesehenen Prüfung antreten (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule),
+- 3. über einen Zeitraum von zwei aufeinander folgenden Semestern zu keiner Prüfung antreten (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule),
 - 4. eine im Curriculum vorgesehene Prüfung über eine Pflichtveranstaltung oder eine im Curriculum vorgesehene abschließende Prüfung bzw. Arbeit auch bei der letzten zulässigen Wiederholung (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule) nicht erfolgreich ablegen,
-- 5. die doppelte Mindeststudiendauer überschreiten würden (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule), wobei Zeiten des Präsenz- und Zivildienstes oder einer Beurlaubung nicht einzurechnen sind,
-- 6. in der verpflichtend vorzusehenden schulpraktischen Ausbildung nach einmaliger Wiederholung (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule) negativ beurteilt wurden.
-- 7. (Anm.: tritt mit 1.10.2013 in Kraft)
+- 5. die doppelte Mindeststudiendauer überschreiten würden (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule), wobei Zeiten des Präsenz-, Ausbildungs- und Zivildienstes oder einer Beurlaubung nicht einzurechnen sind,
+- 6. in der verpflichtend vorzusehenden schulpraktischen Ausbildung im ersten oder zweiten Semester des Studiums, in den folgenden Semestern nach einmaliger Wiederholung (allenfalls auch im Rahmen eines anderen Studiums bzw. des Studiums an einer anderen Pädagogischen Hochschule) – insgesamt jedoch zweimal – negativ beurteilt wurden; ein Verweis von der Praxisschule ist einer negativen Semesterbeurteilung gleichzuhalten,
+- 7. Bei einer vorgeschriebenen Prüfung der Studieneingangs- und Orientierungsphase auch bei der letzten Wiederholung negativ beurteilt wurde,
 - 8. der Lehramtsstudien Berufsschulpädagogik und technisch-gewerbliche Pädagogik aus dem Dienstverhältnis ausscheiden.
 Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von Studiengängen in der Studierendenevidenz (§ 53) zu vermerken und (bei allen Studien) den betroffenen Studierenden schriftlich unter Angabe der Gründe bekannt zu geben. Eine neuerliche Zulassung für das vorzeitig beendete Studium ist durch das Rektorat nur in besonders berücksichtigungswürdigen Fällen zulässig.
 
