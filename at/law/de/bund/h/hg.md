@@ -82,7 +82,7 @@ anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspers�
 (3) Sofern nach erfolgter Anerkennung die für diese maßgeblichen Umstände nicht mehr vorliegen, ist das Erlöschen der Anerkennung mit Bescheid auszusprechen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40153428","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40153459","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Voraussetzungen für die Anerkennung**
 § 5. (1) Die Anerkennung als private Pädagogische Hochschule bzw. als privates Studienangebot (Studiengang, Hochschullehrgang oder Lehrgang) darf nur bei Vorliegen folgender Voraussetzungen erfolgen:
@@ -122,7 +122,7 @@ anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspers�
 (6) Im Bereich der Fort- und Weiterbildung sind die zur Erfüllung dieser Aufgaben erforderlichen Subventionen zum Personalaufwand des Lehrpersonals unter sinngemäßer Anwendung der §§ 30 und 31 nach Maßgabe einer jährlich im Einvernehmen mit dem zuständigen Regierungsmitglied festzulegenden Planung zu gewähren. Dies gilt nicht für die religionspädagogische Fort- und Weiterbildung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40153431","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40153461","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **3. Abschnitt**
 **Aufgaben und leitende Grundsätze**
@@ -144,7 +144,7 @@ zu erstellen.
 (9) Im Rahmen der eigenen Rechtspersönlichkeit (§ 3) ist die Pädagogische Hochschule berechtigt, weitere Bildungsangebote in pädagogischen Berufsfeldern anzubieten und durchzuführen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40153432","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40153463","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Leitende Grundsätze**
 § 9. (1) Die Pädagogischen Hochschulen und sämtliche im Rahmen dieses Bundesgesetzes angebotenen Studiengänge und Studienangebote haben durch die Vermittlung von fundiertem, auf den neuesten wissenschaftlichen Erkenntnissen basierendem Fachwissen und umfassenden Lehrkompetenzen sicher zu stellen, dass die österreichische Lehrerinnen- und Lehrerbildung die Unterrichtsqualität an den österreichischen Schulen gewährleistet.
@@ -434,10 +434,10 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 § 29. Das Rektorat hat einen Organisationsplan zu erstellen, der nach Anhörung der Studienkommission vom Hochschulrat zu beschließen ist. Der Organisationsplan bedarf zu seiner Wirksamkeit der Genehmigung des zuständigen Regierungsmitglieds. Die Gliederung der Pädagogischen Hochschule in Organisationseinheiten hat unter Berücksichtigung organisatorischer und wirtschaftlicher Gesichtspunkte der bestmöglichen Erfüllung der ihr übertragenen Aufgaben zu dienen. Dabei können Institute vorgesehen werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40075801","since":"2007-04-01"} -->
+<!-- {"label":"§ 30","id":"NOR40153434","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Ziel- und Leistungsplan**
-§ 30. (1) Das Rektorat hat unter den Gesichtspunkten der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie im Rahmen der vom zuständigen Regierungsmitglied zu verordnenden Rahmenbedingungen einen Ziel- und Leistungsplan für jeweils drei Jahre zu erstellen und diesen dem Hochschulrat zur Beschlussfassung vorzulegen.
+§ 30. (1) Das Rektorat hat unter den Gesichtspunkten der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie im Rahmen der vom zuständigen Regierungsmitglied zu verordnenden Rahmenbedingungen einen Ziel- und Leistungsplan für jeweils drei Jahre zu erstellen und diesen dem Hochschulrat zur Beschlussfassung vorzulegen. Die Aufnahme der Angebote von Bachelor- und Masterstudien zur Erlangung eines Lehramtes in den Ziel- und Leistungsplan setzt die Prüfung und die positive Stellungnahme des Qualitätssicherungsrates gemäß § 74a Abs. 1 Z 3 und 4 voraus.
 (2) Inhalt des Ziel- und Leistungsplans sind insbesondere:
 - 1. strategische Ziele, Schwerpunkte, Profilbildung,
 - 2. die zur Erreichung der Ziele bzw. Schwerpunkte notwendigen Maßnahmen sowie zu erbringenden Leistungen in qualitativer und quantitativer Hinsicht.
@@ -548,24 +548,25 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Hochschullehrgänge und Lehrgänge können auch als gemeinsame Studienprogramme oder als gemeinsam eingerichtete Studien und während der sonst lehrveranstaltungsfreien Zeit angeboten und durchgeführt werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40075811","since":"2007-10-01"} -->
+<!-- {"label":"§ 40","id":"NOR40153439","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **3. Abschnitt**
 **Gestaltung der Studien**
 **Grundlagen für die Gestaltung der Studien**
 § 40. (1) Die Studien an den Pädagogischen Hochschulen haben die Vielfalt und die Freiheit wissenschaftlich-pädagogischer Theorien, Methoden und Lehrmeinungen zu beachten. Dies bezieht sich auf die Durchführung von Lehrveranstaltungen im Rahmen der zu erfüllenden Aufgaben und deren inhaltliche und methodische Gestaltung.
 (2) Bei der Gestaltung des Studienangebotes sind auch die besondere Situation berufstätiger Studierender und deren Berufserfahrungen zu berücksichtigen.
-(3) Die sechssemestrigen Studiengänge umfassen einen zweisemestrigen und einen viersemestrigen Studienabschnitt.
+(3) Bachelor- und Masterstudien sind nicht in Studienabschnitte gegliedert.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40075812","since":"2007-10-01"} -->
+<!-- {"label":"§ 41","id":"NOR40153440","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
-**Studieneingangsphase und Eignungsberatung**
-§ 41. (1) In den Curricula der sechssemestrigen Studiengänge ist am Beginn des ersten Semesters eine vierwöchige Studieneingangsphase zur Orientierung für die Studierenden zu gestalten, wobei Lehrveranstaltungen aus den einführenden und das Studium besonders kennzeichnenden Fächern einzubeziehen sind und auf die besonderen Rahmenbedingungen der Berufsbildung Bedacht zu nehmen ist.
-(2) Zur studienbegleitenden Beratung sind im Rahmen der Studiengänge Anfängertutorien einzurichten, welche die Studierenden bei der Bewältigung der leistungsmäßigen, organisatorischen und sozialen Anforderungen des ersten Studienjahres unterstützen sollen. Den Studierenden ist Gelegenheit zu geben, diese Anfängertutorien zu besuchen. Es ist zulässig, diese Anfängertutorien auch im Zusammenwirken mit anderen Rechtsträgern, insbesondere mit der Österreichischen Hochschülerinnen- und Hochschülerschaft zu veranstalten.
+**Studieneingangs- und Orientierungsphase**
+§ 41. (1) In den Curricula der Bachelorstudien ist im ersten Semester eine Studieneingangs- und Orientierungsphase vorzusehen, die der Orientierung im Studien- und Berufsfeld, der Reflexion der Studienwahl, der Reflexion und Auseinandersetzung mit den wesentlichen Aspekten und Anforderungen des Studiums und des Berufs und der Förderung grundlegender Kompetenzen der Studierenden dient. Die der Studieneingangsphase zugeordneten Lehrveranstaltungen sind als solche zu kennzeichnen. Auf die besonderen Rahmenbedingungen der Berufsbildung ist Bedacht zu nehmen.
+(2) Die Beurteilung der Leistungen der Studierenden hat sich auf die erworbenen Kompetenzen zu stützen. Die Beurteilung ist gegebenenfalls durch beratende Hinweise zu ergänzen. Die Prüfungen der Studieneingangs- und Orientierungsphase dürfen zweimal wiederholt werden. Der positive Erfolg bei allen Lehrveranstaltungen und Prüfungen der Studieneingangs- und Orientierungsphase berechtigt zur Absolvierung der weiteren Lehrveranstaltungen und Prüfungen sowie zum Verfassen der im Curriculum vorgesehenen Bachelorarbeit.
+(3) Zur studienbegleitenden Beratung sind Anfängertutorien einzurichten, welche die Studierenden bei der Bewältigung der leistungsmäßigen, organisatorischen und sozialen Anforderungen des Studiums unterstützen. Es ist zulässig, diese Tutorien im Zusammenwirken mit anderen Rechtsträgern, insbesondere mit der Österreichischen Hochschülerinnen- und Hochschülerschaft zu veranstalten.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40153441","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 42","id":"NOR40153469","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Curriculum**
 § 42. (1) An den Pädagogischen Hochschulen sind für die einzelnen Studien (ausgenommen Fortbildungslehrgänge mit weniger als 30 ECTS-Credits) Curricula durch die Studienkommission zu verordnen.
@@ -619,10 +620,11 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die Prüfung, deren Beurteilung für nichtig erklärt wurde, ist auf die Gesamtzahl der Wiederholungen anzurechnen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40075817","since":"2007-10-01"} -->
+<!-- {"label":"§ 46","id":"NOR40153442","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Zeugnis**
 § 46. (1) Jede Beurteilung/Teilnahme an einer Lehrveranstaltung ist auf Verlangen durch Ausstellung eines Zeugnisses/einer Teilnahmebestätigung zu bescheinigen und jedenfalls in der Studierendenevidenz (§ 53) zu vermerken.
+(1a) Erfolgreich absolvierte Studien nach individuellen Curricula gemäß § 42 Abs. 1b sind im studienabschließenden Zeugnis durch einen Hinweis auf das festgesetzte abweichende Curriculum zu kennzeichnen.
 (2) Die Ausstellung von Zeugnissen mittels automationsunterstützter Datenverarbeitung ist zulässig. Wenn keine eigenhändige Fertigung erfolgt, ist eine Beglaubigung nur bei studienabschließenden Zeugnissen erforderlich.
 (3) Die näheren Bestimmungen über die Gestaltung der (studienabschließenden) Zeugnisse sind durch Verordnung des zuständigen Regierungsmitgliedes festzulegen.
 
@@ -640,10 +642,11 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (2) Bei der Bearbeitung des Themas und der Betreuung der Studierenden sind die Bestimmungen des Urheberrechtsgesetzes, BGBl. Nr. 111/1936, zu beachten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40075820","since":"2007-10-01"} -->
+<!-- {"label":"§ 49","id":"NOR40153443","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Veröffentlichungspflicht**
-§ 49. Positiv beurteilte Bachelorarbeiten sind vor der Verleihung des akademischen Grades der Bibliothek der Pädagogischen Hochschule, an welcher der akademische Grad verliehen wird, zur Verfügung zu stellen und von dieser zu veröffentlichen. Von der Veröffentlichungspflicht ausgenommen sind die wissenschaftlich-berufsfeldbezogenen Arbeiten oder deren Teile, die einer Massenvervielfältigung nicht zugänglich sind.
+§ 49. (1) Absolventen und Absolventinnen eines Bachelor- oder Masterstudiums gemäß § 35 Z 1 und 1a haben vor der Verleihung des akademischen Grades die positiv beurteilte Bachelor- oder Masterarbeit durch Übergabe eines vollständigen Exemplars an die Bibliothek der Pädagogischen Hochschule, an welcher der akademische Grad verliehen wird, sowie an die Österreichische Nationalbibliothek zu veröffentlichen. Von der Veröffentlichungspflicht ausgenommen sind die wissenschaftlichen Arbeiten oder deren Teile, die einer Massenvervielfältigung nicht zugänglich sind.
+(2) Anlässlich der verpflichtenden Übergabe einer wissenschaftlichen Arbeit an die Bibliothek der Pädagogischen Hochschule sowie an die Österreichische Nationalbibliothek ist der Verfasser oder die Verfasserin berechtigt, den Ausschluss der Benützung des abgelieferten Exemplars für längstens fünf Jahre nach der Ablieferung zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ der Pädagogischen Hochschule stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40119327","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
@@ -659,17 +662,20 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (7) Pädagogische Hochschulen stellen auf Antrag Personen, die zur sichtvermerksfreien Einreise berechtigt sind oder über einen gültigen Aufenthaltstitel verfügen, den Zulassungsbescheid direkt zu. Langen an österreichischen Berufsvertretungsbehörden Anträge anderer ausländischer Personen auf Zulassung zum Studium zur Weiterleitung an die zuständige Pädagogische Hochschule ein, können die Berufsvertretungsbehörden auf die Vollständigkeit und Schlüssigkeit des Antrags sowie darauf hinwirken, dass die Zulassung zum Studium und der Erstaufenthaltstitel zeitgleich zugestellt werden können. Hiebei ist der ausländischen Antragstellerin bzw. dem ausländischen Antragsteller Gelegenheit zu geben, auf ihre oder seine Kosten Ergänzungen und Klarstellungen vorzunehmen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40119328","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 51","id":"NOR40153444","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Zulassungsvoraussetzungen**
-§ 51. (1) Voraussetzung zur Zulassung zu einem ordentlichen Bachelorstudium für ein Lehramt ist die allgemeine Universitätsreife sowie die Eignung zum Studium. Die allgemeine Universitätsreife ist für ordentliche Studierende für Lehrämter im Bereich der Berufsbildung bis zum Erlangen von 120 ECTS-Credits nachzuweisen. Zusätzliche Voraussetzungen für die Zulassung zu Studiengängen für Lehrämter im Bereich der Berufsbildung sind durch Verordnung der Studienkommission festzulegen.
+§ 51. (1) Voraussetzung zur Zulassung zu einem Bachelorstudium für ein Lehramt ist die allgemeine Universitätsreife sowie die leistungsbezogene, persönliche, fachliche, künstlerische und pädagogische Eignung zum Studium gemäß der für den Beruf der Pädagoginnen und Pädagogen notwendigen Kompetenzen. Die allgemeine Universitätsreife ist für ordentliche Studierende für Lehrämter im Bereich der Berufsbildung bis zum Erlangen von 120 ECTS-Credits nachzuweisen. Zusätzliche Voraussetzungen für die Zulassung zu Bachelorstudien für Lehrämter für die Sekundarstufe (Berufsbildung) sind durch Verordnung der Studienkommission festzulegen.
 (2) Die allgemeine Universitätsreife ist durch eine der folgenden Urkunden nachzuweisen:
 - 1. österreichisches Reifezeugnis einschließlich eines Zeugnisses über die Berufsreifeprüfung und nach schulrechtlichen Vorschriften nostrifizierte Reifeprüfungszeugnisse,
 - 2. Studienberechtigungsprüfung gemäß Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008,
 - 3. ausländisches Zeugnis, das einem österreichischen Zeugnis gemäß Z 1 auf Grund einer völkerrechtlichen Vereinbarung gleichwertig ist,
 - 4. Urkunde über den Abschluss eines mindestens dreijährigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung,
 - 5. Erwerb des Diplomgrades gemäß § 35 AHStG bzw. eines akademischen Grades gemäß Universitätsstudiengesetz, Universitätsgesetz 2002, Fachhochschul-Studiengesetz oder Universitäts-Akkreditierungsgesetz auf Grund eines Studiums von mindestens drei Jahren.
-(3) Die näheren Bestimmungen über das Verfahren zur Feststellung der Eignung zum Bachelorstudium, über die Voraussetzungen zum Studium von (Hochschul)Lehrgängen sowie über das Aufnahmeverfahren sind durch Verordnung des zuständigen Regierungsmitgliedes sowie weiters nach den Anforderungen der Curricula durch Verordnung der Studienkommission festzulegen.
+(2a) Für ein Bachelorstudium für ein Lehramt für die Sekundarstufe (Berufsbildung) kann abweichend von § 51 Abs. 1 die allgemeine Universitätsreife durch einen Meisterbrief oder eine gleichzuhaltende Qualifikation in Verbindung mit einer mindestens dreijährigen Berufspraxis ersetzt werden.
+(2b) (Anm.: tritt mit 1.10.2019 in Kraft)
+(2c) Zum Bachelorstudium an Pädagogischen Hochschulen dürfen nur solche Personen zugelassen werden, die die durch Verordnung näher festzulegenden Voraussetzungen gemäß Abs. 3 erfüllen. Die Anforderungen an die Eignung sind in Orientierung an dem Kompetenzkatalog gemäß § 42 Abs. 1a so zu konkretisieren, dass hinsichtlich der Auswahl der Studierenden den Zielstellungen des Lehrberufs zu Diversität und Inklusion Rechnung getragen wird. Es ist vom Nachweis jener Eignungskriterien Abstand zu nehmen, die bei Erfüllung der wesentlichen Anforderungen für den angestrebten Beruf aufgrund einer anderen Erstsprache als Deutsch oder einer Behinderung im Sinne des Bundes-Behindertengleichstellungsgesetzes nicht erfüllt werden können. Bei Bedarf sind sowohl im Rahmen des Eignungsfeststellungsverfahrens als auch im Verlauf des Studiums geeignete Ausgleichsmaßnahmen (zB im Sinne des § 63 Abs. 1 Z 7) vorzusehen.
+(3) Das Verfahren zur Feststellung der Eignung zum Bachelorstudium hat wissenschaftliche Kriterien zu berücksichtigen. Die Materialien und Informationen sind spätestens sechs Monate vor Durchführung des Verfahrens auf der Homepage zur Verfügung zu stellen. Die näheren Bestimmungen über die Zulassungsvoraussetzungen und das Verfahren zur Feststellung der Eignung zum Bachelorstudium, über die Voraussetzungen zum Studium von (Hochschul)Lehrgängen sowie über das Aufnahmeverfahren sind durch Verordnung des zuständigen Regierungsmitgliedes sowie nach den Anforderungen der Curricula durch Verordnung der Studienkommission festzulegen.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40153473","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
@@ -722,7 +728,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die Beurlaubung ist in der Studierendenevidenz (§ 53) sowie im Studienbuch und im Studienausweis (§ 54) zu vermerken.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40153451","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 59","id":"NOR40153474","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **Beendigung des Studiums**
 § 59. (1) Das Studium an einer Pädagogischen Hochschule ist erfolgreich beendet, wenn alle Pflichtveranstaltungen inskribiert und alle im Curriculum vorgesehenen Prüfungen erfolgreich abgelegt worden sind.
@@ -839,13 +845,13 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 (5) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40119342","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 69","id":"NOR40153476","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
 
 **6. Abschnitt**
 **Studienbeiträge**
 **Studienbeitrag**
-§ 69. (1) Studierende von Studiengängen an Pädagogischen Hochschulen, welche die österreichische Staatsbürgerschaft besitzen, EU-Bürger sind oder denen Österreich auf Grund eines völkerrechtlichen Vertrages dieselben Rechte für den Berufszugang zu gewähren hat wie inländischen Studierenden, haben, wenn sie die vorgesehene Studienzeit pro Studienabschnitt um nicht mehr als ein Semester überschreiten, keinen Studienbeitrag zu entrichten. Wird ein Studienabschnitt in der vorgesehenen Studienzeit absolviert, kann einem weiteren Studienabschnitt ein Semester zugerechnet werden. Zeiten des Präsenz- und Zivildienstes, der während der Studienzeit absolviert wird, und einer Beurlaubung werden auf die vorgesehene Studienzeit nicht angerechnet.
-(2) Studierende von Studiengängen, die die Voraussetzungen gemäß Abs. 1 nicht erfüllen, haben für jedes Semester eines Erststudiums an einer Pädagogischen Hochschule im Voraus einen Studienbeitrag in der Höhe von 363,36 Euro zu entrichten. Der Studienbeitrag erhöht sich bei Entrichtung innerhalb der Nachfrist um 10 vH.
+§ 69. (1) Studierende von Bachelorstudien und von Masterstudien an Pädagogischen Hochschulen, welche die österreichische Staatsbürgerschaft besitzen, EU-Bürger sind oder denen Österreich auf Grund eines völkerrechtlichen Vertrages dieselben Rechte für den Berufszugang zu gewähren hat wie inländischen Studierenden, haben, wenn sie die vorgesehene Studienzeit um nicht mehr als zwei Semester überschreiten, keinen Studienbeitrag zu entrichten. Zeiten des Präsenz-, Ausbildungs- und Zivildienstes, der während der Studienzeit absolviert wird, und einer Beurlaubung werden auf die vorgesehene Studienzeit nicht angerechnet.
+(2) Studierende von Bachelor- und Masterstudien, die die Voraussetzungen gemäß Abs. 1 nicht erfüllen, haben für jedes Semester eines Erststudiums an einer Pädagogischen Hochschule im Voraus einen Studienbeitrag in der Höhe von 363,36 Euro zu entrichten.
 (3) Bei mehreren Studien, auch an mehreren Pädagogischen Hochschulen, ist der Studienbeitrag nur ein Mal zu entrichten.
 (4) Die näheren Bestimmungen über die Einhebung des Studienbeitrages sind durch das zuständige Regierungsmitglied durch Verordnung festzulegen.
 (5) Die Studienbeiträge verbleiben der jeweiligen Pädagogischen Hochschule in der zweckgebundenen Gebarung im Sinne des § 17 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986.
@@ -1010,6 +1016,19 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 - 2. ab dem Studienjahr 2007/08 als Bachelorstudium nach den Bestimmungen dieses Bundesgesetzes sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen fortzuführen.
 (2) Für Studierende, die ihr Studium gemäß Abs. 1 Z 1 fortsetzen, hat die Studienkommission die betreffenden Curricula dahingehend neu zu erlassen, dass das Studium durch den Besuch von Lehrveranstaltungen (Teilen von Lehrveranstaltungen) des Bachelorstudiums (mit oder ohne Auflagen oder Abweichungen) absolviert werden kann. Für einzelne Studierende können individuelle Curricula erlassen werden. Für die Studierenden darf sich aus dieser Umstellung des Curriculums keine Zeitverzögerung im Studium ergeben.
 (3) Im Falle des Abs. 1 Z 2 haben die Studierenden zusätzliche Lehrveranstaltungen im Mindestausmaß von 30 ECTS-Credits erfolgreich zu absolvieren; die Inhalte und Anforderungen dieser Lehrveranstaltungen haben die Differenz der Curricula des Diplomstudiums zum Bachelorstudium abzudecken. Die gemäß § 16 Abs. 2 Z 5 des Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, vorgesehene Höchstdauer des Studiums bleibt auch bei einem Wechsel zum Bachelorstudium aufrecht.
+
+## § 82a
+<!-- {"label":"§ 82a","id":"NOR40153478","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
+
+**Übergangsrecht zur Neuen Mittelschule für den Studienbeginn im Studienjahr 2013/14**
+§ 82a. (1) Bis zum 1. Oktober 2015 ist in § 5 Abs. 1 Z 2 der Begriff „Hauptschulen“ durch den Begriff „Neue Mittelschulen“ zu ersetzen.
+(2) Mit dem Studienjahr 2013/14 sind an Stelle von Bachelorstudien für das Lehramt für Hauptschulen nur mehr Bachelorstudien für das Lehramt für Neue Mittelschulen zu führen. Studierende des Bachelorstudiums des Lehramts für Hauptschulen haben bei Fortsetzung des Studiums ab dem Studienjahr 2013/14 dieses als Bachelorstudium für das Lehramt für Neue Mittelschulen fortzuführen.
+
+## § 82b
+<!-- {"label":"§ 82b","id":"NOR40153479","since":"2013-10-01","amended_by":"BGBl. I Nr. 124/2013"} -->
+
+**Übergangsrecht zur Abschnittsgliederung für den Studienbeginn vor dem Studienjahr 2013/14**
+§ 82b. Bachelorstudien, die vor dem 1. Oktober 2013 begonnen wurden, sind bis zu deren Auslaufen weiterhin mit einer Studienabschnittsgliederung zu führen.
 
 ## § 82d
 <!-- {"label":"§ 82d","id":"NOR40153481","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
