@@ -553,7 +553,8 @@ von Militärluftfahrt-Personalausweisen zu erlassen.
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR40151662","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
-**D. Gemeinschaftsrechtliche Bestimmungen**
+**4. Abschnitt**
+**Gemeinsame Bestimmungen**
 **Unionsrechtliche Bestimmungen**
 § 57a. (1) Soweit Bestimmungen in Bezug auf Zivilluftfahrer und sonstiges ziviles Luftfahrtpersonal in der Verordnung (EG) Nr. 216/2008 sowie in der Verordnung (EG) Nr. 2042/2003, in der Verordnung (EU) Nr. 1178/2011, in der Verordnung (EU) Nr. 805/2011 zur Festlegung detaillierter Vorschriften für Fluglotsenlizenzen und bestimmte Zeugnisse gemäß der Verordnung (EG) Nr. 216/2008, ABl. Nr. L 206 vom 11.08.2011 S. 21, und in anderen unionsrechtlichen Durchführungsverordnungen zur Verordnung (EG) Nr. 216/2008 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Die Bestimmungen über die Prüfungskommissionen gemäß § 37 Abs. 1 und 3, § 38 und § 39 sind in Bezug auf freigabeberechtigtes Personal sinngemäß anzuwenden.
 (2) Soweit für die Anwendung der unionsrechtlichen Bestimmungen gemäß Abs. 1 nationale Übergangsbestimmungen zulässig sind, sind diese vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt mit Verordnung festzulegen.
@@ -1282,14 +1283,14 @@ Im Falle von Rundflügen mit Motorluftfahrzeugen, ausgenommen mit Ultraleichtluf
 ## § 124
 <!-- {"label":"§ 124","id":"NOR40151667","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
-**B. Verhalten im Luftverkehr.**
+**2. Abschnitt**
+**Verhalten im Luftverkehr**
 | Luftverkehrsregeln |
 § 124. (1) Im Luftverkehr ist jedermann verpflichtet, mit der zur Wahrung der Ordnung und Sicherheit erforderlichen Vorsicht, Aufmerksamkeit und Rücksichtnahme vorzugehen.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf eine sichere und rasche Abwicklung des Luftverkehrs und zur Abwehr der der Allgemeinheit aus dem Luftverkehr drohenden Gefahren die in § 119 bezeichneten Aufgaben der Flugsicherung und das Verhalten im Luftverkehr, insbesondere
 - 1. die Bewegungen der Luftfahrzeuge im Luftraum und am Boden,
 - 2. die beim Flug einzuhaltenden Flughöhen sowie
-- 3. die anzuwendenden Signale und Zeichen
-durch Verordnung zu regeln. Soweit unionsrechtliche Bestimmungen über gemeinsame Luftverkehrsregeln in der Durchführungsverordnung (EU) Nr. 923/2012 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH. Die auf Grund dieser Bestimmungen zulässigen nationalen Übergangsbestimmungen und begleitenden oder ausführenden Regelungen können vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt mit Verordnung festgelegt werden.
+- 3. die anzuwendenden Signale und Zeichen durch Verordnung zu regeln. Soweit unionsrechtliche Bestimmungen über gemeinsame Luftverkehrsregeln in der Durchführungsverordnung (EU) Nr. 923/2012 festgelegt sind, sind diese in der jeweils geltenden Fassung verbindlich. Zuständige nationale Behörde im Sinne dieser Bestimmungen ist die Austro Control GmbH. Die auf Grund dieser Bestimmungen zulässigen nationalen Übergangsbestimmungen und begleitenden oder ausführenden Regelungen können vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt mit Verordnung festgelegt werden.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie hat vor der Erlassung der in Abs. 2 bezeichneten Verordnung das Einvernehmen herzustellen
 - 1. mit dem Bundesminister für Landesverteidigung und Sport, soweit es sich nicht um Bestimmungen handelt, die zur Sicherung der internationalen Zivilluftfahrt erforderlich sind,
 - 2. mit dem Bundesminister für Wissenschaft und Forschung hinsichtlich der Angelegenheiten des Flugwetterdienstes (§ 119 Abs. 2 lit. c), wenn diese mit dem sonstigen Wetterdienst im Zusammenhang stehen.
@@ -1354,7 +1355,8 @@ durch Verordnung zu regeln. Soweit unionsrechtliche Bestimmungen über gemeinsam
 ## § 131
 <!-- {"label":"§ 131","id":"NOR40151668","since":"2013-10-01","amended_by":"BGBl. I Nr. 108/2013"} -->
 
-C. Betrieb von Zivilluftfahrzeugen.
+**3. Abschnitt**
+**Betrieb von Zivilluftfahrzeugen**
 | Betriebsvorschriften |
 § 131. (1) Beim Betrieb von Zivilluftfahrzeugen sind alle jene Vorsichtsmaßregeln zu beachten, die erforderlich sind, um Gefährdungen der Sicherheit der Luftfahrt auszuschließen.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie hat unter Bedachtnahme auf die Erfordernisse der Sicherheit der Luftfahrt die zur Gewährleistung eines sicheren Betriebes der Zivilluftfahrzeuge erforderlichen Betriebsvorschriften durch Verordnung zu regeln. Soweit die Joint Aviation Authorities (JAA) oder andere internationale Einrichtungen einschlägige Normen verabschiedet haben, können diese für verbindlich erklärt werden. Diese Verordnung kann, soweit es sich als tunlich erweist, in luftfahrtüblicher Weise kundgemacht werden. Insbesondere sind zu regeln:
@@ -1950,7 +1952,7 @@ Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 
 (28) § 147 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 tritt mit 1. Juni 2008 in Kraft und ist auf danach geschlossene Verträge anzuwenden. Auf davor geschlossene Verträge sind die bisher geltenden Bestimmungen weiter anzuwenden.
 (29) (Verfassungsbestimmung) § 169 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2008 tritt mit 1. Juli 2008 in Kraft.
 (30) § 3 Abs. 1, § 4 Abs. 1, § 5 Abs. 4 und 5, § 11 Abs. 2, § 15 Abs. 3, 5 und 6, § 16 Abs. 1 und 2, § 18 Abs. 2, § 21 Abs. 2, § 24 samt Überschrift, § 24a Abs. 1, § 24b samt Überschrift, § 34 Abs. 1, 3 und 4, § 39 Abs. 1 und 2, § 56, § 57 samt Überschrift, § 57a Abs. 1, § 62 Abs. 1 und 4, § 68 Abs. 1, § 70 Abs. 4, § 71 Abs. 3, § 72 Abs. 2, § 78 Abs. 1, § 80a, § 86, § 89, § 91, § 91a Abs. 7, § 91c, § 92 Abs. 2 und 3, § 94 samt Überschrift, § 95 samt Überschrift, § 96 Abs. 1, § 96a samt Überschrift, die Überschrift zu § 99, § 99 Abs. 1 und 4, § 102 Abs. 5, § 116 Abs. 1, die §§ 119 bis 122 jeweils samt Überschriften, § 123 Abs. 1, § 125 Abs. 2, § 127 samt Überschrift, § 131 Abs. 2, 3 und 4, § 134a Abs. 8, § 136 Abs. 1, 2, 3 und 6, § 139a Abs. 2 und 3, § 141 Abs. 6, § 141a, § 145 Abs. 3, § 145a samt Überschrift, § 168 Abs. 2, § 169 Abs. 1, 5 und 6, § 171 Abs. 1 und 4, § 172a samt Überschrift und § 174a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2008, treten mit 1. Juli 2008 in Kraft.
-(31) Die gemeinschaftsrechtlichen Bestimmungen über die Einhaltung internationaler Rechnungslegungsstandards durch Flugsicherungsorganisationen sind erstmals auf jenes Geschäftsjahr der jeweiligen Flugsicherungsorganisation anzuwenden, das am oder nach dem 1. Jänner 2007 beginnt.
+(31) Die unionsrechtlichen Bestimmungen über die Einhaltung internationaler Rechnungslegungsstandards durch Flugsicherungsorganisationen sind erstmals auf jenes Geschäftsjahr der jeweiligen Flugsicherungsorganisation anzuwenden, das am oder nach dem 1. Jänner 2007 beginnt.
 (32) Alle vor dem Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 83/2008, erteilten Anerkennungen von Organisationen gemäß Art. 3 und Zertifizierungen von Flugsicherungsorganisationen gemäß Art. 7 der Flugsicherungsdienste-Verordnung bleiben, unbeschadet der Bestimmungen des § 120d Abs. 1 letzter Satz und Abs. 2 letzter Satz, unberührt.
 (33) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2008, dürfen bereits vor dem 1. Juli 2008 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 (34) § 134a, § 140d sowie § 169 Abs. 1, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
