@@ -3110,7 +3110,8 @@ nicht auf die dreijährige Verjährungsfrist des § 18a dieses Bundesgesetzes an
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
 - 1. auf Vertragsbedienstete der Entlohnungsschemata v, h, I, II, k und der Entlohnungsgruppe u1, wenn ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
 - 2. auf Vertragslehrer, soweit sich aus § 92c nicht anderes ergibt und ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
-- 3. auf Universitätslehrer gemäß Abschnitt IIa, 2. und 3. Unterabschnitt, soweit sich für bestimmte Universitätslehrer aus den §§ 49k und 49r nicht anderes ergibt,
+- 2a. auf Vertragshochschullehrpersonen, wenn ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
+- 3. auf Universitätslehrer gemäß Abschnitt IIb, 2. und 3. Unterabschnitt, soweit sich für bestimmte Universitätslehrer aus den §§ 49k und 49r nicht anderes ergibt,
 - 4. auf Universitätslehrer gemäß den Abschnitten III und IV, soweit sich aus den §§ 54f und 58c für bestimmte Universitätslehrer nicht anderes ergibt,
 - 5. auf Vertragsbedienstete, deren Dienstzeiten in einem früheren Dienstverhältnis zu einer inländischen Gebietskörperschaft für die Vorrückung angerechnet werden, wenn bei Beendigung des Dienstverhältnisses keine Abfertigung gebührte oder diese rückerstattet worden ist. Dies gilt nicht, wenn das frühere Dienstverhältnis in einer Weise beendet worden ist, durch die ein Abfertigungsanspruch erloschen ist, oder, falls Abs. 2 auf das Dienstverhältnis anzuwenden gewesen wäre, erloschen wäre.
 Die Anwendbarkeit von Bestimmungen der Abs. 1a bis 8 schließt eine Anwendung des § 35 jedenfalls aus.
