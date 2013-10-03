@@ -13,7 +13,7 @@ language_status: "official"
 # Führerscheingesetz-Durchführungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40075648","since":"2006-03-01","amended_by":"BGBl. II Nr. 66/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40156570","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
 
 **1. Abschnitt**
 **Merkmale und Eintragungen in den Führerschein**
@@ -28,10 +28,10 @@ language_status: "official"
 - 6. variable Laserbilder,
 - 7. sichtbare und transparente UV-Fluoreszenzfarbe und
 - 8. irisierender Druck.
-Die Führerscheine sind von der Österreichischen Staatsdruckerei herzustellen.
+Führerscheine dürfen nur von einem von der Bundesministerin für Verkehr, Innovation und Technologie bestimmten Dienstleister hergestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40146651","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40156571","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
 
 **Eintragungen in den Führerschein**
 § 2. (1) Der Führerschein enthält:
@@ -180,10 +180,7 @@ VERWALTUNGSANGELEGENHEITEN
 - 71. Duplikat des Führerscheins Nummer... (ECE-Symbol im Falle eines Drittlandes; zB 71.987654321.HR)
 - 72. (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
 - 73. Nur vierrädrige Kraftfahrzeuge der Klasse B1
-- 74. (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
-- 75. (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
-- 76. (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
-- 77. (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
+- 74. bis 77. (Anm.: aufgehoben durch BGBl. II Nr. 472/2012)
 - 78. Nur Fahrzeuge ohne Kupplungspedal (oder Schalthebel bei Fahrzeugen der Klasse A oder A1)
 - 79. (…) Nur Fahrzeuge, die im Rahmen der Anwendung des Artikels 13 der Richtlinie 2006/126/EG den in Klammern angegebenen Spezifikationen entsprechen
     - 79.01 Beschränkung auf zweirädrige Kraftfahrzeuge mit und ohne Beiwagen
@@ -218,8 +215,6 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
   - 114. Berechtigung zum Lenken von dreirädrigen Kraftfahrzeugen mit einer Lenkberechtigung für die Klasse B vor Vollendung des 21. Lebensjahres
   - 115. Berechtigung zum Lenken von (allen) Motorrädern mit einer Motorleistung von nicht mehr als 25 kW und einem Verhältnis von Leistung/Leergewicht von nicht mehr als 0,16kW/kg mit einer Lenkberechtigung für die Klasse A2
   - 116. Berechtigung zum Lenken von vierrädrigen Kraftfahrzeugen mit einer Eigenmasse von nicht mehr als 400 kg mit einer Lenkberechtigung für die Klasse A
-  - 117. Lenkberechtigung für die Klasse AM berechtigt zum Lenken von Motorfahrrädern
-  - 118. Lenkberechtigung für die Klasse AM berechtigt zum Lenken von vierrädrigen Leichtkraftfahrzeugen
 (5) Wird die Lenkberechtigung unter einer Auflage, Befristung oder Beschränkung erteilt, sind die Zahlencodes 01 bis 51 sowie 72 bis 79 zu verwenden.
 (6) Wird einer Person ein Führerschein ausgehändigt, in dem ein oder mehrere der in Abs. 3 oder 4 genannten Zahlencodes vermerkt sind, so ist ihr deren Bedeutung in einem Merkblatt zur Kenntnis zu bringen.
 
@@ -323,35 +318,35 @@ Bei den Codes 01, 05 und 44 sind Untercodes jedenfalls zu verwenden.
 (4) Wurde einer Person mit Wohnsitz (§ 5 Abs. 1 Z 1 FSG) in Österreich vor In-Kraft-Treten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen der ausländischen Lenkberechtigung umfasst, so kann diese Person beantragen, dass ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen des ausländischen Führerscheines umfasst, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Die Fristberechnung gemäß § 15 Abs. 3 zweiter Satz FSG ist zu beachten. Lenkberechtigungen der Klassen C(C1), CE(C1E), D(D1) und DE(D1E) sind jedoch auf fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr auf zwei Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40146663","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40156572","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
 § 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
-- 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Kroatien, Monaco, San Marino, Schweiz;
-- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Staaten von Amerika.
+- 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Monaco, San Marino, Schweiz;
+- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
 (2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk “gilt nicht in Österreich” anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40146665","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40156573","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
 
 **4. Abschnitt**
 **Lenkberechtigung für die Klasse AM**
 **Voraussetzungen für den Erwerb der Lenkberechtigung für die Klasse AM**
 § 11. (1) Eine Lenkberechtigung für die Klasse AM darf nur erteilt werden, wenn der Bewerber ausreichende Kenntnisse in folgenden Sachgebieten nachweist:
-  - 1. Vorschriften,
-  - 1.1. Bedeutung der einzelnen Verkehrszeichen für den Lenker eines Motorfahrrades,
-  - 1.2. Vorrangregeln,
-  - 1.3. ausgewählte verkehrsrechtliche Vorschriften, wie insbesondere Vertrauensgrundsatz, Verkehrsunfälle, Fahrregeln, bevorzugte Straßenbenützer, Arm- und Lichtzeichen, Verkehrsleiteinrichtungen, allgemeine Vorschriften über den Fahrzeugverkehr, besondere Vorschriften über den Verkehr mit Motorfahrrädern, Fußgängerverkehr (Fußgängerzone, Wohnstraße), Eisenbahnkreuzungen, Berechtigung zum Lenken von Kraftfahrzeugen, Sondervorschriften für Krafträder, Pflichten des Lenkers, Verwendungspflicht für Sturzhelm, Fahrdynamik einspuriger Kraftfahrzeuge;
-  - 2. Grundkenntnisse über Verhalten in konkreten Situationen, Erkennen und Vermeiden von Gefahren, Partnerkunde sowie
-  - 3. spezifische Problemkreise der Altersgruppe der 15- und 16jährigen, wie Alkohol, Drogen, Freizeitverhalten mit Fahrzeugen (Gruppenverhalten), technische Manipulation am Fahrzeug und rechtliche Folgen, Unfallrisiko und Unfallverhalten von Jugendlichen, Umweltverhalten.
+- 1. Vorschriften,
+- 1.1. Bedeutung der einzelnen Verkehrszeichen für den Lenker eines Motorfahrrades,
+- 1.2. Vorrangregeln,
+- 1.3. ausgewählte verkehrsrechtliche Vorschriften, wie insbesondere Vertrauensgrundsatz, Verkehrsunfälle, Fahrregeln, bevorzugte Straßenbenützer, Arm- und Lichtzeichen, Verkehrsleiteinrichtungen, allgemeine Vorschriften über den Fahrzeugverkehr, besondere Vorschriften über den Verkehr mit Motorfahrrädern, Fußgängerverkehr (Fußgängerzone, Wohnstraße), Eisenbahnkreuzungen, Berechtigung zum Lenken von Kraftfahrzeugen, Sondervorschriften für Krafträder, Pflichten des Lenkers, Verwendungspflicht für Sturzhelm, Fahrdynamik einspuriger Kraftfahrzeuge;
+- 2. Grundkenntnisse über Verhalten in konkreten Situationen, Erkennen und Vermeiden von Gefahren, Partnerkunde sowie
+- 3. spezifische Problemkreise der Altersgruppe der 15- und 16jährigen, wie Alkohol, Drogen, Freizeitverhalten mit Fahrzeugen (Gruppenverhalten), technische Manipulation am Fahrzeug und rechtliche Folgen, Unfallrisiko und Unfallverhalten von Jugendlichen, Umweltverhalten.
 (2) Die Kenntnisse sind im Rahmen einer Prüfung nachzuweisen. Die Prüfung hat an Hand der vom Bundesministerium für Wissenschaft und Verkehr genehmigten Prüfungsunterlagen zu erfolgen. Sie ist schriftlich oder EDV-unterstützt vorzunehmen; eine ergänzende mündliche Prüfung ist zulässig. Die Prüfung (Bewertung der schriftlichen Arbeiten, mündliche Prüfung) darf nur von einer qualifizierten Person (Abs. 4) abgenommen werden. Die Kenntnisse gelten als ausreichend, wenn 80 vH der Fragen richtig beantwortet werden; werden jedoch nur mehr als 60 vH der Fragen richtig beantwortet, so hat eine ergänzende mündliche Prüfung stattzufinden. Werden nur 60 vH der Fragen oder weniger richtig beantwortet, gelten die Kenntnisse nicht als ausreichend. Eine Wiederholung der Prüfung darf frühestens in zwei Wochen erfolgen.
 (3) Die Prüfung ist in Räumlichkeiten abzunehmen, die einen ordnungsgemäßen und störungsfreien Prüfungsablauf gewährleisten.
 (4) Die Prüfung dürfen nur abnehmen:
-  - 1. Sachverständige gemäß § 34a FSG,
-  - 2. Besitzer einer Fahrschullehrerberechtigung,
-  - 3. Lehrer, die das einwöchige Seminar für die unverbindliche Übung bzw. für den Schulversuch „Vorbereitung auf die motorisierte Teilnahme am Straßenverkehr in der 9. Schulstufe“ erfolgreich absolviert haben und den entsprechenden Unterricht erteilen,
-  - 4. Personen mit mindestens dreijähriger Erfahrung in der Verkehrssicherheitsarbeit oder Jugendarbeit, die in den Bereichen Rechtskunde, Sicherheits- und Gefahrenlehre und psychologische Situationen des Jugendlichen besonders unterwiesen worden sind, wenn sie bei einer in § 12 genannten Institution tätig sind oder
-  - 5. Organe der Straßenaufsicht, insbesondere der Bundessicherheitswache und der Bundesgendarmerie, mit besonderen Erfahrungen bei der Vollziehung verkehrsrechtlicher Vorschriften sowie in der Verkehrssicherheitsarbeit oder Jugendarbeit.
+- 1. Sachverständige gemäß § 34a FSG,
+- 2. Besitzer einer Fahrschullehrerberechtigung,
+- 3. Lehrer, die das einwöchige Seminar für die unverbindliche Übung bzw. für den Schulversuch „Vorbereitung auf die motorisierte Teilnahme am Straßenverkehr in der 9. Schulstufe“ erfolgreich absolviert haben und den entsprechenden Unterricht erteilen,
+- 4. Personen mit mindestens dreijähriger Erfahrung in der Verkehrssicherheitsarbeit oder Jugendarbeit, die in den Bereichen Rechtskunde, Sicherheits- und Gefahrenlehre und psychologische Situationen des Jugendlichen besonders unterwiesen worden sind, wenn sie bei einer zur Abnahme der Prüfung befugten Stelle tätig sind oder
+- 5. Organe der Straßenaufsicht, insbesondere der Bundessicherheitswache und der Bundesgendarmerie, mit besonderen Erfahrungen bei der Vollziehung verkehrsrechtlicher Vorschriften sowie in der Verkehrssicherheitsarbeit oder Jugendarbeit.
 (5) Die ausbildende Stelle hat die Aufzeichnungen über die Ausbildung und Prüfung von Bewerbern um eine Lenkberechtigung für die Klasse AM drei Jahre lang aufzubewahren und auf Verlangen der Behörde zur Einsichtnahme vorzulegen.
 
 ## § 13a
@@ -508,7 +503,7 @@ Für die Gruppengröße und die zur Durchführung berechtigten Personen gelten d
 | 2. | von der jeweiligen durchführenden Stelle für den jeweiligen Instruktor für die Überprüfung des Vorliegens der persönlichen Voraussetzungen bei einem Instruktor gemäß § 13b Abs. 4 ... | 80 €. |
 
 ## § 13e
-<!-- {"label":"§ 13e","id":"NOR40109661","since":"2009-09-01","amended_by":"BGBl. II Nr. 274/2009"} -->
+<!-- {"label":"§ 13e","id":"NOR40156574","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
 
 **6. Abschnitt**
 **Besondere Maßnahmen des Vormerksystems**
@@ -522,7 +517,7 @@ Für die Gruppengröße und die zur Durchführung berechtigten Personen gelten d
 - 5. Auswirkungen der Überladung auf die Achse,
 - 6. Fahrzeugstabilität und
 - 7. Schwerpunkt des Fahrzeuges.
-Der praktische Teil hat mindestens zwei Unterrichtseinheiten zu umfassen und hat praktische Übungen am Fahrzeug selbst zu enthalten. Insbesondere ist der Unterschied zwischen kraftschlüssiger und formschlüssiger Ladungssicherung sowie die ordnungsgemäße Sicherung unterschiedlicher Ladegüter mit den am besten geeigneten Ladungssicherungsmitteln zu vermitteln. Eine Unterrichtseinheit beträgt 50 Minuten. Vorträge oder Seminare über geeignete Ladungssicherung sind in Gruppen von zumindest drei und höchstens fünfzehn Teilnehmern durchzuführen.
+Der praktische Teil hat mindestens zwei Unterrichtseinheiten zu umfassen und hat praktische Übungen am Fahrzeug selbst zu enthalten. Insbesondere ist der Unterschied zwischen kraftschlüssiger und formschlüssiger Ladungssicherung sowie die ordnungsgemäße Sicherung unterschiedlicher Ladegüter mit den am besten geeigneten Ladungssicherungsmitteln zu vermitteln. Eine Unterrichtseinheit beträgt 50 Minuten. Sofern Vorträge oder Seminare über geeignete Ladungssicherung in Gruppen abgehalten werden, dürfen diese nicht mehr als fünfzehn Teilnehmer umfassen.
 (3) Zur Durchführung der Vorträge oder Seminare über geeignete Ladungssicherung sind berechtigt:
 - 1. Fahrschulen,
 - 2. der Fachverband der Fahrschulen,
@@ -537,7 +532,7 @@ Diese Stellen haben über geeignete Vortragende, geeignete Kursräume und entspr
 - 4. Recht,
 - 5. Behandlung typischer Einwände,
 - 6. Sicherungstechnik im Fahrzeug.
-Der praktische Teil hat zwei Unterrichtseinheiten zu umfassen und hat die richtige Eigensicherung, die Sicherung von Kindern im Fahrzeug sowie Hinweise auf typische Montage- und Sicherungsfehler zu enthalten. Eine Unterrichtseinheit beträgt 50 Minuten. Kurse über geeignete Maßnahmen zur Kindersicherung sind in Gruppen von zumindest vier und höchstens zwölf Teilnehmern durchzuführen.
+Der praktische Teil hat zwei Unterrichtseinheiten zu umfassen und hat die richtige Eigensicherung, die Sicherung von Kindern im Fahrzeug sowie Hinweise auf typische Montage- und Sicherungsfehler zu enthalten. Eine Unterrichtseinheit beträgt 50 Minuten. Sofern Kurse über geeignete Maßnahmen zur Kindersicherung in Gruppen abgehalten werden, dürfen diese nicht mehr als zwölf Teilnehmer umfassen.
 (5) Zur Durchführung der Kurse über geeignete Maßnahmen zur Kindersicherung sind berechtigt:
 - 1. Fahrschulen,
 - 2. der Fachverband der Fahrschulen,
@@ -593,7 +588,7 @@ Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoach
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40146670","since":"2012-12-22","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"§ 16","id":"NOR40156575","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
 
 **VIII. Abschnitt**
 **Inkrafttreten**
@@ -609,6 +604,7 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 (7) § 2 Abs. 4, § 13a Abs. 1, 2, 2a und 3 in der Fassung BGBl. II Nr. 325/2008 treten mit 1. November 2008 in Kraft.
 (8) § 13e Abs. 4 und 5, § 13f Abs. 1 und die §§ 14 und 15 in der Fassung BGBl. II Nr. 274/2009 treten mit 1. September 2009 in Kraft.
 (9) § 2 Abs. 1, 3 und 4, § 3 Abs. 2, 3 und 5, § 4, § 6 Abs. 1, § 6a, § 8 Abs. 1 und 4, die Überschrift des IV. Abschnittes, § 11 Abs. 1, 4 und 5, § 13a Abs. 3a, § 13b Abs. 3, die Überschrift des § 13c, § 13c Abs. 1, 2, 5 und 6 und die Anlagen 1 bis 3 treten mit 19. Jänner 2013 in Kraft. § 8 Abs. 2 und 3, § 10, § 12 und § 13 sowie Anlage 4 treten mit 19. Jänner 2013 außer Kraft.
+(10) Anlage 1 in der Fassung BGBl. II Nr. 290/2013 tritt mit 1. November 2013 in Kraft. Führerscheine nach dem Muster der bisherigen Rechtslage dürfen bis 1. März 2014 ausgegeben (versendet) werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40146671","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
