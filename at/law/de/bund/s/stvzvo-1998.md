@@ -33,16 +33,21 @@ language_status: "official"
 (3) Das verwendete Farbmaterial muß lichtecht und entsprechend dauerhaft sein. Der Farbton darf sich nach dem Aufbringen des Farbmaterials auf das Straßenverkehrszeichen nur in einem solchen Ausmaß ändern, daß er immer noch innerhalb der in Anlage 1 Tabelle 1 angegebenen Farbbereiche liegt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12158710","since":"1998-08-01"} -->
+<!-- {"label":"§ 4","id":"NOR40156578","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
 
 **Rückstrahlwirkung**
-§ 4. (1) Die Bauart der zu verwendenden Reflexstoffe (Folien) muß entweder dem Typ 1 oder dem Typ 2 entsprechen.
+§ 4. (1) Die zu verwendenden Reflexstoffe (retroreflektierende Folien) müssen entweder dem Typ 1, dem Typ 2 oder dem Typ 3 entsprechen.
 - a) Typ 1: Der Reflexstoff besteht aus einem Lichtbündelsystem, das einfallendes Licht in gebündelter Form zurücksendet (retroreflektierende Folie).
-- b) Typ 2: Der Reflexstoff entspricht dem Typ 1 mit der Maßgabe, daß er eine intensivere Lichtbündelung aufweist (hochreflektierende Folie).
+- b) Typ 2: Der Reflexstoff besteht aus einem Lichtbündelsystem, der eine höhere Retroreflexion als Typ 1 aufweist.
+- c) Typ 3: Der Reflexstoff besteht aus einem Lichtbündelsystem, der eine höhere Retroreflexion als Typ 2 aufweist.
 (2) Die Reflexstoffe müssen mit Kennzeichnungssymbolen versehen sein, die derart im reflektierenden Material eingebracht sind, daß ihre Erkennbarkeit weder durch chemische noch physikalische Einwirkungen beeinträchtigt werden kann, ohne daß zugleich die Folien zerstört werden. Aus den Kennzeichnungssymbolen muß der Name des Folienherstellers ermittelbar sein. Zusätzlich ist das Straßenverkehrszeichen auf der Rückseite mit dem Namen des Herstellers und dem Auslieferungsjahr des Straßenverkehrszeichens sichtbar und dauerhaft in einer Größe von höchstens 30 mm x 80 mm zu kennzeichnen. Die Anbringung eines Gütezeichens auf der Rückseite des Straßenverkehrszeichens ist in einer Größe von höchstens 20 mm x 40 mm zulässig.
-(3) Die Reflexstoffe haben weiters den in den folgenden Absätzen in Verbindung mit Anlage 2 festgelegten Mindestwerten für den spezifischen Rückstrahlwert R` zu entsprechen. Diese Mindestwerte gelten jeweils für Folien der entsprechenden Bauart im Neuzustand bei Anleuchtung mit der Normallichtart A für die angegebenen Anleuchtungswinkel β und Beobachtungswinkel α sowie für die festgelegten Meßgeometrien. Die Retroreflexion der Folien der Bauarten Typ 1 und Typ 2 muß rotationssymmetrisch sein.
-(4) Der Rückstrahlwert darf sich bei Folien vom Typ 1 während eines Zeitraumes von sieben Jahren nicht um mehr als 50% und bei Folien vom Typ 2 nicht um mehr als 20% während eines Zeitraumes von zehn Jahren gegenüber den Mindestrückstrahlwerten im Neuzustand vermindern. Diese Bedingungen gelten für einen Beobachtungswinkel von 0,33° und einen Anleuchtungswinkel von 5° für dauernd angebrachte Straßenverkehrszeichen bei üblicher Beanspruchung.
-(5) Für Straßenverkehrszeichen gemäß § 50 Z 6a bis d, 11, 11a und 12, § 52 lit. a Z 2, 4a, 4c, lit. b Z 15, 23 und 24 sowie § 53 Z 2a, 2b, 8a und 8c StVO 1960 sind, sofern sie nicht beleuchtet oder als optische oder elektronische Anzeigevorrichtungen ausgeführt sind, Reflexstoffe der Bauart Typ 2 zu verwenden. Dies gilt sinngemäß für Straßenverkehrszeichen, die als Überkopfwegweiser ausgeführt sind.
+(3) Die Reflexstoffe haben weiters den in den folgenden Absätzen in Verbindung mit Anlage 2 festgelegten Mindestwerten für den spezifischen Rückstrahlwert R` zu entsprechen. Diese Mindestwerte gelten jeweils für Folien des entsprechenden Typs im Neuzustand bei Anleuchtung mit der Normallichtart A für die angegebenen Anleuchtungswinkel
+/Dokumente/Bundesnormen/NOR40156578/image001.png
+und Beobachtungswinkel
+/Dokumente/Bundesnormen/NOR40156578/image002.png
+sowie für die festgelegten Meßgeometrien.
+(4) Der Rückstrahlwert darf sich bei Folien vom Typ 1 während eines Zeitraumes von sieben Jahren nicht um mehr als 50%, bei Folien vom Typ 2 während eines Zeitraumes von zehn Jahren nicht um mehr als 20% und bei Folien vom Typ 3 während eines Zeitraumes von zwölf Jahren nicht um mehr als 20% gegenüber den Mindestrückstrahlwerten im Neuzustand vermindern. Diese Bedingungen gelten für einen Beobachtungswinkel von 0,33° und einen Anleuchtungswinkel von 5° für dauernd angebrachte Straßenverkehrszeichen bei üblicher Beanspruchung.
+(5) Für Straßenverkehrszeichen gemäß § 50 Z 6a bis d, 11, 11a und 12, § 52 lit. a Z 2, 4a, 4c, lit. b Z 15, 23 und 24 sowie § 53 Z 2a, 2b, 2c, 8a und 8c StVO 1960 sind, sofern sie nicht beleuchtet oder als optische oder elektronische Anzeigevorrichtungen ausgeführt sind, Reflexstoffe vom Typ 2 oder Typ 3 zu verwenden. Dies gilt sinngemäß für Straßenverkehrszeichen, die als Überkopfwegweiser ausgeführt sind.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12158711","since":"1998-08-01"} -->
@@ -70,18 +75,19 @@ language_status: "official"
 § 7. Die Straßenverkehrszeichen sind in ihrer bildlichen Darstellung verhältnismäßig entsprechend den in Anlage 4, 5, 6 und 7 angeführten Abbildungen auszuführen. Das Anbringen eines bis zu 10 mm breiten weißen oder grauen Außenrandes ist zulässig, sofern nicht schon nach der Abbildung eine andere Umrandung des Straßenverkehrszeichens vorgesehen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12158714","since":"1998-08-01"} -->
+<!-- {"label":"§ 8","id":"NOR40156579","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
 
 **Schriftzeichen**
-§ 8. Für Aufschriften auf Straßenverkehrszeichen sind Schriftzeichen nach der Anlage 8 zu verwenden. Eine geringe Vergrößerung oder Verkleinerung der Strichstärke, der Buchstabenbreite oder -höhe sowie des Buchstabenabstandes ist zulässig, sofern der optische Eindruck des Schriftbildes oder die Lesbarkeit dies erfordern.
+§ 8. Für Aufschriften auf Straßenverkehrszeichen sind Schriftzeichen nach der Anlage 8 zu verwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12158715","since":"1998-08-01"} -->
+<!-- {"label":"§ 9","id":"NOR40156580","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
 
 **Übergangsbestimmungen**
 § 9. (1) Die im Zeitpunkt des Inkrafttretens dieser Verordnung angebrachten Straßenverkehrszeichen, deren Ausführung zwar nicht den Bestimmungen dieser Verordnung, hingegen aber den Bestimmungen der Straßenverkehrszeichenverordnung 1966, BGBl. Nr. 83, in der Fassung BGBl. Nr. 703/1976 entspricht, sind erst bei ihrer Erneuerung, spätestens jedoch bis 31. Dezember 2005 durch Straßenverkehrszeichen, die dieser Verordnung entsprechen, zu ersetzen.
 (2) Straßenverkehrszeichen, die der Straßenverkehrszeichenverordnung 1966, BGBl. Nr. 83, in der Fassung BGBl. Nr. 703/1976 entsprechen, können bis zum 31. Dezember 1997 angebracht werden und sind erst bei ihrer Erneuerung, spätestens jedoch bis 31. Dezember 2005 durch Straßenverkehrszeichen, die dieser Verordnung entsprechen, zu ersetzen.
-(3) Straßenverkehrszeichen, deren Ausführung den Bestimmungen der Straßenverkehrszeichenverordnung 1995 - StVZVO 1995, BGBl. Nr. 770/1995, entspricht, gelten als dieser Verordnung entsprechend.
+(3) Straßenverkehrszeichen, deren Ausführung den Bestimmungen der Straßenverkehrszeichenverordnung 1995 – StVZVO 1995, BGBl. Nr. 770/1995, entspricht, gelten als dieser Verordnung entsprechend.
+(4) Straßenverkehrszeichen, deren Ausführung den Bestimmungen der Straßenverkehrszeichenverordnung 1998, BGBl II Nr. 238/1998, entsprechen, können bis zum 31. Dezember 2014 angebracht werden; bereits angebrachte Straßenverkehrszeichen sind erst bei ihrer Erneuerung durch Straßenverkehrszeichen, die dieser Verordnung in der Fassung des BGBl. II Nr. 292/2013 entsprechen, zu ersetzen. Straßenverkehrszeichen, die vorübergehend angebracht werden, insbesondere im Zuge von Baustellen, und deren Ausführung den Bestimmungen der Straßenverkehrszeichenverordnung 1998, BGBl II Nr. 238/1998, entspricht, dürfen weiterhin angebracht werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12158716","since":"1998-08-01"} -->
@@ -89,62 +95,79 @@ language_status: "official"
 **Inkrafttreten**
 § 10. Diese Verordnung tritt mit 1. August 1998 in Kraft. Mit Inkrafttreten dieser Verordnung tritt die Straßenverkehrszeichenverordnung 1995 – StVZVO 1995, BGBl. Nr. 770/1995, außer Kraft.
 
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12158717","since":"1998-08-01"} -->
+## § 11
+<!-- {"label":"§ 11","id":"NOR40156581","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
 
-| Anlage 1 |
-| Farbbereiche grafisch dargestellt |
-/Dokumente/Bundesnormen/NOR12158717/image001.png
-**Tabelle 1**
-**Farbbereiche und Leuchtdichtefaktoren für den Gebrauchszustand**
-| Farbe | 1 | 2 | 3 | 4 | Leuchtdichtefaktoren |
+**Notifizierungen**
+§ 11. Die Verordnung in der Fassung des BGBl. II Nr. 292/2013 wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welches das Verfahren nach der Richtlinie 83/189/EWG kodifiziert, unter der Notifikationsnummer 2013/170/A notifiziert.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40156584","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
+
+**(Anm.: Anlage 1)**
+**Farbwertdiagramm für den 2°-Normalbeobachter**
+/Dokumente/Bundesnormen/NOR40156584/image001.jpg
+| Tabelle 1 |
+| Farbbereiche und Leuchtdichtefaktoren für den Gebrauchszustand |
+| Farbe | Typ | 1 | 2 | 3 | 4 | Leuchtdichtefaktoren |
 | retroreflektierend | nicht retroreflektierend |
-| x | y | x | y | x | y | x | y | Typ 1 | Typ2 |
-| Weiß | 0,355 | 0,355 | 0,305 | 0,305 | 0,285 | 0,325 | 0,335 | 0,375 | =0,35 | =0,27 | =0,75 |
-| Gelb | 0,545 | 0,454 | 0,487 | 0,423 | 0,427 | 0,483 | 0,465 | 0,534 | =0,27 | =0,16 | =0,45 |
-| Rot | 0,670 | 0,236 | 0,735 | 0,265 | 0,655 | 0,345 | 0,569 | 0,341 | =0,05 | =0,03 | =0,07 |
-| Blau | 0,078 | 0,171 | 0,150 | 0,220 | 0,210 | 0,160 | 0,137 | 0,038 | =0,01 | =0,01 | =0,05 |
-| Grün | 0,313 | 0,682 | 0,248 | 0,409 | 0,177 | 0,362 | 0,026 | 0,399 | =0,04 | =0,03 | =0,1 |
-| Grau | 0,350 | 0,360 | 0,300 | 0,310 | 0,285 | 0,325 | 0,335 | 0,375 | 0,12=b=0,18 | 0,16–0,29 |
-**Tabelle 2**
-**Farbbereiche und Leuchtdichtefaktoren für den Neuzustand**
-| Farbe | 1 | 2 | 3 | 4 | Leuchtdichtefaktoren |
+| x | y | x | y | x | y | x | y | Typ 1 | Typ 2 | Typ 3 |
+| Weiß | 1, 2, 3 | 0,355 | 0,355 | 0,305 | 0,305 | 0,285 | 0,325 | 0,335 | 0,375 | =0,35 | =0,27 | =0,40 | =0,75 |
+| Gelb | 1, 2, 3 | 0,545 | 0,454 | 0,487 | 0,423 | 0,427 | 0,483 | 0,465 | 0,534 | =0,27 | =0,16 | =0,24 | =0,45 |
+| Rot | 1, 2, 3 | 0,735 | 0,265 | 0,674 | 0,236 | 0,569 | 0,341 | 0,655 | 0,345 | =0,05 | =0,03 | =0,03 | =0,07 |
+| Blau | 1, 2, 3 | 0,078 | 0,171 | 0,150 | 0,220 | 0,210 | 0,160 | 0,137 | 0,038 | =0,01 | =0,01 | =0,01 | =0,05 |
+| Grün | 1, 2, 3 | 0,007 | 0,703 | 0,248 | 0,409 | 0,177 | 0,362 | 0,026 | 0,399 | =0,04 | =0,03 | =0,03 | =0,10 |
+| Grau | 1, 2 | 0,350 | 0,360 | 0,300 | 0,310 | 0,285 | 0,325 | 0,335 | 0,375 | 0,12 – 0,18 | 0,16 – 0,29 |
+| Orange | 1,2 | 0,610 | 0,390 | 0,535 | 0,375 | 0,506 | 0,404 | 0,570 | 0,429 | =0,17 | =0,14 | =0,20 |
+| 3 | 0,631 | 0,369 | 0,560 | 0,360 | 0,506 | 0,404 | 0,570 | 0,429 | =0,14 |
+| Braun | 1, 2, 3 | 0,455 | 0,397 | 0,523 | 0,429 | 0,479 | 0,373 | 0,558 | 0,394 | 0,03 – 0,09 | 0,04 – 0,15 |
+| Tabelle 2 |
+| Farbbereiche und Leuchtdichtefaktoren für den Neuzustand |
+| Farbe | Typ | 1 | 2 | 3 | 4 | Leuchtdichtefaktoren |
 | retroreflektierend | nicht retroreflektierend |
-| x | y | x | y | x | y | x | y | Typ 1 | Typ2 |
-| Weiß | 0,305 | 0,315 | 0,335 | 0,345 | 0,325 | 0,355 | 0,295 | 0,325 | =0,35 | =0,27 | =0,75 |
-| Gelb | 0,494 | 0,505 | 0,470 | 0,480 | 0,513 | 0,437 | 0,545 | 0,454 | =0,27 | =0,16 | =0,45 |
-| Rot | 0,700 | 0,250 | 0,610 | 0,340 | 0,655 | 0,345 | 0,735 | 0,265 | =0,05 | =0,03 | =0,07 |
-| Blau | 0,130 | 0,090 | 0,160 | 0,090 | 0,160 | 0,160 | 0,130 | 0,160 | =0,01 | =0,01 | =0,05 |
-| Grün | 0,110 | 0,415 | 0,110 | 0,580 | 0,230 | 0,580 | 0,230 | 0,415 | =0,01 | =0,03 | =0,1 |
-| Orange | 0,610 | 0,390 | 0,535 | 0,375 | 0,506 | 0,404 | 0,570 | 0,429 | =0,17 | =0,14 | =0,2 |
-| Braun | 0,455 | 0,397 | 0,523 | 0,429 | 0,558 | 0,394 | 0,479 | 0,373 | 0,03=b=0,09 | 0,04–0,15 |
+| x | y | x | y | x | y | x | y | Typ 1 | Typ 2 | Typ 3 |
+| Weiß | 1, 2, 3 | 0,305 | 0,315 | 0,335 | 0,345 | 0,325 | 0,355 | 0,295 | 0,325 | =0,35 | =0,27 | =0,40 | =0,75 |
+| Gelb | 1, 2, 3 | 0,494 | 0,505 | 0,470 | 0,480 | 0,513 | 0,437 | 0,545 | 0,454 | =0,27 | =0,16 | =0,24 | =0,45 |
+| Rot | 1, 2, 3 | 0,735 | 0,265 | 0,700 | 0,250 | 0,610 | 0,340 | 0,660 | 0,340 | =0,05 | =0,03 | =0,03 | =0,07 |
+| Blau | 1, 2, 3 | 0,130 | 0,090 | 0,160 | 0,090 | 0,160 | 0,140 | 0,130 | 0,140 | =0,01 | =0,01 | =0,01 | =0,05 |
+| Grün | 1, 2, 3 | 0,110 | 0,415 | 0,170 | 0,415 | 0,170 | 0,500 | 0,110 | 0,500 | =0,04 | =0,03 | =0,03 | =0,10 |
+| Orange | 1, 2 | 0,610 | 0,390 | 0,535 | 0,375 | 0,506 | 0,404 | 0,570 | 0,429 | =0,17 | =0,14 | =0,20 |
+| 3 | 0,631 | 0,369 | 0,560 | 0,360 | 0,506 | 0,404 | 0,570 | 0,429 | =0,14 |
+| Braun | 1, 2, 3 | 0,455 | 0,397 | 0,523 | 0,429 | 0,479 | 0,373 | 0,558 | 0,394 | 0,03 – 0,09 | 0,04 – 0,15 |
+| Grau | 1, 2 | 0,305 | 0,315 | 0,335 | 0,345 | 0,325 | 0,355 | 0,295 | 0,325 | 0,12 – 0,18 | 0,16 – 0,29 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12158718","since":"1998-08-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40156585","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
 
-**Anlage 2**
-**Mindestrückstrahlwerte R` in cd lx-1 m-2**
-| Aufsichtsfarbe | α=0,2° | 0,33° | 2° |
-| β=5° | 30° | 40° | 5° | 30° | 40° | 5° | 30° | 40° |
-| Rot | Typ 1 | 14,5 | 6 | 2 | 10 | 4 | 1,8 | 1 | 0,5 | 0,5 |
-| Typ 2 | 45 | 25 | 15 | 25 | 14 | 13 | 1 | 0,4 | 0,3 |
-| Orange | Typ 1 | 25 | 10 | 2,2 | 20 | 8 | 2,2 | 1,2 | 0,5 | 0,1 |
-| Typ 2 | 100 | 60 | 29 | 65 | 40 | 20 | 1,5 | 1 | 1 |
-| Braun | Typ 1 | 1 | 0,3 | 0,1 | 0,6 | 0,2 | 0,1 | 0,1 | 0,1 | 0,1 |
-| Typ 2 | 12 | 8,5 | 5 | 8 | 5 | 3 | 0,2 | 0,1 | 0,1 |
-| Gelb | Typ 1 | 50 | 22 | 7 | 35 | 16 | 6 | 3 | 1,5 | 1 |
-| Typ 2 | 170 | 100 | 70 | 120 | 70 | 60 | 3 | 1,5 | 1 |
-| Grün | Typ 1 | 9 | 3,5 | 1,5 | 7 | 3 | 1,2 | 0,5 | 0,3 | 0,2 |
-| Typ 2 | 45 | 25 | 12 | 21 | 12 | 11 | 0,5 | 0,3 | 0,2 |
-| Blau | Typ 1 | 4 | 1,7 | 0,5 | 2 | 1 | 0,1 | 0,1 | 0,1 | 0,1 |
-| Typ 2 | 20 | 11 | 8 | 14 | 8 | 7 | 0,2 | 0,1 | 0,1 |
-| Weiß | Typ 1 | 70 | 30 | 10 | 50 | 24 | 9 | 5 | 2,5 | 1,5 |
-| Typ 2 | 250 | 150 | 110 | 180 | 100 | 95 | 5 | 2,5 | 1,5 |
-| Grau | Typ 1 | 42 | 18 | 6 | 30 | 14,4 | 5,4 | 3 | 1,5 | 0,9 |
-| Typ 2 | 125 | 75 | 55 | 90 | 50 | 47 | 2,5 | 1,2 | 0,7 |
+| Mindestrückstrahlwerte R' in cd lx-1 m-2 | Anlage 2 |
+| Aufsichtsfarbe | α=0,2° | 0,33° | 1° | 1,5° | 2° |
+| β=5° | 30° | 40° | 5° | 20° | 30° | 40° | 5° | 20° | 30° | 40° | 5° | 20° | 30° | 40° | 5° | 30° | 40° |
+| Rot | Typ 1 | 14,5 | 6 | 2 | 10 | - | 4 | 1,8 | - | - | - | - | - | - | - | - | 1 | 0,5 | 0,5 |
+| Typ 2 | 45 | 25 | 15 | 25 | - | 14 | 13 | - | - | - | - | - | - | - | - | 1 | 0,4 | 0,3 |
+| Typ 3 | - | - | - | 60 | 48 | 33 | 6 | 7 | 6 | 4 | 1 | 3 | 2,5 | 2 | # | - | - | - |
+| Orange | Typ 1 | 25 | 10 | 2,2 | 20 | - | 8 | 2,2 | - | - | - | - | - | - | - | - | 1,2 | 0,5 | # |
+| Typ 2 | 100 | 60 | 29 | 65 | - | 40 | 20 | - | - | - | - | - | - | - | - | 1,5 | 1 | # |
+| Typ 3 | - | - | - | 150 | 120 | 83 | 15 | 18 | 15 | 10 | 2 | 7,5 | 6,5 | 4,5 | 1 | - | - | - |
+| Braun | Typ 1 | 1 | 0,3 | # | 0,6 | - | 0,2 | # | - | - | - | - | - | - | - | - | # | # | # |
+| Typ 2 | 12 | 8,5 | 5 | 8 | - | 5 | 3 | - | - | - | - | - | - | - | - | 0,2 | # | # |
+| Gelb | Typ 1 | 50 | 22 | 7 | 35 | - | 16 | 6 | - | - | - | - | - | - | - | - | 3 | 1,5 | 1 |
+| Typ 2 | 170 | 100 | 70 | 120 | - | 70 | 60 | - | - | - | - | - | - | - | - | 3 | 1,5 | 1 |
+| Typ 3 | - | - | - | 195 | 155 | 110 | 20 | 23 | 20 | 13 | 2 | 10 | 8 | 6 | 1 | - | - | - |
+| Grün | Typ 1 | 9 | 3,5 | 1,5 | 7 | - | 3 | 1,2 | - | - | - | - | - | - | - | - | 0,5 | 0,3 | 0,2 |
+| Typ 2 | 45 | 25 | 12 | 21 | - | 12 | 11 | - | - | - | - | - | - | - | - | 0,5 | 0,3 | 0,2 |
+| Typ 3 | - | - | - | 30 | 24 | 17 | 3 | 3,5 | 3 | 2 | # | 1,5 | 1 | # | # | - | - | - |
+| Blau | Typ 1 | 4 | 1,7 | 0,5 | 2 | - | 1 | # | - | - | - | - | - | - | - | - | # | # | # |
+| Typ 2 | 20 | 11 | 8 | 14 | - | 8 | 7 | - | - | - | - | - | - | - | - | 0,2 | # | # |
+| Typ 3 | - | - | - | 19 | 16 | 11 | 2 | 2,5 | 2 | 1,5 | # | 1 | # | # | # | - | - | - |
+| Weiß | Typ 1 | 70 | 30 | 10 | 50 | - | 24 | 9 | - | - | - | - | - | - | - | - | 5 | 2,5 | 1,5 |
+| Typ 2 | 250 | 150 | 110 | 180 | - | 100 | 95 | - | - | - | - | - | - | - | - | 5 | 2,5 | 1,5 |
+| Typ 3 | - | - | - | 300 | 240 | 165 | 30 | 35 | 30 | 20 | 3,5 | 15 | 13 | 9 | 1,5 | - | - | - |
+| Grau | Typ 1 | 42 | 18 | 6 | 30 | - | 14,4 | 5,4 | - | - | - | - | - | - | - | - | 3 | 1,5 | 0,9 |
+| Typ 2 | 125 | 75 | 55 | 90 | - | 50 | 47 | - | - | - | - | - | - | - | - | 2,5 | 1,2 | 0,7 |
+| # bedeutet Werte über Null, aber nicht anwendbar |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12158719","since":"1998-08-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40156588","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
 
 | Anlage 3 |
 | Abmessungen der Straßenverkehrszeichen |
@@ -168,6 +191,7 @@ language_status: "official"
 | Breite von schwarzen Schrägbalken Z 11b | 115 mm | 90 mm | 65 mm | 45 mm |
 | Z 11a, 11b, 13d | 960 × 1 200 mm | 630 × 960 mm | 470 × 630 mm |
 | Z 13e | 960 × 960 mm | 630 × 630 mm | 470 × 470 mm |
+| Z 15a | 1500 x 2500 mm | 1000 x 1500 mm | 630 x 960 mm |
 | Vorrangzeichen |
 | Z 23 |
 | Seitenlänge | 1 500 mm | 1 000 mm | 700 mm |
@@ -180,153 +204,222 @@ language_status: "official"
 | Z 25a u. 25b |
 | Seitenlänge | 960 mm | 630 mm | 470 mm |
 | Breite des schwarzen Schrägbalkens bei Z 25b | 180 mm | 130 mm | 90 mm |
+| Großformat | Mittel 1 | Mittel 2 | Kleinformat |
 | Hinweiszeichen |
 | a) Alle Zeichen mit Ausnahme der unter lit. b gesondert angeführten Zeichen |
-| Quadratische Form |
-| (Seitenlänge) | 960 mm | 630 mm | 470 mm |
-| Rechteckige Form |
-| (Seitenlänge) | 960 × 1 200 mm | 630 × 960 mm | 470 × 630 mm |
+| Quadratische Form (Seitenlänge) | 960 mm | 630 mm | 470 mm |
+| Rechteckige Form (Seitenlänge) | 960 x 1200 mm | 630 x 960 mm | 470 x 630 mm |
 | b) Die nachstehend angeführten Hinweiszeichen sind in den jeweils angegebenen Abmessungen auszuführen |
-| Z 8a, 8b, 8c und 8d | 960 × 1 200 mm |
+| Z 1b | 1000 x 1500 mm 1500 x 2000 mm | 960 x 1200 mm | 630 x 960 mm | 470 x 630 mm |
+| Z 1c | 1000 x 1500 mm | 630 x 960 mm |
+| Z 8a, 8b, 8c und 8d | 960 x 1 200 mm |
 | Breite des roten Schrägbalkens bei Z 8b und 8d | 130 mm |
-| Z 9a, 9b, 9c und 9d | 960 × 1 200 mm | 630 × 960 mm | 470 × 630 mm |
+| Z 9a, 9b, 9c und 9d | 960 x 1200 mm | 630 x 960 mm | 470 x 630 mm |
 | Breite des roten Schrägbalkens bei Z 9b und 9d | 130 mm | 90 mm | 70 mm |
-| Z 10 | 960 × 310 mm |
-| Z 10a (ohne Spitze) | 110 × 330 mm |
-| Z 12 | 70 × 150 mm |
+| Z 9e | mm | 960 x 1200 mm | 630 x 960 mm |
+| Z 10 | 960 x 310 mm |
+| Z 10a (ohne Spitze) | 110 x 330 mm |
+| Z 12 | 70 x 150 mm |
 | Überkopfwegweiser |
-| Höhe | 2 500 mm |
-| 2 000 mm |
-| 1 600 mm |
+| Höhe |
+| 1500 mm |
+| 2000 mm |
+| 2500 mm |
+| 3000 mm |
+| 3500 mm |
 | Vorwegweiser und Wegweiser |
-| Z 13a Vorwegweiser | 1 500 × 1 000 mm |
-| 2 000 × 1 000 mm |
-| 1 500 × 1 500 mm |
-| 2 000 × 1 500 mm |
-| 2 500 × 1 600 mm |
-| 2 000 × 2 500 mm |
-| 2 500 × 2 500 mm |
-| 3 500 × 2 500 mm |
-| 3 500 × 3 500 mm |
-| Z 13b Wegweiser ohne Straßennummer | 1 150 × 310 mm |
-| 1 740 × 460 mm |
-| 2 300 × 620 mm |
-| Wegweiser mit Straßennummer | 1 460 × 310 mm |
-| 2 200 × 460 mm |
-| 2 920 × 620 mm |
-| Z 13c, 13d Wegweiser | 1 150 × 310 mm |
-| 1 740 × 460 mm |
-| 2 300 × 620 mm |
-| Z 14a Vorwegweiser | 2 500 × 1 600 mm |
-| 2 500 × 2 500 mm |
-| 3 500 × 2 500 mm |
-| Z 14b Wegweiser | 1 460 × 310 mm |
-| 2 200 × 460 mm |
-| 2 920 × 620 mm |
-| Z 15a/a,15a/d Vorwegweiser | 3 500 × 2 500 mm |
-| 3 500 × 3 500 mm |
-| 3 500 × 4 500 mm |
-| 3 500 × 5 000 mm |
-| Z 15a/b, 15a/c Vorwegweiser | 2 500 × 1 600 mm |
-| 2 500 × 2 000 mm |
-| 2 500 × 2 500 mm |
-| 2 500 × 3 500 mm |
-| Z 15b/a | 3 000 × 1 500 mm |
-| 3 500 × 1 500 mm |
-| Z 15b/b | 1 600 × 2 500 mm |
-| 2 500 × 1 600 mm |
-| Z 15c | 2 500 × 1 600 mm |
-| 2 500 × 2 000 mm |
-| 2 500 × 2 500 mm |
-| 2 500 × 3 500 mm |
-| Z 16a | 1 000 × 1 500 mm |
-| 1 500 × 1 500 mm |
-| 1 500 × 2 000 mm |
-| 1 600 × 2 500 mm |
-| 2 500 × 2 500 mm |
-| Z 16b | 1 150 × 310 mm |
-| 1 740 × 460 mm |
-| 2 300 × 620 mm |
-| Z 16c/a und 16c/b | 1 000 × 1 500 mm |
-| 1 500 × 1 500 mm |
-| 1 600 × 2 500 mm |
-| 2 500 × 2 500 mm |
-| Z 17a und 17b | 2 000 × 1 000 mm | 1 500 × 1 000 mm | 960 × 630 mm |
+| Z 13a Vorwegweiser |
+| 1500 x 1000 mm |
+| 2000 x 1000 mm |
+| 1500 x 1500 mm |
+| 2000 x 1500 mm |
+| 2500 x 1500 mm |
+| 2000 x 2500 mm |
+| 2500 x 2500 mm |
+| 3500 x 2500 mm |
+| Z 13b, 13c, 13d, 14b, 16b Wegweiser |
+| 1150 x 250 mm |
+| 1150 x 400 mm |
+| 1150 x 620 mm |
+| 1460 x 250 mm |
+| 1460 x 330 mm |
+| 1460 x 400 mm |
+| 1460 x 500 mm |
+| 1460 x 620 mm |
+| 1460 x 660 mm |
+| 1740 x 330 mm |
+| 1740 x 500 mm |
+| 1740 x 660 mm |
+| 1740 x 750 mm |
+| 2200 x 330 mm |
+| 2200 x 400 mm |
+| 2200 x 500 mm |
+| 2200 x 660 mm |
+| 2200 x 750 mm |
+| 2200 x 900 mm |
+| 2500 x 400 mm |
+| 2500 x 660 mm |
+| 2500 x 900 mm |
+| zusätzliches Format für Wegweiser an Autobahnauffahrten: |
+| 1500 x 2000 mm |
+| 2000 x 1500 mm |
+| Z 14a Vorwegweiser |
+| 2000 x 1500 mm |
+| 2500 x 1500 mm |
+| 2500 x 2500 mm |
+| 3500 x 2500 mm |
+| 3500 x 3500 mm |
+| Z 15a/a, 15a/d Vorwegweiser |
+| 3500 x 3500 mm |
+| 3500 x 4000 mm |
+| 4000 x 4000 mm |
+| 3500 x 4500 mm |
+| 4000 x 4500 mm |
+| 3500 x 5000 mm |
+| 4000 x 5000 mm |
+| Z 15a/b, 15a/c Vorwegweiser |
+| 2500 x 2000 mm |
+| 3000 x 2000 mm |
+| 2500 x 2500 mm |
+| 3000 x 2500 mm |
+| 2500 x 3500 mm |
+| 3000 x 3500 mm |
+| Z 15a/b, Z 15a/c Vorwegweiser Überkopftafel |
+| 4500 x 2500 mm |
+| 5000 x 2500 mm |
+| Z 15b/a Ausfahrtswegweiser Überkopftafel |
+| 3500 x 2000 mm |
+| 4000 x 2000 mm |
+| 3500 x 3000 mm |
+| 4000 x 3000 mm |
+| Z 15b/b Ausfahrtswegweiser |
+| 2500 x 1500 mm |
+| 3000 x 1500 mm |
+| 2000 x 2500 mm |
+| Z 15c Orientierungstafel |
+| 2500 x 2000 mm |
+| 3000 x 2000 mm |
+| 2500 x 2500 mm |
+| 3000 x 2500 mm |
+| 2500 x 3000 mm |
+| 3000 x 3000 mm |
+| 2500 x 3500 mm |
+| 3000 x 3500 mm |
+| Z 16a Vorankündigung einer Umleitung |
+| 1000 x 1500 mm |
+| 1500 x 1500 mm |
+| 1500 x 2000 mm |
+| 1500 x 2500 mm |
+| 2000 x 2500 mm |
+| 2500 x 2500 mm |
+| Z 16c/a, 16c/b Wechsel der Richtungsfahrbahn |
+| 1000 x 1500 mm |
+| 1500 x 1500 mm |
+| 1500 x 2500 mm |
+| 2000 x 2500 mm |
+| 2500 x 2500 mm |
+| Z 17a und 17b | 2000 x 1000 mm | 1500 x 1000 mm | 960 x 630 mm |
 | Breite des roten Schrägbalkens bei Z 17b | 140 mm | 130 mm | 90 mm |
-| Z 18 und 19 | zweistellig | 310 × 310 mm |
-| 470 × 470 mm |
-| 630 × 630 mm |
-| dreistellig | 470 × 310 mm |
-| 630 × 470 mm |
-| 960 × 630 mm |
-| Z 20 | Ø 310 mm |
-| 480 mm |
-| 670 mm |
-| Z 21 | 310 × 150 mm |
-| Z 22 | 1 000 × 1 500 mm |
-| 1 600 × 2 500 mm |
-| Z 23 | 630 × 960 mm |
-| 960 × 960 mm |
-| 1 000 × 1 500 mm |
-| 1 500 × 1 500 mm |
-| 1 600 × 2 500 mm |
-| 2 500 × 2 500 mm |
-| Z 23b und 23c | 1 000 × 1 500 mm |
-| 1 500 × 1 500 mm |
-| 1 600 × 2 500 mm |
-| 2 500 × 2 500 mm |
-| Z 23a | 630 × 960 mm |
-| 1 000 × 1 500 mm |
-| 1 600 × 2 500 mm |
-| Z 24 und 24a | 470 × 470 mm |
-| 630 × 630 mm |
-| 960 × 960 mm |
-| Breite des roten Schrägbalkens bei Z 24a | 65 mm |
+| Z 18 und 19 Internationaler Hauptverkehrsweg, Straße mit Vorrang |
+| zweistellig | 310 x 310 mm |
+| 470 x 470 mm |
+| 630 x 630 mm |
+| dreistellig | 470 x 310 mm |
+| 630 x 470 mm |
+| 960 x 630 mm |
+| Z 21 Straße ohne Vorrang |
+| 310 x 150 mm |
+| Z 22 Allgemeine Geschwindigkeitsbeschränkung |
+| 1000 x 1500 mm |
+| 1500 x 2500 mm |
+| 2000 x 3500 mm |
+| Z 23 Voranzeiger für Einordnen |
+| 630 x 960 mm |
+| 960 x 960 mm |
+| 1000 x 1500 mm |
+| 1500 x 1500 mm |
+| 1500 x 2000 mm |
+| 1500 x 2500 mm |
+| 2000 x 2500 mm |
+| 2500 x 2500 mm |
+| Z 23b, 23c Voranzeiger für Fahrstreifenverlauf, Fahrstreifenverminderung |
+| 1000 x 1500 mm |
+| 1500 x 1500 mm |
+| 1500 x 2500 mm |
+| 2000 x 2500 mm |
+| 2500 x 2500 mm |
+| Z 23a Voranzeiger für Einbiegen |
+| 630 x 960 mm |
+| 1000 x 1500 mm |
+| 1500 x 2500 mm |
+| Z 24 und 24a Straße für Omnibusse |
+| 470 x 470 mm |
+| 630 x 630 mm |
+| 960 x 960 mm |
+| Breite des roten Schrägbalkens bei Z 24a |
+| 65 mm |
 | 90 mm |
 | 130 mm |
-| Z 25 und 25a | 1 200 × 600 mm |
-| Breite des roten Schrägbalkens bei Z 25a | 90 mm |
-| Zusatztafeln | 310 × 150 mm |
-| 470 × 150 mm |
-| 470 × 230 mm |
-| 470 × 310 mm |
-| 470 × 470 mm |
-| 630 × 230 mm |
-| 630 × 310 mm |
-| 960 × 310 mm |
-| 960 × 470 mm |
+| Z 25 und 25a Fahrstreifen für Omnibusse | 1200 x 600 mm |
+| Breite des roten Schrägbalkens bei Z 24a | 90 mm |
+| Zusatztafeln |
+| 310 x 150 mm |
+| 400 x 150 mm |
+| 470 x 150 mm |
+| 470 x 230 mm |
+| 470 x 310 mm |
+| 470 x 470 mm |
+| 630 x 230 mm |
+| 630 x 310 mm |
+| 630 x 470 mm |
+| 630 x 630 mm |
+| 960 x 310 mm |
+| 960 x 470 mm |
+| 960 x 630 mm |
+| 960 x 960 mm |
+| 1000 x 500 mm |
+| 1500 x 500 mm |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12158720","since":"1998-08-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40156589","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
 
 **Anlage 4**
 **Gefahrenzeichen**
-(Anm.: Anlage 4 ist als PDF dokumentiert.)
+/Dokumente/Bundesnormen/NOR40156589/image001.png
+/Dokumente/Bundesnormen/NOR40156589/image002.png
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12158721","since":"1998-08-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40156590","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
 
 **Anlage 5**
 **Vorschriftszeichen**
-(Anm.: Anlage 5 ist als PDF dokumentiert.)
+**Verbots- oder Beschränkungszeichen**
+/Dokumente/Bundesnormen/NOR40156590/image001.png
+/Dokumente/Bundesnormen/NOR40156590/image002.png
+/Dokumente/Bundesnormen/NOR40156590/image003.png
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12158722","since":"1998-08-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40156591","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
 
 **Anlage 6**
 **Hinweiszeichen**
-(Anm.: Anlage 6 ist als PDF dokumentiert.)
+/Dokumente/Bundesnormen/NOR40156591/image001.png
+/Dokumente/Bundesnormen/NOR40156591/image002.png
+/Dokumente/Bundesnormen/NOR40156591/image003.png
+/Dokumente/Bundesnormen/NOR40156591/image004.png
+/Dokumente/Bundesnormen/NOR40156591/image005.png
+/Dokumente/Bundesnormen/NOR40156591/image006.png
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12158723","since":"1998-08-01"} -->
+<!-- {"label":"Anl. 7","id":"NOR40156592","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
 
 **Anlage 7**
 **Zusatztafeln**
-(Anm.: Anlage 7 ist als PDF dokumentiert.)
+/Dokumente/Bundesnormen/NOR40156592/image001.png
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR12158724","since":"1998-08-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR40156593","since":"2013-10-04","amended_by":"BGBl. II Nr. 292/2013"} -->
 
 **Anlage 8**
-**Schriftarten**
-/Dokumente/Bundesnormen/NOR12158724/image001.png
+**Schriftzeichen mit Schriftart Tern**
+/Dokumente/Bundesnormen/NOR40156593/image001.png
