@@ -13,12 +13,12 @@ language_status: "official"
 # Einstufungsprüfung an Berufsschulen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12120230","since":"1976-09-08"} -->
+<!-- {"label":"§ 1","id":"NOR40156704","since":"2013-10-09","amended_by":"BGBl. II Nr. 293/2013"} -->
 
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für Einstufungsprüfungen an Berufsschulen als Voraussetzung für die Aufnahme in eine höhere als die erste Stufe bei
-- a) gleichzeitiger Erlernung von zwei Lehrberufen (§ 5 Abs. 5 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969) oder
-- b) kürzerer Dauer des Lehrverhältnisses (§ 13 Abs. 1 oder 2 des Berufsausbildungsgesetzes).
+- 1. gleichzeitiger Erlernung von zwei Lehrberufen (§ 5 Abs. 6 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969) oder
+- 2. kürzerer Dauer des Lehrverhältnisses (§ 13 Abs. 1 oder 2, § 30b Abs. 5 des Berufsausbildungsgesetzes).
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12120231","since":"1976-09-08"} -->
@@ -33,7 +33,7 @@ language_status: "official"
 § 3. Der Prüfungstermin oder die Termine der einzelnen Teilprüfungen über Prüfungsgebiete sind vom Schulleiter unter Bedachtnahme auf die einem Aufnahmsbewerber hinsichtlich der angestrebten Schulstufe zumutbare Leistungsfähigkeit sowie unter Bedachtnahme auf eine allenfalls gemäß § 4 Abs. 6 vom unterrichtenden Lehrer zu treffende Feststellung festzusetzen. Bis zur erfolgreichen Ablegung der Einstufungsprüfung oder deren Entfall auf Grund von Feststellungen gemäß § 4 Abs. 6 ist eine Aufnahme nur als außerordentlicher Schüler zulässig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12120233","since":"1992-09-01","amended_by":"BGBl. Nr. 502/1992"} -->
+<!-- {"label":"§ 4","id":"NOR40156705","since":"2013-10-09","amended_by":"BGBl. II Nr. 293/2013"} -->
 
 **Umfang der Einstufungsprüfung**
 § 4. (1) Die Einstufungsprüfung ist in folgenden Prüfungsgebieten abzulegen:
@@ -42,10 +42,8 @@ language_status: "official"
 - c) im Fachunterricht, ausgenommen die praktischen Unterrichtsgegenstände.
 Die Prüfung ist in jedem der angeführten Prüfungsgebiete mündlich abzulegen, wobei die Einbeziehung kurzer schriftlicher und (oder) graphischer Aufgaben zulässig ist.
 (2) Die Einstufungsprüfung hat in den einzelnen Prüfungsgebieten Aufgaben zu umfassen, die der Feststellung dienen, ob der Aufnahmsbewerber über die zur erfolgreichen Teilnahme am Unterricht der angestrebten Schulstufe erforderlichen Kenntnisse im Hinblick auf die Aufgabe der Berufsschule sowie die im Lehrplan für den betreffenden Lehrberuf festgelegten Bildungs- und Lehraufgaben, Lehrstoffe und Stundenausmaße der einzelnen Pflichtgegenstände verfügt.
-(3) Von der Überprüfung im Rahmen der Einstufungsprüfung ausgenommen sind
-- a) Kenntnisse, die sich der Aufnahmsbewerber durch einen mit Erfolg besuchten Unterricht erworben hat, der gemäß der Verordnung BGBl. Nr. 477/1976 über die Gleichwertigkeit eines Unterrichtes mit dem Berufsschulunterricht dem Berufsschulunterricht in den im Abs. 1 angeführten Prüfungsgebieten gleichwertig ist und
-- b) durch Zeugnisse von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen nachgewiesene Kenntnisse und Fertigkeiten, die zumindest annähernd jenen entsprechen, die in den der angestrebten Schulstufe vorangegangenen Stufen vermittelt wurden.
-(4) Die Feststellung, ob der Aufnahmsbewerber über Kenntnisse und Fertigkeiten im Sinne des Abs. 3 lit. b verfügt, sind die Aufgabe der Berufsschule sowie die im Lehrplan für den betreffenden Lehrberuf festgelegten Bildungs- und Lehraufgaben, Lehrstoffe und Stundenausmaße der einzelnen durch die im Abs. 1 angeführten Prüfungsgebiete jeweils erfaßten Pflichtgegenstände zugrundezulegen, jeweils unter Vergleich mit der Aufgabe der bisher besuchten Schulart sowie der vorgenannten, im Lehrplan der bisher besuchten Schulart oder Form oder Fachrichtung festgelegten Gesichtspunkte. Diese Feststellung obliegt dem Schulleiter.
+(3) Von der Überprüfung im Rahmen der Einstufungsprüfung sind Kenntnisse und Fertigkeiten ausgenommen, die durch Zeugnisse von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen nachgewiesenen werden und zumindest annähernd jenen entsprechen, die in den der angestrebten Schulstufe vorangegangenen Stufen vermittelt wurden.
+(4) Die Feststellung, ob der Aufnahmsbewerber über Kenntnisse und Fertigkeiten im Sinne des Abs. 3 verfügt, sind die Aufgabe der Berufsschule sowie die im Lehrplan für den betreffenden Lehrberuf festgelegten Bildungs- und Lehraufgaben, Lehrstoffe und Stundenausmaße der einzelnen durch die im Abs. 1 angeführten Prüfungsgebiete jeweils erfaßten Pflichtgegenstände zugrundezulegen, jeweils unter Vergleich mit der Aufgabe der bisher besuchten Schulart sowie der vorgenannten, im Lehrplan der bisher besuchten Schulart oder Form oder Fachrichtung festgelegten Gesichtspunkte. Diese Feststellung obliegt dem Schulleiter.
 (5) Bei kürzerer Dauer des Lehrverhältnisses gemäß § 13 Abs. 2 des Berufsausbildungsgesetzes ist eine Einstufungsprüfung nur abzulegen
 - a) in den Fällen der Anrechnung einer in demselben Lehrberuf zurückgelegten Lehrzeit (§ 13 Abs. 2 lit. a), wenn der Aufnahmsbewerber die Berufsschule oder eine einschlägige Fachschule nicht oder nicht in ausreichendem Ausmaß besucht hat;
 - b) in den Fällen der Anrechnung einer in einem verwandten Lehrberuf zurückgelegten Lehrzeit (§ 13 Abs. 2 lit. b und c), wenn der Aufnahmsbewerber die Berufsschule oder eine einschlägige Fachschule nicht oder nicht in ausreichendem Ausmaß besucht hat und unter der Voraussetzung, daß die betreffenden verwandten Lehrberufe in eigenen Fachklassen geführt werden;
@@ -106,7 +104,8 @@ Die Prüfung ist in jedem der angeführten Prüfungsgebiete mündlich abzulegen,
 (2) Abs. 1 erster und zweiter Satz finden sinngemäß auf jene Fälle Anwendung, in denen der Prüfungskandidat von der Prüfung in einem Prüfungsgebiet zurücktritt. Nach Entgegennahme der Aufgabenstellung ist der Rücktritt nicht mehr zulässig; die betreffende Prüfung ist zu beurteilen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12120241","since":"1992-08-19","amended_by":"BGBl. Nr. 502/1992"} -->
+<!-- {"label":"§ 12","id":"NOR40156706","since":"2013-10-09","amended_by":"BGBl. II Nr. 293/2013"} -->
 
 **Inkrafttreten**
-§ 12. § 3, § 4 Abs. 1 lit. c und 6 sowie § 10 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 502/1992 treten mit 1. September 1992 in Kraft.
+§ 12. (1) § 3, § 4 Abs. 1 lit. c und 6 sowie § 10 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 502/1992 treten mit 1. September 1992 in Kraft.
+(2) § 1 und § 4 Abs. 3 und 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 293/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
