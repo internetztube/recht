@@ -151,12 +151,13 @@ zu genehmigen. Die Ausfertigungen sind entweder von den Vorgenannten zu unterfer
 - 5. Angaben über Art und Umfang der in § 43 Abs. 2 Z 1 und 2 ZDG erwähnten Aufgaben sowie über Art und Umfang ihrer Erledigung.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40122657","since":"2010-11-15","amended_by":"BGBl. II Nr. 348/2010"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40157225","since":"2013-10-16","amended_by":"BGBl. II Nr. 304/2013"} -->
 
 **Artikel II**
 **Inkrafttreten**
 § 16. (1) Diese Verordnung tritt mit 1. Jänner 1992 in Kraft.
 (2) Der Titel der Verordnung, § 1 Abs. 1 bis 4, die Überschrift des § 2, § 2 Abs. 1 und 4, 3 Abs. 2 und 4, 4 Abs. 2, 3, 5 (neu) bis 7 (neu), 7 Abs. 2 Z 1 und 2, 8, 12 Abs. 1, 3 und 4, 13 Abs. 2, 14 Abs. 1, 15 Z 2, 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 348/2010 treten mit 15. November 2010 in Kraft. Gleichzeitig treten die §§ 7 Abs. 2 Z 3 und 4, 10 Abs. 5 und 6 sowie 16 Abs. 3 in der Fassung der Verordnung BGBl. Nr. 706/1991 außer Kraft.
+(3) Der Titel sowie § 1 Abs. 1, § 1 Abs. 1 Z 1 und Z 3, § 1 Abs. 2, Abs. 3 und Abs. 4, die Überschrift des § 2, § 2 Abs. 1, § 3 Abs. 2, Abs. 4 und Abs. 6, § 4 Abs. 2, Abs. 3 und Abs. 5, § 7 Abs. 2, § 8, § 12 Abs. 1, Abs. 3, Abs. 4, § 12 Abs. 1 Z 1, § 13 Abs. 2, § 14 Abs. 1, § 15 Z 2, Z 4 und Z 5 in der Fassung der Verordnung BGBl. II Nr. 304/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 3 § 17
 <!-- {"label":"Art. 3 § 17","id":"NOR12063420","since":"1992-01-01"} -->
