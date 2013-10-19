@@ -22,16 +22,24 @@ language_status: "official"
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40116124","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40157326","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
 
 § 2. (1) Dem Antrag auf Verleihung oder Erstreckung der Verleihung der Staatsbürgerschaft sind folgende Urkunden und Nachweise anzuschließen:
 - 1. gültiges Reisedokument (§ 2 Abs. 4 Z 4 und 5 FPG);
 - 2. Geburtsurkunde oder ein dieser gleichzuhaltendes Dokument;
 - 3. aktuelles Lichtbild des Antragstellers (von 3,5 x 4,5 cm bis 4,0 x 5,0 cm);
-- 4. erforderlichenfalls Heiratsurkunde, Urkunde über die Ehescheidung, Partnerschaftsurkunde, Urkunde über die Auflösung der eingetragenen Partnerschaft, Urkunde über die Annahme an Kindesstatt, Nachweis oder Urkunde über das Verwandtschaftsverhältnis, Sterbeurkunde, Nachweis über Namensänderung;
-- 5. Nachweis des gesicherten Lebensunterhalts, insbesondere Lohnzettel, Lohnbestätigungen, Dienstverträge, arbeitsrechtliche Vorverträge, Bestätigungen über Pensions-, Renten- oder sonstige Versicherungsleistungen und Nachweis eigenen Vermögens in ausreichender Höhe. Diese Nachweise sind für den Zeitraum der letzten drei Jahre beizubringen. Beruft sich der Antragsteller auf Leistungen eines verpflichteten Dritten, so ist jeweils ein Nachweis dieser Leistung durch den Dritten anzuschließen;
-- 6. In den Fällen des § 11a Abs. 2 Z 1 und 2 StbG ein Nachweis des Dienstverhältnisses und des Dienstortes des österreichischen Staatsbürgers, insbesondere Dienstvertrag.
+- 4. erforderlichenfalls Heiratsurkunde, Urkunde über die Ehescheidung, Partnerschaftsurkunde, Urkunde über die Auflösung der eingetragenen Partnerschaft, Nachweis über die Anerkennung oder gerichtliche Feststellung der Vaterschaft, Urkunde über die Annahme an Kindesstatt, Nachweis oder Urkunde über das Verwandtschaftsverhältnis, Sterbeurkunde, Nachweis über Namensänderung;
+- 5. erforderlichenfalls Nachweis des gesicherten Lebensunterhalts, insbesondere Lohnzettel, Lohnbestätigungen, Dienstverträge, arbeitsrechtliche Vorverträge, Bestätigungen über Pensions-, Renten- oder sonstige Versicherungsleistungen, Nachweis über den Bezug von Kinderbetreuungsgeld und Nachweis eigenen Vermögens in ausreichender Höhe. Diese Nachweise sind für die gemäß § 10 Abs. 5 StbG geltend gemachten Monate beizubringen. Beruft sich der Antragsteller auf Leistungen eines verpflichteten Dritten, so ist jeweils ein Nachweis dieser Leistung durch den Dritten anzuschließen;
+- 6. In den Fällen des § 11a Abs. 2 Z 1 und 2 StbG ein Nachweis des Dienstverhältnisses und des Dienstortes des österreichischen Staatsbürgers, insbesondere Dienstvertrag;
+- 7. In den Fällen des § 11a Abs. 6 Z 1 StbG ein Nachweis über Deutschkenntnisse zumindest auf dem B2-Niveau des Gemeinsamen Europäischen Referenzrahmens für Sprachen (GERS) in Form eines allgemein anerkannten Sprachdiplomes oder Kurszeugnisses, insbesondere von folgenden Einrichtungen:
+  - a) Österreichisches Sprachdiplom Deutsch;
+  - b) Goethe-Institut e.V.;
+  - c) Telc GmbH;
+  - d) Österreichischer Integrationsfonds;
+Jede Einrichtung hat in dem von ihr auszustellenden Sprachdiplom oder Kurszeugnis schriftlich zu bestätigen, dass der betreffende Fremde über Kenntnisse der deutschen Sprache gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GERS) zumindest auf dem B2-Niveau verfügt;
+- 8. In den Fällen des § 11a Abs. 6 Z 2 StbG ein Nachweis über eine entsprechende Tätigkeit.
 (2) Von der Vorlage von Urkunden und Nachweisen gemäß Abs. 1 Z 1, 2 und 4 kann abgesehen werden, wenn deren Beschaffung nachweislich nicht möglich ist und die Identität des Antragstellers anhand anderer unbedenklicher Dokumente festgestellt werden kann, wobei zur Beurteilung der Unbedenklichkeit insbesondere Verfahren gemäß § 5 StbG herangezogen werden können.
+(3) Im Fall des Antrages eines Kindes auf Verleihung oder Erstreckung der Verleihung der Staatsbürgerschaft binnen sechs Monaten nach der Geburt entfällt, sofern das Kind noch nicht über ein gültiges Reisedokument verfügt, das Erfordernis der Vorlage des gültigen Reisedokumentes gemäß Abs. 1 Z 1.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40116125","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
@@ -39,11 +47,10 @@ language_status: "official"
 § 3. Anträge auf Verleihung und Erstreckung der Verleihung der Staatsbürgerschaft gemäß § 19 StbG sind bei der Behörde schriftlich oder niederschriftlich, insbesondere mittels von den Behörden aufgelegten Antragsformularen, zu stellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40116126","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40157327","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
 
 **Zu den §§ 22 und 23 StbG**
-§ 4. (1) Im Fall des § 22 Abs. 4 StbG ist dem Fremden vor der Verleihung oder der Erstreckung der Verleihung der Staatsbürgerschaft eine Kopie der Niederschrift auszufolgen.
-(2) Legt der Fremde das Gelöbnis mündlich a4b und wird ihm der Bescheid im Anschluss daran ausgehändigt (§ 23 Abs. 3 erster Satz StbG), hat dies in feierlich würdigem Rahmen, der diesem Anlass angemessen ist, zu erfolgen.
+§ 4. Im Fall des § 22 Abs. 4 StbG ist dem Fremden vor der Verleihung oder der Erstreckung der Verleihung der Staatsbürgerschaft eine Kopie der Niederschrift auszufolgen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40116119","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
@@ -67,19 +74,19 @@ language_status: "official"
 (3) Die Evidenzstelle hat die Ablieferung oder Übersendung einer unrichtigen Bestätigung in der Staatsbürgerschaftsevidenz anzumerken.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40116122","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40157328","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
 
 Zu § 46 StbG
-§ 8. (1) Die im Folgenden angeführten staatsbürgerschaftsrechtlichen Urkunden sind nach den Mustern der Anlagen 1 bis 8a auszufertigen; hiebei betrifft
-| Anlage 1: | den Bescheid über die Verleihung der Staatsbürgerschaft ohne Erstreckung der Verleihung (§ 23 Abs. 1 StbG); |
-| Anlage 2: | den Bescheid über die Verleihung der Staatsbürgerschaft mit Erstreckung der Verleihung (§ 23 Abs. 1 StbG); |
-| Anlage 3: | den Bescheid, mit dem einem Staatsbürger für den Fall des Erwerbes einer fremden Staatsangehörigkeit die Beibehaltung der Staatsbürgerschaft bewilligt wird (§ 28 StbG); |
-| Anlage 4: | die Bestätigung über das Ausscheiden aus dem österreichischen Staatsverband im Falle des Erwerbes einer fremden Staatsangehörigkeit (§ 30 Abs. 1 StbG); |
-| Anlage 5: | den Bescheid über den Verlust der Staatsbürgerschaft infolge Verzichtes (§ 38 Abs. 3 StbG); |
-| Anlage 6: | den Staatsbürgerschaftsnachweis (§ 44 StbG); |
-| Anlage 7: | den Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige der Wohnsitzbegründung (§ 58c Abs. 2 StbG); |
-| Anlage 8: | den Bescheid über den Wiedererwerb der Staatsbürgerschaft durch Anzeige (§ 58c Abs. 2 StbG); |
-| Anlage 8a: | den Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige gemäß § 59 des Staatsbürgerschaftsgesetzes 1985 (§ 59 StbG). |
+§ 8. (1) Die angeführten staatsbürgerschaftsrechtlichen Urkunden sind nach den Mustern der folgenden Anlagen auszufertigen:
+- 1. Anlage 1: Bescheid über die Verleihung der Staatsbürgerschaft ohne Erstreckung der Verleihung (§ 23 Abs. 1 StbG);
+- 2. Anlage 2: Bescheid über die Verleihung der Staatsbürgerschaft mit Erstreckung der Verleihung (§ 23 Abs. 1 StbG);
+- 3. Anlage 3: Bescheid, mit dem einem Staatsbürger für den Fall des Erwerbes einer fremden Staatsangehörigkeit die Beibehaltung der Staatsbürgerschaft bewilligt wird (§ 28 StbG);
+- 4. Anlage 4: Bestätigung über das Ausscheiden aus dem österreichischen Staatsverband im Falle des Erwerbes einer fremden Staatsangehörigkeit (§ 30 Abs. 1 StbG);
+- 5. Anlage 5: Bescheid über den Verlust der Staatsbürgerschaft infolge Verzichtes (§ 38 Abs. 3 StbG);
+- 6. Anlage 6: Staatsbürgerschaftsnachweis (§ 44 StbG);
+- 7. Anlage 8: Bescheid über den Wiedererwerb der Staatsbürgerschaft durch Anzeige (§ 58c Abs. 2 StbG);
+- 8. Anlage 8a: Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige, sofern nicht ein anderes Bescheidmuster gemäß dieser Verordnung anwendbar ist;
+- 9. Anlage 8b: Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige gemäß §§ 57, 64a Abs. 18 und 19 StbG.
 (2) Für die Ausfertigung der im Abs. 1 genannten Urkunden dürfen nur in der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier (Anlage 13) verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen.
 (3) Umfaßt die Ausfertigung auch den Text einer Anlage, so kann die Behörde bei Bescheiden über die Verleihung der Staatsbürgerschaft (mit Erstreckung der Verleihung) sowie bei Bestätigungen über das Ausscheiden aus dem Staatsverband abweichend von den Anlagen 2 und 4 wie folgt vorgehen:
 - 1. bei Erstreckung der Verleihung nur auf den Ehegatten oder eingetragenen Partner: Entfall der Wortfolge „und gemäß § 17 auf folgende(s) Kind(er):“ und der für die Kinder vorgesehenen Zeilen;
@@ -151,10 +158,10 @@ Z ... auf das Kind:“ und Entfall der nachfolgenden Ziffer „1.“ sowie der f
 § 17. Tritt ein Wechsel in der Evidenzstelle ein (zB weil eine Gemeinde einem Gemeindeverband angeschlossen wird oder aus einem solchen ausscheidet), so sind die hievon betroffenen Karteiblätter samt den dazugehörenden Unterlagen der nunmehr nach § 49 Abs. 2 StbG zuständigen Evidenzstelle zu übergeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40116156","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40157329","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
 
 **Zu § 51 StbG**
-§ 18. Die Evidenzstelle hat unbeschadet der Bestimmungen der §§ 20 und 21 in der Staatsbürgerschaftsevidenz festzuhalten, auf Grund welcher Gesetzesstelle die verzeichnete Person die Staatsbürgerschaft erworben hat. Überdies ist im einzelnen anzumerken:
+§ 18. (1) Die Evidenzstelle hat unbeschadet der Bestimmungen der §§ 20 und 21 in der Staatsbürgerschaftsevidenz festzuhalten, auf Grund welcher Gesetzesstelle die verzeichnete Person die Staatsbürgerschaft erworben hat. Überdies ist im einzelnen anzumerken:
 1. Besitz der österreichischen Bundesbürgerschaft am 13. März 1938 (§ 1 lit. a des Staatsbürgerschafts-Überleitungsgesetzes 1949, BGBl. Nr. 276):
 die Gemeinde, in welcher die verzeichnete Person am 13. März 1938 das Heimatrecht besessen hat, wenn ein solches aber im Gebiet der Republik nicht bestanden hat oder nicht festzustellen ist, die Art, auf welche die verzeichnete Person vor dem genannten Stichtag die Staats(Bundes)bürgerschaft erworben hat;
 2. Rechtsnachfolge nach einem österreichischen Bundesbürger (Abstammung, Legitimation, Ehe) in der Zeit vom 13. März 1938 bis 27. April 1945 (§ 1 lit. b des Staatsbürgerschafts-Überleitungsgesetzes 1949):
@@ -163,55 +170,55 @@ die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, d
 3. Amtsantritt eines Ausgebürgerten als Mitglied der Provisorischen Staatsregierung, als Landeshauptmann (Stellvertreter) oder als Mitglied eines provisorischen Landesausschusses (§ 5 des Staatsbürgerschafts-Überleitungsgesetzes, StGBl. Nr. 59/1945):
 das Amt und womöglich der Tag des Amtsantrittes;
 4. Abstammung (Legitimation) vor dem 1. Juli 1966:
-  - a) Erwerb nach dem ehelichen Vater (§ 3 Abs. 1 erster Satz des Staatsbürgerschaftsgesetzes 1949, BGBl. Nr. 276):
+- a) Erwerb nach dem ehelichen Vater (§ 3 Abs. 1 erster Satz des Staatsbürgerschaftsgesetzes 1949, BGBl. Nr. 276):
 die Personaldaten des Vaters;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß der Vater im maßgebenden Zeitpunkt Staatsbürger gewesen ist;
-  - b) Legitimation (§ 3 Abs. 1 letzter Satz des Staatsbürgerschaftsgesetzes 1949):
+- b) Legitimation (§ 3 Abs. 1 letzter Satz des Staatsbürgerschaftsgesetzes 1949):
 die Personaldaten des Vaters;
 der Tag der Eheschließung der Eltern und die Eintragungsstelle, sofern aber das Kind mit Entschließung des Bundespräsidenten für ehelich erklärt worden ist, das Datum dieser Entschließung;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß der Vater im Zeitpunkt der Legitimation des Kindes oder im Zeitpunkt seines vorher erfolgten Ablebens die Staatsbürgerschaft besessen hat;
-  - c) Erwerb nach der ehelichen Mutter (§ 3 Abs. 1 zweiter Satz des Staatsbürgerschaftsgesetzes 1949):
+- c) Erwerb nach der ehelichen Mutter (§ 3 Abs. 1 zweiter Satz des Staatsbürgerschaftsgesetzes 1949):
 die Personaldaten der Eltern;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß zur maßgebenden Zeit die Mutter Staatsbürger, der Vater aber staatenlos gewesen ist;
-  - d) Erwerb nach der unehelichen Mutter (§ 3 Abs. 1 dritter Satz des Staatsbürgerschaftsgesetzes 1949):
+- d) Erwerb nach der unehelichen Mutter (§ 3 Abs. 1 dritter Satz des Staatsbürgerschaftsgesetzes 1949):
 die Personaldaten der Mutter;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß die Mutter im maßgebenden Zeitpunkt Staatsbürger gewesen ist;
 5. Abstammung (Legitimation) in der Zeit vom 1. Juli 1966 bis 31. August 1983:
-  - a) Erwerb nach dem ehelichen Vater (§ 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1965, BGBl. Nr. 250):
+- a) Erwerb nach dem ehelichen Vater (§ 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1965, BGBl. Nr. 250):
 die Personaldaten und die Evidenzgemeinde des Vaters;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß der Vater im maßgebenden Zeitpunkt Staatsbürger gewesen ist;
-  - b) Legitimation (§ 7 Abs. 4 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
+- b) Legitimation (§ 7 Abs. 4 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
 die Personaldaten und die Evidenzgemeinde des Vaters;
 die nach der Z 4 lit. b erforderlichen Angaben;
 bei Personen, auf die sich der Erwerb der Staatsbürgerschaft durch Legitimation gemäß § 7 Abs. 4 StbG 1965 erstreckt hat, sind dieser Umstand, weiters die Personaldaten und die Evidenzgemeinde der unehelichen Mutter, die Evidenzgemeinde des Großvaters sowie die nach der Z 4 lit. b erforderlichen Angaben über die Großeltern anzumerken;
-  - c) Erwerb nach der ehelichen Mutter (§ 7 Abs. 2 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
+- c) Erwerb nach der ehelichen Mutter (§ 7 Abs. 2 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
 die Personaldaten der Eltern;
 die Evidenzgemeinde der Mutter;
 die Staatsangehörigkeit oder Staatenlosigkeit des Vaters;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß die Mutter im Zeitpunkt der Geburt des Kindes Staatsbürger gewesen ist und das Kind nicht mit seiner Geburt eine fremde Staatsangehörigkeit erworben hat;
-  - d) Erwerb nach der unehelichen Mutter (§ 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
+- d) Erwerb nach der unehelichen Mutter (§ 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
 die Personaldaten und die Evidenzgemeinde der Mutter;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß die Mutter im Zeitpunkt der Geburt des Kindes Staatsbürger gewesen ist;
 6. Abstammung (Legitimation) in der Zeit vom 1. September 1983 bis 31. Mai 1985:
-  - a) Erwerb nach einem ehelichen Elternteil (§ 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983, BGBl. Nr. 170):
+- a) Erwerb nach einem ehelichen Elternteil (§ 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983, BGBl. Nr. 170):
 die Personaldaten der Eltern und die Evidenzgemeinde des Elternteiles, der Staatsbürger ist;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß ein Elternteil im maßgebenden Zeitpunkt Staatsbürger gewesen ist; die Anmerkung hat für beide Elternteile zu erfolgen, wenn Vater und Mutter Staatsbürger sind;
-  - b) Legitimation (§ 7 Abs. 4 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
+- b) Legitimation (§ 7 Abs. 4 des Staatsbürgerschaftsgesetzes 1965 in der Stammfassung):
 die Angaben wie bei Z 5 lit. b;
-  - c) Erwerb nach der unehelichen Mutter (§ 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983):
+- c) Erwerb nach der unehelichen Mutter (§ 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983):
 die Angaben wie bei Z 5 lit. d;
 7. Abstammung nach dem 31. Mai 1985:
-  - a) Erwerb nach einem ehelichen Elternteil (§ 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983 und § 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1985):
+- a) Erwerb nach einem ehelichen Elternteil (§ 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983 und § 7 Abs. 1 des Staatsbürgerschaftsgesetzes 1985):
 die Angaben wie bei Z 6 lit. a;
-  - b) Erwerb nach der unehelichen Mutter (§ 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983 und der Staatsbürgerschaftsgesetz-Novelle 1985, BGBl. Nr. 202, und § 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1985):
+- b) Erwerb nach der unehelichen Mutter (§ 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1983 und der Staatsbürgerschaftsgesetz-Novelle 1985, BGBl. Nr. 202, und § 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1985):
 die Personaldaten und die Evidenzgemeinde der Mutter;
 die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß die Mutter im maßgebenden Zeitpunkt Staatsbürger gewesen ist;
 8. Legitimation nach dem 31. Mai 1985 (§ 7a des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und § 7a des Staatsbürgerschaftsgesetzes 1985):
-  - a) Legitimation eines minderjährigen ledigen Fremden, der das 14. Lebensjahr noch nicht vollendet hat:
+- a) Legitimation eines minderjährigen ledigen Fremden, der das 14. Lebensjahr noch nicht vollendet hat:
 die Personaldaten und die Evidenzgemeinde des Vaters;
 die nach der Z 4 lit. b erforderlichen Angaben;
 bei Personen, auf die sich der Erwerb der Staatsbürgerschaft durch Legitimation gemäß § 7a Abs. 6 StbG erstreckt hat, sind dieser Umstand, weiters die Personaldaten und die Evidenzgemeinde der unehelichen Mutter, die Evidenzgemeinde des Großvaters sowie die nach der Z 4 lit. b erforderlichen Angaben über die Großeltern anzumerken;
-  - b) Legitimation eines minderjährigen ledigen Fremden, der das 14. Lebensjahr bereits vollendet hat:
+- b) Legitimation eines minderjährigen ledigen Fremden, der das 14. Lebensjahr bereits vollendet hat:
 die Angaben wie bei lit. a;
 die erforderlichen Zustimmungserklärungen samt dem Datum ihres Einlangens bei der Evidenzstelle;
 gegebenenfalls das Gericht, welches eine Zustimmungserklärung ersetzt hat, das Datum und die Geschäftszahl der Entscheidung des Gerichtes sowie das Datum ihres Einlangens bei der Evidenzstelle;
@@ -229,14 +236,14 @@ der Tag des Dienstantrittes, die Dienststellung und die Lehranstalt;
 12. Rechtsnachfolge der Ehefrau und der nicht eigenberechtigten Kinder in den Erwerb der Staatsbürgerschaft nach § 6 des Staatsbürgerschaftsgesetzes 1949:
 die Personaldaten des Ehemannes sowie der Tag der Eheschließung und die Eintragungsstelle beziehungsweise die Personaldaten des maßgebenden Elternteiles;
 die nach der Z 11 erforderlichen Angaben über den maßgebenden Ehe- oder Elternteil;
-13. Erklärung des Ehegatten beziehungsweise der Kinder des Universitäts-(Hochschul)Professors:
-  - a) in der Zeit vom 1. Jänner 1974 bis 31. August 1983 bzw. vom 1. September 1983 bis 31. Mai 1985 (§ 25 Abs. 2 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novellen 1973 und 1983):
-die Personaldaten und die Evidenzgemeinde des Universitäts-(Hochschul)Professors;
+13. Erklärung des Ehegatten beziehungsweise der Kinder des Universitäts-(Hochschul )Professors:
+- a) in der Zeit vom 1. Jänner 1974 bis 31. August 1983 bzw. vom 1. September 1983 bis 31. Mai 1985 (§ 25 Abs. 2 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novellen 1973 und 1983):
+die Personaldaten und die Evidenzgemeinde des Universitäts-(Hochschul )Professors;
 der Tag des Dienstantrittes, die Dienststellung und die Lehranstalt;
 der Tag der Eheschließung und die Eintragungsstelle;
 die Landesregierung, welche die Bestätigung über den Erwerb der Staatsbürgerschaft ausgestellt hat, sowie das Datum und die Geschäftszahl dieser Bestätigung;
 der Tag des Staatsbürgerschaftserwerbes;
-  - b) nach dem 31. Mai 1985 (§ 25 Abs. 2 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und § 25 Abs. 2 des Staatsbürgerschaftsgesetzes 1985):
+- b) nach dem 31. Mai 1985 (§ 25 Abs. 2 des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und § 25 Abs. 2 des Staatsbürgerschaftsgesetzes 1985):
 die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides;
 der Tag des Staatsbürgerschaftserwerbes;
 14. Erklärung von Fremden mit einem inländischen Wohnsitz seit 1. Jänner 1915 (beziehungsweise 1919) sowie Rechtsnachfolge der Ehefrau und der nicht eigenberechtigten Kinder in den Erwerb durch Erklärung (§ 2 des Staatsbürgerschafts-Überleitungsgesetzes 1949):
@@ -267,15 +274,36 @@ die Landesregierung (Landeshauptmannschaft), welche die Wiedererlangung der Staa
 22. Feststellung, daß der Verlust der Staatsbürgerschaft durch den Erwerb einer fremden Staatsangehörigkeit nicht eingetreten ist (§ 58a des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1973):
 die Landesregierung, welche den Bescheid über den nicht eingetretenen Verlust der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl dieses Bescheides;
 23. Anzeige der Wohnsitzbegründung:
-  - a) in der Zeit vom 1. Jänner 1974 bis 31. Mai 1985 (§ 58c des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novellen 1973 und 1983):
-die Landesregierung, welche den Erwerb der Staatsbürgerschaft
-bestätigt hat, sowie das Datum und die Geschäftszahl dieser Bestätigung;
+- a) in der Zeit vom 1. Jänner 1974 bis 31. Mai 1985 (§ 58c des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novellen 1973 und 1983):
+die Landesregierung, welche den Erwerb der Staatsbürgerschaft bestätigt hat, sowie das Datum und die Geschäftszahl dieser Bestätigung;
 der Tag des Staatsbürgerschaftserwerbes;
-  - b) nach dem 31. Mai 1985 (§ 58c des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und § 58c des Staatsbürgerschaftsgesetzes 1985):
+- b) nach dem 31. Mai 1985 (§ 58c des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und § 58c des Staatsbürgerschaftsgesetzes 1985):
 die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides;
 der Tag des Staatsbürgerschaftserwerbes;
 24. Anzeige gem. § 58c Abs. 2 des Staatsbürgerschaftsgesetzes 1985 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1993: die Landesregierung, welche den Feststellungsbescheid über den Wiedererwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides; der Tag des Wiedererwerbes der Staatsbürgerschaft;
-- 25. Anzeige gemäß § 59 Abs. 1 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 135/2009: die Landesregierung, welche den Feststellungsbescheid über den rückwirkenden Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl; der Tag des rückwirkenden Erwerbes der Staatsbürgerschaft.
+25. Anzeige gemäß § 59 Abs. 1 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 135/2009:
+die Landesregierung, welche den Feststellungsbescheid über den rückwirkenden Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl;
+der Tag des rückwirkenden Erwerbes der Staatsbürgerschaft;
+26. Abstammung von Mutter und Vater nach dem 31. Juli 2013:
+- a) Erwerb nach der Mutter gemäß § 7 Abs. 1 Z 1 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013 und Erwerb nach dem Vater gemäß § 7 Abs. 1 Z 2 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Personaldaten und die Evidenzgemeinde der Mutter und des Vaters; der Tag der Eheschließung und die Eintragungsstelle; die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass die Mutter und der Vater im Zeitpunkt der Geburt des Kindes oder im Zeitpunkt ihres vorher erfolgten Ablebens jeweils die Staatsbürgerschaft besessen haben;
+- b) Erwerb nach der Mutter gemäß § 7 Abs. 1 Z 1 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013 und Erwerb nach dem Vater gemäß § 7 Abs. 1 Z 3 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Personaldaten und die Evidenzgemeinde der Mutter und des Vaters; das Datum des Vaterschaftsanerkenntnisses; die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass die Mutter und der Vater im Zeitpunkt der Geburt des Kindes oder im Zeitpunkt seines vorher erfolgten Ablebens jeweils die Staatsbürgerschaft besessen haben;
+- c) Erwerb nach der Mutter gemäß § 7 Abs. 1 Z 1 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013 und Erwerb nach dem Vater gemäß § 7 Abs. 1 Z 4 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Personaldaten und die Evidenzgemeinde der Mutter und des Vaters; das Datum und die Geschäftszahl der gerichtlichen Feststellung der Vaterschaft; die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass die Mutter und der Vater im Zeitpunkt der Geburt des Kindes oder im Zeitpunkt seines vorher erfolgten Ablebens jeweils die Staatsbürgerschaft besessen haben;
+27. Abstammung von der Mutter nach dem 31. Juli 2013:
+- a) Erwerb nach der verheirateten Mutter gemäß § 7 Abs. 1 Z 1 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Personaldaten und die Evidenzgemeinde der Mutter; die Personaldaten des Vaters; der Tag der Eheschließung und die Eintragungsstelle; die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass die Mutter im Zeitpunkt der Geburt des Kindes oder im Zeitpunkt ihres vorher erfolgten Ablebens die Staatsbürgerschaft besessen hat;
+- b) Erwerb nach der unverheirateten Mutter gemäß § 7 Abs. 1 Z 1 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Personaldaten und die Evidenzgemeinde der Mutter; die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass die Mutter im Zeitpunkt der Geburt des Kindes oder im Zeitpunkt ihres vorher erfolgten Ablebens die Staatsbürgerschaft besessen hat;
+28. Abstammung von dem Vater nach dem 31. Juli 2013:
+- a) Erwerb nach dem Vater gemäß § 7 Abs. 1 Z 2 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Personaldaten und die Evidenzgemeinde des Vaters; die Personaldaten der Mutter; der Tag der Eheschließung und die Eintragungsstelle; die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass der Vater im Zeitpunkt der Geburt des Kindes oder im Zeitpunkt seines vorher erfolgten Ablebens die Staatsbürgerschaft besessen hat;
+- b) Erwerb nach dem Vater gemäß § 7 Abs. 1 Z 3 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Personaldaten und die Evidenzgemeinde des Vaters; das Datum des Vaterschaftsanerkenntnisses; die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass der Vater im Zeitpunkt der Geburt des Kindes oder im Zeitpunkt seines vorher erfolgten Ablebens die Staatsbürgerschaft besessen hat;
+- c) Erwerb nach dem Vater gemäß § 7 Abs. 1 Z 4 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Personaldaten und die Evidenzgemeinde des Vaters; das Datum und die Geschäftszahl der gerichtlichen Feststellung der Vaterschaft; die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass der Vater im Zeitpunkt der Geburt des Kindes oder im Zeitpunkt seines vorher erfolgten Ablebens die Staatsbürgerschaft besessen hat;
+29. Abstammung nach dem 31. Juli 2013 durch Erwerb gemäß § 7 Abs. 3 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass das Kind im Ausland geboren wurde; die Personaldaten und die Evidenzgemeinde der Mutter oder des Vaters; die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass ein österreichischer Staatsbürger nach dem Recht des Geburtslandes Mutter oder Vater des Kindes ist; die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass das Kind bei Nichterwerb der Staatsbürgerschaft staatenlos sein würde;
+30. Legitimation nach dem 31. Juli 2013 gemäß § 7a des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013:
+- a) Legitimation eines minderjährigen, ledigen Fremden, der das 14. Lebensjahr noch nicht vollendet hat: die Personaldaten und die Evidenzgemeinde des Vaters; der Tag der Eheschließung der Eltern und die Eintragungsstelle, sofern aber das Kind mit Entschließung des Bundespräsidenten für ehelich erklärt worden ist, das Datum dieser Entschließung; die Unterlagen, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass der Vater im Zeitpunkt der Geburt des Kindes oder im Zeitpunkt seines vorher erfolgten Ablebens die Staatsbürgerschaft besessen hat;
+- b) Legitimation eines minderjährigen, ledigen Fremden, der das 14. Lebensjahr bereits vollendet hat: die gemäß lit. a) erforderlichen Angaben; die erforderlichen Zustimmungserklärungen samt dem Datum ihres Einlangens bei der Evidenzstelle; gegebenenfalls das Gericht, welches eine Zustimmungserklärung ersetzt hat, das Datum und die Geschäftszahl der Entscheidung des Gerichtes sowie das Datum ihres Einlangens bei der Evidenzstelle; die Umstände, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass der Legitimierte im Zeitpunkt des Einlangens der letzten der erforderlichen Zustimmungserklärungen noch ledig war; der Tag des Staatsbürgerschaftserwerbes;
+- c) Erstreckung der Legitimation auf uneheliche Kinder: der Umstand, dass sich die Staatsbürgerschaft gemäß § 7a Abs. 4 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013 erstreckt hat; die Personaldaten und die Evidenzgemeinde der legitimierten Frau oder des legitimierten Mannes, die Evidenzgemeinde des Großvaters; die gemäß lit. a) und b) erforderlichen Angaben über die Großeltern; die Umstände, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass das uneheliche Kind der legitimierten Frau oder des legitimierten Mannes im Zeitpunkt des Einlangens der letzten der erforderlichen Zustimmungserklärungen noch ledig war;
+31. Verleihung der Staatsbürgerschaft gemäß §§ 11a Abs. 6, 11b Abs. 1, 12 Abs. 2 und 25 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013 sowie die Erstreckung der Verleihung der Staatsbürgerschaft gemäß § 17 Abs. 1 Z 1 und 2 Staatsbürgerschaftsgesetz 1985 in der Fassung BGBl. I Nr. 136/2013: die Landesregierung, welche die Staatsbürgerschaft verliehen hat, sowie das Datum und die Geschäftszahl des Verleihungsbescheides; der Tag des Staatsbürgerschaftserwerbes;
+32. Anzeige gemäß §§ 57 Abs. 1 oder 64a Abs. 19 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl; der Tag des rückwirkenden Erwerbes der Staatsbürgerschaft;
+33. Anzeige gemäß § 64a Abs. 18 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl; die Personaldaten und die Evidenzgemeinde der Mutter; die Umstände, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, dass das Kind vor dem 1. September 1983 geboren wurde und zu diesem Zeitpunkt ledig war und das 19. Lebensjahr noch nicht vollendet hatte; der Tag des Staatsbürgerschaftserwerbes.
+(2) Ist ein Erkenntnis des Landesverwaltungsgerichtes für den Erwerb der Staatsbürgerschaft relevant, so hat die Evidenzstelle das Landesverwaltungsgericht, welches das Erkenntnis erlassen hat, sowie das Datum und die Geschäftszahl in der Staatsbürgerschaftsevidenz festzuhalten.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40116157","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
@@ -309,9 +337,9 @@ der Tag des Staatsbürgerschaftserwerbes;
 § 24. Erhält die Evidenzstelle Kenntnis von einem Bescheid, mit dem der Erwerb oder Besitz der Staatsbürgerschaft festgestellt worden ist, oder von einem Bescheid, mit dem nach § 8 Abs. 1 oder § 9 des Staatsbürgerschaftsgesetzes 1949 oder § 28 StbG die Beibehaltung der Staatsbürgerschaft bewilligt worden ist, so hat sie die Behörde, die den Bescheid erlassen hat, sowie das Datum, die Geschäftszahl und den wesentlichen Inhalt des Bescheides in der Staatsbürgerschaftsevidenz anzumerken. Gleiches gilt für Bestätigungen über den Erwerb oder den Besitz der Staatsbürgerschaft.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40129215","since":"2011-07-01","amended_by":"BGBl. II Nr. 184/2011"} -->
+<!-- {"label":"§ 25","id":"NOR40157330","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
 
-**Zu § 52 Abs. 1 lit. a StbG**
+**Zu § 52 lit. a StbG**
 § 25. (1) Die Evidenzstelle hat in der Staatsbürgerschaftsevidenz festzuhalten, wodurch die betroffene Person die Staatsbürgerschaft verloren hat oder doch verloren haben könnte. Insbesondere ist bei folgenden Verlustgründen anzumerken:
 1. Erwerb einer fremden Staatsangehörigkeit:
 die fremde Staatsangehörigkeit und womöglich der Erwerbsgrund und der Erwerbstag;
@@ -330,7 +358,8 @@ die Personaldaten und die Staatsangehörigkeit des Ehemannes;
 der Tag der Eheschließung und die Eintragungsstelle;
 6. Entziehung und Verzicht:
 die Landesregierung, die den Bescheid erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides;
-der Tag des Staatsbürgerschaftsverlustes.
+der Tag des Staatsbürgerschaftsverlustes;
+- 7. Erstreckung des Verlustes der Staatsbürgerschaft gemäß § 29 Abs. 1 und 2 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 136/2013: die Landesregierung, welche die Bestätigung über das Ausscheiden aus dem Staatsverband ausgestellt hat, sowie das Datum und die Geschäftszahl der Bestätigung; der Tag des Ausscheidens aus dem Staatsverband.
 (2) Bei Eintragungen nach Abs. 1 Z 1 bis 5 ist weiters festzuhalten, auf Grund welcher Unterlagen die Anmerkung über die fremde Staatsangehörigkeit oder über den öffentlichen Dienst oder Militärdienst eines fremden Staates vorgenommen worden ist. § 19 gilt sinngemäß.
 (3) Wird eine Eintragung nach Abs. 1 durchgeführt, so ist bei der Anmerkung über den Erwerb der Staatsbürgerschaft ein deutlich erkennbarer Hinweis anzubringen.
 
@@ -345,15 +374,15 @@ der Tag des Staatsbürgerschaftsverlustes.
 § 27. Erhält die Evidenzstelle Kenntnis von einem Feststellungsbescheid über den Verlust der Staatsbürgerschaft oder von einer diesbezüglichen Bestätigung, so hat sie die Behörde, die den Bescheid erlassen oder die Bestätigung ausgestellt hat, sowie das Datum, die Geschäftszahl und den wesentlichen Inhalt der Urkunde in der Staatsbürgerschaftsevidenz anzumerken.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40116166","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40157331","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
 
-**Zu § 52 Abs. 1 lit. b StbG**
+**Zu § 52 lit. b StbG**
 § 28. In der Staatsbürgerschaftsevidenz sind die Landesregierung, die festgestellt hat, daß die betreffende Person niemals die Staatsbürgerschaft besessen hat, sowie das Datum und die Geschäftszahl des Bescheides anzumerken.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40116167","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 29","id":"NOR40157332","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
 
-**Zu § 52 Abs. 1 lit. c und d StbG**
+**Zu § 52 lit. c und d StbG**
 § 29. (1) In der Staatsbürgerschaftsevidenz sind anzumerken:
 das Gericht, welches das Urteil gefällt hat, sowie das Datum, die Geschäftszahl und der wesentliche Inhalt des Urteils;
 die Personaldaten derjenigen Person, von der bisher der Besitz der Staatsbürgerschaft zu Unrecht abgeleitet worden ist;
@@ -362,9 +391,9 @@ bei der betroffenen Frau oder dem vor dem 1. Jänner 1978 geborenen Kind aus nic
 (2) Ist die betroffene Frau oder das betroffene Kind bereits als Staatsbürger verzeichnet, so ist bei der Anmerkung über den Erwerb der Staatsbürgerschaft ein deutlich erkennbarer Hinweis anzubringen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40116168","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40157333","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
 
-**Zu § 52 Abs. 1 lit. e StbG**
+**Zu § 52 lit. e StbG**
 § 30. (1) Die Evidenzstelle hat in der Staatsbürgerschaftsevidenz den nunmehr geltenden Familiennamen oder Vornamen des Staatsbürgers oder der bereits verzeichneten Person anzumerken und festzuhalten, wodurch bei der betroffenen Person eine Änderung des Familiennamens oder Vornamens eingetreten ist. Überdies ist soweit wie möglich im einzelnen anzumerken:
 1. Legitimation:
 die Personaldaten und die Staatsangehörigkeit des Vaters; ist der Vater Staatsbürger, auch seine Evidenzgemeinde;
@@ -388,19 +417,12 @@ der Zeitpunkt der Wirksamkeit.
 (3) Abs. 1 und 2 sind sinngemäß bei einer Änderung des Vornamens anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40116170","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 32","id":"NOR40157334","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
 
-**Zu § 52 Abs. 1 lit. f StbG**
+**Zu § 52 lit. f StbG**
 § 32. (1) In der Staatsbürgerschaftsevidenz sind der Todestag des Staatsbürgers oder der bereits verzeichneten Person und die Eintragungsstelle anzumerken. Liegt ein Gerichtsbeschluß vor, mit dem die betreffende Person für tot erklärt oder der Beweis ihres Todes als hergestellt erkannt worden ist, so sind das Gericht, welches den Beschluß gefaßt hat, das Datum und die Geschäftszahl des Beschlusses sowie der vom Gericht festgestellte Todestag anzumerken.
 (2) Ist der verstorbene Staatsbürger noch nicht in der Staatsbürgerschaftsevidenz verzeichnet und gemäß § 51 letzter Satz StbG in diese aufzunehmen, so sind überdies die nach den §§ 18 bis 21 sowie 23 erforderlichen Anmerkungen vorzunehmen.
 (3) Vom Karteiblatt der verstorbenen oder für tot erklärten Person ist die rechte obere Ecke abzutrennen. Solche Karteiblätter sind in der Kartei zu belassen. Sie können jedoch bei größeren Evidenzgemeinden, falls dies der Übersicht dienlich ist, mit Zustimmung der Landesregierung in einer gesonderten Ablage der Staatsbürgerschaftsevidenz geführt werden. Ihr Ausscheiden aus der Staatsbürgerschaftsevidenz bleibt einer späteren Regelung vorbehalten. Gleiches gilt für das Anschlußblatt und das Hinweisblatt.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR40116171","since":"2010-01-02"} -->
-
-**Zu § 52 Abs. 2 StbG**
-§ 33. (1) Die Evidenzstelle hat dem Legitimierten, der das 14. Lebensjahr vollendet hat, und seinem gesetzlichen Vertreter die Rechtsbelehrung nach dem Muster der Anlage 11 nachweislich zuzustellen.
-(2) Die Zustellnachweise sind bei den Akten aufzubewahren.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40116172","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
@@ -450,12 +472,13 @@ der Zeitpunkt der Wirksamkeit.
 (2) Verweigert der Verpflichtete die Auskunft trotz erfolgter Bestrafung wiederum, ist neuerlich nach Abs. 1 vorzugehen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40116178","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 40","id":"NOR40157335","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
 
 **Schlußbestimmung**
 § 40. (1) Die Staatsbürgerschaftsverordnung 1983, BGBl. Nr. 432, tritt außer Kraft.
 (2) Von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier gemäß § 8 Abs. 2 (Anlage 13) sind spätestens ab dem 1. April 2010 zu verwenden. Restbestände an Vordrucken, die auf Grund der am 31. Dezember 2009 gültigen Fassung dieser Verordnung angefertigt wurden, können bis zum 31. März 2010 weiterverwendet werden, wenn sie den Mustern der Anlagen 1 bis 8 dieser Verordnung in der Fassung BGBl. II Nr. 3/2010 durch Änderung des Textes angepasst werden. § 13 Abs. 2 gilt sinngemäß.
 (3) Soweit in dieser Verordnung auf den Familiennamen Bezug genommen wird, gelten diese Bestimmungen für den Nachnamen sinngemäß.
+(4) § 2 Abs. 1 Z 4, 5, 7 und 8 sowie Abs. 3, §§ 4, 8 Abs. 1, 18 Abs. 1 und 2, die Überschriften zu den §§ 25, 28, 29, 30 und 32 und § 25 Abs. 1 Z 6 und 7 sowie die Anlage 8b in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft. Die §§ 4 Abs. 2 und 33 samt Überschrift sowie die Anlagen 7 und 11 in der Fassung vor der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit Ablauf des Tages der Kundmachung dieser Verordnung außer Kraft. Die Anlagen 1 bis 3, 5, 8 und 8a in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit 1. Jänner 2014 in Kraft. § 8 Abs. 1 Z 9 und die Anlage 8b in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 307/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40116179","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
@@ -507,12 +530,6 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 **Anlage 6**
 (Anm.: Anlage ist als PDF dokumentiert.)
 
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40116186","since":"2010-01-02"} -->
-
-**Anlage 7**
-(Anm.: Anlage 7 ist als PDF dokumentiert.)
-
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40116187","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
 
@@ -524,6 +541,13 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 
 **Anlage 8a**
 (Anm.: Anlage 8a ist als PDF dokumentiert.)
+
+## Anl. 8b
+<!-- {"label":"Anl. 8b","id":"NOR40157348","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
+
+**Anlage 8b**
+**Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige gemäß dem Staatsbürgerschaftsgesetz 1985**
+(Anm.: Anlage 8b ist als PDF dokumentiert.)
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR12061539","since":"1985-08-10"} -->
@@ -538,13 +562,6 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 **Anlage 10**
 **zu § 8**
 /Dokumente/Bundesnormen/NOR12061540/image001.png
-
-## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR12061541","since":"1985-08-10"} -->
-
-**Anlage 11**
-**zu § 29**
-/Dokumente/Bundesnormen/NOR12061541/image001.png
 
 ## Anl. 12
 <!-- {"label":"Anl. 12","id":"NOR12061542","since":"1985-08-10"} -->
