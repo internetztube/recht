@@ -13,14 +13,14 @@ language_status: "official"
 # Gesundheits- und Krankenpflege-EWR-Qualifikationsnachweis-Verordnung 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40105766","since":"2009-06-04","amended_by":"BGBl. II Nr. 167/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40157315","since":"2013-10-22","amended_by":"BGBl. II Nr. 309/2013"} -->
 
 **1. Abschnitt**
 **Allgemeines**
-**Umsetzung von Gemeinschaftsrecht**
+**Umsetzung von Unionsrecht**
 § 1. Durch diese Verordnung werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1, sowie
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estlands, Zyperns, Lettlands, Litauens, Ungarns, Maltas, Polens, Sloweniens und der Slowakei als Vertragsparteien infolge ihre Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006, S. 30, BGBl. III Nr. 162/2006,
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368, sowie
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012, S. 51,
 in österreichisches Recht umgesetzt.
 
 ## § 2
@@ -85,13 +85,16 @@ begonnen wurde,
 (Artikel 23 Abs. 4 in Verbindung mit Artikel 33 Abs. 1 Richtlinie 2005/36/EG).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40099031","since":"2007-10-20"} -->
+<!-- {"label":"§ 8","id":"NOR40157316","since":"2013-10-22","amended_by":"BGBl. II Nr. 309/2013"} -->
 
-**Erworbene Rechte – Slowenien**
-§ 8. Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege sind vom ehemaligen Jugoslawien ausgestellte Ausbildungsnachweise in der allgemeinen Gesundheits- und Krankenpflege anzuerkennen, sofern
-- 1. sie eine Ausbildung abschließen, die vor dem 25. Juni 1991 begonnen wurde,
-- 2. von der zuständigen slowenischen Behörde bescheinigt wird, dass der Ausbildungsnachweis für die Ausübung der allgemeinen Gesundheits- und Krankenpflege im slowenischen Hoheitsgebiet die gleichen Rechte verleiht wie der in der Anlage für Slowenien angeführte Ausbildungsnachweis und
-- 3. eine Bescheinigung der gleichen Behörde darüber beigefügt ist, dass die betreffende Person während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig Tätigkeiten der allgemeinen Gesundheits- und Krankenpflege, die sich auf die volle Verantwortung für die Planung, Organisation und Ausführung der Krankenpflege der Patienten/Patientinnen erstreckt haben, in Slowenien ausgeübt hat
+**Erworbene Rechte – Slowenien und Kroatien**
+§ 8. Als Qualifikationsnachweise in der allgemeinen Gesundheits- und Krankenpflege sind vom früheren Jugoslawien ausgestellte Ausbildungsnachweise in der allgemeinen Gesundheits- und Krankenpflege anzuerkennen, sofern
+- 1. sie eine Ausbildung abschließen, die
+  - a) im Falle Sloweniens vor dem 25. Juni 1991 und
+  - b) im Falle Kroatiens vor dem 8. Oktober 1991
+begonnen wurde,
+- 2. von der zuständigen slowenischen bzw. kroatischen Behörde bescheinigt wird, dass der Ausbildungsnachweis für die Ausübung der allgemeinen Gesundheits- und Krankenpflege im slowenischen bzw. kroatischen Hoheitsgebiet die gleichen Rechte verleiht wie der in der Anlage für Slowenien bzw. Kroatien angeführte Ausbildungsnachweis und
+- 3. eine Bescheinigung der gleichen Behörde darüber beigefügt ist, dass die betreffende Person während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig Tätigkeiten der allgemeinen Gesundheits- und Krankenpflege, die sich auf die volle Verantwortung für die Planung, Organisation und Ausführung der Krankenpflege der Patienten/Patientinnen erstreckt haben, in Slowenien bzw. Kroatien ausgeübt hat
 (Artikel 23 Abs. 5 in Verbindung mit Artikel 33 Abs. 1 Richtlinie 2005/36/EG).
 
 ## § 9
@@ -191,7 +194,7 @@ durchzuführen.
 § 18. Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesministerin für Gesundheit und Frauen betreffend die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise von Krankenschwestern und Krankenpflegern, die für die allgemeine Pflege verantwortlich sind, aus dem Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft (Gesundheits- und Krankenpflege-EWR-Verordnung 2004 – GuK-EWRV 2004), BGBl. II Nr. 262/2004, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40105769","since":"2009-06-04","amended_by":"BGBl. II Nr. 167/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40157317","since":"2013-10-22","amended_by":"BGBl. II Nr. 309/2013"} -->
 
 **Anlage**
 **Ausbildungsnachweise in der allgemeine Krankenpflege gemäß Anhang V der Richtlinie 2005/36/EG**
@@ -208,11 +211,13 @@ durchzuführen.
 | 2. Πτυχίο Νοσηλευτικής Τεχνολογικών Εκπαιδευτικών Ιδρυμάτων (Τ.Ε.Ι.) | 2. Τεχνολογικά Εκπαιδευτικά Ιδρύματα Υπουργείο Εθνικής Παιδείας και Θρησκευμάτων |
 | 3. Πτυχίο Αξιωματικών Νοσηλευτικής | 3. Υπουργείο Εθνικής 'Αμυνας |
 | 4. Πτυχίο Αδελφών Νοσοκόμων πρώην Ανωτέρων Σχολών Υπουργείου Υγείας και Πρόνοιας | 4. Υπουργείο Υγείας και Πρόνοιας |
-| 5. Πτυχίο Αδελφών Νοσοκόμων και Επισκεπτριών πρώην Ανωτέρων Σχολών Υπουργείου Υγείας και Πρόνοιας | 5. Υπουργείο Υγείας και Πρόνοιας 6. ΚΑΤΕΕ Υπουργείου Εθνικής Παι- δείας και Θρησκευμάτων |
-| 6. Πτυχίο Τμήματος Νοσηλευτικής |
+| 5. Πτυχίο Αδελφών Νοσοκόμων και Επισκεπτριών πρώην Ανωτέρων Σχολών Υπουργείου Υγείας και Πρόνοιας | 5. Υπουργείο Υγείας και Πρόνοιας |
+| 6. Πτυχίο Τμήματος Νοσηλευτικής | 6. ΚΑΤΕΕ Υπουργείου Εθνικής Παιδείας και Θρησκευμάτων |
+| 7. Πτυχίο Τμήματος Νοσηλευτικής Πανεπιστήμιου Πελοποννήσου | 7. Πανεπιστήμιο Πελοποννήσου |
 | 9. | Irland | Certificate of Registered General Nurse | An Bord Altranais (The Nursing Board) | 29. Juni 1979 |
 | 10. | Island | 1. B.Sc. í hjúkrunarfræði 2. B.Sc. í hjúkrunarfræði 3. Hjúkrunarpróf | 1. Háskóli Íslands 2. Háskólinn á Akureyri 3. Hjúkrunarskóli Íslands | 1. Jänner 1994 |
 | 11. | Italien | Diploma di infermiere professionale | Scuole riconosciute dallo Stato | 29. Juni 1979 |
+| 11a. | Kroatien | 1. Svjedodžba ‚medicinska sestra opće njege/medicinski tehničar opće njege‘ 2. Svjedodžba ‚prvostupnik (baccalaureus) sestrinstva/ prvostupnica (baccalaurea) sestrinstva‘ | 1. Srednje strukovne škole koje izvode program za stjecanje kvalifikacije ‚medicinska sestra opće njege/medicinski tehničar opće njege‘ 2. Medicinski fakulteti sveučilišta u Republici Hrvatskoj Sveučilišta u Republici Hrvatskoj Veleučilišta u Republici Hrvatskoj | 1. Juli 2013 |
 | 12. | Lettland | 1. Diploms par māsas kvalifikācijas iegūšanu | 1. Māsu skolas | 1. Mai 2004 |
 | 2. Māsas diploms | 2. Universitātes tipa augstskola pamatojoties uz Valsts eksāmenu komisijas lēmumu |
 | 13. | Litauen | 1. Aukštojo mokslo diplomas, nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją | 1. Universitetas | 1. Mai 2004 |
@@ -234,7 +239,7 @@ durchzuführen.
 | 2. Diplomă de licenŃă de asistent medical generalist cu studii superioare de lungă durată | 2. UniversităŃi |
 | 3. Diploma de asistent medical generalist cu studii postliceale | 3. Ministerul EducaŃiei, Cercetării si Tineretului |
 | 21. | Schweden | Sjuksköterskeexamen | Universitet eller högskola | 1. Jänner 1994 |
-| 22. | Schweizerische Eidgenossenschaft | 1. Diplomierte Pflegefachfrau / Diplomierter Pflegefachmann, Infirmière diplômée / Infirmier diplômé , Infermiera diplomata / Infermiere diplomato 2. Bachelor of Science in nursing | Schulen, die staatlich anerkannte Bildungsgänge durchführen | 1. Juni 2002 |
+| 22. | Schweizerische Eidgenossenschaft | 1. Diplomierte Pflegefachfrau / Diplomierter Pflegefachmann, Infirmière diplômée / Infirmier diplômé, Infermiera diplomata / Infermiere diplomato 2. Bachelor of Science in nursing | Schulen, die staatlich anerkannte Bildungsgänge durchführen | 1. Juni 2002 |
 | 23. | Slowakei | 1. Vysokoškolský diplom o udelení akademického titulu „magister z ošetrovateľstva“ („Mgr.“) | 1. Vysoká škola | 1. Mai 2004 |
 | 2. Vysokoškolský diplom o udelení akademického titulu „bakalár z ošetrovateľstva“ („Bc.“) | 2. Vysoká škola |
 | 3. Absolventský diplom v študijnom odbore diplomovaná všeobecná sestra | 3. Stredná zdravotnícka škola |
@@ -242,6 +247,9 @@ durchzuführen.
 | 25. | Spanien | Título de Diplomado universitario en Enfermería | - Ministerio de Educación y Cultura - El rector de una universidad | 1. Jänner 1986 |
 | 26. | Tschechische Republik | 1. Diplom o ukončení studia ve studijním programu ošetřovatelství ve studijním oboru všeobecná sestra (bakalář, Bc.) | 1. Vysoká škola zřízená nebo uznaná státem | 1. Mai 2004 |
 | 2. Diplom o ukončení studia ve studijním oboru diplomovaná všeobecná sestra (diplomovaný specialista, DiS.), zusammen mit folgender Bescheinigung: Vysvědčení o absolutoriu | 2. Vyšší odborná škola zřízená nebo uznaná státem |
-| 27. | Ungarn | 1. Ápoló bizonyítvány 2. Diplomás ápoló oklevél 3. Egyetemi okleveles ápoló oklevél | 1. Iskola 2. Egyetem/főiskola 3. Egyetem | 1. Mai 2004 |
+| 27. | Ungarn | 1. Ápoló bizonyítvány 2. Ápoló oklevél 3. Okleveles ápoló oklevél | 1. Szakképző iskola 2. Felsőoktatási intézmény 3. Felsőoktatási intézmény | 1. Mai 2004 |
 | 28. | Vereinigtes Königreich | Statement of Registration as a Registered General Nurse in part 1 or part 12 of the register kept by the United Kingdom Central Council for Nursing, Midwifery and Health Visiting | Various | 29. Juni 1979 |
-| 29. | Zypern | Δίπλωμα Γενικής Νοσηλευτικής | Νοσηλευτική Σχολή | 1. Mai 2004 |
+| 29. | Zypern | 1. Δίπλωμα Γενικής Νοσηλευτικής | 1. Νοσηλευτική Σχολή | 1. Mai 2004 |
+| 2. Πτυχίο Νοσηλευτικής Ευρωπαϊκού Πανεπιστημίου Κύπρου | 2. Ευρωπαϊκό Πανεπιστήμιο Κύπρου |
+| 3. Πτυχίο Νοσηλευτικής Πανεπιστημίου Λευκωσίας — BSc in Nursing | 3. Πανεπιστήμιο Λευκωσίας University of Nicosia |
+| 4. Πτυχίο Γενικής Νοσηλευτικής | 4. Σχολή Επισκεπτριών Υγείας, Πανεπιστήμιο Frederick |
