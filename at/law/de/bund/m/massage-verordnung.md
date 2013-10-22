@@ -13,7 +13,7 @@ language_status: "official"
 # Massage-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40105653","since":"2009-05-07","amended_by":"BGBl. II Nr. 135/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40157298","since":"2013-10-22","amended_by":"BGBl. II Nr. 308/2013"} -->
 
 **Zugangsvoraussetzungen**
 § 1. (1) Durch die folgenden Belege ist die fachliche Qualifikation zum Gewerbe der Massage (§ 94 Z 48 GewO 1994), ausgenommen Shiatsu, Ayurveda-Wohlfühlpraktik, Tuina An Mo Praktik und andere ganzheitlich in sich geschlossene Systeme, als erfüllt anzusehen:
@@ -23,7 +23,7 @@ language_status: "official"
   - d) Zeugnisse über die erfolgreiche Ausbildung zum Heilbademeister und Heilmasseur oder zum medizinischen Masseur, eine nachfolgende mindestens zweijährige fachliche Tätigkeit sowie den erfolgreichen Besuch des in der Anlage 2 festgesetzten Lehrganges über die weiterführende Fachausbildung der Masseure, mit dem der Prüfungswerber nicht vor Ablauf von einem Jahr der fachlichen Tätigkeit begonnen hat, oder
   - e) Zeugnisse über den erfolgreichen Besuch einer für das Gewerbe der Masseure einschlägigen, mindestens zweijährigen berufsbildenden Schule, eine mindestens zweijährige fachliche Tätigkeit sowie den erfolgreichen Besuch des in der Anlage 2 festgesetzten Lehrganges über die weiterführende Fachausbildung der Masseure, mit dem der Prüfungswerber nicht vor Ablauf von drei Jahren der fachlichen Tätigkeit begonnen hat, und
 - 2. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung oder
-- 3. Das Zeugnis über die erfolgreich absolvierte Ausbildung zum Physiotherapeuten oder Heilmasseur sowie eine mindestens einjährige fachliche Tätigkeit und die Unternehmerprüfung. Unbeschadet § 23 Abs. 2 GewO 1994 entfällt die Unternehmerprüfung, wenn der Nachweis einer ununterbrochenen dreijährigen freiberuflichen Tätigkeit als Physiotherapeut oder als Heilmasseur erbracht wird.
+- 3. Das Zeugnis über die erfolgreich absolvierte Ausbildung zum Physiotherapeuten oder Heilmasseur und die Unternehmerprüfung. Unbeschadet § 23 Abs. 2 GewO 1994 entfällt die Unternehmerprüfung, wenn der Nachweis einer ununterbrochenen dreijährigen freiberuflichen Tätigkeit als Physiotherapeut oder als Heilmasseur erbracht wird.
 (2) Unter einer fachlichen Tätigkeit im Sinne des Abs. 1 ist eine hauptberufliche, nicht im Rahmen eines Lehrverhältnisses zurückgelegte Beschäftigung im Rahmen einer befugten Berufsausübung zu verstehen; diese Beschäftigung muss überwiegend klassische Massage sowie Reflexzonenmassage (Segmentmassage, Bindegewebsmassage, Fußreflexzonenmassage), Akupunktmassage und Lymphdrainage zum Gegenstand haben.
 (3) (Anm.: aufgehoben durch BGBl. II Nr. 135/2009)
 
