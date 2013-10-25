@@ -31,13 +31,13 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40141356","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 2a","id":"NOR40155708","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Umsetzung von Unionsrecht**
 § 2a. Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
-- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
 - 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
 - 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
 - 6. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
@@ -139,12 +139,16 @@ im Einzelfall ausgeübt werden, sofern die Person gemäß Abs. 1 dauernd oder zu
 (3) Sie dürfen im Falle drohender Gefahr des Todes oder einer beträchtlichen Körperverletzung oder Gesundheitsschädigung eines Menschen ihre fachkundige Hilfe nicht verweigern.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12140576","since":"1997-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40155709","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Pflegedokumentation**
 § 5. (1) Angehörige der Gesundheits- und Krankenpflegeberufe haben bei Ausübung ihres Berufes die von ihnen gesetzten gesundheits- und krankenpflegerischen Maßnahmen zu dokumentieren.
 (2) Die Dokumentation hat insbesondere die Pflegeanamnese, die Pflegediagnose, die Pflegeplanung und die Pflegemaßnahmen zu enthalten.
-(3) Den betroffenen Patienten, Klienten oder pflegebedürftigen Menschen oder deren gesetzlichen Vertretern ist auf Verlangen Einsicht in die Pflegedokumentation zu gewähren.
+(3) Auf Verlangen ist
+- 1. den betroffenen Patienten, Klienten oder pflegebedürftigen Menschen,
+- 2. deren gesetzlichen Vertretern oder
+- 3. Personen, die von den betroffenen Patienten, Klienten oder pflegebedürftigen Menschen bevollmächtigt wurden,
+Einsicht in die Pflegedokumentation zu gewähren und gegen Kostenersatz die Herstellung von Kopien zu ermöglichen.
 (4) Bei freiberuflicher Berufsausübung (§ 36) sind die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen mindestens zehn Jahre aufzubewahren.
 
 ## § 6
@@ -660,7 +664,7 @@ erfolgen.
 - 2. die Pflegequalität und Pflegekontinuität nach Maßgabe der Struktur der Einrichtung und des Pflege- und Betreuungsbedarfs der Patienten, Klienten oder pflegebedürftigen Menschen gewährleisten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40078439","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 36","id":"NOR40155729","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege**
 § 36. (1) Die beabsichtigte Aufnahme einer freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
@@ -671,7 +675,13 @@ erfolgen.
 (3) Gegen eine Untersagung gemäß Abs. 2 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 (3a) Die freiberufliche Tätigkeit darf aufgenommen werden, sobald die Meldung gemäß Abs. 1 bei der Bezirksverwaltungsbehörde eingelangt ist.
 (4) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege hat persönlich und unmittelbar zu erfolgen, allenfalls in Zusammenarbeit mit anderen Angehörigen von Gesundheitsberufen. Zur Unterstützung bei der Ausübung dieser beruflichen Tätigkeiten können Pflegehelfer herangezogen werden.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 65/2002)
+(5) Im Rahmen der freiberuflichen Berufsausübung haben Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege die zur Betreuung und Pflege übernommenen Menschen oder die zu ihrer gesetzlichen oder bevollmächtigten Vertretung befugten Personen insbesondere über
+- 1. die Pflegediagnose,
+- 2. den geplanten Ablauf der Betreuung und Pflege,
+- 3. die Kosten der Betreuung und Pflege und
+- 4. den beruflichen Versicherungsschutz
+zu informieren. Im Rahmen der Aufklärung über die Kosten der Betreuung und Pflege ist insbesondere auch darüber zu informieren, welche Betreuungskosten von dem entsprechenden inländischen Träger der Sozialversicherung, der Krankenfürsorge oder einem sonstigen Kostenträger voraussichtlich übernommen werden und welche von dem betroffenen Patienten oder Klienten zu tragen sind. Dabei ist sicherzustellen, dass in jedem Fall die der betreuten Person in Rechnung gestellten Kosten nach objektiven, nichtdiskriminierenden Kriterien berechnet werden.
+(6) Nach erbrachter Leistung hat der/die Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, sofern die Leistung nicht direkt mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge oder mit einem sonstigen Kostenträger verrechnet wird, eine klare Rechnung über diese auszustellen, die den Anforderungen für eine steuerliche Geltendmachung und Erstattung genügt.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40049965","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
