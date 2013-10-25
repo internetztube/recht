@@ -78,7 +78,7 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 zu übermitteln. Die Weitergabe von Daten durch Empfänger gemäß Z 1 und 2 ist nicht zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40135634","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40135646","since":"2013-10-25","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Amtshilfe**
 § 7. (1) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern sind gegenüber den Organen des Bundes, der Länder und der Gemeinden im Rahmen ihres gesetzmäßigen Wirkungsbereichs zur Hilfeleistung verpflichtet.
@@ -86,7 +86,7 @@ zu übermitteln. Die Weitergabe von Daten durch Empfänger gemäß Z 1 und 2 ist
 (3) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs den Behörden, gesetzlichen beruflichen Vertretungen, den Trägern der Sozialversicherung, den gesetzlich eingerichteten Patientenanwaltschaften sowie der Volksanwaltschaft auf Verlangen die zur Erfüllung derer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen.
 (4) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs den zuständigen Behörden der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaaten) und der Schweizerischen Eidgenossenschaft die zur Anwendung
 - 1. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1, sowie
-- 2. (Anm.: Tritt mit 25.10.2013 in Kraft.)
+- 2. der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45,
 erforderlichen Auskünfte gemäß Abs. 5, insbesondere im Wege des Binnenmarktinformationssystems (IMI), zu erteilen.
 (5) Die Auskunftspflicht gemäß Abs. 4 umfasst Informationen betreffend Angehörige des zahnärztlichen Berufs,
 - 1. die in Österreich in die Zahnärzteliste eingetragen sind oder waren, insbesondere über das Vorliegen von disziplinarrechtlichen, strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung des zahnärztlichen Berufs auswirken könnten, und
