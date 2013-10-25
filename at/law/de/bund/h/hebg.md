@@ -143,10 +143,10 @@ nicht berührt.
 (3) Hebammen sind bei der Erstattung der Anzeige gemäß Abs. 1 von der Entrichtung der Portogebühren befreit, sofern die Postbeförderung nicht eingeschrieben und nicht mit Zustellnachweis erfolgt. Die Kosten der betreffenden Beförderung werden, sofern diese nicht nach Maßgabe der bestehenden Gesetze Portofreiheit genießt, vom Bundesministerium für Gesundheit, Sport und Konsumentenschutz vergütet.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12137382","since":"1994-04-29"} -->
+<!-- {"label":"§ 9","id":"NOR40156286","since":"2013-10-25","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **Dokumentation**
-§ 9. (1) Freipraktizierende Hebammen haben bei Ausübung ihres Berufes ihre wesentlichen Feststellungen und Maßnahmen vor, während und nach der Geburt fortlaufend umfassend zu dokumentieren. Der zur Betreuung oder Beratung übernommenen Frau oder der zu ihrer gesetzlichen Vertretung befugten Person sind darüber alle Auskünfte zu erteilen. Die Dokumentation, die auch durch elektronische Datenverarbeitung erfolgen kann, hat insbesondere
+§ 9. (1) Hebammen haben bei Ausübung ihres Berufes ihre wesentlichen Feststellungen und Maßnahmen vor, während und nach der Geburt fortlaufend umfassend zu dokumentieren. Der zur Betreuung oder Beratung übernommenen Frau oder der zu ihrer gesetzlichen Vertretung befugten Person oder Personen, die von der Frau ausdrücklich als auskunftsberechtigt benannt wurden, sind darüber alle Auskünfte zu erteilen. Die Dokumentation, die auch durch elektronische Datenverarbeitung erfolgen kann, hat insbesondere
 - 1. persönliche Daten,
 - 2. geburtserhebliche Daten der Schwangeren, Daten der Gebärenden und Wöchnerin sowie des Neugeborenen und Säuglings,
 - 3. Angaben über die Geburt,
@@ -154,7 +154,20 @@ nicht berührt.
 - 5. Angaben über die Anwendung von Arzneispezialitäten und den zur Identifizierung dieser Arzneispezialitäten und der jeweiligen Chargen gemäß § 26 Abs. 7 Arzneimittelgesetz, BGBl. Nr. 158/1983, in der jeweils geltenden Fassung
 erforderlichen Daten
 zu enthalten.
-(2) Die Dokumentation ist mindestens zehn Jahre aufzubewahren.
+(2) Freiberuflich tätige Hebammen haben die Dokumentation mindestens zehn Jahre aufzubewahren. Der zur Betreuung oder Beratung übernommenen Frau, der zu ihrer gesetzlichen Vertretung befugten Person sowie Personen, die von der zur Betreuung und Beratung übernommenen Frau ausdrücklich als einsichtsberechtigt benannt wurden, ist auf Verlangen Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellung von Kopien zu ermöglichen.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40156297","since":"2013-10-25","amended_by":"BGBl. I Nr. 197/2013"} -->
+
+**Aufklärungspflicht**
+§ 9a. (1) Hebammen haben die zur Betreuung, Beratung und Pflege übernommene Frau oder die zu ihrer gesetzlichen Vertretung befugte Person insbesondere über
+- 1. Ablauf und Ausmaß der Hebammenbetreuung,
+- 2. notwendige Untersuchungen der Hebamme während Schwangerschaft, Geburt und Wochenbett,
+- 3. Anzeichen von Regelwidrigkeiten bei der Mutter oder beim Kind und
+- 4. bei freiberuflicher Berufsausübung die Kosten der Betreuung, Beratung und Pflege sowie den beruflichen Versicherungsschutz
+aufzuklären.
+(2) Im Rahmen der Aufklärung über die Kosten gemäß Abs. 1 Z 4 ist sicherzustellen, dass in jedem Fall die der Frau in Rechnung gestellten Kosten nach objektiven, nichtdiskriminierenden Kriterien berechnet werden, und insbesondere auch darüber informiert wird, welche Kosten von dem entsprechenden inländischen Träger der Sozialversicherung bzw. der Krankenfürsorge oder einem sonstigen Kostenträger voraussichtlich übernommen werden und welche von der Frau zu tragen sind.
+(3) Nach erbrachter Leistung haben Hebammen im Rahmen ihrer freiberuflichen Berufsausübung, sofern die Leistung nicht direkt mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge oder mit einem sonstigen Kostenträger verrechnet wird, eine klare Rechnung über diese auszustellen, die den Anforderungen für eine steuerliche Geltendmachung und Erstattung genügt.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40099842","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
@@ -192,7 +205,7 @@ zu enthalten.
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 3 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei von der Bundesministerin / vom Bundesminister für Gesundheit nominierte Sachverständige beizuziehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40120585","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40156288","since":"2014-01-01","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **Qualifikationsnachweis – EWR**
 § 12. (1) Folgende Qualifikationsnachweise, die einer/einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind als Qualifikationsnachweis der Hebamme nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen:
@@ -354,7 +367,7 @@ eingerichtet werden.
 (3) Die Landesgeschäftsstellen des Österreichischen Hebammengremiums haben in ihre Aufschrift einen auf ihren Wirkungskreis hinweisenden Zusatz aufzunehmen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40156292","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40156299","since":"2013-10-25","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **Wirkungskreis**
 § 40. (1) Das Österreichische Hebammengremium nimmt die gemeinsamen beruflichen, sozialen und wirtschaftlichen Belange der in Österreich tätigen Hebammen wahr, überwacht die Erfüllung der Berufspflichten der Hebammen und sorgt für die Wahrung des Berufsansehens des Hebammenstandes.
@@ -378,7 +391,7 @@ wahrzunehmen.
 - 2. öffentliche Daten seiner Mitglieder zu übermitteln.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40099845","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 41","id":"NOR40156293","since":"2013-10-25","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **Informationsrechte und -pflichten**
 § 41. (1) Die Behörden, Kammern und sonstige zur Vertretung von Standesinteressen berufenen Körperschaften öffentlichen Rechts sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches dem Österreichischen Hebammengremium auf Verlangen die zur Erfüllung seiner Obliegenheiten erforderlichen Auskünfte zu erteilen und es in seiner Wirksamkeit zu unterstützen. Das Österreichische Hebammengremium ist gegenüber diesen Einrichtungen zu
@@ -393,7 +406,10 @@ ein Mitglied zu verständigen.
 - 2. von der Einleitung, Fortsetzung und dem Ausgang von Verfahren über die Bestellung einer/eines Sachwalterin/Sachwalters für
 ein Mitglied zu verständigen und ihm eine Ausfertigung des rechtskräftigen Urteils bzw. Beschlusses zu übersenden.
 (5) Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der Ausübung des Hebammenberufs stehende Verwaltungsübertretungen handelt, verpflichtet, das Österreichische Hebammengremium von der Einleitung und Beendigung eines Verwaltungsstrafverfahrens gegen ein Mitglied zu verständigen und ihm eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden.
-(6) Das Österreichische Hebammengremium hat innerhalb seines Wirkungsbereichs den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft die zur Anwendung der Richtlinie 2005/36/EG erforderlichen Auskünfte gemäß Abs. 7 zu erteilen.
+(6) Das Österreichische Hebammengremium hat innerhalb seines Wirkungsbereichs den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft die zur Anwendung
+- 1. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen sowie
+- 2. der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung
+erforderlichen Auskünfte gemäß Abs. 7, insbesondere im Wege des Binnenmarktinformationssystems (IMI), zu erteilen.
 (7) Die Auskunftspflicht gemäß Abs. 6 umfasst Informationen betreffend Hebammen,
 - 1. die in Österreich in das Hebammenregister eingetragen sind oder waren, insbesondere über das Vorliegen von strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung des Hebammenberufs auswirken könnten, und
 - 2. die in Österreich den Hebammenberuf ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend Dienstleistungen als Hebamme erbringen wollen, über die Rechtmäßigkeit der Berufsausübung der/des Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen strafrechtlichen Sanktionen vorliegen.
@@ -675,7 +691,7 @@ Der Einhebungsmodus ist in der Beitragsordnung des Österreichischen Hebammengre
 (3) Ergänzungsausbildungen, die gemäß § 14 Abs. 6 in der Fassung vor der Novelle BGBl. I Nr. 57/2008 im Rahmen der Nostrifikation vorgeschrieben wurden, dürfen nach der vor diesem Zeitpunkt geltenden Rechtslage absolviert werden und sind bis spätestens 31. Dezember 2010 abzuschließen.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40156295","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
+<!-- {"label":"§ 61b","id":"NOR40156301","since":"2013-10-25","amended_by":"BGBl. I Nr. 197/2013"} -->
 
 **Umsetzung von Unionsrecht**
 § 61b. Durch dieses Bundesgesetz werden
