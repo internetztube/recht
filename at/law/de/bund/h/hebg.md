@@ -350,6 +350,7 @@ eingerichtet werden.
 - 6. Zurverfügungstellen von Informationen über sanitätsrechtliche Vorschriften an Hebammen aus dem Europäischen Wirtschaftsraum, die ihren Beruf in Österreich ausüben;
 - 7. Erstatten von Berichten, Gutachten und Vorschlägen in allen Fragen des Hebammenwesens über Aufforderung der Behörden, Erstatten von Stellungnahmen über Entwürfe von Gesetzen, Verordnungen und anderen Vorschriften, die den Hebammenstand berühren;
 - 8. Abschluß von Verträgen zur Regelung der Beziehungen der Hebammen zu den Trägern der Sozialversicherung;
+- 8a. Sorgetragung für den Abschluss einer Gruppenberufshaftpflichtversicherung;
 - 9. Dokumentation über die Fortbildung der Hebammen.
 (2a) Das Österreichische Hebammengremium hat
 - 1. die Aufgaben gemäß Abs. 2 Z 1 bis 3 im übertragenen Wirkungsbereich und
@@ -667,8 +668,9 @@ Der Einhebungsmodus ist in der Beitragsordnung des Österreichischen Hebammengre
 § 61b. Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
-- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
-- 4. und 5. (Anm.: aufgehoben durch BGBl. I Nr. 197/2013)
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 197/2013)
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 197/2013)
 in österreichisches Recht umgesetzt.
 
 ## § 61c
