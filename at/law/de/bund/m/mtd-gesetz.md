@@ -39,7 +39,7 @@ language_status: "official"
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40130001","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40155754","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Berufsberechtigung**
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
@@ -61,9 +61,9 @@ language_status: "official"
 (4a) Die Urkunde gemäß Abs. 4 hat die entsprechende Berufsbezeichnung (§ 10) zu enthalten.
 (5) Der (Die) Bundesminister (Bundesministerin) für Gesundheit und Frauen hat für Ausbildungen gemäß Abs. 4 nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen durch Verordnung festzulegen.
 (6) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat
-- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Änderung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in den gehobenen medizinisch-technischen Diensten zwei vom (von der) Bundesminister (Bundesministerin) für Gesundheit nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 5 beizuziehen,
+- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in den gehobenen medizinisch-technischen Diensten zwei vom (von der) Bundesminister (Bundesministerin) für Gesundheit nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 5 beizuziehen,
 - 2. bei der Entscheidung über Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in den gehobenen medizinisch-technischen Diensten das Einvernehmen des (der) Bundesministers (Bundesministerin) für Gesundheit einzuholen,
-- 3. eine Abschrift der Entscheidung über die Akkreditierung, die Änderung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in den gehobenen medizinisch-technischen Diensten dem (der) Bundesminister (Bundesministerin) für Gesundheit zu übermitteln und
+- 3. eine Abschrift der Entscheidung über die Akkreditierung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in den gehobenen medizinisch-technischen Diensten dem (der) Bundesminister (Bundesministerin) für Gesundheit zu übermitteln und
 - 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in den gehobenen medizinisch-technischen Diensten im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres dem (der) Bundesminister (Bundesministerin) für Gesundheit zu erstatten.
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 5 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei vom (von der) Bundesminister (Bundesministerin) für Gesundheit nominierte Sachverständige beizuziehen.
 
@@ -181,10 +181,16 @@ sofern dieser Tätigkeit eine Meldung gemäß § 7a Abs. 2 zugrunde liegt.
 (5) Die freiberufliche Tätigkeit darf aufgenommen werden, sobald die Meldung gemäß Abs. 2 bei der Bezirksverwaltungsbehörde eingelangt ist.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR12139598","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 7b","id":"NOR40155783","since":"2013-10-25"} -->
 
-**Werbebeschränkung**
-§ 7b. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
+**Werbebeschränkung, Informationspflicht und Rechnungslegung**
+§ 7b. (1) Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
+(2) Im Rahmen der freiberuflichen Berufsausübung haben Angehörige eines gehobenen medizinisch-technischen Dienstes die zur Behandlung übernommenen Patienten (Patientinnen) oder die zu ihrer gesetzlichen oder bevollmächtigten Vertretung befugten Personen insbesondere über
+- 1. den geplanten Behandlungsablauf,
+- 2. die Kosten der Behandlung und
+- 3. den beruflichen Versicherungsschutz
+zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist insbesondere auch darüber zu informieren, welche Behandlungskosten von dem entsprechenden inländischen Träger der Sozialversicherung, der Krankenfürsorge oder einem sonstigen Kostenträger voraussichtlich übernommen werden und welche von dem (der) betroffenen Patienten (Patientin) oder Klienten (Klientin) zu tragen sind. Dabei ist sicherzustellen, dass in jedem Fall die der behandelten Person in Rechnung gestellten Kosten nach objektiven, nichtdiskriminierenden Kriterien berechnet werden.
+(3) Nach erbrachter Leistung hat der (die) Angehörige des gehobenen medizinisch-technischen Dienstes, sofern die Leistung nicht direkt mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge oder mit einem sonstigen Kostenträger verrechnet wird, eine klare Rechnung über diese auszustellen, die den Anforderungen für eine steuerliche Geltendmachung und Erstattung genügt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40097354","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -266,11 +272,15 @@ zu führen.
 (3) Jede eigenmächtige Heilbehandlung ist zu unterlassen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40049920","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
+<!-- {"label":"§ 11a","id":"NOR40155786","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Dokumentation**
 § 11a. (1) Angehörige der gehobenen medizinisch-technischen Dienste haben bei Ausübung ihres Berufes die von ihnen gesetzten Maßnahmen zu dokumentieren.
-(2) Den betroffenen Patienten oder Klienten oder deren gesetzlichen Vertretern ist auf Verlangen Einsicht in die Dokumentation zu gewähren.
+(2) Auf Verlangen ist
+- 1. den betroffenen Patienten(-innen) oder Klienten(-innen),
+- 2. deren gesetzlichen Vertretern(-innen) oder
+- 3. Personen, die von den betroffenen Patienten(-innen) oder Klienten(-innen) bevollmächtigt wurden,
+Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellung von Kopien zu ermöglichen.
 (3) Bei freiberuflicher Berufsausübung sowie nach deren Beendigung sind die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen mindestens zehn Jahre aufzubewahren. Sofern Patienten oder Klienten durch eine andere zur freiberuflichen Ausübung eines entsprechenden gehobenen medizinisch-technischen Dienstes berechtigte Person weiterbetreut werden, kann die Dokumentation mit Zustimmung des Patienten oder Klienten oder deren gesetzlichen Vertretern durch diese weitergeführt werden.
 
 ## § 11b
@@ -702,6 +712,11 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 (2) Die zum Ablauf des 30. Juni 2008 anhängigen Verfahren gemäß § 6 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 (3) Ergänzungsausbildungen, die gemäß § 6 Abs. 6 in der Fassung vor der Novelle BGBl. I Nr. 57/2008 im Rahmen der Nostrifikation vorgeschrieben wurden, dürfen nach der vor diesem Zeitpunkt geltenden Rechtslage absolviert werden und sind bis spätestens 31. Dezember 2010 abzuschließen.
 
+## § 34b
+<!-- {"label":"§ 34b","id":"NOR40155792","since":"2013-10-25"} -->
+
+§ 34b. Ausbildungen an medizinisch-technischen Akademien, die vor dem 1. Jänner 2019 begonnen werden, sind nach den vor diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40097359","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
 
@@ -711,13 +726,13 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 betraut.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR40141372","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 35a","id":"NOR40155794","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Umsetzung von Unionsrecht**
 § 35a. Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 134/2002, in der Fassung des Beschlusses Nr. 2/2011 des Gemischten Ausschusses EU-Schweiz vom 30. September 2011 über die Änderung von Anhang III (Gegenseitige Anerkennung von Berufsqualifikationen) dieses Abkommens (2011/702/EU), ABl. Nr. L 277 vom 22.10.2011 S. 20;
-- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
 - 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
 - 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
 - 6. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
