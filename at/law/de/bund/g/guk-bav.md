@@ -13,7 +13,7 @@ language_status: "official"
 # Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40157482","since":"2013-10-01","amended_by":"BGBl. II Nr. 315/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40157554","since":"2013-10-26","amended_by":"BGBl. II Nr. 315/2013"} -->
 
 **Zielgruppe**
 § 1. (1) Für
@@ -29,10 +29,10 @@ ist ein Ausbildungsmodul „Unterstützung bei der Basisversorgung“ einzuricht
 durch den Rechtsträger der Ausbildung zugelassen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40080481","since":"2006-07-29"} -->
+<!-- {"label":"§ 2","id":"NOR40157483","since":"2013-10-26","amended_by":"BGBl. II Nr. 315/2013"} -->
 
 **Bewilligung des Ausbildungsmoduls**
-§ 2. Das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ bedarf der Bewilligung des/der Landeshauptmanns/Landeshauptfrau.
+§ 2. (1) Das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ bedarf der Bewilligung des/der Landeshauptmanns/Landeshauptfrau.
 (2) Die Bewilligung ist zu erteilen, wenn nachgewiesen wird, dass
 - 1. die für die Abhaltung des theoretischen Unterrichts erforderlichen Räumlichkeiten und Lehrmittel zur Verfügung stehen,
 - 2. die für die theoretische Ausbildung erforderlichen Lehrkräfte, welche hiezu fachlich und pädagogisch geeignet sind, vorhanden sind und
@@ -146,6 +146,12 @@ wurde, hat der/die Ausbildungsteilnehmer/Ausbildungsteilnehmerin das Ausbildungs
 (1b) Bei der Ausstellung des Zeugnisses für Personen gemäß § 1 Abs. 1 Z 5 entfällt der letzte Absatz des Textes des Zeugnismusters gemäß Anlage 2.
 (2) Die Ausstellung des Zeugnisses mittels automationsunterstützter Datenverarbeitung ist zulässig. Die Datenverarbeitungsregisternummer (DVR-Nummer) ist nur im Fall einer automationsunterstützten Datenverarbeitung anzuführen.
 (3) Das Zeugnis ist von der Leitung des Ausbildungsmoduls zu unterzeichnen und mit dem Rundsiegel der Ausbildungseinrichtung zu versehen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40157485","since":"2013-10-26","amended_by":"BGBl. II Nr. 315/2013"} -->
+
+**In- und Außerkrafttreten**
+§ 14. § 1 Abs. 1 Z 5 und Abs. 2 Z 1 sowie § 13 Abs. 1b in der Fassung der Verordnung BGBl. II Nr. 315/2013 treten mit 1. Oktober 2013 in Kraft und mit Ablauf des 31. Dezember 2017 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40080493","since":"2006-07-29"} -->
