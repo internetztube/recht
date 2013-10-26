@@ -13,22 +13,22 @@ language_status: "official"
 # Hebammen-EWR-Qualifikationsnachweis-Verordnung 2008
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40106251","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40157462","since":"2013-10-26","amended_by":"BGBl. II Nr. 314/2013"} -->
 
 **1. Abschnitt**
 **Allgemeines**
-**Umsetzung von Gemeinschaftsrecht**
+**Umsetzung von Unionsrecht**
 § 1. Durch diese Verordnung werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1, sowie
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihre Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006, S. 30, BGBl. III Nr. 162/2006,
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/25/EU, ABl. Nr. L 158 vom 10.06.2013 S. 368, sowie
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002, S. 6, zuletzt geändert durch den Beschluss Nr. 1/2012, ABl. Nr. L 103 vom 13.04.2012, S. 51,
 in österreichisches Recht umgesetzt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40106252","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40157463","since":"2013-10-26","amended_by":"BGBl. II Nr. 314/2013"} -->
 
 **Verweisungen**
 § 2. (1) Soweit in dieser Verordnung auf die Gesundheits- und Krankenpflege-EWR-Qualifikationsnachweis-Verordnung 2008 (GuK-EWRV 2008), BGBl. II Nr. 193/2008, verwiesen wird, ist diese in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in dieser Verordnung auf das Hebammengesetz (HebG), BGBl. Nr. 310/1994, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2008 und der Bundesministeriengesetz-Novelle 2009, BGBl. I Nr. 3, anzuwenden.
+(2) Soweit in dieser Verordnung auf das Hebammengesetz (HebG), BGBl. Nr. 310/1994, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 197/2013, anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40099077","since":"2007-10-20"} -->
@@ -101,14 +101,24 @@ begonnen wurde,
 (Artikel 23 Abs. 4 Richtlinie 2005/36/EG).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40099082","since":"2007-10-20"} -->
+<!-- {"label":"§ 8","id":"NOR40157464","since":"2013-10-26","amended_by":"BGBl. II Nr. 314/2013"} -->
 
-**Erworbene Rechte – Slowenien**
-§ 8. Als Qualifikationsnachweise der Hebamme sind vom früheren Jugoslawien ausgestellte Ausbildungsnachweise der Hebamme anzuerkennen, sofern
-- 1. sie eine Ausbildung abschließen, die vor dem 25. Juni 1991 begonnen wurde,
-- 2. von der zuständigen slowenischen Behörde bescheinigt wird, dass der Ausbildungsnachweis für die Ausübung des Hebammenberufs im slowenischen Hoheitsgebiet die gleichen Rechte verleiht wie der in der Anlage für Slowenien angeführte Ausbildungsnachweis, und
-- 3. eine Bescheinigung der gleichen Behörde darüber beigefügt ist, dass die betreffende Person während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig Tätigkeiten der Hebamme in Slowenien ausgeübt hat
+**Erworbene Rechte – Slowenien und Kroatien**
+§ 8. (1) Als Qualifikationsnachweise der Hebamme sind vom früheren Jugoslawien ausgestellte Ausbildungsnachweise der Hebamme anzuerkennen, sofern
+- 1. sie eine Ausbildung abschließen, die
+  - a) im Falle Sloweniens vor dem 25. Juni 1991 und
+  - b) im Falle Kroatiens vor dem 8. Oktober 1991
+begonnen wurde,
+- 2. von der zuständigen slowenischen bzw. kroatischen Behörde bescheinigt wird, dass der Ausbildungsnachweis für die Ausübung des Hebammenberufs im slowenischen bzw. kroatischen Hoheitsgebiet die gleichen Rechte verleiht wie der in der Anlage für Slowenien bzw. Kroatien angeführte Ausbildungsnachweis und
+- 3. eine Bescheinigung der gleichen Behörde darüber beigefügt ist, dass die betreffende Person während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig Tätigkeiten der Hebamme in Slowenien bzw. Kroatien ausgeübt hat
 (Artikel 23 Abs. 5 Richtlinie 2005/36/EG).
+(2) Die Erworbenen Rechte gemäß Abs. 1 und § 3 gelten nicht für folgende Ausbildungsnachweise, die in Kroatien vor dem 1. Juli 2013 erworben wurden:
+- 1. viša medicinska sestra ginekološko-opstetričkog smjera (Oberschwester/Oberpfleger für Frauenheilkunde und Geburtshilfe),
+- 2. medicinska sestra ginekološko-opstetričkog smjera (Krankenschwester/Krankenpfleger für Frauenheilkunde und Geburtshilfe),
+- 3. viša medicinska sestra primaljskog smjera (Oberschwester/Oberpfleger mit Hebammen-/Geburtshelferabschluss),
+- 4. medicinska sestra primaljskog smjera (Krankenschwester/Krankenpfleger mit Hebammen-/Geburtshelferabschluss),
+- 5. ginekološko-opstetrička primalja (Hebamme/Geburtshelfer für Frauenheilkunde und Geburtshilfe) und primalja (Hebamme/Geburtshelfer)
+(Artikel 43b Richtlinie 2005/36/EG).
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40099083","since":"2007-10-20"} -->
@@ -220,7 +230,7 @@ zu beurteilen. Ein Anpassungslehrgang bzw. eine Eignungsprüfung, der bzw. die m
 § 16. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für soziale Sicherheit und Generationen betreffend die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise von Hebammen aus dem Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft (Hebammen-EWR-Verordnung 2002 – Heb-EWRV 2002), BGBl. II Nr. 382/2002, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40157552","since":"2009-06-24","amended_by":"BGBl. II Nr. 184/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40157553","since":"2013-10-26","amended_by":"BGBl. II Nr. 314/2013"} -->
 
 **Anlage**
 **Ausbildungsnachweise der Hebammen gemäß Anhang V der Richtlinie 2005/36/EG**
@@ -238,6 +248,7 @@ zu beurteilen. Ein Anpassungslehrgang bzw. eine Eignungsprüfung, der bzw. die m
 | 9. | Irland | Certificate in Midwifery | An Board Altranais | 29. Juni 1979 |
 | 10. | Island | 1. Embættispróf í ljósmóðurfræði 2. Próf í ljósmæðrafræðum | 1. Háskóli Íslands 2. Ljósmæðraskóli Íslands | 1. Jänner 1994 |
 | 11. | Italien | Diploma d'ostetrica | Scuole riconosciute dallo Stato | 29. Juni 1979 |
+| 11a. | Kroatien | Svjedodžba ‚prvostupnik (baccalaureus) primaljstva/sveučilišna prvostupnica (baccalaurea) primaljstva‘ | — Medicinski fakulteti sveučilišta u Republici Hrvatskoj — Sveučilišta u Republici Hrvatskoj — Veleučilišta i visoke škole u Republici Hrvatskoj | 1. Juli 2013 |
 | 12. | Lettland | Diploms par vecmātes kvalifikācijas iegūšanu | Māsu skola | 1. Mai 2004 |
 | 13. | Litauen | 1. Aukštojo mokslo diplomas, nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją - Pažymėjimas, liudijantis profesinę praktiką akušerijoje | 1. Universitetas | 1. Mai 2004 |
 | 2. Aukštojo mokslo diplomas (neuniversitetinės studijos), nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją - Pažymėjimas, liudijantis profesinę praktiką akušerijoje | 2. Kolegija |
@@ -257,8 +268,7 @@ zu beurteilen. Ein Anpassungslehrgang bzw. eine Eignungsprüfung, der bzw. die m
 | 2. Absolventský diplom v študijnom odbore diplomovaná pôrodná asistentka | 2. Stredná zdravotnícka škola |
 | 24. | Slowenien | Diploma, s katero se podeljuje strokovni naslov „diplomirana babica/diplomirani babičar“ | 1. Univerza 2. Visoka strokovna šola | 1. Mai 2004 |
 | 25. | Spanien | - Título de Matrona - Título de Asistente obstétrico (matrona) - Título de Enfermería obstétricaginecológica | Ministerio de Educación y Cultura | 1. Jänner 1986 |
-| 26. | Tschechische Republik | 1. Diplom o ukončení studia ve studijním programu ošetřovatelství ve studijním oboru porodní asistentka (bakalář, Bc.) | 1. Vysoká škola zřízená nebo uznaná státem | 1. Mai 2004 |
-| - Vysvědčení o státní závěrečné zkoušce 2. Diplom o ukončení studia ve studijním oboru diplomovaná porodní asistentka (diplomovaný specialista, DiS.) - Vysvědčení o absolutoriu | 2. Vyšší odborná škola zřízená nebo uznaná státem |
+| 26. | Tschechische Republik | 1. Diplom o ukončení studia ve studijním programu ošetřovatelství ve studijním oboru porodní asistentka (bakalář, Bc.) 2. Diplom o ukončení studia ve studijním programu porodní asistence ve studijním oboru porodní asistentka (bakalář,Bc.) 3. Diplom o ukončení studia ve studijním oboru diplomovaná porodní asistentka (diplomovaný specialista, DiS.) | 1. Vysoká škola zřízená nebo uznaná státem 2. Vysoká škola zřízená nebo uznaná státem 3. Vyšší odborná škola zřízená nebo uznaná státem | 1. Mai 2004 |
 | 27. | Ungarn | Szülésznő bizonyítvány | Iskola/főiskola | 1. Mai 2004 |
 | 28. | Vereinigtes Königreich | Statement of registration as a Midwife on part 10 of the register kept by the United Kingdom Central Council for Nursing, Midwifery and Health visiting | Various | 29. Juni 1979 |
 | 29. | Zypern | Δίπλωμα στο μεταβασικό πρόγραμμα Μαιευτικής | Νοσηλευτική Σχολή | 1. Mai 2004 |
