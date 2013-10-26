@@ -19,7 +19,7 @@ language_status: "official"
 § 1. (1) Für
 - 1. Diplom-Sozialbetreuer/Diplom-Sozialbetreuerinnen mit dem Schwerpunkt Behindertenbegleitung,
 - 2. Fach-Sozialbetreuer/Fach-Sozialbetreuerinnen mit dem Schwerpunkt Behindertenbegleitung,
-- 3. Heimhelfer/Heimhelferinnen, soweit dieser Beruf in den landesrechtlichen Vorschriften vorgesehen ist, und
+- 3. Heimhelfer/Heimhelferinnen, soweit dieser Beruf in den landesrechtlichen Vorschriften vorgesehen ist,
 - 4. Personen, die im Rahmen eines Dienstverhältnisses zu Trägern von Einrichtungen der Behindertenbetreuung, die behördlich bewilligt sind oder der behördlichen Aufsicht unterliegen, behinderte Menschen in multiprofessionellen Teams, deren Aufgabe die ganzheitliche Begleitung und Betreuung der behinderten Menschen ist, betreuen,
 - 5. Zivildienstleistende, die eine Ausbildung oder Teile einer Ausbildung gemäß § 38a Zivildienstgesetz 1986, BGBl. Nr. 679/1986, in der Fassung der ZDG-Novelle 2013, BGBl. I Nr. 163/2013, absolvieren,
 ist ein Ausbildungsmodul „Unterstützung bei der Basisversorgung“ einzurichten.
