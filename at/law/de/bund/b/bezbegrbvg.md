@@ -100,16 +100,13 @@ des im § 5 Abs. 2 vorgesehenen Betrages zu Grunde zu legen ist.
 (4) Der Rechnungshof hat zugleich über die durchschnittlichen Einkommen einschließlich der Sozial- und Sachleistungen der gesamten Bevölkerung nach Branchen, Berufsgruppen und Funktionen getrennt zu berichten. Solange die hiefür erforderlichen statistischen Daten nicht zur Verfügung stehen, ist dieser Bericht auf Grund von Gutachten von Sachverständigen zu erstatten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40140711","since":"2013-01-01","amended_by":"BGBl. I Nr. 59/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40153792","since":"2013-10-29","amended_by":"BGBl. I Nr. 141/2013"} -->
 
 **Offenlegung**
-§ 9. (1) Der Präsident des Nationalrates und der Präsident des Bundesrates haben auf Grund der Meldungen gemäß § 6 Abs. 2 Z 2 und Abs. 3 Unv-Transparenz-G eine öffentliche Liste zu führen, in der die von den Abgeordneten zum Nationalrat sowie die von den Bundesräten gemeldeten Tätigkeiten unter Angabe des Rechtsträgers einzutragen sind. Die Summe der Einkommen ist entsprechend den Kategorien des § 6 Abs. 6 Unv-Transparenz-G zu veröffentlichen. Einkommen aus Vermögen sind nicht zu berücksichtigen.
-(2) Abs. 1 gilt für Abgeordnete zu den Landtagen mit der Maßgabe, dass die Liste vom Präsidenten des jeweiligen Landtages zu führen ist.
-
-## § 9a
-<!-- {"label":"§ 9a","id":"NOR40140712","since":"2013-01-01"} -->
-
-§ 9a. (1) Der Präsident des Nationalrates und der Präsident des Bundesrates haben die auf Grund der Meldungen gemäß §§ 2 Abs. 3a sowie 6 Abs. 2 Z 3 Unv-Transparenz-G gemeldeten leitenden ehrenamtlichen Tätigkeiten bei den auf der Homepage des Parlaments veröffentlichten Lebensläufen zu veröffentlichen.
+§ 9. (1) Der Präsident des Nationalrates und der Präsident des Bundesrates haben auf Grund der Meldungen gemäß § 6 Abs. 2 und 4 Unv-Transparenz-G eine öffentliche Liste zu führen, in der die von den Abgeordneten zum Nationalrat sowie die von den Mitgliedern des Bundesrates erfolgten Meldungen einzutragen sind. Die Summe der Einkommen ist entsprechend den Kategorien des § 6 Abs. 5 Unv-Transparenz-G zu veröffentlichen. Einkommen aus Vermögen sind nicht zu berücksichtigen.
+(2) Der Präsident des Nationalrates hat gemäß § 2 Abs. 3a Unv-Transparenz-G gemeldete ehrenamtliche Tätigkeiten bei den auf der Homepage des Parlaments veröffentlichten Lebensläufen zu veröffentlichen.
+(3) Die Veröffentlichungen nach Abs. 1 und 2 sind für die Dauer der Mitgliedschaft zum jeweiligen Vertretungskörper bzw. der Ausübung der jeweiligen Funktion aufrecht zu erhalten.
+(4) Abs. 1 und 3 gelten für Mitglieder der Landtage mit der Maßgabe, dass die Veröffentlichung durch den Präsidenten des jeweiligen Landtages zu erfolgen hat. Die Form der Veröffentlichung bleibt diesem überlassen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12016205","since":"1997-08-01"} -->

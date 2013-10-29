@@ -74,26 +74,30 @@ erteilt werden.
 (2) Jede Betätigung gemäß Abs. 1 bedarf überdies für die Bundesminister und Staatssekretäre der nachträglichen Genehmigung des Nationalrates und für die Mitglieder der Landesregierungen der nachträglichen Genehmigung des Landtages, von dem sie gewählt wurden. Eine solche Betätigung von Bundesministern, Staatssekretären, Mitgliedern der Landesregierungen erfolgt ehrenamtlich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40140747","since":"2013-01-01","amended_by":"BGBl. I Nr. 59/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40153788","since":"2013-10-29","amended_by":"BGBl. I Nr. 141/2013"} -->
 
-§ 6. (1) Der Nationalrat und der Bundesrat wählen aus ihrer Mitte nach dem Grundsatze der Verhältniswahl je einen eigenen Ausschuß (Unvereinbarkeitsausschuß), der über die Zulässigkeit der Beteiligung der Mitglieder des Nationalrates und des Bundesrates an den im § 4 aufgezählten Unternehmen zu entscheiden hat.
-(2) Die Mitglieder des Nationalrates oder Bundesrates haben innerhalb eines Monats nach erfolgtem Eintritt in diesen Vertretungskörper dem Präsidenten des Vertretungskörpers folgende Tätigkeiten zu melden:
-- 1. jede leitende Stellung, insbesondere als Mitglied im Vorstand, Geschäftsführer oder Aufsichtsrat in einer Aktiengesellschaft, einer Gesellschaft mit beschränkter Haftung, einer Stiftung oder in einer Sparkasse, unter Angabe der Bezüge
+§ 6. (Verfassungsbestimmung) (1) Der Nationalrat und der Bundesrat wählen aus ihrer Mitte nach dem Grundsatz der Verhältniswahl je einen eigenen Ausschuss (Unvereinbarkeitsausschuss), der, sofern gesetzlich nicht ausdrücklich anderes bestimmt ist, seine Beschlüsse mit einfacher Mehrheit fasst.
+(2) Die Mitglieder des Nationalrates oder Bundesrates haben innerhalb eines Monats nach erfolgtem Eintritt in diesen Vertretungskörper dem Präsidenten des Vertretungskörpers unter Angabe, ob aus dieser Tätigkeit Vermögensvorteile erzielt werden, folgende Tätigkeiten zu melden:
+- 1. jede leitende Stellung in einer Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse, insbesondere als Mitglied des Vorstandes oder Aufsichtsrates einer Aktiengesellschaft, als Geschäftsführer oder Mitglied des Aufsichtsrates einer Gesellschaft mit beschränkter Haftung, als Stiftungsvorstand oder Mitglied des Aufsichtsrates einer Stiftung oder als Mitglied des Vorstandes oder Sparkassenrates einer Sparkasse.
 - 2. jede sonstige Tätigkeit
-  - a) auf Grund eines Dienstverhältnisses unter Angabe des Dienstgebers,
-  - b) im selbständigen oder freiberuflichen Rahmen.
-Wird ein Einkommen im Rahmen einer Gesellschaft oder juristischen Person erzielt, ist auch diese anzugeben.
-- 3. jede leitende ehrenamtliche Tätigkeit unter Angabe des Rechtsträgers.
+  - a) auf Grund eines Dienst- oder Beschäftigungsverhältnisses unter Angabe des Dienstgebers;
+  - b) im selbständigen oder freiberuflichen Rahmen;
+  - c) als in eine politische Funktion gewählter oder bestellter Amtsträger, ausgenommen Tätigkeiten im unmittelbaren Zusammenhang mit einer Tätigkeit gemäß § 1 Z 3;
+  - d) als leitender Funktionär in einer gesetzlichen oder freiwilligen Interessenvertretung unter Angabe des Rechtsträgers;
+  - e) aus der darüber hinaus Vermögensvorteile erzielt werden, ausgenommen die Verwaltung des eigenen Vermögens.
+Werden Vermögensvorteile nach lit. a bis e im Rahmen einer Gesellschaft oder juristischen Person erzielt, so ist auch diese anzugeben.
+- 3. jede weitere leitende ehrenamtliche Tätigkeit unter Angabe des Rechtsträgers.
 Bei Aufnahme einer der in den Z 1 bis 3 genannten Tätigkeiten nach erfolgtem Eintritt in den Vertretungskörper hat die Meldung innerhalb eines Monats nach Aufnahme der Tätigkeit zu erfolgen.
-(3) Die Mitglieder des Nationalrates oder Bundesrates haben bis zum 30. Juni des Folgejahres die durchschnittlichen monatlichen Bruttobezüge einschließlich von Sachbezügen aus den gemäß Z 1 und Z 2 gemeldeten Tätigkeiten in der Form zu melden, dass sie angeben, in welche der in Abs. 6 angeführten Kategorien die Höhe der Einkünfte gem. Z 1 und Z 2 insgesamt fallen.
-(4) Über die Zulässigkeit der Beteiligung oder einer Tätigkeit nach Abs. 2 Z 1 entscheidet der Unvereinbarkeitsausschuss mit einfacher Stimmenmehrheit.
-(5) Mitglieder des Nationalrates oder Bundesrates üben die Funktion eines Mitgliedes des Aufsichtsrates in einer im § 4 aufgezählten Unternehmung, die gemäß Art. 126b Abs. 2 B-VG der Kontrolle des Rechnungshofes unterliegt, ehrenamtlich aus.
-(6) Bei Meldungen gem. Abs. 2 ist die jeweilige Kategorie der durchschnittlichen monatlichen Einkommenshöhe anzugeben, und zwar
-- 1. bis 1000 Euro (Kategorie 1)
-- 2. von 1001 bis 3500 Euro (Kategorie 2)
-- 3. von 3.501 bis 7.000 Euro (Kategorie 3) und
-- 4. von 7.001 bis 10.000 Euro (Kategorie 4) und
-- 5. über 10.000 Euro (Kategorie 5).
+(3) Mitglieder des Nationalrates oder Bundesrates üben die Funktion eines Mitgliedes des Aufsichtsrates in einer im Abs. 2 Z 1 aufgezählten Unternehmung, die gemäß Art. 126b Abs. 2 B-VG der Kontrolle des Rechnungshofes unterliegt, ehrenamtlich aus.
+(4) Die Mitglieder des Nationalrates oder Bundesrates haben bis zum 30. Juni des Folgejahres die durchschnittlichen monatlichen Bruttobezüge einschließlich von Sachbezügen eines Kalenderjahres aus den gemäß Abs. 2 Z 1 und Z 2 gemeldeten Tätigkeiten in der Form zu melden, dass sie angeben, in welche der in Abs. 5 angeführten Kategorien die Höhe der Einkommen gem. Abs. 2 Z 1 und Z 2 insgesamt fallen. Die Kategorie der durchschnittlichen monatlichen Einkommenshöhe ergibt sich beim Eintritt in den Vertretungskörper aus dem gesamten Einkommen jener Monate, die das Mitglied des Nationalrates oder Bundesrates im betreffenden Kalenderjahr zur Gänze dem jeweiligen Vertretungskörper angehört hat, geteilt durch die Anzahl dieser Monate und ist ebenfalls bis spätestens 30. Juni des Folgejahres anzugeben.
+(5) Bei Meldungen im Sinne des Abs. 4 ist die durchschnittliche monatliche Einkommenshöhe durch Angabe einer der folgenden Kategorien zu melden:
+- 1. von 1 bis 1 000 Euro (Kategorie 1);
+- 2. von 1 001 bis 3 500 Euro (Kategorie 2);
+- 3. von 3 501 bis 7 000 Euro (Kategorie 3);
+- 4. von 7 001 bis 10 000 Euro (Kategorie 4) und
+- 5. über 10 000 Euro (Kategorie 5).
+(6) Über die Zulässigkeit der Ausübung der gemeldeten Tätigkeiten gemäß Abs. 2 Z 1 entscheidet der Unvereinbarkeitsausschuss (Abs. 1).
+(7) Die gemäß Abs. 2, 4 und 5 bestehenden Meldepflichten gelten für die Mitglieder der Landtage sinngemäß.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR12016233","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
@@ -102,16 +106,15 @@ Bei Aufnahme einer der in den Z 1 bis 3 genannten Tätigkeiten nach erfolgtem Ei
 (2) (Verfassungsbestimmung) Über die Zulässigkeit der weiteren Ausübung einer solchen Tätigkeit entscheidet der Unvereinbarkeitsausschuß – im Falle der Mitglieder der Landtage der zuständige Ausschuß der Landtage – mit einfacher Stimmenmehrheit. Richtern, Staatsanwälten, Beamten im Exekutivdienst (Wachebeamten) sowie im übrigen öffentlichen Sicherheitsdienst, Beamten im militärischen Dienst und Bediensteten im Finanz- oder Bodenschätzungsdienst ist die weitere Ausübung ihrer dienstlichen Aufgaben untersagt, es sei denn, der Ausschuß beschließt im Einzelfall, daß die weitere Ausübung zulässig ist, weil ungeachtet der Mitgliedschaft im Vertretungskörper auf Grund der im Einzelfall obliegenden Aufgaben eine objektive und unbeeinflußte Amtsführung gewährleistet ist. Sonstigen öffentlich Bediensteten ist die Ausübung einer Tätigkeit untersagt, wenn dies der Ausschuß beschließt, weil eine objektive und unbeeinflußte Amtsführung nicht gewährleistet ist. In diesen Fällen ist dem betroffenen Mitglied des Nationalrates oder Bundesrates innerhalb von zwei Monaten ein mindestens gleichwertiger, zumutbarer Arbeitsplatz zuzuweisen oder, wenn dies nicht möglich ist, mit seiner Zustimmung ein möglichst gleichwertiger Arbeitsplatz; verweigert das Mitglied seine Zustimmung, ist es mit Ablauf dieser Frist unter Entfall der Dienstbezüge außer Dienst zu stellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12010557","since":"1983-06-24"} -->
+<!-- {"label":"§ 7","id":"NOR40153789","since":"2013-10-29","amended_by":"BGBl. I Nr. 141/2013"} -->
 
 § 7. (1) Der Unvereinbarkeitsausschuß hat innerhalb dreier Monate Beschluß zu fassen; er teilt seine Beschlüsse dem Präsidenten oder Vorsitzenden mit, der sie dem Vertretungskörper zur Kenntnis bringt.
-(2) Lautet der Beschluß dahin, daß eine im § 4 erwähnte Beteiligung mit der Ausübung des Mandates unvereinbar ist, so hat der Präsident oder Vorsitzende den Betroffenen hievon zu verständigen und ihn aufzufordern, ihm innerhalb von drei Monaten nachzuweisen, daß er dem Beschluß entsprochen habe. Der Präsident oder Vorsitzende hat nach Ablauf dieser Frist dem Vertretungskörper Bericht zu erstatten.
-(BGBl. Nr. 545/1980, Art. I Z 6)
+(2) Lautet der Beschluß dahin, daß eine in § 6 Abs. 2 Z 1 erwähnte Tätigkeit mit der Ausübung des Mandates unvereinbar ist, so hat der Präsident oder Vorsitzende den Betroffenen hievon zu verständigen und ihn aufzufordern, ihm innerhalb von drei Monaten nachzuweisen, daß er dem Beschluß entsprochen habe. Der Präsident oder Vorsitzende hat nach Ablauf dieser Frist dem Vertretungskörper Bericht zu erstatten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12010558","since":"1983-06-24"} -->
+<!-- {"label":"§ 8","id":"NOR40153790","since":"2013-10-29","amended_by":"BGBl. I Nr. 141/2013"} -->
 
-§ 8. Mitglieder eines Landtages oder die im § 1 Z 2 bezeichneten Personen können eine der im § 4 erwähnten Stellen nur mit Zustimmung des betreffenden Landtages oder der betreffenden Gemeindevertretung bekleiden; das für diese Zustimmung einzuschlagende Verfahren richtet sich nach den landesgesetzlichen Bestimmungen. Wenn diese Zustimmung nicht erteilt wird, ist § 7 sinngemäß anzuwenden.
+§ 8. Mitglieder eines Landtages oder die im § 1 Z 2 bezeichneten Personen können eine der im § 6 Abs. 2 Z 1 oder § 4 erwähnten Stellen nur mit Zustimmung des betreffenden Landtages oder der betreffenden Gemeindevertretung bekleiden; das für diese Zustimmung einzuschlagende Verfahren richtet sich nach den landesgesetzlichen Bestimmungen. Wenn diese Zustimmung nicht erteilt wird, ist § 7 sinngemäß anzuwenden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12010559","since":"1983-06-24"} -->
@@ -119,10 +122,10 @@ Bei Aufnahme einer der in den Z 1 bis 3 genannten Tätigkeiten nach erfolgtem Ei
 § 9. Gegen die im § 1 aufgezählten Funktionäre kann auf Mandatsverlust erkannt werden, wenn sie ihre Stellung in gewinnsüchtiger Absicht mißbrauchen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12010560","since":"1983-06-24"} -->
+<!-- {"label":"§ 10","id":"NOR40153791","since":"2013-10-29","amended_by":"BGBl. I Nr. 141/2013"} -->
 
-§ 10. (1) (Verfassungsbestimmung) Wenn eine der im § 1 genannten Personen entgegen dem Beschluß des Unvereinbarkeitsausschusses oder des nach der Landesgesetzgebung zuständigen Ausschusses des Landtages eine Berufstätigkeit im Sinne des § 2 ausübt oder eine der im § 4 bezeichneten Stellen trotz Versagens der Genehmigung inne hat, kann der nach diesem Bundesgesetz in Betracht kommende Vertretungskörper beim Verfassungsgerichtshof den Antrag stellen, auf Verlust des Amtes oder Mandates zu erkennen. Für den Nationalrat und den Bundesrat wird ein solcher Antrag durch den Unvereinbarkeitsausschuß (§ 6) gestellt. (BGBl. Nr. 545/1980, Art. I Z 7)
-(2) (Verfassungsbestimmung) Ob bestimmte Tatsachen unter § 9 fallen, hat der betreffende Vertretungskörper untersuchen zu lassen. Für den Nationalrat und den Bundesrat führt die Untersuchung der Unvereinbarkeitsausschuß (§ 6 Abs. 1), der bei der Entscheidung den § 6 Abs. 3 sinngemäß anzuwenden hat.
+§ 10. (1) (Verfassungsbestimmung) Wenn eine der im § 1 genannten Personen entgegen dem Beschluß des Unvereinbarkeitsausschusses oder des nach der Landesgesetzgebung zuständigen Ausschusses des Landtages eine Berufstätigkeit im Sinne des § 2 ausübt oder eine der im § 4 oder § 6 Abs. 2 Z 1 bezeichneten Stellen trotz Versagens der Genehmigung inne hat, kann der nach diesem Bundesgesetz in Betracht kommende Vertretungskörper beim Verfassungsgerichtshof den Antrag stellen, auf Verlust des Amtes oder Mandates zu erkennen. Für den Nationalrat und den Bundesrat wird ein solcher Antrag durch den Unvereinbarkeitsausschuß (§ 6) gestellt. (BGBl. Nr. 545/1980, Art. I Z 7)
+(2) (Verfassungsbestimmung) Ob bestimmte Tatsachen unter § 9 fallen, hat der betreffende Vertretungskörper untersuchen zu lassen. Für den Nationalrat und den Bundesrat führt die Untersuchung der Unvereinbarkeitsausschuss (§ 6 Abs. 1).
 (3) (Verfassungsbestimmung) Wenn nach Abs. 2 festgestellt wurde, daß eine Handlungsweise unter § 9 fällt, ist Abs. 1 sinngemäß anzuwenden.
 (4) Dem Betroffenen sind in den Fällen der Abs. 1 und 2 vor der Antragstellung von der antragstellenden Körperschaft die gegen ihn vorgebrachten Tatsachen mitzuteilen; es ist ihm Gelegenheit zur Äußerung zu geben.
 
