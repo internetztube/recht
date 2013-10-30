@@ -13,13 +13,13 @@ language_status: "official"
 # Konjunkturstatistik im Produzierenden Bereich
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40040566","since":"2003-04-12"} -->
+<!-- {"label":"§ 1","id":"NOR40157746","since":"2013-10-30","amended_by":"BGBl. II Nr. 327/2013"} -->
 
 **Anordnung zur Erstellung der Statistik**
 § 1. Die Bundesanstalt Statistik Österreich hat zur Erfüllung der Verpflichtungen Österreichs auf Grund
 - 1. der Verordnung (EWG) Nr. 3924/91 zur Einführung einer Gemeinschaftserhebung über die Produktion von Gütern,
 - 2. der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken und
-- 3. der Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft
+- 3. der Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union
 gemäß dieser Verordnung Konjunkturerhebungen durchzuführen und die entsprechenden Konjunkturstatistiken im “Produzierenden Bereich” zu erstellen.
 
 ## § 2
@@ -138,12 +138,14 @@ die eine Tätigkeit gemäß den Abteilungen 05 bis 43 der nach § 4 Abs. 5 des B
 § 12. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40092090","since":"2008-01-01","amended_by":"BGBl. II Nr. 315/2007"} -->
+<!-- {"label":"§ 13","id":"NOR40157754","since":"2013-10-30","amended_by":"BGBl. II Nr. 327/2013"} -->
 
 **Schluss- und Übergangsbestimmungen**
 § 13. (1) Diese Verordnung tritt mit 1. Jänner 2008 in Kraft.
 (2) Die §§ 1, 3, 4, 6 und 10a Abs. 1 Z 2 sowie Abs. 2 bis 4 in der Fassung BGBl. II Nr. 70/2005 finden auf Berichtsperioden bis einschließlich Dezember 2007 Anwendung.
 (3) § 11 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 315/2007 findet auf die Veröffentlichung von Ergebnissen für Berichtsperioden ab Jänner 2009 Anwendung. Die Ergebnisse der Konjunkturstatistik über Berichtsperioden bis einschließlich Dezember 2008 sind gemäß § 10a Abs. 1 Z 1 in der Fassung BGBl. II Nr. 70/2005 zu veröffentlichen.
+(4) Der Titel, die § 3 Abs. 1, 5 und 6, § 4 Abs. 1 Z 2 bis 5 sowie § 4 Abs. 2 Z 2, § 5 Abs. 1 Z 1 lit. a, § 5 Abs. 3, § 6, § 7, § 8, § 11 Abs. 1 Z 2 lit. a, § 11 Abs. 1 Z 2 lit. d und e, § 14 in der Fassung der Verordnung BGBl. II Nr. 327/2013 treten mit 1. Jänner 2014 in Kraft.“
+(5) Die §§ 3 bis 8 und 11 in der Fassung BGBl. II Nr. 315/2007 finden auf Berichtsperioden bis einschließlich Dezember 2013 Anwendung.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40092091","since":"2008-01-01","amended_by":"BGBl. II Nr. 315/2007"} -->
