@@ -61,12 +61,13 @@ language_status: "official"
 (5) Übermittlungen nach Abs. 1 können im Wege des automationsunterstützten Datenverkehrs erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40142156","since":"2012-08-31","amended_by":"BGBl. II Nr. 287/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40157569","since":"2013-10-30","amended_by":"BGBl. II Nr. 322/2013"} -->
 
 **Inkrafttreten**
 § 4. (1) Diese Verordnung tritt am 1. Jänner 1998 in Kraft.
 (2) Die §§ 1 Abs. 1 und 2, 2 Abs. 1 Z 4 sowie 3 Abs. 1, Abs. 2 Z 3 und Abs. 3 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 2/2010 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (3) § 3 Abs. 1 Z 5 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 287/2012 treten mit 1. September 2012 in Kraft.
+(4) Die §§ 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 322/2013 treten mit 1. November 2013 in Kraft; die Anlage in der bis zu diesem Zeitpunkt geltenden Fassung tritt mit 31. Oktober 2014 außer Kraft. Solange die Personenstandsbücher gemäß § 61 Abs. 4 des Personenstandsgesetzes 2013 (PStG 2013), BGBl. I Nr. 16/2013, weiterzuführen sind, erfolgt das Zur-Verfügung-Stellen im Wege des ZPR durch schriftliche Mitteilungen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142157","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
