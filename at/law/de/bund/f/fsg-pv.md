@@ -374,13 +374,11 @@ Die Auditoren haben sich in Zeiträumen von jeweils drei Jahren nach Absolvierun
 (13) § 7 Abs. 2 Z 1.1., Z 1.2., Z 3 und Z 3.1. in der Fassung BGBl. II Nr. 289/2013 treten am 1. Jänner 2014 in Kraft. § 7 Abs. 2 Z 1.3. in der Fassung BGBl. II Nr. 289/2013 tritt am 1. Jänner 2019 in Kraft. Anlage 1 in der Fassung BGBl. II Nr. 289/2013 tritt am 1. November 2013 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40095620","since":"2008-10-01","amended_by":"BGBl. II Nr. 46/2008"} -->
+<!-- {"label":"Anl. 1","id":"NOR40156568","since":"2013-11-01","amended_by":"BGBl. II Nr. 289/2013"} -->
 
-**Anlage 1**
-/Dokumente/Bundesnormen/NOR40095620/image001.jpg
-/Dokumente/Bundesnormen/NOR40095620/image002.png
-/Dokumente/Bundesnormen/NOR40095620/image003.png
-/Dokumente/Bundesnormen/NOR40095620/image004.png
+**(Anm.: Anlage 1)**
+| PRÜFUNGSPROTOKOLL | Gemäß FSG § 11 Abs. 7 |
+(Anm.: Prüfungsprotokolle als PDF dokumentiert)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40140906","since":"2012-07-05","amended_by":"BGBl. II Nr. 244/2012"} -->
