@@ -110,10 +110,11 @@ language_status: "official"
 § 14. Die Voraussetzungen, die Wirkungen und die Aufhebung einer Todeserklärung oder einer Beweisführung des Todes sind nach dem letzten bekannten Personalstatut des Verschollenen zu beurteilen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12031301","since":"1979-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40154196","since":"2013-11-01","amended_by":"BGBl. I Nr. 158/2013"} -->
 
-**Entmündigung**
-§ 15. Die Voraussetzungen, die Wirkungen und die Aufhebung einer Entmündigung sind nach dem Personalstatut des Betroffenen zu beurteilen.
+**Maßnahmen zum Schutz Erwachsener**
+§ 15. (1) Die Voraussetzungen, die Wirkungen und die Aufhebung von Maßnahmen zum Schutz der Person und des Vermögens eines Erwachsenen, der aufgrund einer Beeinträchtigung oder der Unzulänglichkeit seiner persönlichen Fähigkeiten nicht in der Lage ist, seine Interessen zu schützen, sind nach seinem Personalstatut zu beurteilen.
+(2) Die Bedingungen der Durchführung einer Maßnahme nach Abs. 1 sind nach dem Recht des Staates zu beurteilen, in dem sie durchgeführt wird.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12031302","since":"1979-01-01"} -->
