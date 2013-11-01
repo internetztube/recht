@@ -21,52 +21,53 @@ language_status: "official"
 (3) Abweichend von den Abs. 1 und 2 kann die Landesregierung im Einvernehmen mit dem Staatsbürgerschaftswerber auch einen anderen Prüfungstermin festlegen. Sie hat ihn über diese Möglichkeit zu informieren. Im Fall der einvernehmlichen Festlegung des Prüfungstermins hat sie dem Staatsbürgerschaftswerber die Abgrenzung des Prüfungsstoffs (§ 2) und den Ort der Prüfung bekannt zu geben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40076908","since":"2006-04-04"} -->
+<!-- {"label":"§ 2","id":"NOR40155824","since":"2013-11-01","amended_by":"BGBl. II Nr. 260/2013"} -->
 
 **Prüfungsgebiete und Prüfungsstoff**
 § 2. (1) Die einzelnen Prüfungsfragen sind aus den folgenden Prüfungsgebieten zu entnehmen und auf dem Prüfungsbogen entsprechend erkennbar zu machen:
-- 1. Prüfungsgebiet 1: Grundkenntnisse der demokratischen Ordnung der Republik Österreich;
+- 1. Prüfungsgebiet 1: Grundkenntnisse der demokratischen Ordnung der Republik Österreich und die sich daraus ableitbaren Grundprinzipien;
 - 2. Prüfungsgebiet 2: Grundkenntnisse über die Geschichte Österreichs;
 - 3. Prüfungsgebiet 3: Grundkenntnisse über die Geschichte des Bundeslandes.
 (2) Die Prüfungsgebiete 1 und 2 bilden die Prüfungsstoffabgrenzung I (§ 10a Abs. 6 StbG) und umfassen die in der Anlage A festgelegten Themenbereiche.
 (3) Das Prüfungsgebiet 3 bildet die Prüfungsstoffabgrenzung II (§ 10a Abs. 7 StbG) und umfasst die nach der Verordnung der jeweiligen Landesregierung festgelegten Themenbereiche.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40076909","since":"2006-04-04"} -->
+<!-- {"label":"§ 3","id":"NOR40155825","since":"2013-11-01","amended_by":"BGBl. II Nr. 260/2013"} -->
 
 **Prüfungsbogen, Prüfungsfragen und Prüfungsart**
-§ 3. (1) Der Prüfungsbogen hat insgesamt 18 Fragen zu umfassen, die mit jeweils einem Punkt zu bewerten sind. Aus jedem Prüfungsgebiet (§ 2 Abs. 1) sind sechs Fragen zusammenzustellen.
-(2) Die Prüfungsfragen sind so zu formulieren, dass vom Prüfungsteilnehmer unter mehreren, mindestens jedoch drei vorgegebenen Antworten die jeweils richtige Antwort erkannt werden muss („Multiple Choice“-Prüfung).
+§ 3. (1) Der Prüfungsbogen hat insgesamt 18 Fragen zu umfassen, wobei aus jedem Prüfungsgebiet (§ 2 Abs. 1) sechs Prüfungsfragen mit jeweils vier vorgegebenen Antwortmöglichkeiten, von denen jedenfalls eine, höchstens jedoch drei richtig sind, zusammenzustellen sind.
+(2) Die Prüfungsfragen und -antworten sind so zu formulieren, dass vom Prüfungsteilnehmer unter den vier vorgegebenen Antwortmöglichkeiten die jeweils richtige Antwort oder die jeweils richtigen Antworten erkannt werden müssen. Hat der Prüfungsteilnehmer die Prüfungsfrage vollständig richtig beantwortet, erhält er dafür einen Punkt, bei nur teilweise richtiger Beantwortung im Falle mehrfacher richtiger Antwortmöglichkeiten, erhält er die entsprechenden Teilpunkte. Hat der Prüfungsteilnehmer eine falsche Antwort ausgewählt, wird die Prüfungsfrage mit null Punkten bewertet.
 (3) Um die selbständige Beantwortung der Fragen durch die einzelnen Prüfungsteilnehmer zu gewährleisten, können für den jeweiligen Prüfungstermin auch mehrere unterschiedliche Prüfungsbögen verwendet werden.
 (4) Bei der Zusammenstellung der Prüfungsfragen ist darauf Bedacht zu nehmen, dass den Prüfungsteilnehmern für die Beantwortung ein Zeitraum von zwei Stunden zur Verfügung steht (§ 4 Abs. 2).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40076910","since":"2006-04-04"} -->
+<!-- {"label":"§ 4","id":"NOR40155826","since":"2013-11-01","amended_by":"BGBl. II Nr. 260/2013"} -->
 
 **Durchführung der Prüfung**
 § 4. (1) Für die Durchführung der Prüfung sind die geeigneten Räumlichkeiten zur Verfügung zu stellen. Die Prüfungen sind nicht öffentlich.
 (2) Die Dauer der Prüfung hat zwei Stunden zu betragen.
 (3) Jeder Prüfungsteilnehmer hat die Prüfungsfragen selbständig und ohne Verwendung von Hilfsmitteln zu beantworten.
-(4) Aufsichtsorgane in der erforderlichen Zahl haben für den geordneten Ablauf der Prüfung zu sorgen. Das leitende Aufsichtsorgan hat ein Prüfungsprotokoll zu führen, in das der Ort und die Zeit der Prüfung, die Namen der Aufsichtsorgane, die Namen der Prüfungsteilnehmer, die gestellten Prüfungsfragen, die Anzahl der abgegebenen Prüfungsbögen sowie allfällige besondere Vorkommnisse aufzunehmen sind.
-(5) Die Prüfungsbögen sind spätestens nach Ablauf der Prüfungsdauer (Abs. 2) an die Aufsichtsorgane zu übergeben.
-(6) Beantwortet der Prüfungsteilnehmer die Prüfungsfragen mit fremder Hilfe oder durch die Verwendung von Hilfsmitteln, so gilt die Prüfungsarbeit als „Nicht bestanden“. Diese Umstände sind im Prüfungsprotokoll zu vermerken.
+(4) Aufsichtsorgane in der erforderlichen Zahl haben für den geordneten Ablauf der Prüfung zu sorgen. Das leitende Aufsichtsorgan hat ein Prüfungsprotokoll zu führen, in das der Ort und die Zeit der Prüfung, die Namen der Aufsichtsorgane, die Namen der Prüfungsteilnehmer, die gestellten Prüfungsfragen, die Anzahl der abgegebenen oder bei automationsunterstützter Beantwortung, die Anzahl der übermittelten Prüfungsbögen sowie allfällige besondere Vorkommnisse aufzunehmen sind.
+(5) Die Prüfungsbögen sind spätestens nach Ablauf der Prüfungsdauer (Abs. 2) an die Aufsichtsorgane zu übergeben oder bei automationsunterstützter Beantwortung an diese zu übermitteln.
+(6) Die Beantwortung der Prüfungsfragen durch den Prüfungsteilnehmer mit fremder Hilfe oder unter Verwendung von Hilfsmitteln sowie eine verspätete Abgabe oder Übermittlung des Prüfungsbogens sind im Prüfungsprotokoll zu vermerken.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40076911","since":"2006-04-04"} -->
+<!-- {"label":"§ 5","id":"NOR40155827","since":"2013-11-01","amended_by":"BGBl. II Nr. 260/2013"} -->
 
 **Beurteilung und Prüfungszeugnis**
 § 5. (1) Die abgegebenen Prüfungsarbeiten sind ohne unnötige Verzögerung zu korrigieren und mit „Bestanden“ oder „Nicht bestanden“ zu beurteilen.
 (2) Mit „Bestanden“ sind alle Prüfungsarbeiten zu beurteilen, die
 - 1. in jedem Prüfungsgebiet (§ 2 Abs. 1) zumindest die Hälfte der vorgesehenen Punkte oder
-- 2. in Summe zumindest zwei Drittel der zu erreichenden Punkteanzahl (§ 4 Abs. 1)
-aufweisen. Alle übrigen Prüfungsarbeiten sind mit „Nicht bestanden“ zu beurteilen.
+- 2. in Summe zumindest zwei Drittel der zu erreichenden Punkteanzahl
+aufweisen. Alle übrigen Prüfungsarbeiten einschließlich derer, die mit fremder Hilfe oder unter Verwendung von Hilfsmitteln angefertigt worden sind, und jener, die verspätet abgegeben worden sind, sind mit „Nicht bestanden“ zu beurteilen.
 (3) Den Prüfungsteilnehmern, deren Prüfungsarbeiten mit „Bestanden“ beurteilt worden sind, ist jeweils ein dem Muster der Anlage B entsprechendes Prüfungszeugnis auszustellen und zu übermitteln. Prüfungsteilnehmer, deren Prüfungsarbeiten mit „Nicht bestanden“ beurteilt worden sind, sind darüber in Kenntnis zu setzen und auf die Möglichkeit von Wiederholungsprüfungen (§ 6) hinzuweisen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40076912","since":"2006-04-04"} -->
+<!-- {"label":"§ 6","id":"NOR40155828","since":"2013-11-01","amended_by":"BGBl. II Nr. 260/2013"} -->
 
 **Wiederholungsprüfungen**
-§ 6. (1) Prüfungen, die mit „Nicht bestanden“ beurteilt worden sind, können innerhalb der Entscheidungsfrist gemäß § 73 Abs. 1 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 10/2004, wiederholt werden.
+§ 6. (1) Prüfungen, die mit „Nicht bestanden“ beurteilt worden sind, können beliebig oft wiederholt werden.
+(1a) Der Ablauf der Frist gemäß § 73 Abs. 1 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011, zur Entscheidung über die Verleihung der Staatsbürgerschaft wird durch nicht bestandene Prüfungen und Wiederholungsprüfungen gemäß Abs. 1 nicht gehemmt.
 (2) Die Landesregierung hat den Termin der Wiederholungsprüfung im Einvernehmen mit dem Staatsbürgerschaftswerber festzulegen und ihm den Ort der Prüfung bekannt zu geben.
 (3) Für die Durchführung von Wiederholungsprüfungen gelten die §§ 2 bis 5 sinngemäß.
 
@@ -75,6 +76,12 @@ aufweisen. Alle übrigen Prüfungsarbeiten sind mit „Nicht bestanden“ zu beu
 
 **Sprachliche Gleichbehandlung**
 § 7. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40155830","since":"2013-11-01","amended_by":"BGBl. II Nr. 260/2013"} -->
+
+**Übergangsbestimmungen**
+§ 8. Prüfungen, die zwischen dem 1. September und dem 31. Oktober 2013 mit „Nicht bestanden“ beurteilt worden sind, können bis zum 31. Dezember 2013 nach den Bestimmungen der Staatsbürgerschaftsprüfungs-Verordnung in der Fassung BGBl. II Nr. 138/2006 wiederholt werden. Darüber hinaus bleibt die Möglichkeit zur Ablegung von Wiederholungsprüfungen gemäß § 6 in der Fassung BGBl. II Nr. 260/2013 unberührt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40155831","since":"2013-09-06","amended_by":"BGBl. II Nr. 260/2013"} -->
