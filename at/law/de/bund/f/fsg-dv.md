@@ -607,14 +607,14 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 (10) Anlage 1 in der Fassung BGBl. II Nr. 290/2013 tritt mit 1. November 2013 in Kraft. Führerscheine nach dem Muster der bisherigen Rechtslage dürfen bis 1. März 2014 ausgegeben (versendet) werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40146671","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40156576","since":"2013-11-01","amended_by":"BGBl. II Nr. 290/2013"} -->
 
 **Anlage 1**
 Darstellung nicht in Originalgröße
-**Vorderseite**
-/Dokumente/Bundesnormen/NOR40146671/image001.png
+**Vorderseite:**
+/Dokumente/Bundesnormen/NOR40156576/image001.png
 **Rückseite:**
-/Dokumente/Bundesnormen/NOR40146671/image002.png
+/Dokumente/Bundesnormen/NOR40156576/image002.png
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40146672","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
