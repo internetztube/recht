@@ -937,9 +937,9 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 (2) Fehlt ein Aufenthalt im Inland, so ist das Gericht zuständig, in dessen Sprengel der gesetzliche Vertreter seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland, sofern es sich um einen Minderjährigen handelt, das Gericht, in dessen Sprengel ein Elternteil den gewöhnlichen Aufenthalt hat, sofern es sich um einen sonstigen Pflegebefohlenen handelt, das Gericht seines letzten gewöhnlichen Aufenthalts im Inland; sonst das Bezirksgericht Innere Stadt Wien.
 
 ## § 109a
-<!-- {"label":"§ 109a","id":"NOR40013440","since":"2001-03-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 109a","id":"NOR40154195","since":"2013-11-01","amended_by":"BGBl. I Nr. 158/2013"} -->
 
-§ 109a. Für die Anerkennung und Vollstreckbarerklärung ausländischer Entscheidungen über die Obsorge und das Recht auf persönlichen Verkehr ist das in § 109 bezeichnete Bezirksgericht zuständig, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Gemeinschaften anderes bestimmt ist.
+§ 109a. Für die Anerkennung und Vollstreckbarerklärung ausländischer Entscheidungen über die Obsorge und die persönlichen Kontakte, die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2 AußStrG) und ausländischer Maßnahmen zum Schutz eines Erwachsenen (§ 131a Abs. 3 AußStrG) ist das in § 109 bezeichnete Bezirksgericht zuständig, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12020902","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
