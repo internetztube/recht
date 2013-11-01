@@ -1847,6 +1847,12 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (25) Die §§ 9 Abs. 4, 10 Abs. 2, 24 Abs. 3a, § 41 Abs. 4, 54 Abs. 2, 102b, 106a, 121 Abs. 5, 133a Abs. 1 und Abs. 3 bis 6, 147 Abs. 1,156c Abs. 1a, 156d Abs. 1 und Abs. 3 und 158 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013, treten mit 1. Jänner 2013 in Kraft. § 156c Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013, gilt jedoch für Verurteilte nicht, die am 1. Jänner 2013 bereits im elektronisch überwachten Hausarrest angehalten werden.
 (26) Die §§ 10 Abs. 1a, 12 Abs. 2, 13 Abs. 2, 16 Abs. 3, 16a, 17, 18 samt Überschrift, 18a samt Überschrift, 18b, 107 Abs. 4, 116 Abs. 1, 120 Abs. 2 und 3, 121, 121a bis 121c samt Überschriften, 181a Abs. 1 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 treten mit 1. Jänner 2014 in Kraft. § 181a Abs. 9 in der Fassung dieses Bundesgesetzes tritt mit 1. November 2013 in Kraft. Mit Ablauf des 31. Dezember 2013 treten die §§ 11a bis 11h außer Kraft. Administrative Vorbereitungsmaßnahmen zur Einrichtung der Laienbeteiligung bei den Gerichten können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
 
+## § 181a
+<!-- {"label":"§ 181a","id":"NOR40156041","since":"2013-11-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+
+§ 181a. (Anm.: Abs. 1 bis 8 treten mit 1.1.2014 in Kraft.)
+(9) Jeder Bescheid, der nach Ablauf des 31. Oktober 2013 genehmigt wird, hat einen Hinweis auf die Rechtsfolgen des Abs. 7 und 8 zu enthalten.
+
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12037164","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
