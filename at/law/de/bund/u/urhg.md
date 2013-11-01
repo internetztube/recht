@@ -720,13 +720,13 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 § 59c. Die in § 45 Abs. 1 und 2, in § 51 Abs. 1 und in § 54 Abs. 1 Z 3 bezeichneten Werknutzungen sind auch zur Verfolgung kommerzieller Zwecke zulässig, wenn der Nutzer die hiefür erforderlichen Rechte von der zuständigen Verwertungsgesellschaft (§ 3 VerwGesG, BGBl. Nr. 112/1936) erworben hat. Mit Beziehung auf diese Bewilligung haben auch die Urheber, die mit der Verwertungsgesellschaft keinen Wahrnehmungsvertrag geschlossen haben und deren Rechte auch nicht auf Grund eines Gegenseitigkeitsvertrags mit einer ausländischen Verwertungsgesellschaft wahrgenommen werden, dieselben Rechte und Pflichten wie die Bezugsberechtigten der Verwertungsgesellschaft.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40075576","since":"2012-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
+<!-- {"label":"§ 60","id":"NOR40153684","since":"2013-11-01","amended_by":"BGBl. I Nr. 150/2013"} -->
 
 **VIII. Abschnitt.**
-Dauer des Urheberrechtes.
+**Dauer des Urheberrechtes.**
 **Werke der Literatur, der Tonkunst und der bildenden Künste.**
 § 60. (1) Das Urheberrecht an Werken der Literatur, der Tonkunst und der bildenden Künste, deren Urheber (§ 10 Abs. 1) auf eine Art bezeichnet worden ist, die nach § 12 die Vermutung der Urheberschaft begründet, endet siebzig Jahre nach dem Tode des Urhebers (§ 10 Abs. 1), bei einem von mehreren Urhebern gemeinsam geschaffenen Werke (§ 11) endet das Urheberrecht siebzig Jahre nach dem Tode des letztlebenden Miturhebers (§ 10 Abs. 1).
-(2) (Anm.: Tritt mit Ablauf des 31.12.2011 außer Kraft.)
+(2) Ist ein Werk der Tonkunst mit einem Sprachwerk verbunden (Musikkomposition mit Text) und wurden beide Werke eigens für diese Werkverbindung geschaffen, so endet das Urheberrecht an beiden Werken siebzig Jahre nach dem Tod des letztlebenden Urhebers oder Miturhebers des Werkes der Tonkunst oder des Sprachwerks.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12038412","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
@@ -792,10 +792,11 @@ Dauer des Urheberrechtes.
 (7) Den Abs. 1 und 5 zuwider hergestellte oder verbreitete Bild- oder Schallträger dürfen zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe des Vortrages oder der Aufführung nicht benutzt werden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12038416","since":"1998-01-01","amended_by":"BGBl. Nr. 151/1996"} -->
+<!-- {"label":"§ 67","id":"NOR40153685","since":"2013-11-01","amended_by":"BGBl. I Nr. 150/2013"} -->
 
 **Verwertungsrechte.**
-§ 67. (1) Die Verwertungsrechte der im § 66 Abs. 1 und 5 bezeichneten Personen erlöschen fünfzig Jahre nach dem Vortrag oder der Aufführung, wenn aber vor dem Ablauf dieser Frist ein Bild- oder Schallträger, auf dem der Vortrag oder die Aufführung festgehalten worden ist, veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
+§ 67. (1) Die Verwertungsrechte der im § 66 Abs. 1 bezeichneten Person erlöschen fünfzig Jahre nach dem Vortrag oder der Aufführung (Darbietung), wenn aber vor dem Ablauf dieser Frist eine Aufzeichnung der Darbietung erscheint oder öffentlich wiedergegeben (§§ 17, 18 und 18a) wird, fünfzig Jahre nach dem Erscheinen oder der öffentlichen Wiedergabe, je nach dem, welches Ereignis zuerst stattgefunden hat. Erscheint vor dem Ablauf derselben Frist eine Aufzeichnung der Darbietung auf einem Schallträger oder wird sie auf einem Schallträger öffentlich wiedergegeben, so erlöschen die Verwertungsrechte erst siebzig Jahre nach dem Erscheinen oder der öffentlichen Wiedergabe, je nach dem, welches Ereignis zuerst stattgefunden hat. Die Fristen sind nach § 64 zu berechnen.
+(1a) Die Verwertungsrechte der im § 66 Abs. 5 bezeichneten Person erlöschen fünfzig Jahre nach der Darbietung, wenn aber vor dem Ablauf dieser Frist eine Aufzeichnung der Darbietung veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
 (2) Die §§ 11, 12, 13, 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 23, 24, 25 Abs. 1, 2, 3 und 5, §§ 26, 27, 28 Abs. 1, §§ 29, 31, 32, 33 Abs. 2 gelten entsprechend; an die Stelle der im § 31 Abs. 2 genannten Frist von fünf Jahren tritt jedoch eine solche von einem Jahr.
 
 ## § 68
@@ -875,15 +876,18 @@ Dauer des Urheberrechtes.
 (2) Vervielfältigungsstücke, deren Herstellung nach Absatz 1 zulässig ist, dürfen unentgeltlich verbreitet werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40041643","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 76","id":"NOR40153686","since":"2013-11-01","amended_by":"BGBl. I Nr. 150/2013"} -->
 
 **2. Schallträger.**
 § 76. (1) Wer akustische Vorgänge zu ihrer wiederholbaren Wiedergabe auf einem Schallträger festhält (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, den Schallträger zu vervielfältigen, zu verbreiten und der Öffentlichkeit zur Verfügung zu stellen. Unter der Vervielfältigung wird auch die Benutzung einer mit Hilfe eines Schallträgers bewirkten Wiedergabe zur Übertragung auf einen anderen verstanden. Bei gewerbsmäßig hergestellten Schallträgern gilt der Inhaber des Unternehmens als Hersteller.
 (2) Dem Absatz 1 zuwider vervielfältigte oder verbreitete Schallträger dürfen zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe nicht benutzt werden.
 (3) Wird ein zu Handelszwecken hergestellter oder ein der Öffentlichkeit zur Verfügung gestellter Schallträger zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe benutzt, so hat der Benutzer dem Hersteller (Abs. 1), vorbehaltlich des § 66 Abs. 7 und des vorstehenden Abs. 2, eine angemessene Vergütung zu entrichten. Die im § 66 Abs. 1 bezeichneten Personen haben gegen den Hersteller einen Anspruch auf einen Anteil an dieser Vergütung. Dieser Anteil beträgt mangels Einigung der Berechtigten die Hälfte der dem Hersteller nach Abzug der Einhebungskosten verbleibenden Vergütung. Die Ansprüche des Herstellers und der im § 66 Abs. 1 bezeichneten Personen können nur von Verwertungsgesellschaften oder durch eine einzige Verwertungsgesellschaft geltend gemacht werden.
 (4) Zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke darf jede natürliche Person eine mit Hilfe eines Schallträgers bewirkte Wiedergabe auf einem Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. § 42 Abs. 2 und 3 sowie 5 bis 7, § 42a, § 42b Abs. 1 und 3 bis 6 und § 56a gelten entsprechend.
-(5) Das Schutzrecht an Schallträgern erlischt fünfzig Jahre nach der Aufnahme, wenn aber der Schallträger vor dem Ablauf dieser Frist veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
+(5) Das Schutzrecht an Schallträgern erlischt 70 Jahre nach dem Erscheinen des Schallträgers. Ist der Schallträger innerhalb von 50 Jahren nach der Aufnahme nicht erschienen, aber rechtmäßig zur öffentlichen Wiedergabe (§§ 17, 18 und 18a) benutzt worden, so erlischt das Schutzrecht 70 Jahre nach dieser. Ist der Schallträger innerhalb dieser Frist weder erschienen noch rechtmäßig zur öffentlichen Wiedergabe benutzt worden, so erlischt das Schutzrecht 50 Jahre nach der Aufnahme. Die Fristen sind nach § 64 zu berechnen.
 (6) Die §§ 5, 7, 8, 9, 11, 12, 13, 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a, 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, §§ 41, 41a, 42c, 56, 57 Abs. 3a Z 1, 72 Abs. 4 und § 74 Abs. 2 bis 5 gelten entsprechend.
+(7) Bietet der Hersteller nach Ablauf von fünfzig Jahren nach dem Beginn des Laufs der Schutzfrist den Schallträger nicht in ausreichender Menge zum Verkauf an (§ 9) oder stellt er ihn nicht der Öffentlichkeit zur Verfügung (§ 18a), so hat die im § 66 Abs. 1 bezeichnete Person das unverzichtbare Recht, den Vertrag, mit dem sie ausschließliche Rechte an der Aufzeichnung ihrer Darbietung dem Hersteller eingeräumt hat, vorzeitig zu lösen. Die Auflösung wird wirksam, wenn der Hersteller nicht innerhalb eines Jahres ab dem Zugang der Auflösungserklärung den Schallträger in ausreichender Menge zum Verkauf anbietet und der Öffentlichkeit zur Verfügung stellt. In den Fällen des § 70 ist das Auflösungsrecht durch den gemeinsamen Vertreter wahrzunehmen. Wird der Vertrag nach diesem Absatz aufgelöst, so erlöschen die Rechte des Herstellers am Schallträger.
+(8) Eine im § 66 Abs. 1 bezeichnete Person, die ihre ausschließlichen Rechte dem Hersteller gegen ein pauschales Entgelt eingeräumt hat, hat einen unverzichtbaren Anspruch auf eine zusätzliche, jährlich vom Hersteller zu zahlende Vergütung für jedes vollständige Jahr ab dem 51. Jahr nach dem Beginn des Laufs der Schutzfrist. Der Hersteller hat für die Vergütung aller betroffenen Personen insgesamt 20% der Einnahmen aus der Vervielfältigung, der Verbreitung und der öffentlichen Zurverfügungstellung des betreffenden Schallträgers bereit zu stellen, die der Hersteller während des Vorjahres erzielt hat. Hersteller, die Schallträger ab dem 51. Jahr nach dem Beginn des Laufs der Schutzfrist vervielfältigen, verbreiten oder öffentlich zur Verfügung stellen, haben dem Berechtigten auf Verlangen richtig und vollständig alle Auskünfte zu geben, die für die Sicherung der Zahlung der Vergütung erforderlich sein können. Der Anspruch kann nur von einer Verwertungsgesellschaft geltend gemacht werden.
+(9) Hat eine im § 66 Abs. 1 bezeichnete Person ihre ausschließlichen Rechte dem Hersteller gegen ein nutzungsabhängiges Entgelt eingeräumt, so darf ein solches Entgelt ab dem 50. Jahr nach dem Beginn des Laufs der Schutzfrist weder durch den Abzug von Vorschüssen noch durch andere vertraglich vereinbarte Abzüge geschmälert werden.
 
 ## § 76a
 <!-- {"label":"§ 76a","id":"NOR40041644","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
