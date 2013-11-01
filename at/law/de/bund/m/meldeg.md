@@ -45,17 +45,17 @@ language_status: "official"
 - 4. die als Angehörige des Bundesheeres, der Bundespolizei, der Zoll- oder Justizwache oder die im Rahmen eines Katastrophenhilfsdienstes in einer Gemeinschaftsunterkunft untergebracht sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40075447","since":"2006-03-17","amended_by":"BGBl. I Nr. 33/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40147345","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Unterkunft in Wohnungen; Anmeldung**
 § 3. (1) Wer in einer Wohnung Unterkunft nimmt, ist innerhalb von drei Tagen danach bei der Meldebehörde anzumelden.
 (2) Für jeden anzumeldenden Menschen ist der Meldezettel entsprechend vollständig auszufüllen. Befindet sich die Wohnung in einem Gebäude mit mehreren Adressen, so ist die Bezeichnung der Wohnung gemäß § 14 Abs. 2 des Postgesetzes 1997 zu verwenden.
 (3) Für die Anmeldung sind der entsprechend ausgefüllte Meldezettel und öffentliche Urkunden erforderlich, aus denen die Identitätsdaten (§ 1 Abs. 5a) des Unterkunftnehmers - ausgenommen die Melderegisterzahl - hervorgehen; dieser ist verpflichtet, an der Feststellung seiner Identität mitzuwirken. Erfolgt die Anmeldung mit Hauptwohnsitz und ist der zu Meldende bereits im Bundesgebiet mit Hauptwohnsitz angemeldet, so ist die Abmeldung oder Ummeldung (§ 11 Abs. 2) für diese Unterkunft gleichzeitig bei der nunmehr für den Hauptwohnsitz zuständigen Meldebehörde vorzunehmen.
 (4) Die Meldebehörde hat die Anmeldung und gegebenenfalls die Um- oder Abmeldung schriftlich zu bestätigen. Dies hat durch Anbringung des Meldevermerkes auf einer Ausfertigung zu erfolgen, auf der die aufrechten Anmeldungen aus dem Gesamtdatensatz ausgewiesen sind, oder - auf Verlangen des Meldepflichtigen - auf einer Ausfertigung der zuletzt geänderten Meldedaten. Erfolgt im Zuge einer Anmeldung eine Ummeldung bei einer gemäß Abs. 3 zuständigen Meldebehörde, so erfolgt die Berichtigung des Zentralen Melderegisters durch diese; der betroffenen Meldebehörde (Abs. 1) ist im Wege des Zentralen Melderegisters die Möglichkeit zu bieten, sich darüber in Kenntnis zu setzen.
-(5) Anstelle einer Anmeldung gem. Abs. 1 kann anlässlich der Anzeige der Geburt gem. § 18 Personenstandsgesetz - PStG, BGBl. Nr. 60/1983, unter Anschluss eines entsprechend vollständig ausgefüllten Meldezettels das Kind im Wege der Personenstandsbehörde und bereits vor Unterkunftnahme angemeldet werden. Die Personenstandsbehörde hat diesfalls für die für den Wohnsitz zuständige Meldebehörde die Meldedaten dem Bundesminister für Inneres im Wege eines Änderungszugriffes auf das ZMR zu überlassen. Absatz 4 sowie § 4a gelten sinngemäß, wobei an die Stelle des Anmeldevermerks Amtssiegel und Unterschrift des Standesbeamten treten.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 16/2013)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40147346","since":"2013-01-12","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40147362","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Unterkunft in Wohnungen; Abmeldung**
 § 4. (1) Wer seine Unterkunft in einer Wohnung aufgibt, ist innerhalb von drei Tagen davor oder danach bei der Meldebehörde abzumelden.
@@ -89,12 +89,12 @@ language_status: "official"
 § 6. Fremde, die der Meldepflicht unterliegen und im Bundesgebiet einer Erwerbstätigkeit nachgehen, deren Ausübung an eine behördliche Erlaubnis gebunden ist, sind ungeachtet einer gemäß § 5 bestehenden Meldepflicht auch bei der Meldebehörde an- und abzumelden. Hiefür gelten die Bestimmungen der §§ 3 und 4 sinngemäß.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12064741","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 7","id":"NOR40147349","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Erfüllung der Meldepflicht**
 § 7. (1) Die Meldepflicht trifft den Unterkunftnehmer.
 (2) Die Meldepflicht für einen Minderjährigen trifft, wem dessen Pflege und Erziehung zusteht. Nimmt ein Minderjähriger nicht bei oder mit einem solchen Menschen Unterkunft, trifft die Meldepflicht den Unterkunftgeber.
-(3) Die Meldepflicht für einen behinderten Menschen (§ 273 ABGB) trifft den Sachwalter, wenn sie in dessen Wirkungsbereich fällt. Nimmt ein solcher behinderter Mensch nicht bei oder mit dem Sachwalter Unterkunft, trifft die Meldepflicht den Unterkunftgeber.
+(3) Die Meldepflicht für einen behinderten Menschen (§ 268 des Allgemeinen bürgerlichen Gesetzbuches – ABGB, JGS Nr. 946/1811,) trifft den Sachwalter, wenn sie in dessen Wirkungsbereich fällt. Nimmt ein solcher behinderter Mensch nicht bei oder mit dem Sachwalter Unterkunft, trifft die Meldepflicht den Unterkunftgeber.
 (4) Der Meldepflichtige hat die ausgefüllten Meldezettel zu unterschreiben; er bestätigt damit die sachliche Richtigkeit der Meldedaten. Die Rubrik für die Eintragung des Religionsbekenntnisses braucht erst ausgefüllt zu werden, nachdem der Unterkunftgeber die Meldezettel unterschrieben hat (§ 8).
 (5) In Beherbergungsbetrieben können die Eintragungen in die Gästeblätter auch vom Inhaber des Beherbergungsbetriebes oder dessen Beauftragten vorgenommen werden, wenn der Meldepflichtige die erforderlichen Angaben macht.
 (6) Der Inhaber des Beherbergungsbetriebes oder dessen Beauftragter ist für die Vornahme der Eintragungen in den Gästeblättern verantwortlich; er hat die Betroffenen auf deren Meldepflicht aufmerksam zu machen. Weigert sich ein Meldepflichtiger die Meldepflicht zu erfüllen, so hat der Inhaber des Beherbergungsbetriebes oder dessen Beauftragter hievon unverzüglich die Meldebehörde oder ein Organ des öffentlichen Sicherheitsdienstes zu benachrichtigen.
@@ -144,22 +144,22 @@ language_status: "official"
 In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeber Namen und Geburtsdatum des Unterkunftnehmers mitteilt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40138783","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40147351","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **2. ABSCHNITT:**
 **Meldebehörden, Melderegister und Verwenden der Meldedaten**
 **Meldebehörden**
 § 13. (1) Meldebehörden sind die Bürgermeister.
-(2) Über Berufungen gegen Bescheide der Meldebehörden hat in letzter Instanz die Landespolizeidirektion zu entscheiden.
+(2) Über Berufungen gegen Bescheide der Meldebehörden hat in zweiter und letzter Instanz die Landespolizeidirektion zu entscheiden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40075449","since":"2006-03-17","amended_by":"BGBl. I Nr. 33/2006"} -->
+<!-- {"label":"§ 14","id":"NOR40147352","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Melderegister**
 § 14. (1) Die Meldebehörden haben die Meldedaten aller bei ihnen angemeldeten Menschen einschließlich der zugehörigen Abmeldungen evident zu halten (lokales Melderegister); sie sind ermächtigt, mit den Daten eines angemeldeten Menschen Hinweise auf Verwaltungsverfahren (Behörde, Aktenzeichen, Datum der Speicherung) zu verarbeiten. Es darf nicht vorgesehen werden, dass die Gesamtmenge der Meldedaten nach dem Religionsbekenntnis geordnet werden kann; andere Auswahlkriterien sind zulässig.
 (1a) Die Meldebehörden können ihr lokales Melderegister auch im Rahmen des ZMR führen. Sie haben Meldedaten, die zur Änderung des lokalen Melderegisters führen, unverzüglich dem Betreiber des Zentralen Melderegisters zu überlassen und sicherzustellen, dass Anmeldungen gemäß § 3 Abs. 3 und Abmeldungen gemäß § 4 Abs. 2 im lokalen Melderegister nachvollzogen werden.
-(2) Die Meldebehörden sind ermächtigt, die Identitätsdaten eines Menschen, der nicht gemeldet ist, zu ermitteln, sofern dessen Anmeldung oder ein ihn betreffender Antrag gemäß § 19 Abs. 2 für eine Fahndung oder ein bestimmtes Verwaltungsverfahren von Bedeutung ist (Personenhinweis). In solchen Fällen sind über Ersuchen der zuständigen Behörde die Identitätsdaten im Melderegister samt einem Hinweis auf die Fahndung (Art und Grund) oder das Verwaltungsverfahren (Behörde und Aktenzeichen) sowie auf die Gültigkeitsdauer des Personenhinweises (Datum des Ersuchens und spätestes Datum der Löschung) zu verarbeiten. Bezieht sich dieses Ersuchen auf ein Verwaltungsverfahren, so ist die Verarbeitung nur zulässig, wenn die ersuchende Behörde bestätigt, daß das öffentliche Interesse am Personenhinweis das Geheimhaltungsinteresse des Betroffenen überwiegt.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 33/2006)
+(2) Die Meldebehörden sind ermächtigt, die Identitätsdaten eines Menschen, der nicht gemeldet ist, zu ermitteln, sofern dessen Anmeldung oder ein ihn betreffender Antrag gemäß § 19 Abs. 2 für eine Fahndung oder ein bestimmtes Verwaltungsverfahren von Bedeutung ist (Personenhinweis). In solchen Fällen sind über Ersuchen der zuständigen Behörde im Wege des Zentralen Melderegisters die Identitätsdaten im Melderegister samt einem Hinweis auf die Fahndung (Art und Grund) oder das Verwaltungsverfahren (Behörde und Aktenzeichen) sowie auf die Gültigkeitsdauer des Personenhinweises (Datum des Ersuchens und spätestes Datum der Löschung) zu verarbeiten. Ein Ersuchen mit Bezug auf ein Verwaltungsverfahren darf die ersuchende Behörde nur stellen, wenn das öffentliche Interesse am Personenhinweis das Geheimhaltungsinteresse des Betroffenen überwiegt.
+(3) Die Meldebehörden sind ermächtigt, die Identitätsdaten einschließlich eines besonderen Hinweises zu einem Menschen zu verarbeiten, der sich bereits einmal an einer Unterkunft ohne Wissen des Unterkunftgebers angemeldet hat, ohne tatsächlich Unterkunft genommen zu haben, wenn sie den Betroffenen aus diesem Grund bereits einmal amtlich abgemeldet haben. Der Hinweis besteht in einem Verweis auf das amtliche Abmeldeverfahren und ist spätestens nach fünf Jahren zu löschen. Erfolgt vor Ablauf der Frist eine weitere amtliche Abmeldung aus dem gleichen Grund, erfolgt die Löschung aller Einträge fünf Jahre nach dem letzten Eintrag.
 (4) Die im Melderegister evident gehaltenen Meldedaten sind von der Meldebehörde nach Ablauf von 30 Jahren ab der Abmeldung zu löschen. Personenbezogene Daten, die darüber hinaus gemäß Abs. 1 und 2 verarbeitet wurden, sind zu löschen, sobald sie für die Erfüllung der Aufgabe, für die sie verwendet worden sind, nicht mehr benötigt werden.
 
 ## § 15
@@ -182,23 +182,24 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (2) Die mit der Wohnsitzerklärung ermittelten Daten sind vier Monate nach Einlangen beim Bürgermeister zu löschen, es sei denn, dieser hatte die Einleitung eines Reklamationsverfahrens beantragt. Nach Beendigung eines Reklamationsverfahrens sind die Daten jedenfalls zu löschen. Eine weitere Wohnsitzerklärung darf von einem solchen Menschen in dieser Gemeinde erst nach Ablauf von drei Jahren verlangt werden, es sei denn, dass sich die tatsächlichen Verhältnisse, die für den Mittelpunkt der Lebensbeziehungen des Betroffenen maßgeblich sind, offensichtlich geändert haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40113341","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40147353","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Zentrales Melderegister; Informationsverbundsystem**
-§ 16. (1) Das zentrale Melderegister ist insofern ein öffentliches Register, als der Hauptwohnsitz eines Menschen oder jener Wohnsitz, an dem dieser Mensch zuletzt mit Hauptwohnsitz gemeldet war, abgefragt werden kann, wenn der Anfragende den Menschen durch Vor- und Nach- oder Familiennamen sowie zumindest ein weiteres Merkmal, wie etwa das wirtschaftsbereichsspezifische Personenkennzeichen (§ 14 des EGovernment-Gesetzes), Geburtsdatum, Geburtsort oder einen bisherigen Wohnsitz, im Hinblick auf alle im ZMR verarbeiteten Gesamtdatensätze eindeutig bestimmen kann. Wird ein wbPK zur Identifizierung des Betroffenen angegeben, so muss der Anfragende auch seine eigene Stammzahl zwecks Überprüfung der Richtigkeit des wbPK zur Verfügung stellen. Über andere gemeldete Wohnsitze dieses Menschen darf einem Abfragenden nur bei Nachweis eines berechtigten Interesses Auskunft erteilt werden.
+§ 16. (1) Das zentrale Melderegister ist insofern ein öffentliches Register, als der Hauptwohnsitz eines Menschen oder jener Wohnsitz, an dem dieser Mensch zuletzt mit Hauptwohnsitz gemeldet war, abgefragt werden kann, wenn der Anfragende den Menschen durch Vor- und Nach- oder Familiennamen sowie zumindest ein weiteres Merkmal, wie etwa das bPK für die Verwendung im privaten Bereich (§ 14 des EGovernment-Gesetzes), Geburtsdatum, Geburtsort oder einen bisherigen Wohnsitz, im Hinblick auf alle im ZMR verarbeiteten Gesamtdatensätze eindeutig bestimmen kann. Wird ein bPK zur Identifizierung des Betroffenen angegeben, so muss der Anfragende auch seine eigene Stammzahl zwecks Überprüfung der Richtigkeit des bPK zur Verfügung stellen. Über andere gemeldete Wohnsitze dieses Menschen darf einem Abfragenden nur bei Nachweis eines berechtigten Interesses Auskunft erteilt werden.
 (2) Datenschutzrechtlicher Auftraggeber des Zentralen Melderegisters sind die Meldebehörden. Das Zentrale Melderegister wird als Informationsverbundsystem (§ 4 Z 13 DSG 2000) geführt, wobei das Bundesministerium für Inneres sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die eines Dienstleisters im Sinne des § 4 Z 5 DSG 2000 für diese Datenanwendung ausübt. Die Meldebehörden haben dem Bundesminister für die Zwecke des Zentralen Melderegisters ihre Meldedaten - mit Ausnahme der Angaben zum Religionsbekenntnis - samt allenfalls bestehenden Auskunftssperren sowie zugehörigen Abmeldungen zu überlassen.
 (3) Sofern eine Behörde Daten von Menschen, die auf Grund einer Entscheidung eines Gerichtes oder einer Verwaltungsbehörde angehalten werden, in Häftlingsevidenzen automationsunterstützt verarbeitet, hat sie diese durch maschinenlesbare Datenträger oder im Wege der Datenfernübertragung an das Zentrale Melderegister zum Zwecke der Verarbeitung für die Meldebehörden zu übermitteln. Der Bundesminister für Inneres bestimmt nach dem Stand der technischen Möglichkeiten durch Verordnung den Zeitpunkt, ab dem die jeweils zuständigen Behörden diese Übermittlungen vorzunehmen haben. Bis zu diesem Zeitpunkt sind die Angehaltenen von der Anstaltsleitung den Meldebehörden mittels Haftzettel (Haftentlassungszettel), die inhaltlich dem Meldezettel zu entsprechen haben, zu melden.
 (4) Der Bundesminister für Inneres ist zur Sicherung der Unverwechselbarkeit der An- und Abgemeldeten ermächtigt, bei Führung des Zentralen Melderegisters für die Meldebehörden jedem Gesamtdatensatz eine Melderegisterzahl (ZMR-Zahl) beizugeben, die keine Informationen über den Betroffenen enthält.
 (5) Näheres über die Vorgangsweise bei Verwendung der Daten nach Abs. 1 und 2 hat der Bundesminister für Inneres durch Verordnung festzulegen.
-(6) Die Meldebehörden können Ersuchen gemäß § 14 Abs. 2 dem Bundesminister für Inneres überlassen, um sie regelmäßig mit den im Zentralen Melderegister verarbeiteten Anmeldungen abzugleichen; von der erfolgten Anmeldung eines Gesuchten ist die ersuchende Stelle sowie die Meldebehörde in Kenntnis zu setzen, die das Ersuchen überlassen hat.
+(6) Die Meldebehörden können Ersuchen gemäß § 14 Abs. 2 dem Bundesminister für Inneres überlassen, um sie regelmäßig mit den im Zentralen Melderegister verarbeiteten Anmeldungen abzugleichen; von der erfolgten Anmeldung eines Gesuchten ist die ersuchende Stelle in Kenntnis zu setzen.
+(7) Der Betreiber hat datenqualitätssichernde Maßnahmen zur Unterstützung der Meldebehörden zu setzen, wie insbesondere diese auf eine mögliche Identität zweier ähnlicher Datensätze oder auf die Schreibweisen von Adressen hinzuweisen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40050277","since":"2004-03-01","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 16a","id":"NOR40147354","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Zulässigkeit des Verwendens der Daten des Zentralen Melderegisters**
 § 16a. (1) Die Meldebehörden dürfen die im Zentralen Melderegister verarbeiteten Daten gemeinsam benützen und Auskünfte daraus erteilen.
 (2) Der Bundesminister für Inneres hat die ihm überlassenen Meldedaten weiter zu verarbeiten und deren Auswählbarkeit aus der gesamten Menge nach dem Namen der An- und Abgemeldeten vorzusehen. Hiebei bildet die Gesamtheit der Meldedaten eines bestimmten Menschen, mögen diese auch mehrere Unterkünfte betreffen, den Gesamtdatensatz.
-(3) Für Zwecke der Sicherheitspolizei, Strafrechtspflege oder, soweit dies gesetzlich vorgesehen ist, kann die Auswählbarkeit aus der gesamten Menge aller im Zentralen Melderegister verarbeiteten Daten auch nach anderen als in Abs. 2 genannten Kriterien vorgesehen werden (Verknüpfungsanfrage).
+(3) Für Zwecke der Sicherheitspolizei, Strafrechtspflege, im Katastrophenfall (§ 48a des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999) oder, soweit dies gesetzlich vorgesehen ist, kann die Auswählbarkeit aus der gesamten Menge aller im Zentralen Melderegister verarbeiteten Daten auch nach anderen als in Abs. 2 genannten Kriterien vorgesehen werden (Verknüpfungsanfrage).
 (4) Der Bundesminister für Inneres ist ermächtigt, Organen von Gebietskörperschaften, Gemeindeverbänden, Gerichtskommissären im Sinne des Gerichtskommissärsgesetzes und den Sozialversicherungsträgern auf deren Verlangen eine Abfrage im Zentralen Melderegister in der Weise zu eröffnen, dass sie, soweit dies zur Besorgung einer gesetzlich übertragenen Aufgabe erforderlich ist, den Gesamtdatensatz bestimmter Menschen im Datenfernverkehr ermitteln können.
 (5) Abgesehen von den in Abs. 4 genannten Fällen ist der Bundesminister für Inneres ermächtigt, bestimmten Personen im Rahmen des § 16 Abs. 1 auf Antrag eine Abfrageberechtigung im Wege des Datenfernverkehrs auf die im Zentralen Melderegister verarbeiteten Daten, für die keine Auskunftssperre besteht, zu eröffnen; hiefür muss glaubhaft sein, dass diese Personen regelmäßig Meldeauskünfte zur erwerbsmäßigen Geltendmachung oder Durchsetzung von Rechten oder Ansprüchen benötigen.
 (5a) Eine gemäß Abs. 5 eingeräumte Abfrageberechtigung darf im konkreten Fall nur für die glaubhaft gemachten eigenen Zwecke in Anspruch genommen werden; die bloße Weitergabe von im Wege dieser Abfrageberechtigung ermittelten Meldedaten an Dritte ist kein eigener Zweck im Sinne dieser Bestimmung. Liegen die für die Erteilung der Berechtigung notwendigen Voraussetzungen nicht mehr vor, hat der Berechtigte dies unverzüglich dem Bundesminister für Inneres zu melden.
@@ -221,17 +222,22 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (11) Der Bundesminister für Inneres wird ermächtigt, die im Zentralen Melderegister verarbeiteten Daten Angemeldeter mit von Sicherheitsbehörden geführten Fahndungsevidenzen abzugleichen.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR40017046","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 16b","id":"NOR40147355","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
-**Statistische Erhebungen**
-§ 16b. (1) Zur Durchführung statistischer Erhebungen kann der Bundesminister für Inneres im Wege des ZMR Namen, Geburtsdatum und -ort, Wohnadressen, Staatsangehörigkeit, Familienname vor der ersten Eheschließung und die ZMR-Zahl für die Meldebehörden ermitteln, mit den von den Sozialversicherungsträgern Versicherten zugeordneten Versicherungsnummern in einem Verzeichnis (Gleichsetzungstabelle) verarbeiten und die Auswählbarkeit der dadurch geschaffenen Personendatensätze nach der ZMR-Zahl und der Sozialversicherungsnummer vorsehen.
-(2) Zur Führung der Gleichsetzungstabelle hat der Hauptverband der österreichischen Sozialversicherungsträger dem Bundesminister für Inneres die von Sozialversicherungsträgern bestimmten Menschen zugeordneten Versicherungsnummern zu übermitteln und - sofern zu einem Menschen bereits ein Personendatensatz im Verzeichnis gemäß Abs. 1 verarbeitet wird - diesem zuzuordnen.
-(3) Zur eindeutigen Zuordnung der Versicherungsnummer durch den Hauptverband der Sozialversicherungsträger oder der ZMR-Zahl durch den Bundesminister für Inneres zu Personendatensätzen gemäß Abs. 1 dürfen im Zuge der Errichtung und Führung der Gleichsetzungstabelle die beim Hauptverband der Sozialversicherungsträger zu Versicherten verarbeiteten Daten sowie die im ZMR verarbeiteten Daten zu Vergleichszwecken herangezogen werden.
-(4) Daten, die für die Zuordnung der Versicherungsnummer oder der ZMR-Zahl gemäß Abs. 3 ermittelt wurden, sind zu löschen, sobald die Zuordnung abgeschlossen ist.
-(5) Die Gleichsetzungstabelle dient der gemeinsamen statistischen Auswertung von Merkmalen unterschiedlicher Datenanwendungen. Es ist bei ihrer Anwendung sicherzustellen, dass jeweils nur ZMR-Zahlen oder Versicherungsnummern dem Datensatz der zu untersuchenden Ausgangsmasse angefügt wird, um zum Datensatz der jeweils anderen Masse Zugang zu erhalten.
-(6) Die Anwendung der Gleichsetzungstabelle zur gemeinsamen statistischen Auswertung von Merkmalen unterschiedlicher Datenanwendungen darf durch den Bundesminister für Inneres nur für eine durch Bundesgesetz oder durch eine auf Grund eines Bundesgesetzes erlassenen Verordnung, zu der der Datenschutzrat gehört wurde, angeordnete statistische Erhebung erfolgen.
-(7) Der Bundesminister für Inneres hat der Statistik Österreich regelmäßig die für die Wanderungsstatistik benötigten Meldedaten der im Zentralen Melderegister verarbeiteten Anmeldungen einschließlich der zugehörigen Abmeldungen so zu übermitteln, dass sie für den Empfänger indirekt personenbezogen sind. Als Ausgangsmasse für die Wanderungsstatistik hat der Bundesminister für Inneres der Statistik Österreich mit Stichtag 1. Jänner eines jeden Jahres den indirekt personenbezogenen Meldedatenbestand zu übermitteln. Die Statistik Österreich hat die so übermittelten personenbezogenen Daten zu anonymisieren und den Ländern und Gemeinden die sie betreffenden Daten aus der Wanderungsstatistik unentgeltlich zur Verfügung zu stellen.
-(8) Die im Zentralen Melderegister gespeicherten Daten dürfen für statistische Zwecke nach dem Bundesstatistikgesetz 2000 an Organe der Bundesstatistik oder an nach landesgesetzlichen Vorschriften dazu berufene Organe übermittelt werden. Die Daten sind so zu übermitteln, dass sie für den Empfänger indirekt personenbezogen sind, sofern der Personenbezug für die Durchführung der Untersuchung nicht unerlässlich ist.
+**Statistische und wissenschaftliche Erhebungen**
+§ 16b. (1) Der Bundesminister für Inneres hat der Bundesanstalt Statistik Österreich unter Verwendung des bereichsspezifischen Personenkennzeichens „Amtliche Statistik“ (bPK-AS) ohne Namen der Betroffenen für die Erstellung der
+- 1. Statistik des Bevölkerungsstandes den Meldedatenbestand jeweils zum Stichzeitpunkt 24.00 Uhr des 31. März, 30. Juni, 30. September und 31. Dezember und
+- 2. Wanderungsstatistik die im Zentralen Melderegister innerhalb eines Kalenderquartals verarbeiteten Anmeldungen einschließlich der zugehörigen Abmeldungen
+innerhalb von fünf Wochen nach dem Ende des Kalenderquartals zu übermitteln.
+(2) Die Bundesanstalt Statistik Österreich hat die gemäß Abs. 1 übermittelten personenbezogenen Daten zu anonymisieren und statistisch aufzubereiten und den Ländern und Gemeinden die sie betreffenden Einzeldaten aus der Statistik des Bevölkerungsstandes und aus der Wanderungsstatistik unentgeltlich zur Verfügung zu stellen.
+(3) Die im Zentralen Melderegister gespeicherten Daten dürfen für statistische Zwecke nach dem Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, an Organe der Bundesstatistik oder an nach landesgesetzlichen Vorschriften dazu berufene Organe übermittelt werden. Die Daten sind so zu übermitteln, dass sie für den Empfänger indirekt personenbezogen sind, sofern der Personenbezug für die Durchführung einer statistischen Erhebung nicht unerlässlich ist.
+(4) Soweit für die Zwecke der §§ 46 und 47 DSG 2000 Daten von mehr als einem Auftraggeber zu beauskunften sind, kommt diese Aufgabe dem Bundesminister für Inneres zu.
+
+## § 16c
+<!-- {"label":"§ 16c","id":"NOR40147368","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+
+**Änderungsdienst**
+§ 16c. Soweit zulässigerweise eine personenbezogene Datenanwendung geführt wird, kann der Bundesminister für Inneres auf Verlangen die Änderungen dieser Daten gegen Kostenersatz insofern zur Verfügung stellen, als die jeweiligen verschlüsselten bPK der geänderten Datensätze bekannt gegeben werden. Werden bPK zur Verwendung im privaten Bereich bekannt gegeben, kann die Änderung von Daten einer Person gegen Kostenersatz zur Verfügung gestellt werden. Die Höhe des Kostenersatzes ist vom Bundesminister für Inneres mit Verordnung festzusetzen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40113342","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -263,11 +269,14 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (6) Für die Erteilung einer Meldeauskunft nach Abs. 1 sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40017048","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40147356","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Meldebestätigung**
-§ 19. (1) Die Meldebehörde hat auf Grund der im Melderegister enthaltenen Meldedaten auf Antrag zu bestätigen, daß, seit wann und wo der Antragsteller oder ein Mensch, für den ihn die Meldepflicht trifft, angemeldet ist (Meldebestätigung).
-(2) Auf begründeten Antrag hat sich eine Meldebestätigung auf frühere Anmeldungen einschließlich der zugehörigen Abmeldungen innerhalb einer Ortsgemeinde zu beziehen. Meldebestätigungen auf Grund der im Zentralen Melderegister enthaltenen Daten beziehen sich stets auf alle aufrechten Anmeldungen im Bundesgebiet oder die letzte Abmeldung; die dafür zu entrichtenden Verwaltungsabgaben sind in der gemäß § 16a Abs. 8 zu erlassenden Verordnung festzusetzen.
+§ 19. (1) Die Meldebehörde hat auf Antrag zu bestätigen, dass, seit wann und wo der Antragsteller oder ein Mensch, für den ihn die Meldepflicht trifft, angemeldet ist. Auf Antrag hat sich die Meldebestätigung auch auf alle früheren Anmeldungen einschließlich der zugehörigen Abmeldungen zu beziehen.
+(2) Werden Meldebestätigungen gemäß Abs. 1 aus dem Datenbestand des ZMR beantragt, ist jene Meldebehörde zuständig, bei der der Antrag gestellt wird; Meldebestätigungen aus dem lokalen Melderegister sind bei der jeweils örtlich zuständigen Meldebehörde zu beantragen und von dieser zu erteilen.
+(3) Meldebestätigungen sind ohne Angaben über den Familienstand auszustellen.
+(4) Die Meldebehörde hat aufgrund der im lokalen Melderegister enthaltenen Meldedaten auf Antrag aller an einer Unterkunft angemeldeten Menschen zu bestätigen, dass diese zum Zeitpunkt der Ausstellung der Bestätigung in einem Privathaushalt (§ 2 Z 5 des Registerzählungsgesetzes, BGBl. I Nr. 33/2006) angemeldet sind (Privathaushaltsbestätigung).
+(5) Für Meldebestätigungen, die unter Inanspruchnahme des ZMR erteilt werden, sind Verwaltungsabgaben zu entrichten, deren Höhe in der gemäß § 16a Abs. 8 zu erlassenden Verordnung festzusetzen ist.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40016945","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
@@ -312,9 +321,9 @@ Anm. 1: Artikel II Z 15 der Novelle BGBl. I Nr. 28/2001 lautet: „In § 20 Abs.
 § 21b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in der männlichen Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40113343","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 22","id":"NOR40147357","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
-3. ABSCHNITT:
+**3. ABSCHNITT:**
 **Straf-, Übergangs- und Schlußbestimmungen**
 **Strafbestimmungen**
 § 22. (1) Wer
@@ -335,7 +344,8 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 726 Euro, im W
 - 5. als Unterkunftgeber gegen § 8 Abs. 2 verstößt oder
 - 6. als Inhaber eines Beherbergungsbetriebes oder als dessen Beauftragter gegen seine Verpflichtungen nach § 7 Abs. 6 oder nach § 10 Abs. 2 verstößt,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im Wiederholungsfall mit Geldstrafe bis zu 1 090 Euro, zu bestrafen.
-(3) Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach dem Abs. 1 oder 2 den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+(2a) Wer vorsätzlich und gegen Entgelt veranlasst, dass sich ein anderer ohne tatsächlich Unterkunft genommen zu haben an einer Unterkunft anmeldet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1500 Euro zu bestrafen. Der Versuch ist strafbar.
+(3) Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach dem Abs. 1, 2 oder 2a den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
 (4) Eine Verwaltungsübertretung gemäß Abs. 1 Z 1 liegt nicht vor, wenn die Behörde von dem Sachverhalt auf Grund einer Mitteilung des Unterkunftgebers gemäß § 8 Abs. 2 Kenntnis erlangt und es sich um einen Verwandten oder Verschwägerten des Unterkunftgebers in auf- oder absteigender Linie, seine Geschwisterkinder oder Personen, die mit ihm noch näher verwandt oder im gleichen Grade verschwägert sind, den anderen Eheteil oder den anderen eingetragenen Partner oder um seine Wahl- und Pflegeeltern handelt. In diesen Fällen hat der Meldepflichtige die amtlichen Urkunden, die er gemäß § 3 Abs. 2 vorzulegen gehabt hätte, der Meldebehörde für die Anmeldung von Amts wegen binnen drei Tagen nachzubringen; § 15 Abs. 4 gilt.
 (5) Wegen einer nicht oder nicht rechtzeitig vorgenommenen An-, Ab- oder Ummeldung ist ein Betroffener nicht strafbar, wenn die Übertretung der Behörde im Zusammenhang mit Erhebungen gemäß § 21a Abs. 3 oder im Zusammenhang mit einer Wohnsitzerklärung (§§ 15a und 21a Abs. 1) bekannt wurde und der Betroffene innerhalb eines Monats ab Erteilung der Auskunft die Richtigstellung vorgenommen hat.
 (6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
@@ -391,23 +401,27 @@ Artikel I Z 6 tritt am 1. Jänner 1997 in Kraft; Meldezettel in der bis dahin ge
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40113363","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40147359","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Anlage A**
 (Anm.: Die Novellierungsanweisungen Z 7 bis 10 der Novelle BGBl. I Nr. 135/2009 konnten nicht eingearbeitet werden und lauten:
 7. In Anlage A und D wird jeweils die Wendung „FAMILIENNAME (in Blockschrift)“ durch die Wendung „FAMILIENNAME oder NACHNAME (in Blockschrift)“ ersetzt.
 8. In Anlage A und C wird jeweils das Wort „Familienstand“ durch das Wort „Personenstand“ ersetzt.
-9. In Anlage A und C wird jeweils nach der Kategorie „verheiratet“ die Kategorie „in eingetragener Partnerschaft lebend“, nach der Kategorie „geschieden“ die Kategorie „aufgelöste eingetragene Partnerschaft“ sowie nach der Kategorie „verwitwet“ die Kategorie „hinterbliebener eingetragener Partner“ eingefügt.)
-/Dokumente/Bundesnormen/NOR40113363/hauptdokument.img1is.png
+9. In Anlage A und C wird jeweils nach der Kategorie „verheiratet“ die Kategorie „in eingetragener Partnerschaft lebend“, nach der Kategorie „geschieden“ die Kategorie „aufgelöste eingetragene Partnerschaft“ sowie nach der Kategorie „verwitwet“ die Kategorie „hinterbliebener eingetragener Partner“ eingefügt.
+Die Novellierungsanweisungen Z 31 und 32 der Novelle BGBl. I Nr. 16/2013 konnten nicht eingearbeitet werden und lauten:
+31. In Anlage A wird das Wort „Personenstand“ durch das Wort „Familienstand“ ersetzt.
+32. In Anlage A wird im Feld Familienstand (bisheriges Feld Personenstand) nach der Kategorie „geschieden“ die Kategorie „Ehe aufgehoben oder für nichtig erklärt“ eingefügt und die Kategorie „aufgelöste eingetragene Partnerschaft“ durch „eingetragene Partnerschaft aufgelöst oder für nichtig erklärt“ ersetzt.)
+/Dokumente/Bundesnormen/NOR40147359/hauptdokument.img1is.png
 **Information für den Meldepflichtigen**
 - 1. Eine Anmeldung ist innerhalb von drei Tagen ab Beziehen der Unterkunft, eine Abmeldung innerhalb von drei Tagen vor oder nach Aufgabe der Unterkunft vorzunehmen.
 - 2. Bei der Anmeldung benötigen Sie folgende Dokumente:
   - ● Öffentliche Urkunden, aus denen Familien- oder Nach- und Vornamen, Familiennamen vor der ersten Eheschließung, Geburtsdatum, Geburtsort und Staatsangehörigkeit des Unterkunftnehmers hervorgehen, z. B. Reisepass und Geburtskunde;
   - ● Unterkunftnehmer, die nicht die österreichische Staatsbürgerschaft besitzen (Fremde): Reisedokument (z. B. Reisepass);
-  - ● wenn an der bisherigen Unterkunft aus dem Hauptwohnsitz ein „weiterer Wohnsitz“ wird, ist vor oder gleichzeitig mit Anmeldung des neuen Hauptwohnsitzes eine Ummeldung des bisherigen Hauptwohn-sitzes erforderlich.
-- 3. Für den Inhalt des Meldezettels ist, unabhängig davon, wer den Meldezettel ausfüllt, immer der Melde-pflichtige verantwortlich. Kontrollieren Sie daher bitte den Meldezettel auf Vollständigkeit und Richtigkeit der Eintragungen, auch dann, wenn er von der Behörde ausgefertigt wird.
-- 4. Ihr Hauptwohnsitz ist an jener Unterkunft begründet, an der Sie sich in der Absicht niedergelassen haben, diese zum Mittelpunkt Ihrer Lebensbeziehungen zu machen; trifft diese sachliche Voraussetzung auf mehre-re Wohnsitze zu, so haben Sie jenen als Hauptwohnsitz zu bezeichnen, zu dem Sie das überwiegende Naheverhältnis haben. Für den „Mittelpunkt der Lebensbeziehung“ sind vor allem folgende Bestimmungskrite-rien maßgeblich:
-Aufenthaltsdauer, Lage des Arbeitsplatzes oder der Ausbildungsstätte, Ausgangspunkt des Weges zum Arbeitsplatz oder zur Ausbildungsstätte, Wohnsitz der übrigen, insbesondere der minderjähri-gen Familienangehörigen und der Ort, an dem sie ihrer Erwerbstätigkeit nachgehen, ausgebildet werden oder die Schule oder den Kindergarten besuchen, Funktionen in öffentlichen und privaten Körperschaften. Der Hauptwohnsitz ist für die Eintragung in die „Wählerevidenz“ sowie für verschiedene andere Rechtsbereiche (z. B. Kfz-Zulassung, waffenrechtliche Urkunden, Sozialhilfe) maßgeblich. 5. Bedenken Sie bitte, dass eine Änderung des Hauptwohnsitzes oder eines weiteren Wohnsitzes auch noch weitere Mitteilungspflichten (z. B. Kfz-Zulassung, waffenrechtliche Urkunden) begründen kann.
+  - ● wenn an der bisherigen Unterkunft aus dem Hauptwohnsitz ein „weiterer Wohnsitz“ wird, ist vor oder gleichzeitig mit Anmeldung des neuen Hauptwohnsitzes eine Ummeldung des bisherigen Hauptwohnsitzes erforderlich.
+- 3. Für den Inhalt des Meldezettels ist, unabhängig davon, wer den Meldezettel ausfüllt, immer der Meldepflichtige verantwortlich. Kontrollieren Sie daher bitte den Meldezettel auf Vollständigkeit und Richtigkeit der Eintragungen, auch dann, wenn er von der Behörde ausgefertigt wird.
+- 4. Ihr Hauptwohnsitz ist an jener Unterkunft begründet, an der Sie sich in der Absicht niedergelassen haben, diese zum Mittelpunkt Ihrer Lebensbeziehungen zu machen; trifft diese sachliche Voraussetzung auf mehrere Wohnsitze zu, so haben Sie jenen als Hauptwohnsitz zu bezeichnen, zu dem Sie das überwiegende Naheverhältnis haben. Für den „Mittelpunkt der Lebensbeziehung“ sind vor allem folgende Bestimmungskriterien maßgeblich:
+Aufenthaltsdauer, Lage des Arbeitsplatzes oder der Ausbildungsstätte, Ausgangspunkt des Weges zum Arbeitsplatz oder zur Ausbildungsstätte, Wohnsitz der übrigen, insbesondere der minderjährigen Familienangehörigen und der Ort, an dem sie ihrer Erwerbstätigkeit nachgehen, ausgebildet werden oder die Schule oder den Kindergarten besuchen, Funktionen in öffentlichen und privaten Körperschaften. Der Hauptwohnsitz ist für die Eintragung in die „Wählerevidenz“ sowie für verschiedene andere Rechtsbereiche (z. B. Kfz-Zulassung, waffenrechtliche Urkunden, Sozialhilfe) maßgeblich.
+- 5. Bedenken Sie bitte, dass eine Änderung des Hauptwohnsitzes oder eines weiteren Wohnsitzes auch noch weitere Mitteilungspflichten (z. B. Kfz-Zulassung) begründen kann.
 **Rückseite**
 
 ## Anl. 2
@@ -419,35 +433,38 @@ Aufenthaltsdauer, Lage des Arbeitsplatzes oder der Ausbildungsstätte, Ausgangsp
 /Dokumente/Bundesnormen/NOR40113364/hauptdokument.img1is.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40113365","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Anl. 3","id":"NOR40147360","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Anlage C**
 (Anm.: Die Novellierungsanweisungen Z 8, 9 und 12 der Novelle BGBl. I Nr. 135/2009konnten nicht durchgeführt werden und lauten:
 8. In Anlage A und C wird jeweils das Wort „Familienstand“ durch das Wort „Personenstand“ ersetzt.
 9. In Anlage A und C wird jeweils nach der Kategorie „verheiratet“ die Kategorie „in eingetragener Partnerschaft lebend“, nach der Kategorie „geschieden“ die Kategorie „aufgelöste eingetragene Partnerschaft“ sowie nach der Kategorie „verwitwet“ die Kategorie „hinterbliebener eingetragener Partner“ eingefügt.
-12. In Anlage C wird das Wort „Familienname“ durch die Wortfolge „Familien- oder Nachname“ ersetzt.)
-/Dokumente/Bundesnormen/NOR40113365/hauptdokument.img1is.png
-/Dokumente/Bundesnormen/NOR40113365/hauptdokument.img2is.png
+12. In Anlage C wird das Wort „Familienname“ durch die Wortfolge „Familien- oder Nachname“ ersetzt.
+Die Novellierungsanweisungen Z 34 und 35 der Novelle BGBl. I Nr. 16/2013 konnten nicht eingearbeitet werden und lauten:
+34. In Anlage C wird jeweils das Wort „Personenstand“ durch das Wort „Familienstand“ ersetzt.
+35. In Anlage C wird nach der Kategorie „geschieden“ die Kategorie „Ehe aufgehoben oder für nichtig erklärt“ eingefügt sowie die Kategorie „aufgelöste eingetragene Partnerschaft“ durch die Kategorie „eingetragene Partnerschaft aufgelöst oder für nichtig erklärt“ ersetzt.)
+/Dokumente/Bundesnormen/NOR40147360/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40147360/hauptdokument.img2is.png
 **Erläuterungen zur Wohnsitzerklärung**
 | ALLGEMEINES |
 Der Frage, ob Sie an einem Ort mit Wohnsitz oder Hauptwohnsitz gemeldet sind, kommt nicht nur aus melderechtlicher Sicht Bedeutung zu. Die entsprechende Meldung hat Auswirkungen auf viele Bereiche des täglichen Lebens. Sie ist nicht nur ausschlaggebend für die Ausübung Ihres Wahlrechts oder die Anmeldung eines Kraftfahrzeuges, sondern hat auch maßgebliche Auswirkungen, wenn es darum geht, Förderungen und Unterstützungen in Anspruch nehmen zu wollen. Es ist daher nicht nur für die Behörden und Ämter wichtig, wo Sie einen Wohnsitz oder Ihren Hauptwohnsitz haben, sondern auch für die Wahrnehmung Ihrer Anliegen.
-Sie sind jedoch - wie die nachstehenden Gesetzestexte zeigen - nicht völlig “frei” in der Bestimmung Ihres Hauptwohnsitzes, sondern Sie müssen diese nach bestimmten Kriterien vornehmen.
+Sie sind jedoch – wie die nachstehenden Gesetzestexte zeigen – nicht völlig „frei“ in der Bestimmung Ihres Hauptwohnsitzes, sondern Sie müssen diese nach bestimmten Kriterien vornehmen.
 Der § 1 Absatz 6 des Meldegesetzes umschreibt den Wohnsitzbegriff wie folgt:
-“Ein Wohnsitz eines Menschen ist an jener Unterkunft begründet, an der er sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, dort bis auf weiteres einen Anknüpfungspunkt von Lebensbeziehungen zu haben.”
+„Ein Wohnsitz eines Menschen ist an jener Unterkunft begründet, an der er sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, dort bis auf weiteres einen Anknüpfungspunkt von Lebensbeziehungen zu haben.“
 Gemäß § 1 Absatz 7 des Meldegesetzes ist unter dem Hauptwohnsitz Folgendes zu verstehen:
-“Der Hauptwohnsitz eines Menschen ist an jener Unterkunft begründet, an der er sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, diese zum Mittelpunkt seiner Lebensbeziehungen zu machen; trifft diese sachliche Voraussetzung bei einer Gesamtbetrachtung der beruflichen, wirtschaftlichen und gesellschaftlichen Lebensbeziehungen eines Menschen auf mehrere Wohnsitze zu, so hat er jenen als Hauptwohnsitz zu bezeichnen, zu dem er das überwiegende Naheverhältnis hat.”
-Für den “Mittelpunkt der Lebensbeziehungen” sind vor allem folgende Bestimmungskriterien maßgeblich:
+„Der Hauptwohnsitz eines Menschen ist an jener Unterkunft begründet, an der er sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, diese zum Mittelpunkt seiner Lebensbeziehungen zu machen; trifft diese sachliche Voraussetzung bei einer Gesamtbetrachtung der beruflichen, wirtschaftlichen und gesellschaftlichen Lebensbeziehungen eines Menschen auf mehrere Wohnsitze zu, so hat er jenen als Hauptwohnsitz zu bezeichnen, zu dem er das überwiegende Naheverhältnis hat.“
+Für den „Mittelpunkt der Lebensbeziehungen“ sind vor allem folgende Bestimmungskriterien maßgeblich:
 Aufenthaltsdauer, Lage des Arbeitsplatzes oder der Ausbildungsstätte, Ausgangspunkt des Weges zum Arbeitsplatz oder zur Ausbildungsstätte, Wohnsitz der übrigen, insbesondere der minderjährigen Familienangehörigen, Ort an dem sie ihrer Erwerbstätigkeit nachgehen, ausgebildet werden oder die Schule oder den Kindergarten besuchen, Funktionen in öffentlichen und privaten Körperschaften.
 Die Wohnsitzerklärung enthält Fragen nach jenen Kriterien, die für die Bestimmung des Mittelpunktes der Lebensbeziehungen maßgeblich sind. Anhand dieser Angaben kann überprüft werden, ob Ihre Lebensumstände mit der in den Melderegistern eingetragenen Wohnsitzqualität [Hauptwohnsitz/ (Neben)Wohnsitz] übereinstimmen.
-Beachten Sie bitte, dass der Hauptwohnsitz erst mit 1. Jänner 1995 eingeführt wurde. Auf Meldezetteln, die vor diesem Datum ausgestellt wurden, scheint daher noch der Begriff “ordentlicher Wohnsitz” auf. War es früher möglich, über mehrere ordentliche Wohnsitze zu verfügen, kann man jetzt nur mehr einen Hauptwohnsitz begründen. Sollten Sie mehrere ordentliche Wohnsitze gehabt haben, ist Ihr Hauptwohnsitz nun melderechtlich dort, wo Sie in die Wählerevidenz für die Nationalratswahl eingetragen sind oder wo Sie sich zuletzt mit Hauptwohnsitz angemeldet haben.
+Beachten Sie bitte, dass der Hauptwohnsitz erst mit 1. Jänner 1995 eingeführt wurde. Auf Meldezetteln, die vor diesem Datum ausgestellt wurden, scheint daher noch der Begriff „ordentlicher Wohnsitz“ auf. War es früher möglich, über mehrere ordentliche Wohnsitze zu verfügen, kann man jetzt nur mehr einen Hauptwohnsitz begründen. Sollten Sie mehrere ordentliche Wohnsitze gehabt haben, ist Ihr Hauptwohnsitz nun melderechtlich dort, wo Sie in die Wählerevidenz für die Nationalratswahl eingetragen sind oder wo Sie sich zuletzt mit Hauptwohnsitz angemeldet haben.
 Sollten Sie zu Ihrer Meldesituation oder zu dieser Wohnsitzerklärung Fragen haben, wird Ihnen Ihr Meldeamt gerne behilflich sein.
 | Ausfüllhilfe zu einzelnen Fragen |
 **Frage 2:**
-Es ist nicht erforderlich, die Kalendertage genau zu berechnen - dies wird vielfach gar nicht gelingen - sondern es sollte eine ungefähre Schätzung vorgenommen werden. Urlaube, die Sie an anderen Orten verbringen, sind nicht einzubeziehen, dh. die Summe muss nicht 365 (366) ergeben.
+Es ist nicht erforderlich, die Kalendertage genau zu berechnen – dies wird vielfach gar nicht gelingen – sondern es sollte eine ungefähre Schätzung vorgenommen werden. Urlaube, die Sie an anderen Orten verbringen, sind nicht einzubeziehen, dh. die Summe muss nicht 365 (366) ergeben.
 **Frage 3:**
-Hier sind nur enge Angehörige (auch Lebensgefährt/e/in) einzutragen. Nicht anzugeben sind Personen, mit denen man zwar eine Unterkunft bewohnt, zu denen jedoch keine “familiäre” Beziehung gegeben ist (zB drei Studenten, die sich eine Wohnung teilen).
+Hier sind nur enge Angehörige (auch Lebensgefährt/e/in) einzutragen. Nicht anzugeben sind Personen, mit denen man zwar eine Unterkunft bewohnt, zu denen jedoch keine „familiäre“ Beziehung gegeben ist (zB drei Studenten, die sich eine Wohnung teilen).
 **Frage 4:**
-Es ist nicht erforderlich, die ausgeübte Funktion anzuführen, sondern die Frage ist nur mit “ja” oder “nein” zu beantworten. Beispiele für diese Funktionen sind: Gemeinderat; Kirchenrat; Obmann, Schriftführerin eines Vereins usw. Sonstige gesellschaftliche Betätigungen können unter Punkt 8 angegeben werden.
+Es ist nicht erforderlich, die ausgeübte Funktion anzuführen, sondern die Frage ist nur mit „ja“ oder „nein“ zu beantworten. Beispiele für diese Funktionen sind: Gemeinderat; Kirchenrat; Obmann, Schriftführerin eines Vereins usw. Sonstige gesellschaftliche Betätigungen können unter Punkt 8 angegeben werden.
 **Frage 5:**
 Für die Beurteilung des überwiegenden Antrittes des Arbeits- oder Schulweges ist der Zeitraum eines Kalenderjahres maßgeblich.
 
