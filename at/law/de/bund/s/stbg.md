@@ -504,7 +504,7 @@ die Staatsbürgerschaft verliert, es sei denn der andere Elternteil ist weiterhi
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40146983","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
-§ 47. (1) Gemeinden, die zu einem Standesamtsverband vereinigt sind (§ 60 des Personenstandsgesetzes), bilden kraft Gesetzes zur Durchführung der in den §§ 41, 49 bis 52 und 53 Z 5 genannten Aufgaben einen Gemeindeverband.
+§ 47. (1) Gemeinden, die zu einem Standesamtsverband vereinigt sind (§ 5 des Personenstandsgesetzes 2013 – PStG 2013, BGBl. I Nr. 16/2013)), bilden kraft Gesetzes zur Durchführung der in den §§ 41, 49 bis 52 und 53 Z 5 genannten Aufgaben einen Gemeindeverband.
 (2) Sitz des Gemeindeverbandes ist jene Gemeinde, in der der Standesamtsverband seinen Sitz hat.
 (3) Der Gemeindeverband führt die Bezeichnung „Staatsbürgerschaftsverband“; ihr ist jener Zusatz beizufügen, mit dem auch der Standesamtsverband näher bezeichnet wird.
 (4) Ein Staatsbürgerschaftsverband kann im Rahmen eines Standesamts- und Staatsbürgerschaftsverbandes gemäß § 5 Abs. 5 PStG 2013 geführt werden.
@@ -551,13 +551,11 @@ die Gemeinde Wien.
 - d) die Feststellung der Ehelichkeit oder Unehelichkeit eines Kindes, wenn dadurch das Kind nicht mehr als Staatsbürger gilt;
 - e) die Änderung oder Berichtigung des Familiennamens oder Vornamens eines Staatsbürgers oder einer bereits verzeichneten Person und
 - f) das Ableben eines Staatsbürgers oder einer bereits verzeichneten Person.
-(BGBl. Nr. 202/1985, Art. I Z 23)
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 136/2013)
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40154349","since":"2013-11-01","amended_by":"BGBl. I Nr. 136/2013"} -->
 
-§ 53. Der Evidenzstelle ist unverzüglich mitzuteilen
+§ 53. Der Evidenzstelle ist nach Maßgabe der technischen Möglichkeiten in elektronisch weiterverarbeitbarer Form unverzüglich mitzuteilen
 - 1. vom Amt der Landesregierung:
 jeder von der Landesregierung in Angelegenheiten der Staatsbürgerschaft erlassene Bescheid;
 - 2. vom Gericht:
@@ -571,11 +569,12 @@ jeder von der Landesregierung in Angelegenheiten der Staatsbürgerschaft erlasse
 - 4. von der österreichischen Vertretungsbehörde im Ausland:
 jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigung;
 - 5. von der Gemeinde (Gemeindeverband):
-  - a) die in ihrem Bereich beurkundete Geburt eines Staatsbürgers;
-  - b) jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigung;
+  - a) (Anm.: aufgehoben durch BGBl. I Nr. 16/2013)
+  - b) (Anm.: aufgehoben durch BGBl. I Nr. 16/2013)
   - c) die Legitimation eines minderjährigen ledigen Fremden durch die beurkundete Eheschließung seiner Eltern, wenn der Vater des Kindes Staatsbürger ist; hat das legitimierte Kind uneheliche Kinder, so sind gegebenenfalls auch diese bekanntzugeben;
   - d) die in ihrem Bereich beurkundete Änderung oder Berichtigung des Familiennamens oder Vornamens eines Staatsbürgers, sofern die Änderung oder Berichtigung nicht durch die Entscheidung einer inländischen Behörde bewirkt wurde, und
   - e) das in ihrem Bereich beurkundete Ableben eines Staatsbürgers;
+  - f) ein durchbrechendes Vaterschaftsanerkenntnis gemäß § 147 ABGB.
 - 6. (Anm.: aufgehoben durch BGBl. I Nr. 38/2011)
 
 ## § 54
@@ -736,7 +735,7 @@ in einem Informationsverbundsystem (§ 4 Z 13 des Datenschutzgesetzes 2000 – D
 (13) Die §§ 10 Abs. 2 Z 1, 4 bis 6 und Abs. 4 Z 1, 10a Abs. 1 Z 1, Abs. 2 Z 3 und Abs. 4 Z 2, 11a Abs. 1 Z 3, 12 Z 1 und 2, 15 Abs. 1 Z 1 und Abs. 2, 16 Abs. 1 Z 4, 17 Abs. 1, 32, 35, 53 Z 5 lit. e, 59 Abs. 3 und 64a Abs. 11 und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 treten mit 1. Juli 2011 in Kraft. Der § 53 Z 6 tritt mit Ablauf des 30. Juni 2011 außer Kraft.
 (14) Die §§ 10 Abs. 2 Z 4 und 6, 11a Abs. 4 Z 1, 15 Abs. 1 Z 1 und 41 Abs. 4 in der Fassung BGBl. I Nr. 87/2012 treten mit 1. Jänner 2014 in Kraft.
 (15) Ab 1. April 2013 wird das ZSR im Rahmen eines Aufbaubetriebes geführt. Die Evidenzstellen können nach Maßgabe der technischen und organisatorischen Möglichkeiten Staatsbürgerschaftsdaten dem Bundeminister für Inneres überlassen.
-(Anm.: Abs. 16 tritt mit 1.11.2013 in Kraft)
+(16) Soweit dies für eine ordnungsgemäße Überleitung von der Führung der Staatsbürgerschaftsevidenzen hin zur ausschließlich automationsunterstützten Verarbeitung von Staatsbürgerschaftsdaten erforderlich ist, kann der Bundesminister für Inneres durch Verordnung anordnen, dass die Staatsbürgerschaftsevidenzen für einen bestimmten, ein Jahr nicht übersteigenden Zeitraum weiter nach den Bestimmungen des Staatsbürgerschaftsgesetzes 1985 – StbG, BGBl. Nr. 311/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2012 zu führen sind. Soweit Daten nicht bereits im Rahmen des Aufbaubetriebes im ZSR erfasst wurden, sind sie anlassbezogen im ZSR nachzuerfassen, wenn diese in einem Verfahren erforderlich sind. Darüber hinaus kann unabhängig von einem Anlassfall eine Nacherfassung erfolgen, sofern ein Staatsbürger diese verlangt. Soweit dies insbesondere im Hinblick auf einen einheitlichen Abschluss der Nacherfassung erforderlich ist, kann der Bundesminister für Inneres Näheres über die Vorgangsweise, den Umfang und den endgültigen oder vorläufigen Abschluss der Nacherfassung durch Verordnung festlegen. Die im ZSR nacherfassten Daten sind nach Abschluss der Nacherfassung mit den Daten des Zentralen Melderegisters (ZMR) gemäß § 16 des Meldegesetzes 1991 – MeldeG, BGBl. Nr. 9/1992, automatisch abzugleichen. Erforderlichenfalls sind die Angaben zur Staatsangehörigkeit zu ändern.
 (17) § 64a Abs. 15 in der Fassung des Bundesgesetzes BGBl I. Nr. 16/2013 tritt mit 1. April 2013 in Kraft; § 20 Abs. 2 tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Die §§ 41 Abs. 1, 44, 47 Abs. 1, 50, 52 Abs. 3, 53, Abschnitt Va, 63c Abs. 2, 64a Abs. 16 und § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 treten mit Ausnahme von § 47 Abs. 4 mit 1. November 2013 in Kraft; gleichzeitig treten §§ 45, 53 Z 5 lit. a und b und 54 außer Kraft. § 47 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2013 tritt mit 1. Jänner 2013 in Kraft. Ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag kann ein Testbetrieb für das ZSR eingerichtet werden. Die hiezu verwendeten Daten sind mit Aufnahme des Echtbetriebes zu löschen.
 (18) Vor dem 1. September 1983 geborene eheliche und legitimierte Kinder erwerben unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8 die Staatsbürgerschaft durch Anzeige, der Republik als getreue Staatsbürger angehören zu wollen, wenn
 - 1. sie am 1. September 1983 ledig waren und das 19. Lebensjahr noch nicht vollendet hatten,
@@ -755,7 +754,7 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 - 1. soweit sie dem Bund zukommt, hinsichtlich
   - a) des § 10 Abs. 6 die Bundesregierung;
   - b) des § 7a Abs. 3, § 19 Abs. 3, § 27 Abs. 2 letzter Satz, § 28 Abs. 4 letzter Satz, § 29 Abs. 2 letzter Satz sowie § 53 Z 2 und 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Inneres;
-  - c) der §§ 39a Abs. 2, 41 Abs. 2, 53 Z 4 sowie § 58c Abs. 3 der Bundesminister für europäische und internationale Angelegenheiten im Einvernehmen mit dem Bundesminister für Inneres;
+  - c) der §§ 39a Abs. 2, 41 Abs. 2, 53 Z 4, 56b Abs. 1 zweiter Satz sowie § 58c Abs. 3 der Bundesminister für europäische und internationale Angelegenheiten im Einvernehmen mit dem Bundesminister für Inneres;
   - d) (Anm.: aufgehoben durch BGBl. I Nr. 136/2013)
   - e) des § 58c Abs. 4 der Bundesminister für Finanzen;
   - f) der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Inneres;
