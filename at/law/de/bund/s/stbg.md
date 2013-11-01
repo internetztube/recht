@@ -466,9 +466,9 @@ die Staatsbürgerschaft verliert, es sei denn der andere Elternteil ist weiterhi
 § 40. (Verfassungsbestimmung) Der Antrag gemäß § 28 kann auch bei der gemäß § 41 Abs. 2 zuständigen Vertretungsbehörde eingebracht werden, die sie an die Behörde weiterzuleiten hat.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40095983","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 41","id":"NOR40146974","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
-§ 41. (1) Zur Ausstellung von Bestätigungen in Angelegenheiten der Staatsbürgerschaft und zur Entscheidung über derartige Anträge ist jene Gemeinde (Gemeindeverband) zuständig, in deren Bereich die Person, auf die sich die Bestätigung bezieht, ihren Hauptwohnsitz hat. Zur Ausstellung von Bestätigungen für eine verstorbene Person ist die Gemeinde (Gemeindeverband) zuständig, in der diese Person im Zeitpunkt ihres Todes den Hauptwohnsitz hatte.
+§ 41. (1) Von Fällen des Abs. 2 abgesehen, ist zur Ausstellung von Bestätigungen in Angelegenheiten der Staatsbürgerschaft und zur Entscheidung über derartige Anträge jene Gemeinde (Gemeindeverband) zuständig, an die (den) sich der Antragsteller im Inland wendet.
 (2) (Verfassungsbestimmung) Liegt der Hauptwohnsitz dieser Person nicht im Gebiet der Republik, so ist das österreichische Berufskonsulat, wo jedoch ein solches nicht besteht, die österreichische diplomatische Vertretungsbehörde zuständig, in deren Bereich der Hauptwohnsitz liegt. Die Vertretungsbehörden haben hiebei das AVG, BGBl. Nr. 51/1991, anzuwenden; über die Berufung gegen einen Bescheid, womit der Antrag auf Ausstellung einer Bestätigung abgewiesen wird, entscheidet die Landesregierung.
 (3) Ergibt sich auch aus Abs. 2 erster Satz keine örtliche Zuständigkeit, so ist die Evidenzstelle (§ 49 Abs. 2) zuständig.
 (4) Erwirbt ein im Bundesgebiet aufhältiger Fremder die Staatsbürgerschaft anders als durch Abstammung, so hat die Behörde (§ 39) hievon die nach dem Fremdenpolizeigesetz 2005 zuständige Fremdenpolizeibehörde und die nach dem Niederlassungs- und Aufenthaltsgesetz zuständige Aufenthaltsbehörde in Kenntnis zu setzen (§ 105 Abs. 4 FPG und § 37 Abs. 2 NAG). Die Behörde hat hiebei den Namen, Geschlecht, Geburtsdatum, Geburtsort, Adresse und bisherige Staatsangehörigkeit des Betroffenen anzuführen und das Datum des Erwerbs der Staatsbürgerschaft mitzuteilen.
@@ -488,16 +488,12 @@ die Staatsbürgerschaft verliert, es sei denn der andere Elternteil ist weiterhi
 (3) Eine Bestätigung darf nicht ausgestellt werden, wenn begründete Zweifel daran bestehen, ob sie der Sach- und Rechtslage entspricht. (BGBl. Nr. 170/1983, Art. I Z 34)
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12061392","since":"1985-07-31"} -->
+<!-- {"label":"§ 44","id":"NOR40146975","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
-§ 44. (1) Die Bestätigung, daß eine bestimmte Person die Staatsbürgerschaft besitzt, ist ausschließlich nach dem durch Verordnung des Bundesministers für Inneres zu bestimmenden Muster auszustellen (Staatsbürgerschaftsnachweis). (BGBl. Nr. 170/1983, Art. I Z 35)
-(2) Wird der Staatsbürgerschaftsnachweis lediglich zum Amtsgebrauch einer Behörde oder einer anderen öffentlichen Dienststelle ausgestellt, so ist er von der Stelle, für die er bestimmt ist, einzubehalten.
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR12061393","since":"1985-07-31"} -->
-
-§ 45. Bestätigungen, in denen staatsbürgerschaftsrechtliche Verhältnisse unrichtig beurkundet sind, insbesondere Staatsbürgerschaftsnachweise, die infolge des Verlustes der Staatsbürgerschaft unrichtig geworden sind, haben die Behörden (§§ 39 und 41), wenn ihnen solche Bestätigungen vorgelegt werden, einzuziehen und der Evidenzstelle (§ 49 Abs. 2) zu übersenden. Der Inhaber einer solchen Bestätigung hat diese der Evidenzstelle über deren Aufforderung abzuliefern. (BGBl. Nr. 170/1983, Art. I Z 36)
-(BGBl. Nr. 394/1973, Art. I Z 13)
+§ 44. (1) Bestätigungen, dass eine bestimmte Person die Staatsbürgerschaft besitzt (Staatsbürgerschaftsnachweise), sowie staatsbürgerschaftsrechtliche Bestätigungen sind Auszüge aus dem Zentralen Staatsbürgerschaftsregister – ZSR (§ 56a).
+(2) Auf Antrag ist ein Staatsbürgerschaftsnachweis mit bestimmten förmlichen Gestaltungsmerkmalen auszustellen, dessen Erscheinungsbild durch Verordnung des Bundesministers für Inneres festzulegen ist.
+(3) Nach Maßgabe der technischen Möglichkeiten kann ein Staatsbürgerschaftsnachweis auch im Datenfernverkehr aus dem ZSR nach § 56a Abs. 1 unter Verwendung der Funktion Bürgerkarte (§§ 4 ff des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) beantragt und ausgestellt werden.
+(4) Staatsbürgerschaftsnachweise sind mit der Amtssignatur des Betreibers des ZSR zu versehen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40112639","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -506,7 +502,7 @@ die Staatsbürgerschaft verliert, es sei denn der andere Elternteil ist weiterhi
 (2) Der Bundesminister für Inneres kann im Interesse der einheitlichen Ausgestaltung der im Abs. 1 genannten Urkunden und zur Verhinderung ihrer Nachmachung oder Verfälschung anordnen, daß für die Ausfertigung dieser Urkunden nur solche Vordrucke verwendet werden dürfen, die in den vom Bundesminister für Inneres bestimmten Druckereien hergestellt worden sind. (BGBl. Nr. 170/1983, Art. I Z 38)
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40146976","since":"2013-01-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 47","id":"NOR40146983","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 § 47. (1) Gemeinden, die zu einem Standesamtsverband vereinigt sind (§ 60 des Personenstandsgesetzes), bilden kraft Gesetzes zur Durchführung der in den §§ 41, 49 bis 52 und 53 Z 5 genannten Aufgaben einen Gemeindeverband.
 (2) Sitz des Gemeindeverbandes ist jene Gemeinde, in der der Standesamtsverband seinen Sitz hat.
@@ -536,11 +532,9 @@ die Gemeinde (Gemeindeverband), in der die Mutter im Zeitpunkt der Geburt der zu
 die Gemeinde Wien.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12061398","since":"1985-07-31"} -->
+<!-- {"label":"§ 50","id":"NOR40146977","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
-§ 50. (1) Die Staatsbürgerschaftsevidenz ist für jede Gemeinde gesondert in Form einer Kartei zu führen. Durch Verordnung des Bundesministers für Inneres können nähere Bestimmungen über das Ausmaß und die Ausgestaltung der Karteiblätter sowie über die Einrichtung der Kartei getroffen werden.
-(2) Die Staatsbürgerschaftsevidenz kann automationsunterstützt geführt werden.
-(BGBl. Nr. 170/1983, Art. I Z 40)
+§ 50. Die Staatsbürgerschaftsevidenz ist für jede Gemeinde gesondert im Rahmen des ZSR (§ 56a) zu führen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12061399","since":"1985-07-31"} -->
@@ -548,7 +542,7 @@ die Gemeinde Wien.
 § 51. Die Evidenzstelle hat einen Staatsbürger in der Staatsbürgerschaftsevidenz zu verzeichnen und die den Staatsbürgerschaftserwerb begründenden Umstände anzumerken, sobald sie durch eine Mitteilung nach den §§ 53 bis 55 oder auf andere Art davon Kenntnis erhält, auf welche Weise er die Staatsbürgerschaft erworben hat. Die Evidenzstelle hat, soweit dies ohne übermäßigen Verwaltungsaufwand möglich ist, von Amts wegen jede Gelegenheit wahrzunehmen, um sich diese Kenntnis zu verschaffen. In die Staatsbürgerschaftsevidenz sind Verstorbene, die dort noch nicht verzeichnet sind, nur dann aufzunehmen, wenn die den Staatsbürgerschaftserwerb begründenden Umstände bekannt sind und keiner weiteren Ermittlungen bedürfen oder ein Feststellungsbescheid nach § 42 erlassen oder eine Bestätigung nach § 43 ausgestellt worden ist. (BGBl. Nr. 170/1983, Art. I Z 41)
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40154348","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 52","id":"NOR40154347","since":"2013-11-01","amended_by":"BGBl. I Nr. 136/2013"} -->
 
 § 52. Die Evidenzstelle hat weiters, sobald sie durch eine Mitteilung nach den §§ 53 bis 55 oder auf andere Art Kenntnis erhält, anzumerken
 - a) Umstände, die auf den Verlust der Staatsbürgerschaft hinweisen;
@@ -561,7 +555,7 @@ die Gemeinde Wien.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 136/2013)
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40154350","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 53","id":"NOR40154349","since":"2013-11-01","amended_by":"BGBl. I Nr. 136/2013"} -->
 
 § 53. Der Evidenzstelle ist unverzüglich mitzuteilen
 - 1. vom Amt der Landesregierung:
@@ -598,6 +592,31 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 <!-- {"label":"§ 56","id":"NOR12061404","since":"1985-07-31"} -->
 
 § 56. Alle natürlichen Personen, alle Behörden und Ämter und die für die wirtschaftlichen, administrativen und technischen Angelegenheiten verantwortlichen Leiter der Krankenanstalten sind verpflichtet, den Gemeinden (Gemeindeverbänden) die von diesen verlangten, für die Staatsbürgerschaftsevidenz erforderlichen Auskünfte, wenn notwendig an Hand von amtlichen Urkunden, vollständig und wahrheitsgetreu zu erteilen.
+
+## § 56b
+<!-- {"label":"§ 56b","id":"NOR40146985","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+
+§ 56b. (1) Die Evidenzstellen sind berechtigt, die im ZSR verarbeiteten Daten zu verwenden und Auskünfte daraus zu erteilen. Zur Vollziehung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben sind die österreichischen Berufskonsulate und österreichischen diplomatischen Vertretungsbehörden berechtigt, die im ZSR verarbeiteten Daten zu ermitteln und für diese Zwecke weiterzuverarbeiten.
+(2) Der Bundesminister für Inneres hat die ihm überlassenen Staatsbürgerschaftsdaten weiter zu verarbeiten und deren Auswählbarkeit aus der gesamten Menge der gespeicherten Daten nach Namen der Eingetragenen oder nach dem Namen in Kombination mit einem weiteren Datum nach § 56a Abs. 1 vorzusehen.
+(3) Für Zwecke der ordnungsgemäßen Führung der Daten kann die Auswählbarkeit auch nach anderen Kriterien vorgenommen werden. Für Zwecke der Sicherheitspolizei und Strafrechtspflege oder, soweit dies gesetzlich vorgesehen ist, kann die Auswählbarkeit aus der gesamten Menge aller im ZSR verarbeiteten Daten auch nach anderen als in Abs. 2 genannten Kriterien vorgesehen werden (Verknüpfungsanfrage).
+(4) Staatsbürgerschaftsdaten, die im ZSR verarbeitet werden, sind 120 Jahre nach dem eingetragenen Sterbedatum des Betroffenen zu löschen. Danach sind sie dem Österreichischen Staatsarchiv zu übergeben.
+(5) Der Bundesminister für Inneres ist ermächtigt vorzusehen, dass die Echtheit der aus dem ZSR ausgestellten Urkunden mit Hilfe eines Codes überprüft werden kann.
+(6) Daten zur und die Änderung der Staatsangehörigkeit im ZSR werden automatisch dem ZPR zur Verfügung gestellt und aktualisiert.
+(7) Anstelle einer Mitteilung gemäß § 53 Z 1 kann das Amt der Landesregierung anlässlich des Erwerbs, des Verlusts, des Verzichts oder der Feststellung, der Beibehaltung und Entziehung der Staatsbürgerschaft für die zuständige Evidenzstelle die Daten gemäß § 56a Abs. 1 in das ZSR eintragen.
+
+## § 56c
+<!-- {"label":"§ 56c","id":"NOR40146986","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+
+§ 56c. (1) Die Staatsbürgerschaftsdaten gemäß § 56a Abs. 1 stehen, soweit dies zur Besorgung einer gesetzlich übertragenen Aufgabe erforderlich ist, jeder Behörde im Wege des Datenfernverkehrs zur Verfügung, wenn sie die betroffene Person nach dem Namen und allenfalls einem weiteren Merkmal bestimmen kann. Sofern in einem Verfahren zur Staatsbürgerschaft maßgeblich, sind die Daten im ZSR zu prüfen. Der Bundesminister für Inneres hat der Bundesanstalt Statistik Österreich unter Verwendung des verschlüsselten bereichsspezifischen Personenkennzeichens „Amtliche Statistik“ (bPK-AS) Daten gemäß § 56a Abs. 1 für die Erstellung der Statistik ohne Namen der Betroffenen zur Verfügung zu stellen.
+(2) Treten bei einer Abfrage Zweifel an der Richtigkeit der im ZSR verarbeiteten Daten auf, ist jeder gemäß Abs. 1 Abfrageberechtigte verpflichtet, die Evidenzstelle unverzüglich im Wege des ZSR darüber in Kenntnis zu setzen.
+(3) Für Abfragen aus dem ZSR ist seitens des Abfragenden sicherzustellen, dass
+- 1. in seinem Bereich ausdrücklich festgelegt wird, wer unter welchen Voraussetzungen eine Abfrage durchführen darf,
+- 2. abfrageberechtigte Mitarbeiter über ihre nach Datenschutzvorschriften bestehenden Pflichten belehrt werden,
+- 3. entsprechende Regelungen über die Abfrageberechtigungen und den Schutz vor Einsicht und Verwendung der Staatsbürgerschaftsdaten durch Unbefugte getroffen werden,
+- 4. durch technische oder programmgesteuerte Vorkehrungen Maßnahmen gegen unbefugte Abfragen ergriffen werden,
+- 5. Aufzeichnungen geführt werden, damit tatsächlich durchgeführte Verwendungsvorgänge im Hinblick auf ihre Zulässigkeit im notwendigen Ausmaß nachvollzogen werden können,
+- 6. Maßnahmen zum Schutz vor unberechtigtem Zutritt zu Räumlichkeiten, von denen aus Abfragen durchgeführt werden können, ergriffen werden und
+- 7. eine Dokumentation über die nach Z 1 bis 6 getroffenen Maßnahmen geführt wird.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40154285","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
@@ -636,7 +655,7 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 § 60. Die §§ 7a Abs. 2, 11a Abs. 1 Z 1 und 2 und Abs. 2 und 3, 13, 16, 52 Abs. 1 lit. c, 53 Z 2 lit. b und Z 3 lit. b, sind auf eingetragene Partnerschaften und eingetragene Partner sinngemäß anzuwenden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12061412","since":"1985-07-31"} -->
+<!-- {"label":"§ 61","id":"NOR40154214","since":"2013-11-01","amended_by":"BGBl. I Nr. 136/2013"} -->
 
 § 61. Die nach dem Muster der Anlage 1 zur Staatsbürgerschaftsverordnung vom 29. Oktober 1945, BGBl. Nr. 28/1946, ausgestellten Staatsbürgerschaftsnachweise gelten als Staatsbürgerschaftsnachweise im Sinne des § 44.
 
@@ -666,11 +685,11 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 § 63b. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 63c
-<!-- {"label":"§ 63c","id":"NOR40112646","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 63c","id":"NOR40146980","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
 **Verwaltungsübertretungen**
 § 63c. (1) Wer in einem Verfahren zum Erwerb der Staatsbürgerschaft oder in einem Verfahren zur Ausstellung von Bestätigungen oder sonstigen Urkunden vor der zuständigen Behörde wissentlich falsche Angaben macht, um sich die Staatsbürgerschaft oder die Ausstellung einer Bestätigung oder sonstigen Urkunde in Angelegenheiten der Staatsbürgerschaft zu erschleichen, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen. Wer diese Tat begeht, obwohl er wegen einer solchen Tat bereits einmal rechtskräftig bestraft wurde, ist mit Geldstrafe von 5 000 Euro bis zu 15 000 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Der Versuch ist strafbar.
-(2) Wer einer Aufforderung nach § 45 oder einer Verfügung nach § 63 Abs. 2 keine Folge leistet oder der ihm nach § 56 obliegenden Verpflichtungen nicht nachkommt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 250 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu einer Woche, zu bestrafen. Dies gilt nicht für Organe der inländischen Gebietskörperschaften.
+(2) Wer einer Verfügung nach § 63 Abs. 2 keine Folge leistet oder der ihm nach § 56 obliegenden Verpflichtungen nicht nachkommt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 250 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu einer Woche, zu bestrafen. Dies gilt nicht für Organe der inländischen Gebietskörperschaften.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40112640","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
@@ -679,7 +698,7 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40154281","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 64a","id":"NOR40154351","since":"2013-11-01","amended_by":"BGBl. I Nr. 136/2013"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -709,7 +728,7 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (21) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 136/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Bundesgesetz BGBl. I Nr. 16/2013 erhalten würde.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40154282","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 66","id":"NOR40154283","since":"2013-11-01","amended_by":"BGBl. I Nr. 136/2013"} -->
 
 **Vollziehung**
 § 66. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
