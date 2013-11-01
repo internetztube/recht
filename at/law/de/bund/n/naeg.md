@@ -99,10 +99,10 @@ language_status: "official"
 (2) Lassen sich Parteien nach Abs. 1 Z 2 nicht nach § 5 ermitteln, ist eine mündliche Verhandlung anzuberaumen und im Sinn des § 41 AVG bekanntzumachen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12065060","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
+<!-- {"label":"§ 9","id":"NOR40147158","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
-**Mitteilungen**
-§ 9. Die Behörde hat die Änderung eines Familiennamens oder eines Vornamens schriftlich mitzuteilen
+**Übermittlungen**
+§ 9. Die Behörde hat die Änderung eines Familiennamens oder eines Vornamens im Wege des Zentrales Personenstandsregisters (ZPR) zur Verfügung zu stellen
 - 1. allen Verwaltungsbehörden und Gerichten, für die die Kenntnis davon eine wesentliche Voraussetzung für die Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben bildet;
 - 2. dem Hauptverband der österreichischen Sozialversicherungsträger.
 
