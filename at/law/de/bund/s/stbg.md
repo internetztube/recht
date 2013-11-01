@@ -593,6 +593,25 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 
 § 56. Alle natürlichen Personen, alle Behörden und Ämter und die für die wirtschaftlichen, administrativen und technischen Angelegenheiten verantwortlichen Leiter der Krankenanstalten sind verpflichtet, den Gemeinden (Gemeindeverbänden) die von diesen verlangten, für die Staatsbürgerschaftsevidenz erforderlichen Auskünfte, wenn notwendig an Hand von amtlichen Urkunden, vollständig und wahrheitsgetreu zu erteilen.
 
+## § 56a
+<!-- {"label":"§ 56a","id":"NOR40154211","since":"2013-11-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+
+**ABSCHNITT Va**
+**Zentrales Staatsbürgerschaftsregister (ZSR)**
+§ 56a. (1) Die Evidenzstellen sind ermächtigt, zu Staatsbürgern
+- 1. Namen;
+- 2. Geburtsdaten;
+- 3. Geschlecht;
+- 4. den Umstand, dass jemand Staatsbürger ist, und weitere Staatsangehörigkeiten;
+- 5. Datum des Erwerbs und entsprechender Erwerbsgrund;
+- 6. Datum des Verlusts und entsprechender Verlustgrund;
+- 7. Todesdaten;
+- 8. bereichsspezifische Personenkennzeichen (bPK, §§ 9 ff E-GovG);
+- 9. akademische Grade und Standesbezeichnungen sowie
+- 10. sonstige Umstände, die für den Erwerb, Verlust oder die Beibehaltung der Staatsbürgerschaft erforderlich sind,
+in einem Informationsverbundsystem (§ 4 Z 13 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999) gemeinsam zu verarbeiten (Zentrales Staatsbürgerschaftsregister).
+(2) Der Bundesminister für Inneres übt sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die eines Dienstleisters im Sinne des § 4 Z 5 DSG 2000 für diese Datenanwendung aus. In dieser Funktion hat er datenqualitätssichernde Maßnahmen zu setzen, wie insbesondere Hinweise auf eine mögliche Identität zweier ähnlicher Datensätze oder die Schreibweise von Adressen zu geben. Staatsbürgerschaftsbehörden haben dem Bundesminister für Inneres für die Zwecke des ZSR ihre Staatsbürgerschaftsdaten zu überlassen.
+
 ## § 56b
 <!-- {"label":"§ 56b","id":"NOR40146985","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
 
@@ -657,7 +676,8 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40154214","since":"2013-11-01","amended_by":"BGBl. I Nr. 136/2013"} -->
 
-§ 61. Die nach dem Muster der Anlage 1 zur Staatsbürgerschaftsverordnung vom 29. Oktober 1945, BGBl. Nr. 28/1946, ausgestellten Staatsbürgerschaftsnachweise gelten als Staatsbürgerschaftsnachweise im Sinne des § 44.
+§ 61. (1) Die nach dem Muster der Anlage 1 zur Staatsbürgerschaftsverordnung vom 29. Oktober 1945, BGBl. Nr. 28/1946, ausgestellten Staatsbürgerschaftsnachweise gelten als Staatsbürgerschaftsnachweise im Sinne des § 44.
+(2) Staatsbürgerschaftsnachweise und andere staatsbürgerschaftsrechtliche Bestätigungen, die vor dem 1. November 2013 ausgestellt wurden, behalten auch nach diesem Zeitpunkt ihre Gültigkeit.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12061413","since":"1985-07-31"} -->
