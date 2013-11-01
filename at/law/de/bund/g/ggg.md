@@ -389,7 +389,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren zusätzlich zu den Änderungen nach Abs. 1 jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40156512","since":"2013-10-01","amended_by":"BGBl. II Nr. 280/2013"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40156511","since":"2013-11-01","amended_by":"BGBl. II Nr. 280/2013"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -761,7 +761,7 @@ Zu Z IV:
 | Pauschalgebühren für folgende Verfahren: |
 | a) | 1. Verfahren über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§ 81 bis 98 Ehegesetz), | 320 Euro |
 | 2. Verfahren über die Scheidung einer Ehe nach § 55a Ehegesetz, | 279 Euro |
-| 3. Verfahren zur Anerkennung oder Nichtanerkennung ausländischer Eheentscheidungen (§§ 97 ff AußStrG); | 128 Euro |
+| 3. Verfahren zur Anerkennung oder Nichtanerkennung ausländischer Entscheidungen über den Bestand einer Ehe (§§ 97 ff AußStrG) sowie Verfahren zur Anerkennung, Vollstreckbarerklärung oder Nichtanerkennung ausländischer Entscheidungen zum Schutz des Vermögens Erwachsener (§§ 131a ff AußStrG); | 128 Euro |
 | b) | 1. Feststellung von Ansprüchen auf Ausstattung, | 256 Euro |
 | 2. Verfahren über die Abstammung oder Nichtabstammung (§§ 82 ff AußStrG), | 78 Euro |
 | 3. Verfahren zur Erneuerung oder Berichtigung der Grenzen (§§ 850 ff ABGB), | 256 Euro |
@@ -786,7 +786,7 @@ Zu Z IV:
 | g) Verfahren über die persönlichen Kontakte und Verfahren über Anträge nach § 189 ABGB | 128 Euro |
 | h) Verfahren nach dem § 104a AußStrG: |
 | 1. für die ersten sechs Monate ab Bestellung eines oder mehrerer Kinderbeistände | 441 Euro je Partei |
-| 2. für jede weiteren begonnenen zwölf Monate Verfahrensdauer | weitere 276 Euro je Partei |
+| 2. für jede weiteren begonnenen zwölf Monate Verfahrensdauer | weitere 276 Euro Euro je Partei |
 | i) Verfahren nach dem § 106b AußStrG: |
 | 1. für die ersten drei Monate ab Beauftragung der Familiengerichtshilfe als Besuchsmittler | 210 Euro je Partei |
 | 2. für jede weiteren begonnenen drei Monate Verfahrensdauer bis zum Abschluss der Tätigkeit des Besuchsmittlers den Parteien gegenüber | weitere 210 Euro je Partei |
