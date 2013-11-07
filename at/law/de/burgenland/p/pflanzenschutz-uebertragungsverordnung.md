@@ -13,10 +13,10 @@ language_status: "official"
 # Pflanzenschutz-Übertragungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12006256","since":"1996-07-01"} -->
+<!-- {"label":"§ 1","id":"LBG40014780","since":"2013-11-07","amended_by":"LGBl. Nr. 52/2013"} -->
 
 **§ 1**
-Die Aufgaben des Landeshauptmannes gemäß dem Pflanzenschutzgesetz 1995, BGBl. Nr. 532, werden der Burgenländischen Landwirtschaftskammer übertragen.
+Die Aufgaben des Landeshauptmannes gemäß dem Pflanzenschutzgesetz 2011, BGBl. I Nr. 10/2011, in der Fassung des Gesetzes BGBl. I Nr. 189/2013, werden der Burgenländischen Landwirtschaftskammer übertragen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG12006257","since":"1996-07-01"} -->
@@ -25,7 +25,8 @@ Die Aufgaben des Landeshauptmannes gemäß dem Pflanzenschutzgesetz 1995, BGBl. 
 Die Burgenländische Landwirtschaftskammer hat dem Landeshauptmann jederzeit Einsicht in sämtliche Unterlagen zu gewähren und bis spätestens 31. März des folgenden Kalenderjahres über alle Maßnahmen einen Jahresbericht vorzulegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12006258","since":"1996-07-01"} -->
+<!-- {"label":"§ 3","id":"LBG40014781","since":"2013-11-07","amended_by":"LGBl. Nr. 52/2013"} -->
 
 **§ 3**
-Diese Verordnung tritt mit 1. Juli 1996 in Kraft.
+(1) Diese Verordnung tritt mit 1. Juli 1996 in Kraft.
+(2) Der Titel der Verordnung und § 1 in der Fassung der Verordnung LGBl. Nr. 52/2013 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
