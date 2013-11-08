@@ -24,7 +24,7 @@ language_status: "official"
 - 3. das Aufnahmeverfahren (Abschnitt 5).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40087486","since":"2007-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40158227","since":"2013-11-08","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Anwendungsbereich dieser Verordnung sind zu verstehen:
@@ -33,10 +33,10 @@ language_status: "official"
   - a) Unterrichtsgegenständen an Hauptschulen,
   - b) Unterrichtsgegenständen und Fachbereichen an Polytechnischen Schulen sowie
   - c) Fachgruppen bzw. Fachbereichen an Berufsschulen sowie an berufsbildenden mittleren und höheren Schulen;
-- 3. unter „Bachelor of Education (BEd)“ der anlässlich des erstmaligen erfolgreichen Abschlusses eines Lehramtsstudiums gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 zu verleihende akademische Grad.
+  - 3. unter „Eignung“ das Vorliegen jener Dispositionen und Kompetenzen, die es erwarten lassen, dass die Aufnahmewerberin bzw. der Aufnahmewerber die Ausbildung erfolgreich durchlaufen, auf Grundlage dieser Ausbildung den Lehrberuf kompetent und berufszufrieden ausüben und sich kontinuierlich im Beruf weiter entwickeln wird;
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40087487","since":"2007-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40158228","since":"2013-11-08","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **2. Abschnitt**
 **Eignung**
@@ -47,7 +47,7 @@ language_status: "official"
 - 3. die im Curriculum für den jeweiligen Studiengang festgelegte fachliche Eignung, wie insbesondere
   - a) die musikalisch-rhythmische Eignung für die Bachelorstudien zur Erlangung des Lehramtes für Volksschulen und für Sonderschulen sowie für die Lehrbefähigung „Musikerziehung“ im Rahmen des Lehramtes für Hauptschulen und
   - b) die körperlich-motorische Eignung für die Bachelorstudien zur Erlangung des Lehramtes für Volksschulen und für Sonderschulen sowie für die Lehrbefähigung „Bewegung und Sport“ im Rahmen des Lehramtes für Hauptschulen und für Polytechnische Schulen.
-(2) Neben der allgemeinen Universitätsreife (§ 51 Abs. 1 und 2 des Hochschulgesetzes 2005) und der allgemeinen Eignung zum Bachelorstudium gemäß Abs. 1 umfasst die besondere Eignung zum Bachelorstudium für Lehrämter im Bereich der Berufsbildung:
+(2) Neben der allgemeinen Universitätsreife (§ 51 Abs. 1 bis 2a des Hochschulgesetzes 2005) und der allgemeinen Eignung zum Bachelorstudium gemäß Abs. 1 umfasst die besondere Eignung zum Bachelorstudium für Lehrämter im Bereich der Berufsbildung:
 - 1. Für das Lehramt für Berufsschulen:
   - a) für die Fachgruppe I (allgemein bildende und betriebswirtschaftliche Unterrichtsgegenstände) und die Fachgruppe II (fachtheoretische Unterrichtsgegenstände) die erfolgreiche Ablegung der Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung,
   - b) für die Fachgruppe III (fachpraktische Unterrichtsgegenstände) die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung und
@@ -96,57 +96,37 @@ language_status: "official"
 § 4. Die Zulassungskriterien sowie die Instrumente zur Eignungsfeststellung sind durch die Pädagogische Hochschule in Wahrnehmung der Kooperationsverpflichtung gemäß § 10 des Hochschulgesetzes 2005 so zu entwickeln, dass bei Beachtung internationaler Maßstäbe und gleichzeitiger Orientierung an in- und ausländischen postsekundären Bildungseinrichtungen die Vergleichbarkeit in den Anforderungen für die einzelnen Lehramtsstudien gewährleistet ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40087489","since":"2007-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40158229","since":"2013-11-08","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **Verfahren zur Feststellung der Eignung**
-§ 5. (1) Rechtzeitig vor Beginn der Zulassungsfrist hat eine spezielle Information (§ 6) über das Studium und den Lehrberuf stattzufinden. Weiters sind, ebenfalls zeitgerecht vor Beginn der Zulassungsfrist, Selbsteinschätzungsinstrumentarien (§ 7) sowie ein Informations- und Orientierungsworkshop (§ 8) so zur Verfügung zu stellen, dass ein Einblick in das Berufsfeld und die Möglichkeit der Selbsterkundung zur Eignung für den Lehrberuf gewährleistet sind.
-(2) Die Feststellung der Eignung zum Bachelorstudium erfolgt nach dem Antrag auf Zulassung in Form eines individuellen Eignungs- und Beratungsgespräches (§ 9) und bei Bedarf durch spezielle Eignungsfeststellungen (§ 10). Die Feststellung der Eignung kann auch in Form von Nachweisen (§ 11) erfolgen, die von der Aufnahmewerberin oder vom Aufnahmewerber vorgelegt werden, wobei das individuelle Eignungs- und Beratungsgespräch – vorbehaltlich der Bestimmung des § 11 Abs. 2 – jedenfalls durchzuführen ist.
-(3) Die Ergebnisse des individuellen Eignungs- und Beratungsgespräches (einschließlich der Ergebnisse allenfalls durchgeführter spezieller Eignungsfeststellungen gemäß § 10) sind schriftlich festzuhalten und dem Rektorat zu übermitteln.
-(4) Erfolgt auf Grund mangelnder Eignung eine Nichtzulassung zum Bachelorstudium, so hat dies mit schriftlichem und ausreichend begründeten Bescheid (§ 25 des Hochschulgesetzes 2005) zu erfolgen.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40087490","since":"2007-10-01"} -->
-
-**Spezielle Information**
-§ 6. Auf der gemäß § 32 des Hochschulgesetzes 2005 einzurichtenden Homepage sind jene Informationen bereitzustellen, die über die spezifischen Anforderungen der an der betreffenden Pädagogischen Hochschule angebotenen Bachelorstudien sowie der entsprechenden Lehrberufe Auskunft geben. Dabei ist im Besonderen auf die physischen und psychischen Anforderungen des Lehrberufes hinzuweisen und sind ausreichende Informationen über die aktuelle und künftige Beschäftigungssituation im Lehrberuf zur Verfügung zu stellen.
+§ 5. (1) Materialien und Informationen zum Verfahren zur Feststellung der Eignung zum Bachelorstudium sind spätestens sechs Monate vor Durchführung des Verfahrens auf der Homepage der jeweiligen Pädagogischen Hochschule zur Verfügung zu stellen.
+(2) Die Feststellung der Eignung erfolgt nach dem Antrag auf Zulassung. Bei Bedarf können spezielle Eignungsfeststellungen (§ 10) angewendet werden. Die Feststellung der Eignung kann auch in Form von Nachweisen (§ 11) erfolgen, die von der Aufnahmewerberin oder vom Aufnahmewerber vorgelegt werden. Die Pädagogischen Hochschulen können weiters bei Bedarf Eignungs- und Beratungsgespräche durchführen.
+(3) Es ist vom Nachweis jener Eignungskriterien Abstand zu nehmen, die bei Erfüllung der wesentlichen Anforderungen für den angestrebten Beruf aufgrund einer anderen Erstsprache als Deutsch oder einer Behinderung im Sinne des Bundes-Behindertengleichstellungsgesetzes, BGBl. I Nr. 82/2005, nicht erfüllt werden können. Bei Bedarf sind im Rahmen des Eignungsfeststellungsverfahrens geeignete Ausgleichsmaßnahmen (zB Assistenz, Gebärdensprachdolmetscherinnen und Gebärdensprachdolmetscher) vorzusehen.
+(4) Die Ergebnisse des Verfahrens zur Feststellung der Eignung sind der Aufnahmewerberin oder dem Aufnahmewerber schriftlich mitzuteilen.
+(5) Erfolgt auf Grund mangelnder Eignung eine Nichtzulassung zum Bachelorstudium, so hat dies mit Bescheid (§ 25 des Hochschulgesetzes 2005) durch das Rektorat zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40087491","since":"2007-10-01"} -->
+<!-- {"label":"§ 7","id":"NOR40158234","since":"2013-11-08"} -->
 
-**Selbsteinschätzungsinstrumentarien**
-§ 7. (1) An den Pädagogischen Hochschulen sind Selbsteinschätzungsinstrumentarien (Verfahren der Eignungs- und Berufsberatung) auszuwählen, die geeignet sind, zur persönlichen Selbsteinschätzung der Aufnahmewerberinnen und Aufnahmewerber hinsichtlich der Berufseignung hinzuführen.
-(2) Die Selbsteinschätzungsinstrumentarien sind auf der Homepage der Pädagogischen Hochschulen einzurichten und zur Verfügung zu stellen. Darüber hinaus ist deren Zugänglichkeit auch am Standort der Pädagogischen Hochschulen zu gewährleisten.
-(3) Die Anwendung hat so konzipiert zu sein, dass sie aussagekräftige Ergebnisse zum Vorliegen der Eignung liefert.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR40087492","since":"2007-10-01"} -->
-
-**Informations- und Orientierungsworkshops**
-§ 8. Zum Zweck der Eignungserkundung sind mindestens eintägige Informations- und Orientierungsworkshops einzurichten, die eine erste Praxisbegegnung ermöglichen und eine ausführliche Information über berufsspezifische Anforderungen vermitteln.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR40087493","since":"2007-10-01"} -->
-
-**Individuelles Eignungs- und Beratungsgespräch**
-§ 9. (1) Mit jeder Aufnahmewerberin und mit jedem Aufnahmewerber ist ein Eignungs- und Beratungsgespräch zu führen. Ziel des Eignungs- und Beratungsgespräches ist das Feststellen der Eignung zum Bachelorstudium gemäß § 3 und der auf Grund dieser Bestimmung ergangenen Verordnung der Studienkommission sowie die Beratung hinsichtlich der Studienwahl.
-(2) Das Eignungs- und Beratungsgespräch ist durch geeignetes Lehrpersonal gemäß § 18 Abs. 1 Z 1 bis 3 des Hochschulgesetzes 2005 durchzuführen.
+**Selbsterkundungsinstrumentarien**
+§ 7. Die Pädagogische Hochschule hat auf ihrer Homepage ein wissenschaftlich fundiertes Selbsterkundungsverfahren zur Abklärung der Eignung für den Lehrberuf anzubieten. Die Teilnahme am Aufnahmeverfahren setzt den Nachweis der Absolvierung – nicht aber die Offenlegung der Ergebnisse – des Selbsterkundungsverfahrens voraus. Darüber hinaus können zum Zweck der Eignungserkundung Informations- und Orientierungsworkshops eingerichtet werden, die erste Praxisbegegnungen ermöglichen und eine ausführliche Information über berufsspezifische Anforderungen vermitteln.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40087494","since":"2007-10-01"} -->
+<!-- {"label":"§ 10","id":"NOR40158235","since":"2013-11-08","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **Spezielle Eignungsfeststellungen**
-§ 10. (1) Spezielle Eignungsfeststellungen zu einzelnen Anforderungskriterien gemäß § 3 und der auf Grund dieser Bestimmung ergangenen Verordnung der Studienkommission haben dann zur Anwendung zu kommen, wenn auf der Grundlage des individuellen Eignungs- und Beratungsgespräches nicht mit Sicherheit festgestellt werden kann, ob die Aufnahmewerberin oder der Aufnahmewerber die Eignung zum Bachelorstudium aufweist. Die Art der speziellen Eignungsfeststellung ist im Einzelfall festzulegen.
+§ 10. (1) Spezielle Eignungsfeststellungen zu einzelnen Anforderungskriterien gemäß § 3 und der auf Grund dieser Bestimmung ergangenen Verordnung der Studienkommission haben dann zur Anwendung zu kommen, wenn nicht mit Sicherheit festgestellt werden kann, ob die Aufnahmewerberin oder der Aufnahmewerber die Eignung zum Bachelorstudium aufweist. Die Art der speziellen Eignungsfeststellung ist im Einzelfall festzulegen.
 (2) Die Durchführung der speziellen Eignungsfeststellungen hat durch fachlich qualifiziertes Lehrpersonal der Pädagogischen Hochschule gemäß § 18 Abs. 1 Z 1 bis 3 des Hochschulgesetzes 2005 sowie erforderlichenfalls auch durch anderes qualifiziertes Fachpersonal zu erfolgen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40087495","since":"2007-10-01"} -->
+<!-- {"label":"§ 11","id":"NOR40158236","since":"2013-11-08","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **Nachweise**
-§ 11. (1) Als Nachweis im Sinne des § 5 Abs. 2 letzter Satz dient alles, was das Vorliegen der geforderten Eignung glaubhaft darzulegen vermag. Vorgebrachte Nachweise sind im Rahmen des – vorbehaltlich der Bestimmung des Abs. 2 – jedenfalls durchzuführenden individuellen Eignungs- und Beratungsgespräches zu berücksichtigen und Entscheidungen über allenfalls durchzuführende spezielle Eignungsfeststellungen davon abhängig zu machen.
-(2) Als Nachweis der Eignung gilt jedenfalls eine anlässlich der Begründung eines Lehrer-Dienstverhältnisses nach dienstrechtlichen Bestimmungen geführte Eignungsfeststellung, sofern das Vorliegen der in dieser Verordnung festgelegten Eignungsanforderungen überprüft und in dieser bescheinigt wird. In diesem Fall ist das individuelle Eignungs- und Beratungsgespräch nicht durchzuführen.
+§ 11. (1) Als Nachweis im Sinne des § 5 Abs. 2 dritter Satz dient alles, was das Vorliegen der geforderten Eignung glaubhaft darzulegen vermag. Vorgelegte Nachweise sind zu berücksichtigen und – vorbehaltlich der Bestimmung des Abs. 2 – Entscheidungen über allenfalls durchzuführende spezielle Eignungsfeststellungen davon abhängig zu machen.
+(2) Als Nachweis der Eignung gilt jedenfalls eine Bestätigung über eine anlässlich der Begründung eines Lehrer-Dienstverhältnisses nach dienstrechtlichen Bestimmungen geführte Eignungsfeststellung, sofern das Vorliegen der in dieser Verordnung festgelegten Eignungsanforderungen überprüft und in dieser bescheinigt wird.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40131477","since":"2011-09-01","amended_by":"BGBl. II Nr. 290/2011"} -->
+<!-- {"label":"§ 11a","id":"NOR40158237","since":"2013-11-08","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **3a. Abschnitt**
 **Hochschullehrgang für Freizeitpädagogik**
@@ -154,7 +134,7 @@ language_status: "official"
 § 11a. (1) Zum Hochschullehrgang für Freizeitpädagogik sind Personen zuzulassen, die
 - 1. das 18. Lebensjahr vollendet haben und
 - 2. die Anforderungen gemäß § 3 Abs. 1 Z 1 und 2 mit der Maßgabe, dass an die Stelle des Lehrberufes die Ausübung der Freizeitbetreuung an ganztägigen Schulformen tritt, erfüllen.
-(2) Hinsichtlich des Verfahrens der Zulassung zu einem Hochschullehrgang für Freizeitpädagogik sind die §§ 6, 8 und 9 sinngemäß anzuwenden.
+(2) § 5 gilt sinngemäß.
 (3) Die Studienkommissionen haben nach den Anforderungen des Curriculums durch Verordnung die erforderlichen näheren Festlegungen zu Abs. 1 Z 2 sowie zum Aufnahmeverfahren zu treffen. § 3 Abs. 3 Z 1 und 2 finden mit der Maßgabe Anwendung, dass an die Stelle des Lehrberufes die Ausübung der Freizeitbetreuung an ganztägigen Schulformen tritt.
 
 ## § 12
@@ -166,17 +146,17 @@ language_status: "official"
 § 12. Bei der Festlegung von Voraussetzungen zum Studium von (Hochschul)Lehrgängen sind je nach inhaltlicher Ausrichtung des (Hochschul)Lehrganges die erforderlichen Qualifikationen zu definieren und die von den Aufnahmewerberinnen und Aufnahmewerbern zu erbringenden Nachweise zu beschreiben. Dabei ist zB auf die geforderte Vorbildung, die Berufspraxis, die Berufserfahrungen und auf die Anforderungen des Berufes sowie die Durchlässigkeit zu anderen Bildungsangeboten der Pädagogischen Hochschule und zu anderen postsekundären Bildungsangeboten Bedacht zu nehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40087497","since":"2007-10-01"} -->
+<!-- {"label":"§ 13","id":"NOR40158239","since":"2013-11-08"} -->
 
 **5. Abschnitt**
 **Aufnahmeverfahren**
 **Antrag auf Zulassung zum Studium**
-§ 13. (1) Der Antrag auf Zulassung zum Studium ist innerhalb der gemäß § 52 des Hochschulgesetzes 2005 festzulegenden Zulassungsfrist bei der Pädagogischen Hochschule einzubringen. Der Antrag hat jedenfalls zu enthalten:
+§ 13. Der Antrag auf Zulassung zum Studium ist innerhalb der gemäß § 52 des Hochschulgesetzes 2005 festzulegenden Zulassungsfrist bei der Pädagogischen Hochschule einzubringen. Der Antrag hat jedenfalls zu enthalten:
 - 1. den (die) Vornamen und den Nachnamen,
 - 2. das Geburtsdatum,
 - 3. das gewählte Studium und
-- 4. bei Bachelorstudien den Nachweis der allgemeinen Universitätsreife, sofern dieser nicht gemäß § 51 Abs. 1 zweiter Satz des Hochschulgesetzes 2005 zu einem späteren Zeitpunkt zu erbringen ist, und, sofern es sich nicht um im Dienst stehende Lehrerinnen oder Lehrer handelt, einen höchstens sechs Monate alten Auszug aus dem Strafregister.
-(2) Sämtliche Informationen über die grundlegenden Anforderungen des Studiums, über das Erfordernis der Eignung zum Bachelorstudium sowie über das Verfahren zur Feststellung der Eignung, über Zulassungsvoraussetzungen, über Termine und Fristen sowie über sonstige für die Zulassung zum Studium wesentliche Umstände sind rechtzeitig vor Beginn der Zulassungsfrist so bereitzustellen, dass sie den Aufnahmewerberinnen und Aufnahmewerbern am Standort der Pädagogischen Hochschule sowie auf der im Internet einzurichtenden Homepage der Pädagogischen Hochschule zugänglich sind.
+- 4. bei Bachelorstudien den Nachweis der allgemeinen Universitätsreife, sofern dieser nicht gemäß § 51 Abs. 1 zweiter Satz des Hochschulgesetzes 2005 zu einem späteren Zeitpunkt zu erbringen ist, sowie den Nachweis der Absolvierung des Selbsterkundungsverfahrens und, sofern es sich nicht um im Dienst stehende Lehrerinnen oder Lehrer handelt, einen höchstens sechs Monate alten Auszug aus dem Strafregister.
+(Anm.: Abs. 2 aufgehoben durch BGBl. II Nr 336/2013)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40087498","since":"2007-10-01"} -->
@@ -187,8 +167,16 @@ language_status: "official"
 § 14. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem In-Kraft-Treten dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40131476","since":"2011-09-01","amended_by":"BGBl. II Nr. 290/2011"} -->
+<!-- {"label":"§ 15","id":"NOR40158240","since":"2013-11-08","amended_by":"BGBl. II Nr. 336/2013"} -->
 
 **In-Kraft-Treten**
 § 15. (1) Diese Verordnung tritt mit 1. Oktober 2007 in Kraft.
-(2) Das Inhaltsverzeichnis den 3a. Abschnitt betreffend, § 1 Z 2 sowie der 3a. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 290/2011 treten mit Ablauf des Tages im Bundesgesetzblatt in Kraft.
+(2) Das Inhaltsverzeichnis den 3a. Abschnitt betreffend, § 1 Z 2 sowie der 3a. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 290/2011 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(3) Die Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 336/2013 treten wie folgt in bzw. außer Kraft:
+- 1. das Inhaltsverzeichnis betreffend § 7, § 2 Z 3, § 5, § 7 samt Überschrift, § 10 Abs. 1, § 11 Abs. 1 und 2, § 11a Abs. 2, § 13 sowie § 15 Abs. 2 treten mit Ablauf des Tages der Kundmachung der Verordnung im Bundesgesetzblatt in Kraft, gleichzeitig treten das Inhaltsverzeichnis betreffend die §§ 6, 8 und 9, die §§ 6, 8 und 9 samt Überschriften und § 13 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 290/2011 außer Kraft;
+- 2. § 3 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 290/2011 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 3. § 1 Z 1 sowie § 2 Z 1 und 4 treten hinsichtlich der Bachelorstudien für die Primarstufe mit 1. Oktober 2015 und hinsichtlich der Bachelorstudien und facheinschlägige Studien ergänzenden Studien für die Sekundarstufe mit 1. Oktober 2016 in Kraft;
+- 4. § 3 Abs. 1, § 3 Abs. 3 Z 1, der Einleitungsteil des § 3 Abs. 3 hinsichtlich § 3 Abs. 3 Z 1 sowie § 11a Abs. 1 und 3 treten mit 1. Jänner 2015 in Kraft, gleichzeitig treten § 3 Abs. 3 Z 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 290/2011 außer Kraft;
+- 5. § 3 Abs. 2, § 3 Abs. 3 Z 2 und 3 und der Einleitungsteil des § 3 Abs. 3 hinsichtlich § 3 Abs. 3 Z 2 und 3 treten mit 1. Jänner 2016 in Kraft, gleichzeitig treten § 3 Abs. 3 Z 4 bis 6 in der Fassung der Verordnung BGBl. II Nr. 290/2011 außer Kraft;
+- 6. § 2 Z 2, 5 und 6 treten mit 1. Oktober 2016 in Kraft.
+Werden Bachelor- oder Masterstudien gemäß § 80 Abs. 8 Z 3 und 4 des Hochschulgesetzes 2005 bereits vor den gesetzlichen Inkrafttretenszeitpunkten angeboten, finden die Bestimmungen dieser Verordnung entsprechend früher Anwendung.
