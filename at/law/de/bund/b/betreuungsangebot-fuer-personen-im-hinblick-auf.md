@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40154289","since":"2013-08-08","amended_by":"BGBl. II Nr. 233/2013"} -->
+<!-- {"label":"Art. 1","id":"NOR40158428","since":"2013-11-20","amended_by":"BGBl. II Nr. 352/2013"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -214,6 +214,9 @@ language_status: "official"
 | Oberösterreichische Landesnervenklinik Wagner-Jauregg |
 | Wagner-Jauregg-Weg 15 |
 | 4020 Linz |
+| Verein Grüner Kreis – Ambulantes Beratungs- und Betreuungszentrum Linz |
+| Sandgasse 11 |
+| 4020 Linz |
 | Stationäres Betreuungsangebot |
 | Erlenhof |
 | Therapiestation |
@@ -237,7 +240,7 @@ language_status: "official"
 | Amtes der Salzburger Landesregierung |
 | Fanny-von-Lehnert-Straße 1 |
 | 5020 Salzburg |
-- 6. in der Steiermark:
+6. der Steiermark:
 | Ambulantes Betreuungsangebot |
 | Avalon – Verein für soziales Engagement |
 | Zentrum für soziale Integration und Wohnen |
@@ -283,7 +286,7 @@ language_status: "official"
 | 8020 Graz |
 | Landesnervenklinik Sigmund Freud |
 | Abteilung für Abhängigkeitserkrankungen |
-| Wagner Jauregg - Platz 13 |
+| Wagner Jauregg – Platz 13 |
 | 8053 Graz |
 | PSN Psychosoziales Netzwerk gemeinnützige GmbH |
 | Drogen- und Suchtberatungsstelle Judenburg |
@@ -301,9 +304,12 @@ language_status: "official"
 | Verein für praktische Sozialmedizin |
 | Liebenauer Hauptstraße 102 – 104a |
 | 8041 Graz |
-| Suchtberatung - Obersteiermark |
+| Suchtberatung – Obersteiermark |
 | Krottendorfergasse 1 |
 | 8700 Leoben |
+| Verein Grüner Kreis – Ambulantes Beratungs- und Betreuungszentrum Graz |
+| Sterngasse 12 |
+| 8020 Graz |
 | Stationäres Betreuungsangebot |
 | Landesnervenklinik Sigmund Freud |
 | Abteilung für Abhängigkeitserkrankungen |
