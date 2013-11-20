@@ -12,6 +12,11 @@ language_status: "official"
 
 # Immobilienfonds-OTC-Derivate-Gegenpartei-Verordnung
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40158436","since":"2013-11-20","amended_by":"BGBl. II Nr. 354/2013"} -->
+
+§ 2. § 1 in der Fassung der Verordnung BGBl. II Nr. 354/2013 tritt mit 1. Jänner 2014 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40092051","since":"2007-11-13"} -->
 
