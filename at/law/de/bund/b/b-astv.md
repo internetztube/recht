@@ -399,7 +399,7 @@ durchzuführen.
 (2) § 46 ist anzuwenden auf dem Abs. 1 nicht entsprechende Bereiche mit Stichtag 30. September 2002.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40035379","since":"2002-10-01"} -->
+<!-- {"label":"§ 22","id":"NOR40158441","since":"2013-11-20","amended_by":"BGBl. II Nr. 356/2013"} -->
 
 **Stiegenhaus**
 § 22. (1) Werden mehr als zwei Geschoße überwiegend als Arbeitsstätten genutzt, gilt Folgendes:
@@ -410,7 +410,7 @@ durchzuführen.
 - 1. Wände, Decken, Fußböden und Stiegen abweichend von § 21 Abs. 1 Z 2 mindestens brandbeständig ausgeführt sein und
 - 2. Fußboden-, Wand- und Deckenoberflächen abweichend von § 21 Abs. 1 Z 3 aus nicht brennbaren Materialien bestehen.
 (3) Als Geschoße gelten das Erdgeschoß sowie Ober- und Untergeschoße.
-(4) § 46 ist anzuwenden auf:
+(4) § 46 ist anzuwenden auf
 - 1. dem Abs. 1 Z 1 nicht entsprechende Stiegen mit Stichtag 30. September 2002;
 - 2. dem Abs. 1 Z 2 oder dem Abs. 2 Z 1 oder 2 nicht entsprechende Stiegenhäuser mit Stichtag 30. September 2002.
 
@@ -860,7 +860,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (3) Abs. 1 gilt so lange, als der konkrete, vom Verweis auf § 46 erfasste Teil der Arbeitsstätte in der tatsächlich vorhandenen Ausführung weiter besteht. Wird dieser Teil jedoch erneuert oder hinsichtlich der vom Verweis auf § 46 erfassten Ausführung verändert, ist die Erneuerung oder Veränderung entsprechend den Anforderungen dieser Verordnung vorzunehmen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40131487","since":"2011-09-02","amended_by":"BGBl. II Nr. 291/2011"} -->
+<!-- {"label":"§ 47","id":"NOR40158444","since":"2013-11-20","amended_by":"BGBl. II Nr. 356/2013"} -->
 
 **Schlussbestimmungen**
 § 47. (1) Gemäß § 87 Abs. 2 B-BSG wird festgestellt, dass in § 25 Abs. 2 Z 2 und Abs. 7 Abweichungen von § 22 Abs. 6 B-BSG festgelegt werden.
@@ -870,3 +870,4 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 - 2. die Bestimmungen des § 22 Abs. 6 bis 10 der als Bundesgesetz weiter geltenden Bestimmung der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983.
 (4) Diese Verordnung tritt am 1. Oktober 2002 in Kraft.
 (5) § 40 und § 44a in der Fassung der Verordnung BGBl. II Nr. 291/2011 treten am 1. Oktober 2011 in Kraft.
+(6) Die den 6. und den 7. Abschnitt betreffenden Zeilen des Inhaltsverzeichnisses, § 1 Abs. 2, § 45a samt Überschriften sowie die Abschnittsüberschrift „7. Abschnitt“ in der Fassung BGBl. II Nr. 356/2013 treten mit 1. Jänner 2014 in Kraft.
