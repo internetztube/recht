@@ -97,11 +97,12 @@ Geschäfte, die Eigenmittel betreffend, wenn diese gemäß den jeweiligen Branch
 §8. Bis zum Ablauf von 12 Monaten nach Eintritt der Rechtskraft einer Feststellung gemäß §4 Abs.2 FKG durch die FMA, jedenfalls aber bis zum 31.März 2008, gelten für ein Finanzkonglomerat 35vH der anrechenbaren Eigenmittel auf Finanzkonglomeratsebene als Obergrenze für die aggregierte Höhe der gewichteten Kreditrisikokonzentration bei einem Kunden oder einer Gruppe verbundener Kunden im Sinne des §27 Abs. 11 und 12 BWG, sofern die aggregierte Höhe der gewichteten Kreditrisikokonzentration gegenüber dem betreffenden Kunden oder der Gruppe verbundener Kunden im Sinne des §27 Abs. 11 und 12 BWG zum Zeitpunkt der erstmaligen Anwendbarkeit dieser Verordnung auf ein Finanzkonglomerat 25vH der anrechenbaren Eigenmittel auf Konglomeratsebene überschritten hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40127786","since":"2011-03-29","amended_by":"BGBl. II Nr. 101/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40158477","since":"2013-11-22","amended_by":"BGBl. II Nr. 358/2013"} -->
 
 **Erstmalige Meldung**
 § 10. (1) Meldungen gemäß dieser Verordnung sind erstmalig per Stichtag 30. Juni 2007 zu erstatten.
 (2) Meldungen in der Fassung der Verordnung BGBl. II Nr. 101/2011 sind erstmalig per Stichtag 30. Juni 2011 zu erstatten.
+(3) § 2 Abs. 2 und 3, § 3 Abs. 1, § 4 Abs. 1, § 5 Z 1 und § 7 Abs. 1 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 358/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40127787","since":"2011-03-29","amended_by":"BGBl. II Nr. 101/2011"} -->
