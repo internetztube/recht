@@ -5266,7 +5266,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40145399","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 175","id":"NOR40159172","since":"2013-11-28","amended_by":"BGBl. I Nr. 211/2013"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5567,7 +5567,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 5. § 12g samt Überschrift und § 22 Abs. 12 mit 1. September 2007,
 - 6. § 50a Abs. 4 Z 1, § 58 Abs. 8, § 59 Abs. 2 und Abs. 5 Z 1, § 59a Abs. 4, 5 und 5a Z 3, § 60 Abs. 7 und 8, § 61a Abs. 2, § 61b Abs. 1 Z 3, § 116b Abs. 1 sowie Anlage 2 lit. A Z 4 mit 1. Oktober 2007,
 - 7. die Aufhebung des § 114a mit Ablauf des 30. September 2010.
-(57) § 12g ist ab 1. Jänner 2013 nur mehr auf Lehrer anzuwenden.
+(57) (Anm.: aufgehoben durch BGBl. I Nr. 210/2013)
 (58) In der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 treten in Kraft:
 - 1. § 77a, § 112 Abs. 4 mit 1. Jänner 2007,
 - 2. § 12a Abs. 4, § 12a Abs. 5, § 40 Abs. 3, § 102 Abs. 3, § 102 Abs. 4, § 112k samt Überschrift mit 1. Juli 2007,
@@ -5629,6 +5629,14 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 5a. § 169b Abs. 2 Z 1 mit 1. Oktober 2013,
 - 6. § 6 Abs. 3, § 7a samt Überschrift, § 12 Abs. 2 Z 6 und 7, § 36b, § 40 Abs. 4, § 91 Abs. 3a, § 175 Abs. 61a und Abs. 73 sowie die Überschriften zu Unterabschnitt B mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag.
 (74) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten mit 1. Jänner 2013 in Kraft und mit Ablauf des 31. Dezember 2014 außer Kraft.
+(75) In der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten in Kraft:
+- 1. § 13e mit 2. August 2004,
+- 2. § 22 Abs. 13a mit 1. Jänner 2011,
+- 3. § 20b Abs. 1, 2 und 3, § 22b Abs. 4 und § 22b Abs. 5 zweiter Satz mit 1. Jänner 2013,
+- 4. § 5 mit 1. August 2013,
+- 5. § 116e Abs. 2 mit 1. September 2013,
+- 6. § 12e Abs. 1 Z 1, § 15a Abs. 1 Z 1, § 22 Abs. 3 Z 1, § 22 Abs. 6 zweiter Satz, § 40a Abs. 1 Z 3, § 40b Abs. 5 Z 1, § 40c Abs. 4 Z 1, § 50a Abs. 4 Z 3, § 53b Abs. 4 Z 1, § 61 Abs. 12, § 83 Abs. 2 Z 1, § 112 Abs. 4 Z 1, § 113i und § 175 Abs. 50 mit 1. Jänner 2014.
+(76) § 63 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 tritt mit 1. September 2019 in Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
