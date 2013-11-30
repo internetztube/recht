@@ -254,9 +254,9 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 (4) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für die Kalenderjahre 2010, 2011, 2012 und 2013 nach § 11 Abs. 14, 15, 16, 17, 18, 19 und 20 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40014152","since":"2013-01-01","amended_by":"LGBl. Nr. 7/2013"} -->
+<!-- {"label":"§ 19","id":"LBG40015016","since":"2013-11-30","amended_by":"LGBl. Nr. 66/2013"} -->
 
 **§ 19**
 **Übergangsbestimmungen zur Novelle LGBl. Nr. 7/2013**
 (1) Abweichend von § 12 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 7/2013 ist der Bemessung des Anrechnungsbetrags für Kalendermonate vor dem 1. Jänner 2013 § 12 Abs. 3 in der bis zum Ablauf des 31. Dezember 2012 geltenden Fassung zugrunde zu legen.
-(2) Abweichend von § 12 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 7/2013 ist der Leistung des Anrechnungsbetrags für Kalendermonate vor dem 1. Juli 2012 § 12 Abs. 1, 2 und 4 in der bis zum Ablauf des 30. Juni 2012 geltenden Fassung zugrunde zu legen.
+(2) Abweichend von § 12 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 7/2013 ist bis zum 31. März 2014 ein Anrechnungsbetrag für alle Kalendermonate vor dem 1. Juli 2012 zu leisten, wenn in diesen Monaten Pensionsversicherungsbeiträge nach § 12 Abs. 1 entrichtet worden sind und für diese Zeiten noch kein Anrechnungsbetrag nach § 12 Abs. 3 geleistet wurde.
