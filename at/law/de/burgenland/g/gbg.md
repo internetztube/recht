@@ -335,7 +335,7 @@ Ein Verzicht auf Bezüge und Sitzungsgelder ist zulässig.
 Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40014158","since":"2012-07-01","amended_by":"LGBl. Nr. 8/2013"} -->
+<!-- {"label":"§ 33","id":"LBG40015013","since":"2013-11-30","amended_by":"LGBl. Nr. 67/2013"} -->
 
 **§ 33**
 **Inkrafttreten**
@@ -345,6 +345,7 @@ Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkung
 - 1. § 23 Abs. 1 und 2, § 27 Abs. 1, 2 und 4, § 31 Abs. 1 Z 1 bis 3, § 35 Abs. 2 und die Überschrift zum 9. Abschnitt mit 1 Juli 2012,
 - 2. § 26 Abs. 1a und 2, § 27 Abs. 3 und § 35 Abs. 1 mit 1. Jänner 2013.
 (4) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für die Kalenderjahre 2010, 2011, 2012 und 2013 nach § 11 Abs. 14, 15, 16, 17, 18, 19 und 20 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
+(5) § 35 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 67/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG12007010","since":"1998-07-01"} -->
