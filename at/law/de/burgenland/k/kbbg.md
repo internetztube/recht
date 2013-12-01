@@ -206,7 +206,7 @@ Den gesetzlich anerkannten Kirchen und Religionsgesellschaften steht das Besuchs
 (7) In einer Integrationsgruppe dürfen höchstens drei Kinder mit erhöhtem Förderbedarf angemeldet werden. Die Beurteilung obliegt der Fachberatung für Integration gemäß § 6. Eine Überschreitung der Gruppenhöchstzahl ist nicht zulässig.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40014554","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 14","id":"LBG40016021","since":"2013-12-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **§ 14**
 **Personaleinsatz**
@@ -218,8 +218,8 @@ Den gesetzlich anerkannten Kirchen und Religionsgesellschaften steht das Besuchs
 (6) In Integrationsgruppen ist grundsätzlich zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer pro Gruppe einzusetzen; wenn ein entsprechendes Gutachten der Fachberatung der Integration gemäß § 6 vorliegt, ist für die erforderliche Anzahl an Integrationsstunden eine weitere pädagogische Fachkraft einzusetzen.
 (7) In Heilpädagogischen Gruppen ist zusätzlich zur pädagogischen Fachkraft gemäß Abs. 3 mindestens eine Helferin oder ein Helfer pro Gruppe einzusetzen.
 (8) Der Personaleinsatz gemäß Abs. 3 bis 7 gilt jedenfalls für die im § 17 Abs. 2 festgelegte Öffnungszeit.
-(9) Bei Überschreitung der Gruppenhöchstzahl gemäß § 13 Abs. 3 bis 5 ist zusätzlich zu dem in diesen Bestimmungen angegebenen Personal entweder eine Tagesmutter oder ein Tagesvater gemäß § 22a Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, zuletzt geändert durch LGBl. Nr. 9/2009, oder eine Helferin oder ein Helfer für die Zeit der Überschreitung einzusetzen.
-Anm: Abs. 10 entfällt laut LGBl. Nr. 36/2013
+(9) Bei Überschreitung der Gruppenhöchstzahl gemäß § 13 Abs. 3 bis 5 ist zusätzlich zu dem in diesen Bestimmungen angegebenen Personal entweder eine Tagesmutter oder ein Tagesvater gemäß § 26 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, oder eine Helferin oder ein Helfer für die Zeit der Überschreitung einzusetzen.
+(10) (Anm.: entfallen mit LGBl. Nr. 36/2013)
 (11) Wird in der Kinderbetreuungseinrichtung Mittagessen verabreicht, ist für diese Zeit eine Helferin oder ein Helfer einzustellen; diese Verpflichtung entfällt, sofern für diese Zeit eine pädagogische Fachkraft oder eine Helferin oder ein Helfer gemäß Abs. 3 bis 6 zur Verfügung steht.
 (12) In alterserweiterten Kindergartengruppen und in Hortgruppen kann der Rechtsträger für die Lernzeiten anstatt der pädagogischen Fachkraft eine Lehrkraft mit Eignung zum Unterricht an Volksschulen, Hauptschulen oder Neuen Mittelschulen einsetzen.
 (13) Die pädagogische Betreuung der Kinder obliegt der pädagogischen Fachkraft. Außerhalb der Kernzeit gemäß § 17 Abs. 4 ist die Helferin oder der Helfer befugt die Kinder
@@ -230,11 +230,11 @@ selbständig zu beaufsichtigen. In Kinderkrippengruppen dürfen in diesen Zeitr�
 (14) Im Falle der Abwesenheit der pädagogischen Fachkraft infolge Krankheit oder sonstiger triftiger Gründe ist die Helferin oder der Helfer auf Anordnung des Rechtsträgers befugt, für einen Zeitraum von höchstens zehn aufeinander folgenden Tagen die pädagogische Betreuung der Kinder in der betreffenden Gruppe zu übernehmen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40009025","since":"2009-01-01"} -->
+<!-- {"label":"§ 15","id":"LBG40016022","since":"2013-12-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **§ 15**
 **Betreuung durch Tagesmütter oder Tagesväter**
-Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kindern in den gemäß § 16 Abs. 3 festgelegten Ferien nicht stattfinden kann, so kann für diese Kinder eine Betreuung durch eine Tagesmutter oder einen Tagesvater gemäß § 22a Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, zuletzt geändert durch LGBl. Nr. 9/2009, in den Räumen der jeweiligen Kinderbetreuungseinrichtung erfolgen. Die Tagesmutter oder der Tagesvater hat dabei mit dem Personal der Kinderbetreuungseinrichtung zusammenzuarbeiten.
+Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kindern in den gemäß § 16 Abs. 3 festgelegten Ferien nicht stattfinden kann, so kann für diese Kinder eine Betreuung durch eine Tagesmutter oder einen Tagesvater gemäß § 26 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in den Räumen der jeweiligen Kinderbetreuungseinrichtung erfolgen. Die Tagesmutter oder der Tagesvater hat dabei mit dem Personal der Kinderbetreuungseinrichtung zusammenzuarbeiten.
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40009026","since":"2009-01-01"} -->
