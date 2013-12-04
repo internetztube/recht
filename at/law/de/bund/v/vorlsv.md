@@ -26,8 +26,3 @@ language_status: "official"
 <!-- {"label":"§ 3","id":"NOR40002714","since":"1999-12-31"} -->
 
 § 3. Die der Behörde vorgelegte Durchschrift ist aufzubewahren, bis die vorläufige Sicherheit frei wird oder verfällt.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR40002715","since":"1999-12-31"} -->
-
-§ 4. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung über die Einhebung vorläufiger Sicherheiten, BGBl. Nr. 632/1983, außer Kraft.
