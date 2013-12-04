@@ -67,7 +67,7 @@ Die Angabe weiterer sich aus dem Wesen der Organstrafverfügung ergebender Daten
 (2) Die gemäß § 3 durch ein mobiles Datenerfassungsgerät festgehaltenen und der Behörde zur Verfügung gestellten Daten, die ausschließlich zur Überprüfung der Einzahlung des Strafbetrages verwendet werden dürfen, sind spätestens sechs Monate bzw. für den Fall der Gefährdung, Verkürzung oder Hinterziehung von Gemeindeabgaben ein Jahr (§ 31 Abs. 2 VStG) nach dem Zeitpunkt, in dem die Organstrafverfügung gegenstandslos geworden oder die Einzahlung des Strafbetrages erfolgt ist, zu löschen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40002862","since":"1999-12-31"} -->
+<!-- {"label":"§ 6","id":"NOR40158707","since":"2013-12-04","amended_by":"BGBl. II Nr. 401/2013"} -->
 
 **Inkrafttreten**
-§ 6. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung über Organstrafverfügungen, BGBl. Nr. 128/1990, außer Kraft.
+§ 6. Der Titel, die Promulgationsklausel, § 1 und § 5 in der Fassung der Verordnung BGBl. II Nr. 401/2013 treten mit 1. Jänner 2014 in Kraft.
