@@ -49,11 +49,13 @@ Wird gegen einen solchen Bescheid Vorstellung erhoben und darauf ein neuer Besch
 § 5. Die Kommissionsgebühren bilden eine Einnahme des Bundes.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40091235","since":"2007-11-01"} -->
+<!-- {"label":"§ 6","id":"NOR40158715","since":"2013-12-04","amended_by":"BGBl. II Nr. 403/2013"} -->
 
 **In-Kraft-Treten**
 § 6. (1) Diese Verordnung tritt mit Ablauf des Monats ihrer Kundmachung in Kraft.
-(2) Die Bundes-Kommissionsgebührenverordnung 1976, BGBl. Nr. 246, in der Fassung der Verordnung BGBl. Nr. 526/1982, tritt mit dem in Abs. 1 bezeichneten Zeitpunkt außer Kraft. Auf Amtshandlungen, die bis zu diesem Zeitpunkt vorgenommen worden sind, ist der Tarif dieser Verordnung jedoch weiterhin anzuwenden.
+(2) In der Fassung der Verordnung BGBl. II Nr. 403/2013 treten in bzw. außer Kraft:
+- 1. die Promulgationsklausel, § 1, § 4 Abs. 2 letzter Satz und Abs. 3, die Überschrift zu § 6 und die Anlage in der Fassung der Z 7 mit 1. Jänner 2014;
+- 2. die Anlage in der Fassung der Z 8 mit Ablauf des 31. Juli 2014.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40091236","since":"2007-11-01"} -->
