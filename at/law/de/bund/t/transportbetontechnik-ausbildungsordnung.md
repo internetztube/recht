@@ -13,12 +13,11 @@ language_status: "official"
 # Transportbetontechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40106417","since":"2009-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40158735","since":"2013-12-06","amended_by":"BGBl. II Nr. 413/2013"} -->
 
 **Lehrberuf Transportbetontechnik**
-§ 1. (1) Der Lehrberuf Transportbetontechnik ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Transportbetontechnik kann bis zum Ablauf des 31. Dezember 2013 eingetreten werden.
-(3) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Transportbetontechniker, Transportbetontechnikerin) zu bezeichnen.
+§ 1. (1) Der Lehrberuf Transportbetontechnik ist mit einer Lehrzeit von drei Jahren eingerichtet.
+(2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Transportbetontechniker, Transportbetontechnikerin) zu bezeichnen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40106418","since":"2009-07-01"} -->
@@ -197,13 +196,7 @@ Teil des Arbeitsauftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherh
 (2) Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Maurer/Maurerin oder Schalungsbau kann eine eingeschränkte Zusatzprüfung gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes im Lehrberuf Transportbetontechnik abgelegt werden. Diese erstreckt sich auf die Gegenstände Prüfarbeit im Umfang des § 10 Abs. 2. lit. Z 2 und 3 sowie Fachgespräch. Für die Zusatzprüfung gelten die §§ 10, 11 und 12 sinngemäß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40106430","since":"2009-07-01"} -->
-
-**Evaluierung**
-§ 14. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Transportbetontechnik ist unter Heranziehung eines Berufsforschungsinstitutes zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 30. Juni 2013 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Transportbetontechnik in die Regelausbildung an den Bundesminister für Wirtschaft, Familie und Jugend zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 des Berufsausbildungsgesetzes vorzugehen.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR40106431","since":"2009-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40158737","since":"2013-12-06","amended_by":"BGBl. II Nr. 413/2013"} -->
 
 **Inkrafttreten**
-§ 15. Diese Verordnung tritt mit 1. Juli 2009 in Kraft.
+§ 14. Diese Verordnung tritt mit 1. Juli 2009 in Kraft.
