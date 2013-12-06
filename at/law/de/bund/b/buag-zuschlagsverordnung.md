@@ -57,7 +57,7 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 § 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2013/1 bis 2013/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40146284","since":"2013-01-04","amended_by":"BGBl. II Nr. 17/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40158780","since":"2013-12-06","amended_by":"BGBl. II Nr. 414/2013"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2011 in Kraft.
@@ -65,3 +65,4 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 (3) § 5 in der Fassung der Verordnung BGBl. II Nr. 430/2011 tritt mit 1. Jänner 2012 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2012 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
 (3) § 5 in der Fassung der Verordnung BGBl. II Nr. 368/2012 tritt mit 1. Jänner 2013 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2013 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
 (4) § 3a in der Fassung der Verordnung BGBl. II Nr. 17/2013 tritt mit 1. Jänner 2013 in Kraft.
+(5) § 5 in der Fassung der Verordnung BGBl. II Nr. 414/2013 tritt mit 1. Jänner 2014 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2014 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
