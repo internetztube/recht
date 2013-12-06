@@ -13,12 +13,11 @@ language_status: "official"
 # Lebensmitteltechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40097278","since":"2008-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40158738","since":"2013-12-06","amended_by":"BGBl. II Nr. 413/2013"} -->
 
 **Lehrberuf Lebensmitteltechnik**
-§ 1. (1) Der Lehrberuf Lebensmitteltechnik ist mit einer Lehrzeit von dreieinhalb Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Lebensmitteltechnik kann bis zum Ablauf des 31. Dezember 2013 eingetreten werden.
-(3) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Lebensmitteltechniker oder Lebensmitteltechnikerin) zu bezeichnen.
+§ 1. (1) Der Lehrberuf Lebensmitteltechnik ist mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
+(2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Lebensmitteltechniker oder Lebensmitteltechnikerin) zu bezeichnen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40097279","since":"2008-04-01"} -->
@@ -186,13 +185,7 @@ language_status: "official"
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40097289","since":"2008-04-01"} -->
-
-**Evaluierung**
-§ 12. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Lebensmitteltechnik ist unter Heranziehung eines Berufsforschungsinstitutes zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 30. Juni 2013 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Lebensmitteltechnik in die Regelausbildung an den Bundesminister für Wirtschaft und Arbeit zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 des Berufsausbildungsgesetzes vorzugehen.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR40097290","since":"2008-04-01"} -->
+<!-- {"label":"§ 12","id":"NOR40158739","since":"2013-12-06","amended_by":"BGBl. II Nr. 413/2013"} -->
 
 **Inkrafttreten**
-§ 13. Diese Verordnung tritt mit 1. April 2008 in Kraft.
+§ 12. Diese Verordnung tritt mit 1. April 2008 in Kraft.
