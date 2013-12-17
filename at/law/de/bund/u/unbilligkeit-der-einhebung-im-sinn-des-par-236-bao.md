@@ -34,3 +34,8 @@ language_status: "official"
   - b) vom Bundesministerium für Finanzen im Amtsblatt der österreichischen Finanzverwaltung veröffentlicht
 wurden, wenn im Vertrauen auf die betreffende Äußerung bzw. Veröffentlichung für die Verwirklichung des die Abgabepflicht auslösenden Sachverhaltes bedeutsame Maßnahmen gesetzt wurden;
 - 3. zu einer internationalen Doppelbesteuerung führt, deren Beseitigung ungeachtet einer Einigung in einem Verständigungsverfahren die Verjährung oder das Fehlen eines Verfahrenstitels entgegensteht.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40159089","since":"2013-12-17","amended_by":"BGBl. II Nr. 449/2013"} -->
+
+§ 4. § 3 in der Fassung BGBl. II Nr. 449/2013 tritt mit 1. Jänner 2014 in Kraft.
