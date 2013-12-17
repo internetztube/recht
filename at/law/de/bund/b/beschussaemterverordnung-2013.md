@@ -13,11 +13,11 @@ language_status: "official"
 # Beschussämterverordnung 2013
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40001342","since":"1999-10-16"} -->
+<!-- {"label":"§ 1","id":"NOR40159199","since":"2013-12-17","amended_by":"BGBl. II Nr. 443/2013"} -->
 
 **1. Abschnitt**
 **Beschussämter**
-§ 1. Zur Vornahme der in den §§ 2, 13, 19 und 21 des Beschussgesetzes, BGBl. Nr. 141/1951, in der Fassung des Bundesgesetzes BGBl. Nr. 233/1984 bezeichneten Tätigkeiten werden folgende Beschussämter eingerichtet:
+§ 1. Zur Vornahme der in den §§ 2, 13, 19 und 21 des Beschussgesetzes, BGBl. Nr. 141/1951, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 bezeichneten Tätigkeiten werden folgende Beschussämter eingerichtet:
 - 1. Beschussamt Ferlach: 9170 Ferlach, Maschinenhausgasse 2;
 - 2. Beschussamt Wien: 1220 Wien, Wielandweg 27.
 
@@ -42,28 +42,16 @@ language_status: "official"
 § 3. Zur Erprobung von Handfeuerwaffen und höchstbeanspruchter Teile von Handfeuerwaffen können von den Beschussämtern auf Antrag eines Herstellers und/oder Importeurs von Handfeuerwaffen und/oder höchstbeanspruchter Teile von Handfeuerwaffen an dessen Betriebsstätte gemäß den folgenden Bestimmungen beschussamtliche Nebenstellen errichtet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40001345","since":"1999-10-16"} -->
+<!-- {"label":"§ 4","id":"NOR40159200","since":"2013-12-17","amended_by":"BGBl. II Nr. 443/2013"} -->
 
 § 4. Für die Einrichtung von Nebenstellen der Beschussämter müssen seitens des Antragstellers folgende Voraussetzungen gegeben sein:
-- 1. Produktion und/oder Import von mehr als 1 000 Stück von
-Handfeuerwaffen und/oder höchstbeanspruchter Teilen von
-Handfeuerwaffen pro Kalenderjahr;
-- 2. Vorhandensein aller zur Vornahme der Überprüfungen gemäß den
-Bestimmungen der Beschussverordnung 1999, BGBl. II Nr. 386,
-erforderlichen Messwerkzeuge;
-- 3. Vorhandensein eines den Arbeitnehmerschutzbestimmungen
-entsprechenden Arbeitsplatzes für die Bediensteten der
-Beschussämter mit folgender Mindestausstattung:
+- 1. Produktion und/oder Import von mehr als 1 000 Stück von Handfeuerwaffen und/oder höchstbeanspruchter Teilen von Handfeuerwaffen pro Kalenderjahr;
+- 2. Vorhandensein aller zur Vornahme der Überprüfungen gemäß den Bestimmungen der Beschussverordnung 2013, BGBl. II Nr. 445/2013, erforderlichen Messwerkzeuge;
+- 3. Vorhandensein eines den Arbeitnehmerschutzbestimmungen entsprechenden Arbeitsplatzes für die Bediensteten der Beschussämter mit folgender Mindestausstattung:
   - a) Schreibtisch mit Schreibtischstuhl;
-  - b) versperrbarer Schrank, welcher zur Unterbringung von
-Arbeitsunterlagen und Garderobe geeignet ist;
-  - c) Telefonanschluss für Dienstgespräche der Bediensteten der
-Beschussämter;
-- 4. Die Vornahme des Beschusses der vorgelegten Handfeuerwaffen
-oder höchstbeanspruchten Teile von Handfeuerwaffen muss durch
-die Bediensteten des Einreichers unter Aufsicht des
-Bediensteten des Beschussamtes unter Verwendung der vom
-Einreicher beizustellenden Messwerkzeuge erfolgen.
+  - b) versperrbarer Schrank, welcher zur Unterbringung von Arbeitsunterlagen und Garderobe geeignet ist;
+  - c) Telefonanschluss für Dienstgespräche der Bediensteten der Beschussämter;
+- 4. Die Vornahme des Beschusses der vorgelegten Handfeuerwaffen oder höchstbeanspruchten Teile von Handfeuerwaffen muss durch die Bediensteten des Einreichers unter Aufsicht des Bediensteten des Beschussamtes unter Verwendung der vom Einreicher beizustellenden Messwerkzeuge erfolgen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40001346","since":"1999-10-16"} -->
