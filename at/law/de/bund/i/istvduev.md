@@ -56,7 +56,8 @@ language_status: "official"
   - - Gültig bis
   - - Abmeldedatum
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40048585","since":"2002-07-01"} -->
+## § 4
+<!-- {"label":"§ 4","id":"NOR40159184","since":"2013-12-17","amended_by":"BGBl. II Nr. 451/2013"} -->
 
-§ 3. Die Verordnung tritt mit 1. Juli 2002 in Kraft.
+§ 4. (1) Die Verordnung tritt mit 1. Juli 2002 in Kraft.
+(2) § 3 tritt mit 1. Jänner 2014 in Kraft.
