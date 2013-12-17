@@ -259,7 +259,7 @@ Zu § 104 Abs. 1 ZollR-DG
 § 29. Der Sachaufwand zur Bemessung der Barauslagenersätze für die Erteilung von Auskünften nach § 7 Abs. 3 ZollR-DG wird mit 4,3 Euro je aufgewendete angefangene Minute bestimmt.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40102044","since":"2008-10-18","amended_by":"BGBl. II Nr. 368/2008"} -->
+<!-- {"label":"§ 30","id":"NOR40159087","since":"2013-12-17","amended_by":"BGBl. II Nr. 448/2013"} -->
 
 **Abschnitt I**
 **Schlussbestimmungen**
@@ -269,6 +269,7 @@ Zu § 104 Abs. 1 ZollR-DG
 (4) § 25 Abs. 1 Z 1 und § 26 Abs. 4 Z 2 in der Fassung der Verordnung BGBl. II Nr. 333/2006 treten mit 1. September 2006 in Kraft.
 (5) Die §§ 1 bis 3, 3a, 3b, 15, 17, 19, 21 und 23 sowie der Titel zu Abschnitt B in der Fassung der Verordnung BGBl. II Nr. 144/2007 treten mit 1. Juli 2007 in Kraft. Die §§ 4 und 5 samt Überschriften werden mit Ablauf des 30. Juni 2007 aufgehoben.
 (6) Die Änderung des § 8 Z 1 Buchstabe d in der Fassung der Verordnung BGBl. II Nr. 368/2008 tritt mit 1. Dezember 2008 in Kraft.
+(Anm.: (7)) Die Aufhebung des § 2 durch die Verordnung BGBl. II Nr. 448/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40051833","since":"2004-05-01"} -->
