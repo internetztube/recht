@@ -1,0 +1,127 @@
+---
+title: "Prüfzeichenverordnung 2013"
+short: "Prüfzeichenverordnung 2013"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 444/2013"
+source_id: "20008703"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Prüfzeichenverordnung 2013
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40158886","since":"2013-12-17"} -->
+
+§ 1. (1) Die österreichischen Beschuss- und Typenprüfzeichen für Handfeuerwaffen und höchstbeanspruchte Teile von Handfeuerwaffen und die Typenprüfzeichen für Patronen für solche Waffen sowie die auf Grund des Übereinkommens über die gegenseitige Anerkennung von Beschusszeichen für Handfeuerwaffen, BGBl. Nr. 269/1971, in der Fassung des Artikels II des Bundesgesetzes BGBl. Nr. 233/1984, gleichzuachtenden Beschuss- und Typenprüfzeichen von Belgien, Chile, Deutschland, Finnland, Frankreich, Großbritannien, Italien, Russland, Slowakei, Spanien, Tschechien, Ungarn, Vereinigte Arabische Emirate und Yugoslawien (Namen der Staaten im politischen Sinn) haben, unbeschadet der Bestimmung des § 3, folgendes Aussehen:
+- 1. Zeichen auf Handfeuerwaffen, welche der Erprobung mit rauchlosem Pulver standgehalten haben:
+/Dokumente/Bundesnormen/NOR40158886/image001.png
+- 2. Zeichen auf Handfeuerwaffen mit glatten Läufen und einem Patronenlager
+/Dokumente/Bundesnormen/NOR40158886/image002.png
+  73 mm sowie auf Handfeuerwaffen mit glatten Läufen und einem Patronenlager 73 mm, welche einer freiwilligen Erprobung mit verstärkter Ladung standgehalten haben:
+/Dokumente/Bundesnormen/NOR40158886/image003.png
+- 3. Zeichen auf Handfeuerwaffen, welche einer Erprobung mit Patronen mit bleifreien Schroten standgehalten haben:
+/Dokumente/Bundesnormen/NOR40158886/image004.png
+/Dokumente/Bundesnormen/NOR40158886/image005.jpg
+- 4. Zeichen auf Handfeuerwaffen, welche der Erprobung mit Schwarzpulver standgehalten haben:
+/Dokumente/Bundesnormen/NOR40158886/image006.png
+- 5. Zeichen auf den in § 37 der Beschussverordnung 2013, BGBl. II Nr. 445/2013, angeführten Handfeuerwaffen für welche eine Typengenehmigung erteilt wurde:
+**CIP**
+**T**
+**….**
+- 6. Zeichen auf Packungen für Munition, für welche die Berechtigung zur Anbringung des Typenprüfzeichens erteilt wurde:
+/Dokumente/Bundesnormen/NOR40158886/image007.png
+(2) Die österreichischen Zeichen für den Vorbeschuss der Läufe von Flinten und mehrläufigen Gewehren haben folgendes Aussehen:
+| Beschussamt Wien | Beschussamt Ferlach |
+| /Dokumente/Bundesnormen/NOR40158886/image008.png | /Dokumente/Bundesnormen/NOR40158886/image009.png |
+(3) Die österreichischen Zeichen bei Rückgabe von Handfeuerwaffen haben folgendes Aussehen:
+| Beschussamt Wien | Beschussamt Ferlach |
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40158887","since":"2013-12-17"} -->
+
+**V F**
+§ 2. Zusätzlich zu den in § 1 Abs. 1 angeführten Zeichen (mit oder ohne hexagonaler Umrandung) sind auf den Handfeuerwaffen und höchstbeanspruchten Teilen von Handfeuerwaffen sowie auf den Packungen für Munition für solche Waffen die Zeichen jenes Beschussamtes der in § 1 Abs. 1 genannten Staaten, welches die entsprechenden Erprobungen vorgenommen hat, angebracht; diese haben folgendes Aussehen:
+- 1. Österreich:
+Beschussamt Wien Beschussamt Ferlach
+/Dokumente/Bundesnormen/NOR40158887/image001.png
+/Dokumente/Bundesnormen/NOR40158887/image002.png
+- 2. Belgien:
+Beschussamt Liège
+/Dokumente/Bundesnormen/NOR40158887/image003.jpg
+- 3. Chile:
+Beschussamt Santiago
+/Dokumente/Bundesnormen/NOR40158887/image004.jpg
+- 4. Deutschland:
+Beschussamt Kiel Beschussamt Köln Beschussamt Mellrichstadt
+/Dokumente/Bundesnormen/NOR40158887/image005.png
+/Dokumente/Bundesnormen/NOR40158887/image006.png
+/Dokumente/Bundesnormen/NOR40158887/image007.png
+Beschussamt München Beschussamt Suhl
+/Dokumente/Bundesnormen/NOR40158887/image008.png
+/Dokumente/Bundesnormen/NOR40158887/image009.png
+Beschussamt Ulm Prüfstelle Braunschweig
+/Dokumente/Bundesnormen/NOR40158887/image010.png
+/Dokumente/Bundesnormen/NOR40158887/image011.png
+- 5. Finnland:
+Beschussamt Riihimäki
+/Dokumente/Bundesnormen/NOR40158887/image012.jpg
+- 6. Frankreich:
+Beschussamt St. Etienne
+/Dokumente/Bundesnormen/NOR40158887/image013.png
+7. Großbritannien:
+Beschussamt London Beschussamt Birmingham
+/Dokumente/Bundesnormen/NOR40158887/image014.png
+/Dokumente/Bundesnormen/NOR40158887/image015.png
+- 8. Italien:
+Beschussamt Gardone /Val Trompia
+/Dokumente/Bundesnormen/NOR40158887/image016.png
+9. Russland:
+Beschussamt Izhevsk Beschussamt Krasnozavodsk
+/Dokumente/Bundesnormen/NOR40158887/image017.png
+/Dokumente/Bundesnormen/NOR40158887/image018.png
+Beschussamt Klimovsk I Beschussamt Kilmovsk II
+/Dokumente/Bundesnormen/NOR40158887/image019.jpg
+/Dokumente/Bundesnormen/NOR40158887/image020.jpg
+10. Slowakei:
+Beschussamt Lieskovec
+/Dokumente/Bundesnormen/NOR40158887/image021.jpg
+11. Spanien:
+Beschussamt Eibar
+/Dokumente/Bundesnormen/NOR40158887/image022.png
+- 12. Tschechien:
+Beschussamt Praha
+/Dokumente/Bundesnormen/NOR40158887/image023.png
+- 13. Ungarn:
+Beschussamt Budapest
+/Dokumente/Bundesnormen/NOR40158887/image024.png
+- 14. Vereinigte Arabische Emirate:
+Beschussamt Abu Dhabi
+/Dokumente/Bundesnormen/NOR40158887/image025.jpg
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40158888","since":"2013-12-17"} -->
+
+§ 3. Die im Anhang dargestellten Zeichen der in § 1 Abs. 1 genannten ausländischen Staaten sowie jene des seinerzeitigen Staates Yugoslawien sind den in § 1 Abs. 1 dargestellten Zeichen unter folgenden Maßgaben gleichzuachten:
+- 1. Zeichen auf Handfeuerwaffen: Erprobung erfolgte vor dem 20. Oktober 2014;
+- 2. Typenprüfzeichen auf Packungen für Munition: Erprobung erfolgte vor dem 20. Oktober 2016;
+- 3. Zeichen auf Handfeuerwaffen und Typenprüfzeichen auf Packungen für Munition des Staates Yugoslawien: Erprobung erfolgte vor dem 30. September 1992.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40158889","since":"2013-12-17"} -->
+
+§ 4. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; gleichzeitig tritt die Prüfzeichenverordnung 1999, BGBl. II Nr. 387/1999, außer Kraft.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40158890","since":"2013-12-17"} -->
+
+§ 5. Diese Verordnung wurde gemäß Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch Verordnung (EU) Nr. 1025/2012, ABl. Nr. L 316 vom 14.11.2012 S. 12, unter Notifikationsnummer 2013/0304/A notifiziert.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40158891","since":"2013-12-17"} -->
+
+**Anhang**
+**Beschuss- und Typenprüfzeichen für Handfeuerwaffen und höchstbeanspruchte Teile von Handfeuerwaffen und Typenprüfzeichen für Patronen**
+(Anm.: Der Anhang ist als PDF dokumentiert.)
