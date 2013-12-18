@@ -13,13 +13,13 @@ language_status: "official"
 # Regionalverband Bezirk Jennersdorf, Errichtung
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG40010347","since":"1995-08-03","amended_by":"LGBl. Nr. 50/1995"} -->
+<!-- {"label":"Art. 1","id":"LBG40015335","since":"2013-12-18","amended_by":"LGBl. Nr. 78/2013"} -->
 
-Gemäß § 9 Abs. 1 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36, wird der Regionalverband Bezirk Jennersdorf errichtet, dem die örtlichen Tourismusverbände der nachstehend angeführten Gemeinden angehören:
-Jennersdorf
 Eltendorf
 Heiligenkreuz im Lafnitztal
+Jennersdorf
 Königsdorf
+Minihof-Liebau
 Mogersdorf
 Neuhaus am Klausenbach
 Rudersdorf
