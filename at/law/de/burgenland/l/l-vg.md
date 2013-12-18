@@ -37,12 +37,14 @@ Die Staatsgewalt geht vom Volk aus. Sie wird vom Volk in Wahlen, Volksbegehren u
 Die Existenz und Vielfalt politischer Parteien sind wesentliche Bestandteile der demokratischen Ordnung des Landes. Die politischen Parteien wirken an der politischen Willensbildung des Volkes mit.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"LBG12002353","since":"1982-10-04"} -->
+<!-- {"label":"Art. 4","id":"LBG40015238","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 4**
 **Landesgebiet**
 (1) Burgenland umfaßt das durch Staatsverträge und Gesetze in seinem gegenwärtigen Bestand festgelegte Landesgebiet.
-(2) Gebietsänderungen bedürfen übereinstimmender Verfassungsgesetze des Landes und des Bundes.
+(2) Staatsverträge, mit denen die Bundesgrenzen geändert werden, dürfen nur mit Zustimmung des Landes abgeschlossen werden, wenn dadurch zugleich eine Änderung von Landesgrenzen des Burgenlandes erfolgen soll.
+(3) Grenzänderungen innerhalb des Bundesgebietes, mit denen zugleich eine Änderung der Grenzen des Burgenlandes erfolgen soll, bedürfen eines Landesgesetzes sowie damit übereinstimmender Gesetze des Bundes und der betroffenen Länder. Für Grenzbereinigungen genügen ein Landesgesetz und damit übereinstimmende Gesetze der betroffenen Länder.
+(4) Sofern es sich nicht um Grenzbereinigungen handelt, bedürfen Beschlüsse des Landtages über Grenzänderungen gemäß Abs. 2 und 3 der Anwesenheit von mindestens der Hälfte der Mitglieder und einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"LBG40008209","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
@@ -99,7 +101,7 @@ Der Landtag übt die Gesetzgebung des Landes aus.
 (6) Der Wahltag muß ein Sonntag oder ein anderer öffentlicher Ruhetag sein.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"LBG40008212","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
+<!-- {"label":"Art. 11","id":"LBG40015239","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 11**
 **Wahlkreise**
@@ -112,7 +114,7 @@ Wahlkreis 4: den politischen Bezirk Oberpullendorf;
 Wahlkreis 5: den politischen Bezirk Oberwart;
 Wahlkreis 6: den politischen Bezirk Güssing;
 Wahlkreis 7: den politischen Bezirk Jennersdorf.
-(3) Die Zahl der Mitglieder des Landtages ist auf die Wahlberechtigten eines Wahlkreises (Wahlkörper) im Verhältnis der Bürgerinnen- und Bürgerzahl der Wahlkreise zu verteilen. Die Bürgerinnen- und Bürgerzahl der Wahlkreise ist die Zahl der Staatsbürgerinnen und Staatsbürger, die nach dem endgültigen Ergebnis der jeweils letzten Ordentlichen oder Außerordentlichen Volkszählung im Burgenland ihren Hauptwohnsitz hatten. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
+(3) Die Zahl der Mitglieder des Landtages ist auf die Wahlberechtigten eines Wahlkreises (Wahlkörper) im Verhältnis der Bürgerinnen- und Bürgerzahl der Wahlkreise zu verteilen. Die Bürgerinnen- und Bürgerzahl der Wahlkreise ist die Zahl der Staatsbürgerinnen und Staatsbürger, die nach dem endgültigen Ergebnis der jeweils letzten Volkszählung (Registerzählungsgesetz, BGBl. I Nr. 33/2006, in der Fassung des Gesetzes BGBl. I Nr. 125/2009) im Burgenland ihren Hauptwohnsitz hatten. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
 (4) Die näheren Bestimmungen über die Verteilung der Mitglieder des Landtages auf die Wahlkreise, über die Wahlberechtigten und die Wählbarkeit sowie das Wahlverfahren sind (einschließlich Regelungen über den Wohnsitz und die Briefwahl) durch die Landtagswahlordnung zu treffen.
 
 ## Art. 12
@@ -133,11 +135,11 @@ Wahlkreis 7: den politischen Bezirk Jennersdorf.
 (2) Die Landesregierung hat binnen drei Wochen nach der Auflösung des Landtages Neuwahlen auszuschreiben und den Wahltag so festzusetzen, daß die Wahl zum frühestmöglichen Zeitpunkt durchgeführt werden kann. Artikel 12 Absätze 2 und 3 sind anzuwenden.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"LBG40008214","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
+<!-- {"label":"Art. 14","id":"LBG40015240","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 14**
 **Landtagsklubs**
-Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Die Konstituierung eines Klubs ist der Präsidentin oder dem Präsidenten des Landtages schriftlich mitzuteilen.
+Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Die Konstituierung eines Klubs ist der Präsidentin oder dem Präsidenten des Landtages schriftlich mitzuteilen. Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 15
 <!-- {"label":"Art. 15","id":"LBG40008215","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
@@ -280,7 +282,7 @@ Die Mitglieder des Landtages erhalten aus Landesmitteln für die Ausübung ihrer
 (2) Über den Eintritt des Mandatsverlustes erkennt der Verfassungsgerichtshof (Artikel 141 B-VG).
 
 ## Art. 29
-<!-- {"label":"Art. 29","id":"LBG12005906","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
+<!-- {"label":"Art. 29","id":"LBG40015241","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **C. WEG DER LANDESGESETZGEBUNG**
 **Artikel 29**
@@ -309,13 +311,11 @@ Die Mitglieder des Landtages erhalten aus Landesmitteln für die Ausübung ihrer
 (2) Landesverfassungsgesetze oder in einfachen Landesgesetzen enthaltene Verfassungsbestimmungen können nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen beschlossen oder geändert werden; sie sind als solche („Landesverfassungsgesetz“, „Verfassungsbestimmung“) ausdrücklich zu bezeichnen.
 
 ## Art. 32
-<!-- {"label":"Art. 32","id":"LBG40005498","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 32","id":"LBG40015242","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 32**
-**Mitwirkung der Bundesregierung; Beharrungsbeschluß**
-(1) Alle Gesetzesbeschlüsse des Landtages sind unmittelbar nach Beschlußfassung vor ihrer Kundmachung von der Landeshauptfrau oder vom Landeshauptmann dem Bundeskanzleramt bekanntzugeben.
-(2) Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muß zu dieser Mitwirkung die Zustimmung der Bundesregierung eingeholt werden. Die Zustimmung gilt als gegeben, wenn die Bundesregierung nicht binnen acht Wochen vom Tage, an dem der Gesetzesbeschluß beim zuständigen Bundesministerium eingelangt ist, der Landeshauptfrau oder dem Landeshauptmann mitgeteilt hat, daß die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung ausdrücklich zugestimmt hat.
-(3) Erhebt die Bundesregierung gegen einen Gesetzesbeschluß des Landtages binnen acht Wochen von dem Tag, an dem der Gesetzesbeschluß beim Bundeskanzleramt eingelangt ist, Einspruch, darf der Gesetzesbeschluß nur kundgemacht werden, wenn ihn der Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages wiederholt. Vor Ablauf der Einspruchsfrist ist die Kundmachung zulässig, wenn die Bundesregierung ausdrücklich zustimmt.
+**Mitwirkung von Bundesorganen, Zustimmung der Bundesregierung**
+Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muss zu dieser Mitwirkung die Zustimmung der Bundesregierung eingeholt werden. Solche Gesetzesbeschlüsse sind unmittelbar nach der Beschlussfassung des Landtages von der Landeshauptfrau oder dem Landeshauptmann dem Bundeskanzleramt bekanntzugeben. Die Zustimmung gilt als erteilt, wenn die Bundesregierung nicht innerhalb von acht Wochen nach dem Tag, an dem der Gesetzesbeschluss beim Bundeskanzleramt eingelangt ist, der Landeshauptfrau oder dem Landeshauptmann mitgeteilt hat, dass die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung ausdrücklich zugestimmt hat.
 
 ## Art. 33
 <!-- {"label":"Art. 33","id":"LBG40005499","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
@@ -340,12 +340,12 @@ Die Mitglieder des Landtages erhalten aus Landesmitteln für die Ausübung ihrer
 (2) Auf gemeinsamen Beschluß der Präsidentinnen und der Präsidenten des Landtages können Änderungen im Text des Gesetzesbeschlusses zur Behebung von Formfehlern, stilistischen oder sinnstörenden Fehlern vorgenommen werden.
 
 ## Art. 35
-<!-- {"label":"Art. 35","id":"LBG40005501","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 35","id":"LBG40015243","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 35**
 **Kundmachung und Inkrafttreten**
 (1) Gesetzesbeschlüsse, Staatsverträge und Vereinbarungen gemäß Artikel 80 sowie Verordnungen der Landesregierung und der Landeshauptfrau oder des Landeshauptmannes sind im “Landesgesetzblatt für das Burgenland” zu verlautbaren. Bei Anlagen zu Verordnungen kann, wenn auf Grund ihres Umfanges oder ihrer technischen Gestaltung ein nicht vertretbarer Aufwand entstünde, gesetzlich eine andere Art der Verlautbarung bestimmt werden.
-(2) Die verbindliche Kraft von Landesgesetzen, Staatsverträgen und Vereinbarungen gemäß Artikel 80 sowie Verordnungen der Landesregierung und der Landeshauptfrau oder des Landeshauptmannes beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Landesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt wird, auf das gesamte Landesgebiet. Im Fall außerordentlicher Verhältnisse, in denen eine Verlautbarung von Verordnungen der Landesregierung oder der Landeshauptfrau oder des Landeshauptmannes im Landesgesetzblatt nicht rasch genug möglich ist, kann gesetzlich neben der Verlautbarung im Landesgesetzblatt auch eine andere Art der Verlautbarung bestimmt werden, wobei deren verbindliche Kraft mit dieser Verlautbarung beginnt.
+(2) Die verbindliche Kraft von Landesgesetzen, Staatsverträgen und Vereinbarungen gemäß Art. 80 sowie Verordnungen der Landesregierung und der Landeshauptfrau oder des Landeshauptmannes beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages ihrer Kundmachung im Landesgesetzblatt und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt wird, auf das gesamte Landesgebiet. Im Fall außerordentlicher Verhältnisse, in denen eine Verlautbarung von Verordnungen der Landesregierung oder der Landeshauptfrau oder des Landeshauptmannes im Landesgesetzblatt nicht rasch genug möglich ist, kann gesetzlich neben der Verlautbarung im Landesgesetzblatt auch eine andere Art der Verlautbarung bestimmt werden, wobei deren verbindliche Kraft mit dieser Verlautbarung beginnt.
 (3) Die Landesregierung wird ermächtigt, Rechtsvorschriften, die als Landesverfassungsgesetze oder Landesgesetze in Geltung stehen, in ihrer durch spätere Vorschriften ergänzten oder abgeänderten Fassung durch Kundmachung im Landesgesetzblatt mit rechtsverbindlicher Wirkung neu zu verlautbaren.
 (4) Die Berichtigung von Druckfehlern in den Verlautbarungen des Landesgesetzblattes obliegt der Landeshauptfrau oder dem Landeshauptmann.
 (5) Die näheren Bestimmungen über Verlautbarungen sind durch Landesgesetz zu treffen.
@@ -359,16 +359,18 @@ Die Mitglieder des Landtages erhalten aus Landesmitteln für die Ausübung ihrer
 (2) Die Mitglieder des Landtages, die einen Antrag im Sinne des Absatz 1 gestellt haben, haben außerdem eine Bevollmächtigte oder einen Bevollmächtigten oder mehrere Bevollmächtigte für ihre Vertretung im Verfahren vor dem Verfassungsgerichtshof zu bezeichnen.
 
 ## Art. 37
-<!-- {"label":"Art. 37","id":"LBG12002376","since":"1982-10-04"} -->
+<!-- {"label":"Art. 37","id":"LBG40015244","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **D. MITWIRKUNG AN DER VOLLZIEHUNG**
 **Artikel 37**
-**Landesvoranschlag**
+**Landesvoranschlag, Grundsätze der Finanzgebarung**
 (1) Dem Landtag ist spätestens einen Monat vor Ablauf des Finanzjahres von der Landesregierung ein Voranschlag der Einnahmen und Ausgaben des Landes für das folgende Finanzjahr vorzulegen (Landesvoranschlag).
 (2) Der Landtag beschließt den Landesvoranschlag vor Beginn des Finanzjahres.
 (3) Der vom Landtag beschlossene Landesvoranschlag ist die Grundlage für die Gebarung des Landes.
 (4) Die Landesregierung ist bei der Vollziehung des Landesvoranschlages an die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit gebunden.
 (5) Die Landesregierung kann dem Landtag im Laufe eines Finanzjahres Nachträge zum Landesvoranschlag vorlegen.
+(6) Die Finanzgebarungen des Landes und sonstiger Rechtsträger (ausgenommen Gemeinden und Gemeindeverbände), die im Sinne des Europäischen Systems volkswirtschaftlicher Gesamtrechnungen 1995 (ESVG 1995) dem Sektor Staat zugerechnet werden und deren Organisationsrecht in die Gesetzgebungskompetenz des Landes fällt, sind risikoavers auszurichten. Insbesondere sind bei der Finanzgebarung keine vermeidbaren Risiken einzugehen und volle Transparenz zu gewährleisten.
+(7) Die näheren Bestimmungen über die risikoaverse Ausrichtung der Finanzgebarung sind durch Landesgesetz zu treffen.
 
 ## Art. 37a
 <!-- {"label":"Art. 37a","id":"LBG40005516","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
@@ -378,11 +380,12 @@ Die Mitglieder des Landtages erhalten aus Landesmitteln für die Ausübung ihrer
 Für Bürgschaften zu Lasten des Landes, Leasingfinanzierungen, zur Veräußerung oder Belastung von Landesvermögen sowie für Kreditoperationen des Landes ist die Zustimmung oder die Ermächtigung des Landtages erforderlich.
 
 ## Art. 37b
-<!-- {"label":"Art. 37b","id":"LBG40007091","since":"2006-08-22","amended_by":"LGBl. Nr. 44/2006"} -->
+<!-- {"label":"Art. 37b","id":"LBG40015245","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
-**Art. 37b**
+**Artikel 37b**
 **Sicherung der Leistungen der Daseinsvorsorge**
-Von den Anteilsrechten an der Burgenländischen Elektrizitätswirtschafts-Aktiengesellschaft (BEWAG) müssen mindestens 51 % im Eigentum des Landes Burgenland oder von Unternehmungen stehen, an denen das Land Burgenland mehrheitlich beteiligt ist.
+(1) Von den Anteilsrechten an der Energie Burgenland AG müssen mindestens 51% im Eigentum des Landes Burgenland stehen oder dem Land Burgenland über eigene Unternehmen zugerechnet werden.
+(2) Die Versorgung der Gemeindebürger mit einwandfreiem Trinkwasser ist eine Pflichtaufgabe der Gemeinde oder eines hiefür gebildeten Gemeindeverbandes. Für die vom Benützer zu entrichtende Gebühr kann die Gemeinde oder der Gemeindeverband unter Bedachtnahme auf die Leistungsfähigkeit der Bevölkerung Höchstbeträge festsetzen.
 
 ## Art. 38
 <!-- {"label":"Art. 38","id":"LBG12002377","since":"1982-10-04"} -->
@@ -508,7 +511,7 @@ Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel se
 (2) Wird dem Begehren des Mitgliedes des Landtages nicht entsprochen, so hat auf dessen Verlangen das Mitglied der Landesregierung dies im Landtag zu begründen.
 
 ## Art. 49
-<!-- {"label":"Art. 49","id":"LBG12002388","since":"1982-10-04"} -->
+<!-- {"label":"Art. 49","id":"LBG40015249","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **E. MITWIRKUNG AN DER BESTELLUNG DES BUNDESRATES**
 **Artikel 49**
@@ -659,11 +662,11 @@ Die Beschlüsse der Landesregierung werden durch den Landeshauptmann und das ihm
 (2) Die Bestimmungen des Absatzes 1 gelten sinngemäß auch für die Beratungen in den Ausschüssen. An Beratungen der Untersuchungsausschüsse sind die Mitglieder der Landesregierung jedoch nur auf besondere Einladung zur Teilnahme berechtigt.
 
 ## Art. 64
-<!-- {"label":"Art. 64","id":"LBG12002398","since":"1982-10-04"} -->
+<!-- {"label":"Art. 64","id":"LBG40015251","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 64**
 **Bezüge der Mitglieder der Landesregierung**
-Die Mitglieder der Landesregierung - mit Ausnahme des Landeshauptmannes - erhalten aus Landesmitteln für die Ausübung ihrer Tätigkeit Bezüge. Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
+Die Mitglieder der Landesregierung haben gegenüber dem Land Burgenland Anspruch auf Bezüge, soweit nicht Ansprüche gegenüber dem Bund nach bundesrechtlichen Regelungen bestehen. Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
 ## Art. 65
 <!-- {"label":"Art. 65","id":"LBG12003735","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
@@ -695,11 +698,11 @@ Der Landeshauptmann wird durch den Landeshauptmann-Stellvertreter vertreten.
 (3) Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
 ## Art. 68
-<!-- {"label":"Art. 68","id":"LBG40005507","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 68","id":"LBG40015252","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 68**
 **Bürgerinnen- und Bürgerinitiative sowie Bürgerinnen- und Bürgerbegutachtung**
-(1) Jede Landesbürgerin und jeder Landesbürger hat das Recht, in allen Angelegenheiten, die von Organen des Landes wahrzunehmen sind, die Vornahme einer bestimmten, den Aufgabenbereich einer Gemeinde übersteigenden Maßnahme durch die Landesregierung zu beantragen.
+(1) Jede Landesbürgerin und jeder Landesbürger hat das Recht, in allen Angelegenheiten mit Ausnahme jener der Landesverwaltungsgerichtsbarkeit, die von Organen des Landes wahrzunehmen sind, die Vornahme einer bestimmten, den Aufgabenbereich einer Gemeinde übersteigenden Maßnahme durch die Landesregierung zu beantragen.
 (2) Eine Initiative muß von der Landesregierung einer Beratung und Beschlußfassung unterzogen werden, wenn sie von mindestens 25 von Hundert zum Landtag wahlberechtigten Bürgerinnen bzw. Bürgern, die in einer Gemeinde, für die die Initiative von unmittelbarer Bedeutung ist, ihren Wohnsitz haben, unterstützt wird. Der Beschluß der Landesregierung ist kundzumachen.
 (3) In dem die Organisation der Gemeindeverwaltung regelnden Gesetz (Artikel 87) ist vorzusehen, daß das Recht der Bürgerinnen- und Bürgerinitiative auch insofern gewährleistet ist, als es Maßnahmen betrifft, die den Aufgabenbereich einer Gemeinde berühren.
 (4) Gesetzesvorschläge der Landesregierung von grundsätzlicher Bedeutung sollen der Öffentlichkeit in geeigneter Weise bekanntgegeben werden. Ebenso sind selbständige Anträge von Landtagsabgeordneten und der Ausschüsse des Landtages auf Erlassung eines Gesetzes von grundsätzlicher Bedeutung aufgrund eines Beschlusses des zuständigen Ausschusses des Landtages der Öffentlichkeit in geeigneter Weise bekannt zu geben. Jede Landesbürgerin und jeder Landesbürger hat das Recht, innerhalb von sechs Wochen nach Bekanntgabe eine Stellungnahme zu dem Gesetzesvorschlag abzugeben.
@@ -748,12 +751,12 @@ Die Zuständigkeit der bundesgesetzlich eingerichteten Volksanwaltschaft erstrec
 (4) Der Landesamtsdirektor hat für einen gesetzmäßigen, einheitlichen und geregelten Geschäftsgang in sämtlichen Geschäften des Amtes der Landesregierung zu sorgen. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
 ## Art. 74
-<!-- {"label":"Art. 74","id":"LBG40005509","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 74","id":"LBG40015253","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
-**E. GEBARUNGSKONTROLLE**
+**F. GEBARUNGSKONTROLLE**
 **Artikel 74**
 **Aufgaben des Landes-Rechnungshofs**
-(1) Der Burgenländische Landes-Rechnungshof ist zur Unterstützung des Landtages bei der dem Landtag obliegenden Gebarungskontrolle des Landes berufen. Der Landes-Rechnungshof ist (unbeschadet des Absatz 3) ein Organ des Landtages und als solches bei Erfüllung der ihm zukommenden Aufgaben an keine Weisungen von Organen der staatlichen Verwaltung gebunden und nur dem Landtag verantwortlich.
+(1) Der Burgenländische Landes-Rechnungshof ist zur Unterstützung des Landtages bei der dem Landtag obliegenden Gebarungskontrolle des Landes berufen. Der Landes-Rechnungshof ist (unbeschadet des Absatz 3) ein Organ des Landtages und als solches bei Erfüllung der ihm zukommenden Aufgaben an keine Weisungen von Organen der staatlichen Verwaltung gebunden und unmittelbar nur dem Landtag verantwortlich.
 (2) Der Landes-Rechnungshof hat folgende Aufgaben:
 - 1. die Prüfung der Gebarung des Landes;
 - 2. die Prüfung der Gebarung
@@ -773,7 +776,7 @@ Förderungen, einschließlich der vom Land übernommenen Haftungen für den Bere
 (6) Entstehen zwischen dem Landes-Rechnungshof und einem seiner Prüfungsbefugnis unterliegenden Rechtsträger Meinungsverschiedenheiten über die Auslegung der Bestimmungen, die die Zuständigkeit des Landes-Rechnungshofes regeln, so entscheidet darüber auf Antrag der Landesregierung oder des Landes-Rechnungshofes der Verfassungsgerichtshof.
 
 ## Art. 74a
-<!-- {"label":"Art. 74a","id":"LBG40005510","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 74a","id":"LBG40015254","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 74a**
 **Verfahren des Landes-Rechnungshofes**
@@ -781,8 +784,8 @@ Förderungen, einschließlich der vom Land übernommenen Haftungen für den Bere
 - 1. des Landtages;
 - 2. eines Drittels der Mitglieder des Landtages;
 - 3. eines Landtagsklubs, dessen Mitgliederanzahl ein Drittel der Anzahl der Mitglieder des Landtages nicht erreicht (einmal je Kalenderjahr);
-- 4. des Landeskontrollausschusses;
-- 5. dreier Mitglieder des Landeskontrollausschusses;
+- 4. des Landes-Rechnungshofausschusses;
+- 5. dreier Mitglieder des Landes-Rechnungshofausschusses;
 - 6. der Landesregierung oder
 - 7. eines Mitgliedes der Landesregierung im Rahmen des den Mitgliedern der Landesregierung in der Geschäftsordnung der Landesregierung (Referatseinteilung) zugewiesenen sachlichen Aufgabenbereichs (einmal je Kalenderjahr)
 durchzuführen.
@@ -796,12 +799,12 @@ zur Kenntnis zu bringen. Danach hat der Landes-Rechnungshof derartige Berichte i
 (5) Der Landes-Rechnungshof hat dem Landtag jeweils bis spätestens 31. März einen zusammenfassenden schriftlichen Bericht über seine Tätigkeit im vorangegangenen Kalenderjahr (Tätigkeitsbericht) zu übermitteln.
 
 ## Art. 74b
-<!-- {"label":"Art. 74b","id":"LBG40005511","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 74b","id":"LBG40015255","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 74b**
 **Organisation des Landes-Rechnungshofes**
 (1) Der Landes-Rechnungshof besteht aus der Direktorin oder dem Direktor des Landes-Rechnungshofes und den sonstigen Bediensteten.
-(2) Die Direktorin oder der Direktor des Landes-Rechnungshofes wird - nach öffentlicher Ausschreibung und Durchführung einer Anhörung vor dem Landeskontrollausschuss - vom Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen bestellt.
+(2) Die Direktorin oder der Direktor des Landes-Rechnungshofes wird - nach öffentlicher Ausschreibung und Durchführung einer Anhörung durch die Mitglieder des Landes-Rechnungshofausschusses, zu der die Präsidentin oder der Präsident des Landtages einzuladen hat - vom Landtag auf Grund eines Vorschlags der Präsidentin oder des Präsidenten des Landtages bei Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen bestellt.
 (3) Die Direktorin oder der Direktor des Landesrechnungshofes - und im Vertretungsfall die Vertreterin oder der Vertreter - sind hinsichtlich ihrer rechtlichen Verantwortlichkeit den Mitgliedern der Landesregierung gleichgestellt (Artikel 57).
 (4) Die Amtsperiode der Direktorin oder des Direktors des Landes-Rechnungshofes beträgt zehn Jahre; eine Wiederbestellung ist unzulässig. Die Amtsperiode der Direktorin oder des Direktors endet vor ihrem Ablauf im Sinne des ersten Satzes durch
 - 1. einen gegenüber der Präsidentin oder dem Präsidenten des Landtages erklärten schriftlichen, unwiderruflichen Verzicht auf die weitere Amtsausübung;
@@ -817,44 +820,45 @@ zur Kenntnis zu bringen. Danach hat der Landes-Rechnungshof derartige Berichte i
 Die näheren Bestimmungen über die Aufgaben, das Verfahren und die Organisation des Landes-Rechnungshofes sind mit Landesgesetz zu treffen.
 
 ## Art. 75
-<!-- {"label":"Art. 75","id":"LBG40005512","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 75","id":"LBG40015256","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 75**
-**Landeskontrollausschuss**
-(1) Der Landeskontrollausschuss besteht aus der Obfrau oder dem Obmann, der Stellvertreterin oder dem Stellvertreter der Obfrau oder des Obmannes und sieben weiteren Mitgliedern. Diese werden vom Landtag aus seiner Mitte nach den Grundsätzen der Verhältniswahl unter Bedachtnahme darauf, dass dem Landeskontrollausschuss mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muss, wie folgt gewählt:
+**Landes-Rechnungshofausschuss**
+(1) Der Landes-Rechnungshofausschuss besteht aus der Obfrau oder dem Obmann, der Stellvertreterin oder dem Stellvertreter der Obfrau oder des Obmannes und sieben weiteren Mitgliedern. Diese werden vom Landtag aus seiner Mitte nach den Grundsätzen der Verhältniswahl unter Bedachtnahme darauf, dass dem Landes-Rechnungshofausschuss mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muss, wie folgt gewählt:
   - 1. a) Die Obfrau oder der Obmann wird auf Vorschlag jener an Stimmen stärksten im Landtag vertretenen Partei gewählt, der gemäß Artikel 53 kein Mitglied in der Landesregierung zukommt.
   - b) Die Stellvertreterin oder der Stellvertreter der Obfrau oder des Obmannes wird auf Vorschlag der an Stimmen zweitstärksten im Landtag vertretenen Partei gewählt, der gemäß Artikel 53 kein Mitglied in der Landesregierung zukommt.
   - c) Ist nur eine Partei nicht in der Landesregierung vertreten, so wird die Obfrau oder der Obmann auf Vorschlag dieser und die Stellvertreterin oder der Stellvertreter der Obfrau oder des Obmannes auf Vorschlag der im Landtag an Stimmen schwächsten in der Landesregierung vertretenen Partei gewählt.
   - d) Sind alle im Landtag vertretenen Parteien auch in der Landesregierung vertreten, dann wird die Obfrau oder der Obmann auf Vorschlag der im Landtag an Stimmen schwächsten Partei und die Stellvertreterin oder der Stellvertreter der Obfrau oder des Obmannes auf Vorschlag der im Landtag an Stimmen zweitschwächsten Partei gewählt.
-- 2. Für die Wahl der Obfrau oder des Obmannes und der Stellvertreterin oder des Stellvertreters der Obfrau oder des Obmannes und der sieben weiteren Mitglieder sind die näheren Bestimmungen durch die Geschäftsord-nung des Landtages zu treffen.
-- 3. Für die Obfrau oder den Obmann, die Stellvertreterin oder den Stellvertreter der Obfrau oder des Obmannes sowie jedes Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Landeskontrollausschuss wählt aus seiner Mitte eine Erste oder einen Ersten und eine Zweite oder einen Zweiten Schriftführer.
-(2) Erstattet eine Partei, der gemäß Absatz 1 Mitglieder im Landeskontrollausschuss zukommen, keinen oder nur einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder des Landeskontrollausschusses auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Stimmenstärke mit einfacher Stimmenmehrheit gewählt. Für den Fall, dass es keine stimmenschwächere Partei gibt, oder erstattet auch diese keinen oder nur einen ungültigen Wahlvorschlag, so geht das Wahlvorschlagsrecht auf die Parteien in aufsteigender Stimmenstärke über. In beiden Fällen werden die so gewählten Mitglieder denjenigen Parteien zugerechnet, denen nach dem Grundsatz der Verhältniswahl das Wahlvorschlagsrecht zugekommen wäre.
-(3) Die Stellung eines Mitgliedes der Landesregierung ist mit der Stellung eines Mitgliedes oder eines Ersatzmitgliedes des Landeskontrollausschusses unvereinbar.
-(4) Der Landeskontrollausschuss ist nur dem Landtag verantwortlich. Seine Mitglieder sind zur Verschwiegenheit verpflichtet, insofern sie davon nicht vom Landeskontrollausschuss selbst entbunden sind, wobei die näheren Bestimmungen durch die Geschäftsordnung des Landtages zu treffen sind.
-(5) Die Mitglieder des Landeskontrollausschusses behalten ihre Funktion, bis ein neu gewählter Landtag den Landeskontrollausschuss gewählt hat. Der Landeskontrollausschuss ist in der ersten Sitzung des Landtages zu wählen.
+- 2. Für die Wahl der Obfrau oder des Obmannes und der Stellvertreterin oder des Stellvertreters der Obfrau oder des Obmannes und der sieben weiteren Mitglieder sind die näheren Bestimmungen durch die Geschäftsordnung des Landtages zu treffen.
+- 3. Für die Obfrau oder den Obmann, die Stellvertreterin oder den Stellvertreter der Obfrau oder des Obmannes sowie jedes Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Landes-Rechnungshofausschuss wählt aus seiner Mitte eine Erste oder einen Ersten und eine Zweite oder einen Zweiten Schriftführer.
+(2) Erstattet eine Partei, der gemäß Absatz 1 Mitglieder im Landes-Rechnungshofausschuss zukommen, keinen oder nur einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder des Landes-Rechnungshofausschusses auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Stimmenstärke mit einfacher Stimmenmehrheit gewählt. Für den Fall, dass es keine stimmenschwächere Partei gibt, oder erstattet auch diese keinen oder nur einen ungültigen Wahlvorschlag, so geht das Wahlvorschlagsrecht auf die Parteien in aufsteigender Stimmenstärke über. In beiden Fällen werden die so gewählten Mitglieder denjenigen Parteien zugerechnet, denen nach dem Grundsatz der Verhältniswahl das Wahlvorschlagsrecht zugekommen wäre.
+(3) Die Stellung eines Mitgliedes der Landesregierung ist mit der Stellung eines Mitgliedes oder eines Ersatzmitgliedes des Landes-Rechnungshofausschusses unvereinbar.
+(4) Die Mitglieder des Landes-Rechnungshofausschusses sind zur Verschwiegenheit verpflichtet, insofern sie davon nicht vom Landes-Rechnungshofausschuss selbst entbunden sind, wobei die näheren Bestimmungen durch die Geschäftsordnung des Landtages zu treffen sind.
+(5) Die Mitglieder des Landes-Rechnungshofausschusses behalten ihre Funktion, bis ein neu gewählter Landtag den Landes-Rechnungshofausschuss gewählt hat. Der Landes-Rechnungshofausschuss ist in der ersten Sitzung des Landtages zu wählen.
 
 ## Art. 76
-<!-- {"label":"Art. 76","id":"LBG40005513","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 76","id":"LBG40015257","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 76**
 **Einberufung und Beschlussfähigkeit**
-(1) Der Landeskontrollausschuss ist nach Bedarf von der Obfrau oder vom Obmann einzuberufen. Sie oder er ist verpflichtet, den Ausschuss zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Landeskontrollausschusses verlangt oder von der Direktorin oder vom Direktor des Landes-Rechnungshofes beantragt wird.
-(2) Der Landeskontrollausschuss beschließt mit einfacher Stimmenmehrheit. Er ist beschlussfähig, wenn mindestens drei Mitglieder (Ersatzmitglieder) anwesend sind. Den Vorsitz führt die Obfrau oder der Obmann; im Fall ihrer oder seiner Verhinderung wird er von der Stellvertreterin oder dem Stellvertreter der Obfrau oder des Obmannes vertreten.
-(3) Die Tagesordnung wird von der Obfrau oder dem Obmann festgelegt.
+(1) Der Landes-Rechnungshofausschuss ist nach Bedarf von der Obfrau oder vom Obmann oder bei Verhinderung von der Stellvertreterin oder vom Stellvertreter, so einzuberufen, dass er in angemessener Frist zusammentreten kann. Sie oder er ist verpflichtet, den Ausschuss zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Landes-Rechnungshofausschusses verlangt oder von der Direktorin oder vom Direktor des Landes-Rechnungshofes beantragt wird. Wenn die Obfrau oder der Obmann, bei Verhinderung die Stellvertreterin oder der Stellvertreter, die Einberufung nicht fristgerecht vornimmt, ist diese von der Präsidentin oder vom Präsidenten des Landtages vorzunehmen. Dieser oder diesem obliegt in diesem Fall die Festlegung der Tagesordnung (Abs. 3). Sie oder er ist verpflichtet, Verlangen nach Abs. 3 nachzukommen.
+(2) Der Landes-Rechnungshofausschuss beschließt mit einfacher Stimmenmehrheit. Er ist beschlussfähig, wenn mindestens drei Mitglieder (Ersatzmitglieder) anwesend sind. Den Vorsitz führt die Obfrau oder der Obmann; im Fall ihrer oder seiner Verhinderung wird sie oder er von der Stellvertreterin oder dem Stellvertreter der Obfrau oder des Obmannes vertreten. Bei gleichzeitiger Verhinderung von Obfrau und Obmann sowie deren oder dessen Stellvertreterin oder Stellvertreters obliegt die Vorsitzführung dem an Lebensjahren ältesten anwesenden Mitglied des Ausschusses.
+(3) Die Tagesordnung wird von jener Person festgelegt, welche zur Sitzung eingeladen hat. Mindestens zwei Mitglieder des Landes-Rechnungshofausschusses können schriftlich bei der einberufenden Person verlangen, dass ein Tagesordnungspunkt auf die Tagesordnung gesetzt wird. Diesem Verlangen ist nachzukommen.
+(4) Zur Anhörung der Bewerber für die Funktion der Direktorin oder des Direktors des Landes-Rechnungshofes durch die Mitglieder des Landes-Rechnungshofausschusses hat die Präsidentin oder der Präsident des Landtages einzuladen.
 
 ## Art. 77
-<!-- {"label":"Art. 77","id":"LBG40005514","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 77","id":"LBG40015258","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 77**
 **Auskunfts- und Befragungsrechte**
-Die Mitglieder der Landesregierung und die Präsidentinnen oder Präsidenten des Landtages sind verpflichtet, über Einladung der Obfrau oder des Obmannes (der Stellvertreterin oder des Stellvertreters der Obfrau oder des Obmannes) des Landeskontrollausschusses an den Sitzungen des Landeskontrollausschusses zur Erteilung von Auskünften und Aufklärung teilzunehmen. Die Direktorin oder der Direktor des Landes-Rechnungshofes hat an den Beratungen des Landeskontrollausschusses über die dem Landtag übermittelten Berichte des Landes-Rechnungshofes teilzunehmen; sie oder er hat das Recht, in den Beratungen des Ausschusses bei Behandlungen dieser Berichte gehört zu werden und deren Inhalt kurz darzustellen. Der Landeskontrollausschuss hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Landeskontrollausschusses beizuziehen.
+Die Mitglieder der Landesregierung und die Präsidentinnen oder Präsidenten des Landtages sind verpflichtet, über Einladung der Obfrau oder des Obmannes (der Stellvertreterin oder des Stellvertreters der Obfrau oder des Obmannes) des Landes-Rechnungshofausschusses an den Sitzungen des Landes-Rechnungshofausschusses zur Erteilung von Auskünften und Aufklärung teilzunehmen. Die Direktorin oder der Direktor des Landes-Rechnungshofes hat an den Beratungen des Landes-Rechnungshofausschusses über die dem Landtag übermittelten Berichte des Landes-Rechnungshofes teilzunehmen; sie oder er hat das Recht, in den Beratungen des Ausschusses bei Behandlungen dieser Berichte gehört zu werden und deren Inhalt kurz darzustellen. Der Landes-Rechnungshofausschuss hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Landes-Rechnungshofausschusses beizuziehen.
 
 ## Art. 78
-<!-- {"label":"Art. 78","id":"LBG40005515","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
+<!-- {"label":"Art. 78","id":"LBG40015259","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 78**
 **Geschäftsordnung**
-Für die Geschäftsordnung des Kontrollausschusses sind die Bestimmungen der Geschäftsordnung des Landtages sinngemäß anzuwenden. Der Landeskontrollausschuss kann mit einer Mehrheit von mindestens zwei Dritteln eine Geschäftsordnung selbst beschließen.
+Für die Geschäftsordnung des Landes-Rechnungshofausschusses sind die Bestimmungen der Geschäftsordnung des Landtages sinngemäß anzuwenden. Der Landes-Rechnungshofausschuss kann mit einer Mehrheit von mindestens zwei Dritteln eine Geschäftsordnung selbst beschließen.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"LBG40002491","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
@@ -954,10 +958,13 @@ Akte der Vollziehung und sonstige Rechtsakte auf Grund des Landes-Verfassungsges
 Die zur Durchführung eines Volksbegehrens, einer Volksabstimmung, einer Volksbefragung oder Bürgerinitiative und Bürgerbegutachtung erforderlichen Eingaben, Bestätigungen und sonstigen Schriften sind von Landes- und Gemeindeverwaltungsabgaben befreit.
 
 ## Art. 90
-<!-- {"label":"Art. 90","id":"LBG40008221","since":"2008-01-01","amended_by":"LGBl. Nr. 10/2008"} -->
+<!-- {"label":"Art. 90","id":"LBG40015261","since":"2013-12-18","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 90**
-**Inkrafttreten**
+**Inkrafttreten, Außerkrafttreten**
 (1) Dieses Landes-Verfassungsgesetz tritt am 4. Oktober 1982 in Kraft. Gleichzeitig tritt das Landes-Verfassungsgesetz vom 15. Jänner 1926 über die Verfassung des Burgenlandes, LGBl. Nr. 3, zuletzt geändert durch die Landes-Verfassungsgesetznovelle 1979, LGBl. Nr. 32, außer Kraft.
 (2) Die Bestimmungen über die Zusammensetzung der Landesregierung (Artikel 51 Absatz 1) und die Wahl ihrer Mitglieder (Artikel 53 Absätze 2 und 7) sowie über die Gebarungskontrolle (Artikel 74 bis 80) treten mit Beginn der nach dem 30. September 1982 neu anlaufenden Gesetzgebungsperiode des Landtages in Kraft.
 (3) Die Änderung des Inhaltsverzeichnisses, der Art. 5, 7 Abs. 2, Art. 10 Abs. 2, 3 und 4, Art. 11 Abs. 3 erster und zweiter Satz, Art. 11 Abs. 4, Art. 12 Abs. 3, Art. 14 zweiter Satz und die Neuerlassung der Art. 15 bis 19 und die Änderung des Art. 20 Abs. 2 durch die Novelle LGBl. Nr. 10/2008 treten mit 1. Jänner 2008 in Kraft.
+(4) In der Fassung des Landesverfassungsgesetzes LGBl. Nr. 75/2013 treten in Kraft:
+- 1. die Eintragung im Inhaltsverzeichnis zu Art. 32, Art. 37, Art. 75 und Art. 90 sowie Art. 4 Abs. 2, 3 und 4, Art. 11 Abs. 3, Art. 14, Art. 32, Art. 35 Abs. 2, die Überschrift zu Art. 37, Art. 37 Abs. 6 und 7, Art. 37b, Art. 64, Art. 68 Abs. 1, Art. 74 Abs. 1, Art. 74a Abs. 1, Art. 74b Abs. 2, die Änderung der Überschrift zu Art. 75, Art. 75 Abs. 1, 2, 3, 4 und 5, Art. 76, Art. 77 und Art. 78 mit dem der Kundmachung folgenden Tag,
+- 2. die Eintragungen im Inhaltsverzeichnis zu den Unterabschnittsbezeichnungen des III. Abschnitts und zu Art. 66a sowie Art. 43 Abs. 1, Art. 44a Abs. 1, Art. 46 Abs. 1, Art. 50 Abs. 1, die Unterabschnittsbezeichnungen im III. Abschnitt, Art. 66a und Art. 85 Abs. 3 mit 1. Jänner 2014.
