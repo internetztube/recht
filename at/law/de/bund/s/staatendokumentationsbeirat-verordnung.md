@@ -81,7 +81,8 @@ language_status: "official"
 § 8. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40071829","since":"2006-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40159223","since":"2013-12-18","amended_by":"BGBl. II Nr. 456/2013"} -->
 
 **In-Kraft-Treten**
-§ 9. Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
+§ 9. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
+(2) Die Promulgationsklausel und die §§ 1 Abs. 1 sowie 3 Abs. 1 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 456/2013 treten mit Ablauf des 31. Dezember 2013 in Kraft.
