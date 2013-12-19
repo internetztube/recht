@@ -1040,11 +1040,12 @@ Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so ka
 (2) Verordnungen aufgrund der § 63a Abs. 2 und § 70 Abs. 3 können ab dem der Kundmachung folgenden Tag erlassen werden; sie können rückwirkend in Kraft gesetzt werden, jedoch frühestens mit dem im § 95 genannten Zeitpunkt.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40013340","since":"2012-01-01","amended_by":"LGBl. Nr. 35/2012"} -->
+<!-- {"label":"§ 95","id":"LBG40015908","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 95**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
-Die Änderungen des Inhaltsverzeichnisses, des § 63a, § 65 Abs. 2 und 3, § 70, § 72 Abs. 1 und § 94 in der Fassung des Verfassungsgesetzes LGBl. Nr. 35/2012 treten mit 1. Jänner 2012 in Kraft
+(1) Die Änderungen des Inhaltsverzeichnisses, des § 63a, § 65 Abs. 2 und 3, § 70, § 72 Abs. 1 und § 94 in der Fassung des Verfassungsgesetzes LGBl. Nr. 35/2012 treten mit 1. Jänner 2012 in Kraft
+(2) Das Inhaltsverzeichnis, § 55 Abs. 2 bis 4, § 80 Abs. 4 und § 91 Abs. 2 in der Fassung des Art. 81 (Verfassungsbestimmung) des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 80 Abs. 3, §§ 81 und 88 Abs. 3.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004305","since":"2003-08-15"} -->

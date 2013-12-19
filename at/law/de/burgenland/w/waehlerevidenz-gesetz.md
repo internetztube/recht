@@ -86,12 +86,12 @@ In die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz kann jeder österre
 (6) Wenn die Entscheidung eine Richtigstellung der Landes-Wählerevidenz oder der Gemeinde-Wählerevidenz erfordert, ist sie nach Rechtskraft auch der Gemeinde gegebenenfalls unter Anschluß des Wähleranlageblattes zuzustellen. Die Gemeinde hat die Richtigstellung der Landes-Wählerevidenz bzw. der Gemeinde-Wählerevidenz unter Anführung der Entscheidungsdaten durchzuführen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12005791","since":"1996-01-01"} -->
+<!-- {"label":"§ 7","id":"LBG40015819","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 7**
-**Berufung**
-(1) Gegen die Entscheidung gemäß § 6 Abs. 5 können der Einspruchswerber sowie die von der Entscheidung betroffene Person innerhalb von zwei Wochen nach Zustellung der Entscheidung schriftlich die Berufung bei der Gemeindewahlbehörde einbringen. Die Gemeindewahlbehörde hat den Berufungsgegner von der eingebrachten Berufung innerhalb von zwei Wochen mit dem Beifügen zu verständigen, daß es ihm freisteht, innerhalb von zwei Wochen nach der an ihn ergangenen Verständigung in die Berufung Einsicht und zu den vorgebrachten Berufungsgründen Stellung zu nehmen.
-(2) Über die Berufung hat die Bezirkswahlbehörde zu entscheiden. Eine weitere Berufung ist unzulässig.
+**Beschwerde an das Landesverwaltungsgericht**
+(1) Gegen die Entscheidung gemäß § 6 Abs. 5 können die Einspruchswerberin oder der Einspruchswerber sowie die von der Entscheidung betroffene Person innerhalb von zwei Wochen nach Zustellung der Entscheidung schriftlich eine Beschwerde an das Landesverwaltungsgericht erheben. Diese Beschwerde ist bei der Gemeindewahlbehörde einbringen. Die Gemeindewahlbehörde hat der Beschwerdegegnerin oder den Beschwerdegegner von der eingebrachten Beschwerde innerhalb von zwei Wochen mit dem Beifügen zu verständigen, dass es ihr oder ihm freisteht, innerhalb von zwei Wochen nach der an sie oder ihn ergangenen Verständigung in die Beschwerde Einsicht und zu den vorgebrachten Beschwerdegründen Stellung zu nehmen.
+(2) Über die Beschwerde hat das Landesverwaltungsgericht in der Sache selbst zu entscheiden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40010009","since":"2010-02-05","amended_by":"LGBl. Nr. 13/2010"} -->
@@ -103,11 +103,11 @@ In die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz kann jeder österre
 (3) Personen, denen der Besuch des zuständigen Wahllokals am Wahltag infolge mangelnder Geh- und Transportunfähigkeit oder Bettlägerigkeit, sei es aus Krankheits-, Alters- oder sonstigen Gründen nicht möglich ist, erhalten eine Wahlkarte gemäß §§ 33 und 34 der Landtagswahlordnung 1995, LGBl. Nr. 4/1996, in der jeweils geltenden Fassung, und §§ 30a und 30b der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, oder eine Stimmkarte gemäß § 10 Abs. 4 des Burgenländischen Volksabstimmungsgesetzes, LGBl. Nr. 44/1981, in der jeweils geltenden Fassung, und § 13 Abs. 2 des Burgenländischen Volksbegehrensgesetzes, LGBl. Nr. 43/1981, in der jeweils geltenden Fassung, sowie § 8 Abs. 4 des Burgenländischen Volksbefragungsgesetzes, LGBl. Nr. 45/1981, in der jeweils geltenden Fassung, amtswegig zugestellt, wenn sie dies bei der Gemeinde schriftlich beantragen. Hierbei haben sie nachweislich zur Kenntnis zu nehmen, dass sie ihres Wahlrechts im Fall eines Wechsels des Wohnsitzes oder der Zustelladresse auf Grund einer sich daraus ergebenden Fehlzustellung der Wahlkarte oder der Stimmkarte verlustig gehen könnten, wenn sie die Gemeinde in einem solchen Fall nicht entsprechend in Kenntnis setzen. Die amtswegige Zustellung endet mit der Streichung aus der Landes-Wählerevidenz oder der Gemeinde-Wählerevidenz, mit dem Wegfall der Voraussetzungen oder auf Verlangen der betreffenden Personen. Personen, die einen entsprechenden Antrag gestellt haben, haben die Gemeinde über den Wegfall der Voraussetzungen in Kenntnis zu setzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12005793","since":"1996-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40015820","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 9**
 **Behörden**
-Die gemäß § 6 und § 7 mit dem Einspruchs- und Berufungsverfahren befaßten Wahlbehörden sind die nach den landesgesetzlichen Wahlvorschriften jeweils im Amt befindlichen, gleichnamigen Wahlbehörden. Sie sind von ihrem Vorsitzenden zur Entscheidung über die eingelangten Einsprüche und Berufungen nach Bedarf einzuberufen. Im übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der landesgesetzlichen Wahlvorschriften anzuwenden.
+Die gemäß § 6 und § 7 mit dem Einspruchsverfahren befaßten Wahlbehörden sind die nach den landesgesetzlichen Wahlvorschriften jeweils im Amt befindlichen, gleichnamigen Wahlbehörden. Sie sind von ihrem Vorsitzenden zur Entscheidung über die eingelangten Einsprüche nach Bedarf einzuberufen. Im übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der landesgesetzlichen Wahlvorschriften anzuwenden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40002153","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
@@ -148,11 +148,12 @@ Die in diesem Gesetz verwendeten personenbezogenen Ausdrücke beziehen sich glei
 § 3 Abs. 1, § 5 und § 6 Abs. 1 ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12005799","since":"1996-01-01"} -->
+<!-- {"label":"§ 15","id":"LBG40015821","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 15**
 **Inkrafttreten**
-Dieses Gesetz tritt mit 1. Jänner 1996 in Kraft.
+(1) Dieses Gesetz tritt mit 1. Jänner 1996 in Kraft.
+(2) §§ 7 und 9 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40012335","since":"2002-06-25","amended_by":"LGBl. Nr. 65/2002"} -->

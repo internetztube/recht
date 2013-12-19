@@ -1018,14 +1018,14 @@ Nichtigkeit bedrohten Fehler leidet.
 (6) Nach der Auflösung ist innerhalb von sechs Monaten die Neuwahl des Gemeinderats und des Bürgermeisters von der Landesregierung auszuschreiben. Die Bestimmungen über die Einberufung zur konstituierenden Sitzung und die Vorsitzführung bei dieser Sitzung enthält die Gemeindewahlordnung.
 
 ## § 92
-<!-- {"label":"§ 92","id":"LBG40004302","since":"2003-08-14"} -->
+<!-- {"label":"§ 92","id":"LBG40015827","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **2. Abschnitt**
 **Schutz der Selbstverwaltung**
 **§ 92**
 **Parteistellung, Verfahren**
 (1) Alle in Handhabung des Aufsichtsrechts des Landes ergehenden Maßnahmen mit Ausnahme jener gegen von der Stadt erlassene Verordnungen sind durch Bescheid zu treffen. Für das Verfahren vor der Aufsichtsbehörde sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 anzuwenden.
-(2) Im aufsichtsbehördlichen Verfahren, ausgenommen in jenem nach § 56 Abs. 4 und § 87, kommt jedenfalls der Stadt, im Verfahren nach den §§ 82 und 89 auch jenen Personen Parteistellung zu, die als Parteien an dem von der Stadt durchgeführten Verwaltungsverfahren beteiligt waren.
+(2) Im aufsichtsbehördlichen Verfahren, ausgenommen in jenem nach § 56 Abs. 4 und § 87, kommt jedenfalls der Stadt, im Verfahren nach § 89 auch jenen Personen Parteistellung zu, die als Parteien an dem von der Stadt durchgeführten Verwaltungsverfahren beteiligt waren.
 (3) Die Stadt ist berechtigt, gegen die Aufsichtsbehörde vor dem Verwaltungsgerichtshof (Art. 131 und 132 B-VG) und vor dem Verfassungsgerichtshof (Art. 144 B-VG) Beschwerde zu führen.
 
 ## § 93
@@ -1045,11 +1045,12 @@ Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so ka
 § 4, § 7 Abs. 1 erster Satz und § 8 Abs. 4 erster Satz ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, ABl. 1996 Nr. L 122/14.
 
 ## § 96
-<!-- {"label":"§ 96","id":"LBG40013328","since":"2012-01-01","amended_by":"LGBl. Nr. 34/2012"} -->
+<!-- {"label":"§ 96","id":"LBG40015828","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 96**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
-Die Änderungen des Inhaltsverzeichnisses, des § 64a, § 66 Abs. 2 und 3, § 71, § 73 Abs. 1 und § 95 in der Fassung des Verfassungsgesetzes LGBl. Nr. 34/2012 treten mit 1. Jänner 2012 in Kraft.
+(1) Die Änderungen des Inhaltsverzeichnisses, des § 64a, § 66 Abs. 2 und 3, § 71, § 73 Abs. 1 und § 95 in der Fassung des Verfassungsgesetzes LGBl. Nr. 34/2012 treten mit 1. Jänner 2012 in Kraft.
+(2) Das Inhaltsverzeichnis, § 56 Abs. 2 bis 4 und § 81 Abs. 4 in der Fassung des Art. 64 (Verfassungsbestimmung) des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 81 Abs. 3, §§ 82 und 89 Abs. 3.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004203","since":"2003-08-14"} -->

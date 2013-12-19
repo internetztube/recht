@@ -172,7 +172,7 @@ Allen Bescheiden nach diesem Gesetz - ausgenommen jenen nach § 10 - kommt insof
 (4) Anzeigen und Anträge nach Abs. 3 sind bei sonstigen Anspruchsverlust innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes bei der Behörde einzubringen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12003835","since":"1990-03-31"} -->
+<!-- {"label":"§ 14","id":"LBG40015319","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 14**
 **Schlußbestimmungen**
@@ -181,3 +181,4 @@ Allen Bescheiden nach diesem Gesetz - ausgenommen jenen nach § 10 - kommt insof
 - 1. das Gesetz vom 18. Oktober 1966, LGBl. Nr. 8/1967 i.d.F. LGBl. Nr. 25/1967, über die Verpflichtung zum Anschluß an öffentliche Kanalisationsanlagen und die Art ihrer Benützung (Bgld. Kanalanschlußgesetz).
 - 2. § 30 der Bgld. Bauordnung, LGBl. Nr. 13/1970.
 (3) Verordnungen auf Grund dieses Gesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie treten jedoch frühestens mit diesem Gesetz in Kraft.
+(4) § 11 Abs. 4 und 5 sowie § 12 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 11 Abs. 3.

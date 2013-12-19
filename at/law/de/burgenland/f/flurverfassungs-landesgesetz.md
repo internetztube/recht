@@ -1090,6 +1090,14 @@ Wirtschaftspläne, die auf Grund des Flurverfassungs-Landesgesetzes, LGBl. Nr. 4
 - d) die Angelegenheiten des § 6 Abs. 2 und die Verwaltung der Gemeindestraßen und -wege, soweit nicht durch eine Verordnung gemäß § 51 Abs. 4 der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965 (des § 46 Abs. 4 des Statutes der Freistädte Eisenstadt und Rust, LGBl. Nr. 38 und 39/1965), die Zuständigkeit der Agrarbehörden begründet wird.
 (5) Ist für die Durchführung eines Zusammenlegungs-, Flurbereinigungs-, Teilungs- oder Regelungsverfahrens die Verhandlung oder Entscheidung der im Abs. 4 lit. c und d erwähnten Angelegenheiten erforderlich, so hat die Agrarbehörde hierüber das Einschreiten der zuständigen Behörden zu veranlassen.
 
+## § 88a
+<!-- {"label":"§ 88a","id":"LBG40015861","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
+
+**Verfahren vor dem Landesverwaltungsgericht**
+**§ 88a**
+(1) In den Angelegenheiten dieses Gesetzes entscheidet das Landesverwaltungsgericht.
+(2) Das Landesverwaltungsgericht hat dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft schriftliche Ausfertigungen der in den Angelegenheiten dieses Gesetzes ergangenen Erkenntnisse zu übermitteln.
+
 ## § 89
 <!-- {"label":"§ 89","id":"LBG12001482","since":"1970-10-22"} -->
 
@@ -1277,3 +1285,10 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 **§ 108**
 (1) Mit dem Inkrafttreten dieses Gesetzes tritt das Gesetz betreffend die Flurverfassung, LGBl. Nr. 4/1951, außer Kraft. Die auf Grund der bisher geltenden Vorschriften in Rechtskraft erwachsenen Entscheidungen der Agrarbehörde bleiben in Kraft und sind dem weiteren Verfahren zugrunde zu legen.
 (2) Die Agrarbehörde hat innerhalb von drei Monaten nach Inkrafttreten dieses Gesetzes für sämtliche Agrargemeinschaften Satzungen zu erlassen.
+
+## § 109
+<!-- {"label":"§ 109","id":"LBG40015862","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
+
+**Inkrafttreten, Außerkrafttreten**
+**§ 109**
+§ 14 Abs. 3, § 16b Abs. 8 bis 10, § 20 Abs. 5, § 26 Abs. 1, § 27b Abs. 1, § 88 Abs. 2 bis 4, §§ 88a, 95 Abs. 3, § 98 Abs. 1 und 2, §§ 99 und 100 Abs. 1, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 30 Abs. 2.

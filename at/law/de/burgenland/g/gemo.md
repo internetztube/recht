@@ -1096,11 +1096,12 @@ Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so ka
 § 12 zweiter Satz, § 15 Abs. 2 erster Satz und § 17 Abs. 4 erster Satz ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, ABl. 1996 Nr. L 122/14.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40013271","since":"2012-01-01","amended_by":"LGBl. Nr. 27/2012"} -->
+<!-- {"label":"§ 99","id":"LBG40015594","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 99**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
-Die Änderungen des Inhaltsverzeichnisses, des § 20 Abs. 1, § 66a, § 68 Abs. 2, 3, 4 und 5, § 72 Abs. 2, § 73, § 75 Abs. 1 und § 97 Abs. 3 und 4 in der Fassung des Verfassungsgesetzes LGBl. Nr. 27/2012 treten mit 1. Jänner 2012 in Kraft.
+(1) Die Änderungen des Inhaltsverzeichnisses, des § 20 Abs. 1, § 66a, § 68 Abs. 2, 3, 4 und 5, § 72 Abs. 2, § 73, § 75 Abs. 1 und § 97 Abs. 3 und 4 in der Fassung des Verfassungsgesetzes LGBl. Nr. 27/2012 treten mit 1. Jänner 2012 in Kraft.
+(2) Das Inhaltsverzeichnis, § 58 Abs. 2 bis 4, § 83 Abs. 3, § 86 Abs. 3 und 5 sowie § 94 Abs. 2 in der Fassung des Art. 24 (Verfassungsbestimmung) des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 83 Abs. 2, §§ 84, 86 Abs. 4 und § 91 Abs. 3.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004097","since":"2003-08-13"} -->
