@@ -70,10 +70,11 @@ language_status: "official"
 (2) Rückzahlungen hat der Rechnungsführer des Gerichtes durchzuführen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40148000","since":"2013-02-16","amended_by":"BGBl. II Nr. 56/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40160021","since":"2013-12-20","amended_by":"BGBl. II Nr. 469/2013"} -->
 
 **Einführungszeitpunkt**
 § 15. (1) Gerichtsgebühren können ab dem 1. Jänner 1990 durch Abbuchung und Einziehung entrichtet werden.
 (2) § 5 in der Fassung der Verordnung BGBl. Nr. 559/1995 tritt mit 1. Oktober 1995 in Kraft.
 (3) § 2 in der Fassung der Verordnung BGBl. II Nr. 162/2000 und die Aufhebung der §§ 9 und 10 treten mit 1. Juni 2000 in Kraft.
 (4) §§ 1 samt Überschrift, 5, 6, 11 bis 13 in der Fassung der Verordnung BGBl. II Nr. 56/2013 und die Aufhebung der §§ 2 bis 4 und 7 treten mit 1. Februar 2013 in Kraft.
+(5) § 13 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 469/2013 tritt mit 1. Jänner 2014 in Kraft, § 1 samt Überschrift in der Fassung dieser Verordnung mit 1. Februar 2014.
