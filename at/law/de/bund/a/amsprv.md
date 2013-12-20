@@ -217,3 +217,10 @@ und örtlich für ganz Wien zuständig.
 <!-- {"label":"§ 15","id":"NOR40152780","since":"2013-06-29","amended_by":"BGBl. II Nr. 188/2013"} -->
 
 § 15. § 3 Z 6 lit. d, i, j und k in der Fassung der Verordnung BGBl. II Nr. 188/2013 tritt mit 1. Juli 2013 in Kraft.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40160175","since":"2013-12-20","amended_by":"BGBl. II Nr. 464/2013"} -->
+
+§ 16. (1) § 1, § 3 Z 3 lit. a, f und t sowie Z 6 lit. k und § 4 Abs. 2 Z 5a sowie Z 6 in der Fassung der Verordnung BGBl. II Nr. 464/2013 treten mit 1. Jänner 2014 in Kraft.
+(2) § 4 Abs. 3 und Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 464/2013 treten mit 1. April 2014 in Kraft.
+(3) § 3 Z 3 lit. r sowie Z 6 lit. c, e, q und s in der Fassung der Verordnung BGBl. II Nr. 464/2013 treten mit 1. Juli 2014 in Kraft.
