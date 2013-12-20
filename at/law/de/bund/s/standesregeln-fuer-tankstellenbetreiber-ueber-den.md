@@ -26,6 +26,6 @@ language_status: "official"
 keine Preisänderungen zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40125397","since":"2011-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40160044","since":"2013-12-20","amended_by":"BGBl. II Nr. 471/2013"} -->
 
-§ 2. Diese Verordnung tritt mit dem 1. Jänner 2011 in Kraft und tritt mit 31. Dezember 2013 außer Kraft.
+§ 2. Diese Verordnung tritt mit dem 1. Jänner 2011 in Kraft und tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
