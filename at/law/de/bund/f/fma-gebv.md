@@ -43,7 +43,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40154432","since":"2013-07-31","amended_by":"BGBl. II Nr. 225/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40160303","since":"2013-12-21","amended_by":"BGBl. II Nr. 486/2013"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. Juli 2004 in Kraft. Sie ist auf zum Zeitpunkt ihres In-Kraft-Tretens anhängige Verwaltungsverfahren nicht anzuwenden.
 (2) Z 9, Z 51a, Z 52, Z 52a sowie die Z 73 bis 76 im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 234/2005 treten mit 10. August 2005 in Kraft.
@@ -54,6 +54,7 @@ language_status: "official"
 (7) Z 17 bis 19a samt Überschrift in Teil 2 Abschnitt 2 in der Fassung der Verordnung BGBl. II Nr. 125/2012 treten mit 15. April 2012 in Kraft.
 (8) Teil 2 Abschnitt 2 Z 9y, Z 9z und Z 10a in der Fassung der Verordnung BGBl. II Nr. 211/2012 treten mit 30. Juni 2012 in Kraft. Teil 2 Abschnitt 2 Z 73 bis 75 in der Fassung der Verordnung BGBl. II Nr. 211/2012 treten mit 1. September 2012 in Kraft.
 (9) Teil 2 Abschnitt 2 Z 21 bis 23, Z 25, Z 30a bis 30c, Z 31b, Z 32f, Z 32g, Z 33l bis 33v und Z 64 in der Fassung der Verordnung BGBl. II Nr. 225/2013 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Teil 2 Abschnitt 2 Z 14 bis 16 im treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(10) Teil 2 Abschnitt 2 in der Fassung der Verordnung BGBl. II Nr. 486/2013 tritt am 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40154429","since":"2013-07-31","amended_by":"BGBl. II Nr. 225/2013"} -->
