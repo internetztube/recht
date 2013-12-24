@@ -223,7 +223,7 @@ language_status: "official"
 § 20. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40148625","since":"2013-03-05","amended_by":"BGBl. II Nr. 68/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40160294","since":"2013-12-24","amended_by":"BGBl. II Nr. 497/2013"} -->
 
 **Schlussbestimmung**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -237,6 +237,7 @@ außer Kraft.
 (5) § 1 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 497/2009 ist im Hinblick auf die Verlängerung von Visa ab dem 5. April 2010 anzuwenden.
 (6) Die §§ 4 bis 7 samt Überschriften, 8 und 9, 10 samt Überschrift, 11, 12 und 13 samt Überschriften, 14 bis 21 sowie die Anlage A in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 204/2011, treten mit 1. Juli 2011 in Kraft.
 (7) § 8 Abs. 1a in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 68/2013, tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
+(8) Die §§ 3, 6 Abs. 2 und 3, 7a samt Überschrift, 8, 9 Abs. 1, 9a samt Überschrift, 10 Abs. 2, 12 Abs. 1, 14, 16 und 19 Abs. 1 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 497/2013, tritt mit 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129669","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
