@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40125748","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40160460","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
@@ -28,7 +28,7 @@ language_status: "official"
 - 5. auf die in Berufsausbildung stehenden Ärzte (§§ 7 und 8 des Ärztegesetzes 1998, BGBl. I Nr. 169);
 - 6. auf Schulärzte und Theaterärzte;
 - 7. auf das Küchenpersonal an den Bundeserziehungsanstalten, Bundeskonvikten und Bundesschullandheimen, wenn für dieses Personal der Kollektivvertrag für das Hotel- und Gastgewerbe in Betracht kommt;
-- 8. auf die Angestellten der betriebsähnlichen Verwaltung der Heeres- Land- und Forstwirtschaftsverwaltung Allentsteig;
+- 8. (Anm.: aufgehoben durch BGBl. I Nr. 210/2013)
 - 9. auf Partieführer in der Wildbach- und Lawinenverbauung;
 - 10. auf Lehrlinge;
 - 11. auf Personen, die ausschließlich für eine Tätigkeit im Ausland aufgenommen werden und den Mittelpunkt ihrer Lebensinteressen im Ausland haben; mit diesen Personen sind Dienstverträge nach dem für den Dienstort maßgebenden ausländischen Recht abzuschließen;
@@ -181,10 +181,10 @@ Z 6 ist auf jene Dienststellen im Bereich des Bundesministeriums für Landesvert
 (3) Hält der Vertragsbedienstete eine Weisung eines Vorgesetzten aus einem anderen Grund für rechtswidrig, hat er, wenn es sich nicht wegen Gefahr im Verzug um eine unaufschiebbare Maßnahme handelt, vor Befolgung der Weisung seine Bedenken dem Vorgesetzten mitzuteilen. Der Vorgesetzte hat eine solche Weisung schriftlich zu erteilen, widrigenfalls sie als zurückgezogen gilt.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40093675","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 5b","id":"NOR40160462","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Dienstpflichten des Vorgesetzten und des Dienststellenleiters**
-§ 5b. (1) Der Vorgesetzte hat darauf zu achten, daß seine Mitarbeiter ihre dienstlichen Aufgaben gesetzmäßig und in zweckmäßiger, wirtschaftlicher und sparsamer Weise erfüllen. Er hat seine Mitarbeiter dabei anzuleiten, ihnen erforderlichenfalls Weisungen zu erteilen, aufgetretene Fehler und Mißstände abzustellen und für die Einhaltung der Dienstzeit zu sorgen. Er hat das dienstliche Fortkommen seiner Mitarbeiter nach Maßgabe ihrer Leistungen zu fördern und ihre Verwendung so zu lenken, daß sie ihren Fähigkeiten weitgehend entspricht.
+§ 5b. (1) Der Vorgesetzte hat darauf zu achten, daß seine Mitarbeiter ihre dienstlichen Aufgaben gesetzmäßig und in zweckmäßiger, wirtschaftlicher und sparsamer Weise erfüllen. Er hat seine Mitarbeiter dabei anzuleiten, ihnen erforderlichenfalls Weisungen zu erteilen, aufgetretene Fehler und Mißstände abzustellen und für die Einhaltung der Dienstzeit zu sorgen. Er hat das dienstliche Fortkommen seiner Mitarbeiter nach Maßgabe ihrer Leistungen zu fördern und ihre Verwendung so zu lenken, daß sie ihren Fähigkeiten weitgehend entspricht. Weiters hat sie oder er darauf hinzuwirken, dass ihre oder seine Mitarbeiterinnen und Mitarbeiter den Erholungsurlaub in Anspruch nehmen können und auch in Anspruch nehmen.
 (2) Der Leiter einer Dienststelle oder eines Dienststellenteiles hat außerdem für ein geordnetes Zusammenwirken der einzelnen ihm unterstehenden Organisationseinheiten zum Zwecke der Sicherstellung einer gesetzmäßigen Vollziehung sowie einer zweckmäßigen, wirtschaftlichen und sparsamen Geschäftsgebarung zu sorgen.
 (3) Wird dem Leiter einer Dienststelle in Ausübung seines Dienstes der begründete Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung bekannt, die den Wirkungsbereich der von ihm geleiteten Dienststelle betrifft, hat er dies unverzüglich der zur Anzeige berufenen Stelle zu melden oder, wenn er selbst hiezu berufen ist, die Anzeige zu erstatten. Die Anzeigepflicht richtet sich nach § 78 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631.
 (4) Keine Pflicht zur Meldung nach Abs. 3 besteht,
@@ -1161,7 +1161,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40134022","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 36a","id":"NOR40160468","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Abschnitt Ia**
 **Verwaltungspraktikum**
@@ -1174,7 +1174,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 - 5. Lehrabschluss nach dem Berufsausbildungsgesetz oder
 - 6. beendete Schulpflicht.
 (2) Das Verwaltungspraktikum umfasst eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung sowie die praktische Erprobung auf einem Arbeitsplatz. Das Verwaltungspraktikum endet spätestens nach einer Gesamtdauer von zwölf Monaten.
-(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50d BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
+(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50e BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
 
 ## § 36b
 <!-- {"label":"§ 36b","id":"NOR40206105","since":"2012-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -2940,7 +2940,7 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 § 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1 bis 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40145437","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 78a","id":"NOR40160472","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Pensionskassenvorsorge**
 § 78a. (1) Der Bund hat allen
@@ -2961,18 +2961,18 @@ eine Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes (BP
 - 2. an die Stelle der in Abs. 3 angeführten Organe des Bundes das jeweils in Betracht kommende Organ des Landes tritt, und
 - 3. die Regelungen des Kollektivvertrages des Bundes über die Einbeziehung von Vertragsbediensteten in die Pensionskasse, über das Beitragsrecht und über das Leistungsrecht auch für das Rechtsverhältnis zwischen Land und Landesvertragslehrern unmittelbar anwendbar sind,
 - 4. das ArbVG und das BPG für die Rechtsverhältnisse der Landesvertragslehrer gelten, soweit dies für die Regelung der Pensionskassenvorsorge erforderlich ist.
-(6) Das jeweilige Land kann seine Verpflichtung nach Abs. 4 auch auf folgende Weise erfüllen:
+(6) Das jeweilige Land kann seine Verpflichtung nach Abs. 5 auch auf folgende Weise erfüllen:
 - 1. Der Kollektivvertrag des Bundes hat Anpassungsbestimmungen für die Landesvertragslehrer vorzusehen. Der Pensionskassenvertrag des Bundes hat ein Angebot der Bundespensionskasse an die Länder zum Abschluss eines Pensionskassenvertrages für die Landesvertragslehrer auf Grundlage des genannten Kollektivvertrages und seines im Verhältnis zum Bund geltenden Vertragsinhaltes vorzusehen, sowie dabei Anpassungsbestimmungen für die Landesvertragslehrer vorzusehen.
 - 2. Ein Land kann durch Verordnung den Kollektivvertrag des Bundes auch bezüglich der noch nicht geltenden Bestimmungen auf die jeweiligen Landesvertragslehrer für anwendbar erklären. In diesem Fall hat das Land das in Z 1 angeführte Angebot eines Pensionskassenvertrages mit der Bundespensionskasse anzunehmen. Das Land hat die Erlassung der Verordnung sowie eine allfällige Aufhebung dem Bundeskanzler schriftlich mitzuteilen. Die Verordnung kann im Jahr 2009 rückwirkend erlassen werden, frühestens jedoch ab 1. Jänner 2009.
 - 3. Hat ein Land eine Verordnung gemäß Z 2 erlassen, so gilt der Kollektivvertrag des Bundes mit seinem gesamten Inhalt für das betreffende Land und dessen Landesvertragslehrer in seiner jeweils geltenden Fassung. Änderungen im Pensionskassenvertrag des Bundes sind, soweit sie auch Länder betreffen, die eine Verordnung nach Z 2 erlassen haben, für den Pensionskassenvertrag zwischen dem jeweiligen Land und der Bundespensionskasse wirksam.
 - 4. Eine Kündigung des Pensionskassenvertrages des jeweiligen Landes mit der Bundespensionskasse durch das Land wird erst wirksam, wenn die gemäß Z 2 erlassene jeweilige Verordnung außer Kraft getreten ist.
 - 5. Ein Land kann eine gemäß Z 2 erlassene Verordnung aufheben,
-  - a) wenn der Kollektivvertrag des Bundes geändert wird, es sei denn der neue Regelungsinhalt wäre für das Land – aufgrund des Abs. 4 oder eines anderen Bundesgesetzes – auch dann verbindlich, wenn es die Verordnung gemäß Z 2 nicht erlassen hätte oder
+  - a) wenn der Kollektivvertrag des Bundes geändert wird, es sei denn der neue Regelungsinhalt wäre für das Land – aufgrund des Abs. 5 oder eines anderen Bundesgesetzes – auch dann verbindlich, wenn es die Verordnung gemäß Z 2 nicht erlassen hätte oder
   - b) bei Änderungen des Pensionskassenvertrages des Bundes, die nach Z 3 den Pensionskassenvertrag des Landes ändern oder
   - c) wenn ihm die Fortführung des Pensionskassenvertrages wegen Vertragsverletzung der Bundespensionskasse aus wichtigen Gründen unzumutbar ist.
 Die Aufhebung der Verordnung kann in den Fällen der lit. a und lit. b nur erfolgen, wenn das jeweilige Land die Absicht dazu innerhalb von drei Monaten ab Wirksamwerden der Änderung der zuständigen Gewerkschaft und der Bundespensionskasse schriftlich mitgeteilt hat.
-- 6. Hat ein Land eine gemäß Z 2 erlassene Verordnung aufgehoben, so gilt, falls nicht Abs. 4b anzuwenden ist, folgendes: Der Kollektivvertrag des Bundes wirkt, soweit er nicht bereits nach Abs. 4 unmittelbar anwendbar ist, im Sinne des § 13 ArbVG nach, bis das Land einen Kollektivvertrag abschließt, um die Verpflichtung nach Abs. 4 zu erfüllen, oder Einzelvereinbarungen mit den betroffenen Landesvertragslehrern trifft. Der vom Land geschlossene Kollektivvertrag tritt an die Stelle des bis dahin anwendbaren Kollektivvertrages; § 3 Abs. 1b und 1c BPG sind nicht anzuwenden.
-(7) Fällt die bundesgesetzliche Verpflichtung der Länder zur Pensionskassenvorsorge für die Landesvertragslehrer weg, so hat das jeweilige Land den für diese Vorsorge geschlossenen Kollektivvertrag zu kündigen oder die nach Abs. 4a Z 2 erlassene Verordnung aufzuheben sowie den Pensionskassenvertrag zu kündigen. Die Rechte der anwartschafts- oder leistungsberechtigten Landesvertragslehrer richten sich in diesen Fällen nach § 6 Abs. 2 und 3 BPG.
+- 6. Hat ein Land eine gemäß Z 2 erlassene Verordnung aufgehoben, so gilt, falls nicht Abs. 7 anzuwenden ist, folgendes: Der Kollektivvertrag des Bundes wirkt, soweit er nicht bereits nach Abs. 5 unmittelbar anwendbar ist, im Sinne des § 13 ArbVG nach, bis das Land einen Kollektivvertrag abschließt, um die Verpflichtung nach Abs. 5 zu erfüllen, oder Einzelvereinbarungen mit den betroffenen Landesvertragslehrern trifft. Der vom Land geschlossene Kollektivvertrag tritt an die Stelle des bis dahin anwendbaren Kollektivvertrages; § 3 Abs. 1b und 1c BPG sind nicht anzuwenden.
+(7) Fällt die bundesgesetzliche Verpflichtung der Länder zur Pensionskassenvorsorge für die Landesvertragslehrer weg, so hat das jeweilige Land den für diese Vorsorge geschlossenen Kollektivvertrag zu kündigen oder die nach Abs. 6 Z 2 erlassene Verordnung aufzuheben sowie den Pensionskassenvertrag zu kündigen. Die Rechte der anwartschafts- oder leistungsberechtigten Landesvertragslehrer richten sich in diesen Fällen nach § 6 Abs. 2 und 3 BPG.
 (8) Pensionskassenregelungen auf Grundlage von § 1 Abs. 3 Z 2 und 3 des Bundesgesetzes über die Gründung einer Bundespensionskasse AG, BGBl. I Nr. 127/1999, können in Kollektivverträgen vereinbart werden, die auf Arbeitnehmerseite vom Österreichischen Gewerkschaftsbund – Gewerkschaft Öffentlicher Dienst abzuschließen sind. Diese Kollektivverträge sind Kollektivverträge gemäß § 3 Abs. 1a des Betriebspensionsgesetzes (BPG), BGBl. Nr. 282/1990. Die Bestimmungen des 1. Hauptstücks des I. Teils des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, finden auf diese Kollektivverträge Anwendung. Der Bund hat diese Kollektivverträge und ihre Änderungen auf geeignete Art kundzumachen.
 (9) Ein vom Bund mitgegründeter Verein mit dem Vereinszweck der Regelung der betrieblichen Pensionsvorsorge im Sinne des Abs. 8 ist für die ihm angehörenden Gesellschaften, Stiftungen, Anstalten oder Fonds auf Arbeitgeberseite kollektivvertragsfähig im Sinne des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974. Die Kollektivvertragsfähigkeit beschränkt sich auf den Abschluss von Kollektivverträgen im Sinne des Abs. 8. Bei Auflösung des Vereins erlöschen die von ihm abgeschlossenen Kollektivverträge mit dem Tage der Eintragung seiner Auflösung im Vereinsregister gemäß § 27 des Bundesgesetzes über Vereine (Vereinsgesetz 2002), BGBl. I Nr. 66/2002.
 
@@ -3200,15 +3200,15 @@ innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein �
 § 85. Vertragsbediensteten, die nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 131 des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 131 des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40103779","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 86","id":"NOR40160474","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Vergütung im militärluftfahrttechnischen Dienst**
 § 86. (1) Vertragsbediensteten der Entlohnungsschemata I und II gebührt eine monatliche Vergütung, wenn sie
-- 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 1968, BGBl. Nr. 395, berechtigt sind und
+- 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 2012, BGBl. II Nr. 401/2012, berechtigt sind und
 - 2. diese Tätigkeiten auf einem Arbeitsplatz des militärluftfahrttechnischen Dienstes auch tatsächlich ausüben.
 (2) Auf die Höhe der Vergütung ist § 40b Abs. 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß an die Stelle
-- 1. des Ausdrucks „(Verwendungsgruppen A 2)” der Ausdruck „(Entlohnungsgruppe b)” und
-- 2. des Ausdrucks „(Verwendungsgruppen A 1)” der Ausdruck „(Entlohnungsgruppe a)”
+- 1. des Ausdrucks „(Verwendungsgruppen A 2)“ der Ausdruck „(Entlohnungsgruppe b)“ und
+- 2. des Ausdrucks „(Verwendungsgruppen A 1)“ der Ausdruck „(Entlohnungsgruppe a)“
 treten.
 (2a) Abweichend von Abs. 2 ist für Vertragsbedienstete, die gemäß § 61 Abs. 15 WG 2001 zu einer Unteroffiziersfunktion herangezogen werden, auf die Höhe der Vergütung § 101 Abs. 2 des Gehaltsgesetzes 1956 anzuwenden.
 (3) Ist der Vertragsbedienstete länger als einen Monat vom Dienst abwesend, ruht die Vergütung vom Beginn des letzten Tages dieser Frist an bis zum Ablauf des letzten Tages der Abwesenheit vom Dienst. Zeiträume
@@ -3502,7 +3502,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40145434","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 100","id":"NOR40160588","since":"2013-12-28","amended_by":"BGBl. I Nr. 211/2013"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
