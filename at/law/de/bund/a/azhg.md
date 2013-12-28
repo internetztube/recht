@@ -386,7 +386,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 § 31. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40146766","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 32","id":"NOR40160149","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Inkrafttreten**
 § 32. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
@@ -397,7 +397,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 (6) Der Titel, die Überschriften vor § 1, die §§ 16 bis 24 samt Überschriften, die §§ 25 bis 29 sowie die Überschrift des 3. Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten mit 1. Juli 2002 in Kraft.
 (7) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
 - 1. § 11 mit 1. Mai 2003,
-- 2. die §§ 15a und 25 bis 26, 27 Abs. 1 bis 3 und 5, 28 bis 30 samt Überschriften, die Überschrift des 4. Teiles und die Paragraphenbezeichnung “31” bis “35” mit 1. Dezember 2003,
+- 2. die §§ 15a und 25 bis 26, 27 Abs. 1 bis 3 und 5, 28 bis 30 samt Überschriften, die Überschrift des 4. Teiles und die Paragraphenbezeichnung „31“ bis „35“ mit 1. Dezember 2003,
 - 3. die §§ 1 Abs. 1 Z 3, 1 Abs. 6 Z 2 mit 1. Jänner 2004,
 - 4. die §§ 12 Abs. 4, 13, 27 Abs. 4 und 28 Abs. 3 mit 1. Jänner 2005.
 (8) § 16 Abs. 3 und § 27 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit 1. Jänner 2005 in Kraft.
@@ -409,6 +409,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 - 2. § 1 Abs. 6 Z 1, § 12 Abs. 5 und § 28 Abs. 2 mit 1. Jänner 2010.
 (13) § 1 Abs. 1 Z 2, § 1 Abs. 6 Z 2, § 4 Z 3, § 7 samt Überschrift, § 8, § 9, § 10 Z 4 und 5, § 12 Abs. 5, § 16 Abs. 4, § 28 Abs. 1 Z 1, § 29 Abs. 5 und § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten mit XX.XX.XXXX in Kraft.
 (14) § 16 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag in Kraft.
+(15) §§ 15a und 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40049144","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
