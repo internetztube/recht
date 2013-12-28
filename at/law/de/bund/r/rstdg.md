@@ -2634,7 +2634,7 @@ Es beträgt:
 (4) Die Richterin oder der Richter hat ihrer oder seiner Dienststelle ihren oder seinen jeweiligen Wohnsitz bekannt zu geben. Falls sich die Richterin oder der Richter länger als drei Tage außerhalb ihres oder seines Wohnsitzes aufhält, hat sie oder er ihrer oder seiner Dienststelle nach Möglichkeit die Anschrift bekannt zu geben, unter der ihr oder ihm eine amtliche Verständigung zukommen kann.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40145687","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 212","id":"NOR40159759","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **6. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2778,6 +2778,12 @@ anzuwenden und
 - 2. § 30 Abs. 3 und § 178 Abs. 3 mit 1. April 2013,
 - 3. § 84, § 85 Abs. 3, § 86 Abs. 1, § 100 Abs. 1 Z 5, die Überschrift des 5. Teils, § 207 Abs. 1, § 208, § 209, § 210 Abs. 1 bis 4, § 211 und § 212a samt Überschrift und § 213 Abs. 2, sowie der Entfall des Art. III Abs. 3 mit 1. Jänner 2014,
 - 4. § 112 Abs. 5 und § 133a mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 120/2012 folgenden Tag.
+(61) In der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten in Kraft:
+- 1. § 166e Abs. 1 mit 2. August 2004,
+- 2. § 100 Abs. 1 Z 3a und § 166b Abs. 4 mit 1. Jänner 2013,
+- 3. Artikel IIa Abs. 2, Art. III Abs. 2, Art. IV Abs. 4, § 63 Abs. 3, § 64b Abs. 3, § 65a Abs. 1, § 72 Abs. 3, § 75b Abs. 1, 1a, 2 und 3, § 75e Abs. 1, § 76a samt Überschrift, § 76b Abs. 1 Z 1, § 76c Abs. 1, § 76d Abs. 1 Z 1, § 76e samt Überschrift, §§ 76f bis 76h, § 77 Abs. 7, § 94 Abs. 1, § 100a samt Überschrift, § 152 lit. a, § 166k samt Überschrift, § 206, § 207 Abs. 3 erster Satz, § 208 Abs. 1, § 210 Abs. 1und § 212a Abs. 4 mit 1. Jänner 2014,
+- 4. § 208 Abs. 1 und § 210 Abs. 1 mit 1. Februar 2014.
+§ 76b Abs. 2 tritt mit 1. Jänner 2014 außer Kraft.
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR40134126","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
