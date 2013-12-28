@@ -92,7 +92,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 5. Mit dem Inkrafttreten dieses Bundesgesetzes ist auf die nach § 1 Abs. 1 unter dieses Bundesgesetz fallenden Personen das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, nicht mehr anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40147270","since":"2013-01-12","amended_by":"BGBl. I Nr. 24/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40160184","since":"2013-12-28","amended_by":"BGBl. I Nr. 24/2013"} -->
 
 § 6. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -110,6 +110,13 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 (12) § 2 Abs. 2 lit. h und n bis q sowie § 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten mit 1. September 2006 in Kraft.
 (13) § 2 Abs. 2 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2011 tritt mit 1. September 2011 in Kraft.
 (14) Der Titel, § 1 und § 2 Abs. 2 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2013 treten mit 1. September 2012 in Kraft.
+(Anm.: Gemäß Artikel 5 Z 3 der Novelle BGBl. I Nr. 211/2013 erhält § 6 ab 1.9.2015 die Bezeichnung § 32.
+Artikel 5 Z 14 der Novelle BGBl. I Nr. 211/2013 lautet:
+„Dem § 32 (neu) wird folgender Abs. 15 angefügt:
+„(15) In der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 treten in Kraft:
+- 1. der Gesetzestitel, § 1, der 2. Abschnitt (ausgenommen § 5, § 6, § 19 Abs. 1 Z 1 und Abs. 8), die Neubezeichnung der bisherigen §§ 2 bis 7, die Überschrift zu § 26, § 26 Abs. 1a, § 26 Abs. 2 lit. a, c, d, e, f, j, l, p, § 27 Abs. 1 und die Anlage zu § 8 mit 1. September 2015,
+- 2. § 5, § 6, § 19 Abs. 1 Z 1 und Abs. 8 mit 1. September 2019.
+Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältnis als Landesvertragslehrperson aufgenommen werden, haben, wenn ihr Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist, das Recht auf Festlegung im Sinne des § 2 Abs. 2 erster Satz; diese Festlegung wird mit 1. September 2015 wirksam. Die Nichterfüllung der Voraussetzungen gemäß § 3 Abs. 2 Z 2 steht bis zum Ablauf des 31. August 2029 einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, das Masterstudium innerhalb von fünf Jahren berufsbegleitend zu absolvieren.“.“)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40115605","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
