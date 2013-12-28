@@ -1257,12 +1257,12 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 2. für Dienststellen (Dienststellenteile) mit einem geringen Gefährdungspotential mit 30. Juni 2001.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12117128","since":"1999-06-01"} -->
+<!-- {"label":"§ 94","id":"NOR40160244","since":"2013-12-28"} -->
 
 **Beschäftigungsverbote und -beschränkungen für weibliche Bedienstete**
 § 94. (1) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Beschäftigungsverbote und -beschränkungen gelten die §§ 2 bis 7 der Verordnung über Beschäftigungsverbote und -beschränkungen für weibliche Arbeitnehmer, BGBl. Nr. 696/1976, nach Maßgabe der folgenden Bestimmungen als Bundesgesetz.
 (2) Die in Abs. 1 angeführten Bestimmungen gelten für die unter den Geltungsbereich dieses Bundesgesetzes fallende Beschäftigung von weiblichen Bediensteten, ausgenommen die Beschäftigung von Jugendlichen im Sinne des Bundesgesetzes über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599, und die Beschäftigung von Bediensteten, auf die das Mutterschutzgesetz 1979, BGBl. Nr. 221, anzuwenden ist.
-(3) § 3 der Verordnung BGBl. Nr. 696/1976 gilt mit der Maßgabe, daß der Verweis auf besondere ärztliche Untersuchungen gemäß der Verordnung BGBl. Nr. 39/1974 durch einen Verweis auf Eignungsuntersuchungen und Folgeuntersuchungen nach der Verordnung über die gesundheitliche Eignung von Bediensteten für bestimmte Tätigkeiten, BGBl. Nr. 2/1985 bzw. nach diesem Bundesgesetz ersetzt wird, sobald eine Verordnung gemäß § 59 Z 1 in Kraft tritt.
+(3) § 3 der Verordnung des Bundesministers für soziale Verwaltung vom 29. November 1976 über Beschäftigungsverbote und -beschränkungen für weibliche Arbeitnehmer, BGBl. Nr. 696/1976, gilt mit der Maßgabe, dass der Verweis auf besondere ärztliche Untersuchungen gemäß der Verordnung des Bundesministers für soziale Verwaltung vom 14. Dezember 1973 über die gesundheitliche Eignung von Arbeitnehmern für bestimmte Tätigkeiten, BGBl. Nr. 39/1974, durch einen Verweis auf Eignungsuntersuchungen und Folgeuntersuchungen nach der Verordnung der Bundesregierung über die Gesundheitsüberwachung am Arbeitsplatz – B-VGÜ, BGBl. II Nr. 15/2000, ersetzt wird.
 (4) § 7 der Verordnung BGBl. Nr. 696/1976 gilt mit der Maßgabe, daß an die Stelle eines Bescheides des Arbeitsinspektorates die Entscheidung der vorgesetzten Dienststelle (Zentralstelle) nach Einholung einer Stellungnahme des zuständigen Arbeitsinspektorates oder auf dessen Anregung tritt.
 
 ## § 95
@@ -1281,7 +1281,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 131/2003)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40048814","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 98","id":"NOR40160245","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Arbeitsmittel**
 § 98. (1) § 36 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die eine Liste der gefährlichen Arbeitsmittel festlegt, in Kraft.
@@ -1291,16 +1291,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
 (6) § 37 Abs. 1 bis 5 tritt mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Prüfung von Arbeitsmitteln in Kraft.
 (7) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über Einbau, Wartung, Inbetriebnahme und Prüfung von Aufzügen in Dienststellen des Bundes gelten der § 2 Abs. 1 und 2, der III. Abschnitt und die §§ 27 und 28 der Aufzüge-Sicherheitsverordnung 1996 - ASV 1996, BGBl. Nr. 780, als Bundesgesetz.
-(8) Soweit die in Abs. 2 bis 5 angeführten Bestimmungen Vorschriften über die Konstruktion, den Bau und weitere Schutzmaßnahmen einschließlich der Mitlieferung von Beschreibungen und von Bedienungs- und Wartungsanleitungen enthalten, sind sie nicht anzuwenden auf Arbeitsmittel, für die die nachstehenden Vorschriften gelten. Diese Arbeitsmittel dürfen nur benutzt werden, wenn sie den Sicherheits- und Gesundheitsanforderungen der jeweils für sie geltenden nachstehend angeführten Rechtsvorschriften entsprechen. Die Verpflichtung des Dienstgebers zum Aushang von mitgelieferten Bedienungs- und Wartungsanleitungen wird hiedurch nicht berührt. Dies gilt für folgende Vorschriften:
-- 1. der II. Abschnitt der Aufzüge-Sicherheitsverordnung (ASV), BGBl. Nr. 4/1994, über das Inverkehrbringen und Ausstellen, oder der II. Abschnitt der Aufzüge-Sicherheitsverordnung 1996 - ASV 1996, BGBl. Nr. 780, über das Inverkehrbringen und Ausstellen,
-- 2. die Niederspannungsgeräte-Verordnung 1993 - NspGV 1993, BGBl. Nr. 44/1994,
-- 3. die Maschinen-Sicherheitsverordnung - MSV, BGBl. Nr. 306/1994,
-- 4. die Flurförderzeuge-Sicherheitsverordnung - FSV, BGBl. Nr. 307/1994,
-- 5. die Schutzaufbauten-Sicherheitsverordnung - SSV, BGBl. Nr. 308/1994,
-- 6. die Einfache Druckbehälter-Verordnung, BGBl. Nr. 388/1994,
-- 7. die Gasgeräte-Sicherheitsverordnung - GSV, BGBl. Nr. 430/1994,
-- 8. die Niederspannungsgeräte-Verordnung 1995 - NspGV 1995, BGBl. Nr. 51,
-- 9. die Verordnung über die Aufstellung und den Betrieb von Dampfkesseln - ABV, BGBl. Nr. 353/1995.
+(8) (Anm.: aufgehoben durch BGBl. I Nr. 210/2013)
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40048815","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
@@ -1340,14 +1331,14 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (6) Die vom Bundesminister für Verkehr, Innovation und Technologie gemäß § 63 Abs. 1 Z 3 dieses Bundesgesetzes vor dem 1. Juli 2012 erteilten Ermächtigungen zur Ausstellung von Zeugnissen zum Nachweis der Fachkenntnisse bleiben bis zu einem allfälligen Widerruf gemäß § 14 Abs. 4 der Fachkenntnisnachweis-Verordnung – FKV, BGBl. II Nr. 13/2007, durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz unberührt.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40089115","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 102","id":"NOR40160248","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Bestellung von Sicherheitsfachkräften und Arbeitsmedizinern sowie Einrichtung der Arbeitsschutzausschüsse**
 § 102. (1) Bedienstete, die vor dem 1. Juni 1999 nachweislich als Sicherheitstechniker in einer Dienststelle des Bundes bestellt wurden und seither ununterbrochen als Sicherheitstechniker tätig waren, oder vor dem 1. Juni 1999 nachweislich mindestens drei Jahre als Sicherheitstechniker in einer Dienststelle des Bundes bestellt waren und einen Lehrgang für Sicherheitstechniker in der Dauer von mindestens zwei Wochen absolviert haben, dürfen ohne den gemäß § 73 Abs. 2 erforderlichen Nachweis der Fachkenntnisse als Sicherheitsfachkraft an Dienststellen des Bundes bestellt werden, wenn folgende Voraussetzungen vorliegen:
-- 1. Im Zeitpunkt der erstmaligen Beschäftigung als Sicherheitstechniker mußten diese Bediensteten zumindest jene Fachkenntnisse besitzen, die jenen entsprachen, die nach den hiefür zu diesem Zeitpunkt geltenden Rechtsvorschriften für die Verleihung der Standesbezeichnung “Ingenieur” Voraussetzung waren.
+- 1. Im Zeitpunkt der erstmaligen Beschäftigung als Sicherheitstechniker mußten diese Bediensteten zumindest jene Fachkenntnisse besitzen, die jenen entsprachen, die nach den hiefür zu diesem Zeitpunkt geltenden Rechtsvorschriften für die Verleihung der Standesbezeichnung „Ingenieur“ Voraussetzung waren.
 - 2. Ferner müssen diese Bediensteten das für ihre Tätigkeit notwendige Wissen auf dem Gebiet der Sicherheitstechnik sowie entsprechende Erfahrungen in Betrieben oder Bundesdienststellen und Kenntnisse über die Bundesbedienstetenschutzvorschriften besitzen.
 (2) Der Dienstgeber kann Bedienstete, die ein Drittel der Fachausbildung als Sicherheitsfachkraft absolviert haben, für einen Zeitraum von höchstens zwei Jahren als Sicherheitsfachkräfte bestellen, wenn sie seit mindestens drei Jahren in einer Dienststelle des Bundes beschäftigt sind.
-(3) Die Verordnung der Bundesregierung über die Zuordnung von Dienststellen und Dienststellenteilen zu Gefahrenklassen (Gefahrenklassenverordnung), BGBl. Nr. 637/1995, gilt als Verordnung zu § 85 dieses Bundesgesetzes, mit der Maßgabe, daß anstelle der Worte “höheres Gefährdungspotential” die Worte “hohes Gefährdungspotential” treten.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 210/2013)
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12117137","since":"1999-06-01"} -->
@@ -1359,13 +1350,13 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 2. die Verordnung der Bundesregierung über die gesundheitliche Eignung von Bediensteten für bestimmte Tätigkeiten, BGBl. Nr. 2/1985.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40048820","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 104","id":"NOR40160249","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Gemeinsame Bestimmungen zu den §§ 93 bis 103**
-§ 104. (1) Soweit Bestimmungen der Allgemeinen Dienstnehmerschutzverordnung (ADSV) oder der Allgemeinen Arbeitnehmerschutzverordnung (AAV) auf Grund dieses Bundesgesetzes anzuwenden sind, gilt die Maßgabe, daß
-- 1. die in diesen Bestimmungen der jeweils “zuständigen Behörde” übertragenen Aufgaben der “Leiter der Zentralstelle” auszuüben hat,
-- 2. an die Stelle der Begriffe “Betrieb” oder “Unternehmen”, soweit diese im Sinne von Organisationseinheit verwendet werden, der Begriff “Dienststelle” tritt und
-- 3. an die Stelle der Begriffe “Dienstnehmer”, “Arbeitszeit” und “Arbeit” die Begriffe “Bedienstete(r)”, “Dienstzeit” und “Dienst” treten.
+§ 104. (1) Soweit Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) auf Grund dieses Bundesgesetzes anzuwenden sind, gilt die Maßgabe, daß
+- 1. die in diesen Bestimmungen der jeweils „zuständigen Behörde“ übertragenen Aufgaben der „Leiter der Zentralstelle“ auszuüben hat,
+- 2. an die Stelle der Begriffe „Betrieb“ oder „Unternehmen“, soweit diese im Sinne von Organisationseinheit verwendet werden, der Begriff „Dienststelle“ tritt und
+- 3. an die Stelle der Begriffe „Dienstnehmer“, „Arbeitszeit“ und „Arbeit“ die Begriffe „Bedienstete(r)“, „Dienstzeit“ und „Dienst“ treten.
 (2) Der zuständige Leiter der Zentralstelle kann im Einzelfall nach Einholung einer Stellungnahme des örtlich zuständigen Arbeitsinspektorates Ausnahmen von den gemäß den §§ 95 bis 99 und 101 geltenden Bestimmungen zulassen, wenn
 - 1. diese Ausnahmen aus wichtigen Gründen erforderlich sind und
 - 2. nach den Umständen des Einzelfalls zu erwarten ist, daß die Sicherheit und Gesundheit der Bediensteten durch die Ausnahme nicht beeinträchtigt werden, oder daß durch eine andere vorgesehene Maßnahme zumindest der gleiche Schutz erreicht wird wie bei Einhaltung der betreffenden Bestimmung.
@@ -1389,7 +1380,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 2. die auf Grund des Bundes-Bedienstetenschutzgesetzes erlassenen Verordnungen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40146771","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 107","id":"NOR40160250","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Inkrafttreten**
 § 107. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 69, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1403,6 +1394,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (7) Das Inhaltsverzeichnis zum 7. Abschnitt, § 4 Abs. 6, § 11 Abs. 5 und 6, § 15 Abs. 2, § 25 Abs. 4, § 26 Abs. 3, § 73 Abs. 1, § 76 Abs. 2 bis 8, die Überschriften der §§ 77 und 78, § 77 Abs. 1 bis 4, § 78 Abs. 1 und 4, § 79 Abs. 1, § 84 Abs. 3 Z 4, § 85 samt Überschrift und § 102 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten mit 1. September 2007 in Kraft.
 (8) § 63 Abs. 1 Z 2 und 4 sowie § 101 Abs. 6 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Juli 2012 in Kraft; gleichzeitig tritt § 63 Abs. 1 Z 3 außer Kraft.
 (9) § 19 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 tritt mit 1. Juli 2013 in Kraft.
+(10) Die § 4 und § 82 betreffenden Zeilen des Inhaltsverzeichnisses, § 2 Abs. 10, 11, 11a und 13, § 3 Abs. 1, die Überschrift zu § 4, § 4 Abs. 1, 5 und 6, § 7 Z 4a und 7, § 10 Abs. 1, § 15 Abs. 1, § 23 Abs. 5, § 40 Abs. 7, § 41 Abs. 4 Z 1, § 52 Z 5, § 56 Abs. 1 und 2, § 57 Abs. 6, § 60 Abs. 2, § 62 Abs. 5 und 7, § 67 Abs. 5 Z 4, § 73 Abs. 1 Z 3 und Abs. 2, § 76 Abs. 3, § 80 Abs. 1 und 3, die Überschrift zu § 82, § 82 Abs. 1 und 3, § 84 Abs. 3 Z 3, § 98 Abs. 2, § 99 Abs. 5 sowie § 101 Abs. 5 Z 1, 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. Jänner 2014 in Kraft. § 101 Abs. 3 und 5 Z 4 tritt mit 1. Jänner 2014 außer Kraft.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40115515","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
