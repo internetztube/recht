@@ -71,6 +71,13 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 (7) § 1 Abs. 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit 1. September 2004 in Kraft.
 (8) § 1 Abs. 1 lit. c und § 1 Abs. 2 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2005 treten mit 1. September 2005 in Kraft.
 (9) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 tritt mit 1. September 2006 in Kraft.
+(Anm.: Gemäß Artikel 7 Z 1 der Novelle BGBl. I Nr. 211/2013 erhält § 5 ab 1.9.2015 die Bezeichnung § 31.
+Artikel 7 Z 11 der Novelle BGBl. I Nr. 211/2013 lautet:
+„Dem § 31 (neu) wird folgender Abs. 10 angefügt:
+„(10) In der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 treten in Kraft:
+- 1. Der 1. und 2. Abschnitt (ausgenommen § 5, § 6, § 20 Abs. 1 Z 1 und Abs. 4), die Neubezeichnung der bisherigen §§ 1 bis 6, die Überschrift zu § 27, § 27 Abs. 1a, § 27 Abs. 2 lit. a, c, d, e, f, g mit 1. September 2015,
+- 2. § 5, § 6, § 20 Abs. 1 Z 1 und Abs. 4 mit 1. September 2019.
+Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältnis als Landesvertragslehrperson aufgenommen werden, haben, wenn ihr Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist, das Recht auf Festlegung im Sinne des § 2 Abs. 2 erster Satz; diese Festlegung wird mit 1. September 2015 wirksam. Die Nichterfüllung der Voraussetzungen gemäß § 3 Abs. 2 Z 2 steht bis zum Ablauf des 31. August 2029 einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, das Masterstudium innerhalb von fünf Jahren berufsbegleitend zu absolvieren.“.“)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40115618","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
