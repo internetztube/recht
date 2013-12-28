@@ -376,7 +376,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (4) Die Bestimmungen des bürgerlichen Rechtes über die Hemmung und Unterbrechung der Verjährung sind mit der Maßgabe anzuwenden, daß die Geltendmachung eines Anspruches im Verwaltungsverfahren einer Klage gleichzuhalten ist.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40145386","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 13c","id":"NOR40159142","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ansprüche bei Dienstverhinderung**
 § 13c. (1) Ist der Beamte durch Unfall (ausgenommen Dienstunfall) oder durch Krankheit an der Dienstleistung verhindert, gebührt dem Beamten ab einer Dauer der Dienstverhinderung von 182 Kalendertagen der Monatsbezug in der Höhe von 80% des Ausmaßes, das dem Beamten ohne diese Dienstverhinderung gebührt hätte.
@@ -387,7 +387,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (6) Sinkt der Monatsbezug durch die Maßnahmen nach den Abs. 1 bis 5 unter die nach der jeweiligen Ergänzungszulagenverordnung zum Pensionsgesetz 1965 geltenden Mindestsätze ab, gebührt dem Beamten die dort vorgesehene Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem gekürzten Monatsbezug und den in Betracht kommenden Mindestsätzen. Die für die Ergänzungszulage geltenden Bestimmungen des Pensionsgesetzes 1965 sind anzuwenden. Die Ergänzungszulage darf das Ausmaß der Kürzung des Monatsbezuges nicht übersteigen und ist der Bemessung der Sonderzahlung zugrunde zu legen.
 (7) Allfällige Übergenüsse, die sich aus der Anwendung der Abs. 1 bis 6 ergeben, sind dem Bund abweichend vom § 13a in jedem Fall zu ersetzen.
 (8) Während eines Beschäftigungsverbotes nach dem MSchG (sowohl vor als auch nach der Entbindung) sind die Abs. 1 bis 6 nicht anzuwenden. Ein solches Beschäftigungsverbot beendet alle in den Abs. 1 bis 6 angeführten Fristenläufe.
-(9) Eine Beamtin oder ein Beamter, die oder der infolge einer Berufung gegen eine amtswegige Ruhestandsversetzung gemäß § 14 Abs. 7 BDG 1979 als beurlaubt gilt, gilt in besoldungsrechtlicher Hinsicht als infolge Krankheit länger als 182 Tage an der Dienstleistung verhindert, wenn ihre oder seine Bezüge am Tag der Erlassung des angefochtenen Bescheids bereits gemäß Abs. 1 gekürzt waren.
+(9) Eine Beamtin oder ein Beamter, die oder der infolge einer Beschwerde gegen eine amtswegige Ruhestandsversetzung gemäß § 14 Abs. 7 BDG 1979 als beurlaubt gilt, gilt in besoldungsrechtlicher Hinsicht als infolge Krankheit länger als 182 Tage an der Dienstleistung verhindert, wenn ihre oder seine Bezüge am Tag der Erlassung des angefochtenen Bescheids bereits gemäß Abs. 1 gekürzt waren.
 
 ## § 13d
 <!-- {"label":"§ 13d","id":"NOR40125609","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -1338,11 +1338,11 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 (5) Auf die Vergütung nach den Abs. 3 und 4 sind die für Beamte des Exekutivdienstes geltenden Bestimmungen des § 82 Abs. 2 und 4 bis 8 mit der Maßgabe anzuwenden, dass für die im Abs. 3 Z 3 und 4 angeführten Beamten die Bestimmungen für die Beamten der Bundespolizei gelten.
 
 ## § 40b
-<!-- {"label":"§ 40b","id":"NOR40133931","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 40b","id":"NOR40159148","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Vergütung im militärluftfahrttechnischen Dienst**
 § 40b. (1) Den Beamten des Allgemeinen Verwaltungsdienstes gebührt eine monatliche Vergütung, wenn sie
-- 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 1968, BGBl. Nr. 395, berechtigt sind und
+- 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 2012, BGBl. II Nr. 401/2012, berechtigt sind und
 - 2. diese Tätigkeiten auf einem Arbeitsplatz des militärluftfahrttechnischen Dienstes auch tatsächlich ausüben.
 (2) Diese Vergütung beträgt
 - 1. im luftfahrttechnischen Assistenzdienst
@@ -1389,11 +1389,10 @@ in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Verg
 § 41. Die besoldungsrechtlichen Sonderbestimmungen für Richteramtsanwärter und Richter sind im RStDG geregelt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40093443","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 42","id":"NOR40159150","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **UNTERABSCHNITT B**
 **Staatsanwälte**
-**Gehalt des Staatsanwaltes**
 § 42. Die besoldungsrechtlichen Sonderbestimmungen für Staatsanwälte sind im RStDG geregelt.
 
 ## § 48
@@ -2888,7 +2887,7 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ablaufs des befristeten Dienstverhältnisses der Militärperson auf Zeit zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind anzuwenden.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40146040","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 91","id":"NOR40159157","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **UNTERABSCHNITT C**
 **Gemeinsame Bestimmungen**
@@ -2928,7 +2927,7 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 - 4. die Funktionsstufe 4 ab der Gehaltsstufe 19 (7. Jahr).
 (3) In den Funktionsgruppen 5 und 6 der Verwendungsgruppe M BO 1 und in den Funktionsgruppen 8 und 9 der Verwendungsgruppe M BO 2 ist für das Erreichen der Funktionsstufe 4 überdies eine vierjährige Dienstzeit auf einem Arbeitsplatz oder auf Arbeitsplätzen der betreffenden Funktionsgruppe erforderlich. In den vierjährigen Zeitraum sind auch Zeiten einzurechnen, in denen die Militärperson
 - 1. einer höheren Funktionsgruppe angehört hat oder
-- 2. außerhalb des Militärischen Dienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die in einer der angeführten Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
+- 2. außerhalb des Militärischen Dienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die einer der angeführten Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
 (3a) Erfüllt eine Militärperson mit Anspruch auf eine Funktionszulage der Funktionsstufe 3
 - 1. der Funktionsgruppe 6 der Verwendungsgruppe M BO 1 oder M ZO 1 oder
 - 2. der Funktionsgruppe 9 der Verwendungsgruppe M BO 2 oder M ZO 2
@@ -3026,7 +3025,7 @@ so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage na
 Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 152b Abs. 2 Z 2 und Abs. 8 nicht anzuwenden.
 
 ## § 94a
-<!-- {"label":"§ 94a","id":"NOR40133970","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 94a","id":"NOR40159158","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ergänzungszulage für bestimmte vorübergehende Verwendungen**
 § 94a. (1) Der Militärperson gebührt eine ruhegenussfähige Ergänzungszulage, wenn
@@ -3039,7 +3038,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 152b Abs. 2 Z 2 und A
 - 2. mit den Qualitäten des Personalplans kann das Auslangen gefunden werden.
 (2) Die Ergänzungszulage gebührt,
 - 1. wenn der Militärperson im Fall einer Betrauung gemäß § 152b Abs. 1 BDG 1979 ein Fixgehalt gebührte, in der Höhe des Unterschiedes zwischen
-  - a) ihrem Monatsbezug und der Truppendienstzulage und
+  - a) ihrem Monatsbezug mit Ausnahme der Truppendienstzulage und
   - b) dem jeweiligen Fixgehalt,
 - 2. wenn der Militärperson, der eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine höhere Funktionszulage gebühren würde, in der Höhe des Unterschiedes zwischen
   - a) ihrer Funktionszulage und
@@ -3161,11 +3160,11 @@ entsprechen. Die Worte „der Dienstklasse III“ im § 123 Abs. 2 Z 3 lit. a un
 (7) Ist das jeweilige Gehalt (zuzüglich der im Abs. 5 Z 1 angeführten Zulagen) der im Abs. 1 angeführten Militärperson höher als das Gehalt (zuzüglich der im Abs. 5 Z 2 angeführten Zulagen), das einem Beamten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Verwendungsgruppe der Beamten des Krankenpflegedienstes zukommen würde, so vermindert sich die im Abs. 6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40133971","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 101","id":"NOR40159159","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Vergütung im militärluftfahrttechnischen Dienst**
 § 101. (1) Militärpersonen gebührt eine monatliche Vergütung wenn sie
-- 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 1968 berechtigt sind und
+- 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 2012, BGBl. II Nr. 401/2012, berechtigt sind und
 - 2. diese Tätigkeiten auf einem Arbeitsplatz des militärluftfahrttechnischen Dienstes auch tatsächlich ausüben.
 (2) Diese Vergütung beträgt für die Verwendung
 - 1. im luftfahrttechnischen Assistenzdienst das im § 40b Abs. 2 Z 1 vorgesehene Ausmaß,
@@ -4875,11 +4874,11 @@ eine ruhegenußfähige Truppendienstzulage von 99,2 €.
 (3) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40133995","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 153","id":"NOR40159163","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Vergütung im militärluftfahrttechnischen Dienst**
 § 153. (1) Berufsoffizieren gebührt eine monatliche Vergütung, wenn sie
-- 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 1968 berechtigt sind und
+- 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 2012, BGBl. II Nr. 401/2012, berechtigt sind und
 - 2. diese Tätigkeiten auf einem Arbeitsplatz des militärluftfahrttechnischen Dienstes auch tatsächlich ausüben.
 (2) Diese Vergütung beträgt für Berufsoffiziere
 - 1. der Verwendungsgruppe H 2 230,7 €,
