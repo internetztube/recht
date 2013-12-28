@@ -63,6 +63,7 @@ language_status: "official"
 (3) Bei Nichtzulassung zur Prüfung oder im Fall eines spätestens vor Beginn der schriftlichen oder – in Fällen, in denen kein schriftlicher Prüfungsteil vorgesehen ist – mündlichen Prüfung bzw. der Ergänzungsprüfung erklärten Rücktritts des Prüfungswerbers ist die Prüfungsgebühr zurückzuzahlen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40109658","since":"2009-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40160430","since":"2013-12-28","amended_by":"BGBl. II Nr. 507/2013"} -->
 
-§ 5. Diese Verordnung tritt mit 1. September 2009 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Justiz über die Vergütungen und Gebühren für die Rechtsanwaltsprüfung und die Notariatsprüfung, BGBl. II Nr. 326/2003, außer Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. September 2009 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Justiz über die Vergütungen und Gebühren für die Rechtsanwaltsprüfung und die Notariatsprüfung, BGBl. II Nr. 326/2003, außer Kraft.
+(2) Die §§ 1, 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 507/2013 treten mit 1. Jänner 2014 in Kraft.
