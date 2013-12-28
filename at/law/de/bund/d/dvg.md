@@ -163,7 +163,7 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 (2) Verordnungen, die gemäß § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 erlassen wurden, gelten weiter. Änderungen dieser Verordnungen bedürfen jedoch ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 6/2010 des Einvernehmens mit der Bundeskanzlerin oder dem Bundeskanzler.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40146763","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40160139","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Inkrafttreten**
 § 19. (1) § 15a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
@@ -174,6 +174,7 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 (6) Die Aufhebung des § 12 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2005 tritt mit 1. Juli 2005 in Kraft.
 (7) § 2 Abs. 2 und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 treten mit 1. Jänner 2013 in Kraft.
 (8) § 2 Abs. 2 bis 3b und 7 bis 9, § 3, § 9 Abs. 3, die Überschrift zu § 10 sowie der Entfall des § 2 Abs. 6 letzter Satz, des § 8a samt Überschrift, des § 9 Abs. 5 und des § 12 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten mit 1. Jänner 2014 in Kraft.
+(9) § 9 Abs. 5 sowie § 18 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12108288","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
