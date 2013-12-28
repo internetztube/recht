@@ -26,7 +26,7 @@ language_status: "official"
 § 2. Die Mittel des Fonds werden durch Anteile am Aufkommen an Einkommensteuer und Körperschaftsteuer gemäß dem jeweils geltenden Finanzausgleichsgesetz aufgebracht. Sie sind dem Fonds jeweils monatlich zu überweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40154614","since":"2013-08-03","amended_by":"BGBl. I Nr. 165/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40159080","since":"2013-12-28","amended_by":"BGBl. I Nr. 208/2013"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2, jedoch ab dem Jahr 2008 mit Ausnahme von 10 Millionen Euro jährlich und von allfälligen Aufstockungsbeträgen, sind wie folgt zu verwenden:
@@ -49,6 +49,11 @@ language_status: "official"
   - j. zur Deckung außerordentlicher Erfordernisse, die dem Bund durch finanzielle Hilfe zum Zukauf von Raufutter, Raufutterersatzprodukten und sonstigen pflanzlichen Ersatzfuttermitteln im Zusammenhang mit den Schäden an Futterflächen und Futtergrundlagen auf Grund widriger Witterungsverhältnisse des Jahres 2006 entstehen, in der Höhe von maximal 1,25 Millionen Euro; die nicht verbrauchten Mittel gemäß lit. i sind für diese Zwecke zu verwenden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen die Abwicklung festzulegen, wobei ein gleich hoher Beitrag der Länder vorzusehen ist.
   - k) für Zuschüsse zu Investitionen von physischen oder juristischen Personen mit Ausnahme der Gebietskörperschaften in Höhe von maximal 3 Millionen Euro für die Lagerung von inländischem, im Jahr 2008 angefallenen Holz auf Holzlagern mit künstlicher Beregnung (Nasslager). Nasslager sind nur anzuerkennen, soweit sie auf Flächen außerhalb des Waldes angelegt werden. Die Investitionen umfassen die Kosten für die Errichtung der Anlage und der vorgesehenen Infrastruktur. Anträge auf Gewährung der Fondsmittel sind beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft einzubringen. In den Anträgen ist Art und Höhe der Anlage und die vorgesehene Infrastruktur der Nasslager darzustellen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen die Abwicklung festzulegen. Der Zuschuss kann im Einzelfall bis zu 40 % der Investitionen, maximal jedoch 100 000 Euro betragen, wobei ein 50%iger Anteil der Länder vorzusehen ist.
   - l. zur Finanzierung von 16,7 Millionen Euro der Landesmittel des Landes Steiermark gemäß dem Wasserbautenförderungsgesetz 1985 für Maßnahmen in Folge der Hochwasserschäden des Jahres 2012.
+  - m. zur Deckung außerordentlicher Erfordernisse, die dem Bund entstehen durch finanzielle Hilfe
+    - – zum Zukauf von Raufutter, Raufutterersatzprodukten sowie allenfalls auch sonstigen pflanzlichen Ersatzfuttermitteln,
+weiters
+    - – zur Abfederung von außerordentlichen Schäden bei Ackerkulturen und Dauerkulturen auf Grund widriger Witterungsverhältnisse des Jahres 2013, insbesondere Dürre,
+in der Höhe von bis zu 50 Millionen Euro als Hälfteanteil der Gesamtentschädigung. Dabei ist ein gleich hoher Betrag der betroffenen Länder vorzusehen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit der Bundesministerin für Finanzen die Höhe der Vergütung sowie die Abwicklung festzulegen.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40097797","since":"2008-05-08","amended_by":"BGBl. I Nr. 66/2008"} -->
@@ -115,6 +120,6 @@ Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40097798","since":"2008-05-08","amended_by":"BGBl. I Nr. 66/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40159081","since":"2013-12-28","amended_by":"BGBl. I Nr. 208/2013"} -->
 
-§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich § 3 Z 3 lit. b letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen betraut. Mit der Vollziehung des § 3 Z 4 lit. e, f, h, i, j und k ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich § 3 Z 3 lit. b letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen betraut. Mit der Vollziehung des § 3 Z 4 lit. e, f, h, i, j, k und m ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
