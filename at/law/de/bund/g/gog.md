@@ -985,7 +985,7 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40152367","since":"2013-07-12","amended_by":"BGBl. I Nr. 119/2013"} -->
+<!-- {"label":"§ 98","id":"NOR40160181","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 §. 98.
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -1016,6 +1016,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 - 2. § 26a Abs. 2 und 3, § 48a Abs. 1, § 48b, § 78d, die Überschrift des § 79 und § 89o samt Überschrift mit 1. September 2013;
 - 3. § 47b samt Überschrift mit 1. September 2013 mit der Maßgabe, dass für Bedienstete, die zum Zeitpunkt des Inkrafttretens bereits mit einem bewerteten Arbeitsplatz in einem Justiz-Servicecenter betraut sind, keine Verpflichtung zur Ablegung der Zusatzausbildung besteht, doch bei Bedarf eine Teilnahme und Absolvierung auch von Teilen davon im Rahmen der Fortbildung ermöglicht werden soll;
 - 4. § 89c Abs. 5 mit 1. Jänner 2014, wobei § 89c Abs. 5 Z 5 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2012 nicht in Kraft tritt.
+(18) Die Überschrift des Zweiten Abschnitts in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. Jänner 2014 in Kraft. § 97a in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. Jänner 2014 in Kraft. Administrative Vorbereitungsmaßnahmen können bereits vor dem Inkrafttreten dieses Bundesgesetzes getroffen werden.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
