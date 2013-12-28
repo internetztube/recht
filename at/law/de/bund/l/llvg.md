@@ -58,7 +58,7 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 § 4. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40072858","since":"2005-12-31","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40160185","since":"2013-12-28","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 § 5. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -77,3 +77,10 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 
 § 6. (1) Mit der Wahrnehmung der dem Bund gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erlassen. Sofern der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit dem Bundeskanzler herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 1 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40159380","since":"2013-12-28","amended_by":"BGBl. I Nr. 211/2013"} -->
+
+**Anlage zu § 8**
+- 1. Verwaltung von Lehrmittelsammlungen im Sinne landesgesetzlicher Bestimmungen (§ 61e GehG),
+- 2. Sofern landesgesetzlich ein Qualitätsmanagement im Sinne des § 18 Bundes-Schulaufsichtsgesetz, BGBl. Nr. 240/1962, an den Schulen vorgesehen ist, die Wahrnehmung der Aufgaben des Qualitätsmanagements auf Schulebene (Qualitätsinitiative Berufsbildung- QIBB).
