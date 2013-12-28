@@ -137,11 +137,11 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 (10) § 41c des Beamten-Dienstrechtsgesetzes 1979 gilt mit der Maßgabe, dass für die einem Unternehmen nach Abs. 1a Z 1 bis 3 zugewiesenen Beamten jeweils eigene Senate einzurichten sind, deren als Vertreter des Dienstgebers bestellte Senatsmitglieder den Unternehmen nach Abs. 1a zugewiesene Beamte sein müssen. Diese Senatsmitglieder sollen nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 sein.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40093825","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 17a","id":"NOR40160157","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Dienstrecht für Beamte**
 § 17a. (1) Für die gemäß § 17 Abs. 1a zugewiesenen Beamten bleibt der Anwendungsbereich von Rechtsvorschriften des Bundes, die auf Rechtsverhältnisse der Beamten abstellen, in ihrer jeweils geltenden Fassung mit den in den folgenden Absätzen enthaltenen Abweichungen unberührt.
-(2) (Verfassungsbestimmung) Ein Rechtsmittel an oberste Organe des Bundes in Dienstrechtsangelegenheiten der gemäß § 17 Abs. 1a zugewiesenen Beamten ist ausgeschlossen. Der Vorsitzende des Vorstands ist in der Funktion als Leiter der obersten Dienst- und Pensionsbehörde an keine Weisungen gebunden.
+(2) (Verfassungsbestimmung) Der Vorsitzende des Vorstands ist in der Funktion als Leiter der obersten Dienst- und Pensionsbehörde an keine Weisungen gebunden.
 (3) (Verfassungsbestimmung) Der nach § 17 Abs. 2 jeweils zuständige Vorsitzende des Vorstands hat für die dem jeweiligen Unternehmen nach § 17 Abs. 1a zugewiesenen Beamten durch Verordnung zu regeln:
 - 1. alle Dienstrechtsangelegenheiten, die auf Grund der Dienstrechtsgesetze durch Verordnung zu regeln sind, und
 - 2. die wiederkehrende Anpassung der in Geldbeträgen ausgedrückten Bezugs- und Zulagenansätze unter Bedachtnahme auf die für die Arbeitnehmer des betreffenden Unternehmens geltende kollektivvertragliche Lohn- und Gehaltsanpassung.
@@ -149,7 +149,7 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 (5) Bis zum Inkrafttreten der jeweiligen Verordnung nach Abs. 3 gilt die auf der jeweils entsprechenden Verordnungsermächtigung beruhende Verordnung als Bundesgesetz.
 (6) Verordnungen nach Abs. 3 können ab dem der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle folgenden Tag erlassen werden. Sie dürfen frühestens mit dem Tag in Kraft gesetzt werden, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 (7) Die in den Dienstrechtsgesetzen vorgesehene Mitwirkung (Genehmigung, Zustimmung) eines obersten Organes bei der Vollziehung von Dienstrechtsangelegenheiten oder bei der Erlassung einer Verordnung entfällt.
-(8) Betriebe im Sinne des § 4 Abs. 1 des Post-Betriebsverfassungsgesetzes, BGBl. Nr. 326/1996, gelten als Dienststellen im Sinne des § 273 Abs. 1 des Beamten-Dienstrechtsgesetzes 1979.
+(8) Betriebe im Sinne des § 4 Abs. 1 des Post-Betriebsverfassungsgesetzes, BGBl. Nr. 326/1996, gelten als Dienststellen im Sinne des § 278 Abs. 1 des Beamten-Dienstrechtsgesetzes 1979.
 (9) In Dienstrechtsangelegenheiten der gemäß § 17 Abs. 1a zugewiesenen Beamten gelten auch betriebliche Interessen (betriebliche Gründe) als dienstliche Interessen (dienstliche Gründe).
 (9a) Bei einer Versetzung oder der einer Versetzung gleich zu haltenden Abberufung von nach § 17 Abs. 1a zugewiesenen Beamten von ihrer bisherigen Verwendung (§§ 38 und 40 des Beamten-Dienstrechtsgesetzes 1979) hat das Personalvertretungsorgan nicht gemäß § 72 Abs. 1 des Post-Betriebsverfassungsgesetzes in Verbindung mit § 101 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, sondern gemäß § 72 Abs. 3 des Post-Betriebsverfassungsgesetzes mitzuwirken. Der Abschluss von Betriebsvereinbarungen ist in diesen Angelegenheiten nicht zulässig.
 (10) § 7 des Angestelltengesetzes, BGBl. Nr. 292/1921, gilt für gemäß § 17 Abs. 1a zugewiesene Beamte mit den Maßgaben, daß
@@ -218,7 +218,7 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 § 23a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40130100","since":"2011-07-30","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 24","id":"NOR40160158","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft. § 11 Abs. 3 und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 treten mit 1. Mai 1996 in Kraft.
@@ -233,3 +233,4 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 (6) § 17a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 tritt am 1. Jänner 2008 in Kraft und gilt für ab diesem Datum erlassene Verordnungen.
 (7) § 17 Abs. 9 Z 2 und Z 5 und § 17 Abs. 10 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (8) § 17 Abs. 7c und Abs. 7d in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2011 treten mit 1. Jänner 2012 in Kraft.
+(9) § 17 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. Jänner 2014 in Kraft. § 17 Abs. 10 tritt mit 1. Jänner 2014 außer Kraft.
