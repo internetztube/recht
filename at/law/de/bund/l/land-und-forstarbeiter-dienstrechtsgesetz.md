@@ -642,63 +642,10 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 1 jene Arbeitszeit zugru
 § 57. Der Dienstgeber ist verpflichtet, hinsichtlich der Wohn- und Arbeitsräume, Maschinen, Betriebseinrichtungen und Arbeitsgeräte auf seine Kosten alle sanitären und sonstigen notwendigen Vorkehrungen zu treffen, die mit Rücksicht auf die Art der Beschäftigung und Einrichtung der Arbeitsstätte zum Schutze des Lebens, der Sittlichkeit und der Gesundheit des Dienstnehmers erforderlich sind. Wenn es die Besonderheit der Arbeit erfordert, ist dem Dienstnehmer eine entsprechende Schutzkleidung zur Verfügung zu stellen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40093847","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 60","id":"NOR40159816","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
-**Schutz der Jugendlichen**
-§ 60. (1) Jugendliche im Sinne dieses Bundesgesetzes sind Personen, die nicht als Kinder im Sinne des § 61 Abs. 6 gelten, bis zur Vollendung des 18. Lebensjahres. Abweichend davon gilt § 60a Abs. 3 auch für Lehrlinge, die das 18. Lebensjahr vollendet haben.
-(2) Die Wochenarbeitszeit der Jugendlichen darf 40 Stunden, die Tagesarbeitszeit acht Stunden nicht überschreiten. § 38 Abs. 1 und 2 ist anzuwenden.
-(3) Werden Jugendliche von mehreren Dienstgebern beschäftigt, so darf die Gesamtdauer der einzelnen Beschäftigungen zusammengerechnet die in Abs. 2 vorgesehenen Höchstgrenzen der Arbeitszeit nicht überschreiten.
-(4) Für Personen unter 15 Jahren, die im Rahmen eines Pflicht- oder Ferialpraktikums beschäftigt werden (§ 61 Abs. 7 Z 2 und 3), gilt Abs. 2 mit der Abweichung, daß während der Hauptferien und schulfreier Zeiten, die eine Woche überschreiten, die tägliche Arbeitszeit sieben Stunden und die Wochenarbeitszeit 35 Stunden nicht überschreiten darf. In dieser Zeit ist eine abweichende Verteilung der Arbeitszeit gemäß § 38 nicht zulässig. Beträgt die Unterrichtszeit an einem Schultag mindestens sieben Stunden, ist eine Beschäftigung nicht mehr zulässig. Beträgt die Unterrichtszeit weniger als sieben Stunden, darf die im Betrieb zu verbringende Zeit zwei Stunden nicht überschreiten.
-(5) Während jedes Zeitraumes von 24 Stunden ist
-- 1. Personen unter 15 Jahren (§ 61 Abs. 7) eine ununterbrochende Ruhezeit von mindestens 14 Stunden,
-- 2. den übrigen Jugendlichen eine ununterbrochene Ruhezeit von mindestens zwölf Stunden
-zu gewähren. Für Jugendliche, die mit der Viehpflege und Melkung (Stallarbeit) beschäftigt sind, kann die Ruhezeit ab Vollendung des 16. Lebensjahres auf zehn Stunden verkürzt werden, sofern innerhalb von drei Wochen eine Ruhezeit oder Wochenfreizeit entsprechend verlängert wird.
-(6) § 44 gilt mit der Maßgabe, daß eine Arbeitspause mindestens 30 Minuten zu betragen hat.
-(7) Jugendliche dürfen in der Zeit zwischen 19 Uhr und 5 Uhr nicht beschäftigt und zur Überstundenarbeit (§ 42) nicht herangezogen werden.
-(8) Personen unter 15 Jahren (§ 61 Abs. 7) dürfen vor 6 Uhr nicht zur Arbeit herangezogen werden. Die übrigen Jugendlichen dürfen zu regelmäßiger Arbeit vor 6 Uhr nur herangezogen werden, wenn vor Aufnahme dieser Arbeiten und danach in jährlichen Abständen eine Untersuchung gemäß § 51 Abs. 5 des ArbeitnehmerInnenschutzgesetzes - ASchG, BGBl. Nr. 450/1994, durchgeführt wurde.
-(9) Jugendliche dürfen an Samstagen und Sonntagen nicht beschäftigt werden.
-(10) Während der Arbeitsspitzen muß die Wochenfreizeit mindestens 41 aufeinanderfolgende Stunden, in die der Sonntag zu fallen hat, betragen. Arbeiten während der Wochenfreizeit und an Feiertagen sind nur in besonders dringlichen Fällen (§ 45 Abs. 5) zulässig.
-(11) Jugendliche, die während der Wochenfreizeit (Abs. 10) beschäftigt werden, haben in der folgenden Woche unter Fortzahlung des Entgelts Anspruch auf Freizeit in folgendem Ausmaß bei einer Beschäftigung:
-- 1. am Samstag im Ausmaß der geleisteten Arbeit;
-- 2. am Sonntag im doppelten Ausmaß der geleisteten Arbeit;
-- 3. während der Wochenfreizeit am Samstag und am Sonntag eine ununterbrochene Wochenfreizeit von 48 Stunden.
-Jedes zweite Wochenende muß arbeitsfrei bleiben. Eine Beschäftigung während der Wochenfreizeit ist an höchstens 15 Wochenenden im Kalenderjahr erlaubt.
-
-## § 60a
-<!-- {"label":"§ 60a","id":"NOR12114060","since":"1997-07-01"} -->
-
-§ 60a. (1) Bei der Beschäftigung Jugendlicher ist auf ihre Gesundheit und körperliche Entwicklung besonders Rücksicht zu nehmen.
-(2) Folgende Arbeiten dürfen wegen der damit verbundenen besonderen Gefahren nur unter Anleitung und Aufsicht des Lehrberechtigten oder einer anderen fachlich geeigneten Person verrichtet werden:
-- 1. Bedienung von Kettensägen, Kreissägen, Motorsägen, Holzschälmaschinen und Holzspaltmaschinen;
-- 2. Bedienung von Mähdreschern und Vollerntemaschinen und das Einlegen in Dreschmaschinen, wenn das Berühren der Trommel oder ein Absturz auf diese nicht ausgeschlossen ist;
-- 3. Führen von motorisch betriebenen Flurförderzeugen.
-(3) Jugendliche, die das 16. Lebensjahr noch nicht vollendet haben oder in einem Lehr- oder sonstigen mindestens einjährigen Ausbildungsverhältnis stehen, dürfen nicht zu Akkordarbeiten, akkordähnlichen Arbeiten, leistungsbezogenen Prämienarbeiten und sonstigen Arbeiten, bei denen durch ein gesteigertes Arbeitstempo ein höheres Entgelt erzielt werden kann, herangezogen werden. Lehrlinge oder Jugendliche, die in einem sonstigen mindestens einjährigen Ausbildungsverhältnis stehen, dürfen nach Vollendung des 16. Lebensjahres zu Ausbildungszwecken fallweise bei den in Satz 1 genannten Tätigkeiten mitarbeiten, jedoch darf sich ihre Entlohnung nicht nach ihrer erbrachten Leistung richten.
-(4) Der Dienstgeber ist verpflichtet, den Jugendlichen die für die Durchführung der Jugendlichenuntersuchungen gemäß § 132a ASVG erforderliche Freizeit unter Fortzahlung des Entgelts zu gewähren.
-(5) Außerhalb des Betriebes dürfen Jugendliche nicht zur Beförderung höherer Geld- oder Sachwerte unter eigener Verantwortung herangezogen werden.
-
-## § 60b
-<!-- {"label":"§ 60b","id":"NOR12114061","since":"1997-07-01"} -->
-
-§ 60b. (1) Körperliche Züchtigung oder erhebliche wörtliche Beleidigung ist verboten.
-(2) Geldstrafen dürfen über Jugendliche als Disziplinarmaßnahmen nicht verhängt werden.
-
-## § 61
-<!-- {"label":"§ 61","id":"NOR12117613","since":"1999-07-01"} -->
-
-**Kinderarbeit**
-§ 61. (1) Kinder dürfen, soweit im folgenden nicht anderes bestimmt wird, zu Arbeiten nicht herangezogen werden.
-(2) Als Kinderarbeit im Sinne dieses Gesetzes gilt die entgeltliche und die, wenn auch nicht besonders entlohnte, regelmäßige Verwendung von Kindern zu Arbeiten jeglicher Art.
-(3) Als Kinderarbeit gilt nicht die Beschäftigung von Kindern, die ausschließlich zum Zwecke des Unterrichtes oder der Erziehung erfolgt; ferner nicht die Heranziehung von Kindern zu vereinzelten leichten Dienstleistungen.
-(4) Die Beschäftigung Schulpflichtiger darf die Schulausbildung nicht beeinträchtigen.
-(5) Bei der Beschäftigung von Kindern im Sinne des Abs. 3 ist auf deren Gesundheit, Sicherheit und körperliche Entwicklung besonders Rücksicht zu nehmen und jede Gefährdung der Sittlichkeit zu vermeiden. Kinder, die gemäß Abs. 3 beschäftigt werden dürfen, dürfen an Schultagen und an schulfreien Tagen nicht mehr als zwei Stunden in Anspruch genommen werden, wobei die Gesamtzahl der dem Schulunterricht und den leichten Arbeiten gewidmeten Stunden keinesfalls mehr als sieben Stunden betragen darf. Nach Schluß des Unterrichts und bei geteiltem Unterricht nach Schluß jeden Unterrichtsabschnittes ist ohne Anrechnung auf die für den Schulweg aufgewendete Zeit eine Stunde arbeitsfrei zu halten, es sei denn, daß es sich ausschließlich um eine Beschäftigung mit einem Botengang handelt. Eine Beschäftigung zwischen 19 Uhr und 6 Uhr ist nicht erlaubt.
-(6) Kinder im Sinne dieses Bundesgesetzes sind Minderjährige
-- 1. bis zur Vollendung des 15. Lebensjahres oder
-- 2. bis zur späteren Beendigung der Schulpflicht.
-(7) Für Minderjährige (Abs. 6 Z 1), die die Schulpflicht beendet haben und
-- 1. in einem Lehrverhältnis oder
-- 2. im Rahmen eines Ferialpraktikums oder
-- 3. im Rahmen eines Pflichtpraktikums
-beschäftigt werden, gelten die Bestimmungen für Jugendliche.
+**Beschäftigung von Kindern und Jugendlichen**
+§ 60. Das Kinder- und Jugendlichen-Beschäftigungsgesetz 1987 – KJBG, BGBl. Nr. 599/1987, ist anzuwenden.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12099475","since":"1980-07-01"} -->
@@ -792,7 +739,7 @@ beschäftigt werden, gelten die Bestimmungen für Jugendliche.
 - 7. bei Auflösung des Lehrbetriebes.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12114066","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 70","id":"NOR40159817","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Auflösung des Lehrverhältnisses**
 § 70. (1) Das Lehrverhältnis kann vor Ablauf der Lehrzeit rechtswirksam nur aus wichtigen Gründen gelöst werden; solche sind insbesondere auf Seite
@@ -805,7 +752,7 @@ beschäftigt werden, gelten die Bestimmungen für Jugendliche.
   - a) wenn die Ausbildungspflicht nicht erfüllt wird;
   - b) wenn der Lehrling nicht ohne Schaden für seine Gesundheit im Lehrverhältnis bleiben kann;
   - c) wenn Vorgesetzte den Lehrling zu unsittlichen oder gesetzwidrigen Handlungen zu verleiten suchen, ihn mißhandeln, körperlich züchtigen oder erheblich wörtlich beleidigen oder es unterlassen, den Lehrling vor Mißhandlungen, körperlicher Züchtigung, erheblicher wörtlicher Beleidigung oder unsittlichen Handlungen durch Vorgesetzte oder Dienstnehmer des Betriebes zu schützen;
-  - d) wenn der Dienstgeber wiederholt gegen die §§ 60, 60a oder 60b verstößt.
+  - d) wenn der Dienstgeber wiederholt gegen die Bestimmungen des KJBG verstößt.
 (2) Die vorzeitige Auflösung des Lehrverhältnisses nach Abs. 1 kann rechtswirksam nur schriftlich erfolgen. Wird das Lehrverhältnis von einem minderjährigen Lehrling aus den in Abs. 1 Z 2 genannten Gründen vorzeitig aufgelöst, ist hiezu die Zustimmung seines gesetzlichen Vertreters erforderlich.
 
 ## § 70a
@@ -1005,7 +952,7 @@ das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und 
 (6) Die Abs. 1 bis 5 sind nur auf Dienstnehmer anwendbar, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40125442","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 93","id":"NOR40159818","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **8. ABSCHNITT**
 **Inkrafttreten**
@@ -1028,6 +975,7 @@ Dienstverhinderungen anzuwenden, die nach dem 31. Dezember 2004 eingetreten sind
 (13) § 4 Abs. 2 Z 11, § 7a Abs. 1 und 2, § 7a Abs. 4a bis 4f, § 7a Abs. 9, § 14 Abs. 4, § 29 Abs. 1, § 36b samt Überschrift, § 37 Abs. 2 bis 5, § 37a samt Überschrift, § 38 samt Überschrift, § 39 Abs. 1 und Abs. 3 Z 4, § 39 Abs. 4, § 40 Abs. 1, § 41, § 42 Abs. 1, § 42 Abs. 3 Z 3, § 42 Abs. 4 Z 3, § 42a Abs. 1, § 42b samt Überschrift und § 60 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 treten mit 1. Jänner 2008 in Kraft.
 (14) § 1 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
 (15) § 48 Abs. 7 und § 50 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(16) §§ 7b und 7c samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40061725","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
