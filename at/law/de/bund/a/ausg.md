@@ -13,12 +13,12 @@ language_status: "official"
 # Ausschreibungsgesetz 1989
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115477","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40160127","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Abschnitt I**
 **Bewerbung um die Aufnahme in den Bundesdienst und um Funktionen und Arbeitsplätze**
 § 1. (1) Die Bewerbung um die Aufnahme in den Bundesdienst und die Bewerbung um Funktionen und Arbeitsplätze beim Bund stehen allen österreichischen Staatsbürgern (Inländern) offen.
-(2) Den im Abs. 1 genannten Inländerinnen und Inländern sind die Staatsangehörigen eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgerinnen und Staatsbürgern (Inländerinnen und Inländern), sowie als Flüchtlinge anerkannte Personen und Personen mit subsidiärem Schutzstatus nach der Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304/2004 S. 12, gleichzuhalten.
+(2) Den im Abs. 1 genannten Inländerinnen und Inländern sind Personen mit unbeschränktem Zugang zum österreichischen Arbeitsmarkt gleichzuhalten.
 (3) Abs. 2 gilt nicht für Verwendungen, die ein Verhältnis besonderer Verbundenheit zu Österreich voraussetzen, die nur von Personen mit österreichischer Staatsbürgerschaft erwartet werden kann. Solche Verwendungen sind insbesondere jene, die
 - 1. die unmittelbare oder mittelbare Teilnahme an der Besorgung hoheitlicher Aufgaben und
 - 2. die Wahrnehmung allgemeiner Belange des Staates
@@ -352,11 +352,11 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40048703","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40160129","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ausnahmen von der Ausschreibungspflicht**
 § 24. Von einer Ausschreibung kann abgesehen werden:
-- 1. bei Ersatzkräften für Bedienstete nach Punkt 5 des Allgemeinen Teiles des Stellenplanes, Anlage II des für das jeweilige Finanzjahr geltenden Bundesfinanzgesetzes,
+- 1. bei Ersatzkräften für Bedienstete nach § 7 des Personalplanes, Anlage IV des für das jeweilige Finanzjahr geltenden Bundesfinanzgesetzes,
 - 2. bei Saisonarbeitskräften,
 - 3. bei sonstigen Tätigkeiten, deren voraussichtliche Dauer sechs Monate nicht überschreitet,
 - 4. bei Teilbeschäftigungen im Ausmaß, von weniger als einem Drittel der für eine Vollbeschäftigung vorgeschriebenen Wochendienstleistung,
@@ -1043,10 +1043,10 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40146279","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 90","id":"NOR40160130","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Inkrafttreten**
-§ 90. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+§ 90. (1) (Anm.: durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Ferner treten in Kraft:
 - 1. die übrigen Bestimmungen des Ausschreibungsgesetzes 1989 in seiner Stammfassung mit 1. Jänner 1990,
 - 2. die Aufhebung des § 3 Z 5 lit. g durch das Bundesgesetz BGBl. Nr. 344/1991 mit 1. April 1991,
@@ -1106,6 +1106,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 2. § 74 auf Personen, die bis zum 31. Dezember 2009 als Ersatzkraft aufgenommen wurden;
 - 3. § 79 Abs. 3 auf Personen, die bis zum 31. Dezember 2009 als Bedienstete nach § 25 Z 1 bis 3 aufgenommen wurden.
 (8) § 3 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+(9) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. März 2014 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
