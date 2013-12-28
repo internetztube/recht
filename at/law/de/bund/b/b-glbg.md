@@ -850,7 +850,7 @@ tritt.
 § 46. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40146093","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 47","id":"NOR40159868","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
@@ -885,6 +885,9 @@ tritt.
 - 1. Die den § 20c betreffende Zeile des Inhaltsverzeichnisses, § 6a Abs. 3, § 7 Abs. 5, § 9, § 11 Abs. 2, § 11b Abs. 1, § 11c, § 20c samt Überschrift, § 23a Abs. 1 Z 1, § 23a Abs. 2 Z 2 lit. a, § 23a Abs. 10, § 25 Abs. 2, § 27 Abs. 4, § 40 Z 11 bis 15 und § 41 Abs. 1 mit 1. Jänner 2012,
 - 2. § 6a Abs. 1 letzter Satz mit 1. Jänner 2013.
 (22) Die die § 19b und § 20d betreffenden Zeilen des Inhaltsverzeichnisses, § 4, § 5 Z 3, § 19b samt Überschrift, § 20 Abs. 1a, 2 und 3, § 20d samt Überschrift, § 23a Abs. 5 und § 24 Abs. 2a sowie der Entfall des § 20 Abs. 1 dritter und letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten mit 1. Jänner 2013 in Kraft.
+(23) In der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten in Kraft:
+- 1. § 39 Abs. 2 Z 5 mit 13. Februar 1993,
+- 2. § 2 Abs. 5, § 20 Abs. 5, 5a und 6 sowie § 20a mit 1. Jänner 2014 .
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
