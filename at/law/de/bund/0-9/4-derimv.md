@@ -26,6 +26,23 @@ language_status: "official"
 **Meldeinhalt**
 § 2. Die Meldungen haben für jeden von der Verwaltungsgesellschaft verwalteten Organismus zur gemeinsamen Veranlagung in Wertpapieren (OGAW, § 2 Abs. 1 InvFG 2011) Angaben betreffend das Gesamtrisiko als Prozentsatz des jeweiligen Nettovermögens unter Anführung des Fondsnamens und der International Securities Identification Number (ISIN) in der Form einer Gesamtaufstellung der Verwaltungsgesellschaft zu enthalten. Es ist insbesondere der höchste Prozentsatz der abgelaufenen Periode zu melden.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40158439","since":"2014-01-01","amended_by":"BGBl. II Nr. 355/2013"} -->
+
+**Meldeformat**
+§ 2a. (1) Die Meldung ist im Extensible Markup Language (XML) – Format im Wege der Incoming-Plattform der FMA zu übermitteln. Die gesamte Meldung einer Verwaltungsgesellschaft hat in einer XML-Datei zu erfolgen. Die Meldung ist anhand der XML Schema Definition (XSD) – Vorgaben der FMA zu erstellen.
+(2) Die Meldung umfasst folgende Daten:
+- 1. Name der Verwaltungsgesellschaft;
+- 2. Bankleitzahl der Verwaltungsgesellschaft;
+- 3. International Securities Identification Number (ISIN) des Investmentfonds, maximal 12 Zeichen, alphanumerisch;
+- 4. Name des Investmentfonds, maximal 100 Zeichen, alphanumerisch;
+- 5. Risikoangabe in Prozent, maximal 3 Stellen, numerisch;
+- 6. Maximale Risikoangabe der Berichtsperiode in Prozent, maximal 3 Stellen, numerisch;
+- 7. Anwendung des relativen Value at Risk (VaR)-Ansatzes, eine Stelle, „J“/„j“ oder „N“/„n“;
+- 8. Anwendung des absoluten VaR-Ansatzes, eine Stelle, „J“/„j“ oder „N“/„n“;
+- 9. Besondere Anlagegrenzen laut Fondsbestimmungen (Maximales Gesamtrisiko derivativer Instrumente (Commitment Approach) oder maximal zuordenbarer Risikobetrag (VaR) laut Fondsbestimmungen), maximal 300 Stellen, alphanumerisch;
+(3) Im Falle von Leermeldungen sind ISIN, Name des Investmentfonds und Risikoangabe zu übermitteln.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40131281","since":"2011-09-01"} -->
 
@@ -299,16 +316,16 @@ language_status: "official"
 (2) Ein OGAW hat sein VaR- und Stresstest-System unter Berücksichtigung des Risikoprofils und der verfolgten Investmentstrategie im angemessenen Rahmen durch weitere Risikomessmethoden zu ergänzen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40131305","since":"2011-09-01"} -->
+<!-- {"label":"§ 27","id":"NOR40158437","since":"2014-01-01","amended_by":"BGBl. II Nr. 355/2013"} -->
 
 **5. Hauptstück**
 **Gegenpartei bei Geschäften mit OTC-Derivaten**
 **Gegenpartei**
 § 27. Gegenpartei bei Geschäften mit abgeleiteten Finanzinstrumenten, die nicht an einer Börse oder einem geregelten Markt gehandelt werden, im Sinne von § 73 Abs. 1 InvFG 2011 (OTC-Derivate) dürfen folgende einer Aufsicht unterliegenden Institute sein:
 - 1. Österreichische Kreditinstitute;
-- 2. in einem Mitgliedstaat zugelassene Kreditinstitute gemäß Art. 4 Nummer 1 der Richtlinie 2006/48/EG;
-- 3. ausländische Kreditinstitute gemäß § 2 Z 13 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, Art. I, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2010, mit dem Sitz in einem Zentralstaat, der gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wäre;
-- 4. Wertpapierfirmen gemäß § 2 Z 30 BWG mit dem Sitz in einem Zentralstaat, der gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wäre.
+- 2. in einem Mitgliedstaat zugelassene Kreditinstitute gemäß Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1;
+- 3. ausländische Kreditinstitute gemäß § 2 Z 13 des Bankwesengesetzes – BWG, BGBl. I Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013, mit dem Sitz in einem Zentralstaat, der gemäß Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 mit einem Risikogewicht von höchstens 20 vH zu versehen wäre;
+- 4. Wertpapierfirmen gemäß Art. 4 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 575/2013 mit dem Sitz in einem Zentralstaat, der gemäß Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 mit einem Risikogewicht von höchstens 20 vH zu versehen wäre.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40149722","since":"2013-05-01","amended_by":"BGBl. II Nr. 102/2013"} -->
