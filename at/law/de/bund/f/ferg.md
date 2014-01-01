@@ -26,7 +26,7 @@ language_status: "official"
 §2. Als Ereignis von erheblicher gesellschaftlicher Bedeutung im Sinne dieses Bundesgesetzes gilt nur jenes, das in einer auf Grund des §4 erlassenen Verordnung genannt wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40119607","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40150419","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Verpflichtungen der Fernsehveranstalter**
 § 3. (1) Für den Fall, dass ein Fernsehveranstalter ausschließliche Übertragungsrechte an einem in einer gemäß § 4 erlassenen Verordnung genannten Ereignis erworben hat, hat er zu ermöglichen, dass dieses Ereignis in einem frei zugänglichen Fernsehprogramm in Österreich von mindestens 70 vH der rundfunkgebührpflichtigen oder von dieser befreiten Rundfunkteilnehmer entsprechend der in der Verordnung festgesetzten Weise (direkte oder zeitversetzte Sendung, Gesamt- oder Teilberichterstattung) verfolgt werden kann. Als zeitversetzt im Sinne dieses Absatzes gilt ein Zeitraum von höchstens 24 Stunden, gerechnet ab dem Beginn eines Ereignisses bis zum Beginn der Sendung.
@@ -37,7 +37,7 @@ language_status: "official"
 (6) Kommt eine Einigung nicht zustande, hat die Regulierungsbehörde auf Antrag eines der beteiligten Fernsehveranstalter auszusprechen, ob der Fernsehveranstalter seiner Verpflichtung gemäß Abs. 1, 2 oder 5 in ausreichendem Maße nachgekommen ist. Für den Fall, dass der Fernsehveranstalter seiner Verpflichtung nicht in ausreichendem Maße nachgekommen ist, hat die Regulierungsbehörde anstelle des Fernsehveranstalters die angemessenen und marktüblichen Bedingungen im Sinne des Abs. 5 festzulegen. Insbesondere hat die Regulierungsbehörde einen angemessenen und marktüblichen Preis für die Einräumung der Übertragungsrechte festzulegen.
 (7) Ein Fernsehveranstalter, der seiner Verpflichtung gemäß Abs. 1 und 2 nicht in ausreichendem Maße nachgekommen ist, kann nach den zivilrechtlichen Vorschriften auf Schadenersatz in Anspruch genommen werden. Der Anspruch auf Schadenersatz umfasst auch den Ersatz des entgangenen Gewinns.
 (8) Eine Schadenersatzklage ist erst nach Vorliegen einer Entscheidung gemäß Abs. 6 zulässig. Unbeschadet des Abs. 9 sind das Gericht und die Parteien des Verfahrens gemäß Abs. 6 an eine rechtskräftige Entscheidung gebunden.
-(9) Hält das Gericht in einem Verfahren gemäß Abs. 8 den Bescheid für rechtswidrig, so hat es das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof mit Beschwerde gemäß Art. 131 Abs. 2 B-VG die Feststellung der Rechtswidrigkeit des Bescheides zu begehren. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
+(9) Hält das Gericht in einem Verfahren gemäß Abs. 8 die Entscheidung für rechtswidrig, so hat es das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof mit Beschwerde gemäß Art. 133 Abs. 2 B-VG die Feststellung der Rechtswidrigkeit der Entscheidung zu begehren. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40019564","since":"2001-08-01"} -->
