@@ -82,13 +82,13 @@ eingetragen werden.
 (3) Die Haftung des Bundes ist weiters für Inhalte ausgeschlossen, die die allgemein beeideten und gerichtlich zertifizierten Sachverständigen gemäß § 3a Abs. 4 und 5 in die Gerichtssachverständigen- und Gerichtsdolmetscherliste eingetragen oder über diese Liste mittels Link zugänglich gemacht haben. Diese Daten stehen in der alleinigen Verantwortung des allgemein beeideten und gerichtlich zertifizierten Sachverständigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40154462","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40155695","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Eintragungsverfahren**
 § 4. (1) Die Eintragung des allgemein beeideten und gerichtlich zertifizierten Sachverständigen darf nur auf Grund eines schriftlichen Antrags vorgenommen werden. Im Antrag sind die Angaben nach § 3a Abs. 2 zwingend anzuführen. Angaben nach § 3a Abs. 3 können gemacht werden. Eintragungen nach § 3a Abs. 5 kann der allgemein beeidete und gerichtlich zertifizierte Sachverständige erst nach seiner Eintragung in der Gerichtssachverständigen- und Gerichtsdolmetscherliste vornehmen.
 (2) Der Bewerber hat die Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben a, b, f, g und i sowie Z 1a nachzuweisen, wobei sämtliche vorhandenen schriftlichen Nachweise bereits dem Antrag anzuschließen sind. Der Antrag und die beizufügenden Unterlagen sind, soweit sie vom Antragsteller stammen, in deutscher Sprache einzureichen; sonstige, nicht in deutscher Sprache abgefasste Unterlagen sind mit einer beglaubigten Übersetzung vorzulegen. Hat der entscheidende Präsident Zweifel am Vorliegen der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben c, d, e oder h, so hat er dem Bewerber die Bescheinigung dieser Voraussetzungen aufzutragen. Über das Vorliegen der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben a und b sowie Z 1a hat der entscheidende Präsident ein Gutachten einer Kommission (§ 4a) einzuholen. Im Rahmen der Prüfung des Vorliegens der Voraussetzungen nach § 2 Abs. 2 Z 1 lit. a und b haben der entscheidende Präsident und die Kommission (§ 4a) auch sämtliche in anderen Staaten erworbene Qualifikationen des Antragstellers angemessen zu berücksichtigen.
-(3) Der entscheidende Präsident hat über das Gutachten der Kommission hinaus alle ihm erforderlich scheinenden Ermittlungen anzustellen. Der Bewerber hat keinen Anspruch auf Eintragung.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 115/2003)
+(3) Der entscheidende Präsident hat über das Gutachten der Kommission hinaus alle ihm erforderlich scheinenden Ermittlungen anzustellen. Über den Antrag auf Eintragung ist mit Bescheid zu entscheiden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 115/2003)
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40095155","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -114,11 +114,11 @@ eingetragen werden.
 (2) Die Ablegung dieses Eides hat die Wirkung, daß der Sachverständige, solange er in der Sachverständigenliste eingetragen ist, bei seiner Tätigkeit vor den Gerichten nicht besonders zu beeiden ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40105080","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40155696","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Befristung des Eintrags**
 § 6. (1) Die Eintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste ist zunächst mit dem Ende des fünften auf die Eintragung für das jeweilige Fachgebiet folgenden Kalenderjahres befristet und kann danach auf Antrag um jeweils fünf Jahre verlängert werden (Rezertifizierung).
-(2) Der Antrag auf Rezertifizierung ist frühestens ein Jahr und spätestens drei Monate vor Ablauf der jeweiligen Frist zu stellen (§ 4 Abs. 1 erster Satz). Der allgemein beeidete und gerichtlich zertifizierte Sachverständige bleibt über den Fristablauf hinaus jedenfalls bis zur Entscheidung über einen fristgerecht gestellten Verlängerungsantrag in die Liste eingetragen. Die Rezertifizierung kann erfolgen, wenn die Voraussetzungen nach § 2 Abs. 2, mit Ausnahme der Z 1 lit. b und der Z 2, sowie nach § 2a weiterhin gegeben sind. Auf Rezertifizierung besteht kein Anspruch.
+(2) Der Antrag auf Rezertifizierung ist frühestens ein Jahr und spätestens drei Monate vor Ablauf der jeweiligen Frist zu stellen (§ 4 Abs. 1 erster Satz). Der allgemein beeidete und gerichtlich zertifizierte Sachverständige bleibt über den Fristablauf hinaus jedenfalls bis zur Entscheidung über einen fristgerecht gestellten Verlängerungsantrag in die Liste eingetragen. Die Rezertifizierung kann erfolgen, wenn die Voraussetzungen nach § 2 Abs. 2, mit Ausnahme der Z 1 lit. b und der Z 2, sowie nach § 2a weiterhin gegeben sind. Über den Antrag auf Rezertifizierung ist mit Bescheid zu entscheiden.
 (3) Im Antrag sind die gerichtlichen Verfahren, in denen der oder die Sachverständige seit der Eintragung, bei häufiger Heranziehung in einem maßgeblichen Zeitraum unmittelbar vor der Antragstellung, tätig geworden ist, mit Aktenzeichen und Gericht anzuführen. Weiters hat der Antrag einen Hinweis auf die absolvierten Fortbildungsaktivitäten zu enthalten. Ist die Eignung der oder des Sachverständigen dem Entscheidungsorgan nicht ohnehin – besonders wegen der häufigen Heranziehung in Gerichtsverfahren – bekannt, so sind Kopien des Antrags zur Erhebung von Stichproben Leitern von Gerichtsabteilungen, denen die von der oder dem Sachverständigen angeführten Verfahren zur Erledigung zugewiesen sind oder waren, zur schriftlichen Stellungnahme über die Eignung der oder des Sachverständigen, besonders zur Äußerung über die Sorgfalt der Befundaufnahme, über die Rechtzeitigkeit der Gutachtenserstattung sowie über die Schlüssigkeit, die Nachvollziehbarkeit und den richtigen Aufbau der Gutachten, zu übermitteln. Das Entscheidungsorgan hat auf Grund der vorgelegten Berichte und der Nachweise über die Fortbildung die weitere Eignung der oder des Sachverständigen zu prüfen. Für diese Prüfung kann das Entscheidungsorgan weitere Ermittlungen anstellen und ein Gutachten der Kommission (§ 4a) oder eine Äußerung eines qualifizierten Mitglieds dieser Kommission einholen.
 
 ## § 7
@@ -165,10 +165,10 @@ eingetragen werden.
 (4) Im Entziehungsverfahren wegen Wegfalls der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstabe a und Z 1a kann der Präsident auch ein Gutachten der Kommission (§ 4a) oder eine Äußerung eines qualifizierten Mitglieds dieser Kommission einholen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12040651","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 11","id":"NOR40155697","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Rechtsmittel**
-§ 11. Gegen den Bescheid, mit dem die Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Sachverständiger entzogen wird, steht dem Sachverständigen die Berufung an den Präsidenten des Oberlandesgerichts zu. Die Berufung hat keine aufschiebende Wirkung. Sonst ist ein ordentliches Rechtsmittel unzulässig.
+§ 11. Gegen den Bescheid, mit dem der Antrag auf Eintragung oder Rezertifizierung ab- oder zurückgewiesen oder die Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Sachverständiger entzogen wird, steht die Beschwerde an das Bundesverwaltungsgericht zu.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40047114","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
