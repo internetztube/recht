@@ -341,7 +341,7 @@ entscheiden die Gerichte. Eine Klage eines Netzzugangsberechtigten gemäß Z 1 s
 (3) Unbeschadet der Bestimmung des Abs. 2 kann eine Klage wegen Ansprüchen, die sich auf eine Verweigerung des Netzzuganges gründen, erst nach Rechtskraft der Entscheidung der Regulierungsbehörde über die Rechtmäßigkeit der Verweigerung des Netzzuganges eingebracht werden; bildet eine solche Entscheidung eine Vorfrage für das gerichtliche Verfahren, so ist dieses bis zur Rechtskraft der Entscheidung der Regulierungsbehörde zu unterbrechen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40154973","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40155004","since":"2014-01-01","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **2. Hauptstück**
 **Regelzonen**
@@ -781,7 +781,7 @@ nachzukommen.
 § 47. (Verfassungsbestimmung) Für die Genehmigung sowie für jede Änderung der Allgemeinen Bedingungen für die Betreiber von Verteilernetzen ist die Regulierungsbehörde zuständig. Die Betreiber von Verteilernetzen haben, soweit dies zur Erreichung eines wettbewerbsorientierten Marktes erforderlich ist, auf Verlangen der Regulierungsbehörde Änderungen der Allgemeinen Bedingungen vorzunehmen. Die Regulierungsbehörde kann auch verlangen, dass die Frist innerhalb derer auf Verlangen eines Kunden dessen Zählpunktsbezeichnung ihm oder einem Bevollmächtigten in einem gängigen Datenformat in elektronischer Form zur Verfügung zu stellen ist oder ein Lieferantenwechsel durchzuführen ist in die Allgemeinen Bedingungen aufgenommen wird. Soweit dies zur Erfüllung der Vorschriften dieses Gesetzes erforderlich ist, ist die Genehmigung erforderlichenfalls unter Auflagen oder Bedingungen zu erteilen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40123956","since":"2011-03-03"} -->
+<!-- {"label":"§ 48","id":"NOR40154974","since":"2014-01-01"} -->
 
 **5. Teil**
 **Systemnutzungsentgelt**
@@ -789,7 +789,7 @@ nachzukommen.
 **Verfahren zur Festsetzung der Systemnutzungsentgelte**
 **Feststellung der Kostenbasis**
 § 48. (1) Die Regulierungsbehörde hat die Kosten, die Zielvorgaben und das Mengengerüst von Netzbetreibern mit einer jährlichen Abgabemenge an Entnehmer von mehr als 50 GWh im Kalenderjahr 2008 von Amts wegen periodisch mit Bescheid festzustellen. Die Kosten und das Mengengerüst der übrigen Netzbetreiber können von Amts wegen mit Bescheid festgestellt werden.
-(2) Der Wirtschaftskammer Österreich, der Landwirtschaftskammer Österreich, der Bundesarbeitskammer und dem Österreichischen Gewerkschaftsbund ist vor Abschluss des Ermittlungsverfahrens Gelegenheit zur Stellungnahme zu geben. Die Regulierungsbehörde hat deren Vertretern Auskünfte zu geben und Einsicht in den Verfahrensakt zu gewähren. Wirtschaftlich sensible Informationen, von denen die Vertreter bei der Ausübung ihrer Einsichtsrechte Kenntnis erlangen, sind vertraulich zu behandeln. Die Wirtschaftskammer Österreich sowie die Bundesarbeitskammer können gegen Entscheidungen der Regulierungsbehörde gemäß Abs. 1 wegen Verletzung der in § 59 bis § 61 geregelten Vorgaben Beschwerde gemäß § 9 Abs. 2 E-Control-Gesetz sowie in weiterer Folge an den Verwaltungsgerichtshof gemäß Art. 131 B-VG erheben.
+(2) Der Wirtschaftskammer Österreich, der Landwirtschaftskammer Österreich, der Bundesarbeitskammer und dem Österreichischen Gewerkschaftsbund ist vor Abschluss des Ermittlungsverfahrens Gelegenheit zur Stellungnahme zu geben. Die Regulierungsbehörde hat deren Vertretern Auskünfte zu geben und Einsicht in den Verfahrensakt zu gewähren. Wirtschaftlich sensible Informationen, von denen die Vertreter bei der Ausübung ihrer Einsichtsrechte Kenntnis erlangen, sind vertraulich zu behandeln. Die Wirtschaftskammer Österreich sowie die Bundesarbeitskammer können gegen Entscheidungen der Regulierungsbehörde gemäß Abs. 1 wegen Verletzung der in § 59 bis § 61 geregelten Vorgaben Beschwerde an das Bundesverwaltungsgericht sowie in weiterer Folge gemäß Art. 133 B-VG Revision an den Verwaltungsgerichtshof erheben.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40123957","since":"2011-03-03"} -->
@@ -802,14 +802,14 @@ nachzukommen.
 (5) Die Regulierungsbehörde und Netzbetreiber haben dem Regulierungsbeirat sämtliche für die Beurteilung des Verordnungsentwurfes notwendigen Unterlagen zu übermitteln sowie Auskünfte zu geben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40154975","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40155005","since":"2014-01-01"} -->
 
 **Regulierungskonto**
 § 50. (1) Differenzbeträge zwischen den tatsächlich erzielten und den der Systemnutzungsentgelte-Verordnung zu Grunde liegenden Erlösen sind bei der Feststellung der Kostenbasis für die nächsten zu erlassenden Systemnutzungsentgelte-Verordnungen auszugleichen.
 (2) Maßgebliche außergewöhnliche Erlöse oder Aufwendungen können über das Regulierungskonto über einen angemessen Zeitraum verteilt werden.
 (3) Wurde ein Kostenbescheid aufgehoben, ist eine abweichende Kostenfeststellung im Ersatzbescheid bei der Feststellung der Kostenbasis für die nächsten Entgeltperioden gemäß Abs. 1 zu berücksichtigen.
-(4) Wurde ein Kostenbescheid von der Regulierungskommission abgeändert, ist eine abweichende Kostenfeststellung im Bescheid der Regulierungskommission bei der Feststellung der Kostenbasis für die nächsten Entgeltperioden gemäß Abs. 1 zu berücksichtigen.
-(5) Wird eine Systemnutzungsentgelte-Verordnung oder eine aufgrund des § 25 Elektrizitätswirtschafts- und -organisationsgesetzes, BGBl. I Nr. 143/1998, erlassene Verordnung vom Verfassungsgerichtshof aufgehoben oder hat der Verfassungsgerichtshof ausgesprochen, dass eine Verordnung gesetzwidrig war, und ergeben sich daraus Minder- oder Mehrerlöse, sind diese bei der Feststellung der Kostenbasis über einen angemessenen Zeitraum zu berücksichtigen.
+(4) Wurde ein Kostenbescheid vom Bundesverwaltungsgericht abgeändert, ist eine abweichende Kostenfeststellung im Erkenntnis des Bundesverwaltungsgerichts bei der Feststellung der Kostenbasis für die nächsten Entgeltperioden zu berücksichtigen.
+(5) Wird eine Systemnutzungsentgelte-Verordnung oder eine aufgrund des § 25 Elektrizitätswirtschafts- und organisationsgesetzes, BGBl. I Nr. 143/1998, erlassene Verordnung vom Verfassungsgerichtshof aufgehoben oder hat der Verfassungsgerichtshof ausgesprochen, dass eine Verordnung gesetzwidrig war, und ergeben sich daraus Minder- oder Mehrerlöse, sind diese bei der Feststellung der Kostenbasis über einen angemessenen Zeitraum zu berücksichtigen.
 (6) Netzbetreiber, deren Kosten nicht festgestellt wurden, können binnen drei Monaten nach In-Kraft-Treten der jeweiligen Systemnutzungsentgelte-Verordnung einen Antrag auf Kostenfeststellung für die zur Festsetzung der Systemnutzungsentgelte herangezogene Kostenperiode stellen. Stellt ein Netzbetreiber einen Antrag auf Kostenfeststellung, sind die Kosten sämtlicher Netzbetreiber des Netzbereichs für diese Kostenperiode von Amts wegen festzustellen. Die festgestellten Kosten sind bei der Festsetzung der Systemnutzungsentgelte und der Ausgleichszahlungen für die nächste Entgeltperiode im betroffenen Netzbereich zu berücksichtigen.
 (7) Die Ansprüche und Verpflichtungen, die vom Regulierungskonto erfasst werden, und Ansprüche und Verpflichtungen, die die Netzverlustenergiebeschaffung und die Beschaffung der Sekundärregelung betreffen, sind im Rahmen des Jahresabschlusses zu aktivieren oder zu passivieren. Die Bewertung der Posten richtet sich nach den geltenden Rechnungslegungsvorschriften.
 
@@ -1364,24 +1364,22 @@ laufend zu beobachten und
 - 2. von den jeweils die Ausschreibung im Zusammenhang mit dem Bezug von Ausgleichsenergie (dh. Primär-, Sekundär- und Tertiärregelung, ungewollten Austausch) vornehmenden Personen: Je Gebot angegebener Leistungspreis (Euro/MW), Arbeitspreis (Euro/MWh), angebotene Leistung (MW), Erteilung des Zuschlags und Regelzonenanbindung.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40123997","since":"2011-03-03"} -->
+<!-- {"label":"§ 89","id":"NOR40154991","since":"2014-01-01"} -->
 
 **12. Teil**
 **Behörden**
 **Behördenzuständigkeit in sonstigen Angelegenheiten, die durch unmittelbar anwendbares Bundesrecht geregelt werden**
 § 89. (1) Sofern im Einzelfall nichts anderes bestimmt ist, ist Behörde im Sinne der unmittelbar anwendbaren bundesrechtlichen Bestimmungen dieses Bundesgesetzes die Regulierungsbehörde.
-(2) Verwaltungsstrafen gemäß § 99 bis § 102 sind von der gemäß § 26 VStG zuständigen Bezirksverwaltungsbehörde zu verhängen. Die Regulierungsbehörde hat in diesen Verfahren Parteistellung. Sie ist berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Einhaltung von der von ihr wahrzunehmenden öffentlichen Interessen dienen, als subjektives Recht im Verfahren geltend zu machen und Beschwerde an den Verwaltungsgerichtshof zu erheben.
+(2) Verwaltungsstrafen gemäß § 99 bis § 102 sind von der gemäß § 26 VStG zuständigen Bezirksverwaltungsbehörde zu verhängen. Die Regulierungsbehörde hat in diesen Verfahren Parteistellung. Sie ist berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Einhaltung von der von ihr wahrzunehmenden öffentlichen Interessen dienen, als subjektives Recht im Verfahren geltend zu machen und Beschwerde an das Verwaltungsgericht des Landes zu erheben.
 (3) Die Regulierungsbehörde kann Verpflichtete, die Pflichten nach diesem Bundesgesetz verletzen, darauf hinweisen und ihnen auftragen, den gesetzmäßigen Zustand innerhalb einer von ihr festgelegten angemessenen Frist herzustellen, wenn Gründe zur Annahme bestehen, dass auch ohne Straferkenntnis ein rechtskonformes Verhalten erfolgen wird. Dabei hat sie auf die mit einer solchen Aufforderung verbundenen Rechtsfolgen hinzuweisen.
 (4) Verpflichtete sind nicht zu bestrafen, wenn sie den gesetzmäßigen Zustand innerhalb der von der Regulierungsbehörde gesetzten Frist herstellen.
 (5) Geldbußen gemäß § 104 bis § 107 sind vom Kartellgericht zu verhängen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40123998","since":"2011-03-03"} -->
+<!-- {"label":"§ 90","id":"NOR40154992","since":"2014-01-01"} -->
 
 **Behördenzuständigkeit in Elektrizitätsangelegenheiten**
-§ 90. (Grundsatzbestimmung) Sofern im Einzelfall nichts anderes bestimmt ist, sind Behörden im Sinne der Grundsatzbestimmungen dieses Bundesgesetzes
-- 1. die Landesregierung;
-- 2. der Bundesminister für Wirtschaft , Familie und Jugend in den Fällen des Art. 12 Abs. 3 B-VG.
+§ 90. (Grundsatzbestimmung) Sofern im Einzelfall nichts anderes bestimmt ist, ist Behörde im Sinne der Grundsatzbestimmungen dieses Bundesgesetzes die Landesregierung.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40154993","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->

@@ -107,14 +107,11 @@ language_status: "official"
 - 3. eine Verurteilung durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe vorliegt, wenn die verhängte Freiheitsstrafe ein Jahr übersteigt, oder die nicht bedingt nachgesehene Freiheitsstrafe sechs Monate übersteigt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40133027","since":"2011-11-22","amended_by":"BGBl. I Nr. 107/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40155178","since":"2014-01-01","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Rechtsschutz**
-§ 9. (1) Entscheidungen des Vorstands der E-Control, soweit es sich nicht um Bescheide gemäß Abs. 2 und Angelegenheiten des § 5 Abs. 4 handelt, unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
-(2) Über Beschwerden gegen Entscheidungen des Vorstands der E-Control in Angelegenheiten der Feststellung der Kostenbasis gemäß § 48 Abs. 1 ElWOG 2010 und § 69 Abs. 1 GWG 2011 sowie Entscheidungen über die Methode gemäß § 69 Abs. 2 GWG 2011 entscheidet die Regulierungskommission der E-Control. Der Vorstand hat der Regulierungskommission Sachverständige zur Verfügung zu stellen, die an den Entscheidungen des Vorstandes gemäß § 48 Abs. 1 ElWOG 2010 und § 69 Abs. 1 GWG 2011 sowie § 69 Abs. 2 GWG 2011 weder direkt noch indirekt mitwirken. In Ausübung ihrer Tätigkeit für die Regulierungskommission unterliegen die Sachverständigen keinen Weisungen des Vorstandes und agieren unabhängig. Das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, ist sinngemäß anzuwenden; die Bestimmungen des § 7 AVG gelten auch für diese Sachverständigen, insbesondere § 7 Abs. 1 Z 4 AVG.
-(3) Über Berufungen gegen Entscheidungen des Vorstands der E-Control in Angelegenheiten der unter der Leitung und nach den Weisungen des Bundesministers für Wirtschaft, Familie und Jugend besorgten Angelegenheiten (§ 5 Abs. 4) entscheidet der Bundesminister für Wirtschaft, Familie und Jugend.
-(4) Entscheidungen der Regulierungskommission der E-Control unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Gegen alle Entscheidungen der Regulierungskommission der E-Control kann Beschwerde an den Verwaltungsgerichtshof erhoben werden.
-(5) Die E-Control kann gegen Entscheidungen des unabhängigen Verwaltungssenates, die eine Amtshandlung der E-Control zum Gegenstand haben, Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
+§ 9. (1) Die E-Control kann gegen verwaltungsgerichtliche Entscheidungen, die eine Amtshandlung der E-Control zum Gegenstand haben, Revision wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
+(2) Beschwerden gegen Entscheidungen des Vorstands der E-Control in Angelegenheiten der Feststellung der Kostenbasis gemäß § 48 Abs. 1 ElWOG 2010, § 24 Abs. 1 GWG 2011 und § 69 Abs. 1 GWG 2011 sowie Entscheidungen über die Methode gemäß § 69 Abs. 2 GWG 2011 haben keine aufschiebende Wirkung.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40124041","since":"2011-03-03"} -->
@@ -145,7 +142,7 @@ language_status: "official"
 (2) Die Regulierungskommission beschließt mit einfacher Mehrheit der Stimmen; Stimmenthaltung ist unzulässig.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40133028","since":"2011-11-22","amended_by":"BGBl. I Nr. 107/2011"} -->
+<!-- {"label":"§ 12","id":"NOR40155179","since":"2014-01-01","amended_by":"BGBl. I Nr. 174/2013"} -->
 
 **Aufgaben der Regulierungskommission**
 § 12. (1) (Verfassungsbestimmung) Die Regulierungskommission der E-Control ist zur bescheidmäßigen Erledigung folgender Aufgaben zuständig:
@@ -160,7 +157,7 @@ language_status: "official"
 - 1. die Bestimmung von Systemnutzungsentgelten mit Verordnung gemäß § 49 ElWOG 2010 sowie § 24 Abs. 2 und § 70 GWG 2011;
 - 2. die Erlassung von Verordnungen gemäß § 59 Abs. 6 Z 6 ElWOG 2010 und § 79 Abs. 6 Z 4 GWG 2011.
 (3) Die Regulierungskommission hat in den Fällen des Abs. 1 Z 2, 3 und 4 den Bescheid innerhalb von zwei Monaten ab Antragstellung zu erlassen. Diese Frist verlängert sich um zwei Monate, wenn die Behörde zusätzliche Informationen anfordert. Mit Zustimmung aller am Verfahren beteiligten Parteien ist eine weitere Fristverlängerung zulässig.
-(4) (Verfassungsbestimmung) Die Partei, die sich mit Entscheidungen gemäß Abs. 1 Z 2 und 3 nicht zufrieden gibt, kann die Sache innerhalb von vier Wochen nach Zustellung des Bescheides bei dem zuständigen Gericht anhängig machen. Mit der rechtskräftigen Entscheidung des Gerichts tritt die Entscheidung der Regulierungskommission außer Kraft. Die Entscheidung über einen Antrag auf Bewilligung der Wiedereinsetzung gegen den Ablauf der Anrufungsfrist obliegt dem Gericht; der Wiedereinsetzungsantrag ist unmittelbar bei Gericht einzubringen.
+(4) Die Partei, die sich mit Entscheidungen gemäß Abs. 1 Z 2 und 3 nicht zufrieden gibt, kann die Sache innerhalb von vier Wochen nach Zustellung des Bescheides bei dem zuständigen ordentlichen Gericht anhängig machen. Die Entscheidung über einen Antrag auf Bewilligung der Wiedereinsetzung gegen den Ablauf der Anrufungsfrist obliegt dem Gericht; der Wiedereinsetzungsantrag ist unmittelbar bei Gericht einzubringen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40124044","since":"2011-03-03"} -->
