@@ -315,7 +315,7 @@ language_status: "official"
 <!-- {"label":"§ 38","id":"NOR40150824","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **6. ABSCHNITT**
-**Inkrafttreten und Vollziehung**
+**Inkrafttreten, Außerkrafttreten**
 § 38. (1) Dieses Bundesgesetz tritt mit 1. September 1990 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft.
 (3) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz BGBl. Nr. 56/1981 außer Kraft.
