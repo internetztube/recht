@@ -228,18 +228,18 @@ Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbeweglich
 (2) Die Aufrechnung wird dadurch nicht ausgeschlossen, daß die Forderung des Gläubigers oder des Schuldners zur Zeit der Eröffnung des Insolvenzverfahrens noch bedingt oder betagt, oder daß die Forderung des Gläubigers nicht auf eine Geldleistung gerichtet war. Die Forderung des Gläubigers ist zum Zwecke der Aufrechnung nach §§ 14 und 15 zu berechnen. Ist die Forderung des Gläubigers bedingt, so kann das Gericht die Zulässigkeit der Aufrechnung von einer Sicherheitsleistung abhängig machen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40117914","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40163906","since":"2014-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
 
 **§ 20.**
 (1) Die Aufrechnung ist unzulässig, wenn ein Insolvenzgläubiger erst nach der Eröffnung des Insolvenzverfahrens Schuldner der Insolvenzmasse geworden oder wenn die Forderung gegen den Schuldner erst nach der Eröffnung des Insolvenzverfahrens erworben worden ist. Das Gleiche gilt, wenn der Schuldner die Gegenforderung zwar vor der Eröffnung des Insolvenzverfahrens erworben hat, jedoch zur Zeit des Erwerbes von der Zahlungsunfähigkeit des Schuldners Kenntnis hatte oder Kenntnis haben mußte.
 (2) Die Aufrechnung ist jedoch zulässig, wenn der Schuldner die Gegenforderung früher als sechs Monate vor der Eröffnung des Insolvenzverfahrens erworben hat oder wenn er zur Forderungsübernahme verpflichtet war und bei Eingehung dieser Verpflichtung von der Zahlungsunfähigkeit des Schuldners weder Kenntnis hatte noch Kenntnis haben mußte.
 (3) Ferner können auch die Ansprüche aufgerechnet werden, die nach der Eröffnung des Insolvenzverfahrens auf Grund der §§ 21 bis 25 entstehen oder nach § 41, Absatz 2, wieder aufleben.
 (4) Aufrechenbar sind auch Forderungen aus Verträgen, die auf Grund der Eröffnung des Insolvenzverfahrens aufgelöst worden sind, über
-- 1. in der Anlage 2 zu § 22 BWG genannte besondere außerbilanzmäßige Finanzgeschäfte, einschließlich derivativer Instrumente für den Transfer von Kreditrisiken,
-- 2. verkaufte Zinssatz-, Währungs-, Edelmetall-, Rohstoff-, Aktien- und sonstige Wertpapieroptionen sowie Optionen auf Indices und Handelsgeschäfte mit börsennotierten Waren und Rohstoffen im Sinne des § 1 Abs. 4 Börsegesetz, BGBl. Nr. 555/1989, soweit dieses nicht der Deckung des Eigenbedarfs dient, sondern ein reines Handelsgeschäft ist,
+- 1. im Anhang II der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 genannte besondere außerbilanzmäßige Finanzgeschäfte, einschließlich derivativer Instrumente für den Transfer von Kreditrisiken,
+- 2. verkaufte Zinssatz-, Währungs-, Edelmetall-, Rohstoff-, Aktien- und sonstige Wertpapieroptionen sowie Optionen auf Indices,
 - 2a. Handelsgeschäfte mit börsennotierten Waren und Rohstoffen im Sinne des § 1 Abs. 4 Börsegesetz, BGBl. Nr. 555/1989, soweit sie nicht der Deckung des Eigenbedarfs dienen, sondern reine Handelsgeschäfte sind,
-- 3. Pensionsgeschäfte (§ 50 Abs. 1 BWG) und umgekehrte Pensionsgeschäfte des Wertpapier-Handelsbuches (§ 2 Z 46 BWG) und
-- 4. Wertpapierverleih- und Wertpapierleihgeschäfte des Wertpapier-Handelsbuches (§ 2 Z 45 und 47 BWG),
+- 3. Pensionsgeschäfte (§ 50 Abs. 1 BWG und Art. 4 Abs. 1 Nr. 83 der Verordnung (EU) Nr. 575/2013) und
+- 4. Wertpapierverleih- und Wertpapierleihgeschäfte,
 wenn vereinbart wurde, daß diese Verträge bei Eröffnung des Insolvenzverfahrens über das Vermögen eines Vertragspartners aufgelöst werden oder vom anderen Teil aufgelöst werden können und daß alle wechselseitigen Forderungen daraus aufzurechnen sind.
 
 ## § 21
