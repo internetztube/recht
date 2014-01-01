@@ -170,54 +170,46 @@ von jedem weiteren Mehrbetrag
 (4) Das Bundesministerium für Finanzen hat durch Verordnung den Zeitpunkt, von dem an die Geltendmachung von Ansprüchen auf Entschädigung bei der Bundesentschädigungskommission zulässig ist, für sämtliche Ansprüche oder für Gruppen von Ansprüchen, die durch die Verordnung zu bestimmen sind, um längstens ein Jahr hinauszuschieben, wenn der Anfall an Anmeldungen dies erforderlich macht.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12005692","since":"1958-07-05"} -->
+<!-- {"label":"§ 20","id":"NOR40153571","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
-§ 20. (1) Über Ansprüche auf Gewährung einer Entschädigung entscheidet die Bundesentschädigungskommission, die beim Bundesministerium für Finanzen in Wien zu errichten ist.
+§ 20. (1) Die Bundesentschädigungskommission ist beim Bundesministerium für Finanzen in Wien wieder errichtet.
 (2) Die Bundesentschädigungskommission besteht aus einem Vorsitzenden, seinem Stellvertreter und der erforderlichen Anzahl von Mitgliedern.
 (3) Die Bundesentschädigungskommission entscheidet in Senaten von zwei Beisitzern unter Vorsitz eines Richters.
-(4) Senate der Bundesentschädigungskommission können auch bei einer Finanzlandesdirektion, die ihren Sitz außerhalb Wiens hat, gebildet werden.
-(5) Die Mitglieder der Bundesentschädigungskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
-(6) Entscheidungen der Bundesentschädigungskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungswege.
+(4) Die Mitglieder der Bundesentschädigungskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Der Bundesminister für Finanzen und der Bundesminister für Justiz haben das Recht, sich über alle Gegenstände der Geschäftsführung der Bundesentschädigungskommission zu unterrichten und Mitglieder der Bundesentschädigungskommission aus wichtigem Grund abzuberufen.
+(5) Über Beschwerden gegen Bescheide der Bundesentschädigungskommission erkennt das Bundesverwaltungsgericht.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12005694","since":"1958-07-05"} -->
+<!-- {"label":"§ 21","id":"NOR40153572","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
-§ 21. (1) Das Bundesministerium für Justiz hat im Einvernehmen mit dem Bundesministerium für Finanzen die für den Vorsitzenden der Bundesentschädigungskommission, für seinen Stellvertreter und für die übrigen Senatsvorsitzenden erforderliche Anzahl von Richtern zu bestellen.
+§ 21. (1) Der Bundesminister für Justiz hat im Einvernehmen mit dem Bundesminister für Finanzen die für den Vorsitzenden der Bundesentschädigungskommission, für seinen Stellvertreter und für die übrigen Senatsvorsitzenden erforderliche Anzahl von Richtern bestellen.
 (2) Die Beisitzer der Bundesentschädigungskommission bestehen aus zwei Gruppen von Mitgliedern, welche je in einer Liste zu vereinigen sind.
-(3) Die Mitglieder der ersten Gruppe werden vom Bundesministerium für Finanzen aus den Beamten der Verwendungsgruppen A oder B des Dienst- oder Ruhestandes des Bundesministeriums für Finanzen oder der Finanzlandesdirektionen ernannt, die mit den Anboten und der Einigung über die Entschädigung (§ 19) nicht befaßt sind.
-(4) Die Mitglieder der zweiten Gruppe sind von den gesetzlichen Berufsvertretungen jedes Bundeslandes zu entsenden. Das Bundesministerium für Finanzen hat nach Anhörung der Berufsvertretungen die Zahl der von den einzelnen Berufsvertretungen zu entsendenden Mitglieder unter Berücksichtigung des Umfanges und der Bedeutung der für die Berufsgruppe in Betracht kommenden, nach diesem Bundesgesetz zu entschädigenden Schäden zu bestimmen, wobei jede Berufsvertretung eines Bundeslandes mindestens ein Mitglied entsenden kann.
-(5) In die Bundesentschädigungskommission dürfen nur Personen entsendet werden, welche die österreichische Staatsbürgerschaft besitzen, zu Beginn des Jahres der Entsendung die Volljährigkeit erlangt haben und sich in vollem Genuß der bürgerlichen und politischen Rechte befinden.
+(3) Die Mitglieder der ersten Gruppe werden vom Bundesminister für Finanzen aus Beamten der Verwendungsgruppen A 1 oder A 2 des Dienst- oder Ruhestandes des Bundesministeriums für Finanzen oder der Finanzämter ernannt, die mit den Anboten und der Einigung über die Entschädigung (§ 19) nicht befasst sind.
+(4) Die Mitglieder der zweiten Gruppe sind von den gesetzlichen Berufsvertretungen jedes Bundeslandes zu entsenden. Der Bundesminister für Finanzen hat nach Anhörung der Berufsvertretungen die Zahl der von den einzelnen Berufsvertretungen zu entsendenden Mitglieder unter Berücksichtigung des Umfanges und der Bedeutung der für die Berufsgruppe in Betracht kommenden, nach diesem Bundesgesetz zu entschädigenden Schäden zu bestimmen, wobei jede Berufsvertretung eines Bundeslandes mindestens ein Mitglied entsenden kann.
+(5) In die Bundesentschädigungskommission dürfen nur Personen entsendet werden, welche die österreichische Staatsbürgerschaft besitzen, volljährig sind und sich in vollem Genuß der bürgerlichen und politischen Rechte befinden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12005695","since":"1958-07-05"} -->
+<!-- {"label":"§ 22","id":"NOR40153573","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
-§ 22. (1) Das Bundesministerium für Finanzen hat für jeden Senat die Richter und je einen Beisitzer aus den Mitgliedern der ersten und der zweiten Gruppe samt der erforderlichen Anzahl von Ersatzmitgliedern zu bestimmen. Für einen Senat bei einer Finanzlandesdirektion sind als Beisitzer Mitglieder der zweiten Gruppe zu bestimmen, die aus einem zum Amtsbereich der Finanzlandesdirektion gehörigen Bundesland entsendet wurden.
+§ 22. (1) Der Bundesminister für Finanzen hat für jeden Senat die Richter und je einen Beisitzer aus den Mitgliedern der ersten und zweiten Gruppe samt der erforderlichen Anzahl von Ersatzmitgliedern zu bestimmen.
 (2) Sämtliche Mitglieder der Bundesentschädigungskommission sind jeweils für zwei Jahre berufen. Eine neuerliche Berufung ist zulässig.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12005696","since":"1958-07-05"} -->
+<!-- {"label":"§ 23","id":"NOR40153574","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
-§ 23. (1) Mitglieder der Bundesentschädigungskommission, die nicht Bundesbeamte sind, leisten beim Eintritt in ihre Tätigkeit vor dem Vorsitzenden der Bundesentschädigungskommission das Gelöbnis: “Ich gelobe, daß ich bei den Verhandlungen der Bundesentschädigungskommission ohne Ansehung der Person unparteiisch nach bestem Wissen und Gewissen vorgehen werde, und daß ich, was mir durch die Verhandlungen und in diesen von den Verhältnissen des Geschädigten bekannt wird, strengstens geheimhalten werde.”
+§ 23. (1) Mitglieder der Bundesentschädigungskommission, die nicht Bundesbeamte sind, leisten beim Eintritt in ihre Tätigkeit vor dem Vorsitzenden der Bundesentschädigungskommission das Gelöbnis: „Ich gelobe, dass ich bei den Verhandlungen der Bundesentschädigungskommission ohne Ansehung der Person unparteiisch nach bestem Wissen und Gewissen vorgehen werde, und dass ich, was mir durch die Verhandlungen und in diesen von den Verhältnissen des Geschädigten bekannt wird, strengstens geheimhalten werde.“
 (2) Die Beifügung einer religiösen Beteuerung ist zulässig.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12005697","since":"1958-07-05"} -->
+<!-- {"label":"§ 24","id":"NOR40153575","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
-§ 24. (1) Die Richter und die Mitglieder der ersten Gruppe erhalten für Reise(Fahrt)auslagen Vergütung nach Maßgabe der Reisegebührenvorschriften des Bundes. Sie erhalten ferner eine dem Zeit- und Arbeitsaufwand bei ihrer Tätigkeit entsprechende Vergütung, deren Höhe für Richter vom Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Justiz und für die Mitglieder der ersten Gruppe vom Bundesministerium für Finanzen festzusetzen ist.
+§ 24. (1) Die Richter und die Mitglieder der ersten Gruppe erhalten für Reise(Fahrt)auslagen Vergütung nach Maßgabe der Reisegebührenvorschriften 1955, BGBl. Nr. 133/1955 in der jeweils geltenden Fassung. Sie erhalten ferner eine dem Zeit- und Arbeitsaufwand bei ihrer Tätigkeit entsprechende Vergütung, deren Höhe für Richter vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesministerium für Justiz und für die Mitglieder der ersten Gruppe vom Bundesministerium für Finanzen festzusetzen ist.
 (2) Die Mitglieder der zweiten Gruppe haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis. Für die Höhe und die Voraussetzungen der zu leistenden Vergütungen und Entschädigungen sind die jeweils für Schöffen geltenden Bestimmungen maßgebend.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12005698","since":"1958-07-05"} -->
+<!-- {"label":"§ 25","id":"NOR40153576","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
-§ 25. (1) Die Bundesentschädigungskommission hat nach den Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172, zu verfahren. Sie faßt ihre Beschlüsse mit Stimmenmehrheit. Eine Stimmenenthaltung ist nicht zulässig.
-(2) Die Geschäftsordnung der Bundesentschädigungskommission ist vom Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Justiz durch Verordnung zu erlassen.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR12005699","since":"1958-07-05"} -->
-
-§ 26. (1) Auf Antrag des Bundesministeriums für Finanzen hat die Bundesentschädigungskommission durch den Vorsitzenden und vier Mitglieder aus dem Richterstand über Rechtsfragen, die von grundsätzlicher Bedeutung sind, oder über die von den einzelnen Senaten der Bundesentschädigungskommission verschieden entschieden wurde, ein Gutachten zu beschließen.
-(2) Die Gutachten sind dem Bundesministerium für Finanzen mitzuteilen und von ihm im Amtsblatt der Österreichischen Finanzverwaltung zu veröffentlichen.
-(3) Die Gutachten sind für die Bundesentschädigungskommission bindend, solange nicht von ihr auf Grund eines vom Bundesministerium für Finanzen beantragten neuerlichen Gutachtens über die gleiche Rechtsfrage von dem bisherigen Gutachten abgegangen wird.
+§ 25. (1) Die Bundesentschädigungskommission fasst ihre Beschlüsse mit Stimmenmehrheit. Eine Stimmenenthaltung ist nicht zulässig.
+(2) Die Geschäftsordnung der Bundesentschädigungskommission ist vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung zu erlassen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12005700","since":"1958-07-05"} -->
