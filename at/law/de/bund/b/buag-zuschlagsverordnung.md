@@ -51,10 +51,10 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 § 4. Der Zuschlag zum Lohn, der gemäß § 13k zur Bestreitung des Aufwands für den Sachbereich der Winterfeiertagsregelung einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für eine Anwartschaftswoche das 1,2fache des um 20% erhöhten kollektivvertraglichen Stundenlohns gemäß § 21a Abs. 3 und 4 BUAG.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40143171","since":"2013-01-01","amended_by":"BGBl. II Nr. 368/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40158779","since":"2014-01-01","amended_by":"BGBl. II Nr. 414/2013"} -->
 
 **Zuschlag – Abfertigung**
-§ 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2013/1 bis 2013/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
+§ 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2014/1 bis 2014/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40158780","since":"2013-12-06","amended_by":"BGBl. II Nr. 414/2013"} -->
