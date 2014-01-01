@@ -1189,7 +1189,8 @@ Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bunde
 ## Art. 94
 <!-- {"label":"Art. 94","id":"NOR40152507","since":"2014-01-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
-Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
+Artikel 94. (1) Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
+(2) Durch Bundes- oder Landesgesetz kann in einzelnen Angelegenheiten anstelle der Erhebung einer Beschwerde beim Verwaltungsgericht ein Instanzenzug von der Verwaltungsbehörde an die ordentlichen Gerichte vorgesehen werden. In den Angelegenheiten der Vollziehung des Bundes, die nicht unmittelbar von Bundesbehörden besorgt werden, sowie in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 dürfen Bundesgesetze gemäß dem ersten Satz nur mit Zustimmung der Länder kundgemacht werden. Für Landesgesetze gemäß dem ersten Satz gilt Art. 97 Abs. 2 sinngemäß.
 
 ## Art. 95
 <!-- {"label":"Art. 95","id":"NOR40087992","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
