@@ -438,17 +438,19 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Wenn der Behindertenpaß gemäß Abs. 1 ungültig ist oder der Verlust des Behindertenpasses glaubhaft gemacht wurde, ist ein neuer Behindertenpaß auszustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40124748","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 45","id":"NOR40149399","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 § 45. (1) Anträge auf Ausstellung eines Behindertenpasses, auf Vornahme einer Zusatzeintragung oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Bundesamt für Soziales und Behindertenwesen einzubringen.
 (2) Ein Bescheid ist nur dann zu erteilen, wenn einem Antrag gemäß Abs. 1 nicht stattgegeben oder der Paß eingezogen wird.
-(3) (Verfassungsbestimmung) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen gemäß Abs. 2 entscheidet die Bundesberufungskommission nach dem Bundesberufungskommissionsgesetz, BGBl. I Nr. 150/2002.
-(4) Gegen die Entscheidung der Bundesberufungskommission ist eine weitere Berufung unzulässig. Reisekosten, die einem behinderten Menschen dadurch erwachsen, dass er im Zusammenhang mit einem Verfahren auf Ausstellung eines Behindertenpasses einer Ladung des Bundessozialamtes oder der Bundesberufungskommission Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957 angeführten Umfang zu ersetzen. Der Ersatz der Reisekosten entfällt, wenn die Fahrtstrecke (Straßenkilometer) zwischen Wohnort und dem Ort der Untersuchung 50 km (einfache Strecke) nicht übersteigt.
+(3) In Verfahren auf Ausstellung eines Behindertenpasses, auf Vornahme von Zusatzeintragungen oder auf Einschätzung des Grades der Behinderung hat die Entscheidung des Bundesverwaltungsgerichts durch den Senat zu erfolgen.
+(4) Bei Senatsentscheidungen in Verfahren gemäß Abs. 3 hat eine Vertreterin oder ein Vertreter der Interessenvertretung der Menschen mit Behinderung als fachkundige Laienrichterin oder fachkundiger Laienrichter mitzuwirken. Die fachkundigen Laienrichterinnen oder Laienrichter (Ersatzmitglieder) haben für die jeweiligen Agenden die erforderliche Qualifikation (insbesondere Fachkunde im Bereich des Sozialrechts) aufzuweisen.
+(5) Die im § 10 Abs. 1 Z 6 des Bundesbehindertengesetzes genannte Vereinigung entsendet die Vertreterin oder den Vertreter der Interessenvertretung der Menschen mit Behinderung. Hinsichtlich der Aufteilung des Nominierungsrechtes auf gleichartige Vereinigungen ist § 10 Abs. 2 des Bundesbehindertengesetzes anzuwenden. Für jede Vertreterin und jeden Vertreter ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
+(6) Reisekosten, die einem behinderten Menschen dadurch erwachsen, dass er im Zusammenhang mit einem Verfahren auf Ausstellung eines Behindertenpasses einer Ladung des Bundessozialamtes Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957 angeführten Umfang zu ersetzen. Der Ersatz der Reisekosten entfällt, wenn die Fahrtstrecke (Straßenkilometer) zwischen dem Wohnort und dem Ort der Untersuchung 50 km (einfache Strecke) nicht übersteigt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40059751","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 46","id":"NOR40149400","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
-§ 46. Auf das Verfahren zur Ausstellung und Einziehung eines Behindertenpasses finden, soweit dieses Bundesgesetz nichts anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, und des Verwaltungsvollstreckungsgesetzes 1991, BGBl. Nr. 53, mit der Maßgabe Anwendung, dass die Berufungsfrist sechs Wochen beträgt.
+§ 46. Die Beschwerdefrist beträgt abweichend von den Vorschriften des Verwaltungsgerichtsverfahrensgesetzes, BGBl. I Nr. 33/2013, sechs Wochen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12104732","since":"1990-07-01"} -->
@@ -476,26 +478,47 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Vor Gewährung von Förderungen gemäß Abs. 1 hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung der Förderungen alljährlich Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überwachung der widmungsgemäßen Verwendung der Zuschüsse Organen des Bundes die Überprüfung der Durchführung durch Einsicht in die Bücher und Belege sowie durch Besichtigung an Ort und Stelle zu gestatten und ihnen die erforderlichen Auskünfte zu erteilen. Der Förderungswerber hat sich weiters zu verpflichten, bei nicht widmungsgemäßer Verwendung der Förderung oder Nichteinhaltung der angeführten Verpflichtungen die Förderungen dem Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit 3 vH über dem jeweils geltenden Basiszinssatz gemäß § 1 1. Euro-Justiz-Begleitgesetz, BGBl. I Nr. 125/1998 pro Jahr zu verzinsen ist.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40035680","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 51","id":"NOR40149401","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
-| ABSCHNITT IX |
-| ORGANISATORISCHE UND ERGÄNZENDE BESTIMMUNGEN |
+**ABSCHNITT IX**
+**ORGANISATORISCHE UND ERGÄNZENDE BESTIMMUNGEN**
 **Gebührenfreiheit**
-§ 51. Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrssteuern und Verwaltungsabgaben befreit.
+§ 51. Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrssteuern und Verwaltungsabgaben befreit. Die Befreiung gilt auch im Verfahren vor dem Bundesverwaltungsgericht, dem Verwaltungsgerichtshof und dem Verfassungsgerichtshof.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40035681","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 52","id":"NOR40149402","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Mitwirkung**
 § 52. (1) Die Bundesrechenzentrum GmbH hat bei der Durchführung dieses Bundesgesetzes, soweit diese dem Bundesminister für Arbeit und Soziales und dem Bundesamt für Soziales und Behindertenwesen obliegt, mitzuwirken, wenn eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
-(2) Die Träger der Sozialversicherung haben auf Ersuchen des Bundesamtes für Soziales und Behindertenwesen im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie auch automationsunterstützt verarbeitete Daten über sozialversicherte Personen betreffend Name, Adresse, Versicherungsnummer, Minderung der Erwerbsfähigkeit, Gesundheitsschädigungen sowie Art und Höhe von Geldleistungen an das Bundesamt für Soziales und Behindertenwesen zum Zweck der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses oder der Einräumung einer Fahrpreisermäßigung zu übermitteln.
+(2) Die Träger der Sozialversicherung sind verpflichtet, auf Ersuchen des Bundesamtes für Soziales und Behindertenwesen in Ermittlungsverfahren im Sinne dieses Bundesgesetzes mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie für die im Folgenden genannten Zwecke die erforderlichen Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, betreffend Generalien der Antragswerber, Versicherungsnummer, Minderung der Erwerbsfähigkeit/Grad der Behinderung, Gesundheitsschädigungen sowie Art und Höhe von Geldleistungen an das Bundesamt für Soziales und Behindertenwesen zum Zweck der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, Förder-, Beratungs- und Unterstützungsmaßnahmen oder der Einräumung einer Fahrpreisermäßigung zu übermitteln.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40035682","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 53","id":"NOR40149403","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Ermittlung und Verarbeitung von Daten**
 § 53. (1) Die zur Durchführung des Behinderteneinstellungsgesetzes automationsunterstützt verarbeiteten Daten über begünstigte Personen und Förderungswerber betreffend Name, Adresse, Versicherungsnummer, Grad der Behinderung, Gesundheitsschädigungen und Einkommen dürfen vom Bundesamt für Soziales und Behindertenwesen zu den im § 52 Abs. 2 angeführten Zwecken verwendet werden.
 (2) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Feststellung von Grund und Höhe der Zuwendungen im Sinne des Abschnitts IVa dieses Bundesgesetzes die in § 52 Abs. 2 angeführten Daten von Beziehern einer Dauerleistung aus der gesetzlichen Unfallversicherung oder aus einer gesetzlichen Unfallversorgung zu ermitteln und zu verarbeiten. Diejenigen Daten, die zur Feststellung von Grund und Höhe einer Zuwendung nicht benötigt werden, sind nach Durchführung des Datenabgleichs zu löschen.
+(3) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind insoweit zur Verwendung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihnen gesetzlich zum Zweck der Angelegenheiten der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, der Einräumung einer Fahrpreisermäßigung oder der Vollziehung dieses Bundesgesetzes übertragenen Aufgaben eine wesentliche Voraussetzung ist. Daten betreffend eine Behinderung im Sinne der Z 3 dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Angelegenheiten der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, der Einräumung einer Fahrpreisermäßigung oder der Förder-, Beratungs- und Unterstützungsmaßnahmen verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt.
+Die in Frage kommenden Datenarten sind:
+- 1. Stammdaten der Behindertenpassinhaber, einschließlich antragsstellende Personen (§§ 40ff), Beratung suchende Menschen mit Behinderung (§§14, 17) und Förderungswerber (§ 22):
+  - a) Namen (Vornamen, Nachnamen),
+  - b) Sozialversicherungsnummer und Geburtsdatum,
+  - c) Geschlecht,
+  - d) Staatsangehörigkeit, Aufenthalts- und Arbeitsberechtigungen,
+  - e) Adresse des Wohnsitzes oder Aufenthaltsortes,
+  - f) Telefon- und Faxnummer,
+  - g) E-Mail-Adresse,
+  - h) Bankverbindung und Kontonummer,
+- 2. Daten über wirtschaftliche und soziale Rahmenbedingungen:
+  - a) Familienstand (einschließlich Lebensgemeinschaft),
+  - b) unterhaltsberechtigte Familienangehörige,
+  - c) Ausbildung, Erwerbstätigkeit und Status der Person (erwerbstätig, arbeitslos, Pensionist, in Schul- oder Berufsausbildung, selbstversichert, Zugehörigkeit zum Kreis der begünstigten Behinderten, Inhaber einer Amtsbescheinigung oder eines Opferausweises),
+  - d) Einkommen (eigenes Einkommen, Partnereinkommen, Haushaltseinkommen),
+  - e) Art. Inhalt, Dauer und Höhe gewährter Förder- und Unterstützungsmaßnahmen,
+- 3. Daten einer Behinderung:
+  - a) Funktionseinschränkungen,
+  - b) Grad der Behinderung.
+(3a) Die Datenanwendungen für die Besorgung der Aufgaben nach Abs. 3 haben Datenschutz und Datensicherheit zu gewährleisten. Insbesondere sind bei der Verwendung der Daten dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 des Datenschutzgesetzes 2000 zu treffen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40149404","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
