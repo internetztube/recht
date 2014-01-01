@@ -129,7 +129,7 @@ language_status: "official"
 (2) Die verarbeiteten Daten dürfen nur an Behörden und Körperschaften öffentlichen Rechts, Apotheker, Ärzte, an den Österreichischen Apothekerverlag, an Erzeuger, Depositeure, Vertreiber und Konsumenten von Arzneimitteln beziehungsweise sonstigen in Apotheken zu führenden Waren unter Beachtung des Datenschutzgesetzes 2000 in der geltenden Fassung übermittelt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40023326","since":"2001-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR40150110","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Mitglieder**
 § 7. (1) Die Apothekerkammer gliedert sich in die Abteilung der selbständigen Apotheker und in die Abteilung der angestellten Apotheker.
@@ -145,7 +145,7 @@ language_status: "official"
 - 4. Apotheker, die durch eine Funktion in der Österreichischen Apothekerkammer oder der Pharmazeutischen Gehaltskasse für Österreich oder auf Grund eines öffentlichen Mandates an der Ausübung des Apothekerberufes verhindert sind.
 (5) Die Mitgliedschaft endet mit dem Wegfall der Voraussetzungen gemäß Abs. 2 oder 4. Eine Person kann nur Mitglied einer Abteilung sein. Wird ein angestellter Apotheker zum selbständigen Apotheker oder umgekehrt, so wird er Mitglied der für ihn zuständigen Abteilung. Miteigentümer, die in ihrer und zusätzlich in einer anderen Apotheke als pharmazeutische Fachkraft tätig sind, gehören nur der Abteilung der selbständigen Apotheker an.
 (6) Die Abteilungen sind im Rahmen des Wirkungskreises der Apothekerkammer (§ 2) berufen, die besonderen Interessen ihrer Mitglieder wahrzunehmen. Insbesondere obliegt ihnen der Abschluss von Kollektivverträgen.
-(7) Streitigkeiten über die Zugehörigkeit zur Apothekerkammer oder zu einer Abteilung entscheidet das Präsidium. Gegen die Entscheidung des Präsidiums kann der Betroffene den Bundesminister für soziale Sicherheit und Generationen anrufen.
+(7) Streitigkeiten über die Zugehörigkeit zur Apothekerkammer oder zu einer Abteilung entscheidet das Präsidium.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40023327","since":"2001-09-01"} -->
@@ -158,7 +158,7 @@ language_status: "official"
 (5) Die Mitglieder haben alle für die Mitgliedschaft maßgebenden Sachverhalte und deren Änderungen binnen drei Tagen mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40023328","since":"2001-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40150111","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **2. Abschnitt**
 **Organe**
@@ -171,9 +171,8 @@ language_status: "official"
 - 6. der Präsident,
 - 7. die Obmänner der Abteilungen,
 - 8. die Landesgeschäftsstellen,
-- 9. der Kontrollausschuss,
-- 10. die Umlagenschiedskommission und
-- 11. der Disziplinarrat.
+- 9. der Kontrollausschuss, und
+- 10. der Disziplinarrat.
 (2) Für die Geschäftsführung der Apothekerkammer sind nähere Bestimmungen durch eine Geschäftsordnung zu treffen.
 
 ## § 10
@@ -237,11 +236,11 @@ language_status: "official"
 (6) Der Kammervorstand fasst seine Beschlüsse mit einfacher Mehrheit, in den Angelegenheiten gemäß Abs. 2 Z 1 bis 5 jedoch mit Zweidrittelmehrheit. Der Präsident stimmt nicht mit.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40023332","since":"2001-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40150112","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Abteilungsausschüsse**
 § 13. (1) Die Mitglieder des Kammervorstandes einer Abteilung sowie der Obmann bilden den Abteilungsausschuss. Den Abteilungsausschüssen der selbständigen Apotheker und der angestellten Apotheker obliegt
-- 1. die Bestellung der aus ihrer Abteilung zu nominierenden Beisitzer und Stellvertreter für den Disziplinarrat und Disziplinarberufungssenat,
+- 1. die Bestellung der aus ihrer Abteilung zu nominierenden Beisitzer und Stellvertreter für den Disziplinarrat,
 - 2. die Wahl der fachkundigen Laienrichter nach Maßgabe der Bestimmungen des Arbeits- und Sozialgerichtsgesetzes,
 - 3. die Bestellung der der Abteilung zustehenden Mitglieder der Aspirantenprüfungskommission,
 - 4. die allfällige Vorberatung von Gegenständen, welche im Kammervorstand zur Verhandlung gelangen,
@@ -300,7 +299,7 @@ language_status: "official"
 (4) Den Obmännern können durch Beschluss des Kammervorstandes Aufgaben zur ständigen Wahrnehmung übertragen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40023336","since":"2001-09-01"} -->
+<!-- {"label":"§ 17","id":"NOR40150113","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Landesgeschäftsstellen**
 § 17. (1) Eine Landesgeschäftsstelle der Apothekerkammer setzt sich aus dem Präsidenten der Landesgeschäftsstelle, dessen Stellvertreter (Vizepräsident der Landesgeschäftsstelle) und den aus dem Bereich der Landesgeschäftsstelle gewählten Mitgliedern des Kammervorstandes zusammen.
@@ -311,8 +310,8 @@ language_status: "official"
 - 4. die örtlichen Vorkehrungen im Rahmen der Ausbildung zum Apothekerberuf,
 - 5. die Evidenthaltung der in ihrem Wirkungskreis tätigen Mitglieder.
 (3) Die Leiter der Landesgeschäftsstellen haben über Vorfälle, die zur disziplinären Verfolgung Anlass geben können, dem Disziplinaranwalt zu berichten (§ 44).
-(4) Die Geschäfte einer Landesgeschäftsstelle werden jeweils vom Landesgeschäftsstellenleiter im Einvernehmen mit seinem Stellvertreter besorgt. Kommt zwischen dem Landesgeschäftsstellenleiter und seinem Stellvertreter über einen Gegenstand ein Einvernehmen nicht zustande, so ist ohne Verzug die Entscheidung des Präsidiums der Apothekerkammer einzuholen. Diese Entscheidung ist endgültig.
-(5) Der Leiter einer Landesgeschäftsstelle ist berechtigt, während seiner Funktionsausübung den Titel “Präsident der Landesgeschäftsstelle der Österreichischen Apothekerkammer” zu führen, sein Stellvertreter den Titel “Vizepräsident der Landesgeschäftsstelle der Österreichischen Apothekerkammer”.
+(4) Die Geschäfte einer Landesgeschäftsstelle werden jeweils vom Landesgeschäftsstellenleiter im Einvernehmen mit seinem Stellvertreter besorgt. Kommt zwischen dem Landesgeschäftsstellenleiter und seinem Stellvertreter über einen Gegenstand ein Einvernehmen nicht zustande, so ist ohne Verzug die Entscheidung des Präsidiums der Apothekerkammer einzuholen.
+(5) Der Leiter einer Landesgeschäftsstelle ist berechtigt, während seiner Funktionsausübung den Titel „Präsident der Landesgeschäftsstelle der Österreichischen Apothekerkammer“ zu führen, sein Stellvertreter den Titel „Vizepräsident der Landesgeschäftsstelle der Österreichischen Apothekerkammer“.
 (6) Die Delegiertenversammlung hat eine Geschäftsordnung für die Landesgeschäftsstellen zu erlassen, welche nähere Bestimmungen über die Aufgabenverteilung, die Vertretungsbefugnis, die Geschäftsführung im Einvernehmen, die Ausfertigung von Geschäftsstücken und die finanzielle Gebarung zu enthalten hat.
 (7) Durch die Geschäftsordnung kann über einvernehmlichen Antrag der Vorstandsmitglieder aus den beteiligten Bundesländern bestimmt werden, dass die Geschäfte der Apothekerkammer für diese Bundesländer durch eine gemeinsame Landesgeschäftsstelle besorgt werden. In diesem Fall wählen die Vorstandsmitglieder aus den beteiligten Bundesländern den Leiter und seinen Stellvertreter unter sinngemäßer Anwendung des § 37.
 
@@ -437,15 +436,15 @@ zu enthalten.
 (3) Jede wahlwerbende Gruppe, deren Wahlvorschlag veröffentlicht wurde, kann einen Vertrauensmann in die Wahlkommission entsenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40129920","since":"2011-07-30","amended_by":"BGBl. I Nr. 64/2011"} -->
+<!-- {"label":"§ 32","id":"NOR40150114","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Wahlverfahren**
 § 32. (1) Das Kammeramt hat für jeden Wahlkreis und Wahlkörper eine Wählerliste anzulegen.
 (2) Wahlvorschläge sind spätestens zehn Wochen vor dem Wahltag bei der Hauptwahlkommission schriftlich und getrennt nach Wahlkörpern vorzulegen. Wahlvorschläge haben Wahlwerber in einer gemeinsamen Liste für den Kammervorstand und die Delegiertenversammlung zu enthalten; es müssen mindestens doppelt so viele Wahlwerber genannt werden, als Mandate im betreffenden Wahlkreis für die betreffenden Wahlkörper zu vergeben sind. Die Wahlvorschläge müssen von den Wahlwerbern unterfertigt sein.
 (3) Die Wahl der Mitglieder des Kammervorstandes und der Delegiertenversammlung hat mittels amtlich aufzulegender Stimmzettel zu erfolgen. Die Wahlberechtigten können ihr Wahlrecht durch persönliche Abgabe des Stimmzettels am Wahltag oder durch postalische Übersendung des den amtlichen Stimmzettel enthaltenden Wahlkuverts an die Kreiswahlkommission spätestens am Wahltag ausüben.
 (4) Die Hauptwahlkommission hat in einem ersten Ermittlungsverfahren die auf die einzelnen wahlwerbenden Gruppen im Kammervorstand entfallenden Mandate zu ermitteln, in einem zweiten Ermittlungsvorgang die auf die einzelnen wahlwerbenden Gruppen entfallenden Mandate in der Delegiertenversammlung. Auf jede wahlwerbende Gruppe entfallen so viele Mandate, als die Wahlzahl in ihrer Listensumme enthalten ist. Haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf ein Mandat, so entscheidet das Los. Die auf eine wahlwerbende Gruppe entfallenden Mandate sind den einzelnen Wahlwerbern nach der Reihenfolge der Nennung im Wahlvorschlag zuzuweisen. Die in einem Wahlvorschlag den gewählten Mandataren folgenden Wahlwerber sind in der im Wahlvorschlag angeführten Reihenfolge Ersatzdelegierte für den Fall, dass in der Delegiertenversammlung ein Mandat im selben Wahlvorschlag frei wird. Ein Verzicht eines Delegierten auf Aufrückung in den Kammervorstand sowie eines Ersatzmitgliedes auf Aufrückung in die Delegiertenversammlung ist möglich.
-(5) Die Namen der gewählten Mitglieder des Kammervorstandes und der Delegiertenversammlung sowie der gemäß § 34 Abs. 2 wahlberechtigten Ersatzdelegierten sind in der “Österreichischen Apotheker-Zeitung” kundzumachen.
-(6) Binnen einer Woche nach Kundmachung des Wahlergebnisses kann jede zur Wahl zugelassene wahlwerbende Gruppe durch ihren Zustellungsbevollmächtigten bei der Hauptwahlkommission Einspruch gegen das Wahlergebnis erheben. Gegen die Entscheidung der Hauptwahlkommission über Wahlanfechtungen ist ein ordentliches Rechtsmittel nicht zulässig.
+(5) Die Namen der gewählten Mitglieder des Kammervorstandes und der Delegiertenversammlung sowie der gemäß § 34 Abs. 2 wahlberechtigten Ersatzdelegierten sind in der „Österreichischen Apotheker-Zeitung“ kundzumachen.
+(6) Binnen einer Woche nach Kundmachung des Wahlergebnisses kann jede zur Wahl zugelassene wahlwerbende Gruppe durch ihren Zustellungsbevollmächtigten bei der Hauptwahlkommission Einspruch gegen das Wahlergebnis erheben. Einem Rechtsmittel gegen die Entscheidung der Hauptwahlkommission über Wahlanfechtungen kommt keine aufschiebende Wirkung zu.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40023352","since":"2001-09-01"} -->
@@ -566,11 +565,11 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (7) Endet die Funktion eines Mitgliedes vor Ablauf der Funktionsperiode, so ist für den Rest der Funktionsperiode ein neues Mitglied zu bestellen (Abs. 3). Bis zur Neubestellung tritt im laufenden Verfahren an die Stelle des bisherigen Mitgliedes sein jeweiliger Stellvertreter.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40023362","since":"2001-09-01"} -->
+<!-- {"label":"§ 43","id":"NOR40150115","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Disziplinaranwalt**
 § 43. (1) Die Anzeige von Disziplinarvergehen sowie die Vertretung der Anzeige beim Disziplinarrat obliegt einem vom Kammervorstand zu bestellenden Disziplinaranwalt. Für den Fall seiner Verhinderung ist ein Stellvertreter zu bestellen. Disziplinaranwalt und Stellvertreter müssen rechtskundig sein.
-(2) Auf Weisung des Bundesministers für soziale Sicherheit und Generationen ist der Disziplinaranwalt verpflichtet, Disziplinaranzeige zu erstatten und Rechtsmittel zu ergreifen.
+(2) Auf Weisung des Bundesministers für Gesundheit ist der Disziplinaranwalt verpflichtet, Disziplinaranzeige zu erstatten und Beschwerde zu erheben.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40023363","since":"2001-09-01"} -->
@@ -584,7 +583,7 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (6) Solange der Angezeigte keine Äußerung erstattet, kann der Disziplinaranwalt unabhängig davon, ob die Voraussetzungen für eine Wiederaufnahme vorliegen, auch nach Zurücklegung der Anzeige einen Antrag auf Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, auf Einleitung des Verfahrens stellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40095728","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 45","id":"NOR40150116","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Einleitung des Disziplinarverfahrens**
 § 45. (1) Vor Einleitung hat der Disziplinaranwalt dem Beschuldigten Gelegenheit zu geben, zur Disziplinaranzeige binnen 14 Tagen Stellung zu nehmen.
@@ -593,7 +592,7 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 - 1. das Mitglied durch das Disziplinarvergehen selbst betroffen oder Anzeiger ist oder
 - 2. das Mitglied gesetzlicher Vertreter des Betroffenen oder des Anzeigers ist oder
 - 3. der Beschuldigte, der Anzeiger oder der Betroffene Angehöriger des Mitglieds im Sinne des § 72 StGB ist.
-(4) Der Beschuldigte und der Disziplinaranwalt sind darüber hinaus berechtigt, einzelne Mitglieder der Disziplinarkommission wegen Befangenheit abzulehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, die volle Unbefangenheit des Abzulehnenden in Zweifel zu setzen (§ 44 Abs. 3 1. Satz StPO). Ausschließungs- oder Befangenheitsgründe sind dem Vorsitzenden des Disziplinarrates unverzüglich bekannt zu geben. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende des Disziplinarrates. Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig. Nach Beginn der mündlichen Verhandlung entscheidet der Disziplinarrat durch Beschluss, gegen den ein abgesondertes Rechtsmittel nicht zulässig ist.
+(4) Der Beschuldigte und der Disziplinaranwalt sind darüber hinaus berechtigt, einzelne Mitglieder des Disziplinarrates wegen Befangenheit abzulehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, die volle Unbefangenheit des Abzulehnenden in Zweifel zu setzen (§ 44 Abs. 3 erster Satz StPO). Ausschließungs- oder Befangenheitsgründe sind dem Vorsitzenden des Disziplinarrates unverzüglich bekannt zu geben. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende des Disziplinarrates, nach Beginn der mündlichen Verhandlung entscheidet der Disziplinarrat durch Beschluss. Gegen diese Entscheidungen ist eine abgesonderte Beschwerde nicht zulässig.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40095729","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -602,24 +601,24 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (2) Die Staatsanwaltschaften sind verpflichtet, den Disziplinaranwalt von der Einleitung und Beendigung eines Ermittlungsverfahrens nach der StPO zu verständigen. Die Strafgerichte sind verpflichtet, den Disziplinaranwalt von der Beendigung des Hauptverfahrens zu verständigen. Die Gerichte und Verwaltungsbehörden sind verpflichtet, dem Disziplinarrat und dem Disziplinaranwalt über Ersuchen Akten zur Einsichtnahme zu übersenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40095730","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 47","id":"NOR40150117","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Erhebungskommissär**
 § 47. (1) Beantragt der Disziplinaranwalt die Bestellung eines Erhebungskommissärs, kann der Disziplinarrat einen Erhebungskommissär damit beauftragen, die zur vollständigen Aufklärung der Sache erforderlichen Umstände zu erheben. Im Zuge des Verfahrens kann der Disziplinarrat einen Erhebungskommissär damit beauftragen, bestimmte, vom Disziplinarrat zugelassene Beweismittel herbeizuschaffen, bestimmte Erhebungen zu pflegen und zu diesem Zwecke auch Zeugen zu vernehmen.
 (2) Die Auswahl des Erhebungskommissärs hat aus einer vom Kammervorstand zu bestellenden Liste zu erfolgen.
-(3) Der Beschuldigte und der Disziplinaranwalt können den Erhebungskommissär wegen Befangenheit ablehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, seine volle Unbefangenheit in Zweifel zu setzen (§ 44 Abs. 3 1. Satz StPO). Die Ausschließungsgründe des § 45 Abs. 3 und 4 sind auf Erhebungskommissäre sinngemäß anzuwenden. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende des Disziplinarrates. Gegen diese Entscheidung steht ein abgesondertes Rechtsmittel nicht zu.
+(3) Der Beschuldigte und der Disziplinaranwalt können den Erhebungskommissär wegen Befangenheit ablehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, seine volle Unbefangenheit in Zweifel zu setzen (§ 44 Abs. 3 1. Satz StPO). Die Ausschließungsgründe des § 45 Abs. 3 und 4 sind auf Erhebungskommissäre sinngemäß anzuwenden. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende des Disziplinarrates. Gegen diese Entscheidung ist eine abgesonderte Beschwerde nicht zulässig.
 (4) Der Erhebungskommissär hat die erforderlichen Erhebungen zu pflegen und dem Beschuldigten Gelegenheit zur Stellungnahme zu geben. Er kann den Beschuldigten und Zeugen vernehmen, Sachverständige beiziehen und einen Augenschein vornehmen.
 (5) Personen, die vom Erhebungskommissär als Zeugen vorgeladen werden, sind zum Erscheinen verpflichtet. Hinsichtlich Vernehmung von Zeugen gelten die §§ 155 bis 159 StPO sinngemäß. Die Beeidigung von Zeugen und Sachverständigen durch den Erhebungskommissär ist unzulässig.
 (6) Der Erhebungskommissär kann um die Vornahme von Vernehmungen oder anderen Erhebungen auch die jeweils für die Rechtshilfe in Strafsachen zuständige Staatsanwaltschaft ersuchen. Diese hat hiebei nach den Bestimmungen der StPO vorzugehen. Die Kosten für die Erhebungen sind vorläufig von der Apothekerkammer zu tragen. Zu Vernehmungen, Befundaufnahmen und zur Vornahme eines Augenscheins sind der Erhebungskommissär, der Disziplinaranwalt, der Beschuldigte und dessen Verteidiger zu laden. Diesen Personen steht das Fragerecht nach der StPO zu.
 (7) Dem Beschuldigten, seinem Verteidiger und dem Disziplinaranwalt steht das Recht der Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind Beratungsprotokolle. Der Erhebungskommissär kann bis zur Fassung eines Einleitungsbeschlusses einzelne Aktenstücke von der Einsichtnahme durch den Beschuldigten und dessen Verteidiger ausschließen, wenn besondere Umstände die Befürchtung rechtfertigen, dass durch die sofortige Kenntnisnahme von diesen Aktenstücken der Zweck der Untersuchung gefährdet werde.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40023367","since":"2001-09-01"} -->
+<!-- {"label":"§ 48","id":"NOR40150118","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Einleitungsbeschluss**
 § 48. (1) Nach Abschluss der Untersuchungen hat der Erhebungskommissär die Akten dem Disziplinaranwalt zur Stellung weiterer Anträge zuzuleiten. Der Disziplinaranwalt kann sodann beim Erhebungskommissär weitere Erhebungen beantragen oder beim Vorsitzenden des Disziplinarrates die Fassung eines Einstellungsbeschlusses oder die Einleitung des Verfahrens beantragen. Über einen solchen Antrag des Disziplinaranwaltes hat der Disziplinarrat durch Beschluss zu erkennen, ob Grund zu einer Disziplinarbehandlung des Beschuldigten in mündlicher Verhandlung vorliegt (Einleitungsbeschluss).
-(2) Der Einleitungsbeschluss hat die Beschuldigungspunkte bestimmt zu bezeichnen. Gegen diesen Beschluss ist ein abgesondertes Rechtsmittel nicht zulässig. Eine Ausfertigung des Beschlusses ist dem Beschuldigten, seinem Verteidiger, dem Disziplinaranwalt sowie dem Disziplinarrat und der Apothekerkammer zuzustellen.
-(3) Der Einstellungsbeschluss ist dem Disziplinaranwalt zuzustellen, der dagegen innerhalb von vier Wochen Beschwerde an den Disziplinarberufungssenat erheben kann. Von der rechtskräftigen Einstellung ist die Apothekerkammer zu verständigen.
+(2) Der Einleitungsbeschluss hat die Beschuldigungspunkte bestimmt zu bezeichnen. Gegen diesen Beschluss ist eine abgesonderte Beschwerde nicht zulässig. Eine Ausfertigung des Beschlusses ist dem Beschuldigten, seinem Verteidiger, dem Disziplinaranwalt sowie dem Disziplinarrat und der Apothekerkammer zuzustellen.
+(3) Der Einstellungsbeschluss ist dem Disziplinaranwalt zuzustellen, der dagegen Beschwerde an das Verwaltungsgericht des Landes erheben kann. Von der rechtskräftigen Einstellung ist die Apothekerkammer zu verständigen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40023368","since":"2001-09-01"} -->
@@ -630,11 +629,10 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (3) Dem Beschuldigten, seinem Verteidiger sowie dem Disziplinaranwalt ist vor der mündlichen Verhandlung die Einsichtnahme in die Akten gestattet. Ausgenommen von der Akteneinsicht sind neben den im § 47 Abs. 7 genannten Aktenteilen die Entwürfe des Vorsitzenden für die Berichterstattung. Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40023369","since":"2001-09-01"} -->
+<!-- {"label":"§ 50","id":"NOR40150119","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Verhandlung in Abwesenheit des Beschuldigten**
-§ 50. (1) In Abwesenheit des Beschuldigten kann die Verhandlung durchgeführt und das Disziplinarerkenntnis gefällt werden, wenn er bereits vorher Gelegenheit zur Stellungnahme zu den gegen ihn erhobenen Vorwürfen hatte, ihm die Ladung ordnungsgemäß zugestellt wurde und er ohne ausreichende Entschuldigung der Verhandlung fernbleibt. Der Beschuldigte kann innerhalb der Rechtsmittelfrist gegen ein in seiner Abwesenheit gefälltes Disziplinarerkenntnis Einspruch an den Disziplinarrat erheben. Über den Einspruch erkennt der Disziplinarrat.
-(2) Dem Einspruch ist stattzugeben, wenn nachgewiesen wird, dass der Beschuldigte durch ein unabweisliches Hindernis abgehalten wurde, zur mündlichen Verhandlung zu erscheinen. In diesem Fall ist eine neue mündliche Verhandlung anzuordnen. Bleibt der Beschuldigte auch bei dieser aus, so ist das durch Einspruch angefochtene Erkenntnis ihm gegenüber als rechtskräftig anzusehen.
+§ 50. In Abwesenheit des Beschuldigten können die Verhandlung durchgeführt und das Disziplinarerkenntnis gefällt werden, wenn er bereits vorher Gelegenheit zur Stellungnahme zu den gegen ihn erhobenen Vorwürfen hatte, ihm die Ladung ordnungsgemäß zugestellt wurde und er ohne ausreichende Entschuldigung der Verhandlung fernbleibt.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40023370","since":"2001-09-01"} -->
@@ -683,85 +681,22 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 § 56. Zustellungen an den Beschuldigten sind nach Maßgabe des §§ 81 bis 83 StPO vorzunehmen. Der Einleitungsbeschluss und das Disziplinarerkenntnis sind dem Beschuldigten zu eigenen Handen zuzustellen. Ist ein Verteidiger bestellt, so ist nur an diesen zuzustellen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40023376","since":"2001-09-01"} -->
+<!-- {"label":"§ 57","id":"NOR40150120","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-**Rechtsmittel**
-§ 57. (1) Erkenntnisse des Disziplinarrates können mit Berufung, Beschlüsse mit Beschwerde angefochten werden. Gegen verfahrensleitende Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig. Berufung und Beschwerde können vom Beschuldigten und vom Disziplinaranwalt ergriffen werden. Zur Entscheidung ist der Disziplinarberufungssenat (§ 58) der Apothekerkammer beim Bundesministerium für soziale Sicherheit und Generationen berufen.
-(2) Die Berufung und die Beschwerde sind binnen vier Wochen nach Zustellung der Entscheidung beim Disziplinarrat in zweifacher Ausfertigung schriftlich einzubringen. Die rechtzeitige Einbringung der Berufung hat aufschiebende Wirkung. Die Berufung muss eine Erklärung enthalten, in welchen Punkten und aus welchen Gründen das Erkenntnis oder der Beschluss angefochten wird. Das Vorbringen neuer Tatsachen und die Geltendmachung neuer Beweismittel ist zulässig.
-(3) Eine verspätete oder unzulässige Berufung oder eine Berufung, die keine Erklärung im Sinne des Abs. 2 enthält, ist ohne mündliche Verhandlung mit Beschluss zurückzuweisen.
-(4) Die Berufung ist dem Disziplinaranwalt beziehungsweise dem Beschuldigten mit dem Hinweis mitzuteilen, dass er binnen vier Wochen eine schriftliche Äußerung abgeben kann. Nach Einlangen der Äußerung oder nach Fristablauf sind die Akten dem Disziplinarberufungssenat zu übersenden.
-(5) Für die Akteneinsicht gilt § 47 Abs. 7 sinngemäß.
-
-## § 58
-<!-- {"label":"§ 58","id":"NOR40051524","since":"2004-05-01"} -->
-
-**Disziplinarberufungssenat**
-§ 58. (1) Der Disziplinarberufungssenat besteht aus einem Richter als Vorsitzendem, zwei Beisitzern aus dem Stand der Beamten des Bundesministeriums für soziale Sicherheit und Generationen, von denen einer rechtskundig sein muss, sowie zwei weiteren Beisitzern.
-(2) Der Vorsitzende des Disziplinarberufungssenates wird vom Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Justiz, die Beisitzer aus dem Stand der Beamten werden vom Bundesministerium für soziale Sicherheit und Generationen bestellt. Die Abteilungsausschüsse der Apothekerkammer bestellen jeweils einen Beisitzer aus der Abteilung. In gleicher Weise ist für den Vorsitzenden und jeden Beisitzer je ein Stellvertreter zu bestellen. Mitglieder (Stellvertreter) des Disziplinarrates und des Kammervorstandes dürfen dem Disziplinarberufungssenat nicht angehören.
-(3) Die Mitglieder des Disziplinarberufungssenates haben ihr Amt unparteiisch auszuüben. Die Beisitzer aus dem Apothekerstand haben vor Antritt ihrer Tätigkeit dem Vorsitzenden die gewissenhafte und unparteiische Erfüllung ihrer Pflichten zu geloben.
-(4) Die Mitglieder des Disziplinarberufungssenates und ihre Stellvertreter werden für eine Funktionsperiode von fünf Jahren bestellt. Neuerliche Bestellungen sind zulässig.
-(5) Für die Beendigung einer Funktion als Mitglied (Stellvertreter) gilt § 42 Abs. 6 und 7.
-(6) Entscheidungen des Disziplinarberufungssenates unterliegen weder der Aufhebung noch der Abänderung im Verwaltungsweg. Die Anrufung des Verwaltungsgerichtshofes ist zulässig.
-(7) Für die Vertretung der Disziplinaranzeige beziehungsweise der vom Disziplinaranwalt gegen eine Entscheidung des Disziplinarrates erhobene Berufung hat der Bundesminister für soziale Sicherheit und Generationen nach Anhörung des Kammervorstandes aus dem Stand der rechtskundigen Beamten des Bundesministeriums für soziale Sicherheit und Generationen einen Disziplinaranwalt und für den Fall seiner Verhinderung einen stellvertretenden Disziplinaranwalt zu bestellen.
-
-## § 59
-<!-- {"label":"§ 59","id":"NOR40023378","since":"2001-09-01"} -->
-
-§ 59. Auf die Mitglieder des Disziplinarberufungssenates sind die Bestimmungen des § 45 über den Ausschluss und die Ablehnung von Mitgliedern des Disziplinarrates wegen Befangenheit sinngemäß anzuwenden. Ausgeschlossen ist ferner, wer an der angefochtenen Entscheidung teilgenommen oder am vorangegangenen Verfahren als Disziplinaranwalt, Verteidiger des Beschuldigten oder Vertreter eines sonst Beteiligten mitgewirkt hat. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Vorsitzende des Disziplinarberufungssenates.
-
-## § 60
-<!-- {"label":"§ 60","id":"NOR40095732","since":"2008-01-01"} -->
-
-**Rechtsmittelverfahren**
-§ 60. (1) Nach dem Einlangen der Berufungsakten hat der Vorsitzende des Disziplinarberufungssenates die Berufungsakten zu prüfen.
-(2) Hält der Vorsitzende des Disziplinarberufungssenates die Berufung für unzulässig oder verspätet, so hat er sie vor den Disziplinarberufungssenat zu bringen, ohne dass zunächst eine mündliche Verhandlung anberaumt wird. Ansonsten ist die Verhandlung anzuberaumen. Dem Beschuldigten sind 14 Tage zur Vorbereitung zu gewähren.
-(3) Sind zur Vorbereitung der mündlichen Verhandlung Erhebungen notwendig, so hat der Vorsitzende das Erforderliche vorzukehren. Er kann solche Erhebungen von einem beauftragten Mitglied des Disziplinarberufungssenates, vom Disziplinarrat durch ein von dessen Vorsitzendem zu bestimmendes Mitglied oder von einer ersuchten Staatsanwaltschaft durchführen lassen.
-(4) Zur mündlichen Verhandlung sind der Disziplinaranwalt, der Beschuldigte und sein Verteidiger zu laden. Für die Beiziehung eines Verteidigers gilt § 45 Abs. 2.
-(5) Hinsichtlich der Übersendung von Akten durch die Gerichte und Verwaltungsbehörden gilt § 46 Abs. 2 sinngemäß.
-
-## § 61
-<!-- {"label":"§ 61","id":"NOR40095733","since":"2008-01-01"} -->
-
-**Mündliche Verhandlung vor dem Disziplinarberufungssenat**
-§ 61. (1) Die mündliche Verhandlung ist auf Antrag des Beschuldigten öffentlich. Die Öffentlichkeit kann jedoch aus den Gründen des § 229 StPO ausgeschlossen werden. Ist die Verhandlung nicht öffentlich, so kann der Beschuldigte drei Personen seines Vertrauens beiziehen. Zeugen sind als Vertrauenspersonen ausgeschlossen. § 51 gilt auch für die vom Beschuldigten beigezogenen Vertrauenspersonen.
-(2) Die Verhandlung beginnt mit der Darstellung des Sachverhalts durch den Vorsitzenden. Hierauf trägt der Berufungswerber die Berufung vor. Die im § 60 Abs. 4 Genannten haben das Recht auf Anhörung. Die Reihenfolge bestimmt der Vorsitzende, das Schlusswort gebührt dem Beschuldigten.
-(3) Sind die im § 60 Abs. 4 Genannten nicht erschienen, wird hiedurch die Durchführung der Verhandlung nicht gehindert; dies ist dem Beschuldigten in der Vorladung zur mündlichen Verhandlung mit dem Bemerken mitzuteilen, dass auch im Falle seines Ausbleibens über die Berufung unter Berücksichtigung des in der Berufungsausführung und in der Gegenausführung sowie in sonstigen Schriftsätzen Vorgebrachten dem Gesetz gemäß erkannt werde.
-(4) Der Disziplinarberufungssenat kann in der mündlichen Verhandlung selbst Beweise aufnehmen und die notwendigen Verfahrensergänzungen vornehmen. Die Beeidigung von Zeugen und Sachverständigen durch den Vorsitzenden ist zulässig. Der Disziplinarberufungssenat kann die Beweisaufnahme und Verfahrensergänzungen auch von einem beauftragten Mitglied, vom Disziplinarrat durch ein vom Vorsitzenden des Disziplinarberufungssenates zu bestimmendes Mitglied oder von einer ersuchten Staatsanwaltschaft durchführen lassen.
-
-## § 62
-<!-- {"label":"§ 62","id":"NOR40023381","since":"2001-09-01"} -->
-
-§ 62. (1) Ist die Erhebung des Sachverhalts oder das Verfahren erster Instanz mangelhaft, so dass es ganz oder zum Teil wiederholt oder ergänzt werden muss, kann der Disziplinarberufungssenat ohne Anberaumung einer mündlichen Verhandlung das Erkenntnis des Disziplinarrates ganz oder zum Teil aufheben und die Sache zur neuerlichen Verhandlung und Entscheidung im Umfang der Aufhebung an den Disziplinarrat zurückverweisen.
-(2) In allen anderen Fällen hat der Disziplinarberufungssenat in der mündlichen Berufungsverhandlung in der Sache selbst zu entscheiden. Zeigt sich erst in dieser ein im Abs. 1 erwähnter Mangel, so kann der Disziplinarberufungssenat das Erkenntnis des Disziplinarrates ganz oder zum Teil aufheben und die Sache zur neuerlichen Verhandlung und Entscheidung im Umfang der Aufhebung an den Disziplinarrat zurückverweisen. Entscheidet der Disziplinarberufungssenat in der Sache selbst, so ist er berechtigt, das Erkenntnis in jeder Richtung zu ändern, zum Nachteil des Beschuldigten jedoch nur im Umfang der Anfechtung.
-(3) Ist die Berufung lediglich zugunsten des Beschuldigten ergriffen worden, so darf weder der Disziplinarberufungssenat noch im Falle einer Zurückverweisung an den Disziplinarrat der Disziplinarrat eine strengere Strafe als in dem angefochtenen Erkenntnis verhängen.
-(4) Über die mündliche Verhandlung ist eine Niederschrift im Sinne des § 53 aufzunehmen.
-
-## § 63
-<!-- {"label":"§ 63","id":"NOR40023382","since":"2001-09-01"} -->
-
-**Erkenntnisse des Disziplinarberufungssenates**
-§ 63. (1) Erkenntnisse, die auf Grund einer mündlichen Verhandlung gefällt werden, sind samt den wesentlichen Gründen sogleich zu verkünden. Ausfertigungen des Erkenntnisses samt Gründen sind dem Disziplinarrat, dem Disziplinaranwalt, dem Beschuldigten, im Falle der Bestellung eines Verteidigers aber diesem, zuzustellen. Eine Ausfertigung des Erkenntnisses ist weiters der Apothekerkammer zu übermitteln.
-(2) Hinsichtlich der Kosten des Verfahrens im Falle eines Schuldspruches ist § 54 anzuwenden. Dem verurteilten Beschuldigten fallen auch die Kosten des Rechtsmittelverfahrens zur Last, sofern sie nicht durch ein gänzlich erfolglos gebliebenes Rechtsmittel des Disziplinaranwaltes verursacht worden sind.
-(3) Wird der Beschuldigte im Rechtsmittelverfahren teilweise freigesprochen, so sind die auf den Freispruch entfallenden Kosten, soweit es tunlich ist, nicht zu ersetzen. Wird einer bloß wegen des Strafausspruches erhobenen Berufung des Beschuldigten auch nur teilweise Folge gegeben und die Strafe zu seinen Gunsten abgeändert, so sind die Kosten des Berufungsverfahrens dem Berufungswerber nicht aufzuerlegen.
-
-## § 64
-<!-- {"label":"§ 64","id":"NOR40023383","since":"2001-09-01"} -->
-
-§ 64. Über Beschwerden entscheidet der Disziplinarberufungssenat ohne mündliche Verhandlung mit Beschluss.
-
-## § 65
-<!-- {"label":"§ 65","id":"NOR40023384","since":"2001-09-01"} -->
-
-**Rechtsmittelbelehrung**
-§ 65. Entscheidungen des Disziplinarberufungssenates haben, wenn dem Standpunkt des Beschuldigten nicht vollinhaltlich Rechnung getragen wird, auf die Möglichkeit einer Beschwerde beim Verwaltungsgerichtshof, auf die bei der Einbringung einer solchen Beschwerde einzuhaltende Frist sowie auf das Formalerfordernis der Unterschrift eines Rechtsanwaltes hinzuweisen.
+**Beschwerde an das Verwaltungsgericht des Landes**
+§ 57. (1) Über Beschwerden gegen Erkenntnisse und Beschlüsse des Disziplinarrates entscheidet das Verwaltungsgericht des Landes.
+(2) Beschwerdelegitimiert sind der Beschuldigte und der Disziplinaranwalt.
+(3) Gegen verfahrensleitende Verfügungen ist eine abgesonderte Beschwerde nicht zulässig.
+(4) Erkenntnisse und Beschlüsse des Verwaltungsgerichts des Landes in Disziplinarangelegenheiten sind der Österreichischen Apothekerkammer zur Kenntnis zu bringen.
+(5) Das Recht auf Revision gegen Erkenntnisse des Verwaltungsgerichts des Landes gemäß Art. 133 Abs. 1 Z 1 B-VG steht auch dem Disziplinaranwalt zu.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40023385","since":"2001-09-01"} -->
+<!-- {"label":"§ 66","id":"NOR40150121","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vollzug der Entscheidungen**
 § 66. (1) Jede in Rechtskraft erwachsene Disziplinarstrafe ist in ein vom Kammeramt zu führendes Disziplinarregister einzutragen. Disziplinarstrafen nach § 41 Abs. 1 Z 5 und 6 sind der zuständigen Bezirksverwaltungsbehörde sowie dem Landeshauptmann mitzuteilen.
-(2) Die verhängten Geldstrafen sowie die Kosten des Disziplinarverfahrens fließen der Österreichischen Apothekerkammer zu. Sie werden im Verwaltungswege eingebracht.
-(3) Wenn die unverzügliche Zahlung einer Geldstrafe oder der Verfahrenskosten den Zahlungspflichtigen unbillig hart träfe, hat der Disziplinarrat beziehungsweise der Disziplinarberufungssenat auf Antrag durch Bescheid einen angemessenen Aufschub oder die Zahlung in Raten zu gewähren. Gegen einen solchen Bescheid steht kein Rechtsmittel zu.
+(2) Die verhängten Geldstrafen sowie die Kosten des Disziplinarverfahrens vor dem Disziplinarrat fließen der Österreichischen Apothekerkammer zu. Sie werden im Verwaltungswege eingebracht.
+(3) Wenn die unverzügliche Zahlung einer Geldstrafe oder der Verfahrenskosten den Zahlungspflichtigen unbillig hart träfe, hat der Disziplinarrat auf Antrag durch Bescheid einen angemessenen Aufschub oder die Zahlung in Raten zu gewähren.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40023386","since":"2001-09-01"} -->
@@ -778,37 +713,31 @@ Ist ein zum Tatbestand gehörender Erfolg erst nach Beendigung des disziplinäre
 (5) Wird jemand zu mehr als einer Disziplinarstrafe oder neuerlich rechtskräftig verurteilt, bevor eine oder mehrere frühere Verurteilungen getilgt sind, so tritt die Tilgung aller Verurteilungen nur gemeinsam ein. Die Tilgungsfrist bestimmt sich in diesem Fall nach der Einzelfrist, die am spätesten enden würde, verlängert sich aber um so viele Jahre, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40023387","since":"2001-09-01"} -->
+<!-- {"label":"§ 68","id":"NOR40150122","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Aufwandsentschädigungen**
-§ 68. (1) Die Mitglieder des Disziplinarrates, des Disziplinarberufungssenates und die Disziplinaranwälte üben ihre Funktion ebenso wie ihre Stellvertreter - unbeschadet der vorgesehenen Aufwands- und Funktionsentschädigungen - ehrenamtlich aus.
+§ 68. (1) Die Mitglieder des Disziplinarrates und der Disziplinaranwalt üben ihre Funktion ebenso wie ihre Stellvertreter unbeschadet der vorgesehenen Aufwands- und Funktionsentschädigungen ehrenamtlich aus.
 (2) Die Apothekerkammer hat den im Abs. 1 genannten Personen eine angemessene Aufwandsentschädigung sowie den Ersatz der notwendigen Barauslagen einschließlich der Kosten für Reise und Unterkunft entsprechend der Gebührenstufe 5 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der jeweils geltenden Fassung zu leisten. Die Höhe der Aufwandsentschädigung wird vom Kammervorstand unter Berücksichtigung der jeweiligen Funktion und des damit verbundenen Zeit- und Arbeitsaufwandes festgesetzt.
-(3) Die Kanzleigeschäfte des Disziplinarrates und des Disziplinarberufungssenates sind von der Apothekerkammer zu führen.
-(4) Die durch die Tätigkeit des Disziplinarrates und des Disziplinarberufungssenates anfallenden Kosten werden von der Apothekerkammer getragen.
+(3) Die Kanzleigeschäfte des Disziplinarrates sind von der Apothekerkammer zu führen.
+(4) Die durch die Tätigkeit des Disziplinarrates anfallenden Kosten werden von der Apothekerkammer getragen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40023388","since":"2001-09-01"} -->
+<!-- {"label":"§ 69","id":"NOR40150123","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Ordnungsstrafen**
 § 69. (1) Der Kammervorstand kann gegen Mitglieder wegen Vernachlässigung der ihnen gegenüber der Kammer obliegenden Pflichten, insbesondere Unterlassung der Meldungen gemäß § 8 Abs. 5, wegen Nichterscheinens trotz Vorladung oder wegen Störung der Ordnung in der Kammer Ordnungsstrafen bis zur Hälfte des Betrages der Gehaltskassenumlage verhängen, die für einen im Volldienst angestellten Apotheker auf Grund der Bestimmungen des Gehaltskassengesetzes, BGBl. Nr. 254/1959, jeweils zu leisten ist.
-(2) Die gleiche Befugnis steht dem Vorsitzenden des Disziplinarrates und des Disziplinarberufungssenates gegen Personen, die die Disziplinarverhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, zu, wenn die Ermahnung und vorausgegangene Androhung der Ordnungsstrafe erfolglos bleibt.
+(2) Die gleiche Befugnis steht dem Vorsitzenden des Disziplinarrates gegen Personen, die die Disziplinarverhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, zu, wenn die Ermahnung und vorausgegangene Androhung der Ordnungsstrafe erfolglos bleibt.
 (3) Die gleichen Ordnungsstrafen können gegen Personen verhängt werden, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen, sowie gegen Zeugen, die sich ihrer Verpflichtung zum Erscheinen im Disziplinarverfahren entziehen.
 (4) Vor der Verhängung der Ordnungsstrafe ist, außer im Falle der Störung der Ordnung in der Kammer, dem Betroffenen gemäß § 45 Abs. 3 Allgemeines Verwaltungsverfahrensgesetz 1991 Gelegenheit zu geben, sich schriftlich oder mündlich zu rechtfertigen.
-(5) Gegen die Verhängung einer Ordnungsstrafe steht innerhalb von zwei Wochen die Berufung an den Disziplinarberufungssenat zu. Sie ist bei der Stelle, die die Ordnungsstrafe verhängt hat, einzubringen und hat aufschiebende Wirkung.
-(6) Gegen die Entscheidung des Disziplinarberufungssenates ist ein Rechtsmittel nicht zulässig.
-(7) Die verhängten Ordnungsstrafen fließen der Apothekerkammer zu. Sie können im Verwaltungswege eingebracht werden.
+(5) Die verhängten Ordnungsstrafen fließen der Apothekerkammer zu. Sie können im Verwaltungswege eingebracht werden.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40023389","since":"2001-09-01"} -->
+<!-- {"label":"§ 70","id":"NOR40150124","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Anwendung anderer gesetzlicher Bestimmungen**
 § 70. (1) Für die Berechnung von Fristen, die Beratung und Abstimmung sowie die Wiederaufnahme des Verfahrens gelten sinngemäß die Bestimmungen der Strafprozessordnung, soweit sich aus den Bestimmungen des vierten Abschnittes dieses Bundesgesetzes nicht anderes ergibt.
-(2) Für die Wiedereinsetzung gelten sinngemäß die Bestimmungen der Strafprozessordnung. Über einen Antrag auf Wiedereinsetzung entscheidet die Disziplinarbehörde, bei der die versäumte Prozesshandlung vorzunehmen war. Gegen die Verweigerung der Wiedereinsetzung ist kein Rechtsmittel zulässig.
-(3) Im Übrigen sind
-- 1. im Verfahren vor dem Disziplinarrat die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes mit Ausnahme der §§ 2 bis 4, 12, 42 Abs. 1 und 2, 51, 51a, 57, 63 Abs. 1 und 5 erster und zweiter Satz zweiter Halbsatz, 64 Abs. 2, 64a, 67a bis h, 68 Abs. 2 und 3 und 75 bis 80,
-- 2. im Verfahren vor dem Disziplinarberufungssenat die Bestimmungen der Strafprozessordnung über Rechtsmittel gegen Urteile der Bezirksgerichte und
-- 3. im Verfahren vor dem Disziplinarrat und dem Disziplinarberufungssenat die Bestimmungen des Zustellgesetzes, BGBl. Nr. 200/1982,
-insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des vierten Abschnittes dieses Bundesgesetzes nicht anderes ergibt und die Anwendung der Bestimmungen der Strafprozessordnung mit den Grundsätzen und Eigenheiten des Disziplinarverfahrens vereinbar ist.
+(2) Für die Wiedereinsetzung gelten sinngemäß die Bestimmungen der Strafprozessordnung. Diese kann auch gegen die Versäumung einer mündlichen Verhandlung beantragt werden.
+(3) Im Übrigen sind im Verfahren vor dem Disziplinarrat die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes mit Ausnahme der §§ 2 bis 4, 12, 42 Abs. 1 und 2, 51, 57, 63 Abs. 1 und 5 erster und zweiter Satz zweiter Halbsatz, 64 Abs. 2, 64a, 68 Abs. 2 und 3 und 75 bis 80 insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des vierten Abschnittes dieses Bundesgesetzes nicht anderes ergibt und die Anwendung der Bestimmungen der Strafprozessordnung mit den Grundsätzen und Eigenheiten des Disziplinarverfahrens vereinbar ist.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40114591","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
@@ -847,7 +776,7 @@ insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des vierten Absch
 (3) Die näheren dienstrechtlichen Bestimmungen einschließlich der Anstellungserfordernisse sowie der gehalts- und pensionsrechtlichen Bestimmungen werden in einer Dienstordnung geregelt. Die Dienstordnung ist vom Kammervorstand zu beschließen und unverzüglich dem Bundesminister für soziale Sicherheit und Generationen zur Kenntnis zu bringen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40150125","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 74","id":"NOR40150126","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **6. Abschnitt**
 **Finanzen und Kontrolle**
@@ -857,14 +786,6 @@ insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen des vierten Absch
 (3) Die Apothekenleiter sind verpflichtet, der Apothekerkammer die für die Bemessung der Kammerumlage erforderlichen Daten bekannt zu geben und die notwendigen Auskünfte zu erteilen sowie die erforderlichen Unterlagen zur Verfügung zu stellen. Die Apothekerkammer ist berechtigt, die Vorlage von Nachweisen, insbesondere von steuerbehördlich bestätigten Umsatzsteuererklärungen, zu verlangen. Wird diesen Verpflichtungen nicht rechtzeitig und vollständig entsprochen, kann die Vorschreibung auf Grund einer Schätzung erfolgen; diese ist unter Berücksichtigung aller für die Errechnung der Kammerumlage bedeutsamen Umstände vorzunehmen.
 (4) Erste Instanz für das Verfahren über die Kammerumlage ist der Präsident. Gegen Beschlüsse des Präsidenten steht den Betroffenen das Recht der Beschwerde an eine bei der Apothekerkammer in Wien errichtete Umlagenschiedskommission (§ 75) zu.
 (5) Rückständige Umlagen, Gebühren für Sonderleistungen und sonstige Pflichtbeiträge können nach Ausstellung eines Rückstandsausweises durch den Präsidenten nach dem Verwaltungsvollstreckungsgesetz 1991, BGBl. Nr. 53, eingebracht werden.
-
-## § 75
-<!-- {"label":"§ 75","id":"NOR40023394","since":"2001-09-01"} -->
-
-**Umlagenschiedskommission**
-§ 75. (1) Gegen die Vorschreibung der Kammerumlage steht dem Umlagepflichtigen das Rechtsmittel des Rekurses an die bei der Apothekerkammer für die jeweilige Funktionsperiode errichtete Umlagenschiedskommission zu.
-(2) Die Umlagenschiedskommission besteht aus einem Vorsitzenden und zwei Beisitzern. Der Vorsitzende und sein Stellvertreter werden über Ersuchen der Apothekerkammer vom Bundesministerium für soziale Sicherheit und Generationen aus dem Stand der rechtskundigen Beamten nominiert. Je ein Beisitzer wird von den Abteilungsausschüssen der selbständigen Apotheker und der angestellten Apotheker bestellt. In gleicher Weise ist ein Stellvertreter für den Vorsitzenden und ein Ersatzmitglied für jeden Beisitzer zu bestellen.
-(3) Die Schiedskommission entscheidet in nicht öffentlicher Sitzung endgültig.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40114592","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
@@ -906,14 +827,14 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (3) Die beschlossenen Rechtsakte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung im Volltext im offiziellen Kundmachungsorgan der Österreichischen Apothekerkammer (Österreichische Apotheker-Zeitung) kundzumachen und treten, soweit sie keinen späteren Inkrafttretenszeitpunkt vorsehen, nach Ablauf des Tags der Kundmachung in Kraft. Gleichzeitig mit der Kundmachung im offiziellen Kundmachungsorgan der Österreichischen Apothekerkammer sind die beschlossenen Rechtsakte durch die Österreichische Apothekerkammer im Volltext einschließlich des Kundmachungszeitpunkts auch im Internet (auf der Homepage der Österreichischen Apothekerkammer) allgemein zugänglich zu veröffentlichen.
 
 ## § 79b
-<!-- {"label":"§ 79b","id":"NOR40114598","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
+<!-- {"label":"§ 79b","id":"NOR40150127","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Aufsichtsrecht**
 § 79b. (1) Die Apothekerkammer untersteht im eigenen Wirkungsbereich der Aufsicht des Bundesministers für Gesundheit. Der Bundesminister für Gesundheit ist berechtigt, sich über die Rechtmäßigkeit der Verwaltungsführung zu unterrichten; auf sein Verlangen hat die Apothekerkammer die erforderlichen Auskünfte zu erteilen.
-(2) Beschlüsse der Organe der Apothekerkammer, mit Ausnahme der Beschlüsse des Disziplinarrates, die gegen bestehende Vorschriften verstoßen, sind vom Bundesminister für Gesundheit aufzuheben. Die Apothekerkammer hat auf Verlangen der Aufsichtsbehörde die von ihr bezeichneten Beschlüsse vorzulegen.
+(2) Beschlüsse der Organe der Apothekerkammer, mit Ausnahme der Beschlüsse des Disziplinarrates, die gegen bestehende Vorschriften verstoßen, sind vom Bundesminister für Gesundheit aufzuheben. Die Apothekerkammer hat auf Verlangen der Aufsichtsbehörde die von ihr bezeichneten Beschlüsse vorzulegen. Gegen Bescheide des Bundesministers für Gesundheit steht der Österreichischen Apothekerkammer das Recht der Beschwerde an das Verwaltungsgericht des Landes zu.
 
 ## § 79c
-<!-- {"label":"§ 79c","id":"NOR40114599","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
+<!-- {"label":"§ 79c","id":"NOR40150128","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Rechtsakte im eigenen Wirkungsbereich**
 § 79c. (1) Die Apothekerkammer hat
@@ -933,10 +854,7 @@ nach Beschlussfassung der Aufsichtsbehörde vorzulegen.
 (4) Der Präsident der Apothekerkammer kann einen in Aussicht genommenen Beschluss eines Rechtsaktes gemäß Abs. 1 Z 1 bis 9 vor der Beschlussfassung der Aufsichtsbehörde zur Prüfung vorlegen. Die Aufsichtsbehörde kann den in Aussicht genommenen Beschluss zur Verbesserung zurückstellen, insbesondere wenn dieser gesetzlichen Vorschriften widerspricht.
 (5) Die beschlossenen Rechtsakte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung im Volltext im offiziellen Kundmachungsorgan der Österreichischen Apothekerkammer kundzumachen und treten, soweit sie keinen späteren Inkrafttretenszeitpunkt vorsehen, nach Ablauf des Tags der Kundmachung in Kraft. Gleichzeitig mit der Kundmachung im offiziellen Kundmachungsorgan der Österreichischen Apothekerkammer sind die beschlossenen Rechtsakte durch die Österreichische Apothekerkammer im Volltext einschließlich des Kundmachungszeitpunkts auch im Internet (auf der Homepage der Österreichischen Apothekerkammer) allgemein zugänglich zu veröffentlichen. Eine Aufhebung gemäß Abs. 2 ist ebenfalls im Volltext im offiziellen Kundmachungsorgan der Österreichischen Apothekerkammer kundzumachen sowie gleichzeitig im Internet allgemein zugänglich zu veröffentlichen.
 (6) Die Umlagenordnung gemäß Abs. 1 Z 4 wird mit 1. Jänner des Kalenderjahres, für welches die Umlagenordnung erlassen bzw. die Umlage festgesetzt wurde, wirksam, soweit sie bis spätestens 30. Juni des betroffenen Kalenderjahres kundgemacht wurde.
-(7) Die Bestellung
-- 1. der weiteren Beisitzer aus dem Stand der Apotheker beim Disziplinarberufungssenat und ihrer Stellvertreter (§ 58) und
-- 2. des Disziplinaranwaltes und seines Stellvertreters beim Disziplinarrat (§ 42)
-bedarf der Genehmigung des Bundesministers für Gesundheit. Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
+(7) Die Bestellung des Disziplinaranwaltes und seines Stellvertreters bedarf der Genehmigung des Bundesministers für Gesundheit. Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
 
 ## § 79d
 <!-- {"label":"§ 79d","id":"NOR40114600","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
@@ -978,14 +896,14 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 (13) § 7 Abs. 7, § 9 Abs. 1, § 13 Abs. 1 Z 1, § 17 Abs. 4, § 32 Abs. 6, § 43 Abs. 2, § 45 Abs. 4, § 47 Abs. 3, § 48 Abs. 2 und 3, § 50, § 57 samt Überschrift, § 66 Abs. 2 und 3, § 68 Abs. 1, 3 und 4, § 69, § 70 Abs. 2 und 3, § 74 Abs. 4, § 79b Abs. 2, § 79c Abs. 7 und § 82 Z 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 58 bis 65 samt Überschrift und § 75 samt Überschrift treten mit Ablauf des 31.12.2013 außer Kraft.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40023401","since":"2001-09-01"} -->
+<!-- {"label":"§ 82","id":"NOR40150130","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vollziehung**
 § 82. Mit der Vollziehung dieses Bundesgesetzes sind
 - 1. hinsichtlich des § 80 der Bundesminister für Finanzen,
 - 2. im Übrigen der Bundesminister für soziale Sicherheit und Generationen,
   - a) hinsichtlich der §§ 3 und 4 im Einvernehmen mit den jeweils zuständigen Bundesminister,
-  - b) hinsichtlich des § 46 und des § 47 Abs. 6 sowie der Bestellung des Vorsitzenden des Disziplinarberufungssenates der Apothekerkammer beim Bundesministerium für soziale Sicherheit und Generationen und seines Stellvertreters im Einvernehmen mit dem Bundesminister für Justiz
+  - b) hinsichtlich des § 46 und des § 47 Abs. 6 im Einvernehmen mit dem Bundesminister für Justiz
 betraut.
 
 ## Art. 24

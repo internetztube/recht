@@ -339,7 +339,7 @@ sofern die Aufsicht durch einen Notarzt oder einen sonstigen fachlich geeigneten
 (4) Der Bundesminister für soziale Sicherheit und Generationen hat nähere Bestimmungen über Form und Inhalt der Berufs- und Tätigkeitsausweise und der Fortbildungspässe durch Verordnung festzulegen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40027466","since":"2002-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR40150027","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Entziehung der Berufs- bzw. Tätigkeitsberechtigung**
 § 25. (1) Die Berechtigung zur Ausübung des Berufs bzw. von Tätigkeiten des Sanitäters ist durch die
@@ -359,7 +359,7 @@ in Österreich zuständige Bezirksverwaltungsbehörde wieder zu erteilen.
 - 1. der Einrichtung, in der der Betroffene zuletzt tätig war,
 - 2. den Landeshauptmännern und
 - 3. dem Bundesminister für soziale Sicherheit und Generationen nachrichtlich zur Kenntnis zu bringen.
-(5) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40078486","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
@@ -612,7 +612,7 @@ erfolgreich abgeschlossen haben, sind berechtigt, eine verkürzte Ausbildung zum
 (3) Der Bundesminister für soziale Sicherheit und Generationen hat durch Verordnung die Gesundheitsberufe gemäß Abs. 1 und 2 sowie nähere Bestimmungen insbesondere über Inhalte und Dauer der verkürzten Ausbildungen gemäß Abs. 2 festzulegen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40027486","since":"2002-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR40150028","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **7. Abschnitt**
 **Modulbewilligungen, Modulleitung und Anrechnung**
@@ -621,14 +621,14 @@ erfolgreich abgeschlossen haben, sind berechtigt, eine verkürzte Ausbildung zum
 - 1. die für die Abhaltung des theoretischen Unterrichts erforderlichen Räumlichkeiten und Lehrmittel sowie Sozialräume zur Verfügung stehen,
 - 2. ein medizinisch-wissenschaftlicher sowie organisatorischer Leiter namhaft gemacht werden, die die Voraussetzungen gemäß § 46 erfüllen,
 - 3. das für die theoretische Ausbildung erforderliche Lehrpersonal vorhanden ist, das die Voraussetzungen gemäß § 47 erfüllt,
-- 4. für praktische Ausbildung entsprechende Einsatzfahrzeuge und - einrichtungen und fachlich und pädagogisch geeignete Praktikumsbegleiter vorhanden sind und
+- 4. für praktische Ausbildung entsprechende Einsatzfahrzeuge und – einrichtungen und fachlich und pädagogisch geeignete Praktikumsbegleiter vorhanden sind und
 - 5. hinsichtlich der Ausbildung in den Notfallkompetenzen erforderliche Praktikumsplätze in einer fachlich geeigneten Krankenanstalt sichergestellt sind.
 (2) Die Durchführung des Berufsmoduls bedarf der Bewilligung des auf Grund des Ausbildungsortes zuständigen Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn
 - 1. die für die Abhaltung des theoretischen Unterrichts erforderlichen Räumlichkeiten und Lehrmittel sowie Sozialräume zur Verfügung stehen,
 - 2. ein fachkompetenter und pädagogisch geeigneter organisatorischer Leiter namhaft gemacht wird,
 - 3. das für die theoretische Ausbildung erforderliche Lehrpersonal vorhanden ist.
 (3) Sind die Voraussetzungen gemäß Abs. 1 oder 2 bereits anfänglich nicht gegeben oder liegen diese nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist durch den Landeshauptmann zurückzunehmen.
-(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 bis 3 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40027487","since":"2002-07-01"} -->
@@ -678,7 +678,7 @@ erfolgreich absolviert wurden, sind auf Ausbildungen zum Sanitäter vom organisa
 - 4. die Erfolgskontrolle gemäß § 26.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40027491","since":"2002-07-01"} -->
+<!-- {"label":"§ 50","id":"NOR40150029","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **8. Abschnitt**
 **Fortbildungen und Rezertifizierungen**
@@ -689,7 +689,7 @@ erfolgreich absolviert wurden, sind auf Ausbildungen zum Sanitäter vom organisa
 innerhalb von jeweils zwei Jahren Fortbildungen in der Dauer von mindestens 16 Stunden zu besuchen.
 (2) Der Besuch der Fortbildung ist durch die Einrichtung gemäß § 23 Abs. 1, in der der Sanitäter tätig ist, im Fortbildungspass zu bestätigen. Die Eintragung berechtigt nach Maßgabe des § 16 zur weiteren auf zwei Jahre befristeten Ausübung des Berufs bzw. von Tätigkeiten des Sanitäters.
 (3) Wird die Bestätigung gemäß Abs. 2 verweigert, hat die nach dem Dienstort bzw. Ort der Ausübung von Tätigkeiten als Sanitäter zuständige Bezirksverwaltungsbehörde auf Antrag über die Eintragung zu entscheiden.
-(4) Gegen Bescheide gemäß Abs. 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40027492","since":"2002-07-01"} -->
@@ -755,43 +755,43 @@ sind zur Ausübung des Berufs des Rettungssanitäters mit Ausnahme der Defibrill
 § 56. Die Berechtigung zur berufsmäßigen Ausübung von Tätigkeiten des Sanitätsgehilfen vor Ablegung einer Ausbildung gemäß § 52 Abs. 7 MTF-SHD-G erlischt mit In-Kraft-Treten dieses Bundesgesetzes.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40027498","since":"2002-07-01"} -->
+<!-- {"label":"§ 57","id":"NOR40150030","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Personen mit Defibrillationsberechtigung**
 § 57. (1) Personen, die
 - 1. vor In-Kraft-Treten dieses Bundesgesetzes eine einschlägige praktische Tätigkeit von 100 Stunden durchgeführt und eine einschlägige theoretische Ausbildung von zumindest 76 Stunden in Einrichtungen gemäß § 23 Abs. 1 Z 1 bis 6 absolviert haben oder
 - 2. vor In-Kraft-Treten dieses Bundesgesetzes eine Sanitätsgrundausbildung oder eine weitere Sanitätsausbildung im Bundesheer erfolgreich abgeschlossen haben und
 - 3. eine aufrechte Berechtigung zur Durchführung der Defibrillation mit halbautomatischen Geräten gemäß § 44a MTF-SHD-G besitzen,
-ist durch Einrichtungen gemäß § 23 Abs. 1 auf Antrag und nach Nachweis der entsprechenden Kenntnisse und Fertigkeiten eine Bestätigung auszustellen. Die Bestätigung berechtigt zur Ausübung von Tätigkeiten des Rettungssanitäters und zur Führung der Tätigkeitsbezeichnung “Rettungssanitäter”/”Rettungssanitäterin”.
+ist durch Einrichtungen gemäß § 23 Abs. 1 auf Antrag und nach Nachweis der entsprechenden Kenntnisse und Fertigkeiten eine Bestätigung auszustellen. Die Bestätigung berechtigt zur Ausübung von Tätigkeiten des Rettungssanitäters und zur Führung der Tätigkeitsbezeichnung „Rettungssanitäter“/“Rettungssanitäterin“.
 (2) Für Personen gemäß Abs. 1 ist der Stichtag abweichend von § 15 der auf den Tag der letztmaligen erfolgreichen Rezertifizierung bzw. Erlangung der Berechtigung gemäß § 44a MTF-SHD-G folgende Monatserste.
 (3) Wird eine Bestätigung gemäß Abs. 1 nicht innerhalb von vier Monaten ab Antragstellung ausgestellt, hat der Landeshauptmann auf Antrag über die Berechtigung zu entscheiden.
-(4) Gegen Bescheide gemäß Abs. 3 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40027499","since":"2002-07-01"} -->
+<!-- {"label":"§ 58","id":"NOR40150031","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Personen ohne Defibrillationsberechtigung**
 § 58. (1) Personen, die
 - 1. vor In-Kraft-Treten dieses Bundesgesetzes eine einschlägige praktische Tätigkeit von 100 Stunden durchgeführt und eine einschlägige theoretische Ausbildung von zumindest 76 Stunden in Einrichtungen gemäß § 23 Abs. 1 Z 1 bis 6 absolviert haben oder
 - 2. vor In-Kraft-Treten dieses Bundesgesetzes eine Sanitätsgrundausbildung oder eine weitere Sanitätsausbildung im Bundesheer erfolgreich abgeschlossen haben und
 - 3. zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes keine Berechtigung gemäß § 44a MTF-SHD-G besitzen,
-ist durch Einrichtungen gemäß § 23 Abs. 1 auf Antrag und nach Nachweis der entsprechenden Kenntnisse und Fertigkeiten eine Bestätigung auszustellen. Die Bestätigung berechtigt zur Ausübung von Tätigkeiten des Rettungssanitäters mit Ausnahme der Defibrillation mit halbautomatischen Geräten und zur Führung der Tätigkeitsbezeichnung “Rettungssanitäter”/”Rettungssanitäterin”.
+ist durch Einrichtungen gemäß § 23 Abs. 1 auf Antrag und nach Nachweis der entsprechenden Kenntnisse und Fertigkeiten eine Bestätigung auszustellen. Die Bestätigung berechtigt zur Ausübung von Tätigkeiten des Rettungssanitäters mit Ausnahme der Defibrillation mit halbautomatischen Geräten und zur Führung der Tätigkeitsbezeichnung „Rettungssanitäter“/“Rettungssanitäterin“.
 (2) Personen gemäß Abs. 1 haben im Rahmen der Fortbildungspflicht gemäß § 50 eine Ausbildung in der Defibrillation mit halbautomatischen Geräten in der Dauer von mindestens acht Stunden erfolgreich zu absolvieren, wobei der Umfang dieser Ausbildung auf die Dauer gemäß § 50 anrechenbar ist. Wird die Ausbildung nicht fristgerecht erbracht, erlischt die Tätigkeitsberechtigung.
 (3) Für Personen gemäß Abs. 1 ist der Stichtag abweichend von § 15 der Tag des In-Kraft-Tretens dieses Bundesgesetzes. Für Personen, die eine Ausbildung gemäß Abs. 2 fristgerecht erfolgreich absolviert haben, ist der Stichtag der auf den Tag der Erlangung der Berechtigung zur Durchführung der Defibrillation mit halbautomatischen Geräten folgende Monatserste.
 (4) Wird eine Bestätigung gemäß Abs. 1 nicht innerhalb von vier Monaten ab Antragstellung ausgestellt, hat der Landeshauptmann auf Antrag über die Berechtigung zu entscheiden.
-(5) Gegen Bescheide gemäß Abs. 4 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40027500","since":"2002-07-01"} -->
+<!-- {"label":"§ 59","id":"NOR40150032","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Notfallsanitäter**
 § 59. (1) Personen, die
-- 1. auf Grund der §§ 55, 56, 57 oder 58 die Voraussetzungen zur Führung der Berufs- bzw. Tätigkeitsbezeichnung “Rettungssanitäter”/”Rettungssanitäterin” erfüllen und
+- 1. auf Grund der §§ 55, 56, 57 oder 58 die Voraussetzungen zur Führung der Berufs- bzw. Tätigkeitsbezeichnung „Rettungssanitäter“/“Rettungssanitäterin“ erfüllen und
 - 2. vor In-Kraft-Treten dieses Bundesgesetzes eine durch Einrichtungen gemäß § 23 Abs. 1 Z 1 bis 6 veranstaltete Ausbildung erfolgreich absolviert haben, die einer Ausbildung zum Notfallsanitäter gleichwertig ist,
-ist durch Einrichtungen gemäß § 23 Abs. 1 auf Antrag eine Bestätigung auszustellen. Die Bestätigung berechtigt zur Ausübung von Tätigkeiten des Notfallsanitäters und zur Führung der Berufs- bzw. Tätigkeitsbezeichnung “Notfallsanitäter”/”Notfallsanitäterin” nach Maßgabe dieses Bundesgesetzes. Voraussetzung für die Ausstellung der Bestätigung ist die erfolgreiche Überprüfung der Kenntnisse und Fertigkeiten. Die Einrichtungen haben durch entsprechende ergänzende Schulungen bis zum Ablauf des 31. Dezember 2011 allfällige fehlende erforderliche Kenntnisse und Fertigkeiten zu vermitteln.
+ist durch Einrichtungen gemäß § 23 Abs. 1 auf Antrag eine Bestätigung auszustellen. Die Bestätigung berechtigt zur Ausübung von Tätigkeiten des Notfallsanitäters und zur Führung der Berufs- bzw. Tätigkeitsbezeichnung „Notfallsanitäter“/“Notfallsanitäterin“ nach Maßgabe dieses Bundesgesetzes. Voraussetzung für die Ausstellung der Bestätigung ist die erfolgreiche Überprüfung der Kenntnisse und Fertigkeiten. Die Einrichtungen haben durch entsprechende ergänzende Schulungen bis zum Ablauf des 31. Dezember 2011 allfällige fehlende erforderliche Kenntnisse und Fertigkeiten zu vermitteln.
 (2) Ausbildungen gemäß Abs. 1 Z 2, die bei In-Kraft-Treten dieses Bundesgesetzes noch nicht abgeschlossen sind, sind fortzusetzen und längstens bis zum Ablauf des 31. Dezember 2002 abzuschließen. Für Absolventen dieser Ausbildungen ist Abs. 1 anzuwenden.
 (3) Wird eine Bestätigung gemäß Abs. 1 nicht innerhalb von vier Monaten ab Antragstellung ausgestellt, hat der Landeshauptmann auf Antrag über die Berechtigung zu entscheiden.
-(4) Gegen Bescheide gemäß Abs. 3 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40027501","since":"2002-07-01"} -->
