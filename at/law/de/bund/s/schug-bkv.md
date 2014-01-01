@@ -105,14 +105,14 @@ Die Feststellung über den Entfall von Einstufungsprüfungen trifft der das betr
 (4) Die erfolgreiche Ablegung einer Aufnahms- und Eignungsprüfung berechtigt hinsichtlich der jeweiligen Ausbildung zur Aufnahme in alle Schulen derselben Schulart (Schulform, Fachrichtung).
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40119683","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40150781","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **4. ABSCHNITT**
 **Unterrichtsordnung**
 **Modulbildung, Lehrfächerverteilung**
 § 11. (1) Die Studierenden sind vom Schulleiter unter Bedachtnahme auf die Vorschriften der Schulorganisation sowie allfälliger vom Lehrplan abweichender individueller Modulwahlen der Studierenden (§ 12) in Module einzuteilen (Modulbildung).
 (2) Der Schulleiter hat für jedes Halbjahr die lehrplanmäßigen Wochenstunden der Module den einzelnen Lehrern unter Beachtung pädagogischer und didaktischer Grundsätze, unter Bedachtnahme auf die Vorschriften über die Lehrverpflichtung und über die Lehrbefähigung sowie unter Berücksichtigung allfälliger hiermit vereinbarer Wünsche von Lehrern zuzuweisen (Lehrfächerverteilung).
-(3) Die Lehrfächerverteilung ist der Schulbehörde erster Instanz zur Kenntnis zu bringen.
+(3) Die Lehrfächerverteilung ist der zuständigen Schulbehörde zur Kenntnis zu bringen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40119684","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
@@ -169,7 +169,7 @@ Eine Befreiung gemäß Z 1 ist nur zulässig, wenn die Bildungsziele einschließ
 (2) Der Lehrer darf nur solche Unterrichtsmittel im Unterricht einsetzen, die nach dem Ergebnis seiner gewissenhaften Prüfung den Anforderungen nach Abs. 1 entsprechen oder vom zuständigen Bundesminister als den Anforderungen des Abs. 1 entsprechend für den Unterrichtsgebrauch geeignet erklärt worden sind.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40119689","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40150782","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Unterrichtssprache**
 § 17. (1) Unterrichtssprache ist die deutsche Sprache.
@@ -177,7 +177,7 @@ Eine Befreiung gemäß Z 1 ist nur zulässig, wenn die Bildungsziele einschließ
 - 1. dies durch besondere Gesetze angeordnet ist,
 - 2. es durch zwischenstaatliche Vereinbarung festgelegt wird oder
 - 3. an Privatschulen gemäß § 4 Abs. 3 des Schulorganisationsgesetzes die Auswahl der Studierenden nach der Sprache erfolgt.
-(3) Darüber hinaus kann die Schulbehörde erster Instanz auf Antrag des Schulleiters die Verwendung einer lebenden Fremdsprache als Unterrichtssprache in einer öffentlichen Schule anordnen, wenn dies
+(3) Darüber hinaus kann die zuständige Schulbehörde auf Antrag des Schulleiters die Verwendung einer lebenden Fremdsprache als Unterrichtssprache in einer öffentlichen Schule anordnen, wenn dies
 - 1. wegen der Zahl von fremdsprachigen Personen, die sich in Österreich aufhalten, oder
 - 2. zur besseren Ausbildung in Fremdsprachen
 zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 des Schulorganisationsgesetzes nicht beeinträchtigt wird. Diese Anordnung kann sich auch auf einzelne Module beziehen.
@@ -361,16 +361,16 @@ Die Klausurprüfung oder einzelne Klausurarbeiten können auch in Form einer vom
 (4) Der zuständige Bundesminister hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplan sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung die Prüfungsform gemäß Abs. 1 bis 3 festzulegen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40119702","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40150783","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Prüfungskommission**
-§ 34. (1) Vorsitzender der Prüfungskommission der Hauptprüfung der abschließenden Prüfung (einschließlich einer allenfalls vorgezogenen Teilprüfung) sowie der Vorprüfung in Form einer Fachbereichsarbeit ist der nach der Geschäftsverteilung des Amtes des Landesschulrates zuständige Landesschulinspektor oder ein anderer von der Schulbehörde erster Instanz zu bestellender Experte der betreffenden Schulart (zB Schulleiter, Abteilungsvorstand). Im Falle der Verhinderung des Vorsitzenden erfolgt die Vorsitzführung durch den Schulleiter oder einen von diesem zu bestellenden Vertreter. Vorsitzender der Prüfungskommission der Vorprüfung (ausgenommen die Vorprüfung in Form einer Fachbereichsarbeit) ist der Schulleiter oder ein von ihm zu bestellender Vertreter.
+§ 34. (1) Vorsitzender der Prüfungskommission der Hauptprüfung der abschließenden Prüfung (einschließlich einer allenfalls vorgezogenen Teilprüfung) sowie der Vorprüfung in Form einer Fachbereichsarbeit ist der nach der Geschäftsverteilung des Amtes des Landesschulrates zuständige Landesschulinspektor oder ein anderer von der zuständigen Schulbehörde zu bestellender Experte der betreffenden Schulart (zB Schulleiter, Abteilungsvorstand). Im Falle der Verhinderung des Vorsitzenden erfolgt die Vorsitzführung durch den Schulleiter oder einen von diesem zu bestellenden Vertreter. Vorsitzender der Prüfungskommission der Vorprüfung (ausgenommen die Vorprüfung in Form einer Fachbereichsarbeit) ist der Schulleiter oder ein von ihm zu bestellender Vertreter.
 (2) Neben dem Vorsitzenden sind Mitglieder der jeweiligen Prüfungskommission:
 - 1. der Schulleiter oder der zuständige Abteilungsvorstand, sofern der Schulleiter nicht gemäß Abs. 1 Vorsitzender ist, bei der Hauptprüfung (einschließlich einer allenfalls vorgezogenen Teilprüfung) und
 - 2. jene Lehrer, die den betreffenden Unterrichtsgegenstand unterrichtet haben, der ein Prüfungsgebiet der Vorprüfung (Mitglieder der Prüfungskommission der Vorprüfung), der vorgezogenen Teilprüfung (Mitglieder der Prüfungskommission der vorgezogenen Teilprüfung) bzw. der Hauptprüfung (Mitglieder der Prüfungskommission der Hauptprüfung) des betreffenden Prüfungskandidaten bildet (Prüfer).
 Setzt sich ein Prüfungsgebiet aus mehreren Unterrichtsgegenständen zusammen oder wurde ein Unterrichtsgegenstand von mehreren Lehrern unterrichtet, so hat der Schulleiter einen, wenn es die fachlichen Anforderungen erfordern, jedoch höchstens zwei der unterrichtenden Lehrer als Prüfer zu bestellen; im Prüfungsgebiet „Projekt“ an berufsbildenden höheren Schulen oder bei der Durchführung der Prüfung in Form einer Diplom- oder Abschlussarbeit können auch mehr als zwei der unterrichtenden Lehrer zu Prüfern bestellt werden.
 (3) Wenn ein Prüfer (Abs. 2) verhindert ist, hat der Schulleiter einen Vertreter zu bestellen.
-(4) Für einen Beschluss der Prüfungskommission ist - sofern im § 38 nicht anderes angeordnet wird - die Anwesenheit des Vorsitzenden und von zumindest zwei Dritteln der übrigen Mitglieder sowie die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Der Vorsitzende stimmt nicht mit, entscheidet jedoch im Falle der Stimmengleichheit.
+(4) Für einen Beschluss der Prüfungskommission ist – sofern im § 38 nicht anderes angeordnet wird – die Anwesenheit des Vorsitzenden und von zumindest zwei Dritteln der übrigen Mitglieder sowie die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Der Vorsitzende stimmt nicht mit, entscheidet jedoch im Falle der Stimmengleichheit.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40119703","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
@@ -393,21 +393,21 @@ Wenn es aus lehrplanmäßigen Gründen oder wegen der Dauer einer Ferialpraxis e
 (3) Jede Zulassung zum Antreten zur abschließenden Prüfung (einschließlich zur Wiederholung von Teilprüfungen) erfolgt auf Antrag des Prüfungskandidaten, wobei ein nicht gerechtfertigtes Fernbleiben von einer Wiederholung einer Teilprüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) zu einem Verlust der betreffenden Wiederholungsmöglichkeit (§ 40 Abs. 1) führt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40119705","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40150784","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
 § 37. (1) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit der Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
 (2) Die Aufgabenstellungen sind wie folgt zu bestimmen:
-- 1. für die einzelnen Prüfungsgebiete der Klausurprüfung (Klausurarbeiten), soweit in den nachstehenden Ziffern nicht anderes angeordnet wird, auf Vorschlag des Prüfers durch die Schulbehörde erster Instanz,
+- 1. für die einzelnen Prüfungsgebiete der Klausurprüfung (Klausurarbeiten), soweit in den nachstehenden Ziffern nicht anderes angeordnet wird, auf Vorschlag des Prüfers durch die zuständige Schulbehörde,
 - 2. für die einzelnen Prüfungsgebiete der Vorprüfung und der mündlichen Prüfung (mündliche Teilprüfungen) durch den Prüfer mit Zustimmung des Vorsitzenden der Prüfungskommission,
-- 3. für die Fachbereichsarbeit im Rahmen der Vorprüfung sowie für Themen einer Diplom- oder Abschlussarbeit im Rahmen der Klausurprüfung durch den Prüfer im Einvernehmen mit dem Prüfungskandidaten und der Schulbehörde erster Instanz,
-- 4. im Falle des Abs. 6 Z 1 auf Vorschlag des Prüfers durch die Schulbehörde erster Instanz oder im Falle der organisatorischen Undurchführbarkeit durch den Schulleiter im Einvernehmen mit dem Prüfer und
+- 3. für die Fachbereichsarbeit im Rahmen der Vorprüfung sowie für Themen einer Diplom- oder Abschlussarbeit im Rahmen der Klausurprüfung durch den Prüfer im Einvernehmen mit dem Prüfungskandidaten und der zuständigen Schulbehörde,
+- 4. im Falle des Abs. 6 Z 1 auf Vorschlag des Prüfers durch die zuständige Schulbehörde oder im Falle der organisatorischen Undurchführbarkeit durch den Schulleiter im Einvernehmen mit dem Prüfer und
 - 5. für Modulprüfungen durch den Prüfer.
 (3) Die Prüfung ist so zu gestalten, dass der Prüfungskandidat bei der Lösung der Aufgaben seine Kenntnisse des Prüfungsgebietes, seine Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes nachweisen kann.
 (4) Bei der Fachbereichsarbeit im Rahmen der Vorprüfung sowie der Diplom- oder Abschlussarbeit im Rahmen der Klausurprüfung ist in einem gegenüber Abs. 3 erhöhten Ausmaß auf die Selbständigkeit der Leistungen des Prüfungskandidaten zu achten. Während deren Erstellung ist der Prüfungskandidat kontinuierlich vom Prüfer zu betreuen.
 (5) Der Prüfungskandidat ist berechtigt, zur mündlichen Prüfung anzutreten, wenn die Klausurprüfung erfolgreich beendet ist oder nicht mehr als zwei Klausurarbeiten der Klausurprüfung mit „Nicht genügend“ beurteilt wurden; sofern es sich hiebei ausschließlich um schriftliche Klausurarbeiten handelt, hat der Prüfungskandidat bei der mündlichen Prüfung jeweils eine zusätzliche mündliche Teilprüfung abzulegen, wenn sie nicht ohnehin Prüfungsteile der mündlichen Prüfung sind. Wurden mehr als zwei Klausurarbeiten der Klausurprüfung mit „Nicht genügend“ beurteilt, so ist die Gesamtbeurteilung der abschließenden Prüfung mit „nicht bestanden“ festzusetzen. Bei der Anwendung dieses Absatzes bleiben gemäß § 35 Abs. 4 vorgezogen abgelegte Teilprüfungen außer Betracht.
 (6) Wurden Prüfungsgebiete der Klausurprüfung wegen gerechtfertigter Verhinderung nicht beurteilt, so ist der Prüfungskandidat berechtigt,
-- 1. die betreffenden Klausurarbeiten nach Möglichkeit im selben Prüfungstermin abzulegen, wovon die Schulbehörde erster Instanz in Kenntnis zu setzen ist, und
+- 1. die betreffenden Klausurarbeiten nach Möglichkeit im selben Prüfungstermin abzulegen, wovon die zuständige Schulbehörde in Kenntnis zu setzen ist, und
 - 2. zu allen mündlichen Teilprüfungen, mit Ausnahme derjenigen, die einem nicht beurteilten Prüfungsgebiet der Klausurprüfung entsprechen, anzutreten.
 Z 1 findet nicht Anwendung, wenn die Klausurprüfung wegen vorgetäuschter Leistungen nicht beurteilt wurde.
 (7) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung sowie von vorgezogenen Teilprüfungen von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
@@ -518,12 +518,12 @@ abzulegen.
 § 45. Wenn ein Studierender länger als zwei Wochen ununterbrochen dem gesamten Unterricht in den Sozialphasen fernbleibt, ohne sein Fernbleiben zu begründen, ist er schriftlich aufzufordern, innerhalb von zwei Wochen sein Fernbleiben zu rechtfertigen und eine Erklärung darüber abzugeben, ob er Studierender der Schule bleiben will.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12126972","since":"1997-03-01"} -->
+<!-- {"label":"§ 46","id":"NOR40150785","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Ausschluß von der Schule**
-§ 46. (1) Wenn ein Studierender durch schuldhaftes Fehlverhalten seine Pflichten (§ 43) in schwerwiegender Weise verletzt oder wenn das Verhalten des Studierenden eine dauernde Gefährdung der Sittlichkeit, der körperlichen Sicherheit oder des Eigentums von anderen Studierenden oder von an der Schule tätigen Lehrern oder sonstigen Bediensteten darstellt, ist der Studierende von der Schule auszuschließen. Bei Vorliegen der Voraussetzungen für einen Ausschluß aus der Schule hat die Schulkonferenz (Abteilungskonferenz) einen Antrag auf Ausschluß des Studierenden an die Schulbehörde erster Instanz zu stellen. Vor der Antragstellung ist dem Studierenden Gelegenheit zur Rechtfertigung zu geben. Bei Gefahr im Verzug hat der Schulleiter die Suspendierung des Studierenden vom weiteren Schulbesuch auszusprechen.
+§ 46. (1) Wenn ein Studierender durch schuldhaftes Fehlverhalten seine Pflichten (§ 43) in schwerwiegender Weise verletzt oder wenn das Verhalten des Studierenden eine dauernde Gefährdung der Sittlichkeit, der körperlichen Sicherheit oder des Eigentums von anderen Studierenden oder von an der Schule tätigen Lehrern oder sonstigen Bediensteten darstellt, ist der Studierende von der Schule auszuschließen. Bei Vorliegen der Voraussetzungen für einen Ausschluß aus der Schule hat die Schulkonferenz (Abteilungskonferenz) einen Antrag auf Ausschluß des Studierenden an die zuständigen Schulbehörde zu stellen. Vor der Antragstellung ist dem Studierenden Gelegenheit zur Rechtfertigung zu geben. Bei Gefahr im Verzug hat der Schulleiter die Suspendierung des Studierenden vom weiteren Schulbesuch auszusprechen.
 (2) Die Zulassung zu einer Externistenprüfung (§ 42) wird vom Ausschluß von der Schule nicht berührt.
-(3) Der Ausschluß ist von der Schulbehörde erster Instanz, die ihn rechtskräftig ausgesprochen hat, auf Antrag des Studierenden einzuschränken oder aufzuheben, wenn und soweit die Gründe für seine Verhängung weggefallen sind oder der mit der Verhängung angestrebte Sicherungszweck auf andere Weise erreicht werden kann.
+(3) Der Ausschluß ist von der zuständigen Schulbehörde, die ihn rechtskräftig ausgesprochen hat, auf Antrag des Studierenden einzuschränken oder aufzuheben, wenn und soweit die Gründe für seine Verhängung weggefallen sind oder der mit der Verhängung angestrebte Sicherungszweck auf andere Weise erreicht werden kann.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40119711","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
@@ -600,7 +600,7 @@ abzulegen.
 (3) Für jeden Studierendenvertreter ist ein Stellvertreter zu wählen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40119715","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 57","id":"NOR40150786","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Wahl der Studierendenvertreter**
 § 57. (1) Die Studierendenvertreter (§ 56 Abs. 2) und deren Stellvertreter (§ 56 Abs. 3) sind von den Studierenden in gleicher, unmittelbarer, geheimer und persönlicher Wahl für eine Funktionsdauer von zwei bis höchstens vier Halbjahren zu wählen. Aktiv und passiv zur Wahl berechtigt sind die ordentlichen Studierenden.
@@ -608,10 +608,10 @@ abzulegen.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 53/2010)
 (4) Die Studierendenvertreter (§ 56 Abs. 2) und deren Stellvertreter (§ 56 Abs. 3) werden von den Studierenden der Schule aus dem Schulverband gewählt.
 (5) Die Wahlen der Studierendenvertreter (§ 56 Abs. 2) und der Stellvertreter (§ 56 Abs. 3) haben unter der Leitung eines vom Schulleiter zu beauftragenden Studierenden möglichst zu einem Termin außerhalb der Unterrichtszeit stattzufinden.
-(6) Über die Anfechtung einer Wahl entscheidet der Schulleiter. Gegen die Entscheidung ist ein ordentliches Rechtsmittel nicht zulässig.
+(6) Über die Anfechtung einer Wahl entscheidet der Schulleiter. Gegen die Entscheidung ist ein Widerspruch nicht zulässig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40119716","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 58","id":"NOR40150787","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Schulgemeinschaftsausschuß**
 § 58. (1) In jeder Schule ist zur Förderung und Festigung der Schulgemeinschaft (§ 2) ein Schulgemeinschaftsausschuß zu bilden.
@@ -624,17 +624,17 @@ abzulegen.
 (4) Die Vertreter der Lehrer sowie je eines Stellvertreters sind von der Schulkonferenz aus dem Kreis der an der betreffenden Schule tätigen Lehrer in gleicher, unmittelbarer, geheimer und persönlicher Wahl zu wählen. Die Wahl erfolgt mittels Verhältniswahl. Der Schulleiter hat die für die Durchführung der Wahl erforderlichen Vorkehrungen zu treffen. Die Funktionsdauer beträgt zwei Halbjahre; die Schulkonferenz kann beschließen, daß die Wahl der Vertreter der Lehrer für die Dauer von vier Halbjahren erfolgt. § 57 Abs. 5 und 6 findet sinngemäß Anwendung.
 (5) Jedem Vertreter der Lehrer und jedem Vertreter der Studierenden kommt eine beschließende Stimme zu. Stimmenthaltung ist unzulässig. Der Schulleiter und an Privatschulen der Vertreter des Schulerhalters haben keine beschließende Stimme. Erforderlichenfalls können andere Personen als Sachverständige mit beratender Stimme eingeladen und Unterausschüsse eingerichtet werden.
 (6) Der Schulgemeinschaftsausschuß ist beschlußfähig, wenn der Schulleiter und mehr als die Hälfte der übrigen Mitglieder sowie mindestens je ein Vertreter der Studierenden und der Lehrer anwesend sind. Für einen Beschluß ist die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit entscheidet der Schulleiter.
-(7) Der Schulleiter hat für die Durchführung der gefaßten Beschlüsse des Schulgemeinschaftsausschusses zu sorgen; hält er einen derartigen Beschluß für rechtswidrig oder aus organisatorischen Gründen nicht durchführbar, hat er diesen auszusetzen und die Weisung der Schulbehörde erster Instanz einzuholen.
+(7) Der Schulleiter hat für die Durchführung der gefaßten Beschlüsse des Schulgemeinschaftsausschusses zu sorgen; hält er einen derartigen Beschluß für rechtswidrig oder aus organisatorischen Gründen nicht durchführbar, hat er diesen auszusetzen und die Weisung der zuständigen Schulbehörde einzuholen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12126985","since":"1997-03-01"} -->
+<!-- {"label":"§ 59","id":"NOR40150788","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **12. ABSCHNITT**
 **Erweiterte Schulgemeinschaft**
 **Kuratorium**
 § 59. (1) Zur Pflege und Förderung der zwischen Schulen und dem Wirtschaftsleben, Einrichtungen des Bildungswesens und anderen Einrichtungen des öffentlichen Lebens notwendigen engen Verbindung kann an den Schulen vom Schulgemeinschaftsausschuß ein Kuratorium errichtet werden.
 (2) Dem Kuratorium gehören der Schulleiter, Vertreter der Lehrer und der Studierenden der betreffenden Schule, Vertreter des Schulerhalters, Vertreter der gesetzlichen Interessensvertretungen der Arbeitgeber und der Arbeitnehmer und Vertreter sonstiger interessierter Einrichtungen als Mitglieder an.
-(3) Bei gemeinsamer Führung einer berufsbildenden Schule für Berufstätige mit einer dem Geltungsbereich des Schulunterrichtsgesetzes unterliegenden berufsbildenden mittleren oder höheren Schule hat die Aufgaben gemäß Abs. 1 nur ein Kuratorium wahrzunehmen, welches von der Schulbehörde erster Instanz errichtet wird.
+(3) Bei gemeinsamer Führung einer berufsbildenden Schule für Berufstätige mit einer dem Geltungsbereich des Schulunterrichtsgesetzes unterliegenden berufsbildenden mittleren oder höheren Schule hat die Aufgaben gemäß Abs. 1 nur ein Kuratorium wahrzunehmen, welches von der zuständigen Schulbehörde errichtet wird.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12126986","since":"1997-03-01"} -->
@@ -645,52 +645,53 @@ abzulegen.
 § 60. In den Angelegenheiten dieses Bundesgesetzes ist der nichteigenberechtigte Studierende (Aufnahmsbewerber, Prüfungskandidat) zum selbständigen Handeln befugt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12126987","since":"1997-03-01"} -->
+<!-- {"label":"§ 61","id":"NOR40150789","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Verfahren**
-§ 61. (1) Für Entscheidungen auf Grund dieses Bundesgesetzes, die von anderen Organen als den Schulbehörden des Bundes (Schulleiter, Abteilungsvorstand, Lehrerkonferenz, Prüfungskommission usw.) zu erlassen sind, sind die Abs. 2 bis 4 anzuwenden.
+§ 61. (1) Für Entscheidungen auf Grund dieses Bundesgesetzes, die von anderen Organen als den Schulbehörden des Bundes (Schulleiter, Abteilungsvorstand, Lehrerkonferenz, Prüfungskommission usw.) zu erlassen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung und sind die Absätze 2 bis 4 anzuwenden.
 (2) Der Erlassung einer Entscheidung hat die Feststellung des maßgebenden Sachverhaltes, soweit er nicht von vornherein klar gegeben ist, durch Beweise voranzugehen. Als Beweismittel kommt alles in Betracht, was zur Feststellung des maßgebenden Sachverhaltes geeignet und nach Lage des einzelnen Falles zweckdienlich ist. Dem Studierenden (Aufnahmsbewerber, Prüfungskandidaten) ist, sofern der Sachverhalt nicht von vornherein klar gegeben ist oder seinem Standpunkt nicht vollinhaltlich Rechnung getragen werden soll, Gelegenheit zu geben, zu den Sachverhaltsfeststellungen Stellung zu nehmen.
-(3) Entscheidungen können sowohl mündlich als auch schriftlich erlassen werden. Sofern einem Antrag nicht vollinhaltlich stattgegeben wird, kann innerhalb der Berufungsfrist (§ 62 Abs. 1) eine schriftliche Ausfertigung der Entscheidung verlangt werden.
+(3) Entscheidungen können sowohl mündlich als auch schriftlich erlassen werden. Sofern einem Antrag nicht vollinhaltlich stattgegeben wird, kann innerhalb der Widerspruchsfrist (§ 62 Abs. 1) eine schriftliche Ausfertigung der Entscheidung verlangt werden.
 (4) Die schriftliche Ausfertigung einer Entscheidung hat zu enthalten:
 - 1. Bezeichnung und Standort der Schule, Bezeichnung des entscheidenden Organs;
 - 2. den Inhalt der Entscheidung unter Anführung der angewendeten Gesetzesstellen;
 - 3. die Begründung, wenn dem Standpunkt des Studierenden (Aufnahmsbewerbers, Prüfungskandidaten) nicht vollinhaltlich Rechnung getragen wird;
 - 4. Datum der Entscheidung;
 - 5. die Unterschrift des entscheidenden Organs, bei Kollegialorganen des Vorsitzenden;
-- 6. die Rechtsmittelbelehrung, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
+- 6. die Belehrung über die Widerspruchsmöglichkeit, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40119717","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 62","id":"NOR40150790","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
-**Berufung**
-§ 62. (1) Gegen die Entscheidungen gemäß § 61 ist, sofern ein Rechtsmittel nicht ausgeschlossen ist, die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter hat die Berufung unter Anschluß aller zur Verfügung stehenden Beweismittel unverzüglich der Schulbehörde erster Instanz vorzulegen.
-(2) Die Frist für die Einbringung der Berufung beginnt im Falle der mündlichen Verkündung der Entscheidung mit dieser, im Falle der schriftlichen Ausfertigung der Entscheidung jedoch mit der Zustellung.
-(3) In den Fällen, in denen nach Ablegung eines Kolloquiums gegen die Beendigung des Schulbesuches (§ 32) Berufung eingebracht wird, hat die Schulbehörde erster Instanz die behauptete unrichtige Beurteilung des Kolloquiums mit „Nicht genügend” bzw. die Nichtbeurteilung des Kolloquiums wegen vorgetäuschter Leistungen zu überprüfen. Wenn die Unterlagen zur Feststellung, dass eine Nichtbeurteilung oder eine auf „Nicht genügend” lautende Beurteilung unrichtig oder richtig war, nicht ausreichen, ist das Verfahren zu unterbrechen und der Berufungswerber zu einem neuerlichen Kolloquium, dem ein Vertreter der Schulbehörde erster Instanz beizuwohnen hat, zuzulassen.
-(4) Gegen eine Entscheidung der Schulbehörde erster Instanz ist kein ordentliches Rechtsmittel zulässig.
+**Provisorialverfahren (Widerspruch)**
+§ 62. (1) Gegen die Entscheidungen gemäß § 61 ist, sofern ein solcher nicht ausgeschlossen ist, Widerspruch an die zuständige Schulbehörde zulässig. Der Widerspruch ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter hat den Widerspruch unter Anschluß aller zur Verfügung stehenden Beweismittel unverzüglich der zuständigen Schulbehörde vorzulegen.
+(2) Die Frist für die Einbringung des Widerspruchs beginnt im Falle der mündlichen Verkündung der Entscheidung mit dieser, im Falle der schriftlichen Ausfertigung der Entscheidung jedoch mit der Zustellung.
+(3) In den Fällen, in denen nach Ablegung eines Kolloquiums gegen die Beendigung des Schulbesuches (§ 32) Widerspruch eingebracht wird, hat die zuständige Schulbehörde die behauptete unrichtige Beurteilung des Kolloquiums mit „Nicht genügend” bzw. die Nichtbeurteilung des Kolloquiums wegen vorgetäuschter Leistungen zu überprüfen. Wenn die Unterlagen zur Feststellung, dass eine Nichtbeurteilung oder eine auf „Nicht genügend” lautende Beurteilung unrichtig oder richtig war, nicht ausreichen, ist das Verfahren zu unterbrechen und der Widerspruchswerber zu einem neuerlichen Kolloquium, dem ein Vertreter der zuständigen Schulbehörde beizuwohnen hat, zuzulassen.
+(4) Mit Einbringen des Widerspruches tritt die (provisoriale) Entscheidung der Organe in den Angelegenheiten des § 61 außer Kraft. In diesen Fällen hat die zuständige Schulbehörde das Verwaltungsverfahren einzuleiten und die Entscheidung mit Bescheid zu treffen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12126989","since":"1997-03-01"} -->
+<!-- {"label":"§ 63","id":"NOR40150791","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Entscheidungspflicht**
-§ 63. (1) In den Fällen des § 61 Abs. 1 haben die zuständigen Organe über Anträge des Studierenden (Aufnahmsbewerbers, Prüfungskandidaten) innerhalb von zwei Wochen die Entscheidung zu erlassen. Bei Nichteinhaltung dieser Fristen geht die Zuständigkeit zur Entscheidung auf schriftlichen Antrag des Studierenden (Aufnahmsbewerbers, Prüfungskandidaten) auf die Schulbehörde erster Instanz über. Ein solcher Antrag ist unmittelbar bei der Schulbehörde erster Instanz einzubringen. Der Antrag ist abzuweisen, wenn die Verzögerung der Entscheidung nicht ausschließlich auf ein Verschulden des zuständigen Organes zurückzuführen ist.
+§ 63. (1) In den Fällen des § 61 Abs. 1 haben die zuständigen Organe über Anträge des Studierenden (Aufnahmsbewerbers, Prüfungskandidaten) innerhalb von zwei Wochen die Entscheidung zu erlassen. Bei Nichteinhaltung dieser Fristen geht die Zuständigkeit zur Entscheidung auf schriftlichen Antrag des Studierenden (Aufnahmsbewerbers, Prüfungskandidaten) auf die zuständige Schulbehörde über. Ein solcher Antrag ist unmittelbar bei der zuständigen Schulbehörde einzubringen. Der Antrag ist abzuweisen, wenn die Verzögerung der Entscheidung nicht ausschließlich auf ein Verschulden des zuständigen Organes zurückzuführen ist.
 (2) Die Fristen des Abs. 1 werden für die Dauer von Schulferien gehemmt.
-(3) Die Schulbehörden haben über Anträge und Berufungen des Studierenden (Aufnahmsbewerbers, Prüfungskandidaten) spätestens, soweit im Abs. 4 nicht anderes bestimmt ist, drei Monate nach deren Einbringung die Entscheidung zu erlassen.
-(4) In den Fällen des § 62 Abs. 3 hat die Schulbehörde erster Instanz über die Berufung innerhalb von drei Wochen nach deren Einlangen bei der Schule die Entscheidung zu erlassen.
+(3) Die Schulbehörden haben über Anträge und Widersprüche des Studierenden (Aufnahmsbewerbers, Prüfungskandidaten) spätestens, soweit im Abs. 4 nicht anderes bestimmt ist, drei Monate nach deren Einbringung die Entscheidung zu erlassen.
+(4) In den Fällen des § 62 Abs. 3 hat die zuständige Schulbehörde über einen Widerspruch innerhalb von drei Wochen nach deren Einlangen bei der Schule die Entscheidung zu erlassen.
+(5) Das Verwaltungsgericht hat über Beschwerden aufgrund dieses Bundesgesetzes ab Beschwerdevorlage binnen drei Monaten zu entscheiden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12126990","since":"1997-03-01"} -->
+<!-- {"label":"§ 64","id":"NOR40150792","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Ersatzbestätigungen für verlorene Zeugnisse**
-§ 64. (1) Die Ausstellung einer Ersatzbestätigung für ein abhanden gekommenes inländisches Zeugnis kann bei der örtlich zuständigen Schulbehörde erster Instanz beantragt werden. Der Antragsteller hat glaubhaft zu machen, daß die Bemühungen um die Wiedererlangung des verlorenen Zeugnisses oder um die Ausstellung einer Zweitschrift ohne sein Verschulden ergebnislos geblieben sind.
+§ 64. (1) Die Ausstellung einer Ersatzbestätigung für ein abhanden gekommenes inländisches Zeugnis kann bei der örtlich zuständigen Schulbehörde beantragt werden. Der Antragsteller hat glaubhaft zu machen, daß die Bemühungen um die Wiedererlangung des verlorenen Zeugnisses oder um die Ausstellung einer Zweitschrift ohne sein Verschulden ergebnislos geblieben sind.
 (2) Dem Ansuchen sind Angaben über Beweismittel, aus denen der seinerzeitige Erwerb des Zeugnisses hervorgeht, anzuschließen.
 (3) Die Ersatzbestätigung ist auszustellen, wenn sich der Erwerb des Zeugnisses im Ermittlungsverfahren zweifelsfrei ergibt. Andernfalls ist der Antrag abzuweisen.
 (4) Mit einer Ersatzbestätigung sind die gleichen Berechtigungen wie mit dem abhanden gekommenen Zeugnis verbunden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12126991","since":"1997-03-01"} -->
+<!-- {"label":"§ 65","id":"NOR40150793","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Aufbewahrung von Aufzeichnungen**
-§ 65. Die Schulbehörde erster Instanz hat durch Verordnung nach den Erfordernissen der einzelnen Schularten (Schulformen, Fachrichtungen) Bestimmungen über die Aufbewahrung der in den Schulen zu führenden Aufzeichnungen zu erlassen.
+§ 65. Die zuständige Schulbehörde hat durch Verordnung nach den Erfordernissen der einzelnen Schularten (Schulformen, Fachrichtungen) Bestimmungen über die Aufbewahrung der in den Schulen zu führenden Aufzeichnungen zu erlassen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12126992","since":"1997-03-01"} -->
