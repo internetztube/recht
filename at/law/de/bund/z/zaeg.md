@@ -82,7 +82,7 @@ nicht berührt.
 für jene Personen, die von dem/der Angehörigen des zahnärztlichen Berufs behandelt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40070378","since":"2006-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40150082","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Berufsbezeichnungen**
 § 5. (1) Personen, die zur Ausübung des zahnärztlichen Berufs berechtigt sind, haben die Berufsbezeichnung „Zahnarzt“/„Zahnärztin“ zu führen.
@@ -97,7 +97,7 @@ Sofern Zusätze gemäß Z 1 zur Verwechslung mit inländischen Amts- oder Berufs
 (4) Die Österreichische Zahnärztekammer hat auf Antrag Angehörigen des zahnärztlichen Berufs
 - 1. die mit der dauernden Leitung eines im Rahmen einer Krankenanstalt geführten Instituts oder eines selbständigen Ambulatoriums betraut und
 - 2. denen mindestens fünf zur selbständigen Berufsausübung berechtigte hauptberuflich tätige Angehörige des zahnärztlichen Berufs unterstellt
-sind, mit Bescheid die Berechtigung zur Führung des Berufstitels „Primarius“/„Primaria“ zu verleihen. Bei Wegfall der Voraussetzungen oder wenn hervorkommt, dass die Voraussetzungen schon ursprünglich nicht gegeben waren, ist diese Berechtigung von der Österreichischen Zahnärztekammer mit Bescheid abzuerkennen. Gegen Bescheide betreffend die Verleihung und Aberkennung des Berufstitels „Primarius“/„Primaria“ steht kein Rechtsmittel offen.
+sind, mit Bescheid die Berechtigung zur Führung des Berufstitels „Primarius“/„Primaria“ zu verleihen. Bei Wegfall der Voraussetzungen oder wenn hervorkommt, dass die Voraussetzungen schon ursprünglich nicht gegeben waren, ist diese Berechtigung von der Österreichischen Zahnärztekammer mit Bescheid abzuerkennen.
 (5) Die Führung
 - 1. anderer als der gesetzlich zugelassenen Berufsbezeichnungen,
 - 2. einer Bezeichnung oder eines Titels gemäß Abs. 1 bis 4 durch hiezu nicht berechtigte Personen oder
@@ -223,11 +223,11 @@ nach vollständiger Vorlage der Unterlagen zu erledigen. Diese Frist wird im Fal
 (9) Die Österreichische Zahnärztekammer hat jede Eintragung in die Zahnärzteliste ohne Verzug im Wege der jeweiligen Landeszahnärztekammer dem nach dem gewählten Berufssitz, Dienstort oder Wohnsitz zuständigen Landeshauptmann mitzuteilen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40099834","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40150084","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Versagung der Eintragung**
 § 13. (1) Erfüllt die betreffende Person die Erfordernisse gemäß § 12 Abs. 1 und 2 nicht, so hat die Österreichische Zahnärztekammer die Eintragung in die Zahnärzteliste mit Bescheid zu versagen.
-(2) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 1 steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes offen, in dessen Bereich die Anmeldung in die Zahnärzteliste gemäß § 12 Abs. 1 eingebracht wurde.
+(2) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 1 steht die Beschwerde an das Verwaltungsgericht des Landes offen, in dessen Bereich die Anmeldung in die Zahnärzteliste gemäß § 12 Abs. 1 eingebracht wurde.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40097418","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -436,7 +436,7 @@ voraus.
 (4) Wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. b sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der/die Patient/Patientin vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. a oder eine gemäß § 26b zugelassene Gruppenpraxis über das zugelassene Leistungsangebot hinaus sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt.
 
 ## § 26b
-<!-- {"label":"§ 26b","id":"NOR40150085","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 26b","id":"NOR40150101","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Zulassungsverfahren für Gruppenpraxen im Rahmen der ambulanten öffentlichen Gesundheitsversorgung**
 § 26b. (1) Der/Die Landeshauptmann/Landeshauptfrau hat auf Antrag einer Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 26a beabsichtigt, zur Wahrung der Zielsetzung der
@@ -517,7 +517,7 @@ ausüben.
 (3) Personen gemäß Abs. 1 unterliegen bei ihrer Tätigkeit im Inland den für Angehörige des zahnärztlichen Berufs, die in die Zahnärzteliste eingetragen sind, geltenden Berufspflichten und Disziplinarvorschriften. Bei einem Verstoß gegen diese Pflichten hat die Österreichische Zahnärztekammer dies unverzüglich der zuständigen Behörde des Herkunftsstaats anzuzeigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40097421","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 31","id":"NOR40150086","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Freier Dienstleistungsverkehr**
 § 31. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den zahnärztlichen Beruf in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend in Österreich ohne Eintragung in die Zahnärzteliste unter der Berufsbezeichnung gemäß § 5 Abs. 1 zahnärztlich tätig werden.
@@ -535,8 +535,7 @@ ohne die für die automatische Anerkennung erforderliche tatsächliche und recht
 - 2. einen außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellten zahnärztlichen Ausbildungsnachweis (Drittlanddiplom) einschließlich einer Bescheinigung über eine dreijährige zahnärztliche Berufserfahrung im Hoheitsgebiet jenes EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, der diesen Ausbildungsnachweis anerkannt hat (Artikel 10 lit. g in Verbindung mit Artikel 3 Abs. 3 der Richtlinie 2005/36/EG),
 vor, hat die Österreichische Zahnärztekammer vor Aufnahme der vorübergehenden zahnärztlichen Dienstleistung in Österreich die zahnärztliche Qualifikation des/der Dienstleistungserbringers/Dienstleistungserbringerin zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit des/der Dienstleistungsempfängers/Dienstleistungsempfängerin auf Grund mangelnder Berufsqualifikation des/der Dienstleistungserbringers/Dienstleistungserbringerin nachzuprüfen.
 (2c) Über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 2b bzw. deren Ergebnis hat die Österreichische Zahnärztekammer den/die Dienstleistungserbringer/Dienstleistungserbringerin innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 zu unterrichten. Treten Schwierigkeiten auf, die zu einer Verzögerung der Entscheidung führen könnten, ist der/die Dienstleistungserbringer/Dienstleistungserbringerin innerhalb eines Monats über die Gründe der Verzögerung sowie über den Zeitplan der Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 2b hat spätestens innerhalb von zwei Monaten nach Vorlage der vollständigen Unterlagen zu erfolgen.
-(2d) Ergibt die Nachprüfung gemäß Abs. 2b, dass ein wesentlicher Unterschied zwischen der zahnärztlichen Qualifikation des/der Dienstleistungserbringers/Dienstleistungserbringerin und dem zahnärztlichen Qualifikationsnachweis gemäß § 7 Abs. 1 Z 1 besteht, der die Gesundheit des/der
-Dienstleistungsempfängers/Dienstleistungsempfängerin gefährden könnte, hat die Österreichische Zahnärztekammer dem/der Dienstleistungserbringer/Dienstleistungserbringerin innerhalb eines Monats ab Zustellung der Entscheidung die Möglichkeit zu geben, im Rahmen einer Eignungsprüfung die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann der/die Dienstleistungserbringer/Dienstleistungserbringerin die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat die Österreichische Zahnärztekammer diesem/dieser die vorübergehende Erbringung von zahnärztlichen Dienstleistungen mit Bescheid zu untersagen. Gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
+(2d) Ergibt die Nachprüfung gemäß Abs. 2b, dass ein wesentlicher Unterschied zwischen der zahnärztlichen Qualifikation des/der Dienstleistungserbringers/Dienstleistungserbringerin und dem zahnärztlichen Qualifikationsnachweis gemäß § 7 Abs. 1 Z 1 besteht, der die Gesundheit des/der Dienstleistungsempfängers/Dienstleistungsempfängerin gefährden könnte, hat die Österreichische Zahnärztekammer dem/der Dienstleistungserbringer/Dienstleistungserbringerin innerhalb eines Monats ab Zustellung der Entscheidung die Möglichkeit zu geben, im Rahmen einer Eignungsprüfung die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann der/die Dienstleistungserbringer/Dienstleistungserbringerin die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat die Österreichische Zahnärztekammer diesem/dieser die vorübergehende Erbringung von zahnärztlichen Dienstleistungen mit Bescheid zu untersagen.
 (2e) Die Erbringung der vorübergehenden Dienstleistung darf
 - 1. in Fällen des Abs. 2b nach positiver Entscheidung der Österreichischen Zahnärztekammer oder nach Ablauf der in Abs. 2c und 2d angeführten Fristen,
 - 2. ansonsten nach vollständiger Meldung gemäß Abs. 2
@@ -632,19 +631,19 @@ schriftlich erklärt hat, dass die Vergleichsverhandlungen als gescheitert anges
 (5) Die Österreichische Zahnärztekammer hat zahnärztliche Patientenschlichtungsstellen einzurichten und nähere Vorschriften über die Durchführung der Patientenschlichtungsverfahren festzulegen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40070415","since":"2006-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40150087","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Weiterbildung**
 § 42. (1) Angehörige des zahnärztlichen Berufs können zur Erweiterung, Vertiefung oder Spezialisierung der berufsspezifischen Kenntnisse und Fertigkeiten Weiterbildungen absolvieren.
-(2) Weiterbildungen gemäß Abs. 1 haben nach Art, Inhalt und Umfang eine Erweiterung, Vertiefung oder Spezialisierung der berufsspezifischen Kenntnisse und Fertigkeiten zu gewährleisten.
+(2) Weiterbildungen gemäß Abs. 1 haben nach Art. Inhalt und Umfang eine Erweiterung, Vertiefung oder Spezialisierung der berufsspezifischen Kenntnisse und Fertigkeiten zu gewährleisten.
 (3) Die Österreichische Zahnärztekammer kann
 - 1. Richtlinien über das Ausmaß und die Form zahnärztlicher Weiterbildungen erlassen,
 - 2. Weiterbildungen gemäß Abs. 2 durchführen und Weiterbildungsdiplome verleihen.
-(4) Die Österreichische Zahnärztekammer hat auf Antrag den Abschluss von im Inland oder Ausland absolvierten Weiterbildungen anzuerkennen, sofern diese nach Art, Inhalt und Umfang einer Weiterbildung gemäß Abs. 2 gleichwertig ist.
-(5) Gegen Bescheide gemäß Abs. 4 ist kein Rechtsmittel zulässig.
+(4) Die Österreichische Zahnärztekammer hat auf Antrag den Abschluss von im Inland oder Ausland absolvierten Weiterbildungen anzuerkennen, sofern diese nach Art. Inhalt und Umfang einer Weiterbildung gemäß Abs. 2 gleichwertig ist.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40135612","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 43","id":"NOR40150088","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **7. Abschnitt**
 **Beendigung der Berufsausübung**
@@ -653,7 +652,7 @@ schriftlich erklärt hat, dass die Vergleichsverhandlungen als gescheitert anges
 (1a) Eine Berufseinstellung liegt auch dann vor, wenn der/die Angehörige des zahnärztlichen Berufs
 - 1. die Berufsausübung in Österreich tatsächlich eingestellt hat und
 - 2. trotz dreimaliger Aufforderung keine entsprechende Mitteilung an die Österreichische Zahnärztekammer gemacht hat.
-In diesem Fall hat die Österreichische Zahnärztekammer die Berufseinstellung mit Bescheid festzustellen. Gegen diesen Bescheid steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes offen, in dem der/die Angehörige des zahnärztlichen Berufs zuletzt seinen/ihren Berufssitz, Dienstort oder Wohnsitz hatte.
+In diesem Fall hat die Österreichische Zahnärztekammer die Berufseinstellung mit Bescheid festzustellen. Gegen diesen Bescheid steht die Beschwerde an das Verwaltungsgericht des Landes offen, in dem der/die Angehörige des zahnärztlichen Berufs zuletzt seinen/ihren Berufssitz, Dienstort oder Wohnsitz hatte.
 (1b) Im Fall des Abs. 1a können, wenn der Aufenthalt des/der Betroffenen unbekannt ist oder er/sie sich nicht bloß vorübergehend im Ausland aufhält und keine zustellungsbevollmächtigte Person im Inland namhaft gemacht hat, Zustellungen gemäß Abs. 1a an diesen/diese solange rechtswirksam an die zuständige Landeszahnärztekammer vorgenommen werden, bis dieser/diese seinen/ihren Aufenthalt im Inland bekannt gibt oder eine zustellungsbevollmächtigte Person namhaft macht.
 (2) Im Falle einer Berufseinstellung gemäß Abs. 1 oder 1a hat die Österreichische Zahnärztekammer
 - 1. die Streichung aus der Zahnärzteliste durchzuführen und
@@ -674,7 +673,7 @@ In diesem Fall hat die Österreichische Zahnärztekammer die Berufseinstellung m
 zulässig.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40099836","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 45","id":"NOR40150089","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Entziehung der Berufsberechtigung**
 § 45. (1) Die Österreichische Zahnärztekammer hat die Berechtigung zur Ausübung des zahnärztlichen Berufs zu entziehen, wenn
@@ -684,11 +683,11 @@ zulässig.
 - 1. die Streichung aus der Zahnärzteliste durchzuführen,
 - 2. der Zahnärzteausweis einzuziehen und
 - 3. der örtlich zuständige Landeshauptmann hievon zu verständigen.
-(3) Gegen einen Bescheid der Österreichischen Zahnärztekammer gemäß Abs. 1 steht die Berufung an den unabhängigen Verwaltungssenat des Landes offen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 80/2013)
 (4) Eine Person, der die Berechtigung zur Ausübung des zahnärztlichen Berufs entzogen wurde, kann neuerlich die Berufsausübung gemäß § 12 anmelden, sobald das Vorliegen der Berufsausübungserfordernisse nachgewiesen werden kann.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40099837","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 46","id":"NOR40150090","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vorläufige Untersagung der Berufsausübung**
 § 46. (1) Der Landeshauptmann hat Angehörigen des zahnärztlichen Berufs, gegen die
@@ -708,7 +707,7 @@ in Kenntnis zu setzen.
 - 2. die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631,
 unverzüglich bekanntzugeben, soweit Angehörige des zahnärztlichen Berufs hievon betroffen sind. Gleiches gilt für die Staatsanwaltschaften in Bezug auf die Einleitung und Beendigung eines Ermittlungsverfahrens gegen einen/eine Angehörigen/Angehörige des zahnärztlichen Berufs als Beschuldigten/Beschuldigte (§ 48 Abs. 1 Z 1 StPO).
 (5) Vor einer Untersagung gemäß Abs. 1 oder 2 ist die Österreichische Zahnärztekammer und bei Angehörigen des zahnärztlichen Berufs, die ihren Beruf im Rahmen eines Dienstverhältnisses ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist der Österreichischen Zahnärztekammer sowie dem/der Dienstgeber/Dienstgeberin in jedem Falle mitzuteilen.
-(6) Gegen eine Untersagung gemäß Abs. 1 oder 2 steht dem/der Betroffenen sowie der Österreichischen Zahnärztekammer die Berufung an den unabhängigen Verwaltungssenat des Landes offen. Die Berufung hat keine aufschiebende Wirkung.
+(6) Gegen eine Untersagung gemäß Abs. 1 oder 2 steht dem/der Betroffenen sowie der Österreichischen Zahnärztekammer die Beschwerde an das Verwaltungsgericht des Landes offen. Die Beschwerde hat keine aufschiebende Wirkung.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40070420","since":"2006-01-01"} -->
@@ -723,14 +722,14 @@ untersagt ist, so ist er/sie für den im Disziplinarerkenntnis oder in der einst
 - 2. nicht in der Lage war, den zahnärztlichen Beruf auszuüben, die zeitliche Beschränkung entsprechend verlängern.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40070421","since":"2006-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40150091","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Einschränkung der Berufsausübung**
 § 48. (1) Die Österreichische Zahnärztekammer hat Angehörigen des zahnärztlichen Berufs, deren Berufsberechtigung gemäß § 45 ausschließlich auf Grund mangelnder gesundheitlicher Eignung zu entziehen wäre, auf Antrag eine Berechtigung zur Ausübung ausschließlich beratender und gutachterlicher zahnärztlicher Tätigkeiten zu erteilen, sofern der/die Betroffene für die Durchführung dieser Tätigkeiten die erforderliche gesundheitliche Eignung besitzt (Einschränkung der Berufsausübung).
 (2) Im Falle einer Einschränkung der Berufsausübung gemäß Abs. 1 hat die Österreichische Zahnärztekammer
 - 1. dies in der Zahnärzteliste zu vermerken und
 - 2. den örtlich zuständigen Landeshauptmann hievon zu verständigen.
-(3) Gegen Bescheide gemäß Abs. 1 ist kein Rechtsmittel zulässig.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40097424","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -783,7 +782,7 @@ zu führen.
 ist verboten.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40099838","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 55","id":"NOR40150092","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Bescheinigung gemäß Artikel 37 der Richtlinie 2005/36/EG**
 § 55. (1) Die Österreichische Zahnärztekammer hat Fachärzten/Fachärztinnen für Zahn-, Mund- und Kieferheilkunde, die
@@ -794,7 +793,7 @@ auf Antrag eine Bescheinigung gemäß Artikel 37 der Richtlinie 2005/36/EG über
 - 1. eine dreijährige Ausbildung nach der Verordnung betreffend die Regelung der Ausbildung zum Zahnarzt, in der Fassung des Bundesgesetzes BGBl. Nr. 829/1995, absolviert haben und
 - 2. eine Bescheinigung einer Medizinischen Universität in der Republik Österreich vorlegen, wonach diese Ausbildung der im Artikel 34 der Richtlinie 2005/36/EG genannten Ausbildung gleichwertig ist.
 (3) Liegen die Voraussetzungen der Abs. 1 und 2 nicht vor, so hat die Österreichische Zahnärztekammer die Ausstellung der Bescheinigung mit Bescheid zu versagen.
-(4) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 3 steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes offen, in dessen Bereich
+(4) Gegen Bescheide der Österreichischen Zahnärztekammer gemäß Abs. 3 steht die Beschwerde an das Verwaltungsgericht des Landes offen, in dessen Bereich
 - 1. der Hauptwohnsitz,
 - 2. wenn ein Hauptwohnsitz in Österreich nicht besteht, der zuletzt in Österreich innegehabte Hauptwohnsitz oder
 - 3. sofern ein solcher nicht bestanden hat, der letzte Wohnsitz oder Aufenthalt in Österreich
@@ -1015,14 +1014,14 @@ erfolgen.
 (5) Der/Die Bundesminister/Bundesministerin für Gesundheit hat nähere Bestimmungen über die Anerkennung gemäß Abs. 1 bis 4 durch Verordnung festzulegen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40135621","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 79","id":"NOR40150093","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Entziehung der Berufsberechtigung**
 § 79. (1) Die Berechtigung zur Berufsausübung der Zahnärztlichen Assistenz ist durch die nach dem Hauptwohnsitz des/der Betroffenen zuständigen Bezirksverwaltungsbehörde zu entziehen, wenn eine der Voraussetzungen gemäß § 76 bereits anfänglich nicht gegeben war oder weggefallen ist.
 (2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 ist das österreichische Zeugnis (§ 77) oder der Bescheid über die Anerkennung der im Ausland absolvierten Ausbildung (§ 78) einzuziehen.
 (3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch eine Person, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf deren Antrag die Berufsberechtigung durch die Bezirksverwaltungsbehörde wiederzuerteilen und die eingezogenen Unterlagen (Abs. 2) wiederauszufolgen.
-(4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat jenes Landes erhoben werden, in dessen Bereich der Hauptwohnsitz des/der Betroffenen gelegen ist.
-(5) Dem Bundesministerium für Gesundheit sind Bescheide gemäß Abs. 1 und 3 sowie Berufungsbescheide gemäß Abs. 4, dem/der Dienstgeber/Dienstgeberin des/der Betroffenen sind Bescheide gemäß Abs. 1 und Berufungsbescheide gemäß Abs. 4 nachrichtlich zur Kenntnis zu bringen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(5) Dem Bundesministerium für Gesundheit sind Bescheide gemäß Abs. 1 und 3, dem/der Dienstgeber/Dienstgeberin des/der Betroffenen sind Bescheide gemäß Abs. 1 nachrichtlich zur Kenntnis zu bringen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40135622","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
@@ -1061,7 +1060,7 @@ sind die Auszubildenden berechtigt, Tätigkeiten gemäß § 73 nach Anordnung un
 (5) Unter Wahrung der Qualität der Ausbildung kann für die Absolvierung der Ausbildung Teilzeitbeschäftigung im Ausmaß von mindestens 24 Wochenstunden vereinbart werden, sofern dadurch die Geringfügigkeitsgrenze nach § 5 Abs. 2 ASVG nicht unterschritten wird.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40135624","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 82","id":"NOR40150094","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Lehrgänge für Zahnärztliche Assistenz**
 § 82. (1) Die theoretische Ausbildung in der Zahnärztlichen Assistenz hat an Lehrgängen zu erfolgen, die über die für die Erreichung des Ausbildungsziels erforderlichen Lehrkräfte sowie Lehrmittel und Räumlichkeiten verfügen.
@@ -1070,7 +1069,7 @@ sind die Auszubildenden berechtigt, Tätigkeiten gemäß § 73 nach Anordnung un
 - 2. die für die Abhaltung des theoretischen Unterrichts erforderlichen Räumlichkeiten und Lehrmittel und die erforderliche technische Ausstattung
 zur Verfügung stehen.
 (3) Der/Die Landeshauptmann/Landeshauptfrau hat regelmäßig das Vorliegen der Voraussetzungen gemäß Abs. 2 zu überprüfen. Liegen diese nicht oder nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist durch den/die Landeshauptmann/Landeshauptfrau zurückzunehmen.
-(4) Gegen Bescheide des/der Landeshauptmanns/Landeshauptfrau gemäß Abs. 2 und 3 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40135625","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
@@ -1101,7 +1100,7 @@ nach Maßgabe der Erfordernisse der Berufsausübung in der Zahnärztlichen Assis
 (4) Hinsichtlich der Anerkennung von im Ausland erworbenen Qualifikationsnachweisen in der Prophylaxeassistenz ist § 78 anzuwenden.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40135627","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 85","id":"NOR40150095","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Weiterbildung Prophylaxeassistenz**
 § 85. (1) Die Weiterbildung in der Prophylaxeassistenz umfasst eine theoretische und praktische Ausbildung in der Dauer von mindestens 144 Stunden, wobei
@@ -1114,7 +1113,7 @@ zu entfallen haben.
 - 2. die für die Abhaltung des theoretischen Unterrichts erforderlichen Räumlichkeiten und Lehrmittel und die erforderliche technische Ausstattung
 zur Verfügung stehen.
 (4) Liegen die Voraussetzungen gemäß Abs. 2 nicht oder nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist durch den/die Landeshauptmann/Landeshauptfrau zurückzunehmen.
-(5) Gegen Bescheide des/der Landeshauptmanns/Landeshauptfrau gemäß Abs. 3 und 4 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40135628","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
@@ -1131,7 +1130,7 @@ zur Verfügung stehen.
 nach Maßgabe der Erfordernisse der Ausübung der Prophylaxeassistenz und unter Berücksichtigung methodisch-didaktischer Grundsätze zur Sicherstellung der Ausbildungsqualität durch Verordnung festzulegen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40135629","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 87","id":"NOR40150096","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **4. Abschnitt**
 **Übergangsbestimmungen der Zahnärztlichen Assistenz**
@@ -1146,10 +1145,10 @@ sind zur Ausübung der Zahnärztlichen Assistenz berechtigt.
 (5) Unbeschadet Abs. 4 haben die Träger der Fachkurse gemäß Abs. 1 und Lehrgänge gemäß Abs. 3, die im Jahr 2012 eine Ausbildung in der Zahnärztlichen Assistenz abgehalten haben und beabsichtigen, weitere Ausbildungen durchzuführen, für eine Anerkennung als Lehrgänge für Zahnärztliche Assistenz nach den Bestimmungen dieses Bundesgesetzes dem/der Landeshauptmann/Landeshauptfrau
 - 1. bis 31. März 2013 dies anzuzeigen und zu melden, ab wann die Ausbildung als Lehrgang für Zahnärztliche Assistenz nach den Bestimmungen dieses Bundesgesetzes durchgeführt werden wird, sowie
 - 2. bis spätestens sechs Monate vor Beginn des Lehrgangs für Zahnärztliche Assistenz die erforderlichen Unterlagen für die Prüfung der Voraussetzungen vorzulegen.
-Der/Die Landeshauptmann/Landeshauptfrau hat anlässlich der Meldung und der Vorlage der Unterlagen gemäß Z 1 und 2 die Voraussetzungen für die Abhaltung eines Lehrgangs für Zahnärztliche Assistenz gemäß § 82 zu prüfen. Die Abhaltung des Lehrgangs ist zu versagen, sofern die Voraussetzungen gemäß § 82 nicht nachgewiesen werden; gegen diesen Bescheid ist eine Berufung nicht zulässig.
+Der/Die Landeshauptmann/Landeshauptfrau hat anlässlich der Meldung und der Vorlage der Unterlagen gemäß Z 1 und 2 die Voraussetzungen für die Abhaltung eines Lehrgangs für Zahnärztliche Assistenz gemäß § 82 zu prüfen. Die Abhaltung des Lehrgangs ist zu versagen, sofern die Voraussetzungen gemäß § 82 nicht nachgewiesen werden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40135630","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 88","id":"NOR40150097","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Prophylaxeassistenz**
 § 88. (1) Personen, die mit Ablauf des 31. Dezember 2012 im Rahmen des Kollektivvertrags zwischen der Österreichischen Zahnärztekammer und dem Österreichischen Gewerkschaftsbund, Gewerkschaft der Privatangestellten, Druck, Journalismus, Papier, Wirtschaftsbereich Gesundheit, Soziale Dienstleistungen, Kinder- und Jugendwohlfahrt, vom 13. Mai 2009 die Zusatzausbildung in der Prophylaxeassistenz erfolgreich absolviert haben, sind zur Ausübung der Prophylaxeassistenz berechtigt.
@@ -1164,7 +1163,7 @@ sind zur Ausübung der Prophylaxeassistenz berechtigt.
 (5) Unbeschadet Abs. 4 haben die Träger von Zusatzausbildungen gemäß Abs. 1, die im Jahr 2012 diese Zusatzausbildung abgehalten haben und beabsichtigen, weitere Zusatzausbildungen durchzuführen, für eine Anerkennung als Weiterbildungen in der Prophylaxeassistenz nach den Bestimmungen dieses Bundesgesetzes dem/der Landeshauptmann/Landeshauptfrau
 - 1. bis 31. März 2013 dies anzuzeigen und zu melden, ab wann die Zusatzausbildung als Weiterbildung in der Prophylaxeassistenz nach den Bestimmungen dieses Bundesgesetzes durchgeführt werden wird, sowie
 - 2. bis spätestens sechs Monate vor Beginn dieser Weiterbildung die erforderlichen Unterlagen für die Prüfung der Voraussetzungen vorzulegen.
-Der/Die Landeshauptmann/Landeshauptfrau hat anlässlich der Meldung und der Vorlage der Unterlagen gemäß Z 1 und 2 die Voraussetzungen für die Abhaltung einer Weiterbildung in der Prophylaxeassistenz gemäß § 85 zu prüfen. Die Abhaltung der Weiterbildung ist zu versagen, sofern die Voraussetzungen gemäß § 85 nicht nachgewiesen werden; gegen diesen Bescheid ist eine Berufung nicht zulässig.
+Der/Die Landeshauptmann/Landeshauptfrau hat anlässlich der Meldung und der Vorlage der Unterlagen gemäß Z 1 und 2 die Voraussetzungen für die Abhaltung einer Weiterbildung in der Prophylaxeassistenz gemäß § 85 zu prüfen. Die Abhaltung der Weiterbildung ist zu versagen, sofern die Voraussetzungen gemäß § 85 nicht nachgewiesen werden.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40135631","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
