@@ -2375,7 +2375,7 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der
 **Sachliche Abgabenfreiheit.**
 § 110. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben und der Bundesverwaltungsabgaben sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1994 – befreit:
 - 1. Rechtsgeschäfte, Rechtsurkunden und sonstige Schriften sowie die im Verfahren vor den Gerichtshöfen des öffentlichen Rechts und Verwaltungsbehörden durchgeführten Amtshandlungen, wenn sie die Übertragung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften betreffen, die zwischen den Versicherungsträgern (dem Hauptverband) untereinander vorgenommen wird, auch wenn diese Gegenstände nicht ganz oder überwiegend der Erfüllung der Aufgaben der Versicherungsträger dienen oder wenn sie die Durchsetzung von Ersatzansprüchen gegen den Dienstgeber (§ 334) oder dritte Personen (§ 335) betreffen;
-- 2. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften und die im Verfahren vor den Gerichtshöfen des öffentlichen Rechts, Verwaltungsbehörden, Einigungskommissionen, nach sozialversicherungsrechtlichen Vorschriften errichteten Kommissionen, Ausschüssen und Schiedsgerichten durchgeführten Amtshandlungen, wenn sie Rechtsverhältnisse betreffen, die begründet oder abgewickelt werden,
+- 2. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften und die im Verfahren vor den Gerichtshöfen des öffentlichen Rechts, Verwaltungsgerichten, Verwaltungsbehörden, Einigungskommissionen, nach sozialversicherungsrechtlichen Vorschriften errichteten Kommissionen, Ausschüssen und Schiedsgerichten durchgeführten Amtshandlungen, wenn sie Rechtsverhältnisse betreffen, die begründet oder abgewickelt werden,
   - a) in Durchführung der in diesem Bundesgesetz geregelten Versicherungen zwischen den Versicherungsträgern und dem Hauptverband einerseits und den Versicherten, deren Dienstgebern, den Anspruchswerbern und Anspruchsberechtigten auf Leistungen der Versicherung, den Vertragspartnern der Versicherung sowie den Trägern der Sozialhilfe anderseits,
   - b) von den Versicherungsträgern und dem Hauptverband zur Beschaffung, Sicherung, Instandhaltung oder Erneuerung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften, die der Erfüllung der Aufgaben der Versicherung dienen, soweit sie nicht ausschließlich oder überwiegend für die Anlage von Vermögensbeständen bestimmt sind;
 - 3. alle Amtshandlungen, Urkunden und sonstigen Schriften, die zur Bildung der Verwaltungskörper der Versicherungsträger und des Hauptverbandes notwendig sind;
@@ -2407,7 +2407,7 @@ sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fal
 <!-- {"label":"§ 111a","id":"NOR40151852","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
 
 **Parteistellung im Verwaltungsstrafverfahren**
-§ 111a. Die Abgabenbehörden des Bundes, deren Prüforgane Personen betreten haben, die entgegen § 33 Abs. 1 nicht vor Arbeitsantritt zur Sozialversicherung angemeldet wurden, haben in den Verwaltungsstrafverfahren nach § 111 Parteistellung und sind berechtigt, gegen Entscheidungen Rechtsmittel und Beschwerde an den Verwaltungsgerichtshof zu erheben. Verzichten sie auf die Parteistellung, so tritt der Versicherungsträger in diese Parteistellung ein. Der Verzicht ist gegenüber der Bezirksverwaltungsbehörde ausdrücklich zu erklären; diese hat den Versicherungsträger davon unverzüglich in Kenntnis zu setzen. Der Verzicht bewirkt die Unterbrechung aller in Betracht kommenden Verfahrensfristen.
+§ 111a. Die Abgabenbehörden des Bundes, deren Prüforgane Personen betreten haben, die entgegen § 33 Abs. 1 nicht vor Arbeitsantritt zur Sozialversicherung angemeldet wurden, haben in den Verwaltungsstrafverfahren nach § 111 Parteistellung und sind berechtigt, gegen Entscheidungen Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben. Verzichten sie auf die Parteistellung, so tritt der Versicherungsträger in diese Parteistellung ein. Der Verzicht ist gegenüber der Bezirksverwaltungsbehörde ausdrücklich zu erklären; diese hat den Versicherungsträger davon unverzüglich in Kenntnis zu setzen. Der Verzicht bewirkt die Unterbrechung aller in Betracht kommenden Verfahrensfristen.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12093590","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -5093,8 +5093,8 @@ für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt od
 - 1. Beiträge zur Höherversicherung nach diesem Bundesgesetz oder dem GSVG oder dem BSVG, die für Zeiten entrichtet wurden, die vor dem Stichtag nach Abs. 7 liegen, soweit sie nicht nur nach den §§ 70 und 249 als entrichtet gelten;
 - 2. Beiträge nach § 227 Abs. 3 dieses Bundesgesetzes oder nach § 116 GSVG oder nach § 107 BSVG, die für Zeiten entrichtet wurden, die vor dem Stichtag nach Abs. 7 liegen.
 Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, wenn ein Überweisungsbetrag nach Abs. 1 nicht zu leisten ist, weil der Dienstgeber keinen Versicherungsmonat anrechnet. § 107a gilt entsprechend.
-(4) Wurde ein in einem pensionsversicherungsfreien Dienstverhältnis stehender Dienstnehmer gegen Entfall des Entgeltes beurlaubt und wurde mit dem Ende der Beurlaubung nicht gleichzeitig das pensionsversicherungsfreie Dienstverhältnis beendet oder ist mit dem Ende der Beurlaubung ein Übertritt oder eine Versetzung in den Ruhestand erfolgt, so steht hinsichtlich der Leistung eines Überweisungsbetrages nach Abs. 1 für die während der Beurlaubung erworbenen Beitragsmonate die Beendigung der Beurlaubung einer Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis im Sinne des Abs. 1 gleich. Gleiches gilt für einen wegen Mitgliedschaft in einem unabhängigen Verwaltungssenat in den zeitlichen Ruhestand versetzten Richter, wenn
-- 1. das befristete Dienstverhältnis als Mitglied des unabhängigen Verwaltungssenates zu einem Land (zur Gemeinde Wien) endet, sein Bundesdienstverhältnis aber weiter andauert, oder
+(4) Wurde ein in einem pensionsversicherungsfreien Dienstverhältnis stehender Dienstnehmer gegen Entfall des Entgeltes beurlaubt und wurde mit dem Ende der Beurlaubung nicht gleichzeitig das pensionsversicherungsfreie Dienstverhältnis beendet oder ist mit dem Ende der Beurlaubung ein Übertritt oder eine Versetzung in den Ruhestand erfolgt, so steht hinsichtlich der Leistung eines Überweisungsbetrages nach Abs. 1 für die während der Beurlaubung erworbenen Beitragsmonate die Beendigung der Beurlaubung einer Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis im Sinne des Abs. 1 gleich. Gleiches gilt für einen wegen Mitgliedschaft in einem Landesverwaltungsgericht in den zeitlichen Ruhestand versetzten Richter, wenn
+- 1. das befristete Dienstverhältnis als Mitglied des Landesverwaltungsgerichtes zu einem Land (zur Gemeinde Wien) endet, sein Bundesdienstverhältnis aber weiter andauert, oder
 - 2. das Bundesdienstverhältnis durch Tod endet.
 (5) Zuständig für die Feststellung und Leistung des Überweisungsbetrages nach Abs. 1 und für die Erstattung der Beiträge nach Abs. 3 ist der Versicherungsträger nach diesem Bundesgesetz, nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz, in dessen Versicherung in den letzten 15 Jahren vor dem Stichtag nach Abs. 7 ausschließlich, mehr oder die meisten Versicherungsmonate erworben wurden. Liegen Versicherungsmonate im gleichen Ausmaß vor, so ist der letzte Versicherungsmonat entscheidend; das gleiche gilt, wenn in den letzten 15 Jahren vor dem Stichtag keine Versicherungsmonate vorliegen. Wurde überhaupt kein Versicherungsmonat erworben, hat jener Versicherungsträger zu entscheiden, bei dem der Antrag eingebracht wurde.
 (6) Grundlage für die Berechnung des Überweisungsbetrages nach Abs. 1 und für die Erstattung der Beiträge nach Abs. 3 sind die nachstehend angeführten Hundertsätze der am Stichtag (Abs. 7) geltenden monatlichen Höchstbeitragsgrundlage in der Pensionsversicherung (Berechnungsgrundlage):
@@ -5124,7 +5124,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 **2. UNTERABSCHNITT.**
 **Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis.**
 **Überweisungsbeträge**
-§ 311. (1) Ist ein Dienstnehmer aus einem nach diesem Bundesgesetz pensionsversicherungsfreien oder nach früherem Recht rentenversicherungsfreien Dienstverhältnis ausgeschieden oder scheidet er aus einem solchen Dienstverhältnis aus, ohne daß aus diesem ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist und ohne daß ein außerordentlicher Ruhe(Versorgungs)genuß in der Höhe des normalmäßigen Ruhe(Versorgungs)genusses unwiderruflich gewährt wird, so hat der Dienstgeber, soweit in den nachstehenden Abs. 3 und 4 nichts anderes bestimmt wird, dem Pensionsversicherungsträger, der aus dem Dienstverhältnis zuletzt zuständig gewesen wäre, einen Überweisungsbetrag zu leisten. Dies gilt auch für den Fall, daß ein wegen Mitgliedschaft in einem unabhängigen Verwaltungssenat in den zeitlichen Ruhestand versetzter Richter, dem ein Anspruch auf einen laufenden Ruhegenuß erwachsen ist, gemäß § 100 Abs. 1 Z 5 des Richter- und Staatsanwaltschaftsdienstgesetzes, BGBl. Nr. 305/1961, aus seinem Bundesdienstverhältnis ausscheidet.
+§ 311. (1) Ist ein Dienstnehmer aus einem nach diesem Bundesgesetz pensionsversicherungsfreien oder nach früherem Recht rentenversicherungsfreien Dienstverhältnis ausgeschieden oder scheidet er aus einem solchen Dienstverhältnis aus, ohne daß aus diesem ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist und ohne daß ein außerordentlicher Ruhe(Versorgungs)genuß in der Höhe des normalmäßigen Ruhe(Versorgungs)genusses unwiderruflich gewährt wird, so hat der Dienstgeber, soweit in den nachstehenden Abs. 3 und 4 nichts anderes bestimmt wird, dem Pensionsversicherungsträger, der aus dem Dienstverhältnis zuletzt zuständig gewesen wäre, einen Überweisungsbetrag zu leisten. Dies gilt auch für den Fall, daß ein wegen Mitgliedschaft in einem Landesverwaltungsgericht in den zeitlichen Ruhestand versetzter Richter, dem ein Anspruch auf einen laufenden Ruhegenuß erwachsen ist, gemäß § 100 Abs. 1 Z 5 des Richter- und Staatsanwaltschaftsdienstgesetzes, BGBl. Nr. 305/1961, aus seinem Bundesdienstverhältnis ausscheidet.
 (1a) Ein Überweisungsbetrag im Sinne des Abs. 1 ist auch dann zu leisten, wenn ein Pensionsempfänger oder eine Pensionsempfängerin aus einem Pensionsverhältnis ausscheidet, das aus einem pensionsversicherungsfreien Dienstverhältnis erwachsen ist, soweit in den Abs. 3 und 4 nichts anderes bestimmt wird.
 (2) Tritt der Dienstnehmer im unmittelbaren Anschluß an das Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis in ein anderes pensionsversicherungsfreies Dienstverhältnis über und sind die Voraussetzungen des § 308 Abs. 1 gegeben, so hat der Dienstgeber aus dem früheren Dienstverhältnis den Überweisungsbetrag unmittelbar an den Dienstgeber des neuen Dienstverhältnisses unter Anzeige an den Versicherungsträger zu leisten. Rechnet der Dienstgeber des neuen Dienstverhältnisses nach den von ihm anzuwendenden dienstrechtlichen Vorschriften dem Überweisungsbetrag zugrunde liegende Versicherungsmonate nicht an, so ist der auf diese Versicherungsmonate entfallende Teil des Überweisungsbetrages in sinngemäßer Anwendung der Abs. 5 bis 9 an den Versicherungsträger zu leisten.
 (3) Die Verpflichtung des Dienstgebers nach Abs. 1 entfällt, wenn beim Ausscheiden des Dienstnehmers oder der Dienstnehmerin durch Tod keine im Sinne der pensionsrechtlichen Bestimmungen des Dienstgebers versorgungsberechtigten Hinterbliebenen vorhanden sind. DienstnehmerInnen, für die ein Überweisungsbetrag nach Abs. 1 geleistet wird, oder ihre anspruchsberechtigten Hinterbliebenen können innerhalb der im § 312 angegebenen Frist einen Erstattungsbetrag (§ 308 Abs. 3), den der Dienstnehmer oder die Dienstnehmerin aus Anlass der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis erhalten hat, an den Versicherungsträger zurückzahlen. Der vom Dienstnehmer oder der Dienstnehmerin erhaltene Erstattungsbetrag ist mit dem für das Jahr der Erstattung geltenden Aufwertungsfaktor (§ 108c) aufzuwerten.
@@ -5132,7 +5132,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 (5) Der Überweisungsbetrag beträgt für jeden Monat eines pensionsversicherungsfreien Dienstverhältnisses (§ 308 Abs. 2) 7 % der Berechnungsgrundlage nach Abs. 6.
 (6) Berechnungsgrundlage für den Überweisungsbetrag ist das letzte volle Monatsentgelt (§ 49), auf das der/die DienstnehmerIn zum Zeitpunkt des Ausscheidens aus dem pensionsversicherungsfreien Dienstverhältnis Anspruch hatte oder bei Vollbeschäftigung gehabt hätte. Die Berechnungsgrundlage ist für Monate, in denen die Bezüge gekürzt waren, im selben Prozentausmaß zu kürzen. Die Berechnungsgrundlage darf das 30fache der im Zeitpunkt des Ausscheidens in Geltung gestandenen Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht übersteigen.
 (7) Zeiten, in denen kein Anspruch auf Entgelt aus dem Dienstverhältnis bestanden hat, sind bei der Berechnung des Überweisungsbetrages nur dann zu berücksichtigen, wenn sie für die Bemessung des Ruhegenusses berücksichtigt worden wären. Soweit während einer Zeit, die der Berechnung des Überweisungsbetrages zugrunde gelegt wird, vom Dienstgeber Beiträge zur Weiterversicherung in der Pensionsversicherung entrichtet wurden, sind diese auf den Überweisungsbetrag anzurechnen.
-(8) Der Überweisungsbetrag erhöht sich – unbeschadet des § 175 GSVG und des § 167 BSVG – um einen wegen Aufnahme in das pensionsversicherungsfreie Dienstverhältnis an den Dienstgeber geleisteten Überweisungsbetrag sowie um die aus demselben Grund vom Dienstnehmer oder der Dienstnehmerin geleisteten besonderen Pensionsbeiträge. Ein solcher geleisteter Überweisungsbetrag und solche besonderen Pensionsbeiträge sind mit dem für das Jahr ihrer Zahlung an den Dienstgeber geltenden Aufwertungsfaktor (§ 108c) aufzuwerten.
+(8) Der Überweisungsbetrag erhöht sich unbeschadet des § 175 GSVG und des § 167 BSVG um einen wegen Aufnahme in das pensionsversicherungsfreie Dienstverhältnis an den Dienstgeber geleisteten Überweisungsbetrag sowie um die aus demselben Grund vom Dienstnehmer oder der Dienstnehmerin geleisteten besonderen Pensionsbeiträge. Ein solcher geleisteter Überweisungsbetrag und solche besonderen Pensionsbeiträge sind mit dem für das Jahr ihrer Zahlung an den Dienstgeber geltenden Aufwertungsfaktor (§ 108c) aufzuwerten.
 (9) Scheiden DienstnehmerInnen, die nach dem 31. Dezember 2004 oder nach § 136b des BeamtenDienstrechtsgesetzes 1979 in ein pensionsversicherungsfreies Dienstverhältnis aufgenommen wurden, aus diesem aus und hatte der Dienstgeber nach den dienstrechtlichen Vorschriften dieses Bundesgesetz oder das APG anzuwenden, so sind die Abs. 5 bis 8 so anzuwenden, dass für jeden Monat im pensionsversicherungsfreien Dienstverhältnis, in dem ein Pensionsbeitrag geleistet wurde, ein Überweisungsbetrag in der Höhe von 7 % der jeweiligen monatlichen Pensionsbeitragsgrundlage zu leisten ist.
 
 ## § 312
@@ -5932,38 +5932,15 @@ aufzuheben, wenn der Hauptverband im Verfahren sein Ermessen überschritten oder
 **Zuständigkeit der Gerichte.**
 § 356. Zur Entscheidung von Streitigkeiten aus Abschnitt IV des Fünften Teiles, betreffend Schadenersatz und Haftung, sind die ordentlichen Gerichte berufen.
 
-## § 357
-<!-- {"label":"§ 357","id":"NOR12093906","since":"1983-03-01","amended_by":"BGBl. Nr. 647/1982"} -->
-
-**2. UNTERABSCHNITT.**
-**Gemeinsame Bestimmungen für das Verfahren in Verwaltungs- und in Leistungssachen vor den Versicherungsträgern.**
-**Anwendung des AVG**
-§ 357. Auf das Verfahren der Versicherungsträger in Leistungssachen und in Verwaltungssachen sind die folgenden Bestimmungen des AVG anzuwenden:
-- – § 6 über die Wahrnehmung der Zuständigkeit, und zwar so, dass § 361 Abs. 4 dieses Bundesgesetzes unberührt bleibt,
-- – § 7 über die Befangenheit von Verwaltungsorganen,
-- – § 8 über Beteiligte und Parteien,
-- – § 9 über die Rechts- und Handlungsfähigkeit,
-- – die §§ 10 bis 12 über die VertreterInnen,
-- – die §§ 13 bis 17a über Anbringen, Rechtsbelehrung, Niederschriften, Aktenvermerke und Akteneinsicht,
-- – § 18 Abs. 1 bis 4 über Erledigungen,
-- – die §§ 21 und 22 über Zustellungen,
-- – die §§ 32 und 33 über Fristen,
-- – § 38 über Vorfragen,
-- – § 39a über DolmetscherInnen und ÜbersetzerInnen, soweit es sich um solche für die Gebärdensprache handelt,
-- – § 53b über Gebühren der nichtamtlichen DolmetscherInnen, soweit es sich um solche für die Gebärdensprache handelt,
-- – die §§ 58, 59 bis 61a und 62 Abs. 4 über den Inhalt und die Form der Bescheide,
-- – die §§ 69 und 70 über die Wiederaufnahme des Verfahrens sowie
-- – die §§ 71 und 72 über die Wiedereinsetzung in den vorigen Stand.
-
 ## § 358
 <!-- {"label":"§ 358","id":"NOR40151855","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
 
-**Feststellung des Sachverhaltes.**
-§ 358. (1) Die Versicherungsträger können Parteien, sonstige Beteiligte und Auskunftspersonen zur Feststellung des Sachverhaltes vernehmen. Leistet die einzuvernehmende Person der Ladung keine Folge oder verweigert sie die Aussage, so kann der Versicherungsträger, wenn es sich um eine Verwaltungssache handelt, die für ihren Wohnort örtlich zuständige Bezirksverwaltungsbehörde, wenn es sich um eine Leistungssache handelt, das für ihren Wohnort örtlich zuständige Bezirksgericht um ihre Vernehmung ersuchen.
-(2) Die Bezirksverwaltungsbehörde beziehungsweise das Bezirksgericht hat einem Ersuchen nach Abs. 1 zu entsprechen; sie haben hiebei die sonst für sie geltenden Verfahrensvorschriften anzuwenden.
-(3) Für die Feststellung des Geburtsdatums des (der) Versicherten ist die erste schriftliche Angabe des (der) Versicherten gegenüber dem Versicherungsträger heranzuziehen. Von dem so ermittelten Geburtsdatum darf nur abgewichen werden, wenn der zuständige Versicherungsträger feststellt,
-- 1. dass ein offensichtlicher Schreibfehler vorliegt oder
-- 2. sich aus einer Urkunde, deren Original vor dem Zeitpunkt der ersten Angabe des (der) Versicherten gegenüber dem Versicherungsträger ausgestellt worden ist, ein anderes Geburtsdatum ergibt.
+**2. UNTERABSCHNITT.**
+**Gemeinsame Bestimmungen für das Verfahren in Verwaltungs- und in Leistungssachen vor den Versicherungsträgern.**
+**Feststellung von Geburtsdaten**
+§ 358. Für die Feststellung des Geburtsdatums der versicherten Person ist die erste schriftliche Angabe der versicherten Person gegenüber dem Versicherungsträger heranzuziehen. Von dem so ermittelten Geburtsdatum darf nur dann abgewichen werden, wenn
+- 1. der zuständige Versicherungsträger feststellt, dass ein offensichtlicher Schreibfehler vorliegt oder
+- 2. sich aus einer Urkunde, deren Original vor dem Zeitpunkt der ersten Angabe der versicherten Person gegenüber dem Versicherungsträger ausgestellt worden ist, ein anderes Geburtsdatum ergibt.
 
 ## § 359
 <!-- {"label":"§ 359","id":"NOR40151856","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
@@ -5973,7 +5950,7 @@ aufzuheben, wenn der Hauptverband im Verfahren sein Ermessen überschritten oder
 (2) Parteien, sonstige Beteiligte und Auskunftspersonen, die von einem Versicherungsträger zum Zwecke der Vernehmung oder einer ärztlichen Untersuchung vorgeladen werden, erhalten den Ersatz der notwendigen Barauslagen, die in § 4 Abs. 1 bezeichneten Personen auch den Ersatz des nachgewiesenen Entganges an Arbeitsverdienst, Krankengeld oder Leistungen nach dem Arbeitslosenversicherungsgesetz 1977.
 (3) Wenn ein Anspruchswerber oder Anspruchsberechtigter beantragt, daß ein bestimmter Arzt gutächtlich gehört werde, so kann der Versicherungsträger die Anhörung davon abhängig machen, daß der Antragsteller die Kosten hiefür trägt.
 (4) Kosten, die von einer Partei durch Mutwillen, Verschleppung oder Irreführung veranlaßt worden sind, hat ihr der Versicherungsträger zum Ersatz aufzuerlegen.
-(5) Lehnt der Versicherungsträger den Kostenersatz gemäß Abs. 2 ganz oder zum Teil ab, so hat er die Ablehnung auf Antrag bescheidmäßig auszusprechen. Ein Kostenersatz gemäß Abs. 4 ist auf jeden Fall bescheidmäßig aufzuerlegen. Gegen Bescheide über Kostenersatz im Verfahren in Verwaltungssachen ist das gegen Bescheide der Versicherungsträger in Verwaltungssachen vorgesehene Rechtsmittel zulässig.
+(5) Lehnt der Versicherungsträger den Kostenersatz gemäß Abs. 2 ganz oder zum Teil ab, so hat er die Ablehnung auf Antrag bescheidmäßig auszusprechen. Ein Kostenersatz gemäß Abs. 4 ist auf jeden Fall bescheidmäßig aufzuerlegen. Gegen Bescheide über Kostenersatz im Verfahren in Verwaltungssachen ist Beschwerde an das Bundesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zulässig.
 
 ## § 360
 <!-- {"label":"§ 360","id":"NOR40121055","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
@@ -5994,8 +5971,27 @@ aufzuheben, wenn der Hauptverband im Verfahren sein Ermessen überschritten oder
 ## § 360a
 <!-- {"label":"§ 360a","id":"NOR40151857","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
 
-**Auskünfte an die unabhängigen Verwaltungssenate**
-§ 360a. Die Versicherungsträger und der Hauptverband haben den unabhängigen Verwaltungssenaten in den Ländern auf deren Ersuchen Auskünfte über verfahrenserhebliche Umstände zu erteilen; die Ersuchen und die Auskünfte haben möglichst automationsunterstützt zu erfolgen (§ 31 Abs. 4 Z 3 lit. b). Im Ersuchen ist der genaue Auskunftszweck samt Aktenzahl anzugeben; dieser ist vom jeweiligen Versicherungsträger (vom Hauptverband) zu vermerken. Vorschriften, die für bestimmte Verfahren Besonderes anordnen, bleiben unberührt.
+**Auskünfte an Verwaltungsgerichte**
+§ 360a. Die Versicherungsträger und der Hauptverband haben dem Bundesverwaltungsgericht und den Verwaltungsgerichten der Länder auf Ersuchen Auskünfte über verfahrenserhebliche Umstände zu erteilen; die Ersuchen und die Auskünfte haben möglichst automationsunterstützt zu erfolgen (§ 31 Abs. 4 Z 3 lit. b). Im Ersuchen ist der genaue Auskunftszweck samt Aktenzahl anzugeben; dieser ist vom jeweiligen Versicherungsträger (vom Hauptverband) zu vermerken. Vorschriften, die für bestimmte Verfahren Besonderes anordnen, bleiben unberührt.
+
+## § 360b
+<!-- {"label":"§ 360b","id":"NOR40151866","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+
+**Anwendung des AVG**
+§ 360b. (1) Auf das Verfahren der Versicherungsträger in Leistungssachen sind folgende Bestimmungen des AVG nicht anzuwenden:
+- – die §§ 1 bis 5 über die Zuständigkeit,
+- – § 18 Abs. 5 über Bescheiderledigungen,
+- – die §§ 19 und 20 über Ladungen,
+- – die §§ 34 bis 36 über Ordnungs- und Mutwillensstrafen,
+- – § 36a über Angehörige,
+- – die §§ 37, 38a, 39 und 40 bis 44g über Zweck und Gang des Ermittlungsverfahrens,
+- – die §§ 45 bis 53a sowie 54 und 55 über Beweise,
+- – die §§ 56 und 57 über die Erlassung von Bescheiden,
+- – die § 58a und 62 Abs. 1 bis 3 über Inhalt und Form der Bescheide,
+- – die §§ 63 bis 68 über den Rechtsschutz,
+- – § 73 über die Entscheidungspflicht und
+- – die §§ 74 bis 79 über die Kosten.
+(2) § 6 AVG über die Wahrnehmung der Zuständigkeit ist so anzuwenden, dass § 361 Abs. 4 dieses Bundesgesetzes unberührt bleibt.
 
 ## § 361
 <!-- {"label":"§ 361","id":"NOR40167641","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
@@ -6023,6 +6019,13 @@ eingebracht, so ist er ohne unnötigen Aufschub an den zuständigen Versicherung
 § 362. (1) Ist die Zuerkennung des Anspruches auf eine Versehrtenrente oder der Antrag auf eine Erhöhung der Versehrtenrente mangels einer entsprechenden Einbuße an Erwerbsfähigkeit abgewiesen oder eine solche Rente aus dem gleichen Grunde entzogen worden und wird vor Ablauf eines Jahres nach Rechtskraft der Entscheidung der Antrag auf Zuerkennung (Erhöhung) der Versehrtenrente neuerlich eingebracht, ohne daß eine wesentliche Änderung (§ 183 Abs. 1 zweiter Satz) der zuletzt festgestellten Unfallsfolgen glaubhaft bescheinigt ist oder innerhalb einer vom Versicherungsträger gesetzten angemessenen Frist bescheinigt wird, so ist der Antrag zurückzuweisen.
 (2) Abs. 1 ist bei Ablehnung eines Antrages auf Zuerkennung von Maßnahmen der beruflichen Rehabilitation (§§ 253e, 270a) oder einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit mangels entsprechender Minderung der Arbeitsfähigkeit oder bei Entziehung einer solchen Pension aus demselben Grund so anzuwenden, dass an die Stelle des Ablaufes eines Jahres der Ablauf von 18 Monaten und an die Stelle der Unfallfolgen die Minderung der Arbeitsfähigkeit tritt.
 (3) Ist eine Klage auf Zuerkennung einer Pension nach Abs. 2 zurückgezogen worden und wird vor Ablauf von neun Monaten nach dem Zeitpunkt der Klagszurückziehung der Antrag auf Zuerkennung einer Pension nach Abs. 2 neuerlich eingebracht, ohne dass eine wesentliche Änderung der zuletzt festgestellten Minderung der Arbeitsfähigkeit glaubhaft bescheinigt oder innerhalb einer vom Versicherungsträger gesetzten angemessenen Frist bescheinigt wird, so ist der Antrag zurückzuweisen.
+
+## § 362a
+<!-- {"label":"§ 362a","id":"NOR40151867","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+
+**Feststellung des Sachverhaltes**
+§ 362a. (1) Die Versicherungsträger können Parteien, sonstige Beteiligte und Auskunftspersonen zur Feststellung des Sachverhaltes vernehmen. Leistet die einzuvernehmende Person der Ladung keine Folge oder verweigert sie die Aussage, so kann der Versicherungsträger das für ihren Wohnort örtlich zuständige Bezirksgericht um ihre Vernehmung ersuchen.
+(2) Die Bezirksgerichte haben einem Ersuchen nach Abs. 1 zu entsprechen; sie haben dabei die sonst für sie geltenden Verfahrensvorschriften anzuwenden.
 
 ## § 363
 <!-- {"label":"§ 363","id":"NOR40147031","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
@@ -6116,8 +6119,6 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 
 **ABSCHNITT III.**
 **Verfahren in Verwaltungssachen.**
-**1. UNTERABSCHNITT.**
-**Verfahren vor den Versicherungsträgern.**
 **Zuständigkeit der Versicherungsträger in Verwaltungssachen.**
 § 409. Die Versicherungsträger sind im Rahmen ihrer örtlichen und sachlichen Zuständigkeit zur Behandlung der Verwaltungssachen berufen. Zur Behandlung der Verwaltungssachen, welche die Versicherungspflicht sowie den Beginn und das Ende der Versicherung von Vollversicherten, von in der Kranken- und Unfallversicherung Teilversicherten (§ 7 Z. 1 und § 8 Abs. 1 Z. 4) und von in der Unfall- und Pensionsversicherung Teilversicherten (§ 7 Z. 2) und von in der Unfallversicherung Teilversicherten (§ 7 Z 3 lit. a) und die Beiträge für solche Versicherte betreffen, soweit deren Einhebung den Trägern der Krankenversicherung obliegt, sind, unbeschadet der Bestimmung des § 411, die Träger der Krankenversicherung berufen. Das gleiche gilt für die Zuständigkeit zur Behandlung von Verwaltungssachen, welche die Versicherungsberechtigung sowie den Beginn und das Ende der Versicherung von in der Kranken- und Pensionsversicherung Selbstversicherten (§ 19a) betreffen.
 
@@ -6135,42 +6136,32 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 - 7. wenn der Versicherte oder der Dienstgeber die Bescheiderteilung zur Feststellung der sich für ihn aus diesem Gesetz ergebenden Rechte und Pflichten verlangt,
 - 8. wenn er entgegen einer bereits bestehenden Pflichtversicherung gemäß § 2 Abs. 1 Z 4 GSVG auf Grund ein und derselben Tätigkeit die Versicherungspflicht gemäß § 4 Abs. 4 als gegeben erachtet,
 - 9. wenn er eine Teilgutschrift nach § 14 APG überträgt.
-(2) In den Fällen des Abs. 1 Z. 7 ist über den Antrag des Versicherten (des Dienstgebers) ohne unnötigen Aufschub, spätestens aber sechs Monate nach Einlangen des Antrages, der Bescheid zu erlassen. Wird der Partei innerhalb dieser Frist der Bescheid nicht zugestellt, so geht auf ihr schriftliches Verlangen die Zuständigkeit zur Entscheidung an den Landeshauptmann über. Ein solches Verlangen ist unmittelbar beim Landeshauptmann einzubringen. Das Verlangen ist abzuweisen, wenn die Verzögerung nicht ausschließlich auf ein Verschulden des Versicherungsträgers zurückzuführen ist.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 87/2013)
 
 ## § 411
 <!-- {"label":"§ 411","id":"NOR40151860","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
 
 **Wirkung der Bescheide der Krankenversicherungsträger in anderen Versicherungen.**
-§ 411. Hat der Träger der Krankenversicherung einen Bescheid in einer Angelegenheit erlassen, welche die Unfall-, Pensions- oder Arbeitslosenversicherung betrifft, so hat der Träger der beteiligten Versicherung beziehungsweise die Landesgeschäftsstelle des Arbeitsmarktservice im Verfahren vor den Verwaltungsbehörden über diese Bescheide Parteistellung.
+§ 411. Hat der Träger der Krankenversicherung einen Bescheid in einer Angelegenheit erlassen, welche die Unfall-, Pensions- oder Arbeitslosenversicherung betrifft, so hat der Träger der beteiligten Versicherung beziehungsweise die Landesgeschäftsstelle des Arbeitsmarktservice im Verfahren vor dem Bundesverwaltungsgericht oder den Verwaltungsbehörden über diese Bescheide Parteistellung.
 
 ## § 412
 <!-- {"label":"§ 412","id":"NOR40151861","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
 
-**Einspruch gegen Bescheide der Versicherungsträger**
-§ 412. (1) Bescheide der Versicherungsträger in Verwaltungssachen können binnen einem Monat nach der Zustellung durch Einspruch an den zuständigen Landeshauptmann angefochten werden. Der Einspruch hat den Bescheid zu bezeichnen, gegen den er sich richtet, und einen begründeten Entscheidungsantrag zu enthalten. Der Einspruch ist beim Versicherungsträger, der den Bescheid erlassen hat, einzubringen. Ein beim Landeshauptmann eingebrachter Einspruch gilt als beim Versicherungsträger eingebracht und ist an diesen unverzüglich weiterzuleiten.
-(2) Der Versicherungsträger kann auf Grund des Einspruches und allfälliger weiterer Ermittlungen binnen zwei Monaten nach Einbringung (Einlangen) des Einspruches den Bescheid im Sinne des Einspruchsbegehrens abändern, ergänzen oder aufheben (Einspruchsvorentscheidung).
-(3) Binnen zwei Wochen nach Zustellung der Einspruchsvorentscheidung kann beim Versicherungsträger der Antrag gestellt werden, daß der Einspruch dem Landeshauptmann zur Entscheidung vorgelegt werden möge (Vorlageantrag). In der Einspruchsvorentscheidung ist auf die Möglichkeit eines solchen Vorlageantrages hinzuweisen. Mit dem Einlangen eines rechtzeitig eingebrachten Vorlageantrages tritt die Einspruchsvorentscheidung außer Kraft. Die Parteien sind über das Außerkrafttreten der Einspruchsvorentscheidung zu verständigen.
-(4) Ergeht keine Einspruchsvorentscheidung, hat der Versicherungsträger den Einspruch ungesäumt, längstens jedoch binnen zwei Monaten nach Einbringung des Einspruchs, unter Anschluß der Akten und seiner Stellungnahme dem Landeshauptmann vorzulegen.
-(5) Tritt eine Einspruchsvorentscheidung auf Grund eines rechtzeitig eingebrachten Vorlageantrages außer Kraft, hat der Versicherungsträger den Vorlageantrag ungesäumt, längstens jedoch binnen zwei Wochen, unter Anschluß der Akten und seiner Stellungnahme dem Landeshauptmann vorzulegen.
-(6) Der Einspruch hat keine aufschiebende Wirkung; der Landeshauptmann kann jedoch dem Einspruch auf Antrag aufschiebende Wirkung dann zuerkennen, wenn
-- 1. der Einspruch nach Lage des Falles erfolgversprechend erscheint oder
-- 2. das Verhalten des Einspruchswerbers nicht auf eine Gefährdung der Einbringlichkeit von Sozialversicherungsbeiträgen gerichtet ist.
-§ 413 Abs. 5 ist mit der Maßgabe anzuwenden, daß der Landeshauptmann die vorläufige Durchführung und die Erbringung der in Betracht kommenden Leistungen bis zur Rechtskraft der Entscheidung dem Versicherungsträger, der den Bescheid erlassen hat, zu übertragen hat. Der Antrag auf Zuerkennung der aufschiebenden Wirkung des Einspruches ist innerhalb der für die Einbringung des Einspruches vorgesehenen Frist (Abs. 1) beim Versicherungsträger zu stellen. Der Antrag auf Zuerkennung der aufschiebenden Wirkung des Einspruches gilt gleichzeitig als Antrag auf Zuerkennung der aufschiebenden Wirkung bei Einbringung eines Vorlageantrages; dies gilt auch dann, wenn der Vorlageantrag nicht vom Einspruchswerber, sondern von einer anderen Partei gestellt wird.
+**Entscheidungen über die Versicherungs(Leistungs)zugehörigkeit und –zuständigkeit**
+§ 412. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz entscheidet über die Versicherungszugehörigkeit oder Versicherungszuständigkeit, in der Pensionsversicherung auch über die Leistungszugehörigkeit oder Leistungszuständigkeit, auf Antrag eines beteiligten Versicherungsträgers, einer anderen Partei oder eines Gerichtes, wenn Zweifel oder Streit darüber bestehen, welcher Versicherung eine Person versicherungs- oder leistungszugehörig ist oder welcher Versicherungsträger für sie versicherungs- oder leistungszuständig ist.
+(2) Die rechtskräftige Entscheidung über die Versicherungszuständigkeit wirkt in der Krankenversicherung nur für künftig fällige Beitragsleistungen und künftig eintretende Versicherungsfälle.
+(3) Im Verfahren über Leistungssachen darf über die Fragen der Versicherungs(Leistungs)zugehörigkeit oder Versicherungs(Leistungs)zuständigkeit nicht als Vorfragen entschieden werden. Der Versicherungsträger oder das Gericht hat vielmehr die Einleitung des Verfahrens beim Bundesminister für Arbeit, Soziales und Konsumentenschutz anzuregen und das eigene Verfahren bis zur Rechtskraft der Entscheidung auszusetzen (zu unterbrechen). Einem Rekurs gegen den Unterbrechungsbeschluss kann aufschiebende Wirkung nicht zuerkannt werden.
+(4) In den Fällen des Abs. 1 hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz die vorläufige Durchführung und, wenn ein gerichtliches Verfahren nicht anhängig ist, die Erbringung der in Betracht kommenden Leistungen bis zur Rechtskraft der Entscheidung einem Versicherungsträger nach freiem Ermessen zu übertragen. Der mit der vorläufigen Durchführung der Versicherung betraute Versicherungsträger hat darauf Bedacht zu nehmen, dass das Ausmaß der ihm zur Erbringung übertragenen vorläufigen Leistung die voraussichtliche endgültige Leistung nicht übersteigt. Ist ein gerichtliches Verfahren anhängig, so ist, nach der Übertragung der Durchführung der Versicherung an einen Versicherungsträger durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz, auch dieser Versicherungsträger Beklagter und ihm gegenüber § 74 Abs. 2 ASGG sinngemäß anzuwenden. Die vorläufigen Beiträge und Leistungen sind auf die endgültigen Beiträge und Leistungen anzurechnen. Die beteiligten Versicherungsträger haben binnen drei Monaten nach Rechtskraft der Entscheidung über den Zuständigkeits- oder Zugehörigkeitsstreit miteinander abzurechnen.
+(5) Die Abs. 1 bis 4 gelten entsprechend auch im Verhältnis zu den Sonderversicherungen (§ 2 Abs. 2).
+(6) In Fällen des Abs. 1, die Angelegenheiten der Kranken- und Unfallversicherung berühren, hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz vor der Entscheidung das Einvernehmen mit dem Bundesminister für Gesundheit herzustellen.
 
 ## § 413
 <!-- {"label":"§ 413","id":"NOR40151862","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
 
-**2. UNTERABSCHNITT.**
-**Verfahren vor den Verwaltungsbehörden.**
-**Sachliche Zuständigkeit des Landeshauptmannes.**
-§ 413. (1) Der Landeshauptmann entscheidet
-- 1. über die bei ihm eingebrachten Einsprüche und Vorlageanträge,
-- 2. unter Ausschluß eines Bescheidrechtes der beteiligten Versicherungsträger über die Versicherungszugehörigkeit oder Versicherungszuständigkeit, in der Pensionsversicherung auch über die Leistungszugehörigkeit oder Leistungszuständigkeit auf Antrag eines beteiligten Versicherungsträgers, einer anderen Partei oder eines Gerichts, wenn Zweifel oder Streit darüber bestehen, welcher Versicherung eine Person versicherungs- oder leistungszugehörig ist oder welcher Versicherungsträger für sie versicherungs- oder leistungszuständig ist.
-(2) In dem Verfahren nach Abs. 1 Z. 1 hat der Versicherungsträger, gegen dessen Bescheid sich der Einspruch richtet, Parteistellung.
-(3) Die rechtskräftige Entscheidung nach Abs. 1 Z. 2 über die Versicherungszuständigkeit wirkt in der Krankenversicherung nur für künftig fällige Beitragsleistungen und künftig eintretende Versicherungsfälle.
-(4) Im Verfahren über Leistungssachen darf über die im Abs. 1 Z 2 bezeichneten Fragen als Vorfrage nicht entschieden werden. Der Versicherungsträger oder das Gericht haben vielmehr die Einleitung des Verfahrens beim Landeshauptmann anzuregen und das eigene Verfahren bis zur Rechtskraft der Entscheidung nach Abs. 1 Z 2 auszusetzen (zu unterbrechen). Einem Rekurs gegen den Unterbrechungsbeschluß kann aufschiebende Wirkung nicht zuerkannt werden.
-(5) In den Fällen des Abs. 1 Z 2 hat der Landeshauptmann die vorläufige Durchführung und, wenn ein gerichtliches Verfahren nicht anhängig ist, die Erbringung der in Betracht kommenden Leistungen bis zur Rechtskraft der Entscheidung nach Abs. 1 Z 2 einem Versicherungsträger nach freiem Ermessen zu übertragen. Der mit der vorläufigen Durchführung der Versicherung betraute Versicherungsträger hat darauf Bedacht zu nehmen, daß das Ausmaß der ihm zur Erbringung übertragenen vorläufigen Leistung die voraussichtliche endgültige Leistung nicht übersteigt. Ist ein gerichtliches Verfahren anhängig, so ist, nach der Übertragung der Durchführung der Versicherung an einen Versicherungsträger durch den Landeshauptmann, auch dieser Versicherungsträger Beklagter und ihm gegenüber der § 74 Abs. 2 des Arbeits- und Sozialgerichtsgesetzes sinngemäß anzuwenden. Die vorläufigen Beiträge und Leistungen sind auf die endgültigen Beiträge und Leistungen anzurechnen. Die beteiligten Versicherungsträger haben binnen drei Monaten nach Rechtskraft der Entscheidung über den Zuständigkeits- oder Zugehörigkeitsstreit miteinander abzurechnen.
-(6) Die Bestimmungen des Abs. 1 Z. 2 und der Abs. 3 bis 5 gelten entsprechend auch im Verhältnis zu den Sonderversicherungen (§ 2 Abs. 2).
+**Entscheidungen über Streitigkeiten zwischen Versicherungsträgern (und dem Hauptverband)**
+§ 413. (1) Über Streitigkeiten zwischen Versicherungsträgern in Verwaltungssachen, ausgenommen Streitigkeiten nach § 412 Abs. 1, sowie Streitigkeiten zwischen dem Hauptverband und den Versicherungsträgern entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz, soweit es sich jedoch um Angelegenheiten der Kranken- und Unfallversicherung handelt, der Bundesminister für Gesundheit.
+(2) In Angelegenheiten, die in den Wirkungsbereich beider Bundesminister fallen, entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Gesundheit.
+(3) Durch die Einleitung eines Verfahrens nach Abs. 1 zur Entscheidung über Zahlungsverpflichtungen werden diese Verpflichtungen nicht gehemmt.
 
 ## § 414
 <!-- {"label":"§ 414","id":"NOR40154338","since":"2014-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
@@ -6181,34 +6172,15 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 ## § 415
 <!-- {"label":"§ 415","id":"NOR40151864","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
 
-**Rechtszug an das Bundesministerium für soziale Verwaltung.**
-§ 415. (1) Die Berufung ist in Angelegenheiten der Kranken-, Unfall- und Pensionsversicherung an das Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz zu richten und steht in den Fällen des § 413 Abs. 1 Z. 2 allgemein, in den Fällen des § 413 Abs. 1 Z. 1 jedoch nur zu, wenn über die Versicherungspflicht, ausgenommen in den Fällen des § 11 Abs. 2 erster Satz, oder die Berechtigung zur Weiter- oder Selbstversicherung entschieden worden ist. Soweit die Geschäftsfälle Angelegenheiten der Kranken- und Unfallversicherung berühren, hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz regelmäßig der Bundesministerin für Gesundheit und Frauen hierüber zu berichten.
-(2) Der Versicherungsträger, der den Bescheid in erster Instanz erlassen hat, hat die Berufung beim Landeshauptmann einzubringen.
-(2a) Im Fall der Säumnis bei der Bescheiderlassung in sämtlichen Verwaltungssachen ist das Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz
-- 1. sachlich in Betracht kommende Oberbehörde nach § 73 Abs. 2 AVG, wenn der Landeshauptmann säumig ist;
-- 2. zweite Instanz nach Art. 103 Abs. 4 zweiter Halbsatz BVG, wenn der Versicherungsträger säumig ist.
-(3) Gegen Entscheidungen des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz über Berufungen nach Abs. 1 und in den Fällen des Abs. 2a steht der Bundesministerin für Gesundheit und Frauen das Recht zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
+**Revision**
+§ 415. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann gegen Entscheidungen des Bundesverwaltungsgerichtes über die Versicherungspflicht, ausgenommen in den Fällen des § 11 Abs. 2 erster Satz, oder über die Berechtigung zur Weiter- oder Selbstversicherung beim Verwaltungsgerichtshof wegen Rechtswidrigkeit Revision erheben. Handelt es sich dabei um eine Angelegenheit der Kranken- oder Unfallversicherung, so steht das Revisionsrecht in diesen Fällen dem Bundesminister für Gesundheit zu. In Angelegenheiten, die in den Wirkungsbereich beider Bundesminister fallen, hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz vor der Revisionserhebung das Einvernehmen mit dem Bundesminister für Gesundheit herzustellen.
 
 ## § 416
 <!-- {"label":"§ 416","id":"NOR40151865","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
 
-**Sonstige Entscheidungsbefugnisse**
-§ 416. Streitigkeiten zwischen Versicherungsträgern in Verwaltungssachen, die nicht die Versicherungs-(Leistungs)Zugehörigkeit oder Versicherungs-(Leistungs)Zuständigkeit betreffen, und Streitigkeiten zwischen dem Hauptverband und den Versicherungsträgern entscheidet unter Ausschluss eines Bescheidrechtes der beteiligten Versicherungsträger der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz, soweit es sich jedoch um Angelegenheiten der Kranken- und Unfallversicherung handelt, die Bundesministerin für Gesundheit und Frauen. In Angelegenheiten, die in den Wirkungsbereich beider Bundesminister fallen, entscheidet der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen. Durch die Einleitung eines Verfahrens zur Entscheidung über Zahlungsverpflichtungen betreffende Streitigkeiten werden diese Zahlungsverpflichtungen nicht gehemmt.
-
-## § 417
-<!-- {"label":"§ 417","id":"NOR12093967","since":"1956-01-01"} -->
-
-**Nichtigerklärung von Bescheiden.**
-§ 417. (1) Bescheide der Versicherungsträger in Verwaltungssachen und der Landeshauptmänner, die den gesetzlichen Bestimmungen über die Versicherungspflicht, über die Berechtigung zur Weiter- und Selbstversicherung, über die Versicherungs(Leistungs)zugehörigkeit oder die Versicherungs(Leistungs)zuständigkeit widersprechen, können im Sinne des § 68 Abs. 4 lit. d AVG als nichtig erklärt werden.
-(2) Zur Wahrnehmung der Nichtigkeit der Bescheide der Versicherungsträger ist die unmittelbare Aufsichtsbehörde berufen.
-(3) Die zur Wahrnehmung der Nichtigkeit berufene Behörde kann im Falle der Nichtigkeit in der Sache selbst entscheiden.
-(4) Im Falle der Nichtigerklärung findet keine Nachzahlung und kein Rückersatz von Versicherungsbeiträgen oder Versicherungsleistungen statt. Zeiten, für die bis zur Zustellung des Bescheides über die Nichtigerklärung Beiträge zur Pensionsversicherung geleistet worden sind, gelten als Beitragszeiten dieser Versicherung.
-
-## § 417a
-<!-- {"label":"§ 417a","id":"NOR12115939","since":"1998-08-01"} -->
-
-**Zurückverweisung durch den Landeshauptmann und das Bundesministerium für Arbeit, Gesundheit und Soziales**
-§ 417a. Ist der dem Landeshauptmann bzw. dem Bundesministerium für Arbeit, Gesundheit und Soziales vorliegende entscheidungsrelevante Sachverhalt mangelhaft erhoben und sind aus diesem Grund umfangreiche Ermittlungen notwendig oder ist die Begründung des angefochtenen Bescheides in wesentlichen Punkten unvollständig, so kann der Landeshauptmann bzw. das Bundesministerium für Arbeit, Gesundheit und Soziales den angefochtenen Bescheid beheben und die Angelegenheit zur Ergänzung der Ermittlungen oder der Begründung und zur Erlassung eines neuen Bescheides an den Versicherungsträger oder den Landeshauptmann zurückverweisen.
+**Nichtigerklärung von Bescheiden**
+§ 416. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann Bescheide der Versicherungsträger in Verwaltungssachen, die den Bestimmungen über die Versicherungspflicht, über die Berechtigung zur Weiter- und Selbstversicherung, über die Versicherungs(Leistungs)zugehörigkeit oder die Versicherungs(Leistungs)zuständigkeit widersprechen, im Sinne des § 68 Abs. 4 Z 4 AVG als nichtig erklären und diesfalls in der Sache selbst entscheiden. Handelt es sich dabei um eine Angelegenheit der Kranken- oder Unfallversicherung, so steht dieses Recht dem Bundesminister für Gesundheit zu. In Angelegenheiten, die in den Wirkungsbereich beider Bundesminister fallen, hat der Bundesminister für Arbeit, Soziales und Konsumentenschutz vor der Nichtigerklärung und der Entscheidung in der Sache selbst das Einvernehmen mit dem Bundesminister für Gesundheit herzustellen.
+(2) Bei Nichtigerklärung findet keine Nachzahlung und kein Rückersatz von Versicherungsbeiträgen oder Versicherungsleistungen statt. Zeiten, für die bis zur Zustellung des Bescheides über die Nichtigerklärung Beiträge zur Pensionsversicherung geleistet worden sind, gelten als Beitragszeiten dieser Versicherung.
 
 ## § 418
 <!-- {"label":"§ 418","id":"NOR40049825","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
@@ -6971,6 +6943,12 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 
 **Kosten der Aufsicht**
 § 452. Die Kosten der von der Aufsichtsbehörde angeordneten Maßnahmen belasten den Versicherungsträger (Hauptverband). Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten haben die Versicherungsträger (der Hauptverband) durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen nach Anhörung des betreffenden Versicherungsträgers (des Hauptverbandes) zu bestimmen.
+
+## § 452a
+<!-- {"label":"§ 452a","id":"NOR40151868","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+
+**Beschwerde an das Bundesverwaltungsgericht**
+§ 452a. Gegen Bescheide der Aufsichtsbehörde und wegen Verletzung ihrer Entscheidungspflicht kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 453
 <!-- {"label":"§ 453","id":"NOR40110991","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
@@ -8341,6 +8319,12 @@ nach den §§ 21 bis 24 der Bundesabgabenordnung für Abgaben zu beurteilen sind
 (7) Mit der Vollziehung des § 447a Abs. 10 ist der Bundesminister für Finanzen betraut.
 (8) Mit der Vollziehung des § 67a Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2008 ist die Bundesministerin für Justiz betraut.
 (9) Mit der Vollziehung der Kostentragung nach § 53b Abs. 6 ist die Bundesministerin für Inneres betraut. Mit der Vollziehung der Kostentragung nach § 53b Abs. 7 ist der Bundesminister für Landesverteidigung und Sport betraut.
+
+## § 545a
+<!-- {"label":"§ 545a","id":"NOR40151869","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+
+**Vollziehung in unmittelbarer Bundesverwaltung**
+§ 545a. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz und der Bundesminister für Gesundheit besorgen die Aufgaben nach den §§ 412, 414 und 452a in unmittelbarer Bundesverwaltung.
 
 ## § 546
 <!-- {"label":"§ 546","id":"NOR12094164","since":"1991-12-28","amended_by":"BGBl. Nr. 676/1991"} -->
