@@ -24,40 +24,40 @@ language_status: "official"
 (4) Die Meldungen der Quartalsberichte sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Dies gilt gleichfalls für eine Leermeldung und das Übersichtsblatt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40127781","since":"2011-03-29","amended_by":"BGBl. II Nr. 101/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40158472","since":"2014-01-01","amended_by":"BGBl. II Nr. 358/2013"} -->
 
 **2. Abschnitt**
 **Kreditrisikokonzentration**
 **Meldung der Kreditrisikokonzentration**
 § 2. (1) Eine Kreditrisikokonzentration im Sinne des § 2 Z 19 FKG ist entsprechend Teil II der Anlage zu melden, sobald die für das Finanzkonglomerat mittels Bescheid der FMA gemäß § 9 Abs. 3 FKG festgelegten Schwellenwerte überschritten werden.
-(2) Kreditrisikokonzentrationen sind dabei gegenüber einem Kunden und gegebenenfalls gegenüber einer Gruppe verbundener Kunden im Sinne des § 27 Abs. 11 und 12 BWG zu erfassen.
-(3) § 27 Abs. 13 BWG ist für die Zurechnung der Kreditrisikokonzentration zu einem Dritten mit der Maßgabe anzuwenden, dass an Stelle des Wortes „Veranlagung“ das Wort „Kreditrisikokonzentration“ tritt.
+(2) Kreditrisikokonzentrationen sind dabei gegenüber einem Kunden und gegebenenfalls gegenüber einer Gruppe verbundener Kunden im Sinne des Art. 4 Nummer 39 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen, ABl. Nr. L 176 vom 27.06. 2013 S. 1 zu erfassen.
+(3) Art. 403 der Verordnung (EU) Nr. 575/2013 ist für die Zurechnung der Kreditrisikokonzentration zu einem Dritten sinngemäß anzuwenden.
 (4) (Anm.: aufgehoben durch BGBl. II Nr. 101/2011)
 (5) Jede Kreditrisikokonzentration im Sinne des Abs. 1 ist entsprechend Teil II der Anlage zu dieser Verordnung darzustellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40127782","since":"2011-03-29","amended_by":"BGBl. II Nr. 101/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40158473","since":"2014-01-01","amended_by":"BGBl. II Nr. 358/2013"} -->
 
 **Ermittlung der Höhe der Kreditrisikokonzentration und Ausnahmen**
-§ 3. (1) Bei der Ermittlung der Höhe einer Kreditrisikokonzentration ist § 27 Abs. 2 bis 4 BWG mit der Maßgabe anzuwenden, dass an Stelle des Wortes „Großveranlagung“ und „Veranlagung“ das Wort „Kreditrisikokonzentration“ tritt.
+§ 3. (1) Bei der Ermittlung der Höhe einer Kreditrisikokonzentration sind die Art. 389, 390 Abs. 3 bis 6 sowie 392 der Verordnung (EU) Nr. 575/2013 mit der Maßgabe anzuwenden, dass anstelle des Wortes „Großkredit“ und „Gesamtrisikoposition“ jeweils das Wort „Kreditrisikokonzentration“ tritt.
 (2) (Anm.: aufgehoben durch BGBl.II Nr. 101/2011)
 (3) Zusätzlich sind Kreditversicherungsverträge mit der Höhe der Versicherungssumme zu erfassen, wobei Verträge, bei denen sowohl kreditgewährendes als auch versicherndes Unternehmen Teil des Finanzkonglomerates sind, lediglich einmal beim versichernden Unternehmen zu erfassen sind.
 (4) Kapitalanlagen der fonds- oder indexgebundenen Lebensversicherung können von der Berechnung der Höhe der Kreditrisikokonzentration ausgenommen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40127783","since":"2011-03-29","amended_by":"BGBl. II Nr. 101/2011"} -->
+<!-- {"label":"§ 4","id":"NOR40158474","since":"2014-01-01","amended_by":"BGBl. II Nr. 358/2013"} -->
 
 **Gewichtung der Risiken**
-§ 4. (1) Ausschließlich für die Anwendung des § 5 sind die gemäß § 3 ermittelten Werte unter Anwendung der Prinzipien des § 27 Abs. 6 BWG zu gewichten, wobei anstelle des Wortes „Kreditinstitutsgruppe“ das Wort „Finanzkonglomerat“ und an Stelle des Wortes „Großveranlagung“ das Wort „Kreditrisikokonzentration“ tritt. Der in § § 27 Abs. 6 lit. f BWG verwendete Begriff „kreditgewährendes Kreditinstitut“ bezieht sich für Zwecke dieser Verordnung auf Unternehmen einer Finanzbranche gemäß § 2 Z 7 FKG.
+§ 4. (1) Ausschließlich für die Anwendung des § 5 sind die gemäß § 3 ermittelten Werte unter Anwendung der Prinzipien des Art. 400 Abs. 1 der Verordnung (EU) Nr. 575/2013 und des § 103q Z 4 BWG zu gewichten, wobei anstelle des Wortes „Kreditinstitutsgruppe“ das Wort „Finanzkonglomerat“ und an Stelle des Wortes „Großkredit“ das Wort „Kreditrisikokonzentration“ tritt. Der in Art. 400 Abs. 1 Buchstabe g der Verordnung (EU) Nr. 575/2013 verwendete Begriff „kreditgebendes Kreditinstitut“ bezieht sich für Zwecke dieser Verordnung auf Unternehmen einer Finanzbranche gemäß § 2 Z 7 FKG.
 (2) Erhält das zusätzlich beaufsichtigte Unternehmen von Unternehmen der Gruppe nicht nachweislich alle zweckdienlichen Informationen, um auf Finanzkonglomeratsebene eine Risikoerfassung, -beurteilung, -begrenzung, -steuerung und -überwachung im Sinne des § 11 FKG sowie eine Begrenzung im Sinne des § 5 sicherzustellen, so sind, abweichend von Abs. 1, Kreditrisikokonzentrationen bei diesen Unternehmen mit 100 vH zu gewichten.
 (3) Kreditversicherungsverträge sind mit dem Gewicht des versicherten Risikos zu gewichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40127784","since":"2011-03-29","amended_by":"BGBl. II Nr. 101/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40158475","since":"2014-01-01","amended_by":"BGBl. II Nr. 358/2013"} -->
 
 **Begrenzung der Kreditrisikokonzentration**
 § 5. Jede meldepflichtige Kreditrisikokonzentration im Sinne des § 2 ist nach Maßgabe folgender Bestimmungen zu begrenzen:
-- 1. Die aggregierte Höhe der gewichteten Kreditrisikokonzentration bei jedem Kunden oder jeder Gruppe verbundener Kunden im Sinne des § 27 Abs. 11 und 12 BWG darf 25 vH der anrechenbaren Eigenmittel auf Finanzkonglomeratsebene nicht überschreiten.
+- 1. Die aggregierte Höhe der gewichteten Kreditrisikokonzentration bei jedem Kunden oder jeder Gruppe verbundener Kunden im Sinne des Art. 4 Nummer 39 der Verordnung (EU) Nr. 575/2013 darf 25 vH der anrechenbaren Eigenmittel auf Finanzkonglomeratsebene nicht überschreiten.
 - 2. Die aggregierte Höhe der gewichteten Kreditrisikokonzentration bei einem Unternehmen innerhalb der Gruppe von Unternehmen, die ein Finanzkonglomerat gemäß FKG bilden, darf 20 vH der anrechenbaren Eigenmittel auf Finanzkonglomeratsebene nicht überschreiten.
 - 3. Die aggregierte Höhe der gewichteten Kreditrisikokonzentration von allen Unternehmen der Versicherungsbranche des Finanzkonglomerats bei Unternehmen der Bankenbranche des Finanzkonglomerats darf in Summe 25 vH der anrechenbaren Eigenmittel auf Finanzkonglomeratsebene nicht überschreiten.
 - 3a. Die aggregierte Höhe der gewichteten Kreditrisikokonzentration von allen Unternehmen der Bankenbranche des Finanzkonglomerats bei Unternehmen der Versicherungsbranche des Finanzkonglomerats darf in Summe 25 vH der anrechenbaren Eigenmittel auf Finanzkonglomeratsebene nicht überschreiten.
@@ -72,14 +72,14 @@ language_status: "official"
 §6. Eine gruppeninterne Transaktion im Sinne des §2 Z18 FKG ist entsprechend Teil III der Anlage zu melden, sobald die für das Finanzkonglomerat mittels Bescheid der FMA gemäß §10 Abs.3 FKG festgelegten Schwellenwerte überschritten werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40087304","since":"2007-05-03"} -->
+<!-- {"label":"§ 7","id":"NOR40158476","since":"2014-01-01","amended_by":"BGBl. II Nr. 358/2013"} -->
 
 **Ermittlung der Höhe einer gruppeninternen Transaktion**
 § 7. (1) Als gruppeninterne Transaktion gelten folgende Transaktionen, deren Transaktionshöhe wie folgt erfasst wird:
 Darlehen mit der Darlehenssumme;
 Kredite mit der Kreditsumme;
-Geschäfte gemäß Anlage 1 zu § 22 BWG mit ihrem Nominalwert;
-Geschäfte gemäß Anlage 2 zu § 22 BWG nach einer der Methoden des § 22 Abs. 5 und 6 BWG ohne Berücksichtigung einer Vertragspartnergewichtung;
+Geschäfte gemäß Anhang I der Verordnung (EU) Nr. 575/2013 mit ihrem Nominalwert;
+Geschäfte gemäß Anhang II der Verordnung (EU) Nr. 575/2013 nach einer der Methoden der Artikel 273 bis 294 der Verordnung (EU) Nr. 575/2013 ohne Berücksichtigung einer Vertragspartnergewichtung;
 Versicherungsverträge gemäß Z 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16 der Anlage A zu § 4 Abs.. 2 VAG mit der Höhe ihrer Versicherungssumme;
 Kreditversicherungsgeschäfte mit der Kreditsumme;
 Kostenteilungsvereinbarungen mit der Höhe der zurechenbaren Kosten;
@@ -105,7 +105,7 @@ Geschäfte, die Eigenmittel betreffend, wenn diese gemäß den jeweiligen Branch
 (3) § 2 Abs. 2 und 3, § 3 Abs. 1, § 4 Abs. 1, § 5 Z 1 und § 7 Abs. 1 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 358/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40127787","since":"2011-03-29","amended_by":"BGBl. II Nr. 101/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40158478","since":"2014-01-01","amended_by":"BGBl. II Nr. 358/2013"} -->
 
 **Anlage**
 (Anm.: Anlage ist als PDF dokumentiert)
