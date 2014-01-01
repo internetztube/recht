@@ -423,7 +423,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 7. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 1 nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 8. Gebührenfrei sind arbeitsrechtliche Streitigkeiten (einschließlich Mahnklagen und gerichtliche Aufkündigungen) bei einem Wert des Streitgegenstandes bis 1 450 Euro.
 9. Für Verfahren erster Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 297 Euro. Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren.
-| Tarif- post | Gegenstand | Höhe der Gebühren |
+| Tarifpost | Gegenstand | Höhe der Gebühren |
 | 2 | Pauschalgebühren für das Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse |
 | bis | 150 Euro | 18 Euro |
 | über | 150 Euro bis | 300 Euro | 39 Euro |
@@ -446,8 +446,8 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 4. Die Pauschalgebühr nach Tarifpost 2 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung zweiter Instanz das Verfahren fortgesetzt oder die zweite Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse bis 1 450 Euro.
 6. Für Verfahren zweiter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 326 Euro. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
-| Tarif- post | Gegenstand | Höhe der Gebühren |
-| 3 | Pauschalgebühren für das Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse |
+| Tarifpost | Gegenstand | Höhe der Gebühren |
+| 3 | Pauschalgebühren a) für das Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse |
 | bis | 2 000 Euro | 204 Euro |
 | über | 2 000 Euro bis | 3 500 Euro | 340 Euro |
 | über | 3 500 Euro bis | 7 000 Euro | 681 Euro |
@@ -458,16 +458,19 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 | über | 210 000 Euro bis | 280 000 Euro | 10 902 Euro |
 | über | 280 000 Euro bis | 350 000 Euro | 13 627 Euro |
 | über | 350 000 Euro | 2,4% vom jeweiligen Revisionsinteresse zuzüglich 5 727 Euro |
+| b) für Klagen, die gemäß § 615 ZPO in die Zuständigkeit des Obersten Gerichtshofs fallen | 5% vom jeweiligen Streitwert, mindestens jedoch 5 253 Euro |
 **Anmerkungen**
-1. Der Pauschalgebühr nach Tarifpost 3 unterliegen Revisionsverfahren und Verfahren über Rekurse nach § 519 Abs. 1 Z 2 ZPO.
-1a. Die Pauschalgebühr nach Tarifpost 3 ist auch für Verfahren dritter Instanz über die Erlassung einstweiliger Verfügungen zu entrichten; in diesem Fall ermäßigt sich die Pauschalgebühr nach Tarifpost 3 auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 3 an.
-2. Die Pauschalgebühr nach Tarifpost 3 ist ohne Rücksicht darauf zu entrichten, ob es sich um ein ordentliches oder außerordentliches Rechtsmittel handelt. Die Gebührenpflicht wird vom Ausgang des Verfahrens nicht berührt; dies gilt auch dann, wenn über das Rechtsmittel nicht entschieden wird.
+1. Der Pauschalgebühr nach Tarifpost 3 lit. a unterliegen Revisionsverfahren und Verfahren über Rekurse nach § 519 Abs. 1 Z 2 ZPO.
+1a. Die Pauschalgebühr nach Tarifpost 3 lit. a ist auch für Verfahren dritter Instanz über die Erlassung einstweiliger Verfügungen zu entrichten; in diesem Fall ermäßigt sich die Pauschalgebühr nach Tarifpost 3 lit. a auf die Hälfte. Für Verfahren zur Erlassung einstweiliger Verfügungen nach den §§ 382b, 382e und 382g EO fallen keine Gebühren nach Tarifpost 3 lit. a an.
+2. Die Pauschalgebühr nach Tarifpost 3 lit. a ist ohne Rücksicht darauf zu entrichten, ob es sich um ein ordentliches oder außerordentliches Rechtsmittel handelt. Die Gebührenpflicht wird vom Ausgang des Verfahrens nicht berührt; dies gilt auch dann, wenn über das Rechtsmittel nicht entschieden wird.
 3. Neben den Pauschalgebühren nach Tarifpost 3 sind in Verfahren dritter Instanz keine weiteren Gerichtsgebühren zu entrichten.
-4. Die Pauschalgebühr nach Tarifpost 3 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn die dritte Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
+4. Die Pauschalgebühr nach Tarifpost 3 lit. a ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn die dritte Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse bis 1 450 Euro.
 6. Für Verfahren dritter Instanz, die sich auf die in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 486 Euro. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
+7. Die Pauschalgebühr nach Tarifpost 3 lit. b ist ohne Rücksicht darauf zu entrichten, ob das Verfahren bis zum Ende durchgeführt wird. Wird die Klage vor Zustellung an den Verfahrensgegner zurückgezogen, so ermäßigen sich die Pauschalgebühren auf ein Viertel. Das gleiche gilt auch, wenn die Klage von vornherein zurückgewiesen wird. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
+8. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 3 lit. b nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 **II. Exekutionsverfahren**
-| Tarif- post | Gegenstand | Höhe der Gebühren |
+| Tarif-post | Gegenstand | Höhe der Gebühren |
 | 4 | Pauschalgebühren |
 | a) in Exekutionsverfahren mit Ausnahme der in lit. b angeführten Verfahren bei einem Wert des Streitgegenstandes |
 | bis | 150 Euro | 17 Euro |
@@ -691,7 +694,7 @@ erworben werden.
 | 14. Ergebnis der Suche nach Jahresabschlüssen (oder offenzulegenden Auszügen aus der Bilanz samt Anhang nach § 278 Abs. 1 UGB) (Jahresabschluss-Suche) | je ausgewiesener Firmenbuchnummer 0,15 Euro |
 | 15. Suche im Zweig Firmeninformation mit Verknüpfungen pro Personenliste und pro Funktionenübersicht je Person | 1,05 Euro |
 | 16. Suche im Zweig Firmeninfo pro Firmenliste mit Verknüpfungen | 2,84 Euro |
-| 17. Suche im Zweig Firmeninfo pro Firmeninformation mit Verknüpfungen | 2,21 Euro |
+| 17. Suche im Zweig Firmeninfo pro Firmeninformation mit Verknüpfungen | 2,21 Euro Euro |
 | 18. Abfragen nach Z 1 bis 17 durch den Bund, die öffentlich-rechtlichen Fonds, deren Abgang der Bund zu decken hat, die im jeweiligen Bundesfinanzgesetz bezeichneten Monopol- und Bundesbetriebe, die Länder, die Gemeinden, die Sozialhilfeverbände sowie durch Körperschaften öffentlichen Rechts im Wege der Bundesrechenzentrum GmbH | die Hälfte der nach Z 1 bis 17 ausgewiesenen Gebühr, wobei auf den nächsten vollen Cent aufzurunden ist |
 | b) Abfragen nach § 34 Abs. 2 FBG (Sammelabfragen) | je ausgewiesenem Rechtsträger 1,37 Euro |
 **Anmerkungen**
@@ -783,11 +786,11 @@ Zu Z IV:
 | 3. Verfahren über den Kostenersatz nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 (§ 117 Abs. 4 bis 6 WRG 1959), | vom ermittelten oder verglichenen Ersatzbetrag | 1,5 vH |
 | 4. Verfahren vor dem Handelsgericht Wien gemäß § 20 des Wertpapierbereinigungsgesetzes; | vom Nennbetrag des Wertpapiers | 1,5 vH |
 | e) Verfahren nach dem Privatstiftungsgesetz; | 422 Euro |
-| f) Verfahren zur gerichtlichen Bestellung eines Schiedsrichters (§ 587 ZPO), über die Ablehnung eines Schiedsrichters (§ 589 Abs. 3 ZPO) und über die Beendigung des Amtes eines Schiedsrichters (§ 590 ZPO); | 422 Euro |
+| f) Verfahren zur gerichtlichen Bestellung eines Schiedsrichters (§ 587 oder 591 ZPO), über die Ablehnung eines Schiedsrichters (§ 589 Abs. 3 ZPO) und über die Beendigung des Amtes eines Schiedsrichters (§ 590 ZPO) 1. vor dem Gerichtshof erster Instanz 2. vor dem Obersten Gerichtshof | 422 Euro 2 112 Euro |
 | g) Verfahren über die persönlichen Kontakte und Verfahren über Anträge nach § 189 ABGB | 128 Euro |
 | h) Verfahren nach dem § 104a AußStrG: |
 | 1. für die ersten sechs Monate ab Bestellung eines oder mehrerer Kinderbeistände | 441 Euro je Partei |
-| 2. für jede weiteren begonnenen zwölf Monate Verfahrensdauer | weitere 276 Euro Euro je Partei |
+| 2. für jede weiteren begonnenen zwölf Monate Verfahrensdauer | weitere 276 Euro je Partei |
 | i) Verfahren nach dem § 106b AußStrG: |
 | 1. für die ersten drei Monate ab Beauftragung der Familiengerichtshilfe als Besuchsmittler | 210 Euro je Partei |
 | 2. für jede weiteren begonnenen drei Monate Verfahrensdauer bis zum Abschluss der Tätigkeit des Besuchsmittlers den Parteien gegenüber | weitere 210 Euro je Partei |
@@ -828,6 +831,23 @@ Zu Z IV:
 3. Die Eingabengebühren nach Tarifpost 13 sind jeweils nur einmal zu entrichten; dies gilt auch dann, wenn infolge der Aufhebung der Entscheidung des Strafgerichts das Verfahren fortgesetzt wird. Für Rechtsmittel gegen Entscheidungen über sonstige Anträge nach dem Mediengesetz (lit. c) ist die Gebühr nach Tarifpost 12a zu entrichten.
 4. Die Eingabengebühr nach Tarifpost 13 lit. b Z 1 ist in gleicher Höhe auch für Berufungsanmeldungen zu entrichten; in diesen Fällen entfällt eine Gebührenpflicht für die Einbringung der Berufungsausführung.
 5. (Anm.: aufgehoben durch BGBl. I Nr. 100/2008)
+**Va. Rechtsmittel gegen Entscheidungen von Verwaltungsbehörden**
+| Tarifpost | Gegenstand | Höhe der Gebühren |
+| 13a | a. Pauschalgebühren für folgende Rechtsmittelverfahren gegen Entscheidungen des Patentamts: |
+| 1. Rekursverfahren gegen Beschlüsse der Technischen Abteilung und der Rechtsmittelabteilung des Patentamts i. im einseitigen Verfahren ii. in mehrseitigen Verfahren | 355 Euro 505 Euro |
+| 2. Revisionsrekursverfahren gegen Entscheidungen des Oberlandesgerichts Wien in den Verfahren nach Z 1 | 680 Euro |
+| 3. Berufungsverfahren gegen Entscheidungen der Nichtigkeitsabteilung des Patentamts | 680 Euro |
+| 4. Revisionsverfahren und Rekursverfahren im Sinne des § 519 Z 2 ZPO gegen Entscheidungen des Oberlandesgerichts in den Verfahren nach Z 3 | 1.000 Euro |
+| 5. Rekursverfahren gegen Beschlüsse der Nichtigkeitsabteilung des Patentamts | 380 Euro |
+| 6. Revisionsrekursverfahren gegen Entscheidungen des Oberlandesgerichts Wien in den Verfahren nach Z 5 | 510 Euro |
+| b. Pauschalgebühren für Berufungen gegen Entscheidungen des Ausschusses der Rechtsanwaltskammer gemäß § 5a, § 30 Abs. 4 und § 34 Abs. 3 RAO | 500 Euro |
+| c. Pauschalgebühren für Berufungen gegen Entscheidungen der Notariatskammer gemäß § 117a Abs. 4 und § 118a Abs. 3 NO | 350 Euro |
+| d. Pauschalgebühren für Rekurse gegen Bescheide der Übernahmekommission gemäß § 30a ÜbG | 16 000 Euro |
+**Anmerkungen**
+1. Neben den Pauschalgebühren nach Tarifpost 13a sind in Verfahren zweiter und dritter Instanz keine weiteren Gerichtsgebühren zu entrichten.
+2. Die Gebührenpflicht wird vom Ausgang des Verfahrens nicht berührt. Sie erlischt auch dann nicht, wenn über das Rechtsmittel nicht entschieden wird.
+3. Die Pauschalgebühr für die Anrufung des Obersten Gerichtshofs ist ohne Rücksicht darauf zu entrichten, ob es sich um ein ordentliches oder außerordentliches Rechtsmittel handelt.
+4. Wenn der Rechtsmittelwerber wegen Verfahrenshilfe oder aus anderen Gründen (§ 10) von der Entrichtung der Gebühren befreit ist, so ist in zwei- oder mehrseitigen Verfahren der Gegner zur Zahlung dieser Gebühren verpflichtet, soweit ihm die Kosten des Rechtsmittelverfahrens auferlegt sind oder soweit er die Kosten durch Vergleich übernommen hat. Im Zweifel ist die Hälfte der Gebühr einzuheben.
 **VI. Justizverwaltung**
 | Tarif-post | Gegenstand | Höhe der Gebühren |
 | 14 | Pauschalgebühren: |
@@ -848,7 +868,7 @@ Zu Z IV:
 | b) von Lehrgängen | 616 Euro |
 | 10. für Anträge auf Aufrechterhaltung der Eintragung in die Liste der Ausbildungseinrichtungen und Lehrgänge für Mediation in Zivilrechtssachen (§ 25 Abs. 1 des Zivilrechts-Mediations-Gesetzes) | 1 231 Euro |
 | 11. für Anträge auf Erteilung einer Registerauskunft für einen Verband (§ 2 Abs. 1 Verbandsverantwortlichkeitsgesetz) über strafgerichtliche Verurteilungen und Strafverfahren (§ 89m Abs. 1 Z 1 und 2 GOG) | je angefragtem Rechtsträger 56 Euro |
-| 12. für gesellschafts- und firmenbuchrechtliche Veröffentlichungen, die ein Rechtsträger aufgrund gesetzlicher Ermächtigung in der Ediktsdatei selbst vornimmt | 106 Euro pro Kalenderjahr |
+| 12. für gesellschafts- und firmenbuchrechtliche Veröffentlichungen, die ein Rechtsträger aufgrund gesetzlicher Ermächtigung in der Ediktsdatei selbst vornimmt | 117 Euro pro Kalenderjahr |
 | 13. für Eingaben zur Ersteintragung von Lobbying-Unternehmen in das Lobbying-und Interessenvertretungs-Register Abteilung A1 | 630 Euro |
 | 14. für Eingaben zur Ersteintragung von Unternehmen in das Lobbying- und Interessenvertretungs-Register Abteilung B | 210 Euro |
 | 15. für Eingaben zur Ersteintragung in das Lobbying- und Interessenvertretungs-Register Abteilung C und D | 105 Euro |
