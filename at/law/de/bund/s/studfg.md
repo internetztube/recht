@@ -245,7 +245,7 @@ des Studierenden, seiner Eltern und seines Ehegatten oder eingetragenen Partners
 (7) Die Regelungen hinsichtlich der Studienabschnitte gelten nur für Diplomstudien.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40096533","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
+<!-- {"label":"§ 19","id":"NOR40150734","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Verlängerung der Anspruchsdauer aus wichtigen Gründen**
 § 19. (1) Die Anspruchsdauer ist zu verlängern, wenn der Studierende nachweist, daß die Studienzeitüberschreitung durch einen wichtigen Grund verursacht wurde.
@@ -264,7 +264,7 @@ des Studierenden, seiner Eltern und seines Ehegatten oder eingetragenen Partners
 - 1. bei Studien im Ausland, überdurchschnittlich umfangreichen und zeitaufwendigen wissenschaftlichen Arbeiten oder ähnlichen außergewöhnlichen Studienbelastungen die Anspruchsdauer um ein weiteres Semester zu verlängern oder
 - 2. bei Vorliegen wichtiger Gründe im Sinne der Z 1 oder der Abs. 2, 3 und 4 die Überschreitung der zweifachen Studienzeit des ersten Studienabschnittes zuzüglich eines Semesters (§ 20 Abs. 2), die Überschreitung der Studienzeit des zweiten und dritten Studienabschnittes des Diplomstudiums, die Überschreitung der Studienzeit des Bakkalaureatsstudiums oder des Magisterstudiums oder des Fachhochschul-Studienganges um mehr als zwei Semester (§ 15 Abs. 3 und 4) nachzusehen,
 wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten Gründe zurückzuführen und auf Grund der bisherigen Studienleistungen zu erwarten ist, dass der Studierende die Diplomprüfung, die Bakkalaureatsprüfung, die Magisterprüfung oder das Rigorosum innerhalb der Anspruchsdauer ablegen wird. Vor Erlassung des Bescheides ist innerhalb von sechs Wochen an Universitäten und Universitäten der Künste dem Studiendekan, sonst dem Leiter der Ausbildungseinrichtung Gelegenheit zu geben, zu Vorbringen von Studierenden über im Bereich der Ausbildungseinrichtung verursachte Studienverzögerungen Stellung zu nehmen.
-(7) Bei gleichzeitiger Einbringung eines Antrages gemäß Abs. 6 mit einer Vorstellung oder Berufung ist zuerst über den Antrag gemäß Abs. 6 zu entscheiden.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 79/2013)
 (8) Ein mit rechtskräftigem Bescheid abgeschlossenes Verfahren über die Gewährung von Studienbeihilfe ist nach einer stattgebenden Entscheidung über einen Antrag gemäß Abs. 6 wiederaufzunehmen.
 (9) Anträge gemäß Abs. 6 Z 1 sind in der Antragsfrist auf Studienbeihilfe in dem auf die Anspruchsdauer unmittelbar folgenden Semester zu stellen. Verspätet eingebrachte Anträge sind zurückzuweisen.
 (10) (Anm.: aufgehoben durch BGBl. I Nr. 47/2008)
@@ -526,10 +526,10 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (6) Die Studienbeihilfenbehörde hat sich beim schriftlichen Verkehr mit den Studierenden nach Möglichkeit moderner Kommunikationstechnologien, insbesondere der automationsunterstützten Datenübertragung zu bedienen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12124003","since":"1992-09-01"} -->
+<!-- {"label":"§ 42","id":"NOR40150735","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Vorstellung**
-§ 42. Gegen Bescheide der Studienbeihilfenbehörde kann die Partei binnen zwei Wochen wegen behaupteter Rechtswidrigkeit Vorstellung erheben.
+§ 42. Gegen Bescheide der Studienbeihilfenbehörde kann die Partei binnen zwei Wochen Vorstellung erheben.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12128364","since":"1999-03-01","amended_by":"BGBl. I Nr. 23/1999"} -->
@@ -544,26 +544,24 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 § 44. Gegen eine Vorentscheidung über die Vorstellung kann die Partei binnen zwei Wochen den Antrag stellen, daß die Vorstellung dem Senat zur Entscheidung vorgelegt wird. In der Vorentscheidung ist auf die Möglichkeit eines solchen Vorlageantrages hinzuweisen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12124896","since":"1993-10-01","amended_by":"BGBl. Nr. 343/1993"} -->
+<!-- {"label":"§ 45","id":"NOR40150736","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Entscheidung des Senates**
-§ 45. (1) Der Senat der Studienbeihilfenbehörde hat zu entscheiden
-- 1. über Vorstellungen, über die keine Vorentscheidung erfolgt ist, sowie
-- 2. über Vorlageanträge gegen eine Vorentscheidung.
+§ 45. (1) Der Senat der Studienbeihilfenbehörde hat zu entscheiden über
+- 1. Förderungen nach diesem Bundesgesetz auf Grund von Vorstellungen, über die keine Vorentscheidung erfolgt ist,
+- 2. Förderungen nach diesem Bundesgesetz auf Grund von Vorlageanträgen gegen eine Vorentscheidung sowie
+- 3. Beschwerden im Beschwerdevorentscheidungsverfahren gemäß § 14 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013.
 (2) Der Senat ist beschlußfähig, wenn außer dem rechtskundigen Mitglied (Ersatzmitglied) ein weiteres Mitglied oder Ersatzmitglied anwesend ist und alle Mitglieder mindestens eine Woche vor der Sitzung eingeladen wurden. Der Senat faßt seine Beschlüsse mit einfacher Stimmenmehrheit. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Auf Beschluß des Senates sind auch Abstimmungen im Umlaufweg zulässig.
 (3) Über die Beratung und Abstimmung des Senates ist eine Niederschrift aufzunehmen, die vom Vorsitzenden und vom Schriftführer zu unterfertigen ist. Kein Mitglied darf die Abgabe der Stimme über eine zur Beschlußfassung gestellte Frage verweigern. Das Beratungs- und Abstimmungsprotokoll ist, wenn eine mündliche Verhandlung stattgefunden hat, von der hierüber aufgenommenen Niederschrift zu trennen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40088699","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
+<!-- {"label":"§ 46","id":"NOR40150737","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
-**Berufung gegen die Senatsentscheidung**
-§ 46. (1) Für Berufungen gegen Bescheide des Senates der Studienbeihilfenbehörde sind zuständig:
-- 1. der Bundesminister für Wissenschaft und Forschung für Studierende an Universitäten, Universitäten der Künste, Privatuniversitäten, Theologischen Lehranstalten, von Fachhochschul-Studiengängen sowie für die in § 5 Abs. 1 und 2 genannten Studierenden;
-- 2. die Bundesministerin für Unterricht, Kunst und Kultur für Studierende an Pädagogischen Hochschulen;
-- 3. der Landesschulrat für Studierende an Konservatorien;
-- 4. der Landeshauptmann für Studierende an medizinisch-technischen Akademien und an Hebammenakademien.
-(2) Der § 64a AVG (Berufungsvorentscheidung) ist nicht anzuwenden.
-(3) Gegen Berufungsbescheide ist kein weiteres ordentliches Rechtsmittel zulässig.
+**Beschwerde**
+§ 46. (1) Gegen einen Bescheid des Senates der Studienbeihilfenbehörde kann eine Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG erhoben werden. Diese ist bei der Studienbeihilfenbehörde einzubringen.
+(2) Die Studienbeihilfenbehörde hat den zuständigen Bundesminister unverzüglich von einer eingelangten Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG und von einer allfälligen Beschwerdevorentscheidung in Kenntnis zu setzen.
+(3) Gemäß § 19 VwGVG kann der zuständige Bundesminister jederzeit an Stelle der Studienbeihilfenbehörde in das Verfahren vor dem Bundesverwaltungsgericht eintreten. Dazu bedarf es einer Erklärung gegenüber dem Bundesverwaltungsgericht.
+(4) Gemäß Art. 133 Abs. 8 B-VG ist der zuständige Bundesminister berechtigt, gegen ein Erkenntnis des Bundesverwaltungsgerichtes Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12128365","since":"1999-03-01","amended_by":"BGBl. I Nr. 23/1999"} -->
@@ -653,7 +651,7 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (3) Für das Erlöschen und für die Rückzahlung des Versicherungskostenbeitrages sind die §§ 50 und 51 anzuwenden.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40096562","since":"2008-09-01","amended_by":"BGBl. I Nr. 47/2008"} -->
+<!-- {"label":"§ 52b","id":"NOR40150738","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Studienabschluss-Stipendien**
 § 52b. (1) Studienabschluss-Stipendien dienen der Förderung von Studierenden, die sich in der Abschlussphase ihres Studiums befinden. Die Höhe der Studienabschluss-Stipendien beträgt zwischen 500 und 1 090 € monatlich. Die Auszahlung des Studienabschluss-Stipendiums erfolgt durch höchstens achtzehn Monate.
@@ -667,7 +665,7 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 - 6. ab Gewährung des Studienabschluss-Stipendiums jede Berufstätigkeit aufgibt,
 - 7. bisher noch kein Studienabschluss-Stipendium erhalten hat.
 (4) Weist der Studierende nicht innerhalb von sechs Monaten nach der letzten Auszahlung eines Studienabschluss-Stipendiums den Abschluss des geförderten Studiums nach, hat die Studienbeihilfenbehörde den ausbezahlten Betrag mit Bescheid zurückzufordern. Die Nachweisfrist verlängert sich bei Vorliegen eines wichtigen Grundes im Sinne des § 19 Abs. 2. § 51 Abs. 3 Z 2 ist sinngemäß anzuwenden. Erzielt ein Studierender neben dem Bezug eines Studienabschluss-Stipendiums Einkommen aus Berufstätigkeit, hat die Studienbeihilfenbehörde für den jeweiligen Monat das Studienabschluss-Stipendium mit Bescheid zurückzufordern.
-(5) Gegen einen Bescheid, mit dem die Rückforderung ausgesprochen wurde, ist eine Vorstellung gemäß § 42 zulässig. Über Berufungen gegen Bescheide des Senates entscheiden die unabhängigen Verwaltungssenate in den Ländern.
+(5) Gegen einen Bescheid, mit dem die Rückforderung ausgesprochen wurde, ist eine Vorstellung gemäß § 42 zulässig.
 (6) Für Studienabschluss-Stipendien ist im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur jährlich ein Betrag von 2% der im letzten Kalenderjahr jeweils für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
 
 ## § 52c
