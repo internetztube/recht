@@ -21,9 +21,9 @@ language_status: "official"
 (2) Organe im Sinne dieses Bundesgesetzes sind alle physischen Personen, wenn sie in Vollziehung der Gesetze (Gerichtsbarkeit oder Hoheitsverwaltung) handeln, gleichviel, ob sie dauernd oder vorübergehend oder für den einzelnen Fall bestellt sind, ob sie gewählte, ernannte oder sonstwie bestellte Organe sind und ob ihr Verhältnis zum Rechtsträger nach öffentlichem oder nach privatem Recht zu beurteilen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12006795","since":"1968-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40147755","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 2. (1) Ein Ersatzanspruch (§ 1 Abs. 1) besteht nicht, wenn der Rechtsträger den Schaden durch Rechtsmittel oder durch eine Beschwerde an den Verfassungsgerichtshof oder an den Verwaltungsgerichtshof oder durch sonst eine gesetzlich begründete Maßnahme hätte abwenden können.
+§ 2. (1) Ein Ersatzanspruch (§ 1 Abs. 1) besteht nicht, wenn der Rechtsträger den Schaden durch Rechtsmittel oder durch eine Beschwerde beim Verwaltungsgericht und Revision beim Verwaltungsgerichtshof oder durch sonst eine gesetzlich begründete Maßnahme hätte abwenden können.
 (2) Von einem Organ kann kein Ersatz wegen einer Handlung begehrt werden, die auf einer entschuldbaren Fehlleistung beruht oder auf Weisung (Auftrag, Befehl) eines Vorgesetzten erfolgt ist, es sei denn, das Organ hätte die Weisung eines offenbar unzuständigen Vorgesetzten befolgt oder in Befolgung der Weisung gegen strafgesetzliche Vorschriften verstoßen.
 (3) Aus einem Erkenntnis des Verfassungsgerichtshofes, des Obersten Gerichtshofes oder des Verwaltungsgerichtshofes kann ein Ersatzanspruch nicht abgeleitet werden.
 
@@ -63,7 +63,7 @@ language_status: "official"
 (2) Wird der Ersatzanspruch aus einer Verfügung des Präsidenten eines Gerichtshofs erster Instanz oder eines Oberlandesgerichts oder aus einem kollegialen Beschluß eines dieser Gerichtshöfe abgeleitet, die nach den Bestimmungen dieses Bundesgesetzes unmittelbar oder im Instanzenzuge zuständig wären, so ist vom übergeordneten Gericht unter Bedachtnahme auf die Grundsätze der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis ein anderes Gericht gleicher Gattung zur Verhandlung und Entscheidung der Rechtssache zu bestimmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40147758","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40147763","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 § 9. (1) Ist die Entscheidung des Rechtsstreites von der Frage der Rechtswidrigkeit des Bescheides einer Verwaltungsbehörde abhängig, über die noch kein Erkenntnis des Verwaltungsgerichtshofes oder des Verfassungsgerichtshofes vorliegt, und hält das Gericht den Bescheid für rechtswidrig, so hat es, sofern die Klage nicht gemäß § 2 abzuweisen ist, das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof gemäß Art. 131 Abs. 2 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, die Feststellung der Rechtswidrigkeit des Bescheides zu beantragen. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
 (2) Abs. 1 ist nicht anzuwenden, wenn der Bescheid in einer Angelegenheit erlassen wurde, die gemäß Art. 133 B-VG von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
