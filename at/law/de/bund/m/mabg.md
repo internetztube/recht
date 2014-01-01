@@ -249,7 +249,7 @@ ist verboten.
 § 15. Als Qualifikationsnachweis in einem medizinischen Assistenzberuf gilt ein Zeugnis über eine mit Erfolg abgeschlossene Ausbildung gemäß § 20 Abs. 1 bis 7 oder ein Diplom über die mit Erfolg abgeschlossene Ausbildung in der medizinischen Fachassistenz (§ 21).
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40142489","since":"2013-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40150040","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Qualifikationsnachweis – EWR**
 § 16. (1) Der/Die Bundesminister/in für Gesundheit hat Qualifikationsnachweise in medizinischen Assistenzberufen, die einem/einer Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder einem/einer Staatsangehörigen der Schweizerischen Eidgenossenschaft von einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
@@ -259,7 +259,7 @@ ist verboten.
 (3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
 - 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
 - 2. als Angehörige von unionsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern/-innen zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
-- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof den Status eines/einer Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines/einer subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben oder
+- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof oder das Bundesverwaltungsgericht den Status eines/einer Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines/einer subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben oder
 - 4. über einen Aufenthaltstitel „Blaue Karte EU“ gemäß § 42 NAG verfügen,
 sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
 (4) Der/Die Antragsteller/in hat
@@ -322,14 +322,14 @@ entsprechend dem jeweiligen Berufsbild erfolgen.
 - 3. die Qualität der Leistungserbringung nach Maßgabe des Bedarfs der Behandlungs- und Betreuungskontinuität der Patienten/-innen und der Struktur und Ausstattung der Einrichtung gewährleistet ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40142492","since":"2013-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40150041","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Entziehung der Berufsberechtigung**
 § 19. (1) Die Berechtigung zur Ausübung eines medizinischen Assistenzberufs ist durch die nach dem Hauptwohnsitz, wenn ein solcher in Österreich nicht besteht, nach dem Dienstort des/der Betroffenen zuständigen Bezirksverwaltungsbehörde zu entziehen, wenn eine der Voraussetzungen gemäß § 14 bereits anfänglich nicht gegeben war oder weggefallen ist.
 (2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 ist das österreichische Zeugnis oder Diplom (§ 15) oder der Bescheid über die Anerkennung der im Ausland absolvierten Ausbildung (§§ 16 f.) einzuziehen.
 (3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, sind auf Antrag des/der Betroffenen die Berufsberechtigung durch die Bezirksverwaltungsbehörde wiederzuerteilen und die eingezogenen Unterlagen wieder auszufolgen.
-(4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat jenes Landes erhoben werden, in dessen Bereich der Hauptwohnsitz des/der Betroffenen gelegen ist.
-(5) Bescheide gemäß Abs. 1 und 3 sowie Berufungsbescheide gemäß Abs. 4 sind dem Bundesminis-terium für Gesundheit nachrichtlich zur Kenntnis zu bringen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+(5) Bescheide gemäß Abs. 1 und 3 sind dem Bundesminis-terium für Gesundheit nachrichtlich zur Kenntnis zu bringen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40142493","since":"2013-01-01"} -->
@@ -359,7 +359,7 @@ im Gesamtausmaß von mindestens 2500 Stunden.
 - 2. eine Ausbildung in der Pflegehilfe gemäß GuKG oder als medizinische/r Masseur/in gemäß MMHmG sowie mindestens eine Ausbildung in einem medizinischen Assistenzberuf gemäß § 20.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40142495","since":"2013-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40150042","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Schule für medizinische Assistenzberufe**
 § 22. (1) Ausbildungen in der medizinischen Fachassistenz sind an Schulen für medizinische Assistenzberufe durchzuführen. Eine Schule für medizinische Assistenzberufe hat mindestens drei Ausbildungen in medizinischen Assistenzberufen gemäß § 20 anzubieten.
@@ -369,14 +369,14 @@ im Gesamtausmaß von mindestens 2500 Stunden.
 - 2. die für die theoretische und praktische Ausbildung erforderlichen Lehr- und Fachkräfte, welche hiezu fachlich und pädagogisch geeignet sind und über die notwendige Berufserfahrung verfügen, vorhanden sind und
 - 3. die Durchführung der praktischen Ausbildung unter Anleitung und Aufsicht der entsprechenden Fachkräfte gewährleistet ist.
 (4) Der/Der Landeshauptmann/Landeshauptfrau hat regelmäßig das Vorliegen der Voraussetzungen gemäß Abs. 2 zu überprüfen. Liegen diese nicht oder nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist zurückzunehmen.
-(5) Gegen Bescheide des/der Landeshauptmanns/Landeshauptfrau gemäß Abs. 3 und 4 ist eine Berufung nicht zulässig.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40142496","since":"2013-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40150043","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Lehrgänge**
 § 23. (1) Die Ausbildung in einem medizinischen Assistenzberuf kann auch in Lehrgängen erfolgen, die einer Bewilligung des/der Landeshauptmanns/Landeshauptfrau bedürfen.
-(2) § 22 Abs. 3 bis 5 ist anzuwenden.
+(2) § 22 Abs. 3 und 4 ist anzuwenden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40142497","since":"2013-01-01"} -->
@@ -562,7 +562,7 @@ festzulegen.
 nach den Bestimmungen dieses Bundesgesetzes.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40142509","since":"2013-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40150044","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Gipser/innen**
 § 36. (1) Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes
@@ -571,7 +571,7 @@ nach den Bestimmungen dieses Bundesgesetzes.
 sind zur Ausübung der Gipsassistenz und zur Führung der Berufsbezeichnung „Gipsassistent“/„Gipsassistentin“ nach den Bestimmungen dieses Bundesgesetzes berechtigt.
 (2) Der/Die Landeshauptmann/Landeshauptfrau hat auf Grund der nachgewiesenen Tätigkeit gemäß Abs. 1 Z 2 auf Antrag eine Bestätigung auszustellen. Diese Bestätigung berechtigt zur Ausübung der Gipsassistenz.
 (3) Anträge gemäß Abs. 2 sind bis spätestens 31. Dezember 2014 beim/bei der Landeshauptmann/Landeshauptfrau einzubringen.
-(4) Gegen die Versagung einer Bestätigung gemäß Abs. 2 ist eine Berufung nicht zulässig.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40142510","since":"2013-01-01"} -->
@@ -585,14 +585,14 @@ zu führen.
 (3) Abs. 1 und 2 gelten auch für Personen, die bis zum 31. Dezember 2012 eine Ausbildung im medizinisch-technischen Fachdienst nach den bisher geltenden Bestimmungen des MTF-SHD-G begonnen haben, sobald sie diese erfolgreich absolviert haben.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40142511","since":"2013-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40150045","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Medizinisch-technischer Fachdienst – gehobene medizinisch-technische Dienste**
 § 38. (1) Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes die Berufsberechtigung im medizinisch-technischen Fachdienst gemäß § 52 Abs. 1 MTF-SHD-G besitzen und in den letzten acht Jahren mindestens 36 Monate
 - 1. einzelne Tätigkeiten des medizinisch-technischen Laboratoriumsdienstes gemäß Abs. 7 oder des radiologisch-technischen Dienstes gemäß Abs. 8 oder
 - 2. den medizinisch-technischen Fachdienst ohne Aufsicht
 ausgeübt haben, sind berechtigt, diese Tätigkeiten nach ärztlicher Anordnung in einem Dienstverhältnis gemäß § 52 Abs. 3 MTF-SHD-G bis 31. Dezember 2014 weiterhin auszuüben.
-(2) Der/Die Landeshauptmann/Landeshauptfrau hat Personen gemäß Abs. 1 auf Antrag die Berechtigung zur Ausübung der Tätigkeiten gemäß Abs. 1 auch nach dem 31. Dezember 2014 auszustellen. Voraussetzung für die Berechtigung ist, dass die Durchführung von Tätigkeiten gemäß Abs. 1 nachgewiesen wird. Gegen die Ausstellung oder Versagung dieser Berechtigung ist eine Berufung nicht zulässig.
+(2) Der/Die Landeshauptmann/Landeshauptfrau hat Personen gemäß Abs. 1 auf Antrag die Berechtigung zur Ausübung der Tätigkeiten gemäß Abs. 1 auch nach dem 31. Dezember 2014 auszustellen. Voraussetzung für die Berechtigung ist, dass die Durchführung von Tätigkeiten gemäß Abs. 1 nachgewiesen wird.
 (3) Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes die Berufsberechtigung im medizinisch-technischen Fachdienst gemäß § 52 Abs. 1 MTF-SHD-G besitzen und in den letzten acht Jahren mindestens 30 Monate
 - 1. einzelne Tätigkeiten des medizinisch-technischen Laboratoriumsdienstes gemäß Abs. 7 oder des radiologisch-technischen Dienstes gemäß Abs. 8 oder
 - 2. den medizinisch-technischen Fachdienst ohne Aufsicht
@@ -600,8 +600,7 @@ ausgeübt haben, sind berechtigt, diese Tätigkeiten nach ärztlicher Anordnung 
 (4) Der/Die Landeshauptmann/Landeshauptfrau hat Personen gemäß Abs. 3 auf Antrag die Berechtigung zur Ausübung der Tätigkeiten gemäß Abs. 1 auch nach dem 31. Dezember 2016 auszustellen. Voraussetzung für die Berechtigung ist,
 - 1. dass die Durchführung von Tätigkeiten gemäß Abs. 3 nachgewiesen wird, und
 - 2. ein Zeugnis über die erfolgreiche Absolvierung der kommissionellen Prüfung gemäß Abs. 6 über den entsprechenden Fachbereich.
-Gegen die Ausstellung oder Versagung dieser Berechtigung ist eine Berufung nicht zulässig.
-(5) Der/Die Landeshauptmann/Landeshauptfrau hat Personen, die die Ausbildung im medizinisch-technischen Fachdienst gemäß MTF-SHD-G erfolgreich absolviert haben, auf Antrag die Berechtigung zur Ausübung von Tätigkeiten gemäß Abs. 7 Z 1 bis 7 oder Abs. 8 Z 1 und 2 auszustellen. Voraussetzung für die Berechtigung ist ein Zeugnis über die erfolgreiche Absolvierung der kommissionellen Prüfung gemäß Abs. 6 über den entsprechenden Fachbereich. Gegen die Ausstellung oder Versagung dieser Berechtigung ist eine Berufung nicht zulässig.
+(5) Der/Die Landeshauptmann/Landeshauptfrau hat Personen, die die Ausbildung im medizinisch-technischen Fachdienst gemäß MTF-SHD-G erfolgreich absolviert haben, auf Antrag die Berechtigung zur Ausübung von Tätigkeiten gemäß Abs. 7 Z 1 bis 7 oder Abs. 8 Z 1 und 2 auszustellen. Voraussetzung für die Berechtigung ist ein Zeugnis über die erfolgreiche Absolvierung der kommissionellen Prüfung gemäß Abs. 6 über den entsprechenden Fachbereich.
 (6) Die kommissionellen Prüfungen gemäß Abs. 4 und 5 sind beim Amt der jeweiligen Landesregierung bis spätestens 31. Dezember 2016 durchzuführen. Der Prüfungskommission gehören folgende Personen an:
 - 1. ein/e Vertreterin des/der Landeshauptmannes/Landeshauptfrau als Vorsitzende/r,
 - 2. ein/e von der Österreichischen Ärztekammer namhaft gemachte/r Facharzt/-ärztin des jeweiligen Sonderfaches,
