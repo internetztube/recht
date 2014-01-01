@@ -36,9 +36,9 @@ language_status: "official"
 (3) Die Anzahl der Mitglieder jedes Volksgruppenbeirates ist unter Bedachtnahme auf die Anzahl der Angehörigen der Volksgruppe so festzusetzen, daß eine angemessene Vertretung der politischen und weltanschaulichen Meinungen in dieser Volksgruppe möglich ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40000015","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40150416","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
-§ 4. (1) Die Mitglieder der Volksgruppenbeiräte werden von der Bundesregierung nach vorheriger Anhörung der in Betracht kommenden Landesregierungen für die Dauer von vier Jahren bestellt. Die Bundesregierung hat hiebei darauf Bedacht zu nehmen, daß die in der betreffenden Volksgruppe wesentlichen politischen und weltanschaulichen Meinungen entsprechend vertreten sind. Die in Betracht kommenden Vereinigungen nach Abs. 2 Z 2 sind im Verfahren zur Bestellung von Mitgliedern der Volksgruppenbeiräte zu hören und können gegen die Bestellung wegen Rechtswidrigkeit Beschwerde beim Verwaltungsgerichtshof erheben.
+§ 4. (1) Die Mitglieder der Volksgruppenbeiräte werden von der Bundesregierung nach vorheriger Anhörung der in Betracht kommenden Landesregierungen für die Dauer von vier Jahren bestellt. Die Bundesregierung hat hiebei darauf Bedacht zu nehmen, daß die in der betreffenden Volksgruppe wesentlichen politischen und weltanschaulichen Meinungen entsprechend vertreten sind. Die in Betracht kommenden Vereinigungen nach Abs. 2 Z 2 sind im Verfahren zur Bestellung der Mitglieder der Volksgruppenbeiräte zu hören und können gegen die Bestellung wegen Rechtswidrigkeit Beschwerde beim Bundesverwaltungsgericht und Revision beim Verwaltungsgerichtshof erheben.
 (2) Zu Mitgliedern eines Volksgruppenbeirates können nur Personen bestellt werden, die erwarten lassen, daß sie sich für die Interessen der Volksgruppe und die Ziele dieses Bundesgesetzes einsetzen, zum Nationalrat wählbar sind und die
 1. Mitglieder eines allgemeinen Vertretungskörpers sind und die im Hinblick auf ihre Zugehörigkeit zur betreffenden Volksgruppe gewählt wurden oder dieser Volksgruppe angehören oder
 2. von einer Vereinigung vorgeschlagen wurden, die ihrem satzungsgemäßen Zweck nach Volksgruppeninteressen vertritt und für die betreffende Volksgruppe repräsentativ ist oder
