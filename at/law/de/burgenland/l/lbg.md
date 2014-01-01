@@ -230,19 +230,19 @@ Die Organe dürfen auf Geldleistungen nach diesem Gesetz nicht verzichten.
 Auf das Verfahren nach diesem Gesetz ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40014148","since":"2012-07-01","amended_by":"LGBl. Nr. 7/2013"} -->
+<!-- {"label":"§ 17","id":"LBG40016034","since":"2014-01-01","amended_by":"LGBl. Nr. 6/2014"} -->
 
 **§ 17**
 **Verweisungen auf andere Gesetze**
 Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
-- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 59/2012,
-- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012,
-- 3. Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011,
-- 4. Unvereinbarkeitsgesetz 1983, BGBl. Nr. 330, in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2008,
-- 5. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2012.
+- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 209/2013,
+- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 187/2013 und der Kundmachung BGBl. II Nr. 434/2013,
+- 3. Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013,
+- 4. Unvereinbarkeitsgesetz 1983, BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2013,
+- 5. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2013 und der Kundmachung BGBl. II Nr. 434/2013.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40014149","since":"2012-07-01","amended_by":"LGBl. Nr. 7/2013"} -->
+<!-- {"label":"§ 18","id":"LBG40016035","since":"2014-01-01","amended_by":"LGBl. Nr. 6/2014"} -->
 
 **§ 18**
 **Inkrafttreten**
@@ -252,6 +252,9 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 - 1. § 2 Abs 1, § 3 Abs. 4, § 6 Abs. 1a, § 10 Abs. 1, § 12 Abs. 1, 2 und 4, § 17 Z 1 bis 5, § 19 Abs. 2 und die Überschrift zum 6. Abschnitt mit 1. Juli 2012,
 - 2. § 11 Abs. 1a und 2, § 12 Abs. 3 und § 19 Abs. 1 mit 1. Jänner 2013.
 (4) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für die Kalenderjahre 2010, 2011, 2012 und 2013 nach § 11 Abs. 14, 15, 16, 17, 18, 19 und 20 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
+(5) § 19 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 66/2013 tritt mit 1. Jänner 2014 in Kraft.
+(6) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für das Kalenderjahr 2014 nach § 11 Abs. 21 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
+(7) § 17 Z 1 bis 5 und § 18 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 6/2014 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40015016","since":"2013-11-30","amended_by":"LGBl. Nr. 66/2013"} -->
