@@ -570,13 +570,13 @@ liegen.
 § 32. Wer Heimarbeit vergibt, hat in den Ausgabe-, Ablieferungs- oder Auszahlungsräumen einen Abdruck dieses Bundesgesetzes an geeigneter, für die Heimarbeiterin leicht zugänglicher Stelle zur Einsichtnahme aufzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40137998","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 35","id":"NOR40149477","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Abschnitt 11**
 **Gemeinsame Vorschriften und Schlußbestimmungen**
 **Behördenzuständigkeit und Verfahrensvorschriften**
 § 35. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden wahrzunehmen.
-(2) Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu befristen. Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu widerrufen oder abzuändern, wenn die Voraussetzungen nicht mehr vorliegen. Über Berufungen gegen Bescheide der Arbeitsinspektion entscheidet der Bundesminister für Arbeit und Soziales, Berufungen gegen Bescheide gemäß § 4 Abs. 2 Z 9, Abs. 4 und 5, § 5 Abs. 4 und § 9 Abs. 3 kommt keine aufschiebende Wirkung zu.
+(2) Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu befristen. Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu widerrufen oder abzuändern, wenn die Voraussetzungen nicht mehr vorliegen. Beschwerden gegen Bescheide gemäß § 4 Abs. 2 Z 9, Abs. 4 und 5, § 5 Abs. 4 und § 9 Abs. 3 kommt keine aufschiebende Wirkung zu.
 (3) Zeugnisse gemäß § 3 Abs. 3, Bestätigungen gemäß den §§ 4a Abs. 1, 15f Abs. 3, 15j Abs. 8 sowie Amtshandlungen gemäß § 3 Abs. 3 und § 31 Abs. 2 letzter Satz sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 
 ## § 36

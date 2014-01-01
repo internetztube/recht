@@ -283,7 +283,7 @@ und Schwerpunktaktivitäten für die Konkretisierung und Umsetzung arbeitsmarktp
 **Landesgeschäftsstelle**
 § 17. (1) Als Hilfsapparat der Organe der Landesorganisation des Arbeitsmarktservice bei der Erfüllung ihrer Aufgaben wird eine Landesgeschäftsstelle eingerichtet.
 (2) Die Landesgeschäftsstellen haben mit Ausnahme der Landesgeschäftsstelle der niederösterreichischen Landesorganisation ihren Sitz in der Landeshauptstadt; der Sitz der Landesgeschäftsstelle für Niederösterreich ist Wien. Das Landesdirektorium kann davon abweichend einen anderen Ort als Sitz der Landesgeschäftsstelle festlegen.
-(3) Der Landesgeschäftsführer kann im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung die ihm nach Maßgabe der gesetzlichen Vorschriften zustehenden Befugnisse hinsichtlich bestimmter Angelegenheiten auf seinen Stellvertreter oder Träger von bestimmten Funktionen oder namentlich bezeichnete Mitarbeiter der Landesgeschäftsstelle zur selbständigen Erledigung übertragen. Der Landesgeschäftsführer behält jedoch auch bei einer Übertragung die Verantwortung für die ordnungsgemäße Erledigung der Angelegenheiten. Das Weisungsrecht der vorgesetzten Organe wird durch die Übertragung zur selbständigen Erledigung bestimmter Angelegenheiten nicht berührt.
+(3) Der Landesgeschäftsführer kann im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung die ihm nach Maßgabe der gesetzlichen Vorschriften zustehenden Befugnisse hinsichtlich bestimmter Angelegenheiten auf seinen Stellvertreter oder Träger von bestimmten Funktionen oder namentlich bezeichnete Mitarbeiter des Arbeitsmarktservice zur selbständigen Erledigung übertragen. Der Landesgeschäftsführer behält jedoch auch bei einer Übertragung die Verantwortung für die ordnungsgemäße Erledigung der Angelegenheiten. Das Weisungsrecht der vorgesetzten Organe wird durch die Übertragung zur selbständigen Erledigung bestimmter Angelegenheiten nicht berührt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12108616","since":"1994-07-01"} -->
@@ -352,7 +352,7 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 **Regionale Geschäftsstelle**
 § 23. (1) Als Hilfsapparat der Organe der regionalen Organisationen des Arbeitsmarktservice bei der Erfüllung ihrer Aufgaben werden am Sitz der regionalen Organisationen regionale Geschäftsstellen eingerichtet.
 (2) Das Landesdirektorium kann bestimmen, daß Teile einer regionalen Geschäftsstelle sachlich, örtlich oder organisatorisch getrennt vom Sitz der regionalen Organisation eingerichtet werden, wenn dies zur besseren Erbringung der Leistungen des Arbeitsmarktservice unter den im § 19 Abs. 1 genannten Gesichtspunkten zweckmäßig ist. Ausgegliederte Teile einer regionalen Geschäftsstelle oder besondere Geschäftsstellen erhalten eine ihre jeweilige Aufgabenstellung ausdrückende Bezeichnung.
-(3) Der Leiter der regionalen Geschäftsstelle kann im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung die ihm nach Maßgabe der gesetzlichen Vorschriften zustehenden Befugnisse hinsichtlich bestimmter Angelegenheiten auf Träger von bestimmten Funktionen oder namentlich bezeichnete Mitarbeiter seiner Geschäftsstelle zur selbständigen Erledigung übertragen. Der Leiter der Geschäftsstelle behält jedoch auch bei einer Übertragung die Verantwortung für die ordnungsgemäße Erledigung der Angelegenheiten. Das Weisungsrecht der vorgesetzten Organe wird durch die Übertragung zur selbständigen Erledigung bestimmter Angelegenheiten nicht berührt.
+(3) Der Leiter der regionalen Geschäftsstelle kann im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung die ihm nach Maßgabe der gesetzlichen Vorschriften zustehenden Befugnisse hinsichtlich bestimmter Angelegenheiten auf Träger von bestimmten Funktionen oder namentlich bezeichnete Mitarbeiter des Arbeitsmarktservice zur selbständigen Erledigung übertragen. Der Leiter der Geschäftsstelle behält jedoch auch bei einer Übertragung die Verantwortung für die ordnungsgemäße Erledigung der Angelegenheiten. Das Weisungsrecht der vorgesetzten Organe wird durch die Übertragung zur selbständigen Erledigung bestimmter Angelegenheiten nicht berührt.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40149300","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
@@ -362,8 +362,8 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 **Behördliche Aufgaben**
 § 24. (1) Für die Besorgung behördlicher Aufgaben des Arbeitsmarktservice hat der Bundesminister für Arbeit und Soziales durch Verordnung Zuständigkeitssprengel festzulegen.
 (2) Soweit der regionalen Geschäftsstelle behördliche Funktion zukommt, obliegt diese dem Leiter der regionalen Geschäftsstelle.
-(3) Soweit der Landesgeschäftsstelle behördliche Funktion zukommt, obliegt diese dem Landesgeschäftsführer, in Angelegenheiten gemäß den §§ 48 Abs. 1 und 56 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, dem Ausschuß für Leistungsangelegenheiten des Landesdirektoriums.
-(4) Gegen Bescheide des Landesgeschäftsführers ist eine Berufung nicht zulässig.
+(3) Soweit der Landesgeschäftsstelle behördliche Funktion zukommt, obliegt diese dem Landesgeschäftsführer.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 71/2013)
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40154105","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
@@ -750,7 +750,7 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 <!-- {"label":"§ 42","id":"NOR40149302","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Übertragener Wirkungsbereich**
-§ 42. (1) Die Ausgaben für finanzielle Leistungen nach diesem Bundesgesetz, nach dem Arbeitslosenversicherungsgesetz 1977, nach dem Sonderunterstützungsgesetz und nach Art. XXI des Karenzurlaubserweiterungsgesetzes, BGBl. Nr. 408/1990, bestreitet das Arbeitsmarktservice im Namen und auf Rechnung des Bundes.
+§ 42. (1) Die Ausgaben für finanzielle Leistungen nach diesem Bundesgesetz, nach dem Arbeitslosenversicherungsgesetz 1977 und nach sonstigen dem Arbeitsmarktservice zur Vollziehung übertragenen Bundesgesetzen bestreitet das Arbeitsmarktservice im Namen und auf Rechnung des Bundes. Dazu zählen auch sämtliche Ausgaben im Zusammenhang mit Verfahren vor dem Bundesverwaltungsgericht und sonstigen Verwaltungsgerichten, dem Verfassungsgerichtshof, dem Verwaltungsgerichtshof und den ordentlichen Gerichten, insbesondere auch betreffend Kostenersatz und Schadenersatz, auch im Rahmen von Amtshaftungsverfahren. Einnahmen im Zusammenhang mit diesen Verfahren fließen der Arbeitsmarktrücklage (§ 50) zu.
 (2) Für den im Abs. 1 umschriebenen Wirkungsbereich gelten die Haushaltsvorschriften des Bundes.
 
 ## § 43
@@ -999,8 +999,8 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 <!-- {"label":"§ 69","id":"NOR40149303","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Ämter des Arbeitsmarktservice**
-§ 69. (1) Für den Bereich jedes Bundeslandes und für die Bundesorganisation wird je ein Amt (insgesamt zehn) des Arbeitsmarktservice eingerichtet. Das Bundesministerium für Wirtschaft und Arbeit ist oberste Dienstbehörde erster Instanz für jene Beamten, die in den Geschäftsstellen des Arbeitsmarktservice Dienst verrichten. Diese Zuständigkeit wird mit der Maßgabe übertragen, daß für jene Beamten, die bei der jeweiligen Landesgeschäftsstelle oder den dazugehörigen regionalen Geschäftsstellen Dienst verrichten, das jeweilige Amt bei der Landesgeschäftsstelle und für jene Beamten, die bei der Bundesgeschäftsstelle Dienst verrichten, das Amt bei der Bundesgeschäftsstelle in erster Instanz zuständig ist. Über Berufungen gegen Bescheide der Ämter bei den Landesgeschäftsstellen entscheidet das Amt bei der Bundesgeschäftsstelle; über Berufungen gegen Bescheide des Amtes bei der Bundesgeschäftsstelle entscheidet der Bundesminister für Wirtschaft und Arbeit.
-(2) Die Ämter sind dem Bundesministerium für Wirtschaft und Arbeit nachgeordnet und werden vom Landesgeschäftsführer (bezüglich der Ämter in den Bundesländern) und vom Vorsitzenden des Vorstandes (bezüglich des Amtes bei der Bundesorganisation) geleitet. Diese sind in dieser Funktion an die Weisungen des Bundesministers für Wirtschaft und Arbeit gebunden.
+§ 69. (1) Für den Bereich jedes Bundeslandes und für die Bundesorganisation wird je ein Amt des Arbeitsmarktservice eingerichtet. Für jene Beamten, die bei der jeweiligen Landesgeschäftsstelle oder den dazugehörigen regionalen Geschäftsstellen Dienst verrichten, ist das jeweilige Amt bei der Landesgeschäftsstelle und für jene Beamten, die bei der Bundesgeschäftsstelle Dienst verrichten, das Amt bei der Bundesgeschäftsstelle zuständig.
+(2) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz ist oberste Dienstbehörde für jene Beamten, die in den Geschäftsstellen des Arbeitsmarktservice Dienst verrichten. Die Ämter sind dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz nachgeordnet. Das Amt bei der Landesgeschäftsstelle wird vom jeweiligen Landesgeschäftsführer geleitet. Das Amt bei der Bundesgeschäftsstelle wird vom Vorsitzenden des Vorstandes geleitet. Die Leiter der Ämter sind in dieser Funktion an die Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz gebunden.
 (3) Als Dienststelle im Sinne des Beamten-Dienstrechtsgesetzes 1979 für die den Ämtern des Arbeitsmarktservice angehörenden Beamten gilt jene Landesgeschäftsstelle oder regionale Geschäftsstelle oder Bundesgeschäftsstelle des Arbeitsmarktservice, bei der der Beamte regelmäßig Dienst verrichtet.
 
 ## § 70
