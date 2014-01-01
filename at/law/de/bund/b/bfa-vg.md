@@ -615,6 +615,34 @@ Abgenommene Karten sind dem Bundesamt vorzulegen.
 § 47. (1) Zur Durchsetzung der Befugnisse nach diesem Hauptstück sind die Organe des öffentlichen Sicherheitsdienstes zur Ausübung von unmittelbarer Zwangsgewalt ermächtigt; die Organe des öffentlichen Sicherheitsdienstes haben den Betroffenen die Ausübung unmittelbarer Zwangsgewalt anzudrohen und anzukündigen. Sie haben deren Ausübung zu beenden, sobald der angestrebte Erfolg erreicht wurde, sich zeigt, dass er auf diesem Wege nicht erreicht werden kann oder der angestrebte Erfolg außer Verhältnis zu dem für die Durchsetzung erforderlichen Eingriff steht. Eine Gefährdung des Lebens oder eine nachhaltige Gefährdung der Gesundheit ist jedenfalls unzulässig.
 (2) Wäre zur Durchsetzung einer Befugnis gemäß §§ 38 Abs. 1 Z 3 bis 5 und Abs. 2, 39 Abs. 1 sowie 44 die Überwindung eines Widerstands des Betroffenen erforderlich, haben die ermächtigten Organe des Bundesamtes (§ 2 Abs. 5 BFA-G) ein Organ des öffentlichen Sicherheitsdienstes um die Vornahme der Amtshandlung zu ersuchen.
 
+## § 48
+<!-- {"label":"§ 48","id":"NOR40141962","since":"2014-01-01"} -->
+
+**2. Hauptstück**
+**Rechtsberatung**
+**Anforderungsprofil für Rechtsberater und juristische Personen**
+§ 48. (1) Rechtsberater haben nachzuweisen:
+- 1. den erfolgreichen Abschluss eines rechtswissenschaftlichen Studiums,
+- 2. den erfolgreichen Abschluss eines Studiums mit vierjähriger Mindestdauer, einschließlich einer dreijährigen durchgehenden Tätigkeit im Bereich des Fremdenrechtes oder
+- 3. eine mindestens fünfjährige durchgehende Tätigkeit im Bereich des Fremdenrechtes.
+(2) Rechtsberater sind unabhängig und haben ihre Aufgaben weisungsfrei wahrzunehmen. Sie haben ihre Beratungstätigkeit objektiv und nach bestem Wissen durchzuführen und sind in Wahrnehmung ihrer Aufgaben zur Amtsverschwiegenheit verpflichtet.
+(3) Ein Rechtsberater hat während der Dauer seines Vertragsverhältnisses Gewähr für seine Verlässlichkeit zu bieten und sich jeglichen Verhaltens zu enthalten, das geeignet ist
+- 1. die gewissenhafte Wahrnehmung seiner Aufgaben hintanzuhalten,
+- 2. den Eindruck einer seinen Aufgaben widersprechenden Wahrnehmung seiner Pflichten zu erwecken oder
+- 3. die Amtsverschwiegenheit zu gefährden.
+(4) Die Auswahl der Rechtsberater gemäß §§ 49 bis 51 obliegt dem Bundesminister für Inneres, die Auswahl der Rechtsberater gemäß § 52 obliegt dem Bundeskanzler.
+(5) Die Dauer des jeweiligen Rechtsberatungsverhältnisses richtet sich nach dem mit dem Bundesminister für Inneres oder dem Bundeskanzler abzuschließenden Vertrag. Eine Wiederbestellung als Rechtsberater begründet kein unbefristetes Vertragsverhältnis. Begeht ein Rechtsberater wiederholt und beharrlich Verletzungen seiner Pflichten, kann sein Vertrag mit sofortiger Wirkung gekündigt werden.
+(6) Der Bundesminister für Inneres und der Bundeskanzler können auch jeweils juristische Personen mit der Besorgung der Rechtsberatung gemäß §§ 49 bis 52 betrauen.
+(7) Die Betrauung ist nur zulässig, wenn die juristische Person insbesondere
+- 1. über eine ausreichende Anzahl an Rechtsberatern zur flächendeckenden Rechtsberatung im Bundesgebiet verfügt,
+- 2. auf eine ausreichende Anzahl an Dolmetschern zur Unterstützung der Rechtsberatung zugreifen kann,
+- 3. regelmäßige Fortbildungsmaßnahmen für die von ihr beschäftigten Rechtsberater gewährleistet,
+- 4. über die notwendigen Geld- und Sachmittel verfügt, die eine flächendeckende Rechtsberatung und Dolmetschleistung im Bundesgebiet sicherstellen und
+- 5. über die organisatorischen Möglichkeiten verfügt, die notwendig sind, ein Rechtsberatungssystem zu administrieren.
+Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen für eine ordnungsgemäße Erfüllung ihrer Aufgaben Gewähr bieten, insbesondere auf Grund ihrer entsprechenden Tätigkeitsfelder sowie ihrer finanziellen und wirtschaftlichen Leistungsfähigkeit.
+(8) Die juristische Person hat nur solche Rechtsberater zu beschäftigen, die die Voraussetzungen gemäß Abs. 1, 2 und 3 erfüllen und ist ihre Anstellung unverzüglich an die, die juristische Person betrauende Stelle zu melden.
+(9) Der Bundesminister für Inneres und der Bundeskanzler können die Betrauung einzelner juristischer Personen mit sofortiger Wirkung aufheben und die damit erteilten Befugnisse widerrufen, wenn die juristische Person eine Voraussetzung gemäß Abs. 7 nicht mehr erfüllt oder ein von ihr mit der Durchführung der Rechtsberatung oder beratenden Unterstützung Beauftragter wiederholte und beharrliche Pflichtverletzungen begeht. In diesen Fällen stehen der juristischen Person keinerlei Ansprüche gegen den Bund zu, die über die Entschädigung für abgeschlossene Beratungen hinausgehen.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40141963","since":"2014-01-01"} -->
 
@@ -624,6 +652,25 @@ Abgenommene Karten sind dem Bundesamt vorzulegen.
 (3) Bei unbegleiteten minderjährigen Asylwerbern hat der Rechtsberater als gesetzlicher Vertreter im Zulassungsverfahren bei jeder Befragung in der Erstaufnahmestelle und bei jeder Einvernahme teilzunehmen.
 (4) Das Bundesamt legt für jede Erstaufnahmestelle die Zuständigkeit der Rechtsberater je nach Einbringung des Antrages fest. Die Übertragung der Aufgaben an einen anderen Rechtsberater kann im Einzelfall und nur mit Zustimmung dieses Beraters erfolgen. Ist eine juristische Person mit der Besorgung der Rechtsberatung im Zulassungsverfahren betraut, haben das Bundesverwaltungsgericht in den Fällen des § 10 Abs. 3, 5 und 6 und das Bundesamt, auch wenn dem Rechtsberater zuzustellen ist, lediglich der juristischen Person zuzustellen.
 (5) Der Bundesminister für Inneres verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der Rechtsberatung im Zulassungsverfahren betraut, verordnet der Bundesminister für Inneres die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die Rechtsberatung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenem Asylwerber. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40141964","since":"2014-01-01"} -->
+
+**Beratende Unterstützung für Asylwerber im zugelassenen Verfahren vor dem Bundesamt**
+§ 50. (1) Im zugelassenen Verfahren vor dem Bundesamt kann eine beratende Unterstützung eingerichtet werden. Die dort tätigen Rechtsberater unterstützen und beraten kostenlos Asylwerber im zugelassenen Verfahren nach Maßgabe der faktischen Möglichkeiten, sowie bei der Beischaffung eines Dolmetschers und gegebenenfalls bei der Leistung von Rückkehrberatung. Auf eine beratende Unterstützung besteht kein Rechtsanspruch.
+(2) Die Auswahl und Bestellung der Rechtsberater für die jeweilige Regionaldirektion obliegt dem Bundesminister für Inneres; in der Bestellung ist auch die Anzahl der zu leistenden Beratungsstunden zu bestimmen.
+(3) Die Rechtsberatung hat nach Maßgabe der faktischen Möglichkeiten und nur in den Amtsstunden des Bundesamtes zu erfolgen.
+(4) Der Bundesminister für Inneres verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der beratenden Unterstützung im zugelassenen Verfahren vor dem Bundesamt betraut, verordnet der Bundesminister für Inneres die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die beratende Unterstützung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenem Asylwerber. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
+(5) Die Rechtsberater haben monatlich dem Direktor des Bundesamtes über die Art und Dauer der durchgeführten Beratungen zu berichten.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40141965","since":"2014-01-01"} -->
+
+**Sonstige Rechtsberatung**
+§ 51. (1) Wird ein Fremder auf Grund eines Festnahmeauftrages gemäß §§ 34 Abs. 3 Z 1 iVm 40 Abs. 1 Z 1 festgenommen, ist diesem kostenlos ein Rechtsberater amtswegig vor der Behörde zur Seite zu stellen.
+(2) Rechtsberater haben den festgenommenen Fremden zu beraten sowie bei der Beischaffung eines Dolmetschers zu unterstützen. Rechtsberater sind berechtigt und auf Verlangen des Fremden verpflichtet, an allen Verfahrenshandlungen, die der Wahrung des Parteiengehörs dienen, teilzunehmen und haben an der Führung des Verfahrens so mitzuwirken, dass es zu keiner unnötigen Verzögerung kommt. § 7 AVG gilt.
+(3) Wird der Fremde in Straf- oder Untersuchungshaft angehalten, so hat die Rechtsberatung am Aufenthaltsort des Fremden stattzufinden.
+(4) Der Bundesminister für Inneres verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der Rechtsberatung betraut, verordnet der Bundesminister für Inneres die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die Rechtsberatung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenem Fremden. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40141966","since":"2014-01-01"} -->
