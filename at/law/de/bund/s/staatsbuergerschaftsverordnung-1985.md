@@ -87,7 +87,6 @@ Zu § 46 StbG
 - 6. Anlage 6: Staatsbürgerschaftsnachweis (§ 44 StbG);
 - 7. Anlage 8: Bescheid über den Wiedererwerb der Staatsbürgerschaft durch Anzeige (§ 58c Abs. 2 StbG);
 - 8. Anlage 8a: Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige, sofern nicht ein anderes Bescheidmuster gemäß dieser Verordnung anwendbar ist;
-- 9. Anlage 8b: Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige gemäß §§ 57, 64a Abs. 18 und 19 StbG.
 (2) Für die Ausfertigung der im Abs. 1 genannten Urkunden dürfen nur in der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier (Anlage 13) verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen.
 (3) Umfaßt die Ausfertigung auch den Text einer Anlage, so kann die Behörde bei Bescheiden über die Verleihung der Staatsbürgerschaft (mit Erstreckung der Verleihung) sowie bei Bestätigungen über das Ausscheiden aus dem Staatsverband abweichend von den Anlagen 2 und 4 wie folgt vorgehen:
 - 1. bei Erstreckung der Verleihung nur auf den Ehegatten oder eingetragenen Partner: Entfall der Wortfolge „und gemäß § 17 auf folgende(s) Kind(er):“ und der für die Kinder vorgesehenen Zeilen;
