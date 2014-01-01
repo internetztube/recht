@@ -352,11 +352,11 @@ zu erlassen.
 (6) Die wegen Verwaltungsübertretungen nach diesem Bundesgesetz eingehobenen Strafgelder fließen dem Bund zu und sind zur Fürsorge für Seeleute zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12148885","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+<!-- {"label":"§ 55","id":"NOR40151219","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Strafbehörde**
-§ 55. (1) Behörde erster Instanz für Verwaltungsstrafverfahren ist die Bezirksverwaltungsbehörde.
-(2) Behörde zweiter Instanz für Verwaltungsstrafverfahren ist der unabhängige Verwaltungssenat.
+§ 55. (1) Behörde für Verwaltungsstrafverfahren ist die Bezirksverwaltungsbehörde.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40138813","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
