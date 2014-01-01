@@ -36,11 +36,11 @@ language_status: "official"
 § 4. Wahlberechtigt sind alle Männer und Frauen, die am Tag der Wahl das Wahlrecht zum Nationalrat besitzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40129379","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40152819","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 § 5. (1) Die Wahlberechtigten sind in Wählerverzeichnisse einzutragen, die vor jeder Wahl des Bundespräsidenten neu anzulegen sind.
-(2) Für die Eintragung der Wahlberechtigten in das Wählerverzeichnis, das Einspruchs- und Berufungsverfahren, die Teilnahme an der Wahl und den Ort der Ausübung des Wahlrechts gelten im Übrigen die §§ 22 Abs. 2 letzter Satz, 23 bis 37 NRWO mit der Maßgabe, dass Abschriften des Wählerverzeichnisses auch von zustellungsbevollmächtigten Vertretern verlangt werden können, die Wahlvorschläge einzubringen beabsichtigten (§ 7).
-(3) (Anm.: Aufgehoben durch BG BGBl. Nr. 355/1982)
+(2) Für die Eintragung der Wahlberechtigten in das Wählerverzeichnis, das Berichtigungs- und Beschwerdeverfahren, die Teilnahme an der Wahl und den Ort der Ausübung des Wahlrechts gelten im Übrigen die §§ 22 Abs. 2 letzter Satz, 23 bis 37 NRWO mit der Maßgabe, dass Abschriften des Wählerverzeichnisses auch von zustellungsbevollmächtigten Vertretern verlangt werden können, die Wahlvorschläge einzubringen beabsichtigten (§ 7).
+(Anm.: Abs. 3 aufgehoben durch BG BGBl. Nr. 355/1982)
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40152820","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->

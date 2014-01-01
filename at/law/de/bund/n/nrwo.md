@@ -152,14 +152,14 @@ language_status: "official"
 (3) Der Landeshauptmann hat für den Fall seiner vorübergehenden Verhinderung mehrere Stellvertreter zu bestellen und die Reihenfolge zu bestimmen, in der diese zu seiner Vertretung berufen sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40116246","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40152556","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Bundeswahlbehörde**
 § 12. (1) Für das ganze Bundesgebiet wird am Sitz des Bundesministeriums für Inneres die Bundeswahlbehörde eingesetzt.
 (2) Sie besteht aus dem Bundesminister für Inneres als Vorsitzendem und Bundeswahlleiter und siebzehn Beisitzern, darunter zwei Richter des Dienst- oder Ruhestandes.
 (3) Die Mitglieder der Bundeswahlbehörde dürfen keiner anderen Wahlbehörde angehören.
 (4) Der Bundesminister für Inneres hat für den Fall seiner vorübergehenden Verhinderung mehrere Stellvertreter zu bestellen und die Reihenfolge zu bestimmen, in der diese zu seiner Vertretung berufen sind.
-(5) Die Bundeswahlbehörde führt, unbeschadet des ihr nach § 7 Abs. 1 zukommenden Wirkungskreises, die Oberaufsicht über alle anderen Wahlbehörden. Im Rahmen dieses Aufsichtsrechts kann die Bundeswahlbehörde insbesondere rechtswidrige Entscheidungen und Verfügungen der nachgeordneten Wahlbehörden aufheben oder abändern. Entscheidungen der Wahlbehörden im Einspruchs- und Berufungsverfahren gegen die Wählerverzeichnisse (Stimmlisten) können von der Bundeswahlbehörde nicht abgeändert werden.
+(5) Die Bundeswahlbehörde führt, unbeschadet des ihr nach § 7 Abs. 1 zukommenden Wirkungskreises, die Oberaufsicht über alle anderen Wahlbehörden. Im Rahmen dieses Aufsichtsrechts kann die Bundeswahlbehörde insbesondere rechtswidrige Entscheidungen und Verfügungen der nachgeordneten Wahlbehörden aufheben oder abändern. Entscheidungen der Wahlbehörden im Berichtigungs- und Beschwerdeverfahren gegen die Wählerverzeichnisse (Stimmlisten) können von der Bundeswahlbehörde nicht abgeändert werden.
 (6) Die Bundeswahlbehörde kann auch eine Überschreitung der in den §§ 13, 14, 16, 39, 47, 61, 106, 109, 111, 112 und 124 Abs. 3 festgesetzten Termine für zulässig erklären, falls deren Einhaltung infolge von Störungen des Verkehrs oder aus sonstigen unabweislichen Gründen nicht möglich ist. Durch eine solche Verfügung dürfen jedoch die in anderen Bestimmungen dieses Bundesgesetzes vorgesehenen Termine und Fristen nicht beeinträchtigt werden.
 
 ## § 13
@@ -238,7 +238,7 @@ language_status: "official"
 (5) Der Gebührenaufwand für die Mitglieder der Wahlbehörden ist von der Gebietskörperschaft zu tragen, die für den Aufwand des Amtes aufzukommen hat, dem gemäß § 7 Abs. 2 die Zuweisung der für die Wahlbehörden notwendigen Hilfskräfte und Hilfsmittel obliegt.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40088030","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 20a","id":"NOR40152557","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Wahlbeobachter**
 § 20a. (1) Das Bundesministerium für europäische und internationale Angelegenheiten kann die Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE) und deren Teilnehmerstaaten zur Entsendung von internationalen Wahlbeobachtern einladen.
@@ -249,7 +249,7 @@ language_status: "official"
 - 2. den Wahlvorgang im Wahllokal und die Ausübung der Wahl durch bettlägerige oder in ihrer Freiheit beschränkte Wahlkartenwähler ungehindert zu beobachten und Einsicht in das Abstimmungsverzeichnis sowie in das Wählerverzeichnis zu nehmen;
 - 3. bei der Stimmzettelprüfung und Stimmenzählung gemäß §§ 84, 90 und 96 anwesend zu sein und diese ungehindert zu beobachten;
 - 4. in die Niederschriften gemäß den §§ 85, 90, 99, 103 und 108 Einsicht zu nehmen und eine Zusammenstellung des Stimmenergebnisses zu erhalten;
-- 5. auch nach Ende des Einsichtszeitraums gemäß § 25 in das Wählerverzeichnis sowie in Akten über Einsprüche (§ 28) und Berufungen (§ 32) Einsicht zu nehmen.
+- 5. auch nach Ende des Einsichtszeitraums gemäß § 25 in das Wählerverzeichnis sowie in Akten über Berichtigungsanträge (§ 28) und Beschwerdeverfahren (§ 32) Einsicht zu nehmen.
 (5) Begleitpersonen dürfen Wahlbeobachter bei der Ausübung ihrer Befugnisse begleiten; eine selbständige Ausübung dieser Befugnisse steht ihnen nicht zu.
 (6) Die Wahlbehörden haben Wahlbeobachter im Rahmen ihrer Möglichkeiten zu unterstützen und für die Beobachtung der Wahl zweckdienliche Auskünfte zu erteilen.
 (7) Wahlbeobachtern und Begleitpersonen ist jede Art der Einflussnahme auf den Wahlvorgang, auf einen Wähler oder auf Entscheidungen einer Wahlbehörde untersagt. Bei Zuwiderhandlung kann der Wahlleiter einen Wahlbeobachter oder eine Begleitperson aus dem Wahllokal weisen.
@@ -300,20 +300,20 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (4) Ist ein Wahlberechtigter im Wählerverzeichnis mehrerer Orte (Gemeinden, Wahlsprengel) eingetragen, so ist er unverzüglich aus dem Wählerverzeichnis, in das er zu Unrecht eingetragen wurde, zu streichen. Hiervon sind der Wahlberechtigte und die Gemeinde, in deren Wählerverzeichnis er zu verbleiben hat, unverzüglich zu verständigen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40136993","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 25","id":"NOR40152558","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Auflegung des Wählerverzeichnisses**
 § 25. (1) Am einundzwanzigsten Tag nach dem Stichtag ist das Wählerverzeichnis in einem allgemein zugänglichen Amtsraum durch einen Zeitraum von zehn Tagen zur öffentlichen Einsicht aufzulegen. In Gemeinden, in denen Kundmachungen gemäß § 26 angeschlagen werden, kann der Einsichtszeitraum auf eine Woche verkürzt werden. In diesen Fällen beginnt der Einsichtszeitraum am vierundzwanzigsten Tag nach dem Stichtag. In Wien ist in jedem Gemeindebezirk mindestens eine Auflegungsstelle einzurichten.
-(2) Die Auflegung des Wählerverzeichnisses hat der Bürgermeister vor Beginn des Einsichtszeitraums ortsüblich kundzumachen. Die Kundmachung hat auch den Einsichtszeitraum, die für die Einsichtnahme bestimmten Tagesstunden, die – ausgenommen an Sonntagen und an gesetzlichen Feiertagen – nicht unter vier Stunden bemessen sein dürfen, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt, die Amtsstelle, bei der Einsprüche gegen das Wählerverzeichnis eingebracht werden können, sowie die Bestimmungen des Abs. 3 und der §§ 28 und 33 zu enthalten. Bei der Festsetzung der für die Einsichtnahme bestimmten Tagesstunden ist darauf Bedacht zu nehmen, dass die Einsichtnahme auch außerhalb der normalen Arbeitszeit ermöglicht wird. An Sonntagen und an Feiertagen kann die Ermöglichung der Einsichtnahme unterbleiben.
-(3) Innerhalb des Einsichtszeitraums kann jedermann in das Wählerverzeichnis Einsicht nehmen oder Vervielfältigungen herstellen.
-(4) Vom ersten Tag der Auflegung an dürfen Änderungen in den Wählerverzeichnissen nur mehr auf Grund des Einspruchs- und Berufungsverfahrens vorgenommen werden. Ausgenommen hiervon sind Streichungen nach § 24 Abs. 4, die Beseitigung von offenbaren Unrichtigkeiten in den Eintragungen von Wahlberechtigten sowie die Behebung von Formgebrechen, insbesondere die Berichtigung von Schreibfehlern oder EDV-Fehlern.
-(5) Der Gemeindewahlleiter hat Wahlbeobachtern (§ 20a Abs. 1) auch nach Ende des Einsichtszeitraumes zu den Amtsstunden Einsicht in die Wählerverzeichnisse sowie in Akten über Einsprüche (§ 28) und Berufungen (§ 32) zu gewähren.
+(2) Die Auflegung des Wählerverzeichnisses hat der Bürgermeister vor Beginn des Einsichtszeitraums ortsüblich kundzumachen. Die Kundmachung hat auch den Einsichtszeitraum, die für die Einsichtnahme bestimmten Tagesstunden, die – ausgenommen an Sonntagen und an gesetzlichen Feiertagen – nicht unter vier Stunden bemessen sein dürfen, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt, die Amtsstelle, bei der Berichtigungsanträge gegen das Wählerverzeichnis eingebracht werden können, sowie die Bestimmungen des Abs. 3 und der §§ 28 und 33 zu enthalten. Bei der Festsetzung der für die Einsichtnahme bestimmten Tagesstunden ist darauf Bedacht zu nehmen, dass die Einsichtnahme auch außerhalb der normalen Arbeitszeit ermöglicht wird. An Sonntagen und an gesetzlichen Feiertagen kann die Ermöglichung der Einsichtnahme unterbleiben.
+(3) Innerhalb des Einsichtszeitraums kann jedermann in das Wählerverzeichnis Einsicht nehmen.
+(4) Vom ersten Tag der Auflegung an dürfen Änderungen in den Wählerverzeichnissen nur mehr auf Grund des Berichtigungs- und Beschwerdeverfahrens vorgenommen werden. Ausgenommen hiervon sind Streichungen nach § 24 Abs. 4, die Beseitigung von offenkundigen Unrichtigkeiten in den Eintragungen von Wahlberechtigten sowie die Behebung von Formgebrechen, insbesondere die Berichtigung von Schreibfehlern oder EDV-Fehlern.
+(5) Der Gemeindewahlleiter hat Wahlbeobachtern (§ 20a Abs. 1) auch nach Ende des Einsichtszeitraumes zu den Amtsstunden Einsicht in die Wählerverzeichnisse sowie in Akten über Berichtigungsanträge (§ 28) und Beschwerdeverfahren (§ 32) zu gewähren.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40116251","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40152559","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Kundmachung in den Häusern**
-§ 26. (1) In Gemeinden mit mehr als 10 000 Einwohnern ist vor dem Beginn des Einsichtszeitraums in jedem Haus an einer den Hausbewohnern zugänglichen Stelle (Hausflur) eine Kundmachung anzuschlagen, welche die Zahl der Wahlberechtigten, nach Lage und Türnummer der Wohnung geordnet, oder ihre Familiennamen oder Nachnamen und Vornamen sowie die Amtsstelle angibt, bei der Einsprüche gegen das Wählerverzeichnis eingebracht werden können.
+§ 26. (1) In Gemeinden mit mehr als 10 000 Einwohnern ist vor dem Beginn des Einsichtszeitraums in jedem Haus an einer den Hausbewohnern zugänglichen Stelle (Hausflur) eine Kundmachung anzuschlagen, welche die Zahl der Wahlberechtigten, nach Lage und Türnummer der Wohnung geordnet, oder ihre Familiennamen oder Nachnamen und Vornamen sowie die Amtsstelle angibt, bei der Berichtigungsanträge gegen das Wählerverzeichnis eingebracht werden können.
 (2) Solche Kundmachungen können auch in anderen Gemeinden angeschlagen werden, sie sind jedenfalls anzuschlagen, wenn es die zuständige Bezirkshauptmannschaft, in Städten mit eigenem Statut der Landeshauptmann, anordnet.
 
 ## § 27
@@ -325,27 +325,27 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40021149","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 28","id":"NOR40152561","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
-**Einsprüche**
-§ 28. (1) Innerhalb des Einsichtszeitraums kann jeder Staatsbürger unter Angabe seines Namens und der Wohnadresse gegen das Wählerverzeichnis bei der zur Entgegennahme von Einsprüchen bezeichneten Amtsstelle (§ 25 Abs. 2) schriftlich oder mündlich Einspruch erheben. Der Einspruchswerber kann die Aufnahme eines Wahlberechtigten in das Wählerverzeichnis oder die Streichung eines nicht Wahlberechtigten aus dem Wählerverzeichnis begehren.
-(2) Die Einsprüche müssen bei der Amtsstelle, bei der sie einzubringen sind, noch vor Ablauf des Einsichtszeitraums einlangen.
-(3) Der Einspruch ist, falls er schriftlich eingebracht wird, für jeden Einspruchsfall gesondert zu überreichen. Hat der Einspruch die Aufnahme eines Wahlberechtigten zum Gegenstand, so sind auch die zur Begründung des Einspruches notwendigen Belege, insbesondere ein vom vermeintlich Wahlberechtigten, soweit es sich nicht um einen im Ausland lebenden Staatsbürger handelt, ausgefülltes Wähleranlageblatt (Muster Anlage 1 des Wählerevidenzgesetzes 1973) anzuschließen. Wird im Einspruch die Streichung eines nicht Wahlberechtigten begehrt, so ist der Grund hierfür anzugeben. Alle Einsprüche, auch mangelhaft belegte, sind von den hierzu berufenen Stellen entgegenzunehmen und weiterzuleiten. Ist ein Einspruch von mehreren Einspruchswerbern unterzeichnet, so gilt, wenn kein Zustellungsbevollmächtigter genannt ist, der an erster Stelle Unterzeichnete als zustellungsbevollmächtigt.
-(4) Wer offensichtlich mutwillige Einsprüche erhebt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+**Berichtigungsanträge**
+§ 28. (1) Innerhalb des Einsichtszeitraums kann jeder Staatsbürger unter Angabe seines Namens und der Wohnadresse gegen das Wählerverzeichnis bei der zur Entgegennahme von Berichtigungsanträgen bezeichneten Amtsstelle (§ 25 Abs. 2) schriftlich oder mündlich Berichtigungsanträge stellen. Der Antragsteller kann die Aufnahme eines Wahlberechtigten in das Wählerverzeichnis oder die Streichung eines nicht Wahlberechtigten aus dem Wählerverzeichnis begehren.
+(2) Die Berichtigungsanträge müssen bei der Amtsstelle, bei der sie einzubringen sind, noch vor Ablauf des Einsichtszeitraums einlangen.
+(3) Der Berichtigungsantrag ist, falls er schriftlich eingebracht wird, für jeden Berichtigungsfall gesondert zu stellen. Hat der Berichtigungsantrag die Aufnahme eines Wahlberechtigten zum Gegenstand, so sind auch die zur Begründung des Berichtigungsantrages notwendigen Belege, insbesondere ein vom vermeintlich Wahlberechtigten, soweit es sich nicht um einen im Ausland lebenden Staatsbürger handelt, ausgefülltes Wähleranlageblatt (Muster Anlage 1 des Wählerevidenzgesetzes 1973) anzuschließen. Wird im Berichtigungsantrag die Streichung eines nicht Wahlberechtigten begehrt, so ist der Grund hierfür anzugeben. Alle Berichtigungsanträge, auch mangelhaft belegte, sind von den hierzu berufenen Stellen entgegenzunehmen und weiterzuleiten. Ist ein Berichtigungsantrag von mehreren Antragstellern unterzeichnet, so gilt, wenn kein Zustellungsbevollmächtigter genannt ist, der an erster Stelle Unterzeichnete als zustellungsbevollmächtigt.
+(4) Wer offensichtlich mutwillig Berichtigungsanträge stellt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12013926","since":"1993-05-01"} -->
+<!-- {"label":"§ 29","id":"NOR40152562","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Verständigung der zur Streichung beantragten Personen**
-§ 29. (1) Die Gemeinde hat die Personen, gegen deren Aufnahme in das Wählerverzeichnis Einspruch erhoben wurde, hiervon unter gleichzeitiger Bekanntgabe der Gründe innerhalb von 24 Stunden nach Einlangen des Einspruches zu verständigen. Den Betroffenen steht es frei, binnen vier Tagen nach Zustellung der Verständigung schriftlich oder mündlich Einwendungen bei der zur Entscheidung über den Einspruch berufenen Behörde vorzubringen.
-(2) Die Namen der Einspruchswerber unterliegen der Amtsverschwiegenheit. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
+§ 29. (1) Die Gemeinde hat die Personen, gegen deren Aufnahme in das Wählerverzeichnis ein Berichtigungsantrag gestellt wurde, hiervon unter gleichzeitiger Bekanntgabe der Gründe innerhalb von 24 Stunden nach Einlangen des Berichtigungsantrages zu verständigen. Den Betroffenen steht es frei, binnen vier Tagen nach Zustellung der Verständigung schriftlich oder mündlich Einwendungen bei der zur Entscheidung über den Berichtigungsantrag berufenen Behörde vorzubringen.
+(2) Die Namen der Antragsteller unterliegen der Amtsverschwiegenheit. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12017104","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
+<!-- {"label":"§ 30","id":"NOR40152563","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
-**Entscheidung über Einsprüche**
-§ 30. (1) Über den Einspruch hat binnen sechs Tagen nach Ende des Einsichtszeitraums außerhalb von Wien die Gemeindewahlbehörde, in Wien die Bezirkswahlbehörde zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 findet Anwendung.
-(2) Die Gemeinde hat die Entscheidung dem Einspruchswerber sowie dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
+**Entscheidung über Berichtigungsanträge**
+§ 30. (1) Über einen Berichtigungsantrag hat binnen sechs Tagen nach Ende des Einsichtszeitraums außerhalb von Wien die Gemeindewahlbehörde, in Wien die Bezirkswahlbehörde zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 findet Anwendung.
+(2) Die Gemeinde hat die Entscheidung dem Antragsteller sowie dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12013928","since":"1993-05-01"} -->
@@ -354,32 +354,32 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 31. Erfordert die Entscheidung eine Richtigstellung des Wählerverzeichnisses, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung des Wählerverzeichnisses unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich hierbei um die Aufnahme einer vorher im Wählerverzeichnis nicht verzeichneten Person, so ist ihr Name am Schluß des Wählerverzeichnisses mit der dort folgenden fortlaufenden Zahl anzuführen und an jener Stelle des Wählerverzeichnisses, an der sie ursprünglich einzutragen gewesen wäre, auf die fortlaufende Zahl der neuen Eintragung hinzuweisen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12013929","since":"1993-05-01"} -->
+<!-- {"label":"§ 32","id":"NOR40152564","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
-**Berufungen**
-§ 32. (1) Gegen die Entscheidung gemäß § 30 Abs. 1 können der Einspruchswerber sowie der von der Entscheidung Betroffene binnen zwei Tagen nach Zustellung der Entscheidung schriftlich die Berufung bei der Gemeinde einbringen. Die Gemeinde hat den Berufungsgegner von der eingebrachten Berufung unverzüglich mit dem Beifügen zu verständigen, daß es ihm freisteht, innerhalb von zwei Tagen nach der an ihn ergangenen Verständigung in die Berufung Einsicht und zu den vorgebrachten Berufungsgründen Stellung zu nehmen.
-(2) Über die Berufung hat binnen vier Tagen nach ihrem Einlangen außerhalb von Wien die Bezirkswahlbehörde, in Wien die Landeswahlbehörde zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 findet Anwendung. Eine weitere Berufung ist unzulässig.
-(3) Die Bestimmungen der §§ 28 Abs. 2 bis 4 und 30 Abs. 2 sowie § 31 finden sinngemäß Anwendung.
+**Beschwerden**
+§ 32. (1) Gegen die Entscheidung gemäß § 30 Abs. 1 können der Antragsteller sowie der von der Entscheidung Betroffene binnen zwei Tagen nach Zustellung der Entscheidung bei der Gemeinde schriftlich eine Beschwerde einbringen. Die Gemeinde hat den Beschwerdegegner von der eingebrachten Beschwerde unverzüglich mit dem Hinweis zu verständigen, dass es ihm freisteht, innerhalb von zwei Tagen nach der an ihn ergangenen Verständigung in den Beschwerdeakt Einsicht und zu den vorgebrachten Beschwerdegründen Stellung zu nehmen.
+(2) Über die Beschwerde hat binnen vier Tagen nach ihrem Einlangen bei der Gemeinde das Bundesverwaltungsgericht zu entscheiden.
+(3) Die Bestimmungen der §§ 28 Abs. 2 bis 4 und 30 Abs. 2 sowie § 31 sind anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12017105","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
+<!-- {"label":"§ 33","id":"NOR40152565","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
-**Behandlung der nach dem Wählerevidenzgesetz 1973 erhobenen Einsprüche und Berufungen**
-§ 33. Auf die zu Beginn des Einsichtszeitraums nach den Vorschriften des Wählerevidenzgesetzes 1973 in der geltenden Fassung (§§ 4 bis 8) noch nicht entschiedenen Einsprüche und Berufungen gegen die Wählerevidenz sind die vorstehenden Bestimmungen der §§ 28 bis 32 anzuwenden.
+**Behandlung der nach dem Wählerevidenzgesetz 1973 erhobenen Berichtigungsanträge und Beschwerden**
+§ 33. Auf die zu Beginn des Einsichtszeitraums nach den Vorschriften des Wählerevidenzgesetzes 1973 in der geltenden Fassung (§§ 4 bis 8) noch nicht entschiedenen Berichtigungsanträge und Beschwerden gegen die Wählerevidenz sind die §§ 28 bis 32 anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12013931","since":"1993-05-01"} -->
+<!-- {"label":"§ 34","id":"NOR40152566","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Abschluß des Wählerverzeichnisses**
-§ 34. (1) Nach Beendigung des Einspruchs- und Berufungsverfahrens hat die Gemeinde das Wählerverzeichnis abzuschließen.
+§ 34. (1) Nach Beendigung des Berichtigungs- und Beschwerdeverfahrens hat die Gemeinde das Wählerverzeichnis abzuschließen.
 (2) Das abgeschlossene Wählerverzeichnis ist der Wahl zugrunde zu legen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12013932","since":"1993-05-01"} -->
+<!-- {"label":"§ 35","id":"NOR40152567","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Berichte über die Zahl der Wahlberechtigten**
 § 35. (1) Vor Auflegung des Wählerverzeichnisses (§ 25) haben die Bezirkswahlbehörden die Zahl der wahlberechtigten Personen im Stimmbezirk, getrennt nach Männern und Frauen, der Landeswahlbehörde und diese für den Bereich des Bundeslandes der Bundeswahlbehörde auf die schnellste Art bekanntzugeben (Sofortmeldung).
-(2) Desgleichen sind auch die Änderungen der Zahl der wahlberechtigten Personen, die sich durch das Einspruchs- und Berufungsverfahren ergeben, nach Abschluß des Wählerverzeichnisses der Landeswahlbehörde und von dieser unverzüglich der Bundeswahlbehörde zu berichten.
+(2) Desgleichen sind auch die Änderungen der Zahl der wahlberechtigten Personen, die sich durch das Berichtigungs- und Beschwerdeverfahren ergeben, nach Abschluß des Wählerverzeichnisses der Landeswahlbehörde und von dieser unverzüglich der Bundeswahlbehörde zu berichten.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40152573","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
