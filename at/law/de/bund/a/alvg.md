@@ -512,17 +512,13 @@ bereits in Bildungsteilzeit befinden und Bildungsteilzeitgeld beziehen, besteht 
 <!-- {"label":"Art. 2 § 29","id":"NOR40162450","since":"2014-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Abschnitt 2a**
-**Kranken- und Pensionsversicherung bei Sterbebegleitung und bei Begleitung von schwersterkrankten Kindern**
+**Kranken- und Pensionsversicherung bei Sterbebegleitung, bei Begleitung von schwerst erkrankten Kindern, bei Pflegekarenz und bei Pflegeteilzeit**
 **Kranken- und Pensionsversicherung für Dienstnehmer**
-§ 29. (1) Personen, die in einem privatrechtlichen Dienstverhältnis stehen und gemäß § 14a oder § 14b AVRAG oder einer gleichartigen Regelung eine Herabsetzung, eine Änderung der Lage der Normalarbeitszeit oder eine Freistellung gegen Entfall des Arbeitsentgelts zum Zwecke der Sterbebegleitung eines nahen Verwandten oder der Begleitung eines schwersterkrankten Kindes in Anspruch nehmen, bleiben jedenfalls nach den jeweils auf Grund dieses Dienstverhältnisses anzuwendenden Rechtsvorschriften kranken- und pensionsversichert.
+§ 29. (1) Personen, die in einem privatrechtlichen oder öffentlich-rechtlichen Dienstverhältnis stehen und gemäß § 14a, § 14b, § 14c oder § 14d AVRAG oder einer gleichartigen Regelung eine Herabsetzung, eine Änderung der Lage der Normalarbeitszeit oder eine Freistellung gegen Entfall des Arbeitsentgelts zum Zwecke der Sterbebegleitung eines nahen Verwandten, der Begleitung eines schwerst erkrankten Kindes oder der Pflege eines nahen Angehörigen (Pflegekarenz, Pflegeteilzeit) in Anspruch nehmen, bleiben jedenfalls nach den jeweils auf Grund dieses Dienstverhältnisses anzuwendenden Rechtsvorschriften kranken- und pensionsversichert.
 (2) Besteht die Pflichtversicherung nur auf Grund des Abs. 1 weiter, so ist als Beitragsgrundlage für die Krankenversicherung der Richtsatz gemäß § 293 Abs. 1 lit. a sublit. bb ASVG und als Beitragsgrundlage für die Pensionsversicherung der im § 44 Abs. 1 Z 18 ASVG genannte Betrag heranzuziehen. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
-(3) Besteht die Pflichtversicherung auch ohne Anwendung des Abs. 1 weiter, so ist die monatliche Beitragsgrundlage für die Pensionsversicherung auf die gemäß Abs. 2 maßgebliche Beitragsgrundlage aufzustocken. Der Aufstockungsbeitrag beträgt 22,8% des Unterschiedsbetrages zwischen der Beitragsgrundlage gemäß Abs. 2 und der Beitragsgrundlage auf Grund des Dienstverhältnisses.
-(4) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Dienstgebers der auf Grund des Dienstverhältnisses jeweils zuständige Kranken- bzw. Pensionsversicherungsträger.
-(5) Die nach Abs. 2 zu berechnenden Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 und der Aufstockungsbeitrag gemäß Abs. 3 sind,
-- 1. soweit es sich um Krankenversicherungsbeiträge handelt, aus Mitteln der Arbeitslosenversicherung und,
-- 2. soweit es sich um Pensionsversicherungsbeiträge handelt, vom Bund
-zu tragen und jährlich im Nachhinein abzurechnen.
-(6) Das Arbeitsmarktservice, der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
+(3) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Dienstgebers der auf Grund des Dienstverhältnisses jeweils zuständige Kranken- oder Pensionsversicherungsträger.
+(4) Die nach Abs. 2 zu berechnenden Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 sind vom Bund zu tragen und jährlich im Nachhinein abzurechnen.
+(5) Der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
 
 ## Art. 2 § 30
 <!-- {"label":"Art. 2 § 30","id":"NOR40163669","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
@@ -543,17 +539,15 @@ zu tragen und jährlich im Nachhinein abzurechnen.
 
 **Kranken- und Pensionsversicherung für Arbeitslose**
 § 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich
-- 1. der Sterbebegleitung eines nahen Verwandten im Sinne des § 14a Abs. 1 AVRAG oder
-- 2. der Begleitung eines schwersterkrankten Kindes im Sinne des § 14b AVRAG
-zu widmen, sind im Fall der Z 1 für längstens sechs Monate und im Fall der Z 2 für längstens neun Monate kranken- und pensionsversichert, wenn und so lange kein Leistungsbezug nach diesem Bundesgesetz erfolgt und keine anderweitige Pflichtversicherung in der Kranken- und Pensionsversicherung vorliegt. Der Beitrag zur Krankenversicherung beträgt 7,45 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG, der Beitrag zur Pensionsversicherung 22,8 vH des im § 44 Abs. 1 Z 18 ASVG genannten Betrages. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
-(2) Die Arbeitslosen haben der zuständigen regionalen Geschäftsstelle den Grund für die Abmeldung gemäß Abs. 1 glaubhaft zu machen; auf Verlangen der regionalen Geschäftsstelle ist eine entsprechende Bescheinigung vorzulegen.
+- 1. der Sterbebegleitung eines nahen Verwandten im Sinne des § 14a Abs. 1 AVRAG,
+- 2. der Begleitung eines schwerst erkrankten Kindes im Sinne des § 14b AVRAG oder
+- 3. der Pflege eines nahen Angehörigen im Sinne des § 14c AVRAG (Pflegekarenz)
+zu widmen, sind im Fall der Z 1 für längstens sechs Monate, im Fall der Z 2 für längstens neun Monate und im Fall der Z 3 für längstens drei Monate kranken- und pensionsversichert, wenn und solange kein Leistungsbezug nach diesem Bundesgesetz erfolgt und keine anderweitige Pflichtversicherung in der Kranken- und Pensionsversicherung vorliegt. Der Beitrag zur Krankenversicherung beträgt 7,55 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG, der Beitrag zur Pensionsversicherung 22,8 vH des im § 44 Abs. 1 Z 18 ASVG genannten Betrages. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
+(2) Die Arbeitslosen haben der zuständigen regionalen Geschäftsstelle den Grund für die Abmeldung gemäß Abs. 1 glaubhaft zu machen; auf Verlangen der regionalen Geschäftsstelle ist eine entsprechende Bescheinigung vorzulegen. Das Arbeitsmarktservice hat eine Bestätigung über den Abmeldegrund und bei Abmeldungen ab 1. Juli 2014 auch über die Höhe der zuletzt bezogenen Leistung aus der Arbeitslosenversicherung auszustellen. Erfolgt die Abmeldung mit Beginn des Leistungsanspruches, so ist die Höhe der Leistung, die gebührt hätte, zu bestätigen. Personen, die einen Anspruch auf Kranken- und Pensionsversicherung gemäß § 34 haben, sind wie Bezieher von Arbeitslosengeld oder Notstandshilfe zu behandeln.
 (3) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Arbeitsmarktservice der auf Grund des Leistungsbezuges zuständige Kranken- bzw. Pensionsversicherungsträger.
-(4) Die Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 sind,
-- 1. soweit es sich um Krankenversicherungsbeiträge handelt, aus Mitteln der Arbeitslosenversicherung und,
-- 2. soweit es sich um Pensionsversicherungsbeiträge handelt, vom Bund
-zu tragen und jährlich im Nachhinein abzurechnen.
+(4) Die Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 sind vom Bund zu tragen und jährlich im Nachhinein abzurechnen.
 (5) Das Arbeitsmarktservice, der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
-(6) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und ab dem Jahr 2008 7,65 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG.
+(6) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung ab dem Jahr 2008 7,65 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG.
 
 ## Art. 2 § 33
 <!-- {"label":"Art. 2 § 33","id":"NOR40099685","since":"2009-01-01","amended_by":"BGBl. I Nr. 82/2008"} -->
