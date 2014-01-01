@@ -136,7 +136,7 @@ Eine über den Zeitraum von 48 Stunden hinausgehende Bildspeicherung darf nur da
 (6) Die Zollbehörden sind berechtigt, von den Betreibern öffentlicher Kommunikationsdienste und von Universaldiensten (Abschnitte 3 und 4 des Telekommunikationsgesetzes 2003-TKG 2003, BGBl. I Nr. 70/2003), die einen öffentlichen Telefondienst gemäß § 3 Z 16 TKG 2003 erbringen, Auskunft über Namen, Anschrift und Teilnehmernummer zu verlangen, wenn sie diese Daten als wesentliche Voraussetzung für die Erfüllung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben benötigen. Die ersuchte Stelle ist verpflichtet, diese Auskunft unverzüglich zu erteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40051424","since":"2004-05-01","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40150506","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 § 8. (1) Die Zollbehörden haben die ihnen im Rahmen ihrer Tätigkeit zur Kenntnis gelangten Daten über Art, Beschaffenheit, Menge, Wert, Ursprung, Herkunft und Bestimmung von Waren sowie über die am betreffenden Warenverkehr unmittelbar oder mittelbar beteiligten Personen von Amts wegen bekannt zu geben:
 - 1. den zur Verfolgung von Verletzungen von Rechtsvorschriften über die Einfuhr, Ausfuhr und Durchfuhr von Waren oder über die Verwendung eingeführter Waren im Anwendungsgebiet zuständigen Behörden, soweit die Daten für eine solche Verfolgung erforderlich sind,
@@ -841,64 +841,38 @@ Artikel 201 ZK, die Festsetzung von Einfuhrumsatzsteuer in Bescheiden gemäß §
 § 85. Für die Berechnung der Zinsen nach Artikel 241 ZK gilt § 78 sinngemäß.
 
 ## § 85a
-<!-- {"label":"§ 85a","id":"NOR40105955","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 85a","id":"NOR40145168","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Zu Art. 243 ZK**
-§ 85a. (1) Soweit nicht in Abgabenvorschriften ein Rechtsbehelf für unzulässig erklärt wird, steht im Rahmen des Geltungsbereichs des § 2 Abs. 1 und 2 als Rechtsbehelf der ersten Stufe (Artikel 243 Abs. 2 Buchstabe a ZK) die Berufung zu
-- 1. gegen Entscheidungen von Zollbehörden,
-- 2. wegen der Behauptung einer Rechtsverletzung durch Ausübung unmittelbarer Befehls- oder Zwangsgewalt durch ein Zollorgan,
-- 3. wegen Verletzung der Entscheidungspflicht, wenn eine Zollbehörde entgegen Artikel 6 Abs. 2 ZK über einen Antrag nicht innerhalb einer im geltenden Recht festgelegten Frist, insbesondere innerhalb der Sechsmonatsfrist gemäß § 311 Abs. 2 erster Satz BAO oder innerhalb der Fristen gemäß Artikel 7 Abs. 1 ZK-DVO entscheidet.
-(2) Die Berufung gegen Entscheidungen der Zollstellen sowie die Berufung gegen die Ausübung unmittelbarer Befehls– und Zwangsgewalt durch ein Zollorgan ist beim örtlich zuständigen Zollamt einzubringen; bei einer Entscheidung im Zusammenhang mit der Feststellung der Einfuhrabgabenfreiheit gemäß § 87 Abs. 1 Z 1 lit. b ist abweichend davon die Berufung bei dem für die Feststellung der Einfuhrabgabenfreiheit zuständigen Zollamt einzubringen. Die Berufung gegen Entscheidungen sonstiger Zollbehörden ist bei diesen einzubringen. In den Fällen des Abs. 1 Z 3 ist die Berufung beim örtlich zuständigen Zollamt, im Falle der Säumigkeit des Bundesministers für Finanzen beim Bundesminister für Finanzen selbst einzubringen.
+§ 85a. Für das Rechtsbehelfsverfahren im Sinn des Art. 243 ZK kommen im Geltungsbereich des § 2 Abs. 1 und 2 nachfolgende besondere Regelungen zur Anwendung.
 
 ## § 85b
-<!-- {"label":"§ 85b","id":"NOR40032058","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 85b","id":"NOR40145169","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 85b. (1) Das Recht zur Einbringung einer Berufung gegen einen Eingangsabgabenbescheid steht innerhalb der dem Anmelder offenstehenden Berufungsfrist auch dem gesamtschuldnerischen Warenempfänger, der die Waren vom Anmelder übernommen hat, zu. In den Fällen des § 85a Abs. 1 Z 2 beträgt die Berufungsfrist einen Monat ab dem Zeitpunkt, in dem der Berufungswerber von der Ausübung unmittelbarer Befehls- oder Zwangsgewalt Kenntnis erlangt hat, sofern er aber durch sie behindert war, von seinem Berufungsrecht Gebrauch zu machen, ab dem Wegfall dieser Behinderung.
-Die Berufung hat in diesen Fällen zu enthalten:
-- a) die Bezeichnung des angefochtenen Verwaltungsaktes,
-- b) soweit dies zumutbar ist, eine Angabe darüber, welches Organ den angefochtenen Verwaltungsakt gesetzt hat,
-- c) den Sachverhalt,
-- d) die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt,
-- e) das Begehren, den angefochtenen Verwaltungsakt ganz oder teilweise für rechtswidrig zu erklären,
-- f) die Angaben, die zur Beurteilung der fristgerechten Einbringung der Berufung notwendig sind.
-In den Fällen des § 85a Abs. 1 Z 3 besteht keine Befristung; eine solche Berufung hat zu enthalten:
-- a) die Bezeichnung der säumigen Zollbehörde,
-- b) die Glaubhaftmachung, daß die der Behörde zur Entscheidungsfindung eingeräumte Frist abgelaufen ist,
-- c) die Bezeichnung des unerledigten Antrages,
-- d) das Begehren, in der Sache zu entscheiden.
-(2) Über die Berufungen haben die Zollbehörden, bei denen die Berufungen gemäß § 85a Abs. 2 einzubringen sind, binnen sechs Monaten nach Einlangen der Berufung mit Berufungsvorentscheidung zu entscheiden.
-(3) Die Berufungsbehörde hat, sofern die Berufung nicht zurückzuweisen ist, in der Sache selbst zu entscheiden. Sie hat sowohl im Spruch als auch hinsichtlich der Begründung den Fall nach eigener Anschauung zu beurteilen und kann eine angefochtene Entscheidung nach jeder Richtung abändern oder aufheben oder die Berufung als unbegründet abweisen. Wird einer Berufung gegen die Ausübung unmittelbarer Befehls- oder Zwangsgewalt ganz oder teilweise stattgegeben, so ist dieser Verwaltungsakt insoweit für rechtswidrig zu erklären. Die Berufungsvorentscheidung im Fall der Verletzung der Entscheidungspflicht hat über den bei der säumigen Behörde gestellten Antrag abzusprechen; eine solche Berufung ist abzuweisen, wenn die Verletzung der Entscheidungspflicht nicht überwiegend auf ein Verschulden der Zollbehörde zurückzuführen ist. Im übrigen gelten, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, für die Einbringung der Berufung, das Berufungsverfahren und die Berufungsvorentscheidung die diesbezüglichen Bestimmungen der BAO sinngemäß.
-(4) Eine zweite Berufungsvorentscheidung darf - außer wenn sie den Berufungsbegehren vollinhaltlich Rechnung trägt - nur erlassen werden, wenn alle Parteien, die eine Beschwerde (§ 85c Abs. 1) eingelegt haben, schriftlich oder niederschriftlich zustimmen und die Beschwerdefrist für alle Beschwerdeberechtigten abgelaufen ist. Weitere Berufungsvorentscheidungen dürfen nicht ergehen.
-(5) Gegen die Berufungsvorentscheidung ist ein Rechtsbehelf nur gemäß § 85c zulässig.
+§ 85b. (1) Gegen Entscheidungen von Zollbehörden steht als Rechtsbehelf der ersten Stufe (Artikel 243 Abs. 2 Buchstabe a ZK) die Beschwerde zu.
+(2) Die §§ 284 bis 286 BAO gelten mit der Maßgabe, dass an die Stelle der in § 284 Abs. 1 BAO genannten Frist von sechs Monaten eine nach Art. 6 Abs. 2 ZK im geltenden Recht allenfalls festgelegte kürzere Frist für die Entscheidung über einen Antrag tritt.
+(3) Die Beschwerde gegen die Entscheidung eines Zollamtes ist bei diesem einzubringen; bei einer Entscheidung im Zusammenhang mit der Feststellung der Einfuhrabgabenfreiheit gemäß § 87 Abs. 1 Z 1 lit. b ist abweichend davon die Beschwerde bei dem für die Feststellung der Einfuhrabgabenfreiheit zuständigen Zollamt einzubringen.
 
 ## § 85c
-<!-- {"label":"§ 85c","id":"NOR40130735","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 85c","id":"NOR40145170","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 85c. (1) Gegen Berufungsvorentscheidungen sowie wegen Verletzung der Entscheidungspflicht durch die Berufungsbehörde der ersten Stufe ist als Rechtsbehelf der zweiten Stufe (Artikel 243 Abs. 2 Buchstabe b ZK) die Beschwerde an den unabhängigen Finanzsenat (§ 1 UFSG) zulässig. Für die für Beschwerden zuständigen Berufungssenate gelten die in den folgenden Absätzen geregelten Besonderheiten.
-(2) Die Beschwerde ist bei einer der Außenstellen des unabhängigen Finanzsenates einzubringen; im Fall der Beschwerde gegen eine Berufungsvorentscheidung kann sie auch bei der Berufungsbehörde der ersten Stufe, die diese Entscheidung erlassen hat, eingebracht werden. Eine Beschwerde gegen eine Berufungsvorentscheidung ist innerhalb der Berufungsfrist einzubringen, diese beträgt einen Monat ab dem Zeitpunkt der Zustellung der Berufungsvorentscheidung. Zur Einbringung der Beschwerde ist jeder befugt, an den die Berufungsvorentscheidung ergangen ist, bei Verletzung der Entscheidungspflicht derjenige, über dessen Berufung nicht fristgerecht entschieden wurde. Für Beschwerden wegen Verletzung der Entscheidungspflicht gilt § 85b Abs. 1 letzter Satz.
-(3) Die Entscheidung über die Beschwerde obliegt dem zur Erledigung bestellten Referenten - dies kann auch der Vorsitzende sein - im Namen des Berufungssenates. Die Entscheidung erfolgt jedoch durch alle drei Mitglieder des Berufungssenates (Abs. 4), wenn
-- - dies in der Beschwerde oder in der Beitrittserklärung beantragt wird,
-- - oder der Referent dies verlangt, wobei ein solches Verlangen zulässig ist, wenn die zu entscheidenden Fragen besondere Schwierigkeiten tatsächlicher oder rechtlicher Art aufweisen, wenn der Entscheidung grundsätzliche Bedeutung zukommt oder zur Verbindung von Beschwerden zu einem gemeinsamen Verfahren, wenn dies insbesondere zur Vereinfachung und Beschleunigung des Verfahrens zweckmäßig ist. Das Verlangen ist zu begründen; es kann bis zur Bekanntgabe der Entscheidung über die Beschwerde gestellt werden.
-(4) Jeder Berufungssenat wird aus drei hauptberuflich tätigen Mitgliedern gebildet, die jeweils eine einschlägige Berufserfahrung in zollrechtlichen oder sonstigen durch die Zollbehörden zu vollziehenden Angelegenheiten aufweisen sollen.
-(5) Parteien des Verfahrens sind der Beschwerdeführer, eine der Berufung gemäß § 257 BAO beigetretene Person und, ausgenommen bei Beschwerden wegen Verletzung der Entscheidungspflicht, die belangte Behörde. Auf Antrag einer Partei in der Beschwerde oder in der Beitrittserklärung ist eine mündliche Verhandlung anzuberaumen. Der Referent kann eine mündliche Verhandlung auch von Amts wegen anberaumen; im Fall der Entscheidung durch alle drei Senatsmitglieder kann eine mündliche Verhandlung außerdem angeordnet werden, wenn es der Vorsitzende für erforderlich hält oder wenn es der Berufungssenat auf Antrag des dritten Senatsmitgliedes beschließt. Der Ort der mündlichen Verhandlung ist so zu bestimmen, dass sowohl den Parteiinteressen als auch Zweckmäßigkeitskriterien entsprochen wird.
-(6) Im Fall der Beschwerde wegen Verletzung der Entscheidungspflicht der Berufungsbehörde ist über den bei der säumigen Behörde gestellten Antrag abzusprechen; eine solche Beschwerde ist abzuweisen, wenn die Verletzung der Entscheidungspflicht nicht auf ein überwiegendes Verschulden der Berufungsbehörde zurückzuführen ist.
-(7) Das Recht, gegen die Entscheidung eines Berufungssenates wegen Rechtswidrigkeit ihres Inhalts oder wegen Rechtswidrigkeit infolge Verletzung von Verfahrensvorschriften die Beschwerde gem. Art. 131 Abs. 2 Bundes-Verfassungsgesetz an den Verwaltungsgerichtshof zu erheben, wird auch der Berufungsbehörde der ersten Stufe eingeräumt, gegen deren Berufungsvorentscheidung bzw. wegen deren Verletzung der Entscheidungspflicht Beschwerde eingelegt wurde; wurde die Berufung beim Bundesminister für Finanzen eingelegt, steht das Beschwerderecht diesem zu.
-(8) Für die Einbringung der Beschwerde, das Verfahren des unabhängigen Finanzsenates sowie dessen Entscheidungen, und für die Aussetzung der Vollziehung gelten die diesbezüglichen Regelungen der BAO, soweit die in diesem Bundesgesetz enthaltenen Regelungen nicht entgegenstehen, sinngemäß. Zur Vertretung im Verfahren vor dem unabhängigen Finanzsenat ist auch der in § 38 Abs. 1 genannte Personenkreis befugt.
+§ 85c. Das Recht zur Einbringung einer Beschwerde gegen einen Eingangsabgabenbescheid steht innerhalb der dem Anmelder offenstehenden Beschwerdefrist auch dem gesamtschuldnerischen Warenempfänger, der die Waren vom Anmelder übernommen hat, zu.
 
 ## § 85d
-<!-- {"label":"§ 85d","id":"NOR40094124","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 85d","id":"NOR40145171","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 85d. Die Mitglieder des unabhängigen Finanzsenates sind in Ausübung ihres Amtes an keine Weisungen gebunden.
+§ 85d. Die Regelungen des § 262 Abs. 2 bis 4 BAO sind nicht anzuwenden.
 
 ## § 85e
-<!-- {"label":"§ 85e","id":"NOR40032061","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 85e","id":"NOR40145172","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 85e. Die Mitglieder der Berufungssenate nach § 85c haben Anspruch auf Ersatz der im Rahmen ihrer Funktionsausübung anfallenden Reiseauslagen nach Maßgabe der Reisegebührenvorschrift des Bundes.
+§ 85e. Das Verfahren vor dem Bundesfinanzgericht bildet das Rechtsbehelfsverfahren der zweiten Stufe (Art. 243 Abs. 2 Buchstabe b ZK). Zur Vertretung im Verfahren vor dem Bundesfinanzgericht ist auch der in § 38 Abs. 1 genannte Personenkreis befugt.
+Entscheidungen im Sinn der zollrechtlichen Vorschriften, die keine Bescheide im Sinn der Bundesabgabenordnung sind, unterliegen ebenfalls der Zuständigkeit des Bundesfinanzgerichtes im Sinn des Art. 130 Abs. 2 Z 1 B-VG.
 
 ## § 85f
-<!-- {"label":"§ 85f","id":"NOR12056556","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 85f","id":"NOR40145173","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 85f. Die Zollbehörden haben den § 2 Abs. 3 und die §§ 85a bis 85e auch dann anzuwenden, wenn sie nicht im Rahmen des Geltungsbereichs des § 2 Abs. 1 und 2 tätig werden.
+§ 85f. Die Zollbehörden und das Bundesfinanzgericht wenden den § 2 Abs. 3 und die §§ 85a bis 85e auch dann an, wenn sie nicht im Rahmen des Geltungsbereichs des § 2 Abs. 1 und 2 tätig werden.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40130736","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
