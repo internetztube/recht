@@ -756,17 +756,6 @@ bleiben außer Betracht. Liegen die Voraussetzungen der Z 1 für einen länger a
 (1a) Der Pensionsbeitrag beträgt für Beamte der in der folgenden Tabelle angeführten Geburtsjahrgänge den sich aus der folgenden Tabelle ergebenden Prozentsatz der Bemessungsgrundlage:
 | anstelle des für sie im Jahr 2004 für den Monatsbezug maßgeblichen Beitragssatzes von 12,55% | anstelle des für sie im Jahr 2004 für den Monatsbezug maßgeblichen Beitragssatzes von 11,05% |
 | Der Beitragssatz beträgt für Beamte der Geburtsjahr-gänge | für Bezugsteile bis zur monatlichen Höchstbeitrags-grundlage nach § 45 ASVG | für Bezugsteile über der monatlichen Höchstbeitrags-grundlage nach § 45 ASVG | für Bezugsteile bis zur monatlichen Höchstbeitrags-grundlage nach § 45 ASVG | für Bezugsteile über der monatlichen Höchstbeitrags-grundlage nach § 45 ASVG |
-| ab 1986 | - | - | 10,25% | 0,00% |
-| 1985 | - | - | 10,25% | 0,00% |
-| 1984 | - | - | 10,25% | 0,00% |
-| 1983 | - | - | 10,32% | 0,98% |
-| 1982 | - | - | 10,34% | 1,23% |
-| 1981 | - | - | 10,36% | 1,47% |
-| 1980 | - | - | 10,37% | 1,72% |
-| 1979 | - | - | 10,39% | 1,96% |
-| 1978 | - | - | 10,41% | 2,21% |
-| 1977 | - | - | 10,43% | 2,46% |
-| 1976 | - | - | 10,45% | 2,70% |
 | 1975 | - | - | 10,68% | 5,90% |
 | 1974 | - | - | 10,69% | 6,12% |
 | 1973 | - | - | 10,71% | 6,35% |
@@ -796,13 +785,13 @@ die der besoldungsrechtlichen Stellung des Beamten entsprechen, sowie aus
 - 2. den dem Beamten gebührenden anspruchsbegründenden Nebengebühren im Sinne des § 59 Abs. 1 des Pensionsgesetzes 1965.
 (2a) Den Pensionsbeitrag in der im Abs. 1a angeführten Höhe hat der Beamte auch von den Teilen der Sonderzahlung zu entrichten, die den unter Abs. 2 Z 1 genannten Geldleistungen entsprechen. Beträgt die Sonderzahlung höchstens die Hälfte der jeweiligen monatlichen Höchstbeitragsgrundlage nach § 45 ASVG, so gilt für die gesamte Sonderzahlung der für Bezugsteile bis zur monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz. Ist die Sonderzahlung höher als die halbe monatliche Höchstbeitragsgrundlage nach § 45 ASVG, so gilt für den Teil der Sonderzahlung bis zur Hälfte der monatlichen Höchstbeitragsgrundlage der für Bezugsteile bis zur monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz, für den Rest der Sonderzahlung der für Bezugsteile über der monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz.
 (3) Für Zeiträume, in denen
-- 1. die Wochendienstzeit des Beamten nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist oder
+- 1. die Wochendienstzeit des Beamten nach den §§ 50a, 50b oder 50e BDG 1979 herabgesetzt ist oder
 - 2. der Beamte eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt,
 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12e Abs. 1 und 4 ergibt.
-(3a) Für Zeiträume, in denen der Beamte eine Herabsetzung der regelmäßigen Wochendienstzeit nach § 78d Abs. 1 Z 2 BDG 1979 in Anspruch nimmt, umfasst die Bemessungsgrundlage die in Abs. 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12e Abs. 1 ergibt.
+(3a) Für Zeiträume, in denen der Beamte eine Herabsetzung der regelmäßigen Wochendienstzeit nach § 78d Abs. 1 Z 2 BDG 1979 in Anspruch nimmt, umfasst die Bemessungsgrundlage die in Abs. 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12e Abs. 2 ergibt.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 165/2005)
 (5) Für die Zeiträume, in denen die Lehrverpflichtung eines Lehrers gemäß § 8 Abs. 2 Z 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, gemäß § 44 Abs. 1 Z 1 des Landeslehrer-Dienstrechtsgesetzes 1984 oder gemäß § 44 Abs. 1 Z 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985 ermäßigt ist, umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in der Höhe, wie sie sich aus § 12e Abs. 2 ergibt.
-(6) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte eine Dienstfreistellung für Gemeindemandatare nach § 78a BDG 1979 unter anteiliger Kürzung seiner Bezüge nach § 12e Abs. 1 in Anspruch genommen hat, hat der Beamte einen Pensionsbeitrag auch von den entfallenden Bezügen zu leisten. Dieser Pensionsbeitrag ist auf der Grundlage der Dienstbezüge im Sinne des § 12e Abs. 2 zu bemessen, die dem Ausmaß der Dienstfreistellung entsprechen und von denen der Beamte einen Pensionsbeitrag nach Abs. 2 zu leisten hätte.
+(6) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte eine Dienstfreistellung für Gemeindemandatare nach § 78a BDG 1979 unter anteiliger Kürzung seiner Bezüge nach § 12e Abs. 1 in Anspruch genommen hat, hat der Beamte einen Pensionsbeitrag auch von den entfallenden Bezügen zu leisten. Dieser Pensionsbeitrag ist auf der Grundlage der Dienstbezüge im Sinne des § 12d Abs. 4 zu bemessen, die dem Ausmaß der Dienstfreistellung entsprechen und von denen der Beamte einen Pensionsbeitrag nach Abs. 2 zu leisten hätte.
 (6a) Der Beamte, der die Außerdienststellung nach § 78b BDG 1979 in Anspruch genommen hat, hat Pensionsbeiträge auch von den durch die Außerdienststellung entfallenden Bezügen zu entrichten.
 (7) Der nach § 17 Abs. 1 BDG 1979 freigestellte oder nach § 17 Abs. 3 oder 4 letzter Satz oder § 19 BDG 1979 außer Dienst gestellte Beamte hat Pensionsbeiträge auch von den durch die Freistellung oder Außerdienststellung entfallenden Bezügen zu entrichten. Von Geldleistungen für zeit- und mengenmäßige Mehrleistungen ist ein Pensionsbeitrag nur zu entrichten, soweit sie während der Zeit einer Dienstfreistellung tatsächlich gebührten.
 (8) Der Beamte, dessen Bezüge nach § 12d Abs. 1 letzter Satz gekürzt sind, hat Pensionsbeiträge auch von den durch die Kürzung entfallenden Bezügen zu leisten.
@@ -1356,7 +1345,7 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 (3) Auf die Vergütung nach Abs. 1 ist § 15 Abs. 1 letzter Satz und Abs. 5 anzuwenden.
 (4) Anfall, Änderung und Einustellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (5) Die Vergütung gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 4 für den Zeitraum wirksam, für den die Maßnahme nach Z 1 oder 2 gilt.
 
@@ -3676,7 +3665,7 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. D
 (3) Allfällige Fahrpreisänderungen der Verkehrsunternehmen nach dem 31. Dezember 2007 bleiben auf die Höhe des Fahrtkostenzuschusses nach Abs. 2 ohne Auswirkung. Treten sonst Tatsachen ein, die für die Änderung der Höhe oder den Wegfall des Fahrtkostenzuschusses gemäß § 20b in der bis zum 31. Dezember 2007 geltenden Fassung von Bedeutung gewesen wären, endet der Anspruch auf diesen Fahrtkostenzuschuss mit Ablauf des Tages, an dem diese Tatsachen eingetreten sind. Der Beamte hat solche Tatsachen binnen einem Monat nach deren Eintreten seiner Dienstbehörde zu melden.
 (4) § 20b Abs. 4 bis 6 ist anzuwenden.
 (5) Erfüllt der Beamte die Anspruchsvoraussetzungen sowohl des Abs. 1 als auch des § 20b und ist sein nach Abs. 2 festgesetzter Fahrtkostenzuschuss geringer als der sich nach § 20b Abs. 2 ergebende, ist auf ihn abweichend von Abs. 1, jedoch frühestens ab 1. Jänner 2009, § 20b anzuwenden. Ein späteres Wiederaufleben des Anspruchs auf Fahrtkostenzuschuss nach den Abs. 1 bis 4 ist ausgeschlossen.
-(Anm.: Abs. 6 tritt mit 1.1.2014 in Kraft.)
+(6) Abweichend von § 20b Abs. 1 gebührt der Fahrtkostenzuschuss in jenen Fällen, in denen eine Aufrollung gemäß § 124b Z 242 letzter Satz EStG 1988 in Verbindung mit § 77 Abs. 3 EStG 1988 erfolgt ist, ab dem Tag, an dem das Pendlerpauschale vom Dienstgeber auf Grund einer Erklärung der Beamtin oder des Beamten berücksichtigt worden ist, frühestens ab dem 1. Jänner 2013.
 (7) Abweichend von § 20b Abs. 1 gebührt der Fahrtkostenzuschuss ab dem Zeitpunkt der Erfüllung der Voraussetzungen nach § 16 Abs. 1 Z 6 lit. c, d oder e EStG 1988, frühestens ab dem 1. Jänner 2013, sofern die Erklärung der Beamtin oder des Beamten oder der Einkommensteuerbescheid der Beamtin oder des Beamten bis spätestens 31. Dezember des auf das Folgejahr nachfolgenden Jahres beim Arbeitgeber eingelangt ist.
 
 ## § 114
@@ -5314,7 +5303,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 - 1. § 21 Abs. 3 Z 1, § 35 Abs. 6a, § 39 Abs. 6, § 76 Abs. 6a, § 80 Abs. 5, § 93 Abs. 6a, 9 und 10, § 97 Abs. 6, § 105 Abs. 10 und § 131 Abs. 3 mit 1. Jänner 1995,
 - 2. § 20b Abs. 3 und § 113 Abs. 8 mit 1. Mai 1995,
 - 3. § 13 Abs. 10 mit 1. Jänner 1996,
-- 4. § 157a samt Überschrift mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
+4. § 157a samt Überschrift mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
 (16) Es treten in Kraft:
 - 1. § 28 Abs. 1, § 36 Abs. 11 Z 2, § 39 Abs. 6 und 7, § 72 Abs. 1, § 80 Abs. 5 und 6, § 85 Abs. 1, § 89 Abs. 1 und § 97 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1996,
   - 2. a) § 30 Abs. 1 in der Fassung des Art. II Z 2,
@@ -5543,7 +5532,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 2. § 8 Abs. 3, § 12f Abs. 1 Z 2, § 15a Abs. 1 Z 2, § 20c Abs. 6, § 22 Abs. 3 Z 2, § 26 Abs. 3 Z 4, § 40b Abs. 5 Z 2, § 40c Abs. 4 Z 2 und 3, § 53b Abs. 4 Z 2 und 3, § 61 Abs. 12, § 83 Abs. 2 Z 2, § 112 Abs. 4 Z 2 und 3 und § 113h samt Überschrift mit 1. Juli 2005,
 - 3. § 22a samt Überschrift mit 1. Jänner 2006. Der Wirksamkeitsbeginn der Einbeziehung der Beamten in die Pensionskassenvorsorge ist im Kollektivvertrag nach § 22a zu vereinbaren;
 - 4. § 20b Abs. 10 mit 1. Jänner 2007.
-(50) § 113h samt Überschrift tritt mit Ablauf des 30. Juni 2012 außer Kraft.
+(50) § 113h samt Überschrift tritt mit Ablauf des 30. Juni 2012 außer Kraft und ist auf bis zu diesem Zeitpunkt getroffene diesbezügliche Maßnahmen weiterhin anzuwenden.
 (51) In der Fassung des Bundesgesetzes BGBl. I Nr. 165/2005 treten in Kraft:
 - 1. § 113h Abs. 1 und 5 mit 1. Juli 2005,
 - 2. § 62 samt Überschrift in der Fassung des Artikels 2 Z 13 sowie der Entfall des § 62a mit 1. Oktober 2005,
