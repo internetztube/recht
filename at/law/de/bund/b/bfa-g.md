@@ -29,6 +29,15 @@ language_status: "official"
 (5) Der Direktor des Bundesamtes kann Bedienstete zur Ausübung von gemäß §§ 38 Abs. 1 Z 3 bis 5 und Abs. 2, 39 Abs. 1 und 44 BFA-Verfahrensgesetzes (BFA-VG), BGBl. I Nr. 87/2012 vorgesehener Befehls- und Zwangsgewalt ermächtigen, sofern diese dafür geeignet und besonders geschult sind. Für diese Organe gilt die Verordnung des Bundesministers für Inneres, mit der Richtlinien für das Einschreiten der Organe des öffentlichen Sicherheitsdienstes erlassen werden – RLV, BGBl. Nr. 266/1993.
 (6) Die Organe des öffentlichen Sicherheitsdienstes haben das Bundesamt bei der Erfüllung seiner Aufgaben, insbesondere in der Erstaufnahmestelle im Zulassungsverfahren, zu unterstützen.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40148935","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+
+**Verwendung von Landesbediensteten und Bediensteten der Gemeinde Wien**
+§ 2a. (1) Bedienstete der Länder und Bedienstete der Gemeinde Wien können für die Erfüllung von Aufgaben des Bundesamtes nach Maßgabe der Abs. 2 bis 4 durch Zuweisung zum Bund zur Dienstleistung im Bundesamt herangezogen werden.
+(2) Die Zuweisung gemäß Abs. 1 bedarf einer vertraglichen Vereinbarung zwischen dem Bund und dem jeweiligen Bundesland oder der Gemeinde Wien, die insbesondere Bestimmungen hinsichtlich der Grundsätze der Personalüberlassung, der Kostentragung und der aus dieser Zuweisung resultierenden Haftungsbedingungen sowie der Beendigung der Zuweisung zu enthalten hat.
+(3) Die Fachaufsicht über die Bediensteten kommt den nach den Organisationsbestimmungen zuständigen vorgesetzten Organen des Bundes zu.
+(4) Die zugewiesenen Bediensteten der Länder und der Gemeinde Wien bleiben hinsichtlich ihrer dienst- und besoldungsrechtlichen Stellung jeweils Bedienstete des zuweisenden Bundeslandes oder der zuweisenden Gemeinde Wien. Die Diensthoheit der Länder (Art. 21 Abs. 3 B-VG) oder der Gemeinde Wien über die dem Bund zugewiesenen Bediensteten bleibt unberührt.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40141908","since":"2014-01-01"} -->
 
@@ -84,3 +93,17 @@ unentgeltlich zur Verfügung. Andere Behörden oder Personen haben für die Ausk
 
 **Sprachliche Gleichbehandlung**
 § 7. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40148934","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+
+**Inkrafttreten**
+§ 8. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
+(2) § 2a samt Überschrift, § 9 samt Überschrift und das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft.
+(3) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würde.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40148936","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+
+**Übergangsbestimmungen**
+§ 9. Das Bundesamt für Fremdenwesen und Asyl übernimmt als Rechtsnachfolger die Funktion als Auftraggeber gemäß § 4 Z 4 Datenschutzgesetz 2000 für alle Datenanwendungen des Bundesasylamtes. Alle registrierten Datenanwendungen werden unter der Registernummer des Bundesasylamtes weitergeführt. Neumeldungen der bereits registrierten Datenanwendungen des Rechtsvorgängers an die Datenschutzbehörde sind nicht erforderlich. Die sich aus der Rechtsnachfolge ergebenden notwendigen Berichtigungen im Datenverarbeitungsregister sind von der Datenschutzbehörde vorzunehmen.
