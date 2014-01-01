@@ -13,10 +13,10 @@ language_status: "official"
 # Bundes-Kommissionsgebührenverordnung 2007
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40091230","since":"2007-11-01"} -->
+<!-- {"label":"§ 1","id":"NOR40158713","since":"2014-01-01","amended_by":"BGBl. II Nr. 403/2013"} -->
 
 **Ausmaß der Kommissionsgebühren**
-§ 1. Die Kommissionsgebühren, die gemäß den §§ 76 und 77 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, von den Beteiligten für die von Bundesbehörden außerhalb des Amtes vorgenommenen Amtshandlungen (mündliche Verhandlung oder Augenschein) zu entrichten sind, werden in Pauschalbeträgen nach den Ansätzen des Tarifes in der Anlage zu dieser Verordnung festgesetzt.
+§ 1. Die Kommissionsgebühren, die gemäß den §§ 76 und 77 AVG von den Beteiligten für die von Bundesbehörden außerhalb des Amtes vorgenommenen Amtshandlungen (mündliche Verhandlung oder Augenschein) zu entrichten sind, werden in Pauschalbeträgen nach den Ansätzen des Tarifes in der Anlage zu dieser Verordnung festgesetzt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40091231","since":"2007-11-01"} -->
@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Trifft die Verpflichtung zur Tragung der Kommissionsgebühren mehrere Beteiligte, so ist der gemäß § 1 zu entrichtende Betrag auf die einzelnen Beteiligten angemessen zu verteilen. Jeder Beteiligte haftet in einem solchen Fall nur für den ihm auferlegten Teil der Gebühren.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40091233","since":"2007-11-01"} -->
+<!-- {"label":"§ 4","id":"NOR40158714","since":"2014-01-01","amended_by":"BGBl. II Nr. 403/2013"} -->
 
 **Vorschreibung und Entrichtung der Kommissionsgebühren**
 § 4. (1) Ergeht im Zusammenhang mit der Amtshandlung ein Bescheid gemäß § 56 oder § 57 AVG, so ist die Vorschreibung der Kommissionsgebühren in dessen Spruch aufzunehmen.
@@ -39,8 +39,7 @@ language_status: "official"
 - 1. im Zusammenhang mit der Amtshandlung kein Bescheid ergangen ist,
 - 2. die Vorschreibung der Kommissionsgebühren in den Spruch des im Zusammenhang mit der Amtshandlung ergangenen Bescheides nicht aufgenommen wurde oder
 - 3. die Amtshandlung von einer gemäß § 55 AVG ersuchten oder beauftragten Bundesbehörde vorgenommen wurde.
-Wird gegen einen solchen Bescheid Vorstellung erhoben und darauf ein neuer Bescheid gemäß § 56 AVG erlassen, so richtet sich der Instanzenzug nach den für die betreffende Angelegenheit geltenden Vorschriften.
-(3) Auf die Entrichtung der Kommissionsgebühren ist § 6 der Bundesverwaltungsabgabenverordnung 1983 (BVwAbgV), BGBl. Nr. 24, in der jeweils geltenden Fassung sinngemäß anzuwenden.
+(3) Auf die Entrichtung der Kommissionsgebühren ist § 6 der Bundesverwaltungsabgabenverordnung 1983 – BVwAbgV, BGBl. Nr. 24/1983, in der jeweils geltenden Fassung sinngemäß anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40091234","since":"2007-11-01"} -->
@@ -49,7 +48,7 @@ Wird gegen einen solchen Bescheid Vorstellung erhoben und darauf ein neuer Besch
 § 5. Die Kommissionsgebühren bilden eine Einnahme des Bundes.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40158715","since":"2013-12-04","amended_by":"BGBl. II Nr. 403/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40158717","since":"2014-01-01","amended_by":"BGBl. II Nr. 403/2013"} -->
 
 **In-Kraft-Treten**
 § 6. (1) Diese Verordnung tritt mit Ablauf des Monats ihrer Kundmachung in Kraft.
@@ -58,22 +57,18 @@ Wird gegen einen solchen Bescheid Vorstellung erhoben und darauf ein neuer Besch
 - 2. die Anlage in der Fassung der Z 8 mit Ablauf des 31. Juli 2014.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40091236","since":"2007-11-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40158716","since":"2014-01-01","amended_by":"BGBl. II Nr. 403/2013"} -->
 
-Anlage
-Tarif
-Behörde Pauschalbetrag für jede
-angefangene halbe Stunde
-und für jedes teilnehmende
-Amtsorgan in Euro
-____________________________________________________________________
-Bundesministerium 13,80
-Landesschulrat 9,40
-Bezirksschulrat 5,40
-Militärkommando 9,40
-Postbüro 9,40
-Fernmeldebüro 9,40
-Büro für Funkanlagen und
-Telekommunikationsendeinrichtungen 9,40
-Sicherheitsdirektion 10,90
-Bundespolizeidirektion 8,70
+**Anlage**
+**Tarif**
+| Behörde | Pauschalbetrag für jede angefangene halbe Stunde und für jedes teilnehmende Amtsorgan in Euro |
+| Bundesministerium | 13,80 |
+| Landesschulrat | 9,40 |
+| Bezirksschulrat | 5,40 |
+| Militärkommando | 9,40 |
+| Postbüro | 9,40 |
+| Fernmeldebüro | 9,40 |
+| Büro für Funkanlagen und Telekommunikationsendeinrichtungen | 9,40 |
+| Landespolizeidirektion |
+| soweit diese im Gebiet einer Gemeinde, für das sie zugleich Sicherheitsbehörde erster Instanz ist, in erster Instanz sachlich zuständig ist | 8,70 |
+| im Übrigen | 10,90 |
