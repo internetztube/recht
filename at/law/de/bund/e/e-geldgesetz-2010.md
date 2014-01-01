@@ -13,7 +13,7 @@ language_status: "official"
 # E-Geldgesetz 2010
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40123740","since":"2011-04-30"} -->
+<!-- {"label":"§ 1","id":"NOR40155615","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **1. Hauptstück**
 **Anwendungsbereich und Begriffsbestimmungen**
@@ -29,7 +29,7 @@ language_status: "official"
 (3) Auf den Inhalt der in diesem Bundesgesetz verwendeten Begriffe sind, soweit in diesem Bundesgesetz nicht ausdrücklich anderes festgelegt wird, die Begriffsbestimmungen des ZaDiG anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40135004","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40155616","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Ausnahmen**
 § 2. (1) Dieses Bundesgesetz ist auf die Europäische Zentralbank und Zentralbanken anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes, wenn sie in ihrer Eigenschaft als Währungsbehörde oder sonst als Behörde handeln, und auf die Oesterreichische Nationalbank, wenn sie in ihrer Eigenschaft als Währungsbehörde oder im Rahmen der ihr durch dieses Bundesgesetz, das BWG, das Nationalbankgesetz 1984 – NBG, BGBl. Nr. 50/1984, das Devisengesetz 2004, BGBl. I Nr. 123/2003, das Finalitätsgesetz, BGBl. I Nr. 123/1999, das Scheidemünzengesetz 1988, BGBl. Nr. 597/1988, das Sanktionengesetz, BGBl. I Nr. 36/2010, das ZaDiG oder das Finanzmarktaufsichtsbehördengesetz – FMABG, BGBl. I Nr. 97/2001, übertragenen Aufgaben handelt, nicht anzuwenden.
@@ -142,7 +142,7 @@ zufrieden stellend sein müssen;
 (2) Das E-Geld-Institut hat der FMA im Voraus jede wesentliche Änderung der zur Sicherung der Kundengelder getroffenen Maßnahmen, die für ausgegebenes E-Geld entgegengenommen worden sind, wie insbesondere die Änderung der Methode der Sicherung (§ 17 Abs. 1 Z 1 oder 2 ZaDiG), die Änderung des Kreditinstitutes, bei dem die Beträge hinterlegt werden oder das die Beträge garantiert (§ 17 Abs. 1 ZaDiG) oder der Versicherung (§ 17 Abs. 1 Z 2 ZaDiG) anzuzeigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40123747","since":"2011-04-30"} -->
+<!-- {"label":"§ 8","id":"NOR40155617","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Qualifizierte Beteiligungen an E-Geld-Instituten**
 § 8. (1) Jeder, der beabsichtigt, eine qualifizierte Beteiligung im Sinne von § 2 Z 3 BWG an einem E-Geld-Institut direkt oder indirekt zu erwerben oder aufzugeben oder eine solche qualifizierte Beteiligung direkt oder indirekt zu erhöhen oder zu verringern, mit der Folge, dass sein Anteil an den Stimmrechten oder am Kapital 20 vH, 30 vH oder 50 vH erreichen, überschreiten oder unterschreiten würde oder dass das E-Geld-Institut zu seinem Tochterunternehmen würde oder nicht mehr sein Tochterunternehmen wäre, hat diese Absicht der FMA vor dem Erwerb, der Aufgabe, der Erhöhung oder der Verringerung unter Angabe des Umfanges der geplanten Beteiligung zusammen mit den Informationen gemäß § 20b Abs. 3 BWG anzuzeigen. Die Anzeigepflicht gilt auch für gemeinsam handelnde Personen, die zusammen eine qualifizierte Beteiligung erwerben oder erreichen würden. Die Anzeige kann durch alle gemeinsam, mehrere oder jeden der gemeinsam handelnden Personen einzeln vorgenommen werden. Die FMA hat dabei das Verfahren gemäß §§ 20a und 20b BWG anzuwenden und hat zu diesem Zweck die gemäß § 20b Abs. 3 BWG zu erlassende Verordnung im Hinblick auf E-Geld-Institute zu ergänzen.
@@ -151,7 +151,7 @@ zufrieden stellend sein müssen;
 (4) Im Falle einer Rechtsformänderung, Verschmelzung oder Spaltung ist das Verfahren gemäß § 21 Abs. 1a bis 3 BWG sowie die §§ 3 bis 5 dieses Bundesgesetzes anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40123748","since":"2011-04-30"} -->
+<!-- {"label":"§ 9","id":"NOR40155618","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **2. Abschnitt**
 **Niederlassungs- und Dienstleistungsfreiheit**
@@ -166,7 +166,7 @@ zufrieden stellend sein müssen;
 § 10. Jedes E-Geld-Institut gemäß § 3 Abs. 2, das im Hoheitsgebiet eines anderen Mitgliedstaates eine Zweigstelle errichten möchte oder im Rahmen der Dienstleistungsfreiheit E-Geld-Dienste oder Zahlungsdienste erbringen möchte, hat dies zuvor der FMA schriftlich anzuzeigen. Dabei findet das Verfahren gemäß §§ 13 und 14 Abs. 5 und 6 ZaDiG Anwendung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40123750","since":"2011-04-30"} -->
+<!-- {"label":"§ 11","id":"NOR40155619","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **3. Abschnitt**
 **Sonstige Anforderungen und Ordnungsvorschriften für den aufrechten Betrieb**
@@ -205,7 +205,7 @@ gemäß § 17 Abs. 1, 2 und 4 ZaDiG zu sichern. § 17 Abs. 3 ZaDiG betreffend de
 - 3. die Offenbarung des Geheimnisses ist zur Klärung von Rechtsangelegenheiten aus dem Verhältnis zwischen E-Geld-Institut und seinem Kunden erforderlich.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40123753","since":"2011-04-30"} -->
+<!-- {"label":"§ 14","id":"NOR40155620","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Rechnungslegung und Abschlussprüfung**
 § 14. (1) E-Geld-Institute, die Finanzinstitute im Sinne von Art. 4 Nummer 5 der Richtlinie 2006/48/EG sind, haben die §§ 43, 45 bis 59a, 64 und 65 Abs. 2 BWG anzuwenden. Alle übrigen E-Geld-Institute haben nur die Bestimmungen des Dritten Buches des Unternehmensgesetzbuches (UGB), dRGBl. 1897, S. 219 sowie jene Bestimmungen, die für ihre Rechtsform gelten, anzuwenden. Sämtliche E-Geld-Institute haben im Anhang die Eigenmittel, die Eigenmittelerfordernisse und die Einhaltung der Eigenmittelanforderungen offen zu legen. Hinsichtlich der Veröffentlichung ist § 65 Abs. 1 BWG mit der Maßgabe anzuwenden, dass anstelle des Verweises auf § 63 Abs. 5 BWG der Verweis auf § 14 Abs. 3 dieses Bundesgesetzes tritt.
@@ -280,7 +280,7 @@ Solche Entgelte sind überdies nur zulässig, wenn sie vorher wirksam gemäß Ab
 § 21. Über das Vermögen eines E-Geld-Institutes kann ein Sanierungsverfahren nicht eröffnet werden. Im Konkurs eines E-Geld-Institutes findet ein Sanierungsplanantrag nicht statt. Auf das Geschäftsaufsichts- und Konkursverfahren eines E-Geld-Institutes sind die §§ 49 bis 58 ZaDiG anzuwenden. Das Gericht hat im Wege der FMA, wenn es über eine inländische Zweigstelle eines ausländischen E-Geld-Institutes die Geschäftsaufsicht verhängt hat, die zuständigen Behörden allfälliger anderer Mitgliedstaaten, in denen solche Zweigstellen E-Geldgeschäfte betreiben, von seiner Entscheidung auf Anordnung der Geschäftsaufsicht sowie den konkreten Wirkungen der Geschäftsaufsicht unverzüglich in Kenntnis zu setzen. Um Doppelentscheidungen zu vermeiden, sind vor der Entscheidung die zuständigen Behörden in den anderen Mitgliedstaaten von der beabsichtigten Entscheidung zu unterrichten und ist nach Möglichkeit das Vorgehen abzustimmen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40123761","since":"2011-04-30"} -->
+<!-- {"label":"§ 22","id":"NOR40155621","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **2. Abschnitt**
 **Aufsicht**
@@ -421,10 +421,10 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 (13) Eine Verwaltungsübertretung nach den Abs. 1 bis 11 wird nur dann verwirklicht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40123769","since":"2011-04-30"} -->
+<!-- {"label":"§ 30","id":"NOR40149094","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 30. (1) Für die Verhängung von Verwaltungsstrafen gemäß §§ 28 und 29 ist in erster Instanz die FMA zuständig.
-(2) Bei Verwaltungsübertretungen gemäß den §§ 28 bis 29 gilt anstelle der Verjährungsfrist des § 31 Abs. 2 VStG von sechs Monaten eine Verjährungsfrist von 18 Monaten.
+(2) Bei Verwaltungsübertretungen gemäß den §§ 28 bis 29 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
 (3) Bei der Ermittlung in Verwaltungsstrafverfahren gemäß § 28 und gemäß § 29 Abs. 1 bis 11 kommen der FMA alle Kompetenzen gemäß § 25 Abs. 2 zu.
 (4) Die FMA hat E-Geld-Inhaber, die eine Beschwerde gegen einen Verstoß eines E-Geld-Institutes gegen § 12 oder eines E-Geld-Emittenten gegen das 3. Hauptstück zur Anzeige bringen, auf die Möglichkeit einer Beschwerde bei der außergerichtlichen FIN-NET Schlichtungsstelle (§ 3 Z 9 ZaDiG) unter Angabe von deren Sitz und Adresse zu verweisen.
 
@@ -481,7 +481,7 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 § 36. E-Geld-Institute, die vor dem 30. April 2011 Tätigkeiten im Einklang mit dem Recht ihres Herkunftmitgliedstaates zur Umsetzung der Richtlinie 2000/46/EG in ihrem Herkunftsmitgliedstaat oder im Einklang mit dem E-Geldgesetz, BGBl. I Nr. 45/2002 in Österreich aufgenommen haben, dürfen diese Tätigkeiten in Österreich im Einklang mit dem E-Geldgesetz, BGBl. I Nr. 45/2002 oder mit den Bestimmungen der Richtlinie 2000/46/EG über die gegenseitige Anerkennung bis längstens 30. Oktober 2011 fortsetzen, ohne dass sie eine Konzession gemäß § 3 beantragen müssen; das 3. Hauptstück dieses Bundesgesetzes ist jedoch anzuwenden. Die E-Geld-Institute, die eine Konzession gemäß § 1 E-Geldgesetz, BGBl. I Nr. 45/2002 innehaben, haben der FMA bis längstens 31. Mai 2011 alle sachdienlichen Angaben zur Überprüfung zu übermitteln, ob diese E-Geld-Institute sämtliche Anforderungen des E-Geldgesetzes 2010 erfüllen. Die FMA hat bis längstens 30. Oktober 2011 mittels Bescheid festzustellen, ob diese E-Geld-Institute die Anforderungen erfüllen und sie diesfalls in das E-Geld-Institutsregister aufzunehmen oder entsprechende Maßnahmen vorzuschreiben oder die Konzession zu entziehen und die Ausgabe von E-Geld zu untersagen. E-Geld-Institute mit Sitz in einem anderen Mitgliedstaat dürfen ihre Tätigkeiten nach dem 30. Oktober 2011 fortsetzen, sofern sie dazu auch in ihrem Herkunftmitgliedstaat im Einklang mit der Richtlinie 2009/110/EG berechtigt sind.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40123776","since":"2011-04-30"} -->
+<!-- {"label":"§ 37","id":"NOR40155622","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Verweise und Verordnungen**
 § 37. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
