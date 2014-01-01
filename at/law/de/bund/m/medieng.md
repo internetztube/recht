@@ -299,10 +299,10 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 § 21. Die §§ 9 bis 20 sind nur auf Websites anzuwenden, die einen über die Darstellung des persönlichen Lebensbereiches oder die Präsentation des Medieninhabers hinausgehenden Informationsgehalt aufweisen, der geeignet ist, die öffentliche Meinungsbildung zu beeinflussen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12014320","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"§ 22","id":"NOR40166623","since":"2014-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
 
 **Verbot von Fernseh-, Hörfunk-, Film- und Fotoaufnahmen**
-§ 22. Fernseh- und Hörfunkaufnahmen und übertragungen sowie Film- und Fotoaufnahmen von Verhandlungen der Gerichte und unabhängigen Verwaltungssenate sind unzulässig.
+§ 22. Fernseh- und Hörfunkaufnahmen und -übertragungen sowie Film- und Fotoaufnahmen von Verhandlungen der Gerichte sind unzulässig.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40095084","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
