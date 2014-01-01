@@ -193,7 +193,7 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
 (3) Die Landesgesetzgebung hat vorzusehen, dass Landesaktionspläne zumindest alle fünf Jahre zu überprüfen und zu aktualisieren sind sowie dass für die Erstellung oder Änderung der Landesaktionspläne die Bestimmungen über die Öffentlichkeitsbeteiligung gemäß Art. 2 der Richtlinie 2003/35/EG über die Beteiligung der Öffentlichkeit bei der Ausarbeitung bestimmter umweltbezogener Pläne und Programme und zur Änderung der Richtlinien 85/337/EWG und 96/61/EG des Rates in Bezug auf die Öffentlichkeitsbeteiligung, ABl. Nr. L 156 vom 25.6.2003 S. 17, Anwendung finden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40151924","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40151926","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **4. Abschnitt**
 **Straf-, Schluss- und Übergangsbestimmungen**
@@ -224,8 +224,8 @@ Sie haben den Verfügungsberechtigten auf die Rechtswidrigkeit seines Verhaltens
   - g) der Meldepflicht gemäß § 18 Abs. 4 nicht oder nicht rechtzeitig nachkommt..
 (2) Die Frist für die Verfolgungsverjährung beträgt ein Jahr.
 (3) Der Versuch ist strafbar.
-(4) Das Bundesamt für Ernährungssicherheit hat Parteistellung einschließlich Rechtsmittelbefugnis in Verfahren nach diesem Bundesgesetz, die vor den Bezirksverwaltungsbehörden oder unabhängigen Verwaltungssenaten in den Ländern durchgeführt werden. Die Bescheide sind dem Bundesamt für Ernährungssicherheit zuzustellen. Dem Bundesamt für Ernährungssicherheit steht das Recht auf Erhebung der Beschwerde an den Verwaltungsgerichtshof zu.
-(5) Bescheide der unabhängigen Verwaltungssenaten in den Ländern sind dem Landeshauptmann zuzustellen. Dem Landeshauptmann steht das Recht auf Erhebung der Beschwerde an den Verwaltungsgerichtshof zu.
+(4) Das Bundesamt für Ernährungssicherheit hat Parteistellung einschließlich Rechtsmittelbefugnis in Verfahren nach diesem Bundesgesetz, die vor den Bezirksverwaltungsbehörden oder Verwaltungsgerichten durchgeführt und aufgrund einer Anzeige eines Aufsichtsorgans des Bundes eingeleitet werden. Die Bescheide sind dem Bundesamt für Ernährungssicherheit zuzustellen. Dem Bundesamt für Ernährungssicherheit steht das Recht auf Erhebung der Revision an den Verwaltungsgerichtshof zu.
+(5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist weisungsberechtigte Oberbehörde.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40126819","since":"2011-06-14"} -->
