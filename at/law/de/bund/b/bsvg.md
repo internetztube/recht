@@ -853,7 +853,7 @@ nicht übersteigen.
 § 43. Der Versicherungsträger genießt die persönliche Gebührenfreiheit von den Stempel- und Rechtsgebühren. Inwieweit er körperschaftsteuerpflichtig ist, wird durch das Körperschaftsteuergesetz 1988, BGBl. Nr. 401 bestimmt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40023502","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 44","id":"NOR40151907","since":"2014-01-01"} -->
 
 **Sachliche Abgabenfreiheit**
 § 44. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben und der Bundesverwaltungsabgaben sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1994 – befreit:
@@ -2106,7 +2106,7 @@ für 2015: 2 308,11 €
 für 2016: 2 335,81 €)
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40154187","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 124","id":"NOR40167817","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 124. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
@@ -2210,7 +2210,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (7) Der monatlich gebührende besondere Steigerungsbetrag für nach dem 31. Dezember 1985 gelegene Versicherungszeiten ist die Summe der nach Maßgabe des Abs. 6 berechneten Beträge für die jeweiligen Kalenderjahre, in denen Beiträge zur Höherversicherung geleistet wurden oder als geleistet gelten.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40006181","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+<!-- {"label":"§ 133","id":"NOR40167818","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Anrechnung von Beiträgen zur freiwilligen Versicherung für die Höherversicherung**
 § 133. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 107a oder § 107b handelt.
@@ -3217,6 +3217,15 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 708,74 €)
 **Pension und Maßnahmen der Gesundheitsvorsorge**
 § 163. Der Anspruch auf Pension wird unbeschadet eines allfälligen Ruhens nach § 57a durch die Unterbringung des Erkrankten in einer der im § 161 Abs. 2 genannten Einrichtungen nicht berührt. Familien- und Taggeld nach § 162 werden Pensionisten aus eigener Versicherung (ausgenommen Pensionsberechtigte, die in der Pensionsversicherung pflichtversichert sind oder deren Pension gemäß § 57a ruht) nicht gewährt.
 
+## § 163a
+<!-- {"label":"§ 163a","id":"NOR40146710","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Kompetenzzentrum Begutachtung**
+§ 163a. (1) Für die Erstellung von medizinischen und berufskundlichen Gutachten im Bereich dieses Bundesgesetzes hat der Versicherungsträger gemeinsam mit dem Träger der Pensionsversicherung nach dem GSVG ein „Kompetenzzentrum Begutachtung“ in der Rechtsform einer Gesellschaft mit beschränkter Haftung einzurichten.
+(2) Bei der Erstellung von Gutachten in Angelegenheiten der Versicherungsfälle der Erwerbsunfähigkeit und des Pflegegeldes im Sinne des Bundespflegegeldgesetzes sind die Standards der Fachgesellschaften betreffend die medizinische Begutachtung zu beachten.
+(3) Die Gutachten in Angelegenheiten der beruflichen Rehabilitation sind unter Beachtung der Grundsätze nach den Richtlinien des Hauptverbandes (§ 31 Abs. 5 Z 36 ASVG) zu erstellen.
+(4) Für die Ausbildung von Personen, die zur Erstellung von Gutachten in Angelegenheiten der Versicherungsfälle der Erwerbsunfähigkeit und des Pflegegeldes im Sinne des Bundespflegegeldgesetzes herangezogen werden dürfen, hat der Versicherungsträger – gemeinsam mit den Trägern der Pensionsversicherung nach dem ASVG und dem GSVG und der Versicherungsanstalt öffentlich Bediensteter – im Rahmen eines gemeinnützigen Vereines eine Akademie für ärztliche und pflegerische Begutachtung aufzubauen und zu betreiben.
+
 ## § 164
 <!-- {"label":"§ 164","id":"NOR40120845","since":"2005-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
@@ -3405,7 +3414,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 180. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40071648","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 181","id":"NOR40153351","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
 
 **ABSCHNITT IV**
 **Beziehungen zu den Vertragspartnern**
@@ -3419,7 +3428,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln durch nicht in einem Vertragsverhältnis mit dem Versicherungsträger stehende Ärzte anzuwenden sind.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR40134385","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 182","id":"NOR40167820","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **ABSCHNITT V**
 **Verfahren**
