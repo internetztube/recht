@@ -86,7 +86,7 @@ sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter 
 (5) Die Beschäftigung eines Kindes mit Arbeiten nach Abs. 1 ist nur mit Zustimmung des gesetzlichen Vertreters des Kindes zulässig; dieser darf die Zustimmung nur erteilen, wenn er sich darüber vergewissert hat, daß gegen die Beschäftigung des Kindes weder vom gesundheitlichen noch vom schulischen Standpunkt aus Bedenken bestehen. Die Zustimmung des gesetzlichen Vertreters gilt als erteilt, wenn der das Kind Beschäftigende nach den gegebenen Umständen eindeutig annehmen muß, daß der gesetzliche Vertreter des Kindes über die Beschäftigung unterrichtet wurde und dieser zugestimmt hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40154110","since":"2013-08-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40154128","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Verwendung und Beschäftigung von Kindern bei öffentlichen Schaustellungen**
 § 6. (1) Der Landeshauptmann kann die Verwendung von Kindern bei Musikaufführungen, Theatervorstellungen und sonstigen Aufführungen sowie bei Foto-, Film-, Fernseh- und Tonaufnahmen bewilligen. Die Bewilligung darf nur erteilt werden, wenn
@@ -164,7 +164,7 @@ Die Verwendung von Kindern in Varietes, Kabaretts, Bars, Sexshops, Tanzlokalen, 
 § 11a. Den Schülervertretern (§ 59 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986) und den Mitgliedern der Landes- und Bundesschülervertretung (§§ 6 und 21 des Schülervertretungengesetzes, BGBl. Nr. 284/1990) ist während der Unterrichtszeit die zur Erfüllung ihrer gesetzlichen Obliegenheiten, darüber hinaus die für die in die Arbeitszeit fallende Teilnahme an Landes- und Bundesschülervertretungssitzungen erforderliche Freizeit unter Fortzahlung des Entgelts zu gewähren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12113239","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+<!-- {"label":"§ 12","id":"NOR40149475","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 § 12. (1) Werden Jugendliche zu Vor- und Abschlußarbeiten herangezogen, so ist die auf diese Arbeiten entfallende Zeit grundsätzlich durch frühere Beendigung, beziehungsweise späteren Beginn der eigentlichen Betriebsarbeit entsprechend auszugleichen; der Ausgleich ist tunlichst in der gleichen, spätestens jedoch in der folgenden Kalenderwoche durchzuführen.
 (2) Wenn zwingende betriebliche Gründe es erfordern, darf zwecks Durchführung von Vor- und Abschlußarbeiten die nach § 11 zulässige Dauer der Arbeitszeit für Jugendliche über 16 Jahre um eine halbe Stunde täglich in folgenden Fällen ausgedehnt werden:
@@ -172,7 +172,7 @@ Die Verwendung von Kindern in Varietes, Kabaretts, Bars, Sexshops, Tanzlokalen, 
 - 2. bei Arbeiten, von denen die Wiederaufnahme oder Aufrechterhaltung des vollen Betriebes arbeitstechnisch abhängt;
 - 3. bei Arbeiten zur abschließenden Kundenbedienung einschließlich der damit zusammenhängenden notwendigen Aufräumungsarbeiten.
 (3) Die Dauer der Mehrarbeitsleistungen nach Abs. 2 darf insgesamt drei Stunden in der Woche nicht überschreiten. Die sich aus Abs. 2 und § 11 ergebende tägliche Arbeitszeit darf keinesfalls neuneinhalb Stunden überschreiten.
-(4) Das Arbeitsinspektorat bestimmt in Zweifelsfällen, welche Arbeiten als Vor- und Abschlußarbeiten gelten und ob die Voraussetzungen des Abs. 2 vorliegen. Der Berufung gegen den Bescheid des Arbeitsinspektorates kommt keine aufschiebende Wirkung zu.
+(4) Das Arbeitsinspektorat bestimmt in Zweifelsfällen, welche Arbeiten als Vor- und Abschlußarbeiten gelten und ob die Voraussetzungen des Abs. 2 vorliegen. Der Beschwerde gegen den Bescheid des Arbeitsinspektorates kommt keine aufschiebende Wirkung zu.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12113241","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
