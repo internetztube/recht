@@ -368,7 +368,7 @@ language_status: "official"
 (12) Eine Verlängerung der Programmakkreditierung ist nicht möglich. Die Verlängerung der Akkreditierung der Studien erfolgt im Rahmen der Verlängerung der institutionellen Akkreditierung gemäß Abs. 8.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40130547","since":"2012-03-01"} -->
+<!-- {"label":"§ 25","id":"NOR40150658","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Zuständigkeit und Verfahren zur Akkreditierung**
 § 25. (1) Über einen Antrag auf Akkreditierung und auf Verlängerung der Akkreditierung hat das Board als die für die Akkreditierung zuständige Behörde zu entscheiden.
@@ -377,7 +377,7 @@ language_status: "official"
 - 2. Alle Unterlagen, die dem Nachweis der Erfüllung der gesetzlich festgelegten Akkreditierungsvoraussetzungen dienen.
 (3) Die Akkreditierung, ihre Verlängerung, ihr Widerruf und ihr Erlöschen haben durch Bescheid zu erfolgen. Die Mitglieder des Boards sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Die Entscheidung des Boards bedarf vor Bescheiderlassung der Genehmigung der zuständigen Bundesministerin oder des zuständigen Bundesministers. Die Genehmigung ist zu versagen, wenn die Entscheidung gegen Bestimmungen dieses Bundesgesetzes verstößt oder im Widerspruch zu nationalen bildungspolitischen Interessen steht.
 (4) Der Akkreditierungsbescheid ist bei Änderung der im Bescheid enthaltenen Inhalte auf Antrag oder von Amts wegen zu ergänzen oder abzuändern.
-(5) Gegen die Bescheide ist ein ordentliches Rechtsmittel nicht zulässig.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 79/2013)
 (6) Auf das Verfahren zur Akkreditierung, ihrer Verlängerung, ihrem Widerruf und zur Feststellung ihres Erlöschens sind das AVG und das Zustellgesetz, BGBl. Nr. 200/1982 mit folgender Maßgabe anzuwenden:
 - 1. der verfahrenseinleitende Antrag kann nur bis zum Vorliegen der Berichte der Gutachterinnen oder Gutachter abgeändert werden;
 - 2. die Entscheidungsfrist beträgt neun Monate.
@@ -436,13 +436,13 @@ language_status: "official"
 (2) Das Board ist weiters verpflichtet, auf Verlangen der oder des für Angelegenheiten des Gesundheitswesens zuständigen Bundesministerin oder Bundesministers sich an den akkreditierten Bildungseinrichtungen jederzeit über sämtliche Angelegenheiten zu informieren, welche die Überprüfung des Vorliegens der Voraussetzungen für die Akkreditierung aus gesundheitsrechtlicher Sicht ermöglichen. Abs. 1 2. Satz ist mit der Maßgabe anzuwenden, dass zwei von der oder von dem für Angelegenheiten des Gesundheitswesens zuständigen Bundesministerin oder Bundesministers nominierte Sachverständige beizuziehen sind. Entsprechend dem Ergebnis der Information ist gegebenenfalls ein Verfahren gemäß § 26 Abs. 2 durchzuführen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40130552","since":"2012-03-01"} -->
+<!-- {"label":"§ 30","id":"NOR40150659","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Aufsicht über die Agentur für Qualitätssicherung und Akkreditierung Austria**
 § 30. (1) Die Agentur für Qualitätssicherung und Akkreditierung Austria unterliegt der Aufsicht durch die zuständige Bundesministerin oder den zuständigen Bundesminister und der Kontrolle durch den Rechnungshof und die Volksanwaltschaft. Die Aufsicht der zuständigen Bundesministerin oder des zuständigen Bundesministers erstreckt sich auf die Einhaltung der Gesetze und Verordnungen sowie auf die Erfüllung der der Agentur für Qualitätssicherung und Akkreditierung Austria obliegenden Aufgaben.
 (2) Die zuständige Bundesministerin oder der zuständige Bundesminister ist berechtigt, sich über alle Angelegenheiten der Agentur für Qualitätssicherung und Akkreditierung Austria zu informieren. Die Agentur für Qualitätssicherung und Akkreditierung Austria ist verpflichtet, Auskünfte über ihre Angelegenheiten zu erteilen, Akten und Unterlagen über die von der zuständigen Bundesministerin oder dem zuständigen Bundesminister bezeichneten Gegenstände vorzulegen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
 (3) Die zuständige Bundesministerin oder der zuständige Bundesminister hat Beschlüsse und Bescheide des Boards aufzuheben oder deren Durchführung zu untersagen, wenn der Beschluss oder Bescheid im Widerspruch zu geltenden Gesetzen oder Verordnungen steht. In diesem Fall ist das Board verpflichtet, den der Rechtsauffassung der zuständigen Bundesministerin oder des zuständigen Bundesministers entsprechenden Rechtszustand unverzüglich herzustellen.
-(4) Im aufsichtsbehördlichen Verfahren hat das Board Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
+(4) Im aufsichtsbehördlichen Verfahren hat das Board Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Bundesverwaltungsgericht Beschwerde zu führen.
 (5) Personenbezogene Daten sind von den Veröffentlichungen gemäß § 28 oder den Informationspflichten gemäß §§ 29 und 30 ausgenommen.
 
 ## § 30a
