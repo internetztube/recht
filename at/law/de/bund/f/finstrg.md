@@ -46,16 +46,17 @@ language_status: "official"
 (3) Monopol im Sinne dieses Artikels ist das Tabakmonopol.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12043034","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40144871","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 3. Die Bestimmungen dieses Hauptstückes sind, soweit sich aus ihnen nicht anderes ergibt, unabhängig davon anzuwenden, ob das Finanzvergehen vom Gericht oder von der Finanzstrafbehörde zu ahnden ist.
+§ 3. (1) Die Bestimmungen dieses Hauptstückes sind, soweit sich aus ihnen nicht anderes ergibt, unabhängig davon anzuwenden, ob das Finanzvergehen vom Gericht oder von der Finanzstrafbehörde zu ahnden ist.
+(2) Wo in diesem Bundesgesetz von Gerichten die Rede ist, sind darunter die ordentlichen Gerichte zu verstehen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12043035","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40144872","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Allgemeine Voraussetzungen der Strafbarkeit.**
 § 4. (1) Eine Strafe wegen eines Finanzvergehens darf nur verhängt werden, wenn die Tat schon zur Zeit ihrer Begehung mit Strafe bedroht war.
-(2) Die Strafe richtet sich nach dem zur Zeit der Tat geltenden Recht, es sei denn, daß das zur Zeit der Entscheidung erster Instanz geltende Recht in seiner Gesamtauswirkung für den Täter günstiger wäre.
+(2) Die Strafe richtet sich nach dem zur Zeit der Tat geltenden Recht, es sei denn, dass das zur Zeit der Entscheidung des Gerichtes erster Instanz oder der Finanzstrafbehörde geltende Recht in seiner Gesamtauswirkung für den Täter günstiger wäre.
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR40088707","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
@@ -116,14 +117,14 @@ language_status: "official"
 (3) Der Versuch und die Beteiligung daran sind nicht strafbar, wenn die Vollendung der Tat nach der Art der Handlung oder des Gegenstands, an dem die Tat begangen wurde, unter keinen Umständen möglich war.
 
 ## Art. 1 § 14
-<!-- {"label":"Art. 1 § 14","id":"NOR40123207","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 14","id":"NOR40144873","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Rücktritt vom Versuch.**
 § 14. (1) Der Täter wird wegen des Versuches oder der Beteiligung daran nicht bestraft, wenn er die Ausführung aufgibt oder, falls mehrere daran beteiligt sind, verhindert oder wenn er den Erfolg abwendet. Ein Rücktritt vom Versuch ist bei Betretung auf frischer Tat ausgeschlossen.
 (2) Straffreiheit tritt nicht ein, wenn zum Zeitpunkt des Rücktritts vom Versuch
 - a) Verfolgungshandlungen (Abs. 3) gesetzt waren und dies dem Täter, einem anderen an der Tat Beteiligten oder einem Hehler bekannt war oder
 - b) anläßlich der Durchführung eines Zollverfahrens bereits eine Erklärung über ein- oder auszuführende Waren abgegeben wurde.
-(3) Verfolgungshandlung ist jede nach außen erkennbare Amtshandlung eines Gerichtes, einer Staatsanwaltschaft, einer Finanzstrafbehörde oder eines im § 89 Abs. 2 genannten Organs, die sich gegen eine bestimmte Person als den eines Finanzvergehens Verdächtigen, Beschuldigten oder Angeklagten richtet, und zwar auch dann, wenn das Gericht, die Staatsanwaltschaft, die Finanzstrafbehörde oder das Organ zu dieser Amtshandlung nicht zuständig war, die Amtshandlung ihr Ziel nicht erreicht oder die Person, gegen die sie gerichtet war, davon keine Kenntnis erlangt hat.
+(3) Verfolgungshandlung ist jede nach außen erkennbare Amtshandlung eines Gerichtes, einer Staatsanwaltschaft, einer Finanzstrafbehörde, des Bundesfinanzgerichtes oder eines im § 89 Abs. 2 genannten Organs, die sich gegen eine bestimmte Person als den eines Finanzvergehens Verdächtigen, Beschuldigten oder Angeklagten richtet, und zwar auch dann, wenn das Gericht, die Staatsanwaltschaft, die Finanzstrafbehörde, das Bundesfinanzgericht oder das Organ zu dieser Amtshandlung nicht zuständig war, die Amtshandlung ihr Ziel nicht erreicht oder die Person, gegen die sie gerichtet war, davon keine Kenntnis erlangt hat.
 
 ## Art. 1 § 15
 <!-- {"label":"Art. 1 § 15","id":"NOR40123208","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
@@ -310,7 +311,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (8) Die Abgabenerhöhung gilt als Nebenanspruch im Sinne des § 3 BAO.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR40143680","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40144875","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Verjährung der Strafbarkeit.**
 § 31. (1) Die Strafbarkeit eines Finanzvergehens erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört. Gehört zum Tatbestand ein Erfolg, so beginnt die Verjährungsfrist erst mit dessen Eintritt zu laufen. Sie beginnt aber nie früher zu laufen als die Verjährungsfrist für die Festsetzung der Abgabe, gegen die sich die Straftat richtet.
@@ -318,7 +319,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (3) Begeht der Täter während der Verjährungsfrist ein vorsätzliches Finanzvergehen, auf das § 25 oder § 191 StPO nicht anzuwenden ist, so tritt die Verjährung nicht ein, bevor auch für diese Tat die Verjährungsfrist abgelaufen ist.
 (4) In die Verjährungsfrist werden nicht eingerechnet:
 - a) die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann;
-- b) die Zeit, während der wegen der Tat gegen den Täter ein Strafverfahren bei der Staatsanwaltschaft, bei Gericht oder bei einer Finanzstrafbehörde geführt wird;
+- b) die Zeit, während der wegen der Tat gegen den Täter ein Strafverfahren bei der Staatsanwaltschaft, bei Gericht, bei einer Finanzstrafbehörde oder beim Bundesfinanzgericht geführt wird;
 - c) die Zeit, während der bezüglich des Finanzstrafverfahrens oder der mit diesem im Zusammenhang stehenden Abgaben- oder Monopolverfahren ein Verfahren beim Verfassungsgerichtshof oder beim Verwaltungsgerichtshof anhängig ist;
 - d) die Probezeit nach § 203 Abs. 1 StPO sowie die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§ 200 Abs. 2 und 3, 201 Abs. 1 und 3 StPO).
 (5) Bei Finanzvergehen, für deren Verfolgung die Finanzstrafbehörde zuständig ist, erlischt die Strafbarkeit jedenfalls, wenn seit dem Beginn der Verjährungsfrist zehn Jahre und gegebenenfalls die in Abs. 4 lit. c genannte Zeit verstrichen sind. Bei Finanzvergehen nach § 49a FinStrG erlischt die Strafbarkeit jedenfalls, wenn dieser Zeitraum ab dem Ende der Anzeigefrist gemäß § 121a Abs. 4 BAO oder der Mitteilungsfrist nach § 109b Abs. 6 EStG 1988 verstrichen ist.
@@ -606,7 +607,7 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 - 4. Die Finanzstrafbehörde kann von der Verfolgung eines Verbandes absehen, wenn in Abwägung der Schwere der Tat, des Gewichts der Pflichtverletzung oder des Sorgfaltsverstoßes, der Folgen der Tat und der zu erwartenden Höhe der Verbandsgeldbuße eine Verfolgung und Sanktionierung verzichtbar erscheint, es sei denn, dass die Verfolgung geboten ist, um der Begehung von Taten im Rahmen der Tätigkeit anderer Verbände entgegenzuwirken oder wegen eines sonstigen besonderen öffentlichen Interesses.
 
 ## Art. 1 § 57
-<!-- {"label":"Art. 1 § 57","id":"NOR40154149","since":"2013-08-01","amended_by":"BGBl. I Nr. 155/2013"} -->
+<!-- {"label":"Art. 1 § 57","id":"NOR40154151","since":"2014-01-01","amended_by":"BGBl. I Nr. 155/2013"} -->
 
 § 57. (1) Finanzvergehen sind von Amts wegen zu verfolgen.
 (2) Die Finanzstrafbehörde und ihre Organe haben ihr Amt unparteilich und unvoreingenommen auszuüben und jeden Anschein der Befangenheit zu vermeiden. Sie haben die zur Belastung und die zur Verteidigung des Beschuldigten dienenden Umstände mit der gleichen Sorgfalt zu ermitteln.
@@ -621,7 +622,7 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 (8) Nach rechtswirksamer Beendigung eines Finanzstrafverfahrens ist die neuerliche Verfolgung desselben Verdächtigen wegen derselben Tat unzulässig. Die Bestimmungen über die Wiederaufnahme des Verfahrens und die Wiedereinsetzung in den vorigen Stand sowie die Fortführung des Verfahrens nach § 170 bleiben hievon unberührt.
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR40146293","since":"2013-01-12","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40146294","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **II. Hauptstück.**
 **Behörden des verwaltungsbehördlichen Finanzstrafverfahrens und organisatorische Bestimmungen zum Beschwerdeverfahren.**
@@ -640,52 +641,46 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 (3) Die Finanzstrafbehörden erster Instanz sind im Rahmen ihrer sachlichen Zuständigkeit auch zur Leistung von Amtshilfe zuständig, wenn die Amtshilfehandlung in ihrem Amtsbereich vorzunehmen ist.
 
 ## Art. 1 § 59
-<!-- {"label":"Art. 1 § 59","id":"NOR12043090","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 59","id":"NOR40144880","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 59. (1) Hat jemand durch dieselbe Tat eine Zuwiderhandlung gegen Abgabenvorschriften und eine Zuwiderhandlung gegen Monopolvorschriften oder eine Abgabenhehlerei und eine Monopolhehlerei begangen, so ist das Strafverfahren gemeinsam bei der nach § 58 für die Verfolgung der Zuwiderhandlung gegen die Abgabenvorschriften oder für die Verfolgung der Abgabenhehlerei zuständigen Finanzstrafbehörde erster Instanz durchzuführen.
-(2) Die Zuständigkeit einer Finanzstrafbehörde erster Instanz zur Durchführung des Finanzstrafverfahrens gegen einen Täter begründet auch ihre Zuständigkeit gegenüber anderen an der Tat Beteiligten sowie gegenüber jenen Personen, welche sich einer Hehlerei mit Beziehung auf das Finanzvergehen schuldig gemacht haben. Zur Durchführung der mündlichen Verhandlung und zur Fällung des Erkenntnisses ist hinsichtlich aller dieser Personen, mit Ausnahme jener, die keinen Einspruch gegen die Strafverfügung erhoben haben, ein Spruchsenat berufen, wenn die Voraussetzungen des § 58 Abs. 2 auch nur hinsichtlich einer dieser Personen zutreffen. Die gemeinsame Oberbehörde kann jedoch, wenn dies zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten dienlich scheint, die getrennte Durchführung des Strafverfahrens gegen eine oder mehrere der oben genannten Personen anordnen und eine Verfügung nach § 60 treffen.
-(3) Eine Finanzstrafbehörde erster Instanz, die von einer strafbaren Tat Kenntnis erlangt, ist im Rahmen der Bestimmungen über die sachliche Zuständigkeit der Finanzstrafbehörden zur Durchführung des Finanzstrafverfahrens zuständig, solange Gefahr im Verzug gegeben ist oder solange nicht ein Umstand hervorgekommen ist, der die ausschließliche Zuständigkeit einer anderen Finanzstrafbehörde erster Instanz begründet.
+§ 59. (1) Hat jemand durch dieselbe Tat eine Zuwiderhandlung gegen Abgabenvorschriften und eine Zuwiderhandlung gegen Monopolvorschriften oder eine Abgabenhehlerei und eine Monopolhehlerei begangen, so ist das Strafverfahren gemeinsam bei der nach § 58 für die Verfolgung der Zuwiderhandlung gegen die Abgabenvorschriften oder für die Verfolgung der Abgabenhehlerei zuständigen Finanzstrafbehörde durchzuführen.
+(2) Die Zuständigkeit einer Finanzstrafbehörde zur Durchführung des Finanzstrafverfahrens gegen einen Täter begründet auch ihre Zuständigkeit gegenüber anderen an der Tat Beteiligten sowie gegenüber jenen Personen, welche sich einer Hehlerei mit Beziehung auf das Finanzvergehen schuldig gemacht haben. Zur Durchführung der mündlichen Verhandlung und zur Fällung des Erkenntnisses ist hinsichtlich aller dieser Personen, mit Ausnahme jener, die keinen Einspruch gegen die Strafverfügung erhoben haben, ein Spruchsenat berufen, wenn die Voraussetzungen des § 58 Abs. 2 auch nur hinsichtlich einer dieser Personen zutreffen. Die gemeinsame Oberbehörde kann jedoch, wenn dies zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten dienlich scheint, die getrennte Durchführung des Strafverfahrens gegen eine oder mehrere der oben genannten Personen anordnen und eine Verfügung nach § 60 treffen.
+(3) Eine Finanzstrafbehörde, die von einer strafbaren Tat Kenntnis erlangt, ist im Rahmen der Bestimmungen über die sachliche Zuständigkeit der Finanzstrafbehörden zur Durchführung des Finanzstrafverfahrens zuständig, solange Gefahr im Verzug gegeben ist oder solange nicht ein Umstand hervorgekommen ist, der die ausschließliche Zuständigkeit einer anderen Finanzstrafbehörde begründet.
 
 ## Art. 1 § 60
-<!-- {"label":"Art. 1 § 60","id":"NOR12043091","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 60","id":"NOR40144881","since":"2014-01-01"} -->
 
 § 60. (1) An Stelle der gemäß § 58 zuständigen Finanzstrafbehörde erster Instanz kann aus Gründen der Zweckmäßigkeit, insbesondere zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten, für die Durchführung des Finanzstrafverfahrens eine andere sachlich zuständige Finanzstrafbehörde bestimmt werden.
 (2) Die Verfügung gemäß Abs. 1 trifft die den beteiligten Finanzstrafbehörden gemeinsame Oberbehörde.
 
 ## Art. 1 § 61
-<!-- {"label":"Art. 1 § 61","id":"NOR12043092","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 61","id":"NOR40144882","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 61. (1) Liegen einem Täter mehrere Taten zur Last oder haben sich an derselben Tat mehrere Personen beteiligt oder stehen die Taten mehrerer Personen sonst in einem engen Zusammenhang und ist in allen diesen Fällen dieselbe Finanzstrafbehörde erster Instanz zur Durchführung des Strafverfahrens zuständig, so hat die Finanzstrafbehörde die Strafverfahren wegen aller Taten zu verbinden.
+§ 61. (1) Liegen einem Täter mehrere Taten zur Last oder haben sich an derselben Tat mehrere Personen beteiligt oder stehen die Taten mehrerer Personen sonst in einem engen Zusammenhang und ist in allen diesen Fällen dieselbe Finanzstrafbehörde zur Durchführung des Strafverfahrens zuständig, so hat die Finanzstrafbehörde die Strafverfahren wegen aller Taten zu verbinden.
 (2) Von einer Verbindung nach Abs. 1 kann abgesehen werden, wenn dies zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten dienlich scheint.
 
 ## Art. 1 § 62
-<!-- {"label":"Art. 1 § 62","id":"NOR40032067","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 62","id":"NOR40144883","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 62. (1) Über Rechtsmittel entscheidet der unabhängige Finanzsenat als Finanzstrafbehörde zweiter Instanz.
-(2) Die Durchführung der mündlichen Verhandlung und die Entscheidung über das Rechtsmittel obliegt einem Berufungssenat als Organ der Finanzstrafbehörde zweiter Instanz,
-- a) wenn das Rechtsmittel sich gegen ein Erkenntnis oder einen sonstigen Bescheid eines Spruchsenates richtet,
-- b) wenn der Beschuldigte oder ein Nebenbeteiligter dies in der Berufung oder in der Beschwerde gegen einen Bescheid gemäß § 149 Abs. 4 begehrt.
-Die Durchführung des Rechtsmittelverfahrens vor der mündlichen Verhandlung obliegt dem Vorsitzenden des Berufungssenates.
-(3) Die Entscheidung über die Beschwerde gegen den Bescheid des Vorsitzenden des Spruchsenates obliegt dem Vorsitzenden des Berufungssenates.
-(4) Die Entscheidung über die Beschwerde gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt obliegt dem Vorsitzenden des Berufungssenates, der über Rechtsmittel gegen Erkenntnisse oder sonstige Bescheide des Spruchsenates zu entscheiden hätte, dem gemäß § 58 Abs. 2 unter den dort genannten Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde.
-(5) Die Entscheidung über alle anderen Rechtsmittel obliegt dem Vorsitzenden oder dem hauptberuflichen Mitglied des im Abs. 4 bezeichneten Berufungssenates.
-
-## Art. 1 § 63
-<!-- {"label":"Art. 1 § 63","id":"NOR12043094","since":"1959-01-01"} -->
-
-§ 63. Wo in diesem Bundesgesetz von Finanzstrafbehörden die Rede ist, sind darunter sowohl die Finanzstrafbehörden erster Instanz als auch die Finanzstrafbehörden zweiter Instanz zu verstehen.
+§ 62. (1) Über Beschwerden entscheidet das Bundesfinanzgericht.
+(2) Die Durchführung der mündlichen Verhandlung und die Entscheidung über die Beschwerde obliegt einem Senat des Bundesfinanzgerichtes,
+- a) wenn die Beschwerde sich gegen ein Erkenntnis oder einen sonstigen Bescheid eines Spruchsenates richtet,
+- b) wenn der Beschuldigte oder ein Nebenbeteiligter dies in der Beschwerde gegen ein Erkenntnis oder in der Beschwerde gegen einen Bescheid gemäß § 149 Abs. 4 begehrt.
+Die Durchführung des Beschwerdeverfahrens vor der mündlichen Verhandlung obliegt dem Senatsvorsitzenden.
+(3) Die Entscheidung über alle anderen Rechtsmittel obliegt einem Richter eines Senates für Finanzstrafrecht beim Bundesfinanzgericht als Einzelrichter.
 
 ## Art. 1 § 64
-<!-- {"label":"Art. 1 § 64","id":"NOR12043095","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 64","id":"NOR40144884","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 64. (1) Die Finanzstrafbehörden haben ihre Zuständigkeit von Amts wegen wahrzunehmen. Sind zwei oder mehrere Finanzstrafbehörden zur Durchführung des Strafverfahrens zuständig, so hat jene Behörde das Verfahren durchzuführen, die zuerst vom Finanzvergehen Kenntnis erlangt hat. Untersuchungshandlungen sind nicht deswegen anfechtbar, weil sie von einer unzuständigen Behörde vorgenommen wurden.
 (2) Der Spruchsenat hat auch dann das Verfahren zu Ende zu führen, wenn sich im Zuge der mündlichen Verhandlung ergibt, daß die im § 58 Abs. 2 umschriebenen Voraussetzungen für seine Entscheidungsbefugnis nicht gegeben sind. Ergibt sich jedoch, daß das Gericht oder ein anderer Senat zuständig wäre, so hat der Senat seine Nichtzuständigkeit auszusprechen.
-(3) Wenn zwei Spruch- oder Berufungssenate die Zuständigkeit zur Durchführung der mündlichen Verhandlung und zur Entscheidung in demselben Strafverfahren in Anspruch nehmen oder ablehnen, so hat jener Senat das Verfahren weiterzuführen, der zuerst mit der Sache befaßt wurde.
+(3) Wenn zwei Spruchsenate die Zuständigkeit zur Durchführung der mündlichen Verhandlung und zur Entscheidung in demselben Strafverfahren in Anspruch nehmen oder ablehnen, so hat jener Senat das Verfahren weiterzuführen, der zuerst mit der Sache befasst wurde.
 
 ## Art. 1 § 65
-<!-- {"label":"Art. 1 § 65","id":"NOR40143688","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 65","id":"NOR40144973","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**B. Spruchsenate und Berufungssenate.**
+**B. Spruchsenate und Senate für Finanzstrafrecht beim Bundesfinanzgericht.**
+**1. Spruchsenate.**
 § 65. (1) Spruchsenate haben bei folgenden Finanzämtern und Zollämtern zu bestehen:
 - a) beim Finanzamt Wien 9/18/19 Klosterneuburg als dessen Organ und als Organ sämtlicher Finanzämter der Länder Niederösterreich und Burgenland,
 beim Finanzamt Linz als Organ sämtlicher Finanzämter des Landes Oberösterreich,
@@ -696,59 +691,59 @@ beim Finanzamt Innsbruck als Organ sämtlicher Finanzämter des Landes Tirol und
 beim Finanzamt Feldkirch als Organ sämtlicher Finanzämter des Landes Vorarlberg;
 diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verkehrsteuern und Glücksspiel;
 - b) beim Zollamt Wien als Organ sämtlicher Zollämter der Länder Wien, Niederösterreich und Burgenland, sowie bei den anderen Zollämtern als deren Organe.
-(2) Berufungssenate haben beim unabhängigen Finanzsenat als dessen Organe zu bestehen.
+(2) Bei den in Abs. 1 genannten Finanz- und Zollämtern ist jeweils eine Geschäftsstelle zur organisatorischen Abwicklung der Spruchsenatsverfahren einzurichten.
 
 ## Art. 1 § 66
-<!-- {"label":"Art. 1 § 66","id":"NOR40032069","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 66","id":"NOR40144974","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 66. (Verfassungsbestimmung) (1) Die Mitglieder der Spruchsenate und des unabhängigen Finanzsenates sind in Ausübung ihres Amtes an keine Weisungen gebunden.
-(2) Die Spruchsenate bestehen aus drei, die Berufungssenate aus vier Mitgliedern. Den Vorsitz im Spruchsenat führt ein Richter des Dienststandes, die weiteren Mitglieder sind ein Beamter des höheren Finanzdienstes und ein Laienbeisitzer. Den Vorsitz im Berufungssenat führt ein Vorsitzender des unabhängigen Finanzsenates mit der Befähigung zum höheren Finanzdienst, die weiteren Mitglieder sind ein hauptberufliches Mitglied des unabhängigen Finanzsenates mit der Befähigung zum höheren Finanzdienst und zwei Laienbeisitzer.
+§ 66. (1) (Verfassungsbestimmung) Die Mitglieder der Spruchsenate sind in Ausübung ihres Amtes an keine Weisungen gebunden.
+(Anm.: (2)) Die Spruchsenate bestehen aus drei Mitgliedern. Den Vorsitz im Spruchsenat führt ein Richter des Dienststandes, die weiteren Mitglieder sind ein Finanzbeamter der Verwendungsgruppe A oder A1 oder ein Finanzbediensteter der Entlohnungsgruppe a oder v1 als Behördenbeisitzer und ein Laienbeisitzer.
 
 ## Art. 1 § 67
-<!-- {"label":"Art. 1 § 67","id":"NOR40032070","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 67","id":"NOR40149210","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 67. (1) Die Personen, die als Mitglieder der Spruchsenate herangezogen werden können, sind vom Bundespräsidenten zu bestellen; hiebei sind jene Finanzstrafbehörden zu bezeichnen, für deren Senate sie in Betracht kommen. In gleicher Weise sind die Personen, die als Laienbeisitzer der Berufungssenate herangezogen werden können, zu bestellen. Die Bestellung der übrigen Mitglieder der Berufungssenate richtet sich nach dem Bundesgesetz über den unabhängigen Finanzsenat.
 (2) Die Personen, die gemäß Abs. 1 zur Bestellung als Laienbeisitzer vorgeschlagen werden, sind aus dem Kreis der von den gesetzlichen Berufsvertretungen in die Berufungssenate in Abgabensachen entsendeten Mitglieder zu entnehmen.
 (3) Die Bestellung gemäß Abs. 1 erster und zweiter Satz gilt jeweils für die Dauer von sechs Jahren. Eine Wiederbestellung ist zulässig. Die infolge Ablaufes der Amtsdauer ausscheidenden Senatsmitglieder haben bis zur Wiederbesetzung der Stellen im Amt zu bleiben.
 
 ## Art. 1 § 68
-<!-- {"label":"Art. 1 § 68","id":"NOR40143689","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 68","id":"NOR40144886","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 68. (1) Vor Ablauf jedes Jahres sind für die Dauer des nächsten Jahres unter Berücksichtigung des voraussichtlichen Bedarfes die Anzahl der Spruchsenate und der Berufungssenate, deren Vorsitzende und die übrigen Mitglieder sowie die Reihenfolge, in der diese im Falle der Verhinderung des zunächst berufenen Senatsmitgliedes einzutreten haben, zu bestimmen. Jedes Mitglied kann auch mehreren Senaten angehören.
-(2) Bei der Einrichtung der Spruchsenate und der Berufungssenate ist jeweils vorzusehen
+§ 68. (1) Vor Ablauf jedes Jahres sind für die Dauer des nächsten Jahres unter Berücksichtigung des voraussichtlichen Bedarfes die Anzahl der Spruchsenate, deren Vorsitzende und die übrigen Mitglieder sowie die Reihenfolge, in der diese im Falle der Verhinderung des zunächst berufenen Senatsmitgliedes einzutreten haben, zu bestimmen. Jedes Mitglied kann auch mehreren Senaten angehören.
+(2) Bei der Einrichtung der Spruchsenate ist jeweils vorzusehen
 - a) mindestens ein Senat, dessen Laienbeisitzer von gesetzlichen Berufsvertretungen selbständiger Berufe entsendet sind, und
 - b) mindestens ein Senat, dessen Laienbeisitzer von gesetzlichen Berufsvertretungen unselbständiger Berufe entsendet sind.
 (3) Die Geschäfte sind für jedes Jahr im Voraus unter die Senate so zu verteilen, dass die Durchführung des Verfahrens und die Fällung der Entscheidung bei selbständig berufstätigen Beschuldigten einem nach Abs. 2 lit. a zusammengesetzten Senat oder dessen Mitglied und bei unselbständig berufstätigen Beschuldigten einem nach Abs. 2 lit. b zusammengesetzten Senat oder dessen Mitglied obliegt. Die Zuordnung zu einer Berufsgruppe bleibt bei Pensionierung oder Arbeitslosigkeit bestehen. Wird gegen einen Beschuldigten, der beiden oder keiner der vorgenannten Berufsgruppen angehört, oder wird im selben Verfahren gegen mehrere Beschuldigte verhandelt, die verschiedenen der vorgenannten Berufsgruppen angehören, so obliegt die Führung des Verfahrens einem nach Abs. 2 lit. a zusammengesetzten Senat; gleiches gilt, wenn gegen ein Mitglied eines zur gesetzlichen Vertretung berufenen Organs einer juristischen Person (§ 36 Abs. 2 Z 1 des Arbeitsverfassungsgesetzes) oder gegen einen leitenden Angestellten (§ 36 Abs. 2 Z 3 des Arbeitsverfassungsgesetzes) wegen eines im Rahmen dieser Funktion begangenen Finanzvergehens verhandelt wird.
 (4) Soweit dies für den ordentlichen Geschäftsgang erforderlich ist, kann die Zusammensetzung der Senate und deren Geschäftsverteilung für den Rest des Jahres geändert werden, wenn Veränderungen im Stand der Senatsmitglieder eingetreten sind oder wenn dies wegen Überlastung eines Senates oder einzelner Mitglieder notwendig ist.
 (5) Bedarf die Zusammensetzung der Senate und deren Geschäftsverteilung in den folgenden Jahren keiner Änderung, so bleibt die nach Abs. 1 bis 4 bestimmte Zusammensetzung und Geschäftsverteilung bis zu ihrer Änderung in Kraft.
-(6) Die Zusammensetzung der Spruchsenate und deren Geschäftsverteilung hat der Vorstand der Finanzstrafbehörde erster Instanz, bei der die Spruchsenate eingerichtet sind, zu bestimmen, die Zusammensetzung der Berufungssenate und deren Geschäftsverteilung der unabhängige Finanzsenat.
+(6) Die Zusammensetzung der Spruchsenate und deren Geschäftsverteilung hat der Vorstand der Finanzstrafbehörde, bei der die Spruchsenate eingerichtet sind, zu bestimmen.
 
 ## Art. 1 § 69
-<!-- {"label":"Art. 1 § 69","id":"NOR12043100","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 69","id":"NOR40144887","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 69. Die Zusammensetzung der Senate und deren Geschäftsverteilung sind durch Anschlag an der Amtstafel der Behörde, bei der der Senat eingerichtet ist (§ 65), zu veröffentlichen.
+§ 69. Die Zusammensetzung der Senate und deren Geschäftsverteilung sind auf der Internet-Seite des Bundesministeriums für Finanzen (www.bmf.gv.at) zu veröffentlichen. Sie sind auch zur Einsicht in der Finanzstrafbehörde, bei der der Senat eingerichtet ist (§ 65), aufzulegen oder an der Amtstafel der Behörde, bei der der Senat eingerichtet ist (§ 65), anzuschlagen.
 
 ## Art. 1 § 70
-<!-- {"label":"Art. 1 § 70","id":"NOR40047377","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"Art. 1 § 70","id":"NOR40149211","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 70. (1) Die Tätigkeit der Richter in den Spruchsenaten stellt eine Nebentätigkeit im Sinne der dienstrechtlichen Vorschriften dar; hiefür gebührt den Richtern eine angemessene Vergütung. Die Bemessung der Vergütung obliegt den Finanzämtern und den Zollämtern für die bei ihnen eingerichteten Senate. Gegen die Bemessung der Vergütung ist nach Maßgabe der dienstrechtlichen Vorschriften die Berufung an das Bundesministerium für Finanzen zulässig.
 (2) Die Laienbeisitzer haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und der Aufenthaltskosten, die ihnen durch ihre Tätigkeit in den Spruchsenaten und in den Berufungssenaten erwachsen. Sie haben ferner Anspruch auf Entschädigung für die durch diese Tätigkeit verursachte Zeitversäumnis. Hinsichtlich der Höhe der Vergütungen und Entschädigungen und hinsichtlich der Voraussetzungen, unter denen sie zu leisten sind, sind die für Schöffen im gerichtlichen Strafverfahren geltenden Bestimmungen anzuwenden. Die Bemessung der Vergütung obliegt den Finanzämtern und den Zollämtern für die bei ihnen eingerichteten Spruchsenate und dem unabhängigen Finanzsenat für die Berufungssenate.
 
 ## Art. 1 § 71
-<!-- {"label":"Art. 1 § 71","id":"NOR40047378","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"Art. 1 § 71","id":"NOR40144889","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 71. Die Angelobung der Mitglieder der Spruchsenate und der Berufungssenate ist nach den Angelobungsbestimmungen des Bundesgesetzes über den unabhängigen Finanzsenat vorzunehmen. Die Angelobung der Mitglieder der Spruchsenate obliegt jedoch dem Vorstand der Finanzstrafbehörde erster Instanz, bei der der Senat eingerichtet ist.
+§ 71. Die Angelobung der Mitglieder der Spruchsenate ist durch den Vorstand der Finanzstrafbehörde, bei der der Senat eingerichtet ist, nach den Angelobungsbestimmungen des Bundesfinanzgerichtsgesetzes (BFGG), BGBl. I Nr. 14/2013, vorzunehmen.
 
 ## Art. 1 § 71a
-<!-- {"label":"Art. 1 § 71a","id":"NOR40123246","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 71a","id":"NOR40149212","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 71a. Bei den in § 65 Abs. 1 genannten Finanz- und Zollämtern ist jeweils eine Geschäftsstelle zur organisatorischen Abwicklung der Spruchsenatsverfahren einzurichten.
 
 ## Art. 1 § 72
-<!-- {"label":"Art. 1 § 72","id":"NOR12043103","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 72","id":"NOR40144891","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **C. Befangenheit von Organen.**
-§ 72. (1) Die Organe der Finanzstrafbehörden haben sich der Ausübung ihres Amtes zu enthalten und ihre Vertretung zu veranlassen:
+§ 72. (1) Die Organe der Finanzstrafbehörden und des Bundesfinanzgerichtes haben sich der Ausübung ihres Amtes zu enthalten und ihre Vertretung zu veranlassen:
 - a) wenn es sich um ihre eigene Finanzstrafsache oder um jene eines ihrer Angehörigen (§ 25 BAO), ihres Mündels oder Pflegebefohlenen handelt;
 - b) wenn sie als Vertreter des Beschuldigten oder eines Nebenbeteiligten bestellt sind oder innerhalb der letzten fünf Jahre bestellt waren, als Zeugen oder Sachverständige vernommen wurden oder vernommen werden sollen oder als Anzeiger aufgetreten sind.
 - c) als Mitglieder eines Spruchsenates in jenen Strafsachen, in denen sie im Untersuchungsverfahren, insbesondere auch nach den §§ 85 Abs. 2, 86 Abs. 1, 89 Abs. 5 und 93 Abs. 1, oder in dem damit im Zusammenhang stehenden Abgabenverfahren tätig waren;
@@ -757,16 +752,16 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 (2) Bei Gefahr im Verzug hat, wenn die Vertretung durch ein anderes Organ nicht sogleich bewirkt werden kann, auch das befangene Organ die unaufschiebbaren Amtshandlungen vozunehmen; dies gilt nicht in den im Abs. 1 lit. a bezeichneten Fällen.
 
 ## Art. 1 § 73
-<!-- {"label":"Art. 1 § 73","id":"NOR12043104","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 73","id":"NOR40149213","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 73. Dem Beschuldigten, den Nebenbeteiligten und dem Amtsbeauftragten steht in jeder Lage des Verfahrens das Recht zu, am Verfahren beteiligte Organe der Finanzstrafbehörde mit der Begründung abzulehnen, daß Umstände der im § 72 bezeichneten Art vorliegen.
 
 ## Art. 1 § 74
-<!-- {"label":"Art. 1 § 74","id":"NOR40123240","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 74","id":"NOR40144892","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 74. (1) Die Ablehnung ist, wenn sie sich auf ein Mitglied oder den Schriftführer eines Senates bezieht, beim Vorsitzenden des Senates binnen drei Tagen nach Zustellung der Vorladung zur mündlichen Verhandlung geltend zu machen. Über die Ablehnung entscheidet in Abwesenheit des Abgelehnten der Senat. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Werden der Vorsitzende oder wenigstens zwei Mitglieder eines Spruchsenates abgelehnt, so entscheidet über die Ablehnung der Vorstand der Finanzstrafbehörde erster Instanz, bei der der Spruchsenat eingerichtet ist; werden der Vorsitzende oder wenigstens zwei Mitglieder eines Berufungssenates abgelehnt, so entscheidet über die Ablehnung der Präsident des unabhängigen Finanzsenates. Der über die Ablehnung ergehende Bescheid ist dem Antragsteller spätestens vor Beginn der mündlichen Verhandlung zu eröffnen.
+§ 74. (1) Die Ablehnung ist, wenn sie sich auf ein Mitglied oder den Schriftführer eines Senates bezieht, beim Vorsitzenden des Senates binnen drei Tagen nach Zustellung der Vorladung zur mündlichen Verhandlung geltend zu machen. Über die Ablehnung entscheidet in Abwesenheit des Abgelehnten der Senat. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Werden der Vorsitzende oder wenigstens zwei Mitglieder eines Spruchsenates abgelehnt, so entscheidet über die Ablehnung der Vorstand der Finanzstrafbehörde, bei der der Spruchsenat eingerichtet ist; werden der Vorsitzende oder wenigstens zwei Mitglieder eines Senates für Finanzstrafrecht beim Bundesfinanzgericht abgelehnt, so entscheidet über die Ablehnung der Präsident des Bundesfinanzgerichtes. Der über die Ablehnung ergehende Bescheid oder Beschluss ist dem Antragsteller spätestens vor Beginn der mündlichen Verhandlung zu eröffnen.
 (2) Kommen erst nach Ablauf der Frist von drei Tagen ab Zustellung der Vorladung zum ersten Termin der mündlichen Verhandlung Umstände hervor, die die Befangenheit eines Senatsmitgliedes oder des Schriftführers begründen können, ist die Ablehnung unverzüglich nach Kenntnis eines Ablehnungsgrundes, spätestens jedoch bis zum Ende der Beweisaufnahme in der mündlichen Verhandlung geltend zu machen. In diesem Fall entscheidet über die Ablehnung der Senat selbst.
-(3) In allen übrigen Fällen ist die Ablehnung spätestens vor Beginn der Amtshandlung, durch die sich der Beschuldigte oder Nebenbeteiligte wegen Befangenheit des Organes beschwert erachtet, und zwar im Verfahren erster Instanz beim Vorstand der Finanzstrafbehörde erster Instanz, im Verfahren zweiter Instanz beim Präsidenten des unabhängigen Finanzsenates geltend zu machen. Die Entscheidung obliegt im Verfahren erster Instanz dem Vorstand der Finanzstrafbehörde erster Instanz, im Verfahren zweiter Instanz dem Präsidenten des unabhängigen Finanzsenates; dieser entscheidet auch, wenn der Vorstand der Finanzstrafbehörde erster Instanz abgelehnt wird.
+(3) In allen übrigen Fällen ist die Ablehnung spätestens vor Beginn der Amtshandlung, durch die sich der Beschuldigte oder Nebenbeteiligte wegen Befangenheit des Organes beschwert erachtet, und zwar im Verfahren bei der Finanzstrafbehörde bei deren Vorstand, im Verfahren beim Bundesfinanzgericht bei dessen Präsidenten geltend zu machen. Die Entscheidung obliegt im Verfahren bei der Finanzstrafbehörde deren Vorstand, im Verfahren beim Bundesfinanzgericht dessen Präsidenten. Wird der Vorstand der Finanzstrafbehörde abgelehnt, entscheidet das Bundesministerium für Finanzen. Wird der Präsident des Bundesfinanzgerichtes abgelehnt, so entscheidet die gemäß § 5 Abs. 3 BFGG berufene Vertretung.
 (4) Gegen die gemäß Abs. 1 bis 3 über die Ablehnung ergehenden Entscheidungen ist ein abgesondertes Rechtsmittel nicht zulässig. Wird die Ablehnung als begründet anerkannt, so hat sich der Abgelehnte von diesem Zeitpunkt an der Ausübung seines Amtes zu enthalten.
 
 ## Art. 1 § 75
@@ -810,24 +805,24 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 (4) Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## Art. 1 § 80
-<!-- {"label":"Art. 1 § 80","id":"NOR40143690","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 80","id":"NOR40144893","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **IV. Hauptstück.**
 **Aufdeckung und Verfolgung der Finanzvergehen.**
 **A. Anzeigen und Einleitung des Strafverfahrens.**
-§ 80. Die Behörden und Ämter der Bundesfinanzverwaltung haben, wenn sich innerhalb ihres dienstlichen Wirkungsbereiches ein Verdacht auf das Vorliegen eines Finanzvergehens ergibt, hievon die gemäß § 58 zuständige Finanzstrafbehörde erster Instanz zu verständigen, soweit sie nicht selbst als solche einzuschreiten haben. Überdies sind die Abgabenbehörden ermächtigt, der zuständigen Finanzstrafbehörde die Ergebnisse von Prüfungs-, Kontroll- und Überwachungsmaßnahmen zur finanzstrafrechtlichen Würdigung zu übermitteln.
+§ 80. Die Behörden und Ämter der Bundesfinanzverwaltung haben, wenn sich innerhalb ihres dienstlichen Wirkungsbereiches ein Verdacht auf das Vorliegen eines Finanzvergehens ergibt, hievon die gemäß § 58 zuständige Finanzstrafbehörde zu verständigen, soweit sie nicht selbst als solche einzuschreiten haben. Überdies sind die Abgabenbehörden ermächtigt, der zuständigen Finanzstrafbehörde die Ergebnisse von Prüfungs-, Kontroll- und Überwachungsmaßnahmen zur finanzstrafrechtlichen Würdigung zu übermitteln.
 
 ## Art. 1 § 81
-<!-- {"label":"Art. 1 § 81","id":"NOR12054938","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 1 § 81","id":"NOR40144894","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 81. Alle Dienststellen der Gebietskörperschaften mit behördlichem Aufgabenbereich, alle Gebietskrankenkassen und das Arbeitsmarktservice sind verpflichtet, die entweder von ihnen selbst wahrgenommenen oder sonst zu ihrer Kenntnis gelangten Finanzvergehen der nächsten Finanzstrafbehörde erster Instanz mitzuteilen.
+§ 81. Alle Dienststellen der Gebietskörperschaften mit behördlichem Aufgabenbereich, alle Gebietskrankenkassen und das Arbeitsmarktservice sind verpflichtet, die entweder von ihnen selbst wahrgenommenen oder sonst zu ihrer Kenntnis gelangten Finanzvergehen der nächsten Finanzstrafbehörde mitzuteilen.
 
 ## Art. 1 § 82
-<!-- {"label":"Art. 1 § 82","id":"NOR40088719","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 1 § 82","id":"NOR40144895","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 82. (1) Die Finanzstrafbehörde erster Instanz hat die ihr gemäß §§ 80 oder 81 zukommenden Verständigungen und Mitteilungen darauf zu prüfen, ob genügende Verdachtsgründe für die Einleitung eines Finanzstrafverfahrens gegeben sind. Das gleiche gilt, wenn sie in anderer Weise, insbesondere aus eigener Wahrnehmung vom Verdacht eines Finanzvergehens Kenntnis erlangt. Die Prüfung ist nach den für die Feststellung des maßgebenden Sachverhalts im Untersuchungsverfahren geltenden Bestimmungen vorzunehmen.
+§ 82. (1) Die Finanzstrafbehörde hat die ihr gemäß §§ 80 oder 81 zukommenden Verständigungen und Mitteilungen darauf zu prüfen, ob genügende Verdachtsgründe für die Einleitung eines Finanzstrafverfahrens gegeben sind. Das gleiche gilt, wenn sie in anderer Weise, insbesondere aus eigener Wahrnehmung vom Verdacht eines Finanzvergehens Kenntnis erlangt. Die Prüfung ist nach den für die Feststellung des maßgebenden Sachverhalts im Untersuchungsverfahren geltenden Bestimmungen vorzunehmen.
 (2) Ergibt diese Prüfung, dass für die Ahndung des Finanzvergehens das Gericht zuständig ist, so hat die Finanzstrafbehörde das Strafverfahren nach den Bestimmungen des Dritten Unterabschnittes zu führen.
-(3) Ergibt die Prüfung gemäß Abs. 1, daß die Durchführung des Strafverfahrens nicht in die Zuständigkeit des Gerichtes fällt, so hat die Finanzstrafbehörde erster Instanz das Strafverfahren einzuleiten. Von der Einleitung eines Strafverfahrens hat sie nur dann abzusehen und darüber einen Aktenvermerk mit Begründung aufzunehmen,
+(3) Ergibt die Prüfung gemäß Abs. 1, daß die Durchführung des Strafverfahrens nicht in die Zuständigkeit des Gerichtes fällt, so hat die Finanzstrafbehörde das Strafverfahren einzuleiten. Von der Einleitung eines Strafverfahrens hat sie nur dann abzusehen und darüber einen Aktenvermerk mit Begründung aufzunehmen,
 - a) wenn die Tat mangels ausreichender Anhaltspunkte voraussichtlich nicht erwiesen werden kann,
 - b) wenn die Tat kein Finanzvergehen bildet,
 - c) wenn der Verdächtige die ihm zur Last gelegte Tat nicht begangen hat oder Umstände vorliegen, welche die Tat rechtfertigen, die Schuld des Täters ausschließen, die Strafbarkeit ausschließen oder aufheben,
@@ -835,11 +830,11 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 - e) wenn die Tat im Ausland begangen und der Täter dafür schon im Ausland gestraft worden ist und nicht anzunehmen ist, daß die Finanzstrafbehörde eine strengere Strafe verhängen werde.
 
 ## Art. 1 § 83
-<!-- {"label":"Art. 1 § 83","id":"NOR40123241","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 83","id":"NOR40144896","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 83. (1) Die Einleitung des Strafverfahrens ist aktenkundig zu machen.
-(2) Von der Einleitung des Strafverfahrens ist der Verdächtige unter Bekanntgabe der zur Last gelegten Tat sowie der in Betracht kommenden Strafbestimmung unverzüglich zu verständigen. In den Fällen der §§ 85 und 93 kann die Verständigung auch anläßlich der ersten Vernehmung durch die Finanzstrafbehörde erster Instanz erfolgen. Die Verständigung bedarf eines Bescheides, wenn das Strafverfahren wegen Verdachts eines vorsätzlichen Finanzvergehens, ausgenommen einer Finanzordnungswidrigkeit, eingeleitet wird. Gegen diesen Bescheid ist ein abgesondertes Rechtsmittel nicht zulässig.
-(3) Der Einleitung eines Strafverfahrens ist die erste Vernehmung einer Person als Beschuldigter durch eine andere Dienststelle der Finanzverwaltung als durch die Finanzstrafbehörde erster Instanz gleichzuhalten.
+(2) Von der Einleitung des Strafverfahrens ist der Verdächtige unter Bekanntgabe der zur Last gelegten Tat sowie der in Betracht kommenden Strafbestimmung unverzüglich zu verständigen. In den Fällen der §§ 85 und 93 kann die Verständigung auch anläßlich der ersten Vernehmung durch die Finanzstrafbehörde erfolgen. Die Verständigung bedarf eines Bescheides, wenn das Strafverfahren wegen Verdachts eines vorsätzlichen Finanzvergehens, ausgenommen einer Finanzordnungswidrigkeit, eingeleitet wird. Gegen diesen Bescheid ist ein abgesondertes Rechtsmittel nicht zulässig.
+(3) Der Einleitung eines Strafverfahrens ist die erste Vernehmung einer Person als Beschuldigter durch eine andere Dienststelle der Finanzverwaltung als durch die Finanzstrafbehörde gleichzuhalten.
 
 ## Art. 1 § 84
 <!-- {"label":"Art. 1 § 84","id":"NOR40154152","since":"2013-08-01","amended_by":"BGBl. I Nr. 155/2013"} -->
@@ -851,7 +846,7 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 (5) Der Vernehmung ist ein Dolmetscher gemäß § 57 Abs. 4 beizuziehen, wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos, hochgradig hörbehindert oder stumm ist.
 
 ## Art. 1 § 85
-<!-- {"label":"Art. 1 § 85","id":"NOR40154153","since":"2013-08-01","amended_by":"BGBl. I Nr. 155/2013"} -->
+<!-- {"label":"Art. 1 § 85","id":"NOR40154154","since":"2014-01-01","amended_by":"BGBl. I Nr. 155/2013"} -->
 
 **B. Festnahme, Vorführung, vorläufige Verwahrung und Untersuchungshaft.**
 § 85. (1) Die Finanzstrafbehörde erster Instanz kann zum Zweck der Vorführung und vorläufigen Verwahrung die Festnahme des eines vorsätzlichen Finanzvergehens, mit Ausnahme einer Finanzordnungswidrigkeit, Verdächtigen anordnen:
@@ -880,30 +875,30 @@ Dem Festgenommenen sind die Gründe für die Festnahme und für die Annahme von 
 (2) Fluchtgefahr ist jedenfalls nicht anzunehmen, wenn der Beschuldigte sich in geordneten Lebensverhältnissen befindet und einen festen Wohnsitz im Inland hat, es sei denn, daß er bereits Anstalten zur Flucht getroffen hat.
 
 ## Art. 1 § 87
-<!-- {"label":"Art. 1 § 87","id":"NOR40088723","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 1 § 87","id":"NOR40144898","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 87. (1) Die Verhängung der Untersuchungshaft bedarf eines Bescheides. In der Begründung sind insbesondere auch die Tatsachen anzugeben, auf Grund derer die Finanzstrafbehörde erster Instanz das Vorliegen eines oder mehrerer der im § 86 Abs. 1 angeführten Haftgründe angenommen hat. Dieser Bescheid samt Begründung ist dem Beschuldigten sofort bekanntzugeben und binnen 24 Stunden auch schriftlich zuzustellen. Die mündliche Bekanntgabe ist in einer Niederschrift festzuhalten.
-(2) Über Beschwerden gegen Bescheide nach Abs. 1 entscheidet der Vorsitzende des Berufungssenates, der über Rechtsmittel gegen Erkenntnisse des im § 86 Abs. 1 genannten Spruchsenates zu entscheiden hätte.
+§ 87. (1) Die Verhängung der Untersuchungshaft bedarf eines Bescheides. In der Begründung sind insbesondere auch die Tatsachen anzugeben, auf Grund derer die Finanzstrafbehörde das Vorliegen eines oder mehrerer der im § 86 Abs. 1 angeführten Haftgründe angenommen hat. Dieser Bescheid samt Begründung ist dem Beschuldigten sofort bekanntzugeben und binnen 24 Stunden auch schriftlich zuzustellen. Die mündliche Bekanntgabe ist in einer Niederschrift festzuhalten.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 14/2013)
 (3) Alle am Finanzstrafverfahren in amtlicher Eigenschaft teilnehmenden Person sind verpflichtet, auf die möglichste Abkürzung der Haft hinzuwirken.
 (4) Die Untersuchungshaft ist aufzuheben, sobald ihre Voraussetzungen nicht mehr vorliegen. Die Untersuchungshaft ist auch aufzuheben, sobald ihre Dauer im Verhältnis zu den zu erwartenden Strafen offenbar unangemessen ist. Sie darf einen Monat, bei Fluchtgefahr zwei Monate nicht übersteigen.
-(5) Über Enthaftungsanträge hat der Vorsitzende des Spruchsenates (§ 86 Abs. 1) unverzüglich zu entscheiden. Über die Beschwerde gegen den abweisenden Bescheid entscheidet der Vorsitzende des im Abs. 2 bezeichneten Berufungssenates. Erachtet die Finanzstrafbehörde, daß dem Enthaftungsantrag zu entsprechen ist, so hat sie auch ohne Befassung des Vorsitzenden des Spruchsenates die Untersuchungshaft aufzuheben.
-(6) Gegen die gemäß Abs. 2 und Abs. 5 ergangenen Entscheidungen des Vorsitzenden des Berufungssenates ist ein weiteres ordentliches Rechtsmittel nicht gegeben.
-(7) Die vorläufige Verwahrung und die Untersuchungshaft sind in dem der zuständigen Finanzstrafbehörde erster Instanz nächstgelegenen Haftlokal der Sicherheitsbehörden oder in der nächstgelegenen Justizanstalt, jedoch möglichst abgesondert von Häftlingen der polizeilichen und gerichtlichen Strafrechtspflege, zu vollziehen. Für die Behandlung der verwahrten oder verhafteten Personen in Justizanstalten gelten die Bestimmungen über den Vollzug der Untersuchungshaft gemäß §§ 182 bis 189 StPO sinngemäß mit der Maßgabe, dass die der Staatsanwaltschaft oder dem Gericht übertragenen Aufgaben der zuständigen Finanzstrafbehörde erster Instanz zukommen. Entscheidungen nach § 16 Abs. 2 Z 2, 4 und 5 des Strafvollzugsgesetzes (§ 189 Abs. 2 StPO) stehen dem im § 86 Abs. 1 bezeichneten Vorsitzenden des Spruchsenates zu. Für die Behandlung der verwahrten oder verhafteten Personen in den Haftlokalen der Sicherheitsbehörden gelten die einschlägigen Bestimmungen des Verwaltungsstrafgesetzes mit der Maßgabe, dass der Vollzug der Verwahrung und Untersuchungshaft so vorzunehmen ist, dass keine Verdunkelungsgefahr (§ 86 Abs. 1 lit. b) besteht.
+(5) Über Enthaftungsanträge hat der Vorsitzende des Spruchsenates (§ 86 Abs. 1) unverzüglich zu entscheiden. Erachtet die Finanzstrafbehörde, daß dem Enthaftungsantrag zu entsprechen ist, so hat sie auch ohne Befassung des Vorsitzenden des Spruchsenates die Untersuchungshaft aufzuheben.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 14/2013)
+(7) Die vorläufige Verwahrung und die Untersuchungshaft sind in dem der zuständigen Finanzstrafbehörde nächstgelegenen Haftlokal der Sicherheitsbehörden oder in der nächstgelegenen Justizanstalt, jedoch möglichst abgesondert von Häftlingen der polizeilichen und gerichtlichen Strafrechtspflege, zu vollziehen. Für die Behandlung der verwahrten oder verhafteten Personen in Justizanstalten gelten die Bestimmungen über den Vollzug der Untersuchungshaft gemäß §§ 182 bis 189 StPO sinngemäß mit der Maßgabe, dass die der Staatsanwaltschaft oder dem Gericht übertragenen Aufgaben der zuständigen Finanzstrafbehörde zukommen. Entscheidungen nach § 16 Abs. 2 Z 2, 4 und 5 des Strafvollzugsgesetzes (§ 189 Abs. 2 StPO) stehen dem im § 86 Abs. 1 bezeichneten Vorsitzenden des Spruchsenates zu. Für die Behandlung der verwahrten oder verhafteten Personen in den Haftlokalen der Sicherheitsbehörden gelten die einschlägigen Bestimmungen des Verwaltungsstrafgesetzes mit der Maßgabe, dass der Vollzug der Verwahrung und Untersuchungshaft so vorzunehmen ist, dass keine Verdunkelungsgefahr (§ 86 Abs. 1 lit. b) besteht.
 
 ## Art. 1 § 88
-<!-- {"label":"Art. 1 § 88","id":"NOR12043119","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 88","id":"NOR40144899","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 88. (1) Die Untersuchungshaft darf nicht verhängt oder aufrechterhalten werden, wenn die Haftzwecke auch durch Anwendung eines oder mehrerer gelinderer Mittel erreicht werden können. Als gelindere Mittel sind anwendbar:
-- a) das Gelöbnis des Beschuldigten, bis zur rechtskräftigen Beendigung des Finanzstrafverfahrens weder zu flüchten noch sich verborgen zu halten noch sich ohne Genehmigung der Finanzstrafbehörde erster Instanz von seinem Aufenthaltsort zu entfernen;
+- a) das Gelöbnis des Beschuldigten, bis zur rechtskräftigen Beendigung des Finanzstrafverfahrens weder zu flüchten noch sich verborgen zu halten noch sich ohne Genehmigung der Finanzstrafbehörde von seinem Aufenthaltsort zu entfernen;
 - b) das Gelöbnis, keinen Versuch zu unternehmen, die Untersuchung zu vereiteln;
-- c) die Weisung, jeden Wechsel des Aufenthaltsortes anzuzeigen oder sich in bestimmten Zeitabständen bei der Finanzstrafbehörde erster Instanz oder bei einer anderen Stelle zu melden;
+- c) die Weisung, jeden Wechsel des Aufenthaltsortes anzuzeigen oder sich in bestimmten Zeitabständen bei der Finanzstrafbehörde oder bei einer anderen Stelle zu melden;
 - d) die vorübergehende Abnahme der Reisepapiere;
 - e) die vorübergehende Abnahme der zur Führung eines Fahrzeuges nötigen Papiere.
 Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nicht mehr vorliegen.
 (2) Eine vorläufige Verwahrung oder Untersuchungshaft wegen Fluchtverdachtes (§ 85 Abs. 1 lit. b und § 86 Abs. 1 lit. a) muß gegen Sicherheitsleistung und gegen Ablegung der im Abs. 1 lit. a und b erwähnten Gelöbnisse auf Verlangen unterbleiben oder aufgehoben werden. Die Sicherheitssumme ist mit Rücksicht auf die Folgen des Finanzvergehens, die Verhältnisse des Beschuldigten und das Vermögen des die Sicherheit Leistenden festzusetzen.
-(3) Die Sicherheitssumme ist entweder in barem Geld oder in solchen Wertpapieren, die nach den bestehenden Gesetzen zur Anlage der Gelder von Minderjährigen oder Pflegebefohlenen verwendet werden dürfen, nach dem Börsenkurs des Erlagstages berechnet, bei der Finanzstrafbehörde erster Instanz zu hinterlegen oder durch Pfandbestellung auf unbewegliche Güter oder durch taugliche Bürgen (§ 1374 ABGB), die sich zugleich als Zahler verpflichten (§ 1357 ABGB), sicherzustellen. Kann eine solche Sicherheit nicht oder nur schwer beschafft werden, so kann auch eine andere im § 222 BAO im Abgabenverfahren vorgesehene Sicherheitsleistung zugelassen werden.
+(3) Die Sicherheitssumme ist entweder in barem Geld oder in solchen Wertpapieren, die nach den bestehenden Gesetzen zur Anlage der Gelder von Minderjährigen oder Pflegebefohlenen verwendet werden dürfen, nach dem Börsenkurs des Erlagstages berechnet, bei der Finanzstrafbehörde zu hinterlegen oder durch Pfandbestellung auf unbewegliche Güter oder durch taugliche Bürgen (§ 1374 ABGB), die sich zugleich als Zahler verpflichten (§ 1357 ABGB), sicherzustellen. Kann eine solche Sicherheit nicht oder nur schwer beschafft werden, so kann auch eine andere im § 222 BAO im Abgabenverfahren vorgesehene Sicherheitsleistung zugelassen werden.
 (4) Wird die geleistete Sicherheit unzureichend, so ist sie zu ergänzen oder es ist eine anderweitige Sicherheit zu leisten; die Abs. 2 und 3 gelten sinngemäß.
-(5) Die Sicherheitssumme ist von der Finanzstrafbehörde erster Instanz mit Bescheid für verfallen zu erklären, wenn der Beschuldigte flüchtet oder sich verbirgt oder wenn er einer den Verfall der Sicherheit androhenden Vorladung unentschuldigt keine Folge leistet. Die verfallene Sicherheitssumme ist nach den für Abgaben geltenden Vorschriften einzubringen; sie fließt dem Bund zu.
+(5) Die Sicherheitssumme ist von der Finanzstrafbehörde mit Bescheid für verfallen zu erklären, wenn der Beschuldigte flüchtet oder sich verbirgt oder wenn er einer den Verfall der Sicherheit androhenden Vorladung unentschuldigt keine Folge leistet. Die verfallene Sicherheitssumme ist nach den für Abgaben geltenden Vorschriften einzubringen; sie fließt dem Bund zu.
 (6) Wenn der Beschuldigte Anstalten zur Flucht trifft oder wenn neue Umstände hervorkommen, die seine Festnahme erfordern, so ist ungeachtet der Sicherheitsleistung die gemäß Abs. 2 unterbliebene vorläufige Verwahrung anzuordnen oder die Untersuchungshaft zu verhängen; eine aufgehobene Verwahrung oder Untersuchungshaft ist fortzusetzen.
 (7) Die Sicherheitssumme wird, sofern sie nicht bereits nach Abs. 5 für verfallen erklärt wurde, frei,
 - a) wenn die Voraussetzungen für die vorläufige Verwahrung oder für die Untersuchungshaft nicht mehr vorliegen,
@@ -912,7 +907,7 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 - d) wenn der Vollzug einer verhängten Freiheitsstrafe begonnen hat.
 
 ## Art. 1 § 89
-<!-- {"label":"Art. 1 § 89","id":"NOR40123242","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 89","id":"NOR40144900","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **C. Beschlagnahme.**
 § 89. (1) Die Finanzstrafbehörde hat mit Bescheid die Beschlagnahme von verfallsbedrohten Gegenständen und von Gegenständen, die als Beweismittel in Betracht kommen, anzuordnen, wenn dies zur Sicherung des Verfalls oder zur Beweissicherung geboten ist. Der Bescheid ist dem anwesenden Inhaber des in Beschlag zu nehmenden Gegenstandes bei der Beschlagnahme zuzustellen; ist der Inhaber nicht anwesend, so ist der Bescheid nach § 23 des Zustellgesetzes zu hinterlegen.
@@ -922,7 +917,7 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 - b) wenn es sich um Bücher oder Aufzeichnungen nach den §§ 124 bis 130 BAO oder um dazugehörende Belege oder um solche Gegenstände, welche zur Begehung des Finanzvergehens bestimmt waren oder diese erleichtert haben oder die aus dem Finanzvergehen herrühren, handelt.
 (4) In den Fällen des Abs. 3 lit. b unterliegen bei berufsmäßigen Parteienvertretern Gegenstände, die zu deren Information hergestellt wurden, in keinem Fall der Beschlagnahme; bei Kreditinstituten und den im § 38 Abs. 4 des Bankwesengesetzes genannten Unternehmen unterliegen Gegenstände, die Geheimnisse im Sinne des § 38 Abs. 1 des genannten Gesetzes betreffen, der Beschlagnahme nur für Finanzvergehen, für die das Bankgeheimnis gemäß § 38 Abs. 2 Z 1 des genannten Gesetzes oder in Amtshilfefällen gem. § 2 Abs. 2 ADG aufgehoben ist und für vorsätzliche Finanzvergehen, ausgenommen Finanzordnungswidrigkeiten, die mit Finanzvergehen, für die das Bankgeheimnis aufgehoben ist, unmittelbar zusammenhängen.
 (5) Behauptet der zur Verschwiegenheit Verpflichtete, daß die Voraussetzungen für eine Beschlagnahme nach Abs. 3 und 4 nicht vorliegen, oder ist er bei der Beschlagnahme nicht anwesend, so ist der Gegenstand ohne weitere Untersuchung unter Siegel zu nehmen und ohne Verzug dem Vorsitzenden des Spruchsenates vorzulegen, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Der Vorsitzende des Spruchsenates hat mit Bescheid festzustellen, ob die Beweismittel der Beschlagnahme unterliegen.
-(6) Über Beschwerden gegen Bescheide nach Abs. 5 entscheidet der Vorsitzende des Berufungssenates, der über Rechtsmittel gegen Erkenntnisse des im Abs. 5 genannten Spruchsenates zu entscheiden hätte.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 14/2013)
 (7) Von der Beschlagnahme verfallsbedrohter Gegenstände kann abgesehen und eine bereits erfolgte Beschlagnahme solcher Gegenstände kann aufgehoben werden, wenn ein Geldbetrag erlegt wird, der dem Wert dieser Gegenstände entspricht (Freigabe). Der Geldbetrag tritt an die Stelle dieser Gegenstände und unterliegt nach Maßgabe des § 17 dem Verfall. Eine Freigabe hat insbesondere zu unterbleiben,
 - a) solange die Gegenstände auch für Beweiszwecke benötigt werden,
 - b) wenn es sich um Monopolgegenstände oder andere Gegenstände handelt, die gesetzlichen Verkehrsbeschränkungen unterliegen,
@@ -934,10 +929,10 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 - b) wenn bezüglich des Inhalts der Sendungen der Verdacht eines Schmuggels oder einer Hinterziehung von Eingangs- oder Ausgangsabgaben besteht.
 
 ## Art. 1 § 90
-<!-- {"label":"Art. 1 § 90","id":"NOR12054026","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 90","id":"NOR40144901","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 90. (1) Die beschlagnahmten Gegenstände sind amtlich zu verwahren. Bereitet die amtliche Verwahrung Schwierigkeiten, so sind die Gegenstände einer dritten Person in Verwahrung zu geben; sie können aber auch dem bisherigen Inhaber belassen werden, wenn hiedurch der Zweck der Beschlagnahme nicht gefährdet wird. In solchen Fällen ist ein Verbot zu erlassen, über die Gegenstände zu verfügen, wobei hinsichtlich der Benützung, Pflege und Wertsicherung der Gegenstände die erforderlichen Bedingungen und Auflagen festzulegen sind. Die Gegenstände können auch durch amtliche Verschlüsse gesichert werden.
-(2) Unterliegen die beschlagnahmten Gegenstände raschem Verderben oder einer erheblichen Wertminderung oder lassen sie sich nur mit unverhältnismäßigen Kosten aufbewahren, so können sie von der Finanzstrafbehörde erster Instanz wie finanzbehördlich gepfändete Gegenstände verwertet werden; in Grenznähe beschlagnahmte Gegenstände, die raschem Verderben unterliegen, können auch von Organen der Zollgrenzdienststellen im kurzem Weg bestmöglich verwertet werden. Der Beschuldigte und der Eigentümer sind tunlichst vor der Verwertung zu verständigen. Der Erlös tritt an die Stelle der veräußerten Gegenstände und unterliegt nach Maßgabe des § 17 dem Verfall. Die Verwertung wegen unverhältnismäßiger Aufbewahrungskosten unterbleibt, wenn rechtzeitig ein zur Deckung dieser Kosten ausreichender Betrag erlegt wird.
+(2) Unterliegen die beschlagnahmten Gegenstände raschem Verderben oder einer erheblichen Wertminderung oder lassen sie sich nur mit unverhältnismäßigen Kosten aufbewahren, so können sie von der Finanzstrafbehörde wie finanzbehördlich gepfändete Gegenstände verwertet werden; in Grenznähe beschlagnahmte Gegenstände, die raschem Verderben unterliegen, können auch von Organen der Zollgrenzdienststellen im kurzem Weg bestmöglich verwertet werden. Der Beschuldigte und der Eigentümer sind tunlichst vor der Verwertung zu verständigen. Der Erlös tritt an die Stelle der veräußerten Gegenstände und unterliegt nach Maßgabe des § 17 dem Verfall. Die Verwertung wegen unverhältnismäßiger Aufbewahrungskosten unterbleibt, wenn rechtzeitig ein zur Deckung dieser Kosten ausreichender Betrag erlegt wird.
 (3) Die Verwertung nach Abs. 2 hat jedoch solange zu unterbleiben, als die verfallsbedrohten Gegenstände für Beweiszwecke benötigt werden.
 
 ## Art. 1 § 91
@@ -952,7 +947,7 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 § 92. Beschlagnahmte Geschäftsbücher, Aufzeichnungen und Belege sind dem Eigentümer oder einer von diesem hiezu bevollmächtigten Person auf Verlangen zur Einsicht zugänglich zu machen, sofern hiedurch die Tatbestandsermittlung nicht beeinträchtigt und das Verfahren nicht ungebührlich verzögert wird. Die Abschriftnahme ist zu bewilligen, wenn nicht Verdunkelungsgefahr oder Verabredungsgefahr besteht. Gegen die Verweigerung der Einsichtnahme oder der Abschriftnahme ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## Art. 1 § 93
-<!-- {"label":"Art. 1 § 93","id":"NOR40123243","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 93","id":"NOR40144902","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **D. Hausdurchsuchung und Personendurchsuchung.**
 § 93. (1) Die Durchführung einer Hausdurchsuchung (Abs. 2) oder einer Personendurchsuchung (Abs. 3) bedarf einer mit Gründen versehenen schriftlichen Anordnung des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde. Die Anordnung richtet sich an die mit der Durchführung betraute Finanzstrafbehörde. Eine Kopie dieser Anordnung ist einem anwesenden Betroffenen bei Beginn der Durchsuchung auszuhändigen. Ist kein Betroffener anwesend, so ist die Kopie nach § 23 des Zustellgesetzes zu hinterlegen. Wurde jedoch die Anordnung vorerst mündlich erteilt, weil die Übermittlung der schriftlichen Ausfertigung an die mit der Durchsuchung beauftragten Organe wegen Gefahr im Verzug nicht abgewartet werden konnte, so ist die Kopie innerhalb der nächsten 24 Stunden zuzustellen.
@@ -961,7 +956,7 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 (4) Ist wegen Gefahr im Verzug die Einholung weder einer schriftlichen noch einer mündlichen Anordnung gemäß Abs. 1 möglich, so stehen die im Abs. 2 und 3 geregelten Befugnisse den im § 89 Abs. 2 genannten Organen ausnahmsweise auch ohne Anordnung zu. In diesem Fall sind dem anwesenden Betroffenen die Gründe für die Durchsuchung und für die Annahme von Gefahr im Verzug mündlich bekanntzugeben und in einer Niederschrift festzuhalten.
 (5) Auf Verlangen des Betroffenen sind der Hausdurchsuchung oder Personendurchsuchung bis zu zwei von ihm namhaft gemachte Personen seines Vertrauens, die nicht der gleichen oder einer damit im Zusammenhang stehenden Straftat verdächtigt sind, zuzuziehen. Bei einer Durchsuchung in Abwesenheit des Betroffenen ist, wenn dieser nicht selbst Wohnungsinhaber ist, der Wohnungsinhaber, in dessen Abwesenheit ein Wohnungsgenosse, berechtigt, die Zuziehung der Vertrauenspersonen zu verlangen. Mit der Durchsuchung ist bis zum Eintreffen der Vertrauenspersonen zuzuwarten, sofern hiedurch nicht die Amtshandlung unangemessen verzögert oder ihr Erfolg gefährdet wird. Vertrauenspersonen haben sich jeder Einmengung in eine Hausdurchsuchung oder Personendurchsuchung zu enthalten, widrigenfalls sie entfernt werden können.
 (6) Über das Ergebnis der Durchsuchung ist eine Niederschrift aufzunehmen. Dem Betroffenen ist auf sein Verlangen sogleich oder doch binnen der nächsten 24 Stunden eine Bescheinigung über die Vornahme der Durchsuchung, deren Gründe und deren Ergebnis auszufolgen.
-(7) Jeder, der durch die Durchsuchung in seinem Hausrecht betroffen ist, ist berechtigt, sowohl gegen die Anordnung als auch gegen die Durchführung der Durchsuchung Beschwerde an die Finanzstrafbehörde zweiter Instanz zu erheben. Über diese Beschwerden entscheidet der Vorsitzende des Berufungssenates, der über Rechtsmittel gegen Erkenntnisse des im Abs. 1 genannten Spruchsenates zu entscheiden hätte.
+(7) Jeder, der durch die Durchsuchung in seinem Hausrecht betroffen ist, ist berechtigt, sowohl gegen die Anordnung als auch gegen die Durchführung der Durchsuchung Beschwerde an das Bundesfinanzgericht zu erheben.
 
 ## Art. 1 § 94
 <!-- {"label":"Art. 1 § 94","id":"NOR12043124","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -973,9 +968,9 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 (5) Wird die Öffnung der zu durchsuchenden Räume oder Behältnisse verweigert, so kann sie das mit der Durchsuchung befaßte Organ entweder selbst öffnen oder aber die Öffnung durch andere Personen veranlassen.
 
 ## Art. 1 § 95
-<!-- {"label":"Art. 1 § 95","id":"NOR40047381","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"Art. 1 § 95","id":"NOR40144903","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 95. Zur Personendurchsuchung ist die zu durchsuchende Person auf ihr Verlangen der Finanzstrafbehörde erster Instanz, dem nächsten Finanzamt (Zollamt) oder der nächsten Sicherheitsdienststelle vorzuführen. Diese Vorführung hat stets einzutreten, wenn die Herausgabe der am Körper oder in der Kleidung verborgenen Gegenstände oder die Vornahme der Durchsuchung am Betretungsort untunlich erscheint. Personen dürfen nur von Personen desselben Geschlechts und nicht im Beisein von Personen des anderen Geschlechts durchsucht werden § 94 Abs. 2 gilt sinngemäß.
+§ 95. Zur Personendurchsuchung ist die zu durchsuchende Person auf ihr Verlangen der Finanzstrafbehörde, dem nächsten Finanzamt (Zollamt) oder der nächsten Sicherheitsdienststelle vorzuführen. Diese Vorführung hat stets einzutreten, wenn die Herausgabe der am Körper oder in der Kleidung verborgenen Gegenstände oder die Vornahme der Durchsuchung am Betretungsort untunlich erscheint. Personen dürfen nur von Personen desselben Geschlechts und nicht im Beisein von Personen des anderen Geschlechts durchsucht werden § 94 Abs. 2 gilt sinngemäß.
 
 ## Art. 1 § 96
 <!-- {"label":"Art. 1 § 96","id":"NOR12043126","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -1001,14 +996,14 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 (4) Beweismittel, die unter Verletzung der Bestimmungen des § 84 Abs. 4 erster und letzter Satz, des § 89 Abs. 3, 4, 8 oder 9, des § 103 lit. a bis c oder des § 106 Abs. 2 gewonnen wurden, dürfen zur Fällung des Erkenntnisses (der Strafverfügung) zum Nachteil des Beschuldigten oder der Nebenbeteiligten nicht herangezogen werden.
 
 ## Art. 1 § 99
-<!-- {"label":"Art. 1 § 99","id":"NOR40143691","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 99","id":"NOR40144904","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 99. (1) Die Finanzstrafbehörde ist berechtigt, von jedermann Auskunft für Zwecke des Finanzstrafverfahrens zu verlangen. Die Auskunft ist wahrheitsgemäß nach bestem Wissen und Gewissen zu erteilen. Die Verpflichtung zur Auskunftserteilung schließt die Verbindlichkeit in sich, Urkunden, Daten in allgemein lesbarer Form und andere Unterlagen, die für das Finanzstrafverfahren von Bedeutung sind, vorzulegen oder die Einsichtnahme in diese zu gestatten. Im übrigen gelten die §§ 102 bis 106 und § 108 sinngemäß.
 (2) Die Finanzstrafbehörde ist auch befugt, zur Klärung des Sachverhaltes Nachschauen und Prüfungen im Sinne der Abgaben- oder Monopolvorschriften anzuordnen. Die einschränkenden Bestimmungen des § 148 Abs. 3 und 5 BAO gelten für solche Prüfungen nicht. Die mit einer solchen Maßnahme betrauten Organe haben insoweit auch die Befugnisse der Organe der Finanzstrafbehörden.
 (3) Die Finanzstrafbehörde ist ferner berechtigt, für Zwecke des Finanzstrafverfahrens von den Betreibern öffentlicher Telekommunikationsdienste Auskunft über Namen, Anschrift und Teilnehmernummer eines bestimmten Anschlusses zu verlangen. Die ersuchte Stelle ist verpflichtet, diese Auskunft unverzüglich und kostenlos zu erteilen.
 (4) Die Finanzstrafbehörde ist weiters berechtigt, für Zwecke des Finanzstrafverfahrens von den Betreibern von Postdiensten Auskünfte über Postsendungen zu verlangen. Die ersuchte Stelle ist verpflichtet, diese Auskunft unverzüglich und kostenlos zu erteilen.
 (5) Die Finanzstrafbehörden sind berechtigt, zur Identitätsfeststellung einer Person, die eines Finanzvergehens verdächtig ist oder als Zeuge (Auskunftsperson) in Betracht kommt, deren Namen, Geburtsdatum, Geburtsort, Beruf und Wohnanschrift zu ermitteln. Sie ist auch befugt, deren Größe festzustellen und sie zu fotografieren, soweit dies zur Identitätsfeststellung erforderlich ist. Jede Person ist verpflichtet, in angemessener Weise an der Feststellung ihrer Identität mitzuwirken. Auf Aufforderung ist ihr der Anlass der Identitätsfeststellung mitzuteilen.
-(6) Ersuchen um Auskünfte im Sinne des § 38 Abs. 2 Z 1 BWG sind in Bescheidform an Kredit- oder Finanzinstitute zu richten. In diesem Bescheid ist auch zu verfügen, dass das Auskunftsbegehren und alle damit verbundenen Tatsachen und Vorgänge gegenüber Kunden und Dritten geheim zu halten sind, wenn andernfalls der Erfolg der Ermittlungen gefährdet wäre. Das Kredit- oder Finanzinstitut und dessen Mitarbeiter sind verpflichtet, die verlangten Auskünfte zu erteilen sowie Urkunden und Unterlagen einsehen zu lassen und herauszugeben. Dies hat auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat zu erfolgen, wenn zur Führung der Geschäftsverbindung automatisationsunterstützte Datenverarbeitung verwendet wird. Erklärt das Kredit- oder Finanzinstitut gegen den Bescheid Beschwerde zu erheben, so sind Aufzeichnungen, Datenträger und sonstige Unterlagen unter Siegel zu nehmen und mit der Beschwerde der Finanzstrafbehörde zweiter Instanz vorzulegen. Diese hat in der Beschwerdeentscheidung auch festzustellen, ob diese Beweismittel der Beschlagnahme unterliegen.
+(6) Ersuchen um Auskünfte im Sinne des § 38 Abs. 2 Z 1 BWG sind in Bescheidform an Kredit- oder Finanzinstitute zu richten. In diesem Bescheid ist auch zu verfügen, dass das Auskunftsbegehren und alle damit verbundenen Tatsachen und Vorgänge gegenüber Kunden und Dritten geheim zu halten sind, wenn andernfalls der Erfolg der Ermittlungen gefährdet wäre. Das Kredit- oder Finanzinstitut und dessen Mitarbeiter sind verpflichtet, die verlangten Auskünfte zu erteilen sowie Urkunden und Unterlagen einsehen zu lassen und herauszugeben. Dies hat auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat zu erfolgen, wenn zur Führung der Geschäftsverbindung automatisationsunterstützte Datenverarbeitung verwendet wird. Erklärt das Kredit- oder Finanzinstitut gegen den Bescheid Beschwerde zu erheben, so sind Aufzeichnungen, Datenträger und sonstige Unterlagen unter Siegel zu nehmen und mit der Beschwerde dem Bundesfinanzgericht vorzulegen. Dieses hat in der Beschwerdeentscheidung auch festzustellen, ob diese Beweismittel der Beschlagnahme unterliegen.
 
 ## Art. 1 § 100
 <!-- {"label":"Art. 1 § 100","id":"NOR12043130","since":"1959-01-01"} -->
@@ -1022,13 +1017,13 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 § 101. Die Beweiskraft von öffentlichen und Privaturkunden ist nach den Vorschriften der §§ 292 bis 294, 296, 310 und 311 ZPO. zu beurteilen.
 
 ## Art. 1 § 102
-<!-- {"label":"Art. 1 § 102","id":"NOR12043132","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 102","id":"NOR40144905","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **3. Zeugen.**
 § 102. (1) Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, ist jedermann verpflichtet, als Zeuge über alle ihm bekannten, für ein Finanzstrafverfahren maßgebenden Tatsachen auszusagen.
 (2) Wenn die Finanzstrafbehörde das persönliche Erscheinen des Zeugen für erforderlich erachtet, hat sie ihn vorzuladen. In der Vorladung ist anzugeben, was den Gegenstand der Vernehmung bildet und welche Beweismittel und Gegenstände (Abs. 4) mitzubringen sind. Die Bekanntgabe des Gegenstandes der Vernehmung hat insoweit zu unterbleiben, als besondere Umstände die Befürchtung rechtfertigen, daß hiedurch die Untersuchung erschwert werden könnte.
 (3) Wenn die Finanzstrafbehörde das persönliche Erscheinen des Zeugen nicht für erforderlich erachtet, kann die Aussage des Zeugen auch schriftlich eingeholt und abgegeben werden.
-(4) Soweit jemand als Zeuge zur Aussage verpflichtet ist, hat er auf Verlangen der Finanzstrafbehörde auch Schriftstücke, Urkunden und die einschlägigen Stellen seiner Geschäftsbücher zur Einsicht vorzulegen, die sich auf bestimmt zu bezeichnende Tatsachen beziehen; er hat Gegenstände, die er für den Beschuldigten verwahrt, vorzulegen und Einsicht in verschlossene Behältnisse zu gewähren, die er dem Beschuldigten überlassen hat.
+(4) Soweit jemand als Zeuge zur Aussage verpflichtet ist, hat er auf Verlangen der Finanzstrafbehörde auch Schriftstücke, Urkunden, die einschlägigen Stellen seiner Geschäftsbücher und Daten in allgemein lesbarer Form zur Einsicht vorzulegen, die sich auf bestimmt zu bezeichnende Tatsachen beziehen; er hat Gegenstände, die er für den Beschuldigten verwahrt, vorzulegen und Einsicht in verschlossene Behältnisse zu gewähren, die er dem Beschuldigten überlassen hat.
 
 ## Art. 1 § 103
 <!-- {"label":"Art. 1 § 103","id":"NOR12043133","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1127,39 +1122,39 @@ Die Anwendung gelinderer Mittel ist aufzuheben, sobald ihre Voraussetzungen nich
 (4) Das Ergebnis der Beweisaufnahmen (Abs. 1 und 2) ist in einer Niederschrift festzuhalten, in der auch durchgeführte Vereidigungen ersichtlich zu machen sind; für diese Niederschrift gelten § 87 Abs. 3 bis 6 und § 88 BAO sinngemäß. Der vernommenen Person ist auf ihr spätestens unmittelbar nach Beginn der Beweisaufnahme gestelltes Verlangen eine Ausfertigung der Niederschrift auszufolgen, wenn nicht besondere Umstände befürchten lassen, daß durch die Ausfolgung die Untersuchung erschwert werden könnte.
 
 ## Art. 1 § 115
-<!-- {"label":"Art. 1 § 115","id":"NOR12043145","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 115","id":"NOR40144906","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **VI. Hauptstück.**
-Gang des Verfahrens.
+**Gang des Verfahrens.**
 **A. Untersuchungsverfahren.**
-§ 115. Die Finanzstrafbehörde erster Instanz hat im Untersuchungsverfahren den für die Erledigung der Strafsache maßgebenden Sachverhalt von Amts wegen festzustellen und dem Beschuldigten sowie den Nebenbeteiligten Gelegenheit zu geben, ihre Rechte und rechtlichen Interessen geltend zu machen.
+§ 115. Die Finanzstrafbehörde hat im Untersuchungsverfahren den für die Erledigung der Strafsache maßgebenden Sachverhalt von Amts wegen festzustellen und dem Beschuldigten sowie den Nebenbeteiligten Gelegenheit zu geben, ihre Rechte und rechtlichen Interessen geltend zu machen.
 
 ## Art. 1 § 116
-<!-- {"label":"Art. 1 § 116","id":"NOR12043146","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 116","id":"NOR40144907","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 116. (1) Die Finanzstrafbehörde erster Instanz hat den Beschuldigten zur Vernehmung vorzuladen oder ihn aufzufordern, sich bis zu einem bestimmten Zeitpunkt schriftlich zu rechtfertigen. Dies kann gelegentlich der Verständigung von der Einleitung des Strafverfahrens geschehen.
+§ 116. (1) Die Finanzstrafbehörde hat den Beschuldigten zur Vernehmung vorzuladen oder ihn aufzufordern, sich bis zu einem bestimmten Zeitpunkt schriftlich zu rechtfertigen. Dies kann gelegentlich der Verständigung von der Einleitung des Strafverfahrens geschehen.
 (2) Ist bereits eine Beschuldigtenvernehmung gemäß § 83 Abs. 3 erfolgt, so kann eine Vorladung oder Aufforderung zur schriftlichen Rechtfertigung unterbleiben.
 
 ## Art. 1 § 117
-<!-- {"label":"Art. 1 § 117","id":"NOR12057321","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
+<!-- {"label":"Art. 1 § 117","id":"NOR40144908","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 117. (1) In der Vorladung des Beschuldigten und in der Aufforderung zur schriftlichen Rechtfertigung sind die zur Last gelegte Tat sowie die in Betracht kommende Strafbestimmung zu bezeichnen. Der Beschuldigte ist auch aufzufordern, die seiner Verteidigung dienlichen Beweismittel mitzubringen oder der Behörde so rechtzeitig anzuzeigen, daß sie zur Vernehmung noch herbeigeschafft werden können.
-(2) Ein Beschuldigter, der einer Vorladung, mit der sein persönliches Erscheinen ausdrücklich gefordert wurde, nicht entsprochen hat, ohne durch Krankheit, Behinderung oder ein sonstiges begründetes Hindernis vom Erscheinen abgehalten zu sein, kann, wenn dies zur Feststellung des maßgebenden Sachverhaltes (§ 115) geboten ist, auf Grund einer schriftlichen Anordnung der Finanzstrafbehörde erster Instanz durch die im § 89 Abs. 2 genannten Organe zwangsweise vorgeführt werden, wenn dies in der Vorladung angedroht war. Die Sicherheitsdienststellen haben den Vorführungsersuchen der Finanzstrafbehörde zu entsprechen.
+(2) Ein Beschuldigter, der einer Vorladung, mit der sein persönliches Erscheinen ausdrücklich gefordert wurde, nicht entsprochen hat, ohne durch Krankheit, Behinderung oder ein sonstiges begründetes Hindernis vom Erscheinen abgehalten zu sein, kann, wenn dies zur Feststellung des maßgebenden Sachverhaltes (§ 115) geboten ist, auf Grund einer schriftlichen Anordnung der Finanzstrafbehörde durch die im § 89 Abs. 2 genannten Organe zwangsweise vorgeführt werden, wenn dies in der Vorladung angedroht war. Die Sicherheitsdienststellen haben den Vorführungsersuchen der Finanzstrafbehörde zu entsprechen.
 
 ## Art. 1 § 118
-<!-- {"label":"Art. 1 § 118","id":"NOR12043148","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 118","id":"NOR40144909","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 118. Ist eine Vorladung zur Beschuldigtenvernehmung oder eine Aufforderung zur schriftlichen Rechtfertigung im Sinne des § 116 Abs. 1 im Interesse der Wahrheitsfindung untunlich , so kann die Finanzstrafbehörde erster Instanz hievon Abstand nehmen; es muß jedoch auch in diesem Fall dem Beschuldigten Gelegenheit zur Rechtfertigung gegeben werden.
+§ 118. Ist eine Vorladung zur Beschuldigtenvernehmung oder eine Aufforderung zur schriftlichen Rechtfertigung im Sinne des § 116 Abs. 1 im Interesse der Wahrheitsfindung untunlich, so kann die Finanzstrafbehörde hievon Abstand nehmen; es muß jedoch auch in diesem Fall dem Beschuldigten Gelegenheit zur Rechtfertigung gegeben werden.
 
 ## Art. 1 § 119
-<!-- {"label":"Art. 1 § 119","id":"NOR12043149","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 119","id":"NOR40144910","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 119. Zur Untersuchung des Sachverhaltes kann die Finanzstrafbehörde erster Instanz Ermittlungen und Beweisaufnahmen jeder Art selbst durchführen oder andere Dienststellen der Bundesfinanzverwaltung um deren Durchführung ersuchen.
+§ 119. Zur Untersuchung des Sachverhaltes kann die Finanzstrafbehörde Ermittlungen und Beweisaufnahmen jeder Art selbst durchführen oder andere Dienststellen der Bundesfinanzverwaltung um deren Durchführung ersuchen.
 
 ## Art. 1 § 120
-<!-- {"label":"Art. 1 § 120","id":"NOR40032076","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 120","id":"NOR40144911","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 120. (1) Die Finanzstrafbehörde erster Instanz ist berechtigt, zur Durchführung der Finanzstrafrechtspflege mit allen Dienststellen der Gebietskörperschaften einschließlich jener der Post- und Telegraphenverwaltung, ferner mit anderen Körperschaften des öffentlichen Rechtes und mit der Oesterreichischen Nationalbank in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartige Ersuchschreiben sind mit möglichster Beschleunigung zu beantworten oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
+§ 120. (1) Die Finanzstrafbehörde ist berechtigt, zur Durchführung der Finanzstrafrechtspflege mit allen Dienststellen der Gebietskörperschaften einschließlich jener der Post- und Telegraphenverwaltung, ferner mit anderen Körperschaften des öffentlichen Rechtes und mit der Oesterreichischen Nationalbank in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartige Ersuchschreiben sind mit möglichster Beschleunigung zu beantworten oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
 (2) Die Beantwortung von Ersuchschreiben gemäß Abs. 1, die sich auf Straftaten einer bestimmten Person beziehen, darf mit dem Hinweis auf bestehende gesetzliche Verpflichtungen zur Verschwiegenheit oder darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind oder wenn der Beantwortung überwiegende öffentliche Interessen entgegenstehen, die im einzelnen anzuführen und zu begründen sind.
 (3) Die im § 158 Abs. 4 BAO den Abgabenbehörden eingeräumten Befugnisse stehen auch den Finanzstrafbehörden für Zwecke des Finanzstrafverfahrens zu.
 
@@ -1169,30 +1164,30 @@ Gang des Verfahrens.
 § 121. Kommt der Beschuldigte im Verlauf des Untersuchungsverfahrens einer Vorladung oder sonstigen amtlichen Aufforderung nicht nach, so hindert dies nicht den weiteren Ablauf des Untersuchungsverfahrens; § 115 wird hiedurch nicht berührt.
 
 ## Art. 1 § 122
-<!-- {"label":"Art. 1 § 122","id":"NOR12043152","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 122","id":"NOR40144912","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 122. (1) Die Finanzstrafbehörde erster Instanz hat Verfallsbeteiligte sowie Haftungsbeteiligte, deren Haftung in Anspruch genommen werden soll, dem Verfahren zuzuziehen, wenn ihr Aufenthalt bekannt ist. Ist ihr Aufenthalt unbekannt, so ist, wenn die Wichtigkeit der Sache es erfordert, für sie ein Kurator zu bestellen; für die Bestellung gilt § 147 sinngemäß. Den zugezogenen Nebenbeteiligten ist die Person des Beschuldigten und die diesem zur Last gelegte Tat bekanntzugeben; Verfallsbeteiligten auch der verfallsbedrohte Gegenstand.
+§ 122. (1) Die Finanzstrafbehörde hat Verfallsbeteiligte sowie Haftungsbeteiligte, deren Haftung in Anspruch genommen werden soll, dem Verfahren zuzuziehen, wenn ihr Aufenthalt bekannt ist. Ist ihr Aufenthalt unbekannt, so ist, wenn die Wichtigkeit der Sache es erfordert, für sie ein Kurator zu bestellen; für die Bestellung gilt § 147 sinngemäß. Den zugezogenen Nebenbeteiligten ist die Person des Beschuldigten und die diesem zur Last gelegte Tat bekanntzugeben; Verfallsbeteiligten auch der verfallsbedrohte Gegenstand.
 (2) Von der Zuziehung nach Abs. 1 kann abgesehen werden, wenn dies zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft des Beschuldigten dienlich scheint. In solchen Fällen ist die Entscheidung über den Verfall oder Wertersatz sowie über die Rechte des Verfallsbeteiligten oder über die Inanspruchnahme des Haftungsbeteiligten einem abgesonderten Verfahren (§ 149) vorzubehalten.
 (3) § 121 gilt sinngemäß auch für Nebenbeteiligte.
 
 ## Art. 1 § 123
-<!-- {"label":"Art. 1 § 123","id":"NOR12043153","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 123","id":"NOR40144913","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 123. (1) Die Finanzstrafbehörde erster Instanz ist berechtigt, Vorfragen, die als Hauptfragen von anderen Verwaltungsbehörden oder von den Gerichten zu entscheiden wären, nach der über die maßgebenden Verhältnisse gewonnenen eigenen Anschauung zu beurteilen und diese Beurteilung ihrer Entscheidung zugrunde zu legen.
+§ 123. (1) Die Finanzstrafbehörde ist berechtigt, Vorfragen, die als Hauptfragen von anderen Verwaltungsbehörden oder von den Gerichten zu entscheiden wären, nach der über die maßgebenden Verhältnisse gewonnenen eigenen Anschauung zu beurteilen und diese Beurteilung ihrer Entscheidung zugrunde zu legen.
 (2) An Entscheidungen der Gerichte, mit denen im Finanzstrafverfahren auftauchende privatrechtliche Vorfragen als Hauptfragen entschieden worden sind, sind die Finanzstrafbehörden nicht gebunden, es sei denn, daß in dem Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
 ## Art. 1 § 124
-<!-- {"label":"Art. 1 § 124","id":"NOR40123247","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 124","id":"NOR40144914","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 124. (1) Wenn im Zuge des Untersuchungsverfahrens festgestellt wird, daß die dem Beschuldigten zur Last gelegte Tat nicht erwiesen werden kann oder daß einer der im § 82 Abs. 3 lit. b bis e genannten Gründe vorliegt, so hat die Finanzstrafbehörde erster Instanz das Strafverfahren mit Bescheid einzustellen. Ausfertigungen des Bescheides sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen. Gegen diesen Bescheid ist ein Rechtsmittel unzulässig. Der Beschuldigte hat nach Ablauf von sechs Monaten ab der Einleitung des Finanzstrafverfahrens oder der Rechtskraft der Entscheidung über einen solchen Antrag das Recht, die Einstellung des Untersuchungsverfahrens aus den oben genannten Gründen zu beantragen. Die Abweisung dieses Antrags hat mit Bescheid zu erfolgen. Nach Abschluss des Untersuchungsverfahrens noch unerledigte Anträge auf Einstellung oder Beschwerden gegen Abweisungsbescheide sind gegenstandslos.
-(2) Obliegt die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses einem Spruchsenat (§ 58 Abs. 2), so hat der Vorstand der Finanzstrafbehörde erster Instanz einen Amtsbeauftragten zu bestellen. Als Amtsbeauftragter kann auch ein Organ der Finanzstrafbehörde tätig werden, das vom Vorstand der Finanzstrafbehörde erster Instanz ständig mit der Funktion eines Amtsbeauftragten betraut wurde. Der Amtsbeauftragte hat die Akten dem Spruchsenat mit seiner schriftlichen Stellungnahme zu den Ergebnissen des Untersuchungsverfahrens zuzuleiten. Die Stellungnahme hat insbesondere die deutliche Beschreibung der dem Beschuldigten zur Last gelegten Tat unter Angabe der anzuwendenden Strafvorschrift und des strafbestimmenden Wertbetrages zu enthalten und die Beweismittel zu bezeichnen. Ausfertigungen der Stellungnahme sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen.
+§ 124. (1) Wenn im Zuge des Untersuchungsverfahrens festgestellt wird, daß die dem Beschuldigten zur Last gelegte Tat nicht erwiesen werden kann oder daß einer der im § 82 Abs. 3 lit. b bis e genannten Gründe vorliegt, so hat die Finanzstrafbehörde das Strafverfahren mit Bescheid einzustellen. Ausfertigungen des Bescheides sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen. Gegen diesen Bescheid ist ein Rechtsmittel unzulässig. Der Beschuldigte hat nach Ablauf von sechs Monaten ab der Einleitung des Finanzstrafverfahrens oder der Rechtskraft der Entscheidung über einen solchen Antrag das Recht, die Einstellung des Untersuchungsverfahrens aus den oben genannten Gründen zu beantragen. Die Abweisung dieses Antrags hat mit Bescheid zu erfolgen. Nach Abschluss des Untersuchungsverfahrens noch unerledigte Anträge auf Einstellung oder Beschwerden gegen Abweisungsbescheide sind gegenstandslos.
+(2) Obliegt die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses einem Spruchsenat (§ 58 Abs. 2), so hat der Vorstand der Finanzstrafbehörde einen Amtsbeauftragten zu bestellen. Als Amtsbeauftragter kann auch ein Organ der Finanzstrafbehörde tätig werden, das vom Vorstand der Finanzstrafbehörde ständig mit der Funktion eines Amtsbeauftragten betraut wurde. Der Amtsbeauftragte hat die Akten dem Spruchsenat mit seiner schriftlichen Stellungnahme zu den Ergebnissen des Untersuchungsverfahrens zuzuleiten. Die Stellungnahme hat insbesondere die deutliche Beschreibung der dem Beschuldigten zur Last gelegten Tat unter Angabe der anzuwendenden Strafvorschrift und des strafbestimmenden Wertbetrages zu enthalten und die Beweismittel zu bezeichnen. Ausfertigungen der Stellungnahme sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen.
 
 ## Art. 1 § 125
-<!-- {"label":"Art. 1 § 125","id":"NOR40123248","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 125","id":"NOR40144915","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **B. Mündliche Verhandlung; Beschlußfassung der Spruchsenate.**
 § 125. (1) Stellt der Vorsitzende des Spruchsenates, dem gemäß § 124 Abs. 2 die Akten zugeleitet wurden, fest, dass Ergänzungen des Untersuchungsverfahrens erforderlich sind, so kann er diese anordnen. Stellt er hingegen, allenfalls auch erst nach Ergänzung des Untersuchungsverfahrens, fest, dass die Voraussetzungen für das Tätigwerden des Spruchsenates nicht gegeben sind, so hat er dies mit Bescheid auszusprechen; dieser Bescheid ist dem Beschuldigten, dem gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten und dem Amtsbeauftragten zuzustellen und kann von diesen mit Beschwerde angefochten werden. Andernfalls hat der Vorsitzende des Spruchsenates die mündliche Verhandlung so anzuberaumen, dass in der Regel zwischen der Zustellung der Vorladungen und dem Tag der mündlichen Verhandlung ein Zeitraum von wenigstens zwei Wochen liegt. Zur mündlichen Verhandlung sind unter Bekanntgabe der Namen der Senatsmitglieder, des Schriftführers und des Amtsbeauftragten der Beschuldigte und die gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten vorzuladen. Ist der Beschuldigte durch einen Verteidiger vertreten, so ist diesem die Anberaumung der mündlichen Verhandlung bekannt zu geben. Dem Amtsbeauftragten ist im Verfahren vor dem Spruchsenat Akteneinsicht und Parteiengehör zu gewähren.
-(2) Obliegt die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses nicht einem Spruchsenat, so hat die Finanzstrafbehörde erster Instanz die mündliche Verhandlung nach Maßgabe des Abs. 1 anzuberaumen. Das gleiche gilt, wenn der Spruchsenat festgestellt hat, daß die Voraussetzungen für sein Tätigwerden nicht gegeben sind; in diesem Fall darf der Bestrafung bei den im § 53 Abs. 2 bezeichneten Finanzvergehen kein 15 000 Euro, bei allen übrigen Finanzvergehen kein 33 000 Euro übersteigender strafbestimmender Wertbetrag (§ 58 Abs. 2 lit. a) zugrunde gelegt werden.
+(2) Obliegt die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses nicht einem Spruchsenat, so hat die Finanzstrafbehörde die mündliche Verhandlung nach Maßgabe des Abs. 1 anzuberaumen. Das gleiche gilt, wenn der Spruchsenat festgestellt hat, daß die Voraussetzungen für sein Tätigwerden nicht gegeben sind; in diesem Fall darf der Bestrafung bei den im § 53 Abs. 2 bezeichneten Finanzvergehen kein 15 000 Euro, bei allen übrigen Finanzvergehen kein 33 000 Euro übersteigender strafbestimmender Wertbetrag (§ 58 Abs. 2 lit. a) zugrunde gelegt werden.
 (3) Die mündliche Verhandlung unterbleibt, wenn der Beschuldigte und die gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten auf die Durchführung einer solchen verzichtet haben. Von der Durchführung einer mündlichen Verhandlung kann abgesehen werden, wenn das Verfahren einzustellen ist.
 
 ## Art. 1 § 126
@@ -1201,7 +1196,7 @@ Gang des Verfahrens.
 § 126. Kommt der Beschuldigte oder ein Nebenbeteiligter einer Vorladung zu einer gemäß § 125 anberaumten mündlichen Verhandlung oder einer sonstigen amtlichen Aufforderung nicht nach, ohne durch Krankheit, Behinderung oder ein sonstiges begründetes Hindernis abgehalten zu sein, so hindert dies nicht die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses auf Grund der Verfahrensergebnisse. Der Beschuldigte kann jedoch unter den Voraussetzungen des § 117 Abs. 2 vorgeführt werden, wobei die Unterstützung durch die Organe des öffentlichen Sicherheitsdienstes in Anspruch genommen werden kann.
 
 ## Art. 1 § 127
-<!-- {"label":"Art. 1 § 127","id":"NOR40154155","since":"2013-08-01","amended_by":"BGBl. I Nr. 155/2013"} -->
+<!-- {"label":"Art. 1 § 127","id":"NOR40154160","since":"2014-01-01","amended_by":"BGBl. I Nr. 155/2013"} -->
 
 § 127. (1) Die mündliche Verhandlung wird vom Vorsitzenden des Spruchsenates, in den Fällen des § 125 Abs. 2 von einem Einzelbeamten der Finanzstrafbehörde erster Instanz geleitet (Verhandlungsleiter). Der mündlichen Verhandlung ist ein Schriftführer und wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos, hochgradig hörbehindert oder stumm ist, ein Dolmetscher gemäß § 57 Abs. 4 beizuziehen. Der Verhandlungsleiter kann, wenn er es für notwendig erachtet, die mündliche Verhandlung vertagen.
 (2) Die mündliche Verhandlung vor dem Spruchsenat ist öffentlich.
@@ -1230,20 +1225,20 @@ Die Öffentlichkeit ist auszuschließen:
 § 129. Der mündlichen Verhandlung vor dem Spruchsenat haben alle Mitglieder des Senates und der Amtsbeauftragte (§ 124 Abs. 2) beizuwohnen. Der Amtsbeauftragte nimmt an den Beratungen des Senates nicht teil.
 
 ## Art. 1 § 130
-<!-- {"label":"Art. 1 § 130","id":"NOR12043160","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 130","id":"NOR40144917","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 130. (1) Für den Ablauf der mündlichen Verhandlung vor dem Spruchsenat gelten die Bestimmungen der § 128 mit der Maßgabe, daß
-- a) die Darstellung des Sachverhaltes und der Ergebnisse des Untersuchungsverfahrens dem Beamten des höheren Finanzdienstes obliegt, der dem Senat angehört;
+- a) die Darstellung des Sachverhaltes und der Ergebnisse des Untersuchungsverfahrens dem Behördenbeisitzer obliegt, der dem Senat angehört;
 - b) der Amtsbeauftragte Beweisanträge stellen kann;
 - c) das Recht der Fragestellung auch den Mitgliedern des Spruchsenates und dem Amtsbeauftragten zusteht.
 (2) Nach Beendigung der Beweisaufnahmen erhält zuerst der Amtsbeauftragte das Wort, um die Ergebnisse der Beweisführung zusammenzufassen und hinsichtlich der Schuld des Beschuldigten sowie wegen der gegen ihn anzuwendenden Strafbestimmungen Anträge zu stellen und zu begründen. Einen bestimmten Antrag über Art und Höhe der Strafe hat der Amtsbeauftragte nicht zu stellen.
 (3) Dem Beschuldigten und den Nebenbeteiligten steht das Recht zu, auf die Ausführungen des Amtsbeauftragten zu antworten. Findet dieser hierauf etwas zu erwidern, so gebührt dem Beschuldigten jedenfalls das Schlußwort. Sodann hat der Verhandlungsleiter den Schluß der mündlichen Verhandlung bekanntzugeben.
 
 ## Art. 1 § 131
-<!-- {"label":"Art. 1 § 131","id":"NOR12043161","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 131","id":"NOR40144918","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 131. (1) Jeder Abstimmung eines Senates hat eine Beratung voranzugehen, an der alle Mitglieder des Senates teilzunehmen haben. Der Schriftführer ist beizuziehen.
-(2) Der Laienbeisitzer gibt seine Stimme als erster ab; ihm folgt der Beamte des höheren Finanzdienstes. Der Vorsitzende stimmt zuletzt.
+(2) Der Laienbeisitzer gibt seine Stimme als erster ab; ihm folgt der Behördenbeisitzer. Der Vorsitzende stimmt zuletzt.
 (3) Zu jedem Beschluß eines Senates ist mehr als die Hälfte der Stimmen erforderlich.
 (4) Teilen sich die Stimmen in mehr als zwei verschiedene Meinungen, sodaß keine dieser Meinungen die erforderliche Mehrheit für sich hat, hat der Vorsitzende die Erreichung eines Beschlusses dadurch zu versuchen, daß er die Frage teilt und über die Teilfrage abstimmen läßt. Bleibt dieser Versuch erfolglos, so wird die dem Beschuldigten nachteiligste Stimme der zunächst minder nachteiligen zugezählt.
 (5) Gehen die Ansichten darüber auseinander, welche von zwei Meinungen für den Beschuldigten minder nachteilig ist, so ist darüber besonders abzustimmen.
@@ -1260,15 +1255,15 @@ Die Öffentlichkeit ist auszuschließen:
 § 133. Über die Beratung und Abstimmung des Senates ist eine gesonderte Niederschrift aufzunehmen, die vom Vorsitzenden und vom Schriftführer zu unterfertigen ist. Beratung und Abstimmung des Senates sind geheim.
 
 ## Art. 1 § 134
-<!-- {"label":"Art. 1 § 134","id":"NOR12043164","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 134","id":"NOR40144919","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 134. Im Verfahren vor dem Spruchsenat hat der Vorsitzende nach Schluß der mündlichen Verhandlung auf Grund der Ergebnisse der Beratung und Abstimmung das Erkenntnis öffentlich zu verkünden und hiebei die wesentlichen Entscheidungsgründe bekanntzugeben. War die Öffentlichkeit der mündlichen Verhandlung ausgeschlossen, so ist sie auch bei der Bekanntgabe der Entscheidungsgründe des Erkenntnisses auszuschließen, soweit dabei Verhältnisse oder Umstände zur Sprache kommen, die unter die Geheimhaltungspflicht nach § 48a BAO fallen. Im Verfahren vor dem Einzelbeamten ist die Verkündung des Erkenntnisses nicht öffentlich; das Erkenntnis kann auch der schriftlichen Ausfertigung vorbehalten werden.
+§ 134. Im Verfahren vor dem Spruchsenat hat der Vorsitzende nach Schluß der mündlichen Verhandlung auf Grund der Ergebnisse der Beratung und Abstimmung das Erkenntnis öffentlich zu verkünden und hiebei die wesentlichen Entscheidungsgründe bekanntzugeben. War die Öffentlichkeit der mündlichen Verhandlung ausgeschlossen, so ist sie auch bei der Bekanntgabe der Entscheidungsgründe des Erkenntnisses auszuschließen, soweit dabei Verhältnisse oder Umstände zur Sprache kommen, die unter die Geheimhaltungspflicht nach § 48a BAO fallen. Im Verfahren vor dem Einzelbeamten ist die Verkündung des Erkenntnisses nicht öffentlich; das Erkenntnis kann auch der schriftlichen Ausfertigung vorbehalten werden. Nach mündlicher Verkündung des Erkenntnisses hat der Verhandlungsleiter Belehrung über das Erfordernis der Anmeldung einer Beschwerde zu erteilen.
 
 ## Art. 1 § 135
-<!-- {"label":"Art. 1 § 135","id":"NOR40123249","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 135","id":"NOR40144920","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 135. (1) Der Ablauf der mündlichen Verhandlung ist durch den Schriftführer, erforderlichenfalls nach den Angaben des Verhandlungsleiters, festzuhalten. Die Niederschrift hat zu enthalten
-- a) die Bezeichnung der Finanzstrafbehörde erster Instanz, den Namen des Verhandlungsleiters, im Verfahren vor einem Spruchsenat die Namen der Mitglieder des Spruchsenates und des Amtsbeauftragten; den Namen des Schriftführers;
+- a) die Bezeichnung der Finanzstrafbehörde, den Namen des Verhandlungsleiters, im Verfahren vor einem Spruchsenat die Namen der Mitglieder des Spruchsenates und des Amtsbeauftragten; den Namen des Schriftführers;
 - b) Vor- und Zunamen, Tag und Ort der Geburt, Staatsbürgerschaft, Familienstand, Beschäftigung und Wohnort des Beschuldigten und, soweit solche am Strafverfahren beteiligt sind, auch Vor- und Zunamen, Beschäftigung und Wohnort der Nebenbeteiligten;
 - c) die Namen der als Verteidiger und Bevollmächtigte auftretenden Personen;
 - d) die deutliche Bezeichnung der dem Beschuldigten zur Last gelegten Tat;
@@ -1286,10 +1281,10 @@ Die Öffentlichkeit ist auszuschließen:
 (2) Im Verfahren vor dem Spruchsenat kann dieser im Spruch des Erkenntnisses aussprechen, dass im Falle einer nach § 15 Abs. 3 verhängten Freiheitsstrafe eine Anhaltung im elektronisch überwachten Hausarrest (§ 156b StVG) zur Gänze oder für einen bestimmten Zeitraum nicht in Betracht kommt, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass eine solche Anhaltung nicht genügen werde, um den Bestraften von weiteren strafbaren Handlungen abzuhalten, oder es ausnahmsweise der Vollstreckung der Strafe in einer Anstalt bedarf, um der Begehung strafbarer Handlungen durch andere entgegen zu wirken. Dabei sind insbesondere die Art der Tat, die Person des Täters, der Grad seiner Schuld, sein Vorleben und sein Verhalten nach der Tat zu berücksichtigen.
 
 ## Art. 1 § 137
-<!-- {"label":"Art. 1 § 137","id":"NOR40143692","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 137","id":"NOR40144921","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 137. Die Ausfertigung des Erkenntnisses hat zu enthalten:
-- a) Die Bezeichnung der Finanzstrafbehörde erster Instanz; wenn eine mündliche Verhandlung stattgefunden hat, die Namen des Verhandlungsleiters und des Schriftführers; bei Erkenntnissen eines Spruchsenates auch die Namen der Senatsmitglieder und des Amtsbeauftragten;
+- a) Die Bezeichnung der Finanzstrafbehörde; wenn eine mündliche Verhandlung stattgefunden hat, die Namen des Verhandlungsleiters und des Schriftführers; bei Erkenntnissen eines Spruchsenates auch die Namen der Senatsmitglieder und des Amtsbeauftragten;
 - b) Vor- und Zunamen, Tag und Ort der Geburt sowie Beschäftigung und Wohnort des Beschuldigten; Vor- und Zunamen sowie Wohnort der Nebenbeteiligten; die Namen des Verteidigers und der Bevollmächtigten;
 - c) den Spruch;
 - d) die Begründung;
@@ -1313,39 +1308,39 @@ Die Öffentlichkeit ist auszuschließen:
 - i) in den Fällen des § 122 Abs. 2 den Vorbehalt der Entscheidung.
 
 ## Art. 1 § 139
-<!-- {"label":"Art. 1 § 139","id":"NOR12043169","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 139","id":"NOR40144922","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 139. Die Begründung hat sich auf alle Teile des Spruches (§ 138) zu erstrecken; sie hat in gedrängter Darstellung, aber mit voller Bestimmtheit anzugeben, welche Tatsachen die Finanzstrafbehörde erster Instanz als erwiesen oder als nicht erwiesen angenommen hat und aus welchen Gründen dies geschehen ist, ferner, von welchen Erwägungen sie bei der Würdigung der vorgebrachten Einwendungen und bei der Entscheidung von Rechtsfragen geleitet wurde.
+§ 139. Die Begründung hat sich auf alle Teile des Spruches (§ 138) zu erstrecken; sie hat in gedrängter Darstellung, aber mit voller Bestimmtheit anzugeben, welche Tatsachen die Finanzstrafbehörde als erwiesen oder als nicht erwiesen angenommen hat und aus welchen Gründen dies geschehen ist, ferner, von welchen Erwägungen sie bei der Würdigung der vorgebrachten Einwendungen und bei der Entscheidung von Rechtsfragen geleitet wurde.
 
 ## Art. 1 § 140
-<!-- {"label":"Art. 1 § 140","id":"NOR12043170","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 140","id":"NOR40144923","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 140. (1) Die Rechtsmittelbelehrung hat anzugeben, ob das Erkenntnis noch einem weiteren Rechtszug unterliegt oder nicht und bejahendenfalls, innerhalb welcher Frist und bei welcher Behörde das Rechtsmittel einzubringen ist. Die Rechtsmittelbelehrung hat, wenn ein Rechtsmittel zulässig ist, darauf hinzuweisen, daß dieses begründet werden muß.
+§ 140. (1) Die Rechtsmittelbelehrung hat anzugeben, ob gegen das Erkenntnis eine Beschwerde zulässig ist oder nicht und bejahendenfalls, innerhalb welcher Frist und bei welcher Behörde sie einzubringen ist. Die Rechtsmittelbelehrung hat, wenn ein Rechtsmittel zulässig ist, darauf hinzuweisen, daß dieses begründet werden muß.
 (2) Enthält das Erkenntnis keine Rechtsmittelbelehrung oder keine Angaben über die Rechtsmittelfrist oder erklärt es zu Unrecht ein Rechtsmittel für unzulässig, so wird die Rechtsmittelfrist nicht in Lauf gesetzt.
 (3) Ist in dem Erkenntnis eine längere als die gesetzliche Frist angegeben, so ist das innerhalb der angegebenen Frist eingebrachte Rechtsmittel rechtzeitig.
 (4) Enthält das Erkenntnis keine oder eine unrichtige Angabe über die Behörde, bei welcher das Rechtsmittel einzubringen ist, so ist das Rechtsmittel richtig eingebracht, wenn es bei der Behörde, die das Erkenntnis ausgefertigt hat, oder bei der angegebenen Behörde eingebracht wurde.
 (5) In der Zahlungsaufforderung ist der Beschuldigte aufzufordern, die Geldstrafe, den Wertersatz und die Kosten bei Fälligkeit zu bezahlen; die Aufforderung hat den Hinweis zu enthalten, daß bei Nichtzahlung die Zwangsvollstreckung durchgeführt und bei Uneinbringlichkeit der Geldstrafe und des Wertersatzes die Ersatzfreiheitsstrafe vollzogen werden muß.
 
 ## Art. 1 § 141
-<!-- {"label":"Art. 1 § 141","id":"NOR40123251","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 141","id":"NOR40144924","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 141. (1) Das Erkenntnis ist schriftlich auszufertigen. Ausfertigungen des Erkenntnisses sind dem Beschuldigten, den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten und dem Amtsbeauftragten zuzustellen.
-(2) Ist in einem Gesetz vorgesehen, daß die Bestrafung wegen eines Finanzvergehens den Verlust eines Rechtes nach sich zieht oder nach sich ziehen könnte, so hat die Finanzstrafbehörde erster Instanz die rechtskräftige Bestrafung der in Betracht kommenden Stelle bekanntzugeben. Sofern dieser Stelle nicht schon nach anderen gesetzlichen Bestimmungen eine Ausfertigung des Erkenntnisses zugestellt werden muß, ist ihr auf ihr Ersuchen eine Ausfertigung zu übersenden.
-(3) Waren alle zur Erhebung einer Berufung berechtigten Personen bei der mündlichen Verkündung des Erkenntnisses anwesend oder vertreten und wurde ein Rechtsmittel nicht fristgerecht angemeldet (§ 150 Abs. 4), kann eine vereinfachte schriftliche Ausfertigung des Erkenntnisses ergehen. Diese hat die in § 137 angeführten Elemente mit Ausnahme der Begründung zu enthalten.
+(2) Ist in einem Gesetz vorgesehen, daß die Bestrafung wegen eines Finanzvergehens den Verlust eines Rechtes nach sich zieht oder nach sich ziehen könnte, so hat die Finanzstrafbehörde die rechtskräftige Bestrafung der in Betracht kommenden Stelle bekanntzugeben. Sofern dieser Stelle nicht schon nach anderen gesetzlichen Bestimmungen eine Ausfertigung des Erkenntnisses zugestellt werden muß, ist ihr auf ihr Ersuchen eine Ausfertigung zu übersenden.
+(3) Waren alle zur Erhebung einer Beschwerde berechtigten Personen bei der mündlichen Verkündung des Erkenntnisses anwesend oder vertreten und wurde ein Rechtsmittel nicht fristgerecht angemeldet (§ 150 Abs. 4), kann eine vereinfachte schriftliche Ausfertigung des Erkenntnisses ergehen. Diese hat die in § 137 angeführten Elemente mit Ausnahme der Begründung zu enthalten.
 
 ## Art. 1 § 142
-<!-- {"label":"Art. 1 § 142","id":"NOR12043172","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 142","id":"NOR40144925","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **D. Sonderbestimmung für Freiheitsstrafen.**
 § 142. (1) Wurde im Erkenntnis eine Freiheitsstrafe verhängt und besteht Fluchtgefahr, so kann der Verhandlungsleiter über den Beschuldigten bis zur Rechtskraft des Erkenntnisses, jedoch längstens auf die Dauer der im Erkenntnis angeordneten Freiheitsstrafe, die Haft verhängen.
-(2) Über die Beschwerde gegen die gemäß Abs. 1 verhängte Haft entscheidet der Vorsitzende des Berufungssenates, der gemäß § 62 Abs. 2 zur Rechtsmittelentscheidung berufen ist.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 14/2013)
 (3) Die Bestimmungen der §§ 87 und 88 gelten sinngemäß.
 
 ## Art. 1 § 143
-<!-- {"label":"Art. 1 § 143","id":"NOR40123252","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 143","id":"NOR40144926","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **E. Vereinfachtes Verfahren.**
-§ 143. (1) Die Finanzstrafbehörde erster Instanz kann ein Strafverfahren ohne mündliche Verhandlung und ohne Fällung eines Erkenntnisses durch Strafverfügung beenden, wenn der Sachverhalt nach Ansicht der Finanzstrafbehörde durch die Angaben des Beschuldigten oder durch das Untersuchungsergebnis, zu dem der Beschuldigte Stellung zu nehmen Gelegenheit hatte, ausreichend geklärt ist; ist der Sachverhalt schon durch das Ermittlungsergebnis des Abgabenverfahrens oder des Vorverfahrens (§ 82 Abs. 1), zu welchem der Täter Stellung zu nehmen Gelegenheit hatte, ausreichend geklärt, so kann das Finanzvergehen auch ohne Durchführung eines Untersuchungsverfahrens durch Strafverfügung geahndet werden (vereinfachtes Verfahren).
+§ 143. (1) Die Finanzstrafbehörde kann ein Strafverfahren ohne mündliche Verhandlung und ohne Fällung eines Erkenntnisses durch Strafverfügung beenden, wenn der Sachverhalt nach Ansicht der Finanzstrafbehörde durch die Angaben des Beschuldigten oder durch das Untersuchungsergebnis, zu dem der Beschuldigte Stellung zu nehmen Gelegenheit hatte, ausreichend geklärt ist; ist der Sachverhalt schon durch das Ermittlungsergebnis des Abgabenverfahrens oder des Vorverfahrens (§ 82 Abs. 1), zu welchem der Täter Stellung zu nehmen Gelegenheit hatte, ausreichend geklärt, so kann das Finanzvergehen auch ohne Durchführung eines Untersuchungsverfahrens durch Strafverfügung geahndet werden (vereinfachtes Verfahren).
 (2) Für die Zuziehung von Nebenbeteiligten gilt § 122.
 (3) Eine Strafverfügung ist ausgeschlossen,
 - a) wenn die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses gemäß § 58 Abs. 2 einem Spruchsenat obliegt,
@@ -1357,12 +1352,12 @@ Die Öffentlichkeit ist auszuschließen:
 § 144. Für die Strafverfügung und deren Zustellung gelten die Bestimmungen sinngemäß, die für die nicht auf Einstellung lautenden Erkenntnisse gelten (§§ 137, 138 Abs. 2, 140 Abs. 2 bis 5 und 141). Statt der Rechtsmittelbelehrung ist die Belehrung über das Einspruchsrecht zu geben.
 
 ## Art. 1 § 145
-<!-- {"label":"Art. 1 § 145","id":"NOR12043175","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 145","id":"NOR40144927","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 145. (1) Der Beschuldigte und die Nebenbeteiligten können gegen die Strafverfügung binnen einem Monat nach der Zustellung bei der Finanzstrafbehörde erster Instanz, die die Strafverfügung erlassen hat, Einspruch erheben; sie können zugleich die der Verteidigung und der Wahrung ihrer Rechte dienlichen Beweismittel vorbringen.
-(2) Durch die rechtzeitige Einbringung eines Einspruches tritt die Strafverfügung außer Kraft. Das Verfahren ist nach den Bestimmungen der §§ 115 bis 142 durchzuführen. In diesem Verfahren hat die Finanzstrafbehörde erster Instanz auf den Inhalt der außer Kraft getretenen Strafverfügung keine Rücksicht zu nehmen und kann auch eine andere Entscheidung fällen. Erheben nur Nebenbeteiligte rechtzeitig Einspruch, so ist in einem abgesonderten Verfahren (§ 149) über ihre Rechte zu entscheiden.
+§ 145. (1) Der Beschuldigte und die Nebenbeteiligten können gegen die Strafverfügung binnen einem Monat nach der Zustellung bei der Finanzstrafbehörde, die die Strafverfügung erlassen hat, Einspruch erheben; sie können zugleich die der Verteidigung und der Wahrung ihrer Rechte dienlichen Beweismittel vorbringen.
+(2) Durch die rechtzeitige Einbringung eines Einspruches tritt die Strafverfügung außer Kraft. Das Verfahren ist nach den Bestimmungen der §§ 115 bis 142 durchzuführen. In diesem Verfahren hat die Finanzstrafbehörde auf den Inhalt der außer Kraft getretenen Strafverfügung keine Rücksicht zu nehmen und kann auch eine andere Entscheidung fällen. Erheben nur Nebenbeteiligte rechtzeitig Einspruch, so ist in einem abgesonderten Verfahren (§ 149) über ihre Rechte zu entscheiden.
 (3) Auf die Erhebung eines Einspruches kann schriftlich oder zur Niederschrift verzichtet werden. Vor Erlassung der Strafverfügung kann ein Verzicht rechtswirksam nur abgegeben werden, wenn aus der Verzichtserklärung hervorgeht, daß dem Verzichtenden im Zeitpunkt ihrer Abgabe der Inhalt der zu erwartenden Strafverfügung bekannt war. Wurde der Verzicht nicht von einem berufsmäßigen Parteienvertreter oder im Beisein eines solchen abgegeben, so kann er binnen drei Tagen schriftlich oder zur Niederschrift widerrufen werden.
-(4) Die Finanzstrafbehörde erster Instanz hat den Einspruch durch Bescheid zurückzuweisen, wenn er unzulässig ist oder nicht fristgerecht eingebracht wurde.
+(4) Die Finanzstrafbehörde hat den Einspruch durch Bescheid zurückzuweisen, wenn er unzulässig ist oder nicht fristgerecht eingebracht wurde.
 (5) Ist ein Einspruch nicht mehr zulässig, so hat die Strafverfügung die Wirkung eines rechtskräftigen Erkenntnisses.
 
 ## Art. 1 § 146
@@ -1375,10 +1370,10 @@ Die Öffentlichkeit ist auszuschließen:
 als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag oder der verkürzte Abgabenbetrag zu gelten.
 
 ## Art. 1 § 147
-<!-- {"label":"Art. 1 § 147","id":"NOR12043177","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 147","id":"NOR40144928","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **F. Verfahren gegen Personen unbekannten Aufenthaltes.**
-§ 147. Ist der Aufenthalt einer Person, die eines Finanzvergehens verdächtig ist, unbekannt, so hat die Finanzstrafbehörde erster Instanz dennoch den für die Erledigung der Strafsache maßgeblichen Sachverhalt von Amts wegen festzustellen und den Verdächtigen auszuforschen. Eine mündliche Verhandlung darf aber nur durchgeführt werden, wenn feststeht, daß der Verdächtige von der Einleitung des Strafverfahrens oder einer anderen gegen ihn gerichteten Verfolgungshandlung (§ 14 Abs. 3) persönlich Kenntnis erlangt hat. Wenn die Wichtigkeit der Sache es erfordert, so hat die Finanzstrafbehörde erster Instanz durch ein in ihrem Amtsbereich gelegenes Bezirksgericht einen Kurator bestellen zu lassen. Dieser Kurator hat im Verfahren die Rechte und rechtlichen Interessen des Beschuldigten wahrzunehmen. Seine Kosten sind vom Beschuldigten zu tragen. In diesem Verfahren sind im übrigen die Bestimmungen dieses Unterabschnittes anzuwenden.
+§ 147. Ist der Aufenthalt einer Person, die eines Finanzvergehens verdächtig ist, unbekannt, so hat die Finanzstrafbehörde dennoch den für die Erledigung der Strafsache maßgeblichen Sachverhalt von Amts wegen festzustellen und den Verdächtigen auszuforschen. Eine mündliche Verhandlung darf aber nur durchgeführt werden, wenn feststeht, daß der Verdächtige von der Einleitung des Strafverfahrens oder einer anderen gegen ihn gerichteten Verfolgungshandlung (§ 14 Abs. 3) persönlich Kenntnis erlangt hat. Wenn die Wichtigkeit der Sache es erfordert, so hat die Finanzstrafbehörde durch ein in ihrem Amtsbereich gelegenes Bezirksgericht einen Kurator bestellen zu lassen. Dieser Kurator hat im Verfahren die Rechte und rechtlichen Interessen des Beschuldigten wahrzunehmen. Seine Kosten sind vom Beschuldigten zu tragen. In diesem Verfahren sind im übrigen die Bestimmungen dieses Unterabschnittes anzuwenden.
 
 ## Art. 1 § 148
 <!-- {"label":"Art. 1 § 148","id":"NOR12043178","since":"1959-01-01"} -->
@@ -1400,42 +1395,43 @@ als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag 
 (5) Nach Ablauf von drei Jahren, von der Rechtskraft der Entscheidung im vorangegangenen Verfahren an gerechnet, ist ein Antrag auf Durchführung des abgesonderten Verfahrens nicht mehr zulässig.
 
 ## Art. 1 § 150
-<!-- {"label":"Art. 1 § 150","id":"NOR40143694","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 150","id":"NOR40144929","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **VII. Hauptstück.**
-**Ordentliche Rechtsmittel; Wiederaufnahme des Verfahrens, Wiedereinsetzung in den vorigen Stand.**
-**A. Ordentliche Rechtsmittel.**
+**Beschwerde; Wiederaufnahme des Verfahrens, Wiedereinsetzung in den vorigen Stand.**
+**A. Beschwerde.**
 **1. Allgemeines.**
-§ 150. (1) Rechtsmittel im Finanzstrafverfahren sind die Berufung und die Beschwerde.
+§ 150. (1) Rechtsmittel im Finanzstrafverfahren ist die Beschwerde an das Bundesfinanzgericht.
 (2) Die Rechtsmittelfrist beträgt einen Monat. Sie beginnt mit der Zustellung des angefochtenen Erkenntnisses oder sonstigen Bescheides, bei Beschwerden gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt mit deren Kenntnis, sofern der Beschwerdeführer aber durch den Verwaltungsakt behindert war, von seinem Beschwerderecht Gebrauch zu machen, ab dem Wegfall dieser Behinderung.
-(3) Das Rechtsmittel ist entweder bei der Behörde einzubringen, die das angefochtene Erkenntnis (den Bescheid) erlassen hat oder bei der zur Entscheidung über das Rechtsmittel zuständigen Finanzstrafbehörde zweiter Instanz. Dies gilt für Beschwerden gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt sinngemäß; solche Beschwerden können auch bei den Finanzstrafbehörden erster und zweiter Instanz eingebracht werden, in deren Bereich der angefochtene Verwaltungsakt gesetzt worden ist. Die Einbringung bei einer anderen Stelle gilt, sofern nicht § 140 Abs. 4 anzuwenden ist, nur dann als rechtzeitig, wenn das Rechtsmittel noch vor Ablauf der Rechtsmittelfrist einer der zuständigen Behörden zukommt.
-(4) Wurde ein Erkenntnis mündlich verkündet, so ist die Erhebung eines Rechtsmittels der Berufung innerhalb einer Woche bei der Behörde, die das anzufechtende Erkenntnis erlassen hat, schriftlich oder mündlich zu Protokoll anzumelden. Eine angemeldete Berufung ist innerhalb der Rechtsmittelfrist gemäß Abs. 2 einzubringen. Eine nicht oder verspätet angemeldete Berufung ist zurückzuweisen, es sei denn, sie wurde von einer gemäß § 151 Abs. 1 berechtigten Person eingebracht, die bei der mündlichen Verkündung weder anwesend noch vertreten war.
+(3) Die Beschwerde ist bei der Behörde einzubringen, die das angefochtene Erkenntnis (den Bescheid) erlassen hat oder deren Säumigkeit behauptet wird. Sie gilt auch als rechtzeitig eingebracht, wenn sie innerhalb der Beschwerdefrist beim Bundesfinanzgericht eingebracht worden ist. Dies gilt für eine Beschwerde gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt sinngemäß; eine solche Beschwerde kann auch bei der Finanzstrafbehörde eingebracht werden, in deren Bereich der angefochtene Verwaltungsakt gesetzt worden ist. Die Einbringung bei einer anderen Stelle gilt, sofern nicht § 140 Abs. 4 anzuwenden ist, nur dann als rechtzeitig, wenn die Beschwerde noch vor Ablauf der Beschwerdefrist einer zuständigen Behörde oder dem Bundesfinanzgericht zukommt.
+(4) Wurde ein Erkenntnis mündlich verkündet, so ist die Erhebung einer Beschwerde dagegen innerhalb einer Woche bei der Behörde, die das anzufechtende Erkenntnis erlassen hat, schriftlich oder mündlich zu Protokoll anzumelden. Eine angemeldete Beschwerde ist innerhalb der Frist gemäß Abs. 2 einzubringen. Eine nicht oder verspätet angemeldete Beschwerde ist zurückzuweisen, es sei denn, sie wurde von einer gemäß § 151 Abs. 1 berechtigten Person eingebracht, die bei der mündlichen Verhandlung weder anwesend noch vertreten war.
 
 ## Art. 1 § 151
-<!-- {"label":"Art. 1 § 151","id":"NOR12043181","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 151","id":"NOR40144930","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 151. (1) Das Rechtsmittel der Berufung steht gegen Erkenntnisse zu. Zur Erhebung der Berufung sind berechtigt:
+§ 151. (1) Zur Erhebung einer Beschwerde gegen Erkenntnisse sind berechtigt:
 - a) der Beschuldigte, soweit das Erkenntnis nicht auf Einstellung lautet;
 - b) wenn das Erkenntnis von einem Spruchsenat gefällt worden ist, auch der Amtsbeauftragte;
 - c) wenn der Spruch Feststellungen oder Entscheidungen der im § 138 Abs. 2 lit. f bis i bezeichneten Art enthält, auch die hievon betroffenen Nebenbeteiligten.
-(2) Die rechtzeitig eingebrachte Berufung hat aufschiebende Wirkung, ausgenommen in den Fällen der gemäß § 142 Abs. 1 wegen Fluchtgefahr verhängten Haft.
+(2) Die rechtzeitig eingebrachte Beschwerde gegen Erkenntnisse hat aufschiebende Wirkung, ausgenommen in den Fällen der gemäß § 142 Abs. 1 wegen Fluchtgefahr verhängten Haft.
 
 ## Art. 1 § 152
-<!-- {"label":"Art. 1 § 152","id":"NOR40032078","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 152","id":"NOR40144931","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 152. (1) Gegen alle sonstigen im Finanzstrafverfahren ergehenden Bescheide sowie gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt ist, soweit nicht ein Rechtsmittel für unzulässig erklärt ist, als Rechtsmittel die Beschwerde zulässig. Gegen das Verfahren betreffende Anordnungen ist, soweit nicht ein Rechtsmittel für zulässig erklärt ist, ein abgesondertes Rechtsmittel nicht zulässig; sie können erst mit einem Rechtsmittel gegen das das Verfahren abschließende Erkenntnis (Bescheid) angefochten werden. Zur Erhebung der Beschwerde ist derjenige berechtigt, an den der angefochtene Bescheid ergangen ist oder der behauptet, durch die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt in seinen Rechten verletzt worden zu sein sowie bei einem Bescheid eines Spruchsenates oder eines Spruchsenatsvorsitzenden auch der Amtsbeauftragte.
-(2) Der Beschwerde kommt eine aufschiebende Wirkung kraft Gesetzes nicht zu. Die Behörde, deren Bescheid angefochten wird, hat jedoch auf Antrag des Beschwerdeführers die aufschiebende Wirkung zuzuerkennen, wenn durch die Vollziehung des Bescheides ein nicht wieder gutzumachender Schaden eintreten würde und nicht öffentliche Rücksichten die sofortige Vollziehung gebieten. Gegen die Verweigerung der aufschiebenden Wirkung ist ein abgesondertes Rechtsmittel nicht zulässig; bei Bescheiden eines Spruchsenatsvorsitzenden entscheidet dieser über den Antrag.
+§ 152. (1) Eine Beschwerde gegen alle sonstigen im Finanzstrafverfahren ergehenden Bescheide sowie gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt ist zulässig, soweit nicht ein Rechtsmittel für unzulässig erklärt ist. Gegen das Verfahren betreffende Anordnungen ist, soweit nicht ein Rechtsmittel für zulässig erklärt ist, eine abgesonderte Beschwerde nicht zulässig; sie können erst mit einer Beschwerde gegen das das Verfahren abschließende Erkenntnis (Bescheid) angefochten werden. Zur Erhebung der Beschwerde ist derjenige berechtigt, an den der angefochtene Bescheid ergangen ist oder der behauptet, durch die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt in seinen Rechten verletzt worden zu sein sowie bei einem Bescheid eines Spruchsenates oder eines Spruchsenatsvorsitzenden auch der Amtsbeauftragte.
+(2) Der Beschwerde nach Abs. 1 kommt eine aufschiebende Wirkung kraft Gesetzes nicht zu. Die Behörde, deren Bescheid angefochten wird, hat jedoch auf Antrag des Beschwerdeführers die aufschiebende Wirkung zuzuerkennen, wenn durch die Vollziehung des Bescheides ein nicht wieder gutzumachender Schaden eintreten würde und nicht öffentliche Rücksichten die sofortige Vollziehung gebieten. Gegen die Verweigerung der aufschiebenden Wirkung ist eine abgesonderte Beschwerde nicht zulässig; bei Bescheiden eines Spruchsenatsvorsitzenden entscheidet dieser über den Antrag.
+(3) Eine Beschwerde wegen Verletzung der Entscheidungspflicht (Säumnisbeschwerde) nach Art. 130 Abs. 1 Z 3 B-VG ist nur zulässig, wenn über Anträge, die dieses Bundesgesetz im verwaltungsbehördlichen Finanzstrafverfahren vorsieht, innerhalb von sechs Monaten nicht entschieden worden ist. Die Frist läuft von dem Tag, an dem der Antrag bei der zuständigen Finanzstrafbehörde eingelangt ist. Das Bundesfinanzgericht hat der säumigen Finanzstrafbehörde aufzutragen, innerhalb einer Frist bis zu drei Monaten über den Antrag zu entscheiden und dem Bundesfinanzgericht den Bescheid oder die entsprechenden Aktenteile in Kopie vorzulegen oder anzugeben, warum eine Verletzung der Entscheidungspflicht nicht vorliegt. Die Frist kann einmal verlängert werden, wenn die Finanzstrafbehörde das Vorliegen von in der Sache gelegenen Gründen nachzuweisen vermag, die eine fristgerechte Erlassung des Bescheides oder Vornahme der Verfahrenshandlung unmöglich machen. Ist die Finanzstrafbehörde innerhalb der gesetzten Frist tätig geworden, ist das Verfahren über die Säumnisbeschwerde einzustellen, andernfalls geht die Zuständigkeit zur Entscheidung über den nicht erledigten Antrag auf das Bundesfinanzgericht über.
 
 ## Art. 1 § 153
-<!-- {"label":"Art. 1 § 153","id":"NOR12050704","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
+<!-- {"label":"Art. 1 § 153","id":"NOR40144932","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 153. (1) Das Rechtsmittel gegen Erkenntnisse (Bescheide) hat zu enthalten:
-- a) die Bezeichnung des Erkenntnisses (Bescheides), gegen das es sich richtet;
+§ 153. (1) Die Beschwerde gegen Erkenntnisse (Bescheide) hat zu enthalten:
+- a) die Bezeichnung des Erkenntnisses (Bescheides), gegen das sie sich richtet;
 - b) die Erklärung, in welchen Punkten das Erkenntnis (der Bescheid) angefochten wird;
 - c) die Erklärung, welche Änderungen beantragt werden;
 - d) eine Begründung;
 - e) wenn neue Tatsachen oder neue Beweismittel vorgebracht werden, deren Bezeichnung.
-(2) Berufungen des Amtsbeauftragten sind in so vielen Ausfertigungen einzubringen, daß auch jedem Beschuldigten und Nebenbeteiligten des Verfahrens eine Ausfertigung zugestellt werden kann.
+(2) Beschwerden des Amtsbeauftragten sind in so vielen Ausfertigungen einzubringen, daß auch jedem Beschuldigten und Nebenbeteiligten des Verfahrens eine Ausfertigung zugestellt werden kann.
 (3) Die Beschwerde gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt hat zu enthalten:
 - a) die Bezeichnung des angefochtenen Verwaltungsaktes;
 - b) soweit dies zumutbar ist, eine Angabe darüber, welches Organ den angefochtenen Verwaltungsakt gesetzt hat;
@@ -1443,6 +1439,12 @@ als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag 
 - d) die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt;
 - e) das Begehren, den angefochtenen Verwaltungsakt für rechtswidrig zu erklären;
 - f) die Angaben, die zur Beurteilung der fristgerechten Einbringung der Beschwerde erforderlich sind.
+(4) Die Säumnisbeschwerde hat zu enthalten:
+- a) die Bezeichnung der Behörde, deren Entscheidung in der Rechtssache verlangt wurde;
+- b) den Sachverhalt;
+- c) die bestimmte Bezeichnung des Rechtes, in dem der Beschwerdeführer verletzt zu sein behauptet;
+- d) ein bestimmtes Begehren;
+- e) die Glaubhaftmachung, dass die sechsmonatige Frist (§ 152 Abs. 3) abgelaufen ist.
 
 ## Art. 1 § 154
 <!-- {"label":"Art. 1 § 154","id":"NOR12043184","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -1455,76 +1457,77 @@ als strafbestimmender Wertbetrag hat der auf die Ware entfallende Abgabenbetrag 
 § 155. Rechtsmittel können ganz oder teilweise zurückgenommen werden. Die Zurücknahme ist bis zur Unterzeichnung der Rechtsmittelentscheidung, falls aber mündlich verhandelt wird, bis zum Schluß der mündlichen Verhandlung zulässig. Die Zurücknahme ist schriftlich bekanntzugeben oder zu Protokoll zu erklären. Sie hat für den Rechtsmittelwerber im Umfang der Zurücknahme den Verlust des Rechtsmittels zur Folge.
 
 ## Art. 1 § 156
-<!-- {"label":"Art. 1 § 156","id":"NOR40123255","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 156","id":"NOR40144933","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**2. Rechtsmittelverfahren.**
-§ 156. (1) Die Finanzstrafbehörde erster Instanz hat ein Rechtsmittel, das gegen ein von ihr erlassenes Erkenntnis (einen Bescheid) oder gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt eingebracht worden ist, durch Bescheid zurückzuweisen, wenn das Rechtsmittel nicht zulässig ist oder nicht fristgerecht eingebracht wurde.
-(2) Wenn ein Rechtsmittel nicht den im § 153 umschriebenen Erfordernissen entspricht oder wenn es ein Formgebrechen aufweist, so hat die Finanzstrafbehörde erster Instanz dem Rechtsmittelwerber die Behebung der Mängel mit dem Hinweis aufzutragen, daß das Rechtsmittel nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
-(3) Liegt ein Anlaß zur Zurückweisung nach Abs. 1 oder zur Erteilung eines Auftrages nach Abs. 2 nicht vor oder sind etwaige Formgebrechen oder inhaltliche Mängel behoben, so ist das Rechtsmittel ungesäumt der Finanzstrafbehörde zweiter Instanz vorzulegen. Ausfertigungen der Berufung des Amtsbeauftragten (§ 153 Abs. 2) sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen.
-(4) Die Finanzstrafbehörde zweiter Instanz hat zunächst zu prüfen, ob ein von der Finanzstrafbehörde erster Instanz nicht aufgegriffener Grund zur Zurückweisung oder für einen Auftrag zur Mängelbehebung vorliegt, und hat erforderlichenfalls selbst nach den Abs. 1 und 2 vorzugehen.
+**2. Beschwerdeverfahren.**
+§ 156. (1) Die Finanzstrafbehörde hat eine Beschwerde, die gegen ein von ihr erlassenes Erkenntnis (einen Bescheid) oder gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt oder wegen Verletzung der Entscheidungspflicht eingebracht worden ist, durch Bescheid zurückzuweisen, wenn die Beschwerde nicht zulässig ist oder nicht fristgerecht eingebracht wurde.
+(2) Wenn eine Beschwerde nicht den im § 153 umschriebenen Erfordernissen entspricht oder wenn sie ein Formgebrechen aufweist, so hat die Finanzstrafbehörde dem Beschwerdeführer die Behebung der Mängel mit dem Hinweis aufzutragen, dass die Beschwerde nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
+(3) Liegt ein Anlass zur Zurückweisung nach Abs. 1 oder zur Erteilung eines Auftrages nach Abs. 2 nicht vor oder sind etwaige Formgebrechen oder inhaltliche Mängel behoben, so ist die Beschwerde ungesäumt dem Bundesfinanzgericht unter Anschluss eines Vorlageberichtes vorzulegen. Der Vorlagebericht hat jedenfalls eine Stellungnahme zu den im Beschwerdeverfahren strittigen Tat- und Rechtsfragen sowie allfällige Anträge der Finanzstrafbehörde zu enthalten. Ausfertigungen der Beschwerde des Amtsbeauftragten (§ 153 Abs. 2) sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen.
+(4) Das Bundesfinanzgericht hat zunächst zu prüfen, ob ein von der Finanzstrafbehörde nicht aufgegriffener Grund zur Zurückweisung oder für einen Auftrag zur Mängelbehebung vorliegt, und hat erforderlichenfalls selbst sinngemäß nach den Abs. 1 und 2 mit Beschluss vorzugehen.
 
 ## Art. 1 § 157
-<!-- {"label":"Art. 1 § 157","id":"NOR40123256","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 157","id":"NOR40144934","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 157. Auf das Rechtsmittelverfahren sind die Bestimmungen der §§ 115, 117 Abs. 2, 119 bis 123, 125 bis 130 und 132 bis 136 sinngemäß anzuwenden. Von der Durchführung einer mündlichen Verhandlung kann auch dann abgesehen werden, wenn das angefochtene Erkenntnis bereits aufgrund der Aktenlage aufzuheben ist. Die Bestimmung des § 131 ist mit der Maßgabe sinngemäß anzuwenden, daß die Laienbeisitzer ihre Stimmen in alphabetischer Reihenfolge abgeben und dass bei Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag gibt.
+§ 157. Soweit für das Beschwerdeverfahren nicht besondere Regelungen getroffen werden, sind die für das verwaltungsbehördliche Finanzstrafverfahren geltenden Bestimmungen sinngemäß anzuwenden. Für die vom Bundesfinanzgericht mit Beschluss festzusetzenden Zwangs-, Ordnungs- und Mutwillensstrafen sowie deren Einhebung und zwangsweise Einbringung gilt § 287 BAO sinngemäß. Von der Durchführung einer mündlichen Verhandlung kann auch dann abgesehen werden, wenn das angefochtene Erkenntnis bereits aufgrund der Aktenlage aufzuheben ist. Die Bestimmung des § 131 ist mit der Maßgabe sinngemäß anzuwenden, dass die fachkundigen Laienrichter ihre Stimmen in alphabetischer Reihenfolge abgeben.
 
 ## Art. 1 § 158
-<!-- {"label":"Art. 1 § 158","id":"NOR12043188","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 158","id":"NOR40144935","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 158. Beweisaufnahmen, die schon im erstinstanzlichen Verfahren durchgeführt worden sind, müssen im Rechtsmittelverfahren nur wiederholt werden, sofern dies zur Ermittlung des wahren Sachverhaltes notwendig ist.
+§ 158. Das Bundesfinanzgericht kann eine Finanzstrafbehörde um Amtshilfe ersuchen. Beweisaufnahmen, die schon im verwaltungsbehördlichen Verfahren durchgeführt worden sind, müssen im Beschwerdeverfahren nur wiederholt werden, sofern dies zur Ermittlung des wahren Sachverhaltes notwendig ist.
 
 ## Art. 1 § 159
-<!-- {"label":"Art. 1 § 159","id":"NOR40032080","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 159","id":"NOR40144936","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 159. Die Bestellung des Amtsbeauftragten gemäß § 124 Abs. 2 gilt auch für das Rechtsmittelverfahren. Ist die Bestellung eines anderen Amtsbeauftragten erforderlich oder zweckmäßig oder ist noch kein Amtsbeauftragter bestellt worden, so hat der Vorstand der Finanzstrafbehörde erster Instanz anlässlich der Vorlage des Rechtsmittels an die Finanzstrafbehörde zweiter Instanz einen Amtsbeauftragten für das Rechtsmittelverfahren zu bestellen.
+§ 159. Die Bestellung des Amtsbeauftragten gemäß § 124 Abs. 2 gilt auch für das Beschwerdeverfahren. Ist die Bestellung eines anderen Amtsbeauftragten erforderlich oder zweckmäßig oder ist noch kein Amtsbeauftragter bestellt worden, so hat der Vorstand der Finanzstrafbehörde anlässlich der Vorlage der Beschwerde an das Bundesfinanzgericht einen Amtsbeauftragten für das Beschwerdeverfahren zu bestellen.
 
 ## Art. 1 § 160
-<!-- {"label":"Art. 1 § 160","id":"NOR12043190","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 160","id":"NOR40144937","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 160. (1) Über eine Berufung ist nach vorangegangener mündlicher Verhandlung zu entscheiden
-- a) im Verfahren vor dem Berufungssenat,
-- b) in sonstigen Berufungsverfahren, wenn dies der Berufungswerber in der Berufung beantragt hat oder wenn es die Finanzstrafbehörde zweiter Instanz für erforderlich hält,
+§ 160. (1) Über Beschwerden gegen Erkenntnisse ist nach vorangegangener mündlicher Verhandlung zu entscheiden
+- a) im Verfahren vor dem Senat,
+- b) in sonstigen Beschwerdeverfahren, wenn dies der Beschwerdeführer in der Beschwerde beantragt hat oder wenn es das Bundesfinanzgericht für erforderlich hält,
 - c) im Verfahren gegen Jugendliche.
-(2) Über Beschwerden ist ohne mündliche Verhandlung zu entscheiden.
+(2) Über Beschwerden, die sich nicht gegen Erkenntnisse richten, ist ohne mündliche Verhandlung zu entscheiden.
 
 ## Art. 1 § 161
-<!-- {"label":"Art. 1 § 161","id":"NOR12050705","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
+<!-- {"label":"Art. 1 § 161","id":"NOR40144938","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-**3. Rechtsmittelentscheidung.**
-§ 161. (1) Die Finanzstrafbehörde zweiter Instanz hat, sofern das Rechtsmittel nicht gemäß § 156 zurückzuweisen ist, grundsätzlich in der Sache selbst zu entscheiden. Sie ist berechtigt, sowohl im Spruch als auch hinsichtlich der Begründung der Rechtsmittelentscheidung ihre Anschauung an die Stelle jener der Finanzstrafbehörde erster Instanz zu setzen und das angefochtene Erkenntnis (den Bescheid) abzuändern oder aufzuheben, den angefochtenen Verwaltungsakt für rechtswidrig zu erklären oder das Rechtsmittel als unbegründet abzuweisen.
-(2) Anerkennt die Finanzstrafbehörde zweiter Instanz das Eigentumsrecht eines Verfallsbeteiligten, so ist der Verfall aufzuheben und auf den vom Täter, von den anderen an der Tat Beteiligten und vom Hehler zu leistenden Wertersatz zu erkennen, wobei diesen Personen die Stellung eines Beschuldigten zukommt, auch wenn sie selbst kein Rechtsmittel erhoben haben; werden Pfand- oder Zurückbehaltungsrechte anerkannt, so ist gleichfalls auf Wertersatz zu erkennen.
-(3) Eine Änderung des Erkenntnisses zum Nachteil des Beschuldigten oder der Nebenbeteiligten ist nur bei Anfechtung durch den Amtsbeauftragten zulässig. Überzeugt sich die Finanzstrafbehörde zweiter Instanz aus Anlaß des Rechtsmittels, daß zum Nachteil eines anderen Beschuldigten oder Nebenbeteiligten, welcher kein Rechtsmittel eingebracht hat, das Gesetz unrichtig angewendet wurde, so hat sie so vorzugehen, als wäre auch von diesen Personen ein Rechtsmittel eingebracht worden.
-(4) Die Finanzstrafbehörde zweiter Instanz kann auch die Aufhebung des angefochtenen Erkenntnisses (Bescheides) unter Zurückverweisung der Sache an die Finanzstrafbehörde erster Instanz verfügen, wenn sie umfangreiche Ergänzungen des Untersuchungsverfahrens für erforderlich hält; die Finanzstrafbehörde erster Instanz ist im weiteren Verfahren an die im Aufhebungsbescheid niedergelegte Rechtsanschauung gebunden. Für das neue erstinstanzliche Erkenntnis gelten die Abs. 2 und 3 sinngemäß.
+**3. Entscheidungen über Beschwerden.**
+§ 161. (1) Das Bundesfinanzgericht hat, sofern die Beschwerde nicht gemäß § 156 mit Beschluss zurückzuweisen ist, grundsätzlich in der Sache selbst mit Erkenntnis zu entscheiden. Es ist berechtigt, sowohl im Spruch als auch hinsichtlich der Begründung des Erkenntnisses seine Anschauung an die Stelle jener der Finanzstrafbehörde zu setzen und das angefochtene Erkenntnis (den Bescheid) abzuändern oder aufzuheben, den angefochtenen Verwaltungsakt für rechtswidrig zu erklären oder die Beschwerde als unbegründet abzuweisen.
+(2) Anerkennt das Bundesfinanzgericht das Eigentumsrecht eines Verfallsbeteiligten, so ist der Verfall aufzuheben und auf den vom Täter, von den anderen an der Tat Beteiligten und vom Hehler zu leistenden Wertersatz zu erkennen, wobei diesen Personen die Stellung eines Beschuldigten zukommt, auch wenn sie selbst keine Beschwerde erhoben haben; werden Pfand- oder Zurückbehaltungsrechte anerkannt, so ist gleichfalls auf Wertersatz zu erkennen.
+(3) Eine Änderung des angefochtenen Erkenntnisses zum Nachteil des Beschuldigten oder der Nebenbeteiligten ist nur bei Anfechtung durch den Amtsbeauftragten zulässig. Überzeugt sich das Bundesfinanzgericht aus Anlass der Beschwerde, dass zum Nachteil eines anderen Beschuldigten oder Nebenbeteiligten, welcher keine Beschwerde eingebracht hat, das Gesetz unrichtig angewendet wurde, so hat es so vorzugehen, als wäre auch von diesen Personen eine Beschwerde eingebracht worden.
+(4) Das Bundesfinanzgericht kann auch die Aufhebung des angefochtenen Erkenntnisses (Bescheides) unter Zurückverweisung der Sache an die Finanzstrafbehörde mit Beschluss verfügen, wenn es umfangreiche Ergänzungen des Untersuchungsverfahrens für erforderlich hält; die Finanzstrafbehörde ist im weiteren Verfahren an die in der zurückverweisenden Beschwerdeentscheidung niedergelegte Rechtsanschauung gebunden. Für das neue verwaltungsbehördliche Erkenntnis gelten die Abs. 2 und 3 sinngemäß.
+(5) Säumnisbeschwerden sind mit Erkenntnis abzuweisen, wenn die Verspätung nicht auf ein überwiegendes Verschulden der Finanzstrafbehörde zurückzuführen ist.
 
 ## Art. 1 § 162
-<!-- {"label":"Art. 1 § 162","id":"NOR40143695","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 162","id":"NOR40144939","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 162. (1) Die Ausfertigung der Rechtsmittelentscheidung hat zu enthalten:
-- a) die Bezeichnung der Finanzstrafbehörde zweiter Instanz; wenn eine mündliche Verhandlung stattgefunden hat, die Namen des Verhandlungsleiters und des Schriftführers; bei Entscheidungen eines Berufungssenates auch die Namen der Senatsmitglieder und des Amtsbeauftragten;
-- b) Vor- und Zunamen des Rechtsmittelwerbers; den Namen seines Verteidigers (Bevollmächtigten);
-- c) die Bezeichnung der angefochtenen Entscheidung oder des sonstigen angefochtenen Verwaltungsaktes,
+§ 162. (1) Erkenntnisse des Bundesfinanzgerichtes haben im Namen der Republik zu ergehen.
+(2) Die Ausfertigung eines Erkenntnisses oder Beschlusses hat soweit zutreffend zu enthalten:
+- a) den Namen des Richters; wenn eine mündliche Verhandlung stattgefunden hat, die Namen des Verhandlungsleiters und des Schriftführers; bei Entscheidungen eines Senates auch die Namen des Senatsvorsitzenden, der übrigen Senatsmitglieder und des Amtsbeauftragten;
+- b) Vor- und Zunamen des Beschwerdeführers; den Namen seines Verteidigers (Bevollmächtigten);
+- c) die Bezeichnung des angefochtenen Bescheides oder des sonstigen angefochtenen Verwaltungsaktes;
 - d) den Spruch;
 - e) die Begründung;
-- f) die Rechtsmittelbelehrung und die Zahlungsaufforderung;
-- g) im Verfahren vor einem Berufungssenat die Unterschrift des Vorsitzenden; in den übrigen Fällen die Unterschrift des Mitgliedes des Berufungssenates, das die Rechtsmittelentscheidung erlassen hat; an die Stelle der Unterschrift kann die Beglaubigung der Kanzlei treten, daß die Ausfertigung mit der Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Unterschrift aufweist;
+- f) die Zahlungsaufforderung;
+- g) im Verfahren vor einem Senat die Unterschrift des Vorsitzenden; in den übrigen Fällen die Unterschrift des Mitgliedes des Bundesfinanzgerichtes, das die Rechtsmittelentscheidung erlassen hat; an die Stelle der Unterschrift kann die Beglaubigung der Kanzlei treten, dass die Ausfertigung mit der Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Unterschrift aufweist;
 - h) das Datum der mündlichen Verkündung, sonst das Datum der Unterfertigung.
-(2) Der Spruch der Rechtsmittelentscheidung hat die Entscheidung in der Sache und die Entscheidung über die Kosten oder die Aufhebung des angefochtenen Erkenntnisses (Bescheides) unter Zurückverweisung der Sache an die erste Instanz oder die Aufhebung der Entscheidung wegen Unzuständigkeit der Finanzstrafbehörde erster Instanz zu enthalten. Im übrigen gelten für den Spruch, die Begründung und die Zahlungsaufforderung die §§ 138 und 139 sowie § 140 Abs. 5 sinngemäß. Die Rechtsmittelbelehrung hat dahin zu lauten, daß ein weiteres ordentliches Rechtsmittel nicht gegeben ist; auf die Möglichkeit der Erhebung einer Beschwerde an den Verwaltungsgerichtshof und an den Verfassungsgerichtshof ist hinzuweisen.
+(3) Der Spruch hat die Entscheidung in der Sache und die Entscheidung über die Kosten oder die Aufhebung des angefochtenen Erkenntnisses (Bescheides) unter Zurückverweisung der Sache an die Finanzstrafbehörde oder die Aufhebung der Entscheidung wegen Unzuständigkeit der Finanzstrafbehörde sowie den Ausspruch über die Zulässigkeit einer Revision an den Verwaltungsgerichtshof zu enthalten. Im Übrigen gelten für den Spruch, die Begründung und die Zahlungsaufforderung die §§ 138 und 139 sowie § 140 Abs. 5 sinngemäß. Auf die Möglichkeit der Erhebung einer Beschwerde an den Verfassungsgerichtshof ist hinzuweisen.
+(4) Ausfertigungen von Erkenntnissen haben eine Belehrung über die Möglichkeit der Erhebung einer Beschwerde an den Verfassungsgerichtshof und einer ordentlichen oder außerordentlichen Revision an den Verwaltungsgerichtshof zu enthalten. Das Verwaltungsgericht hat ferner hinzuweisen:
+  - a) auf die bei der Einbringung einer solchen Beschwerde bzw. Revision einzuhaltenden Fristen;
+  - b) auf die gesetzlichen Erfordernisse der Einbringung einer solchen Beschwerde bzw. Revision durch einen bevollmächtigten Rechtsanwalt (bei Beschwerden) bzw. durch einen bevollmächtigten Rechtsanwalt oder Wirtschaftstreuhänder (bei Revisionen);
+  - c) auf die für eine solche Beschwerde bzw. Revision zu entrichtenden Eingabengebühren.
 
 ## Art. 1 § 163
-<!-- {"label":"Art. 1 § 163","id":"NOR12043193","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 163","id":"NOR40144940","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 163. (1) Die Rechtsmittelentscheidung ist schriftlich auszufertigen. Ausfertigungen sind dem Amtsbeauftragten des Rechtsmittelverfahrens, ferner im Wege der Finanzstrafbehörde erster Instanz dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen.
+§ 163. (1) Das Erkenntnis des Bundesfinanzgerichtes ist schriftlich auszufertigen. Ausfertigungen sind dem Amtsbeauftragten des Beschwerdeverfahrens, ferner im Wege der Finanzstrafbehörde dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen.
 (2) § 141 Abs. 2 gilt entsprechend.
 
-## Art. 1 § 164
-<!-- {"label":"Art. 1 § 164","id":"NOR12043194","since":"1976-01-01"} -->
-
-§ 164. Gegen Rechtsmittelentscheidungen und sonstige Bescheide der Finanzstrafbehörden zweiter Instanz ist ein weiteres ordentliches Rechtsmittel nicht gegeben.
-
 ## Art. 1 § 165
-<!-- {"label":"Art. 1 § 165","id":"NOR40123257","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 165","id":"NOR40144941","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-B. Wiederaufnahme des Verfahrens und Wiedereinsetzung in den vorigen Stand.
+**B. Wiederaufnahme des Verfahrens und Wiedereinsetzung in den vorigen Stand.**
 **1. Wiederaufnahme des Verfahrens.**
 § 165. (1) Die Wiederaufnahme eines durch Erkenntnis (Bescheid, Rechtsmittelentscheidung) abgeschlossenen Finanzstrafverfahrens ist auf Antrag oder von Amts wegen zu verfügen, wenn ein ordentliches Rechtsmittel gegen die Entscheidung nicht oder nicht mehr zulässig ist und
 - a) die Entscheidung durch Fälschung einer Urkunde, falsches Zeugnis oder eine andere gerichtlich strafbare Tat herbeigeführt oder sonstwie erschlichen worden ist oder
@@ -1534,68 +1537,68 @@ B. Wiederaufnahme des Verfahrens und Wiedereinsetzung in den vorigen Stand.
 - e) die strafbefreiende Wirkung einer Selbstanzeige gemäß § 29 Abs. 2 außer Kraft getreten ist
 und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens voraussichtlich eine im Spruch anders lautende Entscheidung herbeigeführt hätte.
 (2) In den Fällen des Abs. 1 lit. b bis d darf die Wiederaufnahme des Verfahrens von Amts wegen nur verfügt werden, wenn das abgeschlossene Verfahren durch Einstellung beendet worden ist.
-(3) Antragsberechtigt sind die Beschuldigten und die Nebenbeteiligten des abgeschlossenen Finanzstrafverfahrens, die letzteren jedoch nur, wenn der Spruch der Entscheidung Feststellungen der im § 138 Abs. 2 lit. f bis h bezeichneten Art enthält. Wurde das Verfahren durch ein Erkenntnis eines Spruchsenates oder eine Berufungsentscheidung eines Berufungssenates abgeschlossen, so steht auch dem Amtsbeauftragten das Recht zu, eine Wiederaufnahme unter den Voraussetzungen des Abs. 2 zu beantragen.
-(4) Der Antrag auf Wiederaufnahme ist innerhalb von drei Monaten von dem Zeitpunkt an, in dem der Antragsteller nachweislich von dem Wiederaufnahmsgrund Kenntnis erlangt hat, bei der Finanzstrafbehörde einzubringen, die im abgeschlossenen Verfahren die Entscheidung in erster Instanz erlassen hat.
-(5) Dem Antrag auf Wiederaufnahme kommt eine aufschiebende Wirkung kraft Gesetzes nicht zu. Die Behörde, die über den Antrag zu entscheiden hat, hat diesem jedoch die aufschiebende Wirkung zuzuerkennen, wenn durch die Vollziehung der im abgeschlossenen Verfahren ergangenen Entscheidung ein nicht wiedergutzumachender Schaden eintreten würde und nicht öffentliche Rücksichten die sofortige Vollziehung gebieten.
+(3) Antragsberechtigt sind die Beschuldigten und die Nebenbeteiligten des abgeschlossenen Finanzstrafverfahrens, die letzteren jedoch nur, wenn der Spruch der Entscheidung Feststellungen der im § 138 Abs. 2 lit. f bis h bezeichneten Art enthält. Wurde das Verfahren durch ein Erkenntnis eines Spruchsenates oder eine Beschwerdeentscheidung des Bundesfinanzgerichtes abgeschlossen, so steht auch dem Amtsbeauftragten das Recht zu, eine Wiederaufnahme unter den Voraussetzungen des Abs. 2 zu beantragen.
+(4) Der Antrag auf Wiederaufnahme ist innerhalb von drei Monaten von dem Zeitpunkt an, in dem der Antragsteller nachweislich von dem Wiederaufnahmsgrund Kenntnis erlangt hat, bei der Finanzstrafbehörde einzubringen, die im abgeschlossenen Verfahren die Entscheidung erlassen hat. Falls das Bundesfinanzgericht die das Verfahren abschließende Entscheidung erlassen hat, ist der Antrag auf Wiederaufnahme innerhalb der im ersten Satz genannten Frist bei diesem einzubringen.
+(5) Dem Antrag auf Wiederaufnahme kommt eine aufschiebende Wirkung kraft Gesetzes nicht zu. Die Behörde, die über den Antrag zu entscheiden hat, hat diesem jedoch die aufschiebende Wirkung zuzuerkennen, wenn durch die Vollziehung der im abgeschlossenen Verfahren ergangenen Entscheidung ein nicht wiedergutzumachender Schaden eintreten würde und nicht öffentliche Rücksichten die sofortige Vollziehung gebieten. Obliegt dem Bundesfinanzgericht die Entscheidung über den Antrag, so hat dieses über die aufschiebende Wirkung mit Beschluss zu erkennen.
 (6) Sind seit der Rechtskraft der Entscheidung im abgeschlossenen Verfahren die im § 31 Abs. 2 genannten Fristen verstrichen, so ist die Einbringung eines Antrages auf Wiederaufnahme oder die Wiederaufnahme des Verfahrens von Amts wegen ausgeschlossen. Im übrigen steht ein Ablauf der Verjährungsfrist nach Rechtskraft der Entscheidung im abgeschlossenen Verfahren einer Bestrafung im wiederaufgenommenen Verfahren nicht entgegen.
 
 ## Art. 1 § 166
-<!-- {"label":"Art. 1 § 166","id":"NOR12043196","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 166","id":"NOR40144942","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 166. (1) Die Entscheidung über die Wiederaufnahme steht der Finanzstrafbehörde zu, die in letzter Instanz die Entscheidung im abgeschlossenen Verfahren gefällt hat.
-(2) In dem die Wiederaufnahme bewilligenden oder anordnenden Bescheid ist auszusprechen, inwieweit das Verfahren wiederaufzunehmen ist. Durch diesen Bescheid wird der weitere Rechtsbestand der Entscheidung des abgeschlossenen Verfahrens nicht berührt. Die Behörde, die die Wiederaufnahme verfügt, hat jedoch die Vollziehung der im abgeschlossenen Verfahren ergangenen Entscheidung auszusetzen, wenn durch sie ein nicht wiedergutzumachender Schaden eintreten würde und nicht öffentliche Rücksichten die sofortige Vollziehung gebieten. Gegen die Verfügung der Wiederaufnahme ist ein abgesondertes Rechtsmittel nicht zulässig.
-(3) Durch die Wiederaufnahme tritt die Strafsache, wenn über sie bereits durch eine Finanzstrafbehörde zweiter Instanz abgesprochen wurde, in den Stand des Rechtsmittelverfahrens, in allen übrigen Fällen in den Stand des Untersuchungsverfahrens zurück. Frühere Erhebungen und Beweisaufnahmen, die durch die Wiederaufnahmsgründe nicht betroffen werden, sind nicht zu wiederholen.
-(4) Im wiederaufgenommenen Verfahren ist unter gänzlicher oder teilweiser Aufhebung der früheren Entscheidung insoweit in der Sache selbst zu entscheiden, als die frühere Entscheidung nicht mehr für zutreffend befunden wird. Kommt eine Entscheidung in der Sache selbst nicht in Betracht, so ist das wiederaufgenommene Verfahren durch Bescheid einzustellen.
+§ 166. (1) Die Entscheidung über die Wiederaufnahme steht der Finanzstrafbehörde zu, die die Entscheidung im abgeschlossenen Verfahren gefällt hat. Die Entscheidung über die Wiederaufnahme steht dem Bundesfinanzgericht mit Beschluss zu, wenn dieses die das Verfahren abschließende Entscheidung gefällt hat.
+(2) In dem die Wiederaufnahme bewilligenden oder anordnenden Bescheid oder Beschluss ist auszusprechen, inwieweit das Verfahren wiederaufzunehmen ist. Durch diesen Bescheid oder Beschluss wird der weitere Rechtsbestand der Entscheidung des abgeschlossenen Verfahrens nicht berührt. Die die Wiederaufnahme verfügende Finanzstrafbehörde oder das die Wiederaufnahme verfügende Bundesfinanzgericht hat jedoch die Vollziehung der im abgeschlossenen Verfahren ergangenen Entscheidung auszusetzen, wenn durch sie ein nicht wiedergutzumachender Schaden eintreten würde und nicht öffentliche Rücksichten die sofortige Vollziehung gebieten. Gegen die Verfügung der Wiederaufnahme ist eine Beschwerde oder Revision nicht zulässig.
+(3) Durch die Wiederaufnahme tritt die Strafsache, wenn über sie bereits durch das Bundesfinanzgericht abgesprochen wurde, in den Stand des Beschwerdeverfahrens, in allen übrigen Fällen in den Stand des Untersuchungsverfahrens zurück. Frühere Erhebungen und Beweisaufnahmen, die durch die Wiederaufnahmsgründe nicht betroffen werden, sind nicht zu wiederholen.
+(4) Im wiederaufgenommenen Verfahren ist unter gänzlicher oder teilweiser Aufhebung der früheren Entscheidung insoweit in der Sache selbst zu entscheiden, als die frühere Entscheidung nicht mehr für zutreffend befunden wird. Kommt eine Entscheidung in der Sache selbst nicht in Betracht, so ist das wiederaufgenommene Verfahren durch Bescheid, im Verfahren vor dem Bundesfinanzgericht durch Beschluss einzustellen.
 (5) Wird im wiederaufgenommenen Verfahren das Eigentumsrecht eines Verfallsbeteiligten anerkannt, so ist der Verfall aufzuheben und auf den vom Täter, von den anderen an der Tat Beteiligten und vom Hehler zu leistenden Wertersatz zu erkennen; werden Pfand- oder Zurückbehaltungsrechte anerkannt, so ist gleichfalls auf Wertersatz zu erkennen.
-(6) Ist die Wiederaufnahme des Verfahrens über Antrag bewilligt worden, so darf die Entscheidung im wiederaufgenommenen Verfahren nicht ungünstiger lauten als die Entscheidung des früheren Verfahrens. Überzeugt sich die Finanzstrafbehörde aus Anlaß der Wiederaufnahme, daß auch ein anderer Beschuldigter oder Nebenbeteiligter antragsberechtigt gewesen wäre (§ 165 Abs. 3), so hat sie so vorzugehen, als wäre auch von diesen Personen ein Antrag auf Wiederaufnahme des Verfahrens eingebracht worden.
+(6) Ist die Wiederaufnahme des Verfahrens über Antrag bewilligt worden, so darf die Entscheidung im wiederaufgenommenen Verfahren nicht ungünstiger lauten als die Entscheidung des früheren Verfahrens. Überzeugt sich die Finanzstrafbehörde oder das Bundesfinanzgericht aus Anlass der Wiederaufnahme, dass auch ein anderer Beschuldigter oder Nebenbeteiligter antragsberechtigt gewesen wäre (§ 165 Abs. 3), so hat es so vorzugehen, als wäre auch von diesen Personen ein Antrag auf Wiederaufnahme des Verfahrens eingebracht worden.
 
 ## Art. 1 § 167
-<!-- {"label":"Art. 1 § 167","id":"NOR12048886","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"Art. 1 § 167","id":"NOR40144943","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **2. Wiedereinsetzung in den vorigen Stand.**
 § 167. (1) Gegen die Versäumung einer Frist oder einer mündlichen Verhandlung ist auf Antrag des Beschuldigten oder der Nebenbeteiligten eines anhängigen oder abgeschlossenen Finanzstrafverfahrens die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn der Antragsteller durch die Versäumung einen Rechtsnachteil erleidet und glaubhaft macht, daß er durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten oder zur Verhandlung zu erscheinen. Daß dem Beschuldigten oder dem Nebenbeteiligten ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
-(2) Der Antrag auf Wiedereinsetzung muß binnen Monatsfrist nach Aufhören des Hindernisses bei der Behörde gestellt werden, bei der die Frist wahrzunehmen war oder die Verhandlung stattfinden sollte. Diese ist auch zur Entscheidung über den Antrag berufen.
+(2) Der Antrag auf Wiedereinsetzung muss binnen Monatsfrist nach Aufhören des Hindernisses bei der Finanzstrafbehörde oder beim Bundesfinanzgericht gestellt werden, je nachdem, ob die Frist bei der Finanzstrafbehörde oder beim Bundesfinanzgericht wahrzunehmen war oder dort die Verhandlung stattfinden sollte. Diese sind auch jeweils zur Entscheidung über den Antrag berufen. Das Bundesfinanzgericht entscheidet mit Beschluss. War die Frist beim Spruchsenat wahrzunehmen oder sollte die Verhandlung vor dem Spruchsenat stattfinden, entscheidet der Vorsitzende des Spruchsenates über den Wiedereinsetzungsantrag.
 (3) Im Fall der Versäumung einer Frist hat der Antragsteller die versäumte Handlung gleichzeitig mit dem Wiedereinsetzungsantrag nachzuholen.
 (4) Die Behörde, die über den Wiedereinsetzungsantrag zu entscheiden hat, kann diesem aufschiebende Wirkung beilegen.
 (5) Der Wiedereinsetzungsantrag kann nicht auf Umstände gestützt werden, die schon früher für unzureichend befunden worden sind, um die Verlängerung der versäumten Frist oder die Verlegung der versäumten Verhandlung zu bewilligen.
 
 ## Art. 1 § 168
-<!-- {"label":"Art. 1 § 168","id":"NOR12043198","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 168","id":"NOR40144944","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 168. (1) Durch die Bewilligung der Wiedereinsetzung tritt das Verfahren in die Lage zurück, in der es sich vor dem Eintreten der Versäumung befunden hat.
 (2) Durch den Antrag auf Wiedereinsetzung gegen die Versäumung einer mündlichen Verhandlung wird die Frist zur Anfechtung des infolge der Versäumung erlassenen Erkenntnisses nicht verlängert.
-(3) Ist Wiedereinsetzung wegen Versäumung einer mündlichen Verhandlung beantragt und gegen das Erkenntnis ein Rechtsmittel eingelegt, so ist auf die Erledigung des Rechtsmittels erst einzugehen, wenn der Antrag auf Wiedereinsetzung zurückgewiesen oder abgewiesen worden ist.
+(3) Ist Wiedereinsetzung wegen Versäumung einer mündlichen Verhandlung beantragt und gegen das Erkenntnis Beschwerde eingelegt, so ist auf die Erledigung der Beschwerde erst einzugehen, wenn der Antrag auf Wiedereinsetzung zurückgewiesen oder abgewiesen worden ist.
 (4) Nach Ablauf eines Jahres, vom Ende der versäumten Frist oder vom Zeitpunkt der versäumten Verhandlung an gerechnet, ist ein Antrag auf Wiedereinsetzung nicht mehr zulässig.
 
 ## Art. 1 § 169
-<!-- {"label":"Art. 1 § 169","id":"NOR40032082","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 169","id":"NOR40144945","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **C. Besondere Bestimmungen.**
-§ 169. Dem Amtsbeauftragten wird das Recht eingeräumt, gegen eine Entscheidung eines Berufungssenates oder eines Mitgliedes eines Berufungssenates wegen Rechtswidrigkeit die Beschwerde gemäß Art. 131 Abs. 2 des Bundes-Verfassungsgesetzes an den Verwaltungsgerichtshof zu erheben. Dies kann sowohl zugunsten als auch zum Nachteil der durch die Entscheidung Betroffenen geschehen. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an den Rechtsmittelwerber zu laufen.
+§ 169. Die Finanzstrafbehörde, vertreten durch den Amtsbeauftragten, kann gegen eine Entscheidung des Bundesfinanzgerichtes Revision gemäß Art. 133 B-VG an den Verwaltungsgerichtshof erheben. Dies kann sowohl zugunsten als auch zum Nachteil der durch die Entscheidung Betroffenen geschehen. Die Revisionsfrist beginnt mit der Zustellung der Entscheidung an den Amtsbeauftragten zu laufen.
 
 ## Art. 1 § 170
-<!-- {"label":"Art. 1 § 170","id":"NOR40032083","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 170","id":"NOR40144946","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 170. (1) Die Behörde, welche die Entscheidung erlassen hat, kann bis zum Eintritt der Verjährung der Strafbarkeit in der Entscheidung unterlaufene Schreib- und Rechenfehler oder andere offenbar auf einem ähnlichen Versehen beruhende tatsächliche Unrichtigkeiten berichtigen.
-(2) Die Oberbehörde kann Entscheidungen in Ausübung des Aufsichtsrechtes aus den Gründen des § 300 Abs. 1 lit. a bis d BAO aufheben. Entscheidungen der Spruchsenate und der Berufungssenate und Entscheidungen der Senatsmitglieder dürfen in Ausübung des Aufsichtsrechtes nicht aufgehoben werden.
-(3) Die Oberbehörde, der Berufungssenat und ein Mitglied des Berufungssenates können eine von ihnen erlassene Entscheidung unbeschadet der sich aus Abs. 1 ergebenden Befugnisse aus den Gründen des § 300 BAO ändern oder aufheben, wenn sie mit Beschwerde beim Verwaltungsgerichtshof oder Verfassungsgerichtshof angefochten ist.
+(2) Die Oberbehörde kann Entscheidungen der Finanzstrafbehörden in Ausübung des Aufsichtsrechtes aus den Gründen des § 289 Abs. 1 lit. a bis d BAO aufheben. Entscheidungen der Spruchsenate dürfen in Ausübung des Aufsichtsrechtes nicht aufgehoben werden.
+(3) Die Oberbehörde, die Senate des Bundesfinanzgerichtes oder ein Richter des Bundesfinanzgerichtes können eine von ihnen erlassene Entscheidung unbeschadet der sich aus Abs. 1 ergebenden Befugnisse aus den Gründen des § 289 BAO ändern oder aufheben, wenn sie mit Revision beim Verwaltungsgerichtshof oder mit Beschwerde beim Verfassungsgerichtshof angefochten ist.
 (4) Durch die Aufhebung einer Entscheidung tritt das Verfahren in die Lage zurück, in der es sich vor Erlassung der aufgehobenen Entscheidung befunden hat. Die Behörde, deren Entscheidung aufgehoben wurde, ist an die Rechtsansicht der aufhebenden Behörde gebunden. Eine Strafentscheidung darf jedoch für den Beschuldigten nicht nachteiliger sein als die aufgehobene Entscheidung. Maßnahmen gemäß Abs. 2 und 3 sind nur innerhalb eines Jahres nach Eintritt der Rechtskraft der Entscheidung zulässig. Auf die Ausübung der der Behörde gemäß Abs. 1 bis 3 zustehenden Rechte steht niemandem ein Anspruch zu.
 
 ## Art. 1 § 171
-<!-- {"label":"Art. 1 § 171","id":"NOR12043201","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 171","id":"NOR40144947","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **VIII. Hauptstück.**
 **Fälligkeit, Einhebung, Sicherung und Einbringung der Geldstrafen und Wertersätze; Vollziehung des Verfalles; Verwertung verfallener Gegenstände.**
 § 171. (1) Geldstrafen und Wertersätze werden mit Ablauf eines Monats nach Rechtskraft der Entscheidung fällig. Tritt die Fälligkeit an einem Samstag, Sonntag, gesetzlichen Feiertag, Karfreitag oder 24. Dezember ein, so gilt als Fälligkeitstag der nächste Tag, der nicht einer der vorgenannten Tage ist.
-(2) Die Finanzstrafbehörde erster Instanz hat verfallene Gegenstände, die sich nicht in ihrer Verwahrung befinden, dem, der sie in seinem Gewahrsam hat, erforderlichenfalls auch zwangsweise abzunehmen. Die Organe des öffentlichen Sicherheitsdienstes haben hiebei über Ersuchen Unterstützung zu gewähren.
+(2) Die Finanzstrafbehörde hat verfallene Gegenstände, die sich nicht in ihrer Verwahrung befinden, dem, der sie in seinem Gewahrsam hat, erforderlichenfalls auch zwangsweise abzunehmen. Die Organe des öffentlichen Sicherheitsdienstes haben hiebei über Ersuchen Unterstützung zu gewähren.
 (3) Wurde neben dem Verfall auf Wertersatz erkannt, weil im Zeitpunkt der Entscheidung noch nicht feststand, ob der Verfall vollziehbar sein wird (§ 19 Abs. 2 erster Fall), so wird der Wertersatz fällig, wenn die verfallenen Gegenstände nicht in den Gewahrsam der Finanzstrafbehörde gebracht werden können. Kann nur ein Teil der verfallenen Gegenstände in den Gewahrsam der Finanzstrafbehörde gebracht werden, so hat diese durch Bescheid den Betrag zu bestimmen, der als Wertersatz für die nicht zustandegebrachten Gegenstände vom Bestraften einzuheben ist; für die Fälligkeit dieses Wertersatzes gilt Abs. 1 sinngemäß.
 (4) Wurde neben dem Verfall auf Wertersatz erkannt, weil Pfand- oder Zurückbehaltungsrechte dritter Personen anerkannt worden sind (§ 19 Abs. 2 zweiter Fall), so hat die Finanzstrafbehörde die verfallenen Gegenstände zu verwerten und die gesicherten Forderungen aus dem Erlös zu befriedigen. Sind hiebei die Forderungen mehrerer Gläubiger zu befriedigen, so ist bei unzureichendem Verwertungserlös der Rang der Pfand- oder Zurückbehaltungsrechte zu berücksichtigen. Forderungen mit gleichem Rang, die im Erlös keine Deckung finden, sind im Verhältnis ihrer Höhe zu befriedigen. Der Betrag, der zur Befriedigung der gesicherten Forderungen aufgewendet worden ist, ist mit Bescheid vom Bestraften als Wertersatz einzufordern; für die Fälligkeit dieses Wertersatzes gilt Abs. 1 sinngemäß.
 (5) Für die Fälligkeit von Zwangs- und Ordnungsstrafen gelten die Bestimmungen der Bundesabgabenordnung.
 
 ## Art. 1 § 172
-<!-- {"label":"Art. 1 § 172","id":"NOR40143696","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 172","id":"NOR40144948","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 172. (1) Die Einhebung, Sicherung und Einbringung der Geldstrafen und Wertersätze sowie der Zwangs- und Ordnungsstrafen und die Geltendmachung der Haftung obliegt den Finanzstrafbehörden erster Instanz, die dazu auch Amtshilfe durch Abgabenbehörden in Anspruch nehmen können. Hiebei gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bundesabgabenordnung und die Abgabenexekutionsordnung sinngemäß.
+§ 172. (1) Die Einhebung, Sicherung und Einbringung der Geldstrafen und Wertersätze sowie der Zwangs- und Ordnungsstrafen und die Geltendmachung der Haftung obliegt den Finanzstrafbehörden, die dazu auch Amtshilfe durch Abgabenbehörden in Anspruch nehmen können. Hiebei gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bundesabgabenordnung und die Abgabenexekutionsordnung sinngemäß.
 (2) Ein Sicherstellungsauftrag darf erst nach Einleitung des Finanzstrafverfahrens (§ 82 Abs. 3 und § 83 Abs. 3) erlassen werden.
 
 ## Art. 1 § 173
@@ -1610,7 +1613,7 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (2) In Grenznähe für verfallen erklärte Sachen, die raschem Verderben unterliegen, sind von Organen der Zollgrenzdienststellen auf kurzem Weg bestmöglich zu verwerten.
 
 ## Art. 1 § 175
-<!-- {"label":"Art. 1 § 175","id":"NOR40154157","since":"2013-08-01","amended_by":"BGBl. I Nr. 155/2013"} -->
+<!-- {"label":"Art. 1 § 175","id":"NOR40154161","since":"2014-01-01","amended_by":"BGBl. I Nr. 155/2013"} -->
 
 **IX. Hauptstück.**
 **Vollzug der Freiheitsstrafen (Ersatzfreiheitsstrafen).**
@@ -1625,9 +1628,9 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (6) Wird gegen die Verhängung einer Freiheitsstrafe Beschwerde an den Verfassungsgerichtshof oder an den Verwaltungsgerichtshof eingebracht, so ist mit dem Vollzug dieser Strafe bis zur Entscheidung des Gerichtshofes zuzuwarten, es sei denn, daß Fluchtgefahr (§ 86 Abs. 1 lit. a und Abs. 2) besteht.
 
 ## Art. 1 § 176
-<!-- {"label":"Art. 1 § 176","id":"NOR40093329","since":"2008-01-01","amended_by":"BGBl. I Nr. 99/2007"} -->
+<!-- {"label":"Art. 1 § 176","id":"NOR40144950","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 176. (1) Ist ein dem Wesen der Freiheitsstrafe entsprechender Strafvollzug wegen einer Krankheit oder Verletzung, wegen Invalidität oder eines sonstigen körperlichen oder geistigen Schwächezustandes des Bestraften nicht durchführbar, so hat die Finanzstrafbehörde erster Instanz den Strafvollzug so lange aufzuschieben, bis dieser Zustand aufgehört hat.
+§ 176. (1) Ist ein dem Wesen der Freiheitsstrafe entsprechender Strafvollzug wegen einer Krankheit oder Verletzung, wegen Invalidität oder eines sonstigen körperlichen oder geistigen Schwächezustandes des Bestraften nicht durchführbar, so hat die Finanzstrafbehörde den Strafvollzug so lange aufzuschieben, bis dieser Zustand aufgehört hat.
 (2) Ist die bestrafte Person schwanger oder hat sie entbunden, so hat die Finanzstrafbehörde den Strafvollzug bis zum Ablauf der sechsten Woche nach der Entbindung und darüber hinaus solange aufzuschieben, als sich das Kind in der Pflege der Bestraften befindet, höchstens aber bis zum Ablauf eines Jahres nach der Entbindung. Die Strafe ist jedoch zu vollziehen, sobald es die Bestrafte selbst verlangt, vom Strafvollzug keine Gefährdung ihrer Gesundheit oder des Kindes zu besorgen und ein dem Wesen der Freiheitsstrafe entsprechender Vollzug durchführbar ist.
 (3) Stellt sich nachträglich heraus, daß der Strafvollzug wegen eines der in den Abs. 1 und 2 bezeichneten Umstände aufzuschieben gewesen wäre und bestehen die den Aufschub begründenden Umstände fort, so sind die Abs. 1 und 2 dem Sinne nach anzuwenden.
 (4) Auf Antrag des Standeskörpers darf aus militärdienstlichen Gründen eine Freiheitsstrafe nicht vollzogen werden
@@ -1635,16 +1638,16 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 - b) an Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, im Falle eines Einsatzes des Bundesheeres nach § 2 Abs. 1 des Wehrgesetzes oder im Falle der unmittelbaren Vorbereitung dieses Einsatzes.
 
 ## Art. 1 § 177
-<!-- {"label":"Art. 1 § 177","id":"NOR12043207","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 177","id":"NOR40144951","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 177. (1) Auf Antrag des Bestraften kann die Finanzstrafbehörde erster Instanz bei Vorliegen triftiger Gründe den Strafvollzug aufschieben. Triftige Gründe liegen insbesondere dann vor, wenn durch den unverzüglichen Strafantritt der Erwerb des Bestraften oder der Unterhalt seiner schuldlosen Familie gefährdet würde oder wenn der Aufschub zur Ordnung von Familienangelegenheiten dringend geboten ist. Der Aufschub darf das unbedingt notwendige Maß nicht überschreiten; er soll in der Regel nicht mehr als sechs Monate betragen. Die Bewilligung kann an die Leistung einer Sicherheit geknüpft werden; § 88 Abs. 3 bis 5 und Abs. 7 lit. d gilt sinngemäß mit der Maßgabe, daß die Sicherheit auch für verfallen zu erklären ist, wenn der Bestrafte die Strafe aus seinem Verschulden nicht rechtzeitig antritt.
+§ 177. (1) Auf Antrag des Bestraften kann die Finanzstrafbehörde bei Vorliegen triftiger Gründe den Strafvollzug aufschieben. Triftige Gründe liegen insbesondere dann vor, wenn durch den unverzüglichen Strafantritt der Erwerb des Bestraften oder der Unterhalt seiner schuldlosen Familie gefährdet würde oder wenn der Aufschub zur Ordnung von Familienangelegenheiten dringend geboten ist. Der Aufschub darf das unbedingt notwendige Maß nicht überschreiten; er soll in der Regel nicht mehr als sechs Monate betragen. Die Bewilligung kann an die Leistung einer Sicherheit geknüpft werden; § 88 Abs. 3 bis 5 und Abs. 7 lit. d gilt sinngemäß mit der Maßgabe, daß die Sicherheit auch für verfallen zu erklären ist, wenn der Bestrafte die Strafe aus seinem Verschulden nicht rechtzeitig antritt.
 (2) Anträgen auf Aufschub des Vollzuges kommt eine aufschiebende Wirkung kraft Gesetzes nicht zu. Die Finanzstrafbehörde hat jedoch auf Antrag des Bestraften die aufschiebende Wirkung zuzuerkennen, wenn durch den sofortigen Vollzug ein nicht wiedergutzumachender Schaden eintreten würde und nicht öffentliche Rücksichten den Vollzug gebieten.
-(3) Gegen Bescheide, mit denen ein Antrag auf Aufschub des Strafvollzuges abgewiesen wird, ist die Beschwerde an die Finanzstrafbehörde zweiter Instanz zulässig.
+(3) Gegen Bescheide, mit denen ein Antrag auf Aufschub des Strafvollzuges abgewiesen wird, ist die Beschwerde an das Bundesfinanzgericht zulässig.
 
 ## Art. 1 § 178
-<!-- {"label":"Art. 1 § 178","id":"NOR12043208","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 178","id":"NOR40144952","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 178. Der Aufschub des Strafvollzuges ist durch die Finanzstrafbehörde erster Instanz zu widerrufen, wenn sich herausstellt, daß die Voraussetzungen für seine Bewilligung nicht zugetroffen haben. Der Bestrafte ist aufzufordern, die Strafe unverzüglich anzutreten; im übrigen gilt § 175 Abs. 2 zweiter und dritter Satz sinngemäß. Der Aufschub ist auch zu widerrufen, wenn der Bestrafte versucht, sich dem Strafvollzug durch Flucht zu entziehen, oder wenn begründete Besorgnis besteht, daß er dies versuchen werde; in diesen Fällen gilt § 175 Abs. 2 letzter Satz sinngemäß.
+§ 178. Der Aufschub des Strafvollzuges ist durch die Finanzstrafbehörde zu widerrufen, wenn sich herausstellt, daß die Voraussetzungen für seine Bewilligung nicht zugetroffen haben. Der Bestrafte ist aufzufordern, die Strafe unverzüglich anzutreten; im übrigen gilt § 175 Abs. 2 zweiter und dritter Satz sinngemäß. Der Aufschub ist auch zu widerrufen, wenn der Bestrafte versucht, sich dem Strafvollzug durch Flucht zu entziehen, oder wenn begründete Besorgnis besteht, daß er dies versuchen werde; in diesen Fällen gilt § 175 Abs. 2 letzter Satz sinngemäß.
 
 ## Art. 1 § 179
 <!-- {"label":"Art. 1 § 179","id":"NOR40154158","since":"2013-08-01","amended_by":"BGBl. I Nr. 155/2013"} -->
@@ -1654,12 +1657,12 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (3) Der Vollzug einer Ersatzfreiheitsstrafe hat zu unterbleiben, wenn der Bestrafte gemeinnützige Leistungen (§ 3a StVG) erbringt. Darüber ist er in der Aufforderung zum Strafantritt zu informieren, wobei ihm auch das Ausmaß der zu erbringenden gemeinnützigen Leistungen mitzuteilen ist. Eine Gleichschrift dieser Mitteilung darf auch einer in der Sozialarbeit erfahrenen Person (§ 29b des Bewährungshilfegesetzes, BGBl. Nr. 146/1969) übermittelt werden. § 3a Abs. 1 bis 4 StVG und § 29b Bewährungshilfegesetz sind mit der Maßgabe sinngemäß anzuwenden, dass an Stelle des Gerichtes die Finanzstrafbehörde tritt. Die Vermittlung gemeinnütziger Leistungen hat nur über Ersuchen des Bestraften zu erfolgen.
 
 ## Art. 1 § 180
-<!-- {"label":"Art. 1 § 180","id":"NOR12049669","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"Art. 1 § 180","id":"NOR40144953","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **X. Hauptstück.**
 **Sonderbestimmungen für das Verfahren gegen Jugendliche.**
 § 180. (1) Die Finanzstrafbehörden sollen sich in Strafverfahren gegen Jugendliche (§ 1 Z 2 des Jugendgerichtsgesetzes 1988) nach Möglichkeit der Mithilfe der öffentlichen Unterrichts(Erziehungs)anstalten und der mit der Jugendfürsorge betrauten Behörden sowie solcher Personen und Körperschaften bedienen, die in der Jugendfürsorge tätig sind und sich den Behörden zur Verfügung stellen (Jugendgerichtshilfe). Die Mithilfe kann insbesondere in der Erhebung der persönlichen Verhältnisse des Jugendlichen, in der Fürsorge für seine Person und in dem Beistand bestehen, dessen er im Verfahren bedarf.
-(2) Einem jugendlichen Beschuldigten ist von Amts wegen ein Verteidiger zu bestellen, wenn sein gesetzlicher Vertreter an der strafbaren Tat beteiligt ist oder wenn es wegen der geringeren geistigen Entwicklung des Beschuldigten notwendig oder zweckmäßig ist und die Verteidigung durch den gesetzlichen Vertreter aus irgend einem Grund nicht Platz greifen kann. Dieser Verteidiger hat die Rechte des gesetzlichen Vertreters. Als Verteidiger kann ein Beamter der Finanzstrafbehörde erster Instanz oder eine andere geeignete Person bestellt werden.
+(2) Einem jugendlichen Beschuldigten ist von Amts wegen ein Verteidiger zu bestellen, wenn sein gesetzlicher Vertreter an der strafbaren Tat beteiligt ist oder wenn es wegen der geringeren geistigen Entwicklung des Beschuldigten notwendig oder zweckmäßig ist und die Verteidigung durch den gesetzlichen Vertreter aus irgend einem Grund nicht Platz greifen kann. Dieser Verteidiger hat die Rechte des gesetzlichen Vertreters. Als Verteidiger kann ein Beamter der Finanzstrafbehörde oder eine andere geeignete Person bestellt werden.
 
 ## Art. 1 § 181
 <!-- {"label":"Art. 1 § 181","id":"NOR40047383","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
@@ -1688,7 +1691,7 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 § 184. Für Personen, die zum Zeitpunkt des Antrittes einer Ersatzfreiheitsstrafe das 18. Lebensjahr noch nicht vollendet haben, gelten die Bestimmungen des Jugendgerichtsgesetzes 1988 über den Jugendstrafvollzug sinngemäß.
 
 ## Art. 1 § 185
-<!-- {"label":"Art. 1 § 185","id":"NOR40123259","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 185","id":"NOR40144954","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **XI. Hauptstück.**
 **Kosten des Strafverfahrens und des Strafvollzuges.**
@@ -1704,7 +1707,7 @@ Die in lit. b und c bezeichneten Kosten sind nur insoweit zu ersetzen, als sie d
 Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Nebenbeteiligte der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert war.
 (3) Die im Abs. 1 lit. a bis c und im Abs. 2 bezeichneten Kosten sind, wenn möglich, in der Strafentscheidung festzusetzen. Stehen Kosten nach Abs. 1 lit. b und c und nach Abs. 2 im Zeitpunkt dieser Entscheidung noch nicht fest, so sind sie in einem gesonderten Bescheid vorzuschreiben; in einer Beschwerde gegen diesen Bescheid kann nur die ziffernmäßige Höhe des auferlegten Kostenersatzes angefochten werden.
 (4) Die in den Abs. 1 und 2 bezeichneten Kosten, ausgenommen die Kosten des Vollzuges einer Freiheitsstrafe (Ersatzfreiheitsstrafe), werden mit Ablauf eines Monats nach Rechtskraft der Entscheidung, mit der die Kosten festgesetzt wurden, fällig; § 171 Abs. 1 Satz 2 gilt entsprechend.
-(5) Die Einhebung, Sicherung und Einbringung der Kosten, ausgenommen jener für den Vollzug einer Freiheitsstrafe (Ersatzfreiheitsstrafe), obliegt den Finanzstrafbehörden erster Instanz. Hiebei gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bundesabgabenordnung und die Abgabenexekutionsordnung sinngemäß. § 172 Abs. 2 gilt entsprechend.
+(5) Die Einhebung, Sicherung und Einbringung der Kosten, ausgenommen jener für den Vollzug einer Freiheitsstrafe (Ersatzfreiheitsstrafe), obliegt den Finanzstrafbehörden. Hiebei gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bundesabgabenordnung und die Abgabenexekutionsordnung sinngemäß. § 172 Abs. 2 gilt entsprechend.
 (6) Außer dem Fall des § 175 Abs. 1 lit. b haben Personen, an denen eine Freiheitsstrafe (Ersatzfreiheitsstrafe) vollzogen wird, für jeden Tag einen Beitrag zu den Kosten des Vollzuges in der im § 32 Abs. 2 zweiter Fall des Strafvollzugsgesetzes bestimmten Höhe zu leisten, für Stunden den entsprechenden Teil. Die Verpflichtung zur Leistung eines solchen Kostenbeitrages entfällt, soweit diese Personen daran, daß sie zu keiner Tätigkeit im Sinne des § 175 Abs. 5 herangezogen werden können oder daß sie im Rahmen ihrer Heranziehung zu einer solchen Tätigkeit eine zufriedenstellende Arbeitsleistung nicht erbracht haben, weder ein vorsätzliches noch ein grob fahrlässiges Verschulden trifft. Den Kostenbeitrag hat das Vollzugsgericht nach Beendigung des Strafvollzuges zu bestimmen und seine Eintreibung nach den für die Einbringung der Kosten des Vollzuges gerichtlicher Strafen geltenden gesetzlichen Vorschriften zu veranlassen; hievon ist abzusehen, wenn die um den Vollzug ersuchende Finanzstrafbehörde mitteilt, daß der Bestrafte offenbar nicht in der Lage ist, einen Kostenbeitrag zu leisten, oder wenn das Gericht auf Grund der ihm bekannten Verhältnisse des Bestraften den Kostenbeitrag in sinngemäßer Anwendung des § 391 StPO für uneinbringlich erklärt.
 (7) Für die Kosten des Strafverfahrens und des Strafvollzuges wegen einer Jugendstraftat (§ 1 Z 3 des Jugendgerichtsgesetzes 1988) gelten die §§ 45 und 60 des Jugendgerichtsgesetzes 1988.
 (8) Wird einem Antrag auf Wiederaufnahme des Finanzstrafverfahrens nicht stattgegeben, so gelten hinsichtlich des Kostenersatzes die Abs. 1 bis 5 und 7 sinngemäß.
@@ -1720,11 +1723,13 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (4) Wird jemand rechtskräftig wegen eines Finanzvergehens bestraft, bevor eine oder mehrere frühere Bestrafungen wegen Finanzvergehen getilgt sind, so tritt die Tilgung aller Bestrafungen nur gemeinsam und zwar erst mit dem Ablauf der Tilgungsfrist ein, die am spätesten endet.
 
 ## Art. 1 § 187
-<!-- {"label":"Art. 1 § 187","id":"NOR12043217","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 187","id":"NOR40144955","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **XIII. Hauptstück.**
 **Gnadenrecht.**
-§ 187. Bei Vorliegen berücksichtigungswürdiger Umstände kann das Bundesministerium für Finanzen über Ansuchen des Bestraften durch die Finanzstrafbehörden verhängte Strafen ganz oder teilweise nachsehen oder Freiheitsstrafen in Geldstrafen umwandeln. Unter denselben Voraussetzungen können über Ansuchen verfallene Gegenstände und Beförderungsmittel dem früheren Eigentümer ohne Entgelt oder gegen Leistung eines Geldbetrages freigegeben werden. Das Bundesministerium für Finanzen kann die ihm untergeordneten Behörden durch Verordnung zur Ausübung dieser Befugnisse mit Ausnahme der Befugnis zur Nachsicht von Freiheitsstrafen und zur Umwandlung von Freiheitsstrafen in Geldstrafen ermächtigen.
+§ 187. (1) Bei Vorliegen berücksichtigungswürdiger Umstände kann das Bundesministerium für Finanzen über Ansuchen des Bestraften durch die Finanzstrafbehörden verhängte Strafen ganz oder teilweise nachsehen oder Freiheitsstrafen in Geldstrafen umwandeln. Unter denselben Voraussetzungen können über Ansuchen verfallene Gegenstände und Beförderungsmittel dem früheren Eigentümer ohne Entgelt oder gegen Leistung eines Geldbetrages freigegeben werden.
+(2) Die gnadenweise Nachsicht von durch das Bundesfinanzgericht oder den Verwaltungsgerichtshof verhängten Strafen steht nur dem Bundespräsidenten über Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers für Finanzen zu (Art. 65 Abs. 2 lit. c, Art. 67 Abs. 1 B-VG). Ansuchen um gnadenweise Nachsicht sind beim Bundesministerium für Finanzen einzubringen. Bei den Finanzstrafbehörden oder beim Bundesfinanzgericht einlangende Gesuche sind unverzüglich an das Bundesministerium für Finanzen weiterzuleiten. Eine vom Bundespräsidenten ausgesprochene gnadenweise Nachsicht ist dem Bestraften vom Bundesministerium für Finanzen mitzuteilen. Dieses hat den Bestraften auch zu verständigen, wenn das Gnadengesuch erfolglos bleibt.
+(3) Ein Recht auf gnadenweise Nachsicht besteht nicht.
 
 ## Art. 1 § 188
 <!-- {"label":"Art. 1 § 188","id":"NOR40123260","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
@@ -1782,11 +1787,11 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (2) Nach Rechtskraft der Entscheidung im wiederaufgenommenen Strafverfahren sind die nach Abs. 1 aufgeschobenen Rechtshandlungen nachzuholen, das unterbrochene Gerichtsverfahren aufzunehmen oder bereits geleistete Entschädigungsbeträge zurückzufordern, es sei denn, daß der Geschädigte diese Beträge gutgläubig verbraucht hat.
 
 ## Art. 1 § 194a
-<!-- {"label":"Art. 1 § 194a","id":"NOR40143697","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1 § 194a","id":"NOR40144975","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **XV. Hauptstück**
 **Finanzstrafregister**
-§ 194a. Zum Zweck der Evidenthaltung der verwaltungsbehördlichen Finanzstrafverfahren hat das Finanzamt Wien 9/18/19 Klosterneuburg als Finanzstrafbehörde erster Instanz für das gesamte Bundesgebiet ein Finanzstrafregister zu führen.
+§ 194a. Zum Zweck der Evidenthaltung der verwaltungsbehördlichen Finanzstrafverfahren hat das Finanzamt Wien 9/18/19 Klosterneuburg als Finanzstrafbehörde für das gesamte Bundesgebiet ein Finanzstrafregister zu führen.
 
 ## Art. 1 § 194b
 <!-- {"label":"Art. 1 § 194b","id":"NOR40123261","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
@@ -1809,9 +1814,9 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (2) Die erfaßten Daten sind spätestens zwei Jahre nach rechtskräftiger Einstellung des Strafverfahrens, nach Eintritt der Tilgung oder nach Kenntnis des Todes der Person zu löschen.
 
 ## Art. 1 § 194d
-<!-- {"label":"Art. 1 § 194d","id":"NOR40123262","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 194d","id":"NOR40144956","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 194d. (1) Auskünfte aus dem Finanzstrafregister sind für finanzstrafrechtliche Zwecke allen Finanzstrafbehörden, Strafgerichten und Staatsanwaltschaften sowie dem Bundesministerium für Finanzen zu erteilen. Nur der zuständigen Finanzstrafbehörde und dem Bundesministerium für Finanzen sind auch Auskünfte zu erteilen, wenn eine Bestrafung bereits getilgt ist.
+§ 194d. (1) Auskünfte aus dem Finanzstrafregister sind für finanzstrafrechtliche Zwecke allen Finanzstrafbehörden, Strafgerichten und Staatsanwaltschaften, dem Bundesfinanzgericht sowie dem Bundesministerium für Finanzen zu erteilen. Nur der zuständigen Finanzstrafbehörde und dem Bundesministerium für Finanzen sind auch Auskünfte zu erteilen, wenn eine Bestrafung bereits getilgt ist.
 (2) Anderen inländischen Stellen sind über rechtskräftige, noch nicht getilgte Bestrafungen Auskünfte zu erteilen, sofern eine gesetzliche Verpflichtung zur Auskunftserteilung besteht oder die Stellen Gesetze zu vollziehen haben, die an eine Bestrafung wegen eines Finanzvergehens Rechtsfolgen knüpfen. Ausländischen Stellen dürfen Auskünfte über die Daten von Bestraften und von Finanzvergehen nur insoweit erteilt werden, als diesen Stellen Amtshilfe gewährt werden kann.
 (3) Das Auskunftsrecht der Person, deren Daten erfaßt sind, richtet sich nach den für Betroffene geltenden Bestimmungen des Datenschutzgesetzes.
 
@@ -1832,11 +1837,11 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (3) Für Verfahren wegen Finanzvergehen gegen Verbände gelten, soweit im Folgenden nicht etwas Besonderes vorgeschrieben ist, die Bestimmungen des 3. Abschnittes des Verbandsverantwortlichkeitsgesetzes.
 
 ## Art. 1 § 196
-<!-- {"label":"Art. 1 § 196","id":"NOR40123263","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 196","id":"NOR40144957","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 196. (1) Bei der Aufklärung und Verfolgung gerichtlich strafbarer Finanzvergehen werden die Finanzstrafbehörden im Dienste der Strafrechtspflege (Art. 10 Abs. 1 Z 6 B-VG) tätig. Die in der Strafprozessordnung der Kriminalpolizei zukommenden Aufgaben und Befugnisse haben bei gerichtlich strafbaren Finanzvergehen an Stelle der Kriminalpolizei die Finanzstrafbehörden und ihre Organe wahrzunehmen.
 (2) Nur wenn die Finanzstrafbehörden oder ihre Organe nicht rechtzeitig einschreiten können oder das aufzuklärende Finanzvergehen auch den Tatbestand einer gerichtlich strafbaren Handlung erfüllt, die kein Finanzvergehen ist, hat auf Anordnung der Staatsanwaltschaft die Kriminalpolizei einzuschreiten.
-(3) Wo in den folgenden Bestimmungen die Finanzstrafbehörde genannt wird, ist darunter die Behörde erster Instanz zu verstehen, der das verwaltungsbehördliche Finanzstrafverfahren wegen eines Finanzvergehens zustünde, wenn dieses nicht von den Gerichten zu ahnden wäre. Die gemeinsame Oberbehörde kann aus Zweckmäßigkeitsgründen, insbesondere zur Wahrung des Beschleunigungsgebotes, verfügen, dass die Rechte und Pflichten der Finanzstrafbehörde durch eine andere sachlich zuständige Finanzstrafbehörde erster Instanz wahrzunehmen sind. Darüber ist der Staatsanwaltschaft zu berichten.
+(3) Wo in den folgenden Bestimmungen die Finanzstrafbehörde genannt wird, ist darunter die Behörde zu verstehen, der das verwaltungsbehördliche Finanzstrafverfahren wegen eines Finanzvergehens zustünde, wenn dieses nicht von den Gerichten zu ahnden wäre. Die gemeinsame Oberbehörde kann aus Zweckmäßigkeitsgründen, insbesondere zur Wahrung des Beschleunigungsgebotes, verfügen, dass die Rechte und Pflichten der Finanzstrafbehörde durch eine andere sachlich zuständige Finanzstrafbehörde erster Instanz wahrzunehmen sind. Darüber ist der Staatsanwaltschaft zu berichten.
 (4) Auch im Ermittlungsverfahren wegen gerichtlich strafbarer Finanzvergehen stehen der Finanzstrafbehörde die in den §§ 99 Abs. 2 bis 4 und 120 Abs. 3 eingeräumten Befugnisse zu und, wenn es sich bei der Finanzstrafbehörde um ein Zollamt handelt, die den Zollämtern und ihren Organen in den Zollvorschriften eingeräumten Befugnisse.
 
 ## Art. 1 § 196a
@@ -1911,9 +1916,9 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - d) wenn die Gegenstände auch in einem anderen Verfahren beschlagnahmt sind oder wenn die ihnen in einem anderen Verfahren drohende Beschlagnahme aktenkundig ist.
 
 ## Art. 1 § 207
-<!-- {"label":"Art. 1 § 207","id":"NOR40088800","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 1 § 207","id":"NOR40144960","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 207. (1) Verfallsbedrohte Gegenstände, die von raschem Verderb oder erheblicher Wertminderung bedroht sind oder sich nur mit unverhältnismäßigen Kosten aufbewahren lassen, kann das Gericht durch die Finanzstrafbehörde erster Instanz verwerten lassen. Die Verwertung wegen unverhältnismäßiger Aufbewahrungskosten unterbleibt, wenn rechtzeitig ein zur Deckung dieser Kosten ausreichender Betrag erlegt wird. Für die Verwertung der Gegenstände durch die Finanzstrafbehörde erster Instanz gilt § 90 Abs. 2 sinngemäß.
+§ 207. (1) Verfallsbedrohte Gegenstände, die von raschem Verderb oder erheblicher Wertminderung bedroht sind oder sich nur mit unverhältnismäßigen Kosten aufbewahren lassen, kann das Gericht durch die Finanzstrafbehörde verwerten lassen. Die Verwertung wegen unverhältnismäßiger Aufbewahrungskosten unterbleibt, wenn rechtzeitig ein zur Deckung dieser Kosten ausreichender Betrag erlegt wird. Für die Verwertung der Gegenstände durch die Finanzstrafbehörde gilt § 90 Abs. 2 sinngemäß.
 (2) Ein Verfallsausspruch erfaßt an Stelle der verwerteten Gegenstände deren Erlös.
 (3) Die Verwertung nach dem ersten Absatz hat jedoch so lange zu unterbleiben, als die verfallsbedrohten Gegenstände für Beweiszwecke benötigt werden.
 
@@ -2220,7 +2225,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (4) Der Täter ist nur auf Verlangen des in seinem Interesse an der Geheimhaltung Verletzten zu verfolgen.
 
 ## Art. 3 § 254
-<!-- {"label":"Art. 3 § 254","id":"NOR40143701","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 3 § 254","id":"NOR40148266","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **ARTIKEL III.**
 **Bestimmungen für den Bereich des landesgesetzlichen und kommunalsteuerlichen Abgabenstrafrechts**
