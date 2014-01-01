@@ -1924,8 +1924,12 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40153831","since":"2014-01-01","amended_by":"BGBl. I Nr. 135/2013"} -->
 
-**Kostenbestimmung**
-§ 144. Hinsichtlich der Zuordnung der Kosten ist § 69a BWG anzuwenden.
+**Kosten**
+§ 144. (1) Die Kosten der FMA aus dem Rechnungskreis Wertpapieraufsicht (§ 19 Abs. 1 Z 3 und Abs. 4 FMABG) sind von gemäß § 5 Abs. 1 konzessionierten Verwaltungsgesellschaften sowie gemäß von gemäß § 36 Abs. 2 errichteten Zweigstellen zu tragen. Die FMA hat zu diesem Zweck einen zusätzlichen gemeinsamen Subrechnungskreis für Verwaltungsgesellschaften, Kapitalanlagegesellschaften für Immobilien (ImmoInvFG), BV-Kassen (BMSVG) und AIFM (AIFMG) zu bilden.
+(2) Die auf Kostenpflichtige gemäß Abs. 1 entfallenden Beträge sind von der FMA mit Bescheid vorzuschreiben; die Festsetzung von Pauschalbeträgen ist zulässig. Die FMA hat nähere Regelungen über diese Kostenaufteilung und ihre Vorschreibung mit Verordnung festzusetzen. Hierbei sind insbesondere zu regeln:
+- 1. Die Bemessungsgrundlagen der einzelnen Arten von Kostenvorschreibungen;
+- 2. die Termine für die Kostenbescheide und die Fristen für die Zahlungen der Kostenpflichtigen.
+Die Verwaltungsgesellschaften haben der FMA alle erforderlichen Auskünfte über die Grundlagen der Kostenbemessung zu erteilen.
 
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40155679","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
