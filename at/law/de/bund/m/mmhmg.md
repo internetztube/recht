@@ -248,7 +248,7 @@ gelten die Regelungen über die Ausbildung zum medizinischen Masseur.
 erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40037425","since":"2003-04-01"} -->
+<!-- {"label":"§ 15","id":"NOR40150047","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Entziehung der Berufsberechtigung als medizinischer Masseur**
 § 15. (1) Die auf Grund
@@ -260,10 +260,10 @@ eines medizinischen Masseurs zuständige Bezirksverwaltungsbehörde hat die Bere
 - 1. die Voraussetzungen gemäß § 8 Abs. 1 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken bestehen,
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes, dann auf Grund des in Aussicht genommenen Dienstortes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
-(4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40037426","since":"2003-04-01"} -->
+<!-- {"label":"§ 16","id":"NOR40150048","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Einschränkung der Berufsberechtigung als medizinischer Masseur**
 § 16. (1) Die auf Grund
@@ -271,7 +271,7 @@ ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gem
 - 2. dann des Dienstortes
 eines medizinischen Masseurs zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung auf die Durchführung von klassischer Massage und von Spezialmassagen zu Heilzwecken nach ärztlicher Anordnung unter Anleitung und Aufsicht eines Arztes oder eines Angehörigen des physiotherapeutischen Dienstes einzuschränken, wenn ein medizinischer Masseur erblindet und die sonstigen Voraussetzungen gemäß § 8 Abs. 1 erfüllt sind.
 (2) Von der Einschränkung sind die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen durch die Bezirksverwaltungsbehörde zu benachrichtigen.
-(3) § 15 Abs. 3 und 4 ist anzuwenden.
+(3) § 15 Abs. 3 ist anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40037427","since":"2003-04-01"} -->
@@ -597,7 +597,7 @@ gelten die Regelungen über die Ausbildung zum Heilmasseur bzw. über die Ausbil
 (3) Die Erfüllung bzw. Nichterfüllung der auferlegten Bedingungen gemäß § 42 Abs. 8 ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung des Berufs des Heilmasseurs bzw. zur Ausübung von Lehraufgaben entsteht erst mit der Eintragung.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40037454","since":"2003-04-01"} -->
+<!-- {"label":"§ 44","id":"NOR40150049","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Fortbildung bei Ausbildung im Ausland**
 § 44. (1) Personen, die eine außerhalb Österreichs erworbene Urkunde über eine mit Erfolg abgeschlossene Ausbildung besitzen, die einer Ausbildung zum Heilmasseur gleichwertig ist und zur Berufsausübung in dem Staat, in dem sie erworben wurde, berechtigt, dürfen Tätigkeiten des Heilmasseurs unter Anleitung und Aufsicht einer fachkundigen Person zu Fortbildungszwecken bis zur Dauer von sechs Monaten ausüben, sofern ihnen vom Landeshauptmann des Bundeslandes, in dem die Fortbildung in Aussicht genommen ist, eine entsprechende Bewilligung erteilt worden ist.
@@ -613,7 +613,7 @@ zu beschränken.
 - 1. sie über fachliche Einrichtungen und Ausstattungen, die das Erreichen des Fortbildungsziels gewährleisten, verfügen und
 - 2. eine kontinuierliche fachspezifische Anleitung und Aufsicht gewährleistet ist.
 (6) Eine Bewilligung gemäß Abs. 1 kann vom Landeshauptmann um sechs Monate verlängert werden. Eine weitere Fortbildung ist jeweils frühestens nach Ablauf von fünf Jahren für die Dauer von jeweils höchstens sechs Monaten möglich.
-(7) Gegen Bescheide des Landeshauptmanns gemäß Abs. 1 und 6 ist eine Berufung nicht zulässig.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40037455","since":"2003-04-01"} -->
@@ -628,23 +628,23 @@ zu beschränken.
 erfolgen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40097330","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 46","id":"NOR40150050","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-**Freiberufliche Berufsausübung - Berufssitz**
+**Freiberufliche Berufsausübung Berufssitz**
 § 46. (1) Die beabsichtigte Aufnahme einer freiberuflichen Berufsausübung als Heilmasseur ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
 - 1. ein Qualifikationsnachweis, der zur Berufsausübung als Heilmasseur in Österreich berechtigt,
 - 2. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates, die bzw. der nicht älter als drei Monate ist,
 - 3. ein ärztliches Zeugnis über die gesundheitliche Eignung, das nicht älter als drei Monate ist, und
 - 4. der Berufsausweis (§ 49).
 (2) Anlässlich der Meldung gemäß Abs. 1 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten zu untersagen, sofern eine oder mehrere Voraussetzungen für die freiberufliche Berufsausübung nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren gemäß § 47 einzuleiten. Im Falle der Nichtuntersagung ist die freiberufliche Berufsausübung durch die Bezirksverwaltungsbehörde in den Berufsausweis einzutragen.
-(3) Eine Untersagung gemäß Abs. 2 kann durch Berufung unmittelbar beim unabhängigen Verwaltungssenat im jeweiligen Land angefochten werden.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 (4) Die freiberufliche Berufsausübung als Heilmasseur hat persönlich und unmittelbar an oder ausgehend von einem bestimmten Ort (Berufssitz) zu erfolgen. Jeder freiberuflich tätige Heilmasseur hat einen oder höchstens zwei Berufssitze in Österreich zu bestimmen. Für die vorübergehende Erbringung von Dienstleistungen als Heilmasseur gemäß § 46a ist die Begründung eines Berufssitzes in Österreich nicht erforderlich.
 (5) Jede Begründung, Änderung oder Auflassung eines Berufssitzes ist unverzüglich der örtlich zuständigen Bezirksverwaltungsbehörde zu melden.
 (6) Der Berufssitz ist in einem solchen Zustand zu halten, dass er den hygienischen Anforderungen entspricht. Der Amtsarzt der Bezirksverwaltungsbehörde hat den Berufssitz zu überprüfen, dies insbesondere wenn Umstände vorliegen, die die Annahme rechtfertigen, dass er den hygienischen Anforderungen nicht entspricht. Entspricht der Berufssitz nicht den hygienischen Anforderungen, ist dem Heilmasseur die Behebung der Mängel innerhalb einer angemessenen Frist aufzutragen.
 (7) Kommt bei der Überprüfung gemäß Abs. 6 zu Tage, dass Missstände vorliegen, die für das Leben oder die Gesundheit von Patienten eine Gefahr mit sich bringen können, ist die Sperre des Berufssitzes bis zur Behebung dieser Missstände durch die Bezirksverwaltungsbehörde zu verfügen.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40097331","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 46a","id":"NOR40150051","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
 § 46a. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den Beruf als Heilmasseur in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen als Heilmasseur in Österreich zu erbringen.
@@ -655,7 +655,7 @@ erfolgen.
 (3) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn der Dienstleistungserbringer beabsichtigt, während des betreffenden Jahres vorübergehend Dienstleistungen als Heilmasseur zu erbringen. Bei wesentlichen Änderungen gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden ergänzenden Urkunden vorzulegen.
 (4) Vor Aufnahme der vorübergehenden Dienstleistung hat der Landeshauptmann zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit des Dienstleistungsempfängers auf Grund mangelnder Berufsqualifikation des Dienstleistungserbringers dessen Qualifikation nachzuprüfen.
 (5) Der Landeshauptmann hat innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 den Dienstleistungserbringer über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 4 und deren Ergebnis bzw. bei Verzögerung der Entscheidung über die Gründe für die Verzögerung sowie über den Zeitplan für die Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 4 hat spätestens innerhalb von zwei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(6) Ergibt die Nachprüfung gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation des Dienstleistungserbringers und der für die Ausübung der entsprechenden Tätigkeiten nach diesem Bundesgesetz erforderlichen Qualifikation besteht, der die Gesundheit des Dienstleistungsempfängers gefährden könnte, hat der Landeshauptmann dem Dienstleistungserbringer die Möglichkeit zu geben, innerhalb eines Monats ab Zustellung der Entscheidung im Rahmen einer Eignungsprüfung (§ 10 Abs. 7) die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann der Dienstleistungserbringer die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat der Landeshauptmann diesem die vorübergehende Erbringung von Dienstleistungen als Heilmasseur mit Bescheid zu untersagen. Gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
+(6) Ergibt die Nachprüfung gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation des Dienstleistungserbringers und der für die Ausübung der entsprechenden Tätigkeiten nach diesem Bundesgesetz erforderlichen Qualifikation besteht, der die Gesundheit des Dienstleistungsempfängers gefährden könnte, hat der Landeshauptmann dem Dienstleistungserbringer die Möglichkeit zu geben, innerhalb eines Monats ab Zustellung der Entscheidung im Rahmen einer Eignungsprüfung (§ 10 Abs. 7) die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann der Dienstleistungserbringer die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat der Landeshauptmann diesem die vorübergehende Erbringung von Dienstleistungen als Heilmasseur mit Bescheid zu untersagen.
 (7) Die Erbringung der vorübergehenden Dienstleistung darf nach positiver Entscheidung des Landeshauptmanns oder nach Ablauf der in Abs. 5 und 6 angeführten Fristen aufgenommen werden.
 (8) Die Dienstleistungserbringer
 - 1. unterliegen bei Erbringung der Dienstleistung den für in Österreich zur Berufsausübung berechtigte Heilmasseure geltenden Berufspflichten und
@@ -665,7 +665,7 @@ erfolgen.
 - 2. ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40037457","since":"2003-04-01"} -->
+<!-- {"label":"§ 47","id":"NOR40150052","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Entziehung der Berufsberechtigung als Heilmasseur**
 § 47. (1) Die auf Grund
@@ -680,10 +680,10 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 - 1. die Voraussetzungen gemäß § 36 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken bestehen,
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Wohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
-(4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40037458","since":"2003-04-01"} -->
+<!-- {"label":"§ 48","id":"NOR40150053","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Einschränkung der Berufsberechtigung als Heilmasseur**
 § 48. (1) Die auf Grund
@@ -691,7 +691,7 @@ ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gem
 - 2. des Hauptwohnsitzes eines im Dienstverhältnis tätigen Heilmasseurs
 zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung auf die eigenverantwortliche Durchführung von klassischer Massage und von Spezialmassagen zu Heilzwecken nach ärztlicher Anordnung einzuschränken, wenn ein Heilmasseur erblindet und die sonstigen Voraussetzungen gemäß § 36 erfüllt sind.
 (2) Von der Einschränkung sind die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen durch die Bezirksverwaltungsbehörde zu benachrichtigen.
-(3) § 47 Abs. 3 und 4 ist anzuwenden.
+(3) § 47 Abs. 3 ist anzuwenden.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40037459","since":"2003-04-01"} -->
@@ -941,9 +941,9 @@ gelten die Regelungen über die Ausbildung in den Spezialqualifikationen.
 (3) Die Erfüllung bzw. Nichterfüllung der auferlegten Bedingungen gemäß § 65 Abs. 8 ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung der Spezialqualifikationen entsteht erst mit der Eintragung.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40037477","since":"2003-04-01"} -->
+<!-- {"label":"§ 67","id":"NOR40150054","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-**Entziehung der Berechtigung - Spezialqualifikationen**
+**Entziehung der Berechtigung Spezialqualifikationen**
 § 67. (1) Die auf Grund
 - 1. des Berufssitzes oder Ortes der Berufsausübung eines freiberuflich tätigen Heilmasseurs oder
 - 2. des Hauptwohnsitzes eines im Dienstverhältnis tätigen Heilmasseurs oder
@@ -954,7 +954,7 @@ zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Durchführung vo
 - 1. die körperlichen Voraussetzungen für eine Wiedererteilung vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken bestehen,
 ist die Berechtigung auf Antrag der Person, der die Berechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Wohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
-(4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 (5) Anlässlich einer
 - 1. Entziehung der Berufsberechtigung als medizinischer Masseur,
 - 2. Einschränkung der Berufsberechtigung als medizinischer Masseur,
@@ -1027,7 +1027,7 @@ absolviert werden. Eine Teilzeitausbildung ist zulässig.
 festzulegen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40037483","since":"2003-04-01"} -->
+<!-- {"label":"§ 73","id":"NOR40150055","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **5. Hauptstück**
 **Bewilligungen**
@@ -1039,10 +1039,10 @@ festzulegen.
 - 4. eine Krankenanstalt oder eine Kuranstalt zur Verfügung steht, die über eine Einrichtung für physikalische Medizin verfügt, oder
 - 5. Pflichtpraktika an Patienten auch außerhalb von Krankenanstalten oder Kuranstalten nachweislich sichergestellt sind.
 (2) Sind die Voraussetzungen gemäß Abs. 1 bereits anfänglich nicht gegeben oder liegen diese nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist durch den Landeshauptmann zurückzunehmen.
-(3) Gegen Bescheide des Landeshauptmanns gemäß Abs. 1 und 2 ist eine Berufung nicht zulässig.
+(3) (Anm.: aufgehoben durch BGBl. I Nr.80x/2013)
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40037484","since":"2003-04-01"} -->
+<!-- {"label":"§ 74","id":"NOR40150056","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Bewilligung des Aufschulungsmoduls zum Heilmasseur**
 § 74. (1) Die Abhaltung von Ausbildungen zum Heilmasseur in Aufschulungsmodulen bedarf der Bewilligung durch den Landeshauptmann. Die Bewilligung ist zu erteilen, wenn
@@ -1050,10 +1050,10 @@ festzulegen.
 - 2. das für die Ausbildung erforderliche Lehrpersonal, welches hiezu fachlich und pädagogisch geeignet ist und über die notwendige Berufserfahrung verfügt, vorhanden ist und
 - 3. eine Modulleitung namhaft gemacht wurde.
 (2) Sind die Voraussetzungen gemäß Abs. 1 bereits anfänglich nicht gegeben oder liegen diese nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist durch den Landeshauptmann zurückzunehmen.
-(3) Gegen Bescheide des Landeshauptmanns gemäß Abs. 1 und 2 ist eine Berufung nicht zulässig.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40037485","since":"2003-04-01"} -->
+<!-- {"label":"§ 75","id":"NOR40150057","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Bewilligung von Spezialqualifikationsausbildungen**
 § 75. (1) Die Abhaltung einer Spezialqualifikationsausbildung bedarf der Bewilligung durch den Landeshauptmann. Die Bewilligung ist zu erteilen, wenn
@@ -1062,10 +1062,10 @@ festzulegen.
 - 3. die praktische Ausbildung an Patienten gewährleistet ist und
 - 4. ein fachkompetenter und pädagogisch geeigneter Leiter namhaft gemacht wurde.
 (2) Sind die Voraussetzungen gemäß Abs. 1 bereits anfänglich nicht gegeben oder liegen diese nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist durch den Landeshauptmann zurückzunehmen.
-(3) Gegen Bescheide des Landeshauptmanns gemäß Abs. 1 und 2 ist eine Berufung nicht zulässig.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40037486","since":"2003-04-01"} -->
+<!-- {"label":"§ 76","id":"NOR40150058","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Bewilligung der Ausbildung für Lehraufgaben**
 § 76. (1) Die Abhaltung einer Ausbildung für Lehraufgaben bedarf der Bewilligung durch den Landeshauptmann. Die Bewilligung ist zu erteilen, wenn
@@ -1073,10 +1073,10 @@ festzulegen.
 - 2. das für die Ausbildung erforderliche Lehrpersonal, welches hiezu fachlich und pädagogisch geeignet ist und über die notwendige Berufserfahrung verfügt, vorhanden ist und
 - 3. ein fachkompetenter und pädagogisch geeigneter Leiter namhaft gemacht wurde.
 (2) Sind die Voraussetzungen gemäß Abs. 1 bereits anfänglich nicht gegeben oder liegen diese nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist durch den Landeshauptmann zurückzunehmen.
-(3) Gegen Bescheide des Landeshauptmanns gemäß Abs. 1 und 2 ist eine Berufung nicht zulässig.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40037487","since":"2003-04-01"} -->
+<!-- {"label":"§ 77","id":"NOR40150059","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Gesamtbewilligung**
 § 77. (1) Abweichend von §§ 73 bis 75 kann eine Gesamtbewilligung für die Abhaltung von
@@ -1085,7 +1085,7 @@ festzulegen.
 - 3. Spezialqualifikationsausbildungen
 beantragt werden. Die Bewilligung ist durch den Landeshauptmann zu erteilen, wenn die Voraussetzungen gemäß §§ 73 bis 75 erfüllt sind.
 (2) Sind die Voraussetzungen gemäß Abs. 1 bereits anfänglich nicht gegeben oder liegen diese nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist durch den Landeshauptmann zurückzunehmen.
-(3) Gegen Bescheide des Landeshauptmanns gemäß Abs. 1 und 2 ist eine Berufung nicht zulässig.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40097335","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -1152,7 +1152,7 @@ sind nach den Bestimmungen des MTF-SHD-G fortzusetzen und abzuschließen.
 (2) Für Absolventen dieser Ausbildung sind die §§ 80 bis 82 anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40037493","since":"2003-04-01"} -->
+<!-- {"label":"§ 83","id":"NOR40150060","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Anrechnungen**
 § 83. (1) Prüfungen und Praktika, die in Österreich im Rahmen einer Ausbildung zum
@@ -1164,7 +1164,7 @@ sind nach den Bestimmungen des MTF-SHD-G fortzusetzen und abzuschließen.
 - 3. der Teilnahme an Pflichtpraktika
 in den jeweiligen Fächern.
 (3) Eine Anrechnung auf die kommissionelle Prüfung ist nicht zulässig.
-(4) Gegen Entscheidungen gemäß Abs. 1 ist eine Berufung nicht zulässig.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40076151","since":"2006-03-31","amended_by":"BGBl. I Nr. 46/2006"} -->
