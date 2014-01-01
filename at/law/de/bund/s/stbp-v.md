@@ -63,13 +63,13 @@ aufweisen. Alle übrigen Prüfungsarbeiten einschließlich derer, die mit fremde
 (3) Den Prüfungsteilnehmern, deren Prüfungsarbeiten mit „Bestanden“ beurteilt worden sind, ist jeweils ein dem Muster der Anlage B entsprechendes Prüfungszeugnis auszustellen und zu übermitteln. Prüfungsteilnehmer, deren Prüfungsarbeiten mit „Nicht bestanden“ beurteilt worden sind, sind darüber in Kenntnis zu setzen und auf die Möglichkeit von Wiederholungsprüfungen (§ 6) hinzuweisen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40155828","since":"2013-11-01","amended_by":"BGBl. II Nr. 260/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40155829","since":"2014-01-01","amended_by":"BGBl. II Nr. 260/2013"} -->
 
 **Wiederholungsprüfungen**
 § 6. (1) Prüfungen, die mit „Nicht bestanden“ beurteilt worden sind, können beliebig oft wiederholt werden.
-(1a) Der Ablauf der Frist gemäß § 73 Abs. 1 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011, zur Entscheidung über die Verleihung der Staatsbürgerschaft wird durch nicht bestandene Prüfungen und Wiederholungsprüfungen gemäß Abs. 1 nicht gehemmt.
 (2) Die Landesregierung hat den Termin der Wiederholungsprüfung im Einvernehmen mit dem Staatsbürgerschaftswerber festzulegen und ihm den Ort der Prüfung bekannt zu geben.
 (3) Für die Durchführung von Wiederholungsprüfungen gelten die §§ 2 bis 5 sinngemäß.
+(4) Der Ablauf der Frist gemäß § 8 Verwaltungsgerichtsverfahrensgesetz (VwGVG), BGBl. I Nr. 33/2013, zur Entscheidung über die Verleihung der Staatsbürgerschaft wird durch nicht bestandene Prüfungen und Wiederholungsprüfungen gemäß Abs. 1 nicht gehemmt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40076913","since":"2006-04-04"} -->
