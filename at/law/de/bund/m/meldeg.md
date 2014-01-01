@@ -28,7 +28,7 @@ language_status: "official"
 (9) Obdachlos ist, wer nirgends Unterkunft genommen hat.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40060605","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40154688","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Meldepflicht und Ausnahmen von der Meldepflicht**
 § 2. (1) Wer in einer Wohnung oder in einem Beherbergungsbetrieb Unterkunft nimmt oder eine solche Unterkunft aufgibt, ist zu melden.
@@ -36,7 +36,7 @@ language_status: "official"
 - 1. Menschen, denen in einer Wohnung nicht länger als drei Tage Unterkunft gewährt wird;
 - 2. ausländische Staatsoberhäupter, Regierungsmitglieder und diesen vergleichbare Persönlichkeiten sowie deren Begleitpersonen;
 - 3. Fremde, die im Besitz eines gemäß § 84 des Fremdengesetzes 1997, BGBl. I Nr. 75, vom Bundesminister für auswärtige Angelegenheiten ausgestellten gültigen Lichtbildausweises sind, soweit sie in Wohnungen Unterkunft nehmen;
-- 4. Menschen, die auf Grund einer Entscheidung oder Verfügung eines Gerichtes oder einer Verwaltungsbehörde angehalten werden.
+- 4. Menschen, die auf Grund einer Entscheidung oder Verfügung eines ordentlichen Gerichtes oder einer Verwaltungsbehörde angehalten werden.
 - 5. (Anm.: aufgehoben durch BGBl. I Nr. 101/2003)
 (3) Sofern sie nach den Bestimmungen dieses Bundesgesetzes schon anderswo gemeldet sind, sind Menschen nicht zu melden,
 - 1. denen in einer Wohnung nicht länger als zwei Monate unentgeltlich Unterkunft gewährt wird;
@@ -144,13 +144,13 @@ language_status: "official"
 In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeber Namen und Geburtsdatum des Unterkunftnehmers mitteilt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40147351","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40154689","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **2. ABSCHNITT:**
 **Meldebehörden, Melderegister und Verwenden der Meldedaten**
 **Meldebehörden**
 § 13. (1) Meldebehörden sind die Bürgermeister.
-(2) Über Berufungen gegen Bescheide der Meldebehörden hat in zweiter und letzter Instanz die Landespolizeidirektion zu entscheiden.
+(2) Über Beschwerden gegen Bescheide der Meldebehörden entscheidet das Landesverwaltungsgericht.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40147352","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
@@ -163,7 +163,7 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (4) Die im Melderegister evident gehaltenen Meldedaten sind von der Meldebehörde nach Ablauf von 30 Jahren ab der Abmeldung zu löschen. Personenbezogene Daten, die darüber hinaus gemäß Abs. 1 und 2 verarbeitet wurden, sind zu löschen, sobald sie für die Erfüllung der Aufgabe, für die sie verwendet worden sind, nicht mehr benötigt werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40138784","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 15","id":"NOR40154690","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Berichtigung des Melderegisters**
 § 15. (1) Erhält die Meldebehörde vom Tod eines angemeldeten Menschen oder davon Kenntnis, daß eine Meldung entgegen den Bestimmungen dieses Bundesgesetzes vorgenommen oder unterlassen wurde, so hat sie die An- oder Abmeldung, in den Fällen des § 11 Abs. 1 auch die Ummeldung von Amts wegen vorzunehmen. Im übrigen hat sie das Melderegister, soweit es unrichtige oder unvollständige Meldedaten enthält, zu berichtigen. Die Berichtigung der Wohnsitzqualität einer Unterkunft (§ 1 Abs. 6 oder 7) ist nur nach einem Verfahren gemäß § 15 Abs. 7 oder nach einem Reklamationsverfahren (§ 17) zulässig; sie hat unter ausdrücklicher Bezugnahme auf die Weisung oder den Bescheid zu erfolgen.
@@ -172,7 +172,7 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (4) Die Meldebehörde, die eine Um- oder Anmeldung von Amts wegen vornimmt, hat dem Meldepflichtigen zwei von ihr ausgefertigte und mit dem Anmeldevermerk versehene Meldezettel auszufolgen. Erfolgte die amtliche Anmeldung deshalb, weil sich der Unterkunftgeber zu Unrecht weigert, die Meldezettel zu unterschreiben (§ 8 Abs. 1), so hat die Meldebehörde das Beziehen der Unterkunft auf dem Meldezettel zu bestätigen.
 (5) Meldebehörden, die ohne Zusammenhang mit einem Reklamationsverfahren (§ 17) Grund zur Annahme haben, daß ein bei ihnen mit Hauptwohnsitz angemeldeter Mensch dort keinen Mittelpunkt seiner Lebensbeziehungen hat, haben dies dem Bürgermeister mitzuteilen.
 (6) Zur Vorbereitung und Durchführung eines Reklamationsverfahrens sind die Bürgermeister ermächtigt, für die Feststellung, ob der Betroffene In der Gemeinde einen Mittelpunkt seiner Lebensbeziehungen hat, alle von der Meldebehörde ermittelten Daten sowie all jene Daten zu verarbeiten, die sie selbst in Vollziehung eines Bundes- oder Landesgesetzes ermittelt haben.
-(7) Ist ein Mensch mehr als einmal mit Hauptwohnsitz gemeldet, so hat er seinen Hauptwohnsitz an jener Unterkunft, an der er sich zuletzt mit Hauptwohnsitz angemeldet hat. An den anderen Unterkünften ist er durch den Landespolizeidirektor, sofern die betroffenen Gemeinden nicht im selben Bundesland liegen, durch den Bundesminister für Inneres von Amts wegen umzumelden; Abs. 2 gilt mit der Maßgabe, daß die Weisung an die betroffene Meldebehörde, ihr Melderegister zu berichtigen, zugleich mit der Verständigung des Betroffenen zu ergehen hat. Gegen den Bescheid des Landespolizeidirektors ist eine Berufung nicht zulässig.
+(7) Ist ein Mensch mehr als einmal mit Hauptwohnsitz gemeldet, so hat er seinen Hauptwohnsitz an jener Unterkunft, an der er sich zuletzt mit Hauptwohnsitz angemeldet hat. An den anderen Unterkünften ist er durch den Landespolizeidirektor, sofern die betroffenen Gemeinden nicht im selben Bundesland liegen, durch den Bundesminister für Inneres von Amts wegen umzumelden; Abs. 2 gilt mit der Maßgabe, daß die Weisung an die betroffene Meldebehörde, ihr Melderegister zu berichtigen, zugleich mit der Verständigung des Betroffenen zu ergehen hat.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40016937","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
@@ -182,12 +182,12 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (2) Die mit der Wohnsitzerklärung ermittelten Daten sind vier Monate nach Einlangen beim Bürgermeister zu löschen, es sei denn, dieser hatte die Einleitung eines Reklamationsverfahrens beantragt. Nach Beendigung eines Reklamationsverfahrens sind die Daten jedenfalls zu löschen. Eine weitere Wohnsitzerklärung darf von einem solchen Menschen in dieser Gemeinde erst nach Ablauf von drei Jahren verlangt werden, es sei denn, dass sich die tatsächlichen Verhältnisse, die für den Mittelpunkt der Lebensbeziehungen des Betroffenen maßgeblich sind, offensichtlich geändert haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40147353","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40154691","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Zentrales Melderegister; Informationsverbundsystem**
 § 16. (1) Das zentrale Melderegister ist insofern ein öffentliches Register, als der Hauptwohnsitz eines Menschen oder jener Wohnsitz, an dem dieser Mensch zuletzt mit Hauptwohnsitz gemeldet war, abgefragt werden kann, wenn der Anfragende den Menschen durch Vor- und Nach- oder Familiennamen sowie zumindest ein weiteres Merkmal, wie etwa das bPK für die Verwendung im privaten Bereich (§ 14 des EGovernment-Gesetzes), Geburtsdatum, Geburtsort oder einen bisherigen Wohnsitz, im Hinblick auf alle im ZMR verarbeiteten Gesamtdatensätze eindeutig bestimmen kann. Wird ein bPK zur Identifizierung des Betroffenen angegeben, so muss der Anfragende auch seine eigene Stammzahl zwecks Überprüfung der Richtigkeit des bPK zur Verfügung stellen. Über andere gemeldete Wohnsitze dieses Menschen darf einem Abfragenden nur bei Nachweis eines berechtigten Interesses Auskunft erteilt werden.
 (2) Datenschutzrechtlicher Auftraggeber des Zentralen Melderegisters sind die Meldebehörden. Das Zentrale Melderegister wird als Informationsverbundsystem (§ 4 Z 13 DSG 2000) geführt, wobei das Bundesministerium für Inneres sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die eines Dienstleisters im Sinne des § 4 Z 5 DSG 2000 für diese Datenanwendung ausübt. Die Meldebehörden haben dem Bundesminister für die Zwecke des Zentralen Melderegisters ihre Meldedaten - mit Ausnahme der Angaben zum Religionsbekenntnis - samt allenfalls bestehenden Auskunftssperren sowie zugehörigen Abmeldungen zu überlassen.
-(3) Sofern eine Behörde Daten von Menschen, die auf Grund einer Entscheidung eines Gerichtes oder einer Verwaltungsbehörde angehalten werden, in Häftlingsevidenzen automationsunterstützt verarbeitet, hat sie diese durch maschinenlesbare Datenträger oder im Wege der Datenfernübertragung an das Zentrale Melderegister zum Zwecke der Verarbeitung für die Meldebehörden zu übermitteln. Der Bundesminister für Inneres bestimmt nach dem Stand der technischen Möglichkeiten durch Verordnung den Zeitpunkt, ab dem die jeweils zuständigen Behörden diese Übermittlungen vorzunehmen haben. Bis zu diesem Zeitpunkt sind die Angehaltenen von der Anstaltsleitung den Meldebehörden mittels Haftzettel (Haftentlassungszettel), die inhaltlich dem Meldezettel zu entsprechen haben, zu melden.
+(3) Sofern eine Behörde Daten von Menschen, die auf Grund einer Entscheidung eines ordentlichen Gerichtes oder einer Verwaltungsbehörde angehalten werden, in Häftlingsevidenzen automationsunterstützt verarbeitet, hat sie diese durch maschinenlesbare Datenträger oder im Wege der Datenfernübertragung an das Zentrale Melderegister zum Zwecke der Verarbeitung für die Meldebehörden zu übermitteln. Der Bundesminister für Inneres bestimmt nach dem Stand der technischen Möglichkeiten durch Verordnung den Zeitpunkt, ab dem die jeweils zuständigen Behörden diese Übermittlungen vorzunehmen haben. Bis zu diesem Zeitpunkt sind die Angehaltenen von der Anstaltsleitung den Meldebehörden mittels Haftzettel (Haftentlassungszettel), die inhaltlich dem Meldezettel zu entsprechen haben, zu melden.
 (4) Der Bundesminister für Inneres ist zur Sicherung der Unverwechselbarkeit der An- und Abgemeldeten ermächtigt, bei Führung des Zentralen Melderegisters für die Meldebehörden jedem Gesamtdatensatz eine Melderegisterzahl (ZMR-Zahl) beizugeben, die keine Informationen über den Betroffenen enthält.
 (5) Näheres über die Vorgangsweise bei Verwendung der Daten nach Abs. 1 und 2 hat der Bundesminister für Inneres durch Verordnung festzulegen.
 (6) Die Meldebehörden können Ersuchen gemäß § 14 Abs. 2 dem Bundesminister für Inneres überlassen, um sie regelmäßig mit den im Zentralen Melderegister verarbeiteten Anmeldungen abzugleichen; von der erfolgten Anmeldung eines Gesuchten ist die ersuchende Stelle in Kenntnis zu setzen.
@@ -240,7 +240,7 @@ innerhalb von fünf Wochen nach dem Ende des Kalenderquartals zu übermitteln.
 § 16c. Soweit zulässigerweise eine personenbezogene Datenanwendung geführt wird, kann der Bundesminister für Inneres auf Verlangen die Änderungen dieser Daten gegen Kostenersatz insofern zur Verfügung stellen, als die jeweiligen verschlüsselten bPK der geänderten Datensätze bekannt gegeben werden. Werden bPK zur Verwendung im privaten Bereich bekannt gegeben, kann die Änderung von Daten einer Person gegen Kostenersatz zur Verfügung gestellt werden. Die Höhe des Kostenersatzes ist vom Bundesminister für Inneres mit Verordnung festzusetzen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40113342","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40154692","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Reklamationsverfahren**
 § 17. (1) Der Landeshauptmann führt über Antrag (Abs. 2) ein Reklamationsverfahren durch und entscheidet darüber, ob ein Mensch, der in einer Gemeinde seines Landes mit Hauptwohnsitz angemeldet ist, dort weiterhin den Hauptwohnsitz hat. Über einen Antrag gemäß Abs. 2 Z 2 wird das Verfahren jedoch vom Bundesminister für Inneres geführt, wenn sich die beiden betroffenen Gemeinden in verschiedenen Bundesländern befinden.
@@ -248,10 +248,10 @@ innerhalb von fünf Wochen nach dem Ende des Kalenderquartals zu übermitteln.
 - 1. der Gemeinde, in der ein Mensch mit Hauptwohnsitz angemeldet ist, oder
 - 2. einer Gemeinde, in der ein Mensch zwar nicht mit Hauptwohnsitz angemeldet ist, aber einen Mittelpunkt seiner Lebensbeziehungen hat, geführt. In diesem Verfahren sind der Betroffene, der Antragsteller und der Bürgermeister der Gemeinde, in der der Betroffene mit Hauptwohnsitz angemeldet ist, Partei.
 (3) Die Entscheidung wird auf Grund des Vorbringens der Parteien getroffen, die zur Mitwirkung in besonderem Maße verpflichtet sind; die Bürgermeister dürfen hiebei jedoch nur Tatsachen geltend machen, die sie in Vollziehung eines Bundes- oder Landesgesetzes ermittelt haben und die keinem Übermittlungsverbot unterliegen. Bestehen auf Grund dieser Vorbringen Zweifel darüber, ob der Betroffene in einer bestimmten Gemeinde (Abs. 2 Z 1 oder 2) einen Mittelpunkt seiner Lebensbeziehungen hat, so kann zum Ermittlungsergebnis eine Stellungnahme des Österreichischen Statistischen Zentralamtes eingeholt werden.
-(3a) Anträge gemäß Abs. 2 Z 2 sind auch ohne Nachweis des Bestehens eines Mittelpunktes der Lebensbeziehungen in dieser Gemeinde zulässig, wenn der Betroffene keine vollständige oder eine in sich widersprüchliche Wohnsitzerklärung abgegeben hat, obwohl er unter Setzung einer Nachfrist auf diese Folge hingewiesen wurde. In Fällen, in denen der Bürgermeister ein Reklamationsverfahren beantragt, nachdem der Betroffene trotz Hinweises auf diese Folge seiner Verpflichtung zur Abgabe einer Wohnsitzerklärung innerhalb der Nachfrist nicht nachgekommen ist, haben die Bezirksverwaltungs-, Schul-, Kraftfahr- und Finanzbehörden sowie die Träger der Sozialversicherung dem Bürgermeister auf Anfrage alle Hinweise auf das Vorliegen eines Wohnsitzes des Betroffenen, dessen Ehegatten, Lebensgefährten oder eingetragenen Partner und dessen ledige minderjährige Kinder mitzuteilen; solche Auskünfte können auch von der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservices eingeholt werden, die zur Auskunftserteilung verpflichtet ist. Dieses Auskunftsrecht kommt dem Bürgermeister auch zu, wenn sich ein Betroffener - trotz Hinweises auf diese Folge - weigert, im Reklamationsverfahren mitzuwirken.
-(4) Wird der Hauptwohnsitz des Betroffenen aufgehoben, so ist diesem in dem Bescheid außerdem aufzutragen, binnen einem Monat bei der für seinen nunmehrigen Hauptwohnsitz zuständigen Meldebehörde die erforderliche Meldung vorzunehmen; dies gilt nicht, wenn Grund zur Annahme besteht, der Betroffene habe im Inland keinen Mittelpunkt seiner Lebensbeziehungen. Gegen den Bescheid ist eine Berufung nicht zulässig.
+(3a) Anträge gemäß Abs. 2 Z 2 sind auch ohne Nachweis des Bestehens eines Mittelpunktes der Lebensbeziehungen in dieser Gemeinde zulässig, wenn der Betroffene keine vollständige oder eine in sich widersprüchliche Wohnsitzerklärung abgegeben hat, obwohl er unter Setzung einer Nachfrist auf diese Folge hingewiesen wurde. In Fällen, in denen der Bürgermeister ein Reklamationsverfahren beantragt, nachdem der Betroffene trotz Hinweises auf diese Folge seiner Verpflichtung zur Abgabe einer Wohnsitzerklärung innerhalb der Nachfrist nicht nachgekommen ist, haben die Bezirksverwaltungs-, Schul-, Kraftfahr- und Finanzbehörden sowie die Träger der Sozialversicherung dem Bürgermeister auf Anfrage alle Hinweise auf das Vorliegen eines Wohnsitzes des Betroffenen, dessen Ehegatten, Lebensgefährten oder eingetragenen Partner und dessen ledige minderjährige Kinder mitzuteilen; solche Auskünfte können auch von der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservices eingeholt werden, die zur Auskunftserteilung verpflichtet ist. Dieses Auskunftsrecht kommt dem Bürgermeister auch zu, wenn sich ein Betroffener – trotz Hinweises auf diese Folge – weigert, im Reklamationsverfahren mitzuwirken.
+(4) Wird der Hauptwohnsitz des Betroffenen aufgehoben, so ist diesem in dem Bescheid außerdem aufzutragen, binnen einem Monat bei der für seinen nunmehrigen Hauptwohnsitz zuständigen Meldebehörde die erforderliche Meldung vorzunehmen; dies gilt nicht, wenn Grund zur Annahme besteht, der Betroffene habe im Inland keinen Mittelpunkt seiner Lebensbeziehungen.
 (5) Der Bescheid ist nach Eintritt der Rechtskraft den für die betroffenen Gemeinden zuständigen Meldebehörden mitzuteilen. Die für die Unterkunft gemäß Abs. 2 Z 1 zuständige Meldebehörde hat allenfalls auf Grund des Bescheides ihr Melderegister mit dem Datum der Rechtskraft des Bescheides zu berichtigen.
-(6) Gegen den Bescheid können die Bürgermeister, die im Verfahren Parteienstellung hatten, Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
+(6) Gegen den Bescheid können die Bürgermeister, die im Verfahren Parteienstellung hatten, Beschwerde wegen Rechtswidrigkeit an das Landesverwaltungsgericht und gegen dessen Erkenntnis Revision an den Verwaltungsgerichtshof erheben. Örtlich zuständig ist das Landesverwaltungsgericht jenes Landes in dem der Betroffene bei Einleitung des Reklamationsverfahrens mit Hauptwohnsitz angemeldet war.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40050278","since":"2004-03-01","amended_by":"BGBl. I Nr. 10/2004"} -->
@@ -321,7 +321,7 @@ Anm. 1: Artikel II Z 15 der Novelle BGBl. I Nr. 28/2001 lautet: „In § 20 Abs.
 § 21b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in der männlichen Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40147357","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40154693","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **3. ABSCHNITT:**
 **Straf-, Übergangs- und Schlußbestimmungen**
@@ -345,7 +345,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 726 Euro, im W
 - 6. als Inhaber eines Beherbergungsbetriebes oder als dessen Beauftragter gegen seine Verpflichtungen nach § 7 Abs. 6 oder nach § 10 Abs. 2 verstößt,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im Wiederholungsfall mit Geldstrafe bis zu 1 090 Euro, zu bestrafen.
 (2a) Wer vorsätzlich und gegen Entgelt veranlasst, dass sich ein anderer ohne tatsächlich Unterkunft genommen zu haben an einer Unterkunft anmeldet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1500 Euro zu bestrafen. Der Versuch ist strafbar.
-(3) Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach dem Abs. 1, 2 oder 2a den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+(3) Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach dem Abs. 1, 2 oder 2a den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet.
 (4) Eine Verwaltungsübertretung gemäß Abs. 1 Z 1 liegt nicht vor, wenn die Behörde von dem Sachverhalt auf Grund einer Mitteilung des Unterkunftgebers gemäß § 8 Abs. 2 Kenntnis erlangt und es sich um einen Verwandten oder Verschwägerten des Unterkunftgebers in auf- oder absteigender Linie, seine Geschwisterkinder oder Personen, die mit ihm noch näher verwandt oder im gleichen Grade verschwägert sind, den anderen Eheteil oder den anderen eingetragenen Partner oder um seine Wahl- und Pflegeeltern handelt. In diesen Fällen hat der Meldepflichtige die amtlichen Urkunden, die er gemäß § 3 Abs. 2 vorzulegen gehabt hätte, der Meldebehörde für die Anmeldung von Amts wegen binnen drei Tagen nachzubringen; § 15 Abs. 4 gilt.
 (5) Wegen einer nicht oder nicht rechtzeitig vorgenommenen An-, Ab- oder Ummeldung ist ein Betroffener nicht strafbar, wenn die Übertretung der Behörde im Zusammenhang mit Erhebungen gemäß § 21a Abs. 3 oder im Zusammenhang mit einer Wohnsitzerklärung (§§ 15a und 21a Abs. 1) bekannt wurde und der Betroffene innerhalb eines Monats ab Erteilung der Auskunft die Richtigstellung vorgenommen hat.
 (6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
