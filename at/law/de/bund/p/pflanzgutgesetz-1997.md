@@ -284,10 +284,10 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (2) Bei stichprobenartigen Untersuchungen ist eine Gebühr jedoch nur dann zu entrichten, wenn Zuwiderhandlungen gegen Bestimmungen dieses Bundesgesetzes festgestellt werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40033514","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 17","id":"NOR40151931","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Anwendbarkeit der Bestimmungen anderer Rechtsvorschriften**
-§ 17. (1) Soweit sich aus diesem Bundesgesetz nichts anderes ergibt, hat das Bundesamt für Ernährungssicherheit das AVG anzuwenden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist sachlich in Betracht kommende Oberbehörde und im Instanzenzug übergeordnete Behörde.
+§ 17. (1) Soweit sich aus diesem Bundesgesetz nichts anderes ergibt, hat das Bundesamt für Ernährungssicherheit das AVG anzuwenden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist weisungsberechtigte Oberbehörde.
 (2) Soweit in diesem Bundesgesetz auf andere Rechtsvorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 18
