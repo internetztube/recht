@@ -74,6 +74,13 @@ language_status: "official"
 gilt die Aufzeichnungspflicht desjenigen Abfallsammlers und -behandlers, der die Abholung oder Entgegennahme von Abfällen durch Dritte ausschließlich rechtlich veranlasst, auch dann als erfüllt, wenn sichergestellt ist, dass Abfallsammler oder -behandler, welche die Abfälle auf Veranlassung abholen oder entgegennehmen, als Herkunft der Abfälle die Baustelle (Standort eines Bau- oder Abbruchvorhabens) angeben.
 (7) Im Rahmen eines Bau- oder Abbruchvorhabens, das keiner UVP-Pflicht gemäß dem UVP-G 2000 unterliegt oder das eine Bruttogrundfläche kleiner als 10 000 Quadratmeter aufweist, gilt die Aufzeichnungspflicht desjenigen Abfallsammler oder -behandlers, der die Abholung oder Entgegennahme von Abfällen durch Dritte ausschließlich rechtlich veranlasst auch dann als erfüllt, wenn er eine Liste der Abfallsammler und -behandler führt, welche die Abholung oder Entgegennahme der Abfälle tatsächlich durchführen.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR40103567","since":"2014-01-01"} -->
+
+**Übermittlung von Auszügen und Zusammenfassungen**
+§ 7. (1) Auf Verlangen der Behörde ist innerhalb einer von der zuständigen Behörde festzusetzenden, angemessenen Frist und unter Angabe des Verwendungszwecks über die Schnittstelle gemäß § 5 Abs. 5 ein Auszug oder eine Zusammenfassung der Aufzeichnungen mit den in Anhang 2 festgelegten Inhalten und Gliederungen in Form einer XML-Datei im Wege des EDM-Portals, edm.gv.at, an die Behörde zu übermitteln. Mit dem Hochladen von Auszügen oder Zusammenfassungen der Aufzeichnungen gemäß § 17 Abs. 5 AWG 2002 erfolgt keine Übermittlung an das elektronische Register gemäß § 22 AWG 2002.
+(2) Wer ausschließlich im eigenen Betrieb anfallende Abfälle am selben Standort behandelt (§ 6 Abs. 5) und seine Aufzeichnungen nicht elektronisch führt, ist von der Verpflichtung gemäß Abs. 1 ausgenommen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40103568","since":"2009-01-01"} -->
 
