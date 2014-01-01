@@ -51,10 +51,10 @@ language_status: "official"
 § 4. Als Exekutionstitel für die Vollstreckung von Abgabenansprüchen kommen die über Abgaben ausgestellten Rückstandsausweise in Betracht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12042241","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
+<!-- {"label":"§ 5","id":"NOR40145165","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **Durchführung der Vollstreckung.**
-§ 5. (1) Vollstreckungsbehörde erster Instanz ist das Finanzamt, dem die Einhebung der Abgabe obliegt. Sie kann jedoch, wenn es im Interesse der Zweckmäßigkeit, der Kostenersparnis sowie der Vereinfachung und Beschleunigung des Verfahrens gelegen ist, auch andere Finanzämter oder Zollämter, in deren Amtsbereich die Vollstreckungshandlung vorzunehmen ist, um Durchführung der Vollstreckung ersuchen. Die in diesem Bundesgesetz für Finanzämter vorgesehenen Vorschriften gelten sinngemäß auch für die Zollämter.
+§ 5. (1) Vollstreckungsbehörde ist das Finanzamt, dem die Einhebung der Abgabe obliegt. Sie kann jedoch, wenn es im Interesse der Zweckmäßigkeit, der Kostenersparnis sowie der Vereinfachung und Beschleunigung des Verfahrens gelegen ist, auch andere Finanzämter oder Zollämter, in deren Amtsbereich die Vollstreckungshandlung vorzunehmen ist, um Durchführung der Vollstreckung ersuchen. Die in diesem Bundesgesetz für Finanzämter vorgesehenen Vorschriften gelten sinngemäß auch für die Zollämter.
 (2) Das Finanzamt hat die Vollstreckung von Amts wegen einzuleiten und durchzuführen; es bedient sich hiebei der Vollstrecker.
 (3) Die Vollstrecker haben sich zu Beginn der Amtshandlung (vor Durchführung der erteilten Aufträge) unaufgefordert über ihre Person auszuweisen und eine Ausfertigung des Auftrages der Abgabenbehörde auf Durchführung der Vollstreckung (Vollstreckungsauftrag) auszuhändigen.
 (4) Die Vollstrecker sind berechtigt, die durch die Vollstreckung zu erzwingenden Zahlungen und sonstigen Leistungen entgegenzunehmen; sie haben deren Empfang zu bestätigen.
