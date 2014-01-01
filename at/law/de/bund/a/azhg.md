@@ -224,12 +224,12 @@ der für sie jeweils nach Abs. 3 in Betracht kommenden Entlohnungsgruppe.
 (6) Auf Personen, die nach diesem Abschnitt entsandt werden, ist das Arbeitsplatz-Sicherungsgesetz 1991, BGBl. Nr. 683, anzuwenden.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40048824","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 15a","id":"NOR40160147","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **3. Abschnitt**
 **Allgemeines**
 **Zuständigkeit**
-§ 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich des Bundesministers für Landesverteidigung betroffen ist, dem Heerespersonalamt. Die Entscheidung über Berufungen obliegt dem Bundesminister für Landesverteidigung.
+§ 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich des Bundesministers für Landesverteidigung betroffen ist, dem Heerespersonalamt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40146765","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -370,12 +370,12 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 (5) Abs. 1 ist nicht anzuwenden, wenn die mangelnde Eignung gemäß § 25 Abs. 4 Z 2 auf Grund des Eintritts einer Schwangerschaft festgestellt wurde.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40048834","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 30","id":"NOR40160148","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **3. Abschnitt**
 **Allgemeines**
 **Behördenzuständigkeit**
-§ 30. Die Vollziehung dieses Teils obliegt, sofern nicht ausdrücklich anderes bestimmt ist, dem Heerespersonalamt. Die Entscheidung über Berufungen obliegt dem Bundesminister für Landesverteidigung.
+§ 30. Die Vollziehung dieses Teils obliegt, sofern nicht ausdrücklich anderes bestimmt ist, dem Heerespersonalamt.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40048835","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
