@@ -156,11 +156,11 @@ Wurde über einen Bereich ein Platzverbot verhängt, so dürfen militärische Or
 (2) Darüber hinaus dürfen militärische Organe im Wachdienst, sofern nicht Abs. 1 anzuwenden ist, Personen, die sich in einem militärischen Bereich oder im unmittelbaren Nahbereich eines Standortes von Heeresgut ohne ausreichende Begründung aufhalten, nach Maßgabe wichtiger militärischer Erfordernisse aus diesem Bereich wegweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40096135","since":"2008-01-01","amended_by":"BGBl. I Nr. 18/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40155537","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **Vorläufige Festnahme**
 § 11. (1) Militärische Organe im Wachdienst dürfen Personen vorläufig festnehmen, wenn hinreichende Gründe für die Annahme vorliegen, dass diese Personen einen Angriff gegen militärische Rechtsgüter ausführen oder unmittelbar vorher ausgeführt haben, der den Verdacht einer mit mehr als sechs Monaten Freiheitsstrafe bedrohten gerichtlich strafbaren Handlung begründet.
-(2) Militärische Organe im Wachdienst dürfen Personen zum Zweck ihrer Vorführung vor die für das Verwaltungsstrafverfahren in erster Instanz zuständige Behörde vorläufig festnehmen, sofern diese Personen auf frischer Tat betreten werden
+(2) Militärische Organe im Wachdienst dürfen Personen zum Zweck ihrer Vorführung vor die für das Verwaltungsstrafverfahren zuständige Verwaltungsbehörde vorläufig festnehmen, sofern diese Personen auf frischer Tat betreten werden
 - 1. bei einer als Verwaltungsübertretung erklärten Nichtbefolgung eines Verbotes betreffend ein Platzverbot nach § 9 oder
 - 2. bei einer Verwaltungsübertretung nach § 5 des Sperrgebietsgesetzes 2002 (SperrGG 2002), BGBl. I Nr. 38.
 (3) Eine Festnahme nach Abs. 2 ist nur zulässig, wenn
@@ -171,7 +171,7 @@ Wurde über einen Bereich ein Platzverbot verhängt, so dürfen militärische Or
 (4) Der Festgenommene ist unter Achtung seines Ehrgefühles und seiner Menschenwürde sowie mit möglichster Schonung seiner Person zu behandeln. Bei einer Festnahme ist besonders darauf zu achten, dass Eingriffe in die Rechtssphäre des Betroffenen die Verhältnismäßigkeit wahren.
 (5) Der Festgenommene ist unverzüglich zu überstellen
 - 1. im Fall des Abs. 1 dem zur Verfolgung der gerichtlich strafbaren Handlung zuständigen Gericht oder
-- 2. im Fall des Abs. 2 der für das Verwaltungsstrafverfahren in erster Instanz zuständigen Behörde.
+- 2. im Fall des Abs. 2 der für das Verwaltungsstrafverfahren zuständigen Verwaltungsbehörde.
 Im Falle des Abs. 1 ist vor einer solchen Überstellung unverzüglich der Staatsanwalt zu verständigen. Erklärt dieser, dass er keinen Antrag auf Verhängung der Untersuchungshaft stellen werde, so ist der Festgenommene sogleich freizulassen. In allen Fällen ist der Festgenommene unverzüglich freizulassen, wenn der Grund der Festnahme schon vor der Überstellung wegfällt. Er darf durch militärische Organe in keinem Fall länger als 24 Stunden festgehalten werden.
 (6) Der Festgenommene ist ehestens, wenn möglich bereits bei seiner Festnahme, über die diesbezüglich relevanten Gründe und die gegen ihn erhobenen Anschuldigungen zu unterrichten. Er hat das Recht, dass auf sein Verlangen ohne unnötigen Aufschub und nach seiner Wahl von der Festnahme verständigt werden
 - 1. ein Angehöriger oder eine sonstige Person seines Vertrauens und
@@ -298,7 +298,7 @@ Wird eine Sache sichergestellt, so ist dem Betroffenen hierüber ehestmöglich e
 § 21. Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen von jenen Personen Auskünfte einholen, von denen anzunehmen ist, sie könnten sachdienliche Hinweise für die Wahrnehmung der nachrichtendienstlichen Aufklärung oder Abwehr geben. Bei der Einholung von Auskünften ist auf die Freiwilligkeit der Mitwirkung hinzuweisen. Sollen durch die Einholung von Auskünften Daten ermittelt werden, so ist auch auf den amtlichen Charakter hinzuweisen. Besteht wegen wiederholter Kontakte über diese Umstände kein Zweifel, so können diese Hinweise entfallen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40109899","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 22","id":"NOR40155538","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **Verarbeitung von Daten**
 § 22. (1) Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen zur Wahrnehmung der damit verbundenen Aufgaben Daten verarbeiten.
@@ -306,15 +306,15 @@ Wird eine Sache sichergestellt, so ist dem Betroffenen hierüber ehestmöglich e
 (2a) Militärische Organe und Dienststellen nach Abs. 1 dürfen von den Betreibern öffentlicher Telekommunikationsdienste jene Auskünfte über Namen, Anschrift und Teilnehmernummer eines bestimmten Anschlusses verlangen, die diese Organe und Dienststellen als wesentliche Voraussetzung zur Erfüllung von Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr benötigen. Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos zu erteilen.
 (3) Die Datenermittlung durch Beobachten (Observation) ist zulässig
 - 1. zur Abwehr gegenwärtiger vorsätzlicher Angriffe gegen militärische Rechtsgüter unter Bedachtnahme auf die militärische Zuständigkeit nach § 2 Abs. 2,
-- 2. zum vorbeugenden Schutz militärischer Rechtsgüter, sofern auf Grund bestimmter Tatsachen mit Angriffen gegen militärische Rechtsgüter zu rechnen ist, und
+- 2. zum vorbeugenden Schutz militärischer Rechtsgüter, sofern auf Grund bestimmter Tatsachen mit vorsätzlichen Angriffen gegen militärische Rechtsgüter zu rechnen ist, und
 - 3. für Zwecke der nachrichtendienstlichen Aufklärung, wenn sonst die Aufgabenerfüllung der Aufklärung verhindert oder erheblich behindert wäre.
 (4) Die Datenermittlung durch Einholen von Auskünften ohne Hinweise nach § 21 (verdeckte Ermittlung) ist zulässig,
 - 1. zur Abwehr gegenwärtiger vorsätzlicher Angriffe gegen militärische Rechtsgüter unter Bedachtnahme auf die militärische Zuständigkeit nach § 2 Abs. 2,
-- 2. zum vorbeugenden Schutz militärischer Rechtsgüter, sofern auf Grund bestimmter Tatsachen mit Angriffen gegen militärische Rechtsgüter mit schwerer Gefahr für die militärische Sicherheit zu rechnen ist und der Zweck der Ermittlung auf andere Weise nicht erreicht werden kann, und
+- 2. zum vorbeugenden Schutz militärischer Rechtsgüter, sofern auf Grund bestimmter Tatsachen mit vorsätzlichen Angriffen gegen militärische Rechtsgüter mit schwerer Gefahr für die militärische Sicherheit zu rechnen ist und der Zweck der Ermittlung auf andere Weise nicht erreicht werden kann, und
 - 3. für Zwecke der nachrichtendienstlichen Aufklärung, wenn dies im Interesse der nationalen Sicherheit, insbesondere der Gewährleistung der Einsatzbereitschaft des Bundesheeres, dringend erforderlich ist und sonst die Aufgabenerfüllung der Aufklärung verhindert wäre.
 (5) Die Datenermittlung mit Bild- und Tonaufzeichnungsgeräten ist zulässig
 - 1. zur Abwehr gegenwärtiger vorsätzlicher Angriffe gegen militärische Rechtsgüter unter Bedachtnahme auf die militärische Zuständigkeit nach § 2 Abs. 2,
-- 2. zum vorbeugenden Schutz militärischer Rechtsgüter, sofern auf Grund bestimmter Tatsachen eine drohende oder gegenwärtige Gefahr von Angriffen gegen militärische Rechtsgüter als wahrscheinlich anzunehmen ist, und
+- 2. zum vorbeugenden Schutz militärischer Rechtsgüter, sofern auf Grund bestimmter Tatsachen eine drohende oder gegenwärtige Gefahr von vorsätzlichen Angriffen gegen militärische Rechtsgüter als wahrscheinlich anzunehmen ist, und
 - 3. für Zwecke der nachrichtendienstlichen Aufklärung, wenn dies im Interesse der nationalen Sicherheit, insbesondere der Gewährleistung der Einsatzbereitschaft des Bundesheeres, unerlässlich ist und sonst in größerem Umfang die Aufgabenerfüllung der Aufklärung verhindert wäre.
 Eine solche Ermittlung darf unter den Voraussetzungen des Abs. 4 auch verdeckt erfolgen. Das Fernmeldegeheimnis bleibt unberührt.
 (6) Eine Ermittlung aus dem Inland stammender Daten nach Abs. 5 ist unzulässig
@@ -337,7 +337,7 @@ Eine solche Ermittlung darf unter den Voraussetzungen des Abs. 4 auch verdeckt e
 Die militärischen Dienststellen nach Abs. 1 haben den Betroffenen vor Ausstattung mit der Legende zu belehren über den Einsatz der Urkunden sowie über die unverzügliche Entziehung im Falle missbräuchlicher Verwendung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40033172","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40155539","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **Verlässlichkeitsprüfung**
 § 23. (1) Militärische Dienststellen, die mit Aufgaben der nachrichtendienstlichen Abwehr betraut sind, dürfen in Angelegenheiten der militärischen Landesverteidigung eine Verlässlichkeitsprüfung durchführen. Eine Verlässlichkeitsprüfung ist die Abklärung der Verlässlichkeit einer Person anhand von Daten, die Aufschluss darüber geben, ob Anhaltspunkte dafür bestehen, dass von dieser Person eine Gefahr für die militärische Sicherheit ausgeht.
@@ -345,7 +345,7 @@ Die militärischen Dienststellen nach Abs. 1 haben den Betroffenen vor Ausstattu
 - 1. einer Straftat nach dem Militärstrafgesetz (MilStG), BGBl. Nr. 344/1970, oder
 - 2. einer Straftat nach dem Vierzehnten bis Siebzehnten oder Vierundzwanzigsten Abschnitt des Besonderen Teiles des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, betreffend Hochverrat und andere Angriffe gegen den Staat, Angriffe auf oberste Staatsorgane, Landesverrat, strafbare Handlungen gegen das Bundesheer und Störung der Beziehungen zum Ausland oder
 - 3. einer Straftat nach den §§ 47 und 48 WG 2001 betreffend Nötigung zur Teilnahme an politischen Vereinigungen und Umgehung der Wehrpflicht oder
-- 4. darüber hinaus jeglichen Angriffes gegen militärische Rechtsgüter.
+- 4. darüber hinaus jeglichen vorsätzlichen Angriffes gegen militärische Rechtsgüter zur Beeinträchtigung der militärischen Sicherheit.
 Nach Tilgung einer solchen Verurteilung ist die Verlässlichkeit jedoch nicht mehr von vornherein ausgeschlossen. Weiters gilt eine Person jedenfalls als nicht verlässlich, wenn aus von ihr zu vertretenden Gründen die Feststellung des für die Verlässlichkeit maßgeblichen Sachverhaltes nicht möglich war.
 (3) Eine Verlässlichkeitsprüfung darf erfolgen hinsichtlich Personen, die
 - 1. Zugang zu militärischen Rechtsgütern nach § 1 Abs. 7 Z 3 haben oder erlangen sollen oder
@@ -471,20 +471,20 @@ dienen, hinsichtlich der zur Erfüllung dieser Aufgaben notwendigen Leistungen,
 (2) Lebenswichtig im Sinne des Abs. 1 sind jene Erfordernisse, die der Befriedigung dringend notwendiger Bedürfnisse des täglichen Lebens dienen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40109904","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 31","id":"NOR40155540","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **2. Hauptstück**
 **Behörden und Verfahren**
 **Anforderungsbehörde**
 § 31. (1) Die Anforderung von Leistungen obliegt dem Militärkommando als Anforderungsbehörde.
-(2) Über Berufungen gegen Bescheide der Anforderungsbehörde im Zusammenhang mit der Vorbereitung oder Durchführung einer Inanspruchnahme von Leistungen hat der Bundesminister für Landesverteidigung und Sport zu entscheiden.
-(3) Die Behörden nach den Abs. 1 und 2 dürfen für Zwecke der Vorbereitung oder Durchführung einer Inanspruchnahme von Leistungen Daten verarbeiten.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 181/2013)
+(3) Das Militärkommando darf für Zwecke der Vorbereitung oder Durchführung einer Inanspruchnahme von Leistungen Daten verarbeiten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40010953","since":"2001-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR40155541","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **Informationspflichten**
-§ 32. (1) Natürliche und juristische Personen sowie Personengesellschaften des Handelsrechtes haben der Anforderungsbehörde auf deren Verlangen jene Auskünfte zu erteilen, die zur Vorbereitung oder Durchführung einer Leistungsanforderung notwendig sind. Dies betrifft insbesondere auch Auskünfte über
+§ 32. (1) Natürliche und juristische Personen, Personengesellschaften sowie sonstige Rechtsträger haben der Anforderungsbehörde auf deren Verlangen jene Auskünfte zu erteilen, die zur Vorbereitung oder Durchführung einer Leistungsanforderung notwendig sind. Dies betrifft insbesondere auch Auskünfte über
 - 1. die für die Erbringung einer Leistung maßgeblichen Rechtsverhältnisse,
 - 2. Beschaffenheit und Wert eines Leistungsgegenstandes und
 - 3. Beschaffenheit und Nutzungsmöglichkeit eines zur Erbringung von Werkleistungen in Frage kommenden Unternehmens.
@@ -539,7 +539,7 @@ Diese allgemeine Bekanntmachung ist nach Maßgabe der jeweiligen militärischen 
 (4) Ein Bereitstellungsbescheid wird durch jegliche Aufhebung einer Leistungsanforderung nicht berührt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40096137","since":"2008-01-01","amended_by":"BGBl. I Nr. 18/2008"} -->
+<!-- {"label":"§ 35","id":"NOR40155542","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **Verfahrensrechtliche Sonderregelungen**
 § 35. (1) Kann ein Leistungsbescheid oder ein Vollzugsbescheid nach den Bestimmungen des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, nicht ohne eine den Zweck der Leistungsanforderung gefährdende Verzögerung zugestellt werden, so ist die rechtswirksame Zustellung eines solchen Bescheides an
@@ -548,8 +548,8 @@ Diese allgemeine Bekanntmachung ist nach Maßgabe der jeweiligen militärischen 
 - 3. den Leiter oder Stellvertreter oder einen sonstigen Funktionsträger mit maßgeblichem Einfluss auf die Führung einer Arbeitsstätte eines zu einer Werkleistung herangezogenen Unternehmens
 an jedem Ort zulässig, an dem eine dieser Personen angetroffen wird.
 (2) Der Leistungsbescheid, der Bereitstellungsbescheid und der Vollzugsbescheid sind schriftlich zu erlassen.
-(3) Einer Berufung gegen einen Leistungsbescheid oder einen Vollzugsbescheid kommt keine aufschiebende Wirkung zu.
-(4) Gegen einen Aufhebungsbescheid ist eine Berufung nicht zulässig.
+(3) Beschwerden gegen einen Leistungsbescheid oder einen Vollzugsbescheid haben keine aufschiebende Wirkung. Dies gilt auch für Vorlageanträge in Beschwerdevorverfahren gegen solche Bescheide.
+(4) In den Fällen des Abs. 3 hat das Bundesverwaltungsgericht auf Antrag des Beschwerdeführers die aufschiebende Wirkung mit Beschluss zuzuerkennen, wenn dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung der berührten öffentlichen Interessen und dem Interesse der Partei mit dem Vollzug des angefochtenen Bescheides ein unverhältnismäßiger Nachteil verbunden wäre. Ändern sich die Voraussetzungen, die für die Entscheidung über die aufschiebende Wirkung maßgebend waren, wesentlich, so ist auf Antrag einer Partei neu zu entscheiden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40010957","since":"2001-07-01"} -->
@@ -734,11 +734,11 @@ Besteht an einem Leistungsgegenstand ein Eigentumsvorbehalt, so ist auch die Per
 (5) Wurde hinsichtlich einer Entschädigung nach § 43 auch ein Anspruch nach dem Amtshaftungsgesetz geltend gemacht, so steht dies dem Abschluss einer Vereinbarung nach Abs. 1 nicht entgegen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40033188","since":"2002-12-01","amended_by":"BGBl. I Nr. 103/2002"} -->
+<!-- {"label":"§ 49","id":"NOR40155543","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **Rückersatz wegen Versicherungsleistung**
 § 49. (1) Der Rückersatz an den Bund nach § 45 Abs. 3 auf Grund einer Versicherungsleistung ist vom Heerespersonalamt mit Bescheid zu fordern. Dabei ist eine angemessene Leistungsfrist festzusetzen. Auf Antrag des Verpflichteten ist nach Maßgabe berücksichtigungswürdiger Gründe eine Ratenzahlung zu bewilligen.
-(2) Eine Berufung gegen Bescheide nach Abs. 1 sowie eine Anfechtung solcher Bescheide beim Verfassungsgerichtshof oder Verwaltungsgerichtshof ist unzulässig.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 181/2013)
 (3) Der zum Rückersatz Verpflichtete darf den Bund innerhalb von vier Wochen nach Erlassung des Bescheides auf teilweise oder vollständige Unzulässigkeit der Rückforderung klagen, soweit er darauf nicht nach dieser Erlassung verzichtet hat. Der Bescheid tritt durch eine solche Klage im Umfang des Klagebegehrens außer Kraft.
 (4) Zur Entscheidung über die Klage ist das nach § 48 Abs. 4 zuständige Landesgericht berufen. Die Klage kann nicht zurückgenommen werden, doch kann der Rechtsstreit im Umfang des Klagebegehrens durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden. Die Beweislast für das Vorliegen der Voraussetzungen für den Rückersatz trifft den Bund.
 (5) Wird die Klage auf Grund des Bestehens einer Rückersatzpflicht abgewiesen, so ist dem Kläger in dieser Entscheidung der Rückersatz an den Bund aufzuerlegen. Dabei ist eine angemessene Leistungsfrist festzusetzen. Eine Anordnung von Ratenzahlungen ist zulässig. Eine Anfechtung der gerichtlichen Entscheidung hinsichtlich der Leistungsfrist oder der Ratenanordnung ist nicht zulässig.
@@ -785,38 +785,24 @@ Hinsichtlich dieser dinglichen Rechte tritt die Entschädigung an die Stelle des
 § 53. Jedermann hat Anspruch darauf, dass ihm gegenüber die in diesem Bundesgesetz vorgesehenen militärischen Maßnahmen nur in den Fällen und der Art gesetzt werden, die gesetzlich vorgesehen sind.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40109907","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 54","id":"NOR40155544","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **Beschwerden wegen behaupteter Verletzung subjektiver Rechte**
-§ 54. (1) Die unabhängigen Verwaltungssenate erkennen nach Art. 129a Abs. 1 Z 2 B-VG über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer, nach den Bestimmungen dieses Bundesgesetzes ausgeübter Befehls- und Zwangsgewalt in ihren Rechten verletzt worden zu sein.
-(2) Darüber hinaus erkennen die unabhängigen Verwaltungssenate über Beschwerden von Personen, die behaupten, auf andere Weise durch die Besorgung von Aufgaben der militärischen Landesverteidigung in ihren Rechten verletzt worden zu sein, sofern diese Verletzung nicht in Bescheidform erfolgt ist. Diese Beschwerdemöglichkeit besteht nicht für Personen, die in einer solchen Angelegenheit bei der Parlamentarischen Bundesheerkommission eine Beschwerde nach § 4 WG 2001 erheben können.
-(3) Beschwerden nach Abs. 1, die sich gegen einen auf dieses Bundesgesetz gestützten Entzug der persönlichen Freiheit richten, können während der Dauer der Anhaltung bei der diese Maßnahme durchführenden militärischen Dienststelle eingebracht werden. Diese Dienststelle hat die Beschwerde unverzüglich dem unabhängigen Verwaltungssenat zuzuleiten.
-(4) Über Beschwerden nach den Abs. 1 und 2 entscheidet der unabhängige Verwaltungssenat durch eines seiner Mitglieder. Die §§ 67c bis 67g sowie § 79a AVG über die besonderen Bestimmungen für das Verfahren vor den unabhängigen Verwaltungssenaten sind anzuwenden.
-(5) Ist für die Entscheidung des unabhängigen Verwaltungssenates nach Abs. 2 die Frage der Rechtmäßigkeit einer Datenverwendung maßgeblich, so hat diese Behörde, außer bei Gefahr im Verzug,
-- 1. ihr Verfahren bis zur Entscheidung dieser Vorfrage durch die Datenschutzkommission auszusetzen und
-- 2. gleichzeitig eine diesbezügliche Entscheidung bei der Datenschutzkommission zu beantragen.
-(6) Die Ausübung von Befugnissen nach diesem Bundesgesetz ist hinsichtlich eines Verfahrens zur Überprüfung ihrer Rechtmäßigkeit dem Bundesminister für Landesverteidigung und Sport zuzurechnen.
-
-## § 55
-<!-- {"label":"§ 55","id":"NOR40010976","since":"2001-07-01"} -->
-
-**Beschwerden wegen Verletzung datenschutzrechtlicher Bestimmungen**
-§ 55. Die Datenschutzkommission entscheidet nach den datenschutzrechtlichen Bestimmungen über Beschwerden wegen Verletzung von Rechten durch eine Datenverwendung entgegen den Bestimmungen
-- 1. dieses Bundesgesetzes und
-- 2. des Datenschutzgesetzes 2000.
-Davon ausgenommen ist die Beurteilung der Rechtmäßigkeit der Datenermittlung durch die Ausübung von Befugnissen im Wachdienst nach den §§ 7 bis 14 nach diesem Bundesgesetz.
+§ 54. (1) Das Bundesverwaltungsgericht erkennt nach Art. 130 Abs. 1 Z 2 B-VG über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer, nach den Bestimmungen dieses Bundesgesetzes ausgeübter Befehls- und Zwangsgewalt in ihren Rechten verletzt worden zu sein.
+(2) Darüber hinaus erkennt das Bundesverwaltungsgericht über Beschwerden von Personen, die behaupten, auf andere Weise durch die Besorgung von Aufgaben der militärischen Landesverteidigung in ihren Rechten verletzt worden zu sein, sofern diese Verletzung nicht in Bescheidform erfolgt ist. Diese Beschwerdemöglichkeit besteht nicht für Personen, die in einer solchen Angelegenheit bei der Parlamentarischen Bundesheerkommission eine Beschwerde nach § 4 WG 2001 erheben können.
+(3) Beschwerden nach Abs. 1, die sich gegen einen auf dieses Bundesgesetz gestützten Entzug der persönlichen Freiheit richten, können während der Dauer der Anhaltung bei der diese Maßnahme durchführenden militärischen Dienststelle eingebracht werden. Diese Dienststelle hat die Beschwerde unverzüglich dem Bundesverwaltungsgericht zuzuleiten.
+(4) Die Datenschutzbehörde entscheidet über Beschwerden wegen Verletzung von Rechten durch eine Datenverwendung entgegen den Bestimmungen dieses Bundesgesetzes.
+(5) Die Ausübung von Befugnissen nach diesem Bundesgesetz ist hinsichtlich eines Verfahrens zur Überprüfung ihrer Rechtmäßigkeit dem Bundesminister für Landesverteidigung und Sport zuzurechnen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40109908","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 56","id":"NOR40155545","since":"2014-01-01"} -->
 
-**Amtsbeschwerde**
-§ 56. Der Bundesminister für Landesverteidigung und Sport kann Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben gegen Entscheidungen
-- 1. der unabhängigen Verwaltungssenate über Beschwerden nach § 54 oder
-- 2. der Datenschutzkommission über Beschwerden nach § 55.
-Diese Beschwerdemöglichkeit kann sowohl zugunsten als auch zum Nachteil des Betroffenen ausgeübt werden. Die Beschwerdefrist beginnt mit der Zustellung der anzufechtenden Entscheidung.
+**Zuständigkeiten und verfahrensrechtliche Sonderbestimmungen**
+§ 56. (1) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung und Sport jederzeit an Stelle der belangten Behörde eintreten.
+(2) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung und Sport das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40109909","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 57","id":"NOR40155546","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **3. Hauptstück**
 **Rechtsschutz im Bereich der Nachrichtendienste**
@@ -829,12 +815,12 @@ Diese Beschwerdemöglichkeit kann sowohl zugunsten als auch zum Nachteil des Bet
 (5) Der Rechtsschutzbeauftragte hat dem Bundesminister für Landesverteidigung und Sport jährlich bis spätestens 31. März einen Bericht über seine Tätigkeit im abgelaufenen Jahr zu erstatten. Diesen Bericht hat der Bundesminister für Landesverteidigung und Sport dem ständigen Unterausschuss des Nationalrates zur Prüfung von nachrichtendienstlichen Maßnahmen zur Sicherung der militärischen Landesverteidigung auf dessen Verlangen im Rahmen des Auskunfts- und Einsichtsrechtes nach Art. 52a Abs. 2 B-VG zugänglich zu machen.
 (6) Nimmt der Rechtsschutzbeauftragte wahr, dass durch das Verwenden von Daten Rechte eines Betroffenen verletzt worden sind, der von dieser Datenverwendung keine Kenntnis hat, so ist er befugt,
 - 1. den Betroffenen zu informieren oder
-- 2. eine Beschwerde nach § 55 an die Datenschutzkommission zu erheben.
-Eine Beschwerde nach Z 2 ist nur zulässig, wenn das Wissen des Betroffenen um die Existenz oder den Inhalt des Datensatzes die Sicherung der Einsatzbereitschaft des Bundesheeres oder der Interessen der umfassenden Landesverteidigung gefährden oder erheblich behindern würde und eine Information nach Z 1 daher nicht erfolgen kann. In einem Verfahren vor der Datenschutzkommission nach Z 2 ist auf § 26 Abs. 2 DSG 2000 über die Beschränkung des Auskunftsrechtes Bedacht zu nehmen.
+- 2. eine Beschwerde nach § 54 Abs. 4 an die Datenschutzbehörde zu erheben.
+Eine Beschwerde nach Z 2 ist nur zulässig, wenn das Wissen des Betroffenen um die Existenz oder den Inhalt des Datensatzes die Sicherung der Einsatzbereitschaft des Bundesheeres oder der Interessen der umfassenden Landesverteidigung gefährden oder erheblich behindern würde und eine Information nach Z 1 daher nicht erfolgen kann. In einem Verfahren vor der Datenschutzbehörde nach Z 2 ist auf § 26 Abs. 2 DSG 2000 über die Beschränkung des Auskunftsrechtes Bedacht zu nehmen.
 (7) (Verfassungsbestimmung) Eine Einschränkung der Befugnisse, Rechte und Pflichten des Rechtsschutzbeauftragten kann vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40138789","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 58","id":"NOR40155547","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **5. Teil**
 **Straf- und Schlussbestimmungen**
@@ -848,7 +834,7 @@ Eine Beschwerde nach Z 2 ist nur zulässig, wenn das Wissen des Betroffenen um d
 - 6. der Mitteilungspflicht nach § 45 Abs. 2 nicht oder nicht rechtzeitig nachkommt,
 begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z 1 mit Geldstrafe bis zu 210 €, in den Fällen der Z 2, 3 und 6 mit Geldstrafe bis zu 2 180 € und in den Fällen der Z 4 und 5 mit Geldstrafe bis zu 7 260 €. In den Fällen der Z 4 und 5 ist auch die Verhängung einer Freiheitsstrafe bis zu sechs Wochen zulässig. Überwiegen bei diesen Delikten erschwerende Umstände, so dürfen Geld- und Freiheitsstrafen auch nebeneinander verhängt werden.
 (2) Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach Abs. 1 einen gerichtlich strafbaren Tatbestand darstellt.
-(3) Die Zuständigkeit zur Durchführung der Verwaltungsstrafverfahren obliegt in erster Instanz den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, jedoch der Landespolizeidirektion.
+(3) Die Zuständigkeit zur Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, jedoch der Landespolizeidirektion.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40010981","since":"2001-07-01"} -->
