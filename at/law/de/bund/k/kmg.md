@@ -36,10 +36,10 @@ liegt eine Verbringung innerhalb der Europäischen Union vor.
 § 2. Die Bundesregierung bestimmt im Einvernehmen mit dem Hauptausschuß des Nationalrates durch Verordnung, welche Waffen, Munitions- und Ausrüstungsgegenstände nach dem jeweiligen Stand der militärtechnischen Entwicklung als Kriegsmaterial im Sinne dieses Bundesgesetzes anzusehen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40129939","since":"2012-06-30","amended_by":"BGBl. I Nr. 72/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40154680","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Bewilligungserteilung**
-§ 3. (1) Die Bewilligung nach § 1 wird vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten nach Anhörung des Bundesministers für Landesverteidigung und Sport, soweit keine anderen gesetzlichen oder völkerrechtlichen Verpflichtungen entgegenstehen, unter Anwendung von Artikel 130 Abs. 2 B-VG erteilt. Hiebei ist darauf Bedacht zu nehmen, daß
+§ 3. (1) Die Bewilligung nach § 1 wird vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten nach Anhörung des Bundesministers für Landesverteidigung und Sport, soweit keine anderen gesetzlichen oder völkerrechtlichen Verpflichtungen entgegenstehen, unter Anwendung von Artikel 130 Abs. 3 B-VG erteilt. Hiebei ist darauf Bedacht zu nehmen, daß
 - 1. die Ein-, Aus- oder Durchfuhr völkerrechtlichen Verpflichtungen oder außenpolitischen Interessen der Republik Österreich nicht zuwiderläuft;
 - 2. die Aus- oder Durchfuhr nicht in ein Gebiet erfolgen soll, in dem ein bewaffneter Konflikt herrscht, ein solcher auszubrechen droht oder sonstige gefährliche Spannungen bestehen;
 - 3. die Aus- oder Durchfuhr nicht in ein Bestimmungsland erfolgen soll, in dem auf Grund schwerer und wiederholter Menschenrechtsverletzungen die Gefahr besteht, daß das gelieferte Kriegsmaterial zur Unterdrückung von Menschenrechten verwendet wird;
@@ -129,7 +129,7 @@ handelt.
 (3) Bei Transitflügen mit Zwischenlandung ist Kriegsmaterial, auch wenn keine Entladung erfolgt, dem Zollamt zu stellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40129943","since":"2012-06-30","amended_by":"BGBl. I Nr. 72/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40154681","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Gerichtliche Strafbestimmungen**
 § 7. (1) Wer
@@ -137,9 +137,9 @@ handelt.
 - 2. durch unrichtige oder unvollständige Angaben, Erklärungen oder Nachweise die Erteilung einer Bewilligung erschleicht oder
 - 3. durch unrichtige oder unvollständige Angaben, Erklärungen oder Nachweise die Erteilung von Ausfuhrbeschränkungen, die Festlegung von Bedingungen, die Vornahme einer Einschränkung oder den Widerruf einer Bewilligung hintanhält oder
 - 4. Informationspflichten gemäß § 4 Abs. 4 nicht erfüllt,
-ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Wer die Tat gewerbsmäßig oder durch Täuschung über Tatsachen unter Benützung einer falschen oder verfälschten Urkunde, falscher oder verfälschter Daten oder eines anderen solchen Beweismittels begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, vom ordentlichen Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Wer die Tat gewerbsmäßig oder durch Täuschung über Tatsachen unter Benützung einer falschen oder verfälschten Urkunde, falscher oder verfälschter Daten oder eines anderen solchen Beweismittels begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer Kriegsmaterial entgegen unmittelbar anwendbarem Recht der Europäischen Union ein-, aus- oder durchführt oder vermittelt.
-(2a) Wer fahrlässig eine der in Abs. 1 Z 1, 3 oder 4 oder Abs. 2 bezeichneten Handlungen begeht, ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2a) Wer fahrlässig eine der in Abs. 1 Z 1, 3 oder 4 oder Abs. 2 bezeichneten Handlungen begeht, ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, vom ordentlichen Gericht mit Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (3) Wird Kriegsmaterial entsprechend den zollrechtlichen Vorschriften zum Grenzzollamt verbracht und diesem ordnungsgemäß gestellt und erklärt, so tritt die Strafbarkeit nach Abs. 1 oder 2 erst ein, wenn das Kriegsmaterial trotz Fehlens der erforderlichen Bewilligung in einer für die Ein-, Aus- oder Durchfuhr vorgesehenen Art des Zollverfahrens abgefertigt worden ist.
 
 ## § 8
@@ -160,6 +160,13 @@ begeht, sofern das Verhalten keinen gerichtlich strafbaren Tatbestand erfüllt, 
 - 2. Maßnahmen zur sofortigen Beendigung von Verwaltungsübertretungen,
 - 3. Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind,
 mitzuwirken.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40154683","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+
+**Beschwerden**
+§ 8a. (1) Über Beschwerden gegen Bescheide nach diesem Bundesgesetz, ausgenommen Bescheide gemäß § 8, entscheidet das Bundesverwaltungsgericht.
+(2) Beschwerden gegen Bescheide, mit denen eine erteilte Bewilligung eingeschränkt, widerrufen oder nachträglich mit Auflagen oder Bedingungen versehen wird, kommt keine aufschiebende Wirkung zu.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40129945","since":"2012-06-30","amended_by":"BGBl. I Nr. 72/2011"} -->
