@@ -1223,6 +1223,22 @@ der Vollpension nicht überschreiten.
 (2) Wurden Versicherungszeiten durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so kann der Beamte für die Berücksichtigung dieser entfertigten Monate als Versicherungszeit im Sinne des § 3 APG den seinerzeit empfangenen Erstattungsbetrag als besonderen Pensionsbeitrag an den Bund leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Beamten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Beamten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
 (3) Die nach Abs. 1 und 2 angerechneten Zeiten sind für die Voraussetzungen des Anspruchs auf Versetzung in den Ruhestand (der Ruhestandsversetzung von Dienstes wegen) nach § 2 und § 2a nicht zu berücksichtigen.
 
+## § 72
+<!-- {"label":"§ 72","id":"NOR40150765","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+
+**Abschnitt XIII**
+**Sonderbestimmungen für nach dem 31. Dezember 1975 Geborene**
+**Kontoerstgutschrift für nach dem 31. Dezember 1975 geborene Beamtinnen und Beamte**
+§ 72. (1) Für Beamtinnen und Beamte, die nach dem 31. Dezember 1975 geboren sind, wird durch Berechnung eines Ausgangsbetrags und eines Vergleichsbetrags eine Kontoerstgutschrift zum 1. Jänner 2014 ermittelt.
+(2) Zur Ermittlung der Kontoerstgutschrift ist der Ruhebezug nach Abschnitt II und § 25 dieses Bundesgesetzes, der der Beamtin oder dem Beamten im Fall der Ruhestandsversetzung mit Ablauf des 31. Dezember 2013 gebührte, zu berechnen. Die gemäß § 4 Abs. 1 Z 1 ermittelten Beitragsgrundlagen sind dabei mit den ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktoren gemäß Anlage 7 zum APG – erhöht um den um 30 % erhöhten Prozentsatz, der dem Anpassungsfaktor gemäß § 108 Abs. 5 und § 108f ASVG für das Jahr 2013 entspricht – aufzuwerten. Die Ruhegenussbemessungsgrundlage beträgt 83% der Ruhegenussberechnungsgrundlage.
+(3) Die nach Abs. 2 ermittelte Pensionshöhe bildet den Ausgangsbetrag für die Berechnung der Kontoerstgutschrift.
+(4) Zur Ermittlung der Kontoerstgutschrift ist weiters der Ruhebezug nach diesem Bundesgesetz bei Anwendung der Parallelrechnung nach der am 31. Dezember 2013 geltenden Rechtslage zu berechnen, der der Beamtin oder dem Beamten gebührte, wäre sie oder er mit Ablauf des 31. Dezember 2013 in den Ruhestand versetzt worden. Die Ruhegenussbemessungsgrundlage beträgt 83% der Ruhegenussberechnungsgrundlage.
+(5) Die nach Abs. 4 ermittelte Pensionshöhe auf Grund der Parallelrechnung bildet den Vergleichsbetrag für die Berechnung der Kontoerstgutschrift.
+(6) Das 14fache des Ausgangsbetrages bildet die Kontoerstgutschrift. Ist jedoch der Ausgangsbetrag mehr als 3,5% niedriger oder höher als der Vergleichsbetrag, bildet das 14fache des um 3,5% verminderten oder erhöhten Vergleichsbetrages die Kontoerstgutschrift.
+(7) Die Kontoerstgutschrift ist als Gesamtgutschrift für das Jahr 2013 bis 31. Dezember 2014 in das Pensionskonto aufzunehmen. Frühere Teil- und Gesamtgutschriften verlieren damit ihre Gültigkeit und werden durch die Gesamtgutschrift 2013 ersetzt.
+(8) Die Kontoerstgutschrift bzw. die Gesamtgutschrift für das Jahr 2013 ist bei nachträglichen Änderungen der für die Bemessung maßgebenden Werte neu zu berechnen.
+(9) Die für die Beamtin oder den Beamten zuständige Gesellschaft oder Einrichtung hat der pensionskontoführenden Stelle die für die Ermittlung der Kontoerstgutschrift erforderlichen Daten rechtzeitig zur Verfügung zu stellen.
+
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40115889","since":"2009-12-31"} -->
 
