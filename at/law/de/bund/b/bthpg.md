@@ -13,7 +13,7 @@ language_status: "official"
 # Bundestheaterpensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115932","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40137722","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **ABSCHNITT I.**
 **Allgemeine Bestimmungen.**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz regelt die Pensionsansprüche der in Vollbeschäftigung und ständiger Verwendung stehenden Bundesbediensteten österreichischer Staatsbürgerschaft, deren Dienstverhältnis durch
 - a) das Schauspielergesetz, BGBl. Nr. 441/1922, oder
 - b) den Kollektivvertrag für das technische Personal der Bundestheater
-– im folgenden Bundestheaterbedienstete genannt – geregelt ist, sowie ihrer Hinterbliebenen und Angehörigen.
+– im folgenden Bundestheaterbedienstete genannt – geregelt ist, sowie ihrer Hinterbliebenen und Angehörigen. Auf Bundestheaterbedienstete, die nach dem 31. Dezember 1975 geboren sind, sind anstelle der für die vor dem 1. Jänner 1976 geborenen Bundestheaterbediensteten geltenden pensionsrechtlichen Vorschriften über das Beitrags- und Leistungsrecht die entsprechenden sozialversicherungsrechtlichen Vorschriften, insbesondere das Allgemeine Sozialversicherungsrecht (ASVG), BGBl. Nr. 189/1955, und das Allgemeine Pensionsgesetz (APG), BGBl. I Nr. 142/2004, anzuwenden.
 (1a) Ferner sind dem Anwendungsbereich dieses Bundesgesetzes Bedienstete unterstellt, die die österreichische Staatsbürgerschaft nicht besitzen, aber die sonstigen Voraussetzungen des Abs. 1 erfüllen, sofern sie Staatsangehörige eines Landes sind, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern.
 (2) Als vollbeschäftigt in ständiger Verwendung stehend gelten auch Bundestheaterbedienstete, deren Dienstverhältnis durch das Schauspielergesetz geregelt ist (künstlerisches Personal), wenn sie
 - a) ausschließlich gegen Auftrittshonorar verpflichtet sind, ihre Verträge auf eine Vertragsdauer von mindestens zehn Monaten eines Spieljahres abgeschlossen sind und eine Mindestzahl von 42 Auftritten, unabhängig von der Dauer der einzelnen Tätigkeitsabschnitte, garantiert ist;
@@ -156,7 +156,7 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 § 5. Der Ruhegenuß wird auf der Grundlage der Ruhegenußberechnungsgrundlage, der Ruhegenußbemessungsgrundlage und der für die Bemessung des Ruhegenusses anrechenbaren Gesamtdienstzeit ermittelt.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40103907","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 5a","id":"NOR40172005","since":"2014-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Ruhegenußberechnungsgrundlage**
 § 5a. (1) Die Ruhegenußberechnungsgrundlage ist wie folgt zu ermitteln:
@@ -174,7 +174,7 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 (4) An die Stelle des in Abs. 3 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40160102","since":"2013-07-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 5b","id":"NOR40160097","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
@@ -256,7 +256,7 @@ der Nebengebührenzulage zum Ruhegenuß.
 § 9. Die für Bundesbeamte jeweils geltenden bundesgesetzlichen Vorschriften über den besonderen Sterbekostenbeitrag sind sinngemäß anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40058660","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40137724","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Pensionsbeitrag**
 § 10. (1) Bundestheaterbedienstete des Dienststandes, auf die dieses Bundesgesetz anzuwenden ist, haben von ihren Dienstbezügen, von den Sonderzahlungen und vom Nebengebührendurchschnittssatz Pensionsbeiträge im Ausmaß der nachstehenden Prozentsätze zu entrichten.
@@ -267,17 +267,6 @@ des Dienstbezuges, der Sonderzahlungen und – sofern § 6a anzuwenden ist – d
 (2a) Der Pensionsbeitrag beträgt für Bundestheaterbedienstete der in den folgenden Tabellen angeführten Geburtsjahrgänge abweichend von Abs. 2 und von § 18c Abs. 4 bis 7 den sich aus den folgenden Tabellen ergebenden Prozentsatz der Bemessungsgrundlage:
 | anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 12,55% für Bezugsteile | anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 11,05% für Bezugsteile | anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 15,69% für Bezugsteile | anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 13,82% für Bezugsteile |
 | Der Beitrags-satz beträgt für Bundes-theaterbe-dienstete der Geburts-jahrgänge | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG |
-| ab 1986 | - | - | 10,25% | 0,00% | - | - | 10,25% | 0,00% |
-| 1985 | - | - | 10,25% | 0,00% | - | - | 10,25% | 0,00% |
-| 1984 | - | - | 10,25% | 0,00% | - | - | 10,25% | 0,00% |
-| 1983 | - | - | 10,32% | 0,98% | - | - | 10,69% | 1,72% |
-| 1982 | - | - | 10,34% | 1,23% | - | - | 10,81% | 2,15% |
-| 1981 | - | - | 10,36% | 1,47% | - | - | 10,92% | 2,58% |
-| 1980 | - | - | 10,37% | 1,72% | - | - | 11,03% | 3,01% |
-| 1979 | - | - | 10,39% | 1,96% | - | - | 11,14% | 3,44% |
-| 1978 | - | - | 10,41% | 2,21% | - | - | 11,25% | 3,87% |
-| 1977 | - | - | 10,43% | 2,46% | - | - | 11,36% | 4,30% |
-| 1976 | - | - | 10,45% | 2,70% | - | - | 12,12% | 7,23% |
 | 1975 | - | - | 10,68% | 5,90% | - | - | 12,20% | 7,55% |
 | 1974 | - | - | 10,69% | 6,12% | - | - | 12,28% | 7,88% |
 | 1973 | - | - | 10,71% | 6,35% | - | - | 12,37% | 8,20% |
@@ -660,7 +649,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | 1. Jänner 2016 bis 31. Dezember 2016 | 474 |
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40085964","since":"2007-01-01","amended_by":"BGBl. I Nr. 170/2006"} -->
+<!-- {"label":"§ 19","id":"NOR40160100","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **ABSCHNITT III**
 **Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Bundestheaterbedienstete**
