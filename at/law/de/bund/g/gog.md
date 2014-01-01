@@ -203,7 +203,7 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 § 23. Die Übersicht über die Aufteilung der Richterplanstellen auf die einzelnen Gerichte (Systemisierungsübersicht) ist jährlich einmal bis 30. Juni im „Amtsblatt der österreichischen Justizverwaltung“ zu veröffentlichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12014771","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 24","id":"NOR40160180","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Zweiter Abschnitt.**
 **Gerichte**
@@ -787,7 +787,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (2) Die nähere Vorgangsweise bei der elektronischen Übermittlung von Eingaben, Beilagen und Erledigungen ist durch Verordnung des Bundesministers für Justiz zu regeln. Dazu gehören insbesondere die zulässigen elektronischen Formate und Signaturen, die Regelungen für die Ausgestaltung der automationsunterstützt hergestellten Ausfertigungen einschließlich der technischen Vorgaben für die elektronische Signatur der Justiz (§ 89c Abs. 3) und deren Überprüfung (§ 89c Abs. 4). In der Regelung kann vorgeschrieben werden, dass sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
 
 ## § 89c
-<!-- {"label":"§ 89c","id":"NOR40137958","since":"2012-10-01","amended_by":"BGBl. I Nr. 26/2012"} -->
+<!-- {"label":"§ 89c","id":"NOR40152366","since":"2014-01-01","amended_by":"BGBl. I Nr. 119/2013"} -->
 
 § 89c. (1) Für Eingaben im elektronischen Rechtsverkehr gelten die Bestimmungen über den Inhalt schriftlicher Eingaben; sie bedürfen keiner Gleichschriften und Rubriken. Soweit solche benötigt werden, hat das Gericht die entsprechenden Ausdrucke herzustellen. Eingaben im elektronischen Rechtsverkehr entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des § 886 ABGB; § 4 Abs. 2 SigG ist insoweit nicht anzuwenden.
 (2) Soweit dies in der Verordnung nach § 89b Abs. 2 angeordnet ist,
@@ -797,11 +797,15 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (3) Für elektronisch übermittelte gerichtliche Erledigungen gelten die Bestimmungen über den Inhalt schriftlicher Ausfertigungen gerichtlicher Erledigungen. In der Ausfertigung ist zwingend der Name des Entscheidungsorgans anzuführen. Die Ausfertigungen gerichtlicher Erledigungen sind mit der elektronischen Signatur der Justiz zu versehen, soweit dies in der Verordnung nach § 89b Abs. 2 vorgesehen ist. Die elektronische Signatur der Justiz ist eine fortgeschrittene elektronische Signatur. Soweit die Rückführung der Ansicht des gesamten Dokuments in eine Form, die die Signaturprüfung zulässt, möglich ist, gelten für die Prüfbarkeit der elektronischen Signatur der Justiz und die Rückführbarkeit von Ausdrucken § 19 Abs. 3 und § 20 E-GovG. Im Übrigen sind die Bestimmungen des SigG anzuwenden.
 (4) Der Bundesminister für Justiz hat die notwendigen Zertifizierungsdienste für die elektronische Signatur der Justiz sowie die qualifizierten elektronischen Signaturen der zur Überbeglaubigung berechtigten Organe sicherzustellen. Jede Verwendung der elektronischen Signatur der Justiz ist automationsunterstützt in einem Protokoll, das den Namen des Anwenders ausweist, festzuhalten. Dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
 (5) Nach Maßgabe der technischen Möglichkeiten sind
-- 1. Rechtsanwälte,
-- 2. Notare,
+- 1. Rechtsanwältinnen und Rechtsanwälte sowie Verteidigerinnen und Verteidiger in Strafsachen,
+- 2. Notarinnen und Notare,
 - 3. Kredit- und Finanzinstitute (§ 1 Abs. 1 und 2 BWG),
 - 4. inländische Versicherungsunternehmen (§ 1 Abs. 1 VAG),
-- 5. – 7. (Anm.: Tritt mit 1.1.2014 in Kraft)
+- 5. Sozialversicherungsträger (§§ 23 bis 25 ASVG, § 15 GSVG, § 13 BSVG, § 9 B-KUVG, § 4 NVG 1972),
+- 6. Pensionsinstitute (§ 479 ASVG), die Bauarbeiter-Urlaubs- und Abfertigungskasse (§ 14 BUAG), die Pharmazeutische Gehaltskasse (§ 1 Gehaltskassengesetz 2002), der Insolvenz-Entgelt-Fonds (§ 13 IESG) und die IEF-Service GmbH (§ 1 IEFG),
+- 7. der Hauptverband der österreichischen Sozialversicherungsträger (§ 31 ASVG),
+- 8. die Finanzprokuratur (§ 1 ProkG) und
+- 9. die Rechtsanwaltskammern
 zur Teilnahme am elektronischen Rechtsverkehr verpflichtet.
 (6) Ein Verstoß gegen Abs. 5 ist wie ein Formmangel zu behandeln, der zu verbessern ist.
 (7) (Anm.: Tritt mit Ablauf des 30.9.2012 außer Kraft)
