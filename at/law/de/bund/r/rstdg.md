@@ -734,7 +734,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (4) Eine Dienstbefreiung nach Abs. 1 und 3 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40089119","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 63","id":"NOR40159736","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Nebenbeschäftigung**
 § 63. (1) Nebenbeschäftigung ist jede Beschäftigung, die der Richter außerhalb seines Dienstverhältnisses und einer allfälligen Nebentätigkeit ausübt.
@@ -767,7 +767,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 5. Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
 
 ## § 64b
-<!-- {"label":"§ 64b","id":"NOR12107820","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 64b","id":"NOR40159737","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Dienstweg**
 § 64b. (1) Der Richter hat Anbringen, die sich auf sein Dienstverhältnis oder auf Rechte und Pflichten aus dem Dienstverhältnis beziehen, beim Präsidenten (Vorsteher) des Gerichtes, bei dem er tätig ist, einzubringen. Dieser hat das Anbringen unverzüglich weiterzuleiten.
@@ -802,7 +802,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 | 15. | Präsident des Obersten Gerichtshofes |
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40069539","since":"2005-11-01","amended_by":"BGBl. I Nr. 121/2005"} -->
+<!-- {"label":"§ 65a","id":"NOR40159738","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Sprengelrichter**
 § 65a. (1) Die Zahl der Sprengelrichter eines Oberlandesgerichtssprengels darf 3 vH der bei den Bezirksgerichten und Gerichtshöfen erster Instanz systemisierten Richterplanstellen nicht übersteigen. Die Verwendung der Sprengelrichter in der Gerichtsbarkeit ist vom Außensenat des Oberlandesgerichtes zu bestimmen; dieser kann sie nur bei den unterstellten Gerichten für folgende Aufgaben einsetzen:
@@ -955,7 +955,7 @@ Ein festes Gehalt gebührt:
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40145655","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 72","id":"NOR40159739","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Urlaubsausmaß**
 § 72. (1) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 200 Stunden. Das Urlaubsausmaß erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag vor dem 1. Juli liegt, auf 240 Stunden. Liegt der 43. Geburtstag in diesem Kalenderjahr nach dem 30. Juni, erhöht sich das Urlaubsausmaß ab dem darauf folgenden Kalenderjahr.
@@ -1048,7 +1048,7 @@ gewährt worden ist: insgesamt höchstens fünf Jahre;
 (4) Zeiten eines früheren Karenzurlaubs, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 2 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubs, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
 ## § 75b
-<!-- {"label":"§ 75b","id":"NOR40109064","since":"2009-08-19","amended_by":"BGBl. I Nr. 76/2009"} -->
+<!-- {"label":"§ 75b","id":"NOR40159740","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Karenzurlaub zur Pflege eines behinderten Kindes oder eines pflegebedürftigen Angehörigen**
 § 75b. (1) Einer Richterin oder einem Richter ist auf ihr oder sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn sie oder er sich der Pflege
@@ -1099,7 +1099,7 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages des Richters gemäß § 22 GehG ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß.
 
 ## § 75e
-<!-- {"label":"§ 75e","id":"NOR40154504","since":"2013-08-01","amended_by":"BGBl. I Nr. 147/2013"} -->
+<!-- {"label":"§ 75e","id":"NOR40159741","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Familienhospizfreistellung**
 § 75e. (1) Dem Richter ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 76b Abs. 2 sowie eines Schwiegerkindes oder von Wahl- oder Pflegeeltern oder von Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
@@ -1127,7 +1127,7 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 (2) Konnte ein Richter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Richter aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 75c Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Richter nicht zumutbar ist.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40145661","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 76a","id":"NOR40159742","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Herabsetzung der Auslastung**
 § 76a. (1) Der regelmäßige Dienst des Richters ist auf seinen Antrag zur Pflege
@@ -1144,7 +1144,7 @@ bis auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Abweichend von Abs. 2 und 3 ist eine Herabsetzung der Auslastung zur Pflege oder Betreuung eines im gemeinsamen Haushalt lebenden behinderten Kindes, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, bezogen wird, auch nach dem Schuleintritt des Kindes oder über den Schuleintritt des Kindes hinaus zu gewähren. Der gemeinsame Haushalt nach Abs. 3 Z 2 besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40145662","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 76b","id":"NOR40159743","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 § 76b. (1) Der regelmäßige Dienst des Richters kann auf seinen Antrag bis auf die Hälfte ermäßigt werden (Herabsetzung der Auslastung), wenn
 - 1. dies zur Pflege oder Betreuung naher Angehöriger oder zur Betreuung eines schulpflichtigen Kindes (§ 76a Abs. 1) notwendig ist und
@@ -1154,7 +1154,7 @@ bis auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (4) § 76a Abs. 4 ist anzuwenden.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40066790","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 76c","id":"NOR40159744","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 § 76c. (1) Der Richter hat den Wegfall einer der Voraussetzungen für die Herabsetzung der Auslastung nach den §§ 76a oder 76b innerhalb von zwei Wochen zu melden.
 (2) Ist der Dienstbehörde der Wegfall einer der für die Herabsetzung der Auslastung maßgebenden Voraussetzungen zur Kenntnis gelangt, hat sie die Beendigung der Herabsetzung der Auslastung mit Ablauf des nächstfolgenden Kalendermonates zu verfügen.
@@ -1163,7 +1163,7 @@ bis auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40145663","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 76d","id":"NOR40159745","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im aliquoten Ausmaß, wenn
 - 1. seine Auslastung nach den §§ 75e, 76a oder 76b herabgesetzt worden ist oder
@@ -1177,25 +1177,25 @@ Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Ze
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 140/2011)
 
 ## § 76e
-<!-- {"label":"§ 76e","id":"NOR12117147","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+<!-- {"label":"§ 76e","id":"NOR40159761","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Verhalten bei Gefahr**
 § 76e. Der Richter (Richteramtsanwärter), der bei ernster und unmittelbarer Gefahr für Leben und Gesundheit den Gefahrenbereich verläßt, darf deshalb dienstlich nicht benachteiligt werden. Das gleiche gilt, wenn er unter Berücksichtigung seiner Kenntnisse und der zur Verfügung stehenden technischen Mittel selbst Maßnahmen zur Abwehr der Gefahr trifft, weil er die sonst zuständigen Personen nicht erreicht, es sei denn, seine Handlungsweise war grob fahrlässig.
 
 ## § 76f
-<!-- {"label":"§ 76f","id":"NOR12117148","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+<!-- {"label":"§ 76f","id":"NOR40159746","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Sicherheitsvertrauenspersonen**
 § 76f. Sicherheitsvertrauenspersonen dürfen wegen der Ausübung dieser Tätigkeit dienstlich nicht benachteiligt werden.
 
 ## § 76g
-<!-- {"label":"§ 76g","id":"NOR12117149","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+<!-- {"label":"§ 76g","id":"NOR40159747","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Kontrollmaßnahmen**
 § 76g. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40134088","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 77","id":"NOR40159749","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **VIII. ABSCHNITT**
 **Änderung der Verwendung, des Dienstverhältnisses und Auflösung des Dienstverhältnisses**
@@ -1254,25 +1254,25 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 (3) Bei Berechnung der einjährigen Dauer einer durch Krankheit verursachten Abwesenheit vom Dienst sind zwischenzeitige Abwesenheiten aus anderen Gründen nicht als Unterbrechung anzusehen. Eine zwischenzeitige Dienstleistung ist nur dann als Unterbrechung anzusehen, wenn sie mindestens die halbe Dauer der unmittelbar vorhergegangenen Zeit der Abwesenheiten vom Dienst erreicht. In diesem Fall ist das Jahr erst vom Ende dieser Dienstleistung an zu rechnen. Bei einer zwischenzeitigen Dienstleistung von kürzerer Dauer sind bei Berechnung der einjährigen Abwesenheit die einzelnen Abwesenheitszeiten zusammenzurechnen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12116606","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 84","id":"NOR40145665","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Ruhen des Anspruches auf Ruhebezug**
-§ 84. Solange ein in den zeitlichen Ruhestand versetzter Richter Mitglied eines unabhängigen Verwaltungssenates ist, ruht sein allfälliger Anspruch auf einen Ruhebezug. Diesem Richter steht auch keine Abfertigung zu.
+§ 84. Solange ein in den zeitlichen Ruhestand versetzter Richter Mitglied eines Verwaltungsgerichts ist, ruht sein allfälliger Anspruch auf einen Ruhebezug. Diesem Richter steht auch keine Abfertigung zu.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40048397","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 85","id":"NOR40145666","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Prüfung des Fortbestandes der Dienstunfähigkeit**
 **Reaktivierung**
 § 85. (1) Der im zeitlichen Ruhestand befindliche Richter hat seiner letzten Dienststelle jede erwerbsmäßige Tätigkeit vor ihrer Aufnahme zu melden.
 (2) Der wegen Dienstunfähigkeit in den zeitlichen Ruhestand versetzte Richter hat sich auf Anordnung seiner letzten Dienststelle einer ärztlichen Untersuchung zur Prüfung des Fortbestandes seiner Dienstunfähigkeit zu unterziehen. Bei dieser Prüfung ist insbesondere auch auf seine Tätigkeit im zeitlichen Ruhestand Bedacht zu nehmen.
-(3) Erlangt der Richter wieder die Dienstfähigkeit oder scheidet ein im zeitlichen Ruhestand befindlicher Richter aus einem unabhängigen Verwaltungssenat aus, so kann er auf Grund eines Bewerbungsgesuches oder von Amts wegen, jedoch nach Einholung von Besetzungsvorschlägen der Personalsenate, durch Ernennung reaktiviert werden. Von Amts wegen darf der Richter nur durch Ernennung auf eine Planstelle an seinem letzten Dienstort und seiner letzten Gehaltsgruppe reaktiviert werden. Der Bundesminister für Justiz hat darauf hinzuwirken, daß dem Richter, der wegen seiner Tätigkeit in einem unabhängigen Verwaltungssenat in den zeitlichen Ruhestand versetzt worden ist, der Wechsel auf eine entsprechende Planstelle eines Richters gewahrt bleibt.
+(3) Erlangt der Richter wieder die Dienstfähigkeit oder scheidet ein im zeitlichen Ruhestand befindlicher Richter aus einem Verwaltungsgericht aus, so kann er auf Grund eines Bewerbungsgesuches oder von Amts wegen, jedoch nach Einholung von Besetzungsvorschlägen der Personalsenate, durch Ernennung reaktiviert werden. Von Amts wegen darf der Richter nur durch Ernennung auf eine Planstelle an seinem letzten Dienstort und seiner letzten Gehaltsgruppe reaktiviert werden. Der Bundesminister für Justiz hat darauf hinzuwirken, daß dem Richter, der wegen seiner Tätigkeit in einem Verwaltungsgericht in den zeitlichen Ruhestand versetzt worden ist, der Wechsel auf eine entsprechende Planstelle eines Richters gewahrt bleibt.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40048398","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 86","id":"NOR40145667","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Wertung der im zeitlichen Ruhestand zugebrachten Zeit**
-§ 86. (1) Die im zeitlichen Ruhestand zugebrachten Zeiten sind - abweichend vom § 14 des Gehaltsgesetzes 1956 - soweit anzurechnen, als sie der Richter als befristet bestelltes Mitglied eines unabhängigen Verwaltungssenates verbracht hat und aus dieser Mitgliedschaft keinen Anspruch auf Ruhegenuß hat.
+§ 86. (1) Die im zeitlichen Ruhestand zugebrachten Zeiten sind abweichend vom § 14 des Gehaltsgesetzes 1956 soweit anzurechnen, als sie der Richter als befristet bestelltes Mitglied eines unabhängigen Verwaltungssenates oder Verwaltungsgerichts verbracht hat und aus dieser Mitgliedschaft keinen Anspruch auf Ruhegenuß hat.
 (2) Wurde der Richter mit Abfertigung in den zeitlichen Ruhestand versetzt und während des der Berechnung der Abfertigung zugrunde gelegten Zeitraumes reaktiviert, so ist der Mehrbezug binnen zwei Jahren im Wege der Aufrechnung hereinzubringen.
 
 ## § 87
@@ -1333,7 +1333,7 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 (2) Gegen das Erkenntnis des Oberlandesgerichtes als Dienstgericht (§ 82 Abs. 1 Z 1 und 2 und § 92) können der betroffene Richter und die Oberstaatsanwaltschaft Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40145674","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 94","id":"NOR40159750","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Kurator**
 § 94. (1) Bei Vorliegen von Umständen, die die Vermutung begründen, daß der Richter infolge geistiger Gebrechen unfähig ist, seine Angelegenheiten selbst zu besorgen, hat das Oberlandesgericht (Oberster Gerichtshof) als Dienstgericht von Amts wegen für das Verfahren bei der unfreiwilligen Versetzung dieses Richters in den Ruhestand einen Kurator aus dem Kreise der Richter zu bestellen, wenn der betroffene Richter eines gesetzlichen Vertreters entbehrt.
@@ -1372,7 +1372,7 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den Ruhestand.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40159718","since":"2013-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 100","id":"NOR40159751","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Auflösung des Dienstverhältnisses**
 § 100. (1) Das Dienstverhältnis wird aufgelöst durch
@@ -1764,7 +1764,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 151. Der zu einer Disziplinarstrafe rechtskräftig verurteilte Richter oder nach dessen Tod diejenigen Personen, die für den Fall, daß gesetzliche Erbfolge einträte, als gesetzliche Erben in Betracht kämen, können die Wiederaufnahme auch nach Vollzug der Strafe verlangen, wenn sie neue Tatsachen oder Beweismittel beibringen, die allein oder in Verbindung mit den früher erhobenen Beweisen geeignet sind, den Freispruch, die Verhängung einer Ordnungsstrafe oder einer milderen Disziplinarstrafe zu begründen.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40134108","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 152","id":"NOR40159752","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Wiederaufnahme zum Nachteil des Richters**
 § 152. Zum Nachteil des Richters kann das Disziplinarverfahren nur auf Antrag des Disziplinaranwaltes wieder aufgenommen werden, wenn Verjährung noch nicht eingetreten ist und neue Tatsachen oder Beweismittel hervorgekommen sind, die allein oder in Verbindung mit den früher erhobenen Beweisen geeignet sind,
@@ -2568,13 +2568,13 @@ Es beträgt:
 (6) § 175 ist auf Staatsanwälte, die auf Planstellen im Bundesministerium für Justiz ernannt sind, nicht anzuwenden.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40109070","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 206","id":"NOR40159755","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ergänzende Bestimmungen**
 § 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 4a, 22, 43, 65 und 78e BDG 1979.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40134129","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 207","id":"NOR40159756","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **5. Teil**
 **Sonderbestimmungen für Richterinnen und Richter des Asylgerichtshofes**
@@ -2588,27 +2588,27 @@ Es beträgt:
 (3) Die Planstelle ist im „Amtsblatt zur Wiener Zeitung“ auszuschreiben. Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40134130","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 208","id":"NOR40159757","since":"2014-01-01"} -->
 
 **Unvereinbarkeit**
 § 208. (1) Dem Asylgerichtshof dürfen Mitglieder der Bundesregierung oder einer Landesregierung, Staatssekretärinnen oder Staatssekretäre, Mitglieder eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, die Präsidentin oder der Präsident des Rechnungshofes, die Leiterin oder der Leiter eines Landesrechnungshofes, Mitglieder der Volksanwaltschaft, Landesvolksanwältinnen oder Landesvolksanwälte sowie Bürgermeisterinnen oder Bürgermeister nicht angehören. Für Mitglieder eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort.
 (2) Zur Präsidentin oder zum Präsidenten oder zur Vizepräsidentin oder zum Vizepräsidenten des Asylgerichtshofes darf überdies nicht bestellt werden, wer eine der in Abs. 1 bezeichneten Funktionen in den letzten fünf Jahren ausgeübt hat.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40134131","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 209","id":"NOR40145684","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Dienst- und Disziplinarrecht**
-§ 209. Soweit im Asylgerichtshofgesetz (AsylGHG), BGBl. I Nr. 4/2008, nicht anderes bestimmt ist, sind die für das Dienstverhältnis der Richterinnen und Richter des Landesgerichtes geltenden Bestimmungen dieses Bundesgesetzes auf das Dienstverhältnis der Richterinnen und Richter des Asylgerichtshofes mit folgenden Maßgaben sinngemäß anzuwenden:
-- 1. Die Richterin oder der Richter des Asylgerichtshofes hat, sofern sie oder er einen solchen Diensteid nicht bereits geleistet hat, bei Antritt seiner oder ihrer Planstelle den in § 29 Abs. 1 vorgesehenen Diensteid zu leisten. Für die Abnahme des Diensteides ist zuständig:
-  - a) die Präsidentin oder der Präsident hinsichtlich der Richterinnen oder der Richter des Asylgerichtshofes mit Ausnahme der Vizepräsidentin oder des Vizepräsidenten und
+§ 209. Soweit in den Organisationsgesetzen des Bundesverwaltungsgerichts und des Bundesfinanzgerichts nicht anderes bestimmt ist, sind die für das Dienstverhältnis der Richterinnen und Richter des Landesgerichtes geltenden Bestimmungen dieses Bundesgesetzes auf das Dienstverhältnis der Richterinnen und Richter des Bundesverwaltungsgerichts und des Bundesfinanzgerichts mit folgenden Maßgaben sinngemäß anzuwenden:
+- 1. Die Richterin oder der Richter des Bundesverwaltungsgerichts und des Bundesfinanzgerichts hat, sofern sie oder er einen solchen Diensteid nicht bereits geleistet hat, bei Antritt seiner oder ihrer Planstelle den in § 29 Abs. 1 vorgesehenen Diensteid zu leisten. Für die Abnahme des Diensteides ist zuständig:
+  - a) die Präsidentin oder der Präsident hinsichtlich der Richterinnen oder der Richter des Bundesverwaltungsgerichts und des Bundesfinanzgerichts mit Ausnahme der Vizepräsidentin oder des Vizepräsidenten und
   - b) die Bundespräsidentin oder der Bundespräsident hinsichtlich der Präsidentin oder des Präsidenten und der Vizepräsidentin oder des Vizepräsidenten.
-- 2. Der gemäß § 36 zu bildende Personalsenat besteht aus der Präsidentin oder dem Präsidenten und der Vizepräsidentin oder dem Vizepräsidenten des Asylgerichtshofes als Mitglieder kraft Amtes und drei von der Vollversammlung aus ihrer Mitte gewählten Mitgliedern (Wahlmitglieder). Für die drei Wahlmitglieder sind von der Vollversammlung aus ihrer Mitte sechs Ersatzmitglieder zu wählen.
-- 3. Für die Dienstbeschreibung der Richterinnen und Richter des Asylgerichtshofes mit Ausnahme der Präsidentin oder des Präsidenten und der Vizepräsidentin oder des Vizepräsidenten gemäß § 52 ist der Personalsenat zuständig.
-- 4. Dienstgericht für die Richterinnen und Richter des Asylgerichtshofes ist die Vollversammlung des Asylgerichtshofes.
-- 5. Disziplinargericht im Sinne des § 111 ist der Asylgerichtshof selbst. Dieser verhandelt und entscheidet in einem Disziplinarsenat (§ 112), der von der Vollversammlung auf Vorschlag des Personalsenates aus der Mitte der Richterinnen und Richter des Asylgerichtshofes gewählt wird. Die Zusammensetzung des Disziplinarsenates ist der Bundeskanzlerin oder dem Bundeskanzler anzuzeigen. Disziplinaranwältin oder Disziplinaranwalt im Sinne des § 118 Abs. 1 ist die oder der für das Bundeskanzleramt zuständige Disziplinaranwältin oder Disziplinaranwalt.
+- 2. Der gemäß § 36 zu bildende Personalsenat besteht aus der Präsidentin oder dem Präsidenten und der Vizepräsidentin oder dem Vizepräsidenten des Bundesverwaltungsgerichts oder des Bundesfinanzgerichts als Mitglieder kraft Amtes und fünf von der Vollversammlung aus ihrer Mitte gewählten Mitgliedern (Wahlmitglieder). Für die fünf Wahlmitglieder sind von der Vollversammlung aus ihrer Mitte fünfzehn Ersatzmitglieder zu wählen.
+- 3. Für die Dienstbeschreibung der Richterinnen und Richter des Bundesverwaltungsgerichts und des Bundesfinanzgerichts mit Ausnahme der Präsidentin oder des Präsidenten und der Vizepräsidentin oder des Vizepräsidenten gemäß § 52 ist der Personalsenat zuständig.
+- 4. Dienstgerichte sind das Bundesverwaltungsgericht für die Richterinnen und Richter des Bundesverwaltungsgerichtes und das Bundesfinanzgericht für die Richterinnen und Richter des Bundesfinanzgerichtes. Diese verhandeln und entscheiden in einem Senat (§ 93), der von der Vollversammlung der Richterinnen und Richter aus ihrer Mitte gewählt wird.
+- 5. Disziplinargerichte im Sinne des § 111 sind das Bundesverwaltungsgericht für die Richterinnen und Richter des Bundesfinanzgerichtes und das Bundesfinanzgericht für die Richterinnen und Richter des Bundesverwaltungsgerichtes. Diese verhandeln und entscheiden in einem Disziplinarsenat (§ 112), der von der Vollversammlung der Richterinnen und Richter aus ihrer Mitte gewählt wird. Die Disziplinaranwältin oder der Disziplinaranwalt im Sinne des § 118 Abs. 1 für die Richterinnen und Richter des Bundesverwaltungsgerichtes ist aus dem Kreis dieser Richterinnen und Richter im Rahmen der Justizverwaltung von der Präsidentin oder dem Präsidenten des Bundesverwaltungsgerichtes zu bestellen. Die Disziplinaranwältin oder der Disziplinaranwalt im Sinne des § 118 Abs. 1 für die Richterinnen und Richter des Bundesfinanzgerichtes ist aus dem Kreis dieser Richterinnen und Richter im Rahmen der Justizverwaltung von der Präsidentin oder dem Präsidenten des Bundesfinanzgerichtes zu bestellen.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40134132","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 210","id":"NOR40159758","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Gehalt**
 § 210. (1) Abweichend von § 66 Abs. 1 beträgt das Gehalt der Richterin oder des Richters des Asylgerichtshofes:
@@ -2625,10 +2625,10 @@ Es beträgt:
 (3) Abweichend von § 68 gebührt der Vizepräsidentin oder dem Vizepräsidenten des Asylgerichtshofes eine ruhegenussfähige Dienstzulage in Höhe von 570,4 Euro.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40134133","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 211","id":"NOR40145686","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Anwesenheit an und Aufgabenbesorgung außerhalb der Dienststelle**
-§ 211. (1) Die Richterin oder der Richter des Asylgerichtshofes hat ihre oder seine Anwesenheit an der Dienststelle derart einzurichten, dass sie oder er ihren oder seinen Dienstpflichten ordnungsgemäß nachkommen kann.
+§ 211. (1) Die Richterin oder der Richter des Bundesverwaltungsgerichts und des Bundesfinanzgerichts hat ihre oder seine Anwesenheit an der Dienststelle derart einzurichten, dass sie oder er ihren oder seinen Dienstpflichten ordnungsgemäß nachkommen kann.
 (2) Die Richterin oder der Richter darf ihre oder seine dienstlichen Aufgaben auch außerhalb der Dienststelle besorgen. Für die Aufgabenbesorgung außerhalb der Dienststelle besteht weder ein Anspruch auf Bereitstellung der notwendigen Arbeitsmittel, noch ein Anspruch auf Ersatz der damit verbundenen Kosten oder finanzielle Entschädigung.
 (3) Bei einer Aufgabenbesorgung außerhalb der Dienststelle nach Abs. 2 hat die Richterin oder der Richter ihren oder seinen Aufenthaltsort so zu wählen, dass sie oder er seinen Dienstpflichten ohne ungewöhnlichen Aufwand an Zeit und Mühe nachkommen kann.
 (4) Die Richterin oder der Richter hat ihrer oder seiner Dienststelle ihren oder seinen jeweiligen Wohnsitz bekannt zu geben. Falls sich die Richterin oder der Richter länger als drei Tage außerhalb ihres oder seines Wohnsitzes aufhält, hat sie oder er ihrer oder seiner Dienststelle nach Möglichkeit die Anschrift bekannt zu geben, unter der ihr oder ihm eine amtliche Verständigung zukommen kann.
@@ -2786,10 +2786,10 @@ anzuwenden und
 § 76b Abs. 2 tritt mit 1. Jänner 2014 außer Kraft.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR40134126","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 213","id":"NOR40145688","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 § 213. (1) Mit der Vollziehung dieses Bundesgesetzes ist mit Ausnahme des 5. Teils die Bundesministerin oder der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministerinnen und Bundesministern betraut.
-(2) Mit der Vollziehung des 5. Teils dieses Bundesgesetzes ist die Bundeskanzlerin oder der Bundeskanzler betraut.
+(2) Mit der Vollziehung des 5. Teils dieses Bundesgesetzes ist in Angelegenheiten des Bundesverwaltungsgerichtes die Bundeskanzlerin oder der Bundeskanzler und in Angelegenheiten des Bundesfinanzgerichtes die Bundesministerin für Finanzen oder der Bundesminister für Finanzen betraut.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40125862","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -2807,7 +2807,7 @@ anzuwenden und
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
 ## Art. 2a
-<!-- {"label":"Art. 2a","id":"NOR40134076","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"Art. 2a","id":"NOR40159733","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Artikel IIa**
 **Staatsanwälte**
@@ -2815,7 +2815,7 @@ Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bu
 (2) Soweit dieses Bundesgesetz oder andere dienstrechtliche Bestimmungen nicht besondere Vorschriften für die Staatsanwälte enthalten, sind die für die Richter geltenden Vorschriften auf die Staatsanwälte sinngemäß anzuwenden; besondere Vorschriften für Staatsanwälte enthält insbesondere der 4. Teil dieses Bundesgesetzes. Nicht anzuwenden sind aus dem 1. Teil der III. Abschnitt mit Ausnahme der §§ 26 und 32b, der IV. Abschnitt, § 52, der VI. Abschnitt mit Ausnahme der §§ 57, 57a, 58a und 58b, der VII. Abschnitt mit Ausnahme der §§ 68a, 72 und 76e bis 76g, der VIII. Abschnitt, sowie der 3. Teil mit Ausnahme des § 170b.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40048341","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"Art. 3","id":"NOR40159734","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **ARTIKEL III**
 **Richteramtsanwärter**
@@ -2824,7 +2824,7 @@ Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bu
 (3) Ein Richteramtsanwärter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40154502","since":"2013-08-01","amended_by":"BGBl. I Nr. 147/2013"} -->
+<!-- {"label":"Art. 4","id":"NOR40159735","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Artikel IV**
 **Gleichbehandlung**
