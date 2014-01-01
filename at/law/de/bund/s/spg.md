@@ -155,11 +155,18 @@ language_status: "official"
 (3) Die Geschäftseinteilung und die Geschäftsordnung der Landespolizeidirektionen bedürfen der Zustimmung des Bundesministers für Inneres.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40139185","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40139184","since":"2014-01-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Kanzleiordnung**
 § 13. (1) Die formale Behandlung der von den Landespolizeidirektionen zu besorgenden Geschäfte ist vom Bundesminister für Inneres jeweils in einer einheitlichen Kanzleiordnung festzulegen. Für die Landespolizeidirektion Wien können, soweit dies wegen der Größe dieser Behörde erforderlich ist, Abweichungen von der sonst für die Landespolizeidirektionen geltenden Kanzleiordnung vorgesehen werden.
 (2) Der Bundesminister für Inneresund die Landespolizeidirektionen sind ermächtigt, sich bei der Wahrnehmung gesetzlich übertragener Aufgaben für die Dokumentation von Amtshandlungen und die Verwaltung von Dienststücken der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesen Zwecken dürfen sie Daten über natürliche und juristische Personen sowie Sachen verwenden, auf die sich der zu protokollierende Vorgang bezieht, wie insbesondere Datum, Zeit und Ort, Fahrzeugdaten, Betreff und Aktenzeichen samt Bearbeitungs- und Ablagevermerken sowie Namen, Rolle des Betroffenen, Geschlecht, frühere Namen, Aliasdaten, Staatsangehörigkeit, Geburtsdatum, Geburtsort, Wohnanschrift und andere zur Erreichbarkeit des Menschen dienende Daten. Soweit es erforderlich ist, dürfen auch sensible Daten (§ 4 Z 2 DSG 2000) sowie Daten im Sinne des § 8 Abs. 4 DSG 2000 verwendet werden. Die Auswählbarkeit von Daten aus der Gesamtmenge der gespeicherten Daten nur nach dem Namen und nach sensiblen Daten darf nicht vorgesehen sein, vielmehr ist für die Auswahl ein auf den protokollierten Sachverhalt bezogenes weiteres Datum anzugeben.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40136971","since":"2014-01-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+
+**Dokumentation**
+§ 13a. (1) Die Sicherheitsbehörden sind ermächtigt, sich bei der Dokumentation aller Amtshandlungen und Verwaltung von Dienststücken im Rahmen der Wahrnehmung gesetzlich übertragener Aufgaben der automationsunterstützten Datenverarbeitung zu bedienen. Die Löschung der Daten erfolgt nach Maßgabe der gesetzlichen Aufbewahrungs- oder sonstigen Skartierungspflichten.
+(2) Die Akten im Dienste der Strafrechtspflege sind getrennt vom restlichen Aktenbestand zu führen, die Verwendung der kriminalpolizeilichen Daten ist nur nach Maßgabe der Strafprozessordnung 1975, BGBl. Nr. 631/1975, und für sicherheitspolizeiliche Zwecke gemäß § 53 Abs. 2 zulässig. Die Daten sind um Verständigungen zu Einstellungen, Freisprüchen und diversionellen Entscheidungen zu aktualisieren.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40139186","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -172,7 +179,7 @@ language_status: "official"
 (5) Der Bürgermeister ist Fundbehörde für alle verlorenen oder vergessenen Sachen, die in seinem örtlichen Wirkungsbereich aufgefunden werden.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40139187","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 14a","id":"NOR40154238","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Instanzenzug in Angelegenheiten der Sicherheitspolizei**
 § 14a. (1) Die Landespolizeidirektion entscheidet in letzter Instanz über Berufungen gegen
@@ -481,7 +488,7 @@ Die Sicherheitsbehörde hat in diesen Fällen die Organe des öffentlichen Siche
 (5) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Menschen, der ohne Rechtsgrund und ohne Duldung des Besitzers dessen Grundstück oder Raum betreten hat und durch sein Verharren vor Ort schwerwiegend in die Rechte des Besitzers eingreift, auf Verlangen des Besitzers wegzuweisen.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40154229","since":"2013-09-01","amended_by":"BGBl. I Nr. 152/2013"} -->
+<!-- {"label":"§ 38a","id":"NOR40154246","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Betretungsverbot und Wegweisung zum Schutz vor Gewalt**
 § 38a. (1) Ist auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen, es stehe ein gefährlicher Angriff auf Leben, Gesundheit oder Freiheit bevor, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einen Menschen, von dem die Gefahr ausgeht (Gefährder), das Betreten
@@ -658,7 +665,7 @@ abgelehnt werden.
 § 49b. Menschen, die Verwaltungsübertretungen nach §§ 81 oder 82, nach dem Pyrotechnikgesetz 2010 (PyroTG 2010), BGBl. I Nr. 131/2009, nach Art. III Abs. 1 Z 4 des Einführungsgesetzes zu den Verwaltungsverfahrensgesetzen 2008 (EGVG), BGBl. I Nr. 87, oder nach § 3 des Abzeichengesetzes 1960, BGBl. Nr. 84, in unmittelbarem Zusammenhang mit Sportgroßveranstaltungen begangen haben, und von denen aufgrund bestimmter Tatsachen anzunehmen ist, dass sie auch in unmittelbarem Zusammenhang mit künftigen Sportgroßveranstaltungen solche Verwaltungsübertretungen begehen werden, können von der Sicherheitsbehörde vorgeladen werden, um über das rechtskonforme Verhalten bei solchen Veranstaltungen nachweislich belehrt zu werden. § 19 AVG gilt.
 
 ## § 49c
-<!-- {"label":"§ 49c","id":"NOR40093213","since":"2008-01-01","amended_by":"BGBl. I Nr. 113/2007"} -->
+<!-- {"label":"§ 49c","id":"NOR40154247","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Präventive Maßnahmen: „Meldeauflage, Belehrung, zwangsweise Vorführung und Anhaltung“**
 § 49c. (1) Wenn ein Mensch im Zusammenhang mit einer nicht länger als zwei Jahre zurückliegenden Sportgroßveranstaltung
@@ -731,7 +738,7 @@ auch wenn hiefür die Verwendung von Vorratsdaten gemäß § 99 Abs. 5 Z 4 iVm �
 (5) Die Sicherheitsbehörden sind im Einzelfall und unter den Voraussetzungen des § 54 Abs. 3 ermächtigt, für die Abwehr gefährlicher Angriffe und krimineller Verbindungen, wenn bestimmte Tatsachen auf eine schwere Gefahr für die öffentliche Sicherheit schließen lassen, für die erweiterte Gefahrenerforschung (§ 21 Abs. 3) und zur Fahndung (§ 24) personenbezogene Bilddaten zu verwenden, die Rechtsträger des öffentlichen oder privaten Bereichs mittels Einsatz von Bild- und Tonaufzeichnungsgeräten rechtmäßig ermittelt und den Sicherheitsbehörden übermittelt haben. Dabei ist besonders darauf zu achten, dass Eingriffe in die Privatsphäre der Betroffenen die Verhältnismäßigkeit (§ 29) zum Anlass wahren. Nicht zulässig ist die Verwendung von Daten über nichtöffentliches Verhalten.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40093235","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
+<!-- {"label":"§ 53a","id":"NOR40154248","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Datenanwendungen der Sicherheitsbehörden**
 § 53a. (1) Die Sicherheitsbehörden dürfen für die Leitung, Administration und Koordination von Einsätzen, insbesondere von sicherheitspolizeilichen Schwerpunktaktionen, Fahndungen oder ordnungsdienstlichen Anlässen sowie für den Personen- und Objektschutz und die Erfüllung der ersten allgemeinen Hilfeleistungspflicht Daten über natürliche und juristische Personen sowie Sachen und Gebäude verarbeiten. Es dürfen zu Personen, die von einer Amtshandlung betroffen sind, zu Einbringern von Anträgen, Anzeigen oder sonstigen Mitteilungen, zu gefährdeten Personen oder Institutionen und zu Zeugen und anderen Personen, die im Zuge einer Amtshandlung zu verständigen sind, die erforderlichen Identifikations- und Erreichbarkeitsdaten verarbeitet werden sowie zu gefahndeten Personen auch Lichtbild und eine allenfalls vorhandene Beschreibung des Aussehens und ihrer Kleidung. Darüber hinaus dürfen die erforderlichen Sachdaten einschließlich KFZ-Kennzeichen, Angaben zu Zeit, Ort, Grund und Art des Einschreitens sowie Verwaltungsdaten verarbeitet werden.
@@ -925,7 +932,7 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 10. Abschnitt des Strafgesetzbuches sind auf jenen Personenkreis einzuschränken, der mit der Bearbeitung dieser strafbaren Handlungen befasst ist. Die Daten sind nach 18 Monaten zu löschen.
 
 ## § 58b
-<!-- {"label":"§ 58b","id":"NOR40139190","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 58b","id":"NOR40154250","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Vollzugsverwaltung**
 § 58b. (1) Die Sicherheitsbehörden sind ermächtigt, sich für die Administration des Vollzugs und die Evidenthaltung der in Hafträumen der Landespolizeidirektionen oder Bezirksverwaltungsbehörden angehaltenen Menschen der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesen Zwecken dürfen die zuständigen Stellen auch Daten über angehaltene Menschen einschließlich eines anlässlich der Aufnahme anzufertigenden Lichtbildes in einem vom Bundesminister für Inneres betriebenen Informationsverbundsystem automationsunterstützt verwenden, soweit sie sich auf strafbare Handlungen oder auch für den Vollzug relevante Lebensumstände einschließlich ihres Gesundheitszustandes und ihrer ethnischen oder religiösen Zugehörigkeit beziehen.
@@ -934,7 +941,7 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 (4) Lichtbilder sind bei Entlassung des Betroffenen zu löschen. Daten von Häftlingen, die nach dem Verwaltungsstrafgesetz oder wegen eines Finanzvergehens angehalten werden, sind nach Ablauf von zwei Jahren ab Entlassung des Betroffenen zu löschen. Alle anderen Daten sind nach Ablauf von drei Jahren ab Entlassung für Zugriffe der Behörden zu sperren. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR40154232","since":"2013-09-01","amended_by":"BGBl. I Nr. 152/2013"} -->
+<!-- {"label":"§ 58c","id":"NOR40154251","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Zentrale Gewaltschutzdatei**
 § 58c. (1) Die Sicherheitsbehörden sind ermächtigt, für den Vollzug von § 38a in einem vom Bundesminister für Inneres betriebenen Informationsverbundsystem gemeinsam hinsichtlich Personen, gegen die sich eine Maßnahme nach § 38a richtet, Identifikationsdaten einschließlich der Erreichbarkeitsdaten und Vormerkungen wegen Gewaltdelikten, Angaben zu Grund und Umfang (räumlich und zeitlich) der verhängten Maßnahme einschließlich früherer Maßnahmen gemäß § 38a und Verfahrensdaten, sowie hinsichtlich zu schützender Menschen ausschließlich Alter, Geschlecht, Staatsangehörigkeit sowie Angehörigkeitsverhältnis zum Gefährder zu verarbeiten und im Zusammenhang mit der Beurteilung der Frage, ob ein dem § 38a unterfallender Tatbestand vorliegt, gemeinsam zu benützen.
@@ -942,7 +949,7 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 (3) Die Daten sind zu löschen, wenn ein Betretungsverbot gemäß § 38a Abs. 6 aufgehoben wurde. Sonst sind die Daten von Personen, gegen die sich eine Maßnahme nach § 38a richtet, und der jeweils Gefährdeteten ein Jahr nach Aufnahme in die zentrale Gewaltschutzdatei zu löschen, im Falle mehrerer Speicherungen ein Jahr nach der letzten.
 
 ## § 58d
-<!-- {"label":"§ 58d","id":"NOR40093246","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
+<!-- {"label":"§ 58d","id":"NOR40154252","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Zentrale Analysedatei über mit beträchtlicher Strafe bedrohte Gewaltdelikte, insbesondere sexuell motivierte Straftaten**
 § 58d. (1) Die Sicherheitsbehörden sind ermächtigt, zur Vorbeugung und Verhinderung von mit Strafe bedrohter Handlungen gegen Leib und Leben sowie gegen die sexuelle Integrität und Selbstbestimmung unter Androhung oder Anwendung von Gewalt sowie zur frühzeitigen Erkennung von diesbezüglichen Serienzusammenhängen mittels Analyse personenbezogene Daten in einem vom Bundesminister für Inneres betriebenen Informationsverbundsystem zu verarbeiten. Es dürfen Informationen zu Tötungsdelikten, Sexualstraftaten unter Anwendung von Gewalt, Vermisstenfällen, wenn die Gesamtumstände auf ein Verbrechen hindeuten und zu verdächtigem Ansprechen von Personen, wenn konkrete Anhaltspunkte für eine mit sexuellem Motiv geplante mit Strafe bedrohte Handlung vorliegen, verarbeitet werden. Nachstehende Datenarten dürfen zu den ausgewiesenen Betroffenenkreisen verarbeitet werden, auch wenn es sich um besonders schutzwürdige Daten im Sinne des § 4 Z 2 DSG 2000 handelt:
@@ -974,7 +981,7 @@ Darüber hinaus dürfen tat- und fallbezogene Daten inklusive Spuren, Beziehungs
 (3) Erweisen sich aus der Zentralen Informationssammlung und den übrigen Informationsverbundsystemen übermittelte personenbezogene Daten im Nachhinein als unvollständig oder unrichtig, so ist die Richtigstellung oder Aktualisierung in allen Auskünften, die nach der Richtigstellung oder Aktualisierung erfolgen, zu kennzeichnen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40139191","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 60","id":"NOR40154253","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Verwaltungsstrafevidenz**
 § 60. (1) Die Landespolizeidirektionen haben für Zwecke der Aufrechterhaltung der öffentlichen Sicherheit und der öffentlichen Ordnung eine Evidenz der wegen Übertretungen nach den §§ 81 bis 84 verhängten Strafen zu führen und hiefür die ihnen gemäß Abs. 2 übermittelten personenbezogenen Daten zu verarbeiten.
@@ -1137,7 +1144,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 13/2012)
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12063379","since":"1993-05-01"} -->
+<!-- {"label":"§ 77","id":"NOR40154254","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Verfahren**
 § 77. (1) Die Behörde hat einen Menschen, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern.
@@ -1226,13 +1233,13 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im F
 (2) Von der Festnahme eines Menschen, der bei einer Verwaltungsübertretung gemäß Abs. 1 auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn weiteres gleichartiges strafbares Handeln durch Anwendung eines oder beider gelinderer Mittel nach § 81 Abs. 3 verhindert werden kann. In solchen Fällen ist § 81 Abs. 4 bis 6 sinngemäß anzuwenden.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12063387","since":"1993-05-01"} -->
+<!-- {"label":"§ 85","id":"NOR40154255","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Subsidiarität**
 § 85. Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach den §§ 81 bis 84 den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40139194","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 86","id":"NOR40154256","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Verwaltungsstrafbehörden erster Instanz**
 § 86. (1) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Landespolizeidirektion als Sicherheitsbehörde erster Instanz (§ 8) dieser.
@@ -1248,7 +1255,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im F
 § 87. Jedermann hat Anspruch darauf, daß ihm gegenüber sicherheitspolizeiliche Maßnahmen nur in den Fällen und der Art ausgeübt werden, die dieses Bundesgesetz vorsieht.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40032776","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 88","id":"NOR40154257","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Beschwerden wegen Verletzung subjektiver Rechte**
 § 88. (1) Die unabhängigen Verwaltungssenate erkennen über Beschwerden von Menschen, die behaupten, durch die Ausübung unmittelbarer sicherheitsbehördlicher Befehls- und Zwangsgewalt in ihren Rechten verletzt worden zu sein (Art. 129a Abs. 1 Z 2 B-VG).
@@ -1258,7 +1265,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im F
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 104/2002)
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12067218","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 89","id":"NOR40154258","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Beschwerden wegen Verletzung von Richtlinien für das Einschreiten**
 § 89. (1) Insoweit mit einer Beschwerde an den unabhängigen Verwaltungssenat die Verletzung einer gemäß § 31 festgelegten Richtlinie behauptet wird, hat der unabhängige Verwaltungssenat sie der zur Behandlung einer Aufsichtsbeschwerde in dieser Sache zuständigen Behörde zuzuleiten.
@@ -1268,13 +1275,13 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im F
 (5) In Verfahren gemäß Abs. 4 vor dem unabhängigen Verwaltungssenat sind die §§ 67c bis 67g und 79a AVG sowie § 88 Abs. 5 dieses Bundesgesetzes anzuwenden. Der unabhängige Verwaltungssenat entscheidet durch eines seiner Mitglieder.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40032777","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 90","id":"NOR40150494","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Beschwerden wegen Verletzung der Bestimmungen über den Datenschutz**
 § 90. Die Datenschutzkommission entscheidet gemäß § 31 des Datenschutzgesetzes 2000 über Beschwerden wegen Verletzung von Rechten durch Verwenden personenbezogener Daten in Angelegenheiten der Sicherheitsverwaltung entgegen den Bestimmungen des Datenschutzgesetzes. Davon ausgenommen ist die Beurteilung der Rechtmäßigkeit der Ermittlung von Daten durch die Ausübung verwaltungsbehördlicher Befehls- und Zwangsgewalt.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40071716","since":"2005-12-31","amended_by":"BGBl. I Nr. 158/2005"} -->
+<!-- {"label":"§ 91","id":"NOR40154260","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **2. Abschnitt**
 **Objektiver Rechtsschutz**
@@ -1312,7 +1319,7 @@ sowohl zugunsten als auch zum Nachteil des Betroffenen Beschwerde wegen Rechtswi
 (3) Sicherheitsbehörden, denen sich eine Aufgabe gemäß § 21 Abs. 3 stellt, haben vor der Durchführung der Aufgabe die Ermächtigung des Rechtsschutzbeauftragten im Wege des Bundesministers für Inneres einzuholen. Dasselbe gilt, wenn beabsichtigt ist, im Rahmen der erweiterten Gefahrenerforschung (§ 21 Abs. 3) besondere Ermittlungsmaßnahme nach § 54 Abs. 2, 2a, 3 und 4 zu setzen oder gemäß § 53 Abs. 5 ermittelte Daten weiterzuverarbeiten. Die Sicherheitsbehörde hat jede Einholung einer Ermächtigung entsprechend zu begründen. Eine Ermächtigung gemäß § 21 Abs. 3 Z 1 darf nur für die Dauer von höchstens drei Monaten erteilt und grundsätzlich nur einmal um diesen Zeitraum verlängert werden; eine darüber hinausgehende Verlängerung um weitere drei Monate ist nur zulässig, wenn dies auf Grund der bis dahin ermittelten Informationen unbedingt notwendig ist, um abzuklären, ob sich hinsichtlich des Betroffenen eine Aufgabe gemäß § 21 Abs. 3 Z 1 stellt.
 
 ## § 91d
-<!-- {"label":"§ 91d","id":"NOR40136967","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 91d","id":"NOR40150496","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Rechte und Pflichten des Rechtsschutzbeauftragten**
 § 91d. (1) Die Sicherheitsbehörden haben dem Rechtsschutzbeauftragten bei der Wahrnehmung seiner Aufgaben jederzeit Einblick in alle erforderlichen Unterlagen und Aufzeichnungen zu gewähren, ihm auf Verlangen Abschriften (Ablichtungen) einzelner Aktenstücke unentgeltlich auszufolgen und alle erforderlichen Auskünfte zu erteilen; insofern kann ihm gegenüber Amtsverschwiegenheit nicht geltend gemacht werden. Dies gilt jedoch nicht für Auskünfte und Unterlagen über die Identität von Personen oder über Quellen, deren Bekannt werden die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde, und für Abschriften (Ablichtungen), wenn das Bekannt werden der Information die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde.
@@ -1412,7 +1419,7 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 § 95. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40139198","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 96","id":"NOR40150497","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Übergangsbestimmungen**
 § 96. (1) Daten, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aus früheren Ermittlungen bei den Sicherheitsbehörden aufbewahrt werden und die nach den Bestimmungen dieses Bundesgesetzes nicht hätten ermittelt werden dürfen, sind spätestens ein Jahr nach dem Inkrafttreten dieses Bundesgesetzes zu löschen.
