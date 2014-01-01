@@ -317,7 +317,7 @@ Der Bürgermeister kann sich durch Erklärung zur Leistung eines Beitrages in ei
 Ein Verzicht auf Bezüge und Sitzungsgelder ist zulässig.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40014157","since":"2012-07-01","amended_by":"LGBl. Nr. 8/2013"} -->
+<!-- {"label":"§ 31","id":"LBG40016032","since":"2014-01-01","amended_by":"LGBl. Nr. 7/2014"} -->
 
 **§ 31**
 **Verweisungen auf andere Gesetze**
@@ -335,7 +335,7 @@ Ein Verzicht auf Bezüge und Sitzungsgelder ist zulässig.
 Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40015013","since":"2013-11-30","amended_by":"LGBl. Nr. 67/2013"} -->
+<!-- {"label":"§ 33","id":"LBG40016033","since":"2014-01-01","amended_by":"LGBl. Nr. 7/2014"} -->
 
 **§ 33**
 **Inkrafttreten**
@@ -359,12 +359,12 @@ Mit dem Inkrafttreten dieses Gesetzes treten folgende Rechtsvorschriften außer 
 - 3. § 12 des Ruster Stadtrechts, LGBl. Nr. 39/1965, zuletzt geändert durch das Landesverfassungsgesetz LGBl. Nr. 8/1996.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40014159","since":"2013-01-01","amended_by":"LGBl. Nr. 8/2013"} -->
+<!-- {"label":"§ 35","id":"LBG40015014","since":"2014-01-01","amended_by":"LGBl. Nr. 67/2013"} -->
 
 **§ 35**
 **Übergangsbestimmungen zur Novelle LGBl. Nr. 8/2013**
 (1) Abweichend von § 27 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 8/2013 ist der Bemessung des Anrechnungsbetrags für Kalendermonate vor dem 1. Jänner 2013 § 27 Abs. 3 in der bis zum Ablauf des 31. Dezember 2012 geltenden Fassung zugrunde zu legen.
-(2) Abweichend von § 27 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 8/2013 ist der Leistung des Anrechnungsbetrags für Kalendermonate vor dem 1. Juli 2012 § 27 Abs. 1, 2 und 4 in der bis zum Ablauf des 30. Juni 2012 geltenden Fassung zugrunde zu legen.
+(2) Abweichend von § 27 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 8/2013 ist bis zum 31. März 2014 ein Anrechnungsbetrag für alle Kalendermonate vor dem 1. Juli 2012 zu leisten, wenn in diesen Monaten Pensionsversicherungsbeiträge nach § 27 Abs. 1 entrichtet worden sind und für diese Zeiten noch kein Anrechnungsbetrag nach § 27 Abs. 3 geleistet wurde.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"LBG40013451","since":"2002-01-16"} -->
