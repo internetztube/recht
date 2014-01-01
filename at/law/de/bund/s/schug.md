@@ -581,21 +581,6 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (3) Die drei- und vierjährigen berufsbildenden mittleren Schulen, die berufsbildenden höheren Schulen und die höheren Anstalten der Lehrer- und Erzieherbildung sind mindestens so viele Schuljahre zu besuchen, wie der Zahl der Schulstufen reduziert um eins entspricht.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 9/2012)
 
-## § 32
-<!-- {"label":"§ 32","id":"NOR40150930","since":"2013-06-01","amended_by":"BGBl. I Nr. 76/2013"} -->
-
-**Höchstdauer des Schulbesuches**
-§ 32. (1) Der Besuch einer allgemeinbildenden Pflichtschule ist längstens bis zum Ende des Unterrichtsjahres des auf die Erfüllung der allgemeinen Schulpflicht folgenden Schuljahres zulässig, soweit in den nachstehenden Absätzen nicht anderes bestimmt ist.
-(2) Schüler mit sonderpädagogischem Förderbedarf sind mit Zustimmung des Schulerhalters und mit Bewilligung der Schulbehörde erster Instanz berechtigt, eine Sonderschule zwei Jahre über den im Abs. 1 genannten Zeitraum hinaus zu besuchen.
-(2a) Schüler, die während der Schulpflicht oder nach Weiterbesuch der Schule in einem freiwilligen zehnten Schuljahr (§ 19 Abs. 1 des Schulpflichtgesetzes 1985) die 4. Klasse der Hauptschule oder der Neuen Mittelschule oder die Polytechnische Schule nicht erfolgreich abgeschlossen haben, dürfen in einem freiwilligen zehnten bzw. elften Schuljahr die Hauptschule, die Neue Mittelschule oder die Polytechnische Schule mit Zustimmung des Schulerhalters und mit Bewilligung der Schulbehörde erster Instanz besuchen, sofern sie zu Beginn des betreffenden Schuljahres das 18. Lebensjahr noch nicht vollendet haben.
-(3) Der Besuch einer Berufsschule ist längstens bis zum Ende des Unterrichtsjahres zulässig, in dem das Lehr- oder Ausbildungsverhältnis endet.
-(3a) Schüler von Berufsschulen, die nach Beendigung des Lehr- oder Ausbildungsverhältnisses die Berufsschule nicht erfolgreich abgeschlossen haben, sind berechtigt, mit Zustimmung des Schulerhalters sowie mit Bewilligung der Schulbehörde erster Instanz die Berufsschule zum Zweck der Erlangung eines erfolgreichen Berufsschulabschlusses weiter zu besuchen oder zu einem späteren Zeitpunkt ein weiteres Mal zu besuchen. Ein Wiederholen von Schulstufen gemäß § 27 ist nicht zulässig.
-(4) An der Unterstufe einer allgemeinbildenden höheren Schule sowie an den berufsbildenden mittleren und höheren Schulen darf ein Schüler für die 1. Stufe nicht länger als zwei Schuljahre benötigen.
-(5) Zum Abschluß einer mittleren oder höheren Schule mit einer bis drei Schulstufen darf ein Schüler höchstens um ein Schuljahr länger benötigen, als der Zahl der Schulstufen entspricht.
-(6) Zum Abschluß einer mittleren oder höheren Schule mit vier bis neun Schulstufen darf ein Schüler höchstens um zwei Schuljahre länger benötigen, als der Zahl der Schulstufen entspricht.
-(7) Bei der Anwendung des Abs. 6 auf allgemeinbildende höhere Schulen sind in der Volksschuloberstufe oder der Hauptschule oder der Neuen Mittelschule oder einer anderen Form der allgemeinbildenden höheren Schule zurückgelegte Schulstufen einzurechnen; wenn der Schüler wegen Unzumutbarkeit des Schulweges die Volksschuloberstufe besucht hat und von dieser in eine niedrigere Stufe der allgemeinbildenden höheren Schule übertritt, ist ein Schuljahr nicht zu berücksichtigen. Die Übergangsstufe des Oberstufenrealgymnasiums, des Aufbaugymnasiums und des Aufbaurealgymnasiums sowie deren allfällige Wiederholung sind auf die zulässige Höchstdauer des Schulbesuches nicht anzurechnen.
-(8) Auf Ansuchen des Schülers kann der Schulleiter die Verlängerung der Dauer für den Abschluß einer mindestens dreistufigen mittleren oder höheren Schule um ein weiteres Schuljahr bewilligen, wenn der längere Schulbesuch durch Krankheit, Wiederholung einer Schulstufe gemäß § 27 Abs. 2 oder gleichwertige Gründe bedingt ist.
-
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40150770","since":"2013-09-01","amended_by":"BGBl. I Nr. 74/2013"} -->
 
