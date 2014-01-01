@@ -13,10 +13,10 @@ language_status: "official"
 # Staatendokumentationsbeirat-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40071821","since":"2006-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40159221","since":"2014-01-01","amended_by":"BGBl. II Nr. 456/2013"} -->
 
 **Aufgaben**
-§ 1. (1) Dem Beirat für die Führung der Staatendokumentation (im Folgenden „Beirat“) obliegt insbesondere die Beratung des Direktors des Bundesasylamtes (im Folgenden „Direktor“) im Bezug auf die Führung der Staatendokumentation und der damit verbundenen Tätigkeiten, wie insbesondere der Sammlung der relevanten Tatsachen und der Bewertung der verwendeten Quellen sowie das Erstellen der Analyse.
+§ 1. (1) Dem Beirat für die Führung der Staatendokumentation (im Folgenden „Beirat“) obliegt insbesondere die Beratung des Direktors des Bundesamtes für Fremdenwesen und Asyl (im Folgenden „Direktor“) im Bezug auf die Führung der Staatendokumentation und der damit verbundenen Tätigkeiten, wie insbesondere der Sammlung der relevanten Tatsachen und der Bewertung der verwendeten Quellen sowie das Erstellen der Analyse.
 (2) Der Beirat kann Empfehlungen an den Bundesminister für Inneres erstatten, insbesondere:
 - 1. zu der methodischen, inhaltlichen und systematischen Gestaltung und Gliederung der Staatendokumentation;
 - 2. zu Maßnahmen zur Sicherstellung der zeitnahen Aktualisierung der Staatendokumentation nach relevanten Änderungen und deren Dokumentation;
@@ -35,10 +35,10 @@ language_status: "official"
 - 3. eine beharrliche Weigerung einer Stimmabgabe entgegen § 5 Abs. 1.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40071823","since":"2006-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40159222","since":"2014-01-01","amended_by":"BGBl. II Nr. 456/2013"} -->
 
 **Arbeitsgruppen und Beiziehung von Experten**
-§ 3. (1) Der Beirat kann zur Vorbereitung seiner Beschlüsse Arbeitsgruppen mit Beschluss einsetzen und zur Erfüllung seiner Aufgaben Experten beiziehen. Wenn sich das Bundesasylamt bei der Führung der Staatendokumentation Dritter bedient, kann insbesondere ein Vertreter des Dritten als ständiger Experte beigezogen werden.
+§ 3. (1) Der Beirat kann zur Vorbereitung seiner Beschlüsse Arbeitsgruppen mit Beschluss einsetzen und zur Erfüllung seiner Aufgaben Experten beiziehen. Wenn sich das Bundesamt für Fremdenwesen und Asyl bei der Führung der Staatendokumentation Dritter bedient, kann insbesondere ein Vertreter des Dritten als ständiger Experte beigezogen werden.
 (2) Ein Beschluss nach Abs. 1 hat die wesentlichen Aufgaben und Zielsetzungen der Arbeitsgruppe zu enthalten.
 
 ## § 4
