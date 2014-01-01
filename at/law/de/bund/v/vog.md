@@ -108,13 +108,13 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 4a. Die Kosten einer Krisenintervention (klinisch-psychologische und gesundheitspsychologische Behandlung) in Notfällen, die Opfer oder Hinterbliebene infolge einer Handlung nach § 1 Abs. 1 zu tragen haben, sind pro Sitzung bis zur Höhe des vierfachen Betrages des Kostenzuschusses nach § 4 Abs. 5 des örtlich zuständigen Trägers der Krankenversicherung zu übernehmen. Eine Kostenübernahme gebührt höchstens für zehn Sitzungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40149732","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40149764","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Orthopädische Versorgung**
 § 5. (1) Hilfe nach § 2 Z. 3 ist nur für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 1 zu leisten. Opfer, die infolge einer Handlung im Sinne des § 1 Abs. 1 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben können, sowie Hinterbliebene (§ 1 Abs. 4) erhalten orthopädische Versorgung bei jedem Körperschaden.
 (2) Hilfe nach § 2 Z 3 lit. a bis d ist nach Maßgabe des § 32 Abs. 3 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, zu gewähren.
 (3) Beschafft sich ein Opfer oder ein Hinterbliebener ein Körperersatzstück, ein orthopädisches oder anderes Hilfsmittel selbst, so sind ihm die Kosten zu ersetzen, die dem Bund erwachsen wären, wenn die orthopädische Versorgung auf Grund dieses Bundesgesetzes durch diesen erfolgt wäre.
-(4) Die unvermeidlichen Reisekosten (§ 9d), die einem Opfer oder Hinterbliebenen beim Bezuge, der Wiederherstellung oder Erneuerung von Körperersatzstücken, orthopädischen oder anderen Hilfsmitteln erwachsen, sind ihm nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, zu ersetzen.
+(4) Die unvermeidlichen Reisekosten (§ 9e), die einem Opfer oder Hinterbliebenen beim Bezuge, der Wiederherstellung oder Erneuerung von Körperersatzstücken, orthopädischen oder anderen Hilfsmitteln erwachsen, sind ihm nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, zu ersetzen.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40149733","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
@@ -170,13 +170,14 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (6) Von der orthopädischen Versorgung (§ 2 Z 3) sind Personen ausgeschlossen, die auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen haben. Schadenersatzansprüche auf Grund bürgerlichrechtlicher Vorschriften gelten nicht als gleichartige Leistungen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40149739","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40149765","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Anträge auf Hilfeleistungen und ihre Erledigung**
 § 9. (1) Anträge auf Hilfeleistungen sind vom Bundesamt für Soziales und Behindertenwesen entgegenzunehmen. Erfolgt der Antrag bei einer nicht zuständigen Behörde, bei einem Sozialversicherungsträger oder einem Gemeindeamt, so ist er unverzüglich an das Bundesamt für Soziales und Behindertenwesen weiterzuleiten und gilt als ursprünglich bei der zuständigen Behörde eingebracht.
-(2) Über Anträge auf Gewährung von Hilfeleistungen nach § 2 entscheidet in erster Instanz das Bundesamt für Soziales und Behindertenwesen, in zweiter und letzter Instanz die Bundesberufungskommission.
+(2) Über Anträge auf Gewährung von Hilfeleistungen nach § 2 entscheidet das Bundesamt für Soziales und Behindertenwesen.
 (3) Das Bundesamt für Soziales und Behindertenwesen hat festzustellen, ob wegen des dem Antrag zugrunde liegenden Sachverhaltes ein gerichtliches Strafverfahren eingeleitet worden ist und, gegebenenfalls, in welcher Lage sich dieses Verfahren befindet. Die Strafgerichte erster Instanz und die Staatsanwaltschaft haben eine entsprechende Anfrage des Bundesamtes für Soziales und Behindertenwesen unverzüglich zu beantworten. Hat die Staatsanwaltschaft die Anzeige zurückgelegt oder ist sie von der Verfolgung oder der Anklage zurückgetreten, so hat sie die Gründe hiefür mitzuteilen. Ferner haben die Finanzämter, Sicherheitsbehörden, Gemeinden, öffentlichen und privaten Krankenanstalten, Krankenfürsorgeanstalten und Sozialversicherungsträger auf Verlangen über die im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen Auskunft zu geben. Die Auskunftspflicht erstreckt sich jedoch nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind.
 (4) Soweit die Feststellung des Sachverhaltes von Fragen abhängt, die in das Gebiet ärztlichen Fachwissens fallen, sind die laut Verzeichnis des Bundesamtes für Soziales und Behindertenwesen bestellten ärztlichen Sachverständigen zu befragen. Andere als die laut Verzeichnis des Bundesamtes für Soziales und Behindertenwesen bestellten Sachverständigen dürfen nur dann beigezogen werden, wenn Gefahr im Verzug ist, die erforderliche Untersuchung des Opfers nicht oder nur mit Erschwernissen möglich wäre oder für ein Fach keine Sachverständigen bestellt sind. Für die Entlohnung für Zeitversäumnis und Mühewaltung der ärztlichen Sachverständigen gilt der § 91 des Kriegsopferversorgungsgesetzes 1957.
+(5) Die zur Vollziehung dieses Bundesgesetzes zuständigen Behörden sind ermächtigt, die Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz insbesondere betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von Einkünften zur Feststellung der Zugehörigkeit zum anspruchsberechtigten Personenkreis und der Gebührlichkeit der Leistungen nach diesem Bundesgesetz insoweit zu verwenden, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die BRZ GmbH hat als Dienstleister gemäß § 4 Z 5 DSG 2000 bei der Verarbeitung und dem Vollzug des Gesetzes entsprechend mitzuwirken. Die Datenanwendungen für die Besorgung dieser Aufgaben haben Datenschutz und Datensicherheit zu gewährleisten. Insbesondere sind bei der Verwendung der Daten dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 des Datenschutzgesetzes 2000 zu treffen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40149740","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
@@ -186,29 +187,35 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (2) Wird Hilfe nach diesem Bundesgesetz bei einer Unterstützungsbehörde eines anderen Mitgliedstaates beantragt, hat das Bundesamt für Soziales und Behindertenwesen als Entscheidungsbehörde so bald wie möglich nach Eingang des Antrages der Unterstützungsbehörde und dem Antragsteller den Antragseingang zu bestätigen und Angaben über die zur Entscheidung zuständige Stelle des Bundesamtes für Soziales und Behindertenwesen und, wenn möglich, des ungefähren Entscheidungszeitpunktes zu machen. Das Bundesamt für Soziales und Behindertenwesen hat die Entscheidung über den Antrag auch der Unterstützungsbehörde zuzusenden.
 
 ## § 9b
-<!-- {"label":"§ 9b","id":"NOR40149741","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 9b","id":"NOR40149766","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Verfahren**
-§ 9b. (1) Auf das Verfahren finden, soweit dieses Bundesgesetz nicht Abweichendes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991 Anwendung.
-(2) Die Verpflichtung zur Erlassung von Bescheiden über die Neubemessung von Hilfeleistungen nach § 2 Z 1, 7 und 9 als Folge von Änderungen dieses Bundesgesetzes oder bei Anpassung dieser Leistungen oder über die Neubemessung infolge von gesetzlichen Änderungen bei Pensionen, Renten oder sonstigen Bezügen oder einer Pensions- oder Rentenanpassung oder der Anpassung oder Änderung von Einkommensbeträgen und Bewertungssätzen gemäß § 292 des Allgemeinen Sozialversicherungsgesetzes besteht nur, wenn dies der Leistungsberechtigte innerhalb einer Frist von zwei Monaten nach der Auszahlung der geänderten Leistung beantragt.
-(3) Bescheide über die nach diesem Bundesgesetz gebührenden Hilfeleistungen (§ 2) sind schriftlich zu erlassen. In Angelegenheiten der orthopädischen Versorgung dürfen Bescheide auch mündlich erlassen werden.
-(4) Bescheide des Bundesamtes für Soziales und Behindertenwesen und der Bundesberufungskommission, die den materiellrechtlichen Bestimmungen dieses Bundesgesetzes widersprechen, leiden an einem mit Nichtigkeit bedrohten Fehler.
-(5) Im Falle der Abänderung oder Behebung eines Bescheides von Amts wegen gemäß den Vorschriften des § 68 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 oder im Falle der Erlassung eines Bescheides als Folge einer solchen Verfügung sind die Leistungen an den Berechtigten vom Zeitpunkt ihrer Fälligkeit (§ 10), längstens jedoch für einen rückliegenden Zeitraum von drei Jahren nachzuzahlen. Maßgebender Zeitpunkt für die Bemessung dieses Zeitraumes ist die Erlassung des Abänderungs- oder Behebungsbescheides. Ein Rückersatz von Leistungen durch den Empfänger findet nicht statt.
-(6) Hinsichtlich der einkommensabhängigen Leistungen ist § 59 des Heeresversorgungsgesetzes anzuwenden.
+§ 9b. (1) Die Verpflichtung zur Erlassung von Bescheiden über die Neubemessung von Hilfeleistungen nach § 2 Z 1, 7 und 9 als Folge von Änderungen dieses Bundesgesetzes oder bei Anpassung dieser Leistungen oder über die Neubemessung infolge von gesetzlichen Änderungen bei Pensionen, Renten oder sonstigen Bezügen oder einer Pensions- oder Rentenanpassung oder der Anpassung oder Änderung von Einkommensbeträgen und Bewertungssätzen gemäß § 292 des Allgemeinen Sozialversicherungsgesetzes besteht nur, wenn dies der Leistungsberechtigte innerhalb einer Frist von zwei Monaten nach der Auszahlung der geänderten Leistung beantragt.
+(2) Bescheide über die nach diesem Bundesgesetz gebührenden Hilfeleistungen (§ 2) sind schriftlich zu erlassen. In Angelegenheiten der orthopädischen Versorgung dürfen Bescheide auch mündlich erlassen werden.
+(3) Bescheide des Bundesamtes für Soziales und Behindertenwesen, die den materiellrechtlichen Bestimmungen dieses Bundesgesetzes widersprechen, leiden an einem mit Nichtigkeit bedrohten Fehler.
+(4) Im Falle der Abänderung oder Behebung eines Bescheides von Amts wegen gemäß den Vorschriften des § 68 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 oder im Falle der Erlassung eines Bescheides als Folge einer solchen Verfügung sind die Leistungen an den Berechtigten vom Zeitpunkt ihrer Fälligkeit (§ 10), längstens jedoch für einen rückliegenden Zeitraum von drei Jahren nachzuzahlen. Maßgebender Zeitpunkt für die Bemessung dieses Zeitraumes ist die Erlassung des Abänderungs- oder Behebungsbescheides. Ein Rückersatz von Leistungen durch den Empfänger findet nicht statt.
+(5) Hinsichtlich der einkommensabhängigen Leistungen ist § 59 des Heeresversorgungsgesetzes anzuwenden.
 
 ## § 9c
-<!-- {"label":"§ 9c","id":"NOR40149742","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 9c","id":"NOR40149767","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
-**Rechtsmittel gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen**
-§ 9c. (1) In allen Fällen, in denen mit Bescheid des Bundesamtes für Soziales und Behindertenwesen über Anträge auf Hilfeleistungen entschieden wird, steht dem Leistungswerber und allfälligen anderen Parteien das Recht der Berufung an die Bundesberufungskommission zu.
+**Rechtsmittel gegen Bescheide**
+§ 9c. (1) In allen Fällen, in denen mit Bescheid des Bundesamtes für Soziales und Behindertenwesen über Anträge auf Hilfeleistungen entschieden wird, steht dem Leistungswerber und allfälligen anderen Parteien das Recht der Beschwerde beim Bundesverwaltungsgericht zu. Eine Beschwerde beim Bundesverwaltungsgericht kann auch gegen Bescheide des Bundesministers für Arbeit, Soziales und Konsumentenschutz erhoben werden.
 (2) Gegen Bescheide, die ohne Durchführung eines weiteren Ermittlungsverfahrens auf Grund gespeicherter Daten im Wege der automationsunterstützten Datenverarbeitung erstellt werden, steht dem Entschädigungswerber das Recht zu, Vorstellung zu erheben. Das Bundesamt für Soziales und Behindertenwesen hat nach Prüfung der Sach- und Rechtslage die Sache neuerlich zu entscheiden. Die Vorstellung hat aufschiebende Wirkung.
-(3) Die Berufung und die Vorstellung sind innerhalb von sechs Wochen nach Zustellung oder mündlicher Verkündung des Bescheides schriftlich oder nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, fernschriftlich, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird eine Berufung innerhalb dieser Frist bei der Bundesberufungskommission eingebracht, so gilt dies als rechtzeitige Einbringung; die Bundesberufungskommission hat die bei ihr eingebrachte Berufung unverzüglich an das Bundesamt für Soziales und Behindertenwesen weiterzuleiten. Der Schriftsatz kann auch durch eine beim Bundesamt für Soziales und Behindertenwesen abzugebende Erklärung zu Protokoll ersetzt werden.
+(3) Die Beschwerde und die Vorstellung sind innerhalb von sechs Wochen nach Zustellung oder mündlicher Verkündung des Bescheides bei der Behörde einzubringen, die den Bescheid erlassen hat. Die Beschwerde kann auch bei der belangten Behörde zu Protokoll gegeben werden. Wird eine Beschwerde innerhalb dieser Frist beim Bundesverwaltungsgericht eingebracht, so gilt dies als rechtzeitige Einbringung; das Bundesverwaltungsgericht hat die bei ihm eingebrachte Beschwerde unverzüglich an die belangte Behörde weiterzuleiten.
 
 ## § 9d
-<!-- {"label":"§ 9d","id":"NOR40149743","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 9d","id":"NOR40149768","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+
+**Entscheidungen des Bundesverwaltungsgerichtes – Laienrichterbeteiligung**
+§ 9d. (1) Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Bundesverwaltungsgericht durch einen Senat, dem ein fachkundiger Laienrichter angehört.
+(2) Für die Bestellung des Laienrichters (Ersatzrichters), der über die für die Ausübung dieses Amtes erforderlichen rechtlichen Kenntnisse verfügen muss, erstattet jene Interessenvertretung, die in Angelegenheiten des Kriegsopferversorgungsgesetzes 1957, des Heeresversorgungsgesetzes, des Impfschadengesetzes und des Verbrechensopfergesetzes die größte Anzahl von Versorgungsberechtigten nach diesen Bundesgesetzen vertritt, zeitgerecht vor der jeweiligen Bestellung den Vorschlag.
+
+## § 9e
+<!-- {"label":"§ 9e","id":"NOR40149769","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Ersatz von Reisekosten**
-§ 9d. Reisekosten, die einem Hilfeleistungsempfänger (Hilfeleistungswerber) dadurch erwachsen, daß er einer Vorladung durch eine zur Durchführung dieses Bundesgesetzes berufene Stelle Folge leistet oder die ihm nach § 5 Abs. 4 entstehen, sind nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957 zu ersetzen.
+§ 9e. Reisekosten, die einem Hilfeleistungsempfänger (Hilfeleistungswerber) dadurch erwachsen, daß er einer Vorladung durch eine zur Durchführung dieses Bundesgesetzes berufene Stelle Folge leistet oder die ihm nach § 5 Abs. 4 entstehen, sind nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957 zu ersetzen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40149744","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
@@ -220,11 +227,11 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (4) Hilfe nach § 2 Z 7 ruht während einer mit voller Verpflegung verbundenen Heilbehandlung ab dem Tag, der auf den Beginn der Heilbehandlung folgt. § 12 Abs. 1 des Heeresversorgungsgesetzes ist sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40149745","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40149770","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Einkommensteuer- und Gebührenfreiheit von Hilfeleistungen**
 § 11. (1) Die auf Grund dieses Bundesgesetzes erbrachten Geldleistungen unterliegen nicht der Einkommensteuer.
-(2) Alle Amtshandlungen, Eingaben, Vollmachten und sonstige Urkunden über Rechtsgeschäfte sowie Zeugnisse in Angelegenheiten der Durchführung der Verbrechensopferentschädigung einschließlich der Fürsorgemaßnahmen, soweit diese den mit der Verbrechensopferentschädigung betrauten Behörden obliegen, sind von bundesgesetzlich geregelten Gebühren und Verwaltungsabgaben mit Ausnahme der Gerichts- und Justizverwaltungsgebühren nach dem Gerichtsgebührengesetz, BGBl. Nr. 501/1984, befreit.
+(2) Alle Amtshandlungen, Eingaben, Vollmachten und sonstige Urkunden über Rechtsgeschäfte sowie Zeugnisse in Angelegenheiten der Durchführung der Verbrechensopferentschädigung einschließlich der Fürsorgemaßnahmen, soweit diese den mit der Verbrechensopferentschädigung betrauten Behörden obliegen, sind von bundesgesetzlich geregelten Gebühren und Verwaltungsabgaben mit Ausnahme der Gerichts- und Justizverwaltungsgebühren nach dem Gerichtsgebührengesetz, BGBl. Nr. 501/1984, befreit. Die Befreiung gilt auch im Verfahren vor dem Bundesverwaltungsgericht, dem Verwaltungsgerichtshof und dem Verfassungsgerichtshof.
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten in Geld bestehenden Entschädigungsleistungen im Inland trägt der Bund.
 
 ## § 12
@@ -247,12 +254,12 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 14. Geschädigte, die für Hilfeleistungen nach diesem Bundesgesetz in Betracht kommen, sind über dieses Bundesgesetz zu belehren. Die Belehrung obliegt der Sicherheitsbehörde, welche die Tatsachenfeststellungen trifft und dem Strafgericht erster Instanz, wenn jedoch die Staatsanwaltschaft die Anzeige zurücklegt, dieser.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40149749","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 14a","id":"NOR40149771","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Härteausgleich**
-§ 14a. (1) Sofern sich aus den Vorschriften dieses Bundesgesetzes besondere Härten ergeben, kann der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen auf Antrag oder von Amts wegen einen Ausgleich gewähren.
+§ 14a. (1) Sofern sich aus den Vorschriften dieses Bundesgesetzes besondere Härten ergeben, kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen auf Antrag oder von Amts wegen einen Ausgleich gewähren. Gegen Bescheide des Bundesministers für Arbeit, Soziales und Konsumentenschutz kann eine Beschwerde beim Bundesverwaltungsgericht erhoben werden.
 (2) Die Bemessung und die erforderlichen Änderungen hat das Bundesamt für Soziales und Behindertenwesen nach den Vorschriften dieses Bundesgesetzes im Rahmen der vom Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz erteilten Bewilligung durchzuführen.
-(3) Gegen die gemäß Abs. 2 erlassenen Bescheide des Bundesamtes für Soziales und Behindertenwesen steht dem Antragsteller das Recht der Berufung an die Bundesberufungskommission und der Vorstellung gemäß § 9c zu.
+(3) Gegen die gemäß Abs. 2 erlassenen Bescheide des Bundesamtes für Soziales und Behindertenwesen steht dem Antragsteller das Recht der Beschwerde beim Bundesverwaltungsgericht zu.
 
 ## § 14b
 <!-- {"label":"§ 14b","id":"NOR40149750","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
