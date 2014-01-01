@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren. Die Gebühren für Abfragen aus öffentlichen Büchern, Urkundensammlungen sowie einsichtsfähigen Registern und anderen IT-Anwendungen aus dem Tarif sind so zu bemessen, dass sie wenigstens die laufenden Kosten sowie einen angemessenen Zuschlag zu den Wartungs-, Sicherungs- und Weiterentwicklungskosten decken.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40144789","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40155719","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Entstehung der Gebührenpflicht**
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -42,6 +42,7 @@ language_status: "official"
   - h) für die in der Tarifpost 12 lit. a bis c, f, g und j angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach § 55a Abs. 2 EheG oder einem anderen Vergleich über einen im Verfahren außer Streitsachen geltend zu machenden Anspruch mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
   - i) für die in der Tarifpost 12 lit. d angeführten außerstreitigen Verfahren mit deren Beendigung, für das in der Tarifpost 12 lit. h Z 1 angeführte Verfahren mit Zustellung des Bestellungsbeschlusses an die Partei, für das in Tarifpost 12 lit. h Z 2 angeführte weitere Verfahren nach Ablauf von sechs Monaten ab Zustellung des Bestellungsbeschlusses beziehungsweise jeweils nach dem Ablauf der weiteren zwölf Monate; für das in der Tarifpost 12 lit. i Z 1 angeführte Verfahren mit Beauftragung der Familiengerichtshilfe, für das in Tarifpost 12 lit. i Z 2 angeführte weitere Verfahren nach Ablauf von drei Monaten ab Beauftragung der Familiengerichtshilfe beziehungsweise jeweils nach dem Ablauf der weiteren drei Monate;
   - j) für die in der Tarifpost 12a sowie die in der Anmerkung 3 zur Tarifpost 13 angeführten Rechtsmittelgebühren mit der Überreichung der Rechtsmittelschrift;
+  - k) für die in der Tarifpost 13a lit. a angeführten Rechtsmittelverfahren zwei Wochen nach dem Einlangen der Rechtsmittelschrift beim Oberlandesgericht Wien; für die in der Tarifpost 13a lit. b bis d angeführten Rechtsmittelverfahren zwei Wochen nach dem Einlangen der Rechtsmittelschrift beim Rechtsmittelgericht;
 - 2. bei Eingabengebühren mit der Überreichung der Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift;
 - 3. bei Gebühren für Entscheidungen über Unterhaltsansprüche sowie für Entscheidungen nach Tarifpost 7 lit. c im außerstreitigen Verfahren mit der Zustellung der Entscheidung an den Unterhaltsschuldner beziehungsweise an den gesetzlichen Vertreter, im Falle eines Unterhaltsvergleichs mit der Beurkundung durch das Gericht;
 - 4. hinsichtlich der Gebühren für die Eintragung in die öffentlichen Bücher oder in das Schiffsregister mit der Vornahme der Eintragung;
@@ -91,13 +92,13 @@ language_status: "official"
 (3) Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40130214","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40155721","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **IV. Zahlungspflicht**
 § 7. (1) Zahlungspflichtig sind, soweit für die einzelnen Verfahrensarten nicht besondere Bestimmungen bestehen:
 - 1. bei zivilgerichtlichen Verfahren und Exekutionsverfahren der Antragsteller (Kläger, Rechtsmittelwerber, betreibender Gläubiger);
 bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2 EheG jedoch beide vertragschließenden Parteien ohne Rücksicht auf entgegenstehende Abreden; bei sonstigen Vergleichen über Ansprüche, die im außerstreitigen Verfahren geltend zu machen sind, welche aber in einem anderen außerstreitigen oder streitigen Verfahren verglichen werden, jene Person, die die Entscheidungs-, Verfahrens-, Eingaben- oder Vergleichsgebühren zu tragen gehabt hätte, wären die Ansprüche in jenem außerstreitigen Verfahren geltend gemacht worden, das zur Durchsetzung dieser Ansprüche vorgesehen ist; in sozialgerichtlichen Verfahren (TP 1 Z II) entsprechend der Kostentragungsregel des § 77 Abs. 1 ASGG die Versicherungsträger mit Ausnahme der Träger der Sozialversicherung;
-- 1a. bei sonstigen Rechtsmittelverfahren (TP 12a sowie Anm. 1a zu TP 2 und TP 3 und Anm. 3 zu TP 13) der Rechtsmittelwerber;
+- 1a. bei sonstigen Rechtsmittelverfahren (Anmerkung 1a zur TP 2 und TP 3, Anmerkung 3 zur TP 13, TP 12a und TP 13a) der Rechtsmittelwerber;
 - 2. bei Eingaben und den die Eingaben vertretenden Protokollen die einschreitende Partei (Ausnahme Z 2b);
 - 2a. bei Eintragungen der Zugehörigkeit einer Genossenschaft zu einem Revisionsverband oder zu einer sonstigen Revisionseinrichtung oder der Befreiung einer Genossenschaft von der Verbandspflicht sowie der Durchführung der Revision, die betroffene Gesellschaft;
 - 2b. bei Eingaben und den die Eingaben vertretenden Protokollen, mit denen eine in Z 2a angeführte Eintragung begehrt wird, die betroffene Genossenschaft;
@@ -236,13 +237,13 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 § 20. In den Fällen des § 70 ZPO sowie bei persönlicher Gebührenfreiheit aus anderen Gründen (§ 10) ist der Gegner zur Zahlung der Gerichtsgebühren, die die gebührenbefreite Partei zu entrichten gehabt hätte, verpflichtet, soweit ihm die Kosten des Rechtsstreites auferlegt sind oder soweit er die Kosten durch Vergleich übernommen hat. Im Zweifel ist die Hälfte der Gebühr einzuheben.
 
 ## Art. 1 § 21
-<!-- {"label":"Art. 1 § 21","id":"NOR40007696","since":"2001-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"Art. 1 § 21","id":"NOR40155722","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **b) Im Exekutionsverfahren**
 § 21. (1) Im Exekutionsverfahren ist der Verpflichtete zur Zahlung der Gerichtsgebühren, die die gebührenbefreite Partei zu entrichten gehabt hätte, auf jeden Fall verpflichtet, soweit nicht der Antrag des betreibenden Gläubigers abgewiesen wird oder soweit nicht nach § 75 EO die Gebühren dem Gläubiger zur Last fallen.
 (2) Ist in einem dem Anwendungsbereich der Tarifpost 4 lit. a unterliegenden Exekutionsverfahren der betreibende Gläubiger von der Entrichtung der Gerichtsgebühren befreit, so ist in dem Beschluß, mit dem die Exekution bewilligt wird, dem Verpflichteten gleichzeitig auch die Zahlung der in Tarifpost 4 lit. a angeführten Pauschalgebühr aufzutragen; dieser Beschluß ist sofort vollstreckbar. Die Exekution ist auch zur Hereinbringung der Pauschalgebühr zu führen; die Pauschalgebührenforderung steht im Rang vor der betriebenen Forderung.
 (3) In den Fällen, in denen das Exekutionsverfahren nach § 39 Abs. 1 Z 1 oder 9 EO eingestellt wird, ist der Verpflichtete von den Gerichtsgebühren, die die gebührenbefreite Partei zu entrichten gehabt hätte, auch dann befreit, wenn keine Entscheidung des Exekutionsgerichtes nach § 75 EO ergangen ist. Bereits entrichtete Gerichtsgebühren sind dem Verpflichteten zurückzuzahlen.
-(4) Die Gerichtsgebühren, die durch das von der Einbringungsstelle beantragte Exekutionsverfahren entstehen, erhöhen sich um den im § 6 Abs. 1 GEG 1962 angeführten Betrag; sie gehören zu den Kosten des Exekutionsverfahrens.
+(4) Die Gerichtsgebühren, die durch das von der Einbringungsstelle beantragte Exekutionsverfahren entstehen, erhöhen sich um 8 Euro; sie gehören zu den Kosten des Exekutionsverfahrens.
 
 ## Art. 1 § 22
 <!-- {"label":"Art. 1 § 22","id":"NOR40118069","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -359,7 +360,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 § 29a. Die Tarifpost 15 ist auch in Strafverfahren, die von Amts wegen zu verfolgende Straftaten zum Gegenstand haben, auf die bei Gericht, bei der Staatsanwaltschaft oder bei der Kriminalpolizei im Rahmen der Gewährung von Akteneinsicht hergestellten Abschriften, Ablichtungen, Kopien oder Ausdrucke anzuwenden; § 52 Abs. 2 und 3 StPO bleibt unberührt.
 
 ## Art. 1 § 30
-<!-- {"label":"Art. 1 § 30","id":"NOR40144783","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2013"} -->
+<!-- {"label":"Art. 1 § 30","id":"NOR40155723","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **D. ÄNDERUNG DER GEBÜHRENPFLICHT. RÜCKZAHLUNG VON GEBÜHREN**
 § 30. (1) Ist in diesem Bundesgesetz nichts anderes bestimmt, erlischt die Gebührenpflicht, wenn sie durch eine nachfolgende Entscheidung berührt wird.
@@ -367,8 +368,8 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 - 1. wenn sie ohne Zahlungsauftrag entrichtet wurden, sich aber in der Folge ergibt, daß überhaupt nichts oder ein geringerer Betrag geschuldet wurde;
 - 2. wenn die Gebühr vor Vornahme der Amtshandlung zu entrichten war, ihre Vornahme jedoch unterbleibt.
 (2a) (Anm.: aufgehoben durch BGBl. I Nr. 1/2013)
-(3) Die Rückzahlung hat der Kostenbeamte von Amts wegen oder auf Antrag der Partei, die die Gebühr entrichtet hat, zu verfügen. Hält der Kostenbeamte den Rückzahlungsanspruch nicht für begründet, dann entscheidet über den Rückzahlungsantrag der Präsident des Gerichtshofes erster Instanz mit Bescheid. Gegen diesen Bescheid ist ein ordentliches Rechtsmittel nicht zulässig.
-(3a) Die Entscheidung über einen Rückzahlungsantrag kann ausgesetzt werden, wenn wegen einer gleichen oder ähnlichen Rechtsfrage vor einem Gericht ein Verfahren anhängig ist, dessen Ausgang von wesentlicher Bedeutung für die Entscheidung über den Antrag ist, und der Aussetzung nicht überwiegende Interessen der Partei entgegenstehen. Die Aussetzung hat der Präsident des Gerichtshofs erster Instanz auszusprechen. Nach rechtskräftiger Beendigung des Gerichtsverfahrens, das Anlaß zur Aussetzung gegeben hat, ist das Verfahren von Amts wegen fortzusetzen.
+(3) Die Rückzahlung hat die Behörde nach § 6 Abs. 1 GEG von Amts wegen oder auf Antrag der Partei, die die Gebühr entrichtet hat, zu verfügen; § 6 Abs. 2 GEG gilt sinngemäß. Insoweit sich jedoch der Rückzahlungsanspruch als nicht berechtigt erweist, ist er von der Behörde mit Bescheid abzuweisen.
+(3a) Die Entscheidung über einen Rückzahlungsantrag kann ausgesetzt werden, wenn wegen einer gleichen oder ähnlichen Rechtsfrage vor einem Gericht ein Verfahren anhängig ist, dessen Ausgang von wesentlicher Bedeutung für die Entscheidung über den Antrag ist, und der Aussetzung nicht überwiegende Interessen der Partei entgegenstehen. Nach rechtskräftiger Beendigung des Gerichtsverfahrens, das Anlaß zur Aussetzung gegeben hat, ist das Verfahren von Amts wegen fortzusetzen.
 (4) Der Anspruch auf Rückzahlung erlischt fünf Jahre nach Ablauf des Kalenderjahrs, in dem die Gebühr entrichtet wurde.
 
 ## Art. 1 § 31
@@ -389,7 +390,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren zusätzlich zu den Änderungen nach Abs. 1 jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40156511","since":"2013-11-01","amended_by":"BGBl. II Nr. 280/2013"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40156510","since":"2014-01-01","amended_by":"BGBl. II Nr. 280/2013"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
