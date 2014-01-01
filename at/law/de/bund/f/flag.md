@@ -752,6 +752,12 @@ gewährleisten, auf Ansuchen fördern.
 (6) Maßnahmen im Sinne der Abs. 1 bis 5 sowie im Sinne des § 39i werden ab 1. Jänner 2006 durch die gemäß Bundesgesetz BGBl. I Nr. 3/2006 errichtete Familie Beruf Management GmbH im Rahmen ihres Aufgabenbereichs wahrgenommen, die das Management dieser Maßnahmen zur Vereinbarkeit von Familie und Beruf übernimmt sowie Forschungsförderungen für das Österreichische Institut für Familienforschung koordiniert und abwickelt.
 (7) An die Familie Beruf Management GmbH werden ab dem Kalenderjahr 2006 jährliche Zuwendungen zur Durchführung von operationellen Maßnahmen in Erfüllung des Arbeitsprogramms in dem in § 7 des Bundesgesetzes BGBl. I Nr. 3/2006 für diese Zwecke vorgesehenen Ausmaß nach Maßgabe des jeweiligen Bundesfinanzgesetzes in monatlichen Raten gezahlt, welche die Gesellschaft unter Beachtung der einschlägigen Bestimmungen des Haushaltsrechts im Rahmen der ihr gesetzlich eingeräumten Möglichkeiten einsetzt.
 
+## § 39n
+<!-- {"label":"§ 39n","id":"NOR40154142","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+
+§ 39n. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind dem Bund bis jeweils 31. März eines jeden Jahres 800.000 € zu den Aufwendungen für das Pflegekarenzgeld nach dem Bundespflegegeldgesetz, BGBl. Nr. 110/1993, zu überweisen.
+(2) Die Höhe der Mittelzuwendung nach Abs. 1 ist im Jahr 2016 zu evaluieren. Dabei ist insbesondere zu prüfen, inwieweit der in Abs. 1 genannte Überweisungsbetrag angepasst werden muss und ob die für den Familienhospizkarenz-Härteausgleich budgetierten Mittel eine weitere Überweisung rechtfertigen.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12117660","since":"2000-01-01","amended_by":"BGBl. I Nr. 136/1999"} -->
 
