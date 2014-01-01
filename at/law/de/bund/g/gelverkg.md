@@ -297,7 +297,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 § 15a. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Personenverkehr mit Kraftfahrzeugen (§§ 11 und 12) oder einer Zuwiderhandlung gemäß § 15 Abs. 1 Z 3, sowie Z 6 bis 8 ein Betrag bis zu 1 453 Euro festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40147514","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40151194","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Behörden**
 § 16. (1) Die Landeshauptfrau/der Landeshauptmann ist zuständig für die Erteilung der Konzessionen für den Betrieb des Ausflugswagen-(Stadtrundfahrten-)Gewerbes (§ 3 Abs. 1 Z 1) und des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2) sowie für die Ausstellung und Entziehung der diesen Konzessionen zuzuordnenden Gemeinschaftslizenzen gemäß der Verordnung (EG) Nr. 1073/09.
@@ -321,8 +321,8 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
   - d) die Anzahl der am 31.12. des vorangegangenen Jahres im Umlauf befindlichen Gemeinschaftslizenzen und der beglaubigten Kopien, wobei die Meldung bis zum 31.1. des Folgejahres im Bundesministerium für Verkehr, Innovation und Technologie eingelangt sein muss.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 24/2006)
 (5) Den Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, kommt in ihrem örtlichen Zuständigkeitsbereich die Handhabung der zur gewerbepolizeilichen Regelung auf Grund des § 13 Abs. 1 bis 4 dieses Bundesgesetzes erlassenen Vorschriften für die diesem Bundesgesetz unterliegenden Gewerbe und die Bestrafung der Übertretungen dieser Vorschriften zu.
-(6) In den Fällen, in denen gegen den Bescheid des Landeshauptmannes eine Berufung zulässig ist, entscheiden über die Berufungen in Angelegenheiten dieses Bundesgesetzes die unabhängigen Verwaltungssenate in den Ländern.
-(7) Zuständige Behörde nach § 17 ist jene Behörde, die das zugrundeliegende Verfahren in erster Instanz geführt hat.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 96/2013)
+(7) Zuständige Behörde für den Informationsaustausch gemäß den in § 17 genannten Bestimmungen ist jene Behörde, die das zugrundeliegende Verfahren geführt hat.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40147515","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->

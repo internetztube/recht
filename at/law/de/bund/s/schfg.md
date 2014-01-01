@@ -473,17 +473,17 @@ bestimmt; sie dienen nicht dem öffentlichen Verkehr.
 (6) Die Kosten der Aufstellung, Instandhaltung und Entfernung der Tafelzeichen sind von der Bundeswasserstraßenverwaltung zu tragen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40104754","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40151210","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **7. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
-§ 37. (1) Behörden erster Instanz im Sinne dieses Teiles sind:
+§ 37. (1) Behörden im Sinne dieses Teiles sind:
 - 1. der Bundesminister für Verkehr, Innovation und Technologie für Wasserstraßen, ausgenommen in die Landesvollziehung fallende;
 - 2. die Bezirksverwaltungsbehörde für alle nicht unter Z 1 fallenden Gewässer sowie für Verwaltungsstrafverfahren.
-(2) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
 (3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig, sofern in Abs. 5 nicht anderes bestimmt ist.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 17/2009)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 17/2009)
 (5) Soweit es sich nicht um Wasserstraßen oder um Grenzstrecken sonstiger Grenzgewässer handelt, ist für die Erlassung von Verordnungen gemäß § 17 Abs. 2 und 4 sowie von Verordnungen gemäß § 16 Abs. 2, deren Inhalt sich durch Schifffahrtszeichen ausdrücken läßt, der Landeshauptmann, für die Erlassung derartiger Verordnungen auf dem Neusiedlersee der Landeshauptmann von Burgenland zuständig.
 (6) Für Betrauungen gemäß § 41 Abs. 1 Z 6 ist der Landeshauptmann zuständig.
 
@@ -913,13 +913,13 @@ werden.
 - 5. das Entstehen des Entgeltanspruches und den Zeitpunkt der Fälligkeit der Hafenentgelte.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40104780","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 71","id":"NOR40151211","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **7. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
-§ 71. (1) Behörde erster Instanz im Sinne dieses Teiles ist die Bezirksverwaltungsbehörde.
-(2) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+§ 71. (1) Behörde im Sinne dieses Teiles ist die Bezirksverwaltungsbehörde.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
 (3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig, sofern in Abs. 4 nichts anderes bestimmt ist.
 (4) Für die Erlassung von Verordnungen gemäß § 53 Abs. 4 ist hinsichtlich der Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer der Landeshauptmann, hinsichtlich der übrigen Gewässer die Landesregierung zuständig.
 (5) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
@@ -1155,22 +1155,20 @@ Wurden Vorschläge nicht innerhalb einer Frist von vier Wochen erstattet, hat de
 (4) Hinterläßt der Konzessionsinhaber einen Ehegatten oder erbberechtigte Kinder, so kann die Konzession bis zur rechtskräftigen Beendigung des Verlassenschaftsverfahrens von der Verlassenschaft nach dem Konzessionsinhaber, danach vom Ehegatten bzw. bis zur Vollendung des 24. Lebensjahres der Kinder von diesen ausgeübt werden, sofern dies innerhalb eines Jahres nach dem Tod des Konzessionsinhabers angezeigt wird; der Ablauf der Frist gemäß Abs. 2 Z 3 wird dadurch nicht gehemmt. Für die weitere Ausübung der Konzession bedürfen jedoch der Ehegatte bzw. die Kinder, wenn die im § 78 angeführten Erfordernisse nicht gegeben sind, eines Betriebsführers, der diese Voraussetzungen erfüllt.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40064657","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 86","id":"NOR40151212","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **3. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
-§ 86. (1) Behörden erster Instanz im Sinne dieses Teiles sind
+§ 86. (1) Behörden im Sinne dieses Teiles sind
 - 1. der Bundesminister für Verkehr, Innovation und Technologie hinsichtlich der Unternehmen, die eine Konzession gemäß § 77 Abs. 1 auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, in mehr als einem Land ausüben oder ihrem Antrag zufolge ausüben wollen oder auf der Donau, dem Bodensee, dem Neusiedlersee oder den Grenzstrecken sonstiger Grenzgewässer eine unmittelbare Verbindung mit dem Ausland herstellen oder ihrem Antrag zufolge herstellen wollen;
 - 2. der Landeshauptmann für alle nicht in Z 1 genannten Angelegenheiten hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer;
 - 3. der gemäß § 80 Abs. 2 zuständige Landeshauptmann für die Zulassung zur Eignungsprüfung (§ 80 Abs. 1 Z 1);
 - 4. die Landesregierung für Angelegenheiten hinsichtlich aller nicht in Z 2 genannten Gewässer;
 - 5. die Bezirksverwaltungsbehörde für die Durchführung von Verwaltungsstrafverfahren.
-(2) Behörden zweiter Instanz im Sinne dieses Teiles sind
-- 1. Der Bundesminister für Verkehr, Innovation und Technologie für Angelegenheiten gemäß Abs. 1 Z 2 und 3;
-- 2. der unabhängige Verwaltungssenat für Verwaltungsstrafverfahren.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie kann, soweit er in erster Instanz zuständig ist, im Einzelfall sowohl zur Vornahme von Amtshandlungen als auch zur Durchführung des Verwaltungsverfahrens einschließlich der Erlassung von Bescheiden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, den örtlich zuständigen Landeshauptmann ermächtigen, der für diesen Fall an die Stelle des Bundesministers für Verkehr, Innovation und Technologie tritt.
-(4) Erstreckt sich die Konzessionsausübung eines Unternehmens, für dessen Angelegenheiten gemäß Abs. 1 Z 4 die Landesregierung in erster Instanz zuständig ist, über mehrere Länder oder soll sie sich dem Antrag nach über mehrere Länder erstrecken, so hat die örtlich zuständige Landesregierung im Einvernehmen mit den anderen Landesregierungen vorzugehen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
+(3) Der Bundesminister für Verkehr, Innovation und Technologie kann, soweit er gemäß Abs. 1 Z 1 zuständig ist, im Einzelfall sowohl zur Vornahme von Amtshandlungen als auch zur Durchführung des Verwaltungsverfahrens einschließlich der Erlassung von Bescheiden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, den örtlich zuständigen Landeshauptmann ermächtigen, der für diesen Fall an die Stelle des Bundesministers für Verkehr, Innovation und Technologie tritt.
+(4) Erstreckt sich die Konzessionsausübung eines Unternehmens, für dessen Angelegenheiten gemäß Abs. 1 Z 4 die Landesregierung zuständig ist, über mehrere Länder oder soll sie sich dem Antrag nach über mehrere Länder erstrecken, so hat die örtlich zuständige Landesregierung im Einvernehmen mit den anderen Landesregierungen vorzugehen.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40104794","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
@@ -1272,16 +1270,16 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 (2) Durch Verordnung sind unter Bedachtnahme auf die Erfordernisse des § 94 Abs. 3 Vorschriften über die Durchführung der Überprüfung und Nacheichung von Fahrzeugen zu erlassen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40064660","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 96","id":"NOR40151213","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **3. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
-§ 96. (1) Behörden erster Instanz im Sinne dieses Teiles sind:
+§ 96. (1) Behörden im Sinne dieses Teiles sind:
 - 1. der Bundesminister für Verkehr, Innovation und Technologie;
 - 2. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
-(2) Behörde zweiter Instanz im Sinne dieses Teiles ist der unabhängige Verwaltungssenat für Verwaltungsstrafverfahren.
-(3) Das Kennzeichen des Bundesministers für Verkehr, Innovation und Technologie als Schiffseichamt ist „SWA”.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
+(3) Das Kennzeichen des Bundesministers für Verkehr, Innovation und Technologie als Schiffseichamt ist „SWA“.
 (4) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig.
 (5) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 
@@ -1496,12 +1494,12 @@ als Sachverständige heranzuziehen.
 (6) Den Abgabenbehörden des Bundes ist für Zwecke der Abgabenerhebung die jederzeitige Einsicht in das Verzeichnis der Zulassungsurkunden für Sportfahrzeuge im Wege des Datenfernverkehrs zu gewähren; die Abfrage darf nur unter Verwendung einer vollständigen Fahrzeugidentifikationsnummer oder einer Motoridentifikationsnummer oder eines vollständigen amtlichen Kennzeichens oder eines Namens eines Verfügungsberechtigten erfolgen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40104810","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 113","id":"NOR40151214","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **6. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
-§ 113. (1) Behörden erster Instanz im Sinne dieses Teiles sind
+§ 113. (1) Behörden im Sinne dieses Teiles sind
 - 1. der Bundesminister für Verkehr, Innovation und Technologie für Fahrzeuge, die für den Einsatz auf Wasserstraßen bestimmt sind,
   - a) deren Länge (L) 20 m oder mehr beträgt,
   - b) deren Produkt aus Länge (L), Breite (B) und Tiefgang (T) 100 m³ oder mehr beträgt,
@@ -1510,10 +1508,8 @@ als Sachverständige heranzuziehen.
   - e) die nicht unter lit. a bis d fallen und für die die Ausstellung eines Gemeinschaftszeugnisses beantragt wurde;
 - 2. der Landeshauptmann, in dessen Bereich der jeweilige Hauptwohnsitz oder Sitz des Verfügungsberechtigten eines Fahrzeuges liegt, für die nicht in Z 1 genannten Fahrzeuge sowie für nicht frei fahrende Fähren; bei Sportfahrzeugen ist in Ermangelung eines Wohnsitzes der Landeshauptmann zuständig, in dessen Bereich der Aufenthaltsort des Verfügungsberechtigten liegt;
 - 3. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
-(2) Behörden zweiter Instanz im Sinne dieses Teiles sind
-- 1. der Bundesminister für Verkehr, Innovation und Technologie für Angelegenheiten gemäß Abs. 1 Z 2;
-- 2. der unabhängige Verwaltungssenat für Verwaltungsstrafverfahren.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie kann, soweit er in erster Instanz zuständig ist, im Einzelfall sowohl zur Vornahme von Amtshandlungen als auch zur Durchführung des Verwaltungsverfahrens einschließlich der Erlassung von Bescheiden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, nach Maßgabe der örtlichen Zuständigkeit den Landeshauptmann von Niederösterreich, den Landeshauptmann von Oberösterreich oder den Landeshauptmann von Wien ermächtigen, der für diesen Fall an die Stelle des Bundesministers für Verkehr, Innovation und Technologie tritt.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
+(3) Der Bundesminister für Verkehr, Innovation und Technologie kann, soweit er gemäß Abs. 1 Z 1 zuständig ist, im Einzelfall sowohl zur Vornahme von Amtshandlungen als auch zur Durchführung des Verwaltungsverfahrens einschließlich der Erlassung von Bescheiden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, nach Maßgabe der örtlichen Zuständigkeit den Landeshauptmann von Niederösterreich, den Landeshauptmann von Oberösterreich oder den Landeshauptmann von Wien ermächtigen, der für diesen Fall an die Stelle des Bundesministers für Verkehr, Innovation und Technologie tritt.
 (4) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig.
 (5) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 
@@ -1768,7 +1764,7 @@ Berechtigung zur selbständigen Führung von Fahrzeugen jeder Art und Größe au
 (2) Die Höhe der jeweiligen Prüfungstaxe ist entsprechend dem Berechtigungsumfang des angestrebten Befähigungsausweises und dem damit verbundenen Prüfungsaufwand durch Verordnung festzusetzen.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40098863","since":"2008-06-05","amended_by":"BGBl. I Nr. 78/2008"} -->
+<!-- {"label":"§ 134","id":"NOR40151215","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Entziehung des Befähigungsausweises**
 § 134. (1) Der Befähigungsausweis ist zu entziehen, wenn der Inhaber
@@ -1777,7 +1773,7 @@ Berechtigung zur selbständigen Führung von Fahrzeugen jeder Art und Größe au
 - 3. den Nachweis gemäß § 124 Abs. 5 nicht erbringt;
 - 4. wiederholt grobe Verletzungen der schifffahrtsrechtlichen Vorschriften begangen hat;
 - 5. sich einer gemäß § 131 Abs. 2 von der Behörde verfügten Nachprüfung nicht unterzieht oder die Nachprüfung nicht bestanden hat.
-(2) Der Inhaber eines Befähigungsausweises ist im Falle der Entziehung des Befähigungsausweises verpflichtet, diesen der Behörde unverzüglich nach Zustellung des in erster Instanz ergangenen Entziehungsbescheides zurückzustellen; das Ergreifen von Rechtsmitteln hat keine aufschiebende Wirkung.
+(2) Der Inhaber eines Befähigungsausweises ist im Falle der Entziehung des Befähigungsausweises verpflichtet, diesen der Behörde unverzüglich nach Zustellung des ergangenen Entziehungsbescheides zurückzustellen; das Ergreifen von Rechtsmitteln hat keine aufschiebende Wirkung.
 (3) Inhabern ausländischer Befähigungsausweise ist unter den Voraussetzungen des Abs. 1 Z 4 das Recht zur Führung von Fahrzeugen auf österreichischen Gewässern abzuerkennen; die Aberkennung ist im Befähigungsausweis einzutragen, sofern dies ohne Zerstörung oder Beschädigung des Ausweises möglich ist.
 (4) Hat der Inhaber des Befähigungsausweises
 - 1. ein Fahrzeug, einen Schwimmkörper oder einen Verband der gewerbsmäßigen Schifffahrt in einem durch Alkohol beeinträchtigten Zustand mit einem Alkoholgehalt des Blutes von 0,5 g/l (0,5 Promille) oder darüber oder einem Alkoholgehalt der Atemluft von 0,25 mg/l geführt oder
@@ -1804,20 +1800,18 @@ ist das Erfordernis gemäß § 125 Abs. 2 Z 3 für die Dauer von sechs Monaten, 
 (2) Das Verzeichnis gemäß Abs. 1 besteht aus einer nach der Art der Befähigungsausweise getrennten und jeweils nach den Namen der Inhaber alphabetisch geordneten Aufstellung.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40064695","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 137","id":"NOR40151216","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **4. Hauptstück**
 **Behörden und Organe**
 **Behörden und ihre Zuständigkeit**
-§ 137. (1) Behörden erster Instanz im Sinne dieses Teiles sind
+§ 137. (1) Behörden im Sinne dieses Teiles sind
 - 1. der Bundesminister für Verkehr, Innovation und Technologie für die Kapitänspatente und das Schiffsführerpatent – 20 m (§ 123 Abs. 1 Z 1 bis 3);
 - 2. der Landeshauptmann von Niederösterreich, der Landeshauptmann von Oberösterreich oder der Landeshauptmann von Wien nach freier Wahl für das Schiffsführerpatent – 10 m (§ 123 Abs. 1 Z 5);
 - 3. ein Landeshauptmann nach freier Wahl für das Schiffsführerpatent – 20 m – Seen und Flüsse und das Schiffsführerpatent – 10 m – Seen und Flüsse (§ 123 Abs. 1 Z 4 und 6);
 - 4. der Landeshauptmann von Kärnten, der Landeshauptmann von Oberösterreich, der Landeshauptmann von Salzburg, der Landeshauptmann von Steiermark oder der Landeshauptmann von Tirol nach freier Wahl für das Schiffsführerpatent – Raft (§ 123 Abs. 1 Z 7);
 - 5. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
-(2) Behörden zweiter Instanz im Sinne dieses Teiles sind
-- 1. der Bundesminister für Verkehr, Innovation und Technologie für Angelegenheiten gemäß Abs. 1 Z 2 bis 4;
-- 2. der unabhängige Verwaltungssenat für Verwaltungsstrafverfahren.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 96/2013)
 (3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig.
 (4) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 

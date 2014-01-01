@@ -721,13 +721,13 @@ Wird die praktische Ausbildung gemäß Z 2 absolviert, so ist der vorläufige F�
 (5) Die Gültigkeit einer in einem anderen EWR-Staat erteilten Lenkberechtigung für die Klasse C(C1) oder D(D1) endet im Fall einer Verlegung des Wohnsitzes (§ 5 Abs. 1 Z 1) nach Österreich zu dem im Ausstellungsstaat vorgesehenen Zeitpunkt, jedoch spätestens fünf Jahre nach Verlegung des Wohnsitzes (§ 5 Abs. 1 Z 1) nach Österreich.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40129863","since":"2011-07-30","amended_by":"BGBl. I Nr. 61/2011"} -->
+<!-- {"label":"§ 22","id":"NOR40151190","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Heereslenkberechtigung**
-§ 22. (1) Das Heerespersonalamt als Behörde erster Instanz kann die Berechtigung zum Lenken von Heeresfahrzeugen erteilen und hierüber einen Heeresführerschein oder einen Heeresmopedausweis ausstellen, die als solche zu bezeichnen sind. Über Berufungen gegen Entscheidungen des Heerespersonalamtes entscheidet der Bundesminister für Landesverteidigung. Für die Erlangung eines Heeresführerscheines oder eines Heeresmopedausweises sind keine Stempelgebühren zu entrichten.
+§ 22. (1) Das Heerespersonalamt als Behörde erster Instanz kann die Berechtigung zum Lenken von Heeresfahrzeugen erteilen und hierüber einen Heeresführerschein oder einen Heeresmopedausweis ausstellen, die als solche zu bezeichnen sind. Für die Erlangung eines Heeresführerscheines oder eines Heeresmopedausweises sind keine Stempelgebühren zu entrichten.
 (2) Der Besitzer einer Heereslenkberechtigung darf auch andere Kraftfahrzeuge als die in Abs. 1 angeführten lenken, wenn es zur Erfüllung der dem Bundesheer gemäß § 2 Wehrgesetz 2001, BGBl. I Nr. 146, obliegenden Aufgaben im Einzelfall erforderlich ist, wenn er eine von der hiefür in Betracht kommenden militärischen Dienststelle ausgestellte Bescheinigung über das Vorliegen eines derartigen Erfordernisses mitführt und wenn seine Heereslenkberechtigung für die Klasse gilt, in die das zu lenkende Fahrzeug fällt.
 (3) Vor der Erteilung der Heereslenkberechtigung (Abs. 1) hat das Heerespersonalamt zu prüfen, ob die Voraussetzungen für die Erteilung einer Lenkberechtigung gemäß §§ 6 bis 8 vorliegen, sowie ein Gutachten eines oder mehrerer Sachverständiger gemäß § 52 AVG 1991 über die fachliche Befähigung gemäß § 10 einzuholen. Die Heereslenkberechtigung ist, soweit dies aufgrund des ärztlichen Gutachtens oder wegen der erteilten Klasse der Lenkberechtigung nach den Erfordernissen der Verkehrssicherheit nötig ist, unter den entsprechenden Beschränkungen, Befristungen oder Auflagen und unter sinngemäßer Anwendung der §§ 8 und 9 zu erteilen. Abweichende Regelungen, die aufgrund der Eigenart bestimmter Heeresfahrzeuge erforderlich sind, sind zulässig. Die Eintragung der Beschränkungen, Befristungen oder Auflagen hat mit den in § 2 der Führerscheingesetz-Durchführungsverordnung genannten Zahlencodes zu erfolgen. Zusätzlich zu diesen Zahlencodes ist es jedoch zulässig, für das österreichische Bundesgebiet geltende dreistellige Zahlencodes, die ausschließlich für Besonderheiten von Heeresfahrzeugen zu verwenden sind, einzutragen. Eine Heereslenkberechtigung für die Klasse D darf auch Personen erteilt werden, die das 20. Lebensjahr vollendet haben.
-(4) Bestehen begründete Bedenken, ob die Voraussetzungen für die Erteilung der Heereslenkberechtigung noch gegeben sind, so hat das Heerespersonalamt als Behörde erster Instanz unverzüglich unter Anwendung der Bestimmungen der §§ 24 bis 26 und 29 ein Verfahren zur Entziehung oder Einschränkung der Heereslenkberechtigung einzuleiten und diese gegebenenfalls zu entziehen oder einzuschränken. Über Berufungen gegen Entscheidungen des Heerespersonalamtes entscheidet der Bundesminister für Landesverteidigung.
+(4) Bestehen begründete Bedenken, ob die Voraussetzungen für die Erteilung der Heereslenkberechtigung noch gegeben sind, so hat das Heerespersonalamt als Behörde erster Instanz unverzüglich unter Anwendung der Bestimmungen der §§ 24 bis 26 und 29 ein Verfahren zur Entziehung oder Einschränkung der Heereslenkberechtigung einzuleiten und diese gegebenenfalls zu entziehen oder einzuschränken.
 (5) Die Bestimmungen des § 39 über die vorläufige Abnahme des Führerscheines sowie der §§ 16 bis 17 über das Führerscheinregister gelten auch für Heereslenkberechtigungen. Der Bundesminister für Landesverteidigung ist ermächtigt, hiefür besonders geschulte militärische Organe mit der vorläufigen Abnahme von Heeresführerscheinen oder Heeresmopedausweisen zu betrauen.
 (6) Erlangt die Behörde von Umständen Kenntnis, die zu Bedenken im Sinne des Abs. 4 Anlaß geben, so hat sie hievon unverzüglich das Heerespersonalamt zu verständigen und gemäß § 39 vorläufig abgenommene Heeresführerscheine an dieses weiterzuleiten.
 (7) Der Besitzer einer Heereslenkberechtigung kann bis zum Ablauf eines Jahres nach seinem Ausscheiden aus dem Präsenzstand des Bundesheeres oder aus der Heeresverwaltung beantragen, eine Lenkberechtigung gemäß diesem Bundesgesetz erteilt zu bekommen. Diese Lenkberechtigung gilt als Ersterteilung und unterliegt den Bestimmungen des § 4 über den Probeführerschein sowie den Bestimmungen der §§ 4a bis 4c über die zweite Ausbildungsphase.
@@ -1020,13 +1020,13 @@ Im Bestellungsdekret ist insbesondere festzuhalten, für welche Klassen der Fahr
 (8) Der Landeshauptmann hat die Tätigkeit bestellter Fahrprüfer zu überwachen und gegebenenfalls Defiziten durch geeignete Kontrollmaßnahmen vorzubeugen oder entgegenzuwirken. Jeder Fahrprüfer unterliegt in einem Zeitraum von fünf Jahren zumindest einem Audit. Dieses Audit ist entweder vom zuständigen Landeshauptmann oder von der Bundesanstalt für Verkehr durchzuführen. Der Landeshauptmann hat der Bundesanstalt für Verkehr bis spätestens 28. Februar jeden Jahres einen Bericht über die Überwachung und die durchgeführten Audits des Vorjahres zu übergeben.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40138959","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 35","id":"NOR40151191","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Behörden und Organe**
-§ 35. (1) Für die in diesem Bundesgesetz vorgesehenen Amtshandlungen ist, sofern darin nichts anderes bestimmt ist, in erster Instanz die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion zuständig. Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde oder Landespolizeidirektion entscheiden die unabhängigen Verwaltungssenate in den Ländern. Die Behörde kann gegen Bescheide des unabhängigen Verwaltungssenates Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
+§ 35. (1) Für die in diesem Bundesgesetz vorgesehenen Amtshandlungen ist, sofern darin nichts anderes bestimmt ist, in erster Instanz die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion zuständig.
 (2) An der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörden, die Landespolizeidirektionen und den Landeshauptmann haben mitzuwirken:
 - 1. die Organe der Bundespolizei,
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 50/2012)
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 50/2012)
 - 3. die Organe der Gemeindewachen und,
 - 4. sonstige Straßenaufsichtsorgane.
 (3) Die in Abs. 2 genannten Organe haben
@@ -1036,7 +1036,7 @@ Im Bestellungsdekret ist insbesondere festzuhalten, für welche Klassen der Fahr
 Sie unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40129872","since":"2013-01-19","amended_by":"BGBl. I Nr. 61/2011"} -->
+<!-- {"label":"§ 36","id":"NOR40151192","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Sonstige Zuständigkeiten**
 § 36. (1) Der Landeshauptmann ist zuständig für:
@@ -1046,7 +1046,6 @@ Sie unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
   - c) an Fahrschulen und Vereine gemäß § 4a Abs. 6 Z 1 zur Eintragung der Absolvierung von Perfektionsfahrten, Fahrsicherheitstrainings und verkehrspsychologischen Gruppengesprächen gemäß § 4c Abs. 1 im Zentralen Führerscheinregister, sofern die jeweils durchführende Stelle zur Durchführung dieser Maßnahme berechtigt ist,
   - d) an Fahrschulen, Aufsichtspersonen und Fahrprüfer zur Eintragung der in § 16b Abs. 1 und 4 genannten Daten – diese haben von Amts wegen unter Entfall der Prüfung der Voraussetzungen des Abs. 3 Z 2 und 3 zu erfolgen;
 - 2. die Bestellung von sachverständigen Ärzten und Fahrprüfern.
-Über die gegen Bescheide des Landeshauptmannes eingebrachten Berufungen haben die unabhängigen Verwaltungssenate in den Ländern zu entscheiden.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie ist zuständig für die Erteilung von Ermächtigungen
 - 1. an geeignete Einrichtungen zur Durchführung von Nachschulungen gemäß §§ 4 und 24 Abs. 3,
 - 2. an geeignete Einrichtungen zur Durchführung verkehrspsychologischer Untersuchungen (verkehrspsychologische Untersuchungsstellen),

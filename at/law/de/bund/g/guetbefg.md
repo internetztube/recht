@@ -342,7 +342,7 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 (3) Lenker, die ihren Hauptwohnsitz in Österreich haben oder bei einem in Österreich niedergelassenen Unternehmen arbeiten, können die Weiterbildung in Österreich durchlaufen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40147537","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40151196","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **ABSCHNITT VI**
 **Behörden**
@@ -369,8 +369,8 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
   - d) die Anzahl der am 31.12. des vorangegangenen Jahres im Umlauf befindlichen Gemeinschaftslizenzen und der beglaubigten Kopien alle zwei Jahre, beginnend mit dem 31.12.2011, wobei die Meldung bis zum 31.1. des Folgejahres im Bundesministerium für Verkehr, Innovation und Technologie eingelangt sein muss, und
   - e) die Anzahl der im Vorjahr ausgestellten und der am 31.12. des vorangegangenen Jahres im Umlauf befindlichen Fahrerbescheinigungen, wobei die Meldung bis zum 31.1. des Folgejahres im Bundesministerium für Verkehr, Innovation und Technologie eingelangt sein muss.
 (6) Auf Grund des Bescheides, mit dem eine Konzession erteilt wurde, hat die Bezirksverwaltungsbehörde für jedes im Umfang der Konzession enthaltene Fahrzeug einen beglaubigten Auszug aus dem Gewerberegister auszufertigen, aus dem insbesondere das Datum des Bescheides, der Inhaber der Konzession, die genaue Bezeichnung und der Umfang des Gewerbes sowie der Standort der Gewerbeausübung und die weiteren Betriebsstätten, gegebenenfalls Bedingungen, Beschränkungen oder Auflagen ersichtlich sind. Die Bezirksverwaltungsbehörde hat für die gewerbsmäßige Beförderung von Gütern im Sinne von § 1 Abs. 2 für jedes eingesetzte Kraftfahrzeug, bei dem im Zulassungsschein die Verwendungsbestimmung gemäß § 6 Abs. 1 eingetragen ist, sowie für alle in § 3 Abs. 3 genannten Kraftfahrzeuge einen beglaubigten Auszug aus dem Gewerberegister auszufertigen.
-(7) In den Fällen, in denen gegen den Bescheid des Landeshauptmannes eine Berufung zulässig ist, entscheiden über die Berufungen in Angelegenheiten dieses Bundesgesetzes die unabhängigen Verwaltungssenate in den Ländern.
-(8) Zuständige Behörde nach § 22 ist jene Behörde, die das zugrundeliegende Verfahren in erster Instanz geführt hat.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 96/2013)
+(8) Zuständige Behörde für den Informationsaustausch gemäß den in § 22 genannten Bestimmungen ist jene Behörde, die das zugrundeliegende Verfahren geführt hat.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40073446","since":"2006-02-17","amended_by":"BGBl. I Nr. 23/2006"} -->
@@ -381,10 +381,10 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40022575","since":"2001-08-11","amended_by":"BGBl. I Nr. 106/2001"} -->
+<!-- {"label":"§ 21a","id":"NOR40151197","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
-**Amtsbeschwerde**
-§ 21a. Der Bundesminister für Verkehr, Innovation und Technologie kann gegen Bescheide der unabhängigen Verwaltungssenate Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
+**Revision**
+§ 21a. Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie kann gegen Erkenntnisse der Verwaltungsgerichte der Länder Revision wegen Rechtswidrigkeit vor dem Verwaltungsgerichtshof erheben.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40147538","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->

@@ -324,16 +324,6 @@ zu betreiben (Betriebspflicht);
 - 1. bei der Verrichtung seines Dienstes die Bestimmungen der in Abs. 1 Z 1 zitierten Vorschriften einzuhalten und bei grenzüberschreitenden Kraftfahrlinienverkehren während der gesamten Fahrt alle gemäß diesen Vorschriften für den Betrieb einer Kraftfahrlinie erforderlichen Dokumente mitzuführen und diese Dokumente auf Verlangen den zuständigen Kontrollorganen auszuhändigen;
 - 2. sich im grenzüberschreitenden Kraftfahrlinienverkehr davon zu überzeugen oder dafür zu sorgen, dass jeder Fahrgast bei Antritt der Fahrt einen Fahrausweis besitzt, aus dem jedenfalls der Abfahrts- und Zielort, das Datum der Fahrt und der Fahrpreis hervorgehen.
 
-## § 21
-<!-- {"label":"§ 21","id":"NOR40147471","since":"2013-02-14"} -->
-
-**Berufungsrecht**
-§ 21. Gegen Bescheide des Landeshauptmannes bzw. der Landeshauptfrau steht auf Grund dieses Bundesgesetzes die Berufung an den unabhängigen Verwaltungssenat des Landes offen:
-- 1. dem Bewerber um die Genehmigung zur Zulassung zum Beruf des Personenkraftverkehrsunternehmers (§ 8 Abs. 1) sowie dem Bewerber um eine Konzession;
-- 2. den in § 5 Abs. 1 Z 1 angeführten Stellen, wenn die Entscheidung über das Ansuchen ihrer fristgerechten Stellungnahme widerspricht;
-- 3. im Falle des § 17 Abs. 2 (Koppeln von Kraftfahrlinien) und des § 22 Abs. 2 und 3 (Betriebsführerübertragung und Durchführung aller Kurse mit Auftragsfahrten) dem Konzessionsinhaber und im Falle der §§ 31 Abs. 6 und 32 (Genehmigung der Besonderen Beförderungspreise und der Besonderen Beförderungsbedingungen) dem Konzessionsinhaber;
-- 4. in den Fällen des Entzuges der Genehmigung zur Zulassung zum Beruf des Personenkraftverkehrsunternehmers (§ 8 Abs. 3) sowie des Widerrufes der Berechtigung (§ 18 Abs. 1 und § 25) dem bisherigen Genehmigungs- bzw. Konzessionsinhaber.
-
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40074078","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
 
@@ -711,10 +701,10 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (6) Soweit in diesem Bundesgesetz auf die Richtlinie 2002/15/EG verwiesen wird, ist die Richtlinie 2002/15/EG zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransports ausüben, ABl. Nr. L 80 vom 23.03.2002, S. 35 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40147496","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40151200","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
-**Amtsbeschwerden**
-§ 50. Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie kann gegen Bescheide der Unabhängigen Verwaltungssenate Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
+**Revision**
+§ 50. Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie kann gegen Erkenntnisse der Verwaltungsgerichte der Länder zu Bescheiden des Landeshauptmannes bzw. der Landeshauptfrau Revision wegen Rechtswidrigkeit vor dem Verwaltungsgerichtshof erheben.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40151201","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->

@@ -186,7 +186,7 @@ language_status: "official"
 so ist vorher die Entscheidung des Bundesministers für Verkehr, Innovation und Technologie einzuholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40117166","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40151267","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Behördenzuständigkeit**
 § 12. (1) Soweit sich aus diesem Bundesgesetz keine Zuständigkeit des Bundesministers für Verkehr, Innovation und Technologie, des Landeshauptmannes oder der Regulierungsbehörden ergibt, ist die Bezirksverwaltungsbehörde als Behörde zuständig für:
@@ -228,8 +228,7 @@ so ist vorher die Entscheidung des Bundesministers für Verkehr, Innovation und 
 - 1. zur Durchführung des Baugenehmigungsverfahrens;
 - 2. zur Durchführung des Betriebsbewilligungsverfahrens;
 - 3. zur Durchführung der Verfahren gemäß den §§ 42 und 43.
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 38/2004)
-Wird der Landeshauptmann ermächtigt, so ist er als erste und letzte Instanz zuständig.
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 38/2004)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40134549","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
@@ -1757,11 +1756,13 @@ zu enthalten.
 (6) Die Organe und die Bediensteten der Schienen-Control GmbH sind entsprechend Art. 20 Abs. 3 B-VG zur Verschwiegenheit verpflichtet.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12159955","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 78","id":"NOR40151280","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
-**Verfahrensvorschrift, Instanzenzug**
-§ 78. (1) Die Schienen-Control GmbH wendet im Verwaltungsverfahren das AVG an, sofern dieses Bundesgesetz nichts anderes bestimmt.
-(2) Gegen Bescheide der Schienen-Control GmbH ist die Berufung an die Schienen-Control Kommission zulässig.
+**Verfahrensvorschrift**
+§ 78. (1) Die Schienen-Control GmbH wendet im Verwaltungsverfahren das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, an, sofern dieses Bundesgesetz nichts anderes bestimmt.
+(2) Zuständig, über eine Beschwerde gegen einen Bescheid der Schienen-Control GmbH und wegen Verletzung ihrer Entscheidungspflicht zu erkennen, ist das Bundesverwaltungsgericht.
+(3) Beschwerden gegen Bescheide der Schienen-Control GmbH, die gemäß § 75 und, soweit ein Zusammenhang mit dieser Bestimmung besteht, auch gemäß § 77 Abs. 3 erlassen wurden, haben abweichend vom § 13 des Verwaltungsgerichtsverfahrensgesetzes (VwGVG), BGBl. I Nr. 33/2013, keine aufschiebende Wirkung. Das Bundesverwaltungsgericht kann jedoch die aufschiebende Wirkung der Beschwerde mit Beschluss zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Beschwerdeführer ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre und der Beschwerdeführer die Zuerkennung der aufschiebenden Wirkung der Beschwerde in der Beschwerde beantragt hat. Diesfalls hat die Schienen-Control GmbH dem Bundesverwaltungsgericht die Beschwerde unter Anschluss der Akten des Verfahrens unverzüglich vorzulegen. Das Bundesverwaltungsgericht hat über die beantragte Zuerkennung der aufschiebenden Wirkung der Beschwerde ohne weiteres Verfahren unverzüglich zu entscheiden und der Schienen-Control GmbH, wenn diese nicht von der Erlassung einer Beschwerdevorentscheidung absieht, die Akten des Verfahrens zurückzustellen.
+(4) Neue Tatsachen oder Beweise können in einer Beschwerde gegen einen Bescheid der Schienen-Control GmbH, der gemäß § 75 und, soweit ein Zusammenhang mit dieser Bestimmung besteht, auch gemäß § 77 Abs. 3 erlassen wurde, nur insofern vorgebracht werden, als sie der Beschwerdeführer im Verwaltungsverfahren nicht vorbringen konnte.
 
 ## § 78a
 <!-- {"label":"§ 78a","id":"NOR40147622","since":"2013-02-26","amended_by":"BGBl. I Nr. 40/2013"} -->
@@ -1803,51 +1804,62 @@ zu enthalten.
 (2) Die Höhe dieser Kostenbeiträge hat der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung zu regeln, wobei von den Grundsätzen einer pauschalierten anteiligen Anlastung entsprechend der Inanspruchnahme der Schieneninfrastruktur und der Begrenzung der Höhe nach nach dem für die Erfüllung der Aufgaben bei wirtschaftlicher, zweckmäßiger und sparsamer Gebarung notwendigen Aufwand auszugehen ist. In dieser Verordnung kann auch die Art und das Ausmaß der Vorschreibung von Vorauszahlungen für die laufende Benützung der Schieneninfrastruktur während eines Kalenderjahres geregelt werden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40117180","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 81","id":"NOR40151281","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **2. Hauptstück**
 **Schienen-Control Kommission**
 **Einrichtung der Schienen-Control Kommission**
 § 81. (1) Bei der Schienen-Control GmbH wird eine Schienen-Control Kommission eingerichtet.
-(2) Der Schienen-Control Kommission obliegen die ihr im 3., 5. bis 6b. sowie im 9. Teil dieses Bundesgesetzes zugewiesenen Zuständigkeiten (§§ 22a, 53c, 53f, 57b, 64 Abs. 5, 65e Abs. 4, 72, 73, 74, 75a Abs. 3, 75e, 78b und 154) und die Erledigung von Berufungen gegen Bescheide der Schienen-Control GmbH. In den Angelegenheiten der §§ 53e Abs. 2, 75 Abs. 2, 77 Abs. 3 und 80 Abs. 1 ist sie sachlich in Betracht kommende Oberbehörde im Sinne der §§ 5, 68 und 73 AVG.
-(3) Die Geschäftsführung der Schienen-Control Kommission obliegt der Schienen-Control GmbH. Im Rahmen ihrer Tätigkeit für die Schienen-Control Kommission ist das Personal der Schienen-Control GmbH an die Weisungen des Vorsitzenden oder des in der Geschäftsordnung bezeichneten Mitgliedes gebunden.
+(2) Der Schienen-Control Kommission obliegen die ihr im 3., 5. bis 6b. sowie im 9. Teil dieses Bundesgesetzes zugewiesenen Zuständigkeiten (§§ 22a, 53c, 53f, 57b, 64 Abs. 5, 65e Abs. 4, 72, 73, 74, 75a Abs. 3, 75e, 78b und 154). In den Angelegenheiten der §§ 53e Abs. 2, 75 Abs. 2, 77 Abs. 3 und 80 Abs. 1 ist sie sachlich in Betracht kommende Oberbehörde im Sinne der §§ 5 und 68 AVG. Zur Durchsetzung der ihr zukommenden Aufgaben ist sie berechtigt, mit Bescheid Anordnungen zu erlassen.
+(3) Die Geschäftsführung der Schienen-Control Kommission obliegt der Schienen-Control GmbH. Im Rahmen ihrer Tätigkeit für die Schienen-Control Kommission ist das Personal der Schienen-Control GmbH an die Weisungen einerseits des den Vorsitz führenden Mitgliedes oder des an seine Stelle tretenden Ersatzmitgliedes oder andererseits des in der Geschäftsordnung bezeichneten Mitgliedes oder des an seine Stelle tretenden Ersatzmitgliedes gebunden.
+(4) Die Schienen-Control Kommission ist verpflichtet, den Bundesminister für Verkehr, Innovation und Technologie auf dessen Verlangen über alle Gegenstände ihrer Geschäftsführung zu unterrichten. Würde durch eine verlangte Unterrichtung ein Eingriff in die Rechtsprechung der Schienen-Control Kommission resultieren, kann sie von der Schienen-Control Kommission verweigert werden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40051730","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 82","id":"NOR40151282","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Zusammensetzung der Schienen-Control Kommission**
-§ 82. (1) Die Schienen-Control Kommission besteht aus einem Vorsitzenden und zwei weiteren Mitgliedern. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Das Ersatzmitglied tritt bei Verhinderung eines Mitglieds an dessen Stelle. Der Vorsitzende und dessen Ersatzmitglied, die dem Richterstand anzugehören haben, werden vom Bundesminister für Justiz bestellt. Die übrigen Mitglieder und deren Ersatzmitglieder, die Fachleute für die einschlägigen Bereiche des Verkehrswesens sein müssen, werden über Vorschlag des Bundesministers für Verkehr, Innovation und Technologie von der Bundesregierung bestellt.
+§ 82. (1) Die Schienen-Control Kommission besteht aus drei Mitgliedern. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Das Ersatzmitglied tritt bei Verhinderung eines Mitglieds an dessen Stelle. Ein Mitglied und das für dieses Mitglied bestellte Ersatzmitglied haben dem Richterstand anzugehören; sie sind vom Bundesminister für Justiz zu bestellen. Die übrigen Mitglieder und die für sie bestellten Ersatzmitglieder haben Fachleute für die einschlägigen Bereiche des Verkehrswesens zu sein; sie sind über Vorschlag des Bundesministers für Verkehr, Innovation und Technologie von der Bundesregierung zu bestellen.
 (2) Der Schienen-Control Kommission dürfen nicht angehören:
 - 1. Mitglieder der Bundesregierung oder einer Landesregierung sowie Staatssekretäre;
 - 2. Personen, die in einem rechtlichen oder faktischen Naheverhältnis zu jenen stehen, die eine Tätigkeit der Schienen-Control Kommission in Anspruch nehmen;
 - 3. Personen, die zum Nationalrat nicht wählbar sind.
-(3) Die Mitglieder der Schienen-Control Kommission und ihre Ersatzmitglieder werden für eine Amtsdauer von fünf Jahren berufen. Sie haben bei Ablauf dieser Amtsdauer ihr Amt bis zu dessen Wiederbesetzung auszuüben. Wiederbestellungen sind zulässig. Scheidet ein Mitglied bzw. ein Ersatzmitglied vor Ablauf der Bestellungsdauer aus, so ist unter Anwendung des Abs. 1 für die restliche Bestellungsdauer ein neues Mitglied bzw. Ersatzmitglied zu bestellen.
+(3) Die Mitglieder und Ersatzmitglieder der Schienen-Control Kommission sind für eine Amtsdauer von fünf Jahren zu bestellen. Sie haben bei Ablauf dieser Amtsdauer ihr Amt bis zu dessen Wiederbesetzung auszuüben. Wiederbestellungen sind zulässig. Scheidet ein Mitglied bzw. ein Ersatzmitglied vor Ablauf der Bestellungsdauer aus, so ist unter Anwendung des Abs. 1 für die restliche Bestellungsdauer ein neues Mitglied bzw. Ersatzmitglied zu bestellen.
 (4) Die Mitgliedschaft bzw. Ersatzmitgliedschaft erlischt:
-- 1. wegen Todes;
-- 2. wegen Ablaufes der Bestellungsdauer;
-- 3. wegen Verzichts;
-- 4. mit der Feststellung aller übrigen Mitglieder, dass das Mitglied bzw. Ersatzmitglied wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist;
-- 5. mit der Feststellung aller übrigen Mitglieder, dass das Mitglied bzw. Ersatzmitglied Einladungen zu drei aufeinanderfolgenden Sitzungen ohne genügende Entschuldigung keine Folge geleistet hat;
-- 6. für den Vorsitzenden bzw. dessen Ersatzmitglied wegen Ausscheidens aus dem Richterstand.
+- 1. wegen Todes eines Mitgliedes oder Ersatzmitgliedes;
+- 2. wegen Ablaufes der Bestellungsdauer eines Mitgliedes oder Ersatzmitgliedes;
+- 3. wegen Verzichts eines Mitgliedes oder Ersatzmitgliedes;
+- 4. für ein Mitglied mit der Feststellung aller übrigen Mitglieder, dass das Mitglied wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist;
+- 5. für ein Ersatzmitglied mit der Feststellung der Mitglieder, dass das Ersatzmitglied wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist;
+- 6. für ein Mitglied mit der Feststellung aller übrigen Mitglieder, dass das Mitglied Einladungen zu drei aufeinanderfolgenden Sitzungen ohne genügende Entschuldigung keine Folge geleistet hat;
+- 7. für ein Ersatzmitglied mit der Feststellung der Mitglieder, dass das Ersatzmitglied Einladungen zu drei aufeinanderfolgenden Sitzungen ohne genügende Entschuldigung keine Folge geleistet hat;
+- 8. für das richterliche Mitglied und das richterliche Ersatzmitglied wegen Ausscheidens aus dem Richterstand.
 (5) Die Mitglieder und die Ersatzmitglieder sind entsprechend Art. 20 Abs. 3 B-VG zur Verschwiegenheit verpflichtet.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40051731","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 83","id":"NOR40151283","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Beschlussfassung und Geschäftsordnung**
-§ 83. Entscheidungen der Schienen-Control Kommission werden mit Stimmenmehrheit gefasst; Stimmenthaltung ist unzulässig. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Die Schienen-Control Kommission hat sich eine Geschäftsordnung zu geben, in der einzelne ihrer Mitglieder mit der Führung der laufenden Geschäfte, unter Einschluss der Erlassung verfahrensrechtlicher Bescheide, betraut werden können. Die Mitglieder sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
+§ 83. (1) Das richterliche Mitglied, bei dessen Verhinderung das an seine Stelle tretende Ersatzmitglied, führt in der Schienen-Control Kommission den Vorsitz. Die Teilnahme von Ersatzmitgliedern an Sitzungen der Schienen-Control Kommission ist auch dann zulässig, wenn diese nicht an die Stelle eines Mitgliedes treten.
+(2) Entscheidungen der Schienen-Control Kommission werden mit Stimmenmehrheit gefasst; Stimmenthaltung ist unzulässig.
+(3) Die Schienen-Control Kommission hat sich eine Geschäftsordnung zu geben, in der einzelne ihrer Mitglieder mit der Führung der laufenden Geschäfte, unter Einschluss der Erlassung verfahrensrechtlicher Bescheide, betraut werden können.
+(4) Die Mitglieder und die für sie bestellten Ersatzmitglieder sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12159961","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 84","id":"NOR40151284","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
-**Verfahrensvorschrift, Instanzenzug**
-§ 84. Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, hat die Schienen-Control Kommission das AVG, insbesondere auch dessen Bestimmungen für das Verfahren vor den unabhängigen Verwaltungssenaten, anzuwenden. Entscheidungen der Schienen-Control Kommission unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Die Erhebung einer Beschwerde an den Verwaltungsgerichtshof ist zulässig.
+**Verfahrensvorschrift**
+§ 84. (1) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, hat die Schienen-Control Kommission das AVG anzuwenden.
+(2) Zuständig, über eine Beschwerde gegen einen Bescheid der Schienen-Control Kommission und wegen Verletzung ihrer Entscheidungspflicht zu erkennen, ist das Bundesverwaltungsgericht.
+(3) Beschwerden gegen Bescheide der Schienen-Control Kommission, die gemäß §§ 72, 73, 74 und, soweit ein Zusammenhang mit diesen Bestimmungen besteht, auch gemäß § 81 Abs. 2 erlassenen wurden, haben abweichend vom § 13 des Verwaltungsgerichtsverfahrensgesetzes (VwGVG), BGBl. I Nr. 33/2013, keine aufschiebende Wirkung. Das Bundesverwaltungsgericht kann jedoch die aufschiebende Wirkung der Beschwerde mit Beschluss zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Beschwerdeführer ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre und der Beschwerdeführer die Zuerkennung der aufschiebenden Wirkung der Beschwerde in der Beschwerde beantragt hat. Diesfalls hat die Schienen-Control Kommission dem Bundesverwaltungsgericht die Beschwerde unter Anschluss der Akten des Verfahrens unverzüglich vorzulegen. Das Bundesverwaltungsgericht hat über die beantragte Zuerkennung der aufschiebenden Wirkung der Beschwerde ohne weiteres Verfahren unverzüglich zu entscheiden und der Schienen-Control Kommission, wenn diese nicht von der Erlassung einer Beschwerdevorentscheidung absieht, die Akten des Verfahrens zurückzustellen.
+(4) Neue Tatsachen oder Beweise können in einer Beschwerde gegen einen Bescheid der Schienen-Control Kommission, der gemäß §§ 72, 73, 74 und, soweit ein Zusammenhang mit diesen Bestimmungen besteht, auch gemäß § 81 Abs. 2 erlassen wurde, nur insofern vorgebracht werden, als sie der Beschwerdeführer im Verwaltungsverfahren nicht vorbringen konnte.
+(5) § 34 Abs. 1 erster Satz VwGVG ist mit der Maßgabe anzuwenden, dass über Beschwerden gegen Bescheide der Schienen-Control Kommission, die gemäß §§ 72 und 73 und, soweit ein Zusammenhang mit diesen Bestimmungen besteht, auch gemäß § 81 Abs. 2 erlassen wurden, ohne unnötigen Aufschub, spätestens aber zwei Monate nach deren Einlangen zu entscheiden ist.
+(6) Das Bundesverwaltungsgericht entscheidet über Beschwerden in jenen Fällen, in denen die Schienen-Control Kommission belangte Behörde ist, durch Senate.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40051733","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 85","id":"NOR40151285","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Kosten und Entschädigung der Mitglieder**
-§ 85. Die Mitglieder der Schienen-Control Kommission haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld. Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf den Umfang der von der Schienen-Control Kommission zu besorgenden Aufgaben durch Verordnung pauschalierte Beträge für das Sitzungsgeld der Mitglieder festlegen.
+§ 85. Die Mitglieder der Schienen-Control Kommission haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld. Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf den Umfang der von der Schienen-Control Kommission zu besorgenden Aufgaben durch Verordnung pauschalierte Beträge für das Sitzungsgeld festlegen.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40134574","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
@@ -2085,10 +2097,10 @@ in dem Umfang, als sich diese Teilsysteme auf Eisenbahnanlagen und eisenbahnsich
 (2) Das Einstellungsregister dient der Erfassung von Schienenfahrzeugen. Soweit es gemäß der Entscheidung 2007/756/EG geboten ist, sind von der Erfassung im Einstellungsregister solche Schienenfahrzeuge ausgenommen, die schon in einem nationalen Einstellungsregister eines anderen Mitgliedstaates der Europäischen Union oder einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum eingetragen sind.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40134602","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+<!-- {"label":"§ 114","id":"NOR40151287","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Eintragungsverfahren**
-§ 114. (1) Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat zur Entscheidung über Anträge auf Eintragung von Schienenfahrzeugen in das Einstellungsregister, auf Änderung bereits erfolgter Eintragungen in das Einstellungsregister oder auf Rücknahme einer bereits erfolgten Eintragung im Einstellungsregister das AVG anzuwenden. Gegen erlassene Bescheide der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH ist die Berufung zulässig. Berufungsbehörde ist der Bundesminister für Verkehr, Innovation und Technologie. Ist die Berufung gänzlich oder teilweise berechtigt, hat die Entscheidung über die Berufung abweichend von § 66 Abs. 4 AVG darin zu bestehen, dass die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH verpflichtet wird, der Berufung im Umfange ihrer Berechtigung zu entsprechen.
+§ 114. (1) Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat zur Entscheidung über Anträge auf Eintragung von Schienenfahrzeugen in das Einstellungsregister, auf Änderung bereits erfolgter Eintragungen in das Einstellungsregister oder auf Rücknahme einer bereits erfolgten Eintragung im Einstellungsregister das AVG anzuwenden. Ist eine Beschwerde gegen einen von der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH erlassenen Bescheid gänzlich oder teilweise berechtigt, hat das Erkenntnis des Bundesverwaltungsgerichtes über die Beschwerde darin zu bestehen, dass die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH verpflichtet wird, der Beschwerde im Umfange ihrer Berechtigung zu entsprechen.
 (2) Der Halter eines Schienenfahrzeuges, das im Einstellungsregister erfasst sein muss, hat dessen Eintragung im Einstellungsregister, die Eintragung von Änderung von Daten, die in dem für das Schienenfahrzeug im Einstellungsregister angelegten Datensatz aufscheinen, oder die Rücknahme einer bereits erfolgten Eintragung aus dem Einstellungsregister zu beantragen. Der Antrag hat dem in der Entscheidung 2007/756/EG vorgegebenen Formblatt zu entsprechen und alle im Formblatt abgefragten Angaben zu enthalten. Dem Antrag ist stattzugeben, wenn die Richtigkeit der in ihm enthaltenen Angaben ermittelt worden ist. Der Antrag gilt mit der Durchführung der Eintragung, der Durchführung der Änderung der Eintragung oder der Rücknahme einer Eintragung als erledigt. Dem Antragsteller ist diesfalls ein schriftlicher Registerauszug zuzustellen. Im Falle der Zuteilung einer europäischen Fahrzeugnummer hat diese aus dem Registerauszug ersichtlich zu sein.
 
 ## § 115
@@ -2225,13 +2237,13 @@ Auskunft über die im Einstellungsregister enthaltenen Daten und Angaben erteilt
 - 5. allgemeine Fachkenntnisse über das selbständige Führen und Bedienen von Triebfahrzeugen.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40117207","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 130","id":"NOR40151290","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Zuständigkeit**
 § 130. (1) Zuständig für die Ausstellung einer Fahrerlaubnis, für die Aktualisierung von Einzelangaben einer Fahrerlaubnis, für die Erneuerung einer Fahrerlaubnis oder für die Ausstellung eines Duplikates der Fahrerlaubnis sowie für die Entziehung einer Fahrerlaubnis und die Aussetzung einer Fahrerlaubnis ist die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH. Diese hat im Verwaltungsverfahren das AVG anzuwenden.
 (2) Sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, kann der Bundesminister für Verkehr, Innovation und Technologie, abweichend von der Zuständigkeitsregelung gemäß Abs. 1, zeitlich befristet und widerrufbar, einem dazu geeigneten Eisenbahnunternehmen auf dessen Anregung für seine Eisenbahnbediensteten mit Bescheid die Zuständigkeit für die Ausstellung einer Fahrerlaubnis, für die Aktualisierung von Einzelangaben einer Fahrerlaubnis, für die Erneuerung einer Fahrerlaubnis und für die Ausstellung eines Duplikates einer Fahrerlaubnis übertragen. Das Eisenbahnunternehmen hat im Verwaltungsverfahren das AVG anzuwenden. Der Bundesminister für Verkehr, Innovation und Technologie hat in regelmäßigen Abständen zu überprüfen, ob die für die Zuständigkeitsübertragung erforderlichen Voraussetzungen, insbesondere die Eignung des mit der übertragenen Zuständigkeit betrauten Eisenbahnunternehmens, noch gegeben sind. Weiters kann er vom Eisenbahnunternehmen die Vorlage von Unterlagen, die die ordnungsgemäße Ausübung der übertragenen Zuständigkeit dokumentieren, verlangen. Einem solchen Verlangen hat das Eisenbahnunternehmen unverzüglich zu entsprechen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie kann der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH und Eisenbahnunternehmen Weisungen zur Ausübung ihrer Zuständigkeiten (Abs. 1 und 2) erteilen.
-(4) Gegen gemäß Abs. 1 erlassene Bescheide der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH und gegen gemäß Abs. 2 erlassene Bescheide des Eisenbahnunternehmens ist die Berufung zulässig. Berufungsbehörde ist der Bundesminister für Verkehr, Innovation und Technologie. In den Angelegenheiten gemäß Abs. 1 und 2 ist der Bundesminister für Verkehr, Innovation und Technologie sachlich in Betracht kommende Oberbehörde im Sinne der §§ 5, 68 und 73 AVG.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie kann der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH und Eisenbahnunternehmen Weisungen zur Ausübung ihrer Zuständigkeiten (Abs. 1 und 2) erteilen. In den Angelegenheiten gemäß Abs. 1 und 2 ist der Bundesminister für Verkehr, Innovation und Technologie sachlich in Betracht kommende Oberbehörde im Sinne der §§ 5 und 68 AVG.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 96/2013)
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR40117208","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
@@ -2710,6 +2722,13 @@ ist eine Ermittlung dahingehend, ob die im § 129 angeführten Voraussetzungen v
 (6) Für Bedienstete von Eisenbahnunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder mit Sitz in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, die über ein Prüfzeugnis oder Ergänzungszeugnis gemäß der Triebfahrzeugführer-Verordnung, BGBl. II Nr. 64/1999, verfügen, gelten die schienenbahnbezogenen Kenntnisse für die in diesen Zeugnissen ausgewiesenen österreichischen Eisenbahnen, die zum transeuropäischen Hochgeschwindigkeitsbahnsystem oder zum transeuropäischen konventionellen Eisenbahnsystem gehören, als gegeben.
 (7) Gemäß der Triebfahrzeugführer-Verordnung, BGBl. II Nr. 64/1999, bestellte Prüfungskommissäre, die zur Prüfung der fachlichen Kenntnisse von Triebfahrzeugführern für eine Befugnis zur selbständigen Führung und Bedienung von Triebfahrzeugen auf Eisenbahnen bestellt sind, die zum transeuropäischen Hochgeschwindigkeitsbahnsystem oder zum transeuropäischen konventionellen Eisenbahnsystem gehören, gelten im Umfang und bis zum Ablauf ihrer Bestellung als gemäß § 148 bestellte sachverständige Prüfer. Personen und Stellen, die als Ärzte oder Psychologen mit der Begutachtung des Vorhandenseins der physischen bzw. psychischen Eignung von Personen als Triebfahrzeugführer im Sinne der Triebfahrzeugführer-Verordnung, BGBl. II Nr. 64/1999, betraut wurden und wiederholt tätig waren, dürfen auch mit Begutachtungen gemäß § 150 Abs. 3 betraut werden.
 (Anm.: Abs. 8 und 9 aufgehoben durch BGBl. I Nr. 96/2013)
+
+## § 176a
+<!-- {"label":"§ 176a","id":"NOR40151298","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 96/2013**
+§ 176a. (1) Die gemäß § 82 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 bestellten Mitglieder und Ersatzmitglieder der Schienen-Control Kommission gelten bis zum Ablauf ihrer Bestellung als gemäß § 82 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 bestellte Mitglieder und Ersatzmitglieder der neu eingerichteten Schienen-Control Kommission.
+(2) Bis zur Neuerlassung einer Verordnung ist die Verordnung der Bundesministerin für Verkehr, Innovation und Technologie über die Sitzungsgelder der Schienen-Control Kommission, BGBl. II Nr. 108/2012, für die Teilnahme von Mitgliedern an Sitzungen der neu eingerichteten Schienen-Control Kommission anzuwenden.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR40117193","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
