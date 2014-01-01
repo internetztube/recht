@@ -36,7 +36,7 @@ language_status: "official"
 (3) Die Entscheidung über die Vergabe eines einzigen Vertrages darf nicht mit der Zielsetzung erfolgen, die Anwendung des BVergG 2006 oder dieses Bundesgesetzes zu umgehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40150663","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40150666","since":"2014-01-01","amended_by":"BGBl. I Nr. 128/2013"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Geltungsbereich dieses Bundesgesetzes sind folgende Begriffsbestimmungen maßgebend:
@@ -1667,37 +1667,37 @@ Die in den Z 4 bis 6 vorgesehenen Angaben können abweichend davon auch in einer
 (6) Für den Widerruf eines wettbewerblichen Dialogs gilt § 114 sinngemäß.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40136487","since":"2012-04-01"} -->
+<!-- {"label":"§ 135","id":"NOR40150667","since":"2014-01-01","amended_by":"BGBl. I Nr. 128/2013"} -->
 
 **3. Teil**
-**Rechtsschutz vor dem Bundesvergabeamt**
+**Rechtsschutz vor dem Bundesverwaltungsgericht**
 **Allgemeines**
 § 135. Der 4. Teil des BVergG 2006 gilt auch für Rechtsschutzverfahren gemäß diesem Bundesgesetz. Verweisungen im 4. Teil des BVergG 2006 auf das BVergG 2006 gelten als Verweisungen auf dieses Bundesgesetz bzw. als Verweisungen auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40136488","since":"2012-04-01"} -->
+<!-- {"label":"§ 136","id":"NOR40150668","since":"2014-01-01","amended_by":"BGBl. I Nr. 128/2013"} -->
 
 **Zusätzliche organisationsrechtliche Vorschriften**
-§ 136. (1) Ein Mitglied des Bundesvergabeamtes hat sich der Ausübung seines Amtes zu enthalten und seine Vertretung zu veranlassen, falls in einem Verfahren vor dem Bundesvergabeamt klassifizierte Informationen betroffen sind und das Mitglied nicht die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
-(2) In der Geschäftsordnung des Bundesvergabeamtes gemäß § 308 BVergG 2006 sind Bestimmungen über den Umgang mit und den Schutz von klassifizierten Dokumenten und Informationen im Zusammenhang mit den Verfahren vor dem Bundesvergabeamt zu treffen. In der Geschäftsordnung sind erforderlichenfalls Bestimmungen über den Verhandlungsort, die Einberufung und die Durchführung von Verhandlungen, die klassifizierte Informationen zum Gegenstand haben oder haben können, zu treffen.
-(3) Bei der Aufbereitung der Entscheidungen gemäß § 310 BVergG 2006 ist der Schutz klassifizierter Informationen zu gewährleisten.
-(4) Das Bundesvergabeamt hat dafür Sorge zu tragen, dass für die Behandlung von Rechtsschutzverfahren gemäß diesem Bundesgesetz eine entsprechende Anzahl an Mitgliedern zur Verfügung steht, die die vorgeschriebene bzw. erforderliche Sicherheitsstufe für den Umgang mit klassifizierten Informationen aufweist. Verfügt das Bundesvergabeamt nicht über die entsprechende Anzahl an Mitgliedern gemäß Satz 1, so ist eine Sicherheitsüberprüfung bzw. Verlässlichkeitsprüfung gemäß den §§ 55 bis 55b SPG bzw. 23 und 24 MBG hinsichtlich jener Mitglieder durchzuführen, die gemäß der Geschäftsverteilung für die Durchführung von Rechtsschutzverfahren gemäß diesem Bundesgesetz zuständig sind. Diese Mitglieder haben eine Sicherheits- bzw. Verlässlichkeitserklärung gemäß den §§ 55b Abs. 1 SPG bzw. 24 Abs. 1 MBG abzugeben. Die gemäß den §§ 55b Abs. 1 SPG bzw. 24 Abs. 1 MBG erforderlichen Zustimmungen der Betroffenen zur Sicherheitsüberprüfung bzw. Verlässlichkeitsprüfung gilt als erteilt.
-(5) Bei der Bestellung der Mitglieder des Bundesvergabeamtes ist darauf Bedacht zu nehmen, dass eine ausreichende Anzahl von Personen deren Sicherheitsüberprüfung bzw. Verlässlichkeitsprüfung mit positivem Ergebnis abgeschlossen wurde, zur Verfügung steht.
-(6) Das Bundesvergabeamt ist, sofern dies zum Schutz klassifizierter Informationen erforderlich, wirtschaftlich geboten und für die in Anspruch genommene Dienststelle zumutbar ist, berechtigt, für die Behandlung von Rechtsschutzverfahren gemäß diesem Bundesgesetz Infrastruktureinrichtungen von Dienststellen des Bundes im dafür erforderlichen Umfang zu nutzen.
+§ 136. (1) Ein fachkundiger Laienrichter hat sich der Ausübung seines Amtes zu enthalten und seine Vertretung zu veranlassen, falls in einem Verfahren vor dem Bundesverwaltungsgericht klassifizierte Informationen betroffen sind und der fachkundige Laienrichter nicht die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
+(2) In der Geschäftsordnung des Bundesverwaltungsgerichtes gemäß § 19 des Bundesverwaltungsgerichtsgesetzes – BVwGG, BGBl. I Nr. 10/2013, sind Bestimmungen über den Umgang mit und den Schutz von klassifizierten Dokumenten und Informationen im Zusammenhang mit den Verfahren vor dem Bundesverwaltungsgericht zu treffen. In der Geschäftsordnung sind erforderlichenfalls Bestimmungen über den Verhandlungsort, die Einberufung und die Durchführung von Verhandlungen, die klassifizierte Informationen zum Gegenstand haben oder haben können, zu treffen.
+(3) Bei der Veröffentlichung von Erkenntnissen und Beschlüssen gemäß § 20 BVwGG ist der Schutz klassifizierter Informationen zu gewährleisten.
+(4) Bei der Bestellung der fachkundigen Laienrichter ist darauf Bedacht zu nehmen, dass für die Behandlung von Rechtsschutzverfahren gemäß diesem Bundesgesetz eine ausreichende Anzahl von Personen deren Sicherheitsüberprüfung bzw. Verlässlichkeitsprüfung mit positivem Ergebnis abgeschlossen wurde zur Verfügung steht.
+(5) Das Bundesverwaltungsgericht hat dafür Sorge zu tragen, dass bei der Behandlung von Rechtsschutzverfahren gemäß diesem Bundesgesetz die fachkundigen Laienrichter die vorgeschriebene bzw. erforderliche Sicherheitsstufe für den Umgang mit klassifizierten Informationen aufweisen.
+(6) Das Bundesverwaltungsgericht ist, sofern dies zum Schutz klassifizierter Informationen erforderlich, wirtschaftlich geboten und für die in Anspruch genommene Dienststelle zumutbar ist, berechtigt, für die Behandlung von Rechtsschutzverfahren gemäß diesem Bundesgesetz Infrastruktureinrichtungen von Dienststellen des Bundes im dafür erforderlichen Umfang zu nutzen.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40136489","since":"2012-04-01"} -->
+<!-- {"label":"§ 137","id":"NOR40150669","since":"2014-01-01","amended_by":"BGBl. I Nr. 128/2013"} -->
 
 **Zusätzliche verfahrensrechtliche Vorschriften**
-§ 137. (1) Die Öffentlichkeit ist von der mündlichen Verhandlung gemäß § 316 BVergG 2006 auszuschließen, soweit dies zur Wahrung der nationalen Sicherheit oder dem Schutz klassifizierter Informationen geboten ist. Beteiligte, Parteien oder deren Vertreter sind von der mündlichen Verhandlung gemäß § 316 BVergG 2006 insoweit auszuschließen, als in einem Verfahren vor dem Bundesvergabeamt klassifizierte Informationen betroffen sind und der Beteiligte, die Partei oder deren Vertreter nicht die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
-(2) Der Ausschluss der Öffentlichkeit und von Beteiligten, Parteien oder deren Vertreter erfolgt durch Verfahrensanordnung entweder von Amts wegen oder auf Antrag einer Partei oder eines Zeugen.
-(3) Unmittelbar nach der Verkündung des Beschlusses über den Ausschluss der Öffentlichkeit und von Beteiligten, Parteien oder deren Vertreter haben sich alle Zuhörer bzw. die betroffenen Personen zu entfernen. Nicht ausgeschlossene Parteien können jedoch verlangen, dass einer Person ihres Vertrauens, die die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist, die Teilnahme an der Verhandlung gestattet wird.
+§ 137. (1) Die Öffentlichkeit ist von der mündlichen Verhandlung auszuschließen, soweit dies zur Wahrung der nationalen Sicherheit oder dem Schutz klassifizierter Informationen geboten ist. Beteiligte, Parteien oder deren Vertreter sind von der mündlichen Verhandlung insoweit auszuschließen, als in einem Verfahren vor dem Bundesverwaltungsgericht klassifizierte Informationen betroffen sind und der Beteiligte, die Partei oder deren Vertreter nicht die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
+(2) Der Ausschluss der Öffentlichkeit und von Beteiligten, Parteien oder deren Vertreter erfolgt durch verfahrensleitenden Beschluss entweder von Amts wegen oder auf Antrag einer Partei oder eines Zeugen.
+(3) Unmittelbar nach der Verkündung des Beschlusses über den Ausschluss der Öffentlichkeit und von Beteiligten, Parteien oder deren Vertreter haben sich alle Zuhörer bzw. die betroffenen Personen zu entfernen. Ausgeschlossene Parteien können jedoch verlangen, dass einer Person ihres Vertrauens, die die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist, die Teilnahme an der Verhandlung gestattet wird.
 (4) Wenn die Öffentlichkeit von einer Verhandlung ausgeschlossen wurde, ist es soweit untersagt, daraus Umstände weiterzuverbreiten, als dies aus den in Abs. 1 angeführten Gründen geboten ist.
-(5) Falls in einem Verfahren vor dem Bundesvergabeamt klassifizierte Informationen betroffen sind, hat ein Antrag gemäß den §§ 322, 328 und 332 jedenfalls auch Angaben darüber zu enthalten, welcher Vertreter des Antragstellers einer Sicherheitsüberprüfung bzw. Verlässlichkeitsprüfung gemäß den §§ 55 bis 55b SPG bzw. 23 und 24 MBG oder einer gleichwertigen Sicherheitsüberprüfung eines anderen Mitgliedstaates unterzogen worden ist und daher die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
-(6) Falls in einem Verfahren vor dem Bundesvergabeamt klassifizierte Informationen betroffen sind, hat der Auftraggeber unverzüglich einen Vertreter bekannt zu geben, der einer Sicherheitsüberprüfung bzw. Verlässlichkeitsprüfung gemäß den §§ 55 bis 55b SPG bzw. 23 und 24 MBG unterzogen worden ist und daher die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
+(5) Falls in einem Verfahren vor dem Bundesverwaltungsgericht klassifizierte Informationen betroffen sind, hat ein Antrag gemäß den §§ 322, 328 und 332 BVergG 2006 jedenfalls auch Angaben darüber zu enthalten, welcher Vertreter des Antragstellers einer Sicherheitsüberprüfung bzw. Verlässlichkeitsprüfung gemäß den §§ 55 bis 55b SPG bzw. 23 und 24 MBG oder einer gleichwertigen Sicherheitsüberprüfung eines anderen Mitgliedstaates unterzogen worden ist und daher die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
+(6) Falls in einem Verfahren vor dem Bundesverwaltungsgericht klassifizierte Informationen betroffen sind, hat der Auftraggeber unverzüglich einen Vertreter bekannt zu geben, der einer Sicherheitsüberprüfung bzw. Verlässlichkeitsprüfung gemäß den §§ 55 bis 55b SPG bzw. 23 und 24 MBG unterzogen worden ist und daher die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
 (7) Über Anträge auf Erlassung einstweiliger Verfügungen im Anwendungsbereich dieses Bundesgesetzes ist unverzüglich, längstens jedoch binnen zehn Werktagen nach Einlangen des Antrages zu entscheiden. Musste der Antrag zur Verbesserung zurückgestellt werden, ist über ihn längstens binnen vierzehn Werktagen zu entscheiden.
-(8) Als zwingende Gründe eines Allgemeininteresses gemäß § 334 Abs. 2 BVergG 2006 gelten im Anwendungsbereich dieses Bundesgesetzes insbesondere zwingende Gründe im Zusammenhang mit Verteidigungs- und/oder Sicherheitsinteressen. Das Bundesvergabeamt hat überdies von einer Nichtigerklärung des Vertrages oder einer Aufhebung des Vertrages gemäß § 334 Abs. 4 oder 5 BVergG 2006 abzusehen, wenn der Auftraggeber dies beantragt hat und die Folgen der Nichtigkeit oder Aufhebung die Existenz eines umfassenderen Verteidigungs- oder Sicherheitsprogrammes, das für die Sicherheitsinteressen eines Mitgliedstaates der Europäischen Union von grundlegender Bedeutung ist, erheblich gefährden würde.
-(9) Für Anträge in Rechtsschutzverfahren gemäß diesem Bundesgesetz und die diesbezüglichen Verfahren vor dem Bundesvergabeamt fallen keine Gebühren nach dem Gebührengesetz an.
+(8) Als zwingende Gründe eines Allgemeininteresses gemäß § 334 Abs. 2 BVergG 2006 gelten im Anwendungsbereich dieses Bundesgesetzes insbesondere zwingende Gründe im Zusammenhang mit Verteidigungs- und/oder Sicherheitsinteressen. Das Bundesverwaltungsgericht hat überdies von einer Nichtigerklärung des Vertrages oder einer Aufhebung des Vertrages gemäß § 334 Abs. 4 oder 5 BVergG 2006 abzusehen, wenn der Auftraggeber dies beantragt hat und die Folgen der Nichtigkeit oder Aufhebung die Existenz eines umfassenderen Verteidigungs- oder Sicherheitsprogrammes, das für die Sicherheitsinteressen eines Mitgliedstaates der Europäischen Union von grundlegender Bedeutung ist, erheblich gefährden würde.
+(9) Für Anträge in Rechtsschutzverfahren gemäß diesem Bundesgesetz und die diesbezüglichen Verfahren vor dem Bundesverwaltungsgericht fallen keine Gebühren nach dem Gebührengesetz an.
 
 ## § 138
 <!-- {"label":"§ 138","id":"NOR40136490","since":"2012-04-01"} -->
@@ -1739,7 +1739,7 @@ Die in den Z 4 bis 6 vorgesehenen Angaben können abweichend davon auch in einer
 § 141. Im Übrigen bleiben die nach anderen Rechtsvorschriften bestehenden Ersatzansprüche, Unterlassungsansprüche, Solidarhaftungen sowie Rücktritts- und andere Gestaltungsrechte unberührt.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40136494","since":"2012-04-01"} -->
+<!-- {"label":"§ 142","id":"NOR40150670","since":"2014-01-01","amended_by":"BGBl. I Nr. 128/2013"} -->
 
 **Zuständigkeit und Verfahren**
 § 142. (1) Zur Entscheidung über Ansprüche gemäß den §§ 139 und 140 ist ohne Rücksicht auf den Streitwert in erster Instanz der mit der Ausübung der allgemeinen Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Gerichtshof ausschließlich zuständig, in dessen Sprengel der Auftraggeber seinen Sitz hat. Fehlt im Inland ein solcher Gerichtsstand, so ist das Landesgericht für Zivilrechtssachen Wien zuständig.
@@ -1749,15 +1749,15 @@ Die in den Z 4 bis 6 vorgesehenen Angaben können abweichend davon auch in einer
 - 3. die Erklärung des Widerrufs eines Vergabeverfahrens wegen eines Verstoßes gegen dieses Bundesgesetz oder die hierzu ergangenen Verordnungen oder wegen eines Verstoßes gegen unmittelbar anwendbares Unionsrecht rechtswidrig war, oder
 - 4. eine Zuschlagserteilung, die ohne Verfahrensbeteiligung weiterer Unternehmer direkt an einen Unternehmer erfolgte, auf Grund der Bestimmungen dieses Bundesgesetzes offenkundig unzulässig war, oder
 - 5. der Auftraggeber nach erheblicher Überschreitung der Zuschlagsfrist und entgegen dem Ersuchen des Bieters um Fortführung des Verfahrens das Verfahren weder durch eine Widerrufserklärung oder Zuschlagserteilung beendet noch das Verfahren in angemessener Weise fortgeführt hat.
-Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprüche aus unlauterem Wettbewerb. Unbeschadet des Abs. 4 sind das Gericht und die Parteien des Verfahrens vor dem Bundesvergabeamt an eine solche Feststellung gebunden.
+Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprüche aus unlauterem Wettbewerb. Unbeschadet des Abs. 4 sind das ordentliche Gericht und die Parteien des Verfahrens vor einer Vergabekontrollbehörde an eine solche Feststellung gebunden.
 (3) Abweichend von Abs. 2 ist eine Schadenersatzklage zulässig, wenn die Erklärung des Widerrufs eines Vergabeverfahrens zulässig war, aber vom Auftraggeber durch einen hinreichend qualifizierten Verstoß gegen andere Bestimmungen dieses Bundesgesetz, die hierzu ergangenen Verordnungen oder gegen unmittelbar anwendbares Unionsrecht verursacht wurde.
-(4) Ist die Entscheidung des Rechtsstreites von der Frage der Rechtswidrigkeit eines Bescheides einer Vergabekontrollbehörde abhängig und hält das Gericht den Bescheid für rechtswidrig, so hat es das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof mit Beschwerde gemäß Art. 131 Abs. 2 BVG die Feststellung der Rechtswidrigkeit des Bescheides zu begehren. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
+(4) Ist die Entscheidung des Rechtsstreites von der Frage der Rechtswidrigkeit einer Entscheidung einer Vergabekontrollbehörde abhängig und hält das ordentliche Gericht die Entscheidung für rechtswidrig, so hat es das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof mit Antrag gemäß Art. 133 Abs. 2 BVG die Feststellung der Rechtswidrigkeit der Entscheidung zu begehren. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das ordentliche Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40136495","since":"2012-04-01"} -->
+<!-- {"label":"§ 143","id":"NOR40150671","since":"2014-01-01"} -->
 
 **Wirkung eines aufhebenden Erkenntnisses auf den abgeschlossenen Vertrag**
-§ 143. Wird ein Bescheid einer Vergabekontrollbehörde vom Verfassungs- oder Verwaltungsgerichtshof aufgehoben und wurde vor der Entscheidung des Verfassungs- oder des Verwaltungsgerichtshofes der Zuschlag erteilt, so haben sowohl das aufhebende Erkenntnis als auch die gegebenenfalls nachfolgende Feststellung der Vergabekontrollbehörde, dass die angefochtene Entscheidung des Auftraggebers rechtswidrig war, keine Auswirkungen auf den abgeschlossenen Vertrag.
+§ 143. Wird eine Entscheidung einer Vergabekontrollbehörde vom Verfassungs- oder Verwaltungsgerichtshof aufgehoben und wurde vor der Entscheidung des Verfassungs- oder des Verwaltungsgerichtshofes der Zuschlag erteilt, so haben sowohl das aufhebende Erkenntnis als auch die gegebenenfalls nachfolgende Feststellung der Vergabekontrollbehörde, dass die angefochtene Entscheidung des Auftraggebers rechtswidrig war, keine Auswirkungen auf den abgeschlossenen Vertrag.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40150672","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
