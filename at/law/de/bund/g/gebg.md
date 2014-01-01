@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40161372","since":"2013-08-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40161373","since":"2014-01-01","amended_by":"BGBl. I Nr. 13/2014"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -681,7 +681,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (Anm.: Abs. 3 aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40130703","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 35","id":"NOR40168214","since":"2014-01-01","amended_by":"BGBl. I Nr. 17/2015"} -->
 
 § 35. (1) Stempel- und Rechtsgebührenbefreiungen, die in österreichischen Gesetzen vorgesehen waren, die vor dem 13. März 1938 erlassen wurden, finden, sofern diese Gesetze in Kraft stehen oder wieder in Kraft gesetzt werden, sinngemäß Anwendung.
 (2) Bis zur Neuregelung der Arbeitsvermittlung sind alle Rechtsgeschäfte, Schriften und Amtshandlungen, die mittelbar oder unmittelbar zur Begründung und Abwicklung der Rechtsverhältnisse zwischen den Behörden der Arbeitsvermittlung einerseits und den Arbeit(Dienst)gebern und Versicherten anderseits erforderlich sind, von den Stempel- und Rechtsgebühren befreit.
@@ -694,8 +694,8 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 - 3. Die Gebührenbefreiungen der Z 1 und 2 stehen nur zu, wenn
   - a) im Falle der Z 1 der Antrag auf Ausstellung der Schrift innerhalb eines Jahres ab Schadenseintritt bei der die Schrift ausstellenden Stelle einlangt und dieser ein entsprechender Nachweis des Schadens vorgelegt wird,
   - b) im Falle der Z 2 die Rechtsgeschäfte innerhalb von zwei Jahren ab Schadenseintritt abgeschlossen werden und der Eintritt sowie die Höhe des Schadens bei Selbstberechnung dem gemäß § 3 Abs. 4 und 4a zur Selbstberechnung Befugten, bei Selbstberechnung gemäß § 33 TP 5 Abs. 5 Z 1 und 5 dem zur Selbstberechnung Verpflichteten und im Übrigen dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel nachgewiesen wird.
-- 4. Auf den Schriften und Urkunden über Rechtsgeschäfte, die nach Z 1 bis 3 befreit sind, ist der Vermerk “Gebührenfrei gemäß § 35 Abs. 5 GebG 1957” anzubringen. Ist die Anbringung des Vermerkes nicht möglich, hat die die Schrift ausstellende Stelle die Gebührenfreiheit im bezughabenden Verwaltungsakt festzuhalten.
-(6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 sowie auf Reisedokumente gemäß § 14 Tarifpost 9 Abs. 1 Z 4 und 4a nicht anzuwenden.Den Gemeinden (ohne Wien) steht je gebührenfrei ausgestelltem Reisedokument ein Betrag in Höhe der von der Österreichischen Staatsdruckerei GmbH in Rechnung gestellten Produktionskosten zu.
+- 4. Auf den Schriften und Urkunden über Rechtsgeschäfte, die nach Z 1 bis 3 befreit sind, ist der Vermerk „Gebührenfrei gemäß § 35 Abs. 5 GebG 1957“ anzubringen. Ist die Anbringung des Vermerkes nicht möglich, hat die die Schrift ausstellende Stelle die Gebührenfreiheit im bezughabenden Verwaltungsakt festzuhalten.
+(6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 sowie auf Reisedokumente gemäß § 14 Tarifpost 9 Abs. 1 Z 4 und 4a nicht anzuwenden. Den Städten mit eigenem Statut (einschließlich Wien) sowie den Gemeinden Leoben und Schwechat steht für die Ausstellung von gebührenfreien Reisedokumenten und Aufenthaltstiteln ein Pauschalbetrag zu, der für die Städte mit eigenem Statut 0,12 Euro jährlich je Einwohner und für die Gemeinden Leoben und Schwechat 0,20 Euro jährlich je Einwohner (§ 9 Abs. 9 des Finanzausgleichsgesetzes 2008, BGBl. I Nr. 103/2007, in der jeweils geltenden Fassung) beträgt.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40149191","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
