@@ -86,10 +86,10 @@ insoweit sie im Rahmen dieser Tätigkeit mit pyrotechnischen Gegenständen oder 
 - 17. Sonstige pyrotechnische Gegenstände sind alle pyrotechnischen Gegenstände, die keine Feuerwerkskörper und keine pyrotechnischen Gegenstände für Bühne und Theater sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40139205","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40154752","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **2. Abschnitt**
-**Zuständigkeit und Instanzenzug**
+**Zuständigkeit und Beschwerden**
 **Zuständigkeit**
 § 5. (1) Behörde im Sinne dieses Bundesgesetzes ist die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion.
 (2) Die örtliche Zuständigkeit richtet sich
@@ -100,13 +100,10 @@ insoweit sie im Rahmen dieser Tätigkeit mit pyrotechnischen Gegenständen oder 
 - 3. sonst nach dem Anlass des behördlichen Einschreitens.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40139206","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40154753","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-**Instanzenzug**
-§ 6. (1) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörden und Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, entscheidet
-- 1. die Landespolizeidirektion,
-- 2. in Verwaltungsstrafverfahren der Unabhängige Verwaltungssenat.
-(2) Gegen Entscheidungen der Landespolizeidirektion gemäß Abs. 1 Z 1 ist keine Berufung zulässig.
+**Beschwerden**
+§ 6. Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40113762","since":"2010-01-04"} -->
@@ -136,10 +133,10 @@ Kommt der Betroffene diesen Verpflichtungen nicht nach, ist die Behörde ermäch
 zu durchsuchen, wenn aufgrund eines konkreten Hinweises oder sonstiger bestimmter Tatsachen der dringende Verdacht besteht, dass diesem Bundesgesetz, darauf beruhenden Verordnungen oder Bescheiden zuwidergehandelt wird. Bei Durchsuchungen nach Z 1 haben sich die Organe des öffentlichen Sicherheitsdienstes auf eine Durchsuchung der Kleidung und mitgeführten Behältnisse sowie eine Besichtigung des Körpers zu beschränken. § 50 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, gilt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40113765","since":"2010-01-04"} -->
+<!-- {"label":"§ 10","id":"NOR40154754","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Übermittlung personenbezogener Daten**
-§ 10. (1) Die Behörden sind ermächtigt, über Anfrage im Einzelfall von ihnen in Vollziehung dieses Bundesgesetzes verarbeitete Daten an Gerichte, Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an Sicherheitsbehörden in Angelegenheiten der Sicherheitsverwaltung zu übermitteln, soweit sie diese Daten zur Erfüllung ihrer gesetzmäßigen Aufgaben benötigen. Sonstige Übermittlungen sind nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
+§ 10. (1) Die Behörden sind ermächtigt, über Anfrage im Einzelfall von ihnen in Vollziehung dieses Bundesgesetzes verarbeitete Daten an ordentliche Gerichte, Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an Sicherheitsbehörden in Angelegenheiten der Sicherheitsverwaltung zu übermitteln, soweit sie diese Daten zur Erfüllung ihrer gesetzmäßigen Aufgaben benötigen. Sonstige Übermittlungen sind nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
 (2) Die zur Vollziehung des § 40 berufenen Behörden sind ermächtigt, Namen, Geburtsdatum und Wohnanschrift einer Person,
 - 1. die wegen einer in Zusammenhang mit einer Fußballsportveranstaltung erfolgten Übertretung einer pyrotechnikrechtlichen Bestimmung rechtskräftig bestraft wurde und
 - 2. von der aufgrund bestimmter Tatsachen anzunehmen ist, dass sie weitere derartige Übertretungen in Zusammenhang mit Fußballsportveranstaltungen begehen wird,
@@ -204,7 +201,7 @@ Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datens
 - 3. Kategorien F3, F4, T1, T2, P1, P2 und S2: 18 Jahre.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40113771","since":"2010-01-04"} -->
+<!-- {"label":"§ 16","id":"NOR40154755","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Verlässlichkeit**
 § 16. (1) Ein Mensch ist verlässlich, wenn keine Tatsachen die Annahme rechtfertigen, dass er
@@ -222,7 +219,7 @@ Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datens
 - 4. einer nach dem Verbotsgesetz strafbaren Handlung oder
 - 5. einer durch vorsätzlichen oder grob fahrlässigen Gebrauch von pyrotechnischen Gegenständen oder Sätzen erfolgten Verletzung oder Gefährdung von Menschen oder
 - 6. einer in Z 1 genannten strafbaren Handlung, sofern er bereits zweimal wegen einer solchen verurteilt wurde, unabhängig von der Höhe der jeweils verhängten Freiheits- oder Geldstrafe.
-(4) Eine gemäß Abs. 3 maßgebliche Verurteilung liegt nicht vor, wenn sie bereits getilgt ist. Trotz einer nicht getilgten Verurteilung im Sinne des Abs. 3 kann ein Mensch verlässlich sein, wenn das Gericht nach § 12 des Jugendgerichtsgesetzes 1988 (JGG), BGBl. Nr. 599, vom Ausspruch der Strafe abgesehen hat; gleiches gilt, wenn das Gericht sich gemäß § 13 JGG den Ausspruch der Strafe vorbehalten hat oder die Strafe, außer bei Freiheitsstrafen von mehr als sechs Monaten, ganz oder teilweise bedingt nachgesehen hat, sofern kein nachträglicher Strafausspruch oder kein Widerruf der bedingten Strafnachsicht erfolgte.
+(4) Eine gemäß Abs. 3 maßgebliche Verurteilung liegt nicht vor, wenn sie bereits getilgt ist. Trotz einer nicht getilgten Verurteilung im Sinne des Abs. 3 kann ein Mensch verlässlich sein, wenn das ordentliche Gericht nach § 12 des Jugendgerichtsgesetzes 1988 (JGG), BGBl. Nr. 599, vom Ausspruch der Strafe abgesehen hat; gleiches gilt, wenn das ordentliche Gericht sich gemäß § 13 JGG den Ausspruch der Strafe vorbehalten hat oder die Strafe, außer bei Freiheitsstrafen von mehr als sechs Monaten, ganz oder teilweise bedingt nachgesehen hat, sofern kein nachträglicher Strafausspruch oder kein Widerruf der bedingten Strafnachsicht erfolgte.
 (5) Ein Mensch gilt als nicht verlässlich, wenn er öfter als zweimal rechtskräftig bestraft wurde wegen schwerwiegender Verwaltungsübertretungen
 - 1. nach pyrotechnikrechtlichen Bestimmungen oder
 - 2. die im Zustand der selbstverschuldeten Berauschung durch vorsätzlichen oder fahrlässigen Genuss von Alkohol oder den Gebrauch eines anderen berauschenden Mittels begangen wurden,
@@ -524,14 +521,14 @@ insoweit sie die pyrotechnischen Gegenstände und Sätze noch nicht in Verkehr g
 (4) Die Verbote nach Abs. 2 gelten nicht für aktive Teilnehmer an Sportveranstaltungen sowie für Personen, die für den Ablauf einer Sportveranstaltung maßgebliche Funktionen ausüben, soweit sie der betreffenden Sportart immanente pyrotechnische Gegenstände, wie insbesondere Notsignale oder Startschusspistolen, mit sich führen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40113795","since":"2010-01-04"} -->
+<!-- {"label":"§ 40","id":"NOR40154756","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **5. HAUPTSTÜCK**
 **STRAF-, SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN**
 **1. Abschnitt**
 **Strafbestimmungen**
 **Verwaltungsübertretungen**
-§ 40. (1) Sofern ein Verhalten nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung, wer diesem Bundesgesetz, aufgrund dieses Bundesgesetzes erlassenen Verordnungen oder Bescheiden zuwiderhandelt. Er ist im Falle der Missachtung
+§ 40. (1) Sofern ein Verhalten nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung, wer diesem Bundesgesetz, aufgrund dieses Bundesgesetzes erlassenen Verordnungen oder Bescheiden zuwiderhandelt. Er ist im Falle der Missachtung
 - 1. der Bestimmungen des 2. Hauptstückes mit Geldstrafe bis zu 10 000 € oder mit Freiheitsstrafe bis zu sechs Wochen,
 - 2. des Verwendungsverbotes nach § 39 Abs. 2 mit Geldstrafe bis zu 4 360 € oder mit Freiheitsstrafe bis zu vier Wochen,
 - 3. sonstiger Bestimmungen mit Geldstrafe bis zu 3 600 € oder mit Freiheitsstrafe bis zu drei Wochen
