@@ -34,10 +34,10 @@ language_status: "official"
 - 3. die zuständige Behörde des betreffenden Mitgliedstaates bestätigt, dass der Schüler in diesem Staat wohnhaft und zur Wiedereinreise berechtigt ist, und versichert, dass das Dokument beglaubigt ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40114137","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40160285","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
 
 **Äußere Form der Visa**
-§ 3. Visa werden in Form einer Visummarke gemäß der Verordnung (EG) Nr. 1683/95 über eine einheitliche Visagestaltung, ABl. Nr. L 164 vom 14.07.1995 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 856/2008, ABl. Nr. L 235 vom 20.07.2008 S. 1, erteilt.
+§ 3. Visa werden in Form einer Visummarke gemäß der Verordnung (EG) Nr. 1683/95 über eine einheitliche Visagestaltung, ABl. Nr. L 164 vom 14.07.1995 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 610/2013, ABl. Nr. L 182 vom 29.06.2013 S. 1, erteilt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40129654","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
@@ -54,7 +54,7 @@ language_status: "official"
 (3) Die Vertretungsbehörde prüft die vorgelegten Urkunden und Nachweise gemäß § 7 auf ihre Vollständigkeit und bestätigt dies im Formular des Arbeitsmarktservice. Urkunden und Nachweise gemäß § 7, die nicht in deutscher oder englischer Sprache verfasst sind, sind jedenfalls zusätzlich in einer Übersetzung in deutscher oder englischer Sprache und auf Verlangen der Zentralen Ansprechstelle des Arbeitsmarktservice in beglaubigter Form vorzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40129656","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40160286","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
 
 **Urkunden und Nachweise für Visa zum Zweck der Arbeitssuche**
 § 6. (1) Dem Antrag auf Ausstellung eines Visums gemäß § 24a Abs. 1 FPG sind – unbeschadet weiterer Urkunden und Nachweise nach § 7 – folgende Urkunden und Nachweise anzuschließen:
@@ -64,8 +64,8 @@ language_status: "official"
 - 4. Nachweis einer Unterkunft zumindest zum Zeitpunkt der Einreise;
 - 5. Nachweis über einen in Österreich leistungspflichtigen und alle Risiken abdeckenden Krankenversicherungsschutz;
 - 6. Nachweis des gesicherten Lebensunterhaltes, insbesondere durch Lohnzettel, Lohnbestätigungen oder durch Nachweis eigenen Vermögens in ausreichender Höhe.
-(2) Betreffend Abs. 1 Z 5 und 6 gilt § 21 Abs. 6 FPG in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011.
-(3) Das Lichtbild gemäß Abs. 1 Z 3 hat den Normen nach Art. 13 der Verordnung (EG) Nr. 810/2009 über einen Visakodex der Gemeinschaft, ABl. Nr. L 243 vom 15.09.2009 S. 1, zu entsprechen.
+(2) Betreffend Abs. 1 Z 5 und 6 gilt § 21 Abs. 3 FPG in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2013.
+(3) Das Lichtbild gemäß Abs. 1 Z 3 hat den Normen nach Art. 13 der Verordnung (EG) Nr. 810/2009 über einen Visakodex der Gemeinschaft, ABl. Nr. L 243 vom 15.09.2009 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 610/2013, ABl. Nr. L 182 vom 29.06.2013 S. 1, zu entsprechen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40129657","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
@@ -92,34 +92,36 @@ language_status: "official"
 - 8. zum Nachweis eines Studiums in Österreich (zweiter Studienabschnitt oder Hälfte der ECTS-Anrechnungspunkte) das entsprechende Studienbuch und die entsprechenden Prüfungszeugnisse;
 - 9. zum Nachweis eines Diplomstudiums oder Bachelor- und Masterstudiums in Österreich eine Urkunde über den erfolgreichen Abschluss dieses Studiums.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40160295","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
+
+**Inhalt der besonderen Bewilligung gemäß § 27a FPG**
+§ 7a. Die besondere Bewilligung gemäß § 27a FPG wird in Form einer Bestätigung der zuständigen österreichischen Vertretungsbehörde in Papierform erteilt und hat jedenfalls folgende inhaltliche Parameter zu enthalten:
+- 1. die Bezeichnung „Republik Österreich“ und „besondere Bewilligung gemäß § 27a FPG“,
+- 2. Name(n),
+- 3. Geschlecht,
+- 4. Geburtsdatum,
+- 5. Geburtsort,
+- 6. Staatsangehörigkeit,
+- 7. Reisepassnummer,
+- 8. Ausstellungsdatum des Reisepasses,
+- 9. Ausstellungsdatum der besonderen Bewilligung,
+- 10. Gültigkeitsdauer der besonderen Bewilligung,
+- 11. Name und Unterschrift des Genehmigenden,
+- 12. ausstellende Behörde,
+- 13. das Rundsiegel der ausstellenden Behörde.
+
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40148624","since":"2013-03-05","amended_by":"BGBl. II Nr. 68/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40160287","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
 
 **Flugtransitvisum**
-§ 8. (1) Staatsangehörige der folgenden Staaten sowie Drittstaatsangehörige, deren Reisedokument von einem dieser Staaten ausgestellt wurde, brauchen für den Transit über einen österreichischen Flugplatz ein Flugtransitvisum, sofern sie nicht bereits im Besitz eines anderen Visums oder eines Aufenthaltstitels sind:
-- 1. Äthiopien
-- 2. Afghanistan
-- 3. Bangladesch
-- 4. Eritrea
-- 5. Ghana
-- 6. Irak
-- 7. Iran
-- 8. Nigeria
-- 9. Pakistan
-- 10. Somalia
-- 11. Sri Lanka
-- 12. Demokratische Republik Kongo
-(1a) Staatsangehörige von Syrien brauchen für den Transit über einen österreichischen Flugplatz ein Flugtransitvisum.
-(2) Drittstaatsangehörige gemäß Abs. 1 benötigen kein Flugtransitvisum, sofern sie für die Dauer des Transitaufenthaltes im Besitz
-- 1. eines Aufenthaltstitels von Andorra, Japan, Kanada, Monaco, San Marino, Schweiz, des Staates der Vatikanstadt oder der USA sind, der ein absolutes Rückkehrrecht gewährleistet,
-- 2. eines Visums oder Aufenthaltstitels eines Vertragsstaates (§ 2 Abs. 4 Z 7 FPG) oder
-- 3. eines Aufenthaltstitels eines EWR-Mitgliedstaates sind.
+§ 8. Staatsangehörige von Syrien benötigen auf Grundlage des Art. 3 Abs. 2 Visakodex (§ 2 Abs. 4 Z 22 FPG) zur Durchreise durch die internationalen Transitzonen der im Hoheitsgebiet von Österreich gelegenen Flughäfen ein Visum für den Flughafentransit.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40129652","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40160288","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
 
 **Ausnahmen von der Visumspflicht im öffentlichen Interesse**
-§ 9. (1) Von der Visumspflicht sind Drittstaatsangehörige, die Inhaber eines Diplomaten-, Dienst-, Amts- oder Sonderpasses im Sinne des Art. 4 Abs. 1 lit. a der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Außengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. Nr. L 81 vom 21.03.2001, zuletzt geändert durch die Verordnung (EG) Nr. 1932/2006, ABl. Nr. L 405 vom 30.12.2006 S. 23, für die Dauer einer Reise ausgenommen,
+§ 9. (1) Von der Visumspflicht sind Drittstaatsangehörige, die Inhaber eines Diplomaten-, Dienst-, Amts- oder Sonderpasses im Sinne des Art. 4 Abs. 1 lit. a der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Außengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. Nr. L 81 vom 21.03.2001, zuletzt geändert durch die Verordnung (EU) Nr. 610/2013, ABl. Nr. L 182 vom 29.06.2013 S. 1, für die Dauer einer Reise ausgenommen,
 - 1. zu der sie vom Bundespräsidenten, einem Präsidenten des Nationalrates, dem Präsidenten des Bundesrates, der Bundesregierung, einem Mitglied der Bundesregierung oder einem Landeshauptmann eingeladen wurden oder
 - 2. während der sie eine nach Z 1 eingeladene Person begleiten.
 (2) Von der Visumspflicht sind Drittstaatsangehörige für die Dauer der Durchreise ausgenommen, die
@@ -135,12 +137,21 @@ language_status: "official"
 - 4. Inhaber von türkischen Spezialpässen und
 - 5. Inhaber von Diplomatenpässen des Souveränen Malteser Ritterordens.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40160296","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
+
+**Grundsätze bei der Vollziehung des 7., 8. und 11. Hauptstückes des FPG**
+§ 9a. (1) Für die Durchsetzung der gemäß dem 7., 8. und 11. Hauptstück eingeräumten Befugnisse und der durch das Bundesamt für Fremdenwesen und Asyl erteilten Auftrage gilt für die Organe des öffentlichen Sicherheitsdienstes § 13 Abs. 3 FPG sinngemäß.
+(2) Als Rückübernahmeabkommen gemäß § 52 Abs. 3 FPG gelten nur solche, die bereits zum 13. Jänner 2009 in Geltung gestanden haben.
+(3) Im Rahmen von Abschiebungen gemäß § 46 FPG, die auf dem Luftweg durchgeführt werden, ist der Entscheidung des Rates 2004/573/EG betreffend die Organisation von Sammelflügen zur Rückführung von Drittstaatsangehörigen, die individuellen Rückführungsmaßnahmen aus dem Hoheitsgebiet von zwei oder mehr Mitgliedstaaten, ABl. Nr. L 261 vom 6.08.2004 S. 28, Rechnung zu tragen.
+(4) Fluchtgefahr liegt vor, wenn bestimmte Tatsachen die Annahme rechtfertigen, dass sich der Fremde dem Verfahren vor dem Bundesamt für Fremdenwesen und Asyl entziehen wird.
+
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40129658","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40160289","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
 
 **Aufgaben des Menschenrechtsbeobachters bei Abschiebungen**
 § 10. (1) Bei Abschiebungen, die das Bundesministerium für Inneres organisiert oder mitorganisiert hat oder bei Joint Return Operations gemäß Art. 9 der Verordnung (EG) Nr. 2007/2004 des Rates vom 26. Oktober 2004 zur Errichtung einer Europäischen Agentur für die operative Zusammenarbeit an den Außengrenzen der Mitgliedstaaten der Europäischen Union, hat ein Menschenrechtsbeobachter ab dem Kontaktgespräch teilzunehmen. Dieser hat die Beobachtung der Abschiebung bis zur Ankunft des Fremden im Herkunftsstaat wahrzunehmen, sofern es sich nicht um einen Linienflug handelt.
-(2) Der Menschenrechtsbeobachter hat binnen einer Woche über den Ablauf der durchgeführten Abschiebung einen Bericht zu verfassen und der Bundesministerin für Inneres vorzulegen. Die Bundesministerin für Inneres übermittelt den Bericht binnen drei Wochen nach Erhalt in anonymisierter Form an den Vorsitzenden des Menschenrechtsbeirates.
+(2) Der Menschenrechtsbeobachter hat binnen einer Woche über den Ablauf der durchgeführten Abschiebung einen Bericht zu verfassen und der Bundesministerin für Inneres vorzulegen. Die Bundesministerin für Inneres übermittelt den Bericht binnen drei Wochen nach Erhalt in anonymisierter Form an die Volksanwaltschaft.
 (3) Der Bundesministerin für Inneres obliegt die Auswahl der Menschenrechtsbeobachter. Es können auch juristische Personen mit den Aufgaben gemäß Abs. 1 und Abs. 2 betraut werden.
 
 ## § 11
@@ -150,10 +161,10 @@ language_status: "official"
 § 11. Karten für Geduldete werden nach dem Muster der Anlage A ausgestellt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40129659","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 12","id":"NOR40160290","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
 
 **Hinterlegung von Dokumenten**
-§ 12. (1) Als Dokumente für Auflagen gemäß §§ 54 Abs. 4 Z 3, 56 Abs. 2 Z 3 und 63 Abs. 4 Z 3 FPG gelten ein Reisedokument (§ 2 Abs. 4 Z 4 oder 5 FPG), ersatzweise ein Personaldokument oder ein vergleichbares Dokument, aus dem insbesondere Name, Vorname und Geburtsdatum hervorgehen.
+§ 12. (1) Als Dokumente für Auflagen gemäß § 56 Abs. 2 Z 3 FPG gelten ein Reisedokument (§ 2 Abs. 4 Z 4 oder 5 FPG), ersatzweise ein Personaldokument oder ein vergleichbares Dokument, aus dem insbesondere Name, Vorname und Geburtsdatum hervorgehen.
 (2) Als vergleichbare Dokumente gemäß Abs. 1 gelten insbesondere
 - 1. Geburtsurkunde;
 - 2. Fremdenpässe und Konventionsreisepässe;
@@ -172,10 +183,10 @@ language_status: "official"
 (4) Die finanzielle Sicherheit verfällt zugunsten des Bundes, wenn sich der Fremde dem Verfahren oder einer Maßnahme nach dem FPG entzieht. Der Fremde ist hierüber bei der Hinterlegung der finanziellen Sicherheit nachweislich zu informieren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40129661","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 14","id":"NOR40160291","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
 
 **Form und Inhalt von Fremdenpässen**
-§ 14. Fremdenpässe werden gemäß der Passverordnung (PassV), BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, gestaltet. Abweichend vom Reisepass führt der Fremdenpass den Titel ‚Fremdenpass’ und zusätzlich wird der Titel am Umschlag in englischer und französischer Sprache angeführt; die Farbe des Einbandes ist braun.
+§ 14. Fremdenpässe werden gemäß der Passverordnung (PassV), BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 450/2012, gestaltet. Abweichend vom Reisepass führt der Fremdenpass den Titel ‚Fremdenpass’ und zusätzlich wird der Titel am Umschlag in englischer und französischer Sprache angeführt; die Farbe des Einbandes ist braun.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40129662","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
@@ -184,10 +195,10 @@ language_status: "official"
 § 15. Identitätskarten für Fremde werden nach dem Muster der Anlage B ausgestellt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40129663","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40160292","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
 
 **Äußere Form des Rückkehrausweises für Staatsbürger eines Mitgliedstaates der Europäischen Union**
-§ 16. Rückkehrausweise werden entsprechend den Regelungen des Beschlusses 96/409/GASP zur Ausarbeitung eines Rückkehrausweises, ABl. Nr. L 168 vom 06.07.1996 S. 4, zuletzt geändert durch den Beschluss 2006/881/GASP, ABl. Nr. L 363 vom 20.12.2006 S. 422, ausgestellt.
+§ 16. Rückkehrausweise werden entsprechend den Regelungen des Beschlusses 96/409/GASP zur Ausarbeitung eines Rückkehrausweises, ABl. Nr. L 168 vom 06.07.1996 S. 4, zuletzt geändert durch die Verordnung (EU) Nr. 517/2013, ABl. Nr. L 158 vom 10.06.2013 S. 1, ausgestellt.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40129664","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
@@ -205,10 +216,10 @@ language_status: "official"
 (3) Die Behörde hat über Verlangen des Beförderungsunternehmers über die Zurückweisung eines Fremden den internationalen Gepflogenheiten entsprechend ein Dokument auszustellen und dem Beförderungsunternehmer zu übergeben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40129666","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40160293","since":"2014-01-01","amended_by":"BGBl. II Nr. 497/2013"} -->
 
 **Kosten**
-§ 19. (1) Als Kosten, die der Behörde oder dem Bund bei der Durchsetzung eines Aufenthaltsverbotes, einer Ausweisung oder Zurückschiebung oder bei der Vollziehung der Schubhaft entstehen (§ 113 Abs. 1 FPG), kommen insbesondere in Betracht:
+§ 19. (1) Als Kosten, die der Behörde oder dem Bund bei der Durchsetzung einer Zurückschiebung oder bei der Vollziehung der Schubhaft entstehen (§ 113 Abs. 1 FPG), kommen insbesondere in Betracht:
 - 1. Kosten für die Benützung von Verkehrsmittel (zB Bahn-, Bus- oder Flugticket);
 - 2. Kosten für die Begleitung durch Organe des öffentlichen Sicherheitsdienstes;
 - 3. Kosten für medizinische Versorgung während der Schubhaft und
