@@ -20,11 +20,11 @@ language_status: "official"
 § 1. Marken können alle Zeichen sein, die sich graphisch darstellen lassen, insbesondere Wörter einschließlich Personennamen, Abbildungen, Buchstaben, Zahlen und die Form oder Aufmachung der Ware, soweit solche Zeichen geeignet sind, Waren oder Dienstleistungen eines Unternehmens von denjenigen anderer Unternehmen zu unterscheiden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12041052","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40152719","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 2. (1) Der Erwerb des Markenrechtes erfordert die Eintragung der Marke in das Markenregister.
 (2) Für Markenrechte, die für das Gebiet von Österreich auf Grund zwischenstaatlicher Vereinbarungen erworben werden, gilt dieses Bundesgesetz sinngemäß. Solche Marken sind außerdem auf Gesetzmäßigkeit (§ 20) zu prüfen.
-(3) Markenrechte, die auf Grund der Verordnung (EG) Nr. 40/94 über die Gemeinschaftsmarke, ABl. Nr. L 11 vom 14. Jänner 1994, S 1, in der Fassung der Verordnung (EG) Nr. 3288/94 zur Umsetzung der im Rahmen der Uruguay-Runde geschlossenen Übereinkünfte, ABl. Nr. L 349 vom 31. Dezember 1994, S 83, erworben werden, sind auf Grund dieses Bundesgesetzes erworbenen Markenrechten gleichzuhalten, sofern aus gemeinschaftsrechtlichen Bestimmungen betreffend das Markenwesen nichts Gegenteiliges hervorgeht. Im übrigen sind die Vorschriften des VIII. Abschnittes anzuwenden.
+(3) Markenrechte, die aufgrund der Verordnung (EG) Nr. 207/2009 über die Gemeinschaftsmarke, ABl. Nr. L 78 vom 26.2.2009, S 1, erworben werden, sind aufgrund dieses Bundesgesetzes erworbenen Markenrechten gleichzuhalten, sofern aus gemeinschaftsrechtlichen Bestimmungen betreffend das Markenwesen nichts Gegenteiliges hervorgeht. Im Übrigen sind die Vorschriften des VIII. Abschnittes anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12041054","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -137,7 +137,7 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (4) Bei den vom Präsidenten des Patentamtes zu erlassenden Verordnungen nach den Abs. 2 und 3 ist auf die Erfordernisse des Registrierungsverfahrens sowie der Registrierung, der Drucklegung und der Veröffentlichung der Marke Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12041066","since":"1999-04-13","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 17","id":"NOR40152720","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 17. (1) In das Markenregister sind bei der Registrierung einzutragen:
 - 1. die Marke,
@@ -148,7 +148,7 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 - 6. der Beginn der Schutzdauer,
 - 7. gegebenenfalls der Hinweis, daß die Marke auf Grund eines Verkehrsgeltungsnachweises registriert worden ist.
 (2) Erfolgt die Registrierung auf Grund eines Umwandlungsantrages, so ist ein Hinweis darauf ins Register aufzunehmen. Außerdem gilt folgendes:
-- 1. Beruht die Registrierung auf einem Umwandlungsantrag gemäß Art. 108 der Verordnung (EG) Nr. 40/94 so gilt als Tag der Anmeldung im Sinne des Abs. 1 Z 3 der Anmeldetag der Gemeinschaftsmarke im Sinne des Art. 27 dieser Verordnung. Gegebenenfalls ist auch der gemäß der Art. 34 oder 35 dieser Verordnung zustehende Zeitrang im Register einzutragen.
+- 1. Beruht die Registrierung auf einem Umwandlungsantrag gemäß Art. 112 der Verordnung (EG) Nr. 207/2009, so gilt als Tag der Anmeldung im Sinne des Abs. 1 Z 3 der Anmeldetag der Gemeinschaftsmarke im Sinne des Art. 27 dieser Verordnung. Gegebenenfalls ist auch der gemäß Art. 34 oder 35 dieser Verordnung zustehende Zeitrang im Register einzutragen.
 - 2. Beruht die Registrierung auf einem Umwandlungsantrag gemäß Art. 9quinquies des Protokolls zum Madrider Abkommen über die internationale Registrierung von Marken, BGBl. III Nr. 32/1999, so gilt als Tag der Anmeldung im Sinne des Abs. 1 Z 3 das Datum der internationalen Registrierung im Sinne des Art. 3 Abs. 4 oder das Datum der Eintragung der territorialen Ausdehnung im Sinne des Art. 3ter Abs. 2 des Protokolls. Gegebenenfalls ist auch der der Marke gemäß Art. 4bis des Protokolls zukommende Zeitrang im Register einzutragen.
 (3) Marken, die bloß aus Zahlen, Buchstaben oder Worten ohne bildmäßige Ausgestaltung bestehen und für die keine bestimmte Schriftform beansprucht wurde, sind in Großbuchstaben oder arabischen Ziffern einzutragen.
 (4) Über die Registereintragungen gemäß Abs. 1 erhält der Markeninhaber eine amtliche Bestätigung.
@@ -161,11 +161,11 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 § 19. Das Markenrecht entsteht mit dem Tag der Eintragung in das Markenregister (Registrierung). Die Schutzdauer endet zehn Jahre nach dem Ende des Monates, in dem die Marke registriert worden ist. Sie kann durch rechtzeitige Zahlung einer Erneuerungsgebühr immer wieder um zehn Jahre verlängert werden. Die neue Schutzdauer ist ohne Rücksicht auf den Tag der Erneuerung vom Ende der unmittelbar vorangegangenen Schutzdauer an zu berechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40113519","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40152721","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 20. (1) Jede Markenanmeldung ist auf Gesetzmäßigkeit zu prüfen.
 (2) Ergibt diese Prüfung, dass gegen die Zulässigkeit der Registrierung der Marke Bedenken bestehen, so ist der Anmelder aufzufordern, sich binnen einer bestimmten Frist zu äußern. Wird nach rechtzeitiger Äußerung oder nach Ablauf der Frist die Unzulässigkeit der Registrierung festgestellt, so ist die Markenanmeldung mit Beschluss abzuweisen.
-(3) Bestehen Bedenken gegen die Zulässigkeit der Registrierung gemäß § 4 Abs. 1 Z 3, 4 oder 5, so ist auf Antrag des Anmelders vor der Abweisung mit Beschluß festzustellen, daß das angemeldete Zeichen nur unter den Voraussetzungen des § 4 Abs. 2 registrierbar ist; ein solcher Beschluß kann mit Beschwerde (§ 36) angefochten werden.
+(3) Bestehen Bedenken gegen die Zulässigkeit der Registrierung gemäß § 4 Abs. 1 Z 3, 4 oder 5, so ist auf Antrag des Anmelders vor der Abweisung mit Beschluss festzustellen, dass das angemeldete Zeichen nur unter den Voraussetzungen des § 4 Abs. 2 registrierbar ist; ein solcher Beschluss kann mit Rekurs (§ 37 Abs. 1) angefochten werden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12041070","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -192,12 +192,12 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (2) Das Waren- und Dienstleistungsverzeichnis einer angemeldeten oder eingetragenen Marke kann nachträglich erweitert werden. Für eine solche Erweiterung gelten die Vorschriften über die Anmeldung von Marken sinngemäß.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40070574","since":"2006-01-01","amended_by":"BGBl. I Nr. 131/2005"} -->
+<!-- {"label":"§ 24","id":"NOR40152722","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 24. (1) Die auf Grund zwischenstaatlicher Vereinbarungen eingeräumten Prioritätsrechte sowie Prioritätsrechte gemäß Abs. 2 sind ausdrücklich in Anspruch zu nehmen. Dabei sind der Tag der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben (Prioritätserklärung). Ferner ist das Aktenzeichen dieser Anmeldung anzuführen.
 (2) Dem Anmelder steht innerhalb einer Frist von sechs Monaten nach dem Anmeldetag einer früheren Markenanmeldung, die bei einer Anmeldestelle eingereicht wurde, die nicht vom Geltungsbereich einer zwischenstaatlichen Vereinbarung über die Anerkennung der Priorität erfaßt ist, für eine dieselbe Marke betreffende spätere Anmeldung im Inland das Recht der Priorität der früheren Markenanmeldung zu, wenn eine entsprechende Gegenseitigkeit mit dieser Anmeldestelle durch eine vom Bundesminister für wirtschaftliche Angelegenheiten im Bundesgesetzblatt zu verlautbarende Kundmachung festgestellt ist. Die Voraussetzungen und die Wirkungen dieses Prioritätsrechtes entsprechen denen des Artikels 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums, BGBl. Nr. 399/1973.
 (3) Die Prioritätserklärung ist binnen zwei Monaten nach dem Einlangen der Anmeldung beim Patentamt abzugeben. Innerhalb dieser Frist kann die Berichtigung der Prioritätserklärung beantragt werden.
-(4) Hängt die Erlangung oder Aufrechterhaltung des Schutzrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung des Präsidenten des Patentamtes ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt und vor dem Obersten Patent- und Markensenat für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
+(4) Hängt die Erlangung oder Aufrechterhaltung des Schutzrechtes davon ab, ob die Priorität zu Recht beansprucht wurde, so ist das Prioritätsrecht nachzuweisen. Mit Verordnung des Präsidenten des Patentamtes ist zu bestimmen, welche Belege im Verfahren vor dem Patentamt für diesen Nachweis (Prioritätsbelege) erforderlich und wann diese Belege vorzulegen sind.
 (5) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, nach amtlicher Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
 
 ## § 25
@@ -247,19 +247,19 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (2) Die Löschung ist im Markenregister (§ 17) einzutragen und zu veröffentlichen.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR40113526","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 29a","id":"NOR40152723","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 29a. (1) Innerhalb von drei Monaten ab dem Tag der Veröffentlichung der Registrierung der Marke (§ 17 Abs. 5) kann gegen die Registrierung Widerspruch erhoben werden. Dieser kann nur auf eine Marke unter den Voraussetzungen des § 30 Abs. 1 gestützt werden. Dies gilt auch für angemeldete Marken vorbehaltlich ihrer Registrierung.
 (2) Bei Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken, BGBl. III Nr. 32/1999, tritt die Veröffentlichung in dem vom Internationalen Büro der Weltorganisation für geistiges Eigentum herausgegebenen Veröffentlichungsblatt an die Stelle der nach Abs. 1 genannten Veröffentlichung. Die Widerspruchsfrist beginnt mit dem ersten Tag des Monats, der dem Monat folgt, der als Ausgabemonat jenes Veröffentlichungsblattes angegeben ist, in dem die Veröffentlichung der international registrierten Marke enthalten ist.
 (3) Der begründete Widerspruch muss spätestens am letzten Tag der Frist im Patentamt eingelangt sein. Er ist schriftlich zusammen mit allen Beilagen in zweifacher Ausfertigung einzubringen.
-(4) Wird die für den Widerspruch zu zahlende Gebühr nicht innerhalb der Widerspruchsfrist entrichtet, so gilt der Widerspruch als nicht eingebracht.
+(4) Wird die Entrichtung der Widerspruchsgebühr nicht innerhalb der Widerspruchsfrist veranlasst, so gilt der Widerspruch als nicht eingebracht.
 (5) Eine Wiedereinsetzung in die Frist zur Einbringung eines Widerspruchs und zur Entrichtung der Widerspruchsgebühr findet nicht statt.
 (6) Die Möglichkeiten einer Antragstellung an die Nichtigkeitsabteilung bleiben unberührt.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR40113527","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 29b","id":"NOR40152724","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 29b. (1) Der Markeninhaber ist nach Ablauf der Widerspruchsfrist über alle fristgerecht eingelangten Widersprüche in Kenntnis zu setzen und es ist ihm zur Erstattung einer schriftlichen Äußerung eine angemessene, aus rücksichtswürdigen Gründen verlängerbare Frist einzuräumen. § 42 Abs. 3 erster Satz ist sinngemäß anzuwenden, selbst wenn der Widerspruch auf einer Anmeldung beruht, die zum Entscheidungszeitpunkt noch nicht zur Registrierung geführt hat. Die im § 42 Abs. 1 angeführten Bestimmungen über die Anfechtung sind im Widerspruchsverfahren anzuwenden, soweit im Folgenden nichts Gegenteiliges bestimmt ist.
+§ 29b. (1) Der Markeninhaber ist nach Ablauf der Widerspruchsfrist über alle fristgerecht eingelangten Widersprüche in Kenntnis zu setzen und es ist ihm zur Erstattung einer schriftlichen Äußerung eine angemessene, aus rücksichtswürdigen Gründen verlängerbare Frist einzuräumen. Innerhalb dieser Frist hat der Markeninhaber gegebenenfalls auch die Einrede der mangelnden Benutzung der widerspruchsbegründenden Marke (Abs. 3) zu erheben. Bringt der Markeninhaber innerhalb der ihm gesetzten Frist keine Äußerung ein, so ist ohne weiteres Verfahren antragsgemäß die gänzliche oder teilweise Aufhebung der Marke zu verfügen, selbst wenn der Widerspruch auf einer Anmeldung beruht, die zum Entscheidungszeitpunkt noch nicht zur Registrierung geführt hat. Die im § 35 Abs. 5 angeführten Bestimmungen über die Anfechtung sind im Widerspruchsverfahren anzuwenden, soweit im Folgenden nichts Gegenteiliges bestimmt ist.
 (2) Nach fristgerechter Äußerung des Markeninhabers trifft das nach § 35 Abs. 1 zuständige Mitglied wegen eines etwa notwendigen Schriftwechsels, Herbeischaffung der von den Parteien angebotenen Beweismittel sowie der Aufnahme von Beweisen die entsprechenden Verfügungen. Es hat auf Antrag einer Partei, oder wenn es dies im Einzelfall zur Entscheidung über den Widerspruch für erforderlich hält, von Amts wegen eine mündliche Verhandlung anzuberaumen. Das Mitglied hat unter freier Würdigung des vorliegenden Tatsachen- und Beweismaterials Beschluss zu fassen.
 (3) Sofern ein Widerspruch auf eine im Veröffentlichungszeitpunkt der Marke, gegen die er sich richtet, seit mehr als fünf Jahren registrierte Marke gestützt ist, kann ihm nur stattgegeben werden, wenn auf Verlangen des Markeninhabers innerhalb einer angemessenen Frist glaubhaft gemacht wird, dass ein § 33a entsprechender Löschungsgrund nicht vorliegt. Bringt der Markeninhaber innerhalb einer Frist von zwei Monaten ab Zustellung der zur Glaubhaftmachung der Benutzung vorgelegten Unterlagen bei der zuständigen Stelle einen § 33a entsprechenden Löschungsantrag gegen die Marke des Widersprechenden ein, und weist dies innerhalb einer angemessenen Frist nach, so ist das Widerspruchsverfahren zu unterbrechen und nach rechtskräftiger Entscheidung dieses Verfahrens von Amts wegen oder über Antrag aufzunehmen.
 (4) Ergänzend kann ein Widerspruchsverfahren gemäß § 190 ZPO unterbrochen werden, wenn der Widerspruch auf eine Anmeldung gestützt ist, bei einer streitverfangenen internationalen Registrierung die Gesetzmäßigkeitsprüfung (§ 20) noch nicht rechtskräftig abgeschlossen ist, eine der streitverfangenen Marken in ihrem Bestand angefochten oder die widerspruchsbegründende Marke selbst widerspruchsverfangen ist, oder mehrere Widersprüche gegen dieselbe Markenregistrierung eingereicht wurden. Im letztgenannten Fall ist im Wege einer Vorprüfung unter Einbeziehung der schriftlichen Äußerungen darauf abzustellen, ob die Markenregistrierung aufgrund eines anderen oder mehrerer anderer Widersprüche voraussichtlich aufgehoben wird.
@@ -343,53 +343,69 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 (2) Das Löschungserkenntnis wirkt auf den Beginn der Schutzdauer (§ 19 Abs. 1) zurück.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40059558","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 35","id":"NOR40152725","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **4. Behörden und Verfahren**
-§ 35. (1) Im Patentamt ist zur Beschlußfassung und zu den sonstigen Erledigungen in allen Angelegenheiten des Markenschutzes sowie des Schutzes der geographischen Angaben und Ursprungsbezeichnungen nach dem VII. Abschnitt, soweit sie nicht dem Präsidenten, der Beschwerdeabteilung oder der Nichtigkeitsabteilung vorbehalten sind, das nach der Geschäftsverteilung zuständige Mitglied der mit diesen Angelegenheiten betrauten Rechtsabteilung berufen.
+§ 35. (1) Im Patentamt ist zur Beschlussfassung und zu den sonstigen Erledigungen in allen Angelegenheiten des Markenschutzes sowie des Schutzes der geografischen Angaben und Ursprungsbezeichnungen nach dem VII. Abschnitt, soweit sie nicht dem Präsidenten oder der Nichtigkeitsabteilung vorbehalten sind, das nach der Geschäftsverteilung zuständige Mitglied der mit diesen Angelegenheiten betrauten Rechtsabteilung berufen.
 (2) Die §§ 58 bis 61 des Patentgesetzes 1970, BGBl. Nr. 259, sind sinngemäß anzuwenden.
 (3) Durch Verordnung des Präsidenten können Bedienstete, die nicht Mitglieder des Patentamtes sind, zur Besorgung von der Art nach bestimmt zu bezeichnenden Angelegenheiten der Rechtsabteilung ermächtigt werden, sofern dies wegen der Einfachheit der Erledigungen zweckmäßig ist und die Ausbildung der ermächtigten Bediensteten Gewähr für ordnungsgemäße Erledigungen bietet. Zur Fassung von Beschlüssen über die Schutzfähigkeit von Marken und die Zulässigkeit von Waren- und Dienstleistungsverzeichnissen können diese Bediensteten nicht ermächtigt werden. Sie sind an die Weisungen des nach der Geschäftsverteilung zuständigen Mitgliedes der Rechtsabteilung gebunden. Dieses kann Erledigungen jederzeit sich vorbehalten oder an sich ziehen.
 (4) Die Beschlüsse der nach Abs. 3 ermächtigten Bediensteten können wie die des zuständigen Mitgliedes angefochten werden.
+(5) Im Übrigen sind, soweit im Folgenden nichts anderes bestimmt ist, auf das Verfahren die §§ 52 bis 56, 57b, § 62 Abs. 8, §§ 64, 66 bis 69, 79, 82 bis 86, 112 bis 115, 116 bis 126, 127 Abs. 1, 2, 4 und 5, § 128 erster Satz, §§ 128a bis 133 Abs. 2, §§ 134, 135, 137 und 165 des Patentgesetzes 1970 sinngemäß anzuwenden.
+(6) Die im § 17 Abs. 5, im § 28 Abs. 5 und im § 29 Abs. 2 vorgesehenen Veröffentlichungen erfolgen im Österreichischen Markenanzeiger. Die Bewilligung der Wiedereinsetzung ist im Österreichischen Markenanzeiger zu verlautbaren, wenn dadurch das Markenrecht wiederhergestellt wird.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40113522","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 36","id":"NOR40152726","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 36. Die Beschlüsse der Rechtsabteilung können durch Beschwerde angefochten werden. Der Partei, die sich durch eine Endentscheidung der Rechtsmittelabteilung beschwert erachtet, steht die Beschwerde an den Obersten Patent- und Markensenat offen. §§ 145a und 145b Patentgesetz 1970 sind sinngemäß anzuwenden.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR12041086","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
-
-§ 37. Über Anträge auf Löschung einer registrierten Marke (§§ 30 bis 34 und § 66), über Anträge auf Übertragung (§ 30a) sowie über Anträge auf nachträgliche Feststellung der Ungültigkeit einer Marke (§ 69a) entscheidet die Nichtigkeitsabteilung.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR40059559","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
-
-§ 38. (1) Die Beschwerdeabteilung und die Nichtigkeitsabteilung entscheiden durch drei Mitglieder, von denen eines den Vorsitz führt. Der Vorsitzende und ein weiters Mitglied müssen rechtskundig sein.
-(2) Vorbereitende Verfügungen des Referenten und Zwischenentscheidungen - Unterbrechungsbeschlüsse der Nichtigkeitsabteilung ausgenommen - können nicht durch ein abgesondertes Rechtsmittel angefochten werden, doch kann ihre Abänderung bei der betreffenden Abteilung beantragt werden.
-
-## § 39
-<!-- {"label":"§ 39","id":"NOR40059561","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
-
-§ 39. (1) Gegen die Endentscheidungen der Nichtigkeitsabteilung steht die Berufung an den Obersten Patent- und Markensenat als oberste Instanz offen. § 74 des Patentgesetzes 1970 ist sinngemäß anzuwenden, soweit er sich auf den Obersten Patent- und Markensenat als Berufungsinstanz bezieht.
-(2) Der Oberste Patent- und Markensenat verhandelt und entscheidet unter dem Vorsitz des Präsidenten oder, im Fall seiner Verhinderung, des Vizepräsidenten in aus fünf Mitgliedern bestehenden Senaten, die aus dem Vorsitzenden, drei rechtskundigen Mitgliedern (§ 74 Abs. 3 des Patentgesetzes 1970) und einem fachtechnischen Mitglied (§ 74 Abs. 4 des Patentgesetzes 1970) bestehen. Die Senate sind vom Vorsitzenden derart zusammenzusetzen, dass ihnen ein rechtskundiger Bundesbediensteter und mindestens ein Richter angehören. Der Vorsitzende hat ein Senatsmitglied zum Referenten zu bestellen. Der Vorsitzende kann nötigenfalls weitere Senatsmitglieder zu Mitreferenten bestellen.
-(3) Die Bestimmung des § 75 Abs. 2 des Patentgesetzes 1970 findet Anwendung.
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR40113523","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
-
-§ 41. (1) Mitglieder des Patentamtes und des Obersten Patent- und Markensenates sind unter den Voraussetzungen des § 76 Abs. 1 des Patentgesetzes 1970 von der Mitwirkung ausgeschlossen.
-(2) Mitglieder des Patentamtes sind von der Mitwirkung in der Beschwerdeabteilung ausgeschlossen, wenn die Beschwerde eine Marke betrifft, an deren Prüfung auf Gesetzmäßigkeit (§ 20) oder Ähnlichkeit (§§ 21 und 22) oder an deren Prüfung in einem Widerspruchsverfahren (§§ 29a bis 29c) sie mitgewirkt haben.
-(3) Mitglieder des Patentamtes sind von der Mitwirkung in der Nichtigkeitsabteilung und Mitglieder des Obersten Patent- und Markensenates von der Mitwirkung bei diesem ausgeschlossen
+§ 36. (1) Mitglieder des Patentamtes sind unter den Voraussetzungen des § 76 Abs. 1 des Patentgesetzes 1970 von der Mitwirkung ausgeschlossen.
+(2) Mitglieder des Patentamtes sind von der Mitwirkung in der Nichtigkeitsabteilung ausgeschlossen
 - 1. im Verfahren über Anträge auf Löschung einer Marke gemäß § 30 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß § 69a in Verbindung mit § 30, an deren Prüfung auf Ähnlichkeit (§§ 21 und 22) oder an deren Prüfung in einem Widerspruchsverfahren, sofern es sich um dieselben betroffenen Marken handelt (§§ 29a bis 29c), sie mitgewirkt haben;
 - 2. im Verfahren über Anträge auf Löschung einer Marke gemäß § 33 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß § 69a in Verbindung mit § 33, bei der sie an der Beschlussfassung über die Zulässigkeit der Registrierung mitgewirkt haben.
-(4) Die Bestimmungen des § 76 Abs. 3 und 4 des Patentgesetzes 1970 gelten sinngemäß.
+(3) Die Bestimmungen des § 76 Abs. 2 und 3 des Patentgesetzes 1970 gelten sinngemäß.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40152727","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**Rechtsmittel gegen die Beschlüsse und Entscheidungen der Rechtsabteilung des Patentamtes**
+§ 37. (1) Die Beschlüsse der Rechtsabteilung können durch Rekurs an das Oberlandesgericht Wien angefochten werden.
+(2) Gegen die einen Beschluss der Rechtsabteilung vorbereitenden Verfügungen des Referenten und Zwischenentscheidungen – Unterbrechungsbeschlüsse im Widerspruchsverfahren ausgenommen – ist kein Rechtsmittel zulässig.
+(3) Auf das Verfahren ist § 139 des Patentgesetzes 1970 sinngemäß anzuwenden.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40152728","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+§ 38. Gegen einen im Rahmen des Rekursverfahrens ergangenen Beschluss des Rekursgerichts ist der Revisionsrekurs nach Maßgabe des § 62 AußStrG zulässig. Auf das Verfahren ist § 140 Abs. 2 des Patentgesetzes 1970 sinngemäß anzuwenden.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40152729","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**Nichtigkeitsverfahren**
+§ 39. (1) Über Anträge auf Löschung einer registrierten Marke (§§ 30 bis 34 und § 66), über Anträge auf Übertragung (§ 30a) sowie über Anträge auf nachträgliche Feststellung der Ungültigkeit einer Marke (§ 69a) entscheidet die Nichtigkeitsabteilung durch drei Mitglieder, von denen eines den Vorsitz führt. Der Vorsitzende und ein weiteres Mitglied müssen rechtskundig sein.
+(2) Abweichend von Abs. 1 erfolgen verfahrenseinstellende Entscheidungen ohne Erfordernis einer Entscheidung in der Sache selbst, Entscheidungen der Nichtigkeitsabteilung nach Abs. 3 sowie Beschlüsse über Ansprüche nach dem Gebührenanspruchsgesetz durch den Vorsitzenden.
+(3) Bringt der belangte Markeninhaber innerhalb der ihm gesetzten Frist keine Gegenschrift ein, so hat die Nichtigkeitsabteilung ohne weiteres Verfahren antragsgemäß die gänzliche oder teilweise Löschung oder Übertragung der Marke zu verfügen oder die gänzliche oder teilweise Ungültigkeit der Marke nachträglich festzustellen. Wenn in einem Verfahren sowohl die Löschung als auch die Übertragung einer Marke beantragt wird, so hat die Nichtigkeitsabteilung, sofern sich aus dem Antrag nichts Gegenteiliges ergibt, die Übertragung zu verfügen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40152749","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**Rechtsmittel gegen die Beschlüsse und Entscheidungen der Nichtigkeitsabteilung des Patentamtes**
+§ 40. Die Endentscheidungen der Nichtigkeitsabteilung des Patentamtes können durch Berufung an das Oberlandesgericht Wien angefochten werden. Auf das Verfahren ist § 141 Abs. 2 des Patentgesetzes 1970 sinngemäß anzuwenden.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40152730","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+§ 41. (1) Gegen eine vorbereitende Verfügung des Referenten ist kein Rechtsmittel zulässig. Gegen die im Lauf des Vorverfahrens oder der Verhandlung gefassten Beschlüsse der Nichtigkeitsabteilung findet vorbehaltlich Abs. 2 ein abgesondertes Rechtsmittel nicht statt, sie können nur mit der Berufung angefochten werden, sofern sie auf die Endentscheidung einen Einfluss geübt haben.
+(2) Gegen Unterbrechungsbeschlüsse, Beschlüsse, mit denen eine Berufung zurückgewiesen wird, Beschlüsse gemäß § 130 Abs. 2 des Patentgesetzes 1970, sowie Beschlüsse über Ansprüche nach dem Gebührenanspruchsgesetz ist der Rekurs an das Oberlandesgericht Wien zulässig. Beschlüsse des Berufungsgerichts können nach Maßgabe des § 519 ZPO beim Obersten Gerichtshof angefochten werden.
+(3) Auf das Rekursverfahren ist § 142 Abs. 3 des Patentgesetzes 1970 sinngemäß anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40113524","since":"2010-07-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 42","id":"NOR40152731","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 42. (1) Im Übrigen sind, soweit im Folgenden nichts anderes bestimmt ist, auf das Verfahren die §§ 52 bis 56, 57b, 64, 66 bis 69, 70 Abs. 4, §§ 71 bis 73, 79, 82 bis 86, 112 bis 115, 116 bis 126, 127 Abs. 1, 2, 4 und 5, § 128 erster Satz, §§ 128a bis 133 Abs. 2, §§ 134, 135, 137 bis 145 und 165 des Patentgesetzes 1970 sinngemäß anzuwenden.
-(2) Die im § 17 Abs. 5, im § 28 Abs. 5 und im § 29 Abs. 2 vorgesehenen Veröffentlichungen erfolgen im Österreichischen Markenanzeiger. Die Bewilligung der Wiedereinsetzung ist im Österreichischen Markenanzeiger zu verlautbaren, wenn dadurch das Markenrecht wiederhergestellt wird.
-(3) Bringt der belangte Markeninhaber innerhalb der ihm gesetzten Frist keine Gegenschrift ein, so hat die Nichtigkeitsabteilung ohne weiteres Verfahren antragsgemäß die gänzliche oder teilweise Löschung oder Übertragung der Marke zu verfügen oder die gänzliche oder teilweise Ungültigkeit der Marke nachträglich festzustellen. Wenn in einem Verfahren sowohl die Löschung als auch die Übertragung einer Marke beantragt wird, so hat die Nichtigkeitsabteilung, sofern sich aus dem Antrag nichts Gegenteiliges ergibt, die Übertragung zu verfügen.
+§ 42. Gegen Urteile des Berufungsgerichts ist die Revision nach Maßgabe des § 502 ZPO, gegen einen Beschluss des Rekursgerichtes (§ 41 Abs. 2) der Revisionsrekurs nach Maßgabe des § 528 ZPO zulässig. Auf die Verfahren ist § 143 Abs. 2 und 3 des Patentgesetzes 1970 sinngemäß anzuwenden.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40152750","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+§ 43. (1) Die §§ 144 (Verfahrenshilfe) und 145 Abs. 1 bis 3 (Zustellung, Vertretung, Eintritt in das Verfahren) des Patentgesetzes 1970 sind sinngemäß anzuwenden.
+(2) Für die Senatszusammensetzung beim Oberlandesgericht Wien in Rechtsmittelverfahren gegen eine Entscheidung der Rechtsabteilung oder der Nichtigkeitsabteilung ist § 146 Abs. 1 und 4 des Patentgesetzes 1970 sinngemäß anzuwenden.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12041089","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -460,6 +476,11 @@ verlangen.
 (3) Zur Sicherung von Unterlassungs- und Beseitigungsansprüchen können einstweilige Verfügungen erlassen werden, auch wenn die im § 381 der Exekutionsordnung bezeichneten Voraussetzungen nicht zutreffen.
 (4) Einstweilige Verfügungen nach Abs. 1 sind auf Antrag der gefährdeten Partei ohne Anhörung des Gegners zu erlassen, wenn der gefährdeten Partei durch eine Verzögerung wahrscheinlich ein nicht wieder gut zu machender Schaden entstünde oder wenn die Gefahr besteht, dass Beweise vernichtet werden.
 
+## § 56a
+<!-- {"label":"§ 56a","id":"NOR40152751","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+§ 56a. Für Klagen und einstweilige Verfügungen nach diesem Abschnitt ist ausschließlich das Handelsgericht Wien zuständig.
+
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12028579","since":"1970-12-01"} -->
 
@@ -490,11 +511,11 @@ verlangen.
 (5) Die in den Abs. 1 und 2 bezeichneten Strafbestimmungen sind auf Bedienstete oder Beauftragte nicht anzuwenden, die die Handlung im Auftrag ihres Dienstgebers oder Auftraggebers vorgenommen haben, sofern ihnen wegen ihrer wirtschaftlichen Abhängigkeit nicht zugemutet werden konnte, die Vornahme dieser Handlung abzulehnen.
 
 ## § 60a
-<!-- {"label":"§ 60a","id":"NOR12041100","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 60a","id":"NOR40152732","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 60a. (1) Die im § 60 bezeichneten Vergehen werden nur auf Verlangen des Verletzten verfolgt.
-(2) Das Strafverfahren obliegt dem Einzelrichter des Gerichtshofes erster Instanz.
-(3) Für die Geltendmachung der Ansprüche nach § 53 gelten die Bestimmungen des XXI. Hauptstückes der Strafprozeßordnung 1975, BGBl. Nr. 631. Gegen den Ausspruch über den Entschädigungsanspruch steht beiden Teilen die Berufung zu.
+(2) Die Gerichtsbarkeit in Strafsachen nach diesem Abschnitt steht dem Landesgericht für Strafsachen Wien zu.
+(3) Für die Geltendmachung der Ansprüche nach § 53 gelten die Bestimmungen des 17. Hauptstückes der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975. Gegen den Ausspruch über den Entschädigungsanspruch steht beiden Teilen die Berufung zu.
 
 ## § 60b
 <!-- {"label":"§ 60b","id":"NOR12041101","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
@@ -507,15 +528,15 @@ verlangen.
 § 60c. Wer den Vorschriften einer auf Grund des § 9 erlassenen Verordnung zuwiderhandelt, wird von der Bezirksverwaltungsbehörde mit Geld bis zu 72 € oder mit Arrest bis zu einem Monat bestraft. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden. Im Fall der Verurteilung ist stets auf den Verfall der betreffenden Waren zu erkennen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40092080","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 61","id":"NOR40152733","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **V. ABSCHNITT**
 **Vertreter**
-§ 61. (1) Wer als Vertreter vor dem Patentamt oder vor dem Obersten Patent- und Markensenat einschreitet, muß seinen Wohnsitz im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
+§ 61. (1) Wer als Vertreter vor dem Patentamt einschreitet, muss seinen Wohnsitz oder Niederlassung im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
 (2) Schreitet ein Rechtsanwalt, Patentanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
 (3) Schreitet ein Vertreter ohne Vollmacht ein oder, im Fall des Abs. 2, ohne sich auf die ihm erteilte Bevollmächtigung zu berufen, so ist die von ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt oder sich auf die ihm erteilte Bevollmächtigung beruft.
-(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt nur geltend machen, wenn er einen Vertreter hat, der die Erfordernisse des Abs. 1 erfüllt. Vor der Beschwerdeabteilung und vor der Nichtigkeitsabteilung des Patentamtes sowie vor dem Obersten Patent- und Markensenat kann er diese Rechte nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im EWR oder in der Schweizerischen Eidgenossenschaft befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes ist weder die Bestellung eines Vertreters noch eines Zustellungsbevollmächtigten erforderlich.
-(5) Die einem Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt erteilte Bevollmächtigung ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat geltend zu machen, insbesondere Marken anzumelden, Anmeldungen zurückzuziehen, auf Markenrechte zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertretungskosten anzunehmen sowie einen Stellvertreter zu bestellen.
+(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt nur geltend machen, wenn er einen Vertreter hat, der die Erfordernisse des Abs. 1 erfüllt. Vor der Nichtigkeitsabteilung des Patentamtes kann er diese Rechte nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im EWR oder in der Schweizerischen Eidgenossenschaft befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Das Erfordernis des Hauptwohnsitzes im Inland gilt nicht für Staatsangehörige von EWR-Vertragsstaaten, falls Zustellungen durch Staatsverträge mit dem Vertragsstaat des Wohnsitzes des Zustellungsbevollmächtigten oder auf andere Weise sichergestellt sind. Für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes ist weder die Bestellung eines Vertreters noch eines Zustellungsbevollmächtigten erforderlich.
+(5) Die einem Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt erteilte Bevollmächtigung ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor dem Patentamt und – soweit er gesetzlich dazu befugt ist – vor den Rechtsmittelinstanzen geltend zu machen, insbesondere Marken anzumelden, Anmeldungen zurückzuziehen, auf Markenrechte zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertretungskosten anzunehmen sowie einen Stellvertreter zu bestellen.
 (6) Die Bevollmächtigung gemäß Abs. 5 kann auf ein bestimmtes Schutzrecht und auf die Vertretung in einem bestimmten Verfahren beschränkt werden. Sie wird jedoch weder durch den Tod des Vollmachtgebers noch durch eine Veränderung in seiner Handlungsfähigkeit aufgehoben.
 (7) Soll ein Vertreter, der nicht Rechtsanwalt, Patentantwalt oder Notar ist, auch ermächtigt sein, auf eine Marke ganz oder zum Teil zu verzichten, so muß er hiezu ausdrücklich bevollmächtigt sein.
 
@@ -568,39 +589,39 @@ für die die Marke betreffenden Angelegenheiten als Wohnsitz oder Niederlassung 
 § 67. Der nach den geltenden Bestimmungen bestehende Anspruch des Verbandes auf Entschädigung wegen unbefugter Benutzung der Verbandsmarke umfaßt auch den einem Mitglied erwachsenen Schaden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40092081","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 68","id":"NOR40152734","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-VII. Abschnitt
-**Geographische Angaben und Ursprungsbezeichnungen gemäß der Verordnung (EG) Nr. 510/2006 zum Schutz von geographischen Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 93 S. 12, in der Fassung der Verordnung (EG) Nr. 1791/2006, ABl. Nr. L 363 vom 20.12.2006, S.1**
-§ 68. (1) Anträge auf Eintragung einer Bezeichnung als geographische Angabe oder Ursprungsbezeichnung gemäß der Verordnung (EG) Nr. 510/2006, auf Änderung der Spezifikation oder auf Löschung einer eingetragenen Bezeichnung sind beim Patentamt einzureichen und von diesem zu prüfen.
-(2) Durch Verordnung des Präsidenten des Patentamtes können Form und Inhalt dieser Anträge näher geregelt sowie Ort und Art der im Rahmen der Vollziehung der Verordnung (EG) Nr. 510/2006 durchzuführenden Veröffentlichungen festgelegt werden. Dabei ist auf möglichste Zweckmäßigkeit und Einfachheit sowie bei elektronischen Veröffentlichungen besonders auf die Erkennbarkeit des Datums der Veröffentlichung und des Verfahrensstatus, die erforderliche Datensicherheit und die einfache aber dauerhafte Zugänglichkeit der Daten während des Bestehens des Gemeinschaftsschutzes Bedacht zu nehmen.
-(3) Entspricht der Antrag nicht den vorgeschriebenen Anforderungen, so ist der Antragsteller aufzufordern, die Mängel innerhalb einer bestimmten, auf Antrag verlängerbaren Frist zu beheben. Nicht verbesserte Anträge sind mit Beschluss zurückzuweisen.
+**VII. Abschnitt**
+**Geografische Angaben und Ursprungsbezeichnungen gemäß der Verordnung (EU) Nr. 1151/2012 über Qualitätsregelungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 343 vom 14.12.2012, S. 1**
+§ 68. (1) Anträge auf Eintragung einer Bezeichnung als geografische Angabe oder Ursprungsbezeichnung gemäß der Verordnung (EU) Nr. 1151/2012, auf Änderung der Spezifikation oder auf Löschung einer eingetragenen Bezeichnung sind beim Patentamt einzureichen und von diesem zu prüfen.
+(2) Durch Verordnung des Präsidenten des Patentamtes können Form und Inhalt dieser Anträge näher geregelt sowie Ort und Art der im Rahmen der Vollziehung der Verordnung (EU) Nr. 1151/2012 durchzuführenden Veröffentlichungen festgelegt werden. Dabei ist auf möglichste Zweckmäßigkeit und Einfachheit sowie bei elektronischen Veröffentlichungen besonders auf die Erkennbarkeit des Datums der Veröffentlichung und des Verfahrensstatus, die erforderliche Datensicherheit und die einfache aber dauerhafte Zugänglichkeit der Daten während des Bestehens des Gemeinschaftsschutzes Bedacht zu nehmen.
+(3) Entspricht der Antrag nicht den vorgeschriebenen Anforderungen, so ist die Antragstellerin aufzufordern, die Mängel innerhalb einer bestimmten, auf Antrag verlängerbaren Frist zu beheben. Nicht verbesserte Anträge sind mit Beschluss zurückzuweisen.
 (4) Sofern in diesem Abschnitt nichts anderes bestimmt ist, finden die übrigen Vorschriften dieses Bundesgesetzes auf die Verfahren gemäß diesem Abschnitt sinngemäß Anwendung.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40092083","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 68a","id":"NOR40152735","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 68a. (1) Das Patentamt veröffentlicht den ordnungsgemäßen Antrag in elektronischer Form sowie einen Hinweis auf diese Veröffentlichung im Patentblatt. Innerhalb von vier Monaten ab dem Tag der elektronischen Veröffentlichung kann gegen diesen Antrag beim Patentamt schriftlich Einspruch erhoben werden. Der begründete Einspruch muss zusammen mit allen Beilagen spätestens am letzten Tag der Frist im Patentamt eingelangt sein. Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung der Einspruchsfrist oder der Beschwerdefrist (Abs. 7) findet nicht statt.
-(2) Der zulässige Einspruch ist der antragstellenden Vereinigung zur Erstattung einer schriftlichen Äußerung innerhalb einer angemessenen, aus rücksichtswürdigen Gründen verlängerbaren Frist zuzustellen. Unterbleibt eine rechtzeitige schriftliche Äußerung, so gilt dies als Rücknahme des Antrages.
+§ 68a. (1) Das Patentamt veröffentlicht den ordnungsgemäßen Antrag in elektronischer Form sowie einen Hinweis auf diese Veröffentlichung im Patentblatt. Innerhalb von drei Monaten ab dem Tag der elektronischen Veröffentlichung kann gegen diesen Antrag beim Patentamt schriftlich Einspruch erhoben werden. Der begründete Einspruch muss zusammen mit allen Beilagen spätestens am letzten Tag der Frist im Patentamt eingelangt sein. Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung der Einspruchsfrist oder der Berufungsfrist (Abs. 7) findet nicht statt.
+(2) Der zulässige Einspruch ist der Antragstellerin zur Erstattung einer schriftlichen Äußerung innerhalb einer angemessenen, aus rücksichtswürdigen Gründen verlängerbaren Frist zuzustellen. Unterbleibt eine rechtzeitige schriftliche Äußerung, so gilt dies als Zurückziehung des Antrages.
 (3) Nach fristgerechter Äußerung trifft der zuständige Bearbeiter wegen eines etwa notwendigen Schriftwechsels, Herbeischaffung der von den Parteien angebotenen Beweismittel sowie der Aufnahme von Beweisen die entsprechenden Verfügungen. Er hat auf Antrag einer Partei, oder wenn er dies im Einzelfall zur Entscheidung über den Einspruch für erforderlich hält, von Amts wegen eine mündliche Verhandlung anzuberaumen, die er eröffnet und leitet. Er hat sich von der Identität der Erschienenen zu überzeugen, ihre Parteistellung und die etwaige Vertretungsbefugnis zu prüfen sowie die Verhandlung ohne Zulassung von Abschweifungen oder Weitläufigkeiten so zu führen, dass den Parteien das Recht auf Gehör gewahrt wird. Als Verhandlungsleiter bestimmt er die Reihenfolge, in der die Parteien zu hören, die Beweise aufzunehmen und die Ergebnisse früher aufgenommener Beweise oder Erhebungen vorzutragen und zu erörtern sind. Er entscheidet über Beweisanträge und hat offensichtlich unerhebliche Anträge zurückzuweisen. Darüber hinaus steht ihm die Befugnis zu, die Verhandlung nach Bedarf zu unterbrechen und zu vertagen und den Zeitpunkt für die Fortsetzung der Verhandlung mündlich zu bestimmen. Über die Verhandlung ist ein Protokoll aufzunehmen. Der Bearbeiter hat unter freier Würdigung des vorliegenden Tatsachen- und Beweismaterials zu entscheiden.
-(4) Die Parteien haben die Kosten des Einspruchsverfahrens selbst zu tragen. Das Gebührenanspruchsgesetz 1975, BGBl. Nr. 136, ist anzuwenden.
-(5) Entspricht der Antrag den Anforderungen der Verordnung (EG) Nr. 510/2006 und den zu ihrer Anwendung erlassenen nationalen und gemeinschaftsrechtlichen Bestimmungen, so stellt dies das Patentamt, gegebenenfalls unter gleichzeitiger Abweisung eines erhobenen Einspruches, mit Beschluss fest und veröffentlicht diese positive Entscheidung in elektronischer Form. Andernfalls ist, sofern nicht nach Abs. 8 vorzugehen ist, der Antrag mit Beschluss abzuweisen.
-(6) In der positiven Entscheidung kann unter den Voraussetzungen des Art. 5 Abs. 6 der Verordnung (EG) Nr. 510/2006 eine den Umständen des Einzelfalles angemessene Anpassungsfrist festgesetzt werden.
-(7) Gegen die Entscheidung gemäß Abs. 5 steht jeder natürlichen oder juristischen Person mit einem berechtigten Interesse und Sitz oder Niederlassung im Inland innerhalb von zwei Monaten ab der elektronischen Veröffentlichung der Entscheidung das Rechtsmittel der Beschwerde offen.
-(8) Wird im Rahmen der Prüfung der vorgebrachten Einspruchsgründe festgestellt, dass die gemäß Abs. 1 veröffentlichten Angaben des einzigen Dokuments nicht bloß geringfügig abgeändert werden müssen, so ist das vorstehend festgelegte Verfahren erneut durchzuführen.
+(4) Die Parteien haben die Kosten des Einspruchsverfahrens selbst zu tragen. Das Gebührenanspruchsgesetz – GebAG, ist anzuwenden.
+(5) Entspricht der Antrag den Anforderungen der Verordnung (EU) Nr. 1151/2012 und den zu ihrer Anwendung erlassenen nationalen und gemeinschaftsrechtlichen Bestimmungen, so stellt dies das Patentamt, gegebenenfalls unter gleichzeitiger Abweisung eines erhobenen Einspruches, mit Beschluss fest und veröffentlicht diese positive Entscheidung in elektronischer Form. Andernfalls ist, sofern nicht nach Abs. 8 vorzugehen ist, der Antrag mit Beschluss abzuweisen.
+(6) In der positiven Entscheidung kann unter den Voraussetzungen des Art. 15 Abs. 4 der Verordnung (EU) Nr. 1151/2012 eine den Umständen des Einzelfalles angemessene Übergangsfrist festgesetzt werden.
+(7) Gegen die Entscheidung gemäß Abs. 5 steht jeder natürlichen oder juristischen Person mit einem berechtigten Interesse und Sitz oder Niederlassung im Inland innerhalb von zwei Monaten ab der elektronischen Veröffentlichung der Entscheidung das Rechtsmittel des Rekurses offen.
+(8) Wird im Rahmen der Prüfung der vorgebrachten Einspruchsgründe festgestellt, dass die gemäß Abs. 1 veröffentlichten Angaben des Einzigen Dokuments nicht bloß geringfügig abgeändert werden müssen, so ist das vorstehend festgelegte Verfahren erneut durchzuführen.
 
 ## § 68b
-<!-- {"label":"§ 68b","id":"NOR40092084","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 68b","id":"NOR40152736","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 68b. (1) Einsprüche nach Art. 7 Abs. 2 der Verordnung (EG) Nr. 510/2006 sind innerhalb von vier Monaten ab der bezughabenden Veröffentlichung im Amtsblatt der Europäischen Gemeinschaften gemäß Art. 6 Abs. 2 dieser Verordnung beim Patentamt zu erheben und innerhalb dieser Frist zu begründen. Der begründete Einspruch muss zusammen mit allen Beilagen spätestens am letzten Tag der Frist im Patentamt eingelangt sein. Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung der Einspruchsfrist findet nicht statt.
-(2) Verspätete oder nicht mittels oder nach dem Muster des vorgesehenen Formblattes eingereichte Einsprüche gelten als nicht erhoben. Darüber ist der Einsprechende in Kenntnis zu setzen. Diese Mitteilung oder ihr Unterbleiben ist für den Eintritt der Rechtswirkung ohne Belang.
-(3) Zuständige Behörde für Verfahren nach Art. 7 Abs. 5 der Verordnung (EG) Nr. 510/2006 ist das Patentamt.
+§ 68b. (1) Einsprüche nach Art. 51 der Verordnung (EU) Nr. 1151/2012 sind innerhalb von zwei Monaten ab der Bezug habenden Veröffentlichung im Amtsblatt der Europäischen Union gemäß Art. 51 Abs. 1 Unterabsatz 2 dieser Verordnung beim Patentamt zu erheben und spätestens innerhalb einer daran anschließenden Frist von zwei Monaten zu begründen. Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung der Einspruchsfrist oder der Frist zur Begründung findet nicht statt.
+(2) Verspätete oder nicht nach dem Muster des vorgesehenen Formblattes eingereichte Einsprüche gelten als nicht erhoben.
+(3) Zuständige Behörde für Verfahren nach Art. 51 Abs. 3 der Verordnung (EU) Nr. 1151/2012 ist das Patentamt.
 
 ## § 68c
-<!-- {"label":"§ 68c","id":"NOR40092086","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 68c","id":"NOR40152737","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 68c. (1) Auf Anträge zur Änderung der Spezifikation gemäß Art. 9 Abs. 2 1. Satz der Verordnung (EG) Nr. 510/2006 ist das Verfahren gemäß § 68 Abs. 3 und 4 sowie § 68a entsprechend anzuwenden.
-(2) Auf Anträge auf Löschung einer eingetragenen Bezeichnung gemäß Art. 12 Abs. 2 der Verordnung (EG) Nr. 510/2006 ist das Verfahren gemäß § 68 Abs. 3 und 4 sowie § 68a Abs. 1 bis 5, 7 und 8 entsprechend anzuwenden.
+§ 68c. (1) Auf Anträge zur Änderung der Spezifikation gemäß Art. 53 Abs. 2 1. Satz der Verordnung (EU) Nr. 1151/2012 ist das Verfahren gemäß § 68 Abs. 3 und 4 sowie § 68a entsprechend anzuwenden.
+(2) Auf Anträge auf Löschung einer eingetragenen Bezeichnung gemäß Art. 54 Abs. 1 der Verordnung (EU) Nr. 1151/2012 ist das Verfahren gemäß § 68 Abs. 3 und 4 sowie § 68a Abs. 1 bis 5, 7 und 8 entsprechend anzuwenden.
 
 ## § 68d
 <!-- {"label":"§ 68d","id":"NOR40092088","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
@@ -614,9 +635,9 @@ VII. Abschnitt
 § 68e. Wenn ein berechtigtes Interesse glaubhaft gemacht wird, so hat das Patentamt in Verfahren nach den §§ 68 bis 68c Akteneinsicht zu gewähren sowie die Anfertigung von Abschriften zu gestatten. § 50 Abs. 2 bis 5 ist sinngemäß anzuwenden.
 
 ## § 68f
-<!-- {"label":"§ 68f","id":"NOR40092089","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 68f","id":"NOR40152738","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 68f. (1) Wer im geschäftlichen Verkehr Handlungen vornimmt, die gegen Art. 8 Abs. 1 oder Art. 13 der Verordnung (EG) Nr. 510/2006 verstoßen, kann von zur Verwendung der geschützten geographischen Angabe oder Ursprungsbezeichnung Berechtigten oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden, von der Bundesarbeitskammer, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs oder vom Österreichischen Gewerkschaftsbund auf Unterlassung und, soweit ihm die Verfügung darüber zusteht, auch auf Beseitigung des den genannten Bestimmungen widerstreitenden Zustandes in Anspruch genommen werden. § 52 Abs. 2 bis 6 ist sinngemäß anzuwenden.
+§ 68f. (1) Wer im geschäftlichen Verkehr Handlungen vornimmt, die gegen Art. 12 Abs. 1 oder Art. 13 der Verordnung (EU) Nr. 1151/2012 verstoßen, kann von zur Verwendung der geschützten geografischen Angabe oder Ursprungsbezeichnung Berechtigten oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden, von der Bundesarbeitskammer, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs oder vom Österreichischen Gewerkschaftsbund auf Unterlassung und, soweit ihm die Verfügung darüber zusteht, auch auf Beseitigung des den genannten Bestimmungen widerstreitenden Zustandes in Anspruch genommen werden. § 52 Abs. 2 bis 6 ist sinngemäß anzuwenden.
 (2) Wird eine der im Abs. 1 genannten Handlungen schuldhaft vorgenommen, so stehen dem zur Verwendung der geschützten geographischen Angabe oder Ursprungsbezeichnung Berechtigten Ansprüche in Geld in sinngemäßer Anwendung des § 53 Abs. 2, 4 und 5 zu.
 (3) Der Inhaber eines Unternehmens kann gemäß Abs. 1 auf Unterlassung geklagt werden, wenn eine der im Abs. 1 genannten Handlungen im Betrieb seines Unternehmens von einem Bediensteten oder Beauftragten begangen wird oder droht. Er ist zur Beseitigung nach Abs. 1 verpflichtet, wenn er Eigentümer der Eingriffsgegenstände oder Eingriffsmittel ist.
 (4) Hat ein Bediensteter oder Beauftragter im Betrieb eines Unternehmens eine der im Abs. 1 genannten Handlungen vorgenommen, so kann der Inhaber des Unternehmens, unbeschadet einer allfälligen Haftung dieser Personen, auf Schadenersatz unter sinngemäßer Anwendung des § 53 Abs. 2 und 4 und auf Rechnungslegung in Anspruch genommen werden, wenn ihm die Rechtsverletzung bekannt war oder bekannt sein musste.
@@ -642,56 +663,56 @@ ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer die Tat
 (5) Die in den Abs. 1 und 2 bezeichneten Strafbestimmungen sind auf Bedienstete oder Beauftragte nicht anzuwenden, die die Handlung im Auftrag ihres Dienstgebers oder Auftraggebers vorgenommen haben, sofern ihnen wegen ihrer wirtschaftlichen Abhängigkeit nicht zugemutet werden konnte, die Vornahme dieser Handlung abzulehnen.
 
 ## § 68i
-<!-- {"label":"§ 68i","id":"NOR12041115","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 68i","id":"NOR40152739","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 68i. (1) Die im § 68h bezeichneten Vergehen werden nur auf Verlangen eines zur Verwendung der geschützten geographischen Angabe oder Ursprungsbezeichnung Berechtigten verfolgt.
-(2) Für die Geltendmachung der Ansprüche nach § 68f Abs. 2 gelten die Bestimmungen des XXI. Hauptstückes der Strafprozeßordnung 1975, BGBl. Nr. 631. Gegen den Ausspruch über den Entschädigungsanspruch steht beiden Teilen die Berufung zu.
+(2) Für die Geltendmachung der Ansprüche nach § 68f Abs. 2 gelten die Bestimmungen des 17. Hauptstückes der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975. Gegen den Ausspruch über den Entschädigungsanspruch steht beiden Teilen die Berufung zu.
 (3) Die Bestimmungen über die Beseitigung gemäß § 68f Abs. 1 dieses Bundesgesetzes sowie § 119 Abs. 2 (Ausschluß der Öffentlichkeit) und § 149 (Urteilsveröffentlichung) des Patentgesetzes 1970, BGBl. Nr. 259, gelten im Strafverfahren sinngemäß.
 
 ## § 68j
-<!-- {"label":"§ 68j","id":"NOR12041116","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 68j","id":"NOR40152740","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 68j. (1) Für Klagen und einstweilige Verfügungen nach diesem Abschnitt sind ohne Rücksicht auf den Streitwert die Handelsgerichte zuständig.
-(2) Die Gerichtsbarkeit in Strafsachen nach diesem Abschnitt obliegt dem Einzelrichter des Gerichtshofes erster Instanz.
+§ 68j. (1) Für Klagen nach diesem Abschnitt ist ohne Rücksicht auf den Streitwert das Handelsgericht Wien in erster Instanz ausschließlich zuständig. In diesen Rechtssachen kommt dem Handelsgericht Wien auch die ausschließliche Zuständigkeit für einstweilige Verfügungen zu.
+(2) Die Gerichtsbarkeit in Strafsachen nach diesem Abschnitt steht dem Landesgericht für Strafsachen Wien zu.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12041117","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 69","id":"NOR40152741","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **VIII. Abschnitt**
 **Gemeinschaftsmarken**
-§ 69. Anmeldungen für Gemeinschaftsmarken können gemäß Art. 25 Abs. 1b der Verordnung (EG) Nr. 40/94 über die Gemeinschaftsmarke, ABl. Nr. L 11 vom 14. Jänner 1994, S 1, in der Fassung der Verordnung (EG) Nr. 3288/94 zur Umsetzung der im Rahmen der Uruguay-Runde geschlossenen Übereinkünfte, ABl. Nr. L 349 vom 31. Dezember 1994, S 83, beim Patentamt eingereicht werden. Das Patentamt vermerkt auf der Anmeldung den Tag des Einlangens und leitet die Unterlagen ungeprüft innerhalb der im Art. 25 Abs. 2 dieser Verordnung vorgesehenen Frist von zwei Wochen an das Harmonisierungsamt für den Binnenmarkt (Marken, Muster und Modelle) in Alicante weiter.
+§ 69. Anmeldungen für Gemeinschaftsmarken können gemäß Art. 25 Abs. 1b der Verordnung (EG) Nr. 207/2009 über die Gemeinschaftsmarke, ABl. Nr. L 78 vom 26.2.2009 S. 1, beim Patentamt eingereicht werden. Das Patentamt vermerkt auf der Anmeldung den Tag des Einlangens und leitet die Unterlagen ungeprüft innerhalb der im Art. 25 Abs. 2 dieser Verordnung vorgesehenen Frist von zwei Wochen an das Harmonisierungsamt für den Binnenmarkt (Marken, Muster und Modelle) in Alicante weiter.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR12041118","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 69a","id":"NOR40152742","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 69a. (1) Wurde für eine angemeldete oder eingetragene Gemeinschaftsmarke gemäß Art. 34 oder 35 der Verordnung (EG) Nr. 40/94 der Zeitrang einer in das Markenregister des Patentamtes eingetragenen Marke oder einer Marke, die auf Grund internationaler Registrierung in Österreich Schutz genießt, in Anspruch genommen und ist diese, den Zeitrang begründende Marke wegen Verzichts des Inhabers oder wegen nicht rechtzeitiger Erneuerung gelöscht worden, so kann, gestützt auf die Löschungstatbestände der §§ 30 bis 34 und des § 66, die Ungültigkeit der Marke nachträglich festgestellt werden.
+§ 69a. (1) Wurde für eine angemeldete oder eingetragene Gemeinschaftsmarke gemäß Art. 34 oder 35 der Verordnung (EG) Nr. 207/2009 der Zeitrang einer in das Markenregister des Patentamtes eingetragenen Marke oder einer Marke, die aufgrund internationaler Registrierung in Österreich Schutz genießt, in Anspruch genommen und ist diese, den Zeitrang begründende Marke wegen Verzichts des Inhabers oder wegen nicht rechtzeitiger Erneuerung gelöscht worden, so kann, gestützt auf die Löschungstatbestände der §§ 30 bis 34 und des § 66, die Ungültigkeit der Marke nachträglich festgestellt werden.
 (2) Anträge nach Abs. 1 sind gegen den eingetragenen Gemeinschaftsmarkeninhaber zu richten.
 (3) Wird die nachträgliche Feststellung der Ungültigkeit einer Marke nach Abs. 1 im Zusammenhang mit § 33a beantragt, so ist statt auf den im § 33a Abs. 1 und 6 genannten Tag der Antragstellung auf den Wirksamkeitszeitpunkt der Löschung der den Zeitrang begründenden Marke wegen Verzichts des Inhabers oder wegen nicht rechtzeitiger Erneuerung abzustellen.
 
 ## § 69b
-<!-- {"label":"§ 69b","id":"NOR40078580","since":"2006-06-24","amended_by":"BGBl. I Nr. 96/2006"} -->
+<!-- {"label":"§ 69b","id":"NOR40152743","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 69b. Zu einem vom Harmonisierungsamt für den Binnenmarkt (Marken, Muster und Modelle) übermittelten Antrag auf Umwandlung einer angemeldeten oder eingetragenen Gemeinschaftsmarke in eine nationale Anmeldung hat der Anmelder nach Aufforderung durch das Patentamt innerhalb einer auf Antrag verlängerbaren Frist von zwei Monaten
 - 1. die für eine nationale Anmeldung zu zahlenden Gebühren zu zahlen,
 - 2. die geforderten Darstellungen der Marke, bei Klangmarken überdies eine klangliche Wiedergabe der Marke auf einem Datenträger, gemäß § 16 Abs. 2 vorzulegen,
 - 3. eine deutschsprachige Übersetzung des Umwandlungsantrages und der ihm beigefügten Unterlagen vorzulegen, wenn der Umwandlungsantrag oder die ihm beigefügten Unterlagen nicht bereits in deutscher Sprache übermittelt wurden, und
-- 4. sofern er nicht gemäß § 61 durch einen befugten Vertreter vertreten ist oder einen Zustellungsbevollmächtigten namhaft gemacht hat, eine Anschrift gemäß Art. 110 Abs. 3c der Verordnung (EG) Nr. 40/94 bekannt zu geben.
+- 4. sofern er nicht gemäß § 61 durch einen befugten Vertreter vertreten ist oder einen Zustellungsbevollmächtigten namhaft gemacht hat, eine Anschrift gemäß Art. 114 Abs. 3 lit. c der Verordnung (EG) Nr. 207/2009 bekannt zu geben.
 Andernfalls ist die aus dem Umwandlungsantrag hervorgegangene Anmeldung mit Beschluss zurückzuweisen.
 
 ## § 69c
-<!-- {"label":"§ 69c","id":"NOR12041120","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 69c","id":"NOR40152744","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 69c. (1) Der Antrag ist wie eine nationale Markenanmeldung zu behandeln und mit Ausnahme des im Abs. 2 geregelten Falles auf Gesetzmäßigkeit (§ 20) zu prüfen.
-(2) Betrifft der Umwandlungsantrag eine Marke, die bereits als Gemeinschaftsmarke eingetragen war, so ist die Marke nicht auf Gesetzmäßigkeit (§ 20) zu prüfen.
+(2) Betrifft der Umwandlungsantrag eine Marke, die bereits als Gemeinschaftsmarke eingetragen war, so ist die Marke nicht auf Gesetzmäßigkeit (§ 20) zu prüfen und besteht nach erfolgter Registrierung keine Möglichkeit des Widerspruchs (§ 29a).
 
 ## § 69d
-<!-- {"label":"§ 69d","id":"NOR12041121","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 69d","id":"NOR40152745","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 69d. (1) Gemeinschaftsmarkengericht erster Instanz im Sinne des Art. 91 Abs. 1 der Verordnung (EG) Nr. 40/94 ist ohne Rücksicht auf den Streitwert das Handelsgericht Wien. In Rechtssachen, in denen das Gemeinschaftsmarkengericht für Klagen zuständig ist, kommt diesem auch die ausschließliche Zuständigkeit für einstweilige Verfügungen zu.
+§ 69d. (1) Gemeinschaftsmarkengericht erster Instanz im Sinne des Art. 95 Abs. 1 der Verordnung (EG) Nr. 207/2009 ist ohne Rücksicht auf den Streitwert das Handelsgericht Wien. In Rechtssachen, in denen das Gemeinschaftsmarkengericht für Klagen zuständig ist, kommt diesem auch die ausschließliche Zuständigkeit für einstweilige Verfügungen zu.
 (2) Die Gerichtsbarkeit in Strafsachen betreffend Gemeinschaftsmarken steht dem Landesgericht für Strafsachen Wien zu.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12041122","since":"1999-04-13","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 70","id":"NOR40152746","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **IX. Abschnitt**
 **Marken nach dem Protokoll zum Madrider Markenabkommen**
@@ -700,7 +721,7 @@ Andernfalls ist die aus dem Umwandlungsantrag hervorgegangene Anmeldung mit Besc
 - 2. eine deutschsprachige Übersetzung aller Unterlagen, sofern sie nicht in deutscher Sprache abgefaßt sind,
 vorzulegen. Entspricht der Antrag nicht den genannten Voraussetzungen, ist er mit Beschluß zurückzuweisen.
 (2) Der Antrag ist wie eine nationale Markenanmeldung zu behandeln und mit Ausnahme des im Abs. 3 geregelten Falles auf Gesetzmäßigkeit (§ 20) zu prüfen.
-(3) Betrifft der Antrag eine internationale Registrierung, bei der zum Zeitpunkt der Löschung die Frist zur Schutzverweigerung gemäß Art. 5 Abs. 2 des Protokolls bereits ungenützt verstrichen ist, so ist die Marke nicht auf Gesetzmäßigkeit (§ 20) zu prüfen.
+(3) Betrifft der Antrag eine internationale Registrierung, bei der zum Zeitpunkt der Löschung bereits eine Erklärung über die Schutzgewährung nach Regel 18ter Abs. 1 oder 2 der Gemeinsamen Ausführungsordnung zum Madrider Abkommen über die internationale Registrierung von Marken und zum Protokoll zu diesem Abkommen, BGBl. III Nr. 109/1997, übermittelt wurde oder die Frist zur Schutzverweigerung gemäß Artikel 5 Abs. 2 des Protokolls bereits ungenützt verstrichen ist, so ist die Marke nicht auf Gesetzmäßigkeit (§ 20) zu prüfen und besteht nach erfolgter Registrierung keine Möglichkeit des Widerspruchs (§ 29a).
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40024995","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
@@ -759,6 +780,14 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 § 77b. (1) Widerspruch kann nur gegen Marken erhoben werden, deren Veröffentlichung (§ 29a Abs. 1 oder Abs. 2) nicht vor dem 1. Juli 2010 erfolgt ist.
 (2) Auf bis zum 1. Jänner 2010 bei der Beschwerdeabteilung anhängige Beschwerden ist § 36 in der bis zum 31. Dezember 2009 geltenden Fassung weiterhin anzuwenden.
 
+## § 77c
+<!-- {"label":"§ 77c","id":"NOR40152752","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+§ 77c. (1) § 176b des Patentgesetzes 1970 ist anzuwenden.
+(2) Das Ende einer im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 126/2013 laufenden Einspruchsfrist gemäß § 68a Abs. 1 bestimmt sich nach § 68a Abs. 1 in der vor Inkrafttreten des genannten Bundesgesetzes geltenden Fassung.
+(3) Die §§ 56a, 60a Abs. 2 und § 68j in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2013 sind auf Verfahren anzuwenden, bei denen die Klage oder Privatanklage nach dem 31. Dezember 2013 eingebracht wurde.
+(4) § 69c Abs. 2 und § 70 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2013 sind – soweit sie den Ausschluss umgewandelter Gemeinschaftsmarken und umgewandelter internationaler Registrierungen vom Widerspruch betreffen – ausschließlich auf nach dem Inkrafttreten dieses Bundesgesetzes veröffentlichte nationale Marken anzuwenden.
+
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12041131","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
 
@@ -772,12 +801,12 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 § 79. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40092092","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 80","id":"NOR40152747","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 80. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der §§ 10, 10a, 10b, 12, 14, 23 und 57 der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Justiz,
+- 1. hinsichtlich der §§ 10, 10a, 10b, 12, 14, 23, 37, 38, 40 bis 43 und 57 der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Justiz,
 - 2. hinsichtlich des § 6 Abs. 2 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten,
-- 3. hinsichtlich der §§ 13, 51 bis 56, 58 bis 60b, des § 67 und der §§ 68f bis 68j der Bundesminister für Justiz,
+- 3. hinsichtlich der §§ 13, 51 bis 56a, 58 bis 60b, des § 67 und der §§ 68f bis 68j der Bundesminister für Justiz,
 - 4. hinsichtlich des § 68d Abs. 2 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Gesundheit, Familie und Jugend,
 - 5. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie.
 
