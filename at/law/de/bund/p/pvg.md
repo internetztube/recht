@@ -757,12 +757,6 @@ erstreckt.
 - 2. im Falle des Abs. 1 Z 1 lit. b die Präsidentin oder der Präsident des Bundesfinanzgerichtes
 ist.
 
-## § 42h
-<!-- {"label":"§ 42h","id":"NOR40216064","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
-
-**Weiterführung der Geschäfte bei der Datenschutzkommission**
-§ 42h. Bis 31. Dezember 2013 erstreckt sich die Zuständigkeit des beim Bundeskanzleramt am 30. April 2013 eingerichteten Dienststellenausschusses auch auf die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Datenschutzkommission.
-
 ## § 42i
 <!-- {"label":"§ 42i","id":"NOR40149962","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
