@@ -136,7 +136,7 @@ language_status: "official"
 (2) Die Bestimmungen über die Fortsetzung, die Fortführung, die Wiederaufnahme und die Erneuerung des Strafverfahrens sowie über die Nichtigkeitsbeschwerde zur Wahrung des Gesetzes bleiben hievon unberührt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40123666","since":"2010-12-24","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40153711","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **2. Hauptstück**
 **Kriminalpolizei, Staatsanwaltschaft, Gericht und Rechtsschutzbeauftragter**
@@ -169,7 +169,7 @@ language_status: "official"
 (3) Die Staatsanwaltschaft ist auch für die Erledigung von Rechtshilfeersuchen in- und ausländischer Justizbehörden zuständig, soweit im Einzelnen nichts anderes bestimmt wird.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40142545","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
+<!-- {"label":"§ 20a","id":"NOR40153712","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA)**
 § 20a. (1) Der WKStA obliegt für das gesamte Bundesgebiet die Leitung des Ermittlungsverfahrens, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie die Einbringung der Anklage und deren Vertretung im Hauptverfahren und im Verfahren vor dem Oberlandesgericht wegen folgender Vergehen oder Verbrechen:
@@ -534,7 +534,7 @@ language_status: "official"
 - 12. Übersetzungshilfe zu erhalten (§ 56).
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40050509","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 50","id":"NOR40153713","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **Rechtsbelehrung**
 § 50. Jeder Beschuldigte ist durch die Kriminalpolizei oder die Staatsanwaltschaft sobald wie möglich über das gegen ihn geführte Ermittlungsverfahren und den gegen ihn bestehenden Tatverdacht sowie über seine wesentlichen Rechte im Verfahren (§§ 49, 164 Abs. 1) zu informieren. Dies darf nur so lange unterbleiben als besondere Umstände befürchten lassen, dass ansonsten der Zweck der Ermittlungen gefährdet wäre, insbesondere weil Ermittlungen oder Beweisaufnahmen durchzuführen sind, deren Erfolg voraussetzt, dass der Beschuldigte keine Kenntnis von den gegen ihn geführten Ermittlungen hat.
@@ -548,7 +548,7 @@ language_status: "official"
 (3) Einfache Auskünfte können auch mündlich erteilt werden. Hiefür gelten die Bestimmungen über Akteneinsicht sinngemäß.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40105978","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 52","id":"NOR40153714","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 § 52. (1) Soweit dem Beschuldigten Akteneinsicht zusteht, sind ihm auf Antrag und gegen Gebühr Kopien (Ablichtungen oder andere Wiedergaben des Akteninhalts) auszufolgen oder herstellen zu lassen; dieses Recht bezieht sich jedoch nicht auf Ton- oder Bildaufnahmen und steht dem Beschuldigten insoweit nicht zu, als es durch einen Verteidiger ausgeübt wird (§ 57 Abs. 2).
 (2) In folgenden Fällen hat der Beschuldigte keine Gebühren nach Abs. 1 zu entrichten:
@@ -583,7 +583,7 @@ language_status: "official"
 (4) Die Kriminalpolizei hat im Ermittlungsverfahren den beantragten Beweis aufzunehmen oder den Antrag mit Anlassbericht (§ 100 Abs. 2 Z 2) der Staatsanwaltschaft vorzulegen. Die Staatsanwaltschaft hat ihrerseits die Beweisaufnahme zu veranlassen oder den Beschuldigten zu verständigen, aus welchen Gründen sie unterbleibt.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40050515","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 56","id":"NOR40153715","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **Übersetzungshilfe**
 § 56. (1) Ein Beschuldigter, der sich in der Verfahrenssprache nicht hinreichend verständigen kann, hat das Recht auf Übersetzungshilfe. Soweit dies im Interesse der Rechtspflege, vor allem zur Wahrung der Verteidigungsrechte des Beschuldigten erforderlich ist, ist Übersetzungshilfe durch Beistellung eines Dolmetschers zu leisten. Dies gilt insbesondere für die Rechtsbelehrung (§ 50), für Beweisaufnahmen, an denen der Beschuldigte teilnimmt, und für Verhandlungen. Auf Verlangen ist dem Beschuldigten Übersetzungshilfe auch für den Kontakt mit einem ihm beigegebenen Verteidiger oder anlässlich der Bekanntgabe eines Antrags oder einer Anordnung der Staatsanwaltschaft oder eines gerichtlichen Beschlusses zu leisten. Für die Akteneinsicht ist dem Beschuldigten nur dann Übersetzungshilfe zu leisten, wenn er keinen Verteidiger hat und ihm aus besonderen Gründen nicht zugemutet werden kann, selbst für die Übersetzung der relevanten Aktenteile zu sorgen, die ihm in Kopie ausgefolgt wurden.
@@ -684,7 +684,7 @@ language_status: "official"
 - 4. „Subsidiarankläger“ jeder Privatbeteiligte, der eine von der Staatsanwaltschaft zurückgezogene Anklage aufrecht hält.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40105980","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 66","id":"NOR40153716","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **2. Abschnitt**
 **Opfer und Privatbeteiligte**
@@ -1122,7 +1122,7 @@ Die Bestimmungen der §§ 138 Abs. 5 und 139 gelten für diese Anordnung sinngem
 (2) Soweit dies zur Entscheidung über einen Antrag nach Abs. 1 aus rechtlichen oder tatsächlichen Gründen erforderlich ist, kann das Gericht weitere Ermittlungen durch die Kriminalpolizei anordnen oder von Amts wegen vornehmen. Es kann auch von der Staatsanwaltschaft und der Kriminalpolizei tatsächliche Aufklärungen aus den Akten und die Übermittlung eines Berichts über die Durchführung der bewilligten Maßnahme und der weiteren Ermittlungen verlangen. Nach Verhängung der Untersuchungshaft kann das Gericht anordnen, dass ihm Kopien der im § 52 Abs. 2 Z 2 und 3 angeführten Aktenstücke auch in weiterer Folge übermittelt werden.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40125834","since":"2011-01-19","amended_by":"BGBl. I Nr. 1/2011"} -->
+<!-- {"label":"§ 106","id":"NOR40153717","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **Einspruch wegen Rechtsverletzung**
 § 106. (1) Einspruch an das Gericht steht im Ermittlungsverfahren jeder Person zu, die behauptet, durch Staatsanwaltschaft in einem subjektiven Recht verletzt zu sein, weil
@@ -1135,7 +1135,7 @@ Eine Verletzung eines subjektiven Rechts liegt nicht vor, soweit das Gesetz von 
 (5) Wenn die Staatsanwaltschaft dem Einspruch nicht entspricht oder der Einspruchswerber eine Entscheidung des Gerichts verlangt, hat die Staatsanwaltschaft den Einspruch unverzüglich an das Gericht weiter zu leiten. Stellungnahmen der Staatsanwaltschaft und der Kriminalpolizei hat das Gericht dem Einspruchswerber zur Äußerung binnen einer festzusetzenden, sieben Tage nicht übersteigenden Frist zuzustellen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40050566","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 107","id":"NOR40153718","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 § 107. (1) Nach Beendigung des Ermittlungsverfahrens ist ein Einspruch nicht mehr zulässig. Zuvor erhobene Einsprüche gemäß § 106 Abs. 1 Z 1 sind als gegenstandslos zu betrachten. Im Falle, dass Anklage eingebracht wurde, hat über den Einspruch jenes Gericht zu entscheiden, das im Ermittlungsverfahren zuständig gewesen wäre. Unzulässige Einsprüche und solche, denen die Staatsanwaltschaft entsprochen hat, sind zurückzuweisen. Im Übrigen hat das Gericht in der Sache zu entscheiden.
 (2) Sofern sich die Umstände der behaupteten Rechtsverletzung nur durch unmittelbare Beweisaufnahme klären lassen, kann das Gericht von Amts wegen eine mündliche Verhandlung anberaumen und in dieser über den Einspruch entscheiden. Diese Verhandlung ist nicht öffentlich, doch hat das Gericht jedenfalls dem Einspruchswerber, der Staatsanwaltschaft und, sofern sich der Einspruch gegen sie richtet, der Kriminalpolizei Gelegenheit zur Teilnahme und Stellungnahme zu geben.
@@ -1401,7 +1401,7 @@ erforderlich scheint.
 - 4. „Obduktion“ die Öffnung einer Leiche durch einen Sachverständigen zum Zweck der Feststellung von Anlass und Ursache des Todes oder von anderen für die Aufklärung einer Straftat wesentlichen Umständen.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40124601","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 126","id":"NOR40153719","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **Sachverständige und Dolmetscher**
 § 126. (1) Sachverständige sind zu bestellen, wenn für Ermittlungen oder für Beweisaufnahmen besonderes Fachwissen erforderlich ist, über welches die Strafverfolgungsbehörden durch ihre Organe, besondere Einrichtungen oder bei ihnen dauernd angestellte Personen nicht verfügen. Dolmetscher sind im Rahmen der Übersetzungshilfe und dann zu bestellen, wenn eine Person vernommen wird, die der Verfahrenssprache nicht kundig ist (§ 56), oder für die Ermittlungen wesentliche Schriftstücke in die Verfahrenssprache zu übersetzen sind.
@@ -1580,7 +1580,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (4) Sensible Daten (§ 4 Z 2 DSG 2000) dürfen in einen Datenabgleich nicht einbezogen werden. Dies gilt nicht für Daten über die Staatsangehörigkeit, Daten zur tatbildmäßigen Bezeichnung einer Tätergruppe sowie für Daten, die Staatsanwaltschaften oder Sicherheitsbehörden durch erkennungsdienstliche Maßnahmen, durch Durchsuchung einer Person, durch körperliche Untersuchung oder durch molekulargenetische Analyse rechtmäßig ermittelt haben, sofern diese Daten ausschließlich für einen Datenabgleich nach Abs. 1 verwendet werden. Daten von Personenvereinigungen, deren Zweck in unmittelbarem Zusammenhang mit einem der besonders geschützten Merkmale steht, dürfen in einen Datenabgleich in keinem Fall einbezogen werden.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40092937","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 142","id":"NOR40150499","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Durchführung**
 § 142. (1) Der Datenabgleich ist von der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung anzuordnen. Die Staatsanwaltschaft oder die Kriminalpolizei hat dieses Ergebnis des Datenabgleichs, soweit es für das Verfahren von Bedeutung ist, in Schriftform zu übertragen.
@@ -1588,8 +1588,8 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 - 1. die Bezeichnung jener Merkmale, nach deren Übereinstimmung gesucht wird,
 - 2. die Datenanwendung (§ 4 Z 7 DSG 2000) und jene ihrer Daten, welche die gesuchten Merkmale enthalten,
 - 3. die zur Datenübermittlung verpflichteten Auftraggeber (§ 4 Z 4 DSG 2000).
-(3) Eine Anordnung nach Abs. 2 ist samt ihrer gerichtlichen Bewilligung der Datenschutzkommission und allen Personen zuzustellen, welche durch den Datenabgleich ausgeforscht werden; die Zustellung an die ausgeforschten Personen kann jedoch aufgeschoben werden, solange durch sie der Zweck dieses oder eines anderen bereits anhängigen Strafverfahrens gefährdet wäre.
-(4) Der Datenschutzkommission steht gegen die gerichtliche Bewilligung einer Anordnung gemäß Abs. 2 das Rechtsmittel der Beschwerde gemäß § 87 zu.
+(3) Eine Anordnung nach Abs. 2 ist samt ihrer gerichtlichen Bewilligung der Datenschutzbehörde und allen Personen zuzustellen, welche durch den Datenabgleich ausgeforscht werden; die Zustellung an die ausgeforschten Personen kann jedoch aufgeschoben werden, solange durch sie der Zweck dieses oder eines anderen bereits anhängigen Strafverfahrens gefährdet wäre.
+(4) Der Datenschutzbehörde steht gegen die gerichtliche Bewilligung einer Anordnung gemäß Abs. 2 das Rechtsmittel der Beschwerde gemäß § 87 zu.
 
 ## § 143
 <!-- {"label":"§ 143","id":"NOR40050602","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -1772,7 +1772,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (3) Im Übrigen ist eine Konfrontation des Beschuldigten oder eines Zeugen mit anderen Zeugen oder Beschuldigten zulässig, wenn die jeweiligen Aussagen in erheblichen Umständen von einander abweichen und anzunehmen ist, dass die Aufklärung der Widersprüche dadurch gefördert werden kann. Die einander gegenüber gestellten Personen sind über jeden einzelnen Umstand ihrer von einander abweichenden oder einander widersprechenden Aussagen besonders zu vernehmen; die beiderseitigen Antworten sind zu protokollieren.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40050623","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 164","id":"NOR40153720","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **Vernehmung des Beschuldigten**
 § 164. (1) Dem Beschuldigten ist vor Beginn der Vernehmung mitzuteilen, welcher Tat er verdächtig ist. Sodann ist er im Sinn des Abs. 2 und darüber zu informieren, dass er berechtigt sei, sich zur Sache zu äußern oder nicht auszusagen und sich zuvor mit einem Verteidiger zu beraten, soweit dieser Kontakt nicht gemäß § 59 Abs. 1 beschränkt werden kann. Der Beschuldigte ist auch darauf aufmerksam zu machen, dass seine Aussage seiner Verteidigung dienen, aber auch als Beweis gegen ihn Verwendung finden könne.
@@ -1842,7 +1842,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (3) Festnahme und Anhaltung sind nicht zulässig, soweit sie zur Bedeutung der Sache außer Verhältnis stehen (§ 5).
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR40050630","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 171","id":"NOR40153721","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **Anordnung**
 § 171. (1) Die Festnahme ist durch die Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung anzuordnen und von der Kriminalpolizei durchzuführen.
@@ -2156,7 +2156,7 @@ ist überdies der Rechtsschutzbeauftragte unter Anführung des Grundes der Einst
 (4) Einem abwesenden oder flüchtigen Beschuldigten, der freiwillig erklärt, sich dem Verfahren stellen zu wollen, kann sicheres Geleit vom Bundesministerium für Justiz nach Stellungnahme der Oberstaatsanwaltschaft, in deren Sprengel die zuständige Staatsanwaltschaft ihren Sitz hat, allenfalls gegen Sicherheitsleistung sowie gegen Ablegung der im § 173 Abs. 5 Z 1 und 2 erwähnten Gelöbnisse mit der Wirkung erteilt werden, dass der Beschuldigte wegen der Straftat, für die das sichere Geleit erteilt wurde, bis zur Urteilsfällung in erster Instanz von der Haft befreit bleiben soll. Für die Sicherheitsleistung, ihren Verfall und den Verlust der Wirkung des sicheren Geleits gilt § 180 sinngemäß.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40092943","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 198","id":"NOR40153722","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 **11. Hauptstück**
 **Rücktritt von der Verfolgung (Diversion)**
@@ -3629,7 +3629,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 380. Sofern die besonderen Vorschriften über die Gerichtsgebühren nichts anderes bestimmen, sind in Strafsachen keine Gebühren zu entrichten.
 
 ## § 381
-<!-- {"label":"§ 381","id":"NOR40128447","since":"2012-04-01","amended_by":"BGBl. I Nr. 33/2011"} -->
+<!-- {"label":"§ 381","id":"NOR40153723","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 § 381. (1) Die Kosten des Strafverfahrens, die von der zum Kostenersatze verpflichteten Partei zu ersetzen sind, umfassen:
 - 1. einen Pauschalkostenbeitrag als Anteil an den im Folgenden nicht besonders angeführten Kosten des Strafverfahrens, einschließlich der Kosten der Ermittlungen der Kriminalpolizei und der zur Durchführung von Anordnungen der Staatsanwaltschaft oder des Gerichts notwendigen Amtshandlungen;
@@ -3721,7 +3721,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (BGBl. Nr. 145/1969, Art. II Z. 4)
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR40093494","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 393","id":"NOR40153724","since":"2014-01-01","amended_by":"BGBl. I Nr. 195/2013"} -->
 
 § 393. (1) Wer sich im Strafverfahren eines Vertreters bedient, hat in der Regel auch die für diese Vertretung auflaufenden Kosten, und zwar selbst in dem Falle zu zahlen, wenn ihm ein solcher Vertreter von Amts wegen beigegeben wird.
 (1a) Ein Beschuldigter, dem ein Verteidiger nach § 61 Abs. 2 beigegeben wurde, hat einen Pauschalbeitrag zu dessen Kosten zu tragen, wenn ihm der Ersatz der Prozeßkosten überhaupt zur Last fällt und sein und seiner Familie, für deren Unterhalt er zu sorgen hat, zur einfachen Lebensführung notwendiger Unterhalt dadurch nicht beeinträchtigt wird. Für die Bemessung dieses Pauschalbeitrages gelten die im § 393a Abs. 1 angeführten Grundsätze und die dort genannten Höchstbeträge.
