@@ -13,9 +13,9 @@ language_status: "official"
 # Übertragung des Rechtes zur Ernennung von Bundesbeamten an Leiter von Dienstbehörden erster Instanz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40127249","since":"2011-03-01","amended_by":"BGBl. II Nr. 46/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40153735","since":"2014-01-01"} -->
 
-§ 1. (1) Dem Leiter des Bundesasylamtes wird das Recht zur Ernennung von Bundesbeamten auf die in Abs. 2 genannten Planstellen übertragen.
+§ 1. (1) Dem Leiter des Bundesamtes für Fremdenwesen und Asyl wird das Recht zur Ernennung von Bundesbeamten auf die in Abs. 2 genannten Planstellen übertragen.
 (2) Das Ernennungsrecht umfasst:
 - 1. für Beamte des Allgemeinen Verwaltungsdienstes in den Verwendungsgruppen
 | A7 bis A4 | alle Planstellen |
