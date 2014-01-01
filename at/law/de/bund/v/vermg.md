@@ -43,12 +43,12 @@ language_status: "official"
 (5) Das Bundesamt für Eich- und Vermessungswesen kann nach Maßgabe der Erfordernisse der Landesvermessung vermessungstechnische Arbeiten von Ingenieurkonsulenten für Vermessungswesen durchführen lassen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40138255","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40150007","since":"2014-01-01","amended_by":"BGBl. I Nr. 129/2013"} -->
 
-§ 3. (1) Auf das behördliche Verfahren des Bundesamtes für Eich- und Vermessungswesen sowie der Vermessungsämter ist das Allgemeine Verwaltungsverfahrensgesetz – AVG. 1950, BGBl. Nr. 172, anzuwenden.
+§ 3. (Abs. 1 durch Art. V Abs. 7 Z 1 EGVG mit Wirkung vom 1.1.2014 materiell derogiert.)
 (2) In den Fällen der §§ 12, 34, 38, 40 und 41 ist ein Bescheid nur zu erlassen, wenn dem Antrag der Parteien nicht oder nicht vollinhaltlich stattgegeben wird.
 (3) Verordnungen, die vom Bundesamt für Eich- und Vermessungswesen auf Grund dieses Gesetzes erlassen werden, sind in dem in elektronischer Form herauszugebenden „Amtsblatt für das Vermessungswesen“ kundzumachen und unter der Webadresse www.bev.gv.at zur Abfrage bereit zu halten. Die kundgemachten Verordnungen treten, soweit darin nicht ein späteres Inkrafttreten angeordnet ist, mit Ablauf des Tages der Freigabe zur Abfrage in Kraft.
-(4) In den Fällen des § 25 Abs. 2 entscheidet das Bundesamt für Eich- und Vermessungswesen endgültig. Gegen diese Bescheide ist ein ordentliches Rechtsmittel nicht zulässig.
+(4) Über Rechtsmittel gegen Bescheide der Vermessungsbehörden entscheidet das Bundesverwaltungsgericht. Über Rechtsmittel in Verfahren gemäß § 51 entscheidet das Verwaltungsgericht des Landes.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40138256","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
@@ -522,14 +522,14 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 50. Die Ersitzung von Teilen eines im Grenzkataster enthaltenen Grundstückes ist ausgeschlossen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40100069","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 51","id":"NOR40150008","since":"2014-01-01","amended_by":"BGBl. I Nr. 129/2013"} -->
 
 **ABSCHNITT X**
 **Strafbestimmungen**
 § 51. (1) Wer ein Vermessungszeichen unbefugt zerstört, verändert, entfernt, beschädigt oder in seiner Benutzbarkeit beeinträchtigt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis 360 € oder mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 (2) Im Falle einer Verwaltungsübertretung nach Abs. 1 sind dem Täter im Straferkenntnis überdies die Kosten der Wiederherstellung des Vermessungszeichens zugunsten des Bundes aufzuerlegen.
 (3) Die Verjährungsfrist beträgt drei Jahre, die Frist, nach deren Ablauf im Verwaltungsstrafverfahren ein Straferkenntnis nicht mehr gefällt und eine Strafe nicht mehr vollstreckt werden darf, fünf Jahre.
-(4) In den Fällen der Abs. 1 und 2 steht dem Bundesamt für Eich- und Vermessungswesen gegen den Bescheid der Verwaltungsbehörde die Berufung zu.
+(4) In den Fällen der Abs. 1 und 2 steht dem Bundesamt für Eich- und Vermessungswesen gegen den Bescheid der Verwaltungsstrafbehörde das Rechtsmittel der Beschwerde an das Verwaltungsgericht des Landes zu.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40100070","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
