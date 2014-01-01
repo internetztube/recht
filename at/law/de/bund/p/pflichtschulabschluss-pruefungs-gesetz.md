@@ -129,10 +129,10 @@ Als Vortragende in Lehrgängen zur Vorbereitung auf die Pflichtschulabschluss-Pr
 (6) Erfolgreich abgelegte Abschlussprüfungen an anerkannten Lehrgängen sind auf Antrag des Prüfungskandidaten oder der Prüfungskandidatin als Teilprüfungen der Pflichtschulabschluss-Prüfung im entsprechenden Prüfungsgebiet anzuerkennen. Die Anerkennung ist nur in dem Maß zulässig, als – auch unter Bedachtnahme auf einen allfälligen Entfall von Prüfungsgebieten gemäß § 3 Abs. 4 und 5 – zumindest eine Teilprüfung gemäß § 3 Abs. 1 vor der zuständigen Prüfungskommission (§ 4) abzulegen ist. Die zum Nachweis der Anerkennung der Abschlussprüfung eingereichten Unterlagen sind zusammen mit den sonstigen Unterlagen für die Pflichtschulabschluss-Prüfung bei der in § 2 Abs. 4 genannten Schule aufzubewahren.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40141542","since":"2012-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40150801","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Verfahrensvorschriften**
-§ 10. Auf das Verfahren betreffend die Zulassung zu Prüfungen, die Anerkennung von Prüfungen und die Berufung gegen eine nicht bestandene Teilprüfung sind die §§ 70 und 71 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, mit der Maßgabe anzuwenden, dass die Berufung innerhalb von zwei Wochen mit einem begründeten Berufungsantrag beim oder bei der Vorsitzenden der Prüfungskommission einzubringen ist.
+§ 10. Auf das Verfahren betreffend die Zulassung zu Prüfungen, die Anerkennung von Prüfungen und ein Widerspruch gegen eine nicht bestandene Teilprüfung sind die §§ 70 und 71 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, mit der Maßgabe anzuwenden, dass ein Widerspruch innerhalb von zwei Wochen mit einem begründeten Widerspruchsantrag beim oder bei der Vorsitzenden der Prüfungskommission einzubringen ist.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40141543","since":"2012-09-01"} -->
