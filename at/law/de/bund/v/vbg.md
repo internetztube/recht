@@ -467,12 +467,12 @@ keine Klage ein, so gilt die Unterbrechung als nicht eingetreten.
 <!-- {"label":"§ 20","id":"NOR40160463","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Dienstzeit**
-§ 20. (1) Auf die Dienstzeit des Vertragsbediensteten sind die §§ 47a bis 50d BDG 1979 mit der Maßgabe anzuwenden, daß
-- 1. die Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 einschließlich deren Beginn, Dauer, Lage und Ausmaß mit dem Vertragsbediensteten bei Vorliegen der gesetzlichen Voraussetzungen zu vereinbaren ist und
+§ 20. (1) Auf die Dienstzeit des Vertragsbediensteten sind die §§ 47a bis 50e BDG 1979 mit der Maßgabe anzuwenden, daß
+- 1. die Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 einschließlich deren Beginn, Dauer, Lage und Ausmaß mit dem Vertragsbediensteten bei Vorliegen der gesetzlichen Voraussetzungen zu vereinbaren ist und
 - 2. die Dauer einer Herabsetzung der regelmäßigen Wochendienstzeit nach § 50a BDG 1979 insgesamt fünf Jahre nicht überschreiten darf.
 Auf die in Z 2 angeführte Obergrenze von fünf Jahren zählen auch Zeiten in früheren Dienstverhältnissen, in denen die Wochendienstzeit nach § 50a BDG 1979 herabgesetzt war.
-(2) Durch die Anwendung des § 50a BDG 1979 darf 50% des für die Vollbeschäftigung vorgesehenen Beschäftigungsausmaßes nicht unterschritten werden. Beansprucht der Vertragsbedienstete die Anwendung der §§ 50a oder 50b BDG 1979, tritt diese für die Dauer der Herabsetzung der regelmäßigen Wochendienstzeit nach der betreffenden Gesetzesbestimmung an die Stelle einer allenfalls bestehenden Teilbeschäftigung anderer Art. Die §§ 50a und 50b BDG 1979 sind auf nicht vollbeschäftigte Vertragsbedienstete nur anzuwenden, wenn dadurch ein bestehendes oder für die Zukunft vereinbartes Beschäftigungsausmaß nicht erhöht wird.
-(3) Durch die Abs. 1 und 2 wird die Möglichkeit nicht beschränkt, außerhalb des Anwendungsbereiches der §§ 50a und 50b BDG 1979 dienstvertraglich befristete oder unbefristete Teilbeschäftigung zu vereinbaren.
+(2) Durch die Anwendung des § 50a BDG 1979 darf 50% des für die Vollbeschäftigung vorgesehenen Beschäftigungsausmaßes nicht unterschritten werden. Beansprucht der Vertragsbedienstete die Anwendung der §§ 50a, 50b oder 50e BDG 1979, tritt diese für die Dauer der Herabsetzung der regelmäßigen Wochendienstzeit nach der betreffenden Gesetzesbestimmung an die Stelle einer allenfalls bestehenden Teilbeschäftigung anderer Art. Die §§ 50a, 50b und 50e BDG 1979 sind auf nicht vollbeschäftigte Vertragsbedienstete nur anzuwenden, wenn dadurch ein bestehendes oder für die Zukunft vereinbartes Beschäftigungsausmaß nicht erhöht wird.
+(3) Durch die Abs. 1 und 2 wird die Möglichkeit nicht beschränkt, außerhalb des Anwendungsbereiches der §§ 50a, 50b und 50e BDG 1979 dienstvertraglich befristete oder unbefristete Teilbeschäftigung zu vereinbaren.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR40089023","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -884,13 +884,15 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 **Karenzurlaub zur Pflege eines behinderten Kindes oder eines pflegebedürftigen Angehörigen**
 § 29e. (1) Einer oder einem Vertragsbediensteten ist auf ihr oder sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn sie oder er sich der Pflege
 - 1. eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und ihre oder seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), längstens jedoch bis zur Vollendung des 40. Lebensjahres des Kindes, oder
-- 2. einer oder eines nahen Angehörigen mit Anspruch auf Pflegegeld zumindest der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Landespflegegeldgesetzen unter gänzlicher Beanspruchung ihrer oder seiner Arbeitskraft in häuslicher Umgebung widmet.
+- 2. einer in § 29k Abs. 1 genannten Person mit Anspruch auf Pflegegeld zumindest der Stufe 3 nach § 5 Bundespflegegeldgesetz – BPGG, BGBl. Nr. 110/1993, unter gänzlicher Beanspruchung ihrer oder seiner Arbeitskraft in häuslicher Umgebung widmet oder
+- 3. einer demenziell erkrankten oder minderjährigen, in § 29k Abs. 1 genannten Person mit Anspruch auf Pflegegeld ab der Stufe 1 nach § 5 BPGG widmet.
 Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
-(2) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 liegt vor, solange das behinderte Kind
+(1a) Ein Karenzurlaub gemäß Abs. 1 Z 3 hat mindestens einen Monat und höchstens drei Monate zu dauern und ist für jede zu betreuende Angehörige oder jeden zu betreuenden Angehörigen grundsätzlich nur einmal zulässig. Bei einer Erhöhung des Pflegebedarfs um zumindest eine Pflegegeldstufe (§ 9 Abs. 4 BPGG) ist jedoch einmalig eine neuerliche Gewährung einer Pflegekarenz auf Antrag zulässig.
+(2) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 Z 1 liegt vor, solange das behinderte Kind
 - 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76) noch nicht erreicht hat und ständiger persönlicher Hilfe und Pflege bedarf,
 - 2. während der Dauer der allgemeinen Schulpflicht entweder vom Besuch der Schule befreit ist (§ 15 des Schulpflichtgesetzes 1985) oder ständiger persönlicher Hilfe und Pflege bedarf,
 - 3. nach Vollendung der allgemeinen Schulpflicht und vor Vollendung des 40. Lebensjahres dauernd bettlägerig ist oder ständiger persönlicher Hilfe und Pflege bedarf.
-(3) Der Vertragsbedienstete hat den Antrag auf Gewährung des Karenzurlaubes spätestens zwei Monate vor dem gewollten Wirksamkeitsbeginn zu stellen.
+(3) Beträgt die beabsichtigte Dauer des Karenzurlaubs gemäß Abs. 1 Z 1 oder 2 mehr als drei Monate, ist der Antrag auf Gewährung des Karenzurlaubs spätestens zwei Monate vor dem gewollten Wirksamkeitsbeginn zu stellen.
 (4) Der Vertragsbedienstete hat den Wegfall einer der Voraussetzungen für die Karenzierung (Abs. 1 und 2) innerhalb von zwei Wochen zu melden.
 (5) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen. Sie wird aber mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 (6) Auf Antrag des Vertragsbediensteten kann der Karenzurlaub vorzeitig beendet werden, wenn
@@ -1028,9 +1030,9 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 - 4. durch Übernahme des Vertragsbediensteten in ein anderes Dienstverhältnis zum Bund, aus dem dem Vertragsbediensteten eine Anwartschaft auf einen Ruhe(Versorgungs)genuß erwächst, oder
 - 5. durch vorzeitige Auflösung oder
 - 6. durch Zeitablauf nach § 24 Abs. 9 oder nach § 46 Abs. 6 oder
-- 7. durch Begründung eines unbefristeten Dienstverhältnisses zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates oder
-- 8. - wenn das Dienstverhältnis auf bestimmte Zeit eingegangen worden ist - mit dem Ablauf der Zeit, für die es eingegangen wurde, oder mit dem Abschluß der Arbeit, auf die es abgestellt war, oder
-- 9. - wenn das Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist - durch Kündigung mit Ablauf der Kündigungsfrist.
+- 7. durch Begründung eines Dienstverhältnisses zu einem Land (zur Gemeinde Wien) als Mitglied eines Landesverwaltungsgerichts oder
+- 8. - wenn das Dienstverhältnis auf bestimmte Zeit eingegangen worden ist mit dem Ablauf der Zeit, für die es eingegangen wurde, oder mit dem Abschluß der Arbeit, auf die es abgestellt war, oder
+- 9. - wenn das Dienstverhältnis auf unbestimmte Zeit eingegangen worden ist durch Kündigung mit Ablauf der Kündigungsfrist.
 (2) Ein Dienstverhältnis auf Probe kann von jedem Vertragsteil jederzeit gelöst werden.
 (3) Eine entgegen den Vorschriften des § 32 ausgesprochene Kündigung ist rechtsunwirksam. Eine entgegen den Vorschriften des § 34 ausgesprochene Entlassung gilt als Kündigung, wenn der angeführte Auflösungsgrund einen Kündigungsgrund im Sinne des § 32 Abs. 2 oder 4 darstellt; liegt auch kein Kündigungsgrund vor, so ist die ausgesprochene Entlassung rechtsunwirksam.
 (4) In den Fällen des Abs. 3 ist § 17 Abs. 3 zweiter und dritter Satz sinngemäß anzuwenden.
@@ -1081,7 +1083,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
   - c) eine sonstige durch Ausbildungsvorschriften vorgesehene dienstliche Ausbildung nicht innerhalb einer gesetzten Frist absolviert,
 - 5. handlungsunfähig wird,
 - 6. ein Verhalten setzt oder gesetzt hat, das nicht geeignet ist, das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung seiner dienstlichen Aufgaben aufrechtzuerhalten, sofern nicht die Entlassung in Frage kommt,
-- 7. vor dem Zeitpunkt der Beendigung des Dienstverhältnisses das für Leistungen aus dem Versicherungsfall des Alters in der gesetzlichen Pensionsversicherung vorgeschriebene Anfallsalter erreicht hat,
+- 7. vor dem Zeitpunkt der Beendigung des Dienstverhältnisses das für Leistungen aus dem Versicherungsfall des Alters in der gesetzlichen Pensionsversicherung für männliche Versicherte vorgeschriebene Anfallsalter erreicht hat,
 - 8. das 65. Lebensjahr vollendet hat, und einen Anspruch auf einen Ruhegenuß aus einem öffentlichen Dienstverhältnis hat oder mit Erfolg geltend machen kann.
 (3) Die Frist zur Absolvierung der Grundausbildung nach Abs. 2 Z 4 lit. a verlängert sich um
 - 1. höchstens drei Jahre
@@ -1229,7 +1231,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 **Sonderbestimmungen für Vertragsbedienstete im Lehramt**
 **Anwendungsbereich**
 § 37. (1) Die Bestimmungen dieses Abschnittes gelten für Vertragslehrer des Bundes. Vertragslehrer im Sinne dieses Abschnittes sind Vertragsbedienstete, die im Lehramt oder an Bundeserziehungsanstalten, Bundeskonvikten, Blindeninstituten, Taubstummeninstituten oder an gleichartigen Anstalten als Erzieher verwendet werden.
-(2) Auf Vertragslehrer ist der Abschnitt I anzuwenden, soweit Abschnitt II nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen des Abschnittes I, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen. Soweit die Bestimmungen der §§ 50a bis 50d BDG 1979 über die Herabsetzung der regelmäßigen Wochendienstzeit gemäß § 20 für Vertragsbedienstete gelten, sind sie auf Vertragslehrer mit den Abweichungen anzuwenden, die sich aus § 213 BDG 1979 ergeben.
+(2) Auf Vertragslehrer ist der Abschnitt I anzuwenden, soweit Abschnitt II nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen des Abschnittes I, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen. Soweit die Bestimmungen der §§ 50a bis 50e BDG 1979 über die Herabsetzung der regelmäßigen Wochendienstzeit gemäß § 20 für Vertragsbedienstete gelten, sind sie auf Vertragslehrer mit den Abweichungen anzuwenden, die sich aus § 213 BDG 1979 ergeben.
 (3) Soll ein Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L an Schulen bzw. Schülerheimen auch an Universitäten oder Universitäten der Künste verwendet werden, so ist § 201 BDG 1979 sinngemäß anzuwenden.
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf Vertragslehrer nicht anzuwenden.
 
@@ -3189,6 +3191,12 @@ innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein �
 <!-- {"label":"§ 84a","id":"NOR40089044","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 § 84a. Bei Aufnahme in ein Dienstverhältnis zum Bund nach dem 30. Juni 2007, auf das dieses Bundesgesetz anzuwenden ist, ist § 54 Abs. 3 GehG nicht anzuwenden.
+
+## § 84b
+<!-- {"label":"§ 84b","id":"NOR40160479","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+
+**Verwaltungspraktikum**
+§ 84b. Auf Verwaltungspraktika, die vor dem 1. Jänner 2014 begonnen worden sind, sind § 36a Abs. 2 und § 36b Abs. 1 jeweils in der bis zum 31. Dezember 2013 geltenden Fassung weiterhin anzuwenden.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40031297","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
