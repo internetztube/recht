@@ -59,9 +59,10 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zuga
 § 6. Die Oesterreichische Nationalbank hat ihren Sitz in Wien, wo sich die Hauptanstalt befindet. In den Hauptstädten der Bundesländer können Zweiganstalten errichtet werden.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40130221","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40148804","since":"2014-01-01","amended_by":"BGBl. I Nr. 64/2013"} -->
 
-§ 7. (1) Soweit sich aus unmittelbar anwendbaren unionsrechtlichen Vorschriften nichts anderes ergibt, findet auf das behördliche Verfahren der Oesterreichischen Nationalbank in den Angelegenheiten des Geld-, Kredit- und Bankwesens das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51/1991, Anwendung; gegen Bescheide der Oesterreichischen Nationalbank kann jedoch, sofern nicht ausdrücklich abweichende bundesgesetzliche Regelungen getroffen sind, eine Berufung nicht ergriffen werden.
+§ 7. (1) Soweit sich aus unmittelbar anwendbaren unionsrechtlichen Vorschriften nichts anderes ergibt, findet auf das behördliche Verfahren der Oesterreichischen Nationalbank in den Angelegenheiten des Geld-, Kredit- und Bankwesens das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, Anwendung; gegen Bescheide der Oesterreichischen Nationalbank ist eine Beschwerde an das Bundesverwaltungsgericht zulässig.
+(1a) Beschwerden gegen Bescheide der Oesterreichischen Nationalbank, welche in Vollziehung dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung ergangen sind, sowie Vorlageanträge, haben keine aufschiebende Wirkung. Auf Antrag ist der Beschwerde die aufschiebende Wirkung durch das Bundesverwaltungsgericht nach Anhörung der Oesterreichischen Nationalbank mit Beschluss zuzuerkennen, insoweit dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung aller berührten Interessen mit dem Vollzug für den Beschwerdeführer ein unverhältnismäßiger Nachteil verbunden wäre. Wird die aufschiebende Wirkung zuerkannt, ist der Vollzug des angefochtenen Bescheides aufzuschieben und sind die hiezu erforderlichen Verfügungen zu treffen. Wenn sich die Voraussetzungen, die für den Beschluss über die aufschiebende Wirkung maßgebend waren, wesentlich geändert haben, ist auf Antrag einer Partei neu zu entscheiden.
 (2) Verordnungen der Oesterreichischen Nationalbank sind im Amtsblatt zur Wiener Zeitung zu verlautbaren. Sie treten, wenn darin nichts anderes bestimmt ist, an dem der Verlautbarung folgenden Tag in Kraft.
 (3) Gesetzentwürfe, die Bestimmungen von finanzmarktpolitischer Bedeutung enthalten oder sonst die Interessen der Oesterreichischen Nationalbank berühren, sind vor ihrer Einbringung in das gesetzgebende Organ der Oesterreichischen Nationalbank unter Einräumung einer angemessenen Frist zur Ermöglichung der Begutachtung zu übermitteln.
 (4) Die Oesterreichische Nationalbank ist im Sinne des § 5 Abs. 1 und 2 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, hinsichtlich der Zulässigkeit der Übermittlung von Daten einem Auftraggeber des öffentlichen Bereichs gleichzustellen.
@@ -232,7 +233,7 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zuga
 (3) Der Rechnungsprüfer ist zur gewissenhaften und unparteiischen Prüfung und zur Verschwiegenheit verpflichtet.
 
 ## Art. 6 § 38
-<!-- {"label":"Art. 6 § 38","id":"NOR12048305","since":"1984-02-01"} -->
+<!-- {"label":"Art. 6 § 38","id":"NOR40155700","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **ARTIKEL VI**
 **Personal der Bank**
