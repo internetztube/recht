@@ -159,7 +159,7 @@ ein Kammermitglied zu verständigen und ihr eine Ausfertigung des rechtskräftig
 (3) Ist ein/eine Amtszahnarzt/Amtszahnärztin Kammermitglied der Österreichischen Zahnärztekammer, ist er/sie nur insoweit verpflichtet, den Anordnungen und Weisungen der Österreichischen Zahnärztekammer und der zuständigen Landeszahnärztekammer und ihrer Organe Folge zu leisten, als diese nicht im Widerspruch zu seinen/ihren Pflichten als Amtszahnarzt/Amtszahnärztin oder den ihm/ihr von seiner/ihrer vorgesetzten Dienstbehörde erteilten Anordnungen und Weisungen stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40071845","since":"2006-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40150228","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Außerordentliche Kammermitglieder**
 § 13. (1) Als außerordentliche Mitglieder der Österreichischen Zahnärztekammer können sich Angehörige des zahnärztlichen Berufs oder Dentistenberufs, die
@@ -176,7 +176,7 @@ in die Zahnärzteliste eintragen lassen.
 (4) Die außerordentliche Kammermitgliedschaft erlischt, sobald der/die Betroffene
 - 1. Mitglied der Österreichischen Zahnärztekammer gemäß § 10 wird oder
 - 2. seinen/ihren Austritt der Österreichischen Zahnärztekammer mitgeteilt hat, in diesem Fall hat die Österreichische Zahnärztekammer umgehend die Streichung aus der Zahnärzteliste durchzuführen.
-(5) Die Österreichische Zahnärztekammer kann außerordentliche Kammermitglieder bei standeswidrigem Verhalten aus der Kammer ausschließen. Gegen einen Ausschluss steht kein Rechtsmittel offen.
+(5) Die Österreichische Zahnärztekammer kann außerordentliche Kammermitglieder bei standeswidrigem Verhalten aus der Kammer ausschließen.
 (6) Personen, die gemäß Abs. 5 aus der Kammer ausgeschlossen wurden, haben unverzüglich ihren Zahnärzteausweis abzuliefern. Sofern dieser Verpflichtung nicht nachgekommen wird, hat die nach dem Hauptwohnsitz zuständige Bezirksverwaltungsbehörde auf Antrag der Österreichischen Zahnärztekammer den Zahnärzteausweis zwangsweise einzuziehen und dieser zu übersenden.
 
 ## § 14
@@ -457,7 +457,7 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 (2) Den Landeszahnärztekammern kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, die ihnen übertragenen Angelegenheiten in eigenem Namen wahrzunehmen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40135636","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 35","id":"NOR40150229","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Aufgabenbereich**
 § 35. (1) Den Landeszahnärztekammern obliegt die Besorgung der Geschäfte der Österreichischen Zahnärztekammer von regionaler Bedeutung.
@@ -475,7 +475,7 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 (3) Weiters zählt zu den Aufgaben gemäß Abs. 1 die Bestellung der nach den Bestimmungen des Ärztegesetzes 1998 festgelegten zahnärztlichen Vertreter/Vertreterinnen
 - 1. in die Erweiterte Vollversammlung der Ärztekammer des jeweiligen Bundeslandes aus dem Kreis der Mitglieder des jeweiligen Landesausschusses,
 - 2. in den Verwaltungsausschuss der Ärztekammer des jeweiligen Bundeslandes aus dem Kreis der zahnärztlichen Mitglieder der Erweiterten Vollversammlung der Ärztekammer sowie
-- 3. in den Überprüfungsausschuss und den Beschwerdeausschuss der Ärztekammer des jeweiligen Bundeslandes aus dem Kreis der der jeweiligen Landeszahnärztekammer zugeordneten Kammermitglieder.
+- 3. in den Überprüfungsausschuss der Ärztekammer des jeweiligen Bundeslandes aus dem Kreis der der jeweiligen Landeszahnärztekammer zugeordneten Kammermitglieder.
 (4) Die Österreichische Zahnärztekammer hat die Übertragung der in Abs. 2 und 3 genannten Aufgaben an die Landeszahnärztekammern festzulegen und kann weitere Aufgaben im Sinne des Abs. 1 an die Landeszahnärztekammern übertragen.
 
 ## § 36
@@ -692,12 +692,12 @@ durch Verordnung zu regeln.
 (2) Die Verordnung gemäß Abs. 1 ist für eine Geltungsdauer von jeweils fünf Jahren zu erlassen und regelmäßig, erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer, an die Erfordernisse der zahnärztlichen Berufsausübung anzupassen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40097458","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 53","id":"NOR40150230","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **2. Abschnitt**
 **Schlichtungsverfahren**
 **Patientenschlichtungsverfahren**
-§ 53. (1) Zur außergerichtlichen Schlichtung von Streitigkeiten zwischen Patienten/Patientinnen und Kammermitgliedern sind Patientenschlichtungsstellen für das jeweilige Bundesland sowie eine Bundespatientenschlichtungsstelle als Berufungsbehörde einzurichten.
+§ 53. (1) Zur außergerichtlichen Schlichtung von Streitigkeiten zwischen Patienten/Patientinnen und Kammermitgliedern sind Patientenschlichtungsstellen für das jeweilige Bundesland sowie eine Bundespatientenschlichtungsstelle einzurichten.
 (2) Bei Streitigkeiten zwischen Patienten/Patientinnen und Kammermitgliedern im Zusammenhang mit einer zahnärztlichen Behandlung ist vor Einleitung eines gerichtlichen Verfahrens jede der Parteien berechtigt, sich an die auf Grund des Berufssitzes des betroffenen Kammermitglieds zum Zeitpunkt des Antrags zuständige Patientenschlichtungsstelle zum Zweck einer außergerichtlichen Schlichtung zu wenden.
 (3) Nähere Bestimmungen über die Einrichtung von Patientenschlichtungsstellen sowie die Durchführung der Schlichtungsverfahren sind von der Österreichischen Zahnärztekammer in einer Patientenschlichtungsordnung festzulegen.
 
@@ -749,7 +749,7 @@ unterliegen den disziplinarrechtlichen Vorschriften hinsichtlich der im Inland b
 (4) Begeht ein Kammermitglied innerhalb der Verjährungsfrist erneut ein gleichartiges Disziplinarvergehen, so tritt Verjährung nach Abs. 1 nicht ein, bevor auch für dieses Disziplinarvergehen die Verjährungsfrist abgelaufen ist.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40097460","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 57","id":"NOR40150231","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **2. Abschnitt**
 **Disziplinarmaßnahmen**
@@ -760,7 +760,7 @@ unterliegen den disziplinarrechtlichen Vorschriften hinsichtlich der im Inland b
 (2) Vor der Beschlussfassung über eine einstweilige Maßnahme ist dem/der Disziplinarbeschuldigten Gelegenheit zur Stellungnahme zu den gegen ihn/sie erhobenen Anschuldigungen sowie zu den Voraussetzungen für die Anordnung einer einstweiligen Maßnahme zu geben. Hievon kann bei Gefahr im Verzug abgesehen werden, doch ist in diesem Fall dem/der Disziplinarbeschuldigten unverzüglich nach der Beschlussfassung Gelegenheit zur Stellungnahme zu geben.
 (3) Die einstweilige Maßnahme ist aufzuheben, wenn sich ergibt, dass die Voraussetzungen für die Anordnung nicht oder nicht mehr vorliegen oder sich die Umstände wesentlich geändert haben. Mit der rechtskräftigen Beendigung des Disziplinarverfahrens tritt die einstweilige Maßnahme unbeschadet des Abs. 6 außer Kraft.
 (4) Der Beschluss über die einstweilige Maßnahme ist dem/der Disziplinarbeschuldigten, dem/der Disziplinaranwalt/Disziplinaranwältin, der Österreichischen Zahnärztekammer sowie der für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständigen Landeszahnärztekammer zuzustellen.
-(5) Beschwerden gegen einstweilige Maßnahmen haben keine aufschiebende Wirkung.
+(5) Gegen einstweilige Maßnahmen steht das Recht der Beschwerde an das Verwaltungsgericht des Landes zu. Die Beschwerde hat keine aufschiebende Wirkung.
 (6) Eine über den/die
 Disziplinarbeschuldigten/Disziplinarbeschuldigte verhängte einstweilige Maßnahme bleibt im Fall des § 98 Abs. 1 auch über die rechtskräftige Beendigung des Disziplinarverfahrens hinaus so lange wirksam, bis das Disziplinarerkenntnis vollzogen werden darf. Abs. 3 erster Satz ist jedoch anzuwenden.
 
@@ -801,27 +801,27 @@ verhängt werden.
 (2) Nach Verhängung der Disziplinarstrafe der Streichung aus der Zahnärzteliste kann eine erneute Eintragung in die Zahnärzteliste erst erfolgen, wenn der zahnärztliche Beruf insgesamt drei Jahre nicht ausgeübt worden ist. Wegen mangelnder Vertrauenswürdigkeit kann die erneute Eintragung auch nach Ablauf dieses Zeitraums von der Österreichischen Zahnärztekammer verweigert werden (§ 13 Abs. 1 ZÄG).
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40071893","since":"2006-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR40150232","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **3. Abschnitt**
 **Disziplinarorgane**
-**Disziplinarorgane erster Instanz**
-§ 61. (1) Disziplinarorgane erster Instanz sind
+**Disziplinarorgane**
+§ 61. (1) Disziplinarorgane sind
 - 1. der Disziplinarrat,
-- 2. der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz und
+- 2. der/die Disziplinaranwalt/Disziplinaranwältin und
 - 3. die Untersuchungsführer/Untersuchungsführerinnen.
 (2) Eine Person, über die rechtskräftig
 - 1. von einem in- oder ausländischen Gericht wegen einer oder mehrerer vorsätzlich begangener strafbarer Handlungen eine Freiheitsstrafe oder eine Geldstrafe von zumindest 360 Tagessätzen oder mehr als 40 000 Euro oder
 - 2. von einer Disziplinarbehörde eine Disziplinarstrafe
-verhängt worden ist, kann vor deren Tilgung nicht zum Mitglied des Disziplinarrats oder zum/zur Disziplinaranwalt/Disziplinaranwältin in erster Instanz bestellt werden.
-(3) Die Mitglieder des Disziplinarrats und der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz sowie deren Stellvertreter/Stellvertreterinnen haben Anspruch auf Vergütung ihrer Fahrt- und sonstigen Barauslagen und auf eine dem Zeit- und Arbeitsaufwand entsprechende Bearbeitungs- oder Sitzungsgebühr, die vom Bundesausschuss der Österreichischen Zahnärztekammer festzusetzen ist.
-(4) Die Amtsdauer der Mitglieder des Disziplinarrats, des/der Disziplinaranwalts/Disziplinaranwältin in erster Instanz und der Untersuchungsführer/Untersuchungsführerinnen ist gleich jener des Bundesausschusses der Österreichischen Zahnärztekammer.
+verhängt worden ist, kann vor deren Tilgung nicht zum Mitglied des Disziplinarrats oder zum/zur Disziplinaranwalt/Disziplinaranwältin bestellt werden.
+(3) Die Mitglieder des Disziplinarrats und der/die Disziplinaranwalt/Disziplinaranwältin sowie deren Stellvertreter/Stellvertreterinnen haben Anspruch auf Vergütung ihrer Fahrt- und sonstigen Barauslagen und auf eine dem Zeit- und Arbeitsaufwand entsprechende Bearbeitungs- oder Sitzungsgebühr, die vom Bundesausschuss der Österreichischen Zahnärztekammer festzusetzen ist.
+(4) Die Amtsdauer der Mitglieder des Disziplinarrats, des/der Disziplinaranwalts/Disziplinaranwältin und der Untersuchungsführer/Untersuchungsführerinnen ist gleich jener des Bundesausschusses der Österreichischen Zahnärztekammer.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40071894","since":"2006-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR40150233","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Disziplinarrat**
-§ 62. (1) Über Disziplinarvergehen erkennt in erster Instanz der Disziplinarrat der Österreichischen Zahnärztekammer.
+§ 62. (1) Über Disziplinarvergehen erkennt der Disziplinarrat der Österreichischen Zahnärztekammer.
 (2) Der Disziplinarrat besteht
 - 1. aus dem/der Vorsitzenden, der/die rechtskundig sein muss und auf Vorschlag des Bundesausschusses der Österreichischen Zahnärztekammer vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen bestellt wird, sowie
 - 2. aus zwei zahnärztlichen Beisitzern/Beisitzerinnen, die vom Bundesausschuss der Österreichischen Zahnärztekammer bestellt werden.
@@ -830,12 +830,12 @@ verhängt worden ist, kann vor deren Tilgung nicht zum Mitglied des Disziplinarr
 (5) Die zahnärztlichen Beisitzer/Beisitzerinnen haben dem/der Vorsitzenden vor Antritt ihrer Tätigkeit die gewissenhafte und unparteiische Erfüllung ihrer Pflichten zu geloben.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40071895","since":"2006-01-01"} -->
+<!-- {"label":"§ 63","id":"NOR40150234","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-**Disziplinaranwalt/Disziplinaranwältin in erster Instanz**
-§ 63. (1) Die Vertretung der Anzeigen beim Disziplinarrat der Österreichischen Zahnärztekammer obliegt dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz.
-(2) Der Bundesausschuss der Österreichischen Zahnärztekammer hat den/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz und einen/eine Stellvertreter/Stellvertreterin, die rechtskundig sein müssen, zu bestellen.
-(3) Der/Die Disziplinaranwalt/Disziplinaranwältin in erster Instanz ist auf Weisung des/der Bundesministers/Bundesministerin für Gesundheit und Frauen oder des/der Präsidenten/Präsidentin der Österreichischen Zahnärztekammer zur Disziplinarverfolgung und zur Ergreifung von Rechtsmitteln verpflichtet.
+**Disziplinaranwalt/Disziplinaranwältin**
+§ 63. (1) Die Vertretung der Anzeigen beim Disziplinarrat der Österreichischen Zahnärztekammer sowie beim Verwaltungsgericht des Landes obliegt dem/der Disziplinaranwalt/Disziplinaranwältin, der/die in diesen Verfahren Parteistellung im Sinne des § 8 AVG sowie das Recht der Revision gemäß Art. 133 Abs. 8 B-VG hat.
+(2) Der Bundesausschuss der Österreichischen Zahnärztekammer hat den/die Disziplinaranwalt/Disziplinaranwältin und einen/eine Stellvertreter/Stellvertreterin, die rechtskundig sein müssen, zu bestellen.
+(3) Der/Die Disziplinaranwalt/Disziplinaranwältin ist auf Weisung des/der Bundesministers/Bundesministerin für Gesundheit oder des/der Präsidenten/Präsidentin der Österreichischen Zahnärztekammer zur Disziplinarverfolgung und zur Ergreifung einer Beschwerde bzw. Revision verpflichtet.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40071896","since":"2006-01-01"} -->
@@ -847,96 +847,61 @@ verhängt worden ist, kann vor deren Tilgung nicht zum Mitglied des Disziplinarr
 - 3. in einer vom Bundesausschuss der Österreichischen Zahnärztekammer zu führenden Liste zu erfassen sind.
 (2) Den Untersuchungsführern/Untersuchungsführerinnen obliegt die Durchführung von Erhebungen im Vorverfahren.
 
-## § 65
-<!-- {"label":"§ 65","id":"NOR40071897","since":"2006-01-01"} -->
-
-**Disziplinarorgane zweiter Instanz**
-§ 65. (1) Disziplinarorgane zweiter Instanz sind
-- 1. der Disziplinarsenat und
-- 2. der/die Disziplinaranwalt/Disziplinaranwältin in zweiter Instanz.
-(2) Eine Person, über die rechtskräftig
-- 1. eine gerichtliche Strafe oder
-- 2. eine Disziplinarstrafe nach diesem oder einem anderen Bundesgesetz
-verhängt worden ist, kann vor deren Tilgung nicht zum Mitglied des Disziplinarsenats oder zum/zur Disziplinaranwalt/Disziplinaranwältin in zweiter Instanz bestellt werden.
-(3) Die Mitglieder des Disziplinarsenats und der/die Disziplinaranwalt/Disziplinaranwältin in zweiter Instanz sowie deren Stellvertreter/Stellvertreterinnen haben Anspruch auf Vergütung ihrer Fahrt- und sonstigen Barauslagen und auf eine dem Zeit- und Arbeitsaufwand entsprechende Bearbeitungs- oder Sitzungsgebühr, die vom Bundesausschuss der Österreichischen Zahnärztekammer festzusetzen ist.
-(4) Die Funktionsdauer der Mitglieder des Disziplinarsenats und des/der Disziplinaranwalts/Disziplinaranwältin in zweiter Instanz sowie deren Stellvertreter/Stellvertreterinnen beträgt vier Jahre.
-
-## § 66
-<!-- {"label":"§ 66","id":"NOR40071898","since":"2006-01-01"} -->
-
-**Disziplinarsenat**
-§ 66. (1) Der Disziplinarsenat der Österreichischen Zahnärztekammer beim Bundesministerium für Gesundheit und Frauen besteht aus
-- 1. einem/einer Richter/Richterin als Vorsitzendem/Vorsitzende,
-- 2. zwei Bediensteten des Bundesministeriums für Gesundheit und Frauen, von denen der/die eine rechtskundig und der/die andere fachkundig sein muss, sowie
-- 3. zwei weiteren Beisitzern/Beisitzerinnen, die vom Bundesausschuss der Österreichischen Zahnärztekammer aus dem Kreis der Kammermitglieder bestellt werden.
-Für den/die Vorsitzenden/Vorsitzende und die Beisitzer/Beisitzerinnen sind Stellvertreter/Stellvertreterinnen zu bestellen.
-(2) Die Mitglieder des Disziplinarsenats gemäß Abs. 1 Z 1 und 2 und deren Stellvertreter/Stellvertreterinnen werden vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen bestellt. Bei der Bestellung des/der Vorsitzenden und seines/seiner bzw. ihres/ihrer Stellvertreters/Stellvertreterin hat der/die Bundesminister/Bundesministerin für Gesundheit und Frauen das Einvernehmen mit dem/der Bundesminister/Bundesministerin für Justiz herzustellen.
-(3) Die Mitglieder des Disziplinarsenats sind in der Ausübung ihres Amtes an keine Weisungen gebunden. Die Entscheidungen des Disziplinarsenats unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
-(4) Die Mitglieder des Disziplinarsenats haben ihr Amt unparteiisch auszuüben. Die zahnärztlichen Beisitzer/Beisitzerinnen haben vor Antritt ihrer Tätigkeit dem/der Vorsitzenden die gewissenhafte und unparteiische Erfüllung ihrer Pflichten zu geloben.
-(5) Der Disziplinarsenat übt seine Tätigkeit in den Räumlichkeiten der Österreichischen Zahnärztekammer an ihrem Sitz in Wien aus.
-
-## § 67
-<!-- {"label":"§ 67","id":"NOR40071899","since":"2006-01-01"} -->
-
-**Disziplinaranwalt/Disziplinaranwältin in zweiter Instanz**
-§ 67. (1) Die Vertretung der Disziplinaranzeige vor dem Disziplinarsenat der Österreichischen Zahnärztekammer obliegt dem/der Disziplinaranwalt/Disziplinaranwältin in zweiter Instanz.
-(2) Der/Die Bundesminister/Bundesministerin für Gesundheit und Frauen hat nach Anhörung der Österreichischen Zahnärztekammer den/die Disziplinaranwalt/Disziplinaranwältin in zweiter Instanz und einen/eine Stellvertreter/Stellvertreterin, die rechtskundig sein müssen, zu bestellen.
-
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40071900","since":"2006-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR40150235","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-**Kanzleigeschäfte des Disziplinarrats und des Disziplinarsenats**
-§ 68. (1) Die Kanzleigeschäfte des Disziplinarrats und des Disziplinarsenats sind von der Österreichischen Zahnärztekammer zu führen. Die Kosten für diese Tätigkeit sind, sofern in diesem Bundesgesetz nicht anderes bestimmt ist, von der Österreichischen Zahnärztekammer zu tragen.
-(2) Die Österreichische Zahnärztekammer hat die entscheidungswesentlichen Inhalte der rechtskräftigen Erkenntnisse des Disziplinarrats und des Disziplinarsenats in Rechtssatzform regelmäßig im offiziellen Publikationsorgan der Standesvertretung zu veröffentlichen.
+**Kanzleigeschäfte des Disziplinarrats**
+§ 68. (1) Die Kanzleigeschäfte des Disziplinarrats sind von der Österreichischen Zahnärztekammer zu führen. Die Kosten für diese Tätigkeit sind, sofern in diesem Bundesgesetz nicht anderes bestimmt ist, von der Österreichischen Zahnärztekammer zu tragen.
+(2) Die Österreichische Zahnärztekammer hat die entscheidungswesentlichen Inhalte der rechtskräftigen Erkenntnisse des Disziplinarrats und des Verwaltungsgerichts des Landes in Rechtssatzform regelmäßig im offiziellen Publikationsorgan der Standesvertretung zu veröffentlichen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40095663","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 69","id":"NOR40150236","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **4. Abschnitt**
 **Verfahren vor dem Disziplinarrat**
-§ 69. (1) Der Disziplinarrat schreitet von Amts wegen ein, sobald er von dem Disziplinarvergehen eines Kammermitglieds Kenntnis erhält. Er fällt seine Entscheidungen nach Anhörung des/der Disziplinaranwalts/Disziplinaranwältin in erster Instanz.
-(2) Der Disziplinarrat und der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz haben die zur Belastung und die zur Verteidigung des/der Beschuldigten dienenden Umstände mit gleicher Sorgfalt zu berücksichtigen.
+§ 69. (1) Der Disziplinarrat schreitet von Amts wegen ein, sobald er von dem Disziplinarvergehen eines Kammermitglieds Kenntnis erhält. Er fällt seine Entscheidungen nach Anhörung des/der Disziplinaranwalts/Disziplinaranwältin.
+(2) Der Disziplinarrat und der/die Disziplinaranwalt/Disziplinaranwältin haben die zur Belastung und die zur Verteidigung des/der Beschuldigten dienenden Umstände mit gleicher Sorgfalt zu berücksichtigen.
 (3) Der/Die Beschuldigte hat das Recht, sich im Disziplinarverfahren eines Verteidigers zu bedienen (§ 58 StPO). Als Verteidiger/Verteidigerin dürfen auch Berufskollegen/Berufskolleginnen des/der Beschuldigten einschreiten. Die Vertretung durch einen/eine Machthaber/Machthaberin (§ 455 Abs. 2 StPO) ist unzulässig.
 (4) Begründet das einem Kammermitglied angelastete Disziplinarvergehen den Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung, so hat der/die Vorsitzende des Disziplinarrats Anzeige an die Staatsanwaltschaft zu erstatten.
-(5) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein Verfahren nach der StPO anhängig, so kann bis zu dessen rechtskräftigem Abschluss das Verfahren vor dem Disziplinarrat unterbrochen werden. Gegen die Abweisung des Antrags auf Unterbrechung des Verfahrens ist kein Rechtsmittel zulässig.
-(6) Die Gerichte und Verwaltungsbehörden sind verpflichtet, dem Disziplinarrat und dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz über Ersuchen Akten zur Einsichtnahme zu übersenden.
+(5) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein Verfahren nach der StPO anhängig, so kann bis zu dessen rechtskräftigem Abschluss das Verfahren vor dem Disziplinarrat unterbrochen werden.
+(6) Die Gerichte und Verwaltungsbehörden sind verpflichtet, dem Disziplinarrat und dem/der Disziplinaranwalt/Disziplinaranwältin über Ersuchen Akten zur Einsichtnahme zu übersenden.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40095665","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 70","id":"NOR40150237","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Ausschluss und Befangenheit**
 § 70. (1) Von der Teilnahme am Disziplinarverfahren ist ein Mitglied des Disziplinarrats ausgeschlossen, wenn
 - 1. das Mitglied durch das Disziplinarvergehen selbst betroffen oder Anzeiger/Anzeigerin ist,
 - 2. das Mitglied gesetzlicher/gesetzliche Vertreter/Vertreterin des/der Betroffenen oder des/der Anzeigers/Anzeigerin ist oder
 - 3. der/die Beschuldigte, der/die Anzeiger oder der/die Betroffene Angehöriger/Angehörige des Mitglieds im Sinne des § 72 StGB ist.
-(2) Mitglieder des Disziplinarrats und deren Stellvertreter/Stellvertreterinnen sowie der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz und sein/ihr Stellvertreter/Stellvertreterin, gegen die
+(2) Mitglieder des Disziplinarrats und deren Stellvertreter/Stellvertreterinnen sowie der/die Disziplinaranwalt/Disziplinaranwältin und sein/ihr Stellvertreter/Stellvertreterin, gegen die
 - 1. ein Verfahren nach der StPO wegen einer oder mehrerer vorsätzlich begangener strafbarer Handlungen, die mit Freiheitsstrafe oder mit Geldstrafe von zumindest 360 Tagessätzen bedroht sind, oder
 - 2. ein Disziplinarverfahren nach diesem oder einem anderen Bundesgesetz
-eingeleitet worden ist, dürfen bis zur Beendigung des Verfahrens ihr Amt nicht ausüben. Der Disziplinarrat kann jedoch nach Anhörung des/der Betroffenen und, sofern ein Mitglied des Disziplinarrats betroffen ist, auch des/der Disziplinaranwalts/Disziplinaranwältin, unter Bedachtnahme auf Art und Gewicht des Verdachts beschließen, dass der/die Betroffene sein/ihr Amt weiter ausüben darf, sofern keine Suspendierung nach § 146 Abs. 1 Richterdienstgesetz, BGBl. Nr. 305/1961, verfügt oder in einem gegen den/die Betroffenen/Betroffene anhängigen Disziplinarverfahren kein Einleitungsbeschluss gefasst worden ist. Gegen einen solchen Beschluss ist ein Rechtsmittel nicht zulässig.
-(3) Der/Die Beschuldigte und der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz sind darüber hinaus berechtigt, einzelne Mitglieder des Disziplinarrats wegen Befangenheit abzulehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, die volle Unbefangenheit des/der Abzulehnenden in Zweifel zu setzen (§ 44 Abs. 3 erster Satz StPO).
-(4) Die Mitglieder des Disziplinarrats und der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz haben sie betreffende Ausschließungs- oder Befangenheitsgründe dem/der Vorsitzenden des Disziplinarrats unverzüglich bekanntzugeben.
-(5) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der/die Vorsitzende des Disziplinarrats. Ist hievon der/die Vorsitzende des Disziplinarrats selbst betroffen, so entscheidet der/die Vorsitzende des Disziplinarsenats. Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig. Nach Beginn der mündlichen Verhandlung entscheidet der Disziplinarrat durch Beschluss, gegen den ein abgesondertes Rechtsmittel nicht zulässig ist.
+eingeleitet worden ist, dürfen bis zur Beendigung des Verfahrens ihr Amt nicht ausüben. Der Disziplinarrat kann jedoch nach Anhörung des/der Betroffenen und, sofern ein Mitglied des Disziplinarrats betroffen ist, auch des/der Disziplinaranwalts/Disziplinaranwältin, unter Bedachtnahme auf Art und Gewicht des Verdachts beschließen, dass der/die Betroffene sein/ihr Amt weiter ausüben darf, sofern keine Suspendierung nach § 146 Abs. 1 Richterdienstgesetz, BGBl. Nr. 305/1961, verfügt oder in einem gegen den/die Betroffenen/Betroffene anhängigen Disziplinarverfahren kein Einleitungsbeschluss gefasst worden ist.
+(3) Der/Die Beschuldigte und der/die Disziplinaranwalt/Disziplinaranwältin sind darüber hinaus berechtigt, einzelne Mitglieder des Disziplinarrats wegen Befangenheit abzulehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, die volle Unbefangenheit des/der Abzulehnenden in Zweifel zu setzen (§ 44 Abs. 3 erster Satz StPO).
+(4) Die Mitglieder des Disziplinarrats und der/die Disziplinaranwalt/Disziplinaranwältin haben sie betreffende Ausschließungs- oder Befangenheitsgründe dem/der Vorsitzenden des Disziplinarrats unverzüglich bekanntzugeben.
+(5) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der/die Vorsitzende des Disziplinarrats. Ist hievon der/die Vorsitzende des Disziplinarrats selbst betroffen, so entscheiden die übrigen Mitglieder des Disziplinarrats mit einfacher Stimmenmehrheit. Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig. Nach Beginn der mündlichen Verhandlung entscheidet der Disziplinarrat durch Beschluss, gegen den ein abgesondertes Rechtsmittel nicht zulässig ist.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40071903","since":"2006-01-01"} -->
+<!-- {"label":"§ 71","id":"NOR40150238","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Entscheidung über die Verfolgung**
-§ 71. (1) Alle beim Disziplinarrat, bei der Österreichischen Zahnärztekammer oder bei den Landeszahnärztekammern einlangenden Anzeigen wegen eines Disziplinarvergehens sind zunächst dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz zuzuleiten.
-(2) Ist der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz der Ansicht, dass
+§ 71. (1) Alle beim Disziplinarrat, bei der Österreichischen Zahnärztekammer oder bei den Landeszahnärztekammern einlangenden Anzeigen wegen eines Disziplinarvergehens sind zunächst dem/der Disziplinaranwalt/Disziplinaranwältin zuzuleiten.
+(2) Ist der/die Disziplinaranwalt/Disziplinaranwältin der Ansicht, dass
 - 1. weder eine Beeinträchtigung des Standesansehens noch eine Berufspflichtverletzung vorliegt oder
 - 2. eine Verfolgung wegen Verjährung, mangelnder Strafwürdigkeit oder aus anderen Gründen ausgeschlossen ist,
 so hat er/sie die Anzeige zurückzulegen und hievon den/die Bundesminister/Bundesministerin für Gesundheit und Frauen sowie den/die Präsidenten/Präsidentin der Österreichischen Zahnärztekammer zu verständigen.
-(3) Ist der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz der Ansicht, dass die Voraussetzungen für eine Disziplinarverfolgung vorliegen oder wird ihm/ihr diese vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen oder vom/von der Präsidenten/Präsidentin der Österreichischen Zahnärztekammer aufgetragen, so hat er/sie unter Vorlage der Akten beim/bei der Vorsitzenden des Disziplinarrats die Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, die Einleitung des Verfahrens zu beantragen.
-(4) Sofern der Inhalt der Anzeige oder die bekanntgewordenen Verdachtsgründe keine ausreichende Beurteilung zulassen, kann der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz vorweg eine ergänzende Äußerung des/der Anzeigers/Anzeigerin sowie eine Äußerung des/der Angezeigten einholen und Akten beischaffen.
-(5) Solange der/die Angezeigte keine Äußerung erstattet hat, kann der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz unabhängig davon, ob die Voraussetzungen für eine Wiederaufnahme vorliegen, auch nach Zurücklegung der Anzeige einen Antrag auf Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, auf Einleitung des Verfahrens stellen.
+(3) Ist der/die Disziplinaranwalt/Disziplinaranwältin der Ansicht, dass die Voraussetzungen für eine Disziplinarverfolgung vorliegen oder wird ihm/ihr diese vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen oder vom/von der Präsidenten/Präsidentin der Österreichischen Zahnärztekammer aufgetragen, so hat er/sie unter Vorlage der Akten beim/bei der Vorsitzenden des Disziplinarrats die Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, die Einleitung des Verfahrens zu beantragen.
+(4) Sofern der Inhalt der Anzeige oder die bekanntgewordenen Verdachtsgründe keine ausreichende Beurteilung zulassen, kann der/die Disziplinaranwalt/Disziplinaranwältin vorweg eine ergänzende Äußerung des/der Anzeigers/Anzeigerin sowie eine Äußerung des/der Angezeigten einholen und Akten beischaffen.
+(5) Solange der/die Angezeigte keine Äußerung erstattet hat, kann der/die Disziplinaranwalt/Disziplinaranwältin unabhängig davon, ob die Voraussetzungen für eine Wiederaufnahme vorliegen, auch nach Zurücklegung der Anzeige einen Antrag auf Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, auf Einleitung des Verfahrens stellen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40071904","since":"2006-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR40150239","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 72. (1) Tritt der/die Vorsitzende des Disziplinarrats dem Antrag des/der Disziplinaranwalts/Disziplinaranwältin in erster Instanz auf Durchführung von Erhebungen bei, so hat er/sie den/die Untersuchungsführer/Untersuchungsführerin mit der Durchführung der von ihm/ihr für erforderlich erachteten Erhebungen zu beauftragen. An den Inhalt der Erhebungsanträge des/der Disziplinaranwalts/Disziplinaranwältin in erster Instanz ist der/die Vorsitzende hiebei nicht gebunden.
+§ 72. (1) Tritt der/die Vorsitzende des Disziplinarrats dem Antrag des/der Disziplinaranwalts/Disziplinaranwältin auf Durchführung von Erhebungen bei, so hat er/sie den/die Untersuchungsführer/Untersuchungsführerin mit der Durchführung der von ihm/ihr für erforderlich erachteten Erhebungen zu beauftragen. An den Inhalt der Erhebungsanträge des/der Disziplinaranwalts/Disziplinaranwältin ist der/die Vorsitzende hiebei nicht gebunden.
 (2) Hält der/die Vorsitzende des Disziplinarrats dafür, dass Grund zur Zurücklegung der Anzeige besteht, so hat er den Disziplinarrat einzuberufen. Erachtet der Disziplinarrat, dass ein Disziplinarvergehen nicht vorliegt oder die Verfolgung aus einem der in diesem Bundesgesetz genannten Gründe ausgeschlossen ist, so hat er einen Rücklegungsbeschluss zu fassen. Findet der Disziplinarrat Grund zur Verfolgung des/der Beschuldigten, so hat er die Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, sogleich die Einleitung des Disziplinarverfahrens zu beschließen.
 (3) Von dem Rücklegungsbeschluss sind
-- 1. der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz, der/die dagegen innerhalb von vier Wochen Beschwerde an den Disziplinarsenat erheben kann,
+- 1. der/die Disziplinaranwalt/Disziplinaranwältin, der/die dagegen innerhalb von vier Wochen Beschwerde an den Disziplinarsenat erheben kann,
 - 2. die Österreichische Zahnärztekammer,
 - 3. die für den/die
 Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständige Landeszahnärztekammer sowie
@@ -944,51 +909,51 @@ Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständige Landeszahnärztekam
 zu verständigen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40095666","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 73","id":"NOR40150240","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vorverfahren**
 § 73. (1) Beschließt der Disziplinarrat die Durchführung von Erhebungen, hat der/die Vorsitzende
 - 1. den/die Untersuchungsführer/Untersuchungsführerin mit der Durchführung der von ihm erforderlich erachteten Erhebungen zu beauftragen und
-- 2. hievon den/die Beschuldigten/Beschuldigte unter Bekanntgabe des Namens des/der Untersuchungsführers/Untersuchungsführerin und der wesentlichen Verdachtsgründe sowie den/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz zu verständigen.
+- 2. hievon den/die Beschuldigten/Beschuldigte unter Bekanntgabe des Namens des/der Untersuchungsführers/Untersuchungsführerin und der wesentlichen Verdachtsgründe sowie den/die Disziplinaranwalt/Disziplinaranwältin zu verständigen.
 (2) Die Auswahl des/der Untersuchungsführers/Untersuchungsführerin hat vom/von der Vorsitzenden des Disziplinarrats aus der vom Bundesausschuss der Österreichischen Zahnärztekammer zu erstellenden Liste (§ 64 Abs. 1 Z 3) zu erfolgen.
-(3) Der/Die Beschuldigte und der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz können den/die Untersuchungsführer/Untersuchungsführerin wegen Befangenheit ablehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, seine/ihre volle Unbefangenheit in Zweifel zu setzen (§ 44 Abs. 3 erster Satz StPO). Die Ausschließungsgründe des § 70 Abs. 1 und 2 sind auf Untersuchungsführer/Untersuchungsführerinnen anzuwenden. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der/die Vorsitzende des Disziplinarrats. Gegen diese Entscheidung steht dem/der Beschuldigten oder dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz kein abgesondertes Rechtsmittel zu.
+(3) Der/Die Beschuldigte und der/die Disziplinaranwalt/Disziplinaranwältin können den/die Untersuchungsführer/Untersuchungsführerin wegen Befangenheit ablehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, seine/ihre volle Unbefangenheit in Zweifel zu setzen (§ 44 Abs. 3 erster Satz StPO). Die Ausschließungsgründe des § 70 Abs. 1 und 2 sind auf Untersuchungsführer/Untersuchungsführerinnen anzuwenden. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der/die Vorsitzende des Disziplinarrats.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40095668","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 74","id":"NOR40150241","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 74. (1) Der/Die Untersuchungsführer/Untersuchungsführerin hat die erforderlichen Erhebungen durchzuführen und dem/der Beschuldigten Gelegenheit zur Stellungnahme zu den gegen ihn/sie erhobenen Vorwürfen zu geben. Er kann den/die Beschuldigten und Zeugen/Zeuginnen vernehmen, Sachverständige beiziehen und Augenscheine vornehmen.
 (2) Personen, die als Zeugen/Zeuginnen vorgeladen werden, sind zum Erscheinen verpflichtet. Hinsichtlich der Vernehmung von Zeugen/Zeuginnen sind die §§ 155 bis 159 StPO anzuwenden. Die Beeidigung von Zeugen/Zeuginnen und Sachverständigen durch den/die Untersuchungsführer/Untersuchungsführerin ist unzulässig.
-(3) Der/Die Untersuchungsführer/Untersuchungsführerin kann um die Vornahme von Vernehmungen oder anderen Erhebungen auch die jeweils für Rechtshilfe in Strafsachen zuständige Staatsanwaltschaft ersuchen. Diese hat hiebei nach den Bestimmungen der Strafprozessordnung vorzugehen. Die Kosten für die Erhebungen sind vorläufig von der Österreichischen Zahnärztekammer zu tragen. Zu Vernehmungen, Befundaufnahmen und zur Vornahme eines Augenscheins sind der/die Untersuchungsführer/Untersuchungsführerin, der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz, der/die Beschuldigte und dessen/deren Verteidiger/Verteidigerin (§ 69 Abs. 3) zu laden. Diesen Personen steht das Fragerecht nach der Strafprozessordnung zu.
-(4) Dem/Der Beschuldigten, seinem/ihrem bzw. seiner/ihrer Verteidiger/Verteidigerin sowie dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz steht das Recht der Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind Beratungsprotokolle. Der/Die
+(3) Der/Die Untersuchungsführer/Untersuchungsführerin kann um die Vornahme von Vernehmungen oder anderen Erhebungen auch die jeweils für Rechtshilfe in Strafsachen zuständige Staatsanwaltschaft ersuchen. Diese hat hiebei nach den Bestimmungen der Strafprozessordnung vorzugehen. Die Kosten für die Erhebungen sind vorläufig von der Österreichischen Zahnärztekammer zu tragen. Zu Vernehmungen, Befundaufnahmen und zur Vornahme eines Augenscheins sind der/die Untersuchungsführer/Untersuchungsführerin, der/die Disziplinaranwalt/Disziplinaranwältin, der/die Beschuldigte und dessen/deren Verteidiger/Verteidigerin (§ 69 Abs. 3) zu laden. Diesen Personen steht das Fragerecht nach der Strafprozessordnung zu.
+(4) Dem/Der Beschuldigten, seinem/ihrem bzw. seiner/ihrer Verteidiger/Verteidigerin sowie dem/der Disziplinaranwalt/Disziplinaranwältin steht das Recht der Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind Beratungsprotokolle. Der/Die
 Untersuchungsführer/Untersuchungsführerin kann jedoch bis zur Fassung eines Einleitungsbeschlusses einzelne Aktenstücke von der Einsichtnahme durch den/die Beschuldigten/Beschuldigte und dessen/deren Verteidiger/Verteidigerin ausschließen, wenn besondere Umstände die Befürchtung rechtfertigen, dass durch eine sofortige Kenntnisnahme von diesen Aktenstücken der Zweck der Untersuchung gefährdet wäre.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40071907","since":"2006-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR40150242","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Abschluss des Vorverfahrens**
-§ 75. (1) Nach Abschluss der Untersuchung hat der/die Untersuchungsführer/Untersuchungsführerin die Akten dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz zur Stellung weiterer Anträge zuzuleiten.
-(2) Der/Die Disziplinaranwalt/Disziplinaranwältin in erster Instanz kann sodann beim/bei der Untersuchungsführer/Untersuchungsführerin weitere Erhebungen beantragen oder beim/bei der Vorsitzenden des Disziplinarrats entweder die Fassung eines Einstellungsbeschlusses oder die Einleitung des Verfahrens beantragen. Über einen solchen Antrag des/der Disziplinaranwalts/Disziplinaranwältin in erster Instanz hat der Disziplinarrat durch Beschluss zu erkennen, ob Grund zu einer Disziplinarbehandlung des/der Beschuldigten in mündlicher Verhandlung vorliegt.
-(3) Der Beschluss, dass Grund zur Disziplinarbehandlung in mündlicher Verhandlung vorliegt (Einleitungsbeschluss), hat die Beschuldigungspunkte bestimmt zu bezeichnen. Gegen diesen Beschluss ist ein abgesondertes Rechtsmittel nicht zulässig. Eine Ausfertigung des Beschlusses ist dem/der Beschuldigten, seinem/ihrem bzw. seiner/ihrer Verteidiger/Verteidigerin, dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz sowie der Österreichischen Zahnärztekammer und der für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständigen Landeszahnärztekammer zuzustellen.
-(4) Der Beschluss, dass kein Grund zur Disziplinarbehandlung vorliegt (Einstellungsbeschluss), ist dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz zuzustellen, der/die dagegen innerhalb von vier Wochen Beschwerde an den Disziplinarsenat erheben kann. Gleichzeitig sind von dem Einstellungsbeschluss die Österreichische Zahnärztekammer, die für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständige Landeszahnärztekammer sowie der/die Bundesminister/Bundesministerin für Gesundheit und Frauen zu verständigen.
+§ 75. (1) Nach Abschluss der Untersuchung hat der/die Untersuchungsführer/Untersuchungsführerin die Akten dem/der Disziplinaranwalt/Disziplinaranwältin zur Stellung weiterer Anträge zuzuleiten.
+(2) Der/Die Disziplinaranwalt/Disziplinaranwältin kann sodann beim/bei der Untersuchungsführer/Untersuchungsführerin weitere Erhebungen beantragen oder beim/bei der Vorsitzenden des Disziplinarrats entweder die Fassung eines Einstellungsbeschlusses oder die Einleitung des Verfahrens beantragen. Über einen solchen Antrag des/der Disziplinaranwalts/Disziplinaranwältin hat der Disziplinarrat durch Beschluss zu erkennen, ob Grund zu einer Disziplinarbehandlung des/der Beschuldigten in mündlicher Verhandlung vorliegt.
+(3) Der Beschluss, dass Grund zur Disziplinarbehandlung in mündlicher Verhandlung vorliegt (Einleitungsbeschluss), hat die Beschuldigungspunkte bestimmt zu bezeichnen. Eine Ausfertigung des Beschlusses ist dem/der Beschuldigten, seinem/ihrem bzw. seiner/ihrer Verteidiger/Verteidigerin, dem/der Disziplinaranwalt/Disziplinaranwältin sowie der Österreichischen Zahnärztekammer und der für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständigen Landeszahnärztekammer zuzustellen.
+(4) Der Beschluss, dass kein Grund zur Disziplinarbehandlung vorliegt (Einstellungsbeschluss), ist dem/der Disziplinaranwalt/Disziplinaranwältin zuzustellen, der/die dagegen Beschwerde an das Verwaltungsgericht des Landes erheben kann. Gleichzeitig sind von dem Einstellungsbeschluss die Österreichische Zahnärztekammer, die für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständige Landeszahnärztekammer sowie der/die Bundesminister/Bundesministerin für Gesundheit und Frauen zu verständigen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40071908","since":"2006-01-01"} -->
+<!-- {"label":"§ 76","id":"NOR40150243","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Mündliche Verhandlung**
-§ 76. (1) Wurde ein Einleitungsbeschluss (§ 75 Abs. 3) gefasst, so hat der/die Vorsitzende des Disziplinarrats die zur Durchführung der mündlichen Verhandlung erforderlichen Vorkehrungen zu treffen. Insbesondere hat er Ort, Tag und Stunde der mündlichen Verhandlung zu bestimmen, den/die Beschuldigten/Beschuldigte, seinen/ihren bzw. seine/ihre Verteidiger/Verteidigerin und die Zeugen/Zeuginnen zu laden sowie den/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz zu verständigen. Dem/Der Beschuldigten sind mit der Ladung zur Disziplinarverhandlung die Namen der Mitglieder des Disziplinarrats mitzuteilen. Dem/Der Beschuldigten sind mindestens 14 Tage Zeit zur Vorbereitung seiner/ihrer Verteidigung zu gewähren.
-(2) Der/Die Vorsitzende kann auch noch von Amts wegen oder auf Antrag des/der Beschuldigten, seines/ihres bzw. seiner/ihrer Verteidigers/Verteidigerin oder des/der Disziplinaranwalts/Disziplinaranwältin in erster Instanz Ergänzungen der Erhebungen durch den/die
+§ 76. (1) Wurde ein Einleitungsbeschluss (§ 75 Abs. 3) gefasst, so hat der/die Vorsitzende des Disziplinarrats die zur Durchführung der mündlichen Verhandlung erforderlichen Vorkehrungen zu treffen. Insbesondere hat er Ort, Tag und Stunde der mündlichen Verhandlung zu bestimmen, den/die Beschuldigten/Beschuldigte, seinen/ihren bzw. seine/ihre Verteidiger/Verteidigerin und die Zeugen/Zeuginnen zu laden sowie den/die Disziplinaranwalt/Disziplinaranwältin zu verständigen. Dem/Der Beschuldigten sind mit der Ladung zur Disziplinarverhandlung die Namen der Mitglieder des Disziplinarrats mitzuteilen. Dem/Der Beschuldigten sind mindestens 14 Tage Zeit zur Vorbereitung seiner/ihrer Verteidigung zu gewähren.
+(2) Der/Die Vorsitzende kann auch noch von Amts wegen oder auf Antrag des/der Beschuldigten, seines/ihres bzw. seiner/ihrer Verteidigers/Verteidigerin oder des/der Disziplinaranwalts/Disziplinaranwältin Ergänzungen der Erhebungen durch den/die
 Untersuchungsführer/Untersuchungsführerin veranlassen.
-(3) Dem/Der Beschuldigten, seinem/ihrem bzw. seiner/ihrer Verteidiger/Verteidigerin sowie dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz ist vor der mündlichen Verhandlung die Einsichtnahme in die Akten gestattet. Ausgenommen von der Akteneinsicht sind neben den in § 74 Abs. 4 genannten Aktenteilen Entwürfe des/der Vorsitzenden für die Berichterstattung im Disziplinarrat. Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
+(3) Dem/Der Beschuldigten, seinem/ihrem bzw. seiner/ihrer Verteidiger/Verteidigerin sowie dem/der Disziplinaranwalt/Disziplinaranwältin ist vor der mündlichen Verhandlung die Einsichtnahme in die Akten gestattet. Ausgenommen von der Akteneinsicht sind neben den in § 74 Abs. 4 genannten Aktenteilen Entwürfe des/der Vorsitzenden für die Berichterstattung im Disziplinarrat. Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40071909","since":"2006-01-01"} -->
+<!-- {"label":"§ 77","id":"NOR40150244","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 77. (1) Die mündliche Verhandlung ist nicht öffentlich. Auf Verlangen des/der Beschuldigten dürfen jedoch drei Personen seines/ihres Vertrauens anwesend sein. Zeugen/Zeuginnen sind als Vertrauenspersonen ausgeschlossen. § 103 Abs. 1 gilt auch für die vom/von der Beschuldigten beigezogenen Vertrauenspersonen.
 (2) Der/Die Untersuchungsführer/Untersuchungsführerin ist von der Teilnahme an der mündlichen Verhandlung und Entscheidung ausgeschlossen.
-(3) Zu Beginn der mündlichen Verhandlung trägt der/die Vorsitzende des Disziplinarrats den Einleitungsbeschluss vor und begründet ihn, soweit dies zum Verständnis erforderlich ist. Der/Die Disziplinaranwalt/Disziplinaranwältin in erster Instanz und der/die Beschuldigte oder sein/ihr bzw. seine/ihre Vertreter/Vertreterin haben das Recht, hierauf mit einer Gegenäußerung zu erwidern. Sodann werden die erforderlichen Beweise aufgenommen.
-(4) Mit Zustimmung des/der Beschuldigten und des/der Disziplinaranwalts/Disziplinaranwältin in erster Instanz kann die Verhandlung auch auf Tathandlungen, die vom Einleitungsbeschluss nicht erfasst sind, ausgedehnt werden.
+(3) Zu Beginn der mündlichen Verhandlung trägt der/die Vorsitzende des Disziplinarrats den Einleitungsbeschluss vor und begründet ihn, soweit dies zum Verständnis erforderlich ist. Der/Die Disziplinaranwalt/Disziplinaranwältin und der/die Beschuldigte oder sein/ihr bzw. seine/ihre Vertreter/Vertreterin haben das Recht, hierauf mit einer Gegenäußerung zu erwidern. Sodann werden die erforderlichen Beweise aufgenommen.
+(4) Mit Zustimmung des/der Beschuldigten und des/der Disziplinaranwalts/Disziplinaranwältin kann die Verhandlung auch auf Tathandlungen, die vom Einleitungsbeschluss nicht erfasst sind, ausgedehnt werden.
 (5) Sind weitere Erhebungen und Beweisaufnahmen außerhalb der Verhandlung notwendig, so hat der Disziplinarrat die erforderlichen Vorkehrungen zu treffen; er kann mit der Durchführung einzelner Erhebungen den/die Untersuchungsführer/Untersuchungsführerin beauftragen, aber auch den Akt zur ergänzenden Untersuchung an den/die Untersuchungsführer/Untersuchungsführerin zurückleiten. Die Bestimmungen über die Beweisaufnahme im Vorverfahren (§ 74) sind anzuwenden.
-(6) Nach Abschluss des Beweisverfahrens folgen die Schlussvorträge des/der Disziplinaranwalts/Disziplinaranwältin in erster Instanz, des/der Verteidigers/Verteidigerin des/der Beschuldigten sowie des/der Beschuldigten. Das Schlusswort gebührt jedenfalls dem/der Beschuldigten.
+(6) Nach Abschluss des Beweisverfahrens folgen die Schlussvorträge des/der Disziplinaranwalts/Disziplinaranwältin, des/der Verteidigers/Verteidigerin des/der Beschuldigten sowie des/der Beschuldigten. Das Schlusswort gebührt jedenfalls dem/der Beschuldigten.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40071910","since":"2006-01-01"} -->
@@ -1002,29 +967,43 @@ Der/Die Beschuldigte kann innerhalb der Rechtsmittelfrist gegen ein in seiner Ab
 (2) Dem Einspruch ist stattzugeben, wenn nachgewiesen wird, dass der/die Beschuldigte durch ein unabweisliches Hindernis abgehalten wurde, zur mündlichen Verhandlung zu erscheinen. In diesem Fall ist eine neue mündliche Verhandlung anzuordnen. Bleibt der/die Beschuldigte auch bei dieser aus, so ist das durch Einspruch angefochtene Erkenntnis ihm/ihr gegenüber als rechtskräftig anzusehen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40095671","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 79","id":"NOR40150245","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 79. (1) Ist der Aufenthalt des/der Beschuldigten unbekannt oder hält er/sie sich nicht bloß vorübergehend im Ausland auf und hat er/sie keinen/keine Verteidiger/Verteidigerin bestellt, so sind, soweit nicht § 78 anzuwenden ist, die Bestimmungen des § 197 StPO anzuwenden.
-(2) Zustellungen können jedoch mit Rechtswirksamkeit für den/die Beschuldigten/Beschuldigte solange an ein vom Disziplinarrat von Amts wegen zu bestellendes Kammermitglied, das jener Landeszahnärztekammer zugeordnet ist, die für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständig ist, vorgenommen werden, bis dieser/diese seinen/ihren Aufenthalt im Inland bekannt gibt oder einen/eine Verteidiger/Verteidigerin bestellt. Mitglieder des Disziplinarrats, des Disziplinarsenats sowie der/die Disziplinaranwalt/Disziplinaranwältin in erster oder zweiter Instanz und deren Stellvertreter/Stellvertreterinnen dürfen mit dieser Aufgabe nicht betraut werden.
+(2) Zustellungen können jedoch mit Rechtswirksamkeit für den/die Beschuldigten/Beschuldigte solange an ein vom Disziplinarrat von Amts wegen zu bestellendes Kammermitglied, das jener Landeszahnärztekammer zugeordnet ist, die für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständig ist, vorgenommen werden, bis dieser/diese seinen/ihren Aufenthalt im Inland bekannt gibt oder einen/eine Verteidiger/Verteidigerin bestellt. Mitglieder des Disziplinarrats sowie der/die Disziplinaranwalt/Disziplinaranwältin und deren Stellvertreter/Stellvertreterinnen dürfen mit dieser Aufgabe nicht betraut werden.
 (3) Der/Die gemäß Abs. 2 Bestellte ist verpflichtet, das Interesse des/der Abwesenden in dieser Disziplinarsache mit allen dem/der Beschuldigten zustehenden Rechten zu wahren.
 
+## § 79a
+<!-- {"label":"§ 79a","id":"NOR40150257","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+
+**Ordnungsstrafen**
+§ 79a. (1) Der/Die Vorsitzende des Disziplinarrats hat für die Aufrechterhaltung der Ordnung und für die Wahrung des Anstands im Disziplinarverfahren zu sorgen.
+(2) Personen, die die Disziplinarverhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind vom/von der Vorsitzenden zu ermahnen. Bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung durch den/die Vorsitzenden/Vorsitzende des Disziplinarrats das Wort entzogen und ihre Entfernung verfügt oder gegen sie eine Ordnungsstrafe bis zur Höhe von 1 500 Euro verhängt werden.
+(3) Entspricht der/die Verteidiger/Verteidigerin des/der Beschuldigten der Ermahnung des/der Vorsitzenden, die Ordnung nicht zu stören oder den Anstand nicht durch ungeziemendes Verhalten zu verletzen, nicht, so kann dem/der Beschuldigten aufgetragen werden, einen/eine anderen/andere Verteidiger/Verteidigerin zu bestellen.
+(4) Die gleichen Ordnungsstrafen können gegen Personen verhängt werden, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen sowie gegen Zeugen/Zeuginnen, die sich ihrer Verpflichtung zum Erscheinen (§ 74 Abs. 2) entziehen.
+(5) Vor der Verhängung der Ordnungsstrafe ist dem/der Betroffenen gemäß § 45 Abs. 3 AVG Gelegenheit zu geben, sich schriftlich oder mündlich zu rechtfertigen.
+(6) Gegen öffentliche Organe und gegen berufsmäßige Parteienvertreter/Parteienvertreterinnen ist, wenn sie einem Disziplinarrecht unterstehen, keine Ordnungsstrafe zu verhängen, sondern lediglich Anzeige an die Disziplinarbehörde zu erstatten.
+(7) Die Verhängung einer Ordnungsstrafe schließt die strafgerichtliche Verfolgung wegen derselben Handlung nicht aus.
+(8) Gegen die Verhängung einer Ordnungsstrafe durch den Disziplinarrat kann der/die Betroffene binnen vier Wochen Beschwerde an das Verwaltungsgericht des Landes erheben. Der Vollzug der Ordnungsstrafe ist bis zur Entscheidung des Verwaltungsgerichts des Landes auszusetzen.
+(9) Die nach Abs. 2 verhängten Strafgelder fließen der Österreichischen Zahnärztekammer zu.
+
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40071912","since":"2006-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR40150246","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Beschlussfassung**
-§ 80. (1) Die Beratungen und Abstimmungen des Disziplinarrats erfolgen in geheimer Sitzung. Bei der Beratung und Abstimmung dürfen der/die Disziplinaranwalt/Disziplinaranwältin in erster Instanz, der/die Beschuldigte, sein/ihr bzw. seine/ihre Verteidiger/Verteidigerin und die Vertrauenspersonen nicht anwesend sein.
+§ 80. (1) Die Beratungen und Abstimmungen des Disziplinarrats erfolgen in geheimer Sitzung. Bei der Beratung und Abstimmung dürfen der/die Disziplinaranwalt/Disziplinaranwältin, der/die Beschuldigte, sein/ihr bzw. seine/ihre Verteidiger/Verteidigerin und die Vertrauenspersonen nicht anwesend sein.
 (2) Der Disziplinarrat hat bei Fällung seines Erkenntnisses nur auf das Rücksicht zu nehmen, was in der mündlichen Verhandlung vorgekommen ist; er entscheidet nach seiner freien, aus der gewissenhaften Prüfung aller Beweismittel gewonnenen Überzeugung.
 (3) Die Entscheidungen des Disziplinarrats (Erkenntnisse, Beschlüsse) werden mit einfacher Stimmenmehrheit gefasst. Stimmenthaltungen sind nicht zulässig. Die Reihenfolge der Abstimmung bestimmt sich nach dem Lebensalter der Mitglieder des Disziplinarrats, beginnend bei dem an Lebensjahren ältesten Mitglied. Der/Die Vorsitzende stimmt zuletzt ab.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40071913","since":"2006-01-01"} -->
+<!-- {"label":"§ 81","id":"NOR40150247","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Erkenntnis**
 § 81. (1) Mit dem Erkenntnis ist der/die Beschuldigte freizusprechen oder des ihm/ihr zur Last gelegten Disziplinarvergehens schuldig zu erkennen.
 (2) Wird der/die Beschuldigte eines Disziplinarvergehens schuldig erkannt, so ist im Erkenntnis ausdrücklich auszusprechen,
 - 1. welche Rechtspflichten er/sie verletzt oder welche Beeinträchtigung des Standesansehens er/sie durch sein/ihr Verhalten begangen hat und
 - 2. welche Disziplinarstrafe verhängt wird.
-(3) Das Erkenntnis ist samt dessen wesentlichen Gründen sogleich zu verkünden. Je eine Ausfertigung samt Entscheidungsgründen sowie je eine Abschrift des Verhandlungsprotokolls sind ehestens dem/der Beschuldigten, dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz, der Österreichische Zahnärztekammer, der für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständigen Landeszahnärztekammer und dem/der Bundesminister/Bundesministerin für Gesundheit und Frauen zuzustellen.
+(3) Das Erkenntnis ist samt dessen wesentlichen Gründen sogleich zu verkünden. Je eine Ausfertigung samt Entscheidungsgründen sowie je eine Abschrift des Verhandlungsprotokolls sind ehestens dem/der Beschuldigten, dem/der Disziplinaranwalt/Disziplinaranwältin, der Österreichische Zahnärztekammer, der für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständigen Landeszahnärztekammer und dem/der Bundesminister/Bundesministerin für Gesundheit und Frauen zuzustellen.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40095683","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -1037,11 +1016,11 @@ Der/Die Beschuldigte kann innerhalb der Rechtsmittelfrist gegen ein in seiner Ab
 (5) Die Kosten für Erhebungen gemäß § 74 Abs. 3 sind, soweit sie sich auf Handlungen bezogen, deren der/die Disziplinarbeschuldigte für schuldig erkannt wurde, im Pauschalbetrag gemäß Abs. 2 zu berücksichtigen. Soweit sich solche Erhebungen auf Handlungen bezogen, deren der/die Disziplinarbeschuldigte nicht für schuldig erkannt wurde, hat die Österreichische Zahnärztekammer die Kosten endgültig zu tragen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40071915","since":"2006-01-01"} -->
+<!-- {"label":"§ 83","id":"NOR40150248","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Niederschrift**
 § 83. Über die mündliche Verhandlung ist eine Niederschrift aufzunehmen, der
-- 1. die Namen der Mitglieder des Disziplinarrats, des/der Schriftführers/Schriftführerin, des/der Disziplinaranwalts/Disziplinaranwältin in erster Instanz, des/der Beschuldigten, seines/ihres bzw. seiner/ihrer Verteidigers/Verteidigerin und seiner/ihrer Vertrauenspersonen sowie
+- 1. die Namen der Mitglieder des Disziplinarrats, des/der Schriftführers/Schriftführerin, des/der Disziplinaranwalts/Disziplinaranwältin, des/der Beschuldigten, seines/ihres bzw. seiner/ihrer Verteidigers/Verteidigerin und seiner/ihrer Vertrauenspersonen sowie
 - 2. der wesentliche Verlauf der Verhandlung
 zu entnehmen sind. Die Verwendung von Schallträgern ist zulässig. Die Niederschrift ist vom/von der Vorsitzenden und vom/von der Schriftführer/Schriftführerin zu unterzeichnen.
 
@@ -1057,85 +1036,22 @@ zu entnehmen sind. Die Verwendung von Schallträgern ist zulässig. Die Niedersc
 **Zivilrechtliche Ansprüche**
 § 85. Zivilrechtliche Ansprüche, die jemand aus dem Disziplinarvergehen des/der Beschuldigten ableitet, können nicht im Disziplinarverfahren geltend gemacht werden.
 
+## § 85a
+<!-- {"label":"§ 85a","id":"NOR40150258","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+
+**Anwendung von anderen gesetzlichen Bestimmungen**
+§ 85a. (1) Für die Berechnung von Fristen, die Beratung und Abstimmung sowie die Wiederaufnahme des Verfahrens gelten die Bestimmungen der Strafprozessordnung, soweit sich aus den Bestimmungen dieses Hauptstücks nicht anderes ergibt.
+(2) Für die Wiedereinsetzung gelten die Bestimmungen der Strafprozessordnung mit der Maßgabe, dass die Wiedereinsetzung gegen die Versäumung aller Fristen zulässig ist und dass sie durch einen minderen Grad des Versehens nicht verhindert wird. Über einen Antrag auf Wiedereinsetzung entscheidet die Disziplinarrat.
+(3) Im Übrigen sind die Bestimmungen des AVG mit Ausnahme der §§ 2 bis 4, 12, 42 Abs. 1 und 2, 51, 57, 63 Abs. 1 und 5 erster und zweiter Satz zweiter Halbsatz, 64 Abs. 2, 64a, 68 Abs. 2 und 3 und 75 bis 80, sowie die Bestimmungen des Zustellgesetzes, BGBl. Nr. 200/1982, insoweit sinngemäß anzuwenden, als sich aus den Bestimmungen dieses Hauptstückes nichts anderes ergibt.
+
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40071918","since":"2006-01-01"} -->
+<!-- {"label":"§ 86","id":"NOR40150249","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **5. Abschnitt**
-**Rechtsmittelverfahren**
-**Rechtsmittel**
-§ 86. (1) Erkenntnisse des Disziplinarrats können mit dem Rechtsmittel der Berufung, Beschlüsse mit dem Rechtsmittel der Beschwerde angefochten werden. Gegen verfahrensleitende Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig. Zur Entscheidung über die Rechtsmittel ist in oberster Instanz der Disziplinarsenat der Österreichischen Zahnärztekammer beim Bundesministerium für Gesundheit und Frauen (§ 66) berufen.
-(2) Die Rechtsmittel der Berufung und der Beschwerde können vom/von der Beschuldigten und vom/von der Disziplinaranwalt/Disziplinaranwältin in erster Instanz ergriffen werden. Sie sind binnen vier Wochen nach Zustellung der Entscheidung beim Disziplinarrat schriftlich in zweifacher Ausfertigung einzubringen.
-(3) Die Berufung muss eine Erklärung enthalten, in welchen Punkten und aus welchen Gründen das Erkenntnis angefochten wird. Das Vorbringen neuer Tatsachen und die Geltendmachung neuer Beweismittel ist zulässig. Eine Anfechtung des Ausspruchs über die Schuld gilt auch als Anfechtung des Strafausspruchs.
-(4) Die rechtzeitige Einbringung der Berufung hat, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, aufschiebende Wirkung.
-(5) Eine verspätete oder unzulässige Berufung oder eine Berufung, die keine Erklärung im Sinne des Abs. 3 enthält, ist ohne mündliche Verhandlung mit Beschluss zurückzuweisen.
-(6) Eine Ausfertigung des Rechtsmittels ist dem/der anderen zur Erhebung eines Rechtsmittels Berechtigten zuzustellen, der hiezu binnen vier Wochen eine schriftliche Äußerung abgeben kann. Nach Einlangen der Äußerung oder nach Fristablauf sind die Akten dem Disziplinarsenat vorzulegen.
-(7) Für die Akteneinsicht der im Abs. 2 Genannten gilt § 76 Abs. 3.
-
-## § 87
-<!-- {"label":"§ 87","id":"NOR40095688","since":"2008-01-01"} -->
-
-**Ausschluss und Befangenheit**
-§ 87. (1) Auf die Mitglieder des Disziplinarsenats sind die Ausschließungsgründe des § 70 Abs. 1 und 2 anzuwenden. Ausgeschlossen ist ferner, wer an der angefochtenen Entscheidung teilgenommen oder am vorangegangenen Verfahren als Disziplinaranwalt/Disziplinaranwältin, Verteidiger/Verteidigerin des/der Beschuldigten oder Vertreter/Vertreterin eines/einer sonst Beteiligten mitgewirkt hat.
-(2) Der/Die Disziplinaranwalt/Disziplinaranwältin in zweiter Instanz und der/die Beschuldigte sind darüber hinaus berechtigt, einzelne Mitglieder des Disziplinarsenats wegen Befangenheit abzulehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, die volle Unbefangenheit des/der Abzulehnenden in Zweifel zu setzen (§ 44 Abs. 3 erster Satz StPO).
-(3) Die Mitglieder des Disziplinarsenats haben sie betreffende Ausschließungs- oder Befangenheitsgründe dem/der Vorsitzenden des Disziplinarsenats unverzüglich bekanntzugeben.
-(4) Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet der Disziplinarsenat, wobei Mitglieder, die Ausschließungs- oder Befangenheitsgründe bekanntgegeben haben, durch Ersatzmitglieder, auf die dies nicht zutrifft, zu ersetzen sind.
-
-## § 88
-<!-- {"label":"§ 88","id":"NOR40071920","since":"2006-01-01"} -->
-
-**Beschluss**
-§ 88. Über Beschwerden entscheidet der Disziplinarsenat ohne mündliche Verhandlung mit Beschluss.
-
-## § 89
-<!-- {"label":"§ 89","id":"NOR40095690","since":"2008-01-01"} -->
-
-**Berufungsverfahren**
-§ 89. (1) Nach dem Einlangen der Berufungsakten hat der/die Vorsitzende des Disziplinarsenats die Berufungsakten zu prüfen.
-(2) Hält der/die Vorsitzende des Disziplinarsenats die Berufung für unzulässig oder verspätet, so hat er/sie sie vor den Disziplinarsenat zu bringen, ohne dass zunächst eine mündliche Verhandlung anberaumt wird. Ist keiner dieser Fälle gegeben, so ist die Verhandlung anzuberaumen. Dem/Der Beschuldigten sind mindestens 14 Tage Zeit zur Vorbereitung zu gewähren.
-(3) Sind zur Vorbereitung der mündlichen Verhandlung Erhebungen notwendig, so hat der/die Vorsitzende die erforderlichen Vorkehrungen zu treffen. Er/Sie kann solche Erhebungen von einem beauftragten Senatsmitglied, vom Disziplinarrat durch ein von deren Vorsitzenden zu bestimmendes Mitglied oder von einer ersuchten Staatsanwaltschaft durchführen lassen.
-(4) Für die Beiziehung eines/einer Verteidigers/Verteidigerin gilt § 69 Abs. 3 erster Satz. Die Bestellung eines/einer Berufskollegen/Berufskollegin des/der Beschuldigten ist jedoch unzulässig.
-(5) Hinsichtlich der Übersendung von Akten durch die Gerichte und Verwaltungsbehörden gilt § 68 Abs. 6 auch im Verfahren zweiter Instanz.
-
-## § 90
-<!-- {"label":"§ 90","id":"NOR40071922","since":"2006-01-01"} -->
-
-**Mündliche Verhandlung**
-§ 90. (1) Zur mündlichen Verhandlung sind der/die Disziplinaranwalt/Disziplinaranwältin in zweiter Instanz, der/die Beschuldigte und sein/ihr bzw. seine/ihre Verteidiger/Verteidigerin zu laden.
-(2) Die mündliche Verhandlung ist auf Antrag des/der Beschuldigten öffentlich. Die Öffentlichkeit kann jedoch aus den Gründen des § 229 StPO ausgeschlossen werden. Ist die Verhandlung nicht öffentlich, so kann der/die Beschuldigte drei Personen seines Vertrauens beiziehen. Zeugen/Zeuginnen sind als Vertrauenspersonen ausgeschlossen. § 103 Abs. 1 gilt auch für die vom/von der Beschuldigten beigezogenen Vertrauenspersonen.
-(3) Die Verhandlung beginnt mit der Darstellung des Sachverhalts durch den/die Vorsitzenden/Vorsitzende.
-(4) Hierauf trägt der/die Berufungswerber/Berufungswerberin die Berufung vor. Die anderen in Abs. 1 Genannten haben ebenfalls das Recht auf Anhörung. Die Reihenfolge bestimmt der/die Vorsitzende. Das Schlusswort gebührt jedenfalls dem/der Beschuldigten.
-(5) Sind der/die Beschuldigte und sein/ihr bzw. seine/ihre Verteidiger/Verteidigerin nicht erschienen, so wird hiedurch die Durchführung der Verhandlung nicht gehindert. Dies ist dem/der Disziplinarbeschuldigten in der Vorladung zur mündlichen Berufungsverhandlung mit dem Bemerken mitzuteilen, dass auch im Falle seines/ihres Ausbleibens über die Berufung unter Berücksichtigung des in der Berufungsausführung und in der Gegenausführung sowie in sonstigen Schriftsätzen Vorgebrachten dem Gesetz gemäß erkannt werden würde.
-(6) Der Disziplinarsenat kann in der mündlichen Verhandlung selbst Beweise aufnehmen und die notwendigen Verfahrensergänzungen vornehmen. Personen, die als Zeugen/Zeuginnen vorgeladen werden, sind zum Erscheinen verpflichtet. Die Beeidigung von Zeugen/Zeuginnen und Sachverständigen durch den/die Vorsitzenden/Vorsitzende des Disziplinarsenats ist zulässig. Der Disziplinarsenat kann die Beweisaufnahmen und Verfahrensergänzungen auch von einem beauftragten Senatsmitglied, vom Disziplinarrat durch ein vom/von der Vorsitzenden des Disziplinarsenats zu bestimmendes Mitglied oder von einem ersuchten Gericht durchführen lassen.
-(7) Über die mündliche Verhandlung ist eine Niederschrift im Sinne des § 83 aufzunehmen.
-
-## § 91
-<!-- {"label":"§ 91","id":"NOR40071923","since":"2006-01-01"} -->
-
-**Entscheidung**
-§ 91. (1) Ist die Erhebung des Sachverhalts oder das Verfahren erster Instanz mangelhaft, sodass es ganz oder zum Teil wiederholt oder ergänzt werden muss, und nimmt der Disziplinarsenat die Beweisaufnahme und die Verfahrensergänzungen weder selbst vor noch lässt er sie vornehmen (§ 90 Abs. 6), so hat er ohne Anberaumung einer mündlichen Verhandlung das Erkenntnis des Disziplinarrats ganz oder zum Teil aufzuheben und die Sache zur neuerlichen Verhandlung und Entscheidung im Umfang der Aufhebung an den Disziplinarrat zurückzuverweisen.
-(2) In allen anderen Fällen hat der Disziplinarsenat in der mündlichen Berufungsverhandlung in der Sache selbst zu entscheiden. Zeigt sich erst in dieser, dass ein im Abs. 1 erwähnter Mangel vorliegt, so kann der Disziplinarsenat das Erkenntnis des Disziplinarrats ganz oder zum Teil aufheben und die Sache zur neuerlichen Verhandlung und Entscheidung im Umfang der Aufhebung an den Disziplinarrat zurückverweisen. Entscheidet der Disziplinarsenat in der Sache selbst, ist er berechtigt, das Erkenntnis in jeder Richtung zu ändern, zum Nachteil des/der Beschuldigten jedoch nur im Umfang der Anfechtung.
-(3) Ist die Berufung lediglich zu Gunsten des/der Beschuldigten ergriffen worden, so darf weder der Disziplinarsenat noch im Fall einer Zurückverweisung der Disziplinarrat eine strengere Strafe als in dem angefochtenen Erkenntnis verhängen.
-
-## § 92
-<!-- {"label":"§ 92","id":"NOR40071924","since":"2006-01-01"} -->
-
-**Erkenntnis**
-§ 92. (1) Erkenntnisse, die auf Grund einer mündlichen Verhandlung gefällt werden, sind samt den wesentlichen Gründen sogleich zu verkünden.
-(2) Ausfertigungen des Erkenntnisses samt Gründen sind ehestens dem Disziplinarrat, dem/der Disziplinaranwalt/Disziplinaranwältin in erster und zweiter Instanz, dem/der Beschuldigten, im Fall der Bestellung eines/einer Verteidigers/Verteidigerin aber diesem/dieser, und weiters der Österreichischen Zahnärztekammer und der für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständigen Landeszahnärztekammer zuzustellen.
-
-## § 93
-<!-- {"label":"§ 93","id":"NOR40071925","since":"2006-01-01"} -->
-
-**Außerordentliche Rechtsmittel**
-§ 93. Entscheidungen des Disziplinarsenats haben, wenn dem Standpunkt des/der Disziplinarbeschuldigten nicht vollinhaltlich Rechnung getragen wird, auf die Möglichkeit einer Beschwerde beim Verfassungsgerichtshof, auf die bei der Einbringung einer solchen Beschwerde einzuhaltende Frist sowie auf das Formalerfordernis der Unterschrift eines/einer Rechtsanwalts/Rechtsanwältin hinzuweisen.
-
-## § 94
-<!-- {"label":"§ 94","id":"NOR40071926","since":"2006-01-01"} -->
-
-**Kosten**
-§ 94. (1) Hinsichtlich der Kosten des Verfahrens im Falle eines Schuldspruchs ist § 82 anzuwenden. Dem/Der verurteilten Disziplinarbeschuldigten fallen auch die Kosten des Rechtsmittelverfahrens zur Last, sofern sie nicht durch ein gänzlich erfolglos gebliebenes Rechtsmittel des/der Disziplinaranwalts/Disziplinaranwältin verursacht worden sind.
-(2) Wird der/die Disziplinarbeschuldigte im Rechtsmittelverfahren teilweise freigesprochen, so sind die auf den Freispruch entfallenden Kosten, soweit es tunlich ist, vom Ersatz auszuscheiden.
-(3) Wird einer bloß wegen des Strafausspruchs erhobenen Berufung des/der Disziplinarbeschuldigten auch nur teilweise Folge gegeben und die Strafe zu seinen Gunsten abgeändert, so sind die Kosten des Berufungsverfahrens dem/der Berufungswerber/Berufungswerberin nicht aufzuerlegen.
+**Beschwerdeverfahren**
+**Beschwerde an das Verwaltungsgericht des Landes**
+§ 86. (1) Gegen Erkenntnisse des Disziplinarrats kann der/die Beschuldigte sowie der/die Disziplinaranwalt/Disziplinaranwältin Beschwerde an das Verwaltungsgericht des Landes erheben.
+(2) Die Vertretung der Disziplinaranzeigen beim Verwaltungsgericht des Landes obliegt dem/der Disziplinaranwalt/Disziplinaranwältin.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40071927","since":"2006-01-01"} -->
@@ -1148,31 +1064,38 @@ zu entnehmen sind. Die Verwendung von Schallträgern ist zulässig. Die Niedersc
 (3) Von der Disziplinarstrafe einer befristeten Untersagung sind die zuständige Bezirksverwaltungsbehörde sowie das zuständige Amt der Landesregierung zu verständigen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40071928","since":"2006-01-01"} -->
+<!-- {"label":"§ 96","id":"NOR40150250","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Geldstrafen und Verfahrenskosten**
 § 96. (1) Die verhängten Geldstrafen sowie die vom/von der Bestraften zu tragenden Kosten des Disziplinarverfahrens fließen der Österreichischen Zahnärztekammer zu und können von dieser nach dem Verwaltungsvollstreckungsgesetz 1991 (VVG), BGBl. Nr. 53, eingebracht werden.
 (2) Wenn der/die Disziplinarbeschuldigte eine über ihn verhängte Geldstrafe und die Verfahrenskosten nicht unverzüglich nach Eintritt der Rechtskraft erlegt, ist er/sie schriftlich aufzufordern, die Strafe und die Kosten binnen vierzehn Tagen zu zahlen, widrigenfalls sie zwangsweise eingetrieben werden.
-(3) Wenn die unverzügliche Zahlung einer Geldstrafe oder der Verfahrenskosten den/die Zahlungspflichtigen/Zahlungspflichtige unbillig hart träfe, hat der Disziplinarrat bzw. der Disziplinarsenat auf Antrag durch Bescheid einen angemessenen Aufschub zu gewähren. Der Aufschub darf
+(3) Wenn die unverzügliche Zahlung einer Geldstrafe oder der Verfahrenskosten den/die Zahlungspflichtigen/Zahlungspflichtige unbillig hart träfe, hat der Disziplinarrat auf Antrag durch Bescheid einen angemessenen Aufschub zu gewähren. Der Aufschub darf
 - 1. bei Geldstrafen (einschließlich der Verfahrenskosten) bis zu 15 000 Euro bei Bezahlung der ganzen Schuld oder bei Entrichtung von Teilbeträgen insgesamt nicht mehr als ein Jahr,
 - 2. bei Geldstrafen (einschließlich der Verfahrenskosten) über 15 000 Euro insgesamt nicht mehr als zwei Jahre
 betragen.
 (4) § 409a Abs. 3 und 4 StPO ist anzuwenden.
-(5) Gegen den Bescheid gemäß Abs. 3 steht kein Rechtsmittel zu.
+(5) Gegen den Bescheid gemäß Abs. 3 steht die Beschwerde an das Verwaltungsgericht des Landes offen.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40071929","since":"2006-01-01"} -->
+<!-- {"label":"§ 97","id":"NOR40150251","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Strafmilderung**
 § 97. (1) Wenn nach eingetretener Rechtskraft eines Disziplinarerkenntnisses gewichtige Milderungsgründe hervorkommen, die zur Zeit der Fällung des Erkenntnisses noch nicht vorhanden oder noch nicht bekannt waren und die offenbar eine mildere Bemessung der Strafe herbeigeführt hätten, so hat der Disziplinarrat sobald er sich vom Vorhandensein dieser Milderungsgründe überzeugt hat, von Amts wegen oder auf Antrag mit Beschluss über die Strafmilderung zu entscheiden.
-(2) Gegen einen Beschluss nach Abs. 1 steht dem/der Disziplinaranwalt/Disziplinaranwältin in erster Instanz und dem/der Disziplinarbeschuldigten die binnen vier Wochen einzubringende Beschwerde an den Disziplinarsenat der Österreichischen Zahnärztekammer zu.
+(2) Gegen einen Beschluss nach Abs. 1 steht dem/der Disziplinaranwalt/Disziplinaranwältin und dem/der Disziplinarbeschuldigten die binnen vier Wochen einzubringende Beschwerde an das Verwaltungsgericht des Landes zu.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40071930","since":"2006-01-01"} -->
+<!-- {"label":"§ 98","id":"NOR40150252","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Streichung aus der Zahnärzteliste**
-§ 98. (1) Ist über ein Kammermitglied rechtskräftig die Disziplinarstrafe der Streichung aus der Zahnärzteliste verhängt worden und erklärt es innerhalb von drei Tagen nach der Verkündung des Disziplinarerkenntnisses durch den Disziplinarsenat schriftlich gegenüber der Österreichischen Zahnärztekammer, dass es dagegen Beschwerde nach Art. 144 Abs. 1 B-VG, verbunden mit einem Antrag auf Zuerkennung der aufschiebenden Wirkung, erheben werde, so darf, wenn es in der Folge die rechtzeitige Erhebung der Beschwerde durch Übersendung einer Gleichschrift nachweist, das Erkenntnis erst vollzogen werden, wenn der Verfassungsgerichtshof die aufschiebende Wirkung nicht zuerkennt oder das Beschwerdeverfahren beendet ist.
-(2) Der/Die Vorsitzende des Disziplinarsenats hat die Österreichische Zahnärztekammer sowie die für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständige Landeszahnärztekammer unverzüglich nach Zustellung der Entscheidung des Verfassungsgerichtshofs über die aufschiebende Wirkung oder über die Beendigung des Beschwerdeverfahrens zu verständigen.
+§ 98. (1) Ist über ein Kammermitglied rechtskräftig die Disziplinarstrafe der Streichung aus der Zahnärzteliste verhängt worden und erklärt es innerhalb von drei Tagen nach der Verkündung des Disziplinarerkenntnisses durch das Verwaltungsgericht des Landes schriftlich gegenüber der Österreichischen Zahnärztekammer, dass es dagegen Beschwerde nach Art. 144 Abs. 1 B-VG oder Revision gemäß Art. 133 Abs. 1 Z 1 B-VG, verbunden mit einem Antrag auf Zuerkennung der aufschiebenden Wirkung, erheben werde, so darf, wenn es in der Folge die rechtzeitige Erhebung der Beschwerde durch Übersendung einer Gleichschrift nachweist, das Erkenntnis erst vollzogen werden, wenn der Verfassungsgerichtshof die aufschiebende Wirkung nicht zuerkennt oder das Beschwerdeverfahren beendet ist.
+(2) Der/Die Vorsitzende des Verwaltungsgerichts des Landes hat die Österreichische Zahnärztekammer sowie die für den/die Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständige Landeszahnärztekammer unverzüglich nach Zustellung der Entscheidung des Verfassungsgerichtshofs über die aufschiebende Wirkung oder über die Beendigung des Beschwerdeverfahrens zu verständigen.
+
+## § 98a
+<!-- {"label":"§ 98a","id":"NOR40150259","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+
+**Mitteilungen an die Öffentlichkeit**
+§ 98a. (1) Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer mündlichen Verhandlung und der Disziplinarentscheidungen sind, soweit das Verfahren nicht öffentlich ist und außer im Falle des § 58 Abs. 8, untersagt.
+(2) Das Kammermitglied, auf das sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als es damit nicht seine berufliche Verschwiegenheitspflicht verletzt.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40071931","since":"2006-01-01"} -->
@@ -1187,47 +1110,13 @@ betragen.
 - 4. bei Streichung aus der Zahnärzteliste fünfzehn Jahre ab Rechtskraft des Disziplinarerkenntnisses.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40071932","since":"2006-01-01"} -->
+<!-- {"label":"§ 100","id":"NOR40150253","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Tilgung**
 § 100. (1) Die Tilgung der im Disziplinarregister eingetragenen Disziplinarstrafen tritt nach Ablauf der im § 99 angeführten Fristen kraft Gesetzes ein.
 (2) Getilgte Disziplinarstrafen dürfen in einem Disziplinarverfahren weder berücksichtigt noch in Erkenntnissen und Beschlüssen erwähnt werden.
-(3) Der/Die Bestrafte kann die Feststellung beantragen, dass seine/ihre Disziplinarstrafe getilgt ist. Dieser Antrag ist beim Disziplinarrat einzubringen, der darüber mit Beschluss zu entscheiden hat. Gegen den Beschluss des Disziplinarrats kann der/die Betroffene binnen vier Wochen beim Disziplinarsenat Beschwerde erheben. § 86 Abs. 3 ist anzuwenden.
+(3) Der/Die Bestrafte kann die Feststellung beantragen, dass seine/ihre Disziplinarstrafe getilgt ist. Dieser Antrag ist beim Disziplinarrat einzubringen, der darüber mit Beschluss zu entscheiden hat. Gegen den Beschluss des Disziplinarrats kann der/die Betroffene binnen vier Wochen beim Verwaltungsgericht des Landes Beschwerde erheben.
 (4) Wird jemand zu mehr als einer Disziplinarstrafe oder vor Ablauf der Tilgungsfrist erneut zu einer Disziplinarstrafe rechtskräftig verurteilt, so werden alle Disziplinarstrafen nur gemeinsam getilgt. Die Tilgungsfrist bestimmt sich in diesem Fall nach der Einzelfrist, die am spätesten enden würde, verlängert sich aber um so viele Jahre, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
-
-## § 101
-<!-- {"label":"§ 101","id":"NOR40071933","since":"2006-01-01"} -->
-
-**8. Abschnitt**
-**Ordnungsstrafen**
-§ 101. (1) Die Vorsitzenden des Disziplinarrats und des Disziplinarsenats haben für die Aufrechterhaltung der Ordnung und für die Wahrung des Anstands im Disziplinarverfahren zu sorgen.
-(2) Personen, die die Disziplinarverhandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind vom/von der Vorsitzenden zu ermahnen. Bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung durch den/die Vorsitzenden/Vorsitzende des Disziplinarrats bzw. des Disziplinarsenats das Wort entzogen und ihre Entfernung verfügt oder gegen sie eine Ordnungsstrafe bis zur Höhe von 1 500 Euro verhängt werden.
-(3) Entspricht der/die Verteidiger/Verteidigerin des/der Beschuldigten der Ermahnung des/der Vorsitzenden, die Ordnung nicht zu stören oder den Anstand nicht durch ungeziemendes Verhalten zu verletzen, nicht, so kann dem/der Beschuldigten aufgetragen werden, einen/eine anderen/andere Verteidiger/Verteidigerin zu bestellen.
-(4) Die gleichen Ordnungsstrafen können gegen Personen verhängt werden, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen sowie gegen Zeugen/Zeuginnen, die sich ihrer Verpflichtung zum Erscheinen (§§ 74 Abs. 2, 90 Abs. 6) entziehen.
-(5) Vor der Verhängung der Ordnungsstrafe ist dem/der Betroffenen gemäß § 45 Abs. 3 AVG Gelegenheit zu geben, sich schriftlich oder mündlich zu rechtfertigen.
-(6) Gegen öffentliche Organe und gegen berufsmäßige Parteienvertreter/Parteienvertreterinnen ist, wenn sie einem Disziplinarrecht unterstehen, keine Ordnungsstrafe zu verhängen, sondern lediglich Anzeige an die Disziplinarbehörde zu erstatten.
-(7) Die Verhängung einer Ordnungsstrafe schließt die strafgerichtliche Verfolgung wegen derselben Handlung nicht aus.
-(8) Gegen die Verhängung einer Ordnungsstrafe durch den Disziplinarrat kann der/die Betroffene beim Disziplinarsenat binnen vier Wochen Berufung erheben. Der Disziplinarsenat entscheidet endgültig. Der Vollzug der Ordnungsstrafe ist bis zur Entscheidung des Disziplinarsenats auszusetzen. Gegen den Beschluss auf Verhängung einer Ordnungsstrafe durch den Disziplinarsenat ist kein ordentliches Rechtsmittel zulässig.
-(9) Die nach Abs. 2 verhängten Strafgelder fließen der Österreichischen Zahnärztekammer zu.
-
-## § 102
-<!-- {"label":"§ 102","id":"NOR40071934","since":"2006-01-01"} -->
-
-**Anwendung von anderen gesetzlichen Bestimmungen**
-§ 102. (1) Für die Berechnung von Fristen, die Beratung und Abstimmung sowie die Wiederaufnahme des Verfahrens gelten die Bestimmungen der Strafprozessordnung, soweit sich aus den Bestimmungen dieses Hauptstücks nicht anderes ergibt.
-(2) Für die Wiedereinsetzung gelten die Bestimmungen der Strafprozessordnung mit der Maßgabe, dass die Wiedereinsetzung gegen die Versäumung aller Fristen zulässig ist und dass sie durch einen minderen Grad des Versehens nicht verhindert wird. Über einen Antrag auf Wiedereinsetzung entscheidet die Disziplinarbehörde, bei der die versäumte Prozesshandlung vorzunehmen war. Gegen die Verweigerung der Wiedereinsetzung ist kein Rechtsmittel zulässig.
-(3) Im übrigen sind
-- 1. im Verfahren vor dem Disziplinarrat die Bestimmungen des AVG mit Ausnahme der §§ 2 bis 4, 12, 42 Abs. 1 und 2, 51, 51a, 57, 63 Abs. 1 und 5 erster und zweiter Satz zweiter Halbsatz, 64 Abs. 2, 64a, 67a bis 67h, 68 Abs. 2 und 3 und 75 bis 80,
-- 2. im Verfahren vor dem Disziplinarsenat die Bestimmungen der Strafprozessordnung über Rechtsmittel gegen Urteile der Bezirksgerichte und
-- 3. im Verfahren vor dem Disziplinarrat und dem Disziplinarsenat die Bestimmungen des Zustellgesetzes, BGBl. Nr. 200/1982,
-insoweit anzuwenden, als sich aus den Bestimmungen dieses Hauptstücks nichts anderes ergibt und die Anwendung der Bestimmungen der Strafprozessordnung mit den Grundsätzen und Eigenheiten des Disziplinarverfahrens vereinbar ist.
-
-## § 103
-<!-- {"label":"§ 103","id":"NOR40071935","since":"2006-01-01"} -->
-
-**Mitteilungen an die Öffentlichkeit**
-§ 103. (1) Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer mündlichen Verhandlung und der Disziplinarentscheidungen sind, soweit das Verfahren nicht öffentlich ist (§ 90 Abs. 2) und außer im Falle des § 58 Abs. 8, untersagt.
-(2) Das Kammermitglied, auf das sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als es damit nicht seine berufliche Verschwiegenheitspflicht verletzt.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR40071936","since":"2006-01-01"} -->
@@ -1246,7 +1135,7 @@ zu beschließen.
 zu beschließen und unverzüglich der Österreichischen Zahnärztekammer zu übermitteln.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40071937","since":"2006-01-01"} -->
+<!-- {"label":"§ 105","id":"NOR40150254","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Kammerbeiträge**
 § 105. (1) Zur Bestreitung des Sachaufwands, des Aufwands für die Organe, des Personalaufwands und der anderen finanziellen Erfordernisse für die zur Durchführung der der Österreichischen Zahnärztekammer übertragenen Aufgaben, ausgenommen für den Wohlfahrtsfonds, hat die Österreichische Zahnärztekammer von den Kammermitgliedern einzuhebende einkommensabhängige Kammerbeiträge festzusetzen.
@@ -1255,9 +1144,9 @@ zu beschließen und unverzüglich der Österreichischen Zahnärztekammer zu übe
 - 1. die Kammerbeiträge, die in der Beitragsordnung als Eurobeträge oder Prozentsätze ausgewiesen sind, bei den Honorarabrechnungen einzubehalten und längstens bis zum 15. Tag nach Fälligkeit der Honorarzahlung an die Österreichische Zahnärztekammer bzw. die jeweilige Landeszahnärztekammer abzuführen, sofern dies in der Beitragsordnung vorgesehen ist,
 - 2. der Österreichischen Zahnärztekammer bzw. der jeweiligen Landeszahnärztekammer auf deren Verlangen zur Überprüfung der Berechnung der Kammerbeiträge im Einzelfall das Kassenhonorar, die Fallzahlen sowie eine Aufschlüsselung des Bruttoumsatzes eines Berufsangehörigen nach den jeweiligen Einzelleistungen zu übermitteln, eine Weitergabe dieser Daten durch die Österreichische Zahnärztekammer bzw. die jeweilige Landeszahnärztekammer ist unzulässig.
 (4) Bei Kammermitgliedern, die ihren Beruf im Dienstverhältnis ausüben, kann der Kammerbeitrag vom/von der Dienstgeber/Dienstgeberin monatlich einbehalten werden und ist dann vierteljährlich an die Österreichische Zahnärztekammer abzuführen.
-(5) Erste Instanz für Verfahren über Kammerbeiträge ist der/die Präsident/Präsidentin der Österreichischen Zahnärztekammer. Gegen Beschlüsse des/der Präsidenten/Präsidentin steht das Recht der Beschwerde an den Bundesausschuss zu. Für diese Verfahren ist das AVG anzuwenden.
-(6) Rückständige Kammerbeiträge können durch politische Exekution eingetrieben werden.
-(7) Nähere Bestimmungen über die Festsetzung und Einhebung der Kammerbeiträge sind von der Österreichischen Zahnärztekammer in der Beitragsordnung festzulegen.
+(5) Die Entscheidung in Verfahren über Kammerbeiträge obliegt dem/der Präsidenten/Präsidentin der Österreichischen Zahnärztekammer.
+(6) Rückständige Kammerbeiträge können nach Ausstellung eines Rückstandsausweises durch den/die Präsidenten/Präsidentin der Österreichischen Zahnärztekammer nach dem Verwaltungsvollstreckungsgesetz 1991, BGBl. Nr. 53, eingebracht werden.
+(7) Nähere Bestimmungen über das System und die Art der Vorschreibung sowie die Festsetzung und Einhebung der Kammerbeiträge sind von der Österreichischen Zahnärztekammer in der Beitragsordnung festzulegen.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40071938","since":"2006-01-01"} -->
@@ -1288,7 +1177,7 @@ zu beschließen und unverzüglich der Österreichischen Zahnärztekammer zu übe
 Im Fall der Z 3 hat der/die Bundesminister/Bundesministerin für Gesundheit und Frauen einen/eine Regierungskommissär/Regierungskommissärin zu ernennen, der/die die Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Der/Die Regierungskommissär/Regierungskommissärin ist aus dem Kreis der rechtskundigen Bediensteten der Aufsichtsbehörde zu bestellen. Ihm/Ihr ist ein Beirat, bestehend aus zwei Kammermitgliedern, zur Seite zu stellen. Die aus der Bestellung eines/einer Regierungskommissärs/Regierungskommissärin erwachsenden Kosten sind von der Österreichischen Zahnärztekammer zu tragen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40135644","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 109","id":"NOR40150255","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Rechtsakte im eigenen Wirkungsbereich**
 § 109. (1) Die Österreichische Zahnärztekammer hat
@@ -1310,10 +1199,9 @@ nach Beschlussfassung der Aufsichtsbehörde vorzulegen.
 (4) Die Akte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung im Volltext im Internet allgemein zugänglich oder im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer kundzumachen. Eine Untersagung gemäß Abs. 2 ist ebenfalls im Volltext im Internet allgemein zugänglich oder im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer kundzumachen und hebt den untersagten Akt rückwirkend auf.
 (5) Die Akte gemäß Abs. 1 Z 1 und 3 bis 12 werden, sofern nicht ein anderes In-Kraft-Tretens-Datum festgelegt ist, mit dem Datum der Kundmachung, die Beitragsordnung wird mit 1. Jänner des Kalenderjahres, für welches die Beitragsordnung erlassen bzw. der Beitrag festgesetzt wurde, wirksam.
 (6) Die Bestellung
-- 1. der beiden zahnärztlichen Beisitzer/Beisitzerinnen des Disziplinarrats und deren Stellvertreter/Stellvertreterinnen (§ 62),
-- 2. des/der Disziplinaranwalts/Disziplinaranwältin in erster Instanz und dessen/deren Stellvertreter/Stellvertreterin (§ 63) und
-- 3. der beiden weiteren zahnärztlichen Beisitzer/Beisitzerinnen beim Disziplinarsenat und deren Stellvertreter/Stellvertreterinnen (§ 66)
-bedarf der Genehmigung des/der Bundesministers/Bundesministerin für Gesundheit und Frauen. Diese ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
+- 1. der beiden zahnärztlichen Beisitzer/Beisitzerinnen des Disziplinarrats und deren Stellvertreter/Stellvertreterinnen (§ 62) und
+- 2. des/der Disziplinaranwalts/Disziplinaranwältin und dessen/deren Stellvertreters/Stellvertreterin (§ 63)
+bedarf der Genehmigung des/der Bundesministers/Bundesministerin für Gesundheit. Diese ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
 (7) Die Österreichische Zahnärztekammer hat dem/der Bundesminister/Bundesministerin für Gesundheit und Frauen bis spätestens 31. März einen Jahresbericht vorzulegen, der insbesondere den Tätigkeitsbericht über das vorangegangene Jahr, eine statistische Auswertung im Zusammenhang mit der Zahnärzteliste sowie allfällige Vorschläge für die Weiterentwicklung des zahnärztlichen Berufs- und Standesrechts zu umfassen hat, und diesen im Volltext im Internet allgemein zugänglich oder im offiziellen Presseorgan der Österreichischen Zahnärztekammer zu veröffentlichen.
 
 ## § 110
