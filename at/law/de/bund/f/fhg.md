@@ -150,7 +150,7 @@ language_status: "official"
 (5) Den Urkunden über die Verleihung der Bezeichnung dürfen fremdsprachige Übersetzungen angeschlossen werden, wobei die Benennung des Erhalters und des ausstellenden Organs sowie die Bezeichnung selbst nicht zu übersetzen sind.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40129974","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40150655","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
 
 **Kollegium, Studiengangsleitung**
 § 10. (1) Zur Durchführung und Organisation des Lehr- und Prüfungsbetriebes ist bei jedem Erhalter von Fachhochschul-Studiengängen ein Kollegium einzurichten. Dieses hat mindestens zweimal jährlich zusammenzutreten.
@@ -177,7 +177,7 @@ language_status: "official"
 - 3. die Aberkennung von Prüfungen;
 - 4. die Entscheidungen in studienrechtlichen Angelegenheiten gemäß §§ 11 bis 21;
 - 5. die Entscheidungen gemäß § 4 Abs. 4, 5 Z 3, Abs. 6 und 7.
-(6) Gegen Entscheidungen des Kollegiums gemäß Abs. 3 Z 9 ist eine Beschwerde an den Verwaltungsgerichtshof zulässig. Gegen Entscheidungen der Studiengangsleitung haben Studierende sowie Aufnahmewerberinnen und Aufnahmewerber die Möglichkeit einer Beschwerde an das Kollegium.
+(6) Gegen Entscheidungen des Kollegiums gemäß Abs. 3 Z 9 ist eine Beschwerde an das Bundesverwaltungsgericht zulässig. Gegen Entscheidungen der Studiengangsleitung haben Studierende sowie Aufnahmewerberinnen und Aufnahmewerber die Möglichkeit einer Beschwerde an das Kollegium.
 (7) Der Erhalter hat dafür zu sorgen, dass das Lehr- und Forschungspersonal an anwendungsbezogenen Forschungs- und Entwicklungsarbeiten teilnimmt. Dies kann an der eigenen Einrichtung oder durch Kooperation mit anderen Forschungs- und Entwicklungseinrichtungen geschehen.
 (8) Der Erhalter kann gemäß den Richtlinien des Kollegiums den bei ihm tätigen Personen die sinngemäße Verwendung von Bezeichnungen des Universitätswesens gestatten, die im UG festgelegt sind. Die Verwendung dieser Bezeichnungen ist jeweils nur mit dem Zusatz „FH“, „(FH)“ oder „Fachhochschul-...“ zulässig.
 (9) Fachhochschul-Studiengänge und Fachhochschulen haben das Recht zur Führung des Bundeswappens.
