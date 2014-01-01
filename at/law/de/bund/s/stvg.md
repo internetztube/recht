@@ -140,13 +140,13 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 Anm. 1: Art. III Z 4 lit. b des Strafrechtsänderungsgesetzes 2008, BGBl. I Nr. 109/2007, lautet: „Im Abs. 2 entfallen jeweils die Worte „der Gerichtshöfe“ und die Worte „des Gerichtshofes“.“. Der zweite Teil der Novellierungsanordnung konnte nicht eingearbeitet werden.)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40145176","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40156024","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Strafvollzugsortsänderung**
 § 10. (1) Die Vollzugsdirektion hat allgemein oder im Einzelfall die Zuständigkeit einer anderen als der nach § 9 zuständigen Anstalt anzuordnen,
 - 1. wenn dies unter Bedachtnahme auf die Grundsätze des Strafvollzuges (§ 20) zur besseren Ausnützung der Vollzugseinrichtungen oder aus Gründen der Sicherheit des Strafvollzuges zweckmäßig ist oder
 - 2. wenn dadurch die Wiedereingliederung des Verurteilten in die Gesellschaft gefördert wird und weder das Erfordernis einer zweckmäßigen Ausnützung der Vollzugseinrichtungen noch Gründe der Sicherheit des Strafvollzuges entgegenstehen.
-(1a) Während offener Berufungsfrist nach Zustellung eines Bescheides über ein Ansuchen um Strafvollzugsortsänderung nach Abs. 1 Z 2 sowie während anhängigen Berufungsverfahrens wegen eines solchen Bescheides ist die Einbringung eines weiteren Ansuchens nach Abs. 1 Z 2 nicht zulässig.
+(1a) Während offener Beschwerdefrist nach Zustellung eines Bescheides über ein Ansuchen um Strafvollzugsortsänderung nach Abs. 1 Z 2 sowie während anhängigen Beschwerdeverfahrens wegen eines solchen Bescheides ist die Einbringung eines weiteren Ansuchens nach Abs. 1 Z 2 nicht zulässig.
 (2) Freiheitsstrafen, deren Strafzeit drei Monate nicht übersteigt, dürfen nur dann in Strafvollzugsanstalten vollzogen werden, wenn dadurch keine Beeinträchtigung der Zwecke des Strafvollzuges zu besorgen ist und
 - 1. der Verurteilte damit einverstanden ist oder
 - 2. dies dem Verurteilten auch ohne sein Einverständnis nach seinen persönlichen Verhältnissen und unter Berücksichtigung der Entfernung zwischen seinem Wohnsitz oder Aufenthalt (§ 9 Abs. 3 StVG) und der Strafvollzugsanstalt nicht unzumutbar ist.
@@ -160,70 +160,12 @@ Anm. 1: Art. III Z 4 lit. b des Strafrechtsänderungsgesetzes 2008, BGBl. I Nr. 
 § 11. (1) Vollzugsbehörde erster Instanz ist der Anstaltsleiter.
 (2) Dem Anstaltsleiter stehen nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über den Strafvollzug in der ihm unterstellten Anstalt sowie die Entscheidung über Beschwerden gegen Strafvollzugsbedienstete oder deren Anordnungen zu.
 
-## § 11a
-<!-- {"label":"§ 11a","id":"NOR40014464","since":"2002-01-01"} -->
-
-**Vollzugskammern**
-§ 11a. (1) Die Entscheidung über Beschwerden gegen den Anstaltsleiter oder gegen eine von ihm getroffene Entscheidung oder Anordnung steht der Vollzugskammer beim Oberlandesgericht für die in dessen Sprengel gelegenen Anstalten zum Vollzug von Freiheitsstrafen zu. Beim Oberlandesgericht Wien sind zwei Vollzugskammern einzurichten, eine für die Sprengel des Landesgerichtes für Strafsachen Wien und des Landesgerichtes Korneuburg sowie eine weitere für die Sprengel der Landesgerichte St. Pölten, Krems an der Donau, Wiener Neustadt und Eisenstadt.
-(2) Eine Vollzugskammer besteht aus dem Vorsitzenden und zwei weiteren Mitgliedern. Der Vorsitzende muss Richter des Dienststandes sein. Ein weiteres Mitglied muss Bundesbediensteter des Dienststandes sein und ist aus dem Kreis der Anstaltsleiter, deren Stellvertreter oder sonstiger erfahrener Strafvollzugsbediensteter zu bestellen. Das dritte Mitglied ist wahlweise aus einer der in diesem Absatz genannten Berufsgruppen zu bestellen.
-(3) Für jedes Mitglied sind ein erstes und ein zweites Ersatzmitglied, erforderlichenfalls auch weitere Ersatzmitglieder, zu bestellen. Auf die Ersatzmitglieder sind die Bestimmungen über die Mitglieder sinngemäß anzuwenden.
-(4) Mitglieder der Vollzugskammer sind von der Entscheidung im Beschwerdeverfahren ausgeschlossen, wenn
-- 1. sie an der in Beschwerde gezogenen Entscheidung oder Anordnung mitgewirkt haben;
-- 2. andere Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu setzen.
-
-## § 11b
-<!-- {"label":"§ 11b","id":"NOR40014465","since":"2002-01-01"} -->
-
-§ 11b. (1) Der Vorsitzende und die weiteren Mitglieder der Vollzugskammer sowie die Ersatzmitglieder werden vom Bundesminister für Justiz nach Einholung eines Vorschlages des Präsidenten des Oberlandesgerichtes für eine Funktionsperiode von sechs Jahren bestellt. Die erste Funktionsperiode beginnt mit 1. Jänner 2002. Soweit während einer laufenden Funktionsperiode Bestellungen notwendig werden, sind sie für die restliche Funktionsperiode vorzunehmen. Eine neuerliche Bestellung ist zulässig.
-(2) Jede zu besetzende Stelle ist vom Präsidenten des Oberlandesgerichtes auszuschreiben. Die Ausschreibung ist an der Amtstafel des Oberlandesgerichtes anzuschlagen und auch auf andere geeignete Weise zu verlautbaren.
-(3) § 31 Abs. 1 und § 33 Abs. 1 erster Satz und Abs. 2 des Richterdienstgesetzes sind sinngemäß anzuwenden.
-
-## § 11c
-<!-- {"label":"§ 11c","id":"NOR40014466","since":"2002-01-01"} -->
-
-§ 11c. (1) Die Mitgliedschaft zur Vollzugskammer ruht während der Zeit einer (vorläufigen) Suspendierung, (einstweiligen) Enthebung oder Außerdienststellung sowie während eines Urlaubes von mehr als drei Monaten und der Ableistung eines Wehr-, Ausbildungs- oder Zivildienstes.
-(2) Die Mitgliedschaft zur Vollzugskammer endet mit Ablauf der Funktionsperiode, mit der rechtskräftigen Verhängung einer anderen Disziplinarstrafe als eines Verweises oder mit dem Ausscheiden aus dem Dienststand. Für ein richterliches Mitglied endet die Mitgliedschaft überdies, sobald es nicht mehr auf eine Richterplanstelle ernannt ist.
-(3) Wenn ein Mitglied
-- 1. aus gesundheitlichen Gründen sein Amt nicht mehr ausüben kann,
-- 2. aus anderen wichtigen Gründen an der Ausübung seines Amtes nicht bloß vorübergehend verhindert ist oder
-- 3. die ihm obliegenden Amtspflichten als Mitglied der Vollzugskammer grob verletzt oder vernachlässigt hat,
-hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberlandesgerichtes von seiner Funktion zu entheben.
-
-## § 11d
-<!-- {"label":"§ 11d","id":"NOR40014467","since":"2002-01-01"} -->
-
-§ 11d. (1) Die Vollzugskammer ist beschlussfähig, wenn die drei Mitglieder anwesend sind. Bei Verhinderung eines Mitgliedes tritt das jeweils erste Ersatzmitglied, ist auch dieses verhindert, das nächstberufene Ersatzmitglied, an dessen Stelle. Die Vollzugskammer hat mit Stimmenmehrheit zu entscheiden. Eine Stimmenthaltung ist unzulässig. Der Vorsitzende hat seine Stimme zuletzt abzugeben.
-(2) Der Bundesminister für Justiz hat durch Verordnung für die Vollzugskammern eine Geschäftsordnung zu erlassen, in der vor allem nähere Bestimmungen über die Aufgaben des Vorsitzenden und des Berichterstatters zu treffen sind.
-
-## § 11e
-<!-- {"label":"§ 11e","id":"NOR40014468","since":"2002-01-01"} -->
-
-§ 11e. Für die Sacherfordernisse der Vollzugskammern hat der Präsident des Oberlandesgerichtes aufzukommen. Für die Sitzungen der Vollzugskammern hat er jeweils einen geeigneten Schriftführer beizustellen.
-
-## § 11f
-<!-- {"label":"§ 11f","id":"NOR40014469","since":"2002-01-01"} -->
-
-§ 11f. (1) Die Mitglieder der Vollzugskammern haben Anspruch auf eine Vergütung für Nebentätigkeit gemäß § 25 Abs. 1 des Gehaltsgesetzes 1956.
-(2) Die von den Mitgliedern der Vollzugskammern zur Wahrnehmung ihrer Funktion unternommenen Reisen sind nach Maßgabe der Reisegebührenvorschrift 1955, BGBl. Nr. 133, wie Dienstreisen zu vergüten, wobei als Dienstort der Dienstort der Haupttätigkeit gilt.
-
-## § 11g
-<!-- {"label":"§ 11g","id":"NOR40014470","since":"2002-01-01"} -->
-
-§ 11g. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, haben die Vollzugskammern die Verwaltungsverfahrensgesetze sinngemäß anzuwenden, und zwar
-- 1. im Beschwerdeverfahren außer dem Fall der Z 2 das AVG mit Ausnahme der §§ 2 bis 4, 12, 38, 40 bis 44g, 51, 55, 57, 63 bis 66 Abs. 1 und Abs. 3, 67a bis 67g, 73 Abs. 2 und 3 und 75 bis 80,
-- 2. im Beschwerdeverfahren wegen eines Ordnungsstraferkenntnisses das AVG in dem in Z 1 genannten Umfang mit Ausnahme des § 11, sowie die §§ 1 bis 8, 19, 19a, 22, 25, 31, 32, 38, 44a Z 1 bis 3 und 5, 51 Abs. 6, 52 und 64 bis 66 VStG.
-
-## § 11h
-<!-- {"label":"§ 11h","id":"NOR40050433","since":"2004-05-01"} -->
-
-§ 11h. Nach Maßgabe der personellen und technischen Voraussetzungen sind die Bestimmungen des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, und des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, jeweils in der geltenden Fassung, über die Entscheidungsdokumentation Justiz und die allgemeine Zugänglichkeit von Entscheidungen auch auf rechtskräftige Entscheidungen der Vollzugskammern, soweit sie von allgemeinem, über den Einzelfall hinausgehenden Interesse sind, sinngemäß anzuwenden.
-
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40135068","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40156025","since":"2014-01-01"} -->
 
 **Vollzugsoberbehörde**
 § 12. (1) Vollzugsoberbehörde ist die Direktion für den Vollzug freiheitsentziehender Maßnahmen (Vollzugsdirektion); diese ist dem Bundesministerium für Justiz unmittelbar nachgeordnet.
-(2) Der Vollzugsdirektion obliegen die operative Durchführung des Straf- und Maßnahmenvollzuges nach den Bestimmungen dieses Bundesgesetzes einschließlich der Errichtung, Erhaltung und Erneuerung der Anstalten zum Vollzug von Freiheitsstrafen, die Planstellenbewirtschaftung und das operative Controlling. Die Vollzugsdirektion hat für den gesetzmäßigen Betrieb dieser Anstalten und, insbesondere auch durch Ziel- und Leistungsvereinbarungen mit den einzelnen Anstalten, für einen an den Vollzugszwecken und den Grundsätzen der Menschenwürde und Wiedereingliederung der Strafgefangenen und Untergebrachten orientierten, möglichst hohen Vollzugsstandard unter Bedachtnahme auf Sicherheit und Ordnung zu sorgen. Die Vollzugsdirektion führt nach Maßgabe dieses Bundesgesetzes die Aufsicht über den gesamten Vollzug und trifft die in den §§ 10 Abs. 1, 24 Abs. 3, 25 Abs. 1, 52 Abs. 3, 64 Abs. 2, 84 Abs. 1, 84 Abs. 3, 101 Abs. 2 und 3, 121 Abs. 5, 134, 135 Abs. 2 sowie 161 vorgesehenen Verfügungen und Entscheidungen. Der Vollzugsdirektion ist die Bildungseinrichtung für den Straf- und Maßnahmenvollzug als eigene Organisationseinheit unterstellt.
+(2) Der Vollzugsdirektion obliegen die operative Durchführung des Straf- und Maßnahmenvollzuges nach den Bestimmungen dieses Bundesgesetzes einschließlich der Errichtung, Erhaltung und Erneuerung der Anstalten zum Vollzug von Freiheitsstrafen, die Planstellenbewirtschaftung und das operative Controlling. Die Vollzugsdirektion hat für den gesetzmäßigen Betrieb dieser Anstalten und, insbesondere auch durch Ziel- und Leistungsvereinbarungen mit den einzelnen Anstalten, für einen an den Vollzugszwecken und den Grundsätzen der Menschenwürde und Wiedereingliederung der Strafgefangenen und Untergebrachten orientierten, möglichst hohen Vollzugsstandard unter Bedachtnahme auf Sicherheit und Ordnung zu sorgen. Die Vollzugsdirektion führt nach Maßgabe dieses Bundesgesetzes die Aufsicht über den gesamten Vollzug und trifft die in den §§ 10 Abs. 1, 24 Abs. 3, 25 Abs. 1, 52 Abs. 3, 64 Abs. 2, 84 Abs. 1, 84 Abs. 3, 101 Abs. 2 und 3, 116 Abs. 1, 134, 135 Abs. 2 sowie 161 vorgesehenen Verfügungen und Entscheidungen. Der Vollzugsdirektion ist die Bildungseinrichtung für den Straf- und Maßnahmenvollzug als eigene Organisationseinheit unterstellt.
 (3) Die personelle Ausstattung der Vollzugsdirektion hat auf die für ihre operativen Führungsaufgaben im Vollzug erforderlichen rechtlichen, exekutivdienstlichen, psychosozialen, betriebswirtschaftlichen und sonstigen Kenntnisse, Fähigkeiten und Eignungen sowie auf hinreichende Erfahrungen in der Vollzugspraxis Bedacht zu nehmen.
 (4) Auf die Ausschreibung der Funktion der Leitung der Vollzugsdirektion und der Stellvertretung der Leitung ist das Ausschreibungsgesetz 1989, BGBl. Nr. 85, anzuwenden, wobei eine Bestellung jeweils nach Einholung eines Gutachtens nach den Abschnitten II bis V von der Bundesministerin für Justiz für eine Funktionsperiode von fünf Jahren erfolgt. Dem Gutachten hat jeweils eine Ausschreibung zur allgemeinen Bewerbung durch das Bundesministerium für Justiz voranzugehen.
 (5) Auf Funktionen nach Abs. 4 sind die §§ 141 und 145d des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sowie § 68 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, ungeachtet der in den genannten Bestimmungen geforderten Mindestbewertungen anzuwenden.
@@ -231,11 +173,11 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (7) Die Kompetenz, fest- bzw. klarzustellen, welche Angelegenheiten der Fachaufsicht im Sinne des Abs. 2 von der Vollzugsdirektion wahrzunehmen sind, kommt der Bundesministerin für Justiz zu.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40135069","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40156026","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Oberste Vollzugsbehörde**
 § 13. (1) Oberste Vollzugsbehörde ist das Bundesministerium für Justiz.
-(2) Dem Bundesministerium für Justiz obliegen die strategische Planung und Steuerung sowie die oberste Leitung des Straf- und Maßnahmenvollzuges, das strategische Controlling, die innere Revision, die Wahrnehmung internationaler Angelegenheiten, die Grundsätze der Öffentlichkeitsarbeit sowie alle sonst der Zentralstelle eines Ressorts vorbehaltenen Aufgaben. Schließlich trifft das Bundesministerium für Justiz die in den §§ 9 Abs. 5, 11b Abs. 1, 11c Abs. 3, 11d Abs. 2, 15a Abs. 2, 52 Abs. 2, 69 Abs. 1, 78 Abs. 1, 97, 121 Abs. 5 und 179a Abs. 3 vorgesehenen Verfügungen und Entscheidungen.
+(2) Dem Bundesministerium für Justiz obliegen die strategische Planung und Steuerung sowie die oberste Leitung des Straf- und Maßnahmenvollzuges, das strategische Controlling, die innere Revision, die Wahrnehmung internationaler Angelegenheiten, die Grundsätze der Öffentlichkeitsarbeit sowie alle sonst der Zentralstelle eines Ressorts vorbehaltenen Aufgaben. Schließlich trifft das Bundesministerium für Justiz die in den §§ 9 Abs. 5, 15a Abs. 2, 18a Abs. 3, 52 Abs. 2, 69 Abs. 1, 78 Abs. 1, 97, 121 Abs. 5 und 179a Abs. 3 vorgesehenen Verfügungen und Entscheidungen.
 (3) Das Bundesministerium für Justiz hat in Fragen des Strafvollzugswesens, zu deren Beantwortung es besonderer Sachkunde bedarf, einen Sachverständigen zu hören.
 
 ## § 13a
@@ -298,7 +240,7 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (4) Sämtliche Daten sind jedenfalls 80 Jahre nach dem Zeitpunkt, zu dem die letzte Haft oder Unterbringung beendet wurde, zu löschen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40145177","since":"2013-01-11","amended_by":"BGBl. I Nr. 2/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40156027","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Dritter Unterabschnitt**
 **Vollzugsgericht**
@@ -318,22 +260,80 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 - 10. über das vorläufige Absehen vom Strafvollzug wegen Einreiseverbotes oder Aufenthaltsverbotes (§ 133a);
 (Anm.: Z 11 aufgehoben durch BGBl. Nr. 799/1993)
 - 12. über die bedingte Entlassung und die damit zusammenhängenden Anordnungen, über den Widerruf der bedingten Entlassung und darüber, daß die bedingte Entlassung endgültig geworden ist, soweit in den §§ 179 und 180 nichts anderes bestimmt wird (§§ 46, 48 bis 53 und 56 des Strafgesetzbuches).
+(3) Das Vollzugsgericht am Sitz des Oberlandesgerichts, in dessen Sprengel die Freiheitsstrafe vollzogen wird, entscheidet über Beschwerden
+- 1. gegen eine Entscheidung oder Anordnung des Anstaltsleiters,
+- 2. wegen Verletzung eines subjektiven Rechts durch ein Verhalten des Anstaltsleiters,
+- 3. wegen Verletzung der Entscheidungspflicht durch den Anstaltsleiter.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40156034","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+
+§ 16a. (1) Das Oberlandesgericht Wien entscheidet für das gesamte Bundesgebiet über Beschwerden
+- 1. gegen einen Beschluss des Vollzugsgerichts nach § 16 Abs. 3 wegen Rechtswidrigkeit,
+- 2. gegen einen Bescheid der Vollzugsdirektion,
+- 3. wegen Verletzung der Entscheidungspflicht durch die Vollzugsdirektion.
+(2) Rechtswidrigkeit nach Abs. 1 Z 1 liegt nicht vor, soweit das Vollzugsgericht Ermessen im Sinne des Gesetzes geübt hat.
+(3) Gegen den Beschluss des Vollzugsgerichts nach § 16 Abs. 3 ist eine Beschwerde nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, insbesondere weil das Vollzugsgericht von der bisherigen höchstgerichtlichen Rechtsprechung in Strafvollzugssachen abweicht, eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40120395","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40156028","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Gerichtliches Verfahren**
-§ 17. (1) Das Gericht hat vor jeder Entscheidung eine Äußerung des Anstaltsleiters, der Staatsanwaltschaft sowie des Verurteilten einzuholen.
-(2) Soweit der Sachverhalt im Hinblick auf den Gesundheitszustand oder die Wesensart des Verurteilten nicht genügend geklärt erscheint, sind vor der Entscheidung auch der in der Anstalt tätige Arzt, Psychotherapeut oder Psychologe und erforderlichenfalls auch andere ärztliche, psychotherapeutische oder psychologische Sachverständige zu hören.
-(3) Für das Verfahren des Vollzugsgerichts gelten, soweit im Einzelnen nicht anderes angeordnet wird, die Bestimmungen der StPO sinngemäß. Der Verurteilte hat die Rechte des Beschuldigten. Der Beschluss ist dem Verurteilten stets selbst bekannt zu machen, eine Ausfertigung des Beschlusses jedoch auf sein Verlangen auch seinem Verteidiger zuzustellen, wodurch für diesen die Frist zur Erhebung einer Beschwerde (§ 88 Abs. 1 StPO) ausgelöst wird.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 109/2007)
-(5) Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 Z 1 bis 3a, 6, 9, 10 und 12 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos.
+§ 17. (1) Für Entscheidungen des Gerichts nach § 16 Abs. 2 gelten die folgenden Bestimmungen:
+- 1. Das Gericht hat vor jeder Entscheidung eine Äußerung des Anstaltsleiters, der Staatsanwaltschaft sowie des Verurteilten einzuholen.
+- 2. Soweit der Sachverhalt im Hinblick auf den Gesundheitszustand oder die Wesensart des Verurteilten nicht genügend geklärt erscheint, sind vor der Entscheidung auch der in der Anstalt tätige Arzt, Psychotherapeut oder Psychologe und erforderlichenfalls auch andere ärztliche, psychotherapeutische oder psychologische Sachverständige zu hören.
+- 3. Für das Verfahren des Vollzugsgerichts gelten, soweit im Einzelnen nicht anderes angeordnet wird, die Bestimmungen der StPO sinngemäß. Der Verurteilte hat die Rechte des Beschuldigten. Der Beschluss ist dem Verurteilten stets selbst bekannt zu machen, eine Ausfertigung des Beschlusses jedoch auf sein Verlangen auch seinem Verteidiger zuzustellen, wodurch für diesen die Frist zur Erhebung einer Beschwerde (§ 88 Abs. 1 StPO) ausgelöst wird.
+- 4. Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 Z 1 bis 3a, 6, 9, 10 und 12 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos.
+(2) Im Verfahren nach den §§ 16 Abs. 3 und 16a hat das Gericht, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, folgende Bestimmungen sinngemäß anzuwenden:
+- 1. im Beschwerdeverfahren nach den §§ 16 Abs. 3 Z 1 und 2 sowie 16a Abs. 1 Z 1 und 2 außer wegen eines Ordnungsstraferkenntnisses das AVG mit Ausnahme der §§ 2 bis 4, 38, 40 bis 44g, 51, 55, 57, 58a, 63 bis 66, 68 Abs. 2 bis 7, 73 Abs. 2 und 3 und 75 bis 80,
+- 2. im Beschwerdeverfahren nach den §§ 16 Abs. 3 Z 1 und 16a Abs. 1 Z 1 wegen eines Ordnungsstraferkenntnisses das AVG in dem in Z 1 genannten Umfang mit Ausnahme des § 11, und die §§ 1 bis 8, 19, 19a, 22, 25, 31, 32, 38, 44a Z 1 bis 3 und 5, 45, 51 Abs. 7, 52 und 55 VStG sowie die §§ 42 und 52 VwGVG, mit der Maßgabe dass der im § 52 Abs. 2 VwGVG genannte Mindestverfahrenskostenbeitrag entfällt,
+- 3. im Beschwerdeverfahren nach den §§ 16 Abs. 3 Z 3 und 16a Abs. 1 Z 3 jene Bestimmungen in Bundesgesetzen, die die säumige Vollzugsbehörde anzuwenden gehabt hätte.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40268792","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"§ 18","id":"NOR40156035","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Vierter Unterabschnitt**
-(Anm.: § 18 aufgehoben durch BGBl. I Nr. 1/2012)
+**Vollzugssenate**
+§ 18. (1) Im Verfahren nach den §§ 16 Abs. 3 und 16a steht die Entscheidung einem Senat zu. Die Senate setzen sich aus zwei Richtern, von denen einer den Vorsitz führt, und einem fachkundigen Laienrichter zusammen.
+(2) Soweit der Geschäftsanfall die Einrichtung mehrerer Senate erfordert, sind Beschwerden von Insassen einer Anstalt demselben Senat zuzuweisen.
+(3) Von der Entscheidung im Beschwerdeverfahren ist ausgeschlossen
+- 1. ein fachkundiger Laienrichter, wenn er an der in Beschwerde gezogenen Entscheidung mitgewirkt hat;
+- 2. ein Mitglied des Vollzugssenates, wenn andere Gründe vorliegen, die geeignet sind, seine volle Unbefangenheit in Zweifel zu setzen.
+(4) Der Vorsitzende hat für jede Beschwerdesache ein Senatsmitglied zum Referenten zu bestellen, die Sitzungen des Senates nach Bedarf anzuberaumen, die zur Vorbereitung der Sitzung dienenden Verfügungen zu treffen und die Sitzungen zu leiten.
+(5) Ein Senat ist beschlussfähig, wenn alle Mitglieder anwesend sind. Verhinderte Mitglieder des Senates sind durch die Ersatzmitglieder in der in der Geschäftsverteilung festgelegten Reihenfolge zu vertreten.
+(6) Jeder Abstimmung hat eine Beratung vorauszugehen. Der fachkundige Laienrichter gibt seine Stimme vor den Richtern ab. Der Vorsitzende stimmt zuletzt ab. Das Gericht entscheidet mit der Mehrheit der Stimmen. Eine Stimmenthaltung ist unzulässig.
+(7) Über die Beratung und Abstimmung ist ein Protokoll zu führen.
+(8) Der Vorsitzende kann die Beratung und Beschlussfassung über die Zurückweisung von Beschwerden durch Einholung der Zustimmung der anderen Mitglieder des Senates im Umlaufweg ersetzen, wenn keines dieser Mitglieder widerspricht. Die Zustimmung kann nur schriftlich erteilt werden.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR40156036","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+
+**Fachkundige Laienrichter**
+§ 18a. (1) Die Tätigkeit als fachkundiger Laienrichter und Ersatzlaienrichter ist eine dienstliche Aufgabe. Die fachkundigen Laienrichter und Ersatzlaienrichter sind in Ausübung ihres Amtes unabhängig; sie haben hiebei die mit dem Richteramt verbundenen Befugnisse in vollem Umfang.
+(2) Fachkundige Laienrichter müssen österreichische Staatsbürger sein. Sie dürfen nicht wegen einer vorsätzlich begangenen strafbaren Handlung rechtskräftig verurteilt worden sein, außer die Strafe ist getilgt. Als fachkundige Laienrichter dürfen nur Bundesbedienstete des Dienststandes aus dem Kreis der Anstaltsleiter, deren Stellvertreter oder sonstiger erfahrener Strafvollzugsbediensteter bestellt werden.
+(3) Die Bundesministerin für Justiz hat nach Einholung eines Vorschlages des Präsidenten des Oberlandesgerichts die erforderliche Anzahl von fachkundigen Laienrichtern jeweils für die Dauer von sechs Jahren zu bestellen. Für jeden Laienrichter sind mindestens zwei Ersatzlaienrichter zu bestellen. Der Ersatzlaienrichter hat den fachkundigen Laienrichter im Fall von dessen Verhinderung zu vertreten.
+(4) Die erste Funktionsperiode beginnt mit 1. Jänner 2014. Die fachkundigen Laienrichter sind vor Antritt ihres Amtes vom Präsidenten des Oberlandesgerichts zu beeiden. Das Amt beginnt mit der Angelobung. Eine Wiederbestellung ist zulässig.
+(5) Die fachkundigen Laienrichter und Ersatzlaienrichter haben dem Präsidenten des Gerichts (dem Vorsitzenden des Senates) umgehend bekanntzugeben:
+- 1. jeden Umstand, der sie daran hindert, einer Ladung als fachkundiger Laienrichter nachzukommen,
+- 2. das Eintreten einer länger dauernden Verhinderung an ihrer Amtsausübung.
+(6) Die von den fachkundigen Laienrichtern zur Wahrnehmung ihrer Funktion unternommenen Reisen sind nach Maßgabe der Reisegebührenvorschrift 1955, BGBl. Nr. 133, wie Dienstreisen zu vergüten, wobei als Dienstort der Dienstort der Haupttätigkeit gilt.
+
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR40156037","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+
+§ 18b. (1) Das Amt als fachkundiger Laienrichter oder Ersatzlaienrichter ruht während der Zeit einer (vorläufigen) Suspendierung, einstweiligen Enthebung oder Außerdienststellung sowie während eines Urlaubs von mehr als drei Monaten und der Ableistung eines Wehr-, Ausbildungs- oder Zivildienstes.
+(2) Das Amt als fachkundiger Laienrichter oder Ersatzlaienrichter endet
+- 1. mit Ablauf der Bestelldauer, wenn aber die Bestellung des nachfolgenden fachkundigen Laienrichters oder Ersatzlaienrichters nach diesem Zeitpunkt erfolgt, mit dem Amtsantritt des nachfolgenden fachkundigen Laienrichters oder Ersatzlaienrichters,
+- 2. durch Tod,
+- 3. mit dem Ausscheiden aus dem Dienststand,
+- 4. durch Amtsenthebung oder
+- 5. mit der rechtskräftigen Verhängung einer anderen Disziplinarstrafe als des Verweises.
+(3) Ein fachkundiger Laienrichter oder Ersatzlaienrichter ist seines Amtes zu entheben, wenn dieser
+- 1. eine der gesetzlichen Bestellungsvoraussetzungen verliert,
+- 2. auf Grund seiner gesundheitlichen Verfassung seine richterlichen Aufgaben nicht mehr erfüllen kann,
+- 3. die ihm obliegenden Amtspflichten als fachkundiger Laienrichter oder Ersatzlaienrichter grob verletzt oder vernachlässigt hat oder
+- 4. ein Verhalten setzt, das mit dem Ansehen des Amtes unvereinbar ist.
+(4) Über die Enthebung nach Abs. 3 Z 1, 2 und 4 hat das Gericht, das im Sinne des § 90 RStDG, BGBl. Nr. 305/1961, Dienstgericht wäre, in dem nach § 93 Abs. 1 RStDG vorgesehenen Verfahren, über die Enthebung nach Abs. 3 Z 3 das Gericht, das im Sinne des § 111 RStDG Disziplinargericht wäre, in dem nach §§ 112 bis 120, 122 bis 149, 151, 152 lit. a, 153, 154, 155 Abs. 1, 157, 161 bis 165 RStDG vorgesehenen Verfahren mit der Maßgabe zu entscheiden, dass außer der Enthebung keine Strafe verhängt werden darf.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12028179","since":"1970-01-01"} -->
@@ -1158,7 +1158,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (3) Das Einschreiten unter Ausübung von Exekutivbefugnissen muss sowohl nach österreichischem Recht als auch nach dem im Einsatzgebiet anzuwendenden Recht zulässig sein. Es muss zu den durch Weisungen von Organen nach § 4 Abs. 3 KSE-BVG im Zuge der Entsendung zugewiesenen Aufgaben gehören.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40106136","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 107","id":"NOR40156029","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Zehnter Unterabschnitt**
 **Ordnungswidrigkeiten**
@@ -1176,7 +1176,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 - 10. sonst den allgemeinen Pflichten der Strafgefangenen nach § 26 zuwiderhandelt.
 (2) Eine Ordnungswidrigkeit begeht auch der Strafgefangene, der vorsätzlich oder grob fahrlässig einen Schaden am Anstaltsgut oder an den übrigen im § 35 genannten Gegenständen herbeiführt oder dieses Gut oder diese Gegenstände stark beschmutzt.
 (3) Eine Ordnungswidrigkeit begeht ferner unbeschadet des § 118 Abs. 1 der Strafgefangene, der sich einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung gegen die körperliche Sicherheit, gegen die Ehre oder gegen das Vermögen einer der im Abs. 1 Z. 9 genannten Personen oder eines Mitgefangenen oder einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung gegen das Anstaltsgut schuldig macht.
-(4) Für Ordnungswidrigkeiten gelten im Verfahren erster Instanz die allgemeinen Bestimmungen sowie die §§ 31, 38, 44a Z 1 bis 3 und 5, 45, 52 und 64 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, in der jeweils geltenden Fassung, soweit in diesem Unterabschnitt nicht anderes bestimmt ist. Der Versuch ist strafbar. Der im Ordnungsstrafverfahren bestimmte Verfahrenskostenbeitrag ist vom Hausgeld, gegebenenfalls in Teilbeträgen, einzubehalten. Zur Bestreitung dieses Verfahrenskostenbeitrages dürfen Strafgefangene auch Gelder verwenden, die ihnen sonst für die Verschaffung von Leistungen im Strafvollzug nicht zur Verfügung stehen.
+(4) Für Ordnungswidrigkeiten gelten im Verfahren erster Instanz die allgemeinen Bestimmungen sowie die §§ 31, 32, 38, 44a Z 1 bis 3 und 5, 45, 52, 55 und 64 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, in der jeweils geltenden Fassung, soweit in diesem Unterabschnitt nicht anderes bestimmt ist. Der Versuch ist strafbar. Der im Ordnungsstrafverfahren bestimmte Verfahrenskostenbeitrag ist vom Hausgeld, gegebenenfalls in Teilbeträgen, einzubehalten. Zur Bestreitung dieses Verfahrenskostenbeitrages dürfen Strafgefangene auch Gelder verwenden, die ihnen sonst für die Verschaffung von Leistungen im Strafvollzug nicht zur Verfügung stehen. Ein Mindestverfahrenskostenbeitrag ist entgegen § 64 Abs. 2 VStG nicht festzusetzen.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40106137","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -1242,10 +1242,10 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 115. Hat sich ein Strafgefangener durch eine Selbstbeschädigung oder durch eine andere Ordnungswidrigkeit vorsätzlich seiner Arbeitspflicht entzogen, so ist dem Strafgefangenen die wegen dieser Ordnungswidrigkeit im Hausarrest zugebrachte Zeit ganz oder teilweise nicht in die Strafzeit einzurechnen. Hierüber hat das Vollzugsgericht auf Antrag des Anstaltsleiters zu entscheiden (§ 16 Abs. 2 Z. 6).
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40114287","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 116","id":"NOR40156030","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Verfahren bei Ordnungswidrigkeiten**
-§ 116. (1) Über die Verhängung von Ordnungsstrafen hat unbeschadet der Bestimmung des § 108 die Vollzugsbehörde erster Instanz zu entscheiden. Richtet sich die Ordnungswidrigkeit aber gegen die Person des Anstaltsleiters, so steht die Entscheidung der Vollzugskammer zu. Die Zuständigkeit bleibt auch erhalten, wenn der Strafgefangene während eines anhängigen Ordnungsstrafverfahrens in eine andere Anstalt überstellt wird.
+§ 116. (1) Über die Verhängung von Ordnungsstrafen hat unbeschadet der Bestimmung des § 108 die Vollzugsbehörde erster Instanz zu entscheiden. Richtet sich die Ordnungswidrigkeit aber gegen die Person des Anstaltsleiters, so steht die Entscheidung der Vollzugsdirektion zu. Die Zuständigkeit bleibt auch erhalten, wenn der Strafgefangene während eines anhängigen Ordnungsstrafverfahrens in eine andere Anstalt überstellt wird.
 (2) Ist ein Strafgefangener einer mit einer Strafe zu ahndenden Ordnungswidrigkeit verdächtig und erscheint seine Absonderung von den übrigen Strafgefangenen zur Aufrechterhaltung der Sicherheit und Ordnung in der Anstalt notwendig, so hat ihn der unmittelbar aufsichtführende Vollzugsbedienstete in einen Einzelraum oder, falls der Strafgefangene in Einzelhaft angehalten wird, in seinen Haftraum einzuweisen.
 (3) Wird ein Strafgefangener einer Ordnungswidrigkeit beschuldigt, wegen der eine Strafe zu verhängen wäre, so ist er zu dieser Anschuldigung zu hören. Er hat auch das Recht weitere Erhebungen zu beantragen. Soweit danach der Sachverhalt nicht genügend geklärt erscheint, sind weitere Erhebungen anzustellen. Wäre nach dem Ergebnis dieser Erhebungen eine Strafe zu verhängen, so ist der Strafgefangene neuerlich zu hören.
 (4) Ein Straferkenntnis hat der Anstaltsleiter oder ein von ihm beauftragter Strafvollzugsbediensteter dem Strafgefangenen zu verkünden. Richtet sich die Ordnungswidrigkeit gegen die Person des Anstaltsleiters, hat dessen Stellvertreter oder ein von diesem beauftragter Strafvollzugsbediensteter das Straferkenntnis zu verkünden. Zugleich ist der Strafgefangene über die Möglichkeit einer Beschwerde (§ 120) zu belehren. Auf sein Verlangen ist ihm eine schriftliche Ausfertigung des Erkenntnisses zuzustellen. Der wesentliche Inhalt des Erkenntnisses ist in den Personalakten des Strafgefangenen ersichtlich zu machen.
@@ -1291,24 +1291,50 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 119. Die Strafgefangenen haben das Recht, hinsichtlich des ihre Person betreffenden Vollzuges in angemessener Form mündlich oder schriftlich Ansuchen zu stellen. Zu diesem Zweck haben sie sich in Fällen, die keinen Aufschub dulden, an den zunächst erreichbaren Strafvollzugsbediensteten, sonst zu der in der Hausordnung festzusetzenden Tageszeit an den hiefür zuständigen Strafvollzugsbediensteten zu wenden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40014484","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 120","id":"NOR40156031","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Beschwerden**
 § 120. (1) Die Strafgefangenen können sich gegen jede ihre Rechte betreffende Entscheidung oder Anordnung und über jedes ihre Rechte betreffende Verhalten der Strafvollzugsbediensteten beschweren. Über die Art der ärztlichen Behandlung können sich die Strafgefangenen jedoch nur nach § 122 beschweren. Die Beschwerde hat die angefochtene Entscheidung, Anordnung oder das Verhalten zu bezeichnen und die Gründe für die Erhebung der Beschwerde, soweit sie nicht offenkundig sind, darzulegen.
-(2) Eine Beschwerde kann außer bei Gefahr im Verzug frühestens am ersten Tag, spätestens aber am vierzehnten Tag nach jenem Tag erhoben werden, an welchem dem Strafgefangenen der Beschwerdegrund bekanntgeworden ist. Richtet sich die Beschwerde gegen eine Entscheidung, so kann sie außer bei Gefahr im Verzug frühestens am ersten Tag, spätestens aber am vierzehnten Tag nach jenem Tag erhoben werden, an welchem die Entscheidung dem Strafgefangenen verkündet oder zugestellt worden ist. Beschwerden sind schriftlich oder zu der vom Anstaltsleiter festzusetzenden Tageszeit mündlich bei dem hiefür zuständigen Strafvollzugsbediensteten anzubringen. Richtet sich die Beschwerde gegen den Anstaltsleiter und wird sie innerhalb der Beschwerdefrist bei der zuständigen Vollzugskammer eingebracht, so gilt dies als rechtzeitige Einbringung. Die Vollzugskammer hat in diesem Fall die bei ihr eingebrachte Beschwerde unverzüglich an den Anstaltsleiter weiterzuleiten.
-(3) Die Erhebung einer Beschwerde hat keine aufschiebende Wirkung. Der Anstaltsleiter und die mit der Beschwerde angerufene Vollszugskammer können jedoch den Vollzug von Anordnungen, gegen die Beschwerde erhoben wird, bis zur Erledigung vorläufig aussetzen, wenn keine Gefahr im Verzuge ist.
+(2) Beschwerde gegen eine Entscheidung kann spätestens am vierzehnten Tag nach jenem Tag erhoben werden, an welchem die Entscheidung dem Strafgefangenen verkündet oder zugestellt worden ist. Hat der Beschwerdeführer spätestens am dritten Tag nach dem Tag der Verkündung eine schriftliche Ausfertigung der Entscheidung verlangt, so ist für den Lauf der Frist die Zustellung der schriftlichen Ausfertigung maßgeblich. In allen übrigen Fällen kann eine Beschwerde außer bei Gefahr im Verzug frühestens am ersten Tag, spätestens aber am vierzehnten Tag nach jenem Tag erhoben werden, an welchem dem Strafgefangenen der Beschwerdegrund bekanntgeworden ist. Eine Beschwerde ist nicht mehr zulässig, wenn der Strafgefangene nach der Zustellung oder Verkündung der Entscheidung ausdrücklich auf die Beschwerde verzichtet hat. Beschwerden sind schriftlich oder zu der vom Anstaltsleiter festzusetzenden Tageszeit mündlich bei dem hiefür zuständigen Strafvollzugsbediensteten einzubringen.
+(3) Die Erhebung einer Beschwerde hat keine aufschiebende Wirkung. Der Anstaltsleiter und das mit der Beschwerde angerufene Gericht können jedoch vom Amts wegen oder auf Antrag des Beschwerdeführers die aufschiebende Wirkung zuerkennen, wenn dem nicht zwingende öffentliche Interessen entgegenstehen und wenn nach Abwägung aller berührten Interessen mit dem Vollzug der angefochtenen Anordnung oder Entscheidung für den Beschwerdeführer ein unverhältnismäßiger Nachteil verbunden wäre.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 799/1993)
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40145181","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
+<!-- {"label":"§ 121","id":"NOR40156032","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Verfahren bei Beschwerden**
-§ 121. (1) Über Beschwerden gegen Strafvollzugsbedienstete oder deren Anordnungen hat der Anstaltsleiter zu entscheiden. Richtet sich die Beschwerde gegen den Anstaltsleiter oder gegen eine von ihm getroffene Entscheidung oder Anordnung und hilft er der Beschwerde nicht selbst ab, so steht die Entscheidung der Vollzugskammer zu.
-(2) Soweit eine an eine Vollzugskammer gerichtete Beschwerde die Wahrnehmung des Aufsichtsrechts über die von der Beschwerde betroffene Vollzugseinrichtung erfordert, hat die Vollzugskammer die Beschwerde an die nach den §§ 11 bis 14 zuständige Vollzugsbehörde weiterzuleiten.
-(3) Soweit der Sachverhalt nicht genügend bekannt ist, sind vor der Erledigung Erhebungen anzustellen. Bei der Vorlage von Beschwerden hat der Anstaltsleiter einen kurzen Bericht anzuschließen, soweit sich der Sachverhalt nicht schon aus den etwa mitvorgelegten Akten ergibt. Die Vollzugskammer kann auch den Präsidenten des in Strafsachen tätigen Landesgerichts, in dessen Sprengel die betroffene Anstalt gelegen ist, um Erhebungen ersuchen. Der Präsident kann die Erledigung eines solchen Ersuchens an einen anderen Richter des Landesgerichts delegieren.
-(3a) Vor der Entscheidung ist der Beschwerdeführer zu hören, es sei denn, dass eine solche Anhörung nach den Umständen des Falles nicht erforderlich erscheint, insbesondere weil der Sachverhalt bereits hinreichend geklärt scheint oder der Beschwerde insoweit zur Gänze stattgegeben wird.
-(4) Ein Beschwerdeerkenntnis hat der Anstaltsleiter oder ein von ihm beauftragter Strafvollzugsbediensteter dem Strafgefangenen zu verkünden. Richtet sich die Beschwerde gegen die Person des Anstaltsleiters, hat dessen Stellvertreter oder ein von diesem beauftragter Strafvollzugsbediensteter das Beschwerdeerkenntnis zu verkünden. Zugleich ist der Strafgefangene über die Möglichkeit einer weiteren Beschwerden zu belehren. Auf sein Verlangen ist dem Strafgefangenen auch eine schriftliche Ausfertigung der Entscheidung zuzustellen.
-(5) Entscheidungen der Vollzugskammern unterliegen nicht der Aufhebung oder Abänderung im Verwaltungswege. Die Beschwerde an den Verwaltungsgerichtshof ist einschließlich der Fälle des Art. 130 Abs. 1 lit. b des Bundes-Verfassungsgesetzes zulässig. Die Vollzugsdirektion kann aus Eigenem oder im Auftrag des Bundesministeriums für Justiz Amtsbeschwerde wegen Rechtswidrigkeit gegen eine Entscheidung der Vollzugskammer erheben.
+§ 121. (1) Über Beschwerden gegen Strafvollzugsbedienstete oder deren Anordnungen hat der Anstaltsleiter zu entscheiden. Richtet sich eine Beschwerde gegen eine Entscheidung, Anordnung oder ein Verhalten des Anstaltsleiters oder gegen die Verletzung der Entscheidungspflicht durch den Anstaltsleiter, und hilft er der Beschwerde nicht selbst ab, so hat darüber das Vollzugsgericht (§ 16 Abs. 3) zu entscheiden.
+(2) Soweit der Sachverhalt nicht genügend bekannt ist, sind vor der Erledigung Erhebungen anzustellen. Bei der Vorlage von Beschwerden hat der Anstaltsleiter einen kurzen Bericht anzuschließen, soweit sich der Sachverhalt nicht schon aus den etwa mitvorgelegten Akten ergibt. Das Gericht kann auch das in Strafsachen tätige Landesgericht, in dessen Sprengel die betroffene Anstalt gelegen ist, um Erhebungen im Rechtshilfeweg ersuchen.
+(3) Vor der Entscheidung ist der Beschwerdeführer zu hören, es sei denn, dass eine solche Anhörung nach den Umständen des Falls nicht erforderlich erscheint, insbesondere weil der Sachverhalt bereits hinreichend geklärt scheint oder der Beschwerde insoweit zur Gänze stattgegeben wird.
+(4) Ein Beschwerdeerkenntnis hat der Anstaltsleiter oder ein von ihm beauftragter Strafvollzugsbediensteter dem Strafgefangenen zu verkünden. Richtet sich die Beschwerde gegen die Person des Anstaltsleiters, hat dessen Stellvertreter oder ein von diesem beauftragter Strafvollzugsbediensteter das Beschwerdeerkenntnis zu verkünden. Zugleich ist der Strafgefangene über die Möglichkeit einer weiteren Beschwerde zu belehren. Auf sein Verlangen ist dem Strafgefangenen auch eine schriftliche Ausfertigung der Entscheidung zuzustellen.
+(5) Gegen die Entscheidung des Vollzugsgerichts können der Strafgefangene und die Bundesministerin für Justiz binnen sechs Wochen Beschwerde an das Oberlandesgericht Wien wegen Rechtswidrigkeit erheben.
+
+## § 121a
+<!-- {"label":"§ 121a","id":"NOR40156038","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+
+**Gerichtliches Beschwerdeverfahren**
+§ 121a. (1) Die §§ 120, 121 sind auf das gerichtliche Beschwerdeverfahren nach den §§ 16 Abs. 3 und 16a Abs. 1 sinngemäß mit folgender Maßgabe anzuwenden:
+- 1. Zur Erhebung der Beschwerde ist berechtigt, wer behauptet, in einem subjektiven Recht nach diesem Bundesgesetz verletzt zu sein.
+- 2. Beschwerden sind bei der Behörde einzubringen, gegen die sich die Beschwerde richtet. Wird eine Beschwerde innerhalb der Beschwerdefrist beim zuständigen Gericht eingebracht, so gilt dies als rechtzeitige Einbringung. In diesem Fall hat das Gericht die bei ihr eingebrachte Beschwerde unverzüglich an die Behörde weiterzuleiten, gegen die sich die Beschwerde richtet.
+(2) Soweit eine an ein Gericht gerichtete Beschwerde die Wahrnehmung des Aufsichtsrechts über die von der Beschwerde betroffene Vollzugseinrichtung erfordert, hat das Gericht die Beschwerde an die nach den §§ 11 bis 14 zuständige Vollzugsbehörde weiterzuleiten.
+
+## § 121b
+<!-- {"label":"§ 121b","id":"NOR40156039","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+
+**Beschlüsse**
+§ 121b. (1) Entscheidungen des Gerichts nach den §§ 16 Abs. 3 und 16a ergehen mit Beschluss. Ein Beschluss hat Spruch, Begründung und Rechtsmittelbelehrung zu enthalten.
+(2) Hat die Behörde notwendige Ermittlungen des Sachverhalts unterlassen, so kann das Gericht die angefochtene Entscheidung mit Beschluss aufheben und die Angelegenheit zur Erlassung einer neuen Entscheidung an die Behörde zurückverweisen. Die Behörde ist hiebei an die rechtliche Beurteilung gebunden, von der das Gericht bei seinem Beschluss ausgegangen ist.
+(3) Außer dem in Abs. 2 erwähnten Fall hat das Gericht, sofern die Beschwerde nicht als unzulässig oder verspätet zurückzuweisen ist, immer in der Sache selbst zu entscheiden. Mit Ausnahme von Beschwerden wegen eines Ordnungsstraferkenntnisses ist das Gericht berechtigt, die angefochtene Entscheidung nach jeder Richtung abzuändern.
+(4) Eine schriftliche Ausfertigung des Beschlusses ist der beschwerdeführenden Person und ihrer Vertretung sowie der betroffenen Justizanstalt zuzustellen. Ein Beschluss nach § 16 Abs. 3 ist überdies auch dem Bundesministerium für Justiz zuzustellen.
+
+## § 121c
+<!-- {"label":"§ 121c","id":"NOR40156040","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+
+**Beschwerde wegen Verletzung der Entscheidungspflicht**
+§ 121c. (1) Wegen Verletzung der Entscheidungspflicht nach den §§ 16 Abs. 3 Z 3 und 16a Abs. 1 Z 3 kann Beschwerde an das Gericht erheben, wer im vollzugsbehördlichen Verfahren zur Geltendmachung der Entscheidungspflicht berechtigt zu sein behauptet.
+(2) Die Beschwerde kann erst erhoben werden, wenn die Vollzugsbehörde die Sache nicht innerhalb von sechs Monaten, wenn gesetzlich eine kürzere oder längere Entscheidungsfrist vorgesehen ist, innerhalb dieser entschieden hat. Die Frist beginnt mit dem Zeitpunkt, in dem der Antrag auf Sachentscheidung bei der Stelle eingelangt ist, bei der er einzubringen war. Die Beschwerde ist abzuweisen, wenn die Verzögerung nicht auf ein überwiegendes Verschulden der Vollzugsbehörde zurückzuführen ist.
+(3) Die Vollzugsbehörde kann innerhalb einer Frist von drei Monaten den Bescheid erlassen. Wird der Bescheid erlassen oder wurde er vor Einleitung des Verfahrens erlassen, so ist das Verfahren einzustellen.
+(4) Holt die Vollzugsbehörde den Bescheid nicht nach, hat sie dem Gericht die Beschwerde unter Anschluss der Akten des vollzugsbehördlichen Verfahrens vorzulegen.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12028284","since":"1970-01-01"} -->
@@ -1848,7 +1874,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (26) Die §§ 10 Abs. 1a, 12 Abs. 2, 13 Abs. 2, 16 Abs. 3, 16a, 17, 18 samt Überschrift, 18a samt Überschrift, 18b, 107 Abs. 4, 116 Abs. 1, 120 Abs. 2 und 3, 121, 121a bis 121c samt Überschriften, 181a Abs. 1 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 treten mit 1. Jänner 2014 in Kraft. § 181a Abs. 9 in der Fassung dieses Bundesgesetzes tritt mit 1. November 2013 in Kraft. Mit Ablauf des 31. Dezember 2013 treten die §§ 11a bis 11h außer Kraft. Administrative Vorbereitungsmaßnahmen zur Einrichtung der Laienbeteiligung bei den Gerichten können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
 
 ## § 181a
-<!-- {"label":"§ 181a","id":"NOR40156041","since":"2013-11-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 181a","id":"NOR40156043","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 § 181a. (Anm.: Abs. 1 bis 8 treten mit 1.1.2014 in Kraft.)
 (9) Jeder Bescheid, der nach Ablauf des 31. Oktober 2013 genehmigt wird, hat einen Hinweis auf die Rechtsfolgen des Abs. 7 und 8 zu enthalten.
