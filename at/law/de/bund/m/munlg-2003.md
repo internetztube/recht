@@ -129,7 +129,7 @@ Das Recht der Gemeinden auf Anhörung ist im eigenen Wirkungsbereich wahrzunehme
 - 2. den Betroffenen dadurch nicht Eigentum entzogen wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40039954","since":"2003-03-12"} -->
+<!-- {"label":"§ 9","id":"NOR40155570","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **3. Abschnitt**
 **Sicherheit von Munitionslagern**
@@ -150,13 +150,13 @@ und
   - b) zur Verhütung von Sachschäden,
 - 4. erhebliche Veränderungen der Bodenbewachsung in einer Entfernung bis zu 50 m von einer solchen Baulichkeit oder Anlage des Munitionslagers, die der dauernden oder vorübergehenden Aufbewahrung von Munition dient, und
 - 5. Kahlhiebe, ausgenommen solche, die zur Aufarbeitung von Schadhölzern erforderlich oder nach den forstrechtlichen Vorschriften bei Schädlingsbefall oder gefahrdrohender Schädlingsvermehrung unverzüglich durchzuführen sind.
-Art und Umfang nicht bewilligungspflichtiger Geländeveränderungen oder Veränderungen der Bodenbewachsung oder Kahlhiebe sind vom Nutzungsberechtigten der zuständigen Behörde unverzüglich zu melden.
+Art und Umfang nicht bewilligungspflichtiger Geländeveränderungen oder Veränderungen der Bodenbewachsung oder Kahlhiebe sind vom Nutzungsberechtigten der zuständigen Verwaltungsbehörde unverzüglich zu melden.
 (5) Eine Bewilligung nach den Abs. 2 bis 4 ist zu erteilen, wenn eine Gefährdung von Menschen oder Sachen oder der Umwelt
 - 1. entsprechend dem jeweiligen Stand der technischen und militärischen Erkenntnisse in Wissenschaft und Praxis nach Möglichkeit ausgeschlossen ist oder
 - 2. durch Bedingungen oder Auflagen vermieden werden kann.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40039955","since":"2003-03-12"} -->
+<!-- {"label":"§ 10","id":"NOR40155571","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **Anordnungen zur Wiederherstellung der Sicherheit**
 § 10. (1) Wurden im Gefährdungsbereich Baulichkeiten oder Anlagen errichtet
@@ -166,7 +166,7 @@ Art und Umfang nicht bewilligungspflichtiger Geländeveränderungen oder Veränd
 - 1. Baulichkeiten oder Anlagen ohne Bewilligung nach § 9 Abs. 2 Z 2 oder Abs. 3 verändert oder
 - 2. bewilligungspflichtige Geländeveränderungen oder Veränderungen der Bodenbewachsung oder Kahlhiebe ohne Bewilligung nach § 9 Abs. 4 vorgenommen,
 so sind die Wiederherstellung des ursprünglichen Zustandes oder andere geeignete Maßnahmen zur Wiederherstellung der Sicherheit mit Bescheid anzuordnen.
-(3) Die Abs. 1 und 2 sind nicht anzuwenden, sofern eine Bewilligung nach § 9 in jenem Zeitpunkt zu erteilen wäre, in dem die Behörde von den in diesen Bestimmungen angeführten Umständen Kenntnis erlangt. Die fehlenden Bewilligungen sind von Amts wegen nachträglich zu erteilen.
+(3) Die Abs. 1 und 2 sind nicht anzuwenden, sofern eine Bewilligung nach § 9 in jenem Zeitpunkt zu erteilen wäre, in dem die Verwaltungsbehörde von den in diesen Bestimmungen angeführten Umständen Kenntnis erlangt. Die fehlenden Bewilligungen sind von Amts wegen nachträglich zu erteilen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40039956","since":"2003-03-12"} -->
@@ -223,12 +223,12 @@ den Antrag auf Feststellung der Entschädigung beim zuständigen Gericht einbrin
 zuwiderhandelt, begeht, sofern die Tat nicht einen gerichtlich strafbaren Tatbestand darstellt, eine Verwaltungsübertretung. Er ist hiefür von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 7 300 € oder mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Überwiegen erschwerende Umstände, können Geld- und Freiheitsstrafen auch nebeneinander verhängt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40109924","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40155572","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
-**Behördenzuständigkeit**
-§ 16. Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz obliegt, sofern nicht ausdrücklich anderes bestimmt ist,
-- 1. in erster Instanz dem Militärkommando, in dessen Gebiet das Munitionslager zur Gänze oder überwiegend gelegen ist, und
-- 2. in zweiter Instanz dem Bundesminister für Landesverteidigung und Sport.
+**Zuständigkeiten und verfahrensrechtliche Sonderbestimmungen**
+§ 16. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz obliegt, sofern nicht ausdrücklich anderes bestimmt ist, dem Militärkommando, in dessen Gebiet das Munitionslager zu Gänze oder überwiegend gelegen ist.
+(2) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung und Sport jederzeit an Stelle der belangten Behörde eintreten.
+(3) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung und Sport das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40039962","since":"2003-03-12"} -->
@@ -255,9 +255,9 @@ zuwiderhandelt, begeht, sofern die Tat nicht einen gerichtlich strafbaren Tatbes
 (2) Verordnungen über die Bestimmung von Gefährdungsbereichen, die vor dem 1. Jänner 2004 kundgemacht wurden, bleiben auch nach diesem Zeitpunkt in ihrer rechtlichen Geltung unverändert.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40109925","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40155574","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 **Vollziehung**
 § 20. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der von den Gerichten anzuwendenden Bestimmungen der Bundesminister für Justiz und
+- 1. hinsichtlich der von den ordentlichen Gerichten anzuwendenden Bestimmungen der Bundesminister für Justiz und
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Landesverteidigung und Sport.

@@ -13,12 +13,13 @@ language_status: "official"
 # Sperrgebietsgesetz 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40109913","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40155552","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 § 1. (1) Ein Gebiet, das dem Bundesheer zur Verfügung steht,
 - 1. ständig
   - a) als militärisches Übungsgelände (Truppenübungsplatz) oder
   - b) zur Errichtung oder Erhaltung militärischer Anlagen oder
+  - c) als militärischer Bereich, sofern der Aufenthalt in diesem Gebiet mit Gefahr für das Leben oder die Gesundheit von Personen verbunden ist, oder
 - 2. vorübergehend zur Durchführung militärischer Übungen mit scharfem Schuss,
 kann nach Maßgabe militärischer Erfordernisse durch Verordnung zum Sperrgebiet erklärt werden.
 (2) Der Zeitraum, für den ein Gebiet nach Abs. 1 Z 2 zum Sperrgebiet erklärt wird, darf über den Zeitraum nicht hinausgehen, für den dieses Gebiet dem Bundesheer zur Verfügung steht.
@@ -40,37 +41,39 @@ Diese Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Am
 (4) Ein Sperrgebiet ist in der Natur deutlich als solches zu kennzeichnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40109915","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40155553","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 § 3. (1) Das Betreten und Befahren eines Sperrgebietes ist verboten.
 (2) Das Verbot nach Abs. 1 gilt nicht
 - 1. für österreichische Staatsbürger in Wahrnehmung militärischer Angelegenheiten und
-- 2. für Organe des Rechnungshofes, der Gerichte, der Staatsanwaltschaften, der Sicherheits-, Finanzstraf- und Abgabenbehörden nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes - AVOG, BGBl. Nr. 18/1975, sowie der Arbeitsinspektion und der Land- und Forstwirtschaftsinspektion, die jeweils in einem Sperrgebiet eine Amtshandlung vorzunehmen haben.
+- 2. für Organe des Rechnungshofes, der Gerichte, der Staatsanwaltschaften, der Sicherheits-, Finanzstraf- und Abgabenbehörden, sowie der Arbeitsinspektion und der Land- und Forstwirtschaftsinspektion, die jeweils in einem Sperrgebiet eine Amtshandlung vorzunehmen haben.
 (3) Die Organe nach Abs. 2 Z 2 haben, sofern nicht Gefahr im Verzug vorliegt, die zuständige militärische Dienststelle von der Absicht zu verständigen, sich in ein Sperrgebiet zu begeben. Ist diese Verständigung wegen Gefahr im Verzug unterblieben, so ist sie nach Vornahme der Amtshandlung unverzüglich nachzuholen.
-(4) Die zuständigen militärischen Dienststellen können anderen Personen nach Maßgabe militärischer Interessen aus wichtigen, insbesondere persönlichen oder wirtschaftlichen Gründen das Betreten oder Befahren eines Sperrgebietes oder eines Teiles eines solchen erlauben. Diese Erlaubnis kann aus militärischen Rücksichten oder aus Gründen der Sicherheit mit Bedingungen oder Auflagen verbunden werden.
-(5) Zuständige militärische Dienststelle nach den Abs. 3 und 4 ist
-- 1. für ein Gebiet nach § 1 Abs. 1 Z 1 lit. a das Kommando des Truppenübungsplatzes,
-- 2. für ein Gebiet nach § 1 Abs. 1 Z 1 lit. b das Militärkommando, in dessen Zuständigkeitsbereich das Gebiet zur Gänze oder überwiegend gelegen ist, und
-- 3. für ein Gebiet nach § 1 Abs. 1 Z 2 das Kommando der übenden Truppe.
-Über Berufungen gegen Entscheidungen nach Abs. 4 hat der Bundesminister für Landesverteidigung und Sport zu entscheiden.
+(4) Anderen als in Abs. 2 genannten Personen darf das Betreten oder Befahren eines Sperrgebietes oder eines Teiles eines solchen durch Zustimmung der zuständigen militärischen Dienststellen nach Maßgabe militärischer Rücksichten aus wichtigen, insbesondere persönlichen oder wirtschaftlichen Gründen gestattet werden. Diese Gestattung kann aus militärischen Rücksichten oder aus Gründen der Sicherheit befristet oder mit der Aufforderung zu bestimmtem Verhalten während des Betretens oder Befahrens verbunden werden. Bei einem Verstoß gegen diese Befristung oder Verhaltensaufforderung oder bei Vorliegen eines wichtigen militärischen Interesses kann die Gestattung jederzeit widerrufen werden.
+(5) Auf Antrag einer betreffenden Person oder, sofern dies aus militärischen Interessen erforderlich ist, von Amts wegen ist die Gestattung zum Betreten oder Befahren, einschließlich allfällig auferlegter Befristungen oder Verhaltensaufforderungen oder deren Widerruf mit Bescheid festzustellen.
+(6) Zuständige militärische Dienststelle nach den Abs. 3 und 4 ist
+- 1. für ein Gebiet nach § 1 Abs. 1 Z 1 lit. a der Kommandant des Truppenübungsplatzes,
+- 2. für ein Gebiet nach § 1 Abs. 1 Z 1 lit. b der Kommandant oder Leiter der militärischen Anlage,
+- 3. für ein Gebiet nach § 1 Abs. 1 Z 1 lit. c das Militärkommando, in dessen Zuständigkeitsbereich das Gebiet zur Gänze oder überwiegend gelegen ist, und
+- 4. für ein Gebiet nach § 1 Abs. 1 Z 2 das Kommando der übenden Truppe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40078615","since":"2006-06-27","amended_by":"BGBl. I Nr. 99/2006"} -->
+<!-- {"label":"§ 4","id":"NOR40155554","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 § 4. (1) Das Fotografieren, Filmen sowie jede zeichnerische Darstellung eines Sperrgebietes oder eines Teiles eines solchen oder einer in einem Sperrgebiet befindlichen militärischen Einrichtung ist verboten.
 (2) Das Verbot nach Abs. 1 gilt nicht
 - 1. für österreichische Staatsbürger in Wahrnehmung militärischer Angelegenheiten und
-- 2. für Organe der Gerichte, der Staatsanwaltschaften sowie der Sicherheits-, Finanzstraf- und Abgabenbehörden nach Maßgabe der Bestimmungen des AVOG im Zusammenhang mit einer Amtshandlung.
-(3) Die zuständigen militärischen Dienststellen nach § 3 Abs. 5 können anderen Personen nach Maßgabe militärischer Interessen das Fotografieren, Filmen sowie die zeichnerische Darstellung eines Sperrgebietes oder eines Teiles eines solchen oder einer in einem Sperrgebiet befindlichen militärischen Einrichtung erlauben. Diese Erlaubnis kann aus militärischen Rücksichten oder Gründen der Sicherheit mit Bedingungen oder Auflagen verbunden werden.
+- 2. für Organe der Gerichte, der Staatsanwaltschaften sowie der Sicherheits-, Finanzstraf- und Abgabenbehörden im Zusammenhang mit einer Amtshandlung.
+(3) Anderen als in Abs. 2 genannten Personen darf das Fotografieren, Filmen sowie eine zeichnerische Darstellung eines Sperrgebietes oder eines Teiles eines solchen durch Zustimmung der zuständigen militärischen Dienststellen nach § 3 Abs. 6 gestattet werden. Diese Gestattung kann aus militärischen Rücksichten oder aus Gründen der Sicherheit befristet oder mit der Aufforderung zu bestimmtem Verhalten während des Fotografierens oder Filmens oder der zeichnerischen Darstellung verbunden werden. Bei einem Verstoß gegen diese Befristung oder Verhaltensaufforderung oder bei Vorliegen eines wichtigen militärischen Interesses kann die Gestattung jederzeit widerrufen werden.
+(4) Auf Antrag einer betreffenden Person oder, sofern dies aus militärischen Interessen erforderlich ist, von Amts wegen ist die Gestattung zu einer Tätigkeit nach Abs. 3 einschließlich allfällig auferlegter Befristungen oder Verhaltensaufforderungen oder deren Widerruf mit Bescheid festzustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40139029","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40155555","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
 § 5. (1) Wer
 - 1. unbefugt ein Sperrgebiet betritt oder befährt oder
 - 2. unbefugt ein Sperrgebiet oder einen Teil eines solchen oder eine in einem Sperrgebiet befindliche militärische Einrichtung fotografiert oder filmt oder zeichnerisch darstellt oder
-- 3. gegen eine mit einer Erlaubnis nach § 3 Abs. 4 oder § 4 Abs. 3 verbundene Bedingung oder Auflage verstößt,
-begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 2 200 € oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände, so sind Geld- und Freiheitsstrafen nebeneinander zu verhängen.
+- 3. gegen eine mit einer Gestattung nach § 3 Abs. 4 oder § 4 Abs. 3 verbundenen Befristung oder Verhaltensaufforderungen verstößt,
+begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit Geldstrafe bis zu 2 200 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände, so sind Geld- und Freiheitsstrafen nebeneinander zu verhängen.
 (2) Der Versuch ist strafbar.
 (3) Unbefugt hergestellte Fotografien, Filme und zeichnerische Darstellungen sind für verfallen zu erklären. Liegen erschwerende Umstände vor, so sind auch die Geräte für verfallen zu erklären, mit denen die Fotografien oder Filme oder zeichnerischen Darstellungen unbefugt hergestellt worden sind oder hergestellt werden sollten.
 
@@ -80,9 +83,11 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 § 6. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40047386","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 6a","id":"NOR40155556","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
 
-§ 6a. Auf Verfahren nach diesem Bundesgesetz ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden.
+§ 6a. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz obliegt dem Militärkommando, in dessen Gebiet das Sperrgebiet zur Gänze oder überwiegend gelegen ist.
+(2) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung und Sport jederzeit an Stelle der belangten Behörde eintreten.
+(3) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung und Sport das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40155557","since":"2013-08-07","amended_by":"BGBl. I Nr. 181/2013"} -->
