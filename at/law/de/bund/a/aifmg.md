@@ -896,7 +896,7 @@ Die Art der Maßnahmen gemäß Z 1 und Z 2 ist von der FMA den zuständigen Beh�
 (11) Besteht zwischen den betreffenden zuständigen Behörden keine Einigkeit in Bezug auf eine von einer zuständigen Behörde nach den Abs. 4 bis 10 getroffene Maßnahme, so kann die FMA die Angelegenheit ESMA zur Kenntnis bringen, die im Rahmen der ihr durch Art. 19 der Verordnung (EU) Nr. 1095/2010 übertragenen Befugnisse tätig werden kann.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40153901","since":"2013-07-22"} -->
+<!-- {"label":"§ 56","id":"NOR40153960","since":"2014-01-01"} -->
 
 **Befugnisse und Kosten der FMA**
 § 56. (1) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen oder EU-Verordnungen zugewiesenen Aufgaben gegenüber AIF, gemäß § 4 Abs. 1 konzessionierte oder gemäß § 1 Abs. 5 Z 1 registrierte AIFM, EU-AIFM aus anderen Mitgliedstaaten im Rahmen des § 55, Nicht-EU-AIFM, Dritte im Rahmen des § 18 sowie Verwahrstellen gemäß § 19 die Einhaltung dieses Bundesgesetzes, sowie der auf Basis der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte zu überwachen und alle erforderlichen Maßnahmen zu treffen, um das ordnungsgemäße Funktionieren der Märkte in den Fällen zu gewährleisten, in denen die Tätigkeit eines oder mehrerer AIF am Markt für ein Finanzinstrument das ordnungsgemäße Funktionieren dieses Marktes gefährden könnte.
@@ -915,7 +915,11 @@ Die Art der Maßnahmen gemäß Z 1 und Z 2 ist von der FMA den zuständigen Beh�
 - 12. Überprüfungen oder Ermittlungen durch Wirtschaftsprüfer oder Sachverständige vornehmen zu lassen.
 (3) Gelangt die FMA als zuständige Behörde des Referenzmitgliedstaats zu der Auffassung, dass ein zugelassener Nicht-EU-AIFM seinen Pflichten gemäß diesem Bundesgesetz, der Richtlinie 2011/61/EU oder auf Basis dieser Richtlinie erlassenen delegierten Rechtsakten nicht nachkommt, so setzt die FMA ESMA hiervon so bald wie möglich und unter vollständiger Angabe der Gründe in Kenntnis.
 (4) Die FMA kann die Verwaltung von AIF durch natürliche oder juristische Personen ohne eine Konzession gemäß § 4 Abs. 1 oder eine Registrierung gemäß § 1 Abs. 5 Z 1 untersagen. Zu diesem Zweck sowie zur Verfolgung der in § 60 Abs. 1 Z 2 genannten Übertretungen durch diese Personen stehen der FMA die Befugnisse gemäß §§ 22b bis 22e Finanzmarktaufsichtsbehördengesetz – FMABG (BGBl. I Nr. 97/2001) zu.
-(5) und (6) (Anm.: treten mit 1.1.2014 in Kraft)
+(5) Die Kosten der FMA aus dem Rechnungskreis Wertpapieraufsicht (§ 19 Abs. 1 Z 3 und Abs. 4 FMABG) sind von gemäß § 4 Abs. 1 konzessionierten oder gemäß § 1 Abs. 5 Z 1 registrierten AIFM, von gemäß § 32 Abs. 3 errichteten Zweigstellen, von Nicht-EU-AIFM gemäß § 39 Abs. 3, von gemäß Art. 14 der Verordnung (EU) Nr. 345/2013 registrierten Verwalter eines qualifizierten Risikokapitalfonds sowie von gemäß Art. 15 der Verordnung (EU) Nr. 346/2013 registrierten Verwalter eines qualifizierten Fonds für soziales Unternehmertum zu tragen. Die FMA hat zu diesem Zweck einen zusätzlichen gemeinsamen Subrechnungskreis für AIFM, Verwalter eines qualifizierten Risikokapitalfonds, Verwalter eines qualifizierten Fonds für soziales Unternehmertum, Verwaltungsgesellschaften (InvFG 2011), Kapitalanlagegesellschaften für Immobilien (ImmoInvFG) und BV-Kassen (BMSVG) zu bilden.
+(6) Die auf Kostenpflichtige gemäß Abs. 5 entfallenden Beträge sind von der FMA mit Bescheid vorzuschreiben; die Festsetzung von Pauschalbeträgen ist zulässig. Die FMA hat nähere Regelungen über diese Kostenaufteilung und ihre Vorschreibung mit Verordnung festzusetzen. Hierbei sind insbesondere zu regeln:
+- 1. Die Bemessungsgrundlagen der einzelnen Arten von Kostenvorschreibungen;
+- 2. die Termine für die Kostenbescheide und die Fristen für die Zahlungen der Kostenpflichtigen.
+Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der Kostenbemessung zu erteilen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40153902","since":"2013-07-22"} -->
