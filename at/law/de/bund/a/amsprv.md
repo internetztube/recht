@@ -13,13 +13,12 @@ language_status: "official"
 # Arbeitsmarktsprengelverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12109655","since":"1995-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40160172","since":"2014-01-01","amended_by":"BGBl. II Nr. 464/2013"} -->
 
 § 1. Der Zuständigkeitssprengel der für die Besorgung behördlicher Aufgaben zuständigen Organe des Arbeitsmarktservice (§ 24 Abs. 2 und 3 AMSG),
-- 1. des Leiters der regionalen Geschäftsstelle,
-- 2. des Landesgeschäftsführers und
-- 3. des Ausschusses für Leistungsangelegenheiten des Landesdirektoriums,
-umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regionalen Geschäftsstelle (Z 1) und jeweiligen Landesgeschäftsstelle (Z 2 und 3) des Arbeitsmarktservice.
+- 1. des Leiters der regionalen Geschäftsstelle und
+- 2. des Landesgeschäftsführers,
+umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regionalen Geschäftsstelle (Z 1) und der jeweiligen Landesgeschäftsstelle (Z 2) des Arbeitsmarktservice.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12109656","since":"1995-01-01"} -->
@@ -36,7 +35,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40152779","since":"2013-07-01","amended_by":"BGBl. II Nr. 188/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40160173","since":"2014-01-01","amended_by":"BGBl. II Nr. 464/2013"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -57,12 +56,12 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - g) Arbeitsmarktservice Völkermarkt in Völkermarkt für den politischen Bezirk Völkermarkt
   - h) Arbeitsmarktservice Wolfsberg in Wolfsberg für den politischen Bezirk Wolfsberg
 - 3. im Bereich der LGS Niederösterreich:
-  - a) Arbeitsmarktservice Amstetten in Amstetten für den Verwaltungsbezirk Amstetten mit Ausnahme des Gerichtsbezirkes Waidhofen an der Ybbs und der Gemeinden Biberbach und Ertl
+  - a) Arbeitsmarktservice Amstetten in Amstetten für die Gemeinden Amstetten, Ardagger, Aschbach Markt, Behamberg, Ennsdorf, Ernsthofen, Euratsfeld, Ferschnitz, Haag, Haidershofen, Neuhofen an der Ybbs, Neustadtl an der Donau, Oed-Oehling, Sankt Georgen am Ybbsfelde, Sankt Pantaleon-Erla, Sankt Peter in der Au, Sankt Valentin, Seitenstetten, Strengberg, Viehdorf, Wallsee-Sindelburg, Weistrach, Winklarn, Wolfsbach, Zeillern
   - b) Arbeitsmarktservice Baden in Baden für den Verwaltungsbezirk Baden
   - c) Arbeitsmarktservice Bruck an der Leitha in Bruck an der Leitha für den Verwaltungsbezirk Bruck an der Leitha und die Gemeinde Bruckneudorf des Bundeslandes Burgenland
   - d) Arbeitsmarktservice Gänserndorf in Gänserndorf für den Verwaltungsbezirk Gänserndorf
   - e) Arbeitsmarktservice Gmünd in Gmünd für den Verwaltungsbezirk Gmünd
-  - f) Arbeitsmarktservice Hollabrunn für den Verwaltungsbezirk Hollabrunn
+  - f) Arbeitsmarktservice Hollabrunn in Hollabrunn für den Verwaltungsbezirk Hollabrunn
   - g) Arbeitsmarktservice Horn in Horn für den Verwaltungsbezirk Horn
   - h) Arbeitsmarktservice Korneuburg in Korneuburg für den Verwaltungsbezirk Korneuburg
   - i) Arbeitsmarktservice Krems in Krems an der Donau für die Stadt Krems an der Donau und den Verwaltungsbezirk Krems
@@ -76,7 +75,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - q) Arbeitsmarktservice Schwechat in Schwechat für den Gerichtsbezirk Schwechat
   - r) Arbeitsmarktservice Tulln in Tulln für den Verwaltungsbezirk Tulln, den Gerichtsbezirk Purkersdorf und die Gemeinde Klosterneuburg
   - s) Arbeitsmarktservice Waidhofen an der Thaya in Waidhofen an der Thaya für den Verwaltungsbezirk Waidhofen an der Thaya
-  - t) Arbeitsmarktservice in Waidhofen an der Ybbs für den Gerichtsbezirk Waidhofen an der Ybbs und die Gemeinden Biberbach und Ertl
+  - t) Arbeitsmarktservice Waidhofen an der Ybbs in Waidhofen an der Ybbs für die Gemeinden Allhartsberg, Biberbach, Ertl, Hollenstein an der Ybbs, Kematen an der Ybbs, Opponitz, Sankt Georgen am Reith, Sonntagberg, Ybbsitz und Waidhofen an der Ybbs
   - u) Arbeitsmarktservice Wiener Neustadt in Wiener Neustadt für die Stadt Wiener Neustadt und den Verwaltungsbezirk Wiener Neustadt
   - v) Arbeitsmarktservice Zwettl in Zwettl für den Verwaltungsbezirk Zwettl
 - 4. im Bereich der LGS Oberösterreich:
@@ -111,7 +110,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - h) Arbeitsmarktservice Gröbming in Gröbming für die politische Expositur Gröbming mit Ausnahme der Gemeinde Niederöblarn
   - i) Arbeitsmarktservice Hartberg in Hartberg für die Gemeinden Bad Waltersdorf, Blaindorf, Buch-St. Magdalena, Dechantskirchen, Dienersdorf, Ebersdorf, Eichberg, Friedberg, Grafendorf bei Hartberg, Greinbach, Großhart, Hartberg, Hartberg-Umgebung, Hartl, Hofkirchen bei Hartberg, Kaibing, Kaindorf, Lafnitz, Limbach bei Neudau, Mönichwald, Neudau, Pinggau, Pöllau, Pöllauberg, Puchegg, Rabenwald, Riegersberg, Rohrbach an der Lafnitz, Rohr bei Hartberg, Saifen-Boden, Sankt Jakob im Walde, Sankt Johann bei Herberstein, Sankt Johann in der Haide, Sankt Lorenzen am Wechsel, Schachen bei Vorau, Schäffern, Schlag bei Thalberg, Schönegg bei Pöllau, Sebersdorf, Siegersdorf bei Herberstein, Sonnhofen, Stambach, Stubenberg, Tiefenbach bei Kaindorf, Vorau, Vornholz, Waldbach, Wenigzell, Wörth an der Lafnitz
   - j) Arbeitsmarktservice Judenburg in Judenburg für die Gemeinden Amering, Bretstein, Eppenstein, Fohnsdorf, Hohentauern, Judenburg, Maria Buch-Feistritz, Obdach, Oberkurzheim, Oberweg, Oberzeiring, Pöls, Pusterwald, Reifling, Reisstraße, Sankt Anna am Lavantegg, Sankt Georgen ob Judenburg, Sankt Johann am Tauern, Sankt Oswald-Möderbrugg, Sankt Peter ob Judenburg, Sankt Wolfgang-Kienberg, Unzmarkt-Frauenburg, Weißkirchen in Steiermark, Zeltweg
-  - k) Arbeitsmarktservice Knittelfeld in Knittelfeld für die Gemeinden Apfelberg, Feistritz bei Knittelfeld, Flatschach, Gaal, Großlobming, Kleinlobming, Knittelfeld, Kobenz, Rachau, Sankt Lorenzen bei Knittelfeld, Sankt Marein bei Knittelfeld, Sankt Margarethen bei Knittelfeld, Seckau, Spielberg bei Knittelfeld
+  - k) Arbeitsmarktservice Knittelfeld in Knittelfeld für die Gemeinden Apfelberg, Feistritz bei Knittelfeld, Flatschach, Gaal, Großlobming, Kleinlobming, Knittelfeld, Kobenz, Rachau, Sankt Lorenzen bei Knittelfeld, Sankt Marein bei Knittelfeld, Sankt Margarethen bei Knittelfeld, Seckau, Spielberg
   - l) Arbeitsmarktservice Leibnitz in Leibnitz für den olitischen Bezirk Leibnitz
   - m) Arbeitsmarktservice Leoben in Leoben für den politischen Bezirk Leoben
   - n) Arbeitsmarktservice Liezen in Liezen für den politischen Bezirk Liezen einschließlich der Gemeinde Niederöblarn mit Ausnahme der politischen Expositur Gröbming
@@ -136,15 +135,15 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - d) Arbeitsmarktservice Feldkirch in Feldkirch für den Verwaltungsbezirk Feldkirch
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40142276","since":"2012-11-26","amended_by":"BGBl. II Nr. 291/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40160174","since":"2014-01-01","amended_by":"BGBl. II Nr. 464/2013"} -->
 
 § 4. (1) Im Bereich der Landesgeschäftsstelle Wien sind die regionalen Organisationen auch nach fachlichen Gesichtspunkten eingerichtet (§ 19 Abs. 1 letzter Satz AMSG).
 (2) Nach Bezirken und Wirtschaftsklassen sind eingerichtet:
 - 1. Arbeitsmarktservice Wien Esteplatz, für die Bezirke 1/3/4 mit dem Fachzentrum Bank/Versicherung/EDV/Immobilien; 2. Arbeitsmarktservice Wien Dresdner Straße, für die Bezirke 2/20 mit dem Fachzentrum Metall/Chemie/Energie/Wasser;
 - 3. Arbeitsmarktservice Wien Redergasse, für die Bezirke 5/6/7/8 mit dem Fachzentrum Einzelhandel;
 - 4. Arbeitsmarktservice Wien Währinger Gürtel, für die Bezirke 9/19 mit dem Fachzentrum Gesundheit/Sozialwesen; 5. Arbeitsmarktservice Wien Laxenburger Straße, für den 10. Bezirk mit dem Fachzentrum Verkehr/Agrar/Nahrung/Textil/Sachgüter;
-- 5a. Arbeitsmarktservice Wien Hauffgasse für den 11. Bezirk mit den Fachzentrum Recht/Beratung/Kultur;
-- 6. Arbeitsmarktservice Wien Schönbrunner Straße, für die Bezirke 12/23 mit dem Fachzentrum Personalbereitstellung/Berufliche Rehabilitation
+- 5a. Arbeitsmarktservice Wien Hauffgasse, für den 11. Bezirk mit dem Fachzentrum Recht/Beratung/Kultur;
+- 6. Arbeitsmarktservice Wien Schönbrunner Straße, für die Bezirke 12/23 mit dem Fachzentrum Personalbereitstellung/Berufliche Rehabilitation;
 - 7. Arbeitsmarktservice Wien Hietzinger Kai, für die Bezirke 13/14 mit dem Fachzentrum Fremdenverkehr;
 - 7a. Arbeitsmarktservice Wien Johnstraße, für den 15. Bezirk mit dem Fachzentrum Erziehung/Unterricht/öffentliche Verwaltung; 8. Arbeitsmarktservice Wien Huttengasse, für die Bezirke 16/17/18 mit dem Fachzentrum Bauwesen;
 - 9. Arbeitsmarktservice Wien Schlosshofer Straße, für den
