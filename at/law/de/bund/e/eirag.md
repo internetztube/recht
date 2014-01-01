@@ -59,10 +59,10 @@ language_status: "official"
 § 6. Für Zustellungen in den in § 5 Abs. 1 erster Satz angeführten Verfahren kann dienstleistenden europäischen Rechtsanwälten, die keine Abgabestelle im Inland haben, aufgetragen werden, innerhalb einer gleichzeitig zu bestimmenden, mindestens vierzehntägigen Frist ab Zustellung des Auftrags für dieses Verfahren einen Zustellungsbevollmächtigten namhaft zu machen. Einer Person, die keine Abgabestelle im Inland hat, kann dabei eine Zustellungsvollmacht nicht wirksam erteilt werden. Wurde kein Zustellungsbevollmächtigter namhaft gemacht, so gilt der Einvernehmensrechtsanwalt als Zustellungsbevollmächtigter.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40007624","since":"2000-05-24"} -->
+<!-- {"label":"§ 7","id":"NOR40153069","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Aufsicht, Disziplinarbehandlung**
-§ 7. (1) Dienstleistende europäische Rechtsanwälte unterliegen bei Ausübung des freien Dienstleistungsverkehrs der Aufsicht der Rechtsanwaltskammer (§ 23 der Rechtsanwaltsordnung) und der Disziplinarbehandlung durch den Disziplinarrat und die Oberste Berufungs- und Disziplinarkommission in sinngemäßer Anwendung des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter (DSt), BGBl. Nr. 474/1990. Die Zuständigkeit der Rechtsanwaltskammer richtet sich nach dem Ort der inländischen Dienstleistungserbringung, die Zuständigkeit im Disziplinarverfahren nach dem Ort der Begehung des Disziplinarvergehens. Ist jedoch ein Einvernehmensrechtsanwalt bestellt, so richtet sich die Zuständigkeit nach dessen Kammerzugehörigkeit.
+§ 7. (1) Dienstleistende europäische Rechtsanwälte unterliegen bei Ausübung des freien Dienstleistungsverkehrs der Aufsicht der Rechtsanwaltskammer (§ 23 der Rechtsanwaltsordnung) und der Disziplinarbehandlung durch den Disziplinarrat und den Obersten Gerichtshof in sinngemäßer Anwendung des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter (DSt), BGBl. Nr. 474/1990. Die Zuständigkeit der Rechtsanwaltskammer richtet sich nach dem Ort der inländischen Dienstleistungserbringung, die Zuständigkeit im Disziplinarverfahren nach dem Ort der Begehung des Disziplinarvergehens. Ist jedoch ein Einvernehmensrechtsanwalt bestellt, so richtet sich die Zuständigkeit nach dessen Kammerzugehörigkeit.
 (2) Disziplinarstrafen und einstweilige Maßnahmen, die die Berufsausübung des Rechtsanwalts beschränken, dürfen nur mit Wirksamkeit für das Inland ausgesprochen werden. An die Stelle der Disziplinarstrafe der Streichung von der Liste tritt das Verbot, im Inland Dienstleistungen zu erbringen.
 (3) § 45 DSt gilt nur dann, wenn der Aufenthalt des dienstleistenden europäischen Rechtsanwalts unbekannt oder eine Zustellung an ihn im Ausland nicht innerhalb angemessener Frist möglich ist.
 (4) Maßnahmen der Rechtsanwaltskammer nach § 23 der Rechtsanwaltsordnung betreffend einen dienstleistenden europäischen Rechtsanwalt sowie im Disziplinarverfahren gegen ihn ergehende Einleitungsbeschlüsse, Beschlüsse über einstweilige Maßnahmen und Disziplinarerkenntnisse sind der zuständigen Stelle des Herkunftsstaats mitzuteilen.
@@ -111,11 +111,11 @@ language_status: "official"
 (2) Niedergelassene europäische Rechtsanwälte haben der Rechtsanwaltskammer unverzüglich das Ruhen oder Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft im Herkunftsstaat, den Wechsel der Berufsorganisation, der sie im Herkunftsstaat angehören, sowie jede Änderung ihrer Berufsbezeichnung im Herkunftsstaat mitzuteilen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40072364","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 13","id":"NOR40153070","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Berufliche Stellung**
 § 13. Niedergelassene europäische Rechtsanwälte haben die Stellung eines in die Liste der Rechtsanwälte eingetragenen Rechtsanwalts. Sie sind jedoch nicht befugt,
-- 1. zu einem Organ der Rechtsanwaltskammer, des Österreichischen Rechtsanwaltskammertags, des Disziplinarrats, der Obersten Berufungs- und Disziplinarkommission sowie zum Kammeranwalt gewählt zu werden;
+- 1. zu einem Organ der Rechtsanwaltskammer, des Österreichischen Rechtsanwaltskammertags, des Disziplinarrats sowie zum Anwaltsrichter oder Kammeranwalt gewählt zu werden;
 - 2. Rechtsanwaltsanwärter auszubilden;
 - 3. zum Verfahrenshilfe-Rechtsanwalt, Verfahrenshilfe-Verteidiger oder Amtsverteidiger bestellt zu werden; niedergelassene europäische Rechtsanwälte haben daher auch keinen Anspruch auf Verwendung der Pauschalvergütung für ihre Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung;
 - 4. als Organ des Österreichischen Rechtsanwaltskammertags Urkunden in das anwaltliche Urkundenarchiv (§ 91c und § 91d GOG) einzustellen.
@@ -143,10 +143,10 @@ language_status: "official"
 (4) Erlischt beim einzigen eingetragenen Vertretungsbefugten die Berechtigung zur Ausübung der Rechtsanwaltschaft in Österreich, ist die Zweigniederlassung von Amts wegen zu löschen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40007634","since":"2000-05-24"} -->
+<!-- {"label":"§ 17","id":"NOR40153071","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Aufsicht, Disziplinarbehandlung**
-§ 17. (1) Niedergelassene europäische Rechtsanwälte unterliegen der Aufsicht der Rechtsanwaltskammer (§ 23 der Rechtsanwaltsordnung) und der Disziplinarbehandlung durch den Disziplinarrat und die Oberste Berufungs- und Disziplinarkommission in sinngemäßer Anwendung des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter.
+§ 17. (1) Niedergelassene europäische Rechtsanwälte unterliegen der Aufsicht der Rechtsanwaltskammer (§ 23 der Rechtsanwaltsordnung) und der Disziplinarbehandlung durch den Disziplinarrat und den Obersten Gerichtshof in sinngemäßer Anwendung des Disziplinarstatuts für Rechtsanwälte und Rechtsanwaltsanwärter.
 (2) Disziplinarstrafen und einstweilige Maßnahmen, die die Berufsausübung des Rechtsanwalts beschränken, dürfen nur mit Wirksamkeit für das Inland ausgesprochen werden.
 (3) Vor der Einleitung eines Disziplinarverfahrens hat der Disziplinarrat unverzüglich die zuständige Stelle des Herkunftsstaats unter Angabe aller zweckdienlichen Einzelheiten in Kenntnis zu setzen und diese auch über den Fortgang des Disziplinarverfahrens, insbesondere durch Übersendung der im Disziplinarverfahren ergehenden Einleitungsbeschlüsse, Beschlüsse über einstweilige Maßnahmen und Disziplinarerkenntnisse, zu informieren. Dies gilt sinngemäß auch für Maßnahmen der Rechtsanwaltskammer nach § 23 der Rechtsanwaltsordnung. Im Rechtsmittelverfahren ist der zuständigen Stelle des Herkunftsstaats Gelegenheit zur Äußerung zu geben. Vertreter der zuständigen Stelle des Herkunftsstaats haben das Recht, an Disziplinarverhandlungen teilzunehmen.
 (4) Das Ruhen oder Erlöschen der Genehmigung zur Berufsausübung im Herkunftsstaat zieht für den Betreffenden unmittelbar das einstweilige oder endgültige Verbot nach sich, im Inland seine Tätigkeit als niedergelassener europäischer Rechtsanwalt auszuüben.
