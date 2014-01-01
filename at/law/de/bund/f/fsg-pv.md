@@ -160,14 +160,14 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
 (14) Der Fahrprüfer hat dem Kandidaten im Fall der bestandenen Fahrprüfung ein Kostenblatt gemäß Anlage 3 auszuhändigen, wobei der Zahlschein auch im oberen Drittel des Kostenblattes enthalten sein kann. Der Kandidat ist darüber in Kenntnis zu setzen, dass die auf dem Kostenblatt ausgewiesenen Gebühren unter Angabe der Antragsnummer zu entrichten sind. Mit der Inanspruchnahme der jeweiligen behördlichen Leistung wird die Gebühr fällig, sie ist jedoch erst nach erfolgreichem Absolvieren der praktischen Fahrprüfung für diese oder eine andere Klasse zu entrichten. Wurden mehrere Lenkberechtigungsklassen beantragt, aber nicht alle bestanden (Abs. 11 dritter Satz), so werden die Gebühren bis zum Erwerb aller beantragter Lenkberechtigungsklassen, höchstens aber 18 Monate gestundet, wenn der Kandidat keine sofortige Ausstellung eines Führerscheines wünscht. Spätestens 18 Monate nach der letzten Fahrprüfung sind alle noch nicht beglichenen Gebühren mit Bescheid vorzuschreiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40156563","since":"2013-10-03","amended_by":"BGBl. II Nr. 289/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40156566","since":"2014-01-01","amended_by":"BGBl. II Nr. 289/2013"} -->
 
 **Prüfungsfahrzeuge**
 § 7. (1) Legt der Bewerber um eine Lenkberechtigung die praktische Fahrprüfung auf einem Kraftfahrzeug mit automatischer Kraftübertragung ab, so ist die Lenkberechtigung auf das Lenken solcher Fahrzeuge einzuschränken. Dies gilt nicht für Bewerber um eine Lenkberechtigung für die Klassen C(CE) und D(DE), sofern die praktische Fahrprüfung für die Klasse B von diesen Personen auf einem Kraftfahrzeug mit einem mechanisch schaltbaren Getriebe abgelegt wurde. Unter einem Kraftfahrzeug mit automatischer Kraftübertragung ist ein Kraftfahrzeug zu verstehen, das kein Kupplungspedal (bzw. keinen Schalthebel bei Fahrzeugen der Klasse A(A1, A2)) besitzt. Für den Wegfall dieser Einschränkung ist die Ablegung einer praktischen Fahrprüfung auf einem Kraftfahrzeug mit mechanisch schaltbarem Getriebe erforderlich. Im Fall der Ausdehnung der Klasse A1 oder A2 auf eine höherwertige Klasse gemäß § 18a Abs. 1 oder 2 FSG entfällt die Einschränkung auf Kraftfahrzeuge mit automatischer Kraftübertragung auch dann, wenn die in § 18a Abs. 1 und 2 FSG genannte praktische Ausbildung auf einem Motorrad mit mechanisch schaltbarem Getriebe absolviert wurde. Die Absolvierung dieser Ausbildung auf einem Motorrad mit mechanisch schaltbarem Getriebe ist von der Fahrschule zu bestätigen.
 (2) Fahrzeuge, auf denen die Fahrprüfung abgelegt wird, müssen den nachstehenden Mindesterfordernissen genügen:
 - 1. Klasse A:
-- 1.1. Klasse A1: Einspurige Krafträder der Klasse A1 ohne Beiwagen, mit einem Hubraum von mindestens 120 ccm und einer Bauartgeschwindigkeit von mindestens 90 km/h;
-- 1.2. Klasse A2: Einspurige Krafträder ohne Beiwagen, mit einem Hubraum von mindestens 395 ccm und einer Motorleistung von mindestens 25 kW;
+- 1.1. Klasse A1: Einspurige Krafträder der Klasse A1 ohne Beiwagen, mit einem Hubraum von mindestens 115 ccm und einer Bauartgeschwindigkeit von mindestens 90 km/h; im Fall von Fahrzeugen mit Elektromotor muss das Verhältnis von Leistung/Eigengewicht mindestens 0,08 kW/kg betragen;
+- 1.2. Klasse A2: Einspurige Krafträder der Klasse A2 ohne Beiwagen, mit einer Motorleistung von mindestens 20 kW und einem Hubraum von mindestens 395 ccm; im Fall von Fahrzeugen mit Elektromotor muss das Verhältnis von Leistung/Eigengewicht mindestens 0,15 kW/kg betragen;
 - 1.3. Klasse A: Einspurige Krafträder ohne Beiwagen, mit einem Hubraum von mindestens 595 ccm und einer Motorleistung von mindestens 40 kW;
 - 2. Klasse B: vierrädrige Fahrzeuge der Klasse B, mit einer Bauartgeschwindigkeit von mindestens 100 km/h und mindestens einer Zugangstüre in der Sitzreihe, in der der Fahrprüfer Platz nimmt;
 - 2.1. Klasse BE: Fahrzeugkombinationen, bestehend aus
@@ -178,7 +178,7 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
   - b) einer Gesamtmasse von mindestens 10 000 kg,
   - c) einer Länge von mindestens 8 m,
   - d) einer Breite von mindestens 2,4 m,
-  - e) einem mehrstufigen Gruppengetriebe mit mindestens 8 Vorwärtsgängen,
+  - e) einem Kraftübertragungssystem mit der Möglichkeit der manuellen Gangwahl,
   - f) einem Antiblockiersystem,
   - g) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff,
   - h) mindestens zwei Plätzen für zu befördernde Personen,
@@ -189,7 +189,7 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
   - b) eine Gesamtlänge von mindestens 14 m aufweisen,
   - c) eine Breite von mindestens 2,4 m aufweisen,
   - d) eine Bauartgeschwindigkeit von mindestens 80 km/h aufweisen,
-  - e) mit einem mehrstufigen Gruppengetriebe mit mindestens 8 Vorwärtsgängen,
+  - e) einem Kraftübertragungssystem mit der Möglichkeit der manuellen Gangwahl,
   - f) einem Antiblockiersystem,
   - g) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff ausgestattet sind und
   - h) einen Frachtraum aufweisen, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
