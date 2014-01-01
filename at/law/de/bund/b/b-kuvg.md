@@ -1717,7 +1717,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 **Beziehungen zu den Vertragspartnern**
 § 128. Hinsichtlich der Beziehungen der Versicherungsanstalt zu den Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Dentisten/Dentistinnen, Hebammen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen, freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen, freiberuflich tätigen Heilmasseuren/Heilmasseurinnen, Pflegepersonen, die medizinische Hauskrankenpflege nach § 71 erbringen, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern/Vertragspartnerinnen gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
 - 1. der gemäß § 340 des Allgemeinen Sozialversicherungsgesetzes eingerichtete Bundesärzteausschuß auch grundsätzliche Fragen, welche die Beziehungen zwischen der Versicherungsanstalt und den freiberuflich tätigen Ärzten und Gruppenpraxen betreffen, insbesondere die jeweils abzuschließenden Gesamtverträge, zu beraten hat;
-- 2. die für jedes Land gemäß den §§ 344, 345 und 345a des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen und die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren die Versicherungsanstalt öffentlich Bediensteter beteiligt ist.
+- 2. die für jedes Land gemäß den §§ 344 und 345 des Allgemeinen Sozialversicherungsgesetzes errichteten Kommissionen und die gemäß § 346 des Allgemeinen Sozialversicherungsgesetzes errichtete Bundesschiedskommission auch zuständig ist, wenn am Verfahren die Versicherungsanstalt öffentlich Bediensteter beteiligt ist.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40154147","since":"2014-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
@@ -2802,6 +2802,12 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 87/2013**
 § 233. Die §§ 157a samt Überschrift und 171a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013 treten mit 1. Jänner 2014 in Kraft.
+
+## § 234
+<!-- {"label":"§ 234","id":"NOR40153354","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 130/2013**
+§ 234. § 128 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 235
 <!-- {"label":"§ 235","id":"NOR40150985","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
