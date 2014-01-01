@@ -186,8 +186,8 @@ erlitten hat.
 <!-- {"label":"§ 26","id":"NOR40147712","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Zuständigkeit**
-§ 26. (1) Enthalten die Verwaltungsvorschriften über die sachliche Zuständigkeit keine Bestimmungen, so sind in Verwaltungsstrafsachen die Bezirksverwaltungsbehörden in erster Instanz zuständig.
-(2) In Verwaltungsstrafsachen in den Angelegenheiten des sachlichen Wirkungsbereiches der Landespolizeidirektionen ist jedoch im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion in erster Instanz zuständig.
+§ 26. (1) Enthalten die Verwaltungsvorschriften über die sachliche Zuständigkeit keine Bestimmungen, so sind in Verwaltungsstrafsachen die Bezirksverwaltungsbehörden zuständig.
+(2) In Verwaltungsstrafsachen in den Angelegenheiten des sachlichen Wirkungsbereiches der Landespolizeidirektionen ist jedoch im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion zuständig.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40147713","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -227,7 +227,7 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 **Zusammentreffen verschiedener strafbarer Handlungen**
 § 30. (1) Liegen einem Beschuldigten von verschiedenen Behörden zu ahndende Verwaltungsübertretungen oder eine Verwaltungsübertretung und eine andere von einer Verwaltungsbehörde oder einem Gericht zu ahndende strafbare Handlung zur Last, so sind die strafbaren Handlungen unabhängig voneinander zu verfolgen, und zwar in der Regel auch dann, wenn die strafbaren Handlungen durch ein und dieselbe Tat begangen worden sind.
 (2) Ist aber eine Tat von den Behörden nur zu ahnden, wenn sie nicht den Tatbestand einer in die Zuständigkeit anderer Verwaltungsbehörden oder der Gerichte fallenden strafbaren Handlung bildet, und ist es zweifelhaft, ob diese Voraussetzung erfüllt ist, so hat die Behörde das Strafverfahren auszusetzen, bis über diese Frage von der sonst in Betracht kommenden Verwaltungsbehörde oder vom Gericht rechtskräftig entschieden ist.
-(3) Hat die Behörde vor dieser Entscheidung ein Straferkenntnis erlassen, so darf es vorläufig nicht vollzogen werden. Ergibt sich später, daß das Verwaltungsstrafverfahren nicht hätte durchgeführt werden sollen, so hat die Behörde erster Instanz, wenn aber in der Sache ein unabhängiger Verwaltungssenat entschieden hat, dieser, das Straferkenntnis außer Kraft zu setzen und das Verfahren einzustellen.
+(3) Hat die Behörde vor dieser Entscheidung ein Straferkenntnis erlassen, so darf es vorläufig nicht vollzogen werden. Ergibt sich später, daß das Verwaltungsstrafverfahren nicht hätte durchgeführt werden sollen, so hat die Behörde das Straferkenntnis außer Kraft zu setzen und das Verfahren einzustellen.
 (4) Die Gerichte und die sonst in Betracht kommenden Verwaltungsbehörden haben eine entgegen Abs. 3 vollstreckte Verwaltungsstrafe auf die von ihnen wegen derselben Tat verhängte Strafe anzurechnen.
 
 ## § 31
@@ -296,7 +296,7 @@ Bei einer wesentlichen Änderung der für diese Beurteilung maßgeblichen Umstä
   - a) die Strafverfolgung oder die Strafvollstreckung voraussichtlich nicht möglich wäre oder
   - b) die Strafverfolgung oder die Strafvollstreckung voraussichtlich einen Aufwand verursachen würde, der gemessen an der Bedeutung des strafrechtlich geschützten Rechtsgutes und der Intensität seiner Beeinträchtigung durch die Tat unverhältnismäßig wäre.
 (2) Die Sicherheit darf das Höchstmaß der angedrohten Geldstrafe nicht übersteigen. Für den Fall, daß die aufgetragene Sicherheitsleistung nicht unverzüglich erfolgt, kann die Behörde als Sicherheit verwertbare Sachen beschlagnahmen, die dem Anschein nach dem Beschuldigten gehören; ihr Wert soll die Höhe des zulässigen Betrages der Sicherheit nicht übersteigen.
-(3) Berufungen gegen Bescheide nach Abs. 1 und 2 haben keine aufschiebende Wirkung.
+(3) Die Beschwerde beim Verwaltungsgericht gegen einen Bescheid gemäß Abs. 1 oder 2 hat keine aufschiebende Wirkung.
 (4) Die Sicherheit wird frei, wenn das Verfahren eingestellt wird oder die gegen den Beschuldigten verhängte Strafe vollzogen ist, oder nicht binnen zwölf Monaten der Verfall ausgesprochen wurde. Die als Sicherheit beschlagnahmte Sache wird auch frei, wenn vom Beschuldigten die aufgetragene Sicherheit in Geld erlegt oder sonst sichergestellt wird oder ein Dritter Rechte an der Sache glaubhaft macht.
 (5) Die Sicherheit ist für verfallen zu erklären, sobald feststeht, dass die Strafverfolgung oder die Strafvollstreckung nicht möglich ist. § 17 ist sinngemäß anzuwenden.
 (6) Für die Verwertung verfallener Sachen gilt § 18, wobei aus der verfallenen Sicherheit zunächst die allenfalls verhängte Geldstrafe und sodann die Kosten des Strafverfahrens sowie die Verwahrungs- und Verwertungskosten zu decken sind. Nach Abzug dieser Posten verbleibende Restbeträge sind dem Beschuldigten auszufolgen. Im Übrigen gelten für die Widmung der verfallenen Sicherheit dieselben Vorschriften wie für Geldstrafen.
@@ -403,7 +403,7 @@ Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 
 - 5. die Strafverfolgung nicht möglich ist;
 - 6. die Strafverfolgung einen Aufwand verursachen würde, der gemessen an der Bedeutung des strafrechtlich geschützten Rechtsgutes und der Intensität seiner Beeinträchtigung durch die Tat unverhältnismäßig wäre.
 Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fall der Z 4 unter Hinweis auf die Rechtswidrigkeit seines Verhaltens mit Bescheid eine Ermahnung erteilen, wenn dies geboten erscheint, um ihn von der Begehung strafbarer Handlungen gleicher Art abzuhalten.
-(2) Wird die Einstellung verfügt, so genügt ein Aktenvermerk mit Begründung, es sei denn, daß einer Partei Berufung gegen die Einstellung zusteht oder die Erlassung eines Bescheides aus anderen Gründen notwendig ist. Die Einstellung ist, soweit sie nicht bescheidmäßig erfolgt, dem Beschuldigten mitzuteilen, wenn er nach dem Inhalt der Akten von dem gegen ihn gerichteten Verdacht wußte.
+(2) Wird die Einstellung verfügt, so genügt ein Aktenvermerk mit Begründung, es sei denn, daß einer Partei gegen die Einstellung Beschwerde beim Verwaltungsgericht zusteht oder die Erlassung eines Bescheides aus anderen Gründen notwendig ist. Die Einstellung ist, soweit sie nicht bescheidmäßig erfolgt, dem Beschuldigten mitzuteilen, wenn er nach dem Inhalt der Akten von dem gegen ihn gerichteten Verdacht wußte.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40147727","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -475,7 +475,7 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40147735","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-**6. Abschnitt: Sonstige Abänderung von Bescheiden**
+**5. Abschnitt: Sonstige Abänderung von Bescheiden**
 **Wiederaufnahme des Verfahrens zum Nachteil des Beschuldigten**
 § 52. Die Wiederaufnahme eines durch Einstellung abgeschlossenen Strafverfahrens ist nur innerhalb der in § 31 Abs. 1 bezeichneten Frist zulässig.
 
@@ -634,10 +634,10 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 <!-- {"label":"§ 64","id":"NOR40147744","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Kosten des Strafverfahrens**
-§ 64. (1) In jedem Straferkenntnis und in jeder Entscheidung eines unabhängigen Verwaltungssenates, mit der ein Straferkenntnis bestätigt wird, ist auszusprechen, daß der Bestrafte einen Beitrag zu den Kosten des Strafverfahrens zu leisten hat.
-(2) Dieser Beitrag ist für das Verfahren erster Instanz mit 10% der verhängten Strafe, für das Berufungsverfahren mit weiteren 20% der verhängten Strafe, mindestens jedoch mit 10 Euro zu bemessen; bei Freiheitsstrafen ist zur Berechnung der Kosten ein Tag Freiheitsstrafe gleich 100 Euro anzurechnen. Der Kostenbeitrag fließt der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat.
+§ 64. (1) In jedem Straferkenntnis ist auszusprechen, daß der Bestrafte einen Beitrag zu den Kosten des Strafverfahrens zu leisten hat.
+(2) Dieser Beitrag ist für das Verfahren erster Instanz mit 10% der verhängten Strafe, mindestens jedoch mit 10 Euro zu bemessen; bei Freiheitsstrafen ist zur Berechnung der Kosten ein Tag Freiheitsstrafe gleich 100 Euro anzurechnen. Der Kostenbeitrag fließt der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat.
 (3) Sind im Zuge des Verwaltungsstrafverfahrens Barauslagen erwachsen (§ 76 AVG), so ist dem Bestraften der Ersatz dieser Auslagen aufzuerlegen, sofern sie nicht durch Verschulden einer anderen Person verursacht sind; der hienach zu ersetzende Betrag ist, wenn tunlich, im Erkenntnis (der Strafverfügung), sonst durch besonderen Bescheid ziffernmäßig festzusetzen. Dies gilt nicht für Gebühren, die dem Dolmetscher zustehen, der dem Beschuldigten beigestellt wurde.
-(3a) Einem nach § 51a beigegebenen Verfahrenshilfeverteidiger sind die Kosten eines Dolmetschers, soweit dessen Beiziehung zu den Besprechungen zwischen dem Verteidiger und dem Beschuldigten notwendig war, von jenem Rechtsträger, in dessen Vollziehungsbereich der unabhängige Verwaltungssenat in der Angelegenheit gehandelt hat, in der Höhe der für Dolmetscher geltenden Bestimmungen des Gebührenanspruchsgesetzes – GebAG, BGBl. Nr. 136/1975, zu vergüten. Die Gebühr ist beim unabhängigen Verwaltungssenat, der über den Antrag auf Beigebung eines Verteidigers entschieden hat, geltend zu machen. Der unabhängige Verwaltungssenat hat über den Antrag durch Einzelmitglied zu entscheiden.
+(Anm.: Abs. 3a aufgehoben durch BGBl. I Nr. 33/2013)
 (4) Von der Eintreibung der Kostenbeiträge (Abs. 1 und § 54d) und der Barauslagen ist abzusehen, wenn mit Grund angenommen werden darf, daß sie erfolglos wäre.
 (5) Die §§ 14 und 54b Abs. 1 und 1a sind sinngemäß anzuwenden.
 (6) Wird einem Antrag des Bestraften auf Wiederaufnahme des Strafverfahrens nicht stattgegeben, so gelten hinsichtlich der Verpflichtung zur Tragung der Verfahrenskosten sinngemäß die vorhergehenden Bestimmungen.

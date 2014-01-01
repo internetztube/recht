@@ -1023,11 +1023,8 @@ S. 415/1944.
 (1z) § 27 und § 33 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- a) (Anm.: aufgehoben durch BGBl. I Nr. 35/2012);
-- b) (Anm.: aufgehoben durch BGBl. I Nr. 35/2012);
-- c) hinsichtlich § 26 Abs. 7 und § 27 Abs. 4 der Bundesminister für Finanzen;
-- d) Hinsichtlich des Abschnittes 6a der Bundesminister für Arbeit, Soziales und Konsumentenschutz;
-- e) hinsichtlich des § 15f der Bundesminister für Justiz;
-- f) hinsichtlich des § 15e Abs. 2 die Bundesregierung;
-- g) im Übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
+- 1. hinsichtlich § 26 Abs. 7 und § 27 Abs. 3 der Bundesminister für Finanzen;
+- 2. hinsichtlich des § 15f der Bundesminister für Justiz;
+- 3. hinsichtlich des § 15e Abs. 2 die Bundesregierung;
+- 4. im Übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 (4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.

@@ -211,7 +211,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 
 § 17. (1) Jedem Schriftsatz sind so viele Ausfertigungen des Schriftsatzes und jeder Beilage anzuschließen, dass jeder nach dem Gesetz zur Verhandlung zu ladenden Partei (Behörde) ein Exemplar zugestellt werden kann. Für Schriftsätze, die elektronisch eingebracht werden, genügt eine einfache Einbringung. Soweit mehrere Ausfertigungen benötigt werden, hat der Verfassungsgerichtshof die entsprechenden Ausdrucke herzustellen.
 (2) Klagen nach § 37, Anträge nach den §§ 46, 48, 50, 57, 62 und 66 sowie Beschwerden sind, wenn sie nicht unter die Bestimmung des § 24 Abs. 2 fallen, durch einen bevollmächtigten Rechtsanwalt abzufassen und einzubringen (Anwaltspflicht).
-(3) Anträge eines Drittels der Mitglieder des Nationalrates, des Bundesrates oder eines Landtages gemäß Art. 140 Abs. 1 B-VG müssen nicht durch einen bevollmächtigten Rechtsanwalt eingebracht werden.
+(3) Anträge eines Drittels der Mitglieder des Nationalrates, des Bundesrates oder eines Landtages gemäß Art. 140 Abs. 1 Z 2 und 3 B-VG müssen nicht durch einen bevollmächtigten Rechtsanwalt eingebracht werden.
 (4) Die Schriftsätze können auch Rechtsausführungen enthalten.
 
 ## § 17a
@@ -223,7 +223,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 - 3. Die Gebührenschuld entsteht im Zeitpunkt der Überreichung der Eingabe; die Gebühr wird mit diesem Zeitpunkt fällig. Bei elektronisch eingebrachten Schriftsätzen ist in den Fällen des § 14a Abs. 1 jener Zeitpunkt maßgeblich, der sich aus den für die jeweilige Form der Einbringung maßgeblichen Bestimmungen des GOG bzw. des ZustG ergibt; soweit eine andere Form der Einbringung für zulässig erklärt ist (§ 14a Abs. 2), ist der Zeitpunkt des Einlangens in den elektronischen Verfügungsbereich des Verfassungsgerichtshofes maßgeblich.
 - 4. Die Gebühr ist unter Angabe des Verwendungszwecks durch Überweisung auf ein entsprechendes Konto des Finanzamtes für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten. Die Entrichtung der Gebühr ist durch einen von einer Post-Geschäftsstelle oder einem Kreditinstitut bestätigten Zahlungsbeleg in Urschrift nachzuweisen. Dieser Beleg ist der Eingabe anzuschließen. Die Einlaufstelle hat den Beleg dem Beschwerdeführer (Antragsteller) auf Verlangen zurückzustellen, zuvor darauf einen deutlichen Sichtvermerk anzubringen und auf der im Akt verbleibenden Ausfertigung der Eingabe zu bestätigen, dass die Gebührenentrichtung durch Vorlage des Zahlungsbeleges nachgewiesen wurde. Für jede Eingabe ist die Vorlage eines gesonderten Beleges erforderlich. Rechtsanwälte können die Entrichtung der Gebühr auch durch einen schriftlichen Beleg des spätestens zugleich mit der Eingabe weiterzuleitenden Überweisungsauftrages nachweisen, wenn sie darauf mit Datum und Unterschrift bestätigen, dass der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
 - 5. Wird der Antrag im Weg des elektronischen Rechtsverkehrs (§ 14a Abs. 1 Z 1) eingebracht, so hat der Gebührenentrichter das Konto, von dem die Eingabengebühr einzuziehen ist, oder einen Anschriftcode, unter dem ein Konto zur Einziehung der Eingabengebühr gespeichert ist, anzugeben. Gibt der Gebührenentrichter sowohl einen Anschriftcode, unter dem ein Konto zur Einziehung der Eingabengebühr gespeichert ist, als auch ein Konto zur Einziehung der Eingabengebühr an, so ist die Eingabengebühr von diesem Konto einzuziehen. Die Abbuchung und die Einziehung der Eingabengebühr sind im Weg der automationsunterstützten Datenverarbeitung durchzuführen.
-- 6. Für die Erhebung der Gebühr (Z 4 und 5) ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in erster Instanz zuständig.
+- 6. Für die Erhebung der Gebühr (Z 4 und 5) ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zuständig.
 - 7. Im Übrigen sind auf die Gebühr die Bestimmungen des Gebührengesetzes 1957, BGBl. Nr. 267/1957, über Eingaben mit Ausnahme der §§ 11 Z 1 und 14 anzuwenden.
 
 ## § 18
@@ -237,7 +237,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 § 19. (1) Die Erkenntnisse des Verfassungsgerichtshofes werden mit Ausnahme der Erkenntnisse nach § 10, § 36d, § 92 und § 93 in Verbindung mit § 92 nach einer öffentlichen mündlichen Verhandlung geschöpft, zu der der Antragsteller, die Gegenpartei und die etwa sonst Beteiligten zu laden sind.
 (2) Die Erkenntnisse werden im Namen der Republik verkündet und ausgefertigt.
 (3) Ohne weiteres Verfahren und ohne vorangegangene Verhandlung können in nichtöffentlicher Sitzung auf Antrag des Referenten beschlossen werden:
-- 1. die Ablehnung der Behandlung einer Beschwerde nach Art. 144 Abs. 2 und Art. 144a Abs. 2 B-VG;
+- 1. die Ablehnung der Behandlung einer Beschwerde gemäß Art. 144 Abs. 2 B-VG;
 - 2. die Zurückweisung eines Antrages wegen
   - a) offenbarer Nichtzuständigkeit des Verfassungsgerichtshofes,
   - b) Versäumung einer gesetzlichen Frist,
@@ -260,8 +260,8 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40147884","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 20. (1) Erledigungen bloß prozessleitender Natur im Vorverfahren sowie Verfügungen, die lediglich zur Vorbereitung der Verhandlung dienen, werden vom Referenten ohne Einholung eines Gerichtsbeschlusses getroffen.
-(2) Insbesondere kann der Referent zur Vorbereitung der Verhandlung die Vernehmung von Beteiligten, Zeugen, Sachverständigen und Auskunftspersonen, die Vornahme eines Augenscheines, die Herbeischaffung von Urkunden oder Amtsakten verfügen sowie Auskünfte von Behörden einholen. Die Behörde hat die Akten vorzulegen. Hat die Behörde die Akten nicht vorgelegt, eine Äußerung (Gegenschrift) nicht erstattet oder eine Äußerung (Gegenschrift) zwar erstattet, die Akten des Verwaltungsverfahrens aber nicht vorgelegt, so kann der Verfassungsgerichtshof, wenn er die Behörde auf diese Säumnisfolge vorher ausdrücklich hingewiesen hat, auf Grund der Behauptungen des Antragstellers (Beschwerdeführers) erkennen.
+§ 20. (1) Verfahrensleitende Anordnungen im Vorverfahren und verfahrensleitende Anordnungen, die nur zur Vorbereitung der Entscheidung dienen, trifft der Referent ohne Gerichtsbeschluss.
+(2) Insbesondere kann der Referent zur Vorbereitung der Verhandlung die Vernehmung von Beteiligten, Zeugen, Sachverständigen und Auskunftspersonen, die Vornahme eines Augenscheines, die Herbeischaffung von Urkunden oder Amtsakten anordnen sowie Auskünfte von Behörden einholen. Die Behörde hat die Akten vorzulegen. Hat die Behörde die Akten nicht vorgelegt, eine Äußerung (Gegenschrift) nicht erstattet oder eine Äußerung (Gegenschrift) zwar erstattet, die Akten des Verwaltungsverfahrens aber nicht vorgelegt, so kann der Verfassungsgerichtshof, wenn er die Behörde auf diese Säumnisfolge vorher ausdrücklich hingewiesen hat, auf Grund der Behauptungen des Antragstellers (Beschwerdeführers) erkennen.
 (3) Die Behörden können bei Vorlage von Akten an den Verfassungsgerichtshof bekanntgeben, ob und welche Akten oder Aktenteile im öffentlichen Interesse von der sonst den Beteiligten zustehenden Einsicht auszuschließen sind. Erachtet der Referent, dass die von der Behörde mitgeteilte Ausschließung von Akten oder Aktenteilen zu weit geht, so hat er die Behörde über seine Bedenken einzuvernehmen und kann allenfalls einen in nichtöffentlicher Sitzung zu fassenden Beschluss des Gerichtshofes darüber einholen.
 (4) Der Referent kann die vorbereitenden Erhebungen selbst durchführen oder darum die zuständige Behörde ersuchen.
 (5) Ersuchschreiben an Behörden gehen vom Präsidenten aus.
@@ -315,7 +315,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 § 28. (1) Über Personen, die die Amtshandlung des Verfassungsgerichtshofes stören oder durch ungeziemendes Benehmen den Anstand verletzen, kann der Vorsitzende, wenn Ermahnung erfolglos geblieben ist, eine Ordnungsstrafe bis zur Höhe von 109 Euro und, falls diese uneinbringlich ist, Haft bis zu drei Tagen verhängen. Bei erschwerenden Umständen ist die selbstständige oder gleichzeitige Verhängung einer Haftstrafe bis zur angegebenen Dauer zulässig. Die gleichen Ordnungsstrafen kann der Verfassungsgerichtshof über Personen verhängen, die sich in Schriftsätzen einer beleidigenden Schreibweise bedienen. Die Verhängung einer Ordnungsstrafe schließt die strafgerichtliche Verfolgung wegen derselben Handlung nicht aus.
 (2) Gegen Personen, die die Tätigkeit des Verfassungsgerichtshofes offenbar mutwillig in Anspruch nehmen oder in der Absicht einer Verschleppung der Angelegenheit unrichtige Angaben machen, kann der Verfassungsgerichtshof eine Mutwillensstrafe bis 109 Euro und im Fall der Uneinbringlichkeit Haft bis zu drei Tagen verhängen.
 (3) Die Ordnungs- und Mutwillensstrafen fließen dem Bund zu.
-(4) Die Exekution der Beschlüsse des Vorsitzenden nach Abs. 1 oder des Verfassungsgerichtshofes nach Abs. 1 oder 2 wird von den ordentlichen Gerichten durchgeführt. Der Beschluss bildet den Exekutionstitel.
+(4) Zur Exekution der Beschlüsse des Vorsitzenden gemäß Abs. 1 oder des Verfassungsgerichtshofes gemäß Abs. 1 oder 2 sind die ordentlichen Gerichte berufen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12004583","since":"1953-07-05"} -->
@@ -546,10 +546,9 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 <!-- {"label":"§ 57","id":"NOR40157768","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
 
 **E. Bei Prüfung der Gesetzmäßigkeit von Verordnungen (Art. 139 B-VG)**
-§ 57. (1) Der Antrag, eine Verordnung als gesetzwidrig aufzuheben, muss begehren, dass entweder die Verordnung ihrem ganzen Inhalt nach oder dass bestimmte Stellen der Verordnung als gesetzwidrig aufgehoben werden. Der Antrag hat die gegen die Gesetzmäßigkeit der Verordnung sprechenden Bedenken im Einzelnen darzulegen. Wird ein solcher Antrag von einer Person gestellt, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet, so ist auch darzutun, inwieweit die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für sie wirksam geworden ist.
-(2) Von einem Gericht (einem unabhängigen Verwaltungssenat, dem Bundesvergabeamt) kann der Antrag auf Aufhebung einer Verordnung oder von bestimmten Stellen einer solchen nur dann gestellt werden, wenn die Verordnung vom Gericht (unabhängigen Verwaltungssenat, Bundesvergabeamt) in der anhängigen Rechtssache unmittelbar anzuwenden oder wenn die Gesetzmäßigkeit der Verordnung eine Vorfrage für die Entscheidung der beim Gericht (unabhängigen Verwaltungssenat, Bundesvergabeamt) anhängigen Rechtssache ist.
-(3) Hat ein Gericht (ein unabhängiger Verwaltungssenat, das Bundesvergabeamt) einen Antrag auf Aufhebung einer Verordnung oder von bestimmten Stellen einer solchen gestellt, so dürfen in dieser Sache bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Entscheidungen und Verfügungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
-(4) Hat das Gericht (der unabhängige Verwaltungssenat, das Bundesvergabeamt) die Verordnung, deren Prüfung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
+§ 57. (1) Der Antrag, eine Verordnung als gesetzwidrig aufzuheben, muss begehren, dass entweder die Verordnung ihrem ganzen Inhalt nach oder dass bestimmte Stellen der Verordnung als gesetzwidrig aufgehoben werden. Der Antrag hat die gegen die Gesetzmäßigkeit der Verordnung sprechenden Bedenken im Einzelnen darzulegen. Wird ein solcher Antrag von einer Person gestellt, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet (Art. 139 Abs. 1 Z 3 B-VG), so ist auch darzutun, inwieweit die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für sie wirksam geworden ist.
+(2) Hat ein Gericht (Art. 139 Abs. 1 Z 1 B-VG) einen Antrag auf Aufhebung einer Verordnung oder von bestimmten Stellen einer solchen gestellt, so dürfen in dem bei ihm anhängigen Verfahren bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(3) Hat das Gericht (Art. 139 Abs. 1 Z 1 B-VG) die Verordnung, deren Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40147846","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -566,12 +565,14 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40147888","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 61. Diese Bestimmungen finden sinngemäß Anwendung, wenn der Verfassungsgerichtshof über die Gesetzwidrigkeit einer Verordnung von Amts wegen (Art. 139 Abs. 1 B-VG) zu erkennen hat.
+§ 61. Die vorstehenden Bestimmungen dieses Abschnittes sind sinngemäß anzuwenden:
+- 1. auf Anträge eines Gerichtes (Art. 139 Abs. 1 Z 1 B-VG), die die Entscheidung begehren, dass die angefochtene Verordnung oder bestimmte Stellen einer solchen gesetzwidrig waren (Art. 89 Abs. 3 B-VG);
+- 2. wenn der Verfassungsgerichtshof über die Gesetzwidrigkeit einer Verordnung oder von bestimmten Stellen einer solchen von Amts wegen zu erkennen hat (Art. 139 Abs. 1 Z 2 B-VG).
 
 ## § 61a
 <!-- {"label":"§ 61a","id":"NOR40147887","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 61a. Wurde das Verordnungsprüfungsverfahren auf Antrag einer Person, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet, eingeleitet, so sind ihr im Fall des Obsiegens die erwachsenen Prozesskosten von dem Rechtsträger zu ersetzen, für den die Behörde bei Erlassung der Verordnung gehandelt hat.
+§ 61a. Wurde das Verordnungsprüfungsverfahren auf Antrag einer Person, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet (Art. 139 Abs. 1 Z 3 B-VG), eingeleitet, so sind ihr im Fall des Obsiegens die erwachsenen Prozesskosten von dem Rechtsträger zu ersetzen, für den die Behörde bei Erlassung der Verordnung gehandelt hat.
 
 ## § 61b
 <!-- {"label":"§ 61b","id":"NOR40147850","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -583,33 +584,35 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 <!-- {"label":"§ 62","id":"NOR40157769","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
 
 **G. Bei Prüfung der Verfassungsmäßigkeit von Gesetzen (Art. 140 B-VG)**
-§ 62. (1) Der Antrag, ein Gesetz als verfassungswidrig aufzuheben, muss begehren, dass entweder das Gesetz seinem ganzen Inhalt nach oder dass bestimmte Stellen des Gesetzes als verfassungswidrig aufgehoben werden. Der Antrag hat die gegen die Verfassungsmäßigkeit des Gesetzes sprechenden Bedenken im Einzelnen darzulegen. Wird ein solcher Antrag von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, so ist auch darzutun, inwieweit das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für sie wirksam geworden ist.
-(2) Anträge gemäß Abs. 1, die von einem Drittel der Mitglieder des Nationalrates, des Bundesrates oder eines Landtages eingebracht werden und nicht die Unterschrift eines bevollmächtigten Rechtsanwaltes tragen, sind von allen Antragstellern zu unterfertigen. Die Antragsteller haben einen oder mehrere Bevollmächtigte namhaft zu machen. Wird ein solcher nicht ausdrücklich namhaft gemacht, so gilt der erstunterzeichnete Antragsteller als Bevollmächtigter.
-(3) Hat ein Gericht (ein unabhängiger Verwaltungssenat, das Bundesvergabeamt) einen Antrag auf Aufhebung eines Gesetzes oder von bestimmten Stellen eines solchen gestellt, so dürfen in dieser Sache bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Entscheidungen und Verfügungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
-(4) Hat das Gericht (der unabhängige Verwaltungssenat, das Bundesvergabeamt) das Gesetz, dessen Prüfung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
+§ 62. (1) Der Antrag, ein Gesetz als verfassungswidrig aufzuheben, muss begehren, dass entweder das Gesetz seinem ganzen Inhalt nach oder dass bestimmte Stellen des Gesetzes als verfassungswidrig aufgehoben werden. Der Antrag hat die gegen die Verfassungsmäßigkeit des Gesetzes sprechenden Bedenken im Einzelnen darzulegen. Wird ein solcher Antrag von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet (Art. 140 Abs. 1 Z 1 lit. c B-VG), so ist auch darzutun, inwieweit das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für sie wirksam geworden ist.
+(2) Anträge gemäß Abs. 1, die von einem Drittel der Mitglieder des Nationalrates, des Bundesrates oder eines Landtages (Art. 140 Abs. 1 Z 2 und 3 B-VG) eingebracht werden und nicht die Unterschrift eines bevollmächtigten Rechtsanwaltes tragen, sind von allen Antragstellern zu unterfertigen. Die Antragsteller haben einen oder mehrere Bevollmächtigte namhaft zu machen. Wird ein solcher nicht ausdrücklich namhaft gemacht, so gilt der erstunterzeichnete Antragsteller als Bevollmächtigter.
+(3) Hat ein Gericht (Art. 140 Abs. 1 Z 1 lit. a B-VG) einen Antrag auf Aufhebung eines Gesetzes oder von bestimmten Stellen eines solchen gestellt, so dürfen in dem bei ihm anhängigen Verfahren bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(4) Hat das Gericht (Art. 140 Abs. 1 Z 1 lit. a B-VG) das Gesetz, dessen Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40147890","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 63. (1) Der Präsident ordnet ohne Verzug die Verhandlung an. Zu dieser sind der Antragsteller und die zur Vertretung des angefochtenen Gesetzes berufene Regierung zu laden. Zur Vertretung eines angefochtenen Bundesgesetzes ist die Bundesregierung, eines angefochtenen Landesgesetzes die Landesregierung berufen. Ist der Antrag von einem Gericht (einem unabhängigen Verwaltungssenat, dem Bundesvergabeamt) gestellt worden, so sind auch die an der Sache beteiligten Parteien zu laden.
+§ 63. (1) Der Präsident ordnet ohne Verzug die Verhandlung an. Zu dieser sind der Antragsteller und die zur Vertretung des angefochtenen Gesetzes berufene Regierung zu laden. Zur Vertretung eines angefochtenen Bundesgesetzes ist die Bundesregierung, eines angefochtenen Landesgesetzes die Landesregierung berufen. Ist der Antrag von einem Gericht (Art. 140 Abs. 1 Z 1 lit. a B-VG) gestellt worden, so sind auch die Parteien des bei ihm anhängigen Verfahrens zu laden.
 (2) Zugleich mit der Anberaumung der Verhandlung wird die berufene Regierung aufgefordert, eine schriftliche Äußerung über den Gegenstand dem Verfassungsgerichtshof so rechtzeitig vorzulegen, dass die Äußerung spätestens eine Woche vor der Verhandlung dem Gerichtshof vorliegt.
-(3) Das Erkenntnis des Verfassungsgerichtshofes ist tunlichst binnen einem Monate nach Einlangen des Antrages zu fällen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 33/2013)
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40147891","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 64. (1) Das Erkenntnis hat auszusprechen, ob der ganze Inhalt des Gesetzes oder bestimmte Stellen als verfassungswidrig aufgehoben werden.
-(2) Lautet das Erkenntnis des Verfassungsgerichtshofes auf Aufhebung, so ist es auch dem Bundeskanzler oder dem zuständigen Landeshauptmann zuzustellen. In der nach Art. 140 Abs. 5 B-VG zu erlassenden Kundmachung muss zum Ausdruck gebracht werden, dass das Gesetz durch das genau zu bezeichnende Erkenntnis des Verfassungsgerichtshofes aufgehoben worden ist.
+§ 64. (1) Das Erkenntnis des Verfassungsgerichtshofes hat auszusprechen, ob der ganze Inhalt des Gesetzes oder bestimmte Stellen desselben als verfassungswidrig aufgehoben werden.
+(2) Das Erkenntnis ist auch dem Bundeskanzler oder dem zuständigen Landeshauptmann zuzustellen. Lautet es auf Aufhebung, so muss in der gemäß Art. 140 Abs. 5 B-VG zu erlassenden Kundmachung zum Ausdruck gebracht werden, dass das Gesetz oder bestimmte Stellen desselben durch das genau zu bezeichnende Erkenntnis des Verfassungsgerichtshofes aufgehoben worden ist bzw. sind.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40147892","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 65. Diese Bestimmungen finden sinngemäß Anwendung, wenn der Verfassungsgerichtshof über die Verfassungsmäßigkeit eines Gesetzes von Amts wegen (Art. 140 Abs. 1 B-VG) zu entscheiden hat.
+§ 65. Die vorstehenden Bestimmungen dieses Abschnittes sind sinngemäß anzuwenden:
+- 1. auf Anträge eines Gerichtes (Art. 140 Abs. 1 Z 1 lit. a B-VG), die die Entscheidung begehren, dass das angefochtene Gesetz oder bestimmte Stellen eines solchen verfassungswidrig waren (Art. 89 Abs. 3 B-VG);
+- 2. wenn der Verfassungsgerichtshof über die Verfassungswidrigkeit eines Gesetzes oder von bestimmten Stellen eines solchen von Amts wegen zu erkennen hat (Art. 140 Abs. 1 Z 1 lit. b B-VG).
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR40148333","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 65a. Wurde das Gesetzesprüfungsverfahren auf Antrag einer Person, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, eingeleitet, so sind ihr im Fall des Obsiegens die erwachsenen Prozesskosten im Fall eines Bundesgesetzes vom Bund, im Fall eines Landesgesetzes vom betreffenden Land zu ersetzen.
+§ 65a. Wurde das Gesetzesprüfungsverfahren auf Antrag einer Person, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet (Art. 140 Abs. 1 Z 1 lit. c B-VG), eingeleitet, so sind ihr im Fall des Obsiegens die erwachsenen Prozesskosten im Fall eines Bundesgesetzes vom Bund, im Fall eines Landesgesetzes vom betreffenden Land zu ersetzen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40153311","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
@@ -624,15 +627,16 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40147893","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-**I. Bei Anfechtung von Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmungen sowie Erklärung des Mandatsverlustes (Art. 141 B-VG)**
-§ 67. (1) Anfechtungen der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern, zum Europäischen Parlament, zu einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung oder zu einem mit der Vollziehung betrauten Organ einer Gemeinde (im Folgenden Gemeindevorstand genannt) können wegen jeder behaupteten Rechtswidrigkeit des Wahlverfahrens erhoben werden. Die Anfechtung hat den begründeten Antrag auf Nichtigerklärung des Wahlverfahrens oder eines bestimmten Teiles desselben zu enthalten.
-(2) Die Anfechtung der Wahl zu einer Landesregierung bedarf eines Antrages von einem Zehntel aller Mitglieder des Landtages, mindestens aber von zwei Mitgliedern, die Anfechtung der Wahl zu einem Gemeindevorstand des Antrages von einem Zehntel der Mitglieder der Gemeindevertretung, mindestens aber von zwei Mitgliedern. Zur Anfechtung der übrigen im Abs. 1 genannten Wahlen sind Wählergruppen (Parteien) berechtigt, die bei einer durch die Wahlordnung vorgeschriebenen Wahlbehörde Wahlvorschläge für die angefochtene Wahl rechtzeitig vorgelegt haben, und zwar durch ihren zustellungsbevollmächtigten Vertreter. Sieht die Wahlordnung keine derartige Anmeldung von Wahlvorschlägen vor, so richtet sich die Berechtigung zur Anfechtung von Wahlen vor dem Verfassungsgerichtshof nach den besonderen Bestimmungen solcher Wahlordnungen. Eine Wahlanfechtung kann auch der Wahlwerber einbringen, der behauptet, dass ihm die Wählbarkeit im Wahlverfahren rechtswidrig aberkannt wurde.
-(3) Wird die Wahlanfechtung auf die Rechtswidrigkeit eines Bescheides gegründet und ist von einem Aufschub der Vollstreckung des Bescheides, gegen den die Wahlanfechtung erhoben wurde, kein erheblicher Nachteil zu besorgen, so kann der Verfassungsgerichtshof auf Antrag aussprechen, dass der Anfechtung aufschiebende Wirkung zukommt. Wenn der Verfassungsgerichtshof nicht versammelt ist, so hat der Präsident auf Antrag des Referenten zu entscheiden.
+**I. Bei Anfechtungen von Wahlen, bei Anträgen auf Mandatsverlust, bei Anfechtungen des Ergebnisses von Volksbegehren, Volksabstimmungen, Volksbefragungen und Europäischen Bürgerinitiativen, bei der Aufnahme von Personen in Wählerevidenzen und der Streichung von Personen aus Wählerevidenzen und bei der Anfechtung von selbstständig anfechtbaren Bescheiden und Entscheidungen der Verwaltungsbehörden in allen diesen Fällen (Art. 141 B-VG)**
+§ 67. (1) Die Wahl des Bundespräsidenten, die Wahlen zu den allgemeinen Vertretungskörpern, zum Europäischen Parlament und zu den satzungsgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen, die Wahlen in die Landesregierung und in die mit der Vollziehung betrauten Organe einer Gemeinde (im Folgenden Gemeindevorstand genannt) und die Ergebnisse von Volksbegehren, Volksabstimmungen, Volksbefragungen und Europäischen Bürgerinitiativen können wegen jeder behaupteten Rechtswidrigkeit des Verfahrens (im Folgenden Wahlverfahren genannt) angefochten werden. Eine solche Anfechtung (im Folgenden Wahlanfechtung genannt) hat den begründeten Antrag auf Nichtigerklärung des Wahlverfahrens oder eines bestimmten Teiles desselben zu enthalten.
+(2) Die Anfechtung der Wahl in die Landesregierung bedarf eines Antrages eines Zehntels der Mitglieder des Landtages, mindestens aber von zwei Mitgliedern, die Anfechtung der Wahl in den Gemeindevorstand des Antrages eines Zehntels der Mitglieder des Gemeinderates, mindestens aber von zwei Mitgliedern. Zur Anfechtung der übrigen im Abs. 1 genannten Wahlen sind Wählergruppen (Parteien) berechtigt, die bei einer durch die Wahlordnung vorgeschriebenen Wahlbehörde Wahlvorschläge für die angefochtene Wahl rechtzeitig vorgelegt haben, und zwar durch ihren zustellungsbevollmächtigten Vertreter. Sieht die Wahlordnung keine derartige Anmeldung von Wahlvorschlägen vor, so richtet sich die Berechtigung zur Anfechtung von Wahlen vor dem Verfassungsgerichtshof nach den besonderen Bestimmungen solcher Wahlordnungen. Eine Wahlanfechtung kann auch der Wahlwerber einbringen, der behauptet, dass ihm die Wählbarkeit im Wahlverfahren rechtswidrig aberkannt wurde.
+(3) Der Verfassungsgerichtshof hat einer auf die Rechtswidrigkeit eines Bescheides gegründeten Wahlanfechtung auf Antrag der anfechtenden Partei in sinngemäßer Anwendung des § 85 Abs. 2 erster Satz die aufschiebende Wirkung zuzuerkennen. § 85 Abs. 2 zweiter Satz, Abs. 3 und Abs. 4 ist sinngemäß anzuwenden.
+(4) Auf das Verfahren über die Aufnahme von Personen in Wählerevidenzen und die Streichung von Personen aus Wählerevidenzen sind die Bestimmungen dieses Abschnittes über Wahlanfechtungen, die auf die Rechtswidrigkeit eines Bescheides gegründet werden, sinngemäß anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40147894","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 68. (1) Die Wahlanfechtung muss binnen vier Wochen nach Beendigung des Wahlverfahrens, wenn aber in dem betreffenden Wahlgesetz ein Instanzenzug vorgesehen ist, binnen vier Wochen nach Zustellung des in letzter Instanz ergangenen Bescheides eingebracht sein. Wird darin zum Zweck der Beweisführung auf Urkunden Bezug genommen, so sind der Wahlanfechtung Ausfertigungen, Abschriften oder Kopien dieser Urkunden anzuschließen.
+§ 68. (1) Soweit das in Betracht kommende Gesetz (im Folgenden Wahlordnung genannt) nicht anderes bestimmt, ist die Wahlanfechtung binnen vier Wochen nach Beendigung des Wahlverfahrens oder, wenn sie auf die Rechtswidrigkeit eines Bescheides gegründet wird, binnen vier Wochen nach Zustellung dieses Bescheides einzubringen. In den Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann die Wahlanfechtung erst nach Erschöpfung des Instanzenzuges eingebracht werden. Wird in der Wahlanfechtung zum Zweck der Beweisführung auf Urkunden Bezug genommen, so sind ihr Ausfertigungen, Abschriften oder Kopien dieser Urkunden anzuschließen.
 (2) Der Verfassungsgerichtshof hat eine Ausfertigung der eingebrachten Wahlanfechtung der nach der in Betracht kommenden Wahlordnung höchsten Wahlbehörde mit dem Auftrag zu übermitteln, die Wahlakten binnen einer bestimmten Frist vorzulegen. Dieser Wahlbehörde steht es frei, eine Gegenschrift spätestens bei Vorlage der Wahlakten zu erstatten.
 
 ## § 69
@@ -653,7 +657,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40147895","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 71. (1) Die allgemeinen Vertretungskörper können jederzeit beim Verfassungsgerichtshof den Antrag stellen, ein Mitglied des Vertretungskörpers aus einem gesetzlich vorgesehenen Grund seines Mandates für verlustig zu erklären. Dies gilt entsprechend für die Gemeindevertretungen gegenüber den Mitgliedern des Gemeindevorstandes hinsichtlich dieser Funktion und für die in den Wahlordnungen der gesetzlichen beruflichen Vertretungen hiezu bestimmten Organe gegenüber den satzungsgebenden Organen (Vertretungskörpern) einer gesetzlichen beruflichen Vertretung. Wird ein solcher Beschluss von einem dieser Vertretungskörper gefasst, so hat dessen Vorsitzender, wenn es sich aber um ihn selbst handelt, sein Stellvertreter den Antrag namens des Vertretungskörpers beim Verfassungsgerichtshof einzubringen.
+§ 71. (1) Die allgemeinen Vertretungskörper können jederzeit beim Verfassungsgerichtshof den Antrag stellen, ein Mitglied des Vertretungskörpers aus einem gesetzlich vorgesehenen Grund seines Mandates für verlustig zu erklären. Dies gilt entsprechend für die Gemeinderäte gegenüber den Mitgliedern des Gemeindevorstandes hinsichtlich dieser Funktion und für die in den Wahlordnungen der gesetzlichen beruflichen Vertretungen hiezu bestimmten Organe gegenüber den satzungsgebenden Organen (Vertretungskörpern) einer gesetzlichen beruflichen Vertretung. Wird ein solcher Beschluss von einem dieser Vertretungskörper gefasst, so hat dessen Vorsitzender, wenn es sich aber um ihn selbst handelt, sein Stellvertreter den Antrag namens des Vertretungskörpers beim Verfassungsgerichtshof einzubringen.
 (2) Tritt der Verlust der Wählbarkeit infolge strafgerichtlicher Verurteilung ein, ist der Verfassungsgerichtshof an das rechtskräftige Strafurteil gebunden.
 (3) Auf das Verfahren finden die Bestimmungen über Wahlanfechtungen sinngemäß Anwendung. Zur öffentlichen mündlichen Verhandlung ist auch diejenige Person, die ihres Mandates verlustig erklärt werden soll, zu laden.
 (4) Die Abs. 1 bis 3 sind sinngemäß anzuwenden, wenn der Antrag auf Mandatsverlust gemäß den §§ 9 und 10 des Unvereinbarkeits- und Transparenz-Gesetzes – Unv-Transparenz-G, BGBl. Nr. 330/1983, gestellt wird.
@@ -661,7 +665,7 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 ## § 71a
 <!-- {"label":"§ 71a","id":"NOR40147896","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 71a. (1) Die Anfechtung des Bescheides einer Verwaltungsbehörde, mit dem der Verlust des Mandates in einem allgemeinen Vertretungskörper, der Funktion in einem Gemeindevorstand oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung ausgesprochen wird, kann nur nach Erschöpfung des Instanzenzuges innerhalb einer Frist von sechs Wochen nach Zustellung des in letzter Instanz ergangenen Bescheides erhoben werden.
+§ 71a. (1) Die Anfechtung des Bescheides einer Verwaltungsbehörde, mit dem der Verlust des Mandates in einem allgemeinen Vertretungskörper, der Funktion in einem Gemeindevorstand oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung ausgesprochen wird, ist binnen sechs Wochen nach Zustellung dieses Bescheides einzubringen.
 (2) In dem Verfahren vor dem Verfassungsgerichtshof hat auch der Vertretungskörper (die gesetzliche berufliche Vertretung) Parteistellung.
 (3) Die Anfechtung hat aufschiebende Wirkung.
 (4) Der Verfassungsgerichtshof hat der Anfechtung stattzugeben und den angefochtenen Bescheid aufzuheben, wenn die behauptete Rechtswidrigkeit stattgefunden hat.
@@ -732,30 +736,29 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40147897","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-**K. Bei Beschwerden wegen Verletzung in verfassungsgesetzlich gewährleisteten Rechten oder Verletzung in Rechten wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages (Art. 144 und 144a B-VG)**
-§ 82. (1) Die Beschwerde gemäß Art. 144 Abs. 1 B-VG gegen einen Bescheid kann nur nach Erschöpfung des Instanzenzuges innerhalb einer Frist von sechs Wochen nach Zustellung des in letzter Instanz ergangenen Bescheides erhoben werden.
-(1a) Die Beschwerde kann auch erhoben werden, bevor der Bescheid dem Beschwerdeführer zugestellt oder verkündet worden ist. Für das Verfahren vor dem Verfassungsgerichtshof gilt in diesem Fall der Bescheid als an dem Tag zugestellt, an dem der Beschwerdeführer von seinem Inhalt Kenntnis erlangt hat.
-(2) Die Beschwerde hat zu enthalten:
-- 1. die Bezeichnung des angefochtenen Bescheides;
-- 2. die Bezeichnung der Behörde, die den Bescheid erlassen hat (belangte Behörde);
-- 3. den Sachverhalt;
-- 4. die Angabe, ob der Beschwerdeführer durch den angefochtenen Bescheid in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet, im letzteren Fall auch die Bezeichnung der für rechtswidrig erachteten Rechtsvorschrift;
-- 5. das Begehren;
-- 6. die Angaben, die erforderlich sind, um zu beurteilen, ob die Beschwerde rechtzeitig eingebracht ist.
-(3) Wenn der angefochtene Bescheid dem Beschwerdeführer zugestellt worden ist, ist der Beschwerde eine Ausfertigung, Abschrift oder Kopie des Bescheides anzuschließen.
+**K. Bei Beschwerden wegen Verletzung in verfassungsgesetzlich gewährleisteten Rechten oder Verletzung in Rechten wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages (Art. 144 B-VG)**
+§ 82. (1) Die Frist zur Erhebung einer Beschwerde gegen ein Erkenntnis eines Verwaltungsgerichtes gemäß Art. 144 B-VG (Beschwerdefrist) beträgt sechs Wochen. Sie beginnt, wenn das Erkenntnis dem Beschwerdeführer zugestellt wurde, mit dem Tag der Zustellung, wenn jedoch das Erkenntnis dem Beschwerdeführer nur mündlich verkündet wurde, mit dem Tag der Verkündung.
+(2) Ist das Erkenntnis bereits einer anderen Partei zugestellt oder verkündet worden, kann die Beschwerde bereits ab dem Zeitpunkt erhoben werden, in dem der Beschwerdeführer von dem Erkenntnis Kenntnis erlangt hat.
+(3) Hat die Partei innerhalb der Beschwerdefrist die Bewilligung der Verfahrenshilfe beantragt (§ 64 ZPO), so beginnt für sie die Beschwerdefrist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwaltes an diesen. Der Bescheid ist durch den Verfassungsgerichtshof zuzustellen. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Beschwerdefrist mit der Zustellung des abweisenden Beschlusses an die Partei.
+(4) Die Beschwerde hat zu enthalten:
+- 1. die Bezeichnung des angefochtenen Erkenntnisses und des Verwaltungsgerichtes, das es erlassen hat;
+- 2. den Sachverhalt;
+- 3. die Angabe, ob der Beschwerdeführer durch das angefochtene Erkenntnis in verfassungsgesetzlich gewährleisteten Rechten oder wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet, im letzteren Fall auch die Bezeichnung der für rechtswidrig erachteten Rechtsvorschrift;
+- 4. ein bestimmtes Begehren;
+- 5. die Angaben, die erforderlich sind, um zu beurteilen, ob die Beschwerde rechtzeitig eingebracht ist.
+(5) Der Beschwerde ist eine Ausfertigung, Abschrift oder Kopie des angefochtenen Erkenntnisses anzuschließen, wenn es dem Beschwerdeführer zugestellt worden ist.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40147898","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 83. (1) Eine Ausfertigung der Beschwerde samt Beilagen ist der belangten Behörde mit der Mitteilung zuzustellen, dass es ihr freisteht, innerhalb einer Frist, die mindestens drei Wochen zu betragen hat, eine Gegenschrift zu erstatten.
-(2) Zur Vorbereitung der Verhandlung kann den Parteien auch die Erstattung weiterer Äußerungen und Gegenäußerungen innerhalb zu bestimmender Fristen freigestellt werden.
-(3) Eine Verlängerung der Fristen kann nur aus erheblichen Gründen bewilligt werden; die Zustimmung der Gegenpartei ist hiezu weder erforderlich noch ausreichend.
+§ 83. (1) Eine Ausfertigung der Beschwerde samt Beilagen ist der belangten Behörde des Verfahrens vor dem Verwaltungsgericht, gegen dessen Erkenntnis Beschwerde erhoben wird (Beschwerdegegner), mit der Mitteilung zuzustellen, dass es dem Beschwerdegegner freisteht, innerhalb einer Frist, die mindestens drei Wochen zu betragen hat, eine Gegenschrift zu erstatten.
+(2) Der Verfassungsgerichtshof kann die Parteien auffordern, binnen angemessener Frist weitere schriftliche Äußerungen und Gegenäußerungen zu erstatten. Die Parteien können auch unaufgefordert schriftliche Äußerungen und Gegenäußerungen erstatten.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40147899","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
-§ 84. (1) Nach Einlangen der Gegenschrift und der weiteren etwa verlangten Äußerungen oder nach Ablauf der Fristen und wenn die Behandlung der Beschwerde nicht gemäß § 19 Abs. 3 Z 1 mit Beschluss, der durch eine kurze Angabe der dafür wesentlichen rechtlichen Gesichtspunkte zu begründen und dem Beschwerdeführer und der belangten Behörde zuzustellen ist, abgelehnt wurde, beraumt der Präsident die Verhandlung an.
-(2) Zu dieser Verhandlung sind der Beschwerdeführer, die belangte Behörde und etwa sonst Beteiligte zu laden.
+§ 84. (1) Nach Einlangen der Gegenschrift und allfälliger Äußerungen und Gegenäußerungen oder nach Ablauf der Fristen und wenn die Behandlung der Beschwerde nicht gemäß § 19 Abs. 3 Z 1 mit Beschluss, der durch eine kurze Angabe der dafür wesentlichen rechtlichen Gesichtspunkte zu begründen und den Parteien zuzustellen ist, abgelehnt wurde, beraumt der Präsident die Verhandlung an.
+(2) Zu dieser Verhandlung sind die Parteien zu laden.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40153308","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->

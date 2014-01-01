@@ -13,7 +13,7 @@ language_status: "official"
 # Exekutionsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40148268","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40148270","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Erster Theil.**
 **Execution.**
@@ -35,7 +35,7 @@ Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im G
 - 9. rechtskräftige Beschlüsse und Entscheidungen der Civil- und Strafgerichte, wodurch gegen Parteien oder deren Vertreter Geldstrafen oder Geldbußen verhängt werden;
 - 10. Entscheidungen der Verwaltungsbehörden über privatrechtliche Ansprüche, soweit sie nach den dafür geltenden Vorschriften vollstreckbar sind und die Exekution durch gesetzliche Bestimmungen den ordentlichen Gerichten überwiesen ist;
 - 11. Bescheide der Versicherungsträger (§ 66 ASGG), mit denen Leistungen zuerkannt oder zurückgefordert werden;
-- 12. Bescheide der Verwaltungsbehörden sowie Erkenntnisse und Beschlüsse des Verwaltungsgerichtshofes und des Verfassungsgerichtshofes, soweit sie nach den dafür geltenden Vorschriften vollstreckbar sind und die Exekution durch gesetzliche Bestimmungen den ordentlichen Gerichten überwiesen ist;
+- 12. Bescheide der Verwaltungsbehörden sowie Erkenntnisse und Beschlüsse der Verwaltungsgerichte, des Verwaltungsgerichtshofes und des Verfassungsgerichtshofes, soweit sie nach den dafür geltenden Vorschriften vollstreckbar sind und die Exekution durch gesetzliche Bestimmungen den ordentlichen Gerichten überwiesen ist;
 - 13. die über direkte Steuern, Gebühren und Sozialversicherungsbeiträge sowie über Landes-, Bezirks- und Gemeindezuschläge ausgefertigten, nach den darüber bestehenden Vorschriften vollstreckbaren Zahlungsaufträge und Rückstandsausweise;
 - 14. Entscheidungen der in Z 10 und 12 genannten Verwaltungsbehörden und Gerichte, mit denen Geldstrafen, Geldbußen oder der Ersatz der Kosten eines Verfahrens auferlegt wird, soweit sie nach den dafür geltenden Vorschriften vollstreckbar sind und die Exekution durch gesetzliche Bestimmungen den ordentlichen Gerichten überwiesen ist;
 - 15. Vergleiche, welche vor einem Gemeindevermittlungsamte, vor Polizeibehörden oder vor anderen zur Aufnahme von Vergleichen berufenen öffentlichen Organen abgeschlossen wurden, falls denselben durch die bestehenden Vorschriften die Wirkung eines gerichtlichen Vergleiches beigelegt ist;

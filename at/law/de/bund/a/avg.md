@@ -489,15 +489,15 @@ language_status: "official"
 
 **Gebühren der nichtamtlichen Sachverständigen**
 § 53a. (1) Nichtamtliche Sachverständige haben für ihre Tätigkeit im Verfahren Anspruch auf Gebühren, die durch Verordnung der Bundesregierung in Pauschalbeträgen (nach Tarifen) festzusetzen sind. Soweit keine solchen Pauschalbeträge (Tarife) festgesetzt sind, sind auf den Umfang der Gebühr die §§ 24 bis 37, 43 bis 49 und 51 des Gebührenanspruchsgesetzes – GebAG, BGBl. Nr. 136/1975, sinngemäß anzuwenden. Die Gebühr ist gemäß § 38 des Gebührenanspruchsgesetzes 1975 bei der Behörde geltend zu machen, die den Sachverständigen herangezogen hat.
-(2) Die Gebühr ist von der Behörde, die den Sachverständigen herangezogen hat, zu bestimmen; ein unabhängiger Verwaltungssenat hat durch das zuständige Mitglied zu entscheiden. Vor der Gebührenbestimmung kann der Sachverständige aufgefordert werden, sich über Umstände, die für die Gebührenberechnung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen vorzulegen. Die Gebührenbeträge sind auf volle 10 Cent aufzurunden.
-(3) Gegen den Bescheid, mit dem eine Sachverständigengebühr bestimmt oder über einen Vorschuß entschieden wird, steht dem Sachverständigen das Recht der Berufung an die im Instanzenzug übergeordnete Behörde, wenn aber in der Sache eine Berufung an den unabhängigen Verwaltungssenat vorgesehen ist, an diesen zu.
-(4) Für die Zahlung der Gebühr gilt § 51c.
+(2) Die Gebühr ist von der Behörde, die den Sachverständigen herangezogen hat, mit Bescheid zu bestimmen. Vor der Gebührenbestimmung kann der Sachverständige aufgefordert werden, sich über Umstände, die für die Gebührenberechnung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen vorzulegen. Die Gebührenbeträge sind auf volle 10 Cent aufzurunden.
+(3) Die Gebühr ist dem nichtamtlichen Sachverständigen kostenfrei zu zahlen. Bestimmt die Behörde eine höhere Gebühr, als dem nichtamtlichen Sachverständigen gezahlt wurde, so ist der Mehrbetrag dem nichtamtlichen Sachverständigen kostenfrei nachzuzahlen. Bestimmt die Behörde eine niedrigere Gebühr oder übersteigt der dem nichtamtlichen Sachverständigen gezahlte Vorschuss die von ihr bestimmte Gebühr, so ist der nichtamtliche Sachverständige zur Rückzahlung des zu viel gezahlten Betrages zu verpflichten.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 33/2013)
 
 ## § 53b
 <!-- {"label":"§ 53b","id":"NOR40154652","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Gebühren der nichtamtlichen Dolmetscher**
-§ 53b. Nichtamtliche Dolmetscher haben für ihre Tätigkeit im Verfahren Anspruch auf Gebühren, die durch Verordnung der Bundesregierung in Pauschalbeträgen (nach Tarifen) festzusetzen sind. Soweit keine solchen Pauschalbeträge (Tarife) festgesetzt sind, sind auf den Umfang der Gebühr die §§ 24 bis 34, 36 und 37 Abs. 2 des Gebührenanspruchsgesetzes – GebAG, BGBl. Nr. 136/1975, mit den in § 53 Abs. 1 GebAG genannten Besonderheiten und § 54 GebAG sinngemäß anzuwenden. Unter nichtamtlichen Dolmetschern im Sinne dieses Bundesgesetzes sind auch die nichtamtlichen Übersetzer zu verstehen. § 53a Abs. 1 letzter Satz und Abs. 2 bis 4 ist sinngemäß anzuwenden.
+§ 53b. Nichtamtliche Dolmetscher haben für ihre Tätigkeit im Verfahren Anspruch auf Gebühren, die durch Verordnung der Bundesregierung in Pauschalbeträgen (nach Tarifen) festzusetzen sind. Soweit keine solchen Pauschalbeträge (Tarife) festgesetzt sind, sind auf den Umfang der Gebühr die §§ 24 bis 34, 36 und 37 Abs. 2 des Gebührenanspruchsgesetzes – GebAG, BGBl. Nr. 136/1975, mit den in § 53 Abs. 1 GebAG genannten Besonderheiten und § 54 GebAG sinngemäß anzuwenden. Unter nichtamtlichen Dolmetschern im Sinne dieses Bundesgesetzes sind auch die nichtamtlichen Übersetzer zu verstehen. § 53a Abs. 1 letzter Satz und Abs. 2 und 3 ist sinngemäß anzuwenden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12063044","since":"1991-02-01"} -->
@@ -633,10 +633,11 @@ language_status: "official"
 § 69. (1) Dem Antrag einer Partei auf Wiederaufnahme eines durch Bescheid abgeschlossenen Verfahrens ist stattzugeben, wenn ein Rechtsmittel gegen den Bescheid nicht oder nicht mehr zulässig ist und:
 - 1. der Bescheid durch Fälschung einer Urkunde, falsches Zeugnis oder eine andere gerichtlich strafbare Handlung herbeigeführt oder sonstwie erschlichen worden ist oder
 - 2. neue Tatsachen oder Beweismittel hervorkommen, die im Verfahren ohne Verschulden der Partei nicht geltend gemacht werden konnten und allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens voraussichtlich einen im Hauptinhalt des Spruches anders lautenden Bescheid herbeigeführt hätten, oder
-- 3. der Bescheid gemäß § 38 von Vorfragen abhängig war und nachträglich über eine solche Vorfrage von der zuständigen Verwaltungsbehörde bzw. vom zuständigen Gericht in wesentlichen Punkten anders entschieden wurde.
+- 3. der Bescheid gemäß § 38 von Vorfragen abhängig war und nachträglich über eine solche Vorfrage von der zuständigen Verwaltungsbehörde bzw. vom zuständigen Gericht in wesentlichen Punkten anders entschieden wurde;
+- 4. nachträglich ein Bescheid oder eine gerichtliche Entscheidung bekannt wird, der bzw. die einer Aufhebung oder Abänderung auf Antrag einer Partei nicht unterliegt und die im Verfahren die Einwendung der entschiedenen Sache begründet hätte.
 (2) Der Antrag auf Wiederaufnahme ist binnen zwei Wochen bei der Behörde einzubringen, die den Bescheid in erster Instanz erlassen hat. Die Frist beginnt mit dem Zeitpunkt, in dem der Antragsteller von dem Wiederaufnahmegrund Kenntnis erlangt hat, wenn dies jedoch nach der Verkündung des mündlichen Bescheides und vor Zustellung der schriftlichen Ausfertigung geschehen ist, erst mit diesem Zeitpunkt. Nach Ablauf von drei Jahren nach Erlassung des Bescheides kann der Antrag auf Wiederaufnahme nicht mehr gestellt werden. Die Umstände, aus welchen sich die Einhaltung der gesetzlichen Frist ergibt, sind vom Antragsteller glaubhaft zu machen.
 (3) Unter den Voraussetzungen des Abs. 1 kann die Wiederaufnahme des Verfahrens auch von Amts wegen verfügt werden. Nach Ablauf von drei Jahren nach Erlassung des Bescheides kann die Wiederaufnahme auch von Amts wegen nur mehr aus den Gründen des Abs. 1 Z 1 stattfinden.
-(4) Die Entscheidung über die Wiederaufnahme steht der Behörde zu, die den Bescheid in letzter Instanz erlassen hat, wenn jedoch in der betreffenden Sache ein unabhängiger Verwaltungssenat entschieden hat, diesem.
+(4) Die Entscheidung über die Wiederaufnahme steht der Behörde zu, die den Bescheid in letzter Instanz erlassen hat.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40148231","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->

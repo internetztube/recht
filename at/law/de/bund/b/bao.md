@@ -648,7 +648,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 ## § 93a
 <!-- {"label":"§ 93a","id":"NOR40146295","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
-§ 93a. Die für Bescheide geltenden Bestimmungen (insbesondere die §§ 198 Abs. 2, 200 Abs. 2, 210, 295, 295a, 303) sind, soweit nicht anderes angeordnet ist, sinngemäß auf Erkenntnisse und Beschlüsse der Verwaltungsgerichte sowie auf in der Sache selbst ergangene Entscheidungen des Verwaltungsgerichtshofs anzuwenden.
+§ 93a. Die für Bescheide geltenden Bestimmungen (insbesondere die §§ 198 Abs. 2, 200 Abs. 2, 210, 295, 295a, 303) sind, soweit nicht anderes angeordnet ist, sinngemäß auf Erkenntnisse und Beschlüsse der Verwaltungsgerichte sowie auf in der Sache selbst ergangene Entscheidungen des Verwaltungsgerichtshofs anzuwenden. Maßnahmen gemäß den §§ 200 Abs. 2, 294, 295, 295a und 303 obliegen auch dann der Abgabenbehörde, wenn sie solche Erkenntnisse, Beschlüsse oder Entscheidungen betreffen.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12043867","since":"1962-01-01"} -->
@@ -813,43 +813,43 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 118. (1) Das Finanzamt (Abs. 5) hat auf schriftlichen Antrag (Abs. 4) mit Auskunftsbescheid über die abgabenrechtliche Beurteilung im Zeitpunkt des Antrages noch nicht verwirklichter Sachverhalte (Abs. 2) abzusprechen, wenn daran in Hinblick auf die erheblichen abgabenrechtlichen Auswirkungen ein besonderes Interesse besteht.
 (2) Gegenstand von Auskunftsbescheiden sind Rechtsfragen im Zusammenhang mit Umgründungen, Unternehmensgruppen und Verrechnungspreisen.
 (3) Zur Stellung des Antrages (Abs. 1) befugt sind:
-  - a) Abgabepflichtige (§ 77),
-  - b) Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit für Feststellungen (§§ 185 ff),
-  - c) wenn der dem Antrag zugrunde liegende Sachverhalt durch eine im Zeitpunkt der Antragstellung noch nicht rechtlich existente juristische Person oder Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit verwirklicht werden soll, Personen, die ein eigenes berechtigtes Interesse an der Zusage der abgabenrechtlichen Beurteilung haben.
+- a) Abgabepflichtige (§ 77),
+- b) Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit für Feststellungen (§§ 185 ff),
+- c) wenn der dem Antrag zugrunde liegende Sachverhalt durch eine im Zeitpunkt der Antragstellung noch nicht rechtlich existente juristische Person oder Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit verwirklicht werden soll, Personen, die ein eigenes berechtigtes Interesse an der Zusage der abgabenrechtlichen Beurteilung haben.
 (4) Der Antrag hat zu enthalten:
-  - a) eine umfassende und in sich abgeschlossene Darstellung des zum Zeitpunkt der Antragstellung noch nicht verwirklichten Sachverhaltes;
-  - b) die Darlegung des besonderen Interesses des Antragstellers;
-  - c) die Darlegung des Rechtsproblems;
-  - d) die Formulierung konkreter Rechtsfragen;
-  - e) die Darlegung einer eingehend begründeten Rechtsansicht zu den formulierten Rechtsfragen;
-  - f) die für die Höhe des Verwaltungskostenbeitrages (Abs. 10) maßgebenden Angaben.
+- a) eine umfassende und in sich abgeschlossene Darstellung des zum Zeitpunkt der Antragstellung noch nicht verwirklichten Sachverhaltes;
+- b) die Darlegung des besonderen Interesses des Antragstellers;
+- c) die Darlegung des Rechtsproblems;
+- d) die Formulierung konkreter Rechtsfragen;
+- e) die Darlegung einer eingehend begründeten Rechtsansicht zu den formulierten Rechtsfragen;
+- f) die für die Höhe des Verwaltungskostenbeitrages (Abs. 10) maßgebenden Angaben.
 (5) Die Erlassung von Auskunftsbescheiden und die Erhebung des Verwaltungskostenbeitrages obliegt dem Finanzamt, das für die Erhebung der betreffenden Abgabe oder für die Erlassung des betreffenden Feststellungsbescheides (§§ 185 ff) zuständig ist oder mangels eines solchen Finanzamtes jenem Finanzamt, das bei Verwirklichung des dem Antrag zugrunde gelegten Sachverhaltes voraussichtlich zuständig wäre. Sind mehrere Finanzämter zuständig, so obliegt die Bescheiderlassung jenem dieser Finanzämter, das als erstes Kenntnis vom Antrag erlangt.
 (6) Der Auskunftsbescheid hat zu enthalten:
-  - a) den der abgabenrechtlichen Beurteilung zugrunde gelegten Sachverhalt,
-  - b) die abgabenrechtliche Beurteilung,
-  - c) die der Beurteilung zugrunde gelegten Abgabenvorschriften,
-  - d) die Abgaben oder Feststellungen und die Zeiträume, für die er wirken soll,
-  - e) den Umfang der Berichtspflichten, insbesondere darüber, ob und wann der dem Auskunftsbescheid zugrunde gelegte Sachverhalt verwirklicht wurde bzw. welche Abweichungen von dem dem Auskunftsbescheid zugrunde gelegten Sachverhalt erfolgt sind.
+- a) den der abgabenrechtlichen Beurteilung zugrunde gelegten Sachverhalt,
+- b) die abgabenrechtliche Beurteilung,
+- c) die der Beurteilung zugrunde gelegten Abgabenvorschriften,
+- d) die Abgaben oder Feststellungen und die Zeiträume, für die er wirken soll,
+- e) den Umfang der Berichtspflichten, insbesondere darüber, ob und wann der dem Auskunftsbescheid zugrunde gelegte Sachverhalt verwirklicht wurde bzw. welche Abweichungen von dem dem Auskunftsbescheid zugrunde gelegten Sachverhalt erfolgt sind.
 (7) Es besteht ein Rechtsanspruch darauf, dass die im Auskunftsbescheid vorgenommene abgabenrechtliche Beurteilung der Erhebung der Abgaben zugrunde gelegt wird, wenn der verwirklichte Sachverhalt von jenem, der dem Auskunftsbescheid zugrunde gelegt worden ist, nicht oder nur unwesentlich abweicht. Dieser Anspruch besteht für:
-  - a) Antragsteller gemäß Abs. 3 lit. a und b und ihren Gesamtrechtsnachfolgern,
-  - b) Gesellschafter von Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit und deren Gesamtrechtsnachfolgern betreffend Auskunftsbescheiden, die an die Personenvereinigungen (Personengemeinschaften) ergangen sind,
+- a) Antragsteller gemäß Abs. 3 lit. a und b und ihren Gesamtrechtsnachfolgern,
+- b) Gesellschafter von Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit und deren Gesamtrechtsnachfolgern betreffend Auskunftsbescheiden, die an die Personenvereinigungen (Personengemeinschaften) ergangen sind,
 - c) die juristische Person oder die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, die dies binnen einem Monat ab Beginn ihrer rechtlichen Existenz beantragt, wenn der Antrag von einer Person gemäß Abs. 3 lit. c gestellt wurde.
 (8) Der Rechtsanspruch (Abs. 7) erlischt insoweit, als sich in Folge der Aufhebung oder Änderung der dem Auskunftsbescheid zugrunde gelegten Abgabenvorschriften die abgabenrechtliche Beurteilung ändert. Die abgabenrechtliche Beurteilung (Abs. 6 lit. b) ist nicht bindend, soweit sie sich zum Nachteil der Partei als nicht richtig erweist.
-(9) Der Auskunftsbescheid kann von Amts wegen oder auf Antrag der Partei aufgehoben oder abgeändert werden, wenn sich der Spruch des Bescheides als nicht richtig erweist. Solche Aufhebungen und Abänderungen dürfen jedoch, außer mit Berufungsvorentscheidung (§ 276 Abs. 1), mit Berufungsentscheidung (§ 289 Abs. 2) oder auf Antrag der Partei, nur dann mit rückwirkender Kraft erfolgen,
-  - a) wenn die Voraussetzungen für eine Berichtigung gemäß § 293 vorliegen,
-  - b) wenn die Unrichtigkeit des Auskunftsbescheides offensichtlich ist oder
-  - c) wenn der Auskunftsbescheid durch eine strafbare Tat herbeigeführt worden ist.
+(9) Der Auskunftsbescheid kann von Amts wegen oder auf Antrag der Partei aufgehoben oder abgeändert werden, wenn sich der Spruch des Bescheides als nicht richtig erweist. Solche Aufhebungen und Abänderungen dürfen jedoch, außer mit Beschwerdevorentscheidung (§ 262), mit Beschluss (§ 278), mit Erkenntnis (§ 279) oder auf Antrag der Partei, nur dann mit rückwirkender Kraft erfolgen,
+- a) wenn die Voraussetzungen für eine Berichtigung gemäß § 293 vorliegen,
+- b) wenn die Unrichtigkeit des Auskunftsbescheides offensichtlich ist oder
+- c) wenn der Auskunftsbescheid durch eine strafbare Tat herbeigeführt worden ist.
 (10) Antragsteller haben für die Bearbeitung des Antrages (Abs. 1) einen Verwaltungskostenbeitrag zu entrichten. Der Abgabenanspruch (§ 4) entsteht mit Einlangen des Antrages. Der Beitrag beträgt
-  - a) 1 500 Euro, hievon abweichend jedoch
-  - b) 3 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag von 400 000 Euro überschreiten,
-  - c) 5 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag von 700 000 Euro überschreiten,
-  - d) 10 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag nach § 221 Abs. 1 Z 2 UGB überschreiten,
-  - e) 20 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag nach § 221 Abs. 2 Z 2 UGB überschreiten oder wenn der Antragsteller oder einer von mehreren Antragstellern Teil eines Konzerns iSd UGB ist, für den eine Verpflichtung zur Aufstellung eines Konzernabschlusses gemäß § 244 iVm § 246 UGB besteht.
+- a) 1 500 Euro, hievon abweichend jedoch
+- b) 3 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag von 400 000 Euro überschreiten,
+- c) 5 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag von 700 000 Euro überschreiten,
+- d) 10 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag nach § 221 Abs. 1 Z 2 UGB überschreiten,
+- e) 20 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag nach § 221 Abs. 2 Z 2 UGB überschreiten oder wenn der Antragsteller oder einer von mehreren Antragstellern Teil eines Konzerns iSd UGB ist, für den eine Verpflichtung zur Aufstellung eines Konzernabschlusses gemäß § 244 iVm § 246 UGB besteht.
 Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Für die Höhe des Beitrages ist die Summe ihrer Umsatzerlöse maßgebend.
 (11) Der Verwaltungskostenbeitrag beträgt lediglich 500 Euro, wenn der Antrag
-  - a) zurückgewiesen,
-  - b) gemäß § 85 Abs. 2 als zurückgenommen erklärt oder
-  - c) vor Beginn der Bearbeitung zurückgenommen wird.
+- a) zurückgewiesen,
+- b) gemäß § 85 Abs. 2 als zurückgenommen erklärt oder
+- c) vor Beginn der Bearbeitung zurückgenommen wird.
 
 ## § 118a
 <!-- {"label":"§ 118a","id":"NOR40143749","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
@@ -872,7 +872,7 @@ Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Fü
 **2. Schenkungsmeldung und andere Anzeigepflichten**
 § 120. (1) Die Abgabepflichtigen haben dem Finanzamt alle Umstände anzuzeigen, die hinsichtlich der Einkommensteuer, der Körperschaftsteuer, der Umsatzsteuer oder Abgaben vom Vermögen die persönliche Abgabepflicht begründen, ändern oder beendigen. Sie haben dem Finanzamt auch den Wegfall von Voraussetzungen für die Befreiung von einer solchen Abgabe anzuzeigen.
 (2) Wer einen land- und forstwirtschaftlichen Betrieb, einen gewerblichen Betrieb oder eine sonstige selbständige Erwerbstätigkeit begründet oder aufgibt, hat dies dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt anzuzeigen.
-(3) Weiters ist die Beseitigung einer im vorläufigen Bescheid genannten Ungewissheit (§ 200 Abs. 1) und ein Eintritt eines im Bescheid angeführten, in Betracht kommenden rückwirkenden Ereignisses (§ 295a) der für die Erhebung der betreffenden Abgabe zuständigen Abgabenbehörde erster Instanz anzuzeigen.
+(3) Weiters ist die Beseitigung einer im vorläufigen Bescheid genannten Ungewissheit (§ 200 Abs. 1) und ein Eintritt eines im Bescheid angeführten, in Betracht kommenden rückwirkenden Ereignisses (§ 295a) der für die Erhebung der betreffenden Abgabe zuständigen Abgabenbehörde anzuzeigen.
 
 ## § 120a
 <!-- {"label":"§ 120a","id":"NOR40104654","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -1517,7 +1517,9 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (3) Der Abgabepflichtige kann, auch wiederholt, auf Einkommensteuer oder Körperschaftsteuer Anzahlungen dem Finanzamt bekannt geben. Anzahlungen sowie Mehrbeträge zu bisher bekannt gegebenen Anzahlungen gelten für die Verrechnung nach § 214 am Tag der jeweiligen Bekanntgabe als fällig. Wird eine Anzahlung in gegenüber der bisher bekannt gegebenen Anzahlung verminderter Höhe bekannt gegeben, so wirkt die hieraus entstehende, auf die bisherige Anzahlung zu verrechnende Gutschrift auf den Tag der Bekanntgabe der verminderten Anzahlung zurück. Entrichtete Anzahlungen sind auf die Einkommensteuer- bzw. Körperschaftsteuerschuld höchstens im Ausmaß der Nachforderung zu verrechnen. Soweit keine solche Verrechnung zu erfolgen hat, sind die Anzahlungen gutzuschreiben; die Gutschrift wird mit Bekanntgabe des im Abs. 1 genannten Bescheides wirksam. Mit Ablauf des Zeitraumes des Abs. 2 dritter Satz sind noch nicht verrechnete und nicht bereits gutgeschriebene Anzahlungen gutzuschreiben.
 (4) Die Bemessungsgrundlage für Anspruchszinsen zu Lasten des Abgabepflichtigen (Nachforderungszinsen) wird durch Anzahlungen in ihrer jeweils maßgeblichen Höhe vermindert. Anzahlungen (Abs. 3) mindern die Bemessungsgrundlage für die Anspruchszinsen nur insoweit, als sie entrichtet sind.
 (5) Differenzbeträge zu Gunsten des Abgabepflichtigen sind nur insoweit zu verzinsen (Gutschriftszinsen), als die nach Abs. 1 gegenüberzustellenden Beträge entrichtet sind.
-(6) Auf Antrag des Abgabepflichtigen sind Anspruchszinsen insoweit herabzusetzen bzw. nicht festzusetzen, als der Differenzbetrag (Abs. 1) Folge eines rückwirkenden Ereignisses (§ 295a) ist und die Zinsen die Zeit vor Eintritt des Ereignisses betreffen.
+(6) Auf Antrag des Abgabepflichtigen sind Nachforderungszinsen insoweit herabzusetzen bzw. nicht festzusetzen,
+- a) als der Differenzbetrag (Abs. 1) Folge eines rückwirkenden Ereignisses (§ 295a) ist und die Zinsen die Zeit vor Eintritt des Ereignisses betreffen oder
+- b) als ein Guthaben (§ 215 Abs. 4) auf dem Abgabenkonto bestanden hat.
 
 ## § 205a
 <!-- {"label":"§ 205a","id":"NOR40145070","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->

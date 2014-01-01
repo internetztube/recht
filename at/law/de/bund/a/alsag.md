@@ -381,7 +381,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (19) § 3 Abs. 1a und 2 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (20) § 6 Abs. 1, 4 bis 4b, § 9 Abs. 4, § 11 Abs. 3 und § 12 Abs. 1, 2 und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (21) § 3 Abs. 1a und 3b und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2011 treten mit 1. April 2011 in Kraft.
-(Anm.: Abs. 22 tritt mit 1.1.2014 in Kraft)
+(22) § 10 Abs. 3, § 18 Abs. 2 und 3, § 19 Abs. 3, §§ 25a und 25b samt Überschriften, Artikel VII Abs. 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 treten mit 1. Jänner 2014 in Kraft.
 (23) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2013 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 19
