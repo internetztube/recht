@@ -34,11 +34,11 @@ language_status: "official"
 (3) Wenn es das Verbot, miteinander unvereinbare Datenverwendungen im gleichen Tätigkeitsbereich zu führen, verlangt, sind einzelne Datenanwendungen oder Kategorien von Datenanwendungen in weiterer Untergliederung der in der Anlage zu Abs. 1 genannten Bereiche einem eigenen Tätigkeitsbereich zuzuordnen und somit mit einer eigenen bereichsspezifischen Personenkennzeichnung zu versehen. Die Führung einer Datenanwendung mit eigener bereichsspezifischer Personenkennung kann insbesondere infolge der Sensibilität des Inhalts oder des Zwecks der Datenanwendung erforderlich sein. Die Bezeichnung solcher Tätigkeitsbereiche und ihre Bereichskennung sind gemäß § 2 Abs. 2 ersichtlich zu machen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40054141","since":"2004-07-16"} -->
+<!-- {"label":"§ 4","id":"NOR40153746","since":"2014-01-01","amended_by":"BGBl. II Nr. 213/2013"} -->
 
-**Aufgaben der Datenschutzkommission**
-§ 4. (1) Die Datenschutzkommission hat als Registerbehörde des Datenverarbeitungsregisters dafür zu sorgen, dass in jenen Fällen, die nicht unter § 3 Abs. 3 fallen, die bei der Registrierung verwendete Bezeichnung des Tätigkeitsbereichs und die Bereichskennung den inhaltlichen und formalen Anforderungen des § 3 Abs. 1 und 2 und der Anlage hiezu entspricht.
-(2) Über die Zulässigkeit und allenfalls Erforderlichkeit der Zuordnung einer Datenanwendung zu einer weiteren Untergliederung der in der Anlage angeführten Tätigkeitsbereiche gemäß § 3 Abs. 3 hat die Datenschutzkommission im Verfahren nach den §§ 16 bis 22 DSG 2000 zu entscheiden.
+**Aufgaben der Datenschutzbehörde**
+§ 4. (1) Die Datenschutzbehörde hat als Registerbehörde des Datenverarbeitungsregisters dafür zu sorgen, dass in jenen Fällen, die nicht unter § 3 Abs. 3 fallen, die bei der Registrierung verwendete Bezeichnung des Tätigkeitsbereichs und die Bereichskennung den inhaltlichen und formalen Anforderungen des § 3 Abs. 1 und 2 und der Anlage hiezu entspricht.
+(2) Über die Zulässigkeit und allenfalls Erforderlichkeit der Zuordnung einer Datenanwendung zu einer weiteren Untergliederung der in der Anlage angeführten Tätigkeitsbereiche gemäß § 3 Abs. 3 hat die Datenschutzbehörde im Verfahren nach den §§ 16 bis 22 DSG 2000 zu entscheiden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40054142","since":"2004-07-16"} -->
