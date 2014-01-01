@@ -216,7 +216,7 @@ Anm. 1: siehe dazu § 14 Valorisierungsregel)
 (8) Für den Fall der Überschreitung des in § 4 geregelten Höchstbetrags um bis zu 25 vH ist eine Geldbuße in der Höhe von bis zu 10 vH des Überschreitungsbetrages zu verhängen. Geht die Überschreitung über die Grenze von 25 vH hinaus, so ist die Geldbuße um bis zu 20 vH dieses zweiten Überschreitungsbetrages zu erhöhen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40140610","since":"2012-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40150422","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Unabhängiger Parteien-Transparenz-Senat**
 § 11. (1) (Verfassungsbestimmung) Zur Verhängung von Geldbußen und Geldstrafen nach diesem Bundesgesetz ist der unabhängige Parteien-Transparenz-Senat eingerichtet, der aufgrund der vom Rechnungshof übermittelten Unterlagen zu entscheiden hat. Die Mitglieder und Ersatzmitglieder des Senates sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
@@ -226,7 +226,7 @@ Anm. 1: siehe dazu § 14 Valorisierungsregel)
 - 3. über umfassende Kenntnisse des österreichischen Parteiensystems verfügt und
 - 4. jede Gewähr für Unabhängigkeit bietet und aufgrund seiner bisherigen Tätigkeit im Bereich der Wirtschaft, Wissenschaft oder Bildung von anerkannt hervorragender Befähigung ist.
 (3) Zum Mitglied oder Ersatzmitglied darf nicht bestellt werden:
-- 1. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, ferner Personen, die in einem Dienstverhältnis zu einer politischen Partei stehen oder eine Funktion in einer Bundes- oder Landesorganisation einer politischen Partei bekleiden, Personen die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen bzw. einem solchen zur Dienstleistung zugewiesen sind, parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeitergesetzes sowie Volksanwälte und der Präsident des Rechnungshofes,
+- 1. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, ferner Personen, die in einem Dienstverhältnis zu einer politischen Partei stehen oder eine Funktion in einer Bundes- oder Landesorganisation einer politischen Partei bekleiden, Personen die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen bzw. einem solchen zur Dienstleistung zugewiesen sind, parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes sowie Volksanwälte und der Präsident des Rechnungshofes,
 - 2. Personen, die in einem Dienstverhältnis zu einem Rechtsträger der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien im Sinne des § 1 des Publizistikförderungsgesetzes 1984, BGBl. Nr. 369, stehen,
 - 3. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in § 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, genannten Organs des Bundes oder eines Landes sowie
 - 4. Personen, die eine der in Z 1 bis 3 genannten Tätigkeiten und Funktionen innerhalb des letzten Jahres ausgeübt haben.
@@ -238,7 +238,7 @@ Anm. 1: siehe dazu § 14 Valorisierungsregel)
 gebunden.
 (6) (Verfassungsbestimmung) Der Vorschlag der Bundesregierung bedarf des Einvernehmens mit dem Hauptausschuss des Nationalrates.
 (7) Nach Ablauf der Funktionsperiode führen die bisherigen Mitglieder die Geschäfte bis zur konstituierenden Sitzung der neubestellten Mitglieder fort.
-(8) Der Senat entscheidet bei Anwesenheit aller Mitglieder mit einfacher Mehrheit. Eine Stimmenthaltung ist unzulässig. Auf das Verfahren vor dem Senat sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, und des Verwaltungsvollstreckungsgesetzes 1991, BGBl. Nr. 53, anzuwenden. Entscheidungen über Geldbußen sind auf der Website des Senates und zusammen mit dem Rechenschaftsbericht der betroffenen Partei auch auf deren Website zu veröffentlichen. Die Entscheidungen des Senates unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Gegen Entscheidungen des Senates ist die Anrufung des Verwaltungsgerichtshofes zulässig.
+(8) Der Senat entscheidet bei Anwesenheit aller Mitglieder mit einfacher Mehrheit. Eine Stimmenthaltung ist unzulässig. Entscheidungen über Geldbußen sind auf der Website des Senates und zusammen mit dem Rechenschaftsbericht der betroffenen Partei auch auf deren Website zu veröffentlichen. Die Entscheidungen des Senates unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Bei Beschwerden gegen Entscheidungen des Unabhängigen Parteien-Transparenz-Senates entscheidet das Bundesverwaltungsgericht durch Senat.
 (9) Die Mitglieder haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld, das von der Bundesregierung durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der zu besorgenden Aufgaben festzusetzen ist.
 
 ## § 12
