@@ -223,17 +223,17 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (Anm.: Abs. 11 aufgehoben durch BGBl. Nr. 640/1994)
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR40141394","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR40150803","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Zuständigkeit**
-§ 13. Zuständig ist in Beihilfenangelegenheiten von Schülern
+§ 13. In Beihilfenangelegenheiten von Schülern ist zuständig:
 - 1. an Zentrallehranstalten (§ 3 Abs. 4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Unterricht, Kunst und Kultur;
-- 2. an den nicht unter Z 1 fallenden land- und forstwirtschaftlichen Schulen in erster Instanz der für die Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Kultur;
-- 3. an den Schulen für medizinische Assistenzberufe in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Gesundheit;
-- 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Kultur.
+- 2. an den nicht unter Z 1 fallenden land- und forstwirtschaftlichen Schulen der für die Schule örtlich zuständige Landeshauptmann;
+- 3. an den Schulen für medizinische Assistenzberufe der für diese Schule örtlich zuständige Landeshauptmann;
+- 4. an den übrigen Schulen der für die Schule örtlich zuständige Landesschulrat.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40153552","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40153551","since":"2014-01-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Anträge**
 § 14. (1) Anträge auf Gewährung von Beihilfen können jederzeit eingebracht werden. Die Fahrtkostenbeihilfe gemäß § 11a bedarf keines besonderen Antrages.
@@ -280,7 +280,7 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (10) Den Schülerbeihilfenbehörden sind Verknüpfungen der nach Abs. 6 bis 8 ermittelten Daten gestattet.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40153555","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40153554","since":"2014-01-01","amended_by":"BGBl. I Nr. 154/2013"} -->
 
 **Besondere Verfahrensvorschriften**
 § 16. (1) Die Beihilfen gemäß §§ 9 und 11 sind jeweils für ein Schuljahr, an in Semester gegliederten Sonderformen für ein Halbjahr, zu gewähren. Bei den Schulen für den medizinisch-technischen Fachdienst gilt ein Jahr der Ausbildung als Schuljahr.
