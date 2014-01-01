@@ -39,7 +39,7 @@ versicherten Personen.
 § 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes bestimmt wird, in der jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40060227","since":"2005-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40154107","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Versicherungszeiten**
 § 3. (1) Versicherungszeiten nach diesem Bundesgesetz sind nach dem 31. Dezember 2004 erworbene
@@ -49,7 +49,7 @@ versicherten Personen.
 (2) Als Zeiten einer Pflichtversicherung nach Abs. 1 Z 1 gelten auch Zeiten einer Pflichtversicherung nach § 225 Abs. 1 Z 4 bis 7 ASVG, für die ein Überweisungs- oder Anrechnungsbetrag geleistet wurde, sowie Zeiten einer Anhaltung nach § 506a ASVG.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40137780","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40154108","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **ABSCHNITT 2**
 **Leistungen**
@@ -86,7 +86,7 @@ ASVG.
 (4) Bei einem Pensionsantritt nach dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) erhöht sich der nach Abs. 1 ermittelte Wert um 0,35% für jeden Monat des späteren Pensionsantrittes, höchstens jedoch um 12,6% der Leistung. Abs. 2 letzter Satz ist anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40125155","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40167870","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Invaliditäts-, Berufsunfähigkeits- und Erwerbsunfähigkeitspension, Ausmaß**
 § 6. (1) Wird die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach Vollendung des 60. Lebensjahres in Anspruch genommen, so bestimmt sich das Ausmaß der Leistung nach § 5, wobei abweichend von § 5 Abs. 3 das Höchstausmaß der Verminderung bei einem Pensionsantritt vor dem Regelpensionsalter
@@ -154,7 +154,7 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 - 2. der Gesamtgutschrift des dem betreffenden Kalenderjahr vorangegangenen Kalenderjahres, die mit der Aufwertungszahl (§ 108a ASVG) des dem betreffenden Kalenderjahr nachfolgenden Kalenderjahres zu vervielfachen ist; die Aufwertungszahlen für Kalenderjahre vor dem Jahr 2005 sind in der Anlage 2 zu diesem Bundesgesetz festgelegt. In dem Kalenderjahr, in das der Stichtag fällt, hat keine Aufwertung der Gesamtgutschrift des vorangegangenen Kalenderjahres zu erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40085961","since":"2007-01-01","amended_by":"BGBl. I Nr. 170/2006"} -->
+<!-- {"label":"§ 13","id":"NOR40151003","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Kontomitteilung**
 § 13. (1) Auf Verlangen der versicherten Person hat der zuständige Pensionsversicherungsträger erstmals im Jahr 2008 aus den jeweils für ein Kalenderjahr (vorläufig) kontenmäßig erfassten Daten rechtsunverbindlich Folgendes mitzuteilen:
@@ -164,6 +164,7 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 - 4. die bis zum Ende des betreffenden Kalenderjahres erworbene Gesamtgutschrift.
 (2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass die Kontomitteilung auch automationsunterstützt eingesehen werden kann.
 (3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und die versicherte Person darüber zu informieren.
+(4) Die Abs. 1 bis 3 sind nicht auf die Kontoerstgutschrift nach § 15 anzuwenden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40060238","since":"2005-01-01"} -->
@@ -174,52 +175,63 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (3) Die Übertragung der Teilgutschrift ist längstens bis zur Vollendung des 7. Lebensjahres des Kindes bei jenem Pensionsversicherungsträger zu beantragen, dem die antragstellende Person leistungszugehörig ist. Dem Antrag muss eine Vereinbarung der Eltern (Stiefeltern, Wahleltern, Pflegeeltern) über die Übertragung zugrunde liegen. Ein Widerruf der Übertragung ist unzulässig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40125156","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40151004","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **ABSCHNITT 4**
-**Parallelrechnung**
-§ 15. (1) Für Personen, die nach dem 31. Dezember 1954 geboren sind und bis zum Ablauf des 31. Dezember 2004 mindestens einen Versicherungsmonat nach dem ASVG, GSVG, FSVG oder BSVG erworben haben, wird die monatliche Pensionsleistung – ausgenommen ein besonderer Steigerungsbetrag nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG - wie folgt berechnet:
-- 1. Zum Stichtag (§ 223 Abs. 2 ASVG) sind zu ermitteln:
-  - a) sowohl eine Pension nach diesem Bundesgesetz (APG-Pension) als auch eine Pension nach dem ASVG, GSVG, FSVG und BSVG (Altpension) und
-  - b) sowohl die Versicherungszeiten ab 1. Jänner 2005 nach diesem Bundesgesetz (APG-Versicherungsmonate) als auch die Versicherungszeiten bis zum 31. Dezember 2004 nach ASVG, GSVG, FSVG und BSVG (Altversicherungsmonate) als auch deren Summe (Gesamtversicherungsmonate).
-- 2. Sodann sind zwei Teilpensionen zu ermitteln:
-  - a) Teilpension 1 ergibt sich aus der Vervielfachung der APG-Pension mit der Anzahl der APG-Versicherungsmonate, geteilt durch die Gesamtversicherungsmonate;
-  - b) Teilpension 2 ergibt sich aus der Vervielfachung der Altpension mit der Anzahl der Altversicherungsmonate, geteilt durch die Gesamtversicherungsmonate.
-- 3. Die Summe aus den Teilpensionen 1 und 2 ergibt die monatliche Pensionsleistung.
-(2) Bei der Berechnung der APG-Pension
-- 1. werden Ersatzzeiten nach § 227 Abs. 1 Z 3, 5 bis 8 und 10 ASVG (§ 116 Abs. 1 Z 1, 3 und 6 GSVG, § 107 Abs. 1 Z 1, 3 und 5 BSVG) sowie nach § 227a ASVG (§ 116a GSVG, § 107a BSVG) wie die entsprechenden Versicherungszeiten auf Grund einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. a bis g ASVG (§ 3 Abs. 3 GSVG, § 4a BSVG) behandelt, und zwar wie folgt:
-  - a) die Beitragsgrundlage richtet sich grundsätzlich nach § 44 Abs. 1 Z 12 bis 18 ASVG (§ 26a GSVG, § 23a BSVG);
-  - b) an die Stelle des - als Beitragsgrundlage für Präsenz- und Ausbildungsdienst Leistende, Zivil- und Auslandsdienstleistende sowie Erziehende heranzuziehenden - Betrages von 1 350 € tritt je nach zeitlicher Lagerung der Ersatzzeit der in der Anlage 2 zu diesem Bundesgesetz festgelegte Betrag;
-  - c) als Beitragsgrundlage für Ersatzzeiten nach § 227 Abs. 1 Z 3 und 6 ASVG gilt die um ein Sechstel ihres Betrages erhöhte Tagesbeitragsgrundlage (§ 242 Abs. 2 Z 1 ASVG) des Beitragsjahres, in das der Beginn des Bezuges fällt; kann für dieses Jahr keine Tagesbeitragsgrundlage festgestellt werden, so ist die Tagesbeitragsgrundlage des vorangegangenen Jahres maßgebend; handelt es sich jedoch um den Krankengeldbezug einer in § 227 Abs. 1 Z 5 ASVG genannten Person, so gilt - entsprechend der jeweiligen Leistung - lit. d sublit. aa bis sublit. dd;
-  - d) als Beitragsgrundlage nach § 227 Abs. 1 Z 5 ASVG gelten
-    - aa) bei Bezug von Arbeitslosengeld oder Überbrückungshilfe oder Übergangsgeld oder Weiterbildungsgeld nach § 26a AlVG für Zeiträume vor dem Jahr 2005 70% der um ein Sechstel ihres Betrages erhöhten Tagesbeitragsgrundlage (§ 242 Abs. 2 Z 1 ASVG) des letzten vor dem Bezug liegenden Beitragsjahres; kann diese Beitragsgrundlage nicht ermittelt werden, so ist der in der Anlage 6 zu diesem Bundesgesetz dem jeweiligen Alter der versicherten Person zugeordnete Betrag, der entsprechend auf- oder abzuwerten ist, als Beitragsgrundlage heranzuziehen;
-    - bb) bei Bezug von Notstandshilfe oder erweiterter Überbrückungshilfe für Zeiträume vor dem Jahr 1996 100% des Wertes nach lit. aa;
-    - cc) bei Bezug von Notstandshilfe oder erweiterter Überbrückungshilfe für den Zeitraum von 1996 bis 2004 92% des Wertes nach lit. aa;
-    - dd) bei Bezug einer Beihilfe zur Deckung des Lebensunterhaltes für Zeiträume vor dem Jahr 2005 100% des Wertes nach lit. aa;
-- 2. werden Ersatzzeiten nach § 227 Abs. 1 Z 9 ASVG wie Zeiten der Pflichtversicherung behandelt, wobei als Beitragsgrundlage die tatsächliche Beitragsgrundlage gilt;
-- 3. werden die Beitragsgrundlagen für die nach § 229b ASVG (§ 116c GSVG, § 107c BSVG) als Beitragszeiten der freiwilligen Versicherung geltenden Ersatzzeiten nach § 227 Abs. 1 Z 1 ASVG (§ 116 Abs. 7 GSVG, § 107 Abs. 7 BSVG) der Teilgutschrift jenes Kalenderjahres zugerechnet, für das die Beiträge nach § 227 Abs. 3 und 4 ASVG (§ 116 Abs. 9 und 10 GSVG, § 107 Abs. 9 und 10 BSVG) entrichtet wurden; die Bewertung dieser Beitragsgrundlagen ergibt sich aus der Anlage 2 zu diesem Bundesgesetz, wobei die dem jeweiligen Jahr zugeordneten Beträge für Studien- und Schulzeiten zusammenzurechnen sind, wenn die Beitragsentrichtung nach Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 111/2010 beantragt wird;
-- 4. wird die Beitragsgrundlage für Zeiten der Pflichtversicherung auf Grund des Bezuges von Teilentgelt aus der um ein Sechstel ihres Betrages erhöhten Tagesbeitragsgrundlage (§ 242 Abs. 2 Z 1 ASVG) des Beitragsjahres, in das der Beginn des Bezuges fällt, gebildet; kann für dieses Jahr keine Tagesbeitragsgrundlage festgestellt werden, so ist die Tagesbeitragsgrundlage des vorangegangenen Jahres maßgebend;
-- 5. wird die Beitragsgrundlage für Beitragszeiten der Pflichtversicherung vor dem 1. Jänner 1972 aus der tatsächlichen Beitragsgrundlage gebildet; kann diese nicht ermittelt werden, so gilt der in der Anlage 3 zu diesem Bundesgesetz festgelegte Betrag, der entsprechend abzuwerten ist, als Beitragsgrundlage;
-- 6. werden die Beitragsgrundlagen für Zeiten nach § 107 Abs. 1 Z 1 in Verbindung mit Abs. 4 und 5 BSVG aus den abgewerteten Beitragsgrundlagen für die ersten drei nach dem Jahr 1972 liegenden Jahre gebildet;
-- 7. werden die Beitragsgrundlagen für Zeiten nach § 116 Abs. 1 Z 1 GSVG aus den im Einkommensteuerbescheid ausgewiesenen Einkünften gebildet; kann dies nicht geschehen, so ist Z 6 sinngemäß anzuwenden; die Beitragsgrundlage darf die jeweilige Mindestbeitragsgrundlage nicht unterschreiten und die jeweilige Höchstbeitragsgrundlage nicht überschreiten;
-- 8. werden die Beitragsgrundlagen für Zeiten nach § 239 GSVG und nach § 20 FSVG aus den für das Jahr 1979 geltenden Beitragsgrundlagen, die entsprechend abzuwerten sind, gebildet;
-- 9. werden die Beitragsgrundlagen für Zeiten nach Art. VII der 32. Novelle zum ASVG, BGBl. Nr. 704/1976, und für Zeiten nach Art. VII der 33. Novelle zum ASVG, BGBl. Nr. 684/1978, aus den für das Jahr 1977 geltenden Beitragsgrundlagen, die entsprechend ab- oder aufzuwerten sind, gebildet (Anlage 4 zu diesem Bundesgesetz);
-- 10. werden neutrale Zeiten des Krankengeldbezuges (§ 234 Abs. 1 Z 5 ASVG) und des Geldleistungsbezuges wegen Arbeitslosigkeit (§ 234 Abs. 1 Z 6 lit. a ASVG), soweit sich diese nicht mit Ersatzzeiten nach § 227 Abs. 1 Z 5 und 6 ASVG decken, wie Versicherungszeiten auf Grund einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. b und c ASVG behandelt, wobei sich die Beitragsgrundlage nach Z 1 lit. c richtet;
-- 11. werden die Beitragsgrundlagen für Zeiten nach § 35 AMSG vor dem 1. Jänner 2004 nach Z 1 lit. d sublit. dd gebildet;
-- 12. ist für Personen, die vor dem 1. Jänner 2002 auf Grund einer Tätigkeit in den Gemeinden Jungholz und Mittelberg Beitragsmonate erworben haben, die bei der Bemessung der Leistungen aus der gesetzlichen Unfallversicherung oder Pensionsversicherung zu berücksichtigen sind, § 594 Abs. 4 ASVG (§ 290 Abs. 4 GSVG, § 279 Abs. 7 BSVG) entsprechend anzuwenden.
-(3) Bei der Berechnung der Altpension werden Versicherungszeiten auf Grund einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. a bis g ASVG, nach § 3 Abs. 3 GSVG und nach § 4a BSVG wie die entsprechenden Ersatzzeiten nach den §§ 227 und 227a ASVG, nach den §§ 116 und 116a GSVG und nach den §§ 107 und 107a BSVG behandelt. Überdies ist bei der Berechnung der Altpension § 243 Abs. 1 Z 1 und Abs. 2 ASVG in der am 31. Dezember 2004 geltenden Fassung weiterhin anzuwenden.
-(4) Wird von einer in Abs. 1 genannten Person eine Korridorpension (§ 4 Abs. 2) beansprucht, so ist bei der Berechnung der Altpension die Leistung für jeden Monat, der zwischen dem Pensionsantritt und dem Regelpensionsalter liegt, zu vermindern, und zwar
-- 1. unter Anwendung des § 261 Abs. 4 ASVG (§ 139 Abs. 4 GSVG, § 130 Abs. 4 BSVG) in Verbindung mit § 607 Abs. 23 ASVG (§ 298 Abs. 18 GSVG, § 287 Abs. 18 BSVG) und
-- 2. um 0,175 %.
-(5) Die Parallelrechnung hat zu entfallen, wenn
-- 1. der Anteil der APG-Versicherungsmonate an den Gesamtversicherungsmonaten oder
-- 2. der Anteil der Altversicherungsmonate an den Gesamtversicherungsmonaten
-weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1 ist die Leistung ausschließlich nach dem ASVG, GSVG, FSVG und BSVG, im Fall der Z 2 ausschließlich nach diesem Bundesgesetz zu berechnen.
-(6) Im Fall der Inanspruchnahme einer vorzeitigen Alterspension bei langer Versicherungsdauer nach dem ASVG, GSVG und BSVG (einschließlich einer vorzeitigen Alterspension nach § 607 Abs. 12 ASVG, § 298 Abs. 12 GSVG und § 287 Abs. 12 BSVG) ist diese als Altpension und die APG-Pension nach § 5 zu berechnen, wenn die Parallelrechnung anzuwenden ist. Für den Wegfall und die Erhöhung nach Vollendung des Regelpensionsalters der nach Abs. 1 Z 3 ermittelten Leistung ist ausschließlich § 9 anzuwenden.
-(7) Im Fall der Inanspruchnahme einer Schwerarbeitspension nach § 4 Abs. 3 ist diese als APG-Pension nach § 5 und die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach dem ASVG oder GSVG oder BSVG als Altpension zu berechnen, wenn die Parallelrechnung anzuwenden ist.
+**Kontoerstgutschrift**
+§ 15. (1) Für Personen, die nach dem 31. Dezember 1954 geboren sind und bis zum Ablauf des 31. Dezember 2013 mindestens einen Versicherungsmonat nach diesem Bundesgesetz, dem ASVG, GSVG, FSVG oder BSVG erworben haben, wird eine Kontoerstgutschrift zum 1. Jänner 2014 ermittelt.
+(2) Zur Ermittlung der Kontoerstgutschrift ist (als Ausgangsbetrag) das Ausmaß der Alterspension nach dem ASVG, GSVG, FSVG und BSVG, das sich unter der Annahme des Vorliegens des Regelpensionsalters und eines Pensionsstichtages zum 1. Jänner 2014 ergibt, so zu berechnen, dass
+- 1. als Bemessungsgrundlage abweichend von den §§ 238 Abs. 1 erster Satz ASVG, 122 Abs. 1 erster Satz GSVG und 113 Abs. 1 erster Satz BSVG die Summe der 336 höchsten monatlichen Gesamtbeitragsgrundlagen, geteilt durch 392, heranzuziehen ist;
+- 2. die §§ 238 Abs. 2 ASVG, 122 Abs. 2 GSVG und 113 Abs. 2 BSVG über die Verminderung der Zahl der Gesamtbeitragsgrundlagen nicht anzuwenden sind;
+- 3. für die Bildung der Bemessungsgrundlage auch Versicherungszeiten nach diesem Bundesgesetz, die vor dem 1. Jänner 2014 erworben wurden, zu berücksichtigen sind; dabei sind Versicherungszeiten auf Grund einer Pflichtversicherung nach den §§ 8 Abs. 1 Z 2 lit. a bis g ASVG, 3 Abs. 3 GSVG und 4a BSVG wie die entsprechenden Ersatzzeiten nach den §§ 227 und 227a ASVG, 116 und 116a GSVG sowie 107 und 107a BSVG zu behandeln, und zwar unter Anwendung des § 243 Abs. 1 Z 1 und Abs. 2 ASVG in der am 31. Dezember 2004 geltenden Fassung;
+- 4. als Bemessungsgrundlage für Kindererziehungszeiten abweichend von den §§ 239 und 607 Abs. 6 ASVG, 123 und 298 Abs. 6 GSVG sowie 114 und 287 Abs. 6 BSVG die Bemessungsgrundlage nach Z 1, mindestens jedoch der um 22 % erhöhte und höchstens der um 70% erhöhte Ausgleichzulagenrichtsatz nach § 293 Abs. 1 lit. a sublit. bb ASVG für das Jahr 2014 heranzuziehen ist;
+- 5. die Beitragsgrundlagen, die zur Bildung der Bemessungsgrundlage herangezogen werden, abweichend von den §§ 242 ASVG, 127 GSVG und 118 BSVG mit den ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktoren nach Anlage 7 zu diesem Bundesgesetz – erhöht um den um 30 % erhöhten Prozentsatz, der dem Anpassungsfaktor für das Jahr 2013 entspricht – aufzuwerten sind;
+- 6. ein besonderer Steigerungsbetrag nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG sowie ein monatlicher Leistungszuschlag nach § 284 Z 1 ASVG nicht zu berücksichtigen ist;
+- 7. die §§ 607 Abs. 23 ASVG, 298 Abs. 18 GSVG und 287 Abs. 18 BSVG über die Vergleichsberechnung nicht anzuwenden sind;
+- 8. noch nicht nachbemessene (vorläufige) Beitragsgrundlagen
+  - a) nach dem GSVG in Höhe der jeweiligen Mindestbeitragsgrundlagen als Beitragsgrundlagen nach § 25 Abs. 2 GSVG unter Anwendung des § 26 Abs. 3 bis 5 GSVG zu berücksichtigen sind;
+  - b) nach dem BSVG in der zum 1. Jänner 2014 festgestellten Höhe zu berücksichtigen sind;
+die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwenden, es sei denn, die Pensionsleistung wird vor der Nachbemessung der (vorläufigen) Beitragsgrundlagen in Anspruch genommen.
+(3) Die nach Abs. 2 ermittelte Pensionshöhe, gerundet auf Cent, bildet den Ausgangsbetrag für die Berechnung der Kontoerstgutschrift.
+(4) Zur Ermittlung der Kontoerstgutschrift ist weiters (als Vergleichsbetrag) das Ausmaß der Alterspension, das sich bei Anwendung der Parallelrechnung nach der am 31. Dezember 2013 geltenden Rechtslage sowie unter der Annahme des Vorliegens des Regelpensionsalters und eines Pensionsstichtages zum 1. Jänner 2014 ergibt, so zu berechnen, dass
+- 1. ein besonderer Steigerungsbetrag nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG nicht zu berücksichtigen ist;
+- 2. noch nicht nachbemessene (vorläufige) Beitragsgrundlagen
+  - a) nach dem GSVG in Höhe der jeweiligen Mindestbeitragsgrundlagen als Beitragsgrundlagen nach § 25 Abs. 2 GSVG unter Anwendung des § 26 Abs. 3 bis 5 GSVG zu berücksichtigen sind;
+  - b) nach dem BSVG in der zum 1. Jänner 2014 festgestellten Höhe zu berücksichtigen sind;
+die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwenden, es sei denn, die Pensionsleistung wird vor der Nachbemessung der (vorläufigen) Beitragsgrundlagen in Anspruch genommen.
+(5) Die nach Abs. 4 ermittelte Pensionshöhe auf Grund der Parallelrechnung, gerundet auf Cent, bildet den Vergleichsbetrag für die Berechnung der Kontoerstgutschrift.
+(6) Das 14fache des Ausgangsbetrages bildet die Kontoerstgutschrift, es sei denn, der Ausgangsbetrag ist niedriger oder höher als der für den jeweiligen Geburtsjahrgang mit Prozentsätzen nach Abs. 7 vervielfachte Vergleichsbetrag.
+(7) Ist der Ausgangsbetrag einer Person, die einem in der linken Spalte genannten Jahrgang angehört,
+- 1. niedriger als der mit dem in der mittleren Spalte genannten Prozentsatz vervielfachte Vergleichsbetrag, so bildet das 14fache dieses prozentuell vervielfachten Vergleichsbetrages die Kontoerstgutschrift;
+- 2. höher als der mit dem in der rechten Spalte genannten Prozentsatz vervielfachte Vergleichsbetrag, so bildet das 14fache dieses prozentuell vervielfachten Vergleichsbetrages die Kontoerstgutschrift:
+| 1955 …………….. 98,5 % …………….. 101,5 % |
+| 1956 …………….. 98,3 % …………….. 101,7 % |
+| 1957 …………….. 98,1 % …………….. 101,9 % |
+| 1958 …………….. 97,9 % …………….. 102,1 % |
+| 1959 …………….. 97,7 % …………….. 102,3 % |
+| 1960 …………….. 97,5 % …………….. 102,5 % |
+| 1961 …………….. 97,3 % …………….. 102,7 % |
+| 1962 …………….. 97,1 % …………….. 102,9 % |
+| 1963 …………….. 96,9 % …………….. 103,1 % |
+| 1964 …………….. 96,7 % …………….. 103,3 % |
+| ab 1965 ………..... 96,5 % …………….. 103,5 % |
+(8) Die Kontoerstgutschrift ist als Gesamtgutschrift für das Jahr 2013 bis längstens 31. Dezember 2014 in das Pensionskonto aufzunehmen und der kontoberechtigten Person mitzuteilen. Frühere Teil- und Gesamtgutschriften verlieren damit ihre Gültigkeit und werden durch die Gesamtgutschrift 2013 ersetzt.
+(9) Bei der Feststellung von Pensionen mit einem Stichtag in den Jahren 2014 bis 2016 ist die Kontoerstgutschrift neu zu berechnen, wenn mehr als 480 für die Bemessung der Leistung zu berücksichtigende Versicherungsmonate vorliegen. Bei dieser Neuberechnung sind im Rahmen der Parallelrechnung nach Abs. 4 die §§ 261 Abs. 6 und 284 Z 5 ASVG, 139 Abs. 6 GSVG und 130 Abs. 6 BSVG in der am 31. Dezember 2003 geltenden Fassung über das Höchstausmaß der Leistung so anzuwenden, dass an die Stelle von 80% (87% in der knappschaftlichen Pensionsversicherung) der höchsten zur Anwendung kommenden Bemessungsgrundlage folgende Prozentsätze treten:
+- 1. bei einem Stichtag im Jahr 2014: 85 % (92 % in der knappschaftlichen Pensionsversicherung),
+- 2. bei einem Stichtag im Jahr 2015: 83 % (90 % in der knappschaftlichen Pensionsversicherung),
+- 3. bei einem Stichtag im Jahr 2016: 81 % (88 % in der knappschaftlichen Pensionsversicherung).
+(9a) Wurden bei der Ermittlung der Kontoerstgutschrift (vorläufige) Beitragsgrundlagen im Sinne des Abs. 2 Z 8 oder des Abs. 4 Z 2 berücksichtigt, so ist die Kontoerstgutschrift neu zu berechnen, wenn diese Beitragsgrundlagen aus der Zeit vor dem 1. Jänner 2014 nachbemessen werden, wobei die nachbemessenen Beitragsgrundlagen an die Stelle der vorläufigen Beitragsgrundlagen treten. Werden Beitragsgrundlagen aus der Zeit vor dem 1. Jänner 2014 erst nach Ablauf des 31. Dezember 2016 nachbemessen, so ist eine Ergänzungsgutschrift nach Abs. 10 zu berechnen.
+(10) Die Kontoerstgutschrift bzw. die Gesamtgutschrift für das Jahr 2013 ist bei nachträglichen Änderungen von Beitragsgrundlagen und Versicherungszeiten, die für die Berechnung der Pensionshöhe nach Abs. 2 oder Abs. 4 maßgeblich sind, bis zum Ablauf des 31. Dezember 2016 unter Berücksichtigung dieser Änderungen neu zu berechnen. Für Beitragsgrundlagen und Versicherungszeiten aus der Zeit vor dem 1. Jänner 2014, die nach Ablauf des 31. Dezember 2016 festgestellt werden, ist eine Ergänzungsgutschrift oder ein Nachtragsabzug nach Maßgabe des Abs. 2 zu ermitteln. Dabei ist dem Ausgangsbetrag bei Ermittlung der Erstgutschrift (Ausgangsbetrag 1) ein neu errechneter Ausgangsbetrag unter Einschluss der nachträglich festgestellten Beitragsgrundlagen und Versicherungszeiten (Ausgangsbetrag 2) gegenüberzustellen. Ist der Ausgangsbetrag 2 höher als der Ausgangsbetrag 1, so ist das 14fache des Unterschiedsbetrages als Ergänzungsgutschrift der Gesamtgutschrift für das Jahr 2013 zuzuzählen. Ist der Ausgangsbetrag 1 höher als der Ausgangsbetrag 2, so ist die Gesamtgutschrift für das Jahr 2013 um das 14-fache des Unterschiedsbetrages als Nachtragsabzug zu vermindern; dies gilt nicht für Änderungen auf Grund von Kindererziehungszeiten, Präsenz- oder Ausbildungsdienstzeiten sowie Zivildienst- oder Auslandsdienstzeiten nach § 12b des Zivildienstgesetzes.
+(10a) Ist die nach Abs. 10 erster Satz wegen Änderungen auf Grund von Kindererziehungszeiten, Präsenz- oder Ausbildungsdienstzeiten sowie Zivildienst- oder Auslandsdienstzeiten nach § 12b des Zivildienstgesetzes neu berechnete Kontoerstgutschrift niedriger als die ursprüngliche, so ist diese anzuwenden.
+(10b) Abweichend von Abs. 10 erster Satz ist die Kontoerstgutschrift bzw. die Gesamtgutschrift auch nach Ablauf des 31. Dezember 2016 bei nachträglichen Änderungen von Beitragsgrundlagen und Versicherungszeiten neu zu berechnen, wenn sich diese Änderungen auf Grund eines Verwaltungsverfahrens ergeben, das vor dem 1. Jänner 2017 eingeleitet wurde und zu diesem Zeitpunkt noch nicht abgeschlossen war.
+(11) Abweichend von § 367 Abs. 1 und 2 ASVG sind Bescheide über die Kontoerstgutschrift nur dann zu erlassen, wenn die kontoberechtigte Person dies ausdrücklich verlangt, und zwar
+- 1. bis zum Ablauf des 31. Dezember 2016 oder
+- 2. innerhalb von drei Monaten ab Mitteilung der Kontoerstgutschrift.
+(12) Die in der Kontoerstgutschrift festgestellte Zuordnung von Versicherungszeiten nach den §§ 8 Abs. 1 Z 2 lit. g ASVG, 3 Abs. 3 Z 4 GSVG und 4a Z 4 BSVG oder nach den §§ 227a ASVG, 116a GSVG und 107a BSVG zu einem Elternteil kann auf Antrag nur dann geändert werden, wenn dies die kontoberechtigte Person bis zum Ablauf des 31. Dezember 2016 beantragt.
+(13) Die Kontoerstgutschrift hat zu entfallen, wenn ausschließlich Versicherungsmonate nach diesem Bundesgesetz vorliegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40134469","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40167871","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **ABSCHNITT 5**
 **In-Kraft-Treten und Übergangsbestimmungen**
@@ -297,7 +309,7 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 § 24. § 16 Abs. 7 und die Anlage 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 treten rückwirkend mit 1. Jänner 2011 in Kraft.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40137784","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 25","id":"NOR40167872","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Schlussbestimmungen zu Art. 51 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35 (9. Novelle)**
 § 25. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 in Kraft:
@@ -309,7 +321,7 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 (5) Für männliche Versicherte, die nach dem 31. Dezember 1954 und vor dem 1. Jänner 1959 und für weibliche Versicherte, die nach dem 31. Dezember 1958 und vor dem 1. Jänner 1964 geboren sind und eine vorzeitige Alterspension nach § 607 Abs. 14 ASVG (§ 298 Abs. 13a GSVG, § 287 Abs. 13a BSVG) in Anspruch nehmen, ist § 5 Abs. 2 so anzuwenden, dass die Verminderung des Wertes nach § 5 Abs. 1 für jeden Monat des früheren Pensionsantrittes 0,15 % beträgt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40151006","since":"2013-05-29","amended_by":"BGBl. I Nr. 86/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40167873","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 86/2013 (10. Novelle)**
 § 26. (1) Die §§ 6 Abs. 3, 13 Abs. 4, 15 Abs. 2 Z 8, Abs. 4 Z 2, Abs. 8 und Abs. 9a bis 11 sowie 25 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 treten mit 1. Jänner 2014 in Kraft.
