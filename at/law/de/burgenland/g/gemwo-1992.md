@@ -239,13 +239,13 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (4) Die Wählerverzeichnisse sind in Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahlberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen und haben die aus dem Muster in Anlage 1 ersichtlichen Angaben zu enthalten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40013009","since":"2012-01-01","amended_by":"LGBl. Nr. 1/2012"} -->
+<!-- {"label":"§ 21","id":"LBG40015855","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 21**
 **Auflegung des Wählerverzeichnisses**
 (1) Am 14. Tag nach dem Stichtag hat die Gemeinde das Wählerverzeichnis in einem allgemein zugänglichen Amtsraum während eines Zeitraums von zehn Tagen während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen, wobei auch an Samstagen für mindestens zwei Stunden Gelegenheit zur Einsichtnahme geboten werden muss. An Sonn- und Feiertagen kann die Ermöglichung der Einsichtnahme unterbleiben.
 (2) Die Auflegung des Wählerverzeichnisses ist von der Gemeinde vor Beginn der Einsichtsfrist durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist. Die Kundmachung hat Beginn und Ende der Einsichtsfrist, die für die Einsichtnahme bestimmten Stunden, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt und Einsprüche eingebracht werden können, und die Bestimmungen des § 23 Abs. 1 und 2 zu enthalten.
-(3) Vom ersten Tag der Auflegung an dürfen Änderungen im Wählerverzeichnis nur mehr aufgrund des Einspruchs- und Berufungsverfahrens (§§ 23 ff) vorgenommen werden. Ausgenommen hievon ist die Behebung von offenbar ausschließlich auf technisch mangelhaftem Betrieb einer automationsunterstützten Datenverarbeitungsanlage beruhenden Unrichtigkeiten in den Eintragungen von Wahlberechtigten, die Behebung von Formgebrechen und die Berichtigung von Schreibfehlern und dergleichen.
+(3) Vom ersten Tag der Auflegung an dürfen Änderungen im Wählerverzeichnis nur mehr aufgrund des Einspruchsverfahrens oder einer Entscheidung des Landesverwaltungsgerichtes (§§ 23 ff) vorgenommen werden. Ausgenommen hievon ist die Behebung von offenbar ausschließlich auf technisch mangelhaftem Betrieb einer automationsunterstützten Datenverarbeitungsanlage beruhenden Unrichtigkeiten in den Eintragungen von Wahlberechtigten, die Behebung von Formgebrechen und die Berichtigung von Schreibfehlern und dergleichen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12004400","since":"1992-07-01"} -->
@@ -276,15 +276,14 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Verspätet eingelangte Einsprüche sind von der Gemeindewahlbehörde zurückzuweisen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40013012","since":"2012-01-01","amended_by":"LGBl. Nr. 1/2012"} -->
+<!-- {"label":"§ 25","id":"LBG40015856","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 25**
-**Berufungen**
-(1) Gegen die Entscheidung der Gemeindewahlbehörde kann der Einspruchswerber sowie der von der Entscheidung Betroffene binnen zwei Tagen nach Zustellung der Entscheidung schriftlich die Berufung beim Gemeindeamt (Magistrat) einbringen.
-(2) Die Gemeinde hat den Berufungsgegner von der eingebrachten Berufung unverzüglich nachweislich mit dem Beifügen zu verständigen, daß es ihm freisteht, innerhalb von zwei Tagen nach Zustellung der Verständigung in die Berufung Einsicht und zu den Berufungsgründen Stellung zu nehmen.
-(3) Die Gemeinde hat sodann die Berufung samt allen Unterlagen unverzüglich der Bezirkswahlbehörde vorzulegen; diese hat binnen 11 Tagen nach Einlagen der Berufung zu entscheiden. Die Entscheidung ist der Gemeindewahlbehörde, dem Berufungswerber und dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
-(4) Gegen die Entscheidung der Bezirkswahlbehörde ist eine weitere Berufung nicht zulässig.
-(5) Die §§ 23 Abs. 2 und 3 und 24 Abs. 2 sind sinngemäß anzuwenden.
+**Beschwerde an das Landesverwaltungsgericht**
+(1) Gegen die Entscheidung der Gemeindewahlbehörde kann die Einspruchswerberin oder der Einspruchswerber sowie die oder der von der Entscheidung Betroffene binnen zwei Tagen nach Zustellung der Entscheidung schriftlich eine Beschwerde an das Landesverwaltungsgericht erheben. Diese Beschwerde ist bei der Gemeindewahlbehörde einbringen.
+(2) Die Gemeinde hat die Beschwerdegegnerin oder den Beschwerdegegner von der eingebrachten Beschwerde unverzüglich nachweislich mit dem Beifügen zu verständigen, dass es ihr oder ihm freisteht, innerhalb von zwei Tagen nach Zustellung der Verständigung in die Beschwerde Einsicht und zu den Beschwerdegründen Stellung zu nehmen.
+(3) Die Gemeinde hat sodann die Beschwerde samt allen Unterlagen unverzüglich dem Landesverwaltungsgericht vorzulegen; dieses hat binnen elf Tagen nach Einlagen der Beschwerde zu entscheiden. Die Entscheidung ist der Gemeindewahlbehörde, der Beschwerdeführerin oder dem Beschwerdeführer und der oder dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
+(4) § 23 Abs. 2 und 3 sowie § 24 Abs. 2 sind sinngemäß anzuwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG12004403","since":"1992-07-01"} -->
@@ -294,11 +293,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 Erfordert die Entscheidung (§§ 24 und 25 Abs. 3) eine Richtigstellung des Wählerverzeichnisses, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung des Wählerverzeichnisses unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich um die Aufnahme eines vorher im Wählerverzeichnis nicht enthaltenen Wahlberechtigten, ist sein Name am Schluß des betreffenden Wählerverzeichnisses mit der dort folgenden fortlaufenden Zahl anzuführen. An der Stelle des Wählerverzeichnisses, an der er ursprünglich einzutragen gewesen wäre, ist auf die fortlaufende Zahl der neuen Eintragung hinzuweisen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG12004404","since":"1992-07-01"} -->
+<!-- {"label":"§ 27","id":"LBG40015857","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 27**
 **Abschluß des Wählerverzeichnisses**
-(1) Nach Beendigung des Einspruchs- und Berufungsverfahrens hat die Gemeinde das Wählerverzeichnis abzuschließen.
+(1) Nach Beendigung des Einspruchsverfahrens oder Beschwerdeverfahrens vor dem Landesverwaltungsgericht hat die Gemeinde das Wählerverzeichnis abzuschließen.
 (2) Das abgeschlossene Wählerverzeichnis ist der Wahl zugrundezulegen.
 
 ## § 28
@@ -988,12 +987,12 @@ Die Wahl zum Mitglied des Gemeinderates gilt als angenommen, sofern der Gewählt
 Über die Durchführung der Wahl des Gemeindevorstandes (Stadtsenates) ist eine Niederschrift aufzunehmen, die vom Leiter der Wahl sowie von sämtlichen anwesenden Mitgliedern des Gemeinderates zu unterfertigen und mit den Akten über die Wahl der Mitglieder des Gemeinderates bei der Gemeinde zu hinterlegen ist.
 
 ## § 84
-<!-- {"label":"§ 84","id":"LBG12004453","since":"1992-07-01"} -->
+<!-- {"label":"§ 84","id":"LBG40015858","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 84**
 **Anfechtung der Vorstandswahl**
 (1) Die Wahl eines aus der Mitte der Mitglieder des Gemeinderates gewählten Bürgermeisters oder der sonstigen Mitglieder des Gemeindevorstandes (Stadtsenates) kann binnen acht Tagen nach der Wahl bei der zuständigen Bezirkswahlbehörde angefochten werden. Hiezu bedarf es eines Antrages von einem Zehntel der Mitglieder des Gemeinderates, mindestens aber von zwei Mitgliedern.
-(2) Die Entscheidung der Bezirkswahlbehörde kann innerhalb von acht Tagen nach Zustellung von einem Zehntel der Mitglieder des Gemeinderates, mindestens aber von zwei Mitgliedern mit Berufung angefochten werden. Die Berufung ist bei der Bezirkswahlbehörde einzubringen und vom Bezirkswahlleiter unverzüglich der Landeswahlbehörde vorzulegen. Diese entscheidet endgültig.
+(2) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (3) Eine etwaige Anfechtung der Wahl des Gemeindevorstandes (Stadtsenates) hat keine aufschiebende Wirkung und steht daher der vorzunehmenden Angelobung und dem Antritt des Amtes nicht entgegen.
 
 ## § 85
@@ -1253,7 +1252,7 @@ Wenn Funktionen nach diesem Gesetz von Frauen ausgeübt werden, so kann die weib
 Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständigkeiten der Landesregierung, der Landeswahlbehörde und der Bezirkswahlbehörden und mit Ausnahme der Strafbestimmungen, solche des eigenen Wirkungsbereiches der Gemeinde.
 
 ## § 109
-<!-- {"label":"§ 109","id":"LBG40002043","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 109","id":"LBG40015859","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 109**
 **Strafbestimmungen**
@@ -1263,11 +1262,11 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 - 3. die Anordnungen des Leiters der Wahlbehörde zur Aufrechterhaltung der Ruhe und Ordnung bei der Wahlhandlung nicht befolgt (§ 51),
 - 4. Wörter, Bemerkungen oder Zeichen auf Wahlkuverts anbringt (§ 56 Abs. 2),
 - 5. unbefugt amtliche Stimmzettel (§§ 57, 73 Abs. 3 und 96) oder dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt.
-(2) Übertretungen nach Abs. 1 sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 730 Euro zu bestrafen.
+(2) Übertretungen nach Abs. 1 sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 730 Euro zu bestrafen.
 (3) Bei Übertretungen nach Abs. 1 Z 5 können die betreffenden Stimmzettel für verfallen erklärt werden.
 
 ## § 110
-<!-- {"label":"§ 110","id":"LBG40013021","since":"2012-01-01","amended_by":"LGBl. Nr. 1/2012"} -->
+<!-- {"label":"§ 110","id":"LBG40015860","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 110**
 **Wirksamkeitsbeginn und außer Kraft tretende Vorschriften**
@@ -1276,6 +1275,7 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 (3) Sofern Wahlverfahren, die vor dem Inkrafttreten dieses Gesetzes stattgefunden haben, aufgrund eines Einspruches von der Landeswahlbehörde oder aufgrund einer Wahlanfechtung vom Verfassungsgerichtshof aufgehoben werden, finden auf die Wiederholung dieser Wahlverfahren die bisher geltenden Bestimmungen weiterhin Anwendung.
 (4) § 3 Abs. 2 Z 3, § 16 Abs. 1, § 19 Abs. 1, die §§ 30, 30a, 30b, § 31 Abs. 1 und 2, die §§ 34, 35, 36, 37, § 38 Abs. 1, § 39, § 40 Abs. 1, § 41 Abs. 1, § 42 Abs. 1 erster Satz und Abs. 3, § 45 Abs. 1 und 3, § 52 Abs. 6, § 55 Abs. 6, § 55a, § 57 Abs. 4, § 66 Abs. 2a, 3 und 9 erster und zweiter Satz, § 73 Abs. 1 und 6, § 95 Abs. 2 und § 98 Abs. 2a, 3 und 7 erster und zweiter Satz, sowie die Überschrift zu § 95 in der Fassung des Gesetzes LGBl. Nr. 14/2008 treten mit 1. Jänner 2008 in Kraft.
 (5) Die §§ 18, 19, 19a , 21 Abs. 1, § 23 Abs. 1, § 24 Abs. 1, § 25 Abs. 3, § 30b Abs. 1 und 3, §§ 30c, 31 Abs. 4 Z 2 und 3, § 38 Abs. 3 Z 2, § 55a Abs. 2 und 3, § 57 Abs. 3 und 5, § 73 Abs. 1 und 3, § 81 Abs. 1, § 95 Abs. 2 sowie die Änderungen in den Anlagen 1, 2, 5 und 7 in der Fassung des Gesetzes LGBl. Nr. 1/2012 treten mit 1. Jänner 2012 in Kraft.
+(6) § 21 Abs. 3, §§ 25, 27 Abs. 1, § 109 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 84 Abs. 2.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007964","since":"2002-06-25","amended_by":"LGBl. Nr. 64/2002"} -->

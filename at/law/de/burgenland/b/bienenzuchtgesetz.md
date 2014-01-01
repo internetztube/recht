@@ -175,12 +175,11 @@ Der Wanderimker hat vor Antritt der Wanderung eine Haftpflichtversicherung für 
 Die Gemeinden haben ihre in den §§ 4 und 9 Abs. 4 geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40009484","since":"1970-01-31","amended_by":"LGBl. Nr. 5/1970"} -->
+<!-- {"label":"§ 18","id":"LBG40015496","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **V. Abschnitt**
 **§ 18**
-**Schlußbestimmungen**
-Gegen Entscheidungen der Bezirksverwaltungsbehörden ist ein ordentliches Rechtsmittel nicht zulässig.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40002032","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
@@ -191,8 +190,9 @@ Gegen Entscheidungen der Bezirksverwaltungsbehörden ist ein ordentliches Rechts
 (2) Mit dem Straferkenntnis kann auch der Ersatz des offenkundig durch die strafbare Handlung verursachten Schadens auferlegt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12000912","since":"1965-03-18"} -->
+<!-- {"label":"§ 20","id":"LBG40015497","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 20**
-**Aufhebung von Rechtsvorschriften**
-Mit Inkrafttreten dieses Gesetzes treten die Bestimmungen der §§ 41 - 54 des Gesetzes vom 23. Juni 1933, LGBl. Nr. 65, betreffend den Schutz des Feldgutes und den landwirtschaftlichen Betrieb, außer Wirksamkeit.
+**Inkrafttreten, Außerkrafttreten**
+(1) Mit Inkrafttreten dieses Gesetzes treten die Bestimmungen der §§ 41 - 54 des Gesetzes vom 23. Juni 1933, LGBl. Nr. 65, betreffend den Schutz des Feldgutes und den landwirtschaftlichen Betrieb, außer Wirksamkeit.
+(2) Die Änderung der Überschrift zu § 20 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig enfällt § 18.

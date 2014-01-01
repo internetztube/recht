@@ -190,7 +190,7 @@ zu erstellen.
 (3) Die Nutzung von Geodatensätzen und Geodatendiensten durch Stellen nach Abs. 1 kann - über § 11 Abs. 4 hinaus - an Bedingungen geknüpft werden. Diese sind gegenüber Organen und Einrichtungen der Europäischen Gemeinschaft entsprechend den Durchführungsbestimmungen nach Art. 17 Abs. 8 der Richtlinie 2007/2/EG wie der Verordnung (EU) Nr. 268/2010 zur Durchführung der Richtlinie 2007/2/EG in Bezug auf den Zugang der Organe und Einrichtungen der Gemeinschaft zu Geodatensätzen und Geodatendiensten der Mitgliedstaaten nach harmonisierten Bedingungen ABl. Nr. L 83 vom 30.03.2010 S. 8, zu gestalten. Die Nutzung durch Einrichtungen nach Abs. 1 Z 3 ist nur auf der Grundlage von Gegenseitigkeit und Gleichwertigkeit zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40011816","since":"2011-01-28"} -->
+<!-- {"label":"§ 13","id":"LBG40015577","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **5. Abschnitt**
 **Rechtsschutz**
@@ -201,14 +201,12 @@ zu erstellen.
 (3) Jeder Dritte (§ 4 Z 1), der Netzzugang nach § 8 Abs. 2 anstrebt und dem er von der betreffenden öffentlichen Geodatenstelle nicht ermöglicht wird, kann beantragen, dass mit Bescheid entschieden wird, ob eine Verpflichtung nach § 8 Abs. 2 besteht; die Verpflichtung kann zur Sicherstellung der Einhaltung der Voraussetzungen nach § 8 Abs. 2 an Bedingungen geknüpft werden. Zuständig ist die öffentliche Geodatenstelle, mit deren Netzdiensten die Verknüpfung angestrebt wird.
 (4) Soweit dem Antrag nach den Abs. 1 bis 3 ein Begehren zugrunde liegt, das von Organen des Landes oder der Gemeinde im Rahmen der Privatwirtschaftsverwaltung zu behandeln ist (§ 4 Z 10 lit. b), ist bei Landesorganen die Landesregierung und bei Gemeindeorganen die Bürgermeisterin oder der Bürgermeister zur Bescheiderlassung nach Abs. 1 bis 3 zuständig.
 (5) Anträge nach Abs. 1 bis 3 sind schriftlich zu stellen und müssen die zur Beurteilung nötigen Angaben enthalten.
-(6) Das Allgemeine Verwaltungsverfahrensgesetz 1991 ist auf das Verfahren zur Erlassung von Bescheiden nach Abs. 1 bis 4 anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40011817","since":"2011-01-28"} -->
+<!-- {"label":"§ 14","id":"LBG40015579","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 14**
-**Berufung**
-Über Berufungen gegen Bescheide nach § 13 Abs. 1 bis 4 entscheidet der Unabhängige Verwaltungssenat. Dies gilt nicht, wenn der Bescheid im eigenen Wirkungsbereich der Gemeinde erlassen worden ist. In diesem Fall kann unmittelbar Vorstellung an die Aufsichtsbehörde im Sinne der jeweils maßgeblichen organisationsrechtlichen Bestimmungen erhoben werden.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40011818","since":"2011-01-28"} -->
@@ -254,14 +252,15 @@ Die Landesregierung kann durch Verordnung nähere Regelungen erlassen, insbesond
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereichs.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40011822","since":"2011-01-28"} -->
+<!-- {"label":"§ 19","id":"LBG40015578","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 19**
-**Übergangsbestimmungen**
+**Übergangsbestimmungen, Inkrafttreten, Außerkrafttreten**
 (1) Die Metadaten nach § 5 Abs. 1 sind für die in Anhang I und II genannten Geodaten-Themen bis zum 3. Dezember 2010 und für die in Anhang III genannten Geodaten-Themen bis zum 3. Dezember 2013 zu erstellen.
 (2) Die Maßnahmen nach § 6 Abs. 1 sind durchzuführen:
 - 1. bei Geodatensätzen, die noch in Verwendung stehen und den entsprechenden Geodatendiensten: binnen sieben Jahren nach Erlassung der Durchführungsbestimmungen;
 - 2. bei Geodatensätzen, die nach Erlassung der in § 6 Abs. 1 genannten Durchführungsbestimmungen neu gesammelt oder weitgehend umstrukturiert werden und den entsprechenden Geodatendiensten: binnen zwei Jahren nach Erlassung der Durchführungsbestimmungen.
+(3) Die Überschrift des § 19 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 13 Abs. 6 und § 14.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG40011823","since":"2011-01-28"} -->

@@ -76,15 +76,15 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 (3) Fremde gemäß § 2 Abs. 1 haben ihre Einkommens- und Vermögensverhältnisse vor Gewährung von Leistungen gemäß Abs. 1 bekannt zu geben oder jede Änderung der Einkommens- und Vermögensverhältnisse, auf Grund welcher Art und Ausmaß der Hilfe neu zu bestimmen oder die Hilfe einzustellen wäre, unverzüglich anzuzeigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40007096","since":"2006-09-01"} -->
+<!-- {"label":"§ 5","id":"LBG40015673","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 5**
 **Kostenersatz, Mitwirkungspflicht**
-(1) Die durch Verletzung der im § 4 Abs. 3 bestimmten Anzeigepflicht zu Unrecht empfangenen Leistungen sind von der oder dem Hilfeempfangenden rückzuerstatten. Für die Rückerstattung können Teilzahlungen bewilligt werden. Die Rückerstattung kann ganz oder teilweise nachgesehen werden, wenn dies zu einer sozialen Härte führen würde.
+(1) Die durch Verletzung der im § 4 Abs. 3 bestimmten Anzeigepflicht zu Unrecht empfangenen Leistungen sind von der oder dem Hilfeempfangenden rückzuerstatten. Für die Rückerstattung können Teilzahlungen bewilligt werden. Sie kann aber auch in der Form erfolgen, dass das Taschengeld und Bekleidungsgeld bis zur Höhe der zu Unrecht empfangenen Leistungen einbehalten werden können. Besteht kein Anspruch auf Taschengeld können die laufenden Leistungen im Ausmaß von bis zu 20% und das Bekleidungsgeld einbehalten werden.
 (2) Die Hilfeempfangenden oder deren Vertretung sind anlässlich der Hilfegewährung über die Bestimmungen des § 4 Abs. 3 und § 5 Abs. 1 zu informieren.
 (3) Die Leistungen für Fremde oder deren Angehörige können nach Wahrung des Parteiengehöres eingeschränkt oder eingestellt werden, wenn diese
 - 1. die Aufrechterhaltung der Ruhe, Ordnung oder Sicherheit in einer Unterkunft durch ihr Verhalten wiederholt nachhaltig gefährden oder sich wiederholt ungebührlich verhalten. Das gleiche gilt im Anwendungsfall des § 38a SPG;
-- 2. wegen einer vorsätzlichen gerichtlich strafbaren Handlung verurteilt worden sind, die einen Ausschließungsgrund gemäß § 6 Asylgesetz 2005 darstellen kann;
+- 2. wegen einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung verurteilt worden sind, die einen Ausschließungsgrund gemäß § 6 Abs. 1 Z 4 AsylG 2005 darstellen kann;
 - 3. trotz Aufforderung nicht an der Feststellung ihrer Identität oder ihrer Hilfsbedürftigkeit mitwirken bzw. die Mitwirkung im Asylverfahren verweigern oder erheblich erschweren;
 - 4. einen weiteren Asylantrag innerhalb von sechs Monaten nach rechtskräftigem Abschluss ihres früheren Asylverfahrens eingebracht haben;
 - 5. mehr als drei Tage nicht in dem von der Grundversorgungsstelle zugewiesenen Quartier aufhältig sind oder sich dort nicht regelmäßig aufhalten.
@@ -137,26 +137,25 @@ Die Kostenhöchstsätze, die Kostenaufteilung und die Kostentragung für die Erf
 Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG hinausgehen, werden zur Gänze vom Land getragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40007101","since":"2006-09-01"} -->
+<!-- {"label":"§ 10","id":"LBG40015674","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 10**
 **Verwendung personenbezogener Daten**
 (1) Die Landesregierung ist ermächtigt, sich für Zwecke der Gewährleistung der Grundversorgung nach diesem Landesgesetz der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesem Zweck dürfen auch Daten über zu versorgende Menschen in einem Informationsverbundsystem verwendet werden, die sich auf die für die Versorgung relevanten Umstände beziehen, wie insbesondere Namen, Geburtsdatum, persönliche Kennzeichen, Herkunftsland, Dokumentendaten, Berufsausbildung, Religionsbekenntnis, Volksgruppe und Gesundheitszustand.
 (2) Darüber hinaus ist die Landesregierung für Zwecke der Abrechnung gemäß Art. 10 bis 12 der Grundversorgungsvereinbarung ermächtigt, Daten von Fremden gemäß Art. 2 Abs. 1 der Grundversorgungsvereinbarung automationsunterstützt zu verwenden.
 (3) Die Landesregierung darf Daten nach Abs. 1 an die mit der Versorgung von Fremden gemäß Art. 2 Abs. 1 der Grundversorgungsvereinbarung betrauten Dienststellen und Beauftragte der Länder, an beauftragte Rechtsträger, an das Arbeitsmarktservice, an die Sozialversicherungsträger, an die Sicherheitsbehörden, an die Jugendwohlfahrtsbehörden, an den Fonds zur Integration von Flüchtlingen, an den Vertreter des Hochkommissärs der Vereinten Nationen für die Flüchtlinge und an ausländische Asylbehörden übermitteln.
-(4) Der Hauptverband und der jeweils zuständige österreichische Sozialversicherungsträger haben der Landesregierung und dem unabhängigen Verwaltungssenat Auskünfte über Versicherungsverhältnisse von versorgten Menschen zu erteilen.
+(4) Der Hauptverband und der jeweils zuständige österreichische Sozialversicherungsträger haben der Landesregierung und dem Landesverwaltungsgericht Auskünfte über Versicherungsverhältnisse von versorgten Menschen zu erteilen.
 (5) Daten nach Abs.1 und 2 sind zwei Jahre nach Ende der Betreuung zu löschen, soweit sie nicht in anhängigen Verfahren benötigt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40007102","since":"2006-09-01"} -->
+<!-- {"label":"§ 11","id":"LBG40015675","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 11**
 **Bescheide, Zuständigkeit und Verfahren**
-(1) Für Entscheidungen nach diesem Gesetz ist die Landesregierung Behörde in erster Instanz.
+(1) Entscheidungen nach diesem Gesetz obliegen der Landesregierung.
 (2) Die Unterstützung erfolgt durch Direktverrechnung, wie etwa der Kosten für Quartier und Bereitstellung der Nahrung, an einen Unterkunftgeber mit der Landesregierung.
 (3) Bei antragsgemäßer Bewilligung ist nur über Verlangen der Betroffenen ein Bescheid zu erlassen.
 (4) Beantragen Betroffene eine über die Grundversorgung hinausgehende Maßnahme und wird diese nicht gewährt, ist darüber jedenfalls bescheidmäßig abzusprechen.
-(5) Gegen eine Entscheidung der Landesregierung ist eine Berufung zulässig. Darüber entscheidet der Unabhängige Verwaltungssenat. Einer Berufung kann auf Antrag die aufschiebende Wirkung zuerkannt werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40007103","since":"2006-09-01"} -->
@@ -179,8 +178,11 @@ Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG 
 - 4. Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40007104","since":"2006-09-01"} -->
+<!-- {"label":"§ 13","id":"LBG40015676","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 13**
 **Inkrafttreten**
-Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
+(1) Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
+(2) In der Fassung des Gesetzes LGBl. Nr. 79/2013 treten in Kraft:
+- 1. § 5 Abs. 1 mit dem auf die Kundmachung folgenden Tag;
+- 2. § 5 Abs. 3, § 10 Abs. 4 und § 11 Abs. 1 mit 1. Jänner 2014; gleichzeitig entfällt § 11 Abs. 5.

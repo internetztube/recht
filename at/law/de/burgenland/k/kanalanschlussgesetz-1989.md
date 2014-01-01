@@ -144,22 +144,22 @@ Spätestens drei Monate nach Anschluß an die öffentliche Kanalisationsanlage h
 - 6. den Bestimmungen des § 9 Abs. 1 bis 4 oder einer auf Grund des § 9 erlassenen Verordnung eines Gemeinderates zuwiderhandelt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12003832","since":"1990-03-31"} -->
+<!-- {"label":"§ 11","id":"LBG40015317","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 11**
 **Behörden, eigener Wirkungsbereich der Gemeinden**
 (1) Soweit in den Abs. 2 bis 5 nicht anderes bestimmt ist, ist dieses Gesetz von der Gemeinde im eigenen Wirkungsbereich zu vollziehen.
 (2) Für die Verpflichtung der Anschlußpflichtigen nach § 5 Abs. 1 sowie zur Vollziehung der §§ 6 und 10 ist die Bezirksverwaltungsbehörde zuständig.
-(3) Bei bundeseigenen Gebäuden, die öffentlichen Zwecken, wie der Unterbringung von Behörden und Ämtern des Bundes oder von öffentlichen Anstalten - darunter auch Schulen und Spitälern - oder der Kasernen mäßigen Unterbringung von Heeresangehördigen oder sonstigen Bundesbediensteten dienen, fällt die Vollziehung dieses Gesetzes in die mittelbare Bundesverwaltung. Behörde ist der Landeshauptmann.
-(4) Wenn sich Anschlußgrundflächen, Bauten oder sonstige Anlagen auf das Gebiet zweier oder mehrerer Gemeinden erstrecken, ist die Bezirksverwaltungsbehörde, wenn sie sich auf das Gebiet zweier Bezirke erstrecken, ist die Landesregierung Behörde erster Instanz.
-(5) Bei Anschlußgrundflächen, Bauten oder sonstigen Anlagen unmittelbar an der Staatsgrenze, hinsichtlich welcher in Staatsverträgen mit den Nachbarstaaten über die gemeinsame Staatsgrenze besondere Regelungen bestehen, hat die Bezirksverwaltungsbehörde dieses Gesetz in erster Instanz zu vollziehen.
+(3) (Anm.: entfallen mit LGBl. Nr. 79/2013)
+(4) Wenn sich Anschlußgrundflächen, Bauten oder sonstige Anlagen auf das Gebiet zweier oder mehrerer Gemeinden erstrecken, ist die Bezirksverwaltungsbehörde, wenn sie sich auf das Gebiet zweier Bezirke erstrecken, ist die Landesregierung Behörde.
+(5) Bei Anschlußgrundflächen, Bauten oder sonstigen Anlagen unmittelbar an der Staatsgrenze, hinsichtlich welcher in Staatsverträgen mit den Nachbarstaaten über die gemeinsame Staatsgrenze besondere Regelungen bestehen, hat die Bezirksverwaltungsbehörde dieses Gesetz zu vollziehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12003833","since":"1990-03-31"} -->
+<!-- {"label":"§ 12","id":"LBG40015318","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 12**
-**Dingliche Bescheidwirkung**
-Allen Bescheiden nach diesem Gesetz - ausgenommen jenen nach § 10 - kommt insoferne dingliche Wirkung zu, als daraus erwachsene Rechte auch vom Rechtsnachfolger im Eigentum geltend gemacht werden können und daraus erwachsene Pflichten auch vom Rechtsnachfolger im Eigentum zu erfüllen sind.
+**Dingliche Wirkung von Bescheiden und verwaltungsgerichtlichen Entscheidungen**
+Allen Bescheiden und verwaltungsgerichtlichen Entscheidungen nach diesem Gesetz - ausgenommen jenen nach § 10 - kommt insoferne dingliche Wirkung zu, als daraus erwachsene Rechte auch vom Rechtsnachfolger im Eigentum geltend gemacht werden können und daraus erwachsene Pflichten auch vom Rechtsnachfolger im Eigentum zu erfüllen sind.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG12003834","since":"1990-03-31"} -->

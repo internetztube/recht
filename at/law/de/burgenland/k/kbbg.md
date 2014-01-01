@@ -293,13 +293,13 @@ Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kin
 (6) Kommt der Rechtsträger seiner Verpflichtung zur Stilllegung oder Auflassung der Kinderbetreuungseinrichtung nicht unverzüglich nach, hat die Landesregierung die Stilllegung oder Auflassung mit Bescheid zu verfügen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40014559","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 21","id":"LBG40015623","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 21**
 **Inbetriebnahme**
-(1) Die Errichtung, Erweiterung oder bauliche Umgestaltung einer Kinderbetreuungseinrichtung sowie die Verwendung von Gebäuden, einzelner Räume, Liegenschaften oder Liegenschaftsteile für Zwecke einer Kinderbetreuungseinrichtung bedarf - unbeschadet der baurechtlichen Vorschriften - der Bewilligung der Landesregierung. Der Rechtsträger hat der Landesregierung die Fertigstellung unter Bekanntgabe der zum Besuch der Kinderbetreuungseinrichtung gemeldeten Kinder vor Inbetriebnahme rechtzeitig anzuzeigen und zu erklären, dass die Kinderbetreuungseinrichtung entsprechend dem Bewilligungsbescheid betrieben wird. Der Anzeige ist ein Schlussüberprüfungsprotokoll einer gewerberechtlich oder nach dem Ziviltechnikergesetz befugten Fachkraft, einer bzw. eines gerichtlich oder von der Gemeinde beeideten Bausachverständigen oder einer bzw. eines Amtssachverständigen, die bzw. der an der Ausführung der baulichen Maßnahme nicht beteiligt gewesen sein darf, anzuschließen, in dem diese bzw. dieser die bewilligungsgemäße Ausführung bestätigt.
-Anm: Abs. 2 entfällt laut LGBl. Nr. 36/2013
-(3) Ergibt sich nach Aufnahme des Betriebs einer Kinderbetreuungseinrichtung, dass trotz Einhaltung der im Bewilligungsbescheid vorgeschriebenen Auflagen gegen die Verwendung der Gebäude, einzelner Räume oder sonstiger Liegenschaften Bedenken nach diesem Landesgesetz bestehen, ist die Vorschreibung zusätzlicher erforderlicher Auflagen zulässig. Die Vorschreibung zusätzlicher Auflagen ist auch zulässig, wenn in einem bestehenden Kindergarten eine alterserweiterte Gruppe errichtet wird.
+(1) Die Errichtung, Erweiterung oder bauliche Umgestaltung einer Kinderbetreuungseinrichtung sowie die Verwendung von Gebäuden, einzelner Räume, Liegenschaften oder Liegenschaftsteile für Zwecke einer Kinderbetreuungseinrichtung bedarf - unbeschadet der baurechtlichen Vorschriften - der Bewilligung der Landesregierung. Der Rechtsträger hat der Landesregierung die Fertigstellung unter Bekanntgabe der zum Besuch der Kinderbetreuungseinrichtung gemeldeten Kinder vor Inbetriebnahme rechtzeitig anzuzeigen und zu erklären, dass die Kinderbetreuungseinrichtung entsprechend der Bewilligung betrieben wird. Der Anzeige ist ein Schlussüberprüfungsprotokoll einer gewerberechtlich oder nach dem Ziviltechnikergesetz befugten Fachkraft, einer bzw. eines gerichtlich oder von der Gemeinde beeideten Bausachverständigen oder einer bzw. eines Amtssachverständigen, die bzw. der an der Ausführung der baulichen Maßnahme nicht beteiligt gewesen sein darf, anzuschließen, in dem diese bzw. dieser die bewilligungsgemäße Ausführung bestätigt.
+(2) (Anm.: entfallen mit LGBl. Nr. 36/2013)
+(3) Ergibt sich nach Aufnahme des Betriebs einer Kinderbetreuungseinrichtung, dass trotz Einhaltung der in der Bewilligung vorgeschriebenen Auflagen gegen die Verwendung der Gebäude, einzelner Räume oder sonstiger Liegenschaften Bedenken nach diesem Landesgesetz bestehen, ist die Vorschreibung zusätzlicher erforderlicher Auflagen zulässig. Die Vorschreibung zusätzlicher Auflagen ist auch zulässig, wenn in einem bestehenden Kindergarten eine alterserweiterte Gruppe errichtet wird.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40009032","since":"2009-01-01"} -->
@@ -474,11 +474,11 @@ zu verwenden, sofern diese Daten für die Erfüllung der nach diesem Gesetz obli
 (2) Für die Verwendung der Daten kann ein Informationsverbundsystem im Sinne des § 50 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der Fassung des Gesetzes BGBl. I Nr. 57/2013, eingerichtet werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40009466","since":"2010-09-01","amended_by":"LGBl. Nr. 67/2009"} -->
+<!-- {"label":"§ 34","id":"LBG40015624","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 34**
 **Strafbestimmungen**
-(1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 200 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen, zu bestrafen,
+(1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 200 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen, zu bestrafen,
 - 1. wer eine gemäß § 2 Abs. 3 geschützte Bezeichnung verwendet, ohne diese Einrichtung nach den Bestimmungen dieses Landesgesetzes zu führen;
 - 2. wer eine Kinderkrippe, einen Kindergarten oder Hort ohne die dafür erforderliche Bewilligung betreibt;
 - 3. wer eine pädagogische Fachkraft, deren weitere Verwendung untersagt wurde, in der Eigenschaft als pädagogische Fachkraft weiter beschäftigt;
@@ -487,7 +487,7 @@ zu verwenden, sofern diese Daten für die Erfüllung der nach diesem Gesetz obli
 (2) Wer als Elternteil gegen die Besuchspflicht seiner Kinder gemäß § 24 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 100 Euro zu bestrafen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40015625","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 35","id":"LBG40016023","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **§ 35**
 **In- und Außerkrafttreten und Übergangsbestimmungen**

@@ -40,11 +40,11 @@ erreicht werden.
 (4) Die Burgenländische Landesumweltanwaltschaft hat bei der Wahrnehmung ihrer Aufgaben entsprechend ihren Ressourcen eine Prioritätenreihung vorzunehmen. Diese Reihung hat sich am Ausmaß der Umweltbeeinträchtigung oder Umweltverbesserung zu orientieren, wobei jedoch auch bei im Einzelfall weniger erheblichen Beeinträchtigungen oder Verbesserungen auf eine Beispielswirkung, die auf Grund der Vielzahl solcher Einzelfälle entstehen kann, Bedacht zu nehmen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40002844","since":"2002-07-01"} -->
+<!-- {"label":"§ 3","id":"LBG40015875","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 3**
 **Mitwirkung in Verwaltungsverfahren**
-(1) Der Burgenländischen Landesumweltanwaltschaft kommt Parteistellung im Sinne des § 8 AVG in allen Verwaltungsverfahren zu, die auf Grund der im Anhang zu diesem Gesetz angeführten Landesgesetze durchgeführt werden und deren Ausgang erhebliche und dauernde negative Auswirkungen auf die Umwelt im Sinne des § 1 zur Folge haben kann. Sie ist berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt im Sinne des § 1 dienen, als subjektives Recht im Verfahren geltend zu machen und dabei Rechtsmittel zu ergreifen sowie Beschwerden an die Gerichtshöfe öffentlichen Rechts zu erheben. Bei Wahrnehmung ihrer Parteistellung hat sie, soweit dies im Interesse des Umweltschutzes vertretbar ist, auch auf andere Interessen, insbesondere wirtschaftliche und arbeitsmarktpolitische Interessen, Bedacht zu nehmen.
+(1) Der Burgenländischen Landesumweltanwaltschaft kommt Parteistellung im Sinne des § 8 AVG in allen Verwaltungsverfahren zu, die auf Grund der im Anhang zu diesem Gesetz angeführten Landesgesetze durchgeführt werden und deren Ausgang erhebliche und dauernde negative Auswirkungen auf die Umwelt im Sinne des § 1 zur Folge haben kann. Sie ist berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt im Sinne des § 1 dienen, als subjektives Recht im Verfahren geltend zu machen und dabei gegen die in diesen Verfahren ergangenen Entscheidungen Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben. Bei Wahrnehmung ihrer Parteistellung hat sie, soweit dies im Interesse des Umweltschutzes vertretbar ist, auch auf andere Interessen, insbesondere wirtschaftliche und arbeitsmarktpolitische Interessen, Bedacht zu nehmen.
 (2) Die Behörden, die Verwaltungsverfahren im Sinne des Abs. 1 führen, haben nach Einlangen eines Antrags oder nach Aufnahme eines amtswegigen Verfahrens die Burgenländische Landesumweltanwaltschaft über den Gegenstand des Verfahrens nachweislich zu verständigen. Dies gilt nicht für das aufsichtsbehördliche Verfahren zur vereinfachten Widmungsänderung. Verzichtet die Burgenländische Landesumweltanwaltschaft nicht auf ihre Parteistellung, sind ihr die Projektunterlagen oder sonstige Schriftstücke zuzustellen. Findet eine Verhandlung statt, so ist die Burgenländische Landesumweltanwaltschaft zu laden. Die Parteistellung ist auch gegeben, wenn die Verständigung der Burgenländischen Landesumweltanwaltschaft entgegen diesem Absatz unterblieben ist.
 
 ## § 4
@@ -57,12 +57,12 @@ erreicht werden.
 (3) Ein Umweltmissstand im Sinne des Abs. 1 liegt vor, wenn entgegen den Landesgesetzen oder Verordnungen des Landes oder einer Gemeinde die Umwelt im Sinne des § 1 beeinträchtigt wird, die Gefahr einer Beeinträchtigung besteht oder sonst landesgesetzliche Bestimmungen, die dem Interesse des Umweltschutzes dienen, nicht eingehalten werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40002846","since":"2002-07-01"} -->
+<!-- {"label":"§ 5","id":"LBG40015876","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 5**
 **Akteneinsicht und -übermittlung**
 (1) Die mit der Vollziehung landesgesetzlicher Vorschriften befassten Behörden haben der Burgenländischen Landesumweltanwaltschaft die zur Ausübung ihrer gesetzlichen Aufgaben notwendige Unterstützung zu gewähren und die erforderlichen Auskünfte zu erteilen.
-(2) Besteht insbesondere der Verdacht eines Umweltmissstands im Sinne des § 4 Abs. 3, so hat die Burgenländische Landesumweltanwaltschaft das Recht auf Akteneinsicht in allen bereits abgeschlossenen Verwaltungsverfahren, die aufgrund von Landesgesetzen geführt wurden. Bescheide oder Verordnungen, die das zulässige Maß der Umweltbeeinträchtigung oder die besondere Unterschutzstellung der Umwelt festlegen, sind auf Verlangen unverzüglich zu übermitteln.
+(2) Besteht insbesondere der Verdacht eines Umweltmissstands im Sinne des § 4 Abs. 3, so hat die Burgenländische Landesumweltanwaltschaft das Recht auf Akteneinsicht in allen bereits abgeschlossenen Verwaltungsverfahren, die aufgrund von Landesgesetzen geführt wurden. Entscheidungen oder Verordnungen, die das zulässige Maß der Umweltbeeinträchtigung oder die besondere Unterschutzstellung der Umwelt festlegen, sind auf Verlangen unverzüglich zu übermitteln.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40002847","since":"2002-07-01"} -->
@@ -110,13 +110,14 @@ erreicht werden.
 Die Burgenländische Landesumweltanwaltschaft unterliegt nicht der Verpflichtung zur Entrichtung von Landes- oder Gemeindeverwaltungsabgaben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40002852","since":"2002-07-01"} -->
+<!-- {"label":"§ 11","id":"LBG40015877","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 11**
 **Inkrafttretens- und Übergangsbestimmungen**
 (1) Dieses Gesetz tritt mit 1. Juli 2002 in Kraft.
 (2) (Verfassungsbestimmung) § 8 Abs. 6 tritt mit 1. Juli 2002 in Kraft.
 (3) § 3 ist sinngemäß auf anhängige Verfahren anzuwenden, wenn nach den Verwaltungsvorschriften eine Verhandlung durchzuführen ist und diese nach dem 1. September 2002 anberaumt wird.
+(4) § 3 Abs. 1 und § 5 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40002853","since":"2002-07-01"} -->

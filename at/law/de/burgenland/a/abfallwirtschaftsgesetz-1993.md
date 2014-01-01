@@ -686,11 +686,10 @@ Den Beratungen des Prüfungsausschusses ist jedenfalls ein betriebswirtschaftlic
 (2) Die Vertretung des Verbandes in wirtschaftlichen Unternehmungen obliegt dem Verbandsobmann im Einvernehmen mit dem Verbandsobmannstellvertreter. Die Vertreter des Verbandes sind für die genaue Befolgung der vom Verbandsvorstand erteilten Richtlinien und Weisungen verantwortlich und haftbar.
 
 ## § 60
-<!-- {"label":"§ 60","id":"LBG12004999","since":"1994-01-01"} -->
+<!-- {"label":"§ 60","id":"LBG40015409","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 60**
-**Vorstellung**
-Wer durch den Bescheid der Berufungskommission in seinen Rechten verletzt zu sein behauptet, kann innerhalb von zwei Wochen nach Zustellung des Bescheides dagegen eine mit einem begründeten Antrag versehne Vorstellung an die Landesregierung erheben. Der § 77 Abs. 2 bis 6 der Burgenländischen Gemeindeordnung gilt hiebei sinngemäß.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 61
 <!-- {"label":"§ 61","id":"LBG12005000","since":"1994-01-01"} -->
@@ -770,13 +769,13 @@ Die von der Gemeinde oder vom Verband nach diesem Gesetz zu besorgenden Aufgaben
 Die Gemeinden haben dem Verband für die Feststellung der Beitragspflicht nach dem VIII. Abschnitt erforderlichen Auskünfte zu erteilen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40002127","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 69","id":"LBG40015410","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **X. Abschnitt**
 **Straf-, Übergangs- und Schlußbestimmungen**
 **§ 69**
 **Strafbestimmungen**
-(1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
+(1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
 - 1. mit einer Geldstrafe von 730 Euro bis 36.000 Euro, wer
   - a) entgegen § 29 Abs. 1 bewilligungspflichtige Abfallbehandlungsanlagen ohne abfallrechtliche Bewilligung errichtet, betreibt oder wesentlich ändert;
   - b) entgegen § 30 Abs. 5 mit der Errichtung und dem Betrieb einer Anlage vor Eintritt der Rechtskraft der abfallrechtlichen Bewilligung beginnt oder die Auflagen nicht einhält;
@@ -827,7 +826,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 - 2. Richtlinie 2003/35/EG über die Beteiligung der Öffentlichkeit bei der Ausarbeitung bestimmter umweltbezogener Pläne und Programme und zur Änderung der Richtlinien 85/337/EWG und 96/61/EG des Rates in Bezug auf die Öffentlichkeitsbeteiligung und den Zugang zu Gerichten, ABl. Nr. L 156 vom 25. 06. 2003 S. 17.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40008101","since":"2008-01-01","amended_by":"LGBl. Nr. 7/2008"} -->
+<!-- {"label":"§ 71","id":"LBG40015411","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 71**
 **Schlußbestimmungen**
@@ -837,6 +836,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 - 2. Müllgebührengesetz, LGBl. Nr. 4/1975.
 (3) Der Landes-Abfallwirtschaftsplan (§ 7) ist längstens innerhalb von zwei Jahren ab Inkrafttreten dieses Gesetzes zu erstellen und zu veröffentlichen.
 (4) Die Neufassung des § 7 Abs. 1 und 6 sowie die Einfügung des § 7 Abs. 7 und des § 70a durch die Novelle LGBl. Nr. 7/2008 treten mit 1. Jänner 2008 in Kraft.
+(5) Der Einleitungssatz des § 69 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 60.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007497","since":"2000-07-01","amended_by":"LGBl. Nr. 43/2001"} -->

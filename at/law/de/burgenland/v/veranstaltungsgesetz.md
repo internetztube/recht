@@ -282,7 +282,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (4) Die Landesregierung hat jede Änderung oder jedes Erlöschen der Bewilligung von Glückspielautomaten der örtlich zuständigen Bezirksverwaltungsbehörde, im Gebiet der Landeshauptstadt Eisenstadt und der Freistadt Rust der Landespolizeidirektion, sowie der Bundesministerin oder dem Bundesminister für Finanzen unverzüglich nach der Bekanntgabe bekanntzugeben.
 
 ## § 8j
-<!-- {"label":"§ 8j","id":"LBG40013061","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 8j","id":"LBG40015492","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 8j**
 **Besuch eines Automatensalons**
@@ -299,7 +299,7 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
   - c) Wird durch das Beratungsgespräch und die Befragung der Spielerin oder des Spielers über eine allfällige Gefährdung ihres oder seines Existenzminimums die begründete Annahme bestätigt, dass die fortgesetzte und nach Häufigkeit und Intensität unveränderte Teilnahme am Spiel ihr oder sein konkretes Existenzminimum gefährden würde, oder verweigert die Spielerin oder der Spieler das Beratungsgespräch oder die Auskunft, ob eine Gefährdung ihres oder seines Existenzminimums vorliegt, ist die Geschäftsleitung verpflichtet, ihr oder ihm den Besuch des Automatensalons oder der Betriebsräumlichkeiten mit Einzelaufstellung dauernd oder auf eine bestimmte Zeit zu untersagen oder die Anzahl der Besuche einzuschränken.
 (5) Eine über die Einholung der unabhängigen Bonitätsauskünfte, das Beratungsgespräch oder die Befragung der Spielerin oder des Spielers hinausgehende Überprüfungs- und Nachforschungspflicht der Geschäftsleitung besteht nicht.
 (6) Verletzt die Geschäftsleitung ihre vorgeschriebenen Pflichten und beeinträchtigt die Spielerin oder der Spieler durch die deshalb unveränderte Teilnahme am Spiel ihr oder sein konkretes Existenzminimum, haftet die Bewilligungsinhaberin für die dadurch während der unveränderten Teilnahme am Spiel eintretenden Verluste. Die Haftung ist der Höhe nach mit der Differenz zwischen dem nach Verlusten das Existenzminimum unterschreitenden Nettoeinkommen der Spielerin oder des Spielers unter Berücksichtigung seines liquidierbaren Vermögens einerseits und dem Existenzminimum andererseits abschließend beschränkt; höchstens beträgt der Ersatz das konkrete Existenzminimum.
-(7) Die Haftung ist innerhalb von drei Jahren nach dem jeweiligen Verlust gerichtlich geltend zu machen. Die Haftung der Bewilligungsinhaberin besteht nicht, sofern die Spielerin oder der Spieler bei ihrer oder seiner Befragung nicht offensichtlich unrichtige oder unvollständige Angaben macht oder wenn ihr bei der Erfüllung ihrer Pflichten nur leichte Fahrlässigkeit vorwerfbar ist.
+(7) Die Haftung ist innerhalb von drei Jahren nach dem jeweiligen Verlust bei den ordentlichen Gerichten geltend zu machen. Die Haftung der Bewilligungsinhaberin besteht nicht, sofern die Spielerin oder der Spieler bei ihrer oder seiner Befragung nicht offensichtlich unrichtige oder unvollständige Angaben macht oder wenn ihr bei der Erfüllung ihrer Pflichten nur leichte Fahrlässigkeit vorwerfbar ist.
 (8) Den Besucherinnen oder den Besuchern eines Automatensalons ist das Mitführen technischer Hilfsmittel, die geeignet sind, sich oder anderen einen Spielvorteil zu verschaffen, nicht gestattet.
 (9) Ergeben sich begründete Anhaltspunkte dafür, dass eine Person technische Hilfsmittel im Sinne des Abs. 8 mit sich führt, so hat die Geschäftsleitung diese vom Besuch des Automatensalons auszuschließen.
 
@@ -394,14 +394,14 @@ Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, 
 (3) Die Besuchs- und Spielordnung ist vor Anschlag im Automatensalon sowie der Betriebsräumlichkeit der Vertragspartnerin oder des Vertragspartners der Landesregierung bekanntzugeben und darf die Vorschriften dieses Landesgesetzes nicht verletzen.
 
 ## § 8q
-<!-- {"label":"§ 8q","id":"LBG40014366","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
+<!-- {"label":"§ 8q","id":"LBG40015493","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 8q**
 **Behörden**
 (1) Behörden im Sinne des III. Abschnitts sind
 - 1. die Landesregierung für die Verfahren nach §§ 8b, 8c, 8f, 8h, 8i
 - 2. die Bezirksverwaltungsbehörde, in Städten mit eigenem Statut die Landespolizeidirektion, für alle sonstigen Verfahren.
-(2) Gegen Bescheide der Bezirksverwaltungsbehörde oder Landespolizeidirektion kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
+(2) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (3) Der Bundesministerin oder dem Bundesminister für Finanzen kommt in allen Verfahren nach diesem Abschnitt Parteistellung zu. Alle Behörden haben mit der Bundesministerin oder dem Bundesminister für Finanzen in Aufsichtsangelegenheiten verpflichtend zusammenzuarbeiten.
 
 ## § 8r
@@ -629,7 +629,7 @@ Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 30 un
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 10 Abs. 3 bis 6, 11; 14 Abs. 3.; 17 Abs. 1; 19; 20) fallen in deren eigenen Wirkungsbereich.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40014371","since":"2013-03-26","amended_by":"LGBl. Nr. 24/2013"} -->
+<!-- {"label":"§ 25","id":"LBG40015494","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **X. Abschnitt**
 **§ 25**
@@ -665,7 +665,7 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 
 - 28. die Anordnungen der mit der Überwachung betrauten Behörde oder der Organe des öffentlichen Sicherheitsdienstes nicht befolgt,
 - 29. Gegenstände der in § 10 Abs. 7 Z 3 erwähnten Art in Veranstaltungsstätten einbringt (§ 10 Abs. 9),
 - 30. als Veranstalterin oder Veranstalter von pferdesportlichen Veranstaltungen nach den näheren Bestimmungen des § 25a Pferde, die in einem österreichischen Zuchtbuch eingetragen sind oder sonst ihren Ursprung in Österreich haben, gegenüber Pferden, die in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum in einem Zuchtbuch eingetragen sind oder sonst dort ihren Ursprung haben, bevorzugt behandelt oder eine solche Behandlung zuläßt.
-(2) Übertretungen nach Abs. 1 und 3 sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, von der Bezirksverwaltungsbehörde
+(2) Übertretungen nach Abs. 1 und 3 sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, von der Bezirksverwaltungsbehörde
 - 1. in den Fällen der Z 2 bis 9 und 25 bis 30 mit Geldstrafe bis zu 1 450 Euro,
 - 2. in den Fällen der Z 1 und 10 mit Geldstrafe bis zu 3 600 Euro,
 - 3. in den Fällen der Z 11 und 12 mit Geldstrafe bis zu 14 500 Euro,
@@ -690,7 +690,7 @@ zu bestrafen.
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40013079","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+<!-- {"label":"§ 26","id":"LBG40015495","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **XI. Abschnitt**
 **§ 26**
@@ -711,6 +711,7 @@ zu bestrafen.
 (4) Die Änderung des § 5 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 59/2011 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Die im Gesetz in der Fassung der Novelle LGBl. Nr. 2/2012 vorgesehenen Verpflichtungen im Zusammenhang mit der elektronischen Anbindung an die Bundesrechenzentrum GmbH bestehen erst, wenn seitens der Bundesrechenzentrum GmbH eine Anbindung tatsächlich möglich ist.
 (6) Das Gesetz LGBl. Nr. 2/2012 wurde einem Informationsverfahren im Sinne der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG des Europäischen Parlaments und des Rates vom 20. Juli 1998, ABl. Nr. L 217 vom 05.08.1998 S. 18, unterzogen (Notifikationsnummer 2011/303/A).
+(7) § 8j Abs. 7 und § 25 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 8q Abs. 2.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40012698","since":"2011-11-10","amended_by":"LGBl. Nr. 59/2011"} -->

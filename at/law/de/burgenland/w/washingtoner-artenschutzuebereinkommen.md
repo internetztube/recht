@@ -89,15 +89,15 @@ Bescheinigungen auszustellen.
 (10) Zu kennzeichnende Arten und Formen der Kennzeichen können durch Verordnung der Landesregierung näher bestimmt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40002128","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 6","id":"LBG40015882","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 6**
 **Strafbestimmungen**
-(1) Eine Übertretung begeht und ist, wenn keine gerichtlich strafbare Handlung vorliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7.300 Euro zu bestrafen, wer
+(1) Eine Übertretung begeht und ist, wenn keine in die Zuständigkeit der ordentlichen Gerichte fallende strafbare Handlung vorliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7.300 Euro zu bestrafen, wer
 - a) vorsätzlich durch unrichtige oder unvollständige Angaben eine nach diesem Gesetz auszustellende Bescheinigung erschleicht, eine solche fälscht, verfälscht oder mißbräuchlich verwendet;
 - b) der Nachweis- und Meldepflicht gemäß § 4 Abs. 1 und 2 nicht nachkommt;
 - c) ein Kennzeichen gemäß § 5 nicht anbringen läßt, unzulässigerweise entfernt, fälscht, verfälscht oder mißbräuchlich verwendet;
-- d) den auf Grund dieses Gesetzes erlassenen Verordnungen und Bescheiden (§ 4 Abs. 3) zuwiderhandelt;
+- d) den auf Grund dieses Gesetzes erlassenen Verordnungen, Bescheiden und Entscheidungen (§ 4 Abs. 3) zuwiderhandelt;
 - e) Bedingungen und Auflagen gem. § 2 Abs. 5 nicht erfüllt;
 - f) den Organen der Behörde den Zutritt oder die Auskunftserteilung
 verweigert (§ 9).
@@ -134,11 +134,12 @@ Die Naturschutzorgane haben bei der Vollziehung dieses Gesetzes und den auf Grun
 (3) Jedermann ist verpflichtet, den im Abs. 1 genannten Organen auf deren Verlangen Auskünfte, insbesondere Einsicht in die zu führenden Unterlagen sowie in Transport- und Verwahrungsbehältnisse im Rahmen amtlicher Erhebungen in Vollziehung dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen zu erteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12003916","since":"1991-03-01"} -->
+<!-- {"label":"§ 10","id":"LBG40015883","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 10**
 **Inkrafttreten**
-Dieses Gesetz tritt am 1. des der Verlautbarung folgenden Monats in Kraft.
+(1) Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
+(2) § 6 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG12003917","since":"1991-03-01"} -->

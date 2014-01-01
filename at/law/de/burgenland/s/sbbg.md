@@ -163,7 +163,7 @@ Ausbildungen oder Teile von Ausbildungen zur Diplom-Sozialbetreuerin oder zum Di
 Personen, die eine Berufsbezeichnung nach dem § 3 Abs. 7, § 4 Abs. 4 oder § 5 Abs. 2 führen, sind verpflichtet, in regelmäßigen Abständen eine Fortbildung zu absolvieren. Die näheren Bestimmungen der erforderlichen Fortbildung haben durch die Landesregierung mit Verordnung unter Berücksichtigung der Erfordernisse der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, zu erfolgen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40008045","since":"2007-07-01"} -->
+<!-- {"label":"§ 9","id":"LBG40015751","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 9**
 **Untersagung der Führung der Berufsbezeichnung**
@@ -173,7 +173,6 @@ Personen, die eine Berufsbezeichnung nach dem § 3 Abs. 7, § 4 Abs. 4 oder § 5
 - 1. wer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist und
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit der verurteilten Person die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung eines Sozialbetreuungsberufs zu befürchten ist.
 (4) Werden die Nachweise nach Abs. 1 nicht erbracht, hat die Bezirkshauptmannschaft oder bei Städten mit eigenem Statut der Magistrat die Führung der Bezeichnung eines Sozialbetreuungsberufs mit Bescheid zu untersagen. Die Untersagung ist erforderlichenfalls unter Bedingungen oder Befristungen auszusprechen.
-(5) Gegen Bescheide gemäß Abs. 4 kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40008046","since":"2007-07-01"} -->
@@ -208,10 +207,11 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetz
 (2) Personen, die eine Ausbildung oder Teile von Ausbildungen zur Heimhelferin oder zum Heimhelfer unabhängig von der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, erfolgreich abgeschlossen haben und bereits seit zwei Jahren bei Trägern ambulanter Dienste beschäftigt sind, sind berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ bis zum 30. Juni 2009 zu führen. Ab dem 1. Juli 2009 sind sie nur dann berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ zu führen, wenn sie bis zum 30. Juni 2009 eine Ausbildung über die fehlenden theoretischen Ausbildungsteile sowie eine damit in Zusammenhang stehende zusätzliche praktische Ausbildung gemäß § 5 Abs. 3 erfolgreich absolviert haben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40011924","since":"2011-03-24","amended_by":"LGBl. Nr. 24/2011"} -->
+<!-- {"label":"§ 13","id":"LBG40015752","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 13**
 **Inkrafttreten**
 (1) Dieses Gesetz, LGBl. Nr. 74/2007, tritt mit 1. Juli 2007 in Kraft. § 10 tritt frühestens mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Verordnungen aufgrund dieses Gesetzes können ab dem der Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Gesetz in Kraft treten.
 (3) § 3 Abs. 8, § 4 Abs. 5, § 5 Abs. 3, § 7 Abs. 1, der Einleitungsteil zu § 11 sowie § 11 Z 3 in der Fassung des Gesetzes LGBl. Nr. 24/2011 treten mit dem auf die Kundmachung folgenden Tag in Kraft; zugleich tritt § 7 Abs. 2 außer Kraft.
+(4) § 9 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 24/2011 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.

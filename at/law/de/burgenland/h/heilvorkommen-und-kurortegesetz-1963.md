@@ -405,7 +405,7 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 (2) Die Zurücknahme der Anerkennung als Kurort bewirkt die Auflösung des Kurfonds, dessen Vermögen in diesem Fall unter Ausschluß der Liquidation auf die Gemeinden, die dem Kurbezirk angehören, im Verhältnis zu übergehen hat, in dem sie mit ihrem Gebiete dem Kurbezirk angehören. Die das Vermögen des Kurfonds übernehmenden Gemeinden haften für die bei der Vermögensübernahme bestehenden Verbindlichkeiten anteilmäßig und beschränkt auf das übernommene Vermögen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40012122","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 31","id":"LBG40015605","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **3. Abschnitt**
 **Kuranstalten und Kureinrichtungen**
@@ -426,29 +426,26 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 - i) allenfalls angebotene Zusatztherapien den Voraussetzungen des § 1 Abs. 8 bis 10 entsprechen;
 - j) gegen die für den inneren Betrieb der Kuranstalt oder Kureinrichtung vorgesehene Anstaltsordnung (§ 33) keine Bedenken bestehen.
 (5) Wesentliche räumliche Änderungen von Kuranstalten oder Kureinrichtungen sowie wesentliche Änderungen im Leistungsangebot, insbesondere betreffend Zusatztherapien, bedürfen der Bewilligung der Bezirksverwaltungsbehörde. Die Bestimmungen über die Erteilung der Betriebsbewilligung gelten sinngemäß.
-(6) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"LBG40012123","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 31a","id":"LBG40015606","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 31a**
 **Sperre**
 (1) Die Bezirksverwaltungsbehörde hat die Sperre von Kuranstalten oder Kureinrichtungen zu verfügen, wenn diese ohne die im § 31 Abs. 1 oder 5 vorgeschriebene Bewilligung oder entgegen den Bestimmungen des § 32 betrieben werden; sie kann die Sperre von Kuranstalten oder Kureinrichtungen verfügen, wenn die Betriebsbedingungen oder Auflagen des Bewilligungsbescheides nicht erfüllt sind oder die Bestimmungen der Anstaltsordnung (§ 33) nicht eingehalten werden. In letzteren Fällen ist dem Rechtsträger vor Verhängung der Sperre eine für den Kurbetrieb angemessene Frist zur Behebung der Mängel unter Androhung der Sperre einzuräumen. Vor einer solchen Maßnahme ist die zuständige gesetzliche Interessensvertretung zu hören.
 (2) Die Sperre ist auf Antrag aufzuheben, soferne der Mangel behoben wurde.
-(3) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40012124","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 32","id":"LBG40015607","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 32**
 **Verpachtung und sonstiger Rechtsübergang**
 (1) Die Verpachtung oder der Übergang einer Kuranstalt oder Kureinrichtung auf einen anderen Rechtsträger ist der Bezirksverwaltungsbehörde anzuzeigen. Die Bezirksverwaltungsbehörde hat zu prüfen, ob die Voraussetzungen nach § 31 Absatz 4 lit. f gegeben sind, wobei die zuständige gesetzliche Interessensvertretung zu hören ist.
 (2) Falls die Kuranstalt oder Kureinrichtung nach dem Tode des Berechtigten für Rechnung der Witwe auf die Dauer des Witwenstandes weitergeführt wird und die Witwe nicht den Voraussetzungen des § 31 Absatz 4 lit. f entspricht, so hat sie oder, falls sie nicht eigenberechtigt ist, ihr gesetzlicher Vertreter, für die Zeit, während der sie diese Voraussetzungen nicht erfüllt, einen im Sinne des § 31 Absatz 4 lit. f geeigneten Stellvertreter zu bestellen. Falls die Kuranstalt oder Kureinrichtung nach dem Tode des Berechtigten für Rechnung eines minderjährigen erbberechtigten Deszendenten weitergeführt wird, hat der gesetzliche Vertreter bis zur Erreichung der Großjährigkeit des Deszendenten einen im Sinne des § 31 Absatz 4 lit. f geeigneten Stellvertreter zu bestellen. Wenn der Berechtigte sowohl eine Witwe als auch erbberechtigte minderjährige Deszendenten hinterläßt, so haben die Witwe und die gesetzlichen Vertreter der minderjährigen Deszendenten den Stellvertreter gemeinschaftlich zu bestellen.
 (3) Sind bezüglich eines Pächters oder eines anderen Rechtsträgers (Absatz 1) die Voraussetzungen gemäß § 31 Absatz 4 lit. f nicht gegeben, oder wird in den Fällen des Absatzes 2 ein geeigneter Stellvertreter binnen einer Frist von 3 Monaten, gerechnet vom Tode des Berechtigten, nicht bestellt, so hat die Bezirksverwaltungsbehörde den Betrieb zu untersagen oder, falls dies im öffentlichen Interesse nicht angängig ist, auf Kosten und Gefahr des Rechtsträgers einen geeigneten Stellvertreter zu bestellen.
-(4) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40012125","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 33","id":"LBG40015608","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 33**
 **Anstaltsordnung**
@@ -466,7 +463,7 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 - j) Angaben über die zum Schutz der Nichtraucher getroffenen Maßnahmen;
 - k) Angaben über das in der Kuranstalt oder Kureinrichtung gebotene Verhalten;
 - l) Angaben über die Informations- und Beschwerdemöglichkeiten.
-(3) Die Anstaltsordnung und jede wesentliche Änderung derselben ist der Bezirksverwaltungsbehörde anzuzeigen. Wenn binnen zwei Monaten ab dem Einlangen der Anstaltsordnung bei der Bezirksverwaltungsbehörde von dieser keine Bedenken vorgebracht werden, gilt die Anstaltsordnung oder deren Änderung als genehmigt. Im Falle von Bedenken sind diese dem Rechtsträger der Kuranstalt oder Kureinrichtung unter Setzung einer sechs Wochen nicht übersteigenden Frist zur Behebung aufzutragen. Eine Fristverlängerung aus berücksichtigungswürdigen Gründen ist möglich. Werden die Bedenken nicht binnen der gesetzten Frist behoben, ist die Genehmigung der Anstaltsordnung oder deren Änderung mit Bescheid zu versagen. Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
+(3) Die Anstaltsordnung und jede wesentliche Änderung derselben ist der Bezirksverwaltungsbehörde anzuzeigen. Wenn binnen zwei Monaten ab dem Einlangen der Anstaltsordnung bei der Bezirksverwaltungsbehörde von dieser keine Bedenken vorgebracht werden, gilt die Anstaltsordnung oder deren Änderung als genehmigt. Im Falle von Bedenken sind diese dem Rechtsträger der Kuranstalt oder Kureinrichtung unter Setzung einer sechs Wochen nicht übersteigenden Frist zur Behebung aufzutragen. Eine Fristverlängerung aus berücksichtigungswürdigen Gründen ist möglich. Werden die Bedenken nicht binnen der gesetzten Frist behoben, ist die Genehmigung der Anstaltsordnung oder deren Änderung mit Bescheid zu versagen.
 (4) Die Anstaltsordnung ist in den Kuranstalten und Kureinrichtungen so aufzulegen, daß sie für jedermann zugänglich ist.
 
 ## § 34
@@ -486,7 +483,7 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinrichtung ist die Bestimmung des § 11 sinngemäß anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40010561","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
+<!-- {"label":"§ 36","id":"LBG40015609","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **4. Abschnitt**
 **Besondere Bestimmungen**
@@ -495,10 +492,10 @@ Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinric
 (1) Die Landesregierung kann Grundstücke, auf denen eine Heilquelle oder ein Heilpeloid vorhanden ist, samt den zu ihrer Erschließung und Verwertung notwendigen Grundstücken auf Antrag zu Gunsten des Landes, einer Gemeinde oder einer sonstigen öffentlich-rechtlichen Körperschaft enteignen, wenn die Heilquelle oder das Heilpeloid nicht oder offensichtlich unzureichend ausgenützt und auch nicht binnen zwei Jahren nach entsprechender Aufforderung durch die Landesregierung mit einer zureichenden Ausnützung begonnen wird, ihre Ausnützung aber wirtschaftlich möglich und mit Rücksicht auf die Förderung der Volksgesundheit oder die zu gewärtigende Entwicklung eines Landesteiles im öffentlichen Interesse gelegen ist. Ebenso ist eine Enteignung zu Gunsten anderer juristischer oder physischer Personen zulässig, wenn diese bereits mit der Pflege und Verwertung eines Heilvorkommens erfolgreich befaßt waren.
 (2) Grundstücke, die Zwecken dienen, für die auch nach bundesgesetzlicher Regelung ein Enteignungsrecht besteht, können nur enteignet werden, wenn das zur Vollziehung jenes Bundesgesetzes zuständige Bundesministerium mitgeteilt hat, daß von jenem Enteignungsrecht kein Gebrauch gemacht wird.
 (3) Eine Enteignung ist nur zulässig, wenn und insoweit das im Absatz 1 bezeichnete Ziel auf eine andere Art in angemessener Frist nicht erreicht werden kann.
-(4) Auf die Durchführung der Enteignung hat das Eisenbahnenteignungsgesetz, BGBl. Nr. 71/1954, zuletzt geändert mit Bundesgesetz BGBl. Nr. 297/1995 mit nachstehenden Abweichungen sinngemäß Anwendung zu finden:
+(4) Auf die Durchführung der Enteignung hat das Eisenbahn-Enteignungsentschädigungsgesetz - EisbEG, BGBl. Nr. 71/1954, in der Fassung des Gesetzes BGBl. I Nr. 111/2010, mit nachstehenden Abweichungen sinngemäß Anwendung zu finden:
 - a) zur Entscheidung über die Enteignung ist die Landesregierung zuständig;
 - b) im Enteignungsbescheid ist auch die Höhe der Entschädigung festzusetzen, die aufgrund der Schätzung beeideter Sachverständiger zu ermitteln ist;
-- c) jedem der beiden Teile steht es frei, wenn er sich durch die Entscheidung über die Bemessung der Entschädigungssumme benachteiligt erachtet, innerhalb eines Jahres nach der Entscheidung der Landesregierung die Feststellung des Entschädigungsbetrages bei jenem Bezirksgericht zu verlangen, in dessen Sprengel sich der zu enteignende Gegenstand befindet. Mit der Geltendmachung des Anspruches bei Gericht tritt die Entscheidung der Landesregierung hinsichtlich des Anspruches über die Höhe der Enteignungsentschädigung außer Kraft. Ein bei Gericht eingebrachter Antrag kann nur mehr mit Zustimmung des Antragsgegners zurückgezogen werden. In diesem Falle haben, soferne keine andere Vereinbarung getroffen wurde, die im Bescheid der Landesregierung enthaltenen Entschädigungsbeträge als vereinbart zu gelten;
+- c) einer Beschwerde gegen eine Entscheidung gemäß lit. a und b kommt keine aufschiebende Wirkung zu;
 - d) wenn sich die Enteignung auf Anlagen bezieht, deren Betrieb die Durchführung eines bundesgesetzlich geregelten Verfahrens voraussetzt, ist die für die Durchführung dieses Verfahrens zuständige Behörde zu hören;
 - e) die Entschädigung für enteignete Grundstücke hat in erster Linie durch ein entsprechendes Ersatzgrundstück zu erfolgen. Auf Verlangen des Eigentümers ist das ganze Grundstück abzulösen, wenn der nach einer Enteignung verbleibende Rest nicht mehr zweckentsprechend zu nutzen ist.
 
@@ -524,7 +521,7 @@ Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinric
 Anerkennungen und Bewilligungen sowie deren Rücknahme, die die Landesregierung auf Grund dieses Gesetzes erteilt oder verfügt, sowie die Untersagung von Indikationen und therapeutischen Anwendungsformen eines Heilvorkommens im Sinne des § 9 Absatz 3 sind dem Landeshauptmann von der Landesregierung unverzüglich unter Übermittlung einer Abschrift des bezüglichen Bescheides bekanntzugeben.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40012126","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 39","id":"LBG40015610","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 39**
 **Übergangsbestimmungen**
@@ -539,6 +536,7 @@ durchführen zu lassen.
 (6) Die Bestimmungen der §§ 9 Absatz 4 und 13 Absatz 3 gelten auch für Heilvorkommen und Kurorte, die zur Zeit des Inkrafttretens dieses Gesetzes bereits nach den bisher geltenden Vorschriften behördlich anerkannt sind.
 (7) Die im Zeitpunkt des Inkrafttretens dieses Gesetzes in Funktion befindlichen Kurkommissionen (Kurverwaltungen) haben diese Funktion bis zur Konstituierung der nach § 18 zusammengesetzten Kurkommissionen weiter auszuüben, die Konstituierung hat innerhalb eines Zeitraumes von sechs Monaten nach Inkrafttreten dieses Gesetzes zu erfolgen.
 (8) Die vor Inkrafttreten der § 31 Abs. 1, 2 und 4 lit. f und g, § 31 Abs. 5 und 6, § 31a Abs. 1 und 3, § 32 Abs. 1, 3 und 4 und § 33 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 40/2011 den Rechtsträgern von Kuranstalten und Kureinrichtungen erteilten Bewilligungen und Genehmigungen bleiben aufrecht.
+(9) Am 31. Dezember 2013 bei einem ordentlichen Gericht anhängige Entschädigungsverfahren nach § 36 sind nach den Vorschriften vor LGBl. Nr. 79/2013 zu beenden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"LBG40010564","since":"1963-12-01"} -->
@@ -548,7 +546,7 @@ durchführen zu lassen.
 Durch die Bestimmungen dieses Gesetzes werden die Vorschriften des Allgemeinen Sozialversicherungsgesetzes (ASVG), soweit sie in diesen Bestimmungen enthalten sind, die sich auf die Kuranstalten im Sinne dieses Gesetzes beziehen, nicht berührt.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"LBG40010565","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 40a","id":"LBG40015611","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 40a**
 **Eigener Wirkungsbereich der Gemeinde**
@@ -556,15 +554,15 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 - a) Stellung eines Antrages auf Anerkennung als Kurort (§ 12 Abs. 3);
 - b) Abgabe von Stellungnahmen der Gemeinde im Zuge der Festsetzung des Kurbezirkes (§ 16 Abs. 1) und der Erlassung der Kurordnung (§ 29);
 - c) Entsendung von Mitgliedern und Ersatzmitgliedern in die Kurkommission durch den Gemeinderat sowie Abberufung dieser Mitglieder und Ersatzmitglieder (§ 18 Abs. 2 lit. b in Verbindung mit Abs. 3 lit. a, § 18 Abs. 2 lit. c in Verbindung mit Abs. 3 lit. b, letzter Halbsatz, § 18 Abs. 6);
-- d) Stellung eines Antrages auf Enteignung zugunsten einer Gemeinde (§ 36 Abs. 1) und damit im Zusammenhang die Einbringung eines Antrages auf Feststellung des Entschädigungsbetrages durch das zuständige Bezirksgericht (§ 36 Abs. 4 lit. c).
+- d) Stellung eines Antrages auf Enteignung zugunsten einer Gemeinde (§ 36 Abs. 1).
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40012127","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 41","id":"LBG40015612","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **5. Abschnitt**
 **Schlußbestimmungen**
 **§ 41**
-**Inkrafttreten**
+**Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit Beginn des dritten auf seine Kundmachung folgenden Kalendermonates in Kraft.
 (2) Gleichzeitig werden die bisher im Burgenlande geltenden gesetzlichen Bestimmungen über natürliche Heilvorkommen und Kurorte aufgehoben.
 (3) Wo in geltenden landesgesetzlichen Vorschriften auf die Bestimmungen der im Absatz 2 angeführten Gesetze Bezug genommen ist, hat diese Bezugnahme als auf die entsprechenden Bestimmungen des vorliegenden Gesetzes abgeändert zu gelten.
@@ -573,6 +571,7 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 - 1. Der Titel, der Kurztitel und die Abkürzung, §§ 23, 24 lit. a, § 31 Abs. 1, 2 und 4 lit. f und g, § 31 Abs. 5 und 6, § 31a Abs. 1 und 3, § 32 Abs. 1, 3 und 4, § 33 Abs. 3 und § 39 Abs. 8 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 - 2. § 17 Abs. 3 lit. a, §§ 21, 22 Abs. 4, der Einleitungssatz des § 24, § 25 Abs. 1 erster Satz und § 27 treten mit 1. Jänner 2012 in Kraft.
 - 3. Die Kurordnungen für die bestehenden Kurorte gemäß § 29 können im Hinblick auf die Einhebung der Kurtaxe bereits vor dem 1. Jänner 2012 erlassen werden. Diese Verordnungen dürfen frühestens mit 1. Jänner 2012 in Kraft treten.
+(6) § 33 Abs. 3, § 36 Abs. 4, § 39 Abs. 9, § 40a sowie die Überschrift zu § 41 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 31 Abs. 6, § 31a Abs. 3 und § 32 Abs. 4.
 
 ## § 42
 <!-- {"label":"§ 42","id":"LBG12004923","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->

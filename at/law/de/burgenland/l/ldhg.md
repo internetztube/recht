@@ -101,13 +101,11 @@ Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verle
 - f) die Verleihung von Leiterinnen- und Leiterstellen gemäß § 26 Landeslehrer-Dienstrechtsgesetz 1984 mit den damit verbundenen Ernennungen auf eine andere Planstelle gemäß § 8 Landeslehrer-Dienstrechtsgesetz 1984. Der Landesschulrat kann eine Leiterinnen- und Leiterstelle an Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Schulen nur an eine Bewerberin oder einen Bewerber verleihen, die oder der im Besetzungsvorschlag des Kollegiums des Bezirksschulrates und im Besetzungsvorschlag des Kollegiums des Landesschulrates aufscheint. Eine Leiterinnen- und Leiterstelle an Berufschulen kann er nur an eine Bewerberin oder einen Bewerber verleihen, die oder der im Besetzungsvorschlag des Kollegiums des Landesschulrates aufscheint.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12005322","since":"1995-10-11"} -->
+<!-- {"label":"§ 7","id":"LBG40015682","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 7**
-**Instanzenzug**
-(1) Über Berufungen gegen Bescheide des Bezirksschulrates entscheidet der Landesschulrat.
-(2) Über Berufungen gegen Bescheide des Landesschulrates entscheidet die Landesregierung.
-(3) In Angelegenheiten dieses Gesetzes ist gegenüber dem Bezirksschulrat der Landesschulrat und gegenüber diesem die Landesregierung die sachlich in Betracht kommende Oberbehörde.
+**Sachlich in Betracht kommene Oberbehörde**
+In Angelegenheiten dieses Gesetzes ist gegenüber dem Bezirksschulrat der Landesschulrat und gegenüber diesem die Landesregierung die sachlich in Betracht kommende Oberbehörde.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40014543","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
@@ -135,29 +133,16 @@ Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verle
 - c) vier Vertreter der Landeslehrer für Berufsschulen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40014544","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 10","id":"LBG40015683","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 10**
-**Leistungsfeststellungsoberkommission für Landeslehrer für allgemeinbildende Pflichtschulen**
-(1) Zur Entscheidung über Berufungen gegen die Leistungsfeststellung einer Leistungsfeststellungskommission für Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen gemäß § 67 Landeslehrer-Dienstrechtsgesetz 1984 in oberster Instanz ist beim Landesschulrat eine Leistungsfeststellungsoberkommission einzurichten.
-(2) Der Leistungsfeststellungsoberkommission gehören an:
-- a) der Präsident des Landesschulrates oder in seiner Vertretung der Amtsdirektor des Landesschulrates als Vorsitzender;
-- b) der Landesschulinspektor für allgemeinbildende Pflichtschulen;
-- c) ein vom Landeshauptmann bestellter rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung oder dessen in gleicher Weise bestellter Vertreter;
-- d) zwei Vertreter der Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen.
-(3) Wenn es sich um einen Landeslehrer handelt, der in einer Schulklasse mit kroatischer oder ungarischer Unterrichtssprache wirkt, ist der Leistungsfeststellungsoberkommission ein vom Landesschulrat bestellter Vertreter aus dem Kreise jener Landeslehrer, die in Klassen mit kroatischer oder ungarischer Unterrichtssprache unterrichten, als stimmberechtigtes Mitglied beizuziehen.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12005325","since":"1995-10-11"} -->
+<!-- {"label":"§ 11","id":"LBG40015684","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 11**
-**Leistungsfeststellungsoberkommission für Landeslehrer für Berufsschulen**
-(1) Zur Entscheidung über Berufungen gegen die Leistungsfeststellung der Leistungsfeststellungskommission für Landeslehrer für Berufsschulen gemäß § 67 Landeslehrer-Dienstrechtsgesetz 1984 in oberster Instanz ist beim Landesschulrat eine Leistungsfeststellungsoberkommission einzurichten.
-(2) Der Leistungsfeststellungsoberkommission gehören an:
-- a) der Landeshauptmann oder in seiner Vertretung der Leiter der mit den Angelegenheiten der Berufsschulen betrauten Abteilung des Amtes der Landesregierung als Vorsitzender;
-- b) der Landesschulinspektor für allgemeinbildende Pflichtschulen;
-- c) ein vom Landeshauptmann bestellter rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung oder dessen in gleicher Weise bestellter Vertreter;
-- d) zwei Vertreter der Landeslehrer für Berufsschulen.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40014545","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
@@ -187,39 +172,23 @@ Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verle
 (3) Zur Vertretung der durch eine Pflichtwidrigkeit verletzten dienstlichen Interessen sind vom Landeshauptmann ein rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung als Disziplinaranwalt und dessen Stellvertreter zu bestellen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40014546","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 14","id":"LBG40015685","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 14**
-**Disziplinaroberkommission für Landeslehrer für allgemeinbildende Pflichtschulen**
-(1) Zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen in oberster Instanz ist beim Landesschulrat eine Disziplinaroberkommission einzurichten.
-(2) Der Disziplinaroberkommission gehören an:
-- a) der Landeshauptmann oder in seiner Vertretung der Leiter der mit den Angelegenheiten der allgemein-bildenden Pflichtschulen betrauten Abteilung des Amtes der Landesregierung als Vorsitzender;
-- b) der Landesschulinspektor für allgemeinbildende Pflichtschulen;
-- c) ein vom Landeshauptmann bestellter rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung oder dessen in gleicher Weise bestellter Vertreter;
-- d) zwei Vertreter der Landeslehrer für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen sowie für Polytechnische Schulen.
-(3) Der Landeshauptmann hat einen rechtskundigen Beamten des Amtes des Landesschulrates oder des Amtes der Landesregierung als Disziplinaranwalt und dessen Stellvertreter zu bestellen.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12005329","since":"1995-10-11"} -->
+<!-- {"label":"§ 15","id":"LBG40015686","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 15**
-**Disziplinaroberkommission für Landeslehrer für Berufsschulen**
-(1) Zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Landeslehrer für Berufsschulen in oberster Instanz ist beim Landesschulrat eine Disziplinaroberkommission einzurichten.
-(2) Der Disziplinaroberkommission gehören an:
-- a) der Landeshauptmann oder in seiner Vertretung der Leiter der mit den Angelegenheiten der Berufsschulen betrauten Abteilung des Amtes der Landesregierung als Vorsitzender;
-- b) der Landesschulinspektor für allgemeinbildende Pflichtschulen;
-- c) ein vom Landeshauptmann bestellter rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung oder dessen in gleicher Weise bestellter Vertreter;
-- d) zwei Vertreter der Landeslehrer für Berufsschulen.
-(3) Der Landeshauptmann hat einen rechtskundigen Beamten des Amtes des Landesschulrates oder des Amtes der Landesregierung als Disziplinaranwalt und dessen Stellvertreter zu bestellen.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12005330","since":"1995-10-11"} -->
+<!-- {"label":"§ 16","id":"LBG40015687","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 16**
 **Gemeinsame Bestimmungen über die Leistungsfeststellungs- und Disziplinarkommissionen**
-(1) Niemand darf gleichzeitig Mitglied (Ersatzmitglied) einer Leistungsfeststellungskommission und einer im Instanzenzug übergeordneten Leistungsfeststellungsoberkommission sein.
-(2) Niemand darf gleichzeitig Mitglied (Ersatzmitglied) einer Disziplinarkommission und einer im Instanzenzug übergeordneten Disziplinaroberkommission sein.
-(3) Niemand darf gleichzeitig Disziplinaranwalt (oder dessen Stellvertreter) einer Disziplinarkommission und einer im Instanzenzug übergeordneten Disziplinaroberkommission sein.
+(1) bis (3) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (4) Die Vertreter der Landeslehrer sind von der Landesregierung auf Vorschlag des zuständigen Zentralausschusses der Landeslehrer nach Ablauf jeder Gesetzgebungsperiode des Landtages neu zu bestellen; die Funktionsperiode der bestellten Mitglieder endet mit der gültigen Bestellung der neuen Kommissionsmitglieder. Unterläßt der Zentralausschuß innerhalb von zwei Monaten nach der Wahl des Landtages die Ausübung des ihm zustehenden Vorschlagsrechtes, ist die Landesregierung bei der Bestellung der Mitglieder an keinen Vorschlag gebunden.
 (5) Für jeden Vertreter der Landeslehrer ist in gleicher Weise ein Ersatzmitglied zu bestellen. Ein Ersatzmitglied tritt ein, wenn ein Mitglied ausscheidet, verhindert ist oder sich das Verfahren auf das Mitglied selbst bezieht.
 (6) Zu bestellen sind nur definitive Landeslehrer, die eine Leistungsfeststellung gemäß § 66 Abs. 1 Z 1 Landeslehrer-Dienstrechtsgesetz 1984 aufweisen und disziplinär unbescholten sind.
@@ -228,7 +197,7 @@ Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verle
 (9) Wenn es sich um die Leistungsfeststellung oder ein Disziplinarverfahren eines als Landeslehrer angestellten Religionslehrers handelt, steht der betreffenden gesetzlich anerkannten Kirche oder Religionsgesellschaft das Recht zu, anstelle eines durch das Los auszuscheidenden Vertreters der Landeslehrer einen eigenen Vertreter als Mitglied zu entsenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40014547","since":"2013-07-06","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 17","id":"LBG40015688","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 17**
 **Inkrafttreten, Verweise, Außerkrafttreten**
@@ -238,3 +207,5 @@ Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verle
 - 1. § 2 in der Fassung der Z 2 bis 5, § 3 in der Fassung der Z 6 bis 8, § 4 in der Fassung der Z 9 bis 11 und § 6 in der Fassung der Z 12 mit 1. September 2008;
 - 2. §§ 1 bis 6 in der Fassung der Z 1 und §§ 8, 10, 12 und 14 mit 1. September 2012;
 - 3. § 17 Abs. 2 mit dem auf die Kundmachung folgenden Tag.
+(Anm: Sollte richtigkeitshalber Abs. 4 lauten)
+(3) § 7 samt Überschrift in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 7 Abs. 1 und 2, §§ 10, 11, 14 und 15 sowie § 16 Abs. 1 bis 3.

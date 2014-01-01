@@ -118,13 +118,13 @@ Als Bestandteil der Straßen gelten neben den unmittelbar dem Verkehr dienenden 
 (7) Zur Erfüllung der Verpflichtung nach Abs. 4 und Abs. 5 kann jeder Straßenerhalter Vereinbarungen mit anderen Rechtsträgern treffen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40005845","since":"2005-10-01"} -->
+<!-- {"label":"§ 8","id":"LBG40015772","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 8**
 **Schutz der Nachbarinnen und Nachbarn**
 (1) Bei der Planung, beim Bau und der Erhaltung von Straßen ist vorzusorgen, dass Beeinträchtigungen der Nachbarinnen und Nachbarn durch den zu erwartenden Verkehr soweit herabgesetzt werden, als dies durch einen im Hinblick auf den erzielbaren Zweck wirtschaftlich vertretbaren Aufwand erreicht werden kann, sofern nicht die Beeinträchtigung wegen der Art der Nutzung des der Straße benachbarten Geländes zumutbar ist. Subjektive Rechte werden hiedurch nicht begründet.
 (2) Die Vorsorge gegen Beeinträchtigungen der Nachbarinnen und Nachbarn durch den zu erwartenden Verkehr auf Landesstraßen kann auch dadurch erfolgen, dass den Betroffenen Beiträge für die Durchführung von Baumaßnahmen an Wohngebäuden (zB Lärmschutzfenster) zur Verfügung gestellt werden.
-(3) In Fällen, in denen mit wirtschaftlich vertretbarem Aufwand durch Maßnahmen nach Abs. 1 und 2 kein entsprechender Erfolg erzielt werden kann, können mit Zustimmung der Eigentümer Grundstücke oder Grundstücksteile vom zuständigen Straßenerhalter nach den Grundsätzen des § 28 dieses Gesetzes und der §§ 4 bis 8 des Eisenbahnenteignungsgesetzes 1954 eingelöst werden, sofern durch den zu erwartenden Verkehr oder durch Verkehrsbauwerke die Benützung eines auf diesem Grundstück oder Grundstücksteil bestehenden Gebäudes unzumutbar beeinträchtigt wird.
+(3) In Fällen, in denen mit wirtschaftlich vertretbarem Aufwand durch Maßnahmen nach Abs. 1 und 2 kein entsprechender Erfolg erzielt werden kann, können mit Zustimmung der Eigentümer Grundstücke oder Grundstücksteile vom zuständigen Straßenerhalter nach den Grundsätzen des § 28 dieses Gesetzes und des Eisenbahn-Enteignungsentschädigungsgesetzes – EisbEG eingelöst werden, sofern durch den zu erwartenden Verkehr oder durch Verkehrsbauwerke die Benützung eines auf diesem Grundstück oder Grundstücksteil bestehenden Gebäudes unzumutbar beeinträchtigt wird.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40005846","since":"2005-10-01"} -->
@@ -308,12 +308,12 @@ Bauführungen, die in rechtlich zulässiger Weise vor der Erklärung zum Straße
 (6) Die mit der Erklärung zum Straßenplanungsgebiet verbundenen Rechtsfolgen sind auf die Dauer von höchstens drei Jahren befristet; eine einmalige Verlängerung ist bei unvorhersehbaren Schwierigkeiten bis zu drei Jahren zulässig. Mit der Fertigstellung der Landesstraße tritt die Verordnung über die Erklärung zum Straßenplanungsgebiet außer Kraft.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40005862","since":"2005-10-01"} -->
+<!-- {"label":"§ 25","id":"LBG40015773","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 25**
 **Vorarbeiten für Straßenbauten**
 (1) Auf Antrag der Straßenverwaltung hat die Behörde dieser zur Vornahme von Vorarbeiten für den Bau einer Straße die Bewilligung zu erteilen, fremde Grundstücke zu betreten und auf diesen die erforderlichen Bodenuntersuchungen und sonstigen technischen Vorarbeiten gegen Entschädigung auszuführen. Über die zu leistende Entschädigung ist in sinngemäßer Anwendung der §§ 28 und 30 zu entscheiden.
-(2) Über Einwendungen der Grundeigentümer oder Nachbarinnen und Nachbarn gegen die Zulässigkeit einzelner hiebei vorzunehmender Handlungen entscheidet unter Bedachtnahme auf deren Notwendigkeit sowie die möglichste Schonung und den bestimmungsgemäßen Gebrauch des betroffenen Grundstückes die Behörde. Gegen diese Entscheidung ist eine Berufung nicht zulässig.
+(2) Über Einwendungen der Grundeigentümer oder Nachbarinnen und Nachbarn gegen die Zulässigkeit einzelner hiebei vorzunehmender Handlungen entscheidet unter Bedachtnahme auf deren Notwendigkeit sowie die möglichste Schonung und den bestimmungsgemäßen Gebrauch des betroffenen Grundstückes die Behörde.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40005863","since":"2005-10-01"} -->
@@ -350,23 +350,23 @@ Bauführungen, die in rechtlich zulässiger Weise vor der Erklärung zum Straße
 Die Enteignung ist unter Vorlage der zur Beurteilung der Angelegenheit erforderlichen Pläne und sonstigen Behelfe, insbesondere eines Verzeichnisses der zu enteignenden Parzellen mit den Namen und Wohnorten der zu enteignenden Personen und den Ausmaßen der beanspruchten Grundfläche sowie eines Grundbuchsauszuges, von der Straßenverwaltung bei der Behörde zu beantragen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40005867","since":"2005-10-01"} -->
+<!-- {"label":"§ 30","id":"LBG40015774","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 30**
 **Enteignungsverfahren**
-(1) Über die Notwendigkeit, den Gegenstand und Umfang der Enteignung entscheidet die Behörde unter sinngemäßer Anwendung des Eisenbahnenteignungsgesetzes 1954, wobei auch auf die Wirtschaftlichkeit der Bauausführung Rücksicht zu nehmen ist. Kommen hiebei Eisenbahngrundstücke in Betracht, so ist im Einvernehmen mit der Eisenbahnbehörde vorzugehen.
-(2) Der Enteignungsbescheid hat eine Bestimmung über die Höhe der Entschädigung zu enthalten. Diese ist auf Grund der Schätzung eines beeideten unparteiischen Sachverständigen unter Beobachtung der in den §§ 4 bis 8 des Eisenbahnenteignungsgesetzes 1954 aufgestellten Grundsätzen zu ermitteln.
-(3) Gegen die Entscheidung der Behörde über die Notwendigkeit, den Gegenstand und den Umfang der Enteignung ist die Berufung an die Landesregierung zulässig, wenn diese nicht in I. Instanz entschieden hat. Eine Berufung bezüglich der Höhe der im Verwaltungsweg zuerkannten Entschädigung ist unzulässig. Doch steht es jedem der beiden Teile frei, binnen drei Monaten nach Rechtskraft des Enteignungsbescheides die Entscheidung über die Höhe der Entschädigung bei jenem Bezirksgericht zu begehren, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Mit Anrufung des Gerichtes tritt die verwaltungsbehördliche Entscheidung über die Höhe der Entschädigung außer Kraft. Der Antrag auf gerichtliche Festsetzung der Entschädigung kann ohne Zustimmung des Antragsgegners nicht zurückgenommen werden. Bei Zurücknahme des Antrages gilt der im Enteignungsbescheid bestimmte Entschädigungsbetrag als vereinbart.
-(4) Der Vollzug des rechtskräftigen Enteignungsbescheides kann jedoch nicht gehindert werden, sobald der von der Behörde ermittelte Entschädigungsbetrag oder eine Sicherheit für die erst nach Vollzug der Enteignung zu leistende Entschädigung gerichtlich erlegt ist.
-(5) Für das gerichtliche Verfahren zur Ermittlung der Entschädigung, für deren Feststellung im Wege des Übereinkommens sowie für die Wahrnehmung der Ansprüche, welche dritten Personen auf die Befriedigung aus der Entschädigung auf Grund ihrer dinglichen Rechte zustehen, finden die Bestimmungen des Eisenbahnenteignungsgesetzes 1954 sinngemäß Anwendung.
+(1) Über die Notwendigkeit, den Gegenstand und Umfang der Enteignung entscheidet die Behörde unter sinngemäßer Anwendung des Eisenbahn-Enteignungsentschädigungsgesetzes - EisbEG, wobei auch auf die Wirtschaftlichkeit der Bauausführung Rücksicht zu nehmen ist. Kommen hiebei Eisenbahngrundstücke in Betracht, so ist im Einvernehmen mit der Eisenbahnbehörde vorzugehen.
+(2) Die Enteignungsentscheidung hat eine Bestimmung über die Höhe der Entschädigung zu enthalten. Diese ist auf Grund der Schätzung eines beeideten unparteiischen Sachverständigen unter Beobachtung der in den §§ 4 bis 8 des Eisenbahn-Enteignungsentschädigungsgesetzes - EisbEG aufgestellten Grundsätzen zu ermitteln.
+(3) Gegen die Entscheidung der Behörde über die Notwendigkeit, den Gegenstand und den Umfang der Enteignung und die Höhe der Entschädigung ist die Beschwerde an das Landesverwaltungsgericht zulässig. Die aufschiebende Wirkung einer Beschwerde gegen einen Bescheid nach diesem Landesgesetz kann auch dann ausgeschlossen werden, wenn die vorzeitige Vollstreckung aus zwingenden Gründen des öffentlichen Interesses geboten ist und nach Abwägung aller berührten Interessen, insbesondere des volkswirtschaftlichen Interesses mit dem Vollzug oder mit der Ausübung der mit Bescheid eingeräumten Berechtigung für die anderen Parteien kein unverhältnismäßiger Nachteil verbunden wäre. Sofern hinsichtlich des Ausschlusses der aufschiebenden Wirkung in einer gesonderten Entscheidung abgesprochen wird, kommt einer dagegen erhobenen Beschwerde keine aufschiebende Wirkung zu.
+(4) Der Vollzug der rechtskräftigen Enteignungsentscheidung kann jedoch nicht gehindert werden, sobald der von der Behörde ermittelte Entschädigungsbetrag oder eine Sicherheit für die erst nach Vollzug der Enteignung zu leistende Entschädigung gerichtlich erlegt ist.
+(5) Für das gerichtliche Verfahren zur Ermittlung der Entschädigung, für deren Feststellung im Wege des Übereinkommens sowie für die Wahrnehmung der Ansprüche, welche dritten Personen auf die Befriedigung aus der Entschädigung auf Grund ihrer dinglichen Rechte zustehen, finden die Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes - EisbEG sinngemäß Anwendung.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40005868","since":"2005-10-01"} -->
+<!-- {"label":"§ 31","id":"LBG40015775","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 31**
 **Rückübereignung**
-(1) Wird der Enteignungsgegenstand ganz oder zum Teil nicht für den Enteignungszweck verwendet, so kann die Enteignete oder der Enteignete die bescheidmäßige Rückübereignung des Enteignungsgegenstandes bzw. dessen Teiles nach Ablauf von drei Jahren ab Rechtskraft des Enteignungsbescheides bei der Behörde beantragen, die unter sinngemäßer Anwendung der im Enteignungsverfahren zu beachtenden Bestimmungen des § 28 zu entscheiden hat. Dieser Anspruch ist vererblich und veräußerlich. Er erlischt, wenn die Enteignete oder der Enteignete dieses Recht nicht binnen eines Jahres ab nachweislicher Aufforderung durch den Straßenerhalter bei der Behörde geltend macht, spätestens jedoch zehn Jahre nach Rechtskraft des Enteignungsbescheides. Macht der Straßenerhalter glaubhaft, dass die Verwendung des Enteignungsgegenstandes für den Enteignungszweck unmittelbar bevorsteht oder die Verwendung aus Gründen, die der Straßenerhalter nicht zu vertreten hat, vorläufig nicht möglich ist, aber in absehbarer Zeit erfolgen wird, hat die Behörde dem Straßenerhalter eine angemessene, ein Jahr nicht überschreitende Ausführungsfrist zu bestimmen. Bei deren Einhaltung ist der Antrag auf Rückübereignung abzuweisen. Eine Fristsetzung ist unzulässig, wenn den Straßenerhalter an der bislang nicht entsprechenden Verwendung des Enteignungsgegenstandes ein Verschulden trifft.
-(2) Der Bescheid über die Rückübereignung hat auch eine Bestimmung über den Rückersatz der empfangenen Entschädigung zu enthalten. Bei der Festsetzung des Rückersatzes der empfangenen Entschädigung sind wertvermindernde Änderungen am Enteignungsgegenstand zu berücksichtigen, Werterhöhungen nur insoweit, als sie durch einen Aufwand des aus der Enteignung Berechtigten herbeigeführt wurden, doch darf die dem Enteigneten geleistete Entschädigungssumme nicht überschritten werden. Weiters sind auch jene Entschädigungsbeträge zu erstatten, die für Nebenberechtigte (§ 5 Eisenbahnenteignungsgesetz 1954) bestimmt wurden, wenn sich das Nichtaufleben der abgegoltenen Nebenrechte nach der Rückübereignung als werterhöhend auswirkt. Auf die in der Zwischenzeit gezogenen Nutzungen ist keine Rücksicht zu nehmen. Für die geleistete Entschädigung sind keine Zinsen zu berechnen. Bei unbilligen Härten ist für die Leistung des Rückersatzes unter Bedachtnahme auf die wirtschaftliche Leistungsfähigkeit des Enteigneten Ratenzahlung zu bewilligen. Mit Rechtskraft des Rückübereignungsbescheides und vollständiger Leistung oder Sicherstellung des Rückersatzes sind die früheren Rechte und Pflichten des Enteigneten wieder hergestellt und die seit der Enteignung begründeten dinglichen und obligatorischen Rechte hinsichtlich des Enteignungsgegenstandes erloschen.
+(1) Wird der Enteignungsgegenstand ganz oder zum Teil nicht für den Enteignungszweck verwendet, so kann die Enteignete oder der Enteignete die bescheidmäßige Rückübereignung des Enteignungsgegenstandes bzw. dessen Teiles nach Ablauf von drei Jahren ab Rechtskraft der Enteignungsentscheidung bei der Behörde beantragen, die unter sinngemäßer Anwendung der im Enteignungsverfahren zu beachtenden Bestimmungen des § 28 zu entscheiden hat. Dieser Anspruch ist vererblich und veräußerlich. Er erlischt, wenn die Enteignete oder der Enteignete dieses Recht nicht binnen eines Jahres ab nachweislicher Aufforderung durch den Straßenerhalter bei der Behörde geltend macht, spätestens jedoch zehn Jahre nach Rechtskraft der Enteignungsentscheidung. Macht der Straßenerhalter glaubhaft, dass die Verwendung des Enteignungsgegenstandes für den Enteignungszweck unmittelbar bevorsteht oder die Verwendung aus Gründen, die der Straßenerhalter nicht zu vertreten hat, vorläufig nicht möglich ist, aber in absehbarer Zeit erfolgen wird, hat die Behörde dem Straßenerhalter eine angemessene, ein Jahr nicht überschreitende Ausführungsfrist zu bestimmen. Bei deren Einhaltung ist der Antrag auf Rückübereignung abzuweisen. Eine Fristsetzung ist unzulässig, wenn den Straßenerhalter an der bislang nicht entsprechenden Verwendung des Enteignungsgegenstandes ein Verschulden trifft.
+(2) Die Entscheidung über die Rückübereignung hat auch eine Bestimmung über den Rückersatz der empfangenen Entschädigung zu enthalten. Bei der Festsetzung des Rückersatzes der empfangenen Entschädigung sind wertvermindernde Änderungen am Enteignungsgegenstand zu berücksichtigen, Werterhöhungen nur insoweit, als sie durch einen Aufwand des aus der Enteignung Berechtigten herbeigeführt wurden, doch darf die dem Enteigneten geleistete Entschädigungssumme nicht überschritten werden. Weiters sind auch jene Entschädigungsbeträge zu erstatten, die für Nebenberechtigte (Eisenbahn-Enteignungsentschädigungsgesetz - EisbEG) bestimmt wurden, wenn sich das Nichtaufleben der abgegoltenen Nebenrechte nach der Rückübereignung als werterhöhend auswirkt. Auf die in der Zwischenzeit gezogenen Nutzungen ist keine Rücksicht zu nehmen. Für die geleistete Entschädigung sind keine Zinsen zu berechnen. Bei unbilligen Härten ist für die Leistung des Rückersatzes unter Bedachtnahme auf die wirtschaftliche Leistungsfähigkeit des Enteigneten Ratenzahlung zu bewilligen. Mit Rechtskraft des der Rückübereignungsentscheidung und vollständiger Leistung oder Sicherstellung des Rückersatzes sind die früheren Rechte und Pflichten des Enteigneten wieder hergestellt und die seit der Enteignung begründeten dinglichen und obligatorischen Rechte hinsichtlich des Enteignungsgegenstandes erloschen.
 (3) Die dinglich und obligatorisch Berechtigten am Enteignungsgegenstand, deren Rechte durch die Enteignung erloschen sind, sind von der Einleitung des Verfahrens nach Abs. 1 zu verständigen; soweit sie der Behörde nicht bekannt sind, hat die Verständigung durch öffentliche Bekanntmachung zu erfolgen. Beantragen sie innerhalb von drei Monaten die Wiederherstellung ihrer Rechte, sind ihnen diese in sinngemäßer Anwendung der Abs. 1 und 2, auch hinsichtlich des Rückersatzes der empfangenen Entschädigung, im Rückübereignungsbescheid zuzuerkennen.
 (4) Bezüglich der Bestimmung über den Rückersatz der empfangenen Entschädigung (Abs. 2) ist § 30 Abs. 3 sinngemäß anzuwenden. Die Herstellung des ordnungsgemäßen Grundbuchstandes ist von der Behörde zu veranlassen.
 (5) Bis zum Erlöschen des Rückübereignungsanspruches nach Abs. 1 ist die Veräußerung des Enteignungsgegenstandes unzulässig, es sei denn, der Rückübereignungsberechtigte hätte zuvor rechtsverbindlich auf seinen Anspruch verzichtet. Für Schäden, die durch eine Veräußerung entgegen dieser Bestimmung entstehen, hat der Straßenerhalter volle Genugtuung (§ 1323 ABGB) zu leisten.
@@ -499,7 +499,7 @@ Auf Antrag der Straßenverwaltung kann die Behörde, wenn es Rücksichten des Be
 (2) Die §§ 10a bis 10d, 10e Abs. 1, §§ 10f und 10g des Burgenländischen Raumplanungsgesetzes sind sinngemäß anzuwenden. Der Umweltbericht hat Teil des nach § 37d Abs. 1 mit dem Entwurf des Aktionsplanes aufzulegenden Erläuterungsberichtes zu sein. Die Erklärung nach § 10f Abs. 2 des Burgenländischen Raumplanungsgesetzes ist gemeinsam mit dem Aktionsplan nach § 37d Abs. 4 zu veröffentlichen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40007625","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+<!-- {"label":"§ 38","id":"LBG40015776","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **VII. Abschnitt**
 **Zuständigkeiten; Straf-, Übergangs- und Schlussbestimmungen**
@@ -511,7 +511,8 @@ Behörden im Sinne dieses Gesetzes sind, sofern dieses Gesetz nicht etwas andere
   - a) für Verfahren nach § 25, sofern sich diese nicht auf Landesstraßen beziehen,
   - b) für Enteignungsverfahren gemäß den §§ 27 bis 31, soweit sich diese auf Verkehrsflächen der Gemeinden beziehen, und
   - c) zur Handhabung des Verwaltungsstrafrechts,
-- 3. der Bürgermeister für alle sonstigen Verfahren betreffend Verkehrsflächen der Gemeinden und öffentliche Privatstraßen, soweit nach den gemeindeorganisationsrechtlichen Bestimmungen nicht der Gemeinderat zuständig ist.
+- 3. der Bürgermeister für alle sonstigen Verfahren betreffend Verkehrsflächen der Gemeinden und öffentliche Privatstraßen, soweit nach den gemeindeorganisationsrechtlichen Bestimmungen nicht der Gemeinderat zuständig ist,
+- 4. das Landesverwaltungsgericht.
 
 ## § 39
 <!-- {"label":"§ 39","id":"LBG40005876","since":"2005-10-01"} -->
@@ -531,11 +532,11 @@ Behörden im Sinne dieses Gesetzes sind, sofern dieses Gesetz nicht etwas andere
 (2) Die in § 6 Abs. 2 enthaltenen Aufgaben, insoweit diese den Bau und die Umlegung von Landesstraßen betreffen, ausgenommen die Stellungnahme der Gemeinde, und die in § 26 Abs. 3 enthaltenen Aufgaben sind jedoch im übertragenen Wirkungsbereich zu besorgen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40005878","since":"2005-10-01"} -->
+<!-- {"label":"§ 41","id":"LBG40015777","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 41**
 **Strafbestimmungen**
-Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung oder einen durch die straßenpolizeilichen Vorschriften zu ahndenden Tatbestand bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2.000 Euro zu bestrafen, wer
+Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung oder einen durch die straßenpolizeilichen Vorschriften zu ahndenden Tatbestand bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2.000 Euro zu bestrafen, wer
 - a) entgegen einem Bescheid nach § 3 Abs. 7 unzulässige Behinderungen des Gemeingebrauches nicht beseitigt;
 - b) als Grundeigentümerin oder Grundeigentümer die im § 26 Abs. 1 angeführten Duldungspflichten vorsätzlich missachtet;
 - c) amtliche oder vom Straßenerhalter angebrachte Vermessungsmarken oder für den Bau, die Erhaltung oder Benützung einer öffentlichen Straße erforderliche Zeichen oder gemäß § 26 angebrachte Wegweiser oder Markierungszeichen vorsätzlich entfernt oder beschädigt;
@@ -550,7 +551,7 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fal
 - l) entgegen § 37 Abs. 2 Straßengrund unbefugt benutzt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40007651","since":"2007-03-22","amended_by":"LGBl. Nr. 20/2007"} -->
+<!-- {"label":"§ 42","id":"LBG40015778","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 42**
 **Übergangsbestimmungen**
@@ -559,16 +560,16 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fal
 (3) Im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehende Eisenbahnzufahrtsstraßen gemäß § 36 des Straßenverwaltungsgesetzes für das Burgenland, LGBl. Nr. 43/1927, bleiben als solche bis zu deren Auflassung (Abs. 4) bestehen. Hinsichtlich der Kostentragung für den weiteren Ausbau und die Erhaltung derselben gilt, dass die Eisenbahnunternehmung zu den Bau- und Erhaltungskosten ein Drittel beizutragen hat, sofern nicht auf Grund eines besonderen Rechtstitels andere Verpflichtungen zu Leistungen für diese Zwecke bestehen.
 (4) Die Auflassung von im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Eisenbahnzufahrtsstraßen erfolgt durch Verordnung der Landesregierung.
 (5) Nach der alten Rechtslage gewidmete Landesstraßen und Gemeindestraßen behalten diese Eigenschaft bis zu einer allfälligen Aufhebung der Widmung durch eine Verordnung gemäß § 5 Abs. 3. Wege, deren Errichtung durch das Güterwegeausbauprogramm gefördert wurde, gelten als Güterwege.
-(6) Derzeit nach dem Bundesstraßengesetz 1971 anhängige Verwaltungsverfahren bezüglich der Straßen, die mit dem Bundesstraßenübertragungsgesetz BGBl. I Nr. 50/2002 dem Land Burgenland übertragen wurden, sind nach den Bestimmungen dieses Gesetzes unter Berücksichtigung der bisherigen Verfahrensergebnisse fortzuführen. Auch für Rückübereignungsansprüche hinsichtlich für Bundesstraßenzwecke enteigneter - aber nunmehr dem Land Burgenland übertragenen - Liegenschaften gelten die Bestimmungen des Burgenländischen Straßengesetzes 2004.
+(6) Derzeit nach dem Bundesstraßengesetz 1971 anhängige Verwaltungsverfahren bezüglich der Straßen, die mit dem Bundesstraßenübertragungsgesetz BGBl. I Nr. 50/2002 dem Land Burgenland übertragen wurden, sind nach den Bestimmungen dieses Gesetzes unter Berücksichtigung der bisherigen Verfahrensergebnisse fortzuführen. Auch für Rückübereignungsansprüche hinsichtlich für Bundesstraßenzwecke enteigneter - aber nunmehr dem Land Burgenland übertragenen - Liegenschaften gelten die Bestimmungen des Burgenländischen Straßengesetzes 2005.
 (7) Trassenverordnungen gemäß § 4 BStG für Straßen, die mit dem Bundesstraßenübertragungsgesetz BGBl. I Nr. 50/2002 dem Land Burgenland übertragen wurden, aber noch nicht fertiggestellt wurden, gelten als Verordnungen der Landesregierung.
 (8) Dieses Landesgesetz wurde einem Informationsverfahren im Sinn der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998, geändert durch die Richtlinie 98/48/EG des Europäischen Parlaments und des Rates vom 20. Juli 1998 unterzogen.
 (9) § 7 Abs. 2a in der Fassung des Gesetzes LGBl. Nr. 11/2007 gilt nur für Planungen von Straßen, mit deren Bau erst nach dem 1. März 2007 begonnen wird.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40005880","since":"2005-10-01"} -->
+<!-- {"label":"§ 43","id":"LBG40015779","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 43**
-**Wirksamkeitsbeginn; Außerkrafttreten von Rechtsvorschriften; Verweisungen**
+**Inkrafttreten, Außerkrafttreten, Verweisungen**
 (1) § 12 Abs. 6 tritt mit 1. April 2002 und die sonstigen Bestimmungen dieses Gesetzes treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (2) Mit Inkrafttreten dieses Gesetzes werden folgende Vorschriften, soweit sie im Bereich des Landes Burgenland noch in Geltung stehen, aufgehoben:
 - a) das Straßenverwaltungsgesetz vom 15.1.1926, LGBl. Nr. 43/1927;
@@ -578,11 +579,12 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fal
 - e) das Bundesgesetz vom 8.7.1921, BGBl. Nr. 387, betreffend die Bundesstraßen, BGBl. Nr. 387/1921 in der Fassung GBlfLÖ Nr. 7/1940;
 - f) das Gesetz vom 15.12.1949, betreffend die Bildung eines Fonds zum Ausbau und zur Instandhaltung der Landesstraßen II. Ordnung (Bezirksstraßenfondsgesetz), LGBl. Nr. 3/1950 in der Fassung LGBl. Nr. 4/1952;
 (3) Sofern auf Bundesgesetze verwiesen wird, gelten diese in folgender Fassung:
-- a) Straßenverkehrsordnung 1960, BGBl. Nr. 159/1960, zuletzt geändert durch das Gesetz BGBl. I Nr. 52/2005;
-- b) Bundesstraßengesetz 1971, BGBl. Nr. 286/1971, zuletzt geändert durch das Gesetz BGBl. I Nr. 154/2004,
-- c) Eisenbahnenteignungsgesetz 1954, BGBl. Nr. 71/1954, zuletzt geändert durch das Gesetz BGBl. I Nr. 112/2003,
-- d) Allgemeines bürgerliches Gesetzbuch (ABGB), JGS 946/1811, zuletzt geändert durch das Gesetz BGBl. I Nr. 51/2005.
-- e) Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. I Nr. 51/1991, zuletzt geändert durch das Gesetz BGBl. Nr. 10/2004
+- a) Straßenverkehrsordnung 1960 - StVO 1960, BGBl. Nr. 159/1960, in der Fassung des Gesetzes BGBl. I Nr. 39/2013;
+- b) Bundesstraßengesetz 1971 - BStG 1971, BGBl. Nr. 286/1971, in der Fassung des Gesetzes BGBl. I Nr. 96/2013;
+- c) Eisenbahn-Enteignungsentschädigungsgesetz - EisbEG, BGBl. Nr. 71/1954, in der Fassung des Gesetzes BGBl. I Nr. 111/2010;
+- d) Allgemeines bürgerliches Gesetzbuch (ABGB), JGS 946/1811, in der Fassung des Gesetzes BGBl. I Nr. 50/2013;
+- e) Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. I Nr. 51/1991, in der Fassung des Gesetzes BGBl. I Nr. 33/2013.
+(4) § 8 Abs. 3, § 25 Abs. 2, § 30 Abs. 1 bis 5, § 31 Abs. 1 bis 3, § 38 Z 3 und 4, § 41 Abs. 1, § 42 Abs. 6, die Überschrift zu § 43 und § 43 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"LBG40007632","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->

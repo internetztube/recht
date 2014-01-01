@@ -215,13 +215,12 @@ Die Verordnung über die Anordnung der Volksbefragung und eine Information über
 (4) Die Gemeindewahlbehörde (Stadtwahlbehörde) hat die Personen, gegen deren Aufnahme in die Stimmlisten Einspruch erhoben wurde, hievon spätestens am Tage nach dem Einlangen des Einspruches unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich oder schriftlich Einwendungen an die Gemeindewahlbehörde (Stadtwahlbehörde) zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen drei Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) eingebracht oder vorgebracht werden. Die Namen der Einspruchswerber unterliegen dem Amtsgeheimnis.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG12003198","since":"1988-10-12"} -->
+<!-- {"label":"§ 18","id":"LBG40015581","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 18**
 **Entscheidung über Einsprüche**
 (1) Über Einsprüche hat die Gemeindewahlbehörde (Stadtwahlbehörde) binnen zehn Tagen mit Bescheid zu entscheiden. Der Bescheid ist dem Einspruchswerber sowie dem durch die Entscheidung Betroffenen nachweislich zuzustellen.
 (2) Verspätet eingelangte Einsprüche sind von der Gemeindewahlbehörde (Stadtwahlbehörde) zurückzuweisen.
-(3) Gegen die Entscheidung der Gemeindewahlbehörde (Stadtwahlbehörde) ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG12003199","since":"1988-10-12"} -->
@@ -795,7 +794,7 @@ Die im Verfahren nach diesem Gesetz erforderlichen Eingaben und sonstigen Schrif
 Für die in den §§ 8 Abs. 3 lit. b und c, 49 Abs. 1 lit. a und b, 50 Abs. 2 lit. b und 51 Abs. 1 geforderte Anzahl der zum Gemeinderat Wahlberechtigten ist die Anzahl der anläßlich der letzten Wahl zum jeweiligen Gemeinderat endgültig Wahlberechtigten und für die im § 61 Abs. 1 geforderte Anzahl die Anzahl der in den abgeschlossenen Stimmlisten (§ 58) eingetragenen Stimmberechtigten maßgebend.
 
 ## § 67
-<!-- {"label":"§ 67","id":"LBG40002139","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 67","id":"LBG40015582","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 67**
 **Strafbestimmungen**
@@ -805,5 +804,12 @@ Für die in den §§ 8 Abs. 3 lit. b und c, 49 Abs. 1 lit. a und b, 50 Abs. 2 li
 - c) die Anordnungen des Leiters der Wahlbehörde zur Aufrechterhaltung der Ruhe und Ordnung bei der Abstimmungshandlung nicht befolgt (§§ 27 und 58),
 - d) Wörter, Bemerkungen oder Zeichen auf Stimmkuverts anbringt (§§ 31 und 58),
 - e) unbefugt amtliche Stimmzettel (§§ 32 und 59) oder dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt.
-(2) Übertretungen nach Abs. 1 sind, wenn keine gerichtlich strafbare Handlung vorliegt, von der Bezirksverwaltungsbehörde bis zu 730 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen.
+(2) Übertretungen nach Abs. 1 sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 730 Euro zu bestrafen.
 (3) Bei Übertretungen nach Abs. 1 lit. e können die betreffenden Stimmzettel für verfallen erklärt werden.
+
+## § 68
+<!-- {"label":"§ 68","id":"LBG40015580","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+
+**§ 68**
+**Inkrafttreten, Außerkrafttreten**
+§ 67 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 18 Abs. 3.

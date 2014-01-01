@@ -399,7 +399,7 @@ Umweltinformationen sind sämtliche Informationen in schriftlicher, visueller, a
 (2) Hat sich die oder der Betroffene gegen eine Mitteilung ausgesprochen und werden die begehrten Informationen nach Prüfung der Begründung des Geheimhaltungsinteresses und Vornahme der Interessenabwägung gemäß § 20 Abs. 2, 3 und 4 mitgeteilt, so ist die oder der Betroffene von der Mitteilung an die oder den Informationssuchenden schriftlich zu verständigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40007540","since":"2007-03-01"} -->
+<!-- {"label":"§ 22","id":"LBG40015613","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 22**
 **Rechtsschutz**
@@ -409,11 +409,8 @@ Umweltinformationen sind sämtliche Informationen in schriftlicher, visueller, a
 - 3. wenn die zur Mitteilung zuständige Stelle ein Organ eines sonstigen Selbstverwaltungskörpers oder eine natürliche oder juristische Person des Privatrechts ist, die der Kontrolle des Selbstverwaltungskörpers unterliegt, das jeweils zur Vertretung nach außen berufene Organ,
 - 4. wenn die zur Mitteilung zuständige Stelle die Bezirksverwaltungsbehörde ist, die Bezirksverwaltungsbehörde,
 - 5. in allen anderen Fällen die Landesregierung.
-(2) Als Verfahrensordnung, nach der der Bescheid zu erlassen ist, gilt das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), sofern nicht für die Sache, in der die Auskunft erteilt wird, ein anderes Verfahrensgesetz anzuwenden ist.
-(3) Eine informationspflichtige Stelle im Sinne des § 17 Abs. 1, die zur Erlassung von Bescheiden nicht befugt ist, hat Anträge im Sinne des Abs. 1 ohne unnötigen Aufschub an die nach Abs. 1 Z 1 bis 5 zuständige Stelle weiterzuleiten oder die Antragstellerin oder den Antragsteller an diese zu verweisen.
-(4) Über Berufungen entscheidet der Unabhängige Verwaltungssenat. Dies gilt nicht für Bescheide, die im eigenen Wirkungsbereich der Gemeinde erlassen werden.
-(5) Der Unabhängige Verwaltungssenat erkennt über Beschwerden von Betroffenen, die behaupten, durch die Mitteilung in ihren Rechten verletzt worden zu sein.
-(6) In Angelegenheiten nach diesem Gesetz entscheidet der Unabhängige Verwaltungssenat durch Kammern, die aus drei Mitgliedern bestehen.
+(2) Eine informationspflichtige Stelle im Sinne des § 17 Abs. 1, die zur Erlassung von Bescheiden nicht befugt ist, hat Anträge im Sinne des Abs. 1 ohne unnötigen Aufschub an die nach Abs. 1 Z 1 bis 5 zuständige Stelle weiterzuleiten oder die Antragstellerin oder den Antragsteller an diese zu verweisen.
+(3) Behauptet eine Betroffene oder ein Betroffener, durch die Mitteilung in ihren oder seinen Rechten verletzt worden zu sein, ist auf deren oder dessen Antrag ein Bescheid zu erlassen. Abs. 1 dritter Satz und Abs. 2 sind sinngemäß anzuwenden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40007541","since":"2007-03-01"} -->
@@ -459,7 +456,7 @@ Begehren auf Mitteilungen und Mitteilungen von Umweltinformationen nach diesem L
 Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungsbereich der Gemeinden zu besorgen, als diese landesgesetzlich übertragene Aufgaben im Bereich des Umweltschutzes im Rahmen des eigenen Wirkungsbereiches wahrnehmen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40007545","since":"2007-03-01"} -->
+<!-- {"label":"§ 27","id":"LBG40015614","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **5. Abschnitt**
 **Gemeinsame Bestimmungen für den 2. und 3. Abschnitt**
@@ -468,27 +465,26 @@ Die Umweltinformationen nach diesem Landesgesetz sind soweit im eigenen Wirkungs
 (1) Die zuständige Behörde im Sinne des 2. und 3. Abschnitts dieses Gesetzes ist die Bezirksverwaltungsbehörde.
 (2) Bedarf eine Anlage oder ein Betrieb auch einer Bewilligung nach Burgenländischen Landesgesetzen, in denen die Landesregierung als sachlich und örtlich zuständige Behörde normiert ist, ist die Behörde im Sinne des 2. und 3. Abschnitts dieses Gesetzes die Landesregierung.
 (3) Die Behörde hat das Verfahren sowie die Vorschreibung von Auflagen, Befristungen und Bedingungen mit den anderen zuständigen Behörden zu koordinieren, wenn nach anderen Rechtsvorschriften für die Errichtung, den Betrieb oder die Auflassung einer Anlage im Sinne des § 3 Abs. 2 Z 3 oder eines Betriebs im Sinne des § 3 Abs. 3 Z 1 eine Genehmigung, eine Bewilligung oder ein sonstiger Bescheid oder eine Anzeige erforderlich ist.
-(4) Gegen Bescheide einer Behörde gemäß Abs. 1 und 2 kann Berufung an den Unabhängigen Verwaltungssenat des Landes Burgenland erhoben werden. Die Bestimmungen des Art. 12 Abs. 3 Bundes-Verfassungsgesetz (B-VG), BGBl. Nr. 1/1930, zuletzt geändert durch das Verfassungsgesetz BGBl. I Nr. 121/2005, bleiben davon unberührt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40007546","since":"2007-03-01"} -->
+<!-- {"label":"§ 28","id":"LBG40015615","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 28**
 **Überwachung und Berichtspflichten**
-(1) Den Organen der Behörde sowie den zugezogenen Sachverständigen ist zur Überprüfung, ob die Bestimmungen des 2. und 3. Abschnitts dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen oder Bescheide eingehalten werden, Zutritt zu allen in Betracht kommenden Teilen von Liegenschaften und Anlagen zu ermöglichen, Einsicht in die betreffenden Unterlagen zu gewähren und die erforderliche Auskunft zu erteilen.
+(1) Den Organen der Behörde sowie den zugezogenen Sachverständigen ist zur Überprüfung, ob die Bestimmungen des 2. und 3. Abschnitts dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen oder Entscheidungen eingehalten werden, Zutritt zu allen in Betracht kommenden Teilen von Liegenschaften und Anlagen zu ermöglichen, Einsicht in die betreffenden Unterlagen zu gewähren und die erforderliche Auskunft zu erteilen.
 (2) Wer nach dem 2. und 3. Abschnitt dieses Gesetzes oder auf Grund darauf beruhender behördlicher Anordnungen verpflichtet ist, Messungen oder andere geeignete Verfahren zur Bestimmung von Emissionen aus der Anlage durchzuführen und darüber Aufzeichnungen zu führen, hat diese Aufzeichnung regelmäßig der Behörde in geeigneter Form zu übermitteln, soweit dies zur Erfüllung gemeinschaftsrechtlicher Berichtspflichten erforderlich ist. Die Ergebnisse der Überwachung der Emissionen müssen der Öffentlichkeit zur Verfügung stehen, soweit Betriebs- und Geschäftsgeheimnisse davon nicht berührt werden.
 (3) Die Inhaberin oder der Inhaber einer Anlage im Sinne des § 3 Abs. 2 Z 3 oder eines Betriebs im Sinne des § 3 Abs. 3 Z 1 hat der Behörde unverzüglich alle Störungen und Unfälle mit erheblichen Umweltauswirkungen zu melden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40007547","since":"2007-03-01"} -->
+<!-- {"label":"§ 29","id":"LBG40015616","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 29**
 **Strafbestimmungen**
-(1) Eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 3 500 Euro zu bestrafen ist, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, wer
+(1) Eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 3 500 Euro zu bestrafen ist, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, wer
 - 1. eine Anlage, die nach dem 2. Abschnitt dieses Gesetzes bewilligungspflichtig ist, ohne die dafür erforderliche Bewilligung gemäß § 4 Abs. 1 errichtet, betreibt oder wesentlich ändert;
 - 2. entgegen § 4 Abs. 3 eine Änderung nicht anzeigt oder eine Anlage ohne oder entgegen der behördlichen Kenntnisnahme gemäß § 7 Abs. 4 betreibt;
 - 3. Vorhaben abweichend von Bewilligungen gemäß § 7 Abs. 1 oder behördlichen Kenntnisnahmen gemäß § 7 Abs. 4, die auf Grund dieses Gesetzes erteilt worden sind, ausführt;
-- 4. die in Bescheiden, die auf Grund des 2. Abschnitts dieses Gesetzes ergangen sind, enthaltenen Aufträge nicht befolgt;
+- 4. die in Entscheidungen, die auf Grund des 2. Abschnitts dieses Gesetzes ergangen sind, enthaltenen Aufträge nicht befolgt;
 - 5. entgegen § 12 Abs. 2 der Behörde die Auflassung einer Anlage nicht entsprechend anzeigt;
 - 6. gegen die Pflichten aus § 9 Abs. 1 und § 28 Abs. 1 und 3 verstößt;
 - 7. entgegen § 13 Abs. 1 nicht alle nach dem Stand der Technik notwendigen Maßnahmen ergreift, um schwere Unfälle zu verhüten und deren Folgen für Mensch und Umwelt zu begrenzen;
@@ -542,7 +538,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 S. 26.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40007551","since":"2007-03-01"} -->
+<!-- {"label":"§ 33","id":"LBG40015617","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 33**
 **In-Kraft-Treten, Außer-Kraft-Treten**
@@ -550,6 +546,7 @@ S. 26.
 (2) Mit In-Kraft-Treten dieses Gesetzes treten folgende landesgesetzliche Rechtsvorschriften außer Kraft:
 - 1. Gesetz über integrierte Vermeidung und Verminderung der Umweltverschmutzung (Burgenländisches IPPC-Anlagengesetz - Bgld. IAG), LGBl. Nr. 65/2005;
 - 2. Gesetz über den Zugang zu Informationen über die Umwelt (Burgenländisches Umweltinformationsgesetz 2001 - Bgld. UIG - 2001), LGBl. Nr. 30.
+(3) § 22 Abs. 2 und 3, § 28 Abs. 1 und § 29 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 22 Abs. 4 bis 6 sowie § 27 Abs. 4.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40007552","since":"2007-03-01"} -->

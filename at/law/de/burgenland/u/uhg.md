@@ -20,7 +20,7 @@ language_status: "official"
 Ziel dieses Gesetzes ist, auf der Grundlage des Verursacherprinzips einen Rahmen für die Umwelthaftung zur Vermeidung und Sanierung von Umweltschäden zu schaffen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40009877","since":"2010-01-12"} -->
+<!-- {"label":"§ 2","id":"LBG40015789","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 2**
 **Geltungsbereich**
@@ -34,7 +34,7 @@ und
   - b) durch die Ausübung einer der in Anhang 1 Z 14 angeführten beruflichen Tätigkeiten im Bereich der Land- und Forstwirtschaft oder
   - c) durch die Ausübung der in Anhang 1 Z 15 angeführten beruflichen Tätigkeiten.
 (2) Wird ein Umweltschaden oder eine unmittelbare Gefahr eines solchen durch eine nicht klar abgegrenzte Verschmutzung oder eine nicht klar abgegrenzte sonstige Schädigung verursacht, ist dieses Gesetz nur dann anzuwenden, wenn ein ursächlicher Zusammenhang zwischen dem Schaden und den Tätigkeiten einzelner Betreiberinnen oder Betreiber festgestellt werden kann.
-(3) Weitergehende Verpflichtungen auf Grund von unmittelbar anwendbaren gemeinschaftsrechtlichen Vorschriften sowie von Gesetzen und auf deren Grundlage erlassenen Verordnungen und Bescheiden, die die Vermeidung von Umweltschäden regeln, bleiben unberührt.
+(3) Weitergehende Verpflichtungen auf Grund von unmittelbar anwendbaren gemeinschaftsrechtlichen Vorschriften sowie von Gesetzen und auf deren Grundlage erlassenen Verordnungen und Entscheidungen, die die Vermeidung von Umweltschäden regeln, bleiben unberührt.
 (4) Die Bestimmungen des bürgerlichen Rechts auf dem Gebiet des Schadenersatzes bleiben unberührt.
 (5) Soweit durch Bestimmungen dieses Gesetzes der Zuständigkeitsbereich des Bundes berührt wird, sind sie so auszulegen, dass sich keine über die Zuständigkeit des Landes hinausgehende rechtliche Wirkung ergibt.
 
@@ -130,11 +130,11 @@ Der Erhaltungszustand eines natürlichen Lebensraums wird als günstig erachtet,
 (7) Fällt ein Umweltschaden in den Anwendungsbereich dieses Gesetzes, gelten die vorerst nach anderen umweltrechtlichen Vorschriften des Landes ergriffenen behördlichen Maßnahmen zur Verringerung oder Sanierung der Gefahr als Maßnahmen im Sinne dieser Bestimmung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40009883","since":"2010-01-12"} -->
+<!-- {"label":"§ 8","id":"LBG40015790","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 8**
 **Kosten der Vermeidungs- und Sanierungstätigkeit**
-(1) Soweit in den folgenden Absätzen nicht anderes bestimmt wird, hat die Betreiberin oder der Betreiber sämtliche sich aus § 4 Z 16 ergebenden Kosten der nach diesem Gesetz durchgeführten Vermeidungs- und Sanierungstätigkeiten zu tragen, unter Einschluss der Kosten von administrativen Rechtsmittelverfahren, in denen sie oder er unterlegen ist. Die Landesregierung kann im Interesse der Vereinfachung der Ermittlung und unter Bedachtnahme auf vergleichbare bundesrechtliche Vorschriften mit Verordnung nähere Bestimmungen für die zu erstattenden Verwaltungs- und Verfahrenskosten, Kosten der Durchsetzung der Maßnahmen und sonstigen Gemeinkosten festlegen.
+(1) Soweit in den folgenden Absätzen nicht anderes bestimmt wird, hat die Betreiberin oder der Betreiber sämtliche sich aus § 4 Z 16 ergebenden Kosten der nach diesem Gesetz durchgeführten Vermeidungs- und Sanierungstätigkeiten zu tragen, unter Einschluss der Kosten von Verfahren vor dem Landesverwaltungsgericht, in denen sie oder er unterlegen ist. Die Landesregierung kann im Interesse der Vereinfachung der Ermittlung und unter Bedachtnahme auf vergleichbare bundesrechtliche Vorschriften mit Verordnung nähere Bestimmungen für die zu erstattenden Verwaltungs- und Verfahrenskosten, Kosten der Durchsetzung der Maßnahmen und sonstigen Gemeinkosten festlegen.
 (2) Sind von der Behörde Vermeidungs- oder Sanierungsmaßnahmen gegen Ersatz der Kosten durch die Betreiberin oder den Betreiber durchführen zu lassen, hat die Behörde der Betreiberin oder dem Betreiber zugleich die Stellung einer dinglichen Sicherheit oder anderer geeigneter Garantien in Höhe des geschätzten Aufwands vorzuschreiben, der bei der Behörde voraussichtlich anfallen wird. Die Vorschreibung ist aufzuheben, wenn die oder der Verpflichtete einen Nachweis im Sinne des Abs. 3 erbringt. Wird ein solcher Nachweis nicht erbracht, ist die Sicherheit mit dem Wirksamwerden der Kostentragung beim Rechtsträger, der den Aufwand der Behörde trägt, gegen die Kostenvorschreibung zu verrechnen.
 (3) Die Betreiberin oder der Betreiber hat die Kosten der Vermeidungs- und Sanierungstätigkeit nicht zu tragen, wenn sie oder er nachweist, dass der Schaden oder die unmittelbare Gefahr des Schadens
 - 1. durch eine Dritte oder einen Dritten (das sind Personen, die weder im Auftrag der Betreiberin oder des Betreibers tätig sind noch die Einrichtungen, mit denen die Tätigkeit ausgeübt wird, entsprechend ihrer Bestimmung in Anspruch nehmen) verursacht wurde und eingetreten ist, obwohl geeignete Sicherheitsvorkehrungen getroffen wurden, oder
@@ -143,7 +143,7 @@ Die Betreiberin oder der Betreiber hat unter denselben Voraussetzungen Anspruch 
 (4) Kostentragungspflichten nach den vorstehenden Absätzen gehen in Fällen gesellschaftsrechtlicher Gesamtrechtsnachfolge auf die Rechtsnachfolgerinnen und Rechtsnachfolger über.
 (5) Können Kosten nach den vorstehenden Absätzen bei der oder dem zur Kostentragung Verpflichteten nicht hereingebracht werden, dann kann zur Kostentragung die Eigentümerin oder der Eigentümer (jede Miteigentümerin oder jeder Miteigentümer) der Liegenschaft, von der die Schädigung ausgeht, verpflichtet werden, sofern sie oder er den Anlagen oder Maßnahmen, von denen die Schädigung ausgeht, zugestimmt oder sie freiwillig geduldet und ihr oder ihm zumutbare Abwehrmaßnahmen unterlassen hat. Dies gilt auch für Rechtsnachfolgerinnen und Rechtsnachfolger der Liegenschaftseigentümerin oder des Liegenschaftseigentümers, wenn sie von den Anlagen oder Maßnahmen, von denen die Gefahr ausgeht, Kenntnis hatten oder bei gehöriger Aufmerksamkeit Kenntnis haben mussten.
 (6) Die Befugnis einer nach den vorstehenden Absätzen zur Kostentragung herangezogenen Person, ihren eigenen Aufwand gegenüber Dritten vor den ordentlichen Gerichten geltend zu machen, bleibt unberührt.
-(7) Das Land hat in verwaltungsbehördlichen Verfahren betreffend die Kosten und Ersätze nach den vorstehenden Absätzen Parteistellung.
+(7) Das Land hat in behördlichen Verfahren betreffend die Kosten und Ersätze nach den vorstehenden Absätzen Parteistellung und ist berechtigt, gegen die in diesem Verfahren ergangenen Entscheidungen Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40009884","since":"2010-01-12"} -->
@@ -185,15 +185,13 @@ In den Verfahren gemäß § 6 und § 7 Abs. 2 haben - neben der Betreiberin oder
 - 2. jene in § 11 Abs. 1 genannten Personen und Organisationen, die innerhalb von zwei Wochen nach Veröffentlichung gemäß § 7 Abs. 3 schriftlich erklärt haben, dass sie am Verfahren als Partei teilnehmen wollen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40009888","since":"2010-01-12"} -->
+<!-- {"label":"§ 13","id":"LBG40015791","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 13**
-**Rechtsschutz**
-(1) Gegen Bescheide, die in Anwendung dieses Gesetzes erlassen werden, steht den Parteien das Recht der Berufung an den Unabhängigen Verwaltungssenat zu.
-(2) Das Land ist berechtigt gegen letztinstanzliche Entscheidungen über Kosten und Ersätze nach diesem Gesetz Beschwerde an den Verwaltungsgerichtshof gemäß Art. 131 Abs. 2 B-VG zu erheben.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40009889","since":"2010-01-12"} -->
+<!-- {"label":"§ 14","id":"LBG40015792","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 14**
 **Strafbestimmungen**
@@ -206,7 +204,7 @@ In den Verfahren gemäß § 6 und § 7 Abs. 2 haben - neben der Betreiberin oder
 - 2. die nach § 6 Abs. 1 Z 2 gebotenen Vorkehrungen nicht unverzüglich trifft oder
 - 3. die nach § 6 Abs. 1 Z 3 und § 7 Abs. 1 gebotenen Sanierungsmaßnahmen nicht unverzüglich ermittelt und der Behörde anzeigt oder
 - 4. die nach § 6 Abs. 1 Z 3 erforderlichen Sanierungsmaßnahmen gemäß § 7 nicht ergreift.
-(4) Eine Übertretung nach Abs. 1 bis 3 ist nicht zu bestrafen, wenn sie den Tatbestand einer gerichtlich strafbaren Handlung erfüllt.
+(4) Eine Übertretung nach Abs. 1 bis 3 ist nicht zu bestrafen, wenn sie den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung erfüllt.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40009890","since":"2010-01-12"} -->
@@ -219,7 +217,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 - 3. Richtlinie 2009/31/EG über die geologische Speicherung von Kohlendioxid und zur Änderung der Richtlinie 85/337/EWG des Rates sowie der Richtlinien 2000/60/EG, 2001/80/EG, 2004/35/EG, 2006/12/EG und 2008/1/EG des Europäischen Parlaments und des Rates sowie der Verordnung (EG) Nr. 1013/2006, ABl. Nr. L 140 vom 05.06.2009 S 114.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40009891","since":"2010-01-12"} -->
+<!-- {"label":"§ 16","id":"LBG40015793","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 16**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -228,6 +226,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 - 1. auf Schäden, die durch Emissionen, Ereignisse oder Vorfälle verursacht wurden, die vor dem Inkrafttreten dieses Gesetzes stattgefunden haben,
 - 2. auf Schäden, die durch Emissionen, Ereignisse oder Vorfälle verursacht wurden, die nach dem Inkrafttreten dieses Gesetzes stattgefunden haben, sofern sie auf eine Tätigkeit zurückzuführen sind, die unzweifelhaft vor dem Inkrafttreten dieses Gesetzes beendet war, und
 - 3. auf Schäden, wenn seit den schadensverursachenden Emissionen, Ereignissen oder Vorfällen mehr als 30 Jahre vergangen sind.
+(3) § 2 Abs. 3, § 8 Abs. 1 und 7 sowie § 14 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 13.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40009892","since":"2010-01-12"} -->

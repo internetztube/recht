@@ -132,13 +132,13 @@ Leiterin des Gemeindeamtes statt Leiter des Gemeindeamtes.
 Die Prüfungskommission für die Gemeindeverwaltungsdienstprüfung wird beim Amt der Landesregierung errichtet. Sie besteht aus einer oder einem rechtskundigen Vorsitzenden oder deren oder dessen rechtskundigen Stellvertreterin oder Stellvertreter und vier weiteren Mitgliedern (Ersatzmitgliedern), die von der Landesregierung auf die Dauer von fünf Jahren bestellt werden. Die oder der Vorsitzende, deren oder dessen Stellvertreterin oder Stellvertreter und zwei Mitglieder (Ersatzmitglieder) sind dem Stand der Landesbeamtinnen und Landesbeamten, die anderen zwei Mitglieder (Ersatzmitglieder) dem Stand der Gemeindebeamtinnen und Gemeindebeamten zu entnehmen. Ein Mitglied muß mindestens vier Jahre als Standesbeamtin oder Standesbeamter in einer Gemeinde des Burgenlandes tätig gewesen sein.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40008402","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 12","id":"LBG40015849","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 12**
 **Zulassung zur Gemeindeverwaltungsdienstprüfung**
 (1) Gemeindebeamtinnen und Gemeindebeamte sind zur Ablegung der Gemeindeverwaltungsdienstprüfung zuzulassen, wenn sie den Besuch eines geeigneten Prüfungsvorbereitungskurses nachweisen. Als geeignet gilt ein Kurs, wenn er die Vermittlung von Kenntnissen und Fähigkeiten im Sinne des § 13 zum Ziel hat.
 (2) Die Zulassung zur Prüfung ist im Dienstwege bei der Prüfungskommission schriftlich zu beantragen. Die Bürgermeisterin oder der Bürgermeister (Obfrau oder Obmann des Gemeindeverbandsausschusses) hat den Antrag auf Zulassung zur Prüfung unverzüglich an die Prüfungskommission weiterzuleiten.
-(3) Über die Zulassung zur Prüfung hat die oder der Vorsitzende der Prüfungskommission mit Bescheid zu entscheiden. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
+(3) Über die Zulassung zur Prüfung hat die oder der Vorsitzende der Prüfungskommission mit Bescheid zu entscheiden.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"LBG40010132","since":"1999-04-01","amended_by":"LGBl. Nr. 46/1999"} -->
@@ -208,14 +208,14 @@ Bei der mündlichen Prüfung ist die Beamtin oder der Beamte aus den einzelnen G
 (5) Hat eine Beamtin oder ein Beamter die Prüfung nicht bestanden, so ist sie oder er von dem Beschluß der Prüfungskommission in Kenntnis zu setzen. Diese Mitteilung ist kein Bescheid.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"LBG40008417","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 16a","id":"LBG40015850","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 16a**
 **Anrechnung auf die Gemeindeverwaltungsdienstprüfung**
-Hat die Beamtin oder der Beamte bereits eine andere Dienstprüfung erfolgreich abgelegt, kann der Vorsitzende der Prüfungskommission auf Antrag der Beamtin oder des Beamten mit Bescheid bestimmen, daß sich die Prüfung nicht auf jene Gegenstände zu erstrecken hat, die für die bereits abgelegte Prüfung zumindest im gleichen Umfang vorgesehen sind wie in der nunmehrigen Prüfung. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
+Hat die Beamtin oder der Beamte bereits eine andere Dienstprüfung erfolgreich abgelegt, kann der Vorsitzende der Prüfungskommission auf Antrag der Beamtin oder des Beamten mit Bescheid bestimmen, daß sich die Prüfung nicht auf jene Gegenstände zu erstrecken hat, die für die bereits abgelegte Prüfung zumindest im gleichen Umfang vorgesehen sind wie in der nunmehrigen Prüfung.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40008418","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 17","id":"LBG40015851","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **4. Abschnitt**
 **Besondere Bestimmungen über das Disziplinarverfahren**
@@ -223,8 +223,7 @@ Hat die Beamtin oder der Beamte bereits eine andere Dienstprüfung erfolgreich a
 **Disziplinarbehörden**
 Disziplinarbehörden sind
 - 1. die Bürgermeisterin oder der Bürgermeister (Obfrau oder Obmann des Gemeindeverbandsausschusses); diese oder dieser ist zuständig zur vorläufigen Suspendierung (§ 128 LBDG 1997) und zur Erlassung von Disziplinarverfügungen (§ 148 LBDG 1997) hinsichtlich der Gemeindebeamtinnen und Gemeindebeamten;
-- 2. die Disziplinarkommission für Gemeindebeamtinnen und Gemeindebeamte; diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Gemeindebeamtinnen und Gemeindebeamten;
-- 3. die Disziplinaroberkommission für Landesbeamtinnen und Landesbeamte (§ 117 LBDG 1997); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Gemeindebeamtinnen und Gemeindebeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Gemeindebeamtinnen und Gemeindebeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamtinnen und Landesbeamte steht kein ordentliches Rechtsmittel zu.
+- 2. die Disziplinarkommission für Gemeindebeamtinnen und Gemeindebeamte; diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Gemeindebeamtinnen und Gemeindebeamten.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40008887","since":"2007-01-01","amended_by":"LGBl. Nr. 88/2008"} -->
@@ -332,11 +331,10 @@ In Dienstrechtsangelegenheiten der Gemeindebeamtinnen und Gemeindebeamten ist di
 - c) im Sinne des § 22 finanzielle Leistungen des Landes zur Folge hätte, die höher sind, als die Leistungen, die das Land für vergleichbare Landesbeamtinnen und Landesbeamte zu erbringen hat.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG12001655","since":"1972-01-01"} -->
+<!-- {"label":"§ 28","id":"LBG40015852","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 28**
-**Vorstellung**
-Wer durch den Bescheid des Gemeindeverbandsausschusses in seinen Rechten verletzt zu sein behauptet, kann innerhalb von zwei Wochen nach Erlassung des Bescheides dagegen eine mit einem begründeten Antrag versehene Vorstellung bei der Aufsichtsbehörde (§ 26) erheben. Die Bestimmungen der Abs. 2 - 6 des § 77 der Bgld. Gemeindeordnung gelten sinngemäß.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 29
 <!-- {"label":"§ 29","id":"LBG40008427","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
@@ -469,7 +467,7 @@ zu betragen.
 Die Freistädte Eisenstadt und Rust haben ihre in diesem Teil des Gesetzes geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40008436","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 41","id":"LBG40015853","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **2. Abschnitt**
 **Bestimmungen über das Disziplinarverfahren gegen Beamtinnen und Beamte**
@@ -477,8 +475,7 @@ Die Freistädte Eisenstadt und Rust haben ihre in diesem Teil des Gesetzes gereg
 **Disziplinarbehörden**
 Disziplinarbehörden sind
 - 1. der Stadtsenat; dieser ist zuständig zur vorläufigen Suspendierung (§ 128 LBDG 1997) und zur Erlassung von Disziplinarverfügungen (§ 148 LBDG 1997) hinsichtlich der Beamtinnen und Beamten der Stadt;
-- 2. die Disziplinarkommission für Landesbeamtinnen und Landesbeamte (§ 116 LBDG 1997); diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Beamtinnen und Beamten der Stadt;
-- 3. die Disziplinaroberkommission für Landesbeamtinnen und Landesbeamte (§ 117 LBDG 1997); diese ist zuständig zur Entscheidung über Berufungen gegen Erkenntnisse der Disziplinarkommission für Landesbeamtinnen und Landesbeamte sowie über Berufungen gegen Suspendierungen durch die Disziplinarkommission für Landesbeamtinnen und Landesbeamte. Gegen die Entscheidungen der Disziplinaroberkommission für Landesbeamtinnen und Landesbeamte steht kein ordentliches Rechtsmittel zu.
+- 2. die Disziplinarkommission für Landesbeamtinnen und Landesbeamte (§ 116 LBDG 1997); diese ist zuständig zur Erlassung von Disziplinarerkenntnissen und zur Entscheidung über Suspendierungen hinsichtlich der Beamtinnen und Beamten der Stadt.
 
 ## § 42
 <!-- {"label":"§ 42","id":"LBG40008437","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
@@ -513,7 +510,7 @@ Disziplinarbehörden sind
 (5) (Verfassungsbestimmung) Der zweite Halbsatz des § 46 Abs. 2 der Bgld. Gemeindeordnung wird aufgehoben; an die Stelle des Strichpunktes ist ein Punkt zu setzen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40008438","since":"2007-01-01","amended_by":"LGBl. Nr. 27/2008"} -->
+<!-- {"label":"§ 45","id":"LBG40016130","since":"2014-01-01","amended_by":"LGBl. Nr. 15/2014"} -->
 
 § 45 entfällt laut LGBl. Nr. 27/2008.
 
@@ -534,7 +531,7 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 - 9. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 8/2005.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40009723","since":"2009-12-03","amended_by":"LGBl. Nr. 76/2009"} -->
+<!-- {"label":"§ 47","id":"LBG40015854","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 47**
 **In-Kraft-Treten, Außer-Kraft-Treten**
@@ -545,6 +542,7 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 - 1. § 18 Abs. 1 Z 2, § 18 Abs. 3, § 22 Abs. 2 lit. a bis c und Abs. 3 sowie § 36 Abs. 1 und 2 treten mit 1. Jänner 2007 in Kraft,
 - 2. § 46 Z 7 und 8 tritt mit 1. Jänner 2009 in Kraft; gleichzeitig tritt § 4 Abs. 4 außer Kraft.
 (3) Die Änderungen von § 33 Abs. 2, § 35 Abs. 2 und § 37 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 76/2009 treten mit 1. Jänner 2009 in Kraft.
+(4) § 12 Abs. 3, §§ 16a, 17 und 41 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 28.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->

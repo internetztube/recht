@@ -592,8 +592,7 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 <!-- {"label":"§ 44","id":"LBG40015412","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 44**
-**Rechtsmittel**
-Gegen die Vorschreibung (§ 43 Abs. 1) und Abrechnung (§ 43 Abs. 3) der Schulerhaltungsbeiträge kann von den beitragspflichtigen Gebietskörperschaften Berufung erhoben werden. Der Rechtsmittelzug richtet sich nach den Bestimmungen der Gemeindeordnung sowie des Eisenstädter und Ruster Stadtrechtes; ist das Land gesetzlicher Schulerhalter, entscheidet die Landesregierung.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 45
 <!-- {"label":"§ 45","id":"LBG12005276","since":"1995-06-23"} -->
@@ -752,6 +751,7 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 - 2. § 1 Abs. 1, § 2 Abs. 1, §§ 5, 11 Abs. 3 Z 1, § 13 Abs. 4 und 5, die Unterabschnittsbezeichnung sowie die Teilabschnittsbezeichnung vor § 14, der Teilabschnitt „2. Neue Mittelschulen“, § 18 Abs. 1 und 3, § 19 Abs. 1, 3, 4 und 6, § 21 Abs. 2, 3 und 4, § 22 Abs. 3 bis 5, § 23 Abs. 1, § 25 Abs. 3 und 4, §§ 31, 33, 34, 35 Abs. 1 und 2, § 38 Abs. 2 bis 4, § 39 Abs. 3, § 47 Abs. 2 bis 6, die Unterabschnittsbezeichnung vor § 48, § 50 Abs. 4, § 56 Abs. 1, § 57 sowie Anhang C mit 1. September 2012;
 - 3. § 47 Abs. 2 bis 6 mit dem auf die Kundmachung folgenden Tag;
 - 4. § 38 Abs. 9, § 42 Abs. 4, 6, 7 und 8 sowie § 43 Abs. 1 und 3 mit 1. Jänner 2014.
+(7) § 44 in der Fassung des Gesetzes LGBl. Nr. 35/2013 tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40016090","since":"1999-09-28","amended_by":"LGBl. Nr. 46/1996"} -->

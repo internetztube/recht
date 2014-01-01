@@ -226,7 +226,7 @@ Die Aufstellung der Bonitätsklassen und die Ermittlung der Vergleichswerte hat 
 (2) Die Bestände sind in Geld abzulösen. § 22 Abs. 3 gilt sinngemäß. In begründeten Fällen kann die Agrarbehörde an Stelle der Geldablösung eine Schlägerung anordnen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40003787","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
+<!-- {"label":"§ 14","id":"LBG40015838","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Bewertungsplan**
 **§ 14**
@@ -235,8 +235,7 @@ Die Aufstellung der Bonitätsklassen und die Ermittlung der Vergleichswerte hat 
 - a) einer planlichen Darstellung (Bewertungsmappe);
 - b) einer Zusammenstellung der Bewertungsgrundlagen gemäß § 12 Abs. 3;
 - c) einer nach Eigentümern geordneten Zusammenstellung der der Zusammenlegung unterzogenen Grundstücke unter Anführung der Katastralgemeinden, der Zahlen der Grundbuchseinlagen, der Grundstücksnummern, ihrer Ausmaße sowie der Flächen der einzelnen Bonitätsklassen und der Gesamtvergleichswerte jedes Grundstückes.
-(3) Gegen den Bewertungsplan steht den Parteien sowohl hinsichtlich
-eigener als auch hinsichtlich fremder Grundstücke die Berufung offen.
+(3) Gegen den Bewertungsplan steht den Parteien sowohl hinsichtlich eigener als auch hinsichtlich fremder Grundstücke die Beschwerde an das Landesverwaltungsgericht offen.
 (4) Der Bewertungsplan kann auch gemeinsam mit dem Besitzstandsausweis oder dem Zusammenlegungsplan erlassen werden.
 (5) Der Bewertungsplan leidet bis zur Rechtskraft des Zusammenlegungsplanes an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 lit. d AVG), wenn die Bewertung eines Grundstückes oder Grundstücksteiles im Sinne des § 12 unrichtig ist.
 (6) Vor Erlassung des Bewertungsplanes hat die Agrarbehörde die Gemeinde aufzufordern, geplante Änderungen des Flächenwidmungsplanes so rechtzeitig vorzunehmen, dass durch die Umwidmung bewirkte Wertänderungen im Bewertungsplan berücksichtigt werden können.
@@ -280,7 +279,7 @@ hat oder haben kann, wobei Wechselwirkungen mehrerer Auswirkungen untereinander 
 (5) Mitwirkende Behörden sind jene Behörden, bei denen nach § 88 Abs. 4 lit. d die Zuständigkeit der Agrarbehörde ausgeschlossen ist.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"LBG40007687","since":"2007-04-03","amended_by":"LGBl. Nr. 22/2007"} -->
+<!-- {"label":"§ 16b","id":"LBG40015839","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Verfahren bei der Umweltverträglichkeitsprüfung**
 **§ 16b**
@@ -299,9 +298,9 @@ hat oder haben kann, wobei Wechselwirkungen mehrerer Auswirkungen untereinander 
 (5) Vor Abschluss der UVP darf der Plan der gemeinsamen Maßnahmen und Anlagen nicht erlassen werden. Der Plan hat auf die Sicherung und Entwicklung eines unter Bedachtnahme auf die Bewirtschaftungsverhältnisse möglichst ausgeglichenen und nachhaltigen Naturhaushalts Rücksicht zu nehmen. Maßnahmen, die erhebliche Belastungen der Umwelt durch nachhaltige Einwirkungen verursachen, jedenfalls solche, die geeignet sind, den Boden, den Pflanzenbestand oder den Tierbestand bleibend zu schädigen, sind zu vermeiden.
 (6) Bei der Entscheidung sind die Ergebnisse der UVP (Umweltverträglichkeitserklärung, Stellungnahmen) zu berücksichtigen.
 (7) Der Plan der gemeinsamen Maßnahmen und Anlagen ist zu begründen und in der Standortgemeinde mindestens zwei Wochen zur allgemeinen Einsicht aufzulegen.
-(8) Parteistellung haben neben den im § 91 Abs. 1 lit. a genannten Parteien die Burgenländische Landesumweltanwaltschaft mit den Rechten nach Abs. 9, die Standortgemeinde und Umweltorganisationen gemäß § 19 Abs. 6 bis 9 des Umweltverträglichkeitsprüfungsgesetzes 2000 (UVP-G 2000), soweit diese Umweltorganisationen zur Ausübung der Parteienrechte im Burgenland befugt sind, mit den Rechten nach Abs. 10.
-(9) Die Burgenländische Landesumweltanwaltschaft ist berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt oder der von ihr wahrzunehmenden öffentlichen Interessen dienen, als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof zu erheben.
-(10) Eine Umweltorganisation gemäß Abs. 8 ist berechtigt, die Einhaltung von Umweltschutzvorschriften im Verfahren geltend zu machen, soweit sie während der Auflagefrist gemäß § 16b Abs. 4 schriftlich Einwendungen erhoben hat. Sie ist auch berechtigt, Beschwerde an den Verwaltungsgerichtshof zu erheben.
+(8) Parteistellung haben neben den im § 91 Abs. 1 lit. a genannten Parteien die Burgenländische Landesumweltanwaltschaft mit den Rechten nach Abs. 9, die Standortgemeinde und Umweltorganisationen gemäß § 19 Abs. 6 bis 9 des Umweltverträglichkeitsprüfungsgesetzes 2000 (UVP-G 2000), BGBl. Nr. 697/1993, in der Fassung des Gesetzes BGBl. I Nr. 95/2013, soweit diese Umweltorganisationen zur Ausübung der Parteienrechte im Burgenland befugt sind, mit den Rechten nach Abs. 10.
+(9) Die Burgenländische Landesumweltanwaltschaft ist berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Umwelt oder der von ihr wahrzunehmenden öffentlichen Interessen dienen, als subjektives Recht im Verfahren geltend zu machen, sowie Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben.
+(10) Eine Umweltorganisation gemäß Abs. 8 ist berechtigt, die Einhaltung von Umweltschutzvorschriften im Verfahren geltend zu machen, soweit sie während der Auflagefrist gemäß § 16b Abs. 4 schriftlich Einwendungen erhoben hat. Sie ist auch berechtigt, Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40009641","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
@@ -346,7 +345,7 @@ Im Zusammenlegungsgebiet sind die bodenverbessernden, gelände- oder landschafts
 (3) Die Gebietskörperschaften und Unternehmen haben jene Kosten des Zusammenlegungsverfahrens zu tragen, die notwendig sind, um die durch die Maßnahmen drohenden oder verursachten Nachteile abzuwenden, zu mildern oder zu beheben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40009644","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 20","id":"LBG40015840","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Grundsätze der Abfindung**
 **§ 20**
@@ -354,7 +353,7 @@ Im Zusammenlegungsgebiet sind die bodenverbessernden, gelände- oder landschafts
 (2) Mit Zustimmung der Partei kann der Abfindungsanspruch ganz oder hinsichtlich bestimmter Grundstücke durch eine Geldabfindung abgegolten werden, sofern die Personen, denen an diesen Grundstücken Rechte aus persönlichen Dienstbarkeiten, Ausgedings-, verbücherte Vorkaufs- oder Wiederkaufsrechte zustehen, gleichfalls damit einverstanden sind.
 (3) Der gemäß Abs. 2 anfallende Grund ist für gemeinsame Anlagen, für Maßnahmen im allgemeinen öffentlichen Interesse oder für Grundzuteilungen gegen Geldleistung heranzuziehen. Eine Grundzuteilung gegen Geldleistung ist nur zulässig, wenn dadurch eine Verbesserung der Agrarstruktur eintritt und die Partei zustimmt.
 (4) Die Zustimmungserklärungen nach Abs. 2 und 3 müssen sich auch auf die Höhe der Geldabfindungen und Geldleistungen beziehen und sind in einer Niederschrift festzuhalten.
-(5) Die Abfindungsansprüche von Miteigentümern sind im Verhältnis der Eigentumsanteile ganz oder teilweise aufzuteilen, wenn dies dem Zweck des Verfahrens dient, von mindestens einem Miteigentümer beantragt wird und die nach der Aufteilung entstehenden Grundstücke nicht unter das im Gesetz über die Teilung von Grundstücken, LGBl. Nr. 56/33 in der jeweils geltenden Fassung, festgelegte Mindestausmaß fallen. Die Abfindungsansprüche mehrerer Parteien sind ganz oder teilweise zu einem gemeinsamen Abfindungsanspruch zu vereinen, wenn dies dem Zweck des Verfahrens dient und von allen betroffenen Parteien begehrt wird. An den Grundabfindungen ist im Verhältnis der vereinigten Abfindungsansprüche Miteigentum zu begründen.
+(5) Die Abfindungsansprüche von Miteigentümerinnen und Miteigentümern sind im Verhältnis der Eigentumsanteile ganz oder teilweise aufzuteilen, wenn dies dem Zweck des Verfahrens dient und von mindestens einer Miteigentümerin oder einem Miteigentümer beantragt wird. Die Abfindungsansprüche mehrerer Parteien sind ganz oder teilweise zu einem gemeinsamen Abfindungsanspruch zu vereinen, wenn dies dem Zweck des Verfahrens dient und von allen betroffenen Parteien begehrt wird. An den Grundabfindungen ist im Verhältnis der vereinigten Abfindungsansprüche Miteigentum zu begründen.
 (6) Materiell geteiltes Eigentum an Gebäuden und Bäumen ist aufzulösen, wenn dies mit den Zielen der Zusammenlegung vereinbar ist und von allen Parteien begehrt wird.
 (7) Grundstücke, die keine land- oder forstwirtschaftlichen Grundstücke sind, und Hofstellen können nur mit Zustimmung ihrer Eigentümer der Zusammenlegung unterzogen werden. Dienen Grundstücke Bergbauzwecken oder würden bestehende Bergbauberechtigungen (Nutzungsrechte) berührt werden, ist auch die Zustimmung des Bergbauberechtigten (Nutzungsberechtigten) erforderlich. Sofern öffentliche Interessen, wie zum Beispiel Belange der Landesverteidigung, der Bundes- und Landesstraßen, der Eisenbahnen, der Energieversorgung, des Bergbaues, der Luft- und Schiffahrt, der Forstwirtschaft oder der Wasserwirtschaft nicht entgegenstehen, können solche Grundstücke ohne Zustimmung ihrer Eigentümer im notwendigen Ausmaß für Grenzänderungen und für die Herstellung gemeinsamer Anlagen in Anspruch genommen werden. Sofern der Flächenverlust nicht durch Zuteilung einer Ersatzfläche ausgeglichen werden kann, ist eine Geldentschädigung in der Höhe des Verkehrswertes der in Anspruch genommenen Grundstücke zu gewähren. Ersatzfläche und Geldentschädigung treten hinsichtlich aller Rechtsbeziehungen zu dritten Personen an die Stelle der in Anspruch genommenen Flächen.
 (8) Die Vorschriften, wonach die Gültigkeit von Verträgen und Rechtshandlungen durch die Aufnahme eines Notariatsaktes bedingt ist, bleiben unberührt.
@@ -415,11 +414,11 @@ Die auf dem Ertragswert beruhenden Vergleichswerte der Geldausgleichungen sind d
 (3) Ein rechtskräftiger Besitzstandsausweis (§ 11), Bewertungsplan (§ 14) oder Plan der gemeinsamen Anlagen (§ 17) sind dem Zusammenlegungsplan als Behelfe anzuschließen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40003791","since":"2003-09-27","amended_by":"LGBl. Nr. 61/2003"} -->
+<!-- {"label":"§ 26","id":"LBG40015841","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Vorläufige Übernahme**
 **§ 26**
-(1) Die Agrarbehörde kann nach Erlassung des Planes der gemeinsamen Anlagen und Maßnahmen und vor Rechtskraft des Zusammenlegungsplanes, unbeschadet des Berufungsrechtes gegen diese Bescheide, die vorläufige Übernahme von Grundabfindungen anordnen, wenn
+(1) Die Agrarbehörde kann nach Erlassung des Planes der gemeinsamen Anlagen und Maßnahmen und vor Rechtskraft des Zusammenlegungsplanes, unbeschadet des Beschwerderechtes gegen diese Bescheide, die vorläufige Übernahme von Grundabfindungen anordnen, wenn
 - a) dies zur zweckmäßigen Bewirtschaftung des Zusammenlegungsgebietes erforderlich ist,
 - b) Besitzstandsausweis und Bewertungsplan bereits in Rechtskraft erwachsen sind,
 - c) die Bewirtschaftung der zu übernehmenden Grundabfindungen möglich ist,
@@ -450,11 +449,11 @@ Die auf dem Ertragswert beruhenden Vergleichswerte der Geldausgleichungen sind d
 (2) Wird die von einer Partei übernommene Grundabfindung nachträglich zur Gänze oder zum Teil einer anderen Partei zugewiesen (§ 26 Abs. 2), hat die Zusammenlegungsgemeinschaft dem früheren Übernehmer die Aufwendungen zu ersetzen, die dieser für die Grundabfindung gemacht hat, soweit diese Aufwendungen unter Bedachtnahme auf den Betrieb des früheren Übernehmers und in Erwartung der Beibehaltung der zugewiesenen Grundabfindung betriebswirtschaftlichen Grundsätzen entsprochen haben und soweit ihr Erfolg nur durch die Änderung der Zuweisung vereitelt wurde. Eine durch diese Anwendungen eingetretene Werterhöhung des Grundes, die dem neuen Übernehmer zugute kommt, hat dieser der Zusammenlegungsgemeinschaft zu vergüten.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"LBG12007432","since":"1996-07-09","amended_by":"LGBl. Nr. 68/1996"} -->
+<!-- {"label":"§ 27b","id":"LBG40015842","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Schadenersatz**
 **§ 27b**
-(1) War die einer Partei übergebene Abfindung gesetzwidrig, so kann diese Partei den Ersatz eines dadurch entstandenen Schadens begehren. Der Antrag ist innerhalb eines Monates nach Eintritt der formellen Rechtskraft der Entscheidung über den Zusammenlegungsplan beim Landesagrarsenat einzubringen.
+(1) War die einer Partei übergebene Abfindung gesetzwidrig, so kann die Partei den Ersatz des dadurch entstandenen Schadens innerhalb von vier Wochen ab Eintritt der Rechtskraft des Zusammenlegungsplanes mit Beschwerde an das Landesverwaltungsgericht begehren.
 (2) Grundlage für die Schadensberechnung ist der Betriebserfolg. Dabei ist der bei ordnungsgemäßer, nachhaltiger Bewirtschaftung der in das Verfahren einbezogenen Grundstücke objektiv erreichbare Betriebserfolg mit jenem Erfolg zu vergleichen, der nach denselben Kriterien mit der übernommenen gesetzwidrigen Abfindung zu erzielen ist.
 (3) Der Ersatz ist von jenem Rechtsträger zu leisten, der den Aufwand für die den Schaden verursachende Agrarbehörde trägt. Diesem Rechtsträger kommt im Verfahren zur Geltendmachung des Schadens Parteistellung zu.
 
@@ -480,12 +479,12 @@ Die auf dem Ertragswert beruhenden Vergleichswerte der Geldausgleichungen sind d
 (4) Hinsichtlich der Mietverhältnisse gelten dieselben Bestimmungen mit der Änderung, daß die Frist für die Einbringung der Kündigung nur einen Monat beträgt, an Stelle des Pachtjahres der gemäß § 1115 des Allgemeinen Bürgerlichen Gesetzbuches für die stillschweigende Erneuerung des betreffenden Mietvertrages maßgebende Zeitraum tritt und daß als mindeste restliche Mietdauer ein Monat anzunehmen ist.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG12001430","since":"1970-10-22"} -->
+<!-- {"label":"§ 30","id":"LBG40015843","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Ausführung des Zusammenlegungsplanes und Abschluß des Verfahrens**
 **§ 30**
 (1) Nach Rechtskraft des Zusammenlegungsplanes hat die Agrarbehörde, sofern dies noch nicht geschehen ist, die Durchführung der gemeinsamen Maßnahmen und die Errichtung der gemeinsamen Anlagen, die Übernahme der Grundabfindungen, die Auszahlung der Geldabfindungen sowie die Durchführung der Geldausgleichungen nach Maßgabe des § 24 anzuordnen, alle Arbeiten einschließlich der Vermarkung der Grundabfindungen zu vollenden und die Richtigstellung des Grundbuches sowie des Grundsteuer- oder Grenzkatasters zu veranlassen.
-(2) Gegen Anordnungen im Sinne des Abs. 1 ist eine Berufung nicht zulässig.
+(2) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (3) Nach Vollzug des rechtskräftigen Zusammenlegungsplanes einschließlich der Richtigstellung oder Neuanlegung des Grundbuches und des Katasters ist das Zusammenlegungsverfahren mit Verordnung abzuschließen.
 
 ## § 31
@@ -1074,24 +1073,24 @@ Nach Rechtskraft des Regelungsplanes ist das Verfahren in sinngemäßer Anwendun
 Wirtschaftspläne, die auf Grund des Flurverfassungs-Landesgesetzes, LGBl. Nr. 40/1970, oder auf Grund der Bestimmung des ungarischen Gesetzartikels XIX aus 1898 aufgestellt worden sind, können nur von der Agrarbehörde geändert oder erneuert werden. Eine Änderung oder Erneuerung hat zu erfolgen, wenn der Wirtschaftsplan den wirtschaftlichen Verhältnissen der Agrargemeinschaft oder den betriebstechnischen Grundsätzen nicht mehr entspricht.
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG12001481","since":"1970-10-22"} -->
+<!-- {"label":"§ 88","id":"LBG40015844","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **III. Hauptstück**
 **Behörden und allgemeine Verfahrensbestimmungen**
 **Zuständigkeit während eines Verfahrens**
 **§ 88**
 (1) Die Zuständigkeit der Agrarbehörde erstreckt sich unbeschadet der Regelung des Absatzes 4 vom Zeitpunkte der Einleitung eines Zusammenlegungs-, Flurbereinigungs-, Teilungs- oder Regelungsverfahrens bis zum Zeitpunkt des Abschlusses eines solchen Verfahrens auf die Verhandlung und Entscheidung über alle tatsächlichen und rechtlichen Verhältnisse, die zum Zwecke der Durchführung der Zusammenlegung, Flurbereinigung, Teilung oder Regelung in das Verfahren einbezogen werden müssen. Während dieses Zeitraumes ist in diesen Angelegenheiten die Zuständigkeit jener Behörden ausgeschlossen, in deren Wirkungsbereich die Angelegenheiten sonst gehören.
-(2) Die Agrarbehörden sind insbesondere auch zuständig für die Entscheidung von Streitigkeiten über Eigentum und Besitz an den in das Verfahren einbezogenen Grundstücken und über die Gegenleistungen für die Benutzung solcher Grundstücke.
-(3) Soweit nichts anderes bestimmt ist, haben die Agrarbehörden die Vorschriften, die sonst für diese Angelegenheiten gelten, anzuwenden.
-(4) Von der Zuständigkeit der Agrarbehörden sind jedoch ausgeschlossen:
+(2) Die Agrarbehörde ist insbesondere auch zuständig für die Entscheidung von Streitigkeiten über Eigentum und Besitz an den in das Verfahren einbezogenen Grundstücken und über die Gegenleistungen für die Benutzung solcher Grundstücke.
+(3) Soweit nichts anderes bestimmt ist, hat die Agrarbehörde die Vorschriften, die sonst für diese Angelegenheiten gelten, anzuwenden.
+(4) Von der Zuständigkeit der Agrarbehörde sind jedoch ausgeschlossen:
 - a) Streitigkeiten der im Abs. 2 erwähnten Art, die vor Einleitung des Agrarverfahrens bereits vor dem ordentlichen Richter anhängig waren;
 - b) Streitigkeiten über Eigentum und Besitz an Liegenschaften, mit denen ein Anteil an den agrargemeinschaftlichen Grundstücken, ein Nutzungs- oder Verwaltungsrecht oder ein Anspruch auf Gegenleistungen bezüglich solcher Grundstücke verbunden ist;
 - c) Angelegenheiten der Eisenbahnen, der Landesverteidigung, der öffentlichen Straßen und Wege, der Schiffahrt, der Luftfahrt und des Bergbaues;
-- d) die Angelegenheiten des § 6 Abs. 2 und die Verwaltung der Gemeindestraßen und -wege, soweit nicht durch eine Verordnung gemäß § 51 Abs. 4 der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965 (des § 46 Abs. 4 des Statutes der Freistädte Eisenstadt und Rust, LGBl. Nr. 38 und 39/1965), die Zuständigkeit der Agrarbehörden begründet wird.
+- d) die Angelegenheiten des § 6 Abs. 2 und die Verwaltung der Gemeindestraßen und -wege, soweit nicht durch eine Verordnung gemäß § 51 Abs. 4 der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965 (des § 46 Abs. 4 des Statutes der Freistädte Eisenstadt und Rust, LGBl. Nr. 38 und 39/1965), die Zuständigkeit der Agrarbehörde begründet wird.
 (5) Ist für die Durchführung eines Zusammenlegungs-, Flurbereinigungs-, Teilungs- oder Regelungsverfahrens die Verhandlung oder Entscheidung der im Abs. 4 lit. c und d erwähnten Angelegenheiten erforderlich, so hat die Agrarbehörde hierüber das Einschreiten der zuständigen Behörden zu veranlassen.
 
 ## § 88a
-<!-- {"label":"§ 88a","id":"LBG40015861","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 88a","id":"LBG40016015","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **Verfahren vor dem Landesverwaltungsgericht**
 **§ 88a**
@@ -1154,13 +1153,13 @@ Die Abfindungswünsche der Parteien sind in einer Niederschrift festzuhalten. Si
 (3) Die Agrarbehörde kann dem Verfahren Pläne, Messungen und Berechnungen zugrunde legen, die von befugten Personen und Unternehmungen verfaßt und ausgeführt wurden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG12001487","since":"1970-10-22"} -->
+<!-- {"label":"§ 95","id":"LBG40015845","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Bücherliche Eintragungen während des Verfahrens**
 **§ 95**
 (1) Vom Einlangen der Mitteilung über die Einleitung des Verfahrens darf bis zur Richtigstellung oder Neuanlegung des Grundbuches in den Grundbuchseinlagen über die das Zusammenlegungs-, Flurbereinigungs-, Teilungs- oder Regelungsgebiet bildenden Grundbuchskörper keinerlei bücherliche Eintragung vorgenommen werden, die mit dem Verfahren unvereinbar ist.
 (2) Das Grundbuchsgericht hat alle während dieses Zeitraumes einlangenden sowie die schon vorher eingelangten, aber noch nicht erledigten Grundbuchsgesuche samt allen Beilagen mit dem Entwurf des zu erlassenden Grundbuchsbeschlusses der Agrarbehörde zu übermitteln.
-(3) Ausgenommen hievon sind Grundbuchsstücke, die vom Gerichte aus einem privatrechtlichen Grunde abweislich erledigt werden.
+(3) Ausgenommen hievon sind Grundbuchsstücke, die vom Grundbuchsgericht aus einem privatrechtlichen Grunde abweislich erledigt werden.
 (4) Sämtliche Entscheidungen des Grundbuchsgerichtes mit Ausnahme der Rangordnungsbeschlüsse sind auch der Agrarbehörde zuzustellen.
 
 ## § 96
@@ -1181,30 +1180,30 @@ Die Abfindungswünsche der Parteien sind in einer Niederschrift festzuhalten. Si
 (3) Bei Eröffnung einer neuen Grundbuchseinlage hat das Grundbuchsgericht den Inhalt der neugebildeten Einlage der Agrarbehörde durch Übersendung eines Grundbuchsauszuges mitzuteilen. Wenn bei diesem Anlasse eine Grundstücksteilung durchgeführt wird, ist der Agrarbehörde überdies der mit dem Abtrennungsgesuch vorgelegte Teilungsplan mitzuteilen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"LBG12001490","since":"1970-10-22"} -->
+<!-- {"label":"§ 98","id":"LBG40015846","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Entscheidung der Agrarbehörde über die Zulässigkeit der Eintragung**
 **§ 98**
-(1) Wenn die Agrarbehörde findet, daß die beantragte und nach dem entworfenen Grundbuchsbeschluß vom Gericht für zulässig gehaltene Eintragung mit der Zusammenlegung, Flurbereinigung, Teilung oder Regelung vereinbar ist, so hat sie ihre Zustimmung dem Grundbuchsgericht bekanntzugeben.
-(2) Anderenfalls hat sie auszusprechen, daß die Eintragung mit der Zusammenlegung, Flurbereinigung, Teilung oder Regelung unvereinbar ist. Der Bescheid ist dem Gesuchsteller, dem bücherlichen Eigentümer, demjenigen, für den das Recht eingetragen werden soll, und gegebenenfalls demjenigen zuzustellen, dem das betreffende Grundstück als Abfindung zukommen soll. Der Bescheid der Agrarbehörde ist nach Eintritt der Rechtskraft dem Gericht unter Rückstellung des Gesuches und des Entwurfes des Grundbuchsbeschlusses mitzuteilen. Das Grundbuchsgericht ist an die Entscheidung der Agrarbehörde gebunden und hat sie seiner Entscheidung zugrunde zu legen.
+(1) Wenn die Agrarbehörde findet, daß die beantragte und nach dem entworfenen Grundbuchsbeschluß vom Grundbuchsgericht für zulässig gehaltene Eintragung mit der Zusammenlegung, Flurbereinigung, Teilung oder Regelung vereinbar ist, so hat sie ihre Zustimmung dem Grundbuchsgericht bekanntzugeben.
+(2) Anderenfalls hat sie auszusprechen, daß die Eintragung mit der Zusammenlegung, Flurbereinigung, Teilung oder Regelung unvereinbar ist. Der Bescheid ist dem Gesuchsteller, dem bücherlichen Eigentümer, demjenigen, für den das Recht eingetragen werden soll, und gegebenenfalls demjenigen zuzustellen, dem das betreffende Grundstück als Abfindung zukommen soll. Der Bescheid der Agrarbehörde ist nach Eintritt der Rechtskraft dem Grundbuchsgericht unter Rückstellung des Gesuches und des Entwurfes des Grundbuchsbeschlusses mitzuteilen. Das Grundbuchsgericht ist an die Entscheidung der Agrarbehörde gebunden und hat sie seiner Entscheidung zugrunde zu legen.
 (3) Wird eine Unvereinbarkeit nach Abs. 2 ausgesprochen, so steht den Vertragspartnern das Recht zu, binnen 30 Tagen nach Zustellung des Bescheides vom Vertrag zurückzutreten.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG12001491","since":"1970-10-22"} -->
+<!-- {"label":"§ 99","id":"LBG40015848","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 99**
-Die Vorschriften der §§ 95, 97 und 98 gelten auch für das Gericht zweiter Instanz, allenfalls den Obersten Gerichtshof, wenn eine in der Vorinstanz vor Einlangen der Mitteilung über die Einleitung des Zusammenlegungs-, Flurbereinigungs-, Teilungs- oder Regelungsverfahrens abgeschlagene Eintragung im Rekurswege bewilligt werden soll.
+Die Vorschriften der §§ 95, 97 und 98 gelten auch für das ordentliche Gericht zweiter Instanz, allenfalls den Obersten Gerichtshof, wenn eine in der Vorinstanz vor Einlangen der Mitteilung über die Einleitung des Zusammenlegungs-, Flurbereinigungs-, Teilungs- oder Regelungsverfahrens abgeschlagene Eintragung im Rekurswege bewilligt werden soll.
 
 ## § 100
-<!-- {"label":"§ 100","id":"LBG12001492","since":"1970-10-22"} -->
+<!-- {"label":"§ 100","id":"LBG40015847","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Richtigstellung des Grundbuches und des Grundsteuer- oder Grenzkatasters**
 **§ 100**
-(1) Die zur Richtigstellung oder Neuanlegung des Grundbuches und des Grundsteuer- oder Grenzkatasters erforderlichen Behelfe hat die Agrarbehörde nach Rechtskraft des Zusammenlegungs-, Flurbereinigungs-, Teilungs- oder Regelungsplanes den hiefür zuständigen Gerichten und anderen Behörden einzusenden.
+(1) Die zur Richtigstellung oder Neuanlegung des Grundbuches und des Grundsteuer- oder Grenzkatasters erforderlichen Behelfe hat die Agrarbehörde nach Rechtskraft des Zusammenlegungs-, Flurbereinigungs-, Teilungs- oder Regelungsplanes den hiefür zuständigen ordentlichen Gerichten und anderen Behörden einzusenden.
 (2) Die Richtigstellung des Grundbuches erfolgt ebenso wie die des Grundsteuer- oder Grenzkatasters von Amts wegen. Bei den auf Grund von Bescheiden sowie von behördlich genehmigten Vergleichen vorzunehmenden Eintragungen in das Grundbuch findet eine Einvernehmung dritter Personen, für die dingliche Rechte haften, nicht statt.
 (3) Ergeben sich anläßlich der Richtigstellung oder Neuanlegung des Grundbuches bezüglich der von der Behörde nach Abs. 1 übermittelten Behelfe Unstimmigkeiten, die der Verbücherung der infolge des Zusammenlegungs-, Flurbereinigungs-, Teilungs- oder Regelungsverfahrens vorzunehmenden Änderungen entgegenstehen, so hat sich das Grundbuchsgericht an die Agrarbehörde um Aufklärung zu wenden. Kann die Unstimmigkeit ohne Änderung oder Ergänzung des Zusammenlegungs-, Flurbereinigungs-, Teilungs- oder Regelungsplanes nicht behoben werden, so hat die Agrarbehörde diesen Plan in einem Nachtragsbescheid entsprechend zu ergänzen oder abzuändern. Vor Erlassung des Nachtragsbescheides sind die Personen zu hören, deren Rechte hiedurch berührt werden.
-(4) Die Agrarbehörde kann im Falle der vorläufigen Übernahme in einem Zusammmenlegungs- oder Flurbereinigungsverfahren die Richtigstellung des Grundbuches und des Grundsteuer- oder Grenzkatasters schon vor Rechtskraft des Zusammenlegungs- oder Flurbereinigungsverfahrens veranlassen (vorzeitige Grundbuchsberichtigung), wenn aus einem längeren Aufschub der Ausführung des Planes erhebliche Nachteile erwachsen würden und wesentliche Abänderungen des Planes auf Grund von Berufungen nicht zu erwarten sind.
-(5) Wird ein nach Abs. 4 vorzeitig verbücherter Zusammenlegungsplan im Zuge des Berufungsverfahrens geändert, so hat die Agrarbehörde erforderlichenfalls die Richtigstellung des Grundbuches und des Grundsteuer- oder Grenzkatasters zu veranlassen.
+(4) Die Agrarbehörde kann im Falle der vorläufigen Übernahme in einem Zusammmenlegungs- oder Flurbereinigungsverfahren die Richtigstellung des Grundbuches und des Grundsteuer- oder Grenzkatasters schon vor Rechtskraft des Zusammenlegungs- oder Flurbereinigungsverfahrens veranlassen (vorzeitige Grundbuchsberichtigung), wenn aus einem längeren Aufschub der Ausführung des Planes erhebliche Nachteile erwachsen würden und wesentliche Abänderungen des Planes aufgrund von Beschwerden an das Landesverwaltungsgericht nicht zu erwarten sind.
+(5) Wird ein nach Abs. 4 vorzeitig verbücherter Zusammenlegungsplan im Zuge des Beschwerdeverfahrens vor dem Landesverwaltungsgericht geändert, so hat die Agrarbehörde erforderlichenfalls die Richtigstellung des Grundbuches und des Grundsteuer- oder Grenzkatasters zu veranlassen.
 (6) Die gemäß § 97 erfolgte Anmerkung der Einleitung des Verfahrens darf im Falle der vorzeitigen Grundbuchsberichtigung nach Abs. 4 vom Grundbuchsgericht erst im Anschluß an die Mitteilung der Agrarbehörde über den Eintritt der Rechtskraft des Zusammenlegungs- oder Flurbereinigungsverfahrens gelöscht werden.
 
 ## § 101
@@ -1287,7 +1286,7 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 (2) Die Agrarbehörde hat innerhalb von drei Monaten nach Inkrafttreten dieses Gesetzes für sämtliche Agrargemeinschaften Satzungen zu erlassen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"LBG40015862","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 109","id":"LBG40016016","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 **§ 109**

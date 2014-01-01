@@ -39,14 +39,14 @@ language_status: "official"
 (4) Zur Land- und Forstwirtschaft zählen auch die Erwerbs- und Wirtschaftsgenossenschaften, sofern sie nach den gewerberechtlichen Vorschriften von der Gewerbeordnung 1994 ausgenommen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40005378","since":"2002-07-16"} -->
+<!-- {"label":"§ 3","id":"LBG40015705","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 3**
 **Mitgliedschaft**
 (1) Mitglieder der Landwirtschaftskammer sind
 - 1. Eigentümer land- und forstwirtschaftlich genutzter, im Burgenland liegender Grundstücke, wenn deren Ausmaß 5 700 m2 oder deren Einheitswert 1.500 Euro erreicht oder übersteigt;
 - 2. Personen, die im Burgenland eine land- und forstwirtschaftliche selbständige Erwerbstätigkeit hauptberuflich auf eigene Rechnung ausüben, ohne unter Z 1 zu fallen;
-- 3. Familienangehörige von in Z 1 und 2 genannten, die Land- und Forstwirtschaft im Hauptberuf ausübenden Personen, wenn sie in deren Betrieb ohne Rücksicht auf ein Entgelt hauptberuflich tätig (ausgenommen Bezieher einer Pension) sind oder in einem land- und forstwirtschaftlichen Lehrverhältnis stehen. Als Familienangehörige gelten die Ehegatten, die Eltern, die Kinder und die Schwiegerkinder;
+- 3. Familienangehörige von in Z 1 und 2 genannten, die Land- und Forstwirtschaft im Hauptberuf ausübenden Personen, wenn sie in deren Betrieb ohne Rücksicht auf ein Entgelt hauptberuflich tätig (ausgenommen Bezieher einer Pension) sind oder in einem land- und forstwirtschaftlichen Lehrverhältnis stehen. Als Familienangehörige gelten die Ehegatten, die eingetragenen Partner, die Eltern, die Kinder und die Schwiegerkinder;
 - 4. land- und forstwirtschaftliche Erwerbs- und Wirtschaftsgenossenschaften und ihre Verbände, die ihren Sitz im Burgenland haben und nach gewerberechtlichen Vorschriften von den Bestimmungen der Gewerbeordnung ausgenommen sind.
 (2) Ein Betrieb wird im Hauptberuf geführt, wenn der Inhaber seine Arbeitskraft auf eigene Rechnung und Gefahr überwiegend dem Betrieb widmet und der Ertrag des Betriebes sein Haupteinkommen darstellt.
 (3) Ist die Mitgliedschaft zur Landwirtschaftskammer strittig, entscheiden hierüber im Zuge der Wahlvorbereitungen die Wahlbehörden nach den Bestimmungen des 2. und 3. Hauptstückes, sonst die Landesregierung auf Antrag der Landwirtschaftskammer oder eines Betroffenen.
@@ -138,14 +138,14 @@ Die Landesregierung hat Entwürfe zu Landesgesetzen zeitgerecht zur Begutachtung
 (7) Die Geschäftsordnung, die Dienst- und Besoldungsordnung sowie die Vorschriften über den Pensionsfonds bedürfen zu ihrer Gültigkeit der Genehmigung der Landesregierung. Wird die Genehmigung erteilt, so wird der Beschluss mit dem Zeitpunkt der Beschlussfassung wirksam.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40005385","since":"2002-07-16"} -->
+<!-- {"label":"§ 10","id":"LBG40015706","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 10**
 **Daten**
 (1) Die Landwirtschaftskammer ist ermächtigt, persönliche, auf die Ausübung der Tätigkeit, insbesondere auch auf das Dienst- oder Beschäftigungsverhältnis bezogene Daten der Mitglieder, soweit sie eine wesentliche Voraussetzung zur Wahrnehmung der der Landwirtschaftskammer gesetzlich übertragenen Aufgaben bilden, automationsunterstützt zu ermitteln und zu verarbeiten. Dazu zählen auch die für die Durchführung von Wahlen und Befragungen erforderlichen Daten nach Abs. 4.
 (2) Die Übermittlung von Daten nach Abs. 1 an die land- und forstwirtschaftlichen Interessenvertretungen anderer Länder sowie an Dachorganisationen gesetzlicher Interessenvertretungen (§ 6 Abs. 3) ist zulässig.
 (3) Die Landwirtschaftskammer darf den kollektivvertragsfähigen freiwilligen Berufsvereinigungen zur eigenen Verwendung bei der Vertretung ihrer Mitglieder Daten über Name, Anschrift, Art der Tätigkeit, Geburtsdatum, Beschäftigungsart und Sozialversicherungsnummer und weitere Daten nach Abs. 1 mitteilen. Wenn Gesamtinteressen der Mitglieder vertreten werden sollen, sind die Daten in einer Form, bei der eine Zuordnung zu bestimmten Personen nicht möglich ist, mitzuteilen.
-(4) Die Landwirtschaftskammer ist ermächtigt, bei Anlegung des Mitgliederverzeichnisses jene personenbezogenen Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der den Wahlbehörden gesetzlich übertragenen Aufgaben bilden, wie Name, Anschrift, Art der Tätigkeit, Geburtsdatum, Beschäftigungsart, Sozialversicherungsnummer, Name des Ehegatten sowie der Eltern und der Kinder, Aktenzeichen des Einheitswertbescheides, Höhe des Einheitswertes und landwirtschaftlich genutzte Fläche automationsunterstützt zu ermitteln und zu verarbeiten. Diese Daten sind auch zur Anlage des Wählerverzeichnisses (§ 49) heranzuziehen.
+(4) Die Landwirtschaftskammer ist ermächtigt, bei Anlegung des Mitgliederverzeichnisses jene personenbezogenen Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der den Wahlbehörden gesetzlich übertragenen Aufgaben bilden, wie Name, Anschrift, Art der Tätigkeit, Geburtsdatum, Beschäftigungsart, Sozialversicherungsnummer, Name des Ehegatten oder des eingetragenen Partners sowie der Eltern und der Kinder, Aktenzeichen des Einheitswertbescheides, Höhe des Einheitswertes und landwirtschaftlich genutzte Fläche automationsunterstützt zu ermitteln und zu verarbeiten. Diese Daten sind auch zur Anlage des Wählerverzeichnisses (§ 49) heranzuziehen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40005386","since":"2002-07-16"} -->
@@ -331,7 +331,7 @@ Die Kosten der Landwirtschaftskammer werden gedeckt durch:
 - 6. allfällige sonstige Zuwendungen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40013132","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
+<!-- {"label":"§ 25","id":"LBG40015707","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 25**
 **Kammerumlagen**
@@ -345,20 +345,20 @@ ist der für Zwecke der Grundsteuer ermittelte Messbetrag bzw. jener besondere M
 (5) Der Hebesatz der Beitragsgrundlage wird alljährlich von der Vollversammlung festgesetzt. Der sich aus der Vervielfältigung der Beitragsgrundlage mit dem Hebesatz ergebende Betrag ist von allen Mitgliedern der Landwirtschaftskammer gemäß Abs. 1 zu entrichten.
 (6) Hebesatz und Grundbetrag sind erstmalig bei der Berechnung der Kammerumlagen für jenen Erhebungszeitraum anzuwenden, welcher auf den Zeitpunkt ihrer Festsetzung folgt; sie gelten für die nachfolgenden Erhebungszeiträume weiter, bis ein neu festgesetzter Hebesatz und Grundbetrag anzuwenden ist.
 (7) Der Jahresbetrag der Kammerumlage ist mit Bescheid festzusetzen. Diese Festsetzung gilt innerhalb des Hauptveranlagungszeitraumes der Grundsteuermessbeträge auch für die folgenden Jahre, soweit nicht infolge einer Änderung der Voraussetzungen für die Festsetzung des Jahresbetrages ein neuer Bescheid zu erlassen ist. Bezüglich der Entrichtung der Kammerumlagen gelten sinngemäß die Vorschriften des Grundsteuergesetzes 1955. Im Übrigen finden hinsichtlich der Erhebung der Kammerumlagen die für bundesrechtlich geregelte öffentliche Abgaben geltenden Bestimmungen Anwendung.
-(8) Die Erhebung der Kammerumlagen wird hinsichtlich der unter § 3 Abs.1 Z 1 angeführten Umlagepflichtigen den Abgabenbehörden des Bundes übertragen. Abgabenbehörde erster Instanz ist jenes Finanzamt, das den die Beitragsgrundlage bildenden Grundsteuermessbetrag bzw. besonderen Messbetrag festzusetzen hat. Dem Bund gebührt für die Erhebung der Kammerumlagen eine Vergütung in der Höhe von 4 % der an Kammerumlagen erhobenen Beträge.
+(8) Die Erhebung der Kammerumlagen wird hinsichtlich der unter § 3 Abs.1 Z 1 angeführten Umlagepflichtigen den Abgabenbehörden des Bundes übertragen. Abgabenbehörde ist jenes Finanzamt, das den die Beitragsgrundlage bildenden Grundsteuermessbetrag bzw. besonderen Messbetrag festzusetzen hat. Dem Bund gebührt für die Erhebung der Kammerumlagen eine Vergütung in der Höhe von 4 % der an Kammerumlagen erhobenen Beträge.
 (9) Hinsichtlich des gemäß Abs. 3 zu entrichtenden Grundbetrages hat das Finanzamt die von der Sozialversicherungsanstalt der Bauern mit Stichtag 1. Jänner eines jeden Jahres übermittelten Daten der Vorschreibung der Kammerumlage zu Grunde zu legen. Das Finanzamt hat auf Verlangen der Landwirtschaftskammer die für die Erfassung der Mitglieder erforderlichen Unterlagen (Name und Anschrift der Umlagepflichtigen, Aktenzeichen des Einheitswertbescheides, den Grundsteuermessbetrag, die diesem Messbetrag zugrundeliegende land- und forstwirtschaftliche Fläche) zu übermitteln. Die für die Datenübermittlung anfallenden Kosten hat die Landwirtschaftskammer zu tragen.
-(10) Die Kammerumlagen von den gemäß § 3 Abs. 1 Z 2 Umlagepflichtigen sind von der Landwirtschaftskammer zu erheben. Gegen eine Umlagevorschreibung der Landwirtschaftskammer steht die Berufung an die Landesregierung offen. Rückständige Umlagen sind im Verwaltungswege einzubringen.
+(10) Die Kammerumlagen von den gemäß § 3 Abs. 1 Z 2 Umlagepflichtigen sind von der Landwirtschaftskammer zu erheben. Rückständige Umlagen sind im Verwaltungswege einzubringen.
 (11) Wird einem gemäß Abs. 1 Umlagepflichtigen der Grundbetrag wegen Vorliegens mehrerer für Zwecke der Grundsteuer ermittelter Messbeträge mehrfach vorgeschrieben, so ist dem Umlagepflichtigen von der Landwirtschaftskammer über Antrag der den einfachen Grundbetrag übersteigende Grundbetrag rückzuerstatten. Ein solcher Antrag ist bis 31. März des Folgejahres an die Landwirtschaftskammer zu richten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40005401","since":"2002-07-16"} -->
+<!-- {"label":"§ 26","id":"LBG40015708","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 26**
 **Kammerbeiträge**
 (1) Die Vollversammlung kann die Einhebung von Kammerbeiträgen für die im § 3 Abs. 1 Z 3 und 4 genannten Kammermitglieder beschließen.
 (2) Die Bemessungsgrundlage für die Kammerbeiträge der im § 3 Abs. 1 Z 3 genannten Kammermitglieder ist das steuerpflichtige Jahreseinkommen aus der Land- und Forstwirtschaft. Der Kammerbeitrag wird jeweils für ein Kalenderjahr in einem Hundertsatz (Hebesatz) der Bemessungsgrundlage erhoben und darf höchstens 0,3 % der Bemessungsgrundlage betragen. Nähere Bestimmungen über die Erhebung der Kammerbeiträge werden in der Geschäftsordnung (§ 13 Abs. 2 Z 7) vorgesehen.
 (3) Die Bemessungsgrundlage für den Kammerbeitrag der im § 3 Abs. 1 Z 4 genannten Kammerzugehörigen ist der Einheitswert der Betriebsgrundstücke. Die Kammerbeiträge werden jeweils für das Kalenderjahr in einem Tausendsatz (Hebesatz) der Bemessungsgrundlage erhoben und dürfen 5 ‰ der Bemessungsgrundlage nicht übersteigen.
-(4) Die Höhe der Kammerbeiträge ist jedem Beitragspflichtigen von der Landwirtschaftskammer mit Bescheid vorzuschreiben. Gegen Kammerbeitragsbescheide steht das Recht der Berufung an die Landesregierung zu. Der Kammerbeitrag ist jeweils zur Hälfte bis spätestens 15. Juni und 15. Dezember fällig, wobei bei den im § 3 Abs. 1 Z 3 genannten Kammermitgliedern das Einkommen des vorhergegangenen Kalenderjahres, bei den im § 3 Abs. 1 Z 4 genannten Kammermitgliedern der jeweils letzte gültige Einheitswert, zugrunde zu legen ist.
+(4) Die Höhe der Kammerbeiträge ist jedem Beitragspflichtigen von der Landwirtschaftskammer mit Bescheid vorzuschreiben. Der Kammerbeitrag ist jeweils zur Hälfte bis spätestens 15. Juni und 15. Dezember fällig, wobei bei den im § 3 Abs. 1 Z 3 genannten Kammermitgliedern das Einkommen des vorhergegangenen Kalenderjahres, bei den im § 3 Abs. 1 Z 4 genannten Kammermitgliedern der jeweils letzte gültige Einheitswert, zugrunde zu legen ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40005402","since":"2002-07-16"} -->
@@ -1274,13 +1274,14 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (5) Die gemäß § 26 Abs. 2 des Gesetzes über die Errichtung einer Landwirtschaftskammer für das Burgenland, LGBl. Nr. 71/1926, zuletzt geändert mit Gesetz LGBl. Nr. 17/1998, erlassenen Vorschriften über den Pensionsfonds gelten für jene Bediensteten weiter, deren Pensionsansprüche nach diesen Vorschriften bestehen, sofern mit ihnen nicht einvernehmlich andere Regelungen getroffen wurden.
 
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40013138","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
+<!-- {"label":"§ 111","id":"LBG40015709","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 111**
 **Inkrafttreten, Außerkrafttreten**
 (1) Mit dem Inkrafttreten dieses Gesetzes treten das Gesetz über die Errichtung einer Landwirtschaftskammer für das Burgenland, LGBl. Nr. 71/1926, zuletzt geändert mit Gesetz LGBl. Nr. 17/1998, und das Gesetz über die Wahlordnung für die Landwirtschaftskammer (Bauernkammer) für das Burgenland, LGBl. Nr. 72/1926, zuletzt geändert mit Gesetz LGBl. Nr. 10/1972, außer Kraft.
 (2) Die Änderung des § 109 Abs. 1, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
 (3) Die Änderungen des § 21 Abs. 2 dritter Satz, § 23 Abs. 5, § 25 Abs. 3 erster und dritter Satz, § 25 Abs. 4 Z 1 und letzter Halbsatz, § 47 Z 1, §§ 48, 52 Abs. 1 zweiter Satz, § 103 Abs. 2 und § 109 Abs. 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 8/2012 treten mit 1. Jänner 2012 in Kraft.
+(4) § 3 Abs. 1, § 10 Abs. 4, § 25 Abs. 8 und 10 sowie § 26 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40005486","since":"2002-07-16"} -->

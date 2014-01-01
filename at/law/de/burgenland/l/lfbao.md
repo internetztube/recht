@@ -464,11 +464,11 @@ nichtbestandenen Facharbeiterprüfung oder Wiederholung einer Berufsschulklasse;
 (7) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle darf zwecks bundesweiter Koordinierung Mitglied der land- und forstwirtschaftlichen Bundes-Lehrlingsstelle sein.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40010763","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 23","id":"LBG40015894","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 23**
 **Rechtsmittel und Aufsicht**
-(1) Gegen Bescheide der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle steht die Berufung an die Landesregierung offen. Die Landesregierung ist gegenüber der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle auch sachlich in Betracht kommende Oberbehörde im Sinne des Allgemeinen Verwaltungsverfahrensgesetzes 1991.
+(1) Die Landesregierung ist gegenüber der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle auch sachlich in Betracht kommende Oberbehörde im Sinne des Allgemeinen Verwaltungsverfahrensgesetzes 1991.
 (2) Verordnungen der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle bedürfen der Zustimmung der Landesregierung. Die Zustimmung ist zu versagen, wenn eine solche Verordnung gesetzwidrig ist. Die Verordnungen sind unter Hinweis auf die erfolgte Zustimmung im Landesamtsblatt für das Burgenland kundzumachen. Sie werden, wenn in der Verordnung nichts anderes bestimmt ist, rechtswirksam nach Ablauf des Tages, an dem das Stück des Landesamtsblattes, das die Verordnung enthält, herausgegeben und versendet wird.
 
 ## § 24
@@ -496,7 +496,7 @@ nichtbestandenen Facharbeiterprüfung oder Wiederholung einer Berufsschulklasse;
 Bedacht zu nehmen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40010765","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 25","id":"LBG40015895","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 25**
 **Prüferinnen und Prüfer**
@@ -508,7 +508,7 @@ Bedacht zu nehmen.
 - 2. Absolventen einschlägiger höherer land- und forstwirtschaftlicher Lehranstalten;
 - 3. Meister des Lehr- und Ausbildungsberufes;
 - 4. sonstige Personen, von denen auf Grund ihrer bisherigen erfolgreichen Tätigkeit in der Land- und Forstwirtschaft oder Verwaltung angenommen werden kann, daß sie sich jene fachlichen Kenntnisse angeeignet haben, die als Prüfer erforderlich sind.
-(5) Ein Ausschließungsgrund (Abs. 3) ist die rechtskräftige Verurteilung durch ein Gericht wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung oder wegen einer mit Bereicherungsvorsatz oder gegen die Sittlichkeit begangenen strafbaren Handlung.
+(5) Ein Ausschließungsgrund (Abs. 3) ist die rechtskräftige Verurteilung durch ein ordentliches Gericht wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung oder wegen einer mit Bereicherungsvorsatz oder gegen die Sittlichkeit begangenen strafbaren Handlung.
 (6) Die Tätigkeit als Vorsitzender oder Prüfer ist ein Ehrenamt, doch gebührt der Ersatz der notwendigen Reisekosten und eine Aufwandsentschädigung, die durch Verordnung der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle festzusetzen ist.
 
 ## § 26
@@ -646,8 +646,9 @@ Durch § 30a in der Fassung des Gesetzes LGBl. Nr. 60/2010 werden folgende Richt
 - 3. Richtlinie 2004/38/EG.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40010774","since":"2010-11-27","amended_by":"LGBl. Nr. 60/2010"} -->
+<!-- {"label":"§ 34","id":"LBG40015896","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 34**
 **Inkrafttreten, Außerkrafttreten**
 (1) Mit dem Inkrafttreten dieses Gesetzes tritt die land- und forstwirtschaftliche Berufsausbildungsverordnung 1968, LGBl. Nr. 5/1969, in der Fassung des Landesgesetzes LGBl. Nr. 26/1980, außer Kraft.
+(2) § 23 Abs. 1 und § 25 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.

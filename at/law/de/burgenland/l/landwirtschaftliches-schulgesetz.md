@@ -562,7 +562,7 @@ Sehr gut (1), Gut (2), Befriedigend (3), Genügend (4), Nicht genügend (5).
 (6) Die Verständigungen gemäß den Abs. 1 bis 5 haben ausschließlich Informationscharakter.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG12002852","since":"1985-07-30"} -->
+<!-- {"label":"§ 39","id":"LBG40015695","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 39**
 **Leistungsbeurteilung für eine Schulstufe**
@@ -572,7 +572,7 @@ Sehr gut (1), Gut (2), Befriedigend (3), Genügend (4), Nicht genügend (5).
 (4) Wenn ein Schüler an einer Fachschule im praktischen Unterricht mehr als das Achtfache der wöchentlichen Stundenzahl eines Pflichtgegenstandes in einem Unterrichtsjahr ohne eigenes Verschulden versäumt, ist ihm Gelegenheiten zu geben, die in diesem Pflichtgegenstand geforderten Kenntnisse und Fertigkeiten durch eine Prüfung nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Ist das Nachholen dieser praktischen Tätigkeit während des Unterrichtsjahres nicht möglich, so hat dies in Form einer vierwöchigen facheinschlägigen Ferialpraxis zu erfolgen; in diesem Fall kann die Prüfung zu Beginn des folgenden Schuljahres abgelegt werden. Bei schuldhaftem Versäumnis des Unterrichtes im genannten Ausmaß oder bei Nichtablegen der Prüfung ist der Schüler in diesem Pflichtgegenstand für die betreffende Schulstufe nicht zu beurteilen.
 (5) Über den Verlauf einer Feststellungsprüfung, einer Nachtragsprüfung und einer Prüfung gemäß Abs. 4 hat der Lehrer eine schriftliche Aufzeichnung zu führen.
 (6) Frühestens zwei Wochen, spätestens eine Woche vor Ende des Unterrichtsjahres hat eine Klassenkonferenz stattzufinden, die über die Leistungsbeurteilung der Schüler zu beraten hat.
-(7) Die Entscheidungen der Klassenkonferenz über die Nichtberechtigung zum Aufsteigen bzw. den nicht erfolgreichen Abschluß der letzten Stufe der besuchten Schulart sind innerhalb von drei Tagen unter Angabe der Gründe und Beifügung einer Rechtsmittelbelehrung zuzustellen.
+(7) Die Entscheidungen der Klassenkonferenz über die Nichtberechtigung zum Aufsteigen bzw. den nicht erfolgreichen Abschluß der letzten Stufe der besuchten Schulart sind innerhalb von drei Tagen unter Angabe der Gründe und Beifügung einer Belehrung über die Widerspruchsmöglichkeit zuzustellen.
 (8) An lehrgangsmäßigen Berufsschulen sind die in den Abs. 6 und 7 vorgesehenen Beratungen und Entscheidungen der Klassenkonferenz in der zweiten Hälfte der letzten Lehrgangswoche durchzuführen.
 
 ## § 40
@@ -727,14 +727,14 @@ Die Schulbehörde hat durch Verordnung die näheren Vorschriften über das Verha
 (2) Die Teilnahme von Schülern an Veranstaltungen, die nicht Schulveranstaltungen (§ 33) sind, darf in der Schule nur organisiert werden, wenn dies von der Schulbehörde bewilligt worden ist. Die Bewilligung darf nur erteilt werden, wenn sichergestellt ist, daß die Teilnahme der Schüler freiwillig und auf Grund schriftlicher Zustimmungserklärung der Erziehungsberechtigten erfolgt, eine Gefährdung der Schüler weder in sittlicher noch in körperlicher Hinsicht zu befürchten ist und der Zweck der Veranstaltung auf andere Weise nicht erreicht werden kann. Die vorstehenden Bestimmungen gelten nicht für die im Religionsunterricht erfolgende Organisation von Schülergottesdiensten sowie religiösen Übungen und Veranstaltungen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG12002864","since":"1985-07-30"} -->
+<!-- {"label":"§ 51","id":"LBG40015696","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 51**
 **Mitwirkung der Schule an der Erziehung**
 (1) Im Rahmen der Mitwirkung der Schule an der Erziehung der Schüler hat der Lehrer in seiner Unterrichts- und Erziehungsarbeit die der Erziehungssituation angemessenen persönlichkeits- und gemeinschaftsbildenden Erziehungsmittel anzuwenden, die insbesondere Anerkennung, Aufforderung, Zurechtweisung oder erzieherisch vertretbare Einzelstrafen sein können. Diese Maßnahmen können auch vom Klassenvorstand und vom Schulleiter, in besonderen Fällen auch von der Schulbehörde ausgesprochen werden.
 (2) Wenn es aus erzieherischen Gründen oder zur Aufrechterhaltung der Ordnung notwendig erscheint, kann der Schulleiter einen Schüler in eine Parallelklasse, bei lehrgangsmäßigen Berufsschulen auch in einen anderen Lehrgang versetzen. Wenn mit einer solchen Maßnahme nicht das Auslangen gefunden werden kann, kann die Schulkonferenz die Stellung eines Antrages auf Ausschluß des Schülers (§ 53 Abs. 2) androhen.
 (3) Körperliche Züchtigung, beleidigende Äußerungen und Kollektivstrafen sind verboten.
-(4) Im Rahmen der Mitwirkung an der Erziehung kann das Verhalten des Schülers außerhalb der Schule berücksichtigt werden; hiebei dürfen nur Maßnahmen gemäß Abs. 1 und § 52 gesetzt werden. Eine Bestrafung für ein Verhalten, das Anlaß zu Maßnahmen der Erziehungsberechtigten, der Jugendwohlfahrtsbehörden, sonstiger Verwaltungsbehörden oder der Gerichte ist, ist unzulässig.
+(4) Im Rahmen der Mitwirkung an der Erziehung kann das Verhalten des Schülers außerhalb der Schule berücksichtigt werden; hiebei dürfen nur Maßnahmen gemäß Abs. 1 und § 52 gesetzt werden. Eine Bestrafung für ein Verhalten, das Anlaß zu Maßnahmen der Erziehungsberechtigten, der Jugendwohlfahrtsbehörden, sonstiger Verwaltungsbehörden oder der ordentlichen Gerichte ist, ist unzulässig.
 
 ## § 52
 <!-- {"label":"§ 52","id":"LBG40009618","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
@@ -927,7 +927,7 @@ Zur Pflege und Förderung der zwischen den berufsbildenden Schulen und dem Wirts
 (3) Insoweit bei Lehrerkonferenzen Angelegenheiten des Gesundheitszustandes von Schülern oder Fragen der Gesundheitserziehung behandelt werden, sind die Schulärzte zur Teilnahme an den Lehrerkonferenzen mit beratender Stimme einzuladen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG12002879","since":"1985-07-30"} -->
+<!-- {"label":"§ 68","id":"LBG40015697","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **8. Abschnitt**
 **Verfahrensbestimmungen**
@@ -937,25 +937,27 @@ Zur Pflege und Förderung der zwischen den berufsbildenden Schulen und dem Wirts
 (2) Der nicht eigenberechtigte Schüler (Aufnahmewerber) ist zum selbständigen Handeln in nachstehenden Angelegenheiten befugt, sofern die Erziehungsberechtigten die Handlungsfähigkeit nicht durch Erklärung der Schule gegenüber einschränken:
 - a) Ansuchen um Bewilligung zur Ablegung der Eignungsprüfung zu einem späteren Zeitpunkt als dem Sommertermin (§ 22 Abs. 3);
 - b) Verlangen auf Ausstellung eines Zeugnisses gemäß § 24 Abs. 3;
-- c) Ansuchen um Anrechnung des als außerordentlicher Schüler zurückgelegten Schulbesuches als ordentlichen Schulbesuch (§ 27 Abs. 6);
+- c) Ansuchen um Anrechnung des als außerordentlicher Schüler
+zurückgelegten Schulbesuches als ordentlichen Schulbesuch (§ 27 Abs. 6);
 - d) Wahl zwischen alternativen Pflichtgegenständen und Ansuchen um Befreiung von der Teilnahme an einzelnen Pflichtgegenständen (§ 31 Abs. 1, 3 und 4);
 - e) Anmeldung zur und Abmeldung von der Teilnahme an Freigegenständen, unverbindlichen Übungen oder am Förderunterricht (§ 32 Abs. 1, 3 bis 5 und 7);
 - f) Ansuchen um Stundung der Feststellungsprüfung (§ 39 Abs. 3);
 - g) Ansuchen um Durchführung einer Prüfung über Kenntnisse und Fertigkeiten des praktischen Unterrichtes (§ 39 Abs. 4);
 - h) Ansuchen um Bewilligung zur Wiederholung einer Schulstufe (§ 44 Abs. 2);
-- i) Benachrichtigung von einer Verhinderung am Schulbesuch, Ansuchen um Erteilung der Erlaubnis zum Fernbleiben von der Schule (§ 49 Abs. 3 und 6);
+- i) Benachrichtigung von einer Verhinderung am
+Schulbesuch, Ansuchen um Erteilung der Erlaubnis zum Fernbleiben von der Schule (§ 49 Abs. 3 und 6);
 - j) Antrag auf Ausstellung einer Ersatzbestätigung für ein verlorenes Zeugnis (§ 74 Abs. 2).
 (3) Macht der nicht eigenberechtigte Schüler von der ihm eingeräumten Befugnis zum selbständigen Handeln in den im Abs. 2 engeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des Abs. 2, in denen Handlungen des nicht eigenberechtigten Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend.
-(4) In den Fällen, in denen die Erziehungsberechtigten von der Befugnis des Abs. 2 und 3 Gebrauch machen, erstreckt sich ihre Handlungsbefugnis auch auf die Einbringung von Rechtsmitteln im Verwaltungsverfahren und von Beschwerden beim Verwaltungsgerichtshof und Verfassungsgerichtshof.
+(4) In den Fällen, in denen die Erziehungsberechtigten von der Befugnis des Abs. 2 und 3 Gebrauch machen, erstreckt sich ihre Handlungsbefugnis auch auf die Erhebung einer Beschwerde beim Landesverwaltungsgericht und Revision beim Verwaltungsgerichtshof.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40009620","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
+<!-- {"label":"§ 69","id":"LBG40015698","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 69**
 **Verfahren**
-(1) Die Schulbehörde hat in den auf Grund der Bestimmungen dieses Gesetzes von ihr durchzuführenden Verwaltungsverfahren das Allgemeine Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. Nr. 471/1995, anzuwenden, sofern nicht in den §§ 71 Abs. 2 bis 4, 73 Abs. 3 und 4 sowie 74 abweichende Regelungen getroffen werden.
+(1) Die Schulbehörde hat in den auf Grund der Bestimmungen dieses Gesetzes von ihr durchzuführenden Verwaltungsverfahren das Allgemeine Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. Nr. 471/1995, anzuwenden, sofern nicht in den §§ 71a, 73 sowie 74 abweichende Regelungen getroffen werden.
 (2) Soweit Verwaltungsverfahren auf Grund der Bestimmungen dieses Gesetzes von anderen Organen als der Schulbehörde (Schulleiter, Lehrerkonferenz, Prüfungskommission) durchzuführen sind, gelten die Regelungen gemäß Abs. 3.
-(3) In den nachstehend angeführten Angelegenheiten sind in Verfahren die Bestimmungen der §§ 70, 71 Abs. 1, 72 und 73 Abs. 1 und 2 anzuwenden:
+(3) In den nachstehend angeführten Angelegenheiten sind in Verfahren die Bestimmungen der §§ 70 bis 73 anzuwenden:
 - a) Zulassung zu Eignungsprüfungen (§ 22);
 - b) Aufnahme in die Schule (§§ 26 bis 28);
 - c) Besuch von Pflichtgegenständen (§ 31);
@@ -965,7 +967,7 @@ Zur Pflege und Förderung der zwischen den berufsbildenden Schulen und dem Wirts
 - g) Versetzung in eine Parallelklasse oder einen anderen Lehrgang (§ 51 Abs. 2).
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG12002880","since":"1985-07-30"} -->
+<!-- {"label":"§ 70","id":"LBG40015699","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 70**
 **Parteien, Ermittlungsverfahren, Bescheidausfertigung**
@@ -977,30 +979,38 @@ Zur Pflege und Förderung der zwischen den berufsbildenden Schulen und dem Wirts
 - c) die maßgebenden Gründe, wenn dem Ansuchen nicht vollinhaltlich stattgegeben worden ist,
 - d) Ort und Datum des Bescheides,
 - e) Unterschrift des entscheidenden Organes, bei Kollegialorganen des Vorsitzenden,
-- f) Hinweis auf die Möglichkeit einer Berufung, die Berufungsfrist und die Schulbehörde, an die die Berufung zu richten ist, sowie die Einbringungsstelle für die Berufung.
+- f) den Hinweis auf die Möglichkeit einer Beschwerde an das Landesverwaltungsgericht, die Beschwerdefrist und die Einbringungsstelle für die Beschwerde.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG12002881","since":"1985-07-30"} -->
+<!-- {"label":"§ 71","id":"LBG40015700","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 71**
-**Berufung**
-(1) Gegen Bescheide in den in § 69 Abs. 3 angeführten Angelegenheiten können die Parteien binnen zwei Wochen Berufung an die Schulbehörde erheben. Die Berufung ist beim Leiter der Schule einzubringen, die den Bescheid erlassen hat.
-(2) Gegen Entscheidungen in Zeugnissen ist nur in den Fällen, daß
-- a) die Eignungsprüfung oder Einstufungsprüfung nicht bestanden worden ist (§§ 24 und 26),
-- b) der Schüler zum Aufsteigen nicht berechtigt ist (§ 39 Abs. 7, § 43),
-eine Berufung an die Schulbehörde zulässig. Die Berufung ist innerhalb einer Woche ab Zustellung der Entscheidung beim Schulleiter einzubringen. Der Schulleiter hat die Berufung unter Anschluß einer Stellungnahme der Lehrer, auf deren Beurteilung sich die Entscheidung gründet, sowie unter Anschluß aller sonstigen Beweismittel unverzüglich der Schulbehörde vorzulegen.
-(3) Die Schulbehörde hat in den Fällen des Abs. 2, insoweit sich die Berufung auf die behauptete unrichtige Beurteilung mit „Nicht genügend“ stützt,
-- a) der Berufung stattzugeben, wenn die Unterlagen zur Feststellung ausreichen, daß die auf „Nicht genügend“ lautende Beurteilung, die der Entscheidung zugrundelag, unrichtig war; zugleich ist die betreffende Note neu festzusetzen;
-- b) die Berufung abzuweisen, wenn die Unterlagen zur Feststellung ausreichen, daß die auf „Nicht genügend“ lautende Beurteilung, die der Entscheidung zugrundelag, richtig war;
-- c) das Verfahren zu unterbrechen, wenn die Unterlagen weder zu einer Entscheidung nach lit. a oder b ausreichen, und den Berufungswerber zu einer kommissionellen Prüfung zuzulassen; wenn der Berufungswerber diese Prüfung nicht besteht oder zu dieser Prüfung nicht antritt, ist die Berufung abzuweisen; andernfalls ist ihr stattzugeben und die Note auf Grund des Ergebnisses der Prüfung neu festzusetzen.
-(4) Für die Durchführung der kommissionellen Prüfung im Sinne des Abs. 3 lit. c gelten die Bestimmungen über die Wiederholungsprüfung (§ 42 Abs. 5) mit der Maßgabe, daß die Prüfung unter dem Vorsitz eines Schulaufsichtsbeamten oder eines von diesem bestimmten Vertreters stattzufinden hat. Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht zustande kommt, entscheidet der Vorsitzende.
+**Beschwerde**
+Gegen Bescheide in den in § 69 Abs. 3 angeführten Angelegenheiten können die Parteien binnen vier Wochen Beschwerde an das Landesverwaltungsgericht erheben. Die Beschwerde ist bei der Leiterin oder dem Leiter der Schule einzubringen, die den Bescheid erlassen hat. Das Landesverwaltungsgericht hat über Beschwerden ohne unnötigen Aufschub, spätestens aber binnen zwei Monaten ab Einlangen der Beschwerde zu entscheiden.
+
+## § 71a
+<!-- {"label":"§ 71a","id":"LBG40015704","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+
+**§ 71a**
+**Widerspruch gegen Zeugnisse**
+(1) Gegen in Zeugnissen dokumentierte Entscheidungen ist in den Fällen, dass
+- 1. die Eignungsprüfung oder Einstufungsprüfung nicht bestanden worden ist (§§ 24 und 26),
+- 2. die Schülerin oder der Schüler zum Aufsteigen nicht berechtigt ist (§ 39 Abs. 7 und § 43),
+- 3. die Schülerin oder der Schüler die letzte Stufe der besuchten Schulart nicht erfolgreich abgeschlossen hat,
+ein Widerspruch an die Schulbehörde zulässig. Der Widerspruch ist innerhalb einer Woche ab nachweislicher Zustellung der Entscheidung bei der Leiterin oder dem Leiter der Schule einzubringen. Die Leiterin oder der Leiter der Schule hat den Widerspruch unter Anschluss einer Stellungnahme der Lehrer, auf deren fachlicher Beurteilung sich die Entscheidung gründet, sowie unter Anschluss aller sonstigen Beweismittel unverzüglich der Schulbehörde vorzulegen.
+(2) Mit Einbringen des Widerspruchs tritt die bekämpfte Entscheidung außer Kraft, die zuständige Schulbehörde hat ein Verwaltungsverfahren einzuleiten und die Entscheidung mit Bescheid zu treffen.
+(3) Die Schulbehörde hat, soweit sich der Widerspruch auf die behauptete unrichtige Beurteilung mit „Nicht genügend“ stützt,
+- 1. dem Widerspruch stattzugeben, wenn die Unterlagen zur Feststellung ausreichen, dass die auf „Nicht genügend“ lautende Beurteilung, die der Entscheidung zugrunde lag, unrichtig war; zugleich ist die betreffende Note neu festzusetzen und die Neuausstellung eines Zeugnisses zu veranlassen;
+- 2. den Widerspruch abzuweisen, wenn die Unterlagen zur Feststellung ausreichen, dass die auf „Nicht genügend“ lautende Beurteilung, die der Entscheidung zugrunde lag, richtig war;
+- 3. das Verfahren zu unterbrechen, wenn die Unterlagen weder zu einer Entscheidung nach Z 1 oder 2 ausreichen, und die Widerspruchswerberin oder den Widerspruchswerber zu einer kommissionellen Prüfung zuzulassen; wenn die Widerspruchswerberin oder der Widerspruchswerber diese Prüfung nicht besteht oder zu dieser Prüfung nicht antritt, ist der Widerspruch abzuweisen; andernfalls ist dem Widerspruch stattzugeben und die Note auf Grund des Ergebnisses der Prüfung neu festzusetzen.
+(4) Für die Durchführung der kommissionellen Prüfung im Sinne des Abs. 3 Z 3 gelten die Bestimmungen über die Wiederholungsprüfung (§ 42 Abs. 5) mit der Maßgabe, dass die Prüfung unter dem Vorsitz einer Schulaufsichtsbeamtin oder eines Schulaufsichtsbeamten oder einer Vertreterin oder eines Vertreters der Schulbehörde stattzufinden hat. Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht zustande kommt, entscheidet die oder der Vorsitzende.
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG12002882","since":"1985-07-30"} -->
+<!-- {"label":"§ 72","id":"LBG40015701","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 72**
 **Zustellung, Fristen**
-(1) Schriftliche Ausfertigungen in den im § 69 Abs. 3 angeführten Angelegenheiten und der im § 71 Abs. 2 lit. a und b genannten Entscheidungen sind den Parteien nachweislich zuzustellen.
+(1) Schriftliche Ausfertigungen in den im § 69 Abs. 3 angeführten Angelegenheiten und der im § 71a Abs. 1 Z 1 und 2 genannten Entscheidungen sind den Parteien nachweislich zuzustellen.
 (2) Soweit der Schüler (Aufnahmewerber) zum selbständigen Handeln befugt ist (§ 68), hat die Zustellung durch Übergabe der Ausfertigungen an ihn zu erfolgen. Die Erziehungsberechtigten können jedoch jeweils innerhalb von zwei Wochen nach dem Beginn des Schuljahres verlangen, daß auch in diesen Fällen die Zustellung im Sinne des Abs. 1 zu erfolgen hat.
 (3) Die Zustellung an die Erziehungsberechtigten kann auch in der Weise erfolgen, daß die Ausfertigungen dem Schüler (Aufnahmewerber) zur Übergabe an die Erziehungsberechtigten ausgehändigt werden und diese die Empfangnahme schriftlich bestätigen.
 (4) Bei der Berechnung von Fristen, die nach Tagen bestimmt sind, wird der Tag nicht mitgerechnet, in den der Zeitpunkt oder das Ereignis fällt, wonach sich der Anfang der Frist richten soll.
@@ -1011,14 +1021,11 @@ eine Berufung an die Schulbehörde zulässig. Die Berufung ist innerhalb einer W
 (9) Durch dieses Gesetz oder durch hiezu erlassene Verordnungen festgesetzte Fristen können, wenn nicht ausdrücklich anderes bestimmt ist, nicht geändert werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG12002883","since":"1985-07-30"} -->
+<!-- {"label":"§ 73","id":"LBG40015702","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 73**
 **Entscheidungspflicht**
-(1) In den Angelegenheiten des § 69 Abs. 3 haben die zuständigen Organe - unbeschadet der Bestimmung des Abs. 3 - über Ansuchen von Parteien ohne unnötigen Aufschub, spätestens aber vier Wochen nach deren Einlangen den Bescheid zu erlassen. Andernfalls geht die Zuständigkeit zur Entscheidung auf schriftliches Verlangen der Partei auf die Schulbehörde über. Ein solches Verlangen ist unmittelbar bei der Schulbehörde einzubringen. Das Verlangen ist abzuweisen, wenn die Verzögerung der Entscheidung nicht ausschließlich auf ein Verschulden des zuständigen Organes zurückzuführen ist.
-(2) Die Frist des Abs. 1 wird für die Dauer der Weihnachts-, Semester-, Oster-, Pfingst- und Hauptferien gehemmt.
-(3) Die Schulbehörde hat über Ansuchen von Parteien und Berufungen ohne unnötigen Aufschub, spätestens aber, soweit im Abs. 4 nicht anderes bestimmt ist, drei Monate nach deren Einlangen bei der Schule den Bescheid zu erlassen.
-(4) In den Fällen des § 71 Abs. 2 hat die Schulbehörde über die Berufung binnen drei Wochen nach deren Einlangen bei der Schule den Bescheid zu erlassen.
+Die Schulbehörde hat über Einsprüche in den Fällen des § 71a binnen drei Wochen nach Einlangen einen Bescheid zu erlassen.
 
 ## § 74
 <!-- {"label":"§ 74","id":"LBG40009621","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
@@ -1369,9 +1376,10 @@ Verordnungen gemäß §§ 15 Abs. 2, 16 Abs. 2 und 3, 22 Abs. 1, 35 Abs. 2 sowie
 Ansuchen, Bestätigungen, Bescheide und Zeugnisse auf Grund dieses Gesetzes oder der hiezu erlassenen Verordnungen sind - ausgenommen in Verfahren nach den Bestimmungen des § 34 Abs. 5 und § 74 Abs. 2 bis 4 - von der Entrichtung von Landesverwaltungsabgaben befreit.
 
 ## § 104
-<!-- {"label":"§ 104","id":"LBG12002909","since":"1985-07-30"} -->
+<!-- {"label":"§ 104","id":"LBG40015703","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 104**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit Ausnahme der Bestimmungen über die Berufsschulpflicht (§§ 4 bis 7 und 9) nach Ablauf des Tages der Verlautbarung im Landesgesetzblatt in Kraft.
 (2) Die Bestimmungen über die Berufsschulpflicht (§§ 4 bis 7 und 9) treten am 1. 9. 1986 in Kraft.
+(3) Das Inhaltsverzeichnis, § 39 Abs. 7, § 51 Abs. 4, § 68 Abs. 4, § 69 Abs. 1 und 3, § 70 Abs. 3, §§ 71, 71a, 72 Abs. 1 und § 73 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.

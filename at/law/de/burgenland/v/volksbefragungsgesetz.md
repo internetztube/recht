@@ -96,13 +96,13 @@ Der Beschluß der Landesregierung auf Durchführung einer Volksbefragung ist unv
 (4) Stimmberechtigte, die im Besitz einer Stimmkarte sind, können ihr Stimmrecht auch in einer anderen Gemeinde ausüben. Für die Ausstellung von Stimmkarten und die Ausübung des Stimmrechtes mit Stimmkarten gelten die Bestimmungen der §§ 33, 34 und 53 LTWO 1995 sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40005562","since":"2005-07-27","amended_by":"LGBl. Nr. 58/2005"} -->
+<!-- {"label":"§ 9","id":"LBG40015816","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 9**
 **Stimmlisten**
 (1) Nach Anordnung der Volksbefragung haben die Gemeinden gemäß den folgenden Bestimmungen Stimmlisten (Muster Anlage 3) anzulegen.
 (2) Die Stimmlisten sind auf Grund der Landes-Wählerevidenz (§ 2 des Burgenländischen Wählerevidenz-Gesetzes) anzulegen.
-(3) Spätestens am einundzwanzigsten Tage nach der Kundmachung über die Anordnung der Volksbefragung (§ 7) hat die Gemeinde die Stimmliste in einem allgemein zugänglichen Amtsraum durch zehn Tage zur öffentlichen Einsicht aufzulegen. Für die Kundmachung, Auflegung, die Durchführung des Einspruchs- und Berufungsverfahrens und den Abschluß der Stimmlisten gelten die Bestimmungen der §§ 23 bis 31 LTWO 1995 sinngemäß.
+(3) Spätestens am einundzwanzigsten Tage nach der Kundmachung über die Anordnung der Volksbefragung (§ 7) hat die Gemeinde die Stimmliste in einem allgemein zugänglichen Amtsraum durch zehn Tage zur öffentlichen Einsicht aufzulegen. Für die Kundmachung, Auflegung, die Durchführung des Einspruchsverfahrens oder Beschwerdeverfahrens vor dem Landesverwaltungsgericht und den Abschluß der Stimmlisten gelten die Bestimmungen der §§ 23 bis 31 LTWO 1995 sinngemäß.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40005563","since":"2005-07-27","amended_by":"LGBl. Nr. 58/2005"} -->
@@ -218,12 +218,12 @@ Innerhalb einer Woche vom Tag der Verlautbarung (§ 17) an können die in den Wa
 (2) Das Ergebnis der Volksbefragung unter Angabe der Zahl der für jede Entscheidungsmöglichkeit abgegebenen gültigen Stimmen ist von der Landesregierung im Landesamtsblatt zu verlautbaren.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40005571","since":"2005-07-27","amended_by":"LGBl. Nr. 58/2005"} -->
+<!-- {"label":"§ 21","id":"LBG40015817","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **VI. Schlußbestimmungen**
 **§ 21**
 **Strafen**
-Wer in der Antragsliste eine andere als ihre oder seine Unterschrift oder ihre oder seine Unterschrift mehrmals einträgt, begeht, wenn darin keine von den Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 220 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
+Wer in der Antragsliste eine andere als ihre oder seine Unterschrift oder ihre oder seine Unterschrift mehrmals einträgt, begeht, wenn darin keine von den ordentlichen Gerichten zu bestrafende Handlung gelegen ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 220 Euro, im Falle der Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40005572","since":"2005-07-27","amended_by":"LGBl. Nr. 58/2005"} -->
@@ -240,11 +240,12 @@ Die Bestimmungen der §§ 88 und 90 LTWO 1995 über die Fristen und die Wahlkost
 Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12002537","since":"1982-10-04"} -->
+<!-- {"label":"§ 23","id":"LBG40015818","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 23**
 **Inkrafttreten**
-Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
+(1) Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
+(2) § 9 Abs. 3 und § 21 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40011954","since":"2005-07-27","amended_by":"LGBl. Nr. 58/2005"} -->

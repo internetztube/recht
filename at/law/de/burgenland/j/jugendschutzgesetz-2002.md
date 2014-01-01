@@ -121,11 +121,11 @@ Der Aufenthalt an allgemein zugänglichen Orten und der Besuch von öffentlichen
 (4) Abweichend von Abs. 1 und 2 ist der Erwerb und Besitz der genannten Substanzen nicht verboten, wenn der Erwerb oder Besitz Folge eines Testkaufes ist, der durch eine Einrichtung veranlasst wurde, die von der Behörde zur Durchführung solcher Testkäufe ermächtigt worden ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40007510","since":"2007-01-20","amended_by":"LGBl. Nr. 4/2007"} -->
+<!-- {"label":"§ 12","id":"LBG40015618","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 12**
 **Strafen und sonstige Maßnahmen**
-(1) Zuwiderhandlungen gegen die Bestimmungen dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Verordnungen sind Verwaltungsübertretungen, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bildet.
+(1) Zuwiderhandlungen gegen die Bestimmungen dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Verordnungen sind Verwaltungsübertretungen, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden Handlung bildet.
 (2) Personen über 18 Jahre, die eine solche Übertretung (Abs. 1) in Gewinnabsicht begehen, sind mit einer Geldstrafe bis zu 8.000 Euro und im Falle der Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen. Handelt es sich bei diesen Personen um Unternehmerinnen oder Unternehmer oder Veranstalterinnen oder Veranstalter, hat zusätzlich eine Meldung bezüglich der Verwaltungsübertretung an die Gewerbebehörde zu erfolgen.
 (3) Erziehungsberechtigte, Begleitpersonen oder sonstige Personen über 18 Jahre, die eine solche Übertretung (Abs. 1) ohne Gewinnabsicht begehen, sind mit einer Geldstrafe bis zu 700 Euro und im Falle der Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu drei Tagen zu bestrafen.
 (4) Junge Menschen ab dem vollendeten 14. Lebensjahr sowie Verheiratete, Zivildiener und Angehörige des Bundesheeres, die das 18. Lebensjahr noch nicht vollendet haben, die eine solche Übertretung (Abs. 1) begehen, sind von den Organen des öffentlichen Sicherheitsdienstes in geeigneter Weise auf die Rechtswidrigkeit ihres Verhaltens aufmerksam zu machen oder bei der jeweiligen Bezirksverwaltungsbehörde anzuzeigen. Die für die Angelegenheiten der Jugendwohlfahrt zuständige Organisationseinheit der Bezirksverwaltungsbehörden hat junge Menschen ab dem vollendeten 14. Lebensjahr sowie Zivildiener und Angehörige des Bundesheeres, die das 18. Lebensjahr noch nicht vollendet haben, gemeinsam mit deren Erziehungsberechtigten zu einem Belehrungs- und Informationsgespräch über den Sinn der Jugendschutzbestimmungen zu laden. Verheiratete, die das 18. Lebensjahr noch nicht vollendet haben, sind zu einem Belehrungs- und Informationsgespräch über den Sinn der Jugendschutzbestimmungen zu laden.
@@ -156,7 +156,7 @@ Der Aufenthalt an allgemein zugänglichen Orten und der Besuch von öffentlichen
 (Anm: entfallen mit LGBl. Nr. 4/2007)
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40013026","since":"2012-01-11","amended_by":"LGBl. Nr. 3/2012"} -->
+<!-- {"label":"§ 15","id":"LBG40015619","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 15**
 **Schlussbestimmungen**
@@ -164,3 +164,4 @@ Der Aufenthalt an allgemein zugänglichen Orten und der Besuch von öffentlichen
 (2) Mit dem Inkrafttreten dieses Gesetzes tritt das Burgenländische Jugendschutzgesetz 1986, LGBl. Nr. 19/1987, außer Kraft.
 (3) Die Änderungen des Titels sowie der §§ 1, 3 Z 4, § 6 Abs. 1, 2, 3, § 10 Abs. 1, 5, § 11 Abs. 1, 3, § 12 Abs. 2, 4, 5, 7 und § 13 Abs. 2 und der Entfall des § 14 durch die Novelle LGBl. Nr. 4/2007 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (4) Die Änderung des § 9 Abs. 1 und die Anfügungen der § 9 Abs. 3 und § 11 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 3/2012 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(5) § 12 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft.

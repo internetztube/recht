@@ -64,18 +64,18 @@ Die Landeshymne des Burgenlandes ist das Lied „Mein Heimatvolk, mein Heimatlan
 (4) Durch die Bestimmungen der Abs. 1 bis 3 wird die Kompetenz des Bundes zur Schaffung von Ehrenzeichen für Verdienste um die Republik Österreich nicht berührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12003937","since":"1991-03-05"} -->
+<!-- {"label":"§ 7","id":"LBG40015878","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 7**
 **Verleihung des Rechtes zur Führung des Landeswappens**
 (1) Das Recht zur Führung des Landeswappens kann von der Landesregierung physischen oder juristischen Personen oder Personengesellschaften des Handelsrechtes erteilt werden, wenn besondere, im Interesse des Burgenlandes gelegene wichtige Gründe kultureller, wissenschaftlicher, wirtschaftlicher oder sozialer Natur dafür sprechen oder die Bewerber zu den öffentlichen Interessen des Burgenlandes und zu der Eigenart des Burgenlandes und seiner Bevölkerung in enger Beziehung stehen oder sich hervorragende Verdienste um die Förderung des Burgenlandes und seiner Bevölkerung erworben haben und voraussichtlich noch erwerben werden und eine mißbräuchliche, das Ansehen des Burgenlandes herabsetzende Verwendung nicht zu befürchten ist. Das Recht zur Führung des Landeswappens ist nicht übertragbar.
-(2) Im Bescheid über die Erteilung des Rechtes zur Führung des Landeswappens ist der Umfang des verliehenen Rechtes genau zu umschreiben. Im Verleihungsbescheid können auch Auflagen vorgeschrieben werden, die geeignet sind, eine das Ansehen des Burgenlandes herabsetzende Führung des Landeswappens zu verhindern oder den würdigen Gebrauch sicherzustellen.
+(2) In der Verleihungsentscheidung über die Erteilung des Rechtes zur Führung des Landeswappens ist der Umfang des verliehenen Rechtes genau zu umschreiben. In diesem können auch Auflagen vorgeschrieben werden, die geeignet sind, eine das Ansehen des Burgenlandes herabsetzende Führung des Landeswappens zu verhindern oder den würdigen Gebrauch sicherzustellen.
 (3) Die Führung des Landeswappens darf in der im § 2 umschriebenen und in den Anlagen 2 und 3 bildlich dargestellten heraldisch richtigen Form oder in ähnlicher Form erfolgen.
 (4) Über die nach den Bestimmungen dieses Gesetzes erteilten Rechte ist von der Landesregierung ein Vormerk zu führen. In diesem Vormerk sind alle erteilten Rechte, ihr Erlöschen und ihr Widerruf einzutragen.
 (5) Mit Ausnahme der im Abs. 1 und § 6 angeführten Fälle ist die Führung des Landeswappens oder von Teilen des Landeswappens in welcher Art immer verboten. Unter dieses Verbot fällt auch jede Führung des Landeswappens oder von Teilen des Landeswappens in einer ähnlichen, wenn auch geänderten Form.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12003938","since":"1991-03-05"} -->
+<!-- {"label":"§ 8","id":"LBG40015879","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 8**
 **Erlöschen und Widerruf**
@@ -89,7 +89,7 @@ Die Landeshymne des Burgenlandes ist das Lied „Mein Heimatvolk, mein Heimatlan
   - 2) mit Sitzverlegung ins Ausland
   - 3) wenn eine wesentliche Änderung ihres für die Verleihung maßgebend gewesenen Zweckes eintritt oder
   - 4) wenn über ihr Vermögen das Konkurs- oder Ausgleichsverfahren eröffnet wird.
-(2) Berechtigungen zur Führung des Landeswappens sind von der Landesregierung zu widerrufen, wenn die Voraussetzungen, unter denen das Recht verliehen wurde, weggefallen sind, ein Mißbrauch zu befürchten ist oder die tatsächliche Führung des Landeswappens durch den Berechtigten dem Verleihungsbescheid nicht entspricht.
+(2) Berechtigungen zur Führung des Landeswappens sind von der Landesregierung zu widerrufen, wenn die Voraussetzungen, unter denen das Recht verliehen wurde, weggefallen sind, ein Mißbrauch zu befürchten ist oder die tatsächliche Führung des Landeswappens durch den Berechtigten der Verleihungsentscheidung nicht entspricht.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG12003939","since":"1991-03-05"} -->
@@ -122,7 +122,7 @@ Die würdige Verwendung des Landeswappens oder von Teilen desselben, die nicht a
 Die Kenntnisse des Textes und der Melodie der Landeshymne sollen in der Bevölkerung verbreitet, ihr Singen und Spielen in würdiger Form gefördert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40002093","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 13","id":"LBG40015880","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **III. Abschnitt**
 **Straf-, Schluß- und Übergangsbestimmungen**
@@ -130,7 +130,7 @@ Die Kenntnisse des Textes und der Melodie der Landeshymne sollen in der Bevölke
 **Strafbestimmungen**
 Als Verwaltungsübertretung ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis 2.200 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu 6 Wochen zu bestrafen:
 - 1. die Verwendung der Farben, das Hissen, Aufstellen, Anbringen oder Tragen der Flagge des Burgenlandes in einer das Ansehen des Burgenlandes herabsetzenden Art oder entgegen einer gemäß § 5 Abs. 2 ausgesprochenen Untersagung;
-- 2. die Nichteinhaltung von gemäß § 7 Abs. 2 bescheidmäßig vorgeschriebenen Auflagen, jede Zuwiderhandlung gegen die Bestimmungen des § 7 Abs. 5, soweit es sich nicht um Angelegenheiten handelt, die in Gesetzgebung und Vollziehung Bundessache sind (z. B. auf dem Gebiet des Gewerbewesens, der Bekämpfung des unlauteren Wettbewerbes und des Schutzes von Marken und anderen Warenbezeichnungen) sowie jeder Mißbrauch einer Berechtigung zur Führung des Landeswappens;
+- 2. die Nichteinhaltung von gemäß § 7 Abs. 2 vorgeschriebenen Auflagen, jede Zuwiderhandlung gegen die Bestimmungen des § 7 Abs. 5, soweit es sich nicht um Angelegenheiten handelt, die in Gesetzgebung und Vollziehung Bundessache sind (z. B. auf dem Gebiet des Gewerbewesens, der Bekämpfung des unlauteren Wettbewerbes und des Schutzes von Marken und anderen Warenbezeichnungen) sowie jeder Mißbrauch einer Berechtigung zur Führung des Landeswappens;
 - 3. jede Verwendung des Landeswappens, durch die das Ansehen des Wappens selbst oder des Burgenlandes in der Öffentlichkeit herabgesetzt wird;
 - 4. die weitere Führung oder Verwendung des Landeswappens entgegen einer Untersagung gemäß § 10;
 - 5. jede Zuwiderhandlung gegen die Bestimmung des § 11;
@@ -138,12 +138,13 @@ Als Verwaltungsübertretung ist von der Bezirksverwaltungsbehörde mit Geldstraf
 der Landeshymne sowie das Spielen oder Singen der Landeshymne unter Begleitumständen, die nach allgemeinen Empfinden die ihr gebührende Achtung verletzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12003944","since":"1991-03-05"} -->
+<!-- {"label":"§ 14","id":"LBG40015881","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 14**
 **Schluß- und Übergangsbestimmungen**
 (1) Mit dem Inkrafttreten dieses Gesetzes verliert das Gesetz vom 2. März 1971 über die burgenländischen Landessymbole, LGBl. Nr. 16, seine Wirksamkeit.
 (2) Die zum Zeitpunkt des Inkrafttretenes dieses Gesetzes bestehenden Berechtigungen gelten als Berechtigungen im Sinne dieses Gesetzes weiter.
+(3) § 7 Abs. 2, § 8 Abs. 2 und § 13 Z 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40016132","since":"1991-03-05"} -->

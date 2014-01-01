@@ -67,7 +67,7 @@ Die Errichtung und der Betrieb sowie jede Änderung eines Campingplatzes, die di
 (2) Die im Abs. 1 Z 1 - 3 angeführten Unterlagen sind in vierfacher Ausfertigung vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40003957","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 7","id":"LBG40015414","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 7**
 **Mündliche Verhandlung**
@@ -75,33 +75,33 @@ Die Errichtung und der Betrieb sowie jede Änderung eines Campingplatzes, die di
 (2) Das Ansuchen gemäß § 6 ist ohne Durchführung einer mündlichen Verhandlung abzuweisen, wenn die für den Campingplatz vorgesehene Fläche dem § 2 Abs. 1 widerspricht.
 (3) In der mündlichen Verhandlung ist das Vorhaben einer Prüfung zu unterziehen, die sich insbesondere auf die Übereinstimmung des Vorhabens mit den Bestimmungen dieses Gesetzes sowie die Berücksichtigung der Rechte der Nachbarn zu erstrecken hat.
 (4) Nachbarn im Sinne des Abs. 1 sind die Eigentümer der im Umkreis von 100 m, gemessen von der Grenze des Campingplatzes, gelegenen Grundstücke.
-(5) Parteien im Verfahren nach Abs. 1 sind die Standortgemeinde (Gemeinde, auf deren Gebiet das Vorhaben geplant ist), hinsichtlich der im § 2 Abs. 2 lit. c und Abs. 3 genannten Interessen sowie die Nachbarn. Die Gemeinde ist berechtigt, die genannten Interessen als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verfassungsgerichtshof und an den Verwaltungsgerichtshof zu erheben. Werden von Nachbarn privatrechtliche Einwendungen vorgebracht, so hat der Verhandlungsleiter auf eine Einigung hinzuwirken. Die etwa herbeigeführte Einigung ist in der Niederschrift über die Verhandlung zu beurkunden. Im übrigen ist der Nachbar mit solchen Einwendungen auf den Zivilrechtsweg zu verweisen.
+(5) Parteien im Verfahren nach Abs. 1 sind die Standortgemeinde (Gemeinde, auf deren Gebiet das Vorhaben geplant ist), hinsichtlich der im § 2 Abs. 2 lit. c und Abs. 3 genannten Interessen sowie die Nachbarn. Die Gemeinde ist berechtigt, die genannten Interessen als subjektives Recht im Verfahren geltend zu machen, Beschwerde beim Landesverwaltungsgericht und Revision beim Verwaltungsgerichtshof zu erheben. Werden von Nachbarn privatrechtliche Einwendungen vorgebracht, so hat der Verhandlungsleiter auf eine Einigung hinzuwirken. Die etwa herbeigeführte Einigung ist in der Niederschrift über die Verhandlung zu beurkunden. Im übrigen ist der Nachbar mit solchen Einwendungen auf den Zivilrechtsweg zu verweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40003958","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 8","id":"LBG40015415","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 8**
 **Erteilung der Bewilligung, Erlöschen**
-(1) Die Bewilligung nach § 5 ist mit schriftlichem Bescheid zu erteilen, wenn
+(1) Die Bewilligung nach § 5 ist schriftlich zu erteilen, wenn
 - a) das Vorhaben den Voraussetzungen nach § 2 und den auf Grund dieser Bestimmung erlassenen Verordnungen entspricht und
 - b) andere öffentliche Interessen, insbesondere solche der Raumplanung des Naturschutzes, der Tourismuswirtschaft und der Landwirtschaft nicht entgegenstehen.
 (2) Die Bewilligung kann unter Bedingungen, mit Auflagen oder befristet erteilt werden, wenn dies zur Erfüllung der Voraussetzungen nach Abs. 1 erforderlich ist.
 (3) Die Errichtungs- oder die Änderungsbewilligung nach Abs. 1 erlöschen, wenn das Vorhaben nicht innerhalb von 5 Jahren nach Rechtskraft der jeweiligen Bewilligung fertiggestellt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40003959","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 9","id":"LBG40015416","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 9**
 **Aufnahme des Betriebes**
-(1) Der Betrieb eines Campingplatzes darf erst aufgenommen werden, wenn dem Inhalt des Bescheides nach § 8 entsprochen ist.
+(1) Der Betrieb eines Campingplatzes darf erst aufgenommen werden, wenn dem Inhalt der Bewilligung nach § 8 entsprochen ist.
 (2) Die Aufnahme des Betriebes ist von der Person, die den Campingplatz auf eigene Gefahr und Rechnung betreibt (Inhaber) der Behörde schriftlich anzuzeigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40003960","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 10","id":"LBG40015417","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 10**
 **Nachträgliche Vorschreibungen**
-Wenn die gemäß § 2 Abs. 2 wahrzunehmenden Interessen trotz Einhaltung der im Bescheid nach § 8 vorgesehenen Auflagen nicht hinreichend geschützt sind, so hat die Bezirksverwaltungsbehörde andere oder zusätzliche Auflagen vorzuschreiben. Soweit solche Auflagen nicht zur Vermeidung einer Gefährdung des Lebens oder der Gesundheit der im § 2 Abs. 2 genannten Personen notwendig sind, müssen diese Auflagen für den Inhaber des Campingplatzes wirtschaftlich zumutbar sein.
+Wenn die gemäß § 2 Abs. 2 wahrzunehmenden Interessen trotz Einhaltung der im der Bewilligung nach § 8 vorgesehenen Auflagen nicht hinreichend geschützt sind, so hat die Behörde andere oder zusätzliche Auflagen vorzuschreiben. Soweit solche Auflagen nicht zur Vermeidung einer Gefährdung des Lebens oder der Gesundheit der im § 2 Abs. 2 genannten Personen notwendig sind, müssen diese Auflagen für den Inhaber des Campingplatzes wirtschaftlich zumutbar sein.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40003961","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
@@ -139,11 +139,11 @@ Im Falle eines Wechsels in der Person des Inhabers des Campingplatzes gehen die 
 (2) Die Campingplatzordnung hat die für das Verhalten der Campingplatzbenützer im Hinblick auf die Erfordernisse eines geordneten Betriebes notwendigen Bestimmungen zu enthalten. So sind jedenfalls Bestimmungen über die An- und Abmeldung, über die Höhe des Entgeltes, über die Art und das Ausmaß der Benützung der Einrichtung des Campingplatzes, über die Unterlassung störenden Lärms, über das Verhalten im Brandfalle und über die Dauer der Ruhezeiten zu treffen. Die zulässige Höchstzahl der Campingplatzbenützer und die Fläche des Campingplatzes, die nicht als Lagerplätze benützt werden dürfen, sind in der Campingplatzordnung ersichtlich zu machen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40003964","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 15","id":"LBG40015418","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 15**
 **Überprüfung**
-(1) Die Organe der Bezirksverwaltungsbehörde sind berechtigt, Campingplätze während der Öffnungszeit daraufhin zu überprüfen, ob sie diesem Gesetz, den nach § 2 Abs. 5 erlassenen Verordnungen und den Bescheiden nach §§ 8 und 10 entsprechend betrieben und in Stand gehalten werden.
+(1) Die Organe der Bezirksverwaltungsbehörde sind berechtigt, Campingplätze während der Öffnungszeit daraufhin zu überprüfen, ob sie diesem Gesetz, den nach § 2 Abs. 5 erlassenen Verordnungen und den Bewilligungen nach §§ 8 und 10 entsprechend betrieben und in Stand gehalten werden.
 (2) Zur Durchführung der Überprüfung nach Abs. 1 sind die Organe der Bezirksverwaltungsbehörde berechtigt, den Campingplatz und die darauf befindlichen Anlagen und Einrichtungen im erforderlichen Ausmaß zu betreten sowie in die Unterlagen Einsicht zu nehmen.
 (3) Der Inhaber des Campingplatzes ist verpflichtet, den Organen der Bezirksverwaltungsbehörde die für die Überprüfung erforderlichen Auskünfte zu erteilen und ihnen Zutritt zum Campingplatz und zu den darauf befindlichen Anlagen und Einrichtungen sowie Unterlageneinsicht (Abs. 2) zu gewähren.
 
@@ -264,12 +264,12 @@ Im Falle eines Wechsels in der Person des Inhabers des Campingplatzes gehen die 
 (5) Jeder Mobilheimplatz muß mit einer solchen Zahl von Abstellplätzen für Kraftfahrzeuge ausgestattet sein, daß für jeden Aufstellplatz, sofern das Abstellen von Kraftfahrzeugen nicht auf dem Aufstellplatz gestattet ist, ein Abstellplatz zur Verfügung steht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG12002708","since":"1983-03-01"} -->
+<!-- {"label":"§ 27","id":"LBG40015419","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 27**
-**Bewilligungsbescheid**
-(1) Im Bescheid, mit dem die Errichtung (Änderung) des Mobilheimplatzes bewilligt wird, sind die zur Erfüllung der Bestimmungen dieses Gesetzes erforderlichen Bedingungen und Auflagen vorzuschreiben.
-(2) Dem für den Bewilligungswerber bestimmten Bewilligungsbescheid ist der Aufstellplan, der dem Verfahren zugrunde lag, anzuschließen; der Aufstellplan bildet einen Bestandteil des Bewilligungsbescheides.
+**Bewilligung**
+(1) In der Entscheidung, mit der die Errichtung (Änderung) des Mobilheimplatzes bewilligt wird, sind die zur Erfüllung der Bestimmungen dieses Gesetzes erforderlichen Bedingungen und Auflagen vorzuschreiben.
+(2) Der für den Bewilligungswerber bestimmten Bewilligung ist der Aufstellplan, der dem Verfahren zugrunde lag, anzuschließen; der Aufstellplan bildet einen Bestandteil der Bewilligung.
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG40003974","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
@@ -281,7 +281,7 @@ Im Falle eines Wechsels in der Person des Inhabers des Campingplatzes gehen die 
 (3) § 16 Abs. 2 findet mit der Maßgabe Anwendung, dass die Bezirksverwaltungsbehörde neben der Sperre des gesamten Mobilheimplatzes bei Nichtbefolgung von Aufträgen durch den Betreiber auch die Sperre von einzelnen Aufstellplätzen verfügen kann.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40003975","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 29","id":"LBG40015420","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **4. Abschnitt**
 **Straf- und Übergangsbestimmungen**
@@ -293,7 +293,7 @@ Im Falle eines Wechsels in der Person des Inhabers des Campingplatzes gehen die 
 - 3. wer die Liegenschaft seines Camping- oder Mobilheimplatzes nicht in einen der Vorschrift des § 17 Abs. 1 entsprechenden Zustand versetzt;
 - 4. wer einer Vorschrift des § 18 Abs. 2 bis 6 zuwiderhandelt;
 - 5. wer einen Aufstellplatz nicht an eine Wasserversorgungsanlage oder an eine bewilligte Abwasserbeseitigungsanlage anschließt;
-- 6. wer sonst einen Camping- oder Mobilheimplatz entgegen einer Bestimmung des Bescheides nach § 8 betreibt;
+- 6. wer sonst einen Camping- oder Mobilheimplatz entgegen einer Bestimmung der Bewilligung nach § 8 betreibt;
 - 7. wer einer Verordnung gemäß §§ 2 Abs. 5 und 24 Abs. 6 zuwiderhandelt.
 (2) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 730 Euro, im Falle der Uneinbringlichkeit mit einer Freiheitsstrafe bis zu zwei Wochen zu bestrafen ist, begeht, wer als Benützer eines Mobilheimplatzes den Bestimmungen der §§ 18 Abs. 3, 23 Abs. 2, 24 Abs. 1 bis 5, 25 Abs. 2 oder 26 Abs. 2 oder 4 zuwiderhandelt.
 
@@ -311,6 +311,13 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 1 und 5, 18 u
 **Übergangsbestimmungen**
 (1) Campingplätze und Mobilheimplätze, die im Zeitpunkt des Inkrafttretens dieses Gesetzes rechtmäßig bestehen und betrieben werden, gelten als nach diesem Gesetz bewilligt. Die §§ 10 bis 17 sind auf diese Anlagen anzuwenden. Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes anhängigen Verfahren sind nach den Bestimmungen dieses Gesetzes zu beenden.
 (2) § 23 Abs. 2 findet auf bereits aufgestellte Mobilheime keine Anwendung, sofern durch technische Maßnahmen eine Früherkennung eines Brandes und auf Grundlage von Sachverständigengutachten ein dementsprechend hinreichender Brandschutz erreicht werden kann. Dies gilt nicht mehr, wenn ein Wechsel in der Innehabung eines derartigen Mobilheimes eintritt oder dieses ausgetauscht wird.
+
+## § 32
+<!-- {"label":"§ 32","id":"LBG40015421","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+
+**§ 32**
+**Inkrafttreten, Außerkrafttreten**
+§ 7 Abs. 5, § 8 Abs. 1, § 9 Abs. 1, §§ 10, 15 Abs. 1, §§ 27 und 29 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40003978","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->

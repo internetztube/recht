@@ -363,14 +363,14 @@ Die für den Bau, für die Sanierung und den laufenden Betrieb des Versorgungsne
 Aufsichtsbehörde ist die Landesregierung. Eine Genehmigung der Landesregierung ist nur erforderlich, wenn dies in diesem Gesetz ausdrücklich vorgesehen ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40008032","since":"2007-12-01"} -->
+<!-- {"label":"§ 36","id":"LBG40015871","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 36**
-**Vorstellung**
-Wer durch den Bescheid des Vorstandes in seinen Rechten verletzt zu sein behauptet, kann innerhalb von zwei Wochen nach Zustellung des Bescheides dagegen eine mit einem begründeten Antrag versehene Vorstellung an die Landesregierung erheben. Der § 84 Abs. 2 bis 6 der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55 in der jeweils geltenden Fassung, gilt hiebei sinngemäß.
+**Beschwerde**
+Wer durch den Bescheid des Vorstandes in seinen Rechten verletzt zu sein behauptet, kann innerhalb von vier Wochen nach Zustellung des Bescheides Beschwerde an das Landesverwaltungsgericht erheben.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40008033","since":"2007-12-01"} -->
+<!-- {"label":"§ 37","id":"LBG40015872","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **5. ABSCHNITT**
 **§ 37**
@@ -381,7 +381,7 @@ Wer
 - 3. die in § 31 vorgesehene Veränderungsanzeige nicht oder nicht rechtzeitig erstattet,
 - 4. einen Anschluss trotz Anschlusspflicht im Sinne der Bestimmungen dieses Gesetzes unterlässt, behindert oder vereitelt,
 - 5. durch Handlung, Duldung oder Unterlassung die Güte des Wassers im Leitungsnetz beeinträchtigt oder gefährdet,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis 720 Euro zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis 720 Euro zu bestrafen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40008034","since":"2007-12-01"} -->
@@ -398,10 +398,11 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinden und des Verbandes sind so
 Der „Wasserleitungsverband Nördliches Burgenland“ im Sinne dieses Gesetzes ist Gesamtrechtsnachfolger des mit Landesgesetz vom 12. 7. 1956, LGBl. 10/1956, gebildeten Verbandes.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40009962","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
+<!-- {"label":"§ 40","id":"LBG40015873","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 40**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt am 1. Dezember 2007 in Kraft.
 (2) Mit Inkrafttreten dieses Gesetzes tritt das Gesetz vom 13. Juli 1956, über die Bildung eines Verbandes zur Errichtung und zum Betrieb einer öffentlichen Wasserleitung für die Gemeinden des nördlichen Burgenlandes, LGBl. 10/1956, außer Kraft.
 (3) Die Änderung des § 33 Abs. 3, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
+(4) §§ 36 und 37 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.

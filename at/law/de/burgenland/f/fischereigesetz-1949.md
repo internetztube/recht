@@ -35,13 +35,13 @@ language_status: "official"
 (2) Wird eine solche Anmeldung innerhalb der genannten Frist unterlassen, so steht dem Eigentümer des Bettes des Fischwassers oder dem Lande (§ 2, Abs. 1) das Fischereirecht ohne Verpflichtung zur Leistung einer Entschädigung zu. Das gleiche gilt, wenn eine Anmeldung zwar fristgerecht erstattet worden ist, die Behörde aber entscheidet, daß das Fischereirecht keinem derjenigen, die das Recht gemäß Absatz 1 angemeldet haben, zusteht. Die Ausübung des Fischereirechtes in der Zwischenzeit bis zur endgültigen Entscheidung hat die Bezirksverwaltungsbehörde mit möglichster Rücksichtnahme auf die bisherige Art der Ausübung der Fischerei zu regeln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12000254","since":"1935-07-01"} -->
+<!-- {"label":"§ 4","id":"LBG40015831","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 4.**
 (1) Das gemäß § 3 Absatz 1, anerkannte Fischereirecht in Gewässern, deren Bett nicht im Eigentum des Fischereiberechtigten steht, ist als Grunddienstbarkeit zu behandeln, wenn es mit dem Eigentum einer Liegenschaft verbunden ist.
 (2) Wenn es mit dem Eigentum einer Liegenschaft nicht verbunden ist, ist es als unregelmäßige Dienstbarkeit (§ 479 a.b.G.B.) zu behandeln, die mangels entgegenstehender Vereinbarung veräußerlich und ohne die im § 529 a.b.G.B. vorgesehene Einschränkung auf die ersten Erben vererblich ist. Jede Übertragung dieses Fischereirechtes wird erst rechtswirksam,
 - a) wenn sie im öffentlichen Buche in der Einlage, unter der das Bett des Gewässers vorgetragen ist, eingetragen wird, oder
-- b) wenn, falls das Bett des Gewässers in keinem Grundbuche aufgenommen ist, die über die Übertragung des Fischereirechtes errichtete Urkunde oder der rechtskräftige Bescheid bei Gericht hinterlegt wird.
+- b) wenn, falls das Bett des Gewässers in keinem Grundbuche aufgenommen ist, die über die Übertragung des Fischereirechtes errichtete Urkunde oder der rechtskräftige Bescheid oder das rechtskräftige Erkenntnis bei einem ordentlichen Gericht hinterlegt wird.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG12000255","since":"1935-07-01"} -->
@@ -109,10 +109,10 @@ Alle Fischereirechte im Lande sind von den Bezirksverwaltungsbehörden in einem 
 (2) Insbesondere sind die fischereipolizeilichen Vorschriften genau einzuhalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12000263","since":"1935-07-01"} -->
+<!-- {"label":"§ 13","id":"LBG40015832","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 13.**
-(1) Wenn der Fischereiberechtigte eines Eigenrevieres den gesetzlichen Vorschriften, insbesondere jenen des § 12, trotz wiederholter Aufforderung nicht entspricht, ist die Bezirksverwaltungsbehörde nach erfolgter Androhung und nach Anhörung des Fischereirevierausschusses berechtigt, die Nutzung der zum Eigenreviere gehörenden Fischwässer ganz oder zum Teile auf eine bestimmte Zeit dem Berechtigten zu entziehen und dritten Personen gegen ein dem Berechtigten zu leistendes angemessenes Entgelt zu übertragen. Die Höhe dieses Entgeltes setzt mit Ausschluß des Rechtsweges die Bezirksverwaltungsbehörde fest.
+(1) Wenn der Fischereiberechtigte eines Eigenrevieres den gesetzlichen Vorschriften, insbesondere jenen des § 12, trotz wiederholter Aufforderung nicht entspricht, ist die Bezirksverwaltungsbehörde nach erfolgter Androhung und nach Anhörung des Fischereirevierausschusses berechtigt, die Nutzung der zum Eigenreviere gehörenden Fischwässer ganz oder zum Teile auf eine bestimmte Zeit dem Berechtigten zu entziehen und dritten Personen gegen ein dem Berechtigten zu leistendes angemessenes Entgelt zu übertragen. Die Höhe dieses Entgeltes setzt die Bezirksverwaltungsbehörde fest.
 (2) Unter denselben Voraussetzungen kann die Landesregierung nach erfolgter Androhung die Eigenschaft als Eigenrevier auf eine bestimmte Zeit entziehen und die betreffenden Gewässer als Pachtreviere erklären, mit einem benachbarten Pachtreviere vereinigen oder auf mehrere solche Pachtreviere aufteilen.
 
 ## § 14
@@ -144,7 +144,7 @@ Alle Fischereirechte im Lande sind von den Bezirksverwaltungsbehörden in einem 
 (2) Ist dies bei einem Pachtreviere nicht möglich, kann es dem angrenzenden Eigenreviere zugeschlagen werden. Mangels eines Übereinkommens ist der Pachtschilling vom Revierausschusse festzusetzen unter Berücksichtigung des Ertrages des Fischwassers und der Pachtschillinge, die für Pachtreviere erzielt werden, die in der Nähe liegen. Die Anerkennung des angrenzenden Eigenrevieres (§ 11) kann davon abhängig gemacht werden, daß der im Eigenreviere Fischereiberechtigte des Pachtrevier pachtet. Grenzen zwei Eigenreviere an ein solches Pachtrevier an, kann jedem der beiden Eigenreviere ein entsprechender Teil des Pachtrevieres zugeschlagen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12000267","since":"1935-07-01"} -->
+<!-- {"label":"§ 17","id":"LBG40015836","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 17.**
 (1) Die Fischerei in den einzelnen so gebildeten Pachtrevieren ist durch den Fischereirevierausschuß (§ 27) in öffentlicher Versteigerung an die Meistbietenden in der Regel ohne räumliche Unterteilung zu verpachten.
@@ -154,7 +154,7 @@ Alle Fischereirechte im Lande sind von den Bezirksverwaltungsbehörden in einem 
 (5) Ortsgemeinden und agrarische Gemeinschaften sind zur Pachtung nicht zuzulassen.
 (6) Eine Mehrheit von Personen (Gesellschaft) kann zur Pachtung zugelassen werden, mit Ausschluß jener Personen, die von der Pachtung gemäß Absatz 2, 4 und 5 ausgeschlossen sind, vorausgesetzt, daß die Fischerei unter einheitlicher Leitung eines Mitgliedes erfolgt. Die Höchstzahl der Mitglieder ist vom Revierausschusse (§ 27) festzustellen. Die Namen der Mitglieder und des die Leitung ausübenden Mitgliedes sind vor Vertragsabschluß bekanntzugeben. Eine Neuaufnahme von Mitgliedern ist nur mit Bewilligung des Revierausschusses zulässig. Die Mitglieder der Gesellschaft müssen mit einer Bestätigung versehen sein, mit der das zur Leitung der Fischerei bestimmte Mitglied die Mitgliedschaft zur Gesellschaft bescheinigt (§ 63, Abs. 1).
 (7) Die Pachtdauer beträgt 10 Jahre; sie kann von der Bezirksverwaltungsbehörde nach Zustimmung des Fischereiausschusses (§ 27) und der Fischereiberechtigten auf höchstens weitere 10 Jahre ohne neuerliche Versteigerung verlängert werden, wenn der Pächter seinen Verpflichtungen zeitgerecht vollkommen nachgekommen ist, sich keiner Übertretung dieses Gesetzes schuldig gemacht hat und mindestens den gleichen Pachtschilling wie bisher für die weitere Pachtperiode zu entrichten sich verpflichtet. Das Begehren nach Pachtverlängerung kann vom Pächter erst im letzten Pachtjahre gestellt werden und muß wenigstens 3 Monate vor Ablauf der Pachtzeit bei der Bezirksverwaltungsbehörde einlangen.
-(8) Im Falle eines Zuwachses oder Abfalles am Pachtreviere erfährt der Pachtschilling eine Ermäßigung oder Erhöhung, die mangels eines Übereinkommens zwischen dem Pächter und dem Revierausschusse (§ 27) von der Bezirksverwaltungsbehörde mit Ausschluß des Rechtsweges festzusetzen ist.
+(8) Im Falle eines Zuwachses oder Abfalles am Pachtreviere erfährt der Pachtschilling eine Ermäßigung oder Erhöhung, die mangels eines Übereinkommens zwischen dem Pächter und dem Revierausschusse (§ 27) von der Bezirksverwaltungsbehörde festzusetzen ist.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG12000268","since":"1935-07-01"} -->
@@ -349,7 +349,7 @@ In den Laichschonstätten und Winterlagern ist - außer sonstigen Einschränkung
 Wenn bei einer Verfügung der im § 40 gedachten Art den Antragstellern Entschädigungen für die Beeinträchtigung des Fischereirechtes oder eines anderen Rechtes durch die Anlage einer Laichschonstätte oder eines Winterlagers und durch die damit verbundenen Verbote auferlegt werden, können auch andere Fischereiberechtigte, die aus der Errichtung der Laichschonstätten oder Winterlager wirtschaftlichen Nutzen ziehen, durch die Bezirksverwaltungsbehörde zu einer entsprechenden Beitragsleistung verhalten werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG12000292","since":"1935-07-01"} -->
+<!-- {"label":"§ 43","id":"LBG40015833","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **III. Beziehungen der Fischerei zu anderen Rechtsvorschriften.**
 **A. Zum benachbarten Grundbesitze.**
@@ -357,7 +357,7 @@ Wenn bei einer Verfügung der im § 40 gedachten Art den Antragstellern Entschä
 (1) Die Fischer, und zwar die Fischereiberechtigten, ihr Hilfspersonal und alle übrigen rechtmäßig den Fischfang ausübenden Personen dürfen fremde Ufergrundstücke nur insoweit betreten, als es zur Ausübung des Fischfanges unvermeidlich ist; sie haben zur Vermeidung von Beschädigungen angemessene Vorsicht zu üben und den trotzdem allenfalls zugefügten Schaden zu ersetzen.
 (2) Das gleiche gilt für die Befestigung von Fanggeräten an fremden Grundstücken und für die Aufstellung von Verbotstafeln (§ 41).
 (3) Die gesetzliche Gestattung nach Absatz 1 und 2 erstreckt sich jedoch nicht auf Grundstücke, die als Zubehör von Wohn-, Wirtschafts-, Fabriks- oder ähnlichen Gebäuden mit diesen eingefriedet sind, ferner nicht auf die sonstigen Grundstücke, die dem Eintritte Fremder durch Mauer, Gitter oder andere ständige Vorrichtungen verschlossen sind. Das Betreten solcher eingefriedeter Stellen ist den Fischern nur nach vorhergehender Anmeldung beim Besitzer oder bei den Hausinsassen gestattet, denen das Recht gewahrt bleibt, bei der Ausübung der Fischerei, jedoch ohne deren Beeinträchtigung, anwesend zu sein.
-(4) Im Streitfalle entscheidet die Bezirksverwaltungsbehörde endgiltig.
+(4) Im Streitfalle entscheidet die Bezirksverwaltungsbehörde.
 
 ## § 44
 <!-- {"label":"§ 44","id":"LBG12000293","since":"1935-07-01"} -->
@@ -583,11 +583,11 @@ Zur Wahrnehmung, Förderung und Vertretung der Interessen der Fischerei ist die 
 (4) Die Zusammensetzung des Landesfischereibeirates wird durch Verordnung der Landesregierung bestimmt.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG12000320","since":"1935-07-01"} -->
+<!-- {"label":"§ 68","id":"LBG40015837","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **VI. Behörden und Verfahren.**
 **§ 68.**
-(1) Die Handhabung dieses Gesetzes ist, soweit die darin enthaltenen Bestimmungen nicht ausdrücklich eine andere Zuständigkeit festsetzen, eine Angelegenheit der Verwaltungsbehörden. Insbesondere hat auch die Bezirksverwaltungsbehörde mit Ausschluß des Rechtsweges festzustellen, wem Fischereirechte auf Grund der §§ 2 und 3 dieses Gesetzes zustehen. Rechtskräfigte Bescheide über das Bestehen oder Nichtbestehen solcher Fischereirechte haben die Eigenschaft eines gerichtlich vollziehbaren Ausspruches einer öffentlichen Behörde (§ 33, Abs. 1, des Allgemeinen Grundbuchsgesetzes). Ist aber das Eigentum an dem Bette des Gewässers, über dessen Fischereirecht zu erkennen ist, strittig, so kann die Verwaltungsbehörde gemäß § 38 AVG das Verfahren bis zur Entscheidung dieses Streitfalles aussetzen. Wenn verschiedene Personen behaupten, Rechtsnachfolger von Personen zu sein, denen eine Berechtigung auf Grund der bisher geltenden gesetzlichen Bestimmungen zuerkannt worden ist, kann die Verwaltungsbehörde gleichfalls gemäß § 38 AVG das Verfahren bis zur Entscheidung dieses gerichtlich auszutragenden Streitfalles aussetzen. Wenn die Verwaltungsbehörde gemäß § 3 ausgesprochen hat, daß ein Fischereirecht dem Anmelder zusteht, sind zur Entscheidung von Streitigkeiten, die eine spätere Übertragung oder sonstige Erwerbung dieses Rechtes oder dessen Beschränkung oder Aufhebung betreffen, nur die ordentlichen Gerichte zuständig.
+(1) Die Handhabung dieses Gesetzes ist, soweit die darin enthaltenen Bestimmungen nicht ausdrücklich eine andere Zuständigkeit festsetzen, eine Angelegenheit der Verwaltungsbehörden. Insbesondere hat auch die Bezirksverwaltungsbehörde festzustellen, wem Fischereirechte auf Grund der §§ 2 und 3 dieses Gesetzes zustehen. Rechtskräftige Bescheide über das Bestehen oder Nichtbestehen solcher Fischereirechte haben die Eigenschaft eines gerichtlich vollziehbaren Ausspruches einer öffentlichen Behörde (§ 33, Abs. 1, des Allgemeinen Grundbuchsgesetzes). Ist aber das Eigentum an dem Bette des Gewässers, über dessen Fischereirecht zu erkennen ist, strittig, so kann die Verwaltungsbehörde gemäß § 38 AVG das Verfahren bis zur Entscheidung dieses Streitfalles aussetzen. Wenn verschiedene Personen behaupten, Rechtsnachfolger von Personen zu sein, denen eine Berechtigung auf Grund der bisher geltenden gesetzlichen Bestimmungen zuerkannt worden ist, kann die Verwaltungsbehörde gleichfalls gemäß § 38 AVG das Verfahren bis zur Entscheidung dieses gerichtlich auszutragenden Streitfalles aussetzen. Wenn die Verwaltungsbehörde gemäß § 3 ausgesprochen hat, daß ein Fischereirecht dem Anmelder zusteht, sind zur Entscheidung von Streitigkeiten, die eine spätere Übertragung oder sonstige Erwerbung dieses Rechtes oder dessen Beschränkung oder Aufhebung betreffen, nur die ordentlichen Gerichte zuständig.
 (2) Die Bürgermeister, die Organe der öffentlichen Sicherheit, der Revierausschuß § 27) und die Fischereischutzorgane sind verpflichtet, die Beobachtung der Bestimmungen dieses Gesetzes zu überwachen und wahrgenommene Mißstände und Übertretungen zur Kenntnis der Bezirksverwaltungsbehörde zu bringen.
 (3) Die gleiche Verpflichtung obliegt insbesondere auch den Organen der Marktpolizei hinsichtlich der Einhaltung der Vorschriften des § 53.
 (4) Die Verwaltungsbehörden haben, wenn es sich um fachliche Fragen handelt, nach Anhörung der bgld. Landwirtschaftskammer vorzugehen.
@@ -607,10 +607,10 @@ Wenn die Freistadt Eisenstadt oder Freistadt Rust in Fischereiangelegenheiten al
 (3) Zu allen nach diesem Gesetze stattfindenden mündlichen Behandlungen ist der Fischereirevierausschuß zu laden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG12000323","since":"1935-07-01"} -->
+<!-- {"label":"§ 71","id":"LBG40015834","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
-**§ 71.**
-Gegen Bescheide der Bezirksverwaltungsbehörden steht die Berufung an die Landesregierung offen, soferne nicht im Gesetze festgesetzt ist, daß die Bezirksverwaltungsbehörde endgiltig entscheidet.
+**§ 71**
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 72
 <!-- {"label":"§ 72","id":"LBG12000324","since":"1935-07-01"} -->
@@ -636,13 +636,14 @@ Die Landesregierung setzt durch Verordnung fest, für welche nach diesem Gesetze
 (2) Andernfalls sind diese Ansprüche auf den Zivilrechtsweg zu verweisen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG12000327","since":"1935-07-01"} -->
+<!-- {"label":"§ 75","id":"LBG40015835","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **VIII. Wirksamkeitsbeginn und Übergangsbestimmungen**
 **§ 75.**
 (1) Dieses Gesetz tritt am 1. Juli 1935 in Kraft. Die Landesregierung kann die Durchführungsverordnungen schon vom Tage der Kundmachung dieses Gesetzes an erlassen. Sie treten frühestens zugleich mit dem Gesetze in Kraft. Die Landesregierung kann ferner sofort nach Kundmachung des Gesetzes den Landesfischereibeirat bestellen und Gutachten desselben einholen. Auch können sofort nach Verlautbarung der Durchführungsverordnungen Revierausschüsse oder Fischereirevierverwalter bestellt werden.
 (2) Der Gesetzartikel XIX vom Jahre 1888 über die Fischerei und die zu diesem Gesetze erlassenen Durchführungsvorschriften treten am 1. Juli 1935 außer Wirksamkeit.
 (3) Die Vorschriften des Gesetzes vom 28. Jänner 1926, LGBl. Nr. 16, betreffend die Jagd- und Fischereiarten im Burgenlande, in der Fassung der Gesetze vom 14. Dezember 1933, LGBl. Nr. 21, aus 1934, und vom 25. April 1934, LGBl. Nr. 71, bleiben unberührt.
+(4) § 4 Abs. 2, § 13 Abs. 1, § 17 Abs. 8, § 43 Abs. 4 und § 68 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 71.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG12000249","since":"1935-07-01"} -->

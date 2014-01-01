@@ -42,11 +42,11 @@ language_status: "official"
 (2) Auskünfte sind ohne unnötigen Aufschub, spätestens aber binnen acht Wochen nach ihrem Einlangen, zu erteilen. Kann diese Frist aus besonderen Gründen nicht eingehalten werden, ist der Auskunftswerber jedenfalls zu verständigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40007559","since":"2007-03-01"} -->
+<!-- {"label":"§ 4","id":"LBG40015513","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 4**
 **Auskunftsverweigerung**
-Wird eine Auskunft nicht erteilt, ist auf Antrag der Auskunftswerberin oder des Auskunftswerbers hierüber ein Bescheid zu erlassen. Für das Verfahren in solchen Angelegenheiten gilt das AVG.
+Wird eine Auskunft nicht erteilt, ist auf Antrag der Auskunftswerberin oder des Auskunftswerbers hierüber ein Bescheid zu erlassen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40007560","since":"2007-03-01"} -->
@@ -197,20 +197,19 @@ die Nutzung von Dokumenten, die im Besitz öffentlicher Stellen sind, durch Rech
 (3) Bestehende Ausschließlichkeitsvereinbarungen, die nicht unter die Ausnahmen des Abs. 2 erster Satz fallen, enden mit Vertragsablauf bzw. gelten spätestens mit Ablauf des 31. Dezember 2008 als aufgelöst.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40007574","since":"2007-03-01"} -->
+<!-- {"label":"§ 19","id":"LBG40015514","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 19**
 **Rechtsschutz bei ablehnenden Mitteilungen gemäß § 12 Abs. 3 Z 2 und 4**
 (1) Wurde der Antragstellerin oder dem Antragsteller gemäß § 12 Abs. 3 Z 2 oder 4 mitgeteilt, dass ihrem oder seinem Begehren teilweise oder zur Gänze nicht entsprochen werden kann, hat die öffentliche Stelle, sofern sie zur Erlassung von Bescheiden befugt ist, hierüber auf Antrag einen Bescheid zu erlassen. Der Antrag auf Erlassung eines Bescheids ist von der Antragstellerin oder vom Antragsteller binnen zwei Wochen nach Zugang der ablehnenden Mitteilung bei der öffentlichen Stelle schriftlich einzubringen.
-(2) Eine öffentliche Stelle, die zur Erlassung von Bescheiden nicht befugt ist, hat Anträge im Sinne des Abs. 1 samt dem betreffenden ursprünglichen Weiterverwendungsantrag sowie der ablehnenden Mitteilung ohne unnötigen Aufschub an die für die Führung der Aufsicht zuständige Verwaltungsbehörde weiterzuleiten. Im diesbezüglichen Verfahren vor der Aufsichtsbehörde erster und gegebenenfalls zweiter Instanz ist die öffentliche Stelle Partei. Der allfällige Instanzenzug richtet sich nach den für das Aufsichtsverfahren einschlägigen landesgesetzlichen Vorschriften. Die öffentliche Stelle ist berechtigt, gegen Bescheide der Aufsichtsbehörde in Verfahren nach diesem Abschnitt nach Erschöpfung des administrativen Instanzenzuges Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof und an den Verfassungsgerichtshof zu erheben.
-(3) Für Verfahren gemäß Abs. 1 und 2 gilt das AVG.
+(2) Eine öffentliche Stelle, die zur Erlassung von Bescheiden nicht befugt ist, hat Anträge im Sinne des Abs. 1 samt dem betreffenden ursprünglichen Weiterverwendungsantrag sowie der ablehnenden Mitteilung ohne unnötigen Aufschub an die für die Führung der Aufsicht zuständige Verwaltungsbehörde weiterzuleiten. Im diesbezüglichen Verfahren vor der Aufsichtsbehörde ist die öffentliche Stelle Partei. Die öffentliche Stelle ist berechtigt, gegen Bescheide der Aufsichtsbehörde in Verfahren nach diesem Abschnitt Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40007575","since":"2007-03-01"} -->
+<!-- {"label":"§ 20","id":"LBG40015515","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 20**
 **Rechtsschutz bei Nutzungsverträgen gemäß § 12 Abs. 3 Z 3**
-(1) Meint die Antragstellerin oder der Antragsteller, dass einzelne Bestimmungen des unterbreiteten verbindlichen Vertragsangebots gemäß § 12 Abs. 3 Z 3 nicht den Vorschriften dieses Abschnitts entsprechen, hat sie oder er dies der öffentlichen Stelle innerhalb der für die Annahme des Vertragsangebots bestimmten angemessenen Frist schriftlich mitzuteilen. Falls der Antragstellerin oder dem Antragsteller daraufhin nicht binnen acht Wochen ein in ihrem oder seinem Sinn abgeänderter Nutzungsvertrag angeboten wird, kann sie oder er die Feststellung durch die Berufungs- bzw. Aufsichtsbehörde beantragen, dass einzelne, genau zu bezeichnende Bestimmungen des verbindlichen Vertragsangebots gegen Vorschriften dieses Abschnitts verstoßen haben. Ein solcher Antrag ist bei der öffentlichen Stelle, die das betreffende Vertragsangebot gelegt hat, binnen weiterer zwei Wochen einzubringen und von dieser ohne unnötigen Aufschub der zuständigen Berufungs- bzw. Aufsichtsbehörde vorzulegen. Im Verfahren vor der Aufsichtsbehörde erster und gegebenenfalls zweiter Instanz finden die Bestimmungen des § 19 Abs. 2 zweiter bis vierter Satz Anwendung.
+(1) Meint die Antragstellerin oder der Antragsteller, dass einzelne Bestimmungen des unterbreiteten verbindlichen Vertragsangebots gemäß § 12 Abs. 3 Z 3 nicht den Vorschriften dieses Abschnitts entsprechen, hat sie oder er dies der öffentlichen Stelle innerhalb der für die Annahme des Vertragsangebots bestimmten angemessenen Frist schriftlich mitzuteilen. Falls der Antragstellerin oder dem Antragsteller daraufhin nicht binnen acht Wochen ein in ihrem oder seinem Sinn abgeänderter Nutzungsvertrag angeboten wird, kann sie oder er die Feststellung durch die Ober- bzw. Aufsichtsbehörde beantragen, dass einzelne, genau zu bezeichnende Bestimmungen des verbindlichen Vertragsangebots gegen Vorschriften dieses Abschnitts verstoßen haben. Ein solcher Antrag ist bei der öffentlichen Stelle, die das betreffende Vertragsangebot gelegt hat, binnen weiterer zwei Wochen einzubringen und von dieser ohne unnötigen Aufschub der zuständigen Ober- bzw. Aufsichtsbehörde vorzulegen. Im Verfahren vor der Aufsichtsbehörde finden die Bestimmungen des § 19 Abs. 2 zweiter und dritter Satz Anwendung.
 (2) Ein Antrag gemäß Abs. 1 hat jedenfalls zu enthalten:
 - 1. die genaue Bezeichnung der öffentlichen Stelle,
 - 2. die genaue Bezeichnung der als rechtswidrig erachteten Bestimmungen des betreffenden Vertragsangebots,
@@ -219,8 +218,7 @@ die Nutzung von Dokumenten, die im Besitz öffentlicher Stellen sind, durch Rech
 - 5. ein bestimmtes Begehren und
 - 6. die Angaben, die zur Beurteilung der Rechtzeitigkeit des Antrags erforderlich sind.
 (3) Ein Antrag auf Feststellung gemäß Abs. 1 darf sich nur auf jene Bestimmungen beziehen, die von der Antragstellerin oder dem Antragsteller im Rahmen ihrer oder seiner vorangegangenen schriftlichen Mitteilung (Abs. 1 erster Satz) bemängelt wurden.
-(4) Die öffentliche Stelle hat die auf Grund eines Antrags gemäß Abs. 1 ergangene Entscheidung der Berufungs- bzw. Aufsichtsbehörde bei ihren zukünftigen Vertragsangeboten gemäß § 12 Abs. 3 Z 3 zu berücksichtigen.
-(5) Für Verfahren nach den Abs. 1 bis 4 gilt das AVG.
+(4) Die öffentliche Stelle hat die auf Grund eines Antrags gemäß Abs. 1 ergangene Entscheidung der Ober- bzw. Aufsichtsbehörde bei ihren zukünftigen Vertragsangeboten gemäß § 12 Abs. 3 Z 3 zu berücksichtigen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40007576","since":"2007-03-01"} -->
@@ -353,7 +351,7 @@ Bei der Wahrnehmung der Aufgaben der Landesstatistik sind folgende Grundsätze z
 (2) Statistiken sind so zu veröffentlichen, dass ein Rückschluss auf Angaben über bestimmte oder bestimmbare Betroffene ausgeschlossen werden kann. Kann ein Rückschluss nicht ausgeschlossen werden, darf die Veröffentlichung nur nach vorheriger ausdrücklicher schriftlicher Zustimmung der Betroffenen vorgenommen werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40007585","since":"2007-03-01"} -->
+<!-- {"label":"§ 30","id":"LBG40015517","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 30**
 **Strafbestimmungen**
@@ -362,7 +360,7 @@ Bei der Wahrnehmung der Aufgaben der Landesstatistik sind folgende Grundsätze z
 - 2. bei einer Auskunftserteilung gemäß § 27 Abs. 2 wissentlich unvollständige oder wahrheitswidrige Angaben macht,
 - 3. einer Duldungspflicht gemäß § 27 Abs. 3 nicht nachkommt,
 - 4. die Verschwiegenheitspflicht gemäß § 28 Abs. 3 verletzt.
-(2) Die Tat ist nicht zu bestrafen, wenn sie den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+(2) Die Tat ist nicht zu bestrafen, wenn sie den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet.
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG40007586","since":"2007-03-01"} -->
@@ -381,10 +379,11 @@ Soweit in diesem Gesetz auf Bestimmungen anderer Landesgesetze verwiesen wird, s
 Mit dem 2. Abschnitt dieses Gesetzes wird die Richtlinie 2003/98/EG über die Weiterverwendung von Informationen des öffentlichen Sektors, ABl. Nr. L 345 vom 31. 12. 2003 S. 90, umgesetzt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40007588","since":"2007-03-01"} -->
+<!-- {"label":"§ 33","id":"LBG40015516","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 33**
 **Inkrafttretensbestimmung**
 (1) Dieses Gesetz tritt an dem der Kundmachung folgenden Monatsersten in Kraft.
 (2) Mit dem Inkrafttreten dieses Gesetzes tritt das Gesetz über die Auskunftspflicht der Organe des Landes, der Gemeinden, der Gemeindeverbände und der durch Landesgesetz geregelten Selbstverwaltungskörper (Bgld. Auskunftspflichtgesetz), LGBl. Nr. 3/1989, außer Kraft.
 (3) Nach dem Bgld. Auskunftspflichtgesetz, LGBl. Nr. 3/1989, anhängige Verfahren sind nach der bis zum Inkrafttreten dieses Gesetzes geltenden Rechtslage zu Ende zu führen.
+(4) § 19 Abs. 2, § 20 Abs. 1 und 4 sowie § 30 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 4 zweiter Satz, § 19 Abs. 3 und § 20 Abs. 5.

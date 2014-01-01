@@ -76,16 +76,14 @@ Die Behörde hat die Errichtungsbewilligung zu erteilen, wenn
 - c) Nachbargrundstücke, die nicht zum Windschutzgebiet gehören, sowie die innerhalb und außerhalb des Windschutzgebietes liegenden Verkehrsanlagen durch Durchwurzelung, Beschattung oder Schneeverwehung nicht nachteilig beeinflußt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40009365","since":"2009-07-15","amended_by":"LGBl. Nr. 53/2009"} -->
+<!-- {"label":"§ 7","id":"LBG40015569","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 7**
 (1) Nach Rechtskraft der Errichtungsbewilligung hat die Behörde eine Ausfertigung der zeichnerischen Darstellung gemäß § 4 Abs. 1 lit. a jener Ausfertigung dieser Bewilligung anzuschließen, die gemäß § 3 Abs. 2 des Forstgesetzes 1975 dem Vermessungsamt zu übermitteln ist.
 (2) Nach Rechtskraft der Errichtungsbewilligung kann mit der Errichtung der Windschutzanlage begonnen werden.
 (3) Die Grundeigentümer sind verpflichtet, die im Projekt ausgewiesenen Grundstücksteile für die Errichtung der Windschutzanlagen zur Verfügung zu stellen und das Nutzungsrecht an die Eigentümer der geschützten Flächen, Anlagen oder Objekte abzutreten. Hiefür steht den Grundeigentümern eine angemessene Entschädigung zu.
 (4) Die Höhe der Entschädigung ist, sofern hierüber kein Übereinkommen erzielt wird, auf Antrag von der Behörde mit Bescheid festzusetzen. Ein während dieses Verfahrens zustande kommendes Übereinkommen hat die Behörde zu beurkunden. Der Antrag gilt damit als zurückgezogen.
-(5) Bei der Ermittlung der Entschädigung sind die Vorschriften der §§ 4 bis 9 Abs. 1 des Eisenbahn-Enteignungsentschädigungsgesetzes-EisbEG, BGBl. Nr. 71/1954, zuletzt geändert durch das Gesetz BGBl. I Nr. 112/2003, sinngemäß anzuwenden. Die Entschädigung ist von demjenigen zu leisten, dem das Nutzungsrecht abgetreten wurde.
-(6) Gegen den Entschädigungsbescheid ist kein Rechtsmittel zulässig. Es kann jedoch jede Partei innerhalb von sechs Monaten ab seiner Erlassung die Festsetzung der Entschädigung bei dem nach der örtlichen Lage der Windschutzanlage zuständigen Bezirksgericht beantragen, welches hierüber im Verfahren außer Streitsachen zu entscheiden hat. Mit der Einbringung des Antrages bei Gericht tritt der Entschädigungsbescheid außer Kraft. Wurde die Entschädigung in Form einer wiederkehrenden Leistung zuerkannt, kann jede der Parteien die Neufestsetzung durch das Bezirksgericht jederzeit beantragen. Die Entschädigung ist in diesem Fall neu festzusetzen, wenn sich die für die Bemessung maßgeblichen Umstände wesentlich geändert haben.
-(7) Für das gerichtliche Entschädigungsverfahren sind ebenfalls die Vorschriften des Eisenbahn-Enteignungsentschädigungsgesetzes-EisbEG sinngemäß anzuwenden.
+(5) Bei der Ermittlung der Entschädigung sind die Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes - EisbEG, BGBl. Nr. 71/1954, in der Fassung des Gesetzes BGBl. I Nr. 111/2010, sinngemäß anzuwenden. Die Entschädigung ist von demjenigen zu leisten, dem das Nutzungsrecht abgetreten wurde.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12003100","since":"1987-09-17"} -->
@@ -165,23 +163,23 @@ Unter Waldbrand im Sinne dieses Gesetzes ist ein Feuer auf einer Grundfläche zu
 (5) Zu den Sicherungsvorkehrungen nach Löschung des Brandes (Brandwache) sind der Waldeigentümer, dessen Forstpersonal oder Waldarbeiter, im Bedarfsfalle auch die Feuerwehr und das Aufgebot heranzuziehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12003109","since":"1987-09-17"} -->
+<!-- {"label":"§ 17","id":"LBG40015570","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 17**
 (1) Die Gemeinde hat gegenüber dem Bund Anspruch auf Ersatz der durch eine Waldbrandbekämpfung verursachten Kosten für den Einsatz der öffentlichen Feuerwehr einschließlich der Verpflegungskosten sowie für Schäden an deren Fahrzeugen, Geräten, Werkzeugen und Ausrüstungsgegenständen.
 (2) Jedermann, dem auf Grund einer Anordnung gemäß § 15 Kosten für die Erbringung von Sachleistungen (einschließlich der Kosten für den Einsatz des zur Verfügung gestellten Bedienungspersonals) bzw. für Schäden an den zur Verfügung gestellten Bekämpfungsmitteln erwachsen sind, hat gegenüber dem Bund Anspruch auf Kostenersatz einschließlich des Ersatzes des nachgewiesenen Verdienstentganges.
 (3) Anträge auf Kostenersatz gemäß Abs. 1 sind von der Gemeinde bei sonstigem Verlust des Anspruches binnen drei Monaten nach Beendigung der Waldbrandbekämpfung über die Bezirksverwaltungsbehörde dem zuständigen Bundesministerium vorzulegen.
 (4) Anträge auf Kostenersatz gemäß Abs. 2 sind bei sonstigem Verlust des Anspruches binnen drei Monaten nach Beendigung der Waldbrandbekämpfung bei der Gemeinde einzubringen. Diese hat die Anträge umgehend auf ihre sachliche und rechnerische Richtigkeit zu prüfen und unverzüglich über die Bezirksverwaltungsbehörde dem zuständigen Bundesministerium vorzulegen.
-(5) Sofern innerhalb von drei Monaten nach Vorlage eines Antrages im Sinne der Abs. 3 und 4 an das zuständige Bundesministerium eine gütliche Einigung über den Anspruch dem Grunde und der Höhe noch nicht zustande kommt, hat auf Antrag des Anspruchsberechtigten die Bezirksverwaltungsbehörde den Anspruch mit Bescheid festzusetzen. Eine Berufung gegen diesen Bescheid ist unzulässig.
-(6) Innerhalb von drei Monaten nach Zustellung des Bescheides gemäß Abs. 5 kann jede der Parteien des verwaltungsbehördlichen Verfahrens die Festsetzung des Kostenersatzes gemäß Abs. 1 und 2 im Verfahren außer Streitsachen bei dem Bezirksgericht, in dessen Sprengel die den Kostenanspruch begründende Handlung gesetzt wurde, beantragen. Mit dem Zeitpunkt der Anrufung des Gerichtes tritt der gemäß Abs. 5 erlassene Bescheid außer Kraft.
+(5) Sofern innerhalb von drei Monaten nach Vorlage eines Antrages im Sinne der Abs. 3 und 4 an das zuständige Bundesministerium eine gütliche Einigung über den Anspruch dem Grunde und der Höhe noch nicht zustande kommt, hat auf Antrag des Anspruchsberechtigten die Bezirksverwaltungsbehörde den Anspruch mit Bescheid festzusetzen.
+(6) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (7) Durch Abs. 1 und 2 werden allenfalls bestehende Schadenersatzansprüche des Bundes nicht berührt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG12003110","since":"1987-09-17"} -->
+<!-- {"label":"§ 18","id":"LBG40015571","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 18**
 (1) Für die auf Grund von Maßnahmen gemäß § 16 Abs. 4 verursachten Schäden steht gegenüber dem Bund ein Anspruch auf angemessenen Aufwandersatz zu.
-(2) § 17 Abs. 4 bis 7 gilt sinngemäß.
+(2) § 17 Abs. 4, 5 und 7 gilt sinngemäß.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG12003111","since":"1987-09-17"} -->
@@ -216,7 +214,7 @@ Die Geltendmachung von Ansprüchen der Gemeinde gemäß § 17, die Entgegennahme
 Unter Behörde nach diesem Gesetz ist die im Sinne des Fortgesetzes 1975 zuständige Behörde zu verstehen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40002053","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 23","id":"LBG40015572","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Strafbestimmungen**
 **§ 23**
@@ -229,5 +227,19 @@ Unter Behörde nach diesem Gesetz ist die im Sinne des Fortgesetzes 1975 zustän
   - 2. die Wiederbewaldung entgegen § 10 nicht oder nicht rechtzeitig vornimmt;
 - c) 1. entgegen § 9 nicht rechtzeitig den geplanten Beginn der Fällungen in Windschutzanlagen anmeldet;
   - 2. entgegen § 19 bei Fällungen nicht die nötigen Vorkehrungen trifft,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung.
 (2) Diese Übertretungen sind in den Fällen der lit. a) mit einer Geldstrafe bis zu 4.360 Euro, der lit. b) mit einer Geldstrafe bis zu 2.200 Euro, der lit. c) mit einer Geldstrafe bis zu 220 Euro zu ahnden.
+
+## § 24
+<!-- {"label":"§ 24","id":"LBG40015573","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+
+**§ 24**
+**Übergangsbestimmungen**
+Am 31. Dezember 2013 bei einem ordentlichen Gericht anhängige Entschädigungsverfahren nach §§ 7 und 17 sind nach den Vorschriften vor LGBl. Nr. 79/2013 zu beenden.
+
+## § 25
+<!-- {"label":"§ 25","id":"LBG40015574","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+
+**§ 25**
+**Inkrafttreten, Außerkrafttreten**
+§ 7 Abs. 5, § 17 Abs. 5, § 18 Abs. 2, § 23 Abs. 1 und § 24 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 7 Abs. 6 und 7 sowie § 17 Abs. 6.

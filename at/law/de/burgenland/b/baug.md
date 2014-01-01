@@ -262,7 +262,7 @@ Im Bauverfahren werden folgende Arten von Bauvorhaben unterschieden:
 (2) Die Baubehörde hat in Zweifelsfällen schriftlich festzustellen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist. Diese Feststellung hat auf Verlangen einer Partei (§ 21) in Bescheidform zu ergehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40014183","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 17","id":"LBG40015518","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 17**
 **Bauanzeige und Anzeigeverfahren**
@@ -286,7 +286,7 @@ Die Aussteller von Energieausweisen haben die Energieausweise gemäß den Bestim
 - 1. die Baupläne und Baubeschreibungen von einem Ziviltechniker oder befugten Planverfasser erstellt und unterfertigt sind,
 - 2. die Zustimmungserklärungen der Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind vorliegen und
 - 3. die nach Art bzw. Verwendungszweck des Bauvorhabens gemäß § 3 maßgeblichen baupolizeilichen Interessen offensichtlich nicht verletzt werden.
-(5) Die Baubehörde hat dem Bauwerber zwei Ausfertigungen der mit dem Freigabevermerk versehenen Einreichunterlagen nachweislich zuzustellen und die Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind von der Baufreigabe zu verständigen. Nach der Zustellung darf mit dem Bauvorhaben begonnen werden. Gegen eine solche Baufreigabe ist ein ordentliches Rechtsmittel nicht zulässig. Die Baufreigabe gilt als Baubewilligung.
+(5) Die Baubehörde hat dem Bauwerber zwei Ausfertigungen der mit dem Freigabevermerk versehenen Einreichunterlagen nachweislich zuzustellen und die Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind von der Baufreigabe zu verständigen. Nach der Zustellung darf mit dem Bauvorhaben begonnen werden. Die Baufreigabe gilt als Baubewilligung.
 (6) Die Baubehörde hat den Bauwerber binnen sechs Wochen unter Angabe des Grundes aufzufordern, um Baubewilligung (§ 18) anzusuchen, wenn
 - 1. die Baufreigabe nicht erteilt werden kann (Abs. 4) oder mit Auflagen, Bedingungen oder Befristungen zu verbinden wäre oder
 - 2. sonstige Gründe vorliegen, die die Durchführung eines Baubewilligungsverfahrens erfordern.
@@ -337,7 +337,7 @@ Eine Fristverlängerung kann in begründeten Fällen gewährt werden. Wird gegen
 Der beabsichtigte Abbruch von Gebäuden ist, sofern dieser nicht im Zusammenhang mit der Errichtung oder Änderung von Bauten steht, der Baubehörde unter Anschluß der erforderlichen Unterlagen und der Zustimmungserklärungen der Eigentümer der unmittelbar angrenzenden Grundstücke schriftlich mitzuteilen. Wird der Abbruchwerber nicht binnen vier Wochen von der Baubehörde wegen baupolizeilicher Interessen aufgefordert, um Abbruchbewilligung anzusuchen, darf der Abbruch vorgenommen werden. Für das Abbruchbewilligungsverfahren ist § 18 sinngemäß anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40014185","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 21","id":"LBG40015519","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 21**
 **Parteien**
@@ -347,7 +347,7 @@ Der beabsichtigte Abbruch von Gebäuden ist, sofern dieser nicht im Zusammenhang
 - 3. die Eigentümer jener Grundstücke, die von den Fronten des Baues weniger als 15 m entfernt sind (Nachbarn),
 - 4. die Burgenländische Landesumweltanwaltschaft im Sinne des § 3 des Gesetzes über die Burgenländische Landesumweltanwaltschaft, LGBl. Nr. 78/2002, in der jeweils geltenden Fassung.
 (2) Ein Nachbar kann gegen die Erteilung der Baubewilligung mit der Begründung Einwendungen erheben, dass er durch das Vorhaben in seinen Rechten verletzt wird.
-(3) Ist das Recht, dessen Verletzung behauptet wird, im Privatrecht begründet (privatrechtliche Einwendung), so hat die Baubehörde einen gütlichen Ausgleich zu versuchen. Kommt eine Einigung zustande, ist sie in der Verhandlungsschrift festzuhalten und im Bescheid darauf hinzuweisen; kommt keine Einigung zustande, sind die streitenden Parteien hinsichtlich dieser Einwendung auf den Rechtsweg zu verweisen. Dies ist unter Anführung der Einwendung in der Verhandlungsschrift und im Bescheid ausdrücklich anzuführen.
+(3) Ist das Recht, dessen Verletzung behauptet wird, im Privatrecht begründet (privatrechtliche Einwendung), so hat die Baubehörde einen gütlichen Ausgleich zu versuchen. Kommt eine Einigung zustande, ist sie in der Verhandlungsschrift festzuhalten und im Bescheid darauf hinzuweisen; kommt keine Einigung zustande, sind die streitenden Parteien hinsichtlich dieser Einwendung auf den ordentlichen Rechtsweg zu verweisen. Dies ist unter Anführung der Einwendung in der Verhandlungsschrift und im Bescheid ausdrücklich anzuführen.
 (4) Wird die Verletzung von Vorschriften dieses Gesetzes oder von sonstigen bau- und raumplanungsrechtlichen Vorschriften (zB Bauverordnung, Flächenwidmungsplan, Bebauungsplan, Bebauungsrichtlinien) behauptet, die nicht nur dem öffentlichen Interesse, sondern auch dem Interesse des Nachbarn dienen (öffentlichrechtliche Einwendung), hat die Baubehörde hierüber im Bescheid zu erkennen und gegebenenfalls die Baubewilligung zu versagen oder die Einwendung als unbegründet abzuweisen und die Baubewilligung zu erteilen.
 (5) Andere Einwendungen sind als unzulässig zurückzuweisen.
 (6) Im Bauverfahren übergangene Parteien können ihre Rechte bis spätestens zwei Wochen nach Baubeginn bei der Baubehörde geltend machen.
@@ -442,15 +442,15 @@ Der beabsichtigte Abbruch von Gebäuden ist, sofern dieser nicht im Zusammenhang
 Ergibt sich nach bewilligungsgemäßer Fertigstellung eines Bauvorhabens, daß durch dessen bestimmungsgemäße Benützung eine Gefährdung von Personen oder eine das ortsübliche Ausmaß übersteigende Beeinträchtigung für die Nachbarn eintritt, hat die Baubehörde nach Durchführung einer mündlichen Verhandlung an Ort und Stelle unter Beiziehung der erforderlichen Sachverständigen dem Eigentümer entsprechende Auflagen mit Bescheid vorzuschreiben, die geeignet sind, die Gefährdung oder Beeinträchtigung zu beseitigen. Soweit solche Auflagen nicht dem Schutz des Lebens, der Gesundheit oder Sicherheit von Personen dienen, müssen sie wirtschaftlich zumutbar sein.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40014189","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 30","id":"LBG40015520","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **VI. Abschnitt**
 **Baubehörden und Schlußbestimmungen**
 **§ 30**
 **Baubehörden**
 (1) Baubehörde erster Instanz ist der Bürgermeister; Baubehörde zweiter Instanz ist der Gemeinderat, in den Fällen des § 81 Abs. 1 der Kundmachung über die Wiederverlautbarung des Eisenstädter Stadtrechts, LGBl. Nr. 56/2003, in der jeweils geltenden Fassung; sowie § 80 Abs. 1 der Kundmachung über die Wiederverlautbarung des Ruster Stadtrechts, LGBl. Nr. 57/2003, in der jeweils geltenden Fassung, ist Baubehörde erster Instanz der Magistrat und Baubehörde zweiter Instanz der Stadtsenat.
-(2) Gegen den Bescheid des Gemeinderates oder des Stadtsenates kann Vorstellung nach den Bestimmungen des § 84 der Kundmachung über die Wiederverlautbarung der Burgenländischen Gemeindeordnung, LGBl. Nr. 55/2003, bzw. des § 82 der Kundmachung über die Wiederverlautbarung des Eisenstädter Stadtrechts, LGBl. Nr. 56/2003, bzw. des § 81 der Kundmachung über die Wiederverlautbarung des Ruster Stadtrechts, LGBl. Nr. 57/2003, alle in der jeweils geltenden Fassung, erhoben werden.
-(3) Handelt es sich um bundeseigene Gebäude, die öffentlichen Zwecken, wie der Unterbringung von Behörden und Ämtern des Bundes oder von öffentlichen Anstalten - darunter auch Schulen und Spitälern - oder der kasernenmäßigen Unterbringung von Heeresangehörigen oder sonstigen Bundesbediensteten dienen, fällt die Vollziehung dieses Gesetzes in die mittelbare Bundesverwaltung. Baubehörde ist der Landeshauptmann; ein Instanzenzug ist ausgeschlossen.
+(2) (Anm.: entfallen mit LGBl. Nr. 79/2013)
+(3) Handelt es sich um bundeseigene Gebäude, die öffentlichen Zwecken, wie der Unterbringung von Behörden und Ämtern des Bundes oder von öffentlichen Anstalten - darunter auch Schulen und Spitälern - oder der kasernenmäßigen Unterbringung von Heeresangehörigen oder sonstigen Bundesbediensteten dienen, ist die Landesregierung Baubehörde.
 (4) Die Bestimmung der Baulinie fällt auch in den Fällen des Abs. 3 in den Aufgabenbereich der Gemeinde.
 (5) Wenn sich Bauplätze, Bauvorhaben oder Bauten auf das Gebiet zweier oder mehrerer Gemeinden erstrecken, hat die Bezirksverwaltungsbehörde, wenn sie sich auf das Gebiet zweier Bezirke erstrecken, hat die Landesregierung die Zuständigkeit der Baubehörde erster Instanz wahrzunehmen.
 
@@ -479,19 +479,19 @@ Eine Nichtigerklärung ist nur zulässig:
 - 2. in allen übrigen Fällen innerhalb von vier Wochen nach Baubeginn.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40014190","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 34","id":"LBG40015521","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 34**
 **Strafen**
-(1) Eine Verwaltungsübertretung begeht, wer als Bauwerber, Eigentümer bzw. Nutzungsberechtigter von Grundstücken oder Bauten oder als Planverfasser, Bausachverständiger oder Aussteller von Energieausweisen gegen dieses Gesetz verstößt, den auf Grund dieses Gesetzes erlassenen Verordnungen oder Bescheiden zuwiderhandelt, von einer Baubewilligung abweicht oder diesen rechtswidrigen Zustand aufrecht erhält.
-(2) Diese Übertretungen werden mit Geldstrafe bis zu 22.000 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu sechs Wochen bestraft, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist.
+(1) Eine Verwaltungsübertretung begeht, wer als Bauwerber, Eigentümer bzw. Nutzungsberechtigter von Grundstücken oder Bauten oder als Planverfasser, Bausachverständiger, Bauführer oder Aussteller von Energieausweisen gegen dieses Gesetz verstößt, den auf Grund dieses Gesetzes erlassenen Verordnungen oder Entscheidungen zuwiderhandelt, von einer Baubewilligung abweicht oder diesen rechtswidrigen Zustand aufrecht erhält.
+(2) Diese Übertretungen werden mit Geldstrafe bis zu 22.000 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu sechs Wochen bestraft, sofern die Tat nicht mit strafgerichtlicher Strafe bedroht ist.
 (3) Hat der Täter vorsätzlich gehandelt oder ist er schon wiederholt wegen Übertretungen dieses Gesetzes bestraft worden, kann unter Berücksichtigung der Verhältnismäßigkeit mit der Strafe gleichzeitig der Verfall jener Baustoffe, Werkzeuge und Baueinrichtungen ausgesprochen werden, die Gegenstand oder Mittel der Übertretung waren.
-(4) Eine Verwaltungsübertretung nach den vorgehenden Bestimmungen liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
-(5) Strafbehörde erster Instanz ist die Bezirksverwaltungsbehörde.
+(4) Eine Verwaltungsübertretung nach den vorgehenden Bestimmungen liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet.
+(5) Strafbehörde ist die Bezirksverwaltungsbehörde.
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40014191","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->
+<!-- {"label":"§ 35","id":"LBG40015522","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -506,6 +506,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Bestimmungen der Burgenländischen Baugesetz-Novelle 2008, LGBl. Nr. 53/2008, treten am 1. Juli 2008 in Kraft und sind auf Verfahren, die im Zeitpunkt ihres Inkrafttretens bereits anhängig sind, nicht anzuwenden. Verordnungen auf Grund dieses Gesetzes können ab dem der Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit dem Tag des Inkrafttreten dieses Gesetzes in Kraft gesetzt werden.
 (7) Auf die zum Zeitpunkt des In-Kraft-Tretens der Baugesetz-Novelle 2008, LGBl. Nr. 53/2008, in den übrigen Rechtsvorschriften verwendeten Begriffe „Bauten“, „Gebäude“ und „Bauwerke“ sowie deren grammatikalische Formen ist weiterhin § 2 dieses Gesetzes in der Fassung vor dem Inkrafttreten der Baugesetz-Novelle 2008, LGBl. Nr. 53/2008, anzuwenden.
 (8) Die Bestimmungen der Burgenländischen Baugesetz-Novelle 2012, LGBl. Nr. 11/2013, treten am 1. Jänner 2013 in Kraft und sind auf Verfahren, die im Zeitpunkt ihres Inkrafttretens bereits anhängig sind, nicht anzuwenden. Verordnungen auf Grund dieses Gesetzes können ab dem der Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit dem Tag des Inkrafttreten dieses Gesetzes in Kraft gesetzt werden.
+(9) § 21 Abs. 3, § 30 Abs. 3, § 34 Abs. 1, 2, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 17 Abs. 5 dritter Satz und § 30 Abs. 2.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40014192","since":"2013-01-01","amended_by":"LGBl. Nr. 11/2013"} -->

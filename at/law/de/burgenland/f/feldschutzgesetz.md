@@ -124,16 +124,18 @@ Die Feldschutzorgane sind unbeschadet ihrer Aufgabe gemäß § 7 Abs. 1 und ihre
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereiches.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40002036","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 12","id":"LBG40015829","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **IV. Abschnitt**
 **Straf- und Schlußbestimmungen**
 **§ 12**
-(1) Wer den Bestimmungen der §§ 2 - 6 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strenger Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 1.100 Euro zu bestrafen.
+(1) Wer den Bestimmungen der §§ 2 - 6 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strenger Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 1.100 Euro zu bestrafen.
 (2) Gegenstände, auf die sich die strafbare Handlung bezieht, oder der Erlös daraus sowie Werkzeuge, die der Beschuldigte bei Begehung der Verwaltungsübertretung bei sich hatte und die gewöhnlich zur Gewinnung von Feldfrüchten verwendet werden, können für verfallen erklärt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12003373","since":"1989-03-09"} -->
+<!-- {"label":"§ 13","id":"LBG40015830","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 13**
-Mit Inkrafttreten dieses Gesetzes tritt das Gesetz vom 23. Juni 1933, LGBl. Nr. 65, betreffend den Schutz des Feldgutes und den landwirtschaftlichen Betrieb, in der Fassung der Gesetze LGBl. Nr. 6/1955, LGBl. Nr. 10/1962, LGBl. Nr. 23/1965 und der Kundmachung LGBl. Nr. 15/1987, außer Kraft.
+**Inkrafttreten, Außerkrafttreten**
+(1) Mit Inkrafttreten dieses Gesetzes tritt das Gesetz vom 23. Juni 1933, LGBl. Nr. 65, betreffend den Schutz des Feldgutes und den landwirtschaftlichen Betrieb, in der Fassung der Gesetze LGBl. Nr. 6/1955, LGBl. Nr. 10/1962, LGBl. Nr. 23/1965 und der Kundmachung LGBl. Nr. 15/1987, außer Kraft.
+(2) § 12 Abs. 1 und die Überschrift zu § 13 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.

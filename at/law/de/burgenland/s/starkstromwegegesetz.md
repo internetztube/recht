@@ -206,19 +206,20 @@ Wenn der dauernde Bestand der elektrischen Leitungsanlage an einem bestimmten Or
 (3) Würde durch die Enteignung eines Teiles eines Grundstückes dieses für den Eigentümer die zweckmäßige Benutzbarkeit verlieren, ist auf dessen Verlangen das ganze Grundstück abzulösen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12001613","since":"1971-03-16"} -->
+<!-- {"label":"§ 20","id":"LBG40015488","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 20**
 **Durchführung von Enteignungen**
-Auf das Enteignungsverfahren und die behördliche Ermittlung der Entschädigung sind die Bestimmungen des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, sinngemäß mit nachstehenden Abweichungen anzuwenden:
+Auf das Enteignungsverfahren und die behördliche Ermittlung der Entschädigung ist das Eisenbahn-Enteignungsentschädigungsgesetz-EisbEG, BGBl. Nr. 71/1954, in der Fassung des Gesetzes BGBl. I Nr. 111/2010, sinngemäß mit nachstehenden Abweichungen anzuwenden:
 - a) Über den Inhalt, den Gegenstand und den Umfang der Enteignung sowie über die Entschädigung entscheidet die Behörde.
 - b) Die Höhe der Entschädigung ist auf Grund der Schätzung wenigstens eines beeideten Sachverständigen im Enteignungsbescheid oder in einem gesonderten Bescheid zu bestimmen; im letzteren Fall ist ohne weitere Erhebungen im Enteignungsbescheid ein vorläufiger Sicherstellungsbetrag festzulegen.
-- c) Jede der beiden Parteien kann binnen drei Monaten ab Erlassung des die Entschädigung bestimmenden Bescheides (lit. b) die Feststellung des Entschädigungsbetrages bei jenem Bezirksgericht begehren, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Der Bescheid der Behörde tritt hinsichtlich des Ausspruches über die Entschädigung mit Anrufung des Gerichtes außer Kraft. Der Antrag an das Gericht auf Feststellung der Entschädigung kann nur mit Zustimmung des Antraggegners zurückgezogen werden.
-- d) Ein erlassener Enteignungsbescheid ist erst vollstreckbar, sobald der im Enteignungsbescheid oder in einem gesonderten Bescheid bestimmte Entschädigungsbetrag oder der im Enteignungsbescheid festgelegte vorläufige Sicherstellungsbetrag (lit. b) gerichtlich hinterlegt oder an den Enteigneten ausbezahlt ist.
+- c) Jede der beiden Parteien kann binnen drei Monaten ab Erlassung des die Entschädigung bestimmenden Bescheides (lit. b) die Feststellung des Entschädigungsbetrages beim Landesverwaltungsgericht begehren. Der Bescheid der Behörde tritt hinsichtlich des Ausspruches über die Entschädigung mit Anrufung des Gerichtes außer Kraft. Der Antrag an das Gericht auf Feststellung der Entschädigung kann nur mit Zustimmung des Antraggegners zurückgezogen werden.
+- d) Ein erlassener Enteignungsbescheid ist erst vollstreckbar, sobald der im Enteignungsbescheid oder in einer gesonderten Entscheidung bestimmte Entschädigungsbetrag oder der im Enteignungsbescheid festgelegte vorläufige Sicherstellungsbetrag (lit. b) gerichtlich hinterlegt oder an den Enteigneten ausbezahlt ist.
 - e) Auf Antrag des Enteigneten kann an die Stelle einer Geldentschädigung eine Entschädigung in Form einer gleichartigen und gleichwertigen Naturalleistung treten, wenn diese dem Enteignungswerber unter Abwägung des Einzelfalles wirtschaftlich zugemutet werden kann. Hierüber entscheidet die Behörde in einem gesonderten Bescheid gemäß lit. b.
 - f) Die Einleitung eines Enteignungsverfahrens, das sich auf verbücherte Liegenschaften oder verbücherte Rechte bezieht, ist durch die Behörde auch dem zuständigen Grundbuchsgericht bekanntzugeben. Die Behörde hat das Grundbuchsgericht von der Einstellung des Enteignungsverfahrens zu verständigen.
 - g) Vom Erlöschen der elektrizitätsrechtlichen Bewilligung einer elektrischen Leitungsanlage (§ 10) ist der Eigentümer des belasteten Gutes zu verständigen. Er kann die ausdrückliche Aufhebung der für diese Leitungsanlage im Wege der Enteignung eingeräumten Dienstbarkeiten bei der Behörde beantragen. Die Behörde hat über seinen Antrag die für die elektrische Leitungsanlage im Enteignungswege eingeräumten Dienstbarkeiten unter Vorschreibung einer der geleisteten Entschädigung angemessenen Rückvergütung durch Bescheid aufzuheben.
 - h) Hat zufolge eines Enteignungsbescheides die Übertragung des Eigentums an einem Grundstück für Zwecke einer elektrischen Leitungsanlage stattgefunden, so hat die Behörde über binnen einem Jahr ab Abtragung der elektrischen Leitungsanlage gestellten Antrag des früheren Eigentümers oder seines Rechtsnachfolgers zu dessen Gunsten die Rückübereignung gegen angemessene Entschädigung auszusprechen. Für die Feststellung dieser Entschädigung gelten die Bestimmungen der lit. c.
+- i) Am 31. Dezember 2013 beim ordentlichen Gericht anhängige Entschädigungsverfahren nach den §§ 18 bis 20 sind nach den Vorschriften vor LGBl. Nr. 79/2013 zu beenden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG12001614","since":"1971-03-16"} -->
@@ -228,20 +229,20 @@ Auf das Enteignungsverfahren und die behördliche Ermittlung der Entschädigung 
 Die im Zuge eines elektrizitätsrechtlichen Verfahrens getroffenen Übereinkommen sind von der Behörde zu beurkunden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12001615","since":"1971-03-16"} -->
+<!-- {"label":"§ 22","id":"LBG40015489","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 22**
 **Behörden**
-Behörde im Sinne dieses Gesetzes ist die Landesregierung. Die Durchführung von Strafverfahren obliegt in I. Instanz den Bezirksverwaltungsbehörden.
+Behörde im Sinne dieses Gesetzes ist die Landesregierung. Die Durchführung von Strafverfahren obliegt den Bezirksverwaltungsbehörden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40002122","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 23","id":"LBG40015490","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 23**
 **Strafbestimmungen**
 (1) Eine Verwaltungsübertretung begeht,
 - a) wer eine nach § 3 dieses Gesetzes bewilligungspflichtige elektrische Leitungsanlage ohne Bewilligung errichtet, ändert, erweitert oder betreibt;
-- b) wer Auflagen in Bescheiden, die nach diesem Gesetze erlassen werden, nicht erfüllt;
+- b) wer Auflagen in Entscheidungen, die nach diesem Gesetze erlassen werden, nicht erfüllt;
 - c) wer die Anzeige der dauernden Außerbetriebnahme einer bewilligten elektrischen Leitungsanlage unterläßt (§ 9 Abs. 4);
 - d) wer die Abtragungspflicht nach § 10 Abs. 5 nicht erfüllt.
 (2) Verwaltungsübertretungen nach Abs. 1 lit. a und b sind mit Geldstrafe bis zu 2.200 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu sechs Wochen, Verwaltungsübertretungen nach Abs. 1 lit. c und d mit Geldstrafen bis zu 730 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen von der Bezirksverwaltungsbehörde zu bestrafen.
@@ -269,3 +270,10 @@ Unabhängig von Bestrafung und Schadenersatzpflicht ist derjenige, der die Besti
 **§ 26**
 **Schlußbestimmungen**
 Mit dem Inkrafttreten dieses Gesetzes verlieren - unbeschadet des § 25 - nachstehende Bestimmungen des vorläufigen Elektrizitätslandesgesetzes 1961, LGBl. Nr. 4/1962, soweit sie elektrische Leitungsanlagen betreffen, ihre Wirksamkeit: § 1 Abs. 1, § 3, § 9, § 10 Z 2, §§ 11 - 17 sowie §§ 19 - 20.
+
+## § 27
+<!-- {"label":"§ 27","id":"LBG40015491","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+
+**§ 27**
+**Inkrafttreten**
+§§ 20, 22 und 23 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.

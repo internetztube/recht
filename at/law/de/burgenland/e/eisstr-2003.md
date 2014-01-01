@@ -619,7 +619,7 @@ Jedermann hat das Recht, Petitionen an die Stadt zu richten und bei den Organen 
 Der Wirkungsbereich der Stadt ist ein eigener und ein vom Bund oder vom Land übertragener.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40004266","since":"2003-08-14"} -->
+<!-- {"label":"§ 56","id":"LBG40015823","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 56**
 **Eigener Wirkungsbereich**
@@ -633,13 +633,13 @@ Der Wirkungsbereich der Stadt ist ein eigener und ein vom Bund oder vom Land üb
 - 6. örtliche Marktpolizei;
 - 7. örtliche Gesundheitspolizei, insbesondere auch auf dem Gebiet des Hilfs- und Rettungswesens sowie des Leichen- und Bestattungswesens;
 - 8. Sittlichkeitspolizei;
-- 9. örtliche Baupolizei, soweit sie nicht bundeseigene Gebäude, die öffentlichen Zwecken dienen (Art. 15 Abs. 5 B-VG), zum Gegenstand hat; örtliche Feuerpolizei; örtliche Raumplanung;
+- 9. örtliche Baupolizei; örtliche Feuerpolizei; örtliche Raumplanung;
 - 10. örtliche Maßnahmen zur Pflege und Förderung des Fremdenverkehrs;
 - 11. öffentliche Einrichtungen zur außergerichtlichen Vermittlung von Streitigkeiten;
 - 12. freiwillige Feilbietungen beweglicher Sachen.
 Soweit es sich hiebei um Angelegenheiten handelt, in denen die Gesetzgebung dem Bund zusteht, gehören diese dem eigenen Wirkungsbereich der Stadt nach Maßgabe bundesgesetzlicher Vorschriften an.
-(3) Die Angelegenheiten des eigenen Wirkungsbereichs besorgt die Stadt im Rahmen der Gesetze und Verordnungen des Bundes und des Landes in eigener Verantwortung frei von Weisungen und - vorbehaltlich der Vorstellung nach § 82 sowie der Angelegenheiten der Bodenreform (Art. 12 Abs. 2 B-VG) - unter Ausschluss eines Rechtsmittels an ein Verwaltungsorgan außerhalb der Stadt.
-(4) Auf Antrag der Stadt kann die Besorgung einzelner Angelegenheiten des eigenen Wirkungsbereichs aus dem Bereich der Landesvollziehung durch Verordnung der Landesregierung auf eine staatliche Behörde übertragen werden. Auf die Dauer der Wirksamkeit einer solchen Verordnung ist die Angelegenheit des eigenen Wirkungsbereichs der Stadt eine Angelegenheit der staatlichen Verwaltung und als solche dem in Betracht kommenden administrativen Instanzenzug unterworfen. Eine solche Verordnung ist aufzuheben, sobald der Grund für ihre Erlassung weggefallen ist. Die Übertragung erstreckt sich nicht auf das Verordnungsrecht nach § 57.
+(3) Die Angelegenheiten des eigenen Wirkungsbereichs besorgt die Stadt im Rahmen der Gesetze und Verordnungen des Bundes und des Landes in eigener Verantwortung frei von Weisungen und unter Ausschluss eines Rechtsmittels an ein Verwaltungsorgan außerhalb der Stadt.
+(4) Auf Antrag der Stadt kann die Besorgung einzelner Angelegenheiten des eigenen Wirkungsbereichs aus dem Bereich der Landesvollziehung durch Verordnung der Landesregierung auf eine staatliche Behörde übertragen werden. Auf die Dauer der Wirksamkeit einer solchen Verordnung ist die Angelegenheit des eigenen Wirkungsbereichs der Stadt eine Angelegenheit der staatlichen Verwaltung. Eine solche Verordnung ist aufzuheben, sobald der Grund für ihre Erlassung weggefallen ist. Die Übertragung erstreckt sich nicht auf das Verordnungsrecht nach § 57.
 (5) Die in diesem Verfassungsgesetz geregelten Aufgaben der Stadt sind solche des eigenen Wirkungsbereichs. Dazu gehören insbesondere die Wahrnehmung der die Stadt als selbständiger Wirtschaftskörper oder auf Grund einer ihr in diesem Verfassungsgesetz eingeräumten Parteistellung treffenden Rechte und Pflichten sowie die Stellung von Anträgen und die Abgabe von Äußerungen. Ausgenommen vom eigenen Wirkungsbereich der Stadt sind
 - 1. diejenigen Aufgaben, die ausdrücklich als solche des übertragenen Wirkungsbereichs bezeichnet sind;
 - 2. die Kundmachung von Verordnungen der Stadt in Angelegenheiten des übertragenen Wirkungsbereichs (§ 80);
@@ -896,26 +896,20 @@ Kundmachungs- und Auflagefristen betragen, soweit im Gesetz nicht anderes bestim
 (4) Geltende Verordnungen sind im Magistrat während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"LBG40004291","since":"2003-08-14"} -->
+<!-- {"label":"§ 81","id":"LBG40015824","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 81**
 **Instanzenzug**
 (1) Soweit gesetzlich nicht anderes bestimmt ist, entscheidet in Angelegenheiten des eigenen Wirkungsbereichs der Stadtsenat über Berufungen gegen Bescheide des Magistrats. Der Stadtsenat übt auch die in den verfahrensgesetzlichen Bestimmungen vorgesehenen oberbehördlichen Befugnisse aus.
 (2) Gegen die Entscheidung des Stadtsenats ist ein weiteres ordentliches Rechtsmittel nicht zulässig.
-(3) Der Bescheid eines Organs der Stadt, gegen den eine Vorstellung gemäß § 82 Abs. 1 zulässig ist, hat eine Belehrung über die Bestimmungen des § 82 Abs. 1 bis 3 dieses Verfassungsgesetzes zu enthalten.
-(4) Der Instanzenzug gegen Bescheide des Bürgermeisters in Angelegenheiten des übertragenen Wirkungsbereichs des Landes (§ 58) geht, soweit gesetzlich nicht anderes bestimmt ist, an die Landesregierung.
+(3) (Anm.: entfallen mit LGBl. Nr. 79/2013)
+(4) Gegen Bescheide der Bürgermeisterin oder des Bürgermeisters in Angelegenheiten des übertragenen Wirkungsbereiches des Landes (§ 58) kann Beschwerde an das Landesverwaltungsgericht erhoben werden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"LBG40004292","since":"2003-08-14"} -->
+<!-- {"label":"§ 82","id":"LBG40015825","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 82**
-**Vorstellung**
-(1) Wer durch den Bescheid eines Organs der Stadt in einer aus dem Vollziehungsbereich des Landes stammenden Angelegenheit des eigenen Wirkungsbereichs in seinen Rechten verletzt zu sein behauptet, kann nach Erschöpfung des Instanzenzugs (§ 81 Abs. 1 und 2) innerhalb von zwei Wochen nach Erlassung des Bescheids dagegen Vorstellung erheben.
-(2) Die Vorstellung ist schriftlich oder telegrafisch beim Magistrat einzubringen; sie hat den Bescheid zu bezeichnen, gegen den sie sich richtet, und einen begründeten Antrag zu enthalten. Der Magistrat hat die Vorstellung unverzüglich, spätestens jedoch einen Monat nach ihrem Einlangen unter Anschluss der Verwaltungsakten der Aufsichtsbehörde (§ 84) vorzulegen. Es steht der Stadt frei, eine Äußerung zur Begründung des Vorstellungsantrags anzuschließen oder nachzutragen.
-(3) Die Vorstellung hat keine aufschiebende Wirkung; auf Ansuchen des Einschreiters ist diese von der Aufsichtsbehörde zuzuerkennen, wenn durch die Vollstreckung ein nicht wieder gutzumachender Schaden entstünde und nicht öffentliche Rücksichten die sofortige Vollstreckung gebieten.
-(4) Durch die Einbringung einer Vorstellung wird die Stadt nicht gehindert, von den ihr gesetzlich eingeräumten Befugnissen zur Aufhebung oder Abänderung des Bescheids Gebrauch zu machen. Trifft die Stadt eine solche Verfügung, so hat sie hievon die Aufsichtsbehörde unverzüglich in Kenntnis zu setzen. Das Verfahren über die Vorstellung ist in diesem Falle einzustellen.
-(5) Die Aufsichtsbehörde hat den Bescheid, wenn Rechte des Einschreiters durch ihn verletzt werden, aufzuheben und die Angelegenheit zur neuerlichen Entscheidung an die Stadt zu verweisen.
-(6) Die Stadt ist bei der neuerlichen Entscheidung an die Rechtsansicht der Aufsichtsbehörde gebunden.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 83
 <!-- {"label":"§ 83","id":"LBG40004293","since":"2003-08-14"} -->
@@ -983,7 +977,7 @@ Die Aufsichtsbehörde ist berechtigt sich über jedwede Angelegenheit der Stadt 
 (3) Ist eine alsbaldige Entscheidung über die Gesetzmäßigkeit nicht möglich und ist Gefahr im Verzug, so kann die Aufsichtsbehörde die vorläufige Entscheidung treffen, dass mit der Durchführung des Beschlusses innezuhalten ist.
 
 ## § 89
-<!-- {"label":"§ 89","id":"LBG40004299","since":"2003-08-14"} -->
+<!-- {"label":"§ 89","id":"LBG40015826","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 89**
 **Prüfung der Gesetzmäßigkeit von Bescheiden**
@@ -994,7 +988,6 @@ Die Aufsichtsbehörde ist berechtigt sich über jedwede Angelegenheit der Stadt 
 - 4. an einem durch gesetzliche Vorschrift ausdrücklich mit
 Nichtigkeit bedrohten Fehler leidet.
 (2) Nach Ablauf von drei Jahren nach Erlassung eines solchen Bescheids ist eine Aufhebung aus den Gründen des Abs. 1 Z 1 nicht mehr zulässig.
-(3) Die Bestimmungen des § 82 werden hiedurch nicht berührt.
 
 ## § 90
 <!-- {"label":"§ 90","id":"LBG40004300","since":"2003-08-14"} -->
@@ -1018,7 +1011,7 @@ Nichtigkeit bedrohten Fehler leidet.
 (6) Nach der Auflösung ist innerhalb von sechs Monaten die Neuwahl des Gemeinderats und des Bürgermeisters von der Landesregierung auszuschreiben. Die Bestimmungen über die Einberufung zur konstituierenden Sitzung und die Vorsitzführung bei dieser Sitzung enthält die Gemeindewahlordnung.
 
 ## § 92
-<!-- {"label":"§ 92","id":"LBG40015827","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 92","id":"LBG40016013","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **2. Abschnitt**
 **Schutz der Selbstverwaltung**
@@ -1045,7 +1038,7 @@ Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so ka
 § 4, § 7 Abs. 1 erster Satz und § 8 Abs. 4 erster Satz ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, ABl. 1996 Nr. L 122/14.
 
 ## § 96
-<!-- {"label":"§ 96","id":"LBG40015828","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 96","id":"LBG40016014","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **§ 96**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**

@@ -368,21 +368,16 @@ der Beschuldigte seinen Berufssitz hat,
 <!-- {"label":"§ 34","id":"LBG40015914","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 34**
-**Disziplinaroberkommission**
-Über Rechtsmittel gegen Erkenntnisse und Beschlüsse der Disziplinarkommission entscheidet die Disziplinaroberkommission. Diese besteht aus
-- 1. dem Landeshauptmann oder einem von ihm bestellten rechtskundigen Landesbeamten als Vorsitzenden,
-- 2. dem Vorstand der Abteilung für Sanitätsangelegenheiten des Amtes der Landesregierung,
-- 3. einem rechtskundigen Landesbeamten,
-- 4. zwei Gemeinde- bzw. Kreisärzten.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 35
 <!-- {"label":"§ 35","id":"LBG40015915","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 35**
-**Bestellung der Mitglieder der Disziplinarkommission und Disziplinaroberkommission**
+**Bestellung der Mitglieder der Disziplinarkommission**
 (1) Die Mitglieder der Disziplinarkommission werden, mit Ausnahme des unter § 33 Ziff. 2 angeführten Mitgliedes, von der Landesregierung auf die Dauer von vier Jahren bestellt. Für die unter § 33 Ziff. 2 bis 4 angeführten Mitglieder sind auch Ersatzmänner zu bestellen. Der Vorsitzende und sein Stellvertreter sind dem Stande der rechtskundigen Landesbeamten zu entnehmen.
-(2) Die unter § 34 Ziff. 3 und 4 angeführten Mitglieder der Disziplinaroberkommission werden von der Landesregierung auf die Dauer von vier Jahren bestellt. Für die unter § 34 Ziff. 2 bis 4 angeführten Mitglieder sind auch Ersatzmänner zu bestellen.
-(3) Die dem Stande der Gemeinde- und Kreisärzte angehörenden Mitglieder der Disziplinarkommission und der Disziplinaroberkommission sind auf Grund eines Vorschlages der Ärztekammer für Burgenland zu bestellen. Die Ärztekammer für Burgenland ist zur Einbringung eines Vorschlages unter Setzung einer angemessenen Frist schriftlich aufzufordern. Kommt die Ärztekammer für Burgenland dieser Aufforderung nicht fristgemäß nach, hat die Landesregierung die Bestellung vorzunehmen.
+(2) (Anm.: entfallen mit LGBl. Nr. 79/2013)
+(3) Die dem Stande der Gemeinde- und Kreisärzte angehörenden Mitglieder der Disziplinarkommission sind auf Grund eines Vorschlages der Ärztekammer für Burgenland zu bestellen. Die Ärztekammer für Burgenland ist zur Einbringung eines Vorschlages unter Setzung einer angemessenen Frist schriftlich aufzufordern. Kommt die Ärztekammer für Burgenland dieser Aufforderung nicht fristgemäß nach, hat die Landesregierung die Bestellung vorzunehmen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40017522","since":"2014-01-01","amended_by":"LGBl. Nr. 53/2015"} -->
@@ -400,7 +395,7 @@ Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die
 **Aufwandersatz des Landes**
 (1) Das Land hat den Gemeinden den Aufwand zu ersetzen, der durch die Anwendung der §§ 22, 25, 26, 27 und 30 auf die Gemeinde- bzw. Kreisärzte erwächst. Die Gemeinden und Sanitätskreise haben dem Land einen Beitrag zu leisten; dieser ist mit dem Betrag zu bemessen, der sich durch die Aufteilung der Hälfte des gesamten Pensionsaufwands auf die einzelnen Gemeinden und Sanitätskreise nach Maßgabe ihrer Volkszahl ergibt. Diese Volkszahl (Wohnbevölkerung) bestimmt sich ab dem Jahr 2009 nach dem von der Bundesanstalt Statistik Österreich in der Statistik des Bevölkerungsstands festgestellten Ergebnis zum Stichtag 31. Oktober, das auf der Internet-Homepage der Bundesanstalt Statistik Österreich bis zum November des dem Stichtag nächstfolgenden Kalenderjahres kundgemacht wird, und wirkt mit dem Beginn des dem Stichtag folgenden übernächsten Kalenderjahres, hinsichtlich der ersten Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 jedoch für die Jahre 2009 und 2010. Im Jahr 2009 bestimmt sich die Volkszahl bis zur Kundmachung der Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 nach einer vorläufigen Wohnbevölkerung auf Basis der der Bundesanstalt Statistik Österreich im November 2008 zur Verfügung stehenden Daten. Der Ausgleich für das Jahr 2009 hat bei der auf das Feststehen der endgültigen Volkszahl zum Stichtag 31. Oktober 2008 folgenden Jahresabrechnung zu erfolgen.
 (2) Der Pensionsaufwand gemäß Abs. 1 vermindert sich um die im § 29 Abs. 2 angeführten Einnahmen und erhöht sich um die im § 29 Abs. 3 angeführten Ausgaben des Landes.
-(3) Das Amt der Landesregierung hat die Beiträge zum Pensionsaufwand (Abs. 1) den Gemeinden und Sanitätskreisen halbjährlich im nachhinein vorzuschreiben. Nach Ablauf eines Monates nach erfolgter Vorschreibung nicht entrichtete Beiträge (Rückstände) können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
+(3) Das Amt der Landesregierung hat die Beiträge zum Pensionsaufwand (Abs. 1) den Gemeinden und Sanitätskreisen halbjährlich im nachhinein vorzuschreiben. Nach Ablauf eines Monates nach erfolgter Vorschreibung nicht entrichtete Beiträge (Rückstände) können im Verwaltungswege nach dem VVG eingebracht werden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40015919","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
@@ -409,7 +404,7 @@ Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die
 **Aufbringung der Mittel durch die Gemeinden (die Sanitätskreise)**
 (1) Neben dem nach Maßgabe des § 37 Abs. 1 zu ersetzenden Aufwand haben die Gemeinden (Sanitätskreise) den übrigen zur Erfüllung ihrer Aufgaben erforderlichen Aufwand, soweit gesetzlich nicht anderes bestimmt wird, selbst zu tragen.
 (2) Vom Gesamtaufwand der Sanitätskreise (einschließlich des Beitrages zum Pensionsaufwand), der sich um die in den §§ 28 und 46 angeführten Einnahmen vermindert, haben die Hälfte vorweg die Gemeinden zu tragen, in welchen sich die Berufssitze der Kreisärzte befinden. Die andere Hälfte tragen alle Gemeinden der Sanitätskreise nach Maßgabe ihrer Volkszahl. Der Aufwand für Kreisärzte, deren Berufssitz außerhalb des Sanitätskreises liegt, ist ausschließlich nach Maßgabe der Volkszahl auf die Gemeinden aufzuteilen. Für die Berechnung der Einwohnerzahl ist das Ergebnis der letzten Volkszählung maßgebend. Für die Berechnung der Volkszahl und den Ausgleich der Jahresabrechnungen gilt § 37 Abs. 1.
-(3) Die Obmänner der Sanitätsausschüsse haben den nach Maßgabe des § 37 Abs. 1 von den Sanitätskreisen zu tragenden Aufwand den verbandsangehörigen Gemeinden unmittelbar nach erfolgter Vorschreibung durch das Amt der Landesregierung zur Zahlung innerhalb von zwei Wochen vorzuschreiben. Der übrige zur Erfüllung der Aufgaben der Sanitätskreise voraussichtlich erforderliche Aufwand ist den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG).
+(3) Die Obmänner der Sanitätsausschüsse haben den nach Maßgabe des § 37 Abs. 1 von den Sanitätskreisen zu tragenden Aufwand den verbandsangehörigen Gemeinden unmittelbar nach erfolgter Vorschreibung durch das Amt der Landesregierung zur Zahlung innerhalb von zwei Wochen vorzuschreiben. Der übrige zur Erfüllung der Aufgaben der Sanitätskreise voraussichtlich erforderliche Aufwand ist den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege nach dem VVG eingebracht werden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"LBG40005230","since":"2005-06-01","amended_by":"LGBl. Nr. 36/2005"} -->
@@ -462,9 +457,7 @@ Der Instanzenzug gegen Bescheide des Obmannes des Sanitätsausschusses in Angele
 <!-- {"label":"§ 43","id":"LBG40015917","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 43**
-**Vorstellung**
-(1) Wer durch den Bescheid des Sanitätsausschusses in seinen Rechten verletzt zu sein behauptet, kann innerhalb von zwei Wochen nach Erlassung des Bescheides dagegen eine mit einem begründeten Antrag versehene Vorstellung bei der Aufsichtsbehörde erheben.
-(2) Die Bestimmungen der Absätze 2 bis 6 des § 84 der Burgenländischen Gemeindeordnung 2003 gelten sinngemäß.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 44
 <!-- {"label":"§ 44","id":"LBG12001686","since":"1972-01-01"} -->
@@ -512,6 +505,7 @@ Verordnungen auf Grund dieses Gesetzes dürfen auch rückwirkend, frühestens je
 (1) Dieses Gesetz tritt am 1. Jänner 1972 in Kraft. Mit dem Inkrafttreten dieses Gesetzes wird das Gemeindesanitätsgesetz 1955, LGBl. Nr. 17, in der Fassung der Gesetze, LGBl. Nr. 16/1956, LGBl. Nr. 4/1961 und LGBl. Nr. 24/1965, aufgehoben.
 (2) (Verfassungsbestimmung) Mit dem Inkrafttreten dieses Gesetzes wird § 3 Abs. 2 des Gemeindesanitätsgesetzes 1955, LGBl. Nr. 17, aufgehoben.
 (3) Die Änderungen von § 7 Abs. 2, § 9 Abs. 2, § 37 Abs. 1 und § 38 Abs. 2 zweiter, dritter und letzter Satz in der Fassung des Gesetzes LGBl. Nr. 76/2009 treten mit 1. Jänner 2009 in Kraft.
+(4) § 35, § 37 Abs. 3 und § 38 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen §§ 34 und 43.
 
 ## § 48
 <!-- {"label":"§ 48","id":"LBG12007434","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->

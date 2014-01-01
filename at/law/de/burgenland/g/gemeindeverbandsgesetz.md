@@ -223,12 +223,12 @@ zu erfolgen.
 (4) Die Landesregierung hat gleichzeitig mit der Verordnung gemäß Abs. 1 die Satzung zu erlassen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12003165","since":"1986-12-31"} -->
+<!-- {"label":"§ 19","id":"LBG40015422","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 19**
 **Übertragener Wirkungsbereich**
 (1) Die Angelegenheiten des vom Land übertragenen Wirkungsbereiches werden vom Verbandsobmann, im Falle dessen Verhinderung vom Verbandsobmannstellvertreter besorgt. Sie sind hiebei an die Weisungen der zuständigen Organe des Landes gebunden, der Landesregierung verantwortlich und können von dieser ihrer Funktion wegen Nichtbefolgung einer Verordnung oder einer Weisung, soweit ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt, enthoben werden.
-(2) Besorgt der Gemeindeverband Aufgaben aus dem vom Land übertragenen Wirkungsbereich, geht der Instanzenzug vom Verbandsobmann an die Landesregierung, soferne die Verwaltungsvorschriften nicht anderes bestimmen.
+(2) In Angelegenheiten des übertragenen Wirkungsbereiches ist gegen die Entscheidungen des Verbandsobmannes Beschwerde an das Landesverwaltungsgericht zulässig.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG12003166","since":"1986-12-31"} -->
@@ -249,11 +249,11 @@ zu erfolgen.
 (2) Verordnungen des Gemeindeverbandes sind vom Verbandsobmann an der Amtstafel des Sitzes des Gemeindeverbandes § 82 Burgenländische Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung, kundzumachen und von den Bürgermeistern der verbandsangehörigen Gemeinden durch Anschlag an der Amtstafel bekanntzumachen. Abs. 1 letzter Satz gilt sinngemäß.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40009302","since":"2009-06-11","amended_by":"LGBl. Nr. 43/2009"} -->
+<!-- {"label":"§ 22","id":"LBG40015423","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 22**
-**Vorstellung**
-Wer durch einen Bescheid des Verbandsvorstandes in seinen Rechten verletzt zu sein behauptet, kann innerhalb von zwei Wochen nach Zustellung des Bescheides dagegen eine mit einem begründeten Antrag versehene Vorstellung an die Aufsichtsbehörde erheben. Die Bestimmungen des § 84 Abs. 4 bis 6 der Burgenländischen Gemeindeordnung 2003, LGBl. Nr. 55, in der jeweils geltenden Fassung, gelten hiebei sinngemäß. Die Vorstellung ist beim Gemeindeverband einzubringen.
+**Beschwerde**
+Wer durch einen Bescheid des Verbandsvorstandes in seinen Rechten verletzt zu sein behauptet, kann innerhalb von vier Wochen nach Zustellung des Bescheides dagegen Beschwerde erheben. Die Beschwerde ist beim Gemeindeverband einzubringen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40009303","since":"2009-06-11","amended_by":"LGBl. Nr. 43/2009"} -->
@@ -327,7 +327,7 @@ Die Organe des Standesamtsverbandes und des Staatsbürgerschaftsverbandes sind
 Die Differenz zwischen den Einnahmen und Ausgaben des Verbandes ist auf die verbandsangehörigen Gemeinden nach dem Verhältnis der bei der jeweils letzten Volkszählung ermittelten Einwohnerzahl dieser Gemeinden aufzuteilen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40009305","since":"1986-12-31","amended_by":"LGBl. Nr. 43/2009"} -->
+<!-- {"label":"§ 31","id":"LBG40015424","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **7. Abschnitt**
 **Übergangsbestimmungen und Wirksamkeitsbeginn**
@@ -335,3 +335,4 @@ Die Differenz zwischen den Einnahmen und Ausgaben des Verbandes ist auf die verb
 (1) Durch dieses Gesetz werden bestehende landesgesetzliche Vorschriften über die Bildung und Organisation von Gemeindeverbänden nicht berührt.
 (2) Dieses Gesetz tritt mit 31. Dezember 1986 in Kraft.
 (3) Der 6. Abschnitt in der Fassung des Gesetzes LGBl. Nr. 43/2009 tritt rückwirkend mit 31. Dezember 1986 in Kraft. Abweichend vom § 28 Abs. 2 und 4 gilt vom 31. Dezember 1986 bis 30. Juni 1997 jener Bürgermeister als zum Obmann des Gemeindeverbandes ´Standesamtsverband Bocksdorf in Stegersbach´ gewählt, der zum Obmann des nach dem Gemeindebedienstetengesetz 1971, LGBl. Nr. 13/1972, in der jeweils geltenden Fassung, gebildeten Gemeindeverbandes dieser Gemeinden gewählt wurde; dies gilt sinngemäß auch für seine Vertretung.
+(4) § 19 Abs. 2 und § 22 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.

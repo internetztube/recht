@@ -632,7 +632,7 @@ Jedermann hat das Recht Petitionen an die Gemeinde zu richten und bei den Organe
 Der Wirkungsbereich der Gemeinde ist ein eigener und ein vom Bund oder vom Land übertragener.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40004162","since":"2003-08-13"} -->
+<!-- {"label":"§ 58","id":"LBG40015588","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 58**
 **Eigener Wirkungsbereich**
@@ -646,13 +646,13 @@ Der Wirkungsbereich der Gemeinde ist ein eigener und ein vom Bund oder vom Land 
 - 6. örtliche Marktpolizei;
 - 7. örtliche Gesundheitspolizei, insbesondere auch auf dem Gebiet des Hilfs- und Rettungswesens sowie des Leichen- und Bestattungswesens;
 - 8. Sittlichkeitspolizei;
-- 9. örtliche Baupolizei, soweit sie nicht bundeseigene Gebäude, die öffentlichen Zwecken dienen (Art. 15 Abs. 5 B-VG) zum Gegenstand hat; örtliche Feuerpolizei; örtliche Raumplanung;
+- 9. örtliche Baupolizei; örtliche Feuerpolizei; örtliche Raumplanung;
 - 10. örtliche Maßnahmen zur Pflege und Förderung des Fremdenverkehrs;
 - 11. öffentliche Einrichtungen zur außergerichtlichen Vermittlung von Streitigkeiten;
 - 12. freiwillige Feilbietungen beweglicher Sachen.
 Soweit es sich hiebei um Angelegenheiten handelt, in denen die Gesetzgebung dem Bund zusteht, gehören diese dem eigenen Wirkungsbereich der Gemeinde nach Maßgabe bundesgesetzlicher Vorschriften an.
-(3) Die Angelegenheiten des eigenen Wirkungsbereichs besorgt die Gemeinde im Rahmen der Gesetze und Verordnungen des Bundes und des Landes in eigener Verantwortung frei von Weisungen und - vorbehaltlich der Vorstellung nach § 84 sowie der Angelegenheiten der Bodenreform (Art. 12 Abs. 2 B-VG) - unter Ausschluss eines Rechtsmittels an ein Verwaltungsorgan außerhalb der Gemeinde.
-(4) Auf Antrag einer Gemeinde kann die Besorgung einzelner Angelegenheiten des eigenen Wirkungsbereichs aus dem Bereich der Landesvollziehung durch Verordnung der Landesregierung auf eine staatliche Behörde übertragen werden. Auf die Dauer der Wirksamkeit einer solchen Verordnung ist die Angelegenheit des eigenen Wirkungsbereichs der Gemeinde eine Angelegenheit der staatlichen Verwaltung und als solche dem in Betracht kommenden administrativen Instanzenzug unterworfen. Eine solche Verordnung ist aufzuheben, sobald der Grund für ihre Erlassung weggefallen ist. Die Übertragung erstreckt sich nicht auf das Verordnungsrecht nach § 59.
+(3) Die Angelegenheiten des eigenen Wirkungsbereichs besorgt die Gemeinde im Rahmen der Gesetze und Verordnungen des Bundes und des Landes in eigener Verantwortung frei von Weisungen und unter Ausschluss eines Rechtsmittels an ein Verwaltungsorgan außerhalb der Gemeinde.
+(4) Auf Antrag einer Gemeinde kann die Besorgung einzelner Angelegenheiten des eigenen Wirkungsbereichs aus dem Bereich der Landesvollziehung durch Verordnung der Landesregierung auf eine staatliche Behörde übertragen werden. Auf die Dauer der Wirksamkeit einer solchen Verordnung ist die Angelegenheit des eigenen Wirkungsbereichs der Gemeinde eine Angelegenheit der staatlichen Verwaltung. Eine solche Verordnung ist aufzuheben, sobald der Grund für ihre Erlassung weggefallen ist. Die Übertragung erstreckt sich nicht auf das Verordnungsrecht nach § 59.
 (5) Die in diesem Verfassungsgesetz geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereichs. Dazu gehören insbesondere die Wahrnehmung der die Gemeinde als selbständiger Wirtschaftskörper oder auf Grund einer ihr in diesem Verfassungsgesetz eingeräumten Parteistellung treffenden Rechte und Pflichten sowie die Stellung von Anträgen und die Abgabe von Äußerungen. Ausgenommen vom eigenen Wirkungsbereich der Gemeinde sind
 - 1. diejenigen Aufgaben, die ausdrücklich als solche des übertragenen Wirkungsbereichs bezeichnet sind;
 - 2. die Kundmachung von Verordnungen der Gemeinde in Angelegenheiten des übertragenen Wirkungsbereichs (§ 82);
@@ -929,25 +929,19 @@ Kundmachungs- und Auflagefristen betragen, soweit im Gesetz nicht anderes bestim
 (4) Geltende Verordnungen sind im Gemeindeamt während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"LBG40004187","since":"2003-08-13"} -->
+<!-- {"label":"§ 83","id":"LBG40015589","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 83**
 **Instanzenzug**
 (1) Der Instanzenzug gegen Bescheide des Bürgermeisters in Angelegenheiten des eigenen Wirkungsbereichs geht, soweit gesetzlich nicht anderes bestimmt ist, an den Gemeinderat, gegen dessen Entscheidung eine weitere Berufung nicht zulässig ist. Dieser übt auch die in den verfahrensrechtlichen Bestimmungen vorgesehenen oberbehördlichen Befugnisse aus.
-(2) Der Bescheid eines Gemeindeorgans, gegen den eine Vorstellung gemäß § 84 Abs. 1 zulässig ist, hat eine Belehrung über die Bestimmungen des § 84 Abs. 1 bis 3 dieses Verfassungsgesetzes zu enthalten.
-(3) Der Instanzenzug gegen Bescheide des Bürgermeisters in Angelegenheiten des übertragenen Wirkungsbereichs des Landes geht, soweit gesetzlich nicht anderes bestimmt ist, an die Bezirkshauptmannschaft und in weiterer Folge an die Landesregierung.
+(2) (Anm.: entfallen mit LGBl. Nr. 79/2013)
+(3) Gegen Bescheide der Bürgermeisterin oder des Bürgermeisters in Angelegenheiten des übertragenen Wirkungsbereiches des Landes kann Beschwerde an das Landesverwaltungsgericht erhoben werden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"LBG40004188","since":"2003-08-13"} -->
+<!-- {"label":"§ 84","id":"LBG40015590","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 84**
-**Vorstellung**
-(1) Wer durch den Bescheid eines Gemeindeorgans in einer aus dem Vollziehungsbereich des Landes stammenden Angelegenheit des eigenen Wirkungsbereichs in seinen Rechten verletzt zu sein behauptet, kann nach Erschöpfung des Instanzenzugs (§ 83 Abs. 1) innerhalb von zwei Wochen nach Erlassung des Bescheids dagegen Vorstellung erheben.
-(2) Die Vorstellung ist bei der Gemeinde schriftlich einzubringen; sie hat den Bescheid zu bezeichnen, gegen den sie sich richtet und einen begründeten Antrag zu enthalten. Die Vorstellung kann nach Maßgabe der vorhandenen technischen Möglichkeiten auch telegrafisch, fernschriftlich, mit Telefax, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden. Die Gemeinde hat die Vorstellung unverzüglich, spätestens jedoch einen Monat nach ihrem Einlangen unter Anschluss der Verwaltungsakten der Aufsichtsbehörde (§ 86) vorzulegen. Es steht der Gemeinde frei, eine Äußerung zur Begründung des Vorstellungsantrags anzuschließen oder nachzutragen.
-(3) Die Vorstellung hat keine aufschiebende Wirkung; auf Ansuchen des Einschreiters ist diese von der Aufsichtsbehörde zuzuerkennen, wenn durch die Vollstreckung ein nicht wieder gutzumachender Schaden entstünde und nicht öffentliche Rücksichten die sofortige Vollstreckung gebieten.
-(4) Durch die Einbringung einer Vorstellung wird die Gemeinde nicht gehindert, von den ihr gesetzlich eingeräumten Befugnissen zur Aufhebung oder Abänderung des Bescheids Gebrauch zu machen. Trifft die Gemeinde eine solche Verfügung, so hat sie hievon die Aufsichtsbehörde unverzüglich in Kenntnis zu setzen. Das Verfahren über die Vorstellung ist in diesem Falle einzustellen.
-(5) Die Aufsichtsbehörde hat den Bescheid, wenn Rechte des Einschreiters durch ihn verletzt werden, aufzuheben und die Angelegenheit zur neuerlichen Entscheidung an die Gemeinde zu verweisen.
-(6) Die Gemeinde ist bei der neuerlichen Entscheidung an die Rechtsansicht der Aufsichtsbehörde gebunden.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 85
 <!-- {"label":"§ 85","id":"LBG40004189","since":"2003-08-13"} -->
@@ -958,7 +952,7 @@ Kundmachungs- und Auflagefristen betragen, soweit im Gesetz nicht anderes bestim
 (2) Die Verpflichtung zu anderen Leistungen, Duldungen oder Unterlassungen auf Grund von Bescheiden der Gemeindeorgane hat der Bürgermeister nach den Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 selbst zu vollstrecken oder die Bezirkshauptmannschaft um deren Vollstreckung zu ersuchen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"LBG40004190","since":"2003-08-13"} -->
+<!-- {"label":"§ 86","id":"LBG40015591","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **6. Hauptstück**
 **Staatliche Aufsicht und Schutz der Selbstverwaltung**
@@ -968,9 +962,9 @@ Kundmachungs- und Auflagefristen betragen, soweit im Gesetz nicht anderes bestim
 **Aufsichtsbehörden und Handhabung des Aufsichtsrechts**
 (1) Das Land übt das Aufsichtsrecht über die Gemeinde dahin aus, dass diese bei Besorgung des eigenen Wirkungsbereichs aus dem Bereich der Landesvollziehung die Gesetze und Verordnungen des Bundes oder Landes nicht verletzt, insbesondere ihren Wirkungsbereich nicht überschreitet und die ihr gesetzlich obliegenden Aufgaben erfüllt. Das Gleiche gilt auch bezüglich der gemäß § 20 gebildeten Gemeindeverbände.
 (2) Auf die Ausübung des Aufsichtsrechts besteht kein Rechtsanspruch.
-(3) Aufsichtsbehörde ist, sofern die Gesetze nicht anderes bestimmen, die Bezirkshauptmannschaft, soweit es sich jedoch um die Aufsicht über Gemeindeverbände (§ 20), um Angelegenheiten der Gemeindewirtschaft und Haushaltsführung (4. Hauptstück) sowie um die Bestellung der Gemeindeorgane und die Funktionsfähigkeit derselben handelt, die Landesregierung. Zur Entscheidung über die Vorstellung (§ 84) ist, falls durch Gesetz nicht anderes bestimmt wird, jedenfalls die Bezirkshauptmannschaft zuständig.
-(4) Gegen aufsichtsbehördliche Bescheide ist eine Berufung nicht zulässig.
-(5) In den Angelegenheiten, in denen die Landesregierung Aufsichtsbehörde ist, kann diese, ausgenommen den Fall des § 93, die Bezirkshauptmannschaft durch Verordnung allgemein zur Ausübung des Aufsichtsrechts ermächtigen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist. Abs. 4 ist auch auf auf Grund einer solchen Ermächtigung ergehende aufsichtsbehördliche Bescheide der Bezirkshauptmannschaft anzuwenden.
+(3) Aufsichtsbehörde ist, sofern die Gesetze nicht anderes bestimmen, die Bezirkshauptmannschaft, soweit es sich jedoch um die Aufsicht über Gemeindeverbände (§ 20), um Angelegenheiten der Gemeindewirtschaft und Haushaltsführung (4. Hauptstück) sowie um die Bestellung der Gemeindeorgane und die Funktionsfähigkeit derselben handelt, die Landesregierung.
+(4) (Anm: entfällt laut LGBl. Nr. 79/2013)
+(5) In den Angelegenheiten, in denen die Landesregierung Aufsichtsbehörde ist, kann diese, ausgenommen den Fall des § 93, die Bezirkshauptmannschaft durch Verordnung allgemein zur Ausübung des Aufsichtsrechts ermächtigen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 (6) Das Aufsichtsrecht ist unter möglichster Bedachtnahme auf die Eigenverantwortlichkeit der Gemeinde und unter möglichster Schonung erworbener Rechte Dritter auszuüben.
 
 ## § 87
@@ -1017,7 +1011,7 @@ Die Aufsichtsbehörde ist berechtigt sich über jedwede Angelegenheit der Gemein
 (3) Ist eine alsbaldige Entscheidung über die Gesetzmäßigkeit nicht möglich und ist Gefahr im Verzug, so kann die Aufsichtsbehörde die vorläufige Entscheidung treffen, dass mit der Durchführung des Beschlusses innezuhalten ist.
 
 ## § 91
-<!-- {"label":"§ 91","id":"LBG40004195","since":"2003-08-13"} -->
+<!-- {"label":"§ 91","id":"LBG40015592","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 91**
 **Prüfung der Gesetzmäßigkeit von Bescheiden**
@@ -1027,7 +1021,6 @@ Die Aufsichtsbehörde ist berechtigt sich über jedwede Angelegenheit der Gemein
 - 3. tatsächlich undurchführbar ist oder
 - 4. an einem durch gesetzliche Vorschrift ausdrücklich mit Nichtigkeit bedrohten Fehler leidet.
 (2) Nach Ablauf von drei Jahren nach Erlassung eines solchen Bescheids ist eine Aufhebung aus den Gründen des Abs. 1 Z 1 nicht mehr zulässig.
-(3) Die Bestimmungen des § 84 werden hiedurch nicht berührt.
 
 ## § 92
 <!-- {"label":"§ 92","id":"LBG40004196","since":"2003-08-13"} -->
@@ -1052,7 +1045,7 @@ Die Aufsichtsbehörde ist berechtigt sich über jedwede Angelegenheit der Gemein
 (7) Die mit der Tätigkeit des Regierungskommissärs verbundenen Kosten bestimmt die Aufsichtsbehörde; sie belasten die Gemeinde.
 
 ## § 94
-<!-- {"label":"§ 94","id":"LBG40004198","since":"2003-08-13"} -->
+<!-- {"label":"§ 94","id":"LBG40016006","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **2. Abschnitt**
 **Schutz der Selbstverwaltung**
@@ -1096,7 +1089,7 @@ Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so ka
 § 12 zweiter Satz, § 15 Abs. 2 erster Satz und § 17 Abs. 4 erster Satz ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, ABl. 1996 Nr. L 122/14.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40015594","since":"2013-12-19","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 99","id":"LBG40016007","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **§ 99**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**

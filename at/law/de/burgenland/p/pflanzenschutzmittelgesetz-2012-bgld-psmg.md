@@ -68,7 +68,7 @@ language_status: "official"
 (12) Nicht berufliche Verwenderinnen oder nicht berufliche Verwender dürfen ausschließlich Pflanzenschutzmittel verwenden, die gemäß § 11 der Pflanzenschutzmittelverordnung 2011 für den Haus- und Kleingartenbereich zugelassen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40013476","since":"2012-06-19"} -->
+<!-- {"label":"§ 5","id":"LBG40015734","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 5**
 **Ausbildungsbescheinigung**
@@ -77,12 +77,12 @@ language_status: "official"
 - b) verlässlich ist.
 (2) Als Nachweis der erforderlichen fachlichen Kenntnisse und Fertigkeiten im Sinne des Abs. 1 lit. a gelten die unter § 3 festgesetzten Voraussetzungen für die berufliche Verwenderin oder den beruflichen Verwender.
 (3) Als verlässlich nach Abs. 1 lit. b gilt eine Person nicht, sofern sie in den letzten fünf Jahren
-- a) von einem Gericht wegen eines Verbrechens oder eines Vergehens, das unter Gebrauch von Pflanzenschutzmitteln, Chemikalien, Pestiziden oder sonstigen giftigen Stoffen verübt wurde, verurteilt worden ist oder
+- a) von einem ordentlichen Gericht wegen eines Verbrechens oder eines Vergehens, das unter Gebrauch von Pflanzenschutzmitteln, Chemikalien, Pestiziden oder sonstigen giftigen Stoffen verübt wurde, verurteilt worden ist oder
 - b) mehr als einmal wegen Übertretungen dieses Gesetzes oder anderer pflanzenschutzmittel- oder chemikalienrechtlicher Vorschriften bestraft wurde.
 (4) Dem Antrag auf Ausstellung einer Ausbildungsbescheinigung (Abs. 1) ist ein Nachweis über die fachliche Eignung (Abs. 2) und über die Verlässlichkeit (Abs. 3) anzuschließen. Zum Nachweis der Verlässlichkeit ist eine wahrheitsgemäße schriftliche Erklärung, dass kein Umstand nach Abs. 3 vorliegt, anzuschließen.
 (5) Der Ausbildungskurs gemäß § 3 Abs. 2 Z 1 ist von der Burgenländischen Landwirtschaftskammer zu veranstalten. Er hat die Kenntnisse und Fertigkeiten im Sinne des Anhanges I der Richtlinie 2009/128/EG zu vermitteln. Der Lehrplan bedarf der Genehmigung der Landesregierung.
 (6) Die Ausbildungsbescheinigung (Abs. 1) wird auf die Dauer von sechs Jahren ausgestellt und verliert ihre Gültigkeit durch Zeitablauf. Die Ausbildungsbescheinigung kann über Antrag vor Ablauf ihrer Gültigkeit um jeweils sechs Jahre verlängert werden, wenn die regelmäßige Teilnahme an Fortbildungskursen im Gesamtausmaß von mindestens fünf Stunden nachgewiesen wird. Bei einer neuerlichen Beantragung nach Ablauf der Gültigkeit der Ausbildungsbescheinigung ist die Teilnahme an einem Fortbildungskurs im Ausmaß von fünf Stunden nachzuweisen. Die Fortbildungskurse sind von der Burgenländischen Landwirtschaftskammer zu veranstalten und haben insbesondere die für die Verwendung von Pflanzenschutzmitteln erforderlichen neuen fachlichen Kenntnisse und Fertigkeiten zu vermitteln. Die Burgenländische Landwirtschaftskammer kann darüber hinaus festlegen, welche sonstigen Fortbildungsveranstaltungen in welchem Umfang auf die Teilnahme an einem Fortbildungskurs angerechnet werden. Sie hat Art und Umfang der anrechenbaren Fortbildungsveranstaltungen festzulegen und der Landesregierung vorweg zur Genehmigung vorzulegen.
-(7) Die Bezirksverwaltungsbehörde hat die Ausbildungsbescheinigung mit Bescheid zu entziehen, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind. Gegen diesen Bescheid kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden. Entzogene Ausbildungsbescheinigungen sind der Behörde zurückzustellen.
+(7) Die Bezirksverwaltungsbehörde hat die Ausbildungsbescheinigung mit Bescheid zu entziehen, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind. Entzogene Ausbildungsbescheinigungen sind der Behörde zurückzustellen.
 (8) Beraterinnen oder Berater gemäß § 2 Abs. 1 Z 1 unterliegen ebenfalls der Fortbildungsverpflichtung gemäß Abs. 6.
 (9) Die Aufgaben der Burgenländischen Landwirtschaftskammer nach den Abs. 5 und 6 sind solche des übertragenen Wirkungsbereichs. Die Burgenländische Landwirtschaftskammer ist bei der Besorgung dieser Aufgaben an die Weisungen der Landesregierung gebunden.
 
@@ -145,15 +145,15 @@ Die Landesregierung hat zum Schutz des Lebens und der Gesundheit der Menschen so
 Die Landesregierung hat die Aufklärung der Bevölkerung über die Auswirkungen der Verwendung von Pflanzenschutzmitteln zu fördern, insbesondere über Risiken und mögliche akute und chronische Auswirkungen ihrer Verwendung auf die menschliche Gesundheit, Nichtzielorganismen und die Umwelt sowie über die Verwendung nichtchemischer Alternativen. Alle erforderlichen Maßnahmen sind im Sinne des Art. 7 Abs. 1 der Richtlinie 2009/128/EG durchzuführen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40013481","since":"2012-06-19"} -->
+<!-- {"label":"§ 10","id":"LBG40015735","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 10**
 **Weitergabe von Daten an Dritte**
-(1) Die Bezirksverwaltungsbehörde hat gegenüber Dritten hinsichtlich der Verwendung von Pflanzenschutzmitteln über Antrag schriftlich Auskunft zu erteilen. Die schriftliche Auskunftspflicht der Bezirksverwaltungsbehörde gegenüber Dritten umfasst sämtliche Informationen gemäß Art. 67 Abs. 1 der Verordnung (EG) Nr. 1107/2009 und hat in Bescheidform zu erfolgen. Der Auskunftspflicht muss nicht entsprochen werden, wenn das Auskunftsbegehren über die Verwendung von Pflanzenschutzmitteln offenbar mutwillig verlangt wird. Gegen einen solchen Bescheid kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
+(1) Die Bezirksverwaltungsbehörde hat gegenüber Dritten hinsichtlich der Verwendung von Pflanzenschutzmitteln über Antrag schriftlich Auskunft zu erteilen. Die schriftliche Auskunftspflicht der Bezirksverwaltungsbehörde gegenüber Dritten umfasst sämtliche Informationen gemäß Art. 67 Abs. 1 der Verordnung (EG) Nr. 1107/2009 und hat in Bescheidform zu erfolgen. Der Auskunftspflicht muss nicht entsprochen werden, wenn das Auskunftsbegehren über die Verwendung von Pflanzenschutzmitteln offenbar mutwillig verlangt wird.
 (2) Personenbezogene Daten, die von der Behörde in Vollziehung dieses Gesetzes ermittelt worden sind, sind an das Bundesamt für Ernährungssicherheit in personenbezogener Form zu übermitteln, soweit diese Daten eine wesentliche Voraussetzung zur Wahrnehmung der diesen gesetzlich übertragenen Aufgabenbereiche bilden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40013482","since":"2012-06-19"} -->
+<!-- {"label":"§ 11","id":"LBG40015736","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 11**
 **Übertragung von Überwachungsaufgaben und Überwachung**
@@ -165,7 +165,7 @@ Die Landesregierung hat die Aufklärung der Bevölkerung über die Auswirkungen 
 (3) Juristische Personen müssen den Nachweis folgender Voraussetzungen erbringen:
 - 1. geeignete personelle, administrative und technische Ausstattung,
 - 2. Objektivität und Unparteilichkeit gegenüber den der Kontrolle unterliegenden Personen und Nutzungsberechtigten von Grundstücken.
-(4) Liegen die Voraussetzungen der Abs. 2 oder 3 nicht mehr vor, ist die Bestellung mit Bescheid der Landesregierung zu widerrufen. Gegen diesen Bescheid kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
+(4) Liegen die Voraussetzungen der Abs. 2 oder 3 nicht mehr vor, ist die Bestellung mit Bescheid der Landesregierung zu widerrufen.
 (5) Die Überwachung der Einhaltung dieses Gesetzes und auf dessen Grundlage erlassener Verordnungen sowie die Erhebung von Daten gemäß § 10 Abs. 1 obliegt der Bezirksverwaltungsbehörde. Diese hat sich hiebei der bestellten Aufsichtsorgane gemäß Abs. 1 bis 3 oder der Land- und Forstwirtschaftsinspektion zu bedienen. Die mit der Überwachung betrauten Organe sind befugt, Grundstücke zu betreten, Untersuchungen vorzunehmen, notwendige Auskünfte zu verlangen und Proben in einer für Zwecke der Untersuchung erforderlichen Menge entschädigungslos zu entnehmen. Die mit der Überwachung mittels Bescheid bestellten Organe haben auf Verlangen den ihrer Bestellung zugrunde liegenden Bescheid den Verwenderinnen oder Verwendern oder den Nutzungsberechtigten der Grundstücke vorzuweisen.
 Die Überwachungsorgane haben zu überprüfen, ob
 - 1. im Pflanzenschutzmittelregister zugelassene Pflanzenschutzmittel in der Weise angewendet werden, wie es den auf der Originalpackung vorgesehenen Anwendungshinweisen entspricht und dabei die Grundsätze der guten Pflanzenschutzpraxis und des integrierten Pflanzenschutzes eingehalten werden,
@@ -182,7 +182,7 @@ Die Überwachungsorgane haben zu überprüfen, ob
 (9) Die Kosten der Probenahme und der Untersuchung sind den Verwenderinnen oder Verwendern oder den Nutzungsberechtigten der Grundstücke im Rahmen eines Verwaltungsstrafverfahrens im Straferkenntnis vorzuschreiben, wenn die Untersuchung ergibt, dass Bestimmungen dieses Gesetzes oder auf dessen Grundlage erlassener Verordnungen nicht eingehalten werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40013483","since":"2012-06-19"} -->
+<!-- {"label":"§ 12","id":"LBG40015737","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 12**
 **Maßnahmen**
@@ -198,7 +198,7 @@ Die Überwachungsorgane haben zu überprüfen, ob
 - 1. Verpflichtungen nach diesem Gesetz oder darauf beruhender Verordnungen nicht entsprochen wurde oder
 - 2. einer behördlich angeordneten Maßnahme zur Mängelbehebung oder Risikoausschaltung (Abs. 1) nicht oder nicht innerhalb festgesetzter Frist nachgekommen wurde.
 (3) Die Überwachungsorgane haben Pflanzenschutzmittel einschließlich ihrer Verpackungen und Etiketten vorläufig zu beschlagnahmen, wenn einer behördlich angeordneten Maßnahme zur Mängelbehebung oder Risikoausschaltung (Abs. 1) nicht oder nicht innerhalb festgesetzter Frist Folge geleistet wurde oder wenn der begründete Verdacht eines Verstoßes nach Abs. 1 und 2 vorliegt. Bei der vorläufigen Beschlagnahme haben die Überwachungsorgane im Sinne des § 10 Abs. 2, 5, 6, 7, 8 und 9 des Pflanzenschutzmittelgesetzes 2011 vorzugehen.
-(4) Die Überwachungsorgane haben die vorläufige Beschlagnahme der Bezirksverwaltungsbehörde unverzüglich anzuzeigen und diese hat binnen fünf Wochen nach Einlangen der Anzeige und bei Vorliegen der Voraussetzungen gemäß Abs. 3 die Beschlagnahme mit Bescheid anzuordnen. Andernfalls tritt die vorläufige Beschlagnahme außer Kraft. Gegen diesen Bescheid kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
+(4) Die Überwachungsorgane haben die vorläufige Beschlagnahme der Bezirksverwaltungsbehörde unverzüglich anzuzeigen und diese hat binnen fünf Wochen nach Einlangen der Anzeige und bei Vorliegen der Voraussetzungen gemäß Abs. 3 die Beschlagnahme mit Bescheid anzuordnen. Andernfalls tritt die vorläufige Beschlagnahme außer Kraft.
 (5) Die nach Abs. 1 angeordneten Maßnahmen müssen verhältnismäßig sein und dürfen die Verwenderinnen oder Verwender und die Nutzungsberechtigten der Grundstücke nicht stärker beeinträchtigen, als dies zur Erreichung des in der Europäischen Union bestehenden hohen Gesundheitsschutzniveaus unter Berücksichtigung der technischen und wirtschaftlichen Durchführbarkeit und anderer berücksichtigungswerter Faktoren notwendig ist. Die Kosten der Maßnahmen haben die Verwenderinnen oder Verwender oder die Nutzungsberechtigten der Grundstücke zu tragen.
 
 ## § 13
@@ -285,11 +285,11 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 - 9. Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24.11.2009 S. 1.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40013489","since":"2012-06-19"} -->
+<!-- {"label":"§ 18","id":"LBG40015738","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 18**
 **Strafbestimmungen**
-(1) Wenn die Tat nicht den Tatbestand einer strafbaren Handlung bildet, die in die Zuständigkeit der Gerichte fällt, begeht eine Verwaltungsübertretung, wer
+(1) Wenn die Tat nicht den Tatbestand einer strafbaren Handlung bildet, die in die Zuständigkeit der ordentlichen Gerichte fällt, begeht eine Verwaltungsübertretung, wer
 - 1. entgegen einer Bestimmung des § 3 Abs. 1 und § 4 Pflanzenschutzmittel verwendet,
 - 2. entgegen § 4 Abs. 1 als berufliche Verwenderin oder beruflicher Verwender von Pflanzenschutzmitteln keine oder keine ordnungsgemäßen Aufzeichnungen über die Verwendung von Pflanzenschutzmitteln führt oder der Aufbewahrungsverpflichtung nicht nachkommt,
 - 3. entgegen § 4 Abs. 2 trotz erkennbarer nachteiliger Einwirkungen auf Nachbargrundstücke durch die Verwendung von Pflanzenschutzmitteln die Eigentümerin oder den Eigentümer oder die Nutzungsberechtigten der Nachbargrundstücke nicht unverzüglich in Kenntnis setzt oder über die zur Beurteilung der Einwirkung maßgeblichen Umstände informiert,
@@ -328,9 +328,10 @@ Die Landesregierung hat den Behörden des Bundes die zur Erfüllung unionsrechtl
 (2) Bis 25. November 2015 dürfen Pflanzenschutzmittel von Verwenderinnen oder Verwendern, die sachkundig im Sinne des § 3 Abs. 2 und 3 und § 11 Abs. 1 und 2 des Burgenländischen Pflanzenschutzmittelgesetzes, LGBl. Nr. 32/1995, in der Fassung des Gesetzes LGBl. Nr. 57/2006, sind, ohne Ausbildungsbescheinigung gemäß § 5 verwendet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40013492","since":"2012-06-19"} -->
+<!-- {"label":"§ 21","id":"LBG40015739","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 21**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieses Gesetzes tritt das Gesetz über die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft (Burgenländisches Pflanzenschutzmittelgesetz), LGBl. Nr. 32/1995, in der Fassung des Gesetzes LGBl. Nr. 57/2006, außer Kraft.
+(3) § 5 Abs. 3 und 7, § 10 Abs. 1, § 11 Abs. 4, § 12 Abs. 4 und § 18 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.

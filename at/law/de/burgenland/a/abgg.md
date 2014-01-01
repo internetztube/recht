@@ -40,12 +40,12 @@ Abgaben im Sinne dieses Gesetzes sind die Landes- und Gemeindeabgaben mit Ausnah
 (2) Unter Verwaltung im Sinne dieses Gesetzes sind alle der Durchführung der Abgabenvorschriften dienenden abgabenbehördlichen Maßnahmen zu verstehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40010004","since":"2010-01-01"} -->
+<!-- {"label":"§ 4","id":"LBG40015498","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 4**
 **Sachliche und örtliche Zuständigkeit**
 (1) Die sachliche und örtliche Zuständigkeit der Abgabenbehörden richtet sich nach den Vorschriften über ihren Wirkungsbereich und nach den Abgabenvorschriften.
-(2) Enthalten die in Abs. 1 erwähnten Vorschriften über die sachliche Zuständigkeit keine Bestimmungen, so ist in den Angelegenheiten der Landesabgaben in erster Instanz das Amt der Landesregierung, in zweiter Instanz die Landesregierung und in den Angelegenheiten der Gemeindeabgaben in erster Instanz der Bürgermeister und in zweiter Instanz der Gemeinderat sachlich zuständig.
+(2) Enthalten die in Abs. 1 erwähnten Vorschriften über die sachliche Zuständigkeit keine Bestimmungen, so ist in den Angelegenheiten der Landesabgaben das Amt der Landesregierung und in den Angelegenheiten der Gemeindeabgaben in erster Instanz der Bürgermeister und in zweiter Instanz der Gemeinderat sachlich zuständig.
 (3) Soweit die in Abs. 1 erwähnten Vorschriften über die örtliche Zuständigkeit nichts anderes bestimmen, richtet sich diese
 - 1. in Sachen, die sich auf ein unbewegliches Gut beziehen, nach der Lage des Gutes;
 - 2. in Sachen, die sich auf den Betrieb eines Unternehmens oder einer sonstigen dauernden Tätigkeit beziehen, nach dem Ort, von dem aus das Unternehmen betrieben oder die Tätigkeit ausgeübt wird, worden ist oder werden soll;
@@ -77,10 +77,11 @@ Abgaben im Sinne dieses Gesetzes sind die Landes- und Gemeindeabgaben mit Ausnah
 (5) Wenn in Abs. 1 nichts anderes bestimmt ist, genügt zur Begehung Fahrlässigkeit.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40010006","since":"2010-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40015499","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
 **§ 6**
 **Inkrafttreten**
-Dieses Gesetz tritt am 1. Jänner 2010 in Kraft. Gleichzeitig tritt die Landesabgabenordnung, LGBl. Nr. 2/1963, zuletzt geändert durch das Gesetz LGBl. Nr. 17/2007, außer Kraft.
+(1) Dieses Gesetz tritt am 1. Jänner 2010 in Kraft. Gleichzeitig tritt die Landesabgabenordnung, LGBl. Nr. 2/1963, zuletzt geändert durch das Gesetz LGBl. Nr. 17/2007, außer Kraft.
+(2) § 4 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft.

@@ -729,7 +729,7 @@ schwer und nachhaltig beeinträchtigt, ohne dass eine Beseitigung oder Beendigun
 - b) eine Interessenabwägung erfolgt ist und dabei festgestellt wurde, daß das öffentliche Interesse am unbeeinträchtigten Lebensraum höher zu bewerten ist als das Interesse an der ordnungsgemäßen Bewirtschaftung.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40004570","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 48","id":"LBG40015728","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **XI. Abschnitt**
 **Entschädigung, Einlösung und Sicherheitsleistung**
@@ -744,8 +744,8 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (3) Der Antrag auf Entschädigung gemäß Abs. 1 ist von der Grundeigentümerin oder dem Grundeigentümer bei sonstigem Anspruchsverlust, innerhalb von zwei Jahren nach rechtswirksamer Aufkündigung der Vereinbarung oder nach Ablauf des in Anspruch genommenen Förderungsprogramms des Landes, des Bundes oder der Europäischen Union, oder nach dem Inkrafttreten der Verordnung, nach Eintritt der Rechtskraft des Bescheides oder nach Verlautbarung der Auflage eines Entwicklungs- oder Pflegeplanes im Landesamtsblatt für das Burgenland bei der Landesregierung einzubringen. Die Landesregierung hat über das Bestehen des Anspruches und über die Höhe der Entschädigung mit Bescheid zu entscheiden.
 (4) Zur Sicherung des Bestandes eines Feuchtgebietes, eines Naturschutzgebietes oder eines Kleinbiotopes als Naturdenkmal oder einer besonders geschützten Naturhöhle kann die Landesregierung erforderlichenfalls die in Betracht kommenden Grundstücke zu Gunsten des Landes einlösen. die Landesregierung hat, wenn eine gütliche Einigung nicht zustande kommt, über die Notwendigkeit der Einlösung und über die Höhe des Einlösungsbetrages mit Bescheid zu entscheiden.
 (5) Bei Einlösung von Grundstücken oder Anlagen richtet sich die Höhe des Einlösungsbetrages nach dem Verkehrswert des Grundstückes oder der Anlage vor Inkrafttreten der Verordnung oder Rechtskraft des Bescheides. Werterhöhende Investitionen, die nachher vorgenommen werden, sind nicht zu berücksichtigen.
-(6) Die oder der Berechtigte kann innerhalb von drei Monaten nach Rechtskraft eines gemäß Abs. 3 oder 4 erlassenen Bescheides bei dem Bezirksgericht, in dessen Sprengel das Grundstück oder die Anlage gelegen ist, eine Entscheidung über das Bestehen des Anspruches dem Grunde nach und die Festsetzung der Höhe der Entschädigung oder des Einlösungsbetrages beantragen. Mit dem Einlangen des Antrages bei Gericht tritt der Bescheid der Landesregierung hinsichtlich der Festsetzung der Entschädigung oder des Einlösungsbetrages außer Kraft. Der Antrag kann nur mit Zustimmung der Landesregierung zurückgezogen werden. In diesem Falle gilt die im Bescheid bestimmte Entschädigung oder der Einlösungsbetrag als vereinbart. Die Stellung eines neuerlichen Antrages an das Gericht ist unzulässig.
-(7) Für das Verfahren findet, soweit in diesem Gesetz nichts anderes bestimmt ist, § 17 Abs. 8 bis 11 Burgenländisches Raumplanungsgesetz sinngemäß Anwendung.
+(6) (Anm.: entfallen mit LGBl. Nr. 79/2013)
+(7) Für das Verfahren findet, soweit in diesem Gesetz nichts anderes bestimmt ist, § 17 Abs. 9 bis 11 Burgenländisches Raumplanungsgesetz sinngemäß Anwendung.
 (8) Soweit keine anderen Mittel herangezogen werden können, sind Entschädigungen oder Einlösungsbeträge aus Mitteln des Landes nach Maßgabe des jeweiligen Voranschlages zu leisten.
 (9) Eine gütliche Einigung kann von der oder dem Berechtigten oder von der Eigentümerin oder dem Eigentümer des Grundstückes spätestens innerhalb von sechs Monaten nach dem Inkrafttreten der Verordnung oder nach Eintritt der Rechtskraft des Bescheides bei der Landesregierung begehrt werden. Kommt eine solche innerhalb von sechs Monaten nicht zustande, ist die Einlösung des Grundstückes oder der Anlage bei Vorliegen der Voraussetzungen innerhalb weiterer sechs Monate vorzunehmen.
 (10) Als Vereinbarung im Sinne des Abs. 1 gelten neben Vereinbarungen gemäß § 4 Abs. 3 auch Vereinbarungen über Förderungen gemäß den Richtlinien des Landschaftspflegefonds (§ 75) oder sonstiger Natur- und Umweltschutzprogramme des Bundes, des Landes oder der Europäischen Union.
@@ -783,11 +783,11 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (4) Ergibt sich nach Rechtskraft einer Bewilligung, daß die jeweils wahrzunehmenden Schutzziele oder das öffentliche Interesse im Sinne des § 6 Abs. 5 oder die Voraussetzungen, die der Behörde als Grundlage für eine Ausnahmebewilligung gedient haben, durch die im Bewilligungsbescheid vorgeschriebenen Auflagen nicht hinreichend geschützt sind, kann die Behörde andere oder zusätzliche Auflagen unter Berücksichtigung der für die Bewilligung maßgeblichen Interessen vorschreiben.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40008471","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
+<!-- {"label":"§ 52","id":"LBG40015729","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 52**
-**Parteien**
-In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutz der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG)). Die Gemeinde kann zum Schutz der angeführten öffentlichen Interessen gegen Bescheide der Landesregierung Beschwerde beim Verfassungs- und Verwaltungsgerichtshof erheben. Dies gilt auch für solche Verfahren in Landschaftsschutzgebieten (§ 23).
+**Verfahrensstellung der Gemeinden**
+In Bewilligungsverfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutz der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 AVG). In diesen Fällen kann die Gemeinde zum Schutz der angeführten öffentlichen Interessen gegen Bescheide Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof erheben. Dieselben Rechte gelten für die Gemeinde auch in Verfahren über bewilligungspflichtige Vorhaben nach den Landschaftsschutzgebietsverordnungen (§ 23).
 
 ## § 53
 <!-- {"label":"§ 53","id":"LBG40004574","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
@@ -802,12 +802,12 @@ In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vor
 (2) Die in Abs. 1 genannten Fristen können aus triftigen Gründen verlängert werden, wenn darum vor Ablauf der Frist angesucht wird und dies mit den Interessen des Schutzes und der Pflege der Natur vereinbar ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"LBG40004575","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 54","id":"LBG40015730","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 54**
 **Arbeitseinstellung**
 (1) Werden Handlungen oder Maßnahmen, die nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung oder eines Bescheides verboten oder bewilligungspflichtig sind, entgegen dem Verbot, ohne Bewilligung oder abweichend von der Bewilligung ausgeführt, so hat die Behörde die Einstellung gegenüber den nach § 55 zur allfälligen Wiederherstellung Verpflichteten zu verfügen.
-(2) Stellen Naturschutzorgane (§ 61) an Ort und Stelle fest, daß die Voraussetzungen des Abs. 1 gegeben sind, haben sie nach unverzüglicher Verständigung und über Anordnung der Behörde ohne weiteres Verfahren die Weiterführung der Arbeiten zu untersagen (vorläufige Arbeitseinstellung). Diese Anordnung tritt außer Kraft, wenn die Behörde nicht binnen einer Woche die Einstellung nach Abs. 1 verfügt. Einer Berufung kommt keine aufschiebende Wirkung zu.
+(2) Stellen Naturschutzorgane (§ 61) an Ort und Stelle fest, daß die Voraussetzungen des Abs. 1 gegeben sind, haben sie nach unverzüglicher Verständigung und über Anordnung der Behörde ohne weiteres Verfahren die Weiterführung der Arbeiten zu untersagen (vorläufige Arbeitseinstellung). Diese Anordnung tritt außer Kraft, wenn die Behörde nicht binnen einer Woche die Einstellung nach Abs. 1 verfügt. Einer Beschwerde an das Landesverwaltungsgericht kommt keine aufschiebende Wirkung zu.
 
 ## § 55
 <!-- {"label":"§ 55","id":"LBG40008472","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
@@ -1084,15 +1084,15 @@ Voraussetzungen erfüllt sind, bzw. zu kontrollieren, ob sie erfüllt sind, und 
 Die Aufgaben nach § 2 Abs. 2, die Ausübung der Parteistellung (§ 52) und die Bestellung zur Naturschutzbeauftragten oder zum Naturschutzbeauftragten (§ 60) sowie die Aufgaben nach den §§ 55 Abs. 4 und 81 Abs. 11 sind von den Gemeinden im eigenen Wirkungsbereich zu besorgen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40008474","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->
+<!-- {"label":"§ 78","id":"LBG40015731","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 78**
 **Strafbestimmungen**
 (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 3.600 Euro, im Falle wiederholter und schwerwiegender Übertretungen mit einer Geldstrafe bis zu 7.300 Euro, zu bestrafen, wer
-- a) den Bestimmungen oder den auf Grund dieser Bestimmungen erlassenen Bescheiden der §§ 5, 7 Abs. 2, 9, 11, 12 Abs. 1, 13 Abs. 1 und 2, 14 Abs. 1 und 2, 15a Abs. 1 , 4 und 5, 16 Abs. 1, 2, 5 und 6, 17 Abs. 1 und 2, 20 Abs. 1 und 5, 22d Abs. 4, 25 Abs. 5, 26 Abs. 3, 28 Abs. 1, 31 Abs. 1, 2 und 4, 32 Abs. 3, 36, 40 Abs. 1 und 3, 41, 42 Abs. 1, 43, 46 Abs. 1, 47 Abs. 3, 4 und 5, 51 Abs. 4, 54 Abs. 1, 55 Abs. 1, 71 Abs. 1 und 3, 74 oder
-- b) den auf Grund der §§ 14 Abs. 3, 15a Abs. 2 und 3, 16 Abs. 3 und 4, 16a Abs. 3, 21, 21a, 22a Abs. 4 lit. a, 22b Abs. 1, 22c Abs. 1, 23 Abs. 1 und 2, 24 Abs. 1, 38, 39 und 42 Abs. 3 erlassenen Verordnungen oder den auf Grund dieser Verordnungen erlassenen Bescheiden oder
-- c) den auf Grund der §§ 15a Abs. 4 und 16 Abs. 7 erlassenen Bescheiden zuwiderhandelt oder wer
-- d) den auf Grund der gemäß § 81 Abs. 2 und 8 als Landesgesetz weiter geltenden Verordnungen und den auf Grund dieser Verordnungen erlassenen Bescheiden zuwider handelt.
+- a) den Bestimmungen oder den auf Grund dieser Bestimmungen erlassenen Bescheiden und Entscheidungen der §§ 5, 7 Abs. 2, 9, 11, 12 Abs. 1, 13 Abs. 1 und 2, 14 Abs. 1 und 2, 15a Abs. 1 , 4 und 5, 16 Abs. 1, 2, 5 und 6, 17 Abs. 1 und 2, 20 Abs. 1 und 5, 22d Abs. 4, 25 Abs. 5, 26 Abs. 3, 28 Abs. 1, 31 Abs. 1, 2 und 4, 32 Abs. 3, 36, 40 Abs. 1 und 3, 41, 42 Abs. 1, 43, 46 Abs. 1, 47 Abs. 3, 4 und 5, 51 Abs. 4, 54 Abs. 1, 55 Abs. 1, 71 Abs. 1 und 3, 74 oder
+- b) den auf Grund der §§ 14 Abs. 3, 15a Abs. 2 und 3, 16 Abs. 3 und 4, 16a Abs. 3, 21, 21a, 22a Abs. 4 lit. a, 22b Abs. 1, 22c Abs. 1, 23 Abs. 1 und 2, 24 Abs. 1, 38, 39 und 42 Abs. 3 erlassenen Verordnungen oder den auf Grund dieser Verordnungen erlassenen Bescheiden und Entscheidungen oder
+- c) den auf Grund der §§ 15a Abs. 4 und 16 Abs. 7 erlassenen Bescheiden und Entscheidungen zuwiderhandelt oder wer
+- d) den auf Grund der gemäß § 81 Abs. 2 und 8 als Landesgesetz weiter geltenden Verordnungen und den auf Grund dieser Verordnungen erlassenen Bescheiden und Entscheidungen zuwider handelt.
 (2) Der Versuch ist strafbar.
 (3) Eine Übertretung des § 71 Abs. 3 liegt nicht vor, wenn sich eine zur Auskunft Verpflichtete oder ein zur Auskunft Verpflichteter der Auskunft entschlägt, um sich nicht selbst zu beschuldigen oder Angehörige im Sinne des § 72 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 112/2007, der Gefahr einer Verfolgung auszusetzen.
 (4) Bildet die unzulässige Herstellung einer Anlage oder die unzulässige Durchführung bzw. Unterlassung einer sonstigen Maßnahme den Gegenstand einer Verwaltungsübertretung, so endet das strafbare Verhalten erst mit der Beseitigung der Anlage oder der Behebung bzw. der Durchführung der Maßnahme oder mit der Rechtskraft der nachträglich erteilten Bewilligung.
@@ -1114,19 +1114,20 @@ Werden durch die Einleitung eines Verfahrens nach landesrechtlichen Vorschriften
 Soweit in diesem Gesetz auf landesgesetzliche Vorschriften, die Rote Liste, Richtlinien und Anhänge von Richtlinien verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG40008475","since":"2008-04-16","amended_by":"LGBl. Nr. 35/2008"} -->
+<!-- {"label":"§ 80","id":"LBG40015732","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 80**
-**Inkrafttreten**
+**Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt am 1. des der Verlautbarung folgenden Monats in Kraft.
 (2) Mit dem Inkraftreten dieses Gesetzes treten außer Kraft:
 - a) Das Gesetz vom 27. Juni 1961 über den Schutz und die Pflege der Natur (Naturschutzgesetz), LGBl. Nr. 23/1961 in der Fassung der Novellen LGBl. Nr. 3/1970 und LGBl. Nr. 9/1974;
 - b) das Naturhöhlengesetz, BGBl. Nr. 169/1928, soweit es als Landesgesetz in Geltung steht.
 (3) Verordnungen auf Grund dieses Gesetzes können bereits ab dem der Kundmachung dieses Gesetzes folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 (4) Die Neufassung des § 16 Abs. 1 bis 4, die Änderung des § 3 lit. b, c und d, des § 11 Abs. 3 lit. b, des § 15a Abs. 3, des § 22e Abs. 5, des § 31 Abs. 4, des § 50 Abs. 5, der §§ 52 und 55 Abs. 1, § 56 Abs. 2, des § 60 Abs. 1, des § 78 Abs. 1 lit. a und b, des § 78 Abs. 3 und des § 82 Z 1 und 2 sowie die Anfügung des § 82 Z 3 durch die Novelle LGBl. Nr. 35/2008 treten mit dem der Verlautbarung folgenden Monatsersten in Kraft.
+(5) § 48 Abs. 7, §§ 52, 54 Abs. 2, § 78 Abs. 1, die Überschrift des § 80 und § 81 Abs. 17 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 48 Abs. 6.
 
 ## § 81
-<!-- {"label":"§ 81","id":"LBG40004593","since":"2004-10-09","amended_by":"LGBl. Nr. 58/2004"} -->
+<!-- {"label":"§ 81","id":"LBG40015733","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 81**
 **Übergangsbestimmungen**
@@ -1147,6 +1148,7 @@ Voraussetzung dafür ist eine grundsätzliche Absichtserklärung der Gemeinde un
 (14) Durch die Übernahme von bereits vor dem Inkrafttreten dieses Gesetzes rechtswirksam festgelegten Naturschutzgebieten, geschützten Landschaftsteilen oder Naturdenkmalen sowie der damit verbundenen Maßnahmen oder vorgeschriebenen Vorkehrungen in den Geltungsbereich dieses Gesetzes leben Entschädigungsanprüche im Sinne des § 48 nicht auf. Dies gilt auch für die Erklärung von Naturschutzgebieten (§ 21) und geschützten Landschaftsteilen (§ 24) nach den Bestimmungen dieses Gesetzes, wenn diese nach dem Naturschutzgesetz 1961 bereits als Naturschutzgebiete oder geschützte Landschaftsteile ausgewiesen wurden oder wenn diese innerhalb solcher Gebiete ausgewiesen werden und die Verordnungen nach dem Naturschutzgesetz 1961 in der geltenden Fassung außer Wirksamkeit gesetzt werden.
 (15) Auf Vorhaben, mit deren tatsächlicher Inangriffnahme noch vor Inkrafttreten dieses Gesetzes begonnen worden ist und für die eine Bewilligung nach den Bestimmungen des Naturschutzgesetzes 1961 oder der auf Grund des Gesetzes erlassenen Verordnungen nicht zu erwirken gewesen ist, finden die Bestimmungen des § 5 keine Anwendung. Zur tatsächlichen Inangriffnahme eines Vorhabens zählt jede auf die Errichtung gerichtete bautechnische Maßnahme, nicht jedoch eine Vorbereitungshandlung. Den Nachweis, daß mit der tatsächlichen Inangriffnahme noch vor Inkrafttreten dieses Gesetzes begonnen worden ist, hat der Verfügungsberechtigte zu erbringen. Dieses Gesetz ist auf Vorhaben nicht anzuwenden, für die vor dem 1. Juli 2001 ein nach den Verwaltungsvorschriften erforderliches Genehmigungsverfahren betreffend Erweiterung von Anlagen zur Gewinnung von Steinen, Lehm, Sand, Kies, Schotter und Torf eingeleitet wurde.
 (16) Die §§ 22 c Abs. 2, 22 d und 22 e finden bereits vor Erklärung zum Europaschutzgebiet (§ 22b) ab dem Zeitpunkt der Mitteilung des Vorschlages durch die Ständige Vertretung Österreichs bei der Europäischen Kommission an die Kommission auf sämtliche Gebiete Anwendung, die von der Landesregierung als Beitrag zum kohärenten europäischen ökologischen Netz („Natura 2000“) an die Europäische Kommission als SCI (Sites of Community Importance) oder als SPA (Special Protection Areas) vorgeschlagen worden sind (Art. 4 Abs. 1 der Richtlinie 92/43/EWG). Wird ein vorgeschlagenes Gebiet von der Europäischen Kommission in die Liste der Gebiete von gemeinschaftlicher Bedeutung (Art. 4 Abs. 2 der Richtlinie 92/43/EWG) nicht aufgenommen, finden die Bestimmungen dieses Absatzes ab dem Zeitpunkt der Veröffentlichung der Liste keine Anwendung.
+(17) Am 31. Dezember 2013 bei einem ordentlichen Gericht anhängige Entschädigungsverfahren nach § 48 sind nach den Vorschriften vor LGBl. Nr. 79/2013 zu beenden.
 
 ## § 82
 <!-- {"label":"§ 82","id":"LBG40008476","since":"2008-05-01","amended_by":"LGBl. Nr. 35/2008"} -->

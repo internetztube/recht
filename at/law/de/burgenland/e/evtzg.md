@@ -20,7 +20,7 @@ language_status: "official"
 Dieses Gesetz regelt die Maßnahmen, die für die Anwendung der Verordnung (EG) Nr. 1082/2006 über den Europäischen Verbund für territoriale Zusammenarbeit (EVTZ), ABl. Nr. L 210 vom 31.07.2006 S. 19 (im Folgenden: EVTZ-Verordnung), erforderlich sind und in die Gesetzgebungskompetenz des Landes fallen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40011945","since":"2011-04-08"} -->
+<!-- {"label":"§ 2","id":"LBG40015559","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 2**
 **Genehmigung und Untersagung der Teilnahme an einem EVTZ**
@@ -28,11 +28,11 @@ Dieses Gesetz regelt die Maßnahmen, die für die Anwendung der Verordnung (EG) 
 - 1. des Landes Burgenland,
 - 2. einer burgenländischen Gemeinde oder eines burgenländischen Gemeindeverbandes oder
 - 3. sonstiger Einrichtungen nach Art. 3 Abs. 1 lit. d der EVTZ-Verordnung, deren Regelung gemäß Art. 14b Abs. 2 Z 2 B-VG in die Gesetzgebungskompetenz des Landes fällt.
-(2) Gegen Bescheide gemäß Abs. 1 kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
+(2) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (3) Die Genehmigung der Teilnahme gemäß Abs. 1 kann durch die Landesregierung unter der Auflage des Ausschlusses oder einer Beschränkung der Haftung gemäß Art. 12 Abs. 2 der EVTZ-Verordnung erteilt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40011946","since":"2011-04-08"} -->
+<!-- {"label":"§ 3","id":"LBG40015560","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 3**
 **Registrierung**
@@ -44,22 +44,21 @@ Dieses Gesetz regelt die Maßnahmen, die für die Anwendung der Verordnung (EG) 
 anzuschließen.
 (2) Auf Grund der Anzeige nach Abs. 1 registriert die Landesregierung gemäß Art. 5 der EVTZ-Verordnung die Satzung eines EVTZ mit Sitz im Burgenland. Zu diesem Zweck richtet sie beim Amt der Burgenländischen Landesregierung ein öffentliches EVTZ-Register ein, welches neben der Satzung auch Angaben über die Bezeichnung des EVTZ, seiner Ziele, seiner Mitglieder und seines Sitzes beinhaltet. In dieses Register kann jedenfalls während der Amtsstunden des Amtes der Burgenländischen Landesregierung von jeder Person Einsicht genommen werden und es ist auf der Internetseite des Landes Burgenland zu veröffentlichen. Auf Verlangen stellt die Landesregierung eine Bestätigung über die Registrierung aus. Über eine Nichtregistrierung ist mit Bescheid abzusprechen.
 (3) Der Bundeskanzler ist von einer erfolgten Registrierung unverzüglich zu unterrichten.
-(4) Gegen Bescheide gemäß Abs. 2 kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
+(4) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (5) Für Änderungen der Satzung eines EVTZ mit Sitz im Burgenland gelten die Bestimmungen der Abs. 1 bis 4 sinngemäß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40011947","since":"2011-04-08"} -->
+<!-- {"label":"§ 4","id":"LBG40015561","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 4**
 **Verpflichtung zum Austritt, Untersagung der Tätigkeit, Auflösung eines EVTZ**
-(1) Die Landesregierung ist zuständige Behörde nach Art. 13 und 14 der EVTZ-Verordnung und entscheidet mittels Bescheid über
+Die Landesregierung ist zuständige Behörde nach Art. 13 und 14 der EVTZ-Verordnung und entscheidet mittels Bescheid über
 - 1. die Verpflichtung eines Mitglieds nach § 2 Abs. 1 zum Austritt aus dem EVTZ,
 - 2. die Untersagung der Tätigkeit eines EVTZ mit Sitz im Burgenland und
 - 3. die Auflösung eines EVTZ mit Sitz im Burgenland.
-(2) Gegen Bescheide nach Abs. 1 kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40011948","since":"2011-04-08"} -->
+<!-- {"label":"§ 5","id":"LBG40015562","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 5**
 **Kontrolle der Verwaltung öffentlicher Mittel**
@@ -75,11 +74,11 @@ anzuschließen.
 (5) Die Landesregierung kann sich über alle Angelegenheiten des EVTZ unterrichten und Kontrollen an Ort und Stelle vornehmen. Die Organe des EVTZ haben der Landesregierung im einzelnen Fall verlangte Auskünfte zu erteilen und Unterlagen zur Verfügung zu stellen.
 (6) Die Landesregierung bestimmt als zuständige Behörde im Sinne des Art. 9 Abs. 2 lit. g der EVTZ-Verordnung externe unabhängige Rechnungsprüferinnen oder Rechnungsprüfer mittels Bescheid. Die Kosten der zu bestellenden externen unabhängigen Rechnungsprüferinnen oder Rechnungsprüfer sind vom EVTZ zu tragen.
 (7) Die Landesregierung trifft die entsprechenden Vorkehrungen nach Art. 6 Abs. 2 der EVTZ-Verordnung und unterrichtet gegebenenfalls nach Art. 6 Abs. 5 der EVTZ-Verordnung die anderen betroffenen Mitgliedstaaten.
-(8) Gegen Bescheide nach Abs. 6 kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40011949","since":"2011-04-08"} -->
+<!-- {"label":"§ 6","id":"LBG40015563","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 6**
 **Inkrafttreten**
-Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 4 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 2 Abs. 2, § 3 Abs. 4, § 4 Abs. 2 sowie § 5 Abs. 8.

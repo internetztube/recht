@@ -42,27 +42,27 @@ Für die Untersuchungen und Kontrollen nach dem LMSVG und nach § 5 Z 2 der Lebe
 Zur Entrichtung der Gebühren ist die oder der über das Tier Verfügungsberechtigte verpflichtet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40008230","since":"2008-01-01"} -->
+<!-- {"label":"§ 4","id":"LBG40015710","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 4**
 **Gebührenerklärung, Entstehung des Gebührenanspruchs, Fälligkeit**
-(1) Das Aufsichtsorgan hat unmittelbar nach Abschluss der Untersuchung oder Kontrolle der oder dem Gebührenpflichtigen einen Leistungsnachweis auszufolgen. Auf Basis dieses Leistungsnachweises gibt die Verrechnungskasse die Höhe der zu entrichtenden Gebühr der oder dem Gebührenpflichtigen in Form einer Monatsaufstellung bekannt. Diese Bekanntgabe gilt als Gebührenerklärung der oder des Gebührenpflichtigen, wenn diese oder dieser nicht innerhalb von zwei Wochen ab der Bekanntgabe bei der Abgabenbehörde erster Instanz die Erlassung eines Gebührenbescheids beantragt.
+(1) Das Aufsichtsorgan hat unmittelbar nach Abschluss der Untersuchung oder Kontrolle der oder dem Gebührenpflichtigen einen Leistungsnachweis auszufolgen. Auf Basis dieses Leistungsnachweises gibt die Verrechnungskasse die Höhe der zu entrichtenden Gebühr der oder dem Gebührenpflichtigen in Form einer Monatsaufstellung bekannt. Diese Bekanntgabe gilt als Gebührenerklärung der oder des Gebührenpflichtigen, wenn diese oder dieser nicht innerhalb von zwei Wochen ab der Bekanntgabe bei der Abgabenbehörde die Erlassung eines Gebührenbescheids beantragt.
 (2) Der Gebührenanspruch entsteht mit Beginn der Untersuchung oder mit Eintreffen des Aufsichtsorgans am Untersuchungsort für den Fall, dass die oder der über das Tier Verfügungsberechtigte die Schlachtung nicht oder erst zu einem anderen Zeitpunkt vornehmen will.
 (3) Die Gebühren werden einen Monat nach Bekanntgabe der zu entrichtenden Gebühr gemäß Abs. 1 fällig, wenn die oder der Gebührenpflichtige keinen Antrag auf Erlassung eines Bescheids stellt. Wird ein solcher Antrag gestellt, werden die Gebühren einen Monat nach Erlassung des Bescheids fällig.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40008231","since":"2008-01-01"} -->
+<!-- {"label":"§ 5","id":"LBG40015711","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 5**
 **Abgabenbehörde**
-Die Abgabenbehörde erster Instanz ist die Bezirksverwaltungsbehörde. Die Abgabenbehörde zweiter Instanz ist die Landesregierung.
+Die Abgabenbehörde ist die Bezirksverwaltungsbehörde.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40008232","since":"2008-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40015712","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 6**
 **Pflichten des Aufsichtsorgans**
-Das Aufsichtsorgan hat der Abgabenbehörde erster Instanz die durchgeführten Untersuchungen und Kontrollen spätestens am 10. des der Untersuchung oder Kontrolle folgenden Monats zu melden. Das Aufsichtsorgan hat die hierfür von der Landesregierung aufgelegten Formblätter zu verwenden.
+Das Aufsichtsorgan hat der Abgabenbehörde die durchgeführten Untersuchungen und Kontrollen spätestens am 10. des der Untersuchung oder Kontrolle folgenden Monats zu melden. Das Aufsichtsorgan hat die hierfür von der Landesregierung aufgelegten Formblätter zu verwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40008233","since":"2008-01-01"} -->
@@ -88,11 +88,11 @@ Die bei der Untersuchung von Proben anfallenden Versand- und Laborkosten von Unt
 (2) Die Ansprüche der Aufsichtsorgane sind von der Landesregierung monatlich abzurechnen und von der Verrechnungskasse an die Aufsichtsorgane zu überweisen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40008235","since":"2008-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40015713","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 9**
 **Strafbestimmungen**
-(1) Wenn die Tat nicht den Tatbestand einer strafbaren Handlung bildet, die in die Zuständigkeit der Gerichte fällt, begeht eine Verwaltungsübertretung, wer
+(1) Wenn die Tat nicht den Tatbestand einer strafbaren Handlung bildet, die in die Zuständigkeit der ordentlichen Gerichte fällt, begeht eine Verwaltungsübertretung, wer
 - 1. Gebühren gemäß § 1 hinterzieht oder verkürzt;
 - 2. als Aufsichtsorgan die ordnungsgemäße Ausfolgung des Leistungsnachweises gemäß § 4 Abs. 1 wiederholt unterlässt;
 - 3. den Meldepflichten gemäß § 6 wiederholt nicht ordnungsgemäß nachkommt.
@@ -101,9 +101,10 @@ Die bei der Untersuchung von Proben anfallenden Versand- und Laborkosten von Unt
 (4) Der Versuch ist strafbar.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40008236","since":"2008-01-01"} -->
+<!-- {"label":"§ 10","id":"LBG40015714","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 10**
 **Schlussbestimmungen**
 (1) Dieses Gesetz tritt mit 1. Jänner 2008 in Kraft. Gleichzeitig tritt das Bgld. Fleischuntersuchungsgebühren-Gesetz, LGBl. Nr. 43/1995, außer Kraft. Gebühren, die vor Inkrafttreten dieses Gesetzes entstanden sind, sind nach der bisherigen Rechtslage vorzuschreiben und einzubringen.
 (2) Die Bgld. Fleischuntersuchungsgebühren-Verordnung, LGBl. Nr. 74/1995, zuletzt geändert durch die Verordnung, LGBl. Nr. 26/2005, bleibt bis zur Erlassung einer Verordnung aufgrund dieses Landesgesetzes als Landesgesetz in Kraft.
+(3) § 4 Abs. 1, §§ 5, 6 und 9 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.

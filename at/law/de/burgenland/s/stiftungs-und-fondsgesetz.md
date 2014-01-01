@@ -57,7 +57,7 @@ Fonds im Sinne dieses Gesetzes sind durch Willenserklärung des Fondsgründers n
 Zur Errichtung einer Stiftung sind die Stiftungserklärung (§ 6) und die behördliche Entscheidung, daß die Stiftungserrichtung zulässig ist (§ 8), erforderlich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12005415","since":"1995-06-27"} -->
+<!-- {"label":"§ 6","id":"LBG40015769","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 6**
 **Stiftungserklärung**
@@ -71,7 +71,7 @@ Zur Errichtung einer Stiftung sind die Stiftungserklärung (§ 6) und die behör
 - 3. ein Vorschlag für die erstmalige Bestellung der Stiftungsorgane (§ 13 Abs. 3);
 - 4. Angaben über eine besondere Art der Anlage des Stiftungsvermögens (§ 14 Abs. 2).
 (3) Die Stiftungserklärung muß schriftlich abgefaßt sein.
-(4) Soll die Stiftung zu Lebzeiten des Stifters errichtet werden, so muß die Stiftungserklärung unwiderruflich gegenüber der Stiftungsbehörde (§ 22) abgegeben werden und mit der gerichtlich oder notariell beglaubigten Unterschrift des Stifters versehen sein. Diese Unterschrift kann auch vor der Behörde geleistet werden.
+(4) Soll die Stiftung zu Lebzeiten des Stifters errichtet werden, so muß die Stiftungserklärung unwiderruflich gegenüber der Stiftungsbehörde (§ 22) abgegeben werden und mit der von einem ordentlichen Gericht oder notariell beglaubigten Unterschrift des Stifters versehen sein. Diese Unterschrift kann auch vor der Behörde geleistet werden.
 (5) Bei Stiftungen von Todes wegen bedarf die Stiftungserklärung der Form einer letztwilligen Anordnung. Das Verlassenschaftsgericht hat von einer solchen letztwilligen Anordnung die Behörde zu verständigen. Dem Land obliegt die Verwaltung der zu errichtenden Stiftung, insbesondere die Sicherstellung und Einbringung des Stammvermögens, bis zur Bestellung des Stiftungskurators oder, wenn ein Stiftungskurator nicht bestellt wird, bis zur Bestellung der Stiftungsorgane.
 
 ## § 7
@@ -234,7 +234,7 @@ des Stiftungsvermögens, den durch die Stiftung begünstigten Personenkreis sowi
 (3) Die bisherigen Stiftungsorgane werden zu Organen des Stiftungsfonds. Der Name hat die ausdrückliche Bezeichnung als Stiftungsfonds zu enthalten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12005429","since":"1995-06-27"} -->
+<!-- {"label":"§ 20","id":"LBG40015770","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 20**
 **Auflösung von Stiftungen**
@@ -246,7 +246,7 @@ ein Fondsvermögen (§ 14 Abs. 2) nicht mehr vorhanden ist oder zur Erfüllung d
 - 2. das Stiftungsvermögen zur dauernden Erfüllung des Stiftungszwecks - auch wenn die Stiftungssatzung geändert würde (§ 18 Abs. 3) - nicht mehr ausreicht, eine begründete Aussicht auf Wiederherstellung eines ausreichenden Stiftungsvermögens nicht besteht und auch die Voraussetzungen für eine Umwandlung der Stiftung in einen Stiftungsfonds (§ 19) nicht vorliegen, oder
 - 3. der Stiftungszweck nicht mehr gemeinnützig oder wohltätig oder seine Erfüllung unmöglich geworden ist und auch eine Änderung der Stiftungssatzung nach § 18 Abs. 3 nicht möglich ist.
 (2) Im Verfahren zur Auflösung einer Stiftung haben der Stifter, die Stiftung sowie jene Personen, denen nach der Stiftungssatzung im Falle der Auflösung der Stiftung deren Vermögen zufällt, Parteistellung.
-(3) Der Auflösungsbescheid ist eine öffentliche Urkunde im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39. Mit dem Eintritt der Rechtskraft dieses Bescheides erlischt die Rechtspersönlichkeit der Stiftung.
+(3) Die Entscheidung über die Auflösung ist eine öffentliche Urkunde im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39. Mit dem Eintritt der Rechtskraft der Entscheidung über die Auflösung erlischt die Rechtspersönlichkeit der Stiftung.
 (4) Die Auflösung der Stiftung ist auf Kosten der Erwerber des Stiftungsvermögens (§ 21 Abs. 3) im Landesamtsblatt für das Burgenland zu verlautbaren. Im Falle der Auflösung gemäß Abs. 1 Z 1 trägt die Kosten der Verlautbarung das Land.
 
 ## § 21
@@ -310,3 +310,10 @@ Mit Inkrafttreten dieses Gesetzes treten außer Kraft:
   - a) das Hofkanzleidekret vom 21. Mai 1841, Politische Gesetzessammlung Band 69, Nr. 60;
   - b) Art. 23 und 24 des Verwaltungs-Entlastungsgesetzes, BGBl. Nr. 277/1925;
 - 2. das Burgenländische Stiftungs-Reorganisationsgesetz, LGBl. Nr. 21/1955.
+
+## § 27
+<!-- {"label":"§ 27","id":"LBG40015771","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+
+**§ 27**
+**Inkrafttreten**
+§ 6 Abs. 4 und § 20 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.

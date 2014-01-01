@@ -336,22 +336,22 @@ Alle Personen, die sich im Einsatzgebiet aufhalten, sind verpflichtet, auf Verla
 (2) Jedermann hat sich im Katastrophengebiet so zu verhalten, daß Einsatzmaßnahmen ungehindert ablaufen können. Der Einsatzbereich samt Zu- und Abfahrtsmöglichkeiten ist auf Weisung des Einsatzleiters von Fahrzeugen und anderen hinderlichen Gegenständen freizumachen und freizuhalten; Inhaber solcher Gegenstände haben deren Entfernung ohne Ersatzanspruch zu dulden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12003023","since":"1986-04-01"} -->
+<!-- {"label":"§ 25","id":"LBG40015884","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 25**
 **Benützung fremden Gutes und Sachleistungen**
 (1) Über Anordnung des Einsatzleiters (§ 19) hat jedermann im notwendigen Umfang den Einsatzkräften das Betreten von Liegenschaften, Gebäuden und Betriebsanlagen, die im Einsatzbereich liegen, zu gestatten und die zur wirksamen Abwehr oder Bekämpfung der Katastrophe erforderlichen Maßnahmen zu dulden.
 (2) Jedermann ist verpflichtet, dem Einsatzleiter im Katastrophenfall die in seinem Besitz befindlichen, benötigten Hilfsmittel, insbesondere Fahrzeuge, Baumaschinen und sonstige Arbeitsgeräte zur Verfügung zu stellen bzw. deren Benützung zu gestatten.
 (3) Über die Inanspruchnahme fremden Gutes und Anforderung und Erbringung von Sachleistungen nach den Absätzen 1 und 2 ist dem Leistungspflichtigen eine Bescheinigung auszustellen, die bei der Abrechnung der Vergütung entsprechend den Bestimmungen des § 29 vorzuweisen ist.
-(4) Anordnungen nach den Absätzen 1 und 2 ergehen mit Bescheid. Ein ordentliches Rechtsmittel ist nicht zulässig. Diese Anordnungen dürfen jedoch nur im notwendigen Umfang und auf die erforderliche Dauer getroffen werden, wobei auf die Zumutbarkeit für den Verpflichteten besonders Bedacht zu nehmen ist.
+(4) Anordnungen nach den Absätzen 1 und 2 ergehen mit Bescheid. Ein ordentliches Rechtsmittel ist nicht zulässig. Einer Beschwerde gegen einen solchen Bescheid kommt keine aufschiebende Wirkung zu.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12003024","since":"1986-04-01"} -->
+<!-- {"label":"§ 26","id":"LBG40015885","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 26**
 **Unterkunftsanforderung**
 (1) Die Landesregierung kann im Falle der Gefahr oder des Eintrittes einer Katastrophe geeignete Liegenschaften samt Einrichtung oder Teile hievon zur vorübergehenden Unterbringung und Versorgung von durch die Katastrophe betroffenen Personen und Mitgliedern des Katastrophenhilfsdienstes in unbedingt notwendigem Umfang anfordern, wenn die Unterbringung und Versorgung nicht in anderer Weise (z.B. in öffentlichen Gebäuden) bewerkstelligt werden kann.
-(2) Gegen einen Bescheid über die Anforderung einer Liegenschaft ist ein ordentliches Rechtsmittel nicht zulässig.
+(2) Einer Beschwerde gegen einen Bescheid über die Anforderung einer Liegenschaft kommt keine aufschiebende Wirkung zu.
 (3) Über die Anforderung ist eine Bescheinigung gemäß § 25 Abs. 3 anzustellen. Die Anforderung ist aufzuheben, sobald die Voraussetzungen nach Abs. 1 nicht mehr vorliegen.
 
 ## § 27
@@ -373,7 +373,7 @@ Alle Personen, die sich im Einsatzgebiet aufhalten, sind verpflichtet, auf Verla
 (3) Ausgenommen von der Inanspruchnahme sind Grundstücke, Gebäude und Sachmittel, die zur Erfüllung militärischer Aufgaben dienen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG12003027","since":"1986-04-01"} -->
+<!-- {"label":"§ 29","id":"LBG40015886","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **IV. Abschnitt**
 **Kosten**
@@ -381,7 +381,7 @@ Alle Personen, die sich im Einsatzgebiet aufhalten, sind verpflichtet, auf Verla
 **Kostentragung durch das Land**
 (1) Leistungsverpflichteten nach den §§ 25 und 26 gebührt eine angemessene Entschädigung (Schadloshaltung). Entgangener Gewinn ist nicht zu ersetzen. Ein solcher Anspruch besteht nicht, insoweit die schädliche Maßnahme ausschließlich oder überwiegend der Abwehr von Schäden vom Verpflichteten selbst oder seinen Angehörigen diente. Entschädigungen nach den §§ 25 und 26 leistet das Land mangels anderer Entschädigungs- bzw. Leistungsverpflichteter.
 (2) Erleidet eine im Katastrophenhilfsdienst tätige oder im Sinne des § 27 zur Hilfeleistung aufgebotene Person bei Durchführung ihrer auf Grund dieses Gesetzes obliegenden Verpflichtung an ihrem Leben oder an ihrer Gesundheit Schaden, hat das Land den Schaden nur insoweit zu ersetzen, als dieser nicht auf Grund anderer gesetzlicher Bestimmungen oder privatrechtlicher Vereinbarungen abgegolten ist.
-(3) Ansprüche nach den Absätzen 1 bis 2 sind bei sonstigem Verlust binnen drei Monaten ab Kenntnis schriftlich beim Land anzumelden. Sofern über die begehrte Entschädigung dem Grunde oder der Höhe nach innerhalb von sechs Monaten ab Anmeldung keine Übereinkunft erzielt wird, können solche Ansprüche im Verfahren außer Streitsachen bei dem Bezirksgericht, in dessen Sprengel die die Forderung begründende Handlung gesetzt wurde, geltend gemacht werden.
+(3) Ansprüche nach Abs. 1 und 2 sind bei sonstigem Verlust binnen drei Monaten ab Kenntnis schriftlich beim Land anzumelden. Sofern über die begehrte Entschädigung dem Grunde oder der Höhe nach innerhalb von sechs Monaten ab Anmeldung keine Übereinkunft erzielt wird, können solche Ansprüche bei jener Bezirksverwaltungsbehörde, in deren Sprengel die die Forderung begründende Handlung gesetzt wurde, geltend gemacht werden. Die Bezirksverwaltungsbehörde hat die Höhe der Entschädigung mit Bescheid nach den Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes - EisbEG, BGBl. Nr. 71/1954, in der Fassung des Gesetzes BGBl. I Nr. 111/2010, festzusetzen.
 (4) Wer mutwillig den Einsatz des Katastrophenhilfsdienstes veranlaßt, hat die Kosten des Einsatzes und den dabei entstandenen Schaden nach Maßgabe zivilrechtlicher Vorschriften zu ersetzen.
 
 ## § 30
@@ -427,11 +427,11 @@ mitzuwirken.
 Alle nach diesem Gesetz zur Rettung Verpflichteten haben diese in jenem Umfang zu leisten als sie ohne Gefährdung der eigenen und der persönlichen Sicherheit der ihnen hiebei unterstellten Personen in der Lage sind.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40014747","since":"2013-11-01","amended_by":"LGBl. Nr. 48/2013"} -->
+<!-- {"label":"§ 35","id":"LBG40015887","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 35**
 **Strafbestimmungen**
-(1) Eine Verwaltungsübertretung begeht, soferne die Tat nicht den Tatbestand einer in die Zuständigkeit des Gerichtes fallenden strafbaren Handlung bildet, wer
+(1) Eine Verwaltungsübertretung begeht, soferne die Tat nicht den Tatbestand einer in die Zuständigkeit des ordentlichen Gerichtes fallenden strafbaren Handlung bildet, wer
 - 1. der Verpflichtung zur Auskunftserteilung und Mitwirkung an der Erstellung des Katastrophenschutzplanes gemäß § 9 Abs. 3 nicht nachkommt;
 - 2. auf Grund dieses Gesetzes im Einsatz ergangenen Anordnungen nicht unverzüglich nachkommt;
 - 2a. als Betreiberin oder Betreiber von Betrieben oder Anlagen ihre oder seine Verpflichtungen gemäß den §§ 11a, 11b, 11c oder 11d nicht erfüllt;
@@ -447,13 +447,14 @@ dieses Gesetzes betrauten Organen die zur Katastrophenbekämpfung erforderlichen
 (3) Bei erschwerenden Umständen kann eine Geldstrafe bis zu 7.300 Euro verhängt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40014748","since":"2013-11-01","amended_by":"LGBl. Nr. 48/2013"} -->
+<!-- {"label":"§ 36","id":"LBG40015888","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 36**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt am 1. April 1986 in Kraft.
 (2) Verordnungen auf Grund dieses Gesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen aber frühestens mit dem im Abs. 1 genannten Zeitpunkt in Kraft gesetzt werden.
 (3) § 9 Abs. 3, die Überschrift zu § 11b, § 11b Abs. 6, §§ 11c, 11d, 33 Abs. 2, § 35 Abs. 1 und § 37 in der Fassung des Gesetzes LGBl. Nr. 48/2013 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(4) § 25 Abs. 4, § 26 Abs. 2, § 29 Abs. 3 und § 35 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG40014749","since":"2013-11-01","amended_by":"LGBl. Nr. 48/2013"} -->

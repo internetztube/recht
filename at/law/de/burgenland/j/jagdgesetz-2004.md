@@ -285,7 +285,7 @@ Die Eigentümerinnen oder Eigentümer jener Grundstücke, welche zu einem nach d
 (2) Die Tätigkeit der Wahlkommission endet im Zeitpunkt des ersten Zusammentrittes der an ihre Stelle tretenden neu bestellten Wahlkommission.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40004752","since":"2005-02-01"} -->
+<!-- {"label":"§ 26","id":"LBG40015441","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 26**
 **Wahlliste**
@@ -293,7 +293,7 @@ Die Eigentümerinnen oder Eigentümer jener Grundstücke, welche zu einem nach d
 (2) Ist das im Bereich einer Gemeinde gelegene Genossenschaftsjagdgebiet in mehrere selbständige Genossenschaftsjagdgebiete zerlegt worden (§ 16 Abs. 3), so ist für jeden dieser Teile von der Bürgermeisterin oder dem Bürgermeister eine gesonderte Wahlliste anzulegen.
 (3) Sind benachbarte Genossenschaftsjagdgebiete oder Teile derselben zu einem gemeinschaftlichen Genossenschaftsgebiet vereinigt worden (§ 16 Abs. 1 und 2), so ist für jeden dieser Teile von der zuständigen Bürgermeisterin oder dem zuständigen Bürgermeister eine gesonderte Wahlliste (Teilwahlliste) anzulegen.
 (4) Die Wahlliste (Teilwahlliste) ist binnen einer Woche nach Ablauf der in Abs. 1 bestimmten Frist durch zwei Wochen während der Amtsstunden im Gemeindeamt der Gemeinde aufzulegen, deren Bürgermeisterin oder Bürgermeister für die Anlegung der Wahlliste (Teilwahlliste) zuständig war. Die Auflegung ist von der Bürgermeisterin oder dem Bürgermeister an der Amtstafel der Gemeinde öffentlich kundzumachen. Innerhalb der Auflagefrist können alle, die entweder in die Liste eingetragen sind oder für sich das Wahlrecht in die Jagdgenossenschaft in Anspruch nehmen, unter Angabe des Namens und der Wohnanschrift gegen die Wahlliste wegen Aufnahme vermeintlich nicht Wahlberechtigter oder wegen Nichtaufnahme vermeintlich Wahlberechtigter Einspruch erheben.
-(5) Über die Einsprüche entscheidet die Bezirksverwaltungsbehörde, in den Städten mit eigenem Statut die Landesregierung. Gegen diese Entscheidungen ist ein weiterer Einspruch nicht zulässig.
+(5) Über die Einsprüche entscheidet die Bezirksverwaltungsbehörde, in den Städten mit eigenem Statut die Landesregierung.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40004753","since":"2005-02-01"} -->
@@ -323,13 +323,12 @@ Die Eigentümerinnen oder Eigentümer jener Grundstücke, welche zu einem nach d
 (5) Das Wahlergebnis ist vom Vorsitz der Wahlkommission zu verlautbaren.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40004755","since":"2005-02-01"} -->
+<!-- {"label":"§ 29","id":"LBG40015442","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 29**
 **Wahlanfechtung**
 (1) Das Wahlergebnis kann von den zustellbevollmächtigten Vertreterinnen oder Vertretern jedes Wahlvorschlages sowie von jedem wahlberechtigten Mitglied der Jagdgenossenschaft sowohl wegen behaupteter Unrichtigkeit der Ermittlung, als auch wegen angeblich gesetzwidriger Vorgänge im Wahlverfahren, die auf das Ergebnis von Einfluss waren, angefochten werden.
 (2) Die Beschwerden sind innerhalb von zwei Wochen nach Verlautbarung des Wahlergebnisses bei der Bürgermeisterin oder dem Bürgermeister schriftlich einzubringen. Über die Beschwerde entscheidet die Bezirksverwaltungsbehörde, in den Städten mit eigenem Statut die Landesregierung.
-(3) Gegen die Entscheidung der Bezirksverwaltungsbehörde ist innerhalb von zwei Wochen die Berufung an die Landesregierung zulässig. Die Berufung ist bei der Bezirksverwaltungsbehörde einzubringen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"LBG40004756","since":"2005-02-01"} -->
@@ -339,21 +338,21 @@ Die Eigentümerinnen oder Eigentümer jener Grundstücke, welche zu einem nach d
 Die näheren Bestimmungen über die Vorbereitung und Durchführung der Wahl und das Wahlverfahren, insbesondere über die Bildung der Wahlkommissionen, die Anlage der Wahlliste, das Einspruchsverfahren gegen die Wahlliste, die Ausschreibung der Wahl, die Wahlvorschläge, das Abstimmungsverfahren, das Ermittlungsverfahren und die Anfechtung der Wahl werden durch die von der Landesregierung im Verordnungswege zu erlassende Wahlordnung für den Jagdausschuss getroffen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40008481","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
+<!-- {"label":"§ 31","id":"LBG40015443","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 31**
 **Geschäftsführung des Jagdausschusses**
 (1) Wurde ein Jagdausschuss rechtsgültig gewählt, so ist die erste Sitzung von der Bürgermeisterin oder dem Bürgermeister, bei gemeinschaftlichen Genossenschaftsjagdgebieten von der Bürgermeisterin oder dem Bürgermeister des größten Genossenschaftsjagdgebietes, binnen acht Tagen nach Ablauf der Anfechtungsfrist oder nach Einlangen der endgültigen Entscheidung einzuberufen. Diese Sitzung ist spätestens innerhalb von weiteren acht Tagen abzuhalten. Bei der ersten Sitzung sind jedenfalls die Obfrau oder der Obmann und deren oder dessen Stellvertretung zu wählen. Weiters ist für Kassenführung und Schriftführung jeweils eine Person zu bestellen, die nicht dem Jagdausschuss angehören muss. Die näheren Bestimmungen über die Wahl der Obfrau oder des Obmannes und deren oder dessen Stellvertretung werden durch Verordnung der Landesregierung getroffen.
-(2) Die Wahl der Obfrau oder des Obmannes und deren oder dessen Stellvertretung kann von den Mitgliedern des Jagdausschusses wegen behaupteter Unrichtigkeit der Ermittlung als auch wegen angeblich gesetzwidriger Vorgänge im Wahlverfahren, die auf das Ergebnis von Einfluss waren, angefochten werden. § 29 Abs. 2 und 3 gelten sinngemäß. Eine etwaige Anfechtung der Wahl hat keine aufschiebende Wirkung und steht daher auch dem Antritt des Amtes nicht entgegen.
+(2) Die Wahl der Obfrau oder des Obmannes und deren oder dessen Stellvertretung kann von den Mitgliedern des Jagdausschusses wegen behaupteter Unrichtigkeit der Ermittlung als auch wegen angeblich gesetzwidriger Vorgänge im Wahlverfahren, die auf das Ergebnis von Einfluss waren, angefochten werden. § 29 Abs. 2 gelten sinngemäß. Eine etwaige Anfechtung der Wahl hat keine aufschiebende Wirkung und steht daher auch dem Antritt des Amtes nicht entgegen.
 (3) Die Obfrau oder der Obmann und deren oder dessen Stellvertretung können vom Jagdausschuss abgewählt werden. Ein solcher Beschluss bedarf der Zustimmung von mindestens zwei Dritteln sämtlicher Mitglieder des Jagdausschusses.
 (4) Die Obfrau oder der Obmann des Jagdausschusses hat die Jagdgenossenschaft nach außen zu vertreten, die Geschäfte des Jagdausschusses zu besorgen und dessen Beschlüsse durchzuführen. Urkunden, durch welche Verbindlichkeiten gegen dritte Personen begründet werden sollen, sind von der Obfrau oder vom Obmann und einem Ausschussmitglied, das möglichst einer anderen wahlwerbenden Gruppe anzugehören hat, zu unterfertigen. Die Obfrau oder der Obmann wird im Falle der Verhinderung durch die Obfraustellvertreterin oder den Obmannstellvertreter vertreten. Ist auch die Obfraustellvertreterin oder der Obmannstellvertreter verhindert, hat das an Jahren älteste Mitglied des Jagdausschusses deren oder dessen Vertretung zu übernehmen.
 (5) Zur Gültigkeit eines Beschlusses des Jagdausschusses ist es erforderlich, dass die Mitglieder des Jagdausschusses von der Obfrau oder dem Obmann unter Bekanntgabe der Verhandlungsgegenstände spätestens am dritten Tag vor der Sitzung gegen Nachweis schriftlich eingeladen wurden und außer dem Vorsitz mindestens die Hälfte der Mitglieder des Ausschusses an der Beschlussfassung teilnahm. Die Einladung ist an der Amtstafel der Gemeinde kundzumachen. Den Vorsitz bei den Sitzungen führt die Obfrau oder der Obmann, bei der ersten Sitzung bis zu deren oder dessen Wahl die Bürgermeisterin oder der Bürgermeister (Abs. 1).
 (6) Die Obfrau oder der Obmann hat den Jagdausschuss innerhalb von acht Tagen einzuberufen, wenn es mindestens ein Drittel der Ausschussmitglieder unter Bekanntgabe mindestens eines Verhandlungsgegenstandes verlangt. Diese Sitzung ist spätestens innerhalb von weiteren acht Tagen abzuhalten.
 (7) Die Mitglieder des Jagdausschusses haben an den Sitzungen teilzunehmen. Ist ein gewähltes Mitglied an der Teilnahme verhindert, so hat es dies der Obfrau oder dem Obmann mitzuteilen und kann eine Ersatzperson seiner wahlwerbenden Gruppe unter Hinweis auf die Tagesordnung mit der Vertretung betrauen.
-(8) Ein Mitglied des Jagdausschusses ist von der Beratung und Beschlussfassung ausgeschlossen, wenn es durch die Beschlussfassung von einer Verpflichtung befreit oder wenn ihm ein Vorteil zugewendet werden soll oder wenn die Beschlussfassung die Vornahme eines Rechtsgeschäftes oder die Einleitung oder Erledigung eines Rechtsstreites zwischen ihm und der Jagdgenossenschaft betrifft. Das gleiche gilt, wenn sich die Beschlussfassung des Jagdausschusses hinsichtlich dieser Angelegenheiten auf die Ehegattin oder den Ehegatten eines Jagdausschussmitgliedes oder auf Verwandte oder Verschwägerte bis einschließlich des zweiten Grades bezieht.
+(8) Ein Mitglied des Jagdausschusses ist von der Beratung und Beschlussfassung ausgeschlossen, wenn es durch die Beschlussfassung von einer Verpflichtung befreit oder wenn ihm ein Vorteil zugewendet werden soll oder wenn die Beschlussfassung die Vornahme eines Rechtsgeschäftes oder die Einleitung oder Erledigung eines Rechtsstreites zwischen ihm und der Jagdgenossenschaft betrifft. Das gleiche gilt, wenn sich die Beschlussfassung des Jagdausschusses hinsichtlich dieser Angelegenheiten auf die Ehegattin oder den Ehegatten oder auf die eingetragene Partnerin oder den eingetragenen Partner eines Jagdausschussmitgliedes oder auf Verwandte oder Verschwägerte bis einschließlich des zweiten Grades bezieht.
 (9) Den Mitgliedern der Jagdgenossenschaft ist die Teilnahme an den Sitzungen des Jagdausschusses gestattet. Bei der Verpachtung der Genossenschaftsjagd ist über Verlangen eines Mitgliedes des Jagdausschusses geheim abzustimmen.
 (10) Die Beschlüsse des Jagdausschusses, ausgenommen die Beschlüsse nach Abs. 3 und §§ 42 Abs. 2 und 52 Abs. 6, werden mit Stimmenmehrheit gefasst. Bei Stimmengleichheit gibt die Stimme der Obfrau oder des Obmannes den Ausschlag. Über die Beratung und Abstimmung des Jagdausschusses ist eine Niederschrift aufzunehmen, die auch den Ort und das Datum der Sitzung sowie die Namen der Sitzungsteilnehmerinnen und -teilnehmer und die Verhandlungsgegenstände zu enthalten hat. Sie ist vom Vorsitz, der Schriftführerin oder dem Schriftführer und zwei weiteren Jagdausschussmitgliedern, die an der Sitzung teilgenommen haben und die möglichst verschiedenen wahlwerbenden Gruppen anzugehören haben, zu unterfertigen und durch sechs Jahre nach Ablauf der Jagdperiode aufzubewahren. Die Beschlüsse sind unverzüglich an der Amtstafel der Gemeinde zwei Wochen hindurch kundzumachen.
-(11) Die Bezirksverwaltungsbehörde hat Beschlüsse des Jagdausschusses, die gegen Gesetze verstoßen, aufzuheben. Gegen Bescheide der Bezirkshauptmannschaften ist eine Berufung zulässig. Die Aufhebung eines Beschlusses des Jagdausschusses ist nicht mehr zulässig, wenn seit der Beschlussfassung mehr als drei Jahre verstrichen sind. Die Bezirksverwaltungsbehörde kann ferner Maßnahmen, zu deren Durchführung die Obfrau oder der Obmann oder der Jagdausschuss berufen sind, auf Kosten der Jagdgenossenschaft selbst durchführen, wenn diese Maßnahmen trotz Aufforderung binnen einer angemessenen Frist vom Jagdausschuss nicht durchgeführt wurden und der Jagdgenossenschaft ansonsten Nachteile erwachsen würden. Hiebei kann von der Bezirksverwaltungsbehörde auch eine geeignete Verwalterin oder ein geeigneter Verwalter bestellt werden.
+(11) Die Bezirksverwaltungsbehörde hat Beschlüsse des Jagdausschusses, die gegen Gesetze verstoßen, aufzuheben. Die Aufhebung eines Beschlusses des Jagdausschusses ist nicht mehr zulässig, wenn seit der Beschlussfassung mehr als drei Jahre verstrichen sind. Die Bezirksverwaltungsbehörde kann ferner Maßnahmen, zu deren Durchführung die Obfrau oder der Obmann oder der Jagdausschuss berufen sind, auf Kosten der Jagdgenossenschaft selbst durchführen, wenn diese Maßnahmen trotz Aufforderung binnen einer angemessenen Frist vom Jagdausschuss nicht durchgeführt wurden und der Jagdgenossenschaft ansonsten Nachteile erwachsen würden. Hiebei kann von der Bezirksverwaltungsbehörde auch eine geeignete Verwalterin oder ein geeigneter Verwalter bestellt werden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG40004758","since":"2005-02-01"} -->
@@ -433,14 +432,14 @@ Zur Pachtung einer Genossenschaftsjagd sind nur zugelassen:
 (12) Juristische Personen sind zur Pachtung eines Genossenschaftsjagdgebietes zuzulassen, wenn sie eine Person mit der Jagdleitung betrauen, die die Voraussetzungen nach § 35 Abs. 1 und 2 erfüllt und die in allen Belangen der ordentlichen Jagdbetriebsführung vertretungsbefugt ist. Abs. 11 ist sinngemäß anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40004763","since":"2005-02-01"} -->
+<!-- {"label":"§ 37","id":"LBG40015444","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **2. Abschnitt**
 **Öffentliche Versteigerung**
 **§ 37**
 **Versteigerungsbedingungen**
 (1) Im Wege der öffentlichen Versteigerung ist die Genossenschaftsjagd an diejenige Person zu verpachten, die das höchste Anbot stellt, wobei jedoch Anbote solcher Bieterinnen und Bieter, die nach den Bestimmungen der §§ 34, 35 und 36 zur Pachtung nicht zugelassen sind, außer Betracht zu bleiben haben.
-(2) Zu diesem Zwecke hat der Jagdausschuss im vorletzten Halbjahr der laufenden Jagdperiode die Pachtbedingungen auf Grund des von der Landesregierung vorgeschriebenen Musters zu entwerfen. In diesen Bedingungen ist zu bestimmen, dass der bei der Versteigerung erzielte Pachtbetrag sich entsprechend dem Flächenausmaß erhöht oder vermindert, wenn infolge der endgültigen Entscheidung über etwa noch anhängige Berufungen oder im Sinne sonstiger Bestimmungen dieses Gesetzes oder infolge Änderung der Gemeindegrenzen ein Zuwachs oder Abfall an dem Jagdgebiete eintritt; ferner ist ausdrücklich auf die im § 38 angeführten Verbote hinzuweisen.
+(2) Zu diesem Zwecke hat der Jagdausschuss im vorletzten Halbjahr der laufenden Jagdperiode die Pachtbedingungen auf Grund des von der Landesregierung vorgeschriebenen Musters zu entwerfen. In diesen Bedingungen ist zu bestimmen, dass der bei der Versteigerung erzielte Pachtbetrag sich entsprechend dem Flächenausmaß erhöht oder vermindert, wenn infolge der endgültigen Entscheidung über etwa noch anhängige Beschwerden oder im Sinne sonstiger Bestimmungen dieses Gesetzes oder infolge Änderung der Gemeindegrenzen ein Zuwachs oder Abfall an dem Jagdgebiete eintritt; ferner ist ausdrücklich auf die im § 38 angeführten Verbote hinzuweisen.
 (3) Der Entwurf der Versteigerungsbedingungen ist der Bezirksverwaltungsbehörde vorzulegen, die ihn vom Standpunkt der Zweckmäßigkeit und gesetzlichen Zulässigkeit zu prüfen, nötigenfalls zu berichtigen und zu ergänzen und der Obfrau oder dem Obmann des Jagdausschusses zur weiteren Veranlassung zurückzustellen hat.
 
 ## § 38
@@ -479,7 +478,7 @@ sind verboten und rechtsunwirksam.
 (11) Die Landesregierung hat durch Verordnung Muster für die Versteigerungsbedingungen, für die Kundmachung der Versteigerung, für die Versteigerungsniederschrift und die näheren Bestimmungen des Verfahrens festzusetzen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40008483","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
+<!-- {"label":"§ 41","id":"LBG40015445","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 41**
 **Anzeige der erfolgten Versteigerung**
@@ -489,7 +488,7 @@ die Nachweise der Kundmachungen gemäß § 39 und
 die Versteigerungsniederschrift.
 (2) Die Bezirksverwaltungsbehörde hat binnen acht Wochen ab Einlangen der Anzeige (Abs. 1) den erfolgten Zuschlag außer Kraft zu setzen und eine neuerliche Versteigerung anzuordnen, wenn bei der Versteigerung die Bestimmungen dieses Gesetzes oder einer aufgrund der Bestimmungen dieses Gesetzes erlassenen Verordnung nicht eingehalten wurden.
 (3) Setzt die Bezirksverwaltungsbehörde den Zuschlag deshalb außer Kraft, weil die oder der Erstehende den Voraussetzungen des § 35, oder, wenn die Ersteherin oder der Ersteher eine Jagdgesellschaft oder eine juristische Person ist, jenen des § 36 nicht entspricht, so kann sie nach Anhörung des Jagdausschusses den Zuschlag jener geeigneten Bieterin oder jenem geeigneten Bieter erteilen, die oder der das nächsthöchste Anbot gestellt hat, vorausgesetzt, dass diese Person die Pachtung noch anstrebt.
-(4) Hat die Bezirksverwaltungsbehörde die Erteilung des Zuschlages gemäß Abs. 2 außer Kraft gesetzt und den Zuschlag einer anderen Bieterin oder einem anderen Bieter erteilt und wird dagegen berufen, so hat die Landesregierung, wenn sie der Berufung Folge gibt, eine neuerliche Versteigerung unter Außerkraftsetzung der vorgenommenen Verpachtung für die restliche Pachtdauer anzuordnen, sofern sie die Genossenschaftsjagd nicht einer Bieterin oder einem Bieter, die oder der Berufung erhoben hat, zuschlägt. In diesen Fällen gilt jene Person als Ersteherin oder Ersteher bzw. Bieterin oder Bieter, welcher der Zuschlag von der Bezirksverwaltungsbehörde erteilt wurde, bis zur rechtskräftigen Entscheidung über die Berufung als Pächterin oder Pächter der Genossenschaftsjagd. Einer solchen Berufung kommt keine aufschiebende Wirkung zu.
+(4) Hat die Bezirksverwaltungsbehörde die Erteilung des Zuschlages gemäß Abs. 2 außer Kraft gesetzt und den Zuschlag einer anderen Bieterin oder einem anderen Bieter erteilt und wird dagegen Beschwerde beim Landesverwaltungsgericht erhoben, so ist, wenn der Beschwerde Folge gegeben wird, eine neuerliche Versteigerung unter Außerkraftsetzung der vorgenommenen Verpachtung für die restliche Pachtdauer anzuordnen, sofern die Genossenschaftsjagd nicht einer Bieterin oder einem Bieter, die oder der Beschwerde erhoben hat, zugeschlagen wird. In diesen Fällen gilt jene Person als Ersteherin oder Ersteher bzw. Bieterin oder Bieter, welcher der Zuschlag von der Bezirksverwaltungsbehörde erteilt wurde, bis zur rechtskräftigen Entscheidung über die Beschwerde als Pächterin oder Pächter der Genossenschaftsjagd. Die aufschiebende Wirkung einer Beschwerde gegen einen Bescheid kann dann ausgeschlossen werden, wenn die vorzeitige Vollstreckung aus zwingenden Gründen des öffentlichen Interesses geboten ist und nach Abwägung aller berührten Interessen, insbesondere des seuchenhygienischen Interesses mit dem Vollzug oder mit der Ausübung der mit Bescheid eingeräumten Berechtigung für die anderen Parteien kein unverhältnismäßiger Nachteil verbunden wäre. Sofern hinsichtlich des Ausschlusses der aufschiebenden Wirkung in einer gesonderten Entscheidung abgesprochen wird, kommt einer dagegen erhobenen Beschwerde keine aufschiebende Wirkung zu.
 (5) Wird bei der ersten Versteigerung einer Genossenschaftsjagd der Ausrufpreis nicht erreicht, so hat die Bezirksverwaltungsbehörde eine neuerliche Versteigerung anzuordnen, für welche sie nach Befragung des Jagdausschusses den Ausrufpreis festsetzt. Falls auch diese Versteigerung erfolglos ist, ist im Sinne des § 45 vorzugehen.
 
 ## § 42
@@ -504,12 +503,12 @@ die Versteigerungsniederschrift.
 (3) Eine Verpachtung im Wege des freien Übereinkommens für die restliche Dauer der Jagdperiode ist auch dann zulässig, wenn das Pachtverhältnis im Laufe der Jagdperiode kraft Gesetzes erloschen ist oder rechtskräftig aufgelöst wurde. Der diesbezügliche Beschluss des Jagdausschusses ist binnen acht Wochen nach Rechtskraft des Bescheides, mit dem das Erlöschen festgestellt oder das Pachtverhältnis aufgelöst wurde, zu fassen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40004769","since":"2005-02-01"} -->
+<!-- {"label":"§ 43","id":"LBG40015446","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 43**
 **Anzeige der Verpachtung**
 (1) Die Obfrau oder der Obmann des Jagdausschusses hat den Beschluss über die im Wege des freien Übereinkommens erfolgte Verpachtung nach Ablauf der in § 42 Abs. 2 angeführten Frist mit allen Unterlagen unverzüglich der Bezirksverwaltungsbehörde anzuzeigen.
-(2) Die Bezirksverwaltungsbehörde hat binnen acht Wochen ab Einlangen der Anzeige den Beschluss gemäß Abs. 1 aufzuheben, wenn er nicht den Bestimmungen dieses Gesetzes, insbesondere des § 42 Abs. 1 und 2, entspricht. Sie hat, wenn Widersprüche gegen den Beschluss erhoben wurden, gegebenenfalls auch auszusprechen, dass keine Aufhebungsgründe vorliegen. Diese Entscheidung ist den Widerspruch erhebenden Parteien zuzustellen. Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
+(2) Die Bezirksverwaltungsbehörde hat binnen acht Wochen ab Einlangen der Anzeige den Beschluss gemäß Abs. 1 aufzuheben, wenn er nicht den Bestimmungen dieses Gesetzes, insbesondere des § 42 Abs. 1 und 2, entspricht. Sie hat, wenn Widersprüche gegen den Beschluss erhoben wurden, gegebenenfalls auch auszusprechen, dass keine Aufhebungsgründe vorliegen. Diese Entscheidung ist den Widerspruch erhebenden Parteien zuzustellen.
 (3) Hat die Bezirksverwaltungsbehörde innerhalb der in Abs. 2 genannten Frist den Beschluss nicht aufgehoben oder erklärt, dass keine Aufhebungsgründe vorliegen, hat die Obfrau oder der Obmann des Jagdausschusses die Kundmachung des Beschlusses durch zwei Wochen an der Amtstafel der Gemeinde mit der Beifügung zu veranlassen, dass die Bezirksverwaltungsbehörde keinen Grund zur Aufhebung des Beschlusses erblickt hat.
 (4) Der Jagdausschuss kann binnen acht Wochen nach Rechtskraft des Bescheides, mit dem der Beschluss des Jagdausschusses aufgehoben wurde, eine weitere Verpachtung im Wege des freien Übereinkommens vornehmen. Hiebei sind die Abs. 1 bis 3 anzuwenden. Wird auch dieser Beschluss aufgehoben, ist die Jagd öffentlich zu versteigern.
 (5) Bei einer Verpachtung für die restliche Dauer der Jagdperiode (§ 42 Abs. 3) finden die Abs. 1 bis 3 keine Anwendung, wenn der vereinbarte Pachtbetrag nicht geringer ist als der im vorhergegangenen Pachtverhältnis erzielte.
@@ -544,7 +543,7 @@ Wenn die Neuverpachtung einer Genossenschaftsjagd im Laufe einer Jagdperiode fü
 (4) Wenn die Genossenschaftsjagdverwalterin oder der Genossenschaftsjagdverwalter in der Folge den gesetzlichen Anforderungen oder den ihr oder ihm obliegenden Verpflichtungen nicht entspricht, hat die Bezirksverwaltungsbehörde über Antrag des Jagdausschusses oder von Amts wegen die Bestellung einer anderen Person als Genossenschaftsjagdverwalterin oder Genossenschaftsjagdverwalter zu veranlassen, insofern sich nicht die Möglichkeit einer Versteigerung des Genossenschaftsjagdgebietes ergibt (§ 45 Abs. 2).
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40004773","since":"2005-02-01"} -->
+<!-- {"label":"§ 47","id":"LBG40015447","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 47**
 **Kosten der Genossenschaftsjagdverwalterin oder des Genossenschaftsjagdverwalters**
@@ -552,7 +551,7 @@ Wenn die Neuverpachtung einer Genossenschaftsjagd im Laufe einer Jagdperiode fü
 (2) Auf die Verteilung eines allfälligen Reingewinnes finden die Bestimmungen des § 52 sinngemäß Anwendung.
 (3) Der zur Deckung eines etwaigen Abganges erforderliche Betrag ist durch den Jagdausschuss unter Zugrundelegung des in § 52 Abs. 1 bezeichneten Schlüssels auf die einzelnen Grundeigentümerinnen und Grundeigentümer aufzuteilen, die die Zahlung binnen zweier Wochen nach Rechtskraft des Zahlungsauftrages zu Handen der Obfrau oder des Obmannes des Jagdausschusses zu leisten haben, sofern der Abgang nicht von der früheren Pächterin oder dem früheren Pächter zu ersetzen ist.
 (4) Der Jagdausschuss ist berechtigt, auch vor der Vornahme der endgültigen Abrechnung auf Grund einer einstweiligen, im Gemeindeamt zur öffentlichen Einsicht aufzulegenden Abrechnung, deren Auflage ortsüblich kundzumachen ist, die zur Deckung von Kosten erforderlichen Beträge in der im Abs. 3 bezeichneten Weise von den Mitgliedern der Jagdgenossenschaft einzuheben.
-(5) Beschwerden gegen die von dem Jagdausschuss vorgenommene Abrechnung oder gegen einen Zahlungsauftrag sind binnen vier Wochen nach der Kundmachung bzw. Zustellung bei der Obfrau oder dem Obmann des Jagdausschusses einzubringen und von diesem ohne Verzug an die Bezirksverwaltungsbehörde zu leiten, welche hierüber entscheidet. Gegen diese Entscheidung ist eine Berufung nicht zulässig.
+(5) Beschwerden gegen die von dem Jagdausschuss vorgenommene Abrechnung oder gegen einen Zahlungsauftrag sind binnen vier Wochen nach der Kundmachung bzw. Zustellung bei der Obfrau oder dem Obmann des Jagdausschusses einzubringen und von diesem ohne Verzug an die Bezirksverwaltungsbehörde zu leiten, welche hierüber entscheidet.
 (6) Rückständige Beträge (Abs. 3 und 4) können im Verwaltungswege eingebracht werden.
 
 ## § 48
@@ -578,12 +577,12 @@ Die Pächterin oder der Pächter hat der Jagdgenossenschaft binnen zwei Wochen n
 (7) Die Kaution ist der Pächterin oder dem Pächter vier Wochen nach Ablauf der Pachtzeit zurückzustellen, wenn diese oder dieser seine Verpflichtungen (Abs. 3) erfüllt hat und kein Haftungsgrund gemäß Abs. 3 vorliegt.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40004776","since":"2005-02-01"} -->
+<!-- {"label":"§ 50","id":"LBG40015448","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 50**
 **Erlag des Pachtbetrages**
 (1) Der erste Pachtbetrag ist binnen zweier Wochen nach Rechtswirksamkeit der Verpachtung und jeder folgende spätestens vier Wochen vor Beginn des Jagdjahres beim Jagdausschuss zu erlegen. Ab dem Fälligkeitstag können Verzugszinsen verrechnet werden, sofern nicht die Kaution in Anspruch genommen wird.
-(2) Wird der Pachtbetrag zur festgesetzten Zeit nicht oder nicht zur Gänze erlegt, so hat die Obfrau oder der Obmann des Jagdausschusses die Anzeige hierüber an die Bezirksverwaltungsbehörde zu erstatten, welche der Pächterin oder dem Pächter die Zahlung binnen zweier Wochen mit Bescheid aufzutragen hat. Einer Berufung gegen einen solchen Bescheid kommt keine aufschiebende Wirkung zu. Kommt die Pächterin oder der Pächter dem Zahlungsauftrag nicht fristgerecht nach, so hat die Bezirksverwaltungsbehörde die Inanspruchnahme der Kaution zu verfügen.
+(2) Wird der Pachtbetrag zur festgesetzten Zeit nicht oder nicht zur Gänze erlegt, so hat die Obfrau oder der Obmann des Jagdausschusses die Anzeige hierüber an die Bezirksverwaltungsbehörde zu erstatten, welche der Pächterin oder dem Pächter die Zahlung binnen zweier Wochen mit Bescheid aufzutragen hat. Kommt die Pächterin oder der Pächter dem Zahlungsauftrag nicht fristgerecht nach, so hat die Bezirksverwaltungsbehörde die Inanspruchnahme der Kaution zu verfügen.
 (3) Die oder der im Sinne der §§ 41 Abs. 4 und 43 Abs. 2 in das Pachtverhältnis eingetretene Pächterin oder Pächter hat den auf die Zeit der einstweiligen Jagdpachtung entfallenden Pachtbetrag, falls er nicht bereits entrichtet wurde, binnen zweier Wochen nach Rechtskraft des Bescheides, mit dem das Pachtverhältnis aufgelöst wird, zu erlegen.
 
 ## § 51
@@ -595,14 +594,14 @@ Die Pächterin oder der Pächter hat der Jagdgenossenschaft binnen zwei Wochen n
 (2) Sofern es zu keinem einstimmigen Beschluss des Jagdausschusses über eine andere Verwendung des Pachtbetrages im Sinne des § 52 Abs. 6 und 7 kommt, sind die auf die einzelnen vereinigten Genossenschaftsjagdgebiete entfallenden Teilbeträge von der Bezirksverwaltungsbehörde nach dem Schlüssel festzulegen, der gemäß § 52 Abs. 1 für die Verteilung des Pachtbetrages unter die Eigentümerinnen und Eigentümer der das Genossenschaftsjagdgebiet bildenden Grundstücke anzuwenden ist.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40004778","since":"2005-02-01"} -->
+<!-- {"label":"§ 52","id":"LBG40015449","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 52**
 **Verwendung des Pachtbetrages**
 (1) Der Pachtbetrag einschließlich eines im Sinne des § 19 Abs. 3 etwa entrichteten Entgeltes ist abzüglich der die Jagdgenossenschaft belastenden Kosten auf alle Eigentümerinnen und Eigentümer der das Genossenschaftsjagdgebiet bildenden Grundstücke unter Zugrundelegung des Flächenausmaßes der Grundstücke aufzuteilen. Dabei haben jene Grundstücke außer Betracht zu bleiben, auf denen die Jagd ruht (§ 21 Abs. 1 und 2).
 (2) Der auf einen Jagdeinschluss (§ 17 Abs. 3) entfallende Pachtbetrag ist nur unter die Eigentümerinnen und Eigentümer jener Grundstücke, die den Jagdeinschluss bilden, zu verteilen.
 (3) Innerhalb von vier Wochen nach dem jeweiligen Erlag des jährlichen Pachtbetrages hat der Jagdausschuss ein Verzeichnis der auf die einzelnen Grundbesitzerinnen und Grundbesitzer nach dem zugrundegelegten Maßstab (Abs. 1) entfallenden Anteile durch zwei Wochen im Gemeindeamt zur öffentlichen Einsicht aufzulegen. Die Auflage ist mit dem Beifügen kundzumachen, dass Beschwerden gegen die Feststellung der Anteile innerhalb zweier Wochen, von dem Anschlag der Kundmachung an gerechnet, schriftlich bei der Obfrau oder dem Obmann des Jagdausschusses einzubringen sind. Eingebrachte Beschwerden sind von der Obfrau oder dem Obmann des Jagdausschusses ohne Verzug der Bezirksverwaltungsbehörde vorzulegen, die hierüber entscheidet. Die Gemeinde hat dem Jagdausschuss in die zur Berechnung der Pachtbetragsanteile erforderlichen Unterlagen Einsicht zu gewähren.
-(4) Gegen die Entscheidung der Bezirksverwaltungsbehörde gemäß Abs. 3 ist eine Berufung nicht zulässig.
+(4) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (5) Nach rechtskräftiger Bestimmung der Anteile hat die Obfrau oder der Obmann des Jagdausschusses in ortsüblicher Weise kundzumachen, dass die Grundbesitzerinnen und Grundbesitzer ihre Anteile binnen einer kalendermäßig festzusetzenden Frist von sechs Monaten beheben können. Anteilsbeträge, die binnen dieser Frist nicht behoben werden, verfallen zu Gunsten der Jagdgenossenschaft.
 (6) Entgegen der vorstehenden Bestimmungen kann der Jagdausschuss eine andere Verwendung des Pachtbetrages beschließen, wenn die vorgesehene Verwendung im allgemeinen Interesse der Land- und Forstwirtschaft oder der Lebensraumverbesserung gelegen ist, insbesondere, wenn der Pachtbetrag für den Ausbau des land- und forstwirtschaftlichen Wegenetzes, zur Schaffung von Windschutzanlagen, Hecken und dergleichen verwendet wird. Ein solcher Beschluss ist innerhalb der im Abs. 3 genannten Frist zu fassen und bedarf der Zustimmung von mindestens zwei Dritteln sämtlicher Mitglieder des Jagdausschusses. Der Beschluss ist unverzüglich zwei Wochen hindurch zur allgemeinen Einsicht aufzulegen und an den Amtstafeln der Gemeinde anzuschlagen. Er tritt nur dann in Kraft, wenn nicht mehr als 35 v.H. der sonst Bezugsberechtigten - nach der Fläche gerechnet - dagegen Widerspruch erhebt. Darauf ist in der Verlautbarung hinzuweisen.
 (7) Bei einem gemeinschaftlichen Genossenschaftsjagdgebiet hat der Jagdausschuss einen Beschluss im Sinne des Abs. 6 für jeden zu einer Gemeinde gehörenden Teil des gemeinschaftlichen Genossenschaftsjagdgebietes gesondert zu fassen, falls nicht sämtliche Mitglieder des Jagdausschusses der anderen als der im Abs. 1 genannten Verwendung des Pachtbetrages zustimmen.
@@ -634,12 +633,12 @@ Die Bestimmungen des § 47 Abs. 3 bis 6 sind in allen Fällen anzuwenden, in den
 (4) Die Bezirksverwaltungsbehörde hat den Pachtvertrag zu überprüfen und, wenn er keine gesetzwidrigen Vereinbarungen enthält, diesen Umstand auf der Vertragsausfertigung zu bestätigen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40004782","since":"2005-02-01"} -->
+<!-- {"label":"§ 56","id":"LBG40015450","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 56**
 **Änderung des Pachtvertrages**
 (1) Jede Änderung des Pachtvertrages ist der Bezirksverwaltungsbehörde anzuzeigen. Die Bezirksverwaltungsbehörde hat die Änderung innerhalb von acht Wochen zu untersagen, wenn sie gegen die Bestimmungen dieses Gesetzes oder einer dazu erlassenen Verordnung verstößt.
-(2) Eine die Ermäßigung des Pachtbetrages beinhaltende Änderung des Jagdpachtvertrages ist außer den im § 37 Abs. 2 bereits vorgesehenen Fällen nur dann nicht zu untersagen, wenn der Ertrag der Jagd durch Wildverluste, die durch Naturkatastrophen, Wildseuchen oder durch eine auf Grund dieses oder eines anderen Gesetzes getroffene behördliche Verfügung, die nicht durch ein Verschulden der Jagdpächterin oder des Jagdpächters veranlasst wurde, eine erhebliche Verminderung erfahren hat. In solchen Fällen kann die Bezirksverwaltungsbehörde den Pachtbetrag mit Ausschluss des Rechtsweges für einzelne Jagdjahre oder für die Dauer der restlichen Jagdperiode angemessen ermäßigen, auch wenn eine Einigung zwischen dem Jagdausschuss und der Jagdpächterin oder dem Jagdpächter nicht zu Stande gekommen ist. Wird jedoch der Pachtbetrag um mehr als ein Viertel unter die Höhe des durchschnittlichen Pachtbetrages im Hegering herabgesetzt, steht es dem Jagdausschuss frei, vom Pachtvertrag zurückzutreten.
+(2) Eine die Ermäßigung des Pachtbetrages beinhaltende Änderung des Jagdpachtvertrages ist außer den im § 37 Abs. 2 bereits vorgesehenen Fällen nur dann nicht zu untersagen, wenn der Ertrag der Jagd durch Wildverluste, die durch Naturkatastrophen, Wildseuchen oder durch eine auf Grund dieses oder eines anderen Gesetzes getroffene behördliche Verfügung, die nicht durch ein Verschulden der Jagdpächterin oder des Jagdpächters veranlasst wurde, eine erhebliche Verminderung erfahren hat. In solchen Fällen kann die Bezirksverwaltungsbehörde den Pachtbetrag mit Ausschluss des Rechtsweges zu den ordentlichen Gerichten für einzelne Jagdjahre oder für die Dauer der restlichen Jagdperiode angemessen ermäßigen, auch wenn eine Einigung zwischen dem Jagdausschuss und der Jagdpächterin oder dem Jagdpächter nicht zu Stande gekommen ist. Wird jedoch der Pachtbetrag um mehr als ein Viertel unter die Höhe des durchschnittlichen Pachtbetrages im Hegering herabgesetzt, steht es dem Jagdausschuss frei, vom Pachtvertrag zurückzutreten.
 
 ## § 57
 <!-- {"label":"§ 57","id":"LBG40004783","since":"2005-02-01"} -->
@@ -1071,7 +1070,7 @@ Die Ausnahmebewilligung ist unter der Voraussetzung zu erteilen, dass die Popula
 (4) Gehaltene Greifvögel sind innerhalb der in den Abs. 2 und 3 genannten Fristen zu kennzeichnen. Die Landesregierung hat durch Verordnung Vorschriften über die Art der Kennzeichnung zu erlassen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40004813","since":"2005-02-01"} -->
+<!-- {"label":"§ 87","id":"LBG40015451","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **IX. Hauptstück**
 **Vorschriften für die Jagdbetriebsführung**
@@ -1092,7 +1091,7 @@ Die Ausnahmebewilligung ist unter der Voraussetzung zu erteilen, dass die Popula
 (6) Wird der Abschussplan nicht rechtzeitig oder mangelhaft verfasst vorgelegt, oder widersprechen seine Angaben den Zielsetzungen des Abs. 5, so hat die Bezirksverwaltungsbehörde den Abschussplan unter Bedachtnahme auf Abs. 5 zu verfügen.
 (7) In Gebieten, in denen eine Hege des abschussplanpflichtigen Schalenwildes im Hinblick auf die Interessen der Land- und Forstwirtschaft nicht vertretbar ist, hat die Bezirksverwaltungsbehörde über Antrag der oder des Jagdausübungsberechtigten oder von Amts wegen ohne Rücksicht auf den Wildstand Abschüsse in jenem Ausmaß zu genehmigen oder zu verfügen, die eine Ausbreitung oder Vermehrung der betreffenden Wildart hintanhalten oder eine wirksame Verminderung des Wildbestandes ermöglichen.
 (8) Für Gebiete gemäß Abs. 7 sowie für Jagdgebiete, die wegen ihres geringen Flächenausmaßes bei Schalenwild einen biologisch richtigen Altersklassenaufbau und die Regulierung eines ausgewogenen Geschlechterverhältnisses nicht zulassen, kann der Abschuss bestimmter Wildstücke für mehrere aneinandergrenzende Jagdgebiete mit der Auflage bewilligt oder verfügt werden, dass die Erfüllung des Abschusses in einem dieser Jagdgebiete den Abschuss in den anderen Jagdgebieten ausschließt.
-(9) Im Verfahren betreffend den Abschussplan kommt den Jagdausübungsberechtigten und den Verpächterinnen und Verpächtern Parteistellung zu. Einer Berufung gegen die Genehmigung des Abschussplanes bzw. gegen die Verfügung des Abschusses kommt keine aufschiebende Wirkung zu.
+(9) Im Verfahren betreffend den Abschussplan kommt den Jagdausübungsberechtigten und den Verpächterinnen und Verpächtern Parteistellung zu. Die aufschiebende Wirkung einer Beschwerde gegen die Genehmigung des Abschussplanes oder gegen die Verfügung des Abschusses kann dann ausgeschlossen werden, wenn die vorzeitige Vollstreckung aus zwingenden Gründen des öffentlichen Interesses geboten ist und nach Abwägung aller berührten Interessen, insbesondere des seuchenhygienischen Interesses mit dem Vollzug oder mit der Ausübung der mit Bescheid eingeräumten Berechtigung für die anderen Parteien kein unverhältnismäßiger Nachteil verbunden wäre. Sofern hinsichtlich des Ausschlusses der aufschiebenden Wirkung in einer gesonderten Entscheidung abgesprochen wird, kommt einer dagegen erhobenen Beschwerde keine aufschiebende Wirkung zu.
 (10) Bei Feststellung einer mit den Interessen der Land- oder Forstwirtschaft in Widerspruch stehenden Wilddichte oder bei einer unnatürlichen Wildstandstruktur oder zur Prüfung der Einhaltung des genehmigten Abschussplanes hat die Bezirksverwaltungsbehörde für einzelne oder sämtliche Jagdgebiete eines politischen Bezirkes die jagdausübungsberechtigte Person zu verpflichten, in geeignet erscheinender Weise innerhalb einer zu bestimmenden Frist den Abschuss von Wildstücken nachzuweisen.
 (11) Die Landesregierung hat durch Verordnung nähere Vorschriften über den Abschussplan, insbesondere über dessen Erstellung, Vorlage, Genehmigung und Durchführung zu erlassen. Sie hat dabei die Richtlinien darauf abzustellen, dass eine volkswirtschaftlich untragbare Vermehrung des Wildstandes, wie auch eine die Erhaltung des Wildstandes gefährdende Verminderung vermieden wird.
 (12) Die Bezirksverwaltungsbehörde hat auf Antrag oder von Amts wegen den von ihr genehmigten oder verfügten Abschuss einzuschränken oder zu erweitern, wenn dies infolge eines nachträglich festgestellten geringeren oder größeren Wildstandes zur Sicherung einer im Abs. 5 entsprechenden Abschussregelung erforderlich ist. Für das Verfahren gelten die Bestimmungen des Abs. 4 sinngemäß.
@@ -1183,11 +1182,11 @@ beauftragen. Die Beauftragung hat auch die Verpflichtung zur Führung von Aufzei
 (6) In Jagdgebieten, in denen das Rebhuhn und der Fasan Standwild sind, ist die oder der Jagdausübungsberechtigte verpflichtet, für ein Flächenausmaß von je 100 ha des Jagdgebietes mindestens eine natürliche oder künstliche Futterstelle zu errichten. Derartige Futterstellen müssen den Bestimmungen des Abs. 3 entsprechen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40004821","since":"2005-02-01"} -->
+<!-- {"label":"§ 95","id":"LBG40015452","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 95**
 **Jagdeinrichtungen**
-(1) Der oder dem Jagdausübungsberechtigten ist die Errichtung von Anlagen für den Jagdbetrieb, wie von Futterstellen, ständigen Ansitzen, Jagdhütten, Jagdsteigen, Wildzäunen und dergleichen sowie von Anlagen gemäß § 4 Abs. 3 nur mit Zustimmung der Grundeigentümerin oder des Grundeigentümers gestattet. Die Bezirksverwaltungsbehörde hat jedoch auch ohne diese Zustimmung die Bewilligung zur Errichtung solcher Jagdeinrichtungen mit Ausnahme von Wildzäunen unbeschadet der nach anderen gesetzlichen Vorschriften etwa sonst noch erforderlichen Genehmigungen dann zu erteilen, wenn der Grundeigentümerin oder dem Grundeigentümer der Sachlage nach die Duldung der Anlage zugemutet werden kann. Diese Anlagen sind der Jagdnachfolgerin oder dem Jagdnachfolger auf Verlangen gegen angemessene Entschädigung zu überlassen. Bezüglich des Gegenstandes, des Umfanges und der Ermittlung der Entschädigung an die Grundeigentümerin oder den Grundeigentümer für die Duldung der Jagdeinrichtungen und für die Überlassung der Jagdeinrichtungen an die Jagdnachfolgerin oder den Jagdnachfolger gelten sinngemäß die Bestimmungen des Abschnittes II und des Abschnittes III B des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2003.
+(1) Der oder dem Jagdausübungsberechtigten ist die Errichtung von Anlagen für den Jagdbetrieb, wie von Futterstellen, ständigen Ansitzen, Jagdhütten, Jagdsteigen, Wildzäunen und dergleichen sowie von Anlagen gemäß § 4 Abs. 3 nur mit Zustimmung der Grundeigentümerin oder des Grundeigentümers gestattet. Die Bezirksverwaltungsbehörde hat jedoch auch ohne diese Zustimmung die Bewilligung zur Errichtung solcher Jagdeinrichtungen mit Ausnahme von Wildzäunen unbeschadet der nach anderen gesetzlichen Vorschriften etwa sonst noch erforderlichen Genehmigungen dann zu erteilen, wenn der Grundeigentümerin oder dem Grundeigentümer der Sachlage nach die Duldung der Anlage zugemutet werden kann. Diese Anlagen sind der Jagdnachfolgerin oder dem Jagdnachfolger auf Verlangen gegen angemessene Entschädigung zu überlassen. Bezüglich des Gegenstandes, des Umfanges und der Ermittlung der Entschädigung an die Grundeigentümerin oder den Grundeigentümer für die Duldung der Jagdeinrichtungen und für die Überlassung der Jagdeinrichtungen an die Jagdnachfolgerin oder den Jagdnachfolger gelten sinngemäß die Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes, BGBl. Nr. 71/1954, in der Fassung des Gesetzes BGBl. I Nr. 111/2010.
 (2) Die Benützung nichtöffentlicher Wege mit Fahrzeugen zum Zwecke der Wildbringung und der Wildfütterung ist gestattet, wenn öffentliche Wege nicht zur Verfügung stehen. Die Halterin oder der Halter nichtöffentlicher Wege ist nicht verpflichtet, dafür zu sorgen, dass sich die Wege in einem für diese Benützung geeigneten Zustand befinden. Sie oder er kann für Schäden, die von der oder dem Jagdausübungsberechtigten oder den in ihrem oder seinem Jagdbetrieb tätigen Personen verursacht wurden, eine Entschädigung beanspruchen, die im Streitfall von der Bezirksverwaltungsbehörde festzusetzen ist.
 (3) Herstellungen, die einwechselndes Wild behindern wieder auszuwechseln (Einsprünge), dürfen nicht errichtet werden. Ebenso ist die Errichtung von Zäunen für jagdliche Zwecke, die nicht zur Anlage von Wildgehegen dienen, und von anderen Hindernissen für den Wildwechsel verboten.
 
@@ -1454,15 +1453,14 @@ Schäden, welche an Grund und Boden, an land- und forstwirtschaftlichen Kulturen
 (5) Schließen die geschädigte Person und die oder der Jagsausübungsberechtigte aufgrund der Schätzung des Schlichtungsorganes einen Vergleich über die Schadenshöhe und die Kostentragung (§ 120), so ist der Vergleich vom Schlichtungsorgan niederschriftlich festzuhalten. Der Vergleichsbetrag ist binnen vierzehn Tagen zu bezahlen. Der von den Parteien unterfertigte Vergleich stellt einen Exekutionstitel gemäß § 1 Exekutionsordnung, RGBl. Nr. 79/1896, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2003, dar.
 
 ## § 119
-<!-- {"label":"§ 119","id":"LBG40008495","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
+<!-- {"label":"§ 119","id":"LBG40015453","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 119**
 **Bezirksschiedskommission**
 (1) Wird zwischen der geschädigten Person und der oder dem Jagdausübungsberechtigten kein Vergleich geschlossen (§ 118 Abs. 5) so hat das Schlichtungsorgan in einer Niederschrift die für das Scheitern des Vergleiches maßgebenden Gründe festzuhalten. Die Niederschrift ist vom Schlichtungsorgan mit seinem Befund und seiner Schadensschätzung der örtlich zuständigen Bezirksschiedskommission zu übermitteln, die sodann über den Anspruch auf Ersatz der Jagd- und Wildschäden zu entscheiden hat.
 (2) Die Landesregierung hat für den Wirkungsbereich jeder Bezirksverwaltungsbehörde für die Dauer der Jagdperiode eine Bezirksschiedskommission zu bilden. Sie ist am Sitze der Bezirksverwaltungsbehörde einzurichten und nach der Bezirksverwaltungsbehörde zu benennen, für deren Wirkungsbereich sie gebildet wird. Die Bezirksschiedskommission besteht aus einer oder einem von der Landesregierung zu bestellenden rechtskundigen Bediensteten als Vorsitzende oder Vorsitzenden und zwei weiteren Mitgliedern, die von der Landesregierung nach Anhörung der Landwirtschaftskammer und des Landesjagdverbandes bestellt werden. Auf die gleiche Weise ist für den Vorsitz eine Stellvertretung und für jedes Mitglied ein Ersatzmitglied zu bestellen, das bei Verhinderung des Mitgliedes an seine Stelle tritt. Die Bestellung der Mitglieder (Ersatzmitglieder) kann zurückgenommen werden, wenn sie ihre Obliegenheiten nicht in einer den Bestimmungen dieses Gesetzes entsprechenden Weise versehen.
 (3) Die Bezirksschiedskommission ist vom Vorsitz acht Tage vorher zur Sitzung einzuberufen. Sie ist bei Anwesenheit der oder des Vorsitzenden oder der Stellvertretung und der zwei weiteren Mitglieder (Ersatzmitglieder) beschlussfähig. Die Bezirksschiedskommission entscheidet mit Stimmenmehrheit, bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag.
-(4) Gegen die Entscheidung der Bezirksschiedskommission ist kein Rechtsmittel zulässig.
-(5) Jede Partei, die sich durch die Entscheidung der Bezirksschiedskommission beschwert erachtet, kann innerhalb von vier Wochen nach Zustellung der Entscheidung der Kommission die Festsetzung des Schadenersatzes bei dem nach der örtlichen Lage des behaupteten Schadensereignisses zuständigen Bezirksgericht beantragen, welches hierüber im Verfahren außer Streitsachen zu entscheiden hat. Mit dem Zeitpunkt der Anrufung des Gerichts tritt die Entscheidung außer Kraft. Sie tritt jedoch wieder in Kraft, wenn der Antrag auf Entscheidung des Gerichts zurückgezogen wird.
+(4) Gegen die Entscheidung der Bezirksschiedskommission ist Beschwerde an das Landesverwaltungsgericht zulässig.
 
 ## § 120
 <!-- {"label":"§ 120","id":"LBG40004846","since":"2005-02-01"} -->
@@ -1477,11 +1475,11 @@ Schäden, welche an Grund und Boden, an land- und forstwirtschaftlichen Kulturen
 (3) Wurde zwischen der geschädigten Person und der oder dem Jagdausübungsberechtigten kein Vergleich gemäß § 118 Abs. 5 geschlossen, hat die Bezirksverwaltungsbehörde auf Antrag des Schlichtungsorganes die ihm zukommenden Kosten des Schlichtungsverfahrens vorschussweise auszubezahlen.
 
 ## § 121
-<!-- {"label":"§ 121","id":"LBG40004847","since":"2005-02-01"} -->
+<!-- {"label":"§ 121","id":"LBG40015454","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 121**
 **Verfahrensvorschriften, Gebühren und Tarife**
-(1) Soweit in diesem Gesetz nichts anderes bestimmt ist, sind im Verfahren über Ansprüche auf Ersatz von Jagd- und Wildschäden die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2002, anzuwenden.
+(1) Soweit in diesem Gesetz nichts anderes bestimmt ist, sind im Verfahren über Ansprüche auf Ersatz von Jagd- und Wildschäden die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013, anzuwenden.
 (2) Das Schlichtungsorgan, die Mitglieder der Bezirksschiedskommission sowie die den Verhandlungen beigezogenen Schriftführerinnen und Schriftführer haben Anspruch auf Ersatz der notwendigen Reisekosten sowie auf eine Aufwandsentschädigung (Sitzungsgeld). Die Höhe der Aufwandsentschädigung wird von der Landesregierung mit Verordnung bestimmt, wobei die Entschädigung für die Vorsitzenden und die Berichterstatterin oder den Berichterstatter für jeden Sitzungstag 73 Euro, für die übrigen Mitglieder der Bezirksschiedskommission und die beigezogene Schriftführerin oder den beigezogenen Schriftführer 51 Euro nicht überschreiten darf.
 
 ## § 122
@@ -1542,7 +1540,7 @@ Schäden, welche an Grund und Boden, an land- und forstwirtschaftlichen Kulturen
 (8) Die Behörden haben dem Landesjagdverband die für die jagdliche Verwaltung erforderlichen Unterlagen, insbesondere die Feststellungsbescheide (§ 14), die rechtswirksamen Anzeigen der Verpachtung im Wege der öffentlichen Versteigerung (§ 41), der Verpachtungen im Wege des freien Übereinkommens (§ 43), der Verlängerung eines Jagdpachtverhältnisses (§ 44), ferner die Verpachtungen von Eigenjagdgebieten (§ 60), Bescheide über die Verweigerung und den Entzug von Jagdkarten (§§ 67 und 68) sowie je ein Exemplar der genehmigten Abschusspläne und der Abschusslisten zur Verfügung zu stellen.
 
 ## § 126
-<!-- {"label":"§ 126","id":"LBG40004852","since":"2005-02-01"} -->
+<!-- {"label":"§ 126","id":"LBG40015455","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 126**
 **Organe des Landesjagdverbandes**
@@ -1552,21 +1550,21 @@ Die Organe des Landesjagdverbandes sind
 - 3. der Vorstand,
 - 4. die oder der Verbandsvorsitzende, mit dem Titel Landesjägermeisterin oder Landesjägermeister,
 - 5. der Finanzkontrollausschuss,
-- 6. der Ehrenrat und die Vertretung der Anklage vor diesem (Verbandsanwältin oder Verbandsanwalt),
+- 6. der Ehrensenat und die Vertretung der Anklage vor diesem (Verbandsanwältin oder Verbandsanwalt),
 - 7. in den Jagdbezirken die Bezirksversammlung (Bezirksjagdtag), die Delegierten, die Bezirksjägermeisterin oder der Bezirksjägermeister und die Hegeringleiterin oder der Hegeringleiter.
 
 ## § 127
-<!-- {"label":"§ 127","id":"LBG40008496","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
+<!-- {"label":"§ 127","id":"LBG40015456","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 127**
 **Vollversammlung (Landesjagdtag)**
-(1) Die Vollversammlung (der Landesjagdtag) besteht aus den Delegierten (§ 133). An der Vollversammlung nehmen mit beratender Stimme die Mitglieder des Vorstandes und des Ausschusses, die Referentinnen und Referenten (§ 128 Abs. 3 Z 10), der Vorsitz des Finanzkontrollausschusses und der Vorsitz des Ehrenrates teil.
+(1) Die Vollversammlung (der Landesjagdtag) besteht aus den Delegierten (§ 133). An der Vollversammlung nehmen mit beratender Stimme die Mitglieder des Vorstandes und des Ausschusses, die Referentinnen und Referenten (§ 128 Abs. 3 Z 10), der Vorsitz des Finanzkontrollausschusses und der Vorsitz des Ehrensenates teil.
 (2) Die Vollversammlung hat aus der Mitte der Verbandsmitglieder auf die Dauer von fünf Jahren zu wählen
 - 1. den Vorsitz (Landesjägermeisterin oder Landesjägermeister) und die Stellvertretung,
 - 2. zwei weitere Vorstandsmitglieder sowie für jedes Vorstandsmitglied ein Ersatzmitglied,
 - 3. je acht Ausschussmitglieder und Ersatzmitglieder, wobei auf die Fachgebiete der Jagd und auf die jagdliche Eigenart der Jagdgebiete des Landes Bedacht zu nehmen ist,
 - 4. je drei Mitglieder und Ersatzmitglieder des Finanzkontrollausschusses,
-- 5. die Mitglieder und Ersatzmitglieder des Ehrenrates,
+- 5. die Mitglieder und Ersatzmitglieder des Ehrensenates,
 - 6. die Anklagevertretung (Verbandsanwältin oder Verbandsanwalt) und zwei Ersatzmitglieder.
 (3) Der Vollversammlung obliegt ferner
 - 1. die Beschlussfassung über den Jahresvoranschlag und Rechnungsabschluss, über den Verbandsbeitrag und außerordentliche Umlagen sowie über Verfügungen, die das Verbandsvermögen betreffen, soweit sie nicht bereits im genehmigten Jahresvoranschlag vorgesehen sind;
@@ -1606,7 +1604,7 @@ Die Organe des Landesjagdverbandes sind
 (6) Der für eine Funktionsperiode gewählte Ausschuss hat seine Tätigkeit bis zur erfolgten Neuwahl auszuüben.
 
 ## § 129
-<!-- {"label":"§ 129","id":"LBG40004855","since":"2005-02-01"} -->
+<!-- {"label":"§ 129","id":"LBG40015457","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 129**
 **Vorstand**
@@ -1615,21 +1613,20 @@ Die Organe des Landesjagdverbandes sind
 - 1. die Vorbereitung sämtlicher Obliegenheiten des Ausschusses sowie die Führung der laufenden Geschäfte des Landesjagdverbandes im Rahmen des Voranschlages und der Beschlüsse des Ausschusses;
 - 2. die Erstattung von Anträgen und Stellungnahmen an die Behörden, insbesondere zu Gesetz- und Verordnungsentwürfen;
 - 3. die Erstellung einer Dienstordnung für die Bediensteten der Landesgeschäftsstelle;
-- 4. die Bestellung und Abberufung der Hegeringleiterinnen und Hegeringleiter und Vertrauenspersonen;
-- 5. die Entscheidung über Berufungen gegen Bescheide der oder des Verbandsvorsitzenden (§ 130 Abs. 3).
+- 4. die Bestellung und Abberufung der Hegeringleiterinnen und Hegeringleiter und Vertrauenspersonen.
 (3) Die Vorstandssitzungen sind nach Bedarf, jedenfalls aber dann einzuberufen, wenn mindestens zwei stimmberechtigte Vorstandsmitglieder dies verlangen. Die Einberufung hat unter Bekanntgabe der Verhandlungsgegenstände mindestens zwei Wochen vorher zu erfolgen.
 (4) Der Vorstand ist bei Anwesenheit des Vorsitzes und zweier stimmberechtigter Vorstandsmitglieder beschlussfähig. Die Beschlüsse werden mit einfacher Stimmenmehrheit gefasst; bei Stimmengleichheit entscheidet die Stimme der oder des Vorsitzenden.
 (5) Sind die oder der Verbandsvorsitzende oder deren oder dessen Stellvertretung oder die beiden anderen Mitglieder aus dem Vorstand vor Ablauf ihrer Funktionsperiode ausgeschieden, so ist für deren restliche Dauer binnen einem Monat eine Ersatzwahl vorzunehmen. Wenn jedoch nur eines der beiden anderen Vorstandsmitglieder ausscheidet, so hat die Ersatzwahl bei der nächsten Vollversammlung zu erfolgen.
 (6) Der für eine Funktionsperiode gewählte Vorstand hat seine Tätigkeit bis zur erfolgten Neuwahl auszuüben.
 
 ## § 130
-<!-- {"label":"§ 130","id":"LBG40004856","since":"2005-02-01"} -->
+<!-- {"label":"§ 130","id":"LBG40015458","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 130**
 **Verbandsvorsitz (Landesjägermeisterin oder Landesjägermeister)**
 (1) Der Verbandsvorsitz (Landesjägermeisterin oder Landesjägermeister) vertritt den Landesjagdverband nach außen. Er überwacht die Besorgung sämtlicher zum Wirkungsbereich des Landesjagdverbandes gehörigen Angelegenheiten gemäß den Bestimmungen dieses Gesetzes sowie der Geschäftsordnung; er beruft die Vollversammlung sowie die Sitzungen des Vorstandes, des Ausschusses und die Besprechungen der Bezirksjägermeisterinnen und Bezirksjägermeister und Referentinnen und Referenten ein, führt in ihnen den Vorsitz und beurkundet deren Beschlüsse. Er vollzieht die Beschlüsse der Vollversammlung, des Vorstandes und des Ausschusses. In dringenden Fällen trifft er Entscheidungen nach § 129 Abs. 2 Z 1 und 2 gegen nachträgliche Berichterstattung an den Vorstand.
 (2) Während der Dauer einer zeitweiligen Verhinderung der oder des Verbandsvorsitzenden sind deren oder dessen Funktionen von der Stellvertretung, falls aber auch diese verhindert ist, von dem an Jahren ältesten Vorstandsmitglied auszuüben.
-(3) Dem Verbandsvorsitz obliegt die Vorschreibung der Jagdabgabe (§ 188 Abs. 4) in erster Instanz.
+(3) Dem Verbandsvorsitz obliegt die Vorschreibung der Jagdabgabe (§ 188 Abs. 4).
 
 ## § 131
 <!-- {"label":"§ 131","id":"LBG40004857","since":"2005-02-01"} -->
@@ -1682,13 +1679,13 @@ Die Organe des Landesjagdverbandes sind
 (4) Die Bezirksjägermeisterin oder der Bezirksjägermeister wird im Falle der Verhinderung durch die Stellvertreterin oder den Stellvertreter vertreten.
 
 ## § 135
-<!-- {"label":"§ 135","id":"LBG40008497","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
+<!-- {"label":"§ 135","id":"LBG40015459","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 135**
 **Hegeringleitung**
 (1) Für jeden Hegering sind nach Anhörung der Revierinhaberinnen und Revierinhaber des Hegeringes und des Bezirksjagdbeirates durch den Vorstand des Burgenländischen Landesjagdverbandes eine Hegeringleiterin oder ein Hegeringleiter und bei Bedarf zu deren oder dessen Unterstützung zwei Vertrauenspersonen gegen jederzeitigen Widerruf höchstens für die Dauer der Jagdperiode zu bestellen. Zu Hegeringleiterinnen oder Hegeringleitern und Vertrauenspersonen dürfen nur solche Inhaberinnen und Inhaber von Jagdkarten bestellt werden, die die Voraussetzungen für ein Jagdschutzorgan erbringen und die mit den jagdlichen Verhältnissen in ihrem Hegering vertraut sind. Die Bestellung der Hegeringleiterinnen und Hegeringleiter ist der zuständigen Bezirksverwaltungsbehörde mitzuteilen.
 (2) Die Hegeringleiterin oder der Hegeringleiter hat die zu ihrem oder seinen Hegering gehörenden Jagdausübungsberechtigten im Hinblick auf die im § 4 genannten Pflichten zu beraten und aufzuklären, die Wildstandsverhältnisse und die Einhaltung der Abschusspläne zu beobachten, bei der Aufstellung der Abschusspläne (§ 87 Abs. 3) mitzuwirken und die Einhaltung der Bestimmungen über die Wildfütterung zu überwachen.
-(3) Die Hegeringleiterin oder der Hegeringleiter hat zur Wahrnehmung ihrer oder seiner Obliegenheiten bei Bedarf, jedoch mindestens dreimal pro Kalenderjahr, alle Jagdausübungsberechtigten und Jagdaufsichtsorgane ihres oder seines Hegeringes zu einer Hegeringsitzung unter seinem Vorsitz schriftlich einzuladen. Werden Beschlüsse über die weidgerechte Ausübung der Jagd und die Jagdbewirtschaftung gefasst, so sind sie für die Jagdausübungsberechtigten nur bindend, wenn ihnen drei Viertel der Jagdausübungsberechtigten zugestimmt haben und die Flächen dieser Jagdausübungsberechtigten mindestens drei Viertel der Fläche des Hegeringes umfassen. Die Nichteinhaltung solcher Beschlüsse ist vom Ehrenrat zu ahnden.
+(3) Die Hegeringleiterin oder der Hegeringleiter hat zur Wahrnehmung ihrer oder seiner Obliegenheiten bei Bedarf, jedoch mindestens dreimal pro Kalenderjahr, alle Jagdausübungsberechtigten und Jagdaufsichtsorgane ihres oder seines Hegeringes zu einer Hegeringsitzung unter seinem Vorsitz schriftlich einzuladen. Werden Beschlüsse über die weidgerechte Ausübung der Jagd und die Jagdbewirtschaftung gefasst, so sind sie für die Jagdausübungsberechtigten nur bindend, wenn ihnen drei Viertel der Jagdausübungsberechtigten zugestimmt haben und die Flächen dieser Jagdausübungsberechtigten mindestens drei Viertel der Fläche des Hegeringes umfassen. Die Nichteinhaltung solcher Beschlüsse ist vom Ehrensenat zu ahnden.
 (4) Die Bezirksverwaltungsbehörde ist berechtigt, zur Hegeringsitzung Vertreterinnen oder Vertreter zu entsenden. Ebenso können die Mitglieder des Bezirksjagdbeirates der Hegeringsitzung mit beratender Stimme beiwohnen. Die Hegeringleiterin oder der Hegeringleiter hat zu diesem Zweck der Bezirksverwaltungsbehörde und den Mitgliedern des Jagdbeirates die Abhaltung der Hegeringsitzung gleichzeitig mit deren Einberufung mitzuteilen. Die Vertreterinnen und Vertreter der Bezirksverwaltungsbehörde und die Bezirksjägermeisterin oder der Bezirksjägermeister müssen bei der Hegeringsitzung jederzeit gehört werden.
 (5) Die Hegeringleiterinnen und die Hegeringleiter sind berechtigt, die dem Hegering angehörigen Jagdgebiete ohne Jagdwaffen zu kontrollieren. Weiters sind sie berechtigt, in die Abschusspläne und Abschusslisten jederzeit Einsicht zu nehmen und die im laufenden Jagdjahr erbeuteten Trophäen zu besichtigen. Über Wahrnehmungen haben sie der Bezirksjägermeisterin oder dem Bezirksjägermeister zu berichten.
 
@@ -1736,11 +1733,11 @@ Die Organe des Landesjagdverbandes sind
 Jede für die Wahl der Delegierten kandidierende wahlwerbende Gruppe hat das Recht auf Entsendung zweier Wahlzeuginnen oder Wahlzeugen. Die Wahlzeuginnen und Wahlzeugen sind berechtigt, an den Sitzungen der Wahlkommission ohne Stimmrecht teilzunehmen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"LBG40004867","since":"2005-02-01"} -->
+<!-- {"label":"§ 141","id":"LBG40015460","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 141**
 **Wahlliste**
-(1) Die Wahlkommission hat die Wahlberechtigten in einer Wahlliste zu verzeichnen und diese drei Wochen vor der Wahl drei Tage hindurch zur Einsicht aufzulegen. Die Auflegung der Wahlliste ist durch einen Anschlag an der Amtstafel der Bezirksverwaltungsbehörde kundzumachen. Gegen die Wahlliste können die Verbandsmitglieder während der Auflagefrist Einwendungen erheben, über die die Wahlkommission binnen dreier Arbeitstage endgültig zu entscheiden hat.
+(1) Die Wahlkommission hat die Wahlberechtigten in einer Wahlliste zu verzeichnen und diese drei Wochen vor der Wahl drei Tage hindurch zur Einsicht aufzulegen. Die Auflage der Wahlliste ist durch Anschlag an der Amtstafel der Bezirksverwaltungsbehörde kundzumachen. Gegen die Wahlliste können Verbandsmitglieder während der Auflagefrist Berichtigungsanträge einbringen, über die die Wahlkommission binnen dreier Arbeitstage zu entscheiden hat.
 (2) Wird nur ein Wahlvorschlag eingebracht, so entfällt die Auflage der Wahlliste.
 
 ## § 142
@@ -1774,12 +1771,12 @@ Die Wahlzahl wird wie folgt berechnet:
 (3) Die oder der Vorsitzende der Wahlkommission hat das Wahlergebnis mündlich zu verkünden.
 
 ## § 145
-<!-- {"label":"§ 145","id":"LBG40004871","since":"2005-02-01"} -->
+<!-- {"label":"§ 145","id":"LBG40015461","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 145**
 **Anfechtung der Wahl der Delegierten**
 (1) Das Wahlergebnis kann von allen im Jagdbezirk wahlberechtigten Mitgliedern des Landesjagdverbandes und von jeder wahlwerbenden Gruppe, die sich an der Wahl beteiligt hat, sowohl wegen behaupteter Unrichtigkeit der Ermittlung des Wahlergebnisses, als auch wegen angeblich gesetzwidriger Vorgänge im Wahlverfahren, die auf das Wahlergebnis von Einfluss waren, mit Beschwerde angefochten werden.
-(2) Beschwerden sind innerhalb von acht Tagen nach Verkündung des Wahlergebnisses (§ 144 Abs. 3) schriftlich bei der Bezirksverwaltungsbehörde (im Jagdbezirk Eisenstadt bei der Bezirkshauptmannschaft Eisenstadt-Umgebung) einzubringen und binnen drei Tagen samt den dazugehörigen Wahlakten der Landesregierung vorzulegen, die endgültig entscheidet.
+(2) Beschwerden sind innerhalb von acht Tagen nach Verkündung des Wahlergebnisses (§ 144 Abs. 3) schriftlich bei der Bezirksverwaltungsbehörde (im Jagdbezirk Eisenstadt bei der Bezirkshauptmannschaft Eisenstadt-Umgebung) einzubringen und binnen drei Tagen samt den dazugehörigen Wahlakten der Landesregierung vorzulegen, die entscheidet.
 
 ## § 146
 <!-- {"label":"§ 146","id":"LBG40004872","since":"2005-02-01"} -->
@@ -1797,12 +1794,12 @@ Wurde das Wahlergebnis nicht angefochten oder über eine Beschwerde rechtskräft
 (2) Die Vorsitzende oder der Vorsitzende der Wahlkommission hat das Wahlergebnis mündlich zu verkünden.
 
 ## § 148
-<!-- {"label":"§ 148","id":"LBG40004874","since":"2005-02-01"} -->
+<!-- {"label":"§ 148","id":"LBG40015462","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 148**
 **Anfechtung der Wahl der Bezirksjägermeisterin oder des Bezirksjägermeisters und der Stellvertretung**
 (1) Das Wahlergebnis kann von allen Delegierten sowohl wegen behaupteter Unrichtigkeit der Ermittlung des Wahlergebnisses, als auch wegen angeblich gesetzwidriger Vorgänge im Wahlverfahren, die auf das Wahlergebnis von Einfluss waren, mit Beschwerden angefochten werden.
-(2) Beschwerden sind innerhalb von acht Tagen nach Verkündung des Wahlergebnisses (§ 147 Abs. 2) schriftlich bei der Bezirksverwaltungsbehörde (im Jagdbezirk Eisenstadt bei der Bezirkshauptmannschaft Eisenstadt-Umgebung) einzubringen und binnen drei Tagen samt den dazugehörigen Wahlakten der Landesregierung vorzulegen, die endgültig entscheidet.
+(2) Beschwerden sind innerhalb von acht Tagen nach Verkündung des Wahlergebnisses (§ 147 Abs. 2) schriftlich bei der Bezirksverwaltungsbehörde (im Jagdbezirk Eisenstadt bei der Bezirkshauptmannschaft Eisenstadt-Umgebung) einzubringen und binnen drei Tagen samt den dazugehörigen Wahlakten der Landesregierung vorzulegen, die entscheidet.
 
 ## § 149
 <!-- {"label":"§ 149","id":"LBG40004875","since":"2005-02-01"} -->
@@ -1812,7 +1809,7 @@ Wurde das Wahlergebnis nicht angefochten oder über eine Beschwerde rechtskräft
 Die näheren Bestimmungen über die Durchführung der Wahlen sind durch Verordnung der Landesregierung zu erlassen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"LBG40004876","since":"2005-02-01"} -->
+<!-- {"label":"§ 150","id":"LBG40015463","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **3. Abschnitt**
 **Wahl der übrigen Organe des Landesjagdverbandes**
@@ -1820,7 +1817,7 @@ Die näheren Bestimmungen über die Durchführung der Wahlen sind durch Verordnu
 **Wahlrecht und Wählbarkeit**
 (1) Wahlberechtigt zur Vornahme der in § 127 Abs. 2 angeführten Wahlen sind die in den Landesjagdtag entsendeten Delegierten.
 (2) Wählbar bei den gemäß § 127 Abs. 2 vorzunehmenden Wahlen sind alle gemäß § 137 Abs. 2 wählbaren Verbandsmitglieder, die die österreichische Staatsbürgerschaft besitzen, gleichgültig welchem Bezirksjagdtag sie angehören.
-(3) Die Verbandsanwältin oder der Verbandsanwalt und die Vertretung müssen rechtskundig sein, desgleichen die Vorsitzenden des Ehrenrates und deren Ersatzmitglieder.
+(3) Die Verbandsanwältin oder der Verbandsanwalt und die Vertretung müssen rechtskundig sein, desgleichen die oder der Vorsitzende des Ehrensenates und deren Ersatzmitglieder.
 
 ## § 151
 <!-- {"label":"§ 151","id":"LBG40004877","since":"2005-02-01"} -->
@@ -1830,7 +1827,7 @@ Die näheren Bestimmungen über die Durchführung der Wahlen sind durch Verordnu
 Zur Durchführung und Leitung der Wahlen, zur Entscheidung über das Wahlrecht und die Wählbarkeit sowie zur Feststellung des Wahlergebnisses ist eine Wahlkommission zu bestellen. Diese besteht aus dem Vorstand oder der Stellvertretung der für das Jagdwesen zuständigen Abteilung des Amtes der Landesregierung als Vorsitzende oder Vorsitzenden und vier weiteren Mitgliedern, die vom Vorsitz auf Vorschlag des Vorstandes des Landesjagdverbandes zu bestellen sind. Die Bestimmungen der §§ 139 Abs. 2 und 3 und 140 gelten sinngemäß.
 
 ## § 152
-<!-- {"label":"§ 152","id":"LBG40004878","since":"2005-02-01"} -->
+<!-- {"label":"§ 152","id":"LBG40015464","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 152**
 **Wahlvorschläge**
@@ -1841,7 +1838,7 @@ Zur Durchführung und Leitung der Wahlen, zur Entscheidung über das Wahlrecht u
 - 4. von acht Mitgliedern und Ersatzmitgliedern des Ausschusses,
 - 5. von drei Mitgliedern und Ersatzmitgliedern des Finanzkontrollausschusses,
 - 6. von drei Mitgliedern und Ersatzmitgliedern des Ehrensenates, wobei die oder der an erster Stelle genannte Kandidatin oder Kandidat als Vorsitz, die oder der an zweiter Stelle genannte als deren oder dessen Stellvertretung gewählt gilt,
-- 7. von fünf Mitgliedern und Ersatzmitgliedern des Beschwerdesenates, wobei die oder der an erster Stelle genannte Kandidatin oder Kandidat als Vorsitz, die oder der an zweiter Stelle genannte als deren oder dessen Stellvertretung gewählt gilt,
+- 7. (Anm.: entfallen mit LGBl. Nr. 79/2013)
 - 8. der Verbandsanwältin oder des Verbandsanwaltes und der zwei Ersatzmitglieder.
 (2) Ein Drittel der Delegierten kann für alle oder für einzelne der in Abs. 1 genannten Organe eigene Wahlvorschläge erstatten.
 (3) Die Wahlvorschläge nach Abs. 1 und 2 sind spätestens vier Wochen vor der Wahl bei der Wahlkommission gemäß § 151 schriftlich einzubringen. Fällt das Ende dieser Frist auf einen Sonn- oder Feiertag, so ist der Arbeitstag danach als letzter Tag der Frist anzusehen. Nicht rechtzeitig eingebrachte Wahlvorschläge sind von der Wahlkommission als nicht zulässig zu bezeichnen. Zulässige Wahlvorschläge sind an der Amtstafel des Amtes der Landesregierung spätestens ab dem dritten Tag vor dem Wahltag kundzumachen. Hiebei sind überzählige Bewerberinnen und Bewerber für Organe gemäß Abs. 1 Z 3 bis 8 zu streichen.
@@ -1893,14 +1890,14 @@ Die Landesjägermeisterin oder der Landesjägermeister und die Stellvertretung s
 Die näheren Bestimmungen über die Durchführung der Wahlen sind durch Verordnung der Landesregierung zu erlassen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"LBG40004884","since":"2005-02-01"} -->
+<!-- {"label":"§ 159","id":"LBG40015465","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **4. Abschnitt**
 **Disziplinarrecht**
 **§ 159**
 **Ahndung der Vergehen gegen die Standespflichten**
-(1) Vergehen von Personen gegen die Standespflichten, die zum Zeitpunkt des Begehens Verbandsmitglieder waren, werden vom Ehrenrat mit Disziplinarstrafen geahndet, wenn die Vergehen nicht länger als fünf Jahre vom Zeitpunkt der ersten Verfolgungshandlung (Ladung, Vernehmung usw.) zurückliegen.
-(2) Der Verfolgung durch den Ehrenrat steht der Umstand, dass dieselbe Handlung oder Unterlassung auch von einem Gericht oder einer Verwaltungsbehörde zu bestrafen ist, nicht entgegen.
+(1) Vergehen von Personen gegen die Standespflichten, die zum Zeitpunkt des Begehens Verbandsmitglieder waren, werden vom Ehrensenat mit Disziplinarstrafen geahndet, wenn die Vergehen nicht länger als fünf Jahre vom Zeitpunkt der ersten Verfolgungshandlung (Ladung, Vernehmung usw.) zurückliegen.
+(2) Der Verfolgung durch den Ehrensenat steht der Umstand, dass dieselbe Handlung oder Unterlassung auch von einem ordentlichen Gericht oder einer Verwaltungsbehörde zu bestrafen ist, nicht entgegen.
 (3) Die Standespflichten werden verletzt, wenn ein Verbandsmitglied
 - 1. gegen die Weidgerechtigkeit verstoßen hat. Ein solcher Verstoß ist anzunehmen bei Verletzung der §§ 137 bis 139 StGB sowie folgender Bestimmungen dieses Gesetzes: §§ 21, 63 Abs. 1 und 3, 70 Abs. 1, 82 bis 85, 87 Abs. 1 in Verbindung mit § 184 Abs. 1 Z 10, 93, 94, 96, 97, 98, 99, 102, 103 und 109;
 - 2. auf andere Weise das Ansehen der Jägerschaft gröblich verletzt hat.
@@ -1921,22 +1918,20 @@ Disziplinarstrafen sind die Ermahnung und die Geldbuße bis zu 3.600 Euro.
 (2) Hat das Verbandsmitglied durch eine Tat oder durch mehrere selbständige Taten mehrere Standespflichtverletzungen begangen und wird über diese Standespflichtverletzungen gleichzeitig erkannt, so ist nur eine Strafe zu verhängen, die nach der schwersten Standespflichtverletzung zu bemessen ist. Die weiteren Verletzungen der Standespflichten sind als Erschwerungsgründe zu werten.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40004887","since":"2005-02-01"} -->
+<!-- {"label":"§ 162","id":"LBG40015480","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 162**
 **Verbindung des Disziplinarverfahrens gegen mehrere Beschuldigte**
-Sind an einer Standespflichtverletzung mehrere Verbandsmitglieder beteiligt, so ist das Disziplinarverfahren vor dem Ehrenrat für alle Beteiligten gemeinsam durchzuführen.
+Sind an einer Standespflichtverletzung mehrere Verbandsmitglieder beteiligt, so ist das Disziplinarverfahren vor dem Ehrensenat für alle Beteiligten gemeinsam durchzuführen.
 
 ## § 163
-<!-- {"label":"§ 163","id":"LBG40004888","since":"2005-02-01"} -->
+<!-- {"label":"§ 163","id":"LBG40015466","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 163**
-**Ehrenrat**
-(1) Der Ehrenrat entscheidet in erster Instanz durch den Ehrensenat, in zweiter Instanz durch den Beschwerdesenat.
-(2) Der Ehrensenat besteht aus einem rechtskundigen Vorsitz und zwei Beisitzerinnen oder Beisitzern, der Beschwerdesenat aus einem rechtskundigen Vorsitz und vier Beisitzerinnen oder Beisitzern. Im Falle der Verhinderung eines Senatsmitgliedes hat ein Ersatzmitglied an dessen Stelle zu treten. Die Mitglieder des Ehrenrates sind in Ausübung ihres Amtes an keine Weisung gebunden.
-(3) Ehrensenat und Beschwerdesenat werden durch ihre Vorsitzenden einberufen.
-(4) Die Senate haben mit Stimmenmehrheit zu entscheiden. Eine Stimmenthaltung ist unzulässig. Die oder der Vorsitzende hat die Stimme zuletzt abzugeben.
-(5) Die Mitglieder des Ehrenrates, die Verbandsanwältin oder der Verbandsanwalt und deren Ersatzmitglieder sind verpflichtet, über die in Ausübung ihrer Funktion zu ihrer Kenntnis gelangenden Tatsachen Stillschweigen zu bewahren.
+**Ehrensenat**
+(1) Der Ehrensenat besteht aus einem rechtskundigen Vorsitz und zwei Beisitzerinnen und Beisitzer. Im Falle der Verhinderung eines Senatsmitgliedes hat ein Ersatzmitglied an dessen Stelle zu treten. Die Mitglieder des Ehrensenates sind in Ausübung ihres Amtes an keine Weisung gebunden.
+(2) Der Ehrensenat wird durch die Vorsitzende oder den Vorsitzenden einberufen und entscheidet mit Stimmenmehrheit. Eine Stimmenthaltung ist unzulässig. Die oder der Vorsitzende hat die Stimme zuletzt abzugeben.
+(3) Die Mitglieder des Ehrensenates, die Verbandsanwältin oder der Verbandsanwalt und deren Ersatzmitglieder sind verpflichtet, über die in Ausübung ihrer Funktion zu ihrer Kenntnis gelangenden Tatsachen Stillschweigen zu bewahren.
 
 ## § 164
 <!-- {"label":"§ 164","id":"LBG40004889","since":"2005-02-01"} -->
@@ -1953,11 +1948,11 @@ Parteien im Disziplinarverfahren sind die oder der Beschuldigte und die Verbands
 Die Verbandsanwältin oder der Verbandsanwalt hat jedes Vergehen gegen die Standespflichten, das ihr oder ihm zur Kenntnis gelangt, auf die Voraussetzungen für ein Disziplinarverfahren zu prüfen und sodann die Unterlagen mit den Anträgen dem Ehrensenat zu übermitteln. Die Verbandsanwältin oder der Verbandsanwalt hat der Landesjägermeisterin oder dem Landesjägermeister alle Anträge mitzuteilen.
 
 ## § 166
-<!-- {"label":"§ 166","id":"LBG40004891","since":"2005-02-01"} -->
+<!-- {"label":"§ 166","id":"LBG40015467","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 166**
 **Verteidigung**
-(1) Die oder der Beschuldigte kann sich selbst verteidigen oder sich durch eine Rechtsanwältin oder einen Rechtsanwalt, eine Verteidigerin oder einen Verteidiger in Strafsachen oder ein Verbandsmitglied verteidigen lassen.
+(1) Die oder der Beschuldigte kann sich vor dem Ehrensenat selbst verteidigen oder sich durch eine Rechtsanwältin oder einen Rechtsanwalt, eine Verteidigerin oder einen Verteidiger in Strafsachen oder ein Verbandsmitglied verteidigen lassen.
 (2) Die Bestellung einer Verteidigung schließt nicht aus, dass die oder der Beschuldigte im eigenen Namen Erklärungen abgibt.
 (3) Die Verteidigung ist über alle ihr in dieser Eigenschaft zukommenden Mitteilungen zur Verschwiegenheit verpflichtet.
 
@@ -1970,26 +1965,25 @@ Die Verbandsanwältin oder der Verbandsanwalt hat jedes Vergehen gegen die Stand
 (2) Sofern die oder der Beschuldigte eine Verteidigung bestellt hat, sind sämtliche Schriftstücke auch der Verteidigerin oder dem Verteidiger zu eigenen Handen zuzustellen.
 
 ## § 168
-<!-- {"label":"§ 168","id":"LBG40004893","since":"2005-02-01"} -->
+<!-- {"label":"§ 168","id":"LBG40015468","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 168**
-**Ordentliches Verfahren vor dem Ehrenrat; Disziplinarverfahren**
-Soweit in diesem Abschnitt nichts anderes bestimmt ist, ist auf das Disziplinarverfahren das AVG 1991 mit Ausnahme der §§ 2, 3, 4, 12, 42 Abs. 1 und 2, 51, 57, 63 Abs. 1, 64 Abs. 2, 68 Abs. 2 und 3, 75, 76, 77, 78, 79 und 80 sowie das Zustellgesetz, BGBl. Nr. 200/1982, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 65/2002, mit Ausnahme der §§ 2 und 25 anzuwenden.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 169
-<!-- {"label":"§ 169","id":"LBG40004894","since":"2005-02-01"} -->
+<!-- {"label":"§ 169","id":"LBG40015469","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 169**
 **Verfahren vor dem Ehrensenat**
 (1) Die oder der Vorsitzende des Ehrensenates hat nach Einlangen der Disziplinaranzeige den Ehrensenat zur Entscheidung darüber einzuberufen, ob ein Disziplinarverfahren durchzuführen ist. Notwendige Ermittlungen sind von der Landesgeschäftsstelle im Auftrag des Ehrensenates durchzuführen.
-(2) Wurde das Verbandsmitglied wegen einer gerichtlich oder verwaltungsbehördlich strafbaren Handlung rechtskräftig verurteilt und erschöpft sich die Standespflichtverletzung in der Verwirklichung des strafbaren Tatbestandes, so kann von der Durchführung eines Disziplinarverfahrens Abstand genommen werden, wenn anzunehmen ist, dass die Verhängung einer Disziplinarstrafe nicht erforderlich ist, um das Verbandsmitglied von der Begehung weiterer Standespflichtverletzungen abzuhalten.
+(2) Wurde das Verbandsmitglied wegen einer vor den ordentlichen Gerichten oder verwaltungsbehördlich strafbaren Handlung rechtskräftig verurteilt und erschöpft sich die Standespflichtverletzung in der Verwirklichung des strafbaren Tatbestandes, so kann von der Durchführung eines Disziplinarverfahrens Abstand genommen werden, wenn anzunehmen ist, dass die Verhängung einer Disziplinarstrafe nicht erforderlich ist, um das Verbandsmitglied von der Begehung weiterer Standespflichtverletzungen abzuhalten.
 (3) Hat der Ehrensenat die Durchführung eines Disziplinarverfahrens beschlossen, so ist dieser Beschluss dem beschuldigten Verbandsmitglied und der Verbandsanwältin oder dem Verbandsanwalt zuzustellen. Gegen die Einleitung des Disziplinarverfahrens ist kein Rechtsmittel zulässig.
 
 ## § 170
-<!-- {"label":"§ 170","id":"LBG40004895","since":"2005-02-01"} -->
+<!-- {"label":"§ 170","id":"LBG40015470","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 170**
-**Verhandlung; mündliche Verkündung des Erkenntnisses**
+**Verhandlung; mündliche Verkündung der Disziplinarentscheidung**
 (1) Ist der Sachverhalt ausreichend geklärt, so hat der Ehrensenat die mündliche Verhandlung anzuberaumen (Verhandlungsbeschluss) und zu dieser die Parteien sowie die in Betracht kommenden Zeuginnen und Zeugen und Sachverständigen zu laden. Die mündliche Verhandlung ist so anzuberaumen, dass zwischen ihr und der Zustellung des Beschlusses ein Zeitraum von mindestens zwei Wochen liegt.
 (2) Im Verhandlungsbeschluss sind die Anschuldigungspunkte bestimmt anzuführen. Gegen den Verhandlungsbeschluss ist kein Rechtsmittel zulässig.
 (3) Im Verhandlungsbeschluss ist der oder dem Beschuldigten die Zusammensetzung des Senates bekannt zu geben. Auf Verlangen dürfen bei der mündlichen Verhandlung bis zu drei Verbandsmitglieder als Vertrauenspersonen anwesend sein. Die mündliche Verhandlung ist ansonsten nicht öffentlich.
@@ -2001,7 +1995,7 @@ Soweit in diesem Abschnitt nichts anderes bestimmt ist, ist auf das Disziplinarv
 (9) Nach Schluss des Beweisverfahrens ist der Verbandsanwältin oder dem Verbandsanwalt das Wort zu erteilen. Die Verbandsanwältin oder der Verbandsanwalt hat hierauf die Ergebnisse der Beweisführung zusammenzufassen sowie die Anträge zu stellen und zu begründen.
 (10) Nach der Verbandsanwältin oder dem Verbandsanwalt ist der oder dem Beschuldigten das Wort zu erteilen. Findet die Verbandsanwältin oder der Verbandsanwalt hierauf etwas zu erwidern, so hat die oder der Beschuldigte jedenfalls das Schlusswort.
 (11) Nach Schluss der mündlichen Verhandlung hat sich der Senat zur Beratung zurückzuziehen.
-(12) Unmittelbar nach dem Beschluss des Senates ist das Erkenntnis samt den wesentlichen Gründen mündlich zu verkünden.
+(12) Unmittelbar nach dem Beschluss des Senates ist die Entscheidung samt den wesentlichen Gründen mündlich zu verkünden.
 
 ## § 171
 <!-- {"label":"§ 171","id":"LBG40004896","since":"2005-02-01"} -->
@@ -2011,79 +2005,68 @@ Soweit in diesem Abschnitt nichts anderes bestimmt ist, ist auf das Disziplinarv
 Der Vorsitz ist berechtigt, bei Vorliegen besonderer Gründe die mündliche Verhandlung zu unterbrechen oder zu vertagen. Wurde die Verhandlung vertagt, so hat der Vorsitz bei der Wiederaufnahme der Verhandlung die wesentlichen Vorgänge der vertagten Verhandlung nach dem Protokoll und den sonst zu berücksichtigenden Akten mündlich vorzutragen.
 
 ## § 172
-<!-- {"label":"§ 172","id":"LBG40004897","since":"2005-02-01"} -->
+<!-- {"label":"§ 172","id":"LBG40015471","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 172**
-**Disziplinarerkenntnis**
-(1) Der Ehrensenat hat bei der Beschlussfassung über das Disziplinarerkenntnis nur auf das Rücksicht zu nehmen, was in der mündlichen Verhandlung hervorgekommen ist.
-(2) Das Disziplinarerkenntnis hat auf Schuldspruch oder Freispruch zu lauten und im Falle eines Schuldspruches die Strafe festzusetzen.
-(3) Eine schriftliche Ausfertigung des Disziplinarerkenntnisses ist den Parteien längstens innerhalb von vier Wochen zuzustellen. Eine Zustellung kann unterbleiben, wenn die Parteien ausdrücklich darauf verzichten.
+**Disziplinarentscheidung**
+(1) Der Ehrensenat hat bei der Beschlussfassung über seine Entscheidung nur auf das Rücksicht zu nehmen, was in der mündlichen Verhandlung hervorgekommen ist.
+(2) Die Entscheidung des Ehrensenates hat auf Schuldspruch oder Freispruch zu lauten und im Falle eines Schuldspruches die Strafe festzusetzen.
+(3) Eine schriftliche Ausfertigung der Entscheidung ist den Parteien längstens innerhalb von vier Wochen zuzustellen. Eine Zustellung kann unterbleiben, wenn die Parteien ausdrücklich darauf verzichten.
 
 ## § 173
-<!-- {"label":"§ 173","id":"LBG40004898","since":"2005-02-01"} -->
+<!-- {"label":"§ 173","id":"LBG40015472","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 173**
-**Beschwerderecht; Verfahren vor dem Beschwerdesenat**
-(1) Gegen den Schuldspruch und das Strafausmaß können die oder der Beschuldigte und die Verbandsanwältin oder der Verbandsanwalt, gegen die auferlegten Verfahrenskosten die oder der Beschuldigte und gegen die Einstellung des Verfahrens sowie gegen einen Freispruch die Verbandsanwältin oder der Verbandsanwalt Beschwerde an den Beschwerdesenat erheben.
-(2) Die Beschwerde ist binnen zwei Wochen nach Zustellung des Erkenntnisses des Ehrensenates bei der Landesgeschäftsstelle des Landesjagdverbandes schriftlich, telegrafisch oder fernschriftlich einzubringen.
-(3) Die Beschwerde hat das Disziplinarerkenntnis zu bezeichnen, gegen das sie sich richtet, und einen begründeten Beschwerdeantrag zu enthalten.
-(4) Eine Beschwerde ist nicht mehr zulässig, wenn eine Partei nach Zustellung oder Verkündung des Erkenntnisses ausdrücklich auf die Beschwerde verzichtet hat.
+**Beschwerderecht**
+Gegen einen Bescheid des Ehrensenates können sowohl die oder der Beschuldigte als auch die Verbandsanwältin oder der Verbandsanwalt Beschwerde an das Landesverwaltungsgericht erheben.
 
 ## § 174
-<!-- {"label":"§ 174","id":"LBG40004899","since":"2005-02-01"} -->
+<!-- {"label":"§ 174","id":"LBG40015473","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 174**
-**Wirkung der Beschwerde; Verfahren vor dem Beschwerdesenat**
-(1) Rechtzeitig eingebrachte Beschwerden haben aufschiebende Wirkung.
-(2) Für das Verfahren vor dem Beschwerdesenat gelten die Bestimmungen der §§ 169 bis 172 sinngemäß.
-(3) In der Entscheidung über eine rechtzeitig eingebrachte Beschwerde kann der Beschwerdesenat bei Überwiegen berücksichtigungswürdiger Umstände die verhängte Strafe in eine mildere Strafe umwandeln oder ganz nachsehen; das gleiche gilt, wenn innerhalb der Beschwerdefrist ein Ansuchen um Nachsicht oder Milderung der Strafe gestellt wird.
-(4) Auf Grund einer von der oder dem Beschuldigten erhobenen Beschwerde darf das Disziplinarerkenntnis nicht zu seinen Ungunsten abgeändert werden.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 175
-<!-- {"label":"§ 175","id":"LBG40004900","since":"2005-02-01"} -->
+<!-- {"label":"§ 175","id":"LBG40015474","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 175**
-**Wiederaufnahme des Verfahrens; Wiedereinsetzung in den vorigen Stand**
-(1) Vor der Entscheidung über die Wiederaufnahme des Verfahrens oder über die Wiedereinsetzung in den vorigen Stand sind die Parteien zu hören.
-(2) § 69 Abs. 2 und 3 AVG 1991 ist mit der Maßgabe anzuwenden, dass die mit drei Jahren festgesetzten Fristen im Disziplinarverfahren zehn Jahre betragen.
-(3) Die Wiederaufnahme eines Verfahrens zum Nachteil der oder des Beschuldigten ist nur innerhalb der im § 159 Abs. 1 festgelegten Frist zulässig. Im Falle der Wiederaufnahme des Verfahrens auf Antrag der oder des Beschuldigten und im Falle der Wiedereinsetzung in den vorigen Stand darf über die Beschuldigte oder den Beschuldigten keine strengere Strafe als die bereits verhängte Strafe ausgesprochen werden.
-(4) Durch die Verfügung der Wiederaufnahme des Verfahrens und die Bewilligung der Wiedereinsetzung in den vorigen Stand wird das frühere Erkenntnis nicht aufgehoben.
+(Anm.: entfallen mit LGBl. Nr. 79/2013)
 
 ## § 176
-<!-- {"label":"§ 176","id":"LBG40004901","since":"2005-02-01"} -->
+<!-- {"label":"§ 176","id":"LBG40015475","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 176**
 **Vollstreckung**
-(1) Der Vorsitz des Ehrensenates hat nach Rechtskraft des Disziplinarerkenntnisses den Vollzug der Disziplinarstrafe zu veranlassen.
-(2) Die Strafen sind in einen Standesausweis beim Landesjagdverband einzutragen. So lange die Eintragung besteht, ist die Abschrift des Erkenntnisses aufzubewahren.
-(3) Die Geldbuße und die Verfahrenskosten sind innerhalb von vier Wochen nach Rechtskraft des Erkenntnisses von der oder dem Bestraften beim Landesjagdverband in Eisenstadt zu erlegen.
+(1) Der Vorsitz des Ehrensenates hat nach Rechtskraft der Disziplinarentscheidung den Vollzug der Disziplinarstrafe zu veranlassen.
+(2) Die Strafen sind in einen Standesausweis beim Landesjagdverband einzutragen. So lange die Eintragung besteht, ist die Abschrift der Disziplinarentscheidung aufzubewahren.
+(3) Die Geldbuße und die Verfahrenskosten sind innerhalb von vier Wochen nach Rechtskraft der Disziplinarentscheidung von der oder dem Bestraften beim Landesjagdverband in Eisenstadt zu erlegen.
 (4) Bei Nichteinhaltung der Erlagsfrist kann an die für die Ersatzpflichtige oder den Ersatzpflichtigen zuständige Bezirksverwaltungsbehörde das Ersuchen um Einbringung der Geldbuße und der Kosten gestellt werden.
 (5) Bei der Hereinbringung einer Geldbuße ist auf die persönlichen Verhältnisse und die wirtschaftliche Leistungsfähigkeit des Verbandsmitgliedes Bedacht zu nehmen.
 (6) Der Ehrensenat darf die Abstattung einer Geldbuße in höchstens 36 Monatsraten bewilligen.
-(7) Rechtskräftige Erkenntnisse gemäß § 160 sind der zuständigen Bezirksverwaltungsbehörde bekannt zu geben.
+(7) Rechtskräftige Disziplinarentscheidungen gemäß § 160 sind der zuständigen Bezirksverwaltungsbehörde bekannt zu geben.
 (8) Die eingegangenen Geldbußen sind für Zwecke des Landesjagdverbandes zu verwenden. Die näheren Bestimmungen darüber sind in den Satzungen des Landesjagdverbandes zu treffen.
 
 ## § 177
-<!-- {"label":"§ 177","id":"LBG40004902","since":"2005-02-01"} -->
+<!-- {"label":"§ 177","id":"LBG40015476","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 177**
 **Kosten des Disziplinarverfahrens**
 (1) Die Kosten des Verfahrens einschließlich der Reisegebühren und der Gebühren für Dolmetscherinnen oder Dolmetscher, Sachverständige und Zeuginnen oder Zeugen sind vom Landesjagdverband zu tragen, wenn
 - 1. das Verfahren eingestellt oder
 - 2. die oder der Beschuldigte freigesprochen wird.
-(2) Wird über die Beschuldigte oder den Beschuldigten vom Ehrenrat eine Disziplinarstrafe verhängt, so ist im Erkenntnis auszusprechen, ob und inwieweit sie oder er mit Rücksicht auf den von ihr oder ihm verursachten Verfahrensaufwand, ihre oder seine persönlichen Verhältnisse oder wirtschaftliche Leistungsfähigkeit die Kosten des Verfahrens zu ersetzen hat; dasselbe gilt, wenn im Schuldspruch von der Verhängung einer Disziplinarstrafe abgesehen wird. Die aus der Beiziehung einer Verteidigerin oder eines Verteidigers erwachsenden Kosten hat in allen Fällen die oder der Beschuldigte zu tragen; ebenso die Kosten der Veröffentlichung rechtskräftiger Disziplinarerkenntnisse.
+(2) Wird über die Beschuldigte oder den Beschuldigten vom Ehrensenat eine Disziplinarstrafe verhängt, so ist in der Entscheidung auszusprechen, ob und inwieweit sie oder er mit Rücksicht auf den von ihr oder ihm verursachten Verfahrensaufwand, ihre oder seine persönlichen Verhältnisse oder wirtschaftliche Leistungsfähigkeit die Kosten des Verfahrens zu ersetzen hat; dasselbe gilt, wenn im Schuldspruch von der Verhängung einer Disziplinarstrafe abgesehen wird. Die aus der Beiziehung einer Verteidigerin oder eines Verteidigers erwachsenden Kosten hat in allen Fällen die oder der Beschuldigte zu tragen; ebenso die Kosten der Veröffentlichung rechtskräftiger Disziplinarentscheidungen.
 (3) Hinsichtlich der Gebühren der Dolmetscherinnen und Dolmetscher, Sachverständigen und Zeuginnen oder Zeugen ist das Gebührenanspruchsgesetz 1975, BGBl. Nr. 136, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 1/2004, sinngemäß anzuwenden.
-(4) Die Kosten des Beschwerdeverfahrens sind der Beschwerdeführerin oder dem Beschwerdeführer nicht aufzuerlegen, wenn der Beschwerde auch nur teilweise Folge gegeben oder die Strafe gemäß § 174 Abs. 3 abgeändert wird.
+(4) Die Kosten des Beschwerdeverfahrens sind der Beschwerdeführerin oder dem Beschwerdeführer nicht aufzuerlegen, wenn der Beschwerde auch nur teilweise Folge gegeben oder die Strafe gemäß vom Landesverwaltungsgericht abgeändert wird.
 (5) Wird einem Antrag der oder des Bestraften auf Wiederaufnahme des Verfahrens nicht stattgegeben, so gelten hinsichtlich der Verpflichtung zur Tragung der Verfahrenskosten sinngemäß die vorhergehenden Bestimmungen.
 (6) Von der Eintreibung des Kostenbeitrages ist abzusehen, wenn mit Grund angenommen werden kann, dass dies erfolglos wäre.
 
 ## § 178
-<!-- {"label":"§ 178","id":"LBG40004903","since":"2005-02-01"} -->
+<!-- {"label":"§ 178","id":"LBG40015477","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 178**
 **Personal- und Sachaufwand**
-(1) Für die Sacherfordernisse der Senate und für die Besorgung ihrer Kanzleigeschäfte hat die Landesgeschäftsstelle aufzukommen.
-(2) Die Leitung der Landesgeschäftsstelle hat für die Verhandlungen vor dem Ehrenrat geeignete Schriftführerinnen oder Schriftführer beizustellen.
+(1) Für die Sacherfordernisse des Ehrensenates und für die Besorgung ihrer Kanzleigeschäfte hat die Landesgeschäftsstelle aufzukommen.
+(2) Die Leitung der Landesgeschäftsstelle hat für die Verhandlungen vor dem Ehrensenat geeignete Schriftführerinnen oder Schriftführer beizustellen.
 
 ## § 179
 <!-- {"label":"§ 179","id":"LBG40004904","since":"2005-02-01"} -->
@@ -2272,7 +2255,7 @@ zu verwenden.
 (4) Die bis zum Ende der Jagdperiode nicht verbrauchten Mittel sind dem Land abzuführen.
 
 ## § 192
-<!-- {"label":"§ 192","id":"LBG40009954","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
+<!-- {"label":"§ 192","id":"LBG40015478","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **XVI. Hauptstück**
 **Wirksamkeitsbeginn und außer Kraft tretende Vorschriften**
@@ -2281,9 +2264,10 @@ zu verwenden.
 (1) Dieses Gesetz tritt am 1. Februar 2005 in Kraft.
 (2) (Verfassungsbestimmung) Mit Inkrafttreten dieses Gesetzes tritt das Bgld. Jagdgesetz 1988, LGBl. Nr. 11/1989, zuletzt geändert mit Landesgesetz LGBl. Nr. 94/2002, außer Kraft.
 (3) Die Änderungen des Inhaltsverzeichnisses und des § 188 Abs. 5, in der Fassung des Gesetzes LGBl. Nr. 10/2010, treten mit 1. Jänner 2010 in Kraft.
+(4) Das Inhaltsverzeichnis, § 26 Abs. 5, § 31 Abs. 2, 8 und 11, § 37 Abs. 2, § 41 Abs. 4, § 43 Abs. 2, § 47 Abs. 5, § 50 Abs. 2, § 56 Abs. 2, § 87 Abs. 9, § 95 Abs. 1, § 119 Abs. 4, § 121 Abs. 1,§§ 126, 127 Abs. 1 und 2, § 129 Abs. 2 Z 4, § 130 Abs. 3, § 135 Abs. 3, § 141 Abs. 1, § 145 Abs. 2, § 148 Abs. 2, § 150 Abs. 3, § 159 Abs. 1 und 2, §§ 162, 163, 166, 169 Abs. 2, die Überschrift zu § 170, § 170 Abs. 12, die Überschrift zu § 172, § 172 Abs. 1 bis 3, §§ 173, 176 Abs. 1 bis 3 und 7, § 177 Abs. 2 und 4, § 178 Abs. 1 und 2 und § 193 Abs. 8 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 29 Abs. 3, § 52 Abs. 4, § 119 Abs. 5, § 129 Abs. 2 Z 5, § 152 Abs. 1 Z 7, §§ 168, 174 und 175.
 
 ## § 193
-<!-- {"label":"§ 193","id":"LBG40008500","since":"2008-04-16","amended_by":"LGBl. Nr. 37/2008"} -->
+<!-- {"label":"§ 193","id":"LBG40015479","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **XVII. Hauptstück**
 **Übergangs- und Schlussbestimmungen**
@@ -2296,3 +2280,4 @@ zu verwenden.
 (5) Personen, die im Zeitpunkt des Inkrafttretens dieses Gesetzes ein Gehege führen, das in der Größe nicht den Vorschriften des § 3 Abs. 2 und 3 bzw. des § 11 entspricht, dürfen dieses weiter führen; die übrigen die Gehege betreffenden Bestimmungen sind anzuwenden.
 (6) Vor dem Inkrafttreten dieses Gesetzes auf Grund des Bgld. Jagdgesetzes 1988 ausgegebene und noch nicht gebrauchte Jagdgastkarten können abweichend von § 65 Abs. 3 mit der nach § 65 Abs. 3 Bgld. Jagdgesetz 1988 vorgesehen gewesenen Geltungsdauer (eintägig oder für einen Zeitraum von 14 Tagen) bis 31. Jänner 2007 weiter verwendet werden.
 (7) § 119 Abs. 5 in der Fassung der Novelle 37/2008 ist auf die im Zeitpunkt seines Inkrafttretens anhängigen Verfahren anzuwenden.
+(8) Am 31. Dezember 2013 bei einem ordentlichen Gericht anhängige Entschädigungsverfahren nach § 119 sind nach den Vorschriften vor LGBl. Nr. 79/2013 zu beenden.

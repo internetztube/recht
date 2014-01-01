@@ -60,7 +60,7 @@ wild wachsende Pflanzen und frei lebende Tiere und deren natürliche Lebensräum
 - 6. Maßnahmen zur Vermeidung des Verschüttens von Saat- und Erntegut.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40005614","since":"2005-03-01"} -->
+<!-- {"label":"§ 4","id":"LBG40015434","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 4**
 **Bewilligungspflicht**
@@ -76,7 +76,7 @@ wild wachsende Pflanzen und frei lebende Tiere und deren natürliche Lebensräum
 - 7. eine Darstellung der Bedingungen des Ausbringens (Zielsetzungen, Zeitplan für das Ausbringen, Methoden des Ausbringens, Anzahl der GVO sowie, wenn im Rahmen der gentechnikrechtlichen Zulassung insofern Sicherheitsbedenken geäußert wurden, Verfahren der Entsorgung oder Zerstörung der GVO) und Angaben über allfällige Empfängerpflanzen;
 - 8. Angaben über die beabsichtigten Vorsichtsmaßnahmen.
 (4) Sind dem Antrag die in Abs. 3 geforderten Unterlagen nicht oder nicht vollständig angeschlossen, ist nach § 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 10/2004, vorzugehen.
-(5) Neben dem/der Antragsteller/in hat die Burgenländische Landesumweltanwaltschaft Parteistellung. Dieser sind die Unterlagen nach § 4 Abs. 3 zuzustellen. Sie ist berechtigt zum Schutz der Umwelt die Einhaltung der allgemeinen Vorschriften über das Ausbringen (§ 3 Abs. 1 und 2) als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof zu erheben.
+(5) Neben dem/der Antragsteller/in hat die Burgenländische Landesumweltanwaltschaft Parteistellung. Dieser sind die Unterlagen nach § 4 Abs. 3 zuzustellen. Sie ist berechtigt zum Schutz der Umwelt die Einhaltung der allgemeinen Vorschriften über das Ausbringen (§ 3 Abs. 1 und 2) als subjektives Recht im Verfahren geltend zu machen, Beschwerde an das Landesverwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40005615","since":"2005-03-01"} -->
@@ -114,13 +114,13 @@ Die Eigentümerin oder der Eigentümer oder die sonst Nutzungsberechtigten eines
 (3) Die Landesregierung hat mit Verordnung nähere Vorschriften über die Kontrolle, insbesondere über die von den Kontrollen erfassten Grundflächen sowie über die Anzahl der Kontrollen, zu erlassen, um die Einhaltung der Bestimmungen dieses Gesetzes und der darauf gegründeten Verwaltungsakte zu gewährleisten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40005619","since":"2005-03-01"} -->
+<!-- {"label":"§ 9","id":"LBG40015435","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 9**
 **Behördliche Wiederherstellungsaufträge**
-(1) Wurden GVO ohne Bewilligung ausgebracht oder wurden in Bescheiden gemäß § 5 angeordnete Auflagen nicht eingehalten, hat die Landesregierung unabhängig von einer Bestrafung derjenigen oder demjenigen, die oder der das Vorhaben rechtswidrig ausgeführt hat oder ausführen hat lassen (Verursacherin oder Verursacher), oder deren bzw. dessen Rechtsnachfolger unter Bedachtnahme auf den Grundsatz der Verhältnismäßigkeit aufzutragen:
+(1) Wurden GVO ohne Bewilligung ausgebracht oder wurden in Bewilligungen gemäß § 5 angeordnete Auflagen nicht eingehalten, hat die Landesregierung unabhängig von einer Bestrafung derjenigen oder demjenigen, die oder der das Vorhaben rechtswidrig ausgeführt hat oder ausführen hat lassen (Verursacherin oder Verursacher), oder deren bzw. dessen Rechtsnachfolger unter Bedachtnahme auf den Grundsatz der Verhältnismäßigkeit aufzutragen:
 - 1. die Wiederherstellung des vorherigen Zustands;
-- 2. die Herstellung des bescheidmäßigen Zustands oder
+- 2. die Herstellung des bewilligungskonformen Zustands oder
 - 3. die Herstellung eines den Zielsetzungen des § 1 bestmöglich entsprechenden Zustands, wenn weder Z 1 noch Z 2 möglich ist.
 (2) Ist diejenige oder derjenige, die oder der GVO ohne Bewilligung ausgebracht hat, nicht feststellbar oder kann der Verursacherin oder dem Verursacher oder deren bzw. dessen Rechtsnachfolger ein Auftrag gemäß Abs. 1 nicht erteilt werden, ist die Eigentümerin oder der Eigentümer des Grundstückes, auf dem die GVO ausgebracht worden sind, zu beauftragen, wenn sie oder er
 - 1. dem Ausbringen ausdrücklich oder konkludent zugestimmt hat oder
@@ -143,7 +143,7 @@ Ersatzansprüche des Grundeigentümers bleiben unberührt.
 (5) Die Behörde kann mit Bescheid natürliche Personen sowie juristische Personen mit Aufgaben der Überprüfung gemäß Abs. 1 betrauen, sofern diese Personen mit der Betrauung einverstanden sind. Für Untersuchungen dürfen nur akkreditierte oder vergleichbar qualifizierte Untersuchungsstellen herangezogen werden. Die übertragenen Aufgaben sind unter Leitung und Aufsicht der Behörde zu erfüllen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40005621","since":"2005-03-01"} -->
+<!-- {"label":"§ 11","id":"LBG40015436","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 11**
 **Entschädigung**
@@ -151,7 +151,7 @@ Ersatzansprüche des Grundeigentümers bleiben unberührt.
 Entschädigungspflichtig sind jene Personen, denen ein Auftrag gemäß § 9 Abs. 1 oder 2 erteilt worden ist.
 (2) Die Pflicht zur Entschädigung umfasst den durch die Maßnahme an Grund und Boden und dessen noch nicht geernteten Erzeugnissen sowie an Anpflanzungen und Kulturen verursachten Schaden. Soweit erntereife Bodenerzeugnisse verwertet werden können, ist der hiefür in gewöhnlichem Geschäftsverkehr erzielbare Wert bei der Ermittlung der Entschädigung in Abzug zu bringen. Wenn Schäden an noch nicht erntereifen Bodenerzeugnissen verursacht werden, ist der Schaden nach dem Wert zu ersetzen, den die Erzeugnisse zur Zeit der Ernte gehabt hätten. Der Aufwand, der der oder dem Geschädigten bis zur Ernte erwachsen wäre, ist dabei in Abzug zu bringen. Ferner ist zu berücksichtigen, ob die Erzeugnisse bis zur Ernte noch durch andere Einwirkungen, insbesondere Witterungseinflüsse, zu Schaden gekommen wären und ob der Schaden bei ordentlicher Wirtschaftsführung durch Wiederanbau im selben Jahr hätte ausgeglichen oder vermindert werden können. Erreichen die Schäden ein solches Ausmaß, dass ohne Umbruch und ohne neuerlichen Anbau ein entsprechender Ernteertrag nicht mehr zu erwarten ist, so sind die Kosten der für den Anbau erforderlichen Arbeit und das hiefür aufzuwendende Saatgut sowie den sich allfällig ergebenden Minderertrag des zweiten Anbaus zu ersetzen.
 (3) Der Entschädigungsanspruch erlischt, wenn die oder der Berechtigte ihn nicht innerhalb von zwei Monaten, nachdem sie oder er von dem Schaden Kenntnis erhalten hat oder bei gehöriger Sorgfalt hätte erhalten können, bei der Bezirksverwaltungsbehörde geltend macht, sofern sie oder er nicht nachzuweisen vermag, dass sie oder er durch ein unvorhergesehenes oder unabwendbares Ereignis ohne ihr oder sein Verschulden an der rechtzeitigen Geltendmachung behindert war.
-(4) Die Bezirksverwaltungsbehörde entscheidet über die Pflicht zur Leistung von Entschädigungen sowie über deren Höhe, sofern ein zivilrechtliches Übereinkommen zwischen den Beteiligten nicht zustande kommt. Über Berufungen entscheidet der Unabhängige Verwaltungssenat.
+(4) Die Bezirksverwaltungsbehörde entscheidet über die Pflicht zur Leistung von Entschädigungen sowie über deren Höhe, sofern ein zivilrechtliches Übereinkommen zwischen den Beteiligten nicht zustande kommt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40005622","since":"2005-03-01"} -->
@@ -185,13 +185,13 @@ Entschädigungspflichtig sind jene Personen, denen ein Auftrag gemäß § 9 Abs.
 (7) Die Landesregierung hat der Burgenländischen Landwirtschaftskammer die in Abs. 4 genannten Daten zu übermitteln, soweit dies eine wesentliche Voraussetzung zur Wahrung der der Kammer gesetzlich übertragenen Aufgaben bildet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40005624","since":"2005-03-01"} -->
+<!-- {"label":"§ 14","id":"LBG40015437","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 14**
 **Strafbestimmungen**
-(1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5.000,-- Euro, bei Vorliegen erschwerender Umstände und im Wiederholungsfall bis zu 10.000,-- Euro zu bestrafen, wer
+(1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5.000,-- Euro, bei Vorliegen erschwerender Umstände und im Wiederholungsfall bis zu 10.000,-- Euro zu bestrafen, wer
 - 1. GVO ohne Bewilligung gemäß § 5 ausbringt oder
-- 2. den in Bescheiden gemäß § 5 enthaltenen Geboten oder Verboten zuwiderhandelt oder
+- 2. den in Bewilligungen gemäß § 5 enthaltenen Geboten oder Verboten zuwiderhandelt oder
 - 3. den Aufträgen gemäß § 9 Abs. 1 und 2 nicht nachkommt oder einer Anordnung gemäß § 9 Abs. 5 nicht Folge leistet oder
 - 4. einer Verpflichtung nach § 5 Abs. 4 zweiter Satz, § 9 Abs. 4 oder § 10 Abs. 3 nicht nachkommt.
 (2) Mit Ausnahme der Tatbestände des Abs. 1 Z 4 ist der Versuch strafbar.
@@ -199,7 +199,7 @@ Entschädigungspflichtig sind jene Personen, denen ein Auftrag gemäß § 9 Abs.
 (4) Bildet das nach Abs. 1 Z 1 unzulässige Ausbringen den Gegenstand einer Verwaltungsübertretung, so endet das strafbare Verhalten erst, wenn die Beseitigung (Zerstörung oder Entsorgung) der GVO vollendet ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40005625","since":"2005-03-01"} -->
+<!-- {"label":"§ 15","id":"LBG40015438","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 15**
 **Schlussbestimmungen**
@@ -207,3 +207,4 @@ Entschädigungspflichtig sind jene Personen, denen ein Auftrag gemäß § 9 Abs.
 (2) Sind zum Zeitpunkt des Inkrafttretens dieses Gesetzes GVO ausgebracht, finden auf das weitere Ausbringen die Bestimmungen dieses Gesetzes Anwendung. § 4 ist mit der Maßgabe anzuwenden, dass die Bewilligung für das weitere Ausbringen binnen einem Monat nach dem Inkrafttreten dieses Gesetzes zu beantragen ist.
 (3) Durch § 4 Abs. 1 und die §§ 5, 9, 10 und 13 werden die Bestimmungen der Richtlinie 2001/18/EG umgesetzt.
 (4) Dieses Landesgesetz wurde einem Informationsverfahren gemäß der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L204 vom 21. Juli 1998, S 37, zuletzt geändert durch die Richtlinie 98/48/EG, ABl. Nr. L217 vom 5. August 1998, S 18, unterzogen.
+(5) § 4 Abs. 5, § 9 Abs. 1, § 11 Abs. 4 und § 14 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.

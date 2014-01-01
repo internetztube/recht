@@ -32,7 +32,7 @@ language_status: "official"
 (3) Weiters ist dieses Gesetz nicht anzuwenden, soweit personenbezogene Daten durch das Burgenland nur hindurchgeführt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40005960","since":"2005-10-25"} -->
+<!-- {"label":"§ 3","id":"LBG40015526","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 3**
 **Begriffsbestimmungen**
@@ -55,7 +55,7 @@ dann, wenn der Personenbezug der Daten derart ist, dass diese Auftraggeberin ode
 - 12. „Übermitteln von Daten“: die Weitergabe von Daten einer Datenanwendung an andere Empfängerinnen oder Empfänger als die Betroffene oder den Betroffenen, die Auftraggeberin oder den Auftraggeber oder eine Dienstleisterin oder einen Dienstleister, insbesondere auch das Veröffentlichen solcher Daten; darüber hinaus auch die Verwendung von Daten für ein anderes Aufgabengebiet der Auftraggeberin oder des Auftraggebers;
 - 13. „Zustimmung“: die gültige, insbesondere ohne Zwang abgegebene Willenserklärung der oder des Betroffenen, dass sie oder er in Kenntnis der Sachlage für den konkreten Fall in die Verwendung seiner Daten einwilligt;
 - 14. „Niederlassung“: jede durch feste Einrichtungen an einem bestimmten Ort räumlich und funktional abgegrenzte Organisationseinheit mit oder ohne Rechtspersönlichkeit, die am Ort ihrer Einrichtung auch tatsächlich Tätigkeiten ausübt;
-- 15. „Datenschutzkommission“: die nach dem 7. Abschnitt des Datenschutzgesetzes 2000 - DSG 2000, BGBl. I Nr. 165/1999, in der Fassung der Gesetze BGBl. I Nr. 136/2001 und BGBl. I Nr. 13/2005, eingerichtete Datenschutzkommission;
+- 15. „Datenschutzbehörde“: die nach dem 7. Abschnitt des Datenschutzgesetzes 2000 - DSG 2000, BGBl. I Nr. 165/1999, in der Fassung des Gesetzes BGBl. I Nr. 83/2013, eingerichtete Datenschutzbehörde;
 - 16. „Datenverarbeitungsregister“: das nach dem 4. Abschnitt des DSG 2000 eingerichtete Datenverarbeitungsregister.
 
 ## § 4
@@ -99,7 +99,7 @@ dann, wenn der Personenbezug der Daten derart ist, dass diese Auftraggeberin ode
 (3) Die Zulässigkeit einer Datenverwendung setzt voraus, dass die dadurch verursachten Eingriffe in das Grundrecht auf Datenschutz (§ 1 DSG 2000) nur im erforderlichen Ausmaß und mit den gelindesten zur Verfügung stehenden Mitteln erfolgen und dass die Grundsätze des § 5 eingehalten werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40005964","since":"2005-10-25"} -->
+<!-- {"label":"§ 7","id":"LBG40015527","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 7**
 **Schutzwürdige Geheimhaltungsinteressen bei Verwendung nicht-sensibler Daten**
@@ -120,7 +120,7 @@ die Verwendung erfordern.
 - 5. zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen der Auftraggeberin oder des Auftraggebers vor einer Behörde notwendig ist und die Daten rechtmäßig ermittelt wurden oder
 - 6. ausschließlich die Ausübung einer öffentlichen Funktion durch die Betroffene oder den Betroffenen zum Gegenstand hat oder
 - 7. im Katastrophenfall, soweit dies zur Hilfeleistung für die von der Katastrophe unmittelbar betroffenen Personen, zur Auffindung und Identifizierung von Abgängigen und Verstorbenen und zur Information von Angehörigen notwendig ist; im letztgenannten Fall gilt § 32 Abs. 3.
-(4) Die Verwendung von Daten über gerichtlich oder verwaltungsbehördlich strafbare Handlungen oder Unterlassungen, insbesondere auch über den Verdacht der Begehung von Straftaten, sowie über strafrechtliche Verurteilungen oder vorbeugende Maßnahmen verstößt - unbeschadet der Bestimmungen des Abs. 2 - nur dann nicht gegen schutzwürdige Geheimhaltungsinteressen der oder des Betroffenen, wenn
+(4) Die Verwendung von Daten über in die Zuständigkeit der ordentlichen Gerichte fallende oder verwaltungsbehördlich strafbare Handlungen oder Unterlassungen, insbesondere auch über den Verdacht der Begehung von Straftaten, sowie über strafrechtliche Verurteilungen oder vorbeugende Maßnahmen verstößt - unbeschadet der Bestimmungen des Abs. 2 - nur dann nicht gegen schutzwürdige Geheimhaltungsinteressen der oder des Betroffenen, wenn
 - 1. eine ausdrückliche gesetzliche Ermächtigung oder Verpflichtung zur Verwendung solcher Daten besteht oder
 - 2. die Verwendung derartiger Daten für Auftraggeber des öffentlichen Bereichs eine wesentliche Voraussetzung zur Wahrnehmung einer ihnen gesetzlich übertragenen Aufgabe ist oder
 - 3. sich sonst die Zulässigkeit der Verwendung dieser Daten aus gesetzlichen Sorgfaltspflichten oder sonstigen, die schutzwürdigen Geheimhaltungsinteressen der oder des Betroffenen überwiegenden berechtigten Interessen der Auftraggeberin oder des Auftraggebers ergibt und die Art und Weise, in der die Datenanwendung vorgenommen wird, die Wahrung der Interessen der Betroffenen nach diesem Gesetz gewährleistet.
@@ -146,13 +146,13 @@ Schutzwürdige Geheimhaltungsinteressen werden bei der Verwendung sensibler Date
 - 13. nicht auf Gewinn gerichtete Vereinigungen mit politischem, philosophischem, religiösem oder gewerkschaftlichem Tätigkeitszweck Daten, die Rückschlüsse auf die politische Meinung oder weltanschauliche Überzeugung natürlicher Personen zulassen, im Rahmen ihrer erlaubten Tätigkeit verarbeiten und es sich hiebei um Daten von Mitgliedern, Förderern oder sonstigen Personen handelt, die regelmäßig ihr Interesse für den Tätigkeitszweck der Vereinigung bekundet haben; diese Daten dürfen, sofern sich aus gesetzlichen Vorschriften nichts anderes ergibt, nur mit Zustimmung der Betroffenen an Dritte weitergegeben werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40005966","since":"2005-10-25"} -->
+<!-- {"label":"§ 9","id":"LBG40015528","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 9**
 **Zulässigkeit der Überlassung von Daten zur Erbringung von Dienstleistungen**
 (1) Auftraggeberinnen und Auftraggeber dürfen bei ihren Datenanwendungen Dienstleisterinnen und Dienstleister in Anspruch nehmen, wenn diese ausreichende Gewähr für eine rechtmäßige und sichere Datenverwendung bieten. Die Auftraggeberin oder der Auftraggeber hat mit der Dienstleisterin oder dem Dienstleister die hiefür notwendigen Vereinbarungen zu treffen und sich von ihrer Einhaltung durch Einholung der erforderlichen Informationen über die von der Dienstleisterin oder vom Dienstleister tatsächlich getroffenen Maßnahmen zu überzeugen.
-(2) Beabsichtigt ein Auftraggeber des öffentlichen Bereichs, eine Dienstleisterin oder einen Dienstleister im Rahmen einer Datenanwendung heranzuziehen, die der Vorabkontrolle gemäß § 15 unterliegt, so hat er dies der Datenschutzkommission mitzuteilen. Dies gilt nicht, wenn der Auftraggeber die Dienstleisterin oder den Dienstleister auf Grund ausdrücklicher gesetzlicher Ermächtigung in Anspruch nimmt oder als Dienstleisterin oder Dienstleister eine Organisationseinheit tätig wird, die mit dem Auftraggeber oder einem diesem übergeordneten Organ in einem Über- oder Unterordnungsverhältnis steht.
-(3) Kommt die Datenschutzkommission im Falle des Abs. 2 zur Auffassung, dass die geplante Inanspruchnahme einer Dienstleisterin oder eines Dienstleisters geeignet ist, schutzwürdige Geheimhaltungsinteressen der Betroffenen zu gefährden, so hat sie dies dem Auftraggeber unverzüglich mitzuteilen. Im Übrigen gilt § 24 Abs. 6 Z 4.
+(2) Beabsichtigt ein Auftraggeber des öffentlichen Bereichs, eine Dienstleisterin oder einen Dienstleister im Rahmen einer Datenanwendung heranzuziehen, die der Vorabkontrolle gemäß § 15 unterliegt, so hat er dies der Datenschutzbehörde mitzuteilen. Dies gilt nicht, wenn der Auftraggeber die Dienstleisterin oder den Dienstleister auf Grund ausdrücklicher gesetzlicher Ermächtigung in Anspruch nimmt oder als Dienstleisterin oder Dienstleister eine Organisationseinheit tätig wird, die mit dem Auftraggeber oder einem diesem übergeordneten Organ in einem Über- oder Unterordnungsverhältnis steht.
+(3) Kommt die Datenschutzbehörde im Falle des Abs. 2 zur Auffassung, dass die geplante Inanspruchnahme einer Dienstleisterin oder eines Dienstleisters geeignet ist, schutzwürdige Geheimhaltungsinteressen der Betroffenen zu gefährden, so hat sie dies dem Auftraggeber unverzüglich mitzuteilen. Im Übrigen gilt § 24 Abs. 6 Z 4.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40005967","since":"2005-10-25"} -->
@@ -170,7 +170,7 @@ insbesondere ist die Übermittlung der verwendeten Daten ohne Auftrag der Auftra
 (2) Vereinbarungen zwischen der Auftraggeberin oder dem Auftraggeber und der Dienstleisterin oder dem Dienstleister über die nähere Ausgestaltung der im Abs. 1 genannten Pflichten sind zum Zweck der Beweissicherung schriftlich festzuhalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40005968","since":"2005-10-25"} -->
+<!-- {"label":"§ 11","id":"LBG40015529","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 11**
 **Genehmigungsfreie Übermittlung und Überlassung von Daten ins Ausland**
@@ -187,22 +187,22 @@ insbesondere ist die Übermittlung der verwendeten Daten ohne Auftrag der Auftra
 (4) Wenn eine Übermittlung oder Überlassung von Daten ins Ausland in Fällen, die von den vorstehenden Absätzen nicht erfasst sind,
 - 1. zur Wahrung eines wichtigen öffentlichen Interesses oder
 - 2. zur Wahrung eines lebenswichtigen Interesses einer Person
-notwendig und so dringlich ist, dass die gemäß § 12 erforderliche Genehmigung der Datenschutzkommission nicht eingeholt werden kann, ohne die genannten Interessen zu gefährden, so darf sie ohne Genehmigung vorgenommen werden, muss aber der Datenschutzkommission umgehend mitgeteilt werden.
+notwendig und so dringlich ist, dass die gemäß § 12 erforderliche Genehmigung der Datenschutzbehörde nicht eingeholt werden kann, ohne die genannten Interessen zu gefährden, so darf sie ohne Genehmigung vorgenommen werden, muss aber der Datenschutzbehörde umgehend mitgeteilt werden.
 (5) Voraussetzung für die Zulässigkeit jeder Übermittlung oder Überlassung ins Ausland ist die Rechtmäßigkeit der Datenanwendung im Inland gemäß § 6. Bei Überlassungen ins Ausland muss darüber hinaus die schriftliche Zusage der ausländischen Dienstleisterin oder des ausländischen Dienstleisters an die inländische Auftraggeberin oder den inländischen Auftraggeber - oder in den Fällen des § 12 Abs. 4 an die inländische Dienstleisterin oder den inländischen Dienstleister - vorliegen, dass sie oder er die Dienstleisterpflichten gemäß § 10 Abs. 1 einhalten werde. Dies entfällt, wenn die Dienstleistung im Ausland in Rechtsvorschriften vorgesehen ist, die im innerstaatlichen Recht den Rang eines Gesetzes haben und unmittelbar anwendbar sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40005969","since":"2005-10-25"} -->
+<!-- {"label":"§ 12","id":"LBG40015530","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 12**
 **Genehmigungspflichtige Übermittlung und Überlassung von Daten ins Ausland**
-(1) Soweit der Datenverkehr mit dem Ausland nicht gemäß § 11 genehmigungsfrei ist, hat die Auftraggeberin oder der Auftraggeber vor der Übermittlung oder Überlassung von Daten ins Ausland eine Genehmigung der Datenschutzkommission einzuholen. Die Datenschutzkommission kann die Genehmigung an die Erfüllung von Bedingungen und Auflagen binden.
+(1) Soweit der Datenverkehr mit dem Ausland nicht gemäß § 11 genehmigungsfrei ist, hat die Auftraggeberin oder der Auftraggeber vor der Übermittlung oder Überlassung von Daten ins Ausland eine Genehmigung der Datenschutzbehörde einzuholen. Die Datenschutzbehörde kann die Genehmigung an die Erfüllung von Bedingungen und Auflagen binden.
 (2) Die Genehmigung ist unter Beachtung der gemäß § 55 Z 2 DSG 2000 ergangenen Kundmachungen zu erteilen, wenn die Voraussetzungen des § 11 Abs. 5 vorliegen und wenn, ungeachtet des Fehlens eines im Empfängerstaat generell geltenden angemessenen Datenschutzniveaus,
 - 1. für die im Genehmigungsantrag angeführte Übermittlung oder Überlassung im konkreten Einzelfall angemessener Datenschutz besteht; dies ist unter Berücksichtigung aller Umstände zu beurteilen, die bei der Datenverwendung eine Rolle spielen, wie insbesondere die Art der verwendeten Daten, die Zweckbestimmung sowie die Dauer der geplanten Verwendung, das Herkunfts- und das Endbestimmungsland und die in dem betreffenden Drittland geltenden allgemeinen oder sektoriellen Rechtsnormen, Standesregeln und Sicherheitsstandards; oder
 - 2. die Auftraggeberin oder der Auftraggeber glaubhaft macht, dass die schutzwürdigen Geheimhaltungsinteressen der vom geplanten Datenverkehr Betroffenen auch im Ausland ausreichend gewahrt werden. Hiefür können insbesondere auch vertragliche Zusicherungen der Empfängerin oder des Empfängers an die Antragstellerin oder den Antragsteller über die näheren Umstände der Datenverwendung im Ausland von Bedeutung sein.
 (3) Im Genehmigungsverfahren haben Auftraggeber des öffentlichen Bereichs auch hinsichtlich der Datenanwendungen, die sie in Vollziehung der Gesetze durchführen, Parteistellung.
 (4) Abweichend von Abs. 1 kann auch eine inländische Dienstleisterin oder ein inländischer Dienstleister die Genehmigung beantragen, wenn sie oder er zur Erfüllung ihrer oder seiner vertraglichen Verpflichtungen gegenüber mehreren Auftraggeberinnen oder Auftraggebern jeweils eine bestimmte weitere Dienstleisterin oder einen bestimmten weiteren Dienstleister im Ausland heranziehen will. Die tatsächliche Überlassung darf jeweils nur mit Zustimmung der Auftraggeberin oder des Auftraggebers erfolgen.
 (5) Die Übermittlung von Daten an ausländische Vertretungsbehörden oder zwischenstaatliche Einrichtungen in Österreich gilt hinsichtlich der Pflicht zur Einholung von Genehmigungen nach Abs. 1 als Datenverkehr mit dem Ausland.
-(6) Hat die Landesregierung trotz Fehlens eines im Empfängerstaat generell geltenden angemessenen Schutzniveaus durch Verordnung festgestellt, dass für bestimmte Kategorien des Datenverkehrs mit diesem Empfängerstaat die Voraussetzungen gemäß Abs. 2 Z 1 zutreffen, tritt an die Stelle der Verpflichtung zur Einholung einer Genehmigung die Pflicht zur Anzeige an die Datenschutzkommission. Die Datenschutzkommission hat binnen sechs Wochen ab Einlangen der Anzeige mit Bescheid den angezeigten Datenverkehr zu untersagen, wenn er keiner der in der Verordnung geregelten Kategorien zuzurechnen ist oder den Voraussetzungen gemäß § 11 Abs. 5 nicht entspricht; andernfalls ist die Übermittlung oder Überlassung der Daten ins Ausland zulässig.
+(6) Hat die Landesregierung trotz Fehlens eines im Empfängerstaat generell geltenden angemessenen Schutzniveaus durch Verordnung festgestellt, dass für bestimmte Kategorien des Datenverkehrs mit diesem Empfängerstaat die Voraussetzungen gemäß Abs. 2 Z 1 zutreffen, tritt an die Stelle der Verpflichtung zur Einholung einer Genehmigung die Pflicht zur Anzeige an die Datenschutzbehörde. Die Datenschutzbehörde hat binnen sechs Wochen ab Einlangen der Anzeige mit Bescheid den angezeigten Datenverkehr zu untersagen, wenn er keiner der in der Verordnung geregelten Kategorien zuzurechnen ist oder den Voraussetzungen gemäß § 11 Abs. 5 nicht entspricht; andernfalls ist die Übermittlung oder Überlassung der Daten ins Ausland zulässig.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40005970","since":"2005-10-25"} -->
@@ -242,7 +242,7 @@ Diese Maßnahmen müssen unter Berücksichtigung des Stands der Technik und der 
 (4) Unbeschadet des verfassungsrechtlichen Weisungsrechts darf einer Mitarbeiterin oder einem Mitarbeiter aus der Verweigerung der Befolgung einer Anordnung zur Datenübermittlung wegen Verstoßes gegen die Bestimmungen dieses Gesetzes kein Nachteil erwachsen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40005972","since":"2005-10-25"} -->
+<!-- {"label":"§ 15","id":"LBG40015531","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **4. Abschnitt**
 **Publizität der Datenanwendungen**
@@ -252,7 +252,7 @@ Diese Maßnahmen müssen unter Berücksichtigung des Stands der Technik und der 
 - 1. sensible Daten oder
 - 2. strafrechtlich relevante Daten im Sinne des § 7 Abs. 4 enthalten oder
 - 3. die Auskunftserteilung über die Kreditwürdigkeit der oder des Betroffenen zum Zweck haben,
-dürfen erst nach einer Vorabkontrolle durch die Datenschutzkommission aufgenommen werden.
+dürfen erst nach einer Vorabkontrolle durch die Datenschutzbehörde aufgenommen werden.
 (2) Dies gilt nicht für Datenanwendungen, die
 - 1. ausschließlich veröffentlichte Daten enthalten oder
 - 2. die Führung von Registern oder Verzeichnissen zum Inhalt haben, die von Gesetzes wegen öffentlich einsehbar sind, sei es auch nur bei Nachweis eines berechtigten Interesses, oder
@@ -260,41 +260,41 @@ dürfen erst nach einer Vorabkontrolle durch die Datenschutzkommission aufgenomm
 (3) Soweit in diesem Abschnitt nicht ausdrücklich anderes bestimmt wird, sind die Bestimmungen des 4. Abschnitts des DSG 2000 sinngemäß anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40005973","since":"2005-10-25"} -->
+<!-- {"label":"§ 16","id":"LBG40015532","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 16**
 **Verfahren der Vorabkontrolle**
-(1) Die Auftraggeberin oder der Auftraggeber hat der Datenschutzkommission folgende Angaben über die Datenanwendung zu melden:
+(1) Die Auftraggeberin oder der Auftraggeber hat der Datenschutzbehörde folgende Angaben über die Datenanwendung zu melden:
 - 1. den Namen (oder die sonstige Bezeichnung) und die Anschrift der Auftraggeberin oder des Auftraggebers sowie einer allfälligen Vertreterin oder eines allfälligen Vertreters gemäß § 5 Abs. 3, weiters die Registernummer des Auftraggebers, sofern ihm eine solche bereits zugeteilt wurde;
 - 2. den Nachweis der gesetzlichen Zuständigkeit oder der rechtlichen Befugnis für die erlaubte Ausübung der Tätigkeit der Auftraggeberin oder des Auftraggebers, soweit dies erforderlich ist;
 - 3. den Zweck der zu registrierenden Datenanwendung und ihre Rechtsgrundlagen, soweit sich diese nicht bereits aus den Angaben nach Z 2 ergeben;
 - 4. die Kreise der von der Datenanwendung Betroffenen und die über sie verarbeiteten Datenarten;
 - 5. die Kreise der von beabsichtigten Übermittlungen Betroffenen, die zu übermittelnden Datenarten und die zugehörigen Empfängerkreise - einschließlich allfälliger ausländischer Empfängerstaaten - sowie die Rechtsgrundlagen der Übermittlung;
-- 6. - soweit eine Genehmigung der Datenschutzkommission notwendig ist - die Geschäftszahl der Genehmigung durch die Datenschutzkommission sowie
+- 6. - soweit eine Genehmigung der Datenschutzbehörde notwendig ist - die Geschäftszahl der Genehmigung durch die Datenschutzbehörde sowie
 - 7. allgemeine Angaben über die getroffenen Datensicherheitsmaßnahmen im Sinne des § 13, die eine vorläufige Beurteilung der Angemessenheit der Sicherheitsvorkehrungen erlauben.
 (2) Eine Meldung ist mangelhaft, wenn Angaben fehlen, offenbar unrichtig, unstimmig oder so unzureichend sind, dass jemand im Hinblick auf die Wahrnehmung seiner Rechte nach diesem Gesetz keine hinreichende Information darüber gewinnen kann, ob durch die Datenanwendung ihre oder seine schutzwürdigen Geheimhaltungsinteressen verletzt sein könnten. Unstimmigkeit liegt insbesondere auch dann vor, wenn der Inhalt einer gemeldeten Datenanwendung durch die gemeldeten Rechtsgrundlagen nicht gedeckt ist.
-(3) Die Datenschutzkommission hat alle Meldungen binnen zwei Monaten zu prüfen. Kommt sie dabei zur Auffassung, dass eine Meldung im Sinne des Abs. 2 mangelhaft ist, so ist der Auftraggeberin oder dem Auftraggeber längstens innerhalb von zwei Monaten nach Einlangen der Meldung die Verbesserung des Mangels unter Setzung einer angemessenen Frist aufzutragen.
+(3) Die Datenschutzbehörde hat alle Meldungen binnen zwei Monaten zu prüfen. Kommt sie dabei zur Auffassung, dass eine Meldung im Sinne des Abs. 2 mangelhaft ist, so ist der Auftraggeberin oder dem Auftraggeber längstens innerhalb von zwei Monaten nach Einlangen der Meldung die Verbesserung des Mangels unter Setzung einer angemessenen Frist aufzutragen.
 (4) Gleichzeitig ist mit einem allfälligen Auftrag zur Verbesserung darüber abzusprechen, ob die Verarbeitung bereits aufgenommen werden darf oder ob dies mangels Nachweises ausreichender Rechtsgrundlagen für die Datenanwendung nicht zulässig ist.
-(5) Wird einem Verbesserungsauftrag nicht fristgerecht entsprochen, so hat die Datenschutzkommission die Zulässigkeit der Aufnahme der Datenanwendung mit Bescheid zu untersagen.
-(6) Die Datenschutzkommission kann auf Grund der Ergebnisse des Prüfungsverfahrens der Auftraggeberin oder dem Auftraggeber Auflagen für die Vornahme der Datenanwendung mit Bescheid erteilen, soweit dies zur Wahrung der durch dieses Gesetz geschützten Interessen der Betroffenen notwendig ist.
+(5) Wird einem Verbesserungsauftrag nicht fristgerecht entsprochen, so hat die Datenschutzbehörde die Zulässigkeit der Aufnahme der Datenanwendung mit Bescheid zu untersagen.
+(6) Die Datenschutzbehörde kann auf Grund der Ergebnisse des Prüfungsverfahrens der Auftraggeberin oder dem Auftraggeber Auflagen für die Vornahme der Datenanwendung mit Bescheid erteilen, soweit dies zur Wahrung der durch dieses Gesetz geschützten Interessen der Betroffenen notwendig ist.
 (7) Wird innerhalb von zwei Monaten nach Meldung kein Auftrag zur Verbesserung erteilt, darf die Verarbeitung aufgenommen werden.
 (8) Auftraggeber des öffentlichen Bereichs haben im Verfahren auch hinsichtlich der Datenanwendungen, die sie in Vollziehung der Gesetze durchführen, Parteistellung.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40005974","since":"2005-10-25"} -->
+<!-- {"label":"§ 17","id":"LBG40015533","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 17**
 **Datenverarbeitungsregister**
 (1) Meldungen gemäß § 16 sind in das Datenverarbeitungsregister einzutragen, wenn
 - 1. das Prüfungsverfahren die Zulässigkeit der Registrierung ergeben hat oder
-- 2. zwei Monate nach Einlangen der Meldung bei der Datenschutzkommission verstrichen sind, ohne dass ein Verbesserungsauftrag gemäß § 16 Abs. 3 erteilt wurde.
+- 2. zwei Monate nach Einlangen der Meldung bei der Datenschutzbehörde verstrichen sind, ohne dass ein Verbesserungsauftrag gemäß § 16 Abs. 3 erteilt wurde.
 Die in der Meldung enthaltenen Angaben über Datensicherheitsmaßnahmen sind im Register nicht ersichtlich zu machen.
 (2) Der Auftraggeberin oder dem Auftraggeber ist die Durchführung der Registrierung schriftlich in Form eines Registerauszugs mitzuteilen.
 (3) Jeder Auftraggeberin und jedem Auftraggeber ist bei der erstmaligen Registrierung eine Registernummer zuzuteilen.
 (4) Streichungen und Änderungen im Datenverarbeitungsregister sind auf Antrag der oder des Eingetragenen oder in den Fällen der Abs. 5 und 7 von Amts wegen durchzuführen.
-(5) Gelangen der Datenschutzkommission aus amtlichen Verlautbarungen Änderungen in der Bezeichnung oder der Anschrift der Auftraggeberin oder des Auftraggebers zur Kenntnis, so sind die Eintragungen von Amts wegen zu berichtigen. Ergibt sich aus einer amtlichen Verlautbarung der Wegfall der Rechtsgrundlage der Auftraggeberin oder des Auftraggebers, ist von Amts wegen die Streichung aus dem Register anzuordnen.
+(5) Gelangen der Datenschutzbehörde aus amtlichen Verlautbarungen Änderungen in der Bezeichnung oder der Anschrift der Auftraggeberin oder des Auftraggebers zur Kenntnis, so sind die Eintragungen von Amts wegen zu berichtigen. Ergibt sich aus einer amtlichen Verlautbarung der Wegfall der Rechtsgrundlage der Auftraggeberin oder des Auftraggebers, ist von Amts wegen die Streichung aus dem Register anzuordnen.
 (6) Änderungen oder Streichungen nach Abs. 5 sind ohne weiteres Ermittlungsverfahren durch Bescheid zu verfügen.
-(7) Werden der Datenschutzkommission andere als die im Abs. 5 bezeichneten Umstände bekannt, die den Verdacht der Mangelhaftigkeit einer Registrierung oder der rechtswidrigen Unterlassung einer Meldung begründen, so hat die Datenschutzkommission ein Verfahren zur Feststellung des für die Erfüllung der Meldepflicht erheblichen Sachverhalts einzuleiten und das Datenverarbeitungsregister entsprechend dem Ergebnis des Verfahrens zu berichtigen.
+(7) Werden der Datenschutzbehörde andere als die im Abs. 5 bezeichneten Umstände bekannt, die den Verdacht der Mangelhaftigkeit einer Registrierung oder der rechtswidrigen Unterlassung einer Meldung begründen, so hat die Datenschutzbehörde ein Verfahren zur Feststellung des für die Erfüllung der Meldepflicht erheblichen Sachverhalts einzuleiten und das Datenverarbeitungsregister entsprechend dem Ergebnis des Verfahrens zu berichtigen.
 (8) Jede Person darf in das Register Einsicht nehmen. In den Registrierungsakt einschließlich darin allenfalls enthaltener Genehmigungsbescheide ist Einsicht zu gewähren, wenn die Einsichtswerberin oder der Einsichtswerber glaubhaft macht, dass sie Betroffene oder er Betroffener ist, und soweit nicht überwiegende schutzwürdige Geheimhaltungsinteressen der Auftraggeberin oder des Auftraggebers oder anderer Personen entgegenstehen.
 
 ## § 18
@@ -327,7 +327,7 @@ zu informieren, sofern diese Informationen der oder dem Betroffenen nach den Ums
 - 3. wenn sie angesichts der Unwahrscheinlichkeit einer Beeinträchtigung der Rechte der Betroffenen einerseits und der Kosten der Information aller Betroffenen andererseits einen unverhältnismäßigen Aufwand erfordern würde. Dies liegt insbesondere dann vor, wenn Daten für Zwecke der wissenschaftlichen Forschung oder Statistik gemäß § 30 oder Adressdaten im Rahmen des § 31 ermittelt werden und die Information der oder des Betroffenen in diesen Bestimmungen nicht ausdrücklich vorgeschrieben ist. Die Landesregierung kann durch Verordnung weitere Fälle festlegen, in denen die Pflicht zur Information entfällt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40005977","since":"2005-10-25"} -->
+<!-- {"label":"§ 20","id":"LBG40015534","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **5. Abschnitt**
 **Rechte der Betroffenen**
@@ -347,16 +347,16 @@ in allgemein verständlicher Form anzuführen. Auf Verlangen der oder des Betrof
 - 3. der Sicherung der Interessen der umfassenden Landesverteidigung oder
 - 4. des Schutzes wichtiger außenpolitischer, wirtschaftlicher oder finanzieller Interessen der Republik Österreich oder der Europäischen Union oder
 - 5. der Vorbeugung, Verhinderung oder Verfolgung von Straftaten
-ergeben. Die Zulässigkeit der Auskunftsverweigerung aus den Gründen der Z 1 bis 5 unterliegt der Kontrolle durch die Datenschutzkommission.
+ergeben. Die Zulässigkeit der Auskunftsverweigerung aus den Gründen der Z 1 bis 5 unterliegt der Kontrolle durch die Datenschutzbehörde.
 (3) Die oder der Betroffene hat am Auskunftsverfahren über Befragung in dem ihr oder ihm zumutbaren Ausmaß mitzuwirken, um ungerechtfertigten und unverhältnismäßigen Aufwand bei der Auftraggeberin oder beim Auftraggeber zu vermeiden.
 (4) Innerhalb von acht Wochen nach Einlangen des Begehrens ist die Auskunft zu erteilen oder schriftlich zu begründen, warum sie nicht oder nicht vollständig erteilt wird. Von der Erteilung der Auskunft kann auch deshalb abgesehen werden, weil die oder der Betroffene am Verfahren nicht gemäß Abs. 3 mitgewirkt oder den Kostenersatz nicht geleistet hat.
 (5) Die Auskunft ist unentgeltlich zu erteilen, wenn sie den aktuellen Datenbestand einer Datenanwendung betrifft und wenn die oder der Betroffene im laufenden Jahr noch kein Auskunftsersuchen an die Auftraggeberin oder den Auftraggeber zum selben Aufgabengebiet gestellt hat. In allen anderen Fällen kann ein pauschalierter Kostenersatz von 18,89 Euro verlangt werden, von dem wegen tatsächlich erwachsender höherer Kosten abgewichen werden darf. Ein etwa geleisteter Kostenersatz ist ungeachtet allfälliger Schadenersatzansprüche zurückzuerstatten, wenn Daten rechtswidrig verwendet wurden oder wenn die Auskunft sonst zu einer Richtigstellung geführt hat.
-(6) Ab dem Zeitpunkt der Kenntnis von einem Auskunftsverlangen darf die Auftraggeberin oder der Auftraggeber Daten über die Betroffene oder den Betroffenen innerhalb eines Zeitraums von vier Monaten und im Falle der Erhebung einer Beschwerde gemäß § 25 an die Datenschutzkommission bis zum rechtskräftigen Abschluss des Verfahrens nicht vernichten.
+(6) Ab dem Zeitpunkt der Kenntnis von einem Auskunftsverlangen darf die Auftraggeberin oder der Auftraggeber Daten über die Betroffene oder den Betroffenen innerhalb eines Zeitraums von vier Monaten und im Falle der Erhebung einer Beschwerde gemäß § 25 an die Datenschutzbehörde bis zum rechtskräftigen Abschluss des Verfahrens nicht vernichten.
 (7) Soweit Datenanwendungen von Gesetzes wegen öffentlich einsehbar sind, hat die oder der Betroffene ein Recht auf Auskunft in dem Umfang, in dem ein Einsichtsrecht besteht. Für das Verfahren der Einsichtnahme gelten die näheren Regelungen der das jeweilige öffentliche Buch oder Register einrichtenden Gesetze.
 (8) Im Falle der auf Grund von Rechtsvorschriften, Standesregeln oder Verhaltensregeln gemäß § 5 Abs. 4 eigenverantwortlichen Entscheidung über die Durchführung einer Datenanwendung durch eine Auftragnehmerin oder einen Auftragnehmer gemäß § 3 Z 4 dritter Satz kann die oder der Betroffene das Auskunftsbegehren zunächst auch an die Person richten, welche die Herstellung des Werks aufgetragen hat. Diese hat der oder dem Betroffenen, soweit dies nicht ohnehin bekannt ist, binnen zwei Wochen unentgeltlich Namen und Adresse der eigenverantwortlichen Auftragnehmerin oder des eigenverantwortlichen Auftragnehmers mitzuteilen, damit die oder der Betroffene das Auskunftsrecht gegen diese Person gemäß Abs. 1 geltend machen kann.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40005978","since":"2005-10-25"} -->
+<!-- {"label":"§ 21","id":"LBG40015535","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 21**
 **Recht auf Richtigstellung oder Löschung**
@@ -369,7 +369,7 @@ ergeben. Die Zulässigkeit der Auskunftsverweigerung aus den Gründen der Z 1 bi
 (5) Der Beweis der Richtigkeit der Daten obliegt - sofern gesetzlich nicht ausdrücklich anderes angeordnet ist - der Auftraggeberin oder dem Auftraggeber, soweit die Daten nicht ausschließlich auf Grund von Angaben der oder des Betroffenen ermittelt wurden.
 (6) Eine Richtigstellung oder Löschung von Daten ist ausgeschlossen, soweit der Dokumentationszweck einer Datenanwendung nachträgliche Änderungen nicht zulässt. Die erforderlichen Richtigstellungen sind diesfalls durch entsprechende zusätzliche Anmerkungen zu bewirken.
 (7) Innerhalb von acht Wochen nach Einlangen eines Antrags auf Richtigstellung oder Löschung ist dem Antrag zu entsprechen und der oder dem Betroffenen davon Mitteilung zu machen oder schriftlich zu begründen, warum die verlangte Löschung oder Richtigstellung nicht vorgenommen wird.
-(8) Werden Daten verwendet, deren Richtigkeit die oder der Betroffene bestreitet, und lässt sich weder ihre Richtigkeit noch ihre Unrichtigkeit feststellen, so ist auf Verlangen der oder des Betroffenen ein Vermerk über die Bestreitung beizufügen. Der Bestreitungsvermerk darf nur mit Zustimmung der oder des Betroffenen oder auf Grund einer Entscheidung des zuständigen Gerichts oder der Datenschutzkommission gelöscht werden.
+(8) Werden Daten verwendet, deren Richtigkeit die oder der Betroffene bestreitet, und lässt sich weder ihre Richtigkeit noch ihre Unrichtigkeit feststellen, so ist auf Verlangen der oder des Betroffenen ein Vermerk über die Bestreitung beizufügen. Der Bestreitungsvermerk darf nur mit Zustimmung der oder des Betroffenen oder auf Grund einer Entscheidung des zuständigen ordentlichen Gerichts oder der Datenschutzbehörde gelöscht werden.
 (9) Wurden im Sinne des Abs. 1 richtig gestellte oder gelöschte Daten vor der Richtigstellung oder Löschung übermittelt, so hat die Auftraggeberin oder der Auftraggeber die Empfängerinnen und Empfänger dieser Daten hievon in geeigneter Weise zu verständigen, sofern dies keinen unverhältnismäßigen Aufwand, insbesondere im Hinblick auf das Vorhandensein eines berechtigten Interesses an der Verständigung, bedeutet und die Empfängerinnen und Empfänger noch feststellbar sind.
 
 ## § 22
@@ -388,44 +388,44 @@ ergeben. Die Zulässigkeit der Auskunftsverweigerung aus den Gründen der Z 1 bi
 Die durch die §§ 20 bis 22 gewährten Rechte können nicht geltend gemacht werden, soweit nur indirekt personenbezogene Daten verwendet werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40005981","since":"2005-10-25"} -->
+<!-- {"label":"§ 24","id":"LBG40015536","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **6. Abschnitt**
 **Rechtsschutz**
 **§ 24**
-**Kontrollbefugnisse der Datenschutzkommission**
-(1) Jede Person kann sich wegen einer behaupteten Verletzung ihrer Rechte oder sie betreffende Pflichten einer Auftraggeberin oder eines Auftraggebers (einer Dienstleisterin oder eines Dienstleisters) nach diesem Gesetz mit einer Eingabe an die Datenschutzkommission wenden.
-(2) Die Datenschutzkommission kann im Falle eines begründeten Verdachts auf Verletzung der im Abs. 1 genannten Rechte und Pflichten Datenanwendungen überprüfen. Hiebei kann sie von der Auftraggeberin oder vom Auftraggeber (von der Dienstleisterin oder vom Dienstleister) der überprüften Datenanwendung insbesondere alle notwendigen Aufklärungen verlangen und Einschau in Datenanwendungen und diesbezügliche Unterlagen begehren.
+**Kontrollbefugnisse der Datenschutzbehörde**
+(1) Jede Person kann sich wegen einer behaupteten Verletzung ihrer Rechte oder sie betreffende Pflichten einer Auftraggeberin oder eines Auftraggebers (einer Dienstleisterin oder eines Dienstleisters) nach diesem Gesetz mit einer Eingabe an die Datenschutzbehörde wenden.
+(2) Die Datenschutzbehörde kann im Falle eines begründeten Verdachts auf Verletzung der im Abs. 1 genannten Rechte und Pflichten Datenanwendungen überprüfen. Hiebei kann sie von der Auftraggeberin oder vom Auftraggeber (von der Dienstleisterin oder vom Dienstleister) der überprüften Datenanwendung insbesondere alle notwendigen Aufklärungen verlangen und Einschau in Datenanwendungen und diesbezügliche Unterlagen begehren.
 (3) Datenanwendungen, die der Vorabkontrolle gemäß § 15 unterliegen, dürfen auch ohne Vorliegen eines Verdachts auf rechtswidrige Datenverwendung überprüft werden.
-(4) Zum Zweck der Einschau ist die Datenschutzkommission nach Verständigung der Inhaberin oder des Inhabers der Räumlichkeiten und der Auftraggeberin oder des Auftraggebers (der Dienstleisterin oder des Dienstleisters) berechtigt, Räume, in denen Datenanwendungen vorgenommen werden, zu betreten, Datenverarbeitungsanlagen in Betrieb zu setzen, die zu überprüfenden Verarbeitungen durchzuführen sowie Kopien von Datenträgern in dem für die Ausübung der Kontrollbefugnisse unbedingt erforderlichen Ausmaß herzustellen. Die Auftraggeberin oder der Auftraggeber (die Dienstleisterin oder der Dienstleister) hat die für die Einschau notwendige Unterstützung zu leisten. Die Kontrolltätigkeit ist unter möglichster Schonung der Rechte der Auftraggeberin oder des Auftraggebers (der Dienstleisterin oder des Dienstleisters) und Dritter auszuüben.
-(5) Informationen, die der Datenschutzkommission oder ihren Beauftragten bei der Kontrolltätigkeit zukommen, dürfen ausschließlich für die Kontrolle im Rahmen der Vollziehung datenschutzrechtlicher Vorschriften verwendet werden. Die Pflicht zur Verschwiegenheit besteht auch gegenüber Gerichten und Verwaltungsbehörden, insbesondere Abgabenbehörden; dies allerdings mit der Maßgabe, dass dann, wenn die Einschau den Verdacht einer strafbaren Handlung nach § 33 dieses Gesetzes oder eines Verbrechens nach § 278a des Strafgesetzbuchs, BGBl. Nr. 60/1974, zuletzt geändert durch das Gesetz BGBl. I Nr. 152/2004, (kriminelle Organisation) oder eines Verbrechens mit einer angedrohten Freiheitsstrafe, deren Höchstmaß fünf Jahre übersteigt, ergibt, Anzeige zu erstatten ist und hinsichtlich solcher strafbarer Handlungen auch dem Ersuchen der Strafgerichte nach § 26 der Strafprozessordnung, BGBl. Nr. 631/1975, zuletzt geändert durch das Gesetz BGBl. I Nr. 164/2004, zu entsprechen ist.
-(6) Zur Herstellung des rechtmäßigen Zustands kann die Datenschutzkommission Empfehlungen aussprechen, für deren Befolgung erforderlichenfalls eine angemessene Frist zu setzen ist. Wird einer solchen Empfehlung innerhalb der gesetzten Frist nicht entsprochen, so kann die Datenschutzkommission je nach der Art des Verstoßes von Amts wegen insbesondere
+(4) Zum Zweck der Einschau ist die Datenschutzbehörde nach Verständigung der Inhaberin oder des Inhabers der Räumlichkeiten und der Auftraggeberin oder des Auftraggebers (der Dienstleisterin oder des Dienstleisters) berechtigt, Räume, in denen Datenanwendungen vorgenommen werden, zu betreten, Datenverarbeitungsanlagen in Betrieb zu setzen, die zu überprüfenden Verarbeitungen durchzuführen sowie Kopien von Datenträgern in dem für die Ausübung der Kontrollbefugnisse unbedingt erforderlichen Ausmaß herzustellen. Die Auftraggeberin oder der Auftraggeber (die Dienstleisterin oder der Dienstleister) hat die für die Einschau notwendige Unterstützung zu leisten. Die Kontrolltätigkeit ist unter möglichster Schonung der Rechte der Auftraggeberin oder des Auftraggebers (der Dienstleisterin oder des Dienstleisters) und Dritter auszuüben.
+(5) Informationen, die der Datenschutzbehörde oder ihren Beauftragten bei der Kontrolltätigkeit zukommen, dürfen ausschließlich für die Kontrolle im Rahmen der Vollziehung datenschutzrechtlicher Vorschriften verwendet werden. Die Pflicht zur Verschwiegenheit besteht auch gegenüber ordentlichen Gerichten und Verwaltungsbehörden, insbesondere Abgabenbehörden; dies allerdings mit der Maßgabe, dass dann, wenn die Einschau den Verdacht einer strafbaren Handlung nach § 33 dieses Gesetzes oder eines Verbrechens nach § 278a des Strafgesetzbuchs, BGBl. Nr. 60/1974, zuletzt geändert durch das Gesetz BGBl. I Nr. 152/2004, (kriminelle Organisation) oder eines Verbrechens mit einer angedrohten Freiheitsstrafe, deren Höchstmaß fünf Jahre übersteigt, ergibt, Anzeige zu erstatten ist und hinsichtlich solcher strafbarer Handlungen auch dem Ersuchen der Strafgerichte nach § 26 der Strafprozessordnung, BGBl. Nr. 631/1975, zuletzt geändert durch das Gesetz BGBl. I Nr. 164/2004, zu entsprechen ist.
+(6) Zur Herstellung des rechtmäßigen Zustands kann die Datenschutzbehörde Empfehlungen aussprechen, für deren Befolgung erforderlichenfalls eine angemessene Frist zu setzen ist. Wird einer solchen Empfehlung innerhalb der gesetzten Frist nicht entsprochen, so kann die Datenschutzbehörde je nach der Art des Verstoßes von Amts wegen insbesondere
 - 1. ein Verfahren zur Überprüfung der Registrierung gemäß § 17 Abs. 7 einleiten oder
 - 2. Anzeige nach § 33 erstatten oder
-- 3. bei schwerwiegenden Verstößen durch Auftraggeberinnen oder Auftraggeber des privaten Bereichs Klage vor dem zuständigen Gericht gemäß § 26 Abs. 5 erheben oder
-- 4. bei Verstößen von Auftraggebern, die Organe einer Gebietskörperschaft sind, das zuständige oberste Organ befassen. Dieses Organ hat innerhalb einer angemessenen, jedoch zwölf Wochen nicht überschreitenden Frist entweder dafür Sorge zu tragen, dass der Empfehlung der Datenschutzkommission entsprochen wird, oder der Datenschutzkommission mitzuteilen, warum der Empfehlung nicht entsprochen wurde. Die Begründung darf von der Datenschutzkommission der Öffentlichkeit in geeigneter Weise zur Kenntnis gebracht werden, soweit dem nicht die Amtsverschwiegenheit entgegensteht.
+- 3. bei schwerwiegenden Verstößen durch Auftraggeberinnen oder Auftraggeber des privaten Bereichs Klage vor dem zuständigen ordentlichen Gericht gemäß § 26 Abs. 5 erheben oder
+- 4. bei Verstößen von Auftraggebern, die Organe einer Gebietskörperschaft sind, das zuständige oberste Organ befassen. Dieses Organ hat innerhalb einer angemessenen, jedoch zwölf Wochen nicht überschreitenden Frist entweder dafür Sorge zu tragen, dass der Empfehlung der Datenschutzbehörde entsprochen wird, oder der Datenschutzbehörde mitzuteilen, warum der Empfehlung nicht entsprochen wurde. Die Begründung darf von der Datenschutzbehörde der Öffentlichkeit in geeigneter Weise zur Kenntnis gebracht werden, soweit dem nicht die Amtsverschwiegenheit entgegensteht.
 (7) Die einschreitende Person ist darüber zu informieren, wie mit ihrer Eingabe verfahren wurde.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40005982","since":"2005-10-25"} -->
+<!-- {"label":"§ 25","id":"LBG40015537","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 25**
-**Beschwerde an die Datenschutzkommission**
-(1) Die Datenschutzkommission erkennt auf Antrag der oder des Betroffenen über behauptete Verletzungen des Rechts auf Auskunft gemäß § 20 durch die Auftraggeberin oder den Auftraggeber einer Datenanwendung, soweit sich das Auskunftsbegehren nicht auf die Verwendung von Daten für Akte der Gesetzgebung oder der Gerichtsbarkeit bezieht.
-(2) Zur Entscheidung über behauptete Verletzungen der Rechte einer oder eines Betroffenen auf Geheimhaltung, auf Richtigstellung oder auf Löschung nach diesem Gesetz ist die Datenschutzkommission dann zuständig, wenn die oder der Betroffene eine Beschwerde gegen einen Auftraggeber des öffentlichen Bereichs richtet, der nicht als Organ der Gesetzgebung oder der Gerichtsbarkeit tätig ist.
-(3) Bei Gefahr im Verzug kann die Datenschutzkommission im Zuge der Behandlung einer Beschwerde nach Abs. 2 die weitere Verwendung von Daten zur Gänze oder teilweise untersagen oder auch - bei Streitigkeiten über die Richtigkeit von Daten - der Auftraggeberin oder dem Auftraggeber die Anbringung eines Bestreitungsvermerks auftragen.
+**Beschwerde an die Datenschutzbehörde**
+(1) Die Datenschutzbehörde erkennt auf Antrag der oder des Betroffenen über behauptete Verletzungen des Rechts auf Auskunft gemäß § 20 durch die Auftraggeberin oder den Auftraggeber einer Datenanwendung, soweit sich das Auskunftsbegehren nicht auf die Verwendung von Daten für Akte der Gesetzgebung oder der ordentlichen Gerichtsbarkeit bezieht.
+(2) Zur Entscheidung über behauptete Verletzungen der Rechte einer oder eines Betroffenen auf Geheimhaltung, auf Richtigstellung oder auf Löschung nach diesem Gesetz ist die Datenschutzbehörde dann zuständig, wenn die oder der Betroffene eine Beschwerde gegen einen Auftraggeber des öffentlichen Bereichs richtet, der nicht als Organ der Gesetzgebung oder der ordentlichen Gerichtsbarkeit tätig ist.
+(3) Bei Gefahr im Verzug kann die Datenschutzbehörde im Zuge der Behandlung einer Beschwerde nach Abs. 2 die weitere Verwendung von Daten zur Gänze oder teilweise untersagen oder auch - bei Streitigkeiten über die Richtigkeit von Daten - der Auftraggeberin oder dem Auftraggeber die Anbringung eines Bestreitungsvermerks auftragen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40005983","since":"2005-10-25"} -->
+<!-- {"label":"§ 26","id":"LBG40015538","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 26**
-**Anrufung der Gerichte**
+**Anrufung der ordentlichen Gerichte**
 (1) Ansprüche gegen Auftraggeberinnen oder Auftraggeber des privaten Bereichs wegen Verletzung der Rechte der oder des Betroffenen auf Geheimhaltung, auf Richtigstellung oder auf Löschung sind von der oder dem Betroffenen auf dem Zivilrechtsweg geltend zu machen.
 (2) Sind Daten entgegen den Bestimmungen dieses Gesetzes verwendet worden, so hat die oder der Betroffene Anspruch auf Unterlassung und Beseitigung des diesem Gesetz widerstreitenden Zustands.
 (3) Zur Sicherung der auf dieses Gesetz gestützten Ansprüche auf Unterlassung können einstweilige Verfügungen erlassen werden, auch wenn die im § 381 der Exekutionsordnung, RGBl. Nr. 79/1896, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 151/2004, bezeichneten Voraussetzungen nicht erfüllt sind. Dies gilt auch für Verfügungen über die Verpflichtung zur Anbringung eines Bestreitungsvermerks.
 (4) Für Klagen und Anträge auf Erlassung einer einstweiligen Verfügung nach diesem Gesetz ist in erster Instanz das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht zuständig, in dessen Sprengel die oder der Betroffene den gewöhnlichen Aufenthalt oder Sitz hat. Klagen von Betroffenen können aber auch bei dem Landesgericht erhoben werden, in dessen Sprengel die Auftraggeberin oder der Auftraggeber (die Dienstleisterin oder der Dienstleister) den gewöhnlichen Aufenthalt oder Sitz hat.
-(5) Die Datenschutzkommission hat in Fällen, in denen der begründete Verdacht einer schwerwiegenden Datenschutzverletzung durch eine Auftraggeberin oder einen Auftraggeber des privaten Bereichs besteht, gegen diese oder diesen eine Feststellungsklage (§ 228 der Zivilprozessordnung - ZPO, RGBl. Nr. 113/1895, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 151/2004) beim zuständigen Gericht zu erheben.
-(6) Die Datenschutzkommission hat, wenn eine Betroffene oder ein Betroffener es verlangt und es zur Wahrung der nach diesem Gesetz geschützten Interessen einer größeren Zahl von Betroffenen geboten ist, einem Rechtsstreit auf der Seite der oder des Betroffenen als Nebenintervenient (§§ 17 ff. ZPO) beizutreten.
+(5) Die Datenschutzbehörde hat in Fällen, in denen der begründete Verdacht einer schwerwiegenden Datenschutzverletzung durch eine Auftraggeberin oder einen Auftraggeber des privaten Bereichs besteht, gegen diese oder diesen eine Feststellungsklage (§ 228 der Zivilprozessordnung - ZPO, RGBl. Nr. 113/1895, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 151/2004) beim zuständigen ordentlichen Gericht zu erheben.
+(6) Die Datenschutzbehörde hat, wenn eine Betroffene oder ein Betroffener es verlangt und es zur Wahrung der nach diesem Gesetz geschützten Interessen einer größeren Zahl von Betroffenen geboten ist, einem Rechtsstreit auf der Seite der oder des Betroffenen als Nebenintervenient (§§ 17 ff. ZPO) beizutreten.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40005984","since":"2005-10-25"} -->
@@ -443,26 +443,26 @@ schutzwürdige Geheimhaltungsinteressen einer oder eines Betroffenen in einer We
 (5) Die Zuständigkeit für Klagen nach Abs. 1 richtet sich nach § 26 Abs. 4.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40005985","since":"2005-10-25"} -->
+<!-- {"label":"§ 28","id":"LBG40015539","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 28**
 **Gemeinsame Bestimmungen**
 (1) Der Anspruch auf Behandlung einer Eingabe nach § 24, einer Beschwerde nach § 25 oder einer Klage nach § 26 erlischt, wenn die einschreitende Person sie nicht binnen eines Jahres, nachdem sie Kenntnis von dem beschwerenden Ereignis erlangt hat, längstens aber binnen drei Jahren, nachdem das Ereignis behauptetermaßen stattgefunden hat, einbringt. Dies ist der einschreitenden Person im Falle einer verspäteten Eingabe gemäß § 24 mitzuteilen; verspätete Beschwerden nach § 25 und Klagen nach § 26 sind abzuweisen.
 (2) Eingaben nach § 24, Beschwerden nach § 25, Klagen nach § 26 sowie Schadenersatzansprüche nach § 27 können nicht nur auf die Verletzung der Vorschriften dieses Gesetzes, sondern auch auf die Verletzung von datenschutzrechtlichen Vorschriften eines anderen Mitgliedstaats der Europäischen Union gegründet werden, soweit solche Vorschriften gemäß § 2 im Burgenland anzuwenden sind.
-(3) Ist die vermutete Verletzung schutzwürdiger Geheimhaltungsinteressen einer oder eines Betroffenen im Burgenland gemäß § 2 nach der Rechtsordnung eines anderen Mitgliedstaats der Europäischen Union zu beurteilen, so kann die Datenschutzkommission im Falle ihrer Befassung die zuständige ausländische Datenschutzkontrollstelle um Unterstützung ersuchen.
-(4) Die Datenschutzkommission hat den unabhängigen Datenschutzkontrollstellen der anderen Mitgliedstaaten der Europäischen Union über Ersuchen Amtshilfe zu leisten.
+(3) Ist die vermutete Verletzung schutzwürdiger Geheimhaltungsinteressen einer oder eines Betroffenen im Burgenland gemäß § 2 nach der Rechtsordnung eines anderen Mitgliedstaats der Europäischen Union zu beurteilen, so kann die Datenschutzbehörde im Falle ihrer Befassung die zuständige ausländische Datenschutzkontrollstelle um Unterstützung ersuchen.
+(4) Die Datenschutzbehörde hat den unabhängigen Datenschutzkontrollstellen der anderen Mitgliedstaaten der Europäischen Union über Ersuchen Amtshilfe zu leisten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40005986","since":"2005-10-25"} -->
+<!-- {"label":"§ 29","id":"LBG40015540","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 29**
-**Wirkung von Bescheiden der Datenschutzkommission**
-(1) Gegen Bescheide der Datenschutzkommission ist kein Rechtsmittel zulässig. Sie unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Die Anrufung des Verwaltungsgerichtshofs durch die Parteien des Verfahrens ist zulässig. Dies gilt auch für die in Vollziehung der Gesetze tätigen Auftraggeberinnen und Auftraggeber des öffentlichen Bereichs in jenen Fällen, in denen ihnen gemäß § 12 Abs. 3 oder § 16 Abs. 8 Parteistellung zukommt oder durch Gesetz ausdrücklich ein Beschwerderecht an den Verwaltungsgerichtshof eingeräumt wurde.
+**Wirkung von Bescheiden der Datenschutzbehörde**
+(1) Gegen Bescheide der Datenschutzbehörde kann Beschwerde an das Bundesverwaltungsgericht erhoben werden. Dies gilt auch für die in Vollziehung der Gesetze tätigen Auftraggeberinnen und Auftraggeber des öffentlichen Bereichs in jenen Fällen, in denen ihnen gemäß § 12 Abs. 3 oder § 16 Abs. 8 Parteistellung zukommt oder durch Gesetz ausdrücklich ein Beschwerderecht an das Bundesverwaltungsgericht eingeräumt wurde, ihnen kommt weiters das Recht zu, Revision an den Verwaltungsgerichtshof zu erheben.
 (2) Bescheide, mit denen gemäß § 12 Übermittlungen oder Überlassungen von Daten ins Ausland genehmigt wurden, sind zu widerrufen, wenn die rechtlichen und tatsächlichen Voraussetzungen für die Erteilung der Genehmigung, insbesondere auch infolge einer gemäß § 55 DSG 2000 ergangenen Kundmachung des Bundeskanzlers, nicht mehr bestehen.
-(3) Wenn die Datenschutzkommission eine Verletzung von Bestimmungen dieses Gesetzes durch einen Auftraggeber des öffentlichen Bereichs festgestellt hat, so hat dieser mit den ihm zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung der Datenschutzkommission entsprechenden Zustand herzustellen.
+(3) Wenn die Datenschutzbehörde eine Verletzung von Bestimmungen dieses Gesetzes durch einen Auftraggeber des öffentlichen Bereichs festgestellt hat, so hat dieser mit den ihm zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung der Datenschutzbehörde entsprechenden Zustand herzustellen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40005987","since":"2005-10-25"} -->
+<!-- {"label":"§ 30","id":"LBG40015541","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **7. Abschnitt**
 **Besondere Verwendungszwecke von Daten**
@@ -476,8 +476,8 @@ Andere Daten dürfen nur unter den Voraussetzungen des Abs. 2 Z 1 bis 3 verwende
 (2) Bei Datenanwendungen für Zwecke wissenschaftlicher Forschung und Statistik, die nicht unter Abs. 1 fallen, dürfen Daten, die nicht öffentlich zugänglich sind, nur
 - 1. gemäß besonderen gesetzlichen Vorschriften oder
 - 2. mit Zustimmung der oder des Betroffenen oder
-- 3. mit Genehmigung der Datenschutzkommission gemäß Abs. 3 verwendet werden.
-(3) Eine Genehmigung der Datenschutzkommission zur Verwendung von Daten für Zwecke der wissenschaftlichen Forschung oder Statistik ist zu erteilen, wenn
+- 3. mit Genehmigung der Datenschutzbehörde gemäß Abs. 3 verwendet werden.
+(3) Eine Genehmigung der Datenschutzbehörde zur Verwendung von Daten für Zwecke der wissenschaftlichen Forschung oder Statistik ist zu erteilen, wenn
 - 1. die Einholung der Zustimmung der Betroffenen mangels ihrer Erreichbarkeit unmöglich ist oder sonst einen unverhältnismäßigen Aufwand erfordern würde und
 - 2. ein öffentliches Interesse an der beantragten Verwendung besteht und
 - 3. die fachliche Eignung der Antragstellerin oder des Antragstellers glaubhaft gemacht wird.
@@ -486,7 +486,7 @@ Sollen sensible Daten übermittelt werden, muss ein wichtiges öffentliches Inte
 (5) Auch in jenen Fällen, in denen gemäß den vorstehenden Absätzen die Verwendung von Daten für Zwecke der wissenschaftlichen Forschung oder Statistik in personenbezogener Form zulässig ist, ist der direkte Personenbezug unverzüglich zu verschlüsseln, wenn in einzelnen Phasen der wissenschaftlichen oder statistischen Arbeit mit nur indirekt personenbezogenen Daten das Auslangen gefunden werden kann. Sofern gesetzlich nicht ausdrücklich anderes vorgesehen ist, ist der Personenbezug der Daten gänzlich zu beseitigen, sobald er für die wissenschaftliche oder statistische Arbeit nicht mehr notwendig ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40005988","since":"2005-10-25"} -->
+<!-- {"label":"§ 31","id":"LBG40015542","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 31**
 **Zur-Verfügung-Stellung von Adressen für die Benachrichtigung und Befragung von Betroffenen**
@@ -496,21 +496,21 @@ Sollen sensible Daten übermittelt werden, muss ein wichtiges öffentliches Inte
 - 2. bei einer beabsichtigten Übermittlung der Adressdaten an Dritte
   - a) an der Benachrichtigung oder Befragung auch ein öffentliches Interesse besteht oder
   - b) die oder der Betroffene nach entsprechender Information über Anlass und Inhalt der Übermittlung innerhalb angemessener Frist keinen Widerspruch gegen die Übermittlung erhoben hat.
-(3) Liegen die Voraussetzungen des Abs. 2 nicht vor und würde die Einholung der Zustimmung der Betroffenen gemäß Abs. 1 einen unverhältnismäßigen Aufwand erfordern, ist die Übermittlung der Adressdaten mit Genehmigung der Datenschutzkommission gemäß Abs. 4 zulässig, falls die Übermittlung an Dritte
+(3) Liegen die Voraussetzungen des Abs. 2 nicht vor und würde die Einholung der Zustimmung der Betroffenen gemäß Abs. 1 einen unverhältnismäßigen Aufwand erfordern, ist die Übermittlung der Adressdaten mit Genehmigung der Datenschutzbehörde gemäß Abs. 4 zulässig, falls die Übermittlung an Dritte
 - 1. zum Zweck der Benachrichtigung oder Befragung aus einem wichtigen Interesse der Betroffenen selbst oder
 - 2. aus einem wichtigen öffentlichen Benachrichtigungs- oder Befragungsinteresse oder
 - 3. zur Befragung der Betroffenen für wissenschaftliche oder statistische Zwecke erfolgen soll.
-(4) Die Datenschutzkommission hat die Genehmigung zur Übermittlung zu erteilen, wenn die Antragstellerin oder der Antragsteller das Vorliegen der im Abs. 3 genannten Voraussetzungen glaubhaft macht und überwiegende schutzwürdige Geheimhaltungsinteressen der Betroffenen der Übermittlung nicht entgegenstehen. Die Datenschutzkommission kann die Genehmigung an die Erfüllung von Bedingungen und Auflagen knüpfen, soweit dies zur Wahrung der schutzwürdigen Interessen der Betroffenen, insbesondere bei der Verwendung sensibler Daten als Auswahlkriterium, notwendig ist.
+(4) Die Datenschutzbehörde hat die Genehmigung zur Übermittlung zu erteilen, wenn die Antragstellerin oder der Antragsteller das Vorliegen der im Abs. 3 genannten Voraussetzungen glaubhaft macht und überwiegende schutzwürdige Geheimhaltungsinteressen der Betroffenen der Übermittlung nicht entgegenstehen. Die Datenschutzbehörde kann die Genehmigung an die Erfüllung von Bedingungen und Auflagen knüpfen, soweit dies zur Wahrung der schutzwürdigen Interessen der Betroffenen, insbesondere bei der Verwendung sensibler Daten als Auswahlkriterium, notwendig ist.
 (5) Die übermittelten Adressdaten dürfen ausschließlich für den genehmigten Zweck verwendet werden und sind zu löschen, sobald sie für die Benachrichtigung oder Befragung nicht mehr benötigt werden.
 (6) In jenen Fällen, in denen es gemäß den vorstehenden Absätzen zulässig ist, Namen und Adresse von Personen, die einem bestimmten Betroffenenkreis angehören, zu übermitteln, dürfen auch die zum Zweck der Auswahl der zu übermittelnden Adressdaten notwendigen Verarbeitungen vorgenommen werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40005989","since":"2005-10-25"} -->
+<!-- {"label":"§ 32","id":"LBG40015543","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 32**
 **Verwendung von Daten im Katastrophenfall**
 (1) Auftraggeber des öffentlichen Bereiches sind im Katastrophenfall ermächtigt, Daten zu verwenden, soweit dies zur Hilfeleistung für die von der Katastrophe unmittelbar betroffenen Personen, zur Auffindung und Identifizierung von Abgängigen und Verstorbenen und zur Information von Angehörigen notwendig ist. Zu diesem Zweck sind auch Hilfsorganisationen (Abs. 6) nach Maßgabe der ihnen zukommenden Aufgaben und rechtlichen Befugnis ermächtigt, Daten zu verwenden. Wer rechtmäßig über Daten verfügt, darf diese an Auftraggeber des öffentlichen Bereiches und Hilfsorganisationen übermitteln, sofern diese die Daten zur Bewältigung der Katastrophe für die genannten Zwecke benötigen. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
-(2) Eine Überlassung oder Übermittlung von Daten in das Ausland ist zulässig, soweit dies für die Erfüllung der in Abs. 1 genannten Zwecke notwendig ist. Daten, die für sich allein den Betroffenen strafrechtlich belasten, dürfen nicht übermittelt werden, es sei denn, dass diese zur Identifizierung im Einzelfall unbedingt notwendig sind. Die Übermittlung von Daten Angehöriger darf nur in pseudonymisierter Form erfolgen. Daten dürfen in Staaten ohne angemessenes Datenschutzniveau nur übermittelt oder überlassen werden, wenn der Auftraggeber auf Grund schriftlicher Vereinbarungen mit der Empfängerin oder dem Empfänger oder auf Grund schriftlicher Zusagen der Empfängerin oder des Empfängers oder, wenn dies nach den Umständen nicht oder nicht in angemessener Zeit möglich ist, durch Erteilung von Auflagen an die Empfängerin oder den Empfänger davon ausgehen kann, dass die schutzwürdigen Geheimhaltungsinteressen der vom geplanten Datenverkehr Betroffenen auch im Ausland ausreichend gewahrt werden. Eine Übermittlung oder Überlassung hat dann zu unterbleiben, wenn Grund zur Annahme besteht, dass die Empfängerin oder der Empfänger nicht für den gebotenen Schutz der Geheimhaltungsinteressen der Betroffenen Sorge tragen oder ausdrückliche datenschutzrechtliche Auflagen des Auftraggebers missachten werde. Während der Dauer der Katastrophensituation entfällt im Hinblick auf § 11 Abs. 3 Z 3 die Genehmigungspflicht. Die Datenschutzkommission ist von den veranlassten Übermittlungen und Überlassungen und den näheren Umständen des Anlass gebenden Sachverhaltes jedoch unverzüglich zu verständigen. Die Datenschutzkommission kann zum Schutz der Betroffenenrechte Datenübermittlungen oder - überlassungen untersagen, wenn der durch die Datenweitergabe bewirkte Eingriff in das Grundrecht auf Datenschutz durch die besonderen Umstände der Katastrophensituation nicht gerechtfertigt ist.
+(2) Eine Überlassung oder Übermittlung von Daten in das Ausland ist zulässig, soweit dies für die Erfüllung der in Abs. 1 genannten Zwecke notwendig ist. Daten, die für sich allein den Betroffenen strafrechtlich belasten, dürfen nicht übermittelt werden, es sei denn, dass diese zur Identifizierung im Einzelfall unbedingt notwendig sind. Die Übermittlung von Daten Angehöriger darf nur in pseudonymisierter Form erfolgen. Daten dürfen in Staaten ohne angemessenes Datenschutzniveau nur übermittelt oder überlassen werden, wenn der Auftraggeber auf Grund schriftlicher Vereinbarungen mit der Empfängerin oder dem Empfänger oder auf Grund schriftlicher Zusagen der Empfängerin oder des Empfängers oder, wenn dies nach den Umständen nicht oder nicht in angemessener Zeit möglich ist, durch Erteilung von Auflagen an die Empfängerin oder den Empfänger davon ausgehen kann, dass die schutzwürdigen Geheimhaltungsinteressen der vom geplanten Datenverkehr Betroffenen auch im Ausland ausreichend gewahrt werden. Eine Übermittlung oder Überlassung hat dann zu unterbleiben, wenn Grund zur Annahme besteht, dass die Empfängerin oder der Empfänger nicht für den gebotenen Schutz der Geheimhaltungsinteressen der Betroffenen Sorge tragen oder ausdrückliche datenschutzrechtliche Auflagen des Auftraggebers missachten werde. Während der Dauer der Katastrophensituation entfällt im Hinblick auf § 11 Abs. 3 Z 3 die Genehmigungspflicht. Die Datenschutzbehörde ist von den veranlassten Übermittlungen und Überlassungen und den näheren Umständen des Anlass gebenden Sachverhaltes jedoch unverzüglich zu verständigen. Die Datenschutzbehörde kann zum Schutz der Betroffenenrechte Datenübermittlungen oder - überlassungen untersagen, wenn der durch die Datenweitergabe bewirkte Eingriff in das Grundrecht auf Datenschutz durch die besonderen Umstände der Katastrophensituation nicht gerechtfertigt ist.
 (3) Auf Grund einer konkreten Anfrage einer oder eines nahen Angehörigen einer tatsächlich oder vermutlich von der Katastrophe unmittelbar betroffenen Person sind Auftraggeber ermächtigt, der oder dem Anfragenden Daten über die Reise in das und aus dem Katastrophengebiet, Aufenthaltsdaten im Katastrophengebiet sowie Daten über den Stand der Ausforschung von betroffenen Personen zu übermitteln, wenn die oder der Angehörige folgende Daten bekannt gibt:
 - 1. Vor- und Zuname, Geburtsdatum sowie Wohnadresse der tatsächlich oder vermutlich von der Katastrophe betroffenen Person und
 - 2. ihren oder seinen Vor- und Zunamen, ihr oder sein Geburtsdatum, ihre oder seine Wohnadresse und sonstige Erreichbarkeit sowie ihre oder seine Angehörigeneigenschaft zur betroffenen Person.
@@ -529,7 +529,7 @@ Bestehen Zweifel an der Angehörigeneigenschaft und können diese durch Überpr�
 Die Präsidentin oder der Präsident des Landtages ist Auftraggeberin oder Auftraggeber jener Datenanwendungen, die für Zwecke der ihr oder ihm gemäß § 14 der Geschäftsordnung des Landtages, LGBl. Nr. 47/1981, in der jeweils geltenden Fassung, übertragenen Angelegenheiten durchgeführt werden. Übermittlungen von Daten aus solchen Datenanwendungen dürfen nur über Auftrag der Präsidentin oder des Präsidenten des Landtages vorgenommen werden. Die Präsidentin oder der Präsident hat Vorsorge dafür zu treffen, dass im Falle eines Übermittlungsauftrags die Voraussetzungen des § 6 Abs. 2 vorliegen und insbesondere die Zustimmung der oder des Betroffenen in jenen Fällen eingeholt wird, in denen dies gemäß § 6 Abs. 2 mangels einer anderen Rechtsgrundlage für die Übermittlung notwendig ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40005991","since":"2005-10-25"} -->
+<!-- {"label":"§ 34","id":"LBG40015544","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **8. Abschnitt**
 **Straf-, Übergangs- und Schlussbestimmungen**
@@ -538,36 +538,36 @@ Die Präsidentin oder der Präsident des Landtages ist Auftraggeberin oder Auftr
 (1) Personen, die
 - 1. sich vorsätzlich widerrechtlichen Zugang zu einer Datenanwendung verschaffen oder einen erkennbar widerrechtlichen Zugang vorsätzlich aufrechterhalten oder
 - 2. Daten vorsätzlich in Verletzung des Datengeheimnisses (§ 14) übermitteln, insbesondere Daten, die ihnen gemäß § 30 oder § 31 anvertraut wurden, vorsätzlich für andere Zwecke verwenden, oder
-- 3. Daten entgegen einem rechtskräftigen Urteil oder Bescheid verwenden, zu ihnen keine Auskunft erteilen, nicht richtig stellen oder nicht löschen oder
+- 3. Daten entgegen einem rechtskräftigen Urteil oder Bescheid oder einer rechtskräftigen Entscheidung verwenden, zu ihnen keine Auskunft erteilen, nicht richtig stellen oder nicht löschen oder
 - 4. Daten vorsätzlich entgegen § 20 Abs. 6 löschen oder
 - 5. sich unter Vortäuschung falscher Tatsachen vorsätzlich Daten gemäß § 32 verschaffen
-begehen eine Verwaltungsübertretung und sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, mit Geldstrafe bis zu 20.000 Euro zu bestrafen.
+begehen eine Verwaltungsübertretung und sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, mit Geldstrafe bis zu 20.000 Euro zu bestrafen.
 (2) Personen, die
 - 1. Daten ohne Vorabkontrolle gemäß § 15 ermitteln, verarbeiten oder übermitteln,
-- 2. Daten ins Ausland übermitteln oder überlassen, ohne die erforderliche Genehmigung der Datenschutzkommission gemäß § 12 eingeholt zu haben, oder
-- 3. entgegen einer Empfehlung der Datenschutzkommission ihre Offenlegungs- oder Informationspflicht gemäß § 18 oder § 19 verletzen oder
+- 2. Daten ins Ausland übermitteln oder überlassen, ohne die erforderliche Genehmigung der Datenschutzbehörde gemäß § 12 eingeholt zu haben, oder
+- 3. entgegen einer Empfehlung der Datenschutzbehörde ihre Offenlegungs- oder Informationspflicht gemäß § 18 oder § 19 verletzen oder
 - 4. die gemäß § 13 erforderlichen Sicherheitsmaßnahmen gröblich außer Acht lassen,
-begehen eine Verwaltungsübertretung und sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, mit Geldstrafe bis zu 10.000 Euro zu bestrafen.
+begehen eine Verwaltungsübertretung und sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, mit Geldstrafe bis zu 10.000 Euro zu bestrafen.
 (3) Der Versuch ist strafbar.
 (4) Die Strafe des Verfalls von Datenträgern und Programmen kann ausgesprochen werden (§§ 10, 17 und 18 des Verwaltungsstrafgesetzes 1991, BGBl. Nr 52/1991, zuletzt geändert durch das Gesetz BGBl. I Nr. 117/2002), wenn diese Gegenstände mit einer Verwaltungsübertretung nach Abs. 1 oder 2 in Zusammenhang stehen.
 (5) Zuständig für Entscheidungen nach Abs. 1 bis 4 ist die Bezirksverwaltungsbehörde, in deren Sprengel die Auftraggeberin oder der Auftraggeber (die Dienstleisterin oder der Dienstleister) den gewöhnlichen Aufenthalt oder Sitz hat. Falls ein solcher im Burgenland nicht gegeben ist, ist die Bezirkshauptmannschaft Eisenstadt-Umgebung zuständig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40005992","since":"2005-10-25"} -->
+<!-- {"label":"§ 35","id":"LBG40015545","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 35**
 **Mitteilungen an die Europäische Kommission und an die anderen Mitgliedstaaten der Europäischen Union**
 (1) Von der Erlassung eines Landesgesetzes, das die Zulässigkeit der Verarbeitung sensibler Daten betrifft und über die im Art. 8 Abs. 2 der Richtlinie 95/46/EG des Europäischen Parlaments und des Rates vom 24. Oktober 1995 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Warenverkehr, ABl. Nr. L 281 S. 31, genannten Ausnahmen hinausgeht, hat die Landesregierung der Europäischen Kommission Mitteilung zu machen.
-(2) Die Datenschutzkommission hat den anderen Mitgliedstaaten der Europäischen Union und der Europäischen Kommission mitzuteilen, in welchen Fällen
+(2) Die Datenschutzbehörde hat den anderen Mitgliedstaaten der Europäischen Union und der Europäischen Kommission mitzuteilen, in welchen Fällen
 - 1. keine Genehmigung für den Datenverkehr in ein Drittland erteilt wurde, weil die Voraussetzungen des § 12 Abs. 2 Z 1 nicht als erfüllt erachtet wurden, sowie
 - 2. der Datenverkehr in ein Drittland ohne angemessenes Datenschutzniveau genehmigt wurde, weil die Voraussetzungen des § 12 Abs. 2 Z 2 als erfüllt erachtet wurden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40005993","since":"2005-10-25"} -->
+<!-- {"label":"§ 36","id":"LBG40015546","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **§ 36**
 **Anhörungsverfahren**
-Die Datenschutzkommission ist vor Erlassung von Verordnungen anzuhören, die auf Grundlage dieses Gesetzes ergehen oder sonst wesentliche Fragen des Datenschutzes unmittelbar betreffen.
+Die Datenschutzbehörde ist vor Erlassung von Verordnungen anzuhören, die auf Grundlage dieses Gesetzes ergehen oder sonst wesentliche Fragen des Datenschutzes unmittelbar betreffen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG40005994","since":"2005-10-25"} -->
@@ -593,3 +593,10 @@ in Einklang zu bringen.
 **§ 39**
 **Umsetzung von Gemeinschaftsrecht**
 Dieses Gesetz ergeht in Umsetzung der Richtlinie 95/46/EG des Europäischen Parlaments und des Rates vom 24. Oktober 1995 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Warenverkehr, ABl. Nr. L 281 vom 23.11.1995 S. 31.
+
+## § 40
+<!-- {"label":"§ 40","id":"LBG40015547","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+
+**§ 40**
+**Inkrafttreten, Außerkrafttreten**
+Das Inhaltsverzeichnis, §§ 3, 7 Abs. 4, § 9 Abs. 2 und 3, § 11 Abs. 4, § 12 Abs. 1 und 6, § 15 Abs. 1, § 16 Abs. 1, 3, 5 und 6, § 17 Abs. 1, 5 und 7, § 20 Abs. 2 und 6, § 21 Abs. 8, die Überschrift des § 24, § 24 Abs. 1, 2, 4 bis 6, die Überschrift des § 25, § 25 Abs. 1 bis 3, die Überschrift des § 26, § 26 Abs. 5 und 6, § 28 Abs. 3 und 4, die Überschrift des § 29, § 29 Abs. 1 und 3, § 30 Abs. 2 und 3, § 31 Abs. 3 und 4, § 32 Abs. 2, § 34 Abs. 1 und 2, § 35 Abs. 2 und § 36 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
