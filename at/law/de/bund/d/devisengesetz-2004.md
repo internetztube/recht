@@ -129,10 +129,10 @@ Dieses Recht umfasst auch die Befugnis, Unterlagen einzuholen, in Bücher, Schri
 § 10. Wer seinen in § 5 Abs. 2 und § 6 Abs. 2 normierten Verpflichtungen zur Erteilung von Auskünften, zur Bekanntgabe von Daten, zur Vorlage von Unterlagen und Nachweisen oder zur Einsichtgewährung nicht vollständig und fristgerecht nachkommt, oder wer wissentlich unvollständige oder unrichtige Angaben macht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit Geldstrafe bis zu 5 000 Euro zu bestrafen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40118639","since":"2010-07-01","amended_by":"BGBl. I Nr. 36/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40148806","since":"2014-01-01","amended_by":"BGBl. I Nr. 64/2013"} -->
 
 § 11. (1) Eine Verwaltungsübertretung nach den §§ 8 bis 10 liegt nicht vor, wenn das Sanktionengesetz 2010, BGBl. I Nr. 36/2010 zur Anwendung gelangt oder die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
-(2) Für Verwaltungsübertretungen gemäß §§ 8 bis 10 gilt anstelle der Verjährungsfrist von sechs Monaten gemäß § 31 Abs. 2 Verwaltungsstrafgesetz 1991, BGBl. Nr. 52, eine Verjährungsfrist von 18 Monaten.
+(2) Für Verwaltungsübertretungen gemäß §§ 8 bis 10 gilt anstelle der Verjährungsfrist von einem Jahr gemäß § 31 Abs. 1 Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52/1991, eine Verjährungsfrist von 18 Monaten.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40118640","since":"2010-07-01","amended_by":"BGBl. I Nr. 36/2010"} -->
@@ -160,9 +160,10 @@ Dieses Recht umfasst auch die Befugnis, Unterlagen einzuholen, in Bücher, Schri
 (3) Die Organe des öffentlichen Sicherheitsdienstes sowie die Zollorgane haben an der Vollziehung der §§ 8 und 12 durch Maßnahmen zur Vorbeugung gegen drohende gerichtlich strafbare Handlungen oder drohende Verwaltungsübertretungen sowie durch Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind, mitzuwirken.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40118642","since":"2010-07-01","amended_by":"BGBl. I Nr. 36/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40148807","since":"2014-01-01","amended_by":"BGBl. I Nr. 64/2013"} -->
 
-§ 15. (1) Gegen Bescheide der Oesterreichischen Nationalbank, die in Vollziehung dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung ergangen sind, ist ein ordentliches Rechtsmittel nicht zulässig. Auf das von der Oesterreichischen Nationalbank zu führende Verwaltungsverfahren findet das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, Anwendung.
+§ 15. (1) Gegen Bescheide der Oesterreichischen Nationalbank, die in Vollziehung dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung ergangen sind, ist eine Beschwerde an das Bundesverwaltungsgericht zulässig. Auf das von der Oesterreichischen Nationalbank zu führende Verwaltungsverfahren findet das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, Anwendung.
+(1a) Beschwerden gegen Bescheide der Oesterreichischen Nationalbank, welche in Vollziehung dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung ergangen sind, sowie Vorlageanträge, haben keine aufschiebende Wirkung. Auf Antrag ist der Beschwerde die aufschiebende Wirkung durch das Bundesverwaltungsgericht nach Anhörung der Oesterreichischen Nationalbank mit Beschluss zuzuerkennen, insoweit dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung aller berührten Interessen mit dem Vollzug für den Beschwerdeführer ein unverhältnismäßiger Nachteil verbunden wäre. Wird die aufschiebende Wirkung zuerkannt, ist der Vollzug des angefochtenen Bescheides aufzuschieben und sind die hiezu erforderlichen Verfügungen zu treffen. Wenn sich die Voraussetzungen, die für den Beschluss über die aufschiebende Wirkung maßgebend waren, wesentlich geändert haben, ist auf Antrag einer Partei neu zu entscheiden.
 (2) Die Verordnungen der Oesterreichischen Nationalbank sind im Amtsblatt zur Wiener Zeitung zu verlautbaren und treten, sofern darin nichts anderes bestimmt ist, an dem der Verlautbarung folgenden Tag in Kraft.
 (3) Bei der Erfüllung der ihr durch dieses Bundesgesetz übertragenen hoheitlichen Aufgaben unterliegt die Oesterreichische Nationalbank den Weisungen des Bundesministers für Finanzen. Das Weisungsrecht besteht gemäß Art. 130 AEUV nicht in Angelegenheiten, die in den Aufgabenbereich des Europäischen Systems der Zentralbanken fallen.
 
