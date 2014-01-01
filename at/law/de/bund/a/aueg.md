@@ -123,7 +123,7 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 § 9. Die Überlassung von Arbeitskräften in Betriebe, die von Streik oder Aussperrung betroffen sind, ist verboten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40142946","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40142948","since":"2014-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Abschnitt III**
 **Besondere Bestimmungen**
@@ -212,21 +212,34 @@ Für die Informationspflichten im Zusammenhang mit Sicherheit und Gesundheitssch
 § 12a. Der Beschäftiger ist verpflichtet, den Überlasser über die für die Überlassung wesentlichen Umstände vor deren Beginn in Kenntnis zu setzen, insbesondere über die benötigte Qualifikation der überlassenen Arbeitskraft und die damit verbundene kollektivvertragliche Einstufung in den im Beschäftigerbetrieb für vergleichbare Arbeitnehmer für vergleichbare Tätigkeiten anzuwendenden Kollektivvertrag sowie über die im Beschäftigerbetrieb geltenden wesentlichen Arbeits- und Beschäftigungsbedingungen, welche in verbindlichen Bestimmungen allgemeiner Art festgelegt sind und sich auf Aspekte der Arbeitszeit und des Urlaubs beziehen. Gleiches gilt im Fall des § 10 Abs. 1 letzter Satz auch für verbindliche Bestimmungen allgemeiner Art das Entgelt betreffend.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40032726","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40142953","since":"2014-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
 
 **Aufzeichnungen**
-§ 13. (1) Der Überlasser hat ab Aufnahme der Überlassungtätigkeit (Anm.: richtig: Überlassungstätigkeit) laufend Aufzeichnungen über die Überlassung von Arbeitskräften zu führen.
+§ 13. (1) Der Überlasser hat ab Aufnahme der Überlassungstätigkeit laufend Aufzeichnungen über die Überlassung von Arbeitskräften zu führen.
 (2) Die Aufzeichnungen haben zu enthalten:
-- 1. Namen, Geburtsdaten, Geschlecht und Staatsbürgerschaft der überlassenen Arbeitskräfte, gegliedert nach Arbeitern und Angestellten,
-- 2. Namen der Beschäftiger und deren gesetzliche Interessenvertretung, bei Zugehörigkeit zur Landeskammer der gewerblichen Wirtschaft auch deren zuständige Fachgruppe,
+- 1. Vor- und Nach- oder Familiennamen, Sozialversicherungsnummer, Geburtsdatum, Geschlecht und Staatsangehörigkeit sowie Art der Verwendung (Arbeiter oder Angestellte) der überlassenen Arbeitskräfte,
+- 2. Namen der Beschäftiger und deren gesetzliche Interessenvertretung, bei Zugehörigkeit zu einer Wirtschaftskammer auch den zuständigen Fachverband der Wirtschaftskammer Österreich, mangels einer gesetzlichen Interessenvertretung jene freiwillige Berufsvereinigung, die den Kollektivvertrag abgeschlossen hat, der oder dessen Satzung für vergleichbare Arbeitnehmer des Beschäftigers wirksam ist (Berufsvereinigung),
 - 3. Beginn und Ende der Überlassungen für jede überlassene Arbeitskraft.
-(3) Der Überlasser hat die Aufzeichnungen gemäß Abs. 2 sowie die Ausfertigungen der Dienstzettel gemäß § 11 Abs. 4 und der Mitteilungen gemäß § 12 bis zum Ablauf von drei Jahren nach der letzten Eintragung aufzubewahren.
-(4) Der Überlasser hat der zuständigen Gewerbebehörde einmal jährlich zum Stichtag Ende Juli folgende Daten, geordnet nach den gesetzlichen Interessenvertretungen und Fachgruppen der Beschäftiger, zu übermitteln:
-- 1. Anzahl der überlassenen Arbeitskräfte, gegliedert nach Geschlecht, Staatsbürgerschaft, Arbeitern und Angestellten,
-- 2. Anzahl der Beschäftiger,
-- 3. Anzahl der laufenden Überlassungen, gegliedert nach ihrer bisherigen Dauer in solche bis einen Monat, bis drei Monate, bis sechs Monate, bis ein Jahr und über ein Jahr.
-(5) Der Bundesminister für Wirtschaft und Arbeit kann geeignete Unternehmen und Einrichtungen mit der Überprüfung und Auswertung der Ergebnisse der Stichtagserhebung gemäß Abs. 4 beauftragen.
-(6) Der Beschäftiger von aus dem Europäischen Wirtschaftsraum überlassenen Arbeitskräften hat Aufzeichnungen gemäß Abs. 2 Z 1 und 3 zu führen, diese Aufzeichnungen sowie Ausfertigungen der schriftlichen Bestätigungen gemäß § 12 Abs. 1 bis zum Ablauf von drei Jahren nach der letzten Eintragung aufzubewahren und die Verpflichtungen gemäß Abs. 4 Z 1 und 3, geordnet nach Staaten, zu erfüllen.
+(3) Der Überlasser hat die Aufzeichnungen gemäß Abs. 2 sowie die Ausfertigungen der Dienstzettel gemäß § 11 Abs. 4 und der Mitteilungen gemäß § 12 bis zum Ablauf von fünf Jahren nach der letzten Eintragung aufzubewahren.
+(4) Der Überlasser hat dem vom Bundesminister für Arbeit, Soziales und Konsumentenschutz beauftragten Dienstleister auf elektronischem Weg in einem leicht verarbeitbaren Format jährlich mit Ende Juli für das jeweils vorangegangene Jahr folgende Daten zu übermitteln:
+- 1. Vor- und Nach- oder Familiennamen, Geburtsdatum, Geschlecht, Staatsangehörigkeit und Arbeiter- oder Angestelltenverhältnis der von ihm beschäftigten überlassenen Arbeitskräfte und
+- 2. je beschäftigter Arbeitskraft jeweils Beginn und Ende der einzelnen Überlassungen sowie
+  - a) bei Zugehörigkeit des Beschäftigers zu einer Wirtschaftskammer den jeweiligen Fachverband oder
+  - b) bei Nichtzugehörigkeit des Beschäftigers zu einer Wirtschaftskammer die sonstige gesetzliche Interessenvertretung oder die Berufsvereinigung und deren allfällige fachliche Untergliederung, der der Beschäftiger angehört, und
+- 3. das Bundesland (bei Überlassungen außerhalb Österreichs den Staat), in dem der Betrieb des Beschäftigers liegt.
+(5) Werden die Daten gemäß Abs. 4 nicht innerhalb von zwei Monaten ab Fälligkeit vollständig übermittelt, gilt dies als Nichtmeldung im Sinne des § 22 Abs. 1 Z 3 lit. c.
+(6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann geeignete Unternehmen und Einrichtungen mit der Durchführung, Überprüfung und Auswertung der Erhebung gemäß Abs. 4 beauftragen. Datenschutzrechtlicher Auftraggeber bei derartigen Aufträgen ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz. Der direkte Personenbezug (Vor- und Nach- oder Familiennamen, Geburtsmonat und tag) ist vom Bundesminister für Arbeit, Soziales und Konsumentenschutz oder vom beauftragten Dienstleister unmittelbar nach Erzeugung und Zuordnung des bereichsspezifischen Personenkennzeichens zu löschen.
+(7) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat jährlich eine Statistik zur Arbeitskräfteüberlassung zu erstellen. Darüber hinaus dürfen Verlaufsstatistiken erstellt werden.
+- 1. In der jährlichen Statistik zur Arbeitskräfteüberlassung sind folgende Daten zu veröffentlichen:
+  - a) Gesamtzahl der unselbständig Beschäftigten;
+  - b) Anzahl der Überlasser, geordnet nach Bundesländern (bei ausländischen Überlassern nach Staaten);
+  - c) Anzahl der Beschäftiger, geordnet nach Bundesländern (Staaten) und nach deren fachlicher Zugehörigkeit,
+  - d) Anzahl der im Inland und der aus dem Ausland überlassenen Arbeitskräfte, gegliedert nach Arbeitern, Angestellten, Geschlecht, Staatsangehörigkeit, dem Bundesland (Staat), in dem die überlassene Arbeitskraft beschäftigt wird, und der jeweiligen fachlichen Zugehörigkeit des Beschäftigers;
+  - e) Dauer der jeweiligen Überlassungen (bis zu einem Monat, ein bis drei Monate, drei bis sechs Monate, sechs bis zwölf Monate, zwölf bis 36 Monate und über 36 Monate) sowie
+  - f) Durchschnittliche Anzahl und Dauer der Dienstverhältnisse.
+- 2. Für den Zweck der Erstellung von Verlaufsstatistiken überlassener Arbeitskräfte darf der Bundesminister für Arbeit, Soziales und Konsumentenschutz zusätzlich die selbst ermittelten Daten gemäß § 25 Abs. 1 des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1994, ausgenommen Gesundheitsdaten gemäß § 25 Abs. 1 Z 4 AMSG, und die vom Hauptverband der österreichischen Sozialversicherungsträger gemäß § 25 Abs. 2 AMSG übermittelten Daten indirekt personenbezogen (bPK) verwenden. Der indirekte Personenbezug ist zu beseitigen, sobald er für die statistische oder wissenschaftliche Arbeit nicht mehr benötigt wird. Soweit dies für mehrjährige Verlaufsstatistiken und analysen erforderlich ist, darf der indirekte Personenbezug (bPK) verschlüsselt bis zu 30 Jahre aufbewahrt werden. Die Wiederherstellung eines direkten Personenbezuges ist in jedem Fall unzulässig.
+(8) Der Beschäftiger von aus dem EWR überlassenen Arbeitskräften hat Aufzeichnungen gemäß Abs. 2 Z 1 und 3 sowie über die jeweiligen Überlasser (insbesondere Namen und Sitz) zu führen, diese Aufzeichnungen sowie Ausfertigungen der Mitteilungen gemäß § 12 Abs. 3 bis zum Ablauf von fünf Jahren nach der letzten Eintragung aufzubewahren und die Verpflichtungen gemäß Abs. 4 zu erfüllen, wobei an Stelle der fachlichen Zugehörigkeit des Beschäftigers und des Bundeslandes, in dem der Beschäftigerbetrieb liegt, der Staat, in dem der Überlasser seinen Sitz hat, anzugeben ist.
+(9) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann, wenn ein Bedarf nach zeitnäherer Ermittlung der Daten besteht, nach Anhörung der gesetzlichen Interessenvertretungen durch Verordnung eine häufigere Übermittlung der Daten gemäß Abs. 4 anordnen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40142954","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
@@ -360,7 +373,7 @@ des Betriebes zulässig ist;
 (4) Bei grenzüberschreitender Arbeitskräfteüberlassung gilt die Verwaltungsübertretung als in jenem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich überlassenen Arbeitnehmer/innen liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40142962","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 22a","id":"NOR40166386","since":"2014-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Abschnitt V**
 **Sozial- und Weiterbildungsfonds**
@@ -383,7 +396,7 @@ des Betriebes zulässig ist;
 (9) Vorstand und Kontrollausschuss fassen ihre Beschlüsse mit einfacher Mehrheit der Stimmen. Bei Stimmengleichheit entscheidet der Vorsitzende. Für die Beschlussfassung der Geschäftsordnung ist eine Zweidrittel-Mehrheit erforderlich. In der Geschäftsordnung können weitere Angelegenheiten festgelegt werden, in denen eine Zweidrittel-Mehrheit erforderlich ist.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40142964","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 22c","id":"NOR40166387","since":"2014-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Aufgaben**
 § 22c. (1) Aufgabe des Fonds ist es, Arbeitnehmer von Überlassungsbetrieben während jener Zeiten, in denen sie mangels einer Überlassungsmöglichkeit in keinen Beschäftigerbetrieb überlassen oder arbeitslos im Sinne des § 12 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, sind, zu unterstützen oder Arbeitslosigkeit während der überlassungsfreien Zeiten zu vermeiden.
