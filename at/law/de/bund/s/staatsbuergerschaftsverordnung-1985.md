@@ -75,7 +75,7 @@ Jede Einrichtung hat in dem von ihr auszustellenden Sprachdiplom oder Kurszeugni
 (3) Die Evidenzstelle hat die Ablieferung oder Übersendung einer unrichtigen Bestätigung in der Staatsbürgerschaftsevidenz anzumerken.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40157328","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40157336","since":"2014-01-01","amended_by":"BGBl. II Nr. 307/2013"} -->
 
 Zu § 46 StbG
 § 8. (1) Die angeführten staatsbürgerschaftsrechtlichen Urkunden sind nach den Mustern der folgenden Anlagen auszufertigen:
@@ -496,22 +496,25 @@ der Zeitpunkt der Wirksamkeit.
 Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl. Nr. 329/1985 angefertigt wurden, können weiterverwendet werden, wenn sie dem Muster der Anlage 8 der geltenden Verordnung durch Änderung und Ergänzung des Textes angepaßt werden. § 9 Abs. 2 der Verordnung BGBl. Nr. 329/1985 gilt sinngemäß.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40116180","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40157342","since":"2014-01-01","amended_by":"BGBl. II Nr. 307/2013"} -->
 
 **Anlage 1**
-(Anm.: Anlage 1 ist als PDF dokumentiert.)
+**Bescheid über die Verleihung der Staatsbürgerschaft**
+(Anm.: Anlage 1 als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40116181","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"Anl. 2","id":"NOR40157347","since":"2014-01-01","amended_by":"BGBl. II Nr. 307/2013"} -->
 
 **Anlage 2**
-(Anm.: Anlage 2 ist als PDF dokumentiert.)
+**Bescheid über die Verleihung der Staatsbürgerschaft**
+(Anm.: Anlage 2 als PDF dokumentiert.)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40116182","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"Anl. 3","id":"NOR40157343","since":"2014-01-01","amended_by":"BGBl. II Nr. 307/2013"} -->
 
 **Anlage 3**
-(Anm.: Anlage 3 ist als PDF dokumentiert.)
+**Bescheid über die Beibehaltung der Staatsbürgerschaft**
+(Anm.: Anlage 3 als PDF dokumentiert.)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40116183","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
@@ -533,23 +536,18 @@ Restbestände an Drucksorten, die auf Grund der Bestimmungen der Verordnung BGBl
 (Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40116187","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"Anl. 8","id":"NOR40157345","since":"2014-01-01"} -->
 
 **Anlage 8**
-(Anm.: Anlage 8 ist als PDF dokumentiert.)
+**Bescheid über den Wiedererwerb der Staatsbürgerschaft durch Anzeige**
+(Anm.: Anlage 8 als PDF dokumentiert.)
 
 ## Anl. 8a
-<!-- {"label":"Anl. 8a","id":"NOR40116188","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"Anl. 8a","id":"NOR40157346","since":"2014-01-01"} -->
 
 **Anlage 8a**
-(Anm.: Anlage 8a ist als PDF dokumentiert.)
-
-## Anl. 8b
-<!-- {"label":"Anl. 8b","id":"NOR40157348","since":"2013-10-19","amended_by":"BGBl. II Nr. 307/2013"} -->
-
-**Anlage 8b**
 **Bescheid über den Erwerb der Staatsbürgerschaft durch Anzeige gemäß dem Staatsbürgerschaftsgesetz 1985**
-(Anm.: Anlage 8b ist als PDF dokumentiert.)
+(Anm.: Anlage 8a als PDF dokumentiert.)
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR12061539","since":"1985-08-10"} -->
