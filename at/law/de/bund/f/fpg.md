@@ -468,25 +468,26 @@ die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 **Voraussetzung für den rechtmäßigen Aufenthalt und die rechtmäßige Ausreise**
 **Voraussetzung für den rechtmäßigen Aufenthalt im Bundesgebiet**
 § 31. (1) Fremde halten sich rechtmäßig im Bundesgebiet auf,
-- 1. wenn sie rechtmäßig eingereist sind und während des Aufenthalts im Bundesgebiet die Befristungen oder Bedingungen des Einreisetitels oder die durch zwischenstaatliche Vereinbarungen, Bundesgesetz oder Verordnung bestimmte Aufenthaltsdauer nicht überschritten haben;
+- 1. wenn sie rechtmäßig eingereist sind und während des Aufenthalts im Bundesgebiet die Befristungen oder Bedingungen des Einreisetitels oder des visumfreien Aufenthaltes oder die durch zwischenstaatliche Vereinbarungen, Bundesgesetz oder Verordnung bestimmte Aufenthaltsdauer nicht überschritten haben;
 - 2. wenn sie auf Grund einer Aufenthaltsberechtigung oder einer Dokumentation des Aufenthaltsrechtes nach dem Niederlassungs- und Aufenthaltsgesetz zur Niederlassung oder zum Aufenthalt oder auf Grund einer Verordnung für Vertriebene zum Aufenthalt berechtigt sind;
 - 3. wenn sie Inhaber eines von einem Vertragsstaat ausgestellten Aufenthaltstitels sind bis zu drei Monaten (Artikel 21 SDÜ gilt), sofern sie während ihres Aufenthalts im Bundesgebiet keiner unerlaubten Erwerbstätigkeit nachgehen;
-- 4. solange ihnen ein Aufenthaltsrecht nach asylrechtlichen Bestimmungen zukommt;
-- 5. (Anm.: aufgehoben durch BGBl. I Nr. 122/2009)
+- 4. solange ihnen ein Aufenthaltsrecht nach dem AsylG 2005 zukommt;
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 122/2009)
 - 6. wenn sie eine Beschäftigungsbewilligung nach dem Ausländerbeschäftigungsgesetz mit einer Gültigkeitsdauer bis zu sechs Monaten, eine Entsendebewilligung, eine EU-Entsendebestätigung, eine Anzeigebestätigung gemäß § 3 Abs. 5 AuslBG oder eine Anzeigebestätigung gemäß § 18 Abs. 3 AuslBG mit einer Gültigkeitsdauer bis zu sechs Monaten, innehaben oder
 - 7. soweit sich dies aus anderen bundesgesetzlichen Vorschriften ergibt.
 (1a) Liegt kein Fall des Abs. 1 vor, halten sich Fremde nicht rechtmäßig im Bundesgebiet auf; dies insbesondere, wenn sie
 - 1. auf Grund eines Rückübernahmeabkommens (§ 19 Abs. 4) oder internationaler Gepflogenheiten rückgenommen werden mussten,
-- 2. auf Grund einer Durchbeförderungserklärung, sonstiger zwischenstaatlicher Abkommen oder auf Ersuchen eines Mitgliedstaates der Europäischen Union um Durchbeförderung (§ 48 Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 47 ARHG oder § 35 des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl. I Nr. 36/2004, eingereist sind,
+- 2. auf Grund einer Durchbeförderungserklärung, sonstiger zwischenstaatlicher Abkommen oder auf Ersuchen eines Mitgliedstaates der Europäischen Union um Durchbeförderung (§ 45b Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 47 ARHG oder § 35 des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl. I Nr. 36/2004, eingereist sind,
 - 3. geduldet sind (§ 46a) oder
-- 4. eine Frist für die freiwillige Ausreise gemäß §§ 55 oder 55a erhalten haben.
+- 4. eine Frist für die freiwillige Ausreise gemäß § 55 erhalten haben.
 (2) Beabsichtigt ein Arbeitgeber einen Fremden, der zur visumfreien Einreise berechtigt ist und dem kein unionsrechtliches Aufenthaltsrecht zukommt, gemäß § 5 AuslBG zu beschäftigen, so ist ihm auf Antrag mit Zustimmung des Fremden eine Unbedenklichkeitsbescheinigung auszustellen, wenn keine fremdenpolizeilichen Einwände gegen den Aufenthalt des Fremden bestehen. Die Unbedenklichkeitsbescheinigung ist vier Wochen gültig. Im Fall der Versagung der Ausstellung der Unbedenklichkeitsbescheinigung ist gemäß § 57 AVG vorzugehen.
 (3) Fremdenpolizeiliche Einwände im Sinne des Abs. 2 liegen vor, wenn
-- 1. gegen ihn ein aufrechtes Aufenthaltsverbot gemäß § 60 besteht;
+- 1. gegen ihn eine aufrechte Rückkehrentscheidung gemäß § 52 besteht;
 - 2. ein Vertragsstaat einen Zurückweisungsgrund mitgeteilt hat;
-- 3. gegen ihn in den letzten zwölf Monaten eine Ausweisung gemäß § 54 oder § 10 AsylG 2005 rechtskräftig erlassen wurde;
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 87/2012)
 - 4. der Aufenthalt des Fremden die öffentliche Ordnung oder Sicherheit gefährden würde oder
 - 5. er in den letzten zwölf Monaten wegen Umgehung der Grenzkontrolle oder nicht rechtmäßiger Einreise in das Bundesgebiet rechtskräftig bestraft wurde.
+(4) Kinder, die nicht die österreichische Staatsbürgerschaft besitzen, halten sich während der ersten sechs Lebensmonate rechtmäßig im Bundesgebiet auf, sofern die Mutter oder ein anderer Fremder, dem Pflege und Erziehung des Kindes zukommt, rechtmäßig im Bundesgebiet niedergelassen ist; dies gilt, solange der Betreffende rechtmäßig niedergelassen bleibt, bei Ableitung vom Vater überdies nur, wenn diesem das Recht zur Pflege und Erziehung allein zukommt. Außerdem sind solche Kinder während der ersten sechs Lebensmonate rechtmäßig aufhältig, sofern und solange deren Pflege und Erziehung einem österreichischen Staatsbürger mit Hauptwohnsitz im Bundesgebiet allein zukommt.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40141236","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
@@ -645,12 +646,14 @@ Auskunft erteilen.
 <!-- {"label":"§ 45","id":"NOR40148991","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Zurückschiebung**
-§ 45. (1) Fremde können von den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Behörde zur Rückkehr in einen Mitgliedstaat verhalten werden (Zurückschiebung), wenn sie
+§ 45. (1) Fremde können von den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Landespolizeidirektion zur Rückkehr in einen Mitgliedstaat verhalten werden (Zurückschiebung), wenn sie
 - 1. nicht rechtmäßig in das Bundesgebiet eingereist sind und binnen sieben Tagen betreten werden,
-- 2. innerhalb von sieben Tagen nach Einreise in das Bundesgebiet von der Republik Österreich auf Grund eines Rückübernahmeabkommens zurückgenommen werden mussten, oder
-- 3. innerhalb von sieben Tagen, nachdem ihr visumfreier oder visumpflichtiger Aufenthalt im Bundesgebiet nicht mehr rechtmäßig ist, betreten werden.
-(2) In Aufträgen gemäß Abs. 1 kann die Behörde den Organen des öffentlichen Sicherheitsdienstes den Auftrag zur Begleitung der Zurückschiebung eines Fremden erteilen.
-(3) Die Zurückschiebung ist im Reisedokument des Fremden ersichtlich zu machen. Diese Eintragung ist auf Antrag des Betroffenen zu streichen, sofern deren Rechtswidrigkeit durch den unabhängigen Verwaltungssenat festgestellt worden ist.
+- 2. innerhalb von sieben Tagen nach Einreise in das Bundesgebiet von der Republik Österreich auf Grund eines Rückübernahmeabkommens zurückgenommen werden mussten,
+- 3. innerhalb von sieben Tagen, nachdem ihr visumfreier oder visumpflichtiger Aufenthalt im Bundesgebiet nicht mehr rechtmäßig ist, betreten werden, oder
+- 4. während eines Ausreisevorganges bei nicht rechtmäßigem Aufenthalt im Bundesgebiet betreten werden.
+(2) In Aufträgen gemäß Abs. 1 kann die Landespolizeidirektion den Organen des öffentlichen Sicherheitsdienstes den Auftrag zur Begleitung der Zurückschiebung eines Fremden erteilen.
+(3) Die Zurückschiebung ist im Reisedokument des Fremden ersichtlich zu machen. Diese Eintragung ist auf Antrag des Betroffenen zu streichen, sofern deren Rechtswidrigkeit durch das Verwaltungsgericht des Landes festgestellt worden ist.
+(4) Erweist sich die Zurückschiebung eines Fremden als nicht möglich, so ist davon unverzüglich das Bundesamt in Kenntnis zu setzen.
 
 ## § 45a
 <!-- {"label":"§ 45a","id":"NOR40141297","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
@@ -1338,19 +1341,19 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 5 000 Euro bis zu
 **Kosten und Strafbestimmungen**
 **1. Abschnitt**
 **Kosten**
-§ 113. (1) Es sind folgende Kosten, die der Behörde oder dem Bund entstehen, von dem Fremden zu ersetzen:
-- 1. Kosten, die bei der Durchsetzung der Rückkehrentscheidung, der Ausweisung, des Aufenthaltsverbotes oder der Zurückschiebung entstehen,
+§ 113. (1) Es sind folgende Kosten, die der Landespolizeidirektion oder dem Bund entstehen, von dem Fremden zu ersetzen:
+- 1. Kosten, die bei der Durchsetzung der Zurückschiebung entstehen,
 - 2. Kosten der Vollziehung der Schubhaft,
 - 3. Kosten, die als Aufwendungen für den Einsatz gelinderer Mittel anfallen,
 - 4. Dolmetschkosten.
-(2) Wer einen Fremden entgegen § 3 Abs. 1 AuslBG beschäftigt, hat im Fall der Erlassung einer Rückkehrentscheidung gemäß §§ 52 iVm 53 Abs. 1 und 2 Z 7, oder eines Rückkehrverbotes gemäß §§ 54 Abs. 1 oder eines Aufenthaltsverbotes gemäß §§ 63 Abs. 1 jeweils aus dem Grunde des § 53 Abs. 2 Z 7 gegen diesen Fremden, die Kosten gemäß Abs. 1 zu ersetzen. Der Hauptauftragnehmer und alle Unterauftragnehmer haften solidarisch, soweit sie wissentlich die Beschäftigung des Fremden durch einen Unterauftragnehmer entgegen § 3 Abs. 1 AuslBG geduldet haben oder der Hauptauftragnehmer seiner Überwachungspflicht gemäß § 26 Abs. 6 AuslBG nicht nachgekommen ist.
-(3) Wer sich gegenüber einer Fremdenpolizeibehörde oder einer österreichischen Vertretungsbehörde zur Kostentragung nach § 21 Abs. 6 verpflichtet hat, hat die Kosten gemäß Abs. 1 zu tragen.
-(4) Der Beförderungsunternehmer, der seinen Verpflichtungen gemäß § 111 Abs. 2 bis 6 nicht nachkommt, hat die Kosten, die im Zusammenhang mit der Zurückweisung oder mit der Abschiebung des Fremden erwachsen, zu ersetzen. Hierunter fallen insbesondere Kosten, die von der Ankunft des Fremden an der Grenzübergangsstelle bis zum Vollzug der Ausreise
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 87/2012)
+(3) Wer sich gegenüber einer Landespolizeidirektion oder einer österreichischen Vertretungsbehörde zur Kostentragung nach § 21 Abs. 3 verpflichtet hat, hat die Kosten gemäß Abs. 1 zu tragen.
+(4) Der Beförderungsunternehmer, der seinen Verpflichtungen gemäß § 111 Abs. 2 bis 6 nicht nachkommt, hat die Kosten, die im Zusammenhang mit der Zurückweisung des Fremden erwachsen, zu ersetzen. Hierunter fallen insbesondere Kosten, die von der Ankunft des Fremden an der Grenzübergangsstelle bis zum Vollzug der Ausreise
 - 1. für Unterkunft, Verpflegung und allfällige medizinische Versorgung erwachsen, einschließlich der bei der Vorbereitung und Durchführung der Zurückweisung entstehenden Kosten sowie der Kosten für Begleitorgane;
-- 2. der Behörde oder dem Bund bei der allenfalls erforderlichen Durchsetzung der Rückkehrentscheidung und des Aufenthaltsverbotes entstehen, einschließlich der Kosten für die Vollziehung der Schubhaft, der Dolmetschkosten, der Kosten für das Ticket und der Kosten für Begleitorgane.
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 87/2012)
 (5) Der Beförderungsunternehmer, der seinen Verpflichtungen gemäß § 111 Abs. 4, 5 oder 6 zwar nachkommt, aber wünscht, dass die Zurückweisung in Begleitung erfolgen soll (§ 44), hat die Kosten für die Begleitorgane zu tragen.
-(6) Die Kosten, deren Ersatz die Behörde mit Bescheid vorzuschreiben hat, sind von der Behörde, die die Amtshandlung vorgenommen hat, einzuheben und fließen der Gebietskörperschaft zu, die den Aufwand dieser Behörde oder der einschreitenden Organe des öffentlichen Sicherheitsdienstes zu tragen hat. § 79 AVG ist sinngemäß anzuwenden. Kosten der Vollziehung der Schubhaft sowie Kosten, die der Behörde oder dem Bund als Aufwendungen für den Einsatz gelinderer Mittel entstehen, trägt, soweit diese Kosten nicht gemäß Abs. 1, 2, 3 oder 4 eingebracht werden können, jene Gebietskörperschaft, die den Aufwand der Behörde trägt, die den Schubhaftbescheid erlassen oder das gelindere Mittel angeordnet hat. Sonstige uneinbringliche Kosten gemäß Abs. 1 Z 1 und 4 trägt der Bund.
-(7) Die Kosten, die der Behörde für Rechtsberatung gemäß §§ 84 und 85 erwachsen, sind von jenem Rechtsträger zu tragen, in dessen Namen die Behörde gehandelt hat.
+(6) Die Kosten, deren Ersatz die Landespolizeidirektion vorzuschreiben hat, sind von der Landespolizeidirektion, in deren Sprengel sich der Fremde aufhält, einzuheben. § 79 AVG ist sinngemäß anzuwenden. Uneinbringliche Kosten gemäß Abs. 1 Z 1 bis 4 trägt der Bund.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40154400","since":"2013-08-01","amended_by":"BGBl. I Nr. 144/2013"} -->
@@ -1490,7 +1493,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 (5) Bescheide, mit denen nach dem Fremdengesetz 1997 die Durchsetzung eines Aufenthaltsverbotes aufgeschoben wurde, behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
 (6) Die vor In-Kraft-Treten dieses Bundesgesetzes erteilten Visa behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
 (7) Die vor In-Kraft-Treten dieses Bundesgesetzes ausgestellten Fremdenpässe, Konventionsreisepässe, Ausweise für Träger von Privilegien und Immunitäten, Lichtbildausweise für Fremde und Lichtbildausweise für EWR-Bürger behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
-(8) Am 1. Jänner 2006 bestehende Ermächtigungen gemäß § 110 Abs. 2 des Bundesgesetzes über die Einreise und den Aufenthalt und die Niederlassung von Fremden - FrG, BGBl. I Nr. 75/1997 gelten als nach § 4 Abs. 1 erlassene Verordnungen und sind kundzumachen.
+(8) Am 1. Jänner 2006 bestehende Ermächtigungen gemäß § 110 Abs. 2 des Bundesgesetzes über die Einreise und den Aufenthalt und die Niederlassung von Fremden – FrG, BGBl. I Nr. 75/1997 gelten als nach § 4 Abs. 1 erlassene Verordnungen und sind kundzumachen.
 (9) Für am 31. Dezember 2005 bei einer Sicherheitsdirektion anhängige Verfahren nach dem Fremdengesetz 1997, für die mit 1. Jänner 2006 gemäß § 9 die Zuständigkeit eines unabhängigen Verwaltungssenates begründet wird, beginnt die Frist gemäß § 73 AVG am 1. Jänner 2006 neu zu laufen.
 (10) Soweit ein Fremder einen Asylantrag oder einen Antrag auf internationalen Schutz gestellt hat und das Bundesasylamt § 8 Abs. 2 AsylG 1997, BGBl. I Nr. 106/1998 in der Fassung BGBl. I Nr. 101/2003, oder § 10 AsylG 2005, BGBl I. Nr. 100/2005 anzuwenden hatte, ist § 66 Abs. 3 erster Satz nicht anzuwenden.
 (11) Vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 29/2009 gemäß § 24 Abs. 1 erteilte Aufenthalts-Reisevisa behalten ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
@@ -1503,7 +1506,12 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 (18) Eine vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 38/2011 ausgestellte Karte für Geduldete behält ihre Gültigkeit bis zum festgesetzten Zeitpunkt.
 (19) Die §§ 84 bis 86 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 sind auf Verfahren, die bereits vor dem 1. Dezember 2011 anhängig waren, nicht anzuwenden.
 (20) Vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 38/2011 vorgenommene Beurteilungen und Entscheidungen gemäß § 66 gelten als Beurteilungen und Entscheidungen gemäß § 61 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 weiter.
-(21) bis (26) (Anm.: Treten mit 1.1.2014 in Kraft.)
+(21) Ist eine Entscheidung nach diesem Bundesgesetz, gegen die eine Berufung zulässig ist, vor Ablauf des 31. Dezember 2013 erlassen worden, läuft die Berufungsfrist mit Ablauf des 31. Dezember 2013 noch und wurde gegen diese Entscheidung nicht bereits bis zum Ablauf des 31. Dezember 2013 Berufung erhoben, so kann gegen diese vom 1. Jänner bis zum Ablauf des 15. Jänner 2014 Beschwerde beim jeweils zuständigen Landesverwaltungsgericht erhoben werden. Das Landesverwaltungsgericht hat in diesen Fällen dieses Bundesgesetz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 anzuwenden. Eine gegen eine solche Entscheidung bis zum Ablauf des 31. Dezember 2013 erhobene Berufung gilt als rechtzeitig erhobene Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG.
+(22) Alle mit Ablauf des 31. Dezember 2013 bei einem Unabhängigen Verwaltungssenat der Länder anhängigen Berufungsverfahren und Beschwerden gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt nach diesem Bundesgesetz sind ab 1. Jänner 2014 vom jeweils zuständigen Landesverwaltungsgericht nach den Bestimmungen dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 zu Ende zu führen.
+(23) Alle mit Ablauf des 31. Dezember 2013 bei einer Landespolizeidirektion anhängigen Berufungsverfahren nach diesem Bundesgesetz sind ab 1. Jänner 2014 vom jeweils zuständigen Landesverwaltungsgericht nach den Bestimmungen dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 zu Ende zu führen.
+(24) Wird eine Entscheidung nach diesem Bundesgesetz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 nach Ablauf des 31. Dezember 2013 durch den Verfassungsgerichtshof oder den Verwaltungsgerichtshof behoben, so fällt dieses Verfahren an das jeweils zuständige Landesverwaltungsgericht zurück, das nach diesem Bundesgesetz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 zu entscheiden hat.
+(25) Ausweisungen gemäß § 62 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 bleiben bis zur Ausreise des Drittstaatsangehörigen aus dem Bundesgebiet aufrecht. Vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 87/2012 erlassene Rückkehrverbote bleiben bis zum festgesetzten Zeitpunkt weiterhin gültig und können nach Ablauf des 31. Dezember 2013 gemäß § 60 Abs. 4 und 5 in der Fassung BGBl. I Nr. 87/2012 aufgehoben oder für gegenstandslos erklärt werden. Vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 87/2012 erlassene Aufenthaltsverbote bleiben bis zum festgesetzten Zeitpunkt weiterhin gültig und können nach Ablauf des 31. Dezember 2013 gemäß § 69 Abs. 2 und 3 in der Fassung BGBl. I Nr. 87/2012 aufgehoben werden oder außer Kraft treten. Vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 87/2012 erlassene Einreiseverbote bleiben bis zum festgesetzten Zeitpunkt weiterhin gültig und können nach Ablauf des 31. Dezember 2013 gemäß § 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 aufgehoben, verkürzt oder für gegenstandslos erklärt werden.
+(26) Vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 68/2013 festgesetzte Auflagen behalten ihre Gültigkeit. Die Missachtung von diesen Auflagen ist gemäß § 121 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 weiterhin zu bestrafen.
 (27) Jeder Bescheid, der nach Ablauf des 31. Oktober 2013 genehmigt wird, hat einen Hinweis auf die Rechtsfolge des Abs. 21 zu enthalten.
 
 ## § 126

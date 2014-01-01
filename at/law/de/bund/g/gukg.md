@@ -38,9 +38,7 @@ language_status: "official"
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
 - 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45;
-- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
-- 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
-- 6. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
+- 4. bis 6. (Anm.: aufgehoben durch BGBl I Nr. 185/2013)
 in österreichisches Recht umgesetzt.
 
 ## § 3
@@ -663,7 +661,7 @@ erfolgen.
 - 2. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates, die bzw. der nicht älter als drei Monate ist, und
 - 3. ein ärztliches Zeugnis über die gesundheitliche Eignung, das nicht älter als drei Monate ist.
 (2) Anlässlich der Meldung gemäß Abs. 1 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 40 einzuleiten.
-(3) Gegen eine Untersagung gemäß Abs. 2 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 80/2013)
 (3a) Die freiberufliche Tätigkeit darf aufgenommen werden, sobald die Meldung gemäß Abs. 1 bei der Bezirksverwaltungsbehörde eingelangt ist.
 (4) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege hat persönlich und unmittelbar zu erfolgen, allenfalls in Zusammenarbeit mit anderen Angehörigen von Gesundheitsberufen. Zur Unterstützung bei der Ausübung dieser beruflichen Tätigkeiten können Pflegehelfer herangezogen werden.
 (5) Im Rahmen der freiberuflichen Berufsausübung haben Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege die zur Betreuung und Pflege übernommenen Menschen oder die zu ihrer gesetzlichen oder bevollmächtigten Vertretung befugten Personen insbesondere über
@@ -727,7 +725,7 @@ aufgenommen werden.
 - 1. die Voraussetzungen gemäß § 27 Abs. 1 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken mehr bestehen,
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und der Bundesminister für Gesundheit sind zu benachrichtigen.
-(4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40066079","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
@@ -1494,7 +1492,7 @@ erfolgen.
 - 1. die Voraussetzungen gemäß § 85 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken mehr bestehen,
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und der Bundesminister für Gesundheit sind zu benachrichtigen.
-(4) Gegen Bescheide gemäß Abs. 1 und 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40049986","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
@@ -1838,6 +1836,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 
 § 116a. (1) Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 6/2004 anhängigen Verfahren gemäß § 10 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 (2) Die mit Ablauf des 30. Juni 2015 anhängigen Verfahren gemäß § 65b sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
+(3) Für Personen, die vor dem 1. Jänner 2014 die Aussetzung des Verfahrens gemäß § 28a Abs. 7 in der Fassung vor der Novelle BGBl. I Nr. 185/2013 beantragt haben, gilt § 28 Abs. 7 zweiter bis vierter Satz in der Fassung vor der Novelle BGBl. I Nr. 185/2013.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR40155749","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
