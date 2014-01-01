@@ -2112,6 +2112,12 @@ Für die Beurteilung der Bonität von Mitgliedstaaten des EWR sowie von Kreditin
 **Kosten der Aufsicht**
 § 157. Die Kosten der vom Bundesminister für soziale Verwaltung als Aufsichtsbehörde angeordneten Maßnahmen belasten die Versicherungsanstalt. Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten hat die Versicherungsanstalt durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen unter Bedachtnahme auf den Versichertenstand nach Anhörung der Versicherungsanstalt zu bestimmen.
 
+## § 157a
+<!-- {"label":"§ 157a","id":"NOR40151916","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+
+**Beschwerde an das Bundesverwaltungsgericht**
+§ 157a. Gegen Bescheide der Aufsichtsbehörde und wegen Verletzung ihrer Entscheidungspflicht kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
+
 ## § 158
 <!-- {"label":"§ 158","id":"NOR40043431","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
@@ -2280,6 +2286,12 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (2) Mit der Vollziehung der §§68 und 96 Abs. 4, die gemäß Art. 12 Abs. 1 Z. 2 des Bundes-Verfassungesgesetzes in die Kompetenz der Länder fällt, ist die zuständige Landesregierung, mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes das Bundesministerium für soziale Verwaltung betraut.
 (3) Mit der Vollziehung des § 153a in der Fassung des Bundesgesetzes BGBl. Nr. 679/1991 ist der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (4) Mit der Vollziehung des § 159d in der Fassung des Bundesgesetzes BGBl. Nr. 474/1992 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales betraut.
+
+## § 171a
+<!-- {"label":"§ 171a","id":"NOR40151917","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+
+**Vollziehung in unmittelbarer Bundesverwaltung**
+§ 171a. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz und der Bundesminister für Gesundheit besorgen die Aufgaben nach den §§ 412 und 414 ASVG in Verbindung mit § 129 dieses Bundesgesetzes sowie § 157a in unmittelbarer Bundesverwaltung.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12095675","since":"1991-12-28","amended_by":"BGBl. Nr. 679/1991"} -->
