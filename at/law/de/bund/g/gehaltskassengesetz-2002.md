@@ -437,11 +437,11 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (3) Die Gehaltskasse hat die auf Grund der Abrechnungen der ärztlichen Verschreibungen sich ergebenden Beträge binnen zwei Wochen nach ihrer Einreichung an den Inhaber der Apotheke, von der die Lieferung erbracht wurde, zu Handen des verantwortlichen Leiters zu bezahlen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40026058","since":"2002-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40150099","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **3. Hauptstück**
 **Verfahren**
-§ 44. Gegen die Bescheide gemäß den §§ 11 Abs. 2, 17, 25, 31 und 42 dieses Bundesgesetzes kann binnen zwei Wochen nach Zustellung des Bescheides bei der Gehaltskasse Berufung eingebracht werden. Einer gegen einen Vorschreibungsbescheid nach § 11 Abs. 2 dieses Bundesgesetzes eingebrachten Berufung kommt eine aufschiebende Wirkung nicht zu. Über die Berufungen entscheidet der Bundesminister für soziale Sicherheit und Generationen.
+§ 44. Gegen die Bescheide gemäß den §§ 11 Abs. 2, 17, 25, 31 und 42 kann Beschwerde eingebracht werden. Einer gegen einen Vorschreibungsbescheid nach § 11 Abs. 2 eingebrachten Beschwerde kommt eine aufschiebende Wirkung nicht zu.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40153665","since":"2013-08-07","amended_by":"BGBl. I Nr. 172/2013"} -->
