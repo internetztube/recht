@@ -259,10 +259,10 @@ verwechselt werden können.
 - 7. das Zollamt Feldkirch für das Bundesland Vorarlberg.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40132223","since":"2011-11-01","amended_by":"BGBl. I Nr. 91/2011"} -->
+<!-- {"label":"§ 21","id":"NOR40149187","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 **Zuständigkeit**
-§ 21. (1) Die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes obliegt vorbehaltlich der §§ 20 und 27 Abs. 2 in erster Instanz dem Zollamt Wien. In zweiter und letzter Instanz ist der Unabhängige Verwaltungssenat Wien zuständig. Das Zollamt Wien hat sich zur Erfüllung seiner Aufgaben zu bedienen:
+§ 21. (1) Die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes obliegt vorbehaltlich der §§ 20 und 27 Abs. 2 dem Zollamt Wien. Die Beschwerde an das Bundesverwaltungsgericht ist zulässig. Das Zollamt Wien hat sich zur Erfüllung seiner Aufgaben zu bedienen:
 - 1. der Punzierungskontrollorgane,
 - 2. des Edelmetallkontrolllabors.
 (2) Als Standort der Punzierungskontrollorgane können auch andere Zollämter vorgesehen werden. Der Bundesminister für Finanzen hat unter Bedachtnahme auf
@@ -341,11 +341,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Die Punzierungskontrollorgane können an Stelle der Beschlagnahme den Erlag eines Geldbetrages anordnen, der dem Werte der der Beschlagnahme unterliegenden Sache entspricht. Abs. 2 zweiter Satz ist sinngemäß anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40138841","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 27","id":"NOR40149188","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 § 27. (1) Für die Verfolgung und Bestrafung der in den §§ 23 bis 25 bezeichneten Verwaltungsübertretungen gelten, soweit in diesem Bundesgesetz nichts Anderes bestimmt ist, die Bestimmungen des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52/1991.
 (2) Die Strafbefugnis kommt in erster Instanz der Bezirksverwaltungsbehörde - im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion - zu. Die Punzierungskontrollorgane sind befugt, Geldstrafen durch Strafverfügung gemäß § 47 VStG festzusetzen. Wird in einem Einspruch gegen eine Strafverfügung ausdrücklich nur das Ausmaß der verhängten Strafe oder die Entscheidung über die Kosten angefochten, hat darüber entgegen der Bestimmung des § 49 Abs. 2 VStG die Bezirksverwaltungsbehörde - im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion - zu entscheiden.
-(3) Als Verjährungsfrist tritt an die Stelle der in § 31 Abs. 2 VStG vorgesehenen Frist eine Frist von 18 Monaten, an die Stelle der in § 31 Abs. 3 VStG vorgesehenen Fristen jeweils eine Frist von fünf Jahren.
+(3) Als Verjährungsfrist tritt an die Stelle der in § 31 Abs. 1 VStG vorgesehenen Frist eine Frist von 18 Monaten, an die Stelle der in § 31 Abs. 2 und 3 VStG vorgesehenen Fristen jeweils eine Frist von fünf Jahren.
 (4) Die nach den Vorschriften dieses Bundesgesetzes verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 28
