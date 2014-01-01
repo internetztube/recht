@@ -26,41 +26,36 @@ language_status: "official"
 (5) Wird in einem an die Gleichbehandlungskommission gerichteten Antrag oder Verlangen eine Verletzung des Gleichbehandlungsgebotes ausschließlich oder auch wegen einer Diskriminierung auf Grund einer Behinderung geltend gemacht, so ist die Gleichbehandlungskommission nicht zuständig und hat die Behandlung dieses Antrags oder dieses Verlangens mangels Zuständigkeit abzulehnen. In der Ablehnung ist auf die Zuständigkeit des Bundesamtes für Soziales und Behindertenwesen für die Durchführung eines Schlichtungsverfahrens nach den Bestimmungen des Bundes-Behindertengleichstellungsgesetzes, BGBl. I Nr. 82/2005, oder des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, und die damit verbundene Klagshemmung ausdrücklich hinzuweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40100096","since":"2008-08-01","amended_by":"BGBl. I Nr. 98/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40151340","since":"2014-01-01","amended_by":"BGBl. I Nr. 107/2013"} -->
 
 **Zusammensetzung der Senate**
 § 2. (1) Jeder Senat hat aus dem/der Vorsitzenden und weiteren Mitgliedern zu bestehen.
 (2) Dem Senat I haben als weitere Mitglieder anzugehören:
-- 1. zwei Mitglieder, die von der Wirtschaftskammer Österreich entsendet werden;
-- 2. zwei Mitglieder, die von der Bundeskammer für Arbeiter und Angestellte entsendet werden;
-- 3. zwei Mitglieder, die von der Vereinigung der Österreichischen Industrie entsendet werden;
-- 4. zwei Mitglieder, die vom Österreichischen Gewerkschaftsbund entsendet werden;
+- 1. ein Mitglied, das von der Wirtschaftskammer Österreich entsendet wird;
+- 2. ein Mitglied, das von der Bundeskammer für Arbeiter und Angestellte entsendet wird;
+- 3. ein Mitglied, das von der Vereinigung der Österreichischen Industrie entsendet wird;
+- 4. ein Mitglied, das vom Österreichischen Gewerkschaftsbund entsendet wird;
 - 5. ein Mitglied, das vom/von der Bundeskanzler/in bestellt wird;
-- 6. ein Mitglied, das vom/von der Bundeskanzler/in bestellt wird;
-- 7. ein Mitglied, das vom/von der Bundesminister/in für Wirtschaft und Arbeit bestellt wird.
+- 6. ein Mitglied, das vom/von der Bundesminister/in für Arbeit, Soziales und Konsumentenschutz bestellt wird.
 (3) Dem Senat II haben als weitere Mitglieder anzugehören:
-- 1. zwei Mitglieder, die von der Wirtschaftskammer Österreich entsendet werden;
-- 2. zwei Mitglieder, die von der Bundeskammer für Arbeiter und Angestellte entsendet werden;
-- 3. zwei Mitglieder, die von der Vereinigung der Österreichischen Industrie entsendet werden;
-- 4. zwei Mitglieder, die vom Österreichischen Gewerkschaftsbund entsendet werden;
+- 1. ein Mitglied, das von der Wirtschaftskammer Österreich entsendet wird;
+- 2. ein Mitglied, das von der Bundeskammer für Arbeiter und Angestellte entsendet wird;
+- 3. ein Mitglied, das von der Vereinigung der Österreichischen Industrie entsendet wird;
+- 4. ein Mitglied, das vom Österreichischen Gewerkschaftsbund entsendet wird;
 - 5. ein Mitglied, das vom/von der Bundeskanzler/in bestellt wird;
-- 6. ein Mitglied, das vom/von der Bundesminister/in für Wirtschaft und Arbeit bestellt wird.
+- 6. ein Mitglied, das vom/von der Bundesminister/in für Arbeit, Soziales und Konsumentenschutz bestellt wird.
 (4) Dem Senat III haben als weitere Mitglieder anzugehören:
-  - 1.zwei Mitglieder, die von der Wirtschaftskammer Österreich entsendet werden,
-- 2. zwei Mitglieder, die von der Bundeskammer für Arbeiter und Angestellte entsendet werden,
+- 1. ein Mitglied, das von der Wirtschaftskammer Österreich entsendet wird;
+- 2. ein Mitglied, das von der Bundeskammer für Arbeiter und Angestellte entsendet wird;
 - 3. ein Mitglied, das vom/von der Bundeskanzler/in bestellt wird,
-- 4. ein Mitglied, das vom/von der Bundesminister/in für Gesundheit, Familie und Jugend bestellt wird,
-- 5. ein Mitglied, das vom/von der Bundesminister/in für Inneres bestellt wird,
-- 6. ein Mitglied, das vom/von der Bundesminister/in für Justiz bestellt wird,
-- 7. ein Mitglied, das vom/von der Bundesminister/in für Soziales und Konsumentenschutz bestellt wird,
-- 8. ein Mitglied, das vom/von der Bundesminister/in für Wirtschaft und Arbeit bestellt wird,
-- 9. ein Mitglied, das vom/von der Bundesminister/in für Wissenschaft und Forschung bestellt wird,
-- 10. ein Mitglied, das vom/von der Bundesminister/in für Unterricht, Kunst und Kultur bestellt wird.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 98/2008)
+- 4. ein Mitglied, das vom/von der Bundesminister/in für Wirtschaft, Familie und Jugend bestellt wird,
+- 5. ein Mitglied, das vom/von der Bundesminister/in für Justiz bestellt wird,
+- 6. ein Mitglied, das vom/von der Bundesminister/in für Arbeit, Soziales und Konsumentenschutz bestellt wird.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 98/2008)
 (6) Den Vorsitz hat jeweils ein/e vom/von der Bundeskanzler/in betraute/r Bedienstete/r des Bundes zu führen. Eines der weiteren Mitglieder, das Bedienstete/r des Bundes ist, ist vom/von der Bundeskanzler/in mit der Stellvertretung des/der Vorsitzenden zu betrauen. Vor der Betrauung der Vorsitzenden der Senate und deren Stellvertreter/innen sind die jeweils entsendungsberechtigten Interessenvertretungen zu hören.
 (7) Für jedes weitere Senatsmitglied ist mindestens ein Ersatzmitglied zu entsenden bzw. zu bestellen. Die Funktionsdauer der Mitglieder und deren Ersatzmitglieder beträgt vier Jahre. Wiederentsendung bzw. Wiederbestellung sind zulässig. Bei Verzicht, Widerruf der Entsendung oder Bestellung, grober Verletzung oder dauernder Vernachlässigung der Pflichten sind die Mitglieder bzw. Ersatzmitglieder vom/von der Bundeskanzler/in vor Ablauf der Funktionsdauer von ihrer Funktion zu entheben. Im Bedarfsfall ist ein Senat durch Neuentsendungen bzw. Neubestellungen für den Rest der Funktionsdauer zu ergänzen. Wird das Entsendungsrecht bzw. das Bestellungsrecht nicht binnen zwei Monaten nach Aufforderung ausgeübt, so hat der/die Bundeskanzler/in die betreffenden Mitglieder bzw. Ersatzmitglieder zu bestellen.
 (8) Die von einer Interessenvertretung entsendeten Mitglieder und deren Ersatzmitglieder haben vor Antritt ihrer Funktion dem/der Vorsitzenden die gewissenhafte und unparteiische Ausübung ihrer Tätigkeit zu geloben.
-(9) Jede der Stellen, die zwei Mitglieder entsenden oder bestellen, soll zumindest eine Frau als Mitglied entsenden oder bestellen. Bei der Entsendung oder Bestellung von deren Ersatzmitgliedern sollen mindestens 50 % Frauen berücksichtigt werden. Jedes der Bundesministerien, die ein Mitglied bestellen, soll zumindest eine Frau als Mitglied oder Ersatzmitglied bestellen.
+(9) Bei der Entsendung von Mitgliedern und Ersatzmitgliedern sollen mindestens 50% Frauen berücksichtigt werden. Jedes der Bundesministerien, die ein Mitglied bestellen, soll zumindest eine Frau als Mitglied oder Ersatzmitglied bestellen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40151341","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
