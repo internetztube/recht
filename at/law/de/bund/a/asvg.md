@@ -1513,7 +1513,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 <!-- {"label":"§ 66","id":"NOR40154288","since":"2014-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
 **Sicherung der Beiträge.**
-§ 66. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt, der nach § 58 Abs. 6 berufen ist, die Beitragsforderung rechtlich geltend zu machen. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412) gegeben.
+§ 66. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt, der nach § 58 Abs. 6 berufen ist, die Beitragsforderung rechtlich geltend zu machen.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40150987","since":"2013-02-01","amended_by":"BGBl. I Nr. 86/2013"} -->
@@ -2829,6 +2829,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (3) Entsteht nach Wegfall des Krankengeldanspruches vor Ablauf der Höchstdauer neuerlich, und zwar innerhalb von 13 Wochen, infolge der Krankheit, für die der weggefallene Krankengeldanspruch bestanden hat, ein Anspruch auf Krankengeld, so werden die Anspruchszeiten für diese Krankheitsfälle zur Feststellung der Höchstdauer zusammengerechnet; die neuerliche mit Arbeitsunfähigkeit verbundene Erkrankung gilt als Fortsetzung der vorausgegangenen Erkrankung. Für Bezieher/innen einer Leistung nach dem AlVG, dem ÜHG und dem AMSG gebührt das Krankengeld auch diesfalls erst ab dem vierten Tag der Arbeitsunfähigkeit infolge Krankheit.
 (4) Ist mit dem Wegfall des Krankengeldanspruches die Höchstdauer abgelaufen, so kann ein neuer Anspruch auf Krankengeld infolge der Krankheit, für die der weggefallene Krankengeldanspruch bestanden hat, erst wieder entstehen, wenn der Erkrankte in der Zwischenzeit durch mindestens 13 Wochen in einer den Anspruch auf Krankengeld eröffnenden gesetzlichen Krankenversicherung oder durch mindestens 52 Wochen in einer sonstigen gesetzlichen Krankenversicherung versichert war. Liegen Zeiten einer den Anspruch auf Krankengeld eröffnenden gesetzlichen Krankenversicherung und einer sonstigen gesetzlichen Krankenversicherung vor, so entsteht ein neuer Anspruch, wenn die Zusammenrechnung dieser Zeiten 13 Wochen ergibt, wobei Zeiten einer sonstigen gesetzlichen Krankenversicherung mit einem Viertel der tatsächlich zurückgelegten Dauer zu berücksichtigen sind.
 (5) Die Dauer des Anspruches auf Krankengeld gemäß Abs. 1 erster Satz wird durch das Entstehen eines Anspruches auf Rente aus dem Versicherungsfall des Alters oder aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder eine Versehrtenrente aus der Unfallversicherung nicht berührt.
+(6) Der Krankenversicherungsträger ist verpflichtet, die versicherte Person sechs Wochen vor Ablauf der Höchstdauer des Krankengeldanspruches über den bevorstehenden Wegfall dieses Anspruches und die sozialversicherungsrechtlichen Möglichkeiten in der Folge zu informieren. Gleichzeitig hat er eine Abschrift dieser Information dem zuständigen Pensionsversicherungsträger zu übermitteln.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR12093624","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -5085,6 +5086,12 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Für die Ausbildung von Personen, die zur Erstellung von Gutachten in Angelegenheiten der Versicherungsfälle der geminderten Arbeitsfähigkeit und des Pflegegeldes im Sinne des Bundespflegegeldgesetzes herangezogen werden dürfen, haben die Pensionsversicherungsträger nach diesem Bundesgesetz – gemeinsam mit den Trägern der Pensionsversicherung nach dem GSVG und dem BSVG und der Versicherungsanstalt öffentlich Bediensteter – im Rahmen eines gemeinnützigen Vereines eine Akademie für ärztliche und pflegerische Begutachtung aufzubauen und zu betreiben.
 (5) Die Versicherungsträger und das Arbeitsmarktservice können die Erstellung von Gutachten nach Abs. 1 dem Kompetenzzentrum Begutachtung übertragen. Sie haben der Pensionsversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für die übertragenen Begutachtungen zu ersetzen. § 307a Abs. 3 ist sinngemäß anzuwenden. Die Durchführung des Rehabilitationsverfahrens obliegt in den Fällen der Übertragung der Gutachtenserstellung weiterhin den zuständigen Versicherungsträgern und dem Arbeitsmarktservice.
 
+## § 307h
+<!-- {"label":"§ 307h","id":"NOR40154330","since":"2014-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+
+**Gutachtenserstellung**
+§ 307h. Hat eine versicherte Person auf Grund des (bevorstehenden) Wegfalls des Krankengeldanspruches wegen Ablaufs der Höchstdauer eine Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit beantragt, so hat der Pensionsversicherungsträger dafür zu sorgen, dass Gutachten in Angelegenheiten der Versicherungsfälle der geminderten Arbeitsfähigkeit innerhalb von sechs Wochen erstellt werden können.
+
 ## § 308
 <!-- {"label":"§ 308","id":"NOR40151853","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
 
@@ -6157,8 +6164,10 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 ## § 414
 <!-- {"label":"§ 414","id":"NOR40154338","since":"2014-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
 
-**Örtliche Zuständigkeit des Landeshauptmannes.**
-§ 414. Die örtliche Zuständigkeit des Landeshauptmannes richtet sich nach dem für die Versicherung maßgebenden Beschäftigungsort, bei selbständig Erwerbstätigen nach dem Standort des Betriebes, bei dem Fehlen eines solchen nach dem im Inland gelegenen Wohnsitz (Sitz) der einschreitenden Partei, wenn auch dieser mangelt, nach dem Sitz der belangten Partei; ist belangte Partei ein Versicherungsträger, bei dem Landesstellen (Landesgeschäftsstellen) eingerichtet sind, so ist der Standort der Landesstelle (Landesgeschäftsstelle) maßgebend.
+**Beschwerde an das Bundesverwaltungsgericht**
+§ 414. (1) Gegen Bescheide der Versicherungsträger oder des Bundesministers für Arbeit, Soziales und Konsumentenschutz oder des Bundesministers für Gesundheit in Verwaltungssachen und wegen Verletzung ihrer (seiner) Entscheidungspflicht in Verwaltungssachen kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
+(2) In Angelegenheiten nach § 410 Abs. 1 Z 1, 2 und 6 bis 9 entscheidet das Bundesverwaltungsgericht auf Antrag einer Partei durch einen Senat; dies gilt auch für Verfahren, in denen die zitierten Angelegenheiten als Vorfragen zu beurteilen sind. Der Senat besteht aus einem/einer vorsitzenden RichterIn und zwei fachkundigen Laienrichter/inne/n, von denen der/die eine dem Kreis der DienstnehmerInnen und der/die andere dem Kreis der Dienstgeber anzugehören hat. Der Antrag ist gleichzeitig mit der Beschwerde oder dem Vorlageantrag oder binnen vier Wochen ab Zustellung der Beschwerde einzubringen.
+(3) Das Vorschlagsrecht für die Bestellung der fachkundigen LaienrichterInnen aus dem Kreis der DienstnehmerInnen steht der Bundesarbeitskammer bzw. dem Österreichischen Landarbeiterkammertag, jenes aus dem Kreis der Dienstgeber steht der Wirtschaftskammer Österreich bzw. der Landwirtschaftskammer Österreich zu. Für Verfahren über die Frage, ob Versicherungspflicht nach diesem Bundesgesetz oder dem BSVG vorliegt, ist eine Person aus dem Kreis jener LaienrichterInnen heranzuziehen, die von der Landwirtschaftskammer Österreich vorgeschlagen wurden. Für Verfahren im Zusammenhang mit der Beschäftigung bei einem Dienstgeber, der Mitglied einer Landwirtschaftskammer ist, sind die vom Österreichischen Landarbeiterkammertag und von der Landwirtschaftskammer Österreich vorgeschlagenen LaienrichterInnen heranzuziehen. Die vorgeschlagenen Personen müssen über besondere fachliche Kenntnisse auf dem Gebiet der Sozialversicherung verfügen.
 
 ## § 415
 <!-- {"label":"§ 415","id":"NOR40151864","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
