@@ -1724,7 +1724,9 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 
 **ABSCHNITT IV**
 **Verfahren**
-§ 129. Hinsichtlich des Verfahrens zur Durchführung dieses Bundesgesetzes gelten die Bestimmungen des Siebenten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß über den Antrag auf Zuerkennung oder über die amtswegige Feststellung einer sonstigen Leistung aus der Unfallversicherung öffentlich Bediensteter – ausgenommen eine Leistung nach § 88 Z. 1 lit. b – jedenfalls ein Bescheid zu erlassen ist.
+§ 129. Hinsichtlich des Verfahrens zur Durchführung dieses Bundesgesetzes gilt der Siebente Teil des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, dass
+- 1. über den Antrag auf Zuerkennung oder über die amtswegige Feststellung einer sonstigen Leistung aus der Unfallversicherung öffentlich Bediensteter ausgenommen eine Leistung nach § 88 Z 1 lit. b jedenfalls ein Bescheid zu erlassen ist;
+- 2. § 414 Abs. 2 und 3 ASVG nicht anzuwenden ist.
 
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12095617","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
