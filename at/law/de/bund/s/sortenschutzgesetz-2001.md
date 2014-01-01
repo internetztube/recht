@@ -111,7 +111,7 @@ ist auf Antrag von der Nichtigkeitsabteilung des Patentamtes die Bewilligung zu 
 (8) Verweigert der zur Einräumung einer Lizenz gemäß den Abs. 6 und 7 Berechtigte deren Einräumung, obwohl sich der Lizenzwerber bemüht hat, die Zustimmung innerhalb einer angemessenen Frist zu angemessenen geschäftsüblichen Bedingungen zu erhalten, so entscheidet darüber auf Antrag des Lizenzwerbers die Nichtigkeitsabteilung des Patentamtes. Umfang und Dauer dieser Lizenzen werden vorwiegend für die Versorgung des inländischen Marktes gestattet und sind auf den Zweck zu begrenzen, der sie erforderlich gemacht hat. Für Lizenzen gemäß den Abs. 6 und 7 sind die Abs. 2 bis 5 sinngemäß anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40033396","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40152781","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **2. Teil**
 **Sortenschutzerteilung**
@@ -119,7 +119,7 @@ ist auf Antrag von der Nichtigkeitsabteilung des Patentamtes die Bewilligung zu 
 § 7. (1) Eine Sorte kann vom Züchter beim Bundesamt für Ernährungssicherheit zum Sortenschutz angemeldet werden, wenn
 - 1. der Züchter einen Sitz oder Wohnsitz in einem EWR-, Mitglied- oder Verbandsstaat hat oder
 - 2. in einem Staat, in dem der Züchter einen Sitz oder Wohnsitz hat, österreichische Staatsbürger für Sorten gleicher Art einen Sortenschutz oder ein gleichwertiges Schutzrecht erlangen können.
-(2) Wer in keinem EWR- oder Mitgliedstaat Wohnsitz oder Sitz hat, kann Rechte aus diesem Bundesgesetz vor dem Bundesamt für Ernährungssicherheit und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nur durch einen bevollmächtigten Vertreter im Inland, vor der Nichtigkeitsabteilung des Patentamtes und dem Obersten Patent- und Markensenat nur durch einen Rechtsanwalt oder Patentanwalt geltend machen.
+(2) Wer in keinem EWR- oder Mitgliedstaat Wohnsitz oder Sitz hat, kann Rechte aus diesem Bundesgesetz vor dem Bundesamt für Ernährungssicherheit und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nur durch einen bevollmächtigten Vertreter im Inland, vor der Nichtigkeitsabteilung und dem Oberlandesgericht Wien nur durch einen Rechtsanwalt oder Patentanwalt geltend machen.
 (3) Die Anmeldung auf Sortenschutzerteilung hat zumindest zu enthalten:
 - 1. Namen, Staatsangehörigkeit und Adresse des Anmelders und dessen Vertreters,
 - 2. die Art sowie gegebenenfalls
@@ -290,7 +290,7 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Bundesamt für Ernährungssich
 (4) Der Lauf der im Abs. 2 genannten Fünfjahresfrist beginnt hinsichtlich der im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Ansprüche gegen den Inhaber einer zu diesem Zeitpunkt eingetragenen Sortenbezeichnung mit dem In-Kraft-Treten dieses Bundesgesetzes. Ein Antrag auf Löschung gemäß Abs. 1 Z 4 ist abzuweisen, wenn zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes die im § 16 Abs. 2 des Sortenschutzgesetzes, BGBl. Nr. 108/1993, vorgesehene Frist bereits verstrichen ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40033406","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40151947","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **4. Teil**
 **Behörden**
@@ -302,16 +302,15 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Bundesamt für Ernährungssich
 (5) Soweit in diesem Bundesgesetz auf andere Rechtsvorschriften verwiesen wird, ist dies in der jeweils geltenden Fassung zu verstehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40023039","since":"2001-09-01"} -->
+<!-- {"label":"§ 20","id":"NOR40152782","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **Zuständigkeit des Patentamtes**
 § 20. (1) Die Nichtigkeitsabteilung des Patentamtes entscheidet in Verfahren
 - 1. auf Erteilung einer Zwangslizenz gemäß § 6,
 - 2. auf Nichtigerklärung und behördliche Übertragung des Sortenschutzes gemäß § 15,
 - 3. auf Löschung einer Sortenbezeichnung gemäß § 18.
-(2) Über Berufungen gegen Entscheidungen der Nichtigkeitsabteilung des Patentamtes entscheidet der Oberste Patent- und Markensenat. Auf das Verfahren vor der Nichtigkeitsabteilung des Patentamtes und vor dem Obersten Patent- und Markensenat sowie hinsichtlich der Gebühren ist das Patentgesetz 1970 anzuwenden.
-(3) Auf Vorschlag des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie hat der Bundespräsident zusätzlich jene Zahl von nichtständigen fachtechnischen Mitgliedern des Patentamtes sowie jene Zahl von fachtechnischen und rechtskundigen Mitgliedern des Obersten Patent- und Markensenates zu ernennen, die für die Besorgung der Aufgaben nach diesem Bundesgesetz erforderlich ist. Es dürfen nur Personen ernannt werden, die in Angelegenheiten des Sortenschutzes fachkundig sind.
-(4) Auf die Senatszusammensetzung im Verfahren gemäß Abs. 1 Z 1 und 2 ist das Patentgesetz 1970 mit der Maßgabe anzuwenden, dass jedem Senat der Nichtigkeitsabteilung des Patentamtes ein fachtechnisches und jedem Senat des Obersten Patent- und Markensenates ein rechtskundiges und ein fachtechnisches Mitglied anzugehören haben, die auf Vorschlag des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie ernannt worden sind. Auf die Zusammensetzung im Verfahren gemäß Abs. 1 Z 3 ist das Markenschutzgesetz 1970 anzuwenden.
+(2) Auf Rechtsmittel gegen Entscheidungen der Nichtigkeitsabteilung ist das Patentgesetz 1970 anzuwenden.
+(3) Auf die Senatszusammensetzung im Verfahren gemäß Abs. 1 Z 1 und 2 ist das Patentgesetz 1970 mit der Maßgabe anzuwenden, dass jedem Senat der Nichtigkeitsabteilung ein Mitglied anzugehören hat, das vom Bundesminister für Verkehr, Innovation und Technologie auf Vorschlag des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ernannt worden ist. Es dürfen nur Personen ernannt werden, die in Angelegenheiten des Sortenschutzes fachkundig sind. Auf die Senatszusammensetzung in den Rechtsmittelinstanzen ist § 146 Abs. 3 Patentgesetz 1970 anzuwenden. Auf die Senatszusammensetzung im Verfahren gemäß Abs. 1 Z 3 ist das Markenschutzgesetz 1970 anzuwenden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40033407","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
@@ -334,7 +333,7 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Bundesamt für Ernährungssich
   - e) sonstige Angelegenheiten von allgemeinem Interesse, die das Sorten- und Saatgutwesen betreffen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40033408","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 22","id":"NOR40152783","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **Sortenschutzregister**
 § 22. (1) Das Bundesamt für Ernährungssicherheit hat ein öffentliches Sortenschutzregister zu führen.
@@ -351,7 +350,7 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Bundesamt für Ernährungssich
 - 6. der Tag des Beginnes des Sortenschutzes,
 - 7. das Benützungsrecht des Dienstgebers,
 - 8. der Name und die Adresse von Inhabern freiwilliger Lizenzen und von Zwangslizenzen,
-- 9. der Hinweis auf anhängige Verfahren vor der Nichtigkeitsabteilung des Patentamtes und vor dem Obersten Patent- und Markensenat,
+- 9. der Hinweis auf anhängige Verfahren vor der Nichtigkeitsabteilung des Patentamtes und den diesbezüglichen Rechtsmittelinstanzen,
 - 10. der Tag und der Grund des Endes des Sortenschutzes,
 - 11. die Nichtigerklärung sowie
 - 12. die rechtsgeschäftlichen und behördlichen Übertragungen.
@@ -395,13 +394,14 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Bundesamt für Ernährungssich
 - 3. beim Vertrieb einen nicht bestehenden Sortenschutz vortäuscht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40023047","since":"2001-09-01"} -->
+<!-- {"label":"§ 27","id":"NOR40152784","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **Übergangsbestimmungen**
 § 27. (1) Für jene Sorten, die nach dem Pflanzenzuchtgesetz, BGBl. Nr. 34/1948, als Hochzucht im Zuchtbuch für Kulturpflanzen eingetragen waren und gemäß § 36 Sortenschutzgesetz, BGBl. Nr. 108/1993, in das Sortenschutzregister übernommen wurden, endet der Sortenschutz frühestens mit 1. März 2003. Diese Sorten sind in das Sortenschutzregister zu übertragen.
 (2) Jene Sorten, für die ein Sortenschutzrecht nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, erteilt wurde, sind in das Sortenschutzregister zu übertragen.
 (3) Für Sorten, die gemäß Abs. 1 und 2 in das Sortenschutzregister übertragen worden sind, ist der Zeitraum, für den ein Schutzrecht erteilt wurde, auf die Schutzdauer gemäß § 5 und die Bemessung der Gebühren anzurechnen.
 (4) In § 26 tritt bis zum 31. Dezember 2001 an die Stelle des Betrages von 7 270 € der Betrag von 100 000 S und an die Stelle des Betrages von 36 440 € der Betrag von 500 000 S.
+(5) § 176b des Patentgesetzes 1970 ist sinngemäß anzuwenden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40151948","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
@@ -415,13 +415,13 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Bundesamt für Ernährungssich
 (5) § 7 Abs. 2, §§ 20, 22 Abs. 2 Z 9, § 27 Abs. 5 und § 29 Z 3 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40023049","since":"2001-09-01"} -->
+<!-- {"label":"§ 29","id":"NOR40152785","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **Vollziehung**
 § 29. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 20 Abs. 1 Z 1 und 2 und Abs. 2 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
 - 2. hinsichtlich des § 20 Abs. 1 Z 3 der Bundesminister für Verkehr, Innovation und Technologie,
-- 3. hinsichtlich des § 20 Abs. 3 und 4 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie,
+- 3. hinsichtlich des § 20 Abs. 3 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und der Bundesminister für Justiz,
 - 4. hinsichtlich des § 23 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen,
 - 5. hinsichtlich der §§ 24 und 25 der Bundesminister für Justiz und
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
