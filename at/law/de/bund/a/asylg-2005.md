@@ -209,27 +209,28 @@ Nach Abschluss des Zulassungsverfahrens vor dem Bundesamt ist der Aufenthalt des
 <!-- {"label":"§ 12a","id":"NOR40154393","since":"2014-01-01","amended_by":"BGBl. I Nr. 144/2013"} -->
 
 **Faktischer Abschiebeschutz bei Folgeanträgen**
-§ 12a. (1) Hat der Fremde einen Folgeantrag (§ 2 Abs. 1 Z 23) nach einer zurückweisenden Entscheidung gemäß § 5 oder nach jeder weiteren, einer zurückweisenden Entscheidung gemäß § 5 folgenden, zurückweisenden Entscheidung gemäß § 68 Abs. 1 AVG gestellt, kommt ihm ein faktischer Abschiebeschutz nicht zu, wenn
-- 1. gegen ihn eine aufrechte Ausweisung besteht oder eine Rückkehrentscheidung erlassen wurde,
-- 2. kein Fall des § 39 Abs. 2 vorliegt und
-- 3. eine Zuständigkeit des anderen Staates weiterhin besteht oder dieser die Zuständigkeit weiterhin oder neuerlich anerkennt und sich seit der Entscheidung gemäß § 5 die Umstände im zuständigen anderen Staat im Hinblick auf Art. 3 EMRK nicht mit hinreichender Wahrscheinlichkeit maßgeblich verschlechtert haben..
-(2) Hat der Fremde einen Folgeantrag (§ 2 Abs. 1 Z 23) gestellt und liegt kein Fall des Abs. 1 vor, kann das Bundesasylamt den faktischen Abschiebeschutz des Fremden aufheben, wenn
-- 1. gegen ihn eine aufrechte Ausweisung besteht oder eine Rückkehrentscheidung erlassen wurde,
+§ 12a. (1) Hat der Fremde einen Folgeantrag (§ 2 Abs. 1 Z 23) nach einer zurückweisenden Entscheidung gemäß §§ 4a oder 5 oder nach jeder weiteren, einer zurückweisenden Entscheidung gemäß §§ 4a oder 5 folgenden, zurückweisenden Entscheidung gemäß § 68 Abs. 1 AVG gestellt, kommt ihm ein faktischer Abschiebeschutz nicht zu, wenn
+- 1. gegen ihn eine Anordnung zur Außerlandesbringung gemäß § 61 FPG oder eine Ausweisung gemäß § 66 FPG erlassen wurde,
+- 2. kein Fall des § 19 Abs. 2 BFA-VG vorliegt und
+- 3. im Fall des § 5 eine Zuständigkeit des anderen Staates weiterhin besteht oder dieser die Zuständigkeit weiterhin oder neuerlich anerkennt und sich seit der Entscheidung gemäß § 5 die Umstände im zuständigen anderen Staat im Hinblick auf Art. 3 EMRK nicht mit hinreichender Wahrscheinlichkeit maßgeblich verschlechtert haben..
+(2) Hat der Fremde einen Folgeantrag (§ 2 Abs. 1 Z 23) gestellt und liegt kein Fall des Abs. 1 vor, kann das Bundesamt den faktischen Abschiebeschutz des Fremden aufheben, wenn
+- 1. gegen ihn eine Rückkehrentscheidung gemäß § 52 FPG, eine Anordnung zur Außerlandesbringung gemäß § 61 FPG oder eine Ausweisung gemäß § 66 FPG besteht,
 - 2. der Antrag voraussichtlich zurückzuweisen ist, weil keine entscheidungswesentliche Änderung des maßgeblichen Sachverhalts eingetreten ist, und
 - 3. die Zurückweisung, Zurückschiebung oder Abschiebung keine reale Gefahr einer Verletzung von Art. 2, 3 oder 8 EMRK oder der Protokolle Nr. 6 oder Nr. 13 zur Konvention bedeuten und für ihn als Zivilperson keine ernsthafte Bedrohung des Lebens oder der Unversehrtheit infolge willkürlicher Gewalt im Rahmen eines internationalen oder innerstaatlichen Konfliktes mit sich bringen würde.
 (3) Hat der Fremde einen Folgeantrag (§ 2 Abs. 1 Z 23) gemäß Abs. 2 binnen achtzehn Tagen vor einem bereits festgelegten Abschiebetermin gestellt, kommt ihm ein faktischer Abschiebeschutz nicht zu, wenn zum Antragszeitpunkt
-- 1. gegen ihn eine aufrechte Ausweisung besteht oder eine Rückkehrentscheidung erlassen wurde,
+- 1. gegen ihn eine Rückkehrentscheidung gemäß § 52 FPG, eine Anordnung zur Außerlandesbringung gemäß § 61 FPG oder eine Ausweisung gemäß § 66 FPG besteht,
 - 2. der Fremde über den Abschiebetermin zuvor nachweislich informiert worden ist (§ 58 Abs. 2 FPG) und
 - 3. darüber hinaus
   - a) sich der Fremde in Schub-, Straf- oder Untersuchungshaft befindet;
   - b) gegen den Fremden ein gelinderes Mittel (§ 77 FPG) angewandt wird, oder
-  - c) der Fremde nach einer Festnahme gemäß § 74 Abs. 2 Z 1 oder 3 FPG iVm § 39 Abs. 2 Z 1 FPG angehalten wird.
+  - c) der Fremde nach einer Festnahme gemäß § 34 Abs. 3 Z 1 oder 3 BFA-VG iVm § 40 Abs. 1 Z 1 BFA-VG angehalten wird.
 Liegt eine der Voraussetzungen der Z 1 bis 3 nicht vor, ist gemäß Abs. 2 vorzugehen. Für die Berechnung der achtzehntägigen Frist gilt § 33 Abs. 2 AVG nicht.
-(4) In den Fällen des Abs. 3 hat das Bundesasylamt dem Fremden den faktischen Abschiebeschutz in Ausnahmefällen zuzuerkennen, wenn der Folgeantrag nicht zur ungerechtfertigten Verhinderung oder Verzögerung der Abschiebung gestellt wurde. Dies ist dann der Fall, wenn
+(4) In den Fällen des Abs. 3 hat das Bundesamt dem Fremden den faktischen Abschiebeschutz in Ausnahmefällen zuzuerkennen, wenn der Folgeantrag nicht zur ungerechtfertigten Verhinderung oder Verzögerung der Abschiebung gestellt wurde. Dies ist dann der Fall, wenn
 - 1. der Fremde anlässlich der Befragung oder Einvernahme (§ 19) glaubhaft macht, dass er den Folgeantrag zu keinem früheren Zeitpunkt stellen konnte oder
 - 2. sich seit der letzten Entscheidung die objektive Situation im Herkunftsstaat entscheidungsrelevant geändert hat.
 Über das Vorliegen der Voraussetzungen der Z 1 und 2 ist mit Mandatsbescheid (§ 57 AVG) zu entscheiden. Wurde der Folgeantrag binnen zwei Tagen vor dem bereits festgelegten Abschiebetermin gestellt, hat sich die Prüfung des faktischen Abschiebeschutzes auf das Vorliegen der Voraussetzung der Z 2 zu beschränken. Für die Berechnung der zweitägigen Frist gilt § 33 Abs. 2 AVG nicht. Die Zuerkennung des faktischen Abschiebeschutzes steht einer weiteren Verfahrensführung gemäß Abs. 2 nicht entgegen.
 (5) Abweichend von §§ 17 Abs. 4 und 29 Abs. 1 beginnt das Zulassungsverfahren in den Fällen des Abs. 1 und 3 bereits mit der Stellung des Antrags auf internationalen Schutz.
+(6) Rückkehrentscheidungen gemäß § 52 FPG bleiben 18 Monate ab der Ausreise des Fremden aufrecht, es sei denn es wurde ein darüber hinausgehender Zeitraum gemäß § 53 Abs. 2 und 3 FPG festgesetzt. Anordnungen zur Außerlandesbringung gemäß § 61 FPG und Ausweisungen gemäß § 66 FPG bleiben 18 Monate ab der Ausreise des Fremden aufrecht.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40141073","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
@@ -810,7 +811,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 
 **Übergangsbestimmungen**
 § 75. (1) Alle am 31. Dezember 2005 anhängigen Verfahren sind nach den Bestimmungen des Asylgesetzes 1997 mit der Maßgabe zu Ende zu führen, dass in Verfahren, die nach dem 31. März 2009 beim Bundesasylamt anhängig sind oder werden, § 10 in der Fassung BGBl. I Nr. 29/2009 mit der Maßgabe anzuwenden ist, dass eine Abweisung des Asylantrages, wenn unter einem festgestellt wurde, dass die Zurückweisung, Zurückschiebung oder Abschiebung des Asylwerbers in seinen Herkunftsstaat zulässig ist, oder eine Zurückweisung des Asylantrages als Entscheidung nach dem Asylgesetz 2005 gilt. § 44 AsylG 1997 gilt. Die §§ 24, 26, 54 bis 57 und 60 dieses Bundesgesetzes sind auf diese Verfahren anzuwenden. § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass das Bundesasylamt oder der Asylgerichtshof zur Erlassung einer Ausweisung zuständig ist und der Sachverhalt, der zur Einleitung des Ausweisungsverfahrens führen würde, nach dem 31. Dezember 2005 verwirklicht wurde. § 57 Abs. 5 und 6 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass nur Sachverhalte, die nach dem 31. Dezember 2005 verwirklicht wurden, zur Anwendung dieser Bestimmungen führen.
-(2) Ein nach dem Bundesgesetz über die Gewährung von Asyl - Asylgesetz 1991, BGBl. Nr. 8/1992, eingestelltes Verfahren ist bis zum 31. Dezember 2007 nach den Bestimmungen des Asylgesetzes 1991 fortzusetzen und gilt als anhängiges Verfahren im Sinne des Abs. 1. Ein nach dem AsylG 1997 eingestelltes Verfahren ist bis zum 31. Dezember 2007 nach den Bestimmungen des AsylG 1997 fortzusetzen und gilt als anhängiges Verfahren im Sinne des Abs. 1.
+(2) Ein nach dem Bundesgesetz über die Gewährung von Asyl Asylgesetz 1991, BGBl. Nr. 8/1992, eingestelltes Verfahren ist bis zum 31. Dezember 2007 nach den Bestimmungen des Asylgesetzes 1991 fortzusetzen und gilt als anhängiges Verfahren im Sinne des Abs. 1. Ein nach dem AsylG 1997 eingestelltes Verfahren ist bis zum 31. Dezember 2007 nach den Bestimmungen des AsylG 1997 fortzusetzen und gilt als anhängiges Verfahren im Sinne des Abs. 1.
 (3) Karten nach dem AsylG 1997 behalten ihre Gültigkeit bis zum vorgesehenen Zeitpunkt.
 (4) Ab- oder zurückweisende Bescheide auf Grund des Asylgesetzes, BGBl. Nr. 126/1968, des Asylgesetzes 1991, BGBl. Nr. 8/1992, sowie des Asylgesetzes 1997 begründen in derselben Sache in Verfahren nach diesem Bundesgesetz den Zurückweisungstatbestand der entschiedenen Sache (§ 68 AVG).
 (5) Einem Fremden, dem am oder nach dem 31. Dezember 2005 die Flüchtlingseigenschaft nach den Bestimmungen des Asylgesetzes 1997 oder früheren asylrechtlichen Vorschriften zugekommen ist oder zuerkannt wurde, gilt, soweit es zu keiner Aberkennung oder keinem Verlust der Flüchtlingseigenschaft gekommen ist, der Status des Asylberechtigten als zuerkannt.
@@ -832,7 +833,18 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 nicht anzuwenden mit der Maßgabe, dass die Verfahren der Familienangehörigen dennoch unter einem zu führen und zu entscheiden sind.
 (15) § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 ist auf alle am 30. September 2011 beim Bundesasylamt anhängigen Verfahren mit der Maßgabe, dass sie nach dem 01. Oktober 2011 entschieden werden, anzuwenden.
 (16) Asylwerber, deren Beschwerdeverfahren vor dem Asylgerichtshof gegen eine zurück- oder abweisende Entscheidung auf Grund eines Antrages auf internationalen Schutz, der kein Folgeantrag ist, am 30. September 2011 anhängig ist, können das amtswegige zur Seite stellen eines Rechtsberaters gemäß § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 beim Asylgerichtshof beantragen. Über diesen Antrag entscheidet ein Einzelrichter mit Verfahrensanordnung. Darüber hinaus gilt dies auch für am 30. September 2011 anhängige Verfahren nach den Bestimmungen des Asylgesetzes 1997.
-(17) bis (21) (Anm.: Treten mit 1.1.2014 in Kraft.)
+(17) Alle mit Ablauf des 31. Dezember 2013 beim Bundesasylamt anhängigen Verfahren sind ab 1. Jänner 2014 vom Bundesamt zu Ende zu führen.
+(18) Ist eine Entscheidung des Bundesasylamtes, gegen die eine Beschwerde an den Asylgerichtshof zulässig ist, vor Ablauf des 31. Dezember 2013 erlassen worden, läuft die Beschwerdefrist mit Ablauf des 31. Dezember 2013 noch und wurde gegen diese Entscheidung nicht bereits bis zum Ablauf des 31. Dezember 2013 Beschwerde beim Asylgerichtshof erhoben, so kann gegen diese vom 1. Jänner bis zum Ablauf des 15. Jänner 2014 Beschwerde beim Bundesverwaltungsgericht erhoben werden. Die §§ 14 bis 16 VwGVG sind nicht anwendbar. Eine gegen eine solche Entscheidung bis zum Ablauf des 31. Dezember 2013 erhobene Beschwerde gilt als rechtzeitig erhobene Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG.
+(19) Alle mit Ablauf des 31. Dezember 2013 beim Asylgerichtshof anhängigen Beschwerdeverfahren sind ab 1. Jänner 2014 vom Bundesverwaltungsgericht nach Maßgabe des Abs. 20 zu Ende zu führen.
+(20) Bestätigt das Bundesverwaltungsgericht in den Fällen des Abs. 18 und 19 in Bezug auf Anträge auf internationalen Schutz
+- 1. den abweisenden Bescheid des Bundesasylamtes,
+- 2. jeden weiteren einer abweisenden Entscheidung folgenden zurückweisenden Bescheid gemäß § 68 Abs. 1 AVG des Bundesasylamtes,
+- 3. den zurückweisenden Bescheid gemäß § 4 des Bundesasylamtes,
+- 4. jeden weiteren einer zurückweisenden Entscheidung gemäß § 4 folgenden zurückweisenden Bescheid gemäß § 68 Abs. 1 AVG des Bundesasylamtes,
+- 5. den Bescheid des Bundesasylamtes, mit dem der Status des Asylberechtigten gemäß § 7 aberkannt wird, ohne dass es zur Zuerkennung des Status des subsidiär Schutzberechtigten kommt, oder
+- 6. den Bescheid des Bundesasylamtes, mit dem der Status des subsidiär Schutzberechtigten gemäß § 9 aberkannt wird,
+so hat das Bundesverwaltungsgericht in jedem Verfahren zu entscheiden, ob in diesem Verfahren die Rückkehrentscheidung auf Dauer unzulässig ist oder das Verfahren zur Prüfung der Zulässigkeit einer Rückkehrentscheidung an das Bundesamt zurückverwiesen wird. Wird das Verfahren zurückverwiesen, so sind die Abwägungen des Bundesverwaltungsgerichtes hinsichtlich des Nichtvorliegens der dauerhaften Unzulässigkeit der Rückkehrentscheidung für das Bundesamt nicht bindend. In den Fällen der Z 5 und 6 darf kein Fall der §§ 8 Abs. 3a oder 9 Abs. 2 vorliegen.
+(21) Wird eine Entscheidung nach diesem Bundesgesetz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 nach Ablauf des 31. Dezember 2013 durch den Verfassungsgerichtshof behoben, so fällt dieses Verfahren an das Bundesverwaltungsgericht zurück, das gemäß der Abs. 19 und 20 zu entscheiden hat.
 (22) Jeder Bescheid, der nach Ablauf des 31. Oktober 2013 genehmigt wird, hat einen Hinweis auf die Rechtsfolge des Abs. 18 zu enthalten.
 (23) Ausweisungen, die gemäß § 10 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 87/2012 erlassen wurden, bleiben binnen 18 Monaten ab einer Ausreise des Fremden aufrecht. Diese Ausweisungen gelten als aufenthaltsbeendende Maßnahmen gemäß dem 1. oder 3. Abschnitt des 8. Hauptstückes des FPG in der Fassung nach dem Bundesgesetz BGBl. I Nr. 87/2012.
 
