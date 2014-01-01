@@ -330,11 +330,11 @@ sicherzustellen.
 (3) Der Landeshauptmann kann für die Erstuntersuchung von in freier Wildbahn erlegtem Wild gemäß Anhang III Abschnitt IV der Verordnung (EG) Nr. 853/2004 entsprechend ausgebildete Jäger heranziehen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40122288","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40150313","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Beauftragung**
 § 28. (1) Die Beauftragung als amtlicher Tierarzt gemäß § 24 Abs. 4 oder als amtlicher Fachassistent gemäß § 24 Abs. 5 hat mit Zustimmung der Betroffenen durch Bescheid des Landeshauptmannes für die Dauer von fünf Jahren zu erfolgen. Sie sind vom Landeshauptmann auf die genaue Erfüllung ihrer Pflichten und dienstlichen Anweisungen anzugeloben. Durch die Beauftragung wird kein Dienstverhältnis begründet. Erfolgt eine weitere Beauftragung, so hat diese unbefristet zu erfolgen.
-(2) Die Arbeitsaufgaben und die Arbeitseinteilung der Organe gemäß Abs. 1 hat der Landeshauptmann mit Bescheid im für die amtlichen Kontrollen jeweils erforderlichen Ausmaß festzulegen; auf die durch die Angelobung gemäß Abs. 1 entstandene Verpflichtung zur Einhaltung der Dienstverpflichtungen und dienstlichen Anweisungen ist hinzuweisen. Hiebei hat der Landeshauptmann die betroffenen amtlichen Tierärzte und amtlichen Fachassistenten anzuhören und nach den Grundsätzen der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis zu entscheiden. Die Bestimmungen über die Befangenheit gemäß § 7 AVG und § 47 des Beamten-Dienstrechtsgesetzes 1979 gelten sinngemäß. Interessenskonflikte mit sonstigen beruflichen Tätigkeiten insbesondere der Tätigkeit als Amtstierarzt gemäß Tierärztegesetz (TierÄG), BGBl. Nr. 16/1975, sind zu berücksichtigen. Gegen diesen Bescheid ist eine Berufung nicht zulässig. Die im Bescheid vorgeschriebenen Arbeitsaufgaben, die Arbeitseinteilung und deren Dauer sind in geeigneter Weise kundzumachen.
+(2) Die Arbeitsaufgaben und die Arbeitseinteilung der Organe gemäß Abs. 1 hat der Landeshauptmann mit Bescheid im für die amtlichen Kontrollen jeweils erforderlichen Ausmaß festzulegen; auf die durch die Angelobung gemäß Abs. 1 entstandene Verpflichtung zur Einhaltung der Dienstverpflichtungen und dienstlichen Anweisungen ist hinzuweisen. Hiebei hat der Landeshauptmann die betroffenen amtlichen Tierärzte und amtlichen Fachassistenten anzuhören und nach den Grundsätzen der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis zu entscheiden. Die Bestimmungen über die Befangenheit gemäß § 7 AVG und § 47 des Beamten-Dienstrechtsgesetzes 1979 gelten sinngemäß. Interessenskonflikte mit sonstigen beruflichen Tätigkeiten insbesondere der Tätigkeit als Amtstierarzt gemäß Tierärztegesetz (TierÄG), BGBl. Nr. 16/1975, sind zu berücksichtigen. Die Beschwerde gegen diesen Bescheid hat keine aufschiebende Wirkung. Die im Bescheid vorgeschriebenen Arbeitsaufgaben, die Arbeitseinteilung und deren Dauer sind in geeigneter Weise kundzumachen.
 (3) Als amtliche Tierärzte dürfen nur Tierärzte beauftragt werden, die in Österreich ihren Berufssitz haben und nicht Amtstierärzte im Sinne des § 2 Abs. 2 TierÄG sind.
 (4) Als amtliche Fachassistenten dürfen nur jene Personen beauftragt werden, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes Fleischuntersucher im Sinne der §§ 7 oder 15 des Fleischuntersuchungsgesetzes sind.
 (5) Die Beauftragung eines amtlichen Tierarztes oder eines amtlichen Fachassistenten ist mit Bescheid zurückzunehmen, wenn der Beauftragte
@@ -343,7 +343,7 @@ sicherzustellen.
 - 3. der Verpflichtung zur Teilnahme an Weiterbildungslehrgängen entgegen den Bestimmungen des § 29 nicht nachkommt oder
 - 4. sich vorsätzlich oder grob fahrlässig öfter als zweimal in den letzten fünf Jahren nicht an schriftliche Weisungen über die Durchführungen der Untersuchungen, Berichtspflichten und Kontrollen gehalten hat und deshalb zweimal schriftlich verwarnt wurde oder
 - 5. wegen Übertretung nach § 90 Abs. 6 öfter als zweimal in den letzten fünf Jahren bestraft wurde.
-(6) Über Berufungen gegen Bescheide gemäß Abs. 5 entscheiden die unabhängigen Verwaltungssenate in den Ländern.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 (7) Die Beauftragung zur Durchführung der Schlachttier- und Fleischuntersuchung und sonstigen Untersuchungen gemäß diesem Bundesgesetz ruht, solange
 - 1. der amtliche Tierarzt oder der amtliche Fachassistent vorübergehend unfähig ist, die ihm auf Grund der amtlichen Betrauung obliegenden Pflichten zu erfüllen, oder
 - 2. der amtliche Tierarzt oder der amtliche Fachassistent den Gesundheitszustand gemäß § 24 Abs. 7 nicht erbringt oder
@@ -465,7 +465,7 @@ vorzugehen und
 (4) Der Bundesminister für Gesundheit kann mit Verordnung nähere Vorschriften über die von Unternehmen zu treffenden Maßnahmen gemäß Abs. 1 Z 5 lit. a erlassen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40122299","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 39","id":"NOR40150314","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Maßnahmen**
 § 39. (1) Bei Wahrnehmung von Verstößen gegen lebensmittelrechtliche Vorschriften hat der Landeshauptmann mit Bescheid, gegebenenfalls unter einer gleichzeitig zu setzenden angemessenen Frist und unter Ausspruch der notwendigen Bedingungen oder Auflagen, die nach Art des Verstoßes und unter Berücksichtigung des Prinzips der Verhältnismäßigkeit erforderlichen Maßnahmen zur Mängelbehebung oder Risikominderung anzuordnen, wie insbesondere:
@@ -490,13 +490,13 @@ Der Unternehmer hat die Kosten der Maßnahmen zu tragen.
 - 1. durch den Amtsarzt gemäß dem Epidemiegesetz 1950, BGBl. Nr. 186, oder
 - 2. auf Grund eines Berichtes gemäß § 7 Abs. 2 des Zoonosengesetzes, BGBl. I Nr. 128/2005,
 gegebenenfalls die erforderlichen Maßnahmen gemäß Abs. 1 anzuordnen.
-(5) Über Berufungen gegen Bescheide gemäß Abs. 1, 3 und 4 entscheiden die unabhängigen Verwaltungssenate in den Ländern.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40074135","since":"2006-01-21"} -->
+<!-- {"label":"§ 40","id":"NOR40150315","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-**Amtsbeschwerde**
-§ 40. Gegen Bescheide der unabhängigen Verwaltungssenate in den Ländern, die auf der Grundlage von § 39 erlassen worden sind, steht dem Landeshauptmann zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
+**Revision**
+§ 40. Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder, die auf der Grundlage von § 39 erlassen worden sind, steht dem Landeshauptmann zu, Revision beim Verwaltungsgerichtshof zu erheben.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40095646","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -555,7 +555,7 @@ gegebenenfalls die erforderlichen Maßnahmen gemäß Abs. 1 anzuordnen.
 (4) Der Bundesminister für Gesundheit kann durch Verordnung nähere Vorschriften für die Gestaltung der Berichte gemäß Abs. 2 sowie für Inhalt und Format der erforderlichen Unterlagen gemäß Abs. 3 erlassen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40163910","since":"2011-01-01","amended_by":"BGBl. I Nr. 67/2014"} -->
+<!-- {"label":"§ 45","id":"NOR40163927","since":"2014-01-01","amended_by":"BGBl. I Nr. 67/2014"} -->
 
 **Kontrolle nach den Verordnungen (EG) Nr. 509/2006 und 510/2006**
 § 45. (1) Die Kontrolle der Einhaltung der Produktspezifikation nach Art. 15 der Verordnung (EG) Nr. 509/2006 und Art. 11 der Verordnung (EG) Nr. 510/2006 wird von nach Abs. 4 für die Produktspezifikation zugelassenen Kontrollstellen durchgeführt.
@@ -719,7 +719,7 @@ Hierbei dürfen auch Ergänzungen zu und Ausnahmen von Bestimmungen des § 58 vo
 zu verstehen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40074153","since":"2006-01-21"} -->
+<!-- {"label":"§ 58","id":"NOR40150317","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Rückstände bei lebenden Tieren, tierischen Primärerzeugnissen und Fleisch**
 § 58. (1) Werden bei Untersuchungen gemäß § 55 Abs. 1 Z 2 oder § 56 Rückstände festgestellt, so hat der Landeshauptmann, sofern dies unter Bedachtnahme auf die Zielsetzung dieses Bundesgesetzes oder gemäß den Rechtsakten der Europäischen Gemeinschaft erforderlich ist, die Tiere des betroffenen Bestandes in geeigneter Weise eindeutig zu kennzeichnen und mit Bescheid eine Sperre dieses Tierbestandes zu erlassen.
@@ -728,12 +728,12 @@ zu verstehen.
 - 2. die genaue Bezeichnung, die Zahl und den Standort der von der Sperre betroffenen Tiere,
 - 3. das Verbot, die betroffenen Tiere ohne behördliche Zustimmung aus ihrem Bestand zu entfernen oder ohne behördliche Zustimmung der Schlachtung zuzuführen oder anders zu töten oder töten zu lassen, und
 - 4. die Dauer der Sperre.
-(3) Berufungen gegen Bescheide gemäß Abs. 1 haben keine aufschiebende Wirkung.
+(3) Beschwerden gegen Bescheide gemäß Abs. 1 haben keine aufschiebende Wirkung.
 (4) Der Landeshauptmann kann die Sperre gemäß Abs. 1 vor deren Ablauf gemäß Abs. 2 Z 4 aufheben, wenn durch zusätzliche Kontrollen nachgewiesen wird, dass die Tiere keine unzulässigen Rückstände mehr enthalten.
 (5) Abs. 4 gilt nicht für Tiere, bei denen Substanzen gemäß Anhang IV der Verordnung (EWG) Nr. 2377/90 vom 26. Juni 1990 zur Schaffung eines Gemeinschaftsverfahrens für die Festsetzung von Höchstmengen für Tierarzneimittelrückstände in Nahrungsmitteln tierischen Ursprungs (ABl. Nr. L 224 vom 18. August 1990) oder Stoffe, deren Anwendung gemäß der Richtlinie 96/22/EG des Rates vom 29. April 1996 über das Verbot der Verwendung bestimmter Stoffe mit hormonaler bzw. thyreostatischer Wirkung und von ß-Agonisten in der tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und 88/299/EWG (ABl. Nr. L 125 vom 23. Mai 1996) verboten sind, festgestellt wurden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40074154","since":"2006-01-21"} -->
+<!-- {"label":"§ 59","id":"NOR40150318","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vorschriftswidrige Behandlung**
 § 59. (1) Bei Vorliegen einer vorschriftswidrigen Behandlung gemäß § 57 Abs. 2 sind die betroffenen Tiere zu töten. Die Tötung ist vom Landeshauptmann mit Bescheid anzuordnen.
@@ -743,7 +743,7 @@ zu verstehen.
 - 2. die genaue Bezeichnung, die Zahl, die Kennzeichnung und den Standort der betroffenen Tiere und
 - 3. die genaue Bezeichnung des Ortes, wo die Tötung der Tiere durchgeführt werden soll.
 (4) Die Tötung der Tiere hat innerhalb von drei Werktagen ab Anordnung der Tötung unter Berücksichtigung des Tierschutzes zu erfolgen. Für die Beseitigung der Tierkörper gilt § 60.
-(5) Die Berufung gegen einen Bescheid gemäß Abs. 1 hat keine aufschiebende Wirkung.
+(5) Die Beschwerde gegen einen Bescheid gemäß Abs. 1 hat keine aufschiebende Wirkung.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40074155","since":"2006-01-21"} -->
@@ -1081,11 +1081,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (9) Für Bestrafungen wegen Verletzung von Melde-, Mitwirkungs-, und Auskunftspflichten ist in erster Instanz jene Bezirksverwaltungsbehörde zuständig, in deren Sprengel der Melde-, Mitwirkungs- oder Auskunftspflichtige seinen Hauptwohnsitz hat, bei Fehlen eines Hauptwohnsitzes seinen sonstigen Wohnsitz. Trifft die Mitwirkungs- oder Auskunftspflicht juristische Personen, Personengesellschaften des Handelsrechts oder eingetragene Erwerbsgesellschaften oder Unternehmungen, so ist für die örtliche Zuständigkeit deren Sitz maßgebend; bei Fehlen eines Sitzes der Ort, in dem hauptsächlich die Tätigkeit ausgeübt wird.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40122332","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 91","id":"NOR40150319","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Informationspflicht**
 § 91. (1) Die Bezirksverwaltungsbehörden haben den Landeshauptmann über den Ausgang der auf Grund dieser Bestimmungen anhängigen Strafverfahren zu verständigen.
-(2) Die Unabhängigen Verwaltungssenate in den Ländern haben den Bundesminister für Gesundheit über den Ausgang bei ihnen auf Grund dieser Bestimmungen anhängiger Strafverfahren zu verständigen.
+(2) Die Verwaltungsgerichte der Länder haben den Bundesminister für Gesundheit über den Ausgang bei ihnen auf Grund dieser Bestimmungen anhängiger Strafverfahren zu verständigen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40074189","since":"2006-01-21"} -->
@@ -1102,10 +1102,10 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 93. Die Verantwortlichkeit bestimmt sich nach § 9 VStG.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40074191","since":"2006-01-21"} -->
+<!-- {"label":"§ 94","id":"NOR40150320","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-**Amtsbeschwerde**
-§ 94. Gegen Bescheide der unabhängigen Verwaltungssenate in den Ländern, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
+**Revision**
+§ 94. Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Revision beim Verwaltungsgerichtshof zu erheben.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40153562","since":"2013-08-07","amended_by":"BGBl. I Nr. 171/2013"} -->
