@@ -31,14 +31,14 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
 (5) Maßnahmen der Pflege sind Ausgaben für die Betreuung und Hilfe sowie die medizinische Behandlung des pflegebedürftigen Bausparers oder eines pflegebedürftigen nahen Angehörigen des Bausparers, der Ersatz des durch die Pflege eines pflegebedürftigen nahen Angehörigen bedingten Verdienstentganges des Bausparers sowie die damit in unmittelbarem Zusammenhang stehenden Nebenkosten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40137552","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40155590","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Geschäftsgegenstand**
 § 2. (1) Bausparkassen dürfen keine anderen als die nachstehend angeführten Bankgeschäfte betreiben:
 - 1. das Bauspargeschäft gemäß § 1 Abs. 1,
 - 2. das Kreditgeschäft nach § 1 Abs. 1 Z 3 BWG, eingeschränkt auf die Gewährung von
   - a) Gelddarlehen zur Vorfinanzierung bei der Bausparkasse abgeschlossener Bausparverträge (Zwischendarlehen),
-  - b) sonstigen Gelddarlehen für wohnungswirtschaftliche Maßnahmen sowie für Maßnahmen der Bildung oder Pflege gemäß § 1 Abs. 4 und 5 an Bausparer; der Gesamtbetrag dieser Forderungen darf, sofern sie aus der Zuteilungsmasse refinanziert werden, das Fünffache der anrechenbaren Eigenmittel (§ 23 Bankwesengesetz) nicht übersteigen,
+  - b) sonstigen Gelddarlehen für wohnungswirtschaftliche Maßnahmen sowie für Maßnahmen der Bildung oder Pflege gemäß § 1 Abs. 4 und 5 an Bausparer; der Gesamtbetrag dieser Forderungen darf, sofern sie aus der Zuteilungsmasse refinanziert werden, das Fünffache der anrechenbaren Eigenmittel (Teil 2 der Verordnung (EU) Nr. 575/2013) nicht übersteigen,
   - c) Gelddarlehen im eigenen oder fremden Namen und für Rechnung Dritter, wenn diese der Finanzierung wohnungswirtschaftlicher Maßnahmen dienen,
   - d) Gelddarlehen an Unternehmen, an denen die Bausparkasse beteiligt ist,
 - 3. das Einlagengeschäft nach § 1 Abs. 1 Z 1 BWG,
@@ -253,7 +253,7 @@ S 285/1932.
 Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338, und zur Anpassung des Aufsichtsrechts an die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, sowie der Umsetzung der Richtlinie 2011/89/EU zur Änderung der Richtlinien 98/78/EG, 2002/87/EG, 2006/48/EG und 2009/138/EG hinsichtlich der zusätzlichen Beaufsichtigung der Finanzunternehmen eines Finanzkonglomerats, ABl. Nr. L 326 vom 8.12.2011 S. 113.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40020811","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"Anl. 1","id":"NOR40155592","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Anlage**
 **zu Artikel III, § 12, Teil 1**
@@ -327,8 +327,10 @@ darunter:
 - 7. Fonds für bauspartechnische Absicherung
 - 8. Bilanzgewinn/Bilanzverlust
 - 9. Nachrangige Verbindlichkeiten
-- 10. Ergänzungskapital
-- 11. Partizipationskapital
+- 10. Ergänzungskapital gemäß Teil 2 Titel II Kapitel 4 der Verordnung (EU) Nr. 575/2013
+- 10a. Zusätzliches Kernkapital gemäß Teil 2 Titel II Kapitel 3 der Verordnung (EU) Nr. 575/2013
+- 10b. Pflichtwandelschuldverschreibungen gemäß § 26 BWG
+- 11. Instrumente ohne Stimmrecht gemäß § 26a BWG
 - 12. Gezeichnetes Kapital
 - 13. Kapitalrücklagen
   - a) gebundene
@@ -337,7 +339,7 @@ darunter:
   - a) gesetzliche Rücklage
   - b) satzungsmäßige Rücklagen
   - c) andere Rücklagen
-- 15. Haftrücklage gemäß § 23 Abs. 6 BWG
+- 15. Haftrücklage gemäß § 57 Abs. 5 BWG
 - 16. unversteuerte Rücklagen
   - a) Bewertungsreserve auf Grund von Sonderabschreibungen
   - b) sonstige unversteuerte Rücklagen darunter:
@@ -353,10 +355,8 @@ Summe der Passiva
 - 2. Kreditrisiken
 darunter:
 Verbindlichkeiten aus Pensionsgeschäften
-- 3. Anrechenbare Eigenmittel gemäß § 23 Abs. 14 BWG darunter:
-Eigenmittel gemäß § 23 Abs. 14 Z 7 BWG
-- 4. Erforderliche Eigenmittel gemäß § 22 Abs. 1 BWG darunter:
-erforderliche Eigenmittel gemäß § 22 Abs. 1 Z 1 und 4 BWG
+- 3. Anrechenbare Eigenmittel gemäß Teil 2 der Verordnung (EU) Nr. 575/2013, darunter Ergänzungskapital gemäß Teil 2 Titel II Kapitel 4 der Verordnung (EU) Nr. 575/2013
+- 4. Eigenmittelanforderungen gemäß Art. 92 der Verordnung (EU) Nr. 575/2013 darunter: Eigenmittelanforderungen gemäß Art. 92 Abs. 1 lit. a bis c der Verordnung (EU) Nr. 575/2013
 - 5. Auslandspassiva
 
 ## Anl. 2
