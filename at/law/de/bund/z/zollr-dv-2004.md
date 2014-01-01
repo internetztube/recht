@@ -19,11 +19,6 @@ language_status: "official"
 **Kontrollbefugnisse (§ 9 Abs. 1 ZollR-DG)**
 § 1. Die Einfuhr- und Ausfuhrkontrollen nach den Bestimmungen des Vermarktungsnormengesetzes hinsichtlich von Obst, Gemüse, Hühnereiern, Bruteiern und Küken sowie Geflügelfleisch sind durch die in der Vermarktungsnormen-Kontrollverordnung, BGBl. II Nr. 281/2010 in der geltenden Fassung, festgelegten Zollstellen vorzunehmen.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR40087934","since":"2007-07-01"} -->
-
-§ 2. Die dem amtlichen Pflanzenschutzdienst anlässlich der Einfuhr oder Durchfuhr von Früchten, Kartoffeln, ausgenommen Saatkartoffeln, Kräutern, Gewürzen, Gemüse und Schnittblumen, Saatgut und Nährsubstrat (Erde, ausgenommen reiner Torf), sonstiger Gegenstände, einschließlich forstlichen Materials sowie von Pflanzen, zum Anpflanzen bestimmt, einschließlich Forstpflanzen, obliegenden Kontrollen sind durch die in der Eintrittsstellen-Verordnung 2004, BGBl. II Nr. 186/2004 in der geltenden Fassung, festgelegten Zollstellen vorzunehmen.
-
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40087935","since":"2006-07-01"} -->
 
