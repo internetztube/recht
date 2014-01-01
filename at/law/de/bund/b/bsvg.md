@@ -4132,6 +4132,12 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 - i) hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung.
 (2) Mit der Vollziehung des § 91 in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994, die gemäß Art. 12 Abs. 1 Z 1 des Bundes-Verfassungsgesetzes in die Kompetenz der Länder fällt, ist die zuständige Landesregierung betraut; mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes der Bundesminister für Arbeit und Soziales.
 
+## § 241a
+<!-- {"label":"§ 241a","id":"NOR40151909","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
+
+**Vollziehung in unmittelbarer Bundesverwaltung**
+§ 241a. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz und der Bundesminister für Gesundheit besorgen die Aufgaben nach den §§ 412 und 414 ASVG in Verbindung mit § 182 dieses Bundesgesetzes sowie § 212a in unmittelbarer Bundesverwaltung.
+
 ## § 242
 <!-- {"label":"§ 242","id":"NOR40006357","since":"1991-12-28","amended_by":"BGBl. Nr. 678/1991"} -->
 
