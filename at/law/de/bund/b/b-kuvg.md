@@ -337,9 +337,9 @@ Ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl. II Nr.
 <!-- {"label":"§ 20","id":"NOR40161885","since":"2014-01-01","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Allgemeine Beiträge**
-§ 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,70 % der Beitragsgrundlage (§ 19) zu leisten.
+§ 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 6,72 % der Beitragsgrundlage (§ 19) zu leisten.
 (2) Versicherte gemäß § 1 Abs. 1 Z 7, 12 und 14 lit. b haben zusätzlich 0,8 % der Beitragsgrundlage (Abs. 1) als Beitrag zu leisten.
-(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 15,47 €; die §§ 20a und 20c sind nicht anzuwenden. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
+(3) Der monatliche Beitrag für Selbstversicherte nach § 7a beträgt hinsichtlich der Krankenversicherung 15,81 €; die §§ 20a und 20c sind nicht anzuwenden. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachte Betrag.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12095483","since":"1992-01-01"} -->
@@ -389,7 +389,7 @@ der Beitragsgrundlage.
 <!-- {"label":"§ 22","id":"NOR40161887","since":"2014-01-01","amended_by":"BGBl. I Nr. 32/2014"} -->
 
 **Aufteilung der Beitragslast**
-§ 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,75% der Beitragsgrundlage und auf den Dienstgeber 2,95 % der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
+§ 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,75% der Beitragsgrundlage und auf den Dienstgeber 2,97 % der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
 (2) In den Fällen des § 7 Abs. 2 Z. 1 und 3 sind die Beiträge zur Gänze vom Versicherten, in den Fällen des § 7 Abs. 2 Z. 2 zur Gänze vom Dienstgeber zu tragen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 101/2007)
 (4) Bei Kürzung oder teilweisem oder gänzlichem Entfall der Bezüge – mit Ausnahme einer Verminderung der Bezüge auf Grund einer Herabsetzung der Dienstzeit (Teilzeitbeschäftigung) – hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen dem Bezug des Versicherten und der letzten unmittelbar vor der Herabsetzung der Bezüge bestandenen Beitragsgrundlage (§ 19 Abs. 5) entfällt, zur Gänze allein zu tragen. Dies gilt auch bei teilweisem oder gänzlichem Verzicht auf die Bezüge.
@@ -2776,8 +2776,7 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 **Schlussbestimmungen zu Art. 52 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35**
 § 230. Es treten in Kraft:
 - 1. mit 1. Mai 2012 § 63 Abs. 4 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012;
-- 2. mit 1. Jänner 2014 § 20 Abs. 1 in der Fassung des Art. 52 Z 2 und § 22 Abs. 1 in der Fassung des Art. 52 Z 4 des Bundesgesetzes BGBl. I Nr. 35/2012;
-- 3. mit 1. Jänner 2017 die §§ 20 Abs. 1 und 22 Abs. 1 in der Fassung des Art. 7 Z 2 und 5 des Bundesgesetzes BGBl. I Nr. 101/2007;
+(Anm.: Z 2 und 3 aufgehoben durch BGBl. I Nr. 32/2014)
 - 4. rückwirkend mit 1. Jänner 2012 § 20 Abs. 1 in der Fassung des Art. 52 Z 1 und § 22 Abs. 1 in der Fassung des Art. 52 Z 3 des Bundesgesetzes BGBl. I Nr. 35/2012.
 
 ## § 231
