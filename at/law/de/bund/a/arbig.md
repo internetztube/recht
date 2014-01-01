@@ -118,42 +118,42 @@ language_status: "official"
 (5) Wenn die Übertretung von einem Organ einer Gebietskörperschaft oder eines Gemeindeverbandes begangen wurde, hat das Arbeitsinspektorat anstelle einer Anzeige gemäß Abs. 2 und 3 bei Organen des Bundes oder eines Landes Anzeige an das oberste Organ, dem das der Übertretung verdächtige Organ untersteht (Artikel 20 Abs. 1 erster Satz B-VG), in allen anderen Fällen Aufsichtsbeschwerde an die Aufsichtsbehörde zu erstatten. Die obersten Organe und die Aufsichtsbehörden haben das Arbeitsinspektorat ohne Verzug über das Veranlaßte in Kenntnis zu setzen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40144384","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40149626","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Anträge und Verfügungen**
 § 10. (1) Ist das Arbeitsinspektorat der Ansicht, daß in einer Betriebsstätte oder auf einer Arbeitsstelle Vorkehrungen zum Schutz des Lebens, der Gesundheit und der Sittlichkeit sowie der Integrität und Würde der Arbeitnehmer/innen zu treffen sind, so hat es im Rahmen der Arbeitnehmerschutzvorschriften bei der zuständigen Behörde die Vorschreibung der erforderlichen Maßnahmen zu beantragen. Eine Ablichtung des Antrages ist dem Arbeitgeber/der Arbeitgeberin und den Organen der Arbeitnehmerschaft zur Kenntnis zu übersenden.
 (2) Die zuständige Behörde hat über Anträge des Arbeitsinspektorates gemäß Abs. 1 ohne Verzug, längstens jedoch binnen zwei Wochen, das Ermittlungsverfahren einzuleiten und dieses beschleunigt abzuschließen.
-(3) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Arbeitnehmern/Arbeitnehmerinnen hat das Arbeitsinspektorat mit Bescheid die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen zu untersagen oder die gänzliche oder teilweise Schließung der Betriebsstätte oder der Arbeitsstelle, die Stillegung von Maschinen sowie Verkehrsmitteln oder sonstige die Betriebsstätte oder die Arbeitsstelle betreffende Sicherheitsmaßnahmen zu verfügen. Wird der Bescheid mündlich erlassen, so hat das Arbeitsinspektorat ohne Verzug eine schriftliche Ausfertigung dem Arbeitgeber/der Arbeitgeberin zuzustellen sowie den Organen der Arbeitnehmerschaft zur Kenntnis zu übersenden.
+(3) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Arbeitnehmern/Arbeitnehmerinnen hat das Arbeitsinspektorat mit Bescheid die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen zu untersagen oder die gänzliche oder teilweise Schließung der Betriebsstätte oder der Arbeitsstelle, die Stillegung von Maschinen sowie Verkehrsmitteln oder sonstige die Betriebsstätte oder die Arbeitsstelle betreffende Sicherheitsmaßnahmen zu verfügen. Wird der Bescheid mündlich erlassen, so hat das Arbeitsinspektorat ohne Verzug eine schriftliche Ausfertigung dem Arbeitgeber/der Arbeitgeberin zuzustellen sowie den Organen der Arbeitnehmerschaft und der Bezirksverwaltungsbehörde zur Kenntnis zu übersenden.
 (4) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Arbeitnehmern/Arbeitnehmerinnen hat das Arbeitsinspektionsorgan erforderlichenfalls auch vor Erlassung eines Bescheides zur Gefahrenabwehr Sofortmaßnahmen an Ort und Stelle zu verfügen und deren Durchführung zu veranlassen. Zur Beseitigung eines ihm entgegengestellten Widerstandes kann das Arbeitsinspektionsorgan die Unterstützung der Organe des öffentlichen Sicherheitsdienstes unmittelbar in Anspruch nehmen. Der Arbeitgeber/die Arbeitgeberin ist vom Arbeitsinspektionsorgan nach Möglichkeit vor, jedenfalls aber unverzüglich nach Durchführung der verfügten Maßnahme zu verständigen.
 (5) Über Maßnahmen nach Abs. 4 ist binnen zwei Wochen ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffene Maßnahme als aufgehoben gilt. Eine Ausfertigung des Bescheides ist dem Arbeitgeber/der Arbeitgeberin zuzustellen sowie den Organen der Arbeitnehmerschaft und der Bezirksverwaltungsbehörde zur Kenntnis zu übersenden.
 (6) Liegen die Voraussetzungen für die gemäß Abs. 3 und 5 getroffenen Maßnahmen nicht mehr vor, so hat die Bezirksverwaltungsbehörde auf Antrag des Arbeitgebers/der Arbeitgeberin den Bescheid aufzuheben.
-(7) Berufungen gegen Bescheide der Arbeitsinspektorate gemäß Abs. 5 oder gegen Bescheide der Arbeitsinspektorate, durch die über eine Vorstellung gegen Bescheide gemäß Abs. 3 und 5 entschieden wird, haben keine aufschiebende Wirkung. Über Berufungen gegen diese Bescheide und gegen Bescheide gemäß Abs. 6 entscheidet der Landeshauptmann.
-(8) Bescheide gemäß Abs. 3 und 5 treten mit Ablauf eines Jahres, vom Tag ihrer Erlassung an gerechnet, außer Wirksamkeit, wenn sie nicht kürzer befristet sind.
+(7) Beschwerden gegen Bescheide der Arbeitsinspektorate gemäß Abs. 5 oder gegen Bescheide der Arbeitsinspektorate, durch die über eine Vorstellung gegen Bescheide gemäß Abs. 3 und 5 entschieden wird, haben keine aufschiebende Wirkung.
+(8) Bescheide gemäß Abs. 3 und 5 treten mit Ablauf eines Jahres, vom Tag ihrer Erlassung an gerechnet, außer Wirksamkeit, wenn sie nicht kürzer befristet sind. Dies gilt auch für Erkenntnisse des Verwaltungsgerichts, die aufgrund von Beschwerden gegen Bescheide nach Abs. 3 oder Abs. 5 ergangen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12106833","since":"1993-04-01"} -->
+<!-- {"label":"§ 11","id":"NOR40149627","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
-**Beteiligung der Arbeitsinspektion an Verwaltungsstrafverfahren**
-§ 11. (1) In Verwaltungsstrafverfahren wegen der Übertretung von Arbeitnehmerschutzvorschriften ist das zuständige Arbeitsinspektorat (§ 15 Abs. 6) Partei.
+**Beteiligung der Arbeitsinspektion an Verfahren in Verwaltungsstrafsachen**
+§ 11. (1) In Verwaltungsstrafverfahren wegen der Übertretung von Arbeitnehmerschutzvorschriften ist das zuständige Arbeitsinspektorat (§ 15 Abs. 6) Partei. Dies gilt auch für das Verfahren der Verwaltungsgerichte.
 (2) Gelangt die Verwaltungsstrafbehörde im Verfahren zu der Ansicht, daß das Strafverfahren einzustellen oder eine niedrigere Strafe zu verhängen ist, als vom Arbeitsinspektorat beantragt wurde, so hat sie vor Erlassung des Bescheides oder einer Strafverfügung dem Arbeitsinspektorat Gelegenheit zur Stellungnahme zu geben.
-(3) Dem Arbeitsinspektorat steht das Recht der Berufung gegen Bescheide sowie des Einspruches gegen Strafverfügungen zu.
+(3) Dem Arbeitsinspektorat steht das Recht der Beschwerde gegen Bescheide sowie des Einspruches gegen Strafverfügungen zu.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40115080","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40149628","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
-**Beteiligung der Arbeitsinspektion an Verwaltungsverfahren**
-§ 12. (1) In Verwaltungsverfahren in Angelegenheiten, die den Arbeitnehmerschutz berühren, ist das zuständige Arbeitsinspektorat (§ 15 Abs. 7) Partei.
+**Beteiligung der Arbeitsinspektion an Verwaltungsverfahren und an Verfahren der Verwaltungsgerichte**
+§ 12. (1) In Verwaltungsverfahren in Angelegenheiten, die den Arbeitnehmerschutz berühren, ist das zuständige Arbeitsinspektorat (§ 15 Abs. 7) Partei. Dies gilt auch für das Verfahren der Verwaltungsgerichte.
 (2) Findet eine mündliche Verhandlung statt, so ist das Arbeitsinspektorat zu laden und sind ihm die zur Beurteilung der Sachlage notwendigen Unterlagen mindestens zwei Wochen vor dem Verhandlungstag zu übersenden. Hat das Arbeitsinspektorat an der Verhandlung nicht teilgenommen, so sind ihm auf Verlangen Kopien der Verhandlungsakten vor Erlassung des Bescheides zur Stellungnahme zu übersenden. Das Verlangen auf Übersendung ist binnen drei Tagen ab dem Verhandlungstag zu stellen. Das Arbeitsinspektorat hat seine Stellungnahme ohne Verzug, längstens jedoch binnen zwei Wochen, abzugeben.
-(3) Abs. 2 zweiter bis letzter Satz gilt nicht für das Verfahren der unabhängigen Verwaltungssenate.
-(4) Dem Arbeitsinspektorat steht das Recht der Berufung zu.
-(5) In Berufungsverfahren ist auch dem Bundesminister für Arbeit, Soziales und Konsumentenschutz vor Erlassung des Bescheides Gelegenheit zur Stellungnahme zu geben, wenn Berufungsbehörde ein Bundesminister ist.
+(3) Abs. 2 zweiter bis letzter Satz gilt nicht für das Verfahren der Verwaltungsgerichte.
+(4) Dem Arbeitsinspektorat steht das Recht der Beschwerde zu.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 71/2013)
 (6) Für die Entsendung von Organen der Arbeitsinspektion zu mündlichen Verhandlungen in Verfahren gemäß Abs. 1 gebühren Kommissionsgebühren gemäß § 77 Abs. 5 AVG. Soweit für die die Amtshandlung führende Behörde Bauschbeträge gemäß § 77 Abs. 3 AVG gelten, sind die Kommissionsgebühren der Arbeitsinspektion gemäß § 77 Abs. 5 AVG nach diesen Bauschbeträgen zu berechnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40115081","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40149629","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
-**Beschwerde an den Verwaltungsgerichtshof**
-§ 13. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist bei Verfahren gemäß §§ 11 und 12 berechtigt, gegen Bescheide, die in letzter Instanz ergangen sind, sowie gegen Entscheidungen der unabhängigen Verwaltungssenate Beschwerde an den Verwaltungsgerichtshof zu erheben.
+**Revision beim Verwaltungsgerichtshof**
+§ 13. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist bei Verfahren gemäß §§ 11 und 12 berechtigt, gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte Revision beim Verwaltungsgerichtshof zu erheben.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40137977","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -176,7 +176,7 @@ language_status: "official"
 - 3. die Übertragung von Aufgaben gemäß Abs. 3 an allgemeine Arbeitsinspektorate.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40026106","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40149630","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Örtliche Zuständigkeit**
 § 15. (1) Soweit im folgenden nicht anderes bestimmt ist, stehen die Befugnisse nach diesem Bundesgesetz jenem allgemeinen Arbeitsinspektorat (§ 14 Abs. 1) zu, in dessen Aufsichtsbezirk sich die Betriebsstätte oder Arbeitsstelle befindet.
@@ -184,10 +184,11 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 159/2001)
 (4) Die Befugnisse nach § 8 Abs. 1 und 2 stehen jenem Arbeitsinspektorat zu, in dessen Aufsichtsbezirk sich die Unterlagen befinden. Dies gilt auch dann, wenn diese Unterlagen Betriebsstätten oder Arbeitsstellen betreffen, für die gemäß Abs. 1 ein anderes Arbeitsinspektorat zuständig ist. Die Befugnisse nach § 8 Abs. 3 stehen sowohl jenem Arbeitsinspektorat zu, in dessen Aufsichtsbezirk sich die Unterlagen befinden, als auch jenem Arbeitsinspektorat, in dessen Aufsichtsbezirk die Betriebsstätte oder Arbeitsstelle liegt, auf die sich diese Unterlagen beziehen.
 (5) Die Befugnisse nach § 9 stehen hinsichtlich auswärtiger Arbeitsstellen sowohl jenem Arbeitsinspektorat zu, in dessen Aufsichtsbezirk die Arbeitsstelle liegt, als auch jenem Arbeitsinspektorat, in dessen Aufsichtsbezirk die Betriebsstätte liegt, zu der diese Arbeitsstelle gehört.
-(6) In Verwaltungsstrafverfahren (§ 11) ist jenes Arbeitsinspektorat zu beteiligen, das die Strafanzeige (§ 9) erstattet hat. Wird ein Verwaltungsstrafverfahren ohne Anzeige des Arbeitsinspektorates eingeleitet, ist jenes Arbeitsinspektorat zu beteiligen, in dessen Aufsichtsbezirk sich die Betriebsstätte oder die Arbeitsstelle befindet, auf die sich das Verfahren bezieht. Findet im Berufungsverfahren eine mündliche Verhandlung außerhalb des Aufsichtsbezirkes des nach dem ersten oder zweiten Satz zu beteiligenden Arbeitsinspektorates statt, kann sich das Arbeitsinspektorat durch ein Organ eines Arbeitsinspektorates, das am Verhandlungsort seinen Sitz hat, vertreten lassen.
-(7) In Verwaltungsverfahren gemäß § 12 ist jenes Arbeitsinspektorat zu beteiligen, über dessen Antrag das Verfahren eingeleitet wurde. Wird ein Verwaltungsverfahren ohne Antrag eines Arbeitsinspektorates eingeleitet, ist jenes Arbeitsinspektorat zu beteiligen, in dessen Aufsichtsbezirk sich die Betriebsstätte oder die Arbeitsstelle befindet, auf die sich das Verfahren bezieht. Bezieht sich ein Verwaltungsverfahren auf mehrere Betriebsstätten oder Arbeitsstellen mit gemeinsamer Leitung, so ist am Verfahren jenes Arbeitsinspektorat zu beteiligen, in dessen Aufsichtsbezirk sich die gemeinsame Leitung befindet.
-(8) Die örtliche Zuständigkeit zur Durchführung von Verwaltungsverfahren durch die Arbeitsinspektorate richtet sich nach dem Standort der Betriebsstätte, auf die sich das Verfahren bezieht oder, sofern sich die Betriebsstätte über mehrere Aufsichtsbezirke erstreckt, nach dem Standort der Leitung der Betriebsstätte. Für die Durchführung von Verwaltungsverfahren, die sich auf mehrere, in verschiedenen Aufsichtsbezirken gelegene Betriebsstätten mit gemeinsamer Leitung beziehen, ist jenes Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk sich die gemeinsame Leitung der Betriebsstätten befindet. Für die Durchführung von Verwaltungsverfahren, die sich auf Arbeitsstellen beziehen, ist jenes Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk sich die Betriebsstätte befindet, zu der diese Arbeitsstelle gehört. Besteht keine solche Betriebsstätte, richtet sich die örtliche Zuständigkeit nach der Lage der Arbeitsstelle.
-(9) In einer Verordnung gemäß § 14 Abs. 4, mit der besondere Arbeitsinspektorate errichtet oder Aufgaben an allgemeine Arbeitsinspektorate übertragen werden, sind auch die im Hinblick auf den sachlichen und örtlichen Wirkungsbereich notwendigen Abweichungen von Abs. 1 bis 8 zu regeln.
+(6) In Verfahren in Verwaltungsstrafsachen (§ 11) ist jenes Arbeitsinspektorat zu beteiligen, das die Strafanzeige (§ 9) erstattet hat. Wird ein Verwaltungsstrafverfahren ohne Anzeige des Arbeitsinspektorates eingeleitet, ist jenes Arbeitsinspektorat zu beteiligen, in dessen Aufsichtsbezirk sich die Betriebsstätte oder die Arbeitsstelle befindet, auf die sich das Verfahren bezieht.
+(7) In Verfahren gemäß § 12 ist jenes Arbeitsinspektorat zu beteiligen, über dessen Antrag das Verfahren eingeleitet wurde. Wird ein Verfahren ohne Antrag eines Arbeitsinspektorates eingeleitet, ist jenes Arbeitsinspektorat zu beteiligen, in dessen Aufsichtsbezirk sich die Betriebsstätte oder die Arbeitsstelle befindet, auf die sich das Verfahren bezieht. Bezieht sich ein Verfahren auf mehrere Betriebsstätten oder Arbeitsstellen mit gemeinsamer Leitung, so ist am Verfahren jenes Arbeitsinspektorat zu beteiligen, in dessen Aufsichtsbezirk sich die gemeinsame Leitung befindet.
+(8) Findet im Verfahren des Verwaltungsgerichts eine mündliche Verhandlung außerhalb des Aufsichtsbezirkes des nach Abs. 6 oder 7 zu beteiligenden Arbeitsinspektorates statt, kann sich das Arbeitsinspektorat durch ein Organ jenes Arbeitsinspektorats, in dessen Aufsichtsbezirk die Verhandlung stattfindet, vertreten lassen.
+(9) Die örtliche Zuständigkeit zur Durchführung von Verwaltungsverfahren durch die Arbeitsinspektorate richtet sich nach dem Standort der Betriebsstätte, auf die sich das Verfahren bezieht oder, sofern sich die Betriebsstätte über mehrere Aufsichtsbezirke erstreckt, nach dem Standort der Leitung der Betriebsstätte. Für die Durchführung von Verwaltungsverfahren, die sich auf mehrere, in verschiedenen Aufsichtsbezirken gelegene Betriebsstätten mit gemeinsamer Leitung beziehen, ist jenes Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk sich die gemeinsame Leitung der Betriebsstätten befindet. Für die Durchführung von Verwaltungsverfahren, die sich auf Arbeitsstellen beziehen, ist jenes Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk sich die Betriebsstätte befindet, zu der diese Arbeitsstelle gehört. Besteht keine solche Betriebsstätte, richtet sich die örtliche Zuständigkeit nach der Lage der Arbeitsstelle.
+(10) In einer Verordnung gemäß § 14 Abs. 4, mit der besondere Arbeitsinspektorate errichtet oder Aufgaben an allgemeine Arbeitsinspektorate übertragen werden, sind auch die im Hinblick auf den sachlichen und örtlichen Wirkungsbereich notwendigen Abweichungen von Abs. 1 bis 8 zu regeln.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40115082","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
@@ -255,12 +256,6 @@ language_status: "official"
 (2) Die Träger der Unfallversicherung haben, unbeschadet der in Betracht kommenden sozialversicherungsrechtlichen Regelungen über Anzeigen von Arbeitsunfällen und Berufskrankheiten, die Arbeitsinspektorate von Unfällen größeren Ausmaßes, die sich im Rahmen des Wirkungsbereiches der Arbeitsinspektion ereignen, ohne Verzug zu benachrichtigen und ihnen Einsicht in die Anzeigen, Krankengeschichten und anderen Unterlagen hierüber zu gewähren. Die Träger der Sozialversicherung haben die Arbeitsinspektion von den Ergebnissen der Untersuchungen, die sie bei Arbeitnehmern über berufliche Erkrankungen durchführen, zu unterrichten.
 (3) Die Arbeitsinspektion hat in Angelegenheiten, die den Schutz der Arbeitnehmer betreffen, auf ständige Zusammenarbeit mit den in Betracht kommenden Trägern der Sozialversicherung Bedacht zu nehmen.
 (4) Die Träger der Sozialversicherung können bei den Arbeitsinspektoraten die Vornahme von Besichtigungen beantragen, wenn nach ihrer Ansicht in einer Betriebsstätte oder auf einer Arbeitsstelle Maßnahmen im Interesse eines wirksamen Schutzes von Leben und Gesundheit der Arbeitnehmer/innen erforderlich erscheinen. Solchen Besichtigungen haben die Arbeitsinspektorate fachliche Organe des antragstellenden Trägers der Sozialversicherung beizuziehen. Die Arbeitsinspektorate haben innerhalb von zwei Wochen nach Einlangen des Antrages des Sozialversicherungsträgers den Zeitpunkt der Besichtigung festzulegen.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40115087","since":"2009-12-31"} -->
-
-**Behördenzuständigkeit**
-§ 22. Über Berufungen gegen Bescheide der Arbeitsinspektorate gemäß § 5 Abs. 5 entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12106845","since":"1993-04-01"} -->
