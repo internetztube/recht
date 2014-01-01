@@ -41,7 +41,7 @@ language_status: "official"
   - aa) Freiwilligen Sozialjahr nach Abschnitt 2 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
   - bb) Freiwilligen Umweltschutzjahr nach Abschnitt 3 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
   - cc) Gedenkdienst, Friedens- und Sozialdienst im Ausland nach Abschnitt 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
-  - dd) Europäischen Freiwilligendienst nach dem Beschluss Nr. 1719/2006/EG des Europäischen Parlaments und des Rates vom 15. November 2006 über die Einführung des Programms „Jugend in Aktion“ im Zeitraum 2007 – 2013.
+  - dd) Europäischen Freiwilligendienst nach der Verordnung (EU) Nr. 1288/2013 zur Einrichtung von „Erasmus+“, ABl. Nr. L 347 vom 20.12.2013 S. 50.
 (2) Anspruch auf Familienbeihilfe für ein im Abs. 1 genanntes Kind hat die Person, zu deren Haushalt das Kind gehört. Eine Person, zu deren Haushalt das Kind nicht gehört, die jedoch die Unterhaltskosten für das Kind überwiegend trägt, hat dann Anspruch auf Familienbeihilfe, wenn keine andere Person nach dem ersten Satz anspruchsberechtigt ist.
 (3) Im Sinne dieses Abschnittes sind Kinder einer Person
 - a) deren Nachkommen,
@@ -68,8 +68,8 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40162116","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2014"} -->
 
-§ 3. (1) Personen, die nicht österreichische Staatsbürger sind, haben nur dann Anspruch auf Familienbeihilfe, wenn sie sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, rechtmäßig in Österreich aufhalten.
-(2) Anspruch auf Familienbeihilfe besteht für Kinder, die nicht österreichische Staatsbürger sind, sofern sie sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes rechtmäßig in Österreich aufhalten.
+§ 3. (1) Personen, die nicht österreichische Staatsbürger sind, haben nur dann Anspruch auf Familienbeihilfe, wenn sie sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, oder nach § 54 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005 idF BGBl. I Nr. 87/2012, rechtmäßig in Österreich aufhalten.
+(2) Anspruch auf Familienbeihilfe besteht für Kinder, die nicht österreichische Staatsbürger sind, sofern sie sich nach §§ 8 und 9 NAG oder nach § 54 AsylG 2005 rechtmäßig in Österreich aufhalten.
 (3) Abweichend von Abs. 1 haben Personen, denen Asyl nach dem Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, gewährt wurde, Anspruch auf Familienbeihilfe. Anspruch besteht auch für Kinder, denen nach dem Asylgesetz 2005 Asyl gewährt wurde.
 (4) Abweichend von Abs. 1 haben Personen, denen der Status des subsidiär Schutzberechtigten nach dem Asylgesetz 2005 zuerkannt wurde, Anspruch auf Familienbeihilfe, sofern sie keine Leistungen aus der Grundversorgung erhalten und unselbständig oder selbständig erwerbstätig sind. Anspruch besteht auch für Kinder, denen der Status des subsidiär Schutzberechtigten nach dem Asylgesetz 2005 zuerkannt wurde.
 (5) In den Fällen des Abs. 2, Abs. 3 letzter Satz und Abs. 4 letzter Satz wird für nachgeborene Kinder die Familienbeihilfe rückwirkend gewährt. Gleiches gilt für Adoptiv- und Pflegekinder, rückwirkend bis zur Begründung des Mittelpunktes der Lebensinteressen im Bundesgebiet (§ 2 Abs. 8) durch den Elternteil und das Kind. Als nachgeborene Kinder gelten jene Kinder, die nach dem Zeitpunkt der Erteilung des Aufenthaltstitels oder der Zuerkennung des Status des Asylberechtigten oder subsidiär Schutzberechtigten an den zusammenführenden Fremden geboren werden.
