@@ -13,15 +13,19 @@ language_status: "official"
 # Bodensee-Schiffahrts-Ordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40057040","since":"1976-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40158522","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **TEIL 1**
 **Allgemeine Vorschriften**
 **Geltungsbereich**
-§ 0.01. Diese Verordnung gilt für den Bodensee einschließlich Untersee, den Alten Rhein von der Brücke Rheineck-Gaissau bis zur Mündung in den Bodensee und die Rheinstrecken zwischen Konstanz und der Straßenbrücke Schaffhausen-Feuerthalen.
+§ 0.01. Diese Verordnung gilt für
+- 1. den Bodensee einschließlich Untersee,
+- 2. den Alten Rhein von der Brücke Rheineck-Gaissau bis zur Mündung in den Bodensee,
+- 3. den Neuen Rhein von der Brücke Hard-Fussach bis zur Mündung in den Bodensee und
+- 4. die Rheinstrecken zwischen Konstanz und der Straßenbrücke Schaffhausen-Feuerthalen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40068718","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40158523","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **Begriffsbestimmungen**
 § 0.02. In dieser Verordnung gelten als
@@ -40,10 +44,12 @@ language_status: "official"
 - m) „fahrend“ oder „in Fahrt befindlich“: Fahrzeuge, Schwimmkörper oder schwimmende Anlagen, die weder unmittelbar noch mittelbar vor Anker liegen, am Ufer festgemacht oder festgefahren sind;
 - n) „Nacht“: der Zeitraum zwischen Sonnenuntergang und Sonnenaufgang:
 - o) „Tag“: der Zeitraum zwischen Sonnenaufgang und Sonnenuntergang.
-- p) „Sportboot-Richtlinie“: Richtlinie 94/25/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Sportboote, ABl. Nr. L 0164 vom 16.6.1994, S. 15, in der Fassung der Richtlinie 2003/44/EG, ABl. Nr. L 214 vom 26.8.2003, S. 18.
-- q) “wassergefährdende Stoffe”: Stoffe und Zubereitungen, die nach der Richtlinie 67/548/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. Nr. L 196 vom 16.08.1967 S. 1, oder der Richtlinie 1999/45/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. Nr. L 200 vom 30.07.1999 S. 1, als umweltgefährlich eingestuft werden und dementsprechend mit dem Symbol “N”, der Gefahrenbezeichnung “umweltgefährlich” und dem R-Satz “R50”, “R51” oder “R53” oder Kombinationen davon zu kennzeichnen sind;
-- r) “gefährliche Güter”: Stoffe, einschließlich Lösungen, Gemische und Gegenstände, der Klassen 1 bis 9 des Europäischen Übereinkommens über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973 in der jeweils geltenden Fassung;
-- s) “Fähre”: Fahrzeug, das für den Übersetzverkehr bestimmt ist oder hiefür verwendet wird.
+- p) „S p o r t b o o t – R i c h t l i n i e“: Richtlinie 94/25/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Sportboote, ABl. Nr. L 164 vom 30.6.1994, S. 15, zuletzt geändert mit Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008, S. 1;
+- q) „w a s s e r g e f ä h r d e n d e S t o f f e“: Stoffe und Gemische, die
+  - 1. nach Anhang I Teil 4 der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31.12.2008, S. 1, als umweltgefährlich eingestuft werden und mit dem Gefahrenpiktogramm GHS09 sowie dem Gefahrenhinweis H400, H410 oder H411 zu kennzeichnen sind, oder
+  - 2. nach der Richtlinie 67/548/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. Nr. L 196 vom 16.08.1967, S. 1, oder der Richtlinie 1999/45/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. Nr. L 200 vom 30.07.1999, S. 1, als umweltgefährlich eingestuft werden, mit dem Symbol N, der Gefahrenbezeichnung „umweltgefährlich“ und dem Gefahrenhinweis R50 oder R51, auch in Kombination mit dem Gefahrenhinweis R53, zu kennzeichnen sind;
+- r) „g e f ä h r l i c h e G ü t e r“: Stoffe und Gegenstände, deren Beförderung gemäß der Anlage zum Europäischen Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) samt Verordnung und Erklärung, BGBl. III Nr. 67/2008 in der jeweils geltenden Fassung, und der Anlagen A und B zum Europäischen Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973 in der jeweils geltenden Fassung, verboten oder nur unter den in diesen Übereinkommen vorgesehenen Bedingungen gestattet ist;
+- s) „Fähre“: Fahrzeug, das für den Übersetzverkehr bestimmt ist oder hiefür verwendet wird.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40057042","since":"1976-04-01"} -->
@@ -288,12 +294,14 @@ Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die 
 (2) Beim Tauchen vom Gewässer aus muß diese Flagge auf dem Fahrzeug oder einer mitgeführten Boje von allen Seiten sichtbar sein; nachts und bei unsichtigem Wetter ist sie wirksam anzuleuchten.
 
 ## § 401
-<!-- {"label":"§ 401","id":"NOR40057072","since":"1976-04-01"} -->
+<!-- {"label":"§ 401","id":"NOR40158535","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **Abschnitt IV**
-**SCHALLZEICHEN**
+**Schallzeichen und Sprechfunk**
 **Allgemeines**
-§ 4.01. Die in dieser Verordnung vorgesehenen Schallzeichen (Anlage A) müssen in Tönen von gleichbleibender Höhe gegeben werden. Unter einem kurzen Ton ist ein Ton in der Dauer von etwa 1 Sekunde, unter einem langen Ton ein solcher in der Dauer von etwa 4 Sekunden zu verstehen. Die Pause zwischen aufeinanderfolgenden Tönen muß etwa 1 Sekunde betragen.
+§ 4.01. Die in dieser Verordnung vorgesehenen Schallzeichen (Anlage A) müssen in Tönen von gleichbleibender Höhe gegeben werden.
+Unter einem kurzen Ton ist ein Ton in der Dauer von etwa 1 Sekunde,
+unter einem langen Ton ein solcher in der Dauer von etwa 4 Sekunden zu verstehen. Die Pause zwischen aufeinanderfolgenden Tönen muß etwa 1 Sekunde betragen.
 
 ## § 402
 <!-- {"label":"§ 402","id":"NOR40057073","since":"1976-04-01"} -->
@@ -322,6 +330,13 @@ Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die 
 **Verbotene Schallzeichen**
 § 4.04. Es ist verboten, andere als die in dieser Verordnung vorgesehenen Schallzeichen zu gebrauchen oder diese unter Umständen zu gebrauchen, für die sie nicht vorgeschrieben oder zugelassen sind.
 
+## § 405
+<!-- {"label":"§ 405","id":"NOR40158547","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+
+**Sprechfunk**
+§ 4.05. (1) Fahrzeuge, die gemäß § 13.21. mit einer Sprechfunkanlage ausgerüstet sein müssen, müssen diese während der Fahrt ständig auf Kanal 16 geschaltet haben.
+(2) Über Sprechfunkanlagen, die auf Kanal 16 geschaltet sind, dürfen nur die für die Sicherheit der Schifffahrt notwendigen Nachrichten gesendet werden.
+
 ## § 501
 <!-- {"label":"§ 501","id":"NOR40057076","since":"1976-04-01"} -->
 
@@ -343,13 +358,13 @@ Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die 
 (5) Die in Abs. 1 und 2 genannten Lichter dürfen auch Blink- oder Blitzlichter sein. Sie dürfen bezüglich Farbe oder Intervall nicht mit Sturmwarnleuchten verwechselbar sein.
 
 ## § 601
-<!-- {"label":"§ 601","id":"NOR40057078","since":"2002-01-01","amended_by":"BGBl. II Nr. 419/2001"} -->
+<!-- {"label":"§ 601","id":"NOR40158536","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **Abschnitt VI**
 **FAHRREGELN**
 **Allgemeine Verhaltensregeln**
 § 6.01. (1) Der Schiffsführer hat jedes Manöver, das bei Anwendung der Fahrregelen erforderlich wird, deutlich und rechtzeitig auszuführen.
-(2) Wer infolge körperlicher oder geistiger Mängel oder des Genusses alkoholischer Getränke oder aus anderen Gründen in der sicheren Führung eines Fahrzeuges behindert ist, darf ein Fahrzeug nicht führen.
+(2) Wer infolge körperlicher oder geistiger Mängel, des Genusses von Alkohol, Drogen oder Medikamenten oder aus anderen Gründen an der sicheren Führung eines Fahrzeuges gehindert ist, darf ein Fahrzeug nicht führen.
 (3) Das Verbot gemäß Abs. 2 gilt insbesondere bei einer Menge von 0,40 mg/l oder mehr Alkohol in der Atemluft oder bei einer Blutalkoholkonzentration von 0,8 g/l (0,8 Promille) oder mehr oder einer Alkoholmenge im Körper, die zu einer solchen Atem- oder Blutalkoholkonzentration führt. Bei Fahrgastschiffen oder Güterschiffen gilt dieses Verbot bereits ab einer Menge von 0,05 mg/l oder mehr Alkohol in der Atemluft oder bei einer Blutalkoholkonzentration von 0,1 g/l (0,1 Promille) oder mehr oder einer Alkoholmenge im Körper, die zu einer solchen Atem- oder Blutalkoholkonzentration führt.
 
 ## § 602
@@ -431,18 +446,22 @@ Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die 
 (3) Bestände von Wasserpflanzen wie Schilf, Binsen und Seerosen dürfen nicht befahren werden. Soweit die örtlichen Verhältnisse nicht entgegenstehen (zB Hafeneinfahrten oder Engstellen) ist ein Mindestabstand von 25 m einzuhalten; dies gilt nicht für Fahrzeuge der Berufsfischer.
 
 ## § 612
-<!-- {"label":"§ 612","id":"NOR40057089","since":"1976-04-01"} -->
+<!-- {"label":"§ 612","id":"NOR40158537","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
-**Fahrt mit Radar**
-§ 6.12. Bei der Führung eines Fahrzeuges kann Radar als Navigationshilfe verwendet werden, wenn der Radarbeobachter mit der Bedienung des Gerätes sowie der Auswertung des Radarbildes vertraut ist. Das Fahrzeug unterliegt auch in einem solchen Fall den Vorschriften dieser Verordnung, sofern nichts anderes bestimmt ist.
+**Radarfahrt**
+§ 6.12. (1) Bei der Führung eines Fahrzeuges kann Radar als Navigationshilfe verwendet werden, wenn
+- 1. der Schiffsführer ein amtliches Radarpatent oder ein diesem gleichwertiges Patent eines Bodenseeuferstaates besitzt,
+- 2. sich im Steuerstand eine zweite Person befindet, die mit der Verwendung von Radar in der Schifffahrt hinreichend vertraut ist, und
+- 3. das Fahrzeug mit einer Sprechfunkanlage gemäß § 13.21. ausgerüstet ist.
+(2) Verfügt das Fahrzeug über einen Radar-Einpersonen-Steuerstand, ist die Anwesenheit einer zweiten Person im Steuerstand (Abs. 1 Z 2) nicht erforderlich.
 
 ## § 613
-<!-- {"label":"§ 613","id":"NOR40068725","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 613","id":"NOR40158538","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **Fahrt bei unsichtigem Wetter, Starkwind und Sturm**
 § 6.13. (1) Bei unsichtigem Wetter (z. B. Nebel, Schneetreiben) dürfen Fahrzeuge, welche die nach § 6.14 vorgeschriebenen Schallzeichen nicht geben können, nicht ausfahren. Befinden sich solche Fahrzeuge beim Eintreten unsichtigen Wetters auf dem Gewässer, so müssen sie die Häfen oder die Nähe des Ufers so rasch aufsuchen, als es die Umstände zulassen.
-(2) Bei unsichtigem Wetter müssen alle Fahrzeuge ihre Geschwindigkeit der verminderten Sicht entsprechend herabsetzen; davon ausgenommen sind Vorrangfahrzeuge, die nach einem Kompaßkurs verkehren und Radar als Navigationshilfe verwenden. Bei Fahrzeugen, auf denen die Entfernung zwischen dem Steuerstand und dem Bug mehr als 15m beträgt, ausgenommen Fahrzeuge, die Radar als Navigationshilfe verwenden, ist ein Ausguck aufzustellen; bei Zusammenstellungen von Fahrzeugen ist der Ausguck auf dem Fahrzeug aufzustellen, bei dem die Führung liegt. Der Ausguck muß sich in Sicht- oder Hörweite des Schiffsführers befinden oder durch eine Meldeeinrichtung mit ihm verbunden sein.
-(3) (Anm.: aufgehoben durch BGBl. III Nr. 142/2005)
+((2) Bei unsichtigem Wetter müssen Fahrzeuge, bei denen die Entfernung zwischen Steuerstand und Bug mehr als 15 m beträgt, Radar gemäß § 6.12. benützen. Andere Fahrzeuge müssen ihre Geschwindigkeit entsprechend der verminderten Sicht herabsetzen, es sei denn, sie verwenden Radar gemäß § 6.12.
+(Anm.: Abs. 3 aufgehoben durch BGBl. III Nr. 142/2005)
 (4) Bereits bei Starkwind- und Sturmwarnung (Anlage B lit. H) muss der Schiffsführer die durch die Umstände gebotenen Massnahmen treffen (§§ 1.03. und 1.04.).
 
 ## § 614
@@ -486,16 +505,30 @@ Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die 
 (3) Stilliegende Fahrzeuge und schwimmende Anlagen müssen genügend sicher verankert oder festgemacht werden, wobei der Wellenschlag und die Sogwirkung bei der Vorbeifahrt anderer Fahrzeuge zu berücksichtigen sind. Sie müssen den Wasserstandsschwankungen folgen können.
 
 ## § 801
-<!-- {"label":"§ 801","id":"NOR40068727","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 801","id":"NOR40158539","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **Abschnitt VIII**
 **WASSERGEFÄHRDENDE STOFFE UND GEFÄHRLICHE GÜTER**
-**Beförderungsverbot; Ausnahmen**
-§ 8.01. (1) Die Beförderung von wassergefährdenden Stoffen und gefährlichen Gütern ist verboten.
-(2) Abs. 1 gilt nicht für die Beförderung von
-- a) wassergefährdenden Stoffen und gefährlichen Gütern, die dem Betrieb von Fahrzeugen (§ 0.02. lit. a), dem Betrieb ihrer besonderen Einrichtungen oder Haushalts- oder Sicherheitszwecken dienen und an Bord in den üblichen Behältern mitgeführt werden;
-- b) wassergefährdenden Stoffen und gefährlichen Gütern durch Privatpersonen für den persönlichen oder häuslichen Gebrauch in üblichen Mengen im Sinne von Unterabschnitt 1.1.3.1. lit. a. ADR;
-- c) Kraftfahrzeugen auf Fähren, die für den Transport von Kraftfahrzeugen zugelassen sind, wenn die Beförderung Unterabschnitt 1.1.3.1. lit. b., c. oder e., Unterabschnitt 1.1.3.2. lit. a., b., d., e. oder g. oder Unterabschnitt 1.1.3.3. ADR entspricht.
+**Grundsätzliches Beförderungsverbot**
+§ 8.01. Die Beförderung von wassergefährdenden Stoffen und von gefährlichen Gütern ist verboten.
+
+## § 802
+<!-- {"label":"§ 802","id":"NOR40158548","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+
+**Ausnahmen für die Beförderung von gefährlichen Gütern, die zugleich als wassergefährdende Stoffe zu behandeln sind**
+§ 8.02. § 8.01. gilt nicht für die Beförderung von wassergefährdenden Stoffen und gefährlichen Gütern
+- 1. gemäß Unterabschnitt 1.1.3.1 lit. a ADN und
+- 2. gemäß Unterabschnitt 1.1.3.3 ADN, wobei der Begriff „Fahrzeug“ (§ 0.02. lit. a) dem dortigen Begriff „Schiff“ gleichgestellt ist.
+
+## § 803
+<!-- {"label":"§ 803","id":"NOR40158549","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+
+**Ausnahmen für die Beförderung von gefährlichen Gütern, die nicht als wassergefährdende Stoffe zu behandeln sind**
+§ 8.03. § 8.01. gilt nicht für die Beförderung von gefährlichen Gütern
+- 1. gemäß Unterabschnitt 1.1.3.1 lit. b, c oder e ADR,
+- 2. gemäß Unterabschnitt 1.1.3.2 lit. a, b, d, e oder f ADR und
+- 3. gemäß Unterabschnitt 1.1.3.3 ADR,
+sofern es sich hierbei um nicht wassergefährdende Stoffe handelt und die Beförderung mit Kraftfahrzeugen auf Fähren erfolgt, die für deren Transport zugelassen sind.
 
 ## § 901
 <!-- {"label":"§ 901","id":"NOR40057095","since":"1976-04-01"} -->
@@ -648,12 +681,13 @@ Fahrzeuge nach lit. b müssen ohne Rücksicht auf ihre Länge den Namen und die 
 § 11.03. Die Verkehrsvorschriften gelten für Wasserflugzeuge entsprechend, soweit nicht das Luftverkehrsrecht Anwendung findet.
 
 ## § 1104
-<!-- {"label":"§ 1104","id":"NOR40068728","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 1104","id":"NOR40158540","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
-**Bade- und Tauchverbot**
-§ 11.04. (1) Das Baden und Tauchen ist im Umkreis von 100 m um die Einfahrten von Häfen, die von Fahrgastschiffen benützt werden, und Landestellen der Fahrgastschifffahrt außerhalb öffentlicher Badeplätze verboten. Dies gilt auch für sonstige Hafeneinfahrten, wenn dadurch die Schifffahrt behindert wird.
+**Bade-, Tauch- und Brückenspringverbot**
+§ 11.04. (1) Das Baden und Tauchen ist im Umkreis von 100 m um Hafeneinfahrten und Landestellen der Fahrgastschiffahrt außerhalb öffentlicher Badeplätze verboten, wenn dadurch die Schiffahrt behindert wird.
 (2) Das Tauchen in markierten Fahrwassern ist verboten.
 (3) Es ist verboten, unbefugt an Fahrzeuge heranzuschwimmen oder sich daranzuhängen.
+(4) Das Herunterspringen von Brücken in das Fahrwasser ist bei Annäherung von Fahrzeugen verboten.
 
 ## § 1105
 <!-- {"label":"§ 1105","id":"NOR40068729","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
@@ -719,14 +753,15 @@ Kategorie D: Segelfahrzeuge.
 (4) Als Fahrzeit wird die Zeit anerkannt, während der der Bewerber um das Schifferpatent sich auf einem Einsatz stehenden Fahrzeug befindet und mit den Aufgaben des Schiffsführers vertraut gemacht wird. Eine theoretische Ausbildung kann auf die vorgeschriebene Fahrzeit bis zu einem Sechstel dieser Fahrzeit angerechnet werden.
 
 ## § 1205
-<!-- {"label":"§ 1205","id":"NOR40057122","since":"1976-04-01"} -->
+<!-- {"label":"§ 1205","id":"NOR40158541","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **Schiffsführerprüfung**
-§ 12.05. Der Bewerber um das Schifferpatent hat seine Befähigung in einer theoretischen und praktischen Prüfung nachzuweisen. Die Prüfung erstreckt sich insbesondere auf folgende Sachgebiete:
+§ 12.05. (1) Der Bewerber um das Schifferpatent hat seine Befähigung in einer theoretischen und praktischen Prüfung nachzuweisen. Die Prüfung erstreckt sich insbesondere auf folgende Sachgebiete:
 - a) Schiffahrtspolizeiliche Vorschriften,
 - b) Verhalten unter besonderen Umständen,
 - c) Fertigkeit in der Führung des Fahrzeuges,
 - d) Kenntnis des Fahrwassers bei Bewerbern um das Schifferpatent der Kategorien B und C.
+(2) Inhaber eines von einem Bodenseeuferstaat ausgestellten amtlichen Befähigungsausweises sind unbeschadet der Bestimmung des § 12.10. Abs. 1 von der Ablegung der praktischen Prüfung (Abs. 1 lit. c) für die Schifferpatente der Kategorien A und D (§ 12.02.) befreit.
 
 ## § 1206
 <!-- {"label":"§ 1206","id":"NOR40057123","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
@@ -793,10 +828,10 @@ Kategorie D: Segelfahrzeuge.
 § 13.04. Jedes Fahrzeug muß mit einer zuverlässigen Steuereinrichtung versehen und genügend manövrierfähig sein.
 
 ## § 1305
-<!-- {"label":"§ 1305","id":"NOR40057132","since":"1996-05-04","amended_by":"BGBl. Nr. 203/1996"} -->
+<!-- {"label":"§ 1305","id":"NOR40158542","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **Höchstzulässiges Betriebsgeräusch**
-§ 13.05. Der Schallpegel von Fahrzeugen darf gemessen nach ÖNORM EN 22922 72 dB (A) nicht übersteigen. Andere Meßverfahren, welche den Schallpegel mindestens gleich genau messen, das gleiche Schutzniveau bieten und die gleichen Ziele erreichen, werden anerkannt.
+§ 13.05. Der Schallpegel von Fahrzeugen darf gemessen nach EN ISO 2922:2000 dB (A) nicht übersteigen. Andere Meßverfahren, welche den Schallpegel mindestens gleich genau messen, das gleiche Schutzniveau bieten und die gleichen Ziele erreichen, werden anerkannt.
 
 ## § 1306
 <!-- {"label":"§ 1306","id":"NOR40057133","since":"1976-04-01"} -->
@@ -866,6 +901,19 @@ Kategorie D: Segelfahrzeuge.
 **Wartung von nicht-abgastypengeprüften Motoren**
 § 13.11c. Otto- oder Dieselmotoren, die weder die Stufe 1 noch die Stufe 2 der Abgasvorschriften gemäß Anlage C erfüllen, müssen anlässlich der Nachuntersuchung gemäß § 14.04. Abs. 1 einer Wartung unterzogen werden. Die Durchführung der Wartungsarbeiten hat innerhalb der letzten sechs Monate vor der Nachuntersuchung zu erfolgen und ist der Behörde schriftlich nachzuweisen.
 
+## § 1311d
+<!-- {"label":"§ 1311d","id":"NOR40158550","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+
+**Begrenzung des Partikelausstoßes von Dieselmotoren**
+§ 13.11d. (1) Der Partikelausstoß von Dieselmotoren mit einer Leistung des einzelnen Motors von mehr als 37 kW ist mit geeigneten Mitteln zu begrenzen. Dies gilt nicht für Dieselmotoren, die in Vergnügungsfahrzeugen eingesetzt werden oder in Fahrgastschiffen, die für die Beförderung von bis zu 12 Fahrgästen zugelassen sind.
+(2) Als geeignete Mittel zur Begrenzung des Partikelausstoßes gelten:
+- 1. Ein System, für das nach dem Programm der UN/ECE zur Partikelmessung (PMP) in den für Schiffen relevanten Zyklen gemäß EN ISO 8178-4:1996 (Hubkolben-Verbrennungsmotoren – Abgasmessung – Teil 4: Prüfzyklen für verschiedene Motorverwendungen) der Nachweis erbracht wurde, dass der Grenzwert für die Partikelanzahl von 1x1012 kWh-1 für Feststoffpartikel mit einem Durchmesser ab 23 nm eingehalten werden kann,
+- 2. ein Partikelfiltersystem, das der Filterliste der österreichischen Allgemeinen Unfallversicherungsanstalt (AUVA), der deutschen Berufsgenossenschaft der Bauwirtschaft (BG Bau), des Schweizer Bundesamtes für Umwelt oder der Schweizerischen Unfallversicherungsanstalt (SUVA) entspricht oder
+- 3. bezüglich der Partikelemissionen gleichwertige Filter.
+(3) Die Bestimmungen der Abs. 1 und 2 gelten für Fahrzeuge,
+- 1. die nach dem 1. Jänner 2015 das erste Mal im Geltungsbereich dieser Verordnung (§ 0.01.) zum Verkehr zugelassen werden oder
+- 2. die am 1. Jänner 2015 bereits im Geltungsbereich dieser Verordnung (§ 0.01.) zugelassen waren und danach mit einem oder mehreren neuen Dieselmotoren für den Schiffsantrieb ausgerüstet werden (Neumotorisierung), sofern diese Maßnahmen zur Begrenzung des Partikelausstoßes bei einer Neumotorisierung technisch machbar und wirtschaftlich vertretbar sind.
+
 ## § 1312
 <!-- {"label":"§ 1312","id":"NOR40057140","since":"1976-04-01"} -->
 
@@ -930,18 +978,38 @@ Kategorie D: Segelfahrzeuge.
 (7) Die vorgeschriebene Ausrüstung muß stets in gebrauchsfähigem Zustand an Bord sein.
 
 ## § 1320
-<!-- {"label":"§ 1320","id":"NOR40057147","since":"2004-04-22","amended_by":"BGBl. II Nr. 177/2004"} -->
+<!-- {"label":"§ 1320","id":"NOR40158543","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **Rettungsmittel**
 § 13.20. (1) Für Fahrgastschiffe legt die Behörde Art und Anzahl der Rettungsmittel fest.
 (2) Auf Fahrgastschiffen, Güterschiffen und schwimmenden Geräten muß mindestens ein Rettungsring an geeigneter Stelle vorhanden sein. Auf Fahrgastschiffen mit einer zulässigen Anzahl von mehr als 100 Fahrgästen muß für je 100 zugelassene Fahrgäste mindestens ein weiterer Rettungsring vorhanden sein.
-(3) Auf Vergnügungsfahrzeugen mit Maschinenantrieb, auf Fahrzeugen der Berufsfischer und auf Segelfahrzeugen muß für jede an Bord befindliche Person ein geeignetes Rettungsmittel mit mindestens 100 N Auftrieb vorhanden sein.
-(4) Für Kinder unter zwölf Jahren dürfen nur geeignete Rettungswesten mit Kragen oder Rettungskragen verwendet werden.
-(5) Auf Segelfahrzeugen sind nur Rettungswesten und -kragen zulässig.
-(6) Auf Vergnügungsfahrzeugen mit mehr als 30 kW Maschinenleistung und auf Segelschiffen mit festem Ballast muß zusätzlich zu den in Abs. 3 genannten Rettungsmitteln ein geeignetes Rettungswurfgerät mit mindestens 100 N Auftrieb und einer schwimmfähigen Wurfleine von mindestens 10 m Länge mitgeführt werden.
+(3) Auf folgenden Fahrzeugen muss für jede an Bord befindliche Person mit einem Körpergewicht von 40 kg oder mehr eine Rettungsweste mit Kragen mit mindestens 100 N Auftrieb mitgeführt werden:
+- 1. Vergnügungsfahrzeuge mit Maschinenantrieb,
+- 2. Fahrzeuge der Berufsfischer,
+- 3. Ruderboote, die sich außerhalb der Uferzone (§ 6.11. Abs. 1) aufhalten, ausgenommen Rennruderboote,
+- 4. Segelfahrzeuge.
+(4) Für jede an Bord befindliche Person mit einem Körpergewicht von weniger als 40 kg muss auf Fahrzeugen gemäß Abs. 3 eine geeignete Rettungsweste mit Kragen mit entsprechendem Auftrieb vorhanden zu sein.
+(5) Auf Fahrzeugen gemäß Abs. 3, die nicht über ausreichend spritzwasser- oder wetterdicht verschließbaren Stauraum zur Mitführung von Rettungsmitteln gemäß Abs. 3 oder 4 verfügen, müssen die auf dem Fahrzeug befindlichen Personen eine Schwimmhilfe gemäß EN ISO 12402-5:2006 (Teil 5: Schwimmhilfen (Stufe 50) – sicherheitstechnische Anforderungen) mitführen oder tragen. Dies gilt insbesondere für:
+- 1. Drachensegelbretter,
+- 2. Segelsurfbretter,
+- 3. Segeljollen oder Mehrrumpfboote
+- 4. Kanus oder Kajaks.
+(6) Auf Vergnügungsfahrzeugen mit mehr als 30 kW Maschinenleistung und auf Segelfahrzeugen mit festem Ballast müssen zusätzlich zu den Rettungsmitteln gemäß Abs. 3 und 4 ein geeignetes Rettungswurfgerät mit mindestens 100 N Auftrieb und eine schwimmfähigen Wurfleine von mindestens 10 m Länge mitgeführt werden.
+
+## § 1321
+<!-- {"label":"§ 1321","id":"NOR40158551","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
+
+**Funkanlagen**
+§ 13.21. (1) Folgende Fahrzeuge müssen mit einer Sprechfunkanlage ausgerüstet sein, welche die Kommunikation der Schiffe untereinander und zum Land ermöglicht:
+- 1. Fahrgastschiffe, die für die Beförderung von mehr als 12 Fahrgästen zugelassen sind,
+- 2. Güterschiffe mit einer Länge von mehr als 20 m,
+- 3. Fahrzeuge, die Radar als Navigationshilfe verwenden (§ 6.12.),
+- 4. Fahrzeuge, die für hoheitliche Aufgaben oder im gewässerkundlichen Dienst eingesetzt werden,
+- 5. Fahrzeuge, die Zwecken der Rettung und Hilfeleistung dienen.
+(2) Die Anforderungen an die Sprechfunkanlagen nach Abs. 1 und die Nutzung des Frequenzspektrums richten sich nach den nationalen Vorschriften.
 
 ## § 1401
-<!-- {"label":"§ 1401","id":"NOR40068735","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 1401","id":"NOR40158544","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **Abschnitt XIV**
 **ZULASSUNG UND UNTERSUCHUNG VON FAHRZEUGEN**
@@ -951,7 +1019,11 @@ Kategorie D: Segelfahrzeuge.
 (3) Die Zulassung für ein Fahrzeug, das dem Geltungsbereich der Sportboot-Richtlinie unterliegt, wird abweichend von Abs. 2 erteilt, wenn eine gültige Konformitätserklärung nach Anhang XV der Sportboot-Richtlinie vorgelegt wird und die Untersuchung nach § 14.03. Abs. 3 ergibt, dass das Fahrzeug den dort genannten Bestimmungen entspricht. Ist die Vorlage einer Konformitätserklärung nicht zumutbar, so kann dieses Fahrzeug nach Abs. 2 untersucht und zugelassen werden.
 (4) Die Zulassung kann Bedingungen und Auflagen enthalten. Über die Zulassung wird eine Urkunde (Zulassungsurkunde) ausgestellt.
 (5) Die Zulassung von Vergnügungsfahrzeugen mit Maschinenantrieb erlischt nach drei Jahren.
-(6) Die Behörde kann die Zulassung von Fahrzeugen besonderer Bauart wie Luftkissenbooten, Hydrogleitern, Tragflügelbooten, Unterseebooten usw. versagen, wenn es aus Gründen der Sicherheit und der Leichtigkeit des Verkehrs oder zum Schutz der Umwelt oder der Fischerei erforderlich ist. Fahrzeuge, die nach ihrer Bau- oder Betriebsart oder nach ihrer Ausstattung überwiegend für Wohnzwecke bestimmt sind (zB Haus- oder Wohnboote), und amphibische Fahrzeuge dürfen nicht zugelassen werden.
+(6) Die Behörde kann die Zulassung von Fahrzeugen besonderer Bauart wie Luftkissenbooten, Hydrogleitern, Tragflügelbooten, Unterseebooten usw. versagen, wenn es aus Gründen der Sicherheit und der Leichtigkeit des Verkehrs oder zum Schutz der Umwelt oder der Fischerei erforderlich ist.
+(7) Folgende Fahrzeuge werden nicht zugelassen:
+- 1. Fahrzeuge, die nach ihrer Bau- oder Betriebsart oder nach ihrer Ausstattung überwiegend für Wohnzwecke bestimmt sind (zB Haus- oder Wohnboote),
+- 2. Amphibienfahrzeuge und
+- 3. Fahrzeuge mit Maschinenantrieb mit einer Rumpflänge (EN ISO 8666:2002) von weniger als 2,50 m.
 
 ## § 1402
 <!-- {"label":"§ 1402","id":"NOR40068736","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
@@ -1056,18 +1128,19 @@ Sie müssen im Besitze des erforderlichen Schifferpatentes sein.
 (6) Die Behörde kann unter den Voraussetzungen des Abs. 1 Ausnahmen vom Verbot des § 8.01. Abs. 1 zulassen. Vor der Erteilung einer derartigen Ausnahme sind im Einvernehmen mit den zuständigen Behörden der anderen Bodenseeuferstaaten gleiche Bedingungen für den Transport der Stoffe bzw. Güter festzusetzen. Dies gilt auch, wenn die Beförderung im Gebiet ein- und desselben Bodenseeuferstaates durchgeführt wird.
 
 ## § 1603
-<!-- {"label":"§ 1603","id":"NOR40068741","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 1603","id":"NOR40158545","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **Übergangsvorschriften**
 § 16.03. (1) Nach bisherigem Recht erteilte Schifferpatente gelten weiter.
-(2) (Anm.: aufgehoben durch BGBl. III Nr. 142/2005)
-(3) (Anm.: aufgehoben durch BGBl. III Nr. 142/2005)
-(4) (Anm.: aufgehoben durch BGBl. III Nr. 142/2005)
-(5) (Anm.: aufgehoben durch BGBl. III Nr. 142/2005)
-(6) (Anm.: aufgehoben durch BGBl. III Nr. 142/2005)
+(2) Für den Erwerb des amtlichen Radarpatentes oder eines diesem gleichwertigen Patentes (§ 6.12. in der Fassung der Änderung BGBl. II Nr. 363/2013 der BSO) gilt eine Übergangsfrist von 2 Jahren ab Inkrafttreten der Änderung BGBl. II Nr. 363/2013 der BSO. Bis dahin bleibt § 6.12. erster Satz in der bis zum Inkrafttreten der Änderung geltenden Fassung in Kraft.
+(3) Gemische, die gemäß §§ 8.02 und 8.03 in der Fassung der Änderung BGBl. II Nr. 363/2013 der BSO befördert werden und die gemäß Richtlinie 1999/45/EG eingestuft, gekennzeichnet und verpackt sind, dürfen gemäß Art. 61 Z 4 Abs. 2 Verordnung (EG) Nr. 1272/2008
+- 1. bis zum 1. Juni 2015 in Verkehr gebracht werden und
+- 2. bis zum 1. Juni 2017 befördert werden.
+(4) Für den Ersatz von Rettungsmitteln, die die Anforderungen des § 13.20. in der Fassung der Änderung BGBl. II Nr. 363/2013 der BSO nicht erfüllen, gilt eine Übergangsfrist von 3 Jahren ab Inkrafttreten der Änderung BGBl. II Nr. 363/2013 der BSO.
+(5) Für die Anschaffung und Inbetriebnahme der Sprechfunkanlage gemäß § 13.21. gilt eine Übergangsfrist von 1 Jahr ab Inkrafttreten der Änderung BGBl. II Nr. 363/2013 der BSO.
 
 ## § 1604
-<!-- {"label":"§ 1604","id":"NOR40068742","since":"2006-01-01","amended_by":"BGBl. III Nr. 142/2005"} -->
+<!-- {"label":"§ 1604","id":"NOR40158546","since":"2014-01-01","amended_by":"BGBl. II Nr. 363/2013"} -->
 
 **Inkrafttreten**
 § 16.04. (1) Diese Verordnung tritt am 1. April 1976 in Kraft.
@@ -1077,6 +1150,7 @@ Sie müssen im Besitze des erforderlichen Schifferpatentes sein.
 - c) die §§ 13.10 und 13.17 am 1. April 1979,
 - d) der § 13.11, zweiter Satz, am 1. April 1981.
 (3) Die mit BGBl. III Nr. 142/2005 kundgemachte Änderung der BSO tritt mit 1. Jänner 2006 in Kraft.
+(4) Die mit BGBl. II Nr. 363/2013 kundgemachte Änderung der BSO tritt mit 1. Jänner 2014 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40057576","since":"1996-05-04"} -->
