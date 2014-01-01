@@ -285,7 +285,7 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (2) Betrauungen gemäß Abs. 1 erfolgen für einen Zeitraum von fünf Studienjahren. Neuerliche Betrauungen sind zulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40075788","since":"2006-10-01"} -->
+<!-- {"label":"§ 17","id":"NOR40150425","since":"2014-01-01","amended_by":"BGBl. I Nr. 78/2013"} -->
 
 **Studienkommission**
 § 17. (1) Die Studienkommission besteht aus 12 Mitgliedern, und zwar
@@ -294,7 +294,7 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (2) An der Hochschule für Agrar- und Umweltpädagogik Wien gehört der Studienkommission neben den in Abs. 1 genannten Mitgliedern ein von der Bundesministerin oder vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entsendendes Mitglied an.
 (3) Neben den auf Grund anderer gesetzlicher Bestimmungen übertragenen Entscheidungsbefugnissen obliegt der Studienkommission insbesondere die Beratung über pädagogische Fragen der Pädagogischen Hochschule sowie über Maßnahmen der Qualitätssicherung. Die Studienkommission hat folgende Aufgaben:
 - 1. Erlassung des Curriculums sowie der Prüfungsordnung,
-- 2. Entscheidung in zweiter und letzter Instanz in Studienangelegenheiten,
+- 2. Stellungnahme zu Beschwerdevorentscheidungen gemäß § 14 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013 bei Beschwerden in Studienangelegenheiten, welche im Fall der Vorlage an das Verwaltungsgericht der Beschwerde anzuschließen ist,
 - 3. Erstellung von Maßnahmen der Evaluation und der Qualitätssicherung der Studienangebote,
 - 4. Einrichtung eines Arbeitskreises für Gleichbehandlungsfragen.
 (4) Die Funktionsperiode der Studienkommission beträgt drei Studienjahre.
@@ -389,17 +389,11 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (4) Die Organe der Pädagogischen Hochschule sind verpflichtet, den der Rechtsanschauung des zuständigen Regierungsmitglieds entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen, widrigenfalls die zu erfüllende Aufgabe vom zuständigen Regierungsmitglied wahrzunehmen ist. Allenfalls zwischenzeitig ergangene Entscheidungen, Bescheide bzw. durchgeführte Wahlen leiden im Sinn des § 68 Abs. 4 Z 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, an einem mit Nichtigkeit bedrohten Fehler.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40075796","since":"2007-10-01"} -->
+<!-- {"label":"§ 25","id":"NOR40150426","since":"2014-01-01","amended_by":"BGBl. I Nr. 78/2013"} -->
 
 **Verfahrensvorschriften**
-§ 25. Für Verfahren der Organe der Pädagogischen Hochschule auf Grund dieses Bundesgesetzes ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR40075797","since":"2007-10-01"} -->
-
-**Berufung**
-§ 26. (1) Gegen Entscheidungen von Organen der Pädagogischen Hochschule (ausgenommen Entscheidungen der Studienkommission) auf Grund dieses Bundesgesetzes ist das Rechtsmittel der Berufung an die Studienkommission zulässig.
-(2) Gegen eine Entscheidung der Studienkommission ist ein ordentliches Rechtsmittel nicht zulässig.
+§ 25. (1) Für Verfahren der Organe der Pädagogischen Hochschule auf Grund dieses Bundesgesetzes ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
+(2) Beschwerden in Studienangelegenheiten sind bei dem Organ einzubringen, das den Bescheid erlassen hat. Dieses hat, wenn die Beschwerde nicht unzulässig oder verspätet ist, die Beschwerde mit dem gesamten Akt unverzüglich der Studienkommission vorzulegen, die eine Stellungnahme zur Beschwerde abgeben kann. Liegt eine derartige Stellungnahme vor, so hat die Beschwerdevorentscheidung unter Beachtung dieser Stellungnahme zu erfolgen. Wird die Beschwerde dem Verwaltungsgericht vorgelegt, so ist die Stellungnahme der Studienkommission anzuschließen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40119321","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
@@ -605,10 +599,10 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (5) Bei negativer Beurteilung einer Prüfung stehen insgesamt drei Wiederholungen zu, wobei die letzte Wiederholung als kommissionelle Prüfung abzulegen ist.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40119326","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 44","id":"NOR40150427","since":"2014-01-01","amended_by":"BGBl. I Nr. 78/2013"} -->
 
 **Rechtsschutz bei Prüfungen**
-§ 44. (1) Gegen die Beurteilung einer Prüfung ist keine Berufung zulässig. Wenn die Durchführung einer negativ beurteilten Prüfung einen schweren Mangel aufweist, hat das für die studienrechtlichen Angelegenheiten zuständige Organ diese Prüfung auf Antrag aufzuheben. Dieser Antrag ist innerhalb von zwei Wochen ab der Bekanntgabe der Beurteilung einzubringen und hat den schweren Mangel glaubhaft darzulegen. Wurde die Prüfung aufgehoben, so ist das Antreten zu dieser aufgehobenen Prüfung nicht auf die zulässige Zahl der Prüfungsantritte anzurechnen.
+§ 44. (1) Gegen die Beurteilung einer Prüfung ist kein Rechtsmittel zulässig. Wenn die Durchführung einer negativ beurteilten Prüfung einen schweren Mangel aufweist, hat das für die studienrechtlichen Angelegenheiten zuständige Organ diese Prüfung auf Antrag aufzuheben. Dieser Antrag ist innerhalb von zwei Wochen ab der Bekanntgabe der Beurteilung einzubringen und hat den schweren Mangel glaubhaft darzulegen. Wurde die Prüfung aufgehoben, so ist das Antreten zu dieser aufgehobenen Prüfung nicht auf die zulässige Zahl der Prüfungsantritte anzurechnen.
 (2) Mündliche Prüfungen sind öffentlich. Die Prüferin bzw. der Prüfer oder die bzw. der Vorsitzende einer Prüfungskommission ist berechtigt, den Zutritt erforderlichenfalls auf eine den räumlichen Verhältnissen entsprechende Anzahl von Personen zu beschränken. Bei kommissionellen mündlichen Prüfungen hat jedes Mitglied der Prüfungskommission während der gesamten Prüfungszeit anwesend zu sein. Das Ergebnis einer mündlichen Prüfung ist unmittelbar nach der Prüfung bekannt zu geben. Wurde die Prüfung negativ beurteilt, sind auch die Gründe dafür zu erläutern.
 (3) Wenn die Beurteilungsunterlagen (insbesondere Gutachten, Korrekturen schriftlicher Prüfungen und Prüfungsarbeiten) den Studierenden nicht ausgehändigt werden, ist sicherzustellen, dass diese mindestens sechs Jahre ab der Bekanntgabe der Beurteilung aufbewahrt werden. Beurteilungsunterlagen und Prüfungsprotokolle über abschließende Prüfungen sind mindestens 30 Jahre aufzubewahren.
 (4) Die bzw. der Vorsitzende einer Prüfungskommission hat für den geordneten Ablauf der Prüfung zu sorgen und das Prüfungsprotokoll zu führen. In das Protokoll sind der Prüfungsgegenstand, der Ort und die Zeit der Prüfung, die Namen der Prüferinnen bzw. Prüfer oder Mitglieder der Prüfungskommission, die Namen der Studierenden bzw. des Studierenden, die gestellten Fragen, die erteilten Beurteilungen, die Gründe für eine negative Beurteilung sowie allfällige besondere Vorkommnisse aufzunehmen. Die Gründe für die negative Beurteilung sind auf Antrag schriftlich mitzuteilen. Das Prüfungsprotokoll ist mindestens sechs Jahre ab der Bekanntgabe der Beurteilung aufzubewahren.
@@ -867,7 +861,7 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 § 70. Die Teilnahme an (Hochschul)Lehrgängen der Fort- und Weiterbildung, die im öffentlich-rechtlichen Bildungsauftrag der Pädagogischen Hochschule gemäß § 8 durchgeführt werden, ist für die Teilnehmer und Teilnehmerinnen frei von Beiträgen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40119344","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 71","id":"NOR40150428","since":"2014-01-01","amended_by":"BGBl. I Nr. 78/2013"} -->
 
 **Erlass und Rückerstattung von Studienbeiträgen**
 § 71. (1) Der Studienbeitrag ist insbesondere zu erlassen
@@ -882,7 +876,7 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 (3) Studierende, denen gemäß Abs. 1 Z 1 der Studienbeitrag erlassen wurde und die in diesem Semester keine Studien oder Praxiszeiten im Sinne dieser Bestimmungen im Ausland absolviert haben, haben den Studienbeitrag nachträglich zu entrichten.
 (4) Sofern Studierende den Erlass des Studienbeitrages durch unvollständige oder unwahre Angaben maßgebender Tatsachen schuldhaft veranlasst oder erschlichen haben, haben sie unbeschadet strafrechtlicher Verantwortlichkeit den doppelten Studienbeitrag zu entrichten. Dies hat das Rektorat zu verfügen.
 (5) Studierende, die beurlaubt sind, haben keinen Studienbeitrag zu entrichten.
-(6) Gegen Entscheidungen des Rektorats ist die Berufung an die Studienkommission zulässig.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 78/2013)
 (7) Das zuständige Regierungsmitglied ist berechtigt, entsprechend den Schwerpunktsetzungen Österreichs bei den Maßnahmen zur Unterstützung und Förderung der wirtschaftlichen und sozialen Entwicklung der Entwicklungsländer sowie der Unterstützung der Reformländer Zentral- und Osteuropas durch Verordnung Staaten festzulegen, deren Angehörigen der Studienbeitrag rückerstattet werden kann.
 (8) Die Rückerstattung erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Anträgen der Studierenden. Die Rückerstattung hat binnen vier Wochen ab Antragstellung auf Erstattung zu erfolgen. Auf die Erstattung besteht kein Rechtsanspruch.
 
