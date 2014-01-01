@@ -408,7 +408,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 § 42. Die Geldstrafen sowie der Erlös für die in Verfall erklärten Gegenstände fließen jenen Gemeinden zu, in deren Gebiet die strafbare Handlung begangen oder der in Verfall erklärte Gegenstand betreten wurde, und sind für Zwecke der öffentlichen Sanitätspflege zu verwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40098522","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
+<!-- {"label":"§ 43","id":"NOR40150209","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **V. HAUPTSTÜCK.**
 **Allgemeine Bestimmungen.**
@@ -417,9 +417,8 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (2) Demnach obliegen in erster Linie die Einleitung und Durchführung der im § 5 Abs. 1 bezeichneten Erhebungen und der in den §§ 7 bis 14 und 18 bezeichneten Vorkehrungen zur Verhütung ansteckender Krankheiten und ihrer Weiterverbreitung sowie auch die örtliche Mitwirkung bei allen anderen im Sinne dieses Gesetzes zu treffenden Vorkehrungen den Gemeinden im übertragenen Wirkungskreise.
 (3) Beim Auftreten von Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, Flecktyphus, Blattern, Asiatischer Cholera, Pest, Ägyptischer Augenentzündung, Wutkrankheit, Bißverletzungen durch wutkranke oder wutverdächtige Tiere sowie in sonstigen Fällen dringender Gefahr sind die im § 5 Abs. 1 bezeichneten Erhebungen und die in den §§ 7 bis 14 bezeichneten Vorkehrungen auch sofort an Ort und Stelle von den zuständigen, im öffentlichen Sanitätsdienste stehenden Ärzten zu treffen.
 (4) Die Einleitung, Durchführung und Sicherstellung sämtlicher in diesem Gesetze vorgeschriebener Erhebungen und Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten beziehungsweise die Überwachung und Förderung der in erster Linie von den Gemeinden oder im Sinne des Abs. 3 von den zuständigen Sanitätsorganen getroffenen Vorkehrungen sind Aufgabe der Bezirksverwaltungsbehörde.
-(5) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
-(6) Dem Landeshauptmann obliegt im Rahmen seines örtlichen Wirkungsbereichs die Koordinierung und Kontrolle der Maßnahmen der Bezirksverwaltungsbehörden gemäß Abs. 4. Besteht der Verdacht oder die Kenntnis über einen bundesländerübergreifenden Ausbruch einer Erkrankung gemäß § 1 Abs. 1 und 2, so haben die Landeshauptmänner der betroffenen Bundesländer zusammenzuarbeiten und ihre Tätigkeiten zu koordinieren.
-(7) Das Bundesministerium für Gesundheit, Familie und Jugend ist im Fall von Krankheitsausbrüchen vom Landeshauptmann unverzüglich zu verständigen.
+(5) Dem Landeshauptmann obliegt im Rahmen seines örtlichen Wirkungsbereichs die Koordinierung und Kontrolle der Maßnahmen der Bezirksverwaltungsbehörden gemäß Abs. 4. Besteht der Verdacht oder die Kenntnis über einen bundesländerübergreifenden Ausbruch einer Erkrankung gemäß § 1 Abs. 1 und 2, so haben die Landeshauptmänner der betroffenen Bundesländer zusammenzuarbeiten und ihre Tätigkeiten zu koordinieren.
+(6) Das Bundesministerium für Gesundheit, Familie und Jugend ist im Fall von Krankheitsausbrüchen vom Landeshauptmann unverzüglich zu verständigen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12130029","since":"1947-08-22"} -->
