@@ -132,7 +132,7 @@ language_status: "official"
 - 2. für Registrierung eines Gebrauchsmusters 50 Euro.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40125532","since":"2011-04-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40152775","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **Gebühren für die internationale Recherche und die internationale vorläufige Prüfung**
 § 13. (1) Die Gebühr für die Durchführung der Internationalen Recherche und aller anderen Aufgaben, die Internationalen Recherchenbehörden durch den PCT und seine Ausführungsordnung übertragen werden („Recherchengebühr“), beträgt 1785 Euro.
@@ -142,7 +142,7 @@ language_status: "official"
 (5) Die Gebühr für die Durchführung der internationalen vorläufigen Prüfung und aller anderen Aufgaben, die mit der internationalen vorläufigen Prüfung beauftragten Behörden durch den PCT und seine Ausführungsordnung übertragen werden („Gebühr für die vorläufige Prüfung“), beträgt 1675 Euro. Die Gebühr wird gleichzeitig mit der zugunsten des Internationalen Büros der Weltorganisation für geistiges Eigentum zu zahlenden Bearbeitungsgebühr fällig.
 (6) Die Gebühr für die vorläufige Prüfung ermäßigt sich um 75 %, wenn die internationale Anmeldung von einem Anmelder eingereicht wurde, der eine natürliche Person und Staatsangehöriger eines Entwicklungslandes ist, sofern er dort seinen Wohnsitz hat. Bei mehreren Anmeldern müssen alle Anmelder diese Voraussetzung erfüllen.
 (7) Stellt das Patentamt fest, dass die internationale Anmeldung nicht einheitlich ist und fordert es den Anmelder zur Einschränkung der Ansprüche oder zur Zahlung zusätzlicher Gebühren auf, so sind die Höhe der zusätzlichen Gebühren und die Gründe hiefür anzugeben. Schränkt der Anmelder seine Ansprüche auf eine einheitliche Erfindung oder Gruppe von Erfindungen ein, so ist für jede weitere Erfindung oder Gruppe von Erfindungen, die so zusammenhängen, dass sie eine einzige allgemeine erfinderische Idee verwirklichen, eine zusätzliche Gebühr zu zahlen.
-(8) Über den Widerspruch eines Anmelders gegen eine vom Patentamt nach Art. 17 Abs. 3 lit. a PCT oder nach Art. 34 Abs. 3 lit. a PCT festgesetzte zusätzliche Gebühr entscheidet die Beschwerdeabteilung des Patentamtes. Die Entscheidung der Beschwerdeabteilung kann durch ein Rechtsmittel nicht angefochten werden. Die Gebühr für die Prüfung des Widerspruchs beträgt 220 Euro.
+(8) Über den Widerspruch eines Anmelders gegen eine vom Patentamt nach Art. 17 Abs. 3 lit. a PCT oder nach Art. 34 Abs. 3 lit. a PCT festgesetzte zusätzliche Gebühr entscheidet die Technische Abteilung durch drei Mitglieder, unter denen sich zwei fachtechnische Mitglieder befinden müssen. Dem Senat hat der Vorstand der Abteilung anzugehören, der den Vorsitz führt. Die Entscheidung des Senates kann durch ein Rechtsmittel nicht angefochten werden. Die Gebühr für die Prüfung des Widerspruchs beträgt 220 Euro.
 (9) Die Gebühr für eine ergänzende Recherche, die das Patentamt als Internationale Recherchenbehörde erstellt, ist durch Verordnung des Präsidenten des Patentamtes festzulegen. Hierbei ist insbesondere auf Art und Umfang der Recherche Bedacht zu nehmen; die Gebühr darf einen Höchstbetrag gemäß Abs. 1 nicht übersteigen.
 
 ## § 14
@@ -314,34 +314,27 @@ der zu zahlenden Anmeldegebühr;
 (4) Alle gezahlten, noch nicht fällig gewordenen Jahresgebühren für Patente, Gebrauchsmuster und Schutzzertifikate, Pauschalgebühren für Gebrauchsmuster und Erneuerungsgebühren für Muster und Marken sind zurückzuzahlen, wenn das Schutzrecht vor Fälligkeit in Wegfall kommt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40128452","since":"2011-05-21","amended_by":"BGBl. I Nr. 36/2011"} -->
+<!-- {"label":"§ 28","id":"NOR40152776","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **Verfahrensgebühren**
 § 28. (1) Die Gebühren betragen für:
-- 1. die Beschwerde an die Rechtsmittelabteilung im Verfahren
-- ohne Gegenpartei 220 Euro,
-- mit Gegenpartei 370 Euro,
-- 2. den Antrag auf Anberaumung einer mündlichen Verhandlung vor der
-- Rechtsmittelabteilung, der Rechtsabteilung oder der Technischen
-- Abteilung 210 Euro,
-- 3. jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag 450 Euro,
-- 4. die Berufung und die Beschwerde an den Obersten Patent- und
-- Markensenat 600 Euro,
-- 5. die Kostenberufung an den Obersten Patent- und Markensenat 300 Euro,
-- 6. den Antrag auf Änderung des Namens oder der Firma des
+- 1. den Antrag auf Anberaumung einer mündlichen Verhandlung vor der
+- der Rechtsabteilung oder der Technischen Abteilung 210 Euro,
+- 2. jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag 450 Euro,
+- 3. den Antrag auf Änderung des Namens oder der Firma des
 - Anmelders oder Rechtsinhabers 40 Euro,
-- 7. den Antrag auf Änderung des Anmelders oder Rechtsinhabers, auf
+- 4. den Antrag auf Änderung des Anmelders oder Rechtsinhabers, auf
 - Eintragung oder Löschung einer Lizenz oder Lizenzübertragung,
 - eines Pfandrechtes oder eines sonstigen, insbesondere dinglichen
 - Rechtes 85 Euro,
-- 8. den Antrag auf Änderung des Anmelders oder Rechtsinhabers einer
+- 5. den Antrag auf Änderung des Anmelders oder Rechtsinhabers einer
 - Verbandsmarke 340 Euro,
-- 9. den Antrag auf Eintragung einer Streitanmerkung 40 Euro,
-- 10. den Antrag auf Weiterbehandlung 150 Euro,
-- 11. den Antrag auf Wiedereinsetzung in den vorigen Stand 220 Euro.
-(2) Die in Abs. 1 festgesetzten Gebühren sind für jede Anmeldung und für jedes Schutzrecht zu zahlen, das Gegenstand der Beschwerde, der Berufung oder des Antrages ist.
-(3) Die Beschwerdegebühr gemäß Abs. 1 Z 1 und Z 4 und die Gebühr für den Antrag auf Anberaumung einer mündlichen Verhandlung vor der Beschwerdeabteilung gemäß Abs. 1 Z 2 sind zurückzuerstatten, wenn die Beschwerde im wesentlichen Erfolg hat und das Verfahren ohne Gegenpartei durchgeführt worden ist.
-(4) Wird einem Antrag auf Wiedereinsetzung in den vorigen Stand wegen Versäumung der Zahlung einer Jahresgebühr stattgegeben, so sind inzwischen fällig gewordene Jahresgebühren innerhalb von einem Monat ab Zustellung des Beschlusses ohne Zuschlag zu zahlen.
+- 6. den Antrag auf Eintragung einer Streitanmerkung 40 Euro,
+- 7. den Antrag auf Weiterbehandlung 150 Euro,
+- 8. den Antrag auf Wiedereinsetzung in den vorigen Stand 220 Euro.
+(2) Die in Abs. 1 festgesetzten Gebühren sind für jede Anmeldung und für jedes Schutzrecht zu zahlen, das Gegenstand des Antrages ist.
+(3) Wird einem Antrag auf Wiedereinsetzung in den vorigen Stand wegen Versäumung der Zahlung einer Jahresgebühr stattgegeben, so sind inzwischen fällig gewordene Jahresgebühren innerhalb von einem Monat ab Zustellung des Beschlusses ohne Zuschlag zu zahlen.
+(4) Nach rechtskräftiger Entscheidung über eine Wiederaufnahme des Verfahrens sind inzwischen fällig gewordene Jahres- oder Erneuerungsgebühren innerhalb von einem Monat ab Zustellung einer entsprechenden Mitteilung des Patentamtes ohne Zuschlag zu zahlen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40059736","since":"2005-07-01"} -->
@@ -413,6 +406,11 @@ der zu zahlenden Anmeldegebühr;
 (2) Für Jahres- und Erneuerungsgebühren für Schutzzertifikate, Marken und Muster, deren Fälligkeitstag vor dem Inkrafttreten des Budgetbegleitgesetzes 2011 liegt, sind § 18 Abs. 1, § 21 Abs. 1 und § 24 Abs. 1 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 (3) Für Jahres- und Erneuerungsgebühren für Schutzzertifikate, Marken und Muster, deren Fälligkeitstag nach dem Inkrafttreten des Budgetbegleitgesetzes 2011 liegt und deren Zahlung vor Inkrafttreten dieses Bundesgesetzes rechtswirksam bewirkt wurde, sind § 18 Abs. 1, § 21 Abs. 1 und § 24 Abs. 1 bis 1b in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 (4) Für Anträge, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 36/2011 eingereicht werden, ist § 28 Abs. 1 Z 2 bis 11 in der vor dem 1. Jänner 2011 geltenden Fassung weiter anzuwenden.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40152778","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+§ 37. Für Anträge, Beschwerden und Berufungen, die vor dem Inkrafttreten der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013 eingereicht werden, ist § 28 Abs. 1 und 2 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40059745","since":"2005-07-01"} -->
