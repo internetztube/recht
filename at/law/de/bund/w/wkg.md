@@ -252,7 +252,7 @@ sowie in jeder Sparte
 (2) Das Präsidium hat in Angelegenheiten von besonderer Bedeutung zu entscheiden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40025858","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40152441","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Erweitertes Präsidium**
 § 24. (1) Das Erweiterte Präsidium der Landeskammer besteht aus den
@@ -402,7 +402,7 @@ sowie in jeder Sparte
 (2) Das Präsidium hat in Angelegenheiten von besonderer Bedeutung zu entscheiden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40078079","since":"2010-01-01","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 36","id":"NOR40152443","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Erweitertes Präsidium**
 § 36. (1) Das Erweiterte Präsidium der Bundeskammer besteht aus den
@@ -511,7 +511,7 @@ sowie in jeder Sparte
 (5) Die Mitgliedschaft zu einer Fachgruppe wird durch die Fachorganisationsordnung bestimmt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40025903","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 44","id":"NOR40152445","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Fachgruppenzuordnung und Entscheidung in strittigen Fällen**
 § 44. (1) Die Zuordnung eines Unternehmens gemäß § 2 zu einer oder mehreren Fachgruppe(n) erfolgt durch die Landeskammer durch die Eintragung in das Mitgliederverzeichnis.
@@ -605,7 +605,7 @@ Hiezu gehören insbesondere:
 § 51. Die Funktionsdauer der Organe der nach diesem Bundesgesetz gebildeten Organisationen beträgt fünf Jahre. Sie endet beim Einzelorgan mit der Neuwahl, bei den Kollegialorganen mit dem Zusammentritt des neugewählten Organs.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40152446","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
+<!-- {"label":"§ 52","id":"NOR40152462","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Suspendierung**
 § 52. (1) Ein Funktionär ist von der zuständigen Hauptwahlkommission bis zum rechtskräftigen Abschluss des Strafverfahrens zu suspendieren, wenn
@@ -617,7 +617,7 @@ Hiezu gehören insbesondere:
 (3) (Anm.: Tritt mit 1.1.2014 in Kraft.)
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12090074","since":"1999-01-01"} -->
+<!-- {"label":"§ 53","id":"NOR40152447","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Abberufung**
 § 53. (1) Funktionäre sind abzuberufen, wenn
@@ -1179,7 +1179,7 @@ Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3.
 (8) Die Hauptwahlkommission hat von jeder Wählergruppe so viele Bewerber, wie ihr Mandate zukommen, für gewählt zu erklären und die Namen der gewählten Mitglieder zu verlautbaren.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40025954","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 98","id":"NOR40152453","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Einspruch gegen die Ermittlung und das Wahlergebnis**
 § 98. (1) Der Zustellungsbevollmächtigte einer betroffenen Wählergruppe kann nach Verlautbarung des endgültigen Wahlergebnisses gegen dessen Ermittlung schriftlich Einspruch bei der Hauptwahlkommission erheben. Der Einspruch muss für jede Fachgruppe oder Fachvertretung gesondert eingebracht werden und muss binnen einer Woche bei der Hauptwahlkommission eingelangt sein. Der Einspruch hat eine Begründung zu enthalten. Der Einspruch hat keine aufschiebende Wirkung.
@@ -1442,13 +1442,15 @@ Die Mitteilung gemäß lit. a) oder lit. b) muss bis spätestens drei Tage nach 
 (4) § 98 gilt sinngemäß.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40025996","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 119","id":"NOR40135145","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2012"} -->
 
 **Verlautbarung von Wahlangelegenheiten**
-§ 119. (1) Sofern in diesem Bundesgesetz die Verlautbarung (Kundmachung) von Ergebnissen der Wahlen (Besetzungen), Wählerlisten und von Wahl- und Besetzungsvorschlägen angeordnet wird, hat diese in geeigneter Weise, zumindest jedoch durch Anschlag bei der Geschäftsstelle der betreffenden Hauptwahlkommission, zu erfolgen.
-(2) Die Verlautbarungen (Kundmachungen) der Hauptwahlkommission der Bundeskammer gemäß Abs. 1 haben sowohl bei ihrer Geschäftsstelle als auch bei den Geschäftsstellen der Hauptwahlkommissionen der Landeskammern zu erfolgen.
-(3) Delegierungsbeschlüsse gemäß § 81 Abs. 6 sind durch Anschlag bei der Geschäftsstelle der jeweiligen Hauptwahlkommission zu verlautbaren.
-(4) Die Wahlkundmachung gemäß § 84 ist zumindest durch Anschlag bei der Geschäftsstelle der betreffenden Hauptwahlkommission sowie durch Anschlag in jeder Spartengeschäftsstelle zu verlautbaren.
+§ 119. (1) Sofern in diesem Bundesgesetz die Verlautbarung (Kundmachung) der Wahl, von Ergebnissen der Wahlen (Besetzungen), von Wählerlisten sowie von Wahl- und Besetzungsvorschlägen angeordnet wird, hat diese nach Maßgabe der folgenden Bestimmungen zu erfolgen.
+(2) Delegierungsbeschlüsse gemäß § 81 Abs. 6 sind durch Anschlag bei der Geschäftsstelle der jeweiligen Hauptwahlkommission zu verlautbaren.
+(3) Sämtliche im Zusammenhang mit der Wahl von Berufsgruppenausschüssen vorzunehmenden Verlautbarungen wie insbesondere die der Namen der Mitglieder, Vorsitzenden und deren Stellvertreter von Berufsgruppenausschüssen erfolgen durch Anschlag bei der Geschäftsstelle der jeweiligen Fachorganisation.
+(4) Alle anderen in diesem Gesetz vorgesehenen Verlautbarungen in Wahlangelegenheiten wie insbesondere die der Wahlkundmachung, der Wahlvorschläge, der Urwahlergebnisse sowie der Namen der Mitglieder von Kollegialorganen und der in Einzelorganfunktionen gewählten Personen unter Einschluss der Ergebnisse von Nachwahlen und Nachbesetzungen gemäß § 115 erfolgen im Internet. Der Ablauf des Tages der Freischaltung im Internet löst den Lauf der Frist gemäß § 98 Abs. 1 aus.
+(5) In der Wahlordnung sind nähere Bestimmungen über die Verlautbarung im Internet zu treffen.
+(6) Der allfällige Abdruck wahlrelevanter Verlautbarungen in der Zeitung einer Landeskammer hat keinen Einfluss auf den Lauf der jeweiligen Fristen.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40025997","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -1468,7 +1470,7 @@ Die Mitteilung gemäß lit. a) oder lit. b) muss bis spätestens drei Tage nach 
 (2) Die finanzielle Inanspruchnahme der Mitglieder durch Umlagen darf nur in jener Höhe erfolgen, die zur Deckung der den Organisationen der gewerblichen Wirtschaft erwachsenden Aufwendungen und zur Bildung angemessener Rücklagen erforderlich ist. Dabei sind sonstige Erträge und Einnahmen sowie die Einnahmen der Organisationen der gewerblichen Wirtschaft als Träger von Privatrechten einschließlich der Leistungsentgelte zu berücksichtigen.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40152455","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
+<!-- {"label":"§ 122","id":"NOR40152463","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Kammerumlagen**
 § 122. (1) Zur Bedeckung der in den genehmigten Jahresvoranschlägen vorgesehenen und durch sonstige Erträge nicht gedeckten Aufwendungen der Landeskammern und der Bundeskammer kann von den Kammermitgliedern eine Umlage nach dem Grundsatz der Verhältnismäßigkeit der Inanspruchnahme eingehoben werden; die Verhältnismäßigkeit ist auch an dem Verhältnis zwischen den Umlagebeträgen und der Differenz zwischen Einkaufs- und Verkaufspreisen zu messen. Ist an einer Gesellschaft bürgerlichen Rechts ein Kammermitglied, dem für die im Rahmen der Gesellschaft ausgeübten Tätigkeiten keine Unternehmereigenschaft im Sinne der Umsatzsteuer zukommt, gemeinsam mit einer oder mehreren physischen oder juristischen Personen beteiligt, so gelten die Bemessungsgrundlagen der Gesellschaft bürgerlichen Rechts als Bemessungsgrundlage für die Umlage; diesfalls kann die Erhebung der Umlage bei der Gesellschaft bürgerlichen Rechts erfolgen. Die Umlage ist in einem Tausendsatz zu berechnen von jenen Beträgen, die
@@ -1532,7 +1534,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 - 6. Gebühren für Sonderleistungen des Fachverbandes für das Güterbeförderungsgewerbe auf Grund des Güterbeförderungsgesetzes, BGBl. Nr. 63/1952, in der jeweils geltenden Fassung und Sonderleistungen für den Fernverkehr (§ 3 Abs. 5 Güterbeförderungsgesetz) im Bereich der Informations- und Öffentlichkeitsarbeit, sowie der Fahrer- und Unternehmensbetreuung im Ausland.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40078109","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
+<!-- {"label":"§ 126","id":"NOR40152457","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Vorschreibung und Einhebung der Kammerumlagen**
 § 126. (1) Die Höhe der Kammerumlagen ist unverzüglich nach ihrer Festsetzung vom Generalsekretariat der Bundeskammer dem Bundesministerium für Finanzen bekanntzugeben. Die Höhe der Vergütung für die Einhebung dieser Umlagen ist von der Bundeskammer mit dem Bundesministerium für Finanzen zu vereinbaren; sie darf vier Prozent der eingehobenen Beträge nicht übersteigen. Die eingegangenen Kammerumlagen sind bei der Umlage gemäß § 122 Abs. 1 der Bundeskammer und bei den Umlagen gemäß § 122 Abs. 7 und 8 den zuschlagsberechtigten Kammern zu überweisen.
@@ -1557,7 +1559,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (10) Die zur Entrichtung der in Abs. 1 angeführten Umlagen Verpflichteten haben auf Verlangen alle für die Errechnung der Umlage erforderlichen Angaben zu machen. Wenn dieser Verpflichtung nicht zeitgerecht und vollständig entsprochen wird, muss die Vorschreibung auf Grund einer Schätzung erfolgen. Diese ist unter Berücksichtigung der bedeutsamen Umstände vorzunehmen.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40026003","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 128","id":"NOR40152458","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Feststellung der Umlagenpflicht bei Grundumlagen und bei Gebühren für Sonderleistungen**
 § 128. (1) Der Präsident der Landeskammer hat über Art und Ausmaß der Grundumlagepflicht einen Bescheid zu erlassen, wenn dies vom Zahlungspflichtigen spätestens einen Monat nach Vorschreibung verlangt wird.
@@ -1630,7 +1632,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (2) Die Aufsicht umfasst die Sorge für die gesetzmäßige Führung der Geschäfte und Aufrechterhaltung des ordnungsmäßigen Ganges der Verwaltung. Die Aufsichtsbehörde ist bei Handhabung ihres Aufsichtsrechtes insbesondere berechtigt, erforderliche Auskünfte von den betroffenen Organisationen der gewerblichen Wirtschaft einzuholen und rechtswidrige Beschlüsse aufzuheben. Die betroffenen Organisationen haben ihre Auskünfte umgehend im Wege der Bundeskammer an die Aufsichtsbehörde zu übermitteln. Bei diesen Auskünften gilt die Verschwiegenheitspflicht gemäß § 69 nicht.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR12090160","since":"1999-01-01"} -->
+<!-- {"label":"§ 137","id":"NOR40152459","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Aufsichtsbehördliche Fachgruppenzuordnung**
 § 137. (1) Erhebt eine in Betracht kommende kollektivvertragsfähige Körperschaft der Arbeitnehmer eine Aufsichtsbeschwerde in einer Arbeitnehmerinteressen berührenden Angelegenheit der Fachgruppenzugehörigkeit eines Kammermitgliedes, ist ein paritätischer Ausschuß gemäß § 140 einzurichten. Dieser Ausschuß besteht aus vier Mitgliedern, wobei je zwei von der antragstellenden kollektivvertragsfähigen Körperschaft der Arbeitnehmer und von der zuständigen Landeskammer nominiert werden. Den Vorsitz führt in abwechselnder Reihenfolge ein Vertreter der beiden Körperschaften.
@@ -1638,7 +1640,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (3) Kommt der Ausschuß gemäß Abs. 2 nicht innerhalb von weiteren drei Monaten zu einer einvernehmlichen Regelung oder wird die einvernehmliche Lösung nicht vollzogen, hat die Aufsichtsbehörde unverzüglich zu entscheiden.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40026010","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 138","id":"NOR40152460","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **Parteistellung**
 § 138. (1) Im aufsichtsbehördlichen Verfahren haben die nach diesem Bundesgesetz errichteten Organisationen der gewerblichen Wirtschaft einschließlich der Sparten und Fachvertretungen sowie die betroffenen Organe und Organwalter und das betroffene Mitglied Parteistellung sowie das Recht, gegen aufsichtsbehördliche Bescheide vor dem Verwaltungsgerichtshof und dem Verfassungsgerichtshof Beschwerde zu führen.
@@ -1704,7 +1706,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 § 146. Der Schriftwechsel der Organisationen der gewerblichen Wirtschaft mit Organen der Gebietskörperschaften, den öffentlichen Behörden und Ämtern, im Zusammenhang mit der Durchführung von Wahlen nach den Bestimmungen des 3. Hauptstückes stehende Schriften, insbesondere Vollmachten und Stimmrechtsübertragungen gemäß § 62 Abs. 2, sind von den Verwaltungsabgaben und Rechtsgebühren befreit. Im gerichtlichen Verfahren gelten jedoch die Vorschriften des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12090170","since":"1999-01-01"} -->
+<!-- {"label":"§ 147","id":"NOR40152464","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2013"} -->
 
 **2. Abschnitt**
 **Übergangsbestimmungen**
