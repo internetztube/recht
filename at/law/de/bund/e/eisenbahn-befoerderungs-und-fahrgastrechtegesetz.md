@@ -39,7 +39,7 @@ language_status: "official"
 § 3. Die Bestimmungen dieses Hauptstückes sind auf Beförderungen von Fahrgästen mit Jahreskarten oder anderen Zeitfahrkarten auf Hauptbahnen und vernetzten Nebenbahnen anzuwenden. Beförderungen im Stadtverkehr sind ausgenommen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40148434","since":"2013-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40148465","since":"2014-01-01"} -->
 
 **Fahrpreisentschädigungen Jahreskarten**
 § 4. (1) Fahrgäste, die über eine Jahreskarte verfügen, und denen während deren Geltungsdauer wiederholt Zugverspätungen oder Zugausfälle widerfahren, haben Anspruch auf eine Entschädigung. Für eine Jahreskarte kann nur einmal eine Entschädigung beansprucht werden, wobei bei übertragbaren Jahreskarten die Angaben der Person maßgeblich sind, welche die Jahreskarte erwarb.
@@ -51,7 +51,7 @@ Nachstehende Modalitäten sind dabei einzuhalten:
 - 5. Die Höhe der bei Nichterreichen des Pünktlichkeitsgrades zu gewährenden Entschädigung ist vom Eisenbahnunternehmen ebenfalls im Vorhinein bekanntzugeben. Die Entschädigung ist anteilig für jeden Monat, in dem der Pünktlichkeitsgrad nicht erreicht wurde, festzusetzen. Die Beträge haben mindestens 10% des rechnerisch auf diesen Monat entfallenden Fahrpreises des konkret auf diese Strecke entfallenden Bahnanteiles einer Jahreskarte zu betragen und sind jedenfalls auf 50 Cent Beträge auf- oder abzurunden, wobei Beträge von 1 bis 25 Cent sowie von 51 bis 75 Cent abgerundet und alle anderen Beträge aufgerundet werden.
 (2) Die Jahreskarten verwaltenden Stellen, Verkehrsverbundorganisationsgesellschaften und Eisenbahnunternehmen haben dafür zu sorgen, dass die Fahrgäste mit Jahreskarten über ihre Rechte und Pflichten in geeigneter Art und Weise informiert werden. Die Jahreskarten verwaltenden Stellen und Verkehrsverbundorganisationsgesellschaften haben für die Ermittlung der Entschädigungsbeträge den Eisenbahnunternehmen unter Berücksichtigung der Bestimmungen des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999 in der jeweils geltenden Fassung, die für den Entschädigungsanspruch notwendigen Personen- und Fahrausweisdaten unentgeltlich, in einer einvernehmlich festzulegenden Form und innerhalb einer einvernehmlich festgelegten Frist zur Verfügung zu stellen.
 (3) Die Eisenbahnunternehmen haben auch für die Anwendung der Regelung über die Fahrpreisentschädigungen für Fahrgäste mit Jahreskarten, unter Beteiligung der Vertretungsorganisationen von Personen mit Behinderung und Personen mit eingeschränkter Mobilität für deren Beförderung, Dienstqualitätsnormen festzulegen und jährlich zusammen mit ihrem Geschäftsbericht zu veröffentlichen.
-(4) (Anm.: Tritt mit 1.1.2014 in Kraft.)
+(4) Die Eisenbahnunternehmen haben auf ihrer Internetseite unentgeltlich die durchschnittliche monatliche Verspätung ihrer Züge im Personenverkehr auf Hauptbahnen und vernetzten Nebenbahnen in der Form auszuweisen, dass es allen am Verfahren für die Fahrpreisentschädigung teilnehmenden Fahrgästen mit Jahreskarten grundsätzlich möglich ist, festzustellen, ob ein Anspruch auf Fahrpreisentschädigung besteht.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40148435","since":"2013-07-01"} -->
