@@ -30,14 +30,14 @@ language_status: "official"
 (4) § 5 Z 3 dieses Bundesgesetzes ist auf eingetragene Partnerinnen und Partner von Bewerberinnen oder Bewerbern nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40052813","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40159864","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe des Bundes, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
 (2) Zentralstellen im Sinne dieses Bundesgesetzes sind das Bundeskanzleramt, die übrigen Bundesministerien sowie jene Dienststellen, die keinem Bundesministerium nachgeordnet sind.
 (3) Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen und die Dienststellen, die keinem Bundesministerium nachgeordnet sind.
 (4) Vertreterin oder Vertreter des Dienstgebers im Sinne dieses Bundesgesetzes ist jede Bundesministerin, jeder Bundesminister, jede Dienststellenleiterin, jeder Dienststellenleiter, jede und jeder Vorgesetzte sowie jede und jeder Bedienstete, soweit die betreffende Person auf Seiten des Dienstgebers maßgebenden Einfluss auf Personalangelegenheiten oder Regelungen gegenüber den Bediensteten hat.
-(5) Dienstnehmerin oder Dienstnehmer im Sinne dieses Bundesgesetzes sind Bedienstete, Personen mit einem freien Dienstvertrag zum Bund, Lehrlinge des Bundes, Teilnehmerinnen und Teilnehmer am Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948 sowie Frauen im Ausbildungsdienst.
+(5) Dienstnehmerin oder Dienstnehmer im Sinne dieses Bundesgesetzes sind Bedienstete, Personen mit einem freien Dienstvertrag zum Bund, Lehrlinge des Bundes, Teilnehmerinnen und Teilnehmer am Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948 Personen in einer Gerichtspraxis nach dem Rechtspraktikantengesetz, BGBl. Nr. 644/1987, sowie Frauen im Ausbildungsdienst.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40052814","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -408,7 +408,7 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 § 19b. Die Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung ist so zu bemessen, dass dadurch die Beeinträchtigung tatsächlich und wirksam ausgeglichen wird und die Entschädigung der erlittenen Beeinträchtigung angemessen ist sowie solche Diskriminierungen verhindert.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40146090","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40159865","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **2. Abschnitt**
 **Geltendmachung von Ansprüchen**
@@ -418,15 +418,16 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 (2) Ansprüche von vertraglichen Dienstnehmerinnen oder Dienstnehmern nach § 19 infolge sexueller Belästigung nach § 8 und infolge Belästigung nach den §§ 8a und 16 sind binnen drei Jahren gerichtlich geltend zu machen. Ansprüche von Beamtinnen oder Beamten nach § 19 infolge sexueller Belästigung nach § 8 und infolge Belästigung nach den §§ 8a und 16 sind binnen drei Jahren mit Antrag bei der für sie zuständigen Dienstbehörde geltend zu machen. Ansprüche von Beamtinnen oder Beamten gegenüber der Belästigerin oder dem Belästiger nach § 19 infolge sexueller Belästigung nach § 8 und infolge Belästigung nach den §§ 8a und 16 sind binnen drei Jahren gerichtlich geltend zu machen.
 (3) Ansprüche von Beamtinnen oder Beamten gegenüber dem Bund nach § 18a sind binnen sechs Monaten mit Antrag bei der Dienstbehörde geltend zu machen, die die Bewerbung oder Beförderung abgelehnt hat. Die Frist für die Geltendmachung des Anspruches nach § 18a beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte Kenntnis von der Ablehnung der Bewerbung oder Beförderung erlangt hat.
 (4) Der Antrag auf Erklärung der Rechtsunwirksamkeit der Kündigung und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c Abs. 1 oder § 20b ist binnen 14 Tagen bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Der Antrag auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c Abs. 3 ist binnen sechs Monaten bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Die Frist beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte von der Kündigung Kenntnis erlangt hat.
-(5) Das Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29, und die dazu ergangenen Verordnungen sind auf die Zuständigkeit der Dienstbehörden zur Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte anzuwenden.
-(6) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 4.
+(5) Die Zuständigkeit der Dienstbehörden in Verfahren über die Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte richtet sich nach dem Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29/1984, und den dazu ergangenen Verordnungen.
+(5a) In einem Verfahren wegen Verletzung des Gleichbehandlungsgebotes hat sich die Dienstbehörde oder das Gericht mit einem Gutachten der Bundes-Gleichbehandlungskommission im Einzelfall zu befassen und ein davon abweichendes Ergebnis zu begründen.
+(6) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 4 bis zur Entscheidung der Bundes-Gleichbehandlungskommission.
 (7) Ansprüche nach den §§ 17 bis 19, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können bei den ordentlichen Gerichten oder bei Behörden nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 7k bis 7m und 7o des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40115748","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 20a","id":"NOR40159866","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Beweislast**
-§ 20a. Insoweit sich eine betroffene Person vor Gericht auf einen Diskriminierungstatbestand im Sinne der §§ 4, 8, 8a, 13 Abs. 1 oder 16 beruft, hat sie diesen glaubhaft zu machen. Der oder dem Beklagten obliegt es bei Berufung auf § 4 oder § 13 Abs. 1 zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass ein anderes von der oder dem Beklagten glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne der §§ 4a Abs. 3, 13a Abs. 2 oder 13b vorliegt. Bei Berufung auf § 8, § 8a oder § 16 obliegt es der oder dem Beklagten zu beweisen, dass es bei Abwägung aller Umstände wahrscheinlicher ist, dass die von der oder dem Beklagten glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
+§ 20a. Insoweit sich eine betroffene Person vor Gericht auf einen Diskriminierungstatbestand im Sinne dieses Bundesgesetzes beruft, hat sie Tatsachen glaubhaft zu machen, die das Vorliegen einer unmittelbaren oder mittelbaren Diskriminierung vermuten lassen. Der oder dem Beklagten obliegt es zu beweisen, dass keine Verletzung des Gleichbehandlungsgrundsatzes vorgelegen hat.
 
 ## § 20b
 <!-- {"label":"§ 20b","id":"NOR40052849","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
