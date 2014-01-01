@@ -825,13 +825,12 @@ aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Abl
 (8) Ist wegen Fehlens von Aufzeichnungen über die geleisteten Arbeitsstunden die Feststellung der tatsächlich geleisteten Arbeitszeit unzumutbar, werden Verfallsfristen gehemmt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40114807","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40149440","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Behördenzuständigkeit und Verfahrensvorschriften**
 § 27. (1) Die nach den Bestimmungen dieses Bundesgesetzes den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
 (2) Bescheide nach den Bestimmungen dieses Bundesgesetzes sind zu widerrufen, wenn die entsprechenden Voraussetzungen weggefallen sind.
-(3) Über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
-(4) Meldungen nach §§ 7 Abs. 4, 11 Abs. 8, 17 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
+(3) Meldungen nach §§ 7 Abs. 4, 11 Abs. 8, 17 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40122505","since":"2010-11-30","amended_by":"BGBl. I Nr. 93/2010"} -->
@@ -992,7 +991,7 @@ S. 415/1944.
 (7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung der jeweiligen Verordnungsermächtigung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten der jeweiligen Verordnungsermächtigung in Kraft treten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40149441","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40149442","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.

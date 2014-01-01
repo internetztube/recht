@@ -133,7 +133,7 @@ language_status: "official"
 (6) Abs. 1 bis 5 gelten nicht bei einer Überlassung im Sinne des § 9.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40142983","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40149485","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Überlassung**
 § 9. (1) Eine Überlassung im Sinne dieses Bundesgesetzes liegt vor, wenn Arbeitnehmer Dritten zur Verfügung gestellt werden, um für sie und unter deren Kontrolle zu arbeiten. Überlasser ist, wer als Arbeitgeber Arbeitnehmer zur Arbeitsleistung an Dritte verpflichtet. Beschäftiger ist, wer diese Arbeitnehmer zur Arbeitsleistung einsetzt.
@@ -143,7 +143,7 @@ language_status: "official"
 - 2. sie über die für den zu besetzenden Arbeitsplatz oder die vorgesehene Tätigkeit erforderliche gesundheitliche Eignung nachweislich schriftlich zu informieren,
 - 3. den Überlassern die für den zu besetzenden Arbeitsplatz oder die vorgesehene Tätigkeit relevanten Sicherheits- und Gesundheitsschutzdokumente nachweislich zu übermitteln und sie von jeder Änderung in Kenntnis zu setzen.
 (4) Überlasser sind verpflichtet, die Arbeitnehmer vor einer Überlassung sowie vor jeder Änderung ihrer Verwendung über die Gefahren, denen sie auf dem zu besetzenden Arbeitsplatz ausgesetzt sein können, über die für den Arbeitsplatz oder die Tätigkeit erforderliche Eignung oder die erforderlichen Fachkenntnisse sowie über die Notwendigkeit von Eignungs- und Folgeuntersuchungen nachweislich schriftlich zu informieren.
-(5) Eine Überlassung zu Tätigkeiten, für die Eignungs- und Folgeuntersuchungen vorgeschrieben sind, darf nur erfolgen, wenn diese Untersuchungen durchgeführt wurden und keine bescheidmäßige Feststellung der gesundheitlichen Nichteignung erfolgt ist. Die Beschäftiger sind verpflichtet sich nachweislich davon zu überzeugen, daß die Untersuchungen durchgeführt wurden und keine bescheidmäßige Feststellung der Nichteignung erfolgt ist. Die Pflichten nach § 57 Abs. 1 sowie § 58 Abs. 4 bis 7 sind von den Überlassern zu erfüllen, die Beschäftiger haben ihnen die erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
+(5) Eine Überlassung zu Tätigkeiten, für die Eignungs- und Folgeuntersuchungen vorgeschrieben sind, darf nur erfolgen, wenn diese Untersuchungen durchgeführt wurden und keine Feststellung der gesundheitlichen Nichteignung gemäß § 54 erfolgt ist. Die Beschäftiger sind verpflichtet sich nachweislich davon zu überzeugen, daß die Untersuchungen durchgeführt wurden und keine Feststellung der gesundheitlichen Nichteignung gemäß § 54 erfolgt ist. Die Pflichten nach § 57 Abs. 1 sowie § 58 Abs. 4 bis 7 sind von den Überlassern zu erfüllen, die Beschäftiger haben ihnen die erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40144394","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
@@ -769,20 +769,20 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 - 7. Wenn die Beurteilung auf „geeignet“ lautet, ist diese Beurteilung dem Arbeitgeber sowie dem Arbeitnehmer schriftlich mitzuteilen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40026461","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 53","id":"NOR40149486","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Überprüfung der Beurteilung**
 § 53. (1) Die Ärzte der Arbeitsinspektion haben bei Eignungs- und Folgeuntersuchungen von amtswegen die übermittelten Befunde und Beurteilungen unter Berücksichtigung der Arbeitsbedingungen zu überprüfen.
 (2) Die Ärzte der Arbeitsinspektion sind verpflichtet, dem Arbeitnehmer auf Verlangen den Befund zu erläutern.
 (3) Über die gesundheitliche Eignung entscheidet das Arbeitsinspektorat mit Bescheid. Im Verfahren haben der Arbeitnehmer und der Arbeitgeber Parteistellung. Tatsachen, die der ärztlichen Verschwiegenheitspflicht unterliegen, sind vom Arbeitsinspektorat dem Arbeitgeber jedoch nur mit Zustimmung des Arbeitnehmers zur Kenntnis zu bringen.
-(4) Führt die Überprüfung durch das Arbeitsinspektorat zu einem von der Beurteilung des untersuchenden Arztes abweichenden Ergebnis, so ist diesem Arzt eine Abschrift des Bescheides zu übermitteln. Führt die Überprüfung einer auf „nicht geeignet” lautenden ärztlichen Beurteilung durch das Arbeitsinspektorat zu einem abweichenden Ergebnis, ist dieser Arzt außerdem vor Bescheiderlassung anzuhören.
+(4) Führt die Überprüfung durch das Arbeitsinspektorat zu einem von der Beurteilung des untersuchenden Arztes abweichenden Ergebnis, so ist diesem Arzt eine Abschrift des Bescheides zu übermitteln. Führt die Überprüfung einer auf „nicht geeignet“ lautenden ärztlichen Beurteilung durch das Arbeitsinspektorat zu einem abweichenden Ergebnis, ist dieser Arzt außerdem vor Bescheiderlassung anzuhören.
 (5) Ein Bescheid über die gesundheitliche Eignung kann entfallen, wenn
-- 1. die Beurteilung auf „geeignet” lautet,
+- 1. die Beurteilung auf „geeignet“ lautet,
 - 2. die Überprüfung ergibt, daß der Arbeitnehmer für die betreffende Tätigkeit geeignet ist und keine zusätzlichen Maßnahmen zur Verminderung der Gesundheitsgefährdung notwendig sind, und
 - 3. weder der Arbeitgeber noch der Arbeitnehmer einen Antrag auf Erlassung eines Bescheides stellen.
 (6) Wenn in der Beurteilung keine Verkürzung des Zeitabstandes bis zur Folgeuntersuchung vorgesehen ist, eine Verkürzung aber auf Grund der Überprüfung geboten erscheint, ist von amtswegen oder auf Antrag mit Bescheid der Zeitabstand zu verkürzen.
 (7) Ist in der Beurteilung eine Verkürzung des Zeitabstandes bis zur Folgeuntersuchung vorgesehen und ergibt die Überprüfung, daß eine solche Verkürzung nicht erforderlich ist, so hat das Arbeitsinspektorat dies dem Arbeitgeber, dem Arbeitnehmer sowie dem Arzt, der die Untersuchung durchgeführt hat, mitzuteilen.
-(8) Einer Berufung gegen Bescheide über die gesundheitliche Eignung und über die Verkürzung des Zeitabstandes bis zur Folgeuntersuchung kommt keine aufschiebende Wirkung zu.
+(8) Einer Beschwerde beim Verwaltungsgericht gegen Bescheide über die gesundheitliche Eignung und über die Verkürzung des Zeitabstandes bis zur Folgeuntersuchung kommt keine aufschiebende Wirkung zu.
 (9) Das Arbeitsinspektorat hat dem zuständigen Träger der Unfallversicherung auf Anfrage eine Ausfertigung des Befundes samt Beurteilung zu übermitteln, sofern die Übermittlung dieser personenbezogenen Daten wesentliche Voraussetzung für Zwecke der Forschung nach § 186 Abs. 1 Z 4 ASVG darstellt.
 
 ## § 54
@@ -839,12 +839,12 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (8) Abs. 1 und Abs. 3 bis 7 gelten auch für wiederkehrende Untersuchungen der Hörfähigkeit.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40026462","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 58","id":"NOR40149487","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Pflichten der Arbeitgeber**
 § 58. (1) Arbeitgeber müssen den untersuchenden Ärzten Zugang zu den Arbeitsplätzen der zu untersuchenden Arbeitnehmer sowie zu allen für die Durchführung oder Beurteilung notwendigen Informationen, wie zum Beispiel zu Meßergebnissen, gewähren.
 (2) Werden Eignungs- und Folgeuntersuchungen, wiederkehrende Untersuchungen der Hörfähigkeit sowie sonstige besondere Untersuchungen während der betrieblichen Arbeitszeit durchgeführt, müssen Arbeitgeber den Arbeitnehmern die erforderliche Freizeit unter Fortzahlung des Entgelts gewähren.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 159/2001)
 (4) Arbeitgeber müssen über jeden Arbeitnehmer, für den Eignungs- oder Folgeuntersuchungen erforderlich sind, Aufzeichnungen führen, die folgendes zu enthalten haben:
 - 1. Vor- und Zuname, Geburtsdatum und Anschrift,
 - 2. Art der Tätigkeit, die die Untersuchungspflicht begründet,
@@ -852,7 +852,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 - 4. Datum der Beendigung dieser Tätigkeit,
 - 5. Name und Anschrift des untersuchenden Arztes,
 - 6. Datum jeder Untersuchung.
-(5) Den Aufzeichnungen sind alle Beurteilungen der untersuchenden Ärzte über die gesundheitliche Eignung sowie allfällige Bescheide des Arbeitsinspektorates anzuschließen.
+(5) Den Aufzeichnungen sind alle Beurteilungen der untersuchenden Ärzte über die gesundheitliche Eignung sowie allfällige Bescheide des Arbeitsinspektorates und allfällige Erkenntnisse des Verwaltungsgerichts anzuschließen.
 (6) Die Unterlagen gemäß Abs. 4 und 5 sind aufzubewahren, bis der Arbeitnehmer aus dem Betrieb ausscheidet. Sodann sind sie dem zuständigen Träger der Unfallversicherung zu übermitteln. Dieser hat die Unterlagen mindestens 40 Jahre aufzubewahren.
 (7) Arbeitgeber müssen unbeschadet der §§ 12 und 13 jedem Arbeitnehmer zu den ihn persönlich betreffenden Aufzeichnungen und Unterlagen Zugang gewähren und auf Verlangen Kopien davon aushändigen.
 
@@ -1500,16 +1500,16 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 (7) Wird eine Ausnahmegenehmigung für mehrere künftige Baustellen oder auswärtige Arbeitsstellen eines Arbeitgebers beantragt, so ist für das Verfahren jene Behörde zuständig, die für die Arbeitsstätte zuständig ist, der diese Baustellen oder auswärtigen Arbeitsstellen organisatorisch zuzurechnen sind, im Zweifel die für den Unternehmenssitz zuständige Behörde. Wird eine Ausnahmegenehmigung in Bezug auf mehrere identische Arbeitsstätten eines Arbeitgebers oder für mehrere identische Arbeitsmittel, die in verschiedenen Arbeitsstätten eines Arbeitgebers verwendet werden sollen, beantragt, für deren Erteilung vollkommen identische Voraussetzungen vorliegen, so ist für das Verfahren die für den Unternehmenssitz des Arbeitgebers zuständige Behörde zuständig.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12116987","since":"1999-01-19","amended_by":"BGBl. I Nr. 38/1999"} -->
+<!-- {"label":"§ 96","id":"NOR40149488","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Zwangs- und Sicherungsmaßnahmen**
 § 96. (1) Die zuständige Behörde hat durch Bescheid die Beschäftigung von Arbeitnehmern zu untersagen oder sonstige geeignete Sicherungsmaßnahmen anzuordnen, wie die gänzliche oder teilweise Schließung einer Arbeitsstätte oder die Stillegung von Arbeitsmitteln, wenn dies zur Abwehr einer Gefahr für Leben oder Gesundheit von Arbeitnehmern erforderlich ist.
 (2) Liegen die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 nicht mehr vor, so hat die zuständige Behörde auf Antrag des Arbeitgebers die nach Abs. 1 getroffenen Maßnahmen aufzuheben.
-(3) Berufungen gegen Bescheide nach Abs. 1 kommt keine aufschiebende Wirkung zu.
-(4) Bescheide nach Abs. 1 treten mit Ablauf eines Jahres, vom Tag ihrer Erlassung an gerechnet, außer Wirksamkeit, wenn sie nicht kürzer befristet sind.
+(3) Beschwerden beim Verwaltungsgericht gegen Bescheide nach Abs. 1 kommt keine aufschiebende Wirkung zu.
+(4) Bescheide nach Abs. 1 treten mit Ablauf eines Jahres, vom Tag ihrer Erlassung an gerechnet, außer Wirksamkeit, wenn sie nicht kürzer befristet sind. Dies gilt auch für Erkenntnisse des Verwaltungsgerichts, die aufgrund von Beschwerden gegen Bescheide nach Abs. 1 ergangen sind.
 (5) Den gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer ist eine Ablichtung von Bescheiden gemäß Abs. 1 und 2 zu übermitteln.
 (6) Abs. 1 und 2 ist auf Arbeitsstätten, für die auf Grund gesetzlicher Vorschriften eine Betriebspflicht besteht, nicht anzuwenden.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 38/1999)
 
 ## § 96a
 <!-- {"label":"§ 96a","id":"NOR40137992","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -1540,22 +1540,18 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 (3) Arbeitgeber sind verpflichtet, dem zuständigen Arbeitsinspektorat Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten Arbeitnehmer verbunden sind, zu melden, sofern dies in einer Verordnung nach diesem Bundesgesetz festgelegt ist.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40145559","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 99","id":"NOR40149489","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Behördenzuständigkeit**
-§ 99. (1) (Anm,.: aufgehoben durch BGBl. I Nr.35 /2012)
-(2) Über Berufungen gegen die nach diesem Bundesgesetz erlassenen Bescheide des Arbeitsinspektorates entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
-(3) Soweit in diesem Bundesgesetz auf die „zuständige Behörde” verwiesen wird, ist darunter zu verstehen:
+§ 99. Soweit in diesem Bundesgesetz auf die „zuständige Behörde“ verwiesen wird, ist darunter zu verstehen:
 - 1. bei nach der Gewerbeordnung 1994 genehmigungspflichtigen Betriebsanlagen die nach der Gewerbeordnung 1994 in erster Instanz zuständige Genehmigungsbehörde, bei sonstigen der Gewerbeordnung 1994 unterliegenden Tätigkeiten die Bezirksverwaltungsbehörde,
 - 2. bei den in § 93 Abs. 1 Z 2 bis 9 angeführten Arbeitsstätten die nach den angeführten Bestimmungen in erster Instanz zuständige Genehmigungsbehörde,
 - 3. bei Krankenanstalten, deren Errichtung und Betrieb nach den in Ausführung des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
-- 3a. (Anm.: aufgehoben durch BGBl. I Nr. 118/2012)
+(Anm.: Z 3a aufgehoben durch BGBl. I Nr. 118/2012)
 - 4. bei Theater- oder Kinobetrieben sowie sonstigen Veranstaltungsstätten, deren Errichtung und Betrieb nach landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
-- 5. bei Anlagen zur Erzeugung elektrischer Energie, deren Errichtung nach den in Ausführung des Elektrizitätswirtschafts- und -organisationsgesetzes 2010 – ElWOG 2010, BGBl. I Nr. 110/2010, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
-- 6. (Am,.: aufgehoben durch BGBl. I Nr. 35/2012),
-- 7. für die unter das Mineralrohstoffgesetz fallenden Tätigkeiten die nach dem Mineralrohstoffgesetz dafür zuständige Behörde,
-- 8. in allen übrigen Fällen die Bezirksverwaltungsbehörde.
-(4) Der Instanzenzug richtet sich bei den in § 93 Abs. 1 angeführten Arbeitsstätten nach den jeweiligen für die Arbeitsstätte geltenden Genehmigungsvorschriften. In den in Abs. 3 Z 3 bis 5 genannten Fällen ist Berufungsbehörde der Bundesminister für Arbeit, Soziales und Konsumentenschutz, in den Fällen des Abs. 3 Z 8 der Landeshauptmann.
+- 5. bei Anlagen zur Erzeugung elektrischer Energie, deren Errichtung nach den in Ausführung des Elektrizitätswirtschafts- und organisationsgesetzes 2010 – ElWOG 2010, BGBl. I Nr. 110/2010, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
+- 6. für die unter das Mineralrohstoffgesetz fallenden Tätigkeiten die nach dem Mineralrohstoffgesetz dafür zuständige Behörde,
+- 7. in allen übrigen Fällen die Bezirksverwaltungsbehörde.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR12108997","since":"1995-01-01"} -->
@@ -1762,13 +1758,13 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 - 3. § 114 Abs. 4 betreffend Arbeitsvorgänge und Arbeitsplätze.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40144458","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 119","id":"NOR40149490","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Druckluft- und Taucherarbeiten**
-§ 119. (1) Die §§ 3 und 4, § 5 erster Satz sowie §§ 6 bis 15, §§ 17 bis 20, § 21 Abs. 1 bis 3, § 21 Abs. 5 und 6 jeweils mit Ausnahme des Verweises auf Abs. 4, § 22, § 23 Abs. 1 bis 5 und Abs. 7 bis 10, §§ 24 bis 30, § 31 Abs. 5 und Abs. 9, § 32 Abs. 1, 3, 4 und 5, §§ 33 bis 44 sowie §§ 46 bis 50a der Druckluft- und Taucherarbeitenverordnung, BGBl. Nr. 501/1973, gelten bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die solche Arbeiten regelt, nach Maßgabe der folgenden Bestimmungen als Bundesgesetz.
+§ 119. (1) Die §§ 3 und 4, § 5 erster Satz sowie §§ 6 bis 15, §§ 17 bis 20, § 21 Abs. 1 bis 3, § 21 Abs. 5 und 6 jeweils mit Ausnahme des Verweises auf Abs. 4, § 22, § 23 Abs. 1 bis 5 und Abs. 7 bis 10, §§ 24 bis 30, § 31 Abs. 1 bis 5 und Abs. 9, § 32 Abs. 1, 3, 4 und 5, §§ 33 bis 44 sowie §§ 46 bis 50a der Druckluft- und Taucherarbeitenverordnung, BGBl. Nr. 501/1973, gelten bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die solche Arbeiten regelt, nach Maßgabe der folgenden Bestimmungen als Bundesgesetz.
 (2) Die in Abs. 1 angeführten Bestimmungen der Verordnung gelten für die diesem Bundesgesetz unterliegende Beschäftigung von Arbeitnehmern mit Arbeiten in Druckluft im Zuge von Bauarbeiten aller Art sowie mit Taucherarbeiten.
 (3) Anhang 5 der Verordnung gilt nicht hinsichtlich des Nachweises über Taucherarbeiten (Ausbildung für Taucherarbeiten) sowie hinsichtlich der Ausbildung als Taucher/in und als Signalperson.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 118/2012)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 118/2012)
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR40144459","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
@@ -1829,11 +1825,11 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 (7) Das Arbeitnehmerschutzgesetz, BGBl. Nr. 234/1972, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 650/1989, tritt außer Kraft, soweit sich aus den §§ 112 und 115 bis 117 nicht anderes ergibt.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40026521","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 125","id":"NOR40149491","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Gemeinsame Bestimmungen zu den §§ 103 bis 124**
 § 125. (1) Bei Anwendung der Allgemeinen Arbeitnehmerschutzverordnung gelten die Begriffsbestimmungen des § 1 Z 1 bis 6 AAV.
-(2) Soweit in den gemäß §§ 103 bis 123 weitergeltenden Bestimmungen auf die „zuständige Behörde” verwiesen wird, sind darunter die in § 99 Abs. 3 dieses Bundesgesetzes angeführten Behörden zu verstehen. Soweit in diesen Bestimmungen Befugnisse der Arbeitsinspektion geregelt sind, gilt § 99 Abs. 1 und 2 dieses Bundesgesetzes.
+(2) Soweit in den gemäß §§ 103 bis 123 weitergeltenden Bestimmungen auf die „zuständige Behörde“ verwiesen wird, sind darunter die in § 99 dieses Bundesgesetzes angeführten Behörden zu verstehen.
 (3) Bescheide, durch die weitergehende Maßnahmen zum Schutz der Arbeitnehmer auf Grund des § 27 des Arbeitnehmerschutzgesetzes, auf Grund der gemäß § 24 des Arbeitnehmerschutzgesetzes erlassenen Verordnungen oder auf Grund der gemäß § 33 des Arbeitnehmerschutzgesetzes als Bundesgesetz weitergeltenden Verordnungen vorgeschrieben wurden, bleiben unberührt, soweit in § 103 Abs. 4 und 5, § 112 Abs. 4 und § 124 Abs. 2 nicht anderes bestimmt wird. Für die Abänderung oder Aufhebung solcher Bescheide gilt § 94 Abs. 7 dieses Bundesgesetzes.
 (4) Soweit Bescheide im Sinne des Abs. 3 Maßnahmen zum Schutz der Arbeitnehmer beinhalten, die mit den in diesem Bundesgesetz oder in Verordnungen nach diesem Bundesgesetz vorgeschriebenen Maßnahmen vollinhaltlich übereinstimmen, werden sie gegenstandslos.
 (5) Abs. 3 und 4 gelten sinngemäß für Bescheide, durch die vor Inkrafttreten des Arbeitnehmerschutzgesetzes Maßnahmen zum Schutz der Arbeitnehmer vorgeschrieben wurden.
@@ -1883,7 +1879,7 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 § 129. In jeder Arbeitsstätte ist ein Abdruck dieses Bundesgesetzes sowie der auf Grund dieses Bundesgesetzes erlassenen Verordnungen, soweit diese für die Arbeitsstätte anzuwenden sind, an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen. Diese Auflagepflicht gilt sinngemäß für jene Baustellen, die gemäß § 97 zu melden sind.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40145561","since":"2013-01-01","amended_by":"BGBl. I Nr. 118/2012"} -->
+<!-- {"label":"§ 130","id":"NOR40149492","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Strafbestimmungen**
 § 130. (1) Eine Verwaltungsübertretung, die mit Geldstrafe von 166 bis 8 324 €, im Wiederholungsfall mit Geldstrafe von 333 bis 16 659 € zu bestrafen ist, begeht, wer als Arbeitgeber entgegen diesem Bundesgesetz oder den dazu erlassenen Verordnungen
@@ -1895,7 +1891,7 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 - 6. die durchzuführenden Schutzmaßnahmen nicht festlegt oder nicht für deren Einhaltung sorgt,
 - 7. die Verpflichtungen betreffend die Sicherheits- und Gesundheitsschutzdokumente verletzt,
 - 8. Arbeitnehmer entgegen § 6 Abs. 1 bis 3 zu Tätigkeiten heranzieht, zu deren Durchführung sie nicht geeignet sind,
-- 9. die Beschäftigungsverbote und -beschränkungen für Arbeitnehmerinnen oder für behinderte Arbeitnehmer verletzt,
+- 9. die Beschäftigungsverbote und beschränkungen für Arbeitnehmerinnen oder für behinderte Arbeitnehmer verletzt,
 - 10. die Koordinationspflichten verletzt,
 - 11. die Informations-, Beteiligungs- oder Anhörungspflichten gegenüber den Arbeitnehmern oder die Unterweisungspflicht verletzt,
 - 12. die Verpflichtung zur Bestellung von Sicherheitsvertrauenspersonen in Betrieben gemäß § 10 Abs. 2 und 3, in denen regelmäßig mehr als 50 Arbeitnehmer beschäftigt werden, oder in Arbeitsstätten gemäß § 10 Abs. 4, in denen regelmäßig mehr als 50 Arbeitnehmer beschäftigt werden, oder die Pflichten gegenüber den Sicherheitsvertrauenspersonen verletzt,
@@ -1922,8 +1918,8 @@ Für die Änderung dieser Arbeitsstätten ist eine Bewilligung gemäß § 92 Abs
 - 29. die Verpflichtungen betreffend den Arbeitsschutzausschuß oder den zentralen Arbeitsschutzausschuß verletzt,
 - 30. eine Arbeitsstätte errichtet, betreibt oder ändert, ohne daß die erforderliche Arbeitsstättenbewilligung vorliegt,
 - 31. Meldepflichten verletzt.
-- 32. (Anm.: aufgehoben durch BGBl. I Nr. 159/2001)
-(2) Eine Verwaltungsübertretung, die mit Geldstrafe von 166 bis 8 324 €, im Wiederholungsfall mit Geldstrafe von 333 bis 16 659 € zu bestrafen ist, begeht, wer als Arbeitgeber bescheidmäßige Vorschreibungen nach diesem Bundesgesetz nicht einhält.
+(Anm.: Z 32 aufgehoben durch BGBl. I Nr. 159/2001)
+(2) Eine Verwaltungsübertretung, die mit Geldstrafe von 166 bis 8 324 €, im Wiederholungsfall mit Geldstrafe von 333 bis 16 659 € zu bestrafen ist, begeht, wer als Arbeitgeber Verpflichtungen, die ihm nach einem aufgrund dieses Bundesgesetzes erlassenen Bescheid oder verwaltungsgerichtlichen Erkenntnis obliegen, nicht einhält.
 (3) Eine Verwaltungsübertretung, die mit Geldstrafe von 166 bis 8 324 €, im Wiederholungsfall mit Geldstrafe von 333 bis 16 659 € zu bestrafen ist, begeht, wer als Überlasser oder Beschäftiger die in diesem Bundesgesetz oder den dazu erlassenen Verordnungen vorgesehenen Verpflichtungen im Zusammenhang mit der Überlassung verletzt.
 (4) Eine Verwaltungsübertretung, die mit Geldstrafe bis 250 €, im Wiederholungsfall mit Geldstrafe bis 413 € zu bestrafen ist, begeht, wer als Arbeitnehmer trotz Aufklärung und nachweislich schriftlicher Aufforderung durch den Arbeitgeber oder das Arbeitsinspektorat entgegen diesem Bundesgesetz oder den dazu erlassenen Verordnungen
 - 1. entgegen der Unterweisung und den Anweisungen des Arbeitgebers Arbeitsmittel nicht ordnungsgemäß benutzt und dadurch eine Gefahr für andere Arbeitnehmer herbeiführt,

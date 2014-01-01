@@ -395,13 +395,12 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 (2) An Bord von Schiffen, die unter das Seeschifffahrtsgesetz fallen, sind die Unterlagen gemäß Abs. 1 überdies in den Arbeitssprachen und in Englisch anzubringen bzw. zu führen und haben den Standardmustern der Anhänge I und II der Richtlinie 1999/95/EG zu entsprechen. Eine schriftlich vom Arbeitgeber und vom Arbeitnehmer bestätigte Kopie der Arbeitszeitaufzeichnung ist dem Arbeitnehmer auszuhändigen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40115233","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40149437","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Behördenzuständigkeit und Verfahrensvorschriften**
 § 26. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
-(2) über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
-(3) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz wahrzunehmen.
-(4) Anzeigen gemäß § 10 Abs. 2, § 11 Abs. 2 und 4 und § 12 Abs. 3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
+(2) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz wahrzunehmen.
+(3) Anzeigen gemäß § 10 Abs. 2, § 11 Abs. 2 und 4 und § 12 Abs. 3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40115234","since":"2010-01-01","amended_by":"BGBl. I Nr. 149/2009"} -->
@@ -526,13 +525,12 @@ zu bestrafen.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40137997","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 34","id":"NOR40149439","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Vollziehung**
 § 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. der Bundeskanzler im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 35/2012);
-- 3. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 4;
-- 4. im übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
-- 5. der Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich aller anderen Arbeitnehmer.
-(2) Die in Abs. 1 Z 1, 2 und 5 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.
+- 2. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 3;
+- 3. im Übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
+- 4. der Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich aller anderen Arbeitnehmer.
+(2) Die in Abs. 1 Z 1 und 4 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.
