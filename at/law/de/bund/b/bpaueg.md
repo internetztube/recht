@@ -36,10 +36,10 @@ zu vollziehen.
 (4) Die Versicherungsanstalt ist verpflichtet, dem Bundeskanzler und dem Bundesminister für Finanzen diejenigen mit dem Pensionsverhältnis der Beamten, für die sie Pensionsbehörde ist, in unmittelbarem Zusammenhang stehenden Daten anonymisiert und zusammengefasst zur Verfügung zu stellen, die Voraussetzung der Wahrnehmung der ihnen übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten und der finanziellen Angelegenheiten öffentlich Bediensteter bilden. Die auszuwertenden Daten und die Art der Übermittlung sind vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40078335","since":"2007-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40149223","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 **Instanzenzug**
-§ 3. Gegen Bescheide der Versicherungsanstalt in Angelegenheiten nach § 1 Abs. 1 Z 1 steht der Partei das Recht auf Berufung an den Bundesminister für Finanzen zu. Der Bundesminister für Finanzen ist auch die sachlich in Betracht kommende Oberbehörde.
+§ 3. Gegen Bescheide der Versicherungsanstalt in Angelegenheiten nach § 1 Abs. 1 Z 1 steht der Partei das Recht auf Beschwerde an das Bundesverwaltungsgericht zu. Der Bundesminister für Finanzen ist die sachlich in Betracht kommende Oberbehörde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40137613","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
