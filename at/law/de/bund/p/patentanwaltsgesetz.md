@@ -731,8 +731,6 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40152786","since":"2014-01-01","amended_by":"BGBl. I Nr. 107/2001"} -->
 
-**ABSCHNITT VIII**
-**Schlussbestimmungen**
 § 78. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 79
