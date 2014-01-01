@@ -271,10 +271,10 @@ Flugplanbewilligungen sind insoweit bedingt, befristet oder mit Auflagen zu erte
 festlegen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40099759","since":"2008-11-01"} -->
+<!-- {"label":"§ 20","id":"NOR40151208","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
-**Oberbehörde und Instanzenzug**
-§ 20. Sofern bei der Vollziehung dieses Bundesgesetzes eine Zuständigkeit der Austro Control GmbH vorliegt, ist in solchen Fällen der Bundesminister für Verkehr, Innovation und Technologie die sachlich in Betracht kommende Oberbehörde und im Instanzenzug unmittelbar übergeordnet.
+**Oberbehörde**
+§ 20. Sofern bei der Vollziehung dieses Bundesgesetzes eine Zuständigkeit der Austro Control GmbH vorliegt, ist in solchen Fällen der Bundesminister für Verkehr, Innovation und Technologie die sachlich in Betracht kommende Oberbehörde.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40099760","since":"2008-11-01"} -->
