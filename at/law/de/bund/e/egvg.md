@@ -13,7 +13,7 @@ language_status: "official"
 # Einführungsgesetz zu den Verwaltungsverfahrensgesetzen 2008
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40148194","since":"2012-09-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"Art. 1","id":"NOR40148193","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Artikel I**
 (1) Die Verwaltungsverfahrensgesetze (Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, Verwaltungsstrafgesetz 1991 – VStG und Verwaltungsvollstreckungsgesetz 1991 – VVG) regeln das Verfahren der nachstehend bezeichneten Verwaltungsorgane, soweit sie behördliche Aufgaben besorgen und im Folgenden nicht anderes bestimmt ist.
@@ -76,12 +76,12 @@ F. das VVG auf das behördliche Verfahren der unter den Z 1, 3, 6 und 7 genannte
 - 6. auf die Durchführung von Prüfungen, die der Beurteilung der Kenntnisse von Personen auf bestimmten Sachgebieten dienen, soweit es sich nicht um die Zulassung zur Prüfung handelt.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40136985","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"Art. 2","id":"NOR40148195","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Artikel II**
-(1) Wo im AVG oder im VStG von Behörden gesprochen wird, sind darunter die Verwaltungsorgane zu verstehen, für deren behördliches Verfahren diese Bundesgesetze gemäß Art. I gelten.
+(1) Wo in diesem Bundesgesetz, im AVG oder im VStG von Behörden gesprochen wird, sind darunter die Verwaltungsbehörden zu verstehen, für deren Verfahren diese Bundesgesetze gemäß Art. I Abs. 2 Z 1 bzw. Z 2 gelten.
 (2) Verwaltungsvorschriften im Sinne der Verwaltungsverfahrensgesetze sind alle die verschiedenen Gebiete der Verwaltung regelnden, von den im Abs. 1 bezeichneten Behörden zu vollziehenden Gesetze – dieses Bundesgesetz inbegriffen –, Verordnungen, Staatsverträge und unmittelbar geltenden Vorschriften des Unionsrechts.
-(3) Verwaltungsübertretungen im Sinne des VStG sind die von den im Abs. 1 bezeichneten Behörden zu ahndenden Übertretungen.
+(3) Verwaltungsübertretungen im Sinne des VStG sind die von den in Art. I Abs. 2 Z 2 genannten Behörden zu ahndenden Übertretungen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40148196","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
