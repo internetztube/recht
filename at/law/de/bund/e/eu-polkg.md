@@ -150,10 +150,10 @@ Diese Daten dürfen auch verarbeitet werden, wenn noch kein Personenbezug besteh
 § 13. Von Europol zur Überprüfung der Rechtmäßigkeit der Datenabfrage aus seinen automatisierten Dateien erstellte Protokollaufzeichnungen dürfen von der nationalen Kontrollinstanz, der gemeinsamen Kontrollinstanz sowie von Europol ausschließlich für diese Zwecke verwendet werden. Sie sind nach achtzehn Monaten zu löschen, es sei denn, die Daten werden für eine laufende Kontrolle weiterhin benötigt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40113865","since":"2010-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40150486","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Nationale Kontrollinstanz**
-§ 14. Nationale Kontrollinstanz ist die Datenschutzkommission. Ihr obliegt die Kontrolle der Zulässigkeit der Eingabe in Informationsverarbeitungssysteme nach Kapitel II des Europol-Beschlusses und des Abrufs personenbezogener Daten aus solchen Systemen sowie die Kontrolle jedweder Übermittlung personenbezogener Daten an Europol durch österreichische Behörden und deren Organe. Unbeschadet der Befugnisse nach den §§ 30 und 31 DSG 2000 haben die Nationale Europol-Stelle und die Verbindungsbeamten der Nationalen Kontrollinstanz Zugang zu ihren Diensträumen und ihren Akten zu gewähren. Über entsprechende Aufforderung sind Akten der Nationalen Kontrollinstanz zu übermitteln.
+§ 14. Nationale Kontrollinstanz ist die Datenschutzbehörde. Ihr obliegt die Kontrolle der Zulässigkeit der Eingabe in Informationsverarbeitungssysteme nach Kapitel II des Europol-Beschlusses und des Abrufs personenbezogener Daten aus solchen Systemen sowie die Kontrolle jedweder Übermittlung personenbezogener Daten an Europol durch österreichische Behörden und deren Organe. Unbeschadet der Befugnisse nach den §§ 30 und 31 DSG 2000 haben die Nationale Europol-Stelle und die Verbindungsbeamten der Nationalen Kontrollinstanz Zugang zu ihren Diensträumen und ihren Akten zu gewähren. Über entsprechende Aufforderung sind Akten der Nationalen Kontrollinstanz zu übermitteln.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40113866","since":"2010-01-01"} -->
@@ -242,7 +242,7 @@ Diese Daten dürfen auch verarbeitet werden, wenn noch kein Personenbezug besteh
 (4) Wird eine Übereinstimmung von daktyloskopischen Daten festgestellt, richtet sich die Übermittlung von über daktyloskopischen Daten und der zugehörigen Kennung hinausgehenden Daten nach den bestehenden Amts- und Rechtshilferegelungen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40113876","since":"2010-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40154671","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Abfragen aus Zulassungsevidenzen**
 § 25. (1) Der Bundesminister für Inneres hat den Nationalen Kontaktstellen der anderen Mitgliedstaaten zur Abwehr allgemeiner Gefahren und zur Aufklärung und Verfolgung von Straftaten, die nach dem Recht des Staates der ersuchenden Kontaktstelle in die Zuständigkeit der Gerichte oder Staatsanwaltschaft fallen, sowie zur Abwehr von Gefahren für die öffentliche Sicherheit Abfragen aus der Zulassungsevidenz gemäß § 47 Abs. 4 KFG im Datenfernverkehr zu ermöglichen.
@@ -250,10 +250,10 @@ Diese Daten dürfen auch verarbeitet werden, wenn noch kein Personenbezug besteh
 (3) Die Sicherheitsbehörden sind zur Abwehr allgemeiner Gefahren und zur Aufklärung und Verfolgung von gerichtlich strafbaren Handlungen ermächtigt, im Wege des Bundesministers für Inneres Abfragen aus Fahrzeugregistern der anderen Mitgliedstaaten durchzuführen, wenn als Abfragekriterium ein vollständiges Kennzeichen oder eine vollständige Fahrgestellnummer verwendet wird.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40113877","since":"2010-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40150487","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Verwendung von Protokolldaten**
-§ 26. Protokolldaten nach §§ 22, 24 und 25 sind zwei Jahre aufzubewahren und nach Ablauf dieser Frist unverzüglich zu löschen. Sie dürfen ausschließlich zum Zwecke der Kontrolle der Verwendung von personenbezogenen Daten verwendet werden. Der Bundesminister für Inneres hat der Datenschutzkommission auf deren Ersuchen Protokolldaten unverzüglich, spätestens jedoch innerhalb von vier Wochen nach Einlangen des Ersuchens zur Verfügung zu stellen.
+§ 26. Protokolldaten nach §§ 22, 24 und 25 sind zwei Jahre aufzubewahren und nach Ablauf dieser Frist unverzüglich zu löschen. Sie dürfen ausschließlich zum Zwecke der Kontrolle der Verwendung von personenbezogenen Daten verwendet werden. Der Bundesminister für Inneres hat der Datenschutzbehörde auf deren Ersuchen Protokolldaten unverzüglich, spätestens jedoch innerhalb von vier Wochen nach Einlangen des Ersuchens zur Verfügung zu stellen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40113878","since":"2010-01-01"} -->
@@ -325,7 +325,7 @@ zu verwenden.
 (2) Liegen Anhaltspunkte vor, wonach im VIS verarbeitete Daten unrichtig oder unrechtmäßig gespeichert sein könnten, so ist jene Stelle davon in Kenntnis zu setzen, die die Daten in das VIS eingegeben hat.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40148916","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40154673","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **5. Teil**
 **Schengener Informationssystem**
@@ -363,7 +363,7 @@ zu verwenden.
 (4) § 33 Abs. 8 gilt auch für Zusatzinformationen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40148918","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40154674","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Ausschreibung von Personen zum Zwecke der Übergabe oder Auslieferung**
 § 35. (1) Der Bundesminister für Inneres ist ermächtigt, auf Ersuchen der Gerichte oder Staatsanwaltschaften Daten zu Personen im Schengener Informationssystem zu verarbeiten, nach denen mit Europäischem Haftbefehl zum Zwecke der Übergabe oder nach denen für Zwecke der Auslieferung gesucht wird.
@@ -394,7 +394,7 @@ zu verwenden.
 (2) Wird eine im Schengener Informationssystem von Sicherheitsbehörden eines anderen Staates als abgängig ausgeschriebene Person angetroffen, ist dem ausschreibenden Sirene-Büro der Aufenthalt des Abgängigen mitzuteilen. Ist die abgängige Person volljährig, bedarf die Mitteilung der Einwilligung des Aufgefundenen. Jedenfalls zulässig ist, das ausschreibende Sirene-Büro sowie die Person, die den Betroffenen als abgängig gemeldet hat, darüber zu informieren, dass die Person aufgefunden wurde, ohne dass dabei Angaben zum Aufenthaltsort mitgeteilt werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40148920","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
+<!-- {"label":"§ 38","id":"NOR40154675","since":"2014-01-01"} -->
 
 **Ausschreibung von Personen, die im Hinblick auf ihre Teilnahme an einem Gerichtsverfahren gesucht werden**
 § 38. (1) Der Bundesminister für Inneres ist ermächtigt, auf Ersuchen der Gerichte oder Staatsanwaltschaften für Zwecke der Feststellung des Wohnsitzes oder des Aufenthalts Daten zu folgenden Personen im Schengener Informationssystem zu verarbeiten:
