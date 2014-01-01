@@ -539,6 +539,11 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (4) Wird ein Anbringen (Abs. 1 oder 3) nicht vom Abgabepflichtigen selbst vorgebracht, ohne daß sich der Einschreiter durch eine schriftliche Vollmacht ausweisen kann und ohne daß § 83 Abs. 4 Anwendung findet, gelten für die nachträgliche Beibringung der Vollmacht die Bestimmungen des Abs. 2 sinngemäß.
 (5) Der Einschreiter hat auf Verlangen der Abgabenbehörde eine beglaubigte Übersetzung einem Anbringen (Abs. 1 oder 3) beigelegter Unterlagen beizubringen.
 
+## § 85a
+<!-- {"label":"§ 85a","id":"NOR40145145","since":"2014-01-01"} -->
+
+§ 85a. Die Abgabenbehörden sind verpflichtet, über Anbringen (§ 85) der Parteien ohne unnötigen Aufschub zu entscheiden.
+
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12043859","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
@@ -2385,11 +2390,6 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 § 291. (1) Soweit die Bundes- oder Landesgesetze nicht anderes vorsehen, ist das Verwaltungsgericht verpflichtet, über Anträge der Parteien und über Beschwerden ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen zu entscheiden. Im Verfahren über Bescheidbeschwerden beginnt die Entscheidungsfrist mit der Vorlage der Beschwerde (§ 265). In den Fällen des § 284 Abs. 5 beginnt die Entscheidungsfrist mit Ablauf der vom Verwaltungsgericht gesetzten Frist.
 (2) Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof gemäß Art. 139, 139a, 140 und 140a B-VG oder eines Vorabentscheidungsverfahrens vor dem Gerichtshof der Europäischen Union ist in die Entscheidungsfrist nach Abs. 1 nicht einzurechnen.
 
-## § 292
-<!-- {"label":"§ 292","id":"NOR40189985","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
-
-§ 292. Das Recht, gegen die Entscheidung über eine Berufung durch den unabhängigen Finanzsenat wegen Rechtswidrigkeit ihres Inhaltes oder wegen Rechtswidrigkeit infolge Verletzung von Verfahrensvorschriften Beschwerde gemäß Artikel 131 Abs. 2 Bundes-Verfassungsgesetz an den Verwaltungsgerichtshof zu erheben, wird auch der Abgabenbehörde erster Instanz (§ 276 Abs. 7) eingeräumt.
-
 ## § 293
 <!-- {"label":"§ 293","id":"NOR40032042","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
 
@@ -2494,10 +2494,7 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 ## § 304
 <!-- {"label":"§ 304","id":"NOR40145135","since":"2014-01-01"} -->
 
-§ 304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens ausgeschlossen, sofern ihr nicht ein
-- a) innerhalb des Zeitraumes, bis zu dessen Ablauf die Wiederaufnahme von Amts wegen unter der Annahme einer Verjährungsfrist (§§ 207 bis 209 Abs. 2) von sieben Jahren zulässig wäre, oder
-- b) vor dem Ablauf einer Frist von fünf Jahren nach Eintritt der Rechtskraft des das Verfahren abschließenden Bescheides
-eingebrachter Antrag gemäß § 303 Abs. 1 zugrunde liegt.
+§ 304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens nur zulässig, wenn der Wiederaufnahmsantrag vor Eintritt der Verjährung eingebracht ist.
 
 ## § 305
 <!-- {"label":"§ 305","id":"NOR40145136","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
