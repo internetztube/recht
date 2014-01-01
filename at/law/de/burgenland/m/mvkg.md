@@ -222,12 +222,12 @@ Werdenden und stillenden Müttern, die in Arbeitsstätten oder auf Baustellen (�
 Im gerichtlichen Verfahren nach den §§ 16, 21 und 28 sowie im Verwaltungsverfahren nach § 5 Abs. 2 Z 9, Abs. 4 und Abs. 5, § 6 Abs. 3, § 7 Abs. 4, § 8 Abs. 3 und § 9 Abs. 3 ist die Dienstnehmerin Partei.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40004966","since":"2005-01-01"} -->
+<!-- {"label":"§ 18","id":"LBG40015006","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
 
 **§ 18**
 **Weiterzahlung des Arbeitsentgelts**
 (1) Macht die Anwendung der §§ 3, 5, 6, 7 Abs. 3 und 4 oder des § 8 eine Änderung der Beschäftigung erforderlich, so hat die Dienstnehmerin Anspruch auf ein Entgelt, das dem Durchschnittsverdienst gleichkommt, den sie während der letzten 13 Wochen des Dienstverhältnisses vor dieser Änderung bezogen hat. Fallen in diesen Zeitraum Zeiten, während derer die Dienstnehmerin infolge Erkrankung oder Kurzarbeit nicht das volle Entgelt bezogen hat, so verlängert sich der Zeitraum von 13 Wochen um diese Zeiten; diese Zeiten bleiben bei der Berechnung des Durchschnittsverdienstes außer Betracht. Diese Regelung gilt auch, wenn sich durch die Änderung der Beschäftigung der Dienstnehmerin eine Verkürzung der Arbeitszeit ergibt, mit der Maßgabe, dass der Berechnung des Entgelts die Arbeitszeit zugrunde zu legen ist, die für die Dienstnehmerin ohne Änderung der Beschäftigung gelten würde.
-(2) Dienstnehmerinnen, die gemäß § 4 Abs. 3 nicht beschäftigt werden dürfen, und Dienstnehmerinnen, für die aufgrund der Vorschriften der §§ 3, 5, 6, 7 Abs. 3 und 4 oder des § 8 keine Beschäftigungsmöglichkeit in der Dienststelle besteht, haben Anspruch auf ein Entgelt, für dessen Berechnung Abs. 1 sinngemäß anzuwenden ist.
+(2) Dienstnehmerinnen, die gemäß § 4 Abs. 3 nicht beschäftigt werden dürfen, und Dienstnehmerinnen, für die aufgrund der Vorschriften der §§ 3, 5, 6, 7 Abs. 3 und 4 oder des § 8 keine Beschäftigungsmöglichkeit in der Dienststelle besteht, haben Anspruch auf ein Entgelt, für dessen Berechnung Abs. 1 sinngemäß anzuwenden ist. Für Dienstnehmerinnen, die gemäß § 4 Abs. 3 nicht beschäftigt werden dürfen, besteht dieser Anspruch nicht für Zeiten, während derer ein Anspruch nach § 15a LBBG 2001 oder § 48 Abs. 8 Bgld. LVBG 2013 besteht.
 (3) Der Anspruch nach Abs. 1 und 2 besteht nicht für Zeiten, während derer Wochengeld oder Krankengeld nach dem ASVG bezogen werden kann; ein Anspruch auf einen Zuschuss des Dienstgebers zum Krankengeld wird hiedurch nicht berührt.
 (4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartige Zeiten fallen.
 
@@ -332,7 +332,7 @@ geendet hat.
 Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Geschehnisse im Landesdienst, die die Interessen der karenzierten Dienstnehmerin berühren, insbesondere organisatorische Umstrukturierungen und Weiterbildungsmaßnahmen, zu informieren.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40010804","since":"2010-12-01","amended_by":"LGBl. Nr. 62/2010"} -->
+<!-- {"label":"§ 27","id":"LBG40015011","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
 
 **6. Abschnitt**
 **Teilzeitbeschäftigung und Änderung der Lage der Arbeitszeit für Dienstnehmerinnen**
@@ -347,6 +347,7 @@ Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Gesc
 (7) Beabsichtigt die Dienstnehmerin die Teilzeitbeschäftigung zu einem späteren Zeitpunkt anzutreten, hat sie dies dem Dienstgeber einschließlich Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens drei Monate vor dem beabsichtigten Beginn bekannt zu geben. Beträgt jedoch der Zeitraum zwischen dem Ende der Frist gemäß § 7 Abs. 1 und dem Beginn der beabsichtigten Teilzeitbeschäftigung weniger als drei Monate, so hat die Dienstnehmerin die Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach § 7 Abs. 1 bekannt zu geben.
 (8) Die Dienstnehmerin kann sowohl eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Sie hat dies dem Dienstgeber schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
 (9) Der Dienstgeber kann sowohl eine Änderung der Teilzeitbeschäftigung (Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies der Dienstnehmerin schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
+(9a) Eine Dienstnehmerin kann über die für sie maßgebende Wochendienstzeit hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und eine Dienstnehmerin oder ein Dienstnehmer, deren oder dessen Wochendienstzeit nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten.
 (10) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren der Dienstnehmerin sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
 (11) Der Dienstgeber ist verpflichtet, der Dienstnehmerin auf deren Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Die Dienstnehmerin hat diese Bestätigung mit zu unterfertigen.
 (12) Die Teilzeitbeschäftigung der Dienstnehmerin endet vorzeitig mit der Inanspruchnahme einer Karenz oder Teilzeitbeschäftigung nach diesem Gesetz für ein weiteres Kind.
@@ -404,7 +405,7 @@ Die §§ 27 bis 31 sind auch für eine von der Dienstnehmerin beabsichtigte Änd
 (2) Die Dienstnehmerin hat Beginn und Dauer der Karenz unverzüglich nach der Ablehnung der Teilzeitbeschäftigung durch den Dienstgeber des Vaters bekannt zu geben und die anspruchsbegründenden Umstände nachzuweisen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40004982","since":"2005-01-01"} -->
+<!-- {"label":"§ 34","id":"LBG40015007","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
 
 **§ 34**
 **Teilzeitbeschäftigung für Dienstnehmerinnen in einem öffentlich-rechtlichen Dienstverhältnis**
@@ -420,16 +421,15 @@ zu gewähren.
 liegen.
 - 3. Lassen die besonderen Umstände des Dienstes eine genaue Einhaltung eines ganzzahligen Ausmaßes an Stunden nicht zu, so ist es so weit zu überschreiten, als es nötig ist, um seine Unterschreitung zu vermeiden.
 - 4. Bei der stundenmäßigen Festlegung der Zeiträume, in denen die Dienstnehmerin Dienst zu versehen hat, ist auf die persönlichen Verhältnisse der Dienstnehmerin, insbesondere auf die Gründe, die zur Teilzeitbeschäftigung geführt haben, so weit Rücksicht zu nehmen, als nicht wichtige dienstliche Interessen entgegenstehen.
-- 5. Eine Dienstnehmerin kann über die für sie maßgebende Wochendienstzeit hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und eine Dienstnehmerin oder ein Dienstnehmer, deren oder dessen Wochendienstzeit nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten.
 (3) § 27 Abs. 8 und 9 ist mit der Maßgabe anzuwenden, dass die Dienstbehörde auf Antrag der Dienstnehmerin eine Änderung des Ausmaßes oder die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen kann, wenn
 - 1. der Grund für die Teilzeitbeschäftigung weggefallen ist und
 - 2. keine wichtigen dienstlichen Interessen entgegenstehen.
-(4) § 29 ist mit der Maßgabe anzuwenden, dass bei Ablehnung der Teilzeitbeschäftigung durch die Dienstbehörde gemäß § 27 Abs. 3 die Dienstnehmerin an Stelle der Teilzeitbeschäftigung oder bis zur rechtskräftigen Bescheiderlassung oder für die Dauer eines Verfahrens vor dem Verwaltungsgerichtshof oder dem Verfassungsgerichtshof Karenz beanspruchen kann.
-(5) § 30 ist mit der Maßgabe anzuwenden, dass die Bestimmungen über den Kündigungs- und Entlassungsschutz auch während eines Rechtsmittelverfahrens und eines Verfahrens vor dem Verwaltungsgerichtshof oder dem Verfassungsgerichtshof betreffend die Ablehnung der Teilzeitbeschäftigung gelten.
+(4) § 29 ist mit der Maßgabe anzuwenden, dass bei Ablehnung der Teilzeitbeschäftigung durch die Dienstbehörde gemäß § 27 Abs. 3 die Dienstnehmerin an Stelle der Teilzeitbeschäftigung oder bis zur rechtskräftigen Entscheidung Karenz beanspruchen kann. Wurde die Teilzeitbeschäftigung rechtskräftig abgelehnt, kann die Beamtin binnen einer Woche nach Rechtskraft bekannt geben, dass sie Karenz längstens bis zum Ablauf des zweiten Lebensjahres des Kindes in Anspruch nimmt.
+(5) § 30 ist mit der Maßgabe anzuwenden, dass die Bestimmungen über den Kündigungs- und Entlassungsschutz auch während eines Rechtsmittelverfahrens betreffend die Ablehnung der Teilzeitbeschäftigung gelten.
 (6) §§ 28 und 32 sind nicht anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40004983","since":"2005-01-01"} -->
+<!-- {"label":"§ 35","id":"LBG40015008","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
 
 **7. Abschnitt**
 **Karenz und Teilzeitbeschäftigung für Dienstnehmer**
@@ -466,13 +466,11 @@ liegen.
 (2) Eine Entlassung kann nur nach Zustimmung des Gerichts ausgesprochen werden. § 16 Abs. 2, 4 und 5 und § 17 sind anzuwenden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40004986","since":"2005-01-01"} -->
+<!-- {"label":"§ 38","id":"LBG40015012","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
 
 **8. Abschnitt**
-**Karenzurlaubsgeld**
 **§ 38**
-**Anwendung von Bundesvorschriften**
-Das Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, in der für die Landesbeamten bis zum Ablauf des 31. Dezember 2004 geltenden Fassung ist auf Dienstnehmerinnen und Dienstnehmer in einem öffentlich-rechtlichen Dienstverhältnis anzuwenden.
+(Anm: entfallen mit LGBl. Nr. 61/2013)
 
 ## § 39
 <!-- {"label":"§ 39","id":"LBG40004987","since":"2005-01-01"} -->
@@ -515,20 +513,20 @@ Die nach diesem Gesetz den Gemeinden obliegenden Aufgaben sind solche des eigene
 Dieses Gesetz ist in jeder Dienststelle des Landes, einer Gemeinde und eines Gemeindeverbandes an geeigneter, für die Dienstnehmerinnen und Dienstnehmer leicht zugänglicher Stelle aufzulegen oder den Dienstnehmerinnen und Dienstnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40010820","since":"2010-12-01","amended_by":"LGBl. Nr. 62/2010"} -->
+<!-- {"label":"§ 43","id":"LBG40015009","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
 
 **§ 43**
 **Verweisung**
 (1) Verweisungen in den das Dienst-, Besoldungs- und Pensionsrecht der Landes- und Gemeindebediensteten regelnden Landesgesetzen auf Bestimmungen des Mutterschutzgesetzes 1979 oder des Väter-Karenzgesetzes gelten ab dem in § 44 Abs. 1 angeführten Zeitpunkt als Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes.
 (2) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Landesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Soweit in diesem Gesetz auf Bundesgesetze oder Verordnungen des Bundes verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 28/2010,
-- 2. Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 150/2009,
-- 3. Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 147/2009,
-- 4. Einkommensteuergesetz 1988 (EStG 1988), BGBl. Nr. 400, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 9/2010,
-- 5. Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 147/2009,
-- 6. Mutter-Kind-Pass-Verordnung 2002, BGBl. II Nr. 470/2001, zuletzt geändert durch die Verordnung BGBl. II Nr. 448/2009,
-- 7. Zivilprozessordnung (ZPO), RGBl. Nr. 113/1895, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 137/2009.
+- 1. Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2013,
+- 2. Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013,
+- 3. Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013,
+- 4. Einkommensteuergesetz 1988 (EStG 1988), BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2013,
+- 5. Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2013,
+- 6. Mutter-Kind-Pass-Verordnung 2002, BGBl. II Nr. 470/2001, in der Fassung der Verordnung BGBl. II Nr. 448/2009,
+- 7. Zivilprozessordnung (ZPO), RGBl. Nr. 113/1895, in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2012 und der Kundmachung BGBl. I Nr. 26/2013.
 
 ## § 44
 <!-- {"label":"§ 44","id":"LBG40006113","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
@@ -538,9 +536,10 @@ Dieses Gesetz ist in jeder Dienststelle des Landes, einer Gemeinde und eines Gem
 Durch dieses Gesetz wird die Richtlinie 96/34/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Elternurlaub, ABl. Nr. L 145 vom 19.06.1996 S. 4, umgesetzt.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40006114","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
+<!-- {"label":"§ 45","id":"LBG40015010","since":"2014-01-01","amended_by":"LGBl. Nr. 61/2013"} -->
 
 **§ 45**
 **In-Kraft-Treten, Außer-Kraft-Treten**
 (1) Dieses Gesetz tritt mit 1. Jänner 2005 in Kraft.
 (2) Mit dem In-Kraft-Treten dieses Gesetzes treten das Landesbeamtengesetz 1985, LGBl. Nr. 48, und § 2 Abs. 1 Z 4 und 5 des Landesvertragsbedienstetengesetzes 1985, LGBl. Nr. 49, außer Kraft.
+(3) Das Inhaltsverzeichnis sowie § 18 Abs. 2, § 27 Abs. 9a, § 34 Abs. 4 und 5 und § 43 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 61/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten § 34 Abs. 2 Z 5 und der 8. Abschnitt außer Kraft.
