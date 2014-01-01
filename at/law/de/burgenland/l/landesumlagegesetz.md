@@ -19,10 +19,10 @@ language_status: "official"
 Von den Gemeinden (einschließlich der Städte mit eigenem Statut) des Landes Burgenland ist an das Land eine Umlage (Landesumlage) zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40011831","since":"2011-01-01","amended_by":"LGBl. Nr. 12/2011"} -->
+<!-- {"label":"§ 2","id":"LBG40015028","since":"2014-01-01","amended_by":"LGBl. Nr. 71/2013"} -->
 
 **§ 2**
-Die Höhe der Landesumlage wird für die Jahre 2011, 2012 und 2013 mit 7,6 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe und des Ausgleichs für die Abschaffung der Selbstträgerschaft festgesetzt.
+Die Höhe der Landesumlage wird für das Jahr 2014 mit 7,6% der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben mit Ausnahme der Werbeabgabe und des Ausgleichs für die Abschaffung der Selbstträgerschaft festgesetzt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40010011","since":"2010-01-01","amended_by":"LGBl. Nr. 15/2010"} -->
@@ -40,7 +40,7 @@ Die Höhe der Landesumlage wird für die Jahre 2011, 2012 und 2013 mit 7,6 % der
 (2) Die endgültige Abrechnung der Landesumlage erfolgt anläßlich der Abrechnung der Ertragsanteile der Gemeinden auf Grund des Rechnungsabschlusses des Bundes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40011832","since":"2011-02-08","amended_by":"LGBl. Nr. 12/2011"} -->
+<!-- {"label":"§ 5","id":"LBG40015029","since":"2014-01-01","amended_by":"LGBl. Nr. 71/2013"} -->
 
 **§ 5**
 (1) Dieses Gesetz tritt am 1. Jänner 1993 in Kraft.
@@ -50,3 +50,4 @@ Die Höhe der Landesumlage wird für die Jahre 2011, 2012 und 2013 mit 7,6 % der
 (5) § 2 in der Fassung der Novelle LGBl. Nr. 18/2009 tritt mit 1. Jänner 2009 in Kraft.
 (6) § 2 sowie § 3 Abs. 2 in der Fassung der Novelle LGBl. Nr. 15/2010 treten mit 1. Jänner 2010 in Kraft.
 (7) § 2 in der Fassung der Novelle LGBl. Nr. 12/2011 tritt mit 1. Jänner 2011 in Kraft.
+(8) § 2 in der Fassung der Novelle LGBl. Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
