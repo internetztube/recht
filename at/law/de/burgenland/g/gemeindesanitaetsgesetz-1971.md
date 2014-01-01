@@ -286,7 +286,7 @@ Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und 
 **Pensionsansprüche**
 **§ 25**
 **Anwendung besonderer Bestimmungen**
-(1) Soweit dieses Gesetz nicht anderes bestimmt, sind die Bestimmungen des Burgenländischen Landesbeamten-Pensionsgesetzes 2002 - LBPG 2002, LGBl. Nr. 103, sowie die §§ 14, 15 Abs. 1 bis 3 und 17 LBDG 1997 sinngemäß anzuwenden. Die Bestimmung des § 100 LBPG 2002 ist nur soweit anzuwenden, als sie sich auf den besonderen Pensionsbeitrag bezieht.
+(1) Soweit dieses Gesetz nicht anderes bestimmt, sind die Bestimmungen des Burgenländischen Landesbeamten-Pensionsgesetzes 2002 - LBPG 2002, LGBl. Nr. 103/2002, mit Ausnahme des 3. Hauptstückes, sowie die §§ 14, 15 Abs. 1 bis 3 und 17 LBDG 1997 sinngemäß anzuwenden. Die Bestimmung des § 100 LBPG 2002 ist nur soweit anzuwenden, als sie sich auf den besonderen Pensionsbeitrag bezieht.
 (2) Abweichend von den Bestimmungen des Abs. 1 besteht kein Anspruch auf Ruhe- bzw. Versorgungsgenuß, wenn die in einem Dienstverhältnis zu einer oder mehreren Gemeinden bzw. Sanitätskreisen verbrachten Zeiten im Zeitpunkte des Ausscheidens aus dem Dienststand weniger als volle fünf Jahre betragen.
 
 ## § 26
@@ -384,7 +384,7 @@ der Beschuldigte seinen Berufssitz hat,
 
 **§ 36**
 **Bestellung des Disziplinaranwaltes**
-Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die Disziplinarkommission und die Disziplinaroberkommission je einen Disziplinaranwalt und dessen Stellvertreter zu bestellen.
+Der Landeshauptmann hat aus dem Stande der rechtskundigen Landesbeamten für die Disziplinarkommission einen Disziplinaranwalt und dessen Stellvertreter zu bestellen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG40015916","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
