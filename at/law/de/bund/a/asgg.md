@@ -693,14 +693,14 @@ ZPO;
 § 64. Für Sozialrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40099719","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 65","id":"NOR40137611","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Gegenstand der Sozialrechtssachen**
 § 65. (1) Sozialrechtssachen sind Rechtsstreitigkeiten über
 - 1. den Bestand, den Umfang oder das Ruhen eines Anspruchs auf Versicherungs- oder Pflegegeldleistungen, soweit hiebei nicht die Versicherungszugehörigkeit, die Versicherungszuständigkeit, die Leistungszugehörigkeit oder die Leistungszuständigkeit in Frage stehen (§ 354 Z 1 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG beziehungsweise §§ 4 Abs. 2, 43 und 44 BPGG);
 - 2. die Pflicht zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung oder eines zu Unrecht empfangenen Pflegegeldes (§ 354 Z 2 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG beziehungsweise § 11 Abs. 3 zweiter Halbsatz und Abs. 4 BPGG sowie Z 6 bis 8 und §§ 89 und 91);
 - 3. Ersatzansprüche der Träger der Sozialhilfe (§ 354 Z 3 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, §§ 13 und 14 BPGG);
-- 4. den Bestand von Versicherungszeiten der Pensionsversicherung (§§ 247, 247a ASVG, §§ 117a, 117b GSVG, §§ 108a, 108b BSVG, §§ 46a, 46b NVG 1972), soweit diese Rechtsstreitigkeiten nicht Teil einer Rechtsstreitigkeit nach Z 1 sind (§ 354 Z 4 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG);
+- 4. den Bestand von Versicherungszeiten der Pensionsversicherung (§§ 247, 247a ASVG, §§ 117a, 117b GSVG, §§ 108a, 108b BSVG, §§ 46a, 46b NVG 1972), soweit diese Rechtsstreitigkeiten nicht Teil einer Rechtsstreitigkeit nach Z 1 sind (§ 354 Z 4 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG), sowie über Bestand und Umfang einer Kontoerstgutschrift sowie einer Ergänzungsgutschrift (§ 15 APG);
 - 5. die Kostenersatzpflicht eines Versicherungsträgers beziehungsweise eines Versicherten in einem Verfahren in Leistungssachen (§ 359 Abs. 2, 4 und 5 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG, § 30 BPGG, Z 6 bis 8);
 - 6. Ansprüche auf Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973;
 - 7. Ansprüche auf Insolvenz-Entgelt oder einen Vorschuß auf dieses nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977;
@@ -715,7 +715,7 @@ ZPO;
 (2) Diejenigen Bestimmungen dieses Bundesgesetzes, die sich auf Versicherungsleistungen beziehen, sind auch auf Leistungen nach dem BPGG anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12014378","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"§ 67","id":"NOR40150743","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
 
 **Verfahrensvoraussetzungen**
 § 67. (1) In einer Leistungssache nach § 65 Abs. 1 Z 1, 4 und 6 bis 8 sowie über die Kostenersatzpflicht eines Versicherungsträgers nach § 65 Abs. 1 Z 5 darf – vorbehaltlich des § 68 – vom Versicherten eine Klage nur erhoben werden, wenn der Versicherungsträger
