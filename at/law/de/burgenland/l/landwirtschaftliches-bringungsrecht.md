@@ -98,7 +98,7 @@ Soll ein Weg angelegt werden, so kann der Eigentümer der zu belastenden Liegens
 Ein landwirtschaftliches Bringungsrecht kann auch mehrere Berechtigten gemeinsam eingeräumt werden. In einem solchen Falle ist das Ausmaß zu bestimmen, in dem jeder Mitberechtigte zur Entschädigung der Eigentümer der belasteten Liegenschaften und zu den Kosten der Herstellung und Erhaltung der gemeinsamen Bringungsanlage beigetragen hat. Nötigenfalls sind Vorschriften über die Ausübung des Bringungsrechtes durch die einzelnen Mitberechtigten und über die Bestellung eines gemeinsamen Verwalters zu erlassen. Über Streitigkeiten, die aus der Gemeinsamkeit eines Bringungsrechtes, das durch ein Erkenntnis eingeräumt wurde, entstehen, entscheidet die Agrarbehörde.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12000234","since":"1949-07-23"} -->
+<!-- {"label":"§ 11","id":"LBG40015897","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Güterwegegenossenschaft.**
 **§ 11.**
@@ -161,7 +161,7 @@ Die Bestimmungen der §§ 1 - 5, § 6, Abs. 1 und 3, und §§ 8 - 13 finden auf 
 Gemäß Artikel III, § 1, des Bundesgesetzes vom 18. August 1932, BGBl. Nr. 259, findet auf landwirtschaftliche Seilwege im Sinne dieses Gesetzes mit Ausnahme jener, die eine der eisenbahnbehördlichen Bewilligung unterliegende Bahn in irgendeiner Weise kreuzen oder berühren oder auf den Grund einer solchen Eisenbahn ausmünden, das Eisenbahnkonzessionsgesetz, BGBl. Nr. 2 aus 1929, keine Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12000242","since":"1949-07-23"} -->
+<!-- {"label":"§ 19","id":"LBG40016017","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
 
 **III. Hauptstück.**
 **Behörden und Verfahren.**
@@ -195,16 +195,16 @@ Gemäß Artikel III, § 1, des Bundesgesetzes vom 18. August 1932, BGBl. Nr. 259
 In den Fällen des § 13 kommen die Vorschriften über das Verfahren zur Zusammenlegung land- und forstwirtschaftlicher Grundstücke zur Anwendung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12000246","since":"1949-07-23","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 23","id":"LBG40015899","since":"2014-01-01","amended_by":"LGBl. Nr. 4/1949"} -->
 
 **§ 23.**
 (1) Im Falle der Einräumung eines landwirtschaftlichen Bringungsrechtes als einer Grunddienstbarkeit ist die dem Eigentümer des dienenden Gutes nach § 6, Abs. 1, gebührende Entschädigung für die mit der Einräumung des Rechtes verbundene Wertverminderung vorher in barem zu erlegen oder diese Forderung im Falle ihrer Stundung samt einer entsprechenden Verzinsung auf dem herrschenden Gute pfandrechtlich sicherzustellen. Bei der bücherlichen Eintragung des Pfandrechtes ist die sichergestellte Forderung ausdrücklich als Entschädigung für ein landwirtschaftliches Bringungsrecht zu bezeichnen und das Grundstück anzuführen, das mit der Dienstbarkeit belastet wird. Das Pfandrecht zur Sicherstellung einer ausdrücklich als Entschädigung für die Einräumung eines landwirtschaftlichen Bringungsrechtes bezeichneten Forderung genießt den Vorrang vor allen anderen Privatpfandrechten.
 (2) Bestehen an der mit einem landwirtschaftlichen Bringungsrechte zu belastenden Liegenschaft dingliche Rechte dritter Personen, so ist die Entschädigung für die Wertverminderung - gleichviel ob sie sofort oder nach Einverleibung des Pfandrechtes geleistet wird - bei dem Bezirksgerichte zu erlegen, in dessen Sprengel sich das zu belastende Gut befindet. Der erlegte Betrag ist vom Bezirksgerichte in sinngemäßer Anwendung der Bestimmungen der Exekutionsordnung über die Verteilung des bei einer Zwangsversteigerung erzielten Meistbotes zur Befriedigung der Ansprüche der dinglich Berechtigten zu verwenden.
-(3) Von dem Erlage des Entschädigungsbetrages bei Gericht ist abzusehen, wenn die auf dem dienenden Gute einverleibten Hypotheken trotz der mit der Einräumung des Bringungsrechtes verbundenen Verminderung des Wertes dieser Liegenschaft die dem § 1374 a.b.G.B entsprechende Sicherheit behalten und andere dingliche Rechte in ihrer Sicherheit offenbar nicht gefährdet werden oder wenn alle dinglich Berechtigten auf den Erlag verzichten.
+(3) Von dem Erlage des Entschädigungsbetrages bei einem ordentlichen Gericht ist abzusehen, wenn die auf dem dienenden Gute einverleibten Hypotheken trotz der mit der Einräumung des Bringungsrechtes verbundenen Verminderung des Wertes dieser Liegenschaft die dem § 1374 a.b.G.B entsprechende Sicherheit behalten und andere dingliche Rechte in ihrer Sicherheit offenbar nicht gefährdet werden oder wenn alle dinglich Berechtigten auf den Erlag verzichten.
 (4) Die Einräumung eines landwirtschaftlichen Bringungsrechtes als eines bloß persönlichen Rechtes kann von der Bestellung einer Sicherheit für die mit der Ausübung des Bringungsrechtes verbundenen vermögensrechtlichen Nachteile abhängig gemacht werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40002109","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 24","id":"LBG40015900","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
 
 **Übertretungen und Strafen.**
 **§ 24.**
