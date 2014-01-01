@@ -13,10 +13,10 @@ language_status: "official"
 # Übertragung von Aufgaben gemäß § 7 Abs. 2 des BHG 2013
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40136349","since":"2012-02-16"} -->
+<!-- {"label":"§ 1","id":"NOR40162059","since":"2014-01-01","amended_by":"BGBl. II Nr. 88/2014"} -->
 
 § 1. Die in § 7 Abs. 2 des BHG 2013 genannten Aufgaben werden folgenden Organen übertragen und diese zu haushaltsführenden Stellen im Sinne des § 7 Abs. 2 des BHG 2013 bestimmt:
-- 1. die Präsidentin/der Präsident des Asylgerichtshofes;
+- 1. die Präsidentin/der Präsident des Bundesverwaltungsgerichtes;
 - 2. die Generaldirektorin/der Generaldirektor des Österreichischen Staatsarchivs.
 
 ## § 2
