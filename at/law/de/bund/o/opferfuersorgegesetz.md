@@ -48,7 +48,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (6) Bei Vorliegen besonderer Umstände kann auf Antrag der Opferfürsorgekommission (§ 17) der Bundesminister für Arbeit und Soziales die Nachsicht von den in Abs. 1 bis 4 und im § 4 Abs. 5 und 6 vorgesehenen Voraussetzungen erteilen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40019728","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40149287","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Begünstigungen, Fürsorge- und Entschädigungsmaßnahmen.**
 § 2. (1) Bis zu dem Zeitpunkte, in dem die staatsfinanziellen Bedingungen eine endgültige, dem Verdienste, beziehungsweise den Leiden der in § 1 genannten Opfer angemessene Regelung zulassen, werden Begünstigungen und Fürsorgemaßnahmen gewährt, und zwar:
@@ -68,16 +68,23 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
   - 2. entstandene Haft- und Gerichtskosten (§§ 13b und 13c);
   - 3. politische Maßregelung im öffentlichen Dienst (§ 13e);
   - 4. erlittene Freiheitsbeschränkungen und Berufsschäden (§§ 14, 14a bis c).
-(2) Die Bestimmungen der §§ 11a, 14, 18, 19 bis 22, 32, 35a, 46b, 49, 51 bis 54a, 55a bis 55c, 61, 62, 64, 91a, 113 und 113a Abs. 8 und 9 des Kriegsopferversorgungsgesetzes 1957 sind sinngemäß anzuwenden.
+(2) Die Bestimmungen der §§ 11a, 14, 18, 19 bis 22, 32, 35a, 46b, 49, 51 bis 54a, 55a bis 55c, 61, 62, 64, 91a, 91b, 93, 113 und 113a Abs. 8 und 9 des Kriegsopferversorgungsgesetzes 1957 sind sinngemäß anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40149288","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40149294","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Anmeldung und Verfahren.**
 § 3. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 59/2013)
 (2) Der Antrag auf Ausstellung einer Amtsbescheinigung oder eines Opferausweises sowie auf orthopädische Versorgung (§ 32 KOVG 1957) und Sterbegeld (§ 12a) ist beim Bundesamt für Soziales und Behindertenwesen einzubringen. Von Personen, die ihren dauernden Aufenthalt im Ausland haben, ist der Antrag bei der österreichischen Vertretungsbehörde, in deren Bereich der Antragsteller seinen Aufenthalt hat, oder beim Bundesamt für Soziales und Behindertenwesen einzubringen. Der Antragsteller hat die Voraussetzungen nach § 1 nachzuweisen.
 (3) Zugleich mit einem Antrag nach Abs. 2 können auch andere Ansprüche nach diesem Bundesgesetz beim Bundesamt für Soziales und Behindertenwesen geltend gemacht werden, soweit die Entscheidung über diese Ansprüche dem Bundesamt für Soziales und Behindertenwesen zusteht.
-(4) Über Anträge nach Abs. 2 und 3 entscheidet in erster Instanz das Bundesamt für Soziales und Behindertenwesen, in zweiter Instanz der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
+(4) Über Anträge nach Abs. 2 und 3 entscheidet das Bundesamt für Soziales und Behindertenwesen.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40149295","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+
+**Entscheidungen des Bundesverwaltungsgerichtes – Laienrichterbeteiligung**
+§ 3a. (1) Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Bundesverwaltungsgericht durch einen Senat, dem ein fachkundiger Laienrichter angehört.
+(2) Für die Bestellung des Laienrichters und von drei Ersatzrichtern, die über die für die Ausübung dieses Amtes erforderlichen rechtlichen Kenntnisse verfügen müssen, erstatten die in der Opferfürsorgekommission (§ 17) vertretenen Mitglieder der Opferverbände mit Mehrheitsbeschluss zeitgerecht vor der jeweiligen Bestellung den Vorschlag.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40136925","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
@@ -375,12 +382,13 @@ ab 1.1.2026: 732,30 €)
 (4) Von der Entschädigung sind Personen ausgeschlossen, die für die erlittene Haft einen Anspruch auf Entschädigung gegenüber einem anderen Staat haben.
 
 ## § 13d
-<!-- {"label":"§ 13d","id":"NOR40136928","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
+<!-- {"label":"§ 13d","id":"NOR40149289","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 § 13d. (1) Ansprüche nach den §§ 13a und 13b sind beim Bundesamt für Soziales und Behindertenwesen geltend zu machen; soweit im Abs. 4 nicht anderes bestimmt ist, gelten die Bestimmungen des § 3 Abs. 4.
 (2) Ansprüche nach § 13c sowie von im Ausland wohnhaften österreichischen Staatsbürgern sind bei der österreichischen Vertretungsbehörde, in deren Bereich die Anspruchswerber ihren Wohnsitz (Aufenthalt) haben, oder beim Bundesamt für Soziales und Behindertenwesen geltend zu machen. Die Anspruchswerber haben alle verfügbaren Nachweise für die Anspruchsberechtigung dem Antrag anzuschließen, in Ermangelung dieser Nachweise die für die Feststellung der Anspruchsberechtigung maßgeblichen Tatsachen bekanntzugeben und die in Betracht kommenden Beweismittel anzubieten.
 (3) Über Ansprüche nach Abs. 2 entscheidet das Bundesamt für Soziales und Behindertenwesen.
-(4) Über Berufungen gegen Entscheidungen nach Abs. 1 und Abs. 3 und über Anträge nach § 13a Abs. 3 entscheidet der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen nach Anhören der Opferfürsorgekommission (§ 17).
+(4) Über Beschwerden gegen Entscheidungen nach Abs. 1 und 3 entscheidet das Bundesverwaltungsgericht.
+(5) Über Anträge nach § 13a Abs. 3 entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen nach Anhören der Opferfürsorgekommission (§ 17).
 
 ## § 13e
 <!-- {"label":"§ 13e","id":"NOR12092786","since":"1953-08-20","amended_by":"BGBl. Nr. 109/1953"} -->
@@ -448,26 +456,26 @@ ab 1.1.2026: 732,30 €)
 Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bestimmung des § 11 Abs. 5 gewährt.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40136930","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
+<!-- {"label":"§ 15a","id":"NOR40149290","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Härteausgleich**
-§ 15a. (1) Sofern sich aus den Vorschriften dieses Bundesgesetzes besondere Härten ergeben, kann der Bundesminister für soziale Verwaltung nach Anhören der Opferfürsorgekommission (§ 17) einen Ausgleich gewähren.
+§ 15a. (1) Sofern sich aus den Vorschriften dieses Bundesgesetzes besondere Härten ergeben, kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Anhören der Opferfürsorgekommission (§17) einen Ausgleich gewähren. Gegen Bescheide des Bundesministers für Arbeit, Soziales und Konsumentenschutz kann eine Beschwerde beim Bundesverwaltungsgericht erhoben werden.
 (2) Wird der Ausgleich in monatlich wiederkehrenden Geldleistungen gewährt, hat die Bemessung und die erforderlichen Änderungen das Bundesamt für Soziales und Behindertenwesen nach den Vorschriften dieses Bundesgesetzes im Rahmen der vom Bundesminister für Arbeit, Soziales und Konsumentenschutz erteilten Bewilligung nach Anhören der Rentenkommission (§ 11c) durchzuführen.
-(3) Gegen die gemäß Abs. 2 erlassenen Bescheide des Bundesamtes für Soziales und Behindertenwesen steht das Recht der Berufung an den Bundesminister für Arbeit, Soziales und Konsumentenschutz zu.
+(3) Gegen die gemäß Abs. 2 erlassenen Bescheide des Bundesamtes für Soziales und Behindertenwesen steht das Recht der Beschwerde beim Bundesverwaltungsgericht zu.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40019749","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40149291","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Verfahrensbestimmungen.**
-§ 16. (1) Auf das Verfahren finden, soweit dieses Bundesgesetz nicht anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, Anwendung. Hinsichtlich der Anmeldung von Ansprüchen bei einer nicht zuständigen Behörde, bei einem Sozialversicherungsträger oder einem Gemeindeamt, der Berufungsfrist und der Einbringung der Berufung und im Fall der Abänderung oder Behebung eines Bescheides von Amts wegen gemäß § 68 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sowie für die Erlassung eines Bescheides als Folge einer solchen Verfügung gelten die Bestimmungen des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, sinngemäß.
+§ 16. (1) Hinsichtlich der Anmeldung von Ansprüchen bei einer nicht zuständigen Behörde, bei einem Sozialversicherungsträger oder einem Gemeindeamt, der Beschwerdefrist und der Einbringung der Beschwerde und im Fall der Abänderung oder Behebung eines Bescheides von Amts wegen gemäß § 68 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sowie für die Erlassung eines Bescheides als Folge einer solchen Verfügung gelten die Bestimmungen des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, sinngemäß.
 (2) Bescheide, die den materiellrechtlichen Bestimmungen dieses Bundesgesetzes widersprechen, leiden an einem mit Nichtigkeit bedrohten Fehler.
 (3) Die Verpflichtung zur Erlassung von Bescheiden über die Neubemessung von Versorgungsleistungen als Folge von Änderungen dieses Bundesgesetzes oder über die Anpassung von Versorgungsleistungen gemäß § 11a oder über die Neubemessung von Versorgungsleistungen infolge von gesetzlichen Änderungen bei Pensionen, Renten oder sonstigen Bezügen oder einer Pensions- oder Rentenanpassung oder der Anpassung von Einkommensbeträgen oder der Änderung der Bewertungssätze besteht nur, wenn dies der Versorgungsberechtigte innerhalb einer Frist von zwei Monaten nach der Auszahlung der geänderten Rente beantragt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40136931","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
+<!-- {"label":"§ 17","id":"NOR40149292","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Opferfürsorgekommission.**
-§ 17. (1) Beim Bundesministerium für soziale Verwaltung wird eine Opferfürsorgekommission gebildet. Die Mitglieder dieser Kommission und die erforderlichen Stellvertreter werden von der Bundesregierung bestellt. Die Opferfürsorgekommission hat die Aufgabe, den Bundesminister für soziale Verwaltung in Angelegenheiten der Durchführung dieses Bundesgesetzes zu beraten. Sie ist bei Entscheidungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen in Rentenangelegenheiten und bei der Vergabe von Mitteln aus der Sonderfürsorge in Notstandsfällen zu hören.
+§ 17. (1) Beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz wird eine Opferfürsorgekommission gebildet. Die Mitglieder dieser Kommission und die erforderlichen Stellvertreter werden von der Bundesregierung bestellt. Die Opferfürsorgekommission hat die Aufgabe, den Bundesminister für Arbeit, Soziales und Konsumentenschutz in Angelegenheiten der Durchführung dieses Bundesgesetzes zu beraten. Sie ist bei der Vergabe von Mitteln aus der Sonderfürsorge in Notstandsfällen zu hören.
 (2) Die Opferfürsorgekommission besteht aus acht Mitgliedern. Den Vorschlag für die Bestellung erstatten für:
 - a) je zwei Mitglieder (deren Stellvertreter) der Bundesminister für soziale Verwaltung und der Bundesminister für Finanzen aus dem Stand ihrer Beamten;
 - b) je ein Mitglied (dessen Stellvertreter) die Bundesleitungen der ÖVP-Kameradschaft der politisch Verfolgten, des Bundes sozialistischer Freiheitskämpfer und Opfer des Faschismus, des Bundesverbandes österreichischer Widerstandskämpfer und Opfer des Faschismus (KZ-Verband) und der Bundesverband der Israelitischen Kultusgemeinden Österreichs.
