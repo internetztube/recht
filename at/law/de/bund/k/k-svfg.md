@@ -213,7 +213,7 @@ werden wie folgt bestellt:
 (2) Solange die Beiträge auf der Basis einer vorläufigen Beitragsgrundlage gemäß § 25a GSVG entrichtet werden, leistet der Fonds vorläufige Beitragszuschüsse.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40141585","since":"2008-04-10","amended_by":"BGBl. I Nr. 71/2012"} -->
+<!-- {"label":"§ 17","id":"NOR40168060","since":"2014-01-01","amended_by":"BGBl. I Nr. 15/2015"} -->
 
 **Anspruchsvoraussetzungen**
 § 17. (1) Voraussetzung für die Leistung von Beitragszuschüssen sind:
@@ -257,10 +257,10 @@ Ab 1.1.2012 beträgt der Beitragszuschuss 1.560,-- jährlich, vgl. BGBl. II Nr. 
 (3) Der Anspruch auf Beitragszuschuss erlischt mit Wegfall der Anspruchsvoraussetzungen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40097166","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 20","id":"NOR40151964","since":"2014-01-01","amended_by":"BGBl. I Nr. 92/2013"} -->
 
 **Entscheidung über den Anspruch auf Beitragszuschuss**
-§ 20. (1) Über das Vorliegen der Voraussetzungen gemäß § 2 Abs. 1 stellt der Fonds in erster und letzter Instanz mit Bescheid das Bestehen des Anspruchs auf Beitragszuschuss dem Grunde nach fest. Auf das Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
+§ 20. (1) Über das Vorliegen der Voraussetzungen gemäß § 2 Abs. 1 stellt der Fonds mit Bescheid das Bestehen des Anspruchs auf Beitragszuschuss dem Grunde nach fest. Auf das Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden. Über Beschwerden gegen Bescheide des Fonds entscheidet das Bundesverwaltungsgericht.
 (2) Ist das Vorliegen einer der Voraussetzungen gemäß § 2 Abs. 1 strittig, hat der Geschäftsführer unverzüglich die zuständige Kurie zur Abgabe eines entsprechenden Gutachtens aufzufordern. Hat diese Kurie im Gutachten das Fehlen der Voraussetzungen festgestellt, so hat der Geschäftsführer auf schriftlich begründetes Verlangen des Antragstellers ein Gutachten der Berufungskurie einzuholen.
 (3) Der Bescheid gemäß Abs. 1 ist vom Fonds der Sozialversicherungsanstalt der gewerblichen Wirtschaft unverzüglich zu übermitteln.
 
@@ -285,22 +285,22 @@ Ab 1.1.2012 beträgt der Beitragszuschuss 1.560,-- jährlich, vgl. BGBl. II Nr. 
 (5) Das Erlöschen des Anspruchs gemäß Abs. 4 steht einer neuerlichen Antragstellung gemäß § 17 Abs. 1 Z 1 und Durchführung eines Verfahrens gemäß § 20 nicht entgegen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40122582","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
+<!-- {"label":"§ 22a","id":"NOR40151965","since":"2014-01-01","amended_by":"BGBl. I Nr. 92/2013"} -->
 
 **Meldung des Ruhens der selbständigen künstlerischen Erwerbstätigkeit**
 § 22a. (1) Nach dem GSVG pflichtversicherte Künstlerinnen/Künstler gemäß § 2 Abs. 1 können dem Fonds das Ruhen der selbständigen künstlerischen Erwerbstätigkeit melden, um die Ausnahme von der Pflichtversicherung gemäß § 4 Abs. 1 Z 9 GSVG zu bewirken. Die vom Fonds aufgelegten Formblätter sind zu verwenden.
-(2) Für Personen, die eine Meldung nach Abs. 1 erstattet haben und für die das Vorliegen der Voraussetzungen gemäß § 2 Abs. 1 nach § 20 Abs. 1 noch nicht festgestellt wurde, hat der Fonds in erster und letzter Instanz mit Bescheid festzustellen, ob die Voraussetzungen gemäß § 2 Abs. 1 vorliegen. Die §§ 17 Abs. 3 vorletzter und letzter Satz sowie 20 Abs. 2 sind sinngemäß anzuwenden.
+(2) Für Personen, die eine Meldung nach Abs. 1 erstattet haben und für die das Vorliegen der Voraussetzungen gemäß § 2 Abs. 1 nach § 20 Abs. 1 noch nicht festgestellt wurde, hat der Fonds mit Bescheid festzustellen, ob die Voraussetzungen gemäß § 2 Abs. 1 vorliegen. Die §§ 17 Abs. 3 vorletzter und letzter Satz sowie 20 Abs. 2 sind sinngemäß anzuwenden. Über Beschwerden gegen Bescheide des Fonds entscheidet das Bundesverwaltungsgericht.
 (3) Der Fonds übermittelt die Meldung des Ruhens der selbständigen künstlerischen Erwerbstätigkeit von Künsterinnen/Künstlern gemäß § 2 Abs. 1, die nach dem GSVG pflichtversichert sind, auf elektronischem Wege an die Sozialversicherungsanstalt der gewerblichen Wirtschaft.
 (4) Das Ruhen wird mit Ablauf des Kalendermonats wirksam, für den die Einstellung der künstlerischen Tätigkeit gemeldet wird, wobei eine Rückwirkung vor den Meldezeitpunkt ausgeschlossen ist. Das Ruhen endet mit Ablauf des Tages vor der Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit.
 (5) Die Künstlerin/der Künstler ist verpflichtet, dem Fonds die Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit unverzüglich zu melden. Der Fonds übermittelt diese Meldung auf elektronischem Wege an die Sozialversicherungsanstalt der gewerblichen Wirtschaft.
 (6) Für volle Kalendermonate des Ruhens der selbständigen künstlerischen Erwerbstätigkeit besteht kein Anspruch auf Beitragszuschuss.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40097169","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 23","id":"NOR40151966","since":"2014-01-01","amended_by":"BGBl. I Nr. 92/2013"} -->
 
 **Rückzahlung der Beitragszuschüsse**
 § 23. (1) Beitragszuschüsse, die über die Anspruchsberechtigung hinaus oder nach Wegfall des Anspruchs vom Fonds an die Sozialversicherungsanstalt geleistet wurden, sind vom Betroffenen dem Fonds innerhalb eines Monats nach Aufforderung rückzuzahlen. Das Gleiche gilt für vorläufige Beitragszuschüsse, die auf Basis der vorläufigen Beitragsgrundlage gemäß § 25a GSVG geleistet wurden. Ist der Anspruch auf Beitragszuschuss erloschen, da die Obergrenze der Einkünfte (§ 17 Abs. 1 Z 4 in Verbindung mit Abs. 6) überschritten oder die Untergrenze der Einkünfte (§ 17 Abs. 1 Z 2 in Verbindung mit Abs. 5 und 8) unterschritten wurde, so besteht die Rückzahlungsverpflichtung nur in der Höhe des Betrages, in dem die Obergrenze überschritten oder die Untergrenze unterschritten wurde.
-(2) Die Verpflichtung zur Rückzahlung ist auf Antrag des Betroffenen vom Fonds mit Bescheid festzusetzen. Der Fonds entscheidet in erster und letzter Instanz. Auf das Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
+(2) Die Verpflichtung zur Rückzahlung ist auf Antrag des Betroffenen vom Fonds mit Bescheid festzusetzen. Über Beschwerden gegen Bescheide des Fonds entscheidet das Bundesverwaltungsgericht.
 (3) Der Fonds darf auf Ersuchen des Betroffenen die Rückzahlungsforderung stunden oder deren Zahlung in Raten bewilligen, wenn
 - 1. die sofortige oder die sofortige volle Entrichtung des fälligen Rückforderungsbetrages für den Betroffenen mit erheblichen Härten verbunden wäre und
 - 2. die Einbringlichkeit der Rückforderung durch eine solche Zahlungserleichterung nicht gefährdet wird.
