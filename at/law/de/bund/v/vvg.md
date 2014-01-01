@@ -13,7 +13,7 @@ language_status: "official"
 # Verwaltungsvollstreckungsgesetz 1991
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40148238","since":"2012-09-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40148244","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Allgemeine Grundsätze**
 § 1. (1) Vorbehaltlich des § 3 Abs. 3 obliegt den Bezirksverwaltungsbehörden
@@ -42,11 +42,11 @@ einzuleiten.
 (2) Geldleistungen dürfen nur insoweit zwangsweise eingebracht werden, als dadurch der notwendige Unterhalt des Verpflichteten und der Personen, für die er nach dem Gesetz zu sorgen hat, nicht gefährdet wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40024061","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40148239","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Eintreibung von Geldleistungen**
 § 3. (1) Die Verpflichtung zu einer Geldleistung ist in der Weise zu vollstrecken, daß die Vollstreckungsbehörde durch das zuständige Gericht nach den für das gerichtliche Exekutionsverfahren geltenden Vorschriften die Eintreibung veranlaßt. In diesem Fall schreitet die Vollstreckungsbehörde namens des Berechtigten als betreibenden Gläubigers ein. Die Vollstreckungsbehörde kann die Eintreibung unter sinngemäßer Anwendung der Vorschriften über die Einbringung und Sicherung der öffentlichen Abgaben selbst vornehmen, wenn dies im Interesse der Raschheit und der Kostenersparnis gelegen ist.
-(2) Bescheide und Rückstandsausweise, die von der erkennenden oder verfügenden Stelle oder von der Vollstreckungsbehörde mit der Bestätigung versehen sind, daß sie einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegen, sind Exekutionstitel im Sinne des § 1 EO. Einwendungen gegen den Anspruch im Sinne des § 35 EO sind bei der Stelle anzubringen, von der der Exekutionstitel ausgegangen ist.
+(2) Der Vollstreckungstitel muss mit einer Bestätigung der Stelle, von der er ausgegangen ist, oder der Vollstreckungsbehörde versehen sein, dass er einem die Vollstreckbarkeit hemmenden Rechtszug nicht mehr unterliegt (Vollstreckbarkeitsbestätigung). Einwendungen gegen den Anspruch im Sinne des § 35 der Exekutionsordnung – EO, RGBl. Nr. 79/1896, sind bei der Stelle zu erheben, von der der Vollstreckungstitel ausgegangen ist.
 (3) Natürliche Personen, juristische Personen des Privatrechts sowie der Bund, die Länder und die Gemeinden können die Eintreibung einer Geldleistung unmittelbar beim zuständigen Gericht beantragen. Andere juristische Personen des öffentlichen Rechts können dies nur, soweit ihnen zur Eintreibung einer Geldleistung die Einbringung im Verwaltungsweg (politische Exekution) gewährt ist.
 
 ## § 4
@@ -73,10 +73,10 @@ einzuleiten.
 (2) Bei der Vollziehung der Haft sind die §§ 360 bis 362 und 365 EO sinngemäß anzuwenden. Wird die Haft durch die Gerichte vollzogen, so sind die damit verbundenen Kosten durch die Gerichte nach den für die Einbringung der Kosten des Vollzuges gerichtlicher Strafen bestehenden Vorschriften vom Verpflichteten einzutreiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12065017","since":"1995-07-01","amended_by":"BGBl. Nr. 472/1995"} -->
+<!-- {"label":"§ 7","id":"NOR40148240","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **c) Anwendung unmittelbaren Zwanges**
-§ 7. Sofern die Gesetze nicht anderes bestimmen, kann der einem Bescheid entsprechende Zustand durch Anwendung unmittelbaren Zwanges hergestellt werden, wenn dies auf andere Weise nicht oder nicht rechtzeitig möglich ist. Im Fall der Festnahme ist der Festgenommene ehestens, womöglich bei seiner Festnahme, in einer ihm verständlichen Sprache über die Gründe seiner Festnahme zu unterrichten. Für diese Festnahme gilt weiters § 36 Abs. 2 und 3 VStG.
+§ 7. Sofern die Gesetze nicht anderes bestimmen, kann der einem Vollstreckungstitel entsprechende Zustand durch Anwendung unmittelbaren Zwanges hergestellt werden, wenn dies auf andere Weise nicht oder nicht rechtzeitig möglich ist. Im Fall der Festnahme ist der Festgenommene ehestens, womöglich bei seiner Festnahme, in einer ihm verständlichen Sprache über die Gründe seiner Festnahme zu unterrichten. Für diese Festnahme gilt weiters § 36 Abs. 2 und 3 VStG.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12063184","since":"1991-02-01"} -->
@@ -94,23 +94,14 @@ einzuleiten.
 (3) Unter den gesetzlichen Voraussetzungen kann die Vollstreckungsbehörde nötigenfalls auch die Mitwirkung des Bundesheeres in Anspruch nehmen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40139127","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40148241","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Verfahren**
-§ 10. (1) Auf das Vollstreckungsverfahren sind, soweit sich aus diesem Bundesgesetz nicht anderes ergibt, der I. Teil, hinsichtlich der Rechtsmittelbelehrung die §§ 58 Abs. 1 und 61, § 61a und der IV. Teil mit Ausnahme der §§ 67a bis 67h des AVG sinngemäß anzuwenden. Im Verfahren vor dem unabhängigen Verwaltungssenat sind ferner die §§ 51 bis 51i VStG und, soweit sich aus dem VStG nicht anderes ergibt, die für dieses Verfahren geltenden Bestimmungen des AVG anzuwenden.
-(2) Die Berufung gegen eine nach diesem Bundesgesetz erlassene Vollstreckungsverfügung kann nur ergriffen werden, wenn
-- 1. die Vollstreckung unzulässig ist oder
-- 2. die Vollstreckungsverfügung mit dem zu vollstreckenden Bescheid nicht übereinstimmt oder
-- 3. die angeordneten oder angewendeten Zwangsmittel im Gesetz nicht zugelassen sind oder mit § 2 im Widerspruch stehen.
-(3) Die Berufung hat keine aufschiebende Wirkung. Sie geht
-- 1. in einer Angelegenheit der Sicherheitsverwaltung an die Landespolizeidirektion,
-- 2. in einer sonstigen Angelegenheit der Bundesverwaltung an den Landeshauptmann und
-- 3. in einer Angelegenheit der Landesverwaltung an die Landesregierung,
-- 4. im Verfahren wegen Verwaltungsübertretungen jedoch an den unabhängigen Verwaltungssenat (§ 51 VStG).
-Die demnach zuständige Behörde entscheidet endgültig.
+§ 10. (1) Auf das Vollstreckungsverfahren sind, soweit sich aus diesem Bundesgesetz nicht anderes ergibt, der I. Teil, hinsichtlich der Rechtsmittelbelehrung die §§ 58 Abs. 1 und 61 und der 2. und 3. Abschnitt des IV. Teiles des AVG sinngemäß anzuwenden.
+(2) Die Beschwerde beim Verwaltungsgericht gegen die Vollstreckungsverfügung hat keine aufschiebende Wirkung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40148242","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40148246","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Kosten**
 § 11. (1) Die Kosten der Vollstreckung fallen dem Verpflichteten zur Last und sind gemäß § 3 einzutreiben.
