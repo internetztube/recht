@@ -50,9 +50,9 @@ language_status: "official"
 § 7. Dem Antrag auf Zulassung zu den Teilprüfungen der Notariatsprüfung sind beizuschließen Geburtsurkunde, Staatsbürgerschaftsnachweis, Nachweis des Abschlusses eines Studiums des österreichischen Rechts (§ 6a NO), die Bestätigung der Notariatskammer über die praktische Verwendung des Prüfungswerbers und über die Teilnahme an den für Notariatskandidaten verbindlichen Ausbildungsveranstaltungen, der Beleg über die Einzahlung der Prüfungsgebühr, dem Antrag auf Zulassung zur zweiten Teilprüfung auch das Zeugnis über die erste Teilprüfung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12034191","since":"1988-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40155626","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 8. Gegen die Nichtzulassung zu den Teilprüfungen der Notariatsprüfung steht dem Prüfungswerber das Recht auf Berufung an den Bundesminister für Justiz zu. Das gleiche gilt, wenn ein Antrag nach § 6 zweiter Satz abgelehnt wird. § 138 Abs. 2 und 4 der Notariatsordnung sind sinngemäß anzuwenden.
+§ 8. Gegen die Nichtzulassung zu den Teilprüfungen der Notariatsprüfung steht dem Prüfungswerber das Recht auf Beschwerde an das Bundesverwaltungsgericht zu. Das gleiche gilt, wenn ein Antrag nach § 6 zweiter Satz abgelehnt wird.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12034192","since":"1988-01-01"} -->
