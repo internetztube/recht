@@ -611,8 +611,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (Anm.: Z 2 aufgehoben durch Art. I Z 17 lit. c, BGBl. Nr. 31/1973)
 - 3. die Betriebskrankenkassen
   - a) für Beschäftigte in Betrieben, für die sie errichtet sind, und für die in den Einrichtungen der Betriebskrankenkassen zur Krankenbehandlung Beschäftigten; ersteren gleichzuhalten sind bezüglich der Betriebskrankenkasse der Wiener Verkehrsbetriebe die Bediensteten der WIENER LINIEN GmbH Co KG sowie die dieser Gesellschaft zur Dienstleistung zugewiesenen, in einem durch Vertrag begründeten Dienstverhältnis zur Gemeinde Wien stehenden Beschäftigten; die Betriebskrankenkasse voestalpine Bahnsysteme für Beschäftigte in den Beteiligungsgesellschaften der Division Bahnsysteme, sofern nicht eine andere Betriebskrankenkasse sachlich zuständig ist, und für die in den Einrichtungen der Betriebskrankenkasse Beschäftigten;
-  - b) für die Bezieher einer Rente aus einer Pensionsversicherung, soweit nicht die Rente von der Versicherungsanstalt für Eisenbahnen und Bergbau ausgezahlt wird, und zwar die Betriebskrankenkasse, die für die Krankenversicherung in der letzten Beschäftigung vor dem Entstehen des Rentenanspruches zuständig war, wenn aber der Bezieher der Rente im Zeitpunkt des Entstehens des Rentenanspruches selbstversichert war, nur unter der Voraussetzung, daß diese Selbstversicherung bei der Betriebskrankenkasse bestanden hat;
-  - c) für die Bezieher einer Pension aus der Pensionsversicherung der Angestellten, wenn die Betriebskrankenkasse für die Krankenversicherung in der letzten Beschäftigung vor dem Entstehen des Pensionsanspruches zuständig war oder wäre;
+  - b) für Bezieher/innen einer Pension aus einer Pensionsversicherung sowie für Bezieher/innen von Rehabilitationsgeld, soweit nicht die Pension oder das Rehabilitationsgeld von der Versicherungsanstalt für Eisenbahnen und Bergbau ausgezahlt wird, und zwar die Betriebskrankenkasse, die für die Krankenversicherung in der letzten Beschäftigung vor dem Entstehen des Pensions- oder Rehabilitationsgeldanspruches zuständig war, wenn aber die pensionsbeziehende Person im Zeitpunkt des Entstehens des Pensionsanspruches selbstversichert war, nur unter der Voraussetzung, dass diese Selbstversicherung bei der Betriebskrankenkasse bestanden hat;
+  - c) für Bezieher/innen einer Pension aus der Pensionsversicherung der Angestellten sowie für Bezieher/innen von Rehabilitationsgeld, wenn die Betriebskrankenkasse für die Krankenversicherung in der letzten Beschäftigung vor dem Entstehen des Pensions- oder Rehabilitationsgeldanspruches zuständig war oder wäre;
   - d) für Personen, die unmittelbar vor Antritt des ordentlichen oder außerordentlichen Präsenzdienstes die Voraussetzungen der lit. a erfüllt hatten;
 - 4. die Versicherungsanstalt für Eisenbahnen und Bergbau
   - a) für die bei Eisenbahnen im Sinne des 1. Teiles des Eisenbahngesetzes 1957, BGBl. Nr. 60, Beschäftigten, soweit diese Eisenbahnen – unabhängig von der Rechtsform des Betriebes bzw. Unternehmens – dem öffentlichen Verkehr dienen und Personen oder Sachgüter befördern, soweit nicht eine Betriebskrankenkasse zuständig ist;
@@ -620,8 +620,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
   - c) für Beschäftigte in einem Betrieb, an dem ein Unternehmen im Sinne der lit. a oder lit. b zu mehr als 25% beteiligt ist oder auf maßgebliche Aufgaben der Geschäftsführung wesentlichen Einfluss hat, und zwar unabhängig von der Rechtsform dieses Betriebes; umfasst sind sowohl Eigenbetriebe als auch solche Hilfseinrichtungen, die dem Bau, Betrieb und Verkehr dienen und in einer organisatorischen oder rechtlichen sowie funktionalen Verbindung zum Eisenbahnunternehmen stehen;
   - d) für am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigte Dienstnehmer/innen, auch wenn ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges auf ein anderes Unternehmen übergehen oder solange sie bei einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen oder einer Rechtsnachfolgerin eines dieser Unternehmen oder bei einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, beschäftigt sind;
   - e) für bei der Versicherungsanstalt für Eisenbahnen und Bergbau Beschäftigte;
-  - f) für Bezieher(innen) einer Pension aus einer Pensionsversicherung nach diesem Bundesgesetz, wenn die Pension von der Versicherungsanstalt für Eisenbahnen und Bergbau ausbezahlt wird, und für Bezieher(innen) einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung bei einem der im § 479 genannten Institute.
-  - g) für Bezieher(innen) einer Pension aus der Pensionsversicherung der Angestellten, wenn die Versicherungsanstalt für Eisenbahnen und Bergbau für die Krankenversicherung in der letzten Beschäftigung vor dem Entstehen des Pensionsanspruches zuständig war oder gewesen wäre;
+  - f) für Bezieher/innen einer Pension aus einer Pensionsversicherung nach diesem Bundesgesetz sowie für Bezieher/innen von Rehabilitationsgeld, wenn die Pension oder das Rehabilitationsgeld von der Versicherungsanstalt für Eisenbahnen und Bergbau ausgezahlt wird, und für Bezieher/innen einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung bei einem der im § 479 genannten Institute.
+  - g) für Bezieher/innen einer Pension aus der Pensionsversicherung der Angestellten sowie für Bezieher/innen von Rehabilitationsgeld, wenn die Versicherungsanstalt für Eisenbahnen und Bergbau für die Krankenversicherung in der letzten Beschäftigung vor dem Entstehen des Pensions- oder Rehabilitationsgeldanspruches zuständig war oder gewesen wäre;
   - h) für Personen, die unmittelbar vor dem Antritt des ordentlichen oder außerordentlichen Präsenzdienstes eine der Voraussetzungen der lit. a bis d, h oder i erfüllt hatten;
   - i) für in knappschaftlichen Betrieben (§ 15 Abs. 2 und 3) Beschäftigte;
   - j) für nach § 15 Abs. 4 zur knappschaftlichen Pensionsversicherung gehörende Personen;
@@ -965,11 +965,14 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln seiner Mit
 - 11. für die nach § 8 Abs. 1 Z 2 lit. a pflichtversicherten Wochengeld-Anspruchsberechtigten dem Krankenversicherungsträger;
 - 12. für die nach § 8 Abs. 1 Z 2 lit. b pflichtversicherten Personen dem Arbeitsmarktservice;
 - 13. für die nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten BezieherInnen von Krankengeld dem Krankenversicherungsträger;
+- 13a. für die nach § 8 Abs. 1 Z 1 lit. d und Z 2 lit. c pflichtversicherten BezieherInnen von Rehabilitationsgeld dem Pensionsversicherungsträger;
 - 14. für die nach § 8 Abs. 1 Z 2 lit. d pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden dem Bundesministerium für Landesverteidigung;
 - 15. für die nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivil- oder Auslandsdienstleistenden dem Bundesministerium für Inneres;
 - 16. für die nach § 8 Abs. 1 Z 2 lit. f pflichtversicherten BezieherInnen von Übergangsgeld dem Unfall- oder Pensionsversicherungsträger;
 - 17. für die nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden dem Krankenversicherungsträger;
-- 18. für die nach § 8 Abs. 1 Z 2 lit. i pflichtversicherten Fremdsprachenassistentinnen und Fremdsprachenassistenten dem Bundesministerium für Unterricht, Kunst und Kultur.
+- 18. für die nach § 8 Abs. 1 Z 2 lit. i pflichtversicherten Fremdsprachenassistentinnen und Fremdsprachenassistenten dem Bundesministerium für Unterricht, Kunst und Kultur;
+- 19. für die nach § 8 Abs. 1 Z 2 lit. j pflichtversicherten BezieherInnen eines aliquoten Pflegekarenzgeldes dem Bundesamt für Soziales und Behindertenwesen;
+- 20. für die nach § 8 Abs. 1 Z 5 pflichtversicherten BezieherInnen eines Überbrückungsgeldes der BauarbeiterUrlaubs- und Abfertigungskasse.
 (2) § 35 Abs. 3 gilt entsprechend.
 (3) Die im § 4 Abs. 1 Z 6 genannten Vorstandsmitglieder (Geschäftsleiter) sowie die den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen (§ 4 Abs. 1 Z. 7) haben die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten. Die Bestimmungen der §§ 33 Abs. 1 und 34 Abs. 1 sind hiebei entsprechend anzuwenden.
 
@@ -1026,6 +1029,7 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 (2) Abs. 1 gilt auch für Personen,
 - 1. die eine Leistung aus einem Versicherungsfall des Alters, der geminderten Arbeitsfähigkeit oder des Todes beantragt haben, wenn sie vom Versicherungsträger nachweislich über den Umfang ihrer Meldeverpflichtung belehrt wurden;
 (Anm.: Z 2 aufgehoben durch BGBl. I Nr. 71/2003)
+(3) Durch die Krankenordnung sind nähere Regelungen über die Meldungen nach Abs. 1 Z 1 zu treffen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40154273","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
@@ -1117,21 +1121,23 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
   - b) bei Bezug von Notstandshilfe oder erweiterter Überbrückungshilfe sowie bei Nichtbezug von Notstandshilfe oder erweiterter Überbrückungshilfe ausschließlich wegen Anrechnung des Einkommens des Partners/der Partnerin 92% des Wertes nach lit. a;
   - c) bei Ruhen des Anspruches auf Arbeitslosengeld oder Überbrückungshilfe oder Notstandshilfe oder erweiterte Überbrückungshilfe für Zeiten des Anspruches auf Urlaubsentschädigung nach § 16 Abs. 1 lit. l AlVG, in denen keine Pflichtversicherung in der Sozialversicherung besteht, 70% des durchschnittlichen monatlichen Entgelts (§ 49), ermittelt aus der letzten vor dem Ruhen liegenden Jahresbeitragsgrundlage;
   - d) bei Bezug einer Sonderunterstützung nach dem Sonderunterstützungsgesetz oder eines Bildungsteilzeitgeldes oder einer Beihilfe zur Deckung des Lebensunterhaltes (auch in Form eines Fachkräftestipendiums) diese Geldleistung;
-- 14. bei den nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten BezieherInnen von Krankengeld das Dreißigfache der Bemessungsgrundlage nach § 125 oder – soweit es sich um Krankengeldbezug von Personen nach § 8 Abs. 1 Z 2 lit. b handelt – das für die jeweilige Leistung nach Z 13 lit. a bis d Geltende oder – soweit es sich um den Krankengeldbezug von Selbstversicherten handelt, die nach § 19a Abs. 6 als Pflichtversicherte gelten – der Betrag nach § 5 Abs. 2 Z 2,
-- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 614,32 €;
+- 14. bei den nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten Bezieher/inne/n von Krankengeld sowie den nach § 8 Abs. 1 Z 1 lit. d pflichtversicherten Bezieher/inne/n von Rehabilitationsgeld das Dreißigfache der Bemessungsgrundlage nach § 125 oder – soweit es sich um Krankengeldbezug von Personen nach § 8 Abs. 1 Z 2 lit. b handelt – das für die jeweilige Leistung nach Z 13 lit. a bis d Geltende oder – soweit es sich um den Krankengeldbezug von Selbstversicherten handelt, die nach § 19a Abs. 6 als Pflichtversicherte gelten – der Betrag nach § 5 Abs. 2 Z 2,
+- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 649,84 €;
 - 15a. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. bb pflichtversicherten Ausbildungsdienst Leistenden, 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001;
-- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivil- oder Auslandsdienstleistenden 1 614,32 €;
+- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivil- oder Auslandsdienstleistenden 1 649,84 €;
 - 17. bei den nach § 8 Abs. 1 Z 2 lit. f pflichtversicherten ÜbergangsgeldbezieherInnen das Übergangsgeld;
-- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 614,32 €.
+- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 649,84 €;
+- 19. bei den nach § 8 Abs. 1 Z 2 lit. j Pflichtversicherten das aliquote Pflegekarenzgeld sowie die Kinderzuschläge nach § 21c des Bundespflegegeldgesetzes;
+- 20. bei den nach § 8 Abs. 1 Z 5 Pflichtversicherten das Überbrückungsgeld.
 An die Stelle des in den Z 15, 16 und 18 genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (2) Beitragszeitraum ist der Kalendermonat, der einheitlich mit 30 Tagen anzunehmen ist. Bei geringfügigen Beschäftigungsverhältnissen gemäß § 5 Abs. 2 ist Beitragszeitraum das Kalenderjahr. Ausgenommen hievon sind Fälle einer glaubhaft gemachten Vollversicherung bei doppelter oder mehrfacher geringfügiger Beschäftigung sowie einer besonderen Formalversicherung gemäß § 471g, bei denen für den Versicherten Beitragszeitraum der Kalendermonat ist. Aus Gründen der Verwaltungsvereinfachung oder wenn dies zur Sicherung des Beitragseinzuges erforderlich ist, kann die Satzung des Trägers der Krankenversicherung auch längere Beitragszeiträume bis zu einem Vierteljahr bestimmen.
 (3) Der Versicherungsträger kann nach Anhörung der in Betracht kommenden Interessenvertretungen der Dienstnehmer und der Dienstgeber festsetzen, daß bei bestimmten Gruppen von Versicherten, die üblicherweise Trinkgelder erhalten, diese Trinkgelder der Bemessung der Beiträge pauschaliert zugrunde zu legen sind. Die Festsetzung hat unter Bedachtnahme auf die durchschnittliche Höhe der Trinkgelder, wie sie erfahrungsgemäß den Versicherten in dem betreffenden Erwerbszweig zufließen, zu erfolgen. Bei der Festsetzung ist auf Umstände, die erfahrungsgemäß auf die Höhe der Trinkgelder Einfluß haben (zB regionale Unterschiede, Standort und Größe der Betriebe, Art der Tätigkeit) Bedacht zu nehmen. Derartige Festsetzungen sind im Internet zu verlautbaren und haben sodann verbindliche Wirkung.
 (4) Zur allgemeinen Beitragsgrundlage gehören bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z 4 und 5) nicht Bezüge im Sinne des § 49 Abs. 3 und 4.
 (5) Die allgemeine Beitragsgrundlage erhöht sich um den Betrag der auf den Versicherten entfallenden Beiträge zu einer nach diesem Bundesgesetz geregelten Versicherung sowie der auf den Versicherten entfallenden Abgaben, soweit diese vom Dienstgeber zur Zahlung übernommen werden.
 (6) Als täglicher Arbeitsverdienst ist anzunehmen:
-- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 der Betrag von 65,39 €;
-- b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 34,16 €;
-- c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 24,28 €.
+- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 und bei Pflichtversicherten nach § 8 Abs. 1 Z 2, die Umschulungsgeld beziehen, der Betrag von 66,83 €;
+- b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 34,91 €;
+- c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 24,81 €.
 An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (7) Im Falle einer abweichenden Vereinbarung der Arbeitszeit gilt das Entgelt für jene Zeiträume als erworben, die der Versicherte eingearbeitet hat. Dies gilt auch dann, wenn bei Durchrechnung der Normalarbeitszeit gemäß § 4 Abs. 4 und 6 des Arbeitszeitgesetzes festgelegt ist, daß der Dienstnehmer nach der jeweils tatsächlich geleisteten Arbeitszeit entlohnt wird.
 (8) Gebührt Versicherten gemäß § 4 Abs. 4 der Arbeitsverdienst für längere Zeiträume als einen Kalendermonat, so ist der im Beitragszeitraum gebührende Arbeitsverdienst durch Teilung des gesamten Arbeitsverdienstes durch die Anzahl der Kalendermonate der Pflichtversicherung auf Grund der Tätigkeit (Leistungserbringung) zu ermitteln. Dabei sind Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
@@ -1210,17 +1216,20 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 - 28. pauschale Reiseaufwandsentschädigungen, die Sportvereine (Sportverbände) an SportlerInnen oder Schieds(wettkampf)richterInnen oder SportbetreuerInnen (z. B. TrainerInnen, Masseure und Masseurinnen) leisten, und zwar bis zu 60 € pro Einsatztag, höchstens aber 540 € pro Kalendermonat der Tätigkeit, sofern diese nicht den Hauptberuf und die Hauptquelle der Einnahmen bildet und Steuerfreiheit nach § 3 Abs. 1 Z 16c zweiter Satz EStG 1988 zusteht.
 (4) Der Hauptverband kann, wenn dies zur Wahrung einer einheitlichen Beurteilung der Beitragspflicht bzw. Beitragsfreiheit von Bezügen dient, nach Anhörung der Interessenvertretungen der Dienstnehmer und Dienstgeber feststellen, ob und inwieweit Bezüge im Sinne des Abs. 3 Z 1, 2, 6 oder 11 nicht als Entgelt im Sinne des Abs. 1 gelten. Die Feststellung hat auch das Ausmaß (Höchstausmaß) der Bezüge bzw. Bezugsteile zu enthalten, das nicht als Entgelt im Sinne des Abs. 1 gilt. Derartige Feststellungen sind im Internet zu verlautbaren und für alle Sozialversicherungsträger und Behörden verbindlich. Die Feststellungen sind rückwirkend ab dem Wirksamkeitsbeginn der zugrundeliegenden Regelungen im Sinne des Abs. 3 vorzunehmen.
 (5) Die Bestimmungen der Abs. 1 bis 4 sind auf den Arbeitsverdienst der im § 44 Abs. 1 Z. 4 bezeichneten Personen sinngemäß anzuwenden. Die besonderen Lohnzuschläge (Unkostenzuschläge) gelten jedoch bei den Heimarbeitern, soweit sie 10 v. H. des Entgelts nicht übersteigen, bei den den Heimarbeitern arbeitsrechtlich gleichgestellten Personen (Zwischenmeister, Stückmeister), soweit sie 25 v. H. des Entgelts nicht übersteigen, nicht als Entgelt im Sinne der Abs. 1 und 2. Bei den Zwischenmeistern (Stückmeistern) gelten ferner die Beträge, die von diesen Personen an die in ihrem Betrieb beschäftigten Dienstnehmer und Heimarbeiter als Arbeitslohn gezahlt werden, ferner die Dienstgeberanteile am Sozialversicherungsbeitrag (Arbeitslosenversicherungsbeitrag), der Dienstgeberanteil am Wohnbauförderungsbeitrag, der Dienstgeberbeitrag nach den besonderen Vorschriften über den Familienlastenausgleich und der Entgeltfortzahlungsbeitrag nach dem Entgeltfortzahlungsgesetz nicht als Entgelt im Sinne der Abs. 1 und 2. Über das im zweiten Satz bestimmte Ausmaß hinaus werden besondere Lohnzuschläge (Unkostenzuschläge) nur dann als nicht zum Entgelt gehörend anerkannt, wenn und insoweit sich dies auf Grund von Nachweisungen im Einzelfall bei sinngemäßer Anwendung des Abs. 3 als gerechtfertigt erweist.
-(6) Die Versicherungsträger und die Verwaltungsbehörden sind an rechtskräftige Entscheidungen der Gerichte, in denen Entgeltansprüche des Dienstnehmers (Lehrlings) festgestellt werden, gebunden. Dieser Bindung steht die Rechtskraft der Beitragsvorschreibung nicht entgegen. Diese Bindung tritt nicht ein, wenn der gerichtlichen Entscheidung kein streitiges Verfahren vorangegangen ist oder ein Anerkenntnisurteil gefällt oder ein gerichtlicher Vergleich geschlossen wurde. Die Gerichte erster Instanz haben je eine Ausfertigung der rechtskräftigen Entscheidungen über Entgeltansprüche von Dienstnehmern (Lehrlingen) binnen vier Wochen ab Rechtskraft an die Gebietskrankenkasse jenes Landes zu übersenden, in dem der Sitz des Gerichtes liegt; gleiches gilt für gerichtliche Vergleiche über die genannten Ansprüche.
+(6) Die Versicherungsträger, die Verwaltungsbehörden, das Bundesverwaltungsgericht und die Landesverwaltungsgerichte sind an rechtskräftige Entscheidungen der Gerichte, in denen Entgeltansprüche des Dienstnehmers (Lehrlings) festgestellt werden, gebunden. Dieser Bindung steht die Rechtskraft der Beitragsvorschreibung nicht entgegen. Diese Bindung tritt nicht ein, wenn der gerichtlichen Entscheidung kein streitiges Verfahren vorangegangen ist oder ein Anerkenntnisurteil gefällt oder ein gerichtlicher Vergleich geschlossen wurde. Die Gerichte erster Instanz haben je eine Ausfertigung der rechtskräftigen Entscheidungen über Entgeltansprüche von Dienstnehmern (Lehrlingen) binnen vier Wochen ab Rechtskraft an die Gebietskrankenkasse jenes Landes zu übersenden, in dem der Sitz des Gerichtes liegt; gleiches gilt für gerichtliche Vergleiche über die genannten Ansprüche.
 (7) Der Bundesminister für Arbeit, Gesundheit und Soziales kann nach Anhörung des Hauptverbandes und der Interessenvertretungen der Dienstnehmer und der Dienstgeber für folgende Gruppen von Dienstnehmern und ihnen gleichgestellte Personen gemäß § 4 Abs. 4 feststellen, ob und inwieweit pauschalierte Aufwandsentschädigungen nicht als Entgelt im Sinne des Abs. 1 gelten, sofern die jeweilige Tätigkeit nicht den Hauptberuf und die Hauptquelle der Einnahmen bildet:
 - 1. im Sport- und Kulturbereich Beschäftigte;
-- 2. Lehrende an Einrichtungen, die vorwiegend Erwachsenenbildung im Sinne des § 1 Abs. 2 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, betreiben;
+- 2. Lehrende an Einrichtungen, die
+  - a) vorwiegend Erwachsenenbildung im Sinne des § 1 Abs. 2 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, betreiben;
+  - b) vom Arbeitsmarktservice mit der Erbringung von Dienstleistungen betraut sind, hinsichtlich dieser Dienstleistungen;
+die in der Kundmachung BGBl. II Nr. 228/2001 genannten Einrichtungen einschließlich ihrer Institutionen gelten jedenfalls als Einrichtungen nach lit. a;
 - 3. Beschäftigte, die in Unternehmen, die mindestens wöchentlich erscheinende periodische Druckwerke, die auf Grund ihres Inhaltes über den Kreis der reinen Fachpresse hinausreichen sowie vorwiegend der politischen, allgemeinen, wirtschaftlichen und kulturellen Information und Meinungsbildung dienen und weder Kundenzeitschriften noch Presseorgane von Interessenvertretungen sein dürfen, herstellen oder vertreiben, diese periodischen Druckwerke vertreiben oder zustellen.
 (8) Au-pair-Kräfte im Sinne des Abs. 3 Z 27 sind Personen, die
-- - mindestens 18 und höchstens 28 Jahre alt und keine österreichischen StaatsbürgerInnen sind,
-- - sich zum Zweck einer Au-pair-Tätigkeit, die der Vervollkommnung der Kenntnisse der deutschen Sprache und dem Kennenlernen der österreichischen Kultur dient, in Österreich aufhalten,
-- - eine dem Hausgehilfen- und Hausangestelltengesetz unterliegende und höchstens zwölf Monate dauernde Beschäftigung im Haushalt einer Gastfamilie ausüben,
-- - in die Hausgemeinschaft aufgenommen sind und
-- - im Rahmen ihres Beschäftigungsverhältnisses Kinder der Gastfamilie betreuen.
+- – mindestens 18 und höchstens 28 Jahre alt und keine österreichischen StaatsbürgerInnen sind,
+- – sich zum Zweck einer Au-pair-Tätigkeit, die der Vervollkommnung der Kenntnisse der deutschen Sprache und dem Kennenlernen der österreichischen Kultur dient, in Österreich aufhalten,
+- – eine dem Hausgehilfen- und Hausangestelltengesetz unterliegende und höchstens zwölf Monate dauernde Beschäftigung im Haushalt einer Gastfamilie ausüben,
+- – in die Hausgemeinschaft aufgenommen sind und
+- – im Rahmen ihres Beschäftigungsverhältnisses Kinder der Gastfamilie betreuen.
 Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, anzuwenden ist, muss eine entsprechende Anzeigebestätigung des Arbeitsmarktservice und erforderlichenfalls eine gültige Aufenthaltsbewilligung vorliegen.
 
 ## § 50
@@ -2017,6 +2026,7 @@ Der Hauptverband und die Sozialversicherungsträger sind verpflichtet, die Daten
 - 2. Alle übrigen Pensionen fallen mit Erfüllung der Anspruchsvoraussetzungen an, wenn sie auf einen Monatsersten fällt, sonst mit dem der Erfüllung der Voraussetzungen folgenden Monatsersten, sofern die Pension binnen einem Monat nach Erfüllung der Voraussetzungen beantragt wird. Wird der Antrag auf die Pension erst nach Ablauf dieser Frist gestellt, so fällt die Pension mit dem Stichtag an. Für den Anfall einer Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit ist zusätzlich die Aufgabe der Tätigkeit, auf Grund welcher der (die) Versicherte als invalid (berufsunfähig, dienstunfähig) gilt, erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe 3 nach § 4 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze. Werden dem (der) Versicherten medizinische oder berufliche Maßnahmen der Rehabilitation gewährt und sind ihm (ihr) diese Maßnahmen unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit zumutbar, so fällt die Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit erst dann an, wenn durch die Rehabilitationsmaßnahmen die Wiedereingliederung des (der) Versicherten in das Berufsleben nicht bewirkt werden kann.
 (4) Leistungen aus der Unfallversicherung fallen, wenn innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles weder der Anspruch von Amts wegen festgestellt noch ein Antrag auf Feststellung des Anspruches gestellt wurde, mit dem Tag der späteren Antragstellung bzw. mit dem Tag der Einleitung des Verfahrens an, das zur Feststellung des Anspruches führt. Wird eine Unfallmeldung innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles erstattet, so gilt der Zeitpunkt des Einlangens der Unfallmeldung beim Unfallversicherungsträger als Tag der Einleitung des Verfahrens, wenn dem Versicherten zum Zeitpunkt der späteren Antragstellung oder Einleitung des Verfahrens noch ein Anspruch auf Rentenleistungen zusteht. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenrente nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenrente bzw. Waisenpension nach beiden Elternteilen und gilt für alle Unfallversicherungsträger bzw. Pensionsversicherungsträger nach diesem oder einem anderen Bundesgesetz.
 (5) Entfällt für eine Leistung aufgrund der Bestimmung des § 235 Abs. 3 lit. c die Wartezeit, so fällt diese Leistung frühestens mit dem Tag der Entlassung des Versicherten aus dem Präsenz- oder Ausbildungsdienst an.
+(6) Abweichend von Abs. 3 Z 2 fallen bei einer Entziehung des Rehabilitationsgeldes nach § 99 Abs. 3 Z 1 lit. b sublit. dd die Leistungen aus dem Versicherungsfall der geminderten Arbeitsfähigkeit ohne weitere Antragstellung an, wobei Stichtag im Sinne des § 223 Abs. 2 der der Wirksamkeit der Entziehung folgende Tag ist und die Wartezeit (§ 236) als erfüllt gilt.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12093548","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -2140,9 +2150,16 @@ Der Hauptverband und die Sozialversicherungsträger sind verpflichtet, die Daten
 
 **Entziehung von Leistungsansprüchen.**
 § 99. (1) Sind die Voraussetzungen des Anspruches auf eine laufende Leistung nicht mehr vorhanden, so ist die Leistung zu entziehen, sofern nicht der Anspruch gemäß § 100 Abs. 1 ohne weiteres Verfahren erlischt.
+(1a) Das Rehabilitationsgeld ist der anspruchsberechtigten Person zu entziehen, wenn sie sich nach Hinweis auf diese Rechtsfolge weigert, an den ihr zumutbaren medizinischen Maßnahmen der Rehabilitation mitzuwirken.
 (2) Die Leistung kann ferner auf Zeit ganz oder teilweise entzogen werden, wenn sich der Anspruchsberechtigte nach Hinweis auf diese Folge einer Nachuntersuchung oder Beobachtung entzieht.
-(3) Die Entziehung einer Leistung wird wirksam,
-- 1. wenn der Entziehungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Anspruchsberechtigten gelegen ist, mit dem Ablauf des Kalendermonates, der auf die Zustellung des Bescheides folgt;
+(3) Die Entziehung einer Leistung wird wirksam
+- 1. mit dem Ablauf des Kalendermonates, der auf die Zustellung des Bescheides folgt,
+  - a) wenn der Entziehungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes der anspruchsberechtigten Person liegt;
+  - b) wenn im Fall des Bezuges von Rehabilitationsgeld unter Inanspruchnahme des Kompetenzzentrums Begutachtung (§ 307g) oder der Begutachtungsstelle der Versicherungsanstalt für Eisenbahnen und Bergbau festgestellt wird, dass
+    - aa) vorübergehende Invalidität (Berufsunfähigkeit) nicht mehr vorliegt oder
+    - bb) die zu rehabilitierende Person die ihr zumutbare Mitwirkung an medizinischen Maßnahmen der Rehabilitation verweigert oder
+    - cc) berufliche Maßnahmen der Rehabilitation (bezogen auf das Berufsfeld nach § 222 Abs. 3) zweckmäßig und zumutbar sind oder
+    - dd) Invalidität (Berufsunfähigkeit) voraussichtlich dauerhaft vorliegt;
 - 2. in allen anderen Fällen mit dem Ende des Kalendermonates, in dem der Entziehungsgrund eingetreten ist.
 (4) Die Entziehung einer Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension bzw. Knappschaftsalterspension (§§ 253 bzw. 276) nicht mehr zulässig.
 
@@ -2178,7 +2195,8 @@ Der Hauptverband und die Sozialversicherungsträger sind verpflichtet, die Daten
 - 1. vom Anspruchsberechtigten einem Versicherungsträger nach diesem oder einem anderen Bundesgesetz geschuldete fällige Beiträge (§ 58 Abs. 6), soweit das Recht auf Einforderung nicht verjährt ist;
 - 2. von Versicherungsträgern zu Unrecht erbrachte, vom Anspruchsberechtigten rückzuerstattende Leistungen, soweit das Recht auf Rückforderung nicht verjährt ist;
 - 3. von Versicherungsträgern gewährte Vorschüsse (§§ 104 Abs. 1 letzter Satz, 368 Abs. 2);
-- 4. die sich aus der Anwendung des § 92 ergebenden Unterschiedsbeträge.
+- 4. die sich aus der Anwendung des § 92 ergebenden Unterschiedsbeträge;
+- 5. von Versicherungsträgern erbrachte Leistungen, die durch den Rechtsgrund der neu anfallenden Leistung für den gleichen Zeitraum zu Unrecht gezahlt wurden.
 (2) Die Aufrechnung nach Abs. 1 Z 1 und 2 ist nur bis zur Hälfte der zu erbringenden Geldleistung zulässig, wobei jedoch der anspruchsberechtigten Person ein Gesamteinkommen in der Höhe von 90% des jeweils in Betracht kommenden Richtsatzes nach § 293 verbleiben muss. Gesamteinkommen ist die zu erbringende Geldleistung zuzüglich eines aus übrigen Einkünften der leistungsberechtigten Person erwachsenden Nettoeinkommens (§ 292) und der nach § 294 zu berücksichtigenden Beträge.
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 und 2 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
@@ -2186,7 +2204,7 @@ Der Hauptverband und die Sozialversicherungsträger sind verpflichtet, die Daten
 <!-- {"label":"§ 104","id":"NOR40167622","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Auszahlung der Leistungen.**
-§ 104. (1) Die laufenden Geldleistungen aus der Krankenversicherung, ferner das Familien- und Taggeld aus der Unfallversicherung sowie das Versehrtengeld gemäß § 212 Abs. 1 werden wöchentlich im nachhinein ausgezahlt. Die Satzung kann bestimmen, daß die Auszahlung auch für längere, längstens vier Wochen betragende Zeiträume im nachhinein vorgenommen wird. Die laufenden Geldleistungen aus der Krankenversicherung können, wenn die Leistungspflicht dem Grunde nach feststeht und dies im wirtschaftlichen Interesse des Versicherten liegt, vom Versicherungsträger bevorschußt werden.
+§ 104. (1) Die laufenden Geldleistungen aus der Krankenversicherung, ferner das Familien- und Taggeld aus der Unfallversicherung sowie das Versehrtengeld gemäß § 212 Abs. 1 werden wöchentlich im nachhinein ausgezahlt. Die Satzung kann bestimmen, daß die Auszahlung auch für längere, längstens vier Wochen betragende Zeiträume im nachhinein vorgenommen wird. Sie kann weiters bestimmen, dass das Rehabilitationsgeld monatlich im Nachhinein am Ersten des Folgemonats auszuzahlen ist. Die laufenden Geldleistungen aus der Krankenversicherung können, wenn die Leistungspflicht dem Grunde nach feststeht und dies im wirtschaftlichen Interesse des Versicherten liegt, vom Versicherungsträger bevorschußt werden.
 (2) Die Renten (Pensionen) und das Übergangsgeld aus der Unfall- und Pensionsversicherung werden monatlich im nachhinein am Ersten des Folgemonats ausgezahlt. Fällt der Auszahlungstermin der genannten Leistungen auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so sind diese Leistungen so zeitgerecht anzuweisen, daß sie an dem diesen Tagen vorhergehenden Werktag dem Leistungsbezieher zur Verfügung stehen. Die Versicherungsträger können bei der baren Überweisung die Auszahlung auf einen anderen Tag als den Monatsersten vorverlegen.
 (3) Einmalige Geldleistungen sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 67/2001)
@@ -3758,7 +3776,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 222. (1) In der Pensionsversicherung der Arbeiter und in der Pensionsversicherung der Angestellten sind zu gewähren:
 - 1. aus dem Versicherungsfall des Alters die Alterspension;
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
-  - a) Maßnahmen der beruflichen Rehabilitation (§§ 253e, 270a),
+  - a) medizinische Maßnahmen der Rehabilitation (§§ 253f, 270b),
   - b) bei Invalidität die Invaliditätsrente aus der Pensionsversicherung der Arbeiter (§ 254),
   - c) bei Berufsunfähigkeit die Berufsunfähigkeitsrente aus der Pensionsversicherung der Angestellten (§ 271);
 - 3. aus dem Versicherungsfall des Todes
@@ -3772,7 +3790,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (Anm.: lit. c bis e aufgehoben durch BGBl. I Nr. 71/2003)
 (Anm.: lit. f aufgehoben durch BGBl. I Nr. 43/2000)
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
-  - a) Maßnahmen der beruflichen Rehabilitation (§ 276e),
+  - a) medizinische Maßnahmen der Rehabilitation (§ 276f),
   - b) bei Dienstunfähigkeit die Knappschaftsrente (§ 277),
   - c) bei Invalidität die Knappschaftsvollrente (§ 279);
 - 3. aus dem Versicherungsfall des Todes
@@ -3780,7 +3798,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
   - b) die Abfindung (§ 291);
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 17/1969)
 - 5. aus einem der Versicherungsfälle nach Z. 1 bis 3 auch das Bergmannstreuegeld (§ 281).
-(3) Die Pensionsversicherungsträger treffen überdies – unbeschadet der Leistung nach Abs. 1 Z 2 lit. a und Abs. 2 Z 2 lit. a aus dem Versicherungsfall der geminderten Arbeitsfähigkeit – Maßnahmen der Rehabilitation (§ 301) sowie Maßnahmen der Gesundheitsvorsorge. Nach Maßgabe des § 73 haben sie Beiträge zur Krankenversicherung der Pensionisten zu entrichten bzw. den Aufwand für diese Krankenversicherung zu tragen.
+(3) Die Pensionsversicherungsträger treffen überdies – unbeschadet der Leistung nach Abs. 1 Z 2 lit. a und Abs. 2 Z 2 lit. a aus dem Versicherungsfall der geminderten Arbeitsfähigkeit – Maßnahmen der Rehabilitation (§ 301) einschließlich der Feststellung des Berufsfeldes sowie Maßnahmen der Gesundheitsvorsorge. Nach Maßgabe des § 73 haben sie Beiträge zur Krankenversicherung der Pensionisten zu entrichten bzw. den Aufwand für diese Krankenversicherung zu tragen.
 
 ## § 223
 <!-- {"label":"§ 223","id":"NOR40134256","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
@@ -4268,7 +4286,9 @@ Die Beträge der Anlagen 3 und 4 sind, soweit sie die Zeiten vor dem 1. Jänner 
 <!-- {"label":"§ 248a","id":"NOR40167626","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Anrechnung von Beiträgen zur freiwilligen Versicherung in der Pensionsversicherung für die Höherversicherung**
-§ 248a. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für nach dem 31. Dezember 1938 gelegene Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 227a oder § 228a handelt.
+§ 248a. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für nach dem 31. Dezember 1938 gelegene Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn
+- 1. es sich um Ersatzmonate nach § 227a oder § 228a handelt oder
+- 2. durch Berücksichtigung der Grundlagen dieser Beiträge zur freiwilligen Versicherung bei der Ermittlung der Teilgutschrift nach § 12 Abs. 1 APG das 420fache der täglichen Höchstbeitragsgrundlage im jeweiligen Kalenderjahr nicht überschritten wird.
 
 ## § 248b
 <!-- {"label":"§ 248b","id":"NOR12115907","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
@@ -4387,8 +4407,8 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 
 **Invaliditätsrente.**
 § 254. (1) Anspruch auf Invaliditätspension hat der (die) Versicherte, wenn
-- 1. kein Anspruch auf berufliche Rehabilitation nach § 253e Abs. 1 und 2 besteht oder die Maßnahmen der beruflichen Rehabilitation nach § 253e Abs. 3 nicht zweckmäßig oder nach § 253e Abs. 4 nicht zumutbar sind,
-- 2. die Invalidität (§ 255) voraussichtlich sechs Monate andauert oder andauern würde,
+- 1. die Invalidität (§ 255) auf Grund des körperlichen oder geistigen Zustandes voraussichtlich dauerhaft vorliegt,
+- 2. berufliche Maßnahmen der Rehabilitation bezogen auf das Berufsfeld nach § 222 Abs. 3 nicht zweckmäßig (§ 303 Abs. 3) oder nicht zumutbar(§ 303 Abs. 4) sind,
 - 3. die Wartezeit erfüllt ist (§ 236) und
 - 4. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem oder einem anderen Bundesgesetz, mit Ausnahme der Alterspension nach § 4 Abs. 2 APG, erfüllt hat.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
@@ -4403,11 +4423,11 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 223 Abs. 1 
 (6) Bezieht eine Person, die Anspruch auf Invaliditätspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 91), das den Betrag gemäß § 5 Abs. 2 Z 2 übersteigt, so wandelt sich der Anspruch auf die gemäß § 261 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
 (7) Die Höhe der Teilpension wird wie folgt ermittelt:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension und dem Erwerbseinkommen.
-- 2. Die Teilpension gebührt in Höhe der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension, wenn das Gesamteinkommen 1 108,17 € nicht übersteigt; andernfalls ist die gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
+- 2. Die Teilpension gebührt in Höhe der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension, wenn das Gesamteinkommen 1 134,77 € nicht übersteigt; andernfalls ist die gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
 - 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
-  - a) über 1 108,17 € bis 1 662,31 € sind 30%,
-  - b) über 1 662,31 € bis 2 216,34 € sind 40% und
-  - c) über 2 216,34 € sind 50%
+  - a) über 1 134,77 € bis 1 702,21 € sind 30%,
+  - b) über 1 702,21 € bis 2 269,53 € sind 40% und
+  - c) über 2 269,53 € sind 50%
 dieser Gesamteinkommensteile anzurechnen.
 - 4. Der Anrechnungsbetrag darf jedoch weder 50% der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension noch das Erwerbseinkommen übersteigen.
 An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 108 Abs. 6 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
@@ -4421,7 +4441,7 @@ An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstm
 
 **Begriff der Invalidität.**
 § 255. War der Versicherte überwiegend in erlernten (angelernten) Berufen tätig, gilt er als invalid, wenn seine Arbeitsfähigkeit infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
-(2) Ein angelernter Beruf im Sinne des Abs. 1 liegt vor, wenn die versicherte Person eine Tätigkeit ausübt, für die es erforderlich ist, durch praktische Arbeit qualifizierte Kenntnisse oder Fähigkeiten zu erwerben, die jenen in einem erlernten Beruf gleichzuhalten sind. Eine überwiegende Tätigkeit im Sinne des Abs. 1 liegt vor, wenn innerhalb der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) in zumindest 90 Pflichtversicherungsmonaten eine Erwerbstätigkeit nach Abs. 1 oder als Angestellte/r ausgeübt wurde. Liegen zwischen dem Ende der Ausbildung (Abs. 2a) und dem Stichtag weniger als 15 Jahre, so muss zumindest in der Hälfte der Kalendermonate, jedenfalls aber für zwölf Pflichtversicherungsmonate, eine Erwerbstätigkeit nach Abs. 1 oder als Angestellte/r vorliegen. Liegen zwischen dem Ende der Ausbildung (Abs. 2a) und dem Stichtag mehr als 15 Jahre, so verlängert sich der im zweiten Satz genannte Rahmenzeitraum um Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a, d, e und g.
+(2) Ein angelernter Beruf im Sinne des Abs. 1 liegt vor, wenn die versicherte Person eine Tätigkeit ausübt, für die es erforderlich ist, durch praktische Arbeit qualifizierte Kenntnisse oder Fähigkeiten zu erwerben, die jenen in einem erlernten Beruf gleichzuhalten sind. Eine überwiegende Tätigkeit im Sinne des Abs. 1 liegt vor, wenn innerhalb der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) in zumindest 90 Pflichtversicherungsmonaten eine Erwerbstätigkeit nach Abs. 1 oder als Angestellte/r ausgeübt wurde. Liegen zwischen dem Ende der Ausbildung (Abs. 2a) und dem Stichtag weniger als 15 Jahre, so muss zumindest in der Hälfte der Kalendermonate, jedenfalls aber für zwölf Pflichtversicherungsmonate, eine Erwerbstätigkeit nach Abs. 1 oder als Angestellte/r vorliegen. Liegen zwischen dem Ende der Ausbildung (Abs. 2a) und dem Stichtag mehr als 15 Jahre, so verlängert sich der im zweiten Satz genannte Rahmenzeitraum um Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a, d, e und g, um Monate des Bezuges von Übergangsgeld nach § 306 sowie um höchstens 60 Monate des Bezuges von Rehabilitationsgeld nach § 143a und von Umschulungsgeld nach § 39b AlVG.
 (2a) Als Ende der Ausbildung nach Abs. 2 gelten der Abschluss eines Lehrberufes, der Abschluss einer mittleren oder höheren Schulausbildung oder Hochschulausbildung sowie der Abschluss einer dem Schul- oder Lehrabschluss vergleichbaren Ausbildung, jedenfalls aber der Beginn einer Erwerbstätigkeit nach Abs. 1 oder als Angestellte/r.
 (3) War der Versicherte nicht überwiegend in erlernten (angelernten) Berufen im Sinne der Abs. 1 und 2 tätig, gilt er als invalid, wenn er infolge seines körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch eine Tätigkeit, die auf dem Arbeitsmarkt noch bewertet wird und die ihm unter billiger Berücksichtigung der von ihm ausgeübten Tätigkeiten zugemutet werden kann, wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
 (3a) War die versicherte Person nicht überwiegend in erlernten oder angelernten Berufen im Sinne der Abs. 1 und 2 tätig, so gilt sie auch dann als invalid, wenn sie
@@ -4432,10 +4452,17 @@ An die Stelle dieser Eurobeträge treten ab 1. Jänner eines jeden Jahres, erstm
 (3b) Tätigkeiten nach Abs. 3a Z 4 sind leichte Tätigkeiten, die bei durchschnittlichem Zeitdruck und vorwiegend in sitzender Haltung ausgeübt werden. Tätigkeiten gelten auch dann als vorwiegend in sitzender Haltung ausgeübt, wenn sie durch zwischenzeitliche Haltungswechsel unterbrochen werden.
 (4) Als invalid gilt auch der (die) Versicherte, der (die) das 60. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer Tätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei sind zumutbare Änderungen dieser Tätigkeit zu berücksichtigen. Fallen in den Zeitraum der letzten 180 Kalendermonate vor dem Stichtag
 - 1. neutrale Monate nach § 234 Abs. 1 Z 2 lit. a oder Monate des Bezuges von Übergangsgeld nach § 306, so verlängert sich der genannte Zeitraum um diese Monate;
+- 1a. Monate des Bezuges von Rehabilitationsgeld nach § 143a oder von Umschulungsgeld nach § 39b AlVG, so verlängert sich der genannte Zeitraum um höchstens 60 dieser Monate;
 - 2. Monate des Bezuges von Krankengeld nach § 138, so sind diese im Höchstausmaß von 24 Monaten auf die im ersten Satz genannten 120 Kalendermonate anzurechnen.
 (5) Abweichend von Abs. 1 und 2 ist dem (der) Versicherten jedenfalls eine Tätigkeit zumutbar, für die er (sie) unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit durch Leistungen der beruflichen Rehabilitation mit Erfolg ausgebildet oder umgeschult worden ist.
 (6) Wurden dem Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 300 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er auch als invalid, wenn seine Arbeitsfähigkeit in den Berufen, zu denen ihn die Rehabilitation befähigt hat, infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
 (7) Als invalid im Sinne der Abs. 1 bis 4 gilt der (die) Versicherte auch dann, wenn er (sie) bereits vor der erstmaligen Aufnahme einer die Pflichtversicherung begründenden Beschäftigung infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande war, einem regelmäßigen Erwerb nachzugehen, dennoch aber mindestens 120 Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz erworben hat.
+
+## § 255a
+<!-- {"label":"§ 255a","id":"NOR40167630","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+
+**Feststellung der Invalidität**
+§ 255a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Invalidität im Sinne des § 255 Abs. 1 und 2 oder im Sinne des § 255 Abs. 3 voraussichtlich dauerhaft vorliegt. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
 
 ## § 257
 <!-- {"label":"§ 257","id":"NOR40121031","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
@@ -4614,12 +4641,12 @@ das 60fache der Höchstbeitragsgrundlage für das Kalenderjahr 2012 (§ 45), so 
 
 **Berufsunfähigkeitsrente.**
 § 271. (1) Anspruch auf Berufsunfähigkeitspension hat der (die) Versicherte, wenn
-- 1. kein Anspruch auf berufliche Rehabilitation nach § 270a Abs. 1 und 2 besteht oder die Maßnahmen der beruflichen Rehabilitation nach § 270a Abs. 3 nicht zweckmäßig oder nach § 270a Abs. 4 nicht zumutbar sind,
-- 2. die Berufsunfähigkeit (§ 273) voraussichtlich sechs Monate andauert oder andauern würde,
+- 1. die Berufsunfähigkeit (§ 273) auf Grund des körperlichen oder geistigen Zustandes voraussichtlich dauerhaft vorliegt,
+- 2. berufliche Maßnahmen der Rehabilitation bezogen auf das Berufsfeld nach § 222 Abs. 3 nicht zweckmäßig (§ 303 Abs. 3) oder nicht zumutbar (§ 303 Abs. 4) sind,
 - 3. die Wartezeit erfüllt ist (§ 236) und
 - 4. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem oder einem anderen Bundesgesetz, mit Ausnahme der Alterspension nach § 4 Abs. 2 APG, erfüllt hat.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
-(3) § 254 Abs. 3 bis 8 und § 256 sind entsprechend anzuwenden.
+(3) § 254 Abs. 3 bis 8 ist entsprechend anzuwenden.
 
 ## § 273
 <!-- {"label":"§ 273","id":"NOR40134260","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
@@ -4628,6 +4655,12 @@ das 60fache der Höchstbeitragsgrundlage für das Kalenderjahr 2012 (§ 45), so 
 § 273. (1) Als berufsunfähig gilt die versicherte Person, deren Arbeitsfähigkeit infolge ihres körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen einer körperlich und geistig gesunden versicherten Person von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten herabgesunken ist, wenn innerhalb der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) in zumindest 90 Pflichtversicherungsmonaten eine Erwerbstätigkeit als Angestellte/r oder nach § 255 Abs. 1 ausgeübt wurde. § 255 Abs. 2 dritter und vierter Satz sowie Abs. 2a sind anzuwenden.
 (2) Liegen die Voraussetzungen nach Abs. 1 nicht vor, so gilt die versicherte Person auch dann als berufsunfähig, wenn sie infolge ihres körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch eine Tätigkeit, die auf dem Arbeitsmarkt noch bewertet wird und die ihr unter billiger Berücksichtigung der von ihr ausgeübten Tätigkeiten zugemutet werden kann, wenigstens die Hälfte des Entgeltes zu erwerben, das eine körperlich und geistig gesunde versicherte Person regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
 (3) § 255 Abs. 3a und 3b sowie Abs. 4 bis 7 gilt entsprechend.
+
+## § 273a
+<!-- {"label":"§ 273a","id":"NOR40167632","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+
+**Feststellung der Berufsunfähigkeit**
+§ 273a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Berufsunfähigkeit im Sinne des § 273 Abs. 1 oder im Sinne des § 273 Abs. 2 voraussichtlich dauerhaft vorliegt. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
 
 ## § 274
 <!-- {"label":"§ 274","id":"NOR12113495","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -4680,18 +4713,24 @@ das 60fache der Höchstbeitragsgrundlage für das Kalenderjahr 2012 (§ 45), so 
 
 **Knappschaftsvollrente.**
 § 279. (1) Anspruch auf Knappschaftsvollpension hat der (die) Versicherte, wenn
-- 1. kein Anspruch auf berufliche Rehabilitation nach § 276e in Verbindung mit § 253e Abs. 1 und 2 besteht oder die Maßnahmen der beruflichen Rehabilitation nach § 253e Abs. 3 nicht zweckmäßig oder nach § 253e Abs. 4 nicht zumutbar sind,
-- 2. die Invalidität (§ 280) voraussichtlich sechs Monate andauert oder andauern würde,
+- 1. die Invalidität (§ 280) auf Grund des körperlichen oder geistigen Zustandes voraussichtlich dauerhaft vorliegt,
+- 2. berufliche Maßnahmen der Rehabilitation bezogen auf das Berufsfeld nach § 222 Abs. 3 nicht zweckmäßig (§ 303 Abs. 3) oder nicht zumutbar (§ 303 Abs. 4) sind,
 - 3. die Wartezeit erfüllt ist (§ 236) und
 - 4. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Knappschaftsalterspension nach diesem Bundesgesetz erfüllt hat.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
-(3) Die §§ 254 Abs. 3 bis 8 und 256 sind anzuwenden.
+(3) § 254 Abs. 3 bis 8 ist entsprechend anzuwenden.
 
 ## § 280
 <!-- {"label":"§ 280","id":"NOR12093802","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
 **Begriff der Invalidität.**
 § 280. Als invalid gilt der Versicherte, der die im § 255 angeführten Voraussetzungen erfüllt.
+
+## § 280a
+<!-- {"label":"§ 280a","id":"NOR40167634","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+
+**Feststellung der Invalidität**
+§ 280a. Die versicherte Person ist ausschließlich zum Zweck der Prüfung der Durchführbarkeit von medizinischen oder beruflichen Maßnahmen der Rehabilitation berechtigt, vor Stellung eines Antrages auf Pension einen gesonderten Antrag auf Feststellung zu stellen, ob Invalidität im Sinne des § 255 Abs. 1 und 2 oder im Sinne des § 255 Abs. 3 voraussichtlich dauerhaft vorliegt. Über diesen Antrag hat der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4a) zu entscheiden.
 
 ## § 281
 <!-- {"label":"§ 281","id":"NOR40114495","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -5399,6 +5438,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 **Schadenersatz und Haftung.**
 **Übergang von Schadenersatzansprüchen auf die Versicherungsträger.**
 § 332. (1) Können Personen, denen nach den Bestimmungen dieses Bundesgesetzes Leistungen zustehen oder für die als Angehörige gemäß § 123 Leistungen zu gewähren sind, den Ersatz des Schadens, der ihnen durch den Versicherungsfall erwachsen ist, auf Grund anderer gesetzlicher Vorschriften beanspruchen, geht der Anspruch auf den Versicherungsträger insoweit über, als dieser Leistungen zu erbringen hat. Der Anspruch umfaßt auch die Aufwendungen des Landesgesundheitsfonds, die nach § 148 Z 2 von der Krankenanstalt in Rechnung gestellt werden. Der Versicherungsträger hat dem Landesgesundheitsfonds jenen Teil der Regreßeinnahmen, der nicht durch Mittel der Sozialversicherung gemäß § 447f Abs. 1 gedeckt ist, abzüglich eines anteilsmäßigen Verwaltungskostenersatzes für die Geltendmachung, zu überweisen. Ansprüche auf Schmerzengeld gehen auf den Versicherungsträger nicht über.
+(1a) Bei Leistung von Rehabilitationsgeld gilt der für die leistungsbeziehende Person sachlich zuständige Träger der Pensionsversicherung als leistungserbringender Versicherungsträger.
 (2) Der Versicherungsträger kann Ersatzbeträge, die der Ersatzpflichtige dem Versicherten (Angehörigen) oder seinen Hinterbliebenen in Unkenntnis des Überganges des Anspruches gemäß Abs. 1 geleistet hat, auf die nach diesem Bundesgesetz zustehenden Leistungsansprüche ganz oder zum Teil anrechnen. Soweit hienach Ersatzbeträge angerechnet werden, erlischt der nach Abs. 1 auf den Versicherungsträger übergegangene Ersatzanspruch gegen den Ersatzpflichtigen.
 (3) Ein Schadenersatzanspruch nach § 333 geht auf den Versicherungsträger nicht über.
 (4) § 328 ist auf Ersatzansprüche für Krankenbehandlung (§§ 133 bis 137) oder für Unfallheilbehandlung (§§ 135 bis 137 in Verbindung mit § 189) entsprechend anzuwenden.
@@ -5719,8 +5759,8 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 - 4. dem gegenüber eine Teilkündigung ausgesprochen wurde,
 - 5. der aus der Leitung einer Apotheke ausgeschieden ist, um dem Ausspruch einer Teilkündigung auszuweichen oder
 - 6. bei dem wegen gerichtlich festgestellter Beteiligung an Vertragsverstößen gemäß § 348c Abs. 1 weitere Vertragsverstöße befürchtet werden müssen,
-sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahme einer Apothekenleitung durch diesen Apotheker Einspruch gegen den Weiterbestand vertraglicher Beziehungen mit diesem Apotheker erhebt. Dieser Einspruch ist schriftlich an den Apotheker zu richten und zu begründen. Wenn der Apotheker binnen zwei Wochen bei der Bundesschiedskommission die Aufhebung dieses Einspruches beantragt, bleiben seine Vertragsbeziehungen bis zur Entscheidung der Bundesschiedskommission vorläufig bestehen. Der Hauptverband kann das Verfahren vor der Bundesschiedskommission auch fortsetzen, nachdem der Apotheker wieder aus der Apothekenleitung ausgeschieden ist.
-(4) Die Bundesschiedskommission hat bei ihrer Entscheidung über einen Antrag des Apothekers nach Abs. 3 die Zumutbarkeit vertraglicher Beziehungen mit diesem Apotheker für die Krankenversicherungsträger anhand der Umstände, die zu einer vorangegangenen Vertragsauflösung geführt haben, des Ausmaßes der Beteiligung dieses Apothekers an Vertragsverstößen und der Gefahr weiterer Vertragsverstöße zu prüfen. Wenn die Bundesschiedskommission den Einspruch des Hauptverbandes nicht aufhebt, hat sie eine Frist festzusetzen, innerhalb der der Gesamtvertrag für den Apotheker nicht wirksam werden kann. Diese Frist darf fünf Jahre oder eine allenfalls längere Dauer einer Disziplinarstrafe nach § 23 Abs. 1 lit. e des Apothekerkammergesetzes, BGBl. Nr. 152/1947, nicht übersteigen.
+sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahme einer Apothekenleitung durch diesen Apotheker Einspruch gegen den Weiterbestand vertraglicher Beziehungen mit diesem Apotheker erhebt. Dieser Einspruch ist schriftlich an den Apotheker zu richten und zu begründen. Wenn der Apotheker/die Apothekerin binnen zwei Wochen beim Schlichtungsausschuss die Aufhebung des Einspruches beantragt, bleiben seine/ihre Vertragsbeziehungen bis zur Entscheidung des Schlichtungsausschusses vorläufig bestehen. Der Hauptverband kann das Verfahren vor dem Schlichtungsausschuss auch fortsetzen, nachdem der Apotheker/die Apothekerin wieder aus der Apothekenleitung ausgeschieden ist.
+(4) Der Schlichtungsausschuss hat bei seiner Entscheidung über einen Antrag des Apothekers/der Apothekerin nach Abs. 3 die Zumutbarkeit vertraglicher Beziehungen mit diesem Apotheker/dieser Apothekerin für die Krankenversicherungsträger anhand der Umstände, die zu einer vorangegangenen Vertragsauflösung geführt haben, des Ausmaßes der Beteiligung dieses/dieser Apothekers/Apothekerin an Vertragsverstößen und der Gefahr weiterer Vertragsverstöße zu prüfen. Wenn der Schlichtungsausschuss den Einspruch des Hauptverbandes nicht aufhebt, hat er eine Frist festzusetzen, innerhalb der der Gesamtvertrag für den Apotheker/die Apothekerin nicht wirksam werden kann. Diese Frist darf fünf Jahre oder eine allenfalls längere Dauer einer Disziplinarstrafe nach § 23 Abs. 1 lit. e des Bundesgesetzes über die Österreichische Apothekerkammer (Apothekerkammergesetz 2001), BGBl. I Nr. 111/2001, nicht übersteigen. Die Bundesschiedskommission kann in solchen Fällen erst nach Entscheidung des Schlichtungsausschusses und nur durch den Hauptverband oder die Österreichische Apothekerkammer innerhalb von sechs Wochen angerufen werden. Trifft der Schlichtungsausschuss innerhalb von sechs Monaten keine Entscheidung, so kann die Bundesschiedskommission auch von den Verfahrensparteien angerufen werden.
 (5) Die nach dem Apothekengesetz zuständigen Behörden haben bei Veränderungen in der Leitung einer Apotheke Name und Anschrift jedes Apothekers (§ 348a Abs. 2) sowie den Namen der Apotheke sofort nach Bekanntwerden an den Hauptverband und an die Österreichische Apothekerkammer zu übermitteln.
 
 ## § 348e
@@ -5929,7 +5969,9 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 - 1. die Feststellung des Bestandes, des Umfanges oder des Ruhens eines Anspruches auf eine Versicherungsleistung einschließlich einer Feststellung nach § 367 Abs. 1, soweit nicht hiebei die Versicherungszugehörigkeit (§§ 13 bis 15), die Versicherungszuständigkeit (§§ 26 bis 30), die Leistungszugehörigkeit (§ 245) oder die Leistungszuständigkeit (§ 246) in Frage steht;
 - 2. Feststellung der Verpflichtung zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung,
 - 3. Streitigkeiten über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles,
-- 4. Feststellung von Versicherungs- und Schwerarbeitszeiten außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten (§ 247).
+- 4. Feststellung von Versicherungs- und Schwerarbeitszeiten außerhalb des Leistungsfeststellungsverfahrens auf Antrag des Versicherten (§ 247),
+- 4a. die Feststellung der Invalidität (§§ 255a, 280a) oder der Berufsunfähigkeit (§ 273a),
+- 5. die Feststellung der Kontoerstgutschrift sowie einer Ergänzungsgutschrift oder eines Nachtragsabzuges (§ 15 APG).
 
 ## § 355
 <!-- {"label":"§ 355","id":"NOR12093904","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
@@ -6020,21 +6062,27 @@ Die Empfehlungen der Heilmittel-Evaluierungs-Kommission haben den Kriterien der 
 § 361. (1) Die Leistungsansprüche sind von den Versicherungsträgern im Rahmen ihrer örtlichen und sachlichen Zuständigkeit festzustellen
 - 1. in der Kranken- und in der Pensionsversicherung auf Antrag,
 - 2. in der Unfallversicherung von Amts wegen oder, sofern das Verfahren nicht auf diese Weise eingeleitet wurde, auf Antrag.
-Ein Antrag auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit gilt vorrangig als Antrag auf Leistungen der Rehabilitation.
+Ein Antrag auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit gilt vorrangig als Antrag auf Leistung von medizinischen Maßnahmen der Rehabilitation und von Rehabilitationsgeld sowie auf Feststellung, ob berufliche Maßnahmen der Rehabilitation zweckmäßig und zumutbar sind, einschließlich der Feststellung des Berufsfeldes.
 (2) Zur Stellung eines Antrages nach Abs. 1 ist der Anspruchswerber selbst oder sein gesetzlicher Vertreter berechtigt. Minderjährige, die das 14. Lebensjahr vollendet haben, können auch selbst den Antrag stellen. Der Anspruch auf die Leistungen der Krankenversicherung für Angehörige (§ 123) kann in den Fällen des § 89 Abs. 4 oder wenn der Versicherte die Antragstellung ohne triftigen Grund verweigert, auch vom Angehörigen selbst oder von dessen gesetzlichem Vertreter unmittelbar geltend gemacht werden. Der Kostenersatz nach § 131 Abs. 1 und 3 sowie der Pflegekostenzuschuß nach § 150 kann, wenn der Anspruchsberechtigte vor der Antragstellung verstorben ist, auch von den nach § 107a bezugsberechtigten Personen beantragt werden. Hinsichtlich eines Leistungsanspruches, aus dem ein auf Grund der Bestimmungen des Abschnittes II des Fünften Teiles vom Träger der Sozialhilfe geltend gemachter Ersatzanspruch zu befriedigen ist, ist auch der Träger der Sozialhilfe antragsberechtigt.
 (3) Der Antragsteller hat die zur Feststellung des geltend gemachten Anspruches erforderlichen Urkunden und in seinen Händen befindlichen Unterlagen über den Versicherungsverlauf beizubringen. Bei einem Antrag auf eine Leistung der Krankenversicherung, die von der Höhe einer Bemessungsgrundlage abhängig ist, hat der Antragsteller eine Bestätigung des Dienstgebers über die Höhe des Entgeltes beizubringen. Das Nähere über Form und Inhalt der Bestätigung bestimmt die Satzung.
 (4) Anträge auf Leistungen sind bei dem örtlich und sachlich zuständigen Versicherungsträger einzubringen. Wird der Antrag
 - a) bei einem anderen Versicherungsträger oder
 - b) bei einer Behörde der allgemeinen staatlichen Verwaltung
 eingebracht, so ist er ohne unnötigen Aufschub an den zuständigen Versicherungsträger weiterzuleiten. Er gilt mit dem Tage des Einlangens bei der anderen Stelle als bei dem zuständigen Versicherungsträger rechtswirksam eingebracht. Wird der Antrag bei einer Gemeinde eingebracht, ist er je nach dem Begehren ohne unnötigen Aufschub an einen Versicherungsträger weiterzuleiten und gilt, wenn zwischen der Einbringung bei der Gemeinde und dem Einlangen bei einem Versicherungsträger nicht mehr als zwei Monate verstrichen sind, mit dem Tage des Einlangens bei der Gemeinde als beim zuständigen Versicherungsträger eingebracht.
+(5) In den Fällen des § 86 Abs. 6 wird das Leistungsfeststellungsverfahren abweichend von Abs. 1 von Amts wegen eingeleitet.
 
 ## § 362
 <!-- {"label":"§ 362","id":"NOR40167642","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Zurückweisung von Leistungsanträgen in der Unfall- und Pensionsversicherung.**
 § 362. (1) Ist die Zuerkennung des Anspruches auf eine Versehrtenrente oder der Antrag auf eine Erhöhung der Versehrtenrente mangels einer entsprechenden Einbuße an Erwerbsfähigkeit abgewiesen oder eine solche Rente aus dem gleichen Grunde entzogen worden und wird vor Ablauf eines Jahres nach Rechtskraft der Entscheidung der Antrag auf Zuerkennung (Erhöhung) der Versehrtenrente neuerlich eingebracht, ohne daß eine wesentliche Änderung (§ 183 Abs. 1 zweiter Satz) der zuletzt festgestellten Unfallsfolgen glaubhaft bescheinigt ist oder innerhalb einer vom Versicherungsträger gesetzten angemessenen Frist bescheinigt wird, so ist der Antrag zurückzuweisen.
-(2) Abs. 1 ist bei Ablehnung eines Antrages auf Zuerkennung von Maßnahmen der beruflichen Rehabilitation (§§ 253e, 270a) oder einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit mangels entsprechender Minderung der Arbeitsfähigkeit oder bei Entziehung einer solchen Pension aus demselben Grund so anzuwenden, dass an die Stelle des Ablaufes eines Jahres der Ablauf von 18 Monaten und an die Stelle der Unfallfolgen die Minderung der Arbeitsfähigkeit tritt.
-(3) Ist eine Klage auf Zuerkennung einer Pension nach Abs. 2 zurückgezogen worden und wird vor Ablauf von neun Monaten nach dem Zeitpunkt der Klagszurückziehung der Antrag auf Zuerkennung einer Pension nach Abs. 2 neuerlich eingebracht, ohne dass eine wesentliche Änderung der zuletzt festgestellten Minderung der Arbeitsfähigkeit glaubhaft bescheinigt oder innerhalb einer vom Versicherungsträger gesetzten angemessenen Frist bescheinigt wird, so ist der Antrag zurückzuweisen.
+(2) Abs. 1 ist bei Ablehnung eines Antrages auf Zuerkennung von medizinischen Maßnahmen der Rehabilitation (§§ 253f, 270b und 276f) oder einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit mangels entsprechender Minderung der Arbeitsfähigkeit oder bei Entziehung einer solchen Pension aus demselben Grund so anzuwenden, dass an die Stelle des Ablaufes eines Jahres der Ablauf von 18 Monaten und an die Stelle der Unfallfolgen die Minderung der Arbeitsfähigkeit tritt. Das Gleiche gilt im Fall der Feststellung nach § 255a (§ 273a, § 280a), dass Invalidität (Berufsunfähigkeit) nicht vorliegt.
+(3) Ist eine Klage auf Zuerkennung einer Pension nach Abs. 2 zurückgezogen worden und wird vor Ablauf von zwölf Monaten nach dem Zeitpunkt der Klagszurückziehung der Antrag auf Zuerkennung einer Pension nach Abs. 2 neuerlich eingebracht, ohne dass eine wesentliche Änderung der zuletzt festgestellten Minderung der Arbeitsfähigkeit glaubhaft bescheinigt oder innerhalb einer vom Versicherungsträger gesetzten angemessenen Frist bescheinigt wird, so ist der Antrag zurückzuweisen.
+(4) Abweichend von Abs. 2 ist ein neuerlicher Antrag vor Ablauf der Frist von 18 Monaten auch dann nicht zurückzuweisen, wenn
+- 1. der Pensionsversicherungsträger bei Personen mit Anspruch auf Rehabilitationsgeld feststellt, dass
+  - a) berufliche Maßnahmen der Rehabilitation zweckmäßig und zumutbar sind oder
+  - b) die Realisierbarkeit medizinischer Maßnahmen der Rehabilitation nicht oder nicht mehr gegeben ist, oder
+- 2. das Arbeitsmarktservice zur begründeten Auffassung gelangt, dass die Realisierbarkeit beruflicher Maßnahmen der Rehabilitation nicht oder nicht mehr gegeben ist.
 
 ## § 362a
 <!-- {"label":"§ 362a","id":"NOR40151867","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
@@ -6078,12 +6126,13 @@ Eine weitere Ausfertigung der Meldung einer Berufskrankheit hat der Träger der 
 § 366. (1) Anspruchswerber und Anspruchsberechtigte sind verpflichtet, sich einer ärztlichen Untersuchung oder einer Beobachtung in einer Krankenanstalt zu unterziehen, die der zuständige Versicherungsträger anordnet, um das Vorliegen und den Grad von gesundheitlichen Schädigungen festzustellen, die Voraussetzung für den Anspruch auf eine Leistung sind.
 (2) Wird einer Anordnung des Versicherungsträgers im Sinne des Abs. 1 nicht entsprochen, so kann er der Entscheidung über den Leistungsanspruch den Sachverhalt, soweit er festgestellt ist, zugrunde legen. Dies darf jedoch nur geschehen, wenn die Anordnung unter Androhung der Säumnisfolgen und mit Setzung einer angemessenen Frist vorgenommen wird. Die Anordnung ist aufzuheben, wenn die aufgeforderte Person glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis ohne ihr Verschulden verhindert war, der Anordnung fristgerecht nachzukommen.
 (3) Zur Klärung der Frage, ob ein Krankheitszustand ganz oder teilweise als Berufskrankheit anzusehen ist, kann der Träger der Unfallversicherung eine gutächtliche Äußerung des Arbeitsinspektionsarztes beim Zentralarbeitsinspektorate einholen. Einem Antrage des Arbeitsinspektionsarztes auf Vornahme von Ermittlungen, erforderlichenfalls von weiteren ärztlichen Untersuchungen hat der Versicherungsträger zu entsprechen.
+(4) Zur Klärung der Frage, ob berufliche Maßnahmen der Rehabilitation nach § 303 Abs. 4 zumutbar sind, hat der Träger der Pensionsversicherung unter persönlicher Mitwirkung der antragstellenden Person eine berufskundliche Beurteilung durchzuführen und sie zu den Feststellungen anzuhören, soweit sich diese Frage nicht bereits auf Grund der ärztlichen Untersuchung nach Abs. 1 beantworten lässt. Können wegen mangelnder Mitwirkung der antragstellenden Person die Feststellungen nach § 367 Abs. 4 Z 3 nicht getroffen werden, so gilt der Antrag auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit als Antrag auf Feststellung der Invalidität nach § 255a (§ 280a) oder der Berufsunfähigkeit nach § 273a.
 
 ## § 367
 <!-- {"label":"§ 367","id":"NOR40167900","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Bescheide der Versicherungsträger in Leistungssachen.**
-§ 367. (1) Über den Antrag auf Zuerkennung einer Leistung aus der Krankenversicherung oder auf Gewährung von Unfallheilbehandlung, von Familien-, Tag-, Versehrten- und Übergangsgeld oder von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln aus der Unfallversicherung, ferner bei amtswegiger Feststellung der angeführten Leistungen der Unfallversicherung sowie über den Antrag auf Gewährung von Übergangsgeld oder berufliche Maßnahmen der Rehabilitation aus der Pensionsversicherung ist ein Bescheid zu erlassen, wenn
+§ 367. (1) Über den Antrag auf Zuerkennung einer Leistung aus der Krankenversicherung oder auf Gewährung von Unfallheilbehandlung, von Familien-, Tag-, Versehrten- und Übergangsgeld oder von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln aus der Unfallversicherung, ferner bei amtswegiger Feststellung der angeführten Leistungen der Unfallversicherung sowie über den Antrag auf Gewährung von Übergangsgeld oder medizinische Maßnahmen der Rehabilitation aus der Pensionsversicherung ist ein Bescheid zu erlassen, wenn
 - 1. der Versicherungsträger von sich aus ohne Einwilligung des Erkrankten (Versehrten) Anstaltspflege oder Wiederaufnahme der Heilbehandlung verfügt oder wenn
 - 2. die beantragte Leistung ganz oder teilweise abgelehnt wird und der Anspruchswerber ausdrücklich einen Bescheid verlangt.
 Über den Antrag auf Zuerkennung oder über die amtswegige Feststellung einer sonstigen Leistung aus der Unfallversicherung, ausgenommen eine Leistung nach § 173 Z 1 lit. c sowie die Feststellung, daß eine Gesundheitsstörung Folge eines Arbeitsunfalls beziehungsweise einer Berufskrankheit ist, auch wenn nach Eintritt einer Gesundheitsstörung eine Leistung aus der Unfallversicherung nicht anfällt, ferner über den Antrag auf eine Leistung gemäß § 222 Abs. 1 und 2 aus der Pensionsversicherung, ausgenommen eine Leistung nach § 222 Abs. 1 Z 2 lit. a, sowie auf Feststellung von Versicherungs- und Schwerarbeitszeiten außerhalb des Leistungsfeststellungsverfahrens (§ 247) ist jedenfalls ein Bescheid zu erlassen. Über einen Antrag auf Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist, sofern die Wartezeit (§ 236) erfüllt ist, über das Vorliegen der Invalidität, Berufsunfähigkeit oder Dienstunfähigkeit im Bescheid gesondert zu entscheiden.
@@ -6092,6 +6141,12 @@ Eine weitere Ausfertigung der Meldung einer Berufskrankheit hat der Träger der 
 - a) von Renten- oder Pensionsanpassungen gemäß den Bestimmungen des Abschnittes VIa des Ersten Teiles,
 - b) von Vervielfachungen fester Beträge mit der jeweiligen Aufwertungszahl beziehungsweise mit dem jeweiligen Anpassungsfaktor
 nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres verlangt, für das die Anpassung (Vervielfachung) vorgenommen wurde.
+(4) Wird eine beantragte Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit abgelehnt, weil dauernde Invalidität (§ 254) oder dauernde Berufsunfähigkeit (§ 271) auf Grund des körperlichen oder geistigen Zustandes nicht anzunehmen ist, so hat der Versicherungsträger von Amts wegen festzustellen,
+- 1. ob Invalidität (Berufsunfähigkeit) im Sinne des § 255 Abs. 1 und 2 (§ 273 Abs. 1) oder im Sinne des § 255 Abs. 3 (§ 273 Abs. 2) vorliegt und wann sie eingetreten ist (§ 223 Abs. 1 Z 2 lit. a);
+- 2. ob die Invalidität (Berufsunfähigkeit) voraussichtlich mindestens sechs Monate andauern wird;
+- 3. ob berufliche Maßnahmen der Rehabilitation zweckmäßig (§ 303 Abs. 3) und zumutbar (§ 303 Abs. 4) sind und für welches Berufsfeld die versicherte Person durch diese Maßnahmen qualifiziert werden kann;
+- 4. ob Anspruch auf Rehabilitationsgeld (§ 255b, § 273b, § 280b) besteht oder nicht.
+Die unter den Z 1 und 2 genannten Feststellungen hat der Versicherungsträger von Amts wegen zu treffen, wenn nach § 255a (§ 273a, § 280a) festgestellt wird, dass die Invalidität (Berufsunfähigkeit) voraussichtlich nicht dauerhaft vorliegt. Bei Anspruch auf Rehabilitationsgeld können die Feststellungen nach Z 3 auch erst im Bescheid zur Entziehung des Rehabilitationsgeldes (§ 99 Abs. 3 Z 1 lit. b) erfolgen.
 
 ## § 367a
 <!-- {"label":"§ 367a","id":"NOR40150993","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
@@ -7124,6 +7179,32 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 - 3. rentenauszahlende Stelle.
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen und für die Feststellung von Beitragspflichten nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung sowie der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Maßgabe der technisch-organisatorischen Möglichkeiten festzulegen. Die Datenübermittlungen sind vollständig in elektronischer Form im Wege des Hauptverbandes vorzunehmen.
+
+## § 459h
+<!-- {"label":"§ 459h","id":"NOR40167646","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+
+**ABSCHNITT VIIId**
+**Zusammenwirken in Fällen der geminderten Arbeitsfähigkeit**
+**Zusammenwirken von Pensionsversicherungsträgern und Arbeitsmarktservice**
+§ 459h. (1) Die Pensionsversicherungsträger haben dem Arbeitsmarktservice für Versicherte, die zum Zeitpunkt der Stellung des Antrages auf eine Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit arbeitslos nach § 12 AlVG sind, zu übermitteln:
+- 1. Name, Versicherungsnummer und Anschrift jener Personen, die eine Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit beantragt haben;
+- 2. Name, Versicherungsnummer und Anschrift jener Personen, die einer Anordnung des Versicherungsträgers nach § 366 Abs. 1 nicht entsprochen haben;
+- 3. die nach § 367 Abs. 4 erlassenen Bescheide.
+(2) Die Pensionsversicherungsträger haben mit dem Bescheid nach Abs. 1 Z 3 die von ihnen erstellten Gutachten und getroffenen Feststellungen, die der berufskundlichen Beurteilung der versicherten Person zugrunde liegen, dem Arbeitsmarktservice zu übermitteln. Erstellte Gutachten sind dem Arbeitsmarktservice auch dann zu übermitteln, wenn der Pensionsantrag im Leistungsfeststellungsverfahren nach der ärztlichen Begutachtung und vor Erlassung des Bescheides zurückgezogen wird oder eine Feststellung nach § 367 Abs. 4 Z 3 mangels Mitwirkung der versicherten Person nicht getroffen werden kann. Wurde vom Pensionsversicherungsträger im Rahmen der berufskundlichen Beurteilung nach § 366 Abs. 4 festgestellt, dass Maßnahmen der beruflichen Rehabilitation zumutbar sind, so sind diese Feststellungen mit dem Ergebnis der Berufsfindung nach § 305 ASVG ebenfalls dem Arbeitsmarktservice zu übermitteln.
+(3) Nach Ende des Bezuges des Rehabilitationsgeldes haben die Pensionsversicherungsträger für arbeitslose Versicherte (§ 12 AlVG) die von ihnen erstellten Gutachten und getroffenen Feststellungen, die der berufskundlichen Beurteilung zugrunde liegen, dem Arbeitsmarktservice auf Anfrage zu übermitteln. Hat der Pensionsversicherungsträger im Rahmen der berufskundlichen Beurteilung nach § 366 Abs. 4 festgestellt, dass Maßnahmen der beruflichen Rehabilitation zumutbar sind, so sind diese Feststellungen mit dem Ergebnis der Berufsfindung nach § 305 ASVG dem Arbeitsmarktservice auf Anfrage ebenfalls zu übermitteln.
+(4) Das Arbeitsmarktservice darf die nach den Abs. 1 bis 3 übermittelten Daten nur dann verwenden, wenn die betroffene Person eine Leistung nach dem AlVG bezieht oder beantragt oder ihre Wiederbeschäftigung nach § 29 Abs. 4 AMSG gefördert werden soll.
+
+## § 459i
+<!-- {"label":"§ 459i","id":"NOR40167647","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+
+**Zusammenwirken von Pensions- und Krankenversicherungsträgern**
+§ 459i. (1) Die Pensionsversicherungsträger haben dem zuständigen Krankenversicherungsträger bzw. der zuständigen Krankenfürsorgeeinrichtung (§ 143c Abs. 1) für Versicherte, die eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit beantragt und Anspruch auf Rehabilitationsgeld haben, zu übermitteln:
+- 1. die bescheidmäßige Feststellung, dass vom Krankenversicherungsträger (von der Krankenfürsorgeeinrichtung) Rehabilitationsgeld zu berechnen und auszuzahlen ist;
+- 2. jene Gutachten und Feststellungen, die der berufskundlichen Beurteilung der versicherten Person zugrunde liegen.
+(2) Für die Prüfung des Fortbezuges des Rehabilitationsgeldes haben die Krankenversicherungsträger bzw. die Krankenfürsorgeeinrichtungen dem Pensionsversicherungsträger die von ihnen erstellten Gutachten und getroffenen Feststellungen, die der berufskundlichen Beurteilung zugrunde liegen, zu übermitteln.
+(3) Wird vom Pensionsversicherungsträger festgestellt, dass weiterhin Anspruch auf Rehabilitation besteht, so sind dem Krankenversicherungsträger (der Krankenfürsorgeeinrichtung) die vom Pensionsversicherungsträger erstellten Gutachten und getroffenen Feststellungen, die der berufskundlichen Beurteilung zugrunde liegen, zu übermitteln.
+(4) Wird vom Pensionsversicherungsträger festgestellt, dass kein Anspruch auf Rehabilitationsgeld mehr besteht, so ist dem Krankenversicherungsträger (der Krankenfürsorgeeinrichtung) eine Ausfertigung des Bescheides, mit dem das Rehabilitationsgeld entzogen wird, zu übermitteln.
+(5) Die nach den Abs. 1 bis 4 übermittelten Daten dürfen nur zur Feststellung des Bestandes und Umfanges von Leistungen der Krankenversicherung bzw. der Krankenfürsorge verwendet werden.
 
 ## § 460
 <!-- {"label":"§ 460","id":"NOR40080734","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
@@ -8336,7 +8417,8 @@ nach den §§ 21 bis 24 der Bundesabgabenordnung für Abgaben zu beurteilen sind
 (6) Mit der Vollziehung des § 37d in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 ist der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Inneres betraut.
 (7) Mit der Vollziehung des § 447a Abs. 10 ist der Bundesminister für Finanzen betraut.
 (8) Mit der Vollziehung des § 67a Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2008 ist die Bundesministerin für Justiz betraut.
-(9) Mit der Vollziehung der Kostentragung nach § 53b Abs. 6 ist die Bundesministerin für Inneres betraut. Mit der Vollziehung der Kostentragung nach § 53b Abs. 7 ist der Bundesminister für Landesverteidigung und Sport betraut.
+(9) Mit der Vollziehung des § 351j Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2013 ist der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(10) Mit der Vollziehung der Kostentragung nach § 53b Abs. 6 ist die Bundesministerin für Inneres betraut. Mit der Vollziehung der Kostentragung nach § 53b Abs. 7 ist der Bundesminister für Landesverteidigung und Sport betraut.
 
 ## § 545a
 <!-- {"label":"§ 545a","id":"NOR40151869","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2013"} -->
@@ -10374,7 +10456,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 ## § 675
 <!-- {"label":"§ 675","id":"NOR40167650","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
-**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 81/2013**
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 81/2013 (82. Novelle)**
 § 675. (1) Die §§ 23 Abs. 5, 31 Abs. 2 Z 5 und 6, Abs. 4 Z 9 und 10, Abs. 5 Z 16b, 31d, 32h, 82 Abs. 5, die Überschrift des siebten Unterabschnittes im 5. Abschnitt des Ersten Teiles, 84a Abs. 2 bis 5, 84c samt Überschrift, 116 Abs. 1 Z 1 und 5, die Überschrift des 1. Unterabschnittes zu Abschnitt II des Zweiten Teiles, § 149 Abs. 3, die Überschrift zu 154b, 154b Abs. 1, 156 Abs. 1 Z 3, 338 Abs. 1, 351g Abs. 2, 437 Abs. 1 Z 8 und 9, 441d Abs. 2 Z 11 bis 14, 447g samt Überschrift, 447h Abs. 3 und 4 sowie 634 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten rückwirkend mit 1. Jänner 2013 in Kraft.
 (2) Der Hauptverband hat zum 1. Juli 2014 eine konsolidierte Fassung aller zu diesem Zeitpunkt geltenden Gesamtverträge sowie allfälligen Änderungen und Zusatzvereinbarungen im Internet zu veröffentlichen.
 (3) Die §§ 149 Abs. 3a, 322a Abs. 2 und 4, 447a Abs. 10 sowie 447f Abs. 1, 6, 14 und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten rückwirkend mit 1. Jänner 2013 in Kraft und nach Ablauf von sechs Monaten nach Außer-Kraft-Treten der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 105/2008, in der jeweils geltenden Fassung außer Kraft. Den Zeitpunkt des Außer-Kraft-Tretens hat der Bundesminister für Gesundheit durch eine im Einvernehmen mit der Bundesministerin für Finanzen zu erlassende Verordnung festzustellen.
