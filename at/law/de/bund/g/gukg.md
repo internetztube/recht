@@ -516,34 +516,25 @@ zu enthalten.
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR40155726","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
-**EWR-Berufszulassung**
-§ 28a. (1) Qualifikationsnachweise im gehobenen Dienst für Gesundheits- und Krankenpflege, die einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
-(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis im gehobenen Dienst für Gesundheits- und Krankenpflege (Drittlanddiplom), sofern sein Inhaber
+**EWR-Anerkennung**
+§ 28a. (1) Der Bundesminister für Gesundheit hat von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellte Qualifiaktionsnachweise gemäß §§ 29 oder 30 auf Antrag als Qualifiktionsnachweise im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege anzuerkennen.
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis im gehobenen Dienst für Gesundheits- und Krankenpflege (Drittlanddiplom), sofern sein Inhaber
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des entsprechenden gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt ist und
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege im Hoheitsgebiet dieses Staates ausgeübt hat.
-(3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
-- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen,
-- 2. als Angehörige von unionsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
-- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof den Status eines Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben,
-- 4. über einen Aufenthaltstitel „Blaue Karte EU“ gemäß § 42 NAG verfügen.
-sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
-(4) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 3, denen ein Qualifikationsnachweis gemäß §§ 29 oder 30 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege zu erteilen.
+(3) und (4) (Anm.: aufgehoben durch BGBl. I Nr. 185/2013)
 (5) Der Antragsteller hat
-- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs. 3 einen Nachweis des Aufenthaltstitels,
+- 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
 - 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
 - 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
 vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der Antragsteller die Behörde umgehend zu benachrichtigen.
-(6) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat
+(6) Der Bundesminister für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat
 - 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 1 bis 3), innerhalb von drei Monaten und
 - 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 4 bis 6 und § 30), innerhalb von vier Monaten
 nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(7) In Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 4 bis 6 und § 30) und im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt wurden, die die Vorschreibung von Ausgleichsmaßnahmen (Anpassungslehrgang oder Eignungsprüfung) erfordern, ist der Antragsteller berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
-- 1. neue Nachweise gemäß Abs. 5 Z 3 und 4 und
-- 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 5 Z 1 und 5
-vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulassungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
-(8) In Fällen, in denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Zulassung zur Berufsausübung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom Bundesminister für Gesundheit im Berufszulassungsbescheid einzutragen. Die Berechtigung zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege entsteht erst mit Eintragung.
+(7) Personen, bei denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung im gehobenen Dienst für Gesundheits- und Krankenpflege unter der Bedingung der Absolvierung von Ausgleichsmaßnahmen erfolgt, sind berechtigt, innerhalb von zwei Jahre ab Erlassung des Anerkennungsbescheids die Pflegehilfe auszuüben; diese Frist ist nicht verlängerbar.
+(8) In Fällen, in denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom Bundesminister für Gesundheit im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege entsteht erst mit Eintragung.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40097135","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -573,7 +564,7 @@ vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulas
 - 8. für Lehraufgaben und
 - 9. für Führungsaufgaben
 sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen, sofern sie einem Zeugnis oder Diplom gemäß Art. 11 lit. b bis e der Richtlinie 2005/36/EG entsprechen und eine Ausbildung abschließen, die der entsprechenden österreichischen Ausbildung gleichwertig ist.
-(2) Die Zulassung zur Berufsausübung in Spezial-, Lehr- und Führungsaufgaben gemäß § 28a Abs. 4 ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Im Rahmen der Berufszulassung in der Kinder- und Jugendlichenpflege und in der psychiatrischen Gesundheits- und Krankenpflege steht dem Antragsteller die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung zu.
+(2) Die Anerkennung in Spezial-, Lehr- und Führungsaufgaben gemäß § 28a Abs. 1 ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Im Rahmen der Anerkennung in der Kinder- und Jugendlichenpflege und in der psychiatrischen Gesundheits- und Krankenpflege steht dem Antragsteller die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung zu.
 (3) Ein Anpassungslehrgang gemäß Abs. 2 ist die Ausübung der entsprechenden Spezial-, Lehr- oder Führungsaufgaben in Österreich unter der Verantwortung eines qualifizierten Angehörigen des entsprechenden gehobenen Dienstes für Gesundheits- und Krankenpflege, hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
 (4) Eine Eignungsprüfung gemäß Abs. 2 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeit des Antragstellers, in Österreich die jeweiligen Spezial-, Lehr- oder Führungsaufgaben auszuüben, beurteilt wird.
 (5) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der Bundesminister für Gesundheit, Familie und Jugend durch Verordnung festzulegen.
@@ -1429,20 +1420,20 @@ Nach Maßgabe des § 15 Abs. 6 Z 1 kann die Anordnung auch durch Angehörige des
 <!-- {"label":"§ 87","id":"NOR40155742","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Qualifikationsnachweis - EWR**
-§ 87. (1) Qualifikationsnachweise in der Pflegehilfe, die einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen.
-(2) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft bzw. Drittstaatsangehörigen gemäß § 28a Abs. 3, denen ein Qualifikationsnachweis gemäß Abs. 1 in der Pflegehilfe ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung in der Pflegehilfe zu erteilen.
-(2a) Der Landeshauptmann hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft bzw. Drittstaatsangehörigen gemäß § 28a Abs. 3, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis als
+§ 87. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Pflegehilfe ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegehilfe anzuerkennen.
+(2) Der Landeshauptmann hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis als
 - 1. Diplom-Sozialbetreuer mit dem Schwerpunkt Altenarbeit, mit dem Schwerpunkt Familienarbeit oder mit dem Schwerpunkt Behindertenarbeit oder
 - 2. Fach-Sozialbetreuer mit dem Schwerpunkt Altenarbeit oder mit dem Schwerpunkt Behindertenarbeit
-(Artikel 1 Abs. 2 Z 1 lit. a, b oder c oder Z 2 lit. a oder b der Vereinbarung gemäß Artikel 15a B-VG über Sozialbetreuungsberufe) ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung in der Pflegehilfe zu erteilen.
-(3) Die Zulassung zur Berufsausübung gemäß Abs. 2 und 2a ist an die Bedingung der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung in der Pflegehilfe unterscheidet.
+ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegehilfe anzuerkennen.
+(2a) (Anm.: aufgehoben durch BGBl. I Nr. 185/2013)
+(3) Die Anerkennung gemäß Abs. 1 und 2 ist an die Bedingung der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung in der Pflegehilfe unterscheidet.
 (4) Ein Anpassungslehrgang gemäß Abs. 3 ist die Ausübung der Pflegehilfe in Österreich unter der Verantwortung eines qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
 (5) Eine Eignungsprüfung gemäß Abs. 3 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des Antragstellers betreffende Prüfung, mit der die Fähigkeiten des Antragstellers, in Österreich die Pflegehilfe auszuüben, beurteilt wird.
-(6) § 28a Abs. 2, 3 und 5 bis 7 ist anzuwenden.
-(7) In Fällen, in denen gemäß Abs. 3 die Zulassung zur Berufsausübung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft ist, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme
-- 1. in Fällen des Abs. 2 vom Bundesminister für Gesundheit und
-- 2. in Fällen des Abs. 2a vom Landeshauptmann
-im Berufszulassungsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegehilfe entsteht erst mit Eintragung.
+(6) § 28a Abs. 2, 5 und 6 ist anzuwenden.
+(7) In Fällen, in denen gemäß Abs. 3 die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft ist, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme
+- 1. in Fällen des Abs. 1 vom Bundesminister für Gesundheit und
+- 2. in Fällen des Abs. 2 vom Landeshauptmann
+im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegehilfe entsteht erst mit Eintragung.
 (8) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
 
 ## § 88
