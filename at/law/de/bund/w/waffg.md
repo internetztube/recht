@@ -70,7 +70,7 @@ language_status: "official"
 (3) Eine Waffe führt weiters nicht, wer sie in den Fällen einer Schußwaffe ungeladen in einem geschlossenen Behältnis und lediglich zu dem Zweck, sie von einem Ort zu einem anderen zu bringen, bei sich hat (Transport).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40119223","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40154788","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Verläßlichkeit**
 § 8. (1) Ein Mensch ist verläßlich, wenn er voraussichtlich mit Waffen sachgemäß umgehen wird und keine Tatsachen die Annahme rechtfertigen, daß er
@@ -86,7 +86,7 @@ language_status: "official"
 - 2. wegen gewerbsmäßigen, bandenmäßigen oder bewaffneten Schmuggels oder
 - 3. wegen einer durch fahrlässigen Gebrauch von Waffen erfolgten Verletzung oder Gefährdung von Menschen oder
 - 4. wegen einer in Z 1 genannten strafbaren Handlung, sofern er bereits zweimal wegen einer solchen verurteilt worden ist.
-(4) Eine gemäß Abs. 3 maßgebliche Verurteilung liegt nicht vor, wenn sie bereits getilgt ist. Trotz einer nicht getilgten Verurteilung im Sinne des Abs. 3 kann ein Mensch verläßlich sein, wenn das Gericht vom Ausspruch der Strafe abgesehen hat (§ 12 des Jugendgerichtsgesetzes 1988 - JGG, BGBl. Nr. 599); gleiches gilt, wenn das Gericht sich den Ausspruch der Strafe vorbehalten hat (§ 13 JGG) oder die Strafe - außer bei Freiheitsstrafen von mehr als sechs Monaten - ganz oder teilweise bedingt nachgesehen hat, sofern kein nachträglicher Strafausspruch oder kein Widerruf der bedingten Strafnachsicht erfolgte.
+(4) Eine gemäß Abs. 3 maßgebliche Verurteilung liegt nicht vor, wenn sie bereits getilgt ist. Trotz einer nicht getilgten Verurteilung im Sinne des Abs. 3 kann ein Mensch verläßlich sein, wenn das ordentliche Gericht vom Ausspruch der Strafe abgesehen hat (§ 12 des Jugendgerichtsgesetzes 1988 JGG, BGBl. Nr. 599); gleiches gilt, wenn das ordentliche Gericht sich den Ausspruch der Strafe vorbehalten hat (§ 13 JGG) oder die Strafe außer bei Freiheitsstrafen von mehr als sechs Monaten ganz oder teilweise bedingt nachgesehen hat, sofern kein nachträglicher Strafausspruch oder kein Widerruf der bedingten Strafnachsicht erfolgte.
 (5) Weiters gilt ein Mensch als nicht verläßlich, der öfter als zweimal wegen einer im Zustand der Trunkenheit begangenen schwerwiegenden Verwaltungsübertretung bestraft worden ist, sofern keine dieser Bestrafungen getilgt ist.
 (6) Schließlich gilt ein Mensch als nicht verläßlich, wenn aus Gründen, die in seiner Person liegen, die Feststellung des für die Verläßlichkeit maßgeblichen Sachverhaltes nicht möglich war. Als solcher Grund gilt jedenfalls, wenn der Betroffene sich anläßlich der Überprüfung seiner Verläßlichkeit weigert, der Behörde
 - 1. Waffen, die er nur auf Grund der nach diesem Bundesgesetz ausgestellten Urkunde besitzen darf, samt den zugehörigen Urkunden vorzuweisen;
@@ -119,24 +119,24 @@ language_status: "official"
 (5) Sportliche Zwecke im Sinne des Abs. 2 umfassen auch die Mitgliedschaft in einer traditionellen Schützenvereinigung; eine Bewilligung gemäß Abs. 2 für ein Mitglied einer traditionellen Schützenvereinigung ist auf den in § 35 Abs. 2 Z 3 umschriebenen Umfang beschränkt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40119226","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40154790","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Waffenverbot**
 § 12. (1) Die Behörde hat einem Menschen den Besitz von Waffen und Munition zu verbieten (Waffenverbot), wenn bestimmte Tatsachen die Annahme rechtfertigen, daß dieser Mensch durch mißbräuchliches Verwenden von Waffen Leben, Gesundheit oder Freiheit von Menschen oder fremdes Eigentum gefährden könnte.
 (2) Die im Besitz des Menschen, gegen den ein Waffenverbot erlassen wurde, befindlichen
 - 1. Waffen und Munition sowie
 - 2. Urkunden (ausgenommen Jagdkarten), die nach diesem Bundesgesetz zum Erwerb, Besitz, Führen oder zur Einfuhr von Waffen oder Munition berechtigen,
-sind unverzüglich sicherzustellen. Für die damit betrauten Organe des öffentlichen Sicherheitsdienstes gilt § 50 des Sicherheitspolizeigesetzes - SPG, BGBl. Nr. 566/1991.
-(3) Eine Berufung gegen ein Waffenverbot hat keine aufschiebende Wirkung. Mit dem Eintritt der Rechtskraft des Waffenverbotes gelten
+sind unverzüglich sicherzustellen. Für die damit betrauten Organe des öffentlichen Sicherheitsdienstes gilt § 50 des Sicherheitspolizeigesetzes SPG, BGBl. Nr. 566/1991.
+(3) Eine Beschwerde gegen ein Waffenverbot hat keine aufschiebende Wirkung. Mit dem Eintritt der Rechtskraft des Waffenverbotes gelten
 - 1. die sichergestellten Waffen und Munition als verfallen;
 - 2. die im Abs. 2 Z 2 angeführten Urkunden als entzogen.
 (4) Die Behörde hat dem Betroffenen auf Antrag für die verfallenen Waffen und verfallene Munition, soweit er deren rechtmäßigen Erwerb glaubhaft macht, mittels Bescheides eine angemessene Entschädigung zuzuerkennen. Ein solcher Antrag ist binnen einem Jahr ab Eintritt der Rechtskraft des Verbotes nach Abs. 1 zu stellen.
 (5) Die gemäß Abs. 2 sichergestellten Waffen und Munition gelten trotz eines rechtmäßig verhängten Waffenverbotes nicht als verfallen,
-- 1. wenn das Gericht, dem sie anläßlich eines Strafverfahrens vorgelegt worden sind, ihre Ausfolgung an deren Eigentümer verfügt oder
+- 1. wenn das ordentliche Gericht, dem sie anläßlich eines Strafverfahrens vorgelegt worden sind, ihre Ausfolgung an deren Eigentümer verfügt oder
 - 2. wenn jemand anderer als der Betroffene binnen sechs Monaten, vom Zeitpunkt der Sicherstellung an gerechnet, der Behörde das Eigentum an diesen Gegenständen glaubhaft macht
 und dieser Eigentümer die Gegenstände besitzen darf.
 (6) Erlangt die Behörde Kenntnis, dass sich ein Waffenverbot gegen den Inhaber einer Jagdkarte richtet, so ist der Behörde, die die Jagdkarte ausgestellt hat, eine Abschrift des vollstreckbaren Verbotsbescheides zu übermitteln. Erlangt die Behörde Kenntnis, dass sich ein Waffenverbot gegen jemanden richtet, dem auf Grund seines öffentlichen Amtes oder Dienstes von seiner vorgesetzten österreichischen Behörde oder Dienststelle eine Dienstwaffe zugeteilt worden ist, so ist eine Abschrift des vollstreckbaren Verbotsbescheides dieser Behörde oder Dienststelle zu übermitteln.
-(7) Ein Waffenverbot ist von der Behörde, die dieses Verbot in erster Instanz erlassen hat, auf Antrag oder von Amts wegen aufzuheben, wenn die Gründe für seine Erlassung weggefallen sind.
+(7) Ein Waffenverbot ist von der Behörde, die dieses Verbot erlassen hat, auf Antrag oder von Amts wegen aufzuheben, wenn die Gründe für seine Erlassung weggefallen sind.
 (8) Die örtliche Zuständigkeit für die Verhängung eines Waffenverbotes gegen Personen ohne Hauptwohnsitz oder Wohnsitz in Österreich richtet sich nach dem Ort des Vorfalls, der dazu Anlass gibt, ein Verfahren zur Verhängung eines Waffenverbots einzuleiten.
 
 ## § 13
@@ -265,7 +265,7 @@ sicherzustellen, wenn sie Grund zur Annahme haben, daß deren Besitzer durch mi�
 (2) Munition gemäß Abs. 1 darf auch Inhabern einer Registrierungsbestätigung für eine Schusswaffe der Kategorie C überlassen und von diesen erworben und besessen werden, wenn die Munition für die in der Registrierungsbestätigung genannte Schusswaffe geeignet ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40119235","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40154792","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Überprüfung der Verläßlichkeit**
 § 25. (1) Die Behörde hat die Verläßlichkeit des Inhabers eines Waffenpasses oder einer Waffenbesitzkarte zu überprüfen, wenn seit der Ausstellung der Urkunde oder der letzten Überprüfung fünf Jahre vergangen sind.
@@ -273,8 +273,8 @@ sicherzustellen, wenn sie Grund zur Annahme haben, daß deren Besitzer durch mi�
 (3) Ergibt sich, daß der Berechtigte nicht mehr verläßlich ist, so hat die Behörde waffenrechtliche Urkunden zu entziehen. Von einer Entziehung auf Grund einer nicht sicheren Verwahrung ist abzusehen, wenn das Verschulden des Berechtigten geringfügig ist, die Folgen unbedeutend sind und der ordnungsgemäße Zustand innerhalb einer von der Behörde festgesetzten, zwei Wochen nicht unterschreitenden Frist hergestellt wird.
 (4) Wem eine waffenrechtliche Urkunde, die zum Besitz von Schusswaffen der Kategorie B berechtigt, entzogen wurde, der hat binnen zwei Wochen nach Eintritt der Rechtskraft des Entziehungsbescheides die Urkunden und die in seinem Besitz befindlichen Schusswaffen der Kategorie B der Behörde abzuliefern; dies gilt für die Schußwaffen dann nicht, wenn der Betroffene nachweist, daß er diese einem zum Erwerb solcher Waffen Befugten überlassen hat.
 (5) Die Behörde hat die im Besitz des Betroffenen befindlichen Urkunden gemäß Abs. 1 und Schusswaffen der Kategorie B sicherzustellen, wenn
-- 1. er sie nicht binnen zwei Wochen ab Eintritt der Rechtskraft des Entziehungsbescheides der Behörde abgeliefert oder die Waffen einem zum Erwerb solcher Waffen Befugten überlassen hat, oder
-- 2. Gefahr im Verzug besteht (§§ 57 und 64 Abs. 2 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51).
+- 1. er sie nicht binnen zwei Wochen ab Eintritt der Rechtskraft des Entziehungsbescheides abgeliefert oder die Waffen einem zum Erwerb solcher Waffen Befugten überlassen hat, oder
+- 2. Gefahr im Verzug besteht (§ 57 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, und § 13 Abs. 2 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013).
 (6) Abgelieferte Waffen (Abs. 4) und – nach Eintritt der Rechtskraft des Entziehungsbescheides – sichergestellte Waffen (Abs. 5) sind von der Behörde der öffentlichen Versteigerung oder der Veräußerung durch eine zum Handel mit Waffen befugten Person zuzuführen. Der Erlös ist dem früheren Besitzer der Waffen auszufolgen.
 
 ## § 27
@@ -391,7 +391,7 @@ dies gilt auch für das Ausrücken zu den hiezu erforderlichen, vorbereitenden �
 (8) Die nähere Gestaltung des Erlaubnisscheines gemäß Abs. 1, der Anzeige eines Transportes gemäß Abs. 2 und der Einwilligungserklärung gemäß Abs. 3 wird durch Verordnung des Bundesministers für Inneres bestimmt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12066075","since":"1997-07-01"} -->
+<!-- {"label":"§ 38","id":"NOR40154793","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Mitbringen von Schußwaffen und Munition**
 § 38. (1) Mitbringen von Schußwaffen und Munition ist deren Verbringen durch persönlichen Transport im Rahmen einer Reise.
@@ -400,16 +400,20 @@ dies gilt auch für das Ausrücken zu den hiezu erforderlichen, vorbereitenden �
 - 1. Jäger für bis zu drei Schußwaffen, ausgenommen Faustfeuerwaffen, und dafür bestimmte Munition und
 - 2. Sportschützen für bis zu drei Schußwaffen und dafür bestimmte Munition,
 sofern diese Schußwaffen in einem von deren Wohnsitzstaat ausgestellten Europäischen Feuerwaffenpaß eingetragen sind und der Betroffene als Anlaß seiner Reise je nachdem eine bestimmte Jagd- oder Sportausübung nachweist.
-(4) Wer Schußwaffen und die dafür bestimmte Munition auf Grund eines Europäischen Feuerwaffenpasses mitgebracht hat, muß diesen und - in den Fällen des Abs. 3 - den Nachweis für den Anlaß der Reise mit sich führen und diese Dokumente den Organen der öffentlichen Aufsicht auf Verlangen zur Überprüfung übergeben.
-(5) Ausländischen Staatsoberhäuptern, Regierungsmitgliedern, diesen vergleichbaren Persönlichkeiten und deren Begleitpersonen kann die Grenzübergangsstelle, über die die Einreise erfolgen soll, nach Zustimmung des Bundesministers für Inneres von Amts wegen eine Bewilligung gemäß Abs. 2 erteilen. Im Falle der Einreise über eine Binnengrenze (§ 1 Abs. 9 des Grenzkontrollgesetzes, BGBl. Nr. 435/1996) tritt an die Stelle der Grenzübergangsstelle jene Waffenbehörde erster Instanz, die der Bundesminister für Inneres damit im Einzelfall betraut; sie erteilt die Bewilligung mit Wirksamkeit ab dem Zeitpunkt des Grenzübertrittes.
+(4) Wer Schußwaffen und die dafür bestimmte Munition auf Grund eines Europäischen Feuerwaffenpasses mitgebracht hat, muß diesen und in den Fällen des Abs. 3 den Nachweis für den Anlaß der Reise mit sich führen und diese Dokumente den Organen der öffentlichen Aufsicht auf Verlangen zur Überprüfung übergeben.
+(5) Ausländischen Staatsoberhäuptern, Regierungsmitgliedern, diesen vergleichbaren Persönlichkeiten und deren Begleitpersonen kann die Grenzübergangsstelle, über die die Einreise erfolgen soll, nach Zustimmung des Bundesministers für Inneres von Amts wegen eine Bewilligung gemäß Abs. 2 erteilen. Im Falle der Einreise über eine Binnengrenze (§ 1 Abs. 9 des Grenzkontrollgesetzes, BGBl. Nr. 435/1996) tritt an die Stelle der Grenzübergangsstelle jene Waffenbehörde, die der Bundesminister für Inneres damit im Einzelfall betraut; sie erteilt die Bewilligung mit Wirksamkeit ab dem Zeitpunkt des Grenzübertrittes.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40119246","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 39","id":"NOR40154794","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Einfuhr von Schusswaffen der Kategorie B**
 § 39. (1) Schusswaffen der Kategorie B und Munition für Faustfeuerwaffen (§ 24) dürfen nur auf Grund eines Waffenpasses, einer Waffenbesitzkarte oder der in Abs. 2 bezeichneten Bescheinigung aus einem Drittstaat in das Bundesgebiet eingeführt werden. Diese Urkunden bilden Unterlagen für die Überführung in ein Zollverfahren. § 38 bleibt unberührt.
-(2) Menschen, die im Bundesgebiet keinen Wohnsitz haben, kann die zuständige österreichische Vertretungsbehörde auf Antrag die Bewilligung erteilen, die für ihren persönlichen Bedarf bestimmten Schusswaffen der Kategorie B samt Munition bei der Einreise in das Bundesgebiet einzuführen, sofern die Betroffenen diese Schußwaffen in ihrem Wohnsitzstaat besitzen dürfen und keine Tatsachen die Annahme rechtfertigen, daß durch die Einfuhr dieser Waffen die öffentliche Ruhe, Ordnung und Sicherheit gefährdet würde. Bei der Durchführung des Verfahrens ist das AVG mit Ausnahme der §§ 76 bis 78 anzuwenden; die Bewilligung ist zu versagen, wenn der Betroffene nicht ausreichend an der Feststellung des Sachverhaltes mitwirkt. Die Erteilung der Bewilligung ist durch die Ausstellung einer Bescheinigung mit einer Gültigkeitsdauer bis zu drei Monaten zu beurkunden. Gegen die Ablehnung des Antrages ist keine Berufung zulässig.
-(3) Ausländischen Staatsoberhäuptern, Regierungsmitgliedern, diesen vergleichbaren Persönlichkeiten und deren Begleitpersonen, die in ihrem Wohnsitzstaat zum Besitz der Schusswaffen der Kategorie B samt Munition berechtigt sind, kann die Grenzübergangsstelle, über die die Einreise erfolgen soll, nach Zustimmung des Bundesministers für Inneres von Amts wegen eine Bewilligung gemäß Abs. 2 erteilen. Im Falle der Einreise über eine Binnengrenze (§ 1 Abs. 9 des Grenzkontrollgesetzes, BGBl. Nr. 435/1996) tritt an die Stelle der Grenzübergangsstelle jene Waffenbehörde erster Instanz, die der Bundesminister für Inneres damit im Einzelfall betraut; sie erteilt die Bewilligung mit Wirksamkeit ab dem Zeitpunkt des Grenzübertrittes.
+(2) Menschen, die im Bundesgebiet keinen Wohnsitz haben, kann die zuständige österreichische Vertretungsbehörde auf Antrag die Bewilligung erteilen, die für ihren persönlichen Bedarf bestimmten Schusswaffen der Kategorie B samt Munition bei der Einreise in das Bundesgebiet einzuführen, sofern die Betroffenen diese Schußwaffen in ihrem Wohnsitzstaat besitzen dürfen und keine Tatsachen die Annahme rechtfertigen, daß durch die Einfuhr dieser Waffen die öffentliche Ruhe, Ordnung und Sicherheit gefährdet würde. Die Bewilligung ist zu versagen, wenn der Betroffene nicht ausreichend an der Feststellung des Sachverhaltes mitwirkt. Die Erteilung der Bewilligung ist durch die Ausstellung einer Bescheinigung mit einer Gültigkeitsdauer bis zu drei Monaten zu beurkunden.
+(2a) Bei der Durchführung des Verfahrens vor der zuständigen österreichischen Vertretungsbehörde gilt abweichend vom AVG Folgendes:
+- 1. § 10 Abs. 1 letzter Satz AVG gilt nur für in Österreich zur berufsmäßigen Parteienvertretung befugte Personen.
+- 2. Die Zustellung hat durch Übergabe in der Behörde oder, soweit die internationale Übung dies zulässt, auf postalischem Wege oder elektronisch zu erfolgen; ist dies nicht möglich, so ist sie durch Anschlag an der Amtstafel der Behörde vorzunehmen.
+- 3. Die §§ 76 bis 78 AVG sind nicht anzuwenden.
+(3) Ausländischen Staatsoberhäuptern, Regierungsmitgliedern, diesen vergleichbaren Persönlichkeiten und deren Begleitpersonen, die in ihrem Wohnsitzstaat zum Besitz der Schusswaffen der Kategorie B samt Munition berechtigt sind, kann die Grenzübergangsstelle, über die die Einreise erfolgen soll, nach Zustimmung des Bundesministers für Inneres von Amts wegen eine Bewilligung gemäß Abs. 2 erteilen. Im Falle der Einreise über eine Binnengrenze (§ 1 Abs. 9 des Grenzkontrollgesetzes, BGBl. Nr. 435/1996) tritt an die Stelle der Grenzübergangsstelle jene Waffenbehörde, die der Bundesminister für Inneres damit im Einzelfall betraut; sie erteilt die Bewilligung mit Wirksamkeit ab dem Zeitpunkt des Grenzübertrittes.
 (4) Die gemäß Abs. 2 ausgestellten Bescheinigungen berechtigen während der Dauer ihrer Gültigkeit zum Besitz der eingeführten Schusswaffen der Kategorie B. Die nach dem Aufenthaltsort des Berechtigten im Bundesgebiet zuständige Behörde kann die Gültigkeitsdauer der Bescheinigung gemäß Abs. 2 auf die voraussichtliche Dauer der Notwendigkeit des Waffenbesitzes, längstens jedoch auf zwei Jahre verlängern, wenn hierfür eine Rechtfertigung vorliegt.
 (5) Die nähere Gestaltung der Bescheinigung gemäß Abs. 2 wird durch Verordnung des Bundesministers für Inneres bestimmt.
 
@@ -422,14 +426,14 @@ sofern diese Schußwaffen in einem von deren Wohnsitzstaat ausgestellten Europä
 (3) Ausländischen Staatsoberhäuptern, Regierungsmitgliedern, diesen vergleichbaren Persönlichkeiten und deren Begleitpersonen, die in ihrem Wohnsitzstaat zum Besitz der Schusswaffen der Kategorie B samt Munition berechtigt sind, kann mit Zustimmung des Bundesministers für Inneres anläßlich der Erteilung einer Bewilligung gemäß § 38 Abs. 5 oder § 39 Abs. 3 auch die Bewilligung zum Führen dieser Waffen (Abs. 1) mit Wirksamkeit ab Grenzübertritt erteilt werden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40033886","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 41","id":"NOR40154795","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **7. Abschnitt**
 **Gemeinsame Bestimmungen**
 **Besondere Bestimmungen für die Verwahrung einer großen Anzahl von Schußwaffen**
-§ 41. (1) Wer - aus welchem Grunde immer - 20 oder mehr Schußwaffen in einem räumlichen Naheverhältnis zueinander oder Munition in großem Umfang verwahrt, hat darüber die für den Verwahrungsort zuständige Behörde in Kenntnis zu setzen und ihr mitzuteilen, durch welche Maßnahmen für eine sichere Verwahrung und für Schutz vor unberechtigtem Zugriff Sorge getragen ist. Eine weitere derartige Meldung ist erforderlich, wenn sich die Anzahl der verwahrten Waffen seit der letzten Mitteilung an die Behörde verdoppelt hat. (Anm. 1)
+§ 41. (1) Wer – aus welchem Grunde immer – 20 oder mehr Schußwaffen in einem räumlichen Naheverhältnis zueinander oder Munition in großem Umfang verwahrt, hat darüber die für den Verwahrungsort zuständige Behörde in Kenntnis zu setzen und ihr mitzuteilen, durch welche Maßnahmen für eine sichere Verwahrung und für Schutz vor unberechtigtem Zugriff Sorge getragen ist. Eine weitere derartige Meldung ist erforderlich, wenn sich die Anzahl der verwahrten Waffen seit der letzten Mitteilung an die Behörde verdoppelt hat. (Anm. 1)
 (2) Sofern die gemäß Abs. 1 bekanntgegebenen Sicherungsmaßnahmen im Hinblick auf die Zahl der verwahrten Waffen oder die Menge der verwahrten Munition nicht ausreichen, hat die Behörde die notwendigen Ergänzungen mit Bescheid vorzuschreiben. Hierbei ist eine angemessene Frist vorzusehen, innerhalb der die Sicherungsmaßnahmen zu verwirklichen sind.
-(3) Werden die gemäß Abs. 2 vorgeschriebenen Sicherungsmaßnahmen nicht fristgerecht gesetzt oder erhält die Behörde nicht Zutritt zum Verwahrungsort, so kann sie nach den Umständen des Einzelfalles mit Ersatzvornahmen vorgehen, eine Überprüfung gemäß § 25 Abs. 2 vornehmen oder dem Betroffenen mit Bescheid die Verwahrung von 20 oder mehr Schußwaffen oder von Munition in großem Umfang an dieser Örtlichkeit untersagen; einer Berufung gegen einen solchen Bescheid kommt keine aufschiebende Wirkung zu.
+(3) Werden die gemäß Abs. 2 vorgeschriebenen Sicherungsmaßnahmen nicht fristgerecht gesetzt oder erhält die Behörde nicht Zutritt zum Verwahrungsort, so kann sie nach den Umständen des Einzelfalles mit Ersatzvornahmen vorgehen, eine Überprüfung gemäß § 25 Abs. 2 vornehmen oder dem Betroffenen mit Bescheid die Verwahrung von 20 oder mehr Schußwaffen oder von Munition in großem Umfang an dieser Örtlichkeit untersagen; einer Beschwerde gegen einen solchen Bescheid kommt keine aufschiebende Wirkung zu.
 (_________________________
 Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 28. September 2026, G 152/20258, dem Bundeskanzler zugestellt am 20. Oktober 2026, zu Recht erkannt:
 „Die Wortfolge „oder Munition in großem Umfang“ in § 41 Abs. 1 des Bundesgesetzes über die Waffenpolizei (Waffengesetz 1996 – WaffG), BGBl. I Nr. 12/1997, war verfassungswidrig.“
@@ -533,7 +537,7 @@ sind lediglich die §§ 1, 2, 6 bis 17, 35 bis 38, 40, 44 bis 49, 50 Abs. 1 Z 2,
 zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40119254","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 47","id":"NOR40154796","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Ausnahmebestimmungen für bestimmte Personen**
 § 47. (1) Dieses Bundesgesetz ist nicht anzuwenden
@@ -543,7 +547,7 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
   - b) die den Gegenstand ihrer öffentlichen Amtstätigkeit oder öffentlichen Dienstverrichtung bilden oder
   - c) die sie auf Grund völkerrechtlicher Vereinbarungen oder anderer gesetzlicher Bestimmungen im Bundesgebiet besitzen dürfen.
 (2) Personen, die nach den gewerberechtlichen Vorschriften befugt sind, im Bundesgebiet Waffen und Munition zu erzeugen, zu bearbeiten, instandzusetzen, zu vermieten oder Handel mit diesen zu treiben sowie die bei diesen beschäftigten Menschen, unterliegen hinsichtlich des Erwerbes, Besitzes, der Einfuhr und der Verwahrung von Waffen und Munition, die den Gegenstand ihrer Geschäftstätigkeit bilden, nicht diesem Bundesgesetz. § 37 bleibt unberührt.
-(3) Der Abs. 2 und § 46 Z 2 lit. b sind auf die Inhaber ausländischer entsprechender Gewerbeberechtigungen und die bei diesen beschäftigten Menschen nur dann anzuwenden, wenn sie im Besitz einer Bestätigung der zuständigen österreichischen Vertretungsbehörde über den Inhalt der Gewerbeberechtigung sind. Die Bestätigung ist mit einer Gültigkeitsdauer bis zu einem Jahr auszustellen. Bei der Durchführung des Verfahrens ist das AVG - mit Ausnahme der §§ 76 bis 78 - anzuwenden. Gegen die Ablehnung des Antrages ist keine Berufung zulässig.
+(3) Der Abs. 2 und § 46 Z 2 lit. b sind auf die Inhaber ausländischer entsprechender Gewerbeberechtigungen und die bei diesen beschäftigten Menschen nur dann anzuwenden, wenn sie im Besitz einer Bestätigung der zuständigen österreichischen Vertretungsbehörde über den Inhalt der Gewerbeberechtigung sind. Die Bestätigung ist mit einer Gültigkeitsdauer bis zu einem Jahr auszustellen. Bei der Durchführung des Verfahrens gilt § 39 Abs. 2a.
 (4) Auf Menschen, die nachweisen, dass ihnen im Rahmen eines Dienstverhältnisses zu einer Gebietskörperschaft von dieser Schusswaffen der Kategorie B als Dienstwaffen zugeteilt worden sind, oder denen im Rahmen einer völkerrechtlichen Vereinbarung über die gegenseitige Anerkennung von Dokumenten gemäß Art. 12 Abs. 3 der Richtlinie über die Kontrolle des Erwerbs und des Besitzes von Waffen (91/477/EWG), ABl. Nr. L 256 vom 13.09.1991 S 51, ein waffenrechtliches Dokument ausgestellt worden ist, ist § 8 Abs. 7 nur anzuwenden, wenn Anhaltspunkte dafür vorliegen, der Berechtigte könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht verlässlich sein oder insbesondere unter psychischer Belastung dazu neigen, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
 (5) Der Bundesminister für Inneres ist ermächtigt, durch Verordnung Ausnahmebestimmungen für die Einfuhr, den Besitz und das Führen von Schusswaffen durch Organe ausländischer Sicherheitsbehörden in Fällen festzusetzen, in denen glaubhaft gemacht wird, dass sie diese im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes benötigen.
 
@@ -558,13 +562,14 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 (3) Die örtliche Zuständigkeit für einschlägige Gewerbetreibende im Rahmen ihrer Geschäftstätigkeit richtet sich nach dem Sitz oder in Ermangelung eines solchen nach dem Standort.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40139133","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 49","id":"NOR40154797","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-**Instanzenzug**
-§ 49. Über Berufungen gegen Bescheide der Behörde hat die Landespolizeidirektion in letzter Instanz zu entscheiden. Gegen andere Entscheidungen der Landespolizeidirektion ist keine Berufung zulässig.
+**Beschwerden**
+§ 49. (1) Über Beschwerden gegen Bescheide des Bundesministers für Landesverteidigung und Sport nach §§ 18 Abs. 2 und 44 und Bescheide des Bundesministers für Landesverteidigung und Sport oder des Bundesministers für Inneres nach § 42b entscheidet das Bundesverwaltungsgericht.
+(2) Über alle anderen Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40119256","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
+<!-- {"label":"§ 50","id":"NOR40154798","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **10. Abschnitt**
 **Strafbestimmungen und Durchsuchungsermächtigung**
@@ -575,17 +580,17 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 - 3. Waffen oder Munition besitzt, obwohl ihm dies gemäß § 12 verboten ist;
 - 4. Kriegsmaterial (ausgenommen Gewehrpatronen mit Vollmantelgeschoß) unbefugt erwirbt, besitzt oder führt;
 - 5. Schusswaffen der Kategorie B, verbotene Waffen oder Kriegsmaterial (ausgenommen Gewehrpatronen mit Vollmantelgeschoß) einem Menschen überläßt, der zu deren Besitz nicht befugt ist,
-ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+ist vom ordentlichen Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (1a) Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer vorsätzlich eine oder mehrere der in Abs. 1 mit Strafe bedrohten Handlungen in Bezug auf eine größere Zahl von Schusswaffen oder Kriegsmaterial begeht. Ebenso ist zu bestrafen, wer die nach Abs. 1 Z 5 mit Strafe bedrohte Handlung in der Absicht begeht, sich durch die wiederkehrende Begehung der Tat eine fortlaufende Einnahme zu verschaffen.
 (2) Abs. 1 ist auf den unbefugten Besitz von Teilen von Schußwaffen (§ 2 Abs. 2) nicht anzuwenden.
 (3) Nach Abs. 1 und Abs. 1a ist nicht zu bestrafen, wer freiwillig, bevor eine zur Strafverfolgung berufene Behörde (§ 151 Abs. 3 des Strafgesetzbuches, BGBl. Nr. 60/1974) von seinem Verschulden erfahren hat, die Waffen oder sonstigen Gegenstände der Behörde (§ 48) abliefert.
 (4) Gemäß Abs. 3 abgelieferte Waffen oder Gegenstände gelten als verfallen. Sie sind dem Betroffenen jedoch wieder auszufolgen, sofern dieser innerhalb von sechs Monaten die Erlangung der für den Besitz dieser Waffen oder Gegenstände erforderlichen behördlichen Bewilligung nachweist. § 43 Abs. 3 gilt mit der Maßgabe, daß keine Entschädigung gebührt, wenn sie dem zustehen würde, der das tatbestandmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40144634","since":"2013-01-01","amended_by":"BGBl. I Nr. 115/2012"} -->
+<!-- {"label":"§ 51","id":"NOR40154799","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Verwaltungsübertretungen**
-§ 51. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
+§ 51. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
 - 1. Schußwaffen führt;
 - 2. verbotene Waffen (§ 17), die er besitzen darf, führt;
 - 3. Waffen oder Munition besitzt, obwohl ihm dies gemäß § 13 Abs. 4 verboten ist;
@@ -674,7 +679,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 (6) Ausnahmebewilligungen gemäß § 11 Abs. 2 des Waffengesetzes 1986 behalten ihre Gültigkeit. Beziehen sich diese Bewilligungen auch auf den Besitz verbotener Waffen, so gilt dies nur bis zum Ablauf eines Jahres nach Inkrafttreten dieses Bundesgesetzes. In diesen Fällen stellt die Behörde auf Antrag eine entsprechende Waffenbesitzkarte aus, wenn nicht wesentliche Änderungen in den Voraussetzungen, die zur Erteilung der Ausnahmebewilligung geführt haben, eingetreten sind. Bis zur Rechtskraft der Entscheidung ist der Betroffene zum Besitz berechtigt.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40154800","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 58","id":"NOR40154801","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Übergangsbestimmungen**
 § 58. (1) Der Bundesminister für Inneres legt durch Verordnung den Zeitpunkt fest, ab dem die Registrierungspflicht gemäß § 33 eintritt.
