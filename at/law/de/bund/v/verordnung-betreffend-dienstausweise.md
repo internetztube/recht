@@ -50,7 +50,7 @@ language_status: "official"
 (5) Anlässlich des Übertritts bzw. der Versetzung eines Beamten in den Ruhestand ist bis 31. Dezember 2006 ein neuer Dienstausweis nur über seinen Antrag und auf seine Kosten nach Maßgabe der Anlage 2 (graues Formular) auszustellen. Ein solcher Dienstausweis muss zusätzlich den Schriftzug „im Ruhestand“ aufweisen und dient lediglich dem Nachweis der Identität des Inhabers.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40151687","since":"2013-07-01","amended_by":"BGBl. II Nr. 170/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40161210","since":"2014-01-01","amended_by":"BGBl. II Nr. 27/2014"} -->
 
 **Inhalt**
 § 7. (1) Der Dienstausweis hat folgende Daten zu enthalten:
@@ -62,7 +62,7 @@ language_status: "official"
   - e) Schriftzug „Dienstnummer“ und die Personalnummer
   - f) Schriftzug „Gültig bis“ und das Datum
 - 2. Rückseite (Chipseite)
-  - a) Logo und Schriftzug „Bundesministerium für Finanzen“ oder Schriftzug „Unabhängiger Finanzsenat“
+  - a) Logo und Schriftzug „Bundesministerium für Finanzen“ oder Schriftzug „Bundesfinanzgericht“.
   - b) Chip
   - c) Schriftzug „Ausstellungsdatum“ und das Datum
   - d) Schriftzug „Dienststelle“ und die erforderliche Bezeichnung
@@ -73,7 +73,7 @@ language_status: "official"
   - i) Schriftzug „a.sign premium“ und Kartennummer des Dienstausweises
   - j) DVR-Nummer
   - k) Schriftzug „Gebühr entrichtet“
-- 3. Folgende Bezeichnungen der Behörde sind vorgesehen: Bundesfinanzakademie, Bundesministerium für Finanzen, Central Liaison Office, Finanzamt, Finanzpolizei, Finanzprokuratur, Großbetriebsprüfung, Steuerfahndung, Unabhängiger Finanzsenat und Zollamt.
+- 3. Folgende Bezeichnungen der Behörde sind vorgesehen: Bundesfinanzakademie, Bundesfinanzgericht, Bundesministerium für Finanzen, Central Liaison Office, Finanzamt, Finanzpolizei, Finanzprokuratur, Großbetriebsprüfung, Steuerfahndung und Zollamt.
 (2) Ferner kann der Dienstausweis auf der Vorderseite (Bildseite) die Bezeichnung der Funktion, der Organisationseinheit und/oder einer bestimmten Befugnis beinhalten.
 
 ## § 8
