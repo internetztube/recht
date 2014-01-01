@@ -23,7 +23,7 @@ language_status: "official"
 (3) Die §§ 10 und 11, der 7. Abschnitt sowie die §§ 89 bis 91 dieses Bundesgesetzes sind auf die Beschäftigung von Bediensteten in im Ausland gelegenen Dienststellen des Bundes nicht anzuwenden. Der Dienstgeber hat durch geeignete Maßnahmen dafür Sorge zu tragen, daß unter Berücksichtigung des mit diesen Bestimmungen verbundenen Schutzzweckes dennoch eine größtmögliche Sicherheit und ein größtmöglicher Gesundheitsschutz der an diesen Dienststellen verwendeten Bediensteten gewährleistet ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40048785","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40160224","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Bedienstete im Sinne dieses Bundesgesetzes sind alle Personen, die in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis oder in einem in § 12 Abs. 2 Z 4 lit. a bis f des Gehaltsgesetzes 1956, BGBl. Nr. 54, angeführten Ausbildungsverhältnis zum Bund stehen, sowie Lehrlinge des Bundes.
@@ -34,20 +34,21 @@ language_status: "official"
 - 2. auf Gewinnerzielung oder auf Kostendeckung ausgerichtet sind oder bei denen im Versorgungsinteresse der Öffentlichkeit auf Gewinnerzielung oder Kostendeckung verzichtet wird.
 Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes der Wildbach- und Lawinenverbauung, die land- und forstwirtschaftlichen Lehr- und Versuchsbetriebe und die Verwaltung der Bundesgärten.
 (5) Zentralstellen im Sinne dieses Bundesgesetzes sind das Bundeskanzleramt und die übrigen Bundesministerien sowie die Dienststellen, die keinem Bundesministerium nachgeordnet sind. Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen.
-(6) Organe der Arbeitsinspektion im Sinne dieses Bundesgesetzes sind die nach dem Arbeitsinspektionsgesetz 1993 - ArbIG, BGBl. Nr. 27, eingerichteten Organe.
+(6) Organe der Arbeitsinspektion im Sinne dieses Bundesgesetzes sind die nach dem Arbeitsinspektionsgesetz 1993 – ArbIG, BGBl. Nr. 27, eingerichteten Organe.
 (7) Arbeitsstätten im Sinne dieses Bundesgesetzes sind alle Gebäude und sonstigen baulichen Anlagen, die zur Nutzung als Arbeitsplatz vorgesehen sind (Amtsgebäude), sowie alle Orte auf dem Gelände eines Amtsgebäudes, zu denen Bedienstete im Rahmen ihrer dienstlichen Tätigkeit Zutritt haben (Arbeitsstätten im Freien). Auswärtige Arbeitsstellen im Sinne dieses Bundesgesetzes sind alle Orte außerhalb von Arbeitsstätten, an denen dienstliche Tätigkeiten verrichtet werden.
 (8) Arbeitsplatz im Sinne dieses Bundesgesetzes ist der räumliche Bereich, in dem sich Bedienstete bei der von ihnen auszuübenden Tätigkeit aufhalten.
 (9) Arbeitsmittel im Sinne dieses Bundesgesetzes sind alle Maschinen, Apparate, Werkzeuge, Geräte und Anlagen, die zur Benutzung durch Bedienstete vorgesehen sind. Zu den Arbeitsmitteln gehören insbesondere auch Beförderungsmittel zur Beförderung von Personen oder Gütern, Aufzüge, Leitern, Gerüste, Dampfkessel, Druckbehälter, Feuerungsanlagen, Behälter, Silos, Förderleitungen, kraftbetriebene Türen und Tore sowie Hub-, Kipp- und Rolltore.
-(10) Arbeitsstoffe im Sinne dieses Bundesgesetzes sind alle Stoffe, Zubereitungen und biologischen Agenzien, die bei der dienstlichen Tätigkeit verwendet werden. Als „Verwenden” gilt auch das Gewinnen, Erzeugen, Anfallen, Entstehen, Gebrauchen, Verbrauchen, Bearbeiten, Verarbeiten, Abfüllen, Umfüllen, Mischen, Beseitigen, Lagern, Aufbewahren, Bereithalten zur Verwendung und das innerbetriebliche Befördern.
-(11) Unter Gefahrenverhütung im Sinne dieses Bundesgesetzes sind sämtliche Regelungen und Maßnahmen zu verstehen, die zur Vermeidung oder Verringerung arbeitsbedingter Gefahren vorgesehen sind.
+(10) Arbeitsstoffe im Sinne dieses Bundesgesetzes sind alle Stoffe, Gemische (Zubereitungen) und biologischen Agenzien, die bei der dienstlichen Tätigkeit verwendet werden. Als „Verwenden“ gilt auch das Gewinnen, Erzeugen, Anfallen, Entstehen, Gebrauchen, Verbrauchen, Bearbeiten, Verarbeiten, Abfüllen, Umfüllen, Mischen, Beseitigen, Lagern, Aufbewahren, Bereithalten zur Verwendung und das innerbetriebliche Befördern.
+(11) Unter Gefahrenverhütung im Sinne dieses Bundesgesetzes sind sämtliche Regelungen und Maßnahmen zu verstehen, die zur Vermeidung oder Verringerung arbeitsbedingter Gefahren vorgesehen sind. Unter Gefahren im Sinne dieses Bundesgesetzes sind arbeitsbedingte physische und psychische Belastungen zu verstehen, die zu Fehlbeanspruchungen führen.
+(11a) Unter Gesundheit im Sinne dieses Bundesgesetzes ist die physische und die psychische Gesundheit zu verstehen.
 (12) Stand der Technik im Sinne dieses Bundesgesetzes ist der auf einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen und Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen und Betriebsweisen heranzuziehen.
-(13) Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen (zB Dienststellenleiter, Bedienstete, Arbeitsmediziner) gilt die gewählte Form für beide Geschlechter.
+(13) Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12117037","since":"1999-06-01"} -->
+<!-- {"label":"§ 3","id":"NOR40160225","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Allgemeine Pflichten des Dienstgebers**
-§ 3. (1) Der Dienstgeber hat für die Sicherheit und den Gesundheitsschutz seiner Bediensteten in Bezug auf alle Aspekte zu sorgen, die ihre dienstliche Tätigkeit betreffen. Die Kosten dafür dürfen auf keinen Fall zu Lasten der Bediensteten gehen. Der Dienstgeber hat die zum Schutz des Lebens, der Gesundheit und Sittlichkeit seiner Bediensteten erforderlichen Maßnahmen zu treffen, einschließlich der Maßnahmen zur Verhütung arbeitsbedingter Gefahren, zur Information und zur Unterweisung sowie der Bereitstellung einer geeigneten Organisation und der erforderlichen Mittel.
+§ 3. (1) Der Dienstgeber hat für die Sicherheit und den Gesundheitsschutz seiner Bediensteten in Bezug auf alle Aspekte zu sorgen, die ihre dienstliche Tätigkeit betreffen. Die Kosten dafür dürfen auf keinen Fall zu Lasten der Bediensteten gehen. Der Dienstgeber hat die zum Schutz des Lebens, der Gesundheit sowie der Integrität und Würde seiner Bediensteten erforderlichen Maßnahmen zu treffen, einschließlich der Maßnahmen zur Verhütung arbeitsbedingter Gefahren, zur Information und zur Unterweisung sowie der Bereitstellung einer geeigneten Organisation und der erforderlichen Mittel.
 (2) Der Dienstgeber hat sich unter Berücksichtigung der bestehenden Gefahren über den neuesten Stand der Technik und der Erkenntnisse auf dem Gebiet der Arbeitsgestaltung entsprechend zu informieren.
 (3) Der Dienstgeber ist verpflichtet, durch geeignete Maßnahmen und Anweisungen zu ermöglichen, daß die Bediensteten bei ernster, unmittelbarer und nicht vermeidbarer Gefahr
 - 1. ihre dienstlichen Tätigkeiten einstellen,
@@ -58,28 +59,30 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (6) Der Dienstgeber hat für eine geeignete Sicherheits- und Gesundheitsschutzkennzeichnung zu sorgen, wenn Gefahren für Sicherheit oder Gesundheit der Bediensteten nicht durch sonstige technische und organisatorische Maßnahmen vermieden oder ausreichend begrenzt werden können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40089103","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40160226","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ermittlung und Beurteilung der Gefahren**
-**Festlegung von Maßnahmen**
-§ 4. (1) Der Dienstgeber hat die für die Sicherheit und Gesundheit der Bediensteten bestehenden Gefahren zu ermitteln und zu beurteilen. Dabei sind insbesondere zu berücksichtigen:
+**Festlegung von Maßnahmen (Arbeitsplatzevaluierung)**
+§ 4. (1) Der Dienstgeber hat die für die Sicherheit und Gesundheit der Bediensteten bestehenden Gefahren zu ermitteln und zu beurteilen. Dabei sind die Grundsätze der Gefahrenverhütung gemäß § 7 anzuwenden. Insbesondere sind dabei zu berücksichtigen:
 - 1. die Gestaltung und die Einrichtung der Arbeitsstätte,
 - 2. die Gestaltung und der Einsatz von Arbeitsmitteln,
 - 3. die Verwendung von Arbeitsstoffen,
 - 4. die Gestaltung der Arbeitsplätze,
-- 5. die Gestaltung der Arbeitsverfahren und Arbeitsvorgänge und deren Zusammenwirken und
-- 6. der Stand der Ausbildung und Unterweisung der Bediensteten.
+- 5. die Gestaltung der Arbeitsverfahren und Arbeitsvorgänge und deren Zusammenwirken,
+- 6. die Gestaltung der Arbeitsaufgaben und die Art der Tätigkeiten, der Arbeitsumgebung, der Arbeitsabläufe sowie der Arbeitsorganisation und
+- 7. der Stand der Ausbildung und Unterweisung der Bediensteten.
 (2) Bei der Ermittlung und Beurteilung der Gefahren sind auch besonders gefährdete oder schutzbedürftige Bedienstete sowie die Eignung der Bediensteten im Hinblick auf Konstitution, Körperkräfte, Alter und Qualifikation (§ 6 Abs. 1) zu berücksichtigen. Insbesondere ist zu ermitteln und zu beurteilen, inwieweit sich an bestimmten Arbeitsplätzen oder bei bestimmten Arbeitsvorgängen spezifische Gefahren für Bedienstete ergeben können, für die ein besonderer Personenschutz besteht.
 (3) Auf Grundlage der Ermittlung und Beurteilung der Gefahren gemäß Abs. 1 und 2 sind die durchzuführenden Maßnahmen zur Gefahrenverhütung festzulegen. Dabei sind auch Vorkehrungen für absehbare Betriebsstörungen und für Not- und Rettungsmaßnahmen zu treffen. Diese Maßnahmen müssen in alle Tätigkeiten und auf allen Führungsebenen einbezogen werden. Schutzmaßnahmen müssen soweit wie möglich auch bei menschlichem Fehlverhalten wirksam sein.
 (4) Die Ermittlung und Beurteilung der Gefahren ist erforderlichenfalls zu überprüfen und sich ändernden Gegebenheiten anzupassen. Die festgelegten Maßnahmen sind auf ihre Wirksamkeit zu überprüfen und erforderlichenfalls anzupassen, dabei ist eine Verbesserung der Arbeitsbedingungen anzustreben.
 (5) Eine Überprüfung und erforderlichenfalls eine Anpassung im Sinne des Abs. 4 hat insbesondere zu erfolgen:
 - 1. nach Unfällen,
 - 2. bei Auftreten von Erkrankungen, wenn der begründete Verdacht besteht, daß sie arbeitsbedingt sind,
+- 2a. nach Zwischenfällen mit erhöhter arbeitsbedingter psychischer Fehlbeanspruchung,
 - 3. bei sonstigen Umständen oder Ereignissen, die auf eine Gefahr für Sicherheit oder Gesundheit der Bediensteten schließen lassen,
 - 4. bei Einführung neuer Arbeitsmittel, Arbeitsstoffe oder Arbeitsverfahren,
 - 5. bei neuen Erkenntnissen im Sinne des § 3 Abs. 2 und
 - 6. auf begründetes Verlangen des Arbeitsinspektorates.
-(6) Bei der Ermittlung und Beurteilung der Gefahren und der Festlegung der Maßnahmen sind erforderlichenfalls geeignete Fachleute heranzuziehen. Mit der Ermittlung und Beurteilung der Gefahren können auch die Sicherheitsfachkräfte und Arbeitsmediziner beauftragt werden.
+(6) Bei der Ermittlung und Beurteilung der Gefahren und der Festlegung der Maßnahmen sind erforderlichenfalls geeignete Fachleute heranzuziehen. Mit der Ermittlung und Beurteilung der Gefahren können auch die Sicherheitsfachkräfte und Arbeitsmedizinerinnen und Arbeitsmediziner sowie sonstige geeignete Fachleute, wie Chemikerinnen und Chemiker, Toxikologinnen und Toxikologen, Ergonominnen und Ergonomen, insbesondere jedoch Arbeitspsychologinnen und Arbeitspsychologen, beauftragt werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12117039","since":"1999-06-01"} -->
@@ -98,7 +101,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (5) Bei Beschäftigung von behinderten Bediensteten ist auf deren gesundheitlichen Zustand jede mögliche Rücksicht zu nehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12117041","since":"1999-06-01"} -->
+<!-- {"label":"§ 7","id":"NOR40160227","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Grundsätze der Gefahrenverhütung**
 § 7. Der Dienstgeber hat bei der Gestaltung der Arbeitsstätten, Arbeitsplätze und Arbeitsvorgänge, bei der Auswahl und Verwendung von Arbeitsmitteln und Arbeitsstoffen, beim Einsatz der Bediensteten sowie bei allen Maßnahmen zum Schutz der Bediensteten folgende allgemeine Grundsätze der Gefahrenverhütung umzusetzen:
@@ -106,9 +109,10 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 - 2. Abschätzung nicht vermeidbarer Risken,
 - 3. Gefahrenbekämpfung an der Quelle,
 - 4. Berücksichtigung des Faktors „Mensch“ bei der Arbeit, insbesondere bei der Gestaltung von Arbeitsplätzen sowie bei der Auswahl von Arbeitsmitteln und Arbeits- und Fertigungsverfahren, vor allem im Hinblick auf eine Erleichterung bei eintöniger Arbeit und bei maschinenbestimmtem Arbeitsrhythmus sowie auf eine Abschwächung ihrer gesundheitsschädigenden Auswirkungen,
+- 4a. Berücksichtigung der Gestaltung der Arbeitsaufgaben und Art der Tätigkeiten, der Arbeitsumgebung, der Arbeitsabläufe und Arbeitsorganisation,
 - 5. Berücksichtigung des Standes der Technik,
 - 6. Ausschaltung oder Verringerung von Gefahrenmomenten,
-- 7. Planung der Gefahrenverhütung mit dem Ziel einer kohärenten Verknüpfung von Technik, Arbeitsorganisation, Arbeitsbedingungen, sozialen Beziehungen und Einfluß der Umwelt auf den Arbeitsplatz,
+- 7. Planung der Gefahrenverhütung mit dem Ziel einer kohärenten Verknüpfung von Technik, Tätigkeiten und Aufgaben, Arbeitsorganisation, Arbeitsabläufen, Arbeitsbedingungen, Arbeitsumgebung, sozialen Beziehungen und Einfluß der Umwelt auf den Arbeitsplatz,
 - 8. Vorrang des kollektiven Gefahrenschutzes vor individuellem Gefahrenschutz,
 - 9. Erteilung geeigneter Anweisungen an die Bediensteten.
 
@@ -141,10 +145,10 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (5) Eine Überlassung zu Tätigkeiten, für die Eignungs- und Folgeuntersuchungen vorgeschrieben sind, darf nur erfolgen, wenn diese Untersuchungen durchgeführt wurden und keine Feststellung der Nichteignung erfolgt ist. Der Bund ist verpflichtet, sich nachweislich davon zu überzeugen, daß die Untersuchungen durchgeführt wurden und keine Feststellung der Nichteignung erfolgt ist. Die Pflichten nach § 58 Abs. 4 bis 7 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, oder vergleichbarer Bedienstetenschutzvorschriften der Länder, wenn der überlassene Arbeitnehmer ein Landes- oder Gemeindebediensteter ist, sind von den Überlassern zu erfüllen. Der Bund hat ihnen die erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40146769","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40160228","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Bestellung von Sicherheitsvertrauenspersonen**
-§ 10. (1) Der Dienstgeber hat nach Maßgabe der Abs. 2 bis 6 Sicherheitsvertrauenspersonen in ausreichender Anzahl zu bestellen. Die Mindestanzahl der Sicherheitsvertrauenspersonen ist unter Berücksichtigung der Anzahl der Bediensteten festzulegen.
+§ 10. (1) Der Dienstgeber hat nach Maßgabe der Abs. 2 bis 6 Sicherheitsvertrauenspersonen in ausreichender Anzahl zu bestellen. Die Mindestanzahl der Sicherheitsvertrauenspersonen ist unter Berücksichtigung der Anzahl der Bediensteten festzulegen. Sicherheitsvertrauenspersonen sind Vertreterinnen oder Vertreter der Bediensteten mit einer besonderen Funktion bei der Sicherheit und beim Gesundheitsschutz der Bediensteten.
 (2) Sicherheitsvertrauenspersonen sind in Dienststellen zu bestellen, in denen regelmäßig mehr als zehn Bedienstete beschäftigt werden.
 (3) Die Bestellung der Sicherheitsvertrauenspersonen bedarf des Einvernehmens mit dem zuständigen Personalvertretungsorgan nach § 10 des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967. Dies gilt auch dann, wenn ein Personalvertreter die Aufgaben einer Sicherheitsvertrauensperson übernimmt.
 (4) Für einzelne zur Dienststelle gehörende Arbeitsstätten und auswärtige Arbeitsstellen ist eine gesonderte Bestellung von Sicherheitsvertrauenspersonen zulässig, wenn dies auf Grund der örtlichen Verhältnisse oder aus organisatorischen oder fachlichen Gründen zweckmäßig ist. Für jene Arbeitsstätten der Dienststelle, in denen regelmäßig mehr als 50 Bedienstete beschäftigt werden, muß eine gesonderte Bestellung von Sicherheitsvertrauenspersonen erfolgen.
@@ -226,10 +230,10 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (5) Die Unterweisung kann auch schriftlich erfolgen. Erforderlichenfalls sind den Bediensteten schriftliche Betriebsanweisungen und sonstige Anweisungen zur Verfügung zu stellen. Diese Anweisungen sind erforderlichenfalls an der Dienststelle auszuhängen. Abs. 4 zweiter und dritter Satz gilt auch für schriftliche Anweisungen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40089105","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 15","id":"NOR40160229","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Pflichten der Bediensteten**
-§ 15. (1) Bedienstete haben die zum Schutz des Lebens, der Gesundheit und der Sittlichkeit nach diesem Bundesgesetz und den dazu erlassenen Verordnungen gebotenen Schutzmaßnahmen anzuwenden, und zwar gemäß ihrer Unterweisung und den Anweisungen des Dienstgebers. Sie haben sich so zu verhalten, daß eine Gefährdung soweit wie möglich vermieden wird.
+§ 15. (1) Bedienstete haben die zum Schutz des Lebens, der Gesundheit und der Integrität und Würde nach diesem Bundesgesetz und den dazu erlassenen Verordnungen gebotenen Schutzmaßnahmen anzuwenden, und zwar gemäß ihrer Unterweisung und den Anweisungen des Dienstgebers. Sie haben sich so zu verhalten, daß eine Gefährdung soweit wie möglich vermieden wird.
 (2) Bedienstete sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen der Vorgesetzten die Arbeitsmittel ordnungsgemäß zu benutzen und die ihnen zur Verfügung gestellte, diesem Bundesgesetz entsprechende persönliche Schutzausrüstung zweckentsprechend zu benutzen und sie nach Benutzung an dem dafür vorgesehenen Platz zu lagern.
 (3) Bedienstete dürfen Schutzeinrichtungen nicht entfernen, außer Betrieb setzen, willkürlich verändern oder umstellen, soweit dies nicht aus arbeitstechnischen Gründen, insbesondere zur Durchführung von Einstellungs-, Reparatur- oder Wartungsarbeiten, unbedingt notwendig ist. Sie sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen der zuständigen Vorgesetzten die Schutzeinrichtungen ordnungsgemäß zu benutzen.
 (4) Bedienstete dürfen sich nicht durch Alkohol, Arzneimittel oder Suchtgift in einen Zustand versetzen, in dem sie sich oder andere Personen gefährden können.
@@ -314,14 +318,14 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (8) Die Fußböden der Arbeitsräume dürfen keine Unebenheiten, Löcher oder gefährlichen Neigungen aufweisen. Sie müssen befestigt, trittsicher und rutschfest sein. Sie müssen im Bereich der ortsgebundenen Arbeitsplätze eine ausreichende Wärmeisolierung aufweisen, sofern dies nicht aus arbeitstechnischen Gründen ausgeschlossen ist.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12117057","since":"1999-06-01"} -->
+<!-- {"label":"§ 23","id":"NOR40160230","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Sonstige Betriebsräume**
 § 23. (1) Sonstige Betriebsräume sind jene Räume, in denen zwar kein ständiger Arbeitsplatz eingerichtet ist, aber vorübergehend Arbeiten verrichtet werden.
 (2) Sonstige Betriebsräume müssen für den Aufenthalt von Menschen geeignet sein und unter Berücksichtigung der Arbeitsvorgänge und Arbeitsbedingungen den Erfordernissen des Schutzes des Lebens und der Gesundheit der Bediensteten entsprechen.
 (3) Soweit dies die Nutzung und die Zweckbestimmung der Räume zulassen, muß in sonstigen Betriebsräumen unter Berücksichtigung der Arbeitsvorgänge und der körperlichen Belastung der Bediensteten ausreichend gesundheitlich zuträgliche Atemluft vorhanden sein und müssen raumklimatische Verhältnisse herrschen, die dem menschlichen Organismus angemessen sind.
 (4) Sonstige Betriebsräume müssen erforderlichenfalls während der Zeit, in der Arbeiten durchgeführt werden, unter Berücksichtigung der Arbeitsvorgänge entsprechend künstlich beleuchtet sein.
-(5) Die Fußböden der sonstigen Betriebsräume dürfen keine Unebenheiten, Löcher oder gefährlichen Neigungen aufweisen. Soweit dies die Nutzung und Zweckbestimmung der Räume zulassen, müssen die Fußböden befestigt, trittsicher und rutschfest sein.
+(5) Die Fußböden der sonstigen Betriebsräume dürfen keine Unebenheiten, Löcher oder gefährlichen Neigungen aufweisen. Sie müssen fest, trittsicher und rutschfest sein.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12117058","since":"1999-06-01"} -->
@@ -519,7 +523,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (2) Die Bundesregierung kann unter Berücksichtigung der Gefahren für die Sicherheit und Gesundheit der Bediensteten und unter Bedachtnahme auf Rechtsvorschriften über das Inverkehrbringen sowie auf internationale Übereinkommen durch Verordnung Arbeitsmittel bezeichnen, für die ein Wartungsbuch zu führen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40048794","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 40","id":"NOR40160231","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **4. Abschnitt**
 **Arbeitsstoffe**
@@ -534,24 +538,63 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 - 2. Biologische Arbeitsstoffe der Gruppe 2 sind Stoffe, die eine Krankheit beim Menschen hervorrufen können und eine Gefahr für Bedienstete darstellen könnten. Eine Verbreitung des Stoffes in der Bevölkerung ist unwahrscheinlich, eine wirksame Vorbeugung oder Behandlung ist normalerweise möglich.
 - 3. Biologische Arbeitsstoffe der Gruppe 3 sind Stoffe, die eine schwere Krankheit beim Menschen hervorrufen und eine ernste Gefahr für die Bediensteten darstellen können. Die Gefahr einer Verbreitung in der Bevölkerung kann bestehen, doch ist normalerweise eine wirksame Vorbeugung oder Behandlung möglich.
 - 4. Biologische Arbeitsstoffe der Gruppe 4 sind Stoffe, die eine schwere Krankheit beim Menschen hervorrufen und eine ernste Gefahr für Bedienstete darstellen. Die Gefahr einer Verbreitung in der Bevölkerung ist unter Umständen groß, normalerweise ist eine wirksame Vorbeugung oder Behandlung nicht möglich.
-(5) Für die in Abs. 2 und Abs. 3 Z 1 genannten Eigenschaften sowie für die Eigenschaft “explosionsgefährlich” gelten die entsprechenden Begriffsbestimmungen des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997.
+(5) Für die in Abs. 2 und Abs. 3 Z 1 genannten Eigenschaften sowie für die Eigenschaft „explosionsgefährlich“ gelten die entsprechenden Begriffsbestimmungen des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997.
 (6) Für die in Abs. 3 Z 2 genannten Eigenschaften gelten folgende Begriffsbestimmungen: Arbeitsstoffe gelten als
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
-- 3. “fibrogen”, wenn sie als Schwebstoffe durch Einatmen mit Bindegewebsbildung einhergehende Erkrankungen der Lunge verursachen können;
-- 4. “radioaktiv”, wenn sie zufolge spontaner Kernprozesse ionisierende Strahlen aussenden;
-- 5. (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
-- 6. “biologisch inert”, wenn sie als Stäube weder giftig noch fibrogen wirken und keine spezifischen Krankheitserscheinungen hervorrufen, jedoch eine Beeinträchtigung von Funktionen der Atmungsorgane verursachen können.
+(Anm.: Z 1 und 2 aufgehoben durch BGBl. I Nr. 131/2003)
+- 3. „fibrogen“, wenn sie als Schwebstoffe durch Einatmen mit Bindegewebsbildung einhergehende Erkrankungen der Lunge verursachen können;
+- 4. „radioaktiv“, wenn sie zufolge spontaner Kernprozesse ionisierende Strahlen aussenden;
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 131/2003)
+- 6. „biologisch inert“, wenn sie als Stäube weder giftig noch fibrogen wirken und keine spezifischen Krankheitserscheinungen hervorrufen, jedoch eine Beeinträchtigung von Funktionen der Atmungsorgane verursachen können.
+(7) Soweit Arbeitsstoffe nach der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (CLP-Verordnung), ABl. Nr. L 353 vom 31.12.2008 S. 1, in Gefahrenklassen eingestuft sind, gelten für sie die Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen sowie die nach dem 9. Abschnitt dieses Bundesgesetzes weitergeltenden Rechtsvorschriften mit folgenden Maßgaben:
+- 1. Bestimmungen für Arbeitsstoffe mit explosionsgefährlichen Eigenschaften gelten auch für Arbeitsstoffe
+  - a. der 1. Gefahrenklasse (explosive Stoffe/Gemische und Erzeugnisse mit Explosivstoff) ausgenommen die Unterklassen 1.5 und 1.6,
+  - b. der 8. Gefahrenklasse Typ A und B (selbstzersetzliche Stoffe und Gemische),
+  - c. der 15. Gefahrenklasse Typ A und B (organische Peroxide);
+- 2. Bestimmungen für Arbeitsstoffe mit brandfördernden Eigenschaften gelten auch für Arbeitsstoffe der 4., 13. und 14. Gefahrenklasse (oxidierende Gase, Flüssigkeiten und Feststoffe);
+- 3. Bestimmungen für Arbeitsstoffe mit entzündlichen Eigenschaften gelten auch für Arbeitsstoffe
+  - a. der 6. Gefahrenklasse (entzündbare Flüssigkeiten) Gefahrenkategorie 3,
+  - b. der 7. Gefahrenklasse (entzündbare Feststoffe),
+  - c. der 15. Gefahrenklasse (organische Peroxide) Typ C bis F;
+- 4. Bestimmungen für Arbeitsstoffe mit leicht entzündlichen Eigenschaften gelten auch für Arbeitsstoffe
+  - a. der 6. Gefahrenklasse (entzündbare Flüssigkeiten) Gefahrenkategorie 2,
+  - b. der 8. Gefahrenklasse Typen C, D, E und F,
+  - c. der 9. und 10. Gefahrenklasse (pyrophore Flüssigkeiten und pyrophore Feststoffe),
+  - d. der 11. Gefahrenklasse (selbsterhitzungsfähige Stoffe oder Gemische),
+  - e. der 12. Gefahrenklasse (Stoffe oder Gemische, die in Berührung mit Wasser entzündbare Gase entwickeln) Gefahrenkategorie 2 und 3,
+  - f. der 15. Gefahrenklasse Typen C, D, E und F;
+- 5. Bestimmungen für Arbeitsstoffe mit hochentzündlichen Eigenschaften gelten auch für Arbeitsstoffe
+  - a. der 2. Gefahrenklasse (entzündbare Gase),
+  - b. der 3. Gefahrenklasse (entzündbare Aerosole),
+  - c. der 6. Gefahrenklasse (entzündbare Flüssigkeiten) Gefahrenkategorie 1,
+  - d. der 12. Gefahrenklasse (Stoffe oder Gemische, die in Berührung mit Wasser entzündbare Gase entwickeln) Gefahrenkategorie 1;
+- 6. Bestimmungen für Arbeitsstoffe mit giftigen Eigenschaften gelten auch für Arbeitsstoffe
+  - a. der 17. Gefahrenklasse (akute Toxizität) Gefahrenkategorie 1 bis 3,
+  - b. der 24. und 25. Gefahrenklasse (spezifische Zielorgan-Toxizität bei einmaliger oder wiederholter Exposition), jeweils Gefahrenkategorie 1 und 2,
+  - c. der 26. Gefahrenklasse (Aspirationsgefahr);
+- 7. Bestimmungen für Arbeitsstoffe mit gesundheitsschädlichen Eigenschaften gelten auch für Arbeitsstoffe
+  - a. der 17. Gefahrenklasse (akute Toxizität) Gefahrenkategorie 4,
+  - b. der 24. Gefahrenklasse (spezifische Zielorgan-Toxizität bei einmaliger Exposition) Gefahrenkategorie 3;
+- 8. Bestimmungen für Arbeitsstoffe mit ätzenden Eigenschaften gelten auch für Arbeitsstoffe
+  - a. der 18. Gefahrenklasse (Ätzwirkung auf die Haut) Gefahrenkategorien 1A, 1B und 1C,
+  - b. der 19. Gefahrenklasse (schwere Augenschädigung) Gefahrenkategorie 1;
+- 9. Bestimmungen für Arbeitsstoffe mit reizenden Eigenschaften gelten auch für Arbeitsstoffe
+  - a. der 18. Gefahrenklasse (Reizwirkung auf die Haut) Gefahrenkategorie 2,
+  - b. der 19. Gefahrenklasse (schwere Augenreizung) Gefahrenkategorie 2,
+  - c. der 24. Gefahrenklasse (spezifische Zielorgan-Toxizität bei einmaliger Exposition) Gefahrenkategorie 3;
+- 10. Bestimmungen für Arbeitsstoffe mit sensibilisierenden Eigenschaften gelten auch für Arbeitsstoffe der 20. Gefahrenklasse (Sensibilisierung der Atemwege oder der Haut);
+- 11. Bestimmungen für Arbeitsstoffe mit erbgutverändernden Eigenschaften gelten auch für Arbeitsstoffe der 21. Gefahrenklasse (Keimzellmutagenität);
+- 12. Bestimmungen für Arbeitsstoffe mit krebserzeugenden Eigenschaften gelten auch für Arbeitsstoffe der 22. Gefahrenklasse (Karzinogenität);
+- 13. Bestimmungen für Arbeitsstoffe mit fortpflanzungsgefährdenden Eigenschaften gelten auch für Arbeitsstoffe der 23. Gefahrenklasse (Reproduktionstoxizität).
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40048795","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 41","id":"NOR40160232","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ermittlung und Beurteilung von Arbeitsstoffen**
 § 41. (1) Der Dienstgeber muß sich im Rahmen der Ermittlung und Beurteilung der Gefahren hinsichtlich aller Arbeitsstoffe vergewissern, ob es sich um gefährliche Arbeitsstoffe handelt.
 (2) Der Dienstgeber muß die Eigenschaften der Arbeitsstoffe ermitteln und gefährliche Arbeitsstoffe nach ihren Eigenschaften gemäß § 40 einstufen.
 (3) Der Dienstgeber muß die Gefahren beurteilen, die mit dem Vorhandensein der Arbeitsstoffe verbunden sein könnten. Er muß dazu insbesondere die Angaben der Hersteller oder Importeure, praktische Erfahrungen, Prüfergebnisse und wissenschaftliche Erkenntnisse heranziehen. Im Zweifel muß er Auskünfte der Hersteller oder Importeure einholen.
 (4) Werden Arbeitsstoffe erworben, gilt für die Ermittlung und Einstufung gemäß Abs. 2 folgendes:
-- 1. Sofern ein erworbener Arbeitsstoff nach dem Chemikaliengesetz 1996, dem Pflanzenschutzmittelgesetz 1997, BGBl. I Nr. 60/1997, dem Abfallwirtschaftsgesetz (AWG), BGBl. Nr. 325/1990, oder dem Biozid-Produkte-Gesetz (BiozidG), BGBl. I Nr. 105/2000, gekennzeichnet oder deklariert ist, kann der Dienstgeber, der über keine anderen Erkenntnisse verfügt, davon ausgehen, dass die Angaben dieser Kennzeichnung zutreffend und vollständig sind.
+- 1. Sofern ein erworbener Arbeitsstoff nach dem Chemikaliengesetz 1996, dem Pflanzenschutzmittelgesetz 2011, BGBl. I Nr. 10, dem Abfallwirtschaftsgesetz 2002 – AWG 2002, BGBl. I Nr. 102/2002, oder dem Biozid-Produkte-Gesetz (BiozidG), BGBl. I Nr. 105/2000, gekennzeichnet oder deklariert ist, kann der Dienstgeber, der über keine anderen Erkenntnisse verfügt, davon ausgehen, dass die Angaben dieser Kennzeichnung zutreffend und vollständig sind.
 - 2. Ist ein erworbener Arbeitsstoff nicht nach Z 1 gekennzeichnet oder deklariert, kann der Dienstgeber, der über keine anderen Erkenntnisse verfügt, davon ausgehen, dass der Arbeitsstoff keiner Kennzeichnungspflicht nach den in Z 1 genannten Bundesgesetzen unterliegt.
 (5) Der Dienstgeber muß in regelmäßigen Zeitabständen Art, Ausmaß und Dauer der Einwirkung von gesundheitsgefährdenden Arbeitsstoffen und von biologischen Arbeitsstoffen im Sinne des § 40 Abs. 1 auf die Bediensteten ermitteln, wobei gegebenenfalls die Gesamtwirkung von mehreren gefährlichen Arbeitsstoffen sowie sonstige risikoerhöhende Bedingungen am Arbeitsplatz zu berücksichtigen sind. Diese Ermittlung ist zusätzlich auch bei Änderung der Bedingungen und bei Auftreten von Gesundheitsbeschwerden, die arbeitsbedingt sein können, vorzunehmen.
 (6) Der Dienstgeber muß in regelmäßigen Zeitabständen ermitteln, ob explosionsgefährliche oder brandgefährliche Arbeitsstoffe in einer für die Sicherheit der Bediensteten gefährlichen Konzentration vorliegen, wobei gegebenenfalls die Gesamtwirkung von mehreren gefährlichen Arbeitsstoffen sowie sonstige risikoerhöhende Bedingungen am Arbeitsplatz zu berücksichtigen sind. Diese Ermittlung ist zusätzlich auch bei Änderung der Bedingungen vorzunehmen.
@@ -683,7 +726,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (2) Der Dienstgeber hat dafür zu sorgen, daß Bedienstete, die einer gesundheitsgefährdenden Lärmeinwirkung ausgesetzt sind, sich in regelmäßigen Abständen einer arbeitsmedizinischen Untersuchung der Hörfähigkeit unterziehen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12117086","since":"1999-06-01"} -->
+<!-- {"label":"§ 52","id":"NOR40160233","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Durchführung von Eignungs- und Folgeuntersuchungen**
 § 52. Die untersuchenden Ärzte haben bei Durchführung von Eignungs- und Folgeuntersuchungen nach folgenden Grundsätzen vorzugehen:
@@ -691,7 +734,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 - 2. Die Ergebnisse der Untersuchungen sind in einem Befund festzuhalten.
 - 3. Es hat eine Beurteilung zu erfolgen („geeignet“, „nicht geeignet“).
 - 4. Wenn die Beurteilung auf „geeignet“ lautet, aber eine Verkürzung des Zeitabstandes bis zur Folgeuntersuchung geboten erscheint, ist in die Beurteilung der Zeitabstand bis zur vorzeitigen Folgeuntersuchung aufzunehmen.
-- 5. Der Befund samt Beurteilung ist unverzüglich dem ärztlichen Dienst des zuständigen Arbeitsinspektorates in zweifacher Ausfertigung zu übermitteln.
+- 5. Der Befund samt Beurteilung ist unverzüglich dem ärztlichen Dienst des zuständigen Arbeitsinspektorates zu übermitteln.
 - 6. Der Befund ist dem Bediensteten auf Verlangen zu übermitteln und zu erläutern.
 - 7. Dem Dienststellenleiter und dem betroffenen Bediensteten ist schriftlich mitzuteilen, ob die Beurteilung auf „geeignet“ oder „nicht geeignet“ lautet. Darüber hinaus sind dem Dienststellenleiter die sich aus dem Befund ergebenden Einschränkungen für bestimmte dienstliche Tätigkeiten mitzuteilen.
 
@@ -720,14 +763,14 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (6) Der Leiter der vorgesetzten Dienststelle (Zentralstelle) entscheidet auf der Grundlage der erstellten Befunde und Beurteilungen möglichst nach Anhörung des Arztes, der die Untersuchung durchgeführt hat, und des zuständigen Arbeitsinspektorates; diese, sowie der betroffene Bedienstete, sind von den Entscheidungen des Leiters der vorgesetzten Dienststelle (Zentralstelle) zu verständigen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40010279","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 56","id":"NOR40160234","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ermächtigung der Ärzte**
-§ 56. (1) Eignungs- und Folgeuntersuchungen sowie wiederkehrende Untersuchungen der Hörfähigkeit und sonstige besondere Untersuchungen, für die die Voraussetzungen des § 56 Abs. 6 ASchG zutreffen, sind von hiezu vom Bundesminister für Wirtschaft und Arbeit gemäß § 56 ASchG ermächtigten Ärzten durchzuführen und zu beurteilen.
-(2) Der Bundesminister für Wirtschaft und Arbeit hat eine Liste der ermächtigten Ärzte auf Anfrage den Dienststellenleitern und sonstigen Bundesbediensteten zu übermitteln. Die Liste hat zu enthalten: Namen, Anschrift und Telefonnummer der Ärzte sowie die Art der Untersuchung, für die eine Ermächtigung vorliegt.
+§ 56. (1) Eignungs- und Folgeuntersuchungen sowie wiederkehrende Untersuchungen der Hörfähigkeit und sonstige besondere Untersuchungen, für die die Voraussetzungen des § 56 Abs. 6 ASchG zutreffen, sind von hiezu vom Bundesminister für Arbeit, Soziales und Konsumentenschutz gemäß § 56 ASchG ermächtigten Ärzten durchzuführen und zu beurteilen.
+(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat eine Liste der ermächtigten Ärzte im Internet zu veröffentlichen. Die Liste hat zu enthalten: Namen, Anschrift und Telefonnummer der Ärzte sowie die Art der Untersuchung, für die eine Ermächtigung vorliegt.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12117091","since":"1999-06-01"} -->
+<!-- {"label":"§ 57","id":"NOR40160235","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Kosten der Untersuchungen**
 § 57. (1) Die Kosten von Eignungs- und Folgeuntersuchungen sind vom Dienstgeber zu tragen.
@@ -735,7 +778,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (3) Wenn Eignungs- und Folgeuntersuchungen oder sonstige besondere Untersuchungen im Zusammenhang mit Tätigkeiten, die eine Berufskrankheit verursachen können, durchgeführt werden, hat der Bund gegenüber dem zuständigen Träger der Unfallversicherung Anspruch auf Ersatz der Kosten. Dies gilt auch für Eignungsuntersuchungen, die unmittelbar vor Aufnahme einer Tätigkeit durchgeführt werden, die die Unfallversicherungspflicht auslöst.
 (4) Die Höhe des Kostenersatzes wird durch einen privatrechtlichen Vertrag geregelt, welcher für die Träger der Unfallversicherung mit deren Zustimmung durch den Hauptverband der österreichischen Sozialversicherungsträger mit der Österreichischen Ärztekammer abzuschließen ist. Der Vertrag bedarf zu seiner Rechtsgültigkeit der schriftlichen Form. Im übrigen gelten die Bestimmungen des Sechsten Teils des ASVG sinngemäß.
 (5) Der zuständige Träger der Unfallversicherung ist berechtigt, mit ermächtigten Ärzten die direkte Verrechnung der Kosten von Untersuchungen nach Abs. 3 zu vereinbaren.
-(6) Die zuständigen Träger der Unfallversicherung sind berechtigt, die sachliche und rechnerische Richtigkeit der Kosten von Untersuchungen nach Abs. 3 stichprobenartig bei den ermächtigten Ärzten zu überprüfen. Die ermächtigten Ärzte haben in diesem Zusammenhang Auskünfte im erforderlichen Umfang nach Maßgabe des Abs. 7 zu erteilen. Das Vorliegen der Voraussetzungen für eine Auskunftserteilung ist dem betreffenden ermächtigten Arzt gegenüber glaubhaft zu machen.
+(6) Die zuständigen Träger der Unfallversicherung sind berechtigt, die sachliche und rechnerische Richtigkeit der Kosten von Untersuchungen nach Abs. 3 stichprobenartig bei den Ärzten zu überprüfen. Die Ärzte haben in diesem Zusammenhang Auskünfte im erforderlichen Umfang nach Maßgabe des Abs. 7 zu erteilen. Das Vorliegen der Voraussetzungen für eine Auskunftserteilung ist dem betreffenden Arzt gegenüber glaubhaft zu machen.
 (7) Auskünfte im Sinne des Abs. 6 dürfen nur insoweit in personenbezogener Form erteilt werden, als dies der Zweck der im Einzelfall vorgenommenen Überprüfung unbedingt erfordert. Medizinische Daten, insbesondere die Diagnose, dürfen nur einem ordnungsgemäß ausgewiesenen bevollmächtigten Arzt des zuständigen Trägers der Unfallversicherung bekannt gegeben werden. Der erste Satz ist auch anzuwenden auf jede weitere Übermittlung innerhalb der Organisation des zuständigen Trägers der Unfallversicherung hinsichtlich der Daten, die in einer Auskunft im Sinne des Abs. 6 enthalten sind.
 (8) Abs. 1 und Abs. 3 bis 7 gelten auch für wiederkehrende Untersuchungen der Hörfähigkeit.
 
@@ -767,13 +810,13 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 - 3. Richtlinien über die Durchführung von Untersuchungen, wobei insbesondere festzulegen ist, welche speziellen Untersuchungen und Untersuchungsverfahren nach dem jeweiligen Stand der Arbeitsmedizin zur Feststellung der gesundheitlichen Eignung von Bediensteten für bestimmte Tätigkeiten in Betracht kommen, nach welchen arbeitsmedizinischen Kriterien die Untersuchungsergebnisse zu beurteilen sowie welche biologischen Grenzwerte gegebenenfalls zu beachten sind.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12117094","since":"1999-06-01"} -->
+<!-- {"label":"§ 60","id":"NOR40160236","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **6. Abschnitt**
 **Arbeitsvorgänge und Arbeitsplätze**
 **Allgemeine Bestimmungen über Arbeitsvorgänge**
 § 60. (1) Der Dienstgeber hat dafür zu sorgen, daß Arbeitsvorgänge so vorbereitet, gestaltet und durchgeführt werden, daß ein wirksamer Schutz des Lebens und der Gesundheit der Bediensteten erreicht wird.
-(2) Arbeitsvorgänge sind so zu gestalten, daß Belastungen durch Monotonie, einseitige Belastung sowie Belastungen durch taktgebundene Arbeiten und Zeitdruck möglichst gering gehalten und ihre gesundheitsschädigenden Auswirkungen abgeschwächt werden.
+(2) Arbeitsvorgänge sind so zu gestalten, dass Zwangshaltung möglichst vermieden wird und Belastungen durch monotone Arbeitsabläufe, einseitige Belastung, Belastungen durch taktgebundene Arbeiten und Zeitdruck sowie sonstige psychische Belastungen möglichst gering gehalten und ihre gesundheitsschädigenden Auswirkungen abgeschwächt werden.
 (3) Arbeitsvorgänge sind so zu gestalten, daß die Arbeit nach Möglichkeit ganz oder teilweise im Sitzen verrichtet werden kann.
 
 ## § 61
@@ -789,7 +832,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (7) Im Freien und in nicht allseits umschlossenen Räumen dürfen ständige Arbeitsplätze nur eingerichtet werden, wenn dies wegen der Art der Tätigkeiten oder aus sonstigen wichtigen dienststellenspezifischen Gründen erforderlich ist. Bei Arbeitsplätzen in nicht allseits umschlossenen Räumen sowie bei ortsgebundenen Arbeitsplätzen im Freien ist dafür zu sorgen, daß die Bediensteten durch geeignete Einrichtungen gegen Witterungseinflüsse soweit als möglich geschützt sind. Bei Arbeitsplätzen im Freien ist dafür zu sorgen, daß die Bediensteten nicht ausgleiten oder abstürzen können.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40078480","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 62","id":"NOR40160237","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Fachkenntnisse und besondere Aufsicht**
 § 62. (1) Zu Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten oder für andere Bedienstete verbunden sind, dürfen nur Bedienstete herangezogen werden, die
@@ -799,9 +842,9 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (2) Abs. 1 gilt für die Durchführung von Taucherarbeiten, das Führen von bestimmten Kranen und Staplern, die Durchführung von Sprengarbeiten sowie sonstige Arbeiten mit vergleichbarem Risiko.
 (3) Mit der Durchführung von Sprengarbeiten dürfen darüber hinaus nur Bedienstete beschäftigt werden, die verläßlich sind.
 (4) Wenn es für eine sichere Durchführung der Arbeiten erforderlich ist, hat die Organisation und Vorbereitung durch Personen zu erfolgen, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen. Dies gilt für Vorbereitungs- und Organisationsarbeiten betreffend besonders gefährliche Arbeiten unter Spannung, bühnentechnische und beleuchtungstechnische Arbeiten sowie sonstige Arbeiten, für die hinsichtlich der Vorbereitung und Organisation vergleichbare Anforderungen bestehen.
-(5) Wenn es mit Rücksicht auf die mit der Arbeit verbundenen Gefahren oder die spezifischen Arbeitsbedingungen erforderlich ist, dürfen Arbeiten nur unter Aufsicht einer geeigneten Person durchgeführt werden. Taucherarbeiten, sowie sonstige Arbeiten, die hinsichtlich der Gefahren oder der Arbeitsbedingungen vergleichbar sind, dürfen nur unter Aufsicht von Personen durchgeführt werden, die hiefür geeignet sind und die erforderlichen Fachkenntnisse nachweisen.
+(5) Wenn es mit Rücksicht auf die mit der Arbeit verbundenen Gefahren oder die spezifischen Arbeitsbedingungen erforderlich ist, dürfen Arbeiten nur unter Aufsicht einer geeigneten Person durchgeführt werden. Taucherarbeiten, sowie sonstige Arbeiten, die hinsichtlich der Gefahren oder der Arbeitsbedingungen vergleichbar sind, dürfen nur unter Aufsicht von Personen durchgeführt werden, die hiefür geeignet sind und über fachliche Kenntnisse verfügen.
 (6) Abs. 2 bis 5 gelten auch für Vertreter des Bundes (§ 2 Abs. 2), soweit dies zur Vermeidung einer Gefahr für die Sicherheit oder die Gesundheit der Bediensteten erforderlich ist.
-(7) Der Dienstgeber hat ein Verzeichnis jener Bediensteten zu führen, die Tätigkeiten im Sinne der Abs. 2 bis 5 durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
+(7) Der Dienstgeber hat ein Verzeichnis jener Bediensteten zu führen, die Tätigkeiten im Sinne der Abs. 2 bis 5, ausgenommen das Führen von Kranen und Staplern, durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40138017","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -852,7 +895,7 @@ zu erbringen.
 (3) Lassen sich gesundheitsgefährdende Erschütterungen oder sonstige besondere Belastungen nicht durch andere Maßnahmen vermeiden oder auf ein vertretbares Ausmaß verringern, so sind zur Verringerung der Belastungen oder zum Ausgleich geeignete organisatorische Maßnahmen zu treffen, wie eine Beschränkung der Beschäftigungsdauer, Arbeitsunterbrechungen oder die Einhaltung von Erholzeiten. Dies gilt für Druckluft- und Taucherarbeiten, für Arbeiten, die mit besonderen physischen Belastungen verbunden sind sowie für Arbeiten unter vergleichbaren Belastungen, wie besonders belastenden klimatischen Bedingungen, zB Arbeiten in Kühlräumen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12117101","since":"1999-06-01"} -->
+<!-- {"label":"§ 67","id":"NOR40160238","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Bildschirmarbeitsplätze**
 § 67. (1) Bildschirmgerät im Sinne dieser Bestimmung ist eine Baueinheit mit einem Bildschirm zur Darstellung alphanumerischer Zeichen oder zur Grafikdarstellung, ungeachtet des Darstellungsverfahrens. Bildschirmarbeitsplätze im Sinne dieser Bestimmung sind Arbeitsplätze, bei denen das Bildschirmgerät und die Dateneingabetastatur oder sonstige Steuerungseinheit sowie gegebenenfalls ein Informationsträger eine funktionale Einheit bilden.
@@ -863,7 +906,7 @@ zu erbringen.
 - 1. Fahrer- und Bedienungsstände von Fahrzeugen und Maschinen,
 - 2. Datenverarbeitungsanlagen an Bord eines Verkehrsmittels,
 - 3. Datenverarbeitungsanlagen, die hauptsächlich zur Benutzung durch die Öffentlichkeit bestimmt sind,
-- 4. Rechenmaschinen, Registrierkassen und Geräte mit einer kleinen Daten- oder Meßwertanzeigevorrichtung, die zur direkten Benutzung des Gerätes erforderlich sind, und
+- 4. Rechenmaschinen, Registrierkassen und Geräte mit einer kleinen Daten- oder Meßwertanzeigevorrichtung, die zur direkten Benutzung des Gerätes erforderlich ist, und
 - 5. Display-Schreibmaschinen.
 (6) Die Abs. 1, 2 mit Ausnahme des letzten Satzes und 4 gelten auch für die vom Dienstgeber den Bediensteten zur Erbringung von Arbeitsleistungen außerhalb der Arbeitsstätte zur Verfügung gestellten Bildschirmgeräte, Eingabe- oder Datenerfassungsvorrichtungen sowie Zusatzgeräte, Arbeitstische bzw. Arbeitsflächen und Sitzgelegenheiten.
 
@@ -938,16 +981,16 @@ zu erbringen.
 - 6. die Tätigkeiten und Bedingungen, bei denen Arbeitskleidung zur Verfügung gestellt werden muß.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40094199","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 73","id":"NOR40160239","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **7. Abschnitt**
 **Präventivdienste**
 **Bestellung von Sicherheitsfachkräften**
-§ 73. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen Sicherheitsfachkräfte (Fachkräfte für Arbeitssicherheit) zu bestellen. Diese Verpflichtung ist gemäß folgender Z 1 oder - wenn der Dienstgeber an der betreffenden Dienststelle nicht über entsprechend fachkundiges Personal verfügt - gemäß folgender Z 2 oder 3 zu erfüllen:
+§ 73. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen Sicherheitsfachkräfte (Fachkräfte für Arbeitssicherheit) zu bestellen. Diese Verpflichtung ist gemäß folgender Z 1 oder – wenn der Dienstgeber an der betreffenden Dienststelle nicht über entsprechend fachkundiges Personal verfügt – gemäß folgender Z 2 oder 3 zu erfüllen:
 - 1. durch Beschäftigung von Sicherheitsfachkräften im Rahmen eines Dienstverhältnisses (eigene Sicherheitsfachkräfte) oder
 - 2. durch Inanspruchnahme externer Sicherheitsfachkräfte oder
-- 3. durch Inanspruchnahme eines sicherheitstechnischen Zentrums gemäß § 75 ASchG, das in der aktuellen Liste der sicherheitstechnischen Zentren des Bundesministers für Wirtschaft und Arbeit enthalten ist.
-(2) Als Sicherheitsfachkräfte dürfen nur Personen bestellt werden, die die erforderlichen Fachkenntnisse in Form einer vom Bundesminister für Wirtschaft und Arbeit gemäß § 74 ASchG anerkannten Fachausbildung nachweisen.
+- 3. durch Inanspruchnahme eines sicherheitstechnischen Zentrums gemäß § 75 ASchG, das in der aktuellen Liste der sicherheitstechnischen Zentren des Bundesministers für Arbeit, Soziales und Konsumentenschutz enthalten ist.
+(2) Als Sicherheitsfachkräfte dürfen nur Personen bestellt werden, die die erforderlichen Fachkenntnisse in Form einer vom Bundesminister für Arbeit, Soziales und Konsumentenschutz gemäß § 74 ASchG anerkannten Fachausbildung nachweisen.
 (3) Sicherheitsfachkräfte sind bei Anwendung ihrer Fachkunde weisungsfrei.
 (4) Der Dienstgeber ist verpflichtet, den Sicherheitsfachkräften das für die Durchführung ihrer Aufgaben notwendige Hilfspersonal sowie die erforderlichen Räume, Ausstattung und Mittel zur Verfügung zu stellen.
 (5) Bei Inanspruchnahme eines sicherheitstechnischen Zentrums nach § 75 ASchG entfällt die Verpflichtung des Dienstgebers zur Beistellung des Hilfspersonals, der Ausstattung und der Mittel. Bei Inanspruchnahme externer Sicherheitsfachkräfte entfällt diese Verpflichtung des Dienstgebers insoweit, als die externen Sicherheitsfachkräfte nachweislich das erforderliche Hilfspersonal, die erforderliche Ausstattung und die erforderlichen Mittel beistellen.
@@ -997,15 +1040,15 @@ Stunden.
 - 9. die Koordination der Tätigkeit mehrerer Sicherheitsfachkräfte.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40089109","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 76","id":"NOR40160240","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Arbeitsmedizinische Betreuung**
 § 76. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen eine arbeitsmedizinische Betreuung einzurichten.
-(2) Diese Verpflichtung ist gemäß folgender Z 1 oder - wenn der Dienstgeber an der betreffenden Dienststelle nicht über entsprechend fachkundiges Personal verfügt - gemäß folgender Z 2 oder 3 zu erfüllen:
+(2) Diese Verpflichtung ist gemäß folgender Z 1 oder – wenn der Dienstgeber an der betreffenden Dienststelle nicht über entsprechend fachkundiges Personal verfügt – gemäß folgender Z 2 oder 3 zu erfüllen:
 - 1. durch Beschäftigung von geeigneten Ärzten im Rahmen eines Dienstverhältnisses (eigene Arbeitsmediziner) oder
 - 2. durch Inanspruchnahme externer Arbeitsmediziner oder
 - 3. durch Inanspruchnahme eines arbeitsmedizinischen Zentrums gemäß § 80 ASchG.
-(3) Als Arbeitsmediziner dürfen nur Personen bestellt werden, die zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, berechtigt sind und eine vom Bundesminister für Soziales und Konsumentenschutz anerkannte arbeitsmedizinische Ausbildung gemäß § 38 des Ärztegesetzes 1998 absolviert haben.
+(3) Als Arbeitsmediziner dürfen nur Personen bestellt werden, die zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, berechtigt sind und eine vom Bundesminister für Gesundheit anerkannte arbeitsmedizinische Ausbildung gemäß § 38 des Ärztegesetzes 1998 absolviert haben.
 (4) Die Bestimmungen des Ärztegesetzes 1998 bleiben unberührt.
 (5) Der Dienstgeber ist verpflichtet, das für die arbeitsmedizinische Betreuung notwendige Fach- und Hilfspersonal zu beschäftigen.
 (6) Der Dienstgeber ist verpflichtet, für die notwendige Fortbildung des von ihm beschäftigten Fachpersonals während der Dienstzeit zu sorgen.
@@ -1080,12 +1123,12 @@ Stunden.
 (7) Die Bestellung von Präventivfachkräften enthebt den Dienstgeber nicht von seiner Verantwortlichkeit für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen. Den Präventivfachkräften oder deren Leitung kann die Verantwortlichkeit für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen nicht rechtswirksam übertragen werden. § 15 gilt auch für eigene Präventivfachkräfte.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40048805","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 80","id":"NOR40160241","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Aufzeichnungen und Berichte**
-§ 80. (1) Präventivfachkräfte haben Aufzeichnungen über die geleistete Präventionszeit und die nach diesem Bundesgesetz durchgeführten Tätigkeiten zu führen, insbesondere auch über die von ihnen durchgeführten Besichtigungen und Untersuchungen sowie deren Ergebnisse. Den Organen der Arbeitsinspektion ist auf Verlangen Einsicht in diese Unterlagen zu gewähren. Nach Beendigung ihrer Tätigkeit haben Präventivfachkräfte diese Unterlagen sowie Berichte gemäß Abs. 2 und 3 an ihre Nachfolger in der Dienststelle zu übergeben.
+§ 80. (1) Präventivfachkräfte haben Aufzeichnungen über die geleistete Präventionszeit und die nach diesem Bundesgesetz durchgeführten Tätigkeiten zu führen, insbesondere auch über die von ihnen durchgeführten Besichtigungen und Untersuchungen sowie deren Ergebnisse. Die Präventivfachkräfte haben den Organen der Arbeitsinspektion auf deren Verlangen Einsicht in diese Unterlagen zu gewähren oder Kopien dieser Unterlagen zu übermitteln. Nach Beendigung ihrer Tätigkeit haben Präventivfachkräfte diese Unterlagen sowie Berichte gemäß Abs. 2 und 3 an ihre Nachfolger in der Dienststelle zu übergeben.
 (2) Besteht ein Arbeitsschutzausschuß, so haben die Präventivfachkräfte an den Sitzungen des Arbeitsschutzausschusses teilzunehmen, sofern der Teilnahme nicht wichtige Hinderungsgründe entgegenstehen. Sind sie an der Teilnahme verhindert, so haben sie dem Arbeitsschutzausschuss einen schriftlichen Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen zu übermitteln, der auch eine systematische Darstellung der Auswirkungen ihrer Tätigkeit zu enthalten hat.
-(3) Besteht kein Arbeitsschutzausschuß, so haben die Präventivfachkräfte dem Dienstgeber jährlich einen zusammenfassenden Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen vorzulegen; der auch eine systematische Darstellung der Auswirkungen ihrer Tätigkeit zu enthalten hat. Der Dienststellenleiter hat diesen Bericht den Sicherheitsvertrauenspersonen zu übermitteln. Wenn keine Sicherheitsvertrauenspersonen bestellt sind, ist dieser Bericht an geeigneter Stelle zur Einsichtnahme durch die Bediensteten aufzulegen. Dem zuständigen Arbeitsinspektorat hat der Dienstgeber auf Verlangen eine Ausfertigung dieses Berichtes zu übermitteln.
+(3) Die Präventivfachkräfte haben dem Dienstgeber jährlich einen zusammenfassenden Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen vorzulegen; der auch eine systematische Darstellung der Auswirkungen ihrer Tätigkeit zu enthalten hat. Der Dienststellenleiter hat diesen Bericht den Sicherheitsvertrauenspersonen zu übermitteln. Wenn keine Sicherheitsvertrauenspersonen bestellt sind, ist dieser Bericht an geeigneter Stelle zur Einsichtnahme durch die Bediensteten aufzulegen. Dem zuständigen Arbeitsinspektorat hat der Dienstgeber auf Verlangen eine Ausfertigung dieses Berichtes zu übermitteln.
 (4) Sicherheitstechnische Zentren und arbeitsmedizinische Zentren sind verpflichtet, dem Arbeitsinspektorat auf Verlangen Auskunft darüber zu erteilen,
 - 1. wer als Sicherheitsfachkraft bzw. als Arbeitsmediziner vom Zentrum beschäftigt wird,
 - 2. welche Dienststellen (Dienststellenteile) vom Zentrum betreut werden, und
@@ -1100,12 +1143,12 @@ Stunden.
 (3) Die Präventivfachkräfte haben gemeinsamen Besichtigungen gemäß Abs. 2 die zuständigen Sicherheitsvertrauenspersonen und die Personalvertretungsorgane beizuziehen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12117116","since":"1999-06-01"} -->
+<!-- {"label":"§ 82","id":"NOR40160242","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
-**Meldung von Mißständen**
-§ 82. (1) Präventivfachkräfte haben die bei Erfüllung ihrer Aufgaben festgestellten Mißstände auf dem Gebiet der Sicherheit und des Gesundheitsschutzes dem Dienststellenleiter oder der sonst für die Einhaltung der Bedienstetenschutzvorschriften verantwortlichen Person sowie den zuständigen Personalvertretungsorganen mitzuteilen.
+**Meldung von Mängeln**
+§ 82. (1) Präventivfachkräfte haben die bei Erfüllung ihrer Aufgaben festgestellten Mängel auf dem Gebiet der Sicherheit und des Gesundheitsschutzes dem Dienststellenleiter oder der sonst für die Einhaltung der Bedienstetenschutzvorschriften verantwortlichen Person sowie den zuständigen Personalvertretungsorganen mitzuteilen.
 (2) Stellen Präventivfachkräfte bei Erfüllung ihrer Aufgaben eine ernste und unmittelbare Gefahr für Sicherheit oder Gesundheit der Bediensteten fest, so haben sie unverzüglich die betroffenen Bediensteten und den Dienststellenleiter oder die für die Einhaltung der Bedienstetenschutzvorschriften sonst verantwortlichen Personen sowie die zuständigen Personalvertretungsorgane zu informieren und Maßnahmen zur Beseitigung der Gefahr vorzuschlagen.
-(3) Wenn kein Arbeitsschutzausschuß besteht, haben Präventivfachkräfte das Recht, sich an das Arbeitsinspektorat zu wenden, wenn sie der Auffassung sind, daß die getroffenen Maßnahmen und bereitgestellten Mittel nicht ausreichen, um die Sicherheit und den Gesundheitsschutz am Arbeitsplatz sicherzustellen, nachdem sie erfolglos vom Dienststellenleiter eine Beseitigung dieser Mißstände verlangt haben.
+(3) Wenn kein Arbeitsschutzausschuß besteht, haben Präventivfachkräfte das Recht, sich an das Arbeitsinspektorat zu wenden, wenn sie der Auffassung sind, daß die getroffenen Maßnahmen und bereitgestellten Mittel nicht ausreichen, um die Sicherheit und den Gesundheitsschutz am Arbeitsplatz sicherzustellen, nachdem sie erfolglos vom Dienststellenleiter eine Beseitigung dieser Mängel verlangt haben.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40115511","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -1119,7 +1162,7 @@ Stunden.
 (6) Die oberste Dienstbehörde hat das Recht, sich über alle Gegenstände der Geschäftsführung der in ihrem Ressort tätigen Präventivfachkräfte zu unterrichten.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40089113","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 84","id":"NOR40160243","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Arbeitsschutzausschuss**
 § 84. (1) Der Dienstgeber ist verpflichtet, in Dienststellen, in denen er regelmäßig mindestens 100 Bedienstete beschäftigt, einen Arbeitsschutzausschuss einzurichten. Diese Verpflichtung gilt für Dienststellen mit einem geringen Gefährdungspotential erst ab der regelmäßigen Beschäftigung von mindestens 250 Bediensteten. Die auf auswärtigen Arbeitsstellen beschäftigten Bediensteten sind einzurechnen.
@@ -1127,7 +1170,7 @@ Stunden.
 (3) Dem Ausschuss gehören als Mitglieder an:
 - 1. Der Dienststellenleiter oder die von ihm beauftragte Person;
 - 2. die für die Einhaltung der Bedienstetenschutzvorschriften in der Dienststelle sonst verantwortlichen Personen;
-- 3. die Sicherheitsfachkraft oder, wenn mehrere Sicherheitsfachkräfte für die Dienststelle bestellt sind, deren Leiter;
+- 3. die Sicherheitsfachkraft oder, wenn mehrere Sicherheitsfachkräfte für die Dienststelle bestellt sind, deren Leiterin oder Leiter oder ihre oder seine Vertreterin oder ihr oder sein Vertreter;
 - 4. die Arbeitsmediziner;
 - 5. die Sicherheitsvertrauenspersonen;
 - 6. ein vom zuständigen Dienststellenausschuss zu bestellender Vertreter.
@@ -1281,7 +1324,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 131/2003)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40160245","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 98","id":"NOR40160251","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Arbeitsmittel**
 § 98. (1) § 36 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die eine Liste der gefährlichen Arbeitsmittel festlegt, in Kraft.
@@ -1294,14 +1337,14 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (8) (Anm.: aufgehoben durch BGBl. I Nr. 210/2013)
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40048815","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 99","id":"NOR40160246","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Allgemeine Übergangsbestimmungen betreffend Arbeitsstoffe**
 § 99. (1) § 41 Abs. 2 bis 6 tritt mit 1. Juli 1999 in Kraft. Die Umsetzung der in § 41 Abs. 2 bis 6 festgelegten Verpflichtungen muß spätestens mit 31. Dezember 2000 fertiggestellt sein. § 42 Abs. 6 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Meldung von biologischen Arbeitsstoffen regelt, in Kraft.
-(2) § 44 Abs. 2 und 5 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Kennzeichnung von gefährlichen Arbeitsstoffen regelt, in Kraft.
-(3) (Anm.: aufgehoben durch BGBl. II Nr. 393/2002 und BGBl. I Nr. 131/2003)
-(4) § 46 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Messungen gemäß § 48 Abs. 1 Z 4 regelt, in Kraft.
-(5) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 4. Abschnittes gelten die nachstehend angeführten Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) als Bundesgesetz: Für Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen gilt § 16 Abs. 3, 4, 5 erster Satz und Abs. 6 bis 11, für Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen § 52 Abs. 3 bis 6, für Arbeiten mit brandgefährlichen und explosionsgefährlichen Arbeitsstoffen § 54 Abs. 2 bis 9, für den Ersatz und das Verbot von Arbeitsstoffen und Arbeitsverfahren und die Verwendungsbeschränkungen § 55 Abs. 2 bis 10 und für die Lagerung von besonderen Arbeitsstoffen § 65 AAV mit der Maßgabe, dass in Abs. 9 erster Satz die Wortfolge “oder infektiösen” entfällt.
+(2) § 44 Abs. 2 und 5 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die die Kennzeichnung von gefährlichen Arbeitsstoffen regelt, in Kraft (Anm.: mit 30.10.1999 in Kraft getreten (vgl. BGBl. II Nr. 414/1999)).
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 393/2002 und BGBl. I Nr. 131/2003)
+(4) § 46 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die Messungen gemäß § 48 Abs. 1 Z 4 regelt, in Kraft (Anm.: vgl. BGBl. II Nr. 156/2005 und BGBl. II Nr. 77/2007).
+(5) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz zur Durchführung des 4. Abschnittes gelten die nachstehend angeführten Bestimmungen der Allgemeinen Arbeitnehmerschutzverordnung (AAV) als Bundesgesetz: Für Schutzmaßnahmen gegen Gase, Dämpfe, Schwebstoffe und sonstige Beeinträchtigungen gilt § 16 Abs. 4, 5, 6 und 7 sowie 9 bis 11, für Arbeiten mit gesundheitsgefährdenden Arbeitsstoffen § 52 Abs. 4 bis 6, für Arbeiten mit brandgefährlichen und explosionsgefährlichen Arbeitsstoffen § 54 Abs. 6, für den Ersatz und das Verbot von Arbeitsstoffen und Arbeitsverfahren und die Verwendungsbeschränkungen § 55 Abs. 2 bis 5 und 7 bis 10 und für die Lagerung von besonderen Arbeitsstoffen § 65 AAV mit der Maßgabe, dass in Abs. 9 erster Satz die Wortfolge „oder infektiösen“ entfällt.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40048816","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
@@ -1313,20 +1356,20 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (4) Die Verordnung der Bundesregierung über den Schutz von Bundesbediensteten in Dienststellen des Bundes in Tropenländern (Tropentauglichkeitsverordnung), BGBl. Nr. 630/1983, gilt als Verordnung zu § 59 dieses Bundesgesetzes.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40138018","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 101","id":"NOR40160247","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Arbeitsvorgänge und Arbeitsplätze**
 § 101. (1) Auf den Nachweis der erforderlichen Fachkenntnisse gemäß § 62 Abs. 1 Z 2 ist § 113 ASchG anzuwenden.
 (2) § 65 Abs. 2 und 3 tritt erst mit Inkrafttreten einer Verordnung über Ermittlungen und Messungen betreffend Lärm gemäß § 72 Z 3 in Kraft. Auf Taucherarbeiten ist § 119 ASchG anzuwenden.
-(3) § 65 Abs. 4 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Grenzwerte (Auslöseschwellen) für die Schutzmaßnahmen in Kraft. Bis zu diesem Zeitpunkt gelten § 17 Abs. 1 bis 3 und § 51 Abs. 1 und 3 AAV als Bundesgesetz.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 210/2013)
 (4) § 71 Abs. 2 tritt erst mit Inkrafttreten einer Verordnung betreffend die Arbeitskleidung gemäß § 72 Z 6 in Kraft.
 (5) Darüber hinaus gelten die nachstehenden Bestimmungen der AAV als Bundesgesetz:
-- 1. § 48 Abs. 4 und 5 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 60 Arbeitsvorgänge regelt,
-- 2. § 49 AAV mit der Maßgabe, dass in Abs. 7 zweiter Halbsatz die Wortfolge “infektiösen” entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 61 Abs. 5 Regelungen über Sitze, Tische und Werkbänke trifft,
-- 3. § 62 Abs. 1 bis 3 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 64 die Handhabung von Lasten regelt,
-- 4. § 17 Abs. 4 und § 51 Abs. 2 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 66 Erschütterungen regelt,
+- 1. § 48 Abs. 5 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 60 Arbeitsvorgänge regelt,
+- 2. § 49 AAV mit der Maßgabe, dass in Abs. 7 zweiter Halbsatz die Wortfolge „infektiösen“ entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 61 Abs. 5 Regelungen über Sitze, Tische und Werkbänke trifft,
+- 3. § 62 Abs. 2 zweiter Satz und Abs. 3 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 64 die Handhabung von Lasten regelt,
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 210/2013)
 - 5. § 16 Abs. 1 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die § 66 Abs. 2 näher durchführt,
-- 6. §§ 66 bis 72 AAV mit der Maßgabe, dass in §§ 70 Abs. 1 erster Halbsatz und 71 Abs. 1 erster Halbsatz jeweils die Wortfolge “infektiöse,” entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über persönliche Schutzausrüstungen,
+- 6. § 66, 67 Abs. 3 sowie §§ 68 bis 72 AAV mit der Maßgabe, dass in §§ 70 Abs. 1 erster Halbsatz und 71 Abs. 1 erster Halbsatz jeweils die Wortfolge „infektiöse,“ entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über persönliche Schutzausrüstungen,
 - 7. § 73 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 71 Abs. 1 die Arbeitskleidung regelt.
 (6) Die vom Bundesminister für Verkehr, Innovation und Technologie gemäß § 63 Abs. 1 Z 3 dieses Bundesgesetzes vor dem 1. Juli 2012 erteilten Ermächtigungen zur Ausstellung von Zeugnissen zum Nachweis der Fachkenntnisse bleiben bis zu einem allfälligen Widerruf gemäß § 14 Abs. 4 der Fachkenntnisnachweis-Verordnung – FKV, BGBl. II Nr. 13/2007, durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz unberührt.
 
