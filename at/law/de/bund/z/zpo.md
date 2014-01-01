@@ -4643,23 +4643,22 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 (2) Die Vorlage der Urschrift oder einer beglaubigten Abschrift der Schiedsvereinbarung nach Art IV Abs. 1 lit. b des New Yorker UN-Übereinkommens über die Anerkennung und Vollstreckung ausländischer Schiedssprüche ist nur nach Aufforderung durch das Gericht erforderlich.
 
 ## § 615
-<!-- {"label":"§ 615","id":"NOR40072301","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+<!-- {"label":"§ 615","id":"NOR40152966","since":"2014-01-01","amended_by":"BGBl. I Nr. 118/2013"} -->
 
 **Neunter Titel**
 **Gerichtliches Verfahren**
 **Zuständigkeit**
-§ 615. (1) Für die Klage auf Aufhebung des Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs sowie für Verfahren in Angelegenheiten nach dem dritten Titel ist in erster Instanz ohne Rücksicht auf den Wert des Streitgegenstandes das die Gerichtsbarkeit in bürgerlichen Rechtssachen ausübende Landesgericht zuständig, das in der Schiedsvereinbarung bezeichnet oder dessen Zuständigkeit nach § 104 JN vereinbart wurde oder, wenn eine solche Bezeichnung oder Vereinbarung fehlt, in dessen Sprengel der Sitz des Schiedsgerichts liegt. Ist auch der Sitz des Schiedsgerichts noch nicht bestimmt oder liegt dieser im Fall des § 612 nicht in Österreich, so ist das Handelsgericht Wien zuständig.
-(2) Ist die dem Schiedsspruch zugrundliegende Rechtsstreitigkeit eine Handelssache im Sinn des § 51 JN, so entscheidet das Landesgericht in Ausübung der Gerichtsbarkeit in Handelssachen, in Wien das Handelsgericht Wien; handelt es sich um eine Arbeitsrechtssache im Sinne des § 50 Abs. 1 ASGG, so entscheiden die Landesgerichte als Arbeits- und Sozialgerichte, in Wien das Arbeits- und Sozialgericht Wien.
+§ 615. Für die Klage auf Aufhebung eines Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs sowie für Verfahren in Angelegenheiten nach dem dritten Titel ist der Oberste Gerichtshof zuständig.
 
 ## § 616
-<!-- {"label":"§ 616","id":"NOR40072302","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+<!-- {"label":"§ 616","id":"NOR40152967","since":"2014-01-01","amended_by":"BGBl. I Nr. 118/2013"} -->
 
 **Verfahren**
-§ 616. (1) Das Verfahren über die Klage auf Aufhebung des Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs richtet sich nach den Bestimmungen dieses Gesetzes, das Verfahren in Angelegenheiten nach dem dritten Titel richtet sich nach den allgemeinen Bestimmungen des Außerstreitgesetzes.
+§ 616. (1) Das Verfahren über die Klage auf Aufhebung eines Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs richtet sich nach den Bestimmungen dieses Gesetzes über das Verfahren vor den Gerichtshöfen erster Instanz, das Verfahren in Angelegenheiten nach dem dritten Titel richtet sich nach den Bestimmungen des Außerstreitgesetzes über das Verfahren erster Instanz.
 (2) Auf Antrag einer Partei kann die Öffentlichkeit auch ausgeschlossen werden, wenn ein berechtigtes Interesse daran dargetan wird.
 
 ## § 617
-<!-- {"label":"§ 617","id":"NOR40072303","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+<!-- {"label":"§ 617","id":"NOR40152968","since":"2014-01-01","amended_by":"BGBl. I Nr. 118/2013"} -->
 
 **Zehnter Titel**
 **Sonderbestimmungen**
@@ -4673,12 +4672,16 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 - 1. gegen zwingende Rechtsvorschriften verstoßen wurde, deren Anwendung auch bei einem Sachverhalt mit Auslandsberührung durch Rechtswahl der Parteien nicht abbedungen werden könnte, oder
 - 2. die Voraussetzungen vorhanden sind, unter denen nach § 530 Abs. 1 Z 6 und 7 ein gerichtliches Urteil mittels Wiederaufnahmsklage angefochten werden kann; diesfalls ist die Frist für die Aufhebungsklage nach den Bestimmungen über die Wiederaufnahmsklage zu beurteilen.
 (7) Hat das Schiedsverfahren zwischen einem Unternehmer und einem Verbraucher stattgefunden, so ist der Schiedsspruch auch aufzuheben, wenn die schriftliche Rechtsbelehrung nach Abs. 3 nicht erteilt wurde.
+(8) In Schiedsverfahren, in denen ein Verbraucher Partei ist, ist für die Klage auf Aufhebung eines Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs sowie für Verfahren in Angelegenheiten nach dem dritten Titel in erster Instanz ohne Rücksicht auf den Wert des Streitgegenstandes das die Gerichtsbarkeit in bürgerlichen Rechtssachen ausübende Landesgericht zuständig, das in der Schiedsvereinbarung bezeichnet oder dessen Zuständigkeit nach § 104 JN vereinbart wurde oder, wenn eine solche Bezeichnung oder Vereinbarung fehlt, in dessen Sprengel der Sitz des Schiedsgerichts liegt. Ist auch der Sitz des Schiedsgerichts noch nicht bestimmt oder liegt dieser im Fall des § 612 nicht in Österreich, so ist das Handelsgericht Wien zuständig.
+(9) Ist die dem Schiedsspruch zugrundeliegende Rechtsstreitigkeit eine Handelssache im Sinn des § 51 JN, so entscheidet das Landesgericht in Ausübung der Gerichtsbarkeit in Handelssachen, in Wien das Handelsgericht Wien.
+(10) Das Verfahren über die Klage auf Aufhebung eines Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs richtet sich nach den Bestimmungen dieses Gesetzes, das Verfahren in Angelegenheiten nach dem dritten Titel richtet sich nach den allgemeinen Bestimmungen des Außerstreitgesetzes.
+(11) Auf Antrag einer Partei kann die Öffentlichkeit auch ausgeschlossen werden, wenn ein berechtigtes Interesse daran dargetan wird.
 
 ## § 618
-<!-- {"label":"§ 618","id":"NOR40072304","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+<!-- {"label":"§ 618","id":"NOR40152969","since":"2014-01-01","amended_by":"BGBl. I Nr. 118/2013"} -->
 
 **Arbeitsrechtssachen**
-§ 618. Für Schiedsverfahren in Arbeitsrechtssachen nach § 50 Abs. 1 ASGG gilt § 617 Abs. 2 bis Abs. 7 sinngemäß.
+§ 618. Für Schiedsverfahren in Arbeitsrechtssachen nach § 50 Abs. 1 ASGG gilt § 617 Abs. 2 bis Abs. 8 und Abs. 10 und 11 sinngemäß, wobei an die Stelle der die Gerichtsbarkeit in bürgerlichen Rechtssachen ausübenden Landesgerichte die Landesgerichte als Arbeits- und Sozialgerichte treten, an die Stelle des Handelsgerichts Wien das Arbeits- und Sozialgericht Wien; das Verfahren über die Klage auf Aufhebung eines Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs richtet sich nach den Bestimmungen des Arbeits- und Sozialgerichtsgesetzes. Der Oberste Gerichtshof entscheidet durch einen nach den Grundsätzen der §§ 10 ff. ASGG zusammengesetzten Senat.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40152970","since":"2013-07-12"} -->
