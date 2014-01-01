@@ -41,12 +41,10 @@ language_status: "official"
 (5) Die ehemalige Militärperson auf Zeit hat der zuständigen Behörde den angemessenen Fortschritt der Absolvierung der Berufsförderungsmaßnahme nachzuweisen. Dieser Nachweis hat innerhalb von zwei Wochen nach Ablauf eines Kalendervierteljahres zu erfolgen. Wird ein solcher Nachweis nicht erbracht, tritt der Bescheid gemäß Abs. 1 mit Ablauf des Kalendermonats, in dem die Nachweisfrist endet, außer Kraft.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40047242","since":"2004-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40160151","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Zuständigkeit**
-§ 4. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz obliegt, sofern nicht ausdrücklich anderes bestimmt ist,
-- 1. in erster Instanz dem örtlich zuständigen Militärkommando,
-- 2. in zweiter Instanz dem Bundesminister für Landesverteidigung.
+§ 4. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz obliegt, sofern nicht ausdrücklich anderes bestimmt ist, dem örtlich zuständigen Militärkommando.
 (2) Für Angelegenheiten der Berufsförderung gemäß § 2 ist das Militärkommando des jeweiligen Dienstortes der Militärperson auf Zeit und für Angelegenheiten gemäß § 3 das Militärkommando des jeweiligen Hauptwohnsitzes der ehemaligen Militärperson auf Zeit örtlich zuständig.
 (3) Die in Abs. 1 angeführten Behörden sowie das Heerespersonalamt dürfen die für die Vollziehung dieses Bundesgesetzes erforderlichen Daten verarbeiten.
 
