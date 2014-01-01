@@ -135,13 +135,13 @@ und unter die zu den vorstehenden Gesetzen ergangenen Verordnungen fallen, ist d
 (2) 7 v. H. des in österreichische Schilling umgerechneten Nennbetrages sind der festgestellte Verlust, dem die Entschädigung gleichzusetzen ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12006315","since":"1964-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40153585","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
 **III. Bundesverteilungskommission.**
-§ 17. Zur Verteilung der im § 1 Abs. 3 genannten Mittel wird die Bundesverteilungskommission beim Bundesministerium für Finanzen in Wien errichtet. Sie entscheidet in Feststellungssenaten und in einem Verteilungssenat.
+§ 17. Zur Feststellung der im § 1 Abs. 3 genannten Mittel ist die Bundesverteilungskommission beim Bundesministerium für Finanzen wieder errichtet. Sie entscheidet in Feststellungssenaten und einem Verteilungssenat.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40153586","since":"2013-09-24","amended_by":"BGBl. I Nr. 194/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40153588","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
 § 18. (1) Die Bundesverteilungskommission besteht aus einem Vorsitzenden, seinem Stellvertreter und der erforderlichen Anzahl von sonstigen Mitgliedern.
 (2) Der Vorsitzende der Bundesverteilungskommission, sein Stellvertreter und die Vorsitzenden der Feststellungssenate und des Verteilungssenates müssen Richter sein.
