@@ -1240,8 +1240,8 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40167915","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
-**Grundlage für die Bemessung des Krankengeldes**
-§ 85. Abweichend von den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes ist Bemessungsgrundlage für das Krankengeld gemäß den §§ 138 ff ASVG ein Dreißigstel der um ein Sechstel erhöhten Beitragsgrundlage im letzten Monat mit vollem Entgeltanspruch. Kommt ein solcher Monat nicht in Betracht, so ist der Monat des Eintrittes des Versicherungsfalles maßgebend.
+**Grundlage für die Bemessung des Krankengeldes und des Rehabilitationsgeldes**
+§ 85. Abweichend von den Bestimmungen des ASVG ist Bemessungsgrundlage für das Krankengeld nach den §§ 138 ff. ASVG und für das Rehabilitationsgeld nach § 143a ASVG ein Dreißigstel der um ein Sechstel erhöhten Beitragsgrundlage im letzten Monat mit vollem Entgeltanspruch. Kommt ein solcher Monat nicht in Betracht, so ist der Monat des Eintrittes des Versicherungsfalles maßgebend.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12095567","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
