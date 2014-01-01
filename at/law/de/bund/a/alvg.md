@@ -809,7 +809,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 ## Art. 3 § 48
 <!-- {"label":"Art. 3 § 48","id":"NOR40149279","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
-§ 48. (1) Wenn in Fällen von Streik oder Aussperrung im Sinne des § 13 die Frage strittig ist, ob die Arbeitslosigkeit die Folge eines durch Streik oder Aussperrung verursachten Betriebsstillstandes ist, entscheidet über diese Frage der Ausschuß für Leistungsangelegenheiten des Landesdirektoriums. Gegen die Entscheidung des Ausschusses für Leistungsangelegenheiten ist eine Berufung nicht zulässig.
+§ 48. (1) Wenn in Fällen von Streik oder Aussperrung im Sinne des § 13 die Frage strittig ist, ob die Arbeitslosigkeit die Folge eines durch Streik oder Aussperrung verursachten Betriebsstillstandes ist, entscheidet darüber die Landesgeschäftsstelle.
 (2) Die Entscheidung nach Abs. 1 ist von der regionalen Geschäftsstelle ihrer Entscheidung über den Leistungsanspruch zugrunde zu legen.
 
 ## Art. 3 § 49
@@ -862,21 +862,14 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 ## Art. 3 § 56
 <!-- {"label":"Art. 3 § 56","id":"NOR40149280","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
-**Rechtsmittel**
-§ 56. (1) Gegen Bescheide der regionalen Geschäftsstelle ist die Berufung an die Landesgeschäftsstelle zulässig. Gegen die Entscheidung der Landesgeschäftsstelle ist keine weitere Berufung zulässig.
-(2) Die Berufung hat keine aufschiebende Wirkung; die Landesgeschäftsstelle kann der Berufung jedoch aufschiebende Wirkung zuerkennen, wenn
-- 1. der Antrag auf aufschiebende Wirkung der Berufung innerhalb der Berufungsfrist gestellt wird,
-- 2. die Berufung nicht von vornherein aussichtlos erscheint und
+**Entscheidung**
+§ 56. (1) Über Ansprüche auf Leistungen entscheidet die regionale Geschäftsstelle. Über die Anerkennung von Maßnahmen gemäß § 18 Abs. 6 entscheidet die Landesgeschäftsstelle.
+(2) Über Beschwerden gegen Bescheide einer Geschäftsstelle entscheidet das Bundesverwaltungsgericht durch einen Senat, dem zwei fachkundige Laienrichter angehören, je einer aus dem Kreis der Arbeitgeber und aus dem Kreis der Arbeitnehmer. Die Frist zur Erlassung einer Beschwerdevorentscheidung durch die Geschäftsstelle beträgt zehn Wochen.
+(3) Beschwerden gegen Bescheide einer Geschäftsstelle und Vorlageanträge haben keine aufschiebende Wirkung. Im Rahmen einer Beschwerdevorentscheidung kann die aufschiebende Wirkung zuerkannt werden, wenn
+- 1. der Antrag auf aufschiebende Wirkung der Beschwerde innerhalb der Beschwerdefrist gestellt wird,
+- 2. die Beschwerde nicht von vornherein aussichtlos erscheint und
 - 3. keine begründeten Zweifel an der Einbringlichkeit allfälliger Rückforderungen bestehen.
-(3) Die Landesgeschäftsstelle trifft die Entscheidung in einem Ausschuß des Landesdirektoriums.
-(4) Das Landesdirektorium bei jeder Landesgeschäftsstelle hat einen Ausschuß zur Behandlung von Berufungen gemäß Abs. 1 einzurichten (Ausschuß für Leistungsangelegenheiten).
-(5) Der Ausschuß für Leistungsangelegenheiten besteht aus folgenden drei Mitgliedern:
-- 1. dem Vorsitzenden,
-- 2. einem Arbeitnehmervertreter und
-- 3. einem Arbeitgebervertreter.
-(6) Den Vorsitz des Ausschusses für Leistungsangelegenheiten hat der Landesgeschäftsführer oder ein von ihm damit beauftragter Bediensteter der Landesgeschäftsstelle zu führen.
-(7) Der Arbeitnehmervertreter wird durch die Arbeitnehmervertreter des Landesdirektoriums, der Arbeitgebervertreter durch die Arbeitgebervertreter des Landesdirektoriums entsendet. Die Entsendung erfolgt durch einstimmigen Beschluß der jeweiligen Kurie und für die Dauer von sechs Jahren. Die neuerliche Entsendung ist möglich. Für den Arbeitnehmer- und den Arbeitgebervertreter ist die erforderliche Anzahl von Stellvertretern in gleicher Weise zu entsenden. Die Ausschußmitglieder und deren Stellvertreter müssen nicht Mitglieder des Landesdirektoriums sein.
-(8) Stimmberechtigt sind die Mitglieder (Stellvertreter) des Ausschusses. Der Ausschuß ist beschlußfähig, wenn alle drei Mitglieder anwesend sind. Der Ausschuß faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen.
+(4) Das Vorschlagsrecht für die Bestellung der erforderlichen Anzahl fachkundiger Laienrichter und Ersatzrichter steht für den Kreis der Arbeitgeber der Wirtschaftskammer Österreich und für den Kreis der Arbeitnehmer der Bundeskammer für Arbeiter und Angestellte zu. Die vorgeschlagenen Personen müssen über besondere fachliche Kenntnisse betreffend den Arbeitsmarkt und die Arbeitslosenversicherung verfügen. Im Übrigen gelten die Bestimmungen des Bundesverwaltungsgerichtsgesetzes (BGBl. I Nr. 10/2013).
 
 ## Art. 3 § 57
 <!-- {"label":"Art. 3 § 57","id":"NOR12115453","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
@@ -926,6 +919,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Die Betriebsinhaber sind verpflichtet, den Landesgeschäftsstellen und den regionalen Geschäftsstellen alle zur Durchführung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
 (3) Die Finanzämter haben den regionalen Geschäftsstellen die Daten, die für diese zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen.
 (4) Der Bundesminister für Inneres hat den regionalen Geschäftsstellen die Meldedaten, die für diese zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung aus dem Zentralen Melderegister (ZMR) gemäß § 16 des Meldegesetzes 1991, BGBl. Nr. 9/1992, unentgeltlich in der Weise zur Verfügung zu stellen, dass diese den Gesamtdatensatz bestimmter Menschen im Datenfernverkehr ermitteln können.
+(5) Die gemäß Abs. 1 bis 4 gegenüber den regionalen Geschäftsstellen bestehenden Verpflichtungen bestehen auch gegenüber dem Bundesverwaltungsgericht, soweit die entsprechenden Daten eine wesentliche Voraussetzung zur Erfüllung seiner Aufgaben bilden.
 
 ## Art. 6 § 70
 <!-- {"label":"Art. 6 § 70","id":"NOR12098238","since":"1977-12-22"} -->
