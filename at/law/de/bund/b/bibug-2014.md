@@ -1,0 +1,903 @@
+---
+title: "Bilanzbuchhaltungsgesetz 2014"
+short: "BiBuG 2014"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 191/2013"
+source_id: "20008571"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bilanzbuchhaltungsgesetz 2014
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40155918","since":"2014-01-01"} -->
+
+**1. Teil**
+**Berufsrecht**
+**1. Hauptstück**
+**Bilanzbuchhaltungsberufe – Berechtigungsumfang**
+**Bilanzbuchhaltungsberufe**
+§ 1. Bilanzbuchhaltungsberufe sind folgende Berufe:
+- 1. Bilanzbuchhalter,
+- 2. Buchhalter und
+- 3. Personalverrechner.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40155919","since":"2014-01-01"} -->
+
+**Berechtigungsumfang – Bilanzbuchhalter**
+§ 2. (1) Den zur selbständigen Ausübung des Berufes Bilanzbuchhalter Berechtigten ist es vorbehalten, folgende Tätigkeiten auszuüben:
+- 1. die pagatorische Buchhaltung (Geschäftsbuchhaltung) einschließlich der Lohnverrechnung und der Erstellung der Saldenlisten für Betriebe und der Einnahmen- und Ausgabenrechnung im Sinne des § 4 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988,
+- 2. den Abschluss von Büchern (Erstellung von Bilanzen) nach Handelsrecht oder anderen gesetzlichen Vorschriften im Rahmen der durch § 221 Abs. 1 in Verbindung mit § 221 Abs. 4, 6 und 7 des Unternehmensgesetzbuches, dRGBl. S 219/1897 festgesetzten Merkmale,
+- 3. die Beratung in Angelegenheiten der Arbeitnehmerveranlagung und die Abfassung und Übermittlung der Erklärung zur Arbeitnehmerveranlagung an die Abgabenbehörden des Bundes als Bote auch auf elektronischem Weg unter Ausschluss jeglicher Vertretung,
+- 4. die Vertretung in Abgaben- und Abgabenstrafverfahren für Bundes-, Landes- und Gemeindeabgaben, ausgenommen die Vertretung vor den Abgabenbehörden des Bundes, den Verwaltungsgerichten und dem Verwaltungsgerichtshof,
+- 5. die Akteneinsicht auf elektronischem Wege gegenüber den Abgabenbehörden des Bundes, sowie das Stellen von Rückzahlungsanträgen,
+- 6. die Vertretung einschließlich der Abgabe von Erklärungen in Angelegenheiten der Umsatzsteuervoranmeldungen und der Zusammenfassenden Meldungen, sowie die Erklärung zur Verwendung von Gutschriften (§ 214 der Bundesabgabenordnung, BGBl. Nr. 194/1961),
+- 7. die Vertretung einschließlich der Abgabe von Erklärungen in Angelegenheiten der Lohnverrechnung und der lohnabhängigen Abgaben, sowie die Vertretung im Rahmen der gemeinsamen Prüfung aller lohnabhängigen Abgaben, jedoch nicht die Vertretung im Rechtsmittelverfahren und
+- 8. die kalkulatorische Buchhaltung (Kalkulation).
+(2) Die zur selbständigen Ausübung des Berufes Bilanzbuchhalter Berechtigten sind weiters berechtigt, folgende Tätigkeiten auszuüben:
+- 1. sämtliche Beratungsleistungen im Zusammenhang ihres Berechtigungsumfanges gemäß Abs. 1,
+- 2. die Beratung in Beitrags-, Versicherungs- und Leistungsangelegenheiten der Sozialversicherungen,
+- 3. die Beratung und Vertretung vor gesetzlich anerkannten Kirchen und Religionsgemeinschaften in Beitragsangelegenheiten,
+- 4. die Vertretung bei den Einrichtungen des Arbeitsmarktservice, der Berufsorganisationen, der Landesfremdenverkehrsverbände und bei anderen in Wirtschaftsangelegenheiten zuständigen Behörden und Ämtern, soweit diese mit den für den gleichen Auftraggeber durchzuführenden Tätigkeiten gemäß Abs. 1 unmittelbar zusammenhängen,
+- 5. die Vertretung in Angelegenheiten der Kammerumlagen gegenüber den gesetzlichen Interessenvertretungen und
+- 6. sämtliche Tätigkeiten gemäß § 32 der Gewerbeordnung 1994, BGBl. Nr. 194.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40155920","since":"2014-01-01"} -->
+
+**Berechtigungsumfang – Buchhalter**
+§ 3. (1) Den zur selbständigen Ausübung des Berufes Buchhalter Berechtigten ist es unbeschadet der Rechte der Bilanzbuchhalter vorbehalten, folgende Tätigkeiten auszuüben:
+- 1. die pagatorische Buchhaltung (Geschäftsbuchhaltung) einschließlich der Erstellung der Saldenlisten für Betriebe und der Einnahmen- und Ausgabenrechnung im Sinne des § 4 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988 und
+- 2. die kalkulatorische Buchhaltung (Kalkulation).
+(2) Die zur selbständigen Ausübung des Berufes Buchhalter Berechtigten sind weiters berechtigt, folgende Tätigkeiten auszuüben:
+- 1. sämtliche Beratungsleistungen im Zusammenhang ihres Berechtigungsumfanges gemäß Abs. 1,
+- 2. sämtliche Tätigkeiten gemäß § 32 der Gewerbeordnung 1994, BGBl. Nr. 194, und
+- 3. die Vertretung und die Abgabe von Erklärungen in Angelegenheiten der unterjährigen Umsatzsteuervoranmeldungen einschließlich der zusammenfassenden Meldungen und zur Akteneinsicht auf elektronischem Wege.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40155921","since":"2014-01-01"} -->
+
+**Berechtigungsumfang – Personalverrechner**
+§ 4. (1) Den zur selbständigen Ausübung des Berufes Personalverrechner Berechtigten ist es unbeschadet der Rechte der Bilanzbuchhalter vorbehalten, folgende Tätigkeiten auszuüben:
+- 1. die Lohnverrechnung,
+- 2. die Vertretung einschließlich der Abgabe von Erklärungen in Angelegenheiten der Lohnverrechnung und der lohnabhängigen Abgaben, jedoch nicht die Vertretung im Rahmen der gemeinsamen Prüfung aller lohnabhängigen Abgaben und nicht die Vertretung im Rechtsmittelverfahren und
+- 3. die Beratung in Angelegenheiten der Arbeitnehmerveranlagung und die Abfassung und Übermittlung der Erklärung zur Arbeitnehmerveranlagung an die Abgabenbehörden des Bundes als Bote auch auf elektronischem Weg unter Ausschluss jeglicher Vertretung.
+(2) Die zur selbständigen Ausübung des Berufes Personalverrechner Berechtigten sind weiters berechtigt, folgende Tätigkeiten auszuüben:
+- 1. sämtliche Beratungsleistungen im Zusammenhang ihres Berechtigungsumfanges gemäß Abs. 1 und
+- 2. sämtliche Tätigkeiten gemäß § 32 der Gewerbeordnung 1994, BGBl. Nr. 194.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40155922","since":"2014-01-01"} -->
+
+**Berechtigungsumfang – Sonstiges**
+§ 5. (1) Durch dieses Bundesgesetz werden die Befugnisse nicht berührt:
+- 1. der Rechtsanwälte,
+- 2. der Patentanwälte,
+- 3. der Notare,
+- 4. der Steuerberater,
+- 5. der Wirtschaftsprüfer,
+- 6. der Behörden und der Körperschaften des öffentlichen Rechts, soweit sie im Rahmen ihres Aufgabenbereiches Hilfe oder Beistand in Steuersachen leisten,
+- 7. der Revisionsverbände der Erwerbs- und Wirtschaftsgenossenschaften und der Prüfungsstelle des Sparkassen-Prüfungsverbandes hinsichtlich der ihnen zugewiesenen Prüfungs- und Beratungsaufgaben,
+- 8. der Gewerbetreibenden,
+- 9. der Ziviltechniker und
+- 10. der gesetzlichen Berufsvertretungen, ihren Mitgliedern Hilfe und Beistand auf dem Gebiet des verwaltungsbehördlichen Finanzstrafverfahrens zu leisten.
+(2) Das Recht der Gerichte und Verwaltungsbehörden, zur Erstattung von Gutachten ständig oder im Einzelfall für das Buch- und Rechnungsfach beeidete Sachverständige oder Inventurkommissäre heranzuziehen, die nicht Berufsberechtigte im Sinne dieses Bundesgesetzes sind, bleibt unberührt, doch erlangen diese Personen durch eine solche Heranziehung keine Befugnis, eine wirtschaftstreuhänderische Tätigkeit oder eine Tätigkeit im Sinne dieses Bundesgesetzes im Auftrag anderer Auftraggeber durchzuführen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40155923","since":"2014-01-01"} -->
+
+**Öffentliche Bestellung – Anerkennung**
+§ 6. (1) Bilanzbuchhaltungsberufe dürfen selbständig durch Berufsberechtigte, das sind entweder natürliche Personen oder Gesellschaften, ausgeübt werden.
+(2) Eine natürliche Person ist berufsberechtigt und somit zur selbständigen Ausübung eines Bilanzbuchhaltungsberufes berechtigt, nachdem sie durch die Behörde öffentlich bestellt wurde.
+(3) Eine Gesellschaft ist berufsberechtigt und somit zur selbständigen Ausübung eines Bilanzbuchhaltungsberufes berechtigt, nachdem sie durch die Behörde anerkannt wurde.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40155924","since":"2014-01-01"} -->
+
+**2. Hauptstück**
+**Natürliche Personen**
+**1. Abschnitt**
+**Allgemeines**
+**Voraussetzungen**
+§ 7. (1) Allgemeine Voraussetzungen für die öffentliche Bestellung sind:
+- 1. die volle Handlungsfähigkeit,
+- 2. die besondere Vertrauenswürdigkeit,
+- 3. geordnete wirtschaftliche Verhältnisse,
+- 4. eine aufrechte Vermögensschaden-Haftpflichtversicherung und
+- 5. ein Berufssitz.
+(2) Weitere Voraussetzung für die öffentliche Bestellung als
+- 1. Bilanzbuchhalter ist die erfolgreich abgelegte Fachprüfung für Bilanzbuchhalter und die Ausübung einer mindestens dreijährigen beruflichen fachlichen Tätigkeit im Rechnungswesen,
+- 2. Buchhalter ist die erfolgreich abgelegte Fachprüfung für Buchhalter und die Ausübung einer mindestens eineinhalbjährigen beruflichen fachlichen Tätigkeit im Rechnungswesen und
+- 3. Personalverrechner ist die erfolgreich abgelegte Fachprüfung für Personalverrechner und die Ausübung einer mindestens eineinhalbjährigen beruflichen fachlichen Tätigkeit im Rechnungswesen.
+(3) Die Voraussetzung einer erfolgreich abgelegten Fachprüfung gemäß Abs. 2 liegt nicht vor, wenn die Fachprüfung im Zeitpunkt der Antragstellung mehr als sieben Jahre zurückliegt, ausgenommen der Antragsteller weist nach, dass er seit Ablegung der Prüfung überwiegend beruflich fachlich tätig war.
+(4) Unter beruflichen fachlichen Tätigkeiten gemäß Abs. 2 sind Tätigkeiten zu verstehen, die geeignet sind, die Erfahrungen und Kenntnisse zu vermitteln, die zur selbständigen Ausübung des Berufes Bilanzbuchhalter, Buchhalter oder Personalverrechner erforderlich sind. Tätigkeiten, die die gesetzliche Normalarbeitszeit nicht erreichen, sind nur verhältnismäßig anzurechnen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40155925","since":"2014-01-01"} -->
+
+**Besondere Vertrauenswürdigkeit**
+§ 8. Die besondere Vertrauenswürdigkeit liegt dann nicht vor, wenn der Berufswerber rechtskräftig verurteilt oder bestraft worden ist
+  - 1. a) von einem Gericht wegen einer mit Vorsatz begangenen strafbaren Handlung zu einer mehr als dreimonatigen Freiheitsstrafe oder einer Geldstrafe von mehr als 180 Tagessätzen oder
+  - b) von einem Gericht wegen einer mit Bereicherungsvorsatz begangenen strafbaren Handlung oder
+  - c) von einem Gericht wegen eines Finanzvergehens oder
+  - d) von einer Finanzstrafbehörde wegen eines vorsätzlichen Finanzvergehens mit Ausnahme einer Finanzordnungswidrigkeit und
+- 2. diese Verurteilung oder Bestrafung noch nicht getilgt ist oder solange die Beschränkung der Auskunft gemäß § 6 Abs. 2 oder Abs. 3 des Tilgungsgesetzes 1972, BGBl. Nr. 68, noch nicht eingetreten ist.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40155926","since":"2014-01-01"} -->
+
+**Geordnete wirtschaftliche Verhältnisse**
+§ 9. Geordnete wirtschaftliche Verhältnisse liegen dann nicht vor, wenn
+- 1. über das Vermögen des Berufswerbers der Konkurs anhängig ist und der Zeitraum der Einsichtgewährung in die Insolvenzdatei nicht abgelaufen ist, sofern nicht der Konkurs durch vollständige Erfüllung eines Sanierungsplanes aufgehoben worden ist, oder
+- 2. über das Vermögen des Berufswerbers innerhalb der letzten zehn Jahre zweimal rechtskräftig ein Sanierungsverfahren eröffnet worden ist und mittlerweile nicht sämtliche diesem Verfahren zugrunde liegenden Verbindlichkeiten nachgelassen oder beglichen worden sind oder
+- 3. gegen den Berufswerber ein Insolvenzverfahren mangels kostendeckenden Vermögens nicht eröffnet oder aufgehoben worden ist und die Überschuldung nicht beseitigt wurde und der Zeitraum der Einsichtgewährung in die Insolvenzdatei nicht abgelaufen ist.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40155927","since":"2014-01-01"} -->
+
+**Vermögensschaden-Haftpflichtversicherung**
+§ 10. (1) Bilanzbuchhalter, Buchhalter und Personalverrechner sind verpflichtet, für Schäden aus ihrer Tätigkeit eine Vermögensschaden-Haftpflichtversicherung bei einem zum Betrieb in Österreich berechtigten Versicherer abzuschließen und für die gesamte Dauer des Bestehens ihrer Berufsberechtigung aufrechtzuerhalten.
+(2) Die Versicherungspflicht gilt nicht für Tätigkeiten, wenn und insoweit für diese Tätigkeiten ein anderer Berufsberechtigter mit einer Vermögensschaden-Haftpflichtversicherung dem betreffenden Klienten gegenüber kraft gesetzlicher Schadenersatzbestimmung haftet und in dieser Versicherung die Haftung der betreffenden schadenstiftenden Person oder Gesellschaft für denselben Versicherungsfall mitgedeckt ist.
+(3) Die Versicherungssumme dieser Versicherung darf nicht geringer sein als 72 673 Euro für jeden einzelnen Versicherungsfall. Bei Vereinbarung einer betragsmäßigen Obergrenze für alle Versicherungsfälle eines Jahres und für allenfalls vereinbarte Selbstbehalte gilt § 158c des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959.
+(4) Ist der Versicherungspflichtige Versicherter in einer Versicherung für fremde Rechnung, wird nur dann der Versicherungspflicht entsprochen, wenn nur er über die seinen Versicherungsschutz betreffenden Rechte aus dem Versicherungsvertrag verfügen kann und ihm für jeden Versicherungsfall zumindest die gesetzliche Mindestversicherungssumme zur Verfügung steht. Deckungsausschlussgründe, die nicht in seiner Person gelegen sind, können in diesem Fall nicht eingewendet werden.
+(5) Die Versicherer sind verpflichtet, der Behörde unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen der Behörde über solche Umstände Auskunft zu erteilen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40155928","since":"2014-01-01"} -->
+
+**Berufssitz**
+§ 11. (1) Berufsberechtigte sind verpflichtet, einen in einem EU- oder EWR-Mitgliedstaat gelegenen Berufssitz zu haben.
+(2) Unter einem Berufssitz ist bei einem selbständig tätigen Berufsberechtigten eine feste Einrichtung zu verstehen, welche durch ihre personelle, sachliche und funktionelle Ausstattung die Erfüllung der an einen Berufsberechtigten gestellten fachlichen Anforderungen gewährleistet.
+(3) Berufsberechtigte dürfen in Österreich nur einen Berufssitz haben.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40155929","since":"2014-01-01"} -->
+
+**2. Abschnitt**
+**Fachprüfungen**
+**Organisation und Verfahren bei Prüfungen**
+§ 12. (1) Die Fachprüfungen sind von den Meisterprüfungsstellen durchzuführen.
+(2) Soweit dieses Bundesgesetz nichts Anderes bestimmt, sind die Bestimmungen der §§ 350 bis 352 der Gewerbeordnung 1994, BGBl. Nr. 194, betreffend die Organisation und das Verfahren sinngemäß anzuwenden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40155930","since":"2014-01-01"} -->
+
+**Prüfungsbefreiungen-Anerkennungen-Fachbeirat**
+§ 13. (1) Personen, die die Ablegung einzelner Gegenstände des schriftlichen Prüfungsteils einer Fachprüfung inhaltlich vergleichbaren Prüfung nachweisen können, sind von der Ablegung dieser Gegenstände im Rahmen des schriftlichen Teils der Fachprüfung befreit. Die Behörde hat darüber mit Bescheid abzusprechen.
+(2) Personen, die bereits über eine Berechtigung als Buchhalter oder Personalverrechner verfügen, sind von jenen Gegenständen der Fachprüfung Bilanzbuchhalter befreit, die sie bereits aufgrund ihrer Befugnis ausüben dürfen. Die Behörde hat im Rahmen der Prüfungsordnung festzulegen, welche Gegenstände inhaltlich als gleichwertig anzusehen sind.
+(3) Ausbildungsinstitute, die einen durch Prüfung abgeschlossenen Lehrgang anbieten, können diese Prüfung für die Dauer von höchstens drei Jahren anerkennen lassen, wenn die Prüfung inhaltlich mit der Fachprüfung Bilanzbuchhalter oder Buchhalter oder Personalverrechner vergleichbar ist. Die Vergleichbarkeit ist insbesondere aufgrund des Ablaufes der Prüfung, der Prüfungsinhalte, der Dauer der Prüfung und der Qualifikation der Prüfer zu beurteilen. Eine Anerkennung hat durch die Behörde mit Bescheid zu erfolgen. Anerkannte Prüfungen gelten als erfolgreich abgelegte Fachprüfungen im Sinne dieses Bundesgesetzes.
+(4) Bei der Behörde ist ein Fachbeirat einzurichten. Der Fachbeirat hat aus mindestens drei Mitgliedern zu bestehen. Die Mitglieder des Fachbeirates sind vom Präsidenten der Wirtschaftskammer Österreich für die Dauer von fünf Jahren zu bestellen. Die Mitglieder des Fachbeirates haben über praktische Erfahrung oder theoretische Kenntnisse auf dem Gebiet der Bilanzbuchhaltung, Buchhaltung oder Personalverrechnung zu verfügen. Der Fachbeirat hat seine Entscheidungen mit einfacher Mehrheit zu treffen, wobei bei Stimmengleichstand die Stimme des Vorsitzenden entscheidet. Der Präsident der Wirtschaftskammer Österreich hat für die Geschäftsführung im Fachbeirat eine Geschäftsordnung zu erlassen.
+(5) Die Behörde kann vor einer Entscheidung gemäß Abs. 1 eine Stellungnahme des Fachbeirates einholen. Vor einer Entscheidung gemäß Abs. 3 ist die Behörde verpflichtet, eine Stellungnahme des Fachbeirates einzuholen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40155931","since":"2014-01-01"} -->
+
+**3. Abschnitt**
+**Prüfungen – Bilanzbuchhalter**
+**Fachprüfung – Bilanzbuchhalter**
+§ 14. Die Fachprüfung für Bilanzbuchhalter besteht aus
+- 1. dem schriftlichen Prüfungsteil gemäß § 15 und
+- 2. dem mündlichen Prüfungsteil gemäß § 16.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40155932","since":"2014-01-01"} -->
+
+**Schriftlicher Prüfungsteil**
+§ 15. (1) Der schriftliche Prüfungsteil hat die Ausarbeitung von zwei Klausurarbeiten zu umfassen.
+(2) Eine der Klausurarbeiten hat die Ausarbeitung einer Prüfungsarbeit durch selbständige Anwendung geeigneter Techniken aus nachstehenden Gegenständen zu umfassen:
+- 1. Einnahmen- und Ausgabenrechnung, doppelte Buchhaltung, insbesondere Verbuchung sämtlicher Steuern, Verbuchung von Wareneinkauf und Warenverkauf, Ermittlung und Verbuchung von Wareneinsatz, Materialeinsatz und Bestandsveränderungen, Retourwaren, Rabatte und Skonti,
+- 2. Verbuchung des Zahlungsverkehrs, insbesondere Rechnungsausgleich, Anzahlungen, Teilzahlungen, diverse Instrumente des Zahlungsverkehrs, Factoring, Personenkonten, Lohn- und Gehaltsverbuchung, Verbuchung verschiedener Aufwendungen wie Reisekosten, Werbung und Repräsentation,
+- 3. Zu- und Abgänge im Anlagevermögen, Aktivierungspflichten, selbsterstellte Anlagen, Regelungen für Kraftfahrzeuge, Fremdwährungsverbuchung, Kreditverluste, Gewährleistung und Schadenersatz, Vertragsstrafen, Rechnungsabgrenzungen, Filialbuchhaltung, Kommissionsgeschäfte, Handelsvertretung, Verbuchung von Aufnahme und Tilgung langfristigen Kapitals, Leasinggeschäfte, Verbuchung von Privatentnahmen und -einlagen,
+- 4. buchhalterische Bedeutung der Themenkreise bürgerliches Recht, Unternehmensgesetzbuch insbesondere Rechnungslegungsvorschriften, Steuerrecht, Zahlungs- und Kapitalverkehr,
+- 5. Anfertigung eines Jahresabschlusses mit vollständiger und sachgerechter Ermittlung der einzelnen Bilanzansätze unter Berücksichtigung der verschiedenen Unternehmensformen und
+- 6. moderne Kosten- und Leistungsrechnung, insbesondere Zielkostenrechnung und direct costing.
+(3) Die Prüfungsfragen der Klausurarbeit gemäß Abs. 2 sind so zu stellen, dass diese vom Bewerber in fünf Stunden ausgearbeitet werden können. Die Klausurarbeit ist nach sechs Stunden zu beenden.
+(4) Eine der Klausurarbeiten hat die Ausarbeitung einer Prüfungsarbeit durch selbständige Anwendung geeigneter Techniken aus dem einheitlichen Gegenstand des schriftlichen Prüfungsteils der Fachprüfung Personalverrechnung nach § 21 zu umfassen.
+(5) Die Prüfungsfragen der Klausurarbeit gemäß Abs. 4 sind so zu stellen, dass diese vom Bewerber in zwei Stunden ausgearbeitet werden können. Die Klausurarbeit ist nach drei Stunden zu beenden.
+(6) Der schriftliche Prüfungsteil kann teilweise oder zur Gänze unter Verwendung von informationstechnischen Werkzeugen sowie auch im Rahmen eines Multiple-Choice-Prüfungsverfahrens durchgeführt werden. Die Ermittlung des Prüfungsergebnisses kann hierbei automationsunterstützt erfolgen. Der Einsatz der Prüfungskommission im Sinne des § 351 der Gewerbeordnung 1994, BGBl. Nr. 194, ist nicht erforderlich.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40155933","since":"2014-01-01"} -->
+
+**Mündlicher Prüfungsteil**
+§ 16. Der mündliche Prüfungsteil hat die Beantwortung von Prüfungsfragen aus folgenden Gegenständen zu umfassen:
+- 1. Berufsrecht,
+- 2. Buchhaltung, insbesondere Funktionsweise der Einnahmen- und Ausgabenrechnung, Funktionsweise der doppelten Buchhaltung, formaler Abschluss, Organisationsformen der doppelten Buchhaltung, Belegwesen, Journal, Hauptbuch, Nebenbuchhaltung, unternehmens- und steuerrechtliche Buchführungs- und Aufzeichnungspflichten, formelle und materielle Mindestanforderungen, abhängig von der Form der Buchhaltung, formelle und materielle Ordnungsmäßigkeit der Buchführung, Inventurverfahren, Kontenrahmenprinzipien und -systeme,
+- 3. bürgerliches Recht und Unternehmensrecht, insbesondere Vertragsrecht, Sachenrecht, Grundzüge des Unternehmensrechts und Grundkenntnisse der einschlägigen arbeits- und sozialrechtlichen Vorschriften, soweit für die Bilanzbuchhaltung erforderlich,
+- 4. Steuerrecht, insbesondere Grundzüge der Bundesabgabenordnung, Umsatzsteuer und Grundbegriffe des Einkommensteuer- und Körperschaftssteuerrechts unter besonderer Berücksichtigung der steuerlichen Gewinnermittlung,
+- 5. Zahlungs- und Kapitalverkehr, insbesondere die Durchführung des Zahlungsverkehrs, diverse Instrumente des Zahlungsverkehrs und Kaufvertrags- und Versicherungsklauseln und ihre Auswirkung im Zahlungsverkehr,
+- 6. Begriffe und Arten von Jahresabschlüssen nach dem Unternehmensgesetzbuch (insbesondere Rechnungslegungsbestimmungen) und Steuerrecht, gesetzliche Vorschriften über den Jahresabschluss nach dem Unternehmensgesetzbuch, Grundsätze ordnungsgemäßer Bilanzierung, Gliederung von Jahresabschlüssen (inklusive Gewinn- und Verlustrechnung) und Fristen zur Erstellung von Jahresabschlüssen,
+- 7. Grundlagen und Anwendungen der Informationstechnologie im Rechnungswesen, insbesondere EDV und FinanzOnline,
+- 8. Personalverrechnung,
+- 9. Kostenrechnung, insbesondere Kostenrechnungstheorie und traditionelle Kostenrechnung und
+- 10. Unternehmensführung, insbesondere für Klein- und Mittelbetriebe.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40155934","since":"2014-01-01"} -->
+
+**4. Abschnitt**
+**Prüfungen – Buchhalter**
+**Fachprüfung – Buchhalter**
+§ 17. Die Fachprüfung für Buchhalter besteht aus
+- 1. dem schriftlichen Prüfungsteil gemäß § 18 und
+- 2. dem mündlichen Prüfungsteil gemäß § 19.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40155935","since":"2014-01-01"} -->
+
+**Schriftlicher Prüfungsteil**
+§ 18. (1) Der schriftliche Prüfungsteil hat die Ausarbeitung einer Klausurarbeit zu umfassen.
+(2) Die Klausurarbeit hat die Ausarbeitung einer Prüfungsarbeit durch selbständige Anwendung geeigneter Techniken aus nachstehenden Gegenständen zu umfassen:
+- 1. Einnahmen- und Ausgabenrechnung, doppelte Buchhaltung, insbesondere Verbuchung sämtlicher Steuern, Verbuchung von Wareneinkauf und Warenverkauf, Ermittlung und Verbuchung von Wareneinsatz, Materialeinsatz und Bestandsveränderungen, Retourwaren, Rabatte und Skonti,
+- 2. Verbuchung des Zahlungsverkehrs, insbesondere Rechnungsausgleich, Anzahlungen, Teilzahlungen, diverse Instrumente des Zahlungsverkehrs, Factoring, Personenkonten, Lohn- und Gehaltsverbuchung, Verbuchung verschiedener Aufwendungen wie Reisekosten, Werbung und Repräsentation,
+- 3. Zu- und Abgänge im Anlagevermögen, Aktivierungspflichten, selbsterstellte Anlagen, Regelungen für Kraftfahrzeuge, Fremdwährungsverbuchung, Kreditverluste, Gewährleistung und Schadenersatz, Vertragsstrafen, Rechnungsabgrenzungen, Filialbuchhaltung, Kommissionsgeschäfte, Handelsvertretung, Verbuchung von Aufnahme und Tilgung langfristigen Kapitals, Leasinggeschäfte, Verbuchung von Privatentnahmen und -einlagen,
+- 4. buchhalterische Bedeutung der Themenkreise bürgerliches Recht, Unternehmensgesetzbuch insbesondere Rechnungslegungsvorschriften, Steuerrecht, Zahlungs- und Kapitalverkehr,
+- 5. moderne Kosten- und Leistungsrechnung, insbesondere Zielkostenrechnung und direct costing.
+(3) Die Prüfungsfragen der Klausurarbeit sind so zu stellen, dass diese vom Bewerber in drei Stunden ausgearbeitet werden können. Die Klausurarbeit ist nach vier Stunden zu beenden.
+(4) Der schriftliche Prüfungsteil kann teilweise oder zur Gänze unter Verwendung von informationstechnischen Werkzeugen sowie auch im Rahmen eines Multiple-Choice-Prüfungsverfahrens durchgeführt werden. Die Ermittlung des Prüfungsergebnisses kann hierbei automationsunterstützt erfolgen. Der Einsatz der Prüfungskommission im Sinne des § 351 der Gewerbeordnung 1994, BGBl. Nr. 194, ist nicht erforderlich.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40155936","since":"2014-01-01"} -->
+
+**Mündlicher Prüfungsteil**
+§ 19. Der mündliche Prüfungsteil hat die Beantwortung von Prüfungsfragen aus folgenden Gegenständen zu umfassen:
+- 1. Berufsrecht,
+- 2. Buchhaltung, insbesondere Funktionsweise der Einnahmen- und Ausgabenrechnung, Funktionsweise der doppelten Buchhaltung, formaler Abschluss, Organisationsformen der doppelten Buchhaltung, Belegwesen, Journal, Hauptbuch, Nebenbuchhaltung, unternehmens- und steuerrechtliche Buchführungs- und Aufzeichnungspflichten, formelle und materielle Mindestanforderungen, abhängig von der Form der Buchhaltung, formelle und materielle Ordnungsmäßigkeit der Buchführung, Inventurverfahren, Kontenrahmenprinzipien und -systeme,
+- 3. bürgerliches Recht und Unternehmensrecht, insbesondere Vertragsrecht, Sachenrecht, Grundzüge des Unternehmensrechts und Grundkenntnisse der einschlägigen arbeits- und sozialrechtlichen Vorschriften, soweit für die Buchhaltung erforderlich,
+- 4. Steuerrecht, insbesondere Grundzüge der Bundesabgabenordnung, Umsatzsteuer und Grundbegriffe des Einkommensteuerrechts unter besonderer Berücksichtigung der steuerlichen Gewinnermittlung,
+- 5. Zahlungs- und Kapitalverkehr, insbesondere die Durchführung des Zahlungsverkehrs, diverse Instrumente des Zahlungsverkehrs und Kaufvertrags- und Versicherungsklauseln und ihre Auswirkung im Zahlungsverkehr,
+- 6. Kostenrechnung, insbesondere Kostenrechnungstheorie und traditionelle Kostenrechnung und
+- 7. Grundlagen und Anwendungen der Informationstechnologie im Rechnungswesen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40155937","since":"2014-01-01"} -->
+
+**5. Abschnitt**
+**Prüfungen – Personalverrechner**
+**Fachprüfung – Personalverrechner**
+§ 20. Die Fachprüfung für Personalverrechner besteht aus
+- 1. dem schriftlichen Prüfungsteil gemäß § 21 und
+- 2. dem mündlichen Prüfungsteil gemäß § 22.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40155938","since":"2014-01-01"} -->
+
+**Schriftlicher Prüfungsteil**
+§ 21. (1) Der schriftliche Prüfungsteil hat die Ausarbeitung einer Klausurarbeit zu umfassen. Der schriftliche Prüfungsteil ist ein einheitlicher Gegenstand.
+(2) Die Klausurarbeit hat die Ausarbeitung einer Prüfungsarbeit durch selbständige Anwendung geeigneter Techniken aus nachstehenden Fachbereichen zu umfassen:
+- 1. Personalverrechnung,
+- 2. Einnahmen- und Ausgabenrechnung und doppelte Buchführung, soweit dies für die Personalverrechnung relevant ist und
+- 3. Bedeutung der Themenkreise bürgerliches Recht, Unternehmensrecht, Steuerrecht, Arbeits- und Sozialrecht und Verfahrensrecht, soweit dies für die Ausübung erforderlich ist.
+(3) Die Prüfungsfragen der Klausurarbeit sind so zu stellen, dass diese vom Bewerber in zwei Stunden ausgearbeitet werden können. Die Klausurarbeit ist nach drei Stunden zu beenden.
+(4) Der schriftliche Prüfungsteil kann teilweise oder zur Gänze unter Verwendung von informationstechnischen Werkzeugen sowie auch im Rahmen eines Multiple-Choice-Prüfungsverfahrens durchgeführt werden. Die Ermittlung des Prüfungsergebnisses kann hierbei automationsunterstützt erfolgen. Der Einsatz der Prüfungskommission im Sinne des § 351 der Gewerbeordnung 1994, BGBl. Nr. 194, ist nicht erforderlich.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40155939","since":"2014-01-01"} -->
+
+**Mündlicher Prüfungsteil**
+§ 22. Der mündliche Prüfungsteil hat die Beantwortung von Prüfungsfragen aus folgenden Gegenständen zu umfassen:
+- 1. Berufsrecht,
+- 2. Personalverrechnung,
+- 3. Buchhaltung, insbesondere Funktionsweise der Einnahmen- und Ausgabenrechnung, der doppelten Buchhaltung, formelle und materielle Ordnungsmäßigkeit der Buchführung, soweit dies für die Personalverrechnung relevant ist,
+- 4. Bedeutung der Themenkreise bürgerliches Recht, Unternehmensrecht, Steuerrecht, Arbeits- und Sozialrecht und Verfahrensrecht, soweit dies für die Ausübung erforderlich ist und
+- 5. Grundlagen und Anwendung der Informationstechnologie in der Personalverrechnung.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40155940","since":"2014-01-01"} -->
+
+**Prüfungsordnung**
+§ 23. (1) Die Behörde hat durch Verordnung eine Prüfungsordnung zu erlassen. Diese Verordnung ist durch die Behörde im Internet kundzumachen. Die im Internet kundgemachten Inhalte müssen jederzeit ohne Identitätsnachweis und gebührenfrei zugänglich sein und in ihrer kundgemachten Form vollständig und auf Dauer ermittelt werden können.
+(2) Die Prüfungsordnung hat Bestimmungen über die nähere Ausgestaltung der Fachprüfungen zu enthalten, insbesondere über
+- 1. die Qualifikation der Prüfer,
+- 2. die Anmeldung zur Prüfung,
+- 3. das Prüfungsverfahren bei Multiple-Choice Prüfungen,
+- 4. die auszustellenden Zeugnisse,
+- 5. die vom Prüfling zu bezahlende Prüfungsgebühr,
+- 6. die aus den Prüfungsgebühren zu bezahlende Entschädigung der Mitglieder der Prüfungskommission,
+- 7. die Voraussetzungen für die Rückzahlung,
+- 8. die Pflichten der Mitglieder und des Vorsitzenden der Prüfungskommission, um unparteiische und sachgerechte Prüfungen zu gewährleisten,
+- 9. die Ausarbeitung der Prüfungsthemen,
+- 10. die Durchführung der Klausurarbeiten,
+- 11. die Durchführung der mündlichen Prüfungen, ihre Dauer und die Höchst- und Mindestdauer der einzelnen Gegenstände der schriftlichen Fachprüfungsteile im Falle einer Wiederholung oder Befreiung,
+- 12. das auszustellende Prüfungszeugnis und
+- 13. die Gleichwertigkeit der Gegenstände im Sinne des § 16 Abs. 2.
+(3) Die Prüfungsgebühren gemäß Abs. 2 Z 5 sind so zu bemessen, dass der Personal- und Sachaufwand der Meisterprüfungsstelle und eine angemessene Entschädigung der Mitglieder der Prüfungskommission gedeckt ist. Auf die wirtschaftlichen Verhältnisse des Prüflings kann Bedacht genommen werden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40155941","since":"2014-01-01"} -->
+
+**6. Abschnitt**
+**Bestellungsverfahren**
+**Antrag auf öffentliche Bestellung**
+§ 24. (1) Natürliche Personen, die einen Bilanzbuchhaltungsberuf selbständig auszuüben beabsichtigen, haben einen schriftlichen Antrag auf öffentliche Bestellung bei der Behörde einzubringen.
+(2) Diesem Antrag sind anzuschließen:
+- 1. ein Identitätsnachweis und
+- 2. die Belege zum Nachweis der Erfüllung der Voraussetzungen für die öffentliche Bestellung.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40155942","since":"2014-01-01"} -->
+
+**Anspruch auf öffentliche Bestellung**
+§ 25. (1) Natürliche Personen, welche die Voraussetzungen für die öffentliche Bestellung erfüllen, haben Anspruch auf öffentliche Bestellung.
+(2) Vor der öffentlichen Bestellung darf ein Bilanzbuchhaltungsberuf nicht selbständig ausgeübt werden.
+(3) Sind bei natürlichen Personen seit Ablegung der Fachprüfung mehr als sieben Jahre vergangen, so hat die Behörde die öffentliche Bestellung von der neuerlichen Ablegung der mündlichen Fachprüfung abhängig zu machen, wenn der Bestellungswerber in dieser Zeit nicht überwiegend beruflich fachlich tätig war.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40155943","since":"2014-01-01"} -->
+
+**Öffentliche Bestellung – Eintragung**
+§ 26. (1) Die Behörde hat über die öffentliche Bestellung eine Urkunde auszustellen.
+(2) Bilanzbuchhalter, Buchhalter und Personalverrechner sind von Amtswegen in das bei der Behörde zu führende Register einzutragen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40155944","since":"2014-01-01"} -->
+
+**Versagung der öffentlichen Bestellung**
+§ 27. (1) Die öffentliche Bestellung ist zu versagen, wenn eine der Bestellungsvoraussetzungen nicht erfüllt ist.
+(2) Über die Versagung der öffentlichen Bestellung hat die Behörde einen schriftlichen Bescheid zu erlassen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40155945","since":"2014-01-01"} -->
+
+**3. Hauptstück**
+**Gesellschaften**
+**1. Abschnitt**
+**Gesellschaften**
+**Voraussetzungen**
+§ 28. (1) Für Gesellschaften gelten, soweit in diesem Hauptstück nichts anderes bestimmt ist, die auf Gesellschaften anzuwendenden Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194.
+(2) Allgemeine Voraussetzung für die Anerkennung von Gesellschaften ist jedenfalls eine abgeschlossene Vermögensschaden-Haftpflichtversicherung.
+(3) Gewerberechtliche Geschäftsführer haben zu erfüllen:
+- 1. die allgemeinen Voraussetzungen für die öffentliche Bestellung gemäß § 7 Abs. 1 Z 1 bis 3 und
+- 2. die erfolgreich abgelegte Fachprüfung gemäß § 7 Abs. 2 und 3, welche den gesamten Berechtigungsumfang der Gesellschaft umfasst.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40155946","since":"2014-01-01"} -->
+
+**2. Abschnitt**
+**Anerkennungsverfahren**
+**Antrag auf Anerkennung**
+§ 29. Gesellschaften, die einen Bilanzbuchhaltungsberuf auszuüben beabsichtigen, haben einen schriftlichen Antrag auf Anerkennung unter Beibringung der erforderlichen Belege zum Nachweis der Erfüllung der Voraussetzungen für die Anerkennung an die Behörde zu stellen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40155947","since":"2014-01-01"} -->
+
+**Anspruch auf Anerkennung**
+§ 30. (1) Gesellschaften, welche die Voraussetzungen für die Anerkennung erfüllen, haben Anspruch auf Anerkennung.
+(2) Vor Anerkennung darf ein Bilanzbuchhaltungsberuf nicht ausgeübt werden.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40155948","since":"2014-01-01"} -->
+
+**Anerkennung – Eintragung**
+§ 31. (1) Die Behörde hat über die Anerkennung eine Urkunde auszustellen.
+(2) Anerkannte Gesellschaften sind von Amtswegen in das bei der Behörde zu führende Register einzutragen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40155949","since":"2014-01-01"} -->
+
+**Versagung der Anerkennung**
+§ 32. Die Behörde hat die Anerkennung mit Bescheid zu versagen, wenn eine der Anerkennungsvoraussetzungen nicht erfüllt ist.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40155950","since":"2014-01-01"} -->
+
+**4. Hauptstück**
+**Rechte und Pflichten**
+**1. Abschnitt**
+**Allgemeine Rechte und Pflichten**
+**Allgemeines**
+§ 33. (1) Berufsberechtigte sind verpflichtet, ihren Beruf gewissenhaft, sorgfältig, eigenverantwortlich und unabhängig und unter Beachtung der in diesem Hauptstück und der in der Ausübungsrichtlinie enthaltenen Bestimmungen auszuüben.
+(2) Wird ein Berufsberechtigter als Mediator tätig, so hat er auch dabei die ihn als Berufsberechtigten treffenden Berufspflichten einzuhalten. Besondere Regelungen für Mediatoren nach anderen Rechtsvorschriften werden dadurch nicht berührt.
+(3) Bilanzbuchhalter und Geschäftsführer von Bilanzbuchhaltungsgesellschaften sind verpflichtet, entsprechende Fortbildungsveranstaltungen hinsichtlich der neuesten berufseinschlägigen Entwicklungen zum Zweck der Vertiefung der fachlichen Kenntnisse in einem jährlichen Ausmaß von mindestens 30 Lehreinheiten zu besuchen. Buchhalter und Personalverrechner und Geschäftsführer von Buchhalter- und Personalverrechnergesellschaften sind verpflichtet, entsprechende Fortbildungsveranstaltungen hinsichtlich der neuesten berufseinschlägigen Entwicklungen zum Zweck der Vertiefung der fachlichen Kenntnisse in einem jährlichen Ausmaß von mindestens 15 Lehreinheiten pro Berechtigung zu besuchen. Bilanzbuchhalter, Buchhalter und Personalverrechner sowie Geschäftsführer von Bilanzbuchhaltungsgesellschaften sind verpflichtet, nach Aufforderung durch die Behörde den Nachweis über den Besuch der Fortbildungsveranstaltungen binnen angemessener Frist zu erbringen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40155951","since":"2014-01-01"} -->
+
+**Ausübungsrichtlinie**
+§ 34. (1) Die Behörde hat eine Richtlinie für die Ausübung der Bilanzbuchhaltungsberufe zu erlassen.
+(2) Diese Richtlinie hat insbesondere zu regeln:
+- 1. das standesgemäße Verhalten im Geschäftsverkehr mit Auftraggebern,
+- 2. das standesgemäße Verhalten gegenüber anderen Berufsberechtigten und Personen anderer Berufe, die durch die Ausübung eines Bilanzbuchhaltungsberufes berührt werden,
+- 3. die Kontrolle der verpflichtenden Fortbildung,
+- 4. die Kontrolle der sonstigen Pflichten von Berufsberechtigten,
+- 5. angemessene Vorkehrungen zum Schutz der Berufsberechtigten von einer Ausnutzung durch die organisierte Kriminalität und einer Verwicklung in diese,
+- 6. die nähere Ausgestaltung der Sorgfaltspflichten im Hinblick auf Geldwäsche und Terrorismusfinanzierung,
+- 7. die Erstellung von Risikoprofilen betreffend Geschäftsbeziehungen im Hinblick auf Geldwäsche und Terrorismusfinanzierung und
+- 8. Anleitungen betreffend erweiterter Sorgfaltspflichten für risikoreiche Geschäfte im Hinblick auf Geldwäsche und Terrorismusfinanzierung.
+(3) Diese Richtlinie ist durch die Behörde im Internet kundzumachen. Die im Internet kundgemachten Inhalte müssen jederzeit ohne Identitätsnachweis und gebührenfrei zugänglich sein und in ihrer kundgemachten Form vollständig und auf Dauer ermittelt werden können.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40155952","since":"2014-01-01"} -->
+
+**Zweigstellen**
+§ 35. (1) Berufsberechtigte sind berechtigt, ihren Beruf von ihrem Berufssitz aus im gesamten Bundesgebiet auszuüben.
+(2) Berufsberechtigte sind berechtigt, Zweigstellen zu errichten
+(3) Die Errichtung einer Zweigstelle ist der Behörde unverzüglich schriftlich zu melden.
+(4) Die Zweigstellen sind von Amtswegen in das von der Behörde zu führende Register einzutragen. Bei Schließung einer Zweigstelle ist diese aus dem Register zu streichen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40155953","since":"2014-01-01"} -->
+
+**Aufträge und Bevollmächtigung**
+§ 36. (1) Berufsberechtigte sind verpflichtet, die Übernahme eines Auftrages abzulehnen, der sie bei Ausübung ihrer Tätigkeit an Weisungen fachlicher Art des Auftraggebers binden würde. Die Annahme von Aufträgen, die sowohl dem Grunde als auch der Höhe nach im Deckungsumfang der Vermögensschaden-Haftpflichtversicherung nach § 10 nicht enthalten sind, ist unzulässig.
+(2) Berufsberechtigte sind berechtigt, einen bereits übernommenen Auftrag zurückzulegen, wenn ein wichtiger Grund vorliegt. Wichtige Gründe sind insbesondere
+- 1. die sich nachträglich ergebende Unerfüllbarkeit des Auftrages oder
+- 2. die Verhinderung durch eine Krankheit oder
+- 3. die sich nachträglich ergebende Feststellung, dass der Auftraggeber bewusst unrichtige oder unvollständige Unterlagen zur Verfügung gestellt hat.
+(3) Berufsberechtigte sind berechtigt, die ihnen erteilten Auskünfte und übergebenen Unterlagen des Auftraggebers, insbesondere Zahlenangaben, als richtig und vollständig anzusehen.
+(4) Berufsberechtigte sind verpflichtet, die übernommenen Angelegenheiten, Aufgaben, Vertretungen und Verteidigungen gesetzmäßig zu führen und die Rechte des Auftraggebers gegen jedermann mit Treue und Nachdruck zu verfolgen. Sie sind im Rahmen ihrer Aufträge befugt, alle ihren Auftraggebern zur Verfügung stehenden gesetzmäßigen Angriffs- und Verteidigungsmittel zu gebrauchen.
+(5) Beruft sich ein Bilanzbuchhalter im beruflichen Verkehr auf die ihm erteilte Bevollmächtigung, so ersetzt diese Berufung den urkundlichen Nachweis.
+(6) Vereinbarungen in Allgemeinen Geschäftsbedingungen über einen generellen Haftungsausschluss sind unzulässig.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40155954","since":"2014-01-01"} -->
+
+**Interdisziplinäre Zusammenarbeit – Werkverträge**
+§ 37. Berufsberechtigte sind berechtigt, Angehörige anderer selbständiger Berufe für einzelne bestimmte und übliche Aufgaben durch Werkvertrag heranzuziehen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40155955","since":"2014-01-01"} -->
+
+**Andere Tätigkeiten**
+§ 38. Berufsberechtigte sind berechtigt, auch andere Tätigkeiten selbständig oder unselbständig auszuüben.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40155956","since":"2014-01-01"} -->
+
+**Verschwiegenheitspflicht**
+§ 39. (1) Berufsberechtigte sind zur Verschwiegenheit über die ihnen anvertrauten Angelegenheiten verpflichtet. Für diese Verschwiegenheitspflicht ist es ohne Bedeutung, ob die Kenntnis dieser Umstände und Tatsachen auch anderen Personen zugänglich ist oder nicht.
+(2) Die Verschwiegenheitspflicht der Berufsberechtigten erstreckt sich auch auf persönliche Umstände und Betriebs- oder Geschäftsgeheimnisse, die ihnen bei Durchführung erteilter Aufträge oder im Zuge eines behördlichen, nicht öffentlichen Verfahrens in Ausübung ihres Berufes als solche bekanntgeworden sind.
+(3) Hinsichtlich der Befreiung eines Berufsberechtigten zur Ablegung eines Zeugnisses, zur Einsichtgewährung in Geschäftspapiere oder zur Erteilung von Auskünften im Verwaltungs-, Abgaben-, Zivil- und Strafverfahren sind in Ansehung dessen, was dem Berufsberechtigten in Ausübung seines Bilanzbuchhaltungsberufes bekannt geworden ist, die für Wirtschaftstreuhänder geltenden Bestimmungen anzuwenden, jedoch mit der Maßgabe, dass im Abgabenverfahren vor den Finanzbehörden einem Berufsberechtigten die gleichen Rechte wie einem Rechtsanwalt zustehen.
+(4) Die Verschwiegenheitspflicht entfällt, wenn und insoweit
+- 1. Melde- und Auskunftspflichten im Rahmen der Bestimmungen der Richtlinie 91/308/EWG zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche, in der Fassung der Richtlinie 2001/97/EG, und den damit im Zusammenhang erlassenen Umsetzungsmaßnahmen bestehen oder
+- 2. der Auftraggeber den Berufsberechtigten ausdrücklich von dieser Pflicht entbunden hat.
+(5) Die Bestimmungen der Abs. 1 bis 4 gelten sinngemäß für die Erfüllungsgehilfen der Berufsberechtigten, Gesellschafter, Aufsichtsräte, Prokuristen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40155957","since":"2014-01-01"} -->
+
+**Stellvertretung – Bestellungsverpflichtung**
+§ 40. (1) Berufsberechtigte natürliche Personen sind verpflichtet, bei voraussichtlich länger dauernder Verhinderung einen Berufsberechtigten zum Stellvertreter zu bestellen.
+(2) Die Bestellung ist der Behörde unverzüglich bekanntzugeben.
+(3) Eine Vertretung ist nur insoweit zulässig, als der Vertreter über die erforderlichen Berufsbefugnisse verfügt.
+(4) Überschreitet die Dauer der Vertretung ein Jahr, so hat der Vertretene bei der Behörde um Genehmigung anzusuchen. Eine Genehmigung ist dann zu verweigern, wenn die Verhinderung an der persönlichen Berufsausübung nicht mehr gegeben ist. Bei Unterlassung der Einholung der Genehmigung hat die Behörde die Berufsberechtigung des Vertretenen mit Bescheid zu widerrufen.
+(5) Erfolgt die Bestellung des Stellvertreters mit Zustimmung des Auftraggebers, so haftet der Vertretene diesem nur nach Maßgabe des § 1010 ABGB zweiter Satz. Andernfalls gelten für die Haftung des Vertretenen die Grundsätze des Werkvertrages.
+(6) Die Behörde hat bei voraussichtlich länger dauernder Verhinderung einen Kanzleikurator zu bestellen:
+- 1. auf Antrag des Vertretenen oder
+- 2. von Amtswegen, wenn der Verpflichtung gemäß Abs. 1 nicht nachgekommen wird.
+(7) Die Bestellung hat durch die Behörde mit Bescheid zu erfolgen.
+(8) Der gemäß Abs. 6 bestellte Kanzleikurator hat
+- 1. die Kanzlei des Vertretenen im vollen Umfang unter eigener Verantwortung mit dem Hinweis auf seine Funktion als Kanzleikurator und im Namen und auf Rechnung des Vertretenen zu betreuen,
+- 2. im Fall des Abs. 6 Z 1 die Weisungen des zu vertretenden Berufsberechtigten und im Fall des Abs. 6 Z 2 die Weisungen der Behörde bei Ausübung seiner Funktion als Kanzleikurator einzuhalten,
+- 3. seine eigenen beruflichen Tätigkeiten von den Tätigkeiten für die zu verwaltende Kanzlei streng zu trennen und sowohl bei Beginn als auch bei Beendigung seiner Tätigkeit eine Vermögensaufstellung zu verfassen und
+- 4. eine Versicherung, welche die Tätigkeit der betreuten Kanzlei umfasst, nachzuweisen.
+(9) Im Falle der persönlichen Wiederaufnahme der Berufstätigkeit nach mehr als sieben Jahre dauernder Verhinderung oder Abwesenheit hat die Behörde die weitere Ausübung der Berufstätigkeit von der neuerlichen Ablegung der mündlichen Fachprüfung abhängig zu machen, wenn der Abwesende in dieser Zeit nicht überwiegend beruflich fachlich tätig war.
+(10) Der gemäß Abs. 6 bestellte Kanzleikurator hat Anspruch auf Entlohnung. Die Höhe der Entlohnung richtet sich
+- 1. nach der Vereinbarung mit dem zu vertretenden Berufsberechtigten oder
+- 2. bei Nichtzustandekommen einer Vereinbarung nach der Festsetzung der Behörde in einem 65% nicht übersteigenden Anteil an der Betriebsleistung der betreuten Kanzlei.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40155958","since":"2014-01-01"} -->
+
+**Ruhen der Befugnis**
+§ 41. (1) Berufsberechtigte sind berechtigt, auf ihre Befugnis zur selbständigen Ausübung ihres Bilanzbuchhaltungsberufes vorübergehend mit der Rechtsfolge zu verzichten, dass hierdurch Ruhen der Berufsbefugnis eintritt.
+(2) Der Eintritt des Ruhens ist der Behörde unverzüglich schriftlich anzuzeigen.
+(3) Bilanzbuchhalter, Buchhalter und Personalverrechner sind nicht verpflichtet, während des Ruhens ihrer Berufsberechtigung die Vermögensschaden-Haftpflichtversicherung aufrecht zu halten.
+(4) Die Beendigung des Ruhens ist der Behörde unverzüglich schriftlich anzuzeigen. Der schriftlichen Anzeige auf Beendigung des Ruhens sind die Belege zum Nachweis der Erfüllung der allgemeinen Voraussetzungen gemäß § 7 Abs. 1 anzuschließen.
+(5) Die Behörde ist verpflichtet, umgehend den Eintritt und das Ende des Ruhens im Register zu veröffentlichen.
+(6) Die Behörde hat die Wiederaufnahme der Berufstätigkeit zu untersagen, wenn
+- 1. keine Belege gemäß Abs. 4 vorgelegt werden oder
+- 2. die allgemeinen Voraussetzungen gemäß § 7 Abs. 1 nicht vorliegen oder
+- 3. im Falle der persönlichen Wiederaufnahme der Berufstätigkeit durch eine natürliche Person nach mehr als siebenjährigem Ruhen.
+(7) Von einer Untersagung ist im Fall des Abs. 6 Z 3 abzusehen, wenn der Berufsberechtigte in dieser Zeit überwiegend beruflich fachlich tätig war.
+(8) Im Falle der persönlichen Wiederaufnahme der Berufstätigkeit durch eine natürliche Person nach mehr als siebenjährigem Ruhen hat die Behörde diese Wiederaufnahme von der Ablegung der mündlichen Fachprüfung abhängig zu machen, wenn der Berufsberechtigte in dieser Zeit nicht überwiegend facheinschlägig gearbeitet hat.
+(9) Über die Untersagung der Wiederaufnahme ist ein schriftlicher Bescheid zu erlassen. Dieser Bescheid ist dem Berufsberechtigten zu eigenen Handen zuzustellen.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40155959","since":"2014-01-01"} -->
+
+**Weitere Meldepflichten**
+§ 42. Berufsberechtigte sind verpflichtet, der Behörde binnen einem Monat schriftlich sämtliche Änderungen, welche die Voraussetzungen für die öffentliche Bestellung oder die Anerkennung betreffen, zu melden.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40155960","since":"2014-01-01"} -->
+
+**2. Abschnitt**
+**Maßnahmen zur Verhinderung der Geldwäsche und der Terrorismusfinanzierung**
+**Allgemeines**
+§ 43. (1) Die Bestimmungen dieses Abschnittes setzen für den Bereich der Bilanzbuchhaltungsberufe um:
+- 1. die 3. Geldwäsche-RL 2005/60/EG zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung ABl. Nr. L 309 vom 25.11.2009, S. 15 (im Folgenden: 3. Geldwäsche-RL) und
+- 2. die Empfehlungen der Arbeitsgruppe „Financial Action Task Force“ (FATF) auf dem Gebiet der Geldwäsche und der Terrorismusfinanzierung, insoweit diese über die 3. Geldwäsche-RL hinausgehende Anforderungen aufstellen.
+(2) Zuständige Behörde für Meldungen im Sinne dieses Abschnittes ist die Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002).
+(3) Berufsberechtigte sind verpflichtet, Sorgfaltspflichten gemäß den Bestimmungen dieses Abschnittes zu setzen:
+- 1. bei Begründung einer Geschäftsbeziehung oder
+- 2. bei Abwicklung gelegentlicher Transaktionen in Höhe von 15 000 Euro oder mehr, und zwar unabhängig davon, ob die Transaktion in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung zu bestehen scheint, getätigt wird, oder
+- 3. bei Verdacht auf Geldwäsche oder Terrorismusfinanzierung oder
+- 4. bei Zweifel an der Echtheit oder der Richtigkeit oder der Angemessenheit von Kundenidentifikationsdaten.
+(4) Von der Begründung einer Geschäftsbeziehung im Sinne dieses Abschnittes ist auszugehen, wenn über eine kostenlose Erstberatung hinaus weitere Dienste oder Aufträge erfolgen.
+(5) In den Fällen des Abs. 3 Z 3 und 4 sind die Sorgfaltspflichten ungeachtet etwaiger Ausnahmeregelungen, Befreiungen oder Schwellenwerte zu setzen.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40155961","since":"2014-01-01"} -->
+
+**Sorgfaltspflichten**
+§ 44. (1) Die Sorgfaltspflichten umfassen jedenfalls:
+- 1. die Feststellung und Überprüfung der Identität des Auftraggebers auf der Grundlage von Dokumenten, Daten und Informationen, die von einer glaubwürdigen und unabhängigen Quelle stammen, wobei die Vorlage eines aktuellen amtlichen Lichtbildausweises zur Identitätsfeststellung ausreicht,
+- 1a. bei Handeln des Auftraggebers als Vertreter eines Dritten die Überprüfung der Vertretungsbefugnis des Vertreters,
+- 2. die Identifizierungspflicht betreffend den wirtschaftlichen Eigentümer,
+- 3. die Vorlage beweiskräftiger aktueller Dokumente wie beispielsweise ein Firmenbuchauszug, wenn der Auftraggeber ein Unternehmen, eine Gesellschaft oder eine sonstige juristische Person ist, wobei jedenfalls amtliche Lichtbildausweise der vertretungsbefugten Personen der Gesellschaft in vertretungsbefugter Zusammensetzung vorzulegen sind,
+- 4. die Überprüfung der Identität des wirtschaftlichen Eigentümers unter Ergreifung risikobasierter und angemessener Maßnahmen, wobei die Maßnahmen insbesondere die Eigentums- und Kontrollstruktur des Auftraggebers verständlich machen sollen,
+- 5. die Einholung von Informationen über Zweck und angestrebte Art der Geschäftsbeziehung,
+- 6. das Ergreifen risikobasierter und angemessener Maßnahmen, um eine kontinuierliche Überwachung der Geschäftsbeziehung, einschließlich einer Überprüfung der im Verlauf der Geschäftsbeziehung abgewickelten Transaktionen, durchzuführen, um sicherzustellen, dass diese mit den Kenntnissen der über den Auftraggeber, seine Geschäftstätigkeit und sein Risikoprofil, einschließlich erforderlichenfalls der Herkunft der Geld- oder Finanzmittel, kohärent sind, und Gewähr zu leisten, dass die jeweiligen Dokumente, Daten oder Informationen stets aktualisiert werden,
+- 7. die Durchführung von Verfahren zur Feststellung, ob es sich bei dem Auftraggeber um eine politisch exponierte Person handelt und
+- 8. eine erhöhte und besondere Aufmerksamkeit insbesondere auf jenen Tätigkeiten und Transaktionen, deren Art es besonders nahe legen, dass sie mit Geldwäsche oder Terrorismusfinanzierung zusammenhängen könnten, insbesondere komplexe oder unüblich große Transaktionen sowie alle unüblichen Muster von Transaktionen ohne offensichtlichen wirtschaftlichen oder erkennbaren rechtmäßigen Zweck. In solchen Fällen ist soweit wie möglich der Hintergrund und der Zweck solcher Transaktionen zu prüfen und die Ergebnisse schriftlich aufzuzeichnen und für die zuständigen Behörden aufzubewahren.
+(2) Wirtschaftlicher Eigentümer sind die natürlichen Personen, in deren Eigentum oder unter deren Kontrolle der Auftraggeber steht, oder die natürliche Person, in deren Auftrag eine Transaktion oder Tätigkeit ausgeführt wird. Dies umfasst:
+- 1) bei Gesellschaften:
+  - a) natürliche Personen, in deren Eigentum oder unter deren Kontrolle eine Rechtsperson über das direkte oder indirekte Halten oder Kontrollieren eines Anteils von mindestens 25vH plus einer Aktie an Aktien oder Stimmrechten einschließlich Beteiligungen in Form von Inhaberaktien steht, sofern es sich nicht um eine auf einem geregelten Markt notierte Gesellschaft handelt, die dem Gemeinschaftsrecht entsprechenden Offenlegungsanforderungen bzw. gleichwertigen internationalen Standards unterliegt, oder
+  - b) natürliche Personen, die auf andere Weise die Kontrolle über die Geschäftsleitung einer Rechtsperson ausüben, oder
+- 2) bei Rechtspersonen, wie beispielsweise Stiftungen, und bei rechtsgeschäftlichen Vereinbarungen, wie beispielsweise Treuhandschaften, die Gelder verwalten oder verteilen:
+  - a) natürliche Personen – sofern die künftigen Begünstigten bereits bestimmt wurden – die Begünstigte von 25vH oder mehr des Vermögens einer Rechtsperson oder rechtsgeschäftlichen Vereinbarung sind, oder
+  - b) die Gruppe von Personen – sofern die Einzelpersonen, die Begünstigte der Rechtsperson oder rechtsgeschäftlichen Vereinbarung sind, noch nicht bestimmt wurden – in deren Interesse hauptsächlich die Rechtsperson oder rechtsgeschäftliche Vereinbarung wirksam ist oder errichtet wurde, oder
+  - c) natürliche Personen, die eine Kontrolle über 25vH oder mehr des Vermögens einer Rechtsperson oder rechtsgeschäftlichen Vereinbarung ausüben.
+(3) Der Umfang der in Abs. 1 Z 4 und 6 angeführten Sorgfaltspflichten hat auf einer dem gesamthaft erkennbaren Risiko der Geschäftsbeziehung entsprechenden Grundlage zu erfolgen. Hiebei sind Art des Auftraggebers, der Geschäftsbeziehung, der erbrachten Dienstleistung oder der Transaktion in Hinblick auf die Risiken der Geldwäsche und der Terrorismusfinanzierung in angemessener Weise zu berücksichtigen.
+(4) Eine Feststellung und Überprüfung der Identität des Auftraggebers gemäß Abs. 1 Z 1 und 2 hat vor der Begründung einer Geschäftsbeziehung oder der Abwicklung einer Transaktion zu erfolgen. Dies kann während der Begründung einer Geschäftsbeziehung abgeschlossen werden, wenn es
+- 1. zur Vermeidung einer Unterbrechung des normalen Geschäftsablaufes erforderlich ist und
+- 2. ein geringes Risiko der Geldwäsche oder der Terrorismusfinanzierung besteht. In diesem Fall sind die diesbezüglichen Verfahren unverzüglich nach dem ersten Kontakt abzuschließen.
+(5) Ist die Einhaltung der in Abs. 1 angeführten Sorgfaltspflichten nicht möglich, darf eine Geschäftsbeziehung nicht begründet bzw. eine Transaktion nicht abgewickelt werden. Bestehende Geschäftsbeziehungen sind in diesem Fall zu beenden. Zudem hat eine Meldung an die Behörde zu erfolgen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40155962","since":"2014-01-01"} -->
+
+**Vereinfachte Sorgfaltspflichten**
+§ 45. Berufsberechtigte können geringere Maßnahmen als die in § 44 Abs. 1 Z 3, 4 und 5 festgelegten Pflichten in den folgenden Fällen vorbehaltlich einer Beurteilung als geringes Risiko der Geldwäsche und Terrorismusfinanzierung anwenden, wenn es sich bei dem Auftraggeber handelt um:
+- 1. ein Kredit- oder Finanzinstitut gemäß § 1 Abs. 1 und 2 des Bankwesengesetzes, BGBl. Nr. 532/1993 bzw. gemäß Art. 3 der 3. Geldwäsche-RL oder ein in einem Drittland ansässiges Kredit- oder Finanzinstitut handelt, das dort gleichwertigen Pflichten wie den in der 3. Geldwäsche-RL vorgesehenen Pflichten unterworfen ist und einer Aufsicht in Bezug auf deren Einhaltung unterliegt, oder
+- 2. eine börsennotierte Gesellschaft, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsennotierte Gesellschaften aus Drittländern, die gemäß einer auf Grund des § 85 Abs. 10 des Börsegesetzes 1989, BGBl. Nr. 555, durch die Finanzmarktaufsicht zu erlassenden Verordnung Offenlegungsanforderungen unterliegen, die dem Gemeinschaftsrecht entsprechen oder mit diesem vergleichbar sind, oder
+- 3. inländische Behörden oder
+- 4. Behörden oder öffentliche Einrichtungen,
+  - a) wenn diese auf der Grundlage des Vertrags über die Europäische Union, der Verträge zur Gründung der Europäischen Gemeinschaften oder des Sekundärrechts der Gemeinschaft mit öffentlichen Aufgaben betraut wurden,
+  - b) deren Identität öffentlich nachprüfbar und transparent ist und zweifelsfrei feststeht,
+  - c) deren Tätigkeiten und Rechnungslegungspraktiken transparent sind, und
+  - d) wenn diese entweder gegenüber einem Organ der Gemeinschaft oder den Behörden eines Mitgliedstaats rechenschaftspflichtig sind oder bei ihnen anderweitige Kontroll- und Gegenkontrollmechanismen zur Überprüfung ihrer Tätigkeit bestehen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40155963","since":"2014-01-01"} -->
+
+**Verstärkte Sorgfaltspflichten**
+§ 46. (1) Für Geschäftsbeziehungen, bei welchen ihrem Wesen nach ein erhöhtes Risiko der Geldwäsche oder der Terrorismusfinanzierung bestehen kann, sind zusätzlich zu den in den §§ 44 und 45 genannten Sorgfaltspflichten verstärkte Sorgfaltspflichten anzuwenden und die Geschäftsbeziehung einer verstärkten kontinuierlichen Überwachung zu unterziehen. Diese sind auf Grundlage einer risikoorientierten Beurteilung festzulegen. Insbesondere in den folgenden Fällen sind verstärkte Sorgfaltspflichten anzuwenden:
+- 1. War der Auftraggeber zur Feststellung der Identität nicht anwesend (Ferngeschäft), sind spezifische und angemessene Maßnahmen zu ergreifen, indem sie beispielsweise eine oder mehrere der folgenden Maßnahmen anwenden:
+  - a) Ein Auftragsschreiben wird an die angegebene Adresse des Auftraggebers mit eingeschriebener Briefsendung zugestellt. Der Auftraggeber ist aufzufordern,
+    - aa) dem rückzuübermittelnden Auftragsschreiben eine leserliche Kopie eines amtlichen Lichtbildausweises beizulegen, anhand derer die Daten des Auftraggebers überprüft werden können und
+    - bb) eine schriftliche Bestätigung einer verlässlichen Gewährspersonen über die Richtigkeit der übermittelten Kopie beizulegen. Verlässliche Gewährspersonen in diesem Sinn sind Gerichte und sonstige staatliche Behörden, Notare, Rechtsanwälte und Kreditinstitute, sofern sie nicht ihren amtlichen Wirkungsbereich, Sitz oder Wohnsitz in einem Nicht-Kooperationsstaat haben,
+  - b) anlässlich des Einleitens der Transaktion erfolgt die erste Zahlung über ein Konto, das im Namen des Auftraggebers bei einem Kreditinstitut im Sinne des § 40 Abs. 8 des Bankwesengesetzes, BGBl. Nr. 532/1993, eröffnet wurde; diesfalls müssen ihnen jedoch jedenfalls Name, Geburtsdatum und Adresse des Auftraggebers, bei juristischen Personen die Firma und der Sitz bekannt sein und ihnen Kopien von Dokumenten des Auftraggebers vorliegen, aufgrund derer die Angaben des Auftraggebers bzw. seiner vertretungsbefugten natürlichen Person glaubhaft nachvollzogen werden können. Anstelle dieser Kopien ist es ausreichend, wenn eine schriftliche Bestätigung des Kreditinstitutes vorliegt, über das die erste Zahlung abgewickelt werden soll, dass der Auftraggeber im Sinne des § 40 Abs. 1, 2, 2a und 2e des Bankwesengesetzes, BGBl. Nr. 532/1993, oder Art. 8 Abs. 1 lit. a bis c der 3. Geldwäsche-RL identifiziert wurde, oder
+  - c) die Identität wird durch eine qualifizierte elektronische Signatur gemäß § 2 Z 3a des Signaturgesetzes, BGBl. I Nr. 190/1999, nachgewiesen.
+- 2. Hinsichtlich Transaktionen oder Geschäftsbeziehungen mit Bezug zu politisch exponierten Personen von anderen Mitgliedstaaten oder von Drittländern, wobei diesen Personen solche gleichzuhalten sind, die erst im Laufe der Geschäftsbeziehung politisch exponierte Personen werden, sind folgende Maßnahmen zu ergreifen:
+  - a) Einhaltung angemessener und risikobasierter Verfahren zur Bestimmung, ob es sich bei dem Auftraggeber um eine politisch exponierte Person handelt,
+  - b) Aufnahme der Geschäftsbeziehung durch den Berufsberechtigten selbst bzw. im Falle von Gesellschaften durch Berufsberechtigte in vertretungsbefugter Zusammensetzung,
+  - c) Ergreifung angemessener Maßnahmen zur Bestimmung der Herkunft – sowohl mittelbar als auch unmittelbar – des Vermögens und der Gelder, die im Rahmen der Geschäftsbeziehung oder der Transaktion eingesetzt werden,
+  - d) Unterziehen der Geschäftsbeziehung unter eine verstärkte laufende Überwachung und
+  - e) Einholung der Zustimmung der Führungsebene, bevor Geschäftsbeziehungen mit politisch exponierten Personen aufgenommen werden können.
+- 3. Politisch exponierte Personen sind diejenigen natürlichen Personen, die wichtige öffentliche Ämter ausüben und deren unmittelbare Familienmitglieder oder ihnen bekanntermaßen nahe stehende Personen; unbeschadet der im Rahmen der verstärkten Sorgfaltspflichten gegenüber Auftraggeber auf risikobezogener Grundlage getroffenen Maßnahmen sind die Berufsberechtigten jedoch nicht verpflichtet, eine Person, die seit mindestens einem Jahr keine wichtigen öffentlichen Ämter mehr ausübt, als politisch exponiert zu betrachten.
+  - a) „Wichtige öffentliche Ämter“ hiebei sind die folgenden Funktionen:
+    - aa) Staatschefs, Regierungschefs, Minister, stellvertretende Minister und Staatssekretäre;
+    - bb) Parlamentsmitglieder;
+    - cc) Mitglieder von obersten Gerichten, Verfassungsgerichten oder sonstigen hochrangigen Institutionen der Justiz, gegen deren Entscheidungen, von außergewöhnlichen Umständen abgesehen, kein Rechtsmittel eingelegt werden kann;
+    - dd) Mitglieder der Rechnungshöfe oder der Vorstände von Zentralbanken;
+    - ee) Botschafter, Geschäftsträger oder hochrangige Offiziere der Streitkräfte;
+    - ff) Mitglieder der Verwaltungs-, Leitungs- oder Aufsichtsorgane staatlicher Unternehmen.
+Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Positionen bei internationalen Organisationen.
+  - b) Als „unmittelbare Familienmitglieder“ gelten:
+    - aa) Ehepartner;
+    - bb) der Partner, der nach einzelstaatlichem Recht dem Ehepartner gleichgestellt ist;
+    - cc) die Kinder und deren Ehepartner oder Partner, die nach einzelstaatlichem Recht dem Ehepartner gleichgestellt sind;
+    - dd) die Eltern.
+  - c) Als „bekanntermaßen nahe stehende Personen“ gelten folgende Personen:
+    - aa) jede natürliche Person, die bekanntermaßen mit einem Inhaber eines wichtigen öffentlichen Amtes gemeinsame wirtschaftliche Eigentümerin von Rechtspersonen, wie beispielsweise Stiftungen, oder von Trusts ist oder sonstige enge Geschäftsbeziehungen zum Inhaber eines wichtigen öffentlichen Amtes unterhält;
+    - bb) jede natürliche Person, die alleinige wirtschaftliche Eigentümerin von Rechtspersonen, wie beispielsweise Stiftungen, oder von Trusts ist, die bekanntermaßen tatsächlich zum Nutzen des Inhabers eines wichtigen öffentlichen Amtes errichtet wurden.
+(2) Jenen Leistungen und Transaktionen, die die Anonymität begünstigen könnten, ist eine besondere Aufmerksamkeit zu widmen und sind in Bezug auf diese erforderlichenfalls Maßnahmen zu ergreifen.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40155964","since":"2014-01-01"} -->
+
+**Erhöhtes Risiko – Nicht FATF konforme Länder**
+§ 47. (1) Der Bundesminister für Wirtschaft, Familie und Jugend hat durch Verordnung bezogen auf Arten von Kunden, Geschäftsbeziehungen oder Transaktionen weitere Fälle festlegen, bei denen ihrem Wesen nach ein erhöhtes Risiko der Geldwäsche oder Terrorismusfinanzierung besteht, insbesondere im Zusammenhang mit Staaten, in denen laut glaubwürdiger Quelle ein erhöhtes Risiko der Geldwäsche und der Terrorismusfinanzierung anzunehmen ist, und für diese den Berufsberechtigten zusätzlich zu den Pflichten dieses Abschnittes weitere angemessene Sorgfaltspflichten vorschreiben und die Berufsberechtigten verpflichten, diese Geschäftsbeziehung einer verstärkten kontinuierlichen Überwachung zu unterziehen.
+(2) Berufsberechtigte sind verpflichtet, auf Geschäftsbeziehungen und Transaktionen mit Personen aus und in Ländern, welche die FATF-Empfehlungen nur unzureichend umgesetzt haben, besonderes Augenmerk zu legen und jedenfalls die verstärkten Sorgfaltspflichten gemäß § 46 anzuwenden. Ist bei solchen Geschäftsbeziehungen oder Transaktionen kein offensichtlicher wirtschaftlicher oder erkennbarer rechtmäßiger Zweck feststellbar, haben die Berufsberechtigten soweit wie möglich den Hintergrund und den Zweck solcher Geschäftsbeziehungen und Transaktionen zu prüfen und die Ergebnisse schriftlich aufzuzeichnen. Die Aufzeichnungen sind im Sinne von § 51 für die zuständigen Behörden aufzubewahren.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40155965","since":"2014-01-01"} -->
+
+**Ausführung durch Dritte**
+§ 48. (1) Hinsichtlich der in § 44 Abs. 1 Z 1 bis 3 aufgezählten Sorgfaltspflichten kann auf die Erfüllung dieser Pflichten durch Dritte zurückgegriffen werden. Die endgültige Verantwortung für die Erfüllung dieser Pflichten verbleibt jedoch bei jenem Berufsberechtigten, der auf einen oder mehrere Dritte zurückgreift.
+(2) Um auf eine Erfüllung der Sorgfaltspflichten durch Dritte zurückgreifen zu können, haben diese folgende Voraussetzungen zu erfüllen:
+- 1. Sie unterliegen einer gesetzlich anerkannten obligatorischen Registrierung ihres Berufes,
+- 2. sie sind verpflichtet, den in der 3. Gelwäsche-RL vorgeschriebenen Anforderungen zu entsprechen und
+- 3. der Berufsberechtigte erhält unverzüglich die zur Erfüllung der nach den §§ 44 bis 46 normierten Sorgfaltspflichten erforderlichen Informationen, zumindest in Form von Kopien der zugrunde liegenden Dokumente.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40155966","since":"2014-01-01"} -->
+
+**Meldepflichten**
+§ 49. (1) Berufsberechtigte sind verpflichtet, die Behörde von sich aus umgehend zu informieren, wenn
+- 1. sie wissen, den Verdacht oder berechtigten Grund zu der Annahme haben, dass eine versuchte, bevorstehende, laufende oder bereits erfolgte Transaktion im Zusammenhang mit Vermögensbestandteilen, die aus einer in § 165 des Strafgesetzbuches, BGBl. Nr. 60/1974, aufgezählten strafbaren Handlung unter Einbeziehung von Vermögensbestandteilen, die aus einer strafbaren Handlung des Täters selbst herrühren, steht, oder
+- 2. sie wissen, den Verdacht oder berechtigten Grund zu der Annahme haben, dass ein Vermögensbestandteil aus einer in § 165 des Strafgesetzbuches aufgezählten strafbaren Handlung unter Einbeziehung von Vermögensbestandteilen, die aus einer strafbaren Handlung des Täters selbst herrühren oder
+- 3. sie wissen, den Verdacht oder berechtigten Grund zu der Annahme haben, dass die versuchte, bevorstehende, laufende oder bereits erfolgte Transaktion oder der Vermögensbestandteil im Zusammenhang mit einer kriminellen Vereinigung gemäß § 278 des Strafgesetzbuches oder einer terroristischen Vereinigung gemäß § 278b des Strafgesetzbuches oder einer terroristischen Vereinigung gemäß § 278c des Strafgesetzbuches oder der Terrorismusfinanzierung gemäß § 278d des Strafgesetzbuches steht, oder
+- 4. ein Kunde einem Verlangen im Zusammenhang mit der Identifizierung des wirtschaftlich Berechtigten nicht entspricht.
+(2) Berufsberechtigte haben bis zur Klärung des Sachverhalts und Äußerung durch die Behörde jede weitere Abwicklung einer Transaktion oder die Durchführung von Aufträgen, von denen sie vermuten, wissen, den Verdacht haben oder den berechtigten Grund zur Annahme haben, dass sie mit einer Geldwäsche oder einer Terrorismusfinanzierung zusammenhängen oder einer solchen dienen, zu unterlassen und diesen Umstand der Behörde gemäß Abs.1 zu melden. Darüber sind in geeigneter Weise Aufzeichnungen zu erstellen und mindestens fünf Jahre nach der Prüfung aufzubewahren.
+(3) Die Berufsberechtigten sind berechtigt, von der Behörde zu verlangen, dass diese entscheidet, ob gegen die unverzügliche Durchführung von Aufträgen Bedenken bestehen. Äußert sich die zuständige Behörde bis zum Ende des folgenden Werktages nicht, so darf der Auftrag unverzüglich durchgeführt werden.
+(4) Falls der Verzicht auf die Durchführung des Geschäfts aber nicht möglich ist oder durch einen solchen Verzicht die Ermittlung des Sachverhalts oder die Sicherstellung der Vermögenswerte erschwert oder verhindert würde, so hat der Berufsberechtigte dem Bundeskriminalamt unmittelbar danach die nötige Information zu erteilen.
+(5) Die Berufsberechtigten sowie deren leitendes Personal und deren Angestellte haben der zuständigen Behörde in allen Fällen auf Verlangen Auskünfte zu erteilen, die dieser zur Verhinderung oder zur Verfolgung von Geldwäsche erforderlich scheinen. Die Übermittlung kann durch speziell vom Berufsberechtigten beauftragte Personen erfolgen. Zur Wahrnehmung dieser Aufgaben ist die zuständige Behörde ermächtigt, von natürlichen und juristischen Personen und sonstigen Einrichtungen mit Rechtspersönlichkeit die hierfür erforderlichen Daten zu ermitteln und zu verarbeiten. Die zuständige Behörde ist ferner ermächtigt, personenbezogene Daten über Auftraggeber, die sie bei Vollziehung von Bundes- oder Landesgesetzen ermittelt haben, zu verwenden und mit Stellen anderer Staaten auszutauschen, denen die Bekämpfung von Geldwäsche und Terrorismusfinanzierung obliegt.
+(6) Eine im guten Glauben erfolgte Meldung an die Behörde stellt keine Verletzung von vertraglich oder durch Rechts- oder Verwaltungsvorschriften, insbesondere der in § 39 geregelten Beschränkungen der Informationsweitergabe dar. Eine Haftung des Berufsberechtigten oder dessen leitendes Personal oder deren Angestellten kann darin nicht begründet werden.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40155967","since":"2014-01-01"} -->
+
+**Verbot der Informationsweitergabe**
+§ 50. (1) Berufsberechtigte sowie deren leitendes Personal und deren Angestellte haben die Erstattung einer Meldung an die Behörde und alle damit im Zusammenhang stehenden Vorgänge gegenüber dem Auftraggeber und Dritten geheim zu halten.
+(2) Das Verbot gemäß Abs. 1 steht einer Informationsweitergabe an ausländische Berufsberechtigte in Mitgliedstaaten oder in Drittländern, in denen der 3. Geldwäsche-RL gleichwertige Anforderungen gelten, nicht entgegen, wenn diese in derselben Gesellschaft oder im Rahmen eines Netzwerkes tätig sind. Unter Netzwerk ist dabei eine umfassendere Struktur zu verstehen, der diese Berufsberechtigten angehören, die über gemeinsame Eigentümer oder eine gemeinsame Leitung oder über eine gemeinsame Kontrolle in Bezug auf die Einhaltung der Vorschriften zur Verhinderung der Geldwäsche und der Terrorismusfinanzierung verfügt.
+(3) Informationen dürfen ausschließlich zum Zwecke der Verhinderung der Geldwäsche und der Terrorismusfinanzierung an andere, auch ausländische, Berufsberechtigte weitergegeben werden, sofern es sich um denselben Auftraggeber und dieselbe Transaktion handelt, an der diese Berufsberechtigten beteiligt sind. Im Falle der Informationsweitergabe an einen ausländischen Berufsberechtigten darf dies nur unter der Voraussetzung erfolgen, dass dieser der 3. Geldwäsche-RL gleichwertigen Anforderungen unterliegt und dieser auch gleichwertigen Verpflichtungen in Bezug auf die berufliche Verschwiegenheitspflicht und den Schutz personenbezogener Daten unterliegt.
+(4) Das Bemühen, einen Auftraggeber davon abzuhalten, eine rechtswidrige Handlung zu begehen, gilt nicht als Informationsweitergabe im Sinne des Abs. 1.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40155968","since":"2014-01-01"} -->
+
+**Aufbewahrungspflichten**
+§ 51. Berufsberechtigte haben aufzubewahren:
+- 1. Unterlagen, die einer Identifizierung dienen, zumindest fünf Jahre nach dem letzten Geschäftsfall mit dem Auftraggeber und
+- 2. von sämtlichen Transaktionen und Geschäftsbeziehungen Belege und Aufzeichnungen, zumindest fünf Jahre nach deren Durchführung.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR40155969","since":"2014-01-01"} -->
+
+**Innerorganisatorische Maßnahmen**
+§ 52. (1) Berufsberechtigte müssen zur Verhinderung von Geldwäsche und Terrorismusfinanzierung geeignete Maßnahmen treffen. Sie haben insbesondere
+- 1. angemessene und geeignete Strategien und Verfahren einzuführen für:
+  - a) Die Einhaltung der Sorgfaltspflichten gegenüber Kunden,
+  - b) Verdachtsmeldungen,
+  - c) die Aufbewahrung von Aufzeichnungen,
+  - d) die Risikobewertung und das Risikomanagement in Bezug auf Geschäftsbeziehungen und Transaktionen und
+  - e) geeignete Kontroll- und Informationssysteme in ihren Kanzleien sowie
+- 2. das in ihrer Kanzlei befasste Personal
+  - a) mit den Bestimmungen, die der Verhinderung und der Bekämpfung der Geldwäsche und der Terrorismusfinanzierung dienen, nachweislich vertraut zu machen und
+  - b) in besonderen Fortbildungsprogrammen zu schulen.
+(2) In Gesellschaften ist ein gesetzlicher Vertreter als Beauftragter für Fragen der Geldwäsche und Terrorismusfinanzierung einzurichten. Dieser ist für die Einhaltung der Bestimmungen des Abs. 1 verantwortlich.
+(3) Bereits bei Einstellung von Personal ist dieses einer Überprüfung im Hinblick auf Geldwäsche und Terrorismusfinanzierung zu unterziehen.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR40155970","since":"2014-01-01"} -->
+
+**5. Hauptstück**
+**Suspendierung – Endigung – Verwertung**
+**1. Abschnitt**
+**Suspendierung**
+**Voraussetzungen**
+§ 53. (1) Die Behörde hat die Ausübung eines Bilanzbuchhaltungsberufes vorläufig zu untersagen bei
+- 1. Verlust der vollen Handlungsfähigkeit oder
+- 2. Vorliegen einer rechtswirksamen Anklageschrift gemäß den §§ 210 bis 215 der Strafprozessordnung 1975, BGBl. Nr. 631, wegen des Verdachtes
+  - a) einer mit Vorsatz begangenen strafbaren Handlung, die mit mehr als dreimonatiger Freiheitsstrafe bedroht ist, oder
+  - b) einer mit Bereicherungsvorsatz begangenen gerichtlich strafbaren Handlung oder
+  - c) eines gerichtlich strafbaren Finanzvergehens oder
+- 3. Verhängung der Untersuchungshaft wegen des Verdachtes einer der in Z 2 lit. a bis c aufgezählten Handlungen oder
+- 4. rechtskräftiger Eröffnung eines Insolvenzverfahrens oder
+- 5. bei Nichteröffnung oder Aufhebung eines Insolvenzverfahrens mangels kostendeckenden Vermögens oder
+- 6. fehlender Vermögensschaden-Haftpflichtversicherung.
+(2) Von einer Suspendierung ist in den Fällen des Abs. 1 Z 2 abzusehen, wenn die ordnungsgemäße Berufsausübung nicht gefährdet ist.
+(3) Über die Suspendierung ist ein schriftlicher Bescheid zu erlassen. Der Bescheid über die Suspendierung ist dem Berufsberechtigten zu eigenen Handen zuzustellen. Im Fall des Abs. 1 Z 1 und bei Gesellschaften ist der Bescheid dem gesetzlichen Vertreter zuzustellen.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR40155971","since":"2014-01-01"} -->
+
+**Aufhebung der Suspendierung**
+§ 54. Die Behörde hat die Suspendierung auf Antrag aufzuheben, wenn der Grund für eine Untersagung nicht mehr gegeben ist.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR40155972","since":"2014-01-01"} -->
+
+**2. Abschnitt**
+**Erlöschen der Berechtigung**
+**Allgemeines**
+§ 55. Die Berechtigung zur selbständigen Ausübung eines Bilanzbuchhaltungsberufes erlischt durch
+- 1. Verzicht oder
+- 2. Widerruf der öffentlichen Bestellung oder
+- 3. Widerruf der Anerkennung oder
+- 4. Tod oder
+- 5. Auflösung der Gesellschaft.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR40155973","since":"2014-01-01"} -->
+
+**Verzicht**
+§ 56. (1) Berufsberechtigte sind berechtigt, auf ihre Berechtigung zur selbständigen Ausübung ihres Bilanzbuchhaltungsberufes zu verzichten.
+(2) Der Verzicht auf die Berechtigung zur selbständigen Ausübung eines Bilanzbuchhaltungsberufes ist der Behörde schriftlich zu erklären.
+(3) Der Verzicht wird mit dem Datum wirksam, welches der Berufsberechtigte bestimmt hat, frühestens jedoch mit jenem Tag, an dem die Verzichtserklärung der Behörde zugekommen ist.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR40155974","since":"2014-01-01"} -->
+
+**Widerruf der öffentlichen Bestellung**
+§ 57. (1) Die Behörde hat eine durch öffentliche Bestellung erteilte Berechtigung zur selbständigen Ausübung eines Bilanzbuchhaltungsberufes zu widerrufen, wenn eine der allgemeinen Voraussetzungen für die öffentliche Bestellung nicht mehr gegeben ist.
+(2) Über den Widerruf der Bestellung ist ein schriftlicher Bescheid zu erlassen.
+(3) Vom Widerruf der öffentlichen Bestellung ist in den Fällen des § 8 Z 1 lit. d abzusehen, wenn eine ordnungsgemäße Berufsausübung nicht gefährdet ist und die Folgen des Vergehens unbedeutend sind.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40155975","since":"2014-01-01"} -->
+
+**Widerruf der Anerkennung**
+§ 58. (1) Die Behörde hat eine durch Anerkennung erteilte Berechtigung zur Ausübung eines Bilanzbuchhaltungsberufes zu widerrufen, wenn eine der Anerkennungsvoraussetzungen nicht mehr gegeben ist.
+(2) Vor Widerruf einer Anerkennung hat die Behörde die Gesellschaft aufzufordern, einen den Widerruf begründenden Umstand innerhalb einer Frist von sechs Monaten, in den Fällen des § 28 Abs. 2 unverzüglich, zu beseitigen.
+(3) Über den Widerruf ist ein schriftlicher Bescheid zu erlassen.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR40155976","since":"2014-01-01"} -->
+
+**Streichung – Veröffentlichung**
+§ 59. Auf Grund des Erlöschens der Berechtigung hat die Streichung aus dem Register der Behörde zu erfolgen.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40155977","since":"2014-01-01"} -->
+
+**3. Abschnitt**
+**Verwertung**
+**Fortführungsrecht**
+§ 60. Zur Fortführung der Kanzlei eines verstorbenen Berufsberechtigten gelten die Bestimmungen der §§ 41 bis 45 der Gewerbeordnung 1994, BGBl. Nr. 194, mit der Maßgabe, dass anstelle der Bezirksverwaltungsbehörde die Behörde tritt.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR40155978","since":"2014-01-01"} -->
+
+**6. Hauptstück**
+**Verwaltungsübertretungen**
+**Strafbestimmungen**
+§ 61. (1) Eine mit einer Geldstrafe bis zu 20 000 Euro zu bestrafende Verwaltungsübertretung begeht, wer
+- 1. eine der in §§ 2 bis 4 angeführten Tätigkeiten selbständig ausübt oder anbietet, ohne die dafür erforderliche Berechtigung zu besitzen, oder
+- 2. der Verpflichtung zur Verschwiegenheit gemäß § 39, ohne davon entbunden zu sein, zuwiderhandelt oder
+- 4. eine in den §§ 44 bis 47 und in den §§ 50 bis 52 oder eine in der Ausübungsrichtlinie gemäß § 34 normierte Pflicht betreffend Maßnahmen zur Verhinderung von Geldwäsche und Terrorismusbekämpfung verletzt oder
+- 5. der Verpflichtung zur Führung der Berufsbezeichnung gemäß § 71 Abs. 3 zuwiderhandelt oder
+- 6. den Informationspflichten gemäß § 71 Abs. 4 nicht oder nicht vollständig nachkommt.
+(2) Wer es entgegen der Bestimmung des § 49 unterlässt, die Behörde umgehend zu informieren oder die erforderlichen Auskünfte zu erteilen oder Unterlagen herauszugeben, begeht eine mit einer Geldstrafe bis zu 30 000 Euro zu bestrafende Verwaltungsübertretung.
+(3) Wer die Verpflichtung zum Nachweis der Fortbildungspflicht gemäß § 33 Abs. 3 wiederholt verletzt, begeht eine mit einer Geldstrafe bis zu 5 000 Euro zu bestrafende Verwaltungsübertretung.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR40155979","since":"2014-01-01"} -->
+
+**2. Teil**
+**Berufsvergehen – Disziplinarrecht**
+**Anwendung der Gewerbeordnung 1994 und des Wirtschaftstreuhandberufsgesetzes**
+§ 62. Berufsberechtigte unterliegen zusätzlich zu den Bestimmungen der Verordnung gemäß § 34 den Ausübungs- und Standesregeln gemäß § 69 der Gewerbeordnung 1994, BGBl. Nr. 194. Beruft sich ein Bilanzbuchhalter im beruflichen Verkehr gegenüber den Abgabenbehörden des Bundes fälschlich auf eine ihm erteilte Bevollmächtigung, sind die disziplinarrechtlichen Bestimmungen des 2. Teiles des Wirtschaftstreuhandberufsgesetzes, BGBl. I Nr. 158/1999, sinngemäß anzuwenden. Zuständig dafür ist die Behörde.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR40155980","since":"2014-01-01"} -->
+
+**3. Teil**
+**Vollzug**
+**Behörden – Verfahren – Register**
+§ 63. (1) Die in diesem Gesetz geregelten Aufgaben sind, sofern nicht anderes bestimmt ist, im übertragenen Wirkungsbereich von der Wirtschaftskammer Österreich wahrzunehmen. Bei ihrer Wahrnehmung ist der Präsident der Wirtschaftskammer Österreich Behörde im Sinne dieses Gesetzes und an die Weisungen des Bundesministers für Wirtschaft, Familie und Jugend gebunden. Der Präsident kann einen oder mehrere Mitarbeiter dazu ermächtigen, behördliche Erledigungen für ihn zu fertigen.
+(2) Die durch dieses Gesetz den Meisterprüfungsstellen zur Besorgung zugewiesenen Aufgaben sind solche des übertragenen Wirkungsbereiches der Wirtschaftskammern in den Ländern. Die Wirtschaftskammern und Meisterprüfungsstellen sind bei der Besorgung dieser Aufgaben an die Weisungen des Bundesministers für Wirtschaft, Familie und Jugend gebunden.
+(3) Die Behörde hat bei der Wahrnehmung ihrer Aufgaben das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
+(4) Die Behörde hat ein Register zu führen, in das natürliche Personen und andere Rechtsträger als natürliche Personen einzutragen sind. In dieses Register sind jene Daten zu erfassen, die nach § 365a und § 365b der Gewerbeordnung 1994, BGBl. Nr. 194, in die Gewerberegister einzutragen sind, soweit diese Daten zur Erfüllung der nach diesem Bundesgesetz übertragenen Aufgaben erforderlich sind. Ebenso sind sämtliche Vorgänge im Zusammenhang mit einer öffentlichen Bestellung, Ruhendmeldung, Wiederaufnahme, Suspendierung oder deren Aufhebung, Eröffnung und Schließung einer Zweigstelle, sowie jedes Erlöschen der Berufsberufsbefugnis oder sonst nach diesem Bundesgesetz geregelten Aufgabe einzutragen.
+(5) Die Behörde hat jede öffentliche Bestellung, Ruhendmeldung, Wiederaufnahme, Suspendierung oder deren Aufhebung, Eröffnung und Schließung einer Zweigstelle, sowie jedes Erlöschen der Berufsberufsbefugnis den Wirtschaftskammern sowie der Sozialversicherung der gewerblichen Wirtschaft einschließlich der mit dieser Mitteilung verbundenen Daten aus dem Register unaufgefordert und umgehend zu übermitteln, soweit dies zur Wahrnehmung der diesen Körperschaften gesetzlichen übertragenen Aufgaben eine wesentliche Voraussetzung bildet. Die Wirtschaftskammern sowie die Sozialversicherung der gewerblichen Wirtschaft sind befugt, diese Daten automationsunterstützt abzufragen.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR40155981","since":"2014-01-01"} -->
+
+**Verschwiegenheitspflicht**
+§ 64. (1) Die Behörde ist verpflichtet, über persönliche Verhältnisse, Einrichtungen und Geschäfts- und Betriebsverhältnisse, die ihr in Wahrnehmung ihrer Aufgaben in der Behörde zur Kenntnis gelangen, Verschwiegenheit zu bewahren. Jede Verwertung von Geschäfts- und Betriebsgeheimnissen ist ihr untersagt.
+(2) Von der Verschwiegenheitspflicht kann auf Verlangen eines Gerichtes oder einer Behörde der Bundesminister für Wirtschaft, Familie und Jugend entbinden. Gegenüber dem Bundesminister für Wirtschaft, Familie und Jugend bestehen keine Verschwiegenheitspflichten.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR40155982","since":"2014-01-01"} -->
+
+**Kostentragung**
+§ 65. (1) Sämtliche Kosten der Behörde hat die Wirtschaftskammer Österreich zu tragen.
+(2) Die Wirtschaftskammer Österreich kann zur Bedeckung der Kosten für die Vollziehung der durch dieses Bundesgesetz übertragenen Aufgaben vom Einschreiter einen Kostenersatz einheben. Die Höhe des Kostenersatzes ist nach dem tatsächlichen Aufwand zu bemessen und durch die Behörde durch Verordnung festzulegen. Diese Verordnung ist durch die Behörde im Internet kundzumachen. Die im Internet kundgemachten Inhalte müssen jederzeit ohne Identitätsnachweis und gebührenfrei zugänglich sein und in ihrer kundgemachten Form vollständig und auf Dauer ermittelt werden können.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR40155983","since":"2014-01-01"} -->
+
+**Mitgliedschaft**
+§ 66. Buchhalter, Buchhaltungsgesellschaften, Personalverrechner und Personalverrechnungsgesellschaften und Bilanzbuchhalter und Bilanzbuchhaltergesellschaften sind Mitglieder der Wirtschaftskammern und der von diesen zur Vertretung ihrer fachlichen Interessen eingerichteten Fachorganisationen.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR40155984","since":"2014-01-01"} -->
+
+**4.Teil**
+**Schlussbestimmungen**
+**In-Kraft-Treten**
+§ 67. Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR40155985","since":"2014-01-01"} -->
+
+**Außer-Kraft-Treten**
+§ 68. Das Bilanzbuchhaltungsgesetz, BGBl. I Nr. 161/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2012, tritt mit 31. Dezember 2013 außer Kraft.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR40155986","since":"2014-01-01"} -->
+
+**Übergangsbestimmungen**
+§ 69. (1) Bis 31.12.2013 anhängige Anträge auf öffentliche Bestellung bzw. Anerkennung einer Gesellschaft, sind von der Behörde nach den Vorschriften des Bilanzbuchhaltungsgesetz, BGBl. I Nr. 161/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2012, abzuschließen.
+(2) Im Prüfungsverfahren für Steuerberater stehende Bilanzbuchhalter sind berechtigt, diese unter den vor dem 31. Dezember 2012 geltenden rechtlichen Bestimmungen des Wirtschaftstreuhandberufsgesetzes fortzuführen.
+(3) Bereits bestandene Teilprüfungen nach dem Bilanzbuchhaltungsgesetz, BGBl. I Nr. 161/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2012, sind auf die Prüfungsteile der Fachprüfungen anzurechnen. Im Zweifel entscheidet die Behörde, welche Gegenstände anzurechnen sind.
+(4) Die durch die Paritätische Kommission beschlossenen ex ante Anrechnung von Prüfungen eines Ausbildungsinstituts gelten für die Dauer ihrer Anrechnung als anerkannte Prüfung gemäß § 13 Abs. 2.
+(5) Bei am 31.12.2013 bestehenden Vertragsbeziehungen der Paritätischen Kommission tritt anstelle der Paritätischen Kommission die Behörde.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR40155987","since":"2014-01-01"} -->
+
+**Verweisungen**
+§ 70. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR40155988","since":"2014-01-01"} -->
+
+**Dienstleistungen**
+§ 71. (1) Staatsangehörige eines Mitgliedstaates der EU oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz sind berechtigt, vorübergehend und gelegentlich Dienstleistungen, die den Berechtigungsumfängen der Bilanzbuchhaltungsberufe gemäß den §§ 2 bis 4 zuzuordnen sind, nach Maßgabe des Abs. 2 zu erbringen.
+(2) Voraussetzungen für die Erbringung vorübergehender und gelegentlicher Dienstleistungen gemäß Abs. 1 sind:
+- 1. die Staatsangehörigkeit eines Mitgliedstaates der EU oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz,
+- 2. eine Niederlassung in einem anderen Mitgliedstaat der EU oder in einem Vertragsstaat des Europäischen Wirtschaftsraumes oder in der Schweiz,
+- 3. die aufrechte Berechtigung, im Niederlassungsstaat Tätigkeiten auszuüben, die den Berechtigungsumfängen der Bilanzbuchhaltungsberufe gemäß den §§ 2 bis 4 zuzuordnen sind, und sofern der Beruf im Niederlassungsstaat nicht reglementiert ist, eine mindestens zweijährige Berufsausübung während der vorangehenden zehn Jahre im Niederlassungsstaat, und
+- 4. bei Ausübung von Tätigkeiten, die ausschließlich dem Bilanzbuchhalter vorbehalten sind, eine Vermögensschaden-Haftpflichtversicherung im Sinne des § 10 in Verbindung mit § 36 Abs. 1 zweiter Satz.
+(3) Die Dienstleistungen gemäß Abs. 1 sind unter der Berufsbezeichnung des Niederlassungsstaates des Dienstleisters zu erbringen. Die Berufsbezeichnung ist in der Amtssprache des Niederlassungsstaates so zu führen, dass keine Verwechslungen mit den in diesem Bundesgesetz angeführten Berufsbezeichnungen möglich sind.
+(4) Der Dienstleister ist verpflichtet, den Dienstleistungsempfänger spätestens bei Vertragsabschluss nachweislich zu informieren über:
+- 1. das Register, in dem er eingetragen ist, sowie die Nummer der Eintragung oder gleichwertige, der Identifikation dienende Angaben aus diesem Register,
+- 2. Namen und Anschrift der zuständigen Aufsichtsbehörde,
+- 3. die Berufskammern oder vergleichbare Organisationen, denen der Dienstleister angehört,
+- 4. die Berufsbezeichnung oder seinen Berufsqualifikationsnachweis,
+- 5. die Umsatzsteueridentifikationsnummer nach Artikel 22 Absatz 1 der Richtlinie 77/388/EWG zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Umsatzsteuern, ABl. Nr. L 145 vom 13.06.1977 S. 1, zuletzt geändert durch die Richtlinie 2004/66/EG, ABl. Nr. L 168 vom 01.05.2004 S. 35, und
+- 6. Einzelheiten zu seinem Versicherungsschutz in Bezug auf die Vermögensschaden-Haftpflichtversicherung.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR40155989","since":"2014-01-01"} -->
+
+**Niederlassung**
+§ 72. (1) Staatsangehörige eines Mitgliedstaates der EU oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz sind nach Maßgabe des Abs. 2 berechtigt, sich auf dem Gebiet der Republik Österreich zur Ausübung eines Bilanzbuchhaltungsberufes niederzulassen.
+(2) Voraussetzungen für die Niederlassung gemäß Abs. 1 sind:
+- 1. die Staatsangehörigkeit eines Mitgliedstaates der EU oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz,
+- 2. die aufrechte Berechtigung in ihrem Herkunftsmitgliedsstaat einen Bilanzbuchhaltungsberuf auszuüben,
+- 3. das Vorliegen der allgemeinen Voraussetzungen gemäß § 7 Abs. 1,
+- 4. das Vorliegen einer gleichwertigen Berufsqualifikation und
+- 5. die öffentliche Bestellung durch die Behörde.
+(3) Dem Antrag auf öffentliche Bestellung sind anzuschließen:
+- 1. ein Identitätsnachweis,
+- 2. der Nachweis der Staatsangehörigkeit,
+- 3. der Berufsqualifikationsnachweis, der zur Aufnahme eines Bilanzbuchhaltungsberufes berechtigt und
+- 4. Bescheinigungen der zuständigen Behörden des Herkunftsmitgliedstaates über das Vorliegen der besonderen Vertrauenswürdigkeit, der geordneten wirtschaftlichen Verhältnisse und das Nichtvorliegen schwerwiegender standeswidriger Verhalten. Diese Bescheinigungen dürfen bei ihrer Vorlage nicht älter als drei Monate sein.
+(4) Die öffentliche Bestellung hat zu erfolgen, wenn die allgemeinen Voraussetzungen für die öffentliche Bestellung vorliegen und die geltend gemachte Berufsqualifikation dem des angestrebten Bilanzbuchhaltungsberufes gleichwertig ist. Die fachliche Befähigung ist nachzuweisen durch die Vorlage eines Nachweises im Sinne des Art. 11 lit. c der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006, S. 141 (Richtlinie 2005/36/EG). Diesen Ausbildungsnachweisen ist jeder Ausbildungsnachweis und jede Gesamtheit von Berufsqualifikationsnachweisen, die von einer zuständigen Behörde in einem Mitgliedstaat ausgestellt wurden gleichgestellt, sofern sie eine in der Gemeinschaft erworbene Ausbildung abschließen und von diesem Mitgliedstaat als gleichwertig anerkannt werden und in Bezug auf die Aufnahme oder Ausübung eines Bilanzbuchhaltungsberufes dieselben Rechte verleihen oder auf die Ausübung dieser Berufe vorbereiten.
+(5) Die mangelnde Gleichwertigkeit der geltend gemachten Berufsqualifikation ist durch die Absolvierung eines höchstens einjährigen Anpassungslehrganges oder einer Eignungsprüfung auszugleichen. Unter einem Anpassungslehrgang ist ein Lehrgang im Sinne des Art. 3 Abs. 1 lit. g der Richtlinie 2005/36/EG zu verstehen. Unter einer Eignungsprüfung sind Prüfungen im Sinne des Art. 3 Abs. 1 lit. h der Richtlinie 2005/36/EG zu verstehen.
+(6) Die Inhalte und die Dauer des Anpassungslehrganges sind durch die Behörde entsprechend den Erfordernissen im Einzelfall zu bestimmen. Der Anpassungslehrgang hat bei einem Berufsberechtigten mit einer der vom Niederlassungswerber angestrebten Berufsberechtigung zu erfolgen. Nach Ablauf der festgelegten Dauer des Anpassungslehrganges unterliegen die in diesem Zusammenhang erbrachten Leistungen des Niederlassungswerbers der Bewertung durch den Berufsberechtigten.
+(7) Die Eignungsprüfung für Bilanzbuchhalter umfasst folgende Sachgebiete im Sinne des Art. 3 Abs. 1 lit. h der Richtlinie 2005/36/EG:
+- 1. die schriftliche Ausarbeitung einer Klausurarbeit gemäß § 15 Abs. 4 in Verbindung mit § 15 Abs. 5 und
+- 2. die mündliche Beantwortung von Prüfungsfragen aus den Gegenständen gemäß § 16 Z 1, 3, 4, 6 und 8.
+(8) Die Eignungsprüfung für Buchhalter umfasst die mündliche Beantwortung von Prüfungsfragen aus den Gegenständen gemäß § 19 Z 1, 3 und 4 (Sachgebiete im Sinne des Art. 3 Abs. 1 lit. h der Richtlinie 2005/36/EG).
+(9) Die Eignungsprüfung für Personalverrechner umfasst folgende Sachgebiete im Sinne des Art. 3 Abs. 1 lit. h der Richtlinie 2005/36/EG:
+- 1. die schriftliche Ausarbeitung einer Klausurarbeit gemäß § 21 Abs. 2 in Verbindung mit § 21 Abs. 3 und
+- 2. die mündliche Beantwortung von Prüfungsfragen aus den Gegenständen gemäß § 22 Z 1, 2 und 4.
+(10) Für das Prüfungsverfahren betreffend die Ablegung von Eignungsprüfungen gilt die Bestimmung des § 23.
+(11) Die Behörde hat dem Niederlassungswerber binnen eines Monats den Empfang der Unterlagen mitzuteilen und ihm gegebenenfalls einen Verbesserungsauftrag zu erteilen. Die Behörde ist verpflichtet, über den Antrag ohne unnötigen Aufschub, spätestens aber drei Monate nach Einreichung der vollständigen Unterlagen des Niederlassungswerbers zu entscheiden.
+(12) Für Familienangehörige von Staatsangehörigen eines Mitgliedstaates der EU oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz, die das Recht auf Aufenthalt oder das Recht auf Daueraufenthalt in einem Mitgliedstaat genießen, gelten die Abs. 1 bis 11 ungeachtet ihrer Staatsangehörigkeit.
+(13) Im Sinne des Abs. 12 bezeichnet der Ausdruck „Familienangehöriger“
+- 1. den Ehegatten,
+- 2. den Lebenspartner, mit dem der Unionsbürger auf der Grundlage der Rechtsvorschriften eines Mitgliedstaats eine eingetragene Partnerschaft eingegangen ist, sofern nach den Rechtsvorschriften des Aufnahmemitgliedstaats die eingetragene Partnerschaft der Ehe gleichgestellt ist und die in den einschlägigen Rechtsvorschriften des Aufnahmemitgliedstaats vorgesehenen Bedingungen erfüllt sind,
+- 3. die Verwandten in gerader absteigender Linie des Unionsbürgers und des Ehegatten oder des Lebenspartners gemäß Z 2, die das 21. Lebensjahr noch nicht vollendet haben oder denen von diesen Unterhalt gewährt wird und
+- 4. die Verwandten in gerader aufsteigender Linie des Unionsbürgers und des Ehegatten oder des Lebenspartners gemäß Z 2, denen von diesem Unterhalt gewährt wird.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR40155990","since":"2014-01-01"} -->
+
+**Europäische Verwaltungszusammenarbeit**
+§ 73. (1) Die Behörde hat mit den zuständigen Behörden der anderen Mitgliedstaaten der EU oder eines Vertragsstaates des EWR und der Schweizerischen Eidgenossenschaft zur Anwendung der Richtlinie 2005/36/EG eng zusammenzuarbeiten und diesen Behörden Amtshilfe zu leisten. Die Vertraulichkeit der ausgetauschten Informationen ist sicherzustellen.
+(2) Die Verpflichtungen nach Abs. 1 umfassen insbesondere den Austausch folgender Informationen betreffend diesem Gesetz unterliegende Personen:
+- 1. Informationen über disziplinarische oder strafrechtliche Sanktionen oder sonstige schwerwiegende genau bestimmte Sachverhalte, die sich auf die ausgeübten Tätigkeiten auswirken könnten, vorliegen sowie
+- 2. betreffend die Erbringung einer Dienstleistung
+  - a) alle Informationen über die Rechtmäßigkeit der Niederlassung und die gute Führung des Dienstleisters,
+  - b) alle Informationen, die im Falle von Beschwerden eines Dienstleistungsempfängers gegen einen Dienstleister für ein ordnungsgemäßes Beschwerdeverfahren erforderlich sind, wobei der Dienstleistungsempfänger über das Beschwerdeergebnis zu unterrichten ist und
+  - c) Informationen darüber, dass keine berufsbezogenen disziplinarischen oder strafrechtlichen Sanktionen vorliegen.
+(3) Die Behörden haben die gemäß Abs. 1 und Abs. 2 mitzuteilenden Sachverhalte angemessen zu prüfen und den Aufnahmemitgliedstaat über gezogene Konsequenzen zu informieren.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR40155991","since":"2014-01-01"} -->
+
+**Vollziehung**
+§ 74. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Familie und Jugend betraut.
+(2) Mit der Vollziehung des § 49 Abs. 5, 3. und 4. Satz ist der Bundesminister für Inneres betraut.
