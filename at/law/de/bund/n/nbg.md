@@ -238,8 +238,9 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2013/36/EU über den Zuga
 **ARTIKEL VI**
 **Personal der Bank**
 § 38. (1) Die Bediensteten der Bank stehen im privatrechtlichen Dienstverhältnis.
-(2) Die Anstellungsbedingungen, dienstlichen Pflichten und Rechte sowie die Besoldung und die Pensionsbezüge der Bediensteten der Bank richten sich nach den vom Generalrat festgesetzten Bestimmungen. Die nach diesen Bestimmungen gebührenden Bezüge sind für den Bereich des Abgaben- und Sozialversicherungsrechtes den auf Grund gesetzlicher Vorschriften gewährten Bezügen gleichgestellt. (BGBl. Nr. 276/1969, Art. I Z 12)
-(3) Die Bediensteten der Oesterreichischen Nationalbank, welche auf Grund der Pensionsordnungen der Bank eine Anwartschaft auf Ruhe- und Hinterbliebenenversorgung (Pension) haben, sind in der Unfall-, Invaliden- und Angestelltenversicherung (Pensionsversicherung) versicherungsfrei. (BGBl. Nr. 200/1967, § 170 Z 5)
+(2) Die Anstellungsbedingungen, dienstlichen Pflichten und Rechte sowie die Besoldung und die Pensionsbezüge der Bediensteten der Bank richten sich nach den vom Generalrat festgesetzten Bestimmungen. Die nach diesen Bestimmungen gebührenden Bezüge sind für den Bereich des Abgaben- und Sozialversicherungsrechtes den auf Grund gesetzlicher Vorschriften gewährten Bezügen gleichgestellt.
+(3) Die Bediensteten der Oesterreichischen Nationalbank, welche auf Grund der Pensionsordnungen der Bank eine Anwartschaft auf Ruhe- und Hinterbliebenenversorgung (Pension) haben, sind in der Unfall-, Invaliden- und Angestelltenversicherung (Pensionsversicherung) versicherungsfrei.
+(4) Für die Bediensteten der Bank ist das Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, anzuwenden.
 
 ## Art. 6 § 39
 <!-- {"label":"Art. 6 § 39","id":"NOR12056987","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
@@ -323,6 +324,17 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 § 44b. (1) Die Oesterreichische Nationalbank hat im öffentlichen Interesse das Vorliegen aller jener Umstände zu beobachten, die für die Sicherung der Finanzmarktstabilität in Österreich von Bedeutung sind.
 (2) Die FMA hat Daten aller Unternehmen der Finanzbranche (§ 2 Z 7 Finanzkonglomerategesetz – FKG, BGBl. I Nr. 70/2004) sowie der Pensionskassen, die die Oesterreichische Nationalbank zur Wahrnehmung der Aufgabe gemäß Abs. 1 benötigt, dieser auf ihr Verlangen zur Verfügung zu stellen. Die Oesterreichische Nationalbank hat diese Daten in die Datenbank gemäß § 79 Abs. 4a BWG einzustellen und kann diese auch verarbeiten. Soweit dies zweckmäßig ist, können diese Daten seitens der FMA auch direkt in die Datenbank aufgenommen werden. Sind die von der Oesterreichischen Nationalbank angeforderten Daten bei der FMA nicht verfügbar, so sind sie von der FMA zu erheben, in die Datenbank gemäß § 79 Abs. 4a BWG einzustellen und ist die Oesterreichische Nationalbank hievon zu verständigen. Liegen benötigte Daten bei der FMA nicht vor, so können sie von Kreditinstituten auch durch die Oesterreichische Nationalbank direkt erhoben werden und sind diese Daten in die Datenbank gemäß § 79 Abs. 4a BWG einzustellen.
 (3) Die Oesterreichische Nationalbank hat auf dem Gebiet der Finanzmarktstabilität dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich erscheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
+
+## Art. 8 § 44c
+<!-- {"label":"Art. 8 § 44c","id":"NOR40155702","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+
+**Wahrung der Finanzmarktstabilität**
+§ 44c. Die Oesterreichische Nationalbank trägt unbeschadet § 44b im Inland zur Wahrung der Finanzmarktstabilität, Minderung der Systemgefährdung und Reduzierung des systemischen und prozyklisch wirkenden Risikos bei, indem sie insbesondere
+- 1. für die Finanzmarktstabilität und die Reduzierung des systemischen Risikos maßgebliche Sachverhalte im Finanzmarkt analysiert und Gefahren identifiziert, die die Finanzmarktstabilität beeinträchtigen könnten,
+- 2. dem Finanzmarktstabilitätsgremium Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitteilt und auf Verlangen die erforderlich erscheinenden sachlichen Aufklärungen gibt, Unterlagen zur Verfügung stellt sowie Gutachten erstellt,
+- 3. dem Finanzmarktstabilitätsgremium die Abgabe von Empfehlungen an die FMA (§ 13a des Finanzmarktaufsichtsbehördengesetzes (FMABG), BGBl. Nr. 97/2001) und Risikohinweisen vorschlägt,
+- 4. die Umsetzungsmaßnahmen der FMA analysiert und dem Finanzmarktstabilitätsgremium ihre Einschätzung mitteilt,
+- 5. jährlich einen Bericht über die Lage und die Entwicklung der Finanzmarktstabilität vorbereitet und dem Finanzmarktstabilitätsgremium zur Erfüllung seiner Berichtspflicht gemäß § 13 Abs. 10 FMABG zur Verfügung stellt.
 
 ## Art. 9 § 45
 <!-- {"label":"Art. 9 § 45","id":"NOR40130239","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
