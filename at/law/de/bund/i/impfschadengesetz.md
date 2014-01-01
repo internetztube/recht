@@ -67,11 +67,11 @@ zu leisten.
 (4) Eine Entschädigung nach Abs. 2 oder 3 steht einer Entschädigung für später hervorkommende Dauerfolgen nicht entgegen und ist auf eine solche nicht anzurechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40149324","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40149327","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 § 3. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 59/2013)
-(2) Über Ansprüche auf Entschädigung nach diesem Bundesgesetz entscheidet in erster Instanz das Bundesamt für Soziales und Behindertenwesen, in zweiter und letzter Instanz die Bundesberufungskommission.
-(3) Soweit dieses Bundesgesetz nicht Abweichendes bestimmt, sind die §§ 2, 31a, 54 bis 60, 65 bis 67, 69 bis 72, 73a, 82, 83 Abs. 1, 85 Abs. 1 erster Satz und Abs. 2, 86, 87, 87a Abs. 1 bis 3, 88 Abs. 3, 92 bis 94a und 98a Abs. 7 und 8 HVG sinngemäß anzuwenden.
+(2) Über Ansprüche auf Entschädigung nach diesem Bundesgesetz entscheidet das Bundesamt für Soziales und Behindertenwesen.
+(3) Soweit dieses Bundesgesetz nicht Abweichendes bestimmt, sind die §§ 2, 31a, 54 bis 60, 65 bis 67, 69 bis 72, 73a, 82, 83 Abs. 1, 85 Abs. 1 erster Satz und Abs. 2, 86, 87, 87a Abs. 1 bis 3, 87b, 88, 88a, 92 bis 94a und 98a Abs. 7 und 8 HVG sinngemäß anzuwenden.
 (4) Der Bundesminister für Arbeit und Soziales hat den für den Bereich des ASVG festgesetzten Anpassungsfaktor auch für den Bereich dieses Bundesgesetzes durch Verordnung für verbindlich zu erklären. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden. § 46b HVG ist sinngemäß anzuwenden. Die jährliche Anpassung ist auch hinsichtlich des im § 2a Abs. 2 genannten Betrages vorzunehmen.
 (5) Zur Wertsicherung der Renten kann Beziehern von Versorgungsleistungen nach diesem Bundesgesetz ohne Anspruch auf eine einkommensabhängige Leistung ein Wertausgleich entsprechend der Bestimmung des § 299a des Allgemeinen Sozialversicherungsgesetzes gewährt werden.
 
@@ -81,10 +81,10 @@ zu leisten.
 § 5. Andere, über die Leistungen nach diesem Bundesgesetz hinausgehende Ansprüche auf Grund anderer Rechtsvorschriften bleiben unberührt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12131783","since":"1973-08-01"} -->
+<!-- {"label":"§ 6","id":"NOR40149325","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 § 6. (1) Die auf Grund dieses Bundesgesetzes gewährten, in Geld bestehenden Versorgungsleistungen unterliegen nicht der Einkommensteuer.
-(2) Alle Amtshandlungen, Eingaben, Vollmachten und sonstige Urkunden über Rechtsgeschäfte sowie Zeugnisse in Angelegenheiten der Durchführung der Entschädigung für Impfschäden sind von bundesgesetzlich geregelten Gebühren und Verwaltungsabgaben befreit.
+(2) Alle Amtshandlungen, Eingaben, Vollmachten und sonstige Urkunden über Rechtsgeschäfte sowie Zeugnisse in Angelegenheiten der Durchführung der Impfschadenentschädigung einschließlich der Fürsorgemaßnahmen, soweit diese den mit der Impfschadenentschädigung betrauten Behörden obliegen, sind von bundesgesetzlich geregelten Gebühren und Verwaltungsabgaben mit Ausnahme der Gerichts- und Justizverwaltungsgebühren nach dem Gerichtsgebührengesetz, BGBl. Nr. 501/1984, befreit. Die Befreiung gilt auch im Verfahren vor dem Bundesverwaltungsgericht, dem Verwaltungsgerichtshof und dem Verfassungsgerichtshof.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12131784","since":"1973-08-01"} -->
