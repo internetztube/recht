@@ -13,17 +13,19 @@ language_status: "official"
 # Zahlungs- und E-Geld-Institute-Meldeverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40135180","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40159444","since":"2014-01-01","amended_by":"BGBl. II Nr. 459/2013"} -->
 
 **Vermögens-, Erfolgs- und Risikodaten**
-§ 1. (1) Zahlungsinstitute und E-Geld-Institute haben entsprechend den Anlagen A1 und A1a insbesondere Informationen zur Bilanz, zu Posten unter der Bilanz, zur Gewinn- und Verlustrechnung und zu Pflichtangaben des Anhangs und ebenso zusätzlich Informationen über Kreditgewährungen (§ 5 Abs. 5 ZaDiG bzw. § 3 Abs. 3 Z 2 E-Geldgesetz 2010), die Sicherung der Kundengelder (§ 17 ZaDiG bzw. § 12 E-Geldgesetz 2010) und über die organisatorischen Anforderungen unter Einschluss von zahlungsdienstgeschäftlichen, zahlungsdienstbetrieblichen bzw. E-Geld-geschäftlichen und E-Geld-betrieblichen Risiken (§ 19 ZaDiG bzw. § 13 E-Geldgesetz 2010) zu übermitteln.
-(2) Zahlungsinstitute und E-Geld-Institute haben die Daten zu den Anlagen A1 und A1a unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zehnten Bankarbeitstag des Folgemonats zu übermitteln.
+§ 1. (1) Zahlungsinstitute und E-Geld-Institute haben entsprechend der Anlage A1 insbesondere Informationen zur Bilanz, zu Posten unter der Bilanz, zur Gewinn- und Verlustrechnung und zu Pflichtangaben des Anhangs und ebenso zusätzlich Informationen über Kreditgewährungen (§ 5 Abs. 5 ZaDiG bzw. § 3 Abs. 3 Z 2 E-Geldgesetz 2010), die Sicherung der Kundengelder (§ 17 ZaDiG bzw. § 12 E-Geldgesetz 2010) und über die organisatorischen Anforderungen (§ 19 ZaDiG bzw. § 13 E-Geldgesetz 2010) zu übermitteln.
+(1a) Zahlungsinstitute und E-Geld-Institute haben entsprechend der Anlage A1a insbesondere Informationen zu zahlungsdienstgeschäftlichen, zahlungsdienstbetrieblichen bzw. E-Geld-geschäftlichen und E-Geld-betrieblichen Risiken aus Transaktionen und Funktionalitäten (§ 19 ZaDiG bzw. § 13 E-Geldgesetz 2010) zu übermitteln.
+(2) Zahlungsinstitute und E-Geld-Institute haben die Daten zu der Anlage A1 unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zehnten Bankarbeitstag des Folgemonats zu übermitteln.
+(2a) Zahlungsinstitute und E-Geld-Institute haben die Daten zu der Anlage A1a unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zehnten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40135183","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40159445","since":"2014-01-01","amended_by":"BGBl. II Nr. 459/2013"} -->
 
 **Ordnungsnormen**
-§ 2. (1) Zahlungsinstitute und E-Geld-Institute haben entsprechend der Anlage A2 Daten über die Einhaltung der Eigenmittel gemäß §§ 15 und 16 ZaDiG und § 11 E-Geldgesetz 2010 zu übermitteln. Diese Meldungen haben sowohl Angaben zur Kontrolle der Einhaltung dieser Ordnungsnormen als auch die für ihre Herleitung maßgeblichen Angaben zu umfassen.
+§ 2. (1) Zahlungsinstitute und E-Geld-Institute haben entsprechend der Anlage A2 Daten über die Einhaltung der Bestimmungen zum harten Kernkapital gemäß §§ 15 und 16 ZaDiG und § 11 E-Geldgesetz 2010 zu übermitteln. Diese Meldungen haben sowohl Angaben zur Kontrolle der Einhaltung dieser Ordnungsnormen als auch die für ihre Herleitung maßgeblichen Angaben zu umfassen.
 (2) Zahlungsinstitute und E-Geld-Institute haben die Daten zur Anlage A2 unverzüglich nach Ablauf eines jeden Kalendermonats, spätestens aber bis zum zehnten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 3
