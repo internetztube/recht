@@ -85,14 +85,14 @@ language_status: "official"
 (2) Die Gelöbnisformel ist vom Bewerber zu unterschreiben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40095994","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40152787","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 6. (1) Nach der Eintragung eines Patentanwaltes in die Liste der Patentanwälte sind ihm von der Patentanwaltskammer eine Bestätigung über den Tag der Eintragung und ein Lichtbildausweis auszustellen.
-(2) Die Patentanwaltskammer hat die Eintragung in die Liste der Patentanwälte dem Patentamt und dem Obersten Patent- und Markensenat anzuzeigen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Eintragung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
-(3) Der Verlust des gemäß Abs. 1 ausgestellten Ausweises ist vom Patentanwalt unverzüglich der Patentanwaltskammer und von dieser dem Patentamt und dem Obersten Patent- und Markensenat anzuzeigen.
+(2) Die Patentanwaltskammer hat die Eintragung in die Liste der Patentanwälte dem Patentamt anzuzeigen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Eintragung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
+(3) Der Verlust des gemäß Abs. 1 ausgestellten Ausweises ist vom Patentanwalt unverzüglich der Patentanwaltskammer und von dieser dem Patentamt anzuzeigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40113614","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40152788","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 7. (1) Die Berechtigung zur Ausübung des Patentanwaltsberufs erlischt
 - a) bei Verlust der gemäß § 2 Abs. 1 lit. a oder § 2 Abs. 2 erforderlichen Staatsbürgerschaft oder Staatsangehörigkeit;
@@ -103,16 +103,16 @@ language_status: "official"
 - f) bei Verzicht des Patentanwalts.
 (2) Der Patentanwalt ist in den Fällen des Abs. 1 sowie im Falle seines Todes aus der Liste der Patentanwälte zu streichen. Bei einer Disziplinarstrafe gemäß § 48 Abs. 1 lit. c hat die Streichung für die Dauer des Strafausmaßes zu erfolgen.
 (3) Ein gemäß Abs. 1 aus der Liste der Patentanwälte gestrichener Patentanwalt ist auf Antrag jederzeit neuerlich in die Liste der Patentanwälte einzutragen, wenn der Umstand, der die Streichung veranlaßt hat, weggefallen ist. In diesem Fall haben die Bestimmungen der §§ 4 bis 6 Anwendung zu finden.
-(4) Die Patentanwaltskammer hat die Streichung in der Liste der Patentanwälte dem Patentamt und dem Obersten Patent- und Markensenat anzuzeigen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Streichung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
+(4) Die Patentanwaltskammer hat die Streichung in der Liste der Patentanwälte dem Patentamt anzuzeigen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Streichung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
 (5) Bei Erlöschen der Berechtigung zur Ausübung des Patentanwaltsberufes ist der gemäß § 6 Abs. 1 ausgestellte Lichtbildausweis von der Patentanwaltskammer einzuziehen.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40095997","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 7a","id":"NOR40152789","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 7a. (1) Die Berechtigung zur Ausübung des Patentanwaltsberufs ruht:
 - a) für die Dauer der Aufgabe des ständigen Kanzleisitzes in Österreich;
 - b) für die Dauer der Ausübung eines öffentlichen Dienstverhältnisses, sofern es sich nicht um ein Lehramt handelt;
-- c) für die Dauer der Ernennung zum Mitglied des Obersten Patent- und Markensenats;
+(Anm.: lit. c aufgehoben durch BGBl. I Nr. 126/2013)
 - d) bei Betrieb solcher Beschäftigungen, die dem Ansehen des Patentanwaltsstands zuwiderlaufen;
 - e) bei Untersagung durch den Vorstand der Patentanwaltskammer mangels Aufrechterhaltung der Haftpflichtversicherung (§ 21a Abs. 2);
 - f) wenn in Ansehung des Patentanwalts ein Verfahren zur Bestellung eines Sachwalters eingeleitet und auf Grund der Ergebnisse der Erstanhörung fortgesetzt wird und der Disziplinarrat nach Anrufung durch den Vorstand der Patentanwaltskammer dem Patentanwalt wegen zu besorgender schwerer Nachteile für die Interessen seiner Parteien oder das Ansehen des Standes die Ausübung des Patentanwaltsberufs bis zur rechtskräftigen Beendigung des Sachwalterbestellungsverfahrens untersagt.
@@ -177,13 +177,13 @@ language_status: "official"
 (2) Die Eignungsprüfung hat, wenn der Prüfungskandidat die europäische Eignungsprüfung erfolgreich abgelegt hat, diesem Umstand Rechnung zu tragen. Ebenso ist zu berücksichtigen, dass der Prüfungswerber in einem anderen EWR-Staat bereits über die berufliche Qualifikation für die Ausübung eines patentanwaltlichen Berufs verfügt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40070565","since":"2006-01-01","amended_by":"BGBl. I Nr. 131/2005"} -->
+<!-- {"label":"§ 16","id":"NOR40152790","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **ABSCHNITT III**
 **Rechte und Pflichten der Patentanwälte**
-§ 16. (1) Der Patentanwalt ist zur berufsmäßigen Beratung auf dem Gebiet des Erfindungs-, Sortenschutz-, Halbleiterschutz-, Kennzeichen- und Musterwesens, ferner zur berufsmäßigen Vertretung vor dem Patentamt und vor dem Obersten Patent- und Markensenat sowie in Angelegenheiten des Sortenschutzes vor den zuständigen Verwaltungsbehörden berechtigt.
+§ 16. (1) Der Patentanwalt ist zur berufsmäßigen Beratung auf dem Gebiet des Erfindungs-, Sortenschutz-, Halbleiterschutz-, Kennzeichen- und Musterwesens, ferner zur berufsmäßigen Vertretung vor dem Patentamt, in Rechtsmittelverfahren gegen Entscheidungen des Patentamts vor dem Oberlandesgericht Wien sowie in Angelegenheiten des Sortenschutzes vor den zuständigen Verwaltungsbehörden berechtigt.
 (2) In Rechtsstreitigkeiten, deren Gegenstand Angelegenheiten des Abs. 1 sind, ist auf Antrag einer Partei ihrem Patentanwalt das Wort zu gestatten.
-(3) Patentanwälte, die in Ausübung ihrer Berufstätigkeit an mündlichen Verhandlungen vor der Nichtigkeitsabteilung oder Beschwerdeabteilung des Patentamtes teilnehmen, sind zum Tragen eines Amtskleides berechtigt. Durch Verordnung des Präsidenten des Patentamtes werden die näheren Bestimmungen über die Form des Amtskleides getroffen.
+(3) Patentanwälte, die in Ausübung ihrer Berufstätigkeit an mündlichen Verhandlungen vor der Nichtigkeitsabteilung des Patentamtes teilnehmen, sind zum Tragen eines Amtskleides berechtigt. Durch Verordnung des Präsidenten des Patentamtes werden die näheren Bestimmungen über die Form des Amtskleides getroffen.
 (4) Der Patentanwalt ist zur berufsmäßigen Erstellung von Gutachten und zur Tätigkeit als Sachverständiger auf den im Abs. 1 genannten Gebieten berechtigt.
 
 ## § 16a
@@ -209,17 +209,17 @@ Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpfl
 (4) Eine inländische Kanzleieinrichtung dürfen dienstleistende Patentanwälte nur insoweit unterhalten, als dies zur Erbringung der vorübergehenden Dienstleistungen erforderlich ist. Von der Begründung der Kanzleieinrichtung haben sie die Patentanwaltskammer schriftlich zu verständigen.
 
 ## § 16c
-<!-- {"label":"§ 16c","id":"NOR40096003","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 16c","id":"NOR40152791","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 16c. (1) Bei Ausübung des freien Dienstleistungsverkehrs unterliegt der dienstleistende Patentanwalt der Aufsicht der Patentanwaltskammer.
 (2) Bestehen im Herkunftsstaat berufsständische Organisationen mit Disziplinargewalt über den dienstleistenden Patentanwalt, hat die Patentanwaltskammer ein Disziplinarvergehen bei diesen Organisationen zur Anzeige zu bringen.
-(3) Bestehen im Herkunftsstaat keine berufsständischen Organisationen mit Disziplinargewalt über den dienstleistenden Patentanwalt, unterliegt dieser der Disziplinarbehandlung durch den Disziplinarrat und den Disziplinarsenat in sinngemäßer Anwendung des V. Abschnitts. Disziplinarstrafen und einstweilige Maßnahmen, die die Berufsausübung beschränken, dürfen nur mit Wirksamkeit für das Inland ausgesprochen werden. An die Stelle der Disziplinarstrafen gemäß § 48 Abs. 1 lit. c und d tritt das Verbot, die Dienstleistungen im Inland zu erbringen.
+(3) Bestehen im Herkunftsstaat keine berufsständischen Organisationen mit Disziplinargewalt über den dienstleistenden Patentanwalt, unterliegt dieser der Disziplinarbehandlung durch den Disziplinarrat in sinngemäßer Anwendung des V. Abschnitts. Disziplinarstrafen und einstweilige Maßnahmen, die die Berufsausübung beschränken, dürfen nur mit Wirksamkeit für das Inland ausgesprochen werden. An die Stelle der Disziplinarstrafen gemäß § 48 Abs. 1 lit. c und d tritt das Verbot, die Dienstleistungen im Inland zu erbringen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12027638","since":"1967-07-07"} -->
+<!-- {"label":"§ 17","id":"NOR40152792","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 17. (1) Der Patentanwalt ist verpflichtet, die übernommenen Vertretungen mit Gewissenhaftigkeit zu führen und die Interessen seiner Partei mit Eifer und Treue zu wahren. Er ist befugt, alles, was er nach dem Gesetz zur Vertretung seiner Partei für dienlich erachtet, unumwunden vorzubringen und ihre Angriffs- und Verteidigungsmittel in jeder Weise zu gebrauchen, welche seiner Vollmacht, seinem Gewissen und den Gesetzen nicht widerstreiten.
-(2) Er ist insbesondere zur Verschwiegenheit über die ihm in seiner Eigenschaft als Patentanwalt anvertrauten Angelegenheiten verpflichtet und darf hinsichtlich dieser Angelegenheiten auch die Aussage als Zeuge vor den Zivilgerichten und vor den Verwaltungsbehörden verweigern.
+(2) Er ist insbesondere zur Verschwiegenheit über die ihm in seiner Eigenschaft als Patentanwalt anvertrauten Angelegenheiten verpflichtet und darf hinsichtlich dieser Angelegenheiten auch die Aussage als Zeuge vor den Gerichten und vor den Verwaltungsbehörden verweigern.
 (3) Die Bestimmung des Abs. 2 hat sinngemäß auch auf Patentanwaltsanwärter und sonstige Angestellte des Patentanwaltes Anwendung zu finden.
 
 ## § 18
@@ -263,9 +263,9 @@ Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpfl
 § 19a der Rechtsanwaltsordnung (RAO), RGBl. Nr. 96/1868, ist sinngemäß anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40096005","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 23","id":"NOR40152793","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 23. (1) Der Patentanwalt ist verpflichtet, die unentgeltliche Vertretung von Parteien im Patenterteilungsverfahren sowie im Verfahren vor der Nichtigkeitsabteilung und vor dem Obersten Patent- und Markensenat in Patentangelegenheiten nach Maßgabe der folgenden Bestimmungen zu übernehmen.
+§ 23. (1) Der Patentanwalt ist verpflichtet, die unentgeltliche Vertretung von Parteien im Patenterteilungsverfahren, im Verfahren vor der Nichtigkeitsabteilung sowie in einem allfälligen Rechtsmittelverfahren vor dem Oberlandesgericht Wien gegen die Entscheidung der Nichtigkeitsabteilung in Patentangelegenheiten nach Maßgabe der folgenden Bestimmungen zu übernehmen.
 (2) Der Präsident des Patentamtes hat Personen auf ihr Ansuchen die Beiordnung eines Patentanwaltes zur unentgeltlichen Vertretung zu bewilligen, wenn die Mittellosigkeit des Antragstellers nachgewiesen worden ist, der Antrag nicht offenbar mutwillig oder aussichtslos und die Vertretung durch einen Patentanwalt zweckmäßig ist.
 (3) Bei der Beurteilung der Mittellosigkeit des Antragstellers ist auf sein Einkommen, das er durch seinen Erwerb oder aus anderen Quellen bezieht oder zu erwarten hat, auf sein Vermögen und dessen Belastung sowie auf die Zahl der Personen, für deren Unterhalt er zu sorgen hat, Rücksicht zu nehmen. § 66 der Zivilprozessordnung, RGBl. Nr. 113/1895, ist sinngemäß anzuwenden.
 (4) Die Patentanwaltskammer hat nach Verständigung durch den Präsidenten des Patentamtes von der Bewilligung gemäß Abs. 2 den Patentanwalt zu bestimmen, der die unentgeltliche Vertretung zu übernehmen hat. Das Vorliegen der im § 18 Abs. 1 angegebenen Umstände hat der Patentanwalt unverzüglich bei der Patentanwaltskammer geltend zu machen.
@@ -282,9 +282,9 @@ Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpfl
 (3) Die Patentanwaltskammer hat die vergüteten Beträge zur Unterstützung von erwerbsunfähigen oder unverschuldet in Not geratenen Patentanwälten, von überlebenden Ehegatten oder eingetragenen Partnern und von Waisen nach Patentanwälten oder für andere humanitäre Standeszwecke sowie für Aus- und Weiterbildungsmaßnahmen der Patentanwälte und Patentanwaltsanwärter zu verwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40096007","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 25","id":"NOR40152794","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 25. Die Wahl und Änderung des Kanzleisitzes steht dem Patentanwalt frei. Er hat jedoch die eingetretene Änderung des Sitzes binnen drei Tagen der Patentanwaltskammer anzuzeigen. Diese hat hiervon dem Patentamt und dem Obersten Patent- und Markensenat unverzüglich Mitteilung zu machen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Sitzverlegung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
+§ 25. Die Wahl und Änderung des Kanzleisitzes steht dem Patentanwalt frei. Er hat jedoch die eingetretene Änderung des Sitzes binnen drei Tagen der Patentanwaltskammer anzuzeigen. Diese hat hiervon dem Patentamt unverzüglich Mitteilung zu machen und auf Kosten des betreffenden Patentanwalts die Kundmachung der Sitzverlegung im „Patentblatt“ zu veranlassen sowie im Internet auf der Homepage der Patentanwaltskammer (http://www.oepak.at) unverzüglich und allgemein zugänglich zu veröffentlichen.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR40113618","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
@@ -295,10 +295,10 @@ Ferner muss er eine der Art und dem Umfang des Risikos angemessene Berufshaftpfl
 (3) Sowohl die Kanzlei als auch die Niederlassungen sind Abgabestellen im Sinn des § 2 Z 4 des Zustellgesetzes, BGBl. Nr. 200/1982.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12027647","since":"1967-07-07"} -->
+<!-- {"label":"§ 26","id":"NOR40152795","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 26. (1) Der Patentanwalt ist berechtigt, sich unter seiner Verantwortung von einem anderen Patentanwalt, einem Rechtsanwalt oder einem bei ihm beschäftigten Patentanwaltsanwärter vertreten zu lassen. Vor dem Obersten Patent- und Markensenat und vor der Nichtigkeitsabteilung des Patentamtes ist die Vertretung durch einen Patentanwaltsanwärter jedoch unzulässig; doch ist ihm vor diesen Behörden das Wort zu gestatten, wenn es der einschreitende Patentanwalt oder Rechtsanwalt beantragt.
-(2) Wird infolge der Verhinderung eines Patentanwaltes von diesem für alle von ihm zu führenden Angelegenheiten ein anderer Patentanwalt oder ein Rechtsanwalt zu seinem Vertreter bestellt und dauert die Verhinderung mehr als sechs Wochen, so ist die Vertretung der Patentanwaltskammer und von dieser dem Patentamt und dem Obersten Patent- und Markensenat anzuzeigen.
+§ 26. (1) Der Patentanwalt ist berechtigt, sich unter seiner Verantwortung von einem anderen Patentanwalt, einem Rechtsanwalt oder einem bei ihm beschäftigten Patentanwaltsanwärter vertreten zu lassen. Vor der Nichtigkeitsabteilung des Patentamtes und im Rechtsmittelverfahren gegen die Entscheidung der Nichtigkeitsabteilung ist die Vertretung durch einen Patentanwaltsanwärter jedoch unzulässig; doch ist ihm in den jeweiligen mündlichen Verhandlungen das Wort zu gestatten, wenn es der einschreitende Patentanwalt oder Rechtsanwalt beantragt.
+(2) Wird infolge der Verhinderung eines Patentanwaltes von diesem für alle von ihm zu führenden Angelegenheiten ein anderer Patentanwalt oder ein Rechtsanwalt zu seinem Vertreter bestellt und dauert die Verhinderung mehr als sechs Wochen, so ist die Vertretung der Patentanwaltskammer und von dieser dem Patentamt anzuzeigen.
 (3) Der Patentanwalt ist ferner befugt, fachlich entsprechend befähigte Angestellte, die nicht Patentanwaltsanwärter sind, unter seiner Verantwortung zu Besprechungen, zur Entgegennahme von Aufträgen, zur Akteneinsicht und zur Empfangnahme von Urkunden und Erledigungen zu ermächtigen.
 
 ## § 27
@@ -396,13 +396,13 @@ Beantragen sie neuerlich die Eintragung in die Liste der Patentanwälte, so sind
 - c) die Hauptversammlung.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40096012","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 34","id":"NOR40152796","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 34. (1) Die Hauptversammlung ist die Versammlung der Kammermitglieder. Sie ist vom Präsidenten, so oft dieser es für nötig findet, jedoch mindestens einmal jährlich, mittels eingeschriebenen Briefes oder in sonst nachweisbarer Weise einzuberufen. Auf Verlangen von vier Vorstandsmitgliedern einschließlich der Ersatzmitglieder oder eines Fünftels der Kammermitglieder muss die Hauptversammlung einberufen werden. Sie ist innerhalb von vier Wochen nach Stellung dieses Verlangens abzuhalten.
 (2) Die Hauptversammlung ist zur Wahrung der der Patentanwaltskammer zustehenden Rechte berufen. Sie ist insbesondere zuständig für
 - a) die Erlassung der Geschäftsordnung der Kammer und des Vorstandes sowie die Änderung dieser Geschäftsordnungen;
 - b) die Wahl des Präsidenten, des Vizepräsidenten, von drei weiteren Mitgliedern des Vorstandes und von drei Ersatzmitliedern;
-- c) die Erstattung des Vorschlages für die Bestellung der dem Patentanwaltsstand angehörenden Mitglieder und Ersatzmitglieder des Disziplinarrates und des Disziplinarsenates (§ 51 Abs. 2) sowie für die Bestellung des Disziplinaranwaltes und seiner Stellvertreter (§ 54 Abs. 1);
+- c) die Erstattung des Vorschlages für die Bestellung der dem Patentanwaltsstand angehörenden Mitglieder und Ersatzmitglieder des Disziplinarrates (§ 51 Abs. 2) sowie für die Bestellung des Disziplinaranwaltes und seiner Stellvertreter (§ 54 Abs. 1);
 - d) die Prüfung und Genehmigung des Jahresvoranschlages über die Einnahmen und Ausgaben der Patentanwaltskammer;
 - e) die Prüfung und Genehmigung des Rechnungsabschlusses und der Geldgebarung des Vorstandes, dessen Entlastung sowie die Wahl von zwei Rechnungsprüfern;
 - f) die Erlassung einer Umlagenordnung sowie die Festsetzung der von den Kammermitgliedern zu entrichtenden Kammerumlage (§ 43 Abs. 2); dabei ist auf die der Kammer zukommenden Aufgaben Bedacht zu nehmen und die Leistungsfähigkeit der Kammerangehörigen zu berücksichtigen;
@@ -447,12 +447,12 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (3) Der Präsident wird im Fall der Verhinderung durch den Vizepräsidenten vertreten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40022770","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 37","id":"NOR40152797","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 37. (1) Der Präsident, der Vizepräsident und drei weitere Mitglieder des Vorstandes sowie drei Ersatzmitglieder sind in der Hauptversammlung durch geheime Wahl aus der Mitte der Kammermitglieder zu wählen. Als gewählt gilt, wer die absolute Stimmenmehrheit der bei der Abstimmung anwesenden Kammermitglieder auf sich vereinigt. Die Ausübung des Wahlrechtes durch einen anderen, bevollmächtigten Patentanwalt ist zulässig.
 (2) Ergibt sich weder im ersten noch im zweiten Wahlgang eine absolute Stimmenmehrheit, so gelangen die beiden Kandidaten, die im zweiten Wahlgang die meisten Stimmen erhalten haben, in die engere Wahl. Jede Stimme, die bei dieser Wahl auf eine nicht in die engere Wahl gelangte Person fällt, ist ungültig.
 (3) Der Präsident, der Vizepräsident, die übrigen Vorstandsmitglieder und die Ersatzmitglieder werden auf die Dauer von drei Jahren gewählt. Sie haben nach Ablauf dieser Frist ihre Amtstätigkeit bis zur erfolgten Neuwahl fortzusetzen. Eine Wiederwahl ist zulässig.
-(4) Das Wahlergebnis ist dem Bundesminister für Verkehr, Innovation und Technologie, dem Patentamt und dem Obersten Patent- und Markensenat binnen einer Woche mitzuteilen.
+(4) Das Wahlergebnis ist dem Bundesminister für Verkehr, Innovation und Technologie und dem Patentamt binnen einer Woche mitzuteilen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12027659","since":"1967-07-07"} -->
@@ -520,73 +520,69 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (2) Wer die Eintragung in die Liste der Patentanwälte oder der Patentanwaltsanwärter ungeachtet eines der Eintragung entgegenstehenden Hindernisses (§ 2 und § 4 Abs. 2) erschlichen hat, ist gleichfalls nach den Bestimmungen dieses Abschnittes zu behandeln. In diesem Fall finden die Bestimmungen über die Verjährung (§ 46) keine Anwendung.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40096014","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 48","id":"NOR40152798","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 48. (1) Disziplinarstrafen sind:
 - a) der schriftliche Verweis;
 - b) Geldstrafen bis zu 45 000 €;
-- c) Einstellung der Ausübung des Patentanwaltsberufs bis zur Dauer eines Jahres; gegen einen Patentanwaltsanwärter ist statt dieser Strafe auf Verlust des Rechtes, seinen Dienstgeber gemäß § 26 Abs. 1 zu vertreten, bis zur Höchstdauer eines Jahres, sowie auf gleich lange Verschiebung des Zeitpunkts, zu dem er zur Patentanwaltsprüfung antreten kann, zu erkennen;
+- c) Einstellung der Ausübung des Patentanwaltsberufs bis zur Dauer eines Jahres; gegen einen Patentanwaltsanwärter ist statt dieser Strafe auf Verlust des Rechtes, seinen Dienstgeber gemäß § 26 Abs. 1 zu vertreten, bis zur Höchstdauer eines Jahres, sowie auf gleich lange Verschiebung des Zeitpunkts, zu dem er zur Patentanwaltsprüfung antreten oder in die Liste der Patentanwälte eingetragen werden kann, zu erkennen;
 - d) Ausschluß von der Ausübung des Patentanwaltsberufes oder von der Praxis als Patentanwaltsanwärter.
 (2) Art und Ausmaß der Strafe sind nach der Größe des Verschuldens und der daraus entstandenen Nachteile zu bestimmen.
 (3) Die im Abs. 1 lit. b und c genannten Strafen können auch nebeneinander verhängt werden.
-(4) Jede in Rechtskraft erwachsene Disziplinarstrafe ist in der Liste der Patentanwälte, im Meldeverzeichnis der dienstleistenden Patentanwälte oder in der Liste der Patentanwaltsanwärter vorzumerken. Rechtskräftige Disziplinarstrafen nach Abs. 1 lit. c und d oder nach § 16c Abs. 3 sind dem Patentamt und dem Obersten Patent- und Markensenat mitzuteilen. Werden derartige Disziplinarstrafen über einen Patentanwalt verhängt, so sind sie auf Kosten des betreffenden Patentanwalts in der im § 6 Abs. 2 angegebenen Weise zu veröffentlichen.
+(4) Jede in Rechtskraft erwachsene Disziplinarstrafe ist in der Liste der Patentanwälte, im Meldeverzeichnis der dienstleistenden Patentanwälte oder in der Liste der Patentanwaltsanwärter vorzumerken. Rechtskräftige Disziplinarstrafen nach Abs. 1 lit. c und d oder nach § 16c Abs. 3 sind dem Patentamt mitzuteilen. Werden derartige Disziplinarstrafen über einen Patentanwalt verhängt, so sind sie auf Kosten des betreffenden Patentanwalts in der im § 6 Abs. 2 angegebenen Weise zu veröffentlichen.
 (5) Vormerkungen gemäß Abs. 1 lit. a und b sind nach fünf Jahren und jene gemäß Abs. 1 lit. c und § 16c Abs. 3 nach zehn Jahren zu löschen. Der betroffene Patentanwalt oder Patentanwaltsanwärter ist hiervon zu verständigen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40022774","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 49","id":"NOR40152799","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 49. Zur Durchführung des Disziplinarverfahrens wird als erste Instanz bei der Patentanwaltskammer der Disziplinarrat und als zweite und letzte Instanz beim Bundesministerium für Verkehr, Innovation und Technologie der Disziplinarsenat eingerichtet. Der Sachaufwand für den Disziplinarrat und für den Disziplinarsenat ist von der Patentanwaltskammer zu tragen.
+§ 49. Zur Durchführung des Disziplinarverfahrens wird bei der Patentanwaltskammer der Disziplinarrat eingerichtet. Der Sachaufwand für das Disziplinarverfahren ist von der Patentanwaltskammer zu tragen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12027671","since":"1967-07-07"} -->
+<!-- {"label":"§ 50","id":"NOR40152800","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 50. (1) Der Disziplinarrat besteht aus einem rechtskundigen Mitglied des Patentamtes als Vorsitzenden sowie aus zwei Patentanwälten als Beisitzern.
-(2) Der Disziplinarsenat besteht aus einem Richter als Vorsitzenden sowie aus einem rechtskundigen und einem fachtechnischen Mitglied des Patentamtes und zwei Patentanwälten als Beisitzern.
-(3) Die Mitglieder des Disziplinarrates und des Disziplinarsenates dürfen nicht dem Vorstand (§ 35) angehören.
+§ 50. Der Disziplinarrat besteht aus einem rechtskundigen Mitglied des Patentamtes als Vorsitzenden sowie aus zwei Patentanwälten als Beisitzern. Die Mitglieder des Disziplinarrates dürfen nicht dem Vorstand (§ 35) angehören.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40096015","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 51","id":"NOR40152801","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 51. (1) Die Mitglieder und Ersatzmitglieder des Disziplinarrates und des Disziplinarsenates werden vom Bundespräsidenten für eine dreijährige Funktionsdauer ernannt, und zwar
-- a) der Vorsitzende des Disziplinarsenats und dessen Stellvertreter aus dem Kreis der Richter der Gehaltsgruppe R 2 oder einer höheren Gehaltsgruppe;
-- b) der Vorsitzende des Disziplinarrates und dessen Stellvertreter aus dem Kreis der rechtskundigen Mitglieder des Patentamtes;
-- c) je ein Mitglied des Disziplinarsenates und je ein Ersatzmitglied aus dem Kreis der rechtskundigen und der fachtechnischen Mitglieder des Patentamtes;
-- d) je zwei Mitglieder des Disziplinarsenates und des Disziplinarrates sowie je drei Ersatzmitglieder für den Disziplinarsenat und den Disziplinarrat aus dem Kreis der Patentanwälte.
-(2) Für die Ernennung der im Abs. 1 genannten Mitglieder und Ersatzmitglieder steht hinsichtlich der Richter dem Bundesminister für Justiz und hinsichtlich der Mitglieder des Patentamts dem Bundesminister für Verkehr, Innovation und Technologie ein Vorschlagsrecht an die Bundesregierung zu. Hinsichtlich der Patentanwälte hat die Patentanwaltskammer die Vorschläge an den Bundesminister für Verkehr, Innovation und Technologie zu erstatten, die von diesem an die Bundesregierung weiterzuleiten sind. Die Bundesregierung ist an die Vorschläge der Patentanwaltskammer gebunden.
-(3) Im Bedarfsfall sind der Disziplinarrat und der Disziplinarsenat durch Ernennung von weiteren Mitgliedern und Ersatzmitgliedern für den Rest der Funktionsdauer entsprechend den Vorschriften der Abs. 1 und 2 zu ergänzen.
+§ 51. (1) Die Mitglieder und Ersatzmitglieder des Disziplinarrates werden vom Bundespräsidenten für eine sechsjährige Funktionsdauer ernannt, und zwar
+- a) der Vorsitzende des Disziplinarrates und dessen Stellvertreter aus dem Kreis der rechtskundigen Mitglieder des Patentamtes;
+- b) zwei Mitglieder des Disziplinarrates sowie drei Ersatzmitglieder für den Disziplinarrat aus dem Kreis der Patentanwälte.
+(2) Für deren Ernennung steht hinsichtlich der Mitglieder des Patentamts dem Bundesminister für Verkehr, Innovation und Technologie ein Vorschlagsrecht an die Bundesregierung zu. Hinsichtlich der Patentanwälte hat die Patentanwaltskammer die Vorschläge an den Bundesminister für Verkehr, Innovation und Technologie zu erstatten, die von diesem an die Bundesregierung weiterzuleiten sind.
+(3) Im Bedarfsfall ist der Disziplinarrat durch Ernennung von weiteren Mitgliedern und Ersatzmitgliedern für den Rest der Funktionsdauer entsprechend den Vorschriften der Abs. 1 und 2 zu ergänzen.
 (4) Im Falle des Ausscheidens (§ 55), der Ausschließung oder Ablehnung (§ 56) des Vorsitzenden oder eines Beisitzers oder im Fall der Verhinderung an der Teilnahme am Disziplinarverfahren aus triftigen Gründen tritt an Stelle des Vorsitzenden dessen Stellvertreter und an Stelle eines Mitgliedes ein Ersatzmitglied mit gleicher Qualifikation (§ 50) in der Reihenfolge der Ernennung (Abs. 1 und 3).
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40113620","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 52","id":"NOR40152802","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 52. (1) Die Mitglieder des Disziplinarrates und des Disziplinarsenates sind in Ausübung dieses Amtes an keine Weisungen gebunden. Die Entscheidungen des Disziplinarsenates unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie hat das Recht, sich über alle Gegenstände der Geschäftsführung des Disziplinarrates und des Disziplinarsenates zu unterrichten.
+§ 52. (1) Die Mitglieder des Disziplinarrates sind in Ausübung dieses Amtes an keine Weisungen gebunden.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat das Recht, sich über alle Gegenstände der Geschäftsführung des Disziplinarrates zu unterrichten.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12027674","since":"1967-07-07"} -->
+<!-- {"label":"§ 53","id":"NOR40152803","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 53. Das Amt eines Mitgliedes des Disziplinarrates oder des Disziplinarsenates, das Amt des Disziplinaranwaltes (§ 54 Abs. 1) und das Amt des Untersuchungskommissärs (§ 61) sind unbesoldete Ehrenämter, doch hat die Patentanwaltskammer den genannten Funktionären die Barauslagen zu vergüten und ihnen sowie dem Disziplinarrat und dem Disziplinarsenat die zur Durchführung des Disziplinarverfahrens notwendigen Vorschüsse zu gewähren.
+§ 53. Das Amt eines Mitgliedes des Disziplinarrates, das Amt des Disziplinaranwaltes (§ 54 Abs. 1) und das Amt des Untersuchungskommissärs (§ 61) sind unbesoldete Ehrenämter, doch hat die Patentanwaltskammer den Genannten die Barauslagen zu vergüten und ihnen die zur Durchführung des Disziplinarverfahrens notwendigen Vorschüsse zu gewähren.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12027675","since":"1967-07-07"} -->
+<!-- {"label":"§ 54","id":"NOR40152804","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 54. (1) Der Disziplinaranwalt und zwei Stellvertreter werden vom Bundespräsidenten für eine dreijährige Funktionsdauer aus dem Kreis der Patentanwälte ernannt. Sie dürfen nicht Mitglieder des Disziplinarrates oder des Disziplinarsenates sein. § 51 Abs. 2 bis 4 gelten sinngemäß.
-(2) Der Disziplinaranwalt hat die Anzeige vor dem Disziplinarrat und vor dem Disziplinarsenat zu vertreten. Er ist vom Disziplinarrat und vom Disziplinarsenat vor jeder Beschlußfassung zu hören.
+§ 54. (1) Der Disziplinaranwalt und zwei Stellvertreter werden vom Bundespräsidenten für eine sechsjährige Funktionsdauer aus dem Kreis der Patentanwälte ernannt. Sie dürfen nicht Mitglieder des Disziplinarrates sein. § 51 Abs. 2 bis 4 gelten sinngemäß.
+(2) Der Disziplinaranwalt hat die Anzeige vor dem Disziplinarrat zu vertreten. Er ist vom Disziplinarrat vor jeder Beschlussfassung zu hören.
 (3) Der Disziplinaranwalt ist an die Weisungen der Aufsichtsbehörde (§ 30 Abs. 3) gebunden und insbesondere verpflichtet, auf deren Weisung Disziplinaranzeigen zu erstatten, Anträge zu stellen und Rechtsmittel zu ergreifen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40113621","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 55","id":"NOR40152805","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 55. (1) Die Mitglieder des Disziplinarrates und des Disziplinarsenates sowie der Disziplinaranwalt scheiden aus, wenn in ihrer dienstlichen oder beruflichen Stellung eine Veränderung eintritt, mit der die Voraussetzungen für ihre Ernennung entfallen.
-(2) Während der Dauer eines gegen ein Mitglied des Disziplinarrates oder des Disziplinarsenates oder gegen einen Disziplinaranwalt anhängigen strafgerichtlichen oder Disziplinarverfahrens ruht dessen Funktion. Sie erlischt, wenn das strafgerichtliche Verfahren mit einer Verurteilung oder das Disziplinarverfahren mit einer Disziplinarstrafe endet.
+§ 55. (1) Die Mitglieder des Disziplinarrates und der Disziplinaranwalt scheiden aus, wenn in ihrer dienstlichen oder beruflichen Stellung eine Veränderung eintritt, mit der die Voraussetzungen für ihre Ernennung entfallen.
+(2) Während der Dauer eines gegen ein Mitglied des Disziplinarrates oder gegen einen Disziplinaranwalt anhängigen strafgerichtlichen oder Disziplinarverfahrens ruht dessen Funktion. Sie erlischt, wenn das strafgerichtliche Verfahren mit einer Verurteilung oder das Disziplinarverfahren mit einer Disziplinarstrafe endet.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann ein Mitglied des Disziplinarrates abberufen, wenn es
 - 1. aufgrund seiner gesundheitlichen Verfassung die mit seiner Funktion verbundenen Aufgaben nicht mehr erfüllen kann oder
 - 2. die mit seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12027677","since":"1967-07-07"} -->
+<!-- {"label":"§ 56","id":"NOR40152806","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 56. Der beschuldigte Patentanwalt hat das Recht, binnen einer Woche nach Zustellung des Verweisungsbeschlusses (§ 58 Abs. 2, § 65 Abs. 1 und 2) zwei Mitglieder des Disziplinarrates ohne Angabe von Gründen abzulehnen. Das gleiche Recht steht ihm gegenüber dem Disziplinarsenat zu. Die Frist läuft in diesem Fall von dem Zeitpunkt an, in dem ihm die Zusammensetzung des Disziplinarsenates bekanntgegeben worden ist.
+§ 56. Der beschuldigte Patentanwalt hat das Recht, binnen einer Woche nach Zustellung des Verweisungsbeschlusses (§ 58 Abs. 2, § 65 Abs. 1 und 2) zwei Mitglieder des Disziplinarrates ohne Angabe von Gründen abzulehnen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12027678","since":"1967-07-07"} -->
@@ -594,11 +590,11 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 § 57. Der Beschuldigte hat das Recht, sich im Disziplinarverfahren eines anderen Patentanwaltes oder eines Rechtsanwaltes als Verteidiger zu bedienen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12027679","since":"1967-07-07"} -->
+<!-- {"label":"§ 58","id":"NOR40152807","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 58. (1) Anzeigen wegen Pflichtverletzungen sind beim Disziplinarrat zu erstatten. Dieser hat nach Anhörung des Disziplinaranwaltes ohne mündliche Verhandlung die Einleitung der Disziplinaruntersuchung zu beschließen, wenn auf Grund der Anzeige der Verdacht eines Disziplinarvergehens gegeben ist. Vor der Beschlußfassung kann die Vornahme von Erhebungen verfügt werden.
 (2) Mit Zustimmung des Disziplinaranwaltes hat der Disziplinarrat sofort die Verweisung der Sache zur mündlichen Verhandlung zu beschließen, wenn der in der Anzeige behauptete Sachverhalt für die Durchführung der mündlichen Verhandlung als ausreichend geklärt befunden wurde. Für einen solchen Beschluß gelten die Bestimmungen des § 65 Abs. 2.
-(3) Gegen die Einleitung der Disziplinaruntersuchung ist kein Rechtsmittel zulässig. Gegen den Beschluß des Disziplinarrates, mit dem die Einleitung abgelehnt wird, steht dem Disziplinaranwalt binnen zwei Wochen die Berufung an den Disziplinarsenat offen.
+(3) Gegen die Einleitung der Disziplinaruntersuchung ist kein Rechtsmittel zulässig. Gegen den Beschluss des Disziplinarrates, mit dem die Einleitung abgelehnt wird, steht dem Disziplinaranwalt die Beschwerde offen.
 (4) Der Beschluß, mit dem die Einleitung der Disziplinaruntersuchung verfügt oder abgelehnt wird, ist unverzüglich auch der Aufsichtsbehörde zuzustellen.
 
 ## § 59
@@ -607,13 +603,13 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 § 59. Erachtet der Disziplinarrat, daß die einem Patentanwalt angelastete Pflichtverletzung strafgerichtlich zu ahnden ist, so ist die Anzeige an die Staatsanwaltschaft zu erstatten. Bis zum Abschluß des strafgerichtlichen Verfahrens hat das Disziplinarverfahren zu ruhen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40096016","since":"2008-01-10","amended_by":"BGBl. I Nr. 15/2008"} -->
+<!-- {"label":"§ 60","id":"NOR40152808","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 60. (1) Der Disziplinarrat ist in dringenden Fällen berechtigt, Maßnahmen der Vorsicht, die sich auf die Einstellung der Ausübung der Patentanwaltschaft oder die Entziehung des Rechts des Patentanwaltsanwärters zur Vertretung gemäß § 26 Abs. 1 erstrecken können, zu beschließen, solange
 - a) gegen einen Patentanwalt oder einen Patentanwaltsanwärter ein gerichtliches Strafverfahren anhängig ist oder von der Staatsanwaltschaft Vorerhebungen durch die Sicherheitsbehörden geführt werden oder
 - b) die verhängte Disziplinarstrafe des Ausschlusses von der Ausübung des Patentanwaltsberufs oder von der Praxis als Patentanwaltsanwärter noch nicht rechtskräftig ist oder
 - c) gegen einen Patentanwalt ein Antrag auf Eröffnung eines Insolvenzverfahrens gestellt wird.
-(2) Von diesem Beschluss sind der Bundesminister für Verkehr, Innovation und Technologie, das Patentamt, der Oberste Patent- und Markensenat, die Patentanwaltskammer, der Beschuldigte und der Disziplinaranwalt zu verständigen. Der Beschluss ist in der Liste der Patentanwälte oder der Patentanwaltsanwärter ersichtlich zu machen.
+(2) Von diesem Beschluss sind der Bundesminister für Verkehr, Innovation und Technologie, das Patentamt, die Patentanwaltskammer, der Beschuldigte und der Disziplinaranwalt zu verständigen. Der Beschluss ist in der Liste der Patentanwälte oder der Patentanwaltsanwärter ersichtlich zu machen.
 (3) Die Zeit, während der gemäß Abs. 1 die Ausübung des Patentanwaltsberufs eingestellt oder das Recht des Patentanwaltsanwärters zur Vertretung entzogen war, ist in die Disziplinarstrafe der zeitweisen Einstellung der Ausübung des Patentanwaltsberufs, der Entziehung des Rechtes des Patentanwaltsanwärters zur Vertretung seines Dienstgebers oder des Aufschubs der Zulassung zur Patentanwaltsprüfung einzurechnen.
 
 ## § 61
@@ -642,11 +638,11 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (2) Nach Zustellung des Verweisungsbeschlusses haben der Beschuldigte und sein Verteidiger das Recht, die Verhandlungsakten mit Ausnahme der Beratungsprotokolle einzusehen und von ihnen Abschrift zu nehmen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12027686","since":"1967-07-07"} -->
+<!-- {"label":"§ 65","id":"NOR40152809","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 65. (1) Nach Abschluß der Untersuchung hat der Disziplinaranwalt seine Anträge an den Disziplinarrat zu stellen, der sodann zu beschließen hat, ob die Sache zur mündlichen Verhandlung verwiesen oder ob das Verfahren eingestellt wird.
 (2) Im Verweisungsbeschluß sind die Anschuldigungspunkte bestimmt anzuführen und die Verfügungen zu bezeichnen, die zur Vorbereitung der mündlichen Verhandlung zu treffen sind. Insbesondere kann das persönliche Erscheinen des Beschuldigten bei der mündlichen Verhandlung angeordnet werden. Mit dem Verweisungsbeschluß ist ferner die Ladung zur mündlichen Verhandlung, deren Zeitpunkt vom Vorsitzenden zu bestimmen ist, dem Beschuldigten zuzustellen. Gegen den Verweisungsbeschluß ist kein Rechtsmittel zulässig.
-(3) Der Beschluß auf Einstellung des Verfahrens ist zu begründen und der Aufsichtsbehörde, dem Beschuldigten sowie dem Disziplinaranwalt zuzustellen. Gegen den Beschluß auf Einstellung des Verfahrens steht dem Disziplinaranwalt binnen zwei Wochen die Berufung an den Disziplinarsenat offen.
+(3) Der Beschluss auf Einstellung des Verfahrens ist zu begründen und der Aufsichtsbehörde, dem Beschuldigten sowie dem Disziplinaranwalt zuzustellen. Gegen den Beschluss auf Einstellung des Verfahrens steht dem Disziplinaranwalt die Beschwerde offen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12027687","since":"1967-07-07"} -->
@@ -668,9 +664,9 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 § 68. Das Erkenntnis hat den Beschuldigten von der ihm im Verweisungsbeschluß zur Last gelegten Pflichtverletzung freizusprechen oder ihn für schuldig zu erklären. Im Fall eines Schuldspruches hat das Erkenntnis auch den Ausspruch über die verhängte Strafe sowie die Rechtsmittelbelehrung zu enthalten.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12027690","since":"1967-07-07"} -->
+<!-- {"label":"§ 69","id":"NOR40152810","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 69. Die Kosten des Verfahrens vor dem Disziplinarrat und dem Disziplinarsenat sind im Fall eines Schuldspruches vom Verurteilten und im Fall eines Freispruches von der Patentanwaltskammer zu tragen. Die Verfahrenskosten umfassen auch die Barauslagen gemäß § 53, deren Höhe im Erkenntnis zu bestimmen ist. Die Kosten des Verteidigers sind jedenfalls vom Beschuldigten zu tragen.
+§ 69. Die Kosten des Verfahrens vor dem Disziplinarrat sind im Fall eines Schuldspruches vom Verurteilten und im Fall eines Freispruches von der Patentanwaltskammer zu tragen. Die Verfahrenskosten umfassen auch die Barauslagen gemäß § 53, deren Höhe im Erkenntnis zu bestimmen ist. Die Kosten des Verteidigers sind jedenfalls vom Beschuldigten zu tragen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12027691","since":"1967-07-07"} -->
@@ -678,18 +674,16 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 § 70. Das Erkenntnis mit den wesentlichen Entscheidungsgründen ist sogleich zu verkünden. Die schriftliche Ausfertigung ist dem Beschuldigten, dem Disziplinaranwalt und der Aufsichtsbehörde zuzustellen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12027692","since":"1967-07-07"} -->
+<!-- {"label":"§ 71","id":"NOR40152811","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 71. (1) Gegen das Erkenntnis des Disziplinarrates steht dem Disziplinaranwalt und, im Fall eines Schuldspruches, dem Beschuldigten sowohl hinsichtlich des Ausspruches über Schuld und Strafe als auch hinsichtlich der Kostenentscheidung binnen zwei Wochen nach Zustellung des Erkenntnisses die Berufung an den Disziplinarsenat offen. Die Berufung ist beim Disziplinarrat einzubringen. Sie hat aufschiebende Wirkung.
-(2) Soweit in den vorhergehenden Bestimmungen nichts anderes angeordnet ist, können die im Zug des Disziplinarverfahrens ergangenen Beschlüsse nur gemeinsam mit der Berufung gegen die abschließende Entscheidung angefochten werden.
-(3) Ist die Berufung verspätet, unzulässig oder von einer Person eingebracht, der ein Berufungsrecht nicht zusteht, ist sie vom Vorsitzenden des Disziplinarrates ohne weiteres Verfahren zurückzuweisen.
+§ 71. Über Beschwerden gegen Erkenntnisse und Beschlüsse des Disziplinarrats entscheidet das Verwaltungsgericht des Landes.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12027693","since":"1967-07-07"} -->
+<!-- {"label":"§ 72","id":"NOR40152812","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
-§ 72. (1) Der Disziplinarsenat kann ohne mündliche Verhandlung das Erkenntnis des Disziplinarrates aufheben und die Sache an ihn zurückverweisen, wenn Verfahrensmängel eine neuerliche Durchführung des Verfahrens erforderlich machen.
-(2) Der Disziplinarsenat entscheidet über die Berufung ohne mündliche Verhandlung, wenn sich die Berufung nur gegen die Kostenentscheidung richtet.
-(3) In allen anderen Fällen ist nach Durchführung einer mündlichen Verhandlung zu entscheiden. Für diese und das Erkenntnis gelten die Vorschriften für das Verfahren vor dem Disziplinarrat sinngemäß. Vor Anberaumung der mündlichen Verhandlung kann der Disziplinarsenat auch eine ihm erforderlich scheinende Ergänzung der Erhebungen durch den Disziplinarrat vornehmen lassen.
+§ 72. (1) Zur Beschwerde legitimiert sind der Beschuldigte und der Disziplinaranwalt.
+(2) Das Recht auf Revision gegen Erkenntnisse des Verwaltungsgerichts des Landes gemäß Art. 133 Abs. 1 Z 1 B-VG steht auch dem Disziplinaranwalt zu.
+(3) Erkenntnisse und Beschlüsse des Verwaltungsgerichts des Landes in Disziplinarangelegenheiten sind der Patentanwaltskammer und dem Patentamt zur Kenntnis zu bringen.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12027694","since":"1967-07-07"} -->
@@ -721,15 +715,21 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (3) Von der Einleitung eines Verfahrens gemäß Abs. 1 ist die Patentanwaltskammer zu verständigen. Ihr kommt Parteistellung im Sinn des § 8 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, zu. Gegen die Einstellung des Verfahrens steht ihr die Berufung zu. § 56 Abs. 3 des Verwaltungsstrafgesetzes 1991 findet hiebei Anwendung.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40022780","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 77","id":"NOR40152813","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **ABSCHNITT VII**
 **Verfahrensbestimmungen**
-§ 77. (1) Soweit nichts anderes bestimmt ist, ist auf die nach diesem Bundesgesetz durchzuführenden Verfahren das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
-(2) Über Berufungen gegen die nach diesem Bundesgesetz vom Präsidenten des Patentamts und von den Organen der Patentanwaltskammer erlassenen Entscheidungen und Verfügungen entscheidet der Bundesminister für Verkehr, Innovation und Technologie.
+§ 77. Soweit nichts anderes bestimmt ist, ist auf die nach diesem Bundesgesetz durchzuführenden Verfahren sowie die vom Präsidenten des Patentamts und von den Organen der Patentanwaltskammer erlassenen Entscheidungen und Verfügungen das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
+
+## § 77a
+<!-- {"label":"§ 77a","id":"NOR40152816","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**ABSCHNITT VIII**
+**Übergangs- und Schlussbestimmungen**
+§ 77a. Die Zuständigkeit zur Weiterführung der mit Ablauf des 31. Dezember 2013 anhängigen Verfahren des Disziplinarsenates geht auf das Verwaltungsgericht des Landes über.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40022782","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 78","id":"NOR40152786","since":"2014-01-01","amended_by":"BGBl. I Nr. 107/2001"} -->
 
 **ABSCHNITT VIII**
 **Schlussbestimmungen**
@@ -758,13 +758,13 @@ sie bilden ein zweckgebundenes Sondervermögen der Patentanwaltskammer;
 (2) § 6 Abs. 2 und 3, § 7 Abs. 4, § 16 Abs. 1 und 3, § 16c Abs. 3, § 17 Abs. 2, § 23 Abs. 1, §§ 25, 26 Abs. 1 und 2, § 34 Abs. 2 lit. c, § 37 Abs. 4, § 48 Abs. 1 lit. c und Abs. 4, §§ 49, 50, 51 Abs. 1 bis 3, §§ 52, 53, 54 Abs. 1 und 2, § 55 Abs. 1 und 2, §§ 56, 58 Abs. 3, § 60 Abs. 2, § 65 Abs. 3, §§ 69, 71, 72, 77, die Überschrift des VIII. Abschnitts, §§ 77a und 81 Z 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 7a Abs. 1 lit. c und § 81 Z 2 und 4 in der bisher geltenden Fassung außer Kraft.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40022786","since":"2001-08-11","amended_by":"BGBl. I Nr. 107/2001"} -->
+<!-- {"label":"§ 81","id":"NOR40152815","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 81. Mit der Vollziehung dieses Bundesgesetzes sind betraut
-- 1. hinsichtlich des § 51 die Bundesregierung, der Bundesminister für Justiz und der Bundesminister für Verkehr, Innovation und Technologie, je nach ihrem Wirkungsbereich;
-- 2. hinsichtlich des § 54 Abs. 1 die Bundesregierung und der Bundesminister für Verkehr, Innovation und Technologie, je nach ihrem Wirkungsbereich;
+- 1. hinsichtlich des § 51 und des § 54 Abs. 1 die Bundesregierung und der Bundesminister für Verkehr, Innovation und Technologie, je nach ihrem Wirkungsbereich;
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 126/2013)
 - 3. hinsichtlich des § 32 Abs. 1 und 3 alle Bundesminister;
-- 4. hinsichtlich des § 23 Abs. 3 zweiter Satz der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Inneres;
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 126/2013)
 - 5. hinsichtlich des § 24 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen;
 - 6. hinsichtlich des § 16 Abs. 2 der Bundesminister für Justiz;
 - 7. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie.
