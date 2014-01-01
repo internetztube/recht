@@ -133,7 +133,7 @@ zu sorgen.
 (8) Die Regulierungsbehörde hat aufgrund einer Beschwerde gemäß § 36 Abs. 1 Z 1 die Einhaltung des Verfahrens der Erstellung und Überarbeitung des Qualitätssicherungssystems zu überprüfen und festzustellen, ob und durch welchen Sachverhalt gegen die vorstehenden gesetzlichen Bestimmungen verstoßen wurde und kann dazu im Falle des Verstoßes Aufträge zur Einhaltung des Verfahrens erteilen. Eine Überprüfung durch die Regulierungsbehörde hat jedenfalls alle zwei Jahre stattzufinden.
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40136835","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
+<!-- {"label":"§ 4b","id":"NOR40150518","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Besonderer Auftrag für ein Sport-Spartenprogramm**
 § 4b. (1) Der Österreichische Rundfunk hat nach Maßgabe der wirtschaftlichen Tragbarkeit ein Fernseh-Spartenprogramm zu veranstalten, das der insbesondere aktuellen Berichterstattung über Sportarten und Sportbewerbe – einschließlich der Ausstrahlung von Übertragungen von Sportbewerben – dient, denen üblicherweise in der österreichischen Medienberichterstattung kein breiter Raum zukommt. In diesem Programm hat der Österreichische Rundfunk insbesondere:
@@ -149,7 +149,7 @@ Es ist überwiegend über Sportarten und –bewerbe zu berichten, die in Österr
 (3) Wird auf demselben Kanal ein weiteres Programm verbreitet, so ist für eine eindeutige Unterscheidbarkeit insbesondere mittels ständiger Kennzeichnung Sorge zu tragen.
 (4) Sportbewerbe, denen in der österreichischen Medienberichterstattung breiter Raum zukommt (Premium-Sportbewerb), dürfen im Sport-Spartenprogramm nicht gezeigt werden. Zu diesen Sportbewerben zählen insbesondere:
 - 1. Bewerbe der obersten österreichischen bundesweiten Herren-Profi-Fußballliga, soweit es sich nicht um Bewerbe der Nachwuchsklassen handelt;
-- 2. Bewerbe europäischer grenzüberschreitender Herren-Profi-Fußballligen und Cup-Bewerben sowie Bewerbe von Herren-Profi-Fußballwelt- und Europameisterschaften, soweit es sich nicht um Bewerbe der Nachwuchsklassen oder um Qualifikationsspiele von geringem öffentlichen Interesse handelt;
+- 2. Bewerbe europäischer grenzüberschreitender Herren-Profi-Fußballligen und Herren-Profi-Fußball-Cup-Bewerbe sowie Bewerbe von Herren-Profi-Fußballwelt- und Europameisterschaften, soweit es sich nicht um Bewerbe der Nachwuchsklassen oder um Qualifikationsspiele von geringem öffentlichen Interesse handelt;
 - 3. Bewerbe des alpinen oder nordischen Schiweltcups und Bewerbe von alpinen oder nordischen Schiweltmeisterschaften;
 - 4. Bewerbe von olympischen Sommer- und Winterspielen, sofern nicht ausnahmsweise diesen Bewerben in der österreichischen Medienberichterstattung kein breiter Raum zukommt;
 - 5. Bewerbe der Formel 1.
@@ -301,7 +301,7 @@ Ein Indiz für eine wesentliche Unterscheidung liegt vor, wenn der aus der Neusc
 (5) Neben dem Österreichischen Rundfunk als Antragsteller kommt im Verfahren vor der Regulierungsbehörde der Bundeswettbewerbsbehörde Parteistellung zur Wahrung der Interessen des Wettbewerbs zu; sie kann gegen die Entscheidung Beschwerde beim Verwaltungsgerichtshof erheben.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40119493","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 6b","id":"NOR40150519","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Entscheidung**
 § 6b. (1) Die Regulierungsbehörde hat das neue Angebot zu genehmigen, wenn das neue Angebot den Vorgaben dieses Gesetzes entspricht und
@@ -316,8 +316,7 @@ Ein Indiz für eine wesentliche Unterscheidung liegt vor, wenn der aus der Neusc
 - 5. allfällige positive Wettbewerbsauswirkungen des neuen Angebots insbesondere aufgrund seiner im Vergleich zu existierenden Medienangeboten innovativen journalistischen oder technischen Ausgestaltung;
 - 6. allfällige positive Auswirkungen des neuen Angebots auf die Angebotsvielfalt für Seher, Hörer und Nutzer;
 - 7. die Stellungnahmen gemäß § 6a Abs. 4.
-(4) Im Verfahren findet § 66 Abs. 2 AVG mit der Maßgabe Anwendung, dass eine Behebung des Bescheides durch die Berufungsbehörde und eine Zurückverweisung an die im Instanzenzug untergeordnete Behörde auch dann erfolgen kann, wenn der der Berufungsbehörde vorliegende Sachverhalt so mangelhaft ermittelt ist, dass die Bestellung eines Sachverständigen erforderlich erscheint.
-(5) Der Österreichische Rundfunk hat das Angebotskonzept (§ 5a) samt Genehmigung durch die Regulierungsbehörde auf seiner Website leicht auffindbar und für die Dauer seiner Gültigkeit ständig zugänglich zu machen.
+(4) Der Österreichische Rundfunk hat das Angebotskonzept (§ 5a) samt Genehmigung durch die Regulierungsbehörde auf seiner Website leicht auffindbar und für die Dauer seiner Gültigkeit ständig zugänglich zu machen.
 
 ## § 6c
 <!-- {"label":"§ 6c","id":"NOR40119494","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -560,7 +559,7 @@ Anm. 1: Art. 3 Z 24 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 15 Abs. 3 
 (4) Sämtliche Mitglieder der Stiftungsorgane sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen im Rahmen ihrer Tätigkeit bekannt werdenden Umstände der Stiftung und der mit ihr verbundenen Unternehmen verpflichtet. Diese Geheimhaltungsverpflichtung besteht auch nach ihrem Ausscheiden als Mitglied eines Stiftungsorgans fort. Bei Ausscheiden sind alle schriftlichen Unterlagen, welche Angelegenheiten der Stiftung und der mit ihr verbundenen Unternehmen betreffen, an die Stiftung zurückzustellen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40136842","since":"2012-02-01","amended_by":"BGBl. I Nr. 15/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40150521","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Stiftungsrat**
 § 20. (1) Die Mitglieder des Stiftungsrates werden nach Maßgabe der nachfolgenden Bestimmungen bestellt:
@@ -583,14 +582,14 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 - 7. Personen, die einem Klub eines allgemeinen Vertretungskörpers zur Dienstleistung zugewiesen sind;
 - 8. Angestellte von Rechtsträgern der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG, BGBl. Nr. 369/1984);
 - 9. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in § 5, 6 oder 8 Abs. 1 des Bezügegesetzes genannten Organs des Bundes oder eines Landes;
-- 10. Bedienstete der Kommunikationsbehörde Austria und Mitglieder des Bundeskommunikationssenates sowie Angestellte der RTR-GmbH.
+- 10. Bedienstete der Kommunikationsbehörde Austria und Mitglieder des Bundesverwaltungsgerichtes sowie Angestellte der RTR-GmbH.
 (4) Die Funktionsperiode des Stiftungsrates dauert vier Jahre vom Tag seines ersten Zusammentretens an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neu bestellte Stiftungsrat zusammentritt. Während einer Funktionsperiode können die von der Bundesregierung bestellten Mitglieder nur dann vorzeitig abberufen werden, wenn der Bundespräsident eine neue Bundesregierung bestellt hat, ein von einem Land bestelltes Mitglied nur dann, wenn der Landtag eine neue Landesregierung gewählt hat und die von Publikumsrat und Zentralbetriebsrat bestellten Mitglieder nur dann, wenn diese sich neu konstituiert haben. Im Fall des vorzeitigen Ausscheidens ist unverzüglich ein neues Mitglied für den Rest der Funktionsperiode zu bestellen. Hat ein Mitglied des Stiftungsrates drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet oder tritt bei einem Mitglied ein Ausschlussgrund gemäß Abs. 3 nachträglich ein, so hat dies nach seiner Anhörung der Stiftungsrat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge und es ist ein neues Mitglied für den Rest der Funktionsperiode zu bestellen.
 (5) Wenn die zur Bestellung von Mitgliedern des Stiftungsrates berechtigten Organe gemäß Abs. 1 von diesem Recht keinen Gebrauch machen und keine Mitglieder bestellen, so bleiben bei einer Feststellung der Beschlussfähigkeit des Stiftungsrates gemäß Abs. 6 die nicht bestellten Mitglieder außer Betracht.
 (6) Der Stiftungsrat gibt sich seine Geschäftsordnung selbst. Er wählt aus seiner Mitte einen Vorsitzenden und einen Vorsitzenden-Stellvertreter. Die Sitzungen des Stiftungsrates werden von seinem Vorsitzenden, im Verhinderungsfall von dessen Stellvertreter einberufen; der Vorsitzende ist zur unverzüglichen Einberufung des Stiftungsrates verpflichtet, wenn dies von einem Drittel seiner Mitglieder oder vom Generaldirektor schriftlich unter Beifügung des Entwurfes einer Tagesordnung verlangt wird. Er ist bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlussfähig. Er fasst seine Beschlüsse in offener Abstimmung und – mit Ausnahme der Beschlüsse gemäß § 22 Abs. 5 und § 41 Abs. 1 – mit einfacher Mehrheit der abgegebenen Stimmen. Der Vorsitzende stimmt mit; bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden, im Verhinderungsfall die Stimme seines Stellvertreters. Bei Beschlüssen gemäß § 31 Abs. 1 und 2 sind die vom Zentralbetriebsrat bestellten Mitglieder des Stiftungsrates nicht stimmberechtigt und bei der Feststellung der Beschlussfähigkeit nicht mitzuzählen.
 (7) Der Stiftungsrat kann aus seiner Mitte zur Vorbereitung der Beschlussfassung für bestimmte Angelegenheiten und zur Überwachung der Geschäftsführung Ausschüsse bilden. Jeder Ausschuss hat aus mindestens fünf Mitgliedern zu bestehen.
 (8) Der Generaldirektor und der Vorsitzende des Publikumsrates oder sein Vertreter haben das Recht, an den Sitzungen des Stiftungsrates mit beratender Stimme teilzunehmen. Den Sitzungen des Stiftungsrates und seiner Ausschüsse, die sich mit der Feststellung des Jahresabschlusses und deren Vorbereitung sowie mit der Prüfung des Jahresabschlusses befassen, sind jedenfalls die Mitglieder der Prüfungskommission beizuziehen. Der Stiftungsrat oder seine Ausschüsse können darüber hinaus die Mitglieder der Prüfungskommission zu geplanten Prüfungen nach § 40 Abs. 3 dritter Satz und deren Ergebnis befragen. Die Mitglieder der Prüfungskommission trifft gegenüber dem Stiftungsrat keine Verschwiegenheitspflicht, sofern hiedurch nicht der Prüfungszweck vereitelt wird.
 (9) Für die Dauer einer Sitzung kann sich im Falle der Verhinderung ein Mitglied des Stiftungsrates durch ein anderes Mitglied in allen seinen Rechten vertreten lassen. Das verhinderte Mitglied hat eine solche Vertretung dem Vorsitzenden des Stiftungsrates schriftlich mitzuteilen. Ein derart vertretenes Mitglied ist bei der Feststellung der Beschlussfähigkeit nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
-(10) Wenn der Stiftungsrat drei Monate nach Ausschreibung der Funktion des Generaldirektors (§ 27 Abs. 1) keinen Generaldirektor bestellt, ein Monat nach vorzeitiger Vakanz der Funktion des Generaldirektors keine geeignete Person mit der vorläufigen Führung der Geschäfte des Generaldirektors betraut (§ 22 Abs. 1) oder in einer Angelegenheit des § 21 Abs. 1 Z 3 bis 6 und 7 bis 15 und Abs. 2 innerhalb von drei Monaten nach der erstmaligen Befassung nicht entscheidet, ist dies vom Bundeskommunikationssenat unverzüglich festzustellen. Ist innerhalb von vier Wochen nach dieser Feststellung noch immer keine Erledigung erfolgt, stellt der Bundeskommunikationssenat die Auflösung des Stiftungsrates fest. In diesem Fall sind die Mitglieder des Stiftungsrates unverzüglich neu zu bestellen.
+(10) Wenn der Stiftungsrat drei Monate nach Ausschreibung der Funktion des Generaldirektors (§ 27 Abs. 1) keinen Generaldirektor bestellt, ein Monat nach vorzeitiger Vakanz der Funktion des Generaldirektors keine geeignete Person mit der vorläufigen Führung der Geschäfte des Generaldirektors betraut (§ 22 Abs. 1) oder in einer Angelegenheit des § 21 Abs. 1 Z 3 bis 6 und 7 bis 15 und Abs. 2 innerhalb von drei Monaten nach der erstmaligen Befassung nicht entscheidet, ist dies von der Regulierungsbehörde unverzüglich festzustellen. Ist innerhalb von vier Wochen nach dieser Feststellung noch immer keine Erledigung erfolgt, stellt die Regulierungsbehörde die Auflösung des Stiftungsrates fest. In diesem Fall sind die Mitglieder des Stiftungsrates unverzüglich neu zu bestellen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40136843","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
@@ -684,7 +683,7 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 (3) Die Direktoren und Landesdirektoren haben das Recht, vom Stiftungsrat gehört zu werden, wenn der Generaldirektor Vorschlägen von ihrer Seite nicht Rechnung trägt. In diesem Falle sind die Betroffenen den diesbezüglichen Beratungen des Stiftungsrates beizuziehen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40136844","since":"2012-02-01","amended_by":"BGBl. I Nr. 15/2012"} -->
+<!-- {"label":"§ 26","id":"NOR40150522","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Qualifikation**
 § 26. (1) Personen, die im Österreichischen Rundfunk die Funktion des Generaldirektors, eines Direktors, eines Landesdirektors oder eines leitenden Angestellten ausüben, müssen folgende Voraussetzungen erfüllen:
@@ -699,7 +698,7 @@ Mit den Funktionen des Generaldirektors, eines Direktors oder eines Landesdirekt
 - 5. Personen, die einem Klub eines allgemeinen Vertretungskörpers zur Dienstleistung zugewiesen sind;
 - 6. Angestellte von Rechtsträgern der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG, BGBl. Nr. 369/1984);
 - 7. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes genannten Organs des Bundes oder eines Landes;
-- 8. Bedienstete der Kommunikationsbehörde Austria und Mitglieder des Bundeskommunikationssenates sowie Geschäftsführer und Angestellte der RTR-GmbH
+- 8. Bedienstete der Kommunikationsbehörde Austria und Mitglieder des Bundesverwaltungsgerichtes sowie Geschäftsführer und Angestellte der RTR-GmbH
 nicht betraut werden.
 (3) Für die im Abs. 1 genannten Personen gilt § 79 AktG sinngemäß. Ferner dürfen sie ohne Genehmigung des Stiftungsrates keinen Nebenerwerb und kein Aufsichtsratsmandat ausüben.
 
@@ -711,7 +710,7 @@ nicht betraut werden.
 (2) Bei der Auswahl von Bewerbern um eine ausgeschriebene Stelle sowie bei der Beförderung von Dienstnehmern ist in erster Linie die fachliche Eignung zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40136845","since":"2012-02-01","amended_by":"BGBl. I Nr. 15/2012"} -->
+<!-- {"label":"§ 28","id":"NOR40150523","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Publikumsrat**
 § 28. (1) Zur Wahrung der Interessen der Hörer und Seher ist am Sitz des Österreichischen Rundfunks ein Publikumsrat einzurichten.
@@ -724,7 +723,7 @@ nicht betraut werden.
 - 6. Personen, die einem Klub eines allgemeinen Vertretungskörpers zur Dienstleistung zugewiesen sind;
 - 7. Angestellte von Rechtsträgern der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG, BGBl. Nr. 369/1984);
 - 8. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes genannten Organs des Bundes oder eines Landes;
-- 9. Bedienstete der Kommunikationsbehörde Austria und Mitglieder des Bundeskommunikationssenates sowie Geschäftsführer und Angestellte der RTR-GmbH.
+- 9. Bedienstete der Kommunikationsbehörde Austria und Mitglieder des Bundesverwaltungsgerichtes sowie Geschäftsführer und Angestellte der RTR-GmbH.
 (3) Der Publikumsrat ist wie folgt zu bestellen:
 - 1. die Wirtschaftskammer Österreich, die Präsidentenkonferenz der Landwirtschaftskammern Österreichs, die Bundesarbeitskammer und der Österreichische Gewerkschaftsbund bestellen je ein Mitglied;
 - 2. die Kammern der freien Berufe bestellen gemeinsam ein Mitglied;
@@ -738,14 +737,14 @@ nicht betraut werden.
 (11) Der Bundeskanzler hat nach Bestellung der Mitglieder gemäß Abs. 10 siebzehn weitere Mitglieder aus den eingelangten Vorschlägen zu den in Abs. 4 genannten Bereichen bzw. Gruppen zu bestellen, wobei für jeden Bereich ein Mitglied zu bestellen ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40119468","since":"2010-07-20","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 29","id":"NOR40150524","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Funktionsdauer, Vorsitz und Beschlussfassung**
 § 29. (1) Die Funktionsperiode des Publikumsrates dauert vier Jahre vom Tag seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neue Publikumsrat zusammentritt.
 (2) Der Publikumsrat gibt sich seine Geschäftsordnung selbst. Er wählt aus seiner Mitte einen Vorsitzenden und einen Vorsitzenden-Stellvertreter.
 (3) Der Publikumsrat ist vom Vorsitzenden, im Verhinderungsfall von seinem Stellvertreter wenigstens dreimal jährlich, ansonsten binnen 14 Tagen, wenn dies wenigstens ein Viertel seiner Mitglieder oder ein Viertel der Mitglieder des Stiftungsrates verlangt, zu einer Sitzung einzuberufen.
 (4) Der Publikumsrat fasst seine Beschlüsse bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit der einfachen Mehrheit der abgegebenen Stimmen. Für Beschlüsse gemäß § 41 Abs. 1 ist eine Zweidrittelmehrheit erforderlich. Die für den Stiftungsrat geltenden Bestimmungen zur Feststellung der Beschlussfähigkeit bei Nichtbestellung und über die Vertretung im Fall der Verhinderung bei einer Sitzung gelten sinngemäß.
-(5) Hat ein Mitglied des Publikumsrates drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet oder tritt bei einem Mitglied nachträglich ein Ausschlussgrund gemäß § 28 Abs. 2 ein, so hat die nach seiner Anhörung der Publikumsrat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge und es ist unverzüglich für den Rest der Funktionsperiode ein neues Mitglied zu bestellen.
+(5) Hat ein Mitglied des Publikumsrates drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet oder tritt bei einem Mitglied nachträglich ein Ausschlussgrund gemäß § 28 Abs. 2 ein, so hat dies nach seiner Anhörung der Publikumsrat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge und es ist unverzüglich für den Rest der Funktionsperiode ein neues Mitglied zu bestellen.
 (6) Scheidet ein Mitglied des Publikumsrates vor Ablauf seiner Funktionsperiode aus seiner Funktion, so ist für den Rest der Funktionsperiode ein neues Mitglied zu bestellen. Scheidet ein gemäß § 28 Abs. 6 bis 10 oder Abs. 11 bestelltes Mitglied vorzeitig aus, so hat der Bundeskanzler die Einrichtungen bzw. Gruppen des vom ausgeschiedenen Mitglied vertretenen Bereiches zur Erstattung von Vorschlägen aufzufordern. Die Vorschläge sind ohne Verzug zu erstatten. Aus den eingelangten Vorschlägen hat der Bundeskanzler ein Mitglied zu bestellen.
 
 ## § 30
