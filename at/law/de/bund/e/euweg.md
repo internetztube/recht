@@ -48,7 +48,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Der Ausschluss vom Wahlrecht beginnt mit Rechtskraft des Urteils und endet, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so endet der Ausschluss mit Rechtskraft des Urteils. Fällt das Ende des Ausschlusses vom Wahlrecht in die Zeit nach dem Stichtag, so kann bis zum Ende des Einsichtszeitraums (§ 13 Abs. 1 EuWO) die Aufnahme in das Wählerverzeichnis begehrt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40116132","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40152907","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Voraussetzungen für die Eintragung von Österreichern, die ihren Hauptwohnsitz im Ausland haben**
 § 4. (1) Österreicher mit Hauptwohnsitz im Ausland, die das 15. Lebensjahr im Jahr der Eintragung vollenden oder vor dem 1. Jänner des Jahres der Eintragung vollendet haben und vom Wahlrecht nicht gemäß § 3 ausgeschlossen sind, werden auf Antrag für die Dauer ihres Auslandsaufenthaltes in die Europa-Wählerevidenz der Gemeinde eingetragen, in der sie in die Wählerevidenz gemäß dem Wählerevidenzgesetz 1973, BGBl. Nr. 601, eingetragen sind, sofern eine solche Eintragung nicht existiert, in die Europa-Wählerevidenz der Gemeinde, in der sie den letzten Hauptwohnsitz im Inland hatten; sonst in die Europa-Wählerevidenz der Gemeinde, in der zumindest ein Elternteil seinen Hauptwohnsitz im Inland hat oder zuletzt hatte. Dem Antrag sind die zur Begründung notwendigen Belege anzuschließen.
@@ -60,21 +60,21 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 - 5. Eigentums- oder Bestandsrechte an Grundstücken oder Wohnungen,
 - 6. Vermögenswerte,
 - 7. sonstige Lebensbeziehungen.
-(3) Anträge nach Abs. 1, die zu keiner Eintragung in die Europa-Wählerevidenz geführt haben, sind als Einsprüche gemäß § 7 von den Gemeinden zu behandeln, bei denen die Anträge eingebracht wurden.
-(4) Erfasste Personen, die über einen Antrag gemäß Abs. 1 oder in einem nachfolgenden Einspruchs- oder Berufungsverfahren in die Europa-Wählerevidenz einer Gemeinde aufgenommen wurden, haben gerechnet vom Tag der Eintragung oder Wiedereintragung spätestens alle zehn Jahre das Weiterbestehen der Eintragungsvoraussetzung zu erklären, widrigenfalls sie nach Ablauf dieser Frist von Amts wegen aus der Europa-Wählerevidenz zu streichen sind. Die Gemeinden haben die erfassten Personen spätestens drei Monate vor einer bevorstehenden Streichung zu informieren und auf die Möglichkeit, das Weiterbestehen der Eintragungsvoraussetzung zu erklären, aufmerksam zu machen. Die Verständigung kann per E-Mail erfolgen, wenn der Gemeinde eine E-Mail-Adresse bekannt ist.
-(5) Zum Zweck der Verständigung über die Durchführung einer Europawahl (§ 27 Abs. 2 EuWO), zum Zweck der amtswegigen Zusendung einer Wahlkarte (Abs. 6) oder zum Zweck der Übermittlung einer Information durch die Gemeinden gemäß Abs. 4 letzter Satz haben die erfassten Personen der Gemeinde jede Änderung ihrer Wohnadresse im Ausland mitzuteilen. Allenfalls haben sie auch die Änderung ihrer E-Mail-Adresse bekannt zu geben.
-(6) Im Ausland lebende erfasste Personen erhalten die Wahlkarten bei allen Europawahlen an die von der Gemeinde gespeicherte Adresse im Ausland (§ 1 Abs. 2) amtswegig zugesendet, wenn sie dies bei der Gemeinde anlässlich ihrer Antragstellung, ihrer Erklärung gemäß § 2 Abs. 3, ihrer Erklärung gemäß Abs. 4 oder zu einem späteren Zeitpunkt beantragen und hierbei zur Kenntnis nehmen, dass sie ihres Wahlrechts im Fall eines Wechsels des Wohnsitzes im Ausland ohne gemäß Abs. 5 erfolgter Mitteilung auf Grund einer sich daraus ergebenden Fehlzustellung der Wahlkarte verlustig gehen könnten. Die amtswegige Zustellung endet mit der Begründung eines Hauptwohnsitzes in Österreich oder mit Ablauf der Frist gemäß § 2 Abs. 3 oder gemäß Abs. 4 und ist danach neuerlich zu beantragen. Zum Zweck eines Datenabgleichs bei der amtswegigen Versendung von Wahlkarten (§ 27 Abs. 2 letzter Satz EuWO) können die Daten der lokalen Wählerevidenz mit den Daten des zentralen Melderegisters verknüpft werden.
-(7) Antragsteller, die ihren Hauptwohnsitz in einem Mitgliedstaat der Europäischen Union außerhalb Österreichs haben, haben in ihrem Antrag gemäß Abs. 1 darüber hinaus zu erklären, dass sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a B-VG wählen wollen. Erfasste Personen, die eine solche Erklärung abgegeben haben, sind aus der Europa-Wählerevidenz zu streichen, sobald sich ergibt, dass sie auch in jenem Mitgliedstaat, in dem sie ihren Hauptwohnsitz haben, bei der nächsten Wahl zum Europäischen Parlament wahlberechtigt sind.
-(8) Anbringen nach Abs. 1, 4 und 7 sowie nach § 2 Abs. 6 sind an die zuständige Gemeinde zu stellen. Die Gemeinden haben nach Möglichkeit die Antragstellung über das Internet, allenfalls unter Zuhilfenahme einer zentralen Internetplattform, anzubieten. Sie haben einen Antragsteller in Kenntnis zu setzen, wenn sein Antrag nicht zur Eintragung in die Europa-Wählerevidenz geführt hat.
+(3) Erfasste Personen, die über einen Antrag gemäß Abs. 1 oder in einem nachfolgenden Berichtigungs- oder Beschwerdeverfahren in die Europa-Wählerevidenz einer Gemeinde aufgenommen wurden, haben gerechnet vom Tag der Eintragung oder Wiedereintragung spätestens alle zehn Jahre das Weiterbestehen der Eintragungsvoraussetzung zu erklären, widrigenfalls sie nach Ablauf dieser Frist von Amts wegen aus der Europa-Wählerevidenz zu streichen sind. Die Gemeinden haben die erfassten Personen spätestens drei Monate vor einer bevorstehenden Streichung zu informieren und auf die Möglichkeit, das Weiterbestehen der Eintragungsvoraussetzung zu erklären, aufmerksam zu machen. Die Verständigung kann per E-Mail erfolgen, wenn der Gemeinde eine E-Mail-Adresse bekannt ist.
+(4) Zum Zweck der Verständigung über die Durchführung einer Europawahl (§ 27 Abs. 2 EuWO), zum Zweck der amtswegigen Zusendung einer Wahlkarte (Abs. 5) oder zum Zweck der Übermittlung einer Information durch die Gemeinden gemäß Abs. 3 vorletzter und letzter Satz haben die erfassten Personen der Gemeinde jede Änderung ihrer Wohnadresse im Ausland mitzuteilen. Allenfalls haben sie auch die Änderung ihrer E-Mail-Adresse bekannt zu geben.
+(5) Im Ausland lebende erfasste Personen erhalten die Wahlkarten bei allen Europawahlen an die von der Gemeinde gespeicherte Adresse im Ausland (§ 1 Abs. 2) amtswegig zugesendet, wenn sie dies bei der Gemeinde anlässlich ihrer Antragstellung, ihrer Erklärung gemäß § 2 Abs. 3, ihrer Erklärung gemäß Abs. 3 oder zu einem späteren Zeitpunkt beantragen und hierbei zur Kenntnis nehmen, dass sie ihres Wahlrechts im Fall eines Wechsels des Wohnsitzes im Ausland ohne gemäß Abs. 4 erfolgter Mitteilung auf Grund einer sich daraus ergebenden Fehlzustellung der Wahlkarte verlustig gehen könnten. Die amtswegige Zustellung endet mit der Begründung eines Hauptwohnsitzes in Österreich oder mit Ablauf der Frist gemäß § 2 Abs. 3 oder gemäß Abs. 3 und ist danach neuerlich zu beantragen. Zum Zweck eines Datenabgleichs bei der amtswegigen Versendung von Wahlkarten (§ 27 Abs. 2 letzter Satz EuWO) können die Daten der lokalen Wählerevidenz mit den Daten des zentralen Melderegisters verknüpft werden.
+(6) Antragsteller, die ihren Hauptwohnsitz in einem Mitgliedstaat der Europäischen Union außerhalb Österreichs haben, haben in ihrem Antrag gemäß Abs. 1 darüber hinaus zu erklären, dass sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a BVG wählen wollen. Erfasste Personen, die eine solche Erklärung abgegeben haben, sind aus der Europa-Wählerevidenz zu streichen, sobald sich ergibt, dass sie auch in jenem Mitgliedstaat, in dem sie ihren Hauptwohnsitz haben, bei der nächsten Wahl zum Europäischen Parlament wahlberechtigt sind.
+(7) Anbringen nach Abs. 1, 3 und 6 sowie nach § 2 Abs. 6 sind an die zuständige Gemeinde zu stellen. Die Gemeinden haben nach Möglichkeit die Antragstellung über das Internet, allenfalls unter Zuhilfenahme einer zentralen Internetplattform, anzubieten. Sie haben einen Antragsteller in Kenntnis zu setzen, wenn sein Antrag nicht zur Eintragung in die Europa-Wählerevidenz geführt hat.
+(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 115/2013)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40116133","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40152908","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **Voraussetzungen für die Eintragung von Unionsbürgern mit Hauptwohnsitz in Österreich, die die österreichische Staatsbürgerschaft nicht besitzen**
 § 5. (1) Unionsbürger, die ihren Hauptwohnsitz in einer österreichischen Gemeinde haben und die österreichische Staatsbürgerschaft nicht besitzen, werden auf Antrag für die Dauer ihres Aufenthalts in Österreich in die Europa-Wählerevidenz eingetragen, wenn sie bei Antragstellung einen gültigen Identitätsausweis vorlegen und eine förmliche Erklärung (Europa-Wähleranlageblatt, Muster Anlage) abgeben, dass sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a B-VG wählen wollen und im Herkunftsmitgliedstaat ihres aktiven Wahlrechts nicht verlustig gegangen sind.
 (2) Aus der förmlichen Erklärung hat ihre Staatsangehörigkeit und ihre Anschrift in Österreich hervorzugehen. Weiters hat aufzuscheinen, in welchem Wählerverzeichnis des Herkunftsmitgliedstaates sie gegebenenfalls zuletzt eingetragen gewesen sind.
 (3) Dem Antrag nach Abs. 1 sind neben dem ausgefüllten Europa-Wähleranlageblatt die zur Begründung notwendigen Belege anzuschließen.
-(4) Anträge nach Abs. 1, die zu keiner Eintragung in die Europa-Wählerevidenz geführt haben, sind als Einsprüche gemäß § 7 von den Gemeinden zu behandeln, bei denen die Anträge eingebracht wurden.
+(4) Anträge nach Abs. 1, die zu keiner Eintragung in die Europa-Wählerevidenz geführt haben, sind als Berichtigungsanträge gemäß § 7 von den Gemeinden zu behandeln, bei denen die Anträge eingebracht wurden.
 (5) Unionsbürger, die die förmliche Erklärung, wonach sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a B-VG wählen wollen, schriftlich widerrufen, sind aus der Europa-Wählerevidenz zu streichen.
 
 ## § 6
@@ -85,42 +85,43 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Die für die Einsichtnahme bestimmten Tagesstunden und die Bezeichnung der Amtsstelle, bei der Einsprüche gegen die Europa-Wählerevidenz eingebracht werden können, sowie den Wortlaut des Abs. 1 und des § 7 hat der Bürgermeister an der Amtstafel zu verlautbaren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40045290","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40152910","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
-**Einspruch**
-§ 7. (1) Jeder Unionsbürger kann unter Angabe seines Namens und seiner Wohnadresse gegen die Europa-Wählerevidenz schriftlich oder mündlich Einspruch erheben; hierzu hat er die Eintragung einer nicht erfassten Person in die Europa-Wählerevidenz oder die Streichung einer nicht zu erfassenden Person aus dieser zu verlangen.
-(2) Der Einspruch ist bei der Gemeinde einzubringen, in deren Europa-Wählerevidenz eine Änderung begehrt wird.
-(3) Der Einspruch ist, falls er schriftlich eingebracht wird, für jeden Einspruchsfall gesondert zu überreichen. Hat der Einspruch die Eintragung eines zu Erfassenden zum Gegenstand, so hat der Antragsteller die zur Begründung notwendigen Belege anzuschließen. Handelt es sich bei der vermeintlich zu erfassenden Person um einen Österreicher mit Hauptwohnsitz im Inland, so ist ein von diesem unterfertigtes Europa-Wähleranlageblatt anzuschließen. Wird im Einspruch die Streichung einer nicht zu erfassenden Person begehrt, so ist der Grund hierfür anzugeben. Alle Einsprüche, auch mangelhaft belegte, sind entgegenzunehmen. Ist ein Einspruch von mehreren Einspruchswerbern unterzeichnet, so gilt, wenn kein Zustellungsbevollmächtigter genannt ist, der an erster Stelle unterzeichnete als zustellungsbevollmächtigt.
-(4) Wer offensichtlich mutwillig Einsprüche erhebt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+**Berichtigungsanträge**
+§ 7. (1) Jeder Unionsbürger kann unter Angabe seines Namens und der Wohnadresse gegen die Europa-Wählerevidenz schriftlich oder mündlich Berichtigungsanträge stellen. Der Antragsteller kann die Aufnahme einer zu erfassenden Person in die Europa-Wählerevidenz oder die Streichung einer nicht zu erfassenden Person aus dieser verlangen.
+(2) Der Berichtigungsantrag ist bei der Gemeinde einzubringen, in deren Europa-Wählerevidenz eine Änderung begehrt wird.
+(3) Der Berichtigungsantrag ist, falls er schriftlich gestellt wird, für jeden Fall gesondert zu überreichen. Hat der Berichtigungsantrag die Eintragung einer zu erfassenden Person zum Gegenstand, so hat der Antragsteller die zur Begründung notwendigen Belege anzuschließen. Handelt es sich bei der vermeintlich zu erfassenden Person um einen Österreicher mit Hauptwohnsitz im Inland, so ist ein von diesen unterfertigtes Europa-Wähleranlageblatt anzuschließen. Wird im Berichtigungsantrag die Streichung einer nicht zu erfassenden Person begehrt, so ist der Grund hierfür anzugeben. Alle Berichtigungsanträge, auch mangelhaft belegte, sind entgegenzunehmen. Ist ein Berichtigungsantrag von mehreren Antragstellern unterzeichnet, so gilt, wenn kein Zustellungsbevollmächtigter genannt ist, der an erster Stelle Unterzeichnete als zustellungsbevollmächtigt.
+(4) Wer offensichtlich mutwillig Berichtigungsanträge stellt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12015766","since":"1996-03-15"} -->
+<!-- {"label":"§ 8","id":"NOR40152911","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
-**Verständigung der vom Einspruch betroffenen Personen**
-§ 8. (1) Die Gemeinde hat die Personen, gegen deren Eintragung in die Europa-Wählerevidenz Einspruch erhoben wurde, hiervon unter gleichzeitiger Bekanntgabe der Gründe binnen zwei Wochen nach Einlangen des Einspruchs zu verständigen. Den Betroffenen steht es frei, binnen zwei Wochen nach Zustellung der Verständigung, schriftlich oder mündlich Einwendungen bei der zur Entscheidung über den Einspruch berufenen Behörde vorzubringen.
-(2) Die Namen der Einspruchswerber unterliegen dem Amtsgeheimnis. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
+**Verständigung der von Berichtigungsanträgen betroffenen Personen**
+§ 8. (1) Die Gemeinde hat die Personen, zu deren Eintragung in die Europa-Wählerevidenz ein Berichtigungsantrag gestellt wurde, hiervon unter gleichzeitiger Bekanntgabe der Gründe binnen zwei Wochen nach Einlangen des Berichtigungsantrages zu verständigen. Den Betroffenen steht es frei, binnen zwei Wochen nach Zustellung der Verständigung, schriftlich oder mündlich Einwendungen bei der zur Entscheidung über den Berichtigungsantrag berufenen Behörde vorzubringen.
+(2) Die Namen der Antragsteller unterliegen dem Amtsgeheimnis. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12015767","since":"1996-03-15"} -->
+<!-- {"label":"§ 9","id":"NOR40152912","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
-**Entscheidung über den Einspruch**
-§ 9. (1) Über den Einspruch hat außerhalb Wiens die Gemeindewahlbehörde, in Wien die Bezirkswahlbehörde, zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51, ist anzuwenden.
-(2) Die Gemeinde hat die Entscheidung dem Einspruchswerber sowie dem von der Entscheidung Betroffenen schriftlich mitzuteilen.
+**Entscheidung über Berichtigungsanträge**
+§ 9. (1) Über den Berichtigungsantrag hat außerhalb Wiens die Gemeindewahlbehörde, in Wien die Bezirkswahlbehörde, zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG) ist anzuwenden.
+(2) Die Gemeinde hat die Entscheidung dem Antragsteller sowie dem von der Entscheidung Betroffenen schriftlich mitzuteilen.
 (3) Erfordert die Entscheidung eine Richtigstellung der Europa-Wählerevidenz, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung die Richtigstellung der Europa-Wählerevidenz unter Anführung der Entscheidungsdaten durchzuführen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12015768","since":"1996-03-15"} -->
+<!-- {"label":"§ 10","id":"NOR40152913","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
-**Berufung gegen eine Entscheidung über einen Einspruch**
-§ 10. (1) Gegen die Entscheidung gemäß § 9 Abs. 1 können der Einspruchswerber sowie der von der Entscheidung Betroffene binnen zwei Wochen nach Zustellung der Entscheidung schriftlich die Berufung bei der Gemeinde einbringen. Die Gemeinde hat den Berufungsgegner von der eingebrachten Berufung binnen zwei Wochen mit dem Hinweis zu verständigen, daß es ihm freisteht, innerhalb von zwei Wochen nach der an ihn ergangenen Verständigung in die Berufung Einsicht und zu den vorgebrachten Berufungsgründen Stellung zu nehmen.
-(2) Über die Berufung hat außerhalb Wiens die Bezirkswahlbehörde, in Wien die Landeswahlbehörde zu entscheiden. § 7 AVG ist anzuwenden. Eine weitere Berufung ist unzulässig.
-(3) § 7 Abs. 3 und 4 und § 9 Abs. 2 und 3 sind anzuwenden.
+**Beschwerden gegen Entscheidungen über Berichtigungsanträge**
+§ 10. (1) Gegen die Entscheidung gemäß § 9 Abs. 1 können der Antragsteller sowie der von der Entscheidung Betroffene binnen zwei Wochen nach Zustellung der Entscheidung bei der Gemeinde schriftlich eine Beschwerde einbringen. Die Gemeinde hat den Beschwerdegegner von der eingebrachten Beschwerde binnen zwei Wochen mit dem Hinweis zu verständigen, dass es ihm freisteht, innerhalb von zwei Wochen nach der an ihn ergangenen Verständigung in den Beschwerdeakt Einsicht und zu den vorgebrachten Beschwerdegründen Stellung zu nehmen.
+(2) Über die Beschwerde hat das Bundesverwaltungsgericht in der Sache selbst zu entscheiden.
+(3) Die Bestimmungen des § 7 Abs. 3 und 4 und des § 9 Abs. 2 und 3 sind anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12015769","since":"1996-03-15"} -->
+<!-- {"label":"§ 11","id":"NOR40152914","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
-**Behörden im Einspruchs- und Berufungsverfahren**
-§ 11. Die gemäß den §§ 9 und 10 mit dem Einspruchs- und Berufungsverfahren befaßten, nach der Nationalrats-Wahlordnung 1992 - NRWO, BGBl. Nr. 471, gebildeten Gemeindewahlbehörden, Bezirkswahlbehörden, in Wien die Landeswahlbehörde, sind von ihren Vorsitzenden zur Entscheidung über die eingelangten Einsprüche und Berufungen mindestens einmal in jedem Kalendervierteljahr einzuberufen, sofern Einsprüche oder Berufungen zur Entscheidung vorliegen.
+**Behörden im Einspruchsverfahren**
+§ 11. Die gemäß § 9 mit dem Berichtigungsverfahren befassten, nach der Nationalrats-Wahlordnung 1992 - NRWO, BGBl. Nr. 471/1992, gebildeten Gemeindewahlbehörden und Bezirkswahlbehörden sind von ihren Vorsitzenden zur Entscheidung über die eingelangten Einsprüche mindestens einmal in jedem Kalendervierteljahr einzuberufen, sofern Berichtigungsanträge zur Entscheidung vorliegen.
+(2) Wird eine erfasste Person aus der Europa-Wählerevidenz wegen Verlustes des Wahlrechts gestrichen, so ist sie hiervon binnen zwei Wochen ab dem Tag der Streichung zu verständigen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40152915","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->

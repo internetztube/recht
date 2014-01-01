@@ -49,14 +49,14 @@ language_status: "official"
 (2) Für die Teilnahme an der Volksbefragung und die Ausübung des Stimmrechts mittels Stimmkarte sind im Übrigen die Bestimmungen der §§ 36 bis 40 NRWO sinngemäß anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40143419","since":"2012-12-14","amended_by":"BGBl. I Nr. 106/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40152921","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 § 6. (1) Nach Anordnung der Volksbefragung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten (Muster Anlage 1) herzustellen.
-(2) Zunächst ist über allfällige nach den Bestimmungen des Wählerevidenzgesetzes 1973 am Stichtag (§ 2 Abs. 2) anhängige Einsprüche und Berufungen unter Beachtung der in den §§ 29 bis 32 NRWO für das Einspruchs- und Berufungsverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag eingelangte Einsprüche sind nicht mehr zu berücksichtigen.
+(2) Zunächst ist über allfällige, nach den Bestimmungen des Wählerevidenzgesetzes 1973 am Stichtag (§ 2 Abs. 1) anhängige Berichtigungsanträge und Beschwerden unter Beachtung der in den §§ 29 bis 32 NRWO für das Berichtigungs- und Beschwerdeverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag einlangende Berichtigungsanträge sind nicht mehr zu berücksichtigen.
 (3) In die Stimmlisten sind sodann die Namen aller Personen aufzunehmen,
 - a) die am Stichtag in der Wählerevidenz der Gemeinde eingetragen waren;
 - b) die spätestens am Tag der Befragung das 16. Lebensjahr vollendet haben;
-- c) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Einspruchs- oder Berufungsverfahrens festgestellt wurde.
+- c) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Berichtigungs- oder Beschwerdeverfahrens festgestellt wurde.
 (4) Die Stimmlisten müssen spätestens am 21. Tag nach dem Stichtag fertiggestellt sein.
 (5) Die Gemeinden haben den im Nationalrat vertretenen Parteien auf ihr Verlangen Abschriften der Stimmlisten gegen Ersatz der Kosten auszufolgen.
 
@@ -189,7 +189,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 /Dokumente/Bundesnormen/NOR12012813/hauptdokument.img1is.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40143421","since":"2012-12-14","amended_by":"BGBl. I Nr. 106/2012"} -->
+<!-- {"label":"Anl. 3","id":"NOR40152923","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
-/Dokumente/Bundesnormen/NOR40143421/image001.jpg
-Für den ausgewählten Lösungsvorschlag bitte im dazu gehörenden Kreis ein X setzen.
+**Anlage 3**
+/Dokumente/Bundesnormen/NOR40152923/hauptdokument.img1is.jpg
