@@ -394,7 +394,7 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 (2) Die vom Universaldienstbetreiber verwendeten Postleitzahlen und deren Änderungen sind der Regulierungsbehörde in Papierform und elektronisch verarbeitbarer Form zu übermitteln und von dieser im Internet zu veröffentlichen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40112392","since":"2011-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40151300","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **5. Abschnitt**
 **Postbehörden, Aufsichtsrecht**
@@ -402,7 +402,7 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 § 37. (1) Postbehörden sind die Bundesministerin für Verkehr, Innovation und Technologie als Oberste Postbehörde sowie das ihr unterstehende Postbüro als Postbehörde I. Instanz. Das Postbüro hat seinen Sitz in Wien.
 (2) Regulierungsbehörde im Sinne dieses Gesetzes und im Sinne der Richtlinie des Europäischen Parlaments und des Rates über gemeinsame Vorschriften für die Entwicklung des Binnenmarktes der Postdienste der Gemeinschaft und die Verbesserung der Dienstequalität ist hinsichtlich der Aufgaben nach § 40 die Post-Control-Kommission, hinsichtlich sämtlicher anderer Aufgaben die Rundfunk und Telekom Regulierungs-GmbH (RTR-GmbH).
 (3) Der örtliche Zuständigkeitsbereich der Obersten Postbehörde und der Postbehörde I. Instanz sowie der Regulierungsbehörde umfasst das gesamte Bundesgebiet.
-(4) Die Postbehörde I. Instanz ist für die Durchführung von Verwaltungsstrafverfahren nach diesem Bundesgesetz zuständig. Über Berufungen entscheidet gemäß § 51 VStG der Unabhängige Verwaltungssenat Wien.
+(4) Die Postbehörde I. Instanz ist für die Durchführung von Verwaltungsstrafverfahren nach diesem Bundesgesetz zuständig. Gegen Bescheide der Postbehörde I. Instanz und wegen Verletzung ihrer Entscheidungspflicht in Verwaltungssachen kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40112393","since":"2011-01-01"} -->
@@ -470,12 +470,20 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (5) Der Beirat ist berechtigt, im Wege der Regulierungsbehörde beim Universaldienstbetreiber Auskunft über alles zu verlangen, was für die Erfüllung seiner Aufgaben erforderlich ist. Dies betrifft insbesondere auch Auskünfte über Angaben betreffend die kostendeckende Führung einer Post-Geschäftsstelle. Die Vertreter der RTR-GmbH können zu diesem Zweck auch in die Wirtschafts- und Geschäftsaufzeichnungen Einsicht nehmen und Sachverständige mit dieser Einsichtnahme betrauen. Die von der RTR-GmbH an den Beirat weitergegebenen Informationen dürfen Betriebs- oder Geschäftsgeheimnisse nicht verletzen. Vertreter des Universaldienstbetreibers können zu Beratungen des Beirates zur weiteren Auskunftserteilung vorgeladen werden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40112399","since":"2011-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40151301","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Verfahrensvorschriften, Instanzenzug**
 § 44. (1) Sofern dieses Bundesgesetz nicht anderes bestimmt, wendet die Post-Control-Kommission das AVG an.
 (2) § 39 Abs. 3 AVG gilt mit der Maßgabe, dass nach Schluss des Ermittlungsverfahrens Neuerungsverbot besteht.
-(3) Die Post-Control-Kommission entscheidet in oberster Instanz. Ihre Entscheidungen unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Gegen die Entscheidungen der Post-Control-Kommission kann Beschwerde an den Verwaltungsgerichtshof erhoben werden.
+(3) Gegen Bescheide der Post-Control-Kommission und wegen Verletzung ihrer Entscheidungspflicht in Verwaltungssachen kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
+
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR40151303","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+
+**Verfahren vor dem Bundesverwaltungsgericht**
+§ 44a. (1) Rechtsmittel gegen Entscheidungen der Regulierungsbehörden haben abweichend von § 13 VwGVG, BGBl. I. Nr. 33/2013, keine aufschiebende Wirkung. Das Bundesverwaltungsgericht (Art. 131 Abs. 1 B-VG) kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Berufungswerber ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
+(2) Das Bundesverwaltungsgericht entscheidet über Beschwerden in jenen Fällen, in denen die Post-Control-Kommission belangte Behörde ist (§ 6 Abs. 2 VwGVG), durch Senate.
+(3) Hat die Regulierungsbehörde in einem Verfahren das Ermittlungsverfahren nach § 39 Abs. 3 AVG für geschlossen erklärt, gilt die durch § 44 Abs. 2 bewirkte Rechtsfolge auch im Verfahren vor dem Bundesverwaltungsgericht.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40112400","since":"2011-01-01"} -->
