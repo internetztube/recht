@@ -450,15 +450,15 @@ berechtigt sein.
 (2) Mischladegeräte müssen im Zusammenwirken von zwei Personen gemäß Abs. 1 bedient werden. Die Bedienung durch eine Person ist zulässig bei Mischladegeräten, die mit einer automatischen Abschaltung des Ladevorgangs ausgerüstet sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40139057","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 38","id":"NOR40154758","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **7. Hauptstück**
 **Behörden, Verfahren und Befugnisse**
 **1. Abschnitt**
 **Behörden und Verfahren**
 **Behörden und Verfahren**
-§ 38. (1) Soweit es sich um Verfahren im Zusammenhang mit Schieß- und Sprengmittelscheinen (§§ 22 bis 28) handelt, ist die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, zuständig. In allen anderen Angelegenheiten ist die Landespolizeidirektion in erster Instanz zuständig.
-(2) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörden und Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, hat die Landespolizeidirektion in zweiter und letzter Instanz zu entscheiden. Über Berufungen gegen Bescheide der Landespolizeidirektion als erste Instanz gemäß Abs. 1 letzter Satz entscheidet der Unabhängige Verwaltungssenat in den Ländern in letzter Instanz.
+§ 38. (1) Soweit es sich um Verfahren im Zusammenhang mit Schieß- und Sprengmittelscheinen (§§ 22 bis 28) handelt, ist die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde, die Landespolizeidirektion, zuständig. In allen anderen Angelegenheiten ist die Landespolizeidirektion in erster Instanz zuständig.
+(2) Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 (3) Die örtliche Zuständigkeit richtet sich, sofern nicht anderes bestimmt ist, nach dem Hauptwohnsitz des Betroffenen, in Ermangelung eines Hauptwohnsitzes nach seinem Wohnsitz. Bei juristischen Personen und eingetragenen Personengesellschaften richtet sich die örtliche Zuständigkeit nach ihrem Sitz oder ihrer Niederlassung im Inland.
 
 ## § 39
@@ -496,7 +496,7 @@ berechtigt sein.
 (4) Hat der Betroffene den Umstand, der zur Entziehung der Berechtigung geführt hat, wenn auch nur fahrlässig, herbeigeführt, gilt dies als Verschulden im Sinne des § 76 Abs. 2 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40112227","since":"2010-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40154759","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **3. TEIL**
 **STRAF-, SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN**
@@ -507,15 +507,15 @@ berechtigt sein.
 - 1. ohne erforderliche Bewilligung Sprengmittel herstellt oder damit handelt;
 - 2. ohne erforderliche Bewilligung Sprengmittel besitzt oder
 - 3. Sprengmittel einer Person überlässt, die nicht zu deren Besitz befugt ist,
-ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+ist vom ordentlichen Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig, bevor eine zur Strafverfolgung berufene Behörde (§ 151 Abs. 3 des Strafgesetzbuchs – StGB, BGBl. Nr. 60/1974) von seinem Verschulden erfahren hat, die Schieß- und Sprengmittel der Behörde übergibt oder bekanntgibt, wo sich diese befinden.
 (3) Gemäß Abs. 2 übergebene oder auf Grund der Bekanntgabe sichergestellte Schieß- und Sprengmittel gelten als verfallen. § 42 Abs. 3 gilt mit der Maßgabe, dass keine Entschädigung gebührt, wenn sie demjenigen zustehen würde, der das tatbestandsmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40139058","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 44","id":"NOR40154760","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Verwaltungsübertretungen**
-§ 44. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bildet, begeht eine Verwaltungsübertretung, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
+§ 44. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden Handlung bildet, begeht eine Verwaltungsübertretung, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
 - 1. unbefugt Schießmittel besitzt oder überlässt,
 - 2. die Bestellung und Anzeige oder die Meldung des Ausscheidens eines Verantwortlichen für die Herstellung (§ 16), eines Verantwortlichen für den Handel (§ 21), eines Beauftragten für Schieß- und Sprengmittel (§ 27) nicht vornimmt,
 - 3. eine beabsichtigte Auflösung oder Änderung des Sitzes nicht fristgerecht meldet (§ 27 Abs. 4),
