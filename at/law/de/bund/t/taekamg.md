@@ -100,7 +100,7 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 (4) Die Tierärztekammer – sowie ein von ihr allenfalls beauftragter Dienstleister – kann den Kammermitgliedern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an Kammermitglieder, die der Erfüllung der der Tierärztekammer übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach § 107 Telekommunikationsgesetz 2003 (TKG), BGBl. I Nr. 70.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40141826","since":"2012-08-15"} -->
+<!-- {"label":"§ 9","id":"NOR40150270","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **2. Abschnitt**
 **Kammermitgliedschaft**
@@ -109,7 +109,7 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 - 1. in die von der Tierärztekammer geführte Tierärzteliste eingetragen worden sind,
 - 2. den tierärztlichen Beruf (§ 12 Tierärztegesetz) ausüben,
 - 3. ihren Berufssitz oder Dienstort im Bereich der Tierärztekammer haben, und
-- 4 nicht gemäß Abs. 3 von der Mitgliedschaft ausgenommen sind.
+- 4. nicht gemäß Abs. 3 von der Mitgliedschaft ausgenommen sind.
 (2) Die ordentliche Mitgliedschaft zur Tierärztekammer endet, wenn die Tierärztin oder der Tierarzt
 - 1. die Berufseinstellung bei der Tierärztekammer erklärt hat, oder
 - 2. aus der Tierärzteliste gestrichen worden ist.
@@ -121,7 +121,7 @@ Die Berufseinstellung nach Z 1 ist gegenüber der Tierärztekammer durch eine sc
 - 2. die Abteilung der Tierärztinnen und Tierärzte, die ihren Beruf in einem Arbeitsverhältnis ausüben (Abteilung der Angestellten).
 (6) Mitglieder der Abteilung der Selbständigen sind Kammermitglieder, die ihren Beruf freiberuflich selbständig ausüben sowie Kammermitglieder, die Gesellschafter einer Tierärztegesellschaft sind.
 (7) Mitglieder der Abteilung der Angestellten sind Kammermitglieder, die den tierärztlichen Beruf im Arbeitsverhältnis ausüben und nicht Mitglieder der Abteilung der Selbständigen (Abs. 6) sind.
-(8) Eine Person kann jeweils nur Mitglied einer Abteilung sein. Über Streitfälle hinsichtlich der Abteilungszugehörigkeit entscheidet die Präsidentin bzw. der Präsident. Gegen diese Entscheidung steht dem betroffenen Kammermitglied das Recht der Berufung an den Vorstand zu. Der Vorstand entscheidet in letzter Instanz, wobei die Präsidentin bzw. der Präsident nicht stimmberechtigt ist. In solchen Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden.
+(8) Eine Person kann jeweils nur Mitglied einer Abteilung sein. Über Streitfälle hinsichtlich der Abteilungszugehörigkeit entscheidet der Vorstand. In solchen Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden. Gegen einen Bescheid kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40141827","since":"2012-08-15"} -->
@@ -470,7 +470,7 @@ vorzulegen.
 (2) Die mit dem Betrieb von wirtschaftlichen Einrichtungen verbundenen Verwaltungskosten sind aus deren Mitteln aufzubringen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40141852","since":"2012-08-15"} -->
+<!-- {"label":"§ 35","id":"NOR40150271","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Kammerumlagen**
 § 35. (1) Zur Bestreitung des Sach- und Personalaufwands, des Aufwands für die Organe und der anderen finanziellen Erfordernisse für die Durchführung der Kammeraufgaben, ausgenommen für die Wohlfahrtseinrichtungen, hebt die Tierärztekammer von sämtlichen Kammermitgliedern eine Kammerumlage ein.
@@ -480,7 +480,7 @@ vorzulegen.
 - 3. die Art der Mitgliedschaft (ordentliches Mitglied/außerordentliches Mitglied)
 der Kammermitglieder Bedacht zu nehmen, wobei die Höhe der Umlagen betragsmäßig oder in Relation zu einer Bemessungsgrundlage festgesetzt werden kann. Die Umlagenordnung kann einen Mindestbetrag für Kammerumlagen vorsehen, ebenso die Möglichkeit der Befreiung von der Leistung. Pflichtmitglieder, denen die Befugnis zur Berufsausübung auf Grund eines Erkenntnisses der Disziplinarkommission befristet entzogen wurde, sowie stellenlos gewordene Pflichtmitglieder, die als arbeitssuchend gemeldet sind, sind auf Antrag – für die Dauer des Vorliegens dieser Umstände – von der Leistung jedenfalls zu befreien.
 (3) In der Umlagenordnung ist Näheres bezüglich Fälligkeit sowie hinsichtlich Form und Zeitpunkt der Einhebung der Kammerumlage zu regeln; dabei können ab dem Zeitpunkt der Fälligkeit Verzugszinsen und die Vorschreibung von Mahnspesen, die sich an den tatsächlichen Kosten orientieren, vorgesehen werden.
-(4) Erste Instanz für das Verfahren über die Kammerumlage ist die Präsidentin bzw. der Präsident. Gegen Beschlüsse der Präsidentin bzw. des Präsidenten steht den Betroffenen das Recht der Berufung an den Vorstand zu. Der Vorstand entscheidet in letzter Instanz; wobei die Präsidentin bzw. der Präsident nicht stimmberechtigt ist. In solchen Verfahren ist das AVG anzuwenden.
+(4) In Verfahren über die Kammerumlage entscheidet der Vorstand durch Bescheid. In solchen Verfahren ist das AVG anzuwenden. Gegen einen Bescheid kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden.
 (5) Rückständige Umlagen sind im Verwaltungsweg einzubringen. Die Tierärztekammer ist berechtigt, rückständige Umlagen sowie Verzugszinsen und Mahnspesen unter Festlegung einer Zahlungsfrist mit Rückstandsausweis einzumahnen. Dieser Rückstandsausweis bildet einen Exekutionstitel im Sinne des § 1 der Exekutionsordnung, RGBl. Nr. 79/1896.
 
 ## § 36
@@ -493,7 +493,7 @@ der Kammermitglieder Bedacht zu nehmen, wobei die Höhe der Umlagen betragsmäß
 (4) Aufwandsentschädigungen gelten nicht als Einkünfte aus tierärztlicher Tätigkeit.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40141854","since":"2012-08-15"} -->
+<!-- {"label":"§ 37","id":"NOR40150272","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **3. Abschnitt**
 **Weisungs- und Aufsichtsrecht**
@@ -507,9 +507,10 @@ der Kammermitglieder Bedacht zu nehmen, wobei die Höhe der Umlagen betragsmäß
 - 3. gemeinsam mit der Auswertung gemäß Z 2 der Bundesministerin bzw. dem Bundesminister für Gesundheit so rechtzeitig vor Beschlussfassung vorzulegen, dass diese bzw. dieser die Entwürfe zur Verbesserung zurückstellen kann, insbesondere wenn sie gegen bestehende Vorschriften verstoßen.
 (5) Die Tierärztekammer hat Verordnungen im übertragenen Wirkungsbereich unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren. Diese Vorschriften treten, sofern diese keinen anderen Inkrafttretens-Zeitpunkt vorsehen, mit Ablauf des Tages der Freigabe zur Abfrage im Internet in Kraft.
 (6) Die Organe der Tierärztekammer sind von der Aufsichtsbehörde ihrer Funktion zu entheben, wenn sie Weisungen im übertragenen Wirkungsbereich nicht befolgen, und die Tierärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die gebotenen Maßnahmen ergreift, sofern ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt und kein anderes von der Bundesministerin oder vom Bundesminister für Gesundheit ergreifbares Mittel zur Herstellung des gebotenen Zustands ausreicht.
+(7) Gegen Bescheide gemäß Abs. 2 und 6 kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40141855","since":"2012-08-15"} -->
+<!-- {"label":"§ 38","id":"NOR40150273","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Aufsicht über die Tierärztekammer**
 § 38. (1) Die Tierärztekammer untersteht im eigenen Wirkungsbereich der Aufsicht des Bundesministers bzw. der Bundesministerin für Gesundheit (Aufsichtsbehörde).
@@ -521,9 +522,10 @@ der Kammermitglieder Bedacht zu nehmen, wobei die Höhe der Umlagen betragsmäß
 - 2. beschlussunfähig werden
 und die Tierärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die gebotenen Maßnahmen ergreift, sofern ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt und kein anderes von der Bundesministerin oder vom Bundesminister für Gesundheit ergreifbares Mittel zur Herstellung des gebotenen Zustands ausreicht.
 (6) Im Fall einer Amtsenthebung aufgrund von Beschlussunfähigkeit gemäß Abs. 5 Z 2 ist gemäß § 27 Abs. 2 vorzugehen.
+(7) Gegen Bescheide gemäß Abs. 4 und 5 kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40141856","since":"2012-08-15"} -->
+<!-- {"label":"§ 39","id":"NOR40150274","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vorschriften im eigenen Wirkungsbereich**
 § 39. (1) Die Tierärztekammer hat jedenfalls die von ihr gemäß § 12 Abs. 3 erlassenen Vorschriften im eigenen Wirkungsbereich nach Beschlussfassung der Aufsichtsbehörde vorzulegen.
@@ -533,6 +535,7 @@ und die Tierärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst 
 (5) Wenn nur einzelne Bestimmungen gesetzwidrig sind und die Vollziehbarkeit der Vorschrift trotz Fehlens dieser gesetzwidrigen Bestimmungen gewährleistet ist, kann die Aufsichtsbehörde anstelle der Aufhebung der Verordnung eine auf diese einzelnen gesetzwidrigen Verordnungsbestimmungen bezogene Teilaufhebung vornehmen.
 (6) Die Aufhebung der Vorschrift bewirkt ein Außerkrafttreten der Vorschrift zum Zeitpunkt ihrer Aufhebung. Die Aufhebung einzelner Bestimmungen bewirkt ein Außerkrafttreten dieser Bestimmungen zum Zeitpunkt ihrer Aufhebung.
 (7) Die Tierärztekammer hat die Aufhebung oder Teilaufhebung unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren.
+(8) Gegen Bescheide gemäß Abs. 4 und 5 kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40141857","since":"2012-08-15"} -->
@@ -554,7 +557,7 @@ und die Tierärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst 
 (5) Änderungen der Satzungen der Wohlfahrtseinrichtungen und der Beitragsordnung sind unter Berücksichtigung wohlerworbener Rechte und unter Wahrung des Vertrauensschutzes vorzunehmen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40141859","since":"2012-08-15"} -->
+<!-- {"label":"§ 42","id":"NOR40150275","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Kuratorium**
 § 42. (1) Das Organ der Tierärztekammer zur Entscheidung über
@@ -564,7 +567,7 @@ und die Tierärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst 
 - 4. den Ausschluss von Kammermitgliedern aus einem der Fonds
 ist das Kuratorium.
 (2) Dem Kuratorium haben fünf – von der Delegiertenversammlung für die Dauer von vier Kalenderjahren bestellte – Mitglieder anzugehören. Bei der Auswahl der Mitglieder ist darauf zu achten, dass die durch die in der Tierärztekammer vertretenen Gruppen (selbständige Tierärzte, angestellte Tierärzte, Frauen/Männer) entsprechend repräsentiert werden. Mindestens ein Mitglied muss bereits Anspruch auf Leistungen aus dem Versorgungsfonds haben. Das Kuratorium wählt aus seiner Mitte die Vorsitzende bzw. den Vorsitzenden und deren bzw. dessen Stellvertreterin bzw. Stellvertreter.
-(3) Das Kuratorium entscheidet durch Bescheid. Gegen Entscheidungen des Kuratoriums steht die Berufung an den Vorstand der Tierärztekammer offen. In solchen Verfahren ist das AVG anzuwenden.
+(3) Das Kuratorium entscheidet durch Bescheid. In solchen Verfahren ist das AVG anzuwenden. Gegen einen Bescheid kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden.
 (4) Das für die Aufgabenerfüllung des Kuratoriums erforderliche Personal ist nach Anhörung des Kuratoriums vom Kammeramt zu stellen.
 (5) Der für die Aufgabenerfüllung des Kuratoriums erforderliche Aufwand, inklusive der anteiligen Personalkosten ist aus den Mitteln des Fonds zu tragen.
 
@@ -802,14 +805,14 @@ ist das Kuratorium.
 (4) Begeht ein Kammermitglied innerhalb der Verjährungsfrist erneut ein gleichartiges Disziplinarvergehen, so tritt Verjährung nach Abs. 1 nicht ein, bevor auch für dieses Disziplinarvergehen die Verjährungsfrist abgelaufen ist.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40141880","since":"2012-08-15"} -->
+<!-- {"label":"§ 63","id":"NOR40150276","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Einstweilige Maßnahme**
 § 63. (1) Die Disziplinarkommission kann der bzw. dem Disziplinarbeschuldigten die Ausübung des tierärztlichen Berufs bis zum rechtskräftigen Abschluss des Disziplinarverfahrens untersagen, wenn dies im Hinblick auf die Art und die Schwere des ihr bzw. ihm zur Last gelegten Disziplinarvergehens wegen drohender schwerer Nachteile, insbesondere für die behandelten Tiere, deren Halterinnen bzw. Halter oder das Ansehen des Tierärztestandes, erforderlich ist.
 (2) Vor der Beschlussfassung über eine einstweilige Maßnahme ist der bzw. dem Disziplinarbeschuldigten Gelegenheit zur Stellungnahme zu den gegen sie bzw. ihn erhobenen Anschuldigungen sowie zu den Voraussetzungen für die Anordnung einer einstweiligen Maßnahme zu geben. Hievon kann bei Gefahr im Verzug abgesehen werden, doch ist in diesem Fall der bzw. dem Disziplinarbeschuldigten unverzüglich nach der Beschlussfassung Gelegenheit zur Stellungnahme zu geben.
 (3) Die einstweilige Maßnahme ist aufzuheben, wenn sich ergibt, dass die Voraussetzungen für die Anordnung nicht oder nicht mehr vorliegen oder sich die Umstände wesentlich geändert haben. Mit der rechtskräftigen Beendigung des Disziplinarverfahrens tritt die einstweilige Maßnahme jedenfalls außer Kraft.
 (4) Der Beschluss über die einstweilige Maßnahme ist der bzw. dem Disziplinarbeschuldigten, der Disziplinaranwältin bzw. dem Disziplinaranwalt sowie der Tierärztekammer zuzustellen.
-(5) Gegen einen Beschluss über einstweilige Maßnahmen kann die bzw. der Disziplinarbeschuldigte binnen zwei Wochen nach Zustellung Beschwerde bei der Disziplinarkommission erheben. Die Beschwerde hat keine aufschiebende Wirkung.
+(5) Beschwerden gegen einstweilige Maßnahmen haben keine aufschiebende Wirkung.
 (6) Die Disziplinarkommission hat binnen zwei Wochen nach Einlangen der Beschwerde die Durchführung von Erhebungen zu beschließen oder – wenn die Erhebungen bereits eingeleitet sind – binnen dieser Frist den Einleitungsbeschluss (§ 75 Abs. 3) zu fassen, widrigenfalls der angefochtene Beschluss außer Kraft tritt. Das Außerkrafttreten ist der Disziplinarbeschuldigten bzw. dem Disziplinarbeschuldigten unverzüglich schriftlich mitzuteilen.
 
 ## § 64
@@ -845,25 +848,22 @@ ist das Kuratorium.
 (5) Wird jemand zu mehr als einer Disziplinarstrafe oder vor Ablauf der Tilgungsfrist erneut zu einer Disziplinarstrafe rechtskräftig verurteilt, so werden alle Disziplinarstrafen nur gemeinsam getilgt. Die Tilgungsfrist bestimmt sich in diesem Fall nach der Einzelfrist, die am spätesten enden würde, verlängert sich aber um so viele Jahre, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40141883","since":"2012-08-15"} -->
+<!-- {"label":"§ 66","id":"NOR40150277","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **2. Abschnitt**
 **Organisatorische Bestimmungen**
 **Disziplinarkommission**
 § 66. (1) Zur Durchführung des Disziplinarverfahrens wird die Disziplinarkommission bei der Tierärztekammer, im Folgenden als Disziplinarkommission bezeichnet, eingerichtet.
-(2) Die Mitglieder der Disziplinarkommission sind in Ausübung ihres Amtes an keine Weisungen gebunden. Die Entscheidungen der Disziplinarkommission unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Eine Berufung ist unzulässig. Die Anrufung des Verwaltungsgerichtshofes durch die Beschuldigte bzw. den Beschuldigten und die Disziplinaranwältin bzw. den Disziplinaranwalt ist zulässig.
+(2) Die Mitglieder der Disziplinarkommission sind in Ausübung ihres Amtes an keine Weisungen gebunden.
 (3) Die Disziplinarkommission besteht aus einer bzw. einem Vorsitzenden, deren bzw. dessen Stellvertreterin bzw. Stellvertreter sowie der erforderlichen Anzahl weiterer Mitglieder.
-(4) Die bzw. der Vorsitzende und ihre bzw. sein Stellvertreter oder ihre bzw. seine Stellvertreterin müssen Richterinnen bzw. Richter sein. Weiters ist die ausreichende Anzahl von Mitgliedern
-- 1. aus dem Stand der rechtskundigen Bediensteten des Bundesministeriums für Gesundheit, und
-- 2. aus dem Kreise der ordentlichen Kammermitglieder, wobei jeweils die Abteilungen gemäß § 9 Abs. 5 zu berücksichtigen sind,
-zu bestellen.
-(5) Die bzw. der Vorsitzende sowie deren bzw. dessen Stellvertreterin bzw. Stellvertreter und die dem Bundesministerium für Gesundheit zugehörigen Mitglieder der Disziplinarkommission werden auf Vorschlag des Vorstandes der Tierärztekammer von der Bundesministerin bzw. dem Bundesminister für Gesundheit, die bzw. der Vorsitzende sowie deren bzw. dessen Stellvertreterin bzw. Stellvertreter im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, die übrigen Mitglieder vom Vorstand der Tierärztekammer über Vorschlag der Abteilungsausschüsse bestellt.
+(4) Die bzw. der Vorsitzende und ihre bzw. sein Stellvertreter oder ihre bzw. seine Stellvertreterin ist aus dem Stand der rechtskundigen Bediensteten des Bundesministeriums für Gesundheit zu bestellen. Weiters ist die ausreichende Anzahl von Mitgliedern aus dem Kreise der ordentlichen Kammermitglieder, wobei jeweils die Abteilungen gemäß § 9 Abs. 5 zu berücksichtigen sind, zu bestellen.
+(5) Die bzw. der Vorsitzende sowie deren bzw. dessen Stellvertreterin bzw. Stellvertreter werden auf Vorschlag des Vorstandes der Tierärztekammer von der Bundesministerin bzw. dem Bundesminister für Gesundheit, die übrigen Mitglieder vom Vorstand der Tierärztekammer über Vorschlag der Abteilungsausschüsse bestellt.
 (6) Mitglieder von Organen der Tierärztekammer dürfen der Disziplinarkommission nicht angehören.
 (7) Die Mitglieder der Disziplinarkommission haben Anspruch auf Ersatz der notwendigen Reisekosten und Barauslagen. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Entschädigung, die von der Delegiertenversammlung der Tierärztekammer festzusetzen ist.
 (8) Der Personal- und Sachaufwand der Disziplinarkommission ist von der Tierärztekammer zu tragen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40141884","since":"2012-08-15"} -->
+<!-- {"label":"§ 67","id":"NOR40150278","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Funktionsdauer der Disziplinarkommission**
 § 67. (1) Die Mitglieder der Disziplinarkommission sind für eine Funktionsperiode von vier Jahren zu bestellen. Erforderlichenfalls können unter Anwendung von § 66 Abs. 3 bis zum Ablauf der Funktionsperiode weitere Mitglieder bestellt werden.
@@ -873,33 +873,30 @@ zu bestellen.
 (3) Die Mitgliedschaft zur Disziplinarkommission endet
 - 1. mit dem Ablauf der Bestellungsdauer oder
 - 2. bei den Bediensteten des Bundesministeriums für Gesundheit durch Übertritt in den Ruhestand sowie bei Ausscheiden aus dem Ressort oder
-- 3. auf Wunsch der Amtsinhaberin bzw. des Amtsinhabers durch Enthebung, und zwar
-  - a) bei den richterlichen Mitgliedern durch die Bundesministerin bzw. den Bundesminister für Gesundheit im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz,
-  - b) bei den anderen Mitgliedern, die von der Bundesministerin bzw. den Bundesminister für Gesundheit bestellt wurden, durch diese bzw. diesen,
-  - c) bei den übrigen Mitgliedern durch den Vorstand der Tierärztekammer, oder
+- 3. auf begründeten Wunsch der Amtsinhaberin bzw. des Amtsinhabers durch Enthebung, und zwar bei den Mitgliedern, die von der Bundesministerin bzw. den Bundesminister für Gesundheit bestellt wurden, durch diese bzw. diesen, bei den übrigen Mitgliedern durch den Vorstand der Tierärztekammer, oder
 - 4. mit der rechtskräftigen gerichtlichen Verurteilung wegen einer von Amts wegen zu verfolgenden, mit Vorsatz begangene strafbaren Handlung durch ein inländisches Gericht, oder
 - 5. bei Kammermitgliedern auch durch Annahme der Wahl in ein Organ der Tierärztekammer oder rechtskräftige Verhängung einer Disziplinarstrafe nach diesem Bundesgesetz.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40141885","since":"2012-08-15"} -->
+<!-- {"label":"§ 68","id":"NOR40150279","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Disziplinarsenate**
 § 68. (1) Die Disziplinarkommission entscheidet in Senaten.
 (2) Die Senate bestehen jeweils aus
-- 1. einer Richterin oder einem Richter als Vorsitzende oder Vorsitzendem,
-- 2. einem Mitglied aus dem Kreis der Bediensteten des Bundesministeriums für Gesundheit, sowie
-- 3. einem Mitglied aus dem Kreis der ordentlichen Kammermitglieder, wobei dieses Mitglied der Abteilung der bzw. des Disziplinarbeschuldigten angehören muss.
+- 1. einer oder einem rechtskundigen Bediensteten des Bundesministeriums für Gesundheit als Vorsitzende oder Vorsitzendem,
+- 2. einem Mitglied aus dem Kreis der ordentlichen Kammermitglieder, das der Abteilung der Selbständigen angehört, sowie
+- 3. einem Mitglied aus dem Kreis der ordentlichen Kammermitglieder, das der Abteilung der Angestellten angehört.
 (3) Der Senat hat mit Stimmenmehrheit zu entscheiden. Die Disziplinarstrafe der Streichung aus der Tierärzteliste darf nur einstimmig verhängt werden. Eine Stimmenthaltung ist unzulässig. Die bzw. der Senatsvorsitzende hat seine Stimme zuletzt abzugeben.
 (4) Jedes Mitglied der Disziplinarkommission kann mehreren Senaten angehören.
 (5) Die bzw. der Vorsitzende der Disziplinarkommission hat unverzüglich nach ihrer bzw. seiner Bestellung für die Funktionsperiode der Disziplinarkommission zwei Senate zu bilden und die Geschäfte unter diesen zu verteilen. Gleichzeitig ist die Reihenfolge zu bestimmen, in der die weiteren Kommissionsmitglieder bei Verhinderung eines Senatsmitglieds als Ersatzmitglieder in die Senate eintreten. Die Zusammensetzung der Senate darf nur im Fall unbedingten Bedarfs abgeändert werden.
 (6) Die bzw. der Vorsitzende ist verpflichtet, die Senatszusammensetzung und Geschäftsverteilung der Tierärztekammer zur Kundmachung zu übermitteln. Die Tierärztekammer ist verpflichtet, die Geschäftsverteilung unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40141886","since":"2012-08-15"} -->
+<!-- {"label":"§ 69","id":"NOR40150280","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Disziplinaranwältin/Disziplinaranwalt**
-§ 69. (1) Der Vorstand der Tierärztekammer hat eine Disziplinaranwältin bzw. einen Disziplinaranwalt sowie deren bzw. dessen Stellvertreterin bzw. Stellvertreter für die Dauer von vier Jahren zu bestellen.
-(2) Der Disziplinaranwältin bzw. dem Disziplinaranwalt obliegt die Anzeige von Disziplinarvergehen an die Disziplinarkommission und die Vertretung der Anzeigen im Disziplinarverfahren als Partei.
+§ 69. (1) Der Vorstand der Tierärztekammer hat eine Disziplinaranwältin bzw. einen Disziplinaranwalt sowie deren bzw. dessen Stellvertreterin bzw. Stellvertreter für die Dauer von vier Jahren zu bestellen. Die Disziplinaranwältin bzw. der Disziplinaranwalt und die Stellvertreterin bzw. der Stellvertreter müssen rechtskundig sein.
+(2) Der Disziplinaranwältin bzw. dem Disziplinaranwalt obliegt die Anzeige von Disziplinarvergehen an die Disziplinarkommission und die Vertretung der Anzeigen im Disziplinarverfahren. Sie bzw. er hat in Verfahren über Disziplinarsachen vor der Disziplinarkommission und den Verwaltungsgerichten Parteistellung.
 (3) Auf Weisung der Aufsichtsbehörde ist die Disziplinaranwältin bzw. der Disziplinaranwalt verpflichtet, die Disziplinaranzeige zu erstatten und zu vertreten.
 (4) Die Bestellung zur Disziplinaranwältin oder zum Disziplinaranwalt ruht
 - 1. während eines bei einem inländischen Gericht anhängigen Strafverfahrens gegen sie bzw. ihn betreffend eine von Amts wegen zu verfolgende, mit Vorsatz begangene strafbare Handlung und
@@ -909,7 +906,7 @@ zu bestellen.
 - 2. auf Wunsch der Amtsinhaberin bzw. des Amtsinhabers durch Enthebung durch den Vorstand der Tierärztekammer, oder
 - 3. mit der rechtskräftigen gerichtlichen Verurteilung wegen einer von Amts wegen zu verfolgenden, mit Vorsatz begangenen strafbaren Handlung durch ein inländisches Gericht, oder
 - 4. bei Kammermitgliedern auch durch rechtskräftige Verhängung einer Disziplinarstrafe nach diesem Bundesgesetz.
-(6) Die Disziplinaranwältin bzw. der Disziplinaranwalt hat das Recht, gegen Erkenntnisse der Disziplinarkommission Beschwerde beim Verwaltungsgerichtshof zu erheben.
+(6) Die Disziplinaranwältin bzw. der Disziplinaranwalt hat das Recht, gegen Rücklegungsbeschlüsse (§ 73 Abs. 8), Einstellungsbeschlüsse (§ 75 Abs. 4) und Erkenntnisse der Disziplinarkommission Beschwerde an das Verwaltungsgericht des Landes zu erheben. Weiters hat er das Recht gegen Erkenntnisse des Verwaltungsgerichtes Revision an den Verwaltungsgerichtshof zu erheben. Auf Weisung der Aufsichtsbehörde ist die Disziplinaranwältin bzw. der Disziplinaranwalt zu Erhebung der Beschwerde oder Revision verpflichtet.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40141887","since":"2012-08-15"} -->
@@ -963,33 +960,33 @@ so hat sie bzw. er die Anzeige zurückzulegen und hievon die Bundesministerin bz
 zu verständigen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40141891","since":"2012-08-15"} -->
+<!-- {"label":"§ 74","id":"NOR40150281","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vorverfahren**
 § 74. (1) Beschließt der zuständige Disziplinarsenat die Durchführung von Erhebungen, hat die bzw. der Senatsvorsitzende
 - 1. die Untersuchungsführerin bzw. den Untersuchungsführer mit der Durchführung der von ihr bzw. ihm erforderlich erachteten Erhebungen zu beauftragen und
 - 2. hievon die Beschuldigte bzw. den Beschuldigten unter Bekanntgabe des Namens der Untersuchungsführerin bzw. des Untersuchungsführers und der wesentlichen Verdachtsgründe sowie die Disziplinaranwältin bzw. den Disziplinaranwalt zu verständigen.
 (2) Die Auswahl der Untersuchungsführerin bzw. des Untersuchungsführers hat aus der Liste gemäß § 70 Abs. 1 zu erfolgen.
-(3) Die bzw. der Beschuldigte und die Disziplinaranwältin bzw. der Disziplinaranwalt können die Untersuchungsführerin bzw. den Untersuchungsführer wegen Befangenheit ablehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, ihre bzw. seine volle Unbefangenheit in Zweifel zu setzen. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet die bzw. der Vorsitzende des Senats. Gegen diese Entscheidung ist kein abgesondertes Rechtsmittel zulässig.
+(3) Die bzw. der Beschuldigte und die Disziplinaranwältin bzw. der Disziplinaranwalt können die Untersuchungsführerin bzw. den Untersuchungsführer wegen Befangenheit ablehnen, wenn sie Gründe anzugeben vermögen, die geeignet sind, ihre bzw. seine volle Unbefangenheit in Zweifel zu setzen. Über das Vorliegen von Ausschließungs- oder Befangenheitsgründen entscheidet die bzw. der Vorsitzende des Senats.
 (4) Die Untersuchungsführerin bzw. der Untersuchungsführer hat die erforderlichen Erhebungen durchzuführen und der bzw. dem Beschuldigten Gelegenheit zur Stellungnahme zu den gegen sie bzw. ihn erhobenen Vorwürfen zu geben.
 (5) Der bzw. dem Beschuldigten sowie deren bzw. dessen Verteidigerin bzw. Verteidiger, der Disziplinaranwältin bzw. dem Disziplinaranwalt steht das Recht der Akteneinsicht zu. Ausgenommen von der Akteneinsicht sind Beratungsprotokolle. Die Untersuchungsführerin bzw. der Untersuchungsführer kann jedoch bis zur Fassung eines Einleitungsbeschlusses einzelne Aktenstücke von der Einsichtnahme durch die Beschuldigte bzw. den Beschuldigten und deren bzw. dessen Verteidigerin bzw. Verteidiger ausschließen, wenn besondere Umstände die Befürchtung rechtfertigen, dass durch eine sofortige Kenntnisnahme von diesen Aktenstücken der Zweck der Untersuchung gefährdet wäre.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40141892","since":"2012-08-15"} -->
+<!-- {"label":"§ 75","id":"NOR40150282","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Abschluss des Vorverfahrens**
 § 75. (1) Nach Abschluss der Untersuchung hat die Untersuchungsführerin bzw. der Untersuchungsführer die Akten der Disziplinaranwältin bzw. dem Disziplinaranwalt zur Stellung weiterer Anträge zuzuleiten.
 (2) Die Disziplinaranwältin bzw. der Disziplinaranwalt kann sodann bei der Untersuchungsführerin bzw. dem Untersuchungsführer weitere Erhebungen beantragen oder bei der bzw. dem Vorsitzenden des Disziplinarsenats entweder die Fassung eines Einstellungsbeschlusses oder die Einleitung des Verfahrens beantragen. Über einen solchen Antrag hat der Disziplinarsenat durch Beschluss zu erkennen, ob Grund zu einer mündlichen Disziplinarverhandlung vorliegt.
-(3) Der Beschluss, dass Grund zu einer mündlichen Disziplinarverhandlung vorliegt (Einleitungsbeschluss), hat die Beschuldigungspunkte bestimmt zu bezeichnen. Gegen diesen Beschluss ist ein abgesondertes Rechtsmittel nicht zulässig. Eine Ausfertigung des Beschlusses ist der bzw. dem Beschuldigten, der Disziplinaranwältin bzw. dem Disziplinaranwalt sowie der Tierärztekammer zuzustellen.
+(3) Der Beschluss, dass Grund zu einer mündlichen Disziplinarverhandlung vorliegt (Einleitungsbeschluss), hat die Beschuldigungspunkte bestimmt zu bezeichnen. Eine Ausfertigung des Beschlusses ist der bzw. dem Beschuldigten, der Disziplinaranwältin bzw. dem Disziplinaranwalt sowie der Tierärztekammer zuzustellen.
 (4) Der Beschluss, dass kein Grund zur weiteren Durchführung eines Disziplinarverfahrens vorliegt (Einstellungsbeschluss), ist der bzw. dem Beschuldigten, der Disziplinaranwältin bzw. dem Disziplinaranwalt sowie der Tierärztekammer zuzustellen. Unter Einem ist davon das Bundesministerium für Gesundheit zu verständigen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40141893","since":"2012-08-15"} -->
+<!-- {"label":"§ 76","id":"NOR40150283","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Mündliche Verhandlung**
 § 76. (1) Wurde ein Einleitungsbeschluss (§ 75 Abs. 3) gefasst, hat die bzw. der Senatsvorsitzende Ort, Tag und Stunde der mündlichen Verhandlung zu bestimmen, die Beschuldigte bzw. den Beschuldigten und die Zeuginnen bzw. Zeugen zu laden sowie die Disziplinaranwältin bzw. den Disziplinaranwalt zu verständigen. Der bzw. dem Beschuldigten sind mit der Ladung zur Disziplinarverhandlung die Namen der Mitglieder des Disziplinarsenats mitzuteilen. Der bzw. dem Beschuldigten sind mindestens 14 Tage Zeit zur Vorbereitung ihrer bzw. seiner Verteidigung zu gewähren.
 (2) Die bzw. der Senatsvorsitzende kann auch noch von Amts wegen oder auf Antrag der bzw. des Beschuldigten, oder der Disziplinaranwältin bzw. des Disziplinaranwalts Ergänzungen der Erhebungen durch die Untersuchungsführerin bzw. den Untersuchungsführer veranlassen.
-(3) Der bzw. dem Beschuldigten, deren bzw. dessen Verteidigerin bzw. Verteidiger sowie der Disziplinaranwältin bzw. dem Disziplinaranwalt ist vor der mündlichen Verhandlung die Einsichtnahme in die Akten zu gestatten. Ausgenommen von der Akteneinsicht sind jedenfalls Entwürfe für die Berichterstattung im Disziplinarsenat. Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
+(3) Der bzw. dem Beschuldigten, deren bzw. dessen Verteidigerin bzw. Verteidiger sowie der Disziplinaranwältin bzw. dem Disziplinaranwalt ist vor der mündlichen Verhandlung die Einsichtnahme in die Akten zu gestatten. Ausgenommen von der Akteneinsicht sind jedenfalls Entwürfe für die Berichterstattung im Disziplinarsenat.Gegen die Verweigerung der Akteneinsicht ist eine abgesonderte Beschwerde nicht zulässig.
 (4) Die mündliche Verhandlung ist nicht öffentlich. Auf Verlangen der bzw. des Beschuldigten dürfen jedoch höchstens drei Personen ihres bzw. seines Vertrauens anwesend sein. Zeuginnen und Zeugen sind als Vertrauenspersonen ausgeschlossen. Die Untersuchungsführerin bzw. der Untersuchungsführer ist von der Teilnahme an der mündlichen Verhandlung und Entscheidung ausgeschlossen.
 (5) Zu Beginn der mündlichen Verhandlung trägt die bzw. der Senatsvorsitzende den Einleitungsbeschluss vor und begründet ihn, soweit dies zum Verständnis erforderlich ist. Die Disziplinaranwältin bzw. der Disziplinaranwalt und die bzw. der Beschuldigte haben das Recht, hierauf zu erwidern. Sodann werden die erforderlichen Beweise aufgenommen.
 (6) Mit Zustimmung der bzw. des Beschuldigten und der Disziplinaranwältin bzw. des Disziplinaranwalts kann die Verhandlung auch auf Tathandlungen, die vom Einleitungsbeschluss nicht erfasst sind, ausgedehnt werden.
@@ -1088,7 +1085,7 @@ im Amt; die Hauptversammlung gilt als Delegiertenversammlung, für Abstimmungen 
 (3) Das Inhaltsverzeichnis, § 9 Abs. 8, § 35 Abs. 4, § 37 Abs. 7, § 38 Abs. 7, § 39 Abs. 8, § 42 Abs. 3, § 63 Abs. 5, § 66 Abs. 2, 4 und 5, § 67 Abs. 3 Z 3, § 68 Abs. 2, § 69 Abs. 1, 2 und 6, § 74 Abs. 3, § 75 Abs.3, § 76 Abs. 3 sowie § 87 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40141904","since":"2012-08-15"} -->
+<!-- {"label":"§ 87","id":"NOR40150285","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vollziehung**
-§ 87. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Gesundheit, hinsichtlich der §§ 66 Abs. 5 und 67 Abs. 3 Z 3 lit. a im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Justiz, betraut.
+§ 87. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Gesundheit betraut.
