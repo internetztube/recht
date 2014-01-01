@@ -377,7 +377,7 @@ des Betriebes zulässig ist;
 
 **Abschnitt V**
 **Sozial- und Weiterbildungsfonds**
-§ 22a. (1) Zum Zweck der Unterstützung überlassener Arbeitnehmer in überlassungsfreien Zeiten wird ein Sozial- und Weiterbildungsfonds (Fonds) mit Rechtspersönlichkeit in Wien eingerichtet. Der Wirkungsbereich des Fonds erstreckt sich auf das gesamte Bundesgebiet. Dem Fonds fließen Beiträge gemäß § 22d zu.
+§ 22a. (1) Zum Zweck der Unterstützung überlassener Arbeitnehmer wird ein Sozial- und Weiterbildungsfonds (Fonds) mit Rechtspersönlichkeit in Wien eingerichtet. Der Wirkungsbereich des Fonds erstreckt sich auf das gesamte Bundesgebiet. Dem Fonds fließen Beiträge gemäß § 22d zu.
 (2) Die Verwaltung des Fonds obliegt dessen Organen. Die Entsendung von fachlich geeigneten Mitgliedern in die Organe obliegt auf Seiten der Arbeitgeber dem Fachverband der gewerblichen Dienstleister und auf Seiten der Arbeitnehmer den Vertretern der die jeweiligen Kollektivverträge für die überlassenen Arbeiter und für die überlassenen Angestellten abschließenden Gewerkschaften.
 (3) Die Aufsicht über den Fonds obliegt dem Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
@@ -399,7 +399,7 @@ des Betriebes zulässig ist;
 <!-- {"label":"§ 22c","id":"NOR40166387","since":"2014-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Aufgaben**
-§ 22c. (1) Aufgabe des Fonds ist es, Arbeitnehmer von Überlassungsbetrieben während jener Zeiten, in denen sie mangels einer Überlassungsmöglichkeit in keinen Beschäftigerbetrieb überlassen oder arbeitslos im Sinne des § 12 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, sind, zu unterstützen oder Arbeitslosigkeit während der überlassungsfreien Zeiten zu vermeiden.
+§ 22c. (1) Aufgabe des Fonds ist es, (ehemalige) Arbeitnehmer von Überlassungsbetrieben bei der Verstetigung ihrer Arbeitsverhältnisse, (Zusatz-)Qualifizierung und Verbesserung ihrer Chancen am Arbeitsmarkt sowie auch während Zeiten der Arbeitslosigkeit im Sinne des § 12 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) zu unterstützen.
 (2) Zur Erfüllung dieser Aufgabe kann der Fonds folgende Leistungen erbringen:
 - 1. Zuschüsse an (ehemalige) Arbeitnehmer,
 - 2. Leistungen zur Finanzierung von Weiterbildungsmaßnahmen,
