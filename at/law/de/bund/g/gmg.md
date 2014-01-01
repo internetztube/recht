@@ -327,16 +327,16 @@ kann begehren, dass das Gebrauchsmuster dem Gebrauchsmusterinhaber aberkannt und
 (5) Auf die Übertragung des Rechtes aus der Anmeldung eines Gebrauchsmusters sind der Abs. 2 sowie § 43 Abs. 5 und 7 des Patentgesetzes 1970, BGBl. Nr. 259, sinngemäß anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40070513","since":"2005-11-19","amended_by":"BGBl. I Nr. 130/2005"} -->
+<!-- {"label":"§ 33","id":"NOR40152651","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **V. ZUSTÄNDIGKEIT UND VERFAHREN**
 **Allgemeines**
 § 33. (1) Zur Beschlussfassung und zu den sonstigen Erledigungen in Angelegenheiten des Gebrauchsmusterschutzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Patentamt zuständig.
 Im Patentamt sind zuständig:
 - 1. die Technische Abteilung für das Anmeldeverfahren, die Erstellung des Recherchenberichtes und die Kenntnisnahme eines Verzichts auf ein Gebrauchsmuster;
-- 2. die Rechtsabteilung für das Verfahren in Angelegenheiten, die sich auf die Übertragung des Rechtes aus der Gebrauchsmusteranmeldung, auf andere rechtliche Verfügungen über ein solches Recht, auf registrierte Gebrauchsmuster - mit Ausnahme der Erstellung des Recherchenberichtes und der Kenntnisnahme eines Verzichts auf ein Gebrauchsmuster - oder auf Anträge auf Wiedereinsetzung in den vorigen Stand beziehen, soweit nicht die Beschwerde- oder die Nichtigkeitsabteilung zuständig ist;
-- 3. die Beschwerdeabteilung für das Beschwerdeverfahren;
-- 4. die Nichtigkeitsabteilung für das Verfahren über Anträge auf Nichtigerklärung, Aberkennung, Abhängigerklärung, auf Nennung als Erfinder, auf Anerkennung des Vorbenützerrechtes und über Feststellungsanträge.
+- 2. die Rechtsabteilung für das Verfahren in Angelegenheiten, die sich auf die Übertragung des Rechtes aus der Gebrauchsmusteranmeldung, auf andere rechtliche Verfügungen über ein solches Recht, auf registrierte Gebrauchsmuster – mit Ausnahme der Erstellung des Recherchenberichtes und der Kenntnisnahme eines Verzichts auf ein Gebrauchsmuster – oder auf Anträge auf Wiedereinsetzung in den vorigen Stand beziehen, soweit nicht die Nichtigkeitsabteilung zuständig ist;
+- 3. die Nichtigkeitsabteilung für das Verfahren über Anträge auf Nichtigerklärung, Aberkennung, Abhängigerklärung, auf Nennung als Erfinder, auf Anerkennung des Vorbenützerrechtes und über Feststellungsanträge.
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 126/2013)
 (2) Die §§ 51 bis 56, 57 Abs. 2, §§ 57b bis 58b, 60 Abs. 1 und 2, §§ 61, 64, 66 bis 69, 76 bis 79, 82 bis 86, 126 bis 137 des Patentgesetzes 1970 sind sinngemäß anzuwenden.
 
 ## § 34
@@ -352,47 +352,13 @@ Im Patentamt sind zuständig:
 § 34a. (1) Durch Verordnung des Präsidenten können Bedienstete, die nicht Mitglieder des Patentamtes sind, zur Besorgung von der Art nach bestimmt zu bezeichnenden Angelegenheiten betreffend Anmeldungen und registrierte Gebrauchsmuster ermächtigt werden, sofern dies wegen der Einfachheit der Erledigungen zweckmäßig ist und die Ausbildung der ermächtigten Bediensteten Gewähr für ordnungsgemäße Erledigungen bietet. Sie sind an die Weisungen des nach der Geschäftsverteilung zuständigen Mitgliedes gebunden. Dieses kann Erledigungen jederzeit sich vorbehalten oder an sich ziehen.
 (2) Die Beschlüsse der nach Abs. 1 ermächtigten Bediensteten können wie die des zuständigen Mitgliedes angefochten werden.
 
-## § 35
-<!-- {"label":"§ 35","id":"NOR40059636","since":"2005-07-01"} -->
-
-**Beschwerde gegen Beschlüsse der Technischen Abteilung und der Rechtsabteilung**
-§ 35. (1) Die Beschlüsse der Technischen Abteilung und der Rechtsabteilung können mit Beschwerde angefochten werden. Die Beschwerde hat einen begründeten Beschwerdeantrag zu enthalten und ist innerhalb von zwei Monaten nach der Zustellung des Beschlusses beim Patentamt einzubringen.
-(2) Rechtzeitig eingebrachte Beschwerden haben aufschiebende Wirkung. Verspätete Beschwerden sind vom zuständigen Mitglied zurückzuweisen. Unzulässige Beschwerden sowie Beschwerden, die den gesetzlichen Anforderungen nicht entsprechen, sind von der Beschwerdeabteilung ohne weiteres Verfahren zurückzuweisen; doch darf eine Beschwerde bei Vorliegen von Mängeln erst zurückgewiesen werden, nachdem der Beschwerdeführer ergebnislos zur Behebung der Mängel aufgefordert worden ist.
-(3) Das zuständige Mitglied kann die Beschwerde binnen zwei Monaten nach ihrem rechtzeitigen Einlangen durch Beschwerdevorentscheidung erledigen. Es kann die Beschwerde als unzulässig zurückweisen, den erlassenen Beschluss aufheben oder nach jeder Richtung abändern.
-(4) Jede Partei kann binnen zwei Wochen nach Zustellung der Beschwerdevorentscheidung beim zuständigen Mitglied den Antrag stellen, dass die Beschwerde der Beschwerdeabteilung zur Entscheidung vorgelegt wird (Vorlageantrag). In der Beschwerdevorentscheidung ist auf die Möglichkeit eines solchen Vorlageantrages hinzuweisen. Mit dem Einlangen des Vorlageantrages tritt die Beschwerdevorentscheidung außer Kraft. Das zuständige Mitglied hat die Parteien vom Außerkrafttreten der Beschwerdevorentscheidung zu verständigen. Verspätete oder unzulässige Vorlageanträge sind zurückzuweisen.
-(5) Die Beschwerdeabteilung verhandelt und entscheidet in Senaten, die
-- 1. bei Beschwerden gegen Beschlüsse der Technischen Abteilung aus drei fachtechnischen Mitgliedern und einem rechtskundigen Mitglied und
-- 2. bei Beschwerden gegen Beschlüsse der Rechtsabteilung aus drei Mitgliedern, von denen zwei rechtskundige Mitglieder sein müssen,
-bestehen.
-(6) Sofern über Beschwerden gegen Beschlüsse der Rechtsabteilung entschieden werden soll, muß der Vorsitzende der Beschwerdeabteilung rechtskundig sein.
-(7) Für Zwischenentscheidungen in der Beschwerdeabteilung genügt die Anwesenheit von drei Mitgliedern.
-(8) Gegen die Entscheidungen (Zwischen- und Endentscheidungen) der Beschwerdeabteilung findet eine Beschwerde an den Verwaltungsgerichtshof nicht statt. Gegen Endentscheidungen der Beschwerdeabteilung kann Beschwerde an den Obersten Patent- und Markensenat erhoben werden. Die Abänderung von vorbereitenden Verfügungen des Referenten und von Zwischenentscheidungen kann bei der Beschwerdeabteilung selbst beantragt werden.
-(9) § 71 Abs. 6 sowie die §§ 72 und 73 des Patentgesetzes 1970 sind sinngemäß anzuwenden.
-
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40059637","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 36","id":"NOR40152652","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **Verfahren vor der Nichtigkeitsabteilung**
 § 36. (1) Die Nichtigkeitsabteilung verhandelt über die im § 33 Abs. 1 Z 4 genannten Anträge und Ansprüche vorbehaltlich Abs. 3 in sinngemäßer Anwendung der §§ 112 bis 125 des Patentgesetzes 1970, BGBl. Nr. 259, in Senaten, die jeweils aus zwei rechtskundigen und drei fachtechnischen Mitgliedern bestehen.
-(2) Für Zwischenentscheidungen in der Nichtigkeitsabteilung genügt die Anwesenheit von drei Mitgliedern.
+(2) Für Zwischenentscheidungen in der Nichtigkeitsabteilung genügt die Anwesenheit von drei Mitgliedern. Verfahrenseinstellende Entscheidungen ohne Erfordernis einer Entscheidung in der Sache selbst, Entscheidungen gemäß Abs. 3 sowie Beschlüsse über Ansprüche nach dem Gebührenanspruchsgesetz erfolgen durch den Vorsitzenden.
 (3) Bringt der Gebrauchsmusterinhaber bei einem Antrag auf Nichtigerklärung des Gebrauchsmusters (§ 28) innerhalb der ihm gemäß Abs. 1 in Verbindung mit § 115 Abs. 2 des Patentgesetzes 1970, BGBl. Nr. 259, eingeräumten Frist keine Gegenschrift ein, hat die Nichtigkeitsabteilung das Gebrauchsmuster im beantragten Umfang nichtig zu erklären.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR40059638","since":"2005-07-01"} -->
-
-**Oberster Patent- und Markensenat**
-§ 37. (1) Gegen Endentscheidungen der Nichtigkeitsabteilung steht die Berufung an den Obersten Patent- und Markensenat offen. Die Berufung ist innerhalb von zwei Monaten nach der Zustellung der Entscheidung beim Patentamt schriftlich einzubringen. Sie hat einen begründeten Berufungsantrag zu enthalten.
-(2) Rechtzeitig eingebrachte Berufungen haben aufschiebende Wirkung. Verspätete Berufungen oder Berufungen, die innerhalb der von der Nichtigkeitsabteilung gesetzten Frist nicht verbessert werden, sind von der Nichtigkeitsabteilung zurückzuweisen.
-(3) Vorbereitende Verfügungen und Zwischenentscheidungen der Nichtigkeitsabteilung - Unterbrechungsbeschlüsse ausgenommen - können nicht durch ein abgesondertes Rechtsmittel angefochten werden, doch kann ihre Abänderung bei der Abteilung selbst beantragt werden. Mit Berufung an den Obersten Patent- und Markensenat können sie nur angefochten werden, wenn sie die Endentscheidung beeinflusst haben.
-(4) Die §§ 74, 75, 138 Abs. 4, § 139 Abs. 1, 2, 4 und 5 sowie §§ 140 bis 145 des Patentgesetzes 1970, BGBl. Nr. 259, sind sinngemäß anzuwenden.
-
-## § 37a
-<!-- {"label":"§ 37a","id":"NOR40059639","since":"2005-07-01"} -->
-
-§ 37a. (1) Der Partei, die sich durch eine Endentscheidung der Beschwerdeabteilung beschwert erachtet, steht die Beschwerde an den Obersten Patent- und Markensenat offen. Die Beschwerde hat aufschiebende Wirkung.
-(2) Die Beschwerde ist binnen zwei Monaten nach der Zustellung der Entscheidung der Beschwerdeabteilung beim Patentamt einzubringen. Sie hat einen begründeten Beschwerdeantrag zu enthalten.
-(3) Weist eine rechtzeitig überreichte Beschwerde Mängel auf, so hat der Referent der Beschwerdeabteilung dem Beschwerdeführer eine Frist zur Verbesserung zu setzen. Werden die Mängel innerhalb der Frist behoben, so gilt die Beschwerde als ordnungsgemäß eingebracht. Verspätete Beschwerden oder Beschwerden, die innerhalb der festgesetzten Frist nicht verbessert werden, sind von der Beschwerdeabteilung zurückzuweisen.
-(4) Die §§ 74, 75, 145a Abs. 3 und 6 sowie § 145b des Patentgesetzes 1970 sind sinngemäß anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12040305","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
@@ -406,20 +372,20 @@ bestehen.
 (6) Von der Einsichtnahme sind Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile ausgenommen. Auf Antrag können bei Vorliegen eines Geschäfts- oder Betriebsgeheimnisses oder eines sonstigen berücksichtigungswürdigen Grundes auch Aktenteile von der Einsicht ausgenommen werden, deren Offenlegung nicht zur Information der Öffentlichkeit erforderlich ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40092062","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 39","id":"NOR40152653","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **Vertreter**
-§ 39. (1) Wer in Angelegenheiten des Gebrauchsmusterschutzes vor dem Patentamt oder vor dem Obersten Patent- und Markensenat als Vertreter einschreitet, muss seinen Wohnsitz oder seine Niederlassung im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
+§ 39. (1) Wer in Angelegenheiten des Gebrauchsmusterschutzes vor dem Patentamt als Vertreter einschreitet, muss seinen Wohnsitz oder seine Niederlassung im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
 (2) Schreitet ein Rechtsanwalt, Patentanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
 (3) Schreitet ein Vertreter ohne Vollmacht ein oder, im Fall des Abs. 2, ohne sich auf die ihm erteilte Bevollmächtigung zu berufen, so ist die von ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt oder sich auf die ihm erteilte Bevollmächtigung beruft.
-(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im EWR oder in der Schweizerischen Eidgenossenschaft befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes ist weder die Bestellung eines Vertreters noch eines Zustellungsbevollmächtigten erforderlich.
+(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im EWR oder in der Schweizerischen Eidgenossenschaft befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Das Erfordernis des Hauptwohnsitzes im Inland gilt nicht für Staatsangehörige von EWR-Vertragsstaaten, falls Zustellungen durch Staatsverträge mit dem Vertragsstaat des Wohnsitzes des Zustellungsbevollmächtigten oder auf andere Weise sichergestellt sind. Für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes ist weder die Bestellung eines Vertreters noch eines Zustellungsbevollmächtigten erforderlich.
 (5) Ergänzend zu § 83c JN gilt der Ort, an dem
 - 1. der Vertreter seinen inländischen Wohnsitz oder seine inländische Niederlassung hat, oder
 - 2. der Zustellungsbevollmächtigte seinen inländischen Wohnsitz hat, oder
 - 3. in Ermangelung eines Vertreters mit inländischem Wohnsitz oder inländischer
-Niederlassung oder eines Zustellungsbevollmächtigten mit inländischem
-Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Niederlassung eines Gebrauchsmusterinhabers, der im Inland weder Wohnsitz noch Niederlassung hat.
-(6) Die einem Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt erteilte Bevollmächtigung ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat geltend zu machen, insbesondere Gebrauchsmuster anzumelden, Anmeldungen einzuschränken oder zurückzuziehen, auf Gebrauchsmuster zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertretungskosten anzunehmen sowie einen Stellvertreter zu bestellen.
+Niederlassung oder eines Zustellungsbevollmächtigten mit inländischem Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat,
+für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Niederlassung eines Gebrauchsmusterinhabers, der im Inland weder Wohnsitz noch Niederlassung hat.
+(6) Die einem Rechtsanwalt, Patentanwalt oder Notar erteilte Bevollmächtigung zur Vertretung vor dem Patentamt ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor dem Patentamt und – soweit er gesetzlich dazu befugt ist – den Rechtsmittelinstanzen geltend zu machen, insbesondere Gebrauchsmuster anzumelden, Anmeldungen einzuschränken oder zurückzuziehen, auf Gebrauchsmuster zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertretungskosten anzunehmen sowie einen Stellvertreter zu bestellen.
 (7) Die Bevollmächtigung gemäß Abs. 6 kann auf ein bestimmtes Schutzrecht und auf die Vertretung in einem bestimmten Verfahren beschränkt werden. Sie wird jedoch weder durch den Tod des Vollmachtgebers noch durch eine Veränderung in seiner Handlungsfähigkeit aufgehoben.
 (8) Soll ein Vertreter, der nicht Rechtsanwalt, Patentanwalt oder Notar ist, auch ermächtigt sein, auf ein Gebrauchsmuster ganz oder zum Teil zu verzichten, so muß er hiezu ausdrücklich bevollmächtigt sein.
 
@@ -453,10 +419,10 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 § 43. Wer Gegenstände in einer Weise bezeichnet, die geeignet ist, den Eindruck zu erwecken, daß sie Gebrauchsmusterschutz genießen, hat auf Verlangen jedermann darüber Auskunft zu geben, auf welches Gebrauchsmuster sich die Bezeichnung stützt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12037492","since":"1994-04-01"} -->
+<!-- {"label":"§ 44","id":"NOR40152654","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **Zuständigkeit**
-§ 44. (1) Für Klagen und einstweilige Verfügungen nach diesem Bundesgesetz ist ausschließlich das Handelsgericht Wien zuständig. Ohne Rücksicht auf den Streitwert hat der Senat (§ 7 Abs. 2 erster Satz, § 8 Abs. 2 JN) zu entscheiden. Das gilt auch für einstweilige Verfügungen.
+§ 44. (1) Für Klagen und einstweilige Verfügungen nach diesem Bundesgesetz ist ausschließlich das Handelsgericht Wien zuständig. Ohne Rücksicht auf den Streitwert hat der Senat (§ 7 Abs. 2 erster Satz JN) zu entscheiden. Das gilt auch für einstweilige Verfügungen. Für die Senatszusammensetzung in erster und zweiter Instanz ist § 50d Abs. 1, in dritter Instanz ist § 50d Abs. 2 anzuwenden.
 (2) Die Gerichtsbarkeit in Strafsachen nach diesem Bundesgesetz steht dem Landesgericht für Strafsachen Wien zu.
 
 ## § 45
@@ -470,6 +436,96 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 (5) Bei der Beurteilung des Schutzbereiches des Gebrauchsmusters, das Gegenstand des Feststellungsverfahrens ist, hat das Patentamt den Inhalt des Anmeldeaktes und den von den Parteien nachgewiesenen Stand der Technik zu berücksichtigen.
 (6) Die Verfahrenskosten sind vom Antragsteller zu tragen, wenn der Antragsgegner durch sein Verhalten zur Antragstellung nicht Anlaß gegeben und den Anspruch innerhalb der ihm für die Gegenschrift gesetzten Frist anerkannt hat.
 (7) Im übrigen gelten für das Feststellungsverfahren die Bestimmungen über das Verfahren vor der Nichtigkeitsabteilung (§ 36).
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40152658","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**VII. DAS OBERLANDESGERICHT WIEN UND DER OBERSTE GERICHTSHOF ALS RECHTSMITTELINSTANZEN**
+**A. Rechtsmittel gegen die Beschlüsse der Technischen Abteilung und der Rechtsabteilung des Patentamtes**
+**Rekurs**
+§ 46. (1) Die Beschlüsse der Technischen Abteilung und der Rechtsabteilung können durch Rekurs an das Oberlandesgericht Wien angefochten werden.
+(2) Gegen die einen Beschluss der Technischen Abteilung oder Rechtsabteilung vorbereitenden Verfügungen des Referenten ist kein Rechtsmittel zulässig.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40152659","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+§ 47. Für das Rekursverfahren gelten die Bestimmungen des Außerstreitgesetzes (AußStrG), BGBl. I Nr. 111/2003, sinngemäß mit Ausnahme der §§ 44, 49 AußStrG und folgenden Besonderheiten:
+- 1. Verweise im AußStrG auf das Gericht erster Instanz gelten als Verweise auf die Technische Abteilung oder Rechtsabteilung.
+- 2. Die Rekursfrist und die Frist für die Rekursbeantwortung betragen zwei Monate; sie sind nicht verlängerbar.
+- 3. Neue Tatsachen oder Beweismittel dürfen nur zur Stützung oder zur Widerlegung der in der ersten Instanz rechtzeitig vorgebrachten Tatsachen und Beweise vorgebracht werden.
+- 4. Weist ein rechtzeitig überreichter Rekurs Mängel auf, so hat das zuständige Mitglied dem Rekurswerber eine Frist zur Verbesserung zu setzen. Verspätet überreichte Rekurse oder Rekurse, die innerhalb der festgesetzten Frist nicht verbessert werden, sind von der Abteilung in der Zusammensetzung zurückzuweisen, in der der angefochtene Beschluss erlassen wurde. Rekurse gegen Beschlüsse des ermächtigten Bediensteten sind durch das zuständige Mitglied zurückzuweisen.
+- 5. Beschlüsse gemäß § 50 AußStrG sind von der Abteilung in der Zusammensetzung zu erlassen, in der der angefochtene Beschluss erlassen wurde. Ist der Beschluss durch den ermächtigten Bediensteten erlassen worden, hat das zuständige Mitglied zu beschließen.
+- 6. § 51 Abs. 1 AußStrG ist mit der Maßgabe anzuwenden, dass die die Sache betreffenden Akten gegebenenfalls mit einem aufklärenden Bericht vorzulegen sind.
+- 7. Die Parteien haben die Kosten des Verfahrens selbst zu tragen.
+- 8. Rekursentscheidungen des Rekursgerichts sind durch das Rekursgericht zuzustellen.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40152660","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**Revisionsrekurs**
+§ 48. (1) Gegen einen im Rahmen des Rekursverfahrens ergangenen Beschluss des Rekursgerichts ist der Revisionsrekurs nach Maßgabe des § 62 AußStrG zulässig.
+(2) Für das Revisionsrekursverfahren gelten die Bestimmungen des AußStrG sinngemäß mit folgenden Besonderheiten:
+- 1. Die Revisionsrekursfrist und die Frist für die Revisionsrekursbeantwortung betragen zwei Monate; sie sind nicht verlängerbar.
+- 2. Der Revisionsrekurs sowie gegebenenfalls die Zulassungsvorstellung sind beim Rekursgericht einzubringen; die Zurückweisung nach § 67 AußStrG erfolgt durch das Rekursgericht. Außer im Fall des § 68 Abs. 4 Z 2 AußStrG ist auch die Revisionsrekursbeantwortung beim Rekursgericht einzubringen.
+- 3. Die Parteien haben die Kosten des Verfahrens selbst zu tragen.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40152661","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**B. Rechtsmittel gegen die Beschlüsse und Entscheidungen der Nichtigkeitsabteilung des Patentamtes**
+**Berufung**
+§ 49. (1) Die Endentscheidungen der Nichtigkeitsabteilung des Patentamtes können durch Berufung an das Oberlandesgericht Wien angefochten werden.
+(2) Für das Berufungsverfahren gelten die Bestimmungen der Zivilprozessordnung (ZPO), RBGl. Nr. 113/1895, sinngemäß mit Ausnahme des § 461 Abs. 2 ZPO und folgenden Besonderheiten:
+- 1. Verweise in der ZPO auf das Gericht erster Instanz gelten als Verweise auf die Nichtigkeitsabteilung.
+- 2. Die Berufungsfrist und die Frist für die Berufungsbeantwortung betragen zwei Monate; sie sind nicht verlängerbar.
+- 3. Weist eine rechtzeitig überreichte Berufung Mängel auf, so hat der rechtskundige Referent der Nichtigkeitsabteilung dem Berufungswerber eine Frist zur Verbesserung zu setzen. Werden die Mängel innerhalb der Frist behoben, so gilt die Berufung als ordnungsgemäß eingebracht.
+- 4. Berufungsentscheidungen des Berufungsgerichts sind durch das Berufungsgericht zuzustellen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40152662","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**Rekurs**
+§ 50. (1) Gegen eine vorbereitende Verfügung des Referenten ist kein Rechtsmittel zulässig. Gegen die im Lauf des Vorverfahrens oder der Verhandlung gefassten Beschlüsse der Nichtigkeitsabteilung findet vorbehaltlich Abs. 2 ein abgesondertes Rechtsmittel nicht statt, sie können nur mit der Berufung angefochten werden, sofern sie auf die Endentscheidung einen Einfluss geübt haben.
+(2) Gegen Unterbrechungsbeschlüsse, Beschlüsse, mit denen eine Berufung zurückgewiesen wird, Beschlüsse gemäß § 34 Abs. 2 in Verbindung mit § 130 Abs. 2 PatG sowie Beschlüsse über Ansprüche nach dem Gebührenanspruchsgesetz ist der Rekurs an das Oberlandesgericht Wien zulässig. Beschlüsse des Berufungsgerichts können nach Maßgabe des § 519 ZPO beim Obersten Gerichtshof angefochten werden.
+(3) Für das Rekursverfahren gelten die Bestimmungen der ZPO sinngemäß mit folgenden Besonderheiten:
+- 1. Verweise in der ZPO auf das Gericht erster Instanz gelten als Verweise auf die Nichtigkeitsabteilung.
+- 2. Rekurse nach Abs. 2 erster Satz sind bei der Nichtigkeitsabteilung, Rekurse nach Abs. 2 zweiter Satz beim Berufungsgericht einzubringen.
+- 3. Weist ein rechtzeitig überreichter Rekurs nach Abs. 2 erster Satz Mängel auf, so hat der rechtskundige Referent der Nichtigkeitsabteilung oder der Vorsitzende, wenn ihm die Beschlussfassung alleine zustand, dem Rekurswerber eine Frist zur Verbesserung zu setzen. Werden die Mängel innerhalb der Frist behoben, so gilt der Rekurs als rechtzeitig eingebracht.
+- 4. Rekursentscheidungen des Rekursgerichts sind durch das Rekursgericht zuzustellen.
+
+## § 50a
+<!-- {"label":"§ 50a","id":"NOR40152663","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**Revision und Revisionsrekurs**
+§ 50a. (1) Gegen Urteile des Berufungsgerichts ist die Revision nach Maßgabe des § 502 ZPO, gegen einen Beschluss des Rekursgerichts der Revisionsrekurs nach Maßgabe des § 528 ZPO zulässig.
+(2) Für das Revisionsverfahren gelten die Bestimmungen der ZPO sinngemäß mit folgenden Besonderheiten:
+- 1. Die Revisionsfrist und die Frist für die Revisionsbeantwortung betragen zwei Monate; sie sind nicht verlängerbar.
+- 2. Die Revision ist beim Berufungsgericht einzubringen. Die Verweise auf das Prozessgericht erster Instanz gelten als Verweise auf das Berufungsgericht, mit Ausnahme jener, die sich auf die Zurückverweisung an die erste Instanz beziehen. Außer im Fall des § 507a Abs. 3 Z 2 ZPO ist auch die Revisionsbeantwortung beim Berufungsgericht einzubringen.
+(3) Für das Revisionsrekursverfahren gelten die Bestimmungen der ZPO sinngemäß mit der Maßgabe, dass der Revisionsrekurs beim Rekursgericht einzubringen ist.
+
+## § 50b
+<!-- {"label":"§ 50b","id":"NOR40152664","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**C. Gemeinsame Bestimmungen**
+**Verfahrenshilfe**
+§ 50b. Verfahrenshilfe für ein Rechtsmittelverfahren nach diesem Hauptstück ist beim Patentamt zu beantragen. Über den Antrag auf Bewilligung der Verfahrenshilfe hat die Nichtigkeitsabteilung durch einen der Vorsitzenden durch Beschluss zu entscheiden. § 7 Abs. 2 AußStrG, die §§ 63, 64, 66 bis 73 ZPO und § 45 RAO, RGBl. Nr. 96/1868, sind mit der Maßgabe anzuwenden, dass Verweise auf das Gericht als Verweise auf die Nichtigkeitsabteilung gelten. Anstelle der Beigebung eines Rechtsanwaltes kann auch die Beigebung eines Patentanwaltes für das Rechtsmittelverfahren vor dem Oberlandesgericht Wien gewährt werden. Gegen den Beschluss kann Rekurs binnen zwei Wochen erhoben werden.
+
+## § 50c
+<!-- {"label":"§ 50c","id":"NOR40152665","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**Zustellung, Vertretung, Eintritt in das Verfahren, Akteneinsicht**
+§ 50c. (1) Die Zustellung von Schriftstücken durch das Patentamt in einem Rechtsmittelverfahren nach diesem Hauptstück erfolgt nach § 34 Abs. 2 in Verbindung mit §§ 85 und 86 des Patentgesetzes 1970.
+(2) Im Verfahren vor dem Oberlandesgericht Wien sind auch Patentanwälte und Notare vertretungsbefugt. Die Berufung auf die Bevollmächtigung ersetzt deren urkundlichen Nachweis.
+(3) In mehrseitigen Verfahren kann der Erwerber eines streitverfangenen Rechts auch ohne Zustimmung des Gegners in das Verfahren eintreten.
+(4) Auf die Akteneinsicht in Rechtsmittelverfahren nach diesem Hauptstück ist § 38 sinngemäß anzuwenden.
+
+## § 50d
+<!-- {"label":"§ 50d","id":"NOR40152666","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+**Zusammensetzung der Senate**
+§ 50d. § 8 Abs. 2 JN ist mit der Maßgabe anzuwenden, dass die Stelle des Laienrichters entweder durch fachmännische Laienrichter aus dem Handelsstand oder durch andere Personen mit besonderer Fachkunde, wie insbesondere Mitglieder des Patentamtes, die vom Bundesminister für Justiz auf Vorschlag des Bundesministers für Verkehr, Innovation und Technologie jeweils für eine Funktionsperiode von fünf Jahren bestellt werden, ausgeübt werden kann. Werden Mitglieder des Patentamtes oder sonstige Bundesbedienstete als Laienrichter bestellt, erbringen sie die Tätigkeit als fachmännische Laienrichter als dienstliche Aufgabe und sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Die §§ 19 bis 25 JN sind sinngemäß anzuwenden.
+(2) Der Oberste Gerichtshof hat bei Rechtsmitteln gegen eine Entscheidung, der eine Entscheidung der Technischen Abteilung oder der Nichtigkeitsabteilung zugrunde liegt, in einem Senat zu entscheiden, der neben drei Richtern zwei Laienrichter nach Abs. 1 umfasst.
+(3) Soweit nichts anderes bestimmt ist, sind die für fachmännische Laienrichter aus dem Handelsstand geltenden Bestimmungen sinngemäß anzuwenden. Der Vorsitzende hat ein Senatsmitglied zum Referenten zu bestellen.
 
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR40092063","since":"2007-12-13","amended_by":"BGBl. I Nr. 81/2007"} -->
@@ -485,6 +541,11 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 (7) Für Anträge, die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 eingereicht werden, sind § 17 Abs. 2, § 46 Abs. 3 und § 48 Abs. 1, 2 und 3 erster Satz in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Für Anträge, die vor dem In-Kraft-Treten des genannten Bundesgesetzes eingereicht werden, ist § 132 Abs. 1 und 3 des Patentgesetzes 1970 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter sinngemäß anzuwenden.
 (8) Für Jahresgebühren, deren Fälligkeitstag vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 149/2004 liegt, ist § 47 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. Dies gilt auch für Jahresgebühren, deren Fälligkeitstag nach dem In-Kraft-Treten des genannten Bundesgesetzes liegt, die aber vor dem In-Kraft-Treten des genannten Bundesgesetzes bereits ordnungsgemäß gezahlt werden.
 (9) Für Gebrauchsmuster und Gebrauchsmusteranmeldungen, deren Anmeldetag vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I. Nr. 81/2007 liegt, ist § 3 Abs. 2 Z 4 in der vor dem In-Kraft-Treten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden. § 3 Abs. 3 zweiter Satz ist auf alle bei In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 81/2007 anhängigen Gebrauchsmusteranmeldungen anzuwenden, soweit eine Entscheidung über die Registrierung des Gebrauchsmusters noch nicht ergangen ist.
+
+## § 51b
+<!-- {"label":"§ 51b","id":"NOR40152667","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+
+§ 51b. § 176b des Patentgesetzes 1970 ist anzuwenden.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40059645","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
@@ -520,11 +581,11 @@ Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmu
 (6) § 33 Abs. 1 Z 2 und 3, § 36 Abs. 2, § 39 Abs. 1, 4 und 6, § 44 Abs. 1, die Überschrift des VII. Hauptstücks, §§ 46 bis 50d samt Überschriften, §§ 51b und 54 Z 4 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 33 Abs. 1 Z 4, §§ 35, 37 und 37a samt Überschriften in der bisher geltenden Fassung außer Kraft.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40059648","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 54","id":"NOR40152657","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 § 54. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich § 29 Abs. 4, §§ 41 bis 44 in Verbindung mit den §§ 147 bis 156 und §§ 160 und 161 des Patentgesetzes 1970 der Bundesminister für Justiz,
 - 2. hinsichtlich § 33 Abs. 2 in Verbindung mit § 51 des Patentgesetzes 1970 die Bundesregierung,
 - 3. hinsichtlich § 33 Abs. 2 in Verbindung mit § 57 Abs. 2 des Patentgesetzes 1970 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten,
-- 4. hinsichtlich § 33 Abs. 2 in Verbindung mit § 126 des Patentgesetzes 1970 sowie hinsichtlich § 37 Abs. 4 und § 37a Abs. 4 jeweils in Verbindung mit § 74 Abs. 2 und 3 des Patentgesetzes 1970, soweit er die Bestellung der Richter betrifft, der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Justiz,
+- 4. hinsichtlich § 33 Abs. 2 in Verbindung mit § 126 des Patentgesetzes 1970 sowie hinsichtlich der §§ 49 bis 50d der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Justiz,
 - 5. hinsichtlich aller übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Verkehr, Innovation und Technologie.
