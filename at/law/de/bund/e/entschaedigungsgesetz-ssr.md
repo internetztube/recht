@@ -268,18 +268,18 @@ gewerblichen Betrieb zum land- und forstwirtschaftlichen Vermögen gehörten, du
 (2) Die Bemessungsgrundlage für die im § 29 Z 5 lit. b genannten Sammlungen und die im § 29 Z 7 genannten beweglichen körperlichen Sachen beträgt 5 vom Hundert des gemeinen Wertes nach den Preisverhältnissen in Österreich zum 8. Mai 1945 und ist gemäß § 11 Abs. 3 in RE umzurechnen. Die Bemessungsgrundlage ist mit je 1 500 RE begrenzt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12008405","since":"1975-09-09"} -->
+<!-- {"label":"§ 35","id":"NOR40153579","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
 **ABSCHNITT III**
 **Verfahren**
-§ 35. Über Ansprüche auf Entschädigung nach diesem Bundesgesetz entscheidet die nach dem Besatzungsschädengesetz, BGBl. Nr. 126/1958, errichtete Bundesentschädigungskommission. Die Bestimmungen der §§ 20 bis 26 des Besatzungsschädengesetzes sind mit der Maßgabe, daß die Anrufung des Verwaltungsgerichtshofes zulässig ist, anzuwenden.
+§ 35. Über Ansprüche auf Entschädigung nach diesem Bundesgesetz entscheidet die Bundesentschädigungskommission nach dem Besatzungsschädengesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 194/2013.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12009351","since":"1980-01-01","amended_by":"BGBl. Nr. 557/1979"} -->
+<!-- {"label":"§ 36","id":"NOR40153580","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
 § 36. (1) Ansprüche auf Entschädigung sind bei sonstigem Ausschluß nachweislich bis zum 31. Dezember 1980 bei der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland anzumelden. Der Postlauf wird in die Frist nicht eingerechnet.
-(2) Die Frist ist auch gewahrt, wenn die Anmeldung bei einer anderen Finanzlandesdirektion oder beim Bundesministerium für Finanzen fristgerecht eingebracht wird.
-(3) Anmeldungen, die nicht fristgerecht eingebracht wurden, sind von der im Abs. 1 genannten Finanzlandesdirektion der Bundesentschädigungskommission zur Entscheidung vorzulegen.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 194/2013)
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 194/2013)
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12008406","since":"1975-09-09"} -->
@@ -311,26 +311,26 @@ gewerblichen Betrieb zum land- und forstwirtschaftlichen Vermögen gehörten, du
 (2) Ansprüche, die nicht innerhalb der im Abs. 1 Z 1 und 2 genannten Fristen von drei Monaten bei der Bundesentschädigungskommission geltend gemacht werden, sind erloschen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12008410","since":"1975-09-09"} -->
+<!-- {"label":"§ 41","id":"NOR40153581","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
-§ 41. Die Bundesentschädigungskommission kann zur Ergänzung des Sachverhalts der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland auftragen, Ermittlungen durchzuführen und zu den angemeldeten Ansprüchen Stellung zu nehmen.
+§ 41. Die Bundesentschädigungskommission kann zur Ergänzung des Sachverhalts dem zuständigen Finanzamt auftragen, Ermittlungen durchzuführen und zu den angemeldeten Ansprüchen Stellung zu nehmen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40115797","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 42","id":"NOR40153582","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
-§ 42. (1) Der einem Entschädigungswerber von dem zuständigen Finanzamt angebotene oder von der Bundesentschädigungskommission zuerkannte Entschädigungsbetrag ist auf volle 10 Schilling aufzurunden.
+§ 42. (1) Der einem Entschädigungswerber von dem zuständigen Finanzamt angebotene oder von der Bundesentschädigungskommission zuerkannte Entschädigungsbetrag ist auf volle 0,72 Euro aufzurunden.
 (2) Die Leistungsfrist für Zahlungen beträgt vier Wochen. Sie beginnt mit dem Tag der Zustellung des Vergleichs (§ 39) oder der Entscheidung der Bundesentschädigungskommission (§ 35) an das zuständige Finanzamt.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR12016399","since":"1997-11-07","amended_by":"BGBl. I Nr. 125/1997"} -->
+<!-- {"label":"§ 42a","id":"NOR40153583","since":"2014-01-01","amended_by":"BGBl. I Nr. 194/2013"} -->
 
-§ 42a. (1) Für die mit rechtswirksamem Vergleich oder rechtskräftiger Entscheidung der Bundesentschädigungskommission erledigten Anmeldungen ist von der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland von Amts wegen der zuerkannte Entschädigungsbetrag um 34% zu erhöhen. Bei Anmeldungen, die noch unerledigt bei der Bundesentschädigungskommission anhängig sind, hat diese im Falle der Zuerkennung einer Entschädigung von Amts wegen den Erhöhungsbetrag zu ermitteln und dem Berechtigten bzw. seinen Rechtsnachfolgern von Todes wegen anzubieten. § 38 gelangt nicht zur Anwendung.
-(2) Die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland hat dem Berechtigten bzw. seinen Rechtsnachfolgern von Todes wegen einen Entschädigungsbetrag gemäß Abs. 1 anzubieten, wobei Beträge bis 100 S nicht anzubieten sind. Wird der angebotene Betrag innerhalb einer Frist von drei Monaten nach Zustellung des Anbotes schriftlich angenommen, so ist dadurch der Anspruch auf Erhöhung durch Vergleich bereinigt. Wird von der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland ein Erhöhungsbetrag angeboten und kommt innerhalb von drei Monaten nach Zustellung des Anbotes keine Einigung durch Vergleich zustande, so ist die Finanzlandesdirektion nicht mehr an ihr Anbot gebunden.
+§ 42a. (1) Für die mit rechtswirksamem Vergleich oder rechtskräftiger Entscheidung der Bundesentschädigungskommission erledigten Anmeldungen ist vom zuständigen Finanzamt von Amts wegen der zuerkannte Entschädigungsbetrag um 34% zu erhöhen. Bei Anmeldungen, die noch unerledigt bei der Bundesentschädigungskommission anhängig sind, hat diese im Falle der Zuerkennung einer Entschädigung von Amts wegen den Erhöhungsbetrag zu ermitteln und dem Berechtigten bzw. seinen Rechtsnachfolgern von Todes wegen anzubieten. § 38 gelangt nicht zur Anwendung.
+(2) Das zuständige Finanzamt hat dem Berechtigten bzw. seinen Rechtsnachfolgern von Todes wegen einen Entschädigungsbetrag gemäß Abs. 1 anzubieten, wobei Beträge bis 7,2 Euro nicht anzubieten sind. Wird der angebotene Betrag innerhalb einer Frist von drei Monaten nach Zustellung des Anbotes schriftlich angenommen, so ist dadurch der Anspruch auf Erhöhung durch Vergleich bereinigt. Wird vom zuständigen Finanzamt ein Erhöhungsbetrag angeboten und kommt innerhalb von drei Monaten nach Zustellung des Anbotes keine Einigung durch Vergleich zustande, so ist das zuständige Finanzamt nicht mehr an sein Anbot gebunden.
 (3) Der Berechtigte bzw. seine Rechtsnachfolger von Todes wegen können innerhalb einer weiteren Frist von drei Monaten nach Ablauf der Annahmefrist ihren Anspruch auf Erhöhung der Entschädigung bei der Bundesentschädigungskommission geltend machen. Die Bundesentschädigungskommission kann nur wegen unrichtiger Berechnung des angebotenen Erhöhungsbetrages oder unrichtiger Annahme von Erbquoten angerufen werden.
 (4) Ansprüche, die nicht durch Vergleich bereinigt oder innerhalb der in Abs. 3 genannten Frist von drei Monaten bei der Bundesentschädigungskommission geltend gemacht werden, sind erloschen.
-(5) Die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland hat die Zahlung binnen vier Wochen ab Einlangen der fristgerechten Annahmeerklärung oder der Entscheidung der Bundesentschädigungskommission bei der Finanzlandesdirektion zu leisten.
-(6) Hat die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland bis zum 31. Dezember 2004 einem Berechtigten bzw. seinen Rechtsnachfolgern von Todes wegen kein Anbot über die gemäß Abs. 1 erhöhte Entschädigung zugestellt, so kann der Erhöhungsanspruch bei der Bundesentschädigungskommission geltend gemacht werden.
-(7) Entschädigungsmittel, die nicht zur Verteilung gelangen, verfallen nach Abschluß aller Verfahren zugunsten des Bundes. Erhöhungsbeträge bis 100 S je Berechtigtem oder Rechtsnachfolger von Todes wegen gelangen nicht zur Auszahlung.
+(5) Das zuständige Finanzamt hat die Zahlung binnen vier Wochen ab Einlangen der fristgerechten Annahmeerklärung oder der Entscheidung der Bundesentschädigungskommission beim zuständigen Finanzamt zu leisten.
+(6) Hat das zuständige Finanzamt bis zum 31. Dezember 2004 einem Berechtigten bzw. seinen Rechtsnachfolgern von Todes wegen kein Anbot über die gemäß Abs. 1 erhöhte Entschädigung zugestellt, so kann der Erhöhungsanspruch bei der Bundesentschädigungskommission geltend gemacht werden.
+(7) Entschädigungsmittel, die nicht zur Verteilung gelangen, verfallen nach Abschluss aller Verfahren zu zugunsten des Bundes. Erhöhungsbeträge bis 7,2 Euro je Berechtigtem oder Rechtsnachfolger von Todes wegen gelangen nicht zur Auszahlung.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12008412","since":"1975-09-09"} -->
