@@ -733,25 +733,6 @@ Der Fremde hat die Karte unverzüglich dem Bundesamt vorzulegen, wenn die Karte 
 (2) Bei Drittstaatsangehörigen, die über einen österreichischen Aufenthaltstitel verfügen und gegen die eine Rückführungsentscheidung gemäß Abs. 1 Z 1 erlassen wurde, hat das Bundesamt ein Verfahren zur Entziehung des Aufenthaltstitels einzuleiten. Entzieht die Niederlassungs- und Aufenthaltsbehörde den Aufenthaltstitel nicht, wird die Rückführungsentscheidung nicht vollstreckt. § 50 gilt.
 (3) Nationale Entscheidungen gemäß den §§ 52 und 66 gehen Abs. 1 und 2 vor.
 
-## § 48
-<!-- {"label":"§ 48","id":"NOR40067852","since":"2006-01-01"} -->
-
-**Durchbeförderung**
-§ 48. (1) Fremde sind von den Organen des öffentlichen Sicherheitsdienstes im Auftrag der Behörde aus dem Ausland durch das Bundesgebiet in das Ausland zu befördern (Durchbeförderung), wenn dies in einer Durchbeförderungserklärung gemäß einer zwischenstaatlichen Vereinbarung über die Durchbeförderung von Fremden, die nicht Staatsangehörige der vertragsschließenden Staaten sind (§ 49), auf Grundlage sonstiger zwischenstaatlicher Abkommen oder auf Ersuchen einer Vertragspartei des EWR-Abkommens angeordnet ist.
-(2) Die Durchbeförderung mit dem Ziel der Einreise in einen Staat, in dem der Fremde gemäß § 50 Abs. 1 oder 2 bedroht ist, ist unzulässig.
-
-## § 49
-<!-- {"label":"§ 49","id":"NOR40067853","since":"2006-01-01"} -->
-
-**Durchbeförderungsabkommen**
-§ 49. (1) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, zwischenstaatliche Vereinbarungen über die Durchbeförderung von Fremden, die nicht Angehörige der vertragsschließenden Staaten sind, abschließen.
-(2) In Vereinbarungen gemäß Abs. 1 ist vorzusehen, dass
-- 1. eine Durchbeförderung nur auf Ersuchen eines vertragsschließenden Staates und dann erfolgen darf, wenn die Weiterreise und die Übernahme durch den Zielstaat gesichert sind;
-- 2. die Durchbeförderung abzulehnen ist, wenn der Fremde in einem weiteren Durchgangsstaat oder im Zielstaat
-  - a) Gefahr läuft, unmenschlicher Behandlung oder Strafe oder der Todesstrafe unterworfen zu werden, oder
-  - b) in seinem Leben oder seiner Freiheit aus Gründen seiner Rasse, seiner Religion, seiner Nationalität, seiner Zugehörigkeit zu einer bestimmten sozialen Gruppe oder seiner politischen Ansichten bedroht wäre;
-- 3. die Durchbeförderung abgelehnt werden kann, wenn der Fremde wegen einer strafbaren Handlung verfolgt werden müsste.
-
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40141253","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
 
@@ -907,22 +888,6 @@ Handelt es sich um einen Folgeantrag gemäß § 2 Abs. 1 Z 23 AsylG 2005 so gilt
 (3) Wenn die Durchführung der Anordnung zur Außerlandesbringung aus Gründen, die in der Person des Drittstaatsangehörigen liegen, eine Verletzung von Art. 3 EMRK darstellen würde und diese nicht von Dauer sind, ist die Durchführung für die notwendige Zeit aufzuschieben.
 (4) Die Anordnung zur Außerlandesbringung tritt außer Kraft, wenn das Asylverfahren gemäß § 28 AsylG 2005 zugelassen wird.
 
-## § 65
-<!-- {"label":"§ 65","id":"NOR40071684","since":"2006-01-01","amended_by":"BGBl. I Nr. 157/2005"} -->
-
-**4. Abschnitt**
-**Aufenthaltsbeendende Maßnahmen gegen unionsrechtlich aufenthaltsberechtigte EWR-Bürger, Schweizer Bürger und begünstigte Drittstaatsangehörige sowie Familienangehörige von nicht unionsrechtlich aufenthaltsberechtigten EWR-Bürgern, Schweizer Bürgern und Österreichern**
-**EWR-Bürger und Schweizer Bürger**
-§ 65. EWR-Bürger und Schweizer Bürger genießen Visumfreiheit und haben das Recht auf Aufenthalt für einen Zeitraum von drei Monaten. Darüber hinaus besteht ein Aufenthaltsrecht nach Maßgabe des 4. Hauptstückes des 2. Teiles des Niederlassungs- und Aufenthaltsgesetzes.
-
-## § 65a
-<!-- {"label":"§ 65a","id":"NOR40128890","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
-
-**Begünstigte Drittstaatsangehörige**
-§ 65a. (1) Begünstigte Drittstaatsangehörige (§ 2 Abs. 4 Z 11) haben das Recht auf Aufenthalt für einen Zeitraum von drei Monaten, unterliegen aber der Visumpflicht, sofern Anhang I zur Visumpflichtverordnung (§ 2 Abs. 4 Z 20) auf sie Anwendung findet. Sie haben Anspruch auf Erteilung eines Visums.
-(2) Amtshandlungen im Zusammenhang mit der Erteilung von Visa an begünstigte Drittstaatsangehörige sind prioritär zu führen und von Verwaltungsabgaben befreit.
-(3) Über den dreimonatigen Zeitraum nach Abs. 1 hinaus besteht ein Aufenthaltsrecht nach Maßgabe des 4. Hauptstückes des 2. Teiles des Niederlassungs- und Aufenthaltsgesetzes. Inhaber von Aufenthaltskarten und Daueraufenthaltskarten (§§ 54 und 54a NAG) oder von Aufenthaltskarten und Daueraufenthaltskarten anderer Mitgliedstaaten sind zur visumfreien Einreise berechtigt.
-
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40141265","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
 
@@ -986,28 +951,6 @@ Handelt es sich um einen Folgeantrag gemäß § 2 Abs. 1 Z 23 AsylG 2005 so gilt
 (4) Zur Erfüllung der Meldeverpflichtung gemäß Abs. 2 Z 2 hat sich der EWR-Bürger, Schweizer Bürger oder begünstigte Drittstaatsangehörige in periodischen, 48 Stunden nicht unterschreitenden Abständen bei einer zu bestimmenden Dienststelle einer Landespolizeidirektion zu melden. Die dafür notwendigen Angaben, wie insbesondere die zuständige Dienststelle einer Landespolizeidirektion sowie Zeitraum und Zeitpunkt der Meldung, sind dem EWR-Bürger, Schweizer Bürger oder begünstigten Drittstaatsangehörigen vom Bundesamt mit Verfahrensanordnung (§ 63 Abs. 2 AVG) mitzuteilen. Eine Verletzung der Meldeverpflichtung liegt nicht vor, wenn deren Erfüllung für den EWR-Bürger, Schweizer Bürger oder begünstigten Drittstaatsangehörigen nachweislich nicht möglich oder nicht zumutbar war.
 (5) Die näheren Bestimmungen, welche die Hinterlegung einer finanziellen Sicherheit gemäß Abs. 2 Z 3 regeln, kann der Bundesminister für Inneres durch Verordnung festlegen.
 (6) Die vom Bundesamt festgesetzten Auflagen sind vom EWR-Bürger, Schweizer Bürger oder begünstigten Drittstaatsangehörigen bis zum Zeitpunkt seiner Ausreise aus dem Bundesgebiet zu erfüllen. Die Erfüllungspflicht der Auflagen ruht, soweit der EWR-Bürger, Schweizer Bürger oder begünstigte Drittstaatsangehörige in Schub- Straf- oder Untersuchungshaft angehalten oder gegen ihn ein gelinderes Mittel angeordnet wird.
-
-## § 72
-<!-- {"label":"§ 72","id":"NOR40067876","since":"2006-01-01"} -->
-
-**6. Abschnitt**
-**Besondere Bewilligungen**
-**Wiedereinreise während der Gültigkeitsdauer eines Einreiseverbotes oder Aufenthaltsverbots**
-§ 72. (1) Während der Gültigkeitsdauer des Einreiseverbotes oder Aufenthaltsverbotes darf der Fremde ohne Bewilligung nicht wieder einreisen.
-(2) Die Bewilligung zur Wiedereinreise kann dem Fremden auf Antrag erteilt werden, wenn dies aus wichtigen öffentlichen oder privaten Gründen notwendig ist, die für das Einreiseverbot oder Aufenthaltsverbot maßgeblichen Gründe dem nicht entgegenstehen und auch sonst kein Visumsversagungsgrund vorliegt. Mit der Bewilligung ist auch die sachlich gebotene Gültigkeitsdauer festzulegen.
-(3) Die Bewilligung kann im Interesse der Aufrechterhaltung der öffentlichen Ordnung oder Sicherheit mit Auflagen belegt werden; hiebei ist auf den Zweck des Aufenthalts Bedacht zu nehmen. Auflagen sind insbesondere die Vorschreibung bestimmter Grenzübergangsstellen und Reiserouten, die Beschränkung des Aufenthalts auf den Sprengel einer Bezirksverwaltungsbehörde sowie die Verpflichtung, sich in periodischen Abständen bei einem Polizeikommando zu melden. Die Erteilung von Auflagen ist im Reisedokument ersichtlich zu machen.
-(4) Die Bewilligung wird ungeachtet des Bestehens eines rechtskräftigen Einreiseverbotes oder Aufenthaltsverbotes in Form eines Visums erteilt.
-(5) Die Bewilligung ist zu widerrufen, wenn nachträglich Tatsachen bekannt werden, die ihre Versagung gerechtfertigt hätten, wenn die Gründe für ihre Erteilung weggefallen sind oder wenn der Fremde während seines Aufenthalts im Bundesgebiet ein Verhalten setzt, das
-- 1. im Zusammenhang mit den Gründen, die für das Einreiseverbot oder Aufenthaltsverbot maßgeblich waren, dessen unverzügliche Durchsetzung erforderlich macht oder
-- 2. die Erlassung einer Rückkehrentscheidung oder neuerlich die Erlassung eines Aufenthaltsverbotes rechtfertigen würde.
-(6) Die Bewilligung wird durch Ungültigerklärung im Reisedokument widerrufen.
-
-## § 73
-<!-- {"label":"§ 73","id":"NOR40067877","since":"2006-01-01"} -->
-
-**Besondere Bewilligung nach Zurückweisung, Zurückschiebung und Ausweisung**
-§ 73. (1) Fremde, die berechtigt sind, ohne Visum in das Bundesgebiet einzureisen und sich in diesem aufzuhalten, bedürfen mit Ausnahme der Fälle der §§ 65 und 65a für den Zeitraum von achtzehn Monaten nach einer Zurückweisung gemäß § 41 Abs. 2 Z 4 und 6, nach einer Zurückschiebung oder nach Ausreise auf Grund einer Ausweisung zur Einreise in das Bundesgebiet und zum Aufenthalt in diesem einer besonderen Bewilligung.
-(2) Die besondere Bewilligung kann dem Fremden auf Antrag erteilt werden, wenn die Gründe, die zur Zurückweisung, Zurückschiebung oder Ausweisung geführt haben, nicht mehr vorliegen und auch kein Visumsversagungsgrund gegeben ist. Die Bewilligung zu einem drei Monate nicht übersteigenden Aufenthalt wird in Form eines Visums erteilt. § 72 Abs. 3, 5 und 6 gelten.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40141272","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
@@ -1294,31 +1237,10 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40141284","since":"2014-01-01"} -->
 
-**Datenverwendung im Rahmen des Zentralen Fremdenregisters**
-§ 102. (1) Die Behörden nach diesem Bundesgesetz und dem Niederlassungs- und Aufenthaltsgesetz sowie das Bundesasylamt und der Asylgerichtshof dürfen
-- 1. Namen,
-- 2. Geschlecht,
-- 3. frühere Namen,
-- 4. Geburtsdatum und -ort,
-- 5. Wohnanschriften,
-- 6. Staatsangehörigkeit,
-- 7. Namen der Eltern,
-- 8. Aliasdaten,
-- 9. Ausstellungsbehörden, Ausstellungsdaten und Nummern mitgeführter Dokumente,
-- 10. allfällige Hinweise über die Gefährlichkeit beim Einschreiten einschließlich sensibler Daten, soweit deren Verwendung zur Wahrung lebenswichtiger Interessen anderer notwendig ist,
-- 11. Daten, die für die Einreise- und Aufenthaltsberechtigung und für die Zulässigkeit der Anhaltung in Schubhaft maßgeblich sind,
-- 12. Fahndungsdaten zur Festnahme nach diesem Bundesgesetz oder dem Asylgesetz 2005,
-- 13. Lichtbilder,
-- 14. Papillarlinienabdrücke der Finger,
-- 15. Unterschrift,
-- 16. verbale Beschreibung äußerlicher körperlicher Merkmale,
-- 17. Ergebnisse einer multifaktoriellen Untersuchung zur Altersdiagnose und
-- 18. Ergebnisse einer DNA-Analyse zum Nachweis eines Verwandtschaftsverhältnisse
-eines Fremden im Fremdenregister (§ 101) gemeinsam verarbeiten.
-(2) Abfragen aus dem Fremdenregister sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird. Für Zwecke des § 107 Abs. 2 dürfen als Anfragekriterium auch Daten zur Gültigkeit von Einreise- und Aufenthaltsberechtigungen verwendet werden. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinenabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
-(3) Personenbezogene Daten Dritter dürfen nur verarbeitet werden, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies steht einer Beauskunftung der Gesamtzahl der diesen Dritten betreffenden Datensätze samt einem Hinweis auf den jeweiligen Auftraggeber dieser Verarbeitungen nicht entgegen, soweit dies nur im Rahmen der Verarbeitung der Daten eines Fremden erfolgt, auf den sich eine Amtshandlung unmittelbar bezieht.
-(4) Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an österreichische Vertretungsbehörden, die Finanzstrafbehörden und die mit der Vollziehung des Ausländerbeschäftigungsgesetzes betrauten Behörden in Angelegenheiten der Sicherheitsverwaltung und an Sicherheitsbehörden, Personenstandsbehörden und an Staatsbürgerschaftsbehörden zulässig, wenn dies zur Erfüllung ihrer Aufgaben erforderlich ist. Im Übrigen sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
-(5) Alphanumerische Daten, Lichtbilder, Papillarlinienabdrücke und Unterschriften sind physisch getrennt zu verarbeiten. Jede Abfrage und Übermittlung personenbezogener Daten aus der Zentralen Informationssammlung ist so zu protokollieren, dass die Zulässigkeit der durchgeführten Verwendungsvorgänge überprüfbar ist. Die Protokollaufzeichnungen sind drei Jahre aufzubewahren.
+**Übermittlung personenbezogener Daten**
+§ 102. (Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. I Nr. 87/2012)
+(4) Übermittlungen der gemäß § 27 Abs. 1 BFA-VG verarbeiteten Daten sind an Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an österreichische Vertretungsbehörden, die Finanzstrafbehörden und die mit der Vollziehung des Ausländerbeschäftigungsgesetzes betrauten Behörden in Angelegenheiten der Sicherheitsverwaltung und an Sicherheitsbehörden, Personenstandsbehörden und an Staatsbürgerschaftsbehörden zulässig, wenn dies zur Erfüllung ihrer Aufgaben erforderlich ist. Im Übrigen sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR40149004","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
