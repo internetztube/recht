@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40146520","since":"2013-07-01","amended_by":"BGBl. I Nr. 21/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40153962","since":"2014-01-01","amended_by":"BGBl. I Nr. 160/2013"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Bankwesengesetz - BWG, BGBl. Nr. 532/1993 Art. I, im Sparkassengesetz - SpG, BGBl. Nr. 64/1979, im Bausparkassengesetz - BSpG, BGBl. Nr. 532/1993 Art. III, in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574, im Hypothekenbankgesetz, dRGBL 1899 S 375, im Pfandbriefgesetz, dRGBl. 1927 I S 492, im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905, im Investmentfondsgesetz 2011, BGBl. I Nr. 77/2011 Art. II, im Depotgesetz, BGBl. Nr. 424/1969, im Beteiligungsfondsgesetz, BGBl. Nr. 111/1982, im E-Geldgesetz 2010, BGBl. I Nr. 107/2010 im Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz, BGBl. I Nr. 100/2002, im Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010, und im Zahlungsdienstegesetz - ZaDiG, BGBl. I Nr. 66/2009 geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Versicherungsaufsichtsgesetz - VAG, BGBl. Nr. 569/1978, im Kraftfahrzeug-Haftpflichtversicherungsgesetz 1994, BGBl. Nr. 651/1994, im Bundesgesetz über die Entschädigung von Verkehrsopfern (Verkehrsopfer-Entschädigungsgesetz – VOEG), BGBl. I Nr. 37/2007, im Bundesgesetz über die zivilrechtliche Haftung für Schäden durch Radioaktivität (Atomhaftungsgesetz 1999, AtomHG 1999), BGBl. I Nr. 170/1998 im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, und im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010, geregelt und der FMA zugewiesen sind.
@@ -140,7 +140,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 § 12. Der Aufsichtsrat hat sich eine Geschäftsordnung zu geben, die der Genehmigung des Bundesministers für Finanzen bedarf. Der Aufsichtsrat hat die Dienstverträge mit den Vorstandsmitgliedern abzuschließen und den Abschlussprüfer zu bestellen. Der Aufsichtsrat ist weiters für die Entlastung der Mitglieder des Vorstandes im Zusammenhang mit der Genehmigung des Jahresabschlusses (§ 10 Abs. 2 Z 4) zuständig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40020498","since":"2002-04-01"} -->
+<!-- {"label":"§ 13","id":"NOR40155644","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Finanzmarktkomitee**
 § 13. (1) Zur Förderung der Zusammenarbeit und des Meinungsaustausches ist beim Bundesminister für Finanzen ein Finanzmarktkomitee als Plattform der für die Finanzmarktstabilität mitverantwortlichen Institutionen einzurichten. Dieses Komitee besteht aus je einem Vertreter der FMA, der Oesterreichischen Nationalbank sowie einem Vertreter des Bundesministers für Finanzen aus dem Bereich der Finanzmarktaufsichtslegistik des Bundesministeriums für Finanzen. Für jeden Vertreter ist von den genannten Institutionen auch ein Stellvertreter zu bestellen.
@@ -149,7 +149,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 (4) Die Mitglieder des Finanzmarktkomitees sind über alle ihnen ausschließlich aus ihrer Tätigkeit im Finanzmarktkomitee bekannt gewordenen Tatsachen, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist, gegenüber jedermann zur Verschwiegenheit verpflichtet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40020499","since":"2001-08-08"} -->
+<!-- {"label":"§ 14","id":"NOR40155645","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Personal**
 § 14. (1) Der Vorstand der FMA ist berechtigt, Arbeitnehmer in der erforderlichen Anzahl durch Dienstvertrag einzustellen. Auf das Dienstverhältnis der Arbeitnehmer sind, soweit sich aus § 15 nicht anderes ergibt, das Angestelltengesetz, BGBl. Nr. 292/1921, und die für Arbeitnehmer in der privaten Wirtschaft geltenden sonstigen Rechtsvorschriften anzuwenden. Der Vorstand ist weiters berechtigt, Dienstverhältnisse nach den arbeitsrechtlichen Bestimmungen, insbesondere durch Kündigung, zu beenden. Die Kündigung und Funktionsenthebung von Funktionsträgern der zweiten Führungsebene bedarf der Genehmigung des Aufsichtsrates. Bei Entlassung von Funktionsträgern der zweiten Führungsebene ist gleichzeitig der Vorsitzende des Aufsichtsrates zu verständigen.
@@ -174,7 +174,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 (10) Die FMA ist als Dienstgeber für ihre Arbeitnehmer kollektivvertragsfähig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40028738","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40155646","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Aufsicht über die FMA**
 § 16. (1) Der Bundesminister für Finanzen hat die Aufsicht über die FMA dahin auszuüben, dass die FMA die ihr gesetzlich obliegenden Aufgaben erfüllt, bei Besorgung ihrer Aufgaben die Gesetze und Verordnungen nicht verletzt und ihren Aufgabenbereich nicht überschreitet.
@@ -195,7 +195,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 (7) Der Vorstand hat den Mitgliedern des Aufsichtsrates und den kostenpflichtigen Institutionen im Wege von deren gesetzlicher Interessensvertretung aussagekräftige Informationen über die wesentlichen Positionen des Finanzplans und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, über die die Amtsverschwiegenheit zu wahren ist. Die kostenpflichtigen Institutionen sind berechtigt, zu den übermittelten Informationen im Wege ihrer gesetzlichen Interessensvertretung sowie durch innerhalb dieser Interessensvertretung bestehende Fachorganisationen Stellung zu nehmen. Der Vorstand ist verpflichtet, solche Stellungnahmen dem Aufsichtsrat unverzüglich zur Kenntnis zu bringen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40135035","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 18","id":"NOR40155647","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Jahresabschluss**
 § 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Handelsgesetzbuches – HGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Die von der Oesterreichischen Nationalbank mitgeteilten direkten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG und der Versicherungsaufsicht gemäß § 129l VAG sind in der Gewinn- und Verlustrechnung der FMA unter den sonstigen betrieblichen Aufwendungen gesondert auszuweisen, soweit sie im Bereich der Bankenaufsicht acht Millionen Euro und im Bereich der Versicherungsaufsicht 500 000 Euro nicht übersteigen.
@@ -206,7 +206,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 (6) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss in der Internet-Homepage der FMA zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internet-Adresse der FMA in der Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40143030","since":"2012-11-15","amended_by":"BGBl. I Nr. 97/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40153807","since":"2014-01-01","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Kosten der Aufsicht**
 § 19. (1) Die FMA hat für jeden der in § 2 Abs. 1 bis 4 genannten Aufsichtsbereiche einen eigenen Rechnungskreis zu bilden. Sie hat bei der internen Organisation für die weitestmögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Rechnungskreisen Vorsorge zu treffen. Jene Kosten, die einem bestimmten Rechnungskreis nicht direkt zugeordnet werden können, sind gemäß Abs. 2 auf die einzelnen Rechnungskreise aufzuteilen. Diese Rechnungskreise sind:
@@ -270,7 +270,7 @@ berechtigt und verpflichtet.
 (2) Insofern die FMA eine Empfehlung, eine Aufforderung oder einen Beschluss der Europäischen Aufsichtsbehörde oder der Europäischen Kommission gemäß Art. 17, 18 oder 19 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befolgt, kann sie den Bescheid abweichend von § 68 Abs. 3 AVG unter den in Art. 17, 18 oder 19 vorgesehenen Voraussetzungen auch zum Nachteil der Partei oder von Beteiligten abändern.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40130258","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
+<!-- {"label":"§ 22","id":"NOR40155648","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Verfahrensbestimmungen**
 § 22. (1) Die FMA ist zur Vollstreckung der von ihr erlassenen Bescheide, mit Ausnahme der Verwaltungsstrafbescheide, zuständig. Weiters ist die FMA zur Vollstreckung sämtlicher Entscheidungen, ausgenommen Verwaltungsstrafen, der Teilnehmer des ESFS im Rahmen jeweils des Art. 28 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befugt. Das Verwaltungsvollstreckungsgesetz 1991 – VVG, BGBl. Nr. 53, ist, soweit sich aus Abs. 2 nichts anderes ergibt, anzuwenden.
@@ -309,14 +309,14 @@ berechtigt und verpflichtet.
 nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Person oder Einrichtung gleichzeitig mit der Aufforderung zur Nachholung für den Fall, dass sie erfolglos bleibt, oder nach vorangegangener erfolgloser Aufforderung die Zahlung einer Säumnisgebühr bis 7 000 Euro an den Bund vorschreiben. Hiebei ist auf das Ausmaß der Verspätung sowie auf die Behinderung der Überwachung der Geschäftsgebarung und die Mehrkosten Bedacht zu nehmen, die durch die verspätete Vorlage verursacht werden. Der Vorgang der Vorschreibung der Säumnisgebühr kann bis zum Wegfall der Säumnis mehrmals wiederholt werden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40153808","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 22b","id":"NOR40155649","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Unerlaubter Geschäftsbetrieb und Verstöße im Zusammenhang mit der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
 § 22b. (1) Zur Verfolgung der in § 98 Abs. 1 und 5 BWG, § 99 Abs. 1 Z 9 und Abs. 2 BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 28 Abs. 1 E-Geldgesetz 2010, § 29 Abs. 10 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 108a Abs. 3 VAG und § 110 VAG genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
 (2) Nach anderen als in Abs. 1 genannten Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40153809","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 22c","id":"NOR40155650","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 § 22c. (1) Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gegen § 98 Abs. 1 und 5 BWG, § 99 Abs. 1 Z 9 und Abs. 2 BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 28 Abs. 1 E-Geldgesetz 2010, § 29 Abs. 10 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 108a Abs. 3 VAG und § 110 VAG gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben.
 - 1. Im Falle einer Amtshandlung in einem laufenden Verfahren hat die FMA die Nennung der Namen der betroffenen Beteiligten zu unterlassen, es sei denn, diese sind bereits öffentlich bekannt oder es besteht ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis dieser Namen.
@@ -328,7 +328,7 @@ nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Perso
 (2) Der von der Veröffentlichung oder Beauskunftung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung oder Beauskunftung gemäß Abs. 1 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung oder Beauskunftung festgestellt, so hat die FMA die Veröffentlichung oder Beauskunftung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung oder Beauskunftung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40153810","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 22d","id":"NOR40155651","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 § 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 BWG, § 66 Abs. 1 ZaDiG, „§ 28 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007, § 48 Abs. 1 Z 1 BörseG, § 47 PKG oder § 110 VAG, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
 (2) Liegen die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 zweiter Satz nicht mehr vor und ist zu erwarten, dass in Hinkunft jene konzessionsrechtlichen Vorschriften, deren Nichteinhaltung für die Maßnahmen nach Abs. 1 zweiter Satz bestimmend waren, von dem Unternehmen eingehalten werden, das die Tätigkeit ausüben will, so hat die FMA auf Antrag dieses Unternehmens die mit Bescheid gemäß Abs. 1 zweiter Satz getroffenen Maßnahmen ehestens zu widerrufen.
@@ -337,12 +337,6 @@ nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Perso
 <!-- {"label":"§ 22e","id":"NOR40076168","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
 
 § 22e. Die FMA handelt in Vollziehung der §§ 22b bis 22d im öffentlichen Interesse.
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR40076169","since":"2006-03-31"} -->
-
-**Anrufung des Verwaltungsgerichtshofes**
-§ 23. Die FMA kann gegen Entscheidungen des unabhängigen Verwaltungssenates, die eine Amtshandlung der FMA zum Gegenstand haben, Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an die FMA.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40020510","since":"2001-08-08"} -->
