@@ -19,10 +19,10 @@ language_status: "official"
 § 1. Religiöse Bekenntnisgemeinschaften im Sinne dieses Bundesgesetzes sind Vereinigungen von Anhängern einer Religion, die gesetzlich nicht anerkannt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40129894","since":"2011-08-19","amended_by":"BGBl. I Nr. 78/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40150835","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Erwerb der Rechtspersönlichkeit für eine religiöse Bekenntnisgemeinschaft**
-§ 2. (1) Religiöse Bekenntnisgemeinschaften erwerben die Rechtpersönlichkeit nach diesem Bundesgesetz auf Antrag durch Bescheid des Bundesministers für Unterricht, Kunst und Kultur. Der Lauf der Frist nach § 27 VwGG wird durch die Zeit für eine allfällige Ergänzung des Antrages und für ein allfälliges Parteiengehör vom Zeitpunkt des Absendens des Verbesserungsauftrages oder der Einladung zum Parteiengehör bis zum Einlangen der Ergänzung oder der Stellungnahme oder des Ablaufes der dafür festgestellten Frist gehemmt.
+§ 2. (1) Religiöse Bekenntnisgemeinschaften erwerben die Rechtpersönlichkeit nach diesem Bundesgesetz auf Antrag durch Bescheid des Bundesministers für Unterricht, Kunst und Kultur. Der Lauf der Frist nach § 73 AVG wird durch die Zeit für eine allfällige Ergänzung des Antrages und für ein allfälliges Parteiengehör vom Zeitpunkt des Absendens des Verbesserungsauftrages oder der Einladung zum Parteiengehör bis zum Einlangen der Ergänzung oder der Stellungnahme oder des Ablaufes der dafür festgestellten Frist gehemmt.
 (2) Der Bundesminister hat das Einlangen von Anträgen gemäß Abs. 1 im Internet auf einer vom Bundesministerium für den Bereich „Kultusamt“ einzurichtenden Homepage öffentlich zugänglich zu machen.
 (3) Über den Erwerb der Rechtspersönlichkeit ist ein Feststellungsbescheid zu erlassen, der den Namen der religiösen Bekenntnisgemeinschaft sowie die nach außen vertretungsbefugten Organe in allgemeiner Bezeichnung zu enthalten hat.
 (4) Mit dem Feststellungsbescheid nach Abs. 3 hat der Bundesminister für Unterricht und kulturelle Angelegenheiten die Auflösung jener Vereine zu verbinden, deren Zweck in der Verbreitung der Religionslehre der betreffenden religiösen Bekenntnisgemeinschaft besteht.
