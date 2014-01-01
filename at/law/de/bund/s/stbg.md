@@ -118,9 +118,9 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 - 1. bestimmte Tatsachen gemäß § 53 Abs. 2 Z 2, 3, 5, 8, 9 und Abs. 3 des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, vorliegen; § 53 Abs. 5 FPG gilt;
 - 2. er mehr als einmal wegen einer schwerwiegenden Verwaltungsübertretung mit besonderem Unrechtsgehalt, insbesondere wegen § 99 Abs. 1 bis 2 der Straßenverkehrsordnung 1960 (StVO), BGBl. Nr. 159, wegen § 37 Abs. 3 oder 4 des Führerscheingesetzes (FSG), BGBl. I Nr. 120/1997, § 366 Abs. 1 Z 1 i.V.m. Abs. 2 der Gewerbeordnung 1994 (GewO), BGBl. Nr. 194, wegen §§ 81 bis 83 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, oder wegen einer schwerwiegenden Übertretung des Fremdenpolizeigesetzes 2005, des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, des Grenzkontrollgesetzes (GrekoG), BGBl. Nr. 435/1996, oder des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, rechtskräftig bestraft worden ist; § 55 Abs. 1 des Verwaltungsstrafgesetzes (VStG), BGBl. Nr. 52/1991, gilt;
 - 3. gegen ihn ein Verfahren zur Aufenthaltsbeendigung anhängig ist;
-- 4. gegen ihn eine durchsetzbare Rückkehrentscheidung gemäß § 52 FPG oder ein aufrechtes Aufenthaltsverbot gemäß §§ 63 oder 67 FPG besteht;
+- 4. gegen ihn eine durchsetzbare Rückkehrentscheidung gemäß § 52 FPG oder ein aufrechtes Aufenthaltsverbot gemäß § 67 FPG besteht;
 - 5. gegen ihn eine Rückführungsentscheidung eines anderen EWR-Staates oder der Schweiz besteht;
-- 6. gegen ihn das mit einer Rückkehrentscheidung gemäß § 52 FPG einhergehende Einreiseverbot weiterhin aufrecht ist oder gegen ihn in den letzten 18 Monaten eine Ausweisung gemäß §§ 62 oder 66 FPG oder § 10 Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, rechtskräftig erlassen wurde oder
+- 6. gegen ihn das mit einer Rückkehrentscheidung gemäß § 52 FPG einhergehende Einreiseverbot weiterhin aufrecht ist oder gegen ihn in den letzten 18 Monaten eine Ausweisung gemäß § 66 FPG rechtskräftig erlassen wurde oder
 - 7. er ein Naheverhältnis zu einer extremistischen oder terroristischen Gruppierung hat und im Hinblick auf deren bestehende Strukturen oder auf zu gewärtigende Entwicklungen in deren Umfeld extremistische oder terroristische Aktivitäten derselben nicht ausgeschlossen werden können.
 (3) Einem Fremden, der eine fremde Staatsangehörigkeit besitzt, darf die Staatsbürgerschaft nicht verliehen werden, wenn er
 - 1. die für das Ausscheiden aus seinem bisherigen Staatsverband erforderlichen Handlungen unterläßt, obwohl ihm diese möglich und zumutbar sind oder
@@ -181,7 +181,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 - 1. mit dem Ehegatten das zweite Mal verheiratet ist und
 - 2. diesem Ehegatten die Staatsbürgerschaft nach Scheidung der ersten gemeinsamen Ehe auf Grund der Heirat mit einem Staatsbürger verliehen wurde.
 (4) Einem Fremden ist nach einem rechtmäßigen und ununterbrochenen Aufenthalt von mindestens sechs Jahren im Bundesgebiet und unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 die Staatsbürgerschaft zu verleihen, wenn
-- 1. ihm der Status als Asylberechtigter zukommt, sofern das Bundesasylamt auf Anfrage mitteilt, dass weder ein Verfahren nach § 7 AsylG 2005 eingeleitet wurde, noch die Voraussetzungen für die Einleitung eines solchen Verfahrens vorliegen;
+- 1. ihm der Status als Asylberechtigter zukommt, sofern das Bundesamt für Fremdenwesen und Asyl auf Anfrage mitteilt, dass weder ein Verfahren nach § 7 AsylG 2005 eingeleitet wurde, noch die Voraussetzungen für die Einleitung eines solchen Verfahrens vorliegen;
 - 2. er im Besitz der Staatsangehörigkeit eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen), BGBl. Nr. 909/1993, ist;
 - 3. er im Bundesgebiet geboren wurde oder
 - 4. die Verleihung auf Grund der vom Fremden bereits erbrachten und zu erwartenden außerordentlichen Leistungen auf wissenschaftlichem, wirtschaftlichem, künstlerischem oder sportlichem Gebiet im Interesse der Republik liegt.
