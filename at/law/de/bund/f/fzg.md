@@ -244,7 +244,7 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 § 18. Den Prüfern sowie dem Schriftführer gebührt für jede Prüfung eine Vergütung, deren Höhe vom Bundesminister für Wissenschaft und Verkehr unter Bedachtnahme auf den Umfang der Prüfer- oder Schriftführertätigkeit durch Verordnung zu bestimmen ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12159505","since":"1999-02-01"} -->
+<!-- {"label":"§ 19","id":"NOR40151315","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **7. Abschnitt**
 **Behördenzuständigkeit und Strafbestimmungen**
@@ -252,6 +252,7 @@ Sprechfunkdienst in englischer und deutscher Sprache bei Binnen- und Seefunkstel
 § 19. (1) Für die in diesem Bundesgesetz vorgesehenen Amtshandlungen ist, sofern in Abs. 2 und 3 nicht anderes bestimmt ist, der Bundesminister für Wissenschaft und Verkehr zuständig.
 (2) Zur Durchführung der Verfahren gemäß §§ 6 und 10 sowie für die auf Grund dieses Bundesgesetzes durchzuführenden Verwaltungsstrafverfahren ist das örtlich in Betracht kommende Fernmeldebüro zuständig.
 (3) Funkerprüfungen werden von den bei den Fernmeldebüros eingerichteten Funkerprüfungskommissionen abgenommen.
+(4) Gegen Bescheide des Bundesministers bzw. der Bundesministerin für Verkehr, Innovation und Technologie sowie der Fernmeldebüros und wegen Verletzung ihrer (seiner) Entscheidungspflicht in Verwaltungssachen kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40026709","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
