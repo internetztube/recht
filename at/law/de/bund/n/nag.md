@@ -27,7 +27,7 @@ language_status: "official"
 - 3. nach § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40149018","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40149017","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist
@@ -66,7 +66,7 @@ zu beurteilen.
 (7) Kurzfristige Inlands- und Auslandsaufenthalte, insbesondere zu Besuchszwecken, unterbrechen nicht die anspruchsbegründende oder anspruchsbeendende Dauer eines Aufenthalts oder einer Niederlassung. Gleiches gilt für den Fall, dass der Fremde das Bundesgebiet in Folge einer nachträglich behobenen fremdenpolizeilichen Entscheidung verlassen hat.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40133356","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40149019","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **2. Hauptstück**
 **Behördenzuständigkeiten**
@@ -112,7 +112,7 @@ In den Fällen der Z 1 und 2 ist die Nichtigerklärung nur binnen 3 Jahren nach 
 betrauen und als dezentrale Informationszentren bezeichnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40149022","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40149021","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **3. Hauptstück**
 **Aufenthalts- und Niederlassungsberechtigungen**
@@ -145,7 +145,7 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (3) Inhabern von Anmeldebescheinigungen (Abs. 1 Z 1) oder Bescheinigungen des Daueraufenthalts (Abs. 2 Z 1) kann auf Antrag ein „Lichtbildausweis für EWR-Bürger“ mit fünfjähriger Gültigkeitsdauer ausgestellt werden. Der Lichtbildausweis für EWR-Bürger, die Aufenthaltskarte und die Daueraufenthaltskarte gelten als Identitätsdokumente. Form und Inhalt der Anmeldebescheinigung, der Bescheinigung des Daueraufenthalts, des Lichtbildausweises für EWR-Bürger, der Aufenthaltskarte und der Daueraufenthaltskarte legt der Bundesminister für Inneres durch Verordnung fest.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40128753","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40149023","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Ungültigkeit und Gegenstandslosigkeit von Aufenthaltstiteln und Dokumentationen des unionsrechtlichen Aufenthaltsrechts**
 § 10. (1) Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts werden ungültig, wenn gegen Fremde ein Aufenthaltsverbot oder eine Ausweisung durchsetzbar oder rechtskräftig wird. Solche Fremde verlieren ihr Recht auf Aufenthalt. Ein Aufenthaltstitel oder eine Dokumentation des unionsrechtlichen Aufenthaltsrechts lebt von Gesetzes wegen wieder auf, sofern innerhalb ihrer ursprünglichen Geltungsdauer das Aufenthaltsverbot oder die Ausweisung im Rechtsweg nachträglich behoben wird.
@@ -163,7 +163,7 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (5) Ungültige, gegenstandslose oder erloschene Dokumente sind der Behörde abzuliefern. Jede Behörde, die eine Amtshandlung nach einem Bundesgesetz führt, ist ermächtigt, abzuliefernde Dokumente einzuziehen; Staatsbürgerschaftsbehörden sind hiezu verpflichtet. Ebenso sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, abzuliefernde Dokumente einzuziehen; diese sind der Behörde unverzüglich vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40128754","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40149024","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **4. Hauptstück**
 **Allgemeine Voraussetzungen**
@@ -200,7 +200,7 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (7) Der Fremde hat bei der Erstantragstellung ein Gesundheitszeugnis vorzulegen, wenn er auch für die Erlangung eines Visums (§ 21 FPG) ein Gesundheitszeugnis gemäß § 23 FPG benötigen würde.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40128755","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 12","id":"NOR40149025","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Quotenpflichtige Niederlassung**
 § 12. (1) Den Regelungen über die Quotenpflicht unterliegen gemäß § 13:
@@ -215,7 +215,7 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (8) Aufenthaltstitel für Kinder, denen gemäß § 30 Abs. 4 FPG Visumfreiheit zukommt, und Fremde, denen gemäß § 7 Abs. 1 Z 2 AsylG 2005 der Status eines Asylberechtigten rechtskräftig aberkannt wurde und die weiterhin im Bundesgebiet niedergelassen sind, unterliegen nicht der Quotenpflicht. Dies gilt ebenso für Kinder, die im Zeitraum zwischen der Antragstellung der Mutter und der Erteilung des Aufenthaltstitels geboren wurden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40128756","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40149026","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Niederlassungsverordnung**
 § 13. (1) Die Bundesregierung erlässt über Vorschlag des Bundesministers für Inneres im Einvernehmen mit dem Hauptausschuss des Nationalrates eine Verordnung, mit der für jeweils ein Kalenderjahr die Anzahl der Aufenthaltstitel gemäß §§ 44 Abs. 1, 46 Abs. 1 Z 2, Abs. 4 und 5, 47 Abs. 4, 49 Abs. 1, 2 und 4 und 56 Abs. 3 sowie die Höchstzahl der Beschäftigungsbewilligungen für befristet beschäftigte Fremde festgelegt werden (Niederlassungsverordnung).
@@ -335,7 +335,7 @@ Die Erfüllung des Moduls 2 (§ 14b) beinhaltet das Modul 1.
 (4) Der Bundesminister für Inneres stellt dem Integrationsbeirat die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Der Integrationsbeirat gibt sich eine Geschäftsordnung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40128762","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40149027","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **6. Hauptstück**
 **Verfahren**
@@ -357,7 +357,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des erstinstanzlic
 (11) Den Verlust und die Unbrauchbarkeit eines Aufenthaltstitels oder einer Dokumentation des unionsrechtlichen Aufenthaltsrechts sowie Änderungen der dem Inhalt eines Aufenthaltstitels oder einer Dokumentation des unionsrechtlichen Aufenthaltsrechts zugrunde gelegten Identitätsdaten, hat der Fremde der Behörde unverzüglich zu melden. Auf Antrag sind die Dokumente mit der ursprünglichen Geltungsdauer und im ursprünglichen Berechtigungsumfang, falls erforderlich mit berichtigten Identitätsdaten, neuerlich auszustellen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40128763","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 20","id":"NOR40149028","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Gültigkeitsdauer von Aufenthaltstiteln**
 § 20. (1) Sofern nicht anderes bestimmt ist, sind befristete Aufenthaltstitel für die Dauer von zwölf Monaten beginnend mit dem Ausstellungsdatum auszustellen, es sei denn, es wurde eine kürzere Dauer der Aufenthaltstitel beantragt oder das Reisedokument weist nicht die entsprechende Gültigkeitsdauer auf.
@@ -375,7 +375,7 @@ es sei denn, es wurde eine kürzere Dauer des Aufenthaltstitels beantragt oder d
 er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher mitgeteilt hat. Das Vorliegen der Voraussetzungen gemäß Z 1 oder 2 hat der Fremde nachzuweisen. Der Aufenthaltstitel „Daueraufenthalt – Familienangehöriger“ ist auch nach Aufgabe der Niederlassung auf Antrag zu verlängern.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40128764","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 21","id":"NOR40149029","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Verfahren bei Erstanträgen**
 § 21. (1) Erstanträge sind vor der Einreise in das Bundesgebiet bei der örtlich zuständigen Berufsvertretungsbehörde im Ausland einzubringen. Die Entscheidung ist im Ausland abzuwarten.
@@ -397,7 +397,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des erstinstanzlic
 (6) Eine Inlandsantragstellung nach Abs. 2 Z 1 und Z 4 bis 8, Abs. 3 und 5 schafft kein über den erlaubten visumfreien oder visumpflichtigen Aufenthalt hinausgehendes Bleiberecht. Ebenso steht sie der Erlassung und Durchführung fremdenpolizeilicher Maßnahmen nicht entgegen und kann daher in fremdenpolizeilichen Verfahren keine aufschiebende Wirkung entfalten.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40128806","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 21a","id":"NOR40149030","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Nachweis von Deutschkenntnissen**
 § 21a. (1) Drittstaatsangehörige haben mit der Stellung eines Erstantrages auf Erteilung eines Aufenthaltstitels gemäß § 8 Abs. 1 Z 2, 4, 5, 6 oder 8 Kenntnisse der deutschen Sprache nachzuweisen. Dieser Nachweis hat mittels eines allgemein anerkannten Sprachdiploms oder Kurszeugnisses einer durch Verordnung gemäß Abs. 6 oder 7 bestimmten Einrichtung zu erfolgen, in welchem diese schriftlich bestätigt, dass der Drittstaatsangehörige über Kenntnisse der deutschen Sprache zumindest zur elementaren Sprachverwendung auf einfachstem Niveau verfügt. Das Sprachdiplom oder das Kurszeugnis darf zum Zeitpunkt der Vorlage nicht älter als ein Jahr sein.
@@ -431,7 +431,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des erstinstanzlic
 (4) Handelt es sich um den erstmaligen Antrag eines Kindes (§ 2 Abs. 1 Z 9), richten sich die Art und die Dauer seines Aufenthaltstitels nach dem Aufenthaltstitel der Mutter oder eines anderen Fremden, sofern diesem die Pflege und Erziehung des Kindes zukommt, bei Ableitung vom Vater aber nur dann, wenn diesem aus einem anderen Grund als wegen Verzichts der Mutter allein das Recht zur Pflege und Erziehung zukommt. Ist ein Elternteil ein im Bundesgebiet wohnhafter Österreicher, so ist dem Kind jedenfalls ein Aufenthaltstitel „Familienangehöriger” (§ 47 Abs. 2) zu erteilen; in allen anderen Fällen ist dem Kind ein Aufenthaltstitel mit dem Zweckumfang der Familienzusammenführung auszustellen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40128767","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 24","id":"NOR40149031","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Verlängerungsverfahren**
 § 24. (1) Verlängerungsanträge (§ 2 Abs. 1 Z 11) sind vor Ablauf der Gültigkeitsdauer des Aufenthaltstitels, frühestens jedoch drei Monate vor diesem Zeitpunkt, bei der örtlich zuständigen Behörde im Inland einzubringen; § 23 gilt. Danach gelten Anträge als Erstanträge. Nach Stellung eines Verlängerungsantrages ist der Antragsteller, unbeschadet fremdenpolizeilicher Bestimmungen, bis zur rechtskräftigen Entscheidung über den Antrag weiterhin rechtmäßig im Bundesgebiet aufhältig. Über die rechtzeitige Antragstellung kann dem Fremden auf begründeten Antrag eine einmalige Bestätigung im Reisedokument angebracht werden, die keine längere Gültigkeitsdauer als drei Monate aufweisen darf. Diese Bestätigung berechtigt zur visumfreien Einreise in das Bundesgebiet. Der Bundesminister für Inneres ist ermächtigt, Form und Inhalt der Bestätigung durch Verordnung zu regeln.
@@ -443,7 +443,7 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (4) Mit einem Verlängerungsantrag (Abs. 1) kann bis zur Erlassung des erstinstanzlichen Bescheides ein Antrag auf Änderung des Aufenthaltszwecks des bisher innegehabten Aufenthaltstitels oder auf Änderung des Aufenthaltstitels verbunden werden. Sind die Voraussetzungen für den beantragten anderen Aufenthaltszweck oder Aufenthaltstitel nicht erfüllt, ist darüber gesondert mit Bescheid abzusprechen und der bisherige Aufenthaltstitel mit dem gleichen Aufenthaltszweck zu verlängern, soweit die Voraussetzungen dafür weiterhin vorliegen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40128768","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 25","id":"NOR40149032","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Verfahren im Fall des Fehlens von Erteilungsvoraussetzungen für die Verlängerung eines Aufenthaltstitels**
 § 25. (1) Fehlen in einem Verfahren zur Verlängerung des Aufenthaltstitels Erteilungsvoraussetzungen gemäß § 11 Abs. 1 und 2, so hat die Behörde - gegebenenfalls nach Einholung einer fremdenpolizeilichen Stellungnahme - den Antragsteller davon in Kenntnis zu setzen und ihm mitzuteilen, dass eine Aufenthaltsbeendigung gemäß §§ 52 ff. FPG beabsichtigt ist und ihm darzulegen, warum dies unter Bedachtnahme auf den Schutz seines Privat- oder Familienlebens (§ 61 FPG) zulässig scheint. Außerdem hat sie ihn zu informieren, dass er das Recht hat, sich hiezu binnen einer gleichzeitig festzusetzenden, 14 Tage nicht unterschreitenden Frist zu äußern. Nach Ablauf dieser Frist hat die Behörde die zur Aufenthaltsbeendigung zuständige Fremdenpolizeibehörde - gegebenenfalls unter Anschluss der Stellungnahme des Fremden - zu verständigen. Während eines Verfahrens zur Aufenthaltsbeendigung ist der Ablauf der Frist gemäß § 73 AVG gehemmt.
@@ -457,22 +457,22 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 § 26. Wenn der Fremde den Aufenthaltszweck während seines Aufenthalts in Österreich ändern will, hat er dies der Behörde im Inland unverzüglich bekannt zu geben. Eine Zweckänderung ist nur zulässig, wenn der Fremde die Voraussetzungen für den beantragten Aufenthaltstitel erfüllt und ein gegebenenfalls erforderlicher Quotenplatz zur Verfügung steht. Sind alle Voraussetzungen gegeben, hat der Fremde einen Rechtsanspruch auf Erteilung dieses Aufenthaltstitels. Liegen die Voraussetzungen nicht vor, ist der Antrag abzuweisen; die Abweisung hat keine Auswirkung auf das bestehende Aufenthaltsrecht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40128769","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 27","id":"NOR40141122","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
 
 **Niederlassungsrecht von Familienangehörigen**
 § 27. (1) Familienangehörige mit einem Aufenthaltstitel gemäß § 8 Abs. 1 Z 2, 4, 5 und 8 haben ein eigenständiges Niederlassungsrecht. Liegen die Voraussetzungen für den Familiennachzug nicht mehr vor, ist dem Familienangehörigen ein Aufenthaltstitel auszustellen, dessen Aufenthaltszweck jedenfalls dem bisherigen Aufenthaltszweck entspricht, wenn kein Erteilungshindernis gemäß § 11 Abs. 1 vorliegt und er die Erteilungsvoraussetzungen des § 11 Abs. 2 erfüllt.
-(2) Dem Familienangehörigen ist trotz Vorliegens eines Erteilungshindernisses gemäß § 11 Abs. 1 Z 3 bis 6 sowie trotz Ermangelung einer Voraussetzung gemäß § 11 Abs. 2 ein Aufenthaltstitel auszustellen, dessen Aufenthaltszweck jedenfalls dem bisherigen Aufenthaltszweck entspricht,
+(2) Dem Familienangehörigen ist trotz Vorliegens eines Erteilungshindernisses gemäß § 11 Abs. 1 Z 4 bis 6 sowie trotz Ermangelung einer Voraussetzung gemäß § 11 Abs. 2 ein Aufenthaltstitel auszustellen, dessen Aufenthaltszweck jedenfalls dem bisherigen Aufenthaltszweck entspricht,
 - 1. bei Tod des Ehegatten, eingetragenen Partners oder Elternteils;
 - 2. bei Scheidung der Ehe oder Auflösung der eingetragenen Partnerschaft wegen überwiegenden Verschuldens des anderen Ehegatten oder eingetragenen Partners oder
 - 3. aus besonders berücksichtigungswürdigen Gründen.
 (3) Besonders berücksichtigungswürdige Gründe im Sinne des Abs. 2 Z 3 liegen insbesondere vor, wenn
 - 1. der Familienangehörige Opfer einer Zwangsehe oder Zwangspartnerschaft (§ 30a) ist;
 - 2. der Familienangehörige Opfer von Gewalt wurde und gegen den Zusammenführenden eine einstweilige Verfügung nach §§ 382b oder 382e EO erlassen wurde oder
-- 3. der Verlust des Aufenthaltstitels des Zusammenführenden die Folge einer fremdenpolizeilichen Maßnahme war, die auf Grund der rechtskräftigen Verurteilung des Zusammenführenden wegen einer vorsätzlich begangenen gerichtlich strafbaren Handlung gesetzt wurde.
+- 3. der Verlust des Aufenthaltstitels des Zusammenführenden die Folge einer Maßnahme nach dem FPG war, die auf Grund der rechtskräftigen Verurteilung des Zusammenführenden wegen einer vorsätzlich begangenen gerichtlich strafbaren Handlung gesetzt wurde.
 (4) Der Familienangehörige hat die Umstände nach Abs. 1 bis 3 der Behörde unverzüglich, längstens jedoch binnen einem Monat, bekannt zu geben.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40128770","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 28","id":"NOR40149033","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Rückstufung und Entziehung eines Aufenthaltstitels**
 § 28. (1) Liegen gegen einen Inhaber eines Aufenthaltstitels „Daueraufenthalt – EG” (§ 45) oder „Daueraufenthalt – Familienangehöriger” (§ 48) die Voraussetzungen des § 64 FPG für die Erlassung einer Ausweisung oder die Voraussetzungen des § 63 FPG für die Erlassung eines Aufenthaltsverbotes vor, können diese Maßnahmen aber im Hinblick auf § 61 FPG nicht verhängt werden, hat die Behörde das Ende des unbefristeten Niederlassungsrechts mit Bescheid festzustellen und von Amts wegen einen befristeten Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ auszustellen (Rückstufung).
@@ -503,10 +503,10 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (3) Die Abs. 1 und 2 gelten auch für den Erwerb und die Aufrechterhaltung eines unionsrechtlichen Aufenthaltsrechts.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40128772","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 30a","id":"NOR40141124","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
 
 **Zwangsehe und Zwangspartnerschaft**
-§ 30a. Wurde eine Person gezwungen, gegen ihren Willen eine Ehe zu schließen oder eine eingetragene Partnerschaft zu begründen, kann sich keiner der Ehegatten oder eingetragenen Partner für die Erteilung und Beibehaltung eines Aufenthaltstitels oder den Erwerb und die Aufrechterhaltung eines unionsrechtlichen Aufenthaltsrechts auf diese Ehe oder eingetragene Partnerschaft berufen. § 69a Abs. 1 Z 3 gilt.
+§ 30a. Wurde eine Person gezwungen, gegen ihren Willen eine Ehe zu schließen oder eine eingetragene Partnerschaft zu begründen, kann sich keiner der Ehegatten oder eingetragenen Partner für die Erteilung und Beibehaltung eines Aufenthaltstitels oder den Erwerb und die Aufrechterhaltung eines unionsrechtlichen Aufenthaltsrechts auf diese Ehe oder eingetragene Partnerschaft berufen. § 57 Abs. 1 Z 3 AsylG 2005 gilt.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40067962","since":"2006-01-01"} -->
@@ -521,7 +521,7 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 § 32. Mit Ausnahme der Fälle des § 2 Abs. 1 Z 7 bedarf die Aufnahme einer selbständigen Erwerbstätigkeit unbeschadet zusätzlicher Berechtigungen nach anderen Bundes- oder Landesgesetzen der Ausstellung eines Aufenthaltstitels mit entsprechendem Zweckumfang.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40067964","since":"2006-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40149034","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Unselbständige Erwerbstätigkeit**
 § 33. (1) Die Berechtigung zur Ausübung einer unselbständigen Erwerbstätigkeit richtet sich - unbeschadet einer entsprechenden Aufenthalts- oder Niederlassungsberechtigung nach diesem Bundesgesetz - nach den Bestimmungen des Ausländerbeschäftigungsgesetzes.
@@ -545,16 +545,16 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (3) Die Behörde hat einen Fremden, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern. Kommt der Betroffene der Aufforderung nicht nach, ist er schriftlich, unter Hinweis auf die Folgen einer mangelnden Mitwirkung, ein weiteres Mal zur Vornahme der erkennungsdienstlichen Behandlung aufzufordern.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40095940","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 36","id":"NOR40141125","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
 
 **Zentrale Verfahrensdatei; Informationsverbundsystem**
 § 36. (1) Die Behörden nach diesem Bundesgesetz sind ermächtigt, die von ihnen ermittelten Verfahrensdaten, das sind Verfahrensinformationen über Anträge, Entscheidungen und Rechtsmittel, gemeinsam zu verarbeiten und zu benützen. Der Bundesminister für Inneres übt dabei für die Behörden sowohl die Funktion des Betreibers gemäß § 50 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, als auch des Dienstleisters im Sinne des § 4 Z 5 DSG 2000 aus.
-(2) Die Behörden nach diesem Bundesgesetz sind ermächtigt, vom Bundesasylamt, vom Asylgerichtshof und von den Fremdenpolizeibehörden verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist.
+(2) Die Behörden nach diesem Bundesgesetz sind ermächtigt, vom Bundesamt für Fremdenwesen und Asyl, vom Bundesverwaltungsgericht und von den Landespolizeidirektionen verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist.
 (3) Abfragen aus der zentralen Verfahrensdatei sind nur zulässig, soweit dies zur Besorgung einer nach diesem Bundesgesetz übertragenen Aufgabe erforderlich ist und der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird.
 (4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt § 34 Abs. 2.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40113002","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40154395","since":"2014-01-01","amended_by":"BGBl. I Nr. 144/2013"} -->
 
 **Mitteilungs- und Mitwirkungspflichten**
 § 37. (1) Die Behörden nach diesem Bundesgesetz sind verpflichtet, der nach dem Wohnsitz des Fremden zuständigen Fremdenpolizeibehörde die in § 102 Abs. 1 FPG genannten Daten zum Zweck der Weiterverarbeitung im Rahmen des Zentralen Fremdenregisters zu überlassen, soweit sie nicht selbst technisch in der Lage sind, Daten im Rahmen des Zentralen Fremdenregisters zu verarbeiten.
@@ -565,13 +565,13 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (6) Die Behörden nach diesem Bundesgesetz sind ermächtigt und auf Anfrage verpflichtet, den Behörden des Bundes, der Länder und Gemeinden, den Geschäftsstellen des Arbeitsmarktservice sowie den Trägern der Sozialversicherung, Daten zu übermitteln, sofern diese die Daten zur Erfüllung der ihnen durch Bundesgesetz übertragenen Aufgaben sowie zur Durchsetzung zivilrechtlicher Ansprüche benötigen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40128773","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 38","id":"NOR40141127","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
 
 **Internationaler und unionsrechtlicher Datenverkehr**
 § 38. (1) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie zwischenstaatliche Vereinbarungen über das Übermitteln der gemäß § 35 verarbeiteten Daten von Fremden, die nicht Angehörige der Vertragsstaaten sind, an bestimmte Empfänger abschließen. Hiebei ist vorzusehen, dass Gegenseitigkeit gewährt wird und eine Löschung bei einem vertragsschließenden Staat binnen einem halben Jahr auch zu einer Löschung der dem anderen vertragsschließenden Staat übermittelten Daten führt.
 (2) Personenbezogene Daten von Fremden, die auf Grund einer gemäß Abs. 1 abgeschlossenen Vereinbarung aus dem Ausland übermittelt wurden, dürfen in der Zentralen Informationssammlung verarbeitet werden.
-(3) Die nationale Kontaktstelle (§ 6) ist ermächtigt, gemäß § 102 Abs. 1 Z 1 bis 11 FPG verarbeitete Daten von Fremden auf Grund unionsrechtlicher Vorschriften an andere nationale Kontaktstellen zu übermitteln sowie entsprechende Daten von anderen nationalen Kontaktstellen zu empfangen und zu verarbeiten.
-(4) Der Bundesminister für Inneres ist ermächtigt, im Einzelfall auf begründete Anfrage eines Mitgliedstaates der Europäischen Union, diesem gemäß § 102 Abs. 1 Z 1 bis 11 FPG verarbeitete Daten unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, zu übermitteln. In Fällen des Art. 27 Abs. 3 der Freizügigkeitsrichtlinie hat die Übermittlung binnen zwei Monaten zu erfolgen.
+(3) Die nationale Kontaktstelle (§ 6) ist ermächtigt, gemäß § 27 Abs. 1 Z 1 bis 11 BFA-VG verarbeitete Daten von Fremden auf Grund unionsrechtlicher Vorschriften an andere nationale Kontaktstellen zu übermitteln sowie entsprechende Daten von anderen nationalen Kontaktstellen zu empfangen und zu verarbeiten.
+(4) Der Bundesminister für Inneres ist ermächtigt, im Einzelfall auf begründete Anfrage eines Mitgliedstaates der Europäischen Union, diesem gemäß § 27 Abs. 1 Z 1 bis 11 BFA-VG verarbeitete Daten unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, zu übermitteln. In Fällen des Art. 27 Abs. 3 der Freizügigkeitsrichtlinie hat die Übermittlung binnen zwei Monaten zu erfolgen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40067970","since":"2006-01-01"} -->
@@ -589,7 +589,7 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (3) Wurde die für dieses Jahr für ein Land oder das Bundesgebiet in der Niederlassungsverordnung (§ 12) festgelegte Anzahl von Aufenthaltstiteln erreicht, so hat der Bundesminister für Inneres hievon den Bundesminister für Wirtschaft und Arbeit zu verständigen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40128775","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 41","id":"NOR40149036","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **2. TEIL**
 **BESONDERER TEIL**
@@ -609,7 +609,7 @@ vorliegt.
 (4) Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsmarktservice über die Zulassung in den Fällen des § 12d AuslBG in Rechtskraft, ist das Verfahren ohne weiteres einzustellen. Ist das Gutachten der Landesgeschäftsstelle des Arbeitsmarktservice in einem Verfahren über den Antrag zur Zulassung im Fall des § 24 AuslBG negativ, ist der Antrag ohne weiteres abzuweisen.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40138825","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 41a","id":"NOR40149037","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“**
 § 41a. (1) Drittstaatsangehörigen kann in einem Verfahren gemäß § 24 Abs. 4 ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn
@@ -652,7 +652,7 @@ Die Behörde hat dabei den Grad der Integration des Drittstaatsangehörigen, ins
 Hinsichtlich des Vorliegens der Voraussetzungen der Z 2 hat die zuständige Fremdenpolizeibehörde vor Durchführung der Abschiebung eine begründete Stellungnahme der Behörde einzuholen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40128776","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 42","id":"NOR40149038","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Aufenthaltstitel „Blaue Karte EU“**
 § 42. (1) Drittstaatsangehörigen ist ein Aufenthaltstitel „Blaue Karte EU” zu erteilen, wenn
@@ -665,7 +665,7 @@ Hinsichtlich des Vorliegens der Voraussetzungen der Z 2 hat die zuständige Frem
 (4) Der Aufenthaltstitel „Blaue Karte EU“ ist für die Dauer von zwei Jahren auszustellen, es sei denn, der Arbeitsvertrag weist eine kürzere Dauer auf. In diesen Fällen ist der Aufenthaltstitel für einen um drei Monate über die Dauer des Arbeitsvertrages hinausgehenden Zeitraum auszustellen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40138826","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 43","id":"NOR40149039","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **„Niederlassungsbewilligung“**
 § 43. (1) Drittstaatsangehörigen mit einem Aufenthaltstitel gemäß § 41 Abs. 1 oder 2 kann eine „Niederlassungsbewilligung“ erteilt werden, wenn sie
@@ -697,26 +697,13 @@ Hinsichtlich des Vorliegens der Voraussetzungen der Z 2 hat die zuständige Frem
 - 2. in den Ruhestand versetzt worden sind.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40128779","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 44a","id":"NOR40141130","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
 
 **Besondere Verfahrensbestimmungen**
-§ 44a. (1) Die Behörde hat einen Aufenthaltstitel gemäß §§ 41a Abs. 9 oder 43 Abs. 3 von Amts wegen zu erteilen, wenn eine Ausweisung des Drittstaatsangehörigen gemäß § 10 AsylG 2005 oder eine Rückkehrentscheidung gemäß § 52 FPG oder eine Ausweisung gemäß § 66 FPG jeweils auf Grund des § 61 FPG rechtskräftig auf Dauer für unzulässig erklärt wurde. § 73 AVG gilt. Die Frist gemäß § 73 Abs. 1 AVG beginnt mit der Zustellung der gemäß § 22 Abs. 9 AsylG 2005 oder § 105 Abs. 7 FPG zu übermittelnden Entscheidung an die Behörde.
-(2) In einem Verfahren gemäß § 24 Abs. 4 oder § 26 gestellte Anträge auf Erteilung eines Aufenthaltstitels gemäß § 41a Abs. 9 oder 10 sowie § 43 Abs. 3 oder 4 sind unzulässig.
-
-## § 44b
-<!-- {"label":"§ 44b","id":"NOR40138827","since":"2012-09-01"} -->
-
-§ 44b. (1) Liegt kein Fall des § 44a Abs. 1 vor, sind Anträge gemäß §§ 41a Abs. 9 oder 43 Abs. 3 als unzulässig zurückzuweisen, wenn
-- 1. gegen den Antragsteller eine Ausweisung rechtskräftig erlassen wurde, oder
-- 2. rechtskräftig festgestellt wurde, dass eine Rückkehrentscheidung gemäß § 52 FPG oder eine Ausweisung gemäß § 66 FPG jeweils auf Grund des § 61 FPG oder eine Ausweisung gemäß § 10 AsylG 2005 bloß vorübergehend unzulässig ist, oder
-- 3. die Landespolizeidirektion nach einer Befassung gemäß Abs. 2 in ihrer Beurteilung festgestellt hat, dass eine Rückkehrentscheidung gemäß § 52 FPG oder eine Ausweisung gemäß § 66 FPG zulässig oder jeweils auf Grund des § 61 FPG bloß vorübergehend unzulässig ist,
-und aus dem begründeten Antragsvorbringen im Hinblick auf die Berücksichtigung des Privat- und Familienlebens gemäß § 11 Abs. 3 ein maßgeblich geänderter Sachverhalt nicht hervorkommt.
-(2) Liegt kein Fall des Abs. 1 Z 1 oder 2 vor, hat die Behörde unverzüglich die der zuständigen Fremdenpolizeibehörde übergeordnete Landespolizeidirektion von einem Antrag gemäß §§ 41a Abs. 9 oder 43 Abs. 3 zu verständigen und eine begründete Stellungnahme zu fremdenpolizeilichen Maßnahmen, insbesondere ob diese bloß vorübergehend oder auf Dauer unzulässig sind, einzuholen. Bis zum Einlangen der begründeten Stellungnahme der Landespolizeidirektion ist der Ablauf der Frist gemäß § 73 Abs. 1 AVG gehemmt. Erwächst eine Aufenthaltsbeendigung in Rechtskraft, ist das Verfahren auf Erteilung des Aufenthaltstitels formlos einzustellen. Das Verfahren ist im Fall der Aufhebung einer Aufenthaltsbeendigung auf Antrag des Fremden fortzusetzen, wenn nicht neuerlich eine aufenthaltsbeendende Maßnahme gesetzt wird. Im Übrigen gilt § 11 Abs. 1 Z 1.
-(3) Anträge gemäß §§ 41a Abs. 9 oder 43 Abs. 3 begründen kein Aufenthalts- oder Bleiberecht nach diesem Bundesgesetz. Ebenso stehen sie der Erlassung und Durchführung fremdenpolizeilicher Maßnahmen nicht entgegen und können daher in fremdenpolizeilichen Verfahren keine aufschiebende Wirkung entfalten.
-(4) Ein einem bereits rechtskräftig erledigten Antrag nachfolgender weiterer Antrag gemäß §§ 41a Abs. 9 oder 43 Abs. 3 (Folgeantrag) ist als unzulässig zurückzuweisen, wenn aus dem begründeten Antragsvorbringen im Hinblick auf die Berücksichtigung des Privat- und Familienlebens gemäß § 11 Abs. 3 ein maßgeblich geänderter Sachverhalt nicht hervorkommt.
+§ 44a. In einem Verfahren auf Erteilung eines Aufenthaltstitels gemäß § 41a Abs. 9 Z 1 oder 2 oder § 43 Abs. 3 ist § 24 Abs. 1 und 2 sinngemäß anzuwenden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40128781","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 45","id":"NOR40149040","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Aufenthaltstitel “Daueraufenthalt – EG”**
 § 45. (1) Drittstaatsangehörigen, die in den letzten fünf Jahren ununterbrochen zur Niederlassung berechtigt waren, kann ein Aufenthaltstitel „Daueraufenthalt – EG” erteilt werden, wenn sie
@@ -734,7 +721,7 @@ und aus dem begründeten Antragsvorbringen im Hinblick auf die Berücksichtigung
 (11) Abs. 1 gilt auch für Drittstaatsangehörige, denen in den letzten fünf Jahren ununterbrochen das unionsrechtliche Aufenthaltsrecht zugekommen ist, eine Aufenthaltsbeendigung trotz Verlusts dieses Aufenthaltsrechts jedoch unterblieben ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40128782","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 46","id":"NOR40149041","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Bestimmungen über die Familienzusammenführung**
 § 46. (1) Familienangehörigen von Drittstaatsangehörigen ist ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus” zu erteilen, wenn sie die Voraussetzungen des 1. Teiles erfüllen, und
@@ -754,7 +741,7 @@ und aus dem begründeten Antragsvorbringen im Hinblick auf die Berücksichtigung
 - 2. im Fall von Familienangehörigen von Drittstaatsangehörigen im Sinne des § 44 Abs. 1 ein Quotenplatz vorhanden ist.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40128783","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 47","id":"NOR40149042","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **2. Hauptstück**
 **Familienangehörige und andere Angehörige von dauernd in Österreich wohnhaften Zusammenführenden**
@@ -775,7 +762,7 @@ Unbeschadet eigener Unterhaltsmittel hat der Zusammenführende jedenfalls auch e
 - 3. eine Berechtigung nach dem Ausländerbeschäftigungsgesetz vorliegt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40128784","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 48","id":"NOR40067979","since":"2006-01-01"} -->
 
 **Aufenthaltstitel „Daueraufenthalt – Familienangehöriger”**
 § 48. (1) Familienangehörigen von Zusammenführenden im Sinne des § 47 Abs. 1, die bereits fünf Jahre ununterbrochen zur Niederlassung berechtigt waren, ist ein Aufenthaltstitel „Daueraufenthalt – Familienangehöriger” zu erteilen, wenn sie
@@ -789,7 +776,7 @@ Unbeschadet eigener Unterhaltsmittel hat der Zusammenführende jedenfalls auch e
 (6) Abs. 1 gilt auch für Familienangehörige von Zusammenführenden im Sinne des § 47 Abs. 1, denen in den letzten fünf Jahren ununterbrochen das unionsrechtliche Aufenthaltsrecht zugekommen ist, eine Aufenthaltsbeendigung trotz Verlusts dieses Aufenthaltsrechts jedoch unterblieben ist.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40128785","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 49","id":"NOR40149043","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **3. Hauptstück**
 **Niederlassung von langfristig aufenthaltsberechtigten oder hochqualifizierten Drittstaatsangehörigen aus anderen Mitgliedstaaten und ihren Familienangehörigen**
@@ -810,7 +797,7 @@ Unbeschadet eigener Unterhaltsmittel hat der Zusammenführende jedenfalls auch e
 (5) In den Fällen der Abs. 1, 2 und 4 ist der Antrag binnen einer Frist von drei Monaten ab der Einreise zu stellen. Dieser Antrag berechtigt nicht zu einem länger als drei Monate dauernden Aufenthalt ab der Einreise in das Bundesgebiet. In solchen Fällen hat die Behörde binnen einer Frist von vier Monaten zu entscheiden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40128786","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 50","id":"NOR40149044","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Familienangehörige von Drittstaatsangehörigen mit einem Aufenthaltstitel „Daueraufenthalt – EG” eines anderen Mitgliedstaates**
 § 50. (1) Familienangehörigen von Drittstaatsangehörigen mit einem Aufenthaltstitel „Daueraufenthalt – EG” eines anderen Mitgliedstaates kann in den Fällen des § 49 Abs. 1 eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit” und in den Fällen des § 49 Abs. 2 oder 4 eine „Niederlassungsbewilligung” erteilt werden, wenn
@@ -920,18 +907,18 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 (3) Zum Daueraufenthalt berechtigten Angehörigen gemäß Abs. 1 und 2 ist auf Antrag bei Vorliegen der Voraussetzungen der Abs. 1 und 2 eine Daueraufenthaltskarte für die Dauer von zehn Jahren auszustellen. Dieser Antrag ist vor Ablauf der Gültigkeitsdauer der Aufenthaltskarte zu stellen. § 1 Abs. 2 Z 1 gilt nicht.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40128793","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 55","id":"NOR40141134","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
 
 **Nichtbestehen, Fortbestand und Überprüfung des Aufenthaltsrechts für mehr als drei Monate**
 § 55. (1) EWR-Bürgern und ihren Angehörigen kommt das Aufenthaltsrecht gemäß §§ 51, 52, 53 und 54 zu, solange die dort genannten Voraussetzungen erfüllt sind.
 (2) Der Fortbestand der Voraussetzungen kann bei einer Meldung gemäß §§ 51 Abs. 3 und 54 Abs. 6 oder aus besonderem Anlass wie insbesondere Kenntnis der Behörde vom Tod des unionsrechtlich aufenthaltsberechtigten EWR-Bürgers oder einer Scheidung überprüft werden.
-(3) Besteht das Aufenthaltsrecht gemäß §§ 51, 52 und 54 nicht, weil eine Gefährdung aus Gründen der öffentlichen Ordnung oder Sicherheit vorliegt, die Nachweise nach § 53 Abs. 2 oder § 54 Abs. 2 nicht erbracht werden oder die Voraussetzungen für dieses Aufenthaltsrecht nicht mehr vorliegen, hat die Behörde den Betroffenen hievon schriftlich in Kenntnis zu setzen und ihm mitzuteilen, dass die zuständige Fremdenpolizeibehörde hinsichtlich einer möglichen Aufenthaltsbeendigung befasst wurde. Die zuständige Fremdenpolizeibehörde ist unverzüglich, spätestens jedoch gleichzeitig mit der Mitteilung an den Antragsteller, zu befassen. Dies gilt nicht in einem Fall gemäß § 54 Abs. 7.
-(4) Unterbleibt eine Aufenthaltsbeendigung (§ 66 FPG), hat die Fremdenpolizeibehörde dies der Behörde mitzuteilen. Sofern der Betroffene nicht bereits über eine gültige Dokumentation verfügt, hat die Behörde in diesem Fall die Dokumentation des Aufenthaltsrechts unverzüglich vorzunehmen oder dem Betroffenen einen Aufenthaltstitel zu erteilen, wenn dies nach diesem Bundesgesetz vorgesehen ist.
+(3) Besteht das Aufenthaltsrecht gemäß §§ 51, 52 und 54 nicht, weil eine Gefährdung aus Gründen der öffentlichen Ordnung oder Sicherheit vorliegt, die Nachweise nach § 53 Abs. 2 oder § 54 Abs. 2 nicht erbracht werden oder die Voraussetzungen für dieses Aufenthaltsrecht nicht mehr vorliegen, hat die Behörde den Betroffenen hievon schriftlich in Kenntnis zu setzen und ihm mitzuteilen, dass das Bundesamt für Fremdenwesen und Asyl hinsichtlich einer möglichen Aufenthaltsbeendigung befasst wurde. Das Bundesamt für Fremdenwesen und Asyl ist unverzüglich, spätestens jedoch gleichzeitig mit der Mitteilung an den Antragsteller, zu befassen. Dies gilt nicht in einem Fall gemäß § 54 Abs. 7.
+(4) Unterbleibt eine Aufenthaltsbeendigung (§ 9 BFA-VG), hat das Bundesamt für Fremdenwesen und Asyl dies der Behörde mitzuteilen. Sofern der Betroffene nicht bereits über eine gültige Dokumentation verfügt, hat die Behörde in diesem Fall die Dokumentation des Aufenthaltsrechts unverzüglich vorzunehmen oder dem Betroffenen einen Aufenthaltstitel zu erteilen, wenn dies nach diesem Bundesgesetz vorgesehen ist.
 (5) Unterbleibt eine Aufenthaltsbeendigung von Drittstaatsangehörigen, die Angehörige sind, aber die Voraussetzungen nicht mehr erfüllen, ist diesen Angehörigen ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ quotenfrei zu erteilen.
 (6) Erwächst eine Aufenthaltsbeendigung in Rechtskraft, ist ein nach diesem Bundesgesetz anhängiges Verfahren einzustellen. Das Verfahren ist im Fall der Aufhebung einer Aufenthaltsbeendigung fortzusetzen, wenn nicht neuerlich eine aufenthaltsbeendende Maßnahme gesetzt wird.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40128794","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 56","id":"NOR40149046","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Sonderfälle der Niederlassung von Angehörigen von EWR-Bürgern**
 § 56. (1) Drittstaatsangehörigen, die Angehörige im Sinne des § 52 Abs. 1 Z 4 und 5 von EWR-Bürgern gemäß § 51 sind, kann auf Antrag eine quotenfreie „Niederlassungsbewilligung – Angehöriger“ erteilt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen. Unbeschadet eigener Unterhaltsmittel, hat der zusammenführende EWR-Bürger gemäß § 51 jedenfalls auch eine Haftungserklärung abzugeben.
@@ -979,7 +966,7 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 (2) Nach Erteilung einer Aufenthaltsbewilligung nach Abs. 1 hat die Behörde die Bewilligungen und jeweils eine Kopie des Vertrages und der Feststellung der regionalen Geschäftsstelle des Arbeitsmarktservice der für die Vollziehung des Ausländerbeschäftigungsgesetzes zuständigen Abgabenbehörde nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes AVOG, BGBl. Nr. 18/1975, zu übermitteln, in deren örtlichen Zuständigkeitsbereich der Auftraggeber seinen Sitz hat. Hat der Auftraggeber keinen Sitz im Inland, sind diese der nach dem Wohnsitz des Drittstaatsangehörigen zuständigen Abgabenbehörde nach Maßgabe der Bestimmungen des AVOG zu übermitteln. Die Behörde hat den Drittstaatsangehörigen bei der Antragstellung von dieser Übermittlung nachweislich in Kenntnis zu setzen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40067992","since":"2006-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR40149047","since":"2014-01-01"} -->
 
 **Künstler**
 § 61. Drittstaatsangehörigen kann eine Aufenthaltsbewilligung als Künstler ausgestellt werden, wenn
@@ -1011,7 +998,7 @@ Eine Haftungserklärung ist zulässig.
 (3) Dient der Aufenthalt des Drittstaatsangehörigen dem Besuch einer Schule im Sinne des Abs. 1, ist die Verlängerung einer Aufenthaltsbewilligung für diesen Zweck nur zulässig, wenn der Drittstaatsangehörige einen Nachweis über den Schulerfolg und in den Fällen des Abs. 1 Z 5 darüber hinaus über die Aufnahme als ordentlicher Schüler erbringt. Liegen Gründe vor, die der Einflusssphäre des Drittstaatsangehörigen entzogen, unabwendbar oder unvorhersehbar sind, kann trotz Fehlens des Schulerfolges eine Aufenthaltsbewilligung verlängert werden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40128796","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 64","id":"NOR40149049","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Studierende**
 § 64. (1) Drittstaatsangehörigen kann eine Aufenthaltsbewilligung für Studierende ausgestellt werden, wenn sie
@@ -1025,7 +1012,7 @@ Eine Haftungserklärung ist zulässig.
 (6) Nähere Bestimmungen über Form, Inhalt und vorzulegende Nachweise für die Bestätigung gemäß Abs. 4 hat der Bundesminister für Inneres mit Verordnung festzulegen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40067996","since":"2006-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR40149050","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Inhaber eines Aufenthaltstitels “Daueraufenthalt - EG” eines**
 **anderen Mitgliedstaates**
@@ -1068,24 +1055,6 @@ Eine Haftungserklärung ist zulässig.
 § 69. (1) Familienangehörigen von Zusammenführenden (§ 2 Abs. 1 Z 10), die eine Aufenthaltsbewilligung besitzen, kann eine abgeleitete Aufenthaltsbewilligung erteilt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen. Die Geltungsdauer der Aufenthaltsbewilligung richtet sich nach der Geltungsdauer der Aufenthaltsbewilligung des Drittstaatsangehörigen.
 (2) Abs. 1 gilt nicht für Familienangehörige von Drittstaatsangehörigen, denen eine Aufenthaltsbewilligung für Betriebsentsandte (§ 59), für Selbständige (§ 60), für Schüler (§ 63) oder Sozialdienstleistende (§ 66) erteilt wurde.
 
-## § 69a
-<!-- {"label":"§ 69a","id":"NOR40138828","since":"2012-09-01"} -->
-
-**Besonderer Schutz**
-§ 69a. (1) Im Bundesgebiet aufhältigen Drittstaatsangehörigen ist trotz Vorliegens eines Erteilungshindernisses gemäß § 11 Abs. 1 Z 3 bis 6 sowie trotz Ermangelung einer Voraussetzung gemäß § 11 Abs. 2 von Amts wegen oder auf begründeten Antrag, der bei der örtlich zuständigen Behörde im Inland einzubringen ist, eine Aufenthaltsbewilligung für besonderen Schutz zu erteilen:
-- 1. wenn der Aufenthalt des Fremden im Bundesgebiet gemäß § 46a Abs. 1 Z 1 oder Abs. 1a FPG seit mindestens einem Jahr geduldet ist und die Voraussetzungen dafür weiterhin vorliegen, es sei denn der Fremde stellt eine Gefahr für die Allgemeinheit oder Sicherheit der Republik Österreich dar oder wurde von einem inländischen Gericht wegen eines Verbrechens (§ 17 StGB) rechtskräftig verurteilt. Einer Verurteilung durch ein inländisches Gericht ist eine Verurteilung durch ein ausländisches Gericht gleichzuhalten, die den Voraussetzungen des § 73 StGB, BGBl. Nr. 60/1974, entspricht;
-- 2. zur Gewährleistung der Strafverfolgung von gerichtlich strafbaren Handlungen oder zur Geltendmachung und Durchsetzung von zivilrechtlichen Ansprüchen im Zusammenhang mit solchen strafbaren Handlungen, insbesondere an Zeugen oder Opfer von Menschenhandel oder grenzüberschreitendem Prostitutionshandel;
-- 3. wenn der Drittstaatsangehörige, der im Bundesgebiet nicht rechtmäßig aufhältig oder nicht niedergelassen ist, Opfer von Gewalt wurde, eine einstweilige Verfügung nach §§ 382b oder 382e EO erlassen wurde oder erlassen hätte werden können und der Drittstaatsangehörige glaubhaft macht, dass die Erteilung der Aufenthaltsbewilligung zum Schutz vor weiterer Gewalt erforderlich ist oder
-- 4. wenn es sich
-  - a) um einen unbegleiteten Minderjährigen (§ 2 Abs. 1 Z 17) handelt oder
-  - b) für einen Minderjährigen ein Aufenthaltsrecht nicht gemäß § 23 Abs. 4 abgeleitet werden kann
-und sich der Minderjährige auf Grund eines Gerichtsbeschlusses, kraft Gesetzes oder einer Vereinbarung der leiblichen Eltern mit dem Jugendwohlfahrtsträger zum Schutz des Kindeswohles nicht bloß vorübergehend in Obhut von Pflegeeltern oder des Jugendwohlfahrtsträgers befindet. Die Pflegeeltern gelten diesfalls als gesetzliche Vertreter im Sinne des § 19.
-(2) Hinsichtlich des Vorliegens der Voraussetzungen nach Abs. 1 hat die Behörde vor der Erteilung der Aufenthaltsbewilligung eine begründete Stellungnahme der der zuständigen Fremdenpolizeibehörde übergeordneten Landespolizeidirektion einzuholen. Bis zum Einlangen dieser Stellungnahme bei der Behörde ist der Ablauf der Fristen gemäß Abs. 3 und § 73 AVG gehemmt. Anträge gemäß Abs. 1 begründen kein Aufenthalts- oder Bleiberecht nach diesem Bundesgesetz. Ebenso stehen sie der Erlassung und Durchführung fremdenpolizeilicher Maßnahmen nicht entgegen und können daher in fremdenpolizeilichen Verfahren keine aufschiebende Wirkung entfalten. § 25 Abs. 2 gilt sinngemäß.
-(3) Ein Antrag gemäß Abs. 1 Z 2 ist als unzulässig zurückzuweisen, wenn ein Strafverfahren nicht begonnen wurde oder zivilrechtliche Ansprüche nicht geltend gemacht wurden. Eine Aufenthaltsbewilligung gemäß Abs. 1 Z 2 ist mindestens für sechs Monate zu erteilen; die Behörde hat binnen sechs Wochen zu entscheiden.
-(4) Ein Antrag gemäß Abs. 1 Z 3 ist als unzulässig zurückzuweisen, wenn eine einstweilige Verfügung nach §§ 382b oder 382e EO nicht vorliegt oder nicht erlassen hätte werden können.
-(5) Ein einem bereits rechtskräftig erledigten Antrag gemäß Abs. 1 nachfolgender weiterer Antrag (Folgeantrag) ist als unzulässig zurückzuweisen, wenn aus dem begründeten Antragsvorbringen ein maßgeblich geänderter Sachverhalt nicht hervorkommt.
-(6) Eine Aufenthaltsbewilligung gemäß Abs. 1 Z 4 ist gebührenfrei zu erteilen.
-
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40068001","since":"2006-01-01"} -->
 
@@ -1116,54 +1085,6 @@ Dem Antrag ist ein Gutachten der Österreichischen Forschungsförderungsgesellsc
 - 1. die örtlich zuständige Behörde über jede vorzeitige Beendigung einer Aufnahmevereinbarung, über jeden in der Person des Forschers gelegenen Umstand, der seine weitere Mitwirkung im Rahmen des Forschungsprojektes nicht erwarten lässt, oder innerhalb von zwei Monaten über die Beendigung des Forschungsprojektes und die vereinbarte Beendigung der Aufnahmevereinbarung;
 - 2. den Bundesminister für Inneres über jeden sonstigen Umstand, der die Durchführung des Forschungsprojektes verhindert;
 in Kenntnis zu setzen.
-
-## § 72
-<!-- {"label":"§ 72","id":"NOR40104969","since":"2009-04-01"} -->
-
-**7. Hauptstück**
-**Mitteilung, Zustimmung und Beirat**
-§ 72. (Anm.: aufgehoben durch BGBl. I Nr. 29/2009)
-
-## § 73
-<!-- {"label":"§ 73","id":"NOR40128798","since":"2011-07-01"} -->
-
-**Mitteilung an den Bundesminister für Inneres**
-§ 73. Die Behörde hat dem Bundesminister für Inneres
-- 1. die Erteilung eines Aufenthaltstitels gemäß §§ 41a Abs. 3 und 9 sowie 43 Abs. 3,
-- 2. die Erteilung einer Aufenthaltsbewilligung gemäß § 69a sowie
-- 3. Entscheidungen über Anträge auf Erteilung eines Aufenthaltstitels gemäß §§ 41a Abs. 10 sowie 43 Abs. 4
-unverzüglich unter Darstellung der maßgeblichen Gründe zur Kenntnis zu bringen.
-
-## § 74
-<!-- {"label":"§ 74","id":"NOR40128799","since":"2011-07-01"} -->
-
-**Zustimmung des Bundesministers für Inneres**
-§ 74. Die Erteilung eines Aufenthaltstitels gemäß §§ 41a Abs. 10 sowie 43 Abs. 4 bedarf der Zustimmung des Bundesministers für Inneres. Die Behörde hat diese Fälle binnen zwei Monaten nach Stellung eines Antrages gemäß §§ 41a Abs. 10 oder 43 Abs. 4 begründet und in entscheidungsreifer Form an den Bundesminister für Inneres zu übermitteln.
-
-## § 75
-<!-- {"label":"§ 75","id":"NOR40128800","since":"2011-07-01"} -->
-
-**Beirat zur Beratung besonders berücksichtigungswürdiger Fälle**
-§ 75. (1) Der Bundesminister für Inneres wird in Ausübung seiner Zustimmungsbefugnis gemäß § 74 vom Beirat zur Beratung besonders berücksichtigungswürdiger Fälle beraten, welcher hiezu binnen vier Wochen nach seiner Befassung eine begründete Empfehlung an den Bundesminister für Inneres abzugeben hat. Wurden die Voraussetzungen zur Erteilung eines Aufenthaltstitels gemäß §§ 41a Abs. 10 sowie 43 Abs. 4 durch Vorlage einer Patenschaftserklärung erbracht, so hat der Beirat dazu, auch im Hinblick auf die Voraussetzungen der Patenschaftserklärung gemäß § 2 Abs. 1 Z 18, in seiner Empfehlung ausdrücklich und begründet Stellung zu nehmen.
-(2) Dem Beirat haben anzugehören:
-- 1. ein Vertreter des Österreichischen Integrationsfonds;
-- 2. je ein Mitglied auf Vorschlag von vier vom Bundesminister für Inneres bestimmten, ausschließlich humanitären oder kirchlichen Einrichtungen, die sich insbesondere der Integration und Beratung von Fremden widmen;
-- 3. je ein Mitglied auf Vorschlag des Österreichischen Gemeindebundes und des Österreichischen Städtebundes sowie
-- 4. zwei Vertreter des Bundesministeriums für Inneres.
-(3) Die Mitglieder des Beirates werden vom Bundesminister für Inneres für eine Funktionsdauer von zwei Jahren bestellt und üben ihre Tätigkeit ehrenamtlich aus. Ein vom Bundesminister für Inneres bestimmter Vertreter des Bundesministeriums für Inneres führt den Vorsitz. Der Beirat beschließt mit einfacher Stimmenmehrheit. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Der Beirat beschließt eine Geschäftsordnung, welche die näheren Bestimmungen des Verfahrens, wie insbesondere eine Vertretungsregelung bei Verhinderung eines Mitgliedes, regelt.
-(4) Der Bundesminister für Inneres stellt dem Beirat die zur Bewältigung der Aufgaben erforderlichen Mittel und Unterlagen zur Verfügung. Die Mitglieder des Beirates unterliegen der Verpflichtung zur Wahrung des Amtsgeheimnisses.
-
-## § 76
-<!-- {"label":"§ 76","id":"NOR40128801","since":"2011-07-01"} -->
-
-**8. Hauptstück**
-**Aufenthaltsrecht für Vertriebene**
-**Vertriebene**
-§ 76. (1) Für Zeiten eines bewaffneten Konfliktes oder sonstiger die Sicherheit ganzer Bevölkerungsgruppen gefährdender Umstände kann die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates mit Verordnung davon unmittelbar betroffenen Gruppen von Fremden, die anderweitig keinen Schutz finden (Vertriebene), ein vorübergehendes Aufenthaltsrecht im Bundesgebiet gewähren. Bis zum Inkrafttreten dieser Verordnung ist der Aufenthalt von Vertriebenen im Bundesgebiet geduldet. Dies ist dem Fremden durch die Behörde zu bestätigen.
-(2) In der Verordnung gemäß Abs. 1 sind Einreise und Dauer des Aufenthaltes der Fremden unter Berücksichtigung der Umstände des besonderen Falles zu regeln.
-(3) Wird infolge der längeren Dauer der in Abs. 1 genannten Umstände eine dauernde Integration erforderlich, kann in der Verordnung festgelegt werden, dass bestimmte Gruppen der Aufenthaltsberechtigten einen Antrag auf Erteilung eines Aufenthaltstitels wirksam im Inland stellen können und dass ihnen der Aufenthaltstitel trotz Vorliegens eines Versagungsgrundes erteilt werden kann.
-(4) Das durch die Verordnung eingeräumte Aufenthaltsrecht ist durch die Behörde im Reisedokument des Fremden zu bestätigen. Sofern er über kein Reisedokument verfügt, ist ihm ein Ausweis für Vertriebene von Amts wegen auszustellen.
-(5) Der Ausweis ist als “Ausweis für Vertriebene” zu bezeichnen, kann verlängert werden und genügt zur Erfüllung der Passpflicht. Der Bundesminister für Inneres legt durch Verordnung die Form und den Inhalt des Ausweises sowie der Bestätigungen gemäß Abs. 1 und 4 fest.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40149051","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -1207,7 +1128,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 § 80. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40149053","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 81","id":"NOR40149052","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
 
 **Übergangsbestimmungen**
 § 81. (1) Verfahren auf Erteilung von Aufenthalts- und Niederlassungsberechtigungen, die bei In-Kraft-Treten dieses Bundesgesetzes anhängig sind, sind nach den Bestimmungen dieses Bundesgesetzes zu Ende zu führen.
