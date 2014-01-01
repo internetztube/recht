@@ -276,7 +276,7 @@ und Schwerpunktaktivitäten für die Konkretisierung und Umsetzung arbeitsmarktp
 (4) Die Landesgeschäftsführer und deren Stellvertreter sind zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften, unbeschadet der Bestimmungen des Amtshaftungsgesetzes, für jeden Schaden, der dem Arbeitsmarktservice oder dem Bund aus der Vernachlässigung ihrer Pflichten erwächst.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12108615","since":"1994-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40149298","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **4. ABSCHNITT**
 **Einrichtungen zur Unterstützung in der Aufgabenerfüllung**
@@ -346,7 +346,7 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 (2) Der Leiter der regionalen Geschäftsstelle hat die Geschäfte des Arbeitsmarktservice auf regionaler Ebene unter Beachtung der Richtlinien der Bundes- und der Landesorganisation sowie der vom Regionalbeirat beschlossenen Grundsätze unter eigener Verantwortung so zu leiten und nach außen zu vertreten, wie das Wohl des Arbeitsmarktservice unter Berücksichtigung der Bestimmungen des § 31 Abs. 5 erster Satz es erfordert. Er hat über alle Leistungen des Arbeitsmarktservice seines Zuständigkeitsbereiches, soweit im Gesetz nicht anderes bestimmt ist, zu entscheiden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12108622","since":"1994-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR40149299","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **4. ABSCHNITT**
 **Regionale Geschäftsstelle**
@@ -355,7 +355,7 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 (3) Der Leiter der regionalen Geschäftsstelle kann im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung die ihm nach Maßgabe der gesetzlichen Vorschriften zustehenden Befugnisse hinsichtlich bestimmter Angelegenheiten auf Träger von bestimmten Funktionen oder namentlich bezeichnete Mitarbeiter seiner Geschäftsstelle zur selbständigen Erledigung übertragen. Der Leiter der Geschäftsstelle behält jedoch auch bei einer Übertragung die Verantwortung für die ordnungsgemäße Erledigung der Angelegenheiten. Das Weisungsrecht der vorgesetzten Organe wird durch die Übertragung zur selbständigen Erledigung bestimmter Angelegenheiten nicht berührt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12108623","since":"1994-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40149300","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **5. HAUPTSTÜCK**
 **Gemeinsame Vorschriften**
@@ -366,7 +366,7 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 (4) Gegen Bescheide des Landesgeschäftsführers ist eine Berufung nicht zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40154104","since":"2013-09-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 25","id":"NOR40154105","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Datenverarbeitung**
 § 25. (1) Das Arbeitsmarktservice und das Bundesministerium für Arbeit, Soziales und Konsumentenschutz sind zur Verarbeitung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. I Nr. 165/1999, insoweit ermächtigt, als diese zur Erfüllung der gesetzlichen Aufgaben eine wesentliche Voraussetzung sind. Gesundheitsdaten im Sinne der Z 4 dürfen nur vom Arbeitsmarktservice für die den lit. a und b jeweils entsprechenden Zwecke verarbeitet werden. Die in Frage kommenden Datenarten sind:
@@ -473,7 +473,7 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 (2) Die Geschäftsordnung hat insbesondere eine weitestmögliche Delegierung der Entscheidungsbefugnisse auf die regionale Ebene vorzusehen. Weiters sind in die Geschäftsordnung Bestimmungen über Einberufung, Anwesenheits- und Abstimmungsquoren der Organe nach diesem Bundesgesetz, soweit dies nicht bereits im Gesetz geregelt ist, vorzusehen. In der Geschäftsordnung können bestimmte Geschäftsfälle, deren Erledigung sich der Verwaltungsrat vorbehalten will, genannt werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40099554","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 29","id":"NOR40144576","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **2. TEIL**
 **Aufgaben**
@@ -489,6 +489,7 @@ In seinen Aufgabenbereich fallen folgende Angelegenheiten:
 - 5. die Erhaltung von Arbeitsplätzen, wenn sie im Sinne des Abs. 1 sinnvoll ist, zu ermöglichen und
 - 6. die wirtschaftliche Existenz der Arbeitslosen zu sichern.
 (3) Zu den Aufgaben des Arbeitsmarktservice gehört insbesondere auch die Sicherstellung von beruflichen Ausbildungsmöglichkeiten für Jugendliche durch Vermittlung auf geeignete Lehrstellen und ergänzende Maßnahmen wie die Beauftragung von Ausbildungseinrichtungen zur überbetrieblichen Lehrausbildung gemäß § 30b des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969, oder von Ausbildungseinrichtungen gemäß § 2 Abs. 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. I Nr. 298/1990.
+(4) Zu den Aufgaben des Arbeitsmarktservice gehört weiters auch die Förderung der Wiederbeschäftigung von gesundheitlich beeinträchtigten Personen durch Vermittlung auf geeignete Arbeitsplätze und ergänzende bzw. vorbereitende Maßnahmen. Dabei ist besonders auf die individuelle Leistungsfähigkeit, den Auf- und Ausbau von auf dem Arbeitsmarkt verwertbaren Qualifikationen und die Sicherung der wirtschaftlichen Existenz zu achten.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12108629","since":"1994-07-01"} -->
@@ -681,12 +682,12 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (2) Forderungen auf Ersatz unberechtigt bezogener Beihilfen oder unberechtigt bezogener Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 können auf Beihilfen mit der Maßgabe aufgerechnet werden, daß dem Empfänger die Hälfte der Leistung frei bleiben muß.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40043993","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 38a","id":"NOR40144581","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **4. HAUPTSTÜCK**
 **Besondere arbeitsmarktpolitische Maßnahmen**
 **Bereitstellung von Schulungs- und Wiedereingliederungsmaßnahmen**
-§ 38a. Die regionale Geschäftsstelle hat darauf zu achten, dass zu einer nachhaltigen und dauerhaften Beschäftigung erforderliche Qualifizierungs- oder sonstige beschäftigungsfördernde Maßnahmen angeboten werden. Die regionale Geschäftsstelle hat insbesondere dafür zu sorgen, dass Personen, deren Eingliederung in den Arbeitsmarkt erschwert ist, binnen vier Wochen eine zumutbare Beschäftigung angeboten oder, falls dies nicht möglich ist, die Teilnahme an einer Ausbildungs- oder Wiedereingliederungsmaßnahme ermöglicht wird. Dies gilt insbesondere für Personen, die während des Bezuges von Kinderbetreuungsgeld oder nach einer Zeit der Kinderbetreuung eine Beschäftigung anstreben. Die regionale Geschäftsstelle hat weiters dafür zu sorgen, dass arbeitslosen Personen, die das 25. Lebensjahr noch nicht oder das 50. Lebensjahr bereits vollendet haben, wenn ihnen nicht binnen drei Monaten eine zumutbare Beschäftigung angeboten werden kann, die Teilnahme an einer Ausbildungs- oder Wiedereingliederungsmaßnahme ermöglicht wird.
+§ 38a. Die regionale Geschäftsstelle hat darauf zu achten, dass zu einer nachhaltigen und dauerhaften Beschäftigung erforderliche Qualifizierungs- oder sonstige beschäftigungsfördernde Maßnahmen angeboten werden. Die regionale Geschäftsstelle hat insbesondere dafür zu sorgen, dass Personen, deren Eingliederung in den Arbeitsmarkt erschwert ist, binnen vier Wochen eine zumutbare Beschäftigung angeboten oder, falls dies nicht möglich ist, die Teilnahme an einer Ausbildungs- oder Wiedereingliederungsmaßnahme ermöglicht wird. Dies gilt insbesondere für Personen, die während des Bezuges von Kinderbetreuungsgeld oder nach einer Zeit der Kinderbetreuung eine Beschäftigung anstreben. Die regionale Geschäftsstelle hat weiters dafür zu sorgen, dass arbeitslosen Personen, die das 25. Lebensjahr noch nicht oder das 50. Lebensjahr bereits vollendet haben, wenn ihnen nicht binnen drei Monaten eine zumutbare Beschäftigung angeboten werden kann, die Teilnahme an einer Ausbildungs- oder Wiedereingliederungsmaßnahme ermöglicht wird. Die regionale Geschäftsstelle hat gesundheitlich beeinträchtigten Personen, die nicht auf einen geeigneten Arbeitsplatz vermittelt werden können, tunlichst binnen acht Wochen geeignete Schulungs- oder Wiedereingliederungsmaßnahmen anzubieten.
 
 ## § 38b
 <!-- {"label":"§ 38b","id":"NOR40108802","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
@@ -746,7 +747,7 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (4) Ausgenommen von den Regelungen des Abs. 1 sind jedoch Ausgaben für Ruhegenüsse der ehemals im Arbeitsmarktservice tätigen Beamten; diese sind vom Bund zu bestreiten.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12108641","since":"1994-07-01"} -->
+<!-- {"label":"§ 42","id":"NOR40149302","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Übertragener Wirkungsbereich**
 § 42. (1) Die Ausgaben für finanzielle Leistungen nach diesem Bundesgesetz, nach dem Arbeitslosenversicherungsgesetz 1977, nach dem Sonderunterstützungsgesetz und nach Art. XXI des Karenzurlaubserweiterungsgesetzes, BGBl. Nr. 408/1990, bestreitet das Arbeitsmarktservice im Namen und auf Rechnung des Bundes.
@@ -995,7 +996,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 § 68. Bis zur Wahl der Personalvertretung für die Arbeitnehmer des Arbeitsmarktservice und die den Ämtern des Arbeitsmarktservice angehörenden Beamten werden deren Aufgaben, unter Bedachtnahme auf die Bestimmungen des § 56, von den Organen der Personalvertretung für die Bediensteten der Arbeitsämter wahrgenommen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40094345","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"§ 69","id":"NOR40149303","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Ämter des Arbeitsmarktservice**
 § 69. (1) Für den Bereich jedes Bundeslandes und für die Bundesorganisation wird je ein Amt (insgesamt zehn) des Arbeitsmarktservice eingerichtet. Das Bundesministerium für Wirtschaft und Arbeit ist oberste Dienstbehörde erster Instanz für jene Beamten, die in den Geschäftsstellen des Arbeitsmarktservice Dienst verrichten. Diese Zuständigkeit wird mit der Maßgabe übertragen, daß für jene Beamten, die bei der jeweiligen Landesgeschäftsstelle oder den dazugehörigen regionalen Geschäftsstellen Dienst verrichten, das jeweilige Amt bei der Landesgeschäftsstelle und für jene Beamten, die bei der Bundesgeschäftsstelle Dienst verrichten, das Amt bei der Bundesgeschäftsstelle in erster Instanz zuständig ist. Über Berufungen gegen Bescheide der Ämter bei den Landesgeschäftsstellen entscheidet das Amt bei der Bundesgeschäftsstelle; über Berufungen gegen Bescheide des Amtes bei der Bundesgeschäftsstelle entscheidet der Bundesminister für Wirtschaft und Arbeit.
