@@ -144,16 +144,10 @@ language_status: "official"
 
 § 19. Hält sich eine Person, gegen die nach § 5, 6 oder 8 ein Bescheid erlassen werden soll, im Ausland auf und wurde eine Zustellung an sie bereits erfolglos versucht, so ist § 11 AVG auch dann anzuwenden, wenn ihr Aufenthalt bekannt ist.
 
-## § 20
-<!-- {"label":"§ 20","id":"NOR12007921","since":"1974-01-09"} -->
-
-§ 20. (1) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde nach den §§ 5 bis 7 hat der Landeshauptmann zu entscheiden. Gegen seine Entscheidung ist ein ordentliches Rechtsmittel nicht zulässig.
-(2) Über Berufungen gegen Bescheide des Vermessungsamtes nach § 8 hat das Bundesamt für Eich- und Vermessungswesen zu entscheiden. Gegen seine Entscheidung ist ein ordentliches Rechtsmittel nicht zulässig.
-
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12007922","since":"1974-01-09"} -->
+<!-- {"label":"§ 21","id":"NOR40154764","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 21. (1) Gegen Bescheide der Bezirksverwaltungsbehörde nach § 16 Abs. 1 ist eine Berufung nicht zulässig. Es steht jedoch sowohl dem Antragsteller als auch dem Bund frei, binnen dreier Monate nach Zustellung des Bescheides einen Antrag auf Festsetzung der Entschädigung beim Bezirksgericht einzubringen.
+§ 21. (1) Gegen Bescheide der Bezirksverwaltungsbehörde nach § 16 Abs. 1 ist eine Beschwerde an das Verwaltungsgericht nicht zulässig. Es steht jedoch sowohl dem Antragsteller als auch dem Bund frei, binnen dreier Monate nach Zustellung des Bescheides einen Antrag auf Festsetzung der Entschädigung beim Bezirksgericht einzubringen.
 (2) Das Bezirksgericht entscheidet im Verfahren außer Streitsachen. Örtlich zuständig ist das Bezirksgericht, in dessen Sprengel das von der Maßnahme nach § 6 Abs. 2 oder § 12 Abs. 1 Z 2 betroffene Grundstück liegt.
 (3) Mit der Anrufung des Bezirksgerichtes tritt der Bescheid der Bezirksverwaltungsbehörde außer Kraft.
 (4) Wird der Antrag auf gerichtliche Festsetzung der Entschädigung zurückgezogen, so gilt die von der Bezirksverwaltungsbehörde bestimmte Entschädigung als vereinbart. Stimmt der Antragsgegner der Zurückziehung des Antrages nicht zu, so hat der Antragsteller, wenn die Parteien nichts anderes vereinbaren, dem Antragsgegner alle durch dieses Verfahren verursachten, zur zweckentsprechenden Rechtsverfolgung oder Rechtsverteidigung notwendigen Kosten zu ersetzen.
