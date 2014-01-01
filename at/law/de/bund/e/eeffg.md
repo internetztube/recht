@@ -1,0 +1,102 @@
+---
+title: "Bundes-Energieeffizienzgesetz"
+short: "EEffG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 72/2014"
+source_id: "20008914"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundes-Energieeffizienzgesetz
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40164315","since":"2014-01-01"} -->
+
+**4. Teil**
+**Endenergieeffizienz beim Bund**
+**1. Abschnitt**
+**Allgemeine Pflichten des Bundes**
+**Vorbildfunktion des Bundes**
+§ 12. (1) Zur Erreichung des Energieeffizienzrichtwertes und beim Setzen von Energieeffizienzmaßnahmen hat der Bund eine Vorbildfunktion wahrzunehmen.
+(2) Der Bund hat dafür zu sorgen, dass größere Anstrengungen zur Förderung der Endenergieeffizienz unternommen werden. Er hat flankierende Maßnahmen im Rahmen seiner hoheitlichen Zuständigkeiten oder bei der Realisierung von Bauprojekten des Bundes, die zur Erreichung der nationalen Ziele und Richtwerte beitragen, zu ergreifen und die Schaffung geeigneter Bedingungen und Anreize zu prüfen, damit der Endenergieverbrauch eingedämmt wird.
+(3) Der Bund hat die Öffentlichkeit in geeigneter Weise (zB im Internet) jährlich über seine Vorbildfunktion und die Maßnahmen nach § 12 bis § 16 zu informieren. Zur Erfüllung dieser Aufgabe kann sich das jeweils für die Setzung von Energieeffizienzmaßnahmen zuständige Bundesorgan der nationalen Energieeffizienz-Monitoringstelle gemäß § 24 bedienen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40164316","since":"2014-01-01"} -->
+
+**Verbreitung von Informationen für Marktteilnehmer und Bürger**
+§ 13. (1) Der Bund hat die Unternehmen gemäß § 9 und § 10 und alle einschlägigen Marktakteure auf geeignete Weise über ihre Pflichten, über verfügbare Energieeffizienzmechanismen, mögliche Energieeffizienzfördermechanismen und die zur Erreichung des Energieeffizienzrichtwertes festgelegten finanziellen und rechtlichen Rahmenbedingungen umfassend zu informieren.
+(2) Der Bund hat Energiedienstleistern und Unternehmen, die Energiedienstleistungen in Anspruch nehmen oder Energieeffizienzmaßnahmen setzen, Kriterien für Musterverträge zur Verfügung zu stellen oder zugänglich zu machen.
+(3) Der Bund hat Programme zu entwickeln, die kleine und mittlere Unternehmen und Haushalte dazu ermutigen, sich Energieaudits oder Energieberatungen zu unterziehen und die Verfügbarkeit von hochwertigen Energieaudits für alle Endkunden zu fördern.
+(4) Der Bund hat, unter Einbindung der Länder, dafür Sorge zu tragen, dass kleinen und mittleren Unternehmen gegen angemessenes Entgelt wirksame Energieauditprogramme und Energieberatungsprogramme für die Beratung in der Betriebsstätte zur Verfügung stehen. Bestehende Programme sind bestmöglich zu nutzen.
+(5) Der Bund hat den Austausch vorbildlicher Praktiken zwischen Einrichtungen des öffentlichen Sektors, einschließlich der Körperschaften der Länder und Gemeinden, zu ermöglichen und laufend zu verbessern. Dazu zählen auch Maßnahmen auf überstaatlicher Ebene. Zu diesem Zweck hat eine entsprechende Zusammenarbeit mit der Europäischen Kommission zu erfolgen.
+(6) Nach Maßgabe besonderer verwaltungsrechtlicher Vorschriften hat der Bund, unter Einbindung der Länder, Anstrengungen zur Verbesserung der Bewusstseinsbildung zum Thema Energieeffizienz zu unternehmen. Dies umfasst auch die allfällige Beauftragung von Studien zu energieeffizientem Verhalten und zu Energieeffizienz-Benchmarks, insbesondere in Bezug auf spezifische Verbrauchergruppen, Verbrauchssektoren oder Förderinstitutionen, sowie die Aufklärung der Bevölkerung über das Funktionieren der Energieversorgung in der Praxis.
+(7) Zur Erfüllung dieser Aufgaben kann sich der Bund, unbeschadet der Mechanismen des Privatrechts, unter Beachtung des Bundesvergabegesetzes 2006 der nationalen Energieeffizienz-Monitoringstelle gemäß § 24 oder einer anderen geeigneten Stelle bedienen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40164317","since":"2014-01-01"} -->
+
+**2. Abschnitt**
+**Besondere Pflichten des Bundes**
+**Energieexperten und Energieberater des Bundes**
+§ 14. (1) Der Bund, vertreten durch das jeweilige Bundesorgan gemäß Anhang II, hat für jede Bundesdienststelle gemäß § 12 bis § 16 mindestens eine fachlich geeignete Person als Energieexperten zu bestellen.
+(2) Alle aufgrund des Bundesrechts eingerichteten juristischen Personen sowie alle mehrheitlich im Eigentum einer juristischen Person des Bundes stehenden Unternehmen können fachlich geeignete Personen als Energieexperten bestellen.
+(3) Die fachliche Eignung einer Person liegt vor, wenn sie die Qualitätskriterien gemäß § 17 erfüllt.
+(4) Den Energieexperten der Bundesdienststellen obliegen insbesondere folgende Aufgaben:
+- 1. die Unterstützung der jeweiligen Bundesdienststelle beim Energiemanagement, insbesondere bei der Führung der Energiebuchhaltung und beim Energiecontrolling;
+- 2. die Beratung der jeweiligen Bundesdienststelle in Fragen der Energieeffizienz;
+- 3. die eigene Aus- und Weiterbildung auf dem Gebiet der Energieeffizienz sowie die Schulung von Mitarbeitern;
+- 4. die Verteilung der Erhebungsunterlagen der Energieberater des Bundes zur Erfassung des Energieeinsatzes der Bundesverwaltung im jeweiligen Bereich und die Weiterleitung der Energiemeldungen an die Energieberater des Bundes.
+(5) Den beim Bundesamt für Eich- und Vermessungswesen organisatorisch eingerichteten Energieberatern des Bundes obliegt, sofern sie die Qualitätskriterien gemäß § 17 erfüllen, die Wahrnehmung der Schnittstellenfunktion zwischen den jeweiligen Energieexperten der Bundesdienststellen und der nationalen Energieeffizienz Monitoringstelle.
+(6) Den Energieberatern des Bundes obliegen insbesondere folgende Aufgaben:
+- 1. Die Führung der Energiestatistik der Bundesverwaltung und der Endenergieverbrauchsbuchhaltung. Darunter fallen insbesondere:
+  - a) Die Erstellung der Erhebungsunterlagen zur Erfassung des Energieeinsatzes der Bundesverwaltung für die Energieexperten der Bundesdienststellen;
+  - b) die Plausibilitätsprüfung der in den Erhebungsunterlagen eingetragenen energierelevanten Daten;
+  - c) die Erfassung der Eingabedaten in das Energiedatenbankmodul eGISY bzw. dessen Nachfolgeprogramm und die Auswertung der Daten durch Grob- oder Feinanalysen;
+  - d) die Dokumentation der monatlichen Energieverbrauchsdaten und die Kontrolle des Energieaufwandes durch Vergleiche sowie die Dokumentation der Veränderung des Energieverbrauches bezogen auf das jeweilige Vorjahr unter Berücksichtigung der Raum- und Klimadaten;
+  - e) die Erstellung eines jährlichen Endberichtes und einer Jahressstatistik und die Weiterleitung an die Nationale Energieeffizienz-Monitoringstelle sowie an die Energieexperten der Bundesdienststellen.
+- 2. Die Beratung und Unterstützung der Bundesdienststellen und der Energieexperten der Bundesdienststellen im Bereich Energiemanagement und Energieeffizienz, insbesondere auch in Zusammenhang mit dem Bundescontracting (Energiespardienstleistungsverträge) und die Erstellung eines jährlichen Monitoringberichtes (je Contracting-Pool), der auf Anfrage auch an die nationale Energieeffizienz-Monitoringstelle zu übermitteln ist.
+(7) Die Energieberater des Bundes sind befugt, Energieausweise im Sinne des Energieausweis-Vorlage-Gesetzes 2012, BGBl. I Nr. 27/2012, für die im Eigentum des Bundes stehenden und von ihm genutzten Gebäude und Räumlichkeiten zu erstellen und die Energieausweisdaten, die den Anforderungen gemäß Abschnitt H der Anlage zum Gebäude- und Wohnungsregistergesetz (GWR-Gesetz), BGBl. I Nr. 125/2009, zu entsprechen haben, der Bundesanstalt Statistik Österreich für die elektronische Registrierung von Energieausweisen im Gebäude- und Wohnungsregister (Energieausweisdatenbank) unmittelbar und unentgeltlich zur Verfügung zu stellen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40164318","since":"2014-01-01"} -->
+
+**Pflichten des Bundes bei Erwerb und Miete von unbeweglichem Vermögen**
+§ 15. (1) Der Bund, vertreten durch das jeweils zuständige Bundesorgan gemäß Anhang II, hat als Träger von Privatrechten beim Erwerb oder der Miete von unbeweglichem Vermögen in Österreich mögliche Auswirkungen auf die Energieeffizienz zu beachten. Insbesondere ist, sofern keine budgetären oder technischen Gründe entgegenstehen, beim Erwerb und der Anmietung von Gebäuden oder Gebäudeteilen jenen Objekten der Vorzug zu geben, die über geringere Energieverbrauchswerte oder effiziente Energieerzeugungs- oder -umwandlungsanlagen verfügen.
+(2) Diese Verpflichtung gilt nicht für den Erwerb oder die Anmietung von Gebäuden oder Gebäudeteilen, welche für Zwecke der Landesverteidigung genutzt werden sollen, sofern ihre Anwendung diesen Zwecken entgegensteht.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40164319","since":"2014-01-01"} -->
+
+**Energieeinsparung des Bundes**
+§ 16. (1) Der Bund verpflichtet sich im Zeitraum zwischen dem 1. Jänner 2014 und dem 31. Dezember 2020 Effizienzmaßnahmen an der gesamten beheizten oder gekühlten Gebäudefläche in Österreich, die sich in seinem Eigentum befindet und von ihm genutzt wird, im Umfang von 48,2 GWh durchzuführen. Dies entspricht einer jährlichen Sanierungsquote von 3%. Das Einsparziel soll insbesondere durch folgende Maßnahmen erreicht werden:
+- 1. Energieeinsparcontracting;
+- 2. Energiemanagementmaßnahmen;
+- 3. Sanierungsmaßnahmen.
+(2) Über die Verpflichtung des Abs. 1 hinaus ist der Bund, vertreten durch das jeweils zuständige Bundesorgan gemäß Anhang II, gemeinsam mit der BIG Bundesimmobiliengesellschaft m.b.H. verpflichtet, im Zeitraum zwischen dem 1. Jänner 2014 und dem 31. Dezember 2020 Effizienzmaßnahmen an der gesamten beheizten oder gekühlten Gebäudefläche, die sich im Eigentum der BIG Bundesimmobiliengesellschaft m.b.H. befindet und von einem Bundesorgan gemäß Anhang II genutzt wird, im Umfang von 125 GWh durchzuführen.
+(3) Das jeweils zuständige Bundesorgan gemäß Anhang II kann für seinen Vollzugsbereich, abweichend von der anteiligen Erfüllung der Bundesgesamtverpflichtung gemäß Abs. 1, auch individuell ab dem Kalenderjahr 2014 jährlich 3% jener Gebäudefläche gemäß Abs. 1 sanieren bzw. Energieeffizienzmaßnahmen durchführen, deren Eigentümer der Bund und deren Verwalter im Sinne des Abs. 1 es ist. Diese Bestimmung gilt sinngemäß auch für die Verpflichtung nach Abs. 2. Ausgenommen von einer Sanierungsverpflichtung sind:
+- 1. Gebäude, die als Teil eines ausgewiesenen Umfelds oder aufgrund ihres besonderen architektonischen oder historischen Werts offiziell geschützt sind, soweit die Einhaltung bestimmter Mindestanforderungen an die Gesamtenergieeffizienz eine unannehmbare Veränderung ihrer Eigenart oder ihrer äußeren Erscheinung bedeuten würde,
+- 2. Gebäude, die sich im Eigentum des Bundes befinden und Zwecken der Landesverteidigung dienen, außer Einzelunterkünfte oder Bürogebäude des Bundesheeres und anderer Bediensteter der Landesverteidigung,
+- 3. Gebäude, die für den Gottesdienst und religiöse Zwecke genutzt werden, sowie
+- 4. Bundesgebäude mit einer Gesamtnutzfläche von 250 m² oder weniger.
+Werden an diesen Gebäuden dennoch Energieeffizienzmaßnahmen vorgenommen, die den Vorgaben dieses Bundesgesetzes entsprechen, sind diese auf die Energieeffizienzverpflichtung des Bundes anrechenbar.
+(4) Im Falle der Sanierung von öffentlichen Gebäuden des Bundes sind, sofern kostenwirksam durchführbar und technisch machbar, jene Gebäude vorrangig zu sanieren, die die schlechteste Gesamtenergieeffizienz aufweisen. Dabei ist in erster Linie auf die im OIB-Dokument zur Definition des Niedrigstenergiegebäudes und zur Festlegung von Zwischenzielen in einem „Nationalen Plan“ gemäß Art. 9 Abs. 3 der Richtlinie 2010/31/EU festgelegten Standards abzustellen.
+(5) Es ist zulässig, dass die vom Bund oder vom jeweils zuständigen Bundesorgan gemäß Anhang II in einem bestimmten Jahr durch Effizienzmaßnahmen erzielten Effizienzverbesserungsüberschüsse auf die jährliche Renovierungsquote gemäß Abs. 3 angerechnet werden. Die Anrechnung kann auf die Renovierungsquote der drei vorangegangenen oder drei darauffolgenden Kalenderjahre erfolgen.
+(6) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann durch Verordnung bessere als die in Abs. 4 festgelegten Werte und andere Bezugsgrößen vorsehen.
+(7) Der Bund, vertreten durch das jeweils zuständige Bundesorgan gemäß Anhang II, hat für seinen Verantwortungsbereich:
+- 1. für Gebäude, die sich im Eigentum des Bundes befinden und von ihm genutzt werden, bis 2015,
+- 2. für denkmalgeschützte Gebäude, die sich im Eigentum des Bundes befinden und von ihm genutzt werden, bis 2017;
+- 3. für weitere vom Bund genutzte Gebäude, die im Eigentum der BIG Bundesimmobiliengesellschaft m.b.H. stehen, bis 2019
+einen Maßnahmenplan zu erstellen, der Energieeffizienzmaßnahmen an Bundesgebäuden in obiger Reihenfolge festlegt.
+(8) Im Falle einer Sanierung oder Neuerrichtung von Bundesgebäuden sind, soweit keine technischen oder rechtlichen Gründe entgegenstehen und soweit der Einsatz der jeweiligen Technologie energietechnisch sinnvoll ist, hocheffiziente alternative Systeme im Sinne des Art. 6 Abs. 1 der Richtlinie 2010/31/EU für die Deckung des Warmwasser-, Raumwärme- und Strombedarfs zu installieren. Diese Maßnahmen sind im Falle ihrer effizienzmäßigen Gleichwertigkeit auf das Ziel gemäß Abs. 1 anrechenbar.
+(9) Scheidet ein Gebäude, das gemäß Abs. 3 unter die Verpflichtung des Bundes zur Setzung von Energieeffizienzmaßnahmen fällt, aus dem Gebäudebestand des Bundes aus (Abriss, Verkauf oder Außerdienststellen) und wird es in einem der zwei darauffolgenden Jahre durch ein neues Gebäude oder durch die intensivere Nutzung anderer Gebäude ersetzt, so ist diese Maßnahme ebenfalls auf die Zielvorgaben des Bundes gemäß Abs. 1 anzurechnen.
+(10) Nach dem 31. Dezember 2018 haben neuerrichtete Gebäude, die vom Bund als Eigentümer genutzt werden, den Standard von Niedrigstenergiegebäuden zu erfüllen.
+(11) Der Bund hat für alle, in seinem Eigentum stehenden, Gebäude einen Energieausweis im Sinne des Energieausweis-Vorlage-Gesetzes 2012 nach folgendem Zeitplan erstellen zu lassen:
+- 1. für Gebäude, die von den Bundesdienststellen gemäß Anhang II verwaltet werden, bis 2015;
+- 2. für Gebäude, die von sonstigen Bundesdienststellen verwaltet werden, bis 2017;
+- 3. für weitere vom Bund genutzte Gebäude, die im Eigentum der BIG Bundesimmobiliengesellschaft m.b.H. stehen, bis 2019.
+(12) Das jeweils zuständige Bundesorgan gemäß Anhang II hat innerhalb der Geltungsdauer des Ausweises über die Gesamtenergieeffizienz der Gebäude, deren Eigentümer es ist, den im Ausweis enthaltenen Empfehlungen nach Möglichkeit nachzukommen.
+(13) Die Bundesregierung hat bis Ende 2015 zur Erfüllung ihrer Sanierungsverpflichtung gemäß Abs. 3 für die gemäß Abs. 1 und Abs. 2 Verpflichteten verbindliche Leitlinien für bauökologisch vorbildhafte Sanierungen zu erstellen. Diese Leitlinien sollen insbesondere einer Lebenszyklusbetrachtung, der Verwendung bauökologisch vorbildhafter Materialien sowie Anforderungen an eine gesundheitlich unbedenkliche Innenraumluftqualität Rechnung tragen.
