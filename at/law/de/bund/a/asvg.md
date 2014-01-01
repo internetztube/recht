@@ -268,19 +268,21 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (3) Die Pflichtversicherung der Vorstandsmitglieder (Geschäftsleiter), der Versicherungsvertreter und der Beiratsmitglieder (§ 8 Abs. 1 Z 3 lit. e) sowie der im § 8 Abs. 1 Z 3 lit. j genannten Personen beginnt mit der Erteilung der amtlichen Bewilligung zur Ausübung der versicherungspflichtigen Tätigkeit bzw. der Bestellung zum öffentlichen Verwalter, Vorstandsmitglied (Geschäftsleiter), Versicherungsvertreter, Kommissions- oder Beiratsmitglied.
 (4) Die Pflichtversicherung der Angehörigen der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie (§ 8 Abs. 1 Z. 3 lit. d) beginnt mit dem Tage der Aufnahme der versicherungspflichtigen Tätigkeit.
 (5) Die Pflichtversicherung der in den §§ 4 Abs. 1 Z 11 und 12 und 8 Abs. 1 Z 1 lit. c und e, Z 3 lit. h, i und l sowie Z 4 und 5 bezeichneten Personen und der Personen, die in einer Einrichtung untergebracht sind, die der Rehabilitation, Gesundheitsvorsorge oder Beschäftigungstherapie dient (§ 8 Abs. 1 Z 3 lit. c und m), und die Krankenversicherung der nach § 9 einbezogenen Personen beginnt mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet. Das Nähere hinsichtlich der Krankenversicherung der nach § 9 einbezogenen Personen wird durch die Verordnung über die Einbeziehung geregelt.
+(5a) Die Pflichtversicherung der im § 8 Abs. 1 Z 1 lit. d bezeichneten Personen beginnt mit dem Tag, ab dem das Rehabilitationsgeld (§ 143a) gebührt.
 (6) Die Krankenversicherung der Pensionisten (§ 8 Abs. 1 Z 1 lit. a, b und d) beginnt mit dem Tage des Anfalls der Pension, die Krankenversicherung der Übergangsgeldbezieher (§ 8 Abs. 1 Z 1 lit. a) beginnt mit dem Tage, ab dem das Übergangsgeld gebührt.
 (6a) Die Krankenversicherung der KinderbetreuungsgeldbezieherInnen (§ 8 Abs. 1 Z 1 lit. f) beginnt mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
 (6b) Die Pensionsversicherung nach § 8 Abs. 1 Z 2 beginnt
 - 1. bei den in lit. a genannten Personen mit dem Tag, ab dem Wochengeld bezogen wird;
 - 2. bei den in lit. b genannten Personen mit dem Tag, ab dem die Geldleistung bezogen wird oder die Notstandshilfe ausschließlich wegen Anrechnung des Einkommens des Partners/der Partnerin nicht bezogen wird;
-- 3. bei den in lit. c genannten Personen mit dem Tag, ab dem Krankengeld bezogen wird;
+- 3. bei den in lit. c genannten Personen mit dem Tag, ab dem Krankengeld oder Rehabilitationsgeld bezogen wird;
 - 4. bei den in lit. d genannten Personen mit dem Tag, an dem der Präsenz- oder Ausbildungsdienst angetreten wird;
 - 5. bei den in lit. e genannten Personen mit dem Tag, an dem der Zivildienst oder Auslandsdienst angetreten wird;
 - 6. bei den in lit. f genannten Personen mit dem Tag, ab dem Übergangsgeld bezogen wird;
 - 7. bei den in lit. g genannten Personen
   - a) mit dem der Geburt des Kindes folgenden Kalendermonat,
   - b) mit dem Kalendermonat, in dem die Annahme an Kindes Statt oder die Übernahme der unentgeltlichen Pflege erfolgt;
-- 8. bei den in lit. h genannten Personen mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet.
+- 8. bei den in lit. h genannten Personen mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet;
+- 9. bei den in lit. j genannten Personen mit dem Tag, ab dem das aliquote Pflegekarenzgeld bezogen wird.
 (7) Wurde ein Antrag auf Zuerkennung einer Pension gestellt, deren Bezug die Krankenversicherung nach § 8 Abs. 1 Z. 1 lit. a, b oder d dieses Bundesgesetzes oder nach § 1 Abs. 1 Z 18 B-KUVG begründet, so hat der in Betracht kommende Pensionsversicherungsträger bzw. Träger der zusätzlichen Pensionsversicherung zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist sowohl dem Antragsteller als auch dem zuständigen Träger der Krankenversicherung zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
 
 ## § 11
@@ -339,7 +341,8 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 - 10. wenn sie gemäß § 4 Abs. 1 Z 12 als ehemalige Militärpersonen auf Zeit versichert sind;
 - 11. wenn sie am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigt waren und ihr Beschäftigungsverhältnis zu den Österreichischen Bundesbahnen oder zu einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen oder zu einer Rechtsnachfolgerin eines dieser Unternehmen, oder zu einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, oder zu einem Unternehmen, auf das ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges übergegangen sind, keine Anwartschaft auf Ruhe- und Versorgungsgenüsse begründet;
 - 12. wenn sie nach § 8 Abs. 1 Z 2 lit. h als Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) versichert sind;
-- 13. wenn sie nach § 8 Abs. 1 Z 2 lit. i als zur Fremdsprachenassistenz bestellte Personen versichert sind.
+- 13. wenn sie nach § 8 Abs. 1 Z 2 lit. i als zur Fremdsprachenassistenz bestellte Personen versichert sind;
+- 14. wenn sie nach § 8 Abs. 1 Z 2 lit. j als BezieherInnen eines aliquoten Pflegekarenzgeldes nach § 21c des Bundespflegegeldgesetzes versichert sind.
 (2) Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden gesetzlichen Interessenvertretungen und des Hauptverbandes (§ 31) durch Verordnung die Berufsgruppen bezeichnen, welche nach Abs. 1 zur Pensionsversicherung der Angestellten zugehörig sind. Diese Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 (3) Über den im Abs. 1 bezeichneten Personenkreis hinaus gehören auch Arbeiter, die eine besondere Fachausbildung aufweisen und entsprechend dieser Ausbildung in gehobener Verwendung stehen, zur Pensionsversicherung der Angestellten. Das Bundesministerium für soziale Verwaltung stellt durch Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, die Personengruppen fest, bei denen diese Voraussetzungen zutreffen.
 (4) Zur Pensionsversicherung der Angestellten gehören ferner die Vertragsbediensteten öffentlich-rechtlicher Körperschaften, die nach den für sie geltenden Entlohnungsvorschriften in ein Entlohnungsschema eingereiht sind, das einen gleichartigen Kreis von Bediensteten wie ein im Abs. 1 Z. 2 bezeichnetes Entlohnungsschema erfaßt.
@@ -466,6 +469,7 @@ Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzu
 
 **Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege naher Angehöriger**
 § 18b. (1) Personen, die einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter erheblicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung pflegen, können sich, solange sie während des Zeitraumes dieser Pflegetätigkeit ihren Wohnsitz im Inland haben, in der Pensionsversicherung selbstversichern. Je Pflegefall kann nur eine Person selbstversichert sein. Die Pflege in häuslicher Umgebung wird durch einen zeitweiligen stationären Pflegeaufenthalt der pflegebedürftigen Person nicht unterbrochen.
+(1a) Die Selbstversicherung ist für die Zeit einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. j auf Grund des Bezuges eines aliquoten Pflegekarenzgeldes ausgeschlossen.
 (2) Die Selbstversicherung beginnt mit dem Zeitpunkt, den die pflegende Person wählt, frühestens mit dem ersten Tag des Monats, in dem die Pflege aufgenommen wird, spätestens jedoch mit dem Monatsersten, der dem Tag der Antragstellung folgt.
 (3) Die Selbstversicherung endet mit dem Ende des Kalendermonats,
 - 1. in dem die Pflegetätigkeit oder eine sonstige Voraussetzung nach Abs. 1 weggefallen ist oder
@@ -1026,13 +1030,13 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 
 **Form der Meldungen**
 § 41. (1) Die Meldungen nach § 33 Abs. 1 und 2 sowie nach § 34 Abs. 1 sind mittels elektronischer Datenfernübertragung in den vom Hauptverband festgelegten einheitlichen Datensätzen (§ 31 Abs. 4 Z 6) zu erstatten.
-(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 152/2004 und BGBl. I Nr. 31/2004)
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 31/2004 und BGBl. I Nr. 152/2004)
 (3) Das Einlangen der Meldungen ist mittels elektronischer Datenfernübertragung zu bestätigen.
-(4) Meldungen dürfen nur dann außerhalb elektronischer Datenfernübertragung ordnungsgemäß erstattet werden, soweit dies in Richtlinien des Hauptverbandes (§ 31 Abs. 5 Z 29) vorgesehen ist. Diese Richtlinien haben
-- 1. andere Meldungsarten insbesondere dann zuzulassen,
+(4) Meldungen außerhalb elektronischer Datenfernübertragung gelten nur dann als erstattet, wenn sie gemäß den Richtlinien nach § 31 Abs. 5 Z 29 erfolgen. Diese Richtlinien haben
+- 1. andere Meldungsarten – mit Ausnahme von Meldungen in Papierform durch juristische Personen und eingetragene Personengesellschaften – insbesondere dann zuzulassen,
   - a) wenn eine Meldung mittels Datenfernübertragung für Betriebe unzumutbar ist;
   - b) wenn die Meldung nachweisbar durch unverschuldeten Ausfall eines wesentlichen Teiles der Datenfernübertragungseinrichtung technisch ausgeschlossen war;
-- 2. eine Reihenfolge anderer Meldungsarten festzulegen, wobei nachrangige Meldungsarten nur dann zuzulassen sind, wenn vorrangige für den Dienstgeber wirtschaftlich unzumutbar sind;
+- 2. eine Reihenfolge anderer Meldungsarten – mit Ausnahme von Meldungen in Papierform durch juristische Personen und eingetragene Personengesellschaften – festzulegen, wobei nachrangige Meldungsarten nur dann zuzulassen sind, wenn vorrangige für den Dienstgeber wirtschaftlich unzumutbar sind;
 - 3. für die Mindestangaben-Anmeldung nach § 33 Abs. 1a Z 1 auch die telefonische Meldung und die Meldung mit Telefax vorzusehen.
 (5) Zwei Abschriften der bestätigten, vollständigen An(Ab)meldung sind dem Dienstgeber zu übermitteln. Eine Abschrift ist vom Dienstgeber unverzüglich an den Dienstnehmer weiterzugeben.
 (6) Die Meldung nach § 35 Abs. 4 lit. c wird bei Personen, die dem Dienstleistungsscheckgesetz unterliegen, durch die Übermittlung des Dienstleistungsschecks sowie eines allfälligen Beiblattes im Sinne des § 3 Abs. 3 DLSG erfüllt.
@@ -1300,13 +1304,17 @@ der allgemeinen Beitragsgrundlage.
 § 52. (1) Für Teilversicherte nach § 7 ist in den Versicherungen, in die sie einbezogen sind, unbeschadet der Sondervorschriften des § 71, als allgemeiner Beitrag der nach § 51 Abs. 1 in Betracht kommende Hundertsatz von deren allgemeiner Beitragsgrundlage zu entrichten. In der Unfallversicherung der öffentlichen Verwalter (§ 7 Z. 3 lit. c) ist der Beitrag zur Gänze vom Versicherten zu tragen. Im übrigen gilt für die Aufteilung der Beiträge zwischen Versicherten und Dienstgebern § 51 Abs. 3 unbeschadet der Sondervorschriften des § 53.
 (2) Für Teilversicherte nach § 8 Abs. 1 Z. 4 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 6 lit. a) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. f bzw. Z. 2 festgesetzt ist; diese Beiträge sind zur Gänze vom Bund bzw. vom jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes zu tragen.
 (3) Für Teilversicherte nach § 8 Abs. 1 Z 1 lit. e sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 7) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. a bzw. Z 3 festgesetzt ist; diese Beiträge sind zur Gänze aus Mitteln des Bundesministeriums für Landesverteidigung und Sport zu tragen.
-(4) Die Beiträge für Teilversicherte nach § 8 Abs. 1 Z 2 sind mit 22,8% der Beitragsgrundlage (§ 44 Abs. 1 Z 11 bis 18) zu bemessen. Diese Beiträge sind zu tragen
+(3a) Für Teilversicherte nach § 8 Abs. 1 Z 5 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 20) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. b bzw. Z 3 festgesetzt ist; diese Beiträge sind zur Gänze aus Mitteln der BauarbeiterUrlaubs- und Abfertigungskasse zu tragen.
+(4) Die Beiträge für Teilversicherte nach § 8 Abs. 1 Z 2 sind mit 22,8% der Beitragsgrundlage (§ 44 Abs. 1 Z 11 bis 19) zu bemessen. Diese Beiträge sind zu tragen
 - 1. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. a, c, d sublit. aa sowie lit. e und f vom Bund;
 - 2. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. b vom Arbeitsmarktservice;
 - 2a. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. d sublit. bb aus Mitteln des Bundesministeriums für Landesverteidigung;
 - 3. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. g zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes;
 - 4. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. h wie in § 51 Abs. 3 Z 2, wobei als Dienstgeber die Universität (Universität der Künste) gilt, der die versicherte Person angehört;
-- 5. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. i wie in § 51 Abs. 3 Z 2, wobei als Dienstgeber das Bundesministerium für Unterricht, Kunst und Kultur gilt.
+- 5. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. i wie in § 51 Abs. 3 Z 2, wobei als Dienstgeber das Bundesministerium für Unterricht, Kunst und Kultur gilt;
+- 6. für Teilversicherte nach § 8 Abs. 1 Z 2 lit. j
+  - a) aus Mitteln des Bundes für Pflegegeldaufwendungen, wenn es sich um Fälle des § 21c Abs. 1 des Bundespflegegeldgesetzes handelt;
+  - b) aus Mitteln des Bundes, wenn es sich um Fälle des § 21c Abs. 3 des Bundespflegegeldgesetzes handelt.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40154344","since":"2014-01-01","amended_by":"BGBl. I Nr. 187/2013"} -->
@@ -2857,7 +2865,8 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - 3. solange der Versicherte auf Grund gesetzlicher oder vertraglicher Bestimmungen Anspruch auf Weiterleistung von mehr als 50 v. H. der vollen Geld- und Sachbezüge (§ 49 Abs. 1) vor dem Eintritt der Arbeitsunfähigkeit hat; besteht ein Anspruch auf Weiterleistung von 50 v. H. dieser Bezüge, so ruht das Krankengeld zur Hälfte; Folgeprovisionen gelten nicht als weitergeleistete Bezüge;
 - 4. solange dem Versicherten ein Übergangsgeld (§§ 199 oder 306) gewährt wird;
 - 5. solange der Versicherte Zivildienst im Sinne des Zivildienstgesetzes oder einen Auslandsdienst gemäß § 12b des Zivildienstgesetzes leistet;
-- 6. solange der/die Versicherte Ausbildungsdienst nach dem Wehrgesetz 2001 leistet, ab dem 13. Monat des Ausbildungsdienstes.
+- 6. solange der/die Versicherte Ausbildungsdienst nach dem Wehrgesetz 2001 leistet, ab dem 13. Monat des Ausbildungsdienstes;
+- 7. solange dem/der Versicherten Pflegekarenzgeld nach § 21c des Bundespflegegeldgesetzes gewährt wird, in der Höhe des Pflegekarenzgeldes nach § 21c des Bundespflegegeldgesetzes.
 (2) Das Ruhen nach Abs. 1 Z. 1 tritt nicht ein, wenn die Arbeitsunfähigkeit innerhalb einer Woche nach Beginn gemeldet wird. In Fällen, in denen die persönlichen Verhältnisse des Anspruchsberechtigten oder das Vorliegen besonderer Gründe für die nicht rechtzeitige Meldung der Arbeitsunfähigkeit es gerechtfertigt erscheinen lassen, ist das Krankengeld auch für die zurückliegende Zeit zu gewähren.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 676/1991)
 (4) Besteht ein mehrfacher Anspruch auf Krankengeld, so ist Abs. 1 Z. 3 nur auf die Versicherung anzuwenden, die auf einem Beschäftigungsverhältnis beruht, aus dem der Versicherte Anspruch auf Fortbezug von mindestens 50 v. H. der vollen Geld- und Sachbezüge (§ 49 Abs. 1) hat.
@@ -3133,7 +3142,8 @@ An die Stelle des in der Z 1 genannten Betrages tritt ab 1. Jänner eines jeden 
 § 166. (1) Der Anspruch auf Wochengeld ruht,
 (Anm.: Z 1 aufgehoben durch BGBl. Nr. 676/1991)
 - 2. solange die Versicherte auf Grund gesetzlicher oder vertraglicher Bestimmungen Anspruch auf Fortbezug von mehr als 50 v. H. der vollen Geld- und Sachbezüge (§ 49 Abs. 1) hat; besteht ein Anspruch auf Weiterleistung von 50 v. H. dieser Bezüge, so ruht das Wochengeld zur Hälfte. Urlaubsentschädigungen, Urlaubsabfindungen und Kündigungsentschädigungen gemäß § 11 Abs. 2 gelten nicht als weitergeleistete Bezüge. § 143 Abs. 1 Z 3 letzter Satz und Abs. 5 gelten entsprechend.
-- 3. solange die Versicherte während des Anspruches auf Wochengeld eine Erwerbstätigkeit ausübt, in der Höhe des aus dieser Erwerbstätigkeit erzielten Einkommens.
+- 3. solange die Versicherte während des Anspruches auf Wochengeld eine Erwerbstätigkeit ausübt, in der Höhe des aus dieser Erwerbstätigkeit erzielten Einkommens;
+- 4. solange der Versicherten Pflegekarenzgeld nach § 21c des Bundespflegegeldgesetzes gewährt wird, in der Höhe des Pflegekarenzgeldes nach § 21c des Bundespflegegeldgesetzes.
 (2) Zeiten, für die der Anspruch auf Wochengeld gemäß Abs. 1 Z. 2 zur Gänze ruht, werden auf die Höchstdauer des Anspruches auf Wochengeld nicht angerechnet.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 676/1991)
 
