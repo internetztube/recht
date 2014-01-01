@@ -147,10 +147,10 @@ Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkei
 (2) Die Zeugnisse gemäß Abs. 1 sind entsprechend den Anlagen 1 und 2 zu diesem Bundesgesetz auf den für öffentliche Schulen vorgesehenen Unterdruckpapieren zu gestalten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40009439","since":"2000-09-01","amended_by":"BGBl. I Nr. 52/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40150795","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Verfahrensvorschriften**
-§ 10. Auf das Verfahren betreffend die Zulassung zur Berufsreifeprüfung, die Anerkennung von Prüfungen und die Berufung gegen eine nicht bestandene Teilprüfung der Berufsreifeprüfung sind die §§ 70 und 71 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, mit der Maßgabe anzuwenden, daß die Berufung innerhalb von zwei Wochen mit einem begründeten Berufungsantrag beim Vorsitzenden der Prüfungskommission einzubringen ist.
+§ 10. Auf das Verfahren betreffend die Zulassung zur Berufsreifeprüfung, die Anerkennung von Prüfungen und ein Widerspruch gegen eine nicht bestandene Teilprüfung der Berufsreifeprüfung sind die §§ 70 und 71 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, mit der Maßgabe anzuwenden, daß ein Widerspruch innerhalb von zwei Wochen mit einem begründeten Widerspruchsantrag beim Vorsitzenden der Prüfungskommission einzubringen ist.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40128631","since":"2011-05-21","amended_by":"BGBl. I Nr. 32/2011"} -->
