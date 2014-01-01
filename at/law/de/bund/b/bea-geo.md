@@ -67,7 +67,7 @@ language_status: "official"
 § 5. Werden dem Vorsitzenden Umstände bekannt, welche die Enthebung eines Mitgliedes rechtfertigen oder erforderlich machen (§ 141 Abs. 6 ArbVG), so hat er dies dem Bundesminister für Arbeit und Soziales unverzüglich bekanntzugeben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40139033","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40154963","since":"2014-01-01","amended_by":"BGBl. II Nr. 242/2013"} -->
 
 **Verfahren**
 § 6. (1) Das Verfahren vor dem Bundeseinigungsamt wird auf schriftlichen Antrag einer Partei, das Verfahren auf Aberkennung der Kollektivvertragsfähigkeit (§ 1 Abs. 1 Z 1) wird auch von Amts wegen eingeleitet und durchgeführt.
@@ -78,7 +78,7 @@ language_status: "official"
 (6) Über die Verhandlung und die Beschlüsse des Senates ist eine Niederschrift zu führen, die den wesentlichen Gang der Verhandlung und den Wortlaut der Beschlüsse festhält. Der Senatsvorsitzende hat für die Beiziehung eines Schriftführers Sorge zu tragen. Die Niederschrift ist vom Senatsvorsitzenden und vom Schriftführer zu unterzeichnen.
 (7) Der Senatsvorsitzende hat für die ordnungsgemäße schriftliche Ausfertigung eines Beschlusses und seiner Begründung zu sorgen.
 (8) Die Verhandlung ist nicht öffentlich. Der Verhandlung können Sachverständige und Auskunftspersonen beigezogen werden.
-(9) Gegen die Entscheidung des Bundeseinigungsamtes ist eine Berufung nicht zulässig.
+(9) Gegen einen Bescheid des Bundeseinigungsamtes kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 (10) Auf das Verfahren vor dem Bundeseinigungsamt ist, soweit das ArbVG nicht anderes bestimmt, das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG) anzuwenden.
 
 ## § 7
