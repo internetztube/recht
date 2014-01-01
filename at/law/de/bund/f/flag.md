@@ -804,7 +804,8 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR40148904","since":"2014-01-01"} -->
 
-§ 42a. Das Bundesministerium für Familie, Jugend und Konsumentenschutz kann die Arbeitslöhne bestimmter Dienstnehmer von der Beitragsgrundlage für den Dienstgeberbeitrag zum Ausgleichsfonds für Familienbeihilfen ausnehmen, wenn die Dienstnehmer von einem Dienstgeber im Ausland zur Dienstleistung in das Inland entsendet wurden oder die Dienstnehmer von einem Dienstgeber im Inland zur Dienstleistung in das Ausland entsendet wurden und die Dienstnehmer vom Anspruch auf die Familienbeihilfe gemäß § 4 ausgeschlossen sind.
+§ 42a. (1) Das Bundesministerium für Familie, Jugend und Konsumentenschutz kann die Arbeitslöhne bestimmter Dienstnehmer von der Beitragsgrundlage für den Dienstgeberbeitrag zum Ausgleichsfonds für Familienbeihilfen ausnehmen, wenn die Dienstnehmer von einem Dienstgeber im Ausland zur Dienstleistung in das Inland entsendet wurden oder die Dienstnehmer von einem Dienstgeber im Inland zur Dienstleistung in das Ausland entsendet wurden und die Dienstnehmer vom Anspruch auf die Familienbeihilfe gemäß § 4 ausgeschlossen sind.
+(2) Über Beschwerden gegen Bescheide nach Abs. 1 entscheidet das Verwaltungsgericht des Bundes für Finanzen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40115693","since":"2010-07-01","amended_by":"BGBl. I Nr. 9/2010"} -->
