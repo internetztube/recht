@@ -80,10 +80,10 @@ language_status: "official"
 (4) Für die Einlösung im Inland zahlbarer Wertpapiere, für die Einlösung von Zins- oder Gewinnanteilscheinen, für die Behebung von Erneuerungsscheinen, für den Umtausch von Wertpapieren bei Konvertierungen und von Interimsscheinen gegen endgültige Stücke, sowie für alle sonstigen, nicht im Abs. 1 angeführten Umsatzgeschäfte sind keine Gebühren zu entrichten; allfällige Barauslagen sind zu vergüten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40023286","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40155640","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Berechnung der Gebühren, Stundung.**
-§ 6. (1) Die Gebühren (§§ 4 und 5) sind von der Verwahrungsabteilung zu berechnen. Einem Berichtigungsantrag kann der Leiter der Verwahrungsabteilung selbst stattgeben, wenn es sich um eine offenbare Unrichtigkeit handelt; sonst entscheidet der Präsident des Oberlandesgerichtes. Im übrigen gilt § 7 des Gerichtlichen Einbringungsgesetzes 1962 entsprechend.
+§ 6. (1) Die Gebühren (§§ 4 und 5) sind von der Verwahrungsabteilung zu berechnen und aus Anlass einer Ausfolgung dem Verwahrschaftsgericht bekannt zu geben.
 (2) Das Verwahrschaftsgericht hat festzustellen, ob eine Befreiung von den Gebühren (§ 1 Abs. 3 und 4) besteht.
 (3) Auf Antrag kann das Verwahrschaftsgericht auch die Stundung der Gebühren bewilligen, wenn die Einbringung mit einer besonderen Härte für den Zahlungspflichtigen verbunden wäre und angemessene Sicherheit geleistet wird. Ferner ist die Stundung von Amts wegen zu bewilligen, wenn dies die Ausfolgung eines Verwahrnisses an einen Vollstrecker zur Vornahme einer Exekutionshandlung erfordert.
 (4) In den Fällen der Abs. 2 und 3 entscheidet das Verwahrschaftsgericht in dem Verfahren, in welchem über die Ausfolgung zu entscheiden ist. Von der Entscheidung ist die Verwahrungsabteilung zu verständigen.
@@ -96,11 +96,10 @@ language_status: "official"
 (2) Mit dem Erlag wird an dem Verwahrnis ein Pfandrecht für die Gebühren und Barauslagen im Range des Erlagstages begründet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40023288","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40155641","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Einbringung der Gebühren.**
-§ 8. (1) Die Gebühren und Barauslagen sind bei der Ausfolgung zu entrichten. Vor Berichtigung der Gebühren und Barauslagen darf der verwahrte Gegenstand – außer im Falle des § 1 Abs. 2 – nur ausgefolgt werden, wenn das Verwahrschaftsgericht die Befreiung von der Gebühr festgestellt oder eine Stundung der Gebühr bewilligt hat (§ 6 Abs. 2 und 3).
-(2) Für die Einbringung von Gebühren und Barauslagen, soweit sie nicht nach Abs. 1 unmittelbar entrichtet werden, gelten die Vorschriften des Gerichtlichen Einbringungsgesetzes 1962 entsprechend.
+§ 8. Die Gebühren und Barauslagen sind bei der Ausfolgung zu entrichten. Vor Berichtigung der Gebühren und Barauslagen darf der verwahrte Gegenstand – außer im Falle des § 1 Abs. 2 – nur ausgefolgt werden, wenn das Verwahrschaftsgericht die Befreiung von der Gebühr festgestellt oder eine Stundung der Gebühr bewilligt hat (§ 6 Abs. 2 und 3).
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40023290","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
