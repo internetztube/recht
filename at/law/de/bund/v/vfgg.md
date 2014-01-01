@@ -345,12 +345,12 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40147819","since":"2014-01-01"} -->
 
-§ 33. Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung einer Frist kann nur in den Fällen der Art. 144 und 144a B-VG stattfinden. Über einen solchen Antrag entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
+§ 33. Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung einer Frist kann nur in den Fällen des Art. 144 B-VG stattfinden. Über einen solchen Antrag entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40147820","since":"2014-01-01"} -->
 
-§ 34. Eine Wiederaufnahme des Verfahrens kann nur in den Fällen der Art. 137, 143, 144 und 144a B-VG stattfinden. Über ihre Zulässigkeit entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
+§ 34. Eine Wiederaufnahme des Verfahrens kann nur in den Fällen der Art. 137, 143 und 144 B-VG stattfinden. Über ihre Zulässigkeit entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40147821","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -562,12 +562,6 @@ die Zuständigkeit abgelehnt haben (verneinender Kompetenzkonflikt), kann nur vo
 
 § 59. (1) Das Erkenntnis des Verfassungsgerichtshofes hat auszusprechen, ob der ganze Inhalt der Verordnung oder bestimmte Stellen derselben als gesetzwidrig aufgehoben werden.
 (2) Das Erkenntnis ist auch der Verwaltungsbehörde, die die Verordnung erlassen hat, und der zuständigen obersten Verwaltungsbehörde des Bundes oder des Landes zuzustellen. Lautet es auf Aufhebung, so muss in der gemäß Art. 139 Abs. 5 B-VG zu erlassenden Kundmachung zum Ausdruck gebracht werden, dass die Verordnung oder bestimmte Stellen derselben durch das genau zu bezeichnende Erkenntnis des Verfassungsgerichtshofes aufgehoben worden ist bzw. sind.
-
-## § 60
-<!-- {"label":"§ 60","id":"NOR40221568","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
-
-§ 60. (1) Das Erkenntnis des Verfassungsgerichtshofes ist dem Antragsteller unverzüglich zuzustellen. Wenn den Antrag ein Gericht (ein unabhängiger Verwaltungssenat, das Bundesvergabeamt) gestellt hatte, so ist das Verfahren von diesem sofort weiterzuführen. Bei der Entscheidung der anhängigen Rechtssache ist das Gericht (der unabhängige Verwaltungssenat, das Bundesvergabeamt) an die Rechtsanschauung gebunden, die der Verfassungsgerichtshof in dem Erkenntnis über die Gesetzmäßigkeit der Verordnung ausgesprochen hat.
-(2) Das Erkenntnis des Verfassungsgerichtshofes ist auch der Behörde, die die Verordnung erlassen hatte, zuzustellen. Lautet es auf Aufhebung einer Verordnung, so muss in der nach Art. 139 Abs. 5 B-VG zu erlassenden Kundmachung zum Ausdruck gebracht werden, dass die Verordnung durch das genau zu bezeichnende Erkenntnis des Verfassungsgerichtshofes aufgehoben worden ist.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40147888","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
