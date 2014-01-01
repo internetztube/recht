@@ -294,11 +294,11 @@ erst nach seiner Einstufung in diese Verwendungsgruppe, ist sein Vorrückungssti
 (5) Bei der Bemessung der Bezüge gemäß Abs. 1 erster Satz ist für jene Beamte, für die gesetzlich keine Wochenarbeitszeit festgelegt ist, von der Erfüllung der Dienstpflichten im Ausmaß der durchschnittlichen Auslastung durch die hauptberufliche Funktion auszugehen. Ist durch die Ausübung des Mandates die vollständige Erfüllung der Dienstpflichten nicht möglich, so verringern sich die Bezüge im selben Ausmaß, um das die durchschnittliche Auslastung unterschritten wird.
 
 ## § 12e
-<!-- {"label":"§ 12e","id":"NOR40133914","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 12e","id":"NOR40159141","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Bezüge bei Teilbeschäftigung und teilweiser Dienstfreistellung**
 § 12e. (1) Einer Beamtin oder einem Beamten,
-- 1. deren oder dessen regelmäßige Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt worden ist, oder
+- 1. deren oder dessen regelmäßige Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 herabgesetzt worden ist, oder
 - 2. der oder dem unter anteiliger Kürzung der Bezüge eine Dienstfreistellung gemäß § 78a Abs. 1 oder § 78d Abs. 1 Z 2 BDG 1979 gewährt wurde, oder
 - 3. die oder der eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt,
 gebührt der Monatsbezug in dem Ausmaß, das dem Anteil der herabgesetzten Wochendienstzeit an der für eine Vollbeschäftigung vorgesehenen Dienstzeit entspricht. Wird das Ausmaß der Dienstfreistellung nicht einheitlich für alle Wochen eines Kalendervierteljahres festgelegt, ist für das Ausmaß der Kürzung der Monatsdurchschnitt des jeweiligen Kalendervierteljahres heranzuziehen.
@@ -470,10 +470,10 @@ erst nach dem ersten Arbeitstag eines Kalendermonats den Dienst wieder an, so ge
 (8) Der Bundeskanzler hat, soweit ihm eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereich sämtlicher Bundesdienststellen gewährleistet ist.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40093418","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 15a","id":"NOR40159143","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 § 15a. (1) Für Zeiträume, in denen
-- 1. die regelmäßige Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist oder
+- 1. die regelmäßige Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 herabgesetzt ist oder
 - 2. der Beamte eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt,
 gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 15 Abs. 1 Z 1 und 3 bis 5 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 15 Abs. 6 mit dem Wirksamwerden einer Maßnahme nach den Z 1 oder 2.
 (2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 oder 2 gilt.
@@ -749,7 +749,7 @@ bleiben außer Betracht. Liegen die Voraussetzungen der Z 1 für einen länger a
 (3) Ist im Zuge der Anmietung einer Wohnung im Sinne des § 21c Abs. 1 eine Kaution zu hinterlegen, kann dem Beamten auf seinen Antrag ein Vorschuss bis zur Höhe der ortsüblichen Kaution gezahlt werden. Diesen Vorschuss hat der Beamte in allen Fällen längstens binnen 30 Tagen nach Enden der Verwendung am ausländischen Dienstort oder, wenn das Mietverhältnis früher endet, binnen 30 Tagen nach Enden des Mietverhältnisses zur Gänze zurück zu zahlen. Die Rückzahlung des ausgezahlten Vorschusses zuzüglich allenfalls erzielter Zinserträge hat entweder in jener Währung zu erfolgen, in der die Kaution entrichtet wurde, oder, wenn dies unzweckmäßig ist, in Euro zum Gegenwert dieser Währung zum Zeitpunkt der Rückzahlung oder deren Fälligkeit. Kommt der Beamte der Rückzahlungspflicht innerhalb der jeweiligen Frist nicht oder nur teilweise nach, ist der aushaftende Betrag binnen kürzestmöglicher Zeit durch Abzug von den Bezügen des Beamten hereinzubringen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40172446","since":"2013-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40172396","since":"2014-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Pensionsbeitrag**
 § 22. (1) Der Beamte, der Anwartschaft auf Pensionsversorgung hat und auf den Abschnitt XIV des Pensionsgesetzes 1965 nicht anzuwenden ist, hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenussfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -1314,13 +1314,13 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 (4) Erfüllt eine Beamtin oder ein Beamter das Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 erst nach der Ernennung in die Verwendungsgruppe A 1, ist ihre oder seine besoldungsrechtliche Stellung mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend den Abs. 1 bis 3 neu festzusetzen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40138965","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 40a","id":"NOR40159147","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Exekutivdienstliche Tätigkeiten**
 § 40a. (1) Eine ruhegenußfähige Exekutivdienstzulage von 99,2 € gebührt dem Beamten
 - 1. des Höheren Dienstes bei den Landespolizeidirektionen und an Justizanstalten,
 - 2. des rechtskundigen Dienstes beim Bundesministerium für Inneres, welcher gemäß § 5 Abs. 2 Z 3 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt ist,
-- 3. des rechtskundigen Dienstes beim Bundesasylamt, welcher gemäß §°58 Abs. 7 des Asylgesetzes 2005, BGBl. I Nr. 100, zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt ist,
+- 3. des rechtskundigen Dienstes beim Bundesamt für Fremdenwesen und Asyl, der gemäß § 2 Abs. 5 BFA-Einrichtungsgesetz, BGBl. I Nr. 87/2012, von der Direktorin oder vom Direktor des Bundesamtes zur Ausübung von gemäß § 38 Abs. 1 Z 3 bis 5 und Abs. 2, § 39 Abs. 1 und § 44 BFA-Verfahrensgesetz (BFA-VG), BGBl. I Nr. 87/2012, vorgesehener Befehls- und Zwangsgewalt ermächtigt ist,
 solange er im Exekutivdienst oder im wissenschaftlichen oder amtsärztlichen Dienst verwendet wird oder mit Aufgaben der Wirtschaftspolizei betraut ist. Die Exekutivdienstzulage gebührt ebenso, wenn ein solcher Beamter infolge eines in seinem Dienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann.
 (2) Von der Exekutivdienstzulage und dem der Exekutivdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 (3) Für die mit der dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung gebührt
@@ -1338,7 +1338,7 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 (5) Auf die Vergütung nach den Abs. 3 und 4 sind die für Beamte des Exekutivdienstes geltenden Bestimmungen des § 82 Abs. 2 und 4 bis 8 mit der Maßgabe anzuwenden, dass für die im Abs. 3 Z 3 und 4 angeführten Beamten die Bestimmungen für die Beamten der Bundespolizei gelten.
 
 ## § 40b
-<!-- {"label":"§ 40b","id":"NOR40159148","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 40b","id":"NOR40159165","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Vergütung im militärluftfahrttechnischen Dienst**
 § 40b. (1) Den Beamten des Allgemeinen Verwaltungsdienstes gebührt eine monatliche Vergütung, wenn sie
@@ -1361,7 +1361,7 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 4 für den Zeitraum wirksam, für den die Maßnahme nach Z 1 oder 2 gilt.
 
 ## § 40c
-<!-- {"label":"§ 40c","id":"NOR40133932","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 40c","id":"NOR40159149","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen Krankenanstalt**
 § 40c. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Beamten des Allgemeinen Verwaltungsdienstes gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 370,9 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 Krankenanstalten-Arbeitszeitgesetz (KA-AZG), BGBl. I Nr. 8/1997, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 507,0 €.
@@ -1372,7 +1372,7 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütun
   - b) Zeiträume einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung der Bezüge wie die in § 15 Abs. 5 Z 1 und 2 genannten Zeiträume zu behandeln sind.
 (3) Anfall und Einstellung der Vergütung nach Abs. 1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (4) Die Vergütung nach Abs. 1 gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder
 - 3. bei Teilzeitbeschäftigung nach dem VKG
 in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 3 für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
@@ -1496,7 +1496,7 @@ in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Verg
 (4) Die Dienstalterszulage des Universitätsprofessors beträgt 707,9 €.
 
 ## § 50a
-<!-- {"label":"§ 50a","id":"NOR40089000","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 50a","id":"NOR40159151","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Besondere Dienstalterszulage**
 § 50a. (1) Einem Universitätsprofessor, der eine fünfzehnjährige Dienstzeit in dieser Verwendungsgruppe im Dienststand an österreichischen Universitäten aufweist und vier Jahre im Dienststand im Bezug der Dienstalterszulage gemäß § 50 Abs. 4 gestanden ist, gebührt ab dem Zusammentreffen beider Voraussetzungen eine ruhegenußfähige besondere Dienstalterszulage in der Höhe der Dienstalterszulage gemäß § 50 Abs. 4.
@@ -1505,7 +1505,7 @@ in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Verg
 (4) Bei der Berechnung der fünfzehnjährigen Dienstzeit gemäß Abs. 1 sind auch Zeiten heranzuziehen, die
 - 1. in einer vergleichbaren Verwendung an einer Universität eines Staates, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes ist oder
 - 2. nach dem 31. Dezember 1979 in einer vergleichbaren Verwendung an einer Universität des Staates, mit dem das Assoziierungsabkommen vom 29. Dezember 1964, 1229/1964, geschlossen worden ist oder
-- 3. nach dem 1. Juni 2002 in einer vergleichbaren Verwendung an einer Universität der Schweiz (Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, BGBl. III Nr. 133/2002)
+- 3. in einer vergleichbaren Verwendung an einer Universität der Schweiz (Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, BGBl. III Nr. 133/2002)
 zurückgelegt worden sind.
 
 ## § 51
@@ -1570,7 +1570,7 @@ Diese Beträge erhöhen sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der 
 (8) Die in den Abs. 3 und 4 angeführten Beträge erhöhen sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der folgenden Jahre um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Jahr angestiegen ist.
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR40133937","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 53b","id":"NOR40159152","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen Aufgaben im Rahmen einer öffentlichen Krankenanstalt**
 § 53b. (1) Den an der Universität in ärztlicher oder zahnärztlicher Verwendung stehenden Universitätsassistenten und Universitätsdozenten gebührt für ihre Mitwirkung gemäß § 155 Abs. 5 BDG 1979 eine monatliche Vergütung. Die Vergütung beträgt 370,9 €. Diese Vergütung erhöht sich für die Dauer der Wirksamkeit einer Vereinbarung gemäß § 3 Abs. 4 und § 4 KA-AZG, die die nach diesen Bestimmungen zulässigen Arbeitszeitgrenzen voll ausschöpft, auf 507,0 €.
@@ -1581,7 +1581,7 @@ Diese Beträge erhöhen sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der 
   - b) Zeiträume einer Freistellung gemäß § 160 BDG 1979 unter Beibehaltung der Bezüge wie die in § 15 Abs. 5 Z 1 und 2 genannten Zeiträume zu behandeln sind.
 (3) Anfall und Einstellung der Vergütung nach Abs. 1 werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (4) Die Vergütung nach Abs. 1 gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder
 - 3. bei Teilzeitbeschäftigung nach dem VKG
 in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 3 für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
@@ -2095,7 +2095,7 @@ als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichar
 (2) Der mit Leitungsaufgaben teilbetrauten Lehrperson (§ 213a Abs. 1 oder 2 BDG 1979) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 57 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40133947","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 61","id":"NOR40159153","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 61. (1) Überschreitet der Lehrer durch
@@ -2143,7 +2143,7 @@ Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstal
 - 4. Darüber hinaus geleistete Vertretungsstunden sind nach Abs. 8 zu vergüten.
 (10) Die Supplierverpflichtung gilt hinsichtlich des betreffenden Schuljahres als erfüllt, sobald sie weniger als eine Stunde einer zwanzigstündigen Lehrverpflichtung beträgt.
 (11) Stunden einer Aufsichtsführung während der Klausurprüfung im Rahmen einer Reifeprüfung, einer Reife- und Diplomprüfung, einer Diplomprüfung gemäß dem Schulorganisationsgesetz, BGBl. Nr. 242/1962, und einer Abschlussprüfung gelten unter den Voraussetzungen des Abs. 8 erster Satz als Vertretungsstunden im Sinne der Abs. 8 bis 10.
-(12) Auf einen Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt, sind die Abs. 1 bis 11 mit folgenden Abweichungen anzuwenden:
+(12) Auf einen Lehrer, dessen Lehrverpflichtung nach den §§ 50a, 50b oder 50e BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt, sind die Abs. 1 bis 11 mit folgenden Abweichungen anzuwenden:
 - 1. Die herabgesetzte Lehrverpflichtung des Lehrers gilt als wöchentliche Lehrverpflichtung im Sinne des Abs. 1.
 - 2. Für Zeiten, mit denen der Lehrer lediglich das Ausmaß der herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Gehaltes des Lehrers.
 (13) Der Lehrer kann durch Erklärung bewirken, dass Mehrdienstleistungen, die mit einer Vergütung gemäß Abs. 2 (gegebenenfalls in Verbindung mit Abs. 4) abzugelten wären, zur Gänze oder zu einem bestimmten Hundertsatz nicht zu vergüten sind, sondern mit der Zahl von Unterrichtsstunden im Sinne des Abs. 2 (Wochen-Werteinheiten) seinem Zeitkonto gutgeschrieben werden (Teilgutschrift).
@@ -2743,12 +2743,12 @@ Die Verordnung bedarf der Zustimmung des Bundeskanzlers.
 - 2. der Beamte für diesen Nachtdienst anstelle des Zeitguthabens eine Abgeltung beantragt.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40133963","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 83","id":"NOR40159155","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Vergütung für Beamte des Exekutivdienstes**
 § 83. (1) Dem Beamten des Exekutivdienstes gebührt für wachespezifische Belastungen eine monatliche Vergütung. Diese Vergütung beträgt 103,5 €.
 (2) Die Vergütung nach Abs. 1 gebührt dem Beamten des Exekutivdienstes
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt.
 (3) Auf die Vergütung nach Abs. 1 sind anzuwenden:
@@ -3391,7 +3391,7 @@ und dem für die vertretungsweise ausgeübte Funktion vorgesehenen, insgesamt h�
 - 3. für Oberinnen (Pflegevorsteher), Direktorinnen (Direktoren) einer Schule für Gesundheits- und Krankenpflege, und Leitende medizinisch-technische Oberassistentinnen (Leitende medizinisch-technische Oberassistenten) 328,3 €.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40133975","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 112","id":"NOR40159160","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Vergütung für Beamte des Krankenpflegedienstes**
 § 112. (1) Den Beamten des Krankenpflegedienstes gebührt für die mit ihrer Dienstleistung verbundenen besonderen Belastungen eine monatliche Vergütung. Diese Vergütung beträgt
@@ -3401,7 +3401,7 @@ und dem für die vertretungsweise ausgeübte Funktion vorgesehenen, insgesamt h�
 (3) Auf die Vergütung nach Abs. 1 ist § 15 Abs. 1 letzter Satz und Abs. 5 anzuwenden.
 (3a) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (4) Die Vergütung nach Abs. 1 gebührt dem Beamten
-- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a, 50b oder 50e BDG 1979 oder
 - 2. bei Teilzeitbeschäftigung nach dem MSchG oder
 - 3. bei Teilzeitbeschäftigung nach dem VKG
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend von Abs. 3a für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
@@ -3668,7 +3668,7 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. D
 (5) Die Abs. 1 bis 4 sind nur auf jene Beamtinnen und Beamte anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 30. Juni 2013 erfolgt ist.
 
 ## § 113i
-<!-- {"label":"§ 113i","id":"NOR40172448","since":"2013-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 113i","id":"NOR40172424","since":"2014-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Fahrtkostenzuschuss**
 § 113i. (1) Dem Beamten, der im Dezember 2007 Anspruch auf Fahrtkostenzuschuss gemäß § 20b in der bis zum 31. Dezember 2007 geltenden Fassung gehabt hat und die Voraussetzungen hiefür auch am 1. Jänner 2008 unverändert erfüllt hätte, gebührt anstelle des Fahrtkostenzuschusses nach § 20b in der ab 1. Jänner 2008 geltenden Fassung ein Fahrtkostenzuschuss nach Maßgabe der Abs. 2 bis 4.
@@ -5265,7 +5265,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40159172","since":"2013-11-28","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 175","id":"NOR40159171","since":"2014-01-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
