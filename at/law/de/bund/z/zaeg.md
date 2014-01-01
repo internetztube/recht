@@ -452,7 +452,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (3) Der/Die Landeshauptmann/Landeshauptfrau hat im Rahmen des Zulassungsverfahrens
 - 1. ein Gutachten der Gesundheit Österreich GmbH oder eines vergleichbaren Planungsinstituts einzuholen sowie
 - 2. eine begründete Stellungnahme der jeweiligen Landesgesundheitsplattform über das Vorliegen der Kriterien gemäß Abs. 2 zugrundezulegen.
-(4) Parteistellung im Sinne des § 8 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, und das Recht der Beschwerde gemäß Art. 131 Abs. 2 Bundes-Verfassungsgesetz (B-VG), BGBl. Nr. 1/1930, haben auch
+(4) Parteistellung im Sinne des § 8 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, und das Recht der Beschwerde gemäß Art. 132 Abs. 5 sowie Revision gemäß Art. 133 Abs. 8 Bundes-Verfassungsgesetz (B-VG), BGBl. Nr. 1/1930, haben auch
 - 1. die betroffenen Sozialversicherungsträger,
 - 2. die Österreichische Zahnärztekammer sowie
 - 3. die gesetzliche Interessenvertretung privater Krankenanstalten.
@@ -463,7 +463,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 - 3. die Auflagen des Zulassungsbescheids nach erfolglosem Verstreichen einer zur Einhaltung der Auflagen gesetzten Frist nicht eingehalten werden.
 Die Nichteinhaltung von Auflagen gemäß Z 3 ist eine Berufspflichtverletzung.
 (7) Der/Die Landeshauptmann/Landeshauptfrau hat der Österreichischen Zahnärztekammer die Zurücknahme eines Bescheids gemäß Abs. 6 unverzüglich mitzuteilen. Diese hat umgehend die Streichung der Gruppenpraxis aus der Zahnärzteliste durchzuführen.
-(8) Gegen Bescheide gemäß 1, 5 und 6 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 26c
 <!-- {"label":"§ 26c","id":"NOR40120490","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
