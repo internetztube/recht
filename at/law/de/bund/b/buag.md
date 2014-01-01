@@ -210,7 +210,7 @@ tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartscha
 (2) Die in Abs. 1 genannten Urlaubsentgelte bilden im Insolvenzverfahren eine Sondermasse. Aus dieser Sondermasse ist der Rückzahlungsanspruch der Urlaubs- und Abfertigungskasse auf diese Urlaubsentgelte zu berichtigen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40058981","since":"2005-01-01","amended_by":"BGBl. I Nr. 143/2004"} -->
+<!-- {"label":"§ 13a","id":"NOR40153932","since":"2014-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **ABSCHNITT III**
 **ABFERTIGUNGSBESTIMMUNGEN**
@@ -331,7 +331,7 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (3) Die Urlaubs- und Abfertigungskasse, Sachbereich Winterfeiertagsvergütung, hat einen Beitrag an die Gebarung Arbeitsmarktpolitik zu zahlen, der der Summe der Abschläge gemäß Abs. 1 Z 2 in einem Geschäftsjahr entspricht. Der Beitrag ist mit Abschluß des Geschäftsjahres (1. April) zu entrichten.
 
 ## § 13k
-<!-- {"label":"§ 13k","id":"NOR40119896","since":"2011-01-01","amended_by":"BGBl. I Nr. 59/2010"} -->
+<!-- {"label":"§ 13k","id":"NOR40153934","since":"2014-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **Zuschlag für Winterfeiertage**
 § 13k. (1) Der Arbeitgeber hat für jeden Arbeitnehmer in den Zuschlagszeiträumen von April bis November (§ 22 Abs. 4) einen Zuschlag zum Lohn für den Sachbereich der Winterfeiertagsregelung zu entrichten.
@@ -436,7 +436,7 @@ zu fördern.
 (4) Die Urlaubs- und Abfertigungskasse hat der Betrieblichen Vorsorgekasse nach § 33b von den eingehobenen Zuschlägen nach Abs. 3 binnen zwei Wochen nach deren Fälligkeit die Abfertigungsbeiträge zu überweisen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40144374","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
+<!-- {"label":"§ 21a","id":"NOR40153935","since":"2014-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **Zuschlagsentrichtung**
 § 21a. (1) Der Arbeitgeber hat für jeden Arbeitnehmer die gemäß § 21 festgesetzten Zuschläge nach Maßgabe der Abs. 2 bis 8 zu entrichten.
@@ -450,7 +450,7 @@ zu fördern.
 (9) Für überlassene Arbeitnehmer kann der Beschäftiger die Zuschläge entrichten, mit der Wirkung, dass insoweit die Zuschlagspflicht des Überlassers entfällt. Der Beschäftiger hat dabei den Überlasser, die Arbeitnehmer und die Zeiträume, für die die Zuschläge entrichtet werden, eindeutig zu bezeichnen und den der Berechnung der Lohnzuschläge der jeweiligen Arbeitnehmer zugrundeliegenden kollektivvertraglichen Stundenlohn bekannt zu geben. Die entrichteten Zuschläge wirken für den Beschäftiger gegenüber dem Überlasser schuldbefreiend. Soweit der Beschäftiger für überlassene Arbeitnehmer die Zuschläge entrichtet, entfällt seine Haftung gemäß § 14 des Arbeitskräfteüberlassungsgesetzes (AÜG), BGBl. Nr. 196/1988. Der Beschäftiger hat den Überlasser zu informieren, wenn er beabsichtigt, die Lohnzuschläge für überlassene Arbeitnehmer zu entrichten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40153944","since":"2013-07-31","amended_by":"BGBl. I Nr. 137/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40153945","since":"2014-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **ABSCHNITT V**
 **VERFAHRENSVORSCHRIFTEN**
@@ -495,7 +495,7 @@ zu fördern.
 - 3. sein Arbeitsverhältnis betreffende Anzeigen im abgeschlossenen Quartal betreffend Unterschreitung des Grundlohns gemäß § 7h Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40130021","since":"2011-08-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 25","id":"NOR40149479","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Entrichtung der Zuschlagsleistung**
 § 25. (1) Die Urlaubs- und Abfertigungskasse schreibt dem Arbeitgeber auf Grund seiner Meldung oder auf Grund der Errechnung nach § 22 Abs. 5 den Betrag vor, der als Summe der Zuschläge für die in einem Zuschlagszeitraum beschäftigten Arbeitnehmer zu leisten ist. Dieser Betrag ist am 15. des auf den Zuschlagszeitraum zweitfolgenden Monats fällig. Erfolgt die Vorschreibung aus Gründen, die nicht beim Arbeitgeber liegen, später als einen Monat nach Ende des Zuschlagszeitraumes, so wird der auf diesen Zeitraum entfallende Betrag der Zuschläge erst zwei Wochen nach dieser Vorschreibung fällig. Erfolgt die Vorschreibung auf Grund einer Verletzung der Meldepflicht des Arbeitgebers später als einen Monat nach Ende des Zuschlagszeitraumes, so wird der auf diesen Zeitraum entfallende Betrag der Zuschläge sofort fällig.
@@ -569,7 +569,7 @@ zu fördern.
 (2) Barauslagen, die der ersuchten Stelle aus der Hilfeleistung erwachsen, mit Ausnahme von Portokosten, sind von der ersuchenden Stelle zu erstatten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40144378","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40153947","since":"2014-01-01","amended_by":"BGBl. I Nr. 137/2013"} -->
 
 **Zusammenarbeit**
 § 31. (1) Die zuständigen Krankenversicherungsträger sind verpflichtet, der Urlaubs- und Abfertigungskasse zum Zweck der Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und der Einbringung von Zuschlägen folgende Daten im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger (§ 31 Abs. 4 Z 3 lit. b ASVG) zu übermitteln: Namen des Beschäftigten, Geburtsdatum, Sozialversicherungsnummer, Art der Beschäftigung (Beschäftigung als Arbeiter oder Angestellter bzw. Lehrling oder geringfügig beschäftigt als Arbeiter oder Angestellter oder Beschäftigung als freier Dienstnehmer), bei den Krankenversicherungsträgern gemeldete Versicherungszeiten, Bezeichnung des Dienstgebers und dessen Wirtschaftsklassenzuordnung sowie Zeitpunkt der Anmeldung und der Abmeldung des Beschäftigten. Die Urlaubs- und Abfertigungskasse ist in diesem Zusammenhang berechtigt, die Übermittlung dieser Daten nicht nur bezogen auf einen oder mehrere bestimmte Arbeitnehmer zu verlangen, sondern auch bezogen auf einen Dienstgeber dahingehend, dass sämtliche von diesem Dienstgeber gemeldeten Beschäftigten und deren Daten im Sinne des ersten Satzes abgefragt werden können.
@@ -670,7 +670,7 @@ nach Österreich entsandt werden.
 - 3. Anzahl der damit finanzierten Urlaubstage.
 
 ## § 33g
-<!-- {"label":"§ 33g","id":"NOR40108452","since":"2009-08-01","amended_by":"BGBl. I Nr. 70/2009"} -->
+<!-- {"label":"§ 33g","id":"NOR40130024","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2011"} -->
 
 **Meldepflicht**
 § 33g. (1) Ein Arbeitgeber, der Arbeitnehmer im Sinne des § 33d beschäftigt, unterliegt der Meldepflicht gegenüber der Urlaubs- und Abfertigungskasse nach § 22. Die Erstmeldung gemäß § 22 Abs. 1 hat zu umfassen:
@@ -691,6 +691,7 @@ nach Österreich entsandt werden.
 - 3. bei einer Entsendung im Rahmen einer Arbeitskräfteüberlassung an die zuständige Gewerbebehörde
 zu übermitteln.
 (4) Der Beauftragte nach Abs. 1 Z 3 gilt als Zustellungsbevollmächtigter im Sinne des § 8a des Zustellgesetzes, BGBl. Nr. 200/1982, in der jeweils geltenden Fassung, unabhängig davon, ob dieser einen Hauptwohnsitz im Inland hat, soweit eine Zustellung von Schriftstücken im Sinne des § 1 Abs. 1 des Zustellgesetzes an den Arbeitgeber im Inland oder mangels entsprechender Übereinkommen im Ausland nicht vorgenommen werden kann.
+(5) Der Arbeitgeber hat sich der automationsunterstützten Webanwendungen der Urlaubs- und Abfertigungskasse zu bedienen.
 
 ## § 33h
 <!-- {"label":"§ 33h","id":"NOR40144381","since":"2013-01-01","amended_by":"BGBl. I Nr. 117/2012"} -->
