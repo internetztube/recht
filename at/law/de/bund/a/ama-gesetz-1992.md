@@ -243,7 +243,7 @@ Abnehmer im Sinne des Art. 5 lit. e der Verordnung (EG) Nr. 1788/2003 über die 
 - 5. Handelsvermahlung: jede Vermahlung, die keine Lohnvermahlung für landwirtschaftliche Selbstversorger ist;
 - 6. Schlachtgeflügel: Masthühner und Truthühner, die zum Schlachten bestimmt sind;
 - 7. Legehennen: Hennen ab dem ersten Legebeginn;
-- 8. Kälber: Jungrinder bis zu sechs Monaten, die zum Schlachten bestimmt sind;
+- 8. Kälber: Jungrinder bis zu acht Monaten, die zum Schlachten bestimmt sind;
 - 9. Obst: Kern-, Stein- und Beerenobst;
 - 10. Gartenbauerzeugnisse: Schnittblumen, Zierpflanzen, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut);
 - 11. Großhandel: Weiterverkauf einer Ware ohne eigene Bearbeitung oder Verarbeitung an andere als an Letztverbraucher;
@@ -285,10 +285,10 @@ ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 | 4. | Kälber, zum Schlachten bestimmt …………….. | 2,50 € je Stück geschlachtetes Kalb |
 | 5. | Schweine, zum Schlachten bestimmt ………….. | 2,50 € je Stück geschlachtetes Schwein |
 | 6. | Lämmer, Schafe, zum Schlachten bestimmt …... | 2,50 € je Stück geschlachtetes Lamm, Schaf |
-| 7. | Schlachtgeflügel ……………………………….. | 2,50 € je 100 kg Lebendgewicht |
+| 7. | Schlachtgeflügel ……………………………….. | 2,50 € je 100 kg Schlachtgewicht |
 | 8. | Legehennen ……………………………………. | 7,00 € je 100 Stück Legehennen |
-| 9. | Gemüse, im Glashaus gezogen ………………… | 727,00 € je ha |
-| 10. | Gemüse, im Folienhaus gezogen ………………. | 509,00 € je ha |
+| 9. | Gemüse und Obst, im Gewächshaus gezogen ... | 727,00 € je ha |
+| 10. | Gemüse, im Folientunnel gezogen …………… | 509,00 € je ha |
 | 11. | Frischmarktgemüse intensiv (mit mindestens zwei Ernten pro Jahr und Fläche) ……………… | 94,50 € je ha |
 | 12. | Frischmarktgemüse extensiv (eine Ernte pro Jahr und Fläche) …………………………………….. | 47,50 € je ha |
 | 13. | Einlegegurken ………………………………….. | 36,50 € je ha |
@@ -333,7 +333,7 @@ ______________
 - 1. in den Fällen des § 21c Abs. 1 Z 1 im Zeitpunkt der Übernahme der Waren durch den Beitragsschuldner,
 - 2. in den Fällen des § 21c Abs. 1 Z 2 im Zeitpunkt der Vermahlung des Getreides,
 - 3. in den Fällen des § 21c Abs. 1 Z 3 im Zeitpunkt der Schlachtung,
-- 4. in den Fällen des § 21c Abs. 1 Z 4 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober für die in den vorangegangenen drei Monaten jeweils am Quartalsende gehaltenen Legehennen,
+- 4. in den Fällen des § 21c Abs. 1 Z 4 jeweils am 1. Jänner, 1. April, 1. Juli und 1. Oktober für die in den vorangegangenen drei Monaten jeweils am Monatsletzten durchschnittlich gehaltenen Legehennen,
 - 5. in den Fällen
   - a) des § 21c Abs. 1 Z 5 und 6 jeweils am 15. Oktober für die im laufenden Kalenderjahr für die Erzeugung von Gemüse, Obst und Kartoffeln genutzten Flächen und
   - b) des § 21c Abs. 1 Z 7 jeweils am 15. April für die im vorangegangenen Kalenderjahr mit Gartenbauerzeugnissen bebauten Flächeneinheiten,
