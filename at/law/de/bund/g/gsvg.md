@@ -477,7 +477,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40145233","since":"2013-01-01","amended_by":"BGBl. II Nr. 441/2012"} -->
+<!-- {"label":"§ 25","id":"NOR40159279","since":"2014-01-01","amended_by":"BGBl. II Nr. 434/2013"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -864,7 +864,7 @@ nicht übersteigen.
 § 45. Der Versicherungsträger genießt die persönliche Gebührenfreiheit von den Stempel- und Rechtsgebühren. Inwieweit er körperschaftsteuerpflichtig ist, wird durch das Körperschaftsteuergesetz 1988, BGBl. Nr. 401 bestimmt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40023270","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 46","id":"NOR40151894","since":"2014-01-01"} -->
 
 **Sachliche Abgabenfreiheit**
 § 46. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben und der Bundesverwaltungsabgaben sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1994 – befreit:
@@ -2212,7 +2212,7 @@ für 2015: 2 308,11 €)
 für 2016: 2 335,81 €
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40154019","since":"2013-07-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"§ 133","id":"NOR40167793","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 133. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
@@ -2323,7 +2323,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (7) Der monatlich gebührende besondere Steigerungsbetrag für nach dem 31. Dezember 1985 gelegene Versicherungszeiten ist die Summe der nach Maßgabe des Abs. 6 berechneten Beträge für die jeweiligen Kalenderjahre, in denen Beiträge zur Höherversicherung geleistet wurden oder als geleistet gelten.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR12098637","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
+<!-- {"label":"§ 142","id":"NOR40167794","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **Anrechnung von Beiträgen zur freiwilligen Versicherung für die Höherversicherung**
 § 142. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 116a oder § 116b handelt.
@@ -2771,6 +2771,15 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 708,74 €)
 **Pension und Maßnahmen der Gesundheitsvorsorge**
 § 171. Der Anspruch auf Pension wird unbeschadet eines allfälligen Ruhens nach § 61a durch die Unterbringung des Erkrankten in einer der im § 169 Abs. 2 genannten Einrichtungen nicht berührt. Familien- und Taggeld nach § 170 werden Pensionisten aus eigener Versicherung (ausgenommen Pensionsberechtigte, die in der Pensionsversicherung pflichtversichert sind oder deren Pension gemäß § 61a ruht) nicht gewährt.
 
+## § 171a
+<!-- {"label":"§ 171a","id":"NOR40146890","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Kompetenzzentrum Begutachtung**
+§ 171a. (1) Für die Erstellung von medizinischen und berufskundlichen Gutachten im Bereich dieses Bundesgesetzes und des FSVG hat der Versicherungsträger gemeinsam mit dem Träger der Pensionsversicherung nach dem BSVG ein „Kompetenzzentrum Begutachtung“ in der Rechtsform einer Gesellschaft mit beschränkter Haftung einzurichten.
+(2) Bei der Erstellung von Gutachten in Angelegenheiten der Versicherungsfälle der Erwerbsunfähigkeit und des Pflegegeldes im Sinne des Bundespflegegeldgesetzes sind die Standards der Fachgesellschaften betreffend die medizinische Begutachtung zu beachten.
+(3) Die Gutachten in Angelegenheiten der beruflichen Rehabilitation sind unter Beachtung der Grundsätze nach den Richtlinien des Hauptverbandes (§ 31 Abs. 5 Z 36 ASVG) zu erstellen.
+(4) Für die Ausbildung von Personen, die zur Erstellung von Gutachten in Angelegenheiten der Versicherungsfälle der Erwerbsunfähigkeit und des Pflegegeldes im Sinne des Bundespflegegeldgesetzes herangezogen werden dürfen, hat der Versicherungsträger – gemeinsam mit den Trägern der Pensionsversicherung nach dem ASVG und dem BSVG und der Versicherungsanstalt öffentlich Bediensteter – im Rahmen eines gemeinnützigen Vereines eine Akademie für ärztliche und pflegerische Begutachtung aufzubauen und zu betreiben.
+
 ## § 172
 <!-- {"label":"§ 172","id":"NOR40120899","since":"2005-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
@@ -3003,7 +3012,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 192. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR40071578","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 193","id":"NOR40153349","since":"2014-01-01","amended_by":"BGBl. I Nr. 130/2013"} -->
 
 **ABSCHNITT IV**
 **Beziehungen zu den Vertragspartnern**
@@ -3017,7 +3026,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln in den Fällen des § 85 Abs. 2 lit. b anzuwenden sind.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40134328","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 194","id":"NOR40167796","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
 
 **ABSCHNITT V**
 **Verfahren**
