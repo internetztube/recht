@@ -31,7 +31,7 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 17/1999)
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40124732","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40149374","since":"2014-01-01","amended_by":"BGBl. I Nr. 72/2013"} -->
 
 **Begünstigte Behinderte**
 § 2. (1) Begünstigte Behinderte im Sinne dieses Bundesgesetzes sind österreichische Staatsbürger mit einem Grad der Behinderung von mindestens 50 vH. Österreichischen Staatsbürgern sind folgende Personen mit einem Grad der Behinderung von mindestens 50 vH gleichgestellt:
@@ -243,9 +243,9 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 § 7j. Die Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung ist so zu bemessen, dass dadurch die Beeinträchtigung tatsächlich und wirksam ausgeglichen wird und die Entschädigung der erlittenen Beeinträchtigung angemessen ist sowie Diskriminierungen verhindert. Dabei ist insbesondere auf die Dauer der Diskriminierung, die Schwere eines allfälligen Verschuldens, die Erheblichkeit der Beeinträchtigung und auf Mehrfachdiskriminierungen Bedacht zu nehmen.
 
 ## Art. 2 § 7k
-<!-- {"label":"Art. 2 § 7k","id":"NOR40097807","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"Art. 2 § 7k","id":"NOR40149375","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
-**Geltendmachung von Ansprüchen bei Gericht**
+**Geltendmachung von Ansprüchen bei den ordentlichen Gerichten**
 § 7k. (1) Ansprüche gemäß §§ 7e bis 7i können bei den ordentlichen Gerichten nur geltend gemacht werden, wenn in der Sache vorher beim Bundesamt für Soziales und Behindertenwesen (Bundessozialamt) ein Schlichtungsverfahren gemäß §§ 14 ff Bundes-Behindertengleichstellungsgesetz (BGStG), BGBl. I Nr. 82/2005, durchgeführt wurde. Die Klage ist nur zulässig, wenn nicht längstens innerhalb von drei Monaten, im Fall einer Kündigung oder Entlassung innerhalb von einem Monat ab Einleitung des Schlichtungsverfahrens eine gütliche Einigung erzielt worden ist. Der Kläger hat der Klage eine Bestätigung des Bundessozialamts darüber anzuschließen, dass keine gütliche Einigung erzielt werden konnte.
 (2) Für die gerichtliche Geltendmachung der Ansprüche gelten folgende Fristen:
 - 1. in Fällen nach § 7e sechs Monate ab Zugang der Ablehnung der Bewerbung oder Beförderung;
@@ -273,10 +273,10 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (7) Kommt es im Schlichtungsverfahren zu keiner gütlichen Einigung, kann das Bundessozialamt nach Durchführung der entsprechenden Ermittlungen auf Ersuchen der betroffenen Person eine Stellungnahme über das Vorliegen einer Diskriminierung abgeben.
 
 ## Art. 2 § 7m
-<!-- {"label":"Art. 2 § 7m","id":"NOR40097808","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"Art. 2 § 7m","id":"NOR40149376","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Geltendmachung von Ansprüchen von Beamten bei Belästigung**
-§ 7m. (1) Unter der Voraussetzung der Durchführung des Schlichtungsverfahrens gemäß §§ 14 ff BGStG können Ansprüche von Beamten aus einer Belästigung (§ 7i Abs. 1) gegen den Belästiger bei Gericht gemäß § 7k, gegen den Dienstgeber bei der Dienstbehörde gemäß § 7l geltend gemacht werden.
+§ 7m. (1) Unter der Voraussetzung der Durchführung des Schlichtungsverfahrens gemäß §§ 14 ff BGStG können Ansprüche von Beamten aus einer Belästigung (§ 7i Abs. 1) gegen den Belästiger bei den ordentlichen Gerichten gemäß § 7k, gegen den Dienstgeber bei der Dienstbehörde gemäß § 7l geltend gemacht werden.
 (2) Ansprüche aus einer Belästigung gegen den Belästiger sind binnen eines Jahres gerichtlich geltend zu machen.
 (3) Ansprüche aus einer Belästigung gegen den Dienstgeber sind binnen eines Jahres bei der Dienstbehörde geltend zu machen.
 
@@ -510,73 +510,8 @@ Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Wid
 (3) Über jede Sitzung des Behindertenausschusses ist ein Protokoll zu führen, in dem die Namen aller anwesenden Mitglieder und die allfälligen Entschuldigungsgründe abwesender Mitglieder zu verzeichnen sind. Das Protokoll hat alle Beschlüsse im Wortlaut, die Ergebnisse der Abstimmungen und den wesentlichen Verlauf der Verhandlungen zu enthalten; es ist vom Vorsitzenden und dem Schriftführer zu unterfertigen. Eine Abschrift des Protokolls ist allen Mitgliedern des Behindertenausschusses zu übermitteln.
 (4) Die laufenden Geschäfte des Behindertenausschusses hat die Landesstelle des Bundesamtes für Soziales und Behindertenwesen zu führen.
 
-## Art. 2 § 13a
-<!-- {"label":"Art. 2 § 13a","id":"NOR40120865","since":"2010-09-01"} -->
-
-**Berufungskommission**
-§ 13a. (1) Beim Bundesministerium für Arbeit, Gesundheit und Soziales wird die Berufungskommission errichtet, die in den von diesem Bundesgesetz bestimmten Fällen (§ 19a Abs. 2a) zu entscheiden hat. Die Berufungskommission hat in Senaten zu entscheiden. Die Anzahl der Senate ist vom Bundesminister für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Justiz nach Maßgabe der zu erledigenden Geschäftsfälle durch Verordnung zu bestimmen.
-(2) Die Mitglieder der Berufungskommission sind gemäß Art. 20 Abs. 2 B-VG bei der Ausübung ihres Amtes an keine Weisungen gebunden.
-(3) Die Berufungskommission unterliegt der Aufsicht des Bundesministers für Arbeit, Soziales und Konsumentenschutz. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann sich im Rahmen seines Aufsichtrechtes von der Berufungskommission über alle Gegenstände der Geschäftsführung unterrichten lassen.
-
-## Art. 2 § 13b
-<!-- {"label":"Art. 2 § 13b","id":"NOR40124739","since":"2011-01-01"} -->
-
-**Besetzung**
-§ 13b. (1) Jeder Senat besteht aus einem Vorsitzenden und vier Beisitzern. Der Vorsitzende muß ein in Arbeits- und Sozialrechtssachen tätiger oder tätig gewesener Richter des Dienststandes sein. Zwei Beisitzer werden von der Wirtschaftskammer Österreich, ein Beisitzer wird von der Bundesarbeitskammer und ein Beisitzer von der im § 10 Abs. 1 Z 6 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990, genannten Vereinigung entsendet. Hinsichtlich der Aufteilung des Entsendtungsrechtes auf gleichartige Vereinigungen ist § 10 Abs. 2 des Bundesbehindertengesetzes, anzuwenden. Ein Bediensteter des Bundesministeriums für Arbeit, Gesundheit und Soziales oder des Bundesamtes für Soziales und Behindertenwesen hat als Schriftführer mitzuwirken.
-(2) Für den Vorsitzenden und jeden Beisitzer ist die erforderliche Anzahl von Stellvertretern auf die gleiche Weise zu bestellen.
-(3) Die Mitglieder der Berufungskommission und ihre Stellvertreter sind vom Bundesminister für Justiz für eine Amtsdauer von fünf Jahren zu berufen. Sie haben bei Ablauf dieser Amtsdauer ihr Amt bis zu dessen Wiederbesetzung auszuüben. Die neuerliche Berufung ist zulässig.
-(4) Der Berufungskommission dürfen nur österreichische Staatsbürger angehören, die eigenberechtigt und in den Nationalrat wählbar sind. Mitglieder der Behindertenausschüsse sind von der Funktion in der Berufungskommission ausgeschlossen.
-
-## Art. 2 § 13c
-<!-- {"label":"Art. 2 § 13c","id":"NOR12106130","since":"1992-07-01"} -->
-
-**Enthebung**
-§ 13c. (1) Der Bundesminister für Justiz hat ein Mitglied der Berufungskommission seines Amtes zu entheben, wenn
-- 1. bei einem Mitglied die Voraussetzungen für seine Bestellung nicht gegeben waren oder nachträglich wegfallen;
-- 2. sich das Mitglied einer groben Verletzung oder dauernden Vernachlässigung seiner Amtspflichten schuldig gemacht hat;
-- 3. das Mitglied selbst um seine Amtsenthebung ersucht.
-Wird ein Mitglied seines Amtes enthoben, so ist solange sein Stellvertreter heranzuziehen, als kein neues Mitglied nach den Vorschriften des § 13b berufen wird.
-(2) Wird ein Mitglied seines Amtes enthoben, so hat die Organisation, die gegebenenfalls das seines Amtes enthobene Mitglied entsendet hat, innerhalb von zwei Monaten ab der Amtsenthebung ein neues Mitglied zu entsenden. Der Bundesminister für Justiz hat das neue Mitglied innerhalb von drei Monaten ab der Amtsenthebung nach den Vorschriften des § 13b zu berufen. Wurde ein Mitglied aus dem Richterstand seines Amtes enthoben, so hat der Bundesminister für Justiz innerhalb von drei Monaten ab der Amtsenthebung einen Richter (§ 13b Abs. 1) zum neuen Mitglied zu berufen. Die Amtsdauer der neuen Mitglieder endet mit dem Ablauf der jeweils laufenden fünfjährigen Amtsdauer. Für die weitere Ausübung des Amtes und die Wiederberufung gilt § 13b Abs. 3.
-(3) Übt die dazu berechtigte Organisation ihr Entsendungsrecht nicht innerhalb von zwei Monaten aus, so hat der Bundesminister für Justiz einen Richter (§ 13b Abs. 1) als Ersatz zu bestellen. Dessen Amtsdauer endet, sobald die Organisation die Entsendung nachholt.
-(4) Die Bestimmungen für die Amtsenthebung der Mitglieder gelten in gleicher Weise für ihre Stellvertreter.
-
-## Art. 2 § 13d
-<!-- {"label":"Art. 2 § 13d","id":"NOR12116785","since":"1999-01-13"} -->
-
-§ 13d. (1) Die in der Berufungskommission tätigen Richter erhalten eine Entschädigung, deren Höhe vom Bundesminister für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Justiz und mit Zustimmung des Bundesministers für Finanzen festgesetzt wird. Die übrigen Mitglieder der Berufungskommission üben ihre Tätigkeit ehrenamtlich aus. Ihnen gebührt der Ersatz der Reise- und Aufenthaltskosten sowie die allfällige Entschädigung für Zeitversäumnis entsprechend der Bestimmung des § 10 Abs. 4. Diese Regelung gilt auch für die Stellvertreter der Mitglieder.
-(2) Die Bemessung der nach Abs. 1 gebührenden Entschädigungen und Ersätze obliegt dem Bundesminister für Arbeit, Gesundheit und Soziales.
-
-## Art. 2 § 13e
-<!-- {"label":"Art. 2 § 13e","id":"NOR12106132","since":"1992-07-01"} -->
-
-§ 13e. (1) Die Einberufung der Senate zur Verhandlung und Beratung erfolgt durch den Vorsitzenden unter Bedachtnahme auf eine möglichst umgehende Erledigung der Berufungen.
-(2) Die Senate fassen ihre Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Der Vorsitzende gibt seine Stimme zuletzt ab; Stimmenthaltungen sind nicht zulässig.
-(3) Über die Beratung und Abstimmung ist ein Protokoll zu führen. Es ist vom Vorsitzenden und vom Schriftführer zu unterfertigen. Eine Abschrift des Protokolls ist allen Mitgliedern des Senates zu übermitteln.
-
-## Art. 2 § 13f
-<!-- {"label":"Art. 2 § 13f","id":"NOR40044036","since":"2003-08-21"} -->
-
-**Geschäftsordnung, Geschäftsverteilung**
-§ 13f. (1) Die Leitung der Berufungskommission obliegt, soweit nicht die Beschlußfassung Senaten vorbehalten ist, dem an Dienstjahren als Richter ältesten Vorsitzenden
-(2) Zur Führung der laufenden Geschäfte, insbesondere zur Vorbereitung der Verhandlungen, Führung der Beratungs- und Abstimmungsprotokolle, Durchführung der Beschlüsse und Besorgung der Kanzleigeschäfte ist bei der Berufungskommission ein Büro einzurichten, das von einem rechtskundigen Bediensteten des Bundesministeriums für Arbeit, Gesundheit und Soziales geleitet wird. Dem Leiter des Büros obliegt es auch, die einschlägigen Entscheidungen und das einschlägige Schrifttum in Evidenz zu halten.
-(3) Bestehen mehrere Senate, so haben die Vorsitzenden und ihre Stellvertreter die Geschäftsverteilung jeweils im vorhinein für das nächste Kalenderjahr zu erlassen. Bei der Verteilung der Geschäfte ist auf eine möglichst gleichmäßige Auslastung aller Senate Bedacht zu nehmen. Jedes Mitglied der Berufungskommission kann mehreren Senaten angehören.
-(4) Die Namen der Senatsmitglieder und ihrer Stellvertreter sowie die Geschäftsverteilung haben im Bundesministerium für Arbeit, Gesundheit und Soziales zur Einsichtnahme aufzuliegen.
-
-## Art. 2 § 13g
-<!-- {"label":"Art. 2 § 13g","id":"NOR12106134","since":"1992-07-01"} -->
-
-**Besondere Verfahrensbestimmungen**
-§ 13g. (1) Wenn die Berufung nicht zurückzuweisen ist oder nicht bereits aus der Aktenlage ersichtlich ist, daß der angefochtene Bescheid aufzuheben ist, dann ist eine öffentliche mündliche Verhandlung anzuberaumen. Zur Verhandlung sind die Parteien und die anderen zu hörenden Personen, insbesondere Zeugen und Sachverständige, zu laden.
-(2) Eine Verhandlung kann unterbleiben, wenn die Parteien ausdrücklich darauf verzichten. Ein solcher Verzicht kann bis zum Beginn der Verhandlung erfolgen. Trotz des Verzichtes der Parteien kann eine Verhandlung durchgeführt werden, wenn der Senat es für erforderlich erachtet.
-(3) Die Anordnung einer Verhandlung obliegt dem Vorsitzenden. Er eröffnet, leitet und schließt die Verhandlung und handhabt die Sitzungspolizei. Er verkündet die Beschlüsse des Senates und unterfertigt deren schriftliche Ausfertigungen.
-(4) Für den Ausschluß der Öffentlichkeit von der Verhandlung ist § 67e des Allgemeinen Verwaltungsverfahrensgesetzes 1991 anzuwenden.
-(5) Hat eine Verhandlung stattgefunden, so kann die Entscheidung nur von jenen Mitgliedern des Senates getroffen werden, die an dieser Verhandlung teilgenommen haben. Wenn sich die Zusammensetzung des Senates geändert hat, ist die Verhandlung zu wiederholen.
-(6) Die Beratung und Abstimmung des Senates sind nicht öffentlich.
-(7) Der Bescheid und seine wesentliche Begründung sind auf Grund der Verhandlung, tunlichst sogleich nach deren Ende, zu beschließen und öffentlich zu verkünden. Überdies ist den Parteien eine schriftliche Ausfertigung zuzustellen. Kann der Bescheid nicht öffentlich verkündet werden, so ist er der schriftlichen Ausfertigung vorzubehalten, die innerhalb von vier Wochen nach dem Ende der Verhandlung erfolgen soll. Der Bescheid hat diesfalls für die Dauer von drei Monaten ab der schriftlichen Ausfertigung für jedermann zur Einsichtnahme aufzuliegen.
-(8) Entscheidungen der Berufungskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungswege. Die Beschwerde an den Verwaltungsgerichtshof ist zulässig.
-
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40124740","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40149377","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Feststellung der Begünstigung**
 § 14. (1) Als Nachweis für die Zugehörigkeit zum Kreis der begünstigten Behinderten gilt der letzte rechtskräftige Bescheid über die Einschätzung des Grades der Minderung der Erwerbsfähigkeit mit mindestens 50 vH
@@ -591,7 +526,7 @@ Die Feststellung des Grades der Minderung der Erwerbsfähigkeit im Nachweis gilt
 (5) Anträge von begünstigten Behinderten (§ 2) auf Neufestsetzung des Grades der Behinderung wegen Änderung des Leidenszustandes sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit der letzten rechtskräftigen Feststellung noch kein Jahr verstrichen ist. Dies gilt nicht, wenn eine offenkundige Änderung des Leidenszustandes glaubhaft geltend gemacht wird.
 (6) Wenn ein begünstigter Behinderter oder ein Antragswerber ohne triftigen Grund einer schriftlichen Aufforderung zum Erscheinen zu einer zumutbaren ärztlichen Untersuchung nicht entspricht oder sich weigert, die zur Durchführung des Verfahrens unerläßlichen Angaben zu machen, ist das Verfahren einzustellen oder das Erlöschen der Zugehörigkeit zum Kreis der nach diesem Bundesgesetz begünstigten Behinderten (§ 2 Abs. 1 und 3) auszusprechen. Er ist nachweislich auf die Folgen seines Verhaltens hinzuweisen.
 (7) Vor der Gewährung von Leistungen aus den Mitteln des Ausgleichstaxfonds an die im § 10a Abs. 2, 2a, 3 und 3a genannten Behinderten hat sich das Bundesamt für Soziales und Behindertenwesen von Amts wegen über Art und Ausmaß der Behinderung Kenntnis zu verschaffen. Bescheide sind hierüber nicht zu erteilen.
-(8) Reisekosten, die einem begünstigten Behinderten (§ 2) oder Antragwerber auf Feststellung (Abs. 2) oder auf Gewährung von Leistungen aus dem Ausgleichstaxfonds (§ 10a Abs. 1 bis 3a) dadurch erwachsen, daß er einer Ladung des Bundesamtes für Soziales und Behindertenwesen oder im Berufungsverfahren einer Ladung der Bundesberufungskommission oder der Berufungskommission (§ 13a) in Durchführung dieses Bundesgesetzes Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, angeführten Umfang aus den Mitteln des Ausgleichstaxfonds zu ersetzen. Die Reisekostenvergütung gebührt in gleicher Höhe auch Zeugen im Verfahren gemäß § 8 Abs. 2 und § 8a, wenn kein gleichartiger Anspruch nach einem anderen Bundesgesetz besteht. Der Ersatz der Reisekosten entfällt, wenn die Fahrtstrecke (Straßenkilometer) zwischen Wohnort und dem Ort der Untersuchung 50 km (einfache Strecke) nicht übersteigt.
+(8) Reisekosten, die einem begünstigten Behinderten (§ 2) oder Antragwerber auf Feststellung (Abs. 2) oder auf Gewährung von Leistungen aus dem Ausgleichstaxfonds (§ 10a Abs. 1 bis 3a) dadurch erwachsen, daß er einer Ladung des Bundesamtes für Soziales und Behindertenwesen in Durchführung dieses Bundesgesetzes Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, angeführten Umfang aus den Mitteln des Ausgleichstaxfonds zu ersetzen. Die Reisekostenvergütung gebührt in gleicher Höhe auch Zeugen im Verfahren gemäß § 8 Abs. 2 und § 8a, wenn kein gleichartiger Anspruch nach einem anderen Bundesgesetz besteht. Der Ersatz der Reisekosten entfällt, wenn die Fahrtstrecke (Straßenkilometer) zwischen Wohnort und dem Ort der Untersuchung 50 km (einfache Strecke) nicht übersteigt.
 
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR40036071","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -641,23 +576,35 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (4) In Insolvenzverfahren ist die Ausgleichstaxe den sonstigen öffentlichen Abgaben gleichzuhalten und nach den Vorschriften der Insolvenzordnung zu behandeln.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR40066795","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR40149378","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
-**Verfahren**
-§ 19. (1) Auf das Verfahren finden, soweit dieses Bundesgesetz nicht Anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, und hinsichtlich des § 21 die Vorschriften des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, mit der Maßgabe Anwendung, dass die Berufungsfrist für Verfahren gemäß § 14 Abs. 2 6 Wochen beträgt.
+**Verfahren und Verwaltungsgerichtsbarkeit**
+§ 19. (1) Die Beschwerdefrist bei Verfahren gemäß §§ 8, 9, 9a und 14 Abs. 2 beträgt abweichend von den Vorschriften des Verwaltungsgerichtsverfahrensgesetzes, BGBl. I Nr. 33/2013, sechs Wochen.
 (1a) Auf die Verfahren zur Geltendmachung von Ansprüchen durch Beamte bei den Dienstbehörden gemäß §§ 7l und 7m sind, soweit dieses Bundesgesetz nicht Anderes bestimmt, das Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29, und die dazu ergangenen Verordnungen anzuwenden.
 (2) Bescheidausfertigungen, die unter Verwendung elektronischer Datenverarbeitungsanlagen hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
 (3) Unrichtigkeiten in Bescheiden, welche ihre Ursache in der fehlerhaften Anwendung elektronischer Datenverarbeitungsanlagen haben, gelten als Schreib- oder Rechenfehler im Sinne des § 62 Abs. 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1991.
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 150/2002)
 
 ## Art. 2 § 19a
-<!-- {"label":"Art. 2 § 19a","id":"NOR40035648","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 19a","id":"NOR40149379","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Rechtsmittel**
-§ 19a. (1) (Verfassungsbestimmung) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen in Durchführung dieses Bundesgesetzes entscheidet, soweit dieses Bundesgesetz nichts anderes bestimmt, die Bundesberufungskommission.
-(2) Gegen die Entscheidung der Bundesberufungskommission ist eine weitere Berufung unzulässig. Dem Ausgleichstaxfonds (§ 10 Abs. 1) kommt im Berufungsverfahren über Ausgleichstaxen oder Prämien Parteistellung zu.
-(2a) Über Berufungen gegen Bescheide des Behindertenausschusses (§ 8) entscheidet die Berufungskommission. Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde (§ 21) entscheidet der unabhängige Verwaltungssenat.
-(3) Gegen Bescheide, die nach der Vorschrift des § 19 Abs. 2 erlassen worden sind, kann bei der Behörde, die den Bescheid erlassen hat, innerhalb von zwei Wochen nach Zustellung des Bescheides schriftlich Vorstellung erhoben werden. Die Behörde hat nach Prüfung der Sach- und Rechtslage die Angelegenheit neuerlich zu entscheiden. Der Vorstellung kommt aufschiebende Wirkung zu.
+§ 19a. (1) Gegen Bescheide gemäß § 19 Abs. 2, die ohne Durchführung eines Ermittlungsverfahrens
+- 1. auf Grund gespeicherter Daten oder
+- 2. auf Grund von den Trägern der Sozialversicherung oder von sonstigen Institutionen auf maschinell verwertbaren Datenträgern übermittelten Daten
+im Wege der automationsunterstützten Datenverarbeitung erlassen worden sind, kann bei der Behörde, die den Bescheid erlassen hat, innerhalb von zwei Wochen nach Zustellung des Bescheides schriftlich Vorstellung erhoben werden. Die Behörde hat nach Prüfung der Sach- und Rechtslage die Angelegenheit neuerlich zu entscheiden. Der Vorstellung kommt aufschiebende Wirkung zu. Die Beschwerde an das Bundesverwaltungsgericht kann erst nach Entscheidung über die Vorstellung erhoben werden.
+(2) Dem Ausgleichstaxfonds (§ 10 Abs. 1) kommt im Beschwerdeverfahren über Ausgleichstaxen oder Prämien Parteistellung zu.
+
+## Art. 2 § 19b
+<!-- {"label":"Art. 2 § 19b","id":"NOR40149383","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+
+§ 19b. (1) In Verfahren über Beschwerden in Rechtssachen in den Angelegenheiten der §§ 8, 9, 9a und 14 Abs. 2 entscheidet das Bundesverwaltungsgericht durch den Senat.
+(2) Bei Senatsentscheidungen in Kündigungsverfahren (§ 8) haben zwei Vertreterinnen oder Vertreter der Arbeitgeber, eine Vertreterin oder ein Vertreter der Arbeitnehmer und eine Vertreterin oder ein Vertreter der Interessenvertretung der Menschen mit Behinderung als fachkundige Laienrichterinnen oder Laienrichter mitzuwirken.
+(3) Die Vertreterinnen oder Vertreter der Arbeitgeber sind bei Senatsentscheidungen nach Abs. 2 von der Wirtschaftskammer Österreich zu entsenden. Die Vertreterin oder der Vertreter der Arbeitnehmer wird von der Bundesarbeitskammer entsandt. Die im § 10 Abs. 1 Z 6 des Bundesbehindertengesetzes genannte Vereinigung entsendet die Vertreterin oder den Vertreter der Interessenvertretung der Menschen mit Behinderung. Hinsichtlich der Aufteilung des Nominierungsrechtes auf gleichartige Vereinigungen ist § 10 Abs. 2 des Bundesbehindertengesetzes anzuwenden. Für jede Vertreterin und jeden Vertreter ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
+(4) Bei Senatsentscheidungen in Verfahren gemäß §§ 9 und 9a haben je eine Vertreterin oder ein Vertreter der Arbeitgeber und der Arbeitnehmer als fachkundige Laienrichterinnen oder Laienrichter mitzuwirken.
+(5) Die Vertreterin oder der Vertreter der Arbeitgeber ist bei Senatsentscheidungen nach Abs. 4 von der Wirtschaftskammer Österreich zu entsenden. Die Vertreterin oder der Vertreter der Arbeitnehmer wird von der Bundesarbeitskammer entsandt. Für jede Vertreterin und jeden Vertreter ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
+(6) Bei Senatsentscheidungen in Verfahren gemäß § 14 Abs. 2 hat eine Vertreterin oder ein Vertreter der Interessenvertretung der Menschen mit Behinderung als fachkundige Laienrichterin oder fachkundiger Laienrichter mitzuwirken. Abs. 3 dritter und vierter Satz sind anzuwenden. Für die Vertreterin oder den Vertreter ist jeweils auch die erforderliche Anzahl von Ersatzmitgliedern zu entsenden.
+(7) Die fachkundigen Laienrichterinnen oder Laienrichter (Ersatzmitglieder) in Verfahren nach Abs. 2, 4 und 6 haben für die jeweiligen Agenden die erforderliche Qualifikation (insbesondere Fachkunde im Bereich des Sozial- und Arbeitsrechts) aufzuweisen.
 
 ## Art. 2 § 20
 <!-- {"label":"Art. 2 § 20","id":"NOR12096120","since":"1970-01-21"} -->
@@ -672,13 +619,53 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 § 21. Wer trotz nachweislicher Aufforderung durch das Bundesamt für Soziales und Behindertenwesen die Abschrift des Verzeichnisses über die Beschäftigung von begünstigten Behinderten (§ 2) bzw. von Inhabern einer Amtsbescheinigung oder eines Opferausweises (§ 5 Abs. 3) gemäß § 16 Abs. 2 nicht vorlegt, wer in die Verzeichnisabschrift vorsätzlich unwahre Angaben aufnimmt oder wer die Anzeigeverpflichtung nach § 15 Abs. 2 verletzt, begeht, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 727 Euro zu bestrafen. Die Geldstrafen fließen dem Ausgleichstaxfonds zu.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40066796","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40149380","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Mitwirkung bei der Durchführung des Gesetzes**
 § 22. (1) Alle Behörden, Ämter, Anstalten und Körperschaften des öffentlichen Rechtes sind verpflichtet, im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken.
 (2) Die Mitwirkung gemäß Abs. 1 erstreckt sich bei den Trägern der Sozialversicherung auch auf die Übermittlung der gespeicherten Daten über Dienstgeber und Versicherte auf maschinell verwertbaren Datenträgern, soweit diese Daten für die Beurteilung der Einstellungspflicht und deren Erfüllung, die Berechnung und Vorschreibung der Ausgleichstaxen und Prämien sowie die Erfassung der begünstigten Personen (§§ 2 und 5 Abs. 3) und der Förderungswerber (§ 10a Abs. 2, 3 und 3a) eine wesentliche Voraussetzung bilden.
 (3) Die Mitwirkung an der Berechnung und Vorschreibung der Ausgleichstaxen und Prämien (§§ 9 und 9a) sowie am Verfahren nach diesem Bundesgesetz obliegt nach Maßgabe des § 2 Abs. 1 bis 4 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, der Bundesrechenzentrum GmbH.
-(4) Das Bundesamt für Soziales und Behindertenwesen ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, betreffend Dienstgeber, begünstigte Personen (§§ 2 und 5 Abs. 3) und Förderungswerber (§ 10a) ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist.
+(4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind insoweit zur Verwendung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, betreffend Dienstgeber, einschließlich deren Dienstnehmer, begünstigte Personen (§§ 2 und 5 Abs. 3), Förderungswerber (§ 10a), Integrative Betriebe (§ 11) sowie Ausbildungseinrichtungen (§ 11a) ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben (§§ 1, 6, 7k, 7l, 7m, 7n, 8, 8a, 9, 9a, 10, 10a, 11, 11a, 12, 14, 15, 17, 17a, 18 und 26) eine wesentliche Voraussetzung ist. Daten betreffend eine Behinderung im Sinne der Z 3 dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Angelegenheiten der Feststellung des Grades der Behinderung und der Zugehörigkeit zum Kreis der begünstigten Behinderten (§§ 2 und 14), der Schlichtungsverfahren (§§ 7k, 7l, 7m, 7n), der Zustimmung zur Kündigung (§ 8) sowie der Gewährung von Fördermaßnahmen und Unterstützungsmaßnahmen (§§ 6, 10a, 11, 11a und 15) verarbeitet werden. Für Zwecke der Angelegenheiten der Überprüfung der Beschäftigungspflicht (§§ 1, 9, 9a, 16 bis 18) dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen die Daten im Sinne der Z 3 betreffend die Zugehörigkeit zum Kreis der begünstigten Behinderten verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt.
+Die in Frage kommenden Datenarten sind:
+- 1. Stammdaten der begünstigten Personen, einschließlich antragstellender Personen (§§ 2 und 5 Abs. 3) und Förderungswerber (§ 10a):
+  - a) Namen (Vornamen, Nachnamen),
+  - b) Sozialversicherungsnummer und Geburtsdatum,
+  - c) Geschlecht,
+  - d) Staatsangehörigkeit, Aufenthalts- und Arbeitsberechtigungen,
+  - e) Adresse des Wohnsitzes oder Aufenthaltsortes,
+  - f) Telefon- und Faxnummer,
+  - g) E-Mail-Adresse,
+  - h) Bankverbindung und Kontonummer,
+- 2. Daten über wirtschaftliche und soziale Rahmenbedingungen:
+  - a) Familienstand (einschließlich Lebensgemeinschaft),
+  - b) unterhaltsberechtigte Familienangehörige,
+  - c) Ausbildung, Erwerbstätigkeit und Status der Person (erwerbstätig, arbeitslos, Pensionist, in Schul- oder Berufsausbildung, selbstversichert, Zugehörigkeit zum Kreis der begünstigten Behinderten, Inhaber einer Amtsbescheinigung oder eines Opferausweises),
+  - d) Einkommen (eigenes Einkommen, Partnereinkommen, Haushaltseinkommen),
+- 3. Daten betreffend eine Behinderung:
+  - a) Funktionseinschränkungen,
+  - b) Grad der Behinderung,
+- 4. Daten über Betreuungsverläufe:
+  - a) Daten und Angaben zu Verfahren gemäß den §§ 7k, 7l, 7m und 8,
+  - b) Art. Inhalt, Dauer und Höhe gewährter Förder- und Unterstützungsmaßnahmen,
+- 5. Stammdaten der Arbeitgeber:
+  - a) Namen, Firmennamen und Betriebsnamen,
+  - b) Firmensitz und Betriebssitz sowie Gerichtsstand,
+  - c) Betriebsgröße,
+  - d) Branchenzugehörigkeit,
+  - e) Sozialversicherungsdaten, Angaben zum Status, Zahl, Struktur und Stammdaten (Z 1 lit. a und b) der Beschäftigten, einschließlich der beschäftigten begünstigten Behinderten,
+  - f) Betriebsinhaber und verantwortliche Mitglieder der Geschäftsführung,
+  - g) Ansprechpartner,
+  - h) Dienstgeberkontonummer und Unternehmenskennzahlen,
+  - i) Telefon- und Faxnummer,
+  - j) E-Mail-Adresse,
+  - k) Bankverbindung und Kontonummer,
+- 6. Daten über Pflichtstellen:
+  - a) Gesamtzahl, Höhe der Ausgleichstaxen,
+  - b) offene Pflichtstellen,
+  - c) besetzte Pflichtstellen,
+  - d) Arbeitszeit (Lage und Ausmaß),
+  - e) Entlohnung.
+(4a) Die Datenanwendungen für die Besorgung der Aufgaben nach Abs. 4 haben Datenschutz und Datensicherheit zu gewährleisten. Insbesondere sind bei der Verwendung der Daten dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 des Datenschutzgesetzes 2000 zu treffen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren.
 (5) Die regionalen Geschäftsstellen des Arbeitsmarktservice hat das Bundesamt für Soziales und Behindertenwesen zu benachrichtigen, wenn ein im § 5 Abs. 2 genannter Behinderter auf einen Ausbildungs- oder Arbeitsplatz vermittelt wird.
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 360/1982)
 
@@ -719,10 +706,10 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 § 22b. Für die Dienststellen des Bundes, der Länder und Gemeinden, die nicht unter die Bestimmungen des Arbeitsverfassungsgesetzes fallen, gelten unter Zugrundelegung der gesetzlichen Vorschriften über die Personalvertretung die Bestimmungen des § 22a mit der Maßgabe, dass die Tätigkeitsdauer fünf Jahre beträgt.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR40035651","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40149381","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Gebührenfreiheit**
-§ 23. Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte zum Zwecke der Fürsorge oder Förderung gemäß § 10a sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrsteuern und Verwaltungsabgaben befreit.
+§ 23. Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte zum Zwecke der Fürsorge oder Förderung gemäß § 10a sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrsteuern und Verwaltungsabgaben befreit. Die Befreiung gilt auch im Verfahren vor dem Bundesverwaltungsgericht, dem Verwaltungsgerichtshof und dem Verfassungsgerichtshof.
 
 ## Art. 2 § 23a
 <!-- {"label":"Art. 2 § 23a","id":"NOR12096126","since":"1989-01-01"} -->
