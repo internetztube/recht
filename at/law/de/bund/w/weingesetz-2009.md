@@ -383,7 +383,7 @@ erlassen.
 (3) Das Rebflächenverzeichnis ist ein Teil des Betriebskatasters gemäß § 26 Abs. 1.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40111462","since":"2009-11-18"} -->
+<!-- {"label":"§ 25","id":"NOR40152209","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **Staatliche Prüfnummer**
 § 25. (1) Die staatliche Prüfnummer ist das Zeichen, das dazu bestimmt ist, österreichischen Qualitätswein und Prädikatswein zu kennzeichnen. Zur Erlangung einer staatlichen Prüfnummer muss eine Probe des Weines denjenigen Untersuchungen unterzogen werden, die der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung festzulegen hat. Es dürfen jedoch weitere erforderliche Untersuchungen durchgeführt werden. Ergibt die Untersuchung der Probe keinen Verdacht, dass die Anforderungen an einen Qualitätswein gemäß den §§ 10 oder 11 nicht gegeben sind, ist die staatliche Prüfnummer zu erteilen.
@@ -404,7 +404,7 @@ erlassen.
 (12) Für die Inanspruchnahme der mit der Erledigung des Antrags verbundenen Tätigkeit hat der Antragsteller ein Entgelt nach Maßgabe des Tarifs zu entrichten. Den Tarif hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft – unter Bedachtnahme auf den in Durchführung dieser Tätigkeit verbundenen Sach- und Personalaufwand – im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen. Der Tarif ist so zu erstellen, dass je Betrieb mit festem Sitz in Österreich und Jahr bis zu fünf Untersuchungen kostenlos zu erfolgen haben. Die diesen Untersuchungen zu Grunde liegende Weinmenge darf jedoch insgesamt 20.000 Liter nicht übersteigen. Weitere Voraussetzung für die kostenlose Untersuchung ist, dass die staatliche Prüfnummer erteilt wird.
 (13) Anbringen und Amtshandlungen im Verfahren zur Erteilung der staatlichen Prüfnummer sind von Bundesverwaltungsabgaben befreit.
 (14) Eine zusätzliche Probe der eingereichten Weine ist derart zu versiegeln, dass eine Entfernung des Verschlusses ohne Verletzung des Siegels oder der Plombe nicht möglich ist. Diese Probe ist dem Antragsteller zu übergeben.
-(15) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung ein Bundesamt gemäß Bundesgesetz über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004, zur Durchführung von Verfahren einschließlich der Erlassung von Bescheiden ermächtigen, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist. In diesem Fall hat das Bundesamt das AVG anzuwenden; gegen Bescheide des Bundesamtes kann Berufung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erhoben werden.
+(15) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung ein Bundesamt gemäß Bundesgesetz über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004, zur Durchführung von Verfahren einschließlich der Erlassung von Bescheiden ermächtigen, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist. In diesem Fall hat das Bundesamt das AVG anzuwenden.
 (16) Qualitätswein kann bei Nichterfüllung der Anforderungen gemäß § 4 Abs. 1 zweiter Satz oder Abs. 2, § 5 Abs. 1 oder § 10 Abs. 1 Z 4 oder 6 sowie in den Fällen, in denen der Qualitätswein durch eine zulässige Weinbehandlung Stoffe enthält, die das vorgeschriebene Ausmaß überschreiten oder die entgegen § 3 Abs. 5 in den Wein übergegangen sind, bis zur Erteilung der staatlichen Prüfnummer, unbeschadet der Bestimmungen des Abs. 6, ohne vorangegangene Anzeige oder Sicherstellung durch den Bundeskellereiinspektor durch eine zulässige Behandlungsweise die Voraussetzungen für die Verkehrsfähigkeit von Qualitätswein mit staatlicher Prüfnummer erlangen.
 
 ## § 26
@@ -551,7 +551,7 @@ erlassen.
 § 45. Die Bestimmungen des § 2 Abs. 2, § 3 Abs. 5, 6 und 7, § 15 und § 19 sind sinngemäß auch auf Obstwein anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40125927","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 46","id":"NOR40152213","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **3. Teil**
 **Kontrolle**
@@ -582,9 +582,9 @@ Diese Maßnahmen müssen verhältnismäßig sein und dürfen den Handel nicht st
 - 2. Mostwäger gemäß § 55.
 Die Organe der Weinaufsicht dürfen Unternehmungen, die Erzeugnisse gemäß § 1 in Verkehr bringen, weder betreiben noch sich an solchen Unternehmungen beteiligen oder im Dienst oder Auftrag solcher Unternehmungen tätig sein.
 (5) Die Bundeskellereiinspektion ist dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unterstellt, ihr Sitz ist in Wien.
-(6) Die Bundeskellereiinspektion hat Parteistellung einschließlich Rechtsmittelbefugnis in Verfahren nach diesem Bundesgesetz, die vor den Bezirksverwaltungsbehörden oder unabhängigen Verwaltungssenaten in den Ländern durchgeführt werden. Die Bescheide sind der Bundeskellereiinspektion zuzustellen. Das Recht auf Erhebung der Beschwerde an den Verwaltungsgerichtshof steht dem Bundesminister für Land- und Forstwirtschaft zu.
+(6) Die Bundeskellereiinspektion hat Parteistellung einschließlich Rechtsmittelbefugnis in Verfahren nach diesem Bundesgesetz, die vor den Bezirksverwaltungsbehörden oder Verwaltungsgerichten durchgeführt werden. Die Bescheide sind der Bundeskellereiinspektion zuzustellen. Das Recht auf Erhebung der Revision an den Verwaltungsgerichtshof steht dem Bundesminister für Land- und Forstwirtschaft zu.
 (7) Die Bundeskellereiinspektion ist zuständige Behörde für die Durchführung der amtlichen Kontrollen von Erzeugnissen gemäß § 1 gemäß der Verordnung (EG) Nr. 882/2004; sie hat das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, anzuwenden. Die Bundeskellereiinspektion hat dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich bis zum 1. März jeden Jahres einen Bericht über die durchgeführten Kontrollen zu übermitteln, der den Anforderungen des Art. 44 der Verordnung (EG) Nr. 882/2004 entspricht.
-(8) Gegen Entscheidungen der Bundeskellereiinspektion gemäß § 15 kann Berufung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erhoben werden, der die sachlich in Betracht kommende Oberbehörde ist.
+(8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist weisungsberechtigte Oberbehörde.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40111484","since":"2009-11-18"} -->
