@@ -23,7 +23,7 @@ language_status: "official"
 - 3. die Beihilfe zum pauschalen Kinderbetreuungsgeld.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40111553","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40162122","since":"2014-01-01","amended_by":"BGBl. I Nr. 35/2014"} -->
 
 **Abschnitt 2**
 **Pauschales Kinderbetreuungsgeld**
@@ -158,7 +158,7 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 (2) Spätere Abänderungen und Aufhebungen des nach Z 1 und 2 relevanten Einkommensteuerbescheides (insbesondere nach den §§ 276 Absatz 1, 293 bis 303 Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961) wirken sich bei der Überprüfung der Einhaltung des Grenzbetrages nur dann aus, sofern dies bis spätestens zum Ende des Leistungsbezuges ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist. Liegt binnen drei Jahren ab Bezugsbeginn kein Einkommensteuerbescheid vor, ist der Grenzbetrag von 16.200 € maßgeblich.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40134779","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40152712","since":"2014-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
 
 **Abschnitt 3**
 **Beihilfe zum pauschalen Kinderbetreuungsgeld**
@@ -169,7 +169,7 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 - 3. nicht alleinstehende Mütter oder Väter nach Maßgabe des § 13 und
 - 4. Frauen oder Männer, die allein oder gemeinsam mit dem anderen Elternteil ein Kind, welches das dritte Lebensjahr noch nicht vollendet hat, an Kindes Statt angenommen oder in Pflege genommen haben, nach Maßgabe der §§ 11, 12 oder 13.
 (2) Voraussetzung für den Anspruch auf Beihilfe zum pauschalen Kinderbetreuungsgeld für ein Kind ist, dass für dieses Kind ein Anspruch auf Auszahlung des pauschalen Kinderbetreuungsgeldes besteht. Während Verlängerungszeiten nach § 5 Abs. 4a und 4b gebührt keine Beihilfe zum pauschalen Kinderbetreuungsgeld. § 4 Abs. 2 gilt sinngemäß auch für die Beihilfe.
-(3) Ausgeschlossen von der Beihilfe sind Personen, deren Gesamtbetrag der maßgeblichen Einkünfte (§ 8) den Grenzbetrag von 6 100 € übersteigt.
+(3) Ausgeschlossen von der Beihilfe sind Personen, deren Gesamtbetrag der maßgeblichen Einkünfte (§ 8) den Grenzbetrag von 6 400 Euro übersteigt.
 (4) Auf den Anspruch auf Beihilfe kann verzichtet werden, wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichtes verkürzt. Die §§ 2 Abs. 5 und 5 Abs. 6 gelten sinngemäß.
 
 ## § 10
@@ -224,7 +224,7 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 § 17. Die Krankenversicherungsträger haben den Abgabenbehörden die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen. Dies sind insbesondere Name, Sozialversicherungsnummer, Geschlecht und Adresse der bezugsberechtigten Person, Name und Sozialversicherungsnummer des Kindes, für welches Kinderbetreuungsgeld bezogen wird, Anspruchsvoraussetzung gemäß § 9, die Höhe des Auszahlungsbetrages, die Länge des Bezugszeitraumes dieser Leistung sowie Name, Geschlecht und Sozialversicherungsnummer des zweiten Elternteils bei Abgabepflicht gemäß § 18 Abs. 1 Z 1 und 2.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40152713","since":"2013-07-12","amended_by":"BGBl. I Nr. 117/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40152753","since":"2014-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
 
 **Abschnitt 5**
 **Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens**
@@ -267,7 +267,7 @@ Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe
 - 2. der Nachweis bis spätestens zur Vollendung des dritten Lebensjahres des Kindes nachgebracht wird.
 
 ## § 24d
-<!-- {"label":"§ 24d","id":"NOR40152714","since":"2013-07-12","amended_by":"BGBl. I Nr. 117/2013"} -->
+<!-- {"label":"§ 24d","id":"NOR40152754","since":"2014-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
 
 **Anzuwendende Bestimmungen**
 § 24d. (1) § 1, § 2 Abs. 2, 3, 5 und 6, § 4, § 5 Abs. 3 bis 6, § 6, § 7 Abs. 1, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein einmaliger Umstieg vom Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld nach § 5c ist pro Elternteil binnen drei Jahren ab der erstmaligen Antragstellung dieses Elternteiles möglich, sofern der für diesen Elternteil nach § 24a Abs. 1 ermittelte Tagesbetrag unter 33 € liegt oder dieser Elternteil die Anspruchsvoraussetzung nach § 24 Abs. 1 Z 2 nicht erfüllt. Der Umstieg bewirkt einen Anspruch auf Kinderbetreuungsgeld nach § 5c, so als ob diese Leistungsart anstatt des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens beantragt und bezogen worden wäre, der Antrag auf Umstieg bindet jedoch abweichend von § 26a nicht den anderen Elternteil. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche. Der Bezug von Kinderbetreuungsgeld nach diesem Abschnitt schließt einen Bezug von Kinderbetreuungsgeld nach Abschnitt 2 aus.
@@ -298,10 +298,10 @@ Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe
 (2) Wird der Bezug einer Leistung nach diesem Bundesgesetz unterbrochen oder ruht der Anspruch und ist das Ende des Unterbrechungs- oder Ruhenszeitraumes ungewiss, so ist der Fortbezug der Leistung durch Wiedermeldung geltend zu machen. § 4 Abs. 2 gilt auch für die Wiedermeldung.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40111577","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 26a","id":"NOR40152715","since":"2014-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
 
 **Wahl der Leistungsart**
-§ 26a. Die Wahl der Leistungsart (§ 3 Abs. 1, § 5a Abs. 1, § 5b Abs. 1, § 5c Abs. 1 oder § 24a Abs. 1) ist bei der erstmaligen Antragstellung zu treffen. Diese Entscheidung bindet neben dem antragstellenden Elternteil auch den anderen Elternteil. Eine spätere Änderung der getroffenen Entscheidung ist nicht möglich.
+§ 26a. Die Wahl der Leistungsart (§ 3 Abs. 1, § 5a Abs. 1, § 5b Abs. 1, § 5c Abs. 1 oder § 24a Abs. 1) ist bei der erstmaligen Antragstellung zu treffen. Diese Entscheidung bindet neben dem antragstellenden Elternteil auch den anderen Elternteil. Eine spätere Änderung dieser getroffenen Entscheidung ist nicht möglich, es sei denn, der antragstellende Elternteil gibt dem zuständigen Krankenversicherungsträger die, einmal mögliche, Änderung binnen 14 Kalendertagen ab der erstmaligen Antragstellung bekannt.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40021478","since":"2002-01-01"} -->
@@ -406,7 +406,7 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 (9) Die Träger der gesetzlichen Krankenversicherung haben Personen gemäß § 35 Abs. 1 eine einstündige Beratung mit einer Hebamme gemäß § 7 Abs. 1 insbesondere durch Vertragshebammen zu ermöglichen. Die Kosten für die Beratung sind zu zwei Dritteln vom Familienlastenausgleichsfonds und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen. Die vom Familienlastenausgleichsfonds zu tragenden Kosten sind dem Hauptverband der österreichischen Sozialversicherungsträger gegen Rechnungslegung zu überweisen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40134785","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 36","id":"NOR40152717","since":"2014-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
 
 **Abschnitt 10**
 **Datenerhebung**
@@ -429,7 +429,9 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 - 3. Häufigkeit des Wechsels;
 - 4. Anzahl der Bezieher von Beihilfe;
 - 5. Anzahl der Personen mit Anspruch auf Kinderbetreuungsgeld gemäß §§ 3 Abs. 2, 3a Abs. 3, 5a Abs. 2, 5b Abs. 2, 5c Abs. 2 und 24a Abs. 1 und 3;
-- 6. Anzahl der Bezieher nach § 5 Abs. 4a und 4b.
+- 6. Anzahl der Bezieher nach § 5 Abs. 4a und 4b;
+- 7. Anzahl der Bezieher nach § 24d Abs. 2, aufgeschlüsselt nach Geschlecht;
+- 8. Anzahl der Bezieher, die die Variante geändert haben, aufgeschlüsselt nach Geschlecht.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40134786","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
