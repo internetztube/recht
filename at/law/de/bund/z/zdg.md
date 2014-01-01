@@ -35,7 +35,7 @@ language_status: "official"
 § 2a. (1) Zur Wahrnehmung der Aufgaben auf dem Gebiet der Zivildienstverwaltung wird die Zivildienstserviceagentur in Unterordnung unter den Bundesminister für Inneres errichtet. Der Zivildienstserviceagentur obliegt die Vollziehung dieses Bundesgesetzes, soweit in diesem Bundesgesetz nicht abweichende Regelungen getroffen werden.
 (2) Sitz der Zivildienstserviceagentur ist Wien.
 (3) An der Spitze der Zivildienstserviceagentur steht deren Leiter. Die Zahl der Organisationseinheiten und die Aufteilung der Geschäfte auf diese sind in einer vom Leiter zu erlassenden Geschäftseinteilung festzusetzen.
-(4) Über Berufungen gegen Bescheide der Zivildienstserviceagentur entscheidet der Bundesminister für Inneres.
+(4) Über Beschwerden gegen Bescheide der Zivildienstserviceagentur entscheidet das Bundesverwaltungsgericht. Beschwerden gegen Zuweisungs- oder Entlassungsbescheide der Zivildienstserviceagentur haben keine aufschiebende Wirkung. Dies gilt auch für Vorlageanträge in Beschwerdevorverfahren gegen solche Bescheide. In diesen Fällen hat das Bundesverwaltungsgericht auf Antrag des Beschwerdeführers die aufschiebende Wirkung der Beschwerde mit Beschluss zuzuerkennen, wenn dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung der berührten öffentlichen Interessen und dem Interesse der Partei mit dem Vollzug des angefochtenen Bescheides ein unverhältnismäßiger Nachteil verbunden wäre.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40122072","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
@@ -90,7 +90,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 - 1. wenn der Wehrpflichtige wegen einer mit Vorsatz begangenen gerichtlich strafbaren Handlung, bei der Waffengewalt gegen Menschen angewendet oder angedroht wurde oder die im Zusammenhang mit Waffen oder Sprengstoff begangen wurde, zu einer Freiheitsstrafe von mehr als sechs Monaten rechtskräftig verurteilt wurde, es sei denn, daß die Verurteilung getilgt ist oder der Beschränkung der Auskunft aus dem Strafregister unterliegt. Eine Anwendung oder Androhung von Waffengewalt nach dieser Bestimmung liegt vor, wenn dabei eine Waffe im Sinne des § 1 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, oder ein anderes gleichwertiges Mittel verwendet wurde, oder
 - 2. wenn der Wehrpflichtige einem Wachkörper (Art. 78d B-VG) angehört, oder
 - 3. während es gemäß § 1 Abs. 2, § 6 Abs. 6 oder § 76a ruht.
-(2) Ist der Zivildienstwerber nicht ausschließlich wegen einer der im Abs. 1 Z 1 genannten strafbaren Handlungen verurteilt worden, so hat das Gericht auf Antrag der Zivildienstserviceagentur mit Beschluß festzustellen, ob auf eine solche strafbare Handlung eine mehr als sechsmonatige Freiheitsstrafe entfallen ist. Gegen diesen Beschluß steht dem Zivildienstwerber und dem Staatsanwalt die binnen zwei Wochen einzubringende Beschwerde an den übergeordneten Gerichtshof zu.
+(2) Ist der Zivildienstwerber nicht ausschließlich wegen einer der im Abs. 1 Z 1 genannten strafbaren Handlungen verurteilt worden, so hat das ordentliche Gericht auf Antrag der Zivildienstserviceagentur mit Beschluß festzustellen, ob auf eine solche strafbare Handlung eine mehr als sechsmonatige Freiheitsstrafe entfallen ist. Gegen diesen Beschluß steht dem Zivildienstwerber und dem Staatsanwalt die binnen zwei Wochen einzubringende Beschwerde an den übergeordneten Gerichtshof zu.
 (3) Eine Zivildiensterklärung ist mangelhaft, wenn
 - 1. feststeht, daß der Wehrpflichtige für den Wehrdienst nicht tauglich ist (§ 1 Abs. 1), oder
 - 2. die Zivildiensterklärung unvollständig ist (§ 1 Abs. 1 und 3), oder
@@ -515,8 +515,7 @@ Zuschlag: € 144,00)
 
 § 31. (1) Dem Zivildienstpflichtigen sind die notwendigen Fahrtkosten für folgende Reisen zu ersetzen:
 - 1. Bei Antritt des Zivildienstes die Anreise von der Wohnung oder Arbeitsstelle des Zivildienstpflichtigen im Inland, sofern aber diese im Ausland gelegen sind, von der Staatsgrenze zur Einrichtung (Dienstverrichtungsstelle),
-- 1a. (Anm.: aufgehoben durch BGBl. I Nr. 28/2000),
-- 1b. (Anm.: aufgehoben durch BGBl. I Nr. 28/2000),
+(Anm.: Z 1a und 1b aufgehoben durch BGBl. I Nr. 28/2000),
 - 2. bei Beendigung des Zivildienstes die Rückreise auf der in Z 1 genannten Strecke,
 - 3. die bei Antritt und Beendigung einer Dienstfreistellung nach § 23a notwendige Hin- und Rückreise auf der in Z 1 genannten Strecke,
 - 4. vier Fahrten im Monat während des ordentlichen Zivildienstes in beliebiger Richtung auf der in Z 1 genannten Strecke, soweit im selben Monat nicht Z 2 oder Z 3 anzuwenden ist und sofern es die jeweiligen Erfordernisse des Zivildienstes sonst zulassen, daß der Zivildienstleistende seine Einrichtung verläßt,
@@ -526,7 +525,7 @@ Zuschlag: € 144,00)
   - 7. die täglichen Fahrten nach § 27 Abs. 2,
   - 8. Reisen im Auftrag der Einrichtung.
 (2) Notwendige Fahrtkosten im Sinne des Abs. 1 sind jene Kosten, die bei Benützung eines Massenbeförderungsmittels unter Bedachtnahme auf die den Zivildienstpflichtigen zumutbare sowie den dienstlichen Erfordernissen entsprechende Fahrtdauer den geringsten Aufwand verursachen. § 6 der Reisegebührenvorschrift 1955 ist sinngemäß anzuwenden.
-(3) Der Bundesminister für Inneres kann für die nach Abs. 1 Z 6 und 7 gebührenden Vergütungen nach Anhörung des Zivildienstbeschwerderates durch Verordnung Pauschalsätze und den Auszahlungstermin festlegen. Bei Festsetzung dieser Vergütungen ist auf Abs. 2 Bedacht zu nehmen.
+(3) Der Bundesminister für Inneres kann für die nach Abs. 1 Z 6 und 7 gebührenden Vergütungen nach Anhörung des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten durch Verordnung Pauschalsätze und den Auszahlungstermin festlegen. Bei Festsetzung dieser Vergütungen ist auf Abs. 2 Bedacht zu nehmen.
 (4) Der Anspruch auf die pauschalierte Fahrtkostenvergütung nach Abs. 3 wird durch eine Dienstverhinderung infolge Krankheit oder eine Dienstfreistellung nach § 23a nicht berührt. Ist der Zivildienstleistende länger als einen Monat vom Dienst abwesend, hat die Zivildienstserviceagentur die nach Abs. 1 Z 6 und 7 gebührenden Vergütungen von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum letzten Tag des Monats, in dem der Zivildienstleistende den Dienst wieder antritt, einzustellen.
 (5) Sofern es im Interesse der Einfachheit und Zweckmäßigkeit gelegen ist, sind dem Zivildienstpflichtigen für die Fahrten nach Abs. 1 Z 1 bis 5 Fahrscheine (Gutscheine) für die Benützung der jeweils in Betracht kommenden Massenbeförderungsmittel (Abs. 2) zur Verfügung zu stellen. Werden Fahrscheine nicht zur Verfügung gestellt, sind die notwendigen Fahrtkosten in den Fällen des Abs. 1 Z 1, 3, 4 und 5 innerhalb von drei Tagen nach Beendigung der Reise bei der Einrichtung (Dienstverrichtungsstelle) nachzuweisen. Wird der Nachweis innerhalb der genannten Frist unterlassen, so erlischt der Anspruch auf Reisekostenvergütung.
 (6) Die Reisekostenvergütung nach Abs. 1 Z 1 bis 5 ist, sofern nicht Fahrscheine (Gutscheine) zur Verfügung gestellt werden, innerhalb von zwei Monaten nach Beendigung der Reise auszuzahlen.
@@ -596,9 +595,9 @@ leistet, hat für die Dauer eines solchen Dienstes Anspruch auf Entschädigung o
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40154824","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 37. (1) Jeder Zivildienstpflichtige ist berechtigt, vor, während oder nach der Leistung des Zivildienstes beim Zivildienstbeschwerderat in allen mit seiner Zivildienstpflicht zusammenhängenden Belangen Beschwerde zu führen (außerordentliche Beschwerde), wenn die vorangegangene Streitschlichtung bei der Schlichtungsstelle gemäß § 55 Abs. 4 erfolglos geblieben ist.
+§ 37. (1) Jeder Zivildienstpflichtige ist berechtigt, vor, während oder nach der Leistung des Zivildienstes beim Unabhängigen Beirat für Zivildienstbeschwerdeangelegenheiten in allen mit seiner Zivildienstpflicht zusammenhängenden Belangen Beschwerde zu führen (außerordentliche Beschwerde), wenn die vorangegangene Streitschlichtung bei der Schlichtungsstelle gemäß § 55 Abs. 4 erfolglos geblieben ist.
 (1a) Das Recht zur Einbringung einer Beschwerde gemäß Abs. 1 erlischt ein Jahr nach Kenntnis des Beschwerdegrundes durch den Beschwerdeführer, jedenfalls aber zwei Jahre nach Wegfall des Beschwerdegrundes.
-(2) Der Zivildienstbeschwerderat hat die Beschwerden zu prüfen und über ihre Erledigung Empfehlungen an den Bundesminister für Inneres zu beschließen. Er kann die Überprüfung von Beschwerden nötigenfalls an Ort und Stelle vornehmen und von den Organen der zuständigen Behörden und Rechtsträger alle einschlägigen Auskünfte einholen.
+(2) Der Unabhängige Beirat für Zivildienstbeschwerdeangelegenheiten hat die Beschwerden zu prüfen und über ihre Erledigung Empfehlungen an den Bundesminister für Inneres zu beschließen. Er kann die Überprüfung von Beschwerden nötigenfalls an Ort und Stelle vornehmen und von den Organen der zuständigen Behörden und Rechtsträger alle einschlägigen Auskünfte einholen.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR12061661","since":"1986-12-24"} -->
@@ -719,85 +718,82 @@ zu wählen.
 <!-- {"label":"§ 43","id":"NOR40154825","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Abschnitt VII**
-**Zivildienstbeschwerderat**
-§ 43. (1) Beim Bundesministerium für Inneres wird ein Zivildienstbeschwerderat eingerichtet.
-(2) Der Zivildienstbeschwerderat hat
-- 1. den Bundesminister für Inneres vor Erlassung der Verordnungen nach § 31 Abs. 3 zu beraten,
-- 2. Beschwerden nach § 37 zu behandeln und über ihre Erledigung Empfehlungen an den Bundesminister für Inneres zu beschließen,
-(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 83/2010)
+**Unabhängiger Beirat für Zivildienstbeschwerdeangelegenheiten**
+§ 43. (1) Beim Bundesministerium für Inneres wird ein Unabhängiger Beirat für Zivildienstbeschwerdeangelegenheiten eingerichtet.
+(2) Der Unabhängige Beirat für Zivildienstbeschwerdeangelegenheiten hat Beschwerden nach § 37 zu behandeln und über ihre Erledigung Empfehlungen an den Bundesminister für Inneres zu beschließen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40154826","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 44. (1) Der Zivildienstbeschwerderat besteht aus dem Vorsitzenden, seinen Stellvertretern und der erforderlichen Anzahl der weiteren Mitglieder. Die Mitglieder des Zivildienstbeschwerderates sind unter Bedachtnahme auf die Bestimmungen über die Zusammensetzung der Senate (§ 47) vom Bundespräsidenten über Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers (Art. 67 Abs. 1 B-VG) für eine Funktionsperiode von drei Jahren zu bestellen.
+§ 44. (1) Der Unabhängige Beirat für Zivildienstbeschwerdeangelegenheiten besteht aus dem Vorsitzenden, seinen Stellvertretern und der erforderlichen Anzahl der weiteren Mitglieder. Die Mitglieder des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten sind unter Bedachtnahme auf die Bestimmungen über die Zusammensetzung der Senate (§ 47) vom Bundespräsidenten über Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers (Art. 67 Abs. 1 B-VG) für eine Funktionsperiode von drei Jahren zu bestellen.
 (2) Scheiden Mitglieder während der Funktionsperiode aus oder kann mit den bestellten Mitgliedern nicht das Auslangen gefunden werden, so sind, für den Rest der Funktionsperiode neue Mitglieder zu bestellen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40154827","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 45. (1) Der Vorsitzende des Zivildienstbeschwerderates sowie dessen Stellvertreter müssen dem Richterstand angehören und zum Zeitpunkt ihrer Ernennung das Richteramt aktiv ausüben.
-(2) Zu Mitgliedern des Zivildienstbeschwerderates dürfen nur Personen ernannt werden, die das aktive Wahlrecht zum Nationalrat besitzen.
-(3) Die Mitgliedschaft zum Zivildienstbeschwerderat endet mit dem Ablauf der Bestellungsdauer, dem Verlust des aktiven Wahlrechtes zum Nationalrat oder dem dem Zivildienstbeschwerderat gegenüber schriftlich erklärten Verzicht auf die Mitgliedschaft.
+§ 45. (1) Der Vorsitzende des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten sowie dessen Stellvertreter müssen dem Richterstand angehören und zum Zeitpunkt ihrer Ernennung das Richteramt aktiv ausüben.
+(2) Zu Mitgliedern des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten dürfen nur Personen ernannt werden, die das aktive Wahlrecht zum Nationalrat besitzen.
+(3) Die Mitgliedschaft zum Unabhängigen Beirat für Zivildienstbeschwerdeangelegenheiten endet mit dem Ablauf der Bestellungsdauer, dem Verlust des aktiven Wahlrechtes zum Nationalrat oder dem dem Unabhängigen Beirat für Zivildienstbeschwerdeangelegenheiten gegenüber schriftlich erklärten Verzicht auf die Mitgliedschaft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40154828","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 46. Die Mitglieder des Zivildienstbeschwerderates sind in Ausübung ihres Amtes an keine Weisungen gebunden.
+§ 46. Die Mitglieder des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten sind in Ausübung ihres Amtes an keine Weisungen gebunden.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40154829","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 47. (1) Der Zivildienstbeschwerderat beschließt in Senaten.
-(2) Jedes Mitglied des Zivildienstbeschwerderates kann mehreren Senaten angehören.
-(3) Jedem Senat des Zivildienstbeschwerderates gehören als Mitglieder an:
-- 1. Der Vorsitzende des Zivildienstbeschwerderates oder einer seiner Stellvertreter als Senatsvorsitzender;
+§ 47. (1) Der Unabhängige Beirat für Zivildienstbeschwerdeangelegenheiten beschließt in Senaten.
+(2) Jedes Mitglied des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten kann mehreren Senaten angehören.
+(3) Jedem Senat des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten gehören als Mitglieder an:
+- 1. Der Vorsitzende des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten oder einer seiner Stellvertreter als Senatsvorsitzender;
 - 2. ein rechtskundiger Vertreter des Bundesministers für Inneres als Berichterstatter;
 - 3. zwei Mitglieder auf Vorschlag von solchen Jugendorganisationen oder deren Verbänden, die nach ihren Statuten für die wirtschaftlichen, sozialen, rechtlichen und kulturellen Angelegenheiten der Jugend wirken und nach Zusammensetzung und Mitgliederzahl eine repräsentative Interessenvertretung der österreichischen Jugend darstellen;
 - 4. zwei weitere Mitglieder, die auf Grund ihrer Ausbildung, beruflichen Tätigkeit und Lebenserfahrung für ihre Aufgabe besonders gut geeignet sind und wenn möglich ein abgeschlossenes Studium der Psychologie aufweisen, und zwar das eine auf Vorschlag der Wirtschaftskammer Österreichs, das andere auf Vorschlag der Bundeskammer für Arbeiter und Angestellte.
-(4) Verfügungen, die nur den Gang des Verfahrens betreffen oder der Vorbereitung der Beschlußfassung im Senat dienen, hat der Vorsitzende des Zivildienstbeschwerderates zu erlassen.
-(5) Die Vorschläge nach Abs. 3 Z 3 und 4 sind dem Bundesminister für Inneres zu erstatten. Bei der Bestellung nach Abs. 3 Z 1 ist auf § 63a Abs. 2 des Richterdienstgesetzes 1961, BGBl. Nr. 305, Bedacht zu nehmen. Sofern die in Abs. 3 Z 3 und 4 genannten Stellen der Aufforderung, Ratsmitglieder vorzuschlagen, nicht binnen acht Wochen nachkommen, entfällt für die betreffende Funktionsperiode ihr Vorschlagsrecht.
+(4) Verfügungen, die nur den Gang des Verfahrens betreffen oder der Vorbereitung der Beschlußfassung im Senat dienen, hat der Vorsitzende des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten zu erlassen.
+(5) Die Vorschläge nach Abs. 3 Z 3 und 4 sind dem Bundesminister für Inneres zu erstatten. Bei der Bestellung nach Abs. 3 Z 1 ist auf § 63a Abs. 2 des Richterdienstgesetzes 1961, BGBl. Nr. 305, Bedacht zu nehmen. Sofern die in Abs. 3 Z 3 und 4 genannten Stellen der Aufforderung, Beiratsmitglieder vorzuschlagen, nicht binnen acht Wochen nachkommen, entfällt für die betreffende Funktionsperiode ihr Vorschlagsrecht.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40154830","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 48. (1) Zu einem Beschluß ist die Anwesenheit des Vorsitzenden, des Berichterstatters und dreier weiterer stimmberechtigter Senatsmitglieder erforderlich.
 (2) Ein Beschluß bedarf der Mehrheit der abgegebenen Stimmen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
-(3) Der Vorsitzende des Zivildienstbeschwerderates kann die Beratung und Beschlussfassung in Fällen, in denen nach dem begründeten Beschlussantrag des Berichterstatters eine einhellige Beschlussfassung zu erwarten ist, durch Einholung der Zustimmung der anderen Senatsmitglieder im Umlaufweg ersetzen. Bei Entscheidungen im Umlaufweg ist Einstimmigkeit erforderlich. Die Zustimmung kann nur schriftlich erteilt werden. Das Ergebnis der Entscheidungsfindung im Umlaufweg ist den Senatsmitgliedern bekanntzugeben.
+(3) Der Vorsitzende des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten kann die Beratung und Beschlussfassung in Fällen, in denen nach dem begründeten Beschlussantrag des Berichterstatters eine einhellige Beschlussfassung zu erwarten ist, durch Einholung der Zustimmung der anderen Senatsmitglieder im Umlaufweg ersetzen. Bei Entscheidungen im Umlaufweg ist Einstimmigkeit erforderlich. Die Zustimmung kann nur schriftlich erteilt werden. Das Ergebnis der Entscheidungsfindung im Umlaufweg ist den Senatsmitgliedern bekanntzugeben.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40154831","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 49. (1) Der Vorsitzende des Zivildienstbeschwerderates hat vor Ende jeden Kalenderjahres für die Dauer des folgenden Kalenderjahres die Senate zusammenzusetzen und die Geschäfte unter die Senate zu verteilen. Zugleich hat er die Reihenfolge zu bestimmen, in der die übrigen Ratsmitglieder bei Verhinderung eines Senatsmitgliedes in die Senate eintreten. Der Vorsitzende hat im Falle der Notwendigkeit auch Änderungen der Geschäftseinteilung während des laufenden Kalenderjahres vorzunehmen.
+§ 49. (1) Der Vorsitzende des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten hat vor Ende jeden Kalenderjahres für die Dauer des folgenden Kalenderjahres die Senate zusammenzusetzen und die Geschäfte unter die Senate zu verteilen. Zugleich hat er die Reihenfolge zu bestimmen, in der die übrigen Beiratsmitglieder bei Verhinderung eines Senatsmitgliedes in die Senate eintreten. Der Vorsitzende hat im Falle der Notwendigkeit auch Änderungen der Geschäftseinteilung während des laufenden Kalenderjahres vorzunehmen.
 (2) Im Falle der Verhinderung des Vorsitzenden hat die Aufgaben nach Abs. 1 der dem Lebensalter nach älteste Stellvertreter zu übernehmen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40154832","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 50. Die Beistellung der sachlichen und personellen Erfordernisse sowie die Führung der Geschäfte des Zivildienstbeschwerderates obliegen dem Bundesministerium für Inneres.
+§ 50. Die Beistellung der sachlichen und personellen Erfordernisse sowie die Führung der Geschäfte des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten obliegen dem Bundesministerium für Inneres.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40154833","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 51. (1) Der Senatsvorsitzende und der Berichterstatter haben Anspruch auf Vergütung der Reise(Fahrt)Auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Der Senatsvorsitzende hat ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung. Dem Vorsitzenden des Zivildienstbeschwerderates und seinem an Jahren ältesten Stellvertreter steht für den mit der Leitung des Zivildienstbeschwerderates verbundenen notwendigen Zeit- und Arbeitsaufwand eine Pauschalvergütung zu. Die Vergütungen für Zeit- und Arbeitsaufwand sind vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
-(2) Die übrigen Ratsmitglieder haben Anspruch auf Vergütung der Reise(Fahrt)auslagen, wie sie einem auf Dienstreise befindlichen Bundesbeamten der Gebührenstufe 3 nach der Reisegebührenvorschrift 1955 zusteht. Ferner haben sie für die Teilnahme an einem Verhandlungs- bzw. Sitzungstag Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Sitzungsgebühr, die vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen ist. Darüber hinaus gebührt ihnen eine Entschädigung für Zeitversäumnis nach dem Gebührenanspruchsgesetz 1975 (GebAG), BGBl. Nr. 136, wie sie Vertrauenspersonen in den im Geschwornen- und Schöffenlistengesetz zur Bildung der Jahreslisten berufenen Kommissionen zusteht.
+§ 51. (1) Der Senatsvorsitzende und der Berichterstatter haben Anspruch auf Vergütung der Reise(Fahrt)Auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Der Senatsvorsitzende hat ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung. Dem Vorsitzenden des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten und seinem an Jahren ältesten Stellvertreter steht für den mit der Leitung des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten verbundenen notwendigen Zeit- und Arbeitsaufwand eine Pauschalvergütung zu. Die Vergütungen für Zeit- und Arbeitsaufwand sind vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
+(2) Die übrigen Beiratsmitglieder haben Anspruch auf Vergütung der Reise(Fahrt)auslagen, wie sie einem auf Dienstreise befindlichen Bundesbeamten der Gebührenstufe 3 nach der Reisegebührenvorschrift 1955 zusteht. Ferner haben sie für die Teilnahme an einem Verhandlungs- bzw. Sitzungstag Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Sitzungsgebühr, die vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen ist. Darüber hinaus gebührt ihnen eine Entschädigung für Zeitversäumnis nach dem Gebührenanspruchsgesetz 1975 (GebAG), BGBl. Nr. 136, wie sie Vertrauenspersonen in den im Geschwornen- und Schöffenlistengesetz zur Bildung der Jahreslisten berufenen Kommissionen zusteht.
 (3) Über die Ansprüche nach Abs. 1 und 2 hat der Bundesminister für Inneres zu entscheiden. Die Auszahlung der Vergütungen obliegt der Zivildienstserviceagentur.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40154834","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 52. (1) Die Ratsmitglieder sind zur Amtsverschwiegenheit verpflichtet.
-(2) Ratsmitglieder, die ihr Amt pflichtwidrig versehen oder zweimal unentschuldigt Sitzungen fernbleiben, sind vom Bundespräsidenten über Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers (Art. 67 Abs. 1 B-VG) ihres Amtes zu entheben.
+§ 52. (1) Die Beiratsmitglieder sind zur Amtsverschwiegenheit verpflichtet.
+(2) Beiratsmitglieder, die ihr Amt pflichtwidrig versehen oder zweimal unentschuldigt Sitzungen fernbleiben, sind vom Bundespräsidenten über Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers (Art. 67 Abs. 1 B-VG) ihres Amtes zu entheben.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40154835","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 53. Die Bezirksverwaltungsbehörden haben auf Ersuchen des Zivildienstbeschwerderates in den Fällen des § 43 Abs. 2 Z 2 mittelbare Beweisaufnahmen und Erhebungen (§ 55 Abs. 1 AVG) durchzuführen, soweit dies für die Empfehlung nach § 37 Abs. 2 erforderlich ist.
+§ 53. Die Bezirksverwaltungsbehörden haben auf Ersuchen des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten in den Fällen des § 43 Abs. 2 Z 2 mittelbare Beweisaufnahmen und Erhebungen (§ 55 Abs. 1 AVG) durchzuführen, soweit dies für die Empfehlung nach § 37 Abs. 2 erforderlich ist.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40154836","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 54. (1) Die Bundesregierung hat für den Zivildienstbeschwerderat eine Geschäftsordnung zu erlassen, in der vor allem nähere Bestimmungen über die Aufgaben des Berichterstatters und des Vorsitzenden sowie über die Einladungen zu den Ratssitzungen zu treffen sind.
-(2) Der Vorsitzende des Zivildienstbeschwerderates hat jährlich bis spätestens 15. März des darauffolgenden Jahres dem Bundesminister für Inneres einen Bericht über die Tätigkeit des Zivildienstbeschwerderates im abgelaufenen Kalenderjahr zu erstatten. In diesem sind allenfalls auch Anregungen für Änderungen des Zivildienstgesetzes oder der Geschäftsordnung des Zivildienstbeschwerderates zu geben.
+§ 54. (1) Die Bundesregierung hat für den Unabhängigen Beirat für Zivildienstbeschwerdeangelegenheiten eine Geschäftsordnung zu erlassen, in der vor allem nähere Bestimmungen über die Aufgaben des Berichterstatters und des Vorsitzenden sowie über die Einladungen zu den Ratssitzungen zu treffen sind.
+(2) Der Vorsitzende des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten hat jährlich bis spätestens 15. März des darauffolgenden Jahres dem Bundesminister für Inneres einen Bericht über die Tätigkeit des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten im abgelaufenen Kalenderjahr zu erstatten. In diesem sind allenfalls auch Anregungen für Änderungen des Zivildienstgesetzes oder der Geschäftsordnung des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten zu geben. Die Bundesministerin für Inneres kann sich beim Vorsitzenden über die Gegenstände der Geschäftsführung unterrichten.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40076126","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
@@ -836,9 +832,9 @@ zu wählen.
 (3) Die Empfänger der Daten sind:
 - 1. die Rechtsträger und ihre Einrichtungen;
 - 2. die Landeshauptmänner, Bezirksverwaltungsbehörden und Landespolizeidirektionen;
-- 3. die Unabhängigen Verwaltungssenate in den Ländern, soweit sie als Berufungsbehörde tätig werden;
+- 3. die Verwaltungsgerichte in den Ländern, soweit sie im Rahmen einer Beschwerde nach diesem Bundesgesetz tätig werden;
 - 4. die Militärkommanden;
-- 5. der Zivildienstbeschwerderat;
+- 5. der Unabhängige Beirat für Zivildienstbeschwerdeangelegenheiten;
 - 6. der Hauptverband der österreichischen Sozialversicherungsträger und die Träger der Sozialversicherung;
 - 7. der Bundesminister für Inneres;
 - 8. das Heerespersonalamt;
@@ -869,7 +865,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 <!-- {"label":"§ 60","id":"NOR40154839","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Verwaltungsübertretungen**
-§ 60. Wer der Zuweisung zu einer Einrichtung im Rahmen des ordentlichen Zivildienstes länger als 30 Tage oder der Zuweisung im Rahmen des außerordentlichen Zivildienstes länger als acht Tage nicht Folge leistet, begeht, sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+§ 60. Wer der Zuweisung zu einer Einrichtung im Rahmen des ordentlichen Zivildienstes länger als 30 Tage oder der Zuweisung im Rahmen des außerordentlichen Zivildienstes länger als acht Tage nicht Folge leistet, begeht, sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40122105","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
@@ -926,7 +922,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 <!-- {"label":"§ 70","id":"NOR40154840","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Subsidiaritätsklausel**
-§ 70. Eine Verwaltungsübertretung nach den §§ 60 bis 68 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
+§ 70. Eine Verwaltungsübertretung nach den §§ 60 bis 68 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12061695","since":"1986-12-24"} -->
@@ -994,6 +990,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (8) Vermögensrechtliche Ansprüche auf Grund des § 28 Abs. 1 verjähren, wenn diese nicht bis sechs Monate nach dem Ende der Ableistung des ordentlichen Zivildienstes geltend gemacht werden.
 (9) Auf vermögensrechtliche Ansprüche auf Grund dieses Bundesgesetzes kann vom Anspruchsberechtigten jederzeit verzichtet werden.
 (10) Auf jene Verfahren betreffend Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, die vor dem 1. Juni 2011 bereits eingeleitet wurden, ist § 34 in der bis zum Ablauf des 31. Mai 2011 geltenden Fassung anzuwenden.
+(11) Mit Ablauf des 31. Dezember 2013 beim Zivildienstbeschwerderat anhängige Verfahren werden ab 1. Jänner 2014 vom Unabhängigen Beirat für Zivildienstbeschwerdeangelegenheiten weitergeführt.
 
 ## § 76c
 <!-- {"label":"§ 76c","id":"NOR40154859","since":"2013-08-01","amended_by":"BGBl. I Nr. 163/2013"} -->
