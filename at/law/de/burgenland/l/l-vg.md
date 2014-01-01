@@ -454,12 +454,11 @@ Die Landesregierung hat dem Landtag ehestens, jedenfalls aber vor der Vorlage de
 (4) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 43
-<!-- {"label":"Art. 43","id":"LBG12002749","since":"1983-03-16","amended_by":"LGBl. Nr. 6/1983"} -->
+<!-- {"label":"Art. 43","id":"LBG40015246","since":"2014-01-01","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 43**
-**Überprüfung der Geschäftsführung der Landesregierung**
-**Fragerecht des Landtages**
-(1) Der Landtag ist befugt, die Geschäftsführung der Landesregierung zu überprüfen und deren Mitglieder über alle Gegenstände der Vollziehung zu befragen und alle einschlägigen Auskünfte zu verlangen.
+**Überprüfung der Geschäftsführung der Landesregierung Fragerecht des Landtages**
+(1) Der Landtag ist befugt, die Geschäftsführung der Landesregierung zu überprüfen und deren Mitglieder über alle Gegenstände der Vollziehung, soweit es sich nicht um die Verwaltungsgerichtsbarkeit handelt, zu befragen und alle einschlägigen Auskünfte zu verlangen.
 (2) Dem Fragerecht unterliegen insbesondere Regierungsakte sowie Angelegenheiten der behördlichen Verwaltung oder der Verwaltung des Landes als Träger von Privatrechten.
 (3) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
@@ -471,11 +470,11 @@ Die Landesregierung hat dem Landtag ehestens, jedenfalls aber vor der Vorlage de
 Jedes Mitglied des Landtages hat das Recht, an die Mitglieder der Landesregierung schriftliche Anfragen sowie in den Sitzungen des Landtages kurze mündliche Anfragen zu richten. Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 44a
-<!-- {"label":"Art. 44a","id":"LBG12003731","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
+<!-- {"label":"Art. 44a","id":"LBG40015247","since":"2014-01-01","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 44a**
 **Aktuelle Stunde**
-(1) Der Landtag ist befugt, über Themen von allgemeinem aktuellem Interesse aus dem Bereich der Vollziehung des Landes eine Aussprache durchzuführen; dabei können weder Anträge gestellt noch Beschlüsse gefaßt werden.
+(1) Der Landtag ist befugt, über Themen von allgemeinem aktuellem Interesse aus dem Bereich der Vollziehung des Landes, soweit es sich nicht um die Verwaltungsgerichtsbarkeit handelt, eine Aussprache durchzuführen; dabei können weder Anträge gestellt noch Beschlüsse gefaßt werden.
 (2) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 45
@@ -487,11 +486,11 @@ Jedes Mitglied des Landtages hat das Recht, an die Mitglieder der Landesregierun
 (2) Darüber hinaus hat die Landesregierung den Landtag über alle geplanten bedeutsamen Regierungsakte frühzeitig zu informieren.
 
 ## Art. 46
-<!-- {"label":"Art. 46","id":"LBG40002481","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
+<!-- {"label":"Art. 46","id":"LBG40015248","since":"2014-01-01","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 46**
 **Entschließungen und Einsetzung von Untersuchungsausschüssen**
-(1) Der Landtag ist befugt, seinen Wünschen über die Ausübung der Vollziehung in Entschließungen Ausdruck zu geben und Untersuchungsausschüsse einzusetzen.
+(1) Der Landtag ist befugt, seinen Wünschen über die Ausübung der Vollziehung, soweit es sich nicht um die Verwaltungsgerichtsbarkeit handelt, in Entschließungen Ausdruck zu geben und Untersuchungsausschüsse einzusetzen.
 (2) Alle Rechtsträger, die der Kontrolle des Landes-Rechnungshofs unterliegen, sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen in angemessener Frist Folge zu leisten und auf Verlangen ihre Akten vorzulegen.
 (3) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
@@ -521,13 +520,13 @@ Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel se
 (3) Die Bestimmungen der Absätze 1 und 2 gelten sinngemäß für den Fall der erforderlichen Nachwahl eines Mitgliedes des Bundesrates oder eines Ersatzmitgliedes.
 
 ## Art. 50
-<!-- {"label":"Art. 50","id":"LBG12003732","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
+<!-- {"label":"Art. 50","id":"LBG40015250","since":"2014-01-01","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **III. VOLLZIEHUNG DES LANDES**
 **A. LANDESREGIERUNG**
 **Artikel 50**
 **Aufgaben**
-(1) Die Landesregierung übt die Vollziehung des Landes aus.
+(1) Die Landesregierung übt die Vollziehung des Landes, soweit es sich nicht um die Verwaltungsgerichtsbarkeit handelt, aus.
 (2) Wenn die sofortige Erlassung von Maßnahmen, die verfassungsgemäß einer Beschlußfassung des Landtages bedürfen, zur Abwehr eines offenkundigen, nicht wieder gutzumachenden Schadens für die Allgemeinheit zu einer Zeit notwendig wird, in der der Landtag nicht rechtzeitig zusammentreten kann oder in seiner Tätigkeit durch höhere Gewalt behindert ist, kann die Landesregierung im Einvernehmen mit dem Hauptausschuß (Artikel 42a) diese Maßnahmen durch vorläufige gesetzändernde Verordnungen treffen. Diese sind von der Landesregierung unverzüglich der Bundesregierung zur Kenntnis zu bringen.
 (3) Jede nach Absatz 2 erlassene Verordnung ist von der Landesregierung unverzüglich dem Landtag vorzulegen, den der Präsident des Landtages, sobald das Hindernis für das Zusammentreten des Landtages weggefallen ist, für einen der folgenden acht Tage einzuberufen hat. Binnen vier Wochen nach der Vorlage, bei einem länger als vier Wochen andauernden Hindernis für das Zusammentreten des Landtages binnen vier Wochen nach dem Wegfall dieses Hindernisses, hat der Landtag entweder an Stelle der Verordnung ein entsprechendes Landesgesetz zu beschließen oder durch Beschluß das Verlangen zu stellen, daß die Verordnung von der Landesregierung sofort außer Kraft gesetzt wird. Diesem Verlangen hat die Landesregierung unverzüglich zu entsprechen. Zum Zweck der rechtzeitigen Beschlußfassung des Landtages hat der Präsident die Vorlage spätestens am vorletzten Tag der vierwöchigen Frist zur Abstimmung zu stellen; die näheren Bestimmungen trifft die Geschäftsordnung des Landtages. Wird die Verordnung nach den vorhergehenden Bestimmungen von der Landesregierung aufgehoben, treten mit dem Tag des Inkrafttretens der Aufhebung die gesetzlichen Bestimmungen wieder in Wirksamkeit, die durch die Verordnung aufgehoben worden waren.
 (4) Die im Absatz 2 bezeichneten Verordnungen dürfen jedenfalls nicht eine Abänderung landesverfassungsgesetzlicher Bestimmungen bedeuten und weder eine dauernde finanzielle Belastung des Landes, noch eine finanzielle Belastung des Bundes oder der Gemeinden, noch finanzielle Verpflichtungen der Staatsbürger, noch eine Veräußerung von Landeseigentum, noch Maßnahmen in Angelegenheiten des Arbeiterrechtes sowie Arbeiter- und Angestelltenschutzes, soweit es sich um land- und forstwirtschaftliche Arbeiter und Angestellte handelt, noch endlich solche in Angelegenheiten der Kammern für Arbeiter und Angestellte auf land- und forstwirtschaftlichem Gebiet zum Gegenstand haben.
@@ -686,6 +685,17 @@ Die Mitglieder der Landesregierung haben gegenüber dem Land Burgenland Anspruch
 **Artikel 66**
 **Vertretung des Landeshauptmannes**
 Der Landeshauptmann wird durch den Landeshauptmann-Stellvertreter vertreten.
+
+## Art. 66a
+<!-- {"label":"Art. 66a","id":"LBG40015262","since":"2014-01-01","amended_by":"LGBl. Nr. 75/2013"} -->
+
+**C. VERWALTUNGSGERICHTSBARKEIT DES LANDES**
+**Artikel 66a**
+**Landesverwaltungsgericht**
+(1) Für das Land Burgenland besteht ein Landesverwaltungsgericht. Dieses hat seinen Sitz in der Landeshauptstadt Eisenstadt.
+(2) Das Landesverwaltungsgericht besteht aus folgenden Mitgliedern: Präsidentin oder Präsident, Vizepräsidentin oder Vizepräsident und der erforderlichen Zahl von sonstigen Mitgliedern.
+(3) Die Mitglieder des Landesverwaltungsgerichtes werden von der Landesregierung zu Richterinnen und Richtern ernannt und sind in Ausübung ihres richterlichen Amtes unabhängig.
+(4) Die Organisation und das Dienstrecht des Landesverwaltungsgerichtes werden durch Landesgesetz geregelt.
 
 ## Art. 67
 <!-- {"label":"Art. 67","id":"LBG40005506","since":"2005-07-26","amended_by":"LGBl. Nr. 54/2005"} -->
@@ -918,13 +928,13 @@ umgehend zur Kenntnis zu bringen. Die Landesregierung hat dem Landtag dabei die 
 (3) Die Gemeinde ist selbständiger Wirtschaftskörper. Sie hat das Recht, innerhalb der Schranken der allgemeinen Bundes- und Landesgesetze Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, wirtschaftliche Unternehmungen zu betreiben, sowie im Rahmen der Finanzverfassung ihren Haushalt selbständig zu führen und Abgaben auszuschreiben.
 
 ## Art. 85
-<!-- {"label":"Art. 85","id":"LBG40002496","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
+<!-- {"label":"Art. 85","id":"LBG40015260","since":"2014-01-01","amended_by":"LGBl. Nr. 75/2013"} -->
 
 **Artikel 85**
 **Wirkungsbereich**
 (1) Der Wirkungsbereich der Gemeinde ist in den Angelegenheiten der Landesvollziehung ein eigener und ein vom Land übertragener.
 (2) Die in den Gesetzen geregelten Angelegenheiten, einschließlich jener des Artikels 84 Absatz 3, sind solche des eigenen Wirkungsbereiches der Gemeinde, soweit sie ausdrücklich als solche bezeichnet sind. Alle anderen Angelegenheiten der Gemeinde sind solche des übertragenen Wirkungsbereiches.
-(3) Die Angelegenheiten des eigenen Wirkungsbereiches hat die Gemeinde im Rahmen der Gesetze und Verordnungen in eigener Verantwortung frei von Weisungen und - vorbehaltlich der Überprüfung der Rechtmäßigkeit von Bescheiden durch die Aufsichtsbehörde auf Grund einer Vorstellung - unter Ausschluß eines Rechtsmittels an Verwaltungsorgane außerhalb der Gemeinde zu besorgen. Dem Land kommt gegenüber der Gemeinde bei Besorgung ihres eigenen Wirkungsbereiches ein Aufsichtsrecht zu.
+(3) Die Angelegenheiten des eigenen Wirkungsbereiches hat die Gemeinde im Rahmen der Gesetze und Verordnungen in eigener Verantwortung frei von Weisungen und unter Ausschluß eines Rechtsmittels an Verwaltungsorgane außerhalb der Gemeinde zu besorgen. Dem Land kommt gegenüber der Gemeinde bei Besorgung ihres eigenen Wirkungsbereiches ein Aufsichtsrecht zu.
 (4) Die Angelegenheiten des übertragenen Wirkungsbereichs hat die Gemeinde nach Maßgabe der Gesetze im Auftrag und nach den Weisungen des Landes zu besorgen.
 
 ## Art. 86
