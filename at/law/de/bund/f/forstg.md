@@ -691,7 +691,7 @@ zu erlassen.
 - 2. die Lagerung solcher Hölzer, auch außerhalb des Waldes, nur gestattet ist, wenn sie bestimmten chemischen oder mechanischen Behandlungsweisen, wie Besprühen oder Entrindung, unterworfen sind.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40152147","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40152148","since":"2014-01-01","amended_by":"BGBl. I Nr. 104/2013"} -->
 
 **Verwendung von Pflanzenschutzmitteln**
 § 46. (1) Als Pflanzenschutzmittel dürfen – unter Berücksichtigung der Aufbrauchfrist – nur Produkte verwendet werden, die in das Pflanzenschutzmittelregister gemäß § 4 Abs. 2 des Pflanzenschutzmittelgesetzes 2011, BGBl. I Nr. 10/2011, eingetragen sind.
@@ -1663,7 +1663,7 @@ besondere Bedeutung zukommt.
 (6) Die Überprüfung der widmungsgemäßen Verwendung der Zuschüsse obliegt dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft. Die Versicherungsanstalten sind verpflichtet, die erforderlichen Auskünfte zu erteilen und in die bezüglichen Unterlagen Einsicht nehmen zu lassen.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40152415","since":"2013-06-21","amended_by":"BGBl. I Nr. 104/2013"} -->
+<!-- {"label":"§ 170","id":"NOR40152494","since":"2014-01-01","amended_by":"BGBl. I Nr. 189/2013"} -->
 
 **XII. ABSCHNITT**
 **ALLGEMEINE, STRAF-, AUFHEBUNGS-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -1673,7 +1673,7 @@ besondere Bedeutung zukommt.
 (3) In den Fällen der §§ 110, 113, 114 und 173 Abs. 2 lit. b ist jene Behörde zuständig, in deren Bereich der Sitz eines Forstbetriebes liegt, sofern dieser Betrieb eine wirtschaftliche Einheit bildet; der Sitz einer Zentralverwaltung von Forstbetrieben begründet eine solche Zuständigkeit nicht. In den Fällen des § 50 ist jene Behörde örtlich zuständig, in deren Bereich die genehmigungspflichtigen Anlagen gelegen sind. In allen übrigen Fällen ergibt sich die örtliche Zuständigkeit aus der Lage der Waldfläche.
 (4) In den Fällen des Abs. 3 erster und zweiter Satz hat die danach jeweils zuständige Behörde das Einvernehmen mit jener Behörde oder jenen Behörden herzustellen, in deren Bereich die Waldflächen gelegen sind.
 (5) Ist in einer Sache der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder der Landeshauptmann zuständig, so können sie zur Durchführung des Verfahrens einschließlich der Erlassung des Bescheides die nachgeordnete Behörde ermächtigen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist. In diesem Fall tritt die ermächtigte Behörde vollständig an die Stelle der bisher zuständigen Behörde. Dies gilt auch für Verfahren gemäß § 185 Abs. 6.
-(6) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde, die sich auf gewerbliche Anlagen beziehen, entscheidet der unabhängige Verwaltungssenat.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 189/2013)
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR40029369","since":"2002-06-01","amended_by":"BGBl. I Nr. 59/2002"} -->
