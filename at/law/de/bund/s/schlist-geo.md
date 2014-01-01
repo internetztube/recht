@@ -86,13 +86,13 @@ language_status: "official"
 (4) Ist bei der ersten Abstimmung außer dem Vorsitzenden nur ein Beisitzer anwesend, so hat der Vorsitzende bereits an dieser teilzunehmen. Ein Beschluß der Schlichtungsstelle kommt in diesem Fall durch Übereinstimmung zwischen dem Vorsitzenden und dem Beisitzer zustande.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12102699","since":"1987-09-16"} -->
+<!-- {"label":"§ 10","id":"NOR40154965","since":"2014-01-01","amended_by":"BGBl. II Nr. 242/2013"} -->
 
 **Entscheidung**
 § 10. (1) Die Schlichtungsstelle hat die Entscheidung möglichst rasch innerhalb der durch die Anträge der Streitteile bestimmten Grenzen und unter Abwägung der Interessen des Betriebes einerseits und der Arbeitnehmerschaft (Arbeitnehmergruppe) andererseits zu fällen.
 (2) Die Schlichtungsstelle ist bei ihrer Entscheidung an das übereinstimmende Vorbringen und die übereinstimmenden Anträge der Streitteile gebunden.
 (3) Die Entscheidung der Schlichtungsstelle gilt als Betriebsvereinbarung.
-(4) Gegen die Entscheidung der Schlichtungsstelle ist eine Berufung nicht zulässig.
+(4) Gegen die Entscheidung der Schlichtungsstelle kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12102700","since":"1987-09-16"} -->
