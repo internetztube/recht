@@ -53,6 +53,28 @@ Die Mitglieder des Landesverwaltungsgerichtes haben vor Antritt ihres Amtes die 
 (2) Zur Präsidentin oder zum Präsidenten oder zur Vizepräsidentin oder zum Vizepräsidenten darf nicht ernannt werden, wer eine der im Abs. 1 bezeichneten Funktionen in den letzten fünf Jahren ausgeübt hat.
 (3) Die Mitglieder des Landesverwaltungsgerichtes dürfen für die Dauer ihrer Bestellung keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes hervorrufen könnte. Ob eine Tätigkeit geeignet ist, derartige Zweifel hervorzurufen, entscheidet die Präsidentin oder der Präsident auf Antrag oder von Amts wegen mit Bescheid. Über Beschwerden gegen diesen Bescheid entscheidet das Bundesverwaltungsgericht durch einen Senat.
 
+## § 6
+<!-- {"label":"§ 6","id":"LBG40016647","since":"2014-01-01","amended_by":"LGBl. Nr. 57/2014"} -->
+
+**2. Abschnitt**
+**Organe**
+**§ 6**
+**Präsidentin oder Präsident, Leitung**
+(1) Die Präsidentin oder der Präsident leitet das Landesverwaltungsgericht und vertritt dieses nach außen. Sie oder er wird im Verhinderungsfall von der Vizepräsidentin oder dem Vizepräsidenten vertreten; als Verhinderungsfall gilt auch die Befangenheit der Präsidentin oder des Präsidenten. Ist auch die Vizepräsidentin oder der Vizepräsident verhindert, ist zur Vertretung dasjenige Mitglied des Landesverwaltungsgerichtes berufen, das dem Landesverwaltungsgericht unter Berücksichtigung einer allfälligen Dienstzeit als Mitglied des Unabhängigen Verwaltungssenates Burgenland am längsten angehört, bei mehreren gleich lang angehörenden Mitgliedern das Mitglied mit der längsten Dienstzeit zum Land Burgenland. Diese Vertretungsregelungen gelten auch, wenn die Stelle der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten unbesetzt ist.
+(2) Die Präsidentin oder der Präsident führt alle Angelegenheiten der Justizverwaltung, soweit sie nicht in diesem Landesgesetz anderen Organen ausdrücklich zugewiesen sind. Dazu zählen sämtliche dienstrechtliche Angelegenheiten mit Ausnahme des Vollzugs des Burgenländischen Landesbeamten-Besoldungsrechtsgesetzes 2001 - LBBG 2001, der §§ 24 und 25 Bgld. LVwGG, der besoldungsrechtlichen Bestimmungen des Burgenländischen Landesvertragsbedienstetengesetzes 2013 und des Burgenländischen Landesbeamten-Pensionsgesetzes 2002 sowie der Erlassung von Verordnungen nach den Dienstrechtsgesetzen. Weiters zählen dazu sämtliche organisatorische bzw. innerdienstliche Angelegenheiten des Landesverwaltungsgerichtes, insbesondere
+- 1. die Leitung des Dienstbetriebs einschließlich der Erlassung einer für den ordnungsgemäßen Geschäftsgang notwendigen Dienstbetriebs- und Kanzleiordnung sowie die Leitung der Geschäftsstelle,
+- 2. die Wahrnehmung der Dienstaufsicht über die Vizepräsidentin oder den Vizepräsidenten, über die sonstigen Mitglieder und über die nichtrichterlichen Bediensteten,
+- 3. die Erstellung einer Dienstbeschreibung für die Vizepräsidentin oder den Vizepräsidenten und die sonstigen Mitglieder,
+- 4. die Abgabe von Stellungnahmen insbesondere im Rahmen von Begutachtungsverfahren.
+Dienstrechtliche Angelegenheiten betreffend die Präsidentin oder den Präsidenten obliegen der Vizepräsidentin oder dem Vizepräsidenten.
+(3) Bei der Wahrnehmung der Aufgaben nach Abs. 2 ist die Präsidentin oder der Präsident an keine Weisungen gebunden. Die Landesregierung ist berechtigt, sich über alle Gegenstände des Abs. 2 zu unterrichten. Die Präsidentin oder der Präsident ist verpflichtet, die verlangten Auskünfte unter Wahrung des Grundrechts auf Datenschutz und sonstiger bundesverfassungsrechtlicher Verschwiegenheitspflichten zu erteilen. Unter Beachtung der Grundsätze der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis kann sich die Präsidentin oder der Präsident zur Unterstützung bei der Erfüllung ihrer oder seiner Aufgaben mit Zustimmung der Landesamtsdirektorin oder des Landesamtsdirektors des Amtes der Landesregierung bedienen.
+(4) Die Präsidentin oder der Präsident hat unter Berücksichtigung der innerdienstlichen Grundsätze des Amtes der Landesregierung eine zweckmäßige, rasche, einfache und kostensparende Besorgung der Angelegenheiten der Justizverwaltung zu gewährleisten und unter voller Wahrung der Unabhängigkeit der Mitglieder auf eine möglichst einheitliche Rechtsprechung hinzuwirken.
+(5) Mitteilungen, Berichte und Stellungnahmen an die Öffentlichkeit sowie Presseaussendungen und dergleichen im Namen des Landesverwaltungsgerichtes sind der Präsidentin oder dem Präsidenten vorbehalten.
+(6) Die Präsidentin oder der Präsident wird bei ihren oder seinen Aufgaben von der Vizepräsidentin oder vom Vizepräsidenten und erforderlichenfalls von sonstigen Mitgliedern des Landesverwaltungsgerichtes unterstützt. Eine Einbeziehung von den Mitgliedern durch die Präsidentin oder den Präsidenten bedarf - außer im Fall der Vizepräsidentin oder des Vizepräsidenten - der Zustimmung des betroffenen Mitglieds des Landesverwaltungsgerichtes und kann von der Präsidentin oder vom Präsidenten jederzeit widerrufen werden. Bei Besorgung dieser übertragenen Aufgaben der Justizverwaltung sind die damit betrauten Mitglieder des Landesverwaltungsgerichtes an die Weisungen der Präsidentin oder des Präsidenten gebunden.
+(7) Die Präsidentin oder der Präsident hat der Landesregierung alljährlich Vorschläge für einen Stellenplan und für den Sachaufwand des Landesverwaltungsgerichtes samt Erläuterungen zu übermitteln.
+(8) Die Landesregierung hat dem Landesverwaltungsgericht höchstens die im Landesvoranschlag vorgesehene Anzahl des richterlichen und des nichtrichterlichen Personals sowie die dem Landesstandard entsprechenden notwendigen Räume zur Verfügung zu stellen. Der Präsidentin oder dem Präsidenten kommt vor Zuweisung von nichtrichterlichem Personal sowie von Räumen ein Anhörungsrecht zu.
+(9) Die Verfügung über die im Landesvoranschlag veranschlagten Einnahmen und Ausgaben für den Sachaufwand des Landesverwaltungsgerichtes steht der Präsidentin oder dem Präsidenten zu (Verfassungsbestimmung). Soweit die Präsidentin oder der Präsident aus Gründen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nicht gemäß erster Satz vorgehen kann, hat die Landesregierung dem Landesverwaltungsgericht auch die erforderlichen Sachmittel gemäß dem Landesvoranschlag zur Verfügung zu stellen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40014667","since":"2014-01-01"} -->
 
@@ -106,6 +128,20 @@ Die Mitglieder des Landesverwaltungsgerichtes haben vor Antritt ihres Amtes die 
 **§ 10**
 **Aufgaben der oder des Senatsvorsitzenden**
 Der oder dem Senatsvorsitzenden obliegt die Anordnung der mündlichen Verhandlungen. Sie bzw. er eröffnet, leitet und schließt die mündlichen Verhandlungen und handhabt die Sitzungspolizei, verkündet die Beschlüsse des Senats und unterfertigt die schriftlichen Ausfertigungen.
+
+## § 11
+<!-- {"label":"§ 11","id":"LBG40016648","since":"2014-01-01","amended_by":"LGBl. Nr. 57/2014"} -->
+
+**§ 11**
+**Aufgaben der Berichterstatterin oder des Berichterstatters**
+Der Berichterstatterin oder dem Berichterstatter obliegen:
+- 1. die Verfahrensanordnungen außerhalb der mündlichen Verhandlung,
+- 2. die Entscheidung über Anträge auf Zuerkennung der Verfahrenshilfe, soweit bundesgesetzlich vorgesehen ist, dass über Anträge auf Verfahrenshilfe ein einzelnes Mitglied entscheidet,
+- 3. die Entscheidung über die Zuerkennung der aufschiebenden Wirkung von Wiedereinsetzungsanträgen,
+- 4. die Ausarbeitung des Erledigungsentwurfes und Stellung des Beschlussantrages im Senat,
+- 5. die Entscheidung über Zeugen- und Beteiligtengebühren, wenn die Anspruchsberechtige oder der Anspruchsberechtigte mit den vorläufig bekanntgegebenen Gebühren nicht einverstanden ist,
+- 6. die Festsetzung der Gebühren der nichtamtlichen Sachverständigen und nichtamtlichen Dolmetscherinnen oder Dolmetscher,
+- 7. die im Vorverfahren vor dem Verwaltungsgerichtshof nach Maßgabe der bundesgesetzlichen Vorschriften zu treffenden Erledigungen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40014672","since":"2014-01-01"} -->
@@ -298,6 +334,36 @@ Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung i
 (10) Wird eine Beamtin oder ein Beamter einer anderen Besoldungsgruppe zum Mitglied des Landesverwaltungsgerichtes ernannt, so bestimmen sich seine Gehaltsstufe und sein Vorrückungstermin nach der Zeit, die für seine Vorrückung als Mitglied des Landesverwaltungsgerichtes nach den Abs. 4 und 5 maßgebend gewesen wäre.
 (11) Die §§ 33 und 41 bis 50 LBBG 2001 sind nicht anzuwenden.
 (12) Ein Mitglied des Landesverwaltungsgerichtes, dem nach seiner Amtsenthebung eine Verwendung in einer anderen Dienststelle des Landes zugewiesen wird, hat Anspruch auf Ernennung zur Beamtin oder zum Beamten der Verwendungsgruppe A.
+
+## § 25
+<!-- {"label":"§ 25","id":"LBG40016650","since":"2014-01-01","amended_by":"LGBl. Nr. 57/2014"} -->
+
+**§ 25**
+**Besoldungsrechtliche Übergangsbestimmungen**
+(1) Die besoldungsrechtliche Stellung jener Landesbeamtinnen und Landesbeamten, die mit Wirksamkeit vom 1. Jänner 2014 zu Mitgliedern des Landesverwaltungsgerichtes ernannt werden, ändert sich durch die Ernennung zum Mitglied des Landesverwaltungsgerichtes nicht. Anstelle des § 24 Abs. 3 bis 10 sind auf diese Mitglieder die §§ 33, 41 bis 43 und 48 bis 50 LBBG 2001 anzuwenden.
+(2) Die in Abs. 1 angeführten Mitglieder des Landesverwaltungsgerichtes haben Anspruch auf eine Dienstzulage, die an die Stelle einer bis 31. Dezember 2013 als Mitglied des Unabhängigen Verwaltungssenats Burgenland bezogene Verwendungszulage gemäß § 44 Abs. 1 Z 3 LBBG 2001 und Aufwandsentschädigung gemäß § 28 LBBG 2001 tritt. Die Dienstzulage beträgt für die Präsidentin oder den Präsidenten 75%, für die Vizepräsidentin oder den Vizepräsidenten 50% und für die sonstigen Mitglieder des Landesverwaltungsgerichtes 25% des jeweiligen Gehalts einer Landesbeamtin oder eines Landesbeamten der Gehaltsstufe 2, Dienstklasse V, einschließlich allfälliger Teuerungszulagen. Die Dienstzulage ist Teil des Monatsbezugs (§ 4 Abs. 2 LBBG 2001) und ruhegenussfähig. § 44 Abs. 5 LBBG 2001 ist auf die Dienstzulage anzuwenden.
+(3) Die im Abs. 1 angeführten Mitglieder des Landesverwaltungsgerichtes sind gemäß § 50 LBBG 2001 zu befördern, wenn ihre Leistungsfeststellung auf „überdurchschnittlich“ oder „durchschnittlich“ lautet und folgende für die Vorrückung in höhere Bezüge zu berücksichtigenden Zeiten vorliegen:
+| Leistungsfeststellung „überdurchschnittlich“ |
+| nach einer Gesamtdienstzeit von | Beförderung in die Dienstklasse |
+| 7 Jahren 6 Monaten | V |
+| 12 Jahren | VI |
+| 16 Jahren | VII |
+| 21 Jahren | VIII |
+| Leistungsfeststellung „durchschnittlich“ |
+| nach einer Gesamtdienstzeit von | Beförderung in die Dienstklasse |
+| 8 Jahren 6 Monaten | V |
+| 13 Jahren | VI |
+| 17 Jahren | VII |
+(4) Die in Abs. 1 angeführten Mitglieder des Landesverwaltungsgerichtes können bis zum Ablauf des 31. Jänner 2014 schriftlich erklären, dass auf sie an Stelle der Abs. 1 bis 3 ab 1. Jänner 2014 § 24 Abs. 3 bis 11 anzuwenden ist. Die schriftliche Erklärung kann nicht widerrufen werden.
+
+## § 26
+<!-- {"label":"§ 26","id":"LBG40016651","since":"2014-01-01","amended_by":"LGBl. Nr. 57/2014"} -->
+
+**§ 26**
+**Außerdienststellung von Mandataren und Funktionären**
+(1) Ein Mitglied des Landesverwaltungsgerichtes, bei dem ein Unvereinbarkeitsgrund nach § 5 Abs. 1 eintritt, ist für die Dauer dieser Unvereinbarkeit gegen Entfall seiner Bezüge außer Dienst gestellt.
+(2) Im Fall der Außerdienststellung nach Abs. 1 sind § 12a Abs. 4 und § 35 Abs. 6 LBBG 2001 anzuwenden.
+(3) Abweichend vom Abs. 1 gebühren einem außer Dienst gestellten Mitglied des Landesverwaltungsgerichtes in den Fällen des § 5 Abs. 1 zweiter Satz seine Bezüge im Ausmaß von 75 %, soweit er nicht einen Anspruch auf Bezugsfortzahlung nach den bezügerechtlichen Vorschriften des Bundes oder eines Landes oder nach vergleichbaren Vorschriften der Europäischen Union hat.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40014687","since":"2014-01-01"} -->
