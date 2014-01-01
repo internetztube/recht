@@ -650,7 +650,7 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 ## Art. 1 § 60
 <!-- {"label":"Art. 1 § 60","id":"NOR40144881","since":"2014-01-01"} -->
 
-§ 60. (1) An Stelle der gemäß § 58 zuständigen Finanzstrafbehörde erster Instanz kann aus Gründen der Zweckmäßigkeit, insbesondere zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten, für die Durchführung des Finanzstrafverfahrens eine andere sachlich zuständige Finanzstrafbehörde bestimmt werden.
+§ 60. (1) An Stelle der gemäß § 58 zuständigen Finanzstrafbehörde kann aus Gründen der Zweckmäßigkeit, insbesondere zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten, für die Durchführung des Finanzstrafverfahrens eine andere sachlich zuständige Finanzstrafbehörde bestimmt werden.
 (2) Die Verfügung gemäß Abs. 1 trifft die den beteiligten Finanzstrafbehörden gemeinsame Oberbehörde.
 
 ## Art. 1 § 61
