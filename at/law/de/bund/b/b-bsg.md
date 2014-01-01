@@ -1328,13 +1328,11 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 
 **Arbeitsmittel**
 § 98. (1) § 36 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die eine Liste der gefährlichen Arbeitsmittel festlegt, in Kraft.
-(2) Bis zum In-Kraft-Treten einer Verordnung nach diesem Bundesgesetz, die den entsprechenden Gegenstand regelt, gelten die §§ 41 Abs. 8, 59 und 60 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983, als Bundesgesetz.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 131/2003)
+(2) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die den entsprechenden Gegenstand regelt, gelten § 41 Abs. 8, § 59 Abs. 1 bis 7, 8 mit Ausnahme des letzten Satzes, Abs. 9 bis 12, 14 und 15 sowie § 60 Abs. 1 bis 3 und 10 bis 12 AAV als Bundesgesetz.
+(Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 131/2003)
 (6) § 37 Abs. 1 bis 5 tritt mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Prüfung von Arbeitsmitteln in Kraft.
-(7) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über Einbau, Wartung, Inbetriebnahme und Prüfung von Aufzügen in Dienststellen des Bundes gelten der § 2 Abs. 1 und 2, der III. Abschnitt und die §§ 27 und 28 der Aufzüge-Sicherheitsverordnung 1996 - ASV 1996, BGBl. Nr. 780, als Bundesgesetz.
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 210/2013)
+(7) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über Einbau, Wartung, Inbetriebnahme und Prüfung von Aufzügen in Dienststellen des Bundes gelten der § 2 Abs. 1 und 2, der III. Abschnitt und die §§ 27 und 28 der Aufzüge-Sicherheitsverordnung 1996 – ASV 1996, BGBl. Nr. 780, als Bundesgesetz.
+(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 210/2013)
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40160246","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
