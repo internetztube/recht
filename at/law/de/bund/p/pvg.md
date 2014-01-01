@@ -252,8 +252,8 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 **Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
 - 1. beim Bundesministerium für Inneres zwei, und zwar je einer für
-  - a) die Bediensteten der Landespolizeikommanden sowie der ihnen nachgeordneten Dienststellen, des Bundeskriminalamtes, des Einsatzkommandos Cobra, des Bundesamtes für Verfassungsschutz und Terrorismusbekämpfung sowie der ihm nachgeordneten Landesämter, der Sicherheitsakademie einschließlich der ihr nachgeordneten Bildungszentren, sowie alle Bediensteten der Besoldungsgruppen Exekutivdienst und Wachebeamte bzw. die in vertraglicher Verwendung stehenden Exekutivbediensteten, unbeschadet der Zugehörigkeit zu einer bestimmten Dienststelle (Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens),
-  - b) die sonstigen Bediensteten beim Bundesministerium für Inneres, der Sicherheitsdirektionen, Bundespolizeidirektionen sowie des Bundesasylamtes, soweit diese nicht unter lit. a fallen (Zentralausschuss für die Bediensteten der Sicherheitsverwaltung),
+  - a) die Bediensteten der Landespolizeidirektionen einschließlich der ihnen nachgeordneten Dienststellen, soweit diese nicht unter lit. b fallen, des Bundeskriminalamtes, der Sondereinheit Einsatzkommando Cobra/Direktion für Spezialeinheiten, des Bundesamts für Verfassungsschutz und Terrorismusbekämpfung, der Sicherheitsakademie einschließlich der ihr nachgeordneten Bildungszentren sowie die den Besoldungsgruppen Exekutivdienst oder Wachebeamte angehörenden bzw. in vertraglicher Verwendung als Exekutivbedienstete stehenden Bediensteten der Zentralleitung (Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens),
+  - b) die sonstigen Bediensteten bei der Zentralleitung des Bundesministeriums für Inneres, soweit diese nicht unter lit. a fallen, die Bediensteten der dem Geschäftsbereich B zugeordneten Büros, der sicherheits- und verwaltungspolizeilichen Abteilungen, der Polizeikommissariate der Landespolizeidirektionen, der Personalabteilung und der nicht der Besoldungsgruppen Exekutivdienst oder Wachebeamte angehörenden oder nicht in vertraglicher Verwendung als Exekutivbedienstete stehenden Bediensteten der Logistikabteilung der Landespolizeidirektion Wien, sowie die Bediensteten des Bundesamts für Fremdenwesen und Asyl (Zentralausschuss für die Bediensteten der Sicherheitsverwaltung),
 - 2. beim Bundesministerium für Justiz vier, und zwar je einer für
   - a) die Staatsanwältinnen oder Staatsanwälte,
   - b) die Beamtinnen oder Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
@@ -274,7 +274,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
   - a) die Bediensteten mit Ausnahme des Umweltbereiches und
   - b) die Bediensteten im Bereich der Angelegenheiten der Umwelt,
 - 7. bei den übrigen Bundesministerien je einer.
-(2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof, beim Obersten Gerichtshof und bei der Datenschutzkommission sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, dass dem Dienststellenausschuss auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuss auch die Aufgaben des Zentralwahlausschusses zukommen.
+(2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof, beim Obersten Gerichtshof und bei der Datenschutzbehörde sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, dass dem Dienststellenausschuss auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuss auch die Aufgaben des Zentralwahlausschusses zukommen.
 (3) Der Zentralausschuss wird von der Gesamtheit der wahlberechtigten Dienstnehmerinnen oder Dienstnehmer des Ressorts, für die der Zentralausschuss errichtet ist, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt.
 (4) Gehören am Stichtag gemäß § 15 Abs. 2 dem Zentralausschussbereich weniger als 2 000 Bedienstete an, so besteht der Zentralausschuss aus vier Mitgliedern. Die Zahl der Mitglieder des Zentralausschusses erhöht sich bis zu 4 000 Bediensteten für je 1 000 Bedienstete und ab 4 000 Bedienstete für je 2 000 Bedienstete jeweils um ein Mitglied, höchstens jedoch auf 12 Mitglieder. § 8 Abs. 2 letzter Satz, Abs. 3 und Abs. 4 ist anzuwenden.
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, dass eine Bedienstete oder ein Bediensteter, die oder der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
@@ -612,8 +612,10 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 ## § 41b
 <!-- {"label":"§ 41b","id":"NOR40160132","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
-**Kanzleigeschäfte**
-§ 41b. Die Kanzleigeschäfte der Kommission sind vom Bundeskanzleramt zu führen.
+**Personal- und Sachaufwand**
+§ 41b. (1) Für die Sacherfordernisse der Aufsichtsbehörde hat das Bundeskanzleramt aufzukommen.
+(2) Die Bundeskanzlerin oder der Bundeskanzler hat für die Verhandlungen vor der Aufsichtsbehörde geeignete, rechtskundige Schriftführerinnen oder Schriftführer beizustellen.
+(3) Die Mitglieder der Aufsichtsbehörde haben Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die von der Bundeskanzlerin oder vom Bundeskanzler festzusetzen ist.
 
 ## § 41c
 <!-- {"label":"§ 41c","id":"NOR40149954","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
@@ -766,6 +768,18 @@ ist.
 
 **Weiterführung der Geschäfte anlässlich der Einrichtung der Datenschutzbehörde**
 § 42i. Für den Rest der gesetzlichen Tätigkeitsdauer erstreckt sich die Zuständigkeit des beim Bundeskanzleramt am 31. Dezember 2013 eingerichteten Dienststellenausschusses auch auf die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Datenschutzbehörde.
+
+## § 42j
+<!-- {"label":"§ 42j","id":"NOR40160134","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+
+**Weiterführung der Geschäfte anlässlich der Einrichtung der Sondereinheit Einsatzkommando Cobra/Direktion für Spezialeinheiten**
+§ 42j. Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane erstreckt sich der Wirkungsbereich der beim Bundeskriminalamt, beim Einsatzkommando Cobra und beim Bundesamt für Verfassungsschutz und Terrorismusbekämpfung am 31. Dezember 2013 eingerichteten Dienststellenausschüsse weiterhin auch auf die jeweils aus diesen Bereichen der Sondereinheit Einsatzkommando Cobra/Direktion für Spezialeinheiten auf Dauer zugewiesenen Bediensteten, mit der Maßgabe, dass zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige Leiterin oder der jeweilige Leiter der Sondereinheit Einsatzkommando Cobra/Direktion für Spezialeinheiten ist.
+
+## § 42k
+<!-- {"label":"§ 42k","id":"NOR40160135","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+
+**Anhängige Verfahren bei der Personalvertretungs-Aufsichtskommission**
+§ 42k. Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 210/2013 bei der Personalvertretungs-Aufsichtskommission anhängige Verfahren sind nach den Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 von der Aufsichtsbehörde fortzuführen. Erledigungen der Personalvertretungs-Aufsichtskommission gelten als entsprechende Erledigungen der Aufsichtsbehörde. Die Bestimmungen des Verwaltungsgerichtsbarkeits-Übergangsgesetzes, BGBl. I Nr. 33/2013, bleiben unberührt. Nach Beendigung des Verfahrens vor dem Verfassungsgerichtshof betreffend den Bescheid der Personalvertretungs-Aufsichtskommission ist das Verfahren von der Aufsichtsbehörde fortzusetzen.
 
 ## § 42l
 <!-- {"label":"§ 42l","id":"NOR40160136","since":"2013-05-24","amended_by":"BGBl. I Nr. 210/2013"} -->
