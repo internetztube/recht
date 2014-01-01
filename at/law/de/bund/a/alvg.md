@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40163663","since":"2013-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40163664","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -89,7 +89,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40149251","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40153986","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **ARTIKEL II**
 **Leistungen**
@@ -115,7 +115,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und bei Begleitung von schwerst erkrankten Kindern nach Maßgabe der §§ 29 bis 32.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR40149252","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40149257","since":"2014-01-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Abschnitt 1**
 **Arbeitslosengeld**
@@ -138,13 +138,13 @@ Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und 
 (8) Eine Person, die eine die Gesamtdauer von drei Monaten nicht überschreitende Ausbildung gemäß § 12 Abs. 4 macht oder an Maßnahmen der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice gemäß § 12 Abs. 5 teilnimmt, erfüllt die Voraussetzung des Abs. 3 Z 1 auch dann, wenn sie sich auf Grund der Ausbildung nur in einem geringeren als dem im Abs. 7 festgelegten zeitlichen Ausmaß für ein Arbeitsverhältnis bereithält. Die übrigen Voraussetzungen, insbesondere auch die Arbeitswilligkeit, müssen jedenfalls gegeben sein.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR40138031","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40144542","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Arbeitsfähigkeit**
-§ 8. (1) Arbeitsfähig ist, wer nicht invalid beziehungsweise nicht berufsunfähig im Sinne der für ihn in Betracht kommenden Vorschriften der §§ 255, 273 beziehungsweise 280 des Allgemeinen Sozialversicherungsgesetzes ist.
-(2) Der Arbeitslose ist, wenn sich Zweifel über die Arbeitsfähigkeit ergeben, verpflichtet, sich auf Anordnung der regionalen Geschäftsstelle ärztlich untersuchen zu lassen. Weigert er sich, dieser Anordnung Folge zu leisten, so erhält er für die Dauer der Weigerung kein Arbeitslosengeld.
-(3) Ärztliche Gutachten von Personen zur Beurteilung ihrer Arbeitsfähigkeit, die im Wege der Pensionsversicherungsanstalt nach § 351b ASVG erstellt werden, sind vom Arbeitsmarktservice anzuerkennen und dessen weiterer Tätigkeit zu Grunde zu legen.
-(4) Auf Personen, die der Anordnung zur ärztlichen Untersuchung gemäß Abs. 2 Folge leisten, sind § 7 Abs. 3 Z 1, Abs. 5, Abs. 7 und Abs. 8, § 9 und § 10 bis zum Vorliegen des ärztlichen Gutachtens zur Beurteilung der Arbeitsfähigkeit, längstens jedoch für zwei Monate, nicht anzuwenden.
+§ 8. (1) Arbeitsfähig ist, wer nicht invalid und nicht berufsunfähig im Sinne des ASVG ist. Arbeitsfähig ist jedenfalls nicht, wer eine Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit bezieht. Arbeitsfähig ist weiters nicht, wer die Anspruchsvoraussetzungen für eine derartige Leistung erfüllt.
+(2) Arbeitslose sind, wenn sich Zweifel über ihre Arbeitsfähigkeit ergeben oder zu klären ist, ob bestimmte Tätigkeiten ihre Gesundheit gefährden können, verpflichtet, sich ärztlich untersuchen zu lassen. Die Untersuchung der Arbeitsfähigkeit hat an einer vom Kompetenzzentrum Begutachtung der Pensionsversicherungsanstalt festgelegten Stelle stattzufinden. Die Untersuchung, ob bestimmte Tätigkeiten die Gesundheit einer bestimmten Person gefährden können, hat durch einen geeigneten Arzt oder eine geeignete ärztliche Einrichtung zu erfolgen. Wenn eine ärztliche Untersuchung nicht bereits eingeleitet ist, hat die regionale Geschäftsstelle bei Zweifeln über die Arbeitsfähigkeit oder über die Gesundheitsgefährdung eine entsprechende Untersuchung anzuordnen. Wer sich weigert, einer derartigen Anordnung Folge zu leisten, erhält für die Dauer der Weigerung kein Arbeitslosengeld.
+(3) Das Arbeitsmarktservice hat Bescheide der Pensionsversicherungsträger und Gutachten des Kompetenzzentrums Begutachtung der Pensionsversicherungsanstalt zur Beurteilung der Arbeitsfähigkeit anzuerkennen und seiner weiteren Tätigkeit zu Grunde zu legen.
+(4) Auf Personen, die der Verpflichtung zur ärztlichen Untersuchung gemäß Abs. 2 Folge leisten, sind § 7 Abs. 3 Z 1, Abs. 5, Abs. 7 und Abs. 8, § 9 und § 10 sowie Abs. 1 bis zum Vorliegen des Gutachtens zur Beurteilung der Arbeitsfähigkeit, längstens jedoch außer bei Vorliegen besonderer Gründe für drei Monate, nicht anzuwenden. Wenn auf Grund des Gutachtens anzunehmen ist, dass Arbeitsfähigkeit nicht vorliegt, so verlängert sich dieser Zeitraum bis zur bescheidmäßigen Feststellung des Pensionsversicherungsträgers, ob berufliche Maßnahmen der Rehabilitation zweckmäßig und zumutbar sind.
 
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR40095431","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
@@ -160,7 +160,7 @@ Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und 
 (8) Wenn im Zuge von Maßnahmen des Arbeitsmarktservice Arbeitserprobungen stattfinden, so haben diese Arbeitserprobungen den in den Richtlinien des Verwaltungsrates geregelten Qualitätsstandards zu entsprechen. Arbeitserprobungen dürfen nur zur Überprüfung vorhandener oder im Rahmen der Maßnahme erworbener Kenntnisse und Fertigkeiten sowie der Einsatzmöglichkeiten in einem Betrieb eingesetzt werden und eine diesen Zielen angemessene Dauer nicht überschreiten. Bei Maßnahmen zur Wiedereingliederung in den Arbeitsmarkt hat das Arbeitsmarktservice der arbeitslosen Person die Gründe anzugeben, die eine Teilnahme an einer derartigen Maßnahme als zur Verbesserung der Wiederbeschäftigungschancen notwendig oder nützlich erscheinen lassen, so weit diese nicht auf Grund der vorliegenden Umstände wie insbesondere einer längeren Arbeitslosigkeit in Verbindung mit bestimmten bereits zB im Betreuungsplan (§ 38c AMSG) erörterten Problemlagen, die einer erfolgreichen Arbeitsaufnahme entgegen stehen, als bekannt angenommen werden können. Eine Maßnahme zur Wiedereingliederung kann auch auf die persönliche Unterstützung bei der Arbeitssuche abzielen.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40095432","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40144543","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 § 10. (1) Wenn die arbeitslose Person
 - 1. sich weigert, eine ihr von der regionalen Geschäftsstelle oder einen vom Arbeitsmarktservice beauftragten, die Arbeitsvermittlung im Einklang mit den Vorschriften der §§ 2 bis 7 AMFG durchführenden Dienstleister zugewiesene zumutbare Beschäftigung anzunehmen oder die Annahme einer solchen Beschäftigung vereitelt, oder
@@ -170,6 +170,7 @@ Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und 
 so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer der auf die Pflichtverletzung gemäß Z 1 bis 4 folgenden sechs Wochen, den Anspruch auf Arbeitslosengeld. Die Mindestdauer des Anspruchsverlustes erhöht sich mit jeder weiteren Pflichtverletzung gemäß Z 1 bis 4 um weitere zwei Wochen auf acht Wochen. Die Erhöhung der Mindestdauer des Anspruchsverlustes gilt jeweils bis zum Erwerb einer neuen Anwartschaft. Die Zeiten des Anspruchsverlustes verlängern sich um die in ihnen liegenden Zeiträume, während derer Krankengeld bezogen wurde.
 (2) Hat sich die arbeitslose Person auf einen durch unwahre Angaben über Umfang und Ausmaß von Teilzeitbeschäftigungen begründeten besonderen Entgeltschutz nach Teilzeitbeschäftigungen berufen, so erhöht sich die Mindestdauer des Anspruchsverlustes nach Abs. 1 um weitere zwei Wochen.
 (3) Der Verlust des Anspruches gemäß Abs. 1 ist in berücksichtigungswürdigen Fällen wie zB bei Aufnahme einer anderen Beschäftigung nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
+(4) Wer, ohne dadurch den Erfolg der Schulungsmaßnahme zu gefährden, tageweise nicht an einer Schulungsmaßnahme teilnimmt, verliert den Anspruch auf Arbeitslosengeld für Tage des Fernbleibens, außer wenn dieses durch zwingende Gründe gerechtfertigt ist.
 
 ## Art. 2 § 11
 <!-- {"label":"Art. 2 § 11","id":"NOR40095433","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
@@ -178,7 +179,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (2) Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB wegen Aufnahme einer anderen Beschäftigung, freiwilliger Beendigung eines Dienstverhältnisses oder einer Erwerbstätigkeit aus zwingenden gesundheitlichen Gründen oder Einstellung der Erwerbstätigkeit wegen drohender Überschuldung oder Zahlungsunfähigkeit oder bei Saisonabhängigkeit wegen Saisonende, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40130046","since":"2011-07-01","amended_by":"BGBl. I Nr. 52/2011"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40166377","since":"2014-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer
@@ -217,7 +218,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 § 13. Wenn die Arbeitslosigkeit die unmittelbare Folge eines durch Streik verursachten Betriebsstillstandes ist, gebührt während dessen Dauer kein Arbeitslosengeld; das gleiche gilt für den Fall einer Aussperrung in einem Betrieb, sofern sie als Abwehrmaßnahme gegen einen Teilstreik, eine passive Resistenz oder eine sonstige die Fortführung der Arbeiten in diesem Betrieb vereitelnde Kampfmaßnahmen erfolgt.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40149253","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40149258","since":"2014-01-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Anwartschaft**
 § 14. (1) Bei der erstmaligen Inanspruchnahme von Arbeitslosengeld ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft auf Arbeitslosengeld auch dann erfüllt, wenn der Arbeitslose in den letzten zwölf Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 26 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war.
@@ -236,7 +237,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (8) Sonstige Zeiten der Versicherung in der Arbeitslosenversicherung gemäß Abs. 4 lit. a sind auf die Anwartschaft nur anzurechnen, soweit für diese Beiträge entrichtet wurden.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40149254","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40153988","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 § 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens fünf Jahre um Zeiträume, in denen der Arbeitslose im Inland
 - 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
@@ -268,7 +269,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (9) Die Rahmenfrist verlängert sich um Zeiträume der Ausübung einer öffentlichen Funktion und um Zeiträume einer Bezugsfortzahlung nach dem Ende einer öffentlichen Funktion.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40149255","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40153996","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -354,7 +355,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (6) Für die Dauer der Teilnahme an Maßnahmen der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice gebührt zusätzlich zum täglichen Arbeitslosengeld zur Abgeltung der mit der Teilnahme an solchen Maßnahmen verbundenen Mehraufwendungen ein Zusatzbetrag in der Höhe von 1,86 € täglich. Wenn die mit der Teilnahme an Maßnahmen verbundenen Mehrkosten durch eine Zuschussleistung vom Träger der Einrichtung (§ 18 Abs. 6 lit. e) gedeckt werden, gebührt kein Zusatzbetrag. Der Zusatzbetrag ist jährlich, erstmals für das Jahr 2014, mit dem Anpassungsfaktor gemäß § 108f ASVG zu vervielfachen und kaufmännisch auf einen Cent zu runden.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40149263","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40153997","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 § 21. (1) Für die Festsetzung des Grundbetrages des Arbeitslosengeldes ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen die nach den vorstehenden Sätzen heranzuziehenden Jahresbeitragsgrundlagen nicht vor, so sind jeweils die letzten vorliegenden Jahresbeitragsgrundlagen eines vorhergehenden Jahres heranzuziehen. Durch Teilung des Entgelts der maßgeblichen Jahresbeitragsgrundlagen durch zwölf ergibt sich das monatliche Bruttoeinkommen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen bleiben außer Betracht, wenn diese niedriger als die sonst heranzuziehenden Jahresbeitragsgrundlagen sind und einen oder mehrere der folgenden Zeiträume umfassen:
 - 1. Zeiträume einer Versicherung gemäß § 1 Abs. 1 lit. e (Entwicklungshelfer);
@@ -399,7 +400,7 @@ beendet wurde.
 (3) Der Ausschluss des Anspruches gemäß Abs. 1 gilt auch bei Bezug vergleichbarer ausländischer Leistungen oder Leistungen internationaler Organisationen, wenn diese hinsichtlich der Zuerkennung einer Ausgleichszulage inländischen Leistungen gleich gestellt sind oder diese (insgesamt) monatlich mindestens die Höhe des Ausgleichszulagenrichtsatzes gemäß § 293 Abs. 1 lit. a ASVG erreichen.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR40154015","since":"2013-01-01","amended_by":"BGBl. I Nr. 139/2013"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40163668","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Bevorschussung von Leistungen aus der Pensionsversicherung**
 § 23. (1) Arbeitslosen, die die Zuerkennung
@@ -508,7 +509,7 @@ bereits in Bildungsteilzeit befinden und Bildungsteilzeitgeld beziehen, besteht 
 § 28. Leistet der Arbeitnehmer über die Altersteilzeitarbeit hinaus Mehrarbeit, die üblicherweise zu einem Einkommen führt, welches die Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG überschreitet, so gebührt für diesen Zeitraum kein Altersteilzeitgeld.
 
 ## Art. 2 § 29
-<!-- {"label":"Art. 2 § 29","id":"NOR40059657","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 2 § 29","id":"NOR40162450","since":"2014-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Abschnitt 2a**
 **Kranken- und Pensionsversicherung bei Sterbebegleitung und bei Begleitung von schwersterkrankten Kindern**
@@ -524,21 +525,21 @@ zu tragen und jährlich im Nachhinein abzurechnen.
 (6) Das Arbeitsmarktservice, der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
 
 ## Art. 2 § 30
-<!-- {"label":"Art. 2 § 30","id":"NOR40031569","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"Art. 2 § 30","id":"NOR40163669","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Sonderbestimmungen für Dienstnehmer ohne Pensionsversicherung**
 § 30. (1) Abweichend von § 29 treten für Personen, die auf Grund des Dienstverhältnisses nicht der Pensionsversicherung unterliegen, an die Stelle der Beiträge zur Pensionsversicherung entsprechende Beitragsleistungen an jene Rechtsträger, die die Versorgungsleistungen tragen. Die Zeit einer Herabsetzung der Normalarbeitszeit gemäß §§ 14a oder 14b AVRAG gilt als ruhegenussfähige Dienstzeit.
 (2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Pensionsaufwandes oder eines gleichartigen Beitrages.
 
 ## Art. 2 § 31
-<!-- {"label":"Art. 2 § 31","id":"NOR40031570","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"Art. 2 § 31","id":"NOR40163670","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Sonderbestimmungen für Dienstnehmer ohne Krankenversicherung**
 § 31. (1) Abweichend von § 29 treten für Personen, die auf Grund des Dienstverhältnisses nicht der Krankenversicherung unterliegen, unter der Voraussetzung eines vergleichbaren gesetzlichen Anspruches auf Leistungen der Krankenfürsorge an die Stelle der Beiträge zur Krankenversicherung entsprechende Beitragsleistungen an jene Rechtsträger, die die Leistungen der Krankenfürsorge tragen. Für die Zeit einer Herabsetzung der Normalarbeitszeit gemäß §§ 14a oder 14b AVRAG besteht jedenfalls Anspruch auf Leistungen der Krankenfürsorge.
 (2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Aufwandes für die Leistungen der Krankenfürsorge oder eines gleichartigen Beitrages.
 
 ## Art. 2 § 32
-<!-- {"label":"Art. 2 § 32","id":"NOR40150338","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"Art. 2 § 32","id":"NOR40162451","since":"2014-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Kranken- und Pensionsversicherung für Arbeitslose**
 § 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich
@@ -691,8 +692,20 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 - 12. im September bis Dezember 2014 für Frauen 59 Jahre 6 Monate und für Männer 64 Jahre 6 Monate,
 - 13. im Jänner bis April 2015 für Frauen 59 Jahre 9 Monate und für Männer 64 Jahre 9 Monate.
 
+## Art. 2 § 39b
+<!-- {"label":"Art. 2 § 39b","id":"NOR40144566","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Abschnitt 3b**
+**Besondere Leistung für gesundheitlich beeinträchtigte Personen**
+**Umschulungsgeld**
+§ 39b. (1) Personen, für die nach den entsprechenden Regelungen des ASVG bescheidmäßig festgestellt wurde, dass Invalidität (Berufsunfähigkeit) voraussichtlich im Ausmaß von mindestens sechs Monaten vorliegt und berufliche Maßnahmen der Rehabilitation zweckmäßig und zumutbar sind, haben Anspruch auf Umschulungsgeld, wenn sie zur aktiven Teilnahme an für sie in Betracht kommenden beruflichen Maßnahmen der Rehabilitation bereit sind, bis zur Beendigung dieser Maßnahmen, längstens bis zum Monatsende nach Beendigung der letzten Maßnahme. Das Umschulungsgeld gebührt ab der Feststellung des Pensionsversicherungsträgers, wenn die Geltendmachung binnen vier Wochen danach erfolgt, andernfalls erst ab Geltendmachung. Wenn das Arbeitsmarktservice zur begründeten Auffassung gelangt, dass die Realisierbarkeit beruflicher Maßnahmen der Rehabilitation nicht oder nicht mehr gegeben ist, so gebührt das Umschulungsgeld bis zur neuerlichen Entscheidung des Pensionsversicherungsträgers. Wird eine Leistung des Pensionsversicherungsträgers zuerkannt, so tritt ein Übergang des Anspruches gemäß § 23 Abs. 6 ein.
+(2) Die beruflichen Maßnahmen der Rehabilitation sind im Rahmen der Feststellung gemäß § 367 Abs. 4 Z 3 ASVG zu gestalten. Einvernehmlich kann davon unter besonderer Berücksichtigung der Nachfrage nach qualifizierten Arbeitskräften auf dem regionalen Arbeitsmarkt und ihrer Eignung für die betroffenen Personen abgewichen werden.
+(3) Personen, die Umschulungsgeld beziehen, sind verpflichtet, bei der Auswahl, Planung und Durchführung der beruflichen Maßnahmen der Rehabilitation aktiv mitzuwirken. Personen, die dieser Verpflichtung ohne wichtigen Grund nicht nachkommen, erfüllen den Tatbestand des § 10 Abs. 1 Z 2. § 10 Abs. 1 ist mit der Maßgabe anzuwenden, dass an die Stelle des Anspruches auf Arbeitslosengeld der Anspruch auf Umschulungsgeld tritt. § 10 Abs. 3 ist mit der Maßgabe anzuwenden, dass ein berücksichtigungswürdigender Fall auch dann vorliegt, wenn eine Ausbildung nach kurzer Unterbrechung fortgesetzt wird und der Ausbildungserfolg durch die Unterbrechung nicht gefährdet ist. § 10 Abs. 4 ist mit der Maßgabe anzuwenden, dass an die Stelle des Anspruches auf Arbeitslosengeld der Anspruch auf Umschulungsgeld tritt.
+(4) Das Umschulungsgeld gebührt in der Phase der Auswahl und Planung der beruflichen Maßnahmen der Rehabilitation in der Höhe des Arbeitslosengeldes und ab der Teilnahme an der ersten Maßnahme der beruflichen Rehabilitation in der Höhe des um 22 vH erhöhten Grundbetrages des Arbeitslosengeldes zuzüglich allfälliger Familienzuschläge, mindestens jedoch in der Höhe eines Dreißigstels des monatlichen Existenzminimums gemäß § 291a Abs. 2 Z 1 EO, kaufmännisch gerundet auf einen Cent. Kann eine begonnene Maßnahme, obwohl keine Pflichtverletzung vorliegt, nicht mehr fortgesetzt werden oder liegt zwischen mehreren Maßnahmen aus organisatorischen Gründen ein schulungsfreier Zeitraum, so gebührt das Umschulungsgeld weiterhin in der bisherigen Höhe. Kann nach einer Pflichtverletzung gemäß Abs. 3 eine begonnene Maßnahme nicht mehr fortgesetzt werden, so gebührt das Umschulungsgeld nach Ende des Anspruchsverlustes bis zur Teilnahme an der nächsten beruflichen Maßnahme der Rehabilitation nur in Höhe des Arbeitslosengeldes.
+(5) Im Übrigen sind auf das Umschulungsgeld die für das Arbeitslosengeld geltenden Bestimmungen mit der Maßgabe anzuwenden, dass an die Stelle des Arbeitslosengeldes das Umschulungsgeld tritt. § 7 Abs. 1 Z 2 und Z 3, Abs. 3 Z 1, Abs. 4 und Abs. 8, § 8 Abs. 1 erster Satz und Abs. 4, § 9, § 10 Abs. 1 Z 1, Z 3 und Z 4 sowie Abs. 2, § 11, § 12 Abs. 3 lit. f, § 13, § 14, § 15, § 16 Abs. 1 lit. p, § 18, § 19 und § 23 Abs. 1 bis 5 sind jedoch nicht anzuwenden. § 7 Abs. 7 gilt mit der Maßgabe, dass das wöchentliche Mindeststundenausmaß für die Bereithaltung zur Teilnahme an der Auswahl, Planung und Durchführung der beruflichen Maßnahmen der Rehabilitation gilt. § 12 Abs. 1 Z 1 ist bei Personen, die aus einem aufrechten Dienstverhältnis keinen Entgeltanspruch mehr haben und deren Anspruch auf eine Geldleistung der Krankenversicherung erschöpft ist, nicht anzuwenden.
+
 ## Art. 2 § 40
-<!-- {"label":"Art. 2 § 40","id":"NOR40149267","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 40","id":"NOR40149270","since":"2014-01-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Abschnitt 4**
 **Krankenversicherung der Leistungsbezieher**
@@ -701,13 +714,13 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (3) Die Bezieher von Leistungen gemäß § 6 Abs. 1 Z 1 bis 3 sowie 7 bis 9 sind überdies während der Zeit zwischen dem Ende der Anspruchsberechtigung auf die Leistungen der Krankenversicherung und dem Beginn (Wiederbeginn) des Anspruches auf eine Leistung gemäß § 6 Abs. 1 Z 1 bis 3 sowie 7 bis 9 bei fehlender Schutzfrist nach § 122 Abs. 2 Z 2 ASVG für längstens sechs Wochen in gleicher Weise wie während der Schutzfrist des § 122 Abs. 2 ASVG krankenversichert.
 
 ## Art. 2 § 40a
-<!-- {"label":"Art. 2 § 40a","id":"NOR40149268","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 40a","id":"NOR40149271","since":"2014-01-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 **Unfallversicherung**
 § 40a. Während der Teilnahme an einer Maßnahme der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice und während einer Bezugsdauer gemäß § 18 Abs. 5 infolge Teilnahme an einer vom Arbeitsmarktservice anerkannten Maßnahme sowie während der Teilnahme an einer beruflichen Maßnahme der Rehabilitation gelten Personen, die Arbeitslosengeld, Notstandshilfe oder Umschulungsgeld beziehen, als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c ASVG. Dies gilt ebenso für Personen, die Weiterbildungsgeld oder Bildungsteilzeitgeld beziehen. Abweichend von § 74 Abs. 2 ASVG gilt als Beitragsgrundlage die jeweils bezogene Leistung nach diesem Bundesgesetz. Abweichend von § 74 Abs. 3 Z 2 ASVG werden die Beiträge aus Mitteln der Arbeitslosenversicherung bestritten. Dem Dienstgeber obliegende Meldungen hat jeweils die regionale Geschäftsstelle zu erstatten.
 
 ## Art. 2 § 41
-<!-- {"label":"Art. 2 § 41","id":"NOR40149269","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"Art. 2 § 41","id":"NOR40149272","since":"2014-01-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
 § 41. (1) Das Krankengeld gebührt in der Höhe der zuletzt bezogenen Leistung (gemäß § 6 Abs. 1 Z 1, 2, 3 soweit eine Leistung gemäß § 23 Abs. 1 Z 2 beantragt wurde, 4, 5, 7, 8 und 9) nach diesem Bundesgesetz, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 vH erhöhten Leistungsbezuges nach diesem Bundesgesetz, bei Beziehern von Weiterbildungsgeld oder Bildungsteilzeitgeld jedoch in der Höhe, die sich gemäß § 162 Abs. 3 und 4 ASVG aus dem Arbeitsverdienst ergibt, der dem Bezug von Weiterbildungsgeld oder Bildungsteilzeitgeld vorangeht. Wenn es für die Bezieherinnen einer Notstandshilfe günstiger ist, ist das Wochengeld mit der Maßgabe nach § 162 Abs. 3 ASVG zu berechnen, dass für Zeiten des Bezuges von Kinderbetreuungsgeld das bezogene Kinderbetreuungsgeld, höchstens jedoch der nach § 162 Abs. 3a Z 2 ASVG maßgebliche Betrag, und für Zeiten des Bezuges einer Leistung nach diesem Bundesgesetz die jeweils bezogene Leistung, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6, als Arbeitsverdienst heranzuziehen ist. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
 (2) Wenn Ansprüche auf Leistungen der Krankenversicherung davon abhängen, ob der Leistungsbezieher seinen Angehörigen aus seinem Entgelt Unterhalt geleistet hat, gelten die Leistungen nach diesem Bundesgesetz als Entgelt.
@@ -719,7 +732,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 - 4. ein Krankenversicherungsträger, ein Spital oder ein Spitalserhalter den Ersatz der Kosten begehrt.
 
 ## Art. 2 § 42
-<!-- {"label":"Art. 2 § 42","id":"NOR40150339","since":"2013-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"Art. 2 § 42","id":"NOR40150340","since":"2014-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
 § 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,55 vH der bezogenen Leistung, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6, abzugelten.
 (2) Überdies sind die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen für Krankengeld vom 4. bis 56. Krankenstandstag pro Krankenstandsfall abzugelten. Die Abgeltung hat monatlich gemeinsam mit dem Krankenversicherungsbeitrag auf der Grundlage der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des zweitvorangegangenen Jahres in der Höhe eines Zwölftels der entsprechenden Jahresaufwendungen zu erfolgen. Nach Vorliegen der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des jeweiligen Vorjahres ist der Differenzbetrag zwischen geleisteter und auf Grund der Jahresdaten ermittelter Höhe der Abgeltung im zweiten Quartal des laufenden Jahres auszugleichen.
@@ -794,7 +807,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Personen, die Kontrollmeldungen einzuhalten haben, ist von der regionalen Geschäftsstelle eine Meldekarte auszustellen, in der insbesondere die Zahl, die Zeit und der Ort der einzuhaltenden Kontrollmeldungen anzugeben sowie die eingehaltenen Kontrollmeldungen zu bestätigen sind.
 
 ## Art. 3 § 48
-<!-- {"label":"Art. 3 § 48","id":"NOR12109094","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 3 § 48","id":"NOR40149279","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 § 48. (1) Wenn in Fällen von Streik oder Aussperrung im Sinne des § 13 die Frage strittig ist, ob die Arbeitslosigkeit die Folge eines durch Streik oder Aussperrung verursachten Betriebsstillstandes ist, entscheidet über diese Frage der Ausschuß für Leistungsangelegenheiten des Landesdirektoriums. Gegen die Entscheidung des Ausschusses für Leistungsangelegenheiten ist eine Berufung nicht zulässig.
 (2) Die Entscheidung nach Abs. 1 ist von der regionalen Geschäftsstelle ihrer Entscheidung über den Leistungsanspruch zugrunde zu legen.
@@ -847,7 +860,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Den Gemeinden kann der ihnen aus der Mitwirkung nach Abs. 1 erwachsende Verwaltungsmehraufwand vergütet werden. Das gleiche gilt, wenn Gemeinden zu Zahlstellen im Sinne des § 51 Abs. 1 bestellt werden. Das Ausmaß der Vergütung bestimmt der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## Art. 3 § 56
-<!-- {"label":"Art. 3 § 56","id":"NOR12117829","since":"2000-07-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"Art. 3 § 56","id":"NOR40149280","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Rechtsmittel**
 § 56. (1) Gegen Bescheide der regionalen Geschäftsstelle ist die Berufung an die Landesgeschäftsstelle zulässig. Gegen die Entscheidung der Landesgeschäftsstelle ist keine weitere Berufung zulässig.
@@ -906,7 +919,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Die Exekutionsordnung regelt, inwieweit Ansprüche auf Leistungen nach diesem Bundesgesetz pfändbar sind.
 
 ## Art. 6 § 69
-<!-- {"label":"Art. 6 § 69","id":"NOR40099689","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"Art. 6 § 69","id":"NOR40149281","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Rechtshilfe und Auskunftspflicht**
 § 69. (1) Alle Behörden und Ämter, die Träger der Sozialversicherung, die Urlaubskasse der Arbeiter in der Bauwirtschaft, die gesetzlichen Interessenvertretungen sowie die Berufsvereinigungen der Dienstgeber und der Dienstnehmer sind verpflichtet, die Landesgeschäftsstellen und die regionalen Geschäftsstellen in der Erfüllung ihrer Aufgaben zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 4 Z 3 lit. b ASVG) über die Versicherungszeiten der Arbeitnehmer und die Beträge, mit denen sie versichert waren, an die regionalen Geschäftsstellen, Landesgeschäftsstellen sowie an das Bundesministerium für Arbeit und Soziales zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden. § 321 des Allgemeinen Sozialversicherungsgesetzes gilt auch zwischen den regionalen Geschäftsstellen bzw. Landesgeschäftsstellen und den Versicherungsträgern (dem Hauptverband).
@@ -1161,7 +1174,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (15) § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit dem durch Verordnung des Bundesministers für Gesundheit gemäß § 675 Abs. 3 ASVG festgestellten Zeitpunkt außer Kraft.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR40095450","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR40163673","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
@@ -1192,7 +1205,7 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (4) Altersteilzeitvereinbarungen, die eine kontinuierliche Arbeitszeitverkürzung vorsehen, vor dem 1. Jänner 2013 wirksam geworden sind und kürzer als fünf Jahre dauern, können auf bis zu fünf Jahre verlängert werden. Außerdem können Altersteilzeitvereinbarungen bis zum frühestmöglichen Pensionsantritt verlängert werden, wenn der Pensionsstichtag für die frühestmögliche Inanspruchnahme einer Pensionsleistung auf Grund von Änderungen im Pensionsrecht auf einen späteren Zeitpunkt fällt. Für die Verlängerungszeit gelten im Übrigen die zuvor geltenden Regelungen weiter.
 
 ## Art. 7 § 83
-<!-- {"label":"Art. 7 § 83","id":"NOR40154014","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"Art. 7 § 83","id":"NOR40163672","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Evaluierung**
 § 83. (1) Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Auswirkungen der Änderung des § 22 Abs. 1 durch das Bundesgesetz BGBl. I Nr. 142/2004 bis zum Ende des Jahres 2007 evaluiert werden.
