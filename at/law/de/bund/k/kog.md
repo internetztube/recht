@@ -53,25 +53,25 @@ language_status: "official"
 - 7. die Schaffung und Bewahrung einer modernen und qualitativ hoch stehenden Kommunikationsinfrastruktur zur Förderung der Standortqualität auf hohem Niveau.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40119379","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40150507","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Einrichtung und Mitglieder der KommAustria**
-§ 3. (1) Die KommAustria besteht aus fünf Mitgliedern, und zwar dem Vorsitzenden, einem Vorsitzenden-Stellvertreter sowie drei weiteren Mitgliedern. Alle Mitglieder üben ihre Tätigkeit hauptberuflich aus. Zum Mitglied kann nur bestellt werden, wer das Studium der Rechtwissenschaften oder die rechts- oder staatswissenschaftlichen Studien abgeschlossen hat und über fünfjährige juristische Berufserfahrung verfügt.
+§ 3. (1) Die KommAustria besteht aus fünf Mitgliedern, und zwar dem Vorsitzenden, einem Vorsitzenden-Stellvertreter sowie drei weiteren Mitgliedern. Alle Mitglieder üben ihre Tätigkeit hauptberuflich aus. Zum Mitglied kann nur bestellt werden, wer das Studium der Rechtswissenschaften oder die rechts- und staatswissenschaftlichen Studien abgeschlossen hat und über fünfjährige juristische Berufserfahrung verfügt.
 (2) Der Vorsitzende, der Vorsitzende-Stellvertreter und die weiteren Mitglieder werden vom Bundespräsidenten auf Vorschlag der Bundesregierung für die Dauer von sechs Jahren bestellt. Eine Weiterbestellung ist zulässig. Dem Vorschlag hat eine Ausschreibung zur allgemeinen Bewerbung voranzugehen. Die Ausschreibung ist vom Bundeskanzler zu veranlassen und im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
 (3) (Verfassungsbestimmung) Der Vorschlag der Bundesregierung bedarf des Einvernehmens mit dem Hauptausschuss des Nationalrates.
 (4) Nach Ablauf der Funktionsperiode führen die bisherigen Mitglieder die Geschäfte bis zur konstituierenden Sitzung der neubestellten Mitglieder fort.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40119380","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40150508","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Unvereinbarkeit**
 § 4. (1) In der KommAustria dürfen nicht tätig sein:
-- 1. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, ferner Personen, die in einem Dienstverhältnis zu einer politischen Partei stehen oder eine leitende Funktion in einer Bundes- oder Landesorganisation einer politischen Partei bekleiden, Personen die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen bzw. einem solchen zur Dienstleistung zugewiesen sind, parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeitergesetzes sowie Volksanwälte und der Präsident des Rechnungshofes;
+- 1. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, ferner Personen, die in einem Dienstverhältnis zu einer politischen Partei stehen oder eine leitende Funktion in einer Bundes- oder Landesorganisation einer politischen Partei bekleiden, Personen die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen bzw. einem solchen zur Dienstleistung zugewiesen sind, parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes sowie Volksanwälte und der Präsident des Rechnungshofes;
 - 2. Personen, die in einem Dienstverhältnis zu einem Rechtsträger der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG) stehen;
 - 3. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in § 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, genannten Organs des Bundes oder eines Landes;
 - 4. Personen, die in einem Organ des Österreichischen Rundfunks tätig sind;
 - 5. Personen, die in einem Dienst-, Auftrags- oder Gesellschaftsverhältnis zum Österreichischen Rundfunk oder seinen Tochtergesellschaften, zu einem anderen Rundfunkveranstalter oder zu einem sonstigen Medienunternehmen stehen und Personen, die in einem rechtlichen Naheverhältnis zu jenen stehen, die eine Tätigkeit der KommAustria in Anspruch nehmen oder von dieser betroffen sind;
-- 6. Personen, die mit der Interessensvertretung von Medienunternehmen betraut sind, insbesondere aufgrund eines Auftrags- oder Dienstverhältnisses zu einer gesetzlichen Interessensvertretung oder einer sonstigen Interessensvereinigung;
+- 6. Personen, die mit der Interessenvertretung von Medienunternehmen betraut sind, insbesondere aufgrund eines Auftrags- oder Dienstverhältnisses zu einer gesetzlichen Interessenvertretung oder einer sonstigen Interessensvereinigung;
 - 7. Personen, die eine der in Z 1 bis 6 genannten Tätigkeiten und Funktionen innerhalb des letzten Jahres ausgeübt haben.
 (2) Die Mitglieder dürfen für die Dauer ihres Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes oder die Vermutung einer Befangenheit hervorrufen könnte oder die sie an der Erfüllung ihrer dienstlichen Aufgaben behindert oder wesentliche dienstliche Interessen gefährdet.
 (3) Die Mitglieder sind verpflichtet, Tätigkeiten, die sie neben ihrer Tätigkeit in der Behörde ausüben, unverzüglich dem Vorsitzenden zur Kenntnis zu bringen. Der Vorsitzende selbst hat eine solche Tätigkeit dem Bundeskanzler zur Kenntnis zu bringen.
@@ -290,10 +290,10 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 (6) Der Bundesminister für Verkehr, Innovation und Technologie ist befugt, sich über alle Gegenstände der Geschäftsführung der Telekom-Control-Kommission, des Postsenats der Telekom-Control-Kommission sowie der Post-Control-Kommission zu unterrichten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40134542","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40150509","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Transparenz und Berichterstattung**
-§ 19. (1) Entscheidungen der KommAustria, der RTR-GmbH und des Bundeskommunikationssenates sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen in geeigneter Weise zu veröffentlichen.
+§ 19. (1) Entscheidungen der KommAustria und der RTR-GmbH sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen in geeigneter Weise zu veröffentlichen.
 (2) Die KommAustria, die Telekom-Control-Kommission und die RTR-GmbH haben jährlich über ihre Tätigkeiten zu berichten und die Ergebnisse in einem gemeinsamen Tätigkeitsbericht (Kommunikationsbericht) zusammenzufassen.
 (3) Der Bericht hat jeweils einen Abschnitt zu enthalten:
 - 1. über die Tätigkeit der KommAustria;
@@ -335,7 +335,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 (2) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen des Abs. 1 und der §§ 22 bis 25 in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40119387","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 22","id":"NOR40150510","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Verwendung der Mittel**
 § 22. Die Mittel gemäß § 21 können insbesondere für folgende Zwecke verwendet werden:
@@ -347,7 +347,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 - 6. Förderung der Anschaffung der für den Empfang digital übertragener Rundfunkprogramme erforderlichen Endgeräte;
 - 7. Förderungen für Rundfunkveranstalter zur Erleichterung des Umstiegs von analoger auf digitale Übertragung;
 - 8. Maßnahmen zur Schaffung finanzieller Anreize für Konsumenten, die frühzeitig auf den digitalen Empfang von Rundfunkprogrammen umsteigen;
-- 9. Finanzierung des Aufwandes der KommAustria und der RTR-GmbH zur Erstellung und Umsetzung des Digitalisierungskonzepts (§ 21 PrTV-G).
+- 9. Finanzierung des Aufwandes der KommAustria und der RTR-GmbH zur Erstellung und Umsetzung des Digitalisierungskonzepts (§ 21 AMD-G).
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40119388","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -370,7 +370,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 (5) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40119389","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40150511","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Allgemeine Voraussetzungen für die Gewährung von Förderungen**
 § 24. (1) Die Gewährung von Mitteln aus dem Fonds setzt voraus, dass
@@ -378,7 +378,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 - 2. die Finanzierung des zu fördernden Projekts unter Berücksichtigung anderer Zuschüsse und Finanzierungen sichergestellt ist,
 - 3. im Fall der Finanzierung von Studien nach § 22 Z 1 und im Fall von Förderungen nach Z 2 und 3 die Ergebnisse der Studien, Pilotversuche, Forschungsvorhaben und Programmentwicklungen der Öffentlichkeit zugänglich gemacht werden, soweit dem nicht berechtigte Interessen des Förderungswerbers entgegenstehen.
 (2) Über zugesagte Mittel kann weder durch Abtretung, Anweisung oder Verpfändung noch auf eine andere Weise verfügt werden.
-(3) Der Förderungswerber hat regelmäßig über den Verlauf des Projekts zu berichten. Die Richtlinien können Einschränkungen oder Erweiterungen dieser Berichtspflicht auf bestimmte Fälle, in denen die Förderung eine bestimmte Höhe oder das Projekt eine bestimmte Zeitdauer über- oder unterschreiten, vorsehen.
+(3) Der Förderungswerber hat regelmäßig über den Verlauf des Projekts zu berichten. Die Richtlinien können Einschränkungen oder Erweiterungen dieser Berichtspflicht auf bestimmte Fälle, in denen die Förderung eine bestimmte Höhe oder das Projekt eine bestimmte Zeitdauer über- oder unterschreitet, vorsehen.
 (4) Die RTR-GmbH kann die Gewährung von Mitteln von weiteren Nachweisen und fachlichen Voraussetzungen abhängig machen. Derartige Nachweise und Voraussetzungen sind in den Richtlinien näher auszuführen. Die Richtlinien haben ferner nähere Bestimmungen über allfällige Anforderungen an den Sitz oder Wohnsitz von Förderungswerbern im Inland oder in einer Vertragspartei des Abkommens über den EWR zu enthalten.
 (5) Förderungen sind an den Nachweis der widmungsgemäßen und der die Grundsätze sparsamer und zweckmäßiger Wirtschaftsführung beachtenden Verwendung zu binden. Die Verwendung kann von der RTR-GmbH laufend überprüft werden. Der RTR-GmbH sind hiezu die erforderlichen Unterlagen vorzulegen und die entsprechenden Auskünfte zu erteilen.
 
@@ -437,12 +437,12 @@ Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit
 (3) Aus den Mitteln des Fonds können nur nichtkommerzielle Hörfunkveranstalter nach dem PrR-G und nichtkommerzielle Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), gefördert werden, ebenso nichtkommerzielle Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Nichtkommerzielle Veranstalter sind solche, die nicht auf Gewinn ausgerichtet sind und deren Programm keine Werbung beinhaltet und die einen offenen Zugang der Allgemeinheit zur Gestaltung von Sendungen ihres Programms gewährleisten. Von der Förderung ausgeschlossen sind nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40119395","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40150512","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Fonds zur Förderung des privaten Rundfunks**
-§ 30. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei 50 vH der Mittel per 30. März und jeweils 25 vH der Mittel per 30. September und per 30. Dezember zu überweisen sind. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Fonds zur Förderung des privaten Rundfunks” (“Privatrundfunkfonds”) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
+§ 30. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei 50 vH der Mittel per 30. Jänner und jeweils 25 vH der Mittel per 30. Juni und per 30. Dezember zu überweisen sind. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fonds zur Förderung des privaten Rundfunks“ („Privatrundfunkfonds“) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
 (2) Die Mittel dienen der Förderung des österreichischen dualen Rundfunksystems, der Vielfalt des privaten, hierbei auch des lokalen und regionalen Programmangebots innerhalb der österreichischen Medienlandschaft sowie der Unterstützung der Erbringung eines vielfältigen und hochwertigen Programmangebots, welches insbesondere einen Beitrag zur Förderung der österreichischen Kultur, des österreichischen und europäischen Bewusstseins sowie der Information und Bildung der Bevölkerung leistet. § 29 Abs. 2 zweiter Satz ist anzuwenden.
-(3) Aus den Mitteln des Privatrundfunksfonds können Hörfunkveranstalter nach dem PrR-G und Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), gefördert werden, ebenso Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Von der Förderung ausgeschlossen sind Veranstalter im Sinne des § 29 Abs. 3 sowie nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
+(3) Aus den Mitteln des Privatrundfunkfonds können Hörfunkveranstalter nach dem PrR-G und Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), gefördert werden, ebenso Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Von der Förderung ausgeschlossen sind Veranstalter im Sinne des § 29 Abs. 3 sowie nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
 (4) Die Förderung in Bezug auf Programme und Sendungen,
 - 1. die Teleshopping- und Eigenwerbeprogramme im Sinne des § 45 AMD-G darstellen, oder
 - 2. die nicht im Sinne von § 3 Abs. 2 FERG frei zugänglich sind, oder
@@ -548,48 +548,27 @@ ist nicht zulässig.
 (14) Für die in der KommAustria tätigen Mitglieder hat die RTR-GmbH dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen. Diese Kosten sind bei Festlegung der Finanzierungsbeiträge für die Branche Medien zu berücksichtigen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40119427","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40150513","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **5. Abschnitt**
-**Bundeskommunikationssenat**
-**Einrichtung und Aufgaben**
-§ 36. (1) Zur Kontrolle der Verwaltungsführung bei der Besorgung der Regulierungsaufgaben nach § 1 Abs. 1 durch die KommAustria ist beim Bundeskanzleramt der Bundeskommunikationssenat eingerichtet.
-(2) Der Bundeskommunikationssenat entscheidet in oberster Instanz über Rechtsmittel gegen Entscheidungen der KommAustria in den genannten Angelegenheiten (§ 2 Abs. 1 Z 1 bis 10), mit Ausnahme von Rechtsmitteln in Verwaltungsstrafsachen.
-(3) Die Entscheidungen des Bundeskommunikationssenats unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Gegen Entscheidungen des Bundeskommunikationssenats ist die Anrufung des Verwaltungsgerichtshofes zulässig.
-(4) Der Bundeskommunikationssenat ist gegenüber der KommAustria in Angelegenheiten der Regulierung der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sachlich in Betracht kommende Oberbehörde im Sinne der das Verfahren regelnden Vorschriften. Soweit in Bundesgesetzen der KommAustria in erster Instanz Aufgaben und Rechte als Regulierungsbehörde zugewiesen sind, stehen diese auch dem Bundeskommunikationssenat im Rahmen der Wahrnehmung seiner Aufgaben nach Abs. 1, 2 und 4 zu.
-(5) Sitz des Bundeskommunikationssenats ist Wien.
-(6) Der Bundeskanzler ist befugt, sich über alle Gegenstände der Geschäftsführung des Bundeskommunikationssenats zu unterrichten.
+**Verfahren vor dem Bundesverwaltungsgericht**
+**Zuständigkeit**
+§ 36. Das Bundesverwaltungsgericht entscheidet über Beschwerden in jenen Fällen, in denen die KommAustria belangte Behörde ist (§ 9 Abs. 2 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013), durch Senat.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40119404","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40150514","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
-**Zusammensetzung und Mitglieder**
-§ 37. (1) Der Bundeskommunikationssenat besteht aus fünf Mitgliedern, von denen drei dem Richterstand angehören müssen. Die Mitglieder des Bundeskommunikationssenats sind in Ausübung ihres Amtes unabhängig und an keine Weisungen und Aufträge gebunden. Der Bundeskommunikationssenat wählt aus dem Kreis der dem Richterstand angehörenden Mitglieder einen Vorsitzenden und einen Vorsitzenden Stellvertreter.
-(2) Die Mitglieder des Bundeskommunikationssenates ernennt der Bundespräsident auf Vorschlag der Bundesregierung für die Dauer von sechs Jahren. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen, welches bei Verhinderung eines Mitgliedes an dessen Stelle tritt.
-(3) Für jedes der drei richterlichen Mitglieder (Ersatzmitglieder) ist die Bundesregierung an Besetzungsvorschläge, bestehend aus jeweils drei dem Richterstand angehörenden und alphabetisch gereihten Personen, gebunden, und zwar an
-- a) einen Besetzungsvorschlag des Präsidenten des Obersten Gerichtshofes,
-- b) zwei Besestzungsvorschläge des Präsidenten jenes Oberlandesgerichtes, in dessen Amtssprengel der Sitz des Bundeskommunikationssenates liegt.
-Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung durch den Präsidenten des Obersten Gerichtshofes für den Obersten Gerichtshof, der Erstattung der Besetzungsvorschläge gemäß lit. b durch den Oberlandesgerichtspräsidenten in seinem Amtsbereich voranzugehen. Die Ausschreibung hat durch Verlautbarung im “Amtsblatt zur Wiener Zeitung” zu erfolgen. Zur Überreichung der Bewerbungsschreiben ist eine Frist von zwei Wochen ab der Veröffentlichung zu setzen. Die Besetzungsvorschläge sind ohne Verzug zu erstatten. Der Erstattung der Besetzungsvorschläge durch die Bundesregierung für die weiteren zwei Mitglieder hat eine Ausschreibung durch den Bundeskanzler voranzugehen. Zur Überreichung der Bewerbungsschreiben ist eine Frist von zwei Wochen ab der Veröffentlichung zu setzen. Die Besetzungsvorschläge sind ohne Verzug zu erstatten.
-(4) Zum Mitglied des Bundeskommunikationssenats kann bestellt werden, wer das rechtswissenschaftliche Studium vollendet hat und mehrjährige Berufserfahrung in Verwaltung, Rechtsprechung, Wissenschaft oder in Angelegenheiten, die in den Vollziehungsbereich des Bundeskommunikationssenats fallen, aufweist.
-(5) Mitglieder eines allgemeinen Vertretungskörpers, Personen, die in einem Organ des ORF tätig sind, in einem Gesellschafterverhältnis zu einem sonstigen Rundfunkveranstalter stehen oder Personen, die in einem rechtlichen Naheverhältnis zu jenen stehen, die eine Tätigkeit des Bundeskommunikationssenats in Anspruch nehmen oder von dieser betroffen sind sowie Bedienstete der KommAustria oder der RTR-GmbH dürfen dem Bundeskommunikationssenat nicht angehören.
-(6) Hat ein Mitglied des Bundeskommunikationssenats drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet oder tritt bei einem Mitglied ein Ausschließungsgrund gemäß Abs. 5 nachträglich ein, so hat dies nach seiner Anhörung der Bundeskommunikationssenat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge.
-(7) Scheidet ein Mitglied wegen Todes, freiwillig oder gemäß Abs. 6 vorzeitig aus, so wird das betreffende Ersatzmitglied Mitglied des Bundeskommunikationssenats und es ist unter Anwendung der Abs. 2, 3 und 4 bis zum Ablauf der Funktionsperiode der Mitglieder ein neues Ersatzmitglied zu bestellen.
-(8) Die Mitglieder des Bundeskommunikationssenats haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld, das von der Bundesregierung durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der vom Bundeskommunikationssenat zu besorgenden Aufgaben festzusetzen ist.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR40119405","since":"2010-10-01"} -->
-
-**Entscheidungsfindung**
-§ 38. Der Bundeskommunikationssenat entscheidet bei Anwesenheit aller Mitglieder mit Zweidrittelmehrheit. Stimmenthaltung ist unzulässig.
+**Wahrnehmung von Aufgaben und Befugnissen**
+§ 37. Soweit in Bundesgesetzen der KommAustria in erster Instanz Aufgaben und Befugnisse als Regulierungsbehörde zugewiesen sind, stehen diese auch dem Bundesverwaltungsgericht im Rahmen der Wahrnehmung seiner Aufgaben zu.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40119406","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 39","id":"NOR40150515","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **6. Abschnitt**
 **Verfahrensvorschriften, Schluss- und Übergangsbestimmungen**
 **Verfahrensvorschriften**
-§ 39. (1) Die KommAustria, der Bundeskommunikationssenat, die Telekom-Control-Kommission und die RTR-GmbH wenden das AVG, in Verwaltungsstrafsachen das VStG und das VVG an, sofern die Bundesgesetze, die von ihnen zu vollziehen sind, nichts anderes bestimmen. Rechtsmittel gegen Entscheidungen der KommAustria nach § 8 ORF-G, nach den § 6b Abs. 3, §§ 11, 12, 15, § 15b Abs. 4, § 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den § 6 Abs. 3, §§ 12, 14, 20, 22, 25 Abs. 5 und 6, § 25a Abs. 9 und 10, §§ 26, 27, 27a und 27b AMD-G sowie nach § 120 TKG 2003 haben abweichend von § 64 AVG keine aufschiebende Wirkung. Der Bundeskommunikationssenat kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Berufungswerber ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
-(2) Dem Generaldirektor des Österreichischen Rundfunks oder einem von ihm bestellten Vertreter kommt im Verfahren vor der KommAustria und vor dem Bundeskommunikationssenat, soweit es sich um ein Verfahren auf Grund der Bestimmungen des ORF-Gesetzes handelt, jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
+§ 39. (1) Rechtsmittel gegen Entscheidungen der KommAustria nach § 8 ORF-G, nach den § 6b Abs. 3, §§ 11, 12, 15, § 15b Abs. 4, § 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den § 6 Abs. 3, §§ 12, 14, 20, 22, 25 Abs. 5 und 6, § 25a Abs. 9 und 10, §§ 26, 27, 27a und 27b AMD-G sowie nach § 120 TKG 2003 haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Das Bundesverwaltungsgericht kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Beschwerdeführer ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
+(2) Dem Generaldirektor des Österreichischen Rundfunks oder einem von ihm bestellten Vertreter kommt im Verfahren vor der KommAustria und vor dem Bundesverwaltungsgericht, soweit es sich um ein Verfahren auf Grund der Bestimmungen des ORF-Gesetzes handelt, jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
 (3) Bei Beschwerden an die KommAustria werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 (4) Bei der Beurteilung von behaupteten Verletzungen der werberechtlichen Bestimmungen der §§ 34, 37 bis 42 und 46 AMD-G sowie des 3. Abschnitts des ORF-Gesetzes ist auf die Spruchpraxis allgemein anerkannter unabhängiger Selbstregulierungseinrichtungen Bedacht zu nehmen. Als allgemein anerkannte Selbstregulierungseinrichtungen gelten insbesondere solche, die eine breite Repräsentanz der betroffenen Berufsgruppen und hinreichende Transparenz im Hinblick auf Entscheidungsgrundlage, Verfahren und Durchsetzung von Entscheidungen gewährleisten.
 
@@ -612,10 +591,10 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (8) Die Regulierungsbehörde kann die Akteneinsicht auch elektronisch gewähren.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40119407","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 41","id":"NOR40150516","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
 
 **Verwaltungsstrafen**
-§ 41. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
+§ 41. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter oder Mediendiensteanbieter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40119408","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
