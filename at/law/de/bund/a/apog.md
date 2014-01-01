@@ -518,14 +518,12 @@ Die Handhabung der Vorschriften dieses Gesetzes obliegt, insoweit das Gesetz nic
 Wo daher im Texte dieses Gesetzes eine Verwaltungsbehörde oder Behörde ohne nähere Bezeichnung erwähnt wird, ist darunter die Bezirksverwaltungsbehörde zu verstehen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40098479","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+<!-- {"label":"§ 45","id":"NOR40150103","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 45.
-Berufung
-(1) Auf Berufungen gegen Entscheidungen und Verfügungen der Bezirksverwaltungsbehörden, welche auf Grund der Vorschriften dieses Gesetzes oder der in Durchführung desselben erlassenen Anordnungen getroffen werden, finden die in dieser Hinsicht im Verfahren vor den Bezirksverwaltungsbehörden geltenden allgemeinen Vorschriften Anwendung.
-(2) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
-(3) Gegen Bescheide der Österreichischen Apothekerkammer gemäß §§ 3b, 3c und 3d kann Berufung beim unabhängigen Verwaltungssenat des Landes erhoben werden, in dessen Bereich der Antragsteller seinen Hauptwohnsitz hat. Sofern der Antragsteller über keinen inländischen Hauptwohnsitz verfügt, kann Berufung beim Unabhängigen Verwaltungssenat des Landes erhoben werden, in dessen Bereich der zuletzt in Österreich innegehabte Hauptwohnsitz oder gewöhnliche Aufenthalt gelegen ist. Sofern ein solcher nicht bestanden hat, kann Berufung beim Unabhängigen Verwaltungssenat des Landes erhoben werden, in dessen Bereich der Beruf des Apothekers ausgeübt werden soll.
-(4) Gegen Bescheide des Landeshauptmannes und gegen sonstige Bescheide der Österreichischen Apothekerkammer kann Berufung an den Bundesminister für Gesundheit, Familie und Jugend erhoben werden.
+**Beschwerde**
+(1) Auf Beschwerden gegen Entscheidungen und Verfügungen der Bezirksverwaltungsbehörden, welche auf Grund der Vorschriften dieses Gesetzes oder der in Durchführung desselben erlassenen Anordnungen getroffen werden, finden die in dieser Hinsicht im Verfahren vor den Bezirksverwaltungsbehörden geltenden allgemeinen Vorschriften Anwendung.
+(2) Gegen Bescheide der Österreichischen Apothekerkammer gemäß §§ 3b, 3c und 3d kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden, in dessen Bereich der Antragsteller seinen Hauptwohnsitz hat. Sofern der Antragsteller über keinen inländischen Hauptwohnsitz verfügt, kann Beschwerde an das Verwaltungsgericht des Landes erhoben werden, in dessen Bereich der zuletzt in Österreich innegehabte Hauptwohnsitz oder gewöhnliche Aufenthalt gelegen ist. Sofern ein solcher nicht bestanden hat, kann Beschwerde an das Landesverwaltungsgericht des Landes erhoben werden, in dessen Bereich der Beruf des Apothekers ausgeübt werden soll.
 
 ## § 45a
 <!-- {"label":"§ 45a","id":"NOR40098480","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
@@ -574,13 +572,13 @@ Längstens innerhalb 14 Tagen nach Einlangen eines Gesuches um die Bewilligung z
 § 50. Nach Durchführung der Erhebungen gemäß § 49 hat die Bezirksverwaltungsbehörde die zuständige Standesvertretung der Apotheker und die Ärztekammer einzuladen, innerhalb von vier Wochen beim Amtssitz der Bezirksverwaltungsbehörde Einsicht in das Gesuch und die Gesuchsbeilagen zu nehmen und allenfalls in dieser Frist eine Äußerung abzugeben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40076141","since":"2006-03-29","amended_by":"BGBl. I Nr. 41/2006"} -->
+<!-- {"label":"§ 51","id":"NOR40150104","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 51.
-Entscheidung über den Konzessionsantrag
+**§ 51.**
+**Entscheidung über den Konzessionsantrag**
 (1) Über Anträge auf Erteilung einer Konzession zur Errichtung einer neuen öffentlichen Apotheke entscheidet die Bezirksverwaltungsbehörde, in deren Verwaltungsgebiet der Standort der Apotheke in Aussicht genommen ist.
 (2) Kommen in dem im § 49 Abs. 1 vorgesehenen Fall mit Rücksicht auf den für die Apotheke gewählten Standort auch Gemeinden des Verwaltungsgebietes anderer Bezirksverwaltungsbehörden in Betracht, so hat die gemäß Abs. 1 zuständige Behörde über die Konzessionserteilung im Einvernehmen mit diesen Bezirksverwaltungsbehörden zu entscheiden. Wenn zwischen den Bezirksverwaltungsbehörden eines Landes eine Übereinstimmung nicht zustande kommt, entscheidet der Landeshauptmann. Wenn zwischen den Bezirksverwaltungsbehörden mehrerer Länder eine Übereinstimmung nicht zustande kommt, entscheidet der Bundesminister für soziale Sicherheit und Generationen.
-(3) Gegen eine Entscheidung der Bezirksverwaltungsbehörde, mit welcher die Konzession zum selbständigen Betriebe einer öffentlichen Apotheke verweigert wird, steht dem Antragsteller, gegen die Erteilung der Konzession aber denjenigen Inhabern öffentlicher Apotheken und gemäß § 29 Abs. 3 und 4 betroffenen Ärzten, welche gemäß § 48 Abs. 2 rechtzeitig einen Einspruch erhoben haben, die Berufung an den unabhängigen Verwaltungssenat des Landes zu.
+(3) Gegen eine Entscheidung der Bezirksverwaltungsbehörde, mit welcher die Konzession zum selbständigen Betriebe einer öffentlichen Apotheke verweigert wird, steht dem Antragsteller, gegen die Erteilung der Konzession aber denjenigen Inhabern öffentlicher Apotheken und gemäß § 29 Abs. 3 und 4 betroffenen Ärzten, welche gemäß § 48 Abs. 2 rechtzeitig einen Einspruch erhoben haben, die Beschwerde an das Verwaltungsgericht des Landes zu.
 (4) Über Anträge auf Erteilung der Konzession zum Betrieb einer bestehenden öffentlichen Apotheke entscheidet die Österreichische Apothekerkammer. Im Verfahren sind § 47 Abs. 2 und die §§ 48 bis 50 nicht anzuwenden.
 (5) Im Bescheid, mit welchem die Konzession zum Betrieb einer öffentlichen Apotheke erteilt wird, ist die Verpflichtung zur Entrichtung der Konzessionstaxe (§ 11) auszusprechen.
 
@@ -666,9 +664,9 @@ Die auf Grund der früheren Vorschriften erworbenen Rechte zum Betriebe von Apot
 § 62. Wurde eine Konzession für eine öffentliche Apotheke nach dem 1. April 1998 und vor dem Inkrafttreten dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2001 erteilt, so ist die Bewilligung zur Haltung einer ärztlichen Hausapotheke, die im Umkreis von vier Straßenkilometern um diese öffentliche Apotheke besteht, mit Ablauf von zwei Jahren nach dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2001 zurückzunehmen. Erfolgt die Inbetriebnahme der öffentlichen Apotheke aber nach diesem Zeitpunkt, so ist die Bewilligung zur Haltung der ärztlichen Hausapotheke mit Inbetriebnahme dieser öffentlichen Apotheke zurückzunehmen.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40098482","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+<!-- {"label":"§ 62a","id":"NOR40150105","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
-§ 62a. (1) Wurde eine Konzession für eine öffentliche Apotheke nach dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006 für eine Betriebsstätte erteilt, in deren Gemeinde zum Zeitpunkt der Antragstellung gemäß § 9 zwei Vertragsstellen nach § 342 Abs. 1, die von Ärzten für Allgemeinmedizin besetzt sind, vorhanden waren, so ist abweichend von § 29 Abs. 3 und 4 die Bewilligung zur Haltung einer ärztlichen Hausapotheke dann zurückzunehmen, wenn der Inhaber der Bewilligung zur Haltung der ärztlichen Hausapotheke das 65. Lebensjahr vollendet hat, sofern die Bewilligung zur Haltung der ärztlichen Hausapotheke zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bereits rechtskräftig erteilt war. Die Frist für die Zurücknahme und die Einstellung des Betriebes der ärztlichen Hausapotheke darf dabei insgesamt jedoch zehn Jahre ab Rechtskraft der Konzession nicht übersteigen.
+§ 62a. (1) Wurde nach dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006, jedoch vor dem 1. Jänner 2016 eine Konzession einer öffentlichen Apotheke für eine Betriebsstätte erteilt, in deren Gemeinde zum Zeitpunkt der Antragstellung gemäß § 9 zwei Vertragsstellen nach § 342 Abs. 1 ASVG, die von Ärzten für Allgemeinmedizin besetzt sind, vorhanden waren, so ist – sofern die Bewilligung zur Haltung der ärztlichen Hausapotheke am 29. März 2006 bereits rechtskräftig erteilt war – abweichend von § 29 Abs. 3 und 4 die Bewilligung zur Haltung einer ärztlichen Hausapotheke mit Ablauf des Kalenderjahres, in dem der Inhaber der Bewilligung zur Haltung der ärztlichen Hausapotheke das 65. Lebensjahr vollendet hat, spätestens jedoch mit Ablauf des 31. Dezember 2018 zurückzunehmen.
 (2) Wurde eine Konzession für eine öffentliche Apotheke vor dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006 oder gemäß Abs. 3 oder 4 rechtskräftig erteilt, so gilt hinsichtlich der Rücknahme der Bewilligung zur Haltung einer ärztlichen Hausapotheke die Rechtslage vor dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006 weiter.
 (3) Auf im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006 anhängige Verfahren ist bis zum Ablauf des 31. Oktober 2006 die Rechtslage vor dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2006 weiterhin anzuwenden.
 (4) Auf im Zeitpunkt der Kundmachung BGBl. I Nr. 1/2006 anhängige Konzessionsverfahren, die bis zum Ablauf des 31. Oktober 2006 nicht rechtskräftig abgeschlossen sind, ist § 10 Abs. 2 Z 1 in der Form anzuwenden, dass ein Bedarf dann nicht besteht, wenn sich in der Gemeinde der in Aussicht genommenen Betriebsstätte der neu zu errichtenden öffentlichen Apotheke eine ärztliche Hausapotheke befindet und in der Gemeinde oder im Umkreis von vier Straßenkilometern um die in Aussicht genommene Betriebsstätte zum Zeitpunkt der Antragstellung weniger als zwei Vertragsstellen nach § 342 Abs. 1, die von Ärzten für Allgemeinmedizin besetzt sind, bestehen.
@@ -726,7 +724,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40150106","since":"2013-05-24","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 68a","id":"NOR40150109","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *1) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
