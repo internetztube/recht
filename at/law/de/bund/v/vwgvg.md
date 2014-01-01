@@ -26,6 +26,18 @@ language_status: "official"
 **Ausübung der Verwaltungsgerichtsbarkeit**
 § 2. Soweit die Bundes- oder Landesgesetze nicht die Entscheidung durch den Senat vorsehen, entscheidet das Verwaltungsgericht durch Einzelrichter (Rechtspfleger).
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40153318","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+
+**Örtliche Zuständigkeit**
+§ 3. (1) Sofern die Rechtssache nicht zur Zuständigkeit des Bundesverwaltungsgerichtes gehört, ist in Rechtssachen in den Angelegenheiten, in denen die Vollziehung Landessache ist, das Verwaltungsgericht im Land zuständig.
+(2) Im Übrigen richtet sich die örtliche Zuständigkeit in Rechtssachen, die nicht zur Zuständigkeit des Bundesverwaltungsgerichtes gehören,
+- 1. in den Fällen des Art. 130 Abs. 1 Z 1 und 3 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, nach § 3 Z 1, 2 und 3 mit Ausnahme des letzten Halbsatzes des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, in Verwaltungsstrafsachen jedoch nach dem Sitz der Behörde, die den Bescheid erlassen bzw. nicht erlassen hat;
+- 2. in den Fällen des Art. 130 Abs. 1 Z 2 B-VG nach dem Ort, an dem die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt begonnen wurde, wenn diese jedoch im Ausland ausgeübt wurde, danach, wo das ausübende Organ die Bundesgrenze überschritten hat;
+- 3. in den Fällen des Art. 130 Abs. 1 Z 4 B-VG nach dem Sitz der Behörde, deren Organ die Weisung erteilt hat;
+- 4. in den Fällen des Art. 130 Abs. 2 Z 1 B-VG nach dem Ort, an dem das Verhalten gesetzt wurde.
+(3) Lässt sich die Zuständigkeit nicht gemäß Abs. 1 oder 2 bestimmen, ist das Verwaltungsgericht im Land Wien zuständig.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40147917","since":"2014-01-01"} -->
 
@@ -118,6 +130,16 @@ language_status: "official"
 **Schriftsätze**
 § 12. Bis zur Vorlage der Beschwerde an das Verwaltungsgericht sind die Schriftsätze bei der belangten Behörde einzubringen. Dies gilt nicht in Rechtssachen gemäß Art. 130 Abs. 1 Z 2 B-VG.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR40153319","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+
+**Aufschiebende Wirkung**
+§ 13. (1) Eine rechtzeitig eingebrachte und zulässige Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG hat aufschiebende Wirkung.
+(2) Die Behörde kann die aufschiebende Wirkung mit Bescheid ausschließen, wenn nach Abwägung der berührten öffentlichen Interessen und Interessen anderer Parteien der vorzeitige Vollzug des angefochtenen Bescheides oder die Ausübung der durch den angefochtenen Bescheid eingeräumten Berechtigung wegen Gefahr im Verzug dringend geboten ist. Ein solcher Ausspruch ist tunlichst schon in den über die Hauptsache ergehenden Bescheid aufzunehmen.
+(3) Beschwerden gemäß Art. 130 Abs. 1 Z 4 und Abs. 2 Z 1 B-VG haben keine aufschiebende Wirkung. Die Behörde hat jedoch auf Antrag des Beschwerdeführers die aufschiebende Wirkung mit Bescheid zuzuerkennen, wenn dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung der berührten öffentlichen Interessen und Interessen anderer Parteien mit der sofortigen Verbindlichkeit der Weisung oder mit dem Andauern des Verhaltens der Behörde für den Beschwerdeführer ein unverhältnismäßiger Nachteil verbunden wäre.
+(4) Die Behörde kann Bescheide gemäß Abs. 2 und 3 von Amts wegen oder auf Antrag einer Partei aufheben oder abändern, wenn sich der maßgebliche Sachverhalt so geändert hat, dass seine neuerliche Beurteilung einen im Hauptinhalt des Spruchs anderslautenden Bescheid zur Folge hätte.
+(5) Die Beschwerde gegen einen Bescheid gemäß Abs. 2 oder 3 hat keine aufschiebende Wirkung. Sofern die Beschwerde nicht als verspätet oder unzulässig zurückzuweisen ist, hat die Behörde dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verfahrens unverzüglich vorzulegen. Das Verwaltungsgericht hat über die Beschwerde ohne weiteres Verfahren unverzüglich zu entscheiden und der Behörde, wenn diese nicht von der Erlassung einer Beschwerdevorentscheidung absieht, die Akten des Verfahrens zurückzustellen.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40147927","since":"2014-01-01"} -->
 
@@ -125,6 +147,17 @@ language_status: "official"
 § 14. (1) Im Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 1 B-VG steht es der Behörde frei, den angefochtenen Bescheid innerhalb von zwei Monaten aufzuheben, abzuändern oder die Beschwerde zurückzuweisen oder abzuweisen (Beschwerdevorentscheidung). § 27 ist sinngemäß anzuwenden.
 (2) Will die Behörde von der Erlassung einer Beschwerdevorentscheidung absehen, hat sie dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verwaltungsverfahrens vorzulegen.
 (3) Im Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 4 B-VG hat die Behörde dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verwaltungsverfahrens vorzulegen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40153320","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+
+**Vorlageantrag**
+§ 15. (1) Jede Partei kann binnen zwei Wochen nach Zustellung der Beschwerdevorentscheidung bei der Behörde den Antrag stellen, dass die Beschwerde dem Verwaltungsgericht zur Entscheidung vorgelegt wird (Vorlageantrag). Wird der Vorlageantrag von einer anderen Partei als dem Beschwerdeführer gestellt, hat er die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt (§ 9 Abs. 1 Z 3), und ein Begehren (§ 9 Abs. 1 Z 4) zu enthalten.
+(2) Ein rechtzeitig eingebrachter und zulässiger Vorlageantrag hat aufschiebende Wirkung, wenn die Beschwerde
+- 1. von Gesetzes wegen aufschiebende Wirkung hatte und die Behörde diese nicht ausgeschlossen hat;
+- 2. von Gesetzes wegen keine aufschiebende Wirkung hatte, die Behörde diese jedoch zuerkannt hat.
+Die Behörde hat dem Verwaltungsgericht den Vorlageantrag und die Beschwerde unter Anschluss der Akten des Verfahrens vorzulegen und den sonstigen Parteien die Vorlage des Antrags mitzuteilen.
+(3) Verspätete und unzulässige Vorlageanträge sind von der Behörde mit Bescheid zurückzuweisen. Wird gegen einen solchen Bescheid Beschwerde erhoben, hat die Behörde dem Verwaltungsgericht unverzüglich die Akten des Verfahrens vorzulegen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40147929","since":"2014-01-01"} -->
@@ -505,3 +538,11 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 
 **Vollziehung**
 § 57. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nicht anderes bestimmt ist, die Bundesregierung betraut.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40153321","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+
+**Inkrafttreten**
+§ 58. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
+(2) Entgegenstehende Bestimmungen in Bundes- oder Landesgesetzen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits kundgemacht sind, bleiben unberührt.
+(3) § 3 samt Überschrift, § 13 Abs. 4 und § 15 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2013 treten mit 1. Jänner 2014 in Kraft. Entgegenstehende Bestimmungen in Bundes- oder Landesgesetzen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits kundgemacht sind, bleiben unberührt.
