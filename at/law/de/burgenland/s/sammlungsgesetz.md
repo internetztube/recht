@@ -78,10 +78,10 @@ Eine öffentliche Sammlung darf nur bewilligt werden, wenn
 Vor Erteilung der Bewilligung darf eine Sammlung nicht öffentlich angekündigt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12001556","since":"1969-12-31"} -->
+<!-- {"label":"§ 7","id":"LBG40015749","since":"2014-01-01","amended_by":"LGBl. Nr. 79/1979"} -->
 
 **§ 7**
-Das Aufsuchen von Dienststellen und Anstalten des Bundes, des Landes, der Gemeinden, anderer öffentlich-rechtlicher Körperschaften und von Schulen zur Vornahme von Sammlungen ist unzulässig.
+Das Aufsuchen von Dienststellen und Anstalten des Bundes, des Landes, der Gemeinden, anderer öffentlich-rechtlicher Körperschaften und von Schulen sowie des Landesverwaltungsgerichtes zur Vornahme von Sammlungen ist unzulässig.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12001557","since":"1969-12-31"} -->
@@ -116,9 +116,10 @@ Das Aufsuchen von Dienststellen und Anstalten des Bundes, des Landes, der Gemein
 Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12001561","since":"1969-12-31"} -->
+<!-- {"label":"§ 12","id":"LBG40015750","since":"2014-01-01","amended_by":"LGBl. Nr. 79/1979"} -->
 
 **§ 12**
 (1) Dieses Gesetz tritt am 31. Dezember 1969 in Kraft.
 (2) Gleichzeitig treten außer Kraft: das Gesetz zur Regelung der öffentlichen Sammlungen und sammlungsähnlichen Veranstaltungen (Sammlungsgesetz) vom 5. November 1934, deutsches RGBl. I S. 1086 (GBlfdLÖ. Nr. 364/1938), in der Fassung der Verordnungen vom 26. September 1939, deutsches RGBl. I S. 1943 (GBlfdLÖ. Nr. 1377/1939), und vom 23. Oktober 1941, deutsches RGBl. I S. 654, und die Verordnung zur Durchführung des Sammlungsgesetzes vom 14. Dezember 1934, deutsches RGBl. I S. 1250 (GBlfdLÖ. Nr. 364/1938).
 (3) Auf Sammlungen, die am Tage des Inkrafttretens dieses Gesetzes bereits bewilligt sind, finden nur die Bestimmungen der §§ 7 und 8 Anwendung.
+(4) § 7 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft.
