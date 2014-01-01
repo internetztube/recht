@@ -145,12 +145,10 @@ die Einhaltung der Bestimmungen des § 9 zu überwachen und Verstöße der Behö
 § 11. Entspricht ein in Österreich zugelassener Container nicht den auf ihn anzuwendenden Bestimmungen dieses Gesetzes, so hat der Bundesminister für Wissenschaft, Verkehr und Kunst den Eigentümer aufzufordern, binnen einer zwei Monate nicht übersteigenden Frist den gesetzmäßigen Zustand herzustellen und ihm dies anzuzeigen. Erfolgt die Anzeige nicht fristgerecht, kann die Zulassung ohne weiteres Verfahren entzogen werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12157022","since":"1996-08-01"} -->
+<!-- {"label":"§ 12","id":"NOR40151188","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
 
 **Behördenzuständigkeit**
-§ 12. (1) Zuständige Behörde im Sinne dieses Bundesgesetzes ist, soweit darin nicht abweichende Bestimmungen enthalten sind,
-- 1. in erster Instanz die Bezirksverwaltungsbehörde,
-- 2. in zweiter Instanz der unabhängige Verwaltungssenat für Verwaltungsstrafverfahren, im übrigen der Landeshauptmann.
+§ 12. (1) Zuständige Behörde im Sinne dieses Bundesgesetzes ist, soweit darin nicht abweichende Bestimmungen enthalten sind, die Bezirksverwaltungsbehörde.
 (2) Die in § 10 Abs. 1 genannten Organe haben an der Vollziehung dieses Bundesgesetzes in dem in diesem vorgesehenen Ausmaß mitzuwirken. Sie unterstehen dabei in fachlicher Hinsicht der gemäß Abs. 1 zuständigen Behörde.
 
 ## § 13
