@@ -206,7 +206,7 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 <!-- {"label":"§ 24","id":"NOR40160180","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Zweiter Abschnitt.**
-**Gerichte**
+**Ordentliche Gerichte**
 **Bezirksgerichte.**
 § 24. (1) Bei den Bezirksgerichten wird die Gerichtsbarkeit durch den Vorsteher und gegebenenfalls durch Richter des Bezirksgerichtes ausgeübt. Außerdem werden nach Bedarf Rechtspfleger bestellt.
 (2) Inwieweit die Gerichtsbarkeit bei den Bezirksgerichten auch durch Richter für den Sprengel des Oberlandesgerichtes (Sprengelrichter) und Richter des Gerichtshofes erster Instanz ausgeübt werden kann, bestimmt sich nach § 65 Abs. 2 und § 77 Abs. 3 bis 6 des Richterdienstgesetzes, BGBl. Nr. 305/1961.
@@ -987,6 +987,13 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 
 **§. 97.**
 Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
+
+## § 97a
+<!-- {"label":"§ 97a","id":"NOR40160182","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+
+§ 97a. (1) Die bisherige Vorsteherin des Bezirksgerichts Enns ist von Amts wegen auf eine Planstelle für Richterinnen oder Richter bei Bezirks- oder Landesgerichten des Bundeslands Oberösterreich zu ernennen bzw. zu versetzen.
+(2) Die Bundesministerin für Justiz hat vor dieser Versetzung ein Gutachten des Personalsenats (Außensenats) des Oberlandesgerichts Linz darüber einzuholen, zu welchem Gericht diese Versetzung erfolgen soll.
+(3) Maßnahmen nach Abs. 1 und 2 sind innerhalb von sechs Monaten ab dem Inkrafttreten dieser Bestimmung zulässig.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40160181","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
