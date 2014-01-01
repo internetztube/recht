@@ -87,7 +87,7 @@ language_status: "official"
 - 6. Vorstandsmitglieder (Geschäftsleiter) von Aktiengesellschaften, Sparkassen, Landeshypothekenbanken sowie Versicherungsvereinen auf Gegenseitigkeit und hauptberufliche Vorstandsmitglieder (Geschäftsleiter) von Kreditgenossenschaften, alle diese, soweit sie auf Grund ihrer Tätigkeit als Vorstandsmitglied (GeschäftsleiterIn) nicht schon nach Z 1 in Verbindung mit Abs. 2 pflichtversichert sind;
 - 7. die Heimarbeiter und die diesen nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen;
 - 8. Personen, denen im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt;
-- 9. Personen mit österreichischer Staatsbürgerschaft, die von einer Entwicklungshilfeorganisation gemäß § 1 Abs. 2 des Entwicklungshilfegesetzes, BGBl. Nr. 474/1974, im Rahmen der Entwicklungshilfe als Entwicklungshelfer oder Experte beschäftigt bzw. ausgebildet werden;
+- 9. Fachkräfte der Entwicklungshilfe nach § 2 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983;
 - 10. Personen, die an einer Eignungsausbildung im Sinne der §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, teilnehmen;
 - 11. die Teilnehmer/innen des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012;
 - 12. Personen, die eine Geldleistung gemäß § 4 des Militärberufsförderungsgesetzes, BGBl. Nr. 524/1994, beziehen;
@@ -1320,7 +1320,7 @@ der allgemeinen Beitragsgrundlage.
 <!-- {"label":"§ 53","id":"NOR40154344","since":"2014-01-01","amended_by":"BGBl. I Nr. 187/2013"} -->
 
 **Sondervorschriften über die Aufteilung des allgemeinen Beitrages.**
-§ 53. (1) Der den Versicherten belastende Teil der allgemeinen Beiträge darf zusammen mit dem den Versicherten belastenden Teil des Beitrages zur Arbeitslosenversicherung 20 v. H. seiner Geldbezüge nicht übersteigen. Den Unterschiedsbetrag hat der Dienstgeber zu tragen.
+§ 53. (1) Der den Versicherten belastende Teil der allgemeinen Beiträge darf zusammen mit dem den Versicherten belastenden Teil des Beitrages zur Arbeitslosenversicherung 20 v. H. seiner Geldbezüge nicht übersteigen. Den Unterschiedsbetrag hat der Dienstgeber zu tragen. Kommt die Mindestbeitragsgrundlage nach § 48 zur Anwendung, so ist der auf die versicherte Person entfallende Teil des Beitrages, der sich aus dem Unterschiedsbetrag zwischen der Mindestbeitragsgrundlage und dem Entgelt der versicherten Person ergibt, nicht bei der Berechnung nach dem ersten Satz zu berücksichtigen.
 (2) Für Pflichtversicherte, die nur Anspruch auf Sachbezüge haben oder kein Entgelt erhalten, hat der Dienstgeber auch die auf den Pflichtversicherten entfallenden Beitragsteile (§§ 51 und 52) zu tragen.
 (3) Der Dienstnehmer hat die Beiträge zur Gänze zu entrichten,
 - a) wenn die Beiträge vom Dienstgeber, der die Vorrechte der Exterritorialität genießt oder dem im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei einer internationalen Organisation besondere Privilegien oder Immunitäten eingeräumt sind, nicht entrichtet werden,
