@@ -2876,6 +2876,15 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 **Case Management**
 § 143b. Die Krankenversicherungsträger haben die nach § 8 Abs. 1 Z 1 lit. d pflichtversicherten Personen umfassend zu unterstützen, um einen dem Stand der medizinischen Wissenschaft entsprechenden Behandlungsprozess für den Übergang zwischen einer Krankenbehandlung und der Rehabilitation zur Wiederherstellung der Arbeitsfähigkeit sicherzustellen und für einen optimalen Ablauf der notwendigen Versorgungsschritte zu sorgen. In diesem Rahmen ist die versicherte Person während der Krankenbehandlung sowie der medizinischen Rehabilitation zur Wiederherstellung der Arbeitsfähigkeit bei der Koordinierung der weiter zu setzenden Schritte zu unterstützen und dahingehend zu begleiten, dass nach einer entsprechenden Bedarfserhebung ein individueller Versorgungsplan erstellt und durch die einzelnen LeistungserbringerInnen umgesetzt wird. Im Rahmen des Case Managements ist darauf Bedacht zu nehmen, dass sich die Versicherten regelmäßigen Begutachtungen im Kompetenzzentrum nach § 307g unterziehen. Die Krankenversicherungsträger haben sich hiebei mit dem Arbeitsmarktservice und dem zuständigen Pensionsversicherungsträger rechtzeitig abzustimmen. Der Pensionsversicherungsträger kann eine Begutachtung im Kompetenzzentrum Begutachtung unter Einbindung des Case Managements verlangen.
 
+## § 143c
+<!-- {"label":"§ 143c","id":"NOR40150989","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+
+**Kostenersatz**
+§ 143c. (1) Die Pensionsversicherungsträger haben für BezieherInnen von Rehabilitationsgeld (§ 143a und vergleichbare landesgesetzliche Regelungen) den Krankenversicherungsträgern und – soweit es sich um Vertragsbedienstete handelt – den Krankenfürsorgeeinrichtungen nach § 2 Abs. 1 Z 2 BKUVG die ausgewiesenen tatsächlichen Kosten für das Rehabilitationsgeld sowie die anteiligen Verwaltungskosten zu ersetzen.
+(2) Die für den Kostenersatz gegenüber den Trägern der Krankenversicherung erforderlichen Mittel sind von den Pensionsversicherungsträgern an den Hauptverband zu überweisen. Der Hauptverband hat den überwiesenen Betrag auf die Träger der Krankenversicherung im Verhältnis ihres Kostenaufwandes für diesen Personenkreis aufzuteilen. Zur Ermittlung des Kostenersatzes hat der Krankenversicherungsträger eine eigene Kostenstelle zu führen. Der Aufwandersatz hat quartalsmäßig jeweils bis zum Ende des Folgemonats nach entsprechender Rechnungslegung zu erfolgen.
+(3) Der Kostenersatz gegenüber den Krankenfürsorgeeinrichtungen ist von den Pensionsversicherungsträgern nach entsprechender Rechnungslegung durch die Krankenfürsorgeeinrichtungen quartalsmäßig jeweils bis zum Ende des Folgemonats vorzunehmen.
+(4) Die Pensionsversicherungsträger haben an die Krankenversicherungsträger und die Krankenfürsorgeeinrichtungen einen pauschalen Krankenversicherungsbeitrag in der Höhe von 7,65 % der Aufwendungen für das Rehabilitationsgeld zu entrichten.
+
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40121014","since":"2005-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
@@ -6064,6 +6073,16 @@ Eine weitere Ausfertigung der Meldung einer Berufskrankheit hat der Träger der 
 - a) von Renten- oder Pensionsanpassungen gemäß den Bestimmungen des Abschnittes VIa des Ersten Teiles,
 - b) von Vervielfachungen fester Beträge mit der jeweiligen Aufwertungszahl beziehungsweise mit dem jeweiligen Anpassungsfaktor
 nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres verlangt, für das die Anpassung (Vervielfachung) vorgenommen wurde.
+
+## § 367a
+<!-- {"label":"§ 367a","id":"NOR40150993","since":"2014-01-01","amended_by":"BGBl. I Nr. 86/2013"} -->
+
+**Widerspruch gegen Bescheide über die Feststellung der Kontoerstgutschrift (Ergänzungsgutschrift) nach § 15 APG**
+§ 367a. (1) Gegen Bescheide der Versicherungsträger in Leistungssachen nach § 354 Z 5 kann binnen drei Monaten nach Zustellung Widerspruch erhoben werden. Der Widerspruch hat den Bescheid zu bezeichnen, gegen den er sich richtet, und einen begründeten Entscheidungsantrag zu enthalten. Er bedarf der Schriftform und ist bei jenem Versicherungsträger einzubringen, der den Bescheid erlassen hat. Ein beim Gericht eingebrachter Widerspruch gilt als beim Versicherungsträger eingebracht und ist an diesen unverzüglich weiterzuleiten.
+(2) Der Versicherungsträger hat binnen einem Jahr nach der Einbringung des Widerspruches mit Widerspruchsbescheid zu entscheiden. Dabei kann er auf Grund des Widerspruches und allfälliger weiterer Ermittlungen den Bescheid im Sinne des Widerspruchsbegehrens ändern oder ergänzen. Widrigenfalls ist der Widerspruch dem Widerspruchs-Ausschuss nach Abs. 3 zur Beurteilung vorzulegen und unter Bedachtnahme auf diese Beurteilung zu entscheiden.
+(3) Zur Beurteilung von Widersprüchen nach Abs. 2 dritter Satz wird beim Pensionsversicherungsträger ein besonderer Vorstandsausschuss eingerichtet (Widerspruchs-Ausschuss). Bei Versicherungsträgern mit Landesstellen kann ein solcher Ausschuss bei jeder Landesstelle eingerichtet werden; die örtliche Zuständigkeit dieser Ausschüsse richtet sich nach dem Wohnsitz der Widerspruch erhebenden Person.
+(4) Ist die Versicherungspflicht, die Versicherungsberechtigung, der Beginn oder das Ende der Versicherung, die maßgebende Beitragsgrundlage oder die Angehörigeneigenschaft strittig, so ist das Widerspruchsverfahren auszusetzen, bis darüber im Verfahren in Verwaltungssachen rechtskräftig entschieden worden ist; die Frist nach Abs. 2 ist bis zum rechtskräftigen Abschluss dieses Verfahrens gehemmt. Ist zum Zeitpunkt der Aussetzung noch kein Verfahren in diesen Angelegenheiten anhängig, so hat der über den Widerspruch zu entscheidende Pensionsversicherungsträger dessen Einleitung zu beantragen; die rechtskräftige Entscheidung ist ihm unverzüglich zu übermitteln.
+(5) Erst mit dem Vorliegen eines Widerspruchsbescheides oder dem Ablauf der Frist nach Abs. 2 ohne Erlassung eines Widerspruchsbescheides werden Leistungssachen nach § 354 Z 5 nach § 67 ASGG einklagbar.
 
 ## § 368
 <!-- {"label":"§ 368","id":"NOR40121057","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
