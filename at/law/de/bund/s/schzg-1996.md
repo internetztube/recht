@@ -48,10 +48,10 @@ language_status: "official"
 (3) Das Schutzzertifikatsregister steht jedermann zur Einsicht offen. Auf Verlangen ist ein beglaubigter Registerauszug auszustellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40059679","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40152691","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
 **Ergänzende Anwendung des PatG**
-§ 7. Auf angemeldete und erteilte ergänzende Schutzzertifikate und Verfahren, die diese Schutzzertifikate betreffen, sind ergänzend zu den Bestimmungen von Verordnungen der Europäischen Gemeinschaft über die Schaffung ergänzender Schutzzertifikate und dieses Bundesgesetzes die §§ 8 bis 11, 14 bis 27, 30 bis 45, 46 Abs. 2 und 3, §§ 47, 48 Abs. 2 und 3, §§ 49 bis 57, 57b bis 61, 62 Abs. 1, 2 und 7, §§ 62a, 63, 64, 66 bis 79, 80 Abs. 2, §§ 81 bis 86, 92, 112 bis 165, 173, 175, 178 und 179 des Patentgesetzes 1970 sinngemäß anzuwenden.
+§ 7. Auf angemeldete und erteilte ergänzende Schutzzertifikate und Verfahren, die diese Schutzzertifikate betreffen, sind ergänzend zu den Bestimmungen von Verordnungen der Europäischen Gemeinschaft über die Schaffung ergänzender Schutzzertifikate und dieses Bundesgesetzes die §§ 8 bis 11, 14 bis 27, 30 bis 45, 46 Abs. 2 und 3, §§ 47, 48 Abs. 2 und 3, §§ 49 bis 57, 57b bis 61, 62 Abs. 1, 2 und 7, §§ 62a, 63, 64, 66 bis 79, § 80 Abs. 2, §§ 81 bis 86, 92, 112 bis 165, 173, 175, 176b, 178 und 179 des Patentgesetzes 1970 sinngemäß anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12039254","since":"1997-01-11"} -->
