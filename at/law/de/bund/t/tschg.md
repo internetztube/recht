@@ -452,13 +452,13 @@ Eine Bewilligung der Verwendung oder Mitwirkung kann von der Behörde, in deren 
 zu treffen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40055138","since":"2005-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40150137","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **3. Hauptstück**
 **Vollziehung**
 **Behörden**
 § 33. (1) Soweit nicht ausdrücklich anderes bestimmt ist, ist Behörde im Sinne dieses Bundesgesetzes die Bezirksverwaltungsbehörde.
-(2) Gegen Entscheidungen der Bezirksverwaltungsbehörde in Verfahren nach diesem Bundesgesetz kann Berufung an den unabhängigen Verwaltungssenat im Land erhoben werden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40055139","since":"2005-01-01"} -->
@@ -544,13 +544,14 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 (3) Der bisherige Halter hat der Behörde die durch die vorläufige Verwahrung verbundenen Kosten sowie die Kosten der Tötung zu ersetzen. Einen erzielten Erlös hat die Behörde dem bisherigen Eigentümer unter Abzug der für das Tier aufgewendeten Kosten auszufolgen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40120780","since":"2010-08-19","amended_by":"BGBl. I Nr. 80/2010"} -->
+<!-- {"label":"§ 41","id":"NOR40150138","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Tierschutzombudsmann**
 § 41. (1) Jedes Land hat gegenüber dem Bundesminister für Gesundheit einen Tierschutzombudsmann zu bestellen.
 (2) Zum Tierschutzombudsmann können nur Personen bestellt werden, die über ein abgeschlossenes Studium der Veterinärmedizin, Zoologie oder Agrarwissenschaften oder eine vergleichbare Ausbildung und über eine Zusatzausbildung im Bereich des Tierschutzes verfügen. Die Funktionsperiode des Tierschutzombudsmannes beträgt fünf Jahre; eine Wiederbestellung ist zulässig.
 (3) Der Tierschutzombudsmann hat die Aufgabe, die Interessen des Tierschutzes zu vertreten.
 (4) Der Tierschutzombudsmann hat in Verwaltungsverfahren einschließlich Verwaltungsstrafverfahren nach diesem Bundesgesetz Parteistellung. Er ist berechtigt, in alle Verfahrensakten Einsicht zu nehmen sowie alle einschlägigen Auskünfte zu verlangen. Die Behörden haben den Tierschutzombudsmann bei der Ausübung seines Amtes zu unterstützen.
+(4a) Der Tierschutzombudsmann ist berechtigt, gegen Bescheide in Angelegenheiten dieses Bundesgesetzes Beschwerde wegen Rechtswidrigkeit beim Verwaltungsgericht des Landes zu erheben. Er hat in Beschwerdeverfahren beim Verwaltungsgericht des Landes in Angelegenheiten dieses Bundesgesetzes Parteistellung.
 (5) In Ausübung seines Amtes unterliegt der Tierschutzombudsmann keinen Weisungen.
 (6) Der Tierschutzombudsmann hat der Landesregierung über seine Tätigkeit zu berichten.
 (7) Der Tierschutzombudsmann darf während seiner Funktionsperiode keine Tätigkeiten ausüben, die mit seinen Obliegenheiten unvereinbar oder geeignet sind, den Anschein der Befangenheit hervorzurufen.
