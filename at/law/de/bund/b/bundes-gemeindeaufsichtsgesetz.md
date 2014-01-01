@@ -22,7 +22,7 @@ language_status: "official"
 (5) Die Aufsicht des Bundes nach Artikel 15 Abs. 2 B-VG wird durch dieses Bundesgesetz nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40155013","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40154655","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 2. (1) Die Aufsicht des Bundes ist dahin auszuüben, daß die Gemeinde bei Besorgung ihrer Aufgaben (§ 1 Abs. 3) die Gesetze und Verordnungen nicht verletzt, insbesondere ihren Wirkungsbereich nicht überschreitet und die ihr gesetzlich obliegenden Aufgaben erfüllt.
 (2) Wenn von der Gemeinde Vollzugsakte rechtswidrig gesetzt oder unterlassen werden, ist, soweit die nach Artikel 10 B-VG erlassenen Bundesgesetze nicht anderes bestimmen, nach Maßgabe dieses Bundesgesetzes Abhilfe zu schaffen.
@@ -53,18 +53,8 @@ language_status: "official"
 (3) Die Aufsichtsbehörde hat Verordnungen nach Abs. 2 im Landesgesetzblatt oder in einem sonst für amtliche Verlautbarungen bestimmten Kundmachungsorgan zu veröffentlichen; sie treten, soweit nicht anderes bestimmt wird, mit dem auf die Kundmachung folgenden Tag in Wirksamkeit.
 (4) Eine von der Aufsichtsbehörde nach Abs. 2 erlassene Verordnung ist überdies von der Gemeinde unverzüglich in gleicher Weise bekanntzumachen wie die aufgehobene Verordnung der Gemeinde.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR12006765","since":"1967-04-06"} -->
-
-§ 7. (1) Wer durch den Bescheid eines Gemeindeorgans in seinen Rechten verletzt zu sein behauptet, kann nach Erschöpfung des Instanzenzuges (Artikel 118 Abs. 4 B.-VG.) innerhalb von zwei Wochen nach Erlassung des Bescheides dagegen Vorstellung erheben.
-(2) Die Vorstellung ist schriftlich oder telegraphisch bei der Gemeinde einzubringen; sie hat den Bescheid zu bezeichnen, gegen den sie sich richtet, und einen begründeten Antrag zu enthalten. Die Gemeinde hat die Vorstellung unverzüglich, spätestens jedoch einen Monat nach ihrem Einlangen, unter Anschluß der Verwaltungsakten, der Aufsichtsbehörde vorzulegen.
-(3) Die Vorstellung hat keine aufschiebende Wirkung; auf Ansuchen des Einschreiters ist diese von der Gemeinde zuzuerkennen, wenn durch die Vollstreckung des angefochtenen Bescheides ein nicht wieder gutzumachender Schaden eintreten würde und nicht öffentliche Rücksichten die sofortige Vollstreckung gebieten.
-(4) Durch die Einbringung einer Vorstellung wird die Gemeinde nicht gehindert, von den ihr gesetzlich eingeräumten Befugnissen zur Aufhebung oder Abänderung des Bescheides Gebrauch zu machen. Trifft die Gemeinde eine solche Verfügung, so hat sie hievon die Aufsichtsbehörde unverzüglich in Kenntnis zu setzen. Das Verfahren über die Vorstellung ist in diesem Falle einzustellen.
-(5) Die Aufsichtsbehörde hat, sofern die Vorstellung nicht als unzulässig oder verspätet zurückzuweisen ist, den Bescheid, wenn Rechte des Einschreiters durch ihn verletzt werden, aufzuheben und die Angelegenheit zur neuerlichen Entscheidung an die Gemeinde zu verweisen. Die Gemeinde ist bei der neuerlichen Entscheidung an die Rechtsansicht der Aufsichtsbehörde gebunden.
-(6) Gegen den Bescheid eines Organs einer Stadt mit eigenem Statut ist eine Vorstellung nicht zulässig.
-
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40154656","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40154657","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 8. (1) Außer im Falle des § 7 kann ein rechtskräftiger Bescheid eines Gemeindeorgans von der Aufsichtsbehörde nur aus den Gründen des § 68 Abs. 3 und 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172, aufgehoben werden.
 (2) Nach Ablauf von drei Jahren nach Erlassung eines Bescheides ist dessen Nichtigerklärung aus den Gründen des § 68 Abs. 4 Z 1 AVG nicht mehr zulässig.
@@ -90,7 +80,7 @@ language_status: "official"
 (3) Eine Verordnung nach Abs. 2 ist aufzuheben, sobald die für ihre Erlassung maßgebenden Gründe weggefallen sind. § 6 Abs. 2 findet Anwendung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40154659","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40154660","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 12. (1) Der Bescheid eines Gemeindeorgans, gegen den eine Vorstellung zulässig ist, hat eine Belehrung über die Bestimmungen des § 7 Abs. 1 bis 3 dieses Bundesgesetzes zu enthalten.
 (2) Für das Verfahren vor der Aufsichtsbehörde, ausgenommen jenes nach den §§ 6 und 11, finden ohne Rücksicht auf den Gegenstand des Verfahrens, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, die Bestimmungen des AVG Anwendung. Im Verfahren zur Vollstreckung von Kostenvorschreibungen nach § 9 Abs. 3 sind jedoch die Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991, anzuwenden.
@@ -99,9 +89,9 @@ language_status: "official"
 (5) Die Gemeinde ist berechtigt, gegen die Aufsichtsbehörde vor dem Verwaltungsgerichtshof (Artikel 131 und 132 B.-VG.) und vor dem Verfassungsgerichtshof (Artikel 144 B.-VG.) Beschwerde zu führen sowie nach § 6 Abs. 2 erlassene Verordnungen der Aufsichtsbehörde vor dem Verfassungsgerichtshof (Artikel 139 Abs. 1 B.-VG.) anzufechten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12006771","since":"1967-04-06"} -->
+<!-- {"label":"§ 13","id":"NOR40154661","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 13. Der Landeshauptmann kann den Bürgermeister und die von ihm mit der Besorgung von Angelegenheiten des übertragenen Wirkungsbereiches betrauten Organe der Gemeinde oder bei Kollegialorganen deren Mitglieder ihres Amtes für verlustig erklären, wenn sie auf dem Gebiete der Bundesvollziehung vorsätzlich oder grobfahrlässig Gesetze verletzt oder Verordnungen oder Weisungen nicht befolgt haben; die allfällige Mitgliedschaft einer solchen Person zum Gemeinderat wird hiedurch nicht berührt. Über die Berufung gegen eine solche Entscheidung des Landeshauptmannes entscheidet das Bundesministerium für Inneres.
+§ 13. Der Landeshauptmann kann den Bürgermeister und die von ihm mit der Besorgung von Angelegenheiten des übertragenen Wirkungsbereiches betrauten Organe der Gemeinde oder bei Kollegialorganen deren Mitglieder ihres Amtes für verlustig erklären, wenn sie auf dem Gebiete der Bundesvollziehung vorsätzlich oder grobfahrlässig Gesetze verletzt oder Verordnungen oder Weisungen nicht befolgt haben; die allfällige Mitgliedschaft einer solchen Person zum Gemeinderat wird hiedurch nicht berührt
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12006772","since":"1967-04-06"} -->

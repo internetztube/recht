@@ -27,10 +27,10 @@ language_status: "official"
 (3) Stehen Angehörigen eines fremden Staates auf Grund einer Verordnung gemäß § 7 des Amtshaftungsgesetzes keine Ansprüche nach jenem Bundesgesetz zu, so haben sie auch keinen Anspruch nach Abs. 1.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12012594","since":"1989-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40154739","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 3. (1) Ansprüche auf Ersatz der im § 2 genannten Schäden, die dem Geschädigten wegen der Ausübung der Zwangsbefugnis gegen Dritte zustehen, gehen in dem Umfang auf den Bund über, in dem dieser Leistungen nach diesem Bundesgesetz erbringt. Für die Wirksamkeit des Anspruchsüberganges gegenüber dem Dritten gelten der letzte Satz des § 1395 und der erste Satz des § 1396 ABGB sinngemäß.
-(2) Ansprüche des Bundes auf Rückersatz gegenüber Personen, die als seine Organe gehandelt haben, sind nach den Bestimmungen des Amtshaftungsgesetzes geltend zu machen; Leistungen auf Grund eines Anspruches nach § 2 gelten insoweit als Schadenersatz nach dem Amtshaftungsgesetz. In einem solchen Verfahren ist das Gericht nicht an die Feststellungen gemäß § 8 gebunden.
+(2) Ansprüche des Bundes auf Rückersatz gegenüber Personen, die als seine Organe gehandelt haben, sind nach den Bestimmungen des Amtshaftungsgesetzes geltend zu machen; Leistungen auf Grund eines Anspruches nach § 2 gelten insoweit als Schadenersatz nach dem Amtshaftungsgesetz. In einem solchen Verfahren ist das ordentliche Gericht nicht an die Feststellungen gemäß § 8 gebunden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12012595","since":"1989-01-01"} -->
@@ -40,9 +40,9 @@ language_status: "official"
 (3) Der Bundesminister für Inneres hat von einem Entschädigten Rückersatz zu fordern, soweit diesem Ersatz für einen Schaden geleistet wurde, der durch Versicherungsleistung gedeckt war. Hiebei sind außer im Falle einer gemäß Abs. 2 fristgerechten Mitteilung für den zu Unrecht zuerkannten Betrag die seit Zahlung oder seit Ablauf der Frist des Abs. 2 angewachsenen gesetzlichen Zinsen zu fordern.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12012596","since":"1989-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40154740","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 5. (1) Ersatzansprüche nach § 2 verjähren in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Geschädigten bekanntgeworden ist, jedenfalls aber in zehn Jahren nach der Entstehung des Schadens, sofern sie nicht vorher bei Gericht geltend gemacht worden sind. In den Ablauf dieser Fristen ist die Zeit eines Verfahrens gemäß den §§ 7 und 8 bis zur Höchstdauer von drei Monaten oder einer Handlungsunfähigkeit des Geschädigten, solange er keinen gesetzlichen Vertreter hat, nicht einzurechnen.
+§ 5. (1) Ersatzansprüche nach § 2 verjähren in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Geschädigten bekanntgeworden ist, jedenfalls aber in zehn Jahren nach der Entstehung des Schadens, sofern sie nicht vorher beim ordentlichen Gericht geltend gemacht worden sind. In den Ablauf dieser Fristen ist die Zeit eines Verfahrens gemäß den §§ 7 und 8 bis zur Höchstdauer von drei Monaten oder einer Handlungsunfähigkeit des Geschädigten, solange er keinen gesetzlichen Vertreter hat, nicht einzurechnen.
 (2) Rückersatzansprüche nach § 3 Abs. 2 verjähren in sechs Monaten nach Ablauf des Tages, an dem die Schadloshaltung durch Bescheid oder rechtskräftig durch Urteil zugesprochen worden ist; § 1497 ABGB gilt sinngemäß.
 (3) Der Rückersatzanspruch nach § 4 verjährt in drei Jahren nach Ablauf des Tages, an dem der Bundesminister für Inneres von der Versicherungsleistung Kenntnis erlangt hat, jedenfalls aber in 10 Jahren nach Zuerkennung der Ersatzleistung, sofern nicht vorher Rückersatz gefordert worden ist.
 
@@ -62,7 +62,7 @@ language_status: "official"
 (3) Wird in einem Bundesgesetz die Anwendung des Polizeibefugnis-Entschädigungsgesetzes angeordnet und fällt die Aufgabe in den Wirkungsbereich eines anderen Bundesministers, so tritt in Verfahren nach diesem Bundesgesetz an die Stelle des Bundesministers für Inneres der jeweils zuständige Bundesminister.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40154741","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40154746","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 8. (1) Der Bundesminister für Inneres hat über den Antrag einen Bescheid zu erlassen. Hiebei hat er, ohne an eine vom Antragsteller allenfalls vorgenommene nähere Bestimmung des Anspruches gebunden zu sein, über das Bestehen einer Ersatzpflicht und - nach Erfordernis - über
 - 1. die im Verhältnis zu einem allenfalls bestehenden Verschulden des Antragstellers gerechtfertigte Ersatzquote sowie
@@ -73,12 +73,12 @@ abzusprechen.
 (4) Die Anfechtung von Bescheiden gemäß Abs. 1 und 3 bei Verwaltungs- oder Verfassungsgerichtshof ist unzulässig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12012600","since":"1989-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40154742","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 9. (1) Ersatzansprüche nach § 2 können, soweit darauf nicht nach Erlassung eines Bescheides gemäß § 8 verzichtet wurde, durch Klage gegen den Bund geltend gemacht werden
 - 1. nach Erlassung eines Bescheides gemäß § 8 oder
 - 2. nach Ablauf dreier Monate nach Einlangen eines Antrages gemäß § 7 beim Bundesminister für Inneres.
-(2) Mit der Anrufung des Gerichtes tritt im Falle des Abs. 1 Z 1 der Bescheid außer Kraft, eine darin zuerkannte Schadloshaltung gilt jedoch als vom Bund anerkannt.
+(2) Mit der Anrufung des ordentlichen Gerichtes tritt im Falle des Abs. 1 Z 1 der Bescheid außer Kraft, eine darin zuerkannte Schadloshaltung gilt jedoch als vom Bund anerkannt.
 (3) Für das gerichtliche Verfahren sind die §§ 9, 10, 12 Abs. 1, 13 und 14 des Amtshaftungsgesetzes anzuwenden. Mit Zurückziehung der Klage tritt im Falle des Abs. 1 Z 1 der Bescheid wieder in Kraft.
 
 ## § 10
@@ -87,7 +87,7 @@ abzusprechen.
 § 10. Wurde wegen desselben Schadens auch nach dem Amtshaftungsgesetz ein Ersatzanspruch gegen den Bund geltend gemacht, so steht dies einer Entscheidung gemäß § 8 nicht entgegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40154743","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40154747","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 11. (1) Der Rückersatz (§ 4) ist vom Bundesminister für Inneres mit Bescheid zu fordern.
 (2) Hat der Bundesminister für Inneres im Rahmen des Parteiengehörs (§ 45 Abs. 3 AVG) den Entschädigten auch darüber in Kenntnis gesetzt, welchen Rückersatz er zu fordern beabsichtige, so bedarf ein dementsprechend abgefaßter Bescheid keiner Begründung, wenn der Antragsteller binnen einer ihm einzuräumenden Frist von mindestens zwei Wochen der in Aussicht genommenen Entscheidung ausdrücklich zugestimmt hat.
@@ -95,10 +95,10 @@ abzusprechen.
 (4) Die Anfechtung von Bescheiden gemäß Abs. 1 und 2 bei Verwaltungs- oder Verfassungsgerichtshof ist unzulässig.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12012603","since":"1989-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40154744","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 12. (1) Wer durch Bescheid gemäß § 11 zu Rückersatz verpflichtet wurde, hat - soweit darauf nicht nach Erlassung eines Bescheides verzichtet wurde - das Recht, den Bund binnen vier Wochen auf teilweise oder gänzliche Unzulässigkeit der Rückforderung zu klagen. Dadurch tritt der Bescheid im Umfang des Klagebegehrens außer Kraft.
-(2) Zur Entscheidung über die Klage ist das gemäß § 9 Abs. 3 berufene Gericht zuständig. Die Klage kann nicht zurückgenommen werden, doch kann die Rechtsstreitigkeit im Umfang des Klagebegehrens durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden.
+§ 12. (1) Wer durch Bescheid gemäß § 11 zu Rückersatz verpflichtet wurde, hat – soweit darauf nicht nach Erlassung eines Bescheides verzichtet wurde – das Recht, den Bund binnen vier Wochen auf teilweise oder gänzliche Unzulässigkeit der Rückforderung zu klagen. Dadurch tritt der Bescheid im Umfang des Klagebegehrens außer Kraft.
+(2) Zur Entscheidung über die Klage ist das gemäß § 9 Abs. 3 berufene ordentliche Gericht zuständig. Die Klage kann nicht zurückgenommen werden, doch kann die Rechtsstreitigkeit im Umfang des Klagebegehrens durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden.
 (3) Die Beweislast für das Vorliegen der Voraussetzungen für den Rückersatz trifft den Bundesminister für Inneres.
 (4) Wird die Klage abgewiesen, weil eine Rückersatzpflicht besteht, so ist dem Kläger unter einem der Rückersatz an den Bund aufzuerlegen. Hiebei ist eine angemessene Leistungsfrist zu bestimmen; die Zahlung in Raten kann angeordnet werden.
 (5) Die Anfechtung des Ausspruches ausschließlich im Hinblick auf die Leistungsfrist oder die Ratenanordnung ist nicht zulässig.
