@@ -233,11 +233,11 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (2) Die Aufsicht über private Schülerheime erstreckt sich auf die im § 10 Abs. 2 vorgesehenen Maßnahmen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40138444","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40150807","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **§ 23. Behördenzuständigkeit.**
-(1) Zuständige Schulbehörde erster Instanz im Sinne dieses Bundesgesetzes ist der örtlich zuständige Landesschulrat, soweit im folgenden nicht anderes bestimmt ist.
-(2) Der Bundesminister für Unterricht, Kunst und Kultur ist in erster Instanz zuständig
+(1) Zuständige Schulbehörde im Sinne dieses Bundesgesetzes ist, soweit Abs. 2 nicht anderes bestimmt, der örtlich zuständige Landesschulrat. Sachlich in Betracht kommende Oberbehörde ist der Bundesminister für Unterricht, Kunst und Kultur.
+(2) Der Bundesminister für Unterricht, Kunst und Kultur ist zuständig
 - a) für die Angelegenheiten der in private Pädagogische Hochschulen eingegliederten Praxisschulen,
 - b) für die Verleihung und den Entzug des Öffentlichkeitsrechtes,
 - c) für die Subventionierung von Privatschulen gemäß § 21 mit Ausnahme der nach Abs. 5 zu beurteilenden Zuständigkeiten für die einzelne Zuweisung von Lehrern.
