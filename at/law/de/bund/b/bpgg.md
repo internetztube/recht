@@ -27,7 +27,7 @@ language_status: "official"
 § 2. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40130105","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40144591","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **2. ABSCHNITT**
 **Anspruchsberechtigte Personen**
@@ -67,7 +67,8 @@ language_status: "official"
   - c) § 2 OFG umgewandelt wurde;
 - 7. Bezieher eines Sonderruhegeldes nach Art. X des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981;
 - 8. Bezieher einer Hilfeleistung nach § 2 Z 1 des Verbrechensopfergesetzes (VOG), BGBl. Nr. 288/1972, oder von gleichartigen Ausgleichen nach § 14a VOG;
-- 9. Bezieher eines Ruhe- oder Versorgungsgenusses, Versorgungsgeldes, Unterhaltsbeitrages (auf Pensionsleistungen), Übergangsbeitrages, Ruhebezuges, einer Zuwendung, Rente, Versehrtenrente oder vergleichbaren Leistung nach landesgesetzlichen Bestimmungen in den jeweils geltenden Fassungen.
+- 9. Bezieher eines Ruhe- oder Versorgungsgenusses, Versorgungsgeldes, Unterhaltsbeitrages (auf Pensionsleistungen), Übergangsbeitrages, Ruhebezuges, einer Zuwendung, Rente, Versehrtenrente oder vergleichbaren Leistung nach landesgesetzlichen Bestimmungen in den jeweils geltenden Fassungen;
+- 10. Bezieher eines Rehabilitationsgeldes gemäß § 143a ASVG oder § 84 B-KUVG.
 (2) Als Bezieher nach Abs. 1 gelten auch Personen, denen ein Anspruch auf eine Grundleistung rechtskräftig zuerkannt wurde, die Grundleistung jedoch zur Gänze ruht, noch nicht angefallen ist oder auf Grund von Anrechnungsbestimmungen zur Gänze nicht ausgezahlt wird.
 (3) Der Bundesminister für Arbeit, Gesundheit und Soziales ist ermächtigt, mit Zustimmung des Bundesministers für Finanzen nach Anhörung der für das Bundesgebiet jeweils in Betracht kommenden gesetzlichen beruflichen Vertretung mit Verordnung folgende Personen in den anspruchsberechtigten Personenkreis nach Abs. 1 einzubeziehen, wenn sie keinen Anspruch auf eine Pension oder eine gleichartige Leistung nach bundes- oder landesgesetzlichen Vorschriften haben:
 - 1. Bezieher von wiederkehrenden Versorgungsleistungen gemäß § 64 Abs. 1 Z 1, 2, 4 und 5 des Ärztegesetzes 1984 (ÄrzteG), BGBl. Nr. 373;
@@ -78,13 +79,13 @@ language_status: "official"
 (6) In der gemäß Abs. 3 oder 4 erlassenen Verordnung ist der Entscheidungsträger (§ 22) zu bezeichnen, dem die Durchführung des Bundespflegegeldgesetzes hinsichtlich der einbezogenen Personengruppen obliegt.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40130110","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 3a","id":"NOR40144592","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 § 3a. (1) Anspruch auf Pflegegeld nach Maßgabe der Bestimmungen dieses Bundesgesetzes besteht auch ohne Grundleistung gemäß § 3 Abs. 1 und 2 für österreichische Staatsbürger, die ihren gewöhnlichen Aufenthalt im Inland haben.
 (2) Den österreichischen Staatsbürgern sind gleichgestellt:
 - 1. Fremde, die nicht unter eine der folgenden Ziffern fallen, insoweit sich eine Gleichstellung aus Staatsverträgen oder Unionsrecht ergibt, oder
 - 2. Fremde, denen gemäß § 3 des Asylgesetzes 2005, BGBl. I Nr. 100/2005, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 38/2011, Asyl gewährt wurde, oder
-- 3. Personen, die über ein unionsrechtliches Aufenthaltsrecht gemäß §§ 65 und 65a des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100/2005 in der Fassung BGBl. I Nr. 38/2011, oder gemäß §§ 51 bis 54a und 57 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005 in der Fassung BGBl. I Nr. 38/2011, verfügen, oder
+- 3. Personen, die über ein unionsrechtliches Aufenthaltsrecht gemäß §§ 15a und 15b des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100/2005, oder gemäß §§ 51 bis 54a und 57 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, verfügen, oder
 - 4. Personen, die über einen Aufenthaltstitel
   - a) „Blaue Karte EU“ gemäß § 42 NAG,
   - b) „Daueraufenthalt-EG“ gemäß § 45 NAG,
@@ -95,7 +96,7 @@ language_status: "official"
 - 1. Personen, die gemäß § 3 Abs. 3 und 4 in den anspruchsberechtigten Personenkreis nach § 3 Abs. 1 einbezogen werden können, aber noch nicht einbezogen worden sind,
 - 2. nicht erwerbstätige EWR-Bürger, Schweizer Staatsangehörige und deren Angehörige jeweils in den ersten drei Monaten ihres Aufenthaltes,
 - 3. Personen während ihres visumsfreien oder visumspflichtigen Aufenthaltes im Inland,
-- 4. Personen, die nur ein vorübergehendes Aufenthaltsrecht gemäß § 13 Asylgesetz 2005 haben.
+- 4. Personen, die nur ein vorübergehendes Aufenthaltsrecht gemäß § 13 Abs. 1 des Asylgesetzes 2005, BGBl. I Nr. 100/2005, haben.
 
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR40130111","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
@@ -172,7 +173,7 @@ für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stun
 | in Stufe 7 | 1 655,80 Euro. |
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40130106","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40154073","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Zusammentreffen gleichartiger Ansprüche**
 § 6. (1) Bei Zusammentreffen mehrerer Ansprüche auf Pflegegeld nach diesem Bundesgesetz wird das Pflegegeld nur einmal geleistet.
@@ -295,7 +296,7 @@ stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflege
 (5) Zur Entscheidung von Streitigkeiten betreffend Schadenersatz sind die ordentlichen Gerichte berufen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40130113","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 17","id":"NOR40154074","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Auszahlung**
 § 17. (1) Bezüglich der Auszahlung des Pflegegeldes gelten, soweit dieses Bundesgesetz nichts anderes bestimmt, die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
@@ -347,7 +348,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (5) Bei Ersatz von Geld- durch Sachleistungen ist das Pflegegeld zur Bedeckung der Sachleistungen zu verwenden und an den Erbringer der Sachleistungen insoweit auszuzahlen, als dieser Leistungen bereitstellt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40033661","since":"2002-08-14","amended_by":"BGBl. I Nr. 138/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40149429","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **Einkommensteuer- und Gebührenfreiheit**
 § 21. (1) Das Pflegegeld unterliegt nicht der Einkommensteuer.
@@ -389,7 +390,7 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 (5) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40130114","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 22","id":"NOR40154075","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **4. ABSCHNITT**
 **Entscheidungsträger**
@@ -407,7 +408,7 @@ Für Personen nach
 (3) Der Bundesminister für Arbeit und Soziales ist ermächtigt, durch Verordnung die Durchführung des Bundespflegegeldgesetzes einem Entscheidungsträger zu entziehen und einem anderen Entscheidungsträger zu übertragen, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40130115","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 23","id":"NOR40154076","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **5. ABSCHNITT**
 **Kostenersatz**
@@ -422,7 +423,7 @@ Für Personen nach
 (5) Der Bund hat der Pensionsversicherungsanstalt als Entscheidungsträger gemäß § 22 Abs. 1 Z 5 und der Versicherungsanstalt öffentlich Bediensteter als Entscheidungsträger gemäß § 22 Abs. 1 Z 3 für Bezieher einer Leistung nach § 3 Abs. 1 Z 4 lit. b, c und e sowie § 3 Abs. 1 Z 9 die in der Erfolgsrechnung nachgewiesenen Aufwendungen für das Pflegegeld sowie die in Abs. 1 erster Satz angeführten weiteren Aufwendungen analog Abs. 1 zu ersetzen. Der Bund hat diesen Entscheidungsträgern den gebührenden Kostenersatz monatlich im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen. Dies gilt für die Versicherungsanstalt öffentlich Bediensteter insoweit nicht, als die Leistungen unter entsprechender Anwendung der §§ 4 und 5 Abs. 2 Bundespensionsamtübertragungs-Gesetz, BGBl. I Nr. 89/2006, aus Mitteln des Bundes erbracht werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12114986","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 24","id":"NOR40149430","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
 
 **6. ABSCHNITT**
 **Verfahren**
@@ -439,13 +440,14 @@ Für Personen nach
 (4) Anträge auf Zuerkennung oder Erhöhung des Pflegegeldes sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit Rechtskraft der letzten Entscheidung noch kein Jahr verstrichen ist und keine wesentliche Änderung der Anspruchsvoraussetzungen glaubhaft bescheinigt ist.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40088339","since":"2007-07-01","amended_by":"BGBl. I Nr. 34/2007"} -->
+<!-- {"label":"§ 25a","id":"NOR40144597","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Begutachtung**
 § 25a. (1) Auf Wunsch des Pflegebedürftigen, seines gesetzlichen Vertreters oder Sachwalters ist bei der Untersuchung die Anwesenheit und Anhörung einer Person seines Vertrauens zu ermöglichen. Hieraus entstehende Kosten werden nicht ersetzt.
 (2) Bei der Begutachtung von pflegebedürftigen Personen in stationären Einrichtungen sind zur Beurteilung der konkreten Pflegesituation auch Informationen des Pflegepersonals einzuholen und die Pflegedokumentation zu berücksichtigen.
 (3) Bei pflegebedürftigen Personen, die durch ambulante Dienste betreut werden, sind bei der Begutachtung zur Verfügung gestellte Pflegedokumentationen zu berücksichtigen.
 (4) Bei pflegebedürftigen Personen, die im Rahmen eines Betreuungsverhältnisses im Sinne des HBeG oder gemäß § 159 GewO 1994 betreut werden, sind bei der Begutachtung Informationen der Betreuungskräfte zur Beurteilung der konkreten Pflegesituation einzuholen und zur Verfügung gestellte Betreuungsdokumentationen und Haushaltsbücher zu berücksichtigen. Die Betreuungskräfte sind dabei zur Auskunft verpflichtet; hieraus entstehende Kosten werden nicht ersetzt.
+(5) Für die Ausbildung von Personen, die zur Erstellung von Gutachten in Angelegenheiten des Pflegegeldes herangezogen werden dürfen, haben die Pensionsversicherungsträger nach dem ASVG – gemeinsam mit den Trägern der Pensionsversicherung nach dem GSVG und dem BSVG, der Versicherungsanstalt öffentlich Bediensteter und dem Bundesamt für Soziales und Behindertenwesen – im Rahmen eines gemeinnützigen Vereines eine Akademie für ärztliche und pflegerische Begutachtung aufzubauen und zu betreiben.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12107021","since":"1993-07-01"} -->
@@ -492,7 +494,7 @@ Für Personen nach
 § 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu ermitteln und zu verarbeiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40131467","since":"2012-07-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 33","id":"NOR40154077","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Mitwirkung**
 § 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen Daten im Sinne des Datenschutzgesetzes betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 3), Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
@@ -552,7 +554,7 @@ Solche Projekte sind insbesondere:
 (3) Vor der Gewährung eines Zuschusses hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überprüfung der widmungsgemäßen Verwendung des Zuschusses Organen des Bundes die erforderlichen Auskünfte zu erteilen sowie Einsicht in die Bücher und Belege und Besichtigungen an Ort und Stelle zu gestatten. Ferner hat sich der Förderungswerber zu verpflichten, bei widmungswidriger Verwendung von Zuschüssen oder Nichteinhaltung der erwähnten Verpflichtungen die Zuschüsse an den Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit einem Zinsfuß zu verzinsen ist, der 3 vH über dem Basiszinssatz (Art. I § 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) liegt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40130119","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 34","id":"NOR40154078","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **7. ABSCHNITT**
 **Übertragener Wirkungsbereich**
