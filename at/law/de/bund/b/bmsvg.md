@@ -66,7 +66,7 @@ die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 § 5. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40149239","since":"2013-07-01","amended_by":"BGBl. I Nr. 67/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40153998","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **2. Abschnitt**
 **Beitragsrecht**
@@ -80,7 +80,7 @@ die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 (5) Welche Leistungen als Entgelt im Sinne der Abs. 1 bis 4 anzusehen sind, bestimmt sich nach § 49 ASVG unter Außerachtlassung der Geringfügigkeitsgrenze nach § 5 Abs. 2 ASVG und der Höchstbeitragsgrundlage nach § 108 Abs. 3 ASVG.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40111600","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40153999","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **Beitragsleistung in besonderen Fällen**
 § 7. (1) Der Arbeitnehmer hat für die Dauer des jeweiligen Präsenz- oder Ausbildungsdienstes nach den §§ 19, 37 bis 39 des Wehrgesetzes 2001 – WG 2001, BGBl. I Nr. 146, bei weiterhin aufrechtem Arbeitsverhältnis Anspruch auf eine Beitragsleistung durch den Arbeitgeber in Höhe von 1,53 vH der fiktiven Bemessungsgrundlage in Höhe des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 des Kinderbetreuungsgeldgesetzes (KBGG), BGBl. I
@@ -228,7 +228,7 @@ verlangen.
 (3) BV-Kassen dürfen keine Beteiligungen an anderen Unternehmen halten, sofern diese Unternehmen nicht operative oder sonstige mit dem Betrieblichen Vorsorgekassengeschäft verbundene Aufgaben wahrnehmen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40144756","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40155843","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Eigenmittel**
 § 20. (1) Eine BV-Kasse muss jederzeit über anrechenbare Eigenmittel gemäß § 23 BWG in Höhe von 0,25 vH der Gesamtsumme der Abfertigungsanwartschaften verfügen.
@@ -364,7 +364,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 (3) Legt die BV-Kasse Bedingungen für eine genauere Zuweisung der Erträgnisse fest (§ 33 Abs. 2), so sind diese Bedingungen in die Veranlagungsbestimmungen aufzunehmen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40153738","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 30","id":"NOR40155844","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Veranlagungsvorschriften**
 § 30. (1) Die BV-Kasse hat die Betrieblichen Vorsorgekassengeschäfte im Interesse der Anwartschaftsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
@@ -408,7 +408,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 (6) Die Höchstsätze des Abs. 3 Z 1 dürfen während des ersten Jahres ab Bildung einer Veranlagungsgemeinschaft und nach Beginn der Abwicklung des der Veranlagungsgemeinschaft zugeordneten Vermögens vorübergehend überschritten werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40153739","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40155845","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Bewertungsregeln**
 § 31. (1) Die der Veranlagungsgemeinschaft zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -495,15 +495,15 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 (5) Vor Erlassung von Verordnungen gemäß Abs. 3 ist die Oesterreichische Nationalbank anzuhören.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40094121","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 40","id":"NOR40153740","since":"2014-01-01","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Jahresabschluss und Rechenschaftsbericht**
 § 40. (1) Das Geschäftsjahr der BV-Kasse und der Veranlagungsgemeinschaften ist das Kalenderjahr.
 (2) Neben der Bilanz und der Gewinn- und Verlustrechnung der BV-Kasse, in der die Vermögensgegenstände, Schulden, Erträge und Aufwendungen der Veranlagungsgemeinschaft in zusammengefasster Form enthalten sind, ist für jede Veranlagungsgemeinschaft ein Rechenschaftsbericht aufzustellen. Der Rechenschaftsbericht ist vom Bankprüfer der BV-Kasse zu prüfen.
 (3) Die Bilanz sowie die Gewinn- und Verlustrechnung der BV-Kasse sind entsprechend der Gliederung der in der Anlage 1 enthaltenen Formblätter aufzustellen. Der Rechenschaftsbericht jeder Veranlagungsgemeinschaft ist entsprechend der Gliederung der in der Anlage 2 enthaltenen Formblätter aufzustellen. Die FMA kann durch Verordnung die Formblätter ändern, sofern geänderte Rechnungslegungsvorschriften dies erfordern.
 (4) Der Bankprüfer hat diejenigen Teile des Prüfungsberichtes über den Jahresabschluss, die sich auf die Posten Aktiva, Pos. D. und Passiva, Pos. F. der Anlage 1, Formblatt A, sowie auf Pos. A. der Anlage 1, Formblatt B, beziehen, gesondert bei den jeweiligen Veranlagungsgemeinschaften zu erläutern. Eine gesonderte Erläuterung der die Veranlagungsgemeinschaften betreffenden Posten hat im Prüfungsbericht über die Bilanz und die Gewinn- und Verlustrechnung zu unterbleiben.
-(5) Sind nach dem abschließenden Ergebnis der Prüfung des Rechenschaftsberichtes der Veranlagungsgemeinschaft keine Einwendungen zu erheben, so hat der Bankprüfer dies durch folgenden Vermerk zu bestätigen: “Die Buchführung und der Abschluss entsprechen nach meiner/unserer pflichtgemäßen Prüfung den gesetzlichen Vorschriften. Der Rechenschaftsbericht vermittelt unter Beachtung der Grundsätze ordnungsgemäßer Buchführung ein möglichst getreues Bild der Lage der Veranlagungsgemeinschaft.”
-(6) Die geprüften Rechenschaftsberichte der Veranlagungsgemeinschaften und der Prüfungsbericht über die Rechenschaftsberichte der Veranlagungsgemeinschaften sind längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres der FMA und der Oesterreichischen Nationalbank vorzulegen.
+(5) Sind nach dem abschließenden Ergebnis der Prüfung des Rechenschaftsberichtes der Veranlagungsgemeinschaft keine Einwendungen zu erheben, so hat der Bankprüfer dies durch folgenden Vermerk zu bestätigen: „Die Buchführung und der Abschluss entsprechen nach meiner/unserer pflichtgemäßen Prüfung den gesetzlichen Vorschriften. Der Rechenschaftsbericht vermittelt unter Beachtung der Grundsätze ordnungsgemäßer Buchführung ein möglichst getreues Bild der Lage der Veranlagungsgemeinschaft.“
+(6) Die geprüften Rechenschaftsberichte der Veranlagungsgemeinschaften und der Prüfungsbericht über die Rechenschaftsberichte der Veranlagungsgemeinschaften sind längstens innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres der FMA vorzulegen.
 (7) Die Rechenschaftsberichte der Veranlagungsgemeinschaften sind den Mitgliedern des Aufsichtsrates der BV-Kasse sowie für die jeweilige Veranlagungsgemeinschaft auf Verlangen den beitragsleistenden Arbeitgebern und den zuständigen Betriebsräten unverzüglich zu übermitteln. Darüber hinaus bestehen keine Verpflichtungen zur Offenlegung oder Veröffentlichung des Rechenschaftsberichtes.
 
 ## § 41
@@ -553,6 +553,16 @@ Begehung mit einer Geldstrafe bis zu 60 000 Euro, bei fahrlässiger
 Begehung mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (2) Dem Zuwiderhandelnden ist aufzutragen, seine gesetzwidrige Handlung unverzüglich einzustellen.
 (3) Bei Verwaltungsübertretungen nach dieser Bestimmung gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
+
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR40153744","since":"2014-01-01","amended_by":"BGBl. I Nr. 135/2013"} -->
+
+**Kosten**
+§ 45a. (1) Die Kosten der FMA aus dem Rechnungskreis Wertpapieraufsicht (§ 19 Abs. 1 Z 3 und Abs. 4 FMABG) sind von BV-Kassen gemäß § 18 zu tragen. Die FMA hat zu diesem Zweck einen zusätzlichen gemeinsamen Subrechnungskreis für BV-Kassen, Verwaltungsgesellschaften (InvFG 2011), Kapitalanlagegesellschaften für Immobilien (ImmoInvFG) und AIFM (AIFMG) zu bilden.
+(2) Die auf Kostenpflichtige gemäß Abs. 1 entfallenden Beträge sind von der FMA mit Bescheid vorzuschreiben; die Festsetzung von Pauschalbeträgen ist zulässig. Die FMA hat nähere Regelungen über diese Kostenaufteilung und ihre Vorschreibung mit Verordnung festzusetzen. Hierbei sind insbesondere zu regeln:
+- 1. Die Bemessungsgrundlagen der einzelnen Arten von Kostenvorschreibungen;
+- 2. die Termine für die Kostenbescheide und die Fristen für die Zahlungen der Kostenpflichtigen.
+Die BV-Kassen haben der FMA alle erforderlichen Auskünfte über die Grundlagen der Kostenbemessung zu erteilen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40094128","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
@@ -621,7 +631,7 @@ jene Person im Sinne des § 49 Abs. 2, die Beiträge nach § 52 an die BV-Kasse 
 die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; diese setzen sich aus den in diese BV-Kasse eingezahlten Beiträgen abzüglich der einbehaltenen Verwaltungskosten, der allenfalls aus einer anderen BV-Kasse in diese BV-Kasse übertragenen Anwartschaft und den zugewiesenen Veranlagungsergebnissen zusammen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40094133","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 52","id":"NOR40154000","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **2. Abschnitt**
 **Beitragsrecht**
@@ -655,7 +665,7 @@ die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 § 54. Der Anwartschaftsberechtigte ist verpflichtet, der BV-Kasse über alle für das Vertragsverhältnis und für die Verwaltung der Anwartschaft maßgebenden Umstände unverzüglich wahrheitsgemäß Auskunft zu erteilen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40122529","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
+<!-- {"label":"§ 55","id":"NOR40154001","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
 **3. Abschnitt**
 **Leistungsrecht**
