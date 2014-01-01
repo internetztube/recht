@@ -335,7 +335,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 - 23. Die Zusatzvergütung für die Abgabe psychotroper Substanzen in Teilmengen nach Z 16 lit h für PatientInnen, die an einem Substitutionsprogramm teilnehmen, darf von Apotheken den in Überschrift zu Abschnitt III angeführten Beziehern nur dann in Rechnung gestellt werden, wenn auf dem Rezept ein Sichtvermerk angebracht ist, womit dokumentiert ist, dass eine Bewilligung gemäß Heilmittel-BuK-VO BGBl. II Nr. 473/2004 idgF für die Kostenübernahme der jeweiligen psychotropen Substanz und deren Auseinzeln eingeholt wurde.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40152924","since":"2013-07-01","amended_by":"BGBl. II Nr. 183/2013"} -->
+<!-- {"label":"Anl. 2","id":"NOR40158801","since":"2014-01-01","amended_by":"BGBl. II Nr. 426/2013"} -->
 
 | Anlage B |
 | Arzneimittel | Gramm | Cent |
@@ -350,36 +350,33 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Aciclovir | 0,1 | 63 |
 | Ackerwindenkraut *) | 10 | 47 |
 | Acriflaviniummonochlorid | 1 |
-| Adrenalinhydrogentartrat | 0,01 | 24 |
 | Adrenalinhydrogentartrat-Lösung 0,1 % | 1 | 44 |
-| Agar | 10 | 149 |
-| Agar (pulv.) | 10 | 171 |
+| Agar | 10 | 180 |
 | Ajmalin | 1 |
 | Alaun / Gebrannter *) | 10 | 71 |
 | Allantoin | 1 | 150 |
 | Allylsenföl | 1 | 83 |
 | Aloe / Kap-Aloe (pulv.) | 10 | 79 |
 | Aloetinktur *) | 10 | 50 |
-| Aloetinktur / Zusammengesetzte *) | 10 | 92 |
 | Aloetrockenextrakt / Eingestellter | 1 |
 | Aluminiumacetattartrat *) | 10 |
 | Aluminiumacetat-tartrat-Lösung | 100 | 344 |
 | Aluminiumchlorid Hexahydrat | 10 | 63 |
-| Aluminiumkaliumsulfat (krist.) | 10 | 14 |
+| Aluminiumkaliumsulfat (krist.) | 10 | 16 |
 | Aluminiumkaliumsulfat (pulv.) | 10 | 29 |
 | Aluminiumoxid / Wasserhaltiges | 10 | 117 |
-| Aluminiumsulfat | 10 | 87 |
+| Aluminiumsulfat | 10 | 154 |
 | Ambroxolhydrochlorid | 1 |
 | Ameisensäure 26 % | 10 | 39 |
 | Ameisensäure 98 % | 10 | 138 |
-| Ameisenspiritus | 10 | 22 |
+| Ameisenspiritus | 10 | 12 |
 | Aminobenzoesäure / (4-Amino...) | 10 |
 | Ammoniak-Lösung / Konzentrierte | 10 | 13 |
-| Ammoniak-Lösung 11 % | 100 | 104 |
+| Ammoniak-Lösung 11 % | 100 | 80 |
 | Ammoniumacetat krist.gereinigt *) | 10 | 89 |
 | Ammoniumbituminosulfonat | 1 |
 | Ammoniumbromid | 10 | 372 |
-| Ammoniumcarbonat | 10 | 11 |
+| Ammoniumcarbonat | 10 | 14 |
 | Ammoniumchlorid | 10 | 29 |
 | Ammoniumnitrat *) | 10 |
 | Ammoniumphosphat *) | 10 |
@@ -400,14 +397,13 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Appetitanregender Tee 1 | 10 | 39 |
 | Appetitanregender Tee 2 | 10 | 47 |
 | Appetitanregender Tee 3 | 10 | 40 |
-| Arnikablüten | 10 | 242 |
+| Arnikablüten | 10 | 206 |
 | Arnikatinktur | 10 | 57 |
 | Arnikawurzel | 10 | 753 |
 | Aromatische Salbe | 10 | 100 |
 | Aromatische Tinktur | 10 | 45 |
 | Asant *) | 10 | 282 |
-| Asanttinktur *) | 10 | 98 |
-| Ascorbinsäure | 1 | 7 |
+| Ascorbinsäure | 1 | 8 |
 | Atropinsulfat | 0.1 | 229 |
 | Attichwurzel *) | 10 | 31 |
 | Augentrostkraut *) | 10 | 42 |
@@ -415,7 +411,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Baldrianfluidextrakt *) | 10 | 1083 |
 | Baldrianöl *) | 1 |
 | Baldriantinktur | 10 | 40 |
-| Baldriantinktur / Ätherische | 10 | 50 |
+| Baldriantinktur / Ätherische | 10 | 55 |
 | Baldrianwurzel | 10 | 34 |
 | Baldrianwurzel (pulv.) | 10 | 46 |
 | Baldrianwurzeltrockenextrakt *) | 1 | 198 |
@@ -427,8 +423,8 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Basunguent | 10 | 23 |
 | Beifußkraut *) | 10 | 26 |
 | Beifußwurzel *) | 10 | 91 |
-| Belladonnablätter | 10 | 60 |
-| Belladonnablättertrockenextrakt / Eingestellter | 1 | 247 |
+| Belladonnablätter | 10 | 94 |
+| Belladonnablättertrockenextrakt / Eingestellter | 1 | 276 |
 | Belladonnapulver / Eingestelltes | 10 |
 | Belladonnatinktur / Eingestellte | 10 | 417 |
 | Belladonnawurzel | 10 | 68 |
@@ -438,12 +434,12 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Benzalkoniumchlorid | 0,1 | 19 |
 | Benzin | 100 | 217 |
 | Benzocain | 1 | 52 |
-| Benzoe tonkinensis | 1 | 16 |
+| Benzoe tonkinensis | 1 | 18 |
 | Benzoesäure | 10 | 67 |
 | Benzoetinktur / Siam-Benzoe-Tinktur | 10 | 70 |
 | Benzylalkohol | 1 | 18 |
 | Benzylbenzoat | 10 | 165 |
-| Benzylnicotinat *) | 1 | 340 |
+| Benzylnicotinat *) | 1 | 423 |
 | Benzylpenicillin-Benzathin | 1 |
 | Benzylpenicillin-Kalium | 1 |
 | Benzylpenicillin-Natrium | 1 |
@@ -470,7 +466,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Biotin | 0,1 | 455 |
 | Birkenblätter | 10 | 25 |
 | Birkenteer *) | 10 | 126 |
-| Birkenteertinktur *) | 10 | 79 |
+| Birkenteertinktur *) | 10 | 92 |
 | Bisacodyl | 0,1 |
 | Bismutcarbonat | 1 |
 | Bismutnitrat / Schweres, basisches | 1 |
@@ -481,7 +477,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Bitterorangenblätter *) | 10 | 61 |
 | Bitterorangenblüten | 10 | 198 |
 | Bitterorangenblütenöl / Neroliöl | 0,1 |
-| Bitterorangenblütenwasser *) | 10 | 20 |
+| Bitterorangenblütenwasser *) | 10 | 10 |
 | Bitterorangenfluidextrakt | 10 | 92 |
 | Bitterorangenschale | 10 | 30 |
 | Bitterorangenschalenöl *) | 1 | 18 |
@@ -490,12 +486,11 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Bitterorangenwein | 100 |
 | Bittersüßstengel *) | 10 | 54 |
 | Bittertee | 10 | 41 |
-| Blähungtreibende Tinktur *) | 10 | 115 |
 | Blasentee 1 | 10 | 31 |
 | Blasentee 2 | 10 | 36 |
 | Blutegel *) | 1 |
 | Bockshornsamen | 10 | 23 |
-| Bockshornsamen (pulv.) | 10 | 24 |
+| Bockshornsamen (pulv.) | 10 | 27 |
 | Bohnenkraut *) | 10 | 46 |
 | Bohnenschalen *) | 10 | 25 |
 | Boldoblätter | 10 | 29 |
@@ -509,12 +504,12 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Brillantgrün *) | 1 |
 | Brombeerblätter *) | 10 | 22 |
 | Bromhexinhydrochlorid | 0,1 |
-| Bruchkraut | 10 | 28 |
+| Bruchkraut | 10 | 33 |
 | Brunnenkressenkraut *) | 10 | 48 |
 | Brusttee | 10 | 47 |
 | Buccoblätter *) | 10 | 217 |
 | Buchenholzteer | 10 | 23 |
-| Calciumacetat | 10 | 282 |
+| Calciumacetat | 10 | 313 |
 | Calciumacetylsalicylat *) | 1 |
 | Calciumascorbat | 10 | 237 |
 | Calciumborogluconat | 10 |
@@ -536,26 +531,26 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Calciumsulfat-Hemihydrat | 100 | 70 |
 | Campher (D-Campher) | 10 | 345 |
 | Campher / Racemischer | 10 | 58 |
-| Campherliniment / Flüchtiges | 100 | 1234 |
+| Campherliniment / Flüchtiges | 100 | 619 |
 | Campher-Lösung / Ölige | 10 | 120 |
 | Campheröl *) | 10 | 91 |
 | Camphersalbe *) | 10 | 127 |
 | Campherspiritus | 10 | 46 |
 | Carbasalat Calcium | 10 |
 | Carbomer 940 | 10 | 191 |
-| Carmellose-Natrium | 10 | 153 |
+| Carmellose-Natrium | 10 | 192 |
 | Carnaubawachs | 10 | 153 |
-| Cascararinde | 10 | 68 |
+| Cascararinde | 10 | 92 |
 | Cassiaöl | 1 |
 | Catechu *) | 10 | 88 |
 | Cayennepfeffer | 10 | 39 |
 | Cayennepfeffer (pulv.) | 10 | 29 |
 | Cayennepfeffertinktur / Eingestellte | 10 | 132 |
-| Cedernholzöl *) | 10 | 277 |
+| Cedernholzöl *) | 10 | 318 |
 | Cefaloridin *) | 1 |
 | Celluloseacetatphthalat | 1 |
 | Cetrimid | 1 |
-| Cetylalkohol | 10 | 50 |
+| Cetylalkohol | 10 | 63 |
 | Cetylpalmitat | 10 | 53 |
 | Cetylpyridiniumchlorid | 0,1 |
 | Cetylstearylalkohol (Typ A) / Emulgierender | 10 | 54 |
@@ -586,7 +581,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Chloroquinphosphat | 1 |
 | Chlortetracyclinhydrochlorid | 1 |
 | Cholesterol | 1 | 156 |
-| Cholinchlorid | 1 | 38 |
+| Cholinchlorid | 1 | 42 |
 | Choriongonadotropin | 0,1 |
 | Chrysarobin *) | 1 |
 | Chymotrypsin | 0,1 |
@@ -600,7 +595,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Clobetasol 0,5 % Cordes (R) RK | 1 | 96 |
 | Clotrimazol | 0,1 | 18 |
 | Clotrimazol 10 % Cordes (R) RK | 1 | 47 |
-| Cocainhydrochlorid | 0.1 | 571 |
+| Cocainhydrochlorid | 0.1 | 635 |
 | Cochenille *) | 10 | 502 |
 | Codein | 0,1 |
 | Codeinhydrochlorid-Dihydrat | 0,1 | 50 |
@@ -608,11 +603,11 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Coffein | 1 | 12 |
 | Coffeincitrat | 1 | 12 |
 | Coffein-Monohydrat | 1 | 33 |
-| Coffein-Natriumbenzoat | 1 | 8 |
-| Coffein-Natriumsalicylat | 1 | 14 |
+| Coffein-Natriumbenzoat | 1 | 9 |
+| Coffein-Natriumsalicylat | 1 | 16 |
 | Colchicin | 0,01 |
 | Colecalciferol | 0,01 |
-| Collodium | 10 | 102 |
+| Collodium | 10 | 122 |
 | Collodium / Elastisches | 10 | 101 |
 | Cordes (R) Basis | 10 | 196 |
 | Cordes (R) RK | 10 | 92 |
@@ -659,7 +654,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Eibischtee | 10 | 42 |
 | Eibischwurzel | 10 | 54 |
 | Eibischwurzel (pulv.) | 10 | 72 |
-| Eichel / Geröstete (pulv.) *) | 10 | 38 |
+| Eichel / Geröstete (pulv.) *) | 10 | 43 |
 | Eichenrinde | 100 | 184 |
 | Eichenrinde (pulv.) | 100 | 509 |
 | Einfache Salbe | 10 | 187 |
@@ -668,14 +663,13 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Eisen(II)-gluconat | 1 |
 | Eisen(II)-sulfat / Getrocknetes | 10 |
 | Eisen(II)-sulfat-Heptahydrat | 10 | 48 |
-| Eisen(III)-chlorid-Hexahydrat | 10 | 63 |
-| Eisen(III)-chlorid-Lösung | 10 | 36 |
+| Eisen(III)-chlorid-Hexahydrat | 10 | 419 |
 | Eisenammoniumcitrat *) | 1 |
 | Eisenglycerophosphat *) | 1 | 13 |
 | Eisenkraut | 10 | 29 |
 | Eisenlactat *) | 10 |
 | Eisentinktur / Aromatische | 100 | 607 |
-| Eisenzucker | 10 | 53 |
+| Eisenzucker | 10 | 66 |
 | Emetindihydrochlorid-Pentahydrat | 0,01 |
 | Emulgierende Salbe | 10 | 40 |
 | Emulgierende Salbe / Wasserhaltige | 10 | 27 |
@@ -686,10 +680,11 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Enzianwurzel (pulv.) | 10 | 85 |
 | Ephedrin / Wasserfreies | 0,1 |
 | Ephedrin-Hemihydrat | 0,1 |
-| Ephedrinhydrochlorid | 0,1 | 8 |
+| Ephedrinhydrochlorid | 0,1 | 9 |
+| Epinephrinhydrogentartrat/ Adrenalinhydrogentartrat | 0,01 | 24 |
 | Erdbeerblätter *) | 10 | 32 |
 | Erdnussöl / Hydriertes | 10 | 49 |
-| Erdnussöl / Raffiniertes | 10 | 50 |
+| Erdnussöl / Raffiniertes | 10 | 56 |
 | Erdrauchkraut | 10 | 30 |
 | Ergocalciferol | 0,01 |
 | Ergometrinmaleat | 0,01 |
@@ -711,7 +706,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Etherweingeist | 10 | 23 |
 | Ethinylestradiol | 0,1 |
 | Ethisteron *) | 0,1 |
-| Ethylacetat | 10 | 26 |
+| Ethylacetat | 10 | 58 |
 | Ethylendiamin | 1 | 14 |
 | Ethylenglycolsalicylat *) | 1 |
 | Ethylmorphinhydrochlorid | 0,1 | 171 |
@@ -739,7 +734,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Fenchel / Bitterer (pulv.) | 10 | 36 |
 | Fenchelsirup *) | 10 | 21 |
 | Fenchelspiritus (3 ‰) *) | 10 | 13 |
-| Fenchelwasser | 10 | 24 |
+| Fenchelwasser | 10 | 11 |
 | Fichtenharz *) | 10 | 127 |
 | Flohsamen | 10 | 30 |
 | Flohsamen / Indische | 10 | 37 |
@@ -749,8 +744,8 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Folsäure | 0,1 | 84 |
 | Formaldehyd-Lösung 35 % | 10 | 9 |
 | Formaldehyd-Seifenlösung | 100 |
-| Franzbranntwein 60 % *) | 10 | 16 |
-| Franzbranntwein 60 % mit Menthol 1 % *) | 10 | 23 |
+| Franzbranntwein 60 % *) | 10 | 9 |
+| Franzbranntwein 60 % mit Menthol 1 % *) | 10 | 16 |
 | Frauenmantelkraut | 10 | 31 |
 | Fructose | 10 | 22 |
 | Fuchsin *) | 1 |
@@ -766,7 +761,6 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Gamanderkraut | 10 | 32 |
 | Gänseblümchen *) | 10 | 59 |
 | Gänsefingerkraut | 10 | 39 |
-| Gänsefingerkrauttinktur (1 : 5) *) | 10 | 35 |
 | Gel Cordes (R) | 10 | 204 |
 | Gelatine (pulv.) | 10 | 55 |
 | Gelbwurz / Javanische | 10 | 56 |
@@ -776,16 +770,15 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Gewürznelken | 10 | 68 |
 | Gewürznelken (pulv.) | 10 | 69 |
 | Gewürznelkentinktur *) | 10 | 46 |
-| Gewürzsumachtinktur *) | 10 | 43 |
 | Ginsengwurzel | 10 | 434 |
 | Glucose / Wasserfreie | 10 |
-| Glucose-Monohydrat | 100 | 111 |
+| Glucose-Monohydrat | 100 | 125 |
 | Glutaminsäure | 10 |
-| Glycerinzäpfchen 1 g | 1 | 20 |
-| Glycerinzäpfchen 2 g | 1 | 22 |
+| Glycerinzäpfchen 1 g | 1 | 23 |
+| Glycerinzäpfchen 2 g | 1 | 25 |
 | Glycerinzäpfchen 3 g | 1 | 26 |
 | Glycerol | 10 | 20 |
-| Glycerol 85 % | 10 | 17 |
+| Glycerol 85 % | 10 | 22 |
 | Glycerolmonooleat | 10 |
 | Glycerolmonostearat 40-55 | 10 | 123 |
 | Glyceroltrinitrat-Lösung | 1 |
@@ -796,7 +789,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Guajacol | 1 |
 | Guajacolcarbonat *) | 1 |
 | Guajakharz *) | 1 | 40 |
-| Guajakholz *) | 10 | 30 |
+| Guajakholz *) | 10 | 33 |
 | Guajazulen *) | 0,1 |
 | Guarana (pulv.) *) | 1 | 7 |
 | Gummi / Arabisches | 10 | 105 |
@@ -851,7 +844,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Hydrocortison | 0,1 |
 | Hydrocortisonacetat | 0,1 | 65 |
 | Hydroxychinolin-Kaliumsulfat | 1 |
-| Hydroxyethylcellulose | 10 | 364 |
+| Hydroxyethylcellulose | 10 | 410 |
 | Hydroxylaminhydrochlorid *) | 1 |
 | Ibuprofen | 1 |
 | Ichthyol (R) | 1 | 11 |
@@ -868,15 +861,15 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Iodoform | 1 | 175 |
 | Ipecacuanhafluidextrakt / Eingestellter | 1 |
 | Ipecacuanhapulver / eingestelltes | 1 |
-| Ipecacuanhasirup *) | 10 | 66 |
+| Ipecacuanhasirup *) | 10 | 76 |
 | Ipecacuanhatinktur / Eingestellte | 10 | 581 |
 | Ipecacuanhawurzel | 1 | 59 |
-| Irländisches Moos | 10 | 68 |
+| Irländisches Moos | 10 | 75 |
 | Isländische Flechte / Isländisches Moos | 10 | 38 |
 | Isoniazid | 1 | 155 |
 | Isoprenalinsulfat | 0,01 |
 | Isopropylmyristat | 10 | 75 |
-| Johanniskraut | 10 | 19 |
+| Johanniskraut | 10 | 21 |
 | Johanniskrautöl *) | 10 | 125 |
 | Jojobawachs / Flüssiges *) | 10 | 198 |
 | Kajeputöl / Gereinigtes *) | 1 | 68 |
@@ -884,7 +877,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Kaliseife | 10 | 23 |
 | Kaliseifenspiritus | 100 | 1050 |
 | Kaliumacetat | 10 |
-| Kaliumbromid | 10 | 130 |
+| Kaliumbromid | 10 | 145 |
 | Kaliumcarbonat | 10 | 35 |
 | Kaliumchlorid | 10 | 15 |
 | Kaliumcitrat | 10 | 26 |
@@ -909,7 +902,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Kaliumsulfat | 10 | 133 |
 | Kaliumsulfid *) | 100 | 1036 |
 | Kalk / Gebrannter *) | 100 |
-| Kalkliniment | 100 | 1228 |
+| Kalkliniment | 100 | 679 |
 | Kalkwasser | 100 | 620 |
 | Kalmusöl *) | 1 | 423 |
 | Kalmustinktur | 10 | 37 |
@@ -921,7 +914,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Kamillenfluidextrakt | 10 | 525 |
 | Kamillenöl | 0.1 | 112 |
 | Kamillentinktur | 10 | 36 |
-| Kamillenwasser *) | 10 | 42 |
+| Kamillenwasser *) | 10 | 21 |
 | Kardamomenöl *) | 1 |
 | Kartoffelstärke | 10 | 23 |
 | Kaskarillrinde *) | 10 | 303 |
@@ -930,21 +923,21 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Katzenpfötchenblüten / Gelbe *) | 10 | 53 |
 | Kiefernnadelöl | 1 | 35 |
 | Kiefernsprossen *) | 10 | 42 |
-| Kieselerde / Gereinigte *) | 10 | 22 |
+| Kieselerde / Gereinigte *) | 10 | 25 |
 | Kirschenstiele *) | 10 | 39 |
 | Klatschmohnblüten | 10 | 100 |
 | Klettenwurzel *) | 10 | 49 |
 | Kohle / Medizinische | 10 | 182 |
 | Kohlegranulat | 10 | 206 |
 | Kolaextrakt / Eingestellter | 1 | 45 |
-| Kolafluidextrakt / Eingestellter | 10 | 1422 |
+| Kolafluidextrakt / Eingestellter | 10 | 683 |
 | Kolasamen | 10 | 29 |
 | Kolasamen (pulv.) | 10 | 35 |
 | Kolatinktur *) | 10 | 37 |
 | Kölnischwasser *) | 10 | 45 |
 | Kolombowurzel *) | 10 | 114 |
-| Kolophonium | 100 | 397 |
-| Kondurangorinde | 10 | 40 |
+| Kolophonium | 100 | 673 |
+| Kondurangorinde | 10 | 46 |
 | Kondurangorindenfluidextrakt | 10 | 910 |
 | Kondurangotinktur *) | 10 | 40 |
 | Kondurangowein | 100 | 1131 |
@@ -973,7 +966,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Lanolin | 10 | 68 |
 | Lärchenterpentin *) | 10 | 281 |
 | Latschenkieferöl | 1 | 47 |
-| Lauromacrogol 400 | 1 | 21 |
+| Lauromacrogol 400 | 1 | 31 |
 | Lavendelblüten | 10 | 75 |
 | Lavendelöl | 1 | 67 |
 | Lavendelspiritus *) | 10 | 13 |
@@ -992,13 +985,13 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Liebstöckelwurzel | 10 | 32 |
 | Lindan | 1 |
 | Lindenblüten | 10 | 45 |
-| Liniment / Flüchtiges | 100 | 1022 |
+| Liniment / Flüchtiges | 100 | 472 |
 | Liquibas (R) | 10 | 182 |
 | Lithiumcarbonat | 1 |
 | Lithiumcitrat | 1 |
 | Lithiumsalicylat *) | 1 |
 | Löffelkraut *) | 10 | 95 |
-| Lorbeerblätter *) | 10 | 48 |
+| Lorbeerblätter *) | 10 | 53 |
 | Lorbeeren (pulv.) *) | 10 | 51 |
 | Lorbeeren *) | 10 | 39 |
 | Lorbeeröl | 10 | 162 |
@@ -1007,13 +1000,13 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Löwenzahnextrakt *) | 1 | 57 |
 | Löwenzahnwurzel | 10 | 35 |
 | Lungenkraut *) | 10 | 35 |
-| Macrogol 1500 | 10 | 34 |
+| Macrogol 1500 | 10 | 45 |
 | Macrogol 400 | 10 | 79 |
 | Macrogol 4000 | 10 | 35 |
 | Macrogolstearat 400 | 10 | 147 |
-| Mädesüßkraut | 10 | 24 |
-| Magen-Darm-Tee bei Dyspepsie 1 | 10 | 33 |
-| Magen-Darm-Tee bei Dyspepsie 2 | 10 | 50 |
+| Mädesüßkraut | 10 | 27 |
+| Magentee bei Dyspepsie 1 | 10 | 33 |
+| Magentee bei Dyspepsie 2 | 10 | 50 |
 | Magentee bei Sodbrennen 1 | 10 | 31 |
 | Magentee bei Sodbrennen 2 | 10 | 40 |
 | Magentee bei Sodbrennen 3 | 10 | 48 |
@@ -1025,8 +1018,8 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Magnesiumoxid / Leichtes | 10 | 63 |
 | Magnesiumperoxyd | 10 | 141 |
 | Magnesiumstearat | 10 | 21 |
-| Magnesiumsulfat / Getrocknetes | 10 | 25 |
-| Magnesiumsulfat-Heptahydrat | 10 | 6 |
+| Magnesiumsulfat / Getrocknetes | 10 | 30 |
+| Magnesiumsulfat-Heptahydrat | 10 | 5 |
 | Magnesiumtrisilicat | 10 | 126 |
 | Maikurtee | 10 | 32 |
 | Maisstärke | 10 | 16 |
@@ -1042,16 +1035,16 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Mangansulfat-Monohydrat | 10 | 263 |
 | Manna | 10 | 111 |
 | Mannasirup *) | 10 | 23 |
-| Mannitol | 10 | 35 |
+| Mannitol | 10 | 41 |
 | Mariendistelfrüchte | 10 | 27 |
 | Mastix | 1 | 58 |
 | Mastixlösung / Zusammengesetzte | 10 | 755 |
-| Mateblätter *) | 10 | 26 |
+| Mateblätter *) | 10 | 29 |
 | Meisterwurz | 10 | 176 |
 | Melatonin *) | 0,01 | 65 |
 | Melissenblätter | 10 | 40 |
 | Menadion | 0,1 |
-| Menthol | 1 | 43 |
+| Menthol | 1 | 35 |
 | Menthol / Racemisches | 1 | 26 |
 | Mepacrinhydrochlorid | 0,1 |
 | Mephenytoin | 1 |
@@ -1069,7 +1062,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Methylcellulose | 10 | 273 |
 | Methylenblau *) | 1 | 142 |
 | Methylphenobarbital | 1 |
-| Methylrosaniliniumchlorid | 1 | 202 |
+| Methylrosaniliniumchlorid | 1 | 235 |
 | Methylsalicylat | 10 | 88 |
 | Methyltestosteron | 0,1 |
 | Metronidazol | 1 | 119 |
@@ -1082,16 +1075,16 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Morphinhydrochlorid | 0,1 | 61 |
 | Muskatblüte *) | 1 | 20 |
 | Muskatöl | 1 | 116 |
-| Muskatsamen *) | 1 | 9 |
+| Muskatsamen *) | 1 | 10 |
 | Mutterkorn / Entfettetes, eingestelltes *) | 1 |
 | Mutterkraut | 10 | 43 |
-| Myrrhe | 10 | 35 |
+| Myrrhe | 10 | 42 |
 | Myrrhentinktur | 10 | 81 |
 | Nadelholzteer | 10 |
 | Naphazolinhydrochlorid | 0,1 | 33 |
 | Naphazolinnitrat | 0,1 |
 | Natrium Hyaluronat 0,25% RK | 10 | 1730 |
-| Natrium Hyaluronat 0,50% RK | 10 | 1992 |
+| Natrium Hyaluronat 0,50% RK | 10 | 2.282 |
 | Natriumacetat-Trihydrat | 10 | 15 |
 | Natriumalginat | 10 |
 | Natriumbenzoat | 10 | 16 |
@@ -1103,7 +1096,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Natriumcitrat | 10 | 29 |
 | Natriumcromoglicat | 0,1 |
 | Natriumdihydrogenphosphat-Dihydrat | 10 | 33 |
-| Natriumdodecylsulfat | 1 | 9 |
+| Natriumdodecylsulfat | 1 | 11 |
 | Natriumedetat | 1 | 130 |
 | Natriumfluorid | 1 | 23 |
 | Natriumglycerophosphat / Wasserhaltiges | 1 | 25 |
@@ -1111,7 +1104,8 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Natriumglycocholat *) | 1 |
 | Natriumhydrogencarbonat | 100 | 39 |
 | Natriumhydrogensulfit / Getrocknetes | 10 | 7 |
-| Natriumhydroxid | 10 | 12 |
+| Natriumhydroxid | 10 | 14 |
+| Natriumhydroxydlösung 30 % | 10 | 8 |
 | Natriumhydroxidlösung / Konzentrierte | 10 | 9 |
 | Natriumhydroxidlösung / Verdünnte | 100 | 58 |
 | Natriumiodid | 1 | 80 |
@@ -1122,12 +1116,12 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Natriumnitrit | 10 | 178 |
 | Natriumsalicylat | 10 | 152 |
 | Natriumsilicat *) | 1 |
-| Natriumsulfat / Wasserfreies | 10 | 18 |
+| Natriumsulfat / Wasserfreies | 10 | 22 |
 | Natriumsulfat-Decahydrat | 10 | 19 |
 | Natriumsulfid *) | 10 | 35 |
 | Natriumsulfit-Heptahydrat | 10 |
 | Natriumtetraborat | 10 | 44 |
-| Natriumthiosulfat | 10 | 63 |
+| Natriumthiosulfat | 10 | 71 |
 | Natronseife | 10 |
 | Nelkenöl | 1 | 48 |
 | Neomycinsulfat | 1 |
@@ -1137,7 +1131,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Nicotinamid | 1 | 13 |
 | Nicotinsäure | 1 | 52 |
 | Nitrazepam | 0,1 |
-| Nitrofural | 0,1 | 10 |
+| Nitrofural | 0,1 | 11 |
 | Norepinephrintartrat | 0,01 |
 | Noscapin | 0,1 |
 | Noscapinhydrochlorid-Monohydrat | 0,1 |
@@ -1157,7 +1151,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Pankreas-Pulver | 1 | 52 |
 | Papaverinhydrochlorid | 0.1 | 19 |
 | Paprikaextrakt | 1 | 158 |
-| Paracetamol | 1 | 10 |
+| Paracetamol | 1 | 9 |
 | Paradichlorbenzol *) | 10 |
 | Paraffin / Dickflüssiges | 10 | 15 |
 | Paraformaldehyd *) | 10 | 101 |
@@ -1169,20 +1163,20 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Pepsin | 10 | 741 |
 | Pepsinwein *) | 100 | 386 |
 | Permethrin 25% RK Infectopharm (R) | 1 | 310 |
-| Perubalsam | 1 | 22 |
+| Perubalsam | 1 | 27 |
 | Petersilienfrüchte *) | 10 | 26 |
 | Petersilienöl *) | 1 |
 | Petersilienwurzel *) | 10 | 46 |
 | Pethidinhydrochlorid | 0,1 |
 | Petrolether *) | 10 | 109 |
-| Pfeffer / Schwarzer | 10 | 45 |
-| Pfeffer / Schwarzer (pulv.) | 10 | 45 |
+| Pfeffer / Schwarzer | 10 | 54 |
+| Pfeffer / Schwarzer (pulv.) | 10 | 52 |
 | Pfeffer / Weißer *) | 10 | 59 |
 | Pfefferminzblätter | 10 | 40 |
 | Pfefferminzöl | 1 | 45 |
 | Pfefferminzspiritus | 10 | 61 |
 | Pfefferminztinktur *) | 10 | 38 |
-| Pfefferminzwasser | 10 | 22 |
+| Pfefferminzwasser | 10 | 11 |
 | Pfingstrosenblüten *) | 10 | 73 |
 | Pflanzenlecithin | 1 | 5 |
 | Phenazon | 1 | 30 |
@@ -1198,15 +1192,15 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Phenoxyethanol | 1 |
 | Phenoxymethylpenicillin | 1 |
 | Phenoxymethylpenicillin Benzathin | 1 |
-| Phenylbutazon | 0,1 | 6 |
-| Phenylephrinhydrochlorid | 0,1 |
+| Phenylbutazon | 0,1 | 5 |
+| Phenylephrinhydrochlorid | 0,1 | 45 |
 | Phenylmercuriborat | 0,1 |
-| Phenylquecksilber (II)-acetat | 0,1 | 9 |
+| Phenylquecksilber (II)-acetat | 0,1 | 8 |
 | Phenylsalicylat | 1 | 26 |
 | Phenytoin | 1 |
 | Phenytoin-Natrium | 1 |
 | Pholcodin | 0,01 |
-| Phosphorsäure 10 % | 10 | 7 |
+| Phosphorsäure 10 % | 10 | 6 |
 | Phosphorsäure 85 % | 10 | 27 |
 | Physostigminsalicylat | 0,01 |
 | Physostigminsulfat | 0,01 |
@@ -1229,12 +1223,11 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Primelextrakt | 1 | 229 |
 | Primelfluidextrakt | 10 | 605 |
 | Primelsirup | 10 | 52 |
-| Primeltinktur | 10 | 421 |
 | Primelwurzel | 10 | 67 |
 | Procainhydrochlorid | 1 | 48 |
-| Progesteron | 0,1 | 51 |
+| Progesteron | 0,1 | 45 |
 | Propanol / (2-Propanol) | 10 | 27 |
-| Propyl-4-hydroxybenzoat | 1 | 13 |
+| Propyl-4-hydroxybenzoat | 1 | 15 |
 | Propylenglycol | 10 | 20 |
 | Propylgallat | 0,1 |
 | Propylthiouracil | 1 |
@@ -1258,7 +1251,6 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Resorcin | 1 | 26 |
 | Rhabarberextrakt | 1 | 205 |
 | Rhabarbertinktur / Wässerige *) | 10 | 28 |
-| Rhabarbertinktur / Weinhaltige *) | 10 | 45 |
 | Rhabarberwurzel | 10 | 33 |
 | Rhabarberwurzel (pulv.) | 10 | 60 |
 | Riboflavin | 1 | 62 |
@@ -1271,10 +1263,9 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Rizinusöl / Natives | 10 | 29 |
 | Rizinusölemulsion *) | 100 |
 | Rosenöl / Künstliches *) | 1 | 41 |
-| Rosenwasser *) | 10 | 20 |
+| Rosenwasser *) | 10 | 10 |
 | Rosmarinblätter | 10 | 25 |
 | Rosmarinöl | 1 | 43 |
-| Rosmarinsalbe *) | 10 | 256 |
 | Rosmarinspiritus *) | 10 | 12 |
 | Rosskastanienblatt *) | 10 | 28 |
 | Rosskastanienfluidextrakt *) | 10 | 311 |
@@ -1307,13 +1298,13 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Schachtelhalmkraut | 10 | 22 |
 | Schafgarbenkraut | 10 | 26 |
 | Schellack | 10 | 129 |
-| Schlehdornblüten *) | 10 | 45 |
+| Schlehdornblüten *) | 10 | 52 |
 | Schleimlösende Mixtur | 100 |
 | Schleimlösender Hustentee 1 | 10 | 29 |
 | Schleimlösender Hustentee 2 | 10 | 52 |
 | Schlüsselblumenblüten *) | 10 | 68 |
 | Schöllkraut | 10 | 41 |
-| Schwefel zum äußerlichen Gebrauch | 10 | 36 |
+| Schwefel zum äußerlichen Gebrauch | 10 | 45 |
 | Schwefelsalbe / Zusammengesetzte | 10 | 75 |
 | Schwefelsäure | 100 | 270 |
 | Schwefelsäure 9 % | 100 | 54 |
@@ -1329,8 +1320,8 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Senegasirup | 10 | 32 |
 | Senegatinktur *) | 10 | 94 |
 | Senegawurzel | 1 | 30 |
-| Senfsamen / Schwarzer | 10 | 24 |
-| Senfsamen / Schwarzer (pulv.) | 10 | 38 |
+| Senfsamen / Schwarzer | 10 | 29 |
+| Senfsamen / Schwarzer (pulv.) | 10 | 33 |
 | Senfsamen / Weißer *) | 10 | 24 |
 | Senfspiritus | 10 |
 | Sennesblätter | 10 | 25 |
@@ -1338,13 +1329,12 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Sennesblätter / Mit Alkohol extrahierte *) | 10 | 42 |
 | Sennesfrüchte / Alexandriner- | 10 | 27 |
 | Sennesfrüchte / Tinnevelly- | 10 | 29 |
-| Sesamöl / Raffiniertes | 10 | 33 |
+| Sesamöl / Raffiniertes | 10 | 42 |
 | Silber / Kolloidales Silber zum äußerlichen Gebrauch | 0.1 | 108 |
 | Silberacetat | 0,1 |
 | Silberacetat-Augentropfen | 10 |
 | Silbereiweiß | 1 | 464 |
-| Silbernitrat | 1 | 560 |
-| Silbernitrat-Ätzstift | 1 |
+| Silbernitrat | 1 | 660 |
 | Silbernitrat-Kaliumnitrat-Ätzstift | 1 |
 | Siliciumdioxid / Hochdisperses | 1 | 7 |
 | Sirup / Einfacher | 10 | 12 |
@@ -1366,12 +1356,12 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Stearinsäure | 10 | 33 |
 | Stearylalkohol | 1 | 7 |
 | Steinkleekraut | 10 | 27 |
-| Steinkohlenteer | 10 | 250 |
+| Steinkohlenteer | 10 | 225 |
 | Steinkohlenteerlösung | 10 | 122 |
 | Steinsalz *) | 100 | 120 |
 | Sternanis | 10 | 48 |
 | Sternanisöl | 1 | 43 |
-| Stiefmütterchen mit Blüten / Wildes | 10 | 24 |
+| Stiefmütterchen mit Blüten / Wildes | 10 | 27 |
 | Stockrosenblüten *) | 10 | 53 |
 | Streptomycinsulfat | 1 |
 | Strontiumchlorid *) | 10 | 219 |
@@ -1388,7 +1378,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Sulfiram *) | 1 |
 | Sulfoguajacol-Hydrat | 10 | 129 |
 | Sulfoguajacolsirup | 10 | 33 |
-| Sulfosalicylsäure *) | 1 | 48 |
+| Sulfosalicylsäure *) | 1 | 54 |
 | Sumpfporstkraut *) | 10 | 38 |
 | Süßholzsaft (in Stäbchen) *) | 10 | 68 |
 | Süßholzwurzel | 10 | 26 |
@@ -1396,18 +1386,17 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Süßholzwurzel / Geschälte | 10 | 45 |
 | Süßholzwurzel / Geschälte (pulv.) | 10 | 65 |
 | Süßholzwurzelextrakt | 10 |
-| Süßholzwurzelfluidextrakt / Eingestellter | 10 | 139 |
+| Süßholzwurzelfluidextrakt / Eingestellter | 10 | 172 |
 | Süßholzwurzelfluidextrakt / Eingestellter, ethanolischer | 10 | 124 |
 | Süßorangenschalenöl | 1 | 12 |
-| Süßwein (roter) | 100 |
-| Süßwein (weißer) | 100 | 100 |
+| Süßwein | 100 | 100 |
 | Süßwein / Südlicher | 100 | 292 |
 | Suxamethoniumchlorid | 0,1 |
 | Taigawurzel | 10 | 51 |
-| Talkum | 10 | 8 |
+| Talkum | 10 | 11 |
 | Tamarindenmus / Gereinigtes *) | 10 | 40 |
 | Tang | 10 | 78 |
-| Tannin | 1 | 13 |
+| Tannin | 1 | 18 |
 | Tannin-Eiweiß | 10 |
 | Taubnesselblüten / Weiße *) | 10 | 241 |
 | Tausendgüldenkraut | 10 | 31 |
@@ -1427,7 +1416,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Theophyllin-Monohydrat | 1 |
 | Thiaminchloridhydrochlorid | 1 | 27 |
 | Thymian | 10 | 24 |
-| Thymianfluidextrakt | 10 | 51 |
+| Thymianfluidextrakt | 10 | 61 |
 | Thymianöl | 1 | 110 |
 | Thymiansirup | 10 | 26 |
 | Thymol | 1 | 47 |
@@ -1435,9 +1424,9 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Tocopherolacetat / (alpha-Tocoph....) | 1 | 69 |
 | Tolazolinhydrochlorid | 1 |
 | Tolbutamid | 1 |
-| Ton / Roter *) | 10 | 24 |
+| Ton / Roter *) | 10 | 30 |
 | Ton / Weißer | 10 | 28 |
-| Tormentilltinktur | 10 | 37 |
+| Tormentilltinktur | 10 | 41 |
 | Tormentillwurzelstock | 10 | 46 |
 | Tosylchloramid-Natrium | 10 | 568 |
 | Tragant (pulv.) | 1 | 46 |
@@ -1449,7 +1438,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Trimipraminmaleat | 0,1 |
 | Trockenhefe zur Pillenbereitung | 10 |
 | Trolamin | 10 | 38 |
-| Trometamol | 1 | 120 |
+| Trometamol | 1 | 158 |
 | Tubocurarinchlorid | 0,001 |
 | Ultrabas (R) | 10 | 36 |
 | Ultralip (R) | 10 | 36 |
@@ -1459,7 +1448,6 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Undecylensäureethylester | 1 |
 | Ung. Cordes (R) | 10 | 46 |
 | Vanille *) | 1 | 49 |
-| Vanilletinktur *) | 10 | 134 |
 | Vanillin | 1 | 32 |
 | Vaselin / Gelbes | 10 | 14 |
 | Vaselin / Weißes | 10 | 13 |
@@ -1480,14 +1468,12 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Wacholderholz *) | 10 | 40 |
 | Wacholderöl | 1 | 112 |
 | Wacholderöl / äußerlicher Gebrauch *) | 10 | 156 |
-| Wacholderspiritus *) | 10 | 14 |
 | Wachs / Flüssiges | 10 | 159 |
 | Wachs / Gebleichtes | 10 | 72 |
 | Wachs / Gelbes | 10 | 56 |
 | Waldmeisterkraut *) | 10 | 54 |
 | Walnussblätter *) | 10 | 26 |
 | Wasser / Gereinigtes | 100 | 15 |
-| Wasser / Gereinigtes, kohlensäurefreies *) | 100 | 62 |
 | Wasser für Injektionszwecke | 10 | 14 |
 | Wassernabelkraut / Asiatisches | 10 | 42 |
 | Wasserstoffperoxid-Lösung 3 % | 100 | 42 |
@@ -1496,9 +1482,9 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Wegwartewurzel *) | 10 | 26 |
 | Weiche Salbe *) | 10 | 55 |
 | Weidenrinde | 10 | 34 |
-| Weidenrinde (pulv.) | 10 | 24 |
+| Weidenrinde (pulv.) | 10 | 27 |
 | Weidenröschenkraut *) | 10 | 42 |
-| Weihrauch *) | 10 | 34 |
+| Weihrauch *) | 10 | 42 |
 | Weinbrand *) | 10 | 65 |
 | Weinsäure | 10 | 49 |
 | Weißdornblätter mit Blüten | 10 | 27 |
@@ -1517,13 +1503,13 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Windtreibender Tee 2 | 10 | 32 |
 | Windtreibender Tee 3 | 10 | 31 |
 | Windtreibender Tee 4 | 10 | 38 |
-| Windwasser | 10 | 36 |
-| Windwasser / Rotes | 10 | 38 |
+| Windwasser | 10 | 17 |
+| Windwasser / Rotes | 10 | 24 |
 | Wintergrünöl *) | 1 | 323 |
 | Wollwachs | 10 | 76 |
 | Wollwachs / Wasserhaltiges | 10 | 71 |
 | Wollwachsalkohole | 10 | 260 |
-| Wollwachsalkoholsalbe | 10 | 40 |
+| Wollwachsalkoholsalbe | 10 | 44 |
 | Wollwachsalkoholsalbe / Wasserhaltige | 10 | 34 |
 | Xylol | 10 | 24 |
 | Yohimbinhydrochlorid | 0,1 | 211 |
@@ -1534,17 +1520,15 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Zimtrindentinktur | 10 | 42 |
 | Zimtsäure *) | 1 |
 | Zinkchlorid | 10 | 247 |
-| Zinkleim | 100 | 225 |
 | Zinkoxid | 10 | 32 |
 | Zinkpaste | 10 | 29 |
 | Zinksalbe | 10 | 54 |
 | Zinksalicylsäurepaste | 10 | 30 |
 | Zinkstearat | 10 | 145 |
-| Zinksulfat-Augentropfen | 10 | 54 |
 | Zinksulfat-Heptahydrat | 10 | 126 |
 | Zinkundecylenat | 1 | 54 |
 | Zitwerwurzel (pulv.) *) | 10 | 33 |
-| Zitwerwurzel *) | 10 | 24 |
+| Zitwerwurzel *) | 10 | 27 |
 | Zuckercouleur *) | 10 | 28 |
 | Zypressenöl *) | 1 |
 | Taxe der Gefäße | Cent |
