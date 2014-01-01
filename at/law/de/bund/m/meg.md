@@ -538,7 +538,7 @@ wenn die Nennfüllmenge angegeben ist und die Füllmenge den gemäß § 27 festg
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 85/2002)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40124103","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 32","id":"NOR40149995","since":"2014-01-01","amended_by":"BGBl. I Nr. 129/2013"} -->
 
 **Abschnitt C**
 **Eichung.**
@@ -548,6 +548,7 @@ wenn die Nennfüllmenge angegeben ist und die Füllmenge den gemäß § 27 festg
 (3) Die Eichbehörden unterstehen dem Bundesminister für Wirtschaft, Familie und Jugend.
 (4) Das Bundesamt für Eich- und Vermessungswesen hat seinen Sitz in Wien. Sein Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
 (5) Die Errichtung, die Auflassung, den Sitz und den Umfang der fachlichen Befugnisse der Eichämter bestimmt der Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung.
+(6) Über Rechtsmittel gegen Bescheide der Eichbehörden entscheidet das Bundesverwaltungsgericht. Über Rechtsmittel in Verfahren gemäß § 63 entscheidet das Verwaltungsgericht des Landes.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40124104","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
@@ -851,12 +852,12 @@ Dabei ist jeweils das gelindeste noch zum Ziel führende Mittel anzuwenden.
 (6) Die öffentlichen Wägeanstalten sind berechtigt, für ihre Tätigkeiten ein Entgelt zu verlangen. Dieses Entgelt kann vom Landeshauptmann unter Berücksichtigung der Kosten des Betriebes öffentlicher Wägeanstalten festgelegt werden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40124159","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
+<!-- {"label":"§ 63","id":"NOR40149996","since":"2014-01-01","amended_by":"BGBl. I Nr. 129/2013"} -->
 
 **Vierter Teil.**
 **Strafbestimmungen.**
 § 63. (1) Zuwiderhandlungen gegen die Bestimmungen dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes ergangenen Verordnungen, Entscheidungen oder Verfügungen werden, sofern sie nicht nach anderen Vorschriften mit einer strengeren Strafe bedroht sind oder ein gerichtlich zu ahndender Tatbestand vorliegt, von der Bezirksverwaltungsbehörde als Verwaltungsübertretung mit einer Geldstrafe bis zu 10 900 € bestraft, auch wenn es beim Versuch geblieben ist.
-(2) Gegen Straferkenntnisse oder die Verfügung der Einstellung eines Strafverfahrens steht der Eichbehörde die Berufung zu. Gegen im Strafverfahren ergangene Bescheide eines unabhängigen Verwaltungssenates ist der Bundesminister für Wirtschaft, Familie und Jugend befugt, zur Wahrung einer einheitlichen Rechtsprechung, eine Beschwerde an den Verwaltungsgerichtshof zu erheben.
+(2) Gegen Straferkenntnisse oder die Verfügung der Einstellung eines Strafverfahrens steht der Eichbehörde die Beschwerde an das Verwaltungsgericht des Landes zu. Gegen im Strafverfahren ergangene Erkenntnisse des Verwaltungsgerichtes des Landes ist der Bundesminister für Wirtschaft, Familie und Jugend befugt, zur Wahrung einer einheitlichen Rechtsprechung, Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40124160","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
