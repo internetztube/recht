@@ -558,7 +558,7 @@ für verletzt erkennen lassen, so hat er diese Tatsachen mit den erforderlichen 
 (4) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40139487","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40155836","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Bewertungsregeln**
 § 23. (1) Die den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -568,8 +568,8 @@ für verletzt erkennen lassen, so hat er diese Tatsachen mit den erforderlichen 
   - a) mit dem jeweiligen Börsenkurs oder dem jeweiligen Preis am anerkannten Wertpapiermarkt anzusetzen oder
   - b) mit dem Marktwert zu bewerten; existiert für einen Vermögenswert kein liquider Markt, so kann als Marktwert jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von Marktbedingungen ergibt;
 - 3a. Abweichend von Z 3 sind direkt oder über Spezialfonds gemäß § 163 des Investmentfondsgesetzes 2011 (InvFG 2011), BGBl. I Nr. 77/2011, oder vergleichbare ausländische Spezialfonds, bei denen die Pensionskasse einziger Anteilinhaber ist, veranlagte
-  - a) Schuldverschreibungen des Bundes, eines Bundeslandes, eines anderen Mitgliedstaates, eines Gliedstaates eines anderen Mitgliedstaates, eines sonstigen Vollmitgliedstaates der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) oder einer internationalen Organisation öffentlich rechtlichen Charakters, der ein oder mehrere Mitgliedstaaten angehören, und Wertpapiere, für deren Rückzahlung und Verzinsung der Bund, ein Bundesland, ein anderer Mitgliedstaat, ein Gliedstaat eines anderen Mitgliedstaates, ein sonstiger Vollmitgliedstaat der OECD oder eine internationale Organisation öffentlich rechtlichen Charakters, der ein oder mehrere Mitgliedstaaten angehören, haftet, und die Veranlagung gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wäre,
-  - b) Schuldverschreibungen von Kreditinstituten, die gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wären, und Wertpapiere, für deren Rückzahlung und Verzinsung ein Kreditinstitut, das gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wäre, haftet,
+  - a) Schuldverschreibungen des Bundes, eines Bundeslandes, eines anderen Mitgliedstaates, eines Gliedstaates eines anderen Mitgliedstaates, eines sonstigen Vollmitgliedstaates der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) oder einer internationalen Organisation öffentlich rechtlichen Charakters, der ein oder mehrere Mitgliedstaaten angehören, und Wertpapiere, für deren Rückzahlung und Verzinsung der Bund, ein Bundesland, ein anderer Mitgliedstaat, ein Gliedstaat eines anderen Mitgliedstaates, ein sonstiger Vollmitgliedstaat der OECD oder eine internationale Organisation öffentlich rechtlichen Charakters, der ein oder mehrere Mitgliedstaaten angehören, haftet, und die Veranlagung gemäß Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 mit einem Risikogewicht von höchstens 20 vH zu versehen wäre,
+  - b) Schuldverschreibungen von Kreditinstituten, die gemäß Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 mit einem Risikogewicht von höchstens 20 vH zu versehen wären, und Wertpapiere, für deren Rückzahlung und Verzinsung ein Kreditinstitut, das gemäß Teil 3 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 mit einem Risikogewicht von höchstens 20 vH zu versehen wäre, haftet,
   - c) investment grade corporate bonds,
 mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bestimmt sind bis zur Endfälligkeit gehalten zu werden, mit ihren fortgeführten Anschaffungskosten oder ihrem fortgeführten Tageswert zum Zeitpunkt der Widmung unter Verwendung der Effektivzinsmethode zu bewerten, wenn dies im Geschäftsplan für zulässig erklärt wurde. Für die direkt oder indirekt über Spezialfonds gewidmeten Wertpapiere ist anhand eines vorsichtigen Liquiditätsplans die Fähigkeit als Daueranlage darzulegen; es dürfen aber höchstens 25 vH gemäß lit. c und insgesamt höchstens 60 vH des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens gewidmet werden. Der FMA ist auf Verlangen nachzuweisen, dass die Fondsbestimmungen von Spezialfonds Regelungen über die gesonderte Widmung von bestimmten Schuldverschreibungen und über den laufenden Ausweis eines weiteren Rechenwertes unter Berücksichtigung der besonderen Bewertung enthalten. Über ein von der Pensionskasse als Daueranlage gewidmetes Wertpapier darf vor Endfälligkeit nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA verfügt werden. Verliert ein als Daueranlage gewidmetes Wertpapier den Status investment grade, so ist seine Widmung als Daueranlage aufzuheben und gemäß Z 3 zu bewerten; dies bedarf keiner Bewilligung der FMA. Eine Veräußerung von über Spezialfonds gesondert gewidmeten Schuldverschreibungen ist nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA zulässig. Die FMA hat in der Verordnung gemäß § 36 Abs. 2 den Ausweis der durch die HTM-Bewertung entstehenden stillen Lasten und stillen Reserven vorzuschreiben;
 - 4. Anteilscheine von Investmentfonds gemäß § 3 Abs. 2 Z 30 InvFG 2011 sind mit dem Rückgabepreis im Sinne des § 55 Abs. 2 InvFG 2011 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen;
@@ -628,7 +628,7 @@ Bedacht zu nehmen.
 nicht zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40139490","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 25","id":"NOR40155837","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Der Vorstand der Pensionskasse hat dafür Sorge zu tragen, dass die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens durch Personen erfolgt, die dafür fachlich geeignet sind und die insbesondere in den Bereichen Portfoliomanagement, Risikomanagement sowie Asset-Liability-Management eine entsprechende Berufserfahrung nachweisen können und dass angemessene technische Ressourcen für das Risikomanagement zur Verfügung stehen. Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens hat nach dem allgemeinen Vorsichtsprinzip und unter Berücksichtigung der sonstigen Bestimmungen dieses Bundesgesetzes zu erfolgen und es ist dabei insbesondere Folgendes zu beachten:
@@ -637,7 +637,7 @@ nicht zulässig.
 - 3. die Vermögenswerte sind so zu veranlagen, dass die Sicherheit, Qualität, Liquidität und Rentabilität des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens insgesamt gewährleistet ist;
 - 4. die Vermögenswerte sind nach Art und Dauer in einer den erwarteten künftigen Altersversorgungsleistungen entsprechenden Weise zu veranlagen;
 - 5. Wertpapiere und/oder Geldmarktinstrumente müssen vorrangig
-  - a) an einem geregelten Markt gemäß § 2 Z 37 BWG notiert oder gehandelt werden oder
+  - a) an einem geregelten Markt gemäß Art. 4 Abs. 1 Nummer 92 der Verordnung (EU) Nr. 575/2013 notiert oder gehandelt werden oder
   - b) an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt eines Mitgliedstaates gehandelt werden oder
   - c) an einer Wertpapierbörse eines Drittlandes (§ 2 Z 8 BWG) amtlich notiert oder an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt eines Drittlandes gehandelt werden;
 Veranlagungen in Vermögenswerte, die nicht zum Handel an geregelten Märkten zugelassen sind, müssen in der Erklärung über die Grundsätze der Veranlagungspolitik vorgesehen sein und auf jeden Fall auf einem vorsichtigen Niveau gehalten werden;
@@ -707,7 +707,7 @@ zu umfassen.
 (3) Untersagt die zuständige Behörde des Herkunftsmitgliedstaates einer Einrichtung die freie Verfügung über die Vermögenswerte, so hat die FMA auf Antrag dieser Behörde der mit der Verwahrung der Vermögenswerte dieser Einrichtung beauftragten inländischen Depotbank gemäß Abs. 1 die freie Verfügung über diese Vermögenswerte zu untersagen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40139493","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 27","id":"NOR40155838","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Aufsichtsrat**
 § 27. (1) Der Aufsichtsrat in überbetrieblichen Pensionskassen besteht aus mindestens sechs und höchstens zwölf von der Hauptversammlung gewählten Vertretern des Grundkapitals und aus einer gegenüber diesen um zwei verminderten Zahl von Vertretern der Anwartschafts- und Leistungsberechtigten. Die Anzahl der Mitglieder des Aufsichtsrates ist in der Satzung festzulegen. Die Satzung kann eine höhere Beteiligung der Vertreter der Anwartschafts- und Leistungsberechtigten vorsehen.
@@ -719,7 +719,7 @@ zu umfassen.
 - 1. Die Wahl hat im Rahmen der Hauptversammlung der Pensionskasse stattzufinden; der Stichtag für die Wahlberechtigung ist der Tag der Hauptversammlung. Sofern der Stichtag für die Wahlberechtigung vom Tag der Hauptversammlung abweicht, ist er in der Satzung festzulegen. Der Stichtag darf nicht länger als sechs Monate, längstens jedoch bis zum letzten Bilanzstichtag zurückreichen. In der Satzung kann die Briefwahl an Stelle der Wahl in der Hauptversammlung vorgesehen werden, wenn dies wegen der Zahl der Wahlberechtigten notwendig erscheint;
 - 2. die Vertreter der Anwartschafts- und Leistungsberechtigten im Aufsichtsrat werden auf Grund von Wahlvorschlägen, die jeder Wahlberechtigte bzw. Beauftragte spätestens eine Woche vor Beginn der Wahl schriftlich beim Vorstand einbringen kann, nach den Grundsätzen des Verhältniswahlrechtes (d’Hondtsches System) gewählt; in der Satzung kann die Frist für die Einbringung von Wahlvorschlägen mit spätestens zwei Wochen vor Beginn der Wahl festgesetzt werden;
 - 2a. unter den Voraussetzungen des Abs. 1a kann mindestens ein gesonderter Wahlvorschlag für die Vertreter der Leistungsberechtigten im Aufsichtsrat gemäß den Vorgaben der Z 2 eingebracht werden;
-- 2b. bei Vorliegen von Wahlvorschlägen gemäß Z 2a haben die Wahlberechtigten in einem ersten Wahlgang über die Wahlvorschläge gemäß Z 2 und einem zweiten Wahlgang über die Wahlvorschläge gemäß Z 2b abzustimmen;
+- 2b. bei Vorliegen von Wahlvorschlägen gemäß Z 2a haben die Wahlberechtigten in einem ersten Wahlgang über die Wahlvorschläge gemäß Z 2 und einem zweiten Wahlgang über die Wahlvorschläge gemäß Z 2a abzustimmen;
 - 3. wird oder wurde der Wahlberechtigte vom Betriebsrat, der für die Betriebsvereinbarung gemäß § 3 Abs. 1 BPG zuständig ist, vertreten, so gilt dieser Betriebsrat als Beauftragter für die Ausübung des Wahlrechts;
 - 3a. die Beauftragung gemäß Z 3 gilt nicht für beitragsfrei gestellte Anwartschaftsberechtigte und Leistungsberechtigte, die gemäß § 12a Abs. 5 oder § 17 Abs. 1 im Falle der Kündigung des Pensionskassenvertrages bei der Pensionskasse verbleiben;
 - 4. der Wahlberechtigte oder Betriebsrat kann die Beauftragung ohne Angabe von Gründen widerrufen;
@@ -819,7 +819,7 @@ je geprüfter Pensionskasse. Bei Vorsatz ist die Ersatzpflicht unbegrenzt. Im Ü
 (3) Die interne Revision betreffende Verfügungen müssen von mindestens zwei Mitgliedern des Vorstandes gemeinsam getroffen werden. Die interne Revision hat allen Mitgliedern des Vorstandes zu berichten. Sie hat über wesentliche Prüfungsfeststellungen auf Grund durchgeführter Prüfungen quartalsweise auch dem Vorsitzenden des Aufsichtsrates Bericht zu erstatten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40064730","since":"2005-07-01","amended_by":"BGBl. I Nr. 37/2005"} -->
+<!-- {"label":"§ 33","id":"NOR40155839","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
 **Aufsicht**
 § 33. (1) Die Pensionskassen unterliegen der Aufsicht der FMA.
@@ -847,7 +847,9 @@ vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Be
 - 2. im Wiederholungs- oder Fortsetzungsfall den Mitgliedern des Vorstandes der Pensionskasse die Geschäftsführung ganz oder teilweise zu untersagen;
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Funktionsfähigkeit der Pensionskasse nicht sicherstellen können.
 (7) Dem Regierungskommissär ist von der FMA eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und den Aufwendungen hiefür steht. Der Regierungskommissär ist zur Rechnungslegung über das jeweils vorangegangene Quartal sowie nach Beendigung seiner Tätigkeit berechtigt. Die FMA hat die Vergütung unverzüglich nach Rechnungsprüfung zu leisten.
-(8) Die FMA ist zur Information der Öffentlichkeit berechtigt, von ihr getroffene Maßnahmen nach Abs. 4, 5 und 6 durch Abdruck im ,Amtsblatt zur Wiener Zeitung` oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet oder im Internet bekannt zu machen. Veröffentlichungen von Maßnahmen nach Abs. 6 Z 1 sind jedoch nur vorzunehmen, wenn dies nach Art und Schwere des Verstoßes zur Information der Öffentlichkeit erforderlich ist. Diese Veröffentlichungsmaßnahmen können alternativ oder kumulativ getroffen werden.
+(8) Die FMA kann von ihr getroffene Maßnahmen nach Abs. 4, 5 und 6 sowie Sanktionen wegen einer Verletzung dieses Bundesgesetzes oder aufgrund dieses Bundesgesetzes ergangener Verordnungen durch Kundmachung im Internet, Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet bekannt machen. Veröffentlichungen von Maßnahmen nach Abs. 6 Z 1 dürfen jedoch nur vorgenommen werden, wenn dies nach Art und Schwere des Verstoßes zur Information der Öffentlichkeit erforderlich und im Hinblick auf mögliche Nachteile des Betroffenen verhältnismäßig ist. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden.
+(8a) Die FMA kann durch Kundmachung im Internet, Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet die Öffentlichkeit informieren, dass eine namentlich genannte natürliche oder juristische Person (Person) zum Betrieb des Pensionskassengeschäftes (§ 1 Abs. 2) nicht berechtigt ist, sofern diese Person dazu Anlass gegeben hat und eine Information der Öffentlichkeit erforderlich und im Hinblick auf mögliche Nachteile des Betroffenen verhältnismäßig ist. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden. Diese Person muss in der Veröffentlichung eindeutig identifizierbar sein; zu diesem Zweck können, soweit der FMA bekannt, auch Geschäftsanschrift oder Wohnanschrift und Firmenbuchnummer, Internetadresse, Telefonnummer und Telefaxnummer angegeben werden.
+(8b) Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 8 oder 8a in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 7 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 (9) Die Pensionskassen haben unverzüglich alle auf Grund der in § 33 Abs. 2 genannten Bestimmungen ergangenen Bescheide der FMA dem Vorsitzenden des Aufsichtsorgans zur Kenntnis zu bringen.
 
 ## § 33a
@@ -1094,9 +1096,9 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 § 47. Wer eine Pensionskasse ohne die hiefür erforderliche Berechtigung errichtet oder betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR40062638","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 47a","id":"NOR40149166","since":"2014-01-01"} -->
 
-§ 47a. Bei Verwaltungsübertretungen gemäß den §§ 46, 46a und 47 gilt anstelle der Verjährungsfrist des § 31 Abs. 2 VStG von sechs Monaten eine Verjährungsfrist von 18 Monaten.
+§ 47a. Bei Verwaltungsübertretungen gemäß den §§ 46, 46a und 47 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40118732","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
