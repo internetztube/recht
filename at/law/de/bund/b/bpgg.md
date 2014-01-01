@@ -178,16 +178,15 @@ für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stun
 **Zusammentreffen gleichartiger Ansprüche**
 § 6. (1) Bei Zusammentreffen mehrerer Ansprüche auf Pflegegeld nach diesem Bundesgesetz wird das Pflegegeld nur einmal geleistet.
 (2) In den Fällen des Abs. 1 richtet sich die Zuständigkeit zur Entscheidung und Leistung nach folgender Rangordnung:
-- 1. Träger der Unfallversicherung;
-- 2. Träger der Pensionsversicherung;
-- 3. Entscheidungsträger gemäß § 22 Abs. 1 Z 3 und 7a;
-- 4. Bundesamt für Soziales und Behindertenwesen;
-- 5. Entscheidungsträger gemäß § 22 Abs. 1 Z 5.
-(3) Bei gleichrangigen Ansprüchen gemäß Abs. 2 Z 1, 2, 3 oder 5 ist zuständig:
+- 1. Träger der Unfallversicherung,
+- 2. Träger der Pensionsversicherung,
+- 3. Entscheidungsträger gemäß § 22 Abs. 1 Z 3 und 4,
+- 4. Entscheidungsträger gemäß § 22 Abs. 1 Z 5.
+(3) Bei gleichrangigen Ansprüchen ist zuständig:
 - 1. der Träger, gegenüber dem ein Eigenanspruch besteht, vor dem, gegenüber dem ein Hinterbliebenenanspruch besteht;
 - 2. subsidiär der Träger, gegenüber dem der höchste Leistungsanspruch besteht.
-(4) Die Zuständigkeit zur Gewährung des Pflegegeldes gemäß Abs. 2 und 3 wird durch eine später erworbene zusätzliche Anspruchsberechtigung gemäß § 3 nicht berührt. Dies gilt nicht in Fällen des § 3a.
-(5) Bestehen über die Zuständigkeit zur Entscheidung und Leistung Zweifel, bestimmt der Bundesminister für Arbeit und Soziales, welcher Entscheidungsträger zuständig ist; § 413 Abs. 1 Z 2 und Abs. 3 bis 5 ASVG sind sinngemäß anzuwenden.
+(4) Die Zuständigkeit zur Gewährung des Pflegegeldes gemäß Abs. 2 und 3 wird durch eine später erworbene zusätzliche Anspruchsberechtigung gemäß § 3 nicht berührt. Dies gilt nicht in Fällen des § 3 Abs. 1 Z 10 und des § 3a.
+(5) Bestehen über die Zuständigkeit zur Entscheidung und Leistung Zweifel, bestimmt der Bundesminister für Arbeit, Soziales und Konsumentenschutz, welcher Entscheidungsträger zuständig ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40019287","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
@@ -301,7 +300,7 @@ stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflege
 **Auszahlung**
 § 17. (1) Bezüglich der Auszahlung des Pflegegeldes gelten, soweit dieses Bundesgesetz nichts anderes bestimmt, die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
 (2) Abweichend von Abs. 1 wird das Pflegegeld für Personen gemäß § 3 Abs. 1 Z 4 lit. j und l jeweils monatlich im Nachhinein ausbezahlt.
-(3) Das Pflegegeld für Anspruchsberechtigte gemäß § 3 Abs. 1 Z 5 lit. c, Z 6 lit. c und § 3a wird monatlich im Nachhinein am Ersten des Folgemonats ausbezahlt; § 104 Abs. 2 ASVG ist sinngemäß anzuwenden.
+(3) Das Pflegegeld für Anspruchsberechtigte gemäß § 3 Abs. 1 Z 1 lit. e und g, Z 5, Z 6 und Z 8 sowie § 3a wird monatlich im Nachhinein am Ersten des Folgemonats ausbezahlt; § 104 Abs. 2 ASVG ist sinngemäß anzuwenden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40144594","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
@@ -389,6 +388,73 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 (4) Der Bundesminister für Soziales und Konsumentenschutz hat nähere Bestimmungen über die Voraussetzungen, unter denen eine Zuwendung im Sinne des Abs. 1 gewährt werden kann (wie die Höhe der Zuwendung, besonders berücksichtigungswürdige Umstände, Abwicklung, Maßnahmen der Qualitätssicherung), in Form von Richtlinien zu erlassen. Vor Erlassung dieser Richtlinien ist der Bundesbehindertenbeirat (§ 8 des Bundesbehindertengesetzes) zu hören. Diese Richtlinien haben im Bundesministerium für Soziales und Konsumentenschutz zur Einsichtnahme aufzuliegen.
 (5) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
 
+## § 21c
+<!-- {"label":"§ 21c","id":"NOR40154080","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+
+**3b. Abschnitt**
+**Pflegekarenzgeld**
+§ 21c. (1) Personen, die eine Pflegekarenz gemäß § 14c AVRAG vereinbart haben, sowie Personen, die sich zum Zwecke der Pflegekarenz gemäß § 32 Abs. 1 Z 3 AlVG vom Bezug von Arbeitslosengeld oder Notstandshilfe abgemeldet haben, gebührt für die vereinbarte Dauer der Pflegekarenz ein Pflegekarenzgeld. Personen, die eine Pflegeteilzeit gemäß § 14d AVRAG vereinbart haben, gebührt für die vereinbarte Dauer der Pflegeteilzeit ein aliquotes Pflegekarenzgeld. Pro zu betreuender pflegebedürftiger Person gebührt das Pflegekarenzgeld für höchstens sechs Monate. Bei einer neuerlichen Vereinbarung einer Pflegekarenz oder Pflegeteilzeit wegen einer wesentlichen Erhöhung des Pflegebedarfs um zumindest eine Pflegegeldstufe (§ 9 Abs. 4) gebührt das Pflegekarenzgeld für höchstens weitere sechs Monate pro zu betreuender pflegebedürftiger Person. Eine Pflegekarenz oder eine Pflegeteilzeit nach landesgesetzlichen Regelungen in Ausführung des Landarbeitsgesetzes 1984, BGBl. Nr. 287/1984, sowie nach gleichartigen bundes- oder landesgesetzlichen Regelungen sind wie eine Pflegekarenz oder eine Pflegeteilzeit gemäß §§ 14c und 14d AVRAG zu behandeln. Auf das Pflegekarenzgeld besteht ein Rechtsanspruch.
+(2) Vor Inanspruchnahme des Pflegekarenzgeldes muss die karenzierte Person aus dem nunmehr karenzierten Arbeitsverhältnis ununterbrochen drei Monate nach dem ASVG vollversichert oder ununterbrochen drei Monate nach dem B-KUVG krankenversichert oder nach einer vergleichbaren landesgesetzlichen Regelung gegenüber einer Krankenfürsorgeanstalt anspruchsberechtigt gewesen sein. Das Pflegekarenzgeld gebührt, soweit in diesem Bundesgesetz oder in einer gemäß Abs. 5 erlassenen Verordnung keine abweichende Regelung erfolgt, in der Höhe des nach den Bestimmungen des § 21 AlVG zu ermittelnden Grundbetrages des Arbeitslosengeldes zuzüglich allfälliger Kinderzuschläge. Der Grundbetrag gebührt bei der Pflegekarenz jedoch mindestens in Höhe der monatlichen Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG und bei der Pflegeteilzeit mindestens in Höhe des aliquoten Teiles der monatlichen Geringfügigkeitsgrenze im Ausmaß der Herabsetzung der Arbeitszeit. Im Falle der Pflegeteilzeit ist für die Ermittlung des Grundbetrages die Differenz der monatlichen Bruttoeinkommen als Bemessungsgrundlage heranzuziehen. Das für den ersten Monat der Pflegeteilzeit ermittelte tägliche Pflegekarenzgeld gebührt für die gesamte Dauer der Pflegeteilzeit.
+(3) Personen, die zum Zwecke der Sterbebegleitung eines nahen Angehörigen oder der Begleitung von schwerst erkrankten Kindern eine Familienhospizkarenz
+- 1. gemäß §§ 14a oder 14b AVRAG oder
+- 2. gemäß § 32 Abs. 1 Z 1 oder 2 AlVG oder
+- 3. nach gleichartigen landesgesetzlichen Regelungen in Ausführung des Landarbeitsgesetzes 1984 oder
+- 4. nach gleichartigen bundes- oder landesgesetzlichen Regelungen
+in Anspruch nehmen, gebührt für die Dauer der Familienhospizkarenz ein Pflegekarenzgeld nach den Bestimmungen dieses Abschnittes. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen nach dem Familienlastenausgleichsgesetz 1967 sind dem Bund, bis jeweils 31. März eines jeden Jahres, 800.000 € zu den Aufwendungen für das Pflegekarenzgeld zu überweisen. Die Höhe der Mittelzuwendung ist im Jahr 2016 zu evaluieren. Dabei ist insbesondere zu prüfen, inwieweit dieser Überweisungsbetrag angepasst werden muss oder ob die für den Familienhospizkarenz-Härteausgleich budgetierten Mittel eine weitere Überweisung rechtfertigen.
+(4) Kinderzuschläge sind für Kinder, Stief-, Wahl- und Pflegekinder zu gewähren, wenn für diese ein Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 besteht und die in Abs. 1 genannten Personen zu deren Unterhalt wesentlich beitragen. Der Kinderzuschlag beträgt für jedes Kind täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf einen Cent.
+(5) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Verordnung nähere Bestimmungen über die Höhe des Pflegekarenzgeldes festlegen. Dabei kann für die Ermittlung der Bemessungsgrundlage eine andere Anzahl von Kalendermonaten bestimmt und das Ausmaß des Grundbetrages abweichend von dem gemäß § 21 AlVG geltenden Prozentsatz festgelegt werden. Ebenso können zur Berechnung des aliquoten Pflegekarenzgeldes sowie über die zum erforderlichen Nachweis über das Vorliegen einer demenziellen Erkrankung zu erbringenden Unterlagen nähere Bestimmungen getroffen werden.
+(6) Die Aufwendungen für das Pflegekarenzgeld und die sozialrechtliche Absicherung für die Bediensteten, für die bundes- oder landesgesetzliche dienstrechtliche Regelungen im Sinne des Art. 10 Abs. 1 Z 16, Art. 14, Art. 14a oder Art. 21 des B-VG gelten, werden vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorfinanziert. Das Bundesministerium für Finanzen ist verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz die vorfinanzierten Aufwendungen auf Basis einer halbjährlichen Abrechnung (erstmalig im August 2014) jährlich zu ersetzen (erstmalig im Februar 2015). Ergeben sich nachträgliche Änderungen in den jeweiligen Auszahlungsbeträgen für die Bediensteten im Sinne des ersten Satzes, werden diese im Rahmen der nächsten Abrechnung berücksichtigt und entsprechend gegengerechnet.
+
+## § 21d
+<!-- {"label":"§ 21d","id":"NOR40154081","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+
+§ 21d. (1) Über die Gewährung, Entziehung oder Neubemessung eines Pflegekarenzgeldes entscheidet das Bundesamt für Soziales und Behindertenwesen mittels Mitteilung. Der Antragsteller hat das Recht, binnen vier Wochen nach Zustellung dieser Mitteilung darüber einen Bescheid zu verlangen.
+(2) Anträge auf Gewährung eines Pflegekarenzgeldes sind unter Anschluss
+- 1. der Vereinbarung über die Pflegekarenz oder Pflegeteilzeit,
+- 2. eines Nachweises über die Inanspruchnahme einer Familienhospizkarenz,
+- 3. einer Bestätigung des Arbeitsmarktservices über die Abmeldung gemäß § 32 Abs. 1 AlVG,
+- 4. einer Erklärung des Antragstellers, dass die Pflege und Betreuung für die Dauer der Pflegekarenz oder Pflegeteilzeit überwiegend erbracht wird,
+- 5. eines Nachweises über die Höhe des reduzierten Entgelts im ersten Monat der Pflegeteilzeit,
+- 6. eines Nachweises über den Anspruch auf Kinderzuschläge
+beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag bei einer anderen Behörde, einem Sozialversicherungsträger, einem Gericht oder einem Gemeindeamt eingebracht, so ist der Antrag unverzüglich an das Bundesamt für Soziales und Behindertenwesen weiterzuleiten.
+(3) Erfolgt die Antragstellung innerhalb von zwei Wochen ab Beginn der Pflegekarenz, Pflegeteilzeit oder Familienhospizkarenz, so gebührt das Pflegekarenzgeld ab Beginn dieser Maßnahme. Wird der Antrag nach dieser Frist jedoch vor dem Ende der Pflegekarenz, Pflegeteilzeit oder Familienhospizkarenz gestellt, gebührt das Pflegekarenzgeld ab dem Tag der Antragstellung; verspätete Anträge sind zurückzuweisen.
+(4) § 9 Abs. 4 ist sinngemäß anzuwenden; die Entziehung oder Neubemessung des Pflegekarenzgeldes sowie der Kinderzuschläge wird mit dem Tag wirksam, an dem diese Änderung eingetreten ist.
+
+## § 21e
+<!-- {"label":"§ 21e","id":"NOR40154082","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+
+§ 21e. (1) Wenn ein Angehöriger erklärt, eine Pflegekarenz oder Pflegeteilzeit in Anspruch nehmen zu wollen, und das Verfahren auf Gewährung oder Erhöhung des Pflegegeldes noch nicht abgeschlossen ist, hat der Entscheidungsträger (§ 22) dieses Verfahren grundsätzlich binnen zwei Wochen ab Einlangen der Erklärung abzuschließen.
+(2) Die Auszahlung des Pflegekarenzgeldes sowie der Kinderzuschläge erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat im Nachhinein. Diese Geldleistungen sind bargeldlos zu erbringen, wenn und solange der Anspruchsberechtigte nicht ausdrücklich Barzahlung verlangt.
+(3) Wird die Pflegekarenz, die Pflegeteilzeit oder die Familienhospizkarenz vorzeitig beendet (14 Tage nach Wegfall des Grundes für die jeweilige Maßnahme), so ist zu viel ausbezahltes Pflegekarenzgeld zurückzuzahlen.
+(4) Der Hauptverband der österreichischen Sozialversicherungsträger ist verpflichtet, dem Bundesamt für Soziales und Behindertenwesen auf automationsunterstütztem Weg die Bemessungsgrundlagen für die Berechnung der Höhe des Pflegekarenzgeldes zu übermitteln.
+(5) Die Bundesrechenzentrum GmbH hat als Dienstleister gemäß § 4 Z 5 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, bei der Berechnung und Zahlbarstellung des Pflegekarenzgeldes sowie an der Durchführung der Verfahren mitzuwirken.
+(6) Das Bundesamt für Soziales und Behindertenwesen ist zur Verwendung von personenbezogenen Daten im Sinne des DSG 2000, insoweit ermächtigt, als diese zur Erfüllung der in § 21d Abs. 1 normierten gesetzlichen Aufgaben eine wesentliche Voraussetzung sind. Die in Frage kommenden Datenarten sind:
+- 1. Stammdaten der Antragsteller:
+  - a) Namen (Vornamen, Familiennamen),
+  - b) Sozialversicherungsnummer und Geburtsdatum,
+  - c) Geschlecht,
+  - d) Adresse des Wohnsitzes oder Aufenthaltsortes,
+  - e) Telefonnummer,
+  - f) Bankverbindung und Kontonummer
+- 2. Daten über wirtschaftliche und soziale Rahmenbedingungen der Antragsteller:
+  - a) unterhaltsberechtigte Kinder,
+  - b) ausgeübte (geringfügige) Erwerbstätigkeiten,
+  - c) Einkommen,
+  - d) Versicherungszeiten und
+  - e) Bemessungsgrundlagen
+- 3. Daten der pflegebedürftigen Personen:
+  - a) Namen (Vornamen, Familiennamen),
+  - b) Sozialversicherungsnummer und Geburtsdatum,
+  - c) Pflegegeldstufe.
+(7) Für Zeiträume, in denen ein Pflegekarenzgeld gebührt, sind finanzielle Zuwendungen gemäß § 21a nicht möglich. Personen, die eine Pflegekarenz gemäß § 14c AVRAG oder eine Pflegeteilzeit gemäß § 14d AVRAG vereinbart haben, können für die vereinbarte Dauer keine Zuwendungen gemäß § 21b beziehen, wenn der zu betreuende Angehörige Dienstleistungen im Sinne einer 24-Stunden-Betreuung in Anspruch nimmt, für die eine Förderung gemäß § 21b für denselben Zeitraum gewährt wird. Die §§ 10, 11, 15, 18 Abs. 4, 21, 24, 26, 27 Abs. 5, 32 und 33a gelten sinngemäß.
+
+## § 21f
+<!-- {"label":"§ 21f","id":"NOR40154083","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+
+§ 21f. (1) Bei Auflösung des Arbeitsverhältnisses während der Pflegekarenz oder der Pflegeteilzeit endet der Anspruch auf Pflegekarenzgeld mit dem Ende des Arbeitsverhältnisses. Wenn aber das Arbeitsverhältnis durch den Arbeitgeber während der Pflegekarenz aufgelöst wird, gebührt das Pflegekarenzgeld für die ursprünglich vereinbarte Dauer der Pflegekarenz.
+(2) Wird das Arbeitsverhältnis vom Arbeitgeber während einer Pflegeteilzeit aufgelöst, so gebührt ab dem Ende des Arbeitsverhältnisses anstelle des aliquoten Pflegekarenzgeldes bis zum Ende der vereinbarten Dauer der Pflegeteilzeit das Pflegekarenzgeld in voller Höhe.
+(3) In Fällen einer Familienhospizkarenz sind die Abs. 1 und 2 sinngemäß anzuwenden.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40154075","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
 
@@ -396,14 +462,11 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 **Entscheidungsträger**
 § 22. (1) Zur Entscheidung in Angelegenheiten nach diesem Bundesgesetz sind zuständig:
 Für Personen nach
-- 1. § 3 Abs. 1 Z 1 lit. a bis f und Z 7 der für die Gewährung der Vollrente, Pension oder des Sonderruhegeldes zuständige Sozialversicherungsträger; in jenem Bereich, in dem die Allgemeine Unfallversicherungsanstalt für die Gewährung der Vollrente zuständig ist, die Pensionsversicherungsanstalt;
+- 1. § 3 Abs. 1 Z 1 lit. a bis d und f sowie Z 7 der für die Gewährung der Vollrente, Pension oder des Sonderruhegeldes zuständige Sozialversicherungsträger; in jenem Bereich, in dem die Allgemeine Unfallversicherungsanstalt für die Gewährung der Vollrente zuständig ist, die Pensionsversicherungsanstalt;
 - 2. § 3 Abs. 1 Z 2 und 3 der zuständige Unfallversicherungsträger; in jenem Bereich, in dem die Allgemeine Unfallversicherungsanstalt zuständig ist, die Pensionsversicherungsanstalt;
 - 3. § 3 Abs. 1 Z 4 lit. a bis i und k sowie Z 9 die Versicherungsanstalt öffentlich Bediensteter;
-- 4. § 3 Abs. 1 Z 1 lit. g, Z 5 lit. a, b und d, Z 6 lit. a und b sowie Z 8 das Bundesamt für Soziales und Behindertenwesen;
-- 5. § 3 Abs. 1 Z 5 lit. c, Z 6 lit. c und § 3a die Pensionsversicherungsanstalt.
-(Anm.: Z 6 und 7 aufgehoben durch BGBl. I Nr. 58/2011)
-- 7a. § 3 Abs. 1 Z 4 lit. j und l die Versicherungsanstalt für Eisenbahnen und Bergbau;
-(Anm.: Z 8 und 9 aufgehoben durch BGBl. I Nr. 58/2011)
+- 4. § 3 Abs. 1 Z 4 lit. j und l die Versicherungsanstalt für Eisenbahnen und Bergbau und
+- 5. § 3 Abs. 1 Z 1 lit. e und g, Z 5, Z 6, Z 8 und Z 10 sowie § 3a die Pensionsversicherungsanstalt.
 (2) Bezüglich der örtlichen Zuständigkeit gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
 (3) Der Bundesminister für Arbeit und Soziales ist ermächtigt, durch Verordnung die Durchführung des Bundespflegegeldgesetzes einem Entscheidungsträger zu entziehen und einem anderen Entscheidungsträger zu übertragen, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
@@ -414,9 +477,9 @@ Für Personen nach
 **Kostenersatz**
 § 23. (1) Der Bund hat den Trägern der gesetzlichen Pensionsversicherung die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nach diesem Bundesgesetz nachgewiesenen Aufwendungen für das Pflegegeld, die Sachleistungen, die Reisekosten, den vertrauensärztlichen Dienst und die sonstige Betreuung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen zu ersetzen. Dabei sind Ersätze für Leistungsaufwendungen sowie sonstige Erträge in Abzug zu bringen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Der Bundesminister für Arbeit und Soziales hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
 (2) Der Bund hat den Trägern der gesetzlichen Unfallversicherung den Aufwand für das auf Grund akausaler Behinderungen geleistete Pflegegeld und den entsprechenden Anteil an den Verwaltungsaufwendungen hiefür zu ersetzen, wobei Ersätze für das auf Grund akausaler Behinderungen geleistete Pflegegeld in Abzug zu bringen sind. Der Aufwand für das auf Grund akausaler Behinderungen geleistete Pflegegeld kann pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Pauschalbetrag im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Im Übrigen ist Abs. 1 dritter und vierter Satz anzuwenden. Für die finanzielle Vollziehung der Aufgaben gemäß § 22 Abs. 1 Z 1 und Z 2 hat die Pensionsversicherungsanstalt als Entscheidungsträger nach diesem Bundesgesetz im Bereich der Allgemeinen Unfallversicherungsanstalt einen eigenen Rechenkreis als Teil ihres Rechnungsabschlusses einzurichten, der eine Zuordnung der für die Erfüllung dieser Aufgaben erforderlichen Aufwände sowie der damit verbundenen Erträge eindeutig ermöglicht, und im Zuge des jährlichen Rechnungsabschlusses eine eigene Erfolgsrechnung für diesen Aufgabenbereich zu erstellen.
-(3) Der Bund hat ab 1. Jänner 2011 bis 31. Dezember 2011 der von der ÖBBHolding AG gemäß § 52a des Bundesbahngesetzes, BGBl. Nr. 825/1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 95/2009, mit Angelegenheiten nach dem Bundespflegegeldgesetz beauftragten Gesellschaft und ab 1. Jänner 2012 der Versicherungsanstalt für Eisenbahnen und Bergbau, als Entscheidungsträger gemäß § 22 Abs. 1 Z 7a, die in der Erfolgsrechnung nachgewiesenen Aufwendungen für das Pflegegeld sowie die den in Abs. 1 erster Satz angeführten weiteren Aufwendungen entsprechenden Aufwendungen analog Abs. 1 zu ersetzen, soweit diese den Anteil des Beitragsaufkommens für die gemäß § 472a des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, versicherten aktiven Bediensteten, der einem Beitragssatz von 0,8 vH entspricht, übersteigen.
-(3a) Die von der ÖBBHolding AG gemäß § 52a des Bundesbahngesetzes in der Fassung des Bundesgesetzes BGBl. I Nr.95/2009 beauftragte Gesellschaft oder deren Rechtsnachfolger hat, so lange dies von der Versicherungsanstalt für Eisenbahnen und Bergbau benötigt wird, ihre IT-Systeme und Unterstützungseinrichtungen entsprechend den Anforderungen der Versicherungsanstalt für Eisenbahnen und Bergbau gegen Entgelt zur Erfüllung der Aufgaben gemäß § 22 Abs. 1 Z 7a weiterhin einzusetzen und für die Versicherungsanstalt für Eisenbahnen und Bergbau entsprechend deren Bedarf nutzbar zu machen.
-(3b) Für die finanzielle Vollziehung der Aufgaben gemäß § 22 Abs. 1 Z 7a hat die Versicherungsanstalt für Eisenbahnen und Bergbau einen eigenen Rechenkreis als Teil ihres Rechnungsabschlusses einzurichten, der eine Zuordnung der für die Erfüllung dieser Aufgaben erforderlichen Aufwände sowie der damit verbundenen Erträge und der Ausgleichszahlungen gemäß Abs. 3c der ÖBBHolding AG oder deren Rechtsnachfolger eindeutig ermöglicht und im Zuge des jährlichen Rechnungsabschlusses eine eigene Erfolgsrechnung für diesen Aufgabenbereich zu erstellen.
+(3) Der Bund hat ab 1. Jänner 2011 bis 31. Dezember 2011 der von der ÖBBHolding AG gemäß § 52a des Bundesbahngesetzes, BGBl. Nr. 825/1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 95/2009, mit Angelegenheiten nach dem Bundespflegegeldgesetz beauftragten Gesellschaft und ab 1. Jänner 2012 der Versicherungsanstalt für Eisenbahnen und Bergbau, als Entscheidungsträger gemäß § 22 Abs. 1 Z 4, die in der Erfolgsrechnung nachgewiesenen Aufwendungen für das Pflegegeld sowie die den in Abs. 1 erster Satz angeführten weiteren Aufwendungen entsprechenden Aufwendungen analog Abs. 1 zu ersetzen, soweit diese den Anteil des Beitragsaufkommens für die gemäß § 472a des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, versicherten aktiven Bediensteten, der einem Beitragssatz von 0,8 vH entspricht, übersteigen.
+(3a) Die von der ÖBBHolding AG gemäß § 52a des Bundesbahngesetzes in der Fassung des Bundesgesetzes BGBl. I Nr.95/2009 beauftragte Gesellschaft oder deren Rechtsnachfolger hat, so lange dies von der Versicherungsanstalt für Eisenbahnen und Bergbau benötigt wird, ihre IT-Systeme und Unterstützungseinrichtungen entsprechend den Anforderungen der Versicherungsanstalt für Eisenbahnen und Bergbau gegen Entgelt zur Erfüllung der Aufgaben gemäß § 22 Abs. 1 Z 4 weiterhin einzusetzen und für die Versicherungsanstalt für Eisenbahnen und Bergbau entsprechend deren Bedarf nutzbar zu machen.
+(3b) Für die finanzielle Vollziehung der Aufgaben gemäß § 22 Abs. 1 Z 4 hat die Versicherungsanstalt für Eisenbahnen und Bergbau einen eigenen Rechenkreis als Teil ihres Rechnungsabschlusses einzurichten, der eine Zuordnung der für die Erfüllung dieser Aufgaben erforderlichen Aufwände sowie der damit verbundenen Erträge und der Ausgleichszahlungen gemäß Abs. 3c der ÖBBHolding AG oder deren Rechtsnachfolger eindeutig ermöglicht und im Zuge des jährlichen Rechnungsabschlusses eine eigene Erfolgsrechnung für diesen Aufgabenbereich zu erstellen.
 (3c) Der vom Bund gemäß Abs. 3 der Versicherungsanstalt für Eisenbahnen und Bergbau nicht abgegoltene Teil ihrer Aufwände ist durch die ÖBBHolding AG oder deren Rechtsnachfolger auszugleichen, wobei die ÖBBHolding AG diesen Aufwand von den betroffenen Gesellschaften ersetzt erhält. Dazu hat die ÖBBHolding AG oder deren Rechtsnachfolger der Versicherungsanstalt für Eisenbahnen und Bergbau den Anteil am Beitragsaufkommen gemäß Abs. 3, der einem Beitragssatz von 0,8 vH entspricht, zum ersten Tag jeden Monats, beginnend mit 1. Jänner 2012, anzuweisen. Die ÖBBHolding AG oder deren Rechtsnachfolger hat diese Ausgleichzahlung, nach Abstimmung mit der Versicherungsanstalt für Eisenbahnen und Bergbau, entsprechend der Fälligkeit der Pflegegeldzahlungen zeitgerecht vorzufinanzieren und bereits die Auszahlung der am 1. Jänner 2012 fälligen Pflegegeldzahlungen zu gewährleisten. Diese Vorfinanzierung wird jeweils mit dem zum ersten Tag jeden Monats fälligen Anteil am Beitragsaufkommen gegenverrechnet.
 (3d) Die ÖBBHolding AG oder deren Rechtsnachfolger haben für den von ihnen an die Versicherungsanstalt für Eisenbahnen und Bergbau zu leistenden Aufwandsersatz keinen Anspruch gegenüber dem Bund.
 (4) Der Bund hat den Trägern der gesetzlichen Pensions- und Unfallversicherung und der Versicherungsanstalt für Eisenbahnen und Bergbau den nach Abs. 1 bis 3 gebührenden Kostenersatz monatlich im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
@@ -517,7 +580,7 @@ Für Personen nach
 - 16. Betreuungs- und Hilfsmaßnahmen sowie das Gesamtausmaß des festgestellten Pflegebedarfes
 - 17. Höhe des Betrages, der gemäß § 18 Abs. 2 an den Empfänger des Kostenersatzes ausbezahlt wird.
 (3) Die Bezirksverwaltungsbehörden, die Ämter der Landesregierungen, die Sozialhilfeverbände, der Fonds Soziales Wien, die Gemeinden, die Abgabenbehörden des Bundes, die öffentlichen und privaten Krankenanstalten, die Krankenfürsorgeanstalten, die privaten stationären Betreuungs- und Pflegeeinrichtungen sowie die gesetzlichen beruflichen Vertretungen der Rechtsanwälte sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfasst auch die Übermittlung von Daten im Sinne des Abs. 1.
-(4) Sind in Angelegenheiten nach diesem Bundesgesetz die im § 22 Abs. 1 Z 3 und 4 genannten Entscheidungsträger zuständig, so obliegen die Mitwirkung an der Berechnung und Zahlbarstellung des Pflegegeldes sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz der Bundesrechenzentrum GmbH.
+(4) Ist in Angelegenheiten nach diesem Bundesgesetz der in § 22 Abs. 1 Z 3 genannte Entscheidungsträger zuständig, so hat die Bundesrechenzentrum GmbH als Dienstleister gemäß § 4 Z 5 DSG 2000 an der Berechnung und Zahlbarstellung des Pflegegeldes sowie an der Durchführung von Verfahren nach diesem Bundesgesetz mitzuwirken.
 (5) Die Ämter der Landesregierungen, der Landesschulrat für Oberösterreich, die Österreichische Post AG, die Telekom Austria AG und die Österreichische Postbus AG sind verpflichtet, der Versicherungsanstalt öffentlich Bediensteter als Entscheidungsträger gemäß § 22 Abs. 1 Z 3 sowie der Pensionsversicherungsanstalt als Entscheidungsträger gemäß § 22 Abs. 1 Z 5 sämtliche für die Übernahme der Pflegegeldfälle auf Grund des Bundesgesetzes BGBl. I Nr. 58/2011 erforderlichen Daten in elektronisch verwertbarer Form zeitgerecht zu überlassen.
 (6) Der Hauptverband der österreichischen Sozialversicherungsträger hat zur Feststellung der Voraussetzungen oder der Höhe einer pflegebezogenen Leistung der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung sowie für das damit im Zusammenhang stehende Kostenerstattungs- und Rückersatzverfahren den Ländern auf Anfrage folgende hiefür erforderliche Daten elektronisch durch eine Abfragemöglichkeit bei der Bundespflegegeld-Datenbank zur Verfügung zu stellen:
 - 1. Pflegegeldstufe, Anweisungsbetrag der Leistung und Anweisungsmonat,
@@ -559,7 +622,7 @@ Solche Projekte sind insbesondere:
 **7. ABSCHNITT**
 **Übertragener Wirkungsbereich**
 § 34. (1) Die Sozialversicherungsträger gemäß § 22 Abs. 1 Z 1, 2 und 5 haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen.
-(2) Der Entscheidungsträger gemäß § 22 Abs. 1 Z 3 und 7a hat die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Finanzen zu vollziehen.
+(2) Der Entscheidungsträger gemäß § 22 Abs. 1 Z 3 und 4 hat die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Finanzen zu vollziehen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12107030","since":"1993-07-01"} -->
@@ -706,6 +769,14 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (8) Der nach landesgesetzlichen Regelungen der Länder Niederösterreich, Salzburg, Steiermark, Tirol und Vorarlberg aus Anlass der Übernahme der Landespflegegeldfälle durch den Bund geleistete Vorschuss in Höhe des für Dezember 2011 ausbezahlten Pflegegeldes gebührt anstelle des verhältnismäßigen Teiles des Pflegegeldes gemäß § 9 Abs. 3 für den Kalendermonat, in dem der Anspruch auf Pflegegeld erlischt. Der Bund hat den Ländern Niederösterreich, Salzburg, Steiermark, Tirol und Vorarlberg den Aufwand für diese Vorschusszahlung zu ersetzen.
 (9) Für Personen gemäß § 3 Abs. 1 Z 5 lit. c und Z 6 lit. c, die im Dezember 2011 ein Pflegegeld beziehen und bei denen der Leistungsanspruch am 31. Dezember 2011 aufrecht ist, ist von dem mit Ablauf des 31. Dezember 2011 zuständigen Entscheidungsträger ein Vorschuss an Pflegegeld zu leisten. Dieser Vorschuss gebührt anstelle des verhältnismäßigen Teiles des Pflegegeldes gemäß § 9 Abs. 3 für den Kalendermonat, in dem der Anspruch auf Pflegegeld erlischt. Die Vorschusszahlung ist in der Höhe des für Dezember 2011 ausbezahlten Pflegegeldes spätestens am 1. Jänner 2012 zu leisten. Alle auf das Pflegegeld anzuwendenden Bestimmungen mit Ausnahme des § 12 gelten auch für die Vorschusszahlung.
 (10) Auf ein Pflegegeld, das Personen zum 31. Dezember 2011 auf Grund landesgesetzlicher Vorschriften zur Vermeidung einer sozialen Härte geleistet wird, sowie auf Anträge in anhängigen Verfahren, die bis zu diesem Zeitpunkt gestellt werden, sind Abs. 1 bis 4 sinngemäß anzuwenden.
+
+## § 48d
+<!-- {"label":"§ 48d","id":"NOR40154084","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+
+**Übergangsbestimmung zur Novelle BGBl. I Nr. 138/2013**
+§ 48d. (1) Für Personen gemäß § 3 Z 1 lit. e und g, Z 5 lit. a, b und d, Z 6 lit. a und b sowie Z 8, die im Dezember 2013 ein Pflegegeld beziehen und bei denen der Leistungsanspruch am 31. Dezember 2013 aufrecht ist, ist ein Vorschuss an Pflegegeld zu leisten. Dieser Vorschuss gebührt anstelle des verhältnismäßigen Teiles des Pflegegeldes gemäß § 9 Abs. 3 für den Kalendermonat, in dem der Anspruch auf Pflegegeld erlischt. Die Vorschusszahlung ist in der Höhe des für Dezember 2013 ausbezahlten Pflegegeldes spätestens am 1. Jänner 2014 flüssig zu machen. Alle auf das Pflegegeld anzuwendenden Bestimmungen mit Ausnahme des § 12 gelten auch für die Vorschusszahlung. § 21c Abs. 6 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
+(2) Die Vorschriften des 3b. Abschnittes zur Familienhospizkarenz sind nur dann anzuwenden, wenn die Familienhospizkarenz ab dem 1. Jänner 2014 beginnt.
+(3) Die Vorschriften des 3b. Abschnittes treten hinsichtlich der Bediensteten der Länder, Gemeinden und Gemeindeverbände (Art. 21 B-VG) mit dem Ende der laufenden Finanzausgleichsperiode außer Kraft.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40154079","since":"2013-07-31","amended_by":"BGBl. I Nr. 138/2013"} -->
