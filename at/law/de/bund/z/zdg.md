@@ -29,7 +29,7 @@ language_status: "official"
 - 3. Zivildienstpflichtige, deren Zivildienstpflicht durch die Zivildienstkommission oder Zivildienstoberkommission verfügt wurde, haben unbeschadet der Anrechnungsbestimmungen des § 7 Abs. 2 eine Dienstzeit von acht Monaten zu leisten.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40068138","since":"2005-10-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 2a","id":"NOR40154819","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Zivildienstserviceagentur**
 § 2a. (1) Zur Wahrnehmung der Aufgaben auf dem Gebiet der Zivildienstverwaltung wird die Zivildienstserviceagentur in Unterordnung unter den Bundesminister für Inneres errichtet. Der Zivildienstserviceagentur obliegt die Vollziehung dieses Bundesgesetzes, soweit in diesem Bundesgesetz nicht abweichende Regelungen getroffen werden.
@@ -84,7 +84,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (5) Zivildienstpflichtigen, für die nach dem 30. September 2005 eine Feststellung gemäß Abs. 4 getroffen wird, sind der Erwerb und der Besitz von verbotenen Waffen, Kriegsmaterial und genehmigungspflichtigen Schusswaffen sowie das Führen von Schusswaffen für die Dauer von 15 Jahren untersagt. Die Frist beginnt mit Eintritt der Zivildienstpflicht. Für Zwecke der Ausübung der Jagd, für Angehörige traditioneller Schützenvereinigungen sowie für Sportschützen können von der Landespolizeidirektion auf Antrag des Zivildienstpflichtigen in begründeten Fällen mit Bescheid Ausnahmen vom Verbot des Erwerbes und Besitzes genehmigungspflichtiger Waffen und vom Verbot des Führens von Schusswaffen erteilt werden.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40068146","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 5a","id":"NOR40154820","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 5a. (1) Das Recht, eine Zivildiensterklärung abzugeben, ist ausgeschlossen,
 - 1. wenn der Wehrpflichtige wegen einer mit Vorsatz begangenen gerichtlich strafbaren Handlung, bei der Waffengewalt gegen Menschen angewendet oder angedroht wurde oder die im Zusammenhang mit Waffen oder Sprengstoff begangen wurde, zu einer Freiheitsstrafe von mehr als sechs Monaten rechtskräftig verurteilt wurde, es sei denn, daß die Verurteilung getilgt ist oder der Beschränkung der Auskunft aus dem Strafregister unterliegt. Eine Anwendung oder Androhung von Waffengewalt nach dieser Bestimmung liegt vor, wenn dabei eine Waffe im Sinne des § 1 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, oder ein anderes gleichwertiges Mittel verwendet wurde, oder
@@ -127,12 +127,12 @@ zu leisten.
 - 2. als Einsatz gemäß § 8a Abs. 6 zu leisten.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40136849","since":"2012-04-01","amended_by":"BGBl. I Nr. 14/2012"} -->
+<!-- {"label":"§ 6b","id":"NOR40141477","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
 
 **Erlöschen der Zivildienstpflicht nach Ableistung des ordentlichen Zivildienstes**
 § 6b. (1) Der Zivildienstpflichtige kann nach Ableistung des ordentlichen Zivildienstes einmalig das Erlöschen seiner Zivildienstpflicht beantragen, um Dienst als
 - 1. Organ des öffentlichen Sicherheitsdienstes gemäß § 5 Abs. 2 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, oder
-- 2. Bediensteter des rechtskundigen Dienstes beim Bundesasylamt, der gemäß § 58 Abs. 7 des Asylgesetzes 2005, BGBl I Nr. 100/2005, zur Ausübung exekutivdienstlicher Befehls- und Zwangsgewalt ermächtigt ist, oder
+- 2. Bediensteter des rechtskundigen Dienstes beim Bundesamt für Fremdenwesen und Asyl, der gemäß § 58 Abs. 7 des Asylgesetzes 2005, BGBl I Nr. 100/2005, zur Ausübung exekutivdienstlicher Befehls- und Zwangsgewalt ermächtigt ist, oder
 - 3. Soldat, der dem Bundesheer auf Grund eines Dienstverhältnisses oder als Präsenz- oder Ausbildungsdienstleistender angehört, oder
 - 4. Angehöriger eines sonstigen Wachkörpers oder
 - 5. sonstiger öffentlich Bediensteter, zu dessen Dienstausübung das Führen einer Schusswaffe erforderlich ist,
@@ -155,7 +155,7 @@ versehen zu können. Dazu muss er glaubhaft machen, dass er Dienst in einer von 
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 106/2005)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40154844","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40154845","since":"2014-01-01","amended_by":"BGBl. I Nr. 163/2013"} -->
 
 § 8. (1) Der Zivildienstpflichtige ist von der Zivildienstserviceagentur einer gemäß § 4 anerkannten Einrichtung zur Leistung des ordentlichen Zivildienstes durch Bescheid zuzuweisen. Hierbei ist die Zivildienstserviceagentur ermächtigt, soweit Erfordernisse im Bereich des Rettungswesens, der Sozial- und Behindertenhilfe und der Katastrophenhilfe dies notwendig machen, an Einrichtungen aus diesen Bereichen bevorzugt zuzuweisen. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
 (2) Zivildienstpflichtige, die zum ordentlichen Zivildienst zugewiesen werden sollen, haben einen Anspruch darauf, dass der Zuweisungsbescheid von der Zivildienstserviceagentur spätestens sechs Wochen vor dem Tag des vorgesehenen Dienstantrittes genehmigt wird, es sei denn, die Einhaltung dieser Frist wäre nicht mit dem Zweck des Einsatzes vereinbar. Der Bescheid ist unverzüglich mit Zustellnachweis zuzustellen. Die Genehmigung des Zuweisungsbescheides durch die Zivildienstserviceagentur ist bis zu drei Werktage vor dem Tag des vorgesehenen Dienstantritts zulässig, sofern der Zivildienstpflichtige zugestimmt hat und mit der Auszahlung der ihm für den ersten Monat der Dienstleistung gebührenden Pauschalvergütung an dem dem Dienstantritt folgenden Monatsersten einverstanden ist.
@@ -511,7 +511,7 @@ Zuschlag: € 144,00)
 (3) In besonderen Härtefällen ist § 56 HGG auf Zivildienstleistende anzuwenden. Nach der Entscheidung durch das Heerespersonalamt erfolgt die Ausgleichsleistung durch die Zivildienstserviceagentur.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40068176","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 31","id":"NOR40154822","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 31. (1) Dem Zivildienstpflichtigen sind die notwendigen Fahrtkosten für folgende Reisen zu ersetzen:
 - 1. Bei Antritt des Zivildienstes die Anreise von der Wohnung oder Arbeitsstelle des Zivildienstpflichtigen im Inland, sofern aber diese im Ausland gelegen sind, von der Staatsgrenze zur Einrichtung (Dienstverrichtungsstelle),
@@ -537,7 +537,7 @@ Zuschlag: € 144,00)
 Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40154850","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40155173","since":"2014-01-01","amended_by":"BGBl. I Nr. 163/2013"} -->
 
 § 32. (1) Die nach den § 31 Abs. 1 Z 1 bis 7 und Abs. 8 gebührenden Beträge sind vom Bund zu tragen. Die Zivildienstserviceagentur hat sie zu berechnen, zahlbar zu stellen, auszuzahlen und zu verrechnen. Auf Verlangen der Zivildienstserviceagentur ist der Rechtsträger der Einrichtung verpflichtet, die Auszahlung durchzuführen.
 (2) Die Pauschalvergütung (Grundvergütung und Zuschläge) ist bis zum 15. jeden Monats auszuzahlen. § 54 Abs. 1 bis 5 HGG 2001 ist anzuwenden.
@@ -561,7 +561,7 @@ Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 (2) Der Zivildienstserviceagentur obliegen die An- und Abmeldungen der Zivildienstpflichtigen gemäß § 33 ASVG. Eine rückwirkende An- oder Abmeldung eines Zivildienstpflichtigen durch die Zivildienstserviceagentur ist nur zulässig, wenn eine rechtzeitige An- oder Abmeldung auf Grund von Verfahren nach diesem Bundesgesetz nicht möglich war.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40154851","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 34","id":"NOR40154852","since":"2014-01-01","amended_by":"BGBl. I Nr. 163/2013"} -->
 
 § 34. (1) Der Zivildienstpflichtige, der
 - 1. einen ordentlichen Zivildienst oder
@@ -594,7 +594,7 @@ leistet, hat für die Dauer eines solchen Dienstes Anspruch auf Entschädigung o
 § 36. Im Falle des Ablebens eines Zivildienstleistenden in Ausübung seines Dienstes trägt der Bund die notwendigen Bestattungskosten sowie die notwendigen Kosten einer Überführung des verstorbenen Zivildienstleistenden vom Ort seines Ablebens zu dem im Inland liegenden Ort der Bestattung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40076125","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
+<!-- {"label":"§ 37","id":"NOR40154824","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 37. (1) Jeder Zivildienstpflichtige ist berechtigt, vor, während oder nach der Leistung des Zivildienstes beim Zivildienstbeschwerderat in allen mit seiner Zivildienstpflicht zusammenhängenden Belangen Beschwerde zu führen (außerordentliche Beschwerde), wenn die vorangegangene Streitschlichtung bei der Schlichtungsstelle gemäß § 55 Abs. 4 erfolglos geblieben ist.
 (1a) Das Recht zur Einbringung einer Beschwerde gemäß Abs. 1 erlischt ein Jahr nach Kenntnis des Beschwerdegrundes durch den Beschwerdeführer, jedenfalls aber zwei Jahre nach Wegfall des Beschwerdegrundes.
@@ -716,7 +716,7 @@ zu wählen.
 (2) Liegt der Sitz des Rechtsträgers im Ausland, so bestimmt sich die Zuständigkeit für eine Klage gegen ihn nach dem Ort, an dem sich die Geschäftsleitung befindet.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40122099","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40154825","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Abschnitt VII**
 **Zivildienstbeschwerderat**
@@ -727,25 +727,25 @@ zu wählen.
 (Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 83/2010)
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40068470","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 44","id":"NOR40154826","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 44. (1) Der Zivildienstbeschwerderat besteht aus dem Vorsitzenden, seinen Stellvertretern und der erforderlichen Anzahl der weiteren Mitglieder. Die Mitglieder des Zivildienstbeschwerderates sind unter Bedachtnahme auf die Bestimmungen über die Zusammensetzung der Senate (§ 47) vom Bundespräsidenten über Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers (Art. 67 Abs. 1 B-VG) für eine Funktionsperiode von drei Jahren zu bestellen.
 (2) Scheiden Mitglieder während der Funktionsperiode aus oder kann mit den bestellten Mitgliedern nicht das Auslangen gefunden werden, so sind, für den Rest der Funktionsperiode neue Mitglieder zu bestellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40068471","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 45","id":"NOR40154827","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 45. (1) Der Vorsitzende des Zivildienstbeschwerderates sowie dessen Stellvertreter müssen dem Richterstand angehören und zum Zeitpunkt ihrer Ernennung das Richteramt aktiv ausüben.
 (2) Zu Mitgliedern des Zivildienstbeschwerderates dürfen nur Personen ernannt werden, die das aktive Wahlrecht zum Nationalrat besitzen.
 (3) Die Mitgliedschaft zum Zivildienstbeschwerderat endet mit dem Ablauf der Bestellungsdauer, dem Verlust des aktiven Wahlrechtes zum Nationalrat oder dem dem Zivildienstbeschwerderat gegenüber schriftlich erklärten Verzicht auf die Mitgliedschaft.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40068472","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 46","id":"NOR40154828","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 46. Die Mitglieder des Zivildienstbeschwerderates sind in Ausübung ihres Amtes an keine Weisungen gebunden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40068473","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 47","id":"NOR40154829","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 47. (1) Der Zivildienstbeschwerderat beschließt in Senaten.
 (2) Jedes Mitglied des Zivildienstbeschwerderates kann mehreren Senaten angehören.
@@ -758,43 +758,43 @@ zu wählen.
 (5) Die Vorschläge nach Abs. 3 Z 3 und 4 sind dem Bundesminister für Inneres zu erstatten. Bei der Bestellung nach Abs. 3 Z 1 ist auf § 63a Abs. 2 des Richterdienstgesetzes 1961, BGBl. Nr. 305, Bedacht zu nehmen. Sofern die in Abs. 3 Z 3 und 4 genannten Stellen der Aufforderung, Ratsmitglieder vorzuschlagen, nicht binnen acht Wochen nachkommen, entfällt für die betreffende Funktionsperiode ihr Vorschlagsrecht.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40122100","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 48","id":"NOR40154830","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 48. (1) Zu einem Beschluß ist die Anwesenheit des Vorsitzenden, des Berichterstatters und dreier weiterer stimmberechtigter Senatsmitglieder erforderlich.
 (2) Ein Beschluß bedarf der Mehrheit der abgegebenen Stimmen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
 (3) Der Vorsitzende des Zivildienstbeschwerderates kann die Beratung und Beschlussfassung in Fällen, in denen nach dem begründeten Beschlussantrag des Berichterstatters eine einhellige Beschlussfassung zu erwarten ist, durch Einholung der Zustimmung der anderen Senatsmitglieder im Umlaufweg ersetzen. Bei Entscheidungen im Umlaufweg ist Einstimmigkeit erforderlich. Die Zustimmung kann nur schriftlich erteilt werden. Das Ergebnis der Entscheidungsfindung im Umlaufweg ist den Senatsmitgliedern bekanntzugeben.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40068474","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 49","id":"NOR40154831","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 49. (1) Der Vorsitzende des Zivildienstbeschwerderates hat vor Ende jeden Kalenderjahres für die Dauer des folgenden Kalenderjahres die Senate zusammenzusetzen und die Geschäfte unter die Senate zu verteilen. Zugleich hat er die Reihenfolge zu bestimmen, in der die übrigen Ratsmitglieder bei Verhinderung eines Senatsmitgliedes in die Senate eintreten. Der Vorsitzende hat im Falle der Notwendigkeit auch Änderungen der Geschäftseinteilung während des laufenden Kalenderjahres vorzunehmen.
 (2) Im Falle der Verhinderung des Vorsitzenden hat die Aufgaben nach Abs. 1 der dem Lebensalter nach älteste Stellvertreter zu übernehmen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40068475","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 50","id":"NOR40154832","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 50. Die Beistellung der sachlichen und personellen Erfordernisse sowie die Führung der Geschäfte des Zivildienstbeschwerderates obliegen dem Bundesministerium für Inneres.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40068477","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 51","id":"NOR40154833","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 51. (1) Der Senatsvorsitzende und der Berichterstatter haben Anspruch auf Vergütung der Reise(Fahrt)Auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Der Senatsvorsitzende hat ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung. Dem Vorsitzenden des Zivildienstbeschwerderates und seinem an Jahren ältesten Stellvertreter steht für den mit der Leitung des Zivildienstbeschwerderates verbundenen notwendigen Zeit- und Arbeitsaufwand eine Pauschalvergütung zu. Die Vergütungen für Zeit- und Arbeitsaufwand sind vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
 (2) Die übrigen Ratsmitglieder haben Anspruch auf Vergütung der Reise(Fahrt)auslagen, wie sie einem auf Dienstreise befindlichen Bundesbeamten der Gebührenstufe 3 nach der Reisegebührenvorschrift 1955 zusteht. Ferner haben sie für die Teilnahme an einem Verhandlungs- bzw. Sitzungstag Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Sitzungsgebühr, die vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen ist. Darüber hinaus gebührt ihnen eine Entschädigung für Zeitversäumnis nach dem Gebührenanspruchsgesetz 1975 (GebAG), BGBl. Nr. 136, wie sie Vertrauenspersonen in den im Geschwornen- und Schöffenlistengesetz zur Bildung der Jahreslisten berufenen Kommissionen zusteht.
 (3) Über die Ansprüche nach Abs. 1 und 2 hat der Bundesminister für Inneres zu entscheiden. Die Auszahlung der Vergütungen obliegt der Zivildienstserviceagentur.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12063507","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 52","id":"NOR40154834","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 52. (1) Die Ratsmitglieder sind zur Amtsverschwiegenheit verpflichtet.
 (2) Ratsmitglieder, die ihr Amt pflichtwidrig versehen oder zweimal unentschuldigt Sitzungen fernbleiben, sind vom Bundespräsidenten über Vorschlag der Bundesregierung oder des von ihr ermächtigten Bundesministers (Art. 67 Abs. 1 B-VG) ihres Amtes zu entheben.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40122101","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 53","id":"NOR40154835","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 53. Die Bezirksverwaltungsbehörden haben auf Ersuchen des Zivildienstbeschwerderates in den Fällen des § 43 Abs. 2 Z 2 mittelbare Beweisaufnahmen und Erhebungen (§ 55 Abs. 1 AVG) durchzuführen, soweit dies für die Empfehlung nach § 37 Abs. 2 erforderlich ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40068479","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 54","id":"NOR40154836","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 54. (1) Die Bundesregierung hat für den Zivildienstbeschwerderat eine Geschäftsordnung zu erlassen, in der vor allem nähere Bestimmungen über die Aufgaben des Berichterstatters und des Vorsitzenden sowie über die Einladungen zu den Ratssitzungen zu treffen sind.
 (2) Der Vorsitzende des Zivildienstbeschwerderates hat jährlich bis spätestens 15. März des darauffolgenden Jahres dem Bundesminister für Inneres einen Bericht über die Tätigkeit des Zivildienstbeschwerderates im abgelaufenen Kalenderjahr zu erstatten. In diesem sind allenfalls auch Anregungen für Änderungen des Zivildienstgesetzes oder der Geschäftsordnung des Zivildienstbeschwerderates zu geben.
@@ -827,7 +827,7 @@ zu wählen.
 (2) Der Bundesminister für Inneres hat dem Nationalrat erstmals im Jahre 1993 und in der Folge jeweils nach drei Jahren über den Zivildienst und die mit ihm zusammenhängende finanzielle Gebarung in den abgelaufenen drei Kalenderjahren Bericht zu erstatten. Dieser Bericht ist bis spätestens 15. April des dem Berichtszeitraum folgenden Jahres vorzulegen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40139144","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 57a","id":"NOR40154838","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Abschnitt IXa**
 **Verwendung personenbezogener Daten**
@@ -866,7 +866,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (2) Ebenso ist zu bestrafen, wer sich durch grobe Täuschung über Tatsachen, insbesondere durch Vortäuschen gänzlicher oder teilweiser Dienstuntauglichkeit, dem Zivildienst für immer oder dem Einsatz bei einem außerordentlichen Notstand zu entziehen sucht.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40122104","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 60","id":"NOR40154839","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Verwaltungsübertretungen**
 § 60. Wer der Zuweisung zu einer Einrichtung im Rahmen des ordentlichen Zivildienstes länger als 30 Tage oder der Zuweisung im Rahmen des außerordentlichen Zivildienstes länger als acht Tage nicht Folge leistet, begeht, sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen, oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
@@ -923,7 +923,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (3) Abs. 1 und 2 sind nicht anzuwenden, wenn die Zuwiderhandlung von einem Organ des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbandes begangen wurde. Besteht der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat die Bezirksverwaltungsbehörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 Abs. 1 erster Satz des B-VG), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40122108","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 70","id":"NOR40154840","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 **Subsidiaritätsklausel**
 § 70. Eine Verwaltungsübertretung nach den §§ 60 bis 68 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
@@ -982,7 +982,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (2) Die in Abs. 1 genannten Wehrpflichtigen sind vom Bundesminister für Landesverteidigung über die neuerliche Möglichkeit der Abgabe einer Zivildiensterklärung rechtzeitig in Kenntnis zu setzen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40124648","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 76b","id":"NOR40154841","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
 § 76b. (1) Für Zivildienstleistende, die ihren Zivildienst vor dem 1. März 1997 antreten, dauert der ordentliche Zivildienst elf Monate. § 23a gilt in diesen Fällen mit der Maßgabe, daß das Ausmaß der Dienstfreistellung eine Woche beträgt.
 (2) § 2 Abs. 2 und 4 zweiter Satz sowie § 76a sind auch auf vor dem 1. Jänner 1997 eingebrachte Zivildiensterklärungen anzuwenden.
