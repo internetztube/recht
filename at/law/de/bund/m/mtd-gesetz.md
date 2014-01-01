@@ -81,7 +81,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 § 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag von der auf Grund des Hauptwohnsitzes zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40155756","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 6b","id":"NOR40155758","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Zulassung zur Berufsausübung - EWR**
 § 6b. (1) Qualifikationsnachweise in den gehobenen medizinisch-technischen Diensten, die einem (einer) Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
@@ -110,7 +110,7 @@ vorzulegen. Über eine Änderung des Wohnsitzes oder des (der) Zustellungsbevoll
 vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulassungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR40130002","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 6c","id":"NOR40155780","since":"2014-01-01"} -->
 
 **Anpassungslehrgang**
 § 6c. (1) Ein Anpassungslehrgang gemäß § 6b Abs. 5
@@ -128,7 +128,7 @@ vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulas
 sind.
 
 ## § 6d
-<!-- {"label":"§ 6d","id":"NOR40130003","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 6d","id":"NOR40155781","since":"2014-01-01"} -->
 
 **Eignungsprüfung**
 § 6d. (1) Eine Eignungsprüfung gemäß § 6b Abs. 5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des (der) Antragstellers(-in) betreffende Prüfung an einer entsprechenden medizinisch-technischen Akademie oder einem entsprechenden Fachhochschul-Bachelorstudiengang gemäß § 3 Abs. 4, mit der die Fähigkeit des (der) Antragstellers(-in), in Österreich den entsprechenden gehobenen medizinisch-technischen Dienst auszuüben, vom (von der) Direktor(in) einer entsprechenden medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen vom jeweiligen Kollegium beurteilt wird.
@@ -138,7 +138,7 @@ sind.
 durchzuführen.
 
 ## § 6e
-<!-- {"label":"§ 6e","id":"NOR40130004","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 6e","id":"NOR40155782","since":"2014-01-01"} -->
 
 **Beurteilung, Bestätigung und Berichte**
 § 6e. (1) Die Leistungen im Rahmen des Anpassungslehrgangs bzw. der Prüfungserfolg im Rahmen der Eignungsprüfung sind mit den Beurteilungsstufen
@@ -168,7 +168,7 @@ sofern dieser Tätigkeit eine Meldung gemäß § 7a Abs. 2 zugrunde liegt.
 (5) Der logopädisch-phoniatrisch-audiologische Dienst darf auch im Dienstverhältnis zu freiberuflich tätigen Zahnärzten (Zahnärztinnen) ausgeübt werden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40078427","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 7a","id":"NOR40150071","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Freiberufliche Berufsausübung**
 § 7a. (1) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen. Die freiberufliche Berufsausübung darf auch in Zusammenarbeit mit anderen gehobenen medizinisch-technischen Diensten oder sonstigen Angehörigen von Gesundheitsberufen erfolgen.
@@ -177,7 +177,7 @@ sofern dieser Tätigkeit eine Meldung gemäß § 7a Abs. 2 zugrunde liegt.
 - 2. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates, die bzw. der nicht älter als drei Monate ist, und
 - 3. ein ärztliches Zeugnis über die gesundheitliche Eignung, das nicht älter als drei Monate ist.
 (3) Anlässlich der Meldung gemäß Abs. 2 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 12 einzuleiten.
-(4) Gegen eine Untersagung gemäß Abs. 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 (5) Die freiberufliche Tätigkeit darf aufgenommen werden, sobald die Meldung gemäß Abs. 2 bei der Bezirksverwaltungsbehörde eingelangt ist.
 
 ## § 7b
@@ -205,7 +205,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 (7) Für die vorübergehende Erbringung von Dienstleistungen in einem gehobenen medizinisch-technischen Dienst gemäß § 8a ist die Begründung eines Berufssitzes in Österreich nicht erforderlich.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40097355","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 8a","id":"NOR40150072","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
 § 8a. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die einen gehobenen medizinisch-technischen Dienst in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen des entsprechenden gehobenen medizinisch-technischen Dienstes in Österreich zu erbringen.
@@ -216,7 +216,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 (3) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn der (die) Dienstleistungserbringer(in) beabsichtigt, während des betreffenden Jahres vorübergehend Dienstleistungen des gehobenen medizinisch-technischen Dienstes zu erbringen. Bei wesentlichen Änderungen gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden ergänzenden Urkunden vorzulegen.
 (4) Vor Aufnahme der vorübergehenden Dienstleistung hat der (die) Landeshauptmann(-frau) zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit des (der) Dienstleistungsempfängers(-in) auf Grund mangelnder Berufsqualifikation des (der) Dienstleistungserbringers(-in) dessen (deren) Qualifikation nachzuprüfen.
 (5) Der (Die) Landeshauptmann(-frau) hat innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 den (die) Dienstleistungserbringer(in) über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 4 und deren Ergebnis bzw. bei Verzögerung der Entscheidung über die Gründe für die Verzögerung sowie über den Zeitplan für die Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 4 hat spätestens innerhalb von zwei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(6) Ergibt die Nachprüfung gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation des (der) Dienstleistungserbringers(-in) und der für die Ausübung der entsprechenden Tätigkeiten nach diesem Bundesgesetz erforderlichen Qualifikation besteht, der die Gesundheit des (der) Dienstleistungsempfängers(-in) gefährden könnte, hat der (die) Landeshauptmann(-frau) dem (der) Dienstleistungserbringer(in) die Möglichkeit zu geben, innerhalb eines Monats ab Zustellung der Entscheidung im Rahmen einer Eignungsprüfung (§ 6d) die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann der (die) Dienstleistungserbringer(in) die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat der (die) Landeshauptmann(-frau) diesem (dieser) die vorübergehende Erbringung von Dienstleistungen im entsprechenden gehobenen medizinisch-technischen Dienst mit Bescheid zu untersagen. Gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
+(6) Ergibt die Nachprüfung gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation des (der) Dienstleistungserbringers(-in) und der für die Ausübung der entsprechenden Tätigkeiten nach diesem Bundesgesetz erforderlichen Qualifikation besteht, der die Gesundheit des (der) Dienstleistungsempfängers(-in) gefährden könnte, hat der (die) Landeshauptmann(-frau) dem (der) Dienstleistungserbringer(in) die Möglichkeit zu geben, innerhalb eines Monats ab Zustellung der Entscheidung im Rahmen einer Eignungsprüfung (§ 6d) die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann der (die) Dienstleistungserbringer(in) die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat der (die) Landeshauptmann(-frau) diesem (dieser) die vorübergehende Erbringung von Dienstleistungen im entsprechenden gehobenen medizinisch-technischen Dienst mit Bescheid zu untersagen.
 (7) Die Erbringung der vorübergehenden Dienstleistung darf nach positiver Entscheidung des (der) Landeshauptmanns(-frau) oder nach Ablauf der in Abs. 5 und 6 angeführten Fristen aufgenommen werden.
 (8) Dienstleistungserbringer(innen)
 - 1. unterliegen bei Erbringung der Dienstleistung den für in Österreich zur Berufsausübung berechtigte Angehörigen der gehobenen medizinisch-technischen Dienste geltenden Berufspflichten und
@@ -233,7 +233,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 (2) Studierende in Ausbildung zu einem gehobenen medizinisch-technischen Dienst sind nur zur unselbständigen Durchführung der entsprechenden fachlich-methodischen Kompetenzen ihres Berufsbildes unter Anleitung und Aufsicht einer fachkompetenten Person berechtigt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40066114","since":"2005-07-06","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40150073","since":"2014-01-01"} -->
 
 **Fortbildung bei Ausbildung im Ausland**
 § 9. (1) Personen, die eine außerhalb Österreichs erworbene Urkunde über eine abgeschlossene Ausbildung in einem gehobenen medizinischtechnischen Dienst besitzen, die nicht gemäß § 3 zur Berufsausübung berechtigt, dürfen zur Fortbildung eine unselbständige Tätigkeit in dem entsprechenden gehobenen medizinisch-technischen Dienst mit Bewilligung des Landeshauptmannes bis zur Höchstdauer von zwei Jahren ausüben.
@@ -330,7 +330,7 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 (3) Die fachspezifische und organisatorische Leitung einschließlich der Dienstaufsicht obliegt einem(einer) hiefür fachlich und pädagogisch geeigneten Direktor(in), der(die) die Berufsberechtigung zur Ausübung des jeweiligen gehobenen medizinisch-technischen Dienstes besitzt und über die notwendige Berufserfahrung verfügt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12136580","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 15","id":"NOR40150075","since":"2014-01-01"} -->
 
 § 15. (1) Die Errichtung und Führung einer medizinisch-technischen Akademie bedarf der Bewilligung des Landeshauptmannes.
 (2) Die Bewilligung gemäß Abs. 1 darf nur erteilt werden, wenn
@@ -369,7 +369,7 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 327/1996)
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40078431","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 17a","id":"NOR40150076","since":"2014-01-01"} -->
 
 **Ausschluß von der Ausbildung**
 § 17a. (1) Studierende können vom weiteren Besuch der jeweiligen medizinisch-technischen Akademie ausgeschlossen werden, wenn sie sich aus folgenden Gründen während der Ausbildung zur Ausübung des jeweiligen gehobenen medizinisch-technischen Dienstes als untauglich erweisen:
@@ -620,7 +620,7 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 § 25. Die näheren Bestimmungen über die fachliche Eignung der erforderlichen Lehrer(Lehrerinnen) und des sonstigen Personals, über den Lehrplan, Schülerhöchstzahlen und den Betrieb der medizinischtechnischen Akademien sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung festzulegen. Hiebei sind insbesondere auch die Ausbildungsbedingungen festzulegen. Die Ausbildungszeit ist so zu begrenzen, daß sie die jeweils gesetzlich festgelegte Normalarbeitszeit nicht überschreitet.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12139612","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 26","id":"NOR40150077","since":"2014-01-01"} -->
 
 **Anrechnung**
 § 26. (1) Prüfungen oder Praktika, die in Österreich innerhalb der letzten zehn Jahre im Rahmen einer Ausbildung
@@ -653,14 +653,14 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 § 29. Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung nähere Richtlinien über die Durchführung der Prüfungen, die Wertung der Prüfungsergebnisse, über die Voraussetzungen, unter denen eine Prüfung oder ein Ausbildungsjahr wiederholt werden kann, über die Zusammensetzung der Prüfungskommission sowie über die Form und den Inhalt der auszustellenden Zeugnisse und Diplome zu erlassen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12136581","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 30","id":"NOR40150078","since":"2014-01-01"} -->
 
 **Akademieordnung**
 § 30. (1) Die Leitung der medizinisch-technischen Akademie hat den im Rahmen der Ausbildung durchzuführenden Dienst und Unterrichtsbetrieb durch eine Akademieordnung festzulegen und für deren Einhaltung zu sorgen.
 (2) Die Akademieordnung ist vor Aufnahme des Akademiebetriebes dem Landeshauptmann zur Genehmigung vorzulegen. Wird die Genehmigung innerhalb eines Zeitraumes von drei Monaten nicht untersagt, gilt sie als erteilt. Eine Berufung gegen die Entscheidung des Landeshauptmannes ist unzulässig.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12136582","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 31","id":"NOR40150079","since":"2014-01-01"} -->
 
 **3. Abschnitt**
 **Fort- und Sonderausbildung**
@@ -671,7 +671,7 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 (4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Lehrkurse gemäß Abs. 1 unter Bedachtnahme auf die zu vermittelnden Kenntnisse und auf einen geordneten, zweckmäßigen Kursbetrieb erlassen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12139614","since":"1996-07-01","amended_by":"BGBl. Nr. 327/1996"} -->
+<!-- {"label":"§ 32","id":"NOR40150080","since":"2014-01-01"} -->
 
 **Sonderausbildung**
 § 32. (1) Für Personen, die gemäß § 3 zur Ausübung eines medizinisch-technischen Dienstes berechtigt sind, sind zur Erlangung zusätzlicher erforderlicher Kenntnisse, Fähigkeiten und Fertigkeiten für die Ausübung von
@@ -706,7 +706,7 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 - 2. der Rechtsträger der Schule dies bis längstens 1. März 1993 dem Landeshauptmann unter Vorlage des Bewilligungsbescheides eines diesem Bundesgesetz entsprechenden Lehrplanes und Angabe des(der) Direktors(Direktorin) und des(der) medizinischwissenschaftlichen Leiters(Leiterin) anzeigt.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"NOR40097358","since":"2008-07-01","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 34a","id":"NOR40155790","since":"2014-01-01"} -->
 
 § 34a. (1) Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 7/2004 anhängigen Verfahren gemäß § 5 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 (2) Die zum Ablauf des 30. Juni 2008 anhängigen Verfahren gemäß § 6 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
@@ -718,7 +718,7 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 § 34b. Ausbildungen an medizinisch-technischen Akademien, die vor dem 1. Jänner 2019 begonnen werden, sind nach den vor diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40097359","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 35","id":"NOR40155791","since":"2014-01-01"} -->
 
 § 35. Mit der Vollziehung dieses Bundesgesetzes ist
 - 1. hinsichtlich § 3 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 der (die) Bundesminister(in) für Wissenschaft und Forschung,
@@ -726,7 +726,7 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 betraut.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR40155794","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 35a","id":"NOR40155795","since":"2014-01-01"} -->
 
 **Umsetzung von Unionsrecht**
 § 35a. Durch dieses Bundesgesetz werden
