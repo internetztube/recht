@@ -246,7 +246,8 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 <!-- {"label":"§ 13","id":"NOR40162455","since":"2014-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
-§ 13. In den Jahren 2011 bis 2014 sind Ausgaben für Aktivierungsbeihilfen gemäß § 37d AMSG, für Beihilfen bei Kurzarbeit gemäß § 37b AMSG und für Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG wie Ausgaben nach dem AlVG zu behandeln. In den Jahren 2013 und 2014 sind Ausgaben für Fachkräftestipendien gemäß § 34b AMSG wie Ausgaben nach dem AlVG zu behandeln. Für die Bedeckung von Aktivierungsbeihilfen gilt eine Obergrenze, die im Jahr 2012 76 Mio. € und in den übrigen Jahren jeweils 56 Mio. € beträgt. Für die Bedeckung von Fachkräftestipendien gilt eine Obergrenze von 25 Mio. € jährlich.
+§ 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind in den Jahren 2011 bis 2014 wie Ausgaben nach dem AlVG zu behandeln. Aktivierungsbeihilfen gemäß § 37d AMSG sind im Jahr 2012 bis zu einer Obergrenze von 76 Mio. € und im Jahr 2013 bis zu einer Obergrenze von 56 Mio. € wie Ausgaben nach dem AlVG zu behandeln. Fachkräftestipendien gemäß § 34b AMSG sind in den Jahren 2013 und 2014 bis zu einer Obergrenze von 25 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln.
+(2) (Anm.: tritt mit 1.7.2014 in Kraft)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40138049","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
