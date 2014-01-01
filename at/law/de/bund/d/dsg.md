@@ -13,7 +13,7 @@ language_status: "official"
 # Datenschutzgesetz
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12017601","since":"2000-01-01"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40139563","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Artikel 1**
 **(Verfassungsbestimmung)**
@@ -24,10 +24,10 @@ language_status: "official"
 - 1. das Recht auf Auskunft darüber, wer welche Daten über ihn verarbeitet, woher die Daten stammen, und wozu sie verwendet werden, insbesondere auch, an wen sie übermittelt werden;
 - 2. das Recht auf Richtigstellung unrichtiger Daten und das Recht auf Löschung unzulässigerweise verarbeiteter Daten.
 (4) Beschränkungen der Rechte nach Abs. 3 sind nur unter den in Abs. 2 genannten Voraussetzungen zulässig.
-(5) Gegen Rechtsträger, die in Formen des Privatrechts eingerichtet sind, ist, soweit sie nicht in Vollziehung der Gesetze tätig werden, das Grundrecht auf Datenschutz mit Ausnahme des Rechtes auf Auskunft auf dem Zivilrechtsweg geltend zu machen. In allen übrigen Fällen ist die Datenschutzkommission zur Entscheidung zuständig, es sei denn, daß Akte der Gesetzgebung oder der Gerichtsbarkeit betroffen sind.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 51/2012)
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12017602","since":"2000-01-01"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40150431","since":"2014-01-01"} -->
 
 **Zuständigkeit**
 § 2. (1) Bundessache ist die Gesetzgebung in Angelegenheiten des Schutzes personenbezogener Daten im automationsunterstützten Datenverkehr.
@@ -67,7 +67,7 @@ language_status: "official"
 - 15. „Niederlassung“: jede durch feste Einrichtungen an einem bestimmten Ort räumlich und funktional abgegrenzte Organisationseinheit mit oder ohne Rechtspersönlichkeit, die am Ort ihrer Einrichtung auch tatsächlich Tätigkeiten ausübt.
 
 ## Art. 2 § 5
-<!-- {"label":"Art. 2 § 5","id":"NOR12017605","since":"2000-01-01"} -->
+<!-- {"label":"Art. 2 § 5","id":"NOR40150432","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Öffentlicher und privater Bereich**
 § 5. (1) Datenanwendungen sind dem öffentlichen Bereich im Sinne dieses Bundesgesetzes zuzurechnen, wenn sie für Zwecke eines Auftraggebers des öffentlichen Bereichs (Abs. 2) durchgeführt werden.
@@ -147,7 +147,7 @@ language_status: "official"
 - 13. nicht auf Gewinn gerichtete Vereinigungen mit politischem, philosophischem, religiösem oder gewerkschaftlichem Tätigkeitszweck Daten, die Rückschlüsse auf die politische Meinung oder weltanschauliche Überzeugung natürlicher Personen zulassen, im Rahmen ihrer erlaubten Tätigkeit verarbeiten und es sich hiebei um Daten von Mitgliedern, Förderern oder sonstigen Personen handelt, die regelmäßig ihr Interesse für den Tätigkeitszweck der Vereinigung bekundet haben; diese Daten dürfen, sofern sich aus gesetzlichen Vorschriften nichts anderes ergibt, nur mit Zustimmung der Betroffenen an Dritte weitergegeben werden.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR12017610","since":"2000-01-01"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40150433","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Zulässigkeit der Überlassung von Daten zur Erbringung von Dienstleistungen**
 § 10. (1) Auftraggeber dürfen bei ihren Datenanwendungen Dienstleister in Anspruch nehmen, wenn diese ausreichende Gewähr für eine rechtmäßige und sichere Datenverwendung bieten. Der Auftraggeber hat mit dem Dienstleister die hiefür notwendigen Vereinbarungen zu treffen und sich von ihrer Einhaltung durch Einholung der erforderlichen Informationen über die vom Dienstleister tatsächlich getroffenen Maßnahmen zu überzeugen.
@@ -167,7 +167,7 @@ language_status: "official"
 (2) Vereinbarungen zwischen dem Auftraggeber und dem Dienstleister über die nähere Ausgestaltung der in Abs. 1 genannten Pflichten sind zum Zweck der Beweissicherung schriftlich festzuhalten.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40113704","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40150434","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Genehmigungsfreie Übermittlung und Überlassung von Daten in das Ausland**
 § 12. (1) Die Übermittlung und Überlassung von Daten an Empfänger in Vertragsstaaten des Europäischen Wirtschaftsraumes ist keinen Beschränkungen im Sinne des § 13 unterworfen. Dies gilt nicht für den Datenverkehr zwischen Auftraggebern des öffentlichen Bereichs in Angelegenheiten, die nicht dem Recht der Europäischen Gemeinschaften unterliegen.
@@ -190,7 +190,7 @@ notwendig und so dringlich ist, daß die gemäß § 13 erforderliche Genehmigung
 (5) Voraussetzung für die Zulässigkeit jeder Übermittlung oder Überlassung in das Ausland ist die Rechtmäßigkeit der Datenanwendung im Inland gemäß § 7. Bei Überlassungen ins Ausland muß darüber hinaus die schriftliche Zusage des ausländischen Dienstleisters an den inländischen Auftraggeber - oder in den Fällen des § 13 Abs. 5 an den inländischen Dienstleister - vorliegen, daß er die Dienstleisterpflichten gemäß § 11 Abs. 1 einhalten werde. Dies entfällt, wenn die Dienstleistung im Ausland in Rechtsvorschriften vorgesehen ist, die im innerstaatlichen Recht den Rang eines Gesetzes haben und unmittelbar anwendbar sind.
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR40113705","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR40150435","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Genehmigungspflichtige Übermittlung und Überlassung von Daten ins**
 **Ausland**
@@ -235,7 +235,7 @@ Diese Maßnahmen müssen unter Berücksichtigung des Standes der Technik und der
 (4) Unbeschadet des verfassungsrechtlichen Weisungsrechts darf einem Mitarbeiter aus der Verweigerung der Befolgung einer Anordnung zur Datenübermittlung wegen Verstoßes gegen die Bestimmungen dieses Bundesgesetzes kein Nachteil erwachsen.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40113706","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40150436","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **4. Abschnitt**
 **Publizität der Datenanwendungen**
@@ -245,7 +245,7 @@ Diese Maßnahmen müssen unter Berücksichtigung des Standes der Technik und der
 (3) Der Bundeskanzler hat die näheren Bestimmungen über die Führung des Registers durch Verordnung zu erlassen. Dabei ist auf die Richtigkeit und Vollständigkeit des Registers, die Übersichtlichkeit und Aussagekraft der Eintragungen und die Einfachheit der Einsichtnahme Bedacht zu nehmen.
 
 ## Art. 2 § 17
-<!-- {"label":"Art. 2 § 17","id":"NOR40113707","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 17","id":"NOR40150437","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Meldepflicht des Auftraggebers**
 § 17. (1) Jeder Auftraggeber hat, soweit in den Abs. 2 und 3 nicht anderes bestimmt ist, vor Aufnahme einer Datenanwendung eine Meldung an die Datenschutzkommission mit dem in § 19 festgelegten Inhalt zum Zweck der Registrierung im Datenverarbeitungsregister zu erstatten. Diese Meldepflicht gilt auch für Umstände, die nachträglich die Unrichtigkeit und Unvollständigkeit einer Meldung bewirken (Änderungsmeldung). Für manuelle Dateien besteht eine Meldepflicht nur, soweit die Inhalte zumindest einen der Tatbestände des § 18 Abs. 2 Z 1 bis 3 erfüllen.
@@ -266,7 +266,7 @@ Diese Maßnahmen müssen unter Berücksichtigung des Standes der Technik und der
 von der Meldepflicht ausgenommen, soweit dies zur Verwirklichung des Zweckes der Datenanwendung notwendig ist.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR40062824","since":"2005-04-01","amended_by":"BGBl. I Nr. 13/2005"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40150438","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Aufnahme der Verarbeitung**
 § 18. (1) Der Vollbetrieb einer meldepflichtigen Datenanwendung darf - außer in den Fällen des Abs. 2 - unmittelbar nach Abgabe der Meldung aufgenommen werden.
@@ -278,7 +278,7 @@ von der Meldepflicht ausgenommen, soweit dies zur Verwirklichung des Zweckes der
 erst nach ihrer Prüfung (Vorabkontrolle) durch die Datenschutzkommission nach den näheren Bestimmungen des § 20 aufgenommen werden.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR40113708","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR40150439","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Notwendiger Inhalt der Meldung**
 § 19. (1) Eine Meldung im Sinne des § 17 hat zu enthalten:
@@ -298,7 +298,7 @@ erst nach ihrer Prüfung (Vorabkontrolle) durch die Datenschutzkommission nach d
 (4) Eine Meldung ist mangelhaft, wenn Angaben fehlen, offenbar unrichtig, unstimmig oder so unzureichend sind, daß Einsichtnehmer im Hinblick auf die Wahrnehmung ihrer Rechte nach diesem Bundesgesetz keine hinreichende Information darüber gewinnen können, ob durch die Datenanwendung ihre schutzwürdigen Geheimhaltungsinteressen verletzt sein könnten. Unstimmigkeit liegt insbesondere auch dann vor, wenn der Inhalt einer gemeldeten Datenanwendung durch die gemeldeten Rechtsgrundlagen nicht gedeckt ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR40113709","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40150440","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Prüfungs- und Verbesserungsverfahren**
 § 20. (1) Meldungen von Datenanwendungen, die nach Angabe des Auftraggebers nicht einen der Tatbestände des § 18 Abs. 2 Z 1 bis 4 erfüllen, sind nur automationsunterstützt auf ihre Vollständigkeit und Plausibilität zu prüfen. Ist demnach die Meldung nicht fehlerhaft, so ist sie sofort zu registrieren.
@@ -311,7 +311,7 @@ erst nach ihrer Prüfung (Vorabkontrolle) durch die Datenschutzkommission nach d
 Nach Absendung der Mitteilung erstattete Verbesserungen sind nicht zu berücksichtigen.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40113710","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40150441","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Registrierung**
 § 21. (1) Meldungen gemäß § 19 sind in das Datenverarbeitungsregister einzutragen, wenn
@@ -326,7 +326,7 @@ Die in der Meldung enthaltenen Angaben über Datensicherheitsmaßnahmen sind im 
 (5) Hat die automationsunterstützte Prüfung nach § 20 Abs. 1 keine Fehlerhaftigkeit der Meldung ergeben, so ist in die Registrierung ein Vermerk aufzunehmen, dass der Meldungsinhalt nur automationsunterstützt geprüft wurde.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40113711","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40150442","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Richtigstellung des Registers und Rechtsnachfolge**
 § 22. (1) Streichungen aus dem Register und sonstige Änderungen des Registers sind auf Grund einer Änderungsmeldung des registrierten Auftraggebers oder von Amts wegen in den Fällen des Abs. 2, des § 22a Abs. 2 und des § 30 Abs. 6a vorzunehmen. Derartige Änderungen sind für die Dauer von sieben Jahren ersichtlich zu machen.
@@ -335,7 +335,7 @@ Die in der Meldung enthaltenen Angaben über Datensicherheitsmaßnahmen sind im 
 (4) Der Rechtsnachfolger eines registrierten Auftraggebers kann einzelne oder alle registrierten Meldungen des Rechtsvorgängers übernehmen, wenn er innerhalb von sechs Monaten nach Wirksamkeit der Rechtsnachfolge eine entsprechend glaubhaft gemachte Erklärung gegenüber der Datenschutzkommission abgibt. Dem Rechtsnachfolger kann auf Antrag auch die Registernummer des Rechtsvorgängers übertragen werden, wenn der Rechtsvorgänger jegliche Verarbeitung personenbezogener Daten in Auftraggebereigenschaft eingestellt hat.
 
 ## Art. 2 § 22a
-<!-- {"label":"Art. 2 § 22a","id":"NOR40113736","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 22a","id":"NOR40150443","since":"2014-01-01"} -->
 
 **Verfahren zur Überprüfung der Erfüllung der Meldepflicht**
 § 22a. (1) Die Datenschutzkommission kann jederzeit die Erfüllung der Meldepflicht durch einen Auftraggeber prüfen. Dies gilt sowohl für die Mangelhaftigkeit einer registrierten Meldung im Sinn des § 19 Abs. 4 als auch für die rechtswidrige Unterlassung von Meldungen.
@@ -346,7 +346,7 @@ Die in der Meldung enthaltenen Angaben über Datensicherheitsmaßnahmen sind im 
 (6) Die Einleitung und der Stand eines Berichtigungsverfahrens nach Abs. 2 ist bei registrierten Meldungen im Datenverarbeitungsregister bis zur Einstellung oder bis zur Herstellung eines rechtmäßigen Zustandes durch Maßnahmen nach den Abs. 3 bis 6 geeignet anzumerken.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR12017623","since":"2000-01-01"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40150444","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Pflicht zur Offenlegung nicht-meldepflichtiger Datenanwendungen**
 § 23. (1) Auftraggeber einer Standardanwendung haben jedermann auf Anfrage mitzuteilen, welche Standardanwendungen sie tatsächlich vornehmen.
@@ -379,7 +379,7 @@ zu informieren, sofern diese Informationen dem Betroffenen nach den Umständen d
 (2) Werden Daten aus einer Datenanwendung für Zwecke einer vom Auftraggeber verschiedenen Person verwendet, ohne daß diese ihrerseits ein Verfügungsrecht über die verwendeten Daten und damit die Eigenschaft eines Auftraggebers in Bezug auf die Daten erlangt, dann ist bei Mitteilungen an den Betroffenen neben der Identität der Person, für deren Zwecke die Daten verwendet werden, auch die Identität des Auftraggebers anzugeben, aus dessen Datenanwendung die Daten stammen. Handelt es sich hiebei um eine meldepflichtige Datenanwendung, ist die Registernummer des Auftraggebers beizufügen. Diese Pflicht trifft sowohl den Auftraggeber als auch denjenigen, in dessen Namen die Mitteilung an den Betroffenen erfolgt.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40113713","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40150445","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **5. Abschnitt**
 **Die Rechte des Betroffenen**
@@ -403,7 +403,7 @@ Es ist in allen Fällen, in welchen keine Auskunft erteilt wird - also auch weil
 (10) Ergibt sich eine Auftraggeberstellung auf Grund von Rechtsvorschriften, obwohl die Datenverarbeitung für Zwecke der Auftragserfüllung für einen Dritten erfolgt (§ 4 Abs. 1 Z 4 letzter Satz), kann der Auskunftswerber sein Auskunftsbegehren zunächst auch an denjenigen richten, der die Herstellung des Werkes aufgetragen hat. Dieser hat dem Auskunftswerber, soweit ihm dies nicht ohnehin bekannt ist, binnen zwei Wochen unentgeltlich Namen und Adresse des tatsächlichen Auftraggebers mitzuteilen, damit der Auskunftswerber sein Auskunftsrecht gemäß Abs. 1 gegen diesen geltend machen kann. Wird ein Auskunftsbegehren an einen Dienstleister gerichtet und lässt dieses erkennen, dass der Auskunftswerber ihn irrtümlich für den Auftraggeber der von ihm betriebenen Datenanwendung hält, hat der Dienstleister das Auskunftsbegehren unverzüglich an den Auftraggeber weiterzuleiten und dem Auskunftswerber mitzuteilen, dass in seinem Auftrag keine Daten verwendet werden. Der Auftraggeber hat innerhalb von acht Wochen ab Einlangen des Auskunftsbegehrens beim Dienstleister dem Auskunftswerber Auskunft zu erteilen oder schriftlich zu begründen, warum sie nicht oder nicht vollständig erteilt wird. In jenen Bereichen der Vollziehung, die mit der Wahrnehmung der in Abs. 2 Z 1 bis 5 bezeichneten Aufgaben betraut sind, ist, soweit dies zum Schutz jener öffentlichen Interessen notwendig ist, von einer Auskunftserteilung abzusehen. Wird jedoch in weiterer Folge das Ersuchen direkt an den Auftraggeber gestellt, so hat dieser nach Abs. 5 vorzugehen. Für Betreiber von Informationsverbundsystemen gilt jedoch ausschließlich § 50 Abs. 1.
 
 ## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR12017627","since":"2000-01-01"} -->
+<!-- {"label":"Art. 2 § 27","id":"NOR40150446","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Recht auf Richtigstellung oder Löschung**
 § 27. (1) Jeder Auftraggeber hat unrichtige oder entgegen den Bestimmungen dieses Bundesgesetzes verarbeitete Daten richtigzustellen oder zu löschen, und zwar
@@ -437,7 +437,7 @@ durch Bundesgesetz nicht anderes bestimmt ist.
 § 29. Die durch die §§ 26 bis 28 gewährten Rechte können nicht geltend gemacht werden, soweit nur indirekt personenbezogene Daten verwendet werden.
 
 ## Art. 2 § 30
-<!-- {"label":"Art. 2 § 30","id":"NOR40113715","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 30","id":"NOR40150447","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **6. Abschnitt**
 **Rechtsschutz**
@@ -456,7 +456,7 @@ durch Bundesgesetz nicht anderes bestimmt ist.
 (7) Der Einschreiter ist darüber zu informieren, wie mit seiner Eingabe verfahren wurde.
 
 ## Art. 2 § 31
-<!-- {"label":"Art. 2 § 31","id":"NOR40113716","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 31","id":"NOR40150448","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Beschwerde an die Datenschutzkommission**
 § 31. (1) Die Datenschutzkommission erkennt über Beschwerden von Personen oder Personengemeinschaften, die behaupten, in ihrem Recht auf Auskunft nach § 26 oder nach § 50 Abs. 1 dritter Satz oder in ihrem Recht auf Darlegung einer automatisierten Einzelentscheidung nach § 49 Abs. 3 verletzt zu sein, soweit sich das Auskunftsverlangen (der Antrag auf Darlegung oder Bekanntgabe) nicht auf die Verwendung von Daten für Akte im Dienste der Gesetzgebung oder der Gerichtsbarkeit bezieht.
@@ -475,7 +475,7 @@ durch Bundesgesetz nicht anderes bestimmt ist.
 (8) Ein Beschwerdegegner, gegen den wegen Verletzung in Rechten nach den §§ 26 bis 28 Beschwerde erhoben wurde, kann bis zum Abschluss des Verfahrens vor der Datenschutzkommission durch Reaktionen gegenüber dem Beschwerdeführer gemäß § 26 Abs. 4 oder § 27 Abs. 4 die behauptete Rechtsverletzung nachträglich beseitigen. Erscheint der Datenschutzkommission durch derartige Reaktionen des Beschwerdegegners die Beschwerde als gegenstandslos, so hat sie den Beschwerdeführer dazu zu hören. Gleichzeitig ist er darauf aufmerksam zu machen, dass die Datenschutzkommission das Verfahren formlos einstellen wird, wenn er nicht innerhalb einer angemessenen Frist begründet, warum er die ursprünglich behauptete Rechtsverletzung zumindest teilweise nach wie vor als nicht beseitigt erachtet. Wird durch eine derartige Äußerung des Beschwerdeführers die Sache ihrem Wesen nach geändert (§ 13 Abs. 8 AVG), so ist von der Zurückziehung der ursprünglichen Beschwerde und der gleichzeitigen Einbringung einer neuen Beschwerde auszugehen. Auch diesfalls ist das ursprüngliche Beschwerdeverfahren formlos einzustellen und der Beschwerdeführer davon zu verständigen. Verspätete Äußerungen sind nicht zu berücksichtigen.
 
 ## Art. 2 § 31a
-<!-- {"label":"Art. 2 § 31a","id":"NOR40113738","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 31a","id":"NOR40150449","since":"2014-01-01"} -->
 
 **Begleitende Maßnahmen im Beschwerdeverfahren**
 § 31a. (1) Sofern sich eine zulässige Beschwerde nach § 31 Abs. 2 auf eine meldepflichtige Datenanwendung (Datei) bezieht, kann die Datenschutzkommission die Erfüllung der Meldepflicht überprüfen und erforderlichenfalls nach den §§ 22 und 22a vorgehen.
@@ -484,7 +484,7 @@ durch Bundesgesetz nicht anderes bestimmt ist.
 (4) Beruft sich ein Auftraggeber des öffentlichen Bereichs bei einer Beschwerde wegen Verletzung des Auskunfts-, Richtigstellungs- oder Löschungsrechts gegenüber der Datenschutzkommission auf die §§ 26 Abs. 5 oder 27 Abs. 5, so hat diese nach Überprüfung der Notwendigkeit der Geheimhaltung die geschützten öffentlichen Interessen in ihrem Verfahren zu wahren. Kommt sie zur Auffassung, dass die Geheimhaltung von verarbeiteten Daten gegenüber dem Betroffenen nicht gerechtfertigt war, ist die Offenlegung der Daten mit Bescheid aufzutragen. Gegen diese Entscheidung der Datenschutzkommission kann die belangte Behörde Beschwerde an den Verwaltungsgerichtshof erheben. Wurde keine derartige Beschwerde eingebracht und wird dem Bescheid der Datenschutzkommission binnen acht Wochen nicht entsprochen, so hat die Datenschutzkommission die Offenlegung der Daten gegenüber dem Betroffenen selbst vorzunehmen und ihm die verlangte Auskunft zu erteilen oder ihm mitzuteilen, welche Daten bereits berichtigt oder gelöscht wurden. Die ersten beiden Sätze gelten in Verfahren nach § 30 sinngemäß.
 
 ## Art. 2 § 32
-<!-- {"label":"Art. 2 § 32","id":"NOR40113717","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 32","id":"NOR40150450","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Anrufung der Gerichte**
 § 32. (1) Ansprüche wegen Verletzung der Rechte einer Person oder Personengemeinschaft auf Geheimhaltung, auf Richtigstellung oder auf Löschung gegen natürliche Personen, Personengemeinschaften oder Rechtsträger, die in Formen des Privatrechts eingerichtet sind, sind, soweit diese Rechtsträger bei der behaupteten Verletzung nicht in Vollziehung der Gesetze tätig geworden sind, auf dem Zivilrechtsweg geltend zu machen.
@@ -505,7 +505,7 @@ durch Bundesgesetz nicht anderes bestimmt ist.
 (4) Die Zuständigkeit für Klagen nach Abs. 1 richtet sich nach § 32 Abs. 4.
 
 ## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR40113718","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 34","id":"NOR40150451","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Gemeinsame Bestimmungen**
 § 34. (1) Der Anspruch auf Behandlung einer Eingabe nach § 30, einer Beschwerde nach § 31 oder einer Klage nach § 32 erlischt, wenn der Einschreiter sie nicht binnen eines Jahres, nachdem er Kenntnis von dem beschwerenden Ereignis erlangt hat, längstens aber binnen drei Jahren, nachdem das Ereignis behauptetermaßen stattgefunden hat, einbringt. Dies ist dem Einschreiter im Falle einer verspäteten Eingabe gemäß § 30 mitzuteilen; verspätete Beschwerden nach § 31 und Klagen nach § 32 sind zurückzuweisen.
@@ -514,7 +514,7 @@ durch Bundesgesetz nicht anderes bestimmt ist.
 (4) Die Datenschutzkommission hat den Unabhängigen Datenschutzkontrollstellen der anderen Vertragsstaaten des Europäischen Wirtschaftsraumes über Ersuchen Amtshilfe zu leisten.
 
 ## Art. 2 § 35
-<!-- {"label":"Art. 2 § 35","id":"NOR12017635","since":"2000-01-01"} -->
+<!-- {"label":"Art. 2 § 35","id":"NOR40150452","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **7. Abschnitt**
 **Kontrollorgane**
@@ -523,7 +523,7 @@ durch Bundesgesetz nicht anderes bestimmt ist.
 (2) (Verfassungsbestimmung) Die Datenschutzkommission übt ihre Befugnisse auch gegenüber den in Art. 19 B-VG bezeichneten obersten Organen der Vollziehung aus.
 
 ## Art. 2 § 36
-<!-- {"label":"Art. 2 § 36","id":"NOR40113739","since":"2010-07-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 36","id":"NOR40150453","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Zusammensetzung der Datenschutzkommission**
 § 36. (1) Die Datenschutzkommission besteht aus sechs Mitgliedern, die auf Vorschlag der Bundesregierung vom Bundespräsidenten für die Dauer von fünf Jahren bestellt werden. Wiederbestellungen sind zulässig. Die Mitglieder müssen rechtskundig sein. Ein Mitglied muß dem Richterstand angehören.
@@ -545,14 +545,14 @@ Alle vorgeschlagenen Personen sollen Erfahrung auf dem Gebiet des Datenschutzes 
 (9) Die Mitglieder und Ersatzmitglieder der Datenschutzkommission haben für die Anreise zu den Sitzungen der Datenschutzkommission sowie für in Ausübung ihrer Funktion erforderliche sonstige Dienstreisen Anspruch auf Ersatz der Reisekosten (Gebührenstufe 3) durch den Bundeskanzler nach Maßgabe der für Bundesbedienstete geltenden Rechtsvorschriften. Sie haben ferner Anspruch auf eine der Zeit und dem Arbeitsaufwand entsprechende Vergütung, die auf Antrag des Bundeskanzlers von der Bundesregierung durch Verordnung festzusetzen ist.
 
 ## Art. 2 § 37
-<!-- {"label":"Art. 2 § 37","id":"NOR40148912","since":"2013-05-01","amended_by":"BGBl. I Nr. 57/2013"} -->
+<!-- {"label":"Art. 2 § 37","id":"NOR40150454","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Weisungsfreiheit der Datenschutzkommission**
 § 37. (1) Die Mitglieder der Datenschutzkommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
 (2) Die Datenschutzkommission ist eine Dienstbehörde und Personalstelle. Zur Unterstützung der Datenschutzkommission ist eine Geschäftsstelle eingerichtet. Im Bundesfinanzgesetz ist die notwendige Sach- und Personalausstattung sicherzustellen. Die Bediensteten der Geschäftsstelle unterstehen nur den Weisungen des Vorsitzenden der Datenschutzkommission. Der Vorsitzende der Datenschutzkommission übt die Diensthoheit über die Bediensteten in der Geschäftsstelle aus.
 
 ## Art. 2 § 38
-<!-- {"label":"Art. 2 § 38","id":"NOR40149635","since":"2013-05-01","amended_by":"BGBl. I Nr. 57/2013"} -->
+<!-- {"label":"Art. 2 § 38","id":"NOR40150455","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Organisation und Geschäftsführung der Datenschutzkommission**
 § 38. (1) (Verfassungsbestimmung) Die Datenschutzkommission hat sich eine Geschäftsordnung zu geben, in der eines ihrer Mitglieder mit der Führung der laufenden Geschäfte zu betrauen ist (geschäftsführendes Mitglied). Diese Betrauung umfaßt auch die Erlassung von verfahrensrechtlichen Bescheiden und von Mandatsbescheiden im Registrierungsverfahren gemäß § 20 Abs. 2 oder § 22 Abs. 3. Inwieweit einzelne fachlich geeignete Bedienstete der Geschäftsstelle der Datenschutzkommission zum Handeln für die Datenschutzkommission oder das geschäftsführende Mitglied ermächtigt werden, bestimmt die Geschäftsordnung.
@@ -561,7 +561,7 @@ Alle vorgeschlagenen Personen sollen Erfahrung auf dem Gebiet des Datenschutzes 
 (4) Die Datenschutzkommission hat spätestens alle zwei Jahre einen Bericht über ihre Tätigkeit zu erstellen und in geeigneter Weise zu veröffentlichen. Der Bericht ist dem Bundeskanzler zur Kenntnis zu übermitteln.
 
 ## Art. 2 § 39
-<!-- {"label":"Art. 2 § 39","id":"NOR40113721","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 39","id":"NOR40150456","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Beschlüsse der Datenschutzkommission**
 § 39. (1) Die Datenschutzkommission ist bei Anwesenheit aller sechs Mitglieder beschlußfähig. Für den Fall der Verhinderung eines Mitglieds gilt § 36 Abs. 4.
@@ -571,7 +571,7 @@ Alle vorgeschlagenen Personen sollen Erfahrung auf dem Gebiet des Datenschutzes 
 (5) Beschlüsse der Datenschutzkommission werden vom Vorsitzenden ausgefertigt.
 
 ## Art. 2 § 40
-<!-- {"label":"Art. 2 § 40","id":"NOR40113722","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 40","id":"NOR40150457","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Wirkung von Bescheiden der Datenschutzkommission und des geschäftsführenden Mitglieds**
 § 40. (1) Gegen Bescheide, die das geschäftsführende Mitglied der Datenschutzkommission gemäß § 22 Abs. 3, § 30 Abs. 6a oder § 31a Abs. 3 in Verbindung mit § 38 Abs. 1 erlassen hat, ist die Vorstellung an die Datenschutzkommission gemäß § 57 Abs. 2 AVG zulässig. Eine Vorstellung gegen einen gemäß § 22 Abs. 3 ergangenen Bescheid hat aufschiebende Wirkung.
@@ -580,7 +580,7 @@ Alle vorgeschlagenen Personen sollen Erfahrung auf dem Gebiet des Datenschutzes 
 (4) Wenn die Datenschutzkommission eine Verletzung von Bestimmungen dieses Bundesgesetzes durch einen Auftraggeber des öffentlichen Bereichs festgestellt hat, so hat dieser mit den ihm zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung der Datenschutzkommission entsprechenden Zustand herzustellen.
 
 ## Art. 2 § 41
-<!-- {"label":"Art. 2 § 41","id":"NOR40113723","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 41","id":"NOR40150458","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Einrichtung und Aufgaben des Datenschutzrates**
 § 41. (1) Beim Bundeskanzleramt ist ein Datenschutzrat eingerichtet.
@@ -619,7 +619,7 @@ Alle vorgeschlagenen Personen sollen Erfahrung auf dem Gebiet des Datenschutzes 
 (3) Die Geschäftsführung des Datenschutzrates obliegt dem Bundeskanzleramt. Der Bundeskanzler hat das hiefür notwendige Personal zur Verfügung zu stellen. Bei ihrer Tätigkeit für den Datenschutzrat sind die Bediensteten des Bundeskanzleramtes fachlich an die Weisungen des Vorsitzenden des Datenschutzrates gebunden.
 
 ## Art. 2 § 44
-<!-- {"label":"Art. 2 § 44","id":"NOR12017644","since":"2000-01-01"} -->
+<!-- {"label":"Art. 2 § 44","id":"NOR40150459","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Sitzungen und Beschlußfassung des Datenschutzrates**
 § 44. (1) Die Sitzungen des Datenschutzrates werden vom Vorsitzenden nach Bedarf einberufen. Begehrt ein Mitglied die Einberufung einer Sitzung, so hat der Vorsitzende die Sitzung so einzuberufen, daß sie binnen vier Wochen stattfinden kann.
@@ -641,7 +641,7 @@ Alle vorgeschlagenen Personen sollen Erfahrung auf dem Gebiet des Datenschutzes 
 (2) Daten, die eine natürliche Person für ausschließlich persönliche oder familiäre Tätigkeiten verarbeitet, dürfen, soweit gesetzlich nicht ausdrücklich anderes vorgesehen ist, für andere Zwecke nur mit Zustimmung des Betroffenen übermittelt werden.
 
 ## Art. 2 § 46
-<!-- {"label":"Art. 2 § 46","id":"NOR40113725","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 46","id":"NOR40150460","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Wissenschaftliche Forschung und Statistik**
 § 46. (1) Für Zwecke wissenschaftlicher oder statistischer Untersuchungen, die keine personenbezogenen Ergebnisse zum Ziel haben, darf der Auftraggeber der Untersuchung alle Daten verwenden, die
@@ -663,7 +663,7 @@ Sollen sensible Daten ermittelt werden, muß ein wichtiges öffentliches Interes
 (5) Auch in jenen Fällen, in welchen gemäß den vorstehenden Bestimmungen die Verwendung von Daten für Zwecke der wissenschaftlichen Forschung oder Statistik in personenbezogener Form zulässig ist, ist der direkte Personsbezug unverzüglich zu verschlüsseln, wenn in einzelnen Phasen der wissenschaftlichen oder statistischen Arbeit mit nur indirekt personenbezogenen Daten das Auslangen gefunden werden kann. Sofern gesetzlich nicht ausdrücklich anderes vorgesehen ist, ist der Personsbezug der Daten gänzlich zu beseitigen, sobald er für die wissenschaftliche oder statistische Arbeit nicht mehr notwendig ist.
 
 ## Art. 2 § 47
-<!-- {"label":"Art. 2 § 47","id":"NOR40113726","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 47","id":"NOR40150461","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Zurverfügungstellung von Adressen zur Benachrichtigung und Befragung von Betroffenen**
 § 47. (1) Soweit gesetzlich nicht ausdrücklich anderes bestimmt ist, bedarf die Übermittlung von Adreßdaten eines bestimmten Kreises von Betroffenen zum Zweck ihrer Benachrichtigung oder Befragung der Zustimmung der Betroffenen.
@@ -690,7 +690,7 @@ erfolgen soll.
 (3) Im übrigen gelten die Bestimmungen des Mediengesetzes, insbesondere seines dritten Abschnitts über den Persönlichkeitsschutz.
 
 ## Art. 2 § 48a
-<!-- {"label":"Art. 2 § 48a","id":"NOR40113727","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Art. 2 § 48a","id":"NOR40150462","since":"2014-01-01"} -->
 
 **Verwendung von Daten im Katastrophenfall**
 § 48a. (1) Auftraggeber des öffentlichen Bereiches sind im Katastrophenfall ermächtigt, Daten zu verwenden, soweit dies zur Hilfeleistung für die von der Katastrophe unmittelbar betroffenen Personen, zur Auffindung und Identifizierung von Abgängigen und Verstorbenen und zur Information von Angehörigen notwendig ist. Zu diesem Zweck sind auch Hilfsorganisationen (Abs. 6) nach Maßgabe der ihnen zukommenden Aufgaben und rechtlichen Befugnis ermächtigt, Daten zu verwenden. Wenn dies zur raschen Bewältigung der Katastrophe notwendig ist, darf eine Datenverwendung in Form der Teilnahme an einem Informationsverbundsystem erfolgen. Wer rechtmäßig über Daten verfügt, darf diese an Auftraggeber des öffentlichen Bereiches und Hilfsorganisationen übermitteln, sofern diese die Daten zur Bewältigung der Katastrophe für die genannten Zwecke benötigen. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
@@ -719,7 +719,7 @@ Bestehen Zweifel an der Angehörigeneigenschaft und können diese durch Überpr�
 (3) Dem Betroffenen ist bei automatisierten Einzelentscheidungen auf Antrag der logische Ablauf der automatisierten Entscheidungsfindung in allgemein verständlicher Form darzulegen. § 26 Abs. 2 bis 10 gilt sinngemäß.
 
 ## Art. 2 § 50
-<!-- {"label":"Art. 2 § 50","id":"NOR40113729","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 50","id":"NOR40150463","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Informationsverbundsysteme**
 § 50. (1) Die Auftraggeber eines Informationsverbundsystems haben, soweit dies nicht bereits durch Gesetz geregelt ist, einen geeigneten Betreiber für das System zu bestellen. Name (Bezeichnung) und Anschrift des Betreibers sind in der Meldung zwecks Eintragung in das Datenverarbeitungsregister bekannt zu geben. Unbeschadet des Rechtes des Betroffenen auf Auskunft nach § 26 hat der Betreiber jedem Betroffenen auf Antrag binnen zwölf Wochen alle Auskünfte zu geben, die notwendig sind, um den für die Verarbeitung seiner Daten im System verantwortlichen Auftraggeber festzustellen; in Fällen, in welchen der Auftraggeber gemäß § 26 Abs. 5 vorzugehen hätte, hat der Betreiber mitzuteilen, daß kein der Pflicht zur Auskunftserteilung unterliegender Auftraggeber benannt werden kann. Abgesehen von der abweichenden Frist gilt § 26 Abs. 3 bis 10 sinngemäß. Die Unterstützungspflicht des Betreibers gilt auch bei Anfragen von Behörden. Den Betreiber trifft überdies die Verantwortung für die notwendigen Maßnahmen der Datensicherheit (§ 14) im Informationsverbundsystem. Von der Haftung für diese Verantwortung kann sich der Betreiber unter den gleichen Voraussetzungen, wie sie in § 33 Abs. 3 vorgesehen sind, befreien. Wird ein Informationsverbundsystem geführt, ohne daß eine entsprechende Meldung an die Datenschutzkommission unter Angabe eines Betreibers erfolgt ist, treffen jeden einzelnen Auftraggeber die Pflichten des Betreibers.
@@ -751,14 +751,14 @@ auch wenn sich die Handlung oder der Angriff nicht gegen das überwachte Objekt 
 (7) Mit einer Videoüberwachung gewonnene Daten von Betroffenen dürfen nicht automationsunterstützt mit anderen Bilddaten abgeglichen und nicht nach sensiblen Daten als Auswahlkriterium durchsucht werden.
 
 ## Art. 2 § 50b
-<!-- {"label":"Art. 2 § 50b","id":"NOR40113741","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 50b","id":"NOR40150464","since":"2014-01-01"} -->
 
 **Besondere Protokollierungs- und Löschungspflicht**
 § 50b. (1) Jeder Verwendungsvorgang einer Videoüberwachung ist zu protokollieren. Dies gilt nicht für Fälle der Echtzeitüberwachung.
 (2) Aufgezeichnete Daten sind, sofern sie nicht aus konkretem Anlass für die Verwirklichung der zu Grunde liegenden Schutz- oder Beweissicherungszwecke oder für Zwecke nach § 50a Abs. 6 benötigt werden, spätestens nach 72 Stunden zu löschen. § 33 Abs. 2 AVG gilt. Eine beabsichtigte längere Aufbewahrungsdauer ist in der Meldung anzuführen und zu begründen. In diesem Fall darf die Datenschutzkommission die Videoüberwachung nur registrieren, wenn dies aus besonderen Gründen zur Zweckerreichung regelmäßig erforderlich ist.
 
 ## Art. 2 § 50c
-<!-- {"label":"Art. 2 § 50c","id":"NOR40113742","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 50c","id":"NOR40150465","since":"2014-01-01"} -->
 
 **Meldepflicht und Registrierungsverfahren**
 § 50c. (1) Videoüberwachungen unterliegen der Meldepflicht gemäß den §§ 17 ff. Sofern der Auftraggeber nicht in der Meldung zusagt, die Videoüberwachungsdaten zu verschlüsseln und unter Hinterlegung des einzigen Schlüssels bei der Datenschutzkommission sicherzustellen, dass eine Auswertung der Videoaufzeichnungen nur im begründeten Anlassfall durch eine bestimmte Stelle stattfindet, unterliegen sie der Vorabkontrolle (§ 18 Abs. 2). Bestimmte Tatsachen im Sinn von § 50a Abs. 4 Z 1 müssen bei Erstattung der Meldung glaubhaft gemacht werden. Soweit gemäß § 96a des Arbeitsverfassungsgesetzes 1974 – ArbVG, BGBl. Nr. 22, Betriebsvereinbarungen abzuschließen sind, sind diese im Registrierungsverfahren vorzulegen.
@@ -791,7 +791,7 @@ auch wenn sich die Handlung oder der Angriff nicht gegen das überwachte Objekt 
 § 51. Wer mit dem Vorsatz, sich oder einen Dritten dadurch unrechtmäßig zu bereichern, oder mit der Absicht, einen anderen dadurch in seinem von § 1 Abs. 1 gewährleisteten Anspruch zu schädigen, personenbezogene Daten, die ihm ausschließlich auf Grund seiner berufsmäßigen Beschäftigung anvertraut oder zugänglich geworden sind oder die er sich widerrechtlich verschafft hat, selbst benützt, einem anderen zugänglich macht oder veröffentlicht, obwohl der Betroffene an diesen Daten ein schutzwürdiges Geheimhaltungsinteresse hat, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
 ## Art. 2 § 52
-<!-- {"label":"Art. 2 § 52","id":"NOR40113745","since":"2010-01-01","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"Art. 2 § 52","id":"NOR40150466","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Verwaltungsstrafbestimmung**
 § 52. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung, die mit Geldstrafe bis zu 25 000 Euro zu ahnden ist, wer
@@ -823,7 +823,7 @@ auch wenn sich die Handlung oder der Angriff nicht gegen das überwachte Objekt 
 (2) Für Abschriften aus dem Datenverarbeitungsregister, die ein Betroffener zur Verfolgung seiner Rechte benötigt, ist kein Kostenersatz zu verlangen.
 
 ## Art. 2 § 54
-<!-- {"label":"Art. 2 § 54","id":"NOR12017654","since":"2000-01-01"} -->
+<!-- {"label":"Art. 2 § 54","id":"NOR40150467","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Mitteilungen an die Europäische Kommission und an die anderen Mitgliedstaaten der Europäischen Union**
 § 54. (1) Von der Erlassung eines Bundesgesetzes, das die Zulässigkeit der Verarbeitung sensibler Daten betrifft, hat der Bundeskanzler anläßlich der Kundmachung des Gesetzes im Bundesgesetzblatt der Europäischen Kommission Mitteilung zu machen.
@@ -879,7 +879,7 @@ ist vom Bundeskanzler im Bundesgesetzblatt gemäß § 4 des Bundesgesetzblattges
 (8) (Verfassungsbestimmung) § 2 Abs. 2 und § 35 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## Art. 2 § 61
-<!-- {"label":"Art. 2 § 61","id":"NOR40148915","since":"2013-05-01","amended_by":"BGBl. I Nr. 57/2013"} -->
+<!-- {"label":"Art. 2 § 61","id":"NOR40150469","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Übergangsbestimmungen**
 § 61. (1) Meldungen, die vor Inkrafttreten dieses Bundesgesetzes an das Datenverarbeitungsregister erstattet wurden, gelten als Meldungen im Sinne des § 17, soweit sie nicht im Hinblick auf das Entfallen von Meldepflichten gemäß § 17 Abs. 2 oder 3 gegenstandslos geworden sind. Desgleichen gelten vor Inkrafttreten dieses Bundesgesetzes durchgeführte Registrierungen als Registrierungen im Sinne des § 21.

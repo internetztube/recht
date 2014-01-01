@@ -48,7 +48,7 @@ Artikel 5. (1) Bundeshauptstadt und Sitz der obersten Organe des Bundes ist Wien
 (2) Für die Dauer außergewöhnlicher Verhältnisse kann der Bundespräsident auf Antrag der Bundesregierung den Sitz oberster Organe des Bundes in einen anderen Ort des Bundesgebietes verlegen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40129341","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"Art. 6","id":"NOR40152552","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 Artikel 6. (1) Für die Republik Österreich besteht eine einheitliche Staatsbürgerschaft.
 (2) Jene Staatsbürger, die in einem Land den Hauptwohnsitz haben, sind dessen Landesbürger; die Landesgesetze können jedoch vorsehen, dass auch Staatsbürger, die in einem Land einen Wohnsitz, nicht aber den Hauptwohnsitz haben, dessen Landesbürger sind.
@@ -92,7 +92,7 @@ Artikel 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihr
 (4) Wer die Erfüllung der Wehrpflicht aus Gewissensgründen verweigert und hievon befreit wird, hat die Pflicht, einen Ersatzdienst (Zivildienst) zu leisten.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40149245","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
+<!-- {"label":"Art. 10","id":"NOR40153298","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung; Verfassungsgerichtsbarkeit; Verwaltungsgerichtsbarkeit;
@@ -121,7 +121,7 @@ Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgende
 (6) (Anm.: aufgehoben durch BGBl. Nr. 1013/1994)
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40139504","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 11","id":"NOR40139558","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft;
@@ -146,7 +146,7 @@ Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in
 - 4. die Befugnis, in bestimmten Fällen Auskünfte und die Vorlage von Akten zu verlangen, soweit dies zur Ausübung anderer Befugnisse notwendig ist.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR40152497","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
+<!-- {"label":"Art. 12","id":"NOR40152498","since":"2014-01-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung in folgenden Angelegenheiten:
 - 1. Armenwesen; Bevölkerungspolitik, soweit sie nicht unter Art. 10 fällt; Volkspflegestätten; Mutterschafts-, Säuglings- und Jugendfürsorge; Heil- und Pflegeanstalten; vom gesundheitlichen Standpunkt aus an Kurorte sowie Kuranstalten und Kureinrichtungen zu stellende Anforderungen; natürliche Heilvorkommen;
@@ -220,7 +220,7 @@ In den auf Grund der Bestimmungen unter lit. b ergehenden Bundesgesetzen kann di
 (8) Art. 14 Abs. 10 gilt sinngemäß.
 
 ## Art. 14b
-<!-- {"label":"Art. 14b","id":"NOR40139507","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 14b","id":"NOR40140117","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 14b. (1) Bundessache ist die Gesetzgebung in den Angelegenheiten des öffentlichen Auftragswesens, soweit diese nicht unter Abs. 3 fallen.
 (2) Die Vollziehung in den Angelegenheiten des Abs. 1 ist
@@ -252,7 +252,7 @@ Gemeinden gelten unabhängig von der Zahl ihrer Einwohner als Rechtsträger, die
 (6) Die für die Durchführung der Nachprüfungsverfahren zuständigen Verwaltungsbehörden können gesetzlich auch zur Kontrolle der in Art. 19 Abs. 1 bezeichneten obersten Organe der Vollziehung, der Gemeinden und der Gemeindeverbände und von Privaten berufen werden.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR40139658","since":"2012-09-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 15","id":"NOR40139712","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
 (2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, wie die Wahrung des öffentlichen Anstandes und die Abwehr ungebührlicherweise hervorgerufenen störenden Lärmes, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Art. 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinde entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
@@ -305,27 +305,26 @@ Artikel 19. (1) Die obersten Organe der Vollziehung sind der Bundespräsident, d
 (2) Durch Bundesgesetz kann die Zulässigkeit der Betätigung der im Abs. 1 bezeichneten Organe und von sonstigen öffentlichen Funktionären in der Privatwirtschaft beschränkt werden.
 
 ## Art. 20
-<!-- {"label":"Art. 20","id":"NOR40119375","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"Art. 20","id":"NOR40139661","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder führen nach den Bestimmungen der Gesetze auf Zeit gewählte Organe, ernannte berufsmäßige Organe oder vertraglich bestellte Organe die Verwaltung. Sie sind den ihnen vorgesetzten Organen für ihre amtliche Tätigkeit verantwortlich und, soweit in Gesetzen gemäß Abs. 2 nicht anderes bestimmt ist, an deren Weisungen gebunden. Das nachgeordnete Organ kann die Befolgung einer Weisung ablehnen, wenn die Weisung entweder von einem unzuständigen Organ erteilt wurde oder die Befolgung gegen strafgesetzliche Vorschriften verstoßen würde.
 (2) Durch Gesetz können Organe
 - 1. zur sachverständigen Prüfung,
-- 2. zur Kontrolle der Wahrung der Gesetzmäßigkeit der Verwaltung sowie zur Kontrolle in Angelegenheiten des öffentlichen Auftragswesens,
-- 3. zur Entscheidung in oberster Instanz, wenn sie kollegial eingerichtet sind, ihnen wenigstens ein Richter angehört und ihre Bescheide nicht der Aufhebung oder Abänderung im Verwaltungsweg unterliegen,
-- 4. mit Schieds-, Vermittlungs- und Interessenvertretungsaufgaben,
-- 5. zur Sicherung des Wettbewerbs und zur Durchführung der Wirtschaftsaufsicht,
-- 5a. zur Aufsicht und Regulierung elektronischer Medien und zur Förderung der Medien,
+- 2. zur Kontrolle der Gesetzmäßigkeit der Verwaltung,
+- 3. mit Schieds-, Vermittlungs- und Interessenvertretungsaufgaben,
+- 4. zur Sicherung des Wettbewerbs und zur Durchführung der Wirtschaftsaufsicht,
+- 5. zur Aufsicht und Regulierung elektronischer Medien und zur Förderung der Medien,
 - 6. zur Durchführung einzelner Angelegenheiten des Dienst- und Disziplinarrechts,
 - 7. zur Durchführung und Leitung von Wahlen, oder,
 - 8. soweit dies nach Maßgabe des Rechts der Europäischen Union geboten ist,
-von der Bindung an Weisungen der ihnen vorgesetzten Organe freigestellt werden. Durch Landesverfassungsgesetz können weitere Kategorien weisungsfreier Organe geschaffen werden. Durch Gesetz ist ein der Aufgabe des weisungsfreien Organs angemessenes Aufsichtsrecht der obersten Organe vorzusehen, zumindest das Recht, sich über alle Gegenstände der Geschäftsführung der weisungsfreien Organe zu unterrichten, und – soweit es sich nicht um Organe gemäß den Z 2, 3, 5a und 8 handelt – das Recht, weisungsfreie Organe aus wichtigem Grund abzuberufen.
+von der Bindung an Weisungen der ihnen vorgesetzten Organe freigestellt werden. Durch Landesverfassungsgesetz können weitere Kategorien weisungsfreier Organe geschaffen werden. Durch Gesetz ist ein der Aufgabe des weisungsfreien Organs angemessenes Aufsichtsrecht der obersten Organe vorzusehen, zumindest das Recht, sich über alle Gegenstände der Geschäftsführung der weisungsfreien Organe zu unterrichten, und – soweit es sich nicht um Organe gemäß den Z 2, 5 und 8 handelt – das Recht, weisungsfreie Organe aus wichtigem Grund abzuberufen.
 (3) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sowie die Organe anderer Körperschaften des öffentlichen Rechts sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist (Amtsverschwiegenheit). Die Amtsverschwiegenheit besteht für die von einem allgemeinen Vertretungskörper bestellten Funktionäre nicht gegenüber diesem Vertretungskörper, wenn er derartige Auskünfte ausdrücklich verlangt.
 (4) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sowie die Organe anderer Körperschaften des öffentlichen Rechts haben über Angelegenheiten ihres Wirkungsbereiches Auskünfte zu erteilen, soweit eine gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht; berufliche Vertretungen sind nur gegenüber den ihnen jeweils Zugehörigen auskunftspflichtig und dies insoweit, als dadurch die ordnungsgemäße Erfüllung ihrer gesetzlichen Aufgaben nicht verhindert wird. Die näheren Regelungen sind hinsichtlich der Organe des Bundes sowie der durch die Bundesgesetzgebung zu regelnden Selbstverwaltung in Gesetzgebung und Vollziehung Bundessache, hinsichtlich der Organe der Länder und Gemeinden sowie der durch die Landesgesetzgebung zu regelnden Selbstverwaltung in der Grundsatzgesetzgebung Bundessache, in der Ausführungsgesetzgebung und in der Vollziehung Landessache.
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR40045747","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 21","id":"NOR40139662","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Dienstrechtes einschließlich des Dienstvertragsrechtes und des Personalvertretungsrechtes der Bediensteten der Länder, der Gemeinden und der Gemeindeverbände, soweit für alle diese Angelegenheiten in Abs. 2, in Art. 14 Abs. 2, Abs. 3 lit. d und Abs. 5 lit. c und in Art. 14a Abs. 2 lit. e und Abs. 3 lit. b nicht anderes bestimmt ist. Über Streitigkeiten aus vertraglichen Dienstverhältnissen entscheiden die Gerichte.
+Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Dienstrechtes einschließlich des Dienstvertragsrechtes und des Personalvertretungsrechtes der Bediensteten der Länder, der Gemeinden und der Gemeindeverbände, soweit für alle diese Angelegenheiten in Abs. 2, in Art. 14 Abs. 2, Abs. 3 lit. d und Abs. 5 lit. c und in Art. 14a Abs. 2 lit. e und Abs. 3 lit. b nicht anderes bestimmt ist. Über Streitigkeiten aus vertraglichen Dienstverhältnissen entscheiden die ordentlichen Gerichte.
 (2) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Arbeitnehmerschutzes der Bediensteten (Abs. 1) und der Personalvertretung der Bediensteten der Länder, soweit die Bediensteten nicht in Betrieben tätig sind. Soweit nach dem ersten Satz nicht die Zuständigkeit der Länder gegeben ist, fallen die genannten Angelegenheiten in die Zuständigkeit des Bundes.
 (3) Soweit in diesem Gesetz nicht anderes bestimmt ist, wird die Diensthoheit gegenüber den Bediensteten des Bundes von den obersten Organen des Bundes ausgeübt. Die Diensthoheit gegenüber den Bediensteten der Länder wird von den obersten Organen der Länder ausgeübt; soweit dieses Gesetz entsprechende Ausnahmen hinsichtlich der Bediensteten des Bundes vorsieht, kann durch Landesverfassungsgesetz bestimmt werden, dass die Diensthoheit gegenüber den Bediensteten des Landes von gleichartigen Organen ausgeübt wird.
 (4) Die Möglichkeit des Wechsels zwischen dem Dienst beim Bund, bei den Ländern, bei den Gemeinden und bei den Gemeindeverbänden bleibt den öffentlich Bediensteten jederzeit gewahrt. Gesetzliche Bestimmungen, wonach die Anrechnung von Dienstzeiten davon abhängig unterschiedlich erfolgt, ob sie beim Bund, bei einem Land, bei einer Gemeinde oder bei einem Gemeindeverband zurückgelegt worden sind, sind unzulässig. Um eine gleichwertige Entwicklung des Dienstrechtes, des Personalvertretungsrechtes und des Arbeitnehmerschutzes bei Bund, Ländern und Gemeinden zu ermöglichen, haben Bund und Länder einander über Vorhaben in diesen Angelegenheiten zu informieren.
@@ -1061,7 +1060,7 @@ Artikel 80. (1) Den Oberbefehl über das Bundesheer führt der Bundespräsident.
 Artikel 81. Durch Bundesgesetz wird geregelt, inwieweit die Länder bei der Ergänzung, Verpflegung und Unterbringung des Heeres und der Beistellung seiner sonstigen Erfordernisse mitwirken.
 
 ## Art. 81a
-<!-- {"label":"Art. 81a","id":"NOR40155550","since":"2013-09-01","amended_by":"BGBl. I Nr. 164/2013"} -->
+<!-- {"label":"Art. 81a","id":"NOR40155551","since":"2014-01-01","amended_by":"BGBl. I Nr. 164/2013"} -->
 
 **5. Schulbehörden des Bundes**
 Artikel 81a. (1) Die Verwaltung des Bundes auf dem Gebiet des Schulwesens und auf dem Gebiet des Erziehungswesens in den Angelegenheiten der Schülerheime ist vom zuständigen Bundesminister und – soweit es sich nicht um das Universitäts- und Hochschulwesen, um das land- und forstwirtschaftliche Schulwesen einschließlich des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime sowie um Zentrallehranstalten handelt – von den dem zuständigen Bundesminister unterstehenden Schulbehörden des Bundes zu besorgen. Zur Führung von Verzeichnissen der Schulpflichtigen können im übertragenen Wirkungsbereich des Bundes die Gemeinden herangezogen werden.
@@ -1076,7 +1075,7 @@ Artikel 81a. (1) Die Verwaltung des Bundes auf dem Gebiet des Schulwesens und au
 (5) Der zuständige Bundesminister kann sich persönlich oder durch Organe des von ihm geleiteten Bundesministeriums vom Zustand und von den Leistungen auch jener Schulen und Schülerheime überzeugen, die dem Bundesministerium im Wege der Landesschulräte unterstehen. Festgestellte Mängel - soweit es sich nicht um solche im Sinne des Art. 14 Abs. 8 handelt - sind dem Landesschulrat zum Zweck ihrer Abstellung bekanntzugeben.
 
 ## Art. 81b
-<!-- {"label":"Art. 81b","id":"NOR40154581","since":"2013-08-03","amended_by":"BGBl. I Nr. 164/2013"} -->
+<!-- {"label":"Art. 81b","id":"NOR40154861","since":"2014-01-01","amended_by":"BGBl. I Nr. 164/2013"} -->
 
 Artikel 81b. (1) Die Landesschulräte haben gereihte Dreiervorschläge zu erstatten
   - a) für die Besetzung der Dienstposten des Bundes für Schulleiter, sonstige Lehrer und Erzieher an den den Landesschulräten unterstehenden Schulen und Schülerheimen,
@@ -1086,26 +1085,26 @@ Artikel 81b. (1) Die Landesschulräte haben gereihte Dreiervorschläge zu erstat
 (3) Bei jedem Landesschulrat sind Qualifikations- und Disziplinarkommissionen erster Instanz für Schulleiter und sonstige Lehrer sowie für Erzieher einzurichten, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehen und an einer dem Landesschulrat unterstehenden Schule (Schülerheim) verwendet werden. Das Nähere ist durch Bundesgesetz zu regeln.
 
 ## Art. 81c
-<!-- {"label":"Art. 81c","id":"NOR40094612","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 81c","id":"NOR40139670","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **6. Universitäten**
 Artikel 81c. (1) Die öffentlichen Universitäten sind Stätten freier wissenschaftlicher Forschung, Lehre und Erschließung der Künste. Sie handeln im Rahmen der Gesetze autonom und können Satzungen erlassen. Die Mitglieder universitärer Kollegialorgane sind weisungsfrei.
 (2) Bundesgesetzlich kann vorgesehen werden, dass die Tätigkeit an der Universität sowie die Mitwirkung in Organen der Universität und der Studierendenvertretung von Personen, die nicht die österreichische Staatsbürgerschaft besitzen, zulässig ist.
-(3) In Angelegenheiten des Dienstrechts der ernannten berufsmäßigen Universitätsangehörigen geht der Instanzenzug bis zum zuständigen Bundesminister.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 51/2012)
 
 ## Art. 82
-<!-- {"label":"Art. 82","id":"NOR40045801","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 82","id":"NOR40139671","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-**B. Gerichtsbarkeit**
-Artikel 82. (1) Alle Gerichtsbarkeit geht vom Bund aus.
+**B. Ordentliche Gerichtsbarkeit**
+Artikel 82. (1) Die ordentliche Gerichtsbarkeit geht vom Bund aus.
 (2) Die Urteile und Erkenntnisse werden im Namen der Republik verkündet und ausgefertigt.
 
 ## Art. 83
-<!-- {"label":"Art. 83","id":"NOR12006852","since":"1968-02-29","amended_by":"BGBl. Nr. 73/1968"} -->
+<!-- {"label":"Art. 83","id":"NOR40139672","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 83. (1) Die Verfassung und Zuständigkeit der Gerichte wird durch Bundesgesetz festgestellt.
+Artikel 83. (1) Die Organisation und die Zuständigkeit der ordentlichen Gerichte werden durch Bundesgesetz geregelt.
 (2) Niemand darf seinem gesetzlichen Richter entzogen werden.
-(3) (Anm.: Aufgehoben durch Art. I Z 1 BGBl. Nr. 73/1968)
+(Anm.: Abs. 3 aufgehoben durch Art. I Z 1 BGBl. Nr. 73/1968)
 
 ## Art. 84
 <!-- {"label":"Art. 84","id":"NOR12002758","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1118,17 +1117,17 @@ Artikel 84. Die Militärgerichtsbarkeit ist außer für Kriegszeiten aufgehoben.
 Artikel 85. Die Todesstrafe ist abgeschafft.
 
 ## Art. 86
-<!-- {"label":"Art. 86","id":"NOR12002760","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 86","id":"NOR40139673","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 86. (1) Die Richter werden, sofern nicht in diesem Gesetz anderes bestimmt ist, gemäß dem Antrag der Bundesregierung vom Bundespräsidenten oder auf Grund seiner Ermächtigung vom zuständigen Bundesminister ernannt; die Bundesregierung oder der Bundesminister hat Besetzungsvorschläge der durch die Gerichtsverfassung hiezu berufenen Senate einzuholen.
+Artikel 86. (1) Die Richter werden, sofern nicht in diesem Gesetz anderes bestimmt ist, gemäß dem Antrag der Bundesregierung vom Bundespräsidenten oder auf Grund seiner Ermächtigung vom zuständigen Bundesminister ernannt; die Bundesregierung oder der Bundesminister hat Besetzungsvorschläge der durch Bundesgesetz hiezu berufenen Senate einzuholen.
 (2) Der dem zuständigen Bundesminister vorzulegende und der von ihm an die Bundesregierung zu leitende Besetzungsvorschlag hat, wenn genügend Bewerber vorhanden sind, mindestens drei Personen, wenn aber mehr als eine Stelle zu besetzen ist, mindestens doppelt so viele Personen zu umfassen, als Richter zu ernennen sind.
 
 ## Art. 87
-<!-- {"label":"Art. 87","id":"NOR40045802","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 87","id":"NOR40139674","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 87. (1) Die Richter sind in Ausübung ihres richterlichen Amtes unabhängig.
 (2) In Ausübung seines richterlichen Amtes befindet sich ein Richter bei Besorgung aller ihm nach dem Gesetz und der Geschäftsverteilung zustehenden gerichtlichen Geschäfte, mit Ausschluss der Justizverwaltungssachen, die nicht nach Vorschrift des Gesetzes durch Senate oder Kommissionen zu erledigen sind.
-(3) Die Geschäfte sind unter die Richter eines Gerichtes für die in der Gerichtsverfassung bestimmte Zeit im voraus zu verteilen. Eine nach dieser Geschäftsverteilung einem Richter zufallende Sache darf ihm nur durch Verfügung des durch die Gerichtsverfassung hiezu berufenen Senates und nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn er wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
+(3) Die Geschäfte sind auf die Richter des ordentlichen Gerichtes für die durch Bundesgesetz bestimmte Zeit im Voraus zu verteilen. Eine nach dieser Geschäftsverteilung einem Richter zufallende Sache darf ihm nur durch Verfügung des durch Bundesgesetz hiezu berufenen Senates und nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn er wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 
 ## Art. 87a
 <!-- {"label":"Art. 87a","id":"NOR40105680","since":"2009-05-23","amended_by":"BGBl. I Nr. 47/2009"} -->
@@ -1138,36 +1137,36 @@ Artikel 87a. (1) Durch Bundesgesetz kann die Besorgung einzelner, genau zu bezei
 (3) Bei der Besorgung der im Abs. 1 bezeichneten Geschäfte sind die nichtrichterlichen Bundesbediensteten nur an die Weisungen des nach der Geschäftsverteilung zuständigen Richters gebunden. Art. 20 Abs. 1 dritter Satz ist anzuwenden.
 
 ## Art. 88
-<!-- {"label":"Art. 88","id":"NOR40094614","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 88","id":"NOR40139675","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 88. (1) Durch Bundesgesetz wird eine Altersgrenze bestimmt, mit deren Erreichung die Richter in den dauernden Ruhestand treten.
-(2) Im Übrigen dürfen Richter nur in den vom Gesetz vorgeschriebenen Fällen und Formen und auf Grund eines förmlichen richterlichen Erkenntnisses ihres Amtes entsetzt oder wider ihren Willen an eine andere Stelle oder in den Ruhestand versetzt werden. Diese Bestimmungen finden jedoch auf Übersetzungen und Versetzungen in den Ruhestand keine Anwendung, die durch Veränderungen in der Verfassung der Gerichte nötig werden. In einem solchen Fall wird durch das Gesetz festgestellt, innerhalb welchen Zeitraumes Richter ohne die sonst vorgeschriebenen Förmlichkeiten übersetzt und in den Ruhestand versetzt werden können.
-(3) Die zeitweise Enthebung der Richter vom Amt darf nur durch Verfügung des Gerichtsvorstandes oder der höheren Gerichtsbehörde bei gleichzeitiger Verweisung der Sache an das zuständige Gericht stattfinden.
+(2) Im Übrigen dürfen Richter nur in den vom Gesetz vorgeschriebenen Fällen und Formen und auf Grund eines förmlichen richterlichen Erkenntnisses ihres Amtes entsetzt oder wider ihren Willen an eine andere Stelle oder in den Ruhestand versetzt werden. Diese Bestimmungen finden jedoch auf Übersetzungen und Versetzungen in den Ruhestand keine Anwendung, die durch eine Änderung der Gerichtsorganisation nötig werden. In einem solchen Fall wird durch das Gesetz festgestellt, innerhalb welchen Zeitraumes Richter ohne die sonst vorgeschriebenen Förmlichkeiten übersetzt und in den Ruhestand versetzt werden können.
+(3) Die zeitweise Enthebung der Richter vom Amt darf nur durch Verfügung des Gerichtsvorstehers oder Gerichtspräsidenten oder der übergeordneten Gerichtsbehörde bei gleichzeitiger Verweisung der Sache an das zuständige ordentliche Gericht stattfinden.
 
 ## Art. 88a
-<!-- {"label":"Art. 88a","id":"NOR40069537","since":"2005-11-01","amended_by":"BGBl. I Nr. 121/2005"} -->
+<!-- {"label":"Art. 88a","id":"NOR40139676","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 88a. Die Gerichtsverfassung kann bestimmen, dass bei einem übergeordneten Gericht Stellen für Sprengelrichter vorgesehen werden können. Die Zahl der Sprengelrichterstellen darf 3 vH der bei den nachgeordneten Gerichten bestehenden Richterstellen nicht übersteigen. Die Verwendung der Sprengelrichter bei den nachgeordneten Gerichten wird von dem durch die Gerichtsverfassung hiezu berufenen Senat des übergeordneten Gerichtes bestimmt. Sprengelrichter dürfen nur mit der Vertretung von Richtern nachgeordneter Gerichte und nur im Falle der Verhinderung dieser Richter oder dann betraut werden, wenn diese Richter wegen des Umfangs ihrer Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert sind.
+Artikel 88a. Durch Bundesgesetz kann bestimmt werden, dass bei einem übergeordneten ordentlichen Gericht Stellen für Sprengelrichter vorgesehen werden können. Die Zahl der Sprengelrichterstellen darf 3 vH der bei den nachgeordneten ordentlichen Gerichten bestehenden Richterstellen nicht übersteigen. Die Verwendung der Sprengelrichter bei den nachgeordneten ordentlichen Gerichten und gegebenenfalls bei dem übergeordneten ordentlichen Gericht selbst wird von dem durch Bundesgesetz hiezu berufenen Senat des übergeordneten ordentlichen Gerichtes bestimmt. Sprengelrichter dürfen nur mit der Vertretung von Richtern nachgeordneter ordentlicher Gerichte beziehungsweise von Richtern des übergeordneten ordentlichen Gerichtes selbst und nur im Falle der Verhinderung dieser Richter oder dann betraut werden, wenn diese Richter wegen des Umfangs ihrer Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert sind.
 
 ## Art. 89
-<!-- {"label":"Art. 89","id":"NOR40045805","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 89","id":"NOR40139677","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 89. (1) Die Prüfung der Gültigkeit gehörig kundgemachter Verordnungen, Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), Gesetze und Staatsverträge steht, soweit in den folgenden Absätzen nicht anderes bestimmt ist, den Gerichten nicht zu.
-(2) Hat ein Gericht gegen die Anwendung einer Verordnung aus dem Grund der Gesetzwidrigkeit Bedenken, so hat es den Antrag auf Aufhebung dieser Verordnung beim Verfassungsgerichtshof zu stellen. Hat der Oberste Gerichtshof oder ein zur Entscheidung in zweiter Instanz zuständiges Gericht gegen die Anwendung eines Gesetzes aus dem Grund der Verfassungswidrigkeit Bedenken, so hat es den Antrag auf Aufhebung dieses Gesetzes beim Verfassungsgerichtshof zu stellen.
-(3) Ist die vom Gericht anzuwendende Rechtsvorschrift bereits außer Kraft getreten, so hat der Antrag des Gerichtes an den Verfassungsgerichtshof die Entscheidung zu begehren, dass die Rechtsvorschrift gesetzwidrig oder verfassungswidrig war.
-(4) Für Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) gelten Abs. 2 erster Satz und Abs. 3, für Staatsverträge - nach Maßgabe des Art. 140a - die Abs. 2 und 3 sinngemäß.
-(5) Durch Bundesgesetz ist zu bestimmen, welche Wirkungen ein Antrag gemäß Abs. 2, Abs. 3 oder Abs. 4 für das beim Gericht anhängige Verfahren hat.
+Artikel 89. (1) Die Prüfung der Gültigkeit gehörig kundgemachter Verordnungen, Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), Gesetze und Staatsverträge steht, soweit in den folgenden Absätzen nicht anderes bestimmt ist, den ordentlichen Gerichten nicht zu.
+(2) Hat ein ordentliches Gericht gegen die Anwendung einer Verordnung aus dem Grund der Gesetzwidrigkeit Bedenken, so hat es den Antrag auf Aufhebung dieser Verordnung beim Verfassungsgerichtshof zu stellen. Hat der Oberste Gerichtshof oder ein zur Entscheidung in zweiter Instanz zuständiges ordentliches Gericht gegen die Anwendung eines Gesetzes aus dem Grund der Verfassungswidrigkeit Bedenken, so hat es den Antrag auf Aufhebung dieses Gesetzes beim Verfassungsgerichtshof zu stellen.
+(3) Ist die vom ordentlichen Gericht anzuwendende Rechtsvorschrift bereits außer Kraft getreten, so hat der Antrag des ordentlichen Gerichtes an den Verfassungsgerichtshof die Entscheidung zu begehren, dass die Rechtsvorschrift gesetzwidrig oder verfassungswidrig war.
+(4) Für Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) gelten Abs. 2 erster Satz und Abs. 3, für Staatsverträge nach Maßgabe des Art. 140a die Abs. 2 und 3 sinngemäß.
+(5) Durch Bundesgesetz ist zu bestimmen, welche Wirkungen ein Antrag gemäß Abs. 2, Abs. 3 oder Abs. 4 für das beim ordentlichen Gericht anhängige Verfahren hat.
 
 ## Art. 90
-<!-- {"label":"Art. 90","id":"NOR40045806","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 90","id":"NOR40139643","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 90. (1) Die Verhandlungen in Zivil- und Strafrechtssachen vor dem erkennenden Gericht sind mündlich und öffentlich. Ausnahmen bestimmt das Gesetz.
+Artikel 90. (1) Die Verhandlungen in Zivil- und Strafrechtssachen vor dem erkennenden ordentlichen Gericht sind mündlich und öffentlich. Ausnahmen bestimmt das Gesetz.
 (2) Im Strafverfahren gilt der Anklageprozess.
 
 ## Art. 90a
-<!-- {"label":"Art. 90a","id":"NOR40094615","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 90a","id":"NOR40139678","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 90a. Staatsanwälte sind Organe der Gerichtsbarkeit. In Verfahren wegen mit gerichtlicher Strafe bedrohter Handlungen nehmen sie Ermittlungs- und Anklagefunktionen wahr. Durch Bundesgesetz werden die näheren Regelungen über ihre Bindung an die Weisungen der ihnen vorgesetzten Organe getroffen.
+Artikel 90a. Staatsanwälte sind Organe der ordentlichen Gerichtsbarkeit. In Verfahren wegen mit gerichtlicher Strafe bedrohter Handlungen nehmen sie Ermittlungs- und Anklagefunktionen wahr. Durch Bundesgesetz werden die näheren Regelungen über ihre Bindung an die Weisungen der ihnen vorgesetzten Organe getroffen.
 
 ## Art. 91
 <!-- {"label":"Art. 91","id":"NOR40024404","since":"2002-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
@@ -1188,7 +1187,7 @@ Artikel 92. (1) Oberste Instanz in Zivil- und Strafrechtssachen ist der Oberste 
 Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bundesgesetz erteilt.
 
 ## Art. 94
-<!-- {"label":"Art. 94","id":"NOR12002768","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 94","id":"NOR40152507","since":"2014-01-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 
@@ -1255,12 +1254,12 @@ Grenzvermarkung; Waren- und Viehverkehr mit dem Ausland; Zollwesen; Regelung und
 (5) Wenn in einem Land in Angelegenheiten der unmittelbaren Bundesverwaltung die sofortige Erlassung von Maßnahmen zur Abwehr eines offenkundigen, nicht wieder gutzumachenden Schadens für die Allgemeinheit zu einer Zeit notwendig wird, zu der die obersten Organe der Verwaltung des Bundes wegen höherer Gewalt dazu nicht in der Lage sind, hat der Landeshauptmann an deren Stelle die Maßnahmen zu treffen.
 
 ## Art. 103
-<!-- {"label":"Art. 103","id":"NOR40045813","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 103","id":"NOR40139683","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 103. (1) In den Angelegenheiten der mittelbaren Bundesverwaltung ist der Landeshauptmann an die Weisungen der Bundesregierung sowie der einzelnen Bundesminister gebunden (Art. 20) und verpflichtet, um die Durchführung solcher Weisungen zu bewirken, auch die ihm in seiner Eigenschaft als Organ des selbständigen Wirkungsbereiches des Landes zu Gebote stehenden Mittel anzuwenden.
 (2) Die Landesregierung kann bei Aufstellung ihrer Geschäftsordnung beschließen, dass einzelne Gruppen von Angelegenheiten der mittelbaren Bundesverwaltung wegen ihres sachlichen Zusammenhanges mit Angelegenheiten des selbständigen Wirkungsbereiches des Landes im Namen des Landeshauptmannes von Mitgliedern der Landesregierung zu führen sind. In diesen Angelegenheiten sind die betreffenden Mitglieder der Landesregierung an die Weisungen des Landeshauptmannes ebenso gebunden (Art. 20) wie dieser an die Weisungen der Bundesregierung oder der einzelnen Bundesminister.
 (3) Nach Abs. 1 ergehende Weisungen der Bundesregierung oder der einzelnen Bundesminister sind auch in Fällen des Abs. 2 an den Landeshauptmann zu richten. Dieser ist, wenn er die bezügliche Angelegenheit der mittelbaren Bundesverwaltung nicht selbst führt, unter seiner Verantwortlichkeit (Art. 142 Abs. 2 lit. e) verpflichtet, die Weisung an das in Betracht kommende Mitglied der Landesregierung unverzüglich und unverändert auf schriftlichem Wege weiterzugeben und ihre Durchführung zu überwachen. Wird die Weisung nicht befolgt, trotzdem der Landeshauptmann die erforderlichen Vorkehrungen getroffen hat, so ist auch das betreffende Mitglied der Landesregierung gemäß Art. 142 der Bundesregierung verantwortlich.
-(4) In den Angelegenheiten der mittelbaren Bundesverwaltung endet der administrative Instanzenzug, sofern der Landeshauptmann als Rechtsmittelbehörde zu entscheiden hat und nicht durch Bundesgesetz ausnahmsweise auf Grund der Bedeutung der Angelegenheit ausdrücklich anderes bestimmt ist, beim Landeshauptmann; steht die Entscheidung in erster Instanz dem Landeshauptmann zu, so geht der Instanzenzug in den Angelegenheiten der mittelbaren Bundesverwaltung, wenn nicht bundesgesetzlich anderes bestimmt ist, bis zum zuständigen Bundesminister.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 51/2012)
 
 ## Art. 104
 <!-- {"label":"Art. 104","id":"NOR40045814","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1287,28 +1286,23 @@ Artikel 106. Zur Leitung des inneren Dienstes des Amtes der Landesregierung wird
 Artikel 108. Für die Bundeshauptstadt Wien als Land hat der Gemeinderat auch die Funktion des Landtages, der Stadtsenat auch die Funktion der Landesregierung, der Bürgermeister auch die Funktion des Landeshauptmannes, der Magistrat auch die Funktion des Amtes der Landesregierung und der Magistratsdirektor auch die Funktion des Landesamtsdirektors.
 
 ## Art. 109
-<!-- {"label":"Art. 109","id":"NOR40045818","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 109","id":"NOR40139684","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 109. In den Angelegenheiten der mittelbaren Bundesverwaltung geht der Instanzenzug, soweit ein solcher nicht durch Bundesgesetz ausgeschlossen ist, im Lande Wien vom Magistrat als Bezirksverwaltungsbehörde oder, soweit in erster Instanz Bundesbehörden mit der Vollziehung betraut sind (Art. 102 Abs. 1 zweiter Satz), von diesen an den Bürgermeister als Landeshauptmann; im Übrigen gilt Art. 103 Abs. 4.
-
-## Art. 111
-<!-- {"label":"Art. 111","id":"NOR12002786","since":"1945-12-19"} -->
-
-Artikel 111. In den Angelegenheiten des Bauwesens und des Abgabenwesens steht die Entscheidung in oberster Instanz besonderen Kollegialbehörden zu. Die Zusammensetzung und Bestellung dieser Kollegialbehörden wird landesgesetzlich geregelt.
+Artikel 109. Art. 102 Abs. 1 gilt für die Bundeshauptstadt Wien mit der Maßgabe, dass die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Bürgermeister als Landeshauptmann und der ihm unterstellte Magistrat als Bezirksverwaltungsbehörde ausüben (mittelbare Bundesverwaltung).
 
 ## Art. 112
-<!-- {"label":"Art. 112","id":"NOR40094630","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 112","id":"NOR40139685","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 112. Nach Maßgabe der Art. 108 bis 111 gelten für die Bundeshauptstadt Wien im Übrigen die Bestimmungen des Abschnittes A des fünften Hauptstückes mit Ausnahme des Art. 117 Abs. 6 zweiter Satz, des Art. 119 Abs. 4 und des Art. 119a. Art. 142 Abs. 2 lit. e findet auch auf die Führung des vom Bund der Bundeshauptstadt Wien übertragenen Wirkungsbereiches Anwendung.
+Artikel 112. Nach Maßgabe der Art. 108 und 109 gelten für die Bundeshauptstadt Wien im Übrigen die Bestimmungen des Abschnittes A des fünften Hauptstückes mit Ausnahme des Art. 117 Abs. 6 zweiter Satz, des Art. 119 Abs. 4 und des Art. 119a. Art. 142 Abs. 2 lit. e findet auch auf die Führung des vom Bund der Bundeshauptstadt Wien übertragenen Wirkungsbereiches Anwendung.
 
 ## Art. 115
-<!-- {"label":"Art. 115","id":"NOR40094631","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 115","id":"NOR40139686","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Fünftes Hauptstück**
 **Selbstverwaltung**
 **A. Gemeinden**
 Artikel 115. (1) Soweit in den folgenden Artikeln von Gemeinden die Rede ist, sind darunter die Ortsgemeinden zu verstehen.
-(2) Soweit nicht ausdrücklich eine Zuständigkeit des Bundes festgesetzt ist, hat die Landesgesetzgebung das Gemeinderecht nach den Grundsätzen der folgenden Artikel dieses Abschnittes zu regeln. Die Zuständigkeit zur Regelung der gemäß den Art. 118, 118a und 119 von den Gemeinden zu besorgenden Angelegenheiten bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
+(2) Soweit nicht ausdrücklich eine Zuständigkeit des Bundes festgesetzt ist, hat die Landesgesetzgebung das Gemeinderecht nach den Grundsätzen der folgenden Artikel dieses Abschnittes zu regeln. Die Zuständigkeit zur Regelung der gemäß den Art. 118, 118a und 119 von den Gemeinden zu besorgenden Angelegenheiten einschließlich eines allfälligen Ausschlusses des Instanzenzuges bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
 (3) Der Österreichische Gemeindebund und der Österreichische Städtebund sind berufen, die Interessen der Gemeinden zu vertreten.
 
 ## Art. 116
@@ -1352,7 +1346,7 @@ Artikel 117. (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
 (8) In Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann die Landesgesetzgebung die unmittelbare Teilnahme und Mitwirkung der zum Gemeinderat Wahlberechtigten vorsehen.
 
 ## Art. 118
-<!-- {"label":"Art. 118","id":"NOR40139688","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 118","id":"NOR40139715","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 118. (1) Der Wirkungsbereich der Gemeinde ist ein eigener und ein vom Bund oder vom Land übertragener.
 (2) Der eigene Wirkungsbereich umfasst neben den im Art. 116 Abs. 2 angeführten Angelegenheiten alle Angelegenheiten, die im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet sind, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden. Die Gesetze haben derartige Angelegenheiten ausdrücklich als solche des eigenen Wirkungsbereiches der Gemeinde zu bezeichnen.
@@ -1389,17 +1383,17 @@ Artikel 119. (1) Der übertragene Wirkungsbereich umfasst die Angelegenheiten, d
 (4) Wegen Gesetzesverletzung sowie wegen Nichtbefolgung einer Verordnung oder einer Weisung können die in den Abs. 2 und 3 genannten Organe, soweit ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt, wenn sie auf dem Gebiet der Bundesvollziehung tätig waren, vom Landeshauptmann, wenn sie auf dem Gebiet der Landesvollziehung tätig waren, von der Landesregierung ihres Amtes verlustig erklärt werden. Die allfällige Mitgliedschaft einer solchen Person zum Gemeinderat wird hiedurch nicht berührt.
 
 ## Art. 119a
-<!-- {"label":"Art. 119a","id":"NOR40045827","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 119a","id":"NOR40139689","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 119a. (1) Der Bund und das Land üben das Aufsichtsrecht über die Gemeinde dahin aus, dass diese bei Besorgung des eigenen Wirkungsbereiches die Gesetze und Verordnungen nicht verletzt, insbesondere ihren Wirkungsbereich nicht überschreitet und die ihr gesetzlich obliegenden Aufgaben erfüllt.
 (2) Das Land hat ferner das Recht, die Gebarung der Gemeinde auf ihre Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu überprüfen. Das Ergebnis der Überprüfung ist dem Bürgermeister zur Vorlage an den Gemeinderat zu übermitteln. Der Bürgermeister hat die auf Grund des Überprüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten der Aufsichtsbehörde mitzuteilen.
 (3) Das Aufsichtsrecht und dessen gesetzliche Regelung stehen, insoweit als der eigene Wirkungsbereich der Gemeinde Angelegenheiten aus dem Bereich der Bundesvollziehung umfasst, dem Bund, im Übrigen den Ländern zu; das Aufsichtsrecht ist von den Behörden der allgemeinen staatlichen Verwaltung auszuüben.
 (4) Die Aufsichtsbehörde ist berechtigt, sich über jedwede Angelegenheit der Gemeinde zu unterrichten. Die Gemeinde ist verpflichtet, die von der Aufsichtsbehörde im einzelnen Fall verlangten Auskünfte zu erteilen und Prüfungen an Ort und Stelle vornehmen zu lassen.
-(5) Wer durch den Bescheid eines Gemeindeorgans in Angelegenheiten des eigenen Wirkungsbereiches in seinen Rechten verletzt zu sein behauptet, kann nach Erschöpfung des Instanzenzuges (Art. 118 Abs. 4) innerhalb von zwei Wochen nach Erlassung des Bescheides dagegen Vorstellung bei der Aufsichtsbehörde erheben. Diese hat den Bescheid, wenn Rechte des Einschreiters durch ihn verletzt werden, aufzuheben und die Angelegenheit zur neuerlichen Entscheidung an die Gemeinde zu verweisen. Für Städte mit eigenem Statut kann die zuständige Gesetzgebung (Abs. 3) anordnen, dass die Vorstellung an die Aufsichtsbehörde nicht stattfindet.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 51/2012)
 (6) Die Gemeinde hat im eigenen Wirkungsbereich erlassene Verordnungen der Aufsichtsbehörde unverzüglich mitzuteilen. Die Aufsichtsbehörde hat gesetzwidrige Verordnungen nach Anhörung der Gemeinde durch Verordnung aufzuheben und die Gründe hiefür der Gemeinde gleichzeitig mitzuteilen.
 (7) Sofern die zuständige Gesetzgebung (Abs. 3) als Aufsichtsmittel die Auflösung des Gemeinderates vorsieht, kommt diese Maßnahme in Ausübung des Aufsichtsrechtes des Landes der Landesregierung, in Ausübung des Aufsichtsrechtes des Bundes dem Landeshauptmann zu. Die Zulässigkeit der Ersatzvornahme als Aufsichtsmittel ist auf die Fälle unbedingter Notwendigkeit zu beschränken. Die Aufsichtsmittel sind unter möglichster Schonung erworbener Rechte Dritter zu handhaben.
 (8) Einzelne von der Gemeinde im eigenen Wirkungsbereich zu treffende Maßnahmen, durch die auch überörtliche Interessen in besonderem Maß berührt werden, insbesondere solche von besonderer finanzieller Bedeutung, können durch die zuständige Gesetzgebung (Abs. 3) an eine Genehmigung der Aufsichtsbehörde gebunden werden. Als Grund für die Versagung der Genehmigung darf nur ein Tatbestand vorgesehen werden, der die Bevorzugung überörtlicher Interessen eindeutig rechtfertigt.
-(9) Die Gemeinde hat im aufsichtsbehördlichen Verfahren Parteistellung; sie ist berechtigt, gegen die Aufsichtsbehörde vor dem Verwaltungsgerichtshof (Art. 131 und 132) und vor dem Verfassungsgerichtshof (Art. 144) Beschwerde zu führen.
+(9) Die Gemeinde ist Partei des aufsichtsbehördlichen Verfahrens und hat das Recht, Beschwerde beim Verwaltungsgericht (Art. 130 bis 132) zu erheben. Sie ist Partei des Verfahrens vor dem Verwaltungsgericht und hat das Recht, Revision beim Verwaltungsgerichtshof (Art. 133) und Beschwerde beim Verfassungsgerichtshof (Art. 144) zu erheben.
 (10) Die Bestimmungen dieses Artikels sind auf die Aufsicht über Gemeindeverbände, soweit diese Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde besorgen, entsprechend anzuwenden.
 
 ## Art. 120
@@ -1550,64 +1544,15 @@ Artikel 127c. Ist in einem Land ein Landesrechnungshof eingerichtet, können dur
 Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des Rechnungshofes werden durch Bundesgesetz getroffen.
 
 ## Art. 129
-<!-- {"label":"Art. 129","id":"NOR40094638","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 129","id":"NOR40139691","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Siebentes Hauptstück**
 **Garantien der Verfassung und Verwaltung**
-Artikel 129. Zur Sicherung der Gesetzmäßigkeit der gesamten öffentlichen Verwaltung sind die unabhängigen Verwaltungssenate in den Ländern, der Asylgerichtshof und der Verwaltungsgerichtshof berufen.
-
-## Art. 129a
-<!-- {"label":"Art. 129a","id":"NOR40068038","since":"2006-01-01"} -->
-
-**A. Unabhängige Verwaltungssenate in den Ländern**
-Artikel 129a. (1) Die unabhängigen Verwaltungssenate in den Ländern erkennen nach Erschöpfung des administrativen Instanzenzuges, sofern ein solcher in Betracht kommt,
-- 1. in Verfahren wegen Verwaltungsübertretungen, ausgenommen Finanzstrafsachen des Bundes,
-- 2. über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt in ihren Rechten verletzt zu sein, ausgenommen in Finanzstrafsachen des Bundes,
-- 3. in sonstigen Angelegenheiten, die ihnen durch die die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetze zugewiesen werden,
-- 4. über Beschwerden wegen Verletzung der Entscheidungspflicht in Angelegenheiten der Z 1, soweit es sich um Privatanklagesachen oder um das landesgesetzliche Abgabenstrafrecht handelt, und der Z 3.
-(2) Es kann gesetzlich vorgesehen werden, dass die Entscheidungen in erster Instanz unmittelbar beim unabhängigen Verwaltungssenat im Land angefochten werden können. In den Angelegenheiten der mittelbaren Bundesverwaltung sowie der Art. 11 und 12 dürfen derartige Bundesgesetze nur mit Zustimmung der beteiligten Länder kundgemacht werden.
-(3) Art. 89 gilt sinngemäß auch für die unabhängigen Verwaltungssenate in den Ländern.
-
-## Art. 129b
-<!-- {"label":"Art. 129b","id":"NOR40068039","since":"2006-01-01"} -->
-
-Artikel 129b. (1) Die unabhängigen Verwaltungssenate in den Ländern bestehen aus einem Vorsitzenden, einem Stellvertretenden Vorsitzenden und der erforderlichen Zahl von sonstigen Mitgliedern. Ihre Mitglieder werden von der Landesregierung für mindestens sechs Jahre ernannt. Wenigstens der vierte Teil der Mitglieder soll aus Berufsstellungen im Bund entnommen werden.
-(2) Die Mitglieder der unabhängigen Verwaltungssenate in den Ländern sind bei Besorgung der ihnen nach den Art. 129a und 129b zukommenden Aufgaben an keine Weisungen gebunden. Die Geschäfte sind auf die Mitglieder des unabhängigen Verwaltungssenates für die landesgesetzlich bestimmte Zeit im voraus zu verteilen; eine nach dieser Einteilung einem Mitglied zufallende Sache darf ihm nur im Falle der Behinderung durch Verfügung des Vorsitzenden abgenommen werden.
-(3) Vor Ablauf der Bestellungsdauer dürfen die Mitglieder der unabhängigen Verwaltungssenate in den Ländern nur in den gesetzlich bestimmten Fällen und nur auf Beschluss des unabhängigen Verwaltungssenates ihres Amtes enthoben werden.
-(4) Die Mitglieder der unabhängigen Verwaltungssenate in den Ländern müssen rechtskundig sein. Sie dürfen für die Dauer ihres Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes hervorrufen könnte.
-(5) Nach dem das Verfahren vor den unabhängigen Verwaltungssenaten in den Ländern regelnden Bundesgesetz entscheiden diese Behörden durch mehrere oder durch einzelne Mitglieder.
-(6) Die Organisation der unabhängigen Verwaltungssenate in den Ländern sowie das Dienstrecht ihrer Mitglieder werden durch Landesgesetze, das Verfahren durch Bundesgesetz geregelt.
-
-## Art. 129c
-<!-- {"label":"Art. 129c","id":"NOR40094639","since":"2008-07-01"} -->
-
-**B. Asylgerichtshof**
-Artikel 129c. Der Asylgerichtshof erkennt nach Erschöpfung des Instanzenzuges
-- 1. über Bescheide der Verwaltungsbehörden in Asylsachen,
-- 2. über Beschwerden wegen Verletzung der Entscheidungspflicht in Asylsachen.
-
-## Art. 129d
-<!-- {"label":"Art. 129d","id":"NOR40094640","since":"2008-07-01"} -->
-
-Artikel 129d. (1) Der Sitz des Asylgerichtshofes ist die Bundeshauptstadt Wien; die Errichtung von Außenstellen ist zulässig.
-(2) Der Asylgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten und der erforderlichen Zahl von sonstigen Mitgliedern. Die Mitglieder des Asylgerichtshofes ernennt der Bundespräsident auf Vorschlag der Bundesregierung.
-(3) Alle Mitglieder des Asylgerichtshofes müssen das Studium der Rechtswissenschaften oder die rechts- und staatswissenschaftlichen Studien abgeschlossen haben und zumindest über eine fünfjährige juristische Berufserfahrung verfügen.
-(4) Die Mitglieder des Asylgerichtshofes sind Richter. Art. 87 Abs. 1 und 2 und Art. 88 Abs. 1 und 2 sind sinngemäß anzuwenden.
-
-## Art. 129e
-<!-- {"label":"Art. 129e","id":"NOR40094641","since":"2008-07-01"} -->
-
-Artikel 129e. (1) Der Asylgerichtshof erkennt durch Einzelrichter oder in Senaten, die von der Vollversammlung oder einem aus ihrer Mitte zu wählenden Ausschuss, in dem der Präsident den Vorsitz führt, aus den Mitgliedern des Asylgerichtshofes zu bilden sind. Rechtsfragen, denen grundsätzliche Bedeutung zukommt, weil von der bisherigen Rechtsprechung des Verwaltungsgerichtshofes abgewichen werden würde, eine Rechtsprechung des Verwaltungsgerichtshofes fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird, sowie Rechtsfragen, die sich in einer erheblichen Anzahl von Verfahren stellen, sind auf Antrag des Einzelrichters oder Senates in einem verstärkten Senat zu entscheiden (Grundsatzentscheidung). Auf Antrag des Bundesministers für Inneres ist eine Grundsatzentscheidung zu treffen.
-(2) Die Geschäfte sind durch die Vollversammlung oder deren Ausschuss auf die Einzelrichter und die Senate für die durch Bundesgesetz bestimmte Zeit im Voraus zu verteilen. Eine nach dieser Geschäftsverteilung einem Mitglied zufallende Sache darf ihm nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn es wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
-(3) Art. 89 gilt sinngemäß auch für den Asylgerichtshof.
-
-## Art. 129f
-<!-- {"label":"Art. 129f","id":"NOR40094642","since":"2008-07-01"} -->
-
-Artikel 129f. Die näheren Bestimmungen über die Organisation und das Verfahren des Asylgerichtshofes werden durch Bundesgesetz getroffen.
+**A. Verwaltungsgerichtsbarkeit**
+Artikel 129. Für jedes Land besteht ein Verwaltungsgericht des Landes. Für den Bund bestehen ein als Bundesverwaltungsgericht zu bezeichnendes Verwaltungsgericht des Bundes und ein als Bundesfinanzgericht zu bezeichnendes Verwaltungsgericht des Bundes für Finanzen.
 
 ## Art. 130
-<!-- {"label":"Art. 130","id":"NOR40045842","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 130","id":"NOR40152554","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 **C. Verwaltungsgerichtshof**
 Artikel 130. (1) Der Verwaltungsgerichtshof erkennt über Beschwerden, womit
@@ -1617,7 +1562,7 @@ behauptet wird. Der Verwaltungsgerichtshof erkennt außerdem über Beschwerden g
 (2) Rechtswidrigkeit liegt nicht vor, soweit die Gesetzgebung von einer bindenden Regelung des Verhaltens der Verwaltungsbehörde absieht und die Bestimmung dieses Verhaltens der Behörde selbst überlässt, die Behörde aber von diesem freien Ermessen im Sinne des Gesetzes Gebrauch gemacht hat.
 
 ## Art. 131
-<!-- {"label":"Art. 131","id":"NOR40139693","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 131","id":"NOR40139716","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtswidrigkeit Beschwerde erheben:
 - 1. wer durch den Bescheid in seinen Rechten verletzt zu sein behauptet, nach Erschöpfung des Instanzenzuges;
@@ -1627,27 +1572,39 @@ Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtsw
 (3) Der Verwaltungsgerichtshof kann die Behandlung einer Beschwerde gegen einen Bescheid eines unabhängigen Verwaltungssenates, des unabhängigen Finanzsenates oder einer Behörde gemäß Art. 20 Abs. 2 Z 2 oder 3 durch Beschluss ablehnen, wenn die Entscheidung nicht von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil der Bescheid von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird, in Verwaltungsstrafsachen und Finanzstrafsachen jedoch nur dann, wenn eine geringe Geldstrafe verhängt wurde.
 
 ## Art. 132
-<!-- {"label":"Art. 132","id":"NOR12012643","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 132","id":"NOR40139694","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 132. Beschwerde wegen Verletzung der Entscheidungspflicht durch Verwaltungsbehörden einschließlich der unabhängigen Verwaltungssenate kann erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt war. In Verwaltungsstrafsachen ist eine Beschwerde wegen Verletzung der Entscheidungspflicht nicht zulässig; dies gilt nicht für Privatanklage- und für Finanzstrafsachen.
-
-## Art. 132a
-<!-- {"label":"Art. 132a","id":"NOR40094643","since":"2008-07-01"} -->
-
-Artikel 132a. (1) Der Verwaltungsgerichtshof erkennt über Grundsatzentscheidungen des Asylgerichtshofes gemäß Art. 129e Abs. 1 zweiter Satz.
-(2) Grundsatzentscheidungen des Asylgerichtshofes sind dem Verwaltungsgerichtshof von Amts wegen vorzulegen. Der Verwaltungsgerichtshof hat immer in der Sache selbst zu entscheiden. Ergeht die Entscheidung des Verwaltungsgerichtshofes nicht innerhalb von sechs Monaten nach Vorlage der Grundsatzentscheidung, so gilt die Grundsatzentscheidung als bestätigt; durch Bundesgesetz kann für besondere Fälle eine Hemmung oder Unterbrechung dieser Frist vorgesehen werden. Grundsatzentscheidungen sind für alle Fälle verbindlich, in denen die mit ihnen beantwortete Rechtsfrage zu lösen ist.
+Artikel 132. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtswidrigkeit Beschwerde erheben:
+- 1. wer durch den Bescheid in seinen Rechten verletzt zu sein behauptet;
+- 2. der zuständige Bundesminister in Rechtssachen in einer Angelegenheit der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 oder in Rechtssachen, in denen dem Bescheid eines Landes- oder Bezirksschulrates ein kollegialer Beschluss zugrunde liegt.
+(2) Gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt kann wegen Rechtswidrigkeit Beschwerde erheben, wer durch sie in seinen Rechten verletzt zu sein behauptet.
+(3) Wegen Verletzung der Entscheidungspflicht kann Beschwerde erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt zu sein behauptet.
+(4) Gegen Weisungen gemäß Art. 81a Abs. 4 kann die Schulbehörde auf Grund eines Beschlusses des Kollegiums Beschwerde erheben.
+(5) Wer in anderen als den in Abs. 1 und 2 genannten Fällen und in den Fällen, in denen ein Gesetz gemäß Art. 130 Abs. 2 eine Zuständigkeit der Verwaltungsgerichte vorsieht, wegen Rechtswidrigkeit Beschwerde erheben kann, bestimmen die Bundes- oder Landesgesetze.
+(6) In den Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann Beschwerde beim Verwaltungsgericht erst nach Erschöpfung des Instanzenzuges erhoben werden.
 
 ## Art. 133
-<!-- {"label":"Art. 133","id":"NOR40046334","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 133","id":"NOR40139695","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 133. Ausgeschlossen von der Zuständigkeit des Verwaltungsgerichtshofes sind:
-- 1. die Angelegenheiten, die zur Zuständigkeit des Verfassungsgerichtshofes gehören;
-- 2. (Anm.: Aufgehoben durch Art. I Z 37 BVG, BGBl. Nr. 444/1974.)
-- 3. die Angelegenheiten des Patentwesens;
-- 4. die Angelegenheiten, über die in oberster Instanz die Entscheidung einer Kollegialbehörde zusteht, wenn nach dem die Einrichtung dieser Behörde regelnden Bundes- oder Landesgesetz unter den Mitgliedern sich wenigstens ein Richter befindet, auch die übrigen Mitglieder in Ausübung dieses Amtes an keine Weisungen gebunden sind, die Bescheide der Behörde nicht der Aufhebung oder Abänderung im Verwaltungsweg unterliegen und nicht, ungeachtet des Zutreffens dieser Bedingungen, die Anrufung des Verwaltungsgerichtshofes ausdrücklich für zulässig erklärt ist.
+Artikel 133. (1) Der Verwaltungsgerichtshof erkennt über
+- 1. Revisionen gegen das Erkenntnis eines Verwaltungsgerichtes wegen Rechtswidrigkeit;
+- 2. Anträge auf Fristsetzung wegen Verletzung der Entscheidungspflicht durch ein Verwaltungsgericht;
+- 3. Kompetenzkonflikte zwischen Verwaltungsgerichten oder zwischen einem Verwaltungsgericht und dem Verwaltungsgerichtshof.
+(2) Durch Bundes- oder Landesgesetz können sonstige Zuständigkeiten des Verwaltungsgerichtshofes zur Entscheidung über Anträge eines ordentlichen Gerichtes auf Feststellung der Rechtswidrigkeit eines Bescheides oder eines Erkenntnisses eines Verwaltungsgerichtes vorgesehen werden.
+(3) Rechtswidrigkeit liegt nicht vor, soweit das Verwaltungsgericht Ermessen im Sinne des Gesetzes geübt hat.
+(4) Gegen ein Erkenntnis des Verwaltungsgerichtes ist die Revision zulässig, wenn sie von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil das Erkenntnis von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird. Hat das Erkenntnis nur eine geringe Geldstrafe zum Gegenstand, kann durch Bundesgesetz vorgesehen werden, dass die Revision unzulässig ist.
+(5) Von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen sind Rechtssachen, die zur Zuständigkeit des Verfassungsgerichtshofes gehören.
+(6) Gegen das Erkenntnis eines Verwaltungsgerichtes kann wegen Rechtswidrigkeit Revision erheben:
+- 1. wer durch das Erkenntnis in seinen Rechten verletzt zu sein behauptet;
+- 2. die belangte Behörde des Verfahrens vor dem Verwaltungsgericht;
+- 3. der zuständige Bundesminister in den im Art. 132 Abs. 1 Z 2 genannten Rechtssachen;
+- 4. die Schulbehörde auf Grund eines Beschlusses des Kollegiums in den im Art. 132 Abs. 4 genannten Rechtssachen.
+(7) Wegen Verletzung der Entscheidungspflicht kann einen Antrag auf Fristsetzung stellen, wer im Verfahren vor dem Verwaltungsgericht als Partei zur Geltendmachung der Entscheidungspflicht berechtigt zu sein behauptet.
+(8) Wer in anderen als den in Abs. 6 genannten Fällen wegen Rechtswidrigkeit Revision erheben kann, bestimmen die Bundes- oder Landesgesetze.
+(9) Auf die Beschlüsse der Verwaltungsgerichte sind die für ihre Erkenntnisse geltenden Bestimmungen dieses Artikels sinngemäß anzuwenden. Inwieweit gegen Beschlüsse der Verwaltungsgerichte Revision erhoben werden kann, bestimmt das die Organisation und das Verfahren des Verwaltungsgerichtshofes regelnde besondere Bundesgesetz.
 
 ## Art. 134
-<!-- {"label":"Art. 134","id":"NOR40139696","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 134","id":"NOR40139717","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 134. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten und der erforderlichen Zahl von sonstigen Mitgliedern (Senatspräsidenten und Räten).
 (2) Den Präsidenten, den Vizepräsidenten und die übrigen Mitglieder des Verwaltungsgerichtshofes ernennt der Bundespräsident auf Vorschlag der Bundesregierung. Die Bundesregierung erstattet ihre Vorschläge, soweit es sich nicht um die Stelle des Präsidenten oder des Vizepräsidenten handelt, auf Grund von Dreiervorschlägen der Vollversammlung des Verwaltungsgerichtshofes.
@@ -1657,30 +1614,41 @@ Artikel 134. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, eine
 (6) Die Mitglieder des Verwaltungsgerichtshofes sind Richter. Art. 87 Abs. 1 und 2 und Art. 88 Abs. 1 und 2 sind sinngemäß anzuwenden.
 
 ## Art. 135
-<!-- {"label":"Art. 135","id":"NOR40094644","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 135","id":"NOR40139697","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten, die von der Vollversammlung aus den Mitgliedern des Gerichtshofes zu bilden sind.
-(2) Die Geschäfte sind durch die Vollversammlung auf die Senate für die durch Bundesgesetz bestimmte Zeit im Voraus zu verteilen.
-(3) Eine nach dieser Geschäftsverteilung einem Mitglied zufallende Sache darf ihm nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn es wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
-(4) Art. 89 gilt sinngemäß auch für den Verwaltungsgerichtshof.
+Artikel 135. (1) Die Verwaltungsgerichte erkennen durch Einzelrichter. Im Gesetz über das Verfahren der Verwaltungsgerichte oder in Bundes- oder Landesgesetzen kann vorgesehen werden, dass die Verwaltungsgerichte durch Senate entscheiden. Die Größe der Senate wird durch das Gesetz über die Organisation des Verwaltungsgerichtes festgelegt. Die Senate sind von der Vollversammlung oder einem aus ihrer Mitte zu wählenden Ausschuss, der aus dem Präsidenten, dem Vizepräsidenten und einer gesetzlich zu bestimmenden Zahl von sonstigen Mitgliedern des Verwaltungsgerichtes zu bestehen hat, aus den Mitgliedern des Verwaltungsgerichtes und, soweit in Bundes- oder Landesgesetzen die Mitwirkung von fachkundigen Laienrichtern an der Rechtsprechung vorgesehen ist, aus einer in diesen zu bestimmenden Anzahl von fachkundigen Laienrichtern zu bilden. Insoweit ein Bundesgesetz vorsieht, dass ein Verwaltungsgericht des Landes in Senaten zu entscheiden hat oder dass fachkundige Laienrichter an der Rechtsprechung mitwirken, muss hiezu die Zustimmung der beteiligten Länder eingeholt werden. Der Verwaltungsgerichtshof erkennt durch Senate, die von der Vollversammlung oder einem aus ihrer Mitte zu wählenden Ausschuss, der aus dem Präsidenten, dem Vizepräsidenten und einer gesetzlich zu bestimmenden Zahl von sonstigen Mitgliedern des Verwaltungsgerichtshofes zu bestehen hat, aus den Mitgliedern des Verwaltungsgerichtshofes zu bilden sind.
+(2) Die vom Verwaltungsgericht zu besorgenden Geschäfte sind durch die Vollversammlung oder einen aus ihrer Mitte zu wählenden Ausschuss, der aus dem Präsidenten, dem Vizepräsidenten und einer gesetzlich zu bestimmenden Zahl von sonstigen Mitgliedern des Verwaltungsgerichtes zu bestehen hat, auf die Einzelrichter und die Senate für die gesetzlich bestimmte Zeit im Voraus zu verteilen. Die vom Verwaltungsgerichtshof zu besorgenden Geschäfte sind durch die Vollversammlung oder einen aus ihrer Mitte zu wählenden Ausschuss, der aus dem Präsidenten, dem Vizepräsidenten und einer gesetzlich zu bestimmenden Zahl von sonstigen Mitgliedern des Verwaltungsgerichtshofes zu bestehen hat, auf die Senate für die gesetzlich bestimmte Zeit im Voraus zu verteilen.
+(3) Eine nach der Geschäftsverteilung einem Mitglied zufallende Sache darf ihm nur durch das gemäß Abs. 2 zuständige Organ und nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn es wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
+(4) Art. 89 ist auf die Verwaltungsgerichte und den Verwaltungsgerichtshof sinngemäß anzuwenden.
+
+## Art. 135a
+<!-- {"label":"Art. 135a","id":"NOR40139718","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+
+Artikel 135a. (1) Im Gesetz über die Organisation des Verwaltungsgerichtes kann die Besorgung einzelner, genau zu bezeichnender Arten von Geschäften besonders ausgebildeten nichtrichterlichen Bediensteten übertragen werden.
+(2) Das nach der Geschäftsverteilung zuständige Mitglied des Verwaltungsgerichtes kann jedoch jederzeit die Erledigung solcher Geschäfte sich vorbehalten oder an sich ziehen.
+(3) Bei der Besorgung der im Abs. 1 bezeichneten Geschäfte sind die nichtrichterlichen Bediensteten nur an die Weisungen des nach der Geschäftsverteilung zuständigen Mitgliedes des Verwaltungsgerichtes gebunden. Art. 20 Abs. 1 dritter Satz ist anzuwenden.
 
 ## Art. 136
-<!-- {"label":"Art. 136","id":"NOR40045846","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 136","id":"NOR40139698","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 136. Die näheren Bestimmungen über Einrichtung, Aufgabenkreis und Verfahren des Verwaltungsgerichtshofes werden durch ein besonderes Bundesgesetz und auf Grund dieses durch eine von der Vollversammlung zu beschließende Geschäftsordnung geregelt.
+Artikel 136. (1) Die Organisation der Verwaltungsgerichte der Länder wird durch Landesgesetz geregelt, die Organisation der Verwaltungsgerichte des Bundes durch Bundesgesetz.
+(2) Das Verfahren der Verwaltungsgerichte mit Ausnahme des Verwaltungsgerichtes des Bundes für Finanzen wird durch ein besonderes Bundesgesetz einheitlich geregelt. Der Bund hat den Ländern Gelegenheit zu geben, an der Vorbereitung solcher Gesetzesvorhaben mitzuwirken. Durch Bundes- oder Landesgesetz können Regelungen über das Verfahren der Verwaltungsgerichte getroffen werden, wenn sie zur Regelung des Gegenstandes erforderlich sind oder soweit das im ersten Satz genannte besondere Bundesgesetz dazu ermächtigt.
+(3) Das Verfahren des Verwaltungsgerichtes des Bundes für Finanzen wird durch Bundesgesetz geregelt. Durch Bundesgesetz kann auch das Abgabenverfahren vor den Verwaltungsgerichten der Länder geregelt werden.
+(4) Die Organisation und das Verfahren des Verwaltungsgerichtshofes werden durch ein besonderes Bundesgesetz geregelt.
+(5) Die Vollversammlungen der Verwaltungsgerichte und des Verwaltungsgerichtshofes beschließen auf Grund der nach den vorstehenden Absätzen erlassenen Gesetze Geschäftsordnungen.
 
 ## Art. 137
-<!-- {"label":"Art. 137","id":"NOR40045882","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 137","id":"NOR40139699","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-**D. Verfassungsgerichtshof**
+**B. Verfassungsgerichtsbarkeit**
 Artikel 137. Der Verfassungsgerichtshof erkennt über vermögensrechtliche Ansprüche gegen den Bund, die Länder, die Gemeinden und die Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind.
 
 ## Art. 138
-<!-- {"label":"Art. 138","id":"NOR40094645","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 138","id":"NOR40139700","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 138. (1) Der Verfassungsgerichtshof erkennt über Kompetenzkonflikte
 - 1. zwischen Gerichten und Verwaltungsbehörden;
-- 2. zwischen ordentlichen Gerichten und dem Asylgerichtshof oder dem Verwaltungsgerichtshof, zwischen dem Asylgerichtshof und dem Verwaltungsgerichtshof sowie zwischen dem Verfassungsgerichtshof selbst und allen anderen Gerichten;
+- 2. zwischen ordentlichen Gerichten und Verwaltungsgerichten oder dem Verwaltungsgerichtshof sowie zwischen dem Verfassungsgerichtshof selbst und allen anderen Gerichten;
 - 3. zwischen dem Bund und einem Land oder zwischen den Ländern untereinander.
 (2) Der Verfassungsgerichtshof stellt weiters auf Antrag der Bundesregierung oder einer Landesregierung fest, ob ein Akt der Gesetzgebung oder Vollziehung in die Zuständigkeit des Bundes oder der Länder fällt.
 
@@ -1691,31 +1659,45 @@ Artikel 138a. (1) Auf Antrag der Bundesregierung oder einer beteiligten Landesre
 (2) Wenn es in einer Vereinbarung im Sinne des Art. 15a Abs. 2 vorgesehen ist, stellt der Verfassungsgerichtshof ferner auf Antrag einer beteiligten Landesregierung fest, ob eine solche Vereinbarung vorliegt und ob die aus einer solchen Vereinbarung folgenden Verpflichtungen, soweit es sich nicht um vermögensrechtliche Ansprüche handelt, erfüllt worden sind.
 
 ## Art. 139
-<!-- {"label":"Art. 139","id":"NOR40045848","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 139","id":"NOR40139701","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 139. (1) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen einer Bundes- oder Landesbehörde auf Antrag eines Gerichtes, eines unabhängigen Verwaltungssenates oder des Bundesvergabeamtes, sofern aber der Verfassungsgerichtshof eine solche Verordnung in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Gesetzwidrigkeit von Verordnungen einer Landesbehörde auch auf Antrag der Bundesregierung und über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde auch auf Antrag einer Landesregierung und über Gesetzwidrigkeit von Verordnungen einer Gemeindeaufsichtsbehörde nach Art. 119a Abs. 6 auch auf Antrag der betreffenden Gemeinde. Er erkennt ferner über die Gesetzwidrigkeit von Verordnungen auf Antrag einer Person, die unmittelbar durch diese Gesetzwidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
+Artikel 139. (1) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen
+- 1. auf Antrag eines Gerichtes;
+- 2. von Amts wegen, wenn er die Verordnung in einer bei ihm anhängigen Rechtssache anzuwenden hätte;
+- 3. auf Antrag einer Person, die unmittelbar durch diese Gesetzwidrigkeit in ihren Rechten verletzt zu sein behauptet, wenn die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist;
+- 4. einer Bundesbehörde auch auf Antrag einer Landesregierung oder der Volksanwaltschaft;
+- 5. einer Landesbehörde auch auf Antrag der Bundesregierung oder, wenn landesverfassungsgesetzlich die Volksanwaltschaft auch für den Bereich der Verwaltung des betreffenden Landes für zuständig erklärt wurde, der Volksanwaltschaft oder einer Einrichtung gemäß Art. 148i Abs. 2;
+- 6. einer Aufsichtsbehörde nach Art. 119a Abs. 6 auch auf Antrag der Gemeinde, deren Verordnung aufgehoben wurde.
+Auf Anträge gemäß Z 3 ist Art. 89 Abs. 3 sinngemäß anzuwenden.
 (2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof eine Verordnung anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Gesetzmäßigkeit der Verordnung dennoch fortzusetzen.
-(3) Der Verfassungsgerichtshof darf eine Verordnung nur insoweit als gesetzwidrig aufheben, als ihre Aufhebung ausdrücklich beantragt wurde oder als sie der Verfassungsgerichtshof in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zur Auffassung, dass die ganze Verordnung
-  - a) der gesetzlichen Grundlage entbehrt,
-  - b) von einer unzuständigen Behörde erlassen wurde oder
-  - c) in gesetzwidriger Weise kundgemacht
-wurde, so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung der ganzen Verordnung offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß dem letzten Satz des Abs. 1 gestellt hat oder deren Rechtssache Anlass für die Einleitung eines amtswegigen Verordnungsprüfungsverfahrens gegeben hat.
-(4) Ist die Verordnung im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht, von einem unabhängigen Verwaltungssenat, vom Bundesvergabeamt oder von einer Person gestellt, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob die Verordnung gesetzwidrig war. Abs. 3 gilt sinngemäß.
+(3) Der Verfassungsgerichtshof darf eine Verordnung nur insoweit als gesetzwidrig aufheben, als ihre Aufhebung ausdrücklich beantragt wurde oder als er sie in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zur Auffassung, dass die ganze Verordnung
+- 1. der gesetzlichen Grundlage entbehrt,
+- 2. von einer unzuständigen Behörde erlassen wurde oder
+- 3. in gesetzwidriger Weise kundgemacht wurde,
+so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung der ganzen Verordnung offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß Abs. 1 Z 3 gestellt hat oder deren Rechtssache Anlass für die amtswegige Einleitung des Verordnungsprüfungsverfahrens gegeben hat.
+(4) Ist die Verordnung im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht oder von einer Person gestellt, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob die Verordnung gesetzwidrig war. Abs. 3 gilt sinngemäß.
 (5) Das Erkenntnis des Verfassungsgerichtshofes, mit dem eine Verordnung als gesetzwidrig aufgehoben wird, verpflichtet die zuständige oberste Behörde des Bundes oder des Landes zur unverzüglichen Kundmachung der Aufhebung. Dies gilt sinngemäß für den Fall eines Ausspruches gemäß Abs. 4. Die Aufhebung tritt mit Ablauf des Tages der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt, die sechs Monate, wenn aber gesetzliche Vorkehrungen erforderlich sind, 18 Monate nicht überschreiten darf.
 (6) Ist eine Verordnung wegen Gesetzwidrigkeit aufgehoben worden oder hat der Verfassungsgerichtshof gemäß Abs. 4 ausgesprochen, dass eine Verordnung gesetzwidrig war, so sind alle Gerichte und Verwaltungsbehörden an den Spruch des Verfassungsgerichtshofes gebunden. Auf die vor der Aufhebung verwirklichten Tatbestände mit Ausnahme des Anlassfalles ist jedoch die Verordnung weiterhin anzuwenden, sofern der Verfassungsgerichtshof nicht in seinem aufhebenden Erkenntnis anderes ausspricht. Hat der Verfassungsgerichtshof in seinem aufhebenden Erkenntnis eine Frist gemäß Abs. 5 gesetzt, so ist die Verordnung auf alle bis zum Ablauf dieser Frist verwirklichten Tatbestände mit Ausnahme des Anlassfalles anzuwenden.
 
 ## Art. 139a
-<!-- {"label":"Art. 139a","id":"NOR40045883","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 139a","id":"NOR40139702","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 139a. Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) auf Antrag eines Gerichtes, eines unabhängigen Verwaltungssenates oder des Bundesvergabeamtes, sofern aber der Verfassungsgerichtshof eine solche Kundmachung in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Gesetzwidrigkeit solcher Kundmachungen eines Landes auch auf Antrag der Bundesregierung und über Gesetzwidrigkeit solcher Kundmachungen des Bundes auch auf Antrag einer Landesregierung. Er erkennt ferner über Gesetzwidrigkeit solcher Kundmachungen auch auf Antrag einer Person, die unmittelbar durch diese Gesetzwidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern die Kundmachung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist. Art. 139 Abs. 2 bis 6 ist sinngemäß anzuwenden.
+Artikel 139a. Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages). Art. 139 ist sinngemäß anzuwenden.
 
 ## Art. 140
-<!-- {"label":"Art. 140","id":"NOR40094646","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 140","id":"NOR40139703","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit eines Bundes- oder Landesgesetzes auf Antrag des Obersten Gerichtshofes oder eines zur Entscheidung in zweiter Instanz zuständigen Gerichtes, eines unabhängigen Verwaltungssenates, des Asylgerichtshofes, des Verwaltungsgerichtshofes oder des Bundesvergabeamtes, sofern er aber ein solches Gesetz in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Verfassungswidrigkeit von Landesgesetzen auch auf Antrag der Bundesregierung und über Verfassungswidrigkeit von Bundesgesetzen auch auf Antrag einer Landesregierung, eines Drittels der Mitglieder des Nationalrates oder eines Drittels der Mitglieder des Bundesrates. Durch Landesverfassungsgesetz kann bestimmt werden, dass ein solches Antragsrecht hinsichtlich der Verfassungswidrigkeit von Landesgesetzen auch einem Drittel der Mitglieder des Landtages zusteht. Der Verfassungsgerichtshof erkennt ferner über Verfassungswidrigkeit von Gesetzen auf Antrag einer Person, die unmittelbar durch diese Verfassungswidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
+Artikel 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit
+- 1. von Gesetzen
+  - a) auf Antrag des Obersten Gerichtshofes, eines in zweiter Instanz zuständigen ordentlichen Gerichtes, eines Verwaltungsgerichtes oder des Verwaltungsgerichtshofes;
+  - b) von Amts wegen, wenn er das Gesetz in einer bei ihm anhängigen Rechtssache anzuwenden hätte;
+  - c) auf Antrag einer Person, die unmittelbar durch diese Verfassungswidrigkeit in ihren Rechten verletzt zu sein behauptet, wenn das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist;
+- 2. von Bundesgesetzen auch auf Antrag einer Landesregierung, eines Drittels der Mitglieder des Nationalrates oder eines Drittels der Mitglieder des Bundesrates;
+- 3. von Landesgesetzen auch auf Antrag der Bundesregierung oder, wenn dies landesverfassungsgesetzlich vorgesehen ist, auf Antrag eines Drittels der Mitglieder des Landtages.
+Auf Anträge gemäß Z 1 lit. c ist Art. 89 Abs. 3 sinngemäß anzuwenden.
 (2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof ein Gesetz anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Verfassungsmäßigkeit des Gesetzes dennoch fortzusetzen.
-(3) Der Verfassungsgerichtshof darf ein Gesetz nur insoweit als verfassungswidrig aufheben, als seine Aufhebung ausdrücklich beantragt wurde oder als der Verfassungsgerichtshof das Gesetz in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zu der Auffassung, dass das ganze Gesetz von einem nach der Kompetenzverteilung nicht berufenen Gesetzgebungsorgan erlassen oder in verfassungswidriger Weise kundgemacht wurde, so hat er das ganze Gesetz als verfassungswidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung des ganzen Gesetzes offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß dem letzten Satz des Abs. 1 gestellt hat oder deren Rechtssache Anlass für die Einleitung eines amtswegigen Gesetzesprüfungsverfahrens gegeben hat.
-(4) Ist das Gesetz im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht, von einem unabhängigen Verwaltungssenat, vom Bundesvergabeamt oder von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob das Gesetz verfassungswidrig war. Abs. 3 gilt sinngemäß.
+(3) Der Verfassungsgerichtshof darf ein Gesetz nur insoweit als verfassungswidrig aufheben, als seine Aufhebung ausdrücklich beantragt wurde oder als der Verfassungsgerichtshof das Gesetz in der bei ihm anhängigen Rechtssache anzuwenden hätte. Gelangt der Verfassungsgerichtshof jedoch zu der Auffassung, dass das ganze Gesetz von einem nach der Kompetenzverteilung nicht berufenen Gesetzgebungsorgan erlassen oder in verfassungswidriger Weise kundgemacht wurde, so hat er das ganze Gesetz als verfassungswidrig aufzuheben. Dies gilt nicht, wenn die Aufhebung des ganzen Gesetzes offensichtlich den rechtlichen Interessen der Partei zuwiderläuft, die einen Antrag gemäß Abs. 1 Z 1 lit. c gestellt hat oder deren Rechtssache Anlass für die amtswegige Einleitung des Gesetzesprüfungsverfahrens gegeben hat.
+(4) Ist das Gesetz im Zeitpunkt der Fällung des Erkenntnisses des Verfassungsgerichtshofes bereits außer Kraft getreten und wurde das Verfahren von Amts wegen eingeleitet oder der Antrag von einem Gericht oder von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, so hat der Verfassungsgerichtshof auszusprechen, ob das Gesetz verfassungswidrig war. Abs. 3 gilt sinngemäß.
 (5) Das Erkenntnis des Verfassungsgerichtshofes, mit dem ein Gesetz als verfassungswidrig aufgehoben wird, verpflichtet den Bundeskanzler oder den zuständigen Landeshauptmann zur unverzüglichen Kundmachung der Aufhebung. Dies gilt sinngemäß für den Fall eines Ausspruches gemäß Abs. 4. Die Aufhebung tritt mit Ablauf des Tages der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt. Diese Frist darf 18 Monate nicht überschreiten.
 (6) Wird durch ein Erkenntnis des Verfassungsgerichtshofes ein Gesetz als verfassungswidrig aufgehoben, so treten mit dem Tag des Inkrafttretens der Aufhebung, falls das Erkenntnis nicht anderes ausspricht, die gesetzlichen Bestimmungen wieder in Kraft, die durch das vom Verfassungsgerichtshof als verfassungswidrig erkannte Gesetz aufgehoben worden waren. In der Kundmachung über die Aufhebung des Gesetzes ist auch zu verlautbaren, ob und welche gesetzlichen Bestimmungen wieder in Kraft treten.
 (7) Ist ein Gesetz wegen Verfassungswidrigkeit aufgehoben worden oder hat der Verfassungsgerichtshof gemäß Abs. 4 ausgesprochen, dass ein Gesetz verfassungswidrig war, so sind alle Gerichte und Verwaltungsbehörden an den Spruch des Verfassungsgerichtshofes gebunden. Auf die vor der Aufhebung verwirklichten Tatbestände mit Ausnahme des Anlassfalles ist jedoch das Gesetz weiterhin anzuwenden, sofern der Verfassungsgerichtshof nicht in seinem aufhebenden Erkenntnis anderes ausspricht. Hat der Verfassungsgerichtshof in seinem aufhebenden Erkenntnis eine Frist gemäß Abs. 5 gesetzt, so ist das Gesetz auf alle bis zum Ablauf dieser Frist verwirklichten Tatbestände mit Ausnahme des Anlassfalles anzuwenden.
@@ -1728,7 +1710,7 @@ Artikel 140a. Der Verfassungsgerichtshof erkennt über Rechtswidrigkeit von Staa
 - 2. Ferner treten mit Ablauf des Tages der Kundmachung des Erkenntnisses eine Anordnung, dass der Staatsvertrag durch die Erlassung von Verordnungen zu erfüllen ist, oder ein Beschluss, dass der Staatsvertrag durch die Erlassung von Gesetzen zu erfüllen ist, außer Kraft.
 
 ## Art. 141
-<!-- {"label":"Art. 141","id":"NOR40136982","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"Art. 141","id":"NOR40152555","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
 
 Artikel 141. (1) Der Verfassungsgerichtshof erkennt
 - a) über die Anfechtung der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern, zum Europäischen Parlament und zu den satzungsgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen;
@@ -1741,7 +1723,7 @@ Die Anfechtung (der Antrag) kann auf die behauptete Rechtswidrigkeit des Wahlver
 (3) Unter welchen Voraussetzungen der Verfassungsgerichtshof über Anfechtungen des Ergebnisses von Volksbegehren, Volksabstimmungen, Volksbefragungen und Europäischen Bürgerinitiativen zu entscheiden hat, wird durch Bundesgesetz geregelt. Bundesgesetzlich kann auch angeordnet werden, wie lang im Hinblick auf eine solche Anfechtungsmöglichkeit mit der Kundmachung des Bundesgesetzes, über das eine Volksabstimmung erfolgte, zugewartet werden muss.
 
 ## Art. 142
-<!-- {"label":"Art. 142","id":"NOR40112691","since":"2009-12-31","amended_by":"BGBl. I Nr. 127/2009"} -->
+<!-- {"label":"Art. 142","id":"NOR40180902","since":"2014-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
 
 Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird.
 (2) Die Anklage kann erhoben werden:
@@ -1764,17 +1746,13 @@ Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der d
 Artikel 143. Die Anklage gegen die in Art. 142 Genannten kann auch wegen strafgerichtlich zu verfolgender Handlungen erhoben werden, die mit der Amtstätigkeit des Anzuklagenden in Verbindung stehen. In diesem Falle wird der Verfassungsgerichtshof allein zuständig; die bei den ordentlichen Strafgerichten etwa bereits anhängige Untersuchung geht auf ihn über. Der Verfassungsgerichtshof kann in solchen Fällen neben dem Art. 142 Abs. 4 auch die strafgesetzlichen Bestimmungen anwenden.
 
 ## Art. 144
-<!-- {"label":"Art. 144","id":"NOR40045855","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 144","id":"NOR40139706","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 144. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Bescheide der Verwaltungsbehörden einschließlich der unabhängigen Verwaltungssenate, soweit der Beschwerdeführer durch den Bescheid in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet. Die Beschwerde kann erst nach Erschöpfung des Instanzenzuges erhoben werden.
-(2) Der Verfassungsgerichtshof kann die Behandlung einer Beschwerde bis zur Verhandlung durch Beschluss ablehnen, wenn sie keine hinreichende Aussicht auf Erfolg hat oder von der Entscheidung die Klärung einer verfassungsrechtlichen Frage nicht zu erwarten ist. Die Ablehnung der Behandlung ist unzulässig, wenn es sich um einen Fall handelt, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
-(3) Findet der Verfassungsgerichtshof, dass durch den angefochtenen Bescheid der Verwaltungsbehörde ein Recht im Sinne des Abs. 1 nicht verletzt wurde, und handelt es sich nicht um einen Fall, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist, so hat der Verfassungsgerichtshof auf Antrag des Beschwerdeführers die Beschwerde zur Entscheidung darüber, ob der Beschwerdeführer durch den Bescheid in einem sonstigen Recht verletzt wurde, dem Verwaltungsgerichtshof abzutreten. Dies gilt sinngemäß bei Beschlüssen nach Abs. 2.
-
-## Art. 144a
-<!-- {"label":"Art. 144a","id":"NOR40094647","since":"2008-07-01"} -->
-
-Artikel 144a. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Entscheidungen des Asylgerichtshofes, soweit der Beschwerdeführer durch die Entscheidung in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet.
+Artikel 144. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen das Erkenntnis eines Verwaltungsgerichtes, soweit der Beschwerdeführer durch das Erkenntnis in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet.
 (2) Der Verfassungsgerichtshof kann die Behandlung einer Beschwerde bis zur Verhandlung durch Beschluss ablehnen, wenn sie keine hinreichende Aussicht auf Erfolg hat oder von der Entscheidung die Klärung einer verfassungsrechtlichen Frage nicht zu erwarten ist.
+(3) Findet der Verfassungsgerichtshof, dass durch das angefochtene Erkenntnis des Verwaltungsgerichtes ein Recht im Sinne des Abs. 1 nicht verletzt wurde, hat er auf Antrag des Beschwerdeführers die Beschwerde zur Entscheidung darüber, ob der Beschwerdeführer durch das Erkenntnis in einem sonstigen Recht verletzt wurde, dem Verwaltungsgerichtshof abzutreten. Auf Beschlüsse gemäß Abs. 2 ist der erste Satz sinngemäß anzuwenden.
+(4) Auf die Beschlüsse der Verwaltungsgerichte sind die für ihre Erkenntnisse geltenden Bestimmungen dieses Artikels sinngemäß anzuwenden. Inwieweit gegen Beschlüsse der Verwaltungsgerichte Beschwerde erhoben werden kann, bestimmt das das die Organisation und das Verfahren des Verfassungsgerichtshofes regelnde besondere Bundesgesetz.
+(5) Soweit das Erkenntnis oder der Beschluss des Verwaltungsgerichtes die Zulässigkeit der Revision zum Inhalt hat, ist eine Beschwerde gemäß Abs. 1 unzulässig.
 
 ## Art. 145
 <!-- {"label":"Art. 145","id":"NOR12002824","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -1788,7 +1766,7 @@ Artikel 146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes nac
 (2) Die Exekution der übrigen Erkenntnisse des Verfassungsgerichtshofes liegt dem Bundespräsidenten ob. Sie ist nach dessen Weisungen durch die nach seinem Ermessen hiezu beauftragten Organe des Bundes oder der Länder einschließlich des Bundesheeres durchzuführen. Der Antrag auf Exekution solcher Erkenntnisse ist vom Verfassungsgerichtshof beim Bundespräsidenten zu stellen. Die erwähnten Weisungen des Bundespräsidenten bedürfen, wenn es sich um Exekutionen gegen den Bund oder gegen Bundesorgane handelt, keiner Gegenzeichnung nach Art. 67.
 
 ## Art. 147
-<!-- {"label":"Art. 147","id":"NOR40152550","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
+<!-- {"label":"Art. 147","id":"NOR40152549","since":"2014-01-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
 (2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder und Ersatzmitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren eines rechtswissenschaftlichen Faches an einer Universität zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Vorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte des Dienststandes, die zu Mitgliedern oder Ersatzmitgliedern ernannt werden, sind unter Entfall ihrer Bezüge außer Dienst zu stellen. Dies gilt nicht für zum Ersatzmitglied ernannte Verwaltungsbeamte, die von allen weisungsgebundenen Tätigkeiten befreit worden sind, für die Dauer dieser Befreiung.
@@ -1836,11 +1814,6 @@ Artikel 148c. Die Volksanwaltschaft kann den mit den obersten Verwaltungsgeschä
 Artikel 148d. (1) Die Volksanwaltschaft hat dem Nationalrat und dem Bundesrat jährlich über ihre Tätigkeit zu berichten. Überdies kann die Volksanwaltschaft über einzelne Wahrnehmungen jederzeit an den Nationalrat und den Bundesrat berichten. Die Berichte der Volksanwaltschaft sind nach Vorlage an den Nationalrat und den Bundesrat zu veröffentlichen.
 (2) Die Mitglieder der Volksanwaltschaft haben das Recht, an den Verhandlungen über die Berichte der Volksanwaltschaft im Nationalrat und im Bundesrat sowie in deren Ausschüssen (Unterausschüssen) teilzunehmen und auf ihr Verlangen jedes Mal gehört zu werden. Dieses Recht steht den Mitgliedern der Volksanwaltschaft auch hinsichtlich der Verhandlungen über die die Volksanwaltschaft betreffenden Untergliederungen des Entwurfes des Bundesfinanzgesetzes im Nationalrat und in seinen Ausschüssen (Unterausschüssen) zu. Näheres bestimmen das Bundesgesetz über die Geschäftsordnung des Nationalrates und die Geschäftsordnung des Bundesrates.
 
-## Art. 148e
-<!-- {"label":"Art. 148e","id":"NOR40045863","since":"2004-01-01"} -->
-
-Artikel 148e. Auf Antrag der Volksanwaltschaft erkennt der Verfassungsgerichtshof über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde.
-
 ## Art. 148f
 <!-- {"label":"Art. 148f","id":"NOR40152551","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
@@ -1864,10 +1837,10 @@ Artikel 148h. (1) Die Beamten der Volksanwaltschaft ernennt auf Vorschlag und un
 (4) Die Volksanwaltschaft beschließt eine Geschäftsordnung und eine Geschäftsverteilung, in der insbesondere zu bestimmen ist, welche Aufgaben von den Mitgliedern der Volksanwaltschaft selbständig wahrzunehmen sind. Die Beschlussfassung über die Geschäftsordnung und die Geschäftsverteilung erfordert Einstimmigkeit der Mitglieder der Volksanwaltschaft.
 
 ## Art. 148i
-<!-- {"label":"Art. 148i","id":"NOR40135026","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"Art. 148i","id":"NOR40139710","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-Artikel 148i. (1) Durch Landesverfassungsgesetz können die Länder die Volksanwaltschaft auch für den Bereich der Verwaltung des betreffenden Landes für zuständig erklären. In diesem Falle sind die Art. 148e und 148f sinngemäß anzuwenden.
-(2) Schaffen die Länder für den Bereich der Landesverwaltung Einrichtungen mit gleichartigen Aufgaben wie die Volksanwaltschaft, so kann durch Landesverfassungsgesetz eine den Art. 148e und 148f entsprechende Regelung getroffen werden.
+Artikel 148i. (1) Durch Landesverfassungsgesetz können die Länder die Volksanwaltschaft auch für den Bereich der Verwaltung des betreffenden Landes für zuständig erklären; diesfalls ist Art. 148f sinngemäß anzuwenden.
+(2) Schaffen die Länder für den Bereich der Landesverwaltung Einrichtungen mit gleichartigen Aufgaben wie die Volksanwaltschaft, kann durch Landesverfassungsgesetz eine dem Art. 148f entsprechende Regelung getroffen werden.
 (3) Ein Land, das hinsichtlich der Aufgaben nach Art. 148a Abs. 3 von der Ermächtigung des Abs. 1 nicht Gebrauch macht, hat durch Landesverfassungsgesetz eine Einrichtung mit den Aufgaben nach Art. 148a Abs. 3 gleichartigen Aufgaben für den Bereich der Landesverwaltung zu schaffen und zur Besorgung dieser Aufgaben den Art. 148c und Art. 148d entsprechende Regelungen zu treffen.
 
 ## Art. 148j
@@ -2017,3 +1990,130 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 <!-- {"label":"Art. 152","id":"NOR12013625","since":"1991-11-01","amended_by":"BGBl. Nr. 565/1991"} -->
 
 Artikel 152. Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40139720","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+
+**Anlage**
+**Aufgelöste unabhängige Verwaltungsbehörden**
+**A. Bund**
+- 1. Berufungssenat in Ordnungsstrafsachen gemäß § 168 Abs. 1 der Notariatsordnung (NO), RGBl. Nr. 75/1871;
+- 2. Kommission gemäß § 7 Abs. 1 des Verfassungsgesetzes vom 8. Mai 1945, über das Verbot der NSDAP (Verbotsgesetz 1947), StGBl. Nr. 13/1945;
+- 3. Landesagrarsenate gemäß § 5 Abs. 1 des Agrarbehördengesetzes 1950, BGBl. Nr. 1/1951;
+- 4. Oberster Agrarsenat gemäß § 6 Abs. 1 des Agrarbehördengesetzes 1950, BGBl. Nr. 1/1951;
+- 5. Landesberufungskommissionen gemäß § 345 Abs. 1 des Bundesgesetzes vom 9. September 1955 über die Allgemeine Sozialversicherung (Allgemeines Sozialversicherungsgesetz – ASVG.), BGBl. Nr. 189;
+- 6. Bundesschiedskommission gemäß § 346 Abs. 1 des Bundesgesetzes vom 9. September 1955 über die Allgemeine Sozialversicherung (Allgemeines Sozialversicherungsgesetz – ASVG.), BGBl. Nr. 189;
+- 7. Unabhängige Heilmittelkommission gemäß § 351h Abs. 1 des Bundesgesetzes vom 9. September 1955 über die Allgemeine Sozialversicherung (Allgemeines Sozialversicherungsgesetz – ASVG.), BGBl. Nr. 189;
+- 8. Schienen-Control Kommission gemäß § 81 Abs. 1 des Bundesgesetzes über Eisenbahnen, Schienenfahrzeuge auf Eisenbahnen und den Verkehr auf Eisenbahnen (Eisenbahngesetz 1957 – EisbG), BGBl. Nr. 60;
+- 9. Bundesentschädigungskommission gemäß § 20 Abs. 1 des Bundesgesetzes vom 25. Juni 1958 über die Gewährung von Entschädigungen für Schäden, die im Zusammenhang mit der Besetzung Österreichs entstanden sind (Besatzungsschädengesetz), BGBl. Nr. 126;
+- 10. Kommission zur Abgeltung von Ansprüchen nach dem Siebenten Rückstellungsgesetz gemäß § 7 Abs. 1 des Bundesgesetzes vom 12. Dezember 1963, betreffend die Abgeltung gewisser Ansprüche aus Dienstverhältnissen in der Privatwirtschaft, BGBl. Nr. 319;
+- 11. Bundesverteilungskommission gemäß § 17 des Bundesgesetzes vom 18. März 1964 über die Verwendung der zufließenden Mittel aus dem Vertrag zwischen der Republik Österreich und der Volksrepublik Bulgarien zur Regelung offener finanzieller Fragen (Verteilungsgesetz Bulgarien), BGBl. Nr. 129;
+- 12. Personalvertretungs-Aufsichtskommission beim Bundeskanzleramt gemäß § 39 Abs. 1 des Bundesgesetzes vom 10. März 1967 über die Personalvertretung bei den Dienststellen des Bundes (Bundes-Personalvertretungsgesetz – PVG), BGBl. Nr. 133;
+- 13. Disziplinarsenat gemäß § 49 des Bundesgesetzes vom 7. Juni 1967, mit dem der Patentanwaltsberuf geregelt wird (Patentanwaltsgesetz), BGBl. Nr. 214;
+- 14. Vollzugskammern gemäß § 11a des Bundesgesetzes vom 26. März 1969 über den Vollzug der Freiheitsstrafen und der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen (Strafvollzugsgesetz – StVG), BGBl. Nr. 144;
+- 15. Berufungskommission gemäß § 13a des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970;
+- 16. Oberster Patent- und Markensenat gemäß § 74 Abs. 1 des Patentgesetzes 1970, BGBl. Nr. 259;
+- 17. Berufungskommission gemäß § 41a des Bundesgesetzes vom 27. Juni 1979 über das Dienstrecht der Beamten (Beamten-Dienstrechtsgesetz 1979 – BDG 1979), BGBl. Nr. 333;
+- 18. Disziplinaroberkommission gemäß § 99 Abs. 1 des Bundesgesetzes vom 27. Juni 1979 über das Dienstrecht der Beamten (Beamten-Dienstrechtsgesetz 1979 – BDG 1979), BGBl. Nr. 333;
+- 19. Zivildienstbeschwerderat gemäß § 43 Abs. 1 des Bundesgesetzes über den Zivildienst (Zivildienstgesetz 1986 – ZDG), BGBl. Nr. 679;
+- 20. Berufungssenat gemäß § 64 Abs. 2 des Bundesgesetzes vom 8. November 1989 über die Wertpapier- und allgemeinen Warenbörsen und über die Abänderung des Börsesensale-Gesetzes 1949 und der Börsegesetz-Novelle 1903 (Börsegesetz 1989 – BörseG), BGBl. Nr. 555;
+- 21. Oberste Berufungs- und Disziplinarkommission gemäß § 59 Abs. 1 des Bundesgesetzes vom 28. Juni 1990 über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter (Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter – DSt) sowie über Änderungen der Rechtsanwaltsordnung, der Zivilprozeßordnung und der Strafprozessordnung, BGBl. Nr. 474;
+- 22. Berufungskommission in Disziplinarangelegenheiten gemäß § 58 Abs. 1 des Bundesgesetzes über die Kammern der Architekten und Ingenieurkonsulenten (Ziviltechnikerkammergesetz 1993 – ZTKG), BGBl. Nr. 157/1994;
+- 23. Disziplinarsenat der Österreichischen Ärztekammer beim Bundesministerium für Gesundheit gemäß § 180 Abs. 1 des Bundesgesetzes, mit dem ein Bundesgesetz über die Ausübung des ärztlichen Berufes und die Standesvertretung der Ärzte (Ärztegesetz 1998 – ÄrzteG 1998) erlassen und das Ausbildungsvorbehaltsgesetz geändert wird, BGBl. I Nr. 169;
+- 24. Disziplinaroberrat der Kammer der Wirtschaftstreuhänder gemäß § 121 des Bundesgesetzes über die Wirtschaftstreuhandberufe (Wirtschaftstreuhandberufsgesetz – WTBG), BGBl. I Nr. 58/1999;
+- 25. Datenschutzkommission gemäß § 35 Abs. 1 des Bundesgesetzes über den Schutz personenbezogener Daten (Datenschutzgesetz 2000 – DSG 2000), BGBl. I Nr. 165/1999;
+- 26. Unabhängiger Umweltsenat gemäß § 1 Abs. 1 des Bundesgesetzes über den Umweltsenat (USG 2000), BGBl. I Nr. 114;
+- 27. Bundeskommunikationssenat gemäß § 1 Abs. 2 des Bundesgesetzes über die Einrichtung einer Kommunikationsbehörde Austria („KommAustria“) und eines Bundeskommunikationssenates (KommAustria-Gesetz – KOG), BGBl. I Nr. 32/2001;
+- 28. Disziplinarberufungssenat gemäß § 58 Abs. 1 des Bundesgesetzes über die Österreichische Apothekerkammer (Apothekerkammergesetz 2001), BGBl. I Nr. 111;
+- 29. Disziplinaroberkommission gemäß § 15 Abs. 1 Z 2 des Heeresdisziplinargesetzes 2002 – HDG 2002, BGBl. I Nr. 167;
+- 30. Einsatzstraforgane gemäß § 82 Abs. 1 des Heeresdisziplinargesetzes 2002 – HDG 2002, BGBl. I Nr. 167;
+- 31. Qualitätskontrollbehörde gemäß § 20 Abs. 1 des Bundesgesetzes über die Qualitätssicherung bei Abschlussprüfungen (Abschlussprüfungs-Qualitätssicherungsgesetz – AQSG), BGBl. I Nr. 84/2005;
+- 32. Disziplinarsenat der Österreichischen Zahnärztekammer gemäß § 65 Abs. 1 Z 1 des Bundesgesetzes über die Standesvertretung der Angehörigen des zahnärztlichen Berufs und des Dentistenberufs (Zahnärztekammergesetz – ZÄKG), BGBl. I Nr. 154/2005;
+- 33. Urheberrechtssenat gemäß § 30 Abs. 1 des Bundesgesetzes über Verwertungsgesellschaften (Verwertungsgesellschaftengesetz 2006 – VerwGesG 2006), BGBl. I Nr. 9.
+**B. Land Burgenland**
+- 1. Leistungsfeststellungsoberkommission für Landeslehrer für allgemeinbildende Pflichtschulen gemäß § 10 Abs. 1 des Gesetzes über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrerinnen und Landeslehrer für öffentliche Pflichtschulen im Burgenland (Burgenländisches Landeslehrerinnen und -lehrer Diensthoheitsgesetz 1995 – Bgld. LDHG), LGBl. Nr. 62;
+- 2. Leistungsfeststellungsoberkommission für Landeslehrer für Berufsschulen gemäß § 11 Abs. 1 des Gesetzes über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrerinnen und Landeslehrer für öffentliche Pflichtschulen im Burgenland (Burgenländisches Landeslehrerinnen und -lehrer Diensthoheitsgesetz 1995 – Bgld. LDHG), LGBl. Nr. 62;
+- 3. Disziplinaroberkommission für Landeslehrer für allgemeinbildende Pflichtschulen gemäß § 14 Abs. 1 des Gesetzes über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrerinnen und Landeslehrer für öffentliche Pflichtschulen im Burgenland (Burgenländisches Landeslehrerinnen und -lehrer Diensthoheitsgesetz 1995 – Bgld. LDHG), LGBl. Nr. 62;
+- 4. Disziplinaroberkommission für Landeslehrer für Berufsschulen gemäß § 15 Abs. 1 des Gesetzes über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrerinnen und Landeslehrer für öffentliche Pflichtschulen im Burgenland (Burgenländisches Landeslehrerinnen und -lehrer Diensthoheitsgesetz 1995 – Bgld. LDHG), LGBl. Nr. 62;
+- 5. Disziplinaroberkommission gemäß § 117 Abs. 1 des Gesetzes vom 20. November 1997 über das Dienstrecht der Landesbeamten (Burgenländisches Landesbeamten-Dienstrechtsgesetz 1997 – LBDG 1997), LGBl. Nr. 17/1998.
+**C. Land Kärnten**
+- 1. Leistungsfeststellungsoberkommission gemäß § 2 Abs. 2 des Gesetzes vom 28. Juni 1968 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen (Land- und forstwirtschaftliches Landeslehrer-Diensthoheitsgesetz – K-LLDHG), LGBl. Nr. 62;
+- 2. Disziplinaroberkommission gemäß § 3 Abs. 2 des Gesetzes vom 28. Juni 1968 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen (Land- und forstwirtschaftliches Landeslehrer-Diensthoheitsgesetz – K-LLDHG), LGBl. Nr. 62;
+- 3. Leistungsfeststellungsoberkommission gemäß § 16 Abs. 3 des Kärntner Gemeindebedienstetengesetzes 1992 – K-GBG, LGBl. Nr. 56
+- 4. Disziplinaroberkommission gemäß § 60 Abs. 1 des Kärntner Gemeindebedienstetengesetzes 1992 – KGBG, LGBl. Nr. 56;
+- 5. Leistungsfeststellungsoberkommission gemäß § 38 Abs. 1 des Kärntner Stadtbeamtengesetzes 1993 – KStBG 1993, LGBl. Nr. 115;
+- 6. Disziplinaroberkommission gemäß § 111 Abs. 1 des Kärntner Stadtbeamtengesetzes 1993 – KStBG 1993, LGBl. Nr. 115;
+- 7. Disziplinaroberkommission gemäß § 103 Abs. 1 des Kärntner Dienstrechtsgesetzes 1994 – KDRG 1994, LGBl. Nr. 71;
+- 8. Leistungsfeststellungs-Oberkommission gemäß § 10 Abs. 1 des Gesetzes vom 28. September 2000, mit dem Bewerberlisten für die Aufnahme von Landesvertragslehrern vorgesehen, die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche Pflichtschulen festgelegt und das Landeslehrer-Dienstrechtsgesetz 1984 ausgeführt wird (Kärntner Landeslehrergesetz – K-LG), LGBl. Nr. 80;
+- 9. Disziplinar-Oberkommission gemäß § 14 Abs. 1 des Gesetzes vom 28. September 2000, mit dem Bewerberlisten für die Aufnahme von Landesvertragslehrern vorgesehen, die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche Pflichtschulen festgelegt und das Landeslehrer-Dienstrechtsgesetz 1984 ausgeführt wird (Kärntner Landeslehrergesetz – K-LG), LGBl. Nr. 80;
+- 10. Grundverkehrslandeskommission gemäß § 12 Abs. 1 des Gesetzes vom 18. Dezember 2003 zur Regelung des Grundverkehrs (Kärntner Grundverkehrsgesetz 2002 – K-GVG), LGBl. Nr. 9/2004.
+**D. Land Niederösterreich**
+- 1. Disziplinaroberkommission gemäß § 181 Abs. 1 des NÖ Landes-Bedienstetengesetzes (NÖ LBG), LGBl. 2100;
+- 2. Beschreibungskommissionen gemäß § 22 Abs. 1 der NÖ Gemeindebeamtendienstordnung 1976 (GBDO), LGBl. 2400;
+- 3. Disziplinaroberkommission gemäß § 121 Abs. 1 der NÖ Gemeindebeamtendienstordnung 1976 (GBDO), LGBl. 2400;
+- 4. Leistungsfeststellungsoberkommission gemäß § 15 Abs. 1 des NÖ Landeslehrer-Diensthoheitsgesetzes 1976, LGBl. 2600;
+- 5. Disziplinaroberkommission gemäß § 18 Abs. 1 des NÖ Landeslehrer-Diensthoheitsgesetzes 1976, LGBl. 2600;
+- 6. Leistungsfeststellungsoberkommission gemäß § 4 Abs. 1 des NÖ Land- und Forstwirtschaftlichen Landeslehrer-Diensthoheitsgesetzes, LGBl. 2620;
+- 7. Disziplinaroberkommission gemäß § 7 Abs. 1 des NÖ Land- und Forstwirtschaftlichen Landeslehrer-Diensthoheitsgesetzes, LGBl. 2620;
+- 8. Landeskommission für Jagd- und Wildschäden gemäß § 118 Abs. 1 des NÖ Jagdgesetzes 1974 (NÖ JG), LGBl. 6500;
+- 9. Grundverkehrslandeskommission gemäß § 8 des NÖ Grundverkehrsgesetzes 2007 (NÖ GVG 2007), LGBl. 6800;
+- 10. Grundverkehrskommission für ausländische Personen gemäß § 21 des NÖ Grundverkehrsgesetzes 2007 (NÖ GVG 2007), LGBl. 6800.
+**E. Land Oberösterreich**
+- 1. Leistungsfeststellungs-Oberkommission für Landeslehrer für allgemeinbildende Pflichtschulen gemäß § 11 Abs. 1 des Gesetzes vom 4. März 1986 betreffend die Zuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche Pflichtschulen (Oö. Landeslehrer-Diensthoheitsgesetz 1986 – Oö. LDHG 1986), LGBl. Nr. 18;
+- 2. Leistungsfeststellungs-Oberkommission für Landeslehrer für Berufsschulen gemäß § 12 Abs. 1 des Gesetzes vom 4. März 1986 betreffend die Zuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche Pflichtschulen (Oö. Landeslehrer-Diensthoheitsgesetz 1986 – Oö. LDHG 1986), LGBl. Nr. 18;
+- 3. Disziplinaroberkommission für Landeslehrer für allgemeinbildende Pflichtschulen gemäß § 15 Abs. 1 des Gesetzes vom 4. März 1986 betreffend die Zuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche Pflichtschulen (Oö. Landeslehrer-Diensthoheitsgesetz 1986 – Oö. LDHG 1986), LGBl. Nr. 18;
+- 4. Disziplinaroberkommission für Landeslehrer für Berufsschulen gemäß § 16 Abs. 1 des Gesetzes vom 4. März 1986 betreffend die Zuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche Pflichtschulen (Oö. Landeslehrer-Diensthoheitsgesetz 1986 – Oö. LDHG 1986), LGBl. Nr. 18;
+- 5. Leistungsfeststellungs-Oberkommission gemäß § 3 Abs. 1 des Gesetzes vom 4. März 1988 betreffend die Zuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen (Oö. Land- und forstwirtschaftliches Landeslehrer-Diensthoheitsgesetz 1988 – Oö. LLDHG 1988), LGBl. Nr. 32;
+- 6. Disziplinaroberkommission gemäß § 5 Abs. 1 des Gesetzes vom 4. März 1988 betreffend die Zuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen (Oö. Land- und forstwirtschaftliches Landeslehrer-Diensthoheitsgesetz 1988 – Oö. LLDHG 1988), LGBl. Nr. 32;
+- 7. Disziplinaroberkommission gemäß § 119 Abs. 1 des Landesgesetzes vom 3. Dezember 1993 über das Dienstrecht der Beamten des Landes Oberösterreich (Oö. Landesbeamtengesetz 1993 – Oö. LBG), LGBl. Nr. 11/1994;
+- 8. Landesgrundverkehrskommission gemäß § 25 Abs. 2 des Landesgesetzes vom 7. Juli 1994 über den Verkehr mit Grundstücken (Oö. Grundverkehrsgesetz 1994 – Oö. GVG 1994), LGBl. Nr. 88;
+- 9. Disziplinaroberkommission gemäß § 143 Abs. 1 des Landesgesetzes über das Dienstrecht der Bediensteten der oö. Gemeinden (mit Ausnahme der Städte mit eigenem Statut) und Gemeindeverbände (Oö. Gemeindebedienstetengesetz 2001 – Oö. GBG 2001), LGBl. Nr. 48;
+- 10. Disziplinaroberkommission gemäß § 106 Abs. 1 des Landesgesetzes über das Dienstrecht der Beamten und Beamtinnen der Städte mit eigenem Statut (Oö. Statuargemeinden-Beamtengesetz 2002 – Oö. StGBG 2002), LGBl. Nr. 50;
+- 11. Disziplinaroberkommission gemäß § 53 Abs. 1 des Landesgesetzes über das Dienst- und Gehaltsrecht der Bediensteten der oö. Gemeinden (mit Ausnahme der Städte mit eigenem Statut) und Gemeindeverbände (Oö. Gemeinde-Dienstrechts- und Gehaltsgesetz 2002 – Oö. GDG 2002), LGBl. Nr. 52.
+**F. Land Salzburg**
+- 1. Disziplinarkommission gemäß § 12 Z 2 des Salzburger Gemeindebeamtengesetzes 1968, LGBl. Nr. 27;
+- 2. Leistungsfeststellungskommission für land- und forstwirtschaftliche Landeslehrer gemäß § 3 Abs. 1 des Gesetzes vom 8. Juli 1981 über die Zuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für land- und forstwirtschaftliche Berufs- und Fachschulen (Salzburger land- und forstwirtschaftliches Landeslehrerdiensthoheitsgesetz 1981), LGBl. Nr. 80;
+- 3. Disziplinarkommission für land- und forstwirtschaftliche Landeslehrer gemäß § 5 Abs. 1 des Gesetzes vom 8. Juli 1981 über die Zuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für land- und forstwirtschaftliche Berufs- und Fachschulen (Salzburger land- und forstwirtschaftliches Landeslehrerdiensthoheitsgesetz 1981), LGBl. Nr. 80;
+- 4. Leistungsfeststellungskommission gemäß § 22 Abs. 1 des Salzburger Landes-Beamtengesetzes 1987 – LBG, LGBl. Nr. 1;
+- 5. Disziplinarkommission gemäß § 38 Abs. 2 des Salzburger Landes-Beamtengesetzes 1987 – LBG, LGBl. Nr. 1;
+- 6. Leistungsfeststellungsoberkommission gemäß § 4 Abs. 1 des Salzburger Landeslehrer-Diensthoheitsgesetzes 1995 – LDHG 1995, LGBl. Nr. 138;
+- 7. Disziplinaroberkommission gemäß § 8 Abs. 1 des Salzburger Landeslehrer-Diensthoheitsgesetzes 1995 – LDHG 1995, LGBl. Nr. 138;
+- 8. Disziplinarkommission gemäß § 105 Abs. 2 des Gesetzes vom 5. Februar 2003 über das Dienstrecht der Beamtinnen und Beamten der Landeshauptstadt Salzburg (Magistrats- Beamtinnen- und Magistrats-Beamtengesetz 2002 – MagBG), LGBl. Nr. 42/2003;
+- 9. Vergabekontrollsenat gemäß § 2 Abs. 1 des Gesetzes vom 7. Februar 2007 über die Kontrolle der Vergabe von öffentlichen Aufträgen (Salzburger Vergabekontrollgesetz 2007 – S.VKG 2007), LGBl. Nr. 28.
+**G. Land Steiermark**
+- 1. Leistungsfeststellungsoberkommission der Landeslehrer für allgemeinbildende Pflichtschulen gemäß § 9 Abs. 2 des Gesetzes vom 30. Juni 1966 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für Pflichtschulen in Steiermark (Steiermärkisches Landeslehrer-Diensthoheitsgesetz 1966 – LDHG.1966), LGBl. Nr. 209;
+- 2. Leistungsfeststellungsoberkommission der Landeslehrer für berufsbildende Pflichtschulen gemäß § 10 Abs. 2 des Gesetzes vom 30. Juni 1966 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für Pflichtschulen in Steiermark (Steiermärkisches Landeslehrer-Diensthoheitsgesetz 1966 – LDHG.1966), LGBl. Nr. 209;
+- 3. Disziplinaroberkommission für Landeslehrer für allgemeinbildende Pflichtschulen gemäß § 16 Abs. 2 des Gesetzes vom 30. Juni 1966 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für Pflichtschulen in Steiermark (Steiermärkisches Landeslehrer-Diensthoheitsgesetz 1966 – LDHG.1966), LGBl. Nr. 209;
+- 4. Disziplinaroberkommission für Landeslehrer für berufsbildende Pflichtschulen gemäß § 17 Abs. 2 des Gesetzes vom 30. Juni 1966 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für Pflichtschulen in Steiermark (Steiermärkisches Landeslehrer-Diensthoheitsgesetz 1966 – LDHG.1966), LGBl. Nr. 209;
+- 5. Leistungsfeststellungsoberkommission der land und forstwirtschaftlichen Landeslehrer gemäß § 3 Abs. 2 des Gesetzes vom 29. Oktober 1969 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen (Land- und forstwirtschaftliches Landeslehrer-Diensthoheitsgesetz), LGBl. Nr. 9/1970;
+- 6. Disziplinaroberkommission gemäß § 5 Abs. 1 des Gesetzes vom 29. Oktober 1969 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen (Land- und forstwirtschaftliches Landeslehrer-Diensthoheitsgesetz), LGBl. Nr. 9/1970;
+- 7. Berufungssenat der Steirischen Landesjägerschaft gemäß § 5 Abs. 1 des Gesetzes vom 10. November 1992, mit dem eine Disziplinarordnung der Steirischen Landesjägerschaft erlassen wird, LGBl. Nr. 16/1993;
+- 8. Dienstbeurteilungskommission gemäß § 84 Abs. 1 des Gesetzes über das Dienst- und Besoldungsrecht der Bediensteten des Landes Steiermark (Stmk. L-DBR), LGBl. Nr. 29/2003;
+- 9. Disziplinaroberkommission gemäß § 95 Abs. 1 des Gesetzes über das Dienst- und Besoldungsrecht der Bediensteten des Landes Steiermark (Stmk. L-DBR), LGBl. Nr. 29/2003.
+**H. Land Tirol**
+- 1. Landeshöfekommission gemäß § 9 Abs. 3 des Gesetzes vom 12. Juni 1900 betreffend die besonderen Rechtsverhältnisse geschlossener Höfe, wirksam für die gefürstete Grafschaft Tirol, LGBl. Nr. 47;
+- 2. Disziplinaroberkommission gemäß § 74 Abs. 1 des Gemeindebeamtengesetzes 1970, LGBl. Nr. 9;
+- 3. Dienstbeurteilungskommission der Tiroler Gemeindebeamten gemäß § 16 Abs. 2 des Gemeindebeamtengesetzes 1970, LGBl. Nr. 9;
+- 4. Disziplinaroberkommission gemäß § 65 Abs. 1 des Innsbrucker Gemeindebeamtengesetzes 1970, LGBl. Nr. 44;
+- 5. Dienstbeschreibungsausschüsse gemäß § 16 Abs. 9 des Innsbrucker Gemeindebeamtengesetzes 1970, LGBl. Nr. 44;
+- 6. Leistungsfeststellungsoberkommission für Landeslehrer gemäß § 8 Abs. 1 des Gesetzes vom 1. Juli 1998 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer (Tiroler Landeslehrer-Diensthoheitsgesetz 1998), LGBl. Nr. 74;
+- 7. Disziplinaroberkommission für Landeslehrer gemäß § 11 Abs. 1 des Gesetzes vom 1. Juli 1998 über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer (Tiroler Landeslehrer-Diensthoheitsgesetz 1998), LGBl. Nr. 74;
+- 8. Verwaltungsoberkommission der Kranken- und Unfallfürsorge der Landesbeamten gemäß § 62 des Beamten- und Lehrer-Kranken- und Unfallfürsorgegesetzes 1998, LGBl. Nr. 97;
+- 9. Verwaltungsoberkommission der Kranken- und Unfallfürsorge der Landeslehrer gemäß § 72 des Beamten- und Lehrer-Kranken- und Unfallfürsorgegesetzes 1998, LGBl. Nr. 97;
+- 10. Verwaltungsoberkommission der Kranken- und Unfallfürsorge der Tiroler Gemeindebeamten gemäß § 76 des Gemeindebeamten-Kranken- und Unfallfürsorgegesetzes 1998, LGBl. Nr. 98;
+- 11. Leistungsfeststellungskommission für Landesbeamte gemäß § 2 lit. a des Landesbeamtengesetzes 1998, LGBl. Nr. 65;
+- 12. Disziplinaroberkommission für Landesbeamte gemäß § 2 lit. a des Landesbeamtengesetzes 1998, LGBl. Nr. 65;
+- 13. Berufungskommission gemäß § 38 Abs. 3 des Tiroler Tourismusgesetzes 2006, LGBl. Nr. 19;
+- 14. Berufungskommission in Abgabensachen gemäß § 5 Abs. 1 des Gesetzes vom 30. September 2009 über die Abgabenbehörden des Landes und der Gemeinden sowie über das Strafrecht in Angelegenheiten der landesrechtlich geregelten Abgaben (Tiroler Abgabengesetz – TAbgG), LGBl. Nr. 97;
+- 15. Umlegungsoberbehörde gemäß § 93 des Tiroler Raumordnungsgesetzes 2011 – TROG 2011, LGBl. Nr. 56.
+**I. Land Vorarlberg**
+Leistungsfeststellungsoberkommission gemäß § 4 Abs. 4 des Gesetzes über die Behördenzuständigkeit zur Ausübung der Diensthoheit über die Landeslehrer für öffentliche Pflichtschulen (Landeslehrer-Diensthoheitsgesetz), LGBl. Nr. 34/1964.
+**J. Land Wien**
+- 1. Bauoberbehörde gemäß § 138 des Wiener Stadtentwicklungs-, Stadtplanungs- und Baugesetzbuches (Bauordnung für Wien – BO für Wien), LGBl. Nr. 11/1930;
+- 2. Oberschiedskommission gemäß § 116 des Gesetzes über die Regelung des Jagdwesens (Wiener Jagdgesetz), LGBl. Nr. 6/1948;
+- 3. Abgabenberufungskommission gemäß § 203 des Gesetzes über das Wiener Abgabenorganisationsrecht (WAOR), LGBl. Nr. 21/1962;
+- 4. Berufungssenat gemäß § 48a Abs. 1 der Verfassung der Bundeshauptstadt Wien (Wiener Stadtverfassung – WStV), LGBl. Nr. 28/1968;
+- 5. Leistungsfeststellungsoberkommission beim Stadtschulrat für Wien gemäß § 4 Abs. 1 lit. b des Gesetzes betreffend die Zuständigkeit zur Ausübung der Diensthoheit über die Wiener Landeslehrer und Landeslehrerinnen für Volks-, Haupt-, Sonderschulen und Polytechnische Schulen sowie für Berufsschulen (Wiener Landeslehrer und Landeslehrerinnen-Diensthoheitsgesetz 1978 – LDHG 1978), LGBl. Nr. 4/1979;
+- 6. Disziplinaroberkommission beim Stadtschulrat für Wien gemäß § 9 Abs. 1 lit. c des Gesetzes betreffend die Zuständigkeit zur Ausübung der Diensthoheit über die Wiener Landeslehrer und Landeslehrerinnen für Volks-, Haupt-, Sonderschulen und Polytechnische Schulen sowie für Berufsschulen (Wiener Landeslehrer und Landeslehrerinnen-Diensthoheitsgesetz 1978 – LDHG 1978), LGBl. Nr. 4/1979;
+- 7. Dienstrechtssenat gemäß § 74a des Gesetzes über das Dienstrecht der Beamten der Bundeshauptstadt Wien (Dienstordnung 1994 – DO 1994), LGBl. Nr. 56;
+- 8. Vergabekontrollsenat gemäß § 3 des Wiener Vergaberechtsschutzgesetzes 2007 (WVRG 2007), LGBl. Nr. 65/2006.
