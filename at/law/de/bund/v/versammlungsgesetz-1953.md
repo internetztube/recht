@@ -114,9 +114,9 @@ language_status: "official"
 § 17. Bei dringender Gefahr für die öffentliche Ordnung und Sicherheit ist jedoch auch jede andere Behörde, die für deren Aufrechterhaltung zu sorgen hat, berechtigt, eine Versammlung, die gegen die Vorschriften dieses Gesetzes veranstaltet oder abgehalten wird, zu untersagen oder aufzulösen, wovon die nach § 16 zuständige Behörde immer sogleich zu verständigen ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40139170","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 18","id":"NOR40154784","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 18. Über Berufungen gegen Verfügungen der Bezirksverwaltungsbehörden und Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, entscheidet die Landespolizeidirektion in letzter Instanz. Über Berufungen gegen Verfügungen der Landespolizeidirektionen gemäß § 16 lit. b entscheidet der Bundesminister für Inneres.
+§ 18. Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40139171","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -124,9 +124,9 @@ language_status: "official"
 § 19. Übertretungen dieses Gesetzes sind, insofern darauf das allgemeine Strafgesetz keine Anwendung findet, von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, aber von der Landespolizeidirektion, mit Arrest bis zu sechs Wochen oder mit Geldstrafe bis zu 720 Euro zu ahnden.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40034326","since":"2002-09-01","amended_by":"BGBl. I Nr. 127/2002"} -->
+<!-- {"label":"§ 19a","id":"NOR40154785","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
 
-§ 19a. Wer an einer Versammlung entgegen dem Verbot des § 9 Abs. 1 teilnimmt und bewaffnet ist oder andere Gegenstände gemäß § 9a bei sich hat, wird vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen, im Wiederholungsfall mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen bestraft.
+§ 19a. Wer an einer Versammlung entgegen dem Verbot des § 9 Abs. 1 teilnimmt und bewaffnet ist oder andere Gegenstände gemäß § 9a bei sich hat, wird vom ordentlichen Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen, im Wiederholungsfall mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen bestraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40034328","since":"2002-08-14","amended_by":"BGBl. I Nr. 127/2002"} -->
