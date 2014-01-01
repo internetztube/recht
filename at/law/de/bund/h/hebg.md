@@ -214,6 +214,32 @@ zu enthalten.
 - 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen zur Hebamme im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres der Bundesministerin / dem Bundesminister für Gesundheit zu erstatten.
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 3 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei von der Bundesministerin / vom Bundesminister für Gesundheit nominierte Sachverständige beizuziehen.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR40156288","since":"2014-01-01","amended_by":"BGBl. I Nr. 197/2013"} -->
+
+**Qualifikationsnachweis – EWR**
+§ 12. (1) Folgende Qualifikationsnachweise, die von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind als Qualifikationsnachweis der Hebamme nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen:
+- 1. Ausbildungsnachweise der Hebamme gemäß Anhang V Nummer 5.5.2. der Richtlinie 2005/36/EG, die den Modalitäten des Artikels 41 der Richtlinie entsprechen;
+- 2. Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel 23 Abs. 1, 2, 3, 4, 5 oder 6 oder Artikel 43 Abs. 1 oder 2 der Richtlinie 2005/36/EG;
+- 3. polnische bzw. rumänische Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel 43 Abs. 3 oder 4 bzw. Artikel 43a der Richtlinie 2005/36/EG;
+- 4. Ausbildungsnachweise der Hebamme gemäß Artikel 10 lit. b der Richtlinie 2005/36/EG;
+- 5. außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellte Ausbildungsnachweise der Hebamme (Drittlanddiplome) einschließlich einer Bescheinigung gemäß Artikel 3 Abs. 3 der Richtlinie 2005/36/EG.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 197/2013)
+(3) Die Bundesministerin/Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
+(4) Das Österreichische Hebammengremium hat Personen, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung als Hebamme zu erteilen.
+(5) Die Antragstellerin/Der Antragsteller hat
+- 1. einen Nachweis der Staatsangehörigkeit,
+- 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
+- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
+- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
+- 5. einen Nachweis eines Wohnsitzes oder einer/eines Zustellungsbevollmächtigten in Österreich
+vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat die Antragstellerin/der Antragsteller die Behörde umgehend zu benachrichtigen.
+(6) Das Österreichische Hebammengremium hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat
+- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (Abs. 1 Z 1 bis 3) innerhalb von drei Monaten und
+- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs. 1 Z 4 und 5), innerhalb von vier Monaten
+nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 80/2013)
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40129999","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
 
@@ -299,16 +325,38 @@ aufgenommen werden.
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40156290","since":"2014-01-01","amended_by":"BGBl. I Nr. 197/2013"} -->
 
-**Zurücknahme der Berufsberechtigung**
-§ 22. (1) Der Landeshauptmann hat die Berechtigung zur Berufsausübung zurückzunehmen, wenn
-- 1. die Voraussetzungen gemäß § 10 bereits anfänglich nicht gegeben waren oder weggefallen sind oder
-- 2. wenn der Verpflichtung zur Fortbildung (§ 37) trotz Aufforderung und Setzung einer Nachfrist von einem Jahr durch das Österreichische Hebammengremium nicht nachgekommen wird.
-(2) Anlässlich der Zurücknahme der Berufsberechtigung gemäß Abs. 1 hat das Österreichische Hebammengremium
-- 1. die Streichung aus dem Hebammenregister vorzunehmen und
-- 2. den Hebammenausweis einzuziehen.
-(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 zurückgenommen wurde, keine Bedenken mehr, ist die Berufsberechtigung durch den Landeshauptmann wieder zu erteilen. Das Österreichische Hebammengremium hat die Wiedereintragung in das Hebammenregister vorzunehmen und den Hebammenausweis wieder auszufolgen.
-(4) Vor der Zurücknahme bzw. Wiedererteilung der Berufsberechtigung ist das Österreichische Hebammengremium zu hören. Jede Zurücknahme und jede Wiedererteilung der Berufsberechtigung ist diesem mitzuteilen. Gegen die Zurücknahme der Berufsberechtigung hat das Österreichische Hebammengremium das Recht der Berufung.
-(5) Gegen Bescheide gemäß Abs. 1 und 3 steht die Berufung an den unabhängigen Verwaltungssenat des Landes offen.
+**Entziehung der Berufsberechtigung**
+§ 22. (1) Das Österreichische Hebammengremium hat die Berechtigung zur Berufsausübung zu entziehen, wenn
+- 1. eine der Voraussetzungen zur Berufsausübung gemäß § 10 Z 1 bis 5 weggefallen ist oder
+- 2. hervorkommt, dass eine für die Eintragung in das Hebammenregister erforderliche Voraussetzung schon ursprünglich nicht bestanden hat.
+(2) Anlässlich der Entziehung der Berufsberechtigung gemäß Abs. 1 ist
+- 1. die Streichung aus dem Hebammenregister durchzuführen,
+- 2. der Hebammenausweis einzuziehen und
+- 3. die/der örtlich zuständige Landeshauptfrau/-mann hievon zu verständigen.
+(3) Eine Person, der die Berechtigung zur Berufsausübung gemäß Abs. 1 entzogen worden ist, kann sich neuerlich zur Eintragung in das Hebammenregister gemäß § 42a anmelden, sobald das Vorliegen der Berufsausübungserfordernisse nachgewiesen werden kann. Anlässlich der Eintragung ist der Hebammenausweis wieder auszufolgen.
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40156298","since":"2014-01-01","amended_by":"BGBl. I Nr. 197/2013"} -->
+
+**Vorläufige Untersagung der Berufsausübung**
+§ 22a. (1) Die/Der Landeshauptfrau/-mann hat Hebammen, gegen die
+- 1. ein Verfahren über die Bestellung einer/eines Sachwalterin/Sachwalters nach § 268 allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, eingeleitet und nach den §§ 118 und 119 Außerstreitgesetz, BGBl. I Nr. 111/2003, fortgesetzt oder
+- 2. ein Strafverfahren wegen grober Verfehlungen bei Ausübung des Berufs, die mit gerichtlicher Strafe oder Verwaltungsstrafe bedroht sind, eingeleitet
+worden ist, die Ausübung des Berufs bis zum rechtskräftigen Abschluss des Verfahrens gemäß Z 1 oder 2 zu untersagen, sofern es das öffentliche Wohl erfordert und Gefahr in Verzug ist.
+(2) Die/Der Landeshauptfrau/-mann hat Hebammen, die
+- 1. wegen einer psychischen Krankheit oder Störung oder
+- 2. wegen gewohnheitsmäßigen Missbrauchs von Alkohol oder von Suchtmitteln
+zur Berufsausübung nicht fähig sind, bei Gefahr in Verzug die Ausübung des Berufs bis zur Höchstdauer von sechs Wochen zu untersagen. Die Untersagung kann um bis zu weitere sechs Wochen, längstens bis zum Abschluss des Verfahrens betreffend die Entziehung der Berufsberechtigung (§ 22), verlängert werden.
+(3) Über eine Untersagung gemäß Abs. 2 hat die/der Landeshauptfrau/-mann unverzüglich
+- 1. das nach § 109 Jurisdiktionsnorm, RGBl. Nr. 111/1895, zuständige Bezirksgericht wegen allfälliger Einleitung eines Verfahrens über die Bestellung einer/eines Sachwalterin/Sachwalters nach § 268 ABGB bzw.
+- 2. die Staatsanwaltschaft beim zuständigen Landesgericht wegen allfälliger Einleitung eines Strafverfahrens
+in Kenntnis zu setzen.
+(4) Die Gerichte sind verpflichtet, der/dem Landeshauptfrau/-mann sowie dem Österreichischen Hebammengremium
+- 1. die Einleitung, Fortsetzung und den Ausgang von Verfahren über die Bestellung einer/eines Sachwalterin/Sachwalters sowie
+- 2. die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631,
+unverzüglich bekanntzugeben, soweit Hebammen hievon betroffen sind. Gleiches gilt für die Staatsanwaltschaften in Bezug auf die Einleitung und Beendigung eines Ermittlungsverfahrens gegen eine Hebamme als Beschuldigte (§ 48 Abs. 1 Z 1 StPO).
+(5) Vor einer Untersagung gemäß Abs. 1 oder 2 ist das Österreichische Hebammengremium und bei Hebammen, die ihren Beruf im Rahmen eines Dienstverhältnisses ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist dem Österreichischen Hebammengremium sowie der/dem Dienstgeberin/Dienstgeber in jedem Falle mitzuteilen.
+(6) Gegen eine Untersagung gemäß Abs. 1 oder 2 steht der/dem Betroffenen sowie dem Österreichischen Hebammengremium die Beschwerde an das Verwaltungsgericht des Landes offen. Die Beschwerde hat keine aufschiebende Wirkung.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40156291","since":"2013-09-27","amended_by":"BGBl. I Nr. 197/2013"} -->
@@ -459,7 +507,7 @@ nach vollständiger Vorlage der Unterlagen zu erledigen.
 § 42d. (1) Das Österreichische Hebammengremium hat in folgenden Fällen die Streichung aus dem Hebammenregister vorzunehmen:
 - 1. dauernder Verzicht auf die Berechtigung zur Ausübung des Hebammenberufs;
 - 2. zeitweiliger Verzicht auf die Berechtigung zur Ausübung des Hebammenberufs in der Dauer von mehr als drei Jahren;
-- 3. Zurücknahme der Berechtigung zur Berufsausübung (§ 22);
+- 3. Entziehung der Berechtigung zur Berufsausübung (§ 22);
 - 4. Tod der/des Berufsangehörigen.
 (2) Der Verzicht gemäß Abs. 1 Z 1 und 2 wird frühestens im Zeitpunkt des Einlangens der Meldung beim Österreichischen Hebammengremium wirksam.
 
