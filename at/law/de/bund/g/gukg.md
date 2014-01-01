@@ -597,7 +597,7 @@ gelegen ist, zu beantragen.
 (3) Die in Abs. 2 angeführten Unterlagen sind im Original oder in beglaubigter Abschrift samt Übersetzung durch einen gerichtlich beeidigten Übersetzer vorzulegen.
 (4) Von der Vorlage einzelner Urkunden gemäß Abs. 2 Z 3 und 4 kann abgesehen werden, wenn innerhalb angemessener Frist vom Antragsteller glaubhaft gemacht wird, daß die Urkunden nicht beigebracht werden können, und die vorgelegten Urkunden für eine Entscheidung ausreichen.
 (5) Für Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, entfällt die Verpflichtung zur Vorlage des Reisepasses gemäß Abs. 2 Z 1.
-(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation sind von Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Drittstaatsangehörigen gemäß § 28a Abs. 3 im Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft erworbene Berufserfahrung und weitere Ausbildung in der Gesundheits- und Krankenpflege zu berücksichtigen. Einschlägige Berufserfahrungen können bei der Beurteilung der praktischen Ausbildung berücksichtigt werden, sofern diese die fehlenden Fachgebiete inhaltlich abdecken. Zur Beurteilung der ausländischen Ausbildung ist im Falle des Abs. 4 jedenfalls ein Sachverständigengutachten einzuholen.
+(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte der österreichischen Ausbildung gleichwertig ist. Im Rahmen der Nostrifikation ist eine einschlägige Berufserfahrung zu berücksichtigen, sofern diese fehlende Inhalte abdeckt. Zur Beurteilung der ausländischen Ausbildung ist im Falle des Abs. 4 jedenfalls ein Sachverständigengutachten einzuholen.
 (7) Bei Erfüllung sämtlicher Voraussetzungen gemäß Abs. 2 bis 6 hat der Landeshauptmann die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
 (8) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, ist die Nostrifikation an eine oder beide der folgenden Bedingungen zu knüpfen:
 - 1. erfolgreiche Ablegung einer oder mehrerer kommissioneller Ergänzungsprüfungen,
@@ -859,7 +859,7 @@ haben, sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheit
 - 3. die Schule an einer Krankenanstalt gemäß § 49 Abs. 2 errichtet oder die Verbindung zu einer Krankenanstalt gemäß § 49 Abs. 2 gegeben ist und
 - 4. die in § 43 genannten Voraussetzungen für die praktische Ausbildung erfüllt sind.
 (3) Der Landeshauptmann hat regelmäßig das Vorliegen der Voraussetzungen gemäß Abs. 1 zu überprüfen. Liegen diese nicht oder nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist zurückzunehmen.
-(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 bis 3 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12140622","since":"1997-09-01"} -->
@@ -1005,7 +1005,7 @@ festzulegen.
 (2) Prüfungen und Praktika, die im Ausland im Rahmen einer staatlich anerkannten Krankenpflegeausbildung erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Praktika einer Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege durch den Direktor insoweit anzurechnen, als sie nach Inhalt und Umfang gleichwertig sind.
 (3) Die Anrechnung gemäß Abs. 1 und 2 befreit von der Verpflichtung zur Ablegung der Prüfungen und zur Teilnahme am theoretischen und praktischen Unterricht in den jeweiligen Fächern.
 (4) Eine Anrechnung von Prüfungen auf die Diplomprüfung ist nicht zulässig.
-(5) Gegen Entscheidungen des Direktors gemäß Abs. 1 und 2 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12140632","since":"1997-09-01"} -->
@@ -1642,7 +1642,7 @@ Vom Nachweis gemäß Z 4 kann in Einzelfällen abgesehen werden, wenn die Person
 (2) Prüfungen und Praktika, die im Ausland im Rahmen einer staatlich anerkannten Ausbildung in der Pflegehilfe erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Praktika einer Pflegehilfeausbildung durch den Direktor insoweit anzurechnen, als sie nach Inhalt und Umfang gleichwertig sind.
 (3) Die Anrechnung gemäß Abs. 1 und 2 befreit von der Verpflichtung zur Ablegung der Prüfungen und zur Teilnahme am theoretischen und praktischen Unterricht in den jeweiligen Fächern.
 (4) Eine Anrechnung von Prüfungen auf die kommissionelle Abschlußprüfung ist nicht zulässig.
-(5) Gegen Entscheidungen des Direktors gemäß Abs. 1 und 2 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12140674","since":"1997-09-01"} -->
