@@ -42,7 +42,7 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40138704","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40141482","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
 
 **Leitung von nachgeordneten Dienststellen**
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -62,7 +62,7 @@ beinhalten.
 - 6. im Bereich des Bundesministeriums für Inneres:
   - a) Landespolizeidirektionen,
   - b) Bildungszentrum Traiskirchen,
-  - c) das Bundesasylamt,
+  - c) das Bundesamt für Fremdenwesen und Asyl,
 - 7. im Bereich des Bundesministeriums für Justiz:
   - a) Vollzugsdirektion nach § 12 des Strafvollzugsgesetzes,
   - b) Justizanstalten;
