@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Aufenthaltstitel (§ 8 Abs. 1 NAG) werden als Karte entsprechend der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.4.2008 S. 1, erteilt und sind nach dem Muster der Anlage A auszustellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40129616","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40160269","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
 
 **Aufenthaltstitel**
 § 2. (1) Ein Aufenthaltstitel zur Niederlassung kann erteilt werden als:
@@ -31,9 +31,9 @@ language_status: "official"
 - 4. „Niederlassungsbewilligung“ (§ 8 Abs. 1 Z 4 NAG);
 - 5. „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“ (§ 8 Abs. 1 Z 5 NAG);
 - 6. „Niederlassungsbewilligung – Angehöriger“ (§ 8 Abs. 1 Z 6 NAG);
-- 7. „Daueraufenthalt – EG“ (§ 8 Abs. 1 Z 7 NAG);
-- 8. „Familienangehöriger“ (§ 8 Abs. 1 Z 8 NAG);
-- 9. „Daueraufenthalt – Familienangehöriger“ (§ 8 Abs. 1 Z 9 NAG).
+- 7. „Daueraufenthalt – EU“ (§ 8 Abs. 1 Z 7 NAG);
+- 8. „Familienangehöriger“ (§ 8 Abs. 1 Z 8 NAG).
+- 9. (Anm.: aufgehoben durch BGBl. II Nr. 481/2013)
 (2) Eine Aufenthaltsbewilligung kann nur für folgende Aufenthaltszwecke erteilt werden:
 - 1. „Rotationsarbeitskraft“ (§ 58 NAG);
 - 2. „Betriebsentsandter“ (§ 59 NAG);
@@ -44,15 +44,16 @@ language_status: "official"
 - 7. „Studierender“ (§ 64 NAG);
 - 8. „Sozialdienstleistender“ (§ 66 NAG);
 - 9. „Forscher“ (§ 67 NAG);
-- 10. „Familiengemeinschaft“ (§ 69 NAG);
-- 11. „§ 69a NAG“ (§ 69a NAG).
+- 10. „Familiengemeinschaft“ (§ 69 NAG).
+(Anm.: Z 11 aufgehoben durch BGBl. II Nr. 481/2013)
 (3) Der Bezeichnung der Aufenthaltstitel sind gegebenenfalls der jeweilige Aufenthaltszweck (Abs. 2) und eine diesem entsprechende Information über den Zugang zum Arbeitsmarkt beizufügen.
 (4) Der Bezeichnung der Aufenthaltsbewilligung „Familiengemeinschaft“ ist – unbeschadet des Abs. 5 – an Stelle der Information über den Zugang zum Arbeitsmarkt ein Hinweis auf den Aufenthaltszweck der Aufenthaltsbewilligung des Drittstaatsangehörigen, von der die Aufenthaltsbewilligung „Familiengemeinschaft“ abgeleitet wird (§ 69 NAG), beizufügen.
 (5) Der Bezeichnung der Aufenthaltsbewilligung „Familiengemeinschaft“, die vom Inhaber
-- 1. einer Aufenthaltsbewilligung „Forscher“ oder
+- 1. einer Aufenthaltsbewilligung „Forscher“,
 - 2. einer Aufenthaltsbewilligung „Sonderfälle unselbständiger Erwerbstätigkeit“
   - a) hinsichtlich seiner Tätigkeit als besondere Führungskraft oder
-  - b) hinsichtlich seiner wissenschaftlichen Tätigkeit in der Forschung und Lehre, in der Entwicklung und der Erschließung der Künste sowie in der Lehre der Kunst in öffentlichen und privaten Einrichtungen und Unternehmen
+  - b) hinsichtlich seiner wissenschaftlichen Tätigkeit in der Forschung und Lehre, in der Entwicklung und der Erschließung der Künste sowie in der Lehre der Kunst in öffentlichen und privaten Einrichtungen und Unternehmen oder
+- 3. einer Aufenthaltsbewilligung „Künstler“
 abgeleitet wird, ist neben dem Hinweis auf den Aufenthaltszweck des Zusammenführenden auch eine Information über den Zugang zum Arbeitsmarkt beizufügen.
 
 ## § 2a
@@ -111,7 +112,7 @@ abgeleitet wird, ist neben dem Hinweis auf den Aufenthaltszweck des Zusammenfüh
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40129617","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40160270","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
 
 **Urkunden und Nachweise für alle Aufenthaltstitel**
 § 7. (1) Dem Antrag auf Ausstellung eines Aufenthaltstitels (§ 1) sind – unbeschadet weiterer Urkunden und Nachweise nach den §§ 8 und 9 – folgende Urkunden und Nachweise anzuschließen:
@@ -121,12 +122,13 @@ abgeleitet wird, ist neben dem Hinweis auf den Aufenthaltszweck des Zusammenfüh
 - 4. erforderlichenfalls Heiratsurkunde, Urkunde über die Ehescheidung, Partnerschaftsurkunde, Urkunde über die Auflösung der eingetragenen Partnerschaft, Urkunde über die Annahme an Kindesstatt, Nachweis oder Urkunde über das Verwandtschaftsverhältnis, Sterbeurkunde;
 - 5. Nachweis des Rechtsanspruchs auf eine ortsübliche Unterkunft, insbesondere Miet- oder Untermietverträge, bestandrechtliche Vorverträge oder Eigentumsnachweise;
 - 6. Nachweis über einen in Österreich leistungspflichtigen und alle Risken abdeckenden Krankenversicherungsschutz, insbesondere durch eine entsprechende Versicherungspolizze, sofern kein Fall der gesetzlichen Pflichtversicherung bestehen wird oder besteht (§ 11 Abs. 2 Z 3 NAG);
-- 7. Nachweis des gesicherten Lebensunterhalts, insbesondere Lohnzettel, Lohnbestätigungen, Dienstverträge, arbeitsrechtliche Vorverträge, Bestätigungen über Pensions-, Renten- oder sonstige Versicherungsleistungen, Nachweise über das Investitionskapital, Nachweis eigenen Vermögens in ausreichender Höhe oder in den bundesgesetzlich vorgesehenen Fällen eine Haftungserklärung oder Patenschaftserklärung.
+- 7. Nachweis des gesicherten Lebensunterhalts, insbesondere Lohnzettel, Lohnbestätigungen, Dienstverträge, arbeitsrechtliche Vorverträge, Bestätigungen über Pensions-, Renten- oder sonstige Versicherungsleistungen, Nachweise über das Investitionskapital, Nachweis eigenen Vermögens in ausreichender Höhe oder in den bundesgesetzlich vorgesehenen Fällen eine Haftungserklärung.
 (2) Beruft sich der Antragsteller betreffend Abs. 1 Z 5, 6 oder 7 auf Leistungen oder die Leistungsfähigkeit eines verpflichteten Dritten, so ist darüber jeweils ein Nachweis anzuschließen.
 (3) Im Fall des erstmaligen Antrags eines Kindes nach § 23 Abs. 4 NAG binnen sechs Monaten nach der Geburt (§ 21 Abs. 2 Z 4 NAG) entfällt, sofern das Kind noch nicht über ein gültiges Reisedokument verfügt (§ 2 Abs. 1 Z 2 und 3 NAG), das Erfordernis der Vorlage des gültigen Reisedokuments (Abs. 1 Z 1).
+(4) Im Fall eines Verlängerungsantrages auf Ausstellung eines weiteren Aufenthaltstitels „Daueraufenthalt – EU“ entfällt das Erfordernis der Vorlage der Urkunden und Nachweise gemäß Abs. 1 Z 4 bis 7.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40129618","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40160271","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
 
 **Weitere Urkunden und Nachweise für Aufenthaltsbewilligungen**
 § 8. Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung einer Aufenthaltsbewilligung weitere Urkunden und Nachweise anzuschließen:
@@ -138,7 +140,7 @@ Sicherungsbescheinigung oder Beschäftigungsbewilligung als Betriebsentsandter;
 schriftlicher Werkvertrag über die Leistung einer bestimmten selbständigen Tätigkeit, die länger als sechs Monate bestehen wird;
 - 4. für eine „Aufenthaltsbewilligung – Künstler“:
   - a) im Fall einer unselbständigen künstlerischen Tätigkeit:
-Sicherungsbescheinigung oder Beschäftigungsbewilligung als Künstler;
+Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz;
   - b) im Fall einer selbständigen künstlerischen Tätigkeit: der dieser Tätigkeit zugrunde liegende schriftliche Vertrag;
   - c) Nachweis über die künstlerische Ausbildung oder Beschreibung der bisherigen künstlerischen Tätigkeit;
 - 5. für eine „Aufenthaltsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“:
@@ -157,16 +159,14 @@ Sicherungsbescheinigung oder Beschäftigungsbewilligung als Künstler;
   - c) Beschreibung der vom Antragsteller zu erbringenden Tätigkeit;
   - d) Haftungserklärung der Organisation.
 - 9. für eine „Aufenthaltsbewilligung – Forscher“:
-Aufnahmevereinbarung der zertifizierten Forschungseinrichtung;
-- 10. für eine „Aufenthaltsbewilligung – § 69a NAG“:
-  - a) in den Fällen des § 69a Abs. 1 Z 1 ein Nachweis über die Duldung;
-  - b) in den Fällen des § 69a Abs. 1 Z 4 lit. b NAG ein Nachweis, dass sich der Minderjährige auf Grund eines Gerichtsbeschlusses, kraft Gesetzes oder einer Vereinbarung nicht bloß vorübergehend in der Obhut von Pflegeeltern oder des Jugendwohlfahrtsträgers befindet.
+Aufnahmevereinbarung der zertifizierten Forschungseinrichtung.
+(Anm.: Z 10 aufgehoben durch BGBl. II Nr. 481/2013)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40129619","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40160272","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
 
-**Weitere Urkunden und Nachweise für Aufenthaltstitel gemäß § 8 Abs. 1 Z 1 und 3 NAG**
-§ 9. (1) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 1 NAG folgende weitere Urkunden und Nachweise anzuschließen, sofern diese nicht bereits vor der Erteilung eines Visums gemäß § 24a Abs. 2 FPG eingereicht wurden:
+**Weitere Urkunden und Nachweise für Aufenthaltstitel gemäß § 8 Abs. 1 Z 1 bis 3 NAG**
+§ 9. (1) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte“ gemäß §§ 41 Abs. 1 oder 49 Abs. 2 NAG folgende weitere Urkunden und Nachweise anzuschließen, sofern diese nicht bereits vor der Erteilung eines Visums gemäß § 24a Abs. 2 FPG eingereicht wurden:
 - 1. zum Nachweis eines Studienabschlusses an einer tertiären Bildungseinrichtung mit vierjähriger Mindestdauer:
   - a) Urkunde über den erfolgreichen Abschluss des Studiums und
   - b) Nachweis über den Status der Universität oder sonstigen tertiären Bildungseinrichtung;
@@ -204,10 +204,12 @@ Aufnahmevereinbarung der zertifizierten Forschungseinrichtung;
   - a) Dienstzeugnis und
   - b) Arbeitsbestätigung;
 - 8. Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz.
+Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 49 Abs. 2 Z 3 NAG eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservices gemäß § 20d Z 2 oder 3 AuslBG vorliegt.
 (3) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 2 Z 3 NAG folgende weitere Urkunden und Nachweise anzuschließen:
 - 1. zum Nachweis eines Studiums in Österreich (zweiter Studienabschnitt oder Hälfte der ECTS-Anrechnungspunkte) das entsprechende Studienbuch und die entsprechenden Prüfungszeugnisse;
 - 2. zum Nachweis eines Diplomstudiums oder Bachelor- und Masterstudiums in Österreich eine Urkunde über den erfolgreichen Abschluss dieses Studiums;
 - 3. Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz.
+Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 49 Abs. 2 Z 3 NAG eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservices gemäß § 20d Z 4 AuslBG vorliegt.
 (4) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 2 Z 4 NAG folgende weitere Urkunden und Nachweise anzuschließen:
 - 1. Nachweis des Transfers von Investitionskapital oder der Schaffung und Sicherung von Arbeitsplätzen;
 - 2. Beschreibung und Ziele der beabsichtigten unternehmerischen Tätigkeit („Businessplan“).
@@ -216,6 +218,7 @@ Aufnahmevereinbarung der zertifizierten Forschungseinrichtung;
   - a) Urkunde über den erfolgreichen Abschluss des Studiums;
   - b) Nachweis über den Status der Universität oder sonstigen tertiären Bildungseinrichtung;
 - 2. Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz.
+(6) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 10 NAG ein Nachweis, dass sich der Minderjährige auf Grund eines Gerichtsbeschlusses, kraft Gesetzes oder einer Vereinbarung nicht bloß vorübergehend in der Obhut von Pflegeeltern oder des Jugendwohlfahrtsträgers befindet, anzuschließen.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40129630","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
@@ -377,11 +380,16 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
   - b) bei Kindern über 18 Jahre und bei Angehörigen in aufsteigender Linie als Aufenthaltstitel „Daueraufenthalt – EG“.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40073051","since":"2006-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40160273","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
-§ 12. Die §§ 6 bis 9 sind auf Verfahren, die vor dem In-Kraft-Treten dieser Verordnung bereits anhängig waren, aber noch nicht rechtskräftig entschieden worden sind, nicht anzuwenden.
+**Übergangsbestimmungen**
+§ 12. (1) Die §§ 6 bis 9 sind auf Verfahren, die vor dem In-Kraft-Treten dieser Verordnung bereits anhängig waren, aber noch nicht rechtskräftig entschieden worden sind, nicht anzuwenden.
+(2) Aufenthaltstitel gemäß § 1 können im Zeitraum vom 1. Jänner 2014 bis zum Ablauf des 31. Dezember 2014 auch nach dem Muster der Anlage K ausgestellt werden.
+(3) Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages nach dem Muster der Anlage G in der Fassung vor der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 481/2013, dürfen bis zum Ablauf des 31. Dezember 2015 weiter verwendet werden.
+(4) Vor dem 1. Jänner 2014 oder gemäß § 81 Abs. 23 NAG nach Ablauf des 31. Dezember 2013 ausgestellte Aufenthaltsbewilligungen gemäß § 69a Abs. 1 Z 1 bis 3 NAG gelten innerhalb ihrer Gültigkeitsdauer als „Aufenthaltsberechtigung besonderer Schutz“ gemäß § 57 AsylG 2005 weiter.
+(5) Vor dem 1. Jänner 2014 ausgestellte Aufenthaltsbewilligungen gemäß § 69a Abs. 1 Z 4 NAG gelten innerhalb ihrer Gültigkeitsdauer und ihres Berechtigungsumfanges weiter.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40160274","since":"2013-12-21","amended_by":"BGBl. II Nr. 481/2013"} -->
@@ -403,10 +411,10 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 § 14. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40129622","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40160275","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
 
 **Anlage A**
-/Dokumente/Bundesnormen/NOR40129622/image001.png
+/Dokumente/Bundesnormen/NOR40160275/image001.png
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40129623","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
@@ -439,10 +447,10 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 /Dokumente/Bundesnormen/NOR40129627/image001.png
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40115160","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+<!-- {"label":"Anl. 7","id":"NOR40160276","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
 
 **Anlage G**
-/Dokumente/Bundesnormen/NOR40115160/image001.png
+/Dokumente/Bundesnormen/NOR40160276/image001.png
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40115165","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
@@ -460,3 +468,9 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 
 **Anlage J**
 /Dokumente/Bundesnormen/NOR40129635/image001.png
+
+## Anl. 11
+<!-- {"label":"Anl. 11","id":"NOR40160277","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
+
+**Anlage K**
+(Anm.: Anlage K als PDF dokumentiert)
