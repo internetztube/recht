@@ -26,8 +26,7 @@ language_status: "official"
 - f) selbständige Pecher, das sind Personen, die, ohne auf Grund eines Dienst- oder Lehrverhältnisses beschäftigt zu sein, durch Gewinnung von Harzprodukten in fremden Wäldern eine saisonmäßig wiederkehrende Erwerbstätigkeit ausüben, sofern sie dieser Erwerbstätigkeit in der Regel ohne Zuhilfenahme familienfremder Arbeitskräfte nachgehen,
 - g) Personen, die an einem Verwaltungspraktikum im Sinne des Abschnittes Ia des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, teilnehmen,
 - h) Zeitsoldaten, soweit sie Anspruch auf berufliche Bildung haben (§ 63 des Wehrgesetzes 2001, BGBl. I Nr. 146), im letzten Jahr ihres Wehrdienstes als Zeitsoldaten,
-- i) Personen, denen im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 des Allgemeinen Sozialversicherungsgesetzes berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt,
-- j) Personen, die in einem Ausbildungsverhältnis zur Evangelischen Kirche A. B. oder zur Evangelischen Kirche H. B. stehen (Lehrvikare und Pfarramtskandidaten), sowie nicht definitiv bestellt geistliche Amtsträger dieser Kirchen,
+- i) Personen, die in einem Ausbildungsverhältnis zur Evangelischen Kirche A. B. oder zur Evangelischen Kirche H. B. stehen (Lehrvikare und Pfarramtskandidaten), sowie nicht definitiv bestellt geistliche Amtsträger dieser Kirchen,
 soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflichtversichert sind oder Anspruch auf Leistungen einer Krankenfürsorgeanstalt haben und nicht nach Maßgabe der folgenden Bestimmungen versicherungsfrei sind.
 (2) Ausgenommen von der Arbeitslosenversicherungspflicht sind
 - a) Personen, die die allgemeine Schulpflicht noch nicht beendet haben, sowie Personen, die der allgemeinen Schulpflicht nicht unterliegen oder von ihr befreit sind, bis zum 1. Juli des Kalenderjahres, in dem sie das 15. Lebensjahr vollenden;
@@ -126,7 +125,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 - 1. die sich zur Aufnahme und Ausübung einer auf dem Arbeitsmarkt üblicherweise angebotenen, den gesetzlichen und kollektivvertraglichen Vorschriften entsprechenden zumutbaren versicherungspflichtigen Beschäftigung bereithält,
 - 2. die sich berechtigt im Bundesgebiet aufhält, um eine unselbständige Beschäftigung aufzunehmen und auszuüben sowie, wenn ihr eine unselbständige Beschäftigung nur nach Erteilung einer Beschäftigungsbewilligung gestattet ist, keine dieser gemäß § 4 Abs. 1 Z 3 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, entgegenstehenden wichtigen Gründe wie insbesondere wiederholte Verstöße infolge Ausübung einer Beschäftigung ohne Beschäftigungsbewilligung während der letzten zwölf Monate vorliegen.
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 25/2011)
-(4) Von der Voraussetzung der Arbeitsfähigkeit ist bei Arbeitslosen abzusehen, denen Maßnahmen der beruflichen Rehabilitation gewährt wurden, die das Ziel dieser Maßnahmen (§ 300 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes) erreicht und die erforderliche Anwartschaft nach dieser Maßnahme zurückgelegt haben.
+(4) Von der Voraussetzung der Arbeitsfähigkeit ist für eine Bezugsdauer von längstens 78 Wochen abzusehen, wenn Arbeitslose berufliche Maßnahmen der Rehabilitation beendet haben und die Anwartschaft danach ohne Berücksichtigung von Zeiten, die vor Ende dieser Maßnahmen liegen, erfüllen sowie weder eine Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit beziehen noch die Anspruchsvoraussetzungen für eine derartige Leistung erfüllen.
 (5) Die Voraussetzungen des Abs. 3 Z 1 liegen
 - 1. während der Teilnahme am Freiwilligen Sozialjahr, am Freiwilligen Umweltschutzjahr, am Gedenkdienst und am Friedens- und Sozialdienst im Ausland nach dem Freiwilligengesetz nicht vor;
 - 2. während des Bezuges von Kinderbetreuungsgeld nur dann vor, wenn das Kind von einer anderen geeigneten Person oder in einer geeigneten Einrichtung betreut wird.
@@ -227,7 +226,8 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 - c) Zeiten des Bezuges von Wochengeld oder Krankengeld aus einer Krankenversicherung auf Grund eines arbeitslosenversicherungspflichtigen Beschäftigungsverhältnisses;
 - d) Zeiten einer krankenversicherungspflichtigen Beschäftigung als Lehrling;
 - e) Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde;
-- f) Zeiten einer gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommenen krankenversicherungspflichtigen Erwerbstätigkeit.
+- f) Zeiten einer gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommenen krankenversicherungspflichtigen Erwerbstätigkeit;
+- g) Zeiten der Teilnahme an beruflichen Maßnahmen der Rehabilitation, wenn diese nicht ungerechtfertigt vorzeitig beendet wurden, nach Beendigung dieser Maßnahmen.
 (5) Ausländische Beschäftigungs- oder Versicherungszeiten sind auf die Anwartschaft anzurechnen, soweit dies durch zwischenstaatliche Abkommen oder internationale Verträge geregelt ist.
 (6) Die in den Abs. 4 und 5 angeführten Zeiten dürfen bei der Ermittlung der Anwartschaft nur einmal berücksichtigt werden.
 (7) Wird nach einem Bezug von Weiterbildungsgeld oder Bildungsteilzeitgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
@@ -716,6 +716,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 ## Art. 2 § 41
 <!-- {"label":"Art. 2 § 41","id":"NOR40149272","since":"2014-01-01","amended_by":"BGBl. I Nr. 67/2013"} -->
 
+**Leistungen der Krankenversicherung**
 § 41. (1) Das Krankengeld gebührt in der Höhe der zuletzt bezogenen Leistung (gemäß § 6 Abs. 1 Z 1, 2, 3 soweit eine Leistung gemäß § 23 Abs. 1 Z 2 beantragt wurde, 4, 5, 7, 8 und 9) nach diesem Bundesgesetz, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 vH erhöhten Leistungsbezuges nach diesem Bundesgesetz, bei Beziehern von Weiterbildungsgeld oder Bildungsteilzeitgeld jedoch in der Höhe, die sich gemäß § 162 Abs. 3 und 4 ASVG aus dem Arbeitsverdienst ergibt, der dem Bezug von Weiterbildungsgeld oder Bildungsteilzeitgeld vorangeht. Wenn es für die Bezieherinnen einer Notstandshilfe günstiger ist, ist das Wochengeld mit der Maßgabe nach § 162 Abs. 3 ASVG zu berechnen, dass für Zeiten des Bezuges von Kinderbetreuungsgeld das bezogene Kinderbetreuungsgeld, höchstens jedoch der nach § 162 Abs. 3a Z 2 ASVG maßgebliche Betrag, und für Zeiten des Bezuges einer Leistung nach diesem Bundesgesetz die jeweils bezogene Leistung, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6, als Arbeitsverdienst heranzuziehen ist. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
 (2) Wenn Ansprüche auf Leistungen der Krankenversicherung davon abhängen, ob der Leistungsbezieher seinen Angehörigen aus seinem Entgelt Unterhalt geleistet hat, gelten die Leistungen nach diesem Bundesgesetz als Entgelt.
 (3) Leistungsbeziehern, die während des Bezuges von Leistungen nach diesem Bundesgesetz erkranken oder sich in Anstaltspflege befinden, gebührt in den ersten drei Tagen der Erkrankung oder Anstaltspflege die bisher bezogene Leistung.
@@ -728,6 +729,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 ## Art. 2 § 42
 <!-- {"label":"Art. 2 § 42","id":"NOR40150340","since":"2014-01-01","amended_by":"BGBl. I Nr. 81/2013"} -->
 
+**Beiträge und Meldungen zur Krankenversicherung**
 § 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,55 vH der bezogenen Leistung, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6, abzugelten.
 (2) Überdies sind die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen für Krankengeld vom 4. bis 56. Krankenstandstag pro Krankenstandsfall abzugelten. Die Abgeltung hat monatlich gemeinsam mit dem Krankenversicherungsbeitrag auf der Grundlage der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des zweitvorangegangenen Jahres in der Höhe eines Zwölftels der entsprechenden Jahresaufwendungen zu erfolgen. Nach Vorliegen der Anzahl der entsprechenden Krankenstandstage und der durchschnittlichen Höhe der Leistungen des jeweiligen Vorjahres ist der Differenzbetrag zwischen geleisteter und auf Grund der Jahresdaten ermittelter Höhe der Abgeltung im zweiten Quartal des laufenden Jahres auszugleichen.
 (3) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
