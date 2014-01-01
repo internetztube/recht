@@ -31,6 +31,11 @@ language_status: "official"
 - b) des Tabak-, Salz- und Alkoholmonopols, soweit die Abgabenbehörden des Bundes nach den diese Monopole regelnden Vorschriften behördliche Aufgaben zu besorgen haben;
 - c) der von den Abgabenbehörden der Länder und Gemeinden zuzuerkennenden oder rückzufordernden landesrechtlich geregelten Erstattungen von Abgaben.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40149203","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
+
+§ 2a. Die Bestimmungen dieses Bundesgesetzes gelten sinngemäß im Verfahren vor den Verwaltungsgerichten, soweit sie im Verfahren der belangten Abgabenbehörde gelten. In solchen Verfahren ist das Verwaltungsgerichtsverfahrensgesetz (VwGVG) nicht anzuwenden. § 54 VwGVG gilt jedoch sinngemäß für das Verfahren der Verwaltungsgerichte der Länder.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40145046","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
 
@@ -1462,12 +1467,12 @@ wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
 (2) Die Festsetzung kann erfolgen,
 - 1. von Amts wegen innerhalb eines Jahres ab Bekanntgabe des selbstberechneten Betrages,
 - 2. wenn der Antrag auf Festsetzung spätestens ein Jahr ab Bekanntgabe des selbstberechneten Betrages eingebracht ist,
-- 3. wenn kein selbstberechneter Betrag bekannt gegeben wird oder wenn bei sinngemäßer Anwendung des § 303 Abs. 4 die Voraussetzungen für eine Wiederaufnahme des Verfahrens von Amts wegen vorliegen würden,
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 20/2009)
+- 3. wenn kein selbstberechneter Betrag bekannt gegeben wird oder wenn bei sinngemäßer Anwendung des § 303 die Voraussetzungen für eine Wiederaufnahme des Verfahrens vorliegen würden,
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 20/2009)
 - 5. wenn bei sinngemäßer Anwendung des § 293b oder des § 295a die Voraussetzungen für eine Abänderung vorliegen würden.
 (3) Die Festsetzung hat zu erfolgen,
 - 1. wenn der Antrag auf Festsetzung binnen einer Frist von einem Monat ab Bekanntgabe des selbst berechneten Betrages eingebracht ist,
-- 2. wenn bei sinngemäßer Anwendung der §§ 303 bis 304 die Voraussetzungen für eine Wiederaufnahme des Verfahrens auf Antrag der Partei vorliegen würden,
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 70/2013)
 - 3. wenn bei sinngemäßer Anwendung des § 295 die Voraussetzungen für eine Änderung vorliegen würden.
 (4) Innerhalb derselben Abgabenart kann die Festsetzung mehrerer Abgaben desselben Kalenderjahres (Wirtschaftsjahres) in einem Bescheid zusammengefasst erfolgen.
 
@@ -2160,8 +2165,18 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 ## § 272
 <!-- {"label":"§ 272","id":"NOR40149207","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
-§ 272. (1) Die Senatsmitglieder haben Anspruch auf Vergütung der Reise(Fahrt)auslagen und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis. Für die Höhe und die Voraussetzungen der zu leistenden Vergütungen sind sinngemäß die jeweils für Schöffen geltenden Bestimmungen maßgebend.
-(2) Aktive Dienstnehmer von Gebietskörperschaften erhalten die gemäß Abs. 1 zu leistenden Vergütungen nach Maßgabe der Reisegebührenvorschriften des Bundes.
+**17. Verfahren**
+§ 272. (1) Sind für die Erledigung von Beschwerden durch Bundesgesetz oder durch Landesgesetz Senate vorgesehen, so richtet sich das Verfahren, soweit gesetzlich nicht anderes angeordnet ist, nach den folgenden Bestimmungen.
+(2) Die Entscheidung obliegt dem Senat,
+- 1. wenn dies beantragt wird
+  - a) in der Beschwerde,
+  - b) im Vorlageantrag (§ 264),
+  - c) in der Beitrittserklärung (§ 258 Abs. 1) oder
+  - d) wenn ein Bescheid gemäß § 253 an die Stelle eines mit Bescheidbeschwerde angefochtenen Bescheides tritt, innerhalb eines Monats nach Bekanntgabe (§ 97) des späteren Bescheides oder
+- 2. wenn dies der Berichterstatter verlangt.
+(3) Ein Verlangen nach Abs. 2 Z 2 ist zulässig, wenn der Entscheidung grundsätzliche Bedeutung zukommt, insbesondere weil der Bescheid von der Rechtsprechung des Verwaltungsgerichts abweicht, eine solche Rechtsprechung fehlt, die zu lösende Rechtsfrage in der bisherigen Rechtsprechung nicht einheitlich beantwortet wird oder wenn ein Antrag des Verwaltungsgerichtes beim Verfassungsgerichtshof wegen Gesetzwidrigkeit von Verordnungen oder wegen Verfassungswidrigkeit von Gesetzen gestellt werden soll oder bei Annahme einer Verdrängung nationalen Rechts durch Unionsrecht. Ein solches Verlangen ist weiters zulässig, wenn die Verbindung von Beschwerden, über die der Senat zu entscheiden hat, mit Beschwerden, über die ansonsten der Einzelrichter zu entscheiden hätte, zu einem gemeinsamen Verfahren insbesondere zur Vereinfachung und Beschleunigung des Verfahrens zweckmäßig ist. Das Verlangen ist zu begründen; es kann bis zur Bekanntgabe (§ 97) der Entscheidung über die Beschwerde gestellt werden.
+(4) Obliegt die Entscheidung über Beschwerden dem Senat, so können die dem Verwaltungsgericht gemäß § 269 Abs. 1 und 2 eingeräumten Rechte zunächst vom Berichterstatter ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§ 85 Abs. 2), von Aufträgen gemäß § 86a Abs. 1 und von Gegenstandsloserklärungen (§ 256 Abs. 3) sowie die Verfügung der Aussetzung der Entscheidung gemäß § 271 Abs. 1.
+(5) Berichtigungen (§ 293, § 293a und § 293b) und Aufhebungen zur Klaglosstellung (§ 289) der vom Einzelrichter erlassenen Erkenntnisse und Beschlüsse obliegen dem Einzelrichter, wenn jedoch der Senat entschieden hat, dem Senat.
 
 ## § 273
 <!-- {"label":"§ 273","id":"NOR40145107","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2408,12 +2423,11 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 § 295. (1) Ist ein Bescheid von einem Feststellungsbescheid abzuleiten, so ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Fall der nachträglichen Abänderung, Aufhebung oder Erlassung des Feststellungsbescheides von Amts wegen durch einen neuen Bescheid zu ersetzen oder, wenn die Voraussetzungen für die Erlassung des abgeleiteten Bescheides nicht mehr vorliegen, aufzuheben. Mit der Änderung oder Aufhebung des abgeleiteten Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des Feststellungsbescheides oder der nachträglich erlassene Feststellungsbescheid rechtskräftig geworden ist.
 (2) Ist ein Bescheid von einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid abzuleiten, so gilt Abs. 1 sinngemäß.
 (3) Ein Bescheid ist ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, auch ansonsten zu ändern oder aufzuheben, wenn der Spruch dieses Bescheides anders hätte lauten müssen oder dieser Bescheid nicht hätte ergehen dürfen, wäre bei seiner Erlassung ein anderer Bescheid bereits abgeändert, aufgehoben oder erlassen gewesen. Mit der Änderung oder Aufhebung des Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des anderen Bescheides oder der nachträglich erlassene andere Bescheid rechtskräftig geworden ist.
-(4) Wird eineBerufung, die gegen ein Dokument, das Form und Inhalt eines
-- – Feststellungsbescheides (§ 188) oder eines
-- – Bescheides, wonach eine solche Feststellung zu unterbleiben hat,
-gerichtet ist, als nicht zulässig zurückgewiesen, weil das Dokument kein Bescheid ist, so sind auf das Dokument gestützte Änderungsbescheide (Abs. 1) auf Antrag der Partei (§ 78) aufzuheben. Der Antrag ist vor Ablauf der für Wiederaufnahmsanträge nach § 304 maßgeblichen Frist zu stellen.(Anm. 1)
-(___________________
-Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 4. Dezember 2019, G 159/2019-13, G 226/2019-11, G 248/2019-8 der Bundeskanzlerin zugestellt am 23. Dezember 2019, zu Recht erkannt, dass der Satz „Der Antrag ist vor Ablauf der für Wiederaufnahmsanträge nach § 304 maßgeblichen Frist zu stellen.“ in Abs. 4 idF BGBl. I Nr. 76/2011 verfassungswidrig war (vgl. BGBl. I Nr. 2/2020).)
+(4) Wird eine Bescheidbeschwerde, die gegen ein Dokument, das Form und Inhalt eines
+- - Feststellungsbescheides (§ 188) oder eines
+- - Bescheides, wonach eine solche Feststellung zu unterbleiben hat,
+gerichtet ist, als nicht zulässig zurückgewiesen, weil das Dokument kein Bescheid ist, so sind auf das Dokument gestützte Änderungsbescheide (Abs. 1) auf Antrag der Partei (§ 78) aufzuheben. Der Antrag ist vor Ablauf der für Wiederaufnahmsanträge nach § 304 maßgeblichen Frist zu stellen.
+(5) Die Entscheidung über Aufhebungen und Änderungen nach den Abs. 1 bis 3 steht der Abgabenbehörde zu, die für die Erlassung des aufzuhebenden bzw. zu ändernden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
 ## § 295a
 <!-- {"label":"§ 295a","id":"NOR40145152","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
