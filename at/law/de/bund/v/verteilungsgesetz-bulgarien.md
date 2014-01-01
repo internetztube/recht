@@ -145,9 +145,9 @@ und unter die zu den vorstehenden Gesetzen ergangenen Verordnungen fallen, ist d
 
 § 18. (1) Die Bundesverteilungskommission besteht aus einem Vorsitzenden, seinem Stellvertreter und der erforderlichen Anzahl von sonstigen Mitgliedern.
 (2) Der Vorsitzende der Bundesverteilungskommission, sein Stellvertreter und die Vorsitzenden der Feststellungssenate und des Verteilungssenates müssen Richter sein.
-(3) Feststellungssenate der Bundesverteilungskommission können auch bei einer Finanzlandesdirektion gebildet werden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 194/2013)
 (4) Die Mitglieder der Bundesverteilungskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Der Bundesminister für Finanzen und der Bundesminister für Justiz haben das Recht, sich über alle Gegenstände der Geschäftsführung der Bundesverteilungskommission zu unterrichten und Mitglieder der Bundesverteilungskommission aus wichtigem Grund abzuberufen.
-(5) Die Entscheidungen der Bundesverteilungskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungsweg.
+(5) Über Beschwerden gegen Bescheide der Bundesverteilungskommission erkennt das Bundesverwaltungsgericht.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12006317","since":"1964-07-01"} -->
