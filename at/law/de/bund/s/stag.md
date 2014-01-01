@@ -128,7 +128,7 @@ language_status: "official"
 (5) Die Staatsanwaltschaften und die Oberstaatsanwaltschaften haben unbeschadet der Verpflichtung nach Abs. 2 an Statistiken und automationsunterstützten Informationssystemen im Justizbereich durch Beistellung von Daten und Unterlagen mitzuwirken. Auch die Generalprokuratur hat gegebenenfalls einen Beitrag zu Statistiken und Informationssystemen zu leisten.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40110140","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 10a","id":"NOR40150498","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
 
 **Berichte über besondere Ermittlungsmaßnahmen**
 § 10a. (1) Über beabsichtigte Anordnungen einer optischen oder akustischen Überwachung von Personen nach § 136 Abs. 1 Z 2 und 3 StPO oder eines automationsunterstützten Datenabgleichs nach § 141 Abs. 2 und Abs. 3 StPO haben die Staatsanwaltschaften den Oberstaatsanwaltschaften zu berichten; § 8 Abs. 4 gilt entsprechend.
@@ -137,7 +137,7 @@ language_status: "official"
 - 2. den Zeitraum der einzelnen Überwachungsmaßnahmen,
 - 3. die Anzahl der Fälle, in denen die in Abs. 2 genannten besonderen Ermittlungsmaßnahmen mit Erfolg durchgeführt wurden.
 (3) Die Oberstaatsanwaltschaften haben diese Berichte zu prüfen, sie gegebenenfalls richtigstellen zu lassen oder sonst erforderliche Verfügungen zu treffen. Sie haben dem Bundesministerium für Justiz eine Gesamtübersicht über besondere Ermittlungsmaßnahmen samt den Ausfertigungen der bewilligten Anordnungen im Sinne des Abs. 1 zu übermitteln.
-(4) Der Bundesminister für Justiz hat auf Grundlage der Berichte der Staatsanwaltschaften und des Berichtes des Rechtsschutzbeauftragten alljährlich dem Nationalrat, dem Datenschutzrat und der Datenschutzkommission einen Gesamtbericht über den Einsatz besonderer Ermittlungsmaßnahmen zu erstatten, soweit diese mit gerichtlicher Bewilligung durchgeführt wurden.
+(4) Der Bundesminister für Justiz hat auf Grundlage der Berichte der Staatsanwaltschaften und des Berichtes des Rechtsschutzbeauftragten alljährlich dem Nationalrat, dem Datenschutzrat und der Datenschutzbehörde einen Gesamtbericht über den Einsatz besonderer Ermittlungsmaßnahmen zu erstatten, soweit diese mit gerichtlicher Bewilligung durchgeführt wurden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40093883","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
