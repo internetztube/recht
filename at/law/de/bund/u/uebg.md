@@ -444,11 +444,11 @@ In den Fällen der Z 4 bis 6 erlischt die Mitgliedschaft erst mit der Feststellu
 (2) Hängt die Entscheidung in einem zivilgerichtlichen Verfahren von der noch nicht vorliegenden Entscheidung einer Vorfrage ab, die nach diesem Bundesgesetz zu treffen ist, so hat das Gericht das Verfahren zu unterbrechen und einen Feststellungsbescheid der Übernahmekommission betreffend die Vorfrage herbeizuführen. Parteien des Feststellungsverfahrens sind die Parteien des zivilgerichtlichen Verfahrens, der Bieter und die Zielgesellschaft. An den Bescheid, der über die Vorfrage abspricht, ist das Gericht gebunden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40078280","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 30","id":"NOR40155857","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Verfahren**
-§ 30. (1) Die Entscheidung ist möglichst rasch, längstens innerhalb eines Monats, in Verfahren gemäß § 33 binnen angemessener Frist zu treffen; dies gilt nicht für Entscheidungen gemäß § 35. Die Bescheide der Übernahmekommission unterliegen keiner Aufhebung oder Abänderung im Verwaltungsweg.
-(2) Das Verfahren vor der Übernahmekommission ist nach dem AVG zu führen, wobei auch der Zweite Abschnitt des Vierten Teils (Besondere Bestimmungen über das Verfahren vor den unabhängigen Verwaltungssenaten) sinngemäß anzuwenden ist. Strafverfahren gemäß § 35 sind nach dem VStG zu führen.
+§ 30. (1) Die Entscheidung ist möglichst rasch, längstens innerhalb eines Monats, in Verfahren gemäß § 33 binnen angemessener Frist zu treffen; dies gilt nicht für Entscheidungen gemäß § 35.
+(2) Das Verfahren vor der Übernahmekommission ist nach dem AVG zu führen; in Bezug auf die mündliche Verhandlung sind die §§ 24 und 25 VwGVG sinngemäß anzuwenden. Strafverfahren gemäß § 35 sind nach dem VStG zu führen.
 (3) Die Übernahmekommission kann auf eine mündliche Verhandlung verzichten, wenn anzunehmen ist, daß sie auf Grund der Verhandlung zu keinem anderen Ergebnis kommen kann, insbesondere wenn es sich um einen klaren Sachverhalt sowie eine klare Rechtsfrage handelt und die Notwendigkeit einer raschen Entscheidung die Anberaumung einer mündlichen Verhandlung untunlich erscheinen läßt. Eine mündliche Verhandlung ist jedenfalls im Verwaltungsstrafverfahren (§ 35) durchzuführen, weiters wenn die Parteien nicht auf die mündliche Verhandlung verzichtet haben und die Entscheidung einen der folgenden Gegenstände betrifft:
 - 1. die Feststellung der Gesetzwidrigkeit des Angebots oder der Angebotsunterlage, die Untersagung der Veröffentlichung der Angebotsunterlage oder der Durchführung des Angebots (§ 10 Abs. 3);
 - 2. die Verpflichtung zur Stellung eines Angebots oder zur Erstattung einer Mitteilung;
@@ -459,6 +459,14 @@ In den Fällen der Z 4 bis 6 erlischt die Mitgliedschaft erst mit der Feststellu
 (6) Die Übernahmekommission kann ihre Stellungnahmen und Bescheide veröffentlichen, wenn dies zur Information der Inhaber von Beteiligungspapieren der Zielgesellschaft zweckmäßig ist.
 (7) Das die Wiener Börse leitende und verwaltende Börseunternehmen hat den Sach- und Personalaufwand der Übernahmekommission zu tragen; es hat ihr ein Sekretariat (Geschäftsstelle) und entsprechend qualifizierte Fachkräfte im erforderlichen Umfang zur Verfügung zu stellen.
 (8) Die mit den Angelegenheiten der Übernahmekommission befaßten Mitarbeiter des die Wiener Börse leitenden und verwaltenden Börseunternehmens sind zur Verschwiegenheit verpflichtet; alle ihnen aus ihrer Tätigkeit nach diesem Bundesgesetz bekanntgewordenen Tatsachen dürfen sie nur zur Erfüllung ihrer Aufgaben verwenden.
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40155860","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+
+**Rechtsmittelverfahren**
+§ 30a. (1) Bescheide der Übernahmekommission können mit Rekurs an den Obersten Gerichtshof angefochten werden; die Erhebung einer Beschwerde beim Bundesverwaltungsgericht ist unzulässig. Verfahrensleitende Bescheide sind nur mit dem Rekurs gegen die Entscheidung über die Sache anfechtbar.
+(2) Auf den Rekurs und für das Rechtsmittelverfahren vor dem Obersten Gerichtshof sind die Bestimmungen des Außerstreitgesetzes über den Revisionsrekurs mit der Maßgabe sinngemäß anwendbar, dass der Rekurs jedenfalls zulässig ist.
+(3) Soweit der Rekurs nicht als verspätet zurückzuweisen ist, hat die Übernahmekommission diesen mitsamt den Akten dem Obersten Gerichtshof vorzulegen. Dabei kann sich die Übernahmekommission zum Rekurs äußern.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40078281","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
@@ -506,7 +514,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 (5) Als Bedingung und Auflage gemäß Abs. 2 und 3 kann neben den in § 25 Abs. 2 genannten Maßnahmen insbesondere den Angebotsadressaten ein Rücktrittsrecht eingeräumt, die Angebotsfrist verlängert oder das Angebot neuerlich für Annahmeerklärungen geöffnet werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40078294","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 35","id":"NOR40155858","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
 **Strafbestimmungen**
 § 35. (1) Sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt, begeht eine Verwaltungsübertretung, wer
@@ -517,7 +525,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 - 5. als Beteiligter, als Mitglied eines Verwaltungsorgans des Beteiligten, als mit diesem gemeinsam vorgehender Rechtsträger (§ 1 Z 6) oder als Mitglied eines Verwaltungsorgans eines solchen Rechtsträgers die Verpflichtung zur Anzeige an die Übernahmekommission nach § 22b Abs. 1, § 24 Abs. 1, § 25 Abs. 1 oder § 26a Abs. 1 verletzt;
 - 6. als Beteiligter, als Mitglied eines Verwaltungsorgans des Beteiligten, als mit diesem gemeinsam vorgehender Rechtsträger (§ 1 Z 6) oder als Mitglied eines Verwaltungsorgans eines solchen Rechtsträgers Stimmrechte entgegen den Vorschriften des § 22b Abs. 2 oder § 26a Abs. 2 ausübt oder einen anderen dazu veranlasst.
 (2) Die Tat ist mit einer Geldstrafe von 5 000 Euro bis 50 000 Euro zu bestrafen.
-(3) Für das Strafverfahren ist in erster Instanz die Übernahmekommission zuständig, über Berufungen entscheidet gemäß § 51 VStG der Unabhängige Verwaltungssenat Wien.
+(3) Für das Strafverfahren ist in erster Instanz die Übernahmekommission zuständig, über Beschwerden entscheidet abweichend von § 30a das Bundesverwaltungsgericht.
 (4) Bei Verwaltungsübertretungen gemäß Abs. 1 gilt anstelle der Verjährungsfrist des § 31 Abs. 2 VStG von sechs Monaten eine Verjährungsfrist von 18 Monaten.
 
 ## § 36
