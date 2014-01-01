@@ -394,21 +394,21 @@ Die Abwesenheit aus den in § 12 Abs. 2 Z 1 bis 3 genannten Gründen stellt kein
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40141085","since":"2014-01-01"} -->
 
-**Einleitung eines Ausweisungsverfahrens**
-§ 27. (1) Ein Ausweisungsverfahren nach diesem Bundesgesetz gilt als eingeleitet, wenn
+**Einleitung eines Verfahrens zur Erlassung einer aufenthaltsbeendenden Maßnahme**
+§ 27. (1) Ein Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme gilt als eingeleitet, wenn
 - 1. im Zulassungsverfahren eine Bekanntgabe nach § 29 Abs. 3 Z 4 oder 5 erfolgt und
-- 2. das Verfahren vor dem Asylgerichtshof einzustellen (§ 24 Abs. 2) war und die Entscheidung des Bundesasylamtes in diesem Verfahren mit einer Ausweisung (§ 10) verbunden war.
-(2) Das Bundesasylamt oder der Asylgerichtshof hat darüber hinaus ein Ausweisungsverfahren einzuleiten, wenn die bisher vorliegenden Ermittlungen die Annahme rechtfertigen, dass der Antrag auf internationalen Schutz sowohl in Hinblick auf die Gewährung des Status des Asylberechtigten als auch des subsidiär Schutzberechtigten ab- oder zurückzuweisen sein wird und wenn ein besonderes öffentliches Interesse an der beschleunigten Durchführung eines Verfahrens besteht. Die Einleitung des Ausweisungsverfahrens ist mit Aktenvermerk zu dokumentieren.
+- 2. das Verfahren vor dem Bundesverwaltungsgericht einzustellen (§ 24 Abs. 2) war und die Entscheidung des Bundesamtes in diesem Verfahren mit einer aufenthaltsbeendenden Maßnahme verbunden war.
+(2) Das Bundesamt oder das Bundesverwaltungsgericht hat darüber hinaus ein Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme einzuleiten, wenn die bisher vorliegenden Ermittlungen die Annahme rechtfertigen, dass der Antrag auf internationalen Schutz sowohl in Hinblick auf die Gewährung des Status des Asylberechtigten als auch des subsidiär Schutzberechtigten ab- oder zurückzuweisen sein wird und wenn ein besonderes öffentliches Interesse an der beschleunigten Durchführung eines Verfahrens besteht. Die Einleitung eines Verfahrens zur Erlassung einer aufenthaltsbeendenden Maßnahme ist mit Aktenvermerk zu dokumentieren.
 (3) Ein besonderes öffentliches Interesse an einer beschleunigten Durchführung des Verfahrens besteht insbesondere bei einem Fremden,
 - 1. der straffällig geworden ist (§ 2 Abs. 3);
 - 2. gegen den wegen einer gerichtlich strafbaren Handlung, die nur vorsätzlich begangen werden kann, eine Anklage durch die Staatsanwaltschaft eingebracht worden ist;
 - 3. gegen den Untersuchungshaft verhängt wurde (§§ 173 ff StPO, BGBl. Nr. 631/1975) oder
 - 4. der bei der Begehung eines Verbrechens (§ 17 StGB) auf frischer Tat betreten worden ist.
-(4) Ein gemäß Abs. 1 Z 1 eingeleitetes Ausweisungsverfahren ist einzustellen, wenn das Verfahren zugelassen wird. Ein gemäß Abs. 1 Z 2 eingeleitetes Ausweisungsverfahren ist einzustellen, wenn die bisher vorliegenden Ermittlungen die Annahme rechtfertigen, dass der Antrag auf internationalen Schutz weder im Hinblick auf die Gewährung des Status eines Asylberechtigten noch des Status des subsidiär Schutzberechtigten ab- oder zurückzuweisen sein wird oder wenn der Asylwerber aus eigenem dem Asylgerichtshof seinen Aufenthaltsort bekannt gibt und auf Grund bestimmter Tatsachen anzunehmen ist, er werde sich nicht wieder dem Verfahren entziehen.
-(5) Ein gemäß Abs. 2 eingeleitetes Ausweisungsverfahren ist einzustellen, wenn die bisher vorliegenden Ermittlungen die Annahme rechtfertigen, dass dem Antrag auf internationalen Schutz in Hinblick auf die Gewährung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten stattzugeben sein wird oder das besondere öffentliche Interesse an der beschleunigten Durchführung des Verfahrens nicht mehr besteht.
-(6) Die Einstellung eines Ausweisungsverfahrens steht einer späteren Wiedereinleitung nicht entgegen.
-(7) Die Einleitung und die Einstellung eines Ausweisungsverfahrens ist der zuständigen Fremdenpolizeibehörde mitzuteilen.
-(8) Ein Verfahren, bei dem ein Ausweisungsverfahren eingeleitet worden ist, ist schnellstmöglich, längstens jedoch binnen je drei Monaten nach Einleitung des Ausweisungsverfahrens oder nach Ergreifung einer Beschwerde, der aufschiebende Wirkung zukommt, zu entscheiden.
+(4) Ein gemäß Abs. 1 Z 1 eingeleitetes Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme ist einzustellen, wenn das Verfahren zugelassen wird. Ein gemäß Abs. 1 Z 2 eingeleitetes Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme ist einzustellen, wenn die bisher vorliegenden Ermittlungen die Annahme rechtfertigen, dass der Antrag auf internationalen Schutz weder im Hinblick auf die Gewährung des Status eines Asylberechtigten noch des Status des subsidiär Schutzberechtigten ab- oder zurückzuweisen sein wird oder wenn der Asylwerber aus eigenem dem Bundesverwaltungsgericht seinen Aufenthaltsort bekannt gibt und auf Grund bestimmter Tatsachen anzunehmen ist, er werde sich nicht wieder dem Verfahren entziehen.
+(5) Ein gemäß Abs. 2 eingeleitetes Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme ist einzustellen, wenn die bisher vorliegenden Ermittlungen die Annahme rechtfertigen, dass dem Antrag auf internationalen Schutz in Hinblick auf die Gewährung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten stattzugeben sein wird oder das besondere öffentliche Interesse an der beschleunigten Durchführung des Verfahrens nicht mehr besteht.
+(6) Die Einstellung eines Verfahrens zur Erlassung einer aufenthaltsbeendenden Maßnahme steht einer späteren Wiedereinleitung nicht entgegen.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 87/2012)
+(8) Ein Verfahren, bei dem ein Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme eingeleitet worden ist, ist schnellstmöglich, längstens jedoch binnen je drei Monaten nach Einleitung eines Verfahrens zur Erlassung einer aufenthaltsbeendenden Maßnahme oder nach Ergreifung einer Beschwerde, der aufschiebende Wirkung zukommt, zu entscheiden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40141086","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
@@ -715,22 +715,22 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40141106","since":"2014-01-01"} -->
 
-**2. Abschnitt**
-**Internationaler Schutz der Asylwerber und Flüchtlinge**
+**8. Hauptstück:**
+**Hochkommissär der Vereinten Nationen für Flüchtlinge, Rückkehr- und Integrationshilfe**
 **Internationaler Schutz der Asylwerber und Flüchtlinge**
 § 63. (1) Einem Asylwerber ist jederzeit Gelegenheit zu geben, sich an den Hochkommissär der Vereinten Nationen für Flüchtlinge zu wenden.
 (2) Der Hochkommissär der Vereinten Nationen für Flüchtlinge ist unverzüglich zu verständigen,
 - 1. von der Einleitung eines Verfahrens über einen Antrag auf internationalen Schutz;
-- 2. wenn gegen einen Asylwerber ein Verfahren zur Zurückweisung, Zurückschiebung, Ausweisung oder Rückkehrentscheidung, Verhängung eines Rückkehrverbotes, Abschiebung oder Aberkennung des Status des Asylberechtigten geführt wird.
+- 2. wenn gegen einen Asylwerber ein Verfahren zur Zurückweisung, Zurückschiebung, Ausweisung oder Rückkehrentscheidung, Anordnung zur Außerlandesbringung, Abschiebung oder Aberkennung des Status des Asylberechtigten geführt wird.
 (3) Der Hochkommissär der Vereinten Nationen für Flüchtlinge ist in allen diesen Verfahren berechtigt, Auskunft zu verlangen, Akteneinsicht zu nehmen (§ 17 AVG), bei Befragungen, Einvernahmen und mündlichen Verhandlungen vertreten zu sein und jederzeit mit den Betroffenen Kontakt aufzunehmen.
-(4) Verwaltungsvorschriften zur Vollziehung dieses Bundesgesetzes sind dem Hochkommissär der Vereinten Nationen für Flüchtlinge unverzüglich zuzuleiten. Dasselbe gilt für Verwaltungsvorschriften zur Vollziehung des FPG und des NAG, soweit sie für Asylwerber oder Fremde, denen der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, von Bedeutung sind.
+(4) Verwaltungsvorschriften zur Vollziehung dieses Bundesgesetzes sind dem Hochkommissär der Vereinten Nationen für Flüchtlinge zur Erfüllung seiner Aufgaben im Rahmen seines Mandats unverzüglich zuzuleiten. Dasselbe gilt für Verwaltungsvorschriften zur Vollziehung des FPG und des NAG, soweit sie für Asylwerber oder Fremde, denen der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, von Bedeutung sind.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40141107","since":"2014-01-01"} -->
 
 **Rückkehrhilfe**
-§ 67. (1) Einem Asylwerber kann in jedem Stadium des Verfahrens Rückkehrberatung gewährt werden. Die Rückkehrberatung umfasst die Abklärung der Perspektiven während und nach Abschluss des Asylverfahrens.
-(2) Entschließt sich ein Asylwerber dazu, die ihm angebotene Rückkehrhilfe anzunehmen und auszureisen, kann ihm vor der Ausreise finanzielle Unterstützung gewährt werden (§ 12 GVG-B 2005). Der Rechtsberater (§ 64) ist in der Erstaufnahmestelle dem abschließenden Gespräch über die Gewährung von Rückkehrhilfe beizuziehen.
+§ 67. (1) Einem Asylwerber kann in jedem Stadium des Asylverfahrens Rückkehrberatung gewährt werden. Die Rückkehrberatung umfasst die Abklärung der Perspektiven während und nach Abschluss des Asylverfahrens.
+(2) Entschließt sich ein Asylwerber dazu, die ihm angebotene Rückkehrhilfe anzunehmen und auszureisen, kann ihm vor der Ausreise finanzielle Unterstützung gewährt werden (§ 12 GVG-B 2005). Der Rechtsberater (§ 49 BFA-VG) ist in der Erstaufnahmestelle dem abschließenden Gespräch über die Gewährung von Rückkehrhilfe beizuziehen.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40067770","since":"2006-01-01"} -->
