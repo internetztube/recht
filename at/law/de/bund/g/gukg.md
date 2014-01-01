@@ -31,7 +31,7 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40155708","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 2a","id":"NOR40155710","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Umsetzung von Unionsrecht**
 § 2a. Durch dieses Bundesgesetz werden
@@ -514,7 +514,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 zu enthalten.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40141359","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"§ 28a","id":"NOR40155726","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **EWR-Berufszulassung**
 § 28a. (1) Qualifikationsnachweise im gehobenen Dienst für Gesundheits- und Krankenpflege, die einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
@@ -559,7 +559,7 @@ vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulas
 (2) Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 6 anzuerkennenden Qualifikationsnachweise festzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40097137","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 30","id":"NOR40155727","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **EWR-Qualifikationsnachweise – Spezial-, Lehr- und Führungsaufgaben**
 § 30. (1) Als Qualifikationsnachweise
@@ -587,7 +587,7 @@ sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen d
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40097141","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 32","id":"NOR40155728","since":"2014-01-01"} -->
 
 **Nostrifikation**
 § 32. (1) Personen, die eine im Ausland staatlich anerkannte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege absolviert haben und beabsichtigen, in Österreich eine Tätigkeit im gehobenen Dienst für Gesundheits- und Krankenpflege auszuüben, sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege beim Landeshauptmann jenes Landes, in dessen Bereich
@@ -628,7 +628,7 @@ gelten die Regelungen über die Ausbildung an einer Schule für Gesundheits- und
 (4) Personen, deren außerhalb Österreichs erworbene Urkunden über eine mit Erfolg abgeschlossene Ausbildung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege gemäß § 32 Abs. 8 unter Bedingungen bescheidmäßig nostrifiziert wurde, können innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheides im Rahmen eines Dienstverhältnisses als Pflegehelfer die erforderliche Ergänzungsausbildung absolvieren. Diese Frist ist nicht verlängerbar.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12140605","since":"1997-09-01"} -->
+<!-- {"label":"§ 34","id":"NOR40150014","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Fortbildung bei Ausbildung im Ausland**
 § 34. (1) Personen, die eine außerhalb Österreichs erworbene Urkunde über eine mit Erfolg abgeschlossene Ausbildung besitzen, die einer Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege gleichwertig ist, dürfen eine Tätigkeit im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege unter Anleitung und Aufsicht eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zu Fortbildungszwecken bis zur Dauer eines Jahres ausüben, sofern ihnen vom Landeshauptmann eine entsprechende Bewilligung erteilt wurde.
@@ -643,7 +643,7 @@ zu beschränken.
 - 1. sie über fachliche Einrichtungen und Ausstattungen, die das Erreichen des Fortbildungszieles gewährleisten, verfügen und
 - 2. für eine kontinuierliche fachspezifische Anleitung und Aufsicht mindestens ein Angehöriger des gehobenen Dienstes für Gesundheits- und Krankenpflege, der die notwendige Berufserfahrung sowie die fachliche und pädagogische Eignung besitzt, in einem Dienst- oder anderen Vertragsverhältnis zu dieser Einrichtung steht.
 (6) Eine Bewilligung gemäß Abs. 1 kann um ein Jahr verlängert werden. Eine weitere Fortbildung ist jeweils frühestens nach Ablauf von fünf Jahren für die Dauer von jeweils höchstens einem Jahr möglich.
-(7) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 und 6 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40120583","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
@@ -664,7 +664,7 @@ erfolgen.
 - 2. die Pflegequalität und Pflegekontinuität nach Maßgabe der Struktur der Einrichtung und des Pflege- und Betreuungsbedarfs der Patienten, Klienten oder pflegebedürftigen Menschen gewährleisten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40155729","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40155730","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege**
 § 36. (1) Die beabsichtigte Aufnahme einer freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
@@ -700,7 +700,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Betreuung und Pfl
 § 38. Im Zusammenhang mit der freiberuflichen Berufsausübung und der Berufsausübung gemäß § 35 Abs. 1 Z 6 ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40097144","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 39","id":"NOR40150016","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
 § 39. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den gehobenen Dienst für Gesundheits- und Krankenpflege in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen der Gesundheits- und Krankenpflege in Österreich zu erbringen.
@@ -714,7 +714,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Betreuung und Pfl
 - 2. einen Qualifikationsnachweis für Spezial-, Lehr- oder Führungsaufgaben gemäß § 30
 vor, hat der Landeshauptmann vor Aufnahme der vorübergehenden Dienstleistung zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit des Dienstleistungsempfängers auf Grund mangelnder Berufsqualifikation des Dienstleistungserbringers dessen Qualifikation nachzuprüfen.
 (5) Der Landeshauptmann hat innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 den Dienstleistungserbringer über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 4 und deren Ergebnis bzw. bei Verzögerung der Entscheidung über die Gründe für die Verzögerung sowie über den Zeitplan für die Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 4 hat spätestens innerhalb von zwei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(6) Ergibt die Nachprüfung gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation des Dienstleistungserbringers und der für die Ausübung der entsprechenden Tätigkeiten nach diesem Bundesgesetz erforderlichen Qualifikation besteht, der die Gesundheit des Dienstleistungsempfängers gefährden könnte, hat der Landeshauptmann dem Dienstleistungserbringer die Möglichkeit zu geben, innerhalb eines Monats ab Zustellung der Entscheidung im Rahmen einer Eignungsprüfung (§ 30 Abs. 4) die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann der Dienstleistungserbringer die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat der Landeshauptmann diesem die vorübergehende Erbringung von Dienstleistungen in der Gesundheits- und Krankenpflege mit Bescheid zu untersagen. Gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
+(6) Ergibt die Nachprüfung gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation des Dienstleistungserbringers und der für die Ausübung der entsprechenden Tätigkeiten nach diesem Bundesgesetz erforderlichen Qualifikation besteht, der die Gesundheit des Dienstleistungsempfängers gefährden könnte, hat der Landeshauptmann dem Dienstleistungserbringer die Möglichkeit zu geben, innerhalb eines Monats ab Zustellung der Entscheidung im Rahmen einer Eignungsprüfung (§ 30 Abs. 4) die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann der Dienstleistungserbringer die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat der Landeshauptmann diesem die vorübergehende Erbringung von Dienstleistungen in der Gesundheits- und Krankenpflege mit Bescheid zu untersagen.
 (7) Die Erbringung der vorübergehenden Dienstleistung darf
 - 1. in Fällen des Abs. 4 nach positiver Entscheidung des Landeshauptmanns oder nach Ablauf der in Abs. 5 und 6 angeführten Fristen,
 - 2. ansonsten nach vollständiger Meldung gemäß Abs. 2
@@ -727,7 +727,7 @@ aufgenommen werden.
 - 2. ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40155732","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40155733","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Entziehung der Berufsberechtigung**
 § 40. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 27 Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind.
@@ -859,7 +859,7 @@ haben, sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheit
 (5) Die Schüler haben Anspruch auf ein monatliches Taschengeld, dessen Höhe nach Anhören der gesetzlichen Vertretung der Dienstnehmer vom Rechtsträger der Schule festzusetzen und zu leisten ist. Das Taschengeld ist im Krankheitsfalle für die Dauer von drei Monaten, längstens jedoch bis zum Ausscheiden aus der Schule weiterzuzahlen. Dieser Anspruch besteht nicht bei Absolvierung einer verkürzten Ausbildung gemäß §§ 44 bis 48.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40066080","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 50","id":"NOR40150018","since":"2014-01-01"} -->
 
 § 50. (1) Eine Schule für Gesundheits- und Krankenpflege darf nur auf Grund einer Bewilligung des Landeshauptmannes geführt werden.
 (2) Eine Bewilligung gemäß Abs. 1 ist zu erteilen, wenn nachgewiesen wird, daß
@@ -1005,7 +1005,7 @@ festzulegen.
 (4) Die Kommission entscheidet mit einfacher Stimmenmehrheit. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40049974","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 60","id":"NOR40150019","since":"2014-01-01"} -->
 
 **Anrechnung von Prüfungen und Praktika**
 § 60. (1) Prüfungen und Praktika, die in Österreich im Rahmen
@@ -1048,18 +1048,18 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 (2) Über den Besuch einer Fortbildung ist eine Bestätigung auszustellen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40113502","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
+<!-- {"label":"§ 64","id":"NOR40150020","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Weiterbildungen**
 § 64. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind berechtigt, Weiterbildungen zur Erweiterung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten zu absolvieren. Diese haben mindestens vier Wochen zu umfassen.
 (2) Weiterbildungen gemäß Abs. 1 können im Rahmen eines Dienstverhältnisses erfolgen.
 (3) Die Abhaltung von Weiterbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die organisatorischen und fachlichen Voraussetzungen für die Vermittlung der den Berufserfordernissen entsprechenden Kenntnisse und Fertigkeiten gewährleistet sind.
-(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 3 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 (5) Nach Abschluß einer Weiterbildung gemäß Abs. 1 ist eine Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Zeugnis auszustellen.
 (6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 4.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40113503","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
+<!-- {"label":"§ 65","id":"NOR40150021","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **Sonderausbildungen**
 § 65. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind verpflichtet, eine Sonderausbildung zu absolvieren, sofern sie in einem erweiterten Tätigkeitsbereich gemäß § 17 Abs. 1 tätig werden. Sonderausbildungen haben die zur Ausübung von
@@ -1067,10 +1067,10 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 - 2. Lehraufgaben oder
 - 3. Führungsaufgaben
 erforderlichen theoretischen und praktischen Kenntnisse und Fertigkeiten zu vermitteln.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 6/2004)
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 69/2005)
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 6/2004)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 69/2005)
 (4) Sonderausbildungen haben unter der Leitung eines diplomierten Gesundheits- und Krankenpflegers zu stehen, der zur Ausübung von Lehraufgaben berechtigt ist. Bei Sonderausbildungen gemäß Abs. 1 Z 1 und 3 ist zusätzlich die Berechtigung zur Ausübung von Führungsaufgaben oder der entsprechenden Spezialaufgaben erforderlich.
-(5) Die Abhaltung von Sonderausbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für Spezial-, Lehr- und Führungsaufgaben erforderlichen Kenntnisse und Fertigkeiten gewährleistet sind. § 50 Abs. 3 ist anzuwenden. Gegen diese Bescheide des Landeshauptmannes ist eine Berufung nicht zulässig.
+(5) Die Abhaltung von Sonderausbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für Spezial-, Lehr- und Führungsaufgaben erforderlichen Kenntnisse und Fertigkeiten gewährleistet sind. § 50 Abs. 3 ist anzuwenden.
 (6) Prüfungen und Praktika, die im Rahmen
 - 1. eines Universitäts- oder Fachhochschulstudiums,
 - 2. einer Sonderausbildung oder Weiterbildung nach den Bestimmungen dieses Bundesgesetzes oder
@@ -1078,7 +1078,7 @@ erforderlichen theoretischen und praktischen Kenntnisse und Fertigkeiten zu verm
 erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Praktika einer Sonderausbildung durch den Leiter der Sonderausbildung insoweit anzurechnen, als sie nach Inhalt und Umfang gleichwertig sind.
 (7) Nach Abschluß einer Sonderausbildung gemäß Abs. 1 ist eine kommissionelle Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Diplom auszustellen.
 (8) Die erfolgreiche Absolvierung einer Sonderausbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 4.
-(9) (Anm.: aufgehoben durch BGBl. I Nr. 6/2004)
+(Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 6/2004)
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR40141360","since":"2012-03-01","amended_by":"BGBl. I Nr. 89/2012"} -->
@@ -1426,7 +1426,7 @@ Nach Maßgabe des § 15 Abs. 6 Z 1 kann die Anordnung auch durch Angehörige des
 - 2. eines Lehrganges für die Ausbildung von Pflegehelfern nach den Bestimmungen des Krankenpflegegesetzes.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40113506","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
+<!-- {"label":"§ 87","id":"NOR40155742","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Qualifikationsnachweis - EWR**
 § 87. (1) Qualifikationsnachweise in der Pflegehilfe, die einem Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen.
@@ -1494,7 +1494,7 @@ erfolgen.
 - 2. die Pflegequalität und die Pflegekontinuität nach Maßgabe der Struktur der Einrichtung und des Pflege- und Betreuungsbedarfs der Patienten, Klienten oder pflegebedürftigen Menschen gewährleisten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40155743","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 91","id":"NOR40155744","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 **Entziehung der Berufsberechtigung**
 § 91. (1) Die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 85 bereits anfänglich nicht gegeben waren oder weggefallen sind.
@@ -1565,7 +1565,7 @@ einzurichten sind, welche die zur praktischen Unterweisung notwendigen Vorausset
 durchzuführen, welche die zur praktischen Unterweisung notwendigen Voraussetzungen erfüllen, mit den für die Erreichung des Ausbildungszieles erforderlichen Lehr- und Fachkräften sowie Lehrmitteln ausgestattet sind und entsprechende Räumlichkeiten für die auszubildenden Personen aufweisen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12140667","since":"1997-09-01"} -->
+<!-- {"label":"§ 96","id":"NOR40150023","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 § 96. (1) Die Abhaltung von Pflegehilfelehrgängen bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn nachgewiesen wird, daß
 - 1. die für die Abhaltung des theoretischen Unterrichts erforderlichen Räumlichkeiten und Lehrmittel sowie Sozialräume zur Verfügung stehen,
@@ -1573,7 +1573,7 @@ durchzuführen, welche die zur praktischen Unterweisung notwendigen Voraussetzun
 - 3. die Verbindung zu Einrichtungen gemäß § 95 Abs. 2 gegeben ist und
 - 4. in den in § 95 Abs. 2 genannten Einrichtungen eine ausreichende Anzahl von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege und sonstigen Fachkräften tätig ist, sodaß eine fachgerechte praktische Ausbildung unter Anleitung und Aufsicht gewährleistet ist.
 (2) Der Landeshauptmann hat regelmäßig das Vorliegen der Voraussetzungen gemäß Abs. 1 zu überprüfen. Liegen diese nicht oder nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist zurückzunehmen.
-(3) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 und 2 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 80/2013)
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12140668","since":"1997-09-01"} -->
@@ -1641,7 +1641,7 @@ Vom Nachweis gemäß Z 4 kann in Einzelfällen abgesehen werden, wenn die Person
 (3) Die Kommission ist beschlußfähig, wenn alle Kommissionsmitglieder vom Direktor des Pflegehilfelehrganges ordnungsgemäß geladen wurden und neben dem Vorsitzenden oder dessen Stellvertreter mindestens drei weitere Kommissionsmitglieder oder deren Stellvertreter anwesend sind. Die Kommission entscheidet mit einfacher Stimmenmehrheit. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40049989","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 102","id":"NOR40150024","since":"2014-01-01"} -->
 
 **Anrechnung von Prüfungen und Praktika**
 § 102. (1) Prüfungen und Praktika, die in Österreich im Rahmen
@@ -1670,14 +1670,14 @@ Vom Nachweis gemäß Z 4 kann in Einzelfällen abgesehen werden, wenn die Person
 festzulegen.
 
 ## § 104a
-<!-- {"label":"§ 104a","id":"NOR40113509","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
+<!-- {"label":"§ 104a","id":"NOR40150025","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
 **4. Abschnitt**
 **Fort- und Weiterbildungen**
 § 104a. (1) Pflegehelfer sind berechtigt, Weiterbildungen zur Erweiterung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten zu absolvieren. Diese haben mindestens vier Wochen zu umfassen.
 (2) Weiterbildungen gemäß Abs. 1 können im Rahmen eines Dienstverhältnisses erfolgen.
 (3) Die Abhaltung von Weiterbildungen gemäß Abs. 1 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die organisatorischen und fachlichen Voraussetzungen für die Vermittlung der den Berufserfordernissen entsprechenden Kenntnisse und Fertigkeiten gewährleistet sind.
-(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 3 ist eine Berufung nicht zulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 (5) Nach Abschluss einer Weiterbildung gemäß Abs. 1 ist eine Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Zeugnis auszustellen.
 (6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 83 Abs. 1a.
 
@@ -1843,7 +1843,7 @@ sind berechtigt, das vierte Ausbildungsjahr einer Ausbildung im Krankenpflegefac
 unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung von Ausbildungsjahren berechtigt, die Ausbildung nach den Bestimmungen dieses Bundesgesetzes fortzusetzen und abzuschließen.
 
 ## § 116a
-<!-- {"label":"§ 116a","id":"NOR40155746","since":"2013-08-08","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 116a","id":"NOR40155747","since":"2014-01-01","amended_by":"BGBl. I Nr. 185/2013"} -->
 
 § 116a. (1) Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 6/2004 anhängigen Verfahren gemäß § 10 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 (2) Die mit Ablauf des 30. Juni 2015 anhängigen Verfahren gemäß § 65b sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
