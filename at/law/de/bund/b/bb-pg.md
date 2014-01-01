@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesbahn-Pensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115901","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40146267","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt
@@ -36,8 +36,9 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 (7) Angehörige sind die Personen, die im Fall des Todes des Beamten Hinterbliebene wären.
 (8) Dieses Bundesgesetz ist auch auf Personen anzuwenden, die im § 1 der Bundesbahn-Pensionsüberleitungsverordnung, BGBl. Nr. 267/1949, angeführt und nicht schon durch die Bestimmung des Abs. 2 erfasst sind, sowie auf deren Hinterbliebene und Angehörige.
 (9) Ob und inwieweit dieses Bundesgesetz auf andere als in den Abs. 1 bis 8 genannte Bedienstete, auf ihre Hinterbliebenen und Angehörigen anzuwenden ist, wird jeweils im Dienstvertrag bestimmt.
-(10) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke wie zB “Beamter” umfassen Frauen und Männer gleichermaßen.
+(10) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke wie zB „Beamter“ umfassen Frauen und Männer gleichermaßen.
 (11) Unter „Österreichischen Bundesbahnen“ im Sinne dieses Gesetzes sind die in § 52 Abs. 1 des Bundesbahngesetzes, BGBl. Nr. 825/1992, angeführten Unternehmen und Gesellschaften zu verstehen.
+(12) Auf Bedienstete, die nach dem 31. Dezember 1975 geboren sind, sind anstelle der für die vor dem 1. Jänner 1976 geborenen Beamtinnen und Beamten geltenden pensionsrechtlichen Vorschriften über das Beitrags- und Leistungsrecht die entsprechenden sozialversicherungsrechtlichen Vorschriften, insbesondere das Allgemeine Sozialversicherungsrecht (ASVG), BGBl. Nr. 189/1955, und das Allgemeine Pensionsgesetz (APG), BGBl. I Nr. 142/2004, anzuwenden. § 67 Abs. 4 ist sinngemäß anzuwenden.
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR40058607","since":"2004-12-10","amended_by":"BGBl. I Nr. 134/2004"} -->
@@ -120,7 +121,7 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenussfähigen Gesamtdienstzeit.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40103811","since":"2005-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40172012","since":"2014-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
 
 **Ruhegenussberechnungsgrundlage**
 § 4. (1) Die Ruhegenussberechnungsgrundlage ist wie folgt zu ermitteln:
@@ -1158,7 +1159,7 @@ der Vollpension nicht überschreiten.
 | 1. Jänner 2016 bis 31. Dezember 2016 | 474 |
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40103817","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 66","id":"NOR40160123","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Abschnitt XII**
 **Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Beamte**
