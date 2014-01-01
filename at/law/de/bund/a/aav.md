@@ -113,17 +113,8 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (10) Räume, aus denen Gase oder Dämpfe giftiger oder ätzender Arbeitsstoffe in gefahrdrohender Menge austreten können, dürfen mit Stiegenhäusern nur durch Schleusen, die dem Abs. 4 entsprechen müssen, in Verbindung stehen. Die Behörde hat solche Schleusen vorzuschreiben, wenn im Falle eines Brandes mit einer erfahrungsgemäß starken Rauchentwicklung zu rechnen ist, durch die Stiegenhäuser als Fluchtweg unbenützbar werden können.
 (Anm.: Abs. 11 bis 15 aufgehoben durch BGBl. II Nr. 368/1998.)
 
-## § 37
-<!-- {"label":"§ 37","id":"NOR40193210","since":"2002-11-01"} -->
-
-**III. ABSCHNITT**
-**Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel**
-**Schutzmaßnahmen an Maschinen und Geräten**
-§ 37. (1) Maschinen und Geräte müssen mit den in der Allgemeinen Maschinen- und Geräte-Sicherheitsverordnung, BGBl. Nr. 219/1983, angeführten allgemeinen Schutzvorrichtungen und Schutzmaßnahmen anderer Art verwendet werden, soweit sich nicht bereits aus der Allgemeinen Arbeitnehmerschutzverordnung eine Verpflichtung hiezu ergibt.
-(2) Abs. 1 gilt auch für Maschinen und Geräte, die der Arbeitgeber zur Herstellung eigener Erzeugnisse oder zur Durchführung von Arbeiten selbst anfertigt.
-
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40008099","since":"2002-11-01","amended_by":"BGBl. II Nr. 392/2002"} -->
+<!-- {"label":"§ 41","id":"NOR40193211","since":"2014-01-01","amended_by":"BGBl. II Nr. 392/2002"} -->
 
 **Behälter**
 § 41. (Anm.: Abs. 1 bis 7 aufgehoben durch BGBl. II Nr. 164/2000 und BGBl. II Nr. 392/2002)
@@ -174,7 +165,7 @@ Geschosse eines Gebäudes, die über dem Erdgeschoß liegen,
 (Anm.: Abs. 7 bis 9 aufgehoben durch BGBl. II Nr. 309/2004 und BGBl. II Nr. 156/2005)
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40086992","since":"2007-03-31","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 55","id":"NOR40148864","since":"2014-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 **Ersatz von Arbeitsstoffen und Arbeitsverfahren, Verwendungsbeschränkungen, Meldepflicht**
 § 55. (Anm.: Abs. 1 aufgehoben durch BGBl. Nr. 450/1994)
