@@ -46,14 +46,14 @@ language_status: "official"
 (2) Wer gegen die Informationspflicht in Prospekten nach Art. 4 Abs. 1 UA 2 der EG-Verordnung verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 60 000 Euro zu bestrafen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40135167","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40149162","since":"2014-01-01","amended_by":"BGBl. I Nr. 70/2013"} -->
 
 **Verfahrensvorschriften und Veröffentlichung**
 § 6. (1) Für die Verhängung von Verwaltungsstrafen gemäß § 5 ist in erster Instanz die FMA zuständig.
-(2) Bei Verwaltungsstrafverfahren gemäß § 5 gilt anstelle der Verjährungsfrist des § 31 Abs. 2 VStG von sechs Monaten eine Verjährungsfrist von 18 Monaten.
+(2) Bei Verwaltungsstrafverfahren gemäß § 5 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
 (3) Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz oder der EG-Verordnung tritt an die Stelle des in § 5 Abs. 3 VVG vorgesehenen Betrags der Betrag von 30 000 Euro.
 (4) Die FMA hat Sanktionen nach § 5 durch Kundmachung im Internet, Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet bekannt zu machen, es sei denn, eine solche Bekanntgabe würde die Stabilität der Finanzmärkte erheblich gefährden oder den Beteiligten einen unverhältnismäßig hohen Schaden zufügen. Die Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 145/2011)
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 145/2011)
 (6) Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 4 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 4 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 
 ## § 7
