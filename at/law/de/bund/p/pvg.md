@@ -174,7 +174,7 @@ Der Dienststellenausschuss ist unverzüglich über Grenzwertüberschreitungen so
 (7) Der Dienststellenausschuss kann seine Befugnisse nach Abs. 6 Z 1 bis 3 an die Sicherheitsvertrauenspersonen der Dienststelle übertragen. Der Beschluss ist den Sicherheitsvertrauenspersonen und der Leiterin oder dem Leiter der Dienststelle unverzüglich mitzuteilen und wird mit der Verständigung der Leiterin oder des Leiters der Dienststelle rechtswirksam.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40109088","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40149941","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 § 10. (1) Beabsichtigte Maßnahmen der Leiterin oder des Leiters der Dienststelle im Sinne des § 9 Abs. 1 sind dem Dienststellenausschuss spätestens zwei Wochen vor ihrer Durchführung nachweislich zur Kenntnis zu bringen.
 (2) Maßnahmen, hinsichtlich derer mit dem Dienststellenausschuss das Einvernehmen herzustellen ist (§ 9 Abs. 2), sind spätestens zwei Wochen vor ihrer beabsichtigten Durchführung dem Dienststellenausschuss nachweislich zur Kenntnis zu bringen. Die Verständigung nach § 9 Abs. 1 oder das Einvernehmen gilt als hergestellt, wenn der Dienststellenausschuss zur geplanten Maßnahme die ausdrückliche Zustimmung gibt oder sich innerhalb einer Frist von zwei Wochen nach Mitteilung der geplanten Maßnahme nicht äußert. Der Dienststellenausschuss kann innerhalb der zweiwöchigen Frist Einwendungen erheben und allenfalls Gegenvorschläge machen. Die Einwendungen oder Gegenvorschläge sind zu begründen.
@@ -200,13 +200,13 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40125383","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40146744","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 **Fachausschüsse**
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
-- 1. bei den Landespolizeikommanden für die Bediensteten der Landespolizeikommanden sowie der ihnen nachgeordneten Dienststellen (Fachausschuss für die Bediensteten der Landespolizeikommanden), wobei der Fachausschuss für die Bediensteten des Landespolizeikommandos Wien darüber hinaus gegenüber der Bundespolizeidirektion Wien die Vertretung für die Bediensteten des öffentlichen Sicherheitswesens wahrnimmt,
-- 2. bei der Bundespolizeidirektion Wien einer und zwar für die nicht dem Landespolizeikommando Wien oder dessen nachgeordneten Dienststellen angehörenden Bediensteten der Sicherheitsverwaltung gemäß § 13 Abs. 1 Z 1 lit. b (Fachausschuss für die Bediensteten des Verwaltungsdienstes bei der Bundespolizeidirektion Wien),
-- 3. beim Bundesasylamt für die Bediensteten des Bundesasylamtes sowie der diesem nachgeordneten Dienststellen (Fachausschuss für die Bediensteten des Bundesasylamtes),
+- 1. bei den Landespolizeidirektionen für die der Landespolizeidirektion oder deren nachgeordneten Dienststellen angehörenden Bediensteten im Sinne des § 13 Abs. 1 Z 1 lit. a (Fachausschuss für die Bediensteten des öffentlichen Sicherheitswesens bei der Landespolizeidirektion),
+- 2. bei der Landespolizeidirektion Wien ein weiterer, und zwar für die der Landespolizeidirektion Wien angehörenden Bediensteten der Sicherheitsverwaltung gemäß § 13 Abs. 1 Z 1 lit. b (Fachausschuss für die Bediensteten der Sicherheitsverwaltung bei der Landespolizeidirektion),
+- 3. beim Bundesamt für Fremdenwesen und Asyl für die Bediensteten des Bundesamts für Fremdenwesen und Asyl sowie der diesem nachgeordneten Dienststellen (Fachausschuss für die Bediensteten des Bundesamts für Fremdenwesen und Asyl),
 - 4. im Bereich des Bundesministeriums für Justiz
   - a) bei den Oberlandesgerichten je einer für die Beamtinnen oder Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Gerichte und Staatsanwaltschaften,
   - b) bei der Vollzugsdirektion einer für die Bediensteten des Exekutivdienstes des Planstellenbereiches Justizanstalten,
@@ -247,7 +247,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40149943","since":"2013-05-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40160131","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -343,7 +343,7 @@ besitzen.
 § 19. § 21 ist auf den Dienststellen(Fach-, Zentral)wahlausschuss sinngemäß mit der Maßgabe anzuwenden, dass im Falle des Ruhens oder Erlöschens der Mitgliedschaft zum Wahlausschuss an die Stelle des ausscheidenden Mitgliedes das Ersatzmitglied und, wenn ein solches nicht vorhanden ist, die oder der von der Wählergruppe, die das ausscheidende Mitglied entsandt hat, namhaft zu machende Bedienstete tritt sowie dass das Ruhen oder Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)wahlausschuss vom Zentralwahlausschuss auch von Amts wegen festgestellt werden kann. § 26 Abs. 5 ist sinngemäß anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40109099","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40149944","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **Durchführung der Wahl der Personalvertreterinnen oder Personalvertreter**
 § 20. (1) Der Tag der Wahl für die vor Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane durchzuführenden Wahlen zu den Dienststellen(Fach- und Zentral)ausschüssen ist von der Gewerkschaft Öffentlicher Dienst festzusetzen und spätestens acht Wochen vor dem in Aussicht genommenen Tag der Wahl im „Amtsblatt zur Wiener Zeitung” kundzumachen. Die Wahl der Dienststellen(Fach- und Zentral)ausschüsse ist vom Zentralwahlausschuss spätestens sechs Wochen vor dem Wahltermin - im Falle von Neuwahlen gemäß den §§ 24 und 24a unter Bekanntgabe des vom Zentralwahlausschuss festzulegenden Tages der Wahl - auszuschreiben. Die Ausschreibung ist öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststellen, deren Personalvertreterinnen oder Personalvertreter gewählt werden, kundzumachen.
@@ -367,7 +367,7 @@ besitzen.
 (16) Die näheren Bestimmungen über die Durchführung der Wahlen sind durch Verordnung zu erlassen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40146747","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 21","id":"NOR40149945","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **Ruhen und Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss**
 § 21. (1) Die Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss ruht während der Zeit der Ausübung einer der im § 15 Abs. 6 genannten Funktionen sowie während der Zeit einer länger als drei Monate dauernden Zuteilung zu einer Dienststelle, die außerhalb des Wirkungsbereiches jenes Dienststellen(Fach-, Zentral)ausschusses liegt, dem die oder der Bedienstete angehört.
@@ -384,7 +384,7 @@ besitzen.
 (6) Über das Ruhen oder Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss entscheidet im Streitfalle der Zentralwahlausschuss auf Antrag der betroffenen Personalvertreterin oder des betroffenen Personalvertreters oder des Ausschusses, dem diese Personalvertreterin oder dieser Personalvertreter angehört. Kommt ein Antrag dieses Ausschusses nicht zustande, so ist jedes Mitglied dieses Ausschusses berechtigt, den Antrag an den Zentralwahlausschuss zu stellen. Auf das einzuleitende Verfahren ist das AVG anzuwenden. Die Entscheidung des Zentralwahlausschusses kann durch kein ordentliches Rechtsmittel angefochten werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40115503","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 22","id":"NOR40149946","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **Geschäftsführung des Dienststellenausschusses**
 § 22. (1) Die erste Sitzung des Dienststellenausschusses ist von seinem an Lebensjahren ältesten Mitglied, im Falle seiner Verhinderung oder Säumigkeit vom jeweils nächstältesten Mitglied, spätestens drei Wochen nach der Verlautbarung des Wahlergebnisses für einen Sitzungstermin spätestens acht Wochen nach der Verlautbarung des Wahlergebnisses einzuberufen. In der ersten Sitzung wählt der Dienststellenausschuss aus seiner Mitte eine Vorsitzende oder einen Vorsitzenden und ihre oder seine Stellvertreterin (Stellvertreterinnen) bzw. ihren (ihre) oder seinen (seine) Stellvertreter sowie die Schriftführerin (Schriftführerinnen) oder den (die) Schriftführer. Die oder der Vorsitzende ist aus jener Wählergruppe zu wählen, die bei der Wahl als stärkste hervorgegangen ist. Gehören weniger als zwei Drittel der Mitglieder des Dienststellenausschusses ein und derselben Wählergruppe an, so ist die oder der (von mehreren die oder der erste) Vorsitzendenstellvertreterin oder Vorsitzendenstellvertreter aus jener Wählergruppe zu wählen, die bei der Wahl als zweitstärkste hervorgegangen ist. Die Stärke einer Wählergruppe ist nach der Anzahl ihrer Mandate im Dienststellenausschuss, bei gleichem Mandatsstand nach der Zahl der für sie abgegebenen gültigen Wählerstimmen zu beurteilen.
@@ -397,7 +397,7 @@ besitzen.
 (8) Der Dienststellenausschuss kann durch Beschluss die Erfüllung einzelner von ihm genau zu umschreibender Aufgaben einem seiner Mitglieder übertragen; ein solcher Beschluss bedarf der Mehrheit von zwei Dritteln der abgegebenen Stimmen. Ist die Übertragung nicht durch einstimmigen Beschluss des Dienststellenausschusses erfolgt, so hat das betraute Mitglied die in der Minderheit gebliebenen Mitglieder des Dienststellenausschusses auf deren Verlangen über seine Tätigkeit zu informieren. Im Übrigen hat das betraute Mitglied in jeder Sitzung des Dienststellenausschusses über seine Tätigkeit zu berichten. Das betraute Mitglied handelt hinsichtlich der ihm übertragenen Aufgaben für den Dienststellenausschuss und unterliegt insoweit der Aufsicht der Personalvertretungs-Aufsichtskommission (§ 41 Abs. 1 bis 4).
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40109102","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 23","id":"NOR40149947","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **Beendigung der Tätigkeit des Dienststellen(Fach-, Zentral)ausschusses**
 § 23. (1) Die Tätigkeit des Dienststellen(Fach-, Zentral)ausschusses endet mit Ablauf der Zeit, für die er gewählt wurde.
@@ -444,7 +444,7 @@ besitzen.
 - 3. Reden und Verhandeln.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40109107","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40149948","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 § 26. (1) Die Personalvertreterinnen oder Personalvertreter, die Mitglieder der Wahlausschüsse und die nach § 22 Abs. 6 beigezogenen Bediensteten haben über alle ihnen ausschließlich in Ausübung ihres Amtes bekanntgewordenen Dienst- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Angelegenheiten, technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes, strengste Verschwiegenheit zu beobachten.
 (2) Die in Abs. 1 genannten Bediensteten sind außerdem zur Verschwiegenheit über alle ihnen von einzelnen Bediensteten gemachten Mitteilungen verpflichtet, die der Sache nach oder auf Wunsch der oder des Bediensteten vertraulich zu behandeln sind.
@@ -562,7 +562,7 @@ sind für jene Organe der Personalvertretung wahlberechtigt, für die sie im Fal
 im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder seiner Auslandsverwendung. Dies gilt nicht für die Personalvertreterin oder den Personalvertreter, die oder der in ein bei einer österreichischen Dienststelle im Ausland errichtetes Personalvertretungsorgan gewählt wurde, für die Dauer der Verwendung bei dieser Dienststelle.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40115504","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 39","id":"NOR40149949","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **ABSCHNITT IV**
 **Aufsicht über die Personalvertretung**
@@ -576,7 +576,7 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (7) Die Mitglieder der Kommission sind in Ausübung dieses Amtes selbständig und unabhängig. Die Bundesregierung hat das Recht, sich über alle Gegenstände der Geschäftsführung der Kommission zu unterrichten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40115505","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 40","id":"NOR40149950","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 § 40. (1) Zu Mitgliedern der Kommission dürfen Beamtinnen oder Beamte, gegen die ein Disziplinarverfahren anhängig ist, zu nichtrichterlichen Mitgliedern außerdem Bedienstete, die in den Zentralausschuss nicht wählbar sind (§ 15 Abs. 5 und 6 in Verbindung mit § 13 Abs. 5), nicht bestellt werden.
 (2) Die Mitgliedschaft zur Kommission ruht mit der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, der Suspendierung vom Dienst (Enthebung), der Außerdienststellung und der Erteilung eines Urlaubes von mehr als drei Monaten.
@@ -585,7 +585,7 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (5) Scheiden Mitglieder der Kommission während der Bestellungsdauer aus, so sind, soweit erforderlich, für den Rest der Bestellungsdauer andere Kommissionsmitglieder zu bestellen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40109119","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 41","id":"NOR40149951","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **Zuständigkeit und Aufsichtsmittel der Kommission**
 § 41. (1) Die Kommission hat als erste und oberste Instanz von Amts wegen oder auf Antrag desjenigen, der eine Verletzung seiner Rechte behauptet, über die Gesetzmäßigkeit der Geschäftsführung der Organe der Personalvertretung zu entscheiden.
@@ -606,32 +606,32 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (9) Die Stellungnahme hat innerhalb von sechs Wochen, nachdem sie der Zentralausschuss verlangt hat, zu erfolgen. Der Zentralausschuss ist berechtigt, bei begründetem Verdacht einer Pflichtverletzung durch einen für die von der Kommission festgestellte Gesetzwidrigkeit verantwortlichen Beamten oder eine verantwortliche Beamtin binnen sechs Wochen nach Ablauf der der Leiterin oder dem Leiter der zuständigen Dienstbehörde zur Stellungnahme zur Verfügung stehenden Frist Disziplinaranzeige an die Dienstbehörde zu erstatten. Eine solche Disziplinaranzeige des Zentralausschusses ist nicht zulässig, wenn bei einer Durchschnittsbetrachtung eine Belehrung oder Ermahnung ausreicht und diese von der Dienstvorgesetzten oder vom Dienstvorgesetzten der Beamtin oder des Beamten bereits nachweislich erteilt worden ist. Die Dienstbehörde hat die Disziplinaranzeige des Zentralausschusses in jedem Fall - auch wenn sie sie für nicht zulässig hält - an die Vorsitzende oder den Vorsitzenden der Disziplinarkommission, die Disziplinaranwältin oder den Disziplinaranwalt und die Beschuldigte oder den Beschuldigten weiterzuleiten.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40109120","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 41a","id":"NOR40149952","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **Verfahrensvorschriften**
 § 41a. (1) Auf das Verfahren vor der Kommission ist das AVG anzuwenden.
 (2) Die Kommission fasst ihre Beschlüsse mit Stimmenmehrheit. Eine Stimmenthaltung ist unzulässig.
 
 ## § 41b
-<!-- {"label":"§ 41b","id":"NOR40089080","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 41b","id":"NOR40160132","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Kanzleigeschäfte**
 § 41b. Die Kanzleigeschäfte der Kommission sind vom Bundeskanzleramt zu führen.
 
 ## § 41c
-<!-- {"label":"§ 41c","id":"NOR40109121","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 41c","id":"NOR40149954","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **Vergütung**
 § 41c. Die Mitglieder der Kommission haben Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die von der Bundeskanzlerin oder vom Bundeskanzler festzusetzen ist.
 
 ## § 41d
-<!-- {"label":"§ 41d","id":"NOR40109122","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 41d","id":"NOR40149955","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **Verfahren in Begutachtungsangelegenheiten**
 § 41d. Die Kommission kann in den Fällen, in denen sie als Gutachter im Sinne des § 10 Abs. 7 tätig wird, zur Ermittlung des dem Gutachten zugrunde zu legenden Sachverhaltes Auskünfte von den sachlich für die Behandlung der Angelegenheit berufenen Organen der Zentralstellen und dem zuständigen Zentralausschuss einholen und zu diesem Zweck auch Auskunftspersonen gemäß dem AVG laden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40109123","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 42","id":"NOR40149956","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
 
 **ABSCHNITT V**
 **Sonderbestimmungen für Landeslehrerinnen oder Landeslehrer**
@@ -711,8 +711,15 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 - 2. neu geschaffene Arbeitsplätze, die nicht mit einer oder einem Bediensteten aus dem Zuständigkeitsbereich der bisherigen Dienststellenausschüsse besetzt werden, als demjenigen Dienststellenteil angehörig gelten, für den der an diesem Dienstort bisher zuständige Dienststellenausschuss zuständig war.
 (3) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum Zeitpunkt der Zusammenlegung der politischen Bezirke Judenburg und Knittelfeld, Bruck an der Mur und Mürzzuschlag, Feldbach und Bad Radkersburg sowie Fürstenfeld und Hartberg bei den betroffenen Bezirksverwaltungsbehörden eingerichteten Dienststellenausschüsse für die Landeslehrerinnen und Landeslehrer für allgemeinbildende Pflichtschulen in ihrem bisherigen Wirkungsbereich aufrecht.
 
+## § 42f
+<!-- {"label":"§ 42f","id":"NOR40146750","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+
+**Weiterführung der Geschäfte anlässlich des Fremdenbehördenneustrukturierungsgesetzes**
+§ 42f. (1) Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane nehmen die im Bereich des Bundesasylamts am 31. Dezember 2013 eingerichteten Dienststellenausschüsse die Aufgaben weiter wahr, die den entsprechenden Dienststellenausschüssen beim Bundesamt für Fremdenwesen und Asyl zukommen.
+(2) Für den Rest der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane nimmt der im Bereich des Bundesasylamts am 31. Dezember 2013 eingerichtete Fachausschuss die Aufgaben weiter wahr, die dem Fachausschuss beim Bundesamt für Fremdenwesen und Asyl zukommen.
+
 ## § 42h
-<!-- {"label":"§ 42h","id":"NOR40149961","since":"2013-05-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 42h","id":"NOR40216064","since":"2019-04-01","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Weiterführung der Geschäfte bei der Datenschutzkommission**
 § 42h. Bis 31. Dezember 2013 erstreckt sich die Zuständigkeit des beim Bundeskanzleramt am 30. April 2013 eingerichteten Dienststellenausschusses auch auf die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Datenschutzkommission.
