@@ -50,9 +50,9 @@ language_status: "official"
 § 7. Dem Antrag auf Zulassung zur Rechtsanwaltsprüfung sind beizuschließen Geburtsurkunde, Staatsbürgerschaftsnachweis, rechtswissenschaftliches Universitätsdiplom, die Zeugnisse über die praktische Verwendung des Prüfungswerbers, der Beleg über die Einzahlung der Prüfungsgebühr und der Nachweis der Teilnahme an den für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12036531","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 8","id":"NOR40155811","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
 
-§ 8. Gegen die Nichtzulassung zur Rechtsanwaltsprüfung steht dem Prüfungswerber das Recht auf Berufung an die Oberste Berufungs- und Disziplinarkommission zu. § 5a der Rechtsanwaltsordnung ist sinngemäß anzuwenden.
+§ 8. Gegen die Nichtzulassung zur Rechtsanwaltsprüfung steht dem Prüfungswerber das Recht auf Beschwerde an das Bundesverwaltungsgericht zu.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12033862","since":"1986-07-01"} -->
